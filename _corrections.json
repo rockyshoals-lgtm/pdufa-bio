@@ -1162,6 +1162,13 @@
    "was": "IRulya Therapeutics' Phase 2 LAM-001 readout in bronchiolitis obliterans syndrome (data guided to Q1 2027) was listed under its old name and ticker, Quince Therapeutics (QNCX), so the IRLA page gave a Q1 2028 readout as the company's next catalyst.",
    "now": "The readout is on the IRLA page, which now gives Q1 2027 as the next catalyst. /ticker/QNCX leads to it. IRulya's stock has traded on Nasdaq as IRLA since Oct 12, 2026.",
    "source": "Quince Therapeutics press release, Oct 9, 2026 (GlobeNewswire); IRulya press release, Nov 13, 2026"
+  },
+  {
+   "date": "2026-11-29",
+   "page": "/ticker/ACHV",
+   "was": "Achieve Life Sciences' page showed only the ticker ACHV, its former Nasdaq symbol.",
+   "now": "The page now says the company trades on Nasdaq as QUIT (doing business as AchieveRx), as its Nov 9, 2026 release states, and /ticker/QUIT leads to it. The page keeps the ACHV address so existing links still work.",
+   "source": "Achieve Life Sciences press release, Nov 9, 2026 (GlobeNewswire)"
   }
  ],
  "legacy": [

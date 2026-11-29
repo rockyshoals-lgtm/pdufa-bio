@@ -18,6 +18,8 @@ def main():
     lst = B._listing()
     if "KPTI" not in lst or lst["KPTI"].get("current") != "KPTIQ":
         bad.append("ticker_listing.json must carry KPTI -> KPTIQ (Karyopharm release, Nov 17, 2026)")
+    if "ACHV" not in lst or lst["ACHV"].get("current") != "QUIT":
+        bad.append("ticker_listing.json must carry ACHV -> QUIT (Achieve release, Nov 9, 2026)")
     red = {(r.get("source"), r.get("destination"), r.get("permanent"))
            for r in json.load(open(os.path.join(HERE, "pdufa_site_src", "vercel.json"), encoding="utf-8"))["redirects"]}
     for tk, v in lst.items():
