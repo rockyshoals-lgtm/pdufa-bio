@@ -721,6 +721,60 @@
    "city": "Barcelona, ES",
    "source": "https://www.eortc.org/event/36th-eortc-nci-aacr-symposium/",
    "source_quote": "36th EORTC-NCI-AACR Symposium 23 October 2024 - 25 October 2024 Barcelona, Spain"
+  },
+  {
+   "code": "PES",
+   "name": "Pediatric Endocrine Society Annual Meeting",
+   "start": "2024-05-02",
+   "end": "2024-05-05",
+   "city": "Chicago, US",
+   "source": "https://pedsendo.org/wp-content/uploads/2024/02/2024-AM-Conference-Brochure-2.6.24.pdf",
+   "source_quote": "which will be held May 2-5 at the Sheraton Grand Riverwalk in Chicago, IL"
+  },
+  {
+   "code": "PES",
+   "name": "Pediatric Endocrine Society Annual Meeting",
+   "start": "2025-05-15",
+   "end": "2025-05-18",
+   "city": "National Harbor, US",
+   "source": "https://pedsendo.org/wp-content/uploads/2025/02/PES25_Conf_brochure_final2.pdf",
+   "source_quote": "which will be held May 15-18 at the Gaylord National Harbor, National Harbor, MD"
+  },
+  {
+   "code": "PES",
+   "name": "Pediatric Endocrine Society Annual Meeting",
+   "start": "2026-04-30",
+   "end": "2026-05-03",
+   "city": "San Francisco, US",
+   "source": "https://pedsendo.org/wp-content/uploads/2026/02/PES26_Conf_brochure_final-1.pdf",
+   "source_quote": "will be held April 30-May 3 at the San Francisco Marriott Marquis, San Francisco, CA"
+  },
+  {
+   "code": "SID",
+   "name": "Society for Investigative Dermatology Annual Meeting",
+   "start": "2024-05-15",
+   "end": "2024-05-18",
+   "city": "Dallas, US",
+   "source": "https://sidnet.org/content/uploads/2024/10/SID_Dallas24_PrintedBook_Final-050924.pdf",
+   "source_quote": "May 15 – 18, 2024 ... Hilton Anatole (All oral presentations will take place at the Hilton Anatole Dallas Hotel)"
+  },
+  {
+   "code": "SID",
+   "name": "Society for Investigative Dermatology Annual Meeting",
+   "start": "2025-05-07",
+   "end": "2025-05-10",
+   "city": "San Diego, US",
+   "source": "https://sidannualmeeting.org/wp-content/uploads/2025/04/SID_SanDiego_2025_Abstracts_BookFINAL.pdf",
+   "source_quote": "Society for Investigative Dermatology May 7-10, 2025 ... Hilton San Diego Bayfront, San Diego, California"
+  },
+  {
+   "code": "SID",
+   "name": "Society for Investigative Dermatology Annual Meeting",
+   "start": "2026-05-13",
+   "end": "2026-05-16",
+   "city": "Chicago, US",
+   "source": "https://www.sidnet.org/meetings-events/2026-annual-meeting/2026-annual-meeting-news/know-before-you-go/",
+   "source_quote": "We're looking forward to welcoming you to the Hilton Chicago on May 13 ... Saturday, May 16: 6:30 AM – 11:00 AM"
   }
  ]
 }

@@ -54,7 +54,11 @@ ada = {"code": "ADA", "name": "ADA Scientific Sessions", "start": "2026-06-05", 
        "source": "https://example.org/ada"}
 ers = {"code": "ERS", "name": "ERS Congress", "start": "2026-09-05", "end": "2026-09-09",
        "source": "https://example.org/ers"}
-ms = [esmo, esmo_asia, acr, ash, aha, asn, ena, esc, ada, ers]
+pes = {"code": "PES", "name": "Pediatric Endocrine Society Annual Meeting", "start": "2026-04-30", "end": "2026-05-03",
+       "source": "https://example.org/pes"}
+sid = {"code": "SID", "name": "Society for Investigative Dermatology Annual Meeting", "start": "2026-05-13",
+       "end": "2026-05-16", "source": "https://example.org/sid"}
+ms = [esmo, esmo_asia, acr, ash, aha, asn, ena, esc, ada, ers, pes, sid]
 CASES = [
     ("Zorvexa Therapeutics Announces Data From Three Clinical Trials at ESMO 2026", esmo, True),
     ("Quellbridge Bio Presents New Data at ESMO 2026 Showing Durable Responses", esmo, True),
@@ -97,6 +101,16 @@ CASES = [
     ("Zorvexa Presents Data at ESMO Virtual Plenary 2026", esmo, False),
     ("Zorvexa Announces Presentation of Phase 3 Data Demonstrating Durable Responses at ESMO 2026", esmo, True),
     ("Co - Late-Breaking Data Presented at AHA Scientific Sessions 2026", aha, True),
+    # red team 2026-11-29: PES and SID share their codes with other fields' meetings (names invented)
+    ("Zorvexa Presents New Data at the Pediatric Endocrine Society 2026 Annual Meeting", pes, True),
+    ("Zorvexa Presents Phase 2 Results at PES 2026", pes, True),
+    ("Zorvexa Presents Grid Results at the IEEE PES 2026 General Meeting", pes, False),
+    ("Zorvexa Presents Data at the Asia Pacific Pediatric Endocrine Society 2026 Meeting", pes, False),
+    ("Zorvexa Presents Phase 2 Data at the Society for Investigative Dermatology 2026 Annual Meeting", sid, True),
+    ("Zorvexa Presents Data at SID 2026", sid, True),
+    ("Zorvexa Presents MicroLED Data at SID Display Week 2026", sid, False),
+    ("Universal Display Presents OLED Results at SID 2026", sid, False),
+    ("Zorvexa Presents Data at the Japanese Society for Investigative Dermatology 2026 Annual Meeting", sid, False),
 ]
 for title, m, want in CASES:
     got = X.anchors(title, m, ms)
