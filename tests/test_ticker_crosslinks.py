@@ -64,7 +64,11 @@ def main():
     plants = []
     if with_e:
         t = with_e[0]; d = dict(docs); d[t] = X.BLOCK.sub("", d[t]); plants.append(("block dropped", d))
-        d = dict(docs); d[t] = re.sub(r'(<span class="t">)[A-Z][a-z]{2} \d', r"\g<1>Jan 9", d[t], count=1)
+        # Swap the first dated row's month for another one, so the plant always changes the page (run 629: a hub's
+        # newest results release was itself dated Jan 9, and the old fixed "Jan 9" left the page as it was).
+        d = dict(docs)
+        d[t] = re.sub(r'(<span class="t">)([A-Z][a-z]{2})( \d)',
+                      lambda m: m.group(1) + ("Feb" if m.group(2) == "Jan" else "Jan") + m.group(3), d[t], count=1)
         plants.append(("date altered", d))
     if with_d:
         t = with_d[0]; d = dict(docs); d[t] = d[t].replace('</h2><a class="row"', '</h2>', 1)
