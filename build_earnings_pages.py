@@ -50,6 +50,7 @@ from site_dates import eastern_today  # noqa: E402
 CACHE = os.path.join(HERE, "_earnings_dates.json")
 SEC_CACHE = os.path.join(HERE, "_earnings_sec.json")
 SEC_SITE = "SEC EDGAR (Form 8-K, Item 2.02)"
+SEC_SITE_6K = "SEC EDGAR (Form 6-K, EX-99.1)"   # a foreign private issuer's results release, furnished on Form 6-K
 # fetch_earnings_sec.py stores the median minutes from the newswire release to the 8-K accepted the same day; a few
 # minutes to a few hours is normal (filers furnish the release after it goes out). Outside this range the 8-K times
 # are being read in the wrong time zone, and no 8-K row is used.
@@ -102,7 +103,13 @@ def ok_url(u):
 
 
 def is_8k(r):
-    return (r or {}).get("site") == SEC_SITE
+    """A row that stands in from the company's own SEC filing (Form 8-K under Item 2.02, or Form 6-K) rather than a
+    newswire release."""
+    return (r or {}).get("site") in (SEC_SITE, SEC_SITE_6K)
+
+
+def form_of(r):
+    return "6-K" if (r or {}).get("site") == SEC_SITE_6K else "8-K"
 
 
 def sec_rows(path, wire=None, sched=None, wire_keys=None):
@@ -140,10 +147,15 @@ def sec_rows(path, wire=None, sched=None, wire_keys=None):
                 continue                       # the period must have ended before the filing, within weeks
             if any(x and abs((x - d_of(a)).days) <= 1 for x in wire.get(tk, [])):
                 continue                       # a newswire results release went out within a day: that is the record
+            six = f.get("form") == "6-K"
+            if six and f.get("where") != "EX-99.1":
+                continue                       # a 6-K counts only through its results release's own headline
             out.setdefault(tk, []).append({
                 "kind": "results", "published_et": a, "period": f.get("period") or "", "period_key": f["period_key"],
-                "title": f"Form 8-K, Item 2.02 (Results of Operations and Financial Condition), accepted by EDGAR "
-                         f"{a[:10]} {a[11:]} ET", "url": f["url"], "site": SEC_SITE, "accession": acc})
+                "title": (f"Form 6-K, results release (EX-99.1), accepted by EDGAR {a[:10]} {a[11:]} ET" if six else
+                          f"Form 8-K, Item 2.02 (Results of Operations and Financial Condition), accepted by EDGAR "
+                          f"{a[:10]} {a[11:]} ET"), "url": f["url"], "site": SEC_SITE_6K if six else SEC_SITE,
+                "accession": acc})
     return out, ""
 
 
@@ -267,6 +279,16 @@ def periods(rel):
                 # two 8-Ks claim one period, or one came before the day the company announced or days after it (a
                 # correction, not the release): none is used
                 p["results"] = None
+            elif form_of(r) == "6-K":
+                # Red team 2026-11-29. A 6-K names no item, so it stands in only on a day the company itself announced
+                # for this period; never when a second SEC row or any newswire results release covers the same period
+                # in other words (a first half against its second quarter, nine months against the third quarter).
+                keys = {k} | p["keys"]
+                n6 = sum(1 for x in rel if is_8k(x) and any(same_period(x.get("period_key"), y) for y in keys))
+                wired = any(x.get("kind") == "results" and not is_8k(x) and
+                            any(same_period(x.get("period_key"), y) for y in keys) for x in rel)
+                if not p["schedules"] or n6 > 1 or wired:
+                    p["results"] = None
     for p in out.values():
         if p["schedules"] and not p["results"]:
             s = p["schedules"][-1]
@@ -382,13 +404,13 @@ def label(k, p=None):
 
 def rel_link(r, text=None):
     if is_8k(r) and text in (None, "release", "results"):
-        text = "8-K"
+        text = form_of(r)
     return f'<a href="{esc(r["url"])}" rel="noopener nofollow">{esc(text or "release")}</a>'
 
 
 def res_time(r):
     """When the results went out, as the source shows it: the newswire time, or the 8-K's acceptance time marked."""
-    return esc(fmt_et(r["published_et"])) + (" (8-K, accepted by EDGAR)" if is_8k(r) else "")
+    return esc(fmt_et(r["published_et"])) + (f" ({form_of(r)}, accepted by EDGAR)" if is_8k(r) else "")
 
 
 def when(s):
@@ -444,7 +466,7 @@ def write_csv(T, path, pages):
                 continue
             if is_8k(r) and id(r) not in used:
                 continue                       # an 8-K the page does not use is not published either
-            rows.append([tk, t["name"], "results_8k" if is_8k(r) else r.get("kind"), r.get("period") or "", r.get("period_key") or "",
+            rows.append([tk, t["name"], ("results_" + form_of(r).replace("-", "").lower()) if is_8k(r) else r.get("kind"), r.get("period") or "", r.get("period_key") or "",
                          r.get("published_et") or "", r.get("report_date") or "", r.get("timing_words") or "",
                          r.get("call_time") or "", r.get("title") or "", r.get("url"), r.get("site") or "",
                          f"{BASE}/earnings/{tk}" if tk in pages else ""])
@@ -462,7 +484,7 @@ def co(tk, T, pages):
 
 
 SOURCE = ('Every date on this page comes from the company\'s own press release as the newswires carried it, or, '
-          'where marked 8-K, from its own SEC filing (releases read '
+          'where marked 8-K or 6-K, from its own SEC filing (releases read '
           'through Financial Modeling Prep\'s press-release feed; times are US Eastern). A report day appears only when '
           'the company\'s release names it, such as &ldquo;will release financial results for the third quarter of '
           '2026 after the market close on Wednesday, October 28, 2026&rdquo;; a results date is the newswire time of '
@@ -475,7 +497,10 @@ SOURCE = ('Every date on this page comes from the company\'s own press release a
           'minutes or hours after the release itself went out, so no day count is given for it. An 8-K is used only '
           'when its Item 2.02 text says the company put out its results for one period that had ended, not before '
           'the report day the company announced, and not when two 8-Ks claim the same period; a preliminary update '
-          'or a notice of the report date is never used. Facts only, not investment advice.')
+          'or a notice of the report date is never used. A company outside the US furnishes its results on Form '
+          '6-K, which names no item: a 6-K stands in, marked &ldquo;6-K&rdquo;, only when the results release it '
+          'carries (its EX-99.1 exhibit) has a results headline naming one period that had ended. Facts only, not '
+          'investment advice.')
 
 
 def hub(T, pages, today, fetched, n_csv):
@@ -538,7 +563,7 @@ def hub(T, pages, today, fetched, n_csv):
         sec_on = any(is_8k(p["results"]) for t in T.values() for p in t["P"].values())
         B += [f'<h2>Announced days that passed with no results release read ({len(passed)})</h2>',
               '<p class="sub">The company announced a report day, the day has passed, and no results release '
-              + ('(nor an 8-K under Item 2.02 that this page can use) ' if sec_on else '') +
+              + ('(nor an 8-K under Item 2.02 or a 6-K that this page can use) ' if sec_on else '') +
               'for that period is among the releases read. That can mean the release was not carried under the company\'s '
               'ticker, or its headline names the period in words this page does not read; it does not show that the '
               'company did not report.</p>',
@@ -603,7 +628,7 @@ def ticker_page(tk, T, pages, today, fetched, site):
     if done:
         _, k, _, _, _, r = done[0]
         if is_8k(r):
-            lede += (f' Its latest results, for {esc(label(k, t["P"][k]))}, were furnished to the SEC on Form 8-K '
+            lede += (f' Its latest results, for {esc(label(k, t["P"][k]))}, were furnished to the SEC on Form {form_of(r)} '
                      f'(accepted by EDGAR {esc(fmt_et(r["published_et"]))}).')
         else:
             lede += f' Its latest results release, for {esc(label(k, t["P"][k]))}, went out on {esc(fmt_et(r["published_et"]))}.'
