@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-27",
+ "as_of": "2026-11-29",
  "horizon_days": 60,
  "sponsors": {
   "COGT": {
@@ -19,7 +19,6 @@
     "2026-12-17"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -47,6 +46,17 @@
     "fda_feeds"
    ],
    "cik": 882095
+  },
+  "INSM": {
+   "company": "INSMED Inc",
+   "goals": [
+    "2027-01-28"
+   ],
+   "channels": [
+    "edgar_8k",
+    "fda_feeds"
+   ],
+   "cik": 1104506
   },
   "MLYS": {
    "company": "Mineralys Therapeutics, Inc.",
