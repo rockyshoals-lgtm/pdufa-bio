@@ -474,7 +474,60 @@
    "city": "Barcelona, ES",
    "focus": "Neurology, neurodegeneration",
    "source": "https://adpd.kenes.com/",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://adpd.kenes.com/abstract-submission/",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Late-Breaking Abstract Submission",
+   "key_dates": [
+    {
+     "when": "May 2026",
+     "iso": null,
+     "kind": "submission_open",
+     "what": "Abstract submission opens"
+    },
+    {
+     "when": "September 1, 2026",
+     "iso": "2026-09-01",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "September 8, 2026",
+     "iso": "2026-09-08",
+     "kind": "submission_deadline",
+     "what": "Extended abstract submission deadline"
+    },
+    {
+     "when": "September 2026",
+     "iso": null,
+     "kind": "submission_open",
+     "what": "Late-breaking submission opens"
+    },
+    {
+     "when": "Mid-October 2026",
+     "iso": null,
+     "kind": "notify",
+     "what": "Notifications to abstract submitters"
+    },
+    {
+     "when": "November 18, 2026, midnight CET",
+     "iso": "2026-11-18",
+     "kind": "lba_deadline",
+     "what": "Late-breaking submission deadline"
+    },
+    {
+     "when": "December 2, 2026",
+     "iso": "2026-12-02",
+     "kind": "notify",
+     "what": "Notification to late-breaking authors (the organiser will post any revised date)"
+    },
+    {
+     "when": "March 16-20, 2027",
+     "iso": "2027-03-16",
+     "kind": "meeting",
+     "what": "AD/PD 2027 Conference, Barcelona"
+    }
+   ]
   },
   {
    "code": "AAD",

@@ -110,8 +110,13 @@ def main():
                        f"{r['what'][0].lower() + r['what'][1:]}."))
         if "submission_deadline" in kd:
             r = kd["submission_deadline"]
+            # An organiser's extension must not be hidden behind the original date (AD/PD 2027: Sep 1, extended
+            # to Sep 8; 2026-11-29). Only an entry the organiser itself calls an extension counts.
+            ext = next((k for k in nxt.get("key_dates") or [] if k.get("kind") == "submission_deadline"
+                        and k is not r and str(k.get("what", "")).lower().startswith("extended")), None)
             qa.append((f"What is the {code} {year} abstract submission deadline?",
                        f"{r['when']}, according to the organiser's {pg(r)} page."
+                       + (f" The organiser extended it to {ext['when']}." if ext else "")
                        + (f" The late-breaking deadline is {kd['lba_deadline']['when']}." if "lba_deadline" in kd else "")))
 
         pres = BC.presenters_for(nxt, presenters) if hasattr(BC, "presenters_for") else []
