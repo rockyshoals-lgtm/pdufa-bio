@@ -415,7 +415,68 @@
    "end": "2027-02-04",
    "city": "San Diego, US",
    "focus": "Lysosomal and rare metabolic disease",
-   "source": "https://worldsymposia.org/worldsymposium-program-events-lysosomal-disease/lysosomal-diseases-future-meeting-dates/"
+   "source": "https://worldsymposia.org/worldsymposium-program-events-lysosomal-disease/lysosomal-diseases-future-meeting-dates/",
+   "key_dates_source": "https://worldsymposia.org/worldsymposium-presenter-information/abstract-submissions/",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Abstract Submissions",
+   "key_dates": [
+    {
+     "when": "October 1, 2026, 17:00 CDT",
+     "iso": "2026-10-01",
+     "kind": "submission_deadline",
+     "what": "Abstract submissions close; abstracts are final after this deadline"
+    },
+    {
+     "when": "November 1, 2026",
+     "iso": "2026-11-01",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submissions open",
+     "source": "https://worldsymposia.org/worldsymposium-presenter-information/late-breaking-abstracts/",
+     "source_page": "Late-Breaking Abstracts"
+    },
+    {
+     "when": "November 2, 2026",
+     "iso": "2026-11-02",
+     "kind": "notify",
+     "what": "First authors of abstracts submitted by October 1 are told of platform or poster acceptance by this date"
+    },
+    {
+     "when": "December 1, 2026, 12:00 CST",
+     "iso": "2026-12-01",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submissions close",
+     "source": "https://worldsymposia.org/worldsymposium-presenter-information/late-breaking-abstracts/",
+     "source_page": "Late-Breaking Abstracts"
+    },
+    {
+     "when": "December 11, 2026",
+     "iso": "2026-12-11",
+     "kind": "notify",
+     "what": "Late-breaking first authors are told of poster or possible platform acceptance by this date",
+     "source": "https://worldsymposia.org/worldsymposium-presenter-information/late-breaking-abstracts/",
+     "source_page": "Late-Breaking Abstracts"
+    },
+    {
+     "when": "January 31, 2027",
+     "iso": "2027-01-31",
+     "kind": "release",
+     "what": "Registered attendees receive the electronic program and full-text abstracts"
+    },
+    {
+     "when": "January 31, 2027, through February 4, 2027",
+     "iso": "2027-01-31",
+     "kind": "meeting",
+     "what": "WORLDSymposium 2027, Manchester Grand Hyatt, San Diego"
+    },
+    {
+     "when": "February 1, 2027, 05:00 PST",
+     "iso": "2027-02-01",
+     "kind": "embargo",
+     "what": "Embargo lifts for all oral and poster presentations as posters and ePosters are released",
+     "source": "https://worldsymposia.org/press-lysosomal-diseases-meeting/",
+     "source_page": "Press & Media"
+    }
+   ]
   },
   {
    "code": "ASCO GU",
