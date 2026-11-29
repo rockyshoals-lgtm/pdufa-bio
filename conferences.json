@@ -902,7 +902,66 @@
    "end": "2027-06-19",
    "city": "London, UK",
    "focus": "Hepatology",
-   "source": "https://easl.eu/easl-congress/future-easl-congress-dates/"
+   "source": "https://www.easlcongress.eu/",
+   "key_dates_source": "https://www.easlcongress.eu/abstracts/",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Abstract submission",
+   "key_dates": [
+    {
+     "when": "September 28, 2026",
+     "iso": "2026-09-28",
+     "kind": "submission_open",
+     "what": "Abstract submission opens"
+    },
+    {
+     "when": "January 19, 2027",
+     "iso": "2027-01-19",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "April 6, 2027",
+     "iso": "2027-04-06",
+     "kind": "notify",
+     "what": "Abstract notification"
+    },
+    {
+     "when": "April 7, 2027",
+     "iso": "2027-04-07",
+     "kind": "submission_open",
+     "what": "Late-breaker submission opens"
+    },
+    {
+     "when": "April 20, 2027",
+     "iso": "2027-04-20",
+     "kind": "lba_deadline",
+     "what": "Late-breaker submission deadline"
+    },
+    {
+     "when": "May 11, 2027",
+     "iso": "2027-05-11",
+     "kind": "notify",
+     "what": "Late-breaker abstract notifications"
+    },
+    {
+     "when": "June 2, 2027, 8:00 CEST",
+     "iso": "2027-06-02",
+     "kind": "release",
+     "what": "Embargo lifts for abstracts in oral and poster sessions, except General Sessions I and II, the Late-breaker Session, late-breaker posters and abstracts pre-selected for a press release"
+    },
+    {
+     "when": "June 16, 2027, 8:00 CEST",
+     "iso": "2027-06-16",
+     "kind": "lba_release",
+     "what": "Embargo lifts for late-breaker abstracts and General Session I and II abstracts, at the opening of the congress"
+    },
+    {
+     "when": "June 16-19, 2027",
+     "iso": "2027-06-16",
+     "kind": "meeting",
+     "what": "EASL Congress 2027, London, United Kingdom and online"
+    }
+   ]
   },
   {
    "code": "ADA",
