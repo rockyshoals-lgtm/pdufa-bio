@@ -747,7 +747,24 @@
    "city": "New York, US",
    "focus": "Psychiatry",
    "source": "https://psychiatry.org/Psychiatrists/Meetings",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://www.psychiatry.org/psychiatrists/meetings/annual-meeting",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "2027 Annual Meeting",
+   "key_dates": [
+    {
+     "when": "January 8, 2027, 2:00 p.m. ET",
+     "iso": "2027-01-08",
+     "kind": "lba_deadline",
+     "what": "Clinical trials data submissions close for the 2027 Clinical Trials Plenary"
+    },
+    {
+     "when": "May 1-5, 2027",
+     "iso": "2027-05-01",
+     "kind": "meeting",
+     "what": "APA 2027 Annual Meeting, New York City"
+    }
+   ]
   },
   {
    "code": "ASGCT",
