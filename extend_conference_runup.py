@@ -125,8 +125,13 @@ EXCLUDE = {
     "ADA": re.compile(r"Advanced Technologies (?:&|and) Treatments|ATTD|American Dental", re.I),
     "ERS": re.compile(r"Lung Science Conference|Sleep and Breathing Conference", re.I),
     "ASH": re.compile(r"Meeting on Hematologic Malignancies|Highlights of ASH|ASH/?ASCO|ASH Medical Educational", re.I),
-    "ENDO": re.compile(r"Pediatric Endocrine", re.I),
-    "SID": re.compile(r"Display Week|Society for Information Display", re.I),   # the display industry's SID    # BMRN 2026-05-02 was at the Pediatric Endocrine Society
+    "ENDO": re.compile(r"Pediatric Endocrine", re.I),    # BMRN 2026-05-02 was at the Pediatric Endocrine Society
+    # Red team 2026-11-29: the code + year form and the full names also hit other meetings. The power engineers'
+    # IEEE PES, the Asia Pacific society; the display industry's SID (Universal Display, SIDUS Space), the Japanese
+    # and European dermatology societies.
+    "PES": re.compile(r"IEEE PES|Power (?:&|and) Energy Society|Asia[- ]Pacific Pediatric Endocrine|APPES", re.I),
+    "SID": re.compile(r"Display Week|Society for Information Display|Universal Display|OLED|SIDUS|"
+                      r"Japanese Society for Investigative Dermatology|JSID", re.I),
     "ESMO": re.compile(r"Virtual Plenary|ESMO (?:GI|Breast|TAT|Gyn\w*|Sarcoma|Lung|Targeted|Asia|IO|Immuno)|"
                        r"World Congress on Gastrointestinal", re.I),
 }
