@@ -97,6 +97,8 @@ ALIASES = {
     "AES": ["American Epilepsy Society"],
     "ADPD": ["AD/PD"],
     "DDW": ["Digestive Disease Week"],
+    "MDA": ["Muscular Dystrophy Association", "MDA Clinical & Scientific Conference",
+            "MDA Clinical and Scientific Conference", "MDA Conference"],   # bare MDA is also MDA Space, Missile Defense
 }
 # Name shapes with an edition number in the middle ("American Diabetes Association's 86th Scientific Sessions").
 RX_ALIASES = {
@@ -109,7 +111,7 @@ RX_ALIASES = {
 # Codes too short or too common to trust bare in a headline: they count only through an alias or as code + year
 # ("ASH 2026", "AHA 2026"), which is how most companies print them.
 NO_BARE = {"ESC", "ADA", "AHA", "ACR", "ASH", "ERS", "ENDO", "EAN", "ERA", "APA", "BIO", "SNO", "AAO", "WMS",
-           "AES", "ENA"}
+           "AES", "ENA", "MDA"}
 # A headline that also names one of these is about a different meeting (of the same society, or a sibling meeting
 # under the same brand). Meeting NAMES only: a disease ("Hypertension", "Heart Failure") is never excluded.
 EXCLUDE = {
