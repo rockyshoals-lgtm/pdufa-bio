@@ -1301,8 +1301,63 @@
    "end": "2027-07-21",
    "city": "Chicago, US",
    "focus": "Neurology, Alzheimer's disease",
-   "source": "https://alz.org/futuremeetings",
-   "verified_on": "2026-11-26"
+   "source": "https://aaic.alz.org/",
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://aaic.alz.org/abstracts/overview.asp",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Abstract Submission Overview",
+   "key_dates": [
+    {
+     "when": "November 17, 2026",
+     "iso": "2026-11-17",
+     "kind": "submission_open",
+     "what": "Abstract and session submission opens"
+    },
+    {
+     "when": "January 11, 2027",
+     "iso": "2027-01-11",
+     "kind": "submission_deadline",
+     "what": "Abstract and session submission closes (general deadline)"
+    },
+    {
+     "when": "January 18, 2027",
+     "iso": "2027-01-18",
+     "kind": "submission_deadline",
+     "what": "Abstract and session submission closes (ISTAART member deadline)"
+    },
+    {
+     "when": "Late March 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Abstract and session notifications sent"
+    },
+    {
+     "when": "March 30, 2027",
+     "iso": "2027-03-30",
+     "kind": "submission_open",
+     "what": "Developing Topics (late-breaking) abstract and session submission opens"
+    },
+    {
+     "when": "April 9, 2027",
+     "iso": "2027-04-09",
+     "kind": "lba_deadline",
+     "what": "Developing Topics abstract and session submission closes"
+    },
+    {
+     "when": "May 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Developing Topics notifications sent"
+    },
+    {
+     "when": "July 18-21, 2027",
+     "iso": "2027-07-18",
+     "kind": "meeting",
+     "what": "AAIC 2027, McCormick Place, Chicago, and online",
+     "source": "https://aaic.alz.org/",
+     "source_page": "AAIC 2027"
+    }
+   ]
   },
   {
    "code": "ESC",

@@ -91,7 +91,11 @@ def main():
 
         # 2026-11-28: the organiser's own abstract calendar, where conferences.json carries it (key_dates, read
         # from the organiser's Dates to Know page). Answered in the organiser's words and precision.
-        kd = {k.get("kind"): k for k in (nxt.get("key_dates") or [])} if nxt.get("key_dates_source") else {}
+        # The FIRST entry of each kind answers its question: the organiser's general deadline, not a members-only
+        # extension listed after it (AAIC 2027: Jan 11 general, Jan 18 ISTAART; 2026-11-29).
+        kd = {}
+        for k in (nxt.get("key_dates") or []) if nxt.get("key_dates_source") else []:
+            kd.setdefault(k.get("kind"), k)
         pg = lambda r: r.get("source_page") if r.get("source") else (nxt.get('key_dates_page') or 'Dates to Know')
         if "release" in kd:
             r = kd["release"]
