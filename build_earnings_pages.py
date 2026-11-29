@@ -105,7 +105,7 @@ def is_8k(r):
     return (r or {}).get("site") == SEC_SITE
 
 
-def sec_rows(path, wire=None):
+def sec_rows(path, wire=None, sched=None, wire_keys=None):
     """ticker -> results rows from the companies' own 8-K filings under Item 2.02 (fetch_earnings_sec.py), only those
     whose Item 2.02 text names the period and calls them results, and only while the cache's time self-check holds.
     Returns ({}, reason) when the 8-K rows are not used."""
@@ -121,11 +121,14 @@ def sec_rows(path, wire=None):
     dn, db = chk.get("dated") or 0, chk.get("dated_bad") or 0
     if dn < 20 or db > 0.05 * dn:
         return {}, f"8-K times fail EDGAR's filing-date rule ({db} of {dn})"
-    wire = wire or {}
+    wire, sched, wire_keys = wire or {}, sched or {}, wire_keys or {}
     out = {}
     for tk, ent in (c.get("tickers") or {}).items():
         if not TICKER_OK.match(tk or "") or not isinstance(ent, dict):
             continue
+        out_tk = day_of_8k(tk, ent, sched.get(tk, []), wire_keys.get(tk, set()))
+        if out_tk:
+            out.setdefault(tk, []).extend(out_tk)
         for acc, f in sorted((ent.get("filings") or {}).items()):
             if not isinstance(f, dict) or f.get("status") != "results" or not f.get("period_key"):
                 continue
@@ -142,6 +145,47 @@ def sec_rows(path, wire=None):
                 "title": f"Form 8-K, Item 2.02 (Results of Operations and Financial Condition), accepted by EDGAR "
                          f"{a[:10]} {a[11:]} ET", "url": f["url"], "site": SEC_SITE, "accession": acc})
     return out, ""
+
+
+def day_of_8k(tk, ent, sched, wire_keys):
+    """8-K rows for periods the Item 2.02 wording did not name. An 8-K under Item 2.02 (Results of Operations and
+    Financial Condition) that EDGAR accepted on the very day the company itself had announced for one period's
+    results is that period's results filing, even when its own words name no period (status no_period) or are not
+    read as results (not_results). Only when: exactly one Item 2.02 8-K was accepted that day, exactly one announced
+    period falls on that day, it is a calendar period that ended within weeks of the day, no newswire results row
+    covers it, and the cache's own reading of the 8-K was not 'preliminary'. 2026-11-29: about 30 announced days
+    showed as passed though the company furnished its results to the SEC that day (TEVA, ABCL, TARS, PRTA, EXEL ...)."""
+    filings = [(acc, f) for acc, f in sorted((ent.get("filings") or {}).items()) if isinstance(f, dict) and
+               f.get("form") == "8-K" and "2.02" in str(f.get("items") or "").split(",")]
+    by_day = collections.defaultdict(list)
+    for acc, f in filings:
+        a = str(f.get("accepted_et") or "")
+        if re.fullmatch(r"20\d\d-\d\d-\d\d \d\d:\d\d", a):
+            by_day[a[:10]].append((acc, f))
+    sec_keys = {norm_key(f.get("period_key")) for _, f in filings if f.get("status") == "results" and f.get("period_key")}
+    rows = []
+    for day, fs in sorted(by_day.items()):
+        if len(fs) != 1:
+            continue
+        acc, f = fs[0]
+        if f.get("status") not in ("no_period", "not_results"):
+            continue
+        if not ok_url(f.get("url")) or not str(f["url"]).startswith("https://www.sec.gov/Archives/edgar/data/"):
+            continue
+        keys = {norm_key(k) for d, k, _ in sched if d == day and k}
+        if len(keys) != 1:
+            continue
+        k = next(iter(keys))
+        a = str(f["accepted_et"])
+        if not fresh(k, d_of(a)) or k in wire_keys or k in sec_keys:
+            continue
+        surl = next(u for d, kk, u in sched if d == day and kk and norm_key(kk) == k)
+        rows.append({
+            "kind": "results", "published_et": a, "period": "", "period_key": k,
+            "title": f"Form 8-K, Item 2.02 (Results of Operations and Financial Condition), accepted by EDGAR "
+                     f"{a[:10]} {a[11:]} ET, the day the company had announced for these results",
+            "url": f["url"], "site": SEC_SITE, "accession": acc, "day_of": surl})
+    return rows
 
 
 def norm_key(k):
@@ -276,7 +320,19 @@ def load(path, sec_path=SEC_CACHE):
     wire = {tk: [d_of(r.get("published_et")) for r in (v.get("releases") or [])
                  if isinstance(r, dict) and r.get("kind") == "results"]
             for tk, v in (c.get("tickers") or {}).items() if isinstance(v, dict)}
-    sec, why = sec_rows(sec_path, wire) if sec_path else ({}, "")
+    # announced days, without any period the company later postponed
+    sched = {}
+    for tk, v in (c.get("tickers") or {}).items():
+        if not isinstance(v, dict):
+            continue
+        rs = [r for r in (v.get("releases") or []) if isinstance(r, dict)]
+        off = {norm_key(r.get("period_key")) for r in rs if r.get("kind") == "postponed"}
+        sched[tk] = [(r.get("report_date"), r.get("period_key"), r.get("url") or "") for r in rs
+                     if r.get("kind") == "schedule" and norm_key(r.get("period_key")) not in off]
+    wire_keys = {tk: {norm_key(r.get("period_key")) for r in (v.get("releases") or [])
+                      if isinstance(r, dict) and r.get("kind") == "results" and r.get("period_key")}
+                 for tk, v in (c.get("tickers") or {}).items() if isinstance(v, dict)}
+    sec, why = sec_rows(sec_path, wire, sched, wire_keys) if sec_path else ({}, "")
     c["_sec_note"] = why
     T = {}
     for tk, v in (c.get("tickers") or {}).items():
