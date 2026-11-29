@@ -608,7 +608,48 @@
    "end": "2027-05-05",
    "city": "Washington DC, US",
    "focus": "Neurology",
-   "source": "https://www.aan.com/events/upcoming-events"
+   "source": "https://www.aan.com/events/upcoming-events",
+   "key_dates_source": "https://www.aan.com/events/annual-meeting/abstracts",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Annual Meeting Abstracts",
+   "key_dates": [
+    {
+     "when": "December 1, 2026",
+     "iso": "2026-12-01",
+     "kind": "submission_open",
+     "what": "Late-breaking Science abstract submission opens"
+    },
+    {
+     "when": "Late January 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Abstract notifications emailed to first authors"
+    },
+    {
+     "when": "February 10, 2027, 11:59 p.m. CT",
+     "iso": "2027-02-10",
+     "kind": "lba_deadline",
+     "what": "Late-breaking Science abstract submissions due"
+    },
+    {
+     "when": "Mid-March 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Late-breaking Science abstract notifications emailed to first authors"
+    },
+    {
+     "when": "March 18, 2027",
+     "iso": "2027-03-18",
+     "kind": "release",
+     "what": "Accepted abstracts released to the public and available to view online"
+    },
+    {
+     "when": "May 1-5, 2027",
+     "iso": "2027-05-01",
+     "kind": "meeting",
+     "what": "2027 AAN Annual Meeting, Washington, DC, and online"
+    }
+   ]
   },
   {
    "code": "APA",
@@ -627,7 +668,74 @@
    "end": "2027-05-07",
    "city": "Philadelphia, US",
    "focus": "Gene and cell therapy",
-   "source": "https://annualmeeting.asgct.org/about/future-annual-meetings"
+   "source": "https://annualmeeting.asgct.org/about/future-annual-meetings",
+   "key_dates_source": "https://annualmeeting.asgct.org/abstracts/submission-information",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Abstract Submission Information",
+   "key_dates": [
+    {
+     "when": "November 10, 2026",
+     "iso": "2026-11-10",
+     "kind": "submission_open",
+     "what": "Abstract submission site opens"
+    },
+    {
+     "when": "January 15, 2027, 11:59 PM ET",
+     "iso": "2027-01-15",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "March 1, 2027",
+     "iso": "2027-03-01",
+     "kind": "notify",
+     "what": "Abstract notifications sent"
+    },
+    {
+     "when": "March 15, 2027",
+     "iso": "2027-03-15",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission site opens"
+    },
+    {
+     "when": "March 29, 2027, 11:59 PM ET",
+     "iso": "2027-03-29",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission deadline"
+    },
+    {
+     "when": "April 5, 2027, 4:30 PM ET",
+     "iso": "2027-04-05",
+     "kind": "preview",
+     "what": "Abstracts media release date, ahead of the public embargo date"
+    },
+    {
+     "when": "April 19, 2027",
+     "iso": "2027-04-19",
+     "kind": "notify",
+     "what": "Late-breaking abstract notifications sent"
+    },
+    {
+     "when": "April 19, 2027, 4:30 PM ET",
+     "iso": "2027-04-19",
+     "kind": "release",
+     "what": "Abstracts available online (embargo date)"
+    },
+    {
+     "when": "April 26, 2027, 4:30 PM ET",
+     "iso": "2027-04-26",
+     "kind": "lba_release",
+     "what": "Late-breaking abstracts available online (embargo date)"
+    },
+    {
+     "when": "May 3-7, 2027",
+     "iso": "2027-05-03",
+     "kind": "meeting",
+     "what": "ASGCT 2027 Annual Meeting, Philadelphia, PA",
+     "source": "https://annualmeeting.asgct.org/about/future-annual-meetings",
+     "source_page": "Future Annual Meetings"
+    }
+   ]
   },
   {
    "code": "ESMO Breast",
