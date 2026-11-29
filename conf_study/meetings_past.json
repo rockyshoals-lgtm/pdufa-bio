@@ -685,6 +685,42 @@
    "city": "Chicago, US",
    "source": "https://ddw.org/rectal-cancer-is-striking-earlier-and-killing-faster/",
    "source_quote": "DDW is an in-person and online meeting from May 2-5, 2026"
+  },
+  {
+   "code": "MDA",
+   "name": "MDA Clinical & Scientific Conference",
+   "start": "2024-03-03",
+   "end": "2024-03-06",
+   "city": "Orlando, US",
+   "source": "https://www.mda.org/press-releases/registration-now-open-for-2024-mda-clinical-and-scientific-conference-to-showcase-cutting-edge-research-advancements-and-clinical-achievements-in-neuromuscular-disease",
+   "source_quote": "2024 MDA Clinical & Scientific Conference being held March 3-6, 2024, at the Hilton Orlando in Orlando, Florida."
+  },
+  {
+   "code": "MDA",
+   "name": "MDA Clinical & Scientific Conference",
+   "start": "2025-03-16",
+   "end": "2025-03-19",
+   "city": "Dallas, US",
+   "source": "https://www.mda.org/press-releases/2024/registration-now-open-for-the-2025-mda-clinical-and-scientific-conference-featuring-the-latest-innovations-in-neuromuscular-disease-research-and-care-with-global-leaders-march-16-19-in-dallas-tx",
+   "source_quote": "2025 MDA Clinical & Scientific Conference being held March 16-19, 2025, at the Hilton Anatole in Dallas, Texas."
+  },
+  {
+   "code": "MDA",
+   "name": "MDA Clinical & Scientific Conference",
+   "start": "2026-03-08",
+   "end": "2026-03-11",
+   "city": "Orlando, US",
+   "source": "https://mdaquest.org/everything-you-need-to-know-about-the-upcoming-2026-mda-clinical-scientific-conference/",
+   "source_quote": "Taking place March 8-11, 2026, at the Hilton Orlando in Orlando Florida"
+  },
+  {
+   "code": "ENA",
+   "name": "EORTC-NCI-AACR Symposium on Molecular Targets and Cancer Therapeutics",
+   "start": "2024-10-23",
+   "end": "2024-10-25",
+   "city": "Barcelona, ES",
+   "source": "https://www.eortc.org/event/36th-eortc-nci-aacr-symposium/",
+   "source_quote": "36th EORTC-NCI-AACR Symposium 23 October 2024 - 25 October 2024 Barcelona, Spain"
   }
  ]
 }

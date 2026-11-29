@@ -11,7 +11,9 @@ names ASCO and reports data (tickers already in a lead file left out; four OTC f
 dropped; six releases FMP filed under another company's symbol listed under the presenter's own Nasdaq ticker,
 checked against FMP's symbol search), and 11 Digestive Disease Week 2025/2026 presenters found the same way (FMP
 releases 2025-03-22..05-09 and 2026-03-21..05-08 with DDW in the headline; five symbols FMP filed wrongly corrected
-the same way). The lead files' own dates and prices are NOT used: its "anchor" was one calendar date per meeting edition
+the same way), and 16 MDA Clinical & Scientific Conference 2024-2026 and 2024 EORTC-NCI-AACR presenters found the same
+way (every FMP release 2024-01-21..03-09, 2025-02-02..03-22, 2026-01-25..03-14 and 2024-09-11..10-28; eleven symbols
+FMP filed wrongly corrected by name; Satellos left out, as FMP has no MSLE prices through April 2025). The lead files' own dates and prices are NOT used: its "anchor" was one calendar date per meeting edition
 (conf_registry.json), not the filing's, and some of those dates were weeks off the meeting (AACR 2022 as March 8; the
 meeting ran April 8-13). Each lead is only a pointer to look for the company's own release.
 
