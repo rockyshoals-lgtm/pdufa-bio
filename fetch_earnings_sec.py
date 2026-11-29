@@ -352,6 +352,30 @@ def ex991_of_index(idx_html):
     return None
 
 
+# Red team 2026-11-29: a 6-K's exhibit is read by its headline alone, never by the body's opening lines (Pharming's
+# "publishes 2024 Annual Report ... includes its full year 2024 financial results" read as 2024 results).
+P_LEAD6 = re.compile(r"^(?:\s*(?:EX-99\.?0?1|Exhibit\s+99\.?0?1|PRESS\s+RELEASE|Press\s+release|News\s+release|"
+                     r"Regulated\s+information|Inside\s+information|Ad\s+hoc\s+announcement)\b[\s:|.-]*)+", re.I)
+P_DATELINE = re.compile(r"\b(?:(?:January|February|March|April|May|June|July|August|September|October|November|"
+                        r"December)\s+\d{1,2},?\s+20\d\d|\d{1,2}\s+(?:January|February|March|April|May|June|July|"
+                        r"August|September|October|November|December)\s+20\d\d|20\d\d-\d\d-\d\d)\b|\s[-–—|]\s|"
+                        r"\b[A-Z][a-z]+,\s+(?:the\s+)?(?:Netherlands|Belgium|France|Switzerland|"
+                        r"Iceland|Israel|Denmark|Germany|Austria|Sweden|Ireland|Japan|China|Hong\s+Kong|United\s+Kingdom|UK)\b", re.I)
+P_NOT6 = re.compile(r"\bannual\s+report\b|\b20-F\b|\bcorrect(?:ion|ed|s)?\b|\brestat\w*|\bamend\w*|\brevised\b|"
+                    r"\bgeneral\s+meeting\b|\bAGM\b|\btransparency\b|\bshare\s+(?:buy-?back|repurchase)\b|"
+                    r"\binterim\s+management\s+statement\b|\bprospectus\b", re.I)
+
+
+def headline_6k(text):
+    """(headline, the headline with the next words) of the EX-99.1 release: its opening words, cut at the first
+    dateline, date or dash lead-in. The longer form is only for the rejection words (a headline cut inside 'Annual
+    Report')."""
+    t = P_LEAD6.sub("", (text or "")[:400]).strip()
+    m = P_DATELINE.search(t)
+    end = m.start() if m else 160
+    return t[:end].strip(" ,;:"), t[:end + 40]
+
+
 def read_6k(cik, acc, accepted):
     """(status, period, period key, where) for one 6-K: its EX-99.1 headline only."""
     idx = get(doc_url(cik, acc, f"{acc}-index.htm"))
@@ -359,7 +383,16 @@ def read_6k(cik, acc, accepted):
     if not name:
         return "no_item", None, None, "6-K"
     rel = get(doc_url(cik, acc, name))
-    r = exhibit_status(text_of(rel), accepted) if rel else None
+    return status_6k(text_of(rel) if rel else "", accepted)
+
+
+def status_6k(text, accepted):
+    """(status, period, period key, where) from a 6-K's EX-99.1 text: results only from a results headline naming one
+    fresh period, and never from an annual report, a 20-F, a correction, a restatement or an amendment."""
+    head, wider = headline_6k(text)
+    if not head or P_NOT6.search(wider):
+        return "not_results", None, None, "6-K"
+    r = exhibit_status(head, accepted)
     if r:
         return r + ("EX-99.1",)
     return "not_results", None, None, "6-K"

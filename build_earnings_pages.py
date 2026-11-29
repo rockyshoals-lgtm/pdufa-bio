@@ -279,6 +279,16 @@ def periods(rel):
                 # two 8-Ks claim one period, or one came before the day the company announced or days after it (a
                 # correction, not the release): none is used
                 p["results"] = None
+            elif form_of(r) == "6-K":
+                # Red team 2026-11-29. A 6-K names no item, so it stands in only on a day the company itself announced
+                # for this period; never when a second SEC row or any newswire results release covers the same period
+                # in other words (a first half against its second quarter, nine months against the third quarter).
+                keys = {k} | p["keys"]
+                n6 = sum(1 for x in rel if is_8k(x) and any(same_period(x.get("period_key"), y) for y in keys))
+                wired = any(x.get("kind") == "results" and not is_8k(x) and
+                            any(same_period(x.get("period_key"), y) for y in keys) for x in rel)
+                if not p["schedules"] or n6 > 1 or wired:
+                    p["results"] = None
     for p in out.values():
         if p["schedules"] and not p["results"]:
             s = p["schedules"][-1]

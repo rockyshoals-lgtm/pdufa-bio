@@ -247,14 +247,28 @@ def six_k_checks():
         f.append(f"6-K: EX-99.1 read from the index as {S.ex991_of_index(IDX_6K)!r}")
     if S.ex991_of_index(IDX_6K.replace("EX-99.1", "EX-99.3")) is not None:
         f.append("6-K: a filing with no EX-99.1 gave an exhibit")
-    rel = ("Exhibit 99.1 argenx Reports Third Quarter 2025 Financial Results and Provides Business Update "
-           "October 30, 2025, 7:00 AM CET")
-    if S.exhibit_status(rel, "2025-10-30 08:04") != ("results", "Third Quarter 2025", "2025Q3"):
-        f.append(f"6-K: argenx's Q3 2025 headline read as {S.exhibit_status(rel, '2025-10-30 08:04')}")
-    if S.exhibit_status("argenx to Report Third Quarter 2025 Financial Results on October 30", "2025-10-15 06:05"):
-        f.append("6-K: a notice of the report day was read as results")
-    if S.exhibit_status("Transparency notification received from BlackRock", "2025-10-03 16:32"):
-        f.append("6-K: a shareholding notice was read as results")
+    # (exhibit text as it opens, accepted, want): headline only; red team 2026-11-29 cases (company names real where
+    # the shape is theirs, wording shortened)
+    SIX = [
+        ("argenx Reports Third Quarter 2025 Financial Results and Provides Business Update October 30, 2025, 7:00 AM "
+         "CET Amsterdam, the Netherlands - argenx SE today announced", "2025-10-30 08:04", "2025Q3"),
+        ("Exhibit 99.1 PRESS RELEASE Regulated information Molecular Partners Reports Fourth Quarter and Full-Year 2023 "
+         "Financial Results Zurich-Schlieren, Switzerland, March 14, 2024", "2024-03-14 07:00", "2023Q4+FY"),
+        ("argenx to Report Third Quarter 2025 Financial Results on October 30", "2025-10-15 06:05", None),
+        ("Transparency notification received from BlackRock", "2025-10-03 16:32", None),
+        ("Pharming Group publishes 2024 Annual Report Leiden, The Netherlands, April 3, 2025: Pharming Group N.V. "
+         "published its Annual Report 2024, which includes its full year 2024 financial results", "2025-04-03 08:00",
+         None),
+        ("argenx files Annual Report on Form 20-F for full year 2024 financial results", "2025-03-01 08:00", None),
+        ("Company announces share buyback program Leiden, the Netherlands, May 2, 2025 - Results of the first "
+         "quarter 2025 were reported", "2025-05-02 08:00", None),
+        ("CORRECTION: argenx Reports Third Quarter 2025 Financial Results", "2025-10-31 08:00", None),
+        ("Alvotech Reports Restated Financial Results for First Six Months of 2025", "2025-09-01 08:00", None),
+    ]
+    for text, acc_et, want in SIX:
+        st, _, k, where = S.status_6k(text, acc_et)
+        if (st == "results" and k) != (want or False) or (want and (k != want or where != "EX-99.1")):
+            f.append(f"6-K: {text[:60]!r} read as {st} {k}, want {want}")
     # the time self-check: a 6-K six hours after the European release must not move the median
     wire = {"ZZZ": [("2025-10-30 02:00", "2025Q3")], "YYY": [("2025-10-29 16:05", "2025Q3")]}
     six = {"tickers": {"ZZZ": {"filings": {"a": {"form": "6-K", "accepted_et": "2025-10-30 08:04"}}},
@@ -282,6 +296,31 @@ def six_k_checks():
         f.append(f"6-K: argenx-shaped row not used or not marked 6-K: {r}")
     if T["XXX"]["P"]["2025Q3"]["results"]:
         f.append("6-K: a 6-K whose results were not read from its EX-99.1 was used")
+    # red team 2026-11-29: a 6-K never stands in without an announced day, beside newswire results for the same
+    # period in other words (H1 against Q2, nine months against Q3), or when two SEC rows claim it in other words
+    def six_row(acc, k, a):
+        return {acc: dict(F(acc, "results", k, a)[acc], form="6-K", items="", where="EX-99.1")}
+    wire2 = {"tickers": {
+        "NOD": {"name": "No Day SE", "releases": []},
+        "HHH": {"name": "Half SE", "releases": [R("results", "2025-07-31 07:00", "2025Q2")]},
+        "NNN": {"name": "Nine SE", "releases": [R("results", "2025-10-30 07:00", "2025Q3")]},
+        "TWO": {"name": "Two SE", "releases": [R("schedule", "2025-07-10 07:00", "2025Q2", report_date="2025-08-04")]}}}
+    sec2 = dict(sec, tickers={
+        "NOD": {"filings": six_row("0000000011-25-000001", "2025Q3", "2025-11-04 08:00")},
+        "HHH": {"filings": six_row("0000000012-25-000001", "2025H1", "2025-08-04 08:00")},
+        "NNN": {"filings": six_row("0000000013-25-000001", "20259M", "2025-11-04 08:00")},
+        "TWO": {"filings": {**six_row("0000000014-25-000001", "2025H1", "2025-08-04 08:00"),
+                            **six_row("0000000014-25-000002", "2025H1", "2025-08-06 08:00")}}})
+    json.dump(wire2, io.open(wp, "w", encoding="utf-8"))
+    json.dump(sec2, io.open(sp, "w", encoding="utf-8"))
+    _, T = B.load(wp, sp)
+    for tk, why in (("NOD", "with no announced day"), ("HHH", "beside a newswire Q2 release (as H1)"),
+                    ("NNN", "beside a newswire Q3 release (as nine months)"), ("TWO", "when two 6-Ks claim one half")):
+        used = [k for k, p in T.get(tk, {}).get("P", {}).items() if B.is_8k(p["results"])]
+        if used:
+            f.append(f"6-K: {tk} used {used} {why}")
+    if [k for k, p in T["HHH"]["P"].items() if p["results"]] != ["2025Q2"]:
+        f.append(f"6-K: HHH shows periods {sorted(T['HHH']['P'])}, want only the newswire 2025Q2")
     return f
 
 
