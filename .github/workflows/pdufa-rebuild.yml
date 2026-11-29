@@ -871,6 +871,9 @@ jobs:
 
       - name: "Conferences: rebuild the calendar and presenter lists"
         run: |
+          # 2026-11-29: /conferences/abstract-dates, every organiser key date still ahead in one list. Before the hub,
+          # which links it once it exists. tests/test_abstract_dates_page.py.
+          python build_abstract_dates.py
           python build_conferences.py
           # Red team 2026-08-16 2.2: /api/v1/conferences served 14 stale meetings while the
           # page showed 41 -- and /llms.txt points AI crawlers at the API. One selection,

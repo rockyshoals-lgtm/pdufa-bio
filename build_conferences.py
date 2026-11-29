@@ -404,6 +404,18 @@ def main():
             'not absence of presentations.</p>')
     if "PRESDISC" not in doc:
         doc = doc.replace(BEGIN, DISC + BEGIN, 1)
+    # 2026-11-29: the cross-meeting abstract calendar (build_abstract_dates.py) is linked from the hub, above the list.
+    AB, AE = "<!--ABSLINK:BEGIN-->", "<!--ABSLINK:END-->"
+    alink = ""
+    if os.path.exists(os.path.join(os.path.dirname(OUT), "abstract-dates", "index.html")):
+        alink = (f'{AB}<p style="font-size:14px;max-width:74ch"><a href="/conferences/abstract-dates" '
+                 'style="color:#6fb6ff;font-weight:700">Abstract deadlines and release dates</a>: every upcoming '
+                 'submission deadline, acceptance notice and abstract release for these meetings, in date order, from '
+                 f'each organiser\'s own page.</p>{AE}')
+    if AB in doc:
+        doc = re.sub(re.escape(AB) + ".*?" + re.escape(AE), lambda m: alink, doc, count=1, flags=re.S)
+    elif alink:
+        doc = doc.replace(BEGIN, alink + BEGIN, 1)
 
     doc = set_heading(doc, upcoming(data, today))
 
