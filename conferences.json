@@ -236,7 +236,60 @@
    "end": "2026-12-11",
    "city": "San Antonio, US",
    "focus": "Breast cancer",
-   "source": "https://www.sabcs.org/"
+   "source": "https://www.sabcs.org/",
+   "key_dates_source": "https://sabcs.org/abstracts/",
+   "key_dates_read": "2026-11-28",
+   "key_dates_page": "Abstracts",
+   "key_dates": [
+    {
+     "when": "May 1, 2026",
+     "iso": "2026-05-01",
+     "kind": "submission_open",
+     "what": "Call for abstracts opens"
+    },
+    {
+     "when": "July 13, 2026, 11:59 PM CT",
+     "iso": "2026-07-13",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "Early September 2026",
+     "iso": null,
+     "kind": "notify",
+     "what": "Abstract decision notifications"
+    },
+    {
+     "when": "September 30, 2026, 11:59 PM CT",
+     "iso": "2026-09-30",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission and edit period ends (it ran September 1-30)"
+    },
+    {
+     "when": "Mid October 2026",
+     "iso": null,
+     "kind": "notify",
+     "what": "Late-breaking abstract notifications"
+    },
+    {
+     "when": "October 30, 2026",
+     "iso": "2026-10-30",
+     "kind": "titles",
+     "what": "Abstract titles released online"
+    },
+    {
+     "when": "November 23, 2026",
+     "iso": "2026-11-23",
+     "kind": "release",
+     "what": "Full abstract text released online"
+    },
+    {
+     "when": "December 8-11, 2026",
+     "iso": "2026-12-08",
+     "kind": "meeting",
+     "what": "San Antonio Breast Cancer Symposium 2026, San Antonio"
+    }
+   ]
   },
   {
    "code": "ASH",
@@ -511,7 +564,42 @@
    "end": "2027-04-12",
    "city": "Houston, US",
    "focus": "Cardiovascular",
-   "source": "https://accscientificsession.acc.org/"
+   "source": "https://accscientificsession.acc.org/",
+   "key_dates_source": "https://accscientificsession.acc.org/Submit-Your-Science/Late-Breaking-Clinical-Trials",
+   "key_dates_read": "2026-11-28",
+   "key_dates_page": "Late-Breaking Clinical Trials",
+   "key_dates": [
+    {
+     "when": "August 25, 2026",
+     "iso": "2026-08-25",
+     "kind": "submission_open",
+     "what": "Abstracts and cases submission opens"
+    },
+    {
+     "when": "October 8, 2026, 1 p.m. ET",
+     "iso": "2026-10-08",
+     "kind": "submission_deadline",
+     "what": "Abstracts and cases submission closes"
+    },
+    {
+     "when": "October 20, 2026",
+     "iso": "2026-10-20",
+     "kind": "submission_open",
+     "what": "Late-breaking clinical trial submission opens"
+    },
+    {
+     "when": "December 1, 2026, 1 p.m. ET",
+     "iso": "2026-12-01",
+     "kind": "lba_deadline",
+     "what": "Late-breaking clinical trial submission closes"
+    },
+    {
+     "when": "April 10-12, 2027",
+     "iso": "2027-04-10",
+     "kind": "meeting",
+     "what": "ACC.27 together with the World Congress of Cardiology, Houston"
+    }
+   ]
   },
   {
    "code": "AAN",
@@ -577,7 +665,54 @@
    "end": "2027-05-18",
    "city": "Washington DC, US",
    "focus": "GI and hepatology",
-   "source": "https://ddw.org/"
+   "source": "https://ddw.org/",
+   "key_dates_source": "https://ddw.org/presenters/submit-an-abstract/",
+   "key_dates_read": "2026-11-28",
+   "key_dates_page": "Submit an Abstract",
+   "key_dates": [
+    {
+     "when": "October 22, 2026, 09:00 Eastern time",
+     "iso": "2026-10-22",
+     "kind": "submission_open",
+     "what": "Abstract submission opens"
+    },
+    {
+     "when": "December 2, 2026, 21:00 Eastern time",
+     "iso": "2026-12-02",
+     "kind": "submission_deadline",
+     "what": "Abstract submission closes"
+    },
+    {
+     "when": "February 9, 2027",
+     "iso": "2027-02-09",
+     "kind": "notify",
+     "what": "Abstract notifications sent to presenting authors"
+    },
+    {
+     "when": "March 10, 2027, 09:00 Eastern time",
+     "iso": "2027-03-10",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission opens"
+    },
+    {
+     "when": "March 17, 2027, 17:00 Eastern time",
+     "iso": "2027-03-17",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission closes"
+    },
+    {
+     "when": "March 31, 2027",
+     "iso": "2027-03-31",
+     "kind": "notify",
+     "what": "Late-breaking abstract notifications sent to presenting authors"
+    },
+    {
+     "when": "May 15-18, 2027",
+     "iso": "2027-05-15",
+     "kind": "meeting",
+     "what": "Digestive Disease Week 2027, Washington, D.C. and online"
+    }
+   ]
   },
   {
    "code": "AUA",
@@ -687,7 +822,68 @@
    "end": "2027-06-13",
    "city": "Barcelona, ES",
    "focus": "Haematology",
-   "source": "https://ehaweb.org/connect-network/eha2027-congress"
+   "source": "https://ehaweb.org/connect-network/eha2027-congress",
+   "key_dates_source": "https://ehaweb.org/connect-network/eha2027-congress/eha2027-abstract-submission",
+   "key_dates_read": "2026-11-28",
+   "key_dates_page": "EHA2027 abstract submission",
+   "key_dates": [
+    {
+     "when": "January 1, 2027",
+     "iso": "2027-01-01",
+     "kind": "submission_open",
+     "what": "Abstract submission opens"
+    },
+    {
+     "when": "March 1, 2027, 23:59 CET",
+     "iso": "2027-03-01",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "April 23, 2027",
+     "iso": "2027-04-23",
+     "kind": "notify",
+     "what": "Deadline for telling authors how their abstracts were allocated"
+    },
+    {
+     "when": "April 30, 2027",
+     "iso": "2027-04-30",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission opens"
+    },
+    {
+     "when": "May 6, 2027, 09:00 CEST",
+     "iso": "2027-05-06",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission deadline"
+    },
+    {
+     "when": "May 11, 2027, 15:30 CEST",
+     "iso": "2027-05-11",
+     "kind": "release",
+     "what": "Accepted abstracts available online"
+    },
+    {
+     "when": "May 21, 2027",
+     "iso": "2027-05-21",
+     "kind": "notify",
+     "what": "Deadline for telling authors how their late-breaking abstracts were allocated"
+    },
+    {
+     "when": "June 1, 2027, 15:30 CEST",
+     "iso": "2027-06-01",
+     "kind": "lba_release",
+     "what": "Accepted late-breaking abstracts available online"
+    },
+    {
+     "when": "June 10-13, 2027",
+     "iso": "2027-06-10",
+     "kind": "meeting",
+     "what": "EHA2027 Congress, Barcelona, Spain",
+     "source": "https://ehaweb.org/connect-network/eha2027-congress",
+     "source_page": "EHA2027 Congress"
+    }
+   ]
   },
   {
    "code": "EAN",
@@ -715,7 +911,66 @@
    "end": "2027-06-21",
    "city": "Washington DC, US",
    "focus": "Diabetes",
-   "source": "https://professional.diabetes.org/scientific-sessions"
+   "source": "https://professional.diabetes.org/scientific-sessions",
+   "key_dates_source": "https://professional.diabetes.org/scientific-sessions/abstracts",
+   "key_dates_read": "2026-11-28",
+   "key_dates_page": "Abstracts",
+   "key_dates": [
+    {
+     "when": "September 28, 2026",
+     "iso": "2026-09-28",
+     "kind": "submission_open",
+     "what": "Regular abstract submission opens"
+    },
+    {
+     "when": "January 5, 2027, 5:00 PM ET",
+     "iso": "2027-01-05",
+     "kind": "submission_deadline",
+     "what": "Regular abstract submission closes"
+    },
+    {
+     "when": "January 25, 2027",
+     "iso": "2027-01-25",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission opens"
+    },
+    {
+     "when": "March 8, 2027",
+     "iso": "2027-03-08",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission closes"
+    },
+    {
+     "when": "June 11, 2027",
+     "iso": "2027-06-11",
+     "kind": "preview",
+     "what": "Embargoed text of most abstracts available in the meeting app for planning (the embargo still applies)",
+     "source": "https://professional.diabetes.org/scientific-sessions/abstracts/embargo-policy",
+     "source_page": "Embargo Policy"
+    },
+    {
+     "when": "June 18, 2027, 10:30 AM ET",
+     "iso": "2027-06-18",
+     "kind": "embargo",
+     "what": "Embargo lifts for Published Only abstracts",
+     "source": "https://professional.diabetes.org/scientific-sessions/abstracts/embargo-policy",
+     "source_page": "Embargo Policy"
+    },
+    {
+     "when": "June 18, 2027, 6:30 PM ET",
+     "iso": "2027-06-18",
+     "kind": "release",
+     "what": "Embargo lifts for poster abstracts, including late-breaking posters; oral abstracts and symposia stay embargoed until their scheduled start",
+     "source": "https://professional.diabetes.org/scientific-sessions/abstracts/embargo-policy",
+     "source_page": "Embargo Policy"
+    },
+    {
+     "when": "June 18-21, 2027",
+     "iso": "2027-06-18",
+     "kind": "meeting",
+     "what": "2027 Scientific Sessions of the American Diabetes Association, Washington, D.C."
+    }
+   ]
   },
   {
    "code": "ISTH",

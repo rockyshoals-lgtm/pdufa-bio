@@ -2922,6 +2922,11 @@
    "permanent": true
   },
   {
+   "source": "/ticker/QNCX",
+   "destination": "/ticker/IRLA",
+   "permanent": true
+  },
+  {
    "source": "/drug/aceclidine-ophthalmic-solution",
    "destination": "/drug/vizz",
    "permanent": true
