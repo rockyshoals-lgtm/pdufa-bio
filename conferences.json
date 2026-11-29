@@ -536,7 +536,72 @@
    "end": "2027-03-23",
    "city": "San Francisco, US",
    "focus": "Dermatology",
-   "source": "https://www.aad.org/member/meetings/events/locations"
+   "source": "https://www.aad.org/member/meetings/events/locations",
+   "key_dates_source": "https://www.aad.org/member/meetings-education/am27/faculty/abstracts",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Abstract presentations",
+   "key_dates": [
+    {
+     "when": "June 10, 2026",
+     "iso": "2026-06-10",
+     "kind": "submission_open",
+     "what": "Poster Exhibit and Gross & Microscopic Symposium abstract submissions open"
+    },
+    {
+     "when": "September 2, 2026, 11:59 a.m. CST",
+     "iso": "2026-09-02",
+     "kind": "submission_deadline",
+     "what": "Poster Exhibit and Gross & Microscopic Symposium abstract submissions close"
+    },
+    {
+     "when": "November 16, 2026",
+     "iso": "2026-11-16",
+     "kind": "submission_open",
+     "what": "Late-Breaking Research abstract submissions open"
+    },
+    {
+     "when": "Late November 2026",
+     "iso": null,
+     "kind": "notify",
+     "what": "Poster Exhibit and Gross & Microscopic Symposium acceptance emails go to primary authors"
+    },
+    {
+     "when": "January 20, 2027, 11:59 a.m. CT",
+     "iso": "2027-01-20",
+     "kind": "lba_deadline",
+     "what": "Late-Breaking Research abstract submissions close"
+    },
+    {
+     "when": "End of February 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Late-Breaking Research acceptance emails go to primary authors"
+    },
+    {
+     "when": "1-2 weeks before the meeting",
+     "iso": null,
+     "kind": "titles",
+     "what": "Abstract titles, authors and presentation times post"
+    },
+    {
+     "when": "March 19, 2027",
+     "iso": "2027-03-19",
+     "kind": "release",
+     "what": "Full Poster Exhibit abstracts open in the AAD online poster portal at the start of the meeting"
+    },
+    {
+     "when": "March 20, 2027, 9:00 a.m. PT",
+     "iso": "2027-03-20",
+     "kind": "lba_release",
+     "what": "Full Late-Breaking Research abstracts are released as handouts when each late-breaking session starts, at 9:00 a.m. and 1:00 p.m. PT"
+    },
+    {
+     "when": "March 19-23, 2027",
+     "iso": "2027-03-19",
+     "kind": "meeting",
+     "what": "2027 AAD Annual Meeting, San Francisco"
+    }
+   ]
   },
   {
    "code": "AACR",
