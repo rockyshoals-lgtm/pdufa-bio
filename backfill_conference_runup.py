@@ -13,7 +13,10 @@ checked against FMP's symbol search), and 11 Digestive Disease Week 2025/2026 pr
 releases 2025-03-22..05-09 and 2026-03-21..05-08 with DDW in the headline; five symbols FMP filed wrongly corrected
 the same way), and 16 MDA Clinical & Scientific Conference 2024-2026 and 2024 EORTC-NCI-AACR presenters found the same
 way (every FMP release 2024-01-21..03-09, 2025-02-02..03-22, 2026-01-25..03-14 and 2024-09-11..10-28; eleven symbols
-FMP filed wrongly corrected by name; Satellos left out, as FMP has no MSLE prices through April 2025). The lead files' own dates and prices are NOT used: its "anchor" was one calendar date per meeting edition
+FMP filed wrongly corrected by name; Satellos left out, as FMP has no MSLE prices through April 2025), and 19 Pediatric Endocrine Society and Society for Investigative Dermatology
+2024-2026 presenters found from FMP releases with the meeting in the headline, most inside each edition's window (two
+FibroBiologics releases a week after SID 2025 and 2026 are kept as pointers only);
+symbols FMP filed under SID, a steel company, and SLIM, an ETF, corrected by name). The lead files' own dates and prices are NOT used: its "anchor" was one calendar date per meeting edition
 (conf_registry.json), not the filing's, and some of those dates were weeks off the meeting (AACR 2022 as March 8; the
 meeting ran April 8-13). Each lead is only a pointer to look for the company's own release.
 

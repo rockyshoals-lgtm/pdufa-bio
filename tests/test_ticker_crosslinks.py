@@ -64,10 +64,20 @@ def main():
     plants = []
     if with_e:
         t = with_e[0]; d = dict(docs); d[t] = X.BLOCK.sub("", d[t]); plants.append(("block dropped", d))
-        d = dict(docs); d[t] = re.sub(r'(<span class="t">)[A-Z][a-z]{2} \d', r"\g<1>Jan 9", d[t], count=1)
+        # Swap the month of the block's first dated row, inside the block itself: the hub's own FDA decision rows use
+        # the same <span class="t"> and often come first (run 630: half the hubs), so a page-wide edit could miss the
+        # block. Jan->Feb, else ->Jan, so the plant always changes the text (run 629).
+        def alter(blk):
+            return re.sub(r'(<span class="t">)([A-Z][a-z]{2})( \d)',
+                          lambda m: m.group(1) + ("Feb" if m.group(2) == "Jan" else "Jan") + m.group(3), blk, count=1)
+        d = dict(docs)
+        d[t] = X.BLOCK.sub(lambda m: alter(m.group(0)), d[t], count=1)
         plants.append(("date altered", d))
     if with_d:
-        t = with_d[0]; d = dict(docs); d[t] = d[t].replace('</h2><a class="row"', '</h2>', 1)
+        # Inside the block: the hub's FDA decision history also opens with '</h2><a class="row"'.
+        t = with_d[0]; d = dict(docs)
+        d[t] = X.BLOCK.sub(lambda m: re.sub(r'(<h2 id="devices">[^<]*</h2>)<a class="row"[^>]*>.*?</a>', r"\1",
+                                            m.group(0), count=1, flags=re.S), d[t], count=1)
         plants.append(("device row dropped", d))
     if empty:
         t = empty[0]; d = dict(docs); d[t] = d[t].replace(X.ANCHORS[2], X.B + '<h2 id="earnings">x</h2>' + X.END + X.ANCHORS[2], 1)

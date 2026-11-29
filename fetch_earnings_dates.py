@@ -56,7 +56,7 @@ UA = {"User-Agent": "pdufa.bio-research-script/1.0"}
 FROM = "2024-01-01"
 # Bump when the parse rules change: every ticker is then re-read from FROM (90 a run); its old rows stay until its
 # full read replaces them.
-PARSER_VERSION = 7                 # 6: "<ordinal> Quarter (and Nine Months) Ended <date>", "Reports Unaudited ...", "Biologics"; 7: day-of releases
+PARSER_VERSION = 8                 # 6: "<ordinal> Quarter (and Nine Months) Ended <date>", "Reports Unaudited ...", "Biologics"; 7: day-of releases; 8: "First Nine/Six Months of", a results day moved inside another release's text
 #                                   (see promote_day_releases) and headline brands (SAB BIO, EyePoint Pharmaceuticals)
 
 MONTHS = {m: i + 1 for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
@@ -85,6 +85,9 @@ P_Q_ENDED = re.compile(r"\b(?:(first|second|third|fourth|1st|2nd|3rd|4th)[\s-]+)
                        r"[\s-]+)?quarter(?:\s+(?:and|&)\s+(?:(six|nine|twelve)[\s-]+months|((?:full|fiscal)\s+)?year))?"
                        r"[\s-]+ended\s+(january|february|march|april|may|june|july|august|september|october|november|"
                        r"december)\s+(\d{1,2}),?\s+(20\d\d)\b", re.I)
+# "First Nine Months of 2025", "First Six Months of 2024", "first nine months of the year ended September 30, 2025"
+P_FIRST_MONTHS = re.compile(r"\bfirst\s+(six|nine)[\s-]+months\s+(?:of\s+)?(?:the\s+)?(fiscal\s+)?(?:year\s+)?"
+                            r"(?:ended\s+(june|september)\s+30,?\s+)?(20\d\d)\b", re.I)
 P_HALF = re.compile(r"\b(first|second)[\s-]+half(?:[\s-]+(?:of\s+)?(?:year\s+)?(20\d\d))?\b|\b(H[12])\s*(20\d\d)\b", re.I)
 
 RESULTS_WORD = re.compile(r"\b(financial results|results|earnings)\b", re.I)
@@ -166,6 +169,19 @@ def period_of(text, published=None):
     m = P_Q_ENDED.search(t)
     if m and _q_ended_key(m, pub_y):
         return m.group(0), _q_ended_key(m, pub_y)
+    # "Results for the First Nine Months of 2025", "Second Quarter and First Six Months of 2024", "financial results for
+    # the first nine months of the year ended September 30, 2025" (Alvotech reports half-years and nine months, not
+    # quarters). Read before 'year ended <date>' below, which took that last wording for a fiscal year (2026-11-29:
+    # /earnings showed Alvotech's nine-month announcement as 'fiscal year 2025', passed with no results).
+    m = P_FIRST_MONTHS.search(t)
+    if m and not P_QUARTER.search(t) and not P_QN.search(t):
+        # a named quarter wins ('Third Quarter and First Nine Months of 2025' is the quarter): only a release that names
+        # no quarter at all is read as the half or the nine months
+        n, fiscal, end, y = m.group(1).lower(), m.group(2), (m.group(3) or "").lower(), m.group(4)
+        want = {"six": "june", "nine": "september"}[n]
+        if not fiscal and int(y) <= pub_y and (not end or end.startswith(want)):
+            return m.group(0), f"{y}{'H1' if n == 'six' else '9M'}"
+        return m.group(0), None
     # "Financial Results for the Three Months Ended September 30, 2026" (no quarter named): the period that ends on the
     # printed day, only when that day ends a calendar quarter
     m = P_MONTHS_ENDED.search(t)
@@ -212,6 +228,12 @@ def period_of(text, published=None):
             full = full or (q == 4 and bool(re.match(r"\s*(and|&)\s+(full|year[\s-]+end)", tail, re.I)))
             return m.group(0) + tail[:y2.end()], (f"FY{y2.group(2)}Q{q}" if fy else f"{y2.group(2)}Q{q}") + \
                 ("+FY" if full else "")
+        # "Third Quarter and First Nine Months of 2025", "Second Quarter and First Six Months of 2024": the quarter, with
+        # the year printed after its year to date (only the quarter that ends the same day)
+        y4 = re.match(r"\s*(?:and|&)\s+(?:the\s+)?first\s+(six|nine)[\s-]+months\s+(?:of\s+)?(20\d\d)\b",
+                      t[m.end():m.end() + 50], re.I)
+        if y4 and int(y4.group(2)) <= pub_y and {"six": 2, "nine": 3}[y4.group(1).lower()] == q:
+            return m.group(0) + t[m.end():m.end() + y4.end()], f"{y4.group(2)}Q{q}"
         # "Third Quarter Financial Results for 2026": the year printed after the results words
         tail = t[m.end():m.end() + 50]
         y3 = re.match(r"\s+(?:financial\s+)?(?:results|earnings)\s+(?:for\s+)?(?:the\s+)?(fiscal\s+(?:year\s+)?)?(20\d\d)\b"
@@ -278,6 +300,9 @@ def period_end(key):
     m = re.fullmatch(r"(20\d\d)H([12])", key or "")
     if m:
         return dt.date(int(m.group(1)), 6, 30) if m.group(2) == "1" else dt.date(int(m.group(1)), 12, 31)
+    m = re.fullmatch(r"(20\d\d)9M", key or "")
+    if m:
+        return dt.date(int(m.group(1)), 9, 30)       # the first nine months: January 1 to September 30
     m = re.fullmatch(r"(20\d\d)FY", key or "")
     if m:
         return dt.date(int(m.group(1)), 12, 31)
@@ -580,6 +605,13 @@ def parse_item(tk, name, it):
         row.update(kind="schedule", period=p, period_key=k, report_date=d.isoformat(), timing=tm, timing_words=words,
                    call_time=call_time(text))
         return row
+    rs = None if NOISE.search(title) else text_reschedule(text, pub)
+    if rs:
+        p, k, d, after = rs
+        tm, words = timing_of(after)
+        row.update(kind="schedule", period=p, period_key=k, report_date=d.isoformat(), timing=tm, timing_words=words,
+                   call_time=call_time(after), rescheduled_in_text=True)
+        return row
     keys = day_keys(title, pub)
     if keys and is_day_release(title):
         row.update(kind="dayof", period=period_of(title, pub)[0] or "", day_keys=sorted(keys))
@@ -632,6 +664,49 @@ def _key_forms(k):
     """A calendar fourth quarter, the fourth quarter with its year and the calendar year are one release."""
     m = re.fullmatch(r"(20\d\d)(?:Q4(?:\+FY)?|FY)", k or "")
     return {f"{m.group(1)}Q4", f"{m.group(1)}FY"} if m else {k}
+
+
+# "Capricor Therapeutics Announces Type A Meeting Scheduled with U.S. FDA", whose text opens "- Second Quarter 2025
+# Financial Results and Corporate Update Rescheduled to Monday, August 11, 2025, at 4:30 p.m. ET -": a company moves its
+# results day inside a release about something else. 2026-11-29: /earnings kept Capricor's August 13 day as passed with
+# no results, though the company had moved it to August 11 and furnished its 8-K that day.
+RESCHED_TO = re.compile(r"\b(?:re-?scheduled|moved)\s+(?:to|for)\s+", re.I)
+# the moved thing is the results themselves: the clause ends on the results words, with at most 'and corporate update'
+# and 'conference call / webcast / release' after them, then the verb ('Results ... Rescheduled to', 'earnings call has
+# been moved to'). 'the PDUFA date was moved to', 'results on August 5 and moved to the Nasdaq' and 'results, originally
+# scheduled for August 6, have been rescheduled to a later date' do not end that way (red team 2026-11-29)
+RESCHED_SUBJ = re.compile(r"\b(?:financial\s+)?(?:results|earnings)(?:\s+(?:and|&)\s+(?:corporate|business)\s+update)?"
+                          r"(?:\s+(?:conference\s+call|call|webcast|release|announcement))?"
+                          r"(?:\s+(?:has|have)\s+been|\s+(?:was|were|is|are|will\s+be))?\s*$", re.I)
+RESCHED_NOT = re.compile(r"\b(meeting|trial|study|data|presentation|readout|top-?line|abstract|symposium|phase|clinical|"
+                         r"interim|pdufa|fda|conference(?!\s+call)|investor)\b", re.I)
+# the new day comes straight after 'to': 'Rescheduled to Monday, August 11, 2025', 'moved to November 12, 2025'
+RESCHED_DAY = re.compile(r"^(?:(?:mon|tues|wednes|thurs|fri|satur|sun)day,?\s+)?(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|"
+                         r"nov|dec)[a-z]*\.?\s+\d{1,2}\b", re.I)
+
+
+def text_reschedule(text, pub):
+    """(printed period, key, new report day, the words after it) when the opening of a release's text says one
+    period's results were moved to a new day, else None. The clause must name the period and the results, with no
+    meeting, trial or data words, and the day must fall after the release, within 75 days, after the period ended."""
+    t = clean(text)[:700]
+    for m in RESCHED_TO.finditer(t):
+        seg = re.split(r"\s[\u2013\u2014-]\s|[.;:\u2022|]\s|\(", t[max(0, m.start() - 140):m.start()])[-1]
+        if not RESCHED_SUBJ.search(seg) or RESCHED_NOT.search(seg):
+            continue
+        p, k = period_of(seg, pub)
+        if not k:
+            continue
+        after = t[m.end():m.end() + 80]
+        dm = RESCHED_DAY.match(after)
+        d = find_date(after[:dm.end() + 8], pub.date()) if dm else None
+        if not d or d < pub.date() or (d - pub.date()).days > 75:
+            continue
+        end = period_end(k)
+        if end and end >= d:
+            continue
+        return p, k, d, after
+    return None
 
 
 def promote_day_releases(releases):
