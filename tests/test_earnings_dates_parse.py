@@ -186,6 +186,33 @@ CASES = [
      {"publishedDate": "2026-10-26 16:30:00", "title": "Sarepta Therapeutics to Present at Upcoming Investor "
       "Conferences", "text": "Sarepta Therapeutics, Inc. (NASDAQ:SRPT) ... will participate in the following upcoming "
       "investor conferences on Nov. 9, 2026", "url": "n7"}, None),
+    # real, 2026-11-29 (FMP press-release feed): Alvotech reports half-years and nine months, and its nine-month
+    # announcement says "the first nine months of the year ended September 30, 2025", which was read as fiscal 2025
+    ("ALVO", "Alvotech",
+     {"publishedDate": "2025-11-04 16:01:00", "title": "Alvotech Announces Webcast on November 13, 2025 to Report "
+      "Financial Results for the First Nine Months of 2025 and Provide a Business Update", "text": "REYKJAVIK, "
+      "Iceland, Nov. 04, 2025 (GLOBE NEWSWIRE) -- Alvotech (NASDAQ: ALVO), a global biotech company specialized in the "
+      "development and manufacture of biosimilar medicines for patients worldwide, announced today that it will release "
+      "financial results for the first nine months of the year ended September 30, 2025, after U.S. markets close on "
+      "Wednesday, November 12, 2025. Alvotech will also conduct a conference call to present the financial results on "
+      "Thursday November 13, 2025, at 8:00 am EST", "url": "u-alvo-9s"},
+     {"kind": "schedule", "period_key": "20259M", "report_date": "2025-11-12", "timing": "after_close"}),
+    ("ALVO", "Alvotech",
+     {"publishedDate": "2025-11-12 16:40:00", "title": "Alvotech Reports Results for the First Nine Months of 2025 and "
+      "Provides a Business Update", "text": "Alvotech (NASDAQ: ALVO)", "url": "u-alvo-9r"},
+     {"kind": "results", "period_key": "20259M", "published_et": "2025-11-12 16:40"}),
+    ("ALVO", "Alvotech",
+     {"publishedDate": "2025-08-13 16:15:00", "title": "Alvotech Reports Results for the First Six Months of 2025 and "
+      "Provides a Business Update", "text": "Alvotech (NASDAQ: ALVO)", "url": "u-alvo-6r"},
+     {"kind": "results", "period_key": "2025H1"}),
+    # real, 2026-11-29: Capricor moved its results day inside a release about an FDA meeting (its text, as FMP carried
+    # it, opens with the move); the August 13 day it had announced showed as passed with no results
+    ("CAPR", "Capricor Therapeutics Inc.",
+     {"publishedDate": "2025-08-08 08:30:00", "title": "Capricor Therapeutics Announces Type A Meeting Scheduled with "
+      "U.S. FDA", "text": "\u2013 Second Quarter 2025 Financial Results and Corporate Update Rescheduled to Monday, "
+      "August 11, 2025, at 4:30 p.m. ET \u2013 \u2013 Second Quarter 2025 Financial Results and Corporate Update "
+      "Rescheduled to Monday, August 11, 2025, at 4:30 p.m. ET \u2013", "url": "u-capr-mv"},
+     {"kind": "schedule", "period_key": "2025Q2", "report_date": "2025-08-11"}),
 ]
 
 
@@ -193,6 +220,39 @@ CASES = [
 # Companies are tracked tickers; the texts are not claims about real events.
 V, VN = "VKTX", "Viking Therapeutics, Inc."
 CONSTRUCTED = [
+    # red team 2026-11-29: a moved day counts only for a period's results, never a meeting's or a data release's
+    # (August 10, 2026 is a Monday, so each date reads; red team round 2 found the first wording proved nothing)
+    (V, VN, {"publishedDate": "2026-08-08 08:30:00", "title": "Viking Therapeutics Announces Type A Meeting with FDA",
+     "text": "- Second Quarter 2026 Topline Data Results Presentation Rescheduled to Monday, August 10, 2026 -", "url":
+     "r1"}, None),
+    (V, VN, {"publishedDate": "2026-08-08 08:30:00", "title": "Viking Therapeutics Provides Corporate Update", "text":
+     "- Second Quarter 2026 Results Annual Meeting Rescheduled to Monday, August 10, 2026 -", "url": "r2"}, None),
+    (V, VN, {"publishedDate": "2026-08-01 08:00:00", "title": "Viking Therapeutics Provides Corporate Update", "text":
+     "- Second Quarter 2026 Phase 2 Results Webcast Rescheduled to Monday, August 10, 2026 -", "url": "r6"}, None),
+    (V, VN, {"publishedDate": "2026-01-10 08:00:00", "title": "Viking Therapeutics Provides Regulatory Update", "text":
+     "Following positive Phase 3 results announced in the fourth quarter of 2025, the PDUFA target action date was "
+     "moved to March 15, 2026.", "url": "r7"}, None),
+    (V, VN, {"publishedDate": "2026-08-01 08:00:00", "title": "Viking Therapeutics Provides Corporate Update", "text":
+     "Viking's second quarter 2026 financial results, originally scheduled for August 6, 2026, have been rescheduled "
+     "to a later date. The company's FDA meeting is on August 11, 2026.", "url": "r8"}, None),
+    (V, VN, {"publishedDate": "2026-08-06 08:00:00", "title": "Viking Therapeutics Provides Corporate Update", "text":
+     "Viking reported second quarter 2026 financial results on August 5 and moved to the Nasdaq Global Select Market "
+     "effective August 20, 2026.", "url": "r9"}, None),
+    (V, VN, {"publishedDate": "2026-08-01 08:00:00", "title": "Viking Therapeutics to Present at Upcoming Conference",
+     "text": "Viking will discuss second quarter 2026 results at the conference, which was rescheduled to September 9, "
+     "2026.", "url": "r10"}, None),
+    (V, VN, {"publishedDate": "2026-08-01 08:00:00", "title": "Viking Therapeutics Provides Corporate Update", "text":
+     "Its second quarter 2026 earnings call has been moved to August 10, 2026 at 4:30 p.m. ET.", "url": "r11"},
+     {"kind": "schedule", "period_key": "2026Q2", "report_date": "2026-08-10"}),
+    (V, VN, {"publishedDate": "2025-11-05 16:01:00", "title": "Viking Therapeutics Reports Third Quarter and First Nine "
+     "Months of 2025 Financial Results", "text": "Viking Therapeutics, Inc. (NASDAQ: VKTX)", "url": "r12"},
+     {"kind": "results", "period_key": "2025Q3"}),
+    (V, VN, {"publishedDate": "2026-08-08 08:30:00", "title": "Viking Therapeutics Provides Corporate Update", "text":
+     "- Second Quarter 2026 Financial Results Rescheduled to Monday, August 11, 2025 -", "url": "r3"}, None),
+    (V, VN, {"publishedDate": "2026-06-20 08:30:00", "title": "Viking Therapeutics Provides Corporate Update", "text":
+     "- Second Quarter 2026 Financial Results Rescheduled to Monday, June 29, 2026 -", "url": "r4"}, None),
+    (V, VN, {"publishedDate": "2026-11-12 16:40:00", "title": "Viking Therapeutics Reports Results for the First Nine "
+     "Months of Fiscal 2026", "text": "Viking Therapeutics, Inc. (NASDAQ: VKTX)", "url": "r5"}, None),
     # red team round 2: year-to-date headlines read as the quarter that ends on the day, never as the half or year
     ("AMPH", "Amphastar Pharmaceuticals, Inc.", {"publishedDate": "2026-08-06 16:10:00", "title": "Amphastar Pharmaceuticals Reports Financial Results for the Three and Six Months Ended June 30, 2026", "text": "Amphastar Pharmaceuticals, Inc. (NASDAQ: AMPH) reported results.", "url": "m1"},
      {"kind": "results", "period_key": "2026Q2"}),
@@ -313,12 +373,82 @@ CONSTRUCTED = [
 ]
 
 
+# Day-of releases (2026-11-29, parser v7). Each case: ticker, name, the company's own schedule release (FMP item), the
+# release on the day (FMP item), the period key it must be filed under (None: dropped). Real releases as FMP's
+# press-release feed carried them, read 2026-11-29 through the FMP connector; the constructed ones move one fact.
+def _it(d, t, u, x=""):
+    return {"publishedDate": d, "title": t, "text": x, "url": u}
+
+
+CRIS_S = _it("2026-11-05 16:38:00", "Curis to Report Third Quarter 2026 Financial and Operating Results and Host "
+             "Conference Call and Webcast on November 12, 2026", "d-cris-s", "LEXINGTON, Mass., Nov. 5, 2026 /PRNewswire/ "
+             "-- Curis, Inc. (NASDAQ: CRIS) ... today announced that the Company will report its third quarter 2026 "
+             "financial and operating results on Thursday, November 12, 2026, at 4:00 p.m.")
+CRIS_D = _it("2026-11-12 16:01:00", "Curis Provides Third Quarter 2026 Business Update", "d-cris-d",
+             "Management to host conference call and webcast today at 4:30 p.m. ET LEXINGTON, Mass.")
+RXRX_S = _it("2026-07-29 08:30:00", "Recursion to Report Second Quarter 2026 Business Updates and Financial Results on "
+             "August 5, 2026", "d-rxrx-s", "SALT LAKE CITY (NASDAQ: RXRX)")
+RXRX_D = _it("2026-08-05 06:30:00", "Recursion Reports Second Quarter Financial Results; Genentech Options First "
+             "Neuroscience Target into Early Discovery", "d-rxrx-d", "(NASDAQ: RXRX)")
+SABS_S = _it("2026-10-29 08:30:00", "SAB BIO to Host Third Quarter 2026 Financial Results Conference Call and Webcast on "
+             "November 5, 2026", "d-sabs-s", "SAB BIO (NASDAQ: SABS) will host a conference call on November 5, 2026")
+SABS_D = _it("2026-11-05 07:30:00", "SAB BIO Reports Q3 2026 Financial Results and Provides Business Highlights",
+             "d-sabs-d", "Adult and adolescent cohorts fully enrolled in registrational SAFEGUARD study of SAB-142")
+HALO_S = _it("2026-02-03 16:01:00", "Halozyme to Report Fourth Quarter and Full Year 2025 Financial Results on "
+             "February 17, 2026", "d-halo-s", "(NASDAQ: HALO)")
+HALO_D = _it("2026-02-17 16:01:00", "HALOZYME REPORTS FULL YEAR 2025 RECORD REVENUE OF $1.4 BILLION AND REITERATES STRONG "
+             "2026 FINANCIAL GUIDANCE", "d-halo-d", "(NASDAQ: HALO)")
+BSEM_S = _it("2025-04-07 16:05:00", "BioStem Technologies to Report Fourth Quarter 2024 Financial Results on April 14, "
+             "2025", "d-bsem-s", "(OTC: BSEM)")
+BSEM_P = _it("2025-04-14 16:14:00", "BioStem Technologies Reports Record Preliminary Fourth-Quarter Net Revenue of $102.9 "
+             "Million and Preliminary Full-Year 2024 Net Revenue", "d-bsem-p", "(OTC: BSEM)")
+DAY_OF = [
+    ("CRIS", "Curis Inc", [CRIS_S, CRIS_D], "2026Q3"),
+    ("RXRX", "Recursion Pharmaceuticals, Inc.", [RXRX_S, RXRX_D], "2026Q2"),
+    ("SABS", "SAB Biotherapeutics, Inc.", [SABS_S, SABS_D], "2026Q3"),     # the brand: a plain results row
+    ("HALO", "Halozyme Therapeutics Inc.", [HALO_S, HALO_D], "2025Q4+FY"),
+    # constructed: the release a day after the announced day is not placed
+    ("CRIS", "Curis Inc", [CRIS_S, dict(CRIS_D, publishedDate="2026-11-13 08:00:00")], None),
+    # constructed: no schedule for that day at all
+    ("CRIS", "Curis Inc", [CRIS_D], None),
+    # constructed: the update names another quarter than the one announced for that day
+    ("CRIS", "Curis Inc", [CRIS_S, dict(CRIS_D, title="Curis Provides Second Quarter 2026 Business Update")], None),
+    # constructed: a pipeline update on the announced day is not the results
+    ("CRIS", "Curis Inc", [CRIS_S, dict(CRIS_D, title="Curis Provides Third Quarter 2026 Pipeline Update")], None),
+    # constructed: guidance on the announced day is not the results
+    ("CRIS", "Curis Inc", [CRIS_S, dict(CRIS_D, title="Curis Announces Third Quarter 2026 Revenue Guidance Update")], None),
+    # real: preliminary figures on the announced day are not the results
+    ("BSEM", "BioStem Technologies, Inc.", [BSEM_S, BSEM_P], None),
+]
+
+
+def day_of_checks():
+    fails = []
+    for tk, name, its, want in DAY_OF:
+        rows = sorted([r for r in (E.parse_item(tk, name, it) for it in its) if r], key=lambda r: r["published_et"])
+        out = E.promote_day_releases(rows)
+        res = [r for r in out if r["kind"] == "results"]
+        if any(r["kind"] == "dayof" for r in out):
+            fails.append(f"{tk} day-of: a day-of row survived promotion")
+        got = res[0]["period_key"] if res else None
+        if got != want:
+            fails.append(f"{tk} day-of {its[-1]['title'][:50]!r}: filed under {got!r}, expected {want!r}")
+        if res and rows[-1]["kind"] == "dayof" and not res[0].get("day_of"):
+            fails.append(f"{tk} day-of: promoted row keeps no link to its schedule")
+    # a period that already has a results release keeps it; the day-of row is dropped
+    rows = [E.parse_item("CRIS", "Curis Inc", CRIS_S), E.parse_item("CRIS", "Curis Inc", CRIS_D),
+            {"kind": "results", "period_key": "2026Q3", "published_et": "2026-11-12 16:00", "url": "x", "title": "t"}]
+    if sum(r["kind"] == "results" for r in E.promote_day_releases(rows)) != 1:
+        fails.append("CRIS day-of: a period with a results release got a second one")
+    return fails
+
+
 def main():
     fails = []
     for tk, name, item, want in CASES + CONSTRUCTED:
         got = E.parse_item(tk, name, item)
         if want is None:
-            if got is not None:
+            if got is not None and got.get("kind") != "dayof":   # a day-of row is never shown by itself
                 fails.append(f"{tk} {item['title'][:60]!r}: expected no row, got {got.get('kind')}")
             continue
         if got is None:
@@ -327,10 +457,12 @@ def main():
         for k, v in want.items():
             if got.get(k) != v:
                 fails.append(f"{tk} {item['title'][:60]!r}: {k}={got.get(k)!r}, expected {v!r}")
+    fails += day_of_checks()
     if fails:
         print("FAIL test_earnings_dates_parse:\n  " + "\n  ".join(fails))
         return 1
-    print(f"ok test_earnings_dates_parse: {len(CASES)} real releases and {len(CONSTRUCTED)} constructed variants parsed as expected")
+    print(f"ok test_earnings_dates_parse: {len(CASES)} real releases and {len(CONSTRUCTED)} constructed variants parsed as expected; "
+          f"{len(DAY_OF)} day-of cases")
     return cache_checks()
     return 0
 

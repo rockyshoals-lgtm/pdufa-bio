@@ -1,6 +1,6 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 19,
+ "consecutive_held_runs": 21,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
   {
@@ -33,9 +33,9 @@
   },
   {
    "source": "drug_pages",
-   "row_id": "drug:escmid-global",
-   "key": "escmid-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
-   "text": "/drug/escmid-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
+   "row_id": "drug:ov329-global",
+   "key": "ov329-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
+   "text": "/drug/ov329-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
    "first_seen": "2026-11-27T06:08:08Z"
   },
   {
@@ -47,9 +47,9 @@
   },
   {
    "source": "drug_pages",
-   "row_id": "drug:ov329-global",
-   "key": "ov329-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
-   "text": "/drug/ov329-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
+   "row_id": "drug:escmid-global",
+   "key": "escmid-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
+   "text": "/drug/escmid-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
    "first_seen": "2026-11-27T06:08:08Z"
   },
   {
@@ -68,17 +68,17 @@
   },
   {
    "source": "drug_pages",
-   "row_id": "drug:sonesitatug-vedotin",
-   "key": "sonesitatug-vedotin|fda-oncology-notifications",
-   "text": "/drug/sonesitatug-vedotin fda-oncology-notifications 'vedotin' appears with approval language",
-   "first_seen": "2026-11-27T08:26:54Z"
-  },
-  {
-   "source": "drug_pages",
    "row_id": "drug:abs-201-headline",
    "key": "abs-201-headline|fda-oncology-notifications",
    "text": "/drug/abs-201-headline fda-oncology-notifications 'headline' appears with approval language",
    "first_seen": "2026-11-27T06:08:08Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:sonesitatug-vedotin",
+   "key": "sonesitatug-vedotin|fda-oncology-notifications",
+   "text": "/drug/sonesitatug-vedotin fda-oncology-notifications 'vedotin' appears with approval language",
+   "first_seen": "2026-11-27T08:26:54Z"
   },
   {
    "source": "drug_pages",
@@ -100,6 +100,13 @@
    "key": "phenylephrine-hydrochloride|openfda:20261116",
    "text": "/drug/phenylephrine-hydrochloride openfda:20261116 AP 20261116 (ORIG-1, class TYPE 5)",
    "first_seen": "2026-11-27T06:08:08Z"
+  },
+  {
+   "source": "edgar_8k",
+   "row_id": "pdufa_insm_2027-01-28",
+   "key": "pdufa_insm_2027-01-28|0001140361-26-045364",
+   "text": "8-K 2026-11-24 [ARIKAYCE] ARIKAYCE was approved by FDA using the limited population pathway. https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/ef20086426_ex99-1.htm",
+   "first_seen": "2026-11-29T21:20:14Z"
   }
  ],
  "issued_keys": [
@@ -135,6 +142,7 @@
   "drug_pages|venglustat|fda-press:fda-approves-first-drug-treat-neurological-symptoms-type-3-g",
   "drug_pages|vidofludimus-calcium|openfda:20261019",
   "drugs_at_fda|MRK|2026-10-14",
+  "edgar_8k|pdufa_insm_2027-01-28|0001140361-26-045364",
   "edgar_8k|pdufa_nuvl_2026-11-27|0001654954-26-009181",
   "edgar_8k|pdufa_nvcr_2026-11-15|0001645113-26-000081",
   "edgar_8k|pdufa_nvcr_2026-11-15|0001645113-26-000085",

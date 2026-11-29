@@ -97,6 +97,10 @@ ALIASES = {
     "AES": ["American Epilepsy Society"],
     "ADPD": ["AD/PD"],
     "DDW": ["Digestive Disease Week"],
+    "MDA": ["Muscular Dystrophy Association", "MDA Clinical & Scientific Conference",
+            "MDA Clinical and Scientific Conference", "MDA Conference"],   # bare MDA is also MDA Space, Missile Defense
+    "PES": ["Pediatric Endocrine Society", "PES Annual Meeting"],
+    "SID": ["Society for Investigative Dermatology", "Society of Investigative Dermatology", "SID Annual Meeting"],
 }
 # Name shapes with an edition number in the middle ("American Diabetes Association's 86th Scientific Sessions").
 RX_ALIASES = {
@@ -109,7 +113,7 @@ RX_ALIASES = {
 # Codes too short or too common to trust bare in a headline: they count only through an alias or as code + year
 # ("ASH 2026", "AHA 2026"), which is how most companies print them.
 NO_BARE = {"ESC", "ADA", "AHA", "ACR", "ASH", "ERS", "ENDO", "EAN", "ERA", "APA", "BIO", "SNO", "AAO", "WMS",
-           "AES", "ENA"}
+           "AES", "ENA", "MDA", "PES", "SID"}   # bare SID is also SID Display Week (display industry), PES a common word
 # A headline that also names one of these is about a different meeting (of the same society, or a sibling meeting
 # under the same brand). Meeting NAMES only: a disease ("Hypertension", "Heart Failure") is never excluded.
 EXCLUDE = {
@@ -122,6 +126,12 @@ EXCLUDE = {
     "ERS": re.compile(r"Lung Science Conference|Sleep and Breathing Conference", re.I),
     "ASH": re.compile(r"Meeting on Hematologic Malignancies|Highlights of ASH|ASH/?ASCO|ASH Medical Educational", re.I),
     "ENDO": re.compile(r"Pediatric Endocrine", re.I),    # BMRN 2026-05-02 was at the Pediatric Endocrine Society
+    # Red team 2026-11-29: the code + year form and the full names also hit other meetings. The power engineers'
+    # IEEE PES, the Asia Pacific society; the display industry's SID (Universal Display, SIDUS Space), the Japanese
+    # and European dermatology societies.
+    "PES": re.compile(r"IEEE PES|Power (?:&|and) Energy Society|Asia[- ]Pacific Pediatric Endocrine|APPES", re.I),
+    "SID": re.compile(r"Display Week|Society for Information Display|Universal Display|OLED|SIDUS|"
+                      r"Japanese Society for Investigative Dermatology|JSID", re.I),
     "ESMO": re.compile(r"Virtual Plenary|ESMO (?:GI|Breast|TAT|Gyn\w*|Sarcoma|Lung|Targeted|Asia|IO|Immuno)|"
                        r"World Congress on Gastrointestinal", re.I),
 }

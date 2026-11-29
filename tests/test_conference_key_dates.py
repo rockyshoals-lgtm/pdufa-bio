@@ -10,7 +10,8 @@ render it. A wrong date here is worse than none, so this holds:
 
   1. every key_dates list names its source on the organiser's own host and the day it was read;
   2. every entry with an exact date (iso) says that same day in its own words; an entry the organiser gave
-     only as part of a month ("Late May 2027") carries no iso and no day number;
+     only as part of a month ("Late May 2027") carries no iso and no day number, and one given only as a
+     week ("Week of March 22, 2027") carries no iso and names a real day before the meeting ends;
   3. no key date falls after the meeting ends, and the "meeting" entry is the meeting's own start;
   4. the live page shows every entry, and its FAQ answers the release question where there is one;
   5. a conference without key_dates shows no Key dates section.
@@ -85,6 +86,16 @@ def test_conference_key_dates():
                     bad.append(f"{tag}: {what!r} ({iso}) falls after the meeting ends ({c['end']})")
                 if kind == "meeting" and iso != c["start"]:
                     bad.append(f"{tag}: the meeting entry ({iso}) is not the meeting's start ({c['start']})")
+            elif re.match(r"^Week of ", when):           # the organiser names a week, not a day (EULAR)
+                wk = re.match(rf"^Week of ({'|'.join(MONF)}) (\d{{1,2}}), (20\d\d)$", when)
+                try:
+                    wd = dt.date(int(wk.group(3)), MONF.index(wk.group(1)) + 1, int(wk.group(2))) if wk else None
+                except ValueError:
+                    wd = None
+                if wd is None:
+                    bad.append(f"{tag}: {when!r} is not 'Week of Month D, YYYY'")
+                elif wd.isoformat() > c["end"]:
+                    bad.append(f"{tag}: {what!r} ({when}) falls after the meeting ends ({c['end']})")
             elif re.search(r"\b\d{1,2},? 20\d\d\b", when):
                 bad.append(f"{tag}: {when!r} names a day but carries no iso")
 

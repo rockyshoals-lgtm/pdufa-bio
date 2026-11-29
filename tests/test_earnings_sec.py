@@ -225,6 +225,54 @@ def build_checks(plant=False):
     return f
 
 
+def day_of_checks():
+    """An Item 2.02 8-K whose words name no period stands in for a missing results release only when EDGAR accepted it
+    on the day the company itself had announced for that period (2026-11-29)."""
+    f = []
+    S_ = lambda d, k="2026Q3": R("schedule", "2026-10-20 08:00", k, report_date=d)   # noqa: E731
+    wire = {"tickers": {
+        "GGG": {"name": "G Inc.", "releases": [S_("2026-11-05")]},
+        "HHH": {"name": "H Inc.", "releases": [S_("2026-11-05")]},
+        "III": {"name": "I Inc.", "releases": [S_("2026-11-05")]},
+        "JJJ": {"name": "J Inc.", "releases": [S_("2026-11-05")]},
+        "KKK": {"name": "K Inc.", "releases": [S_("2026-11-05"), R("results", "2026-11-04 16:05", "2026Q3")]},
+        "LLL": {"name": "L Inc.", "releases": [S_("2026-11-05"), R("postponed", "2026-11-04 08:00", "2026Q3")]},
+        "MMM": {"name": "M Inc.", "releases": [S_("2026-11-05", "FY2027Q1")]},
+        "NNN": {"name": "N Inc.", "releases": [S_("2026-11-05"), S_("2026-11-05", "2026Q2")]},
+        "OOO": {"name": "O Inc.", "releases": [S_("2026-11-05")]},
+    }}
+    on = "2026-11-05 16:05"
+    sec = {"check": {"n": 40, "median_min": 7.0, "dated": 200, "dated_bad": 0}, "tickers": {
+        "GGG": {"filings": F("0000000011-26-000001", "not_results", None, on)},          # used
+        "HHH": {"filings": F("0000000012-26-000001", "no_period", None, "2026-11-06 08:00")},   # the next day
+        "III": {"filings": {**F("0000000013-26-000001", "no_period", None, on),          # two that day
+                            **F("0000000013-26-000002", "not_results", None, "2026-11-05 16:30")}},
+        "JJJ": {"filings": F("0000000014-26-000001", "preliminary", None, on)},
+        "KKK": {"filings": F("0000000015-26-000001", "no_period", None, on)},            # the newswire has it
+        "LLL": {"filings": F("0000000016-26-000001", "no_period", None, on)},            # postponed
+        "MMM": {"filings": F("0000000017-26-000001", "no_period", None, on)},            # fiscal period
+        "NNN": {"filings": F("0000000018-26-000001", "no_period", None, on)},            # two periods that day
+        "OOO": {"filings": {"0000000019-26-000001": dict(F("x", "no_period", None, on)["x"], items="7.01,9.01")}},
+    }}
+    d = tempfile.mkdtemp()
+    wp, sp = os.path.join(d, "w.json"), os.path.join(d, "s.json")
+    json.dump(wire, io.open(wp, "w", encoding="utf-8"))
+    json.dump(sec, io.open(sp, "w", encoding="utf-8"))
+    _, T = B.load(wp, sp)
+    g = [r for r in T["GGG"]["rel"] if B.is_8k(r)]
+    if len(g) != 1 or g[0]["period_key"] != "2026Q3" or not g[0].get("day_of"):
+        f.append(f"GGG: the 8-K on the announced day was not filed as 2026Q3 results with its announcement ({g})")
+    if B.status_of(T["GGG"]["P"]["2026Q3"], B.d_of("2026-11-20"))[1] != "reported":
+        f.append("GGG: the announced day still reads as passed")
+    for tk, why in (("HHH", "a day late"), ("III", "two Item 2.02 8-Ks that day"), ("JJJ", "preliminary"),
+                    ("KKK", "the newswire release exists"), ("LLL", "the period was postponed"),
+                    ("MMM", "a fiscal period"), ("NNN", "two periods announced for that day"),
+                    ("OOO", "no Item 2.02")):
+        if any(B.is_8k(r) for r in T.get(tk, {}).get("rel", [])):
+            f.append(f"{tk}: an 8-K was used though {why}")
+    return f
+
+
 def cache_checks():
     f = []
     if not os.path.isfile(S.CACHE):
@@ -255,9 +303,27 @@ def cache_checks():
     return f, f"{n} stored filings, check {c.get('check')}"
 
 
+def cik_extra_checks():
+    """sec_cik_extra.json only fills tickers the SEC's own file lacks, with a whole CIK and the EDGAR registrant name,
+    and fetch_earnings_sec.same_company() accepts that name for the company the newswire cache names (2026-11-29)."""
+    import json as _j
+    out = []
+    sec = {str(v["ticker"]).upper() for v in _j.load(open(os.path.join(HERE, "sec_company_tickers.json"))).values()}
+    news = (_j.load(open(os.path.join(HERE, "_earnings_dates.json"))).get("tickers") or {})
+    ex = _j.load(open(os.path.join(HERE, "sec_cik_extra.json"))).get("tickers") or {}
+    for tk, v in ex.items():
+        if tk.upper() in sec:
+            out.append(f"sec_cik_extra.json {tk}: the SEC file has it; the extra entry would override nothing and is stale")
+        if not isinstance(v.get("cik"), int) or v["cik"] <= 0:
+            out.append(f"sec_cik_extra.json {tk}: CIK {v.get('cik')!r} is not a whole number")
+        if tk in news and not S.same_company(v.get("edgar_name"), news[tk].get("name")):
+            out.append(f"sec_cik_extra.json {tk}: EDGAR name {v.get('edgar_name')!r} is not {news[tk].get('name')!r}")
+    return out
+
+
 def main():
     plant = os.environ.get("PLANT") == "1"
-    fails = parse_checks() + build_checks(plant)
+    fails = parse_checks() + build_checks(plant) + day_of_checks() + cik_extra_checks()
     cf, note = cache_checks()
     fails += cf
     if fails:

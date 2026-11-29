@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 521,
-"last_sha": "3b00b5019a22b1318b6f33196f481724048902cd",
-"last_ts": "2026-11-27 22:52 ET",
+"versions": 523,
+"last_sha": "3175fae625128d13ef67b375bddb5ddab2f35247",
+"last_ts": "2026-11-29 16:16 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -38164,6 +38164,54 @@
 "new": "IRulya Therapeutics Inc. (formerly Quince Therapeutics, QNCX)",
 "t": "IRLA",
 "name": "LAM-001 (inhaled rapamycin) Phase 2 data",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "3175fae625128d13ef67b375bddb5ddab2f35247",
+"ts": "2026-11-29 16:16 ET",
+"id": "readout_atos_2026-12-31",
+"field": "d",
+"old": "2026-12-31",
+"new": "2026-12-11",
+"t": "ATOS",
+"name": "(Z)-endoxifen + elagolix / (Z)-endoxifen + abemaciclib I-SPY2 Phase 2 Select data…",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "3175fae625128d13ef67b375bddb5ddab2f35247",
+"ts": "2026-11-29 16:16 ET",
+"id": "readout_coag_2026-12-31",
+"field": "d",
+"old": "2026-12-31",
+"new": "2026-12-14",
+"t": "COAG",
+"name": "sutacimig (HMB-001) Phase 2b updated data (ASH 2026 poster)",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "3175fae625128d13ef67b375bddb5ddab2f35247",
+"ts": "2026-11-29 16:16 ET",
+"id": "readout_coag_2026-12-31",
+"field": "dp",
+"old": "month",
+"new": "day",
+"t": "COAG",
+"name": "sutacimig (HMB-001) Phase 2b updated data (ASH 2026 poster)",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "3175fae625128d13ef67b375bddb5ddab2f35247",
+"ts": "2026-11-29 16:16 ET",
+"id": "readout_pbyi_2026-12-31",
+"field": "d",
+"old": "2026-12-31",
+"new": "2026-12-11",
+"t": "PBYI",
+"name": "alisertib (+ endocrine treatment) ALISCA-Breast1 (Phase II) Updated Phase II data…",
 "st_was": "Guided",
 "st_now": "Guided"
 }

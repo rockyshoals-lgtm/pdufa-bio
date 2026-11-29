@@ -61,6 +61,9 @@ from fetch_earnings_dates import is_results, period_end, period_of  # noqa: E402
 CACHE = os.path.join(HERE, "_earnings_sec.json")
 NEWSWIRE = os.path.join(HERE, "_earnings_dates.json")
 TICKERS = os.path.join(HERE, "sec_company_tickers.json")
+# tickers the SEC's file lacks (2026-11-29: Crinetics, BioXcel, Apellis, Nuvalent, Soleno ... were never read, so their
+# announced days stayed 'passed' though each furnished an Item 2.02 8-K that day); see that file's _note
+CIK_EXTRA = os.path.join(HERE, "sec_cik_extra.json")
 UA = {"User-Agent": "pdufa.bio builder support@pdufa.bio", "Accept-Encoding": "identity"}
 FROM = "2024-01-01"
 PAUSE = 0.15                       # SEC asks for no more than 10 requests a second
@@ -375,6 +378,13 @@ def main():
     except Exception as e:  # noqa: BLE001
         print(f"::warning::earnings 8-K: {os.path.basename(TICKERS)} unreadable ({type(e).__name__}); nothing read")
         return 0
+    try:
+        extra = json.load(io.open(CIK_EXTRA, encoding="utf-8")).get("tickers") or {}
+    except Exception:  # noqa: BLE001
+        extra = {}
+    for tk, v in extra.items():
+        if tk.upper() not in cmap and isinstance(v, dict) and isinstance(v.get("cik"), int):
+            cmap[tk.upper()] = v["cik"]            # only where the SEC file has no entry; same_company() still applies
     try:
         cache = json.load(io.open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {}
         if not isinstance(cache, dict):
