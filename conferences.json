@@ -1367,7 +1367,36 @@
    "city": "Milan, IT",
    "focus": "Cardiology",
    "source": "https://www.escardio.org/events/congresses/esc-congress/future-destinations/",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://www.escardio.org/events/congresses/esc-congress/",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "ESC Congress 2027",
+   "key_dates": [
+    {
+     "when": "Mid-December 2026",
+     "iso": null,
+     "kind": "submission_open",
+     "what": "Call for Science opens"
+    },
+    {
+     "when": "March 1, 2027",
+     "iso": "2027-03-01",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "June 1, 2027",
+     "iso": "2027-06-01",
+     "kind": "lba_deadline",
+     "what": "Late-Breaking Science submission deadline"
+    },
+    {
+     "when": "August 27-30, 2027",
+     "iso": "2027-08-27",
+     "kind": "meeting",
+     "what": "ESC Congress 2027, Milan, Italy"
+    }
+   ]
   },
   {
    "code": "ERS",
@@ -1377,7 +1406,72 @@
    "city": "Milan, IT",
    "focus": "Respiratory",
    "source": "https://www.ersnet.org/congress-and-events/congress",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://www.ersnet.org/congress-and-events/congress/abstract-and-clinical-case-submission/",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Abstract and clinical case submission",
+   "key_dates": [
+    {
+     "when": "December 1, 2026",
+     "iso": "2026-12-01",
+     "kind": "submission_open",
+     "what": "First-round abstract submission opens"
+    },
+    {
+     "when": "February 4, 2027, 23:59 CET",
+     "iso": "2027-02-04",
+     "kind": "submission_deadline",
+     "what": "First-round abstract submission closes"
+    },
+    {
+     "when": "April 29, 2027",
+     "iso": "2027-04-29",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission opens"
+    },
+    {
+     "when": "May 31, 2027, 23:59 CEST",
+     "iso": "2027-05-31",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission closes"
+    },
+    {
+     "when": "June 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "First-round abstract notifications (the organiser says timing may change slightly)"
+    },
+    {
+     "when": "June 9, 2027",
+     "iso": "2027-06-09",
+     "kind": "submission_open",
+     "what": "Randomised controlled trial (RCT) abstract submission opens"
+    },
+    {
+     "when": "June 30, 2027, 23:59 CEST",
+     "iso": "2027-06-30",
+     "kind": "lba_deadline",
+     "what": "Randomised controlled trial (RCT) abstract submission closes"
+    },
+    {
+     "when": "July 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Late-breaking abstract notifications"
+    },
+    {
+     "when": "Early August 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "RCT abstract notifications"
+    },
+    {
+     "when": "September 11-14, 2027",
+     "iso": "2027-09-11",
+     "kind": "meeting",
+     "what": "ERS Congress 2027, Allianz MiCo, Milan, Italy"
+    }
+   ]
   }
  ]
 }
