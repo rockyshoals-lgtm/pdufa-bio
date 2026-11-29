@@ -608,7 +608,42 @@
    "city": "Stockholm, SE",
    "focus": "Infectious disease",
    "source": "https://escmid.org/congress-events/escmid-global",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://www.escmid.org/congress-events/escmid-global/",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "ESCMID Global (Important Dates)",
+   "key_dates": [
+    {
+     "when": "October 7, 2026",
+     "iso": "2026-10-07",
+     "kind": "submission_open",
+     "what": "Abstract submission opens"
+    },
+    {
+     "when": "November 18, 2026",
+     "iso": "2026-11-18",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "February 1, 2027",
+     "iso": "2027-02-01",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission opens"
+    },
+    {
+     "when": "February 12, 2027",
+     "iso": "2027-02-12",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission deadline"
+    },
+    {
+     "when": "April 9-13, 2027",
+     "iso": "2027-04-09",
+     "kind": "meeting",
+     "what": "ESCMID Global 2027, Stockholm, Sweden"
+    }
+   ]
   },
   {
    "code": "ACC",
