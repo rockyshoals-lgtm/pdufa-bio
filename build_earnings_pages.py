@@ -355,7 +355,7 @@ ORDN = {"1": "first", "2": "second", "3": "third", "4": "fourth"}
 
 def label(k, p=None):
     """The period in one wording, from its key: 'Q3 2026', 'Q4 and full year 2025', 'Fiscal 2027 Q1', 'First half
-    2026'."""
+    2026', 'First nine months 2025'."""
     keys = (p or {}).get("keys") or set()
     m = re.fullmatch(r"(20\d\d)Q([1-4])", k)
     if m:
@@ -374,6 +374,9 @@ def label(k, p=None):
     m = re.fullmatch(r"(20\d\d)H([12])", k)
     if m:
         return f"{'First' if m.group(2) == '1' else 'Second'} half {m.group(1)}"
+    m = re.fullmatch(r"(20\d\d)9M", k)
+    if m:
+        return f"First nine months {m.group(1)}"
     return k
 
 

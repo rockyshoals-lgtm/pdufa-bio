@@ -1,0 +1,61 @@
+{
+ "_note": "Tracked tickers missing from sec_company_tickers.json (the SEC's company_tickers.json as last cached), with the EDGAR CIK and registrant name from FMP's SEC company search (read 2026-11-29). fetch_earnings_sec.py uses one only for a ticker the SEC file lacks, and still skips it unless EDGAR's own registrant name shares its first word with the company the newswire names.",
+ "tickers": {
+  "APGE": {
+   "cik": 1974640,
+   "edgar_name": "APOGEE THERAPEUTICS, INC."
+  },
+  "APLS": {
+   "cik": 1492422,
+   "edgar_name": "APELLIS PHARMACEUTICALS, INC."
+  },
+  "APTO": {
+   "cik": 882361,
+   "edgar_name": "APTOSE BIOSCIENCES INC."
+  },
+  "BTAI": {
+   "cik": 1720893,
+   "edgar_name": "BIOXCEL THERAPEUTICS, INC."
+  },
+  "CNTA": {
+   "cik": 1847903,
+   "edgar_name": "CENTESSA PHARMACEUTICALS PLC"
+  },
+  "CRNX": {
+   "cik": 1658247,
+   "edgar_name": "CRINETICS PHARMACEUTICALS, INC."
+  },
+  "HOTH": {
+   "cik": 1711786,
+   "edgar_name": "HOTH THERAPEUTICS, INC."
+  },
+  "KALV": {
+   "cik": 1348911,
+   "edgar_name": "KALVISTA PHARMACEUTICALS, INC."
+  },
+  "NUVL": {
+   "cik": 1861560,
+   "edgar_name": "NUVALENT, INC."
+  },
+  "PRTC": {
+   "cik": 1782999,
+   "edgar_name": "PURETECH HEALTH PLC"
+  },
+  "SLNO": {
+   "cik": 1484565,
+   "edgar_name": "SOLENO THERAPEUTICS INC"
+  },
+  "SNSE": {
+   "cik": 1829802,
+   "edgar_name": "SENSEI BIOTHERAPEUTICS, INC."
+  },
+  "SWTX": {
+   "cik": 1773427,
+   "edgar_name": "SPRINGWORKS THERAPEUTICS, INC."
+  },
+  "XOMA": {
+   "cik": 791908,
+   "edgar_name": "XOMA CORP"
+  }
+ }
+}
