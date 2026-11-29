@@ -303,9 +303,27 @@ def cache_checks():
     return f, f"{n} stored filings, check {c.get('check')}"
 
 
+def cik_extra_checks():
+    """sec_cik_extra.json only fills tickers the SEC's own file lacks, with a whole CIK and the EDGAR registrant name,
+    and fetch_earnings_sec.same_company() accepts that name for the company the newswire cache names (2026-11-29)."""
+    import json as _j
+    out = []
+    sec = {str(v["ticker"]).upper() for v in _j.load(open(os.path.join(HERE, "sec_company_tickers.json"))).values()}
+    news = (_j.load(open(os.path.join(HERE, "_earnings_dates.json"))).get("tickers") or {})
+    ex = _j.load(open(os.path.join(HERE, "sec_cik_extra.json"))).get("tickers") or {}
+    for tk, v in ex.items():
+        if tk.upper() in sec:
+            out.append(f"sec_cik_extra.json {tk}: the SEC file has it; the extra entry would override nothing and is stale")
+        if not isinstance(v.get("cik"), int) or v["cik"] <= 0:
+            out.append(f"sec_cik_extra.json {tk}: CIK {v.get('cik')!r} is not a whole number")
+        if tk in news and not S.same_company(v.get("edgar_name"), news[tk].get("name")):
+            out.append(f"sec_cik_extra.json {tk}: EDGAR name {v.get('edgar_name')!r} is not {news[tk].get('name')!r}")
+    return out
+
+
 def main():
     plant = os.environ.get("PLANT") == "1"
-    fails = parse_checks() + build_checks(plant) + day_of_checks()
+    fails = parse_checks() + build_checks(plant) + day_of_checks() + cik_extra_checks()
     cf, note = cache_checks()
     fails += cf
     if fails:

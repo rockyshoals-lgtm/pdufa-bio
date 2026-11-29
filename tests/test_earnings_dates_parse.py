@@ -186,6 +186,33 @@ CASES = [
      {"publishedDate": "2026-10-26 16:30:00", "title": "Sarepta Therapeutics to Present at Upcoming Investor "
       "Conferences", "text": "Sarepta Therapeutics, Inc. (NASDAQ:SRPT) ... will participate in the following upcoming "
       "investor conferences on Nov. 9, 2026", "url": "n7"}, None),
+    # real, 2026-11-29 (FMP press-release feed): Alvotech reports half-years and nine months, and its nine-month
+    # announcement says "the first nine months of the year ended September 30, 2025", which was read as fiscal 2025
+    ("ALVO", "Alvotech",
+     {"publishedDate": "2025-11-04 16:01:00", "title": "Alvotech Announces Webcast on November 13, 2025 to Report "
+      "Financial Results for the First Nine Months of 2025 and Provide a Business Update", "text": "REYKJAVIK, "
+      "Iceland, Nov. 04, 2025 (GLOBE NEWSWIRE) -- Alvotech (NASDAQ: ALVO), a global biotech company specialized in the "
+      "development and manufacture of biosimilar medicines for patients worldwide, announced today that it will release "
+      "financial results for the first nine months of the year ended September 30, 2025, after U.S. markets close on "
+      "Wednesday, November 12, 2025. Alvotech will also conduct a conference call to present the financial results on "
+      "Thursday November 13, 2025, at 8:00 am EST", "url": "u-alvo-9s"},
+     {"kind": "schedule", "period_key": "20259M", "report_date": "2025-11-12", "timing": "after_close"}),
+    ("ALVO", "Alvotech",
+     {"publishedDate": "2025-11-12 16:40:00", "title": "Alvotech Reports Results for the First Nine Months of 2025 and "
+      "Provides a Business Update", "text": "Alvotech (NASDAQ: ALVO)", "url": "u-alvo-9r"},
+     {"kind": "results", "period_key": "20259M", "published_et": "2025-11-12 16:40"}),
+    ("ALVO", "Alvotech",
+     {"publishedDate": "2025-08-13 16:15:00", "title": "Alvotech Reports Results for the First Six Months of 2025 and "
+      "Provides a Business Update", "text": "Alvotech (NASDAQ: ALVO)", "url": "u-alvo-6r"},
+     {"kind": "results", "period_key": "2025H1"}),
+    # real, 2026-11-29: Capricor moved its results day inside a release about an FDA meeting (its text, as FMP carried
+    # it, opens with the move); the August 13 day it had announced showed as passed with no results
+    ("CAPR", "Capricor Therapeutics Inc.",
+     {"publishedDate": "2025-08-08 08:30:00", "title": "Capricor Therapeutics Announces Type A Meeting Scheduled with "
+      "U.S. FDA", "text": "\u2013 Second Quarter 2025 Financial Results and Corporate Update Rescheduled to Monday, "
+      "August 11, 2025, at 4:30 p.m. ET \u2013 \u2013 Second Quarter 2025 Financial Results and Corporate Update "
+      "Rescheduled to Monday, August 11, 2025, at 4:30 p.m. ET \u2013", "url": "u-capr-mv"},
+     {"kind": "schedule", "period_key": "2025Q2", "report_date": "2025-08-11"}),
 ]
 
 
@@ -193,6 +220,39 @@ CASES = [
 # Companies are tracked tickers; the texts are not claims about real events.
 V, VN = "VKTX", "Viking Therapeutics, Inc."
 CONSTRUCTED = [
+    # red team 2026-11-29: a moved day counts only for a period's results, never a meeting's or a data release's
+    # (August 10, 2026 is a Monday, so each date reads; red team round 2 found the first wording proved nothing)
+    (V, VN, {"publishedDate": "2026-08-08 08:30:00", "title": "Viking Therapeutics Announces Type A Meeting with FDA",
+     "text": "- Second Quarter 2026 Topline Data Results Presentation Rescheduled to Monday, August 10, 2026 -", "url":
+     "r1"}, None),
+    (V, VN, {"publishedDate": "2026-08-08 08:30:00", "title": "Viking Therapeutics Provides Corporate Update", "text":
+     "- Second Quarter 2026 Results Annual Meeting Rescheduled to Monday, August 10, 2026 -", "url": "r2"}, None),
+    (V, VN, {"publishedDate": "2026-08-01 08:00:00", "title": "Viking Therapeutics Provides Corporate Update", "text":
+     "- Second Quarter 2026 Phase 2 Results Webcast Rescheduled to Monday, August 10, 2026 -", "url": "r6"}, None),
+    (V, VN, {"publishedDate": "2026-01-10 08:00:00", "title": "Viking Therapeutics Provides Regulatory Update", "text":
+     "Following positive Phase 3 results announced in the fourth quarter of 2025, the PDUFA target action date was "
+     "moved to March 15, 2026.", "url": "r7"}, None),
+    (V, VN, {"publishedDate": "2026-08-01 08:00:00", "title": "Viking Therapeutics Provides Corporate Update", "text":
+     "Viking's second quarter 2026 financial results, originally scheduled for August 6, 2026, have been rescheduled "
+     "to a later date. The company's FDA meeting is on August 11, 2026.", "url": "r8"}, None),
+    (V, VN, {"publishedDate": "2026-08-06 08:00:00", "title": "Viking Therapeutics Provides Corporate Update", "text":
+     "Viking reported second quarter 2026 financial results on August 5 and moved to the Nasdaq Global Select Market "
+     "effective August 20, 2026.", "url": "r9"}, None),
+    (V, VN, {"publishedDate": "2026-08-01 08:00:00", "title": "Viking Therapeutics to Present at Upcoming Conference",
+     "text": "Viking will discuss second quarter 2026 results at the conference, which was rescheduled to September 9, "
+     "2026.", "url": "r10"}, None),
+    (V, VN, {"publishedDate": "2026-08-01 08:00:00", "title": "Viking Therapeutics Provides Corporate Update", "text":
+     "Its second quarter 2026 earnings call has been moved to August 10, 2026 at 4:30 p.m. ET.", "url": "r11"},
+     {"kind": "schedule", "period_key": "2026Q2", "report_date": "2026-08-10"}),
+    (V, VN, {"publishedDate": "2025-11-05 16:01:00", "title": "Viking Therapeutics Reports Third Quarter and First Nine "
+     "Months of 2025 Financial Results", "text": "Viking Therapeutics, Inc. (NASDAQ: VKTX)", "url": "r12"},
+     {"kind": "results", "period_key": "2025Q3"}),
+    (V, VN, {"publishedDate": "2026-08-08 08:30:00", "title": "Viking Therapeutics Provides Corporate Update", "text":
+     "- Second Quarter 2026 Financial Results Rescheduled to Monday, August 11, 2025 -", "url": "r3"}, None),
+    (V, VN, {"publishedDate": "2026-06-20 08:30:00", "title": "Viking Therapeutics Provides Corporate Update", "text":
+     "- Second Quarter 2026 Financial Results Rescheduled to Monday, June 29, 2026 -", "url": "r4"}, None),
+    (V, VN, {"publishedDate": "2026-11-12 16:40:00", "title": "Viking Therapeutics Reports Results for the First Nine "
+     "Months of Fiscal 2026", "text": "Viking Therapeutics, Inc. (NASDAQ: VKTX)", "url": "r5"}, None),
     # red team round 2: year-to-date headlines read as the quarter that ends on the day, never as the half or year
     ("AMPH", "Amphastar Pharmaceuticals, Inc.", {"publishedDate": "2026-08-06 16:10:00", "title": "Amphastar Pharmaceuticals Reports Financial Results for the Three and Six Months Ended June 30, 2026", "text": "Amphastar Pharmaceuticals, Inc. (NASDAQ: AMPH) reported results.", "url": "m1"},
      {"kind": "results", "period_key": "2026Q2"}),
