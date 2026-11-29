@@ -958,7 +958,60 @@
    "city": "Berlin, DE",
    "focus": "Rheumatology",
    "source": "https://congress.eular.org/about",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://congress.eular.org/about",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "About EULAR Congress (key dates)",
+   "key_dates": [
+    {
+     "when": "October 1, 2026",
+     "iso": "2026-10-01",
+     "kind": "submission_open",
+     "what": "Abstract submission opens"
+    },
+    {
+     "when": "January 15, 2027",
+     "iso": "2027-01-15",
+     "kind": "submission_deadline",
+     "what": "Abstract submission closes"
+    },
+    {
+     "when": "Week of March 22, 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Abstract results announced"
+    },
+    {
+     "when": "Week of March 22, 2027",
+     "iso": null,
+     "kind": "titles",
+     "what": "Abstract titles published online"
+    },
+    {
+     "when": "April 12, 2027",
+     "iso": "2027-04-12",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission opens"
+    },
+    {
+     "when": "April 27, 2027",
+     "iso": "2027-04-27",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission closes"
+    },
+    {
+     "when": "Week of May 3, 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Late-breaking abstract results announced"
+    },
+    {
+     "when": "June 9-12, 2027",
+     "iso": "2027-06-09",
+     "kind": "meeting",
+     "what": "EULAR 2027 Congress, Messe Berlin"
+    }
+   ]
   },
   {
    "code": "EHA",
