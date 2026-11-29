@@ -56,7 +56,8 @@ UA = {"User-Agent": "pdufa.bio-research-script/1.0"}
 FROM = "2024-01-01"
 # Bump when the parse rules change: every ticker is then re-read from FROM (90 a run); its old rows stay until its
 # full read replaces them.
-PARSER_VERSION = 6                 # 6: "<ordinal> Quarter (and Nine Months) Ended <date>", "Reports Unaudited ...", "Biologics"
+PARSER_VERSION = 7                 # 6: "<ordinal> Quarter (and Nine Months) Ended <date>", "Reports Unaudited ...", "Biologics"; 7: day-of releases
+#                                   (see promote_day_releases) and headline brands (SAB BIO, EyePoint Pharmaceuticals)
 
 MONTHS = {m: i + 1 for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
                                           "september", "october", "november", "december"])}
@@ -424,6 +425,8 @@ def long_name(name):
 HEADLINE_NAMES = {
     "LLY": ["Lilly"], "BMY": ["Bristol Myers Squibb"], "TEVA": ["Teva"], "GSK": ["GSK"], "SNY": ["Sanofi"],
     "NVS": ["Novartis"], "AZN": ["AstraZeneca"], "NVO": ["Novo Nordisk"], "JNJ": ["Johnson & Johnson"],
+    # brands the company's own results headlines use (2026-11-29: SABS 2026Q1/Q3 and EYPT 2023Q4 were missed)
+    "SABS": ["SAB BIO"], "EYPT": ["EyePoint Pharmaceuticals"],
 }
 # A short name another company also uses on the wires. Merck KGaA, Darmstadt, Germany headlines itself 'Merck' and
 # FMP files its releases under MRK (tests/test_earnings_dates_parse.py fixture n1). Such a stem never attributes a
@@ -495,8 +498,8 @@ def mentions(tk, name, title, text):
     i = 0
     while i < len(words) and i < len(own) and words[i].strip(".") == own[i]:
         i += 1
-    if i == 0:
-        i = len(re.findall(r"[A-Za-z0-9&'.]+", _norm_words(hit)))
+    # the matched name opens the headline, so its own words are the company's ('SAB BIO Reports' for brand 'SAB BIO')
+    i = max(i, len(re.findall(r"[A-Za-z0-9&'.]+", _norm_words(hit))))
     # the company's own legal form after its name ('Axogen, Inc. Reports' for 'Axogen, Inc.') is still the same name;
     # another form ('Agios Ltd.' for 'Agios Pharmaceuticals, Inc.') is not
     own_forms = {w.strip(".,").lower() for w in name.split()} & LEGAL_FORMS
@@ -550,10 +553,12 @@ def parse_item(tk, name, it):
     if is_results(title):
         p, k = period()
         end = period_end(k)
-        if not k or (end and end > pub.date()):
-            return None                # no period, or a period that had not ended when the 'results' came out
-        row.update(kind="results", period=p, period_key=k)
-        return row
+        if k and end and end > pub.date():
+            return None                # a period that had not ended when the 'results' came out
+        if k:
+            row.update(kind="results", period=p, period_key=k)
+            return row
+        # no year printed ('Recursion Reports Second Quarter Financial Results'): only a day-of row can place it
     if is_postponed(title):
         p, k = period()
         row.update(kind="postponed", period=p, period_key=k)
@@ -575,7 +580,97 @@ def parse_item(tk, name, it):
         row.update(kind="schedule", period=p, period_key=k, report_date=d.isoformat(), timing=tm, timing_words=words,
                    call_time=call_time(text))
         return row
+    keys = day_keys(title, pub)
+    if keys and is_day_release(title):
+        row.update(kind="dayof", period=period_of(title, pub)[0] or "", day_keys=sorted(keys))
+        return row
     return None
+
+
+# A day-of release: the company's own headline names a reporting period and says it reports on the business, but not in
+# the usual results words ('Curis Provides Third Quarter 2026 Business Update', 'BioStem Technologies Reports Record Third
+# Quarter 2024 Revenue of $82.6 Million', 'Recursion Reports Second Quarter Financial Results; ...' with no year,
+# 'Valneva Reports Half Year 2026 Financial Results'). Such a row is never shown by itself: promote_day_releases keeps it
+# only when it came out on the very day the company had announced for that period's results, and then files it under
+# that announcement's period. 2026-11-29: 30 of 76 announced days that showed as passed had such a release.
+DAY_WORDS = re.compile(r"\b(results|financials?|revenues?|earnings|(?:business|corporate|operating)\s+update|"
+                       r"performance|growth)\b(?!\s+(?:guidance|outlook|forecast))", re.I)   # 'Revenue Guidance Update' is not results
+DAY_NOT = re.compile(r"\b(pipeline|regulatory|FDA|approv\w*|dividends?|appoint\w*|offering|collaboration|licens\w*|"
+                     r"agreement|acqui\w*|merger|conference|webcast|call|presentation|selected|estimated|expected|anticipated|"
+                     r"prelim\w*)\b", re.I)
+
+
+def is_day_release(title):
+    t = clean(title)
+    if NOISE.search(t) or POSTPONED.search(t) or FUTURE.search(t) or NOT_RESULTS.search(t) or DAY_NOT.search(t):
+        return False
+    return bool(DAY_WORDS.search(t))
+
+
+def day_keys(title, pub):
+    """Period keys a day-of headline can stand for. '?Q2' is the second quarter with no year printed (the announced day
+    supplies the year)."""
+    t = clean(title)
+    keys = set()
+    p, k = period_of(t, pub)
+    if k:
+        keys.add(k)
+    elif p:
+        m = P_QUARTER.search(p)
+        if m:
+            keys.add(f"?Q{ORD[m.group(1).lower()]}")
+    m = re.search(r"\b(?:first\s+six\s+months|half[\s-]+year)\s+(?:of\s+)?(20\d\d)\b", t, re.I)
+    if m and int(m.group(1)) == pub.year:
+        keys.add(f"{m.group(1)}H1")
+    m = re.search(r"\b(20\d\d)\s+(?:financial\s+)?results\b", t, re.I)
+    if m and int(m.group(1)) == pub.year - 1:
+        keys.add(f"{m.group(1)}FY")
+    return keys
+
+
+def _key_forms(k):
+    """A calendar fourth quarter, the fourth quarter with its year and the calendar year are one release."""
+    m = re.fullmatch(r"(20\d\d)(?:Q4(?:\+FY)?|FY)", k or "")
+    return {f"{m.group(1)}Q4", f"{m.group(1)}FY"} if m else {k}
+
+
+def promote_day_releases(releases):
+    """Day-of rows -> results rows. A day-of row counts only when (a) a schedule row of the same company announced its
+    published day (Eastern) as the report day, (b) the period it names is that schedule's period, and (c) no results row
+    already covers that period. It is then filed under the schedule's period key, with that schedule's link kept as
+    `day_of`. Every other day-of row is dropped."""
+    sched = [r for r in releases if r.get("kind") == "schedule" and r.get("period_key")]
+    have = set()
+    for r in releases:
+        if r.get("kind") == "results":
+            have |= _key_forms(r.get("period_key"))
+    out = []
+    for r in releases:
+        if r.get("kind") != "dayof":
+            out.append(r)
+            continue
+        day = r["published_et"][:10]
+        hits = []
+        for s in sched:
+            if s.get("report_date") != day:
+                continue
+            sk = s["period_key"]
+            ok = False
+            for ck in r.get("day_keys") or []:
+                if ck.startswith("?Q"):
+                    ok = ok or bool(re.fullmatch(r"20\d\d" + re.escape(ck[1:]) + r"(\+FY)?", sk))
+                else:
+                    ok = ok or bool(_key_forms(ck) & _key_forms(sk))
+            if ok:
+                hits.append(sk)
+        if len(set(hits)) != 1 or (_key_forms(hits[0]) & have):
+            continue
+        s = next(x for x in sched if x["period_key"] == hits[0] and x.get("report_date") == day)
+        n = {k: v for k, v in r.items() if k != "day_keys"}
+        n.update(kind="results", period_key=hits[0], day_of=s.get("url", ""))
+        have |= _key_forms(hits[0])
+        out.append(n)
+    return out
 
 
 def sec_names():
@@ -730,6 +825,7 @@ def main():
                 have.add(r["url"])
                 new += 1
         ent["releases"].sort(key=lambda r: r["published_et"])
+        ent["releases"] = promote_day_releases(ent["releases"])
         ent["read"] = today.isoformat()
         if full:
             ent["backfilled"] = today.isoformat()
