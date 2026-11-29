@@ -355,6 +355,8 @@ DAY_OF = [
     ("CRIS", "Curis Inc", [CRIS_S, dict(CRIS_D, title="Curis Provides Second Quarter 2026 Business Update")], None),
     # constructed: a pipeline update on the announced day is not the results
     ("CRIS", "Curis Inc", [CRIS_S, dict(CRIS_D, title="Curis Provides Third Quarter 2026 Pipeline Update")], None),
+    # constructed: guidance on the announced day is not the results
+    ("CRIS", "Curis Inc", [CRIS_S, dict(CRIS_D, title="Curis Announces Third Quarter 2026 Revenue Guidance Update")], None),
     # real: preliminary figures on the announced day are not the results
     ("BSEM", "BioStem Technologies, Inc.", [BSEM_S, BSEM_P], None),
 ]

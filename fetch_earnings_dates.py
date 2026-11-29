@@ -594,7 +594,7 @@ def parse_item(tk, name, it):
 # only when it came out on the very day the company had announced for that period's results, and then files it under
 # that announcement's period. 2026-11-29: 30 of 76 announced days that showed as passed had such a release.
 DAY_WORDS = re.compile(r"\b(results|financials?|revenues?|earnings|(?:business|corporate|operating)\s+update|"
-                       r"performance|growth)\b", re.I)
+                       r"performance|growth)\b(?!\s+(?:guidance|outlook|forecast))", re.I)   # 'Revenue Guidance Update' is not results
 DAY_NOT = re.compile(r"\b(pipeline|regulatory|FDA|approv\w*|dividends?|appoint\w*|offering|collaboration|licens\w*|"
                      r"agreement|acqui\w*|merger|conference|webcast|call|presentation|selected|estimated|expected|anticipated|"
                      r"prelim\w*)\b", re.I)
