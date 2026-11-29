@@ -745,7 +745,44 @@
    "city": "Milan, IT",
    "focus": "Oncology, breast",
    "source": "https://www.esmo.org/meeting-calendar/esmo-breast-cancer-2027",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://www.esmo.org/meeting-calendar/esmo-breast-cancer-2027/abstracts",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "ESMO Breast Cancer 2027: Abstracts",
+   "key_dates": [
+    {
+     "when": "February 2, 2027, 14:00 UTC",
+     "iso": "2027-02-02",
+     "kind": "submission_deadline",
+     "what": "Deadline for regular and Trial in Progress abstracts, and for the intent to submit a late-breaking abstract"
+    },
+    {
+     "when": "Early March 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Regular abstract outcome notifications expected"
+    },
+    {
+     "when": "April 6, 2027, 14:00 UTC",
+     "iso": "2027-04-06",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract deadline"
+    },
+    {
+     "when": "Mid-April 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Late-breaking abstract outcome notifications expected"
+    },
+    {
+     "when": "May 12-14, 2027",
+     "iso": "2027-05-12",
+     "kind": "meeting",
+     "what": "ESMO Breast Cancer 2027, Milan, Italy",
+     "source": "https://www.esmo.org/meeting-calendar/esmo-breast-cancer-2027",
+     "source_page": "ESMO Breast Cancer 2027"
+    }
+   ]
   },
   {
    "code": "HRS",
