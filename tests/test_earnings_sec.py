@@ -9,7 +9,9 @@ no results release, and only for what the filing itself says.
     an 8-K makes a passed announced day reported; a ticker with only 8-K rows gets a page; 8-K rows never enter the
     cross-company quarter statistics; a failed time self-check drops every 8-K row; a non-results, preliminary or
     non-EDGAR row is never used
-  * against _earnings_sec.json when present: every stored filing is an 8-K with Item 2.02 and an EDGAR link
+  * against _earnings_sec.json when present: every stored filing is an 8-K with Item 2.02 or a 6-K, with an EDGAR link
+  * 6-K (foreign private issuers, 2026-11-29): the EX-99.1 is found by the index's own Type column; a 6-K stands in
+    only through that exhibit's results headline, is marked 6-K, and never enters the 8-K time self-check
 
 PLANT=1 loosens the builder's time check until a five-hour shift (a time-zone error) passes; the guard must fail.
 """
@@ -225,6 +227,64 @@ def build_checks(plant=False):
     return f
 
 
+# argenx's Q3 2025 6-K index (0001697862-25-000059) as EDGAR prints it, cut to the document table
+IDX_6K = ('<table class="tableFile" summary="Document Format Files"><tr><th scope="col">Seq</th><th scope="col">'
+          'Description</th><th scope="col">Document</th><th scope="col">Type</th><th scope="col">Size</th></tr>'
+          '<tr><td scope="row">1</td><td scope="row">6-K</td><td scope="row"><a href="/Archives/edgar/data/1697862/'
+          '000169786225000059/a01coverpageforsecfilingq3.htm">a01coverpageforsecfilingq3.htm</a></td>'
+          '<td scope="row">6-K</td><td scope="row">40000</td></tr>'
+          '<tr class="blueRow"><td scope="row">2</td><td scope="row">EX-99.1</td><td scope="row"><a href="/Archives/'
+          'edgar/data/1697862/000169786225000059/a02earningspressreleaseq3.htm">a02earningspressreleaseq3.htm</a>'
+          '</td><td scope="row">EX-99.1</td><td scope="row">90000</td></tr>'
+          '<tr><td scope="row">3</td><td scope="row">EX-99.2</td><td scope="row"><a href="/Archives/edgar/data/'
+          '1697862/000169786225000059/argxq3investorpresentati.htm">argxq3investorpresentati.htm</a></td>'
+          '<td scope="row">EX-99.2</td><td scope="row">20000</td></tr></table>')
+
+
+def six_k_checks():
+    f = []
+    if S.ex991_of_index(IDX_6K) != "a02earningspressreleaseq3.htm":
+        f.append(f"6-K: EX-99.1 read from the index as {S.ex991_of_index(IDX_6K)!r}")
+    if S.ex991_of_index(IDX_6K.replace("EX-99.1", "EX-99.3")) is not None:
+        f.append("6-K: a filing with no EX-99.1 gave an exhibit")
+    rel = ("Exhibit 99.1 argenx Reports Third Quarter 2025 Financial Results and Provides Business Update "
+           "October 30, 2025, 7:00 AM CET")
+    if S.exhibit_status(rel, "2025-10-30 08:04") != ("results", "Third Quarter 2025", "2025Q3"):
+        f.append(f"6-K: argenx's Q3 2025 headline read as {S.exhibit_status(rel, '2025-10-30 08:04')}")
+    if S.exhibit_status("argenx to Report Third Quarter 2025 Financial Results on October 30", "2025-10-15 06:05"):
+        f.append("6-K: a notice of the report day was read as results")
+    if S.exhibit_status("Transparency notification received from BlackRock", "2025-10-03 16:32"):
+        f.append("6-K: a shareholding notice was read as results")
+    # the time self-check: a 6-K six hours after the European release must not move the median
+    wire = {"ZZZ": [("2025-10-30 02:00", "2025Q3")], "YYY": [("2025-10-29 16:05", "2025Q3")]}
+    six = {"tickers": {"ZZZ": {"filings": {"a": {"form": "6-K", "accepted_et": "2025-10-30 08:04"}}},
+                       "YYY": {"filings": {"b": {"form": "8-K", "accepted_et": "2025-10-29 16:10"}}}}}
+    chk = S.self_check(six, wire)
+    if chk["n"] != 1 or chk["median_min"] != 5.0:
+        f.append(f"6-K entered the 8-K time self-check: {chk}")
+    # builder: a 6-K results row stands in, marked 6-K; one not read from EX-99.1 never does
+    wire_c = {"tickers": {"ZZZ": {"name": "Zeta SE", "releases": [
+        R("schedule", "2025-10-10 08:00", "2025Q3", report_date="2025-10-30")]},
+        "XXX": {"name": "Xi SE", "releases": [R("schedule", "2025-10-10 08:00", "2025Q3", report_date="2025-10-30")]}}}
+    six_f = dict(F("0001697862-25-000059", "results", "2025Q3", "2025-10-30 08:04")["0001697862-25-000059"],
+                 form="6-K", items="", where="EX-99.1")
+    sec = {"check": {"n": 40, "median_min": 7.0, "dated": 200, "dated_bad": 0}, "tickers": {
+        "ZZZ": {"filings": {"0001697862-25-000059": six_f}},
+        "XXX": {"filings": {"0000000009-25-000001": dict(six_f, where="6-K")}}}}
+    d = tempfile.mkdtemp()
+    wp, sp = os.path.join(d, "w.json"), os.path.join(d, "s.json")
+    json.dump(wire_c, io.open(wp, "w", encoding="utf-8"))
+    json.dump(sec, io.open(sp, "w", encoding="utf-8"))
+    c, T = B.load(wp, sp)
+    r = T["ZZZ"]["P"]["2025Q3"]["results"]
+    if not r or B.form_of(r) != "6-K" or "(6-K, accepted by EDGAR)" not in B.res_time(r) or \
+            ">6-K</a>" not in B.rel_link(r) or B.days_after_end("2025Q3", r) is not None:
+        f.append(f"6-K: argenx-shaped row not used or not marked 6-K: {r}")
+    if T["XXX"]["P"]["2025Q3"]["results"]:
+        f.append("6-K: a 6-K whose results were not read from its EX-99.1 was used")
+    return f
+
+
 def day_of_checks():
     """An Item 2.02 8-K whose words name no period stands in for a missing results release only when EDGAR accepted it
     on the day the company itself had announced for that period (2026-11-29)."""
@@ -282,8 +342,11 @@ def cache_checks():
     for tk, ent in (c.get("tickers") or {}).items():
         for acc, x in (ent.get("filings") or {}).items():
             n += 1
-            if x.get("form") != "8-K" or "2.02" not in str(x.get("items")) or not S.ACC.match(acc):
-                f.append(f"{tk} {acc}: not an 8-K with Item 2.02")
+            if not S.ACC.match(acc) or not (x.get("form") == "6-K" or
+                                            (x.get("form") == "8-K" and "2.02" in str(x.get("items")))):
+                f.append(f"{tk} {acc}: not an 8-K with Item 2.02 or a 6-K")
+            if x.get("form") == "6-K" and x.get("status") == "results" and x.get("where") != "EX-99.1":
+                f.append(f"{tk} {acc}: 6-K results not read from its EX-99.1 headline")
             if not str(x.get("url", "")).startswith("https://www.sec.gov/Archives/edgar/data/"):
                 f.append(f"{tk} {acc}: link is not an EDGAR filing")
             if x.get("status") == "results" and not S.fresh(x.get("period_key"), B.d_of(x.get("accepted_et"))):
@@ -323,7 +386,7 @@ def cik_extra_checks():
 
 def main():
     plant = os.environ.get("PLANT") == "1"
-    fails = parse_checks() + build_checks(plant) + day_of_checks() + cik_extra_checks()
+    fails = parse_checks() + build_checks(plant) + day_of_checks() + six_k_checks() + cik_extra_checks()
     cf, note = cache_checks()
     fails += cf
     if fails:

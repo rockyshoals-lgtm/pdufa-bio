@@ -21,7 +21,12 @@ filing, which can be minutes or hours after the release went out; the pages say 
 with newswire times where both exist and stores the median difference; build_earnings_pages.py ignores every 8-K row
 if that median is implausible (a time-zone error would show as a shift of hours).
 
-Foreign private issuers (6-K filers) have no Item 2.02; they stay as the newswire feed leaves them.
+Foreign private issuers have no Item 2.02: they furnish their results releases on Form 6-K, which carries no item list
+(2026-11-29: 13 of 32 announced days with no results read were 6-K filers: argenx, Alvotech, Ascentage, Cellectis ...).
+For a 6-K the filing's own index names each document's type; the EX-99.1 exhibit's headline is read by the newswire
+rules (exhibit_status), and the 6-K counts as results only when that headline is a results headline naming one fresh
+calendar period. A 6-K's body is never read, and a 6-K never stands in on the announced day alone (it may be anything).
+Its time is when EDGAR accepted it, often hours after a European release; 6-K times are left out of the time self-check.
 
 Writes _earnings_sec.json:
   {"fetched": "...Z", "check": {"n": 120, "median_min": 6.0},
@@ -270,8 +275,8 @@ def self_check(cache, wire_all):
     for tk, ent in (cache.get("tickers") or {}).items():
         for f in (ent.get("filings") or {}).values():
             a = f.get("accepted_et") or ""
-            if len(a) < 16:
-                continue
+            if len(a) < 16 or f.get("form", "8-K") != "8-K":
+                continue                       # a 6-K can follow a European release by hours: not a time-zone sign
             ta = dt.datetime.strptime(a, "%Y-%m-%d %H:%M")
             best = None
             for pub, _ in wire_all.get(tk, []):
@@ -329,6 +334,35 @@ def exhibit_status(text, accepted):
         if k and fresh(k, pub):
             return "results", p, k
     return None
+
+
+P_ROW = re.compile(r"(?is)<tr[^>]*>(.*?)</tr>")
+P_HREF = re.compile(r'(?i)href="(/Archives/edgar/data/\d+/\d+/([^"/]+\.html?))"')
+P_EX991 = re.compile(r"(?i)^EX-99(?:\.0?1)?$")
+
+
+def ex991_of_index(idx_html):
+    """The EX-99.1 document's file name from a filing's -index.htm, read from its own Type column (a 6-K's exhibits
+    are named freely: argenx's Q3 2025 release was 'a02earningspressreleaseq3.htm'), or None."""
+    for row in P_ROW.findall(idx_html or ""):
+        h = P_HREF.search(row)
+        cells = [text_of(c) for c in re.findall(r"(?is)<td[^>]*>(.*?)</td>", row)]
+        if h and any(P_EX991.match(c) for c in cells):
+            return h.group(2)
+    return None
+
+
+def read_6k(cik, acc, accepted):
+    """(status, period, period key, where) for one 6-K: its EX-99.1 headline only."""
+    idx = get(doc_url(cik, acc, f"{acc}-index.htm"))
+    name = ex991_of_index(idx)
+    if not name:
+        return "no_item", None, None, "6-K"
+    rel = get(doc_url(cik, acc, name))
+    r = exhibit_status(text_of(rel), accepted) if rel else None
+    if r:
+        return r + ("EX-99.1",)
+    return "not_results", None, None, "6-K"
 
 
 def read_filing(cik, acc, primary, accepted):
@@ -402,7 +436,7 @@ def main():
         cache["rules_version"] = RULES_VERSION
     tks = cache.setdefault("tickers", {})
     want = sorted(a.tickers.split(",")) if a.tickers else sorted(names)
-    t0, docs, lists, fails = time.time(), 0, 0, 0
+    t0, docs, docs6, lists, fails = time.time(), 0, 0, 0, 0
     stats = {"results": 0, "preliminary": 0, "no_period": 0, "not_results": 0, "no_item": 0, "covered": 0}
     for tk in want:
         if time.time() - t0 > a.budget_min * 60:
@@ -432,8 +466,10 @@ def main():
         ent = tks.setdefault(tk, {"cik": cik, "filings": {}})
         ent["cik"] = cik
         fl = ent.setdefault("filings", {})
+        tk6 = 0
         for acc, form, items, fdate, acct, prim in zip(*(rec[c] for c in cols)):
-            if form != "8-K" or "2.02" not in str(items or "") or str(fdate) < FROM or not ACC.match(str(acc)):
+            if not (form == "6-K" or (form == "8-K" and "2.02" in str(items or ""))) or str(fdate) < FROM or \
+                    not ACC.match(str(acc)):
                 continue
             f = fl.setdefault(acc, {})
             f.update({"form": form, "items": items, "filing_date": fdate, "accepted_et": accepted_et(acct),
@@ -444,14 +480,20 @@ def main():
                 f["status"] = "covered"
                 continue
             f.pop("status", None)              # was covered by a newswire row that is gone: open it
-            if docs >= a.max_docs or time.time() - t0 > a.budget_min * 60:
+            # 6-Ks are many (share notices, AGM papers): at most a third of the openings and 8 a company a run,
+            # newest first (EDGAR's order), so every filer's latest quarters are read before anyone's old ones
+            if docs >= a.max_docs or time.time() - t0 > a.budget_min * 60 or \
+                    (form == "6-K" and (docs6 >= a.max_docs // 3 or tk6 >= 8)):
                 continue                       # opened on a later run
             try:
-                st, p, k, where = read_filing(cik, acc, prim, f["accepted_et"])
+                st, p, k, where = (read_6k(cik, acc, f["accepted_et"]) if form == "6-K" else
+                                   read_filing(cik, acc, prim, f["accepted_et"]))
             except Exception as e:  # noqa: BLE001
                 print(f"  {tk} {acc}: filing unreadable ({type(e).__name__}); next run")
                 continue
             docs += 1
+            docs6 += form == "6-K"
+            tk6 += form == "6-K"
             f.update({"status": st, "period": p, "period_key": k, "where": where})
             if docs % 25 == 0:
                 save(cache)                    # a step cut off by its timeout keeps what it opened
@@ -467,7 +509,7 @@ def main():
     if json.dumps({k: v for k, v in cache.items() if k != "fetched"}, sort_keys=True) != before:
         cache["fetched"] = dt.datetime.utcnow().replace(microsecond=0).isoformat() + "Z"
         save(cache)                            # unchanged: not rewritten, so the commit carries no churn
-    print(f"earnings 8-K: {lists} filing lists, {docs} filings opened; " +
+    print(f"earnings 8-K/6-K: {lists} filing lists, {docs} filings opened ({docs6} 6-K); " +
           ", ".join(f"{v} {k}" for k, v in stats.items()) +
           f"; 8-K minus newswire median {cache['check']['median_min']} min over {cache['check']['n']}")
     return 0
