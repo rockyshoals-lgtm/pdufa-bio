@@ -608,7 +608,48 @@
    "end": "2027-05-05",
    "city": "Washington DC, US",
    "focus": "Neurology",
-   "source": "https://www.aan.com/events/upcoming-events"
+   "source": "https://www.aan.com/events/upcoming-events",
+   "key_dates_source": "https://www.aan.com/events/annual-meeting/abstracts",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Annual Meeting Abstracts",
+   "key_dates": [
+    {
+     "when": "December 1, 2026",
+     "iso": "2026-12-01",
+     "kind": "submission_open",
+     "what": "Late-breaking Science abstract submission opens"
+    },
+    {
+     "when": "Late January 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Abstract notifications emailed to first authors"
+    },
+    {
+     "when": "February 10, 2027, 11:59 p.m. CT",
+     "iso": "2027-02-10",
+     "kind": "lba_deadline",
+     "what": "Late-breaking Science abstract submissions due"
+    },
+    {
+     "when": "Mid-March 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Late-breaking Science abstract notifications emailed to first authors"
+    },
+    {
+     "when": "March 18, 2027",
+     "iso": "2027-03-18",
+     "kind": "release",
+     "what": "Accepted abstracts released to the public and available to view online"
+    },
+    {
+     "when": "May 1-5, 2027",
+     "iso": "2027-05-01",
+     "kind": "meeting",
+     "what": "2027 AAN Annual Meeting, Washington, DC, and online"
+    }
+   ]
   },
   {
    "code": "APA",
