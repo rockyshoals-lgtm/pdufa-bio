@@ -313,12 +313,82 @@ CONSTRUCTED = [
 ]
 
 
+# Day-of releases (2026-11-29, parser v7). Each case: ticker, name, the company's own schedule release (FMP item), the
+# release on the day (FMP item), the period key it must be filed under (None: dropped). Real releases as FMP's
+# press-release feed carried them, read 2026-11-29 through the FMP connector; the constructed ones move one fact.
+def _it(d, t, u, x=""):
+    return {"publishedDate": d, "title": t, "text": x, "url": u}
+
+
+CRIS_S = _it("2026-11-05 16:38:00", "Curis to Report Third Quarter 2026 Financial and Operating Results and Host "
+             "Conference Call and Webcast on November 12, 2026", "d-cris-s", "LEXINGTON, Mass., Nov. 5, 2026 /PRNewswire/ "
+             "-- Curis, Inc. (NASDAQ: CRIS) ... today announced that the Company will report its third quarter 2026 "
+             "financial and operating results on Thursday, November 12, 2026, at 4:00 p.m.")
+CRIS_D = _it("2026-11-12 16:01:00", "Curis Provides Third Quarter 2026 Business Update", "d-cris-d",
+             "Management to host conference call and webcast today at 4:30 p.m. ET LEXINGTON, Mass.")
+RXRX_S = _it("2026-07-29 08:30:00", "Recursion to Report Second Quarter 2026 Business Updates and Financial Results on "
+             "August 5, 2026", "d-rxrx-s", "SALT LAKE CITY (NASDAQ: RXRX)")
+RXRX_D = _it("2026-08-05 06:30:00", "Recursion Reports Second Quarter Financial Results; Genentech Options First "
+             "Neuroscience Target into Early Discovery", "d-rxrx-d", "(NASDAQ: RXRX)")
+SABS_S = _it("2026-10-29 08:30:00", "SAB BIO to Host Third Quarter 2026 Financial Results Conference Call and Webcast on "
+             "November 5, 2026", "d-sabs-s", "SAB BIO (NASDAQ: SABS) will host a conference call on November 5, 2026")
+SABS_D = _it("2026-11-05 07:30:00", "SAB BIO Reports Q3 2026 Financial Results and Provides Business Highlights",
+             "d-sabs-d", "Adult and adolescent cohorts fully enrolled in registrational SAFEGUARD study of SAB-142")
+HALO_S = _it("2026-02-03 16:01:00", "Halozyme to Report Fourth Quarter and Full Year 2025 Financial Results on "
+             "February 17, 2026", "d-halo-s", "(NASDAQ: HALO)")
+HALO_D = _it("2026-02-17 16:01:00", "HALOZYME REPORTS FULL YEAR 2025 RECORD REVENUE OF $1.4 BILLION AND REITERATES STRONG "
+             "2026 FINANCIAL GUIDANCE", "d-halo-d", "(NASDAQ: HALO)")
+BSEM_S = _it("2025-04-07 16:05:00", "BioStem Technologies to Report Fourth Quarter 2024 Financial Results on April 14, "
+             "2025", "d-bsem-s", "(OTC: BSEM)")
+BSEM_P = _it("2025-04-14 16:14:00", "BioStem Technologies Reports Record Preliminary Fourth-Quarter Net Revenue of $102.9 "
+             "Million and Preliminary Full-Year 2024 Net Revenue", "d-bsem-p", "(OTC: BSEM)")
+DAY_OF = [
+    ("CRIS", "Curis Inc", [CRIS_S, CRIS_D], "2026Q3"),
+    ("RXRX", "Recursion Pharmaceuticals, Inc.", [RXRX_S, RXRX_D], "2026Q2"),
+    ("SABS", "SAB Biotherapeutics, Inc.", [SABS_S, SABS_D], "2026Q3"),     # the brand: a plain results row
+    ("HALO", "Halozyme Therapeutics Inc.", [HALO_S, HALO_D], "2025Q4+FY"),
+    # constructed: the release a day after the announced day is not placed
+    ("CRIS", "Curis Inc", [CRIS_S, dict(CRIS_D, publishedDate="2026-11-13 08:00:00")], None),
+    # constructed: no schedule for that day at all
+    ("CRIS", "Curis Inc", [CRIS_D], None),
+    # constructed: the update names another quarter than the one announced for that day
+    ("CRIS", "Curis Inc", [CRIS_S, dict(CRIS_D, title="Curis Provides Second Quarter 2026 Business Update")], None),
+    # constructed: a pipeline update on the announced day is not the results
+    ("CRIS", "Curis Inc", [CRIS_S, dict(CRIS_D, title="Curis Provides Third Quarter 2026 Pipeline Update")], None),
+    # constructed: guidance on the announced day is not the results
+    ("CRIS", "Curis Inc", [CRIS_S, dict(CRIS_D, title="Curis Announces Third Quarter 2026 Revenue Guidance Update")], None),
+    # real: preliminary figures on the announced day are not the results
+    ("BSEM", "BioStem Technologies, Inc.", [BSEM_S, BSEM_P], None),
+]
+
+
+def day_of_checks():
+    fails = []
+    for tk, name, its, want in DAY_OF:
+        rows = sorted([r for r in (E.parse_item(tk, name, it) for it in its) if r], key=lambda r: r["published_et"])
+        out = E.promote_day_releases(rows)
+        res = [r for r in out if r["kind"] == "results"]
+        if any(r["kind"] == "dayof" for r in out):
+            fails.append(f"{tk} day-of: a day-of row survived promotion")
+        got = res[0]["period_key"] if res else None
+        if got != want:
+            fails.append(f"{tk} day-of {its[-1]['title'][:50]!r}: filed under {got!r}, expected {want!r}")
+        if res and rows[-1]["kind"] == "dayof" and not res[0].get("day_of"):
+            fails.append(f"{tk} day-of: promoted row keeps no link to its schedule")
+    # a period that already has a results release keeps it; the day-of row is dropped
+    rows = [E.parse_item("CRIS", "Curis Inc", CRIS_S), E.parse_item("CRIS", "Curis Inc", CRIS_D),
+            {"kind": "results", "period_key": "2026Q3", "published_et": "2026-11-12 16:00", "url": "x", "title": "t"}]
+    if sum(r["kind"] == "results" for r in E.promote_day_releases(rows)) != 1:
+        fails.append("CRIS day-of: a period with a results release got a second one")
+    return fails
+
+
 def main():
     fails = []
     for tk, name, item, want in CASES + CONSTRUCTED:
         got = E.parse_item(tk, name, item)
         if want is None:
-            if got is not None:
+            if got is not None and got.get("kind") != "dayof":   # a day-of row is never shown by itself
                 fails.append(f"{tk} {item['title'][:60]!r}: expected no row, got {got.get('kind')}")
             continue
         if got is None:
@@ -327,10 +397,12 @@ def main():
         for k, v in want.items():
             if got.get(k) != v:
                 fails.append(f"{tk} {item['title'][:60]!r}: {k}={got.get(k)!r}, expected {v!r}")
+    fails += day_of_checks()
     if fails:
         print("FAIL test_earnings_dates_parse:\n  " + "\n  ".join(fails))
         return 1
-    print(f"ok test_earnings_dates_parse: {len(CASES)} real releases and {len(CONSTRUCTED)} constructed variants parsed as expected")
+    print(f"ok test_earnings_dates_parse: {len(CASES)} real releases and {len(CONSTRUCTED)} constructed variants parsed as expected; "
+          f"{len(DAY_OF)} day-of cases")
     return cache_checks()
     return 0
 

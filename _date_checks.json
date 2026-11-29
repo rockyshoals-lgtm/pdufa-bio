@@ -471,11 +471,18 @@
    "note": "Opened Atossa Q3 release 2026-11-10: 'The Company anticipates topline data from the Phase 2 EVANGELINE study' ... 'in the second quarter of 2027.' FMP press-release index (lead only) shows no later co"
   },
   "readout_atos_2026-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-11-29",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/atossa-therapeutics-reports-third-quarter-2026-financial-results-and-provides-a-corporate-update-302933991.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Atossa 2026-11-10: arms enrollment complete, 'select data will be presented at SABCS in December 2026.' Only month given; no newer Atossa release."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/atossa-therapeutics-reports-third-quarter-2026-financial-results-and-provides-a-corporate-update-302933991.html",
+    "by": "red team 2026-11-17",
+    "note": "Opened Atossa 2026-11-10: arms enrollment complete, 'select data will be presented at SABCS in December 2026.' Only month given; no newer Atossa release."
+   }
   },
   "readout_atos_2026-12-31-x": {
    "checked": "2026-11-26",
