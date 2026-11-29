@@ -113,6 +113,7 @@ Full archive: https://www.pdufa.bio/decisions
 - /adcomm - advisory committee meetings and outcomes
 - /readouts - clinical trial readouts, by month
 - /conferences - medical conference presentations by US-listed sponsors
+- /conferences/abstract-dates - every upcoming abstract submission deadline, acceptance notice and abstract release for the medical meetings whose organiser publishes them, in date order, each from the organiser's own page
 - /research/fda-decision-timing - does the FDA decide early? Sourced cases only
 - /research/fda-decision-timing/since-2024 - every sourced FDA decision since January 2024: early, on the goal date or late, by year, with CRL counts by timing, extended goal dates shown against both dates, weekend and holiday goal dates, every excluded candidate counted by reason (CSV)
 - /research/fda-approval-weekdays - the weekday of every FDA original and efficacy supplement approval action date in Drugs@FDA since January 2025, with the Orange Book's NDA approval dates since 1982, US federal holidays, and the 2026 decisions whose goal date fell on a weekend or holiday (two CSVs)

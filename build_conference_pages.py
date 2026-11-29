@@ -118,7 +118,8 @@ def key_dates_html(c, today=None):
             f'<div class="card"><div style="font-size:13.5px">{"".join(rows)}</div>'
             f'<div class="note" style="margin:8px 0 0">From the organiser\'s {named}'
             + (f', read {esc(read_h)}' if read_h else '') + '. Dates the organiser gives only as a part of a month are '
-            'shown as given, and times are as the organiser states them.</div></div>')
+            'shown as given, and times are as the organiser states them. <a href="/conferences/abstract-dates" '
+            'style="color:#6fb6ff">Abstract dates for every meeting</a>.</div></div>')
 
 
 def core_html(c, pres, mined):
