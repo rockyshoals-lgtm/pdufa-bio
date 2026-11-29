@@ -264,6 +264,17 @@ def six_k_checks():
          "quarter 2025 were reported", "2025-05-02 08:00", None),
         ("CORRECTION: argenx Reports Third Quarter 2025 Financial Results", "2025-10-31 08:00", None),
         ("Alvotech Reports Restated Financial Results for First Six Months of 2025", "2025-09-01 08:00", None),
+        # third red team: newswire datelines must end the headline too
+        ("Company X Announces Board Change VANCOUVER, British Columbia, Nov. 12, 2025 (GLOBE NEWSWIRE) -- Company X "
+         "Inc. reports third quarter 2025 financial results today", "2025-11-12 08:00", None),
+        ("Kazia Provides Corporate Update -- Kazia Therapeutics reports Q3 2025 financial results", "2025-11-12 08:00",
+         None),
+        ("Company Y Appoints Chief Medical Officer /PRNewswire/ -- Company Y reports third quarter 2025 financial "
+         "results", "2025-11-12 08:00", None),
+        ("argenx Reports Third Quarter 2025 Financial Results Amsterdam, the Netherlands, October 31, 2025 - argenx "
+         "today issued a correction to its release", "2025-10-31 07:00", None),
+        ("Alvotech Reports Financial Results for First Six Months of 2025 and Provides Business Update REYKJAVIK, "
+         "ICELAND (August 13, 2025)", "2025-08-13 16:30", "2025H1"),
     ]
     for text, acc_et, want in SIX:
         st, _, k, where = S.status_6k(text, acc_et)

@@ -358,7 +358,10 @@ P_LEAD6 = re.compile(r"^(?:\s*(?:EX-99\.?0?1|Exhibit\s+99\.?0?1|PRESS\s+RELEASE|
                      r"Regulated\s+information|Inside\s+information|Ad\s+hoc\s+announcement)\b[\s:|.-]*)+", re.I)
 P_DATELINE = re.compile(r"\b(?:(?:January|February|March|April|May|June|July|August|September|October|November|"
                         r"December)\s+\d{1,2},?\s+20\d\d|\d{1,2}\s+(?:January|February|March|April|May|June|July|"
-                        r"August|September|October|November|December)\s+20\d\d|20\d\d-\d\d-\d\d)\b|\s[-–—|]\s|"
+                        r"August|September|October|November|December)\s+20\d\d|20\d\d-\d\d-\d\d|"
+                        r"(?:Jan|Feb|Mar|Apr|Aug|Sept?|Oct|Nov|Dec)\.\s+\d{1,2},?\s+20\d\d)\b|\s[-–—|]\s|--|"
+                        r"/\s*PRNewswire|\(\s*GLOBE\s+NEWSWIRE|\(\s*BUSINESS\s+WIRE|ACCESSWIRE|"
+                        r"(?-i:\b[A-Z]{3,}(?:[ -][A-Z]{2,})*,\s)|"   # an upper-case place: 'BOSTON, ' (case kept: the rest is re.I)
                         r"\b[A-Z][a-z]+,\s+(?:the\s+)?(?:Netherlands|Belgium|France|Switzerland|"
                         r"Iceland|Israel|Denmark|Germany|Austria|Sweden|Ireland|Japan|China|Hong\s+Kong|United\s+Kingdom|UK)\b", re.I)
 P_NOT6 = re.compile(r"\bannual\s+report\b|\b20-F\b|\bcorrect(?:ion|ed|s)?\b|\brestat\w*|\bamend\w*|\brevised\b|"
@@ -369,11 +372,13 @@ P_NOT6 = re.compile(r"\bannual\s+report\b|\b20-F\b|\bcorrect(?:ion|ed|s)?\b|\bre
 def headline_6k(text):
     """(headline, the headline with the next words) of the EX-99.1 release: its opening words, cut at the first
     dateline, date or dash lead-in. The longer form is only for the rejection words (a headline cut inside 'Annual
-    Report')."""
-    t = P_LEAD6.sub("", (text or "")[:400]).strip()
+    Report', a correction said in the opening sentence)."""
+    t = P_LEAD6.sub("", (text or "")[:500]).strip()
     m = P_DATELINE.search(t)
-    end = m.start() if m else 160
-    return t[:end].strip(" ,;:"), t[:end + 40]
+    if not m or m.start() > 200:
+        return "", t[:240]              # no dateline where a headline ends: the body may be in reach, so nothing is read
+    end = m.start()
+    return t[:end].strip(" ,;:"), t[:end + 160]   # the dateline and opening sentence: 'today issued a correction'
 
 
 def read_6k(cik, acc, accepted):
