@@ -91,17 +91,32 @@ def main():
 
         # 2026-11-28: the organiser's own abstract calendar, where conferences.json carries it (key_dates, read
         # from the organiser's Dates to Know page). Answered in the organiser's words and precision.
-        kd = {k.get("kind"): k for k in (nxt.get("key_dates") or [])} if nxt.get("key_dates_source") else {}
+        # The FIRST entry of each kind answers its question: the organiser's general deadline, not a members-only
+        # extension listed after it (AAIC 2027: Jan 11 general, Jan 18 ISTAART; 2026-11-29).
+        kd = {}
+        for k in (nxt.get("key_dates") or []) if nxt.get("key_dates_source") else []:
+            kd.setdefault(k.get("kind"), k)
+        pg = lambda r: r.get("source_page") if r.get("source") else (nxt.get('key_dates_page') or 'Dates to Know')
         if "release" in kd:
             r = kd["release"]
             qa.append((f"When are {code} {year} abstracts released?",
-                       f"{r['when']}, according to the organiser's Dates to Know page: "
+                       f"{r['when']}, according to the organiser's {pg(r)} page: "
                        f"{r['what'][0].lower() + r['what'][1:]}."
                        + (f" Abstract titles post earlier: {kd['titles']['when']}." if "titles" in kd else "")))
+        if "lba_release" in kd:
+            r = kd["lba_release"]
+            qa.append((f"When are {code} {year} late-breaking abstracts released?",
+                       f"{r['when']}, according to the organiser's {pg(r)} page: "
+                       f"{r['what'][0].lower() + r['what'][1:]}."))
         if "submission_deadline" in kd:
             r = kd["submission_deadline"]
+            # An organiser's extension must not be hidden behind the original date (AD/PD 2027: Sep 1, extended
+            # to Sep 8; 2026-11-29). Only an entry the organiser itself calls an extension counts.
+            ext = next((k for k in nxt.get("key_dates") or [] if k.get("kind") == "submission_deadline"
+                        and k is not r and str(k.get("what", "")).lower().startswith("extended")), None)
             qa.append((f"What is the {code} {year} abstract submission deadline?",
-                       f"{r['when']}, according to the organiser's Dates to Know page."
+                       f"{r['when']}, according to the organiser's {pg(r)} page."
+                       + (f" The organiser extended it to {ext['when']}." if ext else "")
                        + (f" The late-breaking deadline is {kd['lba_deadline']['when']}." if "lba_deadline" in kd else "")))
 
         pres = BC.presenters_for(nxt, presenters) if hasattr(BC, "presenters_for") else []

@@ -1723,7 +1723,7 @@
   },
   {
    "source": "/company/quince",
-   "destination": "/ticker/QNCX",
+   "destination": "/ticker/IRLA",
    "permanent": true
   },
   {
@@ -2919,6 +2919,16 @@
   {
    "source": "/ticker/KPTIQ",
    "destination": "/ticker/KPTI",
+   "permanent": true
+  },
+  {
+   "source": "/ticker/QNCX",
+   "destination": "/ticker/IRLA",
+   "permanent": true
+  },
+  {
+   "source": "/ticker/QNCX",
+   "destination": "/ticker/IRLA",
    "permanent": true
   },
   {

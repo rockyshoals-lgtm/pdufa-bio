@@ -236,7 +236,60 @@
    "end": "2026-12-11",
    "city": "San Antonio, US",
    "focus": "Breast cancer",
-   "source": "https://www.sabcs.org/"
+   "source": "https://www.sabcs.org/",
+   "key_dates_source": "https://sabcs.org/abstracts/",
+   "key_dates_read": "2026-11-28",
+   "key_dates_page": "Abstracts",
+   "key_dates": [
+    {
+     "when": "May 1, 2026",
+     "iso": "2026-05-01",
+     "kind": "submission_open",
+     "what": "Call for abstracts opens"
+    },
+    {
+     "when": "July 13, 2026, 11:59 PM CT",
+     "iso": "2026-07-13",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "Early September 2026",
+     "iso": null,
+     "kind": "notify",
+     "what": "Abstract decision notifications"
+    },
+    {
+     "when": "September 30, 2026, 11:59 PM CT",
+     "iso": "2026-09-30",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission and edit period ends (it ran September 1-30)"
+    },
+    {
+     "when": "Mid October 2026",
+     "iso": null,
+     "kind": "notify",
+     "what": "Late-breaking abstract notifications"
+    },
+    {
+     "when": "October 30, 2026",
+     "iso": "2026-10-30",
+     "kind": "titles",
+     "what": "Abstract titles released online"
+    },
+    {
+     "when": "November 23, 2026",
+     "iso": "2026-11-23",
+     "kind": "release",
+     "what": "Full abstract text released online"
+    },
+    {
+     "when": "December 8-11, 2026",
+     "iso": "2026-12-08",
+     "kind": "meeting",
+     "what": "San Antonio Breast Cancer Symposium 2026, San Antonio"
+    }
+   ]
   },
   {
    "code": "ASH",
@@ -245,7 +298,48 @@
    "end": "2026-12-15",
    "city": "New Orleans, US",
    "focus": "Haematology",
-   "source": "https://www.hematology.org/meetings/annual-meeting"
+   "source": "https://www.hematology.org/meetings/annual-meeting",
+   "key_dates_source": "https://www.hematology.org/meetings/annual-meeting",
+   "key_dates_read": "2026-11-28",
+   "key_dates_page": "Annual Meeting",
+   "key_dates": [
+    {
+     "when": "June 2, 2026",
+     "iso": "2026-06-02",
+     "kind": "submission_open",
+     "what": "Abstract submissions open"
+    },
+    {
+     "when": "August 4, 2026, 11:59 PM Pacific time",
+     "iso": "2026-08-04",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "October 28, 2026, 11:59 PM Pacific time",
+     "iso": "2026-10-28",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission deadline"
+    },
+    {
+     "when": "November 4, 2026, 9:00 AM Eastern time",
+     "iso": "2026-11-04",
+     "kind": "release",
+     "what": "Abstracts available online"
+    },
+    {
+     "when": "December 7, 2026",
+     "iso": "2026-12-07",
+     "kind": "lba_release",
+     "what": "Late-breaking abstracts available online"
+    },
+    {
+     "when": "December 12-15, 2026",
+     "iso": "2026-12-12",
+     "kind": "meeting",
+     "what": "68th ASH Annual Meeting and Exposition, Ernest N. Morial Convention Center, New Orleans"
+    }
+   ]
   },
   {
    "code": "ESMO IO",
@@ -380,7 +474,60 @@
    "city": "Barcelona, ES",
    "focus": "Neurology, neurodegeneration",
    "source": "https://adpd.kenes.com/",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://adpd.kenes.com/abstract-submission/",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Late-Breaking Abstract Submission",
+   "key_dates": [
+    {
+     "when": "May 2026",
+     "iso": null,
+     "kind": "submission_open",
+     "what": "Abstract submission opens"
+    },
+    {
+     "when": "September 1, 2026",
+     "iso": "2026-09-01",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "September 8, 2026",
+     "iso": "2026-09-08",
+     "kind": "submission_deadline",
+     "what": "Extended abstract submission deadline"
+    },
+    {
+     "when": "September 2026",
+     "iso": null,
+     "kind": "submission_open",
+     "what": "Late-breaking submission opens"
+    },
+    {
+     "when": "Mid-October 2026",
+     "iso": null,
+     "kind": "notify",
+     "what": "Notifications to abstract submitters"
+    },
+    {
+     "when": "November 18, 2026, midnight CET",
+     "iso": "2026-11-18",
+     "kind": "lba_deadline",
+     "what": "Late-breaking submission deadline"
+    },
+    {
+     "when": "December 2, 2026",
+     "iso": "2026-12-02",
+     "kind": "notify",
+     "what": "Notification to late-breaking authors (the organiser will post any revised date)"
+    },
+    {
+     "when": "March 16-20, 2027",
+     "iso": "2027-03-16",
+     "kind": "meeting",
+     "what": "AD/PD 2027 Conference, Barcelona"
+    }
+   ]
   },
   {
    "code": "AAD",
@@ -398,7 +545,60 @@
    "end": "2027-04-07",
    "city": "Orlando, US",
    "focus": "Cancer research",
-   "source": "https://www.aacr.org/meeting/aacr-annual-meeting-2027/"
+   "source": "https://www.aacr.org/meeting/aacr-annual-meeting-2027/",
+   "key_dates": [
+    {
+     "when": "September 28, 2026",
+     "iso": "2026-09-28",
+     "kind": "submission_open",
+     "what": "Regular abstract submission opens"
+    },
+    {
+     "when": "November 10, 2026, 11:59 PM ET",
+     "iso": "2026-11-10",
+     "kind": "submission_deadline",
+     "what": "Regular abstract submission deadline"
+    },
+    {
+     "when": "December 21, 2026",
+     "iso": "2026-12-21",
+     "kind": "notify",
+     "what": "Regular abstract status notifications sent"
+    },
+    {
+     "when": "January 6, 2027, 11:59 PM ET",
+     "iso": "2027-01-06",
+     "kind": "lba_deadline",
+     "what": "Late-breaking and clinical trials abstract submission deadline"
+    },
+    {
+     "when": "February 3, 2027",
+     "iso": "2027-02-03",
+     "kind": "notify",
+     "what": "Late-breaking and clinical trials abstract notifications sent"
+    },
+    {
+     "when": "March 2, 2027, 4:30 PM ET",
+     "iso": "2027-03-02",
+     "kind": "release",
+     "what": "Regular abstract titles and texts posted to the online itinerary planner; late-breaking and clinical trials abstract titles posted the same day, with their texts embargoed until April 2, 2027"
+    },
+    {
+     "when": "April 2, 2027, 12:00 PM ET",
+     "iso": "2027-04-02",
+     "kind": "lba_release",
+     "what": "Late-breaking and clinical trials abstract texts posted to the online itinerary planner and meeting app"
+    },
+    {
+     "when": "April 2, 2027, 3:00 PM ET",
+     "iso": "2027-04-02",
+     "kind": "meeting",
+     "what": "AACR Annual Meeting 2027 begins, Orange County Convention Center"
+    }
+   ],
+   "key_dates_source": "https://www.aacr.org/meeting/aacr-annual-meeting-2027/key-dates/",
+   "key_dates_read": "2026-11-28",
+   "key_dates_page": "Key Dates"
   },
   {
    "code": "ESCMID",
@@ -408,7 +608,42 @@
    "city": "Stockholm, SE",
    "focus": "Infectious disease",
    "source": "https://escmid.org/congress-events/escmid-global",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://www.escmid.org/congress-events/escmid-global/",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "ESCMID Global (Important Dates)",
+   "key_dates": [
+    {
+     "when": "October 7, 2026",
+     "iso": "2026-10-07",
+     "kind": "submission_open",
+     "what": "Abstract submission opens"
+    },
+    {
+     "when": "November 18, 2026",
+     "iso": "2026-11-18",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "February 1, 2027",
+     "iso": "2027-02-01",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission opens"
+    },
+    {
+     "when": "February 12, 2027",
+     "iso": "2027-02-12",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission deadline"
+    },
+    {
+     "when": "April 9-13, 2027",
+     "iso": "2027-04-09",
+     "kind": "meeting",
+     "what": "ESCMID Global 2027, Stockholm, Sweden"
+    }
+   ]
   },
   {
    "code": "ACC",
@@ -417,7 +652,42 @@
    "end": "2027-04-12",
    "city": "Houston, US",
    "focus": "Cardiovascular",
-   "source": "https://accscientificsession.acc.org/"
+   "source": "https://accscientificsession.acc.org/",
+   "key_dates_source": "https://accscientificsession.acc.org/Submit-Your-Science/Late-Breaking-Clinical-Trials",
+   "key_dates_read": "2026-11-28",
+   "key_dates_page": "Late-Breaking Clinical Trials",
+   "key_dates": [
+    {
+     "when": "August 25, 2026",
+     "iso": "2026-08-25",
+     "kind": "submission_open",
+     "what": "Abstracts and cases submission opens"
+    },
+    {
+     "when": "October 8, 2026, 1 p.m. ET",
+     "iso": "2026-10-08",
+     "kind": "submission_deadline",
+     "what": "Abstracts and cases submission closes"
+    },
+    {
+     "when": "October 20, 2026",
+     "iso": "2026-10-20",
+     "kind": "submission_open",
+     "what": "Late-breaking clinical trial submission opens"
+    },
+    {
+     "when": "December 1, 2026, 1 p.m. ET",
+     "iso": "2026-12-01",
+     "kind": "lba_deadline",
+     "what": "Late-breaking clinical trial submission closes"
+    },
+    {
+     "when": "April 10-12, 2027",
+     "iso": "2027-04-10",
+     "kind": "meeting",
+     "what": "ACC.27 together with the World Congress of Cardiology, Houston"
+    }
+   ]
   },
   {
    "code": "AAN",
@@ -426,7 +696,48 @@
    "end": "2027-05-05",
    "city": "Washington DC, US",
    "focus": "Neurology",
-   "source": "https://www.aan.com/events/upcoming-events"
+   "source": "https://www.aan.com/events/upcoming-events",
+   "key_dates_source": "https://www.aan.com/events/annual-meeting/abstracts",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Annual Meeting Abstracts",
+   "key_dates": [
+    {
+     "when": "December 1, 2026",
+     "iso": "2026-12-01",
+     "kind": "submission_open",
+     "what": "Late-breaking Science abstract submission opens"
+    },
+    {
+     "when": "Late January 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Abstract notifications emailed to first authors"
+    },
+    {
+     "when": "February 10, 2027, 11:59 p.m. CT",
+     "iso": "2027-02-10",
+     "kind": "lba_deadline",
+     "what": "Late-breaking Science abstract submissions due"
+    },
+    {
+     "when": "Mid-March 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Late-breaking Science abstract notifications emailed to first authors"
+    },
+    {
+     "when": "March 18, 2027",
+     "iso": "2027-03-18",
+     "kind": "release",
+     "what": "Accepted abstracts released to the public and available to view online"
+    },
+    {
+     "when": "May 1-5, 2027",
+     "iso": "2027-05-01",
+     "kind": "meeting",
+     "what": "2027 AAN Annual Meeting, Washington, DC, and online"
+    }
+   ]
   },
   {
    "code": "APA",
@@ -436,7 +747,24 @@
    "city": "New York, US",
    "focus": "Psychiatry",
    "source": "https://psychiatry.org/Psychiatrists/Meetings",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://www.psychiatry.org/psychiatrists/meetings/annual-meeting",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "2027 Annual Meeting",
+   "key_dates": [
+    {
+     "when": "January 8, 2027, 2:00 p.m. ET",
+     "iso": "2027-01-08",
+     "kind": "lba_deadline",
+     "what": "Clinical trials data submissions close for the 2027 Clinical Trials Plenary"
+    },
+    {
+     "when": "May 1-5, 2027",
+     "iso": "2027-05-01",
+     "kind": "meeting",
+     "what": "APA 2027 Annual Meeting, New York City"
+    }
+   ]
   },
   {
    "code": "ASGCT",
@@ -445,7 +773,74 @@
    "end": "2027-05-07",
    "city": "Philadelphia, US",
    "focus": "Gene and cell therapy",
-   "source": "https://annualmeeting.asgct.org/about/future-annual-meetings"
+   "source": "https://annualmeeting.asgct.org/about/future-annual-meetings",
+   "key_dates_source": "https://annualmeeting.asgct.org/abstracts/submission-information",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Abstract Submission Information",
+   "key_dates": [
+    {
+     "when": "November 10, 2026",
+     "iso": "2026-11-10",
+     "kind": "submission_open",
+     "what": "Abstract submission site opens"
+    },
+    {
+     "when": "January 15, 2027, 11:59 PM ET",
+     "iso": "2027-01-15",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "March 1, 2027",
+     "iso": "2027-03-01",
+     "kind": "notify",
+     "what": "Abstract notifications sent"
+    },
+    {
+     "when": "March 15, 2027",
+     "iso": "2027-03-15",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission site opens"
+    },
+    {
+     "when": "March 29, 2027, 11:59 PM ET",
+     "iso": "2027-03-29",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission deadline"
+    },
+    {
+     "when": "April 5, 2027, 4:30 PM ET",
+     "iso": "2027-04-05",
+     "kind": "preview",
+     "what": "Abstracts media release date, ahead of the public embargo date"
+    },
+    {
+     "when": "April 19, 2027",
+     "iso": "2027-04-19",
+     "kind": "notify",
+     "what": "Late-breaking abstract notifications sent"
+    },
+    {
+     "when": "April 19, 2027, 4:30 PM ET",
+     "iso": "2027-04-19",
+     "kind": "release",
+     "what": "Abstracts available online (embargo date)"
+    },
+    {
+     "when": "April 26, 2027, 4:30 PM ET",
+     "iso": "2027-04-26",
+     "kind": "lba_release",
+     "what": "Late-breaking abstracts available online (embargo date)"
+    },
+    {
+     "when": "May 3-7, 2027",
+     "iso": "2027-05-03",
+     "kind": "meeting",
+     "what": "ASGCT 2027 Annual Meeting, Philadelphia, PA",
+     "source": "https://annualmeeting.asgct.org/about/future-annual-meetings",
+     "source_page": "Future Annual Meetings"
+    }
+   ]
   },
   {
    "code": "ESMO Breast",
@@ -455,7 +850,44 @@
    "city": "Milan, IT",
    "focus": "Oncology, breast",
    "source": "https://www.esmo.org/meeting-calendar/esmo-breast-cancer-2027",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://www.esmo.org/meeting-calendar/esmo-breast-cancer-2027/abstracts",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "ESMO Breast Cancer 2027: Abstracts",
+   "key_dates": [
+    {
+     "when": "February 2, 2027, 14:00 UTC",
+     "iso": "2027-02-02",
+     "kind": "submission_deadline",
+     "what": "Deadline for regular and Trial in Progress abstracts, and for the intent to submit a late-breaking abstract"
+    },
+    {
+     "when": "Early March 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Regular abstract outcome notifications expected"
+    },
+    {
+     "when": "April 6, 2027, 14:00 UTC",
+     "iso": "2027-04-06",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract deadline"
+    },
+    {
+     "when": "Mid-April 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Late-breaking abstract outcome notifications expected"
+    },
+    {
+     "when": "May 12-14, 2027",
+     "iso": "2027-05-12",
+     "kind": "meeting",
+     "what": "ESMO Breast Cancer 2027, Milan, Italy",
+     "source": "https://www.esmo.org/meeting-calendar/esmo-breast-cancer-2027",
+     "source_page": "ESMO Breast Cancer 2027"
+    }
+   ]
   },
   {
    "code": "HRS",
@@ -483,7 +915,54 @@
    "end": "2027-05-18",
    "city": "Washington DC, US",
    "focus": "GI and hepatology",
-   "source": "https://ddw.org/"
+   "source": "https://ddw.org/",
+   "key_dates_source": "https://ddw.org/presenters/submit-an-abstract/",
+   "key_dates_read": "2026-11-28",
+   "key_dates_page": "Submit an Abstract",
+   "key_dates": [
+    {
+     "when": "October 22, 2026, 09:00 Eastern time",
+     "iso": "2026-10-22",
+     "kind": "submission_open",
+     "what": "Abstract submission opens"
+    },
+    {
+     "when": "December 2, 2026, 21:00 Eastern time",
+     "iso": "2026-12-02",
+     "kind": "submission_deadline",
+     "what": "Abstract submission closes"
+    },
+    {
+     "when": "February 9, 2027",
+     "iso": "2027-02-09",
+     "kind": "notify",
+     "what": "Abstract notifications sent to presenting authors"
+    },
+    {
+     "when": "March 10, 2027, 09:00 Eastern time",
+     "iso": "2027-03-10",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission opens"
+    },
+    {
+     "when": "March 17, 2027, 17:00 Eastern time",
+     "iso": "2027-03-17",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission closes"
+    },
+    {
+     "when": "March 31, 2027",
+     "iso": "2027-03-31",
+     "kind": "notify",
+     "what": "Late-breaking abstract notifications sent to presenting authors"
+    },
+    {
+     "when": "May 15-18, 2027",
+     "iso": "2027-05-15",
+     "kind": "meeting",
+     "what": "Digestive Disease Week 2027, Washington, D.C. and online"
+    }
+   ]
   },
   {
    "code": "AUA",
@@ -584,7 +1063,60 @@
    "city": "Berlin, DE",
    "focus": "Rheumatology",
    "source": "https://congress.eular.org/about",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://congress.eular.org/about",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "About EULAR Congress (key dates)",
+   "key_dates": [
+    {
+     "when": "October 1, 2026",
+     "iso": "2026-10-01",
+     "kind": "submission_open",
+     "what": "Abstract submission opens"
+    },
+    {
+     "when": "January 15, 2027",
+     "iso": "2027-01-15",
+     "kind": "submission_deadline",
+     "what": "Abstract submission closes"
+    },
+    {
+     "when": "Week of March 22, 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Abstract results announced"
+    },
+    {
+     "when": "Week of March 22, 2027",
+     "iso": null,
+     "kind": "titles",
+     "what": "Abstract titles published online"
+    },
+    {
+     "when": "April 12, 2027",
+     "iso": "2027-04-12",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission opens"
+    },
+    {
+     "when": "April 27, 2027",
+     "iso": "2027-04-27",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission closes"
+    },
+    {
+     "when": "Week of May 3, 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Late-breaking abstract results announced"
+    },
+    {
+     "when": "June 9-12, 2027",
+     "iso": "2027-06-09",
+     "kind": "meeting",
+     "what": "EULAR 2027 Congress, Messe Berlin"
+    }
+   ]
   },
   {
    "code": "EHA",
@@ -593,7 +1125,68 @@
    "end": "2027-06-13",
    "city": "Barcelona, ES",
    "focus": "Haematology",
-   "source": "https://ehaweb.org/connect-network/eha2027-congress"
+   "source": "https://ehaweb.org/connect-network/eha2027-congress",
+   "key_dates_source": "https://ehaweb.org/connect-network/eha2027-congress/eha2027-abstract-submission",
+   "key_dates_read": "2026-11-28",
+   "key_dates_page": "EHA2027 abstract submission",
+   "key_dates": [
+    {
+     "when": "January 1, 2027",
+     "iso": "2027-01-01",
+     "kind": "submission_open",
+     "what": "Abstract submission opens"
+    },
+    {
+     "when": "March 1, 2027, 23:59 CET",
+     "iso": "2027-03-01",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "April 23, 2027",
+     "iso": "2027-04-23",
+     "kind": "notify",
+     "what": "Deadline for telling authors how their abstracts were allocated"
+    },
+    {
+     "when": "April 30, 2027",
+     "iso": "2027-04-30",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission opens"
+    },
+    {
+     "when": "May 6, 2027, 09:00 CEST",
+     "iso": "2027-05-06",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission deadline"
+    },
+    {
+     "when": "May 11, 2027, 15:30 CEST",
+     "iso": "2027-05-11",
+     "kind": "release",
+     "what": "Accepted abstracts available online"
+    },
+    {
+     "when": "May 21, 2027",
+     "iso": "2027-05-21",
+     "kind": "notify",
+     "what": "Deadline for telling authors how their late-breaking abstracts were allocated"
+    },
+    {
+     "when": "June 1, 2027, 15:30 CEST",
+     "iso": "2027-06-01",
+     "kind": "lba_release",
+     "what": "Accepted late-breaking abstracts available online"
+    },
+    {
+     "when": "June 10-13, 2027",
+     "iso": "2027-06-10",
+     "kind": "meeting",
+     "what": "EHA2027 Congress, Barcelona, Spain",
+     "source": "https://ehaweb.org/connect-network/eha2027-congress",
+     "source_page": "EHA2027 Congress"
+    }
+   ]
   },
   {
    "code": "EAN",
@@ -603,7 +1196,62 @@
    "city": "Gothenburg, SE",
    "focus": "Neurology",
    "source": "https://ean.org/meet/congresses/future-congresses",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://www.ean.org/congress2027/abstracts/public-submission-instructions",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Public Submission Instructions",
+   "key_dates": [
+    {
+     "when": "October 29, 2026",
+     "iso": "2026-10-29",
+     "kind": "submission_open",
+     "what": "Public abstract submission opens"
+    },
+    {
+     "when": "January 14, 2027, 23:59 CET",
+     "iso": "2027-01-14",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "Mid-March 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Notification of acceptance or rejection"
+    },
+    {
+     "when": "April 1, 2027",
+     "iso": "2027-04-01",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission opens"
+    },
+    {
+     "when": "May 5, 2027, 23:59 CEST",
+     "iso": "2027-05-05",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission deadline"
+    },
+    {
+     "when": "Mid-May 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Notification of late-breaking acceptance or rejection"
+    },
+    {
+     "when": "June 11, 2027, 18:30 CEST",
+     "iso": "2027-06-11",
+     "kind": "release",
+     "what": "Abstract embargo lifts"
+    },
+    {
+     "when": "June 12-15, 2027",
+     "iso": "2027-06-12",
+     "kind": "meeting",
+     "what": "13th EAN Congress, Gothenburg, Sweden",
+     "source": "https://www.ean.org/meet/congresses/future-congresses",
+     "source_page": "Future Congresses"
+    }
+   ]
   },
   {
    "code": "EASL",
@@ -612,7 +1260,66 @@
    "end": "2027-06-19",
    "city": "London, UK",
    "focus": "Hepatology",
-   "source": "https://easl.eu/easl-congress/future-easl-congress-dates/"
+   "source": "https://www.easlcongress.eu/",
+   "key_dates_source": "https://www.easlcongress.eu/abstracts/",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Abstract submission",
+   "key_dates": [
+    {
+     "when": "September 28, 2026",
+     "iso": "2026-09-28",
+     "kind": "submission_open",
+     "what": "Abstract submission opens"
+    },
+    {
+     "when": "January 19, 2027",
+     "iso": "2027-01-19",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "April 6, 2027",
+     "iso": "2027-04-06",
+     "kind": "notify",
+     "what": "Abstract notification"
+    },
+    {
+     "when": "April 7, 2027",
+     "iso": "2027-04-07",
+     "kind": "submission_open",
+     "what": "Late-breaker submission opens"
+    },
+    {
+     "when": "April 20, 2027",
+     "iso": "2027-04-20",
+     "kind": "lba_deadline",
+     "what": "Late-breaker submission deadline"
+    },
+    {
+     "when": "May 11, 2027",
+     "iso": "2027-05-11",
+     "kind": "notify",
+     "what": "Late-breaker abstract notifications"
+    },
+    {
+     "when": "June 2, 2027, 8:00 CEST",
+     "iso": "2027-06-02",
+     "kind": "release",
+     "what": "Embargo lifts for abstracts in oral and poster sessions, except General Sessions I and II, the Late-breaker Session, late-breaker posters and abstracts pre-selected for a press release"
+    },
+    {
+     "when": "June 16, 2027, 8:00 CEST",
+     "iso": "2027-06-16",
+     "kind": "lba_release",
+     "what": "Embargo lifts for late-breaker abstracts and General Session I and II abstracts, at the opening of the congress"
+    },
+    {
+     "when": "June 16-19, 2027",
+     "iso": "2027-06-16",
+     "kind": "meeting",
+     "what": "EASL Congress 2027, London, United Kingdom and online"
+    }
+   ]
   },
   {
    "code": "ADA",
@@ -621,7 +1328,66 @@
    "end": "2027-06-21",
    "city": "Washington DC, US",
    "focus": "Diabetes",
-   "source": "https://professional.diabetes.org/scientific-sessions"
+   "source": "https://professional.diabetes.org/scientific-sessions",
+   "key_dates_source": "https://professional.diabetes.org/scientific-sessions/abstracts",
+   "key_dates_read": "2026-11-28",
+   "key_dates_page": "Abstracts",
+   "key_dates": [
+    {
+     "when": "September 28, 2026",
+     "iso": "2026-09-28",
+     "kind": "submission_open",
+     "what": "Regular abstract submission opens"
+    },
+    {
+     "when": "January 5, 2027, 5:00 PM ET",
+     "iso": "2027-01-05",
+     "kind": "submission_deadline",
+     "what": "Regular abstract submission closes"
+    },
+    {
+     "when": "January 25, 2027",
+     "iso": "2027-01-25",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission opens"
+    },
+    {
+     "when": "March 8, 2027",
+     "iso": "2027-03-08",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission closes"
+    },
+    {
+     "when": "June 11, 2027",
+     "iso": "2027-06-11",
+     "kind": "preview",
+     "what": "Embargoed text of most abstracts available in the meeting app for planning (the embargo still applies)",
+     "source": "https://professional.diabetes.org/scientific-sessions/abstracts/embargo-policy",
+     "source_page": "Embargo Policy"
+    },
+    {
+     "when": "June 18, 2027, 10:30 AM ET",
+     "iso": "2027-06-18",
+     "kind": "embargo",
+     "what": "Embargo lifts for Published Only abstracts",
+     "source": "https://professional.diabetes.org/scientific-sessions/abstracts/embargo-policy",
+     "source_page": "Embargo Policy"
+    },
+    {
+     "when": "June 18, 2027, 6:30 PM ET",
+     "iso": "2027-06-18",
+     "kind": "release",
+     "what": "Embargo lifts for poster abstracts, including late-breaking posters; oral abstracts and symposia stay embargoed until their scheduled start",
+     "source": "https://professional.diabetes.org/scientific-sessions/abstracts/embargo-policy",
+     "source_page": "Embargo Policy"
+    },
+    {
+     "when": "June 18-21, 2027",
+     "iso": "2027-06-18",
+     "kind": "meeting",
+     "what": "2027 Scientific Sessions of the American Diabetes Association, Washington, D.C."
+    }
+   ]
   },
   {
    "code": "ISTH",
@@ -640,8 +1406,63 @@
    "end": "2027-07-21",
    "city": "Chicago, US",
    "focus": "Neurology, Alzheimer's disease",
-   "source": "https://alz.org/futuremeetings",
-   "verified_on": "2026-11-26"
+   "source": "https://aaic.alz.org/",
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://aaic.alz.org/abstracts/overview.asp",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Abstract Submission Overview",
+   "key_dates": [
+    {
+     "when": "November 17, 2026",
+     "iso": "2026-11-17",
+     "kind": "submission_open",
+     "what": "Abstract and session submission opens"
+    },
+    {
+     "when": "January 11, 2027",
+     "iso": "2027-01-11",
+     "kind": "submission_deadline",
+     "what": "Abstract and session submission closes (general deadline)"
+    },
+    {
+     "when": "January 18, 2027",
+     "iso": "2027-01-18",
+     "kind": "submission_deadline",
+     "what": "Abstract and session submission closes (ISTAART member deadline)"
+    },
+    {
+     "when": "Late March 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Abstract and session notifications sent"
+    },
+    {
+     "when": "March 30, 2027",
+     "iso": "2027-03-30",
+     "kind": "submission_open",
+     "what": "Developing Topics (late-breaking) abstract and session submission opens"
+    },
+    {
+     "when": "April 9, 2027",
+     "iso": "2027-04-09",
+     "kind": "lba_deadline",
+     "what": "Developing Topics abstract and session submission closes"
+    },
+    {
+     "when": "May 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Developing Topics notifications sent"
+    },
+    {
+     "when": "July 18-21, 2027",
+     "iso": "2027-07-18",
+     "kind": "meeting",
+     "what": "AAIC 2027, McCormick Place, Chicago, and online",
+     "source": "https://aaic.alz.org/",
+     "source_page": "AAIC 2027"
+    }
+   ]
   },
   {
    "code": "ESC",
@@ -651,7 +1472,36 @@
    "city": "Milan, IT",
    "focus": "Cardiology",
    "source": "https://www.escardio.org/events/congresses/esc-congress/future-destinations/",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://www.escardio.org/events/congresses/esc-congress/",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "ESC Congress 2027",
+   "key_dates": [
+    {
+     "when": "Mid-December 2026",
+     "iso": null,
+     "kind": "submission_open",
+     "what": "Call for Science opens"
+    },
+    {
+     "when": "March 1, 2027",
+     "iso": "2027-03-01",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "June 1, 2027",
+     "iso": "2027-06-01",
+     "kind": "lba_deadline",
+     "what": "Late-Breaking Science submission deadline"
+    },
+    {
+     "when": "August 27-30, 2027",
+     "iso": "2027-08-27",
+     "kind": "meeting",
+     "what": "ESC Congress 2027, Milan, Italy"
+    }
+   ]
   },
   {
    "code": "ERS",
@@ -661,7 +1511,72 @@
    "city": "Milan, IT",
    "focus": "Respiratory",
    "source": "https://www.ersnet.org/congress-and-events/congress",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://www.ersnet.org/congress-and-events/congress/abstract-and-clinical-case-submission/",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Abstract and clinical case submission",
+   "key_dates": [
+    {
+     "when": "December 1, 2026",
+     "iso": "2026-12-01",
+     "kind": "submission_open",
+     "what": "First-round abstract submission opens"
+    },
+    {
+     "when": "February 4, 2027, 23:59 CET",
+     "iso": "2027-02-04",
+     "kind": "submission_deadline",
+     "what": "First-round abstract submission closes"
+    },
+    {
+     "when": "April 29, 2027",
+     "iso": "2027-04-29",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission opens"
+    },
+    {
+     "when": "May 31, 2027, 23:59 CEST",
+     "iso": "2027-05-31",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission closes"
+    },
+    {
+     "when": "June 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "First-round abstract notifications (the organiser says timing may change slightly)"
+    },
+    {
+     "when": "June 9, 2027",
+     "iso": "2027-06-09",
+     "kind": "submission_open",
+     "what": "Randomised controlled trial (RCT) abstract submission opens"
+    },
+    {
+     "when": "June 30, 2027, 23:59 CEST",
+     "iso": "2027-06-30",
+     "kind": "lba_deadline",
+     "what": "Randomised controlled trial (RCT) abstract submission closes"
+    },
+    {
+     "when": "July 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Late-breaking abstract notifications"
+    },
+    {
+     "when": "Early August 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "RCT abstract notifications"
+    },
+    {
+     "when": "September 11-14, 2027",
+     "iso": "2027-09-11",
+     "kind": "meeting",
+     "what": "ERS Congress 2027, Allianz MiCo, Milan, Italy"
+    }
+   ]
   }
  ]
 }

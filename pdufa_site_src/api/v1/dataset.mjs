@@ -797,7 +797,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESC",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-08-31",
    "location": "",
@@ -833,7 +833,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ERS",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-09-09",
    "location": "",
@@ -918,7 +918,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WCLC",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-09-15",
    "location": "",
@@ -2950,7 +2950,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conferences",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-09-28",
    "location": "",
@@ -2979,7 +2979,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conferences",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-09-30",
    "location": "",
@@ -3015,7 +3015,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/EASD",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-10-02",
    "location": "",
@@ -3065,7 +3065,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conferences",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-10-03",
    "location": "",
@@ -3086,7 +3086,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AAO",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-10-12",
    "location": "",
@@ -3107,7 +3107,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACG",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-10-14",
    "location": "",
@@ -3128,7 +3128,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASBMR",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-10-12",
    "location": "",
@@ -3157,7 +3157,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASN",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-10-25",
    "location": "",
@@ -3193,7 +3193,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-10-23",
    "location": "",
@@ -3250,7 +3250,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/IDWeek",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-10-24",
    "location": "",
@@ -3271,7 +3271,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-10-27",
    "location": "",
@@ -3419,7 +3419,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SITC",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-11-08",
    "location": "",
@@ -3669,7 +3669,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AASLD",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-11-09",
    "location": "",
@@ -3705,7 +3705,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACR",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-11-11",
    "location": "",
@@ -3741,7 +3741,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AHA",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-11-09",
    "location": "",
@@ -3762,7 +3762,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACAAI",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-11-16",
    "location": "",
@@ -3783,7 +3783,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SNO",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-11-15",
    "location": "",
@@ -3804,7 +3804,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-11-17",
    "location": "",
@@ -3833,7 +3833,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/CTAD",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-11-19",
    "location": "",
@@ -3862,7 +3862,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ENA",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-11-20",
    "location": "",
@@ -5117,7 +5117,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AES",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-12-08",
    "location": "",
@@ -5138,7 +5138,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-12-06",
    "location": "",
@@ -5159,7 +5159,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SABCS",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-12-11",
    "location": "",
@@ -5251,7 +5251,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASH",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-12-15",
    "location": "",
@@ -5574,7 +5574,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-IO",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2026-12-16",
    "location": "",
@@ -5595,7 +5595,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/JPM",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-01-14",
    "location": "",
@@ -5616,7 +5616,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GI",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-01-23",
    "location": "",
@@ -5637,7 +5637,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WORLD",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-02-04",
    "location": "",
@@ -5658,7 +5658,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GU",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-02-13",
    "location": "",
@@ -5679,7 +5679,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADPD",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-03-20",
    "location": "",
@@ -5700,7 +5700,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAD",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-03-23",
    "location": "",
@@ -5720,7 +5720,7 @@ export default [
   "ta": "Nephrology",
   "cap": "Micro",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/UNCY-olc",
   "_d": {
    "indication": "Hyperphosphatemia in patients with chronic kidney disease on dialysis (Class 2 resubmission after the June 29, 2026 CRL)",
@@ -7320,7 +7320,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-04-07",
    "location": "",
@@ -7341,7 +7341,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESCMID",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-04-13",
    "location": "",
@@ -7362,7 +7362,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACC",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-04-12",
    "location": "",
@@ -7383,7 +7383,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAN",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-05-05",
    "location": "",
@@ -7404,7 +7404,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/APA",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-05-05",
    "location": "",
@@ -7425,7 +7425,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASGCT",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-05-07",
    "location": "",
@@ -7446,7 +7446,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Breast",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-05-14",
    "location": "",
@@ -7467,7 +7467,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/HRS",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-05-16",
    "location": "",
@@ -7488,7 +7488,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATS",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-05-19",
    "location": "",
@@ -7509,7 +7509,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/DDW",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-05-18",
    "location": "",
@@ -7530,7 +7530,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AUA",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-05-24",
    "location": "",
@@ -7551,7 +7551,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERA",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-06-06",
    "location": "",
@@ -7572,7 +7572,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-06-08",
    "location": "",
@@ -7593,7 +7593,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENDO",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-06-07",
    "location": "",
@@ -7614,7 +7614,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EULAR",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-06-12",
    "location": "",
@@ -7635,7 +7635,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EHA",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-06-13",
    "location": "",
@@ -7656,7 +7656,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAN",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-06-15",
    "location": "",
@@ -7677,7 +7677,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASL",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-06-19",
    "location": "",
@@ -7698,7 +7698,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADA",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-06-21",
    "location": "",
@@ -7719,7 +7719,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISTH",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-06-30",
    "location": "",
@@ -7740,7 +7740,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAIC",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-07-21",
    "location": "",
@@ -7761,7 +7761,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESC",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-08-30",
    "location": "",
@@ -7782,7 +7782,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERS",
-  "ua": "2026-11-28T03:21:46Z",
+  "ua": "2026-11-28T04:20:17Z",
   "_d": {
    "end": "2027-09-14",
    "location": "",
@@ -10345,7 +10345,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/VRTX-povetacicept",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": null,
    "indication": "IgA nephropathy",
@@ -10401,7 +10401,7 @@ export default [
   "cap": "Micro",
   "st": "Upcoming",
   "url": "/pdufa/VNDA-imsidolimab",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": null,
    "indication": null,
@@ -10926,7 +10926,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/CORT-relacorilant",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": {
     "nct": "NCT06108219"
@@ -11017,7 +11017,7 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/MLYS-lorundrostat",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": null,
    "indication": "Hypertension",
@@ -11055,7 +11055,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/GILD-anito-cel",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "review": "BLA accepted; pivotal Phase 2 iMMagine-1",
    "note": "PDUFA action date stated by the sponsor",
@@ -11087,7 +11087,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/PRAX-relutrigine",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": {
     "nct": "NCT05818553",
@@ -11152,7 +11152,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/VTRS-mr-107a-02",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "indication": "Moderate-to-severe acute pain (non-opioid)",
    "source_note": "Re-added 2026-08-13 after dataset loss; NDA accepted 2026-05-18, PDUFA 2026-12-27 per Viatris release.",
@@ -11183,7 +11183,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/COGT-bezuclastinib-summit",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": null,
    "indication": "Nonadvanced systemic mastocytosis (NonAdvSM)",
@@ -12053,7 +12053,7 @@ export default [
   "ta": "Immunology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/RHHBY-gazyva",
   "_d": {
    "indication": "Systemic lupus erythematosus (SLE)",
@@ -12445,7 +12445,7 @@ export default [
   "ta": "Neurology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": null,
    "indication": "Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD)",
@@ -12662,7 +12662,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/DYN-z-rostudirsen",
   "_d": {
    "indication": "Duchenne muscular dystrophy amenable to exon 51 skipping",
@@ -12694,7 +12694,7 @@ export default [
   "ta": "Infectious Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/INSM-arikayce",
   "_d": {
    "indication": "MAC lung disease, as part of a combination antibacterial drug regimen",
@@ -12728,7 +12728,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/PRAX-ulixacaltamide",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": {
     "nct": "NCT05818553",
@@ -12781,7 +12781,7 @@ export default [
   "oc": null,
   "dcd": null,
   "url": "/pdufa/PHAR-joenja",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": null,
    "indication": "Activated PI3K-delta syndrome (APDS), children aged 4 years and older weighing 13 kg or more (lower-dose formulation)",
@@ -12814,7 +12814,7 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/AGIO-mitapivat",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": null,
    "indication": "Sickle cell disease (sNDA)",
@@ -12862,7 +12862,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/GILD-yeztugo",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": {
     "nct": "NCT06333808",
@@ -12911,7 +12911,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/BBIO-infigratinib",
   "_d": {
    "indication": "Children with achondroplasia",
@@ -12944,7 +12944,7 @@ export default [
   "ta": "Oncology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/VSTM-avmapki-fakzynja-blister-pack",
   "_d": {
    "indication": "New blister-pack presentation of the approved AVMAPKI FAKZYNJA co-pack (priority review)",
@@ -12975,7 +12975,7 @@ export default [
   "ta": "Oncology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/RHHBY-lunsumio-polivy",
   "_d": {
    "indication": "With Polivy (polatuzumab vedotin), relapsed or refractory large B-cell lymphoma after at least one prior line of systemic therapy",
@@ -13009,7 +13009,7 @@ export default [
   "ta": "Ophthalmology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/BLTE-tinlarebant",
   "_d": {
    "indication": "Stargardt disease type 1 (STGD1)",
@@ -13129,7 +13129,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/ARQT-zoryve",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": {
     "nct": "NCT04655313",
@@ -13174,7 +13174,7 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/CGEM-zipalertinib",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": null,
    "indication": "Relapsed EGFR exon 20 insertion non-small cell lung cancer",
@@ -13211,7 +13211,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/APMD-ad109",
   "_d": {
    "indication": "Obstructive sleep apnea",
@@ -13243,7 +13243,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/BMRN-voxzogo-achondroplasia",
   "_d": {
    "indication": "Children with achondroplasia (application for full approval)",
@@ -13332,7 +13332,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/PVLA-qtorin-rapamycin",
   "_d": {
    "indication": "Microcystic lymphatic malformations",
@@ -13365,7 +13365,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/EXEL-zanzalintinib",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": null,
    "indication": "2L metastatic colorectal cancer",
@@ -13412,7 +13412,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/NTLA-lonvo-z",
   "_d": {
    "indication": "Hereditary angioedema",
@@ -13444,7 +13444,7 @@ export default [
   "ta": "Hematology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/BMY-reblozyl-mf",
   "_d": {
    "indication": "Adults with myelofibrosis-associated anemia receiving red blood cell transfusions, with concomitant JAK inhibitor therapy",
@@ -13661,7 +13661,7 @@ export default [
   "ta": "Immunology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/AQST-anaphylm",
   "_d": {
    "indication": "Anaphylaxis (Class 2 resubmission after the January 30, 2026 CRL)",
@@ -13693,7 +13693,7 @@ export default [
   "ta": "Infectious Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/MRK-enflonsia",
   "_d": {
    "indication": "RSV lower respiratory tract disease in children under 2 at increased risk, through their second RSV season",
@@ -13725,7 +13725,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/ETON-libervant",
   "_d": {
    "indication": "Seizure clusters, expansion to patients ages 6 to 11",
@@ -13934,8 +13934,8 @@ export default [
  },
  {
   "id": "readout_qncx_2027-03-31",
-  "t": "QNCX",
-  "company": "Quince Therapeutics, Inc.",
+  "t": "IRLA",
+  "company": "IRulya Therapeutics Inc. (formerly Quince Therapeutics, QNCX)",
   "d": "2027-03-31",
   "dp": "quarter",
   "name": "LAM-001 (inhaled rapamycin) Phase 2 data",
@@ -13961,7 +13961,20 @@ export default [
    "guided_window": "2027-Q1",
    "guided_label": "first quarter of 2027",
    "readout_described": "Phase 2 data",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Exact sentence on 2026-11-13 IRulya release; BOS = 'Bronchiolitis Obliterans Syndrome Post Lung Transplant'; LAM-001 inhaled rapamycin (sirolimus)."
+   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Exact sentence on 2026-11-13 IRulya release; BOS = 'Bronchiolitis Obliterans Syndrome Post Lung Transplant'; LAM-001 inhaled rapamycin (sirolimus).",
+   "ticker_history": [
+    {
+     "ticker": "QNCX",
+     "until": "2026-10-11"
+    },
+    {
+     "ticker": "IRLA",
+     "from": "2026-10-12",
+     "changed": "2026-11-27",
+     "source_url": "https://www.globenewswire.com/news-release/2026/10/09/3378039/0/en/quince-therapeutics-relaunches-as-irulya-therapeutics-with-a-focus-on-the-clinical-development-of-lam-001-targeting-a-key-pathway-in-pulmonary-disease.html",
+     "why": "Quince Therapeutics relaunched as IRulya Therapeutics; its common stock trades on Nasdaq as IRLA effective Oct 12, 2026 (company release, Oct 9, 2026)."
+    }
+   ]
   },
   "dm": "2027-03"
  },
@@ -14020,7 +14033,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/HRMY-pitolisant-gr",
   "_d": {
    "indication": "Pitolisant gastro-resistant formulation (NDA accepted July 2026)",
@@ -14053,7 +14066,7 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/INBX-ozekibart",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": null,
    "indication": "Unresectable or metastatic conventional chondrosarcoma",
@@ -14319,7 +14332,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/JAZZ-cannabidiol-capsule",
   "_d": {
    "indication": "Oral cannabidiol capsule formulation",
@@ -14351,7 +14364,7 @@ export default [
   "ta": "Infectious Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/MRK-idvynso",
   "_d": {
    "indication": "Adults with HIV-1 infection (treatment-naive; 96-week data in virologically suppressed adults)",
@@ -14384,7 +14397,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/PHVS-deucrictibant-ir",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": null,
    "indication": "Hereditary angioedema, on-demand",
@@ -14420,7 +14433,7 @@ export default [
   "ta": "Oncology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/IMNM-varegacestat",
   "_d": {
    "indication": "Adults with desmoid tumors",
@@ -14453,7 +14466,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/AXSM-axs-12",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": null,
    "indication": "Cataplexy in narcolepsy",
@@ -14484,7 +14497,7 @@ export default [
   "ta": "Neurology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/QURE-amt-130",
   "_d": {
    "indication": "Huntington's disease (Accelerated Approval pathway; FDA tentatively plans an advisory committee)",
@@ -14517,7 +14530,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/BBIO-encaleret",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "_d": {
    "nct_id": null,
    "indication": null,
@@ -14547,7 +14560,7 @@ export default [
   "ta": "Hematology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/BMY-mezigdomide",
   "_d": {
    "indication": "Relapsed or refractory multiple myeloma",
@@ -14718,7 +14731,7 @@ export default [
   "ta": "Immunology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/ZBIO-obexelimab",
   "_d": {
    "indication": "IgG4-related disease",
@@ -14750,7 +14763,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/BMRN-voxzogo-hypochondroplasia",
   "_d": {
    "indication": "Hypochondroplasia",
@@ -14782,7 +14795,7 @@ export default [
   "ta": "Oncology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/URGN-ugn-103",
   "_d": {
    "indication": "Low-grade intermediate-risk non-muscle invasive bladder cancer (LG-IR-NMIBC)",
@@ -15003,7 +15016,7 @@ export default [
   "ta": "Oncology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/MRK-sac-tmt",
   "_d": {
    "indication": "Adults with endometrial cancer previously treated with platinum chemotherapy and a PD-1/PD-L1 inhibitor",
@@ -15071,7 +15084,7 @@ export default [
   "ta": "Oncology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/COGT-bezuclastinib-advsm",
   "_d": {
    "indication": "Advanced systemic mastocytosis",
@@ -20223,7 +20236,7 @@ export default [
   "id": "readout_atos_2026-12-31",
   "t": "ATOS",
   "company": "Atossa Therapeutics, Inc.",
-  "d": "2026-12-31",
+  "d": "2026-12-11",
   "dp": "month",
   "name": "(Z)-endoxifen + elagolix / (Z)-endoxifen + abemaciclib I-SPY2 Phase 2 Select data\u2026",
   "type": "Readout",
@@ -20238,22 +20251,30 @@ export default [
    "market_cap_usd": null,
    "program": "(Z)-endoxifen + elagolix / (Z)-endoxifen + abemaciclib",
    "trial": "I-SPY2 Phase 2",
-   "guided_precision": "month",
-   "guided_window": "2026-12",
-   "guided_label": "SABCS in December 2026",
+   "guided_precision": "window",
+   "guided_window": "2026-12-08..2026-12-11",
+   "guided_label": "SABCS, December 8-11, 2026",
    "guided_form": "press release",
    "guided_filed": "2026-11-10",
    "guidance_text": "Enrollment in the (Z)-endoxifen plus elagolix and (Z)-endoxifen plus abemaciclib arms of the Phase 2 I-SPY2 study is complete, and select data will be presented at SABCS in December 2026.",
    "source_url": "https://www.prnewswire.com/news-releases/atossa-therapeutics-reports-third-quarter-2026-financial-results-and-provides-a-corporate-update-302933991.html",
    "source": "company guidance (company release)",
    "readout_described": "Select data presentation at SABCS",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Row quote not verbatim (page says enrollment in the arms is complete, not 'study is complete'); corrected to page sentence. Page states no indication for I-SPY2, so indication nulled. Note: SABCS is a named multi-day meeting but page gives only 'December 2026', month mapping kept.",
+   "red_team": "2026-11-29: sponsor release re-opened and the meeting dates read on the organizer's site by an independent pass. 2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Row quote not verbatim (page says enrollment in the arms is complete, not 'study is complete'); corrected to page sentence. Page states no indication for I-SPY2, so indication nulled. Note: SABCS is a named multi-day meeting but page gives only 'December 2026', month mapping kept.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-10)"
+    },
+    {
+     "date": "2026-12-11",
+     "changed": "2026-11-29",
+     "why": "Tightened to the meeting the sponsor named (sabcs.org states SABCS is December 8-11, 2026, San Antonio). Was 2026-12-31 (month, SABCS in December 2026)."
     }
-   ]
+   ],
+   "date_quote": "select data will be presented at SABCS in December 2026",
+   "meeting_dates": "sabcs.org states SABCS is December 8-11, 2026, San Antonio",
+   "meeting_dates_url": "https://sabcs.org/"
   },
   "dm": "2026-12"
  },
@@ -24024,7 +24045,7 @@ export default [
   "ta": "Hematology",
   "cap": "Nano",
   "st": "Upcoming",
-  "ua": "2026-11-28T02:58:53Z",
+  "ua": "2026-11-28T03:56:47Z",
   "url": "/pdufa/KPTI-xpovio-myelofibrosis",
   "_d": {
    "indication": "Myelofibrosis, in combination with ruxolitinib",
@@ -27981,7 +28002,7 @@ export default [
   "id": "readout_pbyi_2026-12-31",
   "t": "PBYI",
   "company": "Puma Biotechnology, Inc.",
-  "d": "2026-12-31",
+  "d": "2026-12-11",
   "dp": "month",
   "name": "alisertib (+ endocrine treatment) ALISCA-Breast1 (Phase II) Updated Phase II data\u2026",
   "type": "Readout",
@@ -27996,23 +28017,31 @@ export default [
    "market_cap_usd": null,
    "program": "alisertib (+ endocrine treatment)",
    "trial": "ALISCA-Breast1 (Phase II)",
-   "guided_precision": "month",
-   "guided_window": "2026-12",
-   "guided_label": "San Antonio Breast Cancer Symposium, December 2026",
+   "guided_precision": "window",
+   "guided_window": "2026-12-08..2026-12-11",
+   "guided_label": "San Antonio Breast Cancer Symposium, December 8-11, 2026",
    "guided_form": "8-K",
    "guided_filed": "2026-11-05",
    "guidance_text": "presentation of updated data from ALISCA\u00ae-Breast1, a Phase II trial of alisertib ... hormone receptor-positive metastatic breast cancer (San Antonio Breast Cancer Symposium, December 2026)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1401667/000143774926035279/ex_1011140.htm",
    "source": "company guidance (SEC filing)",
    "readout_described": "Updated Phase II data presentation at San Antonio Breast Cancer Symposium",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Puma 8-K Ex 99.1 (Q3 2026 results, Nov 5 2026): milestone reads 'presentation of updated data from ALISCA-Breast1 ... (San Antonio Breast Cancer Symposium, December 2026)'. No data release found in PBYI press releases through Nov 25.",
+   "red_team": "2026-11-29: sponsor release re-opened and the meeting dates read on the organizer's site by an independent pass. 2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Puma 8-K Ex 99.1 (Q3 2026 results, Nov 5 2026): milestone reads 'presentation of updated data from ALISCA-Breast1 ... (San Antonio Breast Cancer Symposium, December 2026)'. No data release found in PBYI press releases through Nov 25.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (8-K 2026-11-05)"
+    },
+    {
+     "date": "2026-12-11",
+     "changed": "2026-11-29",
+     "why": "Tightened to the meeting the sponsor named (sabcs.org states SABCS is December 8-11, 2026, San Antonio). Was 2026-12-31 (month, San Antonio Breast Cancer Symposium, December 2026)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Chemotherapy-naive HER2-negative, HR-positive metastatic breast cancer"
+   "ta_basis": "Company release: indication stated as Chemotherapy-naive HER2-negative, HR-positive metastatic breast cancer",
+   "date_quote": "(San Antonio Breast Cancer Symposium, December 2026)",
+   "meeting_dates": "sabcs.org states SABCS is December 8-11, 2026, San Antonio",
+   "meeting_dates_url": "https://sabcs.org/"
   },
   "dm": "2026-12"
  },
@@ -38888,8 +38917,8 @@ export default [
   "id": "readout_coag_2026-12-31",
   "t": "COAG",
   "company": "Hemab Therapeutics",
-  "d": "2026-12-31",
-  "dp": "month",
+  "d": "2026-12-14",
+  "dp": "day",
   "name": "sutacimig (HMB-001) Phase 2b updated data (ASH 2026 poster)",
   "type": "Readout",
   "ta": "Hematology",
@@ -38903,24 +38932,32 @@ export default [
    "market_cap_usd": null,
    "program": "sutacimig (HMB-001)",
    "trial": "Phase 2b",
-   "guided_precision": "month",
-   "guided_window": "2026-12",
-   "guided_label": "December 2026",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, December 14, 2026 (poster, 68th ASH Annual Meeting)",
    "guided_form": "press release",
    "guided_filed": "2026-11-10",
    "guidance_text": "updated Phase 2b data to be presented at ASH in December 2026",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/10/3399342/0/en/hemab-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
    "source": "company guidance (company release)",
    "readout_described": "updated data (ASH 2026 poster)",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Hemab Q3 2026 release: highlights bullet reads verbatim '...after a single dose; updated Phase 2b data to be presented at ASH in December 2026' for sutacimig in FVIID (NCT07347249). The company (this release and its 2026-11-04 ASH release: poster, Dec 14, 2026, 6-8 PM CT, abs26-10755)\u2026",
+   "red_team": "2026-11-29: sponsor release re-opened and the meeting dates read on the organizer's site by an independent pass. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Hemab Q3 2026 release: highlights bullet reads verbatim '...after a single dose; updated Phase 2b data to be presented at ASH in December 2026' for sutacimig in FVIID (NCT07347249). The company (this release and its 2026-11-04 ASH release: poster, Dec 14, 2026, 6-8 PM CT, abs26-10755)\u2026",
    "nct_stated": "NCT07347249",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-10)"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-11-29",
+     "why": "Tightened to the meeting the sponsor named (hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans). Was 2026-12-31 (month, December 2026)."
     }
    ],
-   "ta_basis": "company-stated indication: Factor VII deficiency"
+   "ta_basis": "company-stated indication: Factor VII deficiency",
+   "date_quote": "Updated data for all dosed participants will be presented as a poster at the 68th ASH Annual Meeting and Exposition on December 14, 2026.",
+   "meeting_dates": "hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans",
+   "meeting_dates_url": "https://www.hematology.org/meetings/annual-meeting"
   },
   "dm": "2026-12"
  },
