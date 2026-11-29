@@ -123,7 +123,7 @@ def announced():
     return sorted(recs, key=lambda r: (r["announce_date"], r["id"]), reverse=True)
 
 
-_GENERIC = {"insulin", "subcutaneous", "once", "proposed", "high"}
+_GENERIC = {"insulin", "subcutaneous", "once", "proposed", "high", "biosimilar", "biosimilars", "candidate"}  # 2026-11-29: "biosimilar" alone matched Xbrane ranibizumab to Dr. Reddy's rituximab
 
 
 def _toks(s):
