@@ -1091,7 +1091,62 @@
    "city": "Gothenburg, SE",
    "focus": "Neurology",
    "source": "https://ean.org/meet/congresses/future-congresses",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-11-26",
+   "key_dates_source": "https://www.ean.org/congress2027/abstracts/public-submission-instructions",
+   "key_dates_read": "2026-11-29",
+   "key_dates_page": "Public Submission Instructions",
+   "key_dates": [
+    {
+     "when": "October 29, 2026",
+     "iso": "2026-10-29",
+     "kind": "submission_open",
+     "what": "Public abstract submission opens"
+    },
+    {
+     "when": "January 14, 2027, 23:59 CET",
+     "iso": "2027-01-14",
+     "kind": "submission_deadline",
+     "what": "Abstract submission deadline"
+    },
+    {
+     "when": "Mid-March 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Notification of acceptance or rejection"
+    },
+    {
+     "when": "April 1, 2027",
+     "iso": "2027-04-01",
+     "kind": "submission_open",
+     "what": "Late-breaking abstract submission opens"
+    },
+    {
+     "when": "May 5, 2027, 23:59 CEST",
+     "iso": "2027-05-05",
+     "kind": "lba_deadline",
+     "what": "Late-breaking abstract submission deadline"
+    },
+    {
+     "when": "Mid-May 2027",
+     "iso": null,
+     "kind": "notify",
+     "what": "Notification of late-breaking acceptance or rejection"
+    },
+    {
+     "when": "June 11, 2027, 18:30 CEST",
+     "iso": "2027-06-11",
+     "kind": "release",
+     "what": "Abstract embargo lifts"
+    },
+    {
+     "when": "June 12-15, 2027",
+     "iso": "2027-06-12",
+     "kind": "meeting",
+     "what": "13th EAN Congress, Gothenburg, Sweden",
+     "source": "https://www.ean.org/meet/congresses/future-congresses",
+     "source_page": "Future Congresses"
+    }
+   ]
   },
   {
    "code": "EASL",
