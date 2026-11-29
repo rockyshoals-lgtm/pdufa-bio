@@ -63,6 +63,20 @@ def toks(s):
     return set(re.findall(r"[a-z0-9]{4,}", str(s or "").lower()))
 
 
+def dtoks_of(s):
+    """toks() plus sponsor code names joined into one token ("BBP-418" -> "bbp418").
+    2026-11-29: /pdufa/BBIO-bbp-418 kept saying "under FDA review" two days past its
+    Nov 27 goal date although BridgeBio announced the approval (Welgemda) on Nov 23 and
+    the dataset row was Decided. Both halves of a code name are under toks()' 4-character
+    floor, so neither the slug nor the title ("BBP-418") could match the row's name
+    ("BBP-418 (ribitol) - (FORTIFY)"), and the stale page failed the CI guard and froze
+    every rebuild. A joined code name (2-6 letters + 2-6 digits) is specific to one
+    molecule, so it only adds matches the old rule missed; the goal-date and indication
+    checks below still run on every candidate."""
+    t = str(s or "").lower()
+    return toks(t) | {a + b for a, b in re.findall(r"\b([a-z]{2,6})[\s-]?(\d{2,6})\b", t)}
+
+
 # Audit 2026-09-05 (0800 slot) P0-1: /pdufa/AZN-camizestrant said "under FDA review, target
 # 2026-12-31" two days after the FDA approved camizestrant, while /fda-decision/AZN-2026-09-04
 # and /drug/camizestrant both said approved. ROOT CAUSE: this injector read ONLY dataset rows
@@ -403,16 +417,16 @@ def main():
                           f"to this page's application (target {tgt.group(1) if tgt else '?'})")
                 continue
         elif drug_part:
-            dtoks = toks(drug_part)
-            cands = [r for r in tk_cands if dtoks & toks(r.get("name"))]
+            dtoks = dtoks_of(drug_part)
+            cands = [r for r in tk_cands if dtoks & dtoks_of(r.get("name"))]
             if not cands:
                 # Alias gap: slug carries the generic (florquinitau), the dataset the
                 # code name (MK-6240). The page TITLE is machine-written from the
                 # dataset name at creation, so match event-name tokens against it.
                 tm = re.search(r"<title[^>]*>[A-Z]{1,6} PDUFA date:\s*(.+?),"
                                r"\s*[A-Z][a-z]{2}", doc0)
-                ttoks = toks(tm.group(1)) if tm else set()
-                cands = [r for r in tk_cands if ttoks & toks(r.get("name"))]
+                ttoks = dtoks_of(tm.group(1)) if tm else set()
+                cands = [r for r in tk_cands if ttoks & dtoks_of(r.get("name"))]
             # SAME MOLECULE, DIFFERENT APPLICATION (2026-09-06): /pdufa/CORT-relacorilant is
             # the Dec 17, 2026 GRACE (Cushing's) event, and a token match on "relacorilant"
             # gave it the March 25 ROSELLA (ovarian) approval banner. The page states its
