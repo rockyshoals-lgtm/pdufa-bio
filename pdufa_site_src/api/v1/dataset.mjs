@@ -20236,7 +20236,7 @@ export default [
   "id": "readout_atos_2026-12-31",
   "t": "ATOS",
   "company": "Atossa Therapeutics, Inc.",
-  "d": "2026-12-31",
+  "d": "2026-12-11",
   "dp": "month",
   "name": "(Z)-endoxifen + elagolix / (Z)-endoxifen + abemaciclib I-SPY2 Phase 2 Select data\u2026",
   "type": "Readout",
@@ -20251,22 +20251,30 @@ export default [
    "market_cap_usd": null,
    "program": "(Z)-endoxifen + elagolix / (Z)-endoxifen + abemaciclib",
    "trial": "I-SPY2 Phase 2",
-   "guided_precision": "month",
-   "guided_window": "2026-12",
-   "guided_label": "SABCS in December 2026",
+   "guided_precision": "window",
+   "guided_window": "2026-12-08..2026-12-11",
+   "guided_label": "SABCS, December 8-11, 2026",
    "guided_form": "press release",
    "guided_filed": "2026-11-10",
    "guidance_text": "Enrollment in the (Z)-endoxifen plus elagolix and (Z)-endoxifen plus abemaciclib arms of the Phase 2 I-SPY2 study is complete, and select data will be presented at SABCS in December 2026.",
    "source_url": "https://www.prnewswire.com/news-releases/atossa-therapeutics-reports-third-quarter-2026-financial-results-and-provides-a-corporate-update-302933991.html",
    "source": "company guidance (company release)",
    "readout_described": "Select data presentation at SABCS",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Row quote not verbatim (page says enrollment in the arms is complete, not 'study is complete'); corrected to page sentence. Page states no indication for I-SPY2, so indication nulled. Note: SABCS is a named multi-day meeting but page gives only 'December 2026', month mapping kept.",
+   "red_team": "2026-11-29: sponsor release re-opened and the meeting dates read on the organizer's site by an independent pass. 2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Row quote not verbatim (page says enrollment in the arms is complete, not 'study is complete'); corrected to page sentence. Page states no indication for I-SPY2, so indication nulled. Note: SABCS is a named multi-day meeting but page gives only 'December 2026', month mapping kept.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-10)"
+    },
+    {
+     "date": "2026-12-11",
+     "changed": "2026-11-29",
+     "why": "Tightened to the meeting the sponsor named (sabcs.org states SABCS is December 8-11, 2026, San Antonio). Was 2026-12-31 (month, SABCS in December 2026)."
     }
-   ]
+   ],
+   "date_quote": "select data will be presented at SABCS in December 2026",
+   "meeting_dates": "sabcs.org states SABCS is December 8-11, 2026, San Antonio",
+   "meeting_dates_url": "https://sabcs.org/"
   },
   "dm": "2026-12"
  },
@@ -27994,7 +28002,7 @@ export default [
   "id": "readout_pbyi_2026-12-31",
   "t": "PBYI",
   "company": "Puma Biotechnology, Inc.",
-  "d": "2026-12-31",
+  "d": "2026-12-11",
   "dp": "month",
   "name": "alisertib (+ endocrine treatment) ALISCA-Breast1 (Phase II) Updated Phase II data\u2026",
   "type": "Readout",
@@ -28009,23 +28017,31 @@ export default [
    "market_cap_usd": null,
    "program": "alisertib (+ endocrine treatment)",
    "trial": "ALISCA-Breast1 (Phase II)",
-   "guided_precision": "month",
-   "guided_window": "2026-12",
-   "guided_label": "San Antonio Breast Cancer Symposium, December 2026",
+   "guided_precision": "window",
+   "guided_window": "2026-12-08..2026-12-11",
+   "guided_label": "San Antonio Breast Cancer Symposium, December 8-11, 2026",
    "guided_form": "8-K",
    "guided_filed": "2026-11-05",
    "guidance_text": "presentation of updated data from ALISCA\u00ae-Breast1, a Phase II trial of alisertib ... hormone receptor-positive metastatic breast cancer (San Antonio Breast Cancer Symposium, December 2026)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1401667/000143774926035279/ex_1011140.htm",
    "source": "company guidance (SEC filing)",
    "readout_described": "Updated Phase II data presentation at San Antonio Breast Cancer Symposium",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Puma 8-K Ex 99.1 (Q3 2026 results, Nov 5 2026): milestone reads 'presentation of updated data from ALISCA-Breast1 ... (San Antonio Breast Cancer Symposium, December 2026)'. No data release found in PBYI press releases through Nov 25.",
+   "red_team": "2026-11-29: sponsor release re-opened and the meeting dates read on the organizer's site by an independent pass. 2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Puma 8-K Ex 99.1 (Q3 2026 results, Nov 5 2026): milestone reads 'presentation of updated data from ALISCA-Breast1 ... (San Antonio Breast Cancer Symposium, December 2026)'. No data release found in PBYI press releases through Nov 25.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (8-K 2026-11-05)"
+    },
+    {
+     "date": "2026-12-11",
+     "changed": "2026-11-29",
+     "why": "Tightened to the meeting the sponsor named (sabcs.org states SABCS is December 8-11, 2026, San Antonio). Was 2026-12-31 (month, San Antonio Breast Cancer Symposium, December 2026)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Chemotherapy-naive HER2-negative, HR-positive metastatic breast cancer"
+   "ta_basis": "Company release: indication stated as Chemotherapy-naive HER2-negative, HR-positive metastatic breast cancer",
+   "date_quote": "(San Antonio Breast Cancer Symposium, December 2026)",
+   "meeting_dates": "sabcs.org states SABCS is December 8-11, 2026, San Antonio",
+   "meeting_dates_url": "https://sabcs.org/"
   },
   "dm": "2026-12"
  },
@@ -38901,8 +38917,8 @@ export default [
   "id": "readout_coag_2026-12-31",
   "t": "COAG",
   "company": "Hemab Therapeutics",
-  "d": "2026-12-31",
-  "dp": "month",
+  "d": "2026-12-14",
+  "dp": "day",
   "name": "sutacimig (HMB-001) Phase 2b updated data (ASH 2026 poster)",
   "type": "Readout",
   "ta": "Hematology",
@@ -38916,24 +38932,32 @@ export default [
    "market_cap_usd": null,
    "program": "sutacimig (HMB-001)",
    "trial": "Phase 2b",
-   "guided_precision": "month",
-   "guided_window": "2026-12",
-   "guided_label": "December 2026",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, December 14, 2026 (poster, 68th ASH Annual Meeting)",
    "guided_form": "press release",
    "guided_filed": "2026-11-10",
    "guidance_text": "updated Phase 2b data to be presented at ASH in December 2026",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/10/3399342/0/en/hemab-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
    "source": "company guidance (company release)",
    "readout_described": "updated data (ASH 2026 poster)",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Hemab Q3 2026 release: highlights bullet reads verbatim '...after a single dose; updated Phase 2b data to be presented at ASH in December 2026' for sutacimig in FVIID (NCT07347249). The company (this release and its 2026-11-04 ASH release: poster, Dec 14, 2026, 6-8 PM CT, abs26-10755)\u2026",
+   "red_team": "2026-11-29: sponsor release re-opened and the meeting dates read on the organizer's site by an independent pass. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Hemab Q3 2026 release: highlights bullet reads verbatim '...after a single dose; updated Phase 2b data to be presented at ASH in December 2026' for sutacimig in FVIID (NCT07347249). The company (this release and its 2026-11-04 ASH release: poster, Dec 14, 2026, 6-8 PM CT, abs26-10755)\u2026",
    "nct_stated": "NCT07347249",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-10)"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-11-29",
+     "why": "Tightened to the meeting the sponsor named (hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans). Was 2026-12-31 (month, December 2026)."
     }
    ],
-   "ta_basis": "company-stated indication: Factor VII deficiency"
+   "ta_basis": "company-stated indication: Factor VII deficiency",
+   "date_quote": "Updated data for all dosed participants will be presented as a poster at the 68th ASH Annual Meeting and Exposition on December 14, 2026.",
+   "meeting_dates": "hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans",
+   "meeting_dates_url": "https://www.hematology.org/meetings/annual-meeting"
   },
   "dm": "2026-12"
  },
