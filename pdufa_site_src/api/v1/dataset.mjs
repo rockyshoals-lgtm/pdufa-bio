@@ -12595,9 +12595,9 @@ export default [
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/27/3411473/0/en/sol-gel-technologies-to-host-conference-call-to-discuss-top-line-results-from-pivotal-phase-3-clinical-trial-of-sgt-610-in-gorlin-syndrome.html",
-  "ua": "2026-11-28T02:10:00Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/11/30/3411801/0/en/sol-gel-technologies-announces-positive-top-line-results-from-pivotal-phase-3-clinical-trial-of-sgt-610-patidegib-gel-2-in-gorlin-syndrome.html",
+  "ua": "2026-11-30T13:39:22Z",
   "_d": {
    "nct_id": null,
    "indication": "Prevention of new basal cell carcinomas in Gorlin syndrome",
@@ -12624,14 +12624,24 @@ export default [
      "date": "2026-11-30",
      "changed": "2026-11-28",
      "why": "Sol-Gel's release of 2026-11-27 names the day: “will host a conference call on Monday, November 30, 2026, at 8:00am Eastern Time to discuss top-line results from its pivotal Phase 3 clinical trial (SGT-610-01) evaluating SGT-610 (patidegib gel, 2%) for the prevention of basal cell carcinoma lesions in adult patients with Gorlin syndrome”. Was 2026-11-30 (month, “late November 2026”, release 2026-11-12)."
+    },
+    {
+     "date": "2026-11-30",
+     "changed": "2026-11-30",
+     "why": "Sol-Gel's release of 2026-11-30 (07:00 ET) reports the top-line results: “Sol-Gel Technologies Announces Positive Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 (Patidegib Gel, 2%) in Gorlin Syndrome”. A reported row carries the day it was reported. Was 2026-11-30 (day, guided to the company's 8:00 am ET call)."
     }
    ],
    "guided_window": "2026-11-30",
    "guided_label": "Monday, November 30, 2026, 8:00 am ET (conference call on top-line results)",
    "readout_described": "Phase 3 top-line",
-   "red_team": "2026-11-28: Sol-Gel release 2026-11-27 headline and first paragraph read; same trial (SGT-610-01, patidegib gel 2%, Gorlin syndrome, NCT06050122 per the earlier pass); the call is to discuss top-line results. 8:00 am ET = 5:00 am PT.",
-   "nct_stated": "NCT06050122"
-  }
+   "red_team": "2026-11-30: results release read on GlobeNewswire and as 6-K Exhibit 99.1 by two independent passes; primary-endpoint and NDA sentences match word for word in both copies. 2026-11-30: results release read on GlobeNewswire and as 6-K Exhibit 99.1 by two independent passes; primary-endpoint and NDA sentences match word for word in both copies. 2026-11-28: Sol-Gel release 2026-11-27 headline and first paragraph read; same trial (SGT-610-01, patidegib gel 2%, Gorlin syndrome, NCT06050122 per the earlier pass); the call is to discuss top-line results. 8:00 am ET = 5:00 am PT.",
+   "nct_stated": "NCT06050122",
+   "review": "Sol-Gel Technologies announced on November 30, 2026 that its pivotal Phase 3 trial of SGT-610 (patidegib gel, 2%) in Gorlin syndrome met its primary endpoint: “The Phase 3 trial met its primary endpoint, demonstrating a clinically meaningful, statistically significant reduction of 53% in the rate of new facial BCCs versus vehicle at Month 12 in the intent-to-treat (ITT) population (p=0.0135)…”. Per the release, the secondary endpoint (new surgically eligible BCCs at Month 12; 30% reduction in the ITT population, p=0.1542) did not reach statistical significance in either the ITT or the per-protocol population. The release reports no drug-related serious adverse events or deaths, and treatment-related adverse events in 11 patients on patidegib versus 6 on vehicle. The company says it plans an NDA submission in the second quarter of 2027 (company press release; same text filed as Exhibit 99.1 to a Form 6-K).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/11/30/3411801/0/en/sol-gel-technologies-announces-positive-top-line-results-from-pivotal-phase-3-clinical-trial-of-sgt-610-patidegib-gel-2-in-gorlin-syndrome.html",
+   "next_step_stated": "…Sol-Gel plans to submit a New Drug Application (NDA) to the U.S. Food and Drug Administration (FDA) for SGT-610 (patidegib gel, 2%) for the prevention of new basal cell carcinoma (BCC) lesions in adults with Gorlin syndrome in the second quarter of 2027…",
+   "sec_copy_url": "https://www.sec.gov/Archives/edgar/data/0001684693/000117891326005420/exhibit_99-1.htm"
+  },
+  "oc": "Met primary endpoint"
  },
  {
   "id": "readout_sls_2026-12-31",
