@@ -8028,9 +8028,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/igalmi": {
-"checked": "2026-11-21",
+"checked": "2026-11-29",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/ihl-42x-low": {
@@ -8250,7 +8250,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/itvisma": {
-"checked": "2026-11-21",
+"checked": "2026-11-29",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -8868,9 +8868,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/mk-8527": {
-"checked": "2026-11-21",
+"checked": "2026-11-29",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/ml-007c-ma": {
@@ -9159,12 +9159,6 @@
 "checked": "2026-11-29",
 "crawled": null,
 "state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
-},
-"/drug/nuv-1511": {
-"checked": "2026-11-21",
-"crawled": null,
-"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/nuvaxovid": {
@@ -10362,7 +10356,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/sonelokimab": {
-"checked": "2026-11-21",
+"checked": "2026-11-29",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -10416,7 +10410,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/spy001": {
-"checked": "2026-11-21",
+"checked": "2026-11-29",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -15384,9 +15378,9 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/IRD-2026-10-16": {
-"checked": "2026-11-21",
+"checked": "2026-11-29",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/IRON-2026-02-13": {
@@ -16404,9 +16398,9 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/SNY-2025-06-20": {
-"checked": "2026-11-21",
+"checked": "2026-11-29",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/SNY-2025-08-29": {

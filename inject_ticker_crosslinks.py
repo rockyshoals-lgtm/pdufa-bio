@@ -78,6 +78,9 @@ def earnings_rows(tk, T, pages, today):
     if not out and latest:
         k, p, r = latest
         out.append(row(f"/earnings/{tk}", short(E.d_of(r["published_et"])),
+                       (f"{esc(E.label(k, p))} results "
+                        f"{'filed' if E.form_of(r) in ('10-Q', '10-K') else 'furnished'} on Form {esc(E.form_of(r))} "
+                        f"to the SEC: the newest results we have read") if E.is_8k(r) else
                        f"{esc(E.label(k, p))} results released: the newest results release we have read"))
     if not out:
         return []

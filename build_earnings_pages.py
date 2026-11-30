@@ -51,6 +51,7 @@ CACHE = os.path.join(HERE, "_earnings_dates.json")
 SEC_CACHE = os.path.join(HERE, "_earnings_sec.json")
 SEC_SITE = "SEC EDGAR (Form 8-K, Item 2.02)"
 SEC_SITE_6K = "SEC EDGAR (Form 6-K, EX-99.1)"   # a foreign private issuer's results release, furnished on Form 6-K
+SEC_SITE_PERIODIC = "SEC EDGAR (Form 10-Q or 10-K)"   # the quarterly or annual report filed on the announced day
 # fetch_earnings_sec.py stores the median minutes from the newswire release to the 8-K accepted the same day; a few
 # minutes to a few hours is normal (filers furnish the release after it goes out). Outside this range the 8-K times
 # are being read in the wrong time zone, and no 8-K row is used.
@@ -103,13 +104,22 @@ def ok_url(u):
 
 
 def is_8k(r):
-    """A row that stands in from the company's own SEC filing (Form 8-K under Item 2.02, or Form 6-K) rather than a
-    newswire release."""
-    return (r or {}).get("site") in (SEC_SITE, SEC_SITE_6K)
+    """A row that stands in from the company's own SEC filing (Form 8-K under Item 2.02, Form 6-K, or the quarterly or
+    annual report on Form 10-Q or 10-K) rather than a newswire release."""
+    return (r or {}).get("site") in (SEC_SITE, SEC_SITE_6K, SEC_SITE_PERIODIC)
 
 
 def form_of(r):
-    return "6-K" if (r or {}).get("site") == SEC_SITE_6K else "8-K"
+    r = r or {}
+    if r.get("site") == SEC_SITE_PERIODIC and r.get("form") in ("10-Q", "10-K"):
+        return r["form"]
+    return "6-K" if r.get("site") == SEC_SITE_6K else "8-K"
+
+
+def sent_as(r):
+    """How the results reached the SEC: a results release is furnished (8-K, 6-K); a quarterly or annual report is
+    filed."""
+    return "filed with the SEC in its" if form_of(r) in ("10-Q", "10-K") else "furnished to the SEC on"
 
 
 def sec_rows(path, wire=None, sched=None, wire_keys=None):
@@ -156,7 +166,60 @@ def sec_rows(path, wire=None, sched=None, wire_keys=None):
                           f"Form 8-K, Item 2.02 (Results of Operations and Financial Condition), accepted by EDGAR "
                           f"{a[:10]} {a[11:]} ET"), "url": f["url"], "site": SEC_SITE_6K if six else SEC_SITE,
                 "accession": acc})
+    for tk, ent in (c.get("tickers") or {}).items():
+        if not TICKER_OK.match(tk or "") or not isinstance(ent, dict):
+            continue
+        rows = periodic_rows(ent, sched.get(tk, []), wire_keys.get(tk, set()),
+                             {norm_key(r.get("period_key")) for r in out.get(tk, [])}, wire.get(tk, []))
+        if rows:
+            out.setdefault(tk, []).extend(rows)
     return out, ""
+
+
+def periodic_rows(ent, sched, wire_keys, sec_keys, wire_days=()):
+    """Rows for announced days on which the company furnished no results release that this page read (no newswire
+    release, no 8-K under Item 2.02, no 6-K) but filed its quarterly or annual report. A Form 10-Q (for a first,
+    second or third calendar quarter, or a first half or nine months) or 10-K (for a fourth quarter or calendar year)
+    that EDGAR accepted on the very day the company had announced for that period's results is the period's results
+    filing. Only when: exactly one such report was accepted that day, exactly one announced period falls on that day,
+    the period end EDGAR records for the report is that period's last day, the period is a calendar one that ended
+    within weeks of the day, no newswire results release went out within a day of it (whatever period it names), and
+    no other row (newswire or SEC) covers the period in any wording. 2026-11-30: Sarepta
+    (Q3 2024, Q1 2025) and Verastem (Q2 2025) filed 10-Qs after the close on their announced days and nothing else."""
+    reps = collections.defaultdict(list)
+    for acc, f in sorted((ent.get("filings") or {}).items()):
+        if not isinstance(f, dict) or f.get("status") != "periodic" or f.get("form") not in ("10-Q", "10-K"):
+            continue
+        a = str(f.get("accepted_et") or "")
+        if re.fullmatch(r"20\d\d-\d\d-\d\d \d\d:\d\d", a) and ok_url(f.get("url")) and \
+                str(f["url"]).startswith("https://www.sec.gov/Archives/edgar/data/"):
+            reps[a[:10]].append((acc, f))
+    taken = set(wire_keys) | set(sec_keys)
+    rows = []
+    for day, fs in sorted(reps.items()):
+        keys = {norm_key(k) for d, k, _ in sched if d == day and k}
+        if len(fs) != 1 or len(keys) != 1:
+            continue
+        acc, f = fs[0]
+        k = next(iter(keys))
+        end = period_end(k)
+        a = str(f["accepted_et"])
+        if not end or str(f.get("report_date") or "") != end.isoformat() or not fresh(k, d_of(a)):
+            continue
+        annual = re.fullmatch(r"20\d\dQ4", k) is not None
+        if f["form"] != ("10-K" if annual else "10-Q") or (not annual and end.month == 12):
+            continue                           # an annual report for a quarter, or a quarterly one for a year: no
+        if any(k == x or same_period(k, x) for x in taken if x) or \
+                any(x and abs((x - d_of(a)).days) <= 1 for x in wire_days):
+            continue
+        surl, k0 = next((u, kk) for d, kk, u in sched if d == day and kk and norm_key(kk) == k)
+        kind = "quarterly report" if f["form"] == "10-Q" else "annual report"
+        rows.append({
+            "kind": "results", "published_et": a, "period": "", "period_key": k0,   # the announcement's own wording
+            "title": f"Form {f['form']} ({kind} for the period ended {end.isoformat()}), accepted by EDGAR "
+                     f"{a[:10]} {a[11:]} ET, the day the company had announced for these results",
+            "url": f["url"], "site": SEC_SITE_PERIODIC, "form": f["form"], "accession": acc, "day_of": surl})
+    return rows
 
 
 def day_of_8k(tk, ent, sched, wire_keys):
@@ -275,7 +338,7 @@ def periods(rel):
         if is_8k(r):
             n8 = sum(1 for x in rel if is_8k(x) and norm_key(x.get("period_key")) == k)
             gap = (d_of(r["published_et"]) - d_of(p["schedules"][-1]["report_date"])).days if p["schedules"] else 0
-            if n8 > 1 or gap < 0 or gap > 3:
+            if n8 > 1 or gap < 0 or gap > 3 or (r.get("day_of") and not p["schedules"]):
                 # two 8-Ks claim one period, or one came before the day the company announced or days after it (a
                 # correction, not the release): none is used
                 p["results"] = None
@@ -409,7 +472,12 @@ def rel_link(r, text=None):
 
 
 def res_time(r):
-    """When the results went out, as the source shows it: the newswire time, or the 8-K's acceptance time marked."""
+    """When the results went out, as the source shows it: the newswire time, or the 8-K's acceptance time marked. A
+    quarterly or annual report can be filed hours after the results went out (Verastem releases before the open and
+    files its 10-Q after the close), so its row shows the day, with the acceptance time named as the filing's."""
+    if form_of(r) in ("10-Q", "10-K"):
+        t = fmt_et(r["published_et"])
+        return esc(f"{pretty(d_of(r['published_et']))} ({form_of(r)} filed; accepted by EDGAR {t.split(', ', 2)[-1]})")
     return esc(fmt_et(r["published_et"])) + (f" ({form_of(r)}, accepted by EDGAR)" if is_8k(r) else "")
 
 
@@ -484,7 +552,7 @@ def co(tk, T, pages):
 
 
 SOURCE = ('Every date on this page comes from the company\'s own press release as the newswires carried it, or, '
-          'where marked 8-K or 6-K, from its own SEC filing (releases read '
+          'where marked 8-K, 6-K, 10-Q or 10-K, from its own SEC filing (releases read '
           'through Financial Modeling Prep\'s press-release feed; times are US Eastern). A report day appears only when '
           'the company\'s release names it, such as &ldquo;will release financial results for the third quarter of '
           '2026 after the market close on Wednesday, October 28, 2026&rdquo;; a results date is the newswire time of '
@@ -499,8 +567,10 @@ SOURCE = ('Every date on this page comes from the company\'s own press release a
           'the report day the company announced, and not when two 8-Ks claim the same period; a preliminary update '
           'or a notice of the report date is never used. A company outside the US furnishes its results on Form '
           '6-K, which names no item: a 6-K stands in, marked &ldquo;6-K&rdquo;, only when the results release it '
-          'carries (its EX-99.1 exhibit) has a results headline naming one period that had ended. Facts only, not '
-          'investment advice.')
+          'carries (its EX-99.1 exhibit) has a results headline naming one period that had ended. When none of these '
+          'was read, the quarterly or annual report itself (Form 10-Q or 10-K) stands in, marked so, only when EDGAR '
+          'accepted it on the very day the company had announced for that period and EDGAR records it for that '
+          'period\'s last day. Facts only, not investment advice.')
 
 
 def hub(T, pages, today, fetched, n_csv):
@@ -563,7 +633,7 @@ def hub(T, pages, today, fetched, n_csv):
         sec_on = any(is_8k(p["results"]) for t in T.values() for p in t["P"].values())
         B += [f'<h2>Announced days that passed with no results release read ({len(passed)})</h2>',
               '<p class="sub">The company announced a report day, the day has passed, and no results release '
-              + ('(nor an 8-K under Item 2.02 or a 6-K that this page can use) ' if sec_on else '') +
+              + ('(nor an 8-K under Item 2.02, a 6-K, or a 10-Q or 10-K filed that day that this page can use) ' if sec_on else '') +
               'for that period is among the releases read. That can mean the release was not carried under the company\'s '
               'ticker, or its headline names the period in words this page does not read; it does not show that the '
               'company did not report.</p>',
@@ -628,7 +698,7 @@ def ticker_page(tk, T, pages, today, fetched, site):
     if done:
         _, k, _, _, _, r = done[0]
         if is_8k(r):
-            lede += (f' Its latest results, for {esc(label(k, t["P"][k]))}, were furnished to the SEC on Form {form_of(r)} '
+            lede += (f' Its latest results, for {esc(label(k, t["P"][k]))}, were {sent_as(r)} Form {form_of(r)} '
                      f'(accepted by EDGAR {esc(fmt_et(r["published_et"]))}).')
         else:
             lede += f' Its latest results release, for {esc(label(k, t["P"][k]))}, went out on {esc(fmt_et(r["published_et"]))}.'
