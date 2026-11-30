@@ -73,8 +73,8 @@ def main():
             "ua": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
             "_d": {
                 "end": c["end"],
-                "location": c.get("location", ""),
-                "organiser_url": c.get("url", ""),
+                "location": c.get("location") or c.get("city", ""),
+                "organiser_url": c.get("url") or c.get("source", ""),  # conferences.json keys: city, source
                 "presenters": [
                     {"ticker": (p.get("ticker") or "").upper(),
                      "company": p.get("company", ""),
