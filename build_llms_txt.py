@@ -125,8 +125,9 @@ MORE_HUBS = [
     ("/screener", "upcoming PDUFA dates, clinical readouts, advisory committees and conferences in one filterable table"),
     ("/earnings", "biotech and pharma earnings dates as the companies announced them in their own press releases, "
                   "with one page per company at /earnings/<TICKER>; no estimated dates"),
-    ("/devices/decisions", "FDA PMA device approvals, panel-track supplements and De Novo grants since 2010 as openFDA "
-                           "lists them, one page per year, each row linked to its FDA record (CSV)"),
+    ("/devices/decisions", "FDA PMA device approvals, panel-track supplements, De Novo grants and HDE (humanitarian "
+                           "device exemption) approvals since 2010 as the FDA's records list them, one page per year, "
+                           "each row linked to its FDA record (CSV)"),
     ("/fda-application", "one page per FDA application (/fda-application/nda-NNNNNN): brand, ingredient, code names, "
                          "FDA applicant and owner, FDA facts from the Orange Book"),
     ("/condition", "upcoming PDUFA decisions and readouts grouped by therapeutic area"),

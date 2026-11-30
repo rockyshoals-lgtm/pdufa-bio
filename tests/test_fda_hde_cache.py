@@ -52,7 +52,12 @@ CITY = {"H990011": ("Quillgate Therapeutics, Inc.<br>Philadelphia, PA<br>19103",
         "H990012": ("Zephyrcure, Ltd.<br>Portsmouth, NH03801", "Zephyrcure, Ltd."),
         "H990013": ("Quillwork Medical PLC<br>England", "Quillwork Medical PLC"),
         "H990014": ("Zephyrcure, Ltd.<br>Topaz Building<br>Matam, Haifa 31905, Israel", "Zephyrcure, Ltd."),
-        "H990015": ("Quillgate Medical, Inc.<span> 1 Main St, Town, ZZ</span>", "Quillgate Medical, Inc.")}
+        "H990015": ("Quillgate Medical, Inc.<span> 1 Main St, Town, ZZ</span>", "Quillgate Medical, Inc."),
+        # the real H120003 cell: a 'City, ST' line whose state (CO) reads as the company word 'Co'
+        "H990016": ("Quillvivo Perfusion, Inc.<br>Englewood, CO<br>80110", "Quillvivo Perfusion, Inc."),
+        # a real two-line name still joins (a division, then its company)
+        "H990017": ("Quillgate Spine<br>Quillgate Medical, Inc.<br>Memphis, TN 38132",
+                    "Quillgate Spine Quillgate Medical, Inc.")}
 rows += [dict(d="06/01/2099", h=k, name="City Shape " + k[-2:], co=v[0], ind="") for k, v in CITY.items()]
 BAD = [   # each must be counted and reported, never read
     '<tr><td>pending</td><td><p>H990004</p></td><td>Odd Row</td><td>Someone</td><td>x</td></tr>',
