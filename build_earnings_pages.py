@@ -104,8 +104,8 @@ def ok_url(u):
 
 
 def is_8k(r):
-    """A row that stands in from the company's own SEC filing (Form 8-K under Item 2.02, or Form 6-K) rather than a
-    newswire release."""
+    """A row that stands in from the company's own SEC filing (Form 8-K under Item 2.02, Form 6-K, or the quarterly or
+    annual report on Form 10-Q or 10-K) rather than a newswire release."""
     return (r or {}).get("site") in (SEC_SITE, SEC_SITE_6K, SEC_SITE_PERIODIC)
 
 
@@ -170,20 +170,21 @@ def sec_rows(path, wire=None, sched=None, wire_keys=None):
         if not TICKER_OK.match(tk or "") or not isinstance(ent, dict):
             continue
         rows = periodic_rows(ent, sched.get(tk, []), wire_keys.get(tk, set()),
-                             {norm_key(r.get("period_key")) for r in out.get(tk, [])})
+                             {norm_key(r.get("period_key")) for r in out.get(tk, [])}, wire.get(tk, []))
         if rows:
             out.setdefault(tk, []).extend(rows)
     return out, ""
 
 
-def periodic_rows(ent, sched, wire_keys, sec_keys):
+def periodic_rows(ent, sched, wire_keys, sec_keys, wire_days=()):
     """Rows for announced days on which the company furnished no results release that this page read (no newswire
     release, no 8-K under Item 2.02, no 6-K) but filed its quarterly or annual report. A Form 10-Q (for a first,
     second or third calendar quarter, or a first half or nine months) or 10-K (for a fourth quarter or calendar year)
     that EDGAR accepted on the very day the company had announced for that period's results is the period's results
     filing. Only when: exactly one such report was accepted that day, exactly one announced period falls on that day,
     the period end EDGAR records for the report is that period's last day, the period is a calendar one that ended
-    within weeks of the day, and no other row (newswire or SEC) covers the period in any wording. 2026-11-30: Sarepta
+    within weeks of the day, no newswire results release went out within a day of it (whatever period it names), and
+    no other row (newswire or SEC) covers the period in any wording. 2026-11-30: Sarepta
     (Q3 2024, Q1 2025) and Verastem (Q2 2025) filed 10-Qs after the close on their announced days and nothing else."""
     reps = collections.defaultdict(list)
     for acc, f in sorted((ent.get("filings") or {}).items()):
@@ -208,12 +209,13 @@ def periodic_rows(ent, sched, wire_keys, sec_keys):
         annual = re.fullmatch(r"20\d\dQ4", k) is not None
         if f["form"] != ("10-K" if annual else "10-Q") or (not annual and end.month == 12):
             continue                           # an annual report for a quarter, or a quarterly one for a year: no
-        if any(k == x or same_period(k, x) for x in taken if x):
+        if any(k == x or same_period(k, x) for x in taken if x) or \
+                any(x and abs((x - d_of(a)).days) <= 1 for x in wire_days):
             continue
-        surl = next(u for d, kk, u in sched if d == day and kk and norm_key(kk) == k)
+        surl, k0 = next((u, kk) for d, kk, u in sched if d == day and kk and norm_key(kk) == k)
         kind = "quarterly report" if f["form"] == "10-Q" else "annual report"
         rows.append({
-            "kind": "results", "published_et": a, "period": "", "period_key": k,
+            "kind": "results", "published_et": a, "period": "", "period_key": k0,   # the announcement's own wording
             "title": f"Form {f['form']} ({kind} for the period ended {end.isoformat()}), accepted by EDGAR "
                      f"{a[:10]} {a[11:]} ET, the day the company had announced for these results",
             "url": f["url"], "site": SEC_SITE_PERIODIC, "form": f["form"], "accession": acc, "day_of": surl})
@@ -336,7 +338,7 @@ def periods(rel):
         if is_8k(r):
             n8 = sum(1 for x in rel if is_8k(x) and norm_key(x.get("period_key")) == k)
             gap = (d_of(r["published_et"]) - d_of(p["schedules"][-1]["report_date"])).days if p["schedules"] else 0
-            if n8 > 1 or gap < 0 or gap > 3:
+            if n8 > 1 or gap < 0 or gap > 3 or (r.get("day_of") and not p["schedules"]):
                 # two 8-Ks claim one period, or one came before the day the company announced or days after it (a
                 # correction, not the release): none is used
                 p["results"] = None
@@ -470,7 +472,12 @@ def rel_link(r, text=None):
 
 
 def res_time(r):
-    """When the results went out, as the source shows it: the newswire time, or the 8-K's acceptance time marked."""
+    """When the results went out, as the source shows it: the newswire time, or the 8-K's acceptance time marked. A
+    quarterly or annual report can be filed hours after the results went out (Verastem releases before the open and
+    files its 10-Q after the close), so its row shows the day, with the acceptance time named as the filing's."""
+    if form_of(r) in ("10-Q", "10-K"):
+        t = fmt_et(r["published_et"])
+        return esc(f"{pretty(d_of(r['published_et']))} ({form_of(r)} filed; accepted by EDGAR {t.split(', ', 2)[-1]})")
     return esc(fmt_et(r["published_et"])) + (f" ({form_of(r)}, accepted by EDGAR)" if is_8k(r) else "")
 
 

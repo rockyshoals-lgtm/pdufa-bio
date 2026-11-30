@@ -575,6 +575,8 @@ def main():
     if cache.get("rules_version") != RULES_VERSION:
         for ent in (cache.get("tickers") or {}).values():
             for f in (ent.get("filings") or {}).values():
+                if f.get("form") in PERIODIC:
+                    continue                       # never opened: rewritten from the filing list, not re-read
                 if f.get("status") != "covered":
                     f.pop("status", None)          # re-open under the new rules
                 f.pop("accepted_et", None)         # times read under older rules are dropped, not kept
