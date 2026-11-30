@@ -1200,6 +1200,12 @@ jobs:
       - name: "FAQPage on every hub + honest countdown + Dataset schema"
         run: python build_hub_faq.py
 
+      # 2026-11-30: 29 /ticker hubs kept "1 past FDA decision" after the 11-26 retirement took their rows off (IONI
+      # claimed Ionis's Dawnzera approval). Before fix_meta_lengths, which builds the description from the summary
+      # line. Guard: tests/test_ticker_hub_decision_count.py.
+      - name: "Ticker hub decision counts equal the rows they show"
+        run: python fix_ticker_hub_counts.py
+
       # Bing flagged both of these on /sls. Runs before the final sitemap because titles and
       # descriptions are real page content, so a change to them should advance lastmod.
       - name: "Fit titles and meta descriptions to what a search result shows"

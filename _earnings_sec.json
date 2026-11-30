@@ -5,8 +5,9 @@
 "median_min": 5.0,
 "n": 3039
 },
-"fetched": "2026-11-30T02:20:12Z",
-"rules_6k": 3,
+"fetched": "2026-11-30T05:11:24Z",
+"rules_6k": 4,
+"rules_8k": 1,
 "rules_version": 4,
 "tickers": {
 "AAPG": {
@@ -24,16 +25,11 @@
 "filing_date": "2025-03-27",
 "form": "6-K",
 "items": "",
-"period": null,
-"period_key": null,
-"seen": {
-"block": "2 ea023588201ex99-1_ascent.htm PRESS RELEASE DATED MARCH 27, 2025 Exhibit 99.1",
-"exhibit": "ea023588201ex99-1_ascent.htm",
-"text": "EX-99.1 2 ea023588201ex99-1_ascent.htm PRESS RELEASE DATED MARCH 27, 2025 Exhibit 99.1 ASCENTAGE PHARMA REPORTS FULL YEAR 2024 UNAUDITED FINANCIAL RESULTS AND BUSINESS UPDATES ● Revenue in 2024 increa"
-},
-"status": "not_results",
+"period": "FULL YEAR 2024",
+"period_key": "2024FY",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/2023311/000101376225003350/0001013762-25-003350-index.htm",
-"where": "6-K"
+"where": "EX-99.1"
 },
 "0001171843-25-000725": {
 "accepted_et": "2025-02-10 21:45",
@@ -3609,11 +3605,7 @@
 "filing_date": "2026-02-09",
 "form": "6-K",
 "items": "",
-"period": null,
-"period_key": null,
-"status": "preliminary",
-"url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926012080/0001104659-26-012080-index.htm",
-"where": "EX-99.1"
+"url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926012080/0001104659-26-012080-index.htm"
 },
 "0001104659-26-024095": {
 "accepted_et": "2026-03-05 16:05",
@@ -4841,11 +4833,7 @@
 "filing_date": "2026-06-17",
 "form": "6-K",
 "items": "",
-"period": null,
-"period_key": null,
-"status": "preliminary",
-"url": "https://www.sec.gov/Archives/edgar/data/1898416/000093041326001867/0000930413-26-001867-index.htm",
-"where": "EX-99.1"
+"url": "https://www.sec.gov/Archives/edgar/data/1898416/000093041326001867/0000930413-26-001867-index.htm"
 },
 "0001171843-24-000032": {
 "accepted_et": "2024-01-03 14:28",
@@ -5461,14 +5449,9 @@
 "items": "",
 "period": null,
 "period_key": null,
-"seen": {
-"block": "2 exh_991.htm PRESS RELEASE EXHIBIT 99.1",
-"exhibit": "exh_991.htm",
-"text": "EX-99.1 2 exh_991.htm PRESS RELEASE EXHIBIT 99.1 Alvotech Announces Licensing and Commercialization Agreement with Lotus Pharmaceutical for proposed biosimilars to durvalumab and emicizumab in the U.S"
-},
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1898416/000117184326005697/0001171843-26-005697-index.htm",
-"where": "6-K"
+"where": "EX-99.1"
 },
 "0001171843-26-005793": {
 "accepted_et": "2026-08-31 08:00",
@@ -8877,9 +8860,9 @@
 "period": null,
 "period_key": null,
 "seen": {
-"block": "2 tm2614130d1_ex99-1.htm EXHIBIT 99.1",
+"block": "argenx Announces U.S. FDA Approval Expanding VYVGART and VYVGART Hytrulo for Use in All Adult Patients Living with gMG",
 "exhibit": "tm2614130d1_ex99-1.htm",
-"text": "EX-99.1 2 tm2614130d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 argenx Announces U.S. FDA Approval Expanding VYVGART and VYVGART Hytrulo for Use in All Adult Patients Living with gMG · VYVGART and VYVGART "
+"text": "Exhibit 99.1 argenx Announces U.S. FDA Approval Expanding VYVGART and VYVGART Hytrulo for Use in All Adult Patients Living with gMG · VYVGART and VYVGART Hytrulo are the first and only approved treatm"
 },
 "status": "not_results",
 "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926058143/0001104659-26-058143-index.htm",
@@ -9007,16 +8990,11 @@
 "filing_date": "2026-05-07",
 "form": "6-K",
 "items": "",
-"period": null,
-"period_key": null,
-"seen": {
-"block": "2 a02earningspressreleaseq1.htm EX-99.1",
-"exhibit": "a02earningspressreleaseq1.htm",
-"text": "EX-99.1 2 a02earningspressreleaseq1.htm EX-99.1 argenx Reports First Quarter 2026 Financial Results and Provides Business Update $1.3 billion in first quarter global product net sales, representing 63"
-},
-"status": "not_results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1697862/000162828026031739/0001628280-26-031739-index.htm",
-"where": "6-K"
+"where": "EX-99.1"
 },
 "0001697862-24-000012": {
 "accepted_et": "2024-10-31 08:15",
@@ -9092,16 +9070,11 @@
 "filing_date": "2026-10-22",
 "form": "6-K",
 "items": "",
-"period": null,
-"period_key": null,
-"seen": {
-"block": "2 a02earningspressreleaseq3.htm EX-99.1",
-"exhibit": "a02earningspressreleaseq3.htm",
-"text": "EX-99.1 2 a02earningspressreleaseq3.htm EX-99.1 argenx Reports Third Quarter 2026 Financial Results and Provides Business Update Continued strong VYVGART performance drives $1.7 billion in global prod"
-},
-"status": "not_results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000034/0001697862-26-000034-index.htm",
-"where": "6-K"
+"where": "EX-99.1"
 }
 }
 },
@@ -15404,11 +15377,7 @@
 "filing_date": "2025-08-07",
 "form": "6-K",
 "items": "",
-"period": null,
-"period_key": null,
-"status": "preliminary",
-"url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465925075001/0001104659-25-075001-index.htm",
-"where": "EX-99.1"
+"url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465925075001/0001104659-25-075001-index.htm"
 },
 "0001104659-25-075837": {
 "accepted_et": "2025-08-11 06:02",
@@ -15453,11 +15422,7 @@
 "filing_date": "2025-12-01",
 "form": "6-K",
 "items": "",
-"period": null,
-"period_key": null,
-"status": "preliminary",
-"url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465925117334/0001104659-25-117334-index.htm",
-"where": "EX-99.1"
+"url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465925117334/0001104659-25-117334-index.htm"
 },
 "0001104659-25-117358": {
 "accepted_et": "2025-12-01 16:52",
@@ -15474,11 +15439,7 @@
 "filing_date": "2025-12-02",
 "form": "6-K",
 "items": "",
-"period": null,
-"period_key": null,
-"status": "preliminary",
-"url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465925117690/0001104659-25-117690-index.htm",
-"where": "EX-99.1"
+"url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465925117690/0001104659-25-117690-index.htm"
 },
 "0001104659-26-006814": {
 "accepted_et": "2026-01-27 08:00",
@@ -16586,9 +16547,9 @@
 "period": null,
 "period_key": null,
 "seen": {
-"block": "2 a99120260507_bntxxsbbxenxf.htm EX-99.1",
+"block": "BioNTech Announces New ADS Repurchase Program",
 "exhibit": "a99120260507_bntxxsbbxenxf.htm",
-"text": "EX-99.1 2 a99120260507_bntxxsbbxenxf.htm EX-99.1 Exhibit 99.1 BioNTech Announces New ADS Repurchase Program MAINZ, Germany, May 7, 2026 (GLOBE NEWSWIRE) -- BioNTech SE (Nasdaq: BNTX, “BioNTech” or “th"
+"text": "Exhibit 99.1 BioNTech Announces New ADS Repurchase Program MAINZ, Germany, May 7, 2026 (GLOBE NEWSWIRE) -- BioNTech SE (Nasdaq: BNTX, “BioNTech” or “the Company”) today announced that it has authorize"
 },
 "status": "not_results",
 "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000033/0001776985-26-000033-index.htm",
@@ -20707,16 +20668,11 @@
 "filing_date": "2026-08-06",
 "form": "6-K",
 "items": "",
-"period": null,
-"period_key": null,
-"seen": {
-"block": "2 exh_991.htm PRESS RELEASE EXHIBIT 99.1",
-"exhibit": "exh_991.htm",
-"text": "EX-99.1 2 exh_991.htm PRESS RELEASE EXHIBIT 99.1 Cellectis Reports Financial Results for the Second Quarter 2026 Lasme-cel: Pivotal Phase 2 in r/r B-ALL (BALLI-01) FDA RMAT designation received for la"
-},
-"status": "not_results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1627281/000117184326005324/0001171843-26-005324-index.htm",
-"where": "6-K"
+"where": "EX-99.1"
 },
 "0001171843-26-005837": {
 "accepted_et": "2026-09-01 16:35",
@@ -23533,7 +23489,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1108205/000110465926127041/0001104659-26-127041-index.htm",
 "where": "8-K"
 },
@@ -23555,7 +23511,7 @@
 "items": "2.02",
 "period": null,
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1108205/000110820524000032/0001108205-24-000032-index.htm",
 "where": "8-K"
 },
@@ -23566,7 +23522,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1108205/000110820524000061/0001108205-24-000061-index.htm",
 "where": "8-K"
 },
@@ -23577,7 +23533,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1108205/000110820524000071/0001108205-24-000071-index.htm",
 "where": "8-K"
 },
@@ -23599,7 +23555,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1108205/000110820525000028/0001108205-25-000028-index.htm",
 "where": "8-K"
 },
@@ -23610,7 +23566,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1108205/000110820525000045/0001108205-25-000045-index.htm",
 "where": "8-K"
 },
@@ -23621,7 +23577,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1108205/000110820525000079/0001108205-25-000079-index.htm",
 "where": "8-K"
 },
@@ -23632,7 +23588,7 @@
 "items": "1.02,2.01,2.02,8.01,9.01",
 "period": null,
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1108205/000110820525000105/0001108205-25-000105-index.htm",
 "where": "8-K"
 },
@@ -23643,7 +23599,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1108205/000110820526000030/0001108205-26-000030-index.htm",
 "where": "8-K"
 },
@@ -23654,7 +23610,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1108205/000110820526000059/0001108205-26-000059-index.htm",
 "where": "8-K"
 }
@@ -28444,8 +28400,8 @@
 "form": "8-K",
 "items": "2.02,7.01,9.01",
 "period": "fourth quarter and fiscal year ended December 31, 2024",
-"period_key": null,
-"status": "no_period",
+"period_key": "2024Q4+FY",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1192448/000155837025001217/0001558370-25-001217-index.htm",
 "where": "8-K"
 },
@@ -39670,7 +39626,7 @@
 "items": "2.02,9.01",
 "period": "fourth quarter and fiscal year",
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401324000107/0001764013-24-000107-index.htm",
 "where": "8-K"
 },
@@ -39714,7 +39670,7 @@
 "items": "2.02,9.01",
 "period": "fourth quarter and fiscal year ended March 31, 2025",
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401325000091/0001764013-25-000091-index.htm",
 "where": "8-K"
 },
@@ -39758,7 +39714,7 @@
 "items": "2.02,9.01",
 "period": "fourth quarter and fiscal year ended March 31, 2026",
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000062/0001764013-26-000062-index.htm",
 "where": "8-K"
 },
@@ -39880,8 +39836,8 @@
 "form": "8-K",
 "items": "2.02,9.01",
 "period": "fourth fiscal quarter and year ended December 31, 2023",
-"period_key": null,
-"status": "no_period",
+"period_key": "2023Q4+FY",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916924000042/0000879169-24-000042-index.htm",
 "where": "8-K"
 },
@@ -39891,8 +39847,8 @@
 "form": "8-K",
 "items": "2.02,9.01",
 "period": "first fiscal quarter ended March 31, 2024",
-"period_key": null,
-"status": "no_period",
+"period_key": "2024Q1",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916924000074/0000879169-24-000074-index.htm",
 "where": "8-K"
 },
@@ -39902,8 +39858,8 @@
 "form": "8-K",
 "items": "2.02,9.01",
 "period": "second fiscal quarter ended June 30, 2024",
-"period_key": null,
-"status": "no_period",
+"period_key": "2024Q2",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916924000146/0000879169-24-000146-index.htm",
 "where": "8-K"
 },
@@ -39913,8 +39869,8 @@
 "form": "8-K",
 "items": "2.02,9.01",
 "period": "third fiscal quarter ended September 30, 2024",
-"period_key": null,
-"status": "no_period",
+"period_key": "2024Q3",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916924000169/0000879169-24-000169-index.htm",
 "where": "8-K"
 },
@@ -39924,8 +39880,8 @@
 "form": "8-K",
 "items": "2.02,9.01",
 "period": "first fiscal quarter ended March 31, 2025",
-"period_key": null,
-"status": "no_period",
+"period_key": "2025Q1",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916925000053/0000879169-25-000053-index.htm",
 "where": "8-K"
 },
@@ -39935,8 +39891,8 @@
 "form": "8-K",
 "items": "2.02,9.01",
 "period": "second fiscal quarter ended June 30, 2025",
-"period_key": null,
-"status": "no_period",
+"period_key": "2025Q2",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916925000100/0000879169-25-000100-index.htm",
 "where": "8-K"
 },
@@ -39986,8 +39942,8 @@
 "form": "8-K",
 "items": "2.02,9.01",
 "period": "fourth fiscal quarter and year ended December 31, 2024",
-"period_key": null,
-"status": "no_period",
+"period_key": "2024Q4+FY",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/879169/000162828025004514/0001628280-25-004514-index.htm",
 "where": "8-K"
 }
@@ -62276,16 +62232,11 @@
 "filing_date": "2024-08-14",
 "form": "6-K",
 "items": "",
-"period": null,
-"period_key": null,
-"seen": {
-"block": "2 ea021138101ex99-1_polypid.htm PRESS RELEASE ISSUED BY POLYPID LTD. ON AUGUST 14, 2024, TITLED \"POLYPID PROVIDES CORPORATE UPDATE AND REPORTS SECOND QUARTER 2024 FINANCIAL RESULTS.\" Exhibit 99.1",
-"exhibit": "ea021138101ex99-1_polypid.htm",
-"text": "EX-99.1 2 ea021138101ex99-1_polypid.htm PRESS RELEASE ISSUED BY POLYPID LTD. ON AUGUST 14, 2024, TITLED \"POLYPID PROVIDES CORPORATE UPDATE AND REPORTS SECOND QUARTER 2024 FINANCIAL RESULTS.\" Exhibit 9"
-},
-"status": "not_results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1611842/000121390024068564/0001213900-24-068564-index.htm",
-"where": "6-K"
+"where": "EX-99.1"
 },
 "0001213900-24-068583": {
 "accepted_et": "2024-08-14 07:47",
@@ -62317,16 +62268,11 @@
 "filing_date": "2024-11-13",
 "form": "6-K",
 "items": "",
-"period": null,
-"period_key": null,
-"seen": {
-"block": "2 ea022064301ex99-1_polypid.htm PRESS RELEASE ISSUED BY POLYPID LTD. ON NOVEMBER 13, 2024, TITLED \"POLYPID PROVIDES CORPORATE UPDATE AND REPORTS THIRD QUARTER 2024 FINANCIAL RESULTS.\" Exhibit 99.1",
-"exhibit": "ea022064301ex99-1_polypid.htm",
-"text": "EX-99.1 2 ea022064301ex99-1_polypid.htm PRESS RELEASE ISSUED BY POLYPID LTD. ON NOVEMBER 13, 2024, TITLED \"POLYPID PROVIDES CORPORATE UPDATE AND REPORTS THIRD QUARTER 2024 FINANCIAL RESULTS.\" Exhibit "
-},
-"status": "not_results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1611842/000121390024097120/0001213900-24-097120-index.htm",
-"where": "6-K"
+"where": "EX-99.1"
 },
 "0001213900-24-103942": {
 "accepted_et": "2024-11-29 13:10",
@@ -67078,7 +67024,7 @@
 "items": "2.02,9.01",
 "period": "fourth quarter and fiscal year ended March 31, 2024",
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036124027986/0001140361-24-027986-index.htm",
 "where": "8-K"
 },
@@ -67122,7 +67068,7 @@
 "items": "2.02,9.01",
 "period": "fourth quarter and fiscal year ended March 31, 2025",
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036125020713/0001140361-25-020713-index.htm",
 "where": "8-K"
 },
@@ -67177,7 +67123,7 @@
 "items": "2.02,9.01",
 "period": "fourth quarter and fiscal year ended March 31, 2026",
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000060/0001635088-26-000060-index.htm",
 "where": "8-K"
 },
@@ -67583,7 +67529,7 @@
 "items": "2.02,7.01,9.01",
 "period": "first quarter",
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000077/0001601830-26-000077-index.htm",
 "where": "8-K"
 },
@@ -67594,7 +67540,7 @@
 "items": "2.02,7.01,9.01",
 "period": "second quarter",
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000097/0001601830-26-000097-index.htm",
 "where": "8-K"
 },
@@ -68019,8 +67965,8 @@
 "form": "8-K",
 "items": "2.02,9.01",
 "period": "fourth quarter and fiscal year ended December 31, 2023",
-"period_key": null,
-"status": "no_period",
+"period_key": "2023Q4+FY",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1708599/000149315224011024/0001493152-24-011024-index.htm",
 "where": "8-K"
 },
@@ -73303,7 +73249,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "no_period",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/818686/000115752324000137/0001157523-24-000137-index.htm",
 "where": "8-K"
 },

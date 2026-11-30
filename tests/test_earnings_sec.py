@@ -80,6 +80,29 @@ PARSE = [
      "of fiscal 2026 ended December 31, 2025.", "2026-02-04 16:10", "no_period", None),   # fiscal: never from an 8-K
     ("On November 3, 2026, Roivant Sciences Ltd. issued a press release announcing its financial results for the "
      "second fiscal quarter ended September 30, 2026.", "2026-11-03 07:30", "no_period", None),
+    # a fiscal quarter whose ordinal matches the calendar quarter ending that day is that quarter (Incyte, 8-Ks
+    # 0000879169-24-000074 and -000042); a fiscal year off the calendar still gives no key (Replimune, March year end)
+    ("On April 30, 2024, Incyte Corporation issued a press release announcing its financial results for the first "
+     "fiscal quarter ended March 31, 2024.", "2024-04-30 07:10", "results", "2024Q1"),
+    ("On February 13, 2024, Incyte Corporation issued a press release announcing its financial results for the fourth "
+     "fiscal quarter and year ended December 31, 2023.", "2024-02-13 07:03", "results", "2023Q4+FY"),
+    ("On August 8, 2024, Replimune Group, Inc. issued a press release announcing its financial results for the first "
+     "fiscal quarter ended June 30, 2024.", "2024-08-08 08:00", "no_period", None),
+    ("On May 16, 2024, the Company issued a press release announcing its financial results for the fourth quarter and "
+     "fiscal year ended March 31, 2024.", "2024-05-16 08:08", "no_period", None),
+    ("On August 16, 2024, the Company issued a press release announcing its financial results for the fiscal "
+     "fourth quarter ended June 30, 2024.", "2024-08-16 08:08", "no_period", None),
+    ("On February 20, 2025, Glaukos Corporation issued a press release announcing its financial results for the "
+     "fourth quarter and fiscal year ended December 31, 2024.", "2025-02-20 16:10", "results", "2024Q4+FY"),
+    ("On February 20, 2025, the Company issued a press release announcing its financial results for the quarter and "
+     "fiscal year ended December 31, 2024.", "2025-02-20 16:10", "no_period", None),
+    # 'fiscal' before the ordinal or with none, and a fiscal-year label elsewhere in the sentence (a March year end)
+    ("On May 1, 2025, the Company issued a press release announcing its financial results for the fiscal quarter "
+     "ended March 31, 2025.", "2025-05-01 08:00", "no_period", None),
+    ("On May 1, 2025, the Company issued a press release announcing its financial results for the third quarter of "
+     "fiscal 2025, the quarter ended March 31, 2025.", "2025-05-01 08:00", "no_period", None),
+    ("On May 1, 2025, the Company issued a press release announcing its financial results for its fiscal first "
+     "quarter ended March 31, 2025.", "2025-05-01 08:00", "results", "2025Q1"),
     ("On January 12, 2026, the Company announced certain preliminary unaudited financial information for the fourth "
      "quarter and full year ended December 31, 2025, including net product revenue.", "2026-01-12 07:00",
      "preliminary", "2025Q4+FY"),
@@ -101,6 +124,21 @@ def parse_checks():
         got = S.classify(text, acc)
         if (got[0], got[2]) != (st, k):
             f.append(f"parse {text[:70]!r}: got {got[0]} {got[2]}, want {st} {k}")
+    cache = {"rules_8k": 0, "tickers": {"X": {"filings": {
+        "a": {"form": "8-K", "status": "no_period", "period": "first fiscal quarter ended March 31, 2024", "where": "8-K"},
+        "b": {"form": "8-K", "status": "results", "period_key": "2024Q2"},
+        "c": {"form": "6-K", "status": "no_period"}, "d": {"form": "8-K", "status": "not_results"}}}}}
+    S.reopen_8k(cache)
+    fl = cache["tickers"]["X"]["filings"]
+    if fl["a"].get("status") != "no_period" or not fl["a"].get("reread") or fl["b"].get("reread") or \
+            fl["b"].get("status") != "results" or fl["c"].get("reread") or fl["d"].get("reread") or \
+            fl["c"].get("status") != "no_period" or fl["d"].get("status") != "not_results" or \
+            cache.get("rules_8k") != S.RULES_8K:
+        f.append(f"reopen_8k: only 8-Ks read with no period are marked, keeping their status: {fl}")
+    fl["a"].pop("reread")
+    S.reopen_8k(cache)
+    if fl["a"].get("reread"):
+        f.append("reopen_8k marked again under the same RULES_8K")
     seg = S.item_202(S.text_of(f"<html><body><p>{BODY}</p></body></html>"))
     if "third quarter ended September 30, 2026" not in seg or "Exhibits 99.1" in seg:
         f.append(f"item_202 did not cut the Item 2.02 paragraph: {seg[:120]!r}")
