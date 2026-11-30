@@ -43,6 +43,15 @@ def label(d, prec, dd=None):
     (_d.guided_label), else "2H 2027" / "2027" from the stored window; never the placeholder day."""
     dd = dd or {}
     y, m = int(d[:4]), int(d[5:7])
+    # 2026-11-29 (OMW): a readout tied to a named meeting is stored as a "window" (the meeting's first..last day,
+    # from the organizer) at month precision, so it printed "Dec 2026" though the dataset holds "Dec 6-9". Print the
+    # meeting window when it sits inside one month; a window that spans months keeps the branches below.
+    wm = re.match(r"^(\d{4})-(\d{2})-(\d{2})\.\.(\d{4})-(\d{2})-(\d{2})$", str(dd.get("guided_window") or ""))
+    if dd.get("guided_precision") == "window" and wm and wm.group(1, 2) == wm.group(4, 5):
+        mon = dt.date(int(wm.group(1)), int(wm.group(2)), 1).strftime("%b")
+        a_, b_ = int(wm.group(3)), int(wm.group(6))
+        if a_ <= b_:
+            return f"{mon} {a_}, {wm.group(1)}" if a_ == b_ else f"{mon} {a_}–{b_}, {wm.group(1)}"
     if prec == "quarter":
         return f"Q{(m - 1) // 3 + 1} {y}"
     if prec == "month":
