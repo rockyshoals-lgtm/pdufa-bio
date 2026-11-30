@@ -383,6 +383,24 @@ def six_k_checks():
     st, _, k, _ = S.status_6k(S.text_of(b), "2026-08-06 16:35", S.first_block(b))
     if (st, k) != ("results", "2026Q2"):
         f.append(f"6-K: Cellectis-shaped exhibit read as {st} {k}")
+    # Ascentage FY 2024 as the search showed its exhibit (2026-11-30): 'Unaudited' just before the results words is a
+    # foreign filer's annual results release, not preliminary figures; 'Preliminary' or 'Selected' still are
+    for head, want in (("Ascentage Pharma Reports Full Year 2024 Unaudited Financial Results and Business Updates",
+                        ("results", "2024FY")),
+                       ("Acme Reports Preliminary Unaudited Full Year 2024 Financial Results", ("preliminary", "2024FY")),
+                       ("Acme Announces Selected Unaudited Full Year 2024 Financial Results", ("preliminary", "2024FY")),
+                       # red team 2026-11-30: a qualified 'unaudited' still marks figures ahead of the results
+                       ("Acme Announces Estimated Unaudited Financial Results for Full Year 2024", ("preliminary", "2024FY")),
+                       ("Acme Announces Expected Unaudited Financial Results for Full Year 2024", ("preliminary", "2024FY")),
+                       ("Acme Announces Anticipated Unaudited Financial Results for Full Year 2024",
+                        ("preliminary", "2024FY")),
+                       ("Acme Reports Full Year 2024 Pro Forma Unaudited Financial Results", ("preliminary", "2024FY"))):
+        b = S.body_of("<TYPE>EX-99.1\n<SEQUENCE>2\n<FILENAME>ex99-1.htm\n<DESCRIPTION>PRESS RELEASE DATED MARCH 27, 2025"
+                      "\n<TEXT>\n<html><body><p>Exhibit 99.1</p><p>" + head + "</p><p>ROCKVILLE, Md., March 27, 2025 "
+                      "(GLOBE NEWSWIRE) -- x</p></body></html>")
+        st, _, k, _ = S.status_6k(S.text_of(b), "2025-03-27 16:05", S.first_block(b))
+        if (st, k) != want:
+            f.append(f"6-K: {head[:50]!r} read as {st} {k}, expected {want}")
     # the block alone is read only as a results headline: a buyback or licensing title stays not results
     for t in ("BioNTech Announces New ADS Repurchase Program", "Alvotech Announces Licensing Agreement with Lotus"):
         st = S.status_6k(S.text_of("<p>" + t + "</p><ul><li>Q2 2026 results</li></ul><p>MAINZ, Germany, May 7, 2026 "
