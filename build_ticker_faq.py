@@ -92,6 +92,70 @@ def pretty(d, precision):
     return f"Q{(m - 1) // 3 + 1} {y}"
 
 
+OUTCOME = {"APPROVAL": "an approval", "CRL": "a Complete Response Letter"}
+
+
+def short_table(doc):
+    """(n, tbody html) of the hub's own run-up study table when it is too short for a median.
+
+    Only inside the STOCKRUNUP block, and only below build_stock_runup's MIN_N_FOR_MEDIAN (3), so
+    a phrase elsewhere on the page or a reworded median line can never turn a 12-row table into
+    "too few for a meaningful median".
+    """
+    blk = re.search(r"<!--STOCKRUNUP:BEGIN-->(.*?)<!--STOCKRUNUP:END-->", doc, re.S)
+    if not blk:
+        return None
+    m = re.search(r"FDA decisions in the run-up study \(n=(\d+)\)</div>(.*?)</tbody>",
+                  blk.group(1), re.S)
+    if not m or "no median is shown" not in blk.group(1) or not 1 <= int(m.group(1)) < 3:
+        return None
+    return int(m.group(1)), m.group(2)
+
+
+def move(pct):
+    """'+51.7%' -> '51.7% above', '-15.6%' -> '15.6% below', '+0.0%' -> 'level with'."""
+    v = pct.strip("%+-")
+    if float(v) == 0:
+        return "level with"
+    return f"{v}% {'below' if pct.startswith('-') else 'above'}"
+
+
+def study_rows(doc, tk):
+    """The run-up sentence for a hub whose study table is too short for a median.
+
+    Red team 2026-11-30: 87 hubs showed a table of their own measured study decisions (n=1 or 2),
+    yet the FAQ below it said "We have no measured history for KPTI itself", because only the
+    median sentence was read and a short table prints none. This reads the table's own rows, so
+    the answer quotes exactly the figures shown above it. "T-120 to eve" is the close on the last
+    trading session before the decision (often a Friday), so the sentence says that, not "the day
+    before". Outcomes are the study's own labels, and many study rows have no decision page, so
+    they are given as "recorded in the study as". Returns "" when there is no such table and None
+    when a table is there but a row does not parse: main then asks no run-up question at all,
+    because the cohort fallback would deny the history the table shows.
+    """
+    t = short_table(doc)
+    if not t:
+        return ""
+    n, body = t
+    parts = []
+    for r in re.findall(r"<tr>(.*?)</tr>", body, re.S):
+        c = [html.unescape(re.sub(r"<[^>]+>", "", x)).strip()
+             for x in re.findall(r"<td[^>]*>(.*?)</td>", r, re.S)]
+        if len(c) != 4 or not re.fullmatch(r"20\d\d-\d\d-\d\d", c[0]) or c[1] not in OUTCOME \
+                or not all(re.fullmatch(r"[+-]\d+(?:\.\d)?%", x) for x in c[2:]):
+            return None
+        parts.append(f"into its {pretty(c[0], 'day')} decision, recorded in the study as "
+                     f"{OUTCOME[c[1]]}, the stock closed {move(c[2])} its T-120 baseline on the last "
+                     f"trading day before it, and its highest close in that window was "
+                     f"{move(c[3])} the baseline")
+    if len(parts) != n:
+        return None
+    head = (f"{tk} has 1 FDA decision in our run-up study." if n == 1 else
+            f"{tk} has {n} FDA decisions in our run-up study, too few for a meaningful median.")
+    body = "; ".join(parts)
+    return f"{head} {body[0].upper()}{body[1:]}."
+
+
 def company_of(html_doc, tk):
     m = re.search(r"<h1[^>]*>(.*?)</h1>", html_doc, re.S)
     if not m:
@@ -321,9 +385,20 @@ def main():
             if mm:
                 runup = html.unescape(
                     re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", mm.group(0)))).strip()[:320]
+        # A hub can show both a live run-up into its next decision and a short table of past ones;
+        # the answer then quotes both, so neither figure on the page goes unanswered.
+        hub_cohort = cohort
+        if not m:
+            few = study_rows(doc, tk)
+            if few is None:
+                # A short table is on the page but a row did not parse: say nothing rather than
+                # let the cohort answer claim the company has no measured history.
+                print(f"  {tk}: run-up table did not parse, run-up question left out")
+                hub_cohort = None
+            runup = " ".join(x for x in (runup, few) if x)
 
         items = faqs(tk, company_of(doc, tk), by_tk.get(tk, []), dec_by_tk.get(tk, []),
-                     runup, cohort)
+                     runup, hub_cohort)
         block = render(items)
 
         if B in doc:
