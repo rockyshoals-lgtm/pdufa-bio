@@ -204,6 +204,7 @@ def build_section(readouts, key, limit):
         mv = c.get("day_move_pct")
         d = str(c.get("reported_date") or "")
         rday = d        # the session whose close is the reaction (d, or the next session after a non-trading day)
+        pc = None
         if mv is None and d:
             # self-healing: entry written before the close (or without prices) -- compute from
             # Polygon at build time; render honestly as pending until the day's bar exists.
@@ -231,24 +232,34 @@ def build_section(readouts, key, limit):
                     dc = dcs[-1]
             if pc and dc:
                 mv = (dc / pc - 1) * 100.0
+        # a weekend is named as such; a weekday with no bar (a holiday, a halt or a feed gap) is not called one
+        why = ("released on a weekend" if d and dt.date.fromisoformat(d).weekday() >= 5
+               else "no session bar on the release date")
         oc = str(c.get("outcome", "")).lower()
         col = ("#46d17f" if (mv if mv is not None else (1 if oc == "positive" else -1)) >= 0
                else "#ff7a72")
         badge = ("&#10003; positive" if oc == "positive"
                  else "&#10007; negative" if oc == "negative" else esc(oc))
-        if mv is None and d and _day_bar_final(d) and rday == d and d < _today_et():
-            # a past day with no price data: say so, never "reported today"
+        stale = bool(d) and d < (dt.date.fromisoformat(_today_et()) - dt.timedelta(days=4)).isoformat()
+        if mv is None and stale and (rday == d or not pc):
+            # no close found and the release is more than a long weekend old: say so, never "reported
+            # today". Within 4 days (a Sunday release on Monday morning, before any Monday bar) it stays
+            # "close pending".
             tail = ('<div style="margin-left:auto;color:#7c93b6;font-size:12px">no price data</div>')
             sub = "no close found for the reaction session"
         elif mv is None:
             tail = ('<div style="margin-left:auto;color:#7c93b6;font-size:12px">close pending</div>')
-            sub = ("reported today; day-of close is logged after the market close" if rday == d
-                   else f"released on a non-trading day; the {esc(rday)} close is logged after the market close")
+            if rday != d:
+                sub = f"{why}; the {esc(rday)} close is logged after the market close"
+            elif d == _today_et():
+                sub = "reported today; day-of close is logged after the market close"
+            else:
+                sub = "the reaction close is logged once the session's bar is final"
         else:
             tail = (f'<div style="margin-left:auto;font-weight:800;color:{col}">'
                     f'{"+" if mv >= 0 else ""}{mv:.1f}%</div>')
             sub = ("day-of close reaction, confirmed against the company release" if rday == d
-                   else f"released on a non-trading day; reaction is the {esc(rday)} close")
+                   else f"{why}; reaction is the {esc(rday)} close")
         crows.append(
             f'<a class="row" href="{esc(c.get("source_url") or "#")}" rel="nofollow" '
             f'style="display:flex;align-items:center;gap:12px;border-left:3px solid {col};'
