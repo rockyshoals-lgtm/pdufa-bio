@@ -43,6 +43,44 @@ def rule_checks():
                     ("510(k)", "SESE")):
         if code in B.SHOWN_CODES.get(p, set()):
             f.append(f"{p} {code} would be listed as an approval or grant")
+    # HDE rows only from the FDA's HDE listing, only from the PMA pull's first year, shown as approved, no review days
+    import json
+    import tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        dev, hde = os.path.join(tmp, "d.json"), os.path.join(tmp, "h.json")
+        json.dump({"since": 2010, "rows": [
+            {"id": "P100001", "pathway": "PMA", "decision_code": "APPR", "decision_date": "2015-01-02",
+             "fda_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100001", "date_received": "2014-01-02"},
+            {"id": "H100002", "pathway": "HDE", "decision_code": "APPR", "decision_date": "2015-01-03",
+             "fda_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100001"}]}, open(dev, "w"))
+        json.dump({"content_current_as_of": "2026-08-27", "rows": [
+            {"id": "H140001", "pathway": "HDE", "decision_date": "2014-05-06", "date_received": "2013-01-01",
+             "fda_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfhde/hde.cfm?id=H140001"},
+            {"id": "H990001", "pathway": "HDE", "decision_date": "2000-03-31",
+             "fda_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfhde/hde.cfm?id=H990001"},
+            {"id": "H150009", "pathway": "HDE", "decision_date": "2015-01-01", "fda_url": "https://example.com/x"},
+            {"id": "X150009", "pathway": "HDE", "decision_date": "2015-01-01",
+             "fda_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfhde/hde.cfm?id=X150009"}]},
+            open(hde, "w"))
+        c, rows = B.load(dev, hde)
+        ids = [r["id"] for r in rows]
+        if ids != ["P100001", "H140001"]:
+            f.append(f"HDE rows loaded {ids}: an openFDA HDE code, a pre-2010 row, a non-FDA link or a bad id got in")
+        h = next((r for r in rows if r["id"] == "H140001"), {})
+        if B.decision_words(h.get("decision_code")) != "Approved" or B.review_days(h) is not None:
+            f.append("an HDE listing row is not shown as approved with no review days")
+        if "listing of HDE approvals</a> (content current as of " + B.pretty(B.d_of("2026-08-27")) \
+                not in B.source_para(c):
+            f.append("the source line does not name the FDA's HDE listing and its date")
+        c0, rows0 = B.load(dev, os.path.join(tmp, "missing.json"))
+        if [r["id"] for r in rows0] != ["P100001"]:
+            f.append("with no HDE cache the rows change")
+        pages0 = B.hub(c0, rows0, set(), ["2015"]) + B.year_page(c0, "2015", rows0, set(), ["2015"], rows0)
+        if "HDE" in pages0 or "humanitarian" in pages0.lower():
+            f.append("with no HDE cache the pages still name HDE approvals")
+        pages1 = B.hub(c, rows, set(), ["2015", "2014"]) + B.year_page(c, "2015", rows[:1], set(), ["2015"], rows)
+        if "0 HDE approvals" not in pages1 or "1 HDE approvals" not in pages1 or "listing of HDE approvals" not in pages1:
+            f.append("with HDE rows the hub or a year page without one does not count them")
     return f
 
 
@@ -66,11 +104,13 @@ def page_checks(plant=False):
     if plant:
         doc = doc.replace("<td>Granted</td>", "<td>Approved</td>", 1)
     cnt = {p: sum(1 for r in rows if r["pathway"] == p) for p in B.PATHWAYS}
+    hde = B.has_hde(rows)
+    shown = B.PATHWAYS if hde else [p for p in B.PATHWAYS if p != "HDE"]
+    tail = (r", ([\d,]+) De Novo grants and ([\d,]+) HDE approvals\." if hde else r" and ([\d,]+) De Novo grants\.")
     m = re.search(r"list ([\d,]+) device approvals and grants from (\d{4}) through [^:]+: ([\d,]+) PMA original "
-                  r"approvals, ([\d,]+) PMA panel-track supplement approvals and ([\d,]+) De Novo grants", doc)
+                  r"approvals, ([\d,]+) PMA panel-track supplement approvals" + tail, doc)
     nums = [int(x.replace(",", "")) for x in m.groups()] if m else None
-    if not nums or nums != [len(rows), int(rows[-1]["decision_date"][:4]), cnt["PMA"],
-                            cnt["PMA panel-track supplement"], cnt["De Novo"]]:
+    if not nums or nums != [len(rows), int(rows[-1]["decision_date"][:4])] + [cnt[p] for p in shown]:
         f.append(f"hub lede counts {nums} do not match the cache")
     yrows_hub = re.findall(r'<tr data-dev-year="(\d{4})">(.*?)</tr>', doc, re.S)
     if [y for y, _ in yrows_hub] != years:
@@ -78,10 +118,10 @@ def page_checks(plant=False):
     for y, cells in yrows_hub:
         tds = re.findall(r"<td>(.*?)</td>", cells, re.S)
         yr = [r for r in rows if r["decision_date"][:4] == y]
-        want = [str(sum(1 for r in yr if r["pathway"] == p)) for p in B.PATHWAYS] + [str(len(yr))]
+        want = [str(sum(1 for r in yr if r["pathway"] == p)) for p in shown] + [str(len(yr))]
         want += [B.fmt_med(B.med([B.review_days(r) for r in yr if r["pathway"] == p])) for p in ("PMA", "De Novo")]
-        if tds[1:7] != want:
-            f.append(f"hub {y}: cells {tds[1:7]}, the cache gives {want}")
+        if tds[1:] != want:
+            f.append(f"hub {y}: cells {tds[1:]}, the cache gives {want}")
     # every listed row, on the hub and on the year pages, is exactly the row built from its FDA record
     got = re.findall(r'<tr data-dev="[^"]+">.*?</tr>', doc, re.S)
     want = [B.row_html(r, tickers) for r in rows[:B.RECENT]]
@@ -106,9 +146,8 @@ def page_checks(plant=False):
                      f"the cache has {len(want)})")
         cn = {p: sum(1 for r in yr if r["pathway"] == p) for p in B.PATHWAYS}
         lm = re.search(r"list (\d+) device approvals and grants dated " + y + r"[^:]*: (\d+) PMA original approvals, "
-                       r"(\d+) PMA panel-track supplement approvals and (\d+) De Novo grants", ydoc)
-        if not lm or [int(x) for x in lm.groups()] != [len(yr), cn["PMA"], cn["PMA panel-track supplement"],
-                                                         cn["De Novo"]]:
+                       r"(\d+) PMA panel-track supplement approvals" + tail.replace("[\\d,]", "\\d"), ydoc)
+        if not lm or [int(x) for x in lm.groups()] != [len(yr)] + [cn[p] for p in shown]:
             f.append(f"/devices/decisions/{y}: lede counts do not match the cache")
         seen.add(y)
     if seen != set(years):

@@ -6789,5 +6789,14 @@
  "bacfenssi": {
   "name": "Bacfenssi",
   "synonyms": []
+ },
+ "elritercept": {
+  "name": "elritercept",
+  "synonyms": [
+   "ActRIIA/B-Fc",
+   "KER-050",
+   "KER050",
+   "KER-050 (ACTRIIA/B-FC)"
+  ]
  }
 }

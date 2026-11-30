@@ -319,14 +319,33 @@ def six_k_checks():
         f.append("6-K: a separator line was taken as the first block")
     # a 6-K rules change re-reads only 6-Ks read as not results
     cache = {"rules_6k": 1, "tickers": {"ZZZ": {"filings": {
-        "a": {"form": "6-K", "status": "not_results"}, "b": {"form": "6-K", "status": "results"},
+        "a": {"form": "6-K", "status": "not_results", "seen": {"text": "old"}}, "b": {"form": "6-K", "status": "results"},
         "c": {"form": "8-K", "status": "not_results"}, "d": {"form": "6-K", "status": "covered"},
         "e": {"form": "6-K", "status": "no_item"}}}}}
     S.reopen_6k(cache)
     got = {k: v.get("status") for k, v in cache["tickers"]["ZZZ"]["filings"].items()}
+    if "seen" in cache["tickers"]["ZZZ"]["filings"]["a"]:
+        f.append("6-K: a re-opened 6-K kept what the old read saw")
     if got != {"a": None, "b": "results", "c": "not_results", "d": "covered", "e": "no_item"} or \
             cache["rules_6k"] != S.RULES_6K:
         f.append(f"6-K: rules change re-opened {got}")
+    # read_6k keeps what it read (the exhibit's name, opening text and first block), so a 6-K read as not results
+    # can be traced in the cache
+    idx = ('<table><tr><td>2</td><td>EX-99.1</td><td><a href="/Archives/edgar/data/1/000000000126000001/'
+           'ex.htm">ex.htm</a></td><td>EX-99.1</td></tr></table>')
+    pages = {"index": idx, "ex.htm": "<head><title>Document</title></head><div>Notice of General Meeting</div><p>"
+             + "x " * 400 + "</p>"}
+    real_get = S.get
+    S.get = lambda u: pages["index"] if u.endswith("-index.htm") else pages["ex.htm"]
+    try:
+        S.LAST_SEEN.clear()
+        st = S.read_6k("1", "0000000001-26-000001", "2026-10-22 08:20")[0]
+    finally:
+        S.get = real_get
+    seen = S.LAST_SEEN[0] if S.LAST_SEEN else {}
+    if st != "not_results" or seen.get("exhibit") != "ex.htm" or seen.get("block") != "Notice of General Meeting" \
+            or not seen.get("text", "").startswith("Notice of General Meeting") or len(seen["text"]) > S.SEEN:
+        f.append(f"6-K: read_6k kept {seen} ({st})")
     # only 6-Ks on or up to three days after an announced day are opened
     for day, want in (("2026-10-22", True), ("2026-10-25", True), ("2026-10-26", False), ("2026-10-21", False)):
         if S.near_announced(day, ["2026-10-22"]) != want:

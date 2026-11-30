@@ -3187,3 +3187,6 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-11-29 19:30 ET,54dce1468e62622b961105d3eb898aacec5cab9b,readout_actu_2026-12-15,ACTU,elraglusib (9-ING-41) + FOLFIRINOX + losartan,dp,month,day,Estimated,Reported
 2026-11-29 19:30 ET,54dce1468e62622b961105d3eb898aacec5cab9b,readout_actu_2026-12-15,ACTU,elraglusib (9-ING-41) + FOLFIRINOX + losartan,st,Estimated,Reported,Estimated,Reported
 2026-11-29 19:30 ET,54dce1468e62622b961105d3eb898aacec5cab9b,readout_actu_2026-12-15,ACTU,elraglusib (9-ING-41) + FOLFIRINOX + losartan,url,https://clinicaltrials.gov/study/NCT05077800,https://www.globenewswire.com/news-release/2026/06/01/3304175/0/en/actuate-therapeutics-announces-asco-poster-presentations-demonstrating-compelling-clinical-and-biomarker-data-for-elraglusib-in-first-line-metastatic-pancreatic-cancer.html,Estimated,Reported
+2026-11-29 19:41 ET,de44c0e929b9e82dc6b9db210aedced045f25cef,readout_tak_2026-12-15,TAK,"elritercept (TAK-226) Phase 2 ascending dose study (NCT04419649) data, ASH 2026 oral",row,,entered,,Guided
+2026-11-29 20:03 ET,dba5620af738e14b49faceac950a71ceb99487ad,readout_bsem_2026-09-30,BSEM,VLU study topline (Innovations in Wound Healing meeting),d,2026-12-31,2026-12-09,Guided,Guided
+2026-11-29 20:03 ET,dba5620af738e14b49faceac950a71ceb99487ad,readout_nuvb_2027-03-15,NUVB,NUV-1511,row,,left,Estimated,

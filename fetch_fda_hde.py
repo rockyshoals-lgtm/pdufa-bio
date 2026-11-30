@@ -71,8 +71,11 @@ P_DATE3 = re.compile(r"\b([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2}),\s*(\d{4})\b")      
 P_ADDR1 = re.compile(r",\s*[A-Z]{2}\s*\d{5}|\b\d{5}(?:-\d{4})?\s*$|^\d+\s+\S.*\b(?:Street|Avenue|Road|Drive|Boulevard|"
                      r"Parkway|Suite|Lane|Way|Place|Circle|Court)\b|\bP\.?\s?O\.?\s+Box\b", re.I)
 # a second line is part of the name only when it ends the way a company name ends ("Neuromodulation Corporation")
-P_COWORD = re.compile(r"\b(?:Corporation|Corp|Incorporated|Inc|LLC|L\.L\.C|Ltd|Limited|Company|Co|Division|AB|PLC|GmbH|"
+P_COWORD = re.compile(r"\b(?:Corporation|Corp|Incorporated|Inc|LLC|L\.L\.C|Ltd|Limited|Company|(?-i:Co)|Division|AB|PLC|GmbH|"
                       r"AG|SA|S\.A|SAS|N\.?V|B\.?V|LP|L\.P|Pty)\.?,?$", re.I)
+# a 'City, ST' line is an address, never a second name line: 'Englewood, CO' would end in the company word 'Co'
+# (H120003, XVIVO Perfusion, Inc. / Englewood, CO / 80110; red team 2026-11-30 on the first real pull)
+P_CITYST = re.compile(r"^[A-Za-z][A-Za-z .'-]*,\s*[A-Z]{2}\.?$")
 P_CURRENT = re.compile(r"(?is)Content\s+current\s+as\s+of:?\s*(?:<[^>]+>\s*)*(\d{1,2}/\d{1,2}/\d{4})")
 
 
@@ -114,7 +117,8 @@ def company_of(cell):
     lines = [ln.strip().rstrip(",") for ln in cell.split("\n") if ln.strip()]
     if not lines or P_ADDR1.search(lines[0]):
         return None, 0
-    if len(lines) > 1 and P_COWORD.search(lines[1]) and not P_ADDR1.search(lines[1]):
+    if len(lines) > 1 and P_COWORD.search(lines[1]) and not P_ADDR1.search(lines[1]) \
+            and not P_CITYST.match(lines[1]):
         return lines[0] + " " + lines[1], 2
     return lines[0], 1
 
@@ -232,12 +236,16 @@ def problems(rows, n, bad, path=OUT):
     return ""
 
 
+LAST_ERROR = []   # why the last get() failed, for the run log (www.fda.gov sometimes refuses CI runners)
+
+
 def get(url):
     for i in range(3):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
                 return r.read().decode("utf-8", "replace")
-        except Exception:  # noqa: BLE001
+        except Exception as e:  # noqa: BLE001
+            LAST_ERROR[:] = [f"{type(e).__name__}: {e}"[:160]]
             if i < 2:
                 time.sleep(3 + 4 * i)
     return None
@@ -249,7 +257,8 @@ def main(argv=None):
     a = ap.parse_args(argv)
     page = open(a.html, encoding="utf-8").read() if a.html else get(LISTING)
     if not page:
-        print("::warning::fetch_fda_hde: the FDA's HDE listing could not be read; cache NOT replaced")
+        why = f" ({LAST_ERROR[0]})" if LAST_ERROR else ""
+        print(f"::warning::fetch_fda_hde: the FDA's HDE listing could not be read{why}; cache NOT replaced")
         return 1
     parsed, n, bad = parse(page)
     why = problems(parsed, n, bad)
