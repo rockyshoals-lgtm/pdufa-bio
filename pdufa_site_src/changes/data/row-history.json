@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "f4460fa8e7de6187b27a4b1597d136031e430ef2",
- "last_time_et": "2026-11-29 19:06 ET",
- "versions": 525,
+ "last_commit": "67ca25fe20bbe725dfcbd1889180260708bf3646",
+ "last_time_et": "2026-11-29 19:32 ET",
+ "versions": 527,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -38229,6 +38229,54 @@
    "name": "alisertib (+ endocrine treatment) ALISCA-Breast1 (Phase II) Updated Phase II data…",
    "st_was": "Guided",
    "st_now": "Guided"
+  },
+  {
+   "sha": "54dce1468e62622b961105d3eb898aacec5cab9b",
+   "ts": "2026-11-29 19:30 ET",
+   "id": "readout_actu_2026-12-15",
+   "field": "d",
+   "old": "2026-12-15",
+   "new": "2026-06-01",
+   "t": "ACTU",
+   "name": "elraglusib (9-ING-41) + FOLFIRINOX + losartan",
+   "st_was": "Estimated",
+   "st_now": "Reported"
+  },
+  {
+   "sha": "54dce1468e62622b961105d3eb898aacec5cab9b",
+   "ts": "2026-11-29 19:30 ET",
+   "id": "readout_actu_2026-12-15",
+   "field": "dp",
+   "old": "month",
+   "new": "day",
+   "t": "ACTU",
+   "name": "elraglusib (9-ING-41) + FOLFIRINOX + losartan",
+   "st_was": "Estimated",
+   "st_now": "Reported"
+  },
+  {
+   "sha": "54dce1468e62622b961105d3eb898aacec5cab9b",
+   "ts": "2026-11-29 19:30 ET",
+   "id": "readout_actu_2026-12-15",
+   "field": "st",
+   "old": "Estimated",
+   "new": "Reported",
+   "t": "ACTU",
+   "name": "elraglusib (9-ING-41) + FOLFIRINOX + losartan",
+   "st_was": "Estimated",
+   "st_now": "Reported"
+  },
+  {
+   "sha": "54dce1468e62622b961105d3eb898aacec5cab9b",
+   "ts": "2026-11-29 19:30 ET",
+   "id": "readout_actu_2026-12-15",
+   "field": "url",
+   "old": "https://clinicaltrials.gov/study/NCT05077800",
+   "new": "https://www.globenewswire.com/news-release/2026/06/01/3304175/0/en/actuate-therapeutics-announces-asco-poster-presentations-demonstrating-compelling-clinical-and-biomarker-data-for-elraglusib-in-first-line-metastatic-pancreatic-cancer.html",
+   "t": "ACTU",
+   "name": "elraglusib (9-ING-41) + FOLFIRINOX + losartan",
+   "st_was": "Estimated",
+   "st_now": "Reported"
   }
  ]
 }
