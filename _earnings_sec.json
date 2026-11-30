@@ -5,8 +5,8 @@
 "median_min": 5.0,
 "n": 3039
 },
-"fetched": "2026-11-30T01:06:15Z",
-"rules_6k": 2,
+"fetched": "2026-11-30T01:58:47Z",
+"rules_6k": 3,
 "rules_version": 4,
 "tickers": {
 "AAPG": {
@@ -26,6 +26,11 @@
 "items": "",
 "period": null,
 "period_key": null,
+"seen": {
+"block": "2 ea023588201ex99-1_ascent.htm PRESS RELEASE DATED MARCH 27, 2025 Exhibit 99.1",
+"exhibit": "ea023588201ex99-1_ascent.htm",
+"text": "EX-99.1 2 ea023588201ex99-1_ascent.htm PRESS RELEASE DATED MARCH 27, 2025 Exhibit 99.1 ASCENTAGE PHARMA REPORTS FULL YEAR 2024 UNAUDITED FINANCIAL RESULTS AND BUSINESS UPDATES ● Revenue in 2024 increa"
+},
 "status": "not_results",
 "url": "https://www.sec.gov/Archives/edgar/data/2023311/000101376225003350/0001013762-25-003350-index.htm",
 "where": "6-K"
@@ -5339,6 +5344,11 @@
 "items": "",
 "period": null,
 "period_key": null,
+"seen": {
+"block": "2 exh_991.htm PRESS RELEASE EXHIBIT 99.1",
+"exhibit": "exh_991.htm",
+"text": "EX-99.1 2 exh_991.htm PRESS RELEASE EXHIBIT 99.1 Alvotech Announces Licensing and Commercialization Agreement with Lotus Pharmaceutical for proposed biosimilars to durvalumab and emicizumab in the U.S"
+},
 "status": "not_results",
 "url": "https://www.sec.gov/Archives/edgar/data/1898416/000117184326005697/0001171843-26-005697-index.htm",
 "where": "6-K"
@@ -8686,6 +8696,11 @@
 "items": "",
 "period": null,
 "period_key": null,
+"seen": {
+"block": "2 tm2614130d1_ex99-1.htm EXHIBIT 99.1",
+"exhibit": "tm2614130d1_ex99-1.htm",
+"text": "EX-99.1 2 tm2614130d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 argenx Announces U.S. FDA Approval Expanding VYVGART and VYVGART Hytrulo for Use in All Adult Patients Living with gMG · VYVGART and VYVGART "
+},
 "status": "not_results",
 "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926058143/0001104659-26-058143-index.htm",
 "where": "6-K"
@@ -8814,6 +8829,11 @@
 "items": "",
 "period": null,
 "period_key": null,
+"seen": {
+"block": "2 a02earningspressreleaseq1.htm EX-99.1",
+"exhibit": "a02earningspressreleaseq1.htm",
+"text": "EX-99.1 2 a02earningspressreleaseq1.htm EX-99.1 argenx Reports First Quarter 2026 Financial Results and Provides Business Update $1.3 billion in first quarter global product net sales, representing 63"
+},
 "status": "not_results",
 "url": "https://www.sec.gov/Archives/edgar/data/1697862/000162828026031739/0001628280-26-031739-index.htm",
 "where": "6-K"
@@ -8894,6 +8914,11 @@
 "items": "",
 "period": null,
 "period_key": null,
+"seen": {
+"block": "2 a02earningspressreleaseq3.htm EX-99.1",
+"exhibit": "a02earningspressreleaseq3.htm",
+"text": "EX-99.1 2 a02earningspressreleaseq3.htm EX-99.1 argenx Reports Third Quarter 2026 Financial Results and Provides Business Update Continued strong VYVGART performance drives $1.7 billion in global prod"
+},
 "status": "not_results",
 "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000034/0001697862-26-000034-index.htm",
 "where": "6-K"
@@ -16254,6 +16279,11 @@
 "items": "",
 "period": null,
 "period_key": null,
+"seen": {
+"block": "2 a99120260507_bntxxsbbxenxf.htm EX-99.1",
+"exhibit": "a99120260507_bntxxsbbxenxf.htm",
+"text": "EX-99.1 2 a99120260507_bntxxsbbxenxf.htm EX-99.1 Exhibit 99.1 BioNTech Announces New ADS Repurchase Program MAINZ, Germany, May 7, 2026 (GLOBE NEWSWIRE) -- BioNTech SE (Nasdaq: BNTX, “BioNTech” or “th"
+},
 "status": "not_results",
 "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000033/0001776985-26-000033-index.htm",
 "where": "6-K"
@@ -20274,6 +20304,11 @@
 "items": "",
 "period": null,
 "period_key": null,
+"seen": {
+"block": "2 exh_991.htm PRESS RELEASE EXHIBIT 99.1",
+"exhibit": "exh_991.htm",
+"text": "EX-99.1 2 exh_991.htm PRESS RELEASE EXHIBIT 99.1 Cellectis Reports Financial Results for the Second Quarter 2026 Lasme-cel: Pivotal Phase 2 in r/r B-ALL (BALLI-01) FDA RMAT designation received for la"
+},
 "status": "not_results",
 "url": "https://www.sec.gov/Archives/edgar/data/1627281/000117184326005324/0001171843-26-005324-index.htm",
 "where": "6-K"
@@ -61370,6 +61405,11 @@
 "items": "",
 "period": null,
 "period_key": null,
+"seen": {
+"block": "2 ea021138101ex99-1_polypid.htm PRESS RELEASE ISSUED BY POLYPID LTD. ON AUGUST 14, 2024, TITLED \"POLYPID PROVIDES CORPORATE UPDATE AND REPORTS SECOND QUARTER 2024 FINANCIAL RESULTS.\" Exhibit 99.1",
+"exhibit": "ea021138101ex99-1_polypid.htm",
+"text": "EX-99.1 2 ea021138101ex99-1_polypid.htm PRESS RELEASE ISSUED BY POLYPID LTD. ON AUGUST 14, 2024, TITLED \"POLYPID PROVIDES CORPORATE UPDATE AND REPORTS SECOND QUARTER 2024 FINANCIAL RESULTS.\" Exhibit 9"
+},
 "status": "not_results",
 "url": "https://www.sec.gov/Archives/edgar/data/1611842/000121390024068564/0001213900-24-068564-index.htm",
 "where": "6-K"
@@ -61406,6 +61446,11 @@
 "items": "",
 "period": null,
 "period_key": null,
+"seen": {
+"block": "2 ea022064301ex99-1_polypid.htm PRESS RELEASE ISSUED BY POLYPID LTD. ON NOVEMBER 13, 2024, TITLED \"POLYPID PROVIDES CORPORATE UPDATE AND REPORTS THIRD QUARTER 2024 FINANCIAL RESULTS.\" Exhibit 99.1",
+"exhibit": "ea022064301ex99-1_polypid.htm",
+"text": "EX-99.1 2 ea022064301ex99-1_polypid.htm PRESS RELEASE ISSUED BY POLYPID LTD. ON NOVEMBER 13, 2024, TITLED \"POLYPID PROVIDES CORPORATE UPDATE AND REPORTS THIRD QUARTER 2024 FINANCIAL RESULTS.\" Exhibit "
+},
 "status": "not_results",
 "url": "https://www.sec.gov/Archives/edgar/data/1611842/000121390024097120/0001213900-24-097120-index.htm",
 "where": "6-K"
