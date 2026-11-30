@@ -280,6 +280,59 @@ def six_k_checks():
         st, _, k, where = S.status_6k(text, acc_et)
         if (st == "results" and k) != (want or False) or (want and (k != want or where != "EX-99.1")):
             f.append(f"6-K: {text[:60]!r} read as {st} {k}, want {want}")
+    # 2026-11-30: argenx's Q3 2026 release puts its title in its own block, then a subtitle and bullets, and the
+    # dateline only after them; the title is read from the first block, under every other rule
+    SUB = (" Global VYVGART net product sales of $1.7 billion in the third quarter, up 54% year over year, with new "
+           "patients across indications and more launches ahead in the coming year as planned and more words here "
+           "Amsterdam, the Netherlands - argenx SE today announced")
+    T26 = "argenx Reports Third Quarter 2026 Financial Results and Provides Business Update"
+    BLOCKS = [
+        (T26 + SUB, T26, "2026-10-22 08:20", "2026Q3"),
+        ("Exhibit 99.1 " + T26 + SUB, T26, "2026-10-22 08:20", "2026Q3"),
+        (T26 + SUB, "", "2026-10-22 08:20", None),                                   # no block: nothing read
+        ("Valneva SE " + T26 + SUB, "Valneva SE", "2026-10-22 08:20", None),         # a letterhead block
+        ("Lead text " + T26 + SUB, T26, "2026-10-22 08:20", None),                   # the block is not where it opens
+        ((T26 + " ") * 3 + SUB, (T26 + " ") * 3, "2026-10-22 08:20", None),          # longer than a headline
+        ("Pharming Group publishes 2025 Annual Report" + SUB, "Pharming Group publishes 2025 Annual Report",
+         "2026-04-03 08:00", None),
+        (T26 + " This release corrects the release of October 22" + SUB, T26, "2026-10-23 08:00", None),
+        # red team 2: a correction said in the dateline sentence, past the subtitle; a block that is a dateline
+        (T26 + SUB + " a correction of its release of October 22", T26, "2026-10-23 08:00", None),
+        ("BOSTON, October 24, 2026 - X Reports Third Quarter 2026 Financial Results" + SUB,
+         "BOSTON, October 24, 2026 - X Reports Third Quarter 2026 Financial Results", "2026-10-24 08:00", None),
+    ]
+    for text, block, acc_et, want in BLOCKS:
+        st, _, k, where = S.status_6k(S.text_of(text), acc_et, block)
+        if (st == "results" and k) != (want or False) or (want and (k != want or where != "EX-99.1")):
+            f.append(f"6-K block: {text[:50]!r} / {block[:30]!r} read as {st} {k}, want {want}")
+    html_ex = ("<html><head><title>a02</title></head><body><p><img src='logo.jpg' alt='argenx'></p>"
+               "<p style='x'><b>EX-99.1</b></p><p><b>" + T26 + "</b></p><p><i>Global VYVGART</i> net sales</p>")
+    body = S.body_of(html_ex)
+    if S.first_block(body) != T26:
+        f.append(f"6-K: first block read as {S.first_block(body)!r}")
+    # end to end as read_6k reads an exhibit: the <title> must not open the text (red team 2026-11-30)
+    full = html_ex + "<p>" + SUB + "</p></body></html>"
+    st, _, k, _ = S.status_6k(S.text_of(S.body_of(full)), "2026-10-22 08:20", S.first_block(S.body_of(full)))
+    if (st, k) != ("results", "2026Q3"):
+        f.append(f"6-K: argenx-shaped exhibit end to end read as {st} {k}")
+    if S.first_block("<p> - </p><p>|</p><div>" + T26 + "</div>") != T26:
+        f.append("6-K: a separator line was taken as the first block")
+    # a 6-K rules change re-reads only 6-Ks read as not results
+    cache = {"rules_6k": 1, "tickers": {"ZZZ": {"filings": {
+        "a": {"form": "6-K", "status": "not_results"}, "b": {"form": "6-K", "status": "results"},
+        "c": {"form": "8-K", "status": "not_results"}, "d": {"form": "6-K", "status": "covered"},
+        "e": {"form": "6-K", "status": "no_item"}}}}}
+    S.reopen_6k(cache)
+    got = {k: v.get("status") for k, v in cache["tickers"]["ZZZ"]["filings"].items()}
+    if got != {"a": None, "b": "results", "c": "not_results", "d": "covered", "e": "no_item"} or \
+            cache["rules_6k"] != S.RULES_6K:
+        f.append(f"6-K: rules change re-opened {got}")
+    # only 6-Ks on or up to three days after an announced day are opened
+    for day, want in (("2026-10-22", True), ("2026-10-25", True), ("2026-10-26", False), ("2026-10-21", False)):
+        if S.near_announced(day, ["2026-10-22"]) != want:
+            f.append(f"6-K: near_announced({day}) is not {want}")
+    if S.near_announced("2026-10-22", None) or S.near_announced("bad", ["2026-10-22"]):
+        f.append("6-K: near_announced true with no announced day or a bad date")
     # the time self-check: a 6-K six hours after the European release must not move the median
     wire = {"ZZZ": [("2025-10-30 02:00", "2025Q3")], "YYY": [("2025-10-29 16:05", "2025Q3")]}
     six = {"tickers": {"ZZZ": {"filings": {"a": {"form": "6-K", "accepted_et": "2025-10-30 08:04"}}},
