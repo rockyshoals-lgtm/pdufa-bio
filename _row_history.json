@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 529,
-"last_sha": "82948f6e4b4b04668e4c6e9934fe43883b1c912c",
-"last_ts": "2026-11-29 19:55 ET",
+"versions": 531,
+"last_sha": "670f43bb0fb894f1c5a61f1dd55ad012a12e01b3",
+"last_ts": "2026-11-29 20:17 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -38274,6 +38274,30 @@
 "name": "elritercept (TAK-226) Phase 2 ascending dose study (NCT04419649) data, ASH 2026 oral",
 "st_was": "",
 "st_now": "Guided"
+},
+{
+"sha": "dba5620af738e14b49faceac950a71ceb99487ad",
+"ts": "2026-11-29 20:03 ET",
+"id": "readout_bsem_2026-09-30",
+"field": "d",
+"old": "2026-12-31",
+"new": "2026-12-09",
+"t": "BSEM",
+"name": "VLU study topline (Innovations in Wound Healing meeting)",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "dba5620af738e14b49faceac950a71ceb99487ad",
+"ts": "2026-11-29 20:03 ET",
+"id": "readout_nuvb_2027-03-15",
+"field": "row",
+"old": "",
+"new": "left",
+"t": "NUVB",
+"name": "NUV-1511",
+"st_was": "Estimated",
+"st_now": ""
 }
 ]
 }

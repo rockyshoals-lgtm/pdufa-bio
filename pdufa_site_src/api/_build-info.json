@@ -1,8 +1,8 @@
 {
- "built": "2026-11-30T01:14:45+00:00",
- "data_built_at": "2026-11-30T01:14:45+00:00",
- "commit": "174116e29",
- "commit_at_build": "174116e29",
+ "built": "2026-11-30T01:45:10+00:00",
+ "data_built_at": "2026-11-30T01:45:10+00:00",
+ "commit": "670f43bb0",
+ "commit_at_build": "670f43bb0",
  "as_of_eastern": "2026-11-29",
  "next_date": "2026-11-22",
  "next_ticker": "SVRA",
@@ -222,7 +222,7 @@
    "first_seen": "2026-11-30T01:07:49Z"
   },
   {
-   "row_id": "drug:escmid-global",
+   "row_id": "drug:ov329-global",
    "source": "drug_pages",
    "first_seen": "2026-11-30T01:07:49Z"
   },
@@ -232,7 +232,12 @@
    "first_seen": "2026-11-30T01:07:49Z"
   },
   {
-   "row_id": "drug:ov329-global",
+   "row_id": "drug:escmid-global",
+   "source": "drug_pages",
+   "first_seen": "2026-11-30T01:07:49Z"
+  },
+  {
+   "row_id": "drug:abs-201-headline",
    "source": "drug_pages",
    "first_seen": "2026-11-30T01:07:49Z"
   },
@@ -248,11 +253,6 @@
   },
   {
    "row_id": "drug:sonesitatug-vedotin",
-   "source": "drug_pages",
-   "first_seen": "2026-11-30T01:07:49Z"
-  },
-  {
-   "row_id": "drug:abs-201-headline",
    "source": "drug_pages",
    "first_seen": "2026-11-30T01:07:49Z"
   },

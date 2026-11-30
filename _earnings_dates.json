@@ -1,5 +1,5 @@
 {
-"fetched": "2026-11-30T01:04:26Z",
+"fetched": "2026-11-30T01:29:02Z",
 "from": "2024-01-01",
 "parser_version": 8,
 "tickers": {
@@ -49546,7 +49546,7 @@
 },
 "TAK": {
 "backfilled": "2026-11-30",
-"name": "Takeda Pharmaceutical Company Limited",
+"name": "Takeda Pharmaceutical Co Ltd",
 "read": "2026-11-30",
 "releases": [
 {
