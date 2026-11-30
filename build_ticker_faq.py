@@ -92,6 +92,38 @@ def pretty(d, precision):
     return f"Q{(m - 1) // 3 + 1} {y}"
 
 
+OUTCOME = {"APPROVAL": "an approval", "CRL": "a Complete Response Letter"}
+
+
+def study_rows(doc, tk):
+    """The run-up sentence for a hub whose study table is too short for a median.
+
+    Red team 2026-11-30: 87 hubs showed a table of their own measured study decisions (n=1 to 4),
+    yet the FAQ below it said "We have no measured history for KPTI itself", because only the
+    median sentence was read and a short table prints none. This reads the table's own rows, so
+    the answer quotes exactly the figures shown above it. Returns "" when there is no such table
+    or a row does not parse, so a layout change falls back to the cohort answer, never a guess.
+    """
+    m = re.search(r"FDA decisions in the run-up study \(n=(\d+)\)</div>(.*?)</tbody>", doc, re.S)
+    if not m or "no median is shown" not in doc:
+        return ""
+    parts = []
+    for r in re.findall(r"<tr>(.*?)</tr>", m.group(2), re.S):
+        c = [html.unescape(re.sub(r"<[^>]+>", "", x)).strip()
+             for x in re.findall(r"<td[^>]*>(.*?)</td>", r, re.S)]
+        if len(c) != 4 or not re.fullmatch(r"20\d\d-\d\d-\d\d", c[0]) or c[1] not in OUTCOME \
+                or not all(re.fullmatch(r"[+-]\d+(?:\.\d)?%", x) for x in c[2:]):
+            return ""
+        parts.append(f"into its {pretty(c[0], 'day')} decision, which was {OUTCOME[c[1]]}, the stock was "
+                     f"{c[2]} from its T-120 baseline the day before, with a best point of {c[3]}")
+    n = int(m.group(1))
+    if not parts or len(parts) != n:
+        return ""
+    head = (f"{tk} has one FDA decision in our run-up study: " if n == 1 else
+            f"{tk} has {n} FDA decisions in our run-up study, too few for a meaningful median: ")
+    return head + "; ".join(parts) + "."
+
+
 def company_of(html_doc, tk):
     m = re.search(r"<h1[^>]*>(.*?)</h1>", html_doc, re.S)
     if not m:
@@ -321,6 +353,10 @@ def main():
             if mm:
                 runup = html.unescape(
                     re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", mm.group(0)))).strip()[:320]
+        # A hub can show both a live run-up into its next decision and a short table of past ones;
+        # the answer then quotes both, so neither figure on the page goes unanswered.
+        if not m:
+            runup = " ".join(x for x in (runup, study_rows(doc, tk)) if x)
 
         items = faqs(tk, company_of(doc, tk), by_tk.get(tk, []), dec_by_tk.get(tk, []),
                      runup, cohort)
