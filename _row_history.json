@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 541,
-"last_sha": "df8feb750f74288e28a2c172475332a5ad73bbf9",
-"last_ts": "2026-11-30 06:25 ET",
+"versions": 543,
+"last_sha": "bf00b4d7277034cfab1ea80dd0d2659902dae893",
+"last_ts": "2026-11-30 08:44 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -38538,6 +38538,42 @@
 "name": "IASLC World Conference on Lung Cancer",
 "st_was": "",
 "st_now": "Scheduled"
+},
+{
+"sha": "bf00b4d7277034cfab1ea80dd0d2659902dae893",
+"ts": "2026-11-30 08:44 ET",
+"id": "readout_slgl_2026-12-31",
+"field": "st",
+"old": "Guided",
+"new": "Reported",
+"t": "SLGL",
+"name": "SGT-610 (patidegib gel, 2%) Pivotal Phase 3 top-line",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "bf00b4d7277034cfab1ea80dd0d2659902dae893",
+"ts": "2026-11-30 08:44 ET",
+"id": "readout_slgl_2026-12-31",
+"field": "oc",
+"old": "",
+"new": "Met primary endpoint",
+"t": "SLGL",
+"name": "SGT-610 (patidegib gel, 2%) Pivotal Phase 3 top-line",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "bf00b4d7277034cfab1ea80dd0d2659902dae893",
+"ts": "2026-11-30 08:44 ET",
+"id": "readout_slgl_2026-12-31",
+"field": "url",
+"old": "https://www.globenewswire.com/news-release/2026/11/27/3411473/0/en/sol-gel-technologies-to-host-conference-call-to-discuss-top-line-results-from-pivotal-phase-3-clinical-trial-of-sgt-610-in-gorlin-syndrome.html",
+"new": "https://www.globenewswire.com/news-release/2026/11/30/3411801/0/en/sol-gel-technologies-announces-positive-top-line-results-from-pivotal-phase-3-clinical-trial-of-sgt-610-patidegib-gel-2-in-gorlin-syndrome.html",
+"t": "SLGL",
+"name": "SGT-610 (patidegib gel, 2%) Pivotal Phase 3 top-line",
+"st_was": "Guided",
+"st_now": "Reported"
 }
 ]
 }
