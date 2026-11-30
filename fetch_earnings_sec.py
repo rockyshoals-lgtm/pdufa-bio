@@ -31,11 +31,17 @@ Only 6-Ks filed on an announced report day or up to three days after one are ope
 waiting, and the pages count a 6-K only there). A headline on its own line, with a subtitle and bullets before the
 dateline, is read from the exhibit's first block.
 
+A company that furnishes no Item 2.02 8-K and whose release the newswire feed missed may still file its quarterly or
+annual report (Form 10-Q or 10-K) on the day it announced. Such a filing is kept from EDGAR's filing list alone, with
+the period end EDGAR records for it, only when EDGAR accepted it on an announced report day; it is never
+opened (status "periodic"), and build_earnings_pages.py decides whether it stands in.
+
 Writes _earnings_sec.json:
   {"fetched": "...Z", "check": {"n": 120, "median_min": 6.0},
    "tickers": {"BIIB": {"cik": 875045, "filings": {"0000875045-26-000094": {"accepted_et": "2026-10-28 06:07",
       "filing_date": "2026-10-28", "form": "8-K", "items": "2.02,9.01", "url": ".../...-index.htm",
-      "status": "results"|"preliminary"|"no_period"|"not_results"|"covered", "period": "...", "period_key": "2026Q3",
+      "status": "results"|"preliminary"|"no_period"|"not_results"|"covered"|"periodic", "period": "...",
+      "period_key": "2026Q3", "report_date": "2026-09-30" (10-Q and 10-K only),
       "where": "8-K"|"EX-99.1"}}}}}
 
 Network only in CI (sec.gov is unreachable from the build sandbox); the parse rules are tested offline in
@@ -82,6 +88,7 @@ RULES_VERSION = 4                  # bump when the parse rules change: every ope
 # 2026 release still read as not results on run 639 and the exhibit cannot be fetched outside the runner
 RULES_6K = 3
 SEEN = 200                         # characters of the exhibit's opening text and first block kept on a not-results 6-K
+PERIODIC = ("10-Q", "10-K")       # kept only when accepted on an announced report day, never opened (periodic())
 GAP_6K = 3                         # days after the announced day a 6-K may land and still count (build_earnings_pages)
 ACC = re.compile(r"^\d{10}-\d{2}-\d{6}$")
 UTC, ET = dt.timezone.utc, ZoneInfo("America/New_York")
@@ -449,6 +456,23 @@ def reopen_6k(cache):
     cache["rules_6k"] = RULES_6K
 
 
+def periodic(fl, acc, form, fdate, acc_et, rdate, cik, announced, wire=()):
+    """Keep a quarterly or annual report (Form 10-Q or 10-K) that EDGAR accepted on an announced report day, with
+    the period end EDGAR gives for it ('reportDate'); nothing is opened. 2026-11-30: Sarepta (Q3 2024, Q1 2025) and
+    Verastem (Q2 2025) put out no Item 2.02 8-K and no newswire release was read, but each filed its 10-Q after the
+    close on the announced day (SEC EDGAR via FMP: SRPT 10-Q accepted 2024-11-06 16:01 and 2025-05-06 16:01, VSTM
+    10-Q 2025-08-07 16:06). build_earnings_pages.periodic_rows decides whether one stands in. One with a newswire
+    results release within a day is not kept (the release is the record), so the cache holds only the gaps. Returns
+    True if kept."""
+    if not re.fullmatch(r"20\d\d-\d\d-\d\d", str(rdate or "")) or not acc_et or \
+            not near_announced(acc_et, announced, gap=0) or covered(acc_et, list(wire)):
+        fl.pop(acc, None)
+        return False
+    fl[acc] = {"form": form, "items": "", "filing_date": fdate, "accepted_et": acc_et, "report_date": str(rdate),
+               "url": doc_url(cik, acc, f"{acc}-index.htm"), "status": "periodic"}
+    return True
+
+
 LAST_SEEN = []   # what read_6k read last: kept on a 6-K read as not results, so a miss can be traced in the cache
 
 
@@ -551,6 +575,8 @@ def main():
     if cache.get("rules_version") != RULES_VERSION:
         for ent in (cache.get("tickers") or {}).values():
             for f in (ent.get("filings") or {}).values():
+                if f.get("form") in PERIODIC:
+                    continue                       # never opened: rewritten from the filing list, not re-read
                 if f.get("status") != "covered":
                     f.pop("status", None)          # re-open under the new rules
                 f.pop("accepted_et", None)         # times read under older rules are dropped, not kept
@@ -559,7 +585,8 @@ def main():
     tks = cache.setdefault("tickers", {})
     want = sorted(a.tickers.split(",")) if a.tickers else sorted(names)
     t0, docs, docs6, lists, fails = time.time(), 0, 0, 0, 0
-    stats = {"results": 0, "preliminary": 0, "no_period": 0, "not_results": 0, "no_item": 0, "covered": 0}
+    stats = {"results": 0, "preliminary": 0, "no_period": 0, "not_results": 0, "no_item": 0, "covered": 0,
+             "periodic": 0}
     for tk in want:
         if time.time() - t0 > a.budget_min * 60:
             print(f"earnings 8-K: time budget reached after {lists} filing lists; the rest next run")
@@ -585,11 +612,16 @@ def main():
         cols = ["accessionNumber", "form", "items", "filingDate", "acceptanceDateTime", "primaryDocument"]
         if not all(isinstance(rec.get(c), list) for c in cols):
             continue
+        rdates = rec.get("reportDate") if isinstance(rec.get("reportDate"), list) and \
+            len(rec["reportDate"]) == len(rec["accessionNumber"]) else [""] * len(rec["accessionNumber"])
         ent = tks.setdefault(tk, {"cik": cik, "filings": {}})
         ent["cik"] = cik
         fl = ent.setdefault("filings", {})
         tk6 = 0
-        for acc, form, items, fdate, acct, prim in zip(*(rec[c] for c in cols)):
+        for (acc, form, items, fdate, acct, prim), rdate in zip(zip(*(rec[c] for c in cols)), rdates):
+            if form in PERIODIC and str(fdate) >= FROM and ACC.match(str(acc)):
+                periodic(fl, acc, form, fdate, accepted_et(acct), rdate, cik, announced.get(tk), wire.get(tk, []))
+                continue
             if not (form == "6-K" or (form == "8-K" and "2.02" in str(items or ""))) or str(fdate) < FROM or \
                     not ACC.match(str(acc)):
                 continue

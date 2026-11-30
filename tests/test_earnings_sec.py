@@ -455,6 +455,90 @@ def day_of_checks():
     return f
 
 
+def P10(acc, form, a, end):
+    return {acc: {"form": form, "items": "", "accepted_et": a, "filing_date": a[:10], "report_date": end,
+                  "status": "periodic", "url": f"https://www.sec.gov/Archives/edgar/data/1/{acc}-index.htm"}}
+
+
+def periodic_checks():
+    """A 10-Q or 10-K stands in for a missing results release only when EDGAR accepted it on the day the company had
+    announced, for that period's last day, and nothing else covers the period (2026-11-30: Sarepta, Verastem)."""
+    f = []
+    S_ = lambda d, k="2026Q3": R("schedule", "2026-10-20 08:00", k, report_date=d)   # noqa: E731
+    on, q3 = "2026-11-05 16:05", "2026-09-30"
+    wire = {"tickers": {t: {"name": f"{t[0]} Inc.", "releases": [S_("2026-11-05")]} for t in
+                        ("PAA", "PBB", "PCC", "PDD", "PEE", "PFF", "PGG", "PII")}}
+    wire["tickers"]["PHH"] = {"name": "H Inc.", "releases": [S_("2026-11-05"), R("results", "2026-11-05 16:00", "2026Q3")]}
+    wire["tickers"]["PJJ"] = {"name": "J Inc.", "releases": [S_("2027-02-25", "2026Q4+FY")]}
+    wire["tickers"]["PKK"] = {"name": "K Inc.", "releases": [S_("2026-11-05", "FY2027Q1")]}
+    wire["tickers"]["PLL"] = {"name": "L Inc.", "releases": [S_("2026-11-05", "2026H1")]}
+    wire["tickers"]["PMM"] = {"name": "M Inc.", "releases": [S_("2026-11-05"), R("results", "2026-11-05 07:00", "")]}
+    wire["tickers"]["PNN"] = {"name": "N Inc.", "releases": [S_("2026-11-05")]}
+    sec = {"check": {"n": 40, "median_min": 7.0, "dated": 200, "dated_bad": 0}, "tickers": {
+        "PAA": {"filings": P10("0000000021-26-000001", "10-Q", on, q3)},                        # used
+        "PBB": {"filings": P10("0000000022-26-000001", "10-Q", "2026-11-06 08:00", q3)},        # the next day
+        "PCC": {"filings": P10("0000000023-26-000001", "10-Q", on, "2026-06-30")},              # another period
+        "PDD": {"filings": P10("0000000024-26-000001", "10-K", on, q3)},                        # annual for a quarter
+        "PEE": {"filings": {**P10("0000000025-26-000001", "10-Q", on, q3),                      # an 8-K that day too
+                            **F("0000000025-26-000002", "no_period", None, "2026-11-05 16:01")}},
+        "PFF": {"filings": {**P10("0000000026-26-000001", "10-Q", on, q3),                      # two reports
+                            **P10("0000000026-26-000002", "10-Q", "2026-11-05 17:00", q3)}},
+        "PGG": {"filings": {"0000000027-26-000001": dict(P10("x", "10-Q", on, q3)["x"],         # not EDGAR
+                                                          url="https://example.com/x")}},
+        "PHH": {"filings": P10("0000000028-26-000001", "10-Q", on, q3)},                        # newswire has it
+        "PII": {"filings": {"0000000029-26-000001": dict(P10("x", "10-Q", on, q3)["x"],         # not kept as periodic
+                                                          status="covered")}},
+        "PJJ": {"filings": P10("0000000030-26-000001", "10-K", "2027-02-25 16:10", "2026-12-31")},  # used: a year
+        "PKK": {"filings": P10("0000000031-26-000001", "10-Q", on, q3)},                        # fiscal period
+        "PLL": {"filings": P10("0000000032-26-000001", "10-Q", on, q3)},                        # H1 ends in June, not Sep
+        "PMM": {"filings": P10("0000000033-26-000001", "10-Q", on, q3)},                        # unkeyed release that day
+        "PNN": {"filings": {"0000000034-26-000001": dict(P10("x", "10-K", on, q3)["x"]),        # a June-year 10-K
+                            "0000000034-26-000002": dict(P10("x", "10-Q/A", on, q3)["x"])}},    # an amendment
+    }}
+    d = tempfile.mkdtemp()
+    wp, sp = os.path.join(d, "w.json"), os.path.join(d, "s.json")
+    json.dump(wire, io.open(wp, "w", encoding="utf-8"))
+    json.dump(sec, io.open(sp, "w", encoding="utf-8"))
+    _, T = B.load(wp, sp)
+    for tk, k, form in (("PAA", "2026Q3", "10-Q"), ("PJJ", "2026Q4", "10-K")):
+        g = [r for r in T[tk]["rel"] if B.is_8k(r)]
+        if len(g) != 1 or B.norm_key(g[0]["period_key"]) != k or B.form_of(g[0]) != form or not g[0].get("day_of"):
+            f.append(f"{tk}: the {form} on the announced day was not filed as {k} results ({g})")
+        elif B.status_of(T[tk]["P"][k], B.d_of("2027-03-20"))[1] != "reported":
+            f.append(f"{tk}: the announced day still reads as passed")
+        elif f"({form} filed; accepted by EDGAR" not in B.res_time(g[0]) or "filed with the SEC" not in B.sent_as(g[0]):
+            f.append(f"{tk}: the page does not mark the row as a {form} filing")
+    pee = [r for r in T["PEE"]["rel"] if B.is_8k(r)]
+    if T["PJJ"]["P"]["2026Q4"]["results"]["period_key"] != "2026Q4+FY":
+        f.append("PJJ: the 10-K row did not keep the announcement's own wording of the period")
+    # a row filed for an announced day never stands where no announcement was read
+    p0 = B.periods([dict(T["PAA"]["P"]["2026Q3"]["results"])])
+    if any(p["results"] for p in p0.values()):
+        f.append("a 10-Q row for an announced day stood with no announcement read")
+    if [B.form_of(r) for r in pee] != ["8-K"]:
+        f.append(f"PEE: an Item 2.02 8-K that day should stand in, not the 10-Q ({[B.form_of(r) for r in pee]})")
+    for tk, why in (("PBB", "a day late"), ("PCC", "it is for another period"), ("PDD", "an annual report for a quarter"),
+                    ("PFF", "two reports that day"), ("PGG", "the link is not EDGAR"), ("PHH", "the newswire release exists"),
+                    ("PII", "it was not kept as a periodic report"), ("PKK", "a fiscal period"),
+                    ("PLL", "the first half ends on June 30, not on the 10-Q's September 30"), ("PMM", "a newswire release went out that day"),
+                    ("PNN", "an annual report for a quarter, and an amendment")):
+        if any(B.form_of(r) in S.PERIODIC for r in T.get(tk, {}).get("rel", [])):
+            f.append(f"{tk}: a 10-Q or 10-K was used though {why}")
+    # the fetcher keeps a report only on an announced day, with EDGAR's period end, and drops one it kept before
+    fl = {}
+    S.periodic(fl, "0000000021-26-000009", "10-Q", "2026-11-05", on, q3, 1, ["2026-11-05"])
+    S.periodic(fl, "0000000021-26-000010", "10-Q", "2026-11-06", "2026-11-06 08:00", q3, 1, ["2026-11-05"])
+    S.periodic(fl, "0000000021-26-000011", "10-Q", "2026-11-05", on, "", 1, ["2026-11-05"])
+    S.periodic(fl, "0000000021-26-000012", "10-Q", "2026-11-05", on, q3, 1, ["2026-11-05"], [("2026-11-05 16:00", "")])
+    if sorted(fl) != ["0000000021-26-000009"] or fl["0000000021-26-000009"]["status"] != "periodic":
+        f.append(f"fetch: periodic() kept {sorted(fl)}, want only the report accepted on the announced day with no "
+                 "newswire results release")
+    S.periodic(fl, "0000000021-26-000009", "10-Q", "2026-11-05", on, q3, 1, [])
+    if fl:
+        f.append("fetch: a report kept earlier stayed after its announced day went away")
+    return f
+
+
 def cache_checks():
     f = []
     if not os.path.isfile(S.CACHE):
@@ -465,8 +549,11 @@ def cache_checks():
         for acc, x in (ent.get("filings") or {}).items():
             n += 1
             if not S.ACC.match(acc) or not (x.get("form") == "6-K" or
-                                            (x.get("form") == "8-K" and "2.02" in str(x.get("items")))):
-                f.append(f"{tk} {acc}: not an 8-K with Item 2.02 or a 6-K")
+                                            (x.get("form") == "8-K" and "2.02" in str(x.get("items"))) or
+                                            (x.get("form") in S.PERIODIC and x.get("status") == "periodic")):
+                f.append(f"{tk} {acc}: not an 8-K with Item 2.02, a 6-K, or a kept 10-Q or 10-K")
+            if x.get("form") in S.PERIODIC and not re.fullmatch(r"20\d\d-\d\d-\d\d", str(x.get("report_date") or "")):
+                f.append(f"{tk} {acc}: {x.get('form')} kept without EDGAR's period end")
             if x.get("form") == "6-K" and x.get("status") == "results" and x.get("where") != "EX-99.1":
                 f.append(f"{tk} {acc}: 6-K results not read from its EX-99.1 headline")
             if not str(x.get("url", "")).startswith("https://www.sec.gov/Archives/edgar/data/"):
@@ -508,7 +595,8 @@ def cik_extra_checks():
 
 def main():
     plant = os.environ.get("PLANT") == "1"
-    fails = parse_checks() + build_checks(plant) + day_of_checks() + six_k_checks() + cik_extra_checks()
+    fails = parse_checks() + build_checks(plant) + day_of_checks() + six_k_checks() + periodic_checks() + \
+        cik_extra_checks()
     cf, note = cache_checks()
     fails += cf
     if fails:
