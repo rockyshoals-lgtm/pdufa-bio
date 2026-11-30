@@ -99,7 +99,9 @@ def device_rows(tk, by_tk, site):
                               if os.path.isfile(os.path.join(site, "devices", "decisions", y, "index.html")))
     n = len(rows)
     head = f'<h2 id="devices">FDA device decisions ({n})</h2>'
-    tail = (f'<p class="note">PMA approvals and De Novo grants the FDA\'s records list for this company'
+    kinds = "PMA approvals, De Novo grants and HDE approvals" if any(r["pathway"] == "HDE" for r in rows) else \
+        "PMA approvals and De Novo grants"
+    tail = (f'<p class="note">{kinds} the FDA\'s records list for this company'
             + (f"; by year: {links}" if links else "") + '. Each row links the FDA\'s own record.</p>')
     return [head] + out + [tail]
 
