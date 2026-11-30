@@ -831,7 +831,8 @@ def main():
     ap.add_argument("--days", type=int, default=21)
     ap.add_argument("--full", action="store_true", help="re-read every ticker from FROM")
     ap.add_argument("--tickers", default="")
-    ap.add_argument("--max-backfill", type=int, default=90, help="tickers backfilled from FROM per run; the rest next run")
+    ap.add_argument("--max-backfill", type=int, default=200, help="tickers backfilled from FROM per run; the rest next run"
+                    " (2026-11-30: 90 full reads took under 2 minutes of the 9-minute budget, and parser v8 left 379 to re-read)")
     ap.add_argument("--budget-min", type=float, default=9.0, help="stop reading after this many minutes (the step's"
                     " timeout is 12); everything read so far is saved")
     a = ap.parse_args()
