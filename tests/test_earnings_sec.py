@@ -388,7 +388,13 @@ def six_k_checks():
     for head, want in (("Ascentage Pharma Reports Full Year 2024 Unaudited Financial Results and Business Updates",
                         ("results", "2024FY")),
                        ("Acme Reports Preliminary Unaudited Full Year 2024 Financial Results", ("preliminary", "2024FY")),
-                       ("Acme Announces Selected Unaudited Full Year 2024 Financial Results", ("preliminary", "2024FY"))):
+                       ("Acme Announces Selected Unaudited Full Year 2024 Financial Results", ("preliminary", "2024FY")),
+                       # red team 2026-11-30: a qualified 'unaudited' still marks figures ahead of the results
+                       ("Acme Announces Estimated Unaudited Financial Results for Full Year 2024", ("preliminary", "2024FY")),
+                       ("Acme Announces Expected Unaudited Financial Results for Full Year 2024", ("preliminary", "2024FY")),
+                       ("Acme Announces Anticipated Unaudited Financial Results for Full Year 2024",
+                        ("preliminary", "2024FY")),
+                       ("Acme Reports Full Year 2024 Pro Forma Unaudited Financial Results", ("preliminary", "2024FY"))):
         b = S.body_of("<TYPE>EX-99.1\n<SEQUENCE>2\n<FILENAME>ex99-1.htm\n<DESCRIPTION>PRESS RELEASE DATED MARCH 27, 2025"
                       "\n<TEXT>\n<html><body><p>Exhibit 99.1</p><p>" + head + "</p><p>ROCKVILLE, Md., March 27, 2025 "
                       "(GLOBE NEWSWIRE) -- x</p></body></html>")

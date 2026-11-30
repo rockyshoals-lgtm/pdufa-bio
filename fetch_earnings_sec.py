@@ -70,7 +70,7 @@ except Exception:
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from fetch_earnings_dates import is_results, period_end, period_of  # noqa: E402
+from fetch_earnings_dates import is_results, period_end, period_of, plain_unaudited  # noqa: E402
 
 CACHE = os.path.join(HERE, "_earnings_sec.json")
 NEWSWIRE = os.path.join(HERE, "_earnings_dates.json")
@@ -386,8 +386,7 @@ def exhibit_status(text, accepted):
     # audit comes with the 20-F), as the newswire rules already read it; 'Preliminary', 'Selected' or 'Estimated'
     # still mark preliminary figures. 2026-11-30: Ascentage's 6-K of March 27, 2025, the day it had announced, was
     # read as preliminary and its full year 2024 stayed on /earnings as passed with no results.
-    plain = re.sub(r"\bunaudited\s+(?=(?:(?:annual|interim|consolidated)\s+)?(?:financial\s+)?results\b)", "", head,
-                   flags=re.I)
+    plain = plain_unaudited(head)
     if P_PRELIM.search(plain):
         p, k = period_of(head, pub)
         return "preliminary", p, k

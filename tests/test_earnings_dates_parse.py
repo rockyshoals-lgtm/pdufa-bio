@@ -431,6 +431,11 @@ DAY_OF = [
     # constructed: a net asset value as of another quarter's end is not that day's results
     ("TURN", "180 Degree Capital Corp.", [TURN_S, dict(TURN_D, title=TURN_D["title"].replace("December 31, 2023",
                                                                                              "September 30, 2023"))], None),
+    # constructed (red team 2026-11-30): a fund's tender offer or distribution quoting its NAV is not the results
+    ("TURN", "180 Degree Capital Corp.", [TURN_S, dict(TURN_D, title="180 Degree Capital Corp. Announces Tender Offer at "
+                                                                   "Net Asset Value as of December 31, 2023")], None),
+    ("TURN", "180 Degree Capital Corp.", [TURN_S, dict(TURN_D, title="180 Degree Capital Corp. Declares Distribution "
+                                                                   "Based on Net Asset Value as of December 31, 2023")], None),
     # real: preliminary figures on the announced day are not the results
     ("BSEM", "BioStem Technologies, Inc.", [BSEM_S, BSEM_P], None),
 ]
