@@ -81,10 +81,45 @@ def self_check():
     return bad
 
 
+def held_pages():
+    """Pages quarantine_leads.py apply restores to their last commit while a lead is held (as in
+    tests/test_event_page_currency.py). A held hub is frozen as last published, FAQ included, until its lead is
+    resolved, when it is rebuilt and checked again. Run 646 (2026-11-30) was blocked by /ticker/INSM, held for
+    pdufa_insm_2027-01-28 and restored from a commit that predates this guard's FAQ fix."""
+    try:
+        import json
+        import quarantine_leads as Q
+        st = json.load(open(Q.STATE, encoding="utf-8")) if os.path.exists(Q.STATE) else {}
+        ids = {l.get("row_id") for l in st.get("leads") or [] if l.get("row_id")}
+        if not ids:
+            return set()
+        src = open(Q.DATASET, encoding="utf-8", errors="replace").read()
+        rows = {r.get("id"): r for r in json.loads(src[src.index("["):src.rindex("]") + 1].replace("\x00", ""))}
+        out = set()
+        for rid in ids:
+            for hp in Q.held_paths(rows.get(rid) or {}, rid[5:] if rid.startswith("drug:") else None):
+                out.add(os.path.normcase(os.path.abspath(hp)))
+        return out
+    except Exception as ex:  # noqa: BLE001
+        print(f"  note: could not read held leads ({ex.__class__.__name__}); checking every page")
+        return set()
+
+
 def main():
     bad = self_check()
     seen = 0
+    held = held_pages()
     for p in sorted(glob.glob(os.path.join(SITE, "**", "index.html"), recursive=True)):
+        if os.path.normcase(os.path.abspath(p)) in held:
+            # skip only a FAQ the quarantine actually put back (identical to the last commit's); a held hub built
+            # fresh, as in a local run, is still checked
+            import quarantine_leads as Q
+            head = Q._git_show(p) or ""
+            cur_f = FAQ.search(open(p, encoding="utf-8", errors="replace").read())
+            head_f = FAQ.search(head)
+            if cur_f and head_f and cur_f.group(1) == head_f.group(1):
+                print(f"  skip (held by the quarantine, FAQ as last committed): /{os.path.relpath(p, SITE)}")
+                continue
         doc = open(p, encoding="utf-8", errors="replace").read()
         t, f = short_table(doc), FAQ.search(doc)
         if not t or not f:
