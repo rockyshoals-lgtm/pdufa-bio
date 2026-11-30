@@ -53,7 +53,7 @@ def span(c):
         return human(s)
     if s[:7] == e[:7]:
         return f"{MONTHS[int(s[5:7]) - 1]} {int(s[8:10])}–{int(e[8:10])}, {s[:4]}"
-    return f"{human(s)} – {human(e)}"
+    return f"{human(s)} to {human(e)}"          # not an en dash: tests/test_copy_standards.py (WORLD 2027, 2026-11-29)
 
 
 def main():
