@@ -16825,13 +16825,15 @@ export default [
    "source_url": "https://www.businesswire.com/news/home/20261029142833/en/Alnylam-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Period-Progress/",
    "source": "company guidance (company release)",
    "readout_described": "Phase 1 healthy volunteer data (ASH 2026 presentation)",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Alnylam 2026-10-29: 'it will share Phase 1 healthy volunteer data for ALN-6400' at 2026 ASH Annual Meeting 'being held December 12-15 in New Orleans' -> named multi-day meeting window 2026-12-12..12-15. No newer release changes it.",
+   "red_team": "2026-11-29: organizer's meeting dates taken from readout_tak_2026-12-15, where they were read on the organizer's site by an independent pass. 2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Alnylam 2026-10-29: 'it will share Phase 1 healthy volunteer data for ALN-6400' at 2026 ASH Annual Meeting 'being held December 12-15 in New Orleans' -> named multi-day meeting window 2026-12-12..12-15. No newer release changes it.",
    "date_history": [
     {
      "date": "2026-12-15",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-10-29)"
     }
-   ]
+   ],
+   "meeting_dates": "hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans",
+   "meeting_dates_url": "https://www.hematology.org/meetings/annual-meeting"
   },
   "dm": "2026-12"
  },
@@ -20297,7 +20299,7 @@ export default [
    "source_url": "https://www.prnewswire.com/news-releases/atossa-therapeutics-reports-third-quarter-2026-financial-results-and-provides-a-corporate-update-302933991.html",
    "source": "company guidance (company release)",
    "readout_described": "Karisma follow-up results, SABCS presentation",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Atossa 11/10/2026 Q3 release: Karisma trial completed/results finalized; 'presenting these data at SABCS in December 2026' and CEO: 'presentations at SABCS will include Karisma follow-up results'; no day. sabcs.org states SABCS is December 8-11, 2026, so window 12/08-12/11 confirmed. No…",
+   "red_team": "2026-11-29: organizer's meeting dates taken from readout_atos_2026-12-31, where they were read on the organizer's site by an independent pass. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Atossa 11/10/2026 Q3 release: Karisma trial completed/results finalized; 'presenting these data at SABCS in December 2026' and CEO: 'presentations at SABCS will include Karisma follow-up results'; no day. sabcs.org states SABCS is December 8-11, 2026, so window 12/08-12/11 confirmed. No…",
    "date_history": [
     {
      "date": "2026-12-31",
@@ -20309,7 +20311,9 @@ export default [
      "why": "Re-sourced to the company's newest statement (press release 2026-11-10): “SABCS in December 2026”. Was 2026-12-31 (month)."
     }
    ],
-   "date_quote": "The Company is presenting these data at the San Antonio Breast Cancer Symposium (SABCS) in December 2026"
+   "date_quote": "The Company is presenting these data at the San Antonio Breast Cancer Symposium (SABCS) in December 2026",
+   "meeting_dates": "sabcs.org states SABCS is December 8-11, 2026, San Antonio",
+   "meeting_dates_url": "https://sabcs.org/"
   },
   "dm": "2026-12"
  },
@@ -20663,14 +20667,16 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3401507/0/en/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results.html",
    "source": "company guidance (company release)",
    "readout_described": "Additional one-year biomarker data at ASH 2026",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Kyverna Nov 12 release; quote verbatim; miv-cel (mivocabtagene autoleucel, KYV-101), KYSA-8 registrational in SPS. Page gives no ASH dates; Dec 12-15, 2026 window corroborated by Agios and Cogent pages read in this check.",
+   "red_team": "2026-11-29: organizer's meeting dates taken from readout_tak_2026-12-15, where they were read on the organizer's site by an independent pass. 2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Kyverna Nov 12 release; quote verbatim; miv-cel (mivocabtagene autoleucel, KYV-101), KYSA-8 registrational in SPS. Page gives no ASH dates; Dec 12-15, 2026 window corroborated by Agios and Cogent pages read in this check.",
    "date_history": [
     {
      "date": "2026-12-15",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-12)"
     }
    ],
-   "ta_basis": "Company release: indication stated as stiff person syndrome"
+   "ta_basis": "Company release: indication stated as stiff person syndrome",
+   "meeting_dates": "hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans",
+   "meeting_dates_url": "https://www.hematology.org/meetings/annual-meeting"
   },
   "dm": "2026-12"
  },
