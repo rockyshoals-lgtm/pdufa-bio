@@ -6826,7 +6826,7 @@ export default [
   "id": "readout_bsem_2026-09-30",
   "t": "BSEM",
   "company": "BioStem Technologies, Inc.",
-  "d": "2026-12-31",
+  "d": "2026-12-09",
   "dp": "month",
   "name": "VLU study topline (Innovations in Wound Healing meeting)",
   "type": "Readout",
@@ -6840,7 +6840,7 @@ export default [
    "indication": null,
    "market_cap_usd": null,
    "source": "company guidance (company release)",
-   "guided_precision": "month",
+   "guided_precision": "window",
    "guided_form": "press release",
    "guided_filed": "2026-11-12",
    "date_history": [
@@ -6852,13 +6852,22 @@ export default [
      "date": "2026-12-31",
      "changed": "2026-11-17",
      "why": "Generic 'Clinical readout' row from an S-1 that names no trial; the company's current named readout replaces it."
+    },
+    {
+     "date": "2026-12-09",
+     "changed": "2026-11-29",
+     "why": "Tightened to the meeting the sponsor named (whinnovations.com states the meeting is December 6-9, 2026, Hawks Cay Resort, Duck Key, Florida). Was 2026-12-31 (month, early December, at the Innovations in Wound Healing meeting)."
     }
    ],
-   "guided_window": "2026-12",
-   "guided_label": "early December, at the Innovations in Wound Healing meeting",
+   "guided_window": "2026-12-06..2026-12-09",
+   "guided_label": "Innovations in Wound Healing meeting, December 6-9, 2026",
    "guidance_text": "Top-line results from the Company's VLU study scheduled to be reported at the Innovations in Wound Healing meeting in early December",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3402222/0/en/biostem-technologies-reports-third-quarter-2026-financial-results-grows-hospital-revenue-for-second-consecutive-quarter-as-customers-expand-use-of-portfolio.html",
-   "red_team": "2026-11-17: stale-window check; source re-opened by an independent red-team pass. Opened BioStem's Q3 release (dateline Nov. 12, 2026): 'Top-line results from the Company's VLU study scheduled to be reported at the Innovations in Wound Healing meeting in early December' is verbatim (page uses a curly apostrophe). Label and December 2026 window match; the release gives no…"
+   "red_team": "2026-11-29: sponsor release re-opened and the meeting dates read on the organizer's site by an independent pass. 2026-11-17: stale-window check; source re-opened by an independent red-team pass. Opened BioStem's Q3 release (dateline Nov. 12, 2026): 'Top-line results from the Company's VLU study scheduled to be reported at the Innovations in Wound Healing meeting in early December' is verbatim (page uses a curly apostrophe). Label and December 2026 window match; the release gives no…",
+   "date_quote": "Top-line results from the Company's VLU study scheduled to be reported at the Innovations in Wound Healing meeting in early December",
+   "meeting_dates": "whinnovations.com states the meeting is December 6-9, 2026, Hawks Cay Resort, Duck Key, Florida",
+   "meeting_dates_url": "https://whinnovations.com/",
+   "session_note": "the meeting schedule (whinnovations.com/schedule) names no BioStem or VLU session, so no presentation day is published"
   },
   "dm": "2026-12"
  },
@@ -13628,42 +13637,6 @@ export default [
     "checked": "2026-11-17",
     "was": "Monalizumab",
     "why": "the linked ClinicalTrials.gov record tests IPH5301, not Monalizumab"
-   }
-  },
-  "dm": "2027-03"
- },
- {
-  "id": "readout_nuvb_2027-03-15",
-  "t": "NUVB",
-  "company": "Nuvation Bio Inc.",
-  "d": "2027-03-15",
-  "dp": "month",
-  "name": "NUV-1511",
-  "type": "Readout",
-  "ta": "Other",
-  "cap": "",
-  "st": "Estimated",
-  "url": "https://clinicaltrials.gov/study/NCT06334432",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": {
-    "nct": "NCT06334432",
-    "status": "active_not_recruiting",
-    "pcd": "2027-03",
-    "pcd_type": "estimated",
-    "updated": "2026-01-12",
-    "ongoing": true,
-    "title": "A Phase 1/2, First-in-Human, Safety and Efficacy Study of NUV-1511 in Adult Patients With Advanced Solid Tumors",
-    "brief_title": "Safety and Efficacy Study of NUV-1511 in Adult Patients With Advanced Solid Tumors"
-   },
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "source_url": "https://clinicaltrials.gov/study/NCT06334432",
-   "name_fix": {
-    "checked": "2026-11-17",
-    "was": "safusidenib",
-    "why": "the linked ClinicalTrials.gov record tests NUV-1511, not safusidenib"
    }
   },
   "dm": "2027-03"
