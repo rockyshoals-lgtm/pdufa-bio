@@ -1,13 +1,13 @@
-# Google Search Console: request indexing for these, in order (2026-11-29 Eastern).
+# Google Search Console: request indexing for these, in order (2026-11-30 Eastern).
 # About 10 requests a day per property. Then run: python build_google_request_list.py --requested <paths>
-# Skipped: 114 known indexed (_google_indexed.json), 39 requested in the last 7 days.
-https://www.pdufa.bio/condition	# hub, changed 2026-11-29
-https://www.pdufa.bio/corrections	# hub, changed 2026-11-29
-https://www.pdufa.bio/drug	# hub, changed 2026-11-29
-https://www.pdufa.bio/patent-cliff	# hub, changed 2026-11-29
-https://www.pdufa.bio/pdufa-date-changes	# hub, changed 2026-11-29
-https://www.pdufa.bio/condition/hematology	# hub, changed 2026-11-29
-https://www.pdufa.bio/conference/AAD	# hub, changed 2026-11-29
-https://www.pdufa.bio/conference/AAIC	# hub, changed 2026-11-29
-https://www.pdufa.bio/conference/AAN	# hub, changed 2026-11-29
-https://www.pdufa.bio/conference/AAO	# hub, changed 2026-11-29
+# Skipped: 114 known indexed (_google_indexed.json), 31 requested in the last 7 days.
+https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit	# goal date 2026-12-30: COGT Bezuclastinib (CGT9486) - (SUMMIT)
+https://www.pdufa.bio/changes	# hub, changed 2026-11-30
+https://www.pdufa.bio/corrections	# hub, changed 2026-11-30
+https://www.pdufa.bio/patent-cliff	# hub, changed 2026-11-30
+https://www.pdufa.bio/pdufa-date-changes	# hub, changed 2026-11-30
+https://www.pdufa.bio/conference/AAD	# hub, changed 2026-11-30
+https://www.pdufa.bio/conference/AAIC	# hub, changed 2026-11-30
+https://www.pdufa.bio/conference/AAN	# hub, changed 2026-11-30
+https://www.pdufa.bio/conference/AAO	# hub, changed 2026-11-30
+https://www.pdufa.bio/conference/AASLD	# hub, changed 2026-11-30
