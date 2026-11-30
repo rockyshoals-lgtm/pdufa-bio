@@ -1,6 +1,6 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 32,
+ "consecutive_held_runs": 33,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
   {
@@ -86,13 +86,6 @@
    "key": "cabotegravir|openfda:20261116",
    "text": "/drug/cabotegravir openfda:20261116 AP 20261116 (SUPPL-10, class EFFICACY)",
    "first_seen": "2026-11-27T08:26:54Z"
-  },
-  {
-   "source": "drug_pages",
-   "row_id": "drug:bezuclastinib-summit",
-   "key": "bezuclastinib-summit|openfda:20261124",
-   "text": "/drug/bezuclastinib-summit openfda:20261124 AP 20261124 (ORIG-1, class TYPE 1)",
-   "first_seen": "2026-11-27T22:10:13Z"
   },
   {
    "source": "drug_pages",

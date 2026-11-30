@@ -797,7 +797,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESC",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-08-31",
    "location": "",
@@ -833,7 +833,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ERS",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-09-09",
    "location": "",
@@ -918,7 +918,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WCLC",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-09-15",
    "location": "",
@@ -2950,7 +2950,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conferences",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-09-28",
    "location": "",
@@ -2978,8 +2978,8 @@ export default [
   "ta": "Radiation oncology",
   "cap": "",
   "st": "Ended",
-  "url": "/conferences",
-  "ua": "2026-11-30T08:30:58Z",
+  "url": "/conference/ASTRO",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-09-30",
    "location": "",
@@ -3015,7 +3015,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/EASD",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-10-02",
    "location": "",
@@ -3065,7 +3065,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conferences",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-10-03",
    "location": "",
@@ -3086,7 +3086,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AAO",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-10-12",
    "location": "",
@@ -3107,7 +3107,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACG",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-10-14",
    "location": "",
@@ -3128,7 +3128,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASBMR",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-10-12",
    "location": "",
@@ -3157,7 +3157,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASN",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-10-25",
    "location": "",
@@ -3193,7 +3193,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-10-23",
    "location": "",
@@ -3250,7 +3250,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/IDWeek",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-10-24",
    "location": "",
@@ -3271,7 +3271,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-10-27",
    "location": "",
@@ -3419,7 +3419,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SITC",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-11-08",
    "location": "",
@@ -3669,7 +3669,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AASLD",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-11-09",
    "location": "",
@@ -3705,7 +3705,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACR",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-11-11",
    "location": "",
@@ -3741,7 +3741,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AHA",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-11-09",
    "location": "",
@@ -3762,7 +3762,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACAAI",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-11-16",
    "location": "",
@@ -3783,7 +3783,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SNO",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-11-15",
    "location": "",
@@ -3804,7 +3804,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-11-17",
    "location": "",
@@ -3833,7 +3833,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/CTAD",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-11-19",
    "location": "",
@@ -3862,7 +3862,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ENA",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-11-20",
    "location": "",
@@ -5117,7 +5117,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AES",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-12-08",
    "location": "",
@@ -5174,7 +5174,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-12-06",
    "location": "",
@@ -5203,7 +5203,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SABCS",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-12-11",
    "location": "",
@@ -5316,7 +5316,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASH",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-12-15",
    "location": "",
@@ -5639,7 +5639,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-IO",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2026-12-16",
    "location": "",
@@ -5682,7 +5682,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/JPM",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-01-14",
    "location": "",
@@ -5703,7 +5703,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GI",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-01-23",
    "location": "",
@@ -5724,9 +5724,30 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WORLD",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-02-04",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_isc_2027-02-10",
+  "t": "ISC",
+  "company": "International Stroke Conference (American Heart Association)",
+  "d": "2027-02-10",
+  "dp": "day",
+  "name": "International Stroke Conference (American Heart Association)",
+  "type": "Conference",
+  "ta": "Stroke and cerebrovascular",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/ISC",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-02-12",
    "location": "",
    "organiser_url": "",
    "presenters": [],
@@ -5745,9 +5766,72 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GU",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-02-13",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_aaaai_2027-02-19",
+  "t": "AAAAI",
+  "company": "American Academy of Allergy, Asthma & Immunology Annual Meeting",
+  "d": "2027-02-19",
+  "dp": "day",
+  "name": "American Academy of Allergy, Asthma & Immunology Annual Meeting",
+  "type": "Conference",
+  "ta": "Allergy and immunology",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/AAAAI",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-02-22",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_attd_2027-03-03",
+  "t": "ATTD",
+  "company": "Advanced Technologies & Treatments for Diabetes",
+  "d": "2027-03-03",
+  "dp": "day",
+  "name": "Advanced Technologies & Treatments for Diabetes",
+  "type": "Conference",
+  "ta": "Diabetes technology",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/ATTD",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-03-06",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_ecco_2027-03-03",
+  "t": "ECCO",
+  "company": "Congress of the European Crohn's and Colitis Organisation",
+  "d": "2027-03-03",
+  "dp": "day",
+  "name": "Congress of the European Crohn's and Colitis Organisation",
+  "type": "Conference",
+  "ta": "Inflammatory bowel disease",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/ECCO",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-03-06",
    "location": "",
    "organiser_url": "",
    "presenters": [],
@@ -5766,7 +5850,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADPD",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-03-20",
    "location": "",
@@ -5787,9 +5871,51 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAD",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-03-23",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_eau_2027-03-19",
+  "t": "EAU",
+  "company": "European Association of Urology Annual Congress",
+  "d": "2027-03-19",
+  "dp": "day",
+  "name": "European Association of Urology Annual Congress",
+  "type": "Conference",
+  "ta": "Urology and urologic oncology",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/EAU",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-03-22",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_croi_2027-03-21",
+  "t": "CROI",
+  "company": "Conference on Retroviruses and Opportunistic Infections",
+  "d": "2027-03-21",
+  "dp": "day",
+  "name": "Conference on Retroviruses and Opportunistic Infections",
+  "type": "Conference",
+  "ta": "HIV and infectious disease",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/CROI",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-03-24",
    "location": "",
    "organiser_url": "",
    "presenters": [],
@@ -5807,7 +5933,7 @@ export default [
   "ta": "Nephrology",
   "cap": "Micro",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/UNCY-olc",
   "_d": {
    "indication": "Hyperphosphatemia in patients with chronic kidney disease on dialysis (Class 2 resubmission after the June 29, 2026 CRL)",
@@ -7416,7 +7542,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-04-07",
    "location": "",
@@ -7437,7 +7563,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESCMID",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-04-13",
    "location": "",
@@ -7458,7 +7584,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACC",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-04-12",
    "location": "",
@@ -7479,7 +7605,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAN",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-05-05",
    "location": "",
@@ -7500,7 +7626,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/APA",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-05-05",
    "location": "",
@@ -7521,7 +7647,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASGCT",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-05-07",
    "location": "",
@@ -7542,7 +7668,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Breast",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-05-14",
    "location": "",
@@ -7563,7 +7689,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/HRS",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-05-16",
    "location": "",
@@ -7584,7 +7710,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATS",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-05-19",
    "location": "",
@@ -7605,7 +7731,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/DDW",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-05-18",
    "location": "",
@@ -7626,7 +7752,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AUA",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-05-24",
    "location": "",
@@ -7647,7 +7773,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERA",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-06-06",
    "location": "",
@@ -7668,7 +7794,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-06-08",
    "location": "",
@@ -7689,7 +7815,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENDO",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-06-07",
    "location": "",
@@ -7710,7 +7836,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EULAR",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-06-12",
    "location": "",
@@ -7731,7 +7857,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EHA",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-06-13",
    "location": "",
@@ -7752,7 +7878,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAN",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-06-15",
    "location": "",
@@ -7773,7 +7899,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASL",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-06-19",
    "location": "",
@@ -7794,7 +7920,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADA",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-06-21",
    "location": "",
@@ -7815,7 +7941,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISTH",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-06-30",
    "location": "",
@@ -7836,7 +7962,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAIC",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-07-21",
    "location": "",
@@ -7857,7 +7983,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESC",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-08-30",
    "location": "",
@@ -7878,9 +8004,282 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERS",
-  "ua": "2026-11-30T08:30:58Z",
+  "ua": "2026-11-30T09:43:56Z",
   "_d": {
    "end": "2027-09-14",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_wclc_2027-09-11",
+  "t": "WCLC",
+  "company": "IASLC World Conference on Lung Cancer",
+  "d": "2027-09-11",
+  "dp": "day",
+  "name": "IASLC World Conference on Lung Cancer",
+  "type": "Conference",
+  "ta": "Oncology, lung",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/WCLC",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-09-14",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_astro_2027-09-18",
+  "t": "ASTRO",
+  "company": "ASTRO Annual Meeting",
+  "d": "2027-09-18",
+  "dp": "day",
+  "name": "ASTRO Annual Meeting",
+  "type": "Conference",
+  "ta": "Radiation oncology",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/ASTRO",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-09-22",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_easd_2027-09-20",
+  "t": "EASD",
+  "company": "European Association for the Study of Diabetes",
+  "d": "2027-09-20",
+  "dp": "day",
+  "name": "European Association for the Study of Diabetes",
+  "type": "Conference",
+  "ta": "Diabetes and metabolic",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/EASD",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-09-24",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_ectrims_2027-10-05",
+  "t": "ECTRIMS",
+  "company": "ECTRIMS Congress",
+  "d": "2027-10-05",
+  "dp": "day",
+  "name": "ECTRIMS Congress",
+  "type": "Conference",
+  "ta": "Multiple sclerosis",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/ECTRIMS",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-10-08",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_idweek_2027-10-06",
+  "t": "IDWeek",
+  "company": "IDSA/SHEA/HIVMA IDWeek",
+  "d": "2027-10-06",
+  "dp": "day",
+  "name": "IDSA/SHEA/HIVMA IDWeek",
+  "type": "Conference",
+  "ta": "Infectious disease",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/IDWeek",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-10-09",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_asn_2027-10-27",
+  "t": "ASN",
+  "company": "ASN Kidney Week",
+  "d": "2027-10-27",
+  "dp": "day",
+  "name": "ASN Kidney Week",
+  "type": "Conference",
+  "ta": "Nephrology",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/ASN",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-10-31",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_acr_2027-10-29",
+  "t": "ACR",
+  "company": "ACR Convergence",
+  "d": "2027-10-29",
+  "dp": "day",
+  "name": "ACR Convergence",
+  "type": "Conference",
+  "ta": "Rheumatology",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/ACR",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-11-03",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_sitc_2027-11-03",
+  "t": "SITC",
+  "company": "Society for Immunotherapy of Cancer",
+  "d": "2027-11-03",
+  "dp": "day",
+  "name": "Society for Immunotherapy of Cancer",
+  "type": "Conference",
+  "ta": "Cancer immunotherapy",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/SITC",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-11-07",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_aha_2027-11-05",
+  "t": "AHA",
+  "company": "American Heart Association Scientific Sessions",
+  "d": "2027-11-05",
+  "dp": "day",
+  "name": "American Heart Association Scientific Sessions",
+  "type": "Conference",
+  "ta": "Cardiovascular",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/AHA",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-11-08",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_aao_2027-11-12",
+  "t": "AAO",
+  "company": "American Academy of Ophthalmology Annual Meeting",
+  "d": "2027-11-12",
+  "dp": "day",
+  "name": "American Academy of Ophthalmology Annual Meeting",
+  "type": "Conference",
+  "ta": "Ophthalmology and ocular gene therapy",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/AAO",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-11-15",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_aes_2027-12-03",
+  "t": "AES",
+  "company": "American Epilepsy Society Annual Meeting",
+  "d": "2027-12-03",
+  "dp": "day",
+  "name": "American Epilepsy Society Annual Meeting",
+  "type": "Conference",
+  "ta": "Epilepsy",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/AES",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-12-07",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_ctad_2027-12-07",
+  "t": "CTAD",
+  "company": "Clinical Trials on Alzheimer's Disease",
+  "d": "2027-12-07",
+  "dp": "day",
+  "name": "Clinical Trials on Alzheimer's Disease",
+  "type": "Conference",
+  "ta": "Alzheimer's disease",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/CTAD",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-12-10",
+   "location": "",
+   "organiser_url": "",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_sabcs_2027-12-07",
+  "t": "SABCS",
+  "company": "San Antonio Breast Cancer Symposium",
+  "d": "2027-12-07",
+  "dp": "day",
+  "name": "San Antonio Breast Cancer Symposium",
+  "type": "Conference",
+  "ta": "Breast cancer",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/SABCS",
+  "ua": "2026-11-30T09:43:56Z",
+  "_d": {
+   "end": "2027-12-10",
    "location": "",
    "organiser_url": "",
    "presenters": [],
@@ -10441,7 +10840,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/VRTX-povetacicept",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": null,
    "indication": "IgA nephropathy",
@@ -10497,7 +10896,7 @@ export default [
   "cap": "Micro",
   "st": "Upcoming",
   "url": "/pdufa/VNDA-imsidolimab",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": null,
    "indication": null,
@@ -11040,7 +11439,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/CORT-relacorilant",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": {
     "nct": "NCT06108219"
@@ -11131,7 +11530,7 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/MLYS-lorundrostat",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": null,
    "indication": "Hypertension",
@@ -11169,7 +11568,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/GILD-anito-cel",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "review": "BLA accepted; pivotal Phase 2 iMMagine-1",
    "note": "PDUFA action date stated by the sponsor",
@@ -11201,7 +11600,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/PRAX-relutrigine",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": {
     "nct": "NCT05818553",
@@ -11266,7 +11665,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/VTRS-mr-107a-02",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "indication": "Moderate-to-severe acute pain (non-opioid)",
    "source_note": "Re-added 2026-08-13 after dataset loss; NDA accepted 2026-05-18, PDUFA 2026-12-27 per Viatris release.",
@@ -11297,7 +11696,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/COGT-bezuclastinib-summit",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": null,
    "indication": "Nonadvanced systemic mastocytosis (NonAdvSM)",
@@ -12167,7 +12566,7 @@ export default [
   "ta": "Immunology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/RHHBY-gazyva",
   "_d": {
    "indication": "Systemic lupus erythematosus (SLE)",
@@ -12559,7 +12958,7 @@ export default [
   "ta": "Neurology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": null,
    "indication": "Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD)",
@@ -12776,7 +13175,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/DYN-z-rostudirsen",
   "_d": {
    "indication": "Duchenne muscular dystrophy amenable to exon 51 skipping",
@@ -12842,7 +13241,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/PRAX-ulixacaltamide",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": {
     "nct": "NCT05818553",
@@ -12895,7 +13294,7 @@ export default [
   "oc": null,
   "dcd": null,
   "url": "/pdufa/PHAR-joenja",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": null,
    "indication": "Activated PI3K-delta syndrome (APDS), children aged 4 years and older weighing 13 kg or more (lower-dose formulation)",
@@ -12928,7 +13327,7 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/AGIO-mitapivat",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": null,
    "indication": "Sickle cell disease (sNDA)",
@@ -12976,7 +13375,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/GILD-yeztugo",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": {
     "nct": "NCT06333808",
@@ -13025,7 +13424,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/BBIO-infigratinib",
   "_d": {
    "indication": "Children with achondroplasia",
@@ -13058,7 +13457,7 @@ export default [
   "ta": "Oncology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/VSTM-avmapki-fakzynja-blister-pack",
   "_d": {
    "indication": "New blister-pack presentation of the approved AVMAPKI FAKZYNJA co-pack (priority review)",
@@ -13089,7 +13488,7 @@ export default [
   "ta": "Oncology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/RHHBY-lunsumio-polivy",
   "_d": {
    "indication": "With Polivy (polatuzumab vedotin), relapsed or refractory large B-cell lymphoma after at least one prior line of systemic therapy",
@@ -13123,7 +13522,7 @@ export default [
   "ta": "Ophthalmology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/BLTE-tinlarebant",
   "_d": {
    "indication": "Stargardt disease type 1 (STGD1)",
@@ -13243,7 +13642,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/ARQT-zoryve",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": {
     "nct": "NCT04655313",
@@ -13288,7 +13687,7 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/CGEM-zipalertinib",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": null,
    "indication": "Relapsed EGFR exon 20 insertion non-small cell lung cancer",
@@ -13325,7 +13724,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/APMD-ad109",
   "_d": {
    "indication": "Obstructive sleep apnea",
@@ -13357,7 +13756,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/BMRN-voxzogo-achondroplasia",
   "_d": {
    "indication": "Children with achondroplasia (application for full approval)",
@@ -13446,7 +13845,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/PVLA-qtorin-rapamycin",
   "_d": {
    "indication": "Microcystic lymphatic malformations",
@@ -13479,7 +13878,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/EXEL-zanzalintinib",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": null,
    "indication": "2L metastatic colorectal cancer",
@@ -13526,7 +13925,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/NTLA-lonvo-z",
   "_d": {
    "indication": "Hereditary angioedema",
@@ -13558,7 +13957,7 @@ export default [
   "ta": "Hematology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/BMY-reblozyl-mf",
   "_d": {
    "indication": "Adults with myelofibrosis-associated anemia receiving red blood cell transfusions, with concomitant JAK inhibitor therapy",
@@ -13739,7 +14138,7 @@ export default [
   "ta": "Immunology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/AQST-anaphylm",
   "_d": {
    "indication": "Anaphylaxis (Class 2 resubmission after the January 30, 2026 CRL)",
@@ -13771,7 +14170,7 @@ export default [
   "ta": "Infectious Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/MRK-enflonsia",
   "_d": {
    "indication": "RSV lower respiratory tract disease in children under 2 at increased risk, through their second RSV season",
@@ -13803,7 +14202,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/ETON-libervant",
   "_d": {
    "indication": "Seizure clusters, expansion to patients ages 6 to 11",
@@ -14111,7 +14510,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/HRMY-pitolisant-gr",
   "_d": {
    "indication": "Pitolisant gastro-resistant formulation (NDA accepted July 2026)",
@@ -14144,7 +14543,7 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/INBX-ozekibart",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": null,
    "indication": "Unresectable or metastatic conventional chondrosarcoma",
@@ -14410,7 +14809,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/JAZZ-cannabidiol-capsule",
   "_d": {
    "indication": "Oral cannabidiol capsule formulation",
@@ -14442,7 +14841,7 @@ export default [
   "ta": "Infectious Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/MRK-idvynso",
   "_d": {
    "indication": "Adults with HIV-1 infection (treatment-naive; 96-week data in virologically suppressed adults)",
@@ -14475,7 +14874,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/PHVS-deucrictibant-ir",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": null,
    "indication": "Hereditary angioedema, on-demand",
@@ -14511,7 +14910,7 @@ export default [
   "ta": "Oncology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/IMNM-varegacestat",
   "_d": {
    "indication": "Adults with desmoid tumors",
@@ -14544,7 +14943,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/AXSM-axs-12",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": null,
    "indication": "Cataplexy in narcolepsy",
@@ -14575,7 +14974,7 @@ export default [
   "ta": "Neurology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/QURE-amt-130",
   "_d": {
    "indication": "Huntington's disease (Accelerated Approval pathway; FDA tentatively plans an advisory committee)",
@@ -14608,7 +15007,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/BBIO-encaleret",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "_d": {
    "nct_id": null,
    "indication": null,
@@ -14638,7 +15037,7 @@ export default [
   "ta": "Hematology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/BMY-mezigdomide",
   "_d": {
    "indication": "Relapsed or refractory multiple myeloma",
@@ -14809,7 +15208,7 @@ export default [
   "ta": "Immunology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/ZBIO-obexelimab",
   "_d": {
    "indication": "IgG4-related disease",
@@ -14841,7 +15240,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/BMRN-voxzogo-hypochondroplasia",
   "_d": {
    "indication": "Hypochondroplasia",
@@ -14873,7 +15272,7 @@ export default [
   "ta": "Oncology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/URGN-ugn-103",
   "_d": {
    "indication": "Low-grade intermediate-risk non-muscle invasive bladder cancer (LG-IR-NMIBC)",
@@ -15094,7 +15493,7 @@ export default [
   "ta": "Oncology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/MRK-sac-tmt",
   "_d": {
    "indication": "Adults with endometrial cancer previously treated with platinum chemotherapy and a PD-1/PD-L1 inhibitor",
@@ -15162,7 +15561,7 @@ export default [
   "ta": "Oncology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/COGT-bezuclastinib-advsm",
   "_d": {
    "indication": "Advanced systemic mastocytosis",
@@ -24129,7 +24528,7 @@ export default [
   "ta": "Hematology",
   "cap": "Nano",
   "st": "Upcoming",
-  "ua": "2026-11-30T08:09:58Z",
+  "ua": "2026-11-30T09:33:48Z",
   "url": "/pdufa/KPTI-xpovio-myelofibrosis",
   "_d": {
    "indication": "Myelofibrosis, in combination with ruxolitinib",
