@@ -232,12 +232,16 @@ def problems(rows, n, bad, path=OUT):
     return ""
 
 
+LAST_ERROR = []   # why the last get() failed, for the run log (www.fda.gov sometimes refuses CI runners)
+
+
 def get(url):
     for i in range(3):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
                 return r.read().decode("utf-8", "replace")
-        except Exception:  # noqa: BLE001
+        except Exception as e:  # noqa: BLE001
+            LAST_ERROR[:] = [f"{type(e).__name__}: {e}"[:160]]
             if i < 2:
                 time.sleep(3 + 4 * i)
     return None
@@ -249,7 +253,8 @@ def main(argv=None):
     a = ap.parse_args(argv)
     page = open(a.html, encoding="utf-8").read() if a.html else get(LISTING)
     if not page:
-        print("::warning::fetch_fda_hde: the FDA's HDE listing could not be read; cache NOT replaced")
+        why = f" ({LAST_ERROR[0]})" if LAST_ERROR else ""
+        print(f"::warning::fetch_fda_hde: the FDA's HDE listing could not be read{why}; cache NOT replaced")
         return 1
     parsed, n, bad = parse(page)
     why = problems(parsed, n, bad)
