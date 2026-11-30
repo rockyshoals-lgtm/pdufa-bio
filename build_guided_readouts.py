@@ -35,6 +35,32 @@ def esc(s):
             .replace(">", "&gt;").replace('"', "&quot;"))
 
 
+_MON_FULL = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+             "November", "December"]
+
+
+def meeting_window(d, dd):
+    """'Dec 6\u20139, 2026' for a same-month guided window whose range the row's own sources state, else None."""
+    if dd.get("guided_precision") != "window":
+        return None
+    wm = re.match(r"^(\d{4}-\d{2}-\d{2})\.\.(\d{4}-\d{2}-\d{2})$", str(dd.get("guided_window") or ""))
+    if not wm:
+        return None
+    try:
+        a, b = dt.date.fromisoformat(wm.group(1)), dt.date.fromisoformat(wm.group(2))
+    except ValueError:
+        return None
+    if (a.year, a.month) != (b.year, b.month) or a > b or b.isoformat() != str(d)[:10]:
+        return None
+    said = " ".join(str(dd.get(k) or "") for k in ("guidance_text", "date_quote", "guided_label", "meeting_dates"))
+    mon = rf"(?:{_MON_FULL[a.month - 1]}|{_MON_FULL[a.month - 1][:3]}\.?)"
+    pat = (rf"\b{mon}\s+{a.day}(?!\d)" if a == b else rf"\b{mon}\s+{a.day}\s*[\u2013\u2014-]\s*{b.day}(?!\d)")
+    if not re.search(pat, said):
+        return None
+    m3 = a.strftime("%b")
+    return f"{m3} {a.day}, {a.year}" if a == b else f"{m3} {a.day}\u2013{b.day}, {a.year}"
+
+
 def label(d, prec, dd=None):
     """Render the date at the precision the company actually gave. Printing 'Dec 31' for guidance
     that said 'Q4' invents a day and is exactly what the watchlist split exists to prevent.
@@ -43,6 +69,14 @@ def label(d, prec, dd=None):
     (_d.guided_label), else "2H 2027" / "2027" from the stored window; never the placeholder day."""
     dd = dd or {}
     y, m = int(d[:4]), int(d[5:7])
+    # 2026-11-29 (OMW): a readout tied to a named meeting is stored as a "window" (the meeting's first..last day)
+    # at month precision, so it printed "Dec 2026" though the dataset holds "Dec 6-9". Print the window's days only
+    # when (red team 2026-11-29) it is a real calendar range inside one month, ends on the row's own date, and the
+    # row's own source words (company quote, label, or the organizer's meeting_dates) state that same range. A window
+    # we derived from looser words ("first half of December") keeps the branches below.
+    mw = meeting_window(d, dd)
+    if mw:
+        return mw
     if prec == "quarter":
         return f"Q{(m - 1) // 3 + 1} {y}"
     if prec == "month":

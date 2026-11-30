@@ -5866,6 +5866,13 @@
    "source": "https://www.prnewswire.com/news-releases/karyopharm-announces-topline-results-from-phase-3-xport-ec-042-trial-in-endometrial-cancer-302839314.html",
    "by": "manual",
    "note": "Karyopharm release Jul 30 2026: XPORT-EC-042 (NCT05611931) topline; did not meet its PFS primary endpoint."
+  },
+  "readout_tak_2026-12-15": {
+   "checked": "2026-11-29",
+   "verdict": "CONFIRMED",
+   "source": "https://www.takeda.com/newsroom/newsreleases/2026/patient-centered-research-ash/",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
   }
  }
 }

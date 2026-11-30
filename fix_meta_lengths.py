@@ -317,9 +317,15 @@ def main():
             # older ones; split on both or the state clauses are silently dropped
             bits = [html.unescape(re.sub(r"<[^>]+>", "", b)).strip()
                     for b in re.split(r"&middot;|·", sub.group(1))]
+            # 2026-11-30: 54 hubs with no catalyst write the summary line without a company in front
+            # ("no upcoming catalyst on file · no past FDA decision on file"), so bits[0] is a state clause, not a
+            # name; treating it as the name dropped it, and 13 such hubs shipped a 59-character description
+            # (HOTH, GLPG, ...) that failed test_meta_lengths and blocked the deploy.
+            first_is_state = bool(bits) and re.match(
+                r"(?i)(no upcoming|no (past )?FDA decision|\d+ upcoming|\d+ past)", bits[0] or "") is not None
+            state = [b for b in (bits if first_is_state else bits[1:]) if b]
             co = (html.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).strip() if h1
-                  else bits[0]) or short_company(name_of.get(tk, ""), tk)
-            state = [b for b in bits[1:] if b]
+                  else ("" if first_is_state else bits[0])) or short_company(name_of.get(tk, ""), tk)
             # sentence-case the first letter only: .capitalize() lowercases the rest and
             # shipped "10 past fda decisions"
             def _cap(s):

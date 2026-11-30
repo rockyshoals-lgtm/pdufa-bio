@@ -27,12 +27,21 @@ For a 6-K the filing's own index names each document's type; the EX-99.1 exhibit
 rules (exhibit_status), and the 6-K counts as results only when that headline is a results headline naming one fresh
 calendar period. A 6-K's body is never read, and a 6-K never stands in on the announced day alone (it may be anything).
 Its time is when EDGAR accepted it, often hours after a European release; 6-K times are left out of the time self-check.
+Only 6-Ks filed on an announced report day or up to three days after one are opened (2026-11-30: 4,687 were
+waiting, and the pages count a 6-K only there). A headline on its own line, with a subtitle and bullets before the
+dateline, is read from the exhibit's first block.
+
+A company that furnishes no Item 2.02 8-K and whose release the newswire feed missed may still file its quarterly or
+annual report (Form 10-Q or 10-K) on the day it announced. Such a filing is kept from EDGAR's filing list alone, with
+the period end EDGAR records for it, only when EDGAR accepted it on an announced report day; it is never
+opened (status "periodic"), and build_earnings_pages.py decides whether it stands in.
 
 Writes _earnings_sec.json:
   {"fetched": "...Z", "check": {"n": 120, "median_min": 6.0},
    "tickers": {"BIIB": {"cik": 875045, "filings": {"0000875045-26-000094": {"accepted_et": "2026-10-28 06:07",
       "filing_date": "2026-10-28", "form": "8-K", "items": "2.02,9.01", "url": ".../...-index.htm",
-      "status": "results"|"preliminary"|"no_period"|"not_results"|"covered", "period": "...", "period_key": "2026Q3",
+      "status": "results"|"preliminary"|"no_period"|"not_results"|"covered"|"periodic", "period": "...",
+      "period_key": "2026Q3", "report_date": "2026-09-30" (10-Q and 10-K only),
       "where": "8-K"|"EX-99.1"}}}}}
 
 Network only in CI (sec.gov is unreachable from the build sandbox); the parse rules are tested offline in
@@ -73,6 +82,22 @@ UA = {"User-Agent": "pdufa.bio builder support@pdufa.bio", "Accept-Encoding": "i
 FROM = "2024-01-01"
 PAUSE = 0.15                       # SEC asks for no more than 10 requests a second
 RULES_VERSION = 4                  # bump when the parse rules change: every opened filing is re-read (4: UTC times)
+# bump when only the 6-K rules change: 6-Ks read as not results are re-read, nothing else (2026-11-30, 2: a headline
+# in its own block with no dateline within reach, as argenx's Q3 2026 release, title then subtitle then bullets)
+# 3: the same rules, re-read once so each 6-K read as not results keeps what was read ('seen'), because argenx's Q3
+# 2026 release still read as not results on run 639 and the exhibit cannot be fetched outside the runner
+# 4: EDGAR's document header (<TYPE>EX-99.1 <SEQUENCE>2 <FILENAME>... <DESCRIPTION>...) opens the exhibit as served,
+# and it was read as the headline: run 641's 'seen' showed every 6-K exhibit opening "EX-99.1 2 <file>.htm EX-99.1",
+# so no 6-K was ever read as results (argenx Q1 and Q3 2026, Cellectis Q2 2026, PolyPid Q2 and Q3 2024). Those read as
+# not results or preliminary are re-read once without it
+RULES_6K = 4
+# bump when only the 8-K period rules change: 8-Ks read as results with no period are re-read (status kept meanwhile)
+# (2026-11-30, 1: a fiscal quarter whose ordinal matches the calendar quarter ending that day is that calendar quarter,
+# Incyte's 'first fiscal quarter ended March 31, 2024')
+RULES_8K = 1
+SEEN = 200                         # characters of the exhibit's opening text and first block kept on a not-results 6-K
+PERIODIC = ("10-Q", "10-K")       # kept only when accepted on an announced report day, never opened (periodic())
+GAP_6K = 3                         # days after the announced day a 6-K may land and still count (build_earnings_pages)
 ACC = re.compile(r"^\d{10}-\d{2}-\d{6}$")
 UTC, ET = dt.timezone.utc, ZoneInfo("America/New_York")
 
@@ -167,7 +192,17 @@ def period_202(s, pub):
         if (pub and int(y) > pub.year) or (mon, day) not in ((3, 31), (6, 30), (9, 30), (12, 31)):
             return m.group(0), None
         q = mon // 3
-        if (o and ORD[o.lower()] != q) or fisc or (yr_kind or "").strip().lower() == "fiscal":
+        # 'fiscal' alone leaves the quarter the company's own. With an ordinal that matches the calendar quarter
+        # ending that day ('first fiscal quarter ended March 31, 2024', Incyte; 'fourth fiscal quarter and year
+        # ended December 31, 2023'), the fiscal year is the calendar year and the quarter is that calendar quarter.
+        # Replimune's 'first fiscal quarter ended June 30, 2024' (ordinal 1, calendar quarter 2) still gives no key.
+        # 'fiscal' just before the match counts as well ('fiscal first quarter ended', 'fiscal quarter ended'), and
+        # so does a fiscal-year label anywhere in the sentence ('third quarter of fiscal 2025, the quarter ended March
+        # 31, 2025', where only the bare 'quarter ended' matches): red team 2026-11-30
+        near = re.search(r"\bfiscal\s+(?:year\s+)?(?:20\d\d\s+)?$", s[max(0, m.start() - 30):m.start()], re.I) or \
+            re.search(r"\bof\s+fiscal\s+(?:year\s+)?20\d\d\b", s, re.I)
+        if (o and ORD[o.lower()] != q) or \
+                ((fisc or near or (yr_kind or "").strip().lower() == "fiscal") and not o):
             return m.group(0), None
         if yr_and and q != 4:
             return m.group(0), None            # 'quarter and year ended June 30': a June fiscal year
@@ -237,20 +272,39 @@ def get(url, as_json=False, tries=2):
     return None
 
 
-def newswire():
-    """ticker -> [(published day, period key)] of newswire results releases, and ticker -> name."""
+def newswire(with_days=False):
+    """ticker -> [(published day, period key)] of newswire results releases, and ticker -> name; with `with_days`,
+    also ticker -> the companies' announced report days (from their schedule releases)."""
     try:
         c = json.load(io.open(NEWSWIRE, encoding="utf-8"))
     except Exception:  # noqa: BLE001
-        return {}, {}
-    res, names = {}, {}
+        return ({}, {}, {}) if with_days else ({}, {})
+    res, names, days = {}, {}, {}
     for tk, v in (c.get("tickers") or {}).items():
         if not isinstance(v, dict):
             continue
         names[tk] = v.get("name") or tk
         res[tk] = [(str(r.get("published_et") or ""), r.get("period_key") or "")
                    for r in (v.get("releases") or []) if isinstance(r, dict) and r.get("kind") == "results"]
-    return res, names
+        days[tk] = sorted({str(r.get("report_date"))[:10] for r in (v.get("releases") or [])
+                           if isinstance(r, dict) and r.get("kind") == "schedule" and r.get("report_date")})
+    return (res, names, days) if with_days else (res, names)
+
+
+def near_announced(day, announced, gap=GAP_6K):
+    """The filing day is an announced report day or up to `gap` days after one. A 6-K counts on the results pages only
+    there (build_earnings_pages: the announced day is required), so no other 6-K is opened."""
+    try:
+        d = dt.date.fromisoformat(str(day)[:10])
+    except ValueError:
+        return False
+    for a in announced or []:
+        try:
+            if 0 <= (d - dt.date.fromisoformat(str(a)[:10])).days <= gap:
+                return True
+        except ValueError:
+            continue
+    return False
 
 
 def covered(day, wire):
@@ -381,25 +435,124 @@ def headline_6k(text):
     return t[:end].strip(" ,;:"), t[:end + 160]   # the dateline and opening sentence: 'today issued a correction'
 
 
+P_BLOCK_END = re.compile(r"(?is)</(?:p|div|h[1-6]|td|th|tr|li|table|center)\s*>|<br\s*/?>")
+
+
+P_HEAD = re.compile(r"(?is)<(head|title|script|style)\b[^>]*>.*?</\1\s*>")
+# EDGAR's SGML header of one document of a submission, as an exhibit can be served with it (run 641, 2026-11-30):
+# <DOCUMENT> <TYPE>EX-99.1 <SEQUENCE>2 <FILENAME>a02earningspressreleaseq3.htm <DESCRIPTION>EX-99.1 <TEXT>
+# Each value is one line, so a header with no <TEXT> before untagged text never eats the text (red team, #449).
+P_SGML = re.compile(r"(?is)^\ufeff?\s*(?:<DOCUMENT>\s*)?(?=<TYPE>)"
+                    r"(?:<(TYPE|SEQUENCE|FILENAME|DESCRIPTION)>[^<\r\n]*(?:</\1>)?\s*)+(?:<TEXT>)?")
+
+
+def body_of(raw):
+    """The exhibit without EDGAR's document header (type, sequence, file name and description, which would read as
+    'EX-99.1 2 a02earningspressreleaseq3.htm EX-99.1' ahead of the headline) and without its <head>, <title>, scripts
+    and styles (a title such as 'Document' or the file name would otherwise open the text)."""
+    return P_HEAD.sub(" ", P_SGML.sub(" ", raw or "", count=1))
+
+
+def first_block(raw):
+    """The text of the exhibit's first block (paragraph, heading, cell or line) with a letter in it that is not only
+    an exhibit or press release label: where a release puts its headline on its own, with a subtitle and bullets
+    before the dateline. `raw` is the exhibit's body (body_of)."""
+    pos = 0
+    for m in list(P_BLOCK_END.finditer(raw or "")) + [None]:
+        chunk = raw[pos:m.start()] if m else (raw or "")[pos:]
+        pos = m.end() if m else pos
+        t = P_LEAD6.sub("", text_of(chunk)).strip()
+        if re.search(r"[A-Za-z]", t):
+            return t
+    return ""
+
+
+def reopen_6k(cache):
+    """On a RULES_6K change, 6-Ks read as not results are re-read; nothing else is touched (8-Ks, 6-K results, filings
+    covered by a newswire release, 6-Ks with no EX-99.1: finding the exhibit did not change). 6-Ks read as preliminary
+    are re-read too: a header's description ('PRESS RELEASE DATED ...') could have been read as the headline."""
+    if cache.get("rules_6k") == RULES_6K:
+        return
+    for ent in (cache.get("tickers") or {}).values():
+        for f in (ent.get("filings") or {}).values():
+            if f.get("form") == "6-K" and f.get("status") in ("not_results", "preliminary"):
+                for x in ("status", "seen", "period", "period_key", "where"):
+                    f.pop(x, None)
+    cache["rules_6k"] = RULES_6K
+
+
+def reopen_8k(cache):
+    """On a RULES_8K change, 8-Ks read as results with no period are marked to be re-read; nothing else is touched.
+    The status is kept until the re-read lands (red team 2026-11-30: build_earnings_pages' day-of-8-K rows need
+    no_period, so a run that hit its time budget before the re-read would have dropped six published periods)."""
+    if cache.get("rules_8k") == RULES_8K:
+        return
+    for ent in (cache.get("tickers") or {}).values():
+        for f in (ent.get("filings") or {}).values():
+            if f.get("form") == "8-K" and f.get("status") == "no_period":
+                f["reread"] = True
+    cache["rules_8k"] = RULES_8K
+
+
+def periodic(fl, acc, form, fdate, acc_et, rdate, cik, announced, wire=()):
+    """Keep a quarterly or annual report (Form 10-Q or 10-K) that EDGAR accepted on an announced report day, with
+    the period end EDGAR gives for it ('reportDate'); nothing is opened. 2026-11-30: Sarepta (Q3 2024, Q1 2025) and
+    Verastem (Q2 2025) put out no Item 2.02 8-K and no newswire release was read, but each filed its 10-Q after the
+    close on the announced day (SEC EDGAR via FMP: SRPT 10-Q accepted 2024-11-06 16:01 and 2025-05-06 16:01, VSTM
+    10-Q 2025-08-07 16:06). build_earnings_pages.periodic_rows decides whether one stands in. One with a newswire
+    results release within a day is not kept (the release is the record), so the cache holds only the gaps. Returns
+    True if kept."""
+    if not re.fullmatch(r"20\d\d-\d\d-\d\d", str(rdate or "")) or not acc_et or \
+            not near_announced(acc_et, announced, gap=0) or covered(acc_et, list(wire)):
+        fl.pop(acc, None)
+        return False
+    fl[acc] = {"form": form, "items": "", "filing_date": fdate, "accepted_et": acc_et, "report_date": str(rdate),
+               "url": doc_url(cik, acc, f"{acc}-index.htm"), "status": "periodic"}
+    return True
+
+
+LAST_SEEN = []   # what read_6k read last: kept on a 6-K read as not results, so a miss can be traced in the cache
+
+
 def read_6k(cik, acc, accepted):
     """(status, period, period key, where) for one 6-K: its EX-99.1 headline only."""
     idx = get(doc_url(cik, acc, f"{acc}-index.htm"))
     name = ex991_of_index(idx)
     if not name:
         return "no_item", None, None, "6-K"
-    rel = get(doc_url(cik, acc, name))
-    return status_6k(text_of(rel) if rel else "", accepted)
+    rel = body_of(get(doc_url(cik, acc, name)) or "")
+    text, block = text_of(rel), first_block(rel)
+    LAST_SEEN[:] = [{"exhibit": name, "text": text[:SEEN], "block": block[:SEEN]}]
+    return status_6k(text, accepted, block)
 
 
-def status_6k(text, accepted):
+
+def status_6k(text, accepted, block=""):
     """(status, period, period key, where) from a 6-K's EX-99.1 text: results only from a results headline naming one
-    fresh period, and never from an annual report, a 20-F, a correction, a restatement or an amendment."""
+    fresh period, and never from an annual report, a 20-F, a correction, a restatement or an amendment.
+
+    The headline is the opening words cut at the dateline. Where no dateline is within reach (a subtitle and bullets
+    come first), the headline is the exhibit's first block when that is no longer than a headline (200 characters),
+    holds no dateline itself (a body that opens 'BOSTON, October 24 -' is never read) and the text opens with it; the
+    rejection words are then read over the first 500 characters (subtitle, bullets and the dateline sentence)."""
     head, wider = headline_6k(text)
+    if not head and block and len(block) <= 200 and not P_DATELINE.search(block):
+        t = P_LEAD6.sub("", (text or "")[:500]).strip()
+        if t.startswith(block):
+            head, wider = block.strip(" ,;:"), t
     if not head or P_NOT6.search(wider):
         return "not_results", None, None, "6-K"
     r = exhibit_status(head, accepted)
     if r:
         return r + ("EX-99.1",)
+    # the headline cut at the dateline can run on into bullets (Cellectis Q2 2026: title, then 'Lasme-cel: Pivotal
+    # Phase 2 ...', then the dateline): when the exhibit opens with a first block shorter than that, holding no
+    # dateline, the block alone is read; the rejection words were already read over the wider text
+    if block and len(block) < len(head) and len(block) <= 200 and not P_DATELINE.search(block) and \
+            head.startswith(block.strip(" ,;:")):
+        r = exhibit_status(block.strip(" ,;:"), accepted)
+        if r:
+            return r + ("EX-99.1",)
     return "not_results", None, None, "6-K"
 
 
@@ -443,7 +596,7 @@ def main():
     if not os.environ.get("CI") and not os.environ.get("EARNINGS_SEC_LOCAL"):
         print("earnings 8-K: not in CI (sec.gov is reachable only from the rebuild); cache untouched")
         return 0
-    wire, names = newswire()
+    wire, names, announced = newswire(with_days=True)
     try:
         cmap = {str(v["ticker"]).upper(): int(v["cik_str"])
                 for v in json.load(io.open(TICKERS, encoding="utf-8")).values()}
@@ -468,14 +621,19 @@ def main():
     if cache.get("rules_version") != RULES_VERSION:
         for ent in (cache.get("tickers") or {}).values():
             for f in (ent.get("filings") or {}).values():
+                if f.get("form") in PERIODIC:
+                    continue                       # never opened: rewritten from the filing list, not re-read
                 if f.get("status") != "covered":
                     f.pop("status", None)          # re-open under the new rules
                 f.pop("accepted_et", None)         # times read under older rules are dropped, not kept
         cache["rules_version"] = RULES_VERSION
+    reopen_6k(cache)
+    reopen_8k(cache)
     tks = cache.setdefault("tickers", {})
     want = sorted(a.tickers.split(",")) if a.tickers else sorted(names)
     t0, docs, docs6, lists, fails = time.time(), 0, 0, 0, 0
-    stats = {"results": 0, "preliminary": 0, "no_period": 0, "not_results": 0, "no_item": 0, "covered": 0}
+    stats = {"results": 0, "preliminary": 0, "no_period": 0, "not_results": 0, "no_item": 0, "covered": 0,
+             "periodic": 0}
     for tk in want:
         if time.time() - t0 > a.budget_min * 60:
             print(f"earnings 8-K: time budget reached after {lists} filing lists; the rest next run")
@@ -501,28 +659,39 @@ def main():
         cols = ["accessionNumber", "form", "items", "filingDate", "acceptanceDateTime", "primaryDocument"]
         if not all(isinstance(rec.get(c), list) for c in cols):
             continue
+        rdates = rec.get("reportDate") if isinstance(rec.get("reportDate"), list) and \
+            len(rec["reportDate"]) == len(rec["accessionNumber"]) else [""] * len(rec["accessionNumber"])
         ent = tks.setdefault(tk, {"cik": cik, "filings": {}})
         ent["cik"] = cik
         fl = ent.setdefault("filings", {})
         tk6 = 0
-        for acc, form, items, fdate, acct, prim in zip(*(rec[c] for c in cols)):
+        for (acc, form, items, fdate, acct, prim), rdate in zip(zip(*(rec[c] for c in cols)), rdates):
+            if form in PERIODIC and str(fdate) >= FROM and ACC.match(str(acc)):
+                periodic(fl, acc, form, fdate, accepted_et(acct), rdate, cik, announced.get(tk), wire.get(tk, []))
+                continue
             if not (form == "6-K" or (form == "8-K" and "2.02" in str(items or ""))) or str(fdate) < FROM or \
                     not ACC.match(str(acc)):
                 continue
             f = fl.setdefault(acc, {})
             f.update({"form": form, "items": items, "filing_date": fdate, "accepted_et": accepted_et(acct),
                       "url": doc_url(cik, acc, f"{acc}-index.htm")})
-            if f.get("status") and f["status"] != "covered":
+            if f.get("status") and f["status"] != "covered" and not f.get("reread"):
                 continue
             if covered(f["accepted_et"] or fdate, wire.get(tk, [])):
                 f["status"] = "covered"
+                f.pop("seen", None)
+                f.pop("reread", None)
                 continue
-            f.pop("status", None)              # was covered by a newswire row that is gone: open it
-            # 6-Ks are many (share notices, AGM papers): at most a third of the openings and 8 a company a run,
-            # newest first (EDGAR's order), so every filer's latest quarters are read before anyone's old ones
+            if not f.get("reread"):
+                f.pop("status", None)          # was covered by a newswire row that is gone: open it
+            if form == "6-K" and not near_announced(f["accepted_et"] or fdate, announced.get(tk)):
+                continue                       # not on or just after an announced day: it could never count
+            # 6-Ks are many (share notices, AGM papers): only those on or just after an announced day are opened, at
+            # most a third of the openings and 8 a company a run, newest first (EDGAR's order)
             if docs >= a.max_docs or time.time() - t0 > a.budget_min * 60 or \
                     (form == "6-K" and (docs6 >= a.max_docs // 3 or tk6 >= 8)):
                 continue                       # opened on a later run
+            LAST_SEEN.clear()
             try:
                 st, p, k, where = (read_6k(cik, acc, f["accepted_et"]) if form == "6-K" else
                                    read_filing(cik, acc, prim, f["accepted_et"]))
@@ -533,6 +702,11 @@ def main():
             docs6 += form == "6-K"
             tk6 += form == "6-K"
             f.update({"status": st, "period": p, "period_key": k, "where": where})
+            f.pop("reread", None)
+            if form == "6-K" and st == "not_results" and LAST_SEEN:
+                f["seen"] = LAST_SEEN[0]       # the public exhibit's opening words, to trace a miss
+            else:
+                f.pop("seen", None)
             if docs % 25 == 0:
                 save(cache)                    # a step cut off by its timeout keeps what it opened
     for ent in tks.values():

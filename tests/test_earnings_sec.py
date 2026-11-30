@@ -80,6 +80,29 @@ PARSE = [
      "of fiscal 2026 ended December 31, 2025.", "2026-02-04 16:10", "no_period", None),   # fiscal: never from an 8-K
     ("On November 3, 2026, Roivant Sciences Ltd. issued a press release announcing its financial results for the "
      "second fiscal quarter ended September 30, 2026.", "2026-11-03 07:30", "no_period", None),
+    # a fiscal quarter whose ordinal matches the calendar quarter ending that day is that quarter (Incyte, 8-Ks
+    # 0000879169-24-000074 and -000042); a fiscal year off the calendar still gives no key (Replimune, March year end)
+    ("On April 30, 2024, Incyte Corporation issued a press release announcing its financial results for the first "
+     "fiscal quarter ended March 31, 2024.", "2024-04-30 07:10", "results", "2024Q1"),
+    ("On February 13, 2024, Incyte Corporation issued a press release announcing its financial results for the fourth "
+     "fiscal quarter and year ended December 31, 2023.", "2024-02-13 07:03", "results", "2023Q4+FY"),
+    ("On August 8, 2024, Replimune Group, Inc. issued a press release announcing its financial results for the first "
+     "fiscal quarter ended June 30, 2024.", "2024-08-08 08:00", "no_period", None),
+    ("On May 16, 2024, the Company issued a press release announcing its financial results for the fourth quarter and "
+     "fiscal year ended March 31, 2024.", "2024-05-16 08:08", "no_period", None),
+    ("On August 16, 2024, the Company issued a press release announcing its financial results for the fiscal "
+     "fourth quarter ended June 30, 2024.", "2024-08-16 08:08", "no_period", None),
+    ("On February 20, 2025, Glaukos Corporation issued a press release announcing its financial results for the "
+     "fourth quarter and fiscal year ended December 31, 2024.", "2025-02-20 16:10", "results", "2024Q4+FY"),
+    ("On February 20, 2025, the Company issued a press release announcing its financial results for the quarter and "
+     "fiscal year ended December 31, 2024.", "2025-02-20 16:10", "no_period", None),
+    # 'fiscal' before the ordinal or with none, and a fiscal-year label elsewhere in the sentence (a March year end)
+    ("On May 1, 2025, the Company issued a press release announcing its financial results for the fiscal quarter "
+     "ended March 31, 2025.", "2025-05-01 08:00", "no_period", None),
+    ("On May 1, 2025, the Company issued a press release announcing its financial results for the third quarter of "
+     "fiscal 2025, the quarter ended March 31, 2025.", "2025-05-01 08:00", "no_period", None),
+    ("On May 1, 2025, the Company issued a press release announcing its financial results for its fiscal first "
+     "quarter ended March 31, 2025.", "2025-05-01 08:00", "results", "2025Q1"),
     ("On January 12, 2026, the Company announced certain preliminary unaudited financial information for the fourth "
      "quarter and full year ended December 31, 2025, including net product revenue.", "2026-01-12 07:00",
      "preliminary", "2025Q4+FY"),
@@ -101,6 +124,21 @@ def parse_checks():
         got = S.classify(text, acc)
         if (got[0], got[2]) != (st, k):
             f.append(f"parse {text[:70]!r}: got {got[0]} {got[2]}, want {st} {k}")
+    cache = {"rules_8k": 0, "tickers": {"X": {"filings": {
+        "a": {"form": "8-K", "status": "no_period", "period": "first fiscal quarter ended March 31, 2024", "where": "8-K"},
+        "b": {"form": "8-K", "status": "results", "period_key": "2024Q2"},
+        "c": {"form": "6-K", "status": "no_period"}, "d": {"form": "8-K", "status": "not_results"}}}}}
+    S.reopen_8k(cache)
+    fl = cache["tickers"]["X"]["filings"]
+    if fl["a"].get("status") != "no_period" or not fl["a"].get("reread") or fl["b"].get("reread") or \
+            fl["b"].get("status") != "results" or fl["c"].get("reread") or fl["d"].get("reread") or \
+            fl["c"].get("status") != "no_period" or fl["d"].get("status") != "not_results" or \
+            cache.get("rules_8k") != S.RULES_8K:
+        f.append(f"reopen_8k: only 8-Ks read with no period are marked, keeping their status: {fl}")
+    fl["a"].pop("reread")
+    S.reopen_8k(cache)
+    if fl["a"].get("reread"):
+        f.append("reopen_8k marked again under the same RULES_8K")
     seg = S.item_202(S.text_of(f"<html><body><p>{BODY}</p></body></html>"))
     if "third quarter ended September 30, 2026" not in seg or "Exhibits 99.1" in seg:
         f.append(f"item_202 did not cut the Item 2.02 paragraph: {seg[:120]!r}")
@@ -280,6 +318,123 @@ def six_k_checks():
         st, _, k, where = S.status_6k(text, acc_et)
         if (st == "results" and k) != (want or False) or (want and (k != want or where != "EX-99.1")):
             f.append(f"6-K: {text[:60]!r} read as {st} {k}, want {want}")
+    # 2026-11-30: argenx's Q3 2026 release puts its title in its own block, then a subtitle and bullets, and the
+    # dateline only after them; the title is read from the first block, under every other rule
+    SUB = (" Global VYVGART net product sales of $1.7 billion in the third quarter, up 54% year over year, with new "
+           "patients across indications and more launches ahead in the coming year as planned and more words here "
+           "Amsterdam, the Netherlands - argenx SE today announced")
+    T26 = "argenx Reports Third Quarter 2026 Financial Results and Provides Business Update"
+    BLOCKS = [
+        (T26 + SUB, T26, "2026-10-22 08:20", "2026Q3"),
+        ("Exhibit 99.1 " + T26 + SUB, T26, "2026-10-22 08:20", "2026Q3"),
+        (T26 + SUB, "", "2026-10-22 08:20", None),                                   # no block: nothing read
+        ("Valneva SE " + T26 + SUB, "Valneva SE", "2026-10-22 08:20", None),         # a letterhead block
+        ("Lead text " + T26 + SUB, T26, "2026-10-22 08:20", None),                   # the block is not where it opens
+        ((T26 + " ") * 3 + SUB, (T26 + " ") * 3, "2026-10-22 08:20", None),          # longer than a headline
+        ("Pharming Group publishes 2025 Annual Report" + SUB, "Pharming Group publishes 2025 Annual Report",
+         "2026-04-03 08:00", None),
+        (T26 + " This release corrects the release of October 22" + SUB, T26, "2026-10-23 08:00", None),
+        # red team 2: a correction said in the dateline sentence, past the subtitle; a block that is a dateline
+        (T26 + SUB + " a correction of its release of October 22", T26, "2026-10-23 08:00", None),
+        ("BOSTON, October 24, 2026 - X Reports Third Quarter 2026 Financial Results" + SUB,
+         "BOSTON, October 24, 2026 - X Reports Third Quarter 2026 Financial Results", "2026-10-24 08:00", None),
+    ]
+    for text, block, acc_et, want in BLOCKS:
+        st, _, k, where = S.status_6k(S.text_of(text), acc_et, block)
+        if (st == "results" and k) != (want or False) or (want and (k != want or where != "EX-99.1")):
+            f.append(f"6-K block: {text[:50]!r} / {block[:30]!r} read as {st} {k}, want {want}")
+    html_ex = ("<html><head><title>a02</title></head><body><p><img src='logo.jpg' alt='argenx'></p>"
+               "<p style='x'><b>EX-99.1</b></p><p><b>" + T26 + "</b></p><p><i>Global VYVGART</i> net sales</p>")
+    body = S.body_of(html_ex)
+    if S.first_block(body) != T26:
+        f.append(f"6-K: first block read as {S.first_block(body)!r}")
+    # end to end as read_6k reads an exhibit: the <title> must not open the text (red team 2026-11-30)
+    full = html_ex + "<p>" + SUB + "</p></body></html>"
+    st, _, k, _ = S.status_6k(S.text_of(S.body_of(full)), "2026-10-22 08:20", S.first_block(S.body_of(full)))
+    if (st, k) != ("results", "2026Q3"):
+        f.append(f"6-K: argenx-shaped exhibit end to end read as {st} {k}")
+    # run 641 (2026-11-30): the exhibit as EDGAR served it opened with its SGML document header, read as
+    # "EX-99.1 2 a02earningspressreleaseq3.htm EX-99.1 argenx Reports ..."; without the header it reads as results
+    sgml = ("<DOCUMENT>\n<TYPE>EX-99.1\n<SEQUENCE>2\n<FILENAME>a02earningspressreleaseq3.htm\n<DESCRIPTION>EX-99.1\n"
+            "<TEXT>\n")
+    for hdr in (sgml, sgml.replace("<DOCUMENT>\n", ""), "<TYPE>EX-99.1</TYPE><SEQUENCE>2</SEQUENCE><TEXT>"):
+        raw = hdr + ("<html><body><p><img src='logo.jpg' alt=''></p><p><b>" + T26 + "</b></p><p>" + SUB +
+                     "</p></body></html>\n</TEXT>")
+        b = S.body_of(raw)
+        st, _, k, _ = S.status_6k(S.text_of(b), "2026-10-22 08:20", S.first_block(b))
+        if (st, k) != ("results", "2026Q3") or S.text_of(b).startswith(("EX-99", "2 ")):
+            f.append(f"6-K: an exhibit opening with EDGAR's header {hdr[:30]!r} read as {st} {k}: {S.text_of(b)[:60]!r}")
+    # PolyPid's header carries the whole headline in its description; read without it, the release's own words count
+    pyp = ('<TYPE>EX-99.1\n<SEQUENCE>2\n<FILENAME>ea021138101ex99-1_polypid.htm\n<DESCRIPTION>PRESS RELEASE ISSUED BY '
+           'POLYPID LTD. ON AUGUST 14, 2024, TITLED "POLYPID PROVIDES CORPORATE UPDATE AND REPORTS SECOND QUARTER 2024 '
+           'FINANCIAL RESULTS."\n<TEXT>\n<html><body><p>Exhibit 99.1</p><p>PolyPid Provides Corporate Update and Reports '
+           'Second Quarter 2024 Financial Results</p><p>PETACH TIKVA, Israel, August 14, 2024 (GLOBE NEWSWIRE) -- '
+           'PolyPid Ltd. (Nasdaq: PYPD) today announced</p></body></html>')
+    b = S.body_of(pyp)
+    st, _, k, _ = S.status_6k(S.text_of(b), "2024-08-14 07:05", S.first_block(b))
+    if (st, k) != ("results", "2024Q2") or "ISSUED BY" in S.text_of(b):
+        f.append(f"6-K: PolyPid-shaped exhibit read as {st} {k}")
+    # Cellectis Q2 2026 as traced: the title, then bullets, then the dateline within reach of the headline cut
+    cl = "Cellectis Reports Financial Results for the Second Quarter 2026"
+    b = S.body_of("<TYPE>EX-99.1\n<SEQUENCE>2\n<FILENAME>exh_991.htm\n<DESCRIPTION>PRESS RELEASE\n<TEXT>\n<html><body>"
+                  "<p>EXHIBIT 99.1</p><p><b>" + cl + "</b></p><ul><li>Lasme-cel: Pivotal Phase 2 in r/r B-ALL "
+                  "(BALLI-01)</li><li>FDA RMAT designation received for lasme-cel</li></ul><p>NEW YORK, August 6, 2026 - "
+                  "Cellectis (Nasdaq: CLLS) today reported</p></body></html>")
+    st, _, k, _ = S.status_6k(S.text_of(b), "2026-08-06 16:35", S.first_block(b))
+    if (st, k) != ("results", "2026Q2"):
+        f.append(f"6-K: Cellectis-shaped exhibit read as {st} {k}")
+    # the block alone is read only as a results headline: a buyback or licensing title stays not results
+    for t in ("BioNTech Announces New ADS Repurchase Program", "Alvotech Announces Licensing Agreement with Lotus"):
+        st = S.status_6k(S.text_of("<p>" + t + "</p><ul><li>Q2 2026 results</li></ul><p>MAINZ, Germany, May 7, 2026 "
+                                   "(GLOBE NEWSWIRE) -- x</p>"), "2026-05-07 08:20", t)[0]
+        if st == "results":
+            f.append(f"6-K: {t!r} read as results")
+    # a header with no <TEXT> before untagged text keeps the text; a byte-order mark before the header is stripped too
+    if S.text_of(S.body_of("<TYPE>EX-99.1\n<FILENAME>ex99.txt\n" + T26 + "\nmore")) != T26 + " more":
+        f.append("6-K: an untagged release after a header with no <TEXT> was cut")
+    if S.text_of(S.body_of("\ufeff<TYPE>EX-99.1\n<SEQUENCE>2\n<TEXT><p>" + T26 + "</p>")) != T26:
+        f.append("6-K: a header after a byte-order mark was kept")
+    # a body that only mentions the header words later is not cut
+    if "<TYPE>" not in S.body_of("<html><p>x</p><pre><TYPE>EX-99.1</pre></html>"):
+        f.append("6-K: a header-like tag inside the body was cut")
+    if S.first_block("<p> - </p><p>|</p><div>" + T26 + "</div>") != T26:
+        f.append("6-K: a separator line was taken as the first block")
+    # a 6-K rules change re-reads only 6-Ks read as not results
+    cache = {"rules_6k": 1, "tickers": {"ZZZ": {"filings": {
+        "a": {"form": "6-K", "status": "not_results", "seen": {"text": "old"}}, "b": {"form": "6-K", "status": "results"},
+        "c": {"form": "8-K", "status": "not_results"}, "d": {"form": "6-K", "status": "covered"},
+        "e": {"form": "6-K", "status": "no_item"},
+        "g": {"form": "6-K", "status": "preliminary", "period": "Q2 2025", "period_key": "2025Q2", "where": "EX-99.1"}}}}}
+    S.reopen_6k(cache)
+    got = {k: v.get("status") for k, v in cache["tickers"]["ZZZ"]["filings"].items()}
+    if "seen" in cache["tickers"]["ZZZ"]["filings"]["a"] or set(cache["tickers"]["ZZZ"]["filings"]["g"]) != {"form"}:
+        f.append("6-K: a re-opened 6-K kept what the old read saw")
+    if got != {"a": None, "b": "results", "c": "not_results", "d": "covered", "e": "no_item", "g": None} or \
+            cache["rules_6k"] != S.RULES_6K:
+        f.append(f"6-K: rules change re-opened {got}")
+    # read_6k keeps what it read (the exhibit's name, opening text and first block), so a 6-K read as not results
+    # can be traced in the cache
+    idx = ('<table><tr><td>2</td><td>EX-99.1</td><td><a href="/Archives/edgar/data/1/000000000126000001/'
+           'ex.htm">ex.htm</a></td><td>EX-99.1</td></tr></table>')
+    pages = {"index": idx, "ex.htm": "<head><title>Document</title></head><div>Notice of General Meeting</div><p>"
+             + "x " * 400 + "</p>"}
+    real_get = S.get
+    S.get = lambda u: pages["index"] if u.endswith("-index.htm") else pages["ex.htm"]
+    try:
+        S.LAST_SEEN.clear()
+        st = S.read_6k("1", "0000000001-26-000001", "2026-10-22 08:20")[0]
+    finally:
+        S.get = real_get
+    seen = S.LAST_SEEN[0] if S.LAST_SEEN else {}
+    if st != "not_results" or seen.get("exhibit") != "ex.htm" or seen.get("block") != "Notice of General Meeting" \
+            or not seen.get("text", "").startswith("Notice of General Meeting") or len(seen["text"]) > S.SEEN:
+        f.append(f"6-K: read_6k kept {seen} ({st})")
+    # only 6-Ks on or up to three days after an announced day are opened
+    for day, want in (("2026-10-22", True), ("2026-10-25", True), ("2026-10-26", False), ("2026-10-21", False)):
+        if S.near_announced(day, ["2026-10-22"]) != want:
+            f.append(f"6-K: near_announced({day}) is not {want}")
+    if S.near_announced("2026-10-22", None) or S.near_announced("bad", ["2026-10-22"]):
+        f.append("6-K: near_announced true with no announced day or a bad date")
     # the time self-check: a 6-K six hours after the European release must not move the median
     wire = {"ZZZ": [("2025-10-30 02:00", "2025Q3")], "YYY": [("2025-10-29 16:05", "2025Q3")]}
     six = {"tickers": {"ZZZ": {"filings": {"a": {"form": "6-K", "accepted_et": "2025-10-30 08:04"}}},
@@ -383,6 +538,90 @@ def day_of_checks():
     return f
 
 
+def P10(acc, form, a, end):
+    return {acc: {"form": form, "items": "", "accepted_et": a, "filing_date": a[:10], "report_date": end,
+                  "status": "periodic", "url": f"https://www.sec.gov/Archives/edgar/data/1/{acc}-index.htm"}}
+
+
+def periodic_checks():
+    """A 10-Q or 10-K stands in for a missing results release only when EDGAR accepted it on the day the company had
+    announced, for that period's last day, and nothing else covers the period (2026-11-30: Sarepta, Verastem)."""
+    f = []
+    S_ = lambda d, k="2026Q3": R("schedule", "2026-10-20 08:00", k, report_date=d)   # noqa: E731
+    on, q3 = "2026-11-05 16:05", "2026-09-30"
+    wire = {"tickers": {t: {"name": f"{t[0]} Inc.", "releases": [S_("2026-11-05")]} for t in
+                        ("PAA", "PBB", "PCC", "PDD", "PEE", "PFF", "PGG", "PII")}}
+    wire["tickers"]["PHH"] = {"name": "H Inc.", "releases": [S_("2026-11-05"), R("results", "2026-11-05 16:00", "2026Q3")]}
+    wire["tickers"]["PJJ"] = {"name": "J Inc.", "releases": [S_("2027-02-25", "2026Q4+FY")]}
+    wire["tickers"]["PKK"] = {"name": "K Inc.", "releases": [S_("2026-11-05", "FY2027Q1")]}
+    wire["tickers"]["PLL"] = {"name": "L Inc.", "releases": [S_("2026-11-05", "2026H1")]}
+    wire["tickers"]["PMM"] = {"name": "M Inc.", "releases": [S_("2026-11-05"), R("results", "2026-11-05 07:00", "")]}
+    wire["tickers"]["PNN"] = {"name": "N Inc.", "releases": [S_("2026-11-05")]}
+    sec = {"check": {"n": 40, "median_min": 7.0, "dated": 200, "dated_bad": 0}, "tickers": {
+        "PAA": {"filings": P10("0000000021-26-000001", "10-Q", on, q3)},                        # used
+        "PBB": {"filings": P10("0000000022-26-000001", "10-Q", "2026-11-06 08:00", q3)},        # the next day
+        "PCC": {"filings": P10("0000000023-26-000001", "10-Q", on, "2026-06-30")},              # another period
+        "PDD": {"filings": P10("0000000024-26-000001", "10-K", on, q3)},                        # annual for a quarter
+        "PEE": {"filings": {**P10("0000000025-26-000001", "10-Q", on, q3),                      # an 8-K that day too
+                            **F("0000000025-26-000002", "no_period", None, "2026-11-05 16:01")}},
+        "PFF": {"filings": {**P10("0000000026-26-000001", "10-Q", on, q3),                      # two reports
+                            **P10("0000000026-26-000002", "10-Q", "2026-11-05 17:00", q3)}},
+        "PGG": {"filings": {"0000000027-26-000001": dict(P10("x", "10-Q", on, q3)["x"],         # not EDGAR
+                                                          url="https://example.com/x")}},
+        "PHH": {"filings": P10("0000000028-26-000001", "10-Q", on, q3)},                        # newswire has it
+        "PII": {"filings": {"0000000029-26-000001": dict(P10("x", "10-Q", on, q3)["x"],         # not kept as periodic
+                                                          status="covered")}},
+        "PJJ": {"filings": P10("0000000030-26-000001", "10-K", "2027-02-25 16:10", "2026-12-31")},  # used: a year
+        "PKK": {"filings": P10("0000000031-26-000001", "10-Q", on, q3)},                        # fiscal period
+        "PLL": {"filings": P10("0000000032-26-000001", "10-Q", on, q3)},                        # H1 ends in June, not Sep
+        "PMM": {"filings": P10("0000000033-26-000001", "10-Q", on, q3)},                        # unkeyed release that day
+        "PNN": {"filings": {"0000000034-26-000001": dict(P10("x", "10-K", on, q3)["x"]),        # a June-year 10-K
+                            "0000000034-26-000002": dict(P10("x", "10-Q/A", on, q3)["x"])}},    # an amendment
+    }}
+    d = tempfile.mkdtemp()
+    wp, sp = os.path.join(d, "w.json"), os.path.join(d, "s.json")
+    json.dump(wire, io.open(wp, "w", encoding="utf-8"))
+    json.dump(sec, io.open(sp, "w", encoding="utf-8"))
+    _, T = B.load(wp, sp)
+    for tk, k, form in (("PAA", "2026Q3", "10-Q"), ("PJJ", "2026Q4", "10-K")):
+        g = [r for r in T[tk]["rel"] if B.is_8k(r)]
+        if len(g) != 1 or B.norm_key(g[0]["period_key"]) != k or B.form_of(g[0]) != form or not g[0].get("day_of"):
+            f.append(f"{tk}: the {form} on the announced day was not filed as {k} results ({g})")
+        elif B.status_of(T[tk]["P"][k], B.d_of("2027-03-20"))[1] != "reported":
+            f.append(f"{tk}: the announced day still reads as passed")
+        elif f"({form} filed; accepted by EDGAR" not in B.res_time(g[0]) or "filed with the SEC" not in B.sent_as(g[0]):
+            f.append(f"{tk}: the page does not mark the row as a {form} filing")
+    pee = [r for r in T["PEE"]["rel"] if B.is_8k(r)]
+    if T["PJJ"]["P"]["2026Q4"]["results"]["period_key"] != "2026Q4+FY":
+        f.append("PJJ: the 10-K row did not keep the announcement's own wording of the period")
+    # a row filed for an announced day never stands where no announcement was read
+    p0 = B.periods([dict(T["PAA"]["P"]["2026Q3"]["results"])])
+    if any(p["results"] for p in p0.values()):
+        f.append("a 10-Q row for an announced day stood with no announcement read")
+    if [B.form_of(r) for r in pee] != ["8-K"]:
+        f.append(f"PEE: an Item 2.02 8-K that day should stand in, not the 10-Q ({[B.form_of(r) for r in pee]})")
+    for tk, why in (("PBB", "a day late"), ("PCC", "it is for another period"), ("PDD", "an annual report for a quarter"),
+                    ("PFF", "two reports that day"), ("PGG", "the link is not EDGAR"), ("PHH", "the newswire release exists"),
+                    ("PII", "it was not kept as a periodic report"), ("PKK", "a fiscal period"),
+                    ("PLL", "the first half ends on June 30, not on the 10-Q's September 30"), ("PMM", "a newswire release went out that day"),
+                    ("PNN", "an annual report for a quarter, and an amendment")):
+        if any(B.form_of(r) in S.PERIODIC for r in T.get(tk, {}).get("rel", [])):
+            f.append(f"{tk}: a 10-Q or 10-K was used though {why}")
+    # the fetcher keeps a report only on an announced day, with EDGAR's period end, and drops one it kept before
+    fl = {}
+    S.periodic(fl, "0000000021-26-000009", "10-Q", "2026-11-05", on, q3, 1, ["2026-11-05"])
+    S.periodic(fl, "0000000021-26-000010", "10-Q", "2026-11-06", "2026-11-06 08:00", q3, 1, ["2026-11-05"])
+    S.periodic(fl, "0000000021-26-000011", "10-Q", "2026-11-05", on, "", 1, ["2026-11-05"])
+    S.periodic(fl, "0000000021-26-000012", "10-Q", "2026-11-05", on, q3, 1, ["2026-11-05"], [("2026-11-05 16:00", "")])
+    if sorted(fl) != ["0000000021-26-000009"] or fl["0000000021-26-000009"]["status"] != "periodic":
+        f.append(f"fetch: periodic() kept {sorted(fl)}, want only the report accepted on the announced day with no "
+                 "newswire results release")
+    S.periodic(fl, "0000000021-26-000009", "10-Q", "2026-11-05", on, q3, 1, [])
+    if fl:
+        f.append("fetch: a report kept earlier stayed after its announced day went away")
+    return f
+
+
 def cache_checks():
     f = []
     if not os.path.isfile(S.CACHE):
@@ -393,8 +632,11 @@ def cache_checks():
         for acc, x in (ent.get("filings") or {}).items():
             n += 1
             if not S.ACC.match(acc) or not (x.get("form") == "6-K" or
-                                            (x.get("form") == "8-K" and "2.02" in str(x.get("items")))):
-                f.append(f"{tk} {acc}: not an 8-K with Item 2.02 or a 6-K")
+                                            (x.get("form") == "8-K" and "2.02" in str(x.get("items"))) or
+                                            (x.get("form") in S.PERIODIC and x.get("status") == "periodic")):
+                f.append(f"{tk} {acc}: not an 8-K with Item 2.02, a 6-K, or a kept 10-Q or 10-K")
+            if x.get("form") in S.PERIODIC and not re.fullmatch(r"20\d\d-\d\d-\d\d", str(x.get("report_date") or "")):
+                f.append(f"{tk} {acc}: {x.get('form')} kept without EDGAR's period end")
             if x.get("form") == "6-K" and x.get("status") == "results" and x.get("where") != "EX-99.1":
                 f.append(f"{tk} {acc}: 6-K results not read from its EX-99.1 headline")
             if not str(x.get("url", "")).startswith("https://www.sec.gov/Archives/edgar/data/"):
@@ -436,7 +678,8 @@ def cik_extra_checks():
 
 def main():
     plant = os.environ.get("PLANT") == "1"
-    fails = parse_checks() + build_checks(plant) + day_of_checks() + six_k_checks() + cik_extra_checks()
+    fails = parse_checks() + build_checks(plant) + day_of_checks() + six_k_checks() + periodic_checks() + \
+        cik_extra_checks()
     cf, note = cache_checks()
     fails += cf
     if fails:

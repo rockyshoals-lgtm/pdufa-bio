@@ -2932,6 +2932,11 @@
    "permanent": true
   },
   {
+   "source": "/ticker/QUIT",
+   "destination": "/ticker/ACHV",
+   "permanent": true
+  },
+  {
    "source": "/drug/aceclidine-ophthalmic-solution",
    "destination": "/drug/vizz",
    "permanent": true
@@ -4317,6 +4322,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/nuv-1511",
+   "destination": "/ticker/NUVB",
+   "permanent": true
+  },
+  {
    "source": "/drug/pi-2620",
    "destination": "/ticker/LNTH",
    "permanent": true
@@ -4444,11 +4454,6 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
-   "permanent": true
-  },
-  {
-   "source": "/ticker/QUIT",
-   "destination": "/ticker/ACHV",
    "permanent": true
   }
  ],

@@ -3,7 +3,8 @@
 records.
 
 2026-11-26 (David: "add ... Device pdufas and releases ... increase the moat"). Reads _fda_devices.json (written by
-fetch_fda_devices.py from openFDA's device endpoints) and writes:
+fetch_fda_devices.py from openFDA's device endpoints) and _fda_hde.json (fetch_fda_hde.py, the FDA's listing of HDE
+approvals, rows from the same first year) and writes:
 
   pdufa_site_src/devices/decisions/index.html          hub: counts and review days by year, latest decisions, key
   pdufa_site_src/devices/decisions/<YEAR>/index.html   every decision of that year
@@ -42,6 +43,8 @@ from build_crl_companies import BASE, page  # noqa: E402
 from build_crl_facts import esc, pretty  # noqa: E402
 
 CACHE = os.path.join(HERE, "_fda_devices.json")
+HDE_CACHE = os.path.join(HERE, "_fda_hde.json")    # fetch_fda_hde.py: the FDA's listing of HDE approvals
+HDE_LISTING = "https://www.fda.gov/medical-devices/hde-approvals/listing-cdrh-humanitarian-device-exemptions"
 SITE = os.path.join(HERE, "pdufa_site_src")
 RECENT = 50
 TICKER_OK = re.compile(r"^(?!NONE$)[A-Z]{1,5}(?:[.-][A-Z])?$")   # not the SEC list's placeholders ('NONE.')
@@ -56,8 +59,11 @@ DECISION = {
 }
 SHOWN_CODES = {"PMA": {"APPR", "APWD", "APRL", "APCB"}, "PMA panel-track supplement": {"APPR", "APWD", "APRL", "APCB"},
                "De Novo": {"DENG"}}
-PATHWAYS = ["PMA", "PMA panel-track supplement", "De Novo"]
-PATH_LABEL = {"PMA": "PMA original", "PMA panel-track supplement": "PMA panel-track supplement", "De Novo": "De Novo"}
+PATHWAYS = ["PMA", "PMA panel-track supplement", "De Novo", "HDE"]
+PATH_LABEL = {"PMA": "PMA original", "PMA panel-track supplement": "PMA panel-track supplement", "De Novo": "De Novo",
+              "HDE": "HDE (humanitarian device exemption)"}
+# HDE rows come only from the FDA's HDE approvals listing (_fda_hde.json), never from an openFDA code: every row of
+# that listing is an approval, so it is shown as "Approved". SHOWN_CODES holds no HDE code on purpose.
 
 COLUMNS = ["decision_date", "pathway", "fda_number", "trade_name", "applicant", "ticker", "decision_code",
            "decision", "date_received", "review_days", "product_code", "advisory_committee", "supplement_reason",
@@ -84,7 +90,27 @@ def review_days(r):
     return (b - a).days if a and b and a <= b else None
 
 
-def load(path):
+P_HDE_ID = re.compile(r"^H\d{6}$")
+
+
+def hde_rows(path, since):
+    """(cache, rows) from the FDA's HDE approvals listing, approvals dated `since` or later (the PMA and De Novo
+    pull's first year, so every page covers the same years for every pathway). ({}, []) when there is no cache."""
+    if not path or not os.path.isfile(path):
+        return {}, []
+    h = json.load(io.open(path, encoding="utf-8"))
+    out = []
+    for r in h.get("rows") or []:
+        if not isinstance(r, dict) or r.get("pathway") != "HDE" or not P_HDE_ID.match(str(r.get("id") or "")):
+            continue
+        d = d_of(r.get("decision_date"))
+        if not d or (since and d.year < since):
+            continue
+        out.append(dict(r, decision_code="APPR", date_received=None, source="hde_listing"))
+    return h, out
+
+
+def load(path, hde=HDE_CACHE):
     c = json.load(io.open(path, encoding="utf-8"))
     rows, seen = [], set()
     for r in c.get("rows") or []:
@@ -97,6 +123,13 @@ def load(path):
             continue
         seen.add(r["id"])
         rows.append(r)
+    since = int(c.get("since") or 0) or (min(int(r["decision_date"][:4]) for r in rows) if rows else 0)
+    h, hrows = hde_rows(hde, since)
+    for r in hrows:
+        if ok_url(r.get("fda_url")) and r["id"] not in seen:
+            seen.add(r["id"])
+            rows.append(r)
+    c = dict(c, hde_listing={k: h.get(k) for k in ("fetched", "content_current_as_of")} if h else None)
     rows.sort(key=lambda r: (r["decision_date"], r["id"]), reverse=True)
     return c, rows
 
@@ -150,14 +183,42 @@ KEY = ('<h2>How to read the decision column</h2><p class="sub">PMA decisions use
        'reference does not define (APCB) is printed with that note. The FDA\'s De Novo record pages print DENG as "Decision granted". Review days are '
        'calendar days from the date the FDA records the submission as received to its decision date; for a '
        'supplement they count from the supplement\'s own receipt.</p>')
+KEY_HDE = ('<p class="sub">An HDE (humanitarian device exemption) is the FDA\'s approval pathway for devices for rare '
+           f'conditions. HDE rows come from the FDA\'s <a href="{HDE_LISTING}" rel="noopener nofollow">listing of HDE '
+           'approvals</a>, which gives the approval date and the company as the listing names it, but no received '
+           'date, so HDE rows have no review days. The FDA record page may name a later holder and shows any later '
+           'status.</p>')
+
+
+def has_hde(rows):
+    """HDE wording appears only where HDE rows are listed (no '0 HDE approvals' when the HDE cache is missing)."""
+    return any(r["pathway"] == "HDE" for r in rows)
+
+
+def key(rows):
+    return KEY + (KEY_HDE if has_hde(rows) else "")
+
+
+def counts_text(cnt, hde, sep=","):
+    """'a PMA original approvals, b PMA panel-track supplement approvals[,] c De Novo grants[ and d HDE approvals]'."""
+    f = (lambda n: f"{n:,}") if sep == "," else str
+    t = f'{f(cnt["PMA"])} PMA original approvals, {f(cnt["PMA panel-track supplement"])} PMA panel-track supplement ' \
+        'approvals'
+    return t + (f', {f(cnt["De Novo"])} De Novo grants and {f(cnt["HDE"])} HDE approvals' if hde
+                else f' and {f(cnt["De Novo"])} De Novo grants')
 
 
 def source_para(c):
     basis = esc(str(c.get("ticker_basis") or ""))
     f = fetched_day(c)
+    h = c.get("hde_listing") or {}
+    hf, cur = fetched_day(h) if h.get("fetched") else "", d_of(h.get("content_current_as_of"))
+    hde = (f' and the FDA\'s <a href="{HDE_LISTING}" rel="noopener nofollow">listing of HDE approvals</a>'
+           + (f' (content current as of {esc(pretty(cur))}' if cur else '') + (f', read {esc(hf)}' if hf else '')
+           + (')' if cur else '')) if h else ''
     return (f'<p class="sub">Source: the FDA\'s device databases through openFDA (PMA and De Novo records)'
-            + (f', read {esc(f)}' if f else '') + '. Each row links to its FDA record. 510(k) clearances are not '
-            f'listed. Tickers: {basis}. Facts only; not investment advice.</p>')
+            + (f', read {esc(f)},' if f and h else f', read {esc(f)}' if f else '') + hde + '. Each row links to its FDA record. 510(k) clearances are '
+            f'not listed. Tickers: {basis}. Facts only; not investment advice.</p>')
 
 
 def write(path, text):
@@ -204,24 +265,27 @@ def hub(c, rows, tickers, years):
     cnt = collections.Counter(r["pathway"] for r in rows)
     first, last = rows[-1]["decision_date"][:4], rows[0]["decision_date"]
     title = "FDA Device Approvals and De Novo Grants Since 2010 | pdufa.bio"
-    desc = ("FDA PMA device approvals, panel-track supplements and De Novo grants since 2010 as openFDA lists them: "
-            "dates, applicants, review days, FDA links.")
+    hde = has_hde(rows)
+    desc = (("FDA device approvals since 2010: PMA originals, panel-track supplements, De Novo grants and HDEs, with "
+             "dates, applicants, review days, FDA links.") if hde else
+            ("FDA PMA device approvals, panel-track supplements and De Novo grants since 2010 as openFDA lists them: "
+             "dates, applicants, review days, FDA links."))
     B = ['<h1>FDA device approvals and De Novo grants</h1>',
-         f'<p class="sub" data-dev="lede">openFDA\'s PMA and 510(k) files list {n:,} device approvals and grants '
-         f'from {first} through {esc(pretty(d_of(last)))}: {cnt["PMA"]:,} PMA original approvals, {cnt["PMA panel-track supplement"]:,} '
-         f'PMA panel-track supplement approvals and {cnt["De Novo"]:,} De Novo grants. Each row links to the FDA '
-         f'record it comes from.</p>',
+         f'<p class="sub" data-dev="lede">The FDA\'s device records list {n:,} device approvals and grants '
+         f'from {first} through {esc(pretty(d_of(last)))}: {counts_text(cnt, hde)}. Each row links to the FDA record '
+         f'it comes from.</p>',
          source_para(c),
          '<h2>By year</h2><p class="sub">Decisions by the year of the FDA decision date, and the median review days '
          '(received to decision) for PMA originals and De Novo grants.</p>',
          '<table><tr><th>Year</th><th>PMA originals</th><th>Panel-track supplements</th><th>De Novo grants</th>'
-         '<th>Total</th><th>Median review days, PMA originals</th><th>Median review days, De Novo</th></tr>']
+         + ('<th>HDE approvals</th>' if hde else '') + '<th>Total</th><th>Median review days, PMA originals</th><th>Median review days, De Novo</th></tr>']
     ys = year_stats(rows)
     for y in years:
         s = ys[y]
         tot = sum(len(v) for v in s.values())
         B.append(f'<tr data-dev-year="{y}"><td><a href="/devices/decisions/{y}">{y}</a></td><td>{len(s["PMA"])}</td>'
-                 f'<td>{len(s["PMA panel-track supplement"])}</td><td>{len(s["De Novo"])}</td><td>{tot}</td>'
+                 f'<td>{len(s["PMA panel-track supplement"])}</td><td>{len(s["De Novo"])}</td>'
+                 + (f'<td>{len(s["HDE"])}</td>' if hde else '') + f'<td>{tot}</td>'
                  f'<td>{fmt_med(med(s["PMA"]))}</td><td>{fmt_med(med(s["De Novo"]))}</td></tr>')
     B.append('</table>')
     if years and years[0] == str(eastern_year()):
@@ -239,7 +303,7 @@ def hub(c, rows, tickers, years):
             (f'<a href="/ticker/{esc(t)}">{esc(t)}</a>' if t in tickers else esc(t)) + f" {k}"
             for t, k in sorted(tk.items(), key=lambda x: (-x[1], x[0]))))
         B.append('</p>')
-    B += [KEY,
+    B += [key(rows),
           '<h2>Download</h2><p><a href="/devices/decisions/data/device-decisions.csv">device-decisions.csv</a>: every '
           'row on these pages, with the FDA number, dates, product code, panel and the FDA record link (CC BY 4.0, '
           'credit pdufa.bio).</p>',
@@ -249,30 +313,32 @@ def hub(c, rows, tickers, years):
           "description": desc, "url": f"{BASE}/devices/decisions",
           "license": "https://creativecommons.org/licenses/by/4.0/",
           "creator": {"@type": "Organization", "name": "pdufa.bio"},
-          "isBasedOn": "https://open.fda.gov/apis/device/",
+          "isBasedOn": ["https://open.fda.gov/apis/device/"] + ([HDE_LISTING] if hde else []),
           "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv",
                             "contentUrl": f"{BASE}/devices/decisions/data/device-decisions.csv"}]}
     B.append(f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
     return page(title, desc, "/devices/decisions", B)
 
 
-def year_page(c, y, yrows, tickers, years):
+def year_page(c, y, yrows, tickers, years, all_rows=None):
+    """`all_rows` (every listed row) decides whether HDE is named, so every year page names the same pathways."""
     cnt = collections.Counter(r["pathway"] for r in yrows)
+    hde = has_hde(all_rows if all_rows is not None else yrows)
     title = f"FDA Device Approvals and De Novo Grants in {y} | pdufa.bio"
-    desc = (f"The {len(yrows)} FDA PMA device approvals, panel-track supplements and De Novo grants dated {y} in "
-            f"openFDA's files, each linked to its FDA record.")
+    kinds = "PMA, panel-track, De Novo and HDE" if hde else "PMA, panel-track and De Novo"
+    desc = (f"The {len(yrows)} FDA device approvals and grants dated {y} ({kinds}) in the FDA's records, each linked "
+            f"to its FDA record.")
     if len(desc) > 155:
-        desc = f"FDA PMA device approvals and De Novo grants dated {y} in openFDA's files, linked to FDA records."
+        desc = f"FDA device approvals and grants dated {y} ({kinds}), each linked to its FDA record."
     nav = " &middot; ".join(f'<a href="/devices/decisions/{x}">{x}</a>' if x != y else f"<b>{x}</b>" for x in years)
     B = [f'<h1>FDA device approvals and De Novo grants in {y}</h1>',
-         f'<p class="sub" data-dev="lede">openFDA\'s PMA and 510(k) files list {len(yrows)} device approvals and '
+         f'<p class="sub" data-dev="lede">The FDA\'s device records list {len(yrows)} device approvals and '
          f'grants dated {y}'
          + (f" through {esc(pretty(d_of(yrows[0]['decision_date'])))}" if y == str(eastern_year()) else "")
-         + f': {cnt["PMA"]} PMA original approvals, {cnt["PMA panel-track supplement"]} PMA panel-track supplement '
-         f'approvals and {cnt["De Novo"]} De Novo grants. Newest first.</p>',
+         + f': {counts_text(cnt, hde, sep="")}. Newest first.</p>',
          source_para(c), TABLE_HEAD]
     B += [row_html(r, tickers) for r in yrows]
-    B += ['</table>', KEY, f'<p class="sub">Other years: {nav}</p>',
+    B += ['</table>', KEY + (KEY_HDE if hde else ""), f'<p class="sub">Other years: {nav}</p>',
           '<p class="sub"><a href="/devices/decisions">All device decisions</a> &middot; '
           '<a href="/devices/decisions/data/device-decisions.csv">CSV</a></p>']
     return page(title, desc, f"/devices/decisions/{y}", B)
@@ -312,7 +378,7 @@ def main(argv=None):
     write(os.path.join(root, "index.html"), hub(c, rows, tickers, years))
     for y in years:
         write(os.path.join(root, y, "index.html"),
-              year_page(c, y, [r for r in rows if r["decision_date"][:4] == y], tickers, years))
+              year_page(c, y, [r for r in rows if r["decision_date"][:4] == y], tickers, years, rows))
     print(f"/devices/decisions: {len(rows)} decisions, {len(years)} year pages")
     return 0
 
