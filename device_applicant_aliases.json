@@ -1,4 +1,30 @@
 {
  "_about": "Curated FDA device applicant -> ticker map for fetch_fda_devices.py. Add an entry only for an applicant name exactly as the FDA prints it, with a source showing that applicant is the listed company (its 10-K subsidiary list, or the company's own release naming the approval). Entries without a source are ignored.",
- "aliases": {}
+ "aliases": {
+  "ABBOTT MEDICAL": {
+   "ticker": "ABT",
+   "source": "https://www.prnewswire.com/news-releases/abbott-receives-fda-approval-for-its-tactiflex-duo-ablation-catheter-to-treat-people-with-abnormal-heart-rhythms-302871643.html",
+   "note": "Abbott's own release of Sept. 8, 2026 announces the FDA approval of the TactiFlex Duo Ablation Catheter, Sensor Enabled, the PMA supplement P220013S028 the FDA lists under applicant ABBOTT MEDICAL (decision 2026-09-04). Read 2026-11-30."
+  },
+  "Abbott Molecular, Inc.": {
+   "ticker": "ABT",
+   "source": "https://www.prnewswire.com/news-releases/abbott-receives-fda-approval-for-hpv-test-to-run-on-alinity-m-offering-primary-hpv-screening-and-assessment-of-high-risk-cancer-causing-types-of-hpv-301975540.html",
+   "note": "Abbott (NYSE: ABT) release of Nov. 2, 2023 announces the FDA approval of its Alinity m HR HPV test, PMA P230003, applicant Abbott Molecular, Inc. (decision 2023-11-01). Read 2026-11-30."
+  },
+  "Medtronic Vascular, Inc.": {
+   "ticker": "MDT",
+   "source": "https://www.prnewswire.com/news-releases/medtronic-venous-stent-receives-us-fda-approval-to-treat-venous-outflow-obstruction-301159517.html",
+   "note": "Medtronic plc (NYSE: MDT) release of Oct. 26, 2020 announces the FDA approval of the Abre venous self-expanding stent system, PMA P200026, applicant Medtronic Vascular, Inc. (decision 2020-10-21). Read 2026-11-30."
+  },
+  "Medtronic Neuromodulation": {
+   "ticker": "MDT",
+   "source": "https://www.prnewswire.com/news-releases/medtronic-secures-fda-approval-for-the-altaviva-device-a-simple-experience-for-treating-urge-urinary-incontinence-302561195.html",
+   "note": "Medtronic plc (NYSE: MDT) release of Sept. 19, 2025 announces the FDA approval of the Altaviva device, PMA P240011, applicant Medtronic Neuromodulation (decision 2025-09-18). Read 2026-11-30."
+  },
+  "TransMedics, Inc.": {
+   "ticker": "TMDX",
+   "source": "https://investors.transmedics.com/news-releases/news-release-details/transmedics-receives-fda-approval-its-ocs-liver-system",
+   "note": "TransMedics Group, Inc. (Nasdaq: TMDX) release of Sept. 29, 2021 announces the FDA premarket approval of the OCS Liver System, PMA P200031, applicant TransMedics, Inc. (decision 2021-09-28). Read 2026-11-30."
+  }
+ }
 }
