@@ -774,6 +774,19 @@
    "trial": "Phase 3 MANEUVER",
    "indication": "Tenosynovial giant cell tumor (TGCT)",
    "note": "past-results sweep 2026-11-29: the company reported before the site listed a readout; red-teamed against the release page and the press-release feed"
+  },
+  {
+   "id": "readout_jazz_2026-10-23",
+   "t": "JAZZ",
+   "drug": "zanidatamab (Ziihera) + chemotherapy +/- tislelizumab",
+   "reported_date": "2026-10-23",
+   "outcome": "reported",
+   "summary": "Jazz Pharmaceuticals reported this readout on 2026-10-23: “Ziihera® (zanidatamab-hrii) Combinations Demonstrate Sustained Survival at Three Years in First-Line HER2+ Advanced Gastroesophageal Adenocarcinoma at ESMO 2026” (company press release).",
+   "source_url": "https://www.prnewswire.com/news-releases/ziihera-zanidatamab-hrii-combinations-demonstrate-sustained-survival-at-three-years-in-first-line-her2-advanced-gastroesophageal-adenocarcinoma-at-esmo-2026-302917899.html",
+   "guided_window": "",
+   "trial": "HERIZON-GEA-01 (Phase 3)",
+   "indication": "1L HER2+ locally advanced/metastatic gastroesophageal adenocarcinoma",
+   "note": "past-results sweep 2026-11-29: the company reported before the site listed a readout; red-teamed against the release page and the press-release feed"
   }
  ]
 }
