@@ -336,6 +336,26 @@ def six_k_checks():
     st, _, k, _ = S.status_6k(S.text_of(b), "2024-08-14 07:05", S.first_block(b))
     if (st, k) != ("results", "2024Q2") or "ISSUED BY" in S.text_of(b):
         f.append(f"6-K: PolyPid-shaped exhibit read as {st} {k}")
+    # Cellectis Q2 2026 as traced: the title, then bullets, then the dateline within reach of the headline cut
+    cl = "Cellectis Reports Financial Results for the Second Quarter 2026"
+    b = S.body_of("<TYPE>EX-99.1\n<SEQUENCE>2\n<FILENAME>exh_991.htm\n<DESCRIPTION>PRESS RELEASE\n<TEXT>\n<html><body>"
+                  "<p>EXHIBIT 99.1</p><p><b>" + cl + "</b></p><ul><li>Lasme-cel: Pivotal Phase 2 in r/r B-ALL "
+                  "(BALLI-01)</li><li>FDA RMAT designation received for lasme-cel</li></ul><p>NEW YORK, August 6, 2026 - "
+                  "Cellectis (Nasdaq: CLLS) today reported</p></body></html>")
+    st, _, k, _ = S.status_6k(S.text_of(b), "2026-08-06 16:35", S.first_block(b))
+    if (st, k) != ("results", "2026Q2"):
+        f.append(f"6-K: Cellectis-shaped exhibit read as {st} {k}")
+    # the block alone is read only as a results headline: a buyback or licensing title stays not results
+    for t in ("BioNTech Announces New ADS Repurchase Program", "Alvotech Announces Licensing Agreement with Lotus"):
+        st = S.status_6k(S.text_of("<p>" + t + "</p><ul><li>Q2 2026 results</li></ul><p>MAINZ, Germany, May 7, 2026 "
+                                   "(GLOBE NEWSWIRE) -- x</p>"), "2026-05-07 08:20", t)[0]
+        if st == "results":
+            f.append(f"6-K: {t!r} read as results")
+    # a header with no <TEXT> before untagged text keeps the text; a byte-order mark before the header is stripped too
+    if S.text_of(S.body_of("<TYPE>EX-99.1\n<FILENAME>ex99.txt\n" + T26 + "\nmore")) != T26 + " more":
+        f.append("6-K: an untagged release after a header with no <TEXT> was cut")
+    if S.text_of(S.body_of("\ufeff<TYPE>EX-99.1\n<SEQUENCE>2\n<TEXT><p>" + T26 + "</p>")) != T26:
+        f.append("6-K: a header after a byte-order mark was kept")
     # a body that only mentions the header words later is not cut
     if "<TYPE>" not in S.body_of("<html><p>x</p><pre><TYPE>EX-99.1</pre></html>"):
         f.append("6-K: a header-like tag inside the body was cut")
@@ -345,10 +365,11 @@ def six_k_checks():
     cache = {"rules_6k": 1, "tickers": {"ZZZ": {"filings": {
         "a": {"form": "6-K", "status": "not_results", "seen": {"text": "old"}}, "b": {"form": "6-K", "status": "results"},
         "c": {"form": "8-K", "status": "not_results"}, "d": {"form": "6-K", "status": "covered"},
-        "e": {"form": "6-K", "status": "no_item"}, "g": {"form": "6-K", "status": "preliminary"}}}}}
+        "e": {"form": "6-K", "status": "no_item"},
+        "g": {"form": "6-K", "status": "preliminary", "period": "Q2 2025", "period_key": "2025Q2", "where": "EX-99.1"}}}}}
     S.reopen_6k(cache)
     got = {k: v.get("status") for k, v in cache["tickers"]["ZZZ"]["filings"].items()}
-    if "seen" in cache["tickers"]["ZZZ"]["filings"]["a"]:
+    if "seen" in cache["tickers"]["ZZZ"]["filings"]["a"] or set(cache["tickers"]["ZZZ"]["filings"]["g"]) != {"form"}:
         f.append("6-K: a re-opened 6-K kept what the old read saw")
     if got != {"a": None, "b": "results", "c": "not_results", "d": "covered", "e": "no_item", "g": None} or \
             cache["rules_6k"] != S.RULES_6K:

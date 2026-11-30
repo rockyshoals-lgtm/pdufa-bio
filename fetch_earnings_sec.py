@@ -427,8 +427,9 @@ P_BLOCK_END = re.compile(r"(?is)</(?:p|div|h[1-6]|td|th|tr|li|table|center)\s*>|
 P_HEAD = re.compile(r"(?is)<(head|title|script|style)\b[^>]*>.*?</\1\s*>")
 # EDGAR's SGML header of one document of a submission, as an exhibit can be served with it (run 641, 2026-11-30):
 # <DOCUMENT> <TYPE>EX-99.1 <SEQUENCE>2 <FILENAME>a02earningspressreleaseq3.htm <DESCRIPTION>EX-99.1 <TEXT>
-P_SGML = re.compile(r"(?is)^\s*(?:<DOCUMENT>\s*)?(?=<TYPE>)(?:<(TYPE|SEQUENCE|FILENAME|DESCRIPTION)>[^<]*(?:</\1>)?\s*)+"
-                    r"(?:<TEXT>)?")
+# Each value is one line, so a header with no <TEXT> before untagged text never eats the text (red team, #449).
+P_SGML = re.compile(r"(?is)^\ufeff?\s*(?:<DOCUMENT>\s*)?(?=<TYPE>)"
+                    r"(?:<(TYPE|SEQUENCE|FILENAME|DESCRIPTION)>[^<\r\n]*(?:</\1>)?\s*)+(?:<TEXT>)?")
 
 
 def body_of(raw):
@@ -461,8 +462,8 @@ def reopen_6k(cache):
     for ent in (cache.get("tickers") or {}).values():
         for f in (ent.get("filings") or {}).values():
             if f.get("form") == "6-K" and f.get("status") in ("not_results", "preliminary"):
-                f.pop("status", None)
-                f.pop("seen", None)
+                for x in ("status", "seen", "period", "period_key", "where"):
+                    f.pop(x, None)
     cache["rules_6k"] = RULES_6K
 
 
@@ -517,6 +518,14 @@ def status_6k(text, accepted, block=""):
     r = exhibit_status(head, accepted)
     if r:
         return r + ("EX-99.1",)
+    # the headline cut at the dateline can run on into bullets (Cellectis Q2 2026: title, then 'Lasme-cel: Pivotal
+    # Phase 2 ...', then the dateline): when the exhibit opens with a first block shorter than that, holding no
+    # dateline, the block alone is read; the rejection words were already read over the wider text
+    if block and len(block) < len(head) and len(block) <= 200 and not P_DATELINE.search(block) and \
+            head.startswith(block.strip(" ,;:")):
+        r = exhibit_status(block.strip(" ,;:"), accepted)
+        if r:
+            return r + ("EX-99.1",)
     return "not_results", None, None, "6-K"
 
 
@@ -538,7 +547,7 @@ def read_filing(cik, acc, primary, accepted):
     rel = get(doc_url(cik, acc, sorted(ex)[0]))
     if not rel:
         return st, p, k, "8-K"
-    r = exhibit_status(text_of(body_of(rel)), accepted)
+    r = exhibit_status(text_of(rel), accepted)
     if r:
         return r + ("EX-99.1",)
     return st, p, k, "8-K"
