@@ -63,7 +63,8 @@ def row_date(t):
     m = re.search(r"(\d{4})-(\d{2})-(\d{2})", t)
     if m:
         return int(m.group(1)), int(m.group(2))
-    m = re.search(r"\b([A-Za-z]{3})[a-z]*\.?\s+(?:\d{1,2},\s*)?(\d{4})", t)
+    # 2026-11-29: a meeting window prints as "Dec 6\u20139, 2026" (build_guided_readouts.meeting_window)
+    m = re.search(r"\b([A-Za-z]{3})[a-z]*\.?\s+(?:\d{1,2}(?:[\u2013-]\d{1,2})?,\s*)?(\d{4})", t)
     if m and m.group(1).lower() in ABBR:
         return int(m.group(2)), ABBR[m.group(1).lower()]
     return None
