@@ -35,7 +35,7 @@
    "name": "AACR Conference on Pancreatic Cancer: New Frontiers in Biology and Therapeutic Development",
    "start": "2026-09-25",
    "end": "2026-09-28",
-   "city": "San Diego, CA",
+   "city": "San Diego, US",
    "focus": "Oncology - Pancreatic",
    "source": "https://www.aacr.org/meeting/aacr-conference-on-pancreatic-cancer/",
    "venue": "Hilton San Diego Bayfront"
@@ -581,6 +581,17 @@
    ]
   },
   {
+   "code": "ISC",
+   "name": "International Stroke Conference (American Heart Association)",
+   "start": "2027-02-10",
+   "end": "2027-02-12",
+   "city": "Houston, US",
+   "focus": "Stroke and cerebrovascular",
+   "source": "https://professional.heart.org/en/meetings",
+   "verified_on": "2026-11-30",
+   "venue": "George R. Brown Convention Center"
+  },
+  {
    "code": "ASCO GU",
    "name": "ASCO Genitourinary Cancers Symposium",
    "start": "2027-02-11",
@@ -628,6 +639,36 @@
    ],
    "key_dates_source": "https://www.asco.org/gu/dates-know",
    "key_dates_read": "2026-11-28"
+  },
+  {
+   "code": "AAAAI",
+   "name": "American Academy of Allergy, Asthma & Immunology Annual Meeting",
+   "start": "2027-02-19",
+   "end": "2027-02-22",
+   "city": "New Orleans, US",
+   "focus": "Allergy and immunology",
+   "source": "https://annualmeeting.aaaai.org/attendee/future-dates-locations",
+   "verified_on": "2026-11-30"
+  },
+  {
+   "code": "ATTD",
+   "name": "Advanced Technologies & Treatments for Diabetes",
+   "start": "2027-03-03",
+   "end": "2027-03-06",
+   "city": "Paris, FR",
+   "focus": "Diabetes technology",
+   "source": "https://attd.kenes.com/",
+   "verified_on": "2026-11-30"
+  },
+  {
+   "code": "ECCO",
+   "name": "Congress of the European Crohn's and Colitis Organisation",
+   "start": "2027-03-03",
+   "end": "2027-03-06",
+   "city": "Copenhagen, DK",
+   "focus": "Inflammatory bowel disease",
+   "source": "https://ecco-ibd.eu/ecco27",
+   "verified_on": "2026-11-30"
   },
   {
    "code": "ADPD",
@@ -765,6 +806,27 @@
      "what": "2027 AAD Annual Meeting, San Francisco"
     }
    ]
+  },
+  {
+   "code": "EAU",
+   "name": "European Association of Urology Annual Congress",
+   "start": "2027-03-19",
+   "end": "2027-03-22",
+   "city": "Amsterdam, NL",
+   "focus": "Urology and urologic oncology",
+   "source": "https://uroweb.org/education-events/42nd-annual-eau-congress",
+   "verified_on": "2026-11-30",
+   "venue": "Amsterdam RAI"
+  },
+  {
+   "code": "CROI",
+   "name": "Conference on Retroviruses and Opportunistic Infections",
+   "start": "2027-03-21",
+   "end": "2027-03-24",
+   "city": "San Diego, US",
+   "focus": "HIV and infectious disease",
+   "source": "https://www.croiconference.org/save-the-date-croi-2027/",
+   "verified_on": "2026-11-30"
   },
   {
    "code": "AACR",
@@ -1805,6 +1867,140 @@
      "what": "ERS Congress 2027, Allianz MiCo, Milan, Italy"
     }
    ]
+  },
+  {
+   "code": "WCLC",
+   "name": "IASLC World Conference on Lung Cancer",
+   "start": "2027-09-11",
+   "end": "2027-09-14",
+   "city": "Denver, US",
+   "focus": "Oncology, lung",
+   "source": "https://www.iaslc.org/node/38412",
+   "verified_on": "2026-11-30"
+  },
+  {
+   "code": "ASTRO",
+   "name": "ASTRO Annual Meeting",
+   "start": "2027-09-18",
+   "end": "2027-09-22",
+   "city": "Chicago, US",
+   "focus": "Radiation oncology",
+   "source": "https://www.astro.org/news-and-publications/astrogram/2026/astrogram_101426",
+   "verified_on": "2026-11-30"
+  },
+  {
+   "code": "EASD",
+   "name": "European Association for the Study of Diabetes",
+   "start": "2027-09-20",
+   "end": "2027-09-24",
+   "city": "Budapest, HU",
+   "focus": "Diabetes and metabolic",
+   "source": "https://www.easd.org/annual-meeting/easd-2027/",
+   "verified_on": "2026-11-30",
+   "venue": "HUNGEXPO Budapest Congress and Exhibition Centre"
+  },
+  {
+   "code": "ECTRIMS",
+   "name": "ECTRIMS Congress",
+   "start": "2027-10-05",
+   "end": "2027-10-08",
+   "city": "Vienna, AT",
+   "focus": "Multiple sclerosis",
+   "source": "https://ectrims.eu/events-ectrims-congress",
+   "verified_on": "2026-11-30"
+  },
+  {
+   "code": "IDWeek",
+   "name": "IDSA/SHEA/HIVMA IDWeek",
+   "start": "2027-10-06",
+   "end": "2027-10-09",
+   "city": "Boston, US",
+   "focus": "Infectious disease",
+   "source": "https://www.idweek.org/",
+   "verified_on": "2026-11-30"
+  },
+  {
+   "code": "ASN",
+   "name": "ASN Kidney Week",
+   "start": "2027-10-27",
+   "end": "2027-10-31",
+   "city": "San Diego, US",
+   "focus": "Nephrology",
+   "source": "https://www.asn-online.org/education/kidneyweek/archives/future.aspx",
+   "verified_on": "2026-11-30",
+   "venue": "San Diego Convention Center"
+  },
+  {
+   "code": "ACR",
+   "name": "ACR Convergence",
+   "start": "2027-10-29",
+   "end": "2027-11-03",
+   "city": "San Francisco, US",
+   "focus": "Rheumatology",
+   "source": "https://rheumatology.org/annual-meeting-hotels",
+   "verified_on": "2026-11-30"
+  },
+  {
+   "code": "SITC",
+   "name": "Society for Immunotherapy of Cancer",
+   "start": "2027-11-03",
+   "end": "2027-11-07",
+   "city": "National Harbor, US",
+   "focus": "Cancer immunotherapy",
+   "source": "https://www.sitcancer.org/2027/home",
+   "verified_on": "2026-11-30",
+   "venue": "Gaylord National Resort & Convention Center"
+  },
+  {
+   "code": "AHA",
+   "name": "American Heart Association Scientific Sessions",
+   "start": "2027-11-05",
+   "end": "2027-11-08",
+   "city": "Boston, US",
+   "focus": "Cardiovascular",
+   "source": "https://professional.heart.org/en/meetings",
+   "verified_on": "2026-11-30"
+  },
+  {
+   "code": "AAO",
+   "name": "American Academy of Ophthalmology Annual Meeting",
+   "start": "2027-11-12",
+   "end": "2027-11-15",
+   "city": "Las Vegas, US",
+   "focus": "Ophthalmology and ocular gene therapy",
+   "source": "https://www.aao.org/annual-meeting/past-and-future-meetings",
+   "verified_on": "2026-11-30",
+   "venue": "Venetian Expo & Hotel"
+  },
+  {
+   "code": "AES",
+   "name": "American Epilepsy Society Annual Meeting",
+   "start": "2027-12-03",
+   "end": "2027-12-07",
+   "city": "Baltimore, US",
+   "focus": "Epilepsy",
+   "source": "https://aesnet.org/AES-annual-meeting/general-information/future-meetings",
+   "verified_on": "2026-11-30"
+  },
+  {
+   "code": "CTAD",
+   "name": "Clinical Trials on Alzheimer's Disease",
+   "start": "2027-12-07",
+   "end": "2027-12-10",
+   "city": "Barcelona, ES",
+   "focus": "Alzheimer's disease",
+   "source": "https://www.ctad-alzheimer.com/",
+   "verified_on": "2026-11-30"
+  },
+  {
+   "code": "SABCS",
+   "name": "San Antonio Breast Cancer Symposium",
+   "start": "2027-12-07",
+   "end": "2027-12-10",
+   "city": "San Antonio, US",
+   "focus": "Breast cancer",
+   "source": "https://sabcs.org/media/future-symposia/",
+   "verified_on": "2026-11-30"
   }
  ]
 }

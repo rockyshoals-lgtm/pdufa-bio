@@ -66,13 +66,17 @@ def main():
     for c in confs:
         by_code.setdefault(str(c.get("code", "")).upper(), []).append(c)
     presenters = BC.load_presenters()
-    today = dt.date.today().isoformat()
+    # the edition the page itself shows (build_conference_pages.py): the first whose END is today or later, Eastern.
+    # 2026-11-30 red team: with two editions of one meeting (SABCS 2026 and 2027), picking by start moved the FAQ to
+    # next year's meeting while this year's was under way and the page still showed it.
+    from site_dates import eastern_today
+    today = eastern_today().isoformat()
 
     done = 0
     for p in sorted(glob.glob(os.path.join(SITE, "conference", "*", "index.html"))):
         code = os.path.basename(os.path.dirname(p)).upper().replace("-", " ")   # slug -> code ('ESMO-Asia' -> 'ESMO ASIA')
         editions = sorted(by_code.get(code, []), key=lambda c: str(c.get("start", "")))
-        nxt = next((c for c in editions if str(c.get("start", "")) >= today),
+        nxt = next((c for c in editions if str(c.get("end") or c.get("start", "")) >= today),
                    editions[-1] if editions else None)
         if not nxt:
             continue

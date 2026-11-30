@@ -56,7 +56,7 @@ UA = {"User-Agent": "pdufa.bio-research-script/1.0"}
 FROM = "2024-01-01"
 # Bump when the parse rules change: every ticker is then re-read from FROM (90 a run); its old rows stay until its
 # full read replaces them.
-PARSER_VERSION = 8                 # 6: "<ordinal> Quarter (and Nine Months) Ended <date>", "Reports Unaudited ...", "Biologics"; 7: day-of releases; 8: "First Nine/Six Months of", a results day moved inside another release's text
+PARSER_VERSION = 9                 # 9: a fund's 'Net Asset Value ... as of <quarter end>' on its announced day; 6: "<ordinal> Quarter (and Nine Months) Ended <date>", "Reports Unaudited ...", "Biologics"; 7: day-of releases; 8: "First Nine/Six Months of", a results day moved inside another release's text
 #                                   (see promote_day_releases) and headline brands (SAB BIO, EyePoint Pharmaceuticals)
 
 MONTHS = {m: i + 1 for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
@@ -314,6 +314,19 @@ def _future_verb(t, m):
     return bool(re.search(r"\b(to|will|plans? to|set to|expects? to|intends? to)\s*$", t[:m.start()], re.I))
 
 
+# 'unaudited' just before the results words ('Reports Full Year 2025 Unaudited Financial Results') is the state a results
+# release is in when it goes out; after 'Estimated', 'Expected', 'Anticipated', 'Selected', 'Preliminary', 'Certain',
+# 'Pro Forma' or 'Topline' it still marks figures that are not the period's results (red team 2026-11-30)
+UNAUDITED_PLAIN = re.compile(r"\b(?:(estimated|expected|anticipated|selected|preliminary|certain|pro[\s-]+forma|"
+                             r"top-?line)\s+)?unaudited\s+(?=(?:(?:annual|interim|consolidated)\s+)?(?:financial\s+)?"
+                             r"(?:results|earnings)\b)", re.I)
+
+
+def plain_unaudited(t):
+    """The text with a plain 'unaudited' before the results words taken out; a qualified one is kept."""
+    return UNAUDITED_PLAIN.sub(lambda m: m.group(0) if m.group(1) else "", t)
+
+
 def is_results(title):
     """A headline that says the company reports its periodic results (not a schedule, not trial results)."""
     t = clean(title)
@@ -324,6 +337,8 @@ def is_results(title):
         # 'Reports Unaudited Third Quarter 2026 Financial Results' (Belite Bio): 'unaudited' straight after the verb is
         # just the quarter's usual state; 'Selected / Estimated Unaudited ...' still marks preliminary figures
         rest = re.sub(r"^\s+(?:its\s+|the\s+)?unaudited\b", " ", m.group(0)[len(m.group(1)):], flags=re.I)
+        # 'Reports Full Year 2025 Unaudited Financial Results' (Ascentage): the same word just before the results words
+        rest = plain_unaudited(rest)
         if ABOUT_RESULTS.match(t[m.end():]) or SCHEDULE_LEAD.search(m.group(0)) or NOT_IN_STRONG.search(rest):
             return False            # 'Announces Third Quarter 2026 Financial Results Conference Call'
         return True
@@ -332,6 +347,10 @@ def is_results(title):
     if not RESULTS_WORD.search(t) or not REPORTS.search(t):
         return False
     if FUTURE.search(t) or NOT_RESULTS.search(t) or CALL_WORD.search(t):
+        return False
+    # 'Announces Estimated Unaudited Financial Results for the Year Ended ...': figures given ahead of the results
+    # (red team 2026-11-30; the strong form above already refuses these words)
+    if re.search(r"\b(estimated|expected|anticipated|selected)\b", t, re.I):
         return False
     p, _ = period_of(t)
     return bool(p)
@@ -626,8 +645,9 @@ def parse_item(tk, name, it):
 # only when it came out on the very day the company had announced for that period's results, and then files it under
 # that announcement's period. 2026-11-29: 30 of 76 announced days that showed as passed had such a release.
 DAY_WORDS = re.compile(r"\b(results|financials?|revenues?|earnings|(?:business|corporate|operating)\s+update|"
-                       r"performance|growth)\b(?!\s+(?:guidance|outlook|forecast))", re.I)   # 'Revenue Guidance Update' is not results
+                       r"performance|growth|net\s+asset\s+value)\b(?!\s+(?:guidance|outlook|forecast))", re.I)   # 'Revenue Guidance Update' is not results
 DAY_NOT = re.compile(r"\b(pipeline|regulatory|FDA|approv\w*|dividends?|appoint\w*|offering|collaboration|licens\w*|"
+                     r"tender|distributions?|discount|rights|"   # a fund's other releases that quote its NAV (red team 2026-11-30)
                      r"agreement|acqui\w*|merger|conference|webcast|call|presentation|selected|estimated|expected|anticipated|"
                      r"prelim\w*)\b", re.I)
 
@@ -657,6 +677,15 @@ def day_keys(title, pub):
     m = re.search(r"\b(20\d\d)\s+(?:financial\s+)?results\b", t, re.I)
     if m and int(m.group(1)) == pub.year - 1:
         keys.add(f"{m.group(1)}FY")
+    # a fund's results headline names the day the quarter ended: '180 Degree Capital Corp. Reports Net Asset Value per
+    # Share ... as of December 31, 2023' (2026-11-30: its two announced days showed as passed with no results)
+    m = re.search(r"\bas\s+of\s+(march\s+31|june\s+30|september\s+30|december\s+31),?\s+(20\d\d)\b", t, re.I)
+    if m:
+        q = {"march": 1, "june": 2, "september": 3, "december": 4}[m.group(1).split()[0].lower()]
+        k = f"{m.group(2)}Q{q}"
+        end = period_end(k)
+        if end and 0 < (pub.date() - end).days <= 120:
+            keys.add(k)
     return keys
 
 

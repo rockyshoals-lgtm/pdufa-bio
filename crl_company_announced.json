@@ -1914,6 +1914,27 @@
    "letters": 1
   },
   {
+   "id": "2024-01-30-defender-pharmaceuticals-intranasal-scopolamine-dpi-386",
+   "announce_date": "2024-01-30",
+   "crl_date": "",
+   "company": "Defender Pharmaceuticals, Inc.",
+   "ticker": "",
+   "drug": "intranasal scopolamine (DPI-386)",
+   "application": "NDA",
+   "app_number": "",
+   "indication": "the prevention of nausea and vomiting induced by motion in adults",
+   "source_url": "https://defenderpharma.com/resource/defender-pharmaceuticals-receives-complete-response-letter-from-the-u-s-food-and-drug-administration-for-its-intranasal-scopolamine-dpi-386-new-drug-application-for-the-prevention-of-nausea-and-vom/",
+   "source_label": "Defender Pharmaceuticals press release (company website; St. Louis, MO dateline), Jan 30, 2024",
+   "headline": "Defender Pharmaceuticals Receives Complete Response Letter from the U.S. Food and Drug Administration for its Intranasal Scopolamine (DPI-386) New Drug Application for the Prevention of Nausea and Vomiting Induced by Motion in Adults",
+   "quote": "today announced that the U.S. Food and Drug Administration (FDA) has issued a Complete Response Letter (CRL) in response to the Company’s New Drug Application (NDA) for intranasal scopolamine (DPI-386) for the prevention of nausea and vomiting induced by motion in adults.",
+   "company_short": "Defender Pharmaceuticals",
+   "drug_short": "DPI-386 (intranasal scopolamine)",
+   "indication_short": "motion-induced nausea and vomiting",
+   "source_kind": "press release",
+   "sec_filing": false,
+   "letters": 1
+  },
+  {
    "id": "2024-01-24-theratechnologies-tesamorelin",
    "announce_date": "2024-01-24",
    "crl_date": "",

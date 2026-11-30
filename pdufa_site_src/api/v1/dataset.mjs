@@ -338,7 +338,7 @@ export default [
    "resolution": {
     "state": "no_topline",
     "checked": "2026-11-30",
-    "searched": "30 sponsor press releases (FMP) through 2026-11-30; ClinicalTrials.gov 2026-11-30"
+    "searched": "31 sponsor press releases (FMP) through 2026-11-30; ClinicalTrials.gov 2026-11-30"
    }
   },
   "dm": "2026-04"
@@ -797,11 +797,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESC",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-08-31",
-   "location": "",
-   "organiser_url": "",
+   "location": "Munich, DE",
+   "organiser_url": "https://www.escardio.org/Congresses-Events/ESC-Congress",
    "presenters": [
     {
      "ticker": "CYTK",
@@ -833,11 +833,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ERS",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-09-09",
-   "location": "",
-   "organiser_url": "",
+   "location": "Barcelona, ES",
+   "organiser_url": "https://www.ersnet.org/events/ers-congress-2026/",
    "presenters": [
     {
      "ticker": "BEAM",
@@ -918,11 +918,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WCLC",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-09-15",
-   "location": "",
-   "organiser_url": "",
+   "location": "Seoul, KR",
+   "organiser_url": "https://wclc2026.iaslc.org/",
    "presenters": [
     {
      "ticker": "ABBV",
@@ -2269,7 +2269,7 @@ export default [
    "resolution": {
     "state": "no_topline",
     "checked": "2026-11-30",
-    "searched": "39 sponsor press releases (FMP) through 2026-11-30"
+    "searched": "40 sponsor press releases (FMP) through 2026-11-30"
    }
   },
   "dm": "2026-07"
@@ -2950,11 +2950,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conferences",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-09-28",
-   "location": "",
-   "organiser_url": "",
+   "location": "San Diego, US",
+   "organiser_url": "https://www.aacr.org/meeting/aacr-conference-on-pancreatic-cancer/",
    "presenters": [
     {
      "ticker": "SLS",
@@ -2978,12 +2978,12 @@ export default [
   "ta": "Radiation oncology",
   "cap": "",
   "st": "Ended",
-  "url": "/conferences",
-  "ua": "2026-11-30T05:21:13Z",
+  "url": "/conference/ASTRO",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-09-30",
-   "location": "",
-   "organiser_url": "",
+   "location": "Boston, US",
+   "organiser_url": "https://www.astro.org/meetings-and-education/micro-sites/2026/annual-meeting",
    "presenters": [
     {
      "ticker": "CADL",
@@ -3015,11 +3015,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/EASD",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-10-02",
-   "location": "",
-   "organiser_url": "",
+   "location": "Milan, IT",
+   "organiser_url": "https://www.easd.org/annual-meeting/easd-2026.html",
    "presenters": [
     {
      "ticker": "IBIO",
@@ -3065,11 +3065,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conferences",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-10-03",
-   "location": "",
-   "organiser_url": "",
+   "location": "Hiroshima, JP",
+   "organiser_url": "https://www.wms2026.com/",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -3086,11 +3086,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AAO",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-10-12",
-   "location": "",
-   "organiser_url": "",
+   "location": "New Orleans, US",
+   "organiser_url": "https://www.aao.org/annual-meeting",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -3107,11 +3107,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACG",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-10-14",
-   "location": "",
-   "organiser_url": "",
+   "location": "Nashville, US",
+   "organiser_url": "https://acgmeetings.gi.org/",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -3128,11 +3128,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASBMR",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-10-12",
-   "location": "",
-   "organiser_url": "",
+   "location": "Boston, US",
+   "organiser_url": "https://meeting.asbmr.org/Attend/Attend-ASBMR-2026",
    "presenters": [
     {
      "ticker": "ENTX",
@@ -3157,11 +3157,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASN",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-10-25",
-   "location": "",
-   "organiser_url": "",
+   "location": "Denver, US",
+   "organiser_url": "https://www.asn-online.org/education/kidneyweek/",
    "presenters": [
     {
      "ticker": "CLYM",
@@ -3193,11 +3193,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-10-23",
-   "location": "",
-   "organiser_url": "",
+   "location": "Toronto, CA",
+   "organiser_url": "https://www.ectrims.eu/",
    "presenters": [
     {
      "ticker": "IMUX",
@@ -3250,11 +3250,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/IDWeek",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-10-24",
-   "location": "",
-   "organiser_url": "",
+   "location": "Washington DC, US",
+   "organiser_url": "https://idweek.org/",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -3271,11 +3271,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-10-27",
-   "location": "",
-   "organiser_url": "",
+   "location": "Madrid, ES",
+   "organiser_url": "https://www.esmo.org/meetings/esmo-congress-2026",
    "presenters": [
     {
      "ticker": "BLRX",
@@ -3419,11 +3419,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SITC",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-11-08",
-   "location": "",
-   "organiser_url": "",
+   "location": "Phoenix, US",
+   "organiser_url": "https://www.sitcancer.org/2026",
    "presenters": [
     {
      "ticker": "CADL",
@@ -3669,11 +3669,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AASLD",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-11-09",
-   "location": "",
-   "organiser_url": "",
+   "location": "Denver, US",
+   "organiser_url": "https://www.aasld.org/the-liver-meeting",
    "presenters": [
     {
      "ticker": "MNPR",
@@ -3705,11 +3705,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACR",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-11-11",
-   "location": "",
-   "organiser_url": "",
+   "location": "Orlando, US",
+   "organiser_url": "https://www.rheumatology.org/annual-meeting",
    "presenters": [
     {
      "ticker": "CRSP",
@@ -3741,11 +3741,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AHA",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-11-09",
-   "location": "",
-   "organiser_url": "",
+   "location": "Chicago, US",
+   "organiser_url": "https://professional.heart.org/en/meetings/scientific-sessions",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -3762,11 +3762,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACAAI",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-11-16",
-   "location": "",
-   "organiser_url": "",
+   "location": "Phoenix, US",
+   "organiser_url": "https://annualmeeting.acaai.org/2026/attendee_information.cfm",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -3783,11 +3783,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SNO",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-11-15",
-   "location": "",
-   "organiser_url": "",
+   "location": "Philadelphia, US",
+   "organiser_url": "https://sno2026.oa-event.com/about-the-meeting",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -3804,11 +3804,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-11-17",
-   "location": "",
-   "organiser_url": "",
+   "location": "National Harbor, US",
+   "organiser_url": "https://www.obesity.org/obesity_events/save-the-dates-for-obesityweek-november-14-17-2026-in-washington-dc/",
    "presenters": [
     {
      "ticker": "AMLX",
@@ -3833,11 +3833,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/CTAD",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-11-19",
-   "location": "",
-   "organiser_url": "",
+   "location": "Boston, US",
+   "organiser_url": "https://www.ctad-alzheimer.com/",
    "presenters": [
     {
      "ticker": "CRVO",
@@ -3862,11 +3862,11 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ENA",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-11-20",
-   "location": "",
-   "organiser_url": "",
+   "location": "Barcelona, ES",
+   "organiser_url": "https://event.eortc.org/ena2026/",
    "presenters": [
     {
      "ticker": "APRE",
@@ -5027,7 +5027,7 @@ export default [
    "resolution": {
     "state": "no_topline",
     "checked": "2026-11-30",
-    "searched": "17 sponsor press releases (FMP) through 2026-11-30"
+    "searched": "18 sponsor press releases (FMP) through 2026-11-30"
    }
   },
   "dm": "2026-09"
@@ -5117,11 +5117,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AES",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-12-08",
-   "location": "",
-   "organiser_url": "",
+   "location": "Denver, US",
+   "organiser_url": "https://www.aesnet.org/annual-meeting",
    "presenters": [
     {
      "ticker": "BIIB",
@@ -5174,11 +5174,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-12-06",
-   "location": "",
-   "organiser_url": "",
+   "location": "Singapore, SG",
+   "organiser_url": "https://www.esmo.org/meeting-calendar/esmo-asia-congress-2026",
    "presenters": [
     {
      "ticker": "AGEN",
@@ -5203,11 +5203,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SABCS",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-12-11",
-   "location": "",
-   "organiser_url": "",
+   "location": "San Antonio, US",
+   "organiser_url": "https://www.sabcs.org/",
    "presenters": [
     {
      "ticker": "ABCL",
@@ -5316,11 +5316,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASH",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-12-15",
-   "location": "",
-   "organiser_url": "",
+   "location": "New Orleans, US",
+   "organiser_url": "https://www.hematology.org/meetings/annual-meeting",
    "presenters": [
     {
      "ticker": "AAPG",
@@ -5639,11 +5639,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-IO",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2026-12-16",
-   "location": "",
-   "organiser_url": "",
+   "location": "London, UK",
+   "organiser_url": "https://www.esmo.org/meeting-calendar/esmo-immuno-oncology-advanced-therapies-congress-2026",
    "presenters": [
     {
      "ticker": "ANIX",
@@ -5682,11 +5682,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/JPM",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-01-14",
-   "location": "",
-   "organiser_url": "",
+   "location": "San Francisco, US",
+   "organiser_url": "https://www.jpmorgan.com/about-us/events-conferences/health-care-conference",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -5703,11 +5703,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GI",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-01-23",
-   "location": "",
-   "organiser_url": "",
+   "location": "San Francisco, US",
+   "organiser_url": "https://www.asco.org/gi/dates-know",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -5724,11 +5724,32 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WORLD",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-02-04",
-   "location": "",
-   "organiser_url": "",
+   "location": "San Diego, US",
+   "organiser_url": "https://worldsymposia.org/worldsymposium-program-events-lysosomal-disease/lysosomal-diseases-future-meeting-dates/",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_isc_2027-02-10",
+  "t": "ISC",
+  "company": "International Stroke Conference (American Heart Association)",
+  "d": "2027-02-10",
+  "dp": "day",
+  "name": "International Stroke Conference (American Heart Association)",
+  "type": "Conference",
+  "ta": "Stroke and cerebrovascular",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/ISC",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-02-12",
+   "location": "Houston, US",
+   "organiser_url": "https://professional.heart.org/en/meetings",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -5745,11 +5766,74 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GU",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-02-13",
-   "location": "",
-   "organiser_url": "",
+   "location": "San Francisco, US",
+   "organiser_url": "https://www.asco.org/gu/dates-know",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_aaaai_2027-02-19",
+  "t": "AAAAI",
+  "company": "American Academy of Allergy, Asthma & Immunology Annual Meeting",
+  "d": "2027-02-19",
+  "dp": "day",
+  "name": "American Academy of Allergy, Asthma & Immunology Annual Meeting",
+  "type": "Conference",
+  "ta": "Allergy and immunology",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/AAAAI",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-02-22",
+   "location": "New Orleans, US",
+   "organiser_url": "https://annualmeeting.aaaai.org/attendee/future-dates-locations",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_attd_2027-03-03",
+  "t": "ATTD",
+  "company": "Advanced Technologies & Treatments for Diabetes",
+  "d": "2027-03-03",
+  "dp": "day",
+  "name": "Advanced Technologies & Treatments for Diabetes",
+  "type": "Conference",
+  "ta": "Diabetes technology",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/ATTD",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-03-06",
+   "location": "Paris, FR",
+   "organiser_url": "https://attd.kenes.com/",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_ecco_2027-03-03",
+  "t": "ECCO",
+  "company": "Congress of the European Crohn's and Colitis Organisation",
+  "d": "2027-03-03",
+  "dp": "day",
+  "name": "Congress of the European Crohn's and Colitis Organisation",
+  "type": "Conference",
+  "ta": "Inflammatory bowel disease",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/ECCO",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-03-06",
+   "location": "Copenhagen, DK",
+   "organiser_url": "https://ecco-ibd.eu/ecco27",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -5766,11 +5850,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADPD",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-03-20",
-   "location": "",
-   "organiser_url": "",
+   "location": "Barcelona, ES",
+   "organiser_url": "https://adpd.kenes.com/",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -5787,11 +5871,53 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAD",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-03-23",
-   "location": "",
-   "organiser_url": "",
+   "location": "San Francisco, US",
+   "organiser_url": "https://www.aad.org/member/meetings/events/locations",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_eau_2027-03-19",
+  "t": "EAU",
+  "company": "European Association of Urology Annual Congress",
+  "d": "2027-03-19",
+  "dp": "day",
+  "name": "European Association of Urology Annual Congress",
+  "type": "Conference",
+  "ta": "Urology and urologic oncology",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/EAU",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-03-22",
+   "location": "Amsterdam, NL",
+   "organiser_url": "https://uroweb.org/education-events/42nd-annual-eau-congress",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_croi_2027-03-21",
+  "t": "CROI",
+  "company": "Conference on Retroviruses and Opportunistic Infections",
+  "d": "2027-03-21",
+  "dp": "day",
+  "name": "Conference on Retroviruses and Opportunistic Infections",
+  "type": "Conference",
+  "ta": "HIV and infectious disease",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/CROI",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-03-24",
+   "location": "San Diego, US",
+   "organiser_url": "https://www.croiconference.org/save-the-date-croi-2027/",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -5807,7 +5933,7 @@ export default [
   "ta": "Nephrology",
   "cap": "Micro",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/UNCY-olc",
   "_d": {
    "indication": "Hyperphosphatemia in patients with chronic kidney disease on dialysis (Class 2 resubmission after the June 29, 2026 CRL)",
@@ -5964,9 +6090,12 @@ export default [
     "source_url": "https://clinicaltrials.gov/study/NCT06851559"
    },
    "resolution": {
-    "state": "no_topline",
+    "state": "sponsor_release",
+    "date": "2026-11-30",
+    "headline": "Phathom Pharmaceuticals Announces Positive Phase 2 Topline Results Showing VOQUEZNA® (vonoprazan) Met Both Primary and Key Secondary Endpoints in Adults with Eosinophilic Esophagitis (EoE)",
+    "url": "https://www.globenewswire.com/news-release/2026/11/30/3411811/0/en/phathom-pharmaceuticals-announces-positive-phase-2-topline-results-showing-voquezna-vonoprazan-met-both-primary-and-key-secondary-endpoints-in-adults-with-eosinophilic-esophagitis-.html",
     "checked": "2026-11-30",
-    "searched": "17 sponsor press releases (FMP) through 2026-11-30; ClinicalTrials.gov 2026-11-30"
+    "basis": "sponsor press-release headline with results language that names the drug, or names this trial's disease while its text names the drug; outcome not summarised here"
    }
   },
   "dm": "2026-09"
@@ -7416,11 +7545,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-04-07",
-   "location": "",
-   "organiser_url": "",
+   "location": "Orlando, US",
+   "organiser_url": "https://www.aacr.org/meeting/aacr-annual-meeting-2027/",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7437,11 +7566,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESCMID",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-04-13",
-   "location": "",
-   "organiser_url": "",
+   "location": "Stockholm, SE",
+   "organiser_url": "https://escmid.org/congress-events/escmid-global",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7458,11 +7587,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACC",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-04-12",
-   "location": "",
-   "organiser_url": "",
+   "location": "Houston, US",
+   "organiser_url": "https://accscientificsession.acc.org/",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7479,11 +7608,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAN",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-05-05",
-   "location": "",
-   "organiser_url": "",
+   "location": "Washington DC, US",
+   "organiser_url": "https://www.aan.com/events/upcoming-events",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7500,11 +7629,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/APA",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-05-05",
-   "location": "",
-   "organiser_url": "",
+   "location": "New York, US",
+   "organiser_url": "https://psychiatry.org/Psychiatrists/Meetings",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7521,11 +7650,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASGCT",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-05-07",
-   "location": "",
-   "organiser_url": "",
+   "location": "Philadelphia, US",
+   "organiser_url": "https://annualmeeting.asgct.org/about/future-annual-meetings",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7542,11 +7671,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Breast",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-05-14",
-   "location": "",
-   "organiser_url": "",
+   "location": "Milan, IT",
+   "organiser_url": "https://www.esmo.org/meeting-calendar/esmo-breast-cancer-2027",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7563,11 +7692,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/HRS",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-05-16",
-   "location": "",
-   "organiser_url": "",
+   "location": "San Francisco, US",
+   "organiser_url": "https://www.hrsonline.org/event/heart-rhythm-2027/",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7584,11 +7713,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATS",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-05-19",
-   "location": "",
-   "organiser_url": "",
+   "location": "New Orleans, US",
+   "organiser_url": "https://site.thoracic.org/conference",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7605,11 +7734,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/DDW",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-05-18",
-   "location": "",
-   "organiser_url": "",
+   "location": "Washington DC, US",
+   "organiser_url": "https://ddw.org/",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7626,11 +7755,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AUA",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-05-24",
-   "location": "",
-   "organiser_url": "",
+   "location": "San Diego, US",
+   "organiser_url": "https://www.auanet.org/AUA2027/for-exhibitors",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7647,11 +7776,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERA",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-06-06",
-   "location": "",
-   "organiser_url": "",
+   "location": "Rotterdam, NL",
+   "organiser_url": "https://www.era-online.org/events/rotterdam-2027/scientific-programme/",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7668,11 +7797,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-06-08",
-   "location": "",
-   "organiser_url": "",
+   "location": "Chicago, US",
+   "organiser_url": "https://www.asco.org/annual-meeting",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7689,11 +7818,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENDO",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-06-07",
-   "location": "",
-   "organiser_url": "",
+   "location": "Toronto, CA",
+   "organiser_url": "https://endocrine.org/meetings-and-events/endo-future-meetings",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7710,11 +7839,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EULAR",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-06-12",
-   "location": "",
-   "organiser_url": "",
+   "location": "Berlin, DE",
+   "organiser_url": "https://congress.eular.org/about",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7731,11 +7860,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EHA",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-06-13",
-   "location": "",
-   "organiser_url": "",
+   "location": "Barcelona, ES",
+   "organiser_url": "https://ehaweb.org/connect-network/eha2027-congress",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7752,11 +7881,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAN",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-06-15",
-   "location": "",
-   "organiser_url": "",
+   "location": "Gothenburg, SE",
+   "organiser_url": "https://ean.org/meet/congresses/future-congresses",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7773,11 +7902,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASL",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-06-19",
-   "location": "",
-   "organiser_url": "",
+   "location": "London, UK",
+   "organiser_url": "https://www.easlcongress.eu/",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7794,11 +7923,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADA",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-06-21",
-   "location": "",
-   "organiser_url": "",
+   "location": "Washington DC, US",
+   "organiser_url": "https://professional.diabetes.org/scientific-sessions",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7815,11 +7944,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISTH",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-06-30",
-   "location": "",
-   "organiser_url": "",
+   "location": "Vancouver, CA",
+   "organiser_url": "https://www.isth.org/page/FutureMeetings",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7836,11 +7965,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAIC",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-07-21",
-   "location": "",
-   "organiser_url": "",
+   "location": "Chicago, US",
+   "organiser_url": "https://aaic.alz.org/",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7857,11 +7986,11 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESC",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-08-30",
-   "location": "",
-   "organiser_url": "",
+   "location": "Milan, IT",
+   "organiser_url": "https://www.escardio.org/events/congresses/esc-congress/future-destinations/",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -7878,11 +8007,284 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERS",
-  "ua": "2026-11-30T05:21:13Z",
+  "ua": "2026-11-30T13:24:02Z",
   "_d": {
    "end": "2027-09-14",
-   "location": "",
-   "organiser_url": "",
+   "location": "Milan, IT",
+   "organiser_url": "https://www.ersnet.org/congress-and-events/congress",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_wclc_2027-09-11",
+  "t": "WCLC",
+  "company": "IASLC World Conference on Lung Cancer",
+  "d": "2027-09-11",
+  "dp": "day",
+  "name": "IASLC World Conference on Lung Cancer",
+  "type": "Conference",
+  "ta": "Oncology, lung",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/WCLC",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-09-14",
+   "location": "Denver, US",
+   "organiser_url": "https://www.iaslc.org/node/38412",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_astro_2027-09-18",
+  "t": "ASTRO",
+  "company": "ASTRO Annual Meeting",
+  "d": "2027-09-18",
+  "dp": "day",
+  "name": "ASTRO Annual Meeting",
+  "type": "Conference",
+  "ta": "Radiation oncology",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/ASTRO",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-09-22",
+   "location": "Chicago, US",
+   "organiser_url": "https://www.astro.org/news-and-publications/astrogram/2026/astrogram_101426",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_easd_2027-09-20",
+  "t": "EASD",
+  "company": "European Association for the Study of Diabetes",
+  "d": "2027-09-20",
+  "dp": "day",
+  "name": "European Association for the Study of Diabetes",
+  "type": "Conference",
+  "ta": "Diabetes and metabolic",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/EASD",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-09-24",
+   "location": "Budapest, HU",
+   "organiser_url": "https://www.easd.org/annual-meeting/easd-2027/",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_ectrims_2027-10-05",
+  "t": "ECTRIMS",
+  "company": "ECTRIMS Congress",
+  "d": "2027-10-05",
+  "dp": "day",
+  "name": "ECTRIMS Congress",
+  "type": "Conference",
+  "ta": "Multiple sclerosis",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/ECTRIMS",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-10-08",
+   "location": "Vienna, AT",
+   "organiser_url": "https://ectrims.eu/events-ectrims-congress",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_idweek_2027-10-06",
+  "t": "IDWeek",
+  "company": "IDSA/SHEA/HIVMA IDWeek",
+  "d": "2027-10-06",
+  "dp": "day",
+  "name": "IDSA/SHEA/HIVMA IDWeek",
+  "type": "Conference",
+  "ta": "Infectious disease",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/IDWeek",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-10-09",
+   "location": "Boston, US",
+   "organiser_url": "https://www.idweek.org/",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_asn_2027-10-27",
+  "t": "ASN",
+  "company": "ASN Kidney Week",
+  "d": "2027-10-27",
+  "dp": "day",
+  "name": "ASN Kidney Week",
+  "type": "Conference",
+  "ta": "Nephrology",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/ASN",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-10-31",
+   "location": "San Diego, US",
+   "organiser_url": "https://www.asn-online.org/education/kidneyweek/archives/future.aspx",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_acr_2027-10-29",
+  "t": "ACR",
+  "company": "ACR Convergence",
+  "d": "2027-10-29",
+  "dp": "day",
+  "name": "ACR Convergence",
+  "type": "Conference",
+  "ta": "Rheumatology",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/ACR",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-11-03",
+   "location": "San Francisco, US",
+   "organiser_url": "https://rheumatology.org/annual-meeting-hotels",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_sitc_2027-11-03",
+  "t": "SITC",
+  "company": "Society for Immunotherapy of Cancer",
+  "d": "2027-11-03",
+  "dp": "day",
+  "name": "Society for Immunotherapy of Cancer",
+  "type": "Conference",
+  "ta": "Cancer immunotherapy",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/SITC",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-11-07",
+   "location": "National Harbor, US",
+   "organiser_url": "https://www.sitcancer.org/2027/home",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_aha_2027-11-05",
+  "t": "AHA",
+  "company": "American Heart Association Scientific Sessions",
+  "d": "2027-11-05",
+  "dp": "day",
+  "name": "American Heart Association Scientific Sessions",
+  "type": "Conference",
+  "ta": "Cardiovascular",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/AHA",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-11-08",
+   "location": "Boston, US",
+   "organiser_url": "https://professional.heart.org/en/meetings",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_aao_2027-11-12",
+  "t": "AAO",
+  "company": "American Academy of Ophthalmology Annual Meeting",
+  "d": "2027-11-12",
+  "dp": "day",
+  "name": "American Academy of Ophthalmology Annual Meeting",
+  "type": "Conference",
+  "ta": "Ophthalmology and ocular gene therapy",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/AAO",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-11-15",
+   "location": "Las Vegas, US",
+   "organiser_url": "https://www.aao.org/annual-meeting/past-and-future-meetings",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_aes_2027-12-03",
+  "t": "AES",
+  "company": "American Epilepsy Society Annual Meeting",
+  "d": "2027-12-03",
+  "dp": "day",
+  "name": "American Epilepsy Society Annual Meeting",
+  "type": "Conference",
+  "ta": "Epilepsy",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/AES",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-12-07",
+   "location": "Baltimore, US",
+   "organiser_url": "https://aesnet.org/AES-annual-meeting/general-information/future-meetings",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_ctad_2027-12-07",
+  "t": "CTAD",
+  "company": "Clinical Trials on Alzheimer's Disease",
+  "d": "2027-12-07",
+  "dp": "day",
+  "name": "Clinical Trials on Alzheimer's Disease",
+  "type": "Conference",
+  "ta": "Alzheimer's disease",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/CTAD",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-12-10",
+   "location": "Barcelona, ES",
+   "organiser_url": "https://www.ctad-alzheimer.com/",
+   "presenters": [],
+   "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
+  }
+ },
+ {
+  "id": "conf_sabcs_2027-12-07",
+  "t": "SABCS",
+  "company": "San Antonio Breast Cancer Symposium",
+  "d": "2027-12-07",
+  "dp": "day",
+  "name": "San Antonio Breast Cancer Symposium",
+  "type": "Conference",
+  "ta": "Breast cancer",
+  "cap": "",
+  "st": "Scheduled",
+  "url": "/conference/SABCS",
+  "ua": "2026-11-30T13:24:02Z",
+  "_d": {
+   "end": "2027-12-10",
+   "location": "San Antonio, US",
+   "organiser_url": "https://sabcs.org/media/future-symposia/",
    "presenters": [],
    "presenter_note": "Presenters are sourced from company filings and releases; this is not the organiser's programme."
   }
@@ -10441,7 +10843,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/VRTX-povetacicept",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": null,
    "indication": "IgA nephropathy",
@@ -10497,7 +10899,7 @@ export default [
   "cap": "Micro",
   "st": "Upcoming",
   "url": "/pdufa/VNDA-imsidolimab",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": null,
    "indication": null,
@@ -11040,7 +11442,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/CORT-relacorilant",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": {
     "nct": "NCT06108219"
@@ -11131,11 +11533,11 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/MLYS-lorundrostat",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": null,
    "indication": "Hypertension",
-   "market_cap_usd": 1355809033.0,
+   "market_cap_usd": 1355809094.0,
    "cash_runway_months": 56.8,
    "days_to_decision": 165,
    "cohort_move_median_pct": -0.01,
@@ -11169,7 +11571,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/GILD-anito-cel",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "review": "BLA accepted; pivotal Phase 2 iMMagine-1",
    "note": "PDUFA action date stated by the sponsor",
@@ -11201,7 +11603,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/PRAX-relutrigine",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": {
     "nct": "NCT05818553",
@@ -11266,7 +11668,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/VTRS-mr-107a-02",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "indication": "Moderate-to-severe acute pain (non-opioid)",
    "source_note": "Re-added 2026-08-13 after dataset loss; NDA accepted 2026-05-18, PDUFA 2026-12-27 per Viatris release.",
@@ -11297,7 +11699,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/COGT-bezuclastinib-summit",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": null,
    "indication": "Nonadvanced systemic mastocytosis (NonAdvSM)",
@@ -12167,7 +12569,7 @@ export default [
   "ta": "Immunology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/RHHBY-gazyva",
   "_d": {
    "indication": "Systemic lupus erythematosus (SLE)",
@@ -12559,7 +12961,7 @@ export default [
   "ta": "Neurology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": null,
    "indication": "Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD)",
@@ -12776,7 +13178,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/DYN-z-rostudirsen",
   "_d": {
    "indication": "Duchenne muscular dystrophy amenable to exon 51 skipping",
@@ -12842,7 +13244,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/PRAX-ulixacaltamide",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": {
     "nct": "NCT05818553",
@@ -12895,7 +13297,7 @@ export default [
   "oc": null,
   "dcd": null,
   "url": "/pdufa/PHAR-joenja",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": null,
    "indication": "Activated PI3K-delta syndrome (APDS), children aged 4 years and older weighing 13 kg or more (lower-dose formulation)",
@@ -12904,7 +13306,7 @@ export default [
    "source_quote": "PDUFA target action date of January 30, 2027",
    "review": "Supplemental NDA for lower doses of Joenja, accepted with Priority Review (6-K of September 25, 2026). Follows the September 11, 2026 approval for children aged 4 to 11 weighing at least 27 kg.",
    "prior_decision": "/fda-decision/PHAR-2026-09-11",
-   "market_cap_usd": 810750858.0,
+   "market_cap_usd": 815019974.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
@@ -12928,7 +13330,7 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/AGIO-mitapivat",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": null,
    "indication": "Sickle cell disease (sNDA)",
@@ -12976,7 +13378,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/GILD-yeztugo",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": {
     "nct": "NCT06333808",
@@ -13025,7 +13427,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/BBIO-infigratinib",
   "_d": {
    "indication": "Children with achondroplasia",
@@ -13058,7 +13460,7 @@ export default [
   "ta": "Oncology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/VSTM-avmapki-fakzynja-blister-pack",
   "_d": {
    "indication": "New blister-pack presentation of the approved AVMAPKI FAKZYNJA co-pack (priority review)",
@@ -13089,7 +13491,7 @@ export default [
   "ta": "Oncology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/RHHBY-lunsumio-polivy",
   "_d": {
    "indication": "With Polivy (polatuzumab vedotin), relapsed or refractory large B-cell lymphoma after at least one prior line of systemic therapy",
@@ -13123,7 +13525,7 @@ export default [
   "ta": "Ophthalmology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/BLTE-tinlarebant",
   "_d": {
    "indication": "Stargardt disease type 1 (STGD1)",
@@ -13243,7 +13645,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/ARQT-zoryve",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": {
     "nct": "NCT04655313",
@@ -13288,7 +13690,7 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/CGEM-zipalertinib",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": null,
    "indication": "Relapsed EGFR exon 20 insertion non-small cell lung cancer",
@@ -13325,7 +13727,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/APMD-ad109",
   "_d": {
    "indication": "Obstructive sleep apnea",
@@ -13357,7 +13759,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/BMRN-voxzogo-achondroplasia",
   "_d": {
    "indication": "Children with achondroplasia (application for full approval)",
@@ -13446,7 +13848,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/PVLA-qtorin-rapamycin",
   "_d": {
    "indication": "Microcystic lymphatic malformations",
@@ -13479,7 +13881,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/EXEL-zanzalintinib",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": null,
    "indication": "2L metastatic colorectal cancer",
@@ -13526,7 +13928,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/NTLA-lonvo-z",
   "_d": {
    "indication": "Hereditary angioedema",
@@ -13558,7 +13960,7 @@ export default [
   "ta": "Hematology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/BMY-reblozyl-mf",
   "_d": {
    "indication": "Adults with myelofibrosis-associated anemia receiving red blood cell transfusions, with concomitant JAK inhibitor therapy",
@@ -13739,7 +14141,7 @@ export default [
   "ta": "Immunology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/AQST-anaphylm",
   "_d": {
    "indication": "Anaphylaxis (Class 2 resubmission after the January 30, 2026 CRL)",
@@ -13771,7 +14173,7 @@ export default [
   "ta": "Infectious Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/MRK-enflonsia",
   "_d": {
    "indication": "RSV lower respiratory tract disease in children under 2 at increased risk, through their second RSV season",
@@ -13803,7 +14205,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/ETON-libervant",
   "_d": {
    "indication": "Seizure clusters, expansion to patients ages 6 to 11",
@@ -14111,7 +14513,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/HRMY-pitolisant-gr",
   "_d": {
    "indication": "Pitolisant gastro-resistant formulation (NDA accepted July 2026)",
@@ -14144,7 +14546,7 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/INBX-ozekibart",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": null,
    "indication": "Unresectable or metastatic conventional chondrosarcoma",
@@ -14410,7 +14812,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/JAZZ-cannabidiol-capsule",
   "_d": {
    "indication": "Oral cannabidiol capsule formulation",
@@ -14442,7 +14844,7 @@ export default [
   "ta": "Infectious Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/MRK-idvynso",
   "_d": {
    "indication": "Adults with HIV-1 infection (treatment-naive; 96-week data in virologically suppressed adults)",
@@ -14475,7 +14877,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/PHVS-deucrictibant-ir",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": null,
    "indication": "Hereditary angioedema, on-demand",
@@ -14511,7 +14913,7 @@ export default [
   "ta": "Oncology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/IMNM-varegacestat",
   "_d": {
    "indication": "Adults with desmoid tumors",
@@ -14544,7 +14946,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/AXSM-axs-12",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": null,
    "indication": "Cataplexy in narcolepsy",
@@ -14575,7 +14977,7 @@ export default [
   "ta": "Neurology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/QURE-amt-130",
   "_d": {
    "indication": "Huntington's disease (Accelerated Approval pathway; FDA tentatively plans an advisory committee)",
@@ -14608,7 +15010,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/BBIO-encaleret",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "_d": {
    "nct_id": null,
    "indication": null,
@@ -14638,7 +15040,7 @@ export default [
   "ta": "Hematology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/BMY-mezigdomide",
   "_d": {
    "indication": "Relapsed or refractory multiple myeloma",
@@ -14809,7 +15211,7 @@ export default [
   "ta": "Immunology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/ZBIO-obexelimab",
   "_d": {
    "indication": "IgG4-related disease",
@@ -14841,7 +15243,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/BMRN-voxzogo-hypochondroplasia",
   "_d": {
    "indication": "Hypochondroplasia",
@@ -14873,7 +15275,7 @@ export default [
   "ta": "Oncology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/URGN-ugn-103",
   "_d": {
    "indication": "Low-grade intermediate-risk non-muscle invasive bladder cancer (LG-IR-NMIBC)",
@@ -15094,7 +15496,7 @@ export default [
   "ta": "Oncology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/MRK-sac-tmt",
   "_d": {
    "indication": "Adults with endometrial cancer previously treated with platinum chemotherapy and a PD-1/PD-L1 inhibitor",
@@ -15162,7 +15564,7 @@ export default [
   "ta": "Oncology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/COGT-bezuclastinib-advsm",
   "_d": {
    "indication": "Advanced systemic mastocytosis",
@@ -24129,7 +24531,7 @@ export default [
   "ta": "Hematology",
   "cap": "Nano",
   "st": "Upcoming",
-  "ua": "2026-11-30T05:01:17Z",
+  "ua": "2026-11-30T13:03:06Z",
   "url": "/pdufa/KPTI-xpovio-myelofibrosis",
   "_d": {
    "indication": "Myelofibrosis, in combination with ruxolitinib",

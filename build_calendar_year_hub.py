@@ -115,6 +115,9 @@ def main():
         doc = re.sub(r'<div class="pn">.*?</div>', f'<div class="pn"><a href="/calendar">&larr; {cal_year} calendar</a>'
                      f'<a href="/calendar/{y}/{months[0][0]}">{mname0} &rarr;</a></div>', doc, count=1, flags=re.S)
         doc = re.sub(r'<span class="count">[^<]*</span>', f'<span class="count">{n} PDUFA dates</span>', doc, count=1)
+        # the month page's own 'PDUFA dates in <Month Year>' sentences (build_month_pdufa_faq.py, between the grid and
+        # the callout since #458) are about that month alone: not carried onto the year page. Run 649 failed here.
+        doc = re.sub(r"<!--MPF:BEGIN-->.*?<!--MPF:END-->", "", doc, flags=re.S)
         g = doc.index('<div class="grid" style="margin-top:12px">')
         ge = doc.index('</div><div class="callout">', g) + len("</div>")
         doc = doc[:g] + "".join(body) + doc[ge:]
