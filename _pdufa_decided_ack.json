@@ -9,6 +9,12 @@
    "why": "The WILSERDLY approval is giredestrant with everolimus in ESR1-mutated advanced breast cancer (evERA). This row is the separate lidERA NDA in ER+ early breast cancer (adjuvant), Priority Review, PDUFA November 30, 2026 per Genentech's June 1, 2026 release; no FDA action on it found as of Nov 18."},
   {"ticker": "RHHBY", "date": "2026-11-30", "checked": "2026-11-18",
    "url_prefix": "https://www.globenewswire.com/news-release/2026/11/16/3404197/",
-   "why": "Roche's own Nov 16, 2026 release of the same WILSERDLY approval (giredestrant with everolimus, ESR1-mutated locally advanced or metastatic breast cancer, evERA) acked above from Genentech's release. Not the lidERA early breast cancer NDA this row tracks."}
+   "why": "Roche's own Nov 16, 2026 release of the same WILSERDLY approval (giredestrant with everolimus, ESR1-mutated locally advanced or metastatic breast cancer, evERA) acked above from Genentech's release. Not the lidERA early breast cancer NDA this row tracks."},
+  {"ticker": "COGT", "date": "2026-12-30", "checked": "2026-11-30",
+   "url_prefix": "https://www.globenewswire.com/news-release/2026/11/24/3409390/",
+   "why": "The EKITNA approval is bezuclastinib with sunitinib in GIST (PEAK), NDA221283, the one bezuclastinib application openFDA lists (read 2026-11-30); the release names GIST only. Cogent's Q3 2026 release (8-K EX-99.1, Nov 5, 2026) gives the SUMMIT NonAdvSM application its own PDUFA date of December 30, 2026; no FDA action on it found as of Nov 30."},
+  {"ticker": "COGT", "date": "2027-06-29", "checked": "2026-11-30",
+   "url_prefix": "https://www.globenewswire.com/news-release/2026/11/24/3409390/",
+   "why": "Same EKITNA GIST approval as above. Cogent's Q3 2026 release (8-K EX-99.1, Nov 5, 2026) gives the AdvSM application its own PDUFA date of June 29, 2027; no FDA action on it found as of Nov 30."}
  ]
 }
