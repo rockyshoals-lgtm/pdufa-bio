@@ -76,6 +76,16 @@ def _day_bar_final(iso_day):
         (now_et.hour, now_et.minute) >= (16, 10)
 
 
+def _today_et():
+    """Today's date in ET (RULE 1: this machine is Pacific)."""
+    try:
+        from zoneinfo import ZoneInfo
+        return dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    except Exception:
+        u = dt.datetime.now(dt.timezone.utc)
+        return (u - dt.timedelta(hours=4 if 3 <= u.month <= 11 else 5)).date().isoformat()
+
+
 def label_is_past(label):
     """True if a section label ('June 2026', 'Q2 2026 (est.)', 'H1 2026 (est.)') is fully in the past."""
     s = label.replace("(est.)", "").strip()
@@ -193,22 +203,31 @@ def build_section(readouts, key, limit):
     for c in confirmed:
         mv = c.get("day_move_pct")
         d = str(c.get("reported_date") or "")
+        rday = d        # the session whose close is the reaction (d, or the next session after a non-trading day)
         if mv is None and d:
             # self-healing: entry written before the close (or without prices) -- compute from
             # Polygon at build time; render honestly as pending until the day's bar exists.
             pc, dc = c.get("prior_close"), c.get("day_close")
             if key:
                 start = (dt.date.fromisoformat(d) - dt.timedelta(days=9)).isoformat()
-                bars = poly_daily_dated(key, c.get("t", ""), start, d)
+                # 2026-11-29 (live check): a release dated a Saturday or Sunday (MLYS Nov 8, ZYME Oct 24,
+                # ALNY Nov 8) has no bar on its own date, so it said "reported today ... close pending" for
+                # weeks. Its reaction is the first session after the release: fetch a few days past d.
+                end = (dt.date.fromisoformat(d) + dt.timedelta(days=5)).isoformat()
+                bars = poly_daily_dated(key, c.get("t", ""), start, end)
                 pcs = [cl for bd, cl in bars if bd < d]
-                dcs = [cl for bd, cl in bars if bd == d]
                 if pcs:
                     pc = pcs[-1]
+                if not any(bd == d for bd, _ in bars) and _day_bar_final(d):
+                    nxt = [bd for bd, _ in bars if bd > d]
+                    if nxt:
+                        rday = nxt[0]
+                dcs = [cl for bd, cl in bars if bd == rday]
                 # Polygon returns TODAY'S IN-PROGRESS bar while the market is open -- on first
                 # run this rendered an intraday +55.2% for AMLX under a label that says "close
                 # reaction". Only accept the reported-day bar as final once the ET clock is past
                 # the close (or the day is over). RULE 1: this machine is Pacific; decide in ET.
-                if dcs and _day_bar_final(d):
+                if dcs and _day_bar_final(rday):
                     dc = dcs[-1]
             if pc and dc:
                 mv = (dc / pc - 1) * 100.0
@@ -217,13 +236,19 @@ def build_section(readouts, key, limit):
                else "#ff7a72")
         badge = ("&#10003; positive" if oc == "positive"
                  else "&#10007; negative" if oc == "negative" else esc(oc))
-        if mv is None:
+        if mv is None and d and _day_bar_final(d) and rday == d and d < _today_et():
+            # a past day with no price data: say so, never "reported today"
+            tail = ('<div style="margin-left:auto;color:#7c93b6;font-size:12px">no price data</div>')
+            sub = "no close found for the reaction session"
+        elif mv is None:
             tail = ('<div style="margin-left:auto;color:#7c93b6;font-size:12px">close pending</div>')
-            sub = "reported today; day-of close is logged after the market close"
+            sub = ("reported today; day-of close is logged after the market close" if rday == d
+                   else f"released on a non-trading day; the {esc(rday)} close is logged after the market close")
         else:
             tail = (f'<div style="margin-left:auto;font-weight:800;color:{col}">'
                     f'{"+" if mv >= 0 else ""}{mv:.1f}%</div>')
-            sub = "day-of close reaction, confirmed against the company release"
+            sub = ("day-of close reaction, confirmed against the company release" if rday == d
+                   else f"released on a non-trading day; reaction is the {esc(rday)} close")
         crows.append(
             f'<a class="row" href="{esc(c.get("source_url") or "#")}" rel="nofollow" '
             f'style="display:flex;align-items:center;gap:12px;border-left:3px solid {col};'
