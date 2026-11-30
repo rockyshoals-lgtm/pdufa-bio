@@ -4,7 +4,8 @@
 (four said 2) over an "FDA decision history (N)" heading with no row under it, and their descriptions promised
 "Source document and measured run-up on every one". /ticker/IONI (I-ON Digital Corp.) claimed the Dawnzera approval
 that belongs to Ionis (IONS). fix_ticker_hub_counts.py now corrects any such hub on every rebuild; this fails the
-rebuild if one is left, and checks itself on planted pages first so a layout change cannot make it pass vacuously.
+rebuild if one is left. It checks its own detector on planted snippets first, and fails if no real hub has a history
+heading, a summary count or a run-up table, so a layout change that blinds it turns CI red instead of green.
 """
 import glob
 import io
@@ -14,7 +15,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, ROOT)
-from fix_ticker_hub_counts import counts, wrong, fix_counts, HEAD, STUDY, ZERO_D, ZERO_S, ABOVE  # noqa: E402
+from fix_ticker_hub_counts import counts, wrong, fix_counts, HEAD, STUDY, ZERO_D, ZERO_S, ABOVE, ld_lists  # noqa: E402
 
 SITE = os.path.join(ROOT, "pdufa_site_src")
 
@@ -38,6 +39,17 @@ def self_check():
              '0 past FDA decisions</div>S\'s FDA decisions in the run-up study (n=3), so the decision history above '
              'does not list them.')
     assert says_none(table), table
+    tail = table.replace('0 past FDA decisions."', '0 past FDA decisions. Source document and measured run-up on every one."')
+    assert says_none(tail.replace("<div class=\"sub\">S · 0 past FDA decisions</div>", "").replace(
+        ", so the decision history above does not list them.", "")), tail
+    # a stale description or JSON-LD count alone is a fault, and the fixer counts the history section only
+    desc = ok.replace('<div class="sub">', '<meta name="description" content="X hub. 2 past FDA decisions. Source '
+                      'document and measured run-up on every one."><div class="sub">')
+    assert wrong(desc) and not wrong(fix_counts(desc)), fix_counts(desc)
+    ld = ok + ('<script type="application/ld+json">{"@graph": [{"@type": "ItemList", "numberOfItems": 2, '
+               '"itemListElement": [{"position": 1}]}]}</script>')
+    assert wrong(ld) and ld_lists(fix_counts(ld)) == [(1, 1)], fix_counts(ld)
+    assert counts(fix_counts(later))[0] is None and "no past FDA decision on file" in fix_counts(later), fix_counts(later)
 
 
 def says_none(doc):
@@ -52,17 +64,20 @@ def main():
     if not hubs:
         print("FAIL: no ticker hubs found")
         return 1
-    bad, seen = [], 0
+    bad, seen, subs, tables = [], 0, 0, 0
     for p in hubs:
         doc = io.open(p, encoding="utf-8", errors="replace").read()
         h, s, rows = counts(doc)
         seen += h is not None
+        subs += s is not None
+        tables += bool(STUDY.search(doc))
         if wrong(doc):
             bad.append((os.path.basename(os.path.dirname(p)), h, s, rows))
         elif says_none(doc):
             bad.append((os.path.basename(os.path.dirname(p)), "none", "0 or none, under a run-up table of decisions", rows))
-    if not seen:
-        print("FAIL: no hub has an 'FDA decision history' heading; the layout changed and this guard reads nothing")
+    if not seen or not subs or not tables:
+        print(f"FAIL: hubs with a history heading {seen}, a summary count {subs}, a run-up table {tables}; "
+              "the layout changed and this guard reads nothing")
         return 1
     for tk, h, s, rows in bad:
         print(f"  FAIL /ticker/{tk}: heading says {h}, summary says {s}, the page shows {rows} decision row(s)")
