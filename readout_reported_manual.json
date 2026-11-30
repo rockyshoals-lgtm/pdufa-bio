@@ -646,6 +646,17 @@
    "trial": "Phase 1 (randomized dose-optimization portion)",
    "indication": "platinum-resistant ovarian cancer (PROC)",
    "note": "past-results sweep 2026-11-29: the company reported before the site listed a readout; red-teamed against the release page and the press-release feed"
+  },
+  {
+   "id": "readout_actu_2026-12-15",
+   "t": "ACTU",
+   "drug": "elraglusib (9-ING-41) + FOLFIRINOX + losartan",
+   "reported_date": "2026-06-01",
+   "outcome": "reported",
+   "summary": "Actuate Therapeutics, Inc. reported this readout on 2026-06-01: “Actuate Therapeutics Announces ASCO Poster Presentations Demonstrating Compelling Clinical and Biomarker Data for Elraglusib in First-Line Metastatic Pancreatic Cancer” (company press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/06/01/3304175/0/en/actuate-therapeutics-announces-asco-poster-presentations-demonstrating-compelling-clinical-and-biomarker-data-for-elraglusib-in-first-line-metastatic-pancreatic-cancer.html",
+   "guided_window": "",
+   "note": "early-readout sweep 2026-11-29: the sponsor reported before the registry primary-completion window; red-teamed against the release and the registry"
   }
  ]
 }

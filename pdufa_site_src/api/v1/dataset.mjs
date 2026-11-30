@@ -10430,15 +10430,15 @@ export default [
   "id": "readout_actu_2026-12-15",
   "t": "ACTU",
   "company": "Actuate Therapeutics, Inc.",
-  "d": "2026-12-15",
-  "dp": "month",
+  "d": "2026-06-01",
+  "dp": "day",
   "name": "elraglusib (9-ING-41) + FOLFIRINOX + losartan",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Estimated",
-  "url": "https://clinicaltrials.gov/study/NCT05077800",
-  "ua": "2026-07-11T15:23:27Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/06/01/3304175/0/en/actuate-therapeutics-announces-asco-poster-presentations-demonstrating-compelling-clinical-and-biomarker-data-for-elraglusib-in-first-line-metastatic-pancreatic-cancer.html",
+  "ua": "2026-11-30T00:25:44Z",
   "_d": {
    "nct_id": {
     "nct": "NCT05077800",
@@ -10450,18 +10450,36 @@ export default [
     "title": "A Phase II Study of FOLFIRINOX Combined With the Glycogen Synthase Kinase-3 Beta (GSK-3 β) Inhibitor Elraglusib and the Transforming Growth Factor-β (TGF-β) Inhibitor Losartan in Patients With Untreated Metastatic Pancreatic Adenocarcinoma",
     "brief_title": "FOLFIRINOX + Elraglusib + Losartan In Pancreatic Cancer"
    },
-   "indication": null,
+   "indication": "untreated metastatic pancreatic ductal adenocarcinoma",
    "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
+   "source": "company release (sponsor reported results before the registry window)",
    "source_url": "https://clinicaltrials.gov/study/NCT05077800",
    "ta_basis": "ClinicalTrials.gov conditions: Pancreatic Adenocarcinoma, Pancreatic Adenocarcinoma Metastatic",
    "name_fix": {
     "checked": "2026-11-17",
     "was": "Losartan",
     "why": "the linked ClinicalTrials.gov record tests elraglusib (9-ING-41) + FOLFIRINOX + losartan, not Losartan"
+   },
+   "date_history": [
+    {
+     "date": "2026-12-15",
+     "note": "date the row was keyed on when created"
+    },
+    {
+     "date": "2026-06-01",
+     "changed": "2026-11-29",
+     "why": "The sponsor's release of 2026-06-01 reports this trial's results (the ASCO poster's title is the registry record's official title (Phase 2, four arms of FOLFIRINOX with or without elraglusib and losartan, untreated metastatic pancreatic cancer), and the release reports median progression-free survival, the registry's primary measure). A reported row carries the day it was reported. Was 2026-12-15 (month), the registry primary-completion estimate."
+    }
+   ],
+   "review": "Actuate Therapeutics, Inc. reported this readout on 2026-06-01: “Actuate Therapeutics Announces ASCO Poster Presentations Demonstrating Compelling Clinical and Biomarker Data for Elraglusib in First-Line Metastatic Pancreatic Cancer” (company press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/06/01/3304175/0/en/actuate-therapeutics-announces-asco-poster-presentations-demonstrating-compelling-clinical-and-biomarker-data-for-elraglusib-in-first-line-metastatic-pancreatic-cancer.html",
+   "program": "elraglusib (9-ING-41) + FOLFIRINOX + losartan",
+   "trial": "Phase 2 four-arm, multi-institutional study (sponsor-investigator Colin D. Weekes, MD, PhD; Mass General)",
+   "early_readout_check": {
+    "checked": "2026-11-29",
+    "basis": "the ASCO poster's title is the registry record's official title (Phase 2, four arms of FOLFIRINOX with or without elraglusib and losartan, untreated metastatic pancreatic cancer), and the release reports median progression-free survival, the registry's primary measure"
    }
-  },
-  "dm": "2026-12"
+  }
  },
  {
   "id": "readout_adct_2026-12-15",

@@ -1169,6 +1169,13 @@
    "was": "Achieve Life Sciences' page showed only the ticker ACHV, its former Nasdaq symbol.",
    "now": "The page now says the company trades on Nasdaq as QUIT (doing business as AchieveRx), as its Nov 9, 2026 release states, and /ticker/QUIT leads to it. The page keeps the ACHV address so existing links still work.",
    "source": "Achieve Life Sciences press release, Nov 9, 2026 (GlobeNewswire)"
+  },
+  {
+   "date": "2026-11-29",
+   "page": "/ticker/ACTU",
+   "was": "Actuate's Phase 2 trial of elraglusib with FOLFIRINOX and losartan in metastatic pancreatic cancer (NCT05077800) was listed as an upcoming readout, estimated December 2026 from the registry.",
+   "now": "Listed as reported on Jun 1, 2026, when Actuate released the trial's progression-free survival data at ASCO.",
+   "source": "Actuate Therapeutics press release, Jun 1, 2026 (GlobeNewswire)"
   }
  ],
  "legacy": [
