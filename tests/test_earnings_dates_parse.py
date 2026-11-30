@@ -402,6 +402,15 @@ BSEM_S = _it("2025-04-07 16:05:00", "BioStem Technologies to Report Fourth Quart
              "2025", "d-bsem-s", "(OTC: BSEM)")
 BSEM_P = _it("2025-04-14 16:14:00", "BioStem Technologies Reports Record Preliminary Fourth-Quarter Net Revenue of $102.9 "
              "Million and Preliminary Full-Year 2024 Net Revenue", "d-bsem-p", "(OTC: BSEM)")
+TURN_S = _it("2024-02-15 16:05:00", "180 Degree Capital Corp. to Report Fourth Quarter 2023 Financial Results on "
+             "Tuesday, February 20, 2024, and to Host a Conference Call on Wednesday, February 21, 2024", "d-turn-s",
+             "MONTCLAIR, N.J., Feb. 15, 2024 (GLOBE NEWSWIRE) -- 180 Degree Capital Corp. (NASDAQ: TURN) will announce "
+             "its fourth quarter 2023 financial results on Tuesday, February 20, 2024, shortly after the close of the "
+             "public markets.")
+TURN_D = _it("2024-02-20 16:05:00", "180 Degree Capital Corp. Reports Net Asset Value per Share (\u201cNAV\") of $5.02, "
+             "Comprised of 99% Cash and Public Securities, as of December 31, 2023", "d-turn-d",
+             "MONTCLAIR, N.J., Feb. 20, 2024 (GLOBE NEWSWIRE) -- 180 Degree Capital Corp. (NASDAQ:TURN) today reported "
+             "its financial results as of December 31, 2023")
 DAY_OF = [
     ("CRIS", "Curis Inc", [CRIS_S, CRIS_D], "2026Q3"),
     ("RXRX", "Recursion Pharmaceuticals, Inc.", [RXRX_S, RXRX_D], "2026Q2"),
@@ -417,6 +426,11 @@ DAY_OF = [
     ("CRIS", "Curis Inc", [CRIS_S, dict(CRIS_D, title="Curis Provides Third Quarter 2026 Pipeline Update")], None),
     # constructed: guidance on the announced day is not the results
     ("CRIS", "Curis Inc", [CRIS_S, dict(CRIS_D, title="Curis Announces Third Quarter 2026 Revenue Guidance Update")], None),
+    # real: a fund's net asset value as of the quarter's last day, on the day it announced (2026-11-30)
+    ("TURN", "180 Degree Capital Corp.", [TURN_S, TURN_D], "2023Q4"),
+    # constructed: a net asset value as of another quarter's end is not that day's results
+    ("TURN", "180 Degree Capital Corp.", [TURN_S, dict(TURN_D, title=TURN_D["title"].replace("December 31, 2023",
+                                                                                             "September 30, 2023"))], None),
     # real: preliminary figures on the announced day are not the results
     ("BSEM", "BioStem Technologies, Inc.", [BSEM_S, BSEM_P], None),
 ]

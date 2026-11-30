@@ -90,7 +90,8 @@ RULES_VERSION = 4                  # bump when the parse rules change: every ope
 # and it was read as the headline: run 641's 'seen' showed every 6-K exhibit opening "EX-99.1 2 <file>.htm EX-99.1",
 # so no 6-K was ever read as results (argenx Q1 and Q3 2026, Cellectis Q2 2026, PolyPid Q2 and Q3 2024). Those read as
 # not results or preliminary are re-read once without it
-RULES_6K = 4
+# 5: 'unaudited' just before the results words no longer makes a 6-K headline preliminary (Ascentage, March 27, 2025)
+RULES_6K = 5
 # bump when only the 8-K period rules change: 8-Ks read as results with no period are re-read (status kept meanwhile)
 # (2026-11-30, 1: a fiscal quarter whose ordinal matches the calendar quarter ending that day is that calendar quarter,
 # Incyte's 'first fiscal quarter ended March 31, 2024')
@@ -380,7 +381,14 @@ def exhibit_status(text, accepted):
     update is not a results headline."""
     head = re.sub(r"^(?:EX-99\.?1\s+)?(?:\S+\.html?\s+)?(?:Exhibit\s+99\.?1\s+)?", "", text[:600], flags=re.I)[:220]
     pub = dt.date.fromisoformat(accepted[:10]) if accepted else None
-    if P_PRELIM.search(head):
+    # 'Ascentage Pharma Reports Full Year 2024 Unaudited Financial Results and Business Updates': 'unaudited' right
+    # before the results words is the state a foreign filer's annual results release is in when it goes out (the
+    # audit comes with the 20-F), as the newswire rules already read it; 'Preliminary', 'Selected' or 'Estimated'
+    # still mark preliminary figures. 2026-11-30: Ascentage's 6-K of March 27, 2025, the day it had announced, was
+    # read as preliminary and its full year 2024 stayed on /earnings as passed with no results.
+    plain = re.sub(r"\bunaudited\s+(?=(?:(?:annual|interim|consolidated)\s+)?(?:financial\s+)?results\b)", "", head,
+                   flags=re.I)
+    if P_PRELIM.search(plain):
         p, k = period_of(head, pub)
         return "preliminary", p, k
     if is_results(head):
