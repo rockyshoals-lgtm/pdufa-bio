@@ -47,7 +47,13 @@ def test_company_names_canonical():
 
     spellings = collections.defaultdict(set)
     for r in rs:
+        # a Conference row's `t` is the meeting's code and `company` that edition's own title, which can
+        # change by year (ECTRIMS 2026 was the 10th Joint ACTRIMS-ECTRIMS Global Meeting, 2027 the ECTRIMS Congress)
         tk, co = str(r.get("t") or "").upper(), str(r.get("company") or "").strip()
+        if str(r.get("type") or "").strip().lower() == "conference":
+            if ADR.search(co):
+                bad.append(f"{tk}: company field carries listing boilerplate: {co!r}")
+            continue
         if tk and co:
             spellings[tk].add(co)
     for tk, names in sorted(spellings.items()):
