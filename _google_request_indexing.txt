@@ -4,10 +4,10 @@
 https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit	# goal date 2026-12-30: COGT Bezuclastinib (CGT9486) - (SUMMIT)
 https://www.pdufa.bio/changes	# hub, changed 2026-11-30
 https://www.pdufa.bio/corrections	# hub, changed 2026-11-30
+https://www.pdufa.bio/drug	# hub, changed 2026-11-30
 https://www.pdufa.bio/patent-cliff	# hub, changed 2026-11-30
 https://www.pdufa.bio/pdufa-date-changes	# hub, changed 2026-11-30
 https://www.pdufa.bio/conference/AAD	# hub, changed 2026-11-30
 https://www.pdufa.bio/conference/AAIC	# hub, changed 2026-11-30
 https://www.pdufa.bio/conference/AAN	# hub, changed 2026-11-30
 https://www.pdufa.bio/conference/AAO	# hub, changed 2026-11-30
-https://www.pdufa.bio/conference/AASLD	# hub, changed 2026-11-30
