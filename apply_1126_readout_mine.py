@@ -56,8 +56,10 @@ DATASET = os.path.join(HERE, "pdufa_site_src", "api", "v1", "dataset.mjs")
 MANUAL = os.path.join(HERE, "readout_reported_manual.json")
 ACK = os.path.join(HERE, "_readout_watch_ack.json")
 MINE = os.path.join(HERE, "odin_cowork_dropbox", os.environ.get("READOUT_MINE_FILE", "2026-11-26_readout_mine.json"))
-MINED_ON = "2026-11-26"
 TODAY = eastern_today().isoformat()
+# 2026-11-29: was the constant "2026-11-26", so rows added by later batches said they were created and red-teamed
+# on Nov 26. The day a batch is applied is the Eastern date of the run (RULE 1); MINED_ON overrides it.
+MINED_ON = os.environ.get("MINED_ON") or TODAY
 NOW = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 USE = {"CONFIRMED", "FIX"}
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -512,8 +514,8 @@ def main():
         print("dry run: nothing written")
         return 0
     io.open(DATASET, "w", encoding="utf-8", newline="").write(splice(src, rows, orig_ids, remove))
-    io.open(MANUAL, "w", encoding="utf-8").write(json.dumps(man, indent=1, ensure_ascii=False))
-    io.open(ACK, "w", encoding="utf-8").write(json.dumps(ack, indent=1, ensure_ascii=False))
+    io.open(MANUAL, "w", encoding="utf-8").write(json.dumps(man, indent=1, ensure_ascii=False) + "\n")
+    io.open(ACK, "w", encoding="utf-8").write(json.dumps(ack, indent=1, ensure_ascii=False) + "\n")
     # Self-heal 2026-11-27 (rebuild 45940203634): two rows from batch I-L (OLMA, BCTX, Dec 11) crossed into the
     # 14-day window the morning after they were added and blocked the rebuild as "checked: never", though the red
     # team had opened both sources the day before. A row this script adds was just read against its source, so its
