@@ -91,7 +91,7 @@ RULES_VERSION = 4                  # bump when the parse rules change: every ope
 # so no 6-K was ever read as results (argenx Q1 and Q3 2026, Cellectis Q2 2026, PolyPid Q2 and Q3 2024). Those read as
 # not results or preliminary are re-read once without it
 RULES_6K = 4
-# bump when only the 8-K period rules change: 8-Ks read as results with no period are re-read, nothing else
+# bump when only the 8-K period rules change: 8-Ks read as results with no period are re-read (status kept meanwhile)
 # (2026-11-30, 1: a fiscal quarter whose ordinal matches the calendar quarter ending that day is that calendar quarter,
 # Incyte's 'first fiscal quarter ended March 31, 2024')
 RULES_8K = 1
@@ -196,7 +196,13 @@ def period_202(s, pub):
         # ending that day ('first fiscal quarter ended March 31, 2024', Incyte; 'fourth fiscal quarter and year
         # ended December 31, 2023'), the fiscal year is the calendar year and the quarter is that calendar quarter.
         # Replimune's 'first fiscal quarter ended June 30, 2024' (ordinal 1, calendar quarter 2) still gives no key.
-        if (o and ORD[o.lower()] != q) or ((fisc or (yr_kind or "").strip().lower() == "fiscal") and not o):
+        # 'fiscal' just before the match counts as well ('fiscal first quarter ended', 'fiscal quarter ended'), and
+        # so does a fiscal-year label anywhere in the sentence ('third quarter of fiscal 2025, the quarter ended March
+        # 31, 2025', where only the bare 'quarter ended' matches): red team 2026-11-30
+        near = re.search(r"\bfiscal\s+(?:year\s+)?(?:20\d\d\s+)?$", s[max(0, m.start() - 30):m.start()], re.I) or \
+            re.search(r"\bof\s+fiscal\s+(?:year\s+)?20\d\d\b", s, re.I)
+        if (o and ORD[o.lower()] != q) or \
+                ((fisc or near or (yr_kind or "").strip().lower() == "fiscal") and not o):
             return m.group(0), None
         if yr_and and q != 4:
             return m.group(0), None            # 'quarter and year ended June 30': a June fiscal year
@@ -476,14 +482,15 @@ def reopen_6k(cache):
 
 
 def reopen_8k(cache):
-    """On a RULES_8K change, 8-Ks read as results with no period are re-read; nothing else is touched."""
+    """On a RULES_8K change, 8-Ks read as results with no period are marked to be re-read; nothing else is touched.
+    The status is kept until the re-read lands (red team 2026-11-30: build_earnings_pages' day-of-8-K rows need
+    no_period, so a run that hit its time budget before the re-read would have dropped six published periods)."""
     if cache.get("rules_8k") == RULES_8K:
         return
     for ent in (cache.get("tickers") or {}).values():
         for f in (ent.get("filings") or {}).values():
             if f.get("form") == "8-K" and f.get("status") == "no_period":
-                for x in ("status", "period", "period_key", "where"):
-                    f.pop(x, None)
+                f["reread"] = True
     cache["rules_8k"] = RULES_8K
 
 
@@ -668,13 +675,15 @@ def main():
             f = fl.setdefault(acc, {})
             f.update({"form": form, "items": items, "filing_date": fdate, "accepted_et": accepted_et(acct),
                       "url": doc_url(cik, acc, f"{acc}-index.htm")})
-            if f.get("status") and f["status"] != "covered":
+            if f.get("status") and f["status"] != "covered" and not f.get("reread"):
                 continue
             if covered(f["accepted_et"] or fdate, wire.get(tk, [])):
                 f["status"] = "covered"
                 f.pop("seen", None)
+                f.pop("reread", None)
                 continue
-            f.pop("status", None)              # was covered by a newswire row that is gone: open it
+            if not f.get("reread"):
+                f.pop("status", None)          # was covered by a newswire row that is gone: open it
             if form == "6-K" and not near_announced(f["accepted_et"] or fdate, announced.get(tk)):
                 continue                       # not on or just after an announced day: it could never count
             # 6-Ks are many (share notices, AGM papers): only those on or just after an announced day are opened, at
@@ -693,6 +702,7 @@ def main():
             docs6 += form == "6-K"
             tk6 += form == "6-K"
             f.update({"status": st, "period": p, "period_key": k, "where": where})
+            f.pop("reread", None)
             if form == "6-K" and st == "not_results" and LAST_SEEN:
                 f["seen"] = LAST_SEEN[0]       # the public exhibit's opening words, to trace a miss
             else:
