@@ -17328,20 +17328,6 @@
 ]
 },
 {
-"app": "NDA211651",
-"brand": "Talzenna",
-"generic": "talazoparib",
-"sponsor": "Pfizer",
-"kind": "efficacy supplement",
-"sub": "SUPPL-14",
-"class": "Efficacy",
-"date": "2026-10-26",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211651Orig1s014ltr.pdf",
-"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211651s014lbl.pdf",
-"priority": "PRIORITY",
-"products": []
-},
-{
 "app": "NDA217439",
 "brand": "Talzenna",
 "generic": "talazoparib",
@@ -17385,6 +17371,20 @@
 "strength": "EQ 0.25MG BASE"
 }
 ]
+},
+{
+"app": "NDA211651",
+"brand": "Talzenna",
+"generic": "talazoparib",
+"sponsor": "Pfizer",
+"kind": "efficacy supplement",
+"sub": "SUPPL-14",
+"class": "Efficacy",
+"date": "2026-10-26",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211651Orig1s014ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211651s014lbl.pdf",
+"priority": "PRIORITY",
+"products": []
 },
 {
 "app": "BLA761187",
