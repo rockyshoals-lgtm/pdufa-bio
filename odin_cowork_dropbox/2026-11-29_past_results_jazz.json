@@ -1,0 +1,33 @@
+{
+ "_comment": "2026-11-29: Jazz's HERIZON-GEA-01 final formal OS analysis (Oct 23, 2026), listed as a reported result on its own. Applied with PAST_RESULTS_FILE=2026-11-29_past_results_jazz.json python apply_1129_past_results.py. Facts only, not investment advice.",
+ "rows": [
+  {
+   "status": "reported",
+   "existing_row_id": null,
+   "supersedes_id": null,
+   "nct_id": "NCT05152147",
+   "ticker": "JAZZ",
+   "company": "Jazz Pharmaceuticals plc",
+   "drug": "zanidatamab (Ziihera) + chemotherapy +/- tislelizumab",
+   "indication": "1L HER2+ locally advanced/metastatic gastroesophageal adenocarcinoma",
+   "trial": "HERIZON-GEA-01 (Phase 3)",
+   "readout": "Results reported",
+   "timing_stated": "Results released 2026-10-23",
+   "precision": "day",
+   "window_start": "2026-10-23",
+   "window_end": "2026-10-23",
+   "source_url": "https://www.prnewswire.com/news-releases/ziihera-zanidatamab-hrii-combinations-demonstrate-sustained-survival-at-three-years-in-first-line-her2-advanced-gastroesophageal-adenocarcinoma-at-esmo-2026-302917899.html",
+   "source_type": "press_release_newswire",
+   "source_date": "2026-10-23",
+   "quote": "Jazz Pharmaceuticals plc (Nasdaq: JAZZ) today announced updated overall survival (OS) results from the Phase 3 HERIZON-GEA-01 trial evaluating Ziihera® (zanidatamab-hrii) in combination with chemotherapy, with or without Tevimbra® (tislelizumab-jsgr), as first-line treatment for adults with HER2-positive (HER2+) locally advanced or metastatic gastroesophageal adenocarcinoma (GEA). The results from the second interim, and final formal, analysis were presented as a late-breaking rapid oral presentation (LBA79) at the European Society for Medical Oncology (ESMO) Congress 2026 in Madrid, Spain.",
+   "notes": "Standalone reported listing; the estimate row is not superseded. The first interim (topline) of HERIZON-GEA-01 predates this release.",
+   "reported_date": "2026-10-23",
+   "reported_headline": "Ziihera® (zanidatamab-hrii) Combinations Demonstrate Sustained Survival at Three Years in First-Line HER2+ Advanced Gastroesophageal Adenocarcinoma at ESMO 2026",
+   "reported_url": "https://www.prnewswire.com/news-releases/ziihera-zanidatamab-hrii-combinations-demonstrate-sustained-survival-at-three-years-in-first-line-her2-advanced-gastroesophageal-adenocarcinoma-at-esmo-2026-302917899.html",
+   "rid": "j-01",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Red team 2026-11-29: Jazz's own PR Newswire release, 2026-10-23 10:15 ET, headline verified verbatim; it reports the final formal OS analysis of HERIZON-GEA-01 (NCT05152147), one of the trial's two primary measures. Listed on its own: the June 2026 estimate row readout_jazz_2026-06-15 cannot be shown to be this trial, so it is left as it is.",
+   "origin": "mine 2026-11-29 n2 (standalone listing)"
+  }
+ ]
+}

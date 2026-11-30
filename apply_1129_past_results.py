@@ -38,7 +38,8 @@ NAME = {"ACHV": "Achieve Life Sciences", "AQST": "Aquestive Therapeutics", "CAPR
         "ETON": "Eton Pharmaceuticals", "LNTH": "Lantheus", "MLYS": "Mineralys Therapeutics",
         "VRDN": "Viridian Therapeutics", "ZYME": "Zymeworks",
         # batch n1 (2026-11-29): large companies with no readout rows yet
-        "TAK": "Takeda", "OTSKY": "Otsuka", "BAYRY": "Bayer", "MKKGY": "Merck KGaA, Darmstadt, Germany"}
+        "TAK": "Takeda", "OTSKY": "Otsuka", "BAYRY": "Bayer", "MKKGY": "Merck KGaA, Darmstadt, Germany",
+        "JAZZ": "Jazz Pharmaceuticals"}
 
 
 def main():
