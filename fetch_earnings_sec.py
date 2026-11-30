@@ -78,7 +78,10 @@ PAUSE = 0.15                       # SEC asks for no more than 10 requests a sec
 RULES_VERSION = 4                  # bump when the parse rules change: every opened filing is re-read (4: UTC times)
 # bump when only the 6-K rules change: 6-Ks read as not results are re-read, nothing else (2026-11-30, 2: a headline
 # in its own block with no dateline within reach, as argenx's Q3 2026 release, title then subtitle then bullets)
-RULES_6K = 2
+# 3: the same rules, re-read once so each 6-K read as not results keeps what was read ('seen'), because argenx's Q3
+# 2026 release still read as not results on run 639 and the exhibit cannot be fetched outside the runner
+RULES_6K = 3
+SEEN = 200                         # characters of the exhibit's opening text and first block kept on a not-results 6-K
 GAP_6K = 3                         # days after the announced day a 6-K may land and still count (build_earnings_pages)
 ACC = re.compile(r"^\d{10}-\d{2}-\d{6}$")
 UTC, ET = dt.timezone.utc, ZoneInfo("America/New_York")
@@ -442,7 +445,11 @@ def reopen_6k(cache):
         for f in (ent.get("filings") or {}).values():
             if f.get("form") == "6-K" and f.get("status") == "not_results":
                 f.pop("status", None)
+                f.pop("seen", None)
     cache["rules_6k"] = RULES_6K
+
+
+LAST_SEEN = []   # what read_6k read last: kept on a 6-K read as not results, so a miss can be traced in the cache
 
 
 def read_6k(cik, acc, accepted):
@@ -452,7 +459,10 @@ def read_6k(cik, acc, accepted):
     if not name:
         return "no_item", None, None, "6-K"
     rel = body_of(get(doc_url(cik, acc, name)) or "")
-    return status_6k(text_of(rel), accepted, first_block(rel))
+    text, block = text_of(rel), first_block(rel)
+    LAST_SEEN[:] = [{"exhibit": name, "text": text[:SEEN], "block": block[:SEEN]}]
+    return status_6k(text, accepted, block)
+
 
 
 def status_6k(text, accepted, block=""):
@@ -590,6 +600,7 @@ def main():
                 continue
             if covered(f["accepted_et"] or fdate, wire.get(tk, [])):
                 f["status"] = "covered"
+                f.pop("seen", None)
                 continue
             f.pop("status", None)              # was covered by a newswire row that is gone: open it
             if form == "6-K" and not near_announced(f["accepted_et"] or fdate, announced.get(tk)):
@@ -599,6 +610,7 @@ def main():
             if docs >= a.max_docs or time.time() - t0 > a.budget_min * 60 or \
                     (form == "6-K" and (docs6 >= a.max_docs // 3 or tk6 >= 8)):
                 continue                       # opened on a later run
+            LAST_SEEN.clear()
             try:
                 st, p, k, where = (read_6k(cik, acc, f["accepted_et"]) if form == "6-K" else
                                    read_filing(cik, acc, prim, f["accepted_et"]))
@@ -609,6 +621,10 @@ def main():
             docs6 += form == "6-K"
             tk6 += form == "6-K"
             f.update({"status": st, "period": p, "period_key": k, "where": where})
+            if form == "6-K" and st == "not_results" and LAST_SEEN:
+                f["seen"] = LAST_SEEN[0]       # the public exhibit's opening words, to trace a miss
+            else:
+                f.pop("seen", None)
             if docs % 25 == 0:
                 save(cache)                    # a step cut off by its timeout keeps what it opened
     for ent in tks.values():
