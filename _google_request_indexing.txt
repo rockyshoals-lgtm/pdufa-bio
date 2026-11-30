@@ -7,7 +7,7 @@ https://www.pdufa.bio/corrections	# hub, changed 2026-11-30
 https://www.pdufa.bio/drug	# hub, changed 2026-11-30
 https://www.pdufa.bio/patent-cliff	# hub, changed 2026-11-30
 https://www.pdufa.bio/pdufa-date-changes	# hub, changed 2026-11-30
+https://www.pdufa.bio/conference/AAAAI	# hub, changed 2026-11-30
 https://www.pdufa.bio/conference/AAD	# hub, changed 2026-11-30
 https://www.pdufa.bio/conference/AAIC	# hub, changed 2026-11-30
 https://www.pdufa.bio/conference/AAN	# hub, changed 2026-11-30
-https://www.pdufa.bio/conference/AAO	# hub, changed 2026-11-30

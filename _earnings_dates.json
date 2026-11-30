@@ -1,5 +1,5 @@
 {
-"fetched": "2026-11-30T09:37:13Z",
+"fetched": "2026-11-30T11:09:44Z",
 "from": "2024-01-01",
 "parser_version": 9,
 "tickers": {
@@ -25294,6 +25294,7 @@
 "tracked": true
 },
 "IMA": {
+"backfilled": "2026-11-30",
 "name": "ImageneBio, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -25351,12 +25352,14 @@
 "tracked": true
 },
 "IMMP": {
+"backfilled": "2026-11-30",
 "name": "IMMUTEP Ltd",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "IMMX": {
+"backfilled": "2026-11-30",
 "name": "Immix Biopharma, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -25374,6 +25377,7 @@
 "tracked": true
 },
 "IMNM": {
+"backfilled": "2026-11-30",
 "name": "Immunome, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -25461,6 +25465,7 @@
 "tracked": true
 },
 "IMRX": {
+"backfilled": "2026-11-30",
 "name": "Immuneering Corporation",
 "read": "2026-11-30",
 "releases": [
@@ -25588,6 +25593,7 @@
 "tracked": true
 },
 "IMTX": {
+"backfilled": "2026-11-30",
 "name": "Immatics N.V.",
 "read": "2026-11-30",
 "releases": [
@@ -25705,6 +25711,7 @@
 "tracked": true
 },
 "IMUX": {
+"backfilled": "2026-11-30",
 "name": "Immunic, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -25859,6 +25866,7 @@
 "tracked": true
 },
 "IMVT": {
+"backfilled": "2026-11-30",
 "name": "Immunovant, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -25910,6 +25918,7 @@
 "tracked": true
 },
 "INBX": {
+"backfilled": "2026-11-30",
 "name": "Inhibrx Biosciences, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -26027,6 +26036,7 @@
 "tracked": true
 },
 "INCY": {
+"backfilled": "2026-11-30",
 "name": "Incyte Corp",
 "read": "2026-11-30",
 "releases": [
@@ -26098,6 +26108,7 @@
 "tracked": true
 },
 "INDP": {
+"backfilled": "2026-11-30",
 "name": "Indaptus Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -26195,6 +26206,7 @@
 "tracked": true
 },
 "INDV": {
+"backfilled": "2026-11-30",
 "name": "Indivior Pharmaceuticals, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -26356,6 +26368,7 @@
 "tracked": true
 },
 "INO": {
+"backfilled": "2026-11-30",
 "name": "Inovio Pharmaceuticals",
 "read": "2026-11-30",
 "releases": [
@@ -26651,6 +26664,7 @@
 "tracked": true
 },
 "INSM": {
+"backfilled": "2026-11-30",
 "name": "INSMED Inc",
 "read": "2026-11-30",
 "releases": [
@@ -26932,12 +26946,14 @@
 "tracked": true
 },
 "INTE": {
+"backfilled": "2026-11-30",
 "name": "Integral Acquisition Corporation 1",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "INTS": {
+"backfilled": "2026-11-30",
 "name": "Intensity Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -27073,6 +27089,7 @@
 "tracked": true
 },
 "INVA": {
+"backfilled": "2026-11-30",
 "name": "Innoviva, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -27160,6 +27177,7 @@
 "tracked": true
 },
 "IONI": {
+"backfilled": "2026-11-30",
 "name": "I-ON Digital Corp.",
 "read": "2026-11-30",
 "releases": [
@@ -27177,6 +27195,7 @@
 "tracked": true
 },
 "IONS": {
+"backfilled": "2026-11-30",
 "name": "Ionis Pharmaceuticals Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -27308,6 +27327,7 @@
 "tracked": true
 },
 "IOVA": {
+"backfilled": "2026-11-30",
 "name": "Iovance Biotherapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -27529,6 +27549,7 @@
 "tracked": true
 },
 "IPHA": {
+"backfilled": "2026-11-30",
 "name": "Innate Pharma SA",
 "read": "2026-11-30",
 "releases": [
@@ -27646,6 +27667,7 @@
 "tracked": true
 },
 "IPSC": {
+"backfilled": "2026-11-30",
 "name": "Century Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -27763,12 +27785,14 @@
 "tracked": true
 },
 "IPSEY": {
+"backfilled": "2026-11-30",
 "name": "Ipsen S.A.",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "IRD": {
+"backfilled": "2026-11-30",
 "name": "Opus Genetics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -27846,6 +27870,7 @@
 "tracked": true
 },
 "IRLA": {
+"backfilled": "2026-11-30",
 "name": "IRulya Therapeutics Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -27863,6 +27888,7 @@
 "tracked": true
 },
 "IRON": {
+"backfilled": "2026-11-30",
 "name": "Disc Medicine, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -27950,6 +27976,7 @@
 "tracked": true
 },
 "IRWD": {
+"backfilled": "2026-11-30",
 "name": "Ironwood Pharmaceuticals Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -28017,6 +28044,7 @@
 "tracked": true
 },
 "IVA": {
+"backfilled": "2026-11-30",
 "name": "Inventiva S.A.",
 "read": "2026-11-30",
 "releases": [
@@ -28094,12 +28122,14 @@
 "tracked": true
 },
 "IVEVF": {
+"backfilled": "2026-11-30",
 "name": "Inventiva S.A.",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "IVVD": {
+"backfilled": "2026-11-30",
 "name": "Invivyd, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -28227,12 +28257,14 @@
 "tracked": true
 },
 "IXHL": {
+"backfilled": "2026-11-30",
 "name": "Incannex Healthcare Inc.",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "JAGX": {
+"backfilled": "2026-11-30",
 "name": "Jaguar Health, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -28270,6 +28302,7 @@
 "tracked": true
 },
 "JANX": {
+"backfilled": "2026-11-30",
 "name": "Janux Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -28357,6 +28390,7 @@
 "tracked": true
 },
 "JAZZ": {
+"backfilled": "2026-11-30",
 "name": "Jazz Pharmaceuticals plc",
 "read": "2026-11-30",
 "releases": [
@@ -28498,6 +28532,7 @@
 "tracked": true
 },
 "JBIO": {
+"backfilled": "2026-11-30",
 "name": "Jade Biosciences, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -28575,6 +28610,7 @@
 "tracked": true
 },
 "JNJ": {
+"backfilled": "2026-11-30",
 "name": "Johnson & Johnson",
 "read": "2026-11-30",
 "releases": [
@@ -28692,6 +28728,7 @@
 "tracked": true
 },
 "JSPR": {
+"backfilled": "2026-11-30",
 "name": "Jasper Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -28819,6 +28856,7 @@
 "tracked": true
 },
 "KALV": {
+"backfilled": "2026-11-30",
 "name": "KalVista Pharmaceuticals, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -28870,6 +28908,7 @@
 "tracked": true
 },
 "KARD": {
+"backfilled": "2026-11-30",
 "name": "Kardigan, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -28897,6 +28936,7 @@
 "tracked": true
 },
 "KLRA": {
+"backfilled": "2026-11-30",
 "name": "Kailera Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -28934,6 +28974,7 @@
 "tracked": true
 },
 "KLRS": {
+"backfilled": "2026-11-30",
 "name": "Kalaris Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -29011,6 +29052,7 @@
 "tracked": true
 },
 "KOD": {
+"backfilled": "2026-11-30",
 "name": "Kodiak Sciences Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -29152,6 +29194,7 @@
 "tracked": true
 },
 "KPTI": {
+"backfilled": "2026-11-30",
 "name": "Karyopharm Therapeutics Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -29423,6 +29466,7 @@
 "tracked": true
 },
 "KROS": {
+"backfilled": "2026-11-30",
 "name": "Keros Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -29540,6 +29584,7 @@
 "tracked": true
 },
 "KRRO": {
+"backfilled": "2026-11-30",
 "name": "Korro Bio, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -29647,6 +29692,7 @@
 "tracked": true
 },
 "KRYS": {
+"backfilled": "2026-11-30",
 "name": "Krystal Biotech, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -29836,6 +29882,7 @@
 "tracked": true
 },
 "KURA": {
+"backfilled": "2026-11-30",
 "name": "Kura Oncology, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -30111,6 +30158,7 @@
 "tracked": true
 },
 "KYMR": {
+"backfilled": "2026-11-30",
 "name": "Kymera Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -30310,6 +30358,7 @@
 "tracked": true
 },
 "KYNB": {
+"backfilled": "2026-11-30",
 "name": "Kyntra Bio, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -30399,6 +30448,7 @@
 "tracked": true
 },
 "KYTX": {
+"backfilled": "2026-11-30",
 "name": "Kyverna Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -30526,12 +30576,14 @@
 "tracked": true
 },
 "KZIA": {
+"backfilled": "2026-11-30",
 "name": "Kazia Therapeutics LTD",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "LBRX": {
+"backfilled": "2026-11-30",
 "name": "LB Pharmaceuticals Inc",
 "read": "2026-11-30",
 "releases": [
@@ -30589,6 +30641,7 @@
 "tracked": true
 },
 "LEGN": {
+"backfilled": "2026-11-30",
 "name": "Legend Biotech Corp",
 "read": "2026-11-30",
 "releases": [
@@ -30686,6 +30739,7 @@
 "tracked": true
 },
 "LENZ": {
+"backfilled": "2026-11-30",
 "name": "LENZ Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -30895,12 +30949,14 @@
 "tracked": true
 },
 "LEXX": {
+"backfilled": "2026-11-30",
 "name": "Lexaria Bioscience Corp.",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "LGND": {
+"backfilled": "2026-11-30",
 "name": "Ligand Pharmaceuticals INC",
 "read": "2026-11-30",
 "releases": [
@@ -31142,6 +31198,7 @@
 "tracked": true
 },
 "LLY": {
+"backfilled": "2026-11-30",
 "name": "Eli Lilly and Company",
 "read": "2026-11-30",
 "releases": [
@@ -31259,6 +31316,7 @@
 "tracked": true
 },
 "LNTH": {
+"backfilled": "2026-11-30",
 "name": "Lantheus Holdings Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -31346,6 +31404,7 @@
 "tracked": true
 },
 "LONA": {
+"backfilled": "2026-11-30",
 "name": "LeonaBio, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -31393,6 +31452,7 @@
 "tracked": true
 },
 "LPCN": {
+"backfilled": "2026-11-30",
 "name": "Lipocine",
 "read": "2026-11-30",
 "releases": [
@@ -31520,6 +31580,7 @@
 "tracked": true
 },
 "LQDA": {
+"backfilled": "2026-11-30",
 "name": "Liquidia Corp",
 "read": "2026-11-30",
 "releases": [
@@ -31739,6 +31800,7 @@
 "tracked": true
 },
 "LSTA": {
+"backfilled": "2026-11-30",
 "name": "Lisata Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -31900,6 +31962,7 @@
 "tracked": true
 },
 "LTGO": {
+"backfilled": "2026-11-30",
 "name": "Latigo Biotherapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -31927,6 +31990,7 @@
 "tracked": true
 },
 "LTRN": {
+"backfilled": "2026-11-30",
 "name": "Lantern Pharma Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -32170,6 +32234,7 @@
 "tracked": true
 },
 "LXEO": {
+"backfilled": "2026-11-30",
 "name": "Lexeo Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -32311,6 +32376,7 @@
 "tracked": true
 },
 "LXRX": {
+"backfilled": "2026-11-30",
 "name": "Lexicon Pharmaceuticals, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -32554,6 +32620,7 @@
 "tracked": true
 },
 "LYEL": {
+"backfilled": "2026-11-30",
 "name": "Lyell Immunopharma, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -32661,12 +32728,14 @@
 "tracked": true
 },
 "MAIA": {
+"backfilled": "2026-11-30",
 "name": "MAIA Biotechnology, Inc.",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "MANE": {
+"backfilled": "2026-11-30",
 "name": "Veradermics, Inc",
 "read": "2026-11-30",
 "releases": [
@@ -32714,6 +32783,7 @@
 "tracked": true
 },
 "MAZE": {
+"backfilled": "2026-11-30",
 "name": "Maze Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -32801,6 +32871,7 @@
 "tracked": true
 },
 "MBRX": {
+"backfilled": "2026-11-30",
 "name": "Moleculin Biotech, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -32998,6 +33069,7 @@
 "tracked": true
 },
 "MBX": {
+"backfilled": "2026-11-30",
 "name": "MBX Biosciences, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -33075,6 +33147,7 @@
 "tracked": true
 },
 "MDGL": {
+"backfilled": "2026-11-30",
 "name": "Madrigal Pharmaceuticals, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -33318,6 +33391,7 @@
 "tracked": true
 },
 "MESO": {
+"backfilled": "2026-11-30",
 "name": "Mesoblast Ltd",
 "read": "2026-11-30",
 "releases": [
@@ -33345,6 +33419,7 @@
 "tracked": true
 },
 "MGNX": {
+"backfilled": "2026-11-30",
 "name": "MacroGenics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -33513,6 +33588,7 @@
 "tracked": true
 },
 "MGTX": {
+"backfilled": "2026-11-30",
 "name": "MeiraGTx Holdings plc",
 "read": "2026-11-30",
 "releases": [
@@ -33630,6 +33706,7 @@
 "tracked": true
 },
 "MIRM": {
+"backfilled": "2026-11-30",
 "name": "Mirum Pharmaceuticals, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -33741,6 +33818,7 @@
 "tracked": true
 },
 "MIST": {
+"backfilled": "2026-11-30",
 "name": "Milestone Pharmaceuticals Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -33924,12 +34002,14 @@
 "tracked": true
 },
 "MKKGY": {
+"backfilled": "2026-11-30",
 "name": "Merck KGaA (EMD Serono)",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "MLTX": {
+"backfilled": "2026-11-30",
 "name": "MoonLake Immunotherapeutics",
 "read": "2026-11-30",
 "releases": [
@@ -34007,6 +34087,7 @@
 "tracked": true
 },
 "MLYS": {
+"backfilled": "2026-11-30",
 "name": "Mineralys Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -34250,6 +34331,7 @@
 "tracked": true
 },
 "MNKD": {
+"backfilled": "2026-11-30",
 "name": "MannKind Corporation",
 "read": "2026-11-30",
 "releases": [
@@ -34437,12 +34519,14 @@
 "tracked": true
 },
 "MNOV": {
+"backfilled": "2026-11-30",
 "name": "Medicinova Inc",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "MOLN": {
+"backfilled": "2026-11-30",
 "name": "Molecular Partners AG",
 "read": "2026-11-30",
 "releases": [
@@ -34505,6 +34589,7 @@
 "tracked": true
 },
 "MPLT": {
+"backfilled": "2026-11-30",
 "name": "MapLight Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -34552,6 +34637,7 @@
 "tracked": true
 },
 "MRK": {
+"backfilled": "2026-11-30",
 "name": "Merck & Co., Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -34599,6 +34685,7 @@
 "tracked": true
 },
 "MRKR": {
+"backfilled": "2026-11-30",
 "name": "Marker Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -34646,6 +34733,7 @@
 "tracked": true
 },
 "MRNA": {
+"backfilled": "2026-11-30",
 "name": "Moderna Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -34921,12 +35009,14 @@
 "tracked": true
 },
 "MSLE": {
+"backfilled": "2026-11-30",
 "name": "Satellos Bioscience Inc.",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "MTVA": {
+"backfilled": "2026-11-30",
 "name": "MetaVia Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -34994,6 +35084,7 @@
 "tracked": true
 },
 "MYGN": {
+"backfilled": "2026-11-30",
 "name": "Myriad Genetics INC",
 "read": "2026-11-30",
 "releases": [
@@ -35213,6 +35304,7 @@
 "tracked": true
 },
 "NAMS": {
+"backfilled": "2026-11-30",
 "name": "NewAmsterdam Pharma Company N.V.",
 "read": "2026-11-30",
 "releases": [
@@ -35250,6 +35342,7 @@
 "tracked": true
 },
 "NBTX": {
+"backfilled": "2026-11-30",
 "name": "Nanobiotix S.A.",
 "read": "2026-11-30",
 "releases": [
@@ -35287,6 +35380,7 @@
 "tracked": true
 },
 "NERV": {
+"backfilled": "2026-11-30",
 "name": "Minerva Neurosciences, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -35394,6 +35488,7 @@
 "tracked": true
 },
 "NGNE": {
+"backfilled": "2026-11-30",
 "name": "Neurogene Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -35521,6 +35616,7 @@
 "tracked": true
 },
 "NKTR": {
+"backfilled": "2026-11-30",
 "name": "Nektar Therapeutics",
 "read": "2026-11-30",
 "releases": [
@@ -35760,6 +35856,7 @@
 "tracked": true
 },
 "NMRA": {
+"backfilled": "2026-11-30",
 "name": "Neumora Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -35919,6 +36016,7 @@
 "tracked": true
 },
 "NRIX": {
+"backfilled": "2026-11-30",
 "name": "Nurix Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -36046,6 +36144,7 @@
 "tracked": true
 },
 "NSRX": {
+"backfilled": "2026-11-30",
 "name": "Nasus Pharma",
 "read": "2026-11-30",
 "releases": [
@@ -36063,6 +36162,7 @@
 "tracked": true
 },
 "NTLA": {
+"backfilled": "2026-11-30",
 "name": "Intellia Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -36160,6 +36260,7 @@
 "tracked": true
 },
 "NUVB": {
+"backfilled": "2026-11-30",
 "name": "Nuvation Bio Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -36355,6 +36456,7 @@
 "tracked": true
 },
 "NUVL": {
+"backfilled": "2026-11-30",
 "name": "Nuvalent, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -36462,6 +36564,7 @@
 "tracked": true
 },
 "NVAX": {
+"backfilled": "2026-11-30",
 "name": "Novavax INC",
 "read": "2026-11-30",
 "releases": [
@@ -36687,6 +36790,7 @@
 "tracked": true
 },
 "NVCR": {
+"backfilled": "2026-11-30",
 "name": "NovoCure Limited",
 "read": "2026-11-30",
 "releases": [
@@ -36864,6 +36968,7 @@
 "tracked": true
 },
 "NVCT": {
+"backfilled": "2026-11-30",
 "name": "Nuvectis Pharma, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -36975,18 +37080,21 @@
 "tracked": true
 },
 "NVO": {
+"backfilled": "2026-11-30",
 "name": "Novo Nordisk A/S",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "NVS": {
+"backfilled": "2026-11-30",
 "name": "Novartis Ag",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "OBX": {
+"backfilled": "2026-11-30",
 "name": "Obsidian Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -37004,6 +37112,7 @@
 "tracked": true
 },
 "OCGN": {
+"backfilled": "2026-11-30",
 "name": "Ocugen, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -37257,6 +37366,7 @@
 "tracked": true
 },
 "OCS": {
+"backfilled": "2026-11-30",
 "name": "Oculis Holding AG",
 "read": "2026-11-30",
 "releases": [
@@ -37444,6 +37554,7 @@
 "tracked": true
 },
 "OCUL": {
+"backfilled": "2026-11-30",
 "name": "Ocular Therapeutix, Inc",
 "read": "2026-11-30",
 "releases": [
@@ -37591,6 +37702,7 @@
 "tracked": true
 },
 "ODTX": {
+"backfilled": "2026-11-30",
 "name": "Odyssey Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -37628,12 +37740,14 @@
 "tracked": true
 },
 "OGEN": {
+"backfilled": "2026-11-30",
 "name": "Oragenics INC",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "OGN": {
+"backfilled": "2026-11-30",
 "name": "Organon & Co.",
 "read": "2026-11-30",
 "releases": [
@@ -37773,6 +37887,7 @@
 "tracked": true
 },
 "OLMA": {
+"backfilled": "2026-11-30",
 "name": "Olema Pharmaceuticals, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -37880,6 +37995,7 @@
 "tracked": true
 },
 "OMER": {
+"backfilled": "2026-11-30",
 "name": "Omeros Corp",
 "read": "2026-11-30",
 "releases": [
@@ -38043,6 +38159,7 @@
 "tracked": true
 },
 "ONC": {
+"backfilled": "2026-11-30",
 "name": "BeOne Medicines Ltd.",
 "read": "2026-11-30",
 "releases": [
@@ -38194,6 +38311,7 @@
 "tracked": true
 },
 "ONCY": {
+"backfilled": "2026-11-30",
 "name": "Oncolytics Biotech Inc",
 "read": "2026-11-30",
 "releases": [
@@ -38251,6 +38369,7 @@
 "tracked": true
 },
 "ORIC": {
+"backfilled": "2026-11-30",
 "name": "Oric Pharmaceuticals, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -38368,6 +38487,7 @@
 "tracked": true
 },
 "ORKA": {
+"backfilled": "2026-11-30",
 "name": "Oruka Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -38465,6 +38585,7 @@
 "tracked": true
 },
 "OTLK": {
+"backfilled": "2026-11-30",
 "name": "Outlook Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -38610,12 +38731,14 @@
 "tracked": true
 },
 "OTSKY": {
+"backfilled": "2026-11-30",
 "name": "Otsuka Pharmaceutical",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "OVID": {
+"backfilled": "2026-11-30",
 "name": "Ovid Therapeutics Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -38733,6 +38856,7 @@
 "tracked": true
 },
 "PALI": {
+"backfilled": "2026-11-30",
 "name": "Palisade Bio, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -38810,6 +38934,7 @@
 "tracked": true
 },
 "PBLS": {
+"backfilled": "2026-11-30",
 "name": "Parabilis Medicines, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -38837,12 +38962,14 @@
 "tracked": true
 },
 "PBM": {
+"backfilled": "2026-11-30",
 "name": "Psyence Biomedical Ltd.",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "PBYI": {
+"backfilled": "2026-11-30",
 "name": "Puma Biotechnology, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -39031,6 +39158,7 @@
 "tracked": true
 },
 "PCVX": {
+"backfilled": "2026-11-30",
 "name": "Vaxcyte, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -39190,6 +39318,7 @@
 "tracked": true
 },
 "PEPG": {
+"backfilled": "2026-11-30",
 "name": "PepGen Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -39277,6 +39406,7 @@
 "tracked": true
 },
 "PFE": {
+"backfilled": "2026-11-30",
 "name": "Pfizer Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -39404,6 +39534,7 @@
 "tracked": true
 },
 "PGEN": {
+"backfilled": "2026-11-30",
 "name": "Precigen, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -39609,6 +39740,7 @@
 "tracked": true
 },
 "PHAR": {
+"backfilled": "2026-11-30",
 "name": "Pharming Group N.V.",
 "read": "2026-11-30",
 "releases": [
@@ -39660,6 +39792,7 @@
 "tracked": true
 },
 "PHAT": {
+"backfilled": "2026-11-30",
 "name": "Phathom Pharmaceuticals, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -39917,6 +40050,7 @@
 "tracked": true
 },
 "PHIO": {
+"backfilled": "2026-11-30",
 "name": "Phio Pharmaceuticals Corp.",
 "read": "2026-11-30",
 "releases": [
@@ -40014,12 +40148,14 @@
 "tracked": true
 },
 "PHRRF": {
+"backfilled": "2026-11-30",
 "name": "PharmaTher Holdings Ltd.",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "PHVS": {
+"backfilled": "2026-11-30",
 "name": "Pharvaris N.V.",
 "read": "2026-11-30",
 "releases": [
@@ -40147,6 +40283,7 @@
 "tracked": true
 },
 "PLRX": {
+"backfilled": "2026-11-30",
 "name": "Pliant Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -40254,6 +40391,7 @@
 "tracked": true
 },
 "PLX": {
+"backfilled": "2026-11-30",
 "name": "Protalix BioTherapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -40427,6 +40565,7 @@
 "tracked": true
 },
 "PMN": {
+"backfilled": "2026-11-30",
 "name": "ProMIS Neurosciences Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -40596,6 +40735,7 @@
 "tracked": true
 },
 "PPBT": {
+"backfilled": "2026-11-30",
 "name": "Purple Biotech Ltd.",
 "read": "2026-11-30",
 "releases": [
@@ -40693,6 +40833,7 @@
 "tracked": true
 },
 "PRAX": {
+"backfilled": "2026-11-30",
 "name": "Praxis Precision Medicines Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -40864,6 +41005,7 @@
 "tracked": true
 },
 "PRLD": {
+"backfilled": "2026-11-30",
 "name": "Prelude Therapeutics Incorporated",
 "read": "2026-11-30",
 "releases": [
@@ -40971,6 +41113,7 @@
 "tracked": true
 },
 "PRME": {
+"backfilled": "2026-11-30",
 "name": "Prime Medicine, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -41068,6 +41211,7 @@
 "tracked": true
 },
 "PROK": {
+"backfilled": "2026-11-30",
 "name": "Prokidney Corp.",
 "read": "2026-11-30",
 "releases": [
@@ -41175,6 +41319,7 @@
 "tracked": true
 },
 "PRQR": {
+"backfilled": "2026-11-30",
 "name": "ProQR Therapeutics N.V.",
 "read": "2026-11-30",
 "releases": [
@@ -41252,6 +41397,7 @@
 "tracked": true
 },
 "PRTA": {
+"backfilled": "2026-11-30",
 "name": "Prothena Corporation plc",
 "read": "2026-11-30",
 "releases": [
@@ -41423,12 +41569,14 @@
 "tracked": true
 },
 "PRTC": {
+"backfilled": "2026-11-30",
 "name": "PureTech Health plc",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "PTCT": {
+"backfilled": "2026-11-30",
 "name": "PTC Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -41724,6 +41872,7 @@
 "tracked": true
 },
 "PTGX": {
+"backfilled": "2026-11-30",
 "name": "Protagonist Therapeutics Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -41841,6 +41990,7 @@
 "tracked": true
 },
 "PTIX": {
+"backfilled": "2026-11-30",
 "name": "Protagenic Therapeutics",
 "read": "2026-11-30",
 "releases": [
@@ -41858,6 +42008,7 @@
 "tracked": true
 },
 "PVLA": {
+"backfilled": "2026-11-30",
 "name": "Palvella Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -42057,6 +42208,7 @@
 "tracked": true
 },
 "PYPD": {
+"backfilled": "2026-11-30",
 "name": "PolyPid Ltd.",
 "read": "2026-11-30",
 "releases": [
@@ -42332,6 +42484,7 @@
 "tracked": true
 },
 "PYXS": {
+"backfilled": "2026-11-30",
 "name": "Pyxis Oncology, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -42449,6 +42602,7 @@
 "tracked": true
 },
 "QNCX": {
+"backfilled": "2026-11-30",
 "name": "Quince Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -42526,6 +42680,7 @@
 "tracked": true
 },
 "QTTB": {
+"backfilled": "2026-11-30",
 "name": "Q32 Bio Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -42633,6 +42788,7 @@
 "tracked": true
 },
 "QURE": {
+"backfilled": "2026-11-30",
 "name": "uniQure N.V.",
 "read": "2026-11-30",
 "releases": [
@@ -42730,6 +42886,7 @@
 "tracked": true
 },
 "RAPP": {
+"backfilled": "2026-11-30",
 "name": "Rapport Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -42757,6 +42914,7 @@
 "tracked": true
 },
 "RARE": {
+"backfilled": "2026-11-30",
 "name": "Ultragenyx Pharmaceutical Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -42874,6 +43032,7 @@
 "tracked": true
 },
 "RCKT": {
+"backfilled": "2026-11-30",
 "name": "Rocket Pharmaceuticals, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -42961,6 +43120,7 @@
 "tracked": true
 },
 "RCUS": {
+"backfilled": "2026-11-30",
 "name": "Arcus Biosciences, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -43038,12 +43198,14 @@
 "tracked": true
 },
 "RDY": {
+"backfilled": "2026-11-30",
 "name": "Dr. Reddy's Laboratories Limited",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "REGN": {
+"backfilled": "2026-11-30",
 "name": "Regeneron Pharmaceuticals Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -43311,12 +43473,14 @@
 "tracked": true
 },
 "REPL": {
+"backfilled": "2026-11-30",
 "name": "Replimune Group, Inc.",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "RGNX": {
+"backfilled": "2026-11-30",
 "name": "REGENXBIO Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -43444,12 +43608,14 @@
 "tracked": true
 },
 "RHHBY": {
+"backfilled": "2026-11-30",
 "name": "Roche Holding AG",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "RIGL": {
+"backfilled": "2026-11-30",
 "name": "Rigel Pharmaceuticals, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -43745,6 +43911,7 @@
 "tracked": true
 },
 "RLAY": {
+"backfilled": "2026-11-30",
 "name": "Relay Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -44026,6 +44193,7 @@
 "tracked": true
 },
 "RNAC": {
+"backfilled": "2026-11-30",
 "name": "Cartesian Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -44093,12 +44261,14 @@
 "tracked": true
 },
 "RNAZ": {
+"backfilled": "2026-11-30",
 "name": "Transcode Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "RNXT": {
+"backfilled": "2026-11-30",
 "name": "RenovoRx",
 "read": "2026-11-30",
 "releases": [
@@ -44181,6 +44351,7 @@
 "tracked": true
 },
 "ROIV": {
+"backfilled": "2026-11-30",
 "name": "Roivant Sciences Ltd.",
 "read": "2026-11-30",
 "releases": [
@@ -44260,6 +44431,7 @@
 "tracked": true
 },
 "RPRX": {
+"backfilled": "2026-11-30",
 "name": "Royalty Pharma plc",
 "read": "2026-11-30",
 "releases": [
@@ -44535,6 +44707,7 @@
 "tracked": true
 },
 "RTSN": {
+"backfilled": "2026-11-30",
 "name": "Retension Pharmaceuticals, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -44552,6 +44725,7 @@
 "tracked": true
 },
 "RVMD": {
+"backfilled": "2026-11-30",
 "name": "Revolution Medicines, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -44847,6 +45021,7 @@
 "tracked": true
 },
 "RXRX": {
+"backfilled": "2026-11-30",
 "name": "Recursion Pharmaceuticals, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -45109,6 +45284,7 @@
 "tracked": true
 },
 "RYTM": {
+"backfilled": "2026-11-30",
 "name": "Rhythm Pharmaceuticals, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -45376,6 +45552,7 @@
 "tracked": true
 },
 "SABS": {
+"backfilled": "2026-11-30",
 "name": "SAB Biotherapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -45511,6 +45688,7 @@
 "tracked": true
 },
 "SANA": {
+"backfilled": "2026-11-30",
 "name": "Sana Biotechnology, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -45578,12 +45756,14 @@
 "tracked": true
 },
 "SCNLF": {
+"backfilled": "2026-11-30",
 "name": "Scancell Holdings plc",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "SCTX": {
+"backfilled": "2026-11-30",
 "name": "Scribe Therapeutics Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -45611,6 +45791,7 @@
 "tracked": true
 },
 "SCYX": {
+"backfilled": "2026-11-30",
 "name": "Scynexis Inc",
 "read": "2026-11-30",
 "releases": [
@@ -45718,6 +45899,7 @@
 "tracked": true
 },
 "SEPN": {
+"backfilled": "2026-11-30",
 "name": "Septerna, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -45805,6 +45987,7 @@
 "tracked": true
 },
 "SER": {
+"backfilled": "2026-11-30",
 "name": "Serina Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -45922,6 +46105,7 @@
 "tracked": true
 },
 "SGMT": {
+"backfilled": "2026-11-30",
 "name": "Sagimet Biosciences Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -46009,6 +46193,7 @@
 "tracked": true
 },
 "SIGA": {
+"backfilled": "2026-11-30",
 "name": "Siga Technologies Inc",
 "read": "2026-11-30",
 "releases": [
@@ -46250,6 +46435,7 @@
 "tracked": true
 },
 "SION": {
+"backfilled": "2026-11-30",
 "name": "Sionna Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -46337,6 +46523,7 @@
 "tracked": true
 },
 "SKYE": {
+"backfilled": "2026-11-30",
 "name": "Skye Bioscience, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -46456,6 +46643,7 @@
 "tracked": true
 },
 "SLDB": {
+"backfilled": "2026-11-30",
 "name": "Solid Biosciences Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -46573,6 +46761,7 @@
 "tracked": true
 },
 "SLGL": {
+"backfilled": "2026-11-30",
 "name": "Sol-Gel Technologies Ltd.",
 "read": "2026-11-30",
 "releases": [
@@ -46680,6 +46869,7 @@
 "tracked": true
 },
 "SLN": {
+"backfilled": "2026-11-30",
 "name": "Silence Therapeutics plc",
 "read": "2026-11-30",
 "releases": [
@@ -46801,6 +46991,7 @@
 "tracked": true
 },
 "SLNO": {
+"backfilled": "2026-11-30",
 "name": "Soleno Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -46882,6 +47073,7 @@
 "tracked": true
 },
 "SLS": {
+"backfilled": "2026-11-30",
 "name": "SELLAS Life Sciences Group, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -46989,6 +47181,7 @@
 "tracked": true
 },
 "SMMT": {
+"backfilled": "2026-11-30",
 "name": "Summit Therapeutics Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -47204,6 +47397,7 @@
 "tracked": true
 },
 "SNDX": {
+"backfilled": "2026-11-30",
 "name": "Syndax Pharmaceuticals Inc",
 "read": "2026-11-30",
 "releases": [
@@ -47499,6 +47693,7 @@
 "tracked": true
 },
 "SNGX": {
+"backfilled": "2026-11-30",
 "name": "Soligenix, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -47596,6 +47791,7 @@
 "tracked": true
 },
 "SNSE": {
+"backfilled": "2026-11-30",
 "name": "Sensei Biotherapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -47703,12 +47899,14 @@
 "tracked": true
 },
 "SNY": {
+"backfilled": "2026-11-30",
 "name": "Sanofi",
 "read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "SPRO": {
+"backfilled": "2026-11-30",
 "name": "Spero Therapeutics Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -47972,6 +48170,7 @@
 "tracked": true
 },
 "SPRY": {
+"backfilled": "2026-11-30",
 "name": "ARS Pharmaceuticals, Inc.",
 "read": "2026-11-30",
 "releases": [
@@ -48089,6 +48288,7 @@
 "tracked": true
 },
 "SPTX": {
+"backfilled": "2026-11-30",
 "name": "Seaport Therapeutics, Inc.",
 "read": "2026-11-30",
 "releases": [
