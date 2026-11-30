@@ -127,9 +127,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-11-30",
-"hash": "3a21ebdd888b9322",
+"hash": "e499427c89f04d2a",
 "hv": 3,
-"ts": "2026-11-30T08:27:48-05:00"
+"ts": "2026-11-30T09:10:20-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -138,10 +138,10 @@
 "ts": "2026-11-18T20:07:33-05:00"
 },
 "pdufa_site_src/condition/cancer/index.html": {
-"date": "2026-11-29",
-"hash": "0c92b3b17d1216e2",
+"date": "2026-11-30",
+"hash": "26aceb294ed544c6",
 "hv": 3,
-"ts": "2026-11-29T19:52:34-05:00"
+"ts": "2026-11-30T09:10:19-05:00"
 },
 "pdufa_site_src/condition/cardiovascular/index.html": {
 "date": "2026-11-27",
@@ -168,10 +168,10 @@
 "ts": "2026-11-27T20:02:40-05:00"
 },
 "pdufa_site_src/condition/index.html": {
-"date": "2026-11-29",
-"hash": "8692bb87d4236f64",
+"date": "2026-11-30",
+"hash": "84305cb6e8489f71",
 "hv": 3,
-"ts": "2026-11-29T20:14:41-05:00"
+"ts": "2026-11-30T09:10:19-05:00"
 },
 "pdufa_site_src/condition/infectious-disease/index.html": {
 "date": "2026-11-27",
@@ -2380,9 +2380,9 @@
 },
 "pdufa_site_src/crl/index.html": {
 "date": "2026-11-30",
-"hash": "a40e50405e3ce4e4",
+"hash": "a273de63eb80025d",
 "hv": 3,
-"ts": "2026-11-30T06:21:59-05:00"
+"ts": "2026-11-30T09:10:19-05:00"
 },
 "pdufa_site_src/crl/letter/bl-125706-2023-08-01/index.html": {
 "date": "2026-11-22",
@@ -10663,10 +10663,10 @@
 "ts": "2026-11-18T19:21:57-05:00"
 },
 "pdufa_site_src/drug/sgt-610/index.html": {
-"date": "2026-11-27",
-"hash": "849a26ffe302d47d",
+"date": "2026-11-30",
+"hash": "2977b0d1bc776663",
 "hv": 3,
-"ts": "2026-11-27T21:31:00-05:00"
+"ts": "2026-11-30T09:10:19-05:00"
 },
 "pdufa_site_src/drug/shingrix/index.html": {
 "date": "2026-11-18",
@@ -18299,9 +18299,9 @@
 },
 "pdufa_site_src/pdufa/MRK-ifinatamab-deruxtecan/index.html": {
 "date": "2026-11-30",
-"hash": "c540590a639627f7",
+"hash": "4bfb40d3b42e1aee",
 "hv": 3,
-"ts": "2026-11-30T08:27:50-05:00"
+"ts": "2026-11-30T09:10:20-05:00"
 },
 "pdufa_site_src/pdufa/MRK-keytruda/index.html": {
 "date": "2026-11-27",
@@ -18881,10 +18881,10 @@
 "ts": "2026-11-30T00:22:54-05:00"
 },
 "pdufa_site_src/readouts/2026/november/index.html": {
-"date": "2026-11-27",
-"hash": "b5ac3d50cad53c9f",
+"date": "2026-11-30",
+"hash": "f5968286a4d9a1f6",
 "hv": 3,
-"ts": "2026-11-27T21:31:02-05:00"
+"ts": "2026-11-30T09:10:20-05:00"
 },
 "pdufa_site_src/readouts/2026/october/index.html": {
 "date": "2026-11-27",
@@ -18972,21 +18972,21 @@
 },
 "pdufa_site_src/readouts/index.html": {
 "date": "2026-11-30",
-"hash": "a8bd14982700116d",
+"hash": "4eb731b159cedc31",
 "hv": 3,
-"ts": "2026-11-30T08:27:48-05:00"
+"ts": "2026-11-30T09:10:20-05:00"
 },
 "pdufa_site_src/readouts/oncology/index.html": {
-"date": "2026-11-29",
-"hash": "82fba00dd486f012",
+"date": "2026-11-30",
+"hash": "dd60a3371b079a0f",
 "hv": 3,
-"ts": "2026-11-29T20:45:05-05:00"
+"ts": "2026-11-30T09:10:20-05:00"
 },
 "pdufa_site_src/readouts/rare-disease/index.html": {
-"date": "2026-11-29",
-"hash": "42eeace6a2260c53",
+"date": "2026-11-30",
+"hash": "3616b23e2870e1a3",
 "hv": 3,
-"ts": "2026-11-29T20:45:05-05:00"
+"ts": "2026-11-30T09:10:20-05:00"
 },
 "pdufa_site_src/research/conference-runup/index.html": {
 "date": "2026-11-29",
@@ -19061,15 +19061,15 @@
 },
 "pdufa_site_src/screener/index.html": {
 "date": "2026-11-30",
-"hash": "ccd18559108b7df4",
+"hash": "e410ab981660ebea",
 "hv": 3,
-"ts": "2026-11-30T06:22:00-05:00"
+"ts": "2026-11-30T09:10:22-05:00"
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-11-30",
-"hash": "f4c8fe9497a394f3",
+"hash": "0416a9ebc35a0a01",
 "hv": 3,
-"ts": "2026-11-30T08:27:55-05:00"
+"ts": "2026-11-30T09:10:21-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-11-27",
@@ -21394,9 +21394,9 @@
 },
 "pdufa_site_src/ticker/SLGL/index.html": {
 "date": "2026-11-30",
-"hash": "95cc3ec021d63f80",
+"hash": "7f06f8f7587d6002",
 "hv": 3,
-"ts": "2026-11-30T00:22:55-05:00"
+"ts": "2026-11-30T09:10:21-05:00"
 },
 "pdufa_site_src/ticker/SLN/index.html": {
 "date": "2026-11-27",
@@ -21872,9 +21872,9 @@
 },
 "pdufa_site_src/tickers/index.html": {
 "date": "2026-11-30",
-"hash": "3a0ebc6995f4791d",
+"hash": "8db618ba545b5e11",
 "hv": 3,
-"ts": "2026-11-30T00:22:57-05:00"
+"ts": "2026-11-30T09:10:23-05:00"
 },
 "pdufa_site_src/vktx/index.html": {
 "date": "2026-11-27",
