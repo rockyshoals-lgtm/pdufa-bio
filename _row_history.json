@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 527,
-"last_sha": "67ca25fe20bbe725dfcbd1889180260708bf3646",
-"last_ts": "2026-11-29 19:32 ET",
+"versions": 529,
+"last_sha": "82948f6e4b4b04668e4c6e9934fe43883b1c912c",
+"last_ts": "2026-11-29 19:55 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -38262,6 +38262,18 @@
 "name": "elraglusib (9-ING-41) + FOLFIRINOX + losartan",
 "st_was": "Estimated",
 "st_now": "Reported"
+},
+{
+"sha": "de44c0e929b9e82dc6b9db210aedced045f25cef",
+"ts": "2026-11-29 19:41 ET",
+"id": "readout_tak_2026-12-15",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "TAK",
+"name": "elritercept (TAK-226) Phase 2 ascending dose study (NCT04419649) data, ASH 2026 oral",
+"st_was": "",
+"st_now": "Guided"
 }
 ]
 }

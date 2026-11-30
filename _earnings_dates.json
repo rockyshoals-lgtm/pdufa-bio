@@ -1,5 +1,5 @@
 {
-"fetched": "2026-11-30T00:41:12Z",
+"fetched": "2026-11-30T01:04:26Z",
 "from": "2024-01-01",
 "parser_version": 8,
 "tickers": {
@@ -45792,8 +45792,9 @@
 "tracked": true
 },
 "SCYX": {
+"backfilled": "2026-11-30",
 "name": "Scynexis Inc",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -45899,8 +45900,9 @@
 "tracked": true
 },
 "SEPN": {
+"backfilled": "2026-11-30",
 "name": "Septerna, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -45986,8 +45988,9 @@
 "tracked": true
 },
 "SER": {
+"backfilled": "2026-11-30",
 "name": "Serina Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -46103,8 +46106,9 @@
 "tracked": true
 },
 "SGMT": {
+"backfilled": "2026-11-30",
 "name": "Sagimet Biosciences Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -46190,8 +46194,9 @@
 "tracked": true
 },
 "SIGA": {
+"backfilled": "2026-11-30",
 "name": "Siga Technologies Inc",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -46431,8 +46436,9 @@
 "tracked": true
 },
 "SION": {
+"backfilled": "2026-11-30",
 "name": "Sionna Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -46518,8 +46524,9 @@
 "tracked": true
 },
 "SKYE": {
+"backfilled": "2026-11-30",
 "name": "Skye Bioscience, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -46637,8 +46644,9 @@
 "tracked": true
 },
 "SLDB": {
+"backfilled": "2026-11-30",
 "name": "Solid Biosciences Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -46754,8 +46762,9 @@
 "tracked": true
 },
 "SLGL": {
+"backfilled": "2026-11-30",
 "name": "Sol-Gel Technologies Ltd.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -46861,8 +46870,9 @@
 "tracked": true
 },
 "SLN": {
+"backfilled": "2026-11-30",
 "name": "Silence Therapeutics plc",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -46982,8 +46992,9 @@
 "tracked": true
 },
 "SLNO": {
+"backfilled": "2026-11-30",
 "name": "Soleno Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -47063,8 +47074,9 @@
 "tracked": true
 },
 "SLS": {
+"backfilled": "2026-11-30",
 "name": "SELLAS Life Sciences Group, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -47170,8 +47182,9 @@
 "tracked": true
 },
 "SMMT": {
+"backfilled": "2026-11-30",
 "name": "Summit Therapeutics Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "9:00 a.m. ET",
@@ -47385,8 +47398,9 @@
 "tracked": true
 },
 "SNDX": {
+"backfilled": "2026-11-30",
 "name": "Syndax Pharmaceuticals Inc",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": null,
@@ -47680,8 +47694,9 @@
 "tracked": true
 },
 "SNGX": {
+"backfilled": "2026-11-30",
 "name": "Soligenix, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -47777,8 +47792,9 @@
 "tracked": true
 },
 "SNSE": {
+"backfilled": "2026-11-30",
 "name": "Sensei Biotherapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -47884,14 +47900,16 @@
 "tracked": true
 },
 "SNY": {
+"backfilled": "2026-11-30",
 "name": "Sanofi",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "SPRO": {
+"backfilled": "2026-11-30",
 "name": "Spero Therapeutics Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -48153,8 +48171,9 @@
 "tracked": true
 },
 "SPRY": {
+"backfilled": "2026-11-30",
 "name": "ARS Pharmaceuticals, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -48270,8 +48289,9 @@
 "tracked": true
 },
 "SPTX": {
+"backfilled": "2026-11-30",
 "name": "Seaport Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -48307,8 +48327,9 @@
 "tracked": true
 },
 "SRPT": {
+"backfilled": "2026-11-30",
 "name": "Sarepta Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": null,
@@ -48558,8 +48579,9 @@
 "tracked": true
 },
 "SRRK": {
+"backfilled": "2026-11-30",
 "name": "Scholar Rock Holding Corporation",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -48753,8 +48775,9 @@
 "tracked": true
 },
 "SRZN": {
+"backfilled": "2026-11-30",
 "name": "Surrozen, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -48870,8 +48893,9 @@
 "tracked": true
 },
 "STOK": {
+"backfilled": "2026-11-30",
 "name": "Stoke Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -48957,8 +48981,9 @@
 "tracked": true
 },
 "STRO": {
+"backfilled": "2026-11-30",
 "name": "Sutro Biopharma, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -49084,8 +49109,9 @@
 "tracked": true
 },
 "STTK": {
+"backfilled": "2026-11-30",
 "name": "Shattuck Labs, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -49181,8 +49207,9 @@
 "tracked": true
 },
 "SUPN": {
+"backfilled": "2026-11-30",
 "name": "Supernus Pharmaceuticals, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -49198,8 +49225,9 @@
 "tracked": true
 },
 "SVRA": {
+"backfilled": "2026-11-30",
 "name": "Savara",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -49275,8 +49303,9 @@
 "tracked": true
 },
 "SWTX": {
+"backfilled": "2026-11-30",
 "name": "SpringWorks Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -49388,8 +49417,9 @@
 "tracked": true
 },
 "SYRE": {
+"backfilled": "2026-11-30",
 "name": "Spyre Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -49515,8 +49545,9 @@
 "tracked": true
 },
 "TAK": {
+"backfilled": "2026-11-30",
 "name": "Takeda Pharmaceutical Company Limited",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -49582,8 +49613,9 @@
 "tracked": true
 },
 "TARA": {
+"backfilled": "2026-11-30",
 "name": "Protara Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -49679,8 +49711,9 @@
 "tracked": true
 },
 "TARS": {
+"backfilled": "2026-11-30",
 "name": "Tarsus Pharmaceuticals, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "8 a.m. ET",
@@ -49934,8 +49967,9 @@
 "tracked": true
 },
 "TCRX": {
+"backfilled": "2026-11-30",
 "name": "TScan Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -50051,8 +50085,9 @@
 "tracked": true
 },
 "TECX": {
+"backfilled": "2026-11-30",
 "name": "Tectonic Therapeutic, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -50128,8 +50163,9 @@
 "tracked": true
 },
 "TENX": {
+"backfilled": "2026-11-30",
 "name": "Tenax Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -50235,8 +50271,9 @@
 "tracked": true
 },
 "TEVA": {
+"backfilled": "2026-11-30",
 "name": "Teva Pharmaceutical Industries",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -50251,6 +50288,17 @@
 "timing_words": null,
 "title": "Teva to Host Conference Call to Discuss Fourth Quarter and Full Year 2023 Financial Results and 2024 Financial Guidance at 8 a.m. ET on January 31, 2024",
 "url": "https://www.businesswire.com/news/home/20240102131777/en/Teva-to-Host-Conference-Call-to-Discuss-Fourth-Quarter-and-Full-Year-2023-Financial-Results-and-2024-Financial-Guidance-at-8-a.m.-ET-on-January-31-2024/"
+},
+{
+"day_of": "https://www.businesswire.com/news/home/20240102131777/en/Teva-to-Host-Conference-Call-to-Discuss-Fourth-Quarter-and-Full-Year-2023-Financial-Results-and-2024-Financial-Guidance-at-8-a.m.-ET-on-January-31-2024/",
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-01-31 07:00",
+"site": "businesswire.com",
+"stem": "Teva",
+"title": "Teva Reports Growth in Fourth Quarter and Full Year 2023",
+"url": "https://www.businesswire.com/news/home/20240131547177/en/Teva-Reports-Growth-in-Fourth-Quarter-and-Full-Year-2023/"
 },
 {
 "call_time": "8:00 a.m. ET",
@@ -50426,8 +50474,9 @@
 "tracked": true
 },
 "TLSI": {
+"backfilled": "2026-11-30",
 "name": "TriSalus Life Sciences, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -50503,14 +50552,16 @@
 "tracked": true
 },
 "TLX": {
+"backfilled": "2026-11-30",
 "name": "Telix Pharmaceuticals Limited",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "TMO": {
+"backfilled": "2026-11-30",
 "name": "Thermo Fisher Scientific Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -50766,8 +50817,9 @@
 "tracked": true
 },
 "TNGX": {
+"backfilled": "2026-11-30",
 "name": "Tango Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -50857,8 +50909,9 @@
 "tracked": true
 },
 "TNXP": {
+"backfilled": "2026-11-30",
 "name": "Tonix Pharmaceuticals Holding Corp.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -51012,8 +51065,9 @@
 "tracked": true
 },
 "TRAW": {
+"backfilled": "2026-11-30",
 "name": "Traws Pharma, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -51113,8 +51167,9 @@
 "tracked": true
 },
 "TRAX": {
+"backfilled": "2026-11-30",
 "name": "First Tracks Biotherapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -51150,8 +51205,9 @@
 "tracked": true
 },
 "TRDA": {
+"backfilled": "2026-11-30",
 "name": "Entrada Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -51257,8 +51313,9 @@
 "tracked": true
 },
 "TRVI": {
+"backfilled": "2026-11-30",
 "name": "Trevi Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -51552,14 +51609,16 @@
 "tracked": true
 },
 "TRXB": {
+"backfilled": "2026-11-30",
 "name": "TRex Bio, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "TSHA": {
+"backfilled": "2026-11-30",
 "name": "Taysha Gene Therapies, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -51685,8 +51744,9 @@
 "tracked": true
 },
 "TTRX": {
+"backfilled": "2026-11-30",
 "name": "Turn Therapeutics Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -51742,8 +51802,9 @@
 "tracked": true
 },
 "TURN": {
+"backfilled": "2026-11-30",
 "name": "180 Degree Capital Corp.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "9 a.m. ET",
@@ -51777,8 +51838,9 @@
 "tracked": true
 },
 "TVRD": {
+"backfilled": "2026-11-30",
 "name": "Tvardi Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -51854,8 +51916,9 @@
 "tracked": true
 },
 "TVTX": {
+"backfilled": "2026-11-30",
 "name": "Travere Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -52125,8 +52188,9 @@
 "tracked": true
 },
 "TYRA": {
+"backfilled": "2026-11-30",
 "name": "Tyra Biosciences, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -52252,14 +52316,16 @@
 "tracked": true
 },
 "UCBJY": {
+"backfilled": "2026-11-30",
 "name": "UCB SA",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "UNCY": {
+"backfilled": "2026-11-30",
 "name": "Unicycive Therapeutics Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -52385,8 +52451,9 @@
 "tracked": true
 },
 "UPB": {
+"backfilled": "2026-11-30",
 "name": "Upstream Bio, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -52462,8 +52529,9 @@
 "tracked": true
 },
 "URGN": {
+"backfilled": "2026-11-30",
 "name": "UroGen Pharma Ltd.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -52671,8 +52739,9 @@
 "tracked": true
 },
 "UTHR": {
+"backfilled": "2026-11-30",
 "name": "United Therapeutics Corporation",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "9:00 a.m. ET",
@@ -52914,8 +52983,9 @@
 "tracked": true
 },
 "VALN": {
+"backfilled": "2026-11-30",
 "name": "Valneva SE",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -53018,19 +53088,32 @@
 "timing_words": null,
 "title": "Valneva to Report First Half 2026 Consolidated Financial Results on August 13, 2026",
 "url": "https://www.globenewswire.com/news-release/2026/07/22/3331572/0/en/Valneva-to-Report-First-Half-2026-Consolidated-Financial-Results-on-August-13-2026.html"
+},
+{
+"day_of": "https://www.globenewswire.com/news-release/2026/07/22/3331572/0/en/Valneva-to-Report-First-Half-2026-Consolidated-Financial-Results-on-August-13-2026.html",
+"kind": "results",
+"period": "",
+"period_key": "2026H1",
+"published_et": "2026-08-13 01:00",
+"site": "globenewswire.com",
+"stem": "Valneva",
+"title": "Valneva Reports Half Year 2026 Financial Results and Provides Corporate Updates",
+"url": "https://www.globenewswire.com/news-release/2026/08/13/3344207/0/en/valneva-reports-half-year-2026-financial-results-and-provides-corporate-updates.html"
 }
 ],
 "tracked": true
 },
 "VCRE": {
+"backfilled": "2026-11-30",
 "name": "Vicore Pharma Holding AB",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "VERA": {
+"backfilled": "2026-11-30",
 "name": "Vera Therapeutics Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -53136,8 +53219,9 @@
 "tracked": true
 },
 "VIR": {
+"backfilled": "2026-11-30",
 "name": "Vir Biotechnology, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -53317,8 +53401,9 @@
 "tracked": true
 },
 "VKTX": {
+"backfilled": "2026-11-30",
 "name": "Viking Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -53598,8 +53683,9 @@
 "tracked": true
 },
 "VNDA": {
+"backfilled": "2026-11-30",
 "name": "Vanda Pharmaceuticals Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -53893,14 +53979,16 @@
 "tracked": true
 },
 "VOGX": {
+"backfilled": "2026-11-30",
 "name": "Vogenx, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "VOR": {
+"backfilled": "2026-11-30",
 "name": "Vor Bio",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -53996,8 +54084,9 @@
 "tracked": true
 },
 "VRDN": {
+"backfilled": "2026-11-30",
 "name": "Viridian Therapeutics Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -54107,8 +54196,9 @@
 "tracked": true
 },
 "VRTX": {
+"backfilled": "2026-11-30",
 "name": "Vertex",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -54368,8 +54458,9 @@
 "tracked": true
 },
 "VSTM": {
+"backfilled": "2026-11-30",
 "name": "Verastem, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -54539,8 +54630,9 @@
 "tracked": true
 },
 "VTGN": {
+"backfilled": "2026-11-30",
 "name": "Vistagen Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -54656,8 +54748,9 @@
 "tracked": true
 },
 "VTRS": {
+"backfilled": "2026-11-30",
 "name": "Viatris Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": null,
@@ -54941,8 +55034,9 @@
 "tracked": true
 },
 "VTVT": {
+"backfilled": "2026-11-30",
 "name": "vTv Therapeutics Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -55018,8 +55112,9 @@
 "tracked": true
 },
 "VXRT": {
+"backfilled": "2026-11-30",
 "name": "Vaxart, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": null,
@@ -55109,8 +55204,9 @@
 "tracked": true
 },
 "VYGR": {
+"backfilled": "2026-11-30",
 "name": "Voyager Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -55176,8 +55272,9 @@
 "tracked": true
 },
 "WHWK": {
+"backfilled": "2026-11-30",
 "name": "Whitehawk Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -55253,8 +55350,9 @@
 "tracked": true
 },
 "WVE": {
+"backfilled": "2026-11-30",
 "name": "Wave Life Sciences, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -55370,8 +55468,9 @@
 "tracked": true
 },
 "XENE": {
+"backfilled": "2026-11-30",
 "name": "Xenon Pharmaceuticals Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": null,
@@ -55651,8 +55750,9 @@
 "tracked": true
 },
 "XERS": {
+"backfilled": "2026-11-30",
 "name": "Xeris Biopharma Holdings, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -55789,6 +55889,17 @@
 "url": "https://www.businesswire.com/news/home/20260217718408/en/Xeris-Biopharma-to-Report-Full-Year-2025-Financial-Results-and-Provide-Full-Year-2026-Guidance-on-March-2-2026/"
 },
 {
+"day_of": "https://www.businesswire.com/news/home/20260217718408/en/Xeris-Biopharma-to-Report-Full-Year-2025-Financial-Results-and-Provide-Full-Year-2026-Guidance-on-March-2-2026/",
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2025",
+"period_key": "2025FY",
+"published_et": "2026-03-02 07:00",
+"site": "businesswire.com",
+"stem": "Xeris",
+"title": "Xeris Biopharma Reports Record Performance for Fourth Quarter and Full Year 2025 and Provides Full Year 2026 Guidance",
+"url": "https://www.businesswire.com/news/home/20260302553712/en/Xeris-Biopharma-Reports-Record-Performance-for-Fourth-Quarter-and-Full-Year-2025-and-Provides-Full-Year-2026-Guidance/"
+},
+{
 "call_time": "8:30 a.m. ET",
 "kind": "schedule",
 "period": "First Quarter 2026",
@@ -55864,8 +55975,9 @@
 "tracked": true
 },
 "XFOR": {
+"backfilled": "2026-11-30",
 "name": "X4 Pharmaceuticals, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": null,
@@ -56037,8 +56149,9 @@
 "tracked": true
 },
 "XNCR": {
+"backfilled": "2026-11-30",
 "name": "Xencor Inc",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -56154,8 +56267,9 @@
 "tracked": true
 },
 "XOMA": {
+"backfilled": "2026-11-30",
 "name": "XOMA Royalty Corp.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -56200,19 +56314,32 @@
 "timing_words": null,
 "title": "XOMA Royalty to Report Fourth Quarter and Full Year 2025 Financial Results on March 18, 2026",
 "url": "https://www.globenewswire.com/news-release/2026/03/12/3254422/7281/en/XOMA-Royalty-to-Report-Fourth-Quarter-and-Full-Year-2025-Financial-Results-on-March-18-2026.html"
+},
+{
+"day_of": "https://www.globenewswire.com/news-release/2026/03/12/3254422/7281/en/XOMA-Royalty-to-Report-Fourth-Quarter-and-Full-Year-2025-Financial-Results-on-March-18-2026.html",
+"kind": "results",
+"period": "",
+"period_key": "2025Q4+FY",
+"published_et": "2026-03-18 06:00",
+"site": "globenewswire.com",
+"stem": "XOMA Royalty",
+"title": "XOMA Royalty Reports 2025 Financial Results and Highlights Recent Business Achievements",
+"url": "https://www.globenewswire.com/news-release/2026/03/18/3257974/7281/en/XOMA-Royalty-Reports-2025-Financial-Results-and-Highlights-Recent-Business-Achievements.html"
 }
 ],
 "tracked": true
 },
 "XRTX": {
+"backfilled": "2026-11-30",
 "name": "XORTX Therapeutics Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [],
 "tracked": true
 },
 "YARW": {
+"backfilled": "2026-11-30",
 "name": "Yarrow Bioscience, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -56238,8 +56365,9 @@
 "tracked": true
 },
 "ZBIO": {
+"backfilled": "2026-11-30",
 "name": "Zenas BioPharma, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -56325,8 +56453,9 @@
 "tracked": true
 },
 "ZLAB": {
+"backfilled": "2026-11-30",
 "name": "Zai Lab Limited",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -56576,8 +56705,9 @@
 "tracked": true
 },
 "ZNTL": {
+"backfilled": "2026-11-30",
 "name": "Zentalis Pharmaceuticals, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -56693,8 +56823,9 @@
 "tracked": true
 },
 "ZURA": {
+"backfilled": "2026-11-30",
 "name": "Zura Bio Ltd",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "kind": "results",
@@ -56800,8 +56931,9 @@
 "tracked": true
 },
 "ZVRA": {
+"backfilled": "2026-11-30",
 "name": "Zevra Therapeutics, Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -56971,8 +57103,9 @@
 "tracked": true
 },
 "ZYME": {
+"backfilled": "2026-11-30",
 "name": "Zymeworks Inc.",
-"read": "2026-11-29",
+"read": "2026-11-30",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",

@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "67ca25fe20bbe725dfcbd1889180260708bf3646",
- "last_time_et": "2026-11-29 19:32 ET",
- "versions": 527,
+ "last_commit": "82948f6e4b4b04668e4c6e9934fe43883b1c912c",
+ "last_time_et": "2026-11-29 19:55 ET",
+ "versions": 529,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -38277,6 +38277,18 @@
    "name": "elraglusib (9-ING-41) + FOLFIRINOX + losartan",
    "st_was": "Estimated",
    "st_now": "Reported"
+  },
+  {
+   "sha": "de44c0e929b9e82dc6b9db210aedced045f25cef",
+   "ts": "2026-11-29 19:41 ET",
+   "id": "readout_tak_2026-12-15",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "TAK",
+   "name": "elritercept (TAK-226) Phase 2 ascending dose study (NCT04419649) data, ASH 2026 oral",
+   "st_was": "",
+   "st_now": "Guided"
   }
  ]
 }
