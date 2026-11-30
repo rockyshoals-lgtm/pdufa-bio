@@ -86,7 +86,11 @@ RULES_VERSION = 4                  # bump when the parse rules change: every ope
 # in its own block with no dateline within reach, as argenx's Q3 2026 release, title then subtitle then bullets)
 # 3: the same rules, re-read once so each 6-K read as not results keeps what was read ('seen'), because argenx's Q3
 # 2026 release still read as not results on run 639 and the exhibit cannot be fetched outside the runner
-RULES_6K = 3
+# 4: EDGAR's document header (<TYPE>EX-99.1 <SEQUENCE>2 <FILENAME>... <DESCRIPTION>...) opens the exhibit as served,
+# and it was read as the headline: run 641's 'seen' showed every 6-K exhibit opening "EX-99.1 2 <file>.htm EX-99.1",
+# so no 6-K was ever read as results (argenx Q1 and Q3 2026, Cellectis Q2 2026, PolyPid Q2 and Q3 2024). Those read as
+# not results or preliminary are re-read once without it
+RULES_6K = 4
 SEEN = 200                         # characters of the exhibit's opening text and first block kept on a not-results 6-K
 PERIODIC = ("10-Q", "10-K")       # kept only when accepted on an announced report day, never opened (periodic())
 GAP_6K = 3                         # days after the announced day a 6-K may land and still count (build_earnings_pages)
@@ -421,12 +425,17 @@ P_BLOCK_END = re.compile(r"(?is)</(?:p|div|h[1-6]|td|th|tr|li|table|center)\s*>|
 
 
 P_HEAD = re.compile(r"(?is)<(head|title|script|style)\b[^>]*>.*?</\1\s*>")
+# EDGAR's SGML header of one document of a submission, as an exhibit can be served with it (run 641, 2026-11-30):
+# <DOCUMENT> <TYPE>EX-99.1 <SEQUENCE>2 <FILENAME>a02earningspressreleaseq3.htm <DESCRIPTION>EX-99.1 <TEXT>
+P_SGML = re.compile(r"(?is)^\s*(?:<DOCUMENT>\s*)?(?=<TYPE>)(?:<(TYPE|SEQUENCE|FILENAME|DESCRIPTION)>[^<]*(?:</\1>)?\s*)+"
+                    r"(?:<TEXT>)?")
 
 
 def body_of(raw):
-    """The exhibit without its <head>, <title>, scripts and styles (a title such as 'Document' or the file name would
-    otherwise open the text)."""
-    return P_HEAD.sub(" ", raw or "")
+    """The exhibit without EDGAR's document header (type, sequence, file name and description, which would read as
+    'EX-99.1 2 a02earningspressreleaseq3.htm EX-99.1' ahead of the headline) and without its <head>, <title>, scripts
+    and styles (a title such as 'Document' or the file name would otherwise open the text)."""
+    return P_HEAD.sub(" ", P_SGML.sub(" ", raw or "", count=1))
 
 
 def first_block(raw):
@@ -445,12 +454,13 @@ def first_block(raw):
 
 def reopen_6k(cache):
     """On a RULES_6K change, 6-Ks read as not results are re-read; nothing else is touched (8-Ks, 6-K results, filings
-    covered by a newswire release, 6-Ks with no EX-99.1: finding the exhibit did not change)."""
+    covered by a newswire release, 6-Ks with no EX-99.1: finding the exhibit did not change). 6-Ks read as preliminary
+    are re-read too: a header's description ('PRESS RELEASE DATED ...') could have been read as the headline."""
     if cache.get("rules_6k") == RULES_6K:
         return
     for ent in (cache.get("tickers") or {}).values():
         for f in (ent.get("filings") or {}).values():
-            if f.get("form") == "6-K" and f.get("status") == "not_results":
+            if f.get("form") == "6-K" and f.get("status") in ("not_results", "preliminary"):
                 f.pop("status", None)
                 f.pop("seen", None)
     cache["rules_6k"] = RULES_6K
@@ -528,7 +538,7 @@ def read_filing(cik, acc, primary, accepted):
     rel = get(doc_url(cik, acc, sorted(ex)[0]))
     if not rel:
         return st, p, k, "8-K"
-    r = exhibit_status(text_of(rel), accepted)
+    r = exhibit_status(text_of(body_of(rel)), accepted)
     if r:
         return r + ("EX-99.1",)
     return st, p, k, "8-K"
