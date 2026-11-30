@@ -483,6 +483,14 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
             badge = (f'<span class="badge app">✓ {esc(oc)}</span>' if oc.lower().startswith('pos')
                      else (f'<span class="badge crl">✕ {esc(oc)}</span>'
                            if oc.lower().startswith('neg') else ''))
+            if not badge and r.get('status') == 'Reported':
+                # 2026-11-30 (live check): /ticker/SLGL listed Sol-Gel's Nov 30 Phase 3 top-line, reported that morning,
+                # as a bare "Nov 30, 2026" row, because its outcome is worded "Met primary endpoint" (not pos/neg). A
+                # reported row always says so, with the outcome in the row's own words when it has one.
+                # red team: KYTX's row reads "Trial terminated; no readout"; "Reported ·" in front would contradict it.
+                badge = ('<span class="badge past">' + esc(oc) + '</span>'
+                         if re.search(r'terminat|no readout|withdrawn|discontinu', oc, re.I) else
+                         '<span class="badge past">Reported' + (f' · {esc(oc)}' if oc else '') + '</span>')
             if not badge and r.get('status') != 'Reported' and _window_end(r['date'], r.get('precision')) < _ET_TODAY:
                 # red team 2026-11-17: SRPT's Sep 2026 registry window was listed with no status, two
                 # months after it closed, reading like a catalyst still to come.
