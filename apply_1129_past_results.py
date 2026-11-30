@@ -11,6 +11,9 @@ readout_reported_manual.json entry (rendered by build_readout_results.py), like 
 also have no guided row. outcome is "reported": no outcome is inferred from a headline. The summary quotes the
 release headline verbatim. Dates are the companies' own (Eastern) calendar dates (RULE 1).
 
+Batch n1 (Takeda, Otsuka, Bayer, Merck KGaA): PAST_RESULTS_FILE=2026-11-29_readout_mine_n1.json. FIX rows take
+the red team's corrected fields (rt_fix); rows that are not "reported" are left to apply_1126_readout_mine.py.
+
 Idempotent: an entry already present (same id) is left as it is. Facts only, not investment advice.
 
     python apply_1129_past_results.py [--dry-run]
@@ -28,12 +31,14 @@ except Exception:  # noqa: BLE001
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MANUAL = os.path.join(HERE, "readout_reported_manual.json")
-MINE = os.path.join(HERE, "odin_cowork_dropbox", "2026-11-29_past_results.json")
+MINE = os.path.join(HERE, "odin_cowork_dropbox", os.environ.get("PAST_RESULTS_FILE", "2026-11-29_past_results.json"))
 
 # The name the company used on the release itself (ACHV's release went out as Achieve Life Sciences).
 NAME = {"ACHV": "Achieve Life Sciences", "AQST": "Aquestive Therapeutics", "CAPR": "Capricor Therapeutics",
         "ETON": "Eton Pharmaceuticals", "LNTH": "Lantheus", "MLYS": "Mineralys Therapeutics",
-        "VRDN": "Viridian Therapeutics", "ZYME": "Zymeworks"}
+        "VRDN": "Viridian Therapeutics", "ZYME": "Zymeworks",
+        # batch n1 (2026-11-29): large companies with no readout rows yet
+        "TAK": "Takeda", "OTSKY": "Otsuka", "BAYRY": "Bayer", "MKKGY": "Merck KGaA, Darmstadt, Germany"}
 
 
 def main():
@@ -45,9 +50,12 @@ def main():
     have = {m["id"] for m in man["reported"]}
     added, skipped = [], []
     for r in recs:
-        if r.get("rt_verdict") != "CONFIRMED":
+        if r.get("rt_verdict") not in ("CONFIRMED", "FIX"):
             skipped.append(f"{r.get('rid')} {r.get('ticker')}: {r.get('rt_verdict')}")
             continue
+        if r.get("status") != "reported":
+            continue  # upcoming rows go through apply_1126_readout_mine.py
+        r = dict(r, **(r.get("rt_fix") or {}))  # FIX: field values the red team read from the page
         tk = str(r["ticker"]).upper()
         d = str(r["reported_date"])[:10]
         url = r.get("reported_url")

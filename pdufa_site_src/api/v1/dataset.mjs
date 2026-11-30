@@ -43908,5 +43908,48 @@ export default [
    ],
    "ta_basis": "indication named in company source: Myelofibrosis"
   }
+ },
+ {
+  "id": "readout_tak_2026-12-15",
+  "t": "TAK",
+  "company": "Takeda Pharmaceutical Co Ltd",
+  "d": "2026-12-15",
+  "dp": "month",
+  "name": "elritercept (TAK-226) Phase 2 ascending dose study (NCT04419649) data, ASH 2026 oral",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.takeda.com/newsroom/newsreleases/2026/patient-centered-research-ash/",
+  "ua": "2026-11-30T00:36:40Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Anemia associated with lower-risk myelodysplastic syndromes (MDS)",
+   "market_cap_usd": null,
+   "program": "elritercept (TAK-226)",
+   "trial": "Phase 2 ascending dose study (NCT04419649)",
+   "guided_precision": "window",
+   "guided_window": "2026-12-12..2026-12-15",
+   "guided_label": "ASH 2026 oral, December 12-15, 2026",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-12",
+   "guidance_text": "Additionally, an oral presentation will feature data from the ongoing Phase 2 open-label ascending dose study (NCT04419649) evaluating elritercept (TAK-226), an investigational therapy being studied for anemia associated with myelodysplastic syndrome (MDS) and myelofibrosis (MF).",
+   "source_url": "https://www.takeda.com/newsroom/newsreleases/2026/patient-centered-research-ash/",
+   "source": "company guidance (company release)",
+   "readout_described": "data, ASH 2026 oral",
+   "red_team": "2026-11-29: source re-opened by an independent red-team pass; quote, program, timing and date checked. Takeda's own release (takeda.com, dated Nov 12, 2026) carries the quote verbatim and names an ASH oral for NCT04419649 (lower-risk MDS, RS-negative and high transfusion burden) but no session date; hematology.org confirms ASH 2026 as Dec 12-15, New Orleans. ASH's online program lists it as…",
+   "nct_stated": "NCT04419649",
+   "date_history": [
+    {
+     "date": "2026-12-15",
+     "note": "created 2026-11-29 from the company's own statement (press release 2026-11-12)"
+    }
+   ],
+   "date_quote": "at the 68th American Society of Hematology (ASH) Annual Meeting, taking place December 12–15, 2026, in New Orleans, Louisiana",
+   "meeting_dates": "hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans",
+   "meeting_dates_url": "https://www.hematology.org/meetings/annual-meeting",
+   "session_note": "ASH's online program lists the elritercept oral (abstract 809) on Monday, December 14, 2026; Takeda's release gives no session date, so the row keeps the meeting window."
+  },
+  "dm": "2026-12"
  }
 ];
