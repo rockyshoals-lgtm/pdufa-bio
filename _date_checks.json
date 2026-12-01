@@ -1598,7 +1598,7 @@
    "note": "'Confirmed clinical activity in both CSCC and MCC was observed, and initial results are expected in 1H27.' verbatim (Iovance Q3, 11-05). d=2027-06-30 with dp='year' is internally inconsistent (would d"
   },
   "readout_kytx_2026-12-15": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401507/0/en/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",

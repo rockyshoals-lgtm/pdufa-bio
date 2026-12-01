@@ -17983,20 +17983,6 @@
 ]
 },
 {
-"app": "NDA217062",
-"brand": "",
-"generic": "",
-"sponsor": "Auson Pharm",
-"kind": "new application",
-"sub": "ORIG-1",
-"class": "Type 3 - New Dosage Form",
-"date": "2026-11-18",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217062Orig1s000ltr.pdf",
-"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217062s000lbl.pdf",
-"priority": "STANDARD",
-"products": []
-},
-{
 "app": "NDA221313",
 "brand": "",
 "generic": "",
@@ -18007,6 +17993,20 @@
 "date": "2026-11-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221313Orig1s000ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221313s000lbl.pdf",
+"priority": "STANDARD",
+"products": []
+},
+{
+"app": "NDA217062",
+"brand": "",
+"generic": "",
+"sponsor": "Auson Pharm",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 3 - New Dosage Form",
+"date": "2026-11-18",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217062Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217062s000lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },

@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "c629ce62654d096948dcfc53337e8d4be6c86824",
- "last_time_et": "2026-12-01 01:54 ET",
- "versions": 556,
+ "last_commit": "fc8dd4742a00f431574fb0869a4fccc0fcb04be4",
+ "last_time_et": "2026-12-01 02:20 ET",
+ "versions": 557,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
