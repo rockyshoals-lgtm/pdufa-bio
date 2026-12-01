@@ -94,7 +94,9 @@ RULES_VERSION = 4                  # bump when the parse rules change: every ope
 # 6: a 6-K with no EX-99.1 file whose own document carries the release after its signature (Pharming, March 14, 2024:
 # cover, exhibit index naming 99.1, signature dated that day, then the release) is read there; 6-Ks read as having
 # no EX-99.1 are re-read once
-RULES_6K = 6
+# 7: in that case a leading page number is dropped and the text before the first bullet is the headline block (run
+# 661 read Pharming's as not results: '2 Pharming Group reports ... results • Full year 2023 ...', no dateline in reach)
+RULES_6K = 7
 # bump when only the 8-K period rules change: 8-Ks read as results with no period are re-read (status kept meanwhile)
 # (2026-11-30, 1: a fiscal quarter whose ordinal matches the calendar quarter ending that day is that calendar quarter,
 # Incyte's 'first fiscal quarter ended March 31, 2024')
@@ -434,6 +436,7 @@ P_SIGNED = re.compile(r"\bSIGNATURES?\b.{0,600}?/s/.{0,300}?\bDate:?\s*(?:(?:Jan
                       r"20\d\d-\d\d-\d\d)\s*", re.S)
 
 
+P_BULLET = re.compile(r"[\u2022\u25aa\u25cf\u25e6\u2023\u2043]")   # a bullet ends a headline set on its own
 SIGN_WITHIN = 20000   # characters from the document's start in which the signature must close the cover
 P_INDEX_AFTER = re.compile(r"^(?:EXHIBIT\s+INDEX|INDEX\s+TO\s+EXHIBITS|Exhibit\s+(?:No\.?|Number|Index))", re.I)
 
@@ -570,8 +573,13 @@ def read_6k(cik, acc, accepted):
         rest = after_signature(text_of(body_of(get(doc_url(cik, acc, prim)) or ""))) if prim else ""
         if not rest:
             return "no_item", None, None, "6-K"
-        LAST_SEEN[:] = [{"exhibit": prim, "text": rest[:SEEN], "block": ""}]
-        st, p, k, where = status_6k(rest, accepted)
+        # run 661: Pharming's release opens with the page number ('2 Pharming Group reports ...') and puts bullets,
+        # not a dateline, after the headline, so the headline is what comes before the first bullet
+        rest = re.sub(r"^\d{1,3}\s+(?=[A-Z])", "", rest)
+        b = P_BULLET.search(rest[:201])
+        block = rest[:b.start()].strip() if b else ""
+        LAST_SEEN[:] = [{"exhibit": prim, "text": rest[:SEEN], "block": block[:SEEN]}]
+        st, p, k, where = status_6k(rest, accepted, block)
         return st, p, k, ("6-K body" if where == "EX-99.1" else where)
     rel = body_of(get(doc_url(cik, acc, name)) or "")
     text, block = text_of(rel), first_block(rel)

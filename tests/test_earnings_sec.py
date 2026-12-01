@@ -466,7 +466,16 @@ def six_k_checks():
             '<td>GRAPHIC</td></tr></table>')
     if S.ex991_of_index(idx6) or S.primary_of_index(idx6) != "pharminggroup4q2023financi.htm":
         f.append("6-K: the filing's own document was not found by its Type column")
+    # as served (run 661): the page number opens the release and bullets, not the dateline, follow the headline
+    rel_b = ("<p>2</p><p>Pharming Group reports fourth quarter and full year 2023 financial results</p><ul><li>\u2022 "
+             "Full year 2023 total revenues increased by 19% to US$245.3 million</li><li>\u2022 Record fourth quarter "
+             "RUCONEST\u00ae revenues of US$73.3 million</li><li>\u2022 Cash and marketable securities increased to "
+             "US$215.0 million</li></ul><p>Leiden, The Netherlands, March 14, 2024: Pharming Group N.V. presents its "
+             "preliminary (unaudited) financial report.</p>" + "<p>" + "x " * 150 + "</p>")
     for doc, want in ((cover + sig + rel, ("results", "2023Q4+FY", "6-K body")),
+                      (cover + sig + rel_b, ("results", "2023Q4+FY", "6-K body")),
+                      (cover + sig + rel_b.replace("reports fourth quarter and full year 2023 financial results",
+                                                   "publishes its 2023 Annual Report"), ("not_results", None, "6-K")),
                       (cover + rel + sig, ("no_item", None, "6-K")),          # the usual order: release, then signature
                       (cover + sig.replace("/s/ ", "") + rel, ("no_item", None, "6-K")),   # no signed block
                       (sig + cover.replace("<p>UNITED STATES SECURITIES AND EXCHANGE COMMISSION</p><p>FORM 6-K</p><p>"
