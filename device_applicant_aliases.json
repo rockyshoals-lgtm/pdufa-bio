@@ -36,11 +36,6 @@
    "source": "https://www.sec.gov/Archives/edgar/data/1800/000162828026010185/subsidiariesofabbottlabora.htm",
    "note": "Abbott's 10-K Exhibit 21 (as of Jan 31, 2026) lists Abbott Diabetes Care Inc. (Delaware). Read 2026-12-01."
   },
-  "Exact Sciences Corporation": {
-   "ticker": "ABT",
-   "source": "https://abbott.mediaroom.com/2026-03-23-Abbott-completes-acquisition-of-Exact-Sciences?asPDF=1",
-   "note": "Abbott's release of Mar 23, 2026: Exact Sciences became a wholly owned subsidiary of Abbott; Abbott's Aug 10, 2026 release promotes the FDA-approved Cologuard Plus test (P230043). EXAS is no longer listed. Read 2026-12-01."
-  },
   "Medtronic Cryocath, LP": {
    "ticker": "MDT",
    "source": "https://www.prnewswire.com/news-releases/medtronic-receives-fda-expanded-approval-for-arctic-front-family-of-cardiac-cryoablation-catheters-for-initial-use-for-recurrent-symptomatic-paroxysmal-atrial-fibrillation-301316107.html",
@@ -50,11 +45,6 @@
    "ticker": "MDT",
    "source": "https://news.medtronic.com/2026-02-17-Medtronic-Announces-FDA-approval-of-Infuse-TM-bone-graft-for-one-and-two-level-Transforaminal-Lumbar-Interbody-Fusion-TLIF-spine-procedures",
    "note": "Medtronic's release of Feb 17, 2026 announces the Infuse bone graft TLIF approval, P000058S096, listed under this applicant (decision 2026-02-13); Medtronic's 10-K Exhibit 21 (Apr 24, 2026) lists Medtronic Sofamor Danek USA, Inc. Read 2026-12-01."
-  },
-  "Intersect Ent.": {
-   "ticker": "MDT",
-   "source": "https://news.medtronic.com/2022-05-13-Medtronic-completes-acquisition-of-Intersect-ENT",
-   "note": "Medtronic (NYSE: MDT) release of May 13, 2022: it completed the acquisition of Intersect ENT (PROPEL implants); Medtronic's 10-K Exhibit 21 (Apr 24, 2026) still lists Intersect ENT, Inc. Read 2026-12-01."
   },
   "Medtronic Minimed, Inc.": {
    "ticker": "MMED",
@@ -85,11 +75,6 @@
    "ticker": "JNJ",
    "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/ex21-subsidiariesxform10xk.htm",
    "note": "J&J's 10-K Exhibit 21 (as of Dec 28, 2025) lists Biosense Webster, Inc. (California). Read 2026-12-01."
-  },
-  "Abiomed, Inc.": {
-   "ticker": "JNJ",
-   "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/ex21-subsidiariesxform10xk.htm",
-   "note": "J&J's 10-K Exhibit 21 (as of Dec 28, 2025) lists ABIOMED, Inc. (Delaware). Read 2026-12-01."
   },
   "Amo Manufacturing USA, LLC": {
    "ticker": "JNJ",
@@ -134,22 +119,17 @@
   "Cardiva Medical, Inc.": {
    "ticker": "HAE",
    "source": "https://haemonetics.gcs-web.com/news-releases/news-release-details/haemonetics-receives-fda-approval-expanded-labeling-vascade-mvpr",
-   "note": "Haemonetics release of Mar 30, 2026 announces FDA approval of expanded VASCADE MVP XL labeling, P120016S039, listed under this applicant (decision 2026-03-27); Haemonetics (NYSE: HAE) agreed to acquire Cardiva Medical in Jan 2021. Read 2026-12-01."
+   "note": "Haemonetics release of Mar 30, 2026 announces FDA approval of expanded labeling for its VASCADE MVP XL device, P120016S039, which the FDA lists under applicant Cardiva Medical, Inc. (decision 2026-03-27); Haemonetics (NYSE: HAE) completed its acquisition of Cardiva Medical on Mar 1, 2021. Read 2026-12-01."
   },
   "QIAGEN GmbH": {
    "ticker": "QGEN",
    "source": "https://corporate.qiagen.com/English/newsroom/press-releases/press-release-details/2023/QIAGEN-receives-FDA-approval-for-companion-diagnostic-to-Blueprint-Medicines-AYVAKIT-avapritinib-in-gastrointestinal-stromal-tumors/default.aspx",
-   "note": "QIAGEN (NYSE: QGEN) release of Aug 7, 2023 announces FDA approval of the therascreen PDGFRA RGQ PCR kit, P210002, listed under this applicant. Also covers 'Qiagen, Inc.'. Read 2026-12-01."
+   "note": "QIAGEN (NYSE: QGEN) release of Aug 7, 2023 announces FDA approval of the therascreen PDGFRA RGQ PCR kit, P210002, listed under this applicant. Also covers 'Qiagen, Inc.'. Read 2026-12-01. QIAGEN agreed on Oct 22, 2026 to be taken private (expected mid-2027); remove this entry when the listing ends."
   },
   "Farapulse, Inc.": {
    "ticker": "BSX",
    "source": "https://news.bostonscientific.com/2025-07-07-Boston-Scientific-receives-FDA-approval-for-expanded-labeling-of-FARAPULSE-TM-Pulsed-Field-Ablation-System",
    "note": "Boston Scientific (NYSE: BSX) release of July 7, 2025 announces FDA approval of expanded FARAPULSE labeling, P230030S007, listed under this applicant (decision 2025-07-03). Read 2026-12-01."
-  },
-  "Nevro Corporation": {
-   "ticker": "GMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1237831/000119312525071923/d931031dex991.htm",
-   "note": "Globus Medical (NYSE: GMED) release of Apr 3, 2025: it completed the acquisition of Nevro Corp; Globus's Exhibit 21.1 (Dec 31, 2025) lists Nevro, LLC. Read 2026-12-01."
   },
   "Stryker Neurovascular": {
    "ticker": "SYK",
