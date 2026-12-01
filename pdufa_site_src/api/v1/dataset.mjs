@@ -18447,10 +18447,17 @@ export default [
    ],
    "ta_basis": "Company release: indication stated as Conventional chondrosarcoma",
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-11-25",
-    "reviewed": "2026-11-25",
-    "searched": "Company's newest statement (press release 2026-10-13) read 2026-11-25: no results for this readout. Window passed, no topline found as of 2026-11-25. No Inhibrx release on the ChonDRAgon subgroup/updated PFS presentation found (checked company releases 10-13 to 11-25; the 11-17 release covers…"
+    "state": "sponsor_release",
+    "kind": "presentation",
+    "date": "2026-11-20",
+    "headline": "Tetravalent Death Receptor 5 Agonist Ozekibart (INBRX-109) in Conventional Chondrosarcoma: Subgroup Analysis and Updated Progression-Free Survival From the Randomized, Phase 2 ChonDRAgon Study (CTOS 2026 oral presentation)",
+    "url": "https://inhibrxbiosciences.investorroom.com/image/CTOS+2026_ChonDRAgon+Data+Update_Oral+Presentation.pdf",
+    "page": "https://inhibrxbiosciences.investorroom.com/events-and-presentations?item=62",
+    "quote": "With longer follow-up, the PFS benefit of ozekibart was sustained and consistent",
+    "note": "Presented Nov 20, 2026, 11:00 AM-12:30 PM KST (Nov 19, 9:00-10:30 PM ET) at CTOS 2026, Seoul. Slides posted on Inhibrx's own events page; the company issued no press release on this talk.",
+    "checked": "2026-11-30",
+    "reviewed": "2026-11-30",
+    "basis": "company's own posting of the presentation, read by hand and by an independent red team"
    }
   }
  },
@@ -23299,10 +23306,17 @@ export default [
    ],
    "ta_basis": "Company release: indication stated as hereditary transthyretin amyloidosis with polyneuropathy (ATTRv-PN)",
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-11-25",
-    "reviewed": "2026-11-25",
-    "searched": "Company's newest statement (press release 2026-11-03) read 2026-11-25: no results for this readout. window passed, no topline found as of 2026-11-25. Newest company statement on this presentation is the 2026-11-03 release (ISA 2026 e-poster, Wednesday, November 18, 10:04 a.m. UYT). Intellia IR…"
+    "state": "sponsor_release",
+    "kind": "presentation",
+    "date": "2026-11-18",
+    "headline": "Long-Term Durability, Outcomes, and Safety of Nexiguran Ziclumeran Gene Editing in Hereditary Transthyretin Amyloidosis with Polyneuropathy (ISA 2026 poster)",
+    "url": "https://www.intelliatx.com/wp-content/uploads/ISA-2026-Nex-z-3Y-PN-LTFU_Pos_16Nov26b_Corporate-Site.pdf",
+    "page": "https://www.intelliatx.com/publications-and-presentations-2/",
+    "quote": "A one-time treatment with nex-z resulted in rapid, deep, and durable reductions in serum TTR through Year 4",
+    "note": "E-poster Nov 18, 2026, 10:04 a.m. UYT (08:04 ET) at the ISA 2026 Symposium, Montevideo. Posted on Intellia's Scientific Publications & Presentations page; the company issued no press release on it.",
+    "checked": "2026-11-30",
+    "reviewed": "2026-11-30",
+    "basis": "company's own posting of the presentation, read by hand and by an independent red team"
    }
   }
  },

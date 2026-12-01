@@ -285,7 +285,8 @@ def build_section(readouts, key, limit):
         res, reg = r.get("resolution") or {}, r.get("registry") or {}
         ros = str(reg.get("overall_status") or "").upper()
         if res.get("state") == "sponsor_release" and res.get("date"):
-            found = (f'<span style="color:#46d17f">Sponsor release {esc(str(res["date"])[:10])}</span>')
+            kind = "Company-posted presentation" if res.get("kind") == "presentation" else "Sponsor release"
+            found = (f'<span style="color:#46d17f">{kind} {esc(str(res["date"])[:10])}</span>')
             href = esc(res.get("url") or r["url"] or "#")
         elif res.get("state") == "company_stopped" and res.get("date"):
             found = f'<span style="color:#ff7a72">Stopped per company {esc(str(res["date"])[:10])}</span>'

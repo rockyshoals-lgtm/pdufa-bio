@@ -114,6 +114,8 @@ def found(r):
     res, reg = d.get("resolution") or {}, d.get("registry") or {}
     ros = str(reg.get("overall_status") or "").upper()
     if res.get("state") == "sponsor_release" and res.get("date"):
+        if res.get("kind") == "presentation":  # 2026-12-01: posted on the company's site, no press release
+            return f"company-posted presentation {day(res['date'])}", res.get("url")
         return f"sponsor release {day(res['date'])}", res.get("url")
     if res.get("state") == "company_stopped" and res.get("date"):
         return f"stopped per the company {day(res['date'])}", res.get("url")
