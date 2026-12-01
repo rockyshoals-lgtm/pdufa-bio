@@ -1,0 +1,15 @@
+{
+ "_comment": "Goal dates read by hand from the sponsor's own dated document, for decision pages the decision-timing census (_decision_goal_dates.json) does not cover. Read by inject_verified_against.py; a census entry for the same page wins. Facts only, not investment advice.",
+ "SNY-2026-11-18": {
+  "goal": "2026-11-25",
+  "source_url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-05-28-05-00-00-3302498",
+  "doc_date": "2026-05-28",
+  "source_type": "sponsor",
+  "extended": false,
+  "goal_original": null,
+  "action": "2026-11-18",
+  "outcome": "Approved",
+  "quote": "The target action date for the FDA decision is November 25, 2026.",
+  "checked": "2026-12-01"
+ }
+}
