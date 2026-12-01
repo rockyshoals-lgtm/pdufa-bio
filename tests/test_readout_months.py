@@ -23,21 +23,38 @@ BLOCK = re.compile(re.escape(M.B) + r".*?" + re.escape(M.E), re.S)
 
 
 def expected(pages):
+    """Today's block for each month, and yesterday's (2026-12-01: the block's summary names the next guided dates
+    from today, and a rebuild that runs across midnight Eastern builds before the guard runs)."""
+    import datetime as dt
     today = M.eastern_today()
     rows = M.load_rows(M.DATASET)
-    return {ym: M.render(rows, ym, today, SITE) for ym in pages}
+    return {ym: (M.render(rows, ym, today, SITE), M.render(rows, ym, today - dt.timedelta(days=1), SITE)[0])
+            for ym in pages}
 
 
 def check(docs, exp):
     probs = []
     for ym, doc in docs.items():
-        blk, n = exp[ym]
+        (blk, n), blk_y = exp[ym]
         m = BLOCK.search(doc)
         if not m:
             probs.append(f"/readouts/{ym}: no RMONTH block (the rows are not rebuilt from the dataset)")
             continue
-        if m.group(0) != blk:
+        if m.group(0) not in (blk, blk_y):
             probs.append(f"/readouts/{ym}: rows are not what the dataset gives today")
+        sm = re.search(r'<p class="rsum"[^>]*>(.*?)</p>', m.group(0), re.S)
+        if n and not sm:
+            probs.append(f"/readouts/{ym}: no plain-sentence summary above the rows")
+        if sm:   # 2026-12-01: the FAQ answer is the visible summary, word for word
+            import html as _h, json as _j
+            want, got = _h.unescape(sm.group(1)), None
+            for js in re.findall(r'<script type="application/ld\+json">(.*?)</script>', doc, re.S):
+                if '"FAQPage"' in js:
+                    for q in _j.loads(js).get("mainEntity", []):
+                        if str(q.get("name", "")).startswith("How many clinical-trial readouts are scheduled for"):
+                            got = q["acceptedAnswer"]["text"]
+            if got != want:
+                probs.append(f"/readouts/{ym}: FAQ answer differs from the visible summary")
         for c in re.findall(r"currently tracks (\d+) clinical-trial readouts", doc):
             if int(c) != n:
                 probs.append(f"/readouts/{ym}: FAQ says {c} readouts, the page lists {n}")
@@ -52,7 +69,7 @@ def main():
     docs = {ym: io.open(p, encoding="utf-8").read() for ym, p in pages.items()}
     exp = expected(pages)
     plants = []
-    busy = [ym for ym in docs if exp[ym][1] > 1]
+    busy = [ym for ym in docs if exp[ym][0][1] > 1]
     if busy:
         t = busy[0]
         d = dict(docs); d[t] = BLOCK.sub("", d[t]); plants.append(("block dropped", d))
@@ -63,6 +80,10 @@ def main():
             plants.append(("FAQ count off", d))
         d = dict(docs); d[t] = d[t].replace('href="/drug/', 'href="/drug/zz-no-such-', 1)
         plants.append(("dead drug link", d))
+        d = dict(docs); d[t] = re.sub(r'("How many clinical-trial readouts[^"]*","acceptedAnswer":\{"@type":"Answer","text":")',
+                                      r"\1Stale. ", d[t], count=1)
+        if d[t] != docs[t]:
+            plants.append(("FAQ answer differs", d))
     missed = [n for n, d in plants if not check(d, exp)]
     if missed:
         print(f"FAIL: the checker missed planted faults: {missed}")
@@ -73,7 +94,7 @@ def main():
         for p in probs[:20]:
             print("  " + p)
         return 1
-    n = sum(e[1] for e in exp.values())
+    n = sum(e[0][1] for e in exp.values())
     print(f"OK -- {len(docs)} readout month pages list {n} readouts, each matching today's dataset; "
           f"{len(plants)} planted faults caught.")
     return 0

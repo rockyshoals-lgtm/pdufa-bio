@@ -75,8 +75,10 @@ def company_name(c):
     ws = c.split(" ")
     caps = [w for w in ws if len(w) >= 3 and w.isupper() and w.isalpha()]
     long_words = [w for w in ws if len(w) >= 3 and w.isalpha()]
-    if len(caps) < 2 and not (caps and len(caps[0]) > 3) or len(caps) != len(long_words):
-        return c   # "ADMA Biologics", "CSL Behring", "GSK": an acronym beside ordinary words stays as written
+    if len(caps) < 2 or len(caps) != len(long_words):
+        # "ADMA Biologics", "GSK": an acronym beside ordinary words stays as written; so does a one-word name in
+        # capitals, which is often the company's own styling ("REGENXBIO")
+        return c
     return " ".join(w.capitalize() if w in caps else w for w in ws)
 
 
