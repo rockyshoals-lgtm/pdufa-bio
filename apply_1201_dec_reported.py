@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""apply_1201_dec_reported.py -- seven company-guided readouts the companies reported on Nov 30, 2026 (ET), red-teamed
+"""apply_1201_dec_reported.py -- eight company-guided readouts (seven at first; BBO-11818 added after the live check) the companies reported on Nov 30, 2026 (ET), red-teamed
 2026-11-30 ET evening (Dec 1 UTC).
 
 A sweep of the 79 company-guided readout rows whose window ends in Nov/Dec 2026 against each company's newest statement
@@ -100,6 +100,19 @@ FIX = [
                  "“BBO-10203 monotherapy showed a 56% disease control rate (DCR) in heavily pretreated colorectal "
                  "cancer (CRC) patients…” (company press release, 16:15 ET).",
          trial="Phase 1 BREAKER-101", indication="KRAS-mutant solid tumors"),
+    # Added 2026-12-01 UTC (Nov 30 ET live check): the same Nov 30 release also delivers the BBO-11818 half of the
+    # guided "BBO-11818 and BBO-10203 monotherapy data update expected in the fourth quarter of 2026".
+    dict(id="readout_bbot_2026-12-31", t="BBOT", drug="BBO-11818", outcome="reported", oc=None,
+         url=GNW + "3412466/0/en/bridgebio-oncology-therapeutics-reports-early-clinical-activity-for-bbo-11818-and-"
+                   "bbo-10203-advancing-ras-pathway-combination-development-strategy.html",
+         head="BridgeBio Oncology Therapeutics Reports Early Clinical Activity for BBO-11818 and BBO-10203, Advancing "
+              "RAS-Pathway Combination Development Strategy",
+         summary="BridgeBio Oncology Therapeutics announced updated preliminary Phase 1 KONQUER-101 data on November "
+                 "30, 2026: \u201cBBO-11818 achieved a 24% objective response rate (4/17) in efficacy-evaluable "
+                 "patients with KRAS G12D-mutant PDAC\u2026\u201d and \u201cAcross 63 patients treated with "
+                 "BBO-11818 monotherapy, no dose-limiting toxicities were observed.\u201d (company press release, "
+                 "16:15 ET).",
+         trial="Phase 1 KONQUER-101", indication="KRAS-mutant solid tumors (KRAS G12D-mutant PDAC efficacy group)"),
     dict(id="readout_nvs_2026-12-31-remibrutin", t="NVS", drug="remibrutinib (Rhapsido)", outcome="reported",
          oc="RECHARGE-2 met primary endpoint; RECHARGE-1 did not",
          url="https://www.novartis.com/news/media-releases/novartis-reports-topline-results-from-phase-iii-clinical-"

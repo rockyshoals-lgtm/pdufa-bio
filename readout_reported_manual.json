@@ -867,6 +867,19 @@
    "note": "December-window sweep 2026-11-30: reported inside the company's guided window; red-teamed against the primary release"
   },
   {
+   "id": "readout_bbot_2026-12-31",
+   "t": "BBOT",
+   "drug": "BBO-11818",
+   "reported_date": "2026-11-30",
+   "outcome": "reported",
+   "summary": "BridgeBio Oncology Therapeutics announced updated preliminary Phase 1 KONQUER-101 data on November 30, 2026: “BBO-11818 achieved a 24% objective response rate (4/17) in efficacy-evaluable patients with KRAS G12D-mutant PDAC…” and “Across 63 patients treated with BBO-11818 monotherapy, no dose-limiting toxicities were observed.” (company press release, 16:15 ET).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/30/3412466/0/en/bridgebio-oncology-therapeutics-reports-early-clinical-activity-for-bbo-11818-and-bbo-10203-advancing-ras-pathway-combination-development-strategy.html",
+   "guided_window": "fourth quarter of 2026",
+   "trial": "Phase 1 KONQUER-101",
+   "indication": "KRAS-mutant solid tumors (KRAS G12D-mutant PDAC efficacy group)",
+   "note": "December-window sweep 2026-11-30: reported inside the company's guided window; red-teamed against the primary release"
+  },
+  {
    "id": "readout_nvs_2026-12-31-remibrutin",
    "t": "NVS",
    "drug": "remibrutinib (Rhapsido)",
