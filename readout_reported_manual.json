@@ -787,6 +787,19 @@
    "trial": "HERIZON-GEA-01 (Phase 3)",
    "indication": "1L HER2+ locally advanced/metastatic gastroesophageal adenocarcinoma",
    "note": "past-results sweep 2026-11-29: the company reported before the site listed a readout; red-teamed against the release page and the press-release feed"
+  },
+  {
+   "id": "readout_slgl_2026-12-31",
+   "t": "SLGL",
+   "drug": "SGT-610 (patidegib gel, 2%)",
+   "reported_date": "2026-11-30",
+   "outcome": "positive",
+   "summary": "Sol-Gel Technologies announced on November 30, 2026 that its pivotal Phase 3 trial of SGT-610 (patidegib gel, 2%) in Gorlin syndrome met its primary endpoint: “The Phase 3 trial met its primary endpoint, demonstrating a clinically meaningful, statistically significant reduction of 53% in the rate of new facial BCCs versus vehicle at Month 12 in the intent-to-treat (ITT) population (p=0.0135)…”. Per the release, the secondary endpoint (new surgically eligible BCCs at Month 12; 30% reduction in the ITT population, p=0.1542) did not reach statistical significance in either the ITT or the per-protocol population. The release reports no drug-related serious adverse events or deaths, and treatment-related adverse events in 11 patients on patidegib versus 6 on vehicle. The company says it plans an NDA submission in the second quarter of 2027 (company press release; same text filed as Exhibit 99.1 to a Form 6-K).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/30/3411801/0/en/sol-gel-technologies-announces-positive-top-line-results-from-pivotal-phase-3-clinical-trial-of-sgt-610-patidegib-gel-2-in-gorlin-syndrome.html",
+   "guided_window": "Nov 30, 2026 (company conference call)",
+   "trial": "SGT-610-01 (pivotal Phase 3)",
+   "indication": "Prevention of new basal cell carcinomas in Gorlin syndrome",
+   "note": "reported on its guided day; red team 2026-11-30, release read word for word"
   }
  ]
 }

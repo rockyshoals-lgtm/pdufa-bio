@@ -59,6 +59,8 @@ def main():
             continue
         ty, tm = min(have, key=lambda k: abs((k[0] * 12 + k[1]) - (y * 12 + m)))
         tpl = io.open(path(ty, tm), encoding="utf-8").read()
+        # the template month's own sentences (build_month_pdufa_faq.py adds the new month's later in the run)
+        tpl = re.sub(r"<!--MPF:BEGIN-->.*?<!--MPF:END-->", "", tpl, flags=re.S)
         tname, tlow = MONTHS[tm - 1].capitalize(), MONTHS[tm - 1]
         doc = tpl.replace(f"{tname} {ty}", f"{MONTHS[m-1].capitalize()} {y}").replace(f"/{ty}/{tlow}", f"/{y}/{MONTHS[m-1]}")
         g = '<div class="grid" style="margin-top:12px">'

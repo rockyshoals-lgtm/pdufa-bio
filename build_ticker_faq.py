@@ -89,7 +89,29 @@ def pretty(d, precision):
         return f"{MONTHS[m - 1]} {day}, {y}"
     if precision == "month":
         return f"{MONTHS[m - 1]} {y}"
+    if precision == "year":
+        return str(y)  # 2026-11-30 (red team): a year window printed as "Q4 2027", a quarter nobody stated
     return f"Q{(m - 1) // 3 + 1} {y}"
+
+
+def when_of(r):
+    """(when, how precise) for a row, at the precision the source gave. 2026-11-30 (red team): 130 hubs said
+    "Q4 2027 ... That date is ." for rows guided only to a year or a half-year ("expected in 2027", "2H 2027"):
+    pretty() had no year case and the precision phrase had no year entry."""
+    dp = r.get("dp") or "day"
+    if dp != "year":
+        return pretty(r["d"], dp), {"day": "a confirmed date", "month": "known to the month only",
+                                    "quarter": "known to the quarter only"}.get(dp, "known to the quarter only")
+    gw = str((r.get("_d") or {}).get("guided_window") or "")
+    hm = re.match(r"^(\d{4})-H([12])$", gw)
+    if hm:
+        return (f"{'the first' if hm.group(2) == '1' else 'the second'} half of {hm.group(1)}",
+                "known to the half-year only")
+    wm = re.match(r"^(\d{4}-\d{2}-\d{2})\.\.(\d{4}-\d{2}-\d{2})$", gw)
+    if wm:
+        return (f"between {pretty(wm.group(1), 'month')} and {pretty(wm.group(2), 'month')}",
+                "a window, not a specific day")
+    return f"sometime in {r['d'][:4]}", "known to the year only"
 
 
 OUTCOME = {"APPROVAL": "an approval", "CRL": "a Complete Response Letter"}
@@ -172,8 +194,11 @@ def faqs(tk, company, rows, decisions, runup, cohort):
 
     # 1. The timing question. This is the query.
     upcoming = sorted([r for r in rows if (r.get("d") or "") >= today
-                       and str(r.get("st") or "").lower() not in ("decided", "withdrawn")],
+                       and str(r.get("st") or "").lower() not in ("decided", "withdrawn", "reported", "ended")],
                       key=lambda r: r["d"])
+    # 2026-11-30 (live check): a readout reported today keeps today's date, so /ticker/SLGL answered "the next catalyst
+    # is SGT-610 ... That date is a confirmed date" hours after Sol-Gel released the results. Reported/ended rows are
+    # results, not catalysts ahead.
     # 2026-11-27 (Savara): a goal date that has passed with no decision is the first thing a reader asking "when is the
     # next FDA decision" needs. /ticker/SVRA answered "June 2027 ... Molgramostim (readout)" and left out the pending
     # MOLBREEVI BLA, whose Nov 22 goal had passed (Savara said Nov 20 the FDA would not act by it). State it first.
@@ -195,7 +220,7 @@ def faqs(tk, company, rows, decisions, runup, cohort):
             typ = raw.upper() if raw.lower() == "pdufa" else raw.lower()
             nm = n.get("name") or "an undisclosed program"
             nxt = (f" The next dated catalyst on our calendar is {nm if typ.lower() in nm.lower() else f'{nm} ({typ})'}"
-                   f", {pretty(n['d'], n.get('dp') or 'day')}.")
+                   f", {when_of(n)[0]}.")
         out.append((
             f"When is the next FDA decision or readout for {company} ({tk})?",
             f"No new FDA goal date is on record. {' '.join(parts)}{nxt} Dates are taken from FDA notices, company filings "
@@ -203,10 +228,8 @@ def faqs(tk, company, rows, decisions, runup, cohort):
             f"quarter."))
     elif upcoming:
         n = upcoming[0]
-        when = pretty(n["d"], n.get("dp") or "day")
-        conf = {"day": "a confirmed date",
-                "month": "known to the month only",
-                "quarter": "known to the quarter only"}.get(n.get("dp") or "day", "")
+        when, conf = when_of(n)
+        when = when[:1].upper() + when[1:]
 
         # Everything sharing the earliest date, not just whichever sorted first. SELLAS has its
         # Phase 2 AML readout and its REGAL Phase 3 both guided to Q4 2026, and the tiebreak was
