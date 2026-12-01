@@ -34,11 +34,14 @@ def main():
         if not os.path.exists(page):
             bad.append(f"{slug}: no decision page")
             continue
+        # read the page's own Verified block: census_goal() is reached only for pages with no dataset row, so a
+        # check on the function alone would pass while the page still said "none on record" (review of PR 476)
         import inject_verified_against as V
-        V._GOALS = None
-        line = V.census_goal(slug)
-        if "none on record" in line:
-            bad.append(f"{slug}: Verified line still says none on record")
+        doc = io.open(page, encoding="utf-8").read()
+        m = re.search(r"<!--VERIFIED:BEGIN-->(.*?)<!--VERIFIED:END-->", doc, re.S)
+        want = f"Goal date {V.pretty(g['goal'])}"
+        if not m or want not in m.group(1):
+            bad.append(f"{slug}: page's Verified line lacks '{want}'")
     assert not bad, "\n".join(bad)
     print(f"OK -- {sum(1 for k in led if not k.startswith('_'))} hand-read goal date(s) sourced and on their pages.")
 
