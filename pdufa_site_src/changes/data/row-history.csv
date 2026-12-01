@@ -3245,3 +3245,17 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-11-30 23:45 ET,7e8a1961373f067e5d0de3b48707108a23932c61,readout_zbio_2026-12-31-zb021,ZBIO,ZB021 (oral IL-17AA/AF inhibitor) Phase 1 data,dp,quarter,day,Guided,Reported
 2026-11-30 23:45 ET,7e8a1961373f067e5d0de3b48707108a23932c61,readout_zbio_2026-12-31-zb021,ZBIO,ZB021 (oral IL-17AA/AF inhibitor) Phase 1 data,st,Guided,Reported,Guided,Reported
 2026-11-30 23:45 ET,7e8a1961373f067e5d0de3b48707108a23932c61,readout_zbio_2026-12-31-zb021,ZBIO,ZB021 (oral IL-17AA/AF inhibitor) Phase 1 data,url,https://www.globenewswire.com/news-release/2026/11/05/3396247/0/en/zenas-biopharma-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html,https://www.globenewswire.com/news-release/2026/11/30/3412461/0/en/zenas-biopharma-announces-initial-phase-1-data-of-zb021-a-novel-oral-il-17aa-af-inhibitor.html,Guided,Reported
+2026-12-01 00:21 ET,1d3e720c68f4fc4140d0ca4e7fd450b28f5afa27,conf_aacr-panc_2026-09-25,AACR-PANC,AACR Conference on Pancreatic Cancer: New Frontiers in Biology and Therapeutic Development,url,/conferences,/conference/AACR-PANC,Ended,Ended
+2026-12-01 00:21 ET,1d3e720c68f4fc4140d0ca4e7fd450b28f5afa27,conf_aacr-panc_2027-09-08,AACR-PANC,AACR Conference on Pancreatic Cancer,row,,entered,,Scheduled
+2026-12-01 00:21 ET,1d3e720c68f4fc4140d0ca4e7fd450b28f5afa27,conf_acaai_2027-11-11,ACAAI,ACAAI 2027 Annual Scientific Meeting,row,,entered,,Scheduled
+2026-12-01 00:21 ET,1d3e720c68f4fc4140d0ca4e7fd450b28f5afa27,conf_asbmr_2027-10-15,ASBMR,ASBMR 2027 Annual Meeting,row,,entered,,Scheduled
+2026-12-01 00:21 ET,1d3e720c68f4fc4140d0ca4e7fd450b28f5afa27,conf_ectrims_2027-10-05,ECTRIMS,ECTRIMS GLOBAL 2027,company,ECTRIMS Congress,ECTRIMS GLOBAL 2027,Scheduled,Scheduled
+2026-12-01 00:21 ET,1d3e720c68f4fc4140d0ca4e7fd450b28f5afa27,conf_ectrims_2027-10-05,ECTRIMS,ECTRIMS GLOBAL 2027,name,ECTRIMS Congress,ECTRIMS GLOBAL 2027,Scheduled,Scheduled
+2026-12-01 00:21 ET,1d3e720c68f4fc4140d0ca4e7fd450b28f5afa27,conf_ena_2027-10-26,ENA,AACR-NCI-EORTC International Conference on Molecular Targets and Cancer Therapeutics,row,,entered,,Scheduled
+2026-12-01 00:21 ET,1d3e720c68f4fc4140d0ca4e7fd450b28f5afa27,conf_esmo asia_2027-12-03,ESMO Asia,ESMO Asia Congress 2027,row,,entered,,Scheduled
+2026-12-01 00:21 ET,1d3e720c68f4fc4140d0ca4e7fd450b28f5afa27,conf_esmo_2027-09-17,ESMO,ESMO Congress 2027,row,,entered,,Scheduled
+2026-12-01 00:21 ET,1d3e720c68f4fc4140d0ca4e7fd450b28f5afa27,conf_obesityweek_2027-11-07,ObesityWeek,"ObesityWeek 2027, The Obesity Society's 45th Annual Meeting",row,,entered,,Scheduled
+2026-12-01 00:21 ET,1d3e720c68f4fc4140d0ca4e7fd450b28f5afa27,conf_sno_2027-11-18,SNO,32nd Society for Neuro-Oncology Annual Meeting & Education Day,row,,entered,,Scheduled
+2026-12-01 00:21 ET,1d3e720c68f4fc4140d0ca4e7fd450b28f5afa27,conf_wms_2026-09-29,WMS,World Muscle Society Congress,url,/conferences,/conference/WMS,Ended,Ended
+2026-12-01 00:21 ET,1d3e720c68f4fc4140d0ca4e7fd450b28f5afa27,conf_wms_2027-09-28,WMS,"WMS 32: Helsinki, Finland",row,,entered,,Scheduled
+2026-12-01 00:21 ET,1d3e720c68f4fc4140d0ca4e7fd450b28f5afa27,readout_nvs_2026-12-31-remibrutin,NVS,remibrutinib (Rhapsido) Phase 3 RECHARGE 1 and RECHARGE 2 readout,oc,RECHARGE-2 met primary endpoint; RECHARGE-1 did not,Did not meet primary endpoint,Reported,Reported
