@@ -18175,7 +18175,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2026-11-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220740Orig1s000ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220740Orig1s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -18204,9 +18204,59 @@
 "strength": "75MG"
 }
 ]
+},
+{
+"app": "NDA215133",
+"brand": "Sertraline Hydrochloride",
+"generic": "sertraline hydrochloride",
+"sponsor": "Almatica",
+"kind": "efficacy supplement",
+"sub": "SUPPL-3",
+"class": "Efficacy",
+"date": "2026-11-25",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215133Orig1s003ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "EQ 150MG BASE"
+},
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "EQ 200MG BASE"
+}
+]
+},
+{
+"app": "NDA021588",
+"brand": "Gleevec",
+"generic": "imatinib mesylate",
+"sponsor": "Novartis",
+"kind": "efficacy supplement",
+"sub": "SUPPL-68",
+"class": "Efficacy",
+"date": "2026-11-27",
+"letter": "",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "EQ 100MG BASE"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "EQ 400MG BASE"
+}
+]
 }
 ],
-"openfda_total": 250,
+"openfda_total": 272,
 "complete": true
 },
 "2026-12": {
