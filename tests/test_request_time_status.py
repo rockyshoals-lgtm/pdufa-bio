@@ -48,6 +48,8 @@ def expected(typ, st, dp, d, end, today, reg=None, res=None):
         # audit 2026-10-11 section 2c: a passed window states what we found (resolve_past_readouts.py)
         res = res or {}
         if res.get("state") == "sponsor_release" and res.get("date"):
+            if res.get("kind") == "presentation":  # 2026-12-01: posted by the company, no press release
+                return "Company-posted presentation " + str(res["date"])[:10]
             return "Sponsor release " + str(res["date"])[:10]
         if res.get("state") == "company_stopped" and res.get("date"):
             return "Stopped per company " + str(res["date"])[:10]

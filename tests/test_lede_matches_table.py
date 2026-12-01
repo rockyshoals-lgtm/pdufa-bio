@@ -57,7 +57,7 @@ def _readouts_ahead(frags):
     n = 0
     for fr in frags:
         t = html.unescape(re.sub(r"<[^>]+>", " ", fr))
-        t = re.sub(r"(?:as of|Sponsor release|Stopped per company|ClinicalTrials\.gov)\s+\d{4}-\d{2}-\d{2}", "", t, flags=re.I)
+        t = re.sub(r"(?:as of|Sponsor release|Company-posted presentation|Stopped per company|ClinicalTrials\.gov)\s+\d{4}-\d{2}-\d{2}", "", t, flags=re.I)
         d = _row_month(t)
         if re.search(r"\u00b7 \d{4}-\d{2}-\d{2} reported\b", re.sub(r"\s+", " ", t)):
             continue  # 2026-11-26: a readout already reported this month is a result, not an expected one
