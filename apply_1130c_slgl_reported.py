@@ -81,9 +81,11 @@ def main():
         row.update({"st": "Reported", "d": REPORTED, "dp": "day", "url": URL, "ua": NOW, "oc": "Met primary endpoint"})
         row.pop("dm", None)
         print(f"  {ID}: Guided -> Reported {REPORTED}")
-    dd.update({"review": REVIEW, "reported_source_url": URL, "next_step_stated": "\u2026" + NDA + "\u2026", "sec_copy_url": SEC,
-               "red_team": (f"{DAY}: results release read on GlobeNewswire and as 6-K Exhibit 99.1 by two independent passes; "
-                            f"primary-endpoint and NDA sentences match word for word in both copies. " + str(dd.get("red_team") or ""))[:900]})
+    dd.update({"review": REVIEW, "reported_source_url": URL, "next_step_stated": "\u2026" + NDA + "\u2026", "sec_copy_url": SEC})
+    rt = (f"{DAY}: results release read on GlobeNewswire and as 6-K Exhibit 99.1 by two independent passes; "
+          f"primary-endpoint and NDA sentences match word for word in both copies. ")
+    if not str(dd.get("red_team") or "").startswith(rt):
+        dd["red_team"] = (rt + str(dd.get("red_team") or ""))[:900]
 
     man = json.load(io.open(MANUAL, encoding="utf-8"))
     entry = {"id": ID, "t": "SLGL", "drug": "SGT-610 (patidegib gel, 2%)", "reported_date": REPORTED,

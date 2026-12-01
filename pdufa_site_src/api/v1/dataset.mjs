@@ -12819,15 +12819,15 @@ export default [
   "id": "readout_zbio_2026-12-31",
   "t": "ZBIO",
   "company": "Zenas BioPharma, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-11-30",
+  "dp": "day",
   "name": "obexelimab Phase 2 SunStone Phase 2 topline (incl. biomarker data)",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/05/3396247/0/en/zenas-biopharma-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/11/30/3411799/0/en/zenas-biopharma-announces-topline-results-from-phase-2-sunstone-trial-of-obexelimab-in-systemic-lupus-erythematosus.html",
+  "ua": "2026-12-01T04:44:35Z",
   "_d": {
    "nct_id": null,
    "indication": "Systemic lupus erythematosus",
@@ -12843,9 +12843,22 @@ export default [
    "guided_window": "2026-Q4",
    "guided_label": "fourth quarter of 2026",
    "readout_described": "Phase 2 topline (incl. biomarker data)",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Zenas GNW 2026-11-05; quote verbatim; drug obexelimab; no newer data release (11-09, 11-17 releases unrelated)."
+   "red_team": "2026-11-30: results release re-read at its primary source by an independent pass; quotes checked word for word. 2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Zenas GNW 2026-11-05; quote verbatim; drug obexelimab; no newer data release (11-09, 11-17 releases unrelated).",
+   "date_history": [
+    {
+     "date": "2026-12-31",
+     "note": "date the row held before it was reported"
+    },
+    {
+     "date": "2026-11-30",
+     "changed": "2026-11-30",
+     "why": "The company's release of 2026-11-30 reports this readout: “Zenas BioPharma Announces Topline Results from Phase 2 SunStone Trial of Obexelimab in Systemic Lupus Erythematosus”. A reported row carries the day it was reported. Was 2026-12-31 (quarter, fourth quarter of 2026)."
+    }
+   ],
+   "review": "Zenas BioPharma reported Phase 2 SunStone topline results on November 30, 2026: “The primary endpoint of BILAG-Based Composite Lupus Assessment (BICLA) was not met in the primary analysis population (modified intent-to-treat; mITT) at week 24.” The company says results numerically favored obexelimab (company press release, 07:00 ET).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/11/30/3411799/0/en/zenas-biopharma-announces-topline-results-from-phase-2-sunstone-trial-of-obexelimab-in-systemic-lupus-erythematosus.html"
   },
-  "dm": "2026-12"
+  "oc": "Did not meet primary endpoint"
  },
  {
   "id": "pdufa_nuvb_2027-01-04",
@@ -18000,15 +18013,15 @@ export default [
   "id": "readout_zbio_2026-12-31-zb021",
   "t": "ZBIO",
   "company": "Zenas BioPharma, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-11-30",
+  "dp": "day",
   "name": "ZB021 (oral IL-17AA/AF inhibitor) Phase 1 data",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/05/3396247/0/en/zenas-biopharma-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/11/30/3412461/0/en/zenas-biopharma-announces-initial-phase-1-data-of-zb021-a-novel-oral-il-17aa-af-inhibitor.html",
+  "ua": "2026-12-01T04:44:35Z",
   "_d": {
    "nct_id": null,
    "indication": "Healthy volunteers (SAD/MAD)",
@@ -18024,15 +18037,21 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/11/05/3396247/0/en/zenas-biopharma-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
    "source": "company guidance (company release)",
    "readout_described": "Phase 1 data",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Zenas GNW 2026-11-05; quote verbatim; Q4 2026 -> quarter.",
+   "red_team": "2026-11-30: results release re-read at its primary source by an independent pass; quotes checked word for word. 2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Zenas GNW 2026-11-05; quote verbatim; Q4 2026 -> quarter.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-05)"
+    },
+    {
+     "date": "2026-11-30",
+     "changed": "2026-11-30",
+     "why": "The company's release of 2026-11-30 reports this readout: “Zenas BioPharma Announces Initial Phase 1 Data of ZB021, a Novel Oral IL-17AA/AF Inhibitor”. A reported row carries the day it was reported. Was 2026-12-31 (quarter, fourth quarter of 2026)."
     }
-   ]
-  },
-  "dm": "2026-12"
+   ],
+   "review": "Zenas BioPharma announced initial Phase 1 data for ZB021 on November 30, 2026: “The data demonstrated that once-daily oral dosing achieved average drug concentrations above the IC90…” The company plans a Phase 2a trial in psoriatic arthritis in mid-2027 (company press release, 16:06 ET).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/11/30/3412461/0/en/zenas-biopharma-announces-initial-phase-1-data-of-zb021-a-novel-oral-il-17aa-af-inhibitor.html"
+  }
  },
  {
   "id": "readout_zbio_2027-12-31",
@@ -18516,14 +18535,14 @@ export default [
   "t": "PHAR",
   "company": "Pharming Group N.V.",
   "d": "2026-11-30",
-  "dp": "month",
+  "dp": "day",
   "name": "leniolisib (Joenja) Phase II trial in CVID Phase II topline results",
   "type": "Readout",
   "ta": "Rare disease",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/10/27/3388693/0/en/pharming-group-reports-third-quarter-2026-financial-results-strong-revenue-growth-joenja-apds-expansion-and-cvid-topline-data-in-november.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/11/30/3412435/0/en/pharming-reports-positive-phase-ii-topline-data-for-leniolisib-in-common-variable-immunodeficiency-cvid-with-immune-dysregulation.html",
+  "ua": "2026-12-01T04:44:35Z",
   "_d": {
    "nct_id": null,
    "indication": "CVID with immune dysregulation",
@@ -18539,16 +18558,22 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/10/27/3388693/0/en/pharming-group-reports-third-quarter-2026-financial-results-strong-revenue-growth-joenja-apds-expansion-and-cvid-topline-data-in-november.html",
    "source": "company guidance (company release)",
    "readout_described": "Phase II topline results",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Pharming GNW 2026-10-27; both spans verbatim; headline 'CVID topline data in November'; no data release through 11-17 (11-06 MHRA, 11-11 conference only).",
+   "red_team": "2026-11-30: results release re-read at its primary source by an independent pass; quotes checked word for word. 2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Pharming GNW 2026-10-27; both spans verbatim; headline 'CVID topline data in November'; no data release through 11-17 (11-06 MHRA, 11-11 conference only).",
    "date_history": [
     {
      "date": "2026-11-30",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-10-27)"
+    },
+    {
+     "date": "2026-11-30",
+     "changed": "2026-11-30",
+     "why": "The company's release of 2026-11-30 reports this readout: “Pharming reports positive Phase II topline data for leniolisib in common variable immunodeficiency (CVID) with immune dysregulation”. A reported row carries the day it was reported. Was 2026-11-30 (month, in November 2026)."
     }
    ],
-   "ta_basis": "Company release: indication stated as CVID with immune dysregulation"
-  },
-  "dm": "2026-11"
+   "ta_basis": "Company release: indication stated as CVID with immune dysregulation",
+   "review": "Pharming announced positive Phase II topline results for leniolisib in CVID with immune dysregulation on November 30, 2026: “The study demonstrated broad improvements across multiple manifestations of immune dysregulation associated with CVID, including lymphoproliferation, cytopenias, and lung and liver disease…” The release names no primary endpoint (company press release, 16:00 ET).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/11/30/3412435/0/en/pharming-reports-positive-phase-ii-topline-data-for-leniolisib-in-common-variable-immunodeficiency-cvid-with-immune-dysregulation.html"
+  }
  },
  {
   "id": "readout_pvla_2027-12-31",
@@ -26500,7 +26525,7 @@ export default [
   "ta": "Hematology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/2/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
+  "url": "https://www.globenewswire.com/news-release/2026/11/02/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
   "ua": "2026-11-25T20:40:23Z",
   "_d": {
    "nct_id": null,
@@ -26514,7 +26539,7 @@ export default [
    "guided_form": "press release",
    "guided_filed": "2026-11-02",
    "guidance_text": "with an update expected in the second half of 2026",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/2/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/02/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
    "source": "company guidance (company release)",
    "readout_described": "Phase 2 update",
    "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GNW Q3 release (Nov 2 2026 16:01 ET): CTX611 Phase 2 enrollment completed 'with an update expected in the second half of 2026.' No later CTX611 release through Nov 24.",
@@ -28583,15 +28608,15 @@ export default [
   "id": "readout_phat_2026-12-31",
   "t": "PHAT",
   "company": "Phathom Pharmaceuticals, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-11-30",
+  "dp": "day",
   "name": "VOQUEZNA (vonoprazan) Phase 2 pHalcon-EoE-201 Phase 2 topline",
   "type": "Readout",
   "ta": "Gastroenterology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/10/29/3391109/0/en/phathom-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/d195830d8k.htm",
+  "ua": "2026-12-01T04:44:35Z",
   "_d": {
    "nct_id": null,
    "indication": "Eosinophilic Esophagitis (EoE)",
@@ -28607,16 +28632,23 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/10/29/3391109/0/en/phathom-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
    "source": "company guidance (company release)",
    "readout_described": "Phase 2 topline",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Phathom Q3 release on GlobeNewswire (Oct 29 2026): 'Phathom expects to report topline results during the fourth quarter 2026 for the 12-week blinded treatment portion of its Phase 2 pHalcon-EoE-201 trial'. PHAT press releases through Nov 24 show no topline release yet.",
+   "red_team": "2026-11-30: results release re-read at its primary source by an independent pass; quotes checked word for word. 2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Phathom Q3 release on GlobeNewswire (Oct 29 2026): 'Phathom expects to report topline results during the fourth quarter 2026 for the 12-week blinded treatment portion of its Phase 2 pHalcon-EoE-201 trial'. PHAT press releases through Nov 24 show no topline release yet.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-10-29)"
+    },
+    {
+     "date": "2026-11-30",
+     "changed": "2026-11-30",
+     "why": "The company's release of 2026-11-30 reports this readout: “Phathom Pharmaceuticals Announces Positive Phase 2 Topline Results Showing VOQUEZNA® (vonoprazan) Met Both Primary and Key Secondary Endpoints in Adults with Eosinophilic Esophagitis (EoE)”. A reported row carries the day it was reported. Was 2026-12-31 (quarter, during the fourth quarter 2026)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Eosinophilic Esophagitis (EoE)"
+   "ta_basis": "Company release: indication stated as Eosinophilic Esophagitis (EoE)",
+   "review": "Phathom Pharmaceuticals said on November 30, 2026 that VOQUEZNA (vonoprazan) tablets met the primary and key secondary endpoints in the Phase 2 pHalcon-EoE-201 trial in eosinophilic esophagitis: “… 37.5% of patients treated with VOQUEZNA 20 mg once daily achieved histologic response … at Week 12, compared with 6.8% of patients receiving placebo (p=0.0005), meeting the primary endpoint.” (Form 8-K, Item 8.01).",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/d195830d8k.htm"
   },
-  "dm": "2026-12"
+  "oc": "Met primary endpoint"
  },
  {
   "id": "readout_phat_2028-03-31",
@@ -31334,15 +31366,15 @@ export default [
   "id": "readout_glue_2026-12-31",
   "t": "GLUE",
   "company": "Monte Rosa Therapeutics, Inc.",
-  "d": "2026-12-31",
-  "dp": "year",
+  "d": "2026-11-30",
+  "dp": "day",
   "name": "MRT-2359 + enzalutamide Phase 1/2 expansion arm clinical data update on AR-mutant…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/05/3396213/0/en/monte-rosa-therapeutics-announces-third-quarter-2026-financial-results-and-business-updates.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://ir.monterosatx.com/news-releases/news-release-details/monte-rosa-therapeutics-announces-updated-phase-12-data-showing",
+  "ua": "2026-12-01T04:44:35Z",
   "_d": {
    "nct_id": null,
    "indication": "mCRPC",
@@ -31358,14 +31390,21 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/11/05/3396213/0/en/monte-rosa-therapeutics-announces-third-quarter-2026-financial-results-and-business-updates.html",
    "source": "company guidance (company release)",
    "readout_described": "clinical data update on AR-mutant patient subset (6 patients) of Phase 1/2 expansion arm",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Monte Rosa 11/5/2026 release: 'Monte Rosa plans to provide an update on this patient subset by the end of the year' (6 AR-mutant patients on MRT-2359 + enzalutamide). The release does not call it 'final'; readout corrected. No update released through 11/26.",
+   "red_team": "2026-11-30: results release re-read at its primary source by an independent pass; quotes checked word for word. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Monte Rosa 11/5/2026 release: 'Monte Rosa plans to provide an update on this patient subset by the end of the year' (6 AR-mutant patients on MRT-2359 + enzalutamide). The release does not call it 'final'; readout corrected. No update released through 11/26.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-05)"
+    },
+    {
+     "date": "2026-11-30",
+     "changed": "2026-11-30",
+     "why": "The company's release of 2026-11-30 reports this readout: “Monte Rosa Therapeutics Announces Updated Phase 1/2 Data Showing Durable Clinical Benefit with MRT-2359 in Combination with Enzalutamide in Heavily Pretreated AR-Mutant Metastatic Castration-Resistant Prostate Cancer Patients”. A reported row carries the day it was reported. Was 2026-12-31 (year, by the end of the year (2026))."
     }
    ],
-   "ta_basis": "Company release: indication stated as mCRPC"
+   "ta_basis": "Company release: indication stated as mCRPC",
+   "review": "Monte Rosa Therapeutics announced updated Phase 1/2 data in AR-mutant mCRPC on November 30, 2026: “Median rPFS was 8.5 months in patients with AR mutations.” (company press release).",
+   "reported_source_url": "https://ir.monterosatx.com/news-releases/news-release-details/monte-rosa-therapeutics-announces-updated-phase-12-data-showing"
   }
  },
  {
@@ -38564,15 +38603,15 @@ export default [
   "id": "readout_bbot_2026-12-31-bbo10203",
   "t": "BBOT",
   "company": "BridgeBio Oncology Therapeutics",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-11-30",
+  "dp": "day",
   "name": "BBO-10203 Phase 1 (monotherapy cohorts) data update",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526455506/bbot-ex99_1.htm",
-  "ua": "2026-11-27T02:53:05Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/11/30/3412466/0/en/bridgebio-oncology-therapeutics-reports-early-clinical-activity-for-bbo-11818-and-bbo-10203-advancing-ras-pathway-combination-development-strategy.html",
+  "ua": "2026-12-01T04:44:35Z",
   "_d": {
    "nct_id": null,
    "indication": "KRAS-mutant cancers",
@@ -38588,16 +38627,22 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526455506/bbot-ex99_1.htm",
    "source": "company guidance (SEC filing)",
    "readout_described": "data update",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened BBOT Q3 2026 release (8-K Ex.99.1, Nov 10, 2026): 'BBO-11818 and BBO-10203 monotherapy data update expected in the fourth quarter of 2026'; BBO-10203 section repeats the Q4 2026 timing; no trial named. Site row readout_bbot_2026-12-31 covers BBO-11818 only; no newer BBOT release (Nov 24…",
+   "red_team": "2026-11-30: results release re-read at its primary source by an independent pass; quotes checked word for word. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened BBOT Q3 2026 release (8-K Ex.99.1, Nov 10, 2026): 'BBO-11818 and BBO-10203 monotherapy data update expected in the fourth quarter of 2026'; BBO-10203 section repeats the Q4 2026 timing; no trial named. Site row readout_bbot_2026-12-31 covers BBO-11818 only; no newer BBOT release (Nov 24…",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (SEC filing 2026-11-10)"
+    },
+    {
+     "date": "2026-11-30",
+     "changed": "2026-11-30",
+     "why": "The company's release of 2026-11-30 reports this readout: “BridgeBio Oncology Therapeutics Reports Early Clinical Activity for BBO-11818 and BBO-10203, Advancing RAS-Pathway Combination Development Strategy”. A reported row carries the day it was reported. Was 2026-12-31 (quarter, fourth quarter of 2026)."
     }
    ],
-   "ta_basis": "company-stated indication: KRAS-mutant cancers"
-  },
-  "dm": "2026-12"
+   "ta_basis": "company-stated indication: KRAS-mutant cancers",
+   "review": "BridgeBio Oncology Therapeutics announced updated preliminary Phase 1 data on November 30, 2026: “BBO-10203 monotherapy showed a 56% disease control rate (DCR) in heavily pretreated colorectal cancer (CRC) patients…” (company press release, 16:15 ET).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/11/30/3412466/0/en/bridgebio-oncology-therapeutics-reports-early-clinical-activity-for-bbo-11818-and-bbo-10203-advancing-ras-pathway-combination-development-strategy.html"
+  }
  },
  {
   "id": "readout_ttrx_2027-12-31",
@@ -43261,15 +43306,15 @@ export default [
   "id": "readout_nvs_2026-12-31-remibrutin",
   "t": "NVS",
   "company": "Novartis Ag",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-11-30",
+  "dp": "day",
   "name": "remibrutinib (Rhapsido) Phase 3 RECHARGE 1 and RECHARGE 2 readout",
   "type": "Readout",
   "ta": "Dermatology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-  "ua": "2026-11-27T03:05:10Z",
+  "st": "Reported",
+  "url": "https://www.novartis.com/news/media-releases/novartis-reports-topline-results-from-phase-iii-clinical-trials-rhapsido-remibrutinib-hidradenitis-suppurativa-hs",
+  "ua": "2026-12-01T04:44:35Z",
   "_d": {
    "nct_id": null,
    "indication": "Hidradenitis suppurativa",
@@ -43285,18 +43330,25 @@ export default [
    "source_url": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
    "source": "company guidance (company release)",
    "readout_described": "readout",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Nov 19, 2026 Meet Novartis Management deck (novartis.com): slide 22 'Rhapsido (HS) Readout H2 2026', slide 24 'HS Ph III readout Q4 ’26'; Q3 deck RECHARGE2/RECHARGE1 'H2 2026'. Set supersedes_id: site row readout_nvs_2027-06-15 is NCT06840392 RECHARGE-2 (HS), the same trial. Novartis…",
+   "red_team": "2026-11-30: results release re-read at its primary source by an independent pass; quotes checked word for word. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Nov 19, 2026 Meet Novartis Management deck (novartis.com): slide 22 'Rhapsido (HS) Readout H2 2026', slide 24 'HS Ph III readout Q4 ’26'; Q3 deck RECHARGE2/RECHARGE1 'H2 2026'. Set supersedes_id: site row readout_nvs_2027-06-15 is NCT06840392 RECHARGE-2 (HS), the same trial. Novartis…",
    "nct_stated": "NCT06840392",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-11-19)"
+    },
+    {
+     "date": "2026-11-30",
+     "changed": "2026-11-30",
+     "why": "The company's release of 2026-11-30 reports this readout: “Novartis reports topline results from Phase III clinical trials of Rhapsido® (remibrutinib) in hidradenitis suppurativa (HS)”. A reported row carries the day it was reported. Was 2026-12-31 (quarter, readout Q4 '26)."
     }
    ],
    "supersedes_estimate": "readout_nvs_2027-06-15",
-   "ta_basis": "indication named in company source: Hidradenitis suppurativa"
+   "ta_basis": "indication named in company source: Hidradenitis suppurativa",
+   "review": "Novartis reported Phase III topline results in hidradenitis suppurativa on November 30, 2026: “RECHARGE-2 met its primary endpoint”, while “RECHARGE-1 showed numerically higher HiSCR50 response rates in patients on Rhapsido versus placebo at Week 16 but did not meet its primary endpoint” (company press release, Basel; also filed on Form 6-K).",
+   "reported_source_url": "https://www.novartis.com/news/media-releases/novartis-reports-topline-results-from-phase-iii-clinical-trials-rhapsido-remibrutinib-hidradenitis-suppurativa-hs"
   },
-  "dm": "2026-12"
+  "oc": "RECHARGE-2 met primary endpoint; RECHARGE-1 did not"
  },
  {
   "id": "readout_nvs_2026-12-31-remibrutin-2",
