@@ -1794,6 +1794,17 @@
    ]
   },
   {
+   "code": "AACR-PANC",
+   "name": "AACR Conference on Pancreatic Cancer",
+   "start": "2027-09-08",
+   "end": "2027-09-11",
+   "city": "Boston, US",
+   "focus": "Oncology - Pancreatic",
+   "source": "https://www.aacr.org/meeting/aacr-conference-on-pancreatic-cancer-2027/",
+   "venue": "Westin Copley Place",
+   "verified_on": "2026-12-01"
+  },
+  {
    "code": "ERS",
    "name": "European Respiratory Society Congress",
    "start": "2027-09-11",
@@ -1879,6 +1890,17 @@
    "verified_on": "2026-11-30"
   },
   {
+   "code": "ESMO",
+   "name": "ESMO Congress 2027",
+   "start": "2027-09-17",
+   "end": "2027-09-21",
+   "city": "Barcelona, ES",
+   "focus": "Oncology",
+   "source": "https://www.esmo.org/meeting-calendar/esmo-congress-2027",
+   "venue": "Fira Barcelona Gran Via",
+   "verified_on": "2026-12-01"
+  },
+  {
    "code": "ASTRO",
    "name": "ASTRO Annual Meeting",
    "start": "2027-09-18",
@@ -1900,14 +1922,24 @@
    "venue": "HUNGEXPO Budapest Congress and Exhibition Centre"
   },
   {
+   "code": "WMS",
+   "name": "WMS 32: Helsinki, Finland",
+   "start": "2027-09-28",
+   "end": "2027-10-02",
+   "city": "Helsinki, FI",
+   "focus": "Neuromuscular, including DMD and SMA",
+   "source": "https://www.worldmusclesociety.org/m/events/view/wms-32-helsinki-finland-28-september-2-october-2027",
+   "verified_on": "2026-12-01"
+  },
+  {
    "code": "ECTRIMS",
-   "name": "ECTRIMS Congress",
+   "name": "ECTRIMS GLOBAL 2027",
    "start": "2027-10-05",
    "end": "2027-10-08",
    "city": "Vienna, AT",
    "focus": "Multiple sclerosis",
    "source": "https://ectrims.eu/events-ectrims-congress",
-   "verified_on": "2026-11-30"
+   "verified_on": "2026-12-01"
   },
   {
    "code": "IDWeek",
@@ -1918,6 +1950,28 @@
    "focus": "Infectious disease",
    "source": "https://www.idweek.org/",
    "verified_on": "2026-11-30"
+  },
+  {
+   "code": "ASBMR",
+   "name": "ASBMR 2027 Annual Meeting",
+   "start": "2027-10-15",
+   "end": "2027-10-18",
+   "city": "Toronto, CA",
+   "focus": "Bone and mineral",
+   "source": "https://www.asbmr.org/Annual-Meeting/Future-Meetings",
+   "venue": "Metro Toronto Convention Centre",
+   "verified_on": "2026-12-01"
+  },
+  {
+   "code": "ENA",
+   "name": "AACR-NCI-EORTC International Conference on Molecular Targets and Cancer Therapeutics",
+   "start": "2027-10-26",
+   "end": "2027-10-30",
+   "city": "Chicago, US",
+   "focus": "Early-phase oncology",
+   "source": "https://www.aacr.org/meeting/aacr-nci-eortc-international-conference-molecular-targets-and-cancer-therapeutics/",
+   "venue": "Sheraton Grand Chicago Riverwalk",
+   "verified_on": "2026-12-01"
   },
   {
    "code": "ASN",
@@ -1962,6 +2016,27 @@
    "verified_on": "2026-11-30"
   },
   {
+   "code": "ObesityWeek",
+   "name": "ObesityWeek 2027, The Obesity Society's 45th Annual Meeting",
+   "start": "2027-11-07",
+   "end": "2027-11-10",
+   "city": "Orlando, US",
+   "focus": "Obesity and metabolic",
+   "source": "https://obesityweek.org",
+   "venue": "Orange County Convention Center",
+   "verified_on": "2026-12-01"
+  },
+  {
+   "code": "ACAAI",
+   "name": "ACAAI 2027 Annual Scientific Meeting",
+   "start": "2027-11-11",
+   "end": "2027-11-15",
+   "city": "Nashville, US",
+   "focus": "Allergy and immunology",
+   "source": "https://annualmeeting.acaai.org/2026/future_meeting_dates.cfm",
+   "verified_on": "2026-12-01"
+  },
+  {
    "code": "AAO",
    "name": "American Academy of Ophthalmology Annual Meeting",
    "start": "2027-11-12",
@@ -1973,6 +2048,16 @@
    "venue": "Venetian Expo & Hotel"
   },
   {
+   "code": "SNO",
+   "name": "32nd Society for Neuro-Oncology Annual Meeting & Education Day",
+   "start": "2027-11-18",
+   "end": "2027-11-21",
+   "city": "Phoenix, US",
+   "focus": "Neuro-oncology",
+   "source": "https://www.soc-neuro-onc.org/meetings-education/sno-conferences",
+   "verified_on": "2026-12-01"
+  },
+  {
    "code": "AES",
    "name": "American Epilepsy Society Annual Meeting",
    "start": "2027-12-03",
@@ -1981,6 +2066,17 @@
    "focus": "Epilepsy",
    "source": "https://aesnet.org/AES-annual-meeting/general-information/future-meetings",
    "verified_on": "2026-11-30"
+  },
+  {
+   "code": "ESMO Asia",
+   "name": "ESMO Asia Congress 2027",
+   "start": "2027-12-03",
+   "end": "2027-12-05",
+   "city": "Singapore, SG",
+   "focus": "Oncology, Asia-Pacific",
+   "source": "https://www.esmo.org/meeting-calendar/esmo-asia-congress-2027",
+   "venue": "Suntec Singapore Convention & Exhibition Centre",
+   "verified_on": "2026-12-01"
   },
   {
    "code": "CTAD",

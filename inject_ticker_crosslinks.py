@@ -104,7 +104,10 @@ def device_rows(tk, by_tk, site):
     head = f'<h2 id="devices">FDA device decisions ({n})</h2>'
     kinds = "PMA approvals, De Novo grants and HDE approvals" if any(r["pathway"] == "HDE" for r in rows) else \
         "PMA approvals and De Novo grants"
-    tail = (f'<p class="note">{kinds} the FDA\'s records list for this company'
+    # the applicant is matched to the company that owns it today (fetch_fda_devices.py ticker_basis): a decision made
+    # before an acquisition or spin-off is counted here too, so the note says so (red team 2026-12-01)
+    tail = (f'<p class="note">{kinds} the FDA\'s records list under applicants this company owns today, including '
+            'decisions made before it owned them'
             + (f"; by year: {links}" if links else "") + '. Each row links the FDA\'s own record.</p>')
     return [head] + out + [tail]
 
