@@ -17451,7 +17451,7 @@
 "complete": true
 },
 "2026-11": {
-"fetched": "2026-11-30",
+"fetched": "2026-12-01",
 "items": [
 {
 "app": "BLA761433",
@@ -18207,6 +18207,12 @@
 }
 ],
 "openfda_total": 250,
+"complete": true
+},
+"2026-12": {
+"fetched": "2026-12-01",
+"items": [],
+"openfda_total": 0,
 "complete": true
 }
 }

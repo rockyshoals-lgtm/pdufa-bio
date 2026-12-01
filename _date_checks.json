@@ -30,11 +30,18 @@
    "note": "Roche 2026-06-18 release has the quoted '9 February 2027' date; Genentech's 2026-06-17 release says 'by February 9, 2027.' No later SUNMO action found in Genentech newsroom through 2026-11-16 or Roche"
   },
   "pdufa_nvo_2026-12-31": {
-   "checked": "2026-11-17",
-   "verdict": "FIXED",
+   "checked": "2026-12-01",
+   "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
-   "by": "red team 2026-11-17",
-   "note": "The quoted launch sentence is in the 2026-11-04 6-K but does not support a December (month) date. The same 6-K's 'Anticipated key R&D milestones' table puts the CagriSema 'US decision' in the Q4 2026"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "FIXED",
+    "source": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
+    "by": "red team 2026-11-17",
+    "note": "The quoted launch sentence is in the 2026-11-04 6-K but does not support a December (month) date. The same 6-K's 'Anticipated key R&D milestones' table puts the CagriSema 'US decision' in the Q4 2026"
+   }
   },
   "pdufa_nvo_mim8_2026-09-30": {
    "checked": "2026-11-17",
@@ -331,7 +338,7 @@
    "note": "Merck Q3 2026 release (2026-10-29) contains 'U.S. FDA set Prescription Drug User Fee Act (PDUFA) date of June 15, 2027.' for sac-TMT (TroFuse-005). Newer items: Oct 26 TroFuse-005 data release and Nov"
   },
   "pdufa_gild_2026-12-23": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
    "source": "https://www.gilead.com/news/news-details/2026/gilead-sciences-to-acquire-arcellx-to-maximize-long-term-potential-of-anito-cel",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -366,7 +373,7 @@
    "note": "Exact filing for the cited exhibit: Axsome Form 8-K filed 2026-07-15 (Item 8.01, accession 0001193125-26-304039), EX-99.1 press release dated July 15, 2026: 'The FDA has set a Prescription Drug User F"
   },
   "pdufa_cort_2026-12-17": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort072926ex991pressrelease.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -1164,14 +1171,21 @@
    "note": "Innate Q3 release headline bullet verbatim: 'Phase 1 dose-escalation data for Nectin-4 ADC IPH4502 to be presented at ENA 2026 on November 18'; newsroom also lists 11-11 'Innate Pharma to host in-pers"
   },
   "readout_mrna_2026-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
    "source": "https://www.newswire.com/news/moderna-outlines-next-phase-of-growth-at-analyst-day-22888276",
-   "by": "red team 2026-11-17",
-   "note": "Moderna Analyst Day release (Newswire.com, Moderna's own, 2026-11-12) verbatim: 'Moderna expects a registrational study readout in late 2026.' Q3 8-K exhibit (11-06) says 'pivotal data expected in 202"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.newswire.com/news/moderna-outlines-next-phase-of-growth-at-analyst-day-22888276",
+    "by": "red team 2026-11-17",
+    "note": "Moderna Analyst Day release (Newswire.com, Moderna's own, 2026-11-12) verbatim: 'Moderna expects a registrational study readout in late 2026.' Q3 8-K exhibit (11-06) says 'pivotal data expected in 202"
+   }
   },
   "readout_mrna_2026-12-12": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/exhibit9912026q3pressrelea.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -1220,7 +1234,7 @@
    "note": "Atea Q3 release (GNW 2026-11-09 16:05 ET) verbatim: 'Topline results from C-FORWARD, Atea’s Phase 3 trial in patients with HCV outside of North America, are anticipated in early 2027.' Headline also '"
   },
   "readout_cogt_2026-12-15": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",
