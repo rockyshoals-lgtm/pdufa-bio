@@ -1183,6 +1183,13 @@
    "was": "Nuvation Bio's Phase 1/2 trial of NUV-1511 in advanced solid tumors (NCT06334432) was listed as an upcoming readout, estimated March 2027 from the registry.",
    "now": "Removed. Nuvation Bio said on Nov 26, 2025 that it decided to discontinue development of NUV-1511, so the registry's March 2027 date is not a readout. The NUV-1511 page now leads to the NUVB page.",
    "source": "Nuvation Bio Form 8-K, Nov 26, 2025 (SEC EDGAR)"
+  },
+  {
+   "date": "2026-12-01",
+   "page": "/fda-decision/SNY-2026-11-18",
+   "was": "The Infilbray (venglustat) approval page, its FAQ and the venglustat drug page said no PDUFA goal date had been publicly disclosed for the application.",
+   "now": "Sanofi disclosed a target action date of November 25, 2026 on May 28, 2026. The pages now say so, and that the FDA approved Infilbray on November 18, 2026, seven days before it.",
+   "source": "Sanofi press release, May 28, 2026 (sanofi.com)"
   }
  ],
  "legacy": [
