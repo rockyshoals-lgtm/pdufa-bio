@@ -83,6 +83,7 @@ def tracked():
                                          r'(?:&middot;|·) (\d{4}-\d{2}-\d{2}).*?class="d">.*?</span>:\s*(.*?)</div></a>', doc, re.S):
         drug = re.sub(r"<!--PV:B-->.*?<!--PV:E-->", "", drug, flags=re.S)   # the provenance badge is not drug text
         crl[iso[:7]].append((iso, t, html.unescape(re.sub(r"<[^>]+>", "", drug)).strip(), href))
+        ACTION[href] = page_dates(href)
     alld = collections.Counter(re.findall(r'<a class="row" href="/fda-decision/[^"]+"><div class="t">[A-Z0-9.]+ '
                                           r'(?:&middot;|·) (\d{4}-\d{2})-\d{2}',
                                           io.open(os.path.join(SITE, "decisions", "index.html"), encoding="utf-8").read()))
@@ -97,6 +98,35 @@ def tracked():
 
 
 INFERRED = collections.Counter()
+# 2026-12-01 (red team): a /decisions/crl row is filed under the company's announcement day when that comes later than
+# the FDA's letter (Summit: letter Nov 13, announced Nov 15), and these pages printed that day as "FDA action". 30 of 46
+# tracked CRLs carried the wrong day. Each row's own decision page states the FDA action day and the announcement day
+# from their sources; the pages now print those. Rows stay filed (counted, matched, linked) under their listed day.
+ACTION = {}                            # href -> (FDA action day or None, announcement day or None), from the page itself
+_MONTHS = {m: i for i, m in enumerate(("January", "February", "March", "April", "May", "June", "July", "August",
+                                       "September", "October", "November", "December"), 1)}
+
+
+def page_dates(href):
+    """(FDA action day, announcement day) as the decision page's "Verified against" line states them, ISO or None."""
+    p = os.path.join(SITE, href.strip("/"), "index.html")
+    doc = io.open(p, encoding="utf-8", errors="replace").read() if os.path.exists(p) else ""
+
+    def one(label):
+        m = re.search(label + r" (?:</?[^>]+>\s*)*([A-Z][a-z]+) (\d{1,2}), (\d{4})", doc)
+        return dt.date(int(m.group(3)), _MONTHS[m.group(1)], int(m.group(2))).isoformat() \
+            if m and m.group(1) in _MONTHS else None
+    return one("FDA action day"), one("Announcement")
+
+
+def act_label(iso, href, short=False):
+    """What the FDA did when, for a tracked CRL filed under iso: "FDA action 2026-11-13", else the announcement day."""
+    a, an = ACTION.get(href) or page_dates(href)
+    if a:
+        return a if short else f"FDA action {a}"
+    if an == iso:
+        return f"{iso} (announced)" if short else f"announced {iso}"
+    return f"{iso} (no FDA action day on record)" if short else f"listed {iso}; no FDA action day on record"
 
 
 def inferred_note(k, where):
@@ -399,8 +429,8 @@ def page(y, m, letters, ours, n_dec, upd, prev_, next_, ann=(), days=(), trackin
     which = []
     if ours:
         which.append(f"Among the PDUFA decisions pdufa.bio tracked in {name}, the FDA issued Complete Response Letters "
-                     f"for " + "; ".join((f"{page_drug(href)} ({t}, FDA action {iso})" if page_drug(href)
-                                          else f"{t} (FDA action {iso})") for iso, t, _, href in sorted(ours)) + ".")
+                     f"for " + "; ".join((f"{page_drug(href)} ({t}, {act_label(iso, href)})" if page_drug(href)
+                                          else f"{t} ({act_label(iso, href)})") for iso, t, _, href in sorted(ours)) + ".")
     if letters:
         cos = []
         for l in sorted(letters, key=lambda x: x["iso"]):
@@ -424,7 +454,7 @@ def page(y, m, letters, ours, n_dec, upd, prev_, next_, ann=(), days=(), trackin
                    + (f' &middot; <a href="/crl/letter/{TEXT[(l["fn"], l["iso"])]}">its text</a>'
                       if l.get("cr") and (l.get("fn"), l["iso"]) in TEXT else '') + '</td></tr>'
                    for l in sorted(letters, key=lambda x: x["iso"], reverse=True))
-    trows = "".join(f'<tr><td class="dt">{dcell(iso)}</td><td>{esc(t)}</td><td>{esc(drug_cell(drug, href))}</td>'
+    trows = "".join(f'<tr><td class="dt">{dcell(act_label(iso, href, True))}</td><td>{esc(t)}</td><td>{esc(drug_cell(drug, href))}</td>'
                     f'<td><a href="{href}">decision page</a></td></tr>' for iso, t, drug, href in sorted(ours, reverse=True))
     byday = " &middot; ".join(f'<a href="{day_href(d)}">{MON[m - 1][:3].capitalize()} {_D(d).day}</a>' for d in sorted(days))
     nav = " &middot; ".join(x for x in (
@@ -523,7 +553,7 @@ def year_page(y, months_here, by, ours, alld, upd, years, annm=None, tracking=Tr
                     f'<td>{len(ours.get(f"{y}-{m:02d}", [])) if tracking else "not tracked"}</td>'
                     f'<td>{alld.get(f"{y}-{m:02d}", 0) if tracking else "not tracked"}</td>'
                     f'<td>{nlet(annm.get(f"{y}-{m:02d}", []))}</td></tr>' for m in reversed(months_here))
-    trows = "".join(f'<tr><td class="dt">{iso}</td><td>{esc(t)}</td><td>{esc(drug_cell(drug, href))}</td>'
+    trows = "".join(f'<tr><td class="dt">{act_label(iso, href, True)}</td><td>{esc(t)}</td><td>{esc(drug_cell(drug, href))}</td>'
                     f'<td><a href="{href}">decision page</a></td></tr>' for iso, t, drug, href in sorted(trk, reverse=True))
     lrows = "".join(f'<tr><td class="dt">{l["iso"]}</td><td>{esc(l["company"][:48])}</td><td>{esc(l["app"][:28])}</td>'
                     f'<td><a href="{esc(l["url"])}" rel="noopener">letter (PDF)</a>'
@@ -593,10 +623,26 @@ def _reshell(y, m, upd, title, desc, url, ld):
     return head + "</head>"
 
 
+def day_sentence(iso, t, drug, href):
+    """One tracked CRL listed under day iso, in words: the FDA's letter day where the page has it, else the company's."""
+    a, an = ACTION.get(href) or page_dates(href)
+    when = long_date(iso)
+    if a == iso:
+        return f"Among the PDUFA decisions pdufa.bio tracked, the FDA's action on {drug} ({t}) dated {when} was a Complete Response Letter."
+    if a:
+        return (f"Among the PDUFA decisions pdufa.bio tracked, the Complete Response Letter on {drug} ({t}) is dated "
+                f"{long_date(a)}, and was announced on {when}.")
+    if an == iso:
+        return (f"Among the PDUFA decisions pdufa.bio tracked, a Complete Response Letter on {drug} ({t}) was announced "
+                f"on {when}; the FDA's action day is not in a public FDA record.")
+    return (f"Among the PDUFA decisions pdufa.bio tracked, a Complete Response Letter on {drug} ({t}) is listed under "
+            f"{when}; the FDA's action day is not in a public FDA record.")
+
+
 def day_page(iso, A, A2, T, F, upd, prev_, next_, thref):
     """/crl/{year}/{month}/{day} (2026-11-28): every record dated that day, each with its own source, never blended.
     A: company announcements dated that day; A2: announced later, letter dated that day (company's word); T: tracked
-    CRL decisions with that FDA action date, less any already in A; F: letters in the FDA's release dated that day."""
+    CRL decisions listed under that day (the FDA's day, or the company's where later), less any already in A; F: letters in the FDA's release dated that day."""
     d = _D(iso)
     y, m = d.year, d.month
     when = long_date(iso)
@@ -630,8 +676,7 @@ def day_page(iso, A, A2, T, F, upd, prev_, next_, thref):
     lede = [ann_sentence(r, with_date=False) for r in A]
     lede += [f"The Complete Response Letter that {r['company_short']} announced on {long_date(r['announce_date'])} for "
              f"{r['drug_short']} is dated {when}, according to the company." for r in A2]
-    lede += [f"Among the PDUFA decisions pdufa.bio tracked, the FDA's action on "
-             f"{(page_drug(href) or drug)} ({t}) dated {when} was a Complete Response Letter." for _, t, drug, href in sorted(T)]
+    lede += [day_sentence(iso, t, page_drug(href) or drug, href) for _, t, drug, href in sorted(T)]
     if F:
         cos = []
         for l in F:
@@ -645,8 +690,8 @@ def day_page(iso, A, A2, T, F, upd, prev_, next_, thref):
                     f'<td><a href="{esc(l["url"])}" rel="noopener">letter (PDF)</a>'
                     + (f' &middot; <a href="/crl/letter/{TEXT[(l["fn"], l["iso"])]}">its text</a>'
                        if l.get("cr") and (l.get("fn"), l["iso"]) in TEXT else '') + '</td></tr>' for l in F)
-    trows = "".join(f'<tr><td>{esc(t)}</td><td>{esc(drug_cell(drug, href))}</td><td><a href="{href}">decision page</a>'
-                    f'</td></tr>' for _, t, drug, href in sorted(T))
+    trows = "".join(f'<tr><td>{esc(t)}</td><td>{esc(drug_cell(drug, href))}</td><td>{act_label(iso, href, True)}</td>'
+                    f'<td><a href="{href}">decision page</a></td></tr>' for _, t, drug, href in sorted(T))
     mname = f"{MON[m - 1].capitalize()} {y}"
     nav = " &middot; ".join(x for x in (
         f'<a href="{day_href(prev_)}">&larr; {long_date(prev_)}</a>' if prev_ else "",
@@ -672,8 +717,8 @@ def day_page(iso, A, A2, T, F, upd, prev_, next_, thref):
                if A else '')
             + (f'<h2>Letters dated {when}, announced later &middot; {nlet(A2)}</h2><table>{ANN_HEAD}{ann_rows(A2, thref)}</table>'
                if A2 else '')
-            + (f'<h2>Complete Response Letters among decisions pdufa.bio tracked, FDA action {when} &middot; {len(T)}</h2>'
-               f'<table><tr><th>Ticker</th><th>Drug</th><th>Source</th></tr>{trows}</table>' if T else '')
+            + (f'<h2>Complete Response Letters among decisions pdufa.bio tracked, listed {when} &middot; {len(T)}</h2>'
+               f'<table><tr><th>Ticker</th><th>Drug</th><th>FDA action</th><th>Source</th></tr>{trows}</table>' if T else '')
             + (f'<h2>Released by the FDA, dated {when} &middot; {len(F)}</h2><table><tr><th>Company</th>'
                f'<th>Application</th><th>openFDA status</th><th>Letter</th></tr>{frows}</table>' if F else '')
             + f'<div class="sub" style="font-size:13px;margin-top:18px">A Complete Response Letter is the FDA&#x27;s notice '
