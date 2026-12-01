@@ -468,7 +468,11 @@ def six_k_checks():
         f.append("6-K: the filing's own document was not found by its Type column")
     for doc, want in ((cover + sig + rel, ("results", "2023Q4+FY", "6-K body")),
                       (cover + rel + sig, ("no_item", None, "6-K")),          # the usual order: release, then signature
-                      (cover + sig.replace("/s/ ", "") + rel, ("no_item", None, "6-K"))):   # no signed block
+                      (cover + sig.replace("/s/ ", "") + rel, ("no_item", None, "6-K")),   # no signed block
+                      (sig + cover.replace("<p>UNITED STATES SECURITIES AND EXCHANGE COMMISSION</p><p>FORM 6-K</p><p>"
+                                           "REPORT OF FOREIGN PRIVATE ISSUER</p>", "") + rel,
+                       ("no_item", None, "6-K")),                            # an exhibit index right after it
+                      (cover + "<p>" + "y " * 12000 + "</p>" + sig + rel, ("no_item", None, "6-K"))):   # signed late
         S.get = lambda u, d=doc: idx6 if u.endswith("-index.htm") else d
         try:
             st, _, k, where = S.read_6k("1828316", "0001828316-24-000003", "2024-03-14 06:33")

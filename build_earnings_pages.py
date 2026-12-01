@@ -160,8 +160,8 @@ def sec_rows(path, wire=None, sched=None, wire_keys=None):
             six = f.get("form") == "6-K"
             if six and f.get("where") not in ("EX-99.1", "6-K body"):
                 continue                       # a 6-K counts only through its results release's own headline
-            # the release follows the signature in the 6-K itself (its exhibit index still lists it as 99.1, so the
-            # site stays SEC_SITE_6K and form_of() reads it as a 6-K)
+            # the release follows the signature in the 6-K itself (Pharming's 6-K lists it as exhibit 99.1 in its own
+            # index; the site stays SEC_SITE_6K so form_of() reads it as a 6-K, and the title says where it was read)
             body = six and f.get("where") == "6-K body"
             out.setdefault(tk, []).append({
                 "kind": "results", "published_et": a, "period": f.get("period") or "", "period_key": f["period_key"],

@@ -434,11 +434,20 @@ P_SIGNED = re.compile(r"\bSIGNATURES?\b.{0,600}?/s/.{0,300}?\bDate:?\s*(?:(?:Jan
                       r"20\d\d-\d\d-\d\d)\s*", re.S)
 
 
+SIGN_WITHIN = 20000   # characters from the document's start in which the signature must close the cover
+P_INDEX_AFTER = re.compile(r"^(?:EXHIBIT\s+INDEX|INDEX\s+TO\s+EXHIBITS|Exhibit\s+(?:No\.?|Number|Index))", re.I)
+
+
 def after_signature(text):
     """The text after a 6-K's dated signature block, where the release is the rest of the document, or ''. Nothing
-    is read where the signature closes the document (the usual order) or no dated, signed block is found."""
-    m = P_SIGNED.search(text or "")
+    is read where the signature closes the document (the usual order: the block must come within the first
+    SIGN_WITHIN characters, which also bounds the search on a long filing), where no dated, signed block is found, or
+    where an exhibit index follows it (its row would read as the headline; red team #470)."""
+    head = (text or "")[:SIGN_WITHIN]
+    m = P_SIGNED.search(head)
     rest = (text or "")[m.end():].strip() if m else ""
+    if P_INDEX_AFTER.match(rest):
+        return ""
     return rest if len(rest) >= 200 else ""
 
 
