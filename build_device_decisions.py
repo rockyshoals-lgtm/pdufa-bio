@@ -306,7 +306,8 @@ def hub(c, rows, tickers, years):
     B += [key(rows),
           '<h2>Download</h2><p><a href="/devices/decisions/data/device-decisions.csv">device-decisions.csv</a>: every '
           'row on these pages, with the FDA number, dates, product code, panel and the FDA record link (CC BY 4.0, '
-          'credit pdufa.bio).</p>',
+          'credit pdufa.bio). Its ticker column is the company that owns the applicant today, which for a decision '
+          'made before an acquisition or spin-off is not the company that held the approval then.</p>',
           '<p class="sub">See also: <a href="/devices">upcoming device milestones</a> &middot; '
           '<a href="/fda-approvals">FDA drug approvals by month</a> &middot; <a href="/crl">CRL database</a></p>']
     ld = {"@context": "https://schema.org", "@type": "Dataset", "name": "FDA device approvals and De Novo grants",
