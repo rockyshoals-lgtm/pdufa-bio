@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "ef723a9f64ed5af059e703155dfef632135f9de0",
- "last_time_et": "2026-12-01 01:24 ET",
- "versions": 554,
+ "last_commit": "c629ce62654d096948dcfc53337e8d4be6c86824",
+ "last_time_et": "2026-12-01 01:54 ET",
+ "versions": 556,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -39201,6 +39201,42 @@
    "name": "remibrutinib (Rhapsido) Phase 3 RECHARGE 1 and RECHARGE 2 readout",
    "st_was": "Reported",
    "st_now": "Reported"
+  },
+  {
+   "sha": "c3fcc3040ca0478a961075aaf2e2e46b03574e27",
+   "ts": "2026-12-01 01:49 ET",
+   "id": "readout_abcl_2026-12-09",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "ABCL",
+   "name": "ABCL635 Phase 1/2 Efficacy and safety data incl. new first-week VMS data (SABCS 2026…",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "c3fcc3040ca0478a961075aaf2e2e46b03574e27",
+   "ts": "2026-12-01 01:49 ET",
+   "id": "readout_celc_2026-12-10",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "CELC",
+   "name": "gedatolisib Phase 3 VIKTORIA-1 Extended safety analysis (SABCS 2026 poster P4-13-25)",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "c3fcc3040ca0478a961075aaf2e2e46b03574e27",
+   "ts": "2026-12-01 01:49 ET",
+   "id": "readout_prax_2026-12-06",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "PRAX",
+   "name": "elsunersen, EMBRAVE Part A results (AES 2026 poster 2.156)",
+   "st_was": "",
+   "st_now": "Guided"
   }
  ]
 }
