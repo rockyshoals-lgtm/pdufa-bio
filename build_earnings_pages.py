@@ -158,11 +158,15 @@ def sec_rows(path, wire=None, sched=None, wire_keys=None):
             if any(x and abs((x - d_of(a)).days) <= 1 for x in wire.get(tk, [])):
                 continue                       # a newswire results release went out within a day: that is the record
             six = f.get("form") == "6-K"
-            if six and f.get("where") != "EX-99.1":
+            if six and f.get("where") not in ("EX-99.1", "6-K body"):
                 continue                       # a 6-K counts only through its results release's own headline
+            # the release follows the signature in the 6-K itself (its exhibit index still lists it as 99.1, so the
+            # site stays SEC_SITE_6K and form_of() reads it as a 6-K)
+            body = six and f.get("where") == "6-K body"
             out.setdefault(tk, []).append({
                 "kind": "results", "published_et": a, "period": f.get("period") or "", "period_key": f["period_key"],
-                "title": (f"Form 6-K, results release (EX-99.1), accepted by EDGAR {a[:10]} {a[11:]} ET" if six else
+                "title": (f"Form 6-K, results release ({'in the filing itself' if body else 'EX-99.1'}), accepted by EDGAR "
+                          f"{a[:10]} {a[11:]} ET" if six else
                           f"Form 8-K, Item 2.02 (Results of Operations and Financial Condition), accepted by EDGAR "
                           f"{a[:10]} {a[11:]} ET"), "url": f["url"], "site": SEC_SITE_6K if six else SEC_SITE,
                 "accession": acc})
@@ -567,7 +571,8 @@ SOURCE = ('Every date on this page comes from the company\'s own press release a
           'the report day the company announced, and not when two 8-Ks claim the same period; a preliminary update '
           'or a notice of the report date is never used. A company outside the US furnishes its results on Form '
           '6-K, which names no item: a 6-K stands in, marked &ldquo;6-K&rdquo;, only when the results release it '
-          'carries (its EX-99.1 exhibit) has a results headline naming one period that had ended. When none of these '
+          'carries (its EX-99.1 exhibit, or a release printed after the signature in the 6-K itself) has a results '
+          'headline naming one period that had ended. When none of these '
           'was read, the quarterly or annual report itself (Form 10-Q or 10-K) stands in, marked so, only when EDGAR '
           'accepted it on the very day the company had announced for that period and EDGAR records it for that '
           'period\'s last day. Facts only, not investment advice.')
