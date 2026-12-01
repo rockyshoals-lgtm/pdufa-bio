@@ -34,6 +34,8 @@
   "/crl/capricor-deramiocel",
   "/crl/companies",
   "/crl/facts",
+  "/crl/phrases",
+  "/crl/review-clock",
   "/decisions",
   "/decisions/2026",
   "/decisions/crl",

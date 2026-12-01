@@ -1325,11 +1325,18 @@
    "note": "Pharvaris Q3 release (GNW 2026-11-12) verbatim: 'Pharvaris expects to announce topline data from part 1 of CREAATE in the first quarter of 2027.' Highlights: 'expected in 1Q2027'. Pharvaris IR newsroo"
   },
   "readout_rgnx_2026-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/regenxbio-reports-third-quarter-2026-financial-results-and-operational-highlights-302930190.html",
-   "by": "red team 2026-11-17",
-   "note": "REGENXBIO Q3 release (PRN 2026-11-05) bullet: 'Topline data from pivotal subretinal wet AMD studies, ATMOSPHERE® and ASCENT®, expected in Q4 2026'. REGENXBIO IR newsroom newest item is that 11-05 rele"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/regenxbio-reports-third-quarter-2026-financial-results-and-operational-highlights-302930190.html",
+    "by": "red team 2026-11-17",
+    "note": "REGENXBIO Q3 release (PRN 2026-11-05) bullet: 'Topline data from pivotal subretinal wet AMD studies, ATMOSPHERE® and ASCENT®, expected in Q4 2026'. REGENXBIO IR newsroom newest item is that 11-05 rele"
+   }
   },
   "readout_trxb_2027-12-31": {
    "checked": "2026-11-17",
@@ -1710,11 +1717,18 @@
    }
   },
   "readout_bhvn_2026-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
-   "source": "https://ir.biohaven.com/news-releases/news-release-details/biohaven-reports-recent-business-developments-and-third-quarter",
-   "by": "red team 2026-11-17",
-   "note": "Biohaven Q3 release 2026-10-29 (IR copy) contains 'RISE 3 topline data for our Kv7 activator opakalim remain on track for the second half of 2026' verbatim. Biohaven press list shows newest item 2026-"
+   "source": "https://www.prnewswire.com/news-releases/biohaven-reports-recent-business-developments-and-third-quarter-2026-financial-results-302924206.html",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://ir.biohaven.com/news-releases/news-release-details/biohaven-reports-recent-business-developments-and-third-quarter",
+    "by": "red team 2026-11-17",
+    "note": "Biohaven Q3 release 2026-10-29 (IR copy) contains 'RISE 3 topline data for our Kv7 activator opakalim remain on track for the second half of 2026' verbatim. Biohaven press list shows newest item 2026-"
+   }
   },
   "readout_bhvn_2027-12-31": {
    "checked": "2026-11-17",
@@ -2193,11 +2207,18 @@
    "note": "Cognition Nov 5 Q3 release: 'Top-line results from START are anticipated in the second half of 2027' verbatim. Nov 17 CTAD release is about p-Tau217 screening in the ongoing START study; no timing cha"
   },
   "readout_cris_2026-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/curis-provides-third-quarter-2026-business-update-302938385.html",
-   "by": "red team 2026-11-17",
-   "note": "Curis Nov 12 Q3 release: 'To date, 12 patients have been enrolled in the study with initial data expected in December 2026.' verbatim. No newer Curis release in FMP feed through Nov 18; no named meeti"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/curis-provides-third-quarter-2026-business-update-302938385.html",
+    "by": "red team 2026-11-17",
+    "note": "Curis Nov 12 Q3 release: 'To date, 12 patients have been enrolled in the study with initial data expected in December 2026.' verbatim. No newer Curis release in FMP feed through Nov 18; no named meeti"
+   }
   },
   "readout_idya_2027-12-31": {
    "checked": "2026-11-17",
