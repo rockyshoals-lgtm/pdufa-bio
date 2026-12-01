@@ -947,11 +947,18 @@
    "note": "Opened Dogwood Q3 release (GlobeNewswire, 2026-11-05): bullet 'Completed the Halneuron® Phase 2b trial in Chemotherapy Induced Neuropathy, top-line results to be announced in November 2026' verbatim;"
   },
   "readout_imux_2026-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/immunic-inc-reports-third-quarter-2026-financial-results-and-provides-corporate-update-302938612.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Immunic Q3 release (PR Newswire, 2026-11-13): CMO quote '... our Phase 3 ENSURE trials in relapsing MS continue to be on track to report top-line data in December 2026'; milestones section 'exp"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/immunic-inc-reports-third-quarter-2026-financial-results-and-provides-corporate-update-302938612.html",
+    "by": "red team 2026-11-17",
+    "note": "Opened Immunic Q3 release (PR Newswire, 2026-11-13): CMO quote '... our Phase 3 ENSURE trials in relapsing MS continue to be on track to report top-line data in December 2026'; milestones section 'exp"
+   }
   },
   "readout_klrs_2027-12-31": {
    "checked": "2026-11-17",

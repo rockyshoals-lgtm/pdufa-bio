@@ -5,8 +5,8 @@
 "median_min": 5.0,
 "n": 3039
 },
-"fetched": "2026-12-01T05:08:01Z",
-"rules_6k": 6,
+"fetched": "2026-12-01T06:38:12Z",
+"rules_6k": 7,
 "rules_8k": 1,
 "rules_version": 4,
 "tickers": {
@@ -58482,16 +58482,11 @@
 "filing_date": "2024-03-14",
 "form": "6-K",
 "items": "",
-"period": null,
-"period_key": null,
-"seen": {
-"block": "",
-"exhibit": "pharminggroup4q2023financi.htm",
-"text": "2 Pharming Group reports fourth quarter and full year 2023 financial results • Full year 2023 total revenues increased by 19% to US$245.3 million • Record fourth quarter RUCONEST® revenues of US$73.3 "
-},
-"status": "not_results",
+"period": "fourth quarter and full year 2023",
+"period_key": "2023Q4+FY",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831624000003/0001828316-24-000003-index.htm",
-"where": "6-K"
+"where": "6-K body"
 },
 "0001828316-24-000010": {
 "accepted_et": "2024-04-04 08:20",
