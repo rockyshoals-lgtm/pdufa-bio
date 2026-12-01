@@ -38505,15 +38505,15 @@ export default [
   "id": "readout_bbot_2026-12-31",
   "t": "BBOT",
   "company": "BridgeBio Oncology Therapeutics",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-11-30",
+  "dp": "day",
   "name": "BBO-11818, monotherapy cohorts (trial not named in release) BBO-11818 monotherapy data…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/10/3400239/0/en/bbot-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress.html",
-  "ua": "2026-11-27T00:25:55Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/11/30/3412466/0/en/bridgebio-oncology-therapeutics-reports-early-clinical-activity-for-bbo-11818-and-bbo-10203-advancing-ras-pathway-combination-development-strategy.html",
+  "ua": "2026-12-01T06:11:39Z",
   "_d": {
    "nct_id": null,
    "indication": "KRAS-mutant cancers (pan-KRAS inhibitor)",
@@ -38529,16 +38529,22 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/11/10/3400239/0/en/bbot-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress.html",
    "source": "company guidance (company release)",
    "readout_described": "BBO-11818 monotherapy data update",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read GlobeNewswire 'BBOT Reports Third Quarter 2026 Financial Results and Update on Corporate Progress' (Nov 10, 2026). Verbatim highlight: 'BBO-11818 and BBO-10203 monotherapy data update expected in the fourth quarter of 2026'; BBO-11818 section: 'Monotherapy data update expected in the fourth…",
+   "red_team": "2026-11-30: results release re-read at its primary source by an independent pass; quotes checked word for word. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read GlobeNewswire 'BBOT Reports Third Quarter 2026 Financial Results and Update on Corporate Progress' (Nov 10, 2026). Verbatim highlight: 'BBO-11818 and BBO-10203 monotherapy data update expected in the fourth quarter of 2026'; BBO-11818 section: 'Monotherapy data update expected in the fourth…",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-10)"
+    },
+    {
+     "date": "2026-11-30",
+     "changed": "2026-11-30",
+     "why": "The company's release of 2026-11-30 reports this readout: “BridgeBio Oncology Therapeutics Reports Early Clinical Activity for BBO-11818 and BBO-10203, Advancing RAS-Pathway Combination Development Strategy”. A reported row carries the day it was reported. Was 2026-12-31 (quarter, fourth quarter of 2026)."
     }
    ],
-   "ta_basis": "Company release: indication stated as KRAS-mutant cancers (pan-KRAS inhibitor)"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as KRAS-mutant cancers (pan-KRAS inhibitor)",
+   "review": "BridgeBio Oncology Therapeutics announced updated preliminary Phase 1 KONQUER-101 data on November 30, 2026: “BBO-11818 achieved a 24% objective response rate (4/17) in efficacy-evaluable patients with KRAS G12D-mutant PDAC…” and “Across 63 patients treated with BBO-11818 monotherapy, no dose-limiting toxicities were observed.” (company press release, 16:15 ET).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/11/30/3412466/0/en/bridgebio-oncology-therapeutics-reports-early-clinical-activity-for-bbo-11818-and-bbo-10203-advancing-ras-pathway-combination-development-strategy.html"
+  }
  },
  {
   "id": "readout_lyel_2026-12-14",
@@ -43556,7 +43562,7 @@ export default [
    "review": "Novartis reported Phase III topline results in hidradenitis suppurativa on November 30, 2026: “RECHARGE-2 met its primary endpoint”, while “RECHARGE-1 showed numerically higher HiSCR50 response rates in patients on Rhapsido versus placebo at Week 16 but did not meet its primary endpoint” (company press release, Basel; also filed on Form 6-K).",
    "reported_source_url": "https://www.novartis.com/news/media-releases/novartis-reports-topline-results-from-phase-iii-clinical-trials-rhapsido-remibrutinib-hidradenitis-suppurativa-hs"
   },
-  "oc": "Did not meet primary endpoint"
+  "oc": "RECHARGE-2 met primary endpoint; RECHARGE-1 did not"
  },
  {
   "id": "readout_nvs_2026-12-31-remibrutin-2",

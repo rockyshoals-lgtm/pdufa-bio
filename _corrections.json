@@ -1190,6 +1190,13 @@
    "was": "The Infilbray (venglustat) approval page, its FAQ and the venglustat drug page said no PDUFA goal date had been publicly disclosed for the application.",
    "now": "Sanofi disclosed a target action date of November 25, 2026 on May 28, 2026. The pages now say so, and that the FDA approved Infilbray on November 18, 2026, seven days before it.",
    "source": "Sanofi press release, May 28, 2026 (sanofi.com)"
+  },
+  {
+   "date": "2026-12-01",
+   "page": "/ticker/NVS",
+   "was": "Novartis's Phase III RECHARGE-1 and RECHARGE-2 readout of remibrutinib (Rhapsido) in hidradenitis suppurativa was badged “Did not meet primary endpoint”.",
+   "now": "Badged “RECHARGE-2 met primary endpoint; RECHARGE-1 did not”, as Novartis reported it. An automatic step had reduced the split result to its second half; it now keeps both.",
+   "source": "Novartis media release, Nov 30, 2026 (novartis.com)"
   }
  ],
  "legacy": [
