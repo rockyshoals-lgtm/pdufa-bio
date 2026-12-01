@@ -30,6 +30,7 @@
   "/crl/2026/november",
   "/crl/2026/october",
   "/crl/capricor-deramiocel",
+  "/crl/companies",
   "/crl/facts",
   "/decisions",
   "/decisions/2026",
@@ -73,6 +74,7 @@
   "/pdufa/BMY",
   "/pdufa/CAPR",
   "/pdufa/CAPR-deramiocel",
+  "/pdufa/COGT-bezuclastinib",
   "/pdufa/CORT-relacorilant",
   "/pdufa/CYTK-aficamten",
   "/pdufa/GILD-anito-cel",
@@ -112,7 +114,6 @@
   "/ticker/PFE",
   "/ticker/REGN",
   "/ticker/SRPT",
-  "/ticker/VRTX",
   "/tickers",
   "/vktx",
   "/why-no-approval-probability"

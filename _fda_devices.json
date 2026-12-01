@@ -1,7 +1,49 @@
 {
- "count": 1335,
- "fetched": "2026-11-29T21:17:49Z",
+ "count": 1337,
+ "fetched": "2026-11-30T22:17:07Z",
  "rows": [
+  {
+   "advisory_committee": "Cardiovascular",
+   "ao_statement": "The CCM-D System is indicated for the automated treatment of life-threatening ventricular arrhythmias and heart failure symptoms in patients who are at least 18 years of age, are on GDMT, do not have symptomatic bradycardia, and have all the below:\u0095\tStage C or D heart failure (current or previous symptoms/signs of heart failure [C] or marked HF symptoms that interfere with daily life and with recurrent hospitalizations [D])\u0095\tHFrEF (EF = 40%)\u0095\tA Class I or II indication for ICD implantation",
+   "applicant": "Impulse Dynamics USA, Inc.",
+   "date_received": "2026-04-29",
+   "decision_code": "APPR",
+   "decision_date": "2026-11-17",
+   "expedited_review": false,
+   "fda_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P260018",
+   "generic_name": "Implantable pulse generator",
+   "id": "P260018",
+   "pathway": "PMA",
+   "pma_number": "P260018",
+   "product_code": "QFV",
+   "supplement_number": null,
+   "supplement_reason": null,
+   "supplement_type": null,
+   "ticker": null,
+   "ticker_match": null,
+   "trade_name": "OPTIMIZER CCM-D System"
+  },
+  {
+   "advisory_committee": "Pathology",
+   "ao_statement": "Approval order to expand the indications for use of FoundationOne Liquid CDx (F1LCDx) to include a companion diagnostic (CDx) indication for the detection of ESR1 mutations in patients with breast cancer who may benefit from treatment with WILSERDLYTM (giredestrant) in combination with everolimus",
+   "applicant": "Foundation Medicine, Inc.",
+   "date_received": "2026-04-07",
+   "decision_code": "APPR",
+   "decision_date": "2026-11-16",
+   "expedited_review": false,
+   "fda_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P190032S031",
+   "generic_name": "Next generation sequencing oncology panel, somatic or germline variant detection system",
+   "id": "P190032S031",
+   "pathway": "PMA panel-track supplement",
+   "pma_number": "P190032",
+   "product_code": "PQP",
+   "supplement_number": "S031",
+   "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
+   "supplement_type": "Panel Track",
+   "ticker": null,
+   "ticker_match": null,
+   "trade_name": "FoundationOne Liquid CDx (F1 Liquid CDx)"
+  },
   {
    "advisory_committee": "Unknown",
    "applicant": "Roche Diagnostics Operations",
@@ -125,8 +167,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Amplatzer Paraclose PVL Occluder"
   },
   {
@@ -409,8 +451,8 @@
    "supplement_number": "S028",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "TactiFlex\u0099 Duo Ablation Catheter, Sensor Enabled\u0099 (A-TFDM-D, A-TFDM-F, A-TFDM-J, A-TFDM-DD, A-TFDM-DF, A-TFDM-FF, A-TFDM"
   },
   {
@@ -2038,8 +2080,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Volt\u0099 PFA System"
   },
   {
@@ -2623,8 +2665,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Medtronic Altaviva System"
   },
   {
@@ -2686,8 +2728,8 @@
    "supplement_number": "S006",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Alinity m HR HPV"
   },
   {
@@ -3302,8 +3344,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Tendyne Transcatheter Mitral Valve System"
   },
   {
@@ -5060,8 +5102,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Esprit\u0099 BTK Everolimus Eluting Resorbable Scaffold System"
   },
   {
@@ -5224,8 +5266,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "TriClip G4 System"
   },
   {
@@ -5990,8 +6032,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Alinity m HR HPV"
   },
   {
@@ -6703,8 +6745,8 @@
    "supplement_number": "S003",
    "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Aveir DR Leadless System"
   },
   {
@@ -6993,8 +7035,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "TactiFlex\u0099 Ablation Catheter, Sensor Enabled\u0099, TactiSys\u0099 Quartz Equipment, TactiSys\u0099 Quartz, TactiFlex\u0099 Radiofrequency C"
   },
   {
@@ -7072,8 +7114,8 @@
    "supplement_number": "S191",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Prodigy, Proclaim XR, Proclaim Plus, and Externa Spinal Cord Stimulation (SCS) Systems"
   },
   {
@@ -7743,8 +7785,8 @@
    "supplement_number": "S189",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Prodigy, Proclaim, and Proclaim XR Spinal Cord Stimulation (SCS) Systems"
   },
   {
@@ -7838,8 +7880,8 @@
    "supplement_number": "S080",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "FlexAbility\u0099 Ablation Catheter, Sensor Enabled\u0099"
   },
   {
@@ -8128,8 +8170,8 @@
    "supplement_number": "S058",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Resolute Onyx Zotarolimus-Eluting Coronary Stent System, Onyx Frontier Zotarolimus-Eluting Coronary Stent System"
   },
   {
@@ -8529,8 +8571,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Alinity m CMV"
   },
   {
@@ -8640,8 +8682,8 @@
    "supplement_number": "S001",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMDX",
+   "ticker_match": "alias",
    "trade_name": "OCS Heart System"
   },
   {
@@ -8703,8 +8745,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Aveir VR Leadless System"
   },
   {
@@ -8903,8 +8945,8 @@
    "supplement_number": "S056",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "CardioMEMs HF System"
   },
   {
@@ -8945,8 +8987,8 @@
    "supplement_number": "S469",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Restore, Itrel, Synergy, Intellis, and Vanta Spinal Cord Stimulation Systems, Pisces, Specify and Vectris Spinal Cord St"
   },
   {
@@ -9499,8 +9541,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMDX",
+   "ticker_match": "alias",
    "trade_name": "Organ Care System (OCS\u0099) Liver"
   },
   {
@@ -9557,8 +9599,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Portico Transcatheter Aortic Valve Implantation System"
   },
   {
@@ -9615,8 +9657,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMDX",
+   "ticker_match": "alias",
    "trade_name": "Organ Care System (OCS) Heart System"
   },
   {
@@ -9710,8 +9752,8 @@
    "id": "DEN210003",
    "pathway": "De Novo",
    "product_code": "QQC",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "SureTune4 Software"
   },
   {
@@ -9784,8 +9826,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Amplatzer\u0099 Amulet\u0099 Left Atrial Appendage Occluder"
   },
   {
@@ -10971,8 +11013,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Abre Venous Self-expanding Stent System"
   },
   {
@@ -11050,8 +11092,8 @@
    "supplement_number": "S034",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Resolute Onyx Zotarolimus-Eluting Coronary Stent System"
   },
   {
@@ -11245,8 +11287,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Alinity m HBV"
   },
   {
@@ -12035,8 +12077,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Alinity m HCV"
   },
   {
@@ -12330,8 +12372,8 @@
    "supplement_number": "S039",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "St. Jude Medical Infinity DBS Implantable Pulse Generator"
   },
   {
@@ -12536,8 +12578,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "IN.PACT AV Paclitaxel-coated Percutaneous Transluminal Angioplasty Balloon Catheter"
   },
   {
@@ -12941,8 +12983,8 @@
    "supplement_number": "S002",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMDX",
+   "ticker_match": "alias",
    "trade_name": "Organ Care System (OCS\u0099) Lung System"
   },
   {
@@ -13379,8 +13421,8 @@
    "supplement_number": "S028",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "MitraClip NT Clip Delivery System and MitraClip NTR/XTR Clip Delivery System"
   },
   {
@@ -13812,8 +13854,8 @@
    "supplement_number": "S012",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Resolute Onyx Zotarolimus-Eluting Coronary Stent System"
   },
   {
@@ -13833,8 +13875,8 @@
    "supplement_number": "S088",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Resolute Integrity Zotarolimus-Eluting Coronary Stent System"
   },
   {
@@ -14129,8 +14171,8 @@
    "supplement_number": "S036",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Valiant Navion Thoracic Stent Graft System"
   },
   {
@@ -14150,8 +14192,8 @@
    "supplement_number": "S008",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "HeartMate 3 Left Ventricular Assist System"
   },
   {
@@ -14525,8 +14567,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Abbott RealTime IDH1"
   },
   {
@@ -15264,8 +15306,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMDX",
+   "ticker_match": "alias",
    "trade_name": "Organ Care System (OCS\u0099) Lung System"
   },
   {
@@ -15871,8 +15913,8 @@
    "supplement_number": "S001",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Resolute Onyx Zotarolimus-Eluting Coronary Stent System"
   },
   {
@@ -16024,8 +16066,8 @@
    "supplement_number": "S063",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Endurant II/IIs Stent Graft System"
   },
   {
@@ -16271,8 +16313,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "HeartMate 3\u0099 Left Ventricular Assist System"
   },
   {
@@ -16350,8 +16392,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Abbott RealTime IDH2"
   },
   {
@@ -16761,8 +16803,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "ABBOTT REALTIME CMV"
   },
   {
@@ -16835,8 +16877,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "RESOLUTE ONYX ZOTAROLIMUS-ELUTING CORONARY STENT SYSTEM"
   },
   {
@@ -17305,8 +17347,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Assurity MRI and Endurity MRI Pacemakers, Tendril MRI Lead, MRI Activator, Merlin PCS Programer Software"
   },
   {
@@ -17695,8 +17737,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "AMPLATZER PFO OCCLUDER"
   },
   {
@@ -18728,8 +18770,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "VYSIS CLL FISH PROBE KIT"
   },
   {
@@ -19065,8 +19107,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Axium Neurostimulator System"
   },
   {
@@ -20002,8 +20044,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "BRIO NEUROSTIMULATION SYSTEM"
   },
   {
@@ -20565,8 +20607,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "VENASEAL CLOSURE SYSTEM"
   },
   {
@@ -20697,8 +20739,8 @@
    "supplement_number": "S020",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "PROTEGE GPS SELF EXPANDING PERIPHERAL STENT SYSTEM"
   },
   {
@@ -21056,8 +21098,8 @@
    "supplement_number": "S007",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "EVERFLEX SELF-EXPANDING PERIPHERAL STENT SYSTEM"
   },
   {
@@ -21478,8 +21520,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "CARDIOMEMS HF PRESSURE MEASUREMENT SYSTEM"
   },
   {
@@ -21927,8 +21969,8 @@
    "supplement_number": "S012",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "VALIANT THORACIC STENT GRAFT WITH CAPTIVIA DELIVERY SYSTEM"
   },
   {
@@ -22006,8 +22048,8 @@
    "supplement_number": "S008",
    "supplement_reason": null,
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "THERAPY COOL FLEX ABLATION CATHETER"
   },
   {
@@ -22165,8 +22207,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "MITRACLIP DELIVERY SYSTEM"
   },
   {
@@ -22291,8 +22333,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "MEDTRONIC VASCULAR COMPLETE SE VASCULAR STENT SYSTEM"
   },
   {
@@ -22460,8 +22502,8 @@
    "id": "DEN130010",
    "pathway": "De Novo",
    "product_code": "PDO",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "VYSIS EGR1 FISH PROBE KIT - SC (SPECIMEN CHARACTERIZATION)"
   },
   {
@@ -22566,8 +22608,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "ABBOTT REALTIME HCV GENOTYPE II, ABBOTT REALTIME HCV GENOTYPE II CONTROL KIT, URACIL-N-GLYCOSYLASE (UNG)"
   },
   {
@@ -22829,8 +22871,8 @@
    "supplement_number": "S005",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "RESOLUTE INTEGRITY ZOTAROLIMUS-ELUTING CORONARY STENT SYSTEM"
   },
   {
@@ -23082,8 +23124,8 @@
    "supplement_number": "S008",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "VALIANT THORACIC STENT GRAFT WITH THE CAPTIVIA DELIVERY SYSTEM"
   },
   {
@@ -23814,8 +23856,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "EVERFLEX SELF-EXPANDING PERIPHERAL STENT SYSTEM (EVERFLEX)"
   },
   {
@@ -23940,8 +23982,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "RESOLUTE MICROTRAC/RESOLUTE INTEGRITY  ZOTAROLIMUS-ELUTING CORONARY STENT SYSTEM"
   },
   {
@@ -24040,8 +24082,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "THERAPY COOL PATH DUO/ SAFIRE BLU DUO ABLATION CATHETER AND IBI 1500T9-CP V1.6 CARDIAC ABLATION GENERATOR"
   },
   {
@@ -24524,8 +24566,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "VYSIS ALK BREAK APART FISH PROBE KIT, VYSIS PARAFFIN PRETREATMENT IV & POST HYBRIDIZATION WASH BUFFER KIT PROBECHEK ALK"
   },
   {
@@ -24792,8 +24834,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "ABBOTT REALTIME HCV, ABBOTT REALTIME HCV AMPLIFICATION REAGENT KIT, ABBOTT REALTIME HVC CONTROL KIT, ABBOTT REALTIME HCV"
   },
   {
@@ -24897,8 +24939,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "ST JUDE MEDICAL TRIFECTA VALVE"
   },
   {
@@ -25013,8 +25055,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "VALIANT THORACIC STENT GRAFT SYSTEM"
   },
   {
@@ -25108,8 +25150,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "MEDTRONIC INTERSTIM SACRAL NERVE STIMULATION THERAPY SYSTEM"
   },
   {
@@ -25329,8 +25371,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "MEDTRONIC VASCULAR ENDURANT STENT GRAFT SYSTEM"
   },
   {
@@ -25487,8 +25529,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "ABBOTT REALTIME HBV ASSAY"
   },
   {
@@ -25755,8 +25797,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "COMPLETE SE VASCULAR STENT SYSTEM"
   },
   {
@@ -25797,8 +25839,8 @@
    "supplement_number": "S005",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "THORATEC HEARTMATE II LEFT VENTRICULAR ASSIST SYSTEM"
   },
   {
