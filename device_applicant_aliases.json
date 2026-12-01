@@ -25,6 +25,146 @@
    "ticker": "TMDX",
    "source": "https://investors.transmedics.com/news-releases/news-release-details/transmedics-receives-fda-approval-its-ocs-liver-system",
    "note": "TransMedics Group, Inc. (Nasdaq: TMDX) release of Sept. 29, 2021 announces the FDA premarket approval of the OCS Liver System, PMA P200031, applicant TransMedics, Inc. (decision 2021-09-28). Read 2026-11-30."
+  },
+  "Abbott Vascular, Inc.": {
+   "ticker": "ABT",
+   "source": "https://abbott.mediaroom.com/2021-06-30-Abbotts-XIENCE-Stent-Receives-FDA-Approval-for-Shortest-Blood-Thinner-Course-for-High-Bleeding-Risk-Patients",
+   "note": "Abbott (NYSE: ABT) release of June 30, 2021 announces FDA approval of 1-month antiplatelet labeling for XIENCE stents, PMA supplement P110019S115 that the FDA lists under applicant Abbott Vascular (decision 2021-06-25); Abbott's 10-K Exhibit 21 (Jan 31, 2026) lists Abbott Vascular Inc. Also covers the spelling 'Abbott Vascular'. Read 2026-12-01."
+  },
+  "Abbott Diabetes Care, Inc.": {
+   "ticker": "ABT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1800/000162828026010185/subsidiariesofabbottlabora.htm",
+   "note": "Abbott's 10-K Exhibit 21 (as of Jan 31, 2026) lists Abbott Diabetes Care Inc. (Delaware). Read 2026-12-01."
+  },
+  "Exact Sciences Corporation": {
+   "ticker": "ABT",
+   "source": "https://abbott.mediaroom.com/2026-03-23-Abbott-completes-acquisition-of-Exact-Sciences?asPDF=1",
+   "note": "Abbott's release of Mar 23, 2026: Exact Sciences became a wholly owned subsidiary of Abbott; Abbott's Aug 10, 2026 release promotes the FDA-approved Cologuard Plus test (P230043). EXAS is no longer listed. Read 2026-12-01."
+  },
+  "Medtronic Cryocath, LP": {
+   "ticker": "MDT",
+   "source": "https://www.prnewswire.com/news-releases/medtronic-receives-fda-expanded-approval-for-arctic-front-family-of-cardiac-cryoablation-catheters-for-initial-use-for-recurrent-symptomatic-paroxysmal-atrial-fibrillation-301316107.html",
+   "note": "Medtronic plc (NYSE: MDT) release of June 21, 2021 announces FDA expanded approval for Arctic Front cryoablation catheters, P100010S110, listed under this applicant (decision 2021-06-18); Medtronic's 10-K Exhibit 21 (Apr 24, 2026) lists Medtronic CryoCath LP. Read 2026-12-01."
+  },
+  "Medtronic Sofamor Danek USA, Inc.": {
+   "ticker": "MDT",
+   "source": "https://news.medtronic.com/2026-02-17-Medtronic-Announces-FDA-approval-of-Infuse-TM-bone-graft-for-one-and-two-level-Transforaminal-Lumbar-Interbody-Fusion-TLIF-spine-procedures",
+   "note": "Medtronic's release of Feb 17, 2026 announces the Infuse bone graft TLIF approval, P000058S096, listed under this applicant (decision 2026-02-13); Medtronic's 10-K Exhibit 21 (Apr 24, 2026) lists Medtronic Sofamor Danek USA, Inc. Read 2026-12-01."
+  },
+  "Intersect Ent.": {
+   "ticker": "MDT",
+   "source": "https://news.medtronic.com/2022-05-13-Medtronic-completes-acquisition-of-Intersect-ENT",
+   "note": "Medtronic (NYSE: MDT) release of May 13, 2022: it completed the acquisition of Intersect ENT (PROPEL implants); Medtronic's 10-K Exhibit 21 (Apr 24, 2026) still lists Intersect ENT, Inc. Read 2026-12-01."
+  },
+  "Medtronic Minimed, Inc.": {
+   "ticker": "MMED",
+   "source": "https://news.medtronic.com/2026-10-15-Medtronic-Completes-Separation-of-MiniMed-Group,-Inc",
+   "note": "Medtronic's release of Oct 15, 2026: the separation of MiniMed from Medtronic is complete (Nasdaq: MMED); MiniMed Group's FY2026 10-K Exhibit 21.1 lists Medtronic MiniMed, Inc. Also covers the spelling 'Medtronic Minimed'. Decisions before the separation were made while it was part of Medtronic. Read 2026-12-01."
+  },
+  "Bard Peripheral Vascular, Inc.": {
+   "ticker": "BDX",
+   "source": "https://news.bd.com/2019-03-14-BD-Receives-U-S-FDA-Approval-for-First-Venous-Stent-to-Treat-Iliofemoral-Venous-Occlusive-Disease",
+   "note": "BD (NYSE: BDX) release of Mar 14, 2019 announces premarket approval of the Venovo venous stent, P180037, listed under this applicant (decision 2019-03-13); BD's FY2025 10-K Exhibit 21 lists Bard Peripheral Vascular, Inc. Read 2026-12-01."
+  },
+  "Lutonix": {
+   "ticker": "BDX",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000010795/000001079525000099/a09-30x2025ex21.htm",
+   "note": "BD's FY2025 10-K Exhibit 21 (filed Nov 2025) lists Lutonix, Inc. (Delaware). Read 2026-12-01."
+  },
+  "Neomend, Inc.": {
+   "ticker": "BDX",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000010795/000001079525000099/a09-30x2025ex21.htm",
+   "note": "BD's FY2025 10-K Exhibit 21 (filed Nov 2025) lists Neomend, Inc. (Delaware). Read 2026-12-01."
+  },
+  "Johnson & Johnson Surgical Vision, Inc.": {
+   "ticker": "JNJ",
+   "source": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-fda-approval-of-tecnis-puresee-intraocular-lens-a-breakthrough-solution-for-u-s-cataract-patients",
+   "note": "J&J (NYSE: JNJ) release of Mar 12, 2026 announces FDA approval of the TECNIS PureSee IOL, P980040S176 (decision 2026-03-11), and names Johnson & Johnson Surgical Vision, Inc.; J&J's 10-K Exhibit 21 (Dec 28, 2025) lists it. Read 2026-12-01."
+  },
+  "Biosense Webster, Inc.": {
+   "ticker": "JNJ",
+   "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/ex21-subsidiariesxform10xk.htm",
+   "note": "J&J's 10-K Exhibit 21 (as of Dec 28, 2025) lists Biosense Webster, Inc. (California). Read 2026-12-01."
+  },
+  "Abiomed, Inc.": {
+   "ticker": "JNJ",
+   "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/ex21-subsidiariesxform10xk.htm",
+   "note": "J&J's 10-K Exhibit 21 (as of Dec 28, 2025) lists ABIOMED, Inc. (Delaware). Read 2026-12-01."
+  },
+  "Amo Manufacturing USA, LLC": {
+   "ticker": "JNJ",
+   "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/ex21-subsidiariesxform10xk.htm",
+   "note": "J&J's 10-K Exhibit 21 (as of Dec 28, 2025) lists AMO Manufacturing USA, LLC (Delaware). Read 2026-12-01."
+  },
+  "ETHICON, Inc.": {
+   "ticker": "JNJ",
+   "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/ex21-subsidiariesxform10xk.htm",
+   "note": "J&J's 10-K Exhibit 21 (as of Dec 28, 2025) lists Ethicon, Inc. (New Jersey). Read 2026-12-01."
+  },
+  "Alcon Research, Ltd.": {
+   "ticker": "ALC",
+   "source": "https://www.sec.gov/Archives/edgar/data/1167379/000141057819000927/tv528115_ex99-1.htm",
+   "note": "Alcon (NYSE: ALC) release of Aug 27, 2019, filed on a 6-K, announces the FDA-approved AcrySof IQ PanOptix trifocal IOL, P040020S087, listed under this applicant (decision 2019-08-26). Also covers 'Alcon Research, LLC'. Read 2026-12-01."
+  },
+  "Alcon Laboratories, Inc.": {
+   "ticker": "ALC",
+   "source": "https://www.alcon.com/media-release/alcon-announces-launch-acrysof-iq-vivity-first-and-only-non-diffractive-extended/",
+   "note": "Alcon (NYSE: ALC) release of Jan 7, 2021 says Vivity received FDA approval in February 2020, P930014S126, listed under this applicant (decision 2020-02-26). Read 2026-12-01."
+  },
+  "Life Technologies Corporation": {
+   "ticker": "TMO",
+   "source": "https://www.businesswire.com/news/home/20250702689193/en/Thermo-Fisher%E2%80%99s-NGS-Assay-Receives-FDA-Approval-as-a-Companion-Diagnostic-for-ZEGFROVY-and-for-Tumor-Profiling",
+   "note": "Thermo Fisher (NYSE: TMO) release of July 2, 2025: the FDA approved the Oncomine Dx Express Test, P240040, listed under this applicant (decision 2025-07-02). Read 2026-12-01."
+  },
+  "Allergan": {
+   "ticker": "ABBV",
+   "source": "https://news.abbvie.com/2026-06-16-Allergan-Aesthetics-Receives-U-S-FDA-Approval-for-SKINVIVE-by-JUVEDERM-R-for-the-Improvement-of-Neck-Appearance",
+   "note": "Release of June 16, 2026 from Allergan Aesthetics, an AbbVie company (NYSE: ABBV), announces FDA approval of SKINVIVE by JUVEDERM for neck lines, P110033S099, listed under applicant Allergan (decision 2026-06-11). Read 2026-12-01."
+  },
+  "Baxter Healthcare Corporation": {
+   "ticker": "BAX",
+   "source": "https://www.sec.gov/Archives/edgar/data/10456/000162828026007733/bax-20251231xexx21.htm",
+   "note": "Baxter's 10-K Exhibit 21 (as of Dec 31, 2025) lists Baxter Healthcare Corporation (Delaware). The applicant is Baxter's; a product line may since have moved with Baxter's kidney-care sale. Read 2026-12-01."
+  },
+  "Senseonics, Incorporated": {
+   "ticker": "SENS",
+   "source": "https://www.sec.gov/Archives/edgar/data/1616543/000110465922019822/tm226275d1_ex99-1.htm",
+   "note": "Senseonics Holdings (NYSE American: SENS) release of Feb 11, 2022 announces FDA approval of the Eversense E3 CGM, P160048S016, listed under this applicant (decision 2022-02-10). Read 2026-12-01."
+  },
+  "Cardiva Medical, Inc.": {
+   "ticker": "HAE",
+   "source": "https://haemonetics.gcs-web.com/news-releases/news-release-details/haemonetics-receives-fda-approval-expanded-labeling-vascade-mvpr",
+   "note": "Haemonetics release of Mar 30, 2026 announces FDA approval of expanded VASCADE MVP XL labeling, P120016S039, listed under this applicant (decision 2026-03-27); Haemonetics (NYSE: HAE) agreed to acquire Cardiva Medical in Jan 2021. Read 2026-12-01."
+  },
+  "QIAGEN GmbH": {
+   "ticker": "QGEN",
+   "source": "https://corporate.qiagen.com/English/newsroom/press-releases/press-release-details/2023/QIAGEN-receives-FDA-approval-for-companion-diagnostic-to-Blueprint-Medicines-AYVAKIT-avapritinib-in-gastrointestinal-stromal-tumors/default.aspx",
+   "note": "QIAGEN (NYSE: QGEN) release of Aug 7, 2023 announces FDA approval of the therascreen PDGFRA RGQ PCR kit, P210002, listed under this applicant. Also covers 'Qiagen, Inc.'. Read 2026-12-01."
+  },
+  "Farapulse, Inc.": {
+   "ticker": "BSX",
+   "source": "https://news.bostonscientific.com/2025-07-07-Boston-Scientific-receives-FDA-approval-for-expanded-labeling-of-FARAPULSE-TM-Pulsed-Field-Ablation-System",
+   "note": "Boston Scientific (NYSE: BSX) release of July 7, 2025 announces FDA approval of expanded FARAPULSE labeling, P230030S007, listed under this applicant (decision 2025-07-03). Read 2026-12-01."
+  },
+  "Nevro Corporation": {
+   "ticker": "GMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1237831/000119312525071923/d931031dex991.htm",
+   "note": "Globus Medical (NYSE: GMED) release of Apr 3, 2025: it completed the acquisition of Nevro Corp; Globus's Exhibit 21.1 (Dec 31, 2025) lists Nevro, LLC. Read 2026-12-01."
+  },
+  "Stryker Neurovascular": {
+   "ticker": "SYK",
+   "source": "https://www.prnewswire.com/news-releases/stryker-receives-fda-premarket-approval-for-the-neuroform-atlas-stent-system-to-treat-brain-aneurysms-300852724.html",
+   "note": "Stryker's release of May 20, 2019 announces premarket approval of the Neuroform Atlas Stent System, P180031, listed under this applicant (decision 2019-05-16), quoting the president of Stryker's Neurovascular division. Read 2026-12-01."
+  },
+  "Physio-Control, Inc.": {
+   "ticker": "SYK",
+   "source": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000010/ex21i1231202510k.htm",
+   "note": "Stryker's 10-K Exhibit 21(i) (as of Dec 31, 2025) lists Physio-Control, Inc. (Washington). Read 2026-12-01."
+  },
+  "Ortho-Clinical Diagnostics, Inc.": {
+   "ticker": "QDEL",
+   "source": "https://www.sec.gov/Archives/edgar/data/1906324/000190632426000008/ex21110-kx2025.htm",
+   "note": "QuidelOrtho's FY2025 10-K Exhibit 21.1 lists Ortho-Clinical Diagnostics, Inc. (New York). Read 2026-12-01."
   }
  }
 }
