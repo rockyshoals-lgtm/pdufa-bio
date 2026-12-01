@@ -149,25 +149,18 @@
    "note": "Same Nov 2, 2026 Q3 release states FDA 'has set a PDUFA target action date of May 30, 2027 for its supplemental NDA' for HCH. No newer action found."
   },
   "pdufa_prax_2026-12-27": {
-   "checked": "2026-11-27",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000069/prax-20260629.htm",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-17",
-    "verdict": "CONFIRMED",
-    "source": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000069/prax-20260629.htm",
-    "by": "red team 2026-11-17",
-    "note": "June 29, 2026 8-K contains 'setting an updated PDUFA target action date from September 27, 2026 to December 27, 2026.' Praxis Q3 2026 release (8-K EX-99.1, Nov 9, 2026): 'The NDA for relutrigine for t"
-   }
+   "source": "https://www.globenewswire.com/news-release/2026/11/30/3412442/0/en/praxis-precision-medicines-to-present-clinical-and-preclinical-data-from-epilepsy-portfolio-at-2026-american-epilepsy-society-aes-annual-meeting.html",
+   "by": "manual",
+   "note": "Praxis AES release of Nov 30, 2026 restates the relutrigine PDUFA target action date of December 27, 2026"
   },
   "pdufa_prax_2027-01-29": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm",
-   "by": "red team 2026-11-17",
-   "note": "Aug 6, 2026 Q2 release highlights contain the quoted mid-cycle bullet ending 'PDUFA date of January 29, 2027' verbatim. Q3 2026 release (Nov 9, 2026): 'The New Drug Application (NDA) for ulixacaltamid"
+   "source": "https://www.globenewswire.com/news-release/2026/11/30/3412442/0/en/praxis-precision-medicines-to-present-clinical-and-preclinical-data-from-epilepsy-portfolio-at-2026-american-epilepsy-society-aes-annual-meeting.html",
+   "by": "manual",
+   "note": "Praxis AES release of Nov 30, 2026 read in full: does not mention or change this date; newest stated timing stands"
   },
   "pdufa_capr_2026-08-22": {
    "checked": "2026-11-17",
@@ -2158,18 +2151,18 @@
    "note": "Sep 1 release: 'Clinical updates are anticipated throughout 2027, with a full readout anticipated in 2028.' verbatim; Aug 28 release narrower ('HR+/HER2- data readout, expected in the first half of 20"
   },
   "readout_prax_2026-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398230/0/en/praxis-precision-medicines-provides-corporate-update-and-reports-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-17",
-   "note": "Praxis Nov 9 Q3 release: EMERALD topline 'expected in the fourth quarter of 2026'. Nov 12 Investor Day release is the newest Praxis release (FMP feed through Nov 18); no EMERALD topline reported yet."
+   "source": "https://www.globenewswire.com/news-release/2026/11/30/3412442/0/en/praxis-precision-medicines-to-present-clinical-and-preclinical-data-from-epilepsy-portfolio-at-2026-american-epilepsy-society-aes-annual-meeting.html",
+   "by": "manual",
+   "note": "Praxis AES release of Nov 30, 2026 read in full: does not mention or change this date; newest stated timing stands"
   },
   "readout_prax_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398230/0/en/praxis-precision-medicines-provides-corporate-update-and-reports-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-17",
-   "note": "Nov 9 release: EMBRAVE3 topline 'anticipated in 2027.' No newer change."
+   "source": "https://www.globenewswire.com/news-release/2026/11/30/3412442/0/en/praxis-precision-medicines-to-present-clinical-and-preclinical-data-from-epilepsy-portfolio-at-2026-american-epilepsy-society-aes-annual-meeting.html",
+   "by": "manual",
+   "note": "Praxis AES release of Nov 30, 2026 read in full: does not mention or change this date; newest stated timing stands"
   },
   "readout_tngx_2027-01-31": {
    "checked": "2026-11-17",
@@ -2984,11 +2977,11 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_prax_2027-12-31-prax215": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-01",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/12/3402276/0/en/praxis-precision-medicines-details-launch-readiness-for-relutrigine-and-ulixacaltamide-and-outlines-expanded-pipeline-in-preparation-to-be-the-preeminent-cns-company.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.globenewswire.com/news-release/2026/11/30/3412442/0/en/praxis-precision-medicines-to-present-clinical-and-preclinical-data-from-epilepsy-portfolio-at-2026-american-epilepsy-society-aes-annual-meeting.html",
+   "by": "manual",
+   "note": "Praxis AES release of Nov 30, 2026 read in full: does not mention or change this date; newest stated timing stands"
   },
   "readout_vygr_2027-03-31": {
    "checked": "2026-11-25",
@@ -5978,6 +5971,27 @@
    "source": "https://www.takeda.com/newsroom/newsreleases/2026/patient-centered-research-ash/",
    "by": "red_team_at_apply",
    "note": "red team FIX before apply"
+  },
+  "readout_celc_2026-12-10": {
+   "checked": "2026-12-01",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/30/3411918/0/en/celcuity-announces-multiple-presentations-at-the-2026-san-antonio-breast-cancer-symposium.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_abcl_2026-12-09": {
+   "checked": "2026-12-01",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261125371816/en/AbCellera-Announces-Presentation-of-Phase-12-Data-for-ABCL635-at-SABCS-2026",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_prax_2026-12-06": {
+   "checked": "2026-12-01",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/30/3412442/0/en/praxis-precision-medicines-to-present-clinical-and-preclinical-data-from-epilepsy-portfolio-at-2026-american-epilepsy-society-aes-annual-meeting.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
   }
  }
 }

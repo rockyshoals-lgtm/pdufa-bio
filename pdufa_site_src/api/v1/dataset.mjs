@@ -44695,5 +44695,120 @@ export default [
    "session_note": "ASH's online program lists the elritercept oral (abstract 809) on Monday, December 14, 2026; Takeda's release gives no session date, so the row keeps the meeting window."
   },
   "dm": "2026-12"
+ },
+ {
+  "id": "readout_celc_2026-12-10",
+  "t": "CELC",
+  "company": "Celcuity Inc.",
+  "d": "2026-12-10",
+  "dp": "day",
+  "name": "gedatolisib Phase 3 VIKTORIA-1 Extended safety analysis (SABCS 2026 poster P4-13-25)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/30/3411918/0/en/celcuity-announces-multiple-presentations-at-the-2026-san-antonio-breast-cancer-symposium.html",
+  "ua": "2026-12-01T06:38:51Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "HR+/HER2- advanced breast cancer",
+   "market_cap_usd": null,
+   "program": "gedatolisib",
+   "trial": "VIKTORIA-1 (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-10",
+   "guided_label": "Thursday, December 10, 2026, 5:00-6:30 p.m. CST (SABCS…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-30",
+   "guidance_text": "Extended Safety Analysis from the VIKTORIA-1 Randomized Phase 3 Trial of Gedatolisib-based Treatment for HR+/HER2- Advanced Breast Cancer (ABC)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/30/3411918/0/en/celcuity-announces-multiple-presentations-at-the-2026-san-antonio-breast-cancer-symposium.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Extended safety analysis (SABCS 2026 poster P4-13-25)",
+   "date_quote": "Presentation Date/Time: Thursday, December 10, 2026 5:00 p.m. – 6:30 p.m. CST",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Celcuity GNW 2026-11-30 re-opened; poster title, P4-13-25, Thursday Dec 10, 2026 5:00-6:30 p.m. CST verbatim; human Phase 3 safety data.",
+   "date_history": [
+    {
+     "date": "2026-12-10",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_abcl_2026-12-09",
+  "t": "ABCL",
+  "company": "AbCellera Biologics Inc.",
+  "d": "2026-12-09",
+  "dp": "day",
+  "name": "ABCL635 Phase 1/2 Efficacy and safety data incl. new first-week VMS data (SABCS 2026…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261125371816/en/AbCellera-Announces-Presentation-of-Phase-12-Data-for-ABCL635-at-SABCS-2026",
+  "ua": "2026-12-01T06:38:51Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Moderate-to-severe vasomotor symptoms associated with menopause",
+   "market_cap_usd": null,
+   "program": "ABCL635",
+   "trial": "Phase 1/2",
+   "guided_precision": "day",
+   "guided_window": "2026-12-09",
+   "guided_label": "Wednesday, December 9, 2026, 12:30-2:00 p.m. CT (SABCS…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-25",
+   "guidance_text": "AbCellera will present efficacy and safety data from its Phase 1/2 trial, including new data on change in vasomotor symptoms (VMS) frequency and severity in the first study week.",
+   "source_url": "https://www.businesswire.com/news/home/20261125371816/en/AbCellera-Announces-Presentation-of-Phase-12-Data-for-ABCL635-at-SABCS-2026",
+   "source": "company guidance (company release)",
+   "readout_described": "Efficacy and safety data incl. new first-week VMS data (SABCS 2026 poster P1-4-30)",
+   "date_quote": "Date and Time: Wednesday, December 9 from 12:30 p.m. to 2:00 p.m. CT",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. AbCellera Business Wire release re-opened; P1-4-30, Wednesday Dec 9 12:30-2:00 p.m. CT and the quote verbatim; human Phase 1/2 efficacy and safety.",
+   "nct_stated": "NCT07118891",
+   "date_history": [
+    {
+     "date": "2026-12-09",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-25)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_prax_2026-12-06",
+  "t": "PRAX",
+  "company": "Praxis Precision Medicines Inc.",
+  "d": "2026-12-06",
+  "dp": "day",
+  "name": "elsunersen, EMBRAVE Part A results (AES 2026 poster 2.156)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/30/3412442/0/en/praxis-precision-medicines-to-present-clinical-and-preclinical-data-from-epilepsy-portfolio-at-2026-american-epilepsy-society-aes-annual-meeting.html",
+  "ua": "2026-12-01T06:38:51Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Early onset SCN2A developmental and epileptic encephalopathy (SCN2A-DEE)",
+   "market_cap_usd": null,
+   "program": "elsunersen",
+   "trial": "EMBRAVE Part A",
+   "guided_precision": "day",
+   "guided_window": "2026-12-06",
+   "guided_label": "Sunday, December 6, 2026, 12:00-2:00 PM MST (AES poster)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-30",
+   "guidance_text": "Abstract 2.156: Elsunersen, a Novel Antisense Oligonucleotide, Demonstrates Seizure Reduction and Broad Functional Improvements in Pediatric Participants with Early Onset SCN2A-DEE: Results from EMBRAVE Part A Study",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/30/3412442/0/en/praxis-precision-medicines-to-present-clinical-and-preclinical-data-from-epilepsy-portfolio-at-2026-american-epilepsy-society-aes-annual-meeting.html",
+   "source": "company guidance (company release)",
+   "readout_described": "EMBRAVE Part A results (AES 2026 poster 2.156)",
+   "date_quote": "Sunday, December 6 | 12:00 PM – 2:00 PM (MST) | Poster Hall",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Praxis GNW 2026-11-30 re-opened; abstract 2.156 title and Sunday Dec 6 12:00-2:00 PM MST verbatim; human pediatric efficacy results.",
+   "date_history": [
+    {
+     "date": "2026-12-06",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
+    }
+   ]
+  }
  }
 ];
