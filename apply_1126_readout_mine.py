@@ -457,7 +457,10 @@ def main():
         # 2026-11-26: the same drug can have two readouts due the same day in different trials (Incyte's povorcitinib:
         # prurigo nodularis Phase 3 and asthma Phase 2, both "Q4 2026"). A record that names the row it was checked
         # against in "distinct_from" is not a duplicate of that row.
-        same = [e for e in same if e["id"] != r.get("distinct_from")]
+        # 2026-12-02: a list names several rows checked against (ASH: one company, two posters the same day)
+        df = r.get("distinct_from")
+        df = set(df) if isinstance(df, list) else {df}
+        same = [e for e in same if e["id"] not in df]
         if same:
             log["dup"].append(f"{tk} {r.get('drug')} {d}: already on site as {same[0]['id']}")
             sup = r.get("supersedes_id")
