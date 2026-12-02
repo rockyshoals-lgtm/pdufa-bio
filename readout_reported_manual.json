@@ -926,6 +926,116 @@
    "source_url": "https://www.globenewswire.com/news-release/2026/12/01/3412707/0/en/rapport-reports-favorable-tolerability-and-sustained-seizure-reductions-with-rap-219-in-long-term-open-label-trial.html",
    "guided_window": "2026-12-06",
    "note": "readout mine 2026-12-01, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_abbv_2026-12-01",
+   "t": "ABBV",
+   "drug": "ubrogepant (UBRELVY)",
+   "reported_date": "2026-12-01",
+   "outcome": "reported",
+   "summary": "AbbVie reported this readout on 2026-12-01: “AbbVie Announces Positive Phase 3 UBRELVY® (ubrogepant) Results Addressing an Important Unmet Need in Menstrual Migraine” (press release).",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-announces-positive-phase-3-ubrelvy-ubrogepant-results-addressing-an-important-unmet-need-in-menstrual-migraine-302953239.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-02, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_abbv_2026-12-01-bretisiloc",
+   "t": "ABBV",
+   "drug": "bretisilocin",
+   "reported_date": "2026-12-01",
+   "outcome": "reported",
+   "summary": "AbbVie reported this readout on 2026-12-01: “AbbVie Plans to Advance Bretisilocin to Phase 3 Development in Major Depressive Disorder Following Results from Phase 2 Study” (press release).",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-plans-to-advance-bretisilocin-to-phase-3-development-in-major-depressive-disorder-following-results-from-phase-2-study-302953408.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-02, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_tpst_2026-12-01",
+   "t": "TPST",
+   "drug": "TPST-4903",
+   "reported_date": "2026-12-01",
+   "outcome": "reported",
+   "summary": "Tempest Therapeutics reported this readout on 2026-12-01: “Tempest Therapeutics Reports Positive Initial Phase 1 Results for TPST-4903 Dual-Targeting In Vivo CAR-T in Relapsed or Refractory Multiple Myeloma” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/01/3412879/0/en/tempest-therapeutics-reports-positive-initial-phase-1-results-for-tpst-4903-dual-targeting-in-vivo-car-t-in-relapsed-or-refractory-multiple-myeloma.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-02, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_urgn_2026-12-01",
+   "t": "URGN",
+   "drug": "UGN-103 (mitomycin)",
+   "reported_date": "2026-12-01",
+   "outcome": "reported",
+   "summary": "UroGen Pharma reported this readout on 2026-12-01: “UroGen Reports 85.6% Twelve-Month Duration of Response in Phase 3 UTOPIA Trial of UGN-103 for Recurrent Low-Grade Intermediate-Risk NMIBC” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/01/3412822/0/en/urogen-reports-85-6-twelve-month-duration-of-response-in-phase-3-utopia-trial-of-ugn-103-for-recurrent-low-grade-intermediate-risk-nmibc.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-02, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_jnj_2026-12-01",
+   "t": "JNJ",
+   "drug": "icotrokinra (ICOTYDE)",
+   "reported_date": "2026-12-01",
+   "outcome": "reported",
+   "summary": "Johnson & Johnson reported this readout on 2026-12-01: “Johnson & Johnson announces ICOTYDE (icotrokinra) study met primary endpoint in first Crohn's disease data readout with nearly 70% of patients achieving clinical response at Week 12” (press release).",
+   "source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-icotyde-icotrokinra-study-met-primary-endpoint-in-first-crohns-disease-data-readout-with-nearly-70-of-patients-achieving-clinical-response-at-week-12-302953173.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-02, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_jnj_2026-11-30",
+   "t": "JNJ",
+   "drug": "JNJ-7528 (JNJ-95597528)",
+   "reported_date": "2026-11-30",
+   "outcome": "reported",
+   "summary": "Johnson & Johnson reported this readout on 2026-11-30: “Johnson & Johnson announces positive topline results for investigational bispecific antibody JNJ-7528 in atopic dermatitis” (press release).",
+   "source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-jnj-7528-in-atopic-dermatitis-302952274.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-02, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_pcvx_2026-12-01",
+   "t": "PCVX",
+   "drug": "VAX-31",
+   "reported_date": "2026-12-01",
+   "outcome": "reported",
+   "summary": "Vaxcyte reported this readout on 2026-12-01: “Vaxcyte Announces Positive Topline Safety, Tolerability and Post-Dose 3 IgG Results from VAX-31 Infant Phase 2 Dose-Finding Study” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/01/3412718/0/en/vaxcyte-announces-positive-topline-safety-tolerability-and-post-dose-3-igg-results-from-vax-31-infant-phase-2-dose-finding-study.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-02, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_tara_2026-11-30",
+   "t": "TARA",
+   "drug": "TARA-002",
+   "reported_date": "2026-11-30",
+   "outcome": "reported",
+   "summary": "Protara Therapeutics reported this readout on 2026-11-30: “Protara Reports Updated Interim ADVANCED-2 Results: TARA-002 Demonstrates a Landmark 43% Complete Response Rate at 12 Months in BCG-Unresponsive NMIBC” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/30/3411870/0/en/protara-reports-updated-interim-advanced-2-results-tara-002-demonstrates-a-landmark-43-complete-response-rate-at-12-months-in-bcg-unresponsive-nmibc.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-02, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_tara_2026-11-30-tara002",
+   "t": "TARA",
+   "drug": "TARA-002",
+   "reported_date": "2026-11-30",
+   "outcome": "reported",
+   "summary": "Protara Therapeutics reported this readout on 2026-11-30: “100% of Evaluable Patients Achieved Clinical Success in Interim Analysis of the STARBORN-1 Trial of TARA-002 in Lymphatic Malformations” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/30/3411869/0/en/100-of-evaluable-patients-achieved-clinical-success-in-interim-analysis-of-the-starborn-1-trial-of-tara-002-in-lymphatic-malformations.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-02, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_canf_2026-10-26",
+   "t": "CANF",
+   "drug": "namodenoson",
+   "reported_date": "2026-10-26",
+   "outcome": "reported",
+   "summary": "Can-Fite BioPharma reported this readout on 2026-10-26: “Can-Fite Presents Final Positive Data from Phase IIa Pancreatic Cancer Study of Namodenoson at ESMO 2026” (press release).",
+   "source_url": "https://ir.canfite.com/news-events/press-releases/detail/1128/can-fite-presents-final-positive-data-from-phase-iia",
+   "guided_window": "",
+   "note": "readout mine 2026-12-02, red-teamed against the company's release"
   }
  ]
 }
