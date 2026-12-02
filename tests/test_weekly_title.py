@@ -1,0 +1,57 @@
+# -*- coding: utf-8 -*-
+"""CI guard: the /fda-approval-decisions-this-week title gives a searcher a reason to click, on a quiet week too.
+
+WHY (2026-12-02): Bing shows "fda approval decision biotech" at 1.1K impressions and 0 clicks for this page. On a week
+with nothing decided or due, its title read "...(Nov 30 to Dec 6, 2026): 0 decided, 0 due", which tells the searcher
+there is nothing here. build_weekly_decisions.title_counts now names the tickers decided or due and, when nothing is
+still due this week, the next day-dated goal date. Checks:
+
+  1. title_counts on fixed cases (quiet week, decided only, decided and due, nothing ahead, more than 3 tickers);
+  2. the built page's title never reads "0 decided, 0 due", and a quiet-week title names the next goal date when the
+     dataset has one.
+
+Plant (must FAIL): PLANT=old (the page title as it read on Dec 1).
+
+    python tests/test_weekly_title.py
+"""
+import io
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, HERE)
+import build_weekly_decisions as b  # noqa: E402
+
+PAGE = os.path.join(HERE, "pdufa_site_src", "fda-approval-decisions-this-week", "index.html")
+
+
+def test_weekly_title():
+    R = lambda t, d="2026-12-12": {"t": t, "d": d}  # noqa: E731
+    cases = [(([], [], [R("VNDA")]), "none decided or due; next VNDA Dec 12"),
+             (([R("CYTK"), R("TEVA")], [], [R("VNDA")]), "2 decided (CYTK, TEVA); next VNDA Dec 12"),
+             (([R("CYTK")], [R("GSK")], [R("VNDA")]), "1 decided (CYTK), 1 due (GSK)"),
+             (([], [], []), "none decided or due"),
+             (([R(x) for x in "ABCDE"], [], []), "5 decided (A, B, C +2)")]
+    bad = [f"title_counts{args} = {b.title_counts(*args)!r}, expected {want!r}"
+           for args, want in cases if b.title_counts(*args) != want]
+    doc = io.open(PAGE, encoding="utf-8", errors="replace").read()
+    title = re.search(r"<title>(.*?)</title>", doc, re.S).group(1)
+    if os.environ.get("PLANT") == "old":
+        title = "FDA approval decisions this week (Nov 30 to Dec 6, 2026): 0 decided, 0 due | pdufa.bio"
+    if re.search(r": 0 decided, 0 due", title):
+        bad.append(f"page title says nothing is here: {title!r}")
+    if "none decided or due" in title and "; next " not in title:
+        src = io.open(os.path.join(HERE, "pdufa_site_src", "api", "v1", "dataset.mjs"), encoding="utf-8").read()
+        rows = json.loads(src[src.index("["):src.rindex("]") + 1])
+        today = b.eastern_today().isoformat()
+        if any(r.get("type") == "PDUFA" and r.get("dp") == "day" and str(r.get("d") or "") > today
+               and str(r.get("st") or "").lower() not in ("decided", "withdrawn") for r in rows):
+            bad.append(f"quiet-week title names no next goal date: {title!r}")
+    assert not bad, "weekly decisions title:\n  " + "\n  ".join(bad)
+
+
+if __name__ == "__main__":
+    test_weekly_title()
+    print("OK weekly decisions title")
