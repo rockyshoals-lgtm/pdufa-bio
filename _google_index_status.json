@@ -162,7 +162,7 @@
 "verdict": "NEUTRAL"
 },
 "/condition/cns-neurology": {
-"checked": "2026-11-29",
+"checked": "2026-12-01",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -7467,6 +7467,12 @@
 "checked": "2026-11-29",
 "crawled": null,
 "state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
+"/drug/elsunersen": {
+"checked": "2026-12-01",
+"crawled": null,
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/elsunersen-embrave3": {
