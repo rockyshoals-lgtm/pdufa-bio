@@ -11,7 +11,7 @@
   2. The committed cache, when present: every row has an FDA id, an ISO decision date, a link to the FDA's
      own database record built from that id, and a ticker only with a recorded match method.
 
-    python tests/test_fda_devices_cache.py          (PLANT=1 lets a fuzzy match through; the guard must fail)
+    python tests/test_fda_devices_cache.py          (PLANT=1 lets a fuzzy match through, PLANT=2 forgets an alias's owned_from; each must fail)
 """
 import json
 import os
@@ -42,11 +42,16 @@ try:
     sec = D.sec_index(tmp_sec)
 finally:
     os.remove(tmp_sec)
-aliases = {D.norm("Quillwork Neuro Systems GmbH"): {"ticker": "ZZQD", "source": "synthetic fixture"}}
+aliases = {D.norm("Quillwork Neuro Systems GmbH"): {"ticker": "ZZQD", "source": "synthetic fixture"},
+           D.norm("Bramblecove Labs, Inc."): {"ticker": "ZZQE", "source": "synthetic fixture", "owned_from": "2025-06-01"}}
+if os.environ.get("PLANT") == "2":
+    real2 = D.ticker_for
+    D.ticker_for = lambda a, s, al, d=None: real2(  # forgets owned_from
+        a, s, {k: {kk: vv for kk, vv in v.items() if kk != "owned_from"} for k, v in al.items()}, d)
 
 if os.environ.get("PLANT") == "1":
     real = D.ticker_for
-    D.ticker_for = lambda a, s, al: real(a, s, al) if real(a, s, al)[0] else ("ZZQB", "sec_name")
+    D.ticker_for = lambda a, s, al, d=None: real(a, s, al, d) if real(a, s, al, d)[0] else ("ZZQB", "sec_name")
 
 pma_orig = {"pma_number": "P990001", "supplement_number": "", "applicant": "Zephyrquill Medical, Inc.",
             "trade_name": "SYNTHETIC VALVE", "generic_name": "valve", "product_code": "ZZZ",
@@ -85,6 +90,24 @@ finally:
     os.remove(tmp_cache)
 r = D.pma_row(unknown, sec, aliases)
 check(r and r["ticker"] is None, f"a subsidiary-like name got a ticker: {r and r['ticker']}")
+# an alias with owned_from gives its ticker only on or after that day (FDA prints the current holder on old records)
+bramble = dict(pma_orig, pma_number="P990007", applicant="Bramblecove Labs, Inc.")
+r = D.pma_row(dict(bramble, decision_date="2025-05-31"), sec, aliases)
+check(r and r["ticker"] is None, f"a decision before the parent's purchase got its ticker: {r and r['ticker']}")
+r = D.pma_row(dict(bramble, decision_date="2025-06-01"), sec, aliases)
+check(r and r["ticker"] == "ZZQE" and r["ticker_match"] == "alias", f"a decision on the purchase day lost its ticker: {r}")
+r = D.pma_row(dict(bramble, decision_date=""), sec, aliases)
+check(r and r["ticker"] is None, f"an undated decision got a dated alias's ticker: {r and r['ticker']}")
+tmp_al = os.path.join(HERE, "tests", "_tmp_aliases.json")
+json.dump({"aliases": {"Bad Date Co": {"ticker": "ZZQF", "source": "x", "owned_from": "June 2025"},
+                       "Feb Thirty Co": {"ticker": "ZZQH", "source": "x", "owned_from": "2017-02-30"},
+                       "Empty Date Co": {"ticker": "ZZQI", "source": "x", "owned_from": ""},
+                       "Good Co": {"ticker": "ZZQG", "source": "x", "owned_from": "2025-06-01"}}}, open(tmp_al, "w"))
+try:
+    la = D.load_aliases(tmp_al)
+finally:
+    os.remove(tmp_al)
+check(not {D.norm("Bad Date Co"), D.norm("Feb Thirty Co"), D.norm("Empty Date Co")} & set(la) and D.norm("Good Co") in la, f"a malformed owned_from was not dropped: {sorted(la)}")
 r = D.pma_row(twin, sec, aliases)
 check(r and r["ticker"] is None, f"an SEC name shared by two companies gave a ticker: {r and r['ticker']}")
 

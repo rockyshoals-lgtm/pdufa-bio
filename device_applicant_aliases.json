@@ -1,10 +1,11 @@
 {
- "_about": "Curated FDA device applicant -> ticker map for fetch_fda_devices.py. Add an entry only for an applicant name exactly as the FDA prints it, with a source showing that applicant is the listed company (its 10-K subsidiary list, or the company's own release naming the approval). Entries without a source are ignored.",
+ "_about": "Curated FDA device applicant -> ticker map for fetch_fda_devices.py. Add an entry only for an applicant name exactly as the FDA prints it, with a source showing that applicant is the listed company (its 10-K subsidiary list, or the company's own release naming the approval). Entries without a source are ignored. An optional \"owned_from\" date (YYYY-MM-DD, when the parent closed its purchase) limits the ticker to decisions on or after it, because FDA prints the current holder on older records.",
  "aliases": {
   "ABBOTT MEDICAL": {
    "ticker": "ABT",
    "source": "https://www.prnewswire.com/news-releases/abbott-receives-fda-approval-for-its-tactiflex-duo-ablation-catheter-to-treat-people-with-abnormal-heart-rhythms-302871643.html",
-   "note": "Abbott's own release of Sept. 8, 2026 announces the FDA approval of the TactiFlex Duo Ablation Catheter, Sensor Enabled, the PMA supplement P220013S028 the FDA lists under applicant ABBOTT MEDICAL (decision 2026-09-04). Read 2026-11-30."
+   "note": "Abbott's own release of Sept. 8, 2026 announces the FDA approval of the TactiFlex Duo Ablation Catheter, Sensor Enabled, the PMA supplement P220013S028 the FDA lists under applicant ABBOTT MEDICAL (decision 2026-09-04). Read 2026-11-30. FDA prints the current holder, so older St. Jude Medical and Thoratec records read Abbott Medical; Abbott completed its acquisition of St. Jude Medical on Jan 4, 2017 (Abbott release of that date), so earlier decisions get no ticker, including Abbott's own 2013 MitraClip decision. Checked 2026-12-02.",
+   "owned_from": "2017-01-04"
   },
   "Abbott Molecular, Inc.": {
    "ticker": "ABT",
@@ -54,22 +55,26 @@
   "Bard Peripheral Vascular, Inc.": {
    "ticker": "BDX",
    "source": "https://news.bd.com/2019-03-14-BD-Receives-U-S-FDA-Approval-for-First-Venous-Stent-to-Treat-Iliofemoral-Venous-Occlusive-Disease",
-   "note": "BD (NYSE: BDX) release of Mar 14, 2019 announces premarket approval of the Venovo venous stent, P180037, listed under this applicant (decision 2019-03-13); BD's FY2025 10-K Exhibit 21 lists Bard Peripheral Vascular, Inc. Read 2026-12-01."
+   "note": "BD (NYSE: BDX) release of Mar 14, 2019 announces premarket approval of the Venovo venous stent, P180037, listed under this applicant (decision 2019-03-13); BD's FY2025 10-K Exhibit 21 lists Bard Peripheral Vascular, Inc. Read 2026-12-01. BD completed its acquisition of C. R. Bard on Dec 29, 2017 (BD release of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2017-12-29"
   },
   "Lutonix": {
    "ticker": "BDX",
    "source": "https://www.sec.gov/Archives/edgar/data/0000010795/000001079525000099/a09-30x2025ex21.htm",
-   "note": "BD's FY2025 10-K Exhibit 21 (filed Nov 2025) lists Lutonix, Inc. (Delaware). Read 2026-12-01."
+   "note": "BD's FY2025 10-K Exhibit 21 (filed Nov 2025) lists Lutonix, Inc. (Delaware). Read 2026-12-01. Lutonix came to BD with C. R. Bard, closed Dec 29, 2017 (BD release of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2017-12-29"
   },
   "Neomend, Inc.": {
    "ticker": "BDX",
    "source": "https://www.sec.gov/Archives/edgar/data/0000010795/000001079525000099/a09-30x2025ex21.htm",
-   "note": "BD's FY2025 10-K Exhibit 21 (filed Nov 2025) lists Neomend, Inc. (Delaware). Read 2026-12-01."
+   "note": "BD's FY2025 10-K Exhibit 21 (filed Nov 2025) lists Neomend, Inc. (Delaware). Read 2026-12-01. NeoMend came to BD with C. R. Bard, closed Dec 29, 2017 (BD release of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2017-12-29"
   },
   "Johnson & Johnson Surgical Vision, Inc.": {
    "ticker": "JNJ",
    "source": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-fda-approval-of-tecnis-puresee-intraocular-lens-a-breakthrough-solution-for-u-s-cataract-patients",
-   "note": "J&J (NYSE: JNJ) release of Mar 12, 2026 announces FDA approval of the TECNIS PureSee IOL, P980040S176 (decision 2026-03-11), and names Johnson & Johnson Surgical Vision, Inc.; J&J's 10-K Exhibit 21 (Dec 28, 2025) lists it. Read 2026-12-01."
+   "note": "J&J (NYSE: JNJ) release of Mar 12, 2026 announces FDA approval of the TECNIS PureSee IOL, P980040S176 (decision 2026-03-11), and names Johnson & Johnson Surgical Vision, Inc.; J&J's 10-K Exhibit 21 (Dec 28, 2025) lists it. Read 2026-12-01. FDA prints the current holder; J&J completed its acquisition of Abbott Medical Optics on Feb 27, 2017 (J&J release of that date), so earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2017-02-27"
   },
   "Biosense Webster, Inc.": {
    "ticker": "JNJ",
@@ -79,7 +84,8 @@
   "Amo Manufacturing USA, LLC": {
    "ticker": "JNJ",
    "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/ex21-subsidiariesxform10xk.htm",
-   "note": "J&J's 10-K Exhibit 21 (as of Dec 28, 2025) lists AMO Manufacturing USA, LLC (Delaware). Read 2026-12-01."
+   "note": "J&J's 10-K Exhibit 21 (as of Dec 28, 2025) lists AMO Manufacturing USA, LLC (Delaware). Read 2026-12-01. J&J completed its acquisition of Abbott Medical Optics on Feb 27, 2017 (J&J release of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2017-02-27"
   },
   "ETHICON, Inc.": {
    "ticker": "JNJ",
@@ -104,7 +110,8 @@
   "Allergan": {
    "ticker": "ABBV",
    "source": "https://news.abbvie.com/2026-06-16-Allergan-Aesthetics-Receives-U-S-FDA-Approval-for-SKINVIVE-by-JUVEDERM-R-for-the-Improvement-of-Neck-Appearance",
-   "note": "Release of June 16, 2026 from Allergan Aesthetics, an AbbVie company (NYSE: ABBV), announces FDA approval of SKINVIVE by JUVEDERM for neck lines, P110033S099, listed under applicant Allergan (decision 2026-06-11). Read 2026-12-01."
+   "note": "Release of June 16, 2026 from Allergan Aesthetics, an AbbVie company (NYSE: ABBV), announces FDA approval of SKINVIVE by JUVEDERM for neck lines, P110033S099, listed under applicant Allergan (decision 2026-06-11). Read 2026-12-01. AbbVie completed its acquisition of Allergan on May 8, 2020 (AbbVie release of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2020-05-08"
   },
   "Baxter Healthcare Corporation": {
    "ticker": "BAX",
@@ -119,7 +126,8 @@
   "Cardiva Medical, Inc.": {
    "ticker": "HAE",
    "source": "https://haemonetics.gcs-web.com/news-releases/news-release-details/haemonetics-receives-fda-approval-expanded-labeling-vascade-mvpr",
-   "note": "Haemonetics release of Mar 30, 2026 announces FDA approval of expanded labeling for its VASCADE MVP XL device, P120016S039, which the FDA lists under applicant Cardiva Medical, Inc. (decision 2026-03-27); Haemonetics (NYSE: HAE) completed its acquisition of Cardiva Medical on Mar 1, 2021. Read 2026-12-01."
+   "note": "Haemonetics release of Mar 30, 2026 announces FDA approval of expanded labeling for its VASCADE MVP XL device, P120016S039, which the FDA lists under applicant Cardiva Medical, Inc. (decision 2026-03-27); Haemonetics (NYSE: HAE) completed its acquisition of Cardiva Medical on Mar 1, 2021. Read 2026-12-01. Decisions before Haemonetics closed on Mar 1, 2021 get no ticker. Checked 2026-12-02.",
+   "owned_from": "2021-03-01"
   },
   "QIAGEN GmbH": {
    "ticker": "QGEN",
@@ -144,7 +152,289 @@
   "Ortho-Clinical Diagnostics, Inc.": {
    "ticker": "QDEL",
    "source": "https://www.sec.gov/Archives/edgar/data/1906324/000190632426000008/ex21110-kx2025.htm",
-   "note": "QuidelOrtho's FY2025 10-K Exhibit 21.1 lists Ortho-Clinical Diagnostics, Inc. (New York). Read 2026-12-01."
+   "note": "QuidelOrtho's FY2025 10-K Exhibit 21.1 lists Ortho-Clinical Diagnostics, Inc. (New York). Read 2026-12-01. Quidel and Ortho combined as QuidelOrtho on May 27, 2022 (Ortho 8-K of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2022-05-27"
+  },
+  "Beckman Coulter, Inc.": {
+   "ticker": "DHR",
+   "source": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231xexx211.htm",
+   "note": "Danaher has owned Beckman Coulter since its 2011 acquisition; Danaher's FY2025 10-K Exhibit 21.1 lists Beckman Coulter, Inc. as a subsidiary. Read 2026-12-02."
+  },
+  "Beckman Coulter": {
+   "ticker": "DHR",
+   "source": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231xexx211.htm",
+   "note": "Name variant of Beckman Coulter, Inc., a Danaher subsidiary since 2011 listed in Danaher's FY2025 Exhibit 21.1. Read 2026-12-02."
+  },
+  "Cepheid": {
+   "ticker": "DHR",
+   "source": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231xexx211.htm",
+   "note": "Danaher acquired Cepheid in 2016; its FY2025 Exhibit 21.1 lists Cepheid as a subsidiary. Read 2026-12-02. Danaher completed its acquisition of Cepheid on Nov 4, 2016 (Danaher release of that date); decisions before then get no ticker. Checked 2026-12-02.",
+   "owned_from": "2016-11-04"
+  },
+  "Leica Biosystems": {
+   "ticker": "DHR",
+   "source": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231xexx211.htm",
+   "note": "Leica Biosystems has been a Danaher unit since 2005; Danaher's FY2025 Exhibit 21.1 lists several Leica Biosystems entities. Read 2026-12-02."
+  },
+  "Leica Microsystems (Schweiz) AG": {
+   "ticker": "DHR",
+   "source": "https://www.leica-microsystems.com/company/about-us/",
+   "note": "Leica Microsystems' own site calls it a Danaher company, with a site in Heerbrugg, Switzerland; Danaher has owned Leica Microsystems since 2005. Read 2026-12-02."
+  },
+  "Ab Sciex, LLC": {
+   "ticker": "DHR",
+   "source": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231xexx211.htm",
+   "note": "Danaher has owned SCIEX since 2010; its FY2025 Exhibit 21.1 lists AB Sciex LLC. Read 2026-12-02."
+  },
+  "Philips Image Guided Therapy Corporation": {
+   "ticker": "PHG",
+   "source": "https://www.philips.com/c-dam/corporate/en_AA/about/about-us/esg/suppliers/buying-locations/20260520-royal-philips-legal-entities-50-percentage-and-more-ebl.pdf",
+   "note": "Philips' own list of its majority-owned legal entities (dated 2026-05-20) includes Philips Image Guided Therapy Corporation (United States), a Philips unit since the 2015 Volcano acquisition. Read 2026-12-02."
+  },
+  "Philips Medical Systems": {
+   "ticker": "PHG",
+   "source": "https://www.philips.com/c-dam/corporate/en_AA/about/about-us/esg/suppliers/buying-locations/20260520-royal-philips-legal-entities-50-percentage-and-more-ebl.pdf",
+   "note": "Philips' 2026 legal-entity list includes several long-held Philips Medical Systems entities. Read 2026-12-02."
+  },
+  "Philips Medical Systems Nederland B.V.": {
+   "ticker": "PHG",
+   "source": "https://www.philips.com/c-dam/corporate/en_AA/about/about-us/esg/suppliers/buying-locations/20260520-royal-philips-legal-entities-50-percentage-and-more-ebl.pdf",
+   "note": "Philips' 2026 legal-entity list includes Philips Medical Systems Nederland B.V. Read 2026-12-02."
+  },
+  "The Spectranetics Corp.": {
+   "ticker": "PHG",
+   "source": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2017/20170809-philips-completes-acquisition-of-the-spectranetics-corporation.html",
+   "note": "Philips completed its acquisition of The Spectranetics Corporation on August 9, 2017; the 2017-07-26 decision predates it, the 2022 one does not. Read 2026-12-02. Decisions before Philips closed on Aug 9, 2017 get no ticker. Checked 2026-12-02.",
+   "owned_from": "2017-08-09"
+  },
+  "Spectranetics, Inc.": {
+   "ticker": "PHG",
+   "source": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2017/20170809-philips-completes-acquisition-of-the-spectranetics-corporation.html",
+   "note": "Philips completed its acquisition of Spectranetics on August 9, 2017, before this 2021 decision. Read 2026-12-02. Decisions before Philips closed on Aug 9, 2017 get no ticker. Checked 2026-12-02.",
+   "owned_from": "2017-08-09"
+  },
+  "Perkinelmer, Inc.": {
+   "ticker": "RVTY",
+   "source": "https://www.sec.gov/Archives/edgar/data/31791/000003179123000011/pki-20230702.htm",
+   "note": "Revvity's Q2 2023 10-Q names the company Revvity, Inc. (formerly PerkinElmer, Inc.); the analytical business and PerkinElmer brand were sold on March 13, 2023, and both decisions are newborn-screening kits Revvity kept. Read 2026-12-02."
+  },
+  "Wallac OY": {
+   "ticker": "RVTY",
+   "source": "https://www.sec.gov/Archives/edgar/data/31791/000003179126000012/a2025exhibit21.htm",
+   "note": "Revvity's Exhibit 21 dated February 24, 2026 lists Wallac Oy (Finland). Read 2026-12-02."
+  },
+  "LivaNova USA, Inc.": {
+   "ticker": "LIVN",
+   "source": "https://www.sec.gov/Archives/edgar/data/1639691/000163969126000010/livn-20251231xex211.htm",
+   "note": "LivaNova PLC's FY2025 Exhibit 21.1 lists LivaNova USA, Inc. as a subsidiary. Read 2026-12-02."
+  },
+  "Personal Genome Diagnostics, Inc.": {
+   "ticker": "LH",
+   "source": "https://www.businesswire.com/news/home/20220221005192/en",
+   "note": "Labcorp's release of February 21, 2022 says it closed its acquisition of Personal Genome Diagnostics Inc., before the 2024 and 2026 decisions. Read 2026-12-02."
+  },
+  "Stryker Leibinger GmbH & Co KG": {
+   "ticker": "SYK",
+   "source": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000010/ex21i1231202510k.htm",
+   "note": "Stryker's FY2025 Exhibit 21(i) lists Stryker Leibinger GmbH & Co. KG (Germany). Read 2026-12-02."
+  },
+  "Stryker Endoscopy": {
+   "ticker": "SYK",
+   "source": "https://www.stryker.com/content/dam/stryker/services/gsa/pdfs/2025/Stryker-Endoscopy-ISO13485-SX-1192388-01DEC2023.pdf",
+   "note": "An ISO 13485 certificate on stryker.com names the holder Stryker Endoscopy, a Division of Stryker Corporation (San Jose, CA). Read 2026-12-02."
+  },
+  "Concentric Medical, Inc.": {
+   "ticker": "SYK",
+   "source": "https://investors.stryker.com/press-releases/news-details/2011/Stryker-Completes-Acquisition-of-Privately-Held-Concentric-Medical-Inc/default.aspx",
+   "note": "Stryker's release says it closed its acquisition of Concentric Medical, Inc. on October 3, 2011, before the 2016 decision. Read 2026-12-02."
+  },
+  "Tornier S.A.S.": {
+   "ticker": "SYK",
+   "source": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000010/ex21i1231202510k.htm",
+   "note": "Stryker acquired Tornier's parent Wright Medical in November 2020; its FY2025 Exhibit 21(i) lists Tornier (France). The decision is from 2022. Read 2026-12-02."
+  },
+  "Brahms GmbH": {
+   "ticker": "TMO",
+   "source": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000018/q4202510-kex21sublist.htm",
+   "note": "Thermo Fisher has owned B.R.A.H.M.S. since October 2009; its FY2025 Exhibit 21 lists B.R.A.H.M.S. GmbH (Germany). Read 2026-12-02."
+  },
+  "Brahms GmbH, Part of Thermo Fisher Scientific": {
+   "ticker": "TMO",
+   "source": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000018/q4202510-kex21sublist.htm",
+   "note": "Thermo Fisher's FY2025 Exhibit 21 lists B.R.A.H.M.S. GmbH. Read 2026-12-02."
+  },
+  "Microgenics Corporation": {
+   "ticker": "TMO",
+   "source": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000018/q4202510-kex21sublist.htm",
+   "note": "Thermo Fisher's FY2025 Exhibit 21 lists Microgenics Corporation (Delaware). Read 2026-12-02."
+  },
+  "Dako North America, Inc.": {
+   "ticker": "A",
+   "source": "https://www.investor.agilent.com/news-and-events/news/news-details/2012/Agilent-Technologies-Completes-Acquisition-of-Dako-Danish-Cancer-Diagnostics-Company/default.aspx",
+   "note": "Agilent completed its acquisition of Dako on June 21, 2012, before the 2016 decision. Read 2026-12-02."
+  },
+  "Foundation Medicine, Inc.": {
+   "ticker": "RHHBY",
+   "source": "https://www.roche.com/innovation/structure/foundation-medicine",
+   "note": "Roche's page says Foundation Medicine became an independent affiliate of the Roche Group in 2018 following the complete acquisition; most of its decisions came after. Read 2026-12-02. Roche held a majority from 2015 but FMI stayed separately listed until Roche bought the remaining shares in its tender offer on July 31, 2018 (Roche investor update of that date), so earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2018-07-31"
+  },
+  "Ventana Medical Systems, Inc.": {
+   "ticker": "RHHBY",
+   "source": "https://diagnostics.roche.com/us/en/about-us/us-privacy-notice.html",
+   "note": "Roche Diagnostics' US privacy notice (updated August 2026) names Ventana Medical Systems, Inc. among the Roche entities it covers; Roche has owned Ventana since 2008. Read 2026-12-02."
+  },
+  "Ventana Medical Systems, Inc. (Roche Tissue Diagnostics)": {
+   "ticker": "RHHBY",
+   "source": "https://diagnostics.roche.com/us/en/about-us/us-privacy-notice.html",
+   "note": "Roche's August 2026 US privacy notice names Ventana Medical Systems, Inc. as a Roche entity. Read 2026-12-02."
+  },
+  "Roche Molecular Systems, Inc.": {
+   "ticker": "RHHBY",
+   "source": "https://diagnostics.roche.com/us/en/about-us/us-privacy-notice.html",
+   "note": "Roche's August 2026 US privacy notice names Roche Molecular Systems, Inc. as a Roche entity. Read 2026-12-02."
+  },
+  "Roche Molecular System, Inc.": {
+   "ticker": "RHHBY",
+   "source": "https://diagnostics.roche.com/us/en/about-us/us-privacy-notice.html",
+   "note": "FDA's spelling of Roche Molecular Systems, Inc., which Roche's August 2026 US privacy notice names as a Roche entity. Read 2026-12-02."
+  },
+  "Roche Diagnostics Corp.": {
+   "ticker": "RHHBY",
+   "source": "https://diagnostics.roche.com/us/en/about-us/us-privacy-notice.html",
+   "note": "Roche's August 2026 US privacy notice names Roche Diagnostics Corporation as a Roche entity. Read 2026-12-02."
+  },
+  "Roche Diagnostics": {
+   "ticker": "RHHBY",
+   "source": "https://diagnostics.roche.com/us/en/about-us.html",
+   "note": "Roche Diagnostics' US About page states Roche Diagnostics Corporation is a member of the Roche Group. Read 2026-12-02."
+  },
+  "Mentor Worldwide, LLC": {
+   "ticker": "JNJ",
+   "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/ex21-subsidiariesxform10xk.htm",
+   "note": "J&J has owned Mentor since its January 2009 tender offer; J&J's 10-K Exhibit 21 (as of 2024-12-29) lists Mentor Worldwide LLC. Read 2026-12-02."
+  },
+  "Auris Health, Inc., part of Johnson & Johnson MedTech": {
+   "ticker": "JNJ",
+   "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040619000019/ex991aurisacquisition.htm",
+   "note": "J&J completed its Auris Health acquisition on 2019-04-01, before the 2026 decision. Read 2026-12-02."
+  },
+  "Cerenovus, Inc.": {
+   "ticker": "JNJ",
+   "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/ex21-subsidiariesxform10xk.htm",
+   "note": "J&J's 10-K Exhibit 21 (as of 2024-12-29) lists Cerenovus, Inc. Read 2026-12-02."
+  },
+  "Ethicon Endo-Surgery": {
+   "ticker": "JNJ",
+   "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/ex21-subsidiariesxform10xk.htm",
+   "note": "J&J's 10-K Exhibit 21 (as of 2024-12-29) lists Ethicon Endo-Surgery, Inc. and Ethicon Endo-Surgery, LLC. Read 2026-12-02."
+  },
+  "Teleflex Medical, LLC": {
+   "ticker": "TFX",
+   "source": "https://s27.q4cdn.com/154990478/files/doc_news/archive/20d3575c-4170-48e2-a268-67adf46e5689.pdf",
+   "note": "Teleflex's own release of 2019-02-04 announces the MANTA approval; MANTA is in the Interventional business Teleflex kept after its 2025 sales of other units. Read 2026-12-02."
+  },
+  "Covidien, LLC": {
+   "ticker": "MDT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1613103/000161310325000091/mdt-202510kxex21.htm",
+   "note": "Medtronic completed its Covidien acquisition on 2015-01-26; Medtronic's FY2025 Exhibit 21 lists Covidien llc and Covidien LP. Read 2026-12-02. Medtronic completed its acquisition of Covidien on January 26, 2015 (Medtronic 8-K of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2015-01-26"
+  },
+  "Medtronic Neurosurgery": {
+   "ticker": "MDT",
+   "source": "https://news.medtronic.com/Critical-Care-And-Cranial-Repair",
+   "note": "Medtronic's site presents the Duet External Drainage and Monitoring System, the 2014 decision, as a Medtronic product. Read 2026-12-02."
+  },
+  "Medtronic, Ireland": {
+   "ticker": "MDT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1613103/000161310325000091/mdt-202510kxex21.htm",
+   "note": "Medtronic's FY2025 Exhibit 21 lists Medtronic Ireland Limited. Read 2026-12-02."
+  },
+  "Ev3 Neurovascular": {
+   "ticker": "MDT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1613103/000161310325000091/mdt-202510kxex21.htm",
+   "note": "Covidien bought ev3 in 2010 and Medtronic acquired Covidien in 2015; Medtronic's FY2025 Exhibit 21 lists Ev3, Inc. The decision is from 2025. Read 2026-12-02. ev3 came to Medtronic with Covidien, closed January 26, 2015 (Medtronic 8-K of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2015-01-26"
+  },
+  "Abbott": {
+   "ticker": "ABT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1800/000162828026010185/subsidiariesofabbottlabora.htm",
+   "note": "The applicant is Abbott Laboratories itself, whose Exhibit 21 (as of 2026-01-31) lists its subsidiaries. Read 2026-12-02."
+  },
+  "Abbott Vascular (Idef Technologies Inc)": {
+   "ticker": "ABT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1800/000162828026010185/subsidiariesofabbottlabora.htm",
+   "note": "Abbott bought IDEV Technologies in August 2013; its Exhibit 21 (as of 2026-01-31) lists IDEV Technologies, Inc. and Abbott Vascular Inc. The decision is from 2014. Read 2026-12-02."
+  },
+  "Abbott Vascular-Cardiac Therapies": {
+   "ticker": "ABT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1800/000162828026010185/subsidiariesofabbottlabora.htm",
+   "note": "Abbott's Exhibit 21 (as of 2026-01-31) lists Abbott Vascular Inc. and related entities. Read 2026-12-02."
+  },
+  "CooperSurgical, Inc.": {
+   "ticker": "COO",
+   "source": "https://thecoopercompaniesinc.gcs-web.com/node/28856",
+   "note": "Cooper's release of 2026-09-09 says its board decided to retain CooperSurgical after its strategic review. Read 2026-12-02."
+  },
+  "CooperVision, Inc.": {
+   "ticker": "COO",
+   "source": "https://thecoopercompaniesinc.gcs-web.com/node/28856",
+   "note": "Cooper's 2026-09-09 strategic-review release describes continued investment in CooperVision. Read 2026-12-02."
+  },
+  "Integra Lifesciences Corp.": {
+   "ticker": "IART",
+   "source": "https://www.sec.gov/Archives/edgar/data/917520/000091752026000011/iart-20251231xexx211.htm",
+   "note": "Integra's FY2025 Exhibit 21 lists Integra LifeSciences Corporation. Read 2026-12-02."
+  },
+  "Orthofix US, LLC": {
+   "ticker": "OFIX",
+   "source": "https://www.sec.gov/Archives/edgar/data/884624/000119312526065189/ofix-ex21_1.htm",
+   "note": "Orthofix's Exhibit 21.1 filed in 2026 lists Orthofix US LLC as 100% owned. Read 2026-12-02."
+  },
+  "Biomet Manufacturing Corp": {
+   "ticker": "ZBH",
+   "source": "https://investor.zimmerbiomet.com/news-and-events/news/2024/11-25-2024-210535934",
+   "note": "Zimmer Biomet's own release of 2024-11-25 announces the FDA approval of the Oxford Cementless Partial Knee, the 2024-11-22 decision. Read 2026-12-02."
+  },
+  "Bausch Health": {
+   "ticker": "BHC",
+   "source": "https://ir.bauschhealth.com/news-releases/2021/04-07-2021-123124958",
+   "note": "The applicant is Bausch Health itself; its release of 2021-04-07 announces the ClearVisc approval. Read 2026-12-02."
+  },
+  "Genzyme Corp.": {
+   "ticker": "SNY",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000732485/000119312511092590/d425.htm",
+   "note": "Sanofi completed its Genzyme acquisition per this 2011-04-08 release, before the 2011-09-28 decision. Read 2026-12-02."
+  },
+  "Quest Diagnostics Nichols Institute": {
+   "ticker": "DGX",
+   "source": "https://www.sec.gov/Archives/edgar/data/1022079/000102207922000027/dgx12312021ex211.htm",
+   "note": "Quest's Exhibit 21.1 lists Quest Diagnostics Nichols Institute as 100% owned. Read 2026-12-02."
+  },
+  "Myriad Genetic Laboratories": {
+   "ticker": "MYGN",
+   "source": "https://www.sec.gov/Archives/edgar/data/899923/000089992326000018/mygn-q42025ex211.htm",
+   "note": "Myriad's FY2025 Exhibit 21.1 lists Myriad Genetic Laboratories, Inc. as wholly owned. Read 2026-12-02."
+  },
+  "Myriad Genetic Laboratories, Inc.": {
+   "ticker": "MYGN",
+   "source": "https://www.sec.gov/Archives/edgar/data/899923/000089992326000018/mygn-q42025ex211.htm",
+   "note": "Myriad's FY2025 Exhibit 21.1 lists Myriad Genetic Laboratories, Inc. as wholly owned. Read 2026-12-02."
+  },
+  "Diagnostic Hybrids, Inc.": {
+   "ticker": "QDEL",
+   "source": "https://www.sec.gov/Archives/edgar/data/1906324/000190632426000008/ex21110-kx2025.htm",
+   "note": "Quidel acquired Diagnostic Hybrids in February 2010; QuidelOrtho's FY2025 Exhibit 21.1 lists Diagnostic Hybrids, Inc. Read 2026-12-02."
+  },
+  "Quidel Corporation": {
+   "ticker": "QDEL",
+   "source": "https://www.sec.gov/Archives/edgar/data/1906324/000190632426000008/ex21110-kx2025.htm",
+   "note": "QuidelOrtho's FY2025 Exhibit 21.1 lists Quidel Corporation as a subsidiary. Read 2026-12-02."
+  },
+  "Fitbit, LLC": {
+   "ticker": "GOOGL",
+   "source": "https://blog.google/products/devices-services/fitbit-acquisition/",
+   "note": "Google's own blog says it completed the Fitbit acquisition on 2021-01-14, before the 2023-12-15 decision. Read 2026-12-02."
   }
  }
 }
