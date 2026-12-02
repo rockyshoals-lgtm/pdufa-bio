@@ -127,6 +127,18 @@
     "AZN-2026-02-03"
    ],
    "verified": "2026-11-25, openFDA's text of the letter only (the FDA's PDF host is not reachable from this session); mapped by hand because AstraZeneca disclosed the letter 116 days after its date"
+  },
+  {
+   "file_name": "CRL_NDA216900_20260626_Redacted.pdf",
+   "application": "NDA 216900",
+   "company": "Evergreen Theragnostics, Inc.",
+   "drug": "Kit for the Preparation of Gallium Ga 68 Edotreotide Injection (LNTH-2501)",
+   "letter_date": "2026-06-26",
+   "fda_action_date": "2026-06-26",
+   "pages": [
+    "LNTH-2026-06-26"
+   ],
+   "verified": "2026-12-02, FDA's PDF read: NDA 216900 to Evergreen Theragnostics, Inc. for a gallium Ga 68 edotreotide kit, signed June 26, 2026; only visible deficiency heading Product Quality (details redacted). Mapped by hand because the applicant is Lantheus's subsidiary (acquisition completed April 1, 2025, per Lantheus), so the company names differ. Lantheus's June 26, 2026 release names LNTH-2501 (Gallium 68 edotreotide) and a manufacturing-related cause but not the NDA number; the match rests on the same drug, applicant subsidiary, date and kind of issue"
   }
  ]
 }

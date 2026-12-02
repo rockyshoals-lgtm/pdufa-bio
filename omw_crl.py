@@ -74,6 +74,9 @@ def leads(since, chased_path):
         if os.path.exists(p):
             linked |= set(re.findall(r"download\.open\.fda\.gov/crl/([^\"]+?\.pdf)", io.open(p, encoding="utf-8",
                                                                                             errors="replace").read()))
+    fp = os.path.join(HERE, "_crl_letter_findings.json")    # letters mapped to a page by hand (linked at the next build)
+    if os.path.exists(fp):
+        linked |= {x["file_name"] for x in json.load(io.open(fp, encoding="utf-8")).get("letters", [])}
     out, skipped = [], 0
     for L in letters:
         fn = L["fn"]
