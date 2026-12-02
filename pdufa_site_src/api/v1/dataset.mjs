@@ -734,58 +734,6 @@ export default [
   "dm": "2026-06"
  },
  {
-  "id": "readout_bmy_2026-06-15",
-  "t": "BMY",
-  "company": "Bristol-Myers Squibb Company",
-  "d": "2026-06-15",
-  "dp": "month",
-  "name": "Nivolumab",
-  "type": "Readout",
-  "ta": "Other",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/ticker/BMY",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "56 sponsor press releases (FMP) through 2026-12-02"
-   }
-  },
-  "dm": "2026-06"
- },
- {
-  "id": "readout_celc_2026-06-15",
-  "t": "CELC",
-  "company": "Celcuity Inc.",
-  "d": "2026-06-15",
-  "dp": "month",
-  "name": "Gedatolisib",
-  "type": "Readout",
-  "ta": "Oncology",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/ticker/CELC",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "39 sponsor press releases (FMP) through 2026-12-02"
-   }
-  },
-  "dm": "2026-06"
- },
- {
   "id": "conf_esc_2026-08-28",
   "t": "ESC",
   "company": "European Society of Cardiology Congress",
@@ -1075,32 +1023,6 @@ export default [
   "dm": "2026-06"
  },
  {
-  "id": "readout_jazz_2026-06-15",
-  "t": "JAZZ",
-  "company": "Jazz Pharmaceuticals plc",
-  "d": "2026-06-15",
-  "dp": "month",
-  "name": "Zanidatamab",
-  "type": "Readout",
-  "ta": "Other",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/ticker/JAZZ",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "25 sponsor press releases (FMP) through 2026-12-02"
-   }
-  },
-  "dm": "2026-06"
- },
- {
   "id": "readout_sion_2026-07-15",
   "t": "SION",
   "company": "Sionna Therapeutics, Inc.",
@@ -1152,32 +1074,6 @@ export default [
     "state": "no_topline",
     "checked": "2026-12-02",
     "searched": "46 sponsor press releases (FMP) through 2026-12-02; ClinicalTrials.gov 2026-12-02"
-   }
-  },
-  "dm": "2026-06"
- },
- {
-  "id": "readout_tlx_2026-06-15",
-  "t": "TLX",
-  "company": "Telix Pharmaceuticals Limited",
-  "d": "2026-06-15",
-  "dp": "month",
-  "name": "177Lu-TLX591",
-  "type": "Readout",
-  "ta": "Other",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/ticker/TLX",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "30 sponsor press releases (FMP) through 2026-12-02"
    }
   },
   "dm": "2026-06"
@@ -2008,32 +1904,6 @@ export default [
   "dm": "2026-07"
  },
  {
-  "id": "readout_exel_2026-07-15",
-  "t": "EXEL",
-  "company": "Exelixis",
-  "d": "2026-07-15",
-  "dp": "month",
-  "name": "Cabozantinib",
-  "type": "Readout",
-  "ta": "Oncology",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/ticker/EXEL",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "20 sponsor press releases (FMP) through 2026-12-02"
-   }
-  },
-  "dm": "2026-07"
- },
- {
   "id": "readout_eypt_2026-08-15",
   "t": "EYPT",
   "company": "EyePoint, Inc.",
@@ -2145,32 +2015,6 @@ export default [
   "dm": "2026-07"
  },
  {
-  "id": "readout_jazz_2026-07-15",
-  "t": "JAZZ",
-  "company": "Jazz Pharmaceuticals plc",
-  "d": "2026-07-15",
-  "dp": "month",
-  "name": "Lurbinectedin",
-  "type": "Readout",
-  "ta": "Other",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/ticker/JAZZ",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "25 sponsor press releases (FMP) through 2026-12-02"
-   }
-  },
-  "dm": "2026-07"
- },
- {
   "id": "readout_jspr_2026-10-15",
   "t": "JSPR",
   "company": "Jasper Therapeutics, Inc.",
@@ -2222,58 +2066,6 @@ export default [
     "state": "no_topline",
     "checked": "2026-12-02",
     "searched": "11 sponsor press releases (FMP) through 2026-12-02; ClinicalTrials.gov 2026-12-02"
-   }
-  },
-  "dm": "2026-07"
- },
- {
-  "id": "readout_rare_2026-07-15",
-  "t": "RARE",
-  "company": "Ultragenyx Pharmaceutical Inc.",
-  "d": "2026-07-15",
-  "dp": "month",
-  "name": "GTX-102",
-  "type": "Readout",
-  "ta": "Rare disease",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/pdufa/RARE",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "40 sponsor press releases (FMP) through 2026-12-02"
-   }
-  },
-  "dm": "2026-07"
- },
- {
-  "id": "readout_smmt_2026-07-15",
-  "t": "SMMT",
-  "company": "Summit Therapeutics Inc.",
-  "d": "2026-07-15",
-  "dp": "month",
-  "name": "Ivonescimab",
-  "type": "Readout",
-  "ta": "Oncology",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/ticker/SMMT",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "41 sponsor press releases (FMP) through 2026-12-02"
    }
   },
   "dm": "2026-07"
@@ -3999,58 +3791,6 @@ export default [
   "dm": "2026-08"
  },
  {
-  "id": "readout_mrk_2026-08-15",
-  "t": "MRK",
-  "company": "Merck & Co., Inc.",
-  "d": "2026-08-15",
-  "dp": "month",
-  "name": "Ensifentrine",
-  "type": "Readout",
-  "ta": "Other",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/pdufa/MRK",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "54 sponsor press releases (FMP) through 2026-12-02"
-   }
-  },
-  "dm": "2026-08"
- },
- {
-  "id": "readout_nvo_2026-08-15",
-  "t": "NVO",
-  "company": "Novo Nordisk A/S",
-  "d": "2026-08-15",
-  "dp": "month",
-  "name": "Semaglutide",
-  "type": "Readout",
-  "ta": "Other",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/pdufa/NVO",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "11 sponsor press releases (FMP) through 2026-12-02"
-   }
-  },
-  "dm": "2026-08"
- },
- {
   "id": "readout_vstm_2026-08-15",
   "t": "VSTM",
   "company": "Verastem, Inc.",
@@ -4769,32 +4509,6 @@ export default [
   }
  },
  {
-  "id": "readout_arqt_2026-09-15",
-  "t": "ARQT",
-  "company": "Arcutis Biotherapeutics Inc.",
-  "d": "2026-09-15",
-  "dp": "month",
-  "name": "Topical Roflumilast",
-  "type": "Readout",
-  "ta": "Other",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/pdufa/ARQT",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "14 sponsor press releases (FMP) through 2026-12-02"
-   }
-  },
-  "dm": "2026-09"
- },
- {
   "id": "readout_bhvn_2026-09-15",
   "t": "BHVN",
   "company": "Biohaven Ltd.",
@@ -4826,32 +4540,6 @@ export default [
     "state": "no_topline",
     "checked": "2026-12-02",
     "searched": "13 sponsor press releases (FMP) through 2026-12-02"
-   }
-  },
-  "dm": "2026-09"
- },
- {
-  "id": "readout_biib_2026-09-15",
-  "t": "BIIB",
-  "company": "Biogen Inc.",
-  "d": "2026-09-15",
-  "dp": "month",
-  "name": "Litifilimab",
-  "type": "Readout",
-  "ta": "Immunology",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/pdufa/BIIB",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "22 sponsor press releases (FMP) through 2026-12-02"
    }
   },
   "dm": "2026-09"
@@ -4944,58 +4632,6 @@ export default [
     "state": "no_topline",
     "checked": "2026-12-02",
     "searched": "5 sponsor press releases (FMP) through 2026-12-02; ClinicalTrials.gov 2026-12-02"
-   }
-  },
-  "dm": "2026-09"
- },
- {
-  "id": "readout_exel_2026-09-15",
-  "t": "EXEL",
-  "company": "Exelixis",
-  "d": "2026-09-15",
-  "dp": "month",
-  "name": "Cabozantinib",
-  "type": "Readout",
-  "ta": "Other",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/ticker/EXEL",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "20 sponsor press releases (FMP) through 2026-12-02"
-   }
-  },
-  "dm": "2026-09"
- },
- {
-  "id": "readout_gild_2026-09-15",
-  "t": "GILD",
-  "company": "Gilead Sciences, Inc.",
-  "d": "2026-09-15",
-  "dp": "month",
-  "name": "Sacituzumab Govitecan",
-  "type": "Readout",
-  "ta": "Oncology",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/pdufa/GILD",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "27 sponsor press releases (FMP) through 2026-12-02"
    }
   },
   "dm": "2026-09"
@@ -6015,32 +5651,6 @@ export default [
   "dm": "2027-03"
  },
  {
-  "id": "readout_mrk_2026-09-15",
-  "t": "MRK",
-  "company": "Merck & Co., Inc.",
-  "d": "2026-09-15",
-  "dp": "month",
-  "name": "Pembrolizumab",
-  "type": "Readout",
-  "ta": "Oncology",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/pdufa/MRK",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "54 sponsor press releases (FMP) through 2026-12-02"
-   }
-  },
-  "dm": "2026-09"
- },
- {
   "id": "readout_phat_2026-12-15",
   "t": "PHAT",
   "company": "Phathom Pharmaceuticals, Inc.",
@@ -6161,32 +5771,6 @@ export default [
   "dm": "2026-06"
  },
  {
-  "id": "readout_vera_2026-09-15",
-  "t": "VERA",
-  "company": "Vera Therapeutics Inc.",
-  "d": "2026-09-15",
-  "dp": "month",
-  "name": "Atacicept",
-  "type": "Readout",
-  "ta": "Nephrology",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/ticker/VERA",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "12 sponsor press releases (FMP) through 2026-12-02"
-   }
-  },
-  "dm": "2026-09"
- },
- {
   "id": "readout_vir_2026-12-15",
   "t": "VIR",
   "company": "Vir Biotechnology, Inc.",
@@ -6245,32 +5829,6 @@ export default [
    "guidance_checked": {
     "date": "2026-11-17",
     "note": "ECLIPSE 1 primary endpoint met 2026-11-08; the release names NCT06903338."
-   }
-  },
-  "dm": "2026-09"
- },
- {
-  "id": "readout_vnda_2026-09-15",
-  "t": "VNDA",
-  "company": "Vanda Pharmaceuticals Inc.",
-  "d": "2026-09-15",
-  "dp": "month",
-  "name": "VSJ-110",
-  "type": "Readout",
-  "ta": "Ophthalmology",
-  "cap": "",
-  "st": "Estimated",
-  "url": "/pdufa/VNDA",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-02",
-    "searched": "17 sponsor press releases (FMP) through 2026-12-02"
    }
   },
   "dm": "2026-09"
