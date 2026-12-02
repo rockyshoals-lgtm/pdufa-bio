@@ -30,6 +30,9 @@ def main():
             bad.append(f"{slug}: goal document dated after the action")
         if not str(g.get("source_url", "")).startswith("https://"):
             bad.append(f"{slug}: source not https")
+        import apply_goal_mine as A  # 2026-12-02: the quote itself must state the goal day
+        if re.match(r"^\d{4}-\d{2}-\d{2}$", str(g.get("goal"))) and not A.quote_names(g.get("quote") or "", g["goal"]):
+            bad.append(f"{slug}: quote does not name the goal date")
         page = os.path.join(HERE, "pdufa_site_src", "fda-decision", slug, "index.html")
         if not os.path.exists(page):
             bad.append(f"{slug}: no decision page")
