@@ -42,13 +42,28 @@ def test_weekly_title():
     # 2026-12-02 run 671: the quiet-week title was 107 characters, fix_meta_lengths.py (later in the rebuild) cut
     # anything over its TITLE_HARD at the last "; ", and the page shipped without "; next VNDA Dec 12". With room
     # given, the answer must fit and keep the next goal date.
-    room = 31   # "FDA approval decisions this week (Nov 30 to Dec 6, 2026): " + " | pdufa.bio" leaves 31 of 100
+    head = "FDA approval decisions this week (Nov 30 to Dec 6, 2026): "
+    room = b.TITLE_MAX - len(head) - len(" | pdufa.bio")   # 30
     fit = [(([], [], [R("VNDA")]), "no decisions; next VNDA Dec 12"),
            (([R("CYTK"), R("TEVA")], [], [R("VNDA")]), "2 decided; next VNDA Dec 12"),
            (([R("CYTK"), R("TEVA")], [R("GSK")], [R("VNDA")]), "2 decided, 1 due"),
            (([R("CYTK")], [R("GSK")], [R("VNDA")]), "1 decided (CYTK), 1 due (GSK)")]
     bad += [f"title_counts{args}, room={room} = {b.title_counts(*args, room=room)!r}, expected {want!r}"
             for args, want in fit if b.title_counts(*args, room=room) != want]
+    # Red team: a 22-character span ("Dec 14 to Dec 20, 2026") leaves 29, and the dataset has 5-letter tickers (RHHBY);
+    # the quiet week must still name the next goal date at every span from 2026 to 2028, tickers of 1 to 6 letters.
+    import datetime as _dt
+    m = _dt.date(2026, 1, 5)
+    while m.year < 2029:
+        s_ = m + _dt.timedelta(days=6)
+        hd = f"FDA approval decisions this week ({b.short(m)} to {b.short(s_)}, {s_.year}): "
+        rm = b.TITLE_MAX - len(hd) - len(" | pdufa.bio")
+        for tk in ("V", "VNDA", "RHHBY", "ABCDEF"):
+            for d in ("2027-01-05", "2027-12-25"):
+                got = b.title_counts([], [], [R(tk, d)], room=rm)
+                if "; next " not in "; " + got or len(hd + got + " | pdufa.bio") > b.TITLE_MAX:
+                    bad.append(f"quiet week {hd!r}, next {tk} {d}: {got!r}")
+        m += _dt.timedelta(days=7)
     import fix_meta_lengths as fm
     if b.TITLE_MAX != fm.TITLE_HARD:
         bad.append(f"build_weekly_decisions.TITLE_MAX {b.TITLE_MAX} != fix_meta_lengths.TITLE_HARD {fm.TITLE_HARD}")

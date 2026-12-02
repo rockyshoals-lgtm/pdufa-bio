@@ -93,7 +93,7 @@ def title_counts(decided, pending, ahead, room=None):
     room: the characters the answer may use. fix_meta_lengths.py cuts any title over TITLE_HARD (100) at its last
     ", " or "; ", and on Dec 2 that cut "; next VNDA Dec 12" off the quiet-week title (107 characters) in CI. When the
     full answer does not fit, the ticker lists go first ('2 decided, 1 due'), and a quiet week reads
-    'no decisions; next VNDA Dec 12'; the next goal date is the part kept."""
+    'no decisions; next VNDA Dec 12', then 'none due; next ...', then 'next ...'; the next goal date is the part kept."""
     def tks(rs):
         names = list(dict.fromkeys(str(r.get("t")) for r in rs))
         return ", ".join(names[:3]) + (f" +{len(names) - 3}" if len(names) > 3 else "")
@@ -108,7 +108,10 @@ def title_counts(decided, pending, ahead, room=None):
     if room is None or len(out + nxt) <= room:
         return out + nxt
     bare = ", ".join(([f"{len(decided)} decided"] if decided else []) + ([f"{len(pending)} due"] if pending else []))
-    for alt in ((bare or "none decided or due") + nxt, (bare or "no decisions") + nxt):
+    alts = [(bare or "none decided or due") + nxt, (bare or "no decisions") + nxt]
+    if not bare and nxt:   # red team: a 22-character span and a 5-character ticker leave 29, too few for both above
+        alts += ["none due" + nxt, nxt[2:]]
+    for alt in alts:
         if len(alt) <= room:
             return alt
     return bare or "none decided or due"
