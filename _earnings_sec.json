@@ -5,9 +5,9 @@
 "median_min": 5.0,
 "n": 3039
 },
-"fetched": "2026-12-01T21:59:48Z",
+"fetched": "2026-12-02T06:17:05Z",
 "rules_6k": 7,
-"rules_8k": 1,
+"rules_8k": 2,
 "rules_version": 4,
 "tickers": {
 "AAPG": {
@@ -10431,9 +10431,9 @@
 "filing_date": "2026-01-09",
 "form": "8-K",
 "items": "2.02,7.01,9.01",
-"period": null,
-"period_key": null,
-"status": "not_results",
+"period": "fourth quarter and fiscal year ended December 31, 2025",
+"period_key": "2025Q4+FY",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1488039/000119312526008314/0001193125-26-008314-index.htm",
 "where": "8-K"
 },
@@ -10497,7 +10497,7 @@
 "items": "2.02,8.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1604464/000095017025006191/0000950170-25-006191-index.htm",
 "where": "8-K"
 },
@@ -10540,7 +10540,7 @@
 "items": "2.02,8.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312525158719/0001193125-25-158719-index.htm",
 "where": "8-K"
 },
@@ -10559,7 +10559,7 @@
 "items": "2.02,8.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312526010342/0001193125-26-010342-index.htm",
 "where": "8-K"
 },
@@ -14405,7 +14405,7 @@
 "items": "2.02,7.01,8.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1745999/000095017024002673/0000950170-24-002673-index.htm",
 "where": "8-K"
 },
@@ -14448,7 +14448,7 @@
 "items": "2.02,7.01,8.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1745999/000095017025004558/0000950170-25-004558-index.htm",
 "where": "8-K"
 },
@@ -14491,7 +14491,7 @@
 "items": "2.02,7.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526009722/0001193125-26-009722-index.htm",
 "where": "8-K"
 },
@@ -22830,7 +22830,7 @@
 "items": "2.02,7.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1835022/000095017024057018/0000950170-24-057018-index.htm",
 "where": "8-K"
 },
@@ -22852,7 +22852,7 @@
 "items": "2.02,7.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1835022/000095017024121833/0000950170-24-121833-index.htm",
 "where": "8-K"
 },
@@ -23082,7 +23082,7 @@
 "items": "2.02,2.05,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1619856/000161985624000054/0001619856-24-000054-index.htm",
 "where": "8-K"
 },
@@ -24899,9 +24899,9 @@
 "filing_date": "2024-01-11",
 "form": "8-K",
 "items": "1.01,2.02,3.02,7.01,9.01",
-"period": null,
-"period_key": null,
-"status": "not_results",
+"period": "year ended December 31, 2023",
+"period_key": "2023FY",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1357874/000095017024003761/0000950170-24-003761-index.htm",
 "where": "8-K"
 },
@@ -26488,7 +26488,7 @@
 "items": "2.02,8.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465924004966/0001104659-24-004966-index.htm",
 "where": "8-K"
 },
@@ -27114,7 +27114,7 @@
 "items": "2.02,8.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1650648/000095017025003832/0000950170-25-003832-index.htm",
 "where": "8-K"
 },
@@ -30023,9 +30023,9 @@
 "filing_date": "2024-02-12",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
+"period": "quarter ended December 31, 2023",
 "period_key": null,
-"status": "not_results",
+"status": "no_period",
 "url": "https://www.sec.gov/Archives/edgar/data/1444192/000095017024013568/0000950170-24-013568-index.htm",
 "where": "8-K"
 },
@@ -30034,9 +30034,9 @@
 "filing_date": "2024-06-21",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
+"period": "year ended March 31, 2024",
 "period_key": null,
-"status": "not_results",
+"status": "no_period",
 "url": "https://www.sec.gov/Archives/edgar/data/1444192/000095017024075880/0000950170-24-075880-index.htm",
 "where": "8-K"
 },
@@ -30045,9 +30045,9 @@
 "filing_date": "2024-08-09",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
+"period": "quarter ended June 30, 2024",
 "period_key": null,
-"status": "not_results",
+"status": "no_period",
 "url": "https://www.sec.gov/Archives/edgar/data/1444192/000095017024094359/0000950170-24-094359-index.htm",
 "where": "8-K"
 },
@@ -30056,9 +30056,9 @@
 "filing_date": "2024-11-13",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
+"period": "quarter ended September 30, 2024",
 "period_key": null,
-"status": "not_results",
+"status": "no_period",
 "url": "https://www.sec.gov/Archives/edgar/data/1444192/000114036124046314/0001140361-24-046314-index.htm",
 "where": "8-K"
 },
@@ -30067,9 +30067,9 @@
 "filing_date": "2025-02-13",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
+"period": "quarter ended December 31, 2024",
 "period_key": null,
-"status": "not_results",
+"status": "no_period",
 "url": "https://www.sec.gov/Archives/edgar/data/1444192/000114036125004157/0001140361-25-004157-index.htm",
 "where": "8-K"
 },
@@ -30078,9 +30078,9 @@
 "filing_date": "2025-06-23",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
+"period": "year ended March 31, 2025",
 "period_key": null,
-"status": "not_results",
+"status": "no_period",
 "url": "https://www.sec.gov/Archives/edgar/data/1444192/000114036125023261/0001140361-25-023261-index.htm",
 "where": "8-K"
 },
@@ -30089,9 +30089,9 @@
 "filing_date": "2025-08-12",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
-"period_key": null,
-"status": "not_results",
+"period": "three months ended June 30, 2025",
+"period_key": "2025Q2",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1444192/000114036125030400/0001140361-25-030400-index.htm",
 "where": "8-K"
 },
@@ -30100,9 +30100,9 @@
 "filing_date": "2025-11-13",
 "form": "8-K",
 "items": "2.02,8.01,9.01",
-"period": null,
-"period_key": null,
-"status": "not_results",
+"period": "three months ended September 30, 2025",
+"period_key": "2025Q3",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1444192/000114036125041807/0001140361-25-041807-index.htm",
 "where": "8-K"
 },
@@ -30111,9 +30111,9 @@
 "filing_date": "2026-02-12",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
-"period_key": null,
-"status": "not_results",
+"period": "three months ended December 31, 2025",
+"period_key": "2025Q4",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1444192/000114036126004927/0001140361-26-004927-index.htm",
 "where": "8-K"
 },
@@ -30122,9 +30122,9 @@
 "filing_date": "2026-06-18",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
+"period": "year ended March 31, 2026",
 "period_key": null,
-"status": "not_results",
+"status": "no_period",
 "url": "https://www.sec.gov/Archives/edgar/data/1444192/000114036126025667/0001140361-26-025667-index.htm",
 "where": "8-K"
 },
@@ -30133,9 +30133,9 @@
 "filing_date": "2026-08-13",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
-"period_key": null,
-"status": "not_results",
+"period": "three months ended June 30, 2026",
+"period_key": "2026Q2",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1444192/000114036126032644/0001140361-26-032644-index.htm",
 "where": "8-K"
 },
@@ -30144,9 +30144,9 @@
 "filing_date": "2026-11-12",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
-"period_key": null,
-"status": "not_results",
+"period": "three months ended September 30, 2026",
+"period_key": "2026Q3",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1444192/000114036126043308/0001140361-26-043308-index.htm",
 "where": "8-K"
 }
@@ -36004,7 +36004,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903625000008/0001159036-25-000008-index.htm",
 "where": "8-K"
 },
@@ -36050,7 +36050,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000023/0001159036-26-000023-index.htm",
 "where": "8-K"
 },
@@ -46711,9 +46711,9 @@
 "filing_date": "2024-04-30",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
-"period_key": null,
-"status": "not_results",
+"period": "quarter ended March 31, 2024",
+"period_key": "2024Q1",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947824000116/0000059478-24-000116-index.htm",
 "where": "8-K"
 },
@@ -55486,7 +55486,7 @@
 "items": "1.01,1.02,2.02,2.03,3.02,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926057138/0001104659-26-057138-index.htm",
 "where": "8-K"
 },
@@ -56019,7 +56019,7 @@
 "items": "2.02,7.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1821825/000110465924024358/0001104659-24-024358-index.htm",
 "where": "8-K"
 },
@@ -56030,7 +56030,7 @@
 "items": "2.02,7.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1821825/000110465924056017/0001104659-24-056017-index.htm",
 "where": "8-K"
 },
@@ -56076,7 +56076,7 @@
 "items": "2.02,7.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1821825/000110465925073929/0001104659-25-073929-index.htm",
 "where": "8-K"
 },
@@ -56087,7 +56087,7 @@
 "items": "2.02,7.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1821825/000110465925108821/0001104659-25-108821-index.htm",
 "where": "8-K"
 },
@@ -56106,7 +56106,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1821825/000110465926052165/0001104659-26-052165-index.htm",
 "where": "8-K"
 }
@@ -61344,7 +61344,7 @@
 "items": "2.02,8.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1559053/000119312524003972/0001193125-24-003972-index.htm",
 "where": "8-K"
 },
@@ -61361,9 +61361,9 @@
 "filing_date": "2024-05-08",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
-"period_key": null,
-"status": "not_results",
+"period": "first quarter ended March 31, 2024",
+"period_key": "2024Q1",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905324000012/0001559053-24-000012-index.htm",
 "where": "8-K"
 },
@@ -61372,9 +61372,9 @@
 "filing_date": "2024-08-08",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
-"period_key": null,
-"status": "not_results",
+"period": "second quarter ended June 30, 2024",
+"period_key": "2024Q2",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905324000023/0001559053-24-000023-index.htm",
 "where": "8-K"
 },
@@ -61401,9 +61401,9 @@
 "filing_date": "2024-11-12",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
-"period_key": null,
-"status": "not_results",
+"period": "third quarter ended September 30, 2024",
+"period_key": "2024Q3",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905324000034/0001559053-24-000034-index.htm",
 "where": "8-K"
 },
@@ -61428,9 +61428,9 @@
 "filing_date": "2025-08-04",
 "form": "8-K",
 "items": "2.02,9.01",
-"period": null,
-"period_key": null,
-"status": "not_results",
+"period": "second quarter ended June 30, 2025",
+"period_key": "2025Q2",
+"status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905325000029/0001559053-25-000029-index.htm",
 "where": "8-K"
 },
@@ -67678,7 +67678,7 @@
 "items": "2.02,8.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312524026692/0001193125-24-026692-index.htm",
 "where": "8-K"
 },
@@ -67689,7 +67689,7 @@
 "items": "2.02,8.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312525174506/0001193125-25-174506-index.htm",
 "where": "8-K"
 },
@@ -70354,7 +70354,7 @@
 "items": "2.02,2.05,7.01,8.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1701108/000119312524246627/0001193125-24-246627-index.htm",
 "where": "8-K"
 },
@@ -74204,7 +74204,7 @@
 "items": "2.02,8.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312525247658/0001193125-25-247658-index.htm",
 "where": "8-K"
 },
@@ -77583,7 +77583,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1641489/000164148924000010/0001641489-24-000010-index.htm",
 "where": "8-K"
 },
@@ -77594,7 +77594,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1641489/000164148924000027/0001641489-24-000027-index.htm",
 "where": "8-K"
 },
@@ -78123,7 +78123,7 @@
 "items": "2.02,7.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526009784/0001193125-26-009784-index.htm",
 "where": "8-K"
 },
@@ -78398,7 +78398,7 @@
 "items": "2.02,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1867096/000186709626000012/0001867096-26-000012-index.htm",
 "where": "8-K"
 },
@@ -78499,7 +78499,7 @@
 "items": "2.02,7.01,8.01,9.01",
 "period": null,
 "period_key": null,
-"status": "not_results",
+"status": "preliminary",
 "url": "https://www.sec.gov/Archives/edgar/data/1326732/000121390026112279/0001213900-26-112279-index.htm",
 "where": "8-K"
 },

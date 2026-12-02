@@ -6,9 +6,9 @@
 "verdict": "PASS"
 },
 "/about": {
-"checked": "2026-11-29",
+"checked": "2026-12-02",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/adcomm": {
@@ -102,16 +102,16 @@
 "verdict": "NEUTRAL"
 },
 "/calendar/2027/february": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-12-01",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/calendar/2027/january": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "URL is unknown to Google",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-12-01",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/calendar/2027/june": {
 "checked": "2026-11-29",
@@ -120,10 +120,10 @@
 "verdict": "NEUTRAL"
 },
 "/calendar/2027/march": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-12-01",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/calendar/2027/may": {
 "checked": "2026-11-29",
@@ -576,10 +576,10 @@
 "verdict": "PASS"
 },
 "/conferences/abstract-dates": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "URL is unknown to Google",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-11-30",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/corrections": {
 "checked": "2026-12-01",
@@ -588,7 +588,7 @@
 "verdict": "PASS"
 },
 "/coverage": {
-"checked": "2026-11-29",
+"checked": "2026-12-02",
 "crawled": "2026-07-21",
 "state": "Crawled - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5532,7 +5532,7 @@
 "verdict": "NEUTRAL"
 },
 "/decisions/2026": {
-"checked": "2026-11-24",
+"checked": "2026-12-02",
 "crawled": "2026-11-25",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -5562,10 +5562,10 @@
 "verdict": "NEUTRAL"
 },
 "/devices/decisions": {
-"checked": "2026-11-27",
-"crawled": null,
-"state": "URL is unknown to Google",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-11-27",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/devices/decisions/2010": {
 "checked": "2026-11-27",
@@ -11664,10 +11664,10 @@
 "verdict": "NEUTRAL"
 },
 "/earnings": {
-"checked": "2026-11-27",
-"crawled": null,
-"state": "URL is unknown to Google",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-11-27",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/earnings/AAPG": {
 "checked": "2026-11-27",
@@ -12655,6 +12655,12 @@
 },
 "/earnings/GPCR": {
 "checked": "2026-11-27",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
+"/earnings/GRCE": {
+"checked": "2026-12-02",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -14238,7 +14244,7 @@
 "verdict": "PASS"
 },
 "/fda-approval-letters": {
-"checked": "2026-11-24",
+"checked": "2026-12-02",
 "crawled": "2026-11-25",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -14976,7 +14982,7 @@
 "verdict": "PASS"
 },
 "/fda-decision/BBIO-2026-11-23": {
-"checked": "2026-11-24",
+"checked": "2026-12-02",
 "crawled": "2026-11-25",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -15819,12 +15825,6 @@
 "checked": "2026-11-30",
 "crawled": null,
 "state": "URL is unknown to Google",
-"verdict": "NEUTRAL"
-},
-"/fda-decision/MRK-2026-02-20": {
-"checked": "2026-11-30",
-"crawled": null,
-"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/MRK-2026-04-21": {
@@ -16800,15 +16800,15 @@
 "verdict": "NEUTRAL"
 },
 "/learn": {
-"checked": "2026-11-29",
+"checked": "2026-12-02",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/learn/accelerated-approval-explained": {
-"checked": "2026-11-29",
+"checked": "2026-12-02",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/learn/fda-advisory-committee-adcom": {
@@ -16818,25 +16818,25 @@
 "verdict": "PASS"
 },
 "/learn/pdufa-vs-bsufa-vs-gdufa": {
-"checked": "2026-11-29",
+"checked": "2026-12-02",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/learn/priority-review-vs-standard-review": {
-"checked": "2026-11-29",
+"checked": "2026-12-02",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/learn/what-happens-to-a-stock-on-a-pdufa-date": {
-"checked": "2026-11-29",
+"checked": "2026-12-02",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/learn/what-is-a-crl": {
-"checked": "2026-11-29",
+"checked": "2026-12-02",
 "crawled": "2026-11-22",
 "state": "Crawled - currently not indexed",
 "verdict": "NEUTRAL"
@@ -16854,7 +16854,7 @@
 "verdict": "PASS"
 },
 "/learn/why-cross-trial-comparisons-mislead": {
-"checked": "2026-11-29",
+"checked": "2026-12-02",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17388,8 +17388,8 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/CORT-relacorilant": {
-"checked": "2026-11-24",
-"crawled": "2026-11-23",
+"checked": "2026-12-02",
+"crawled": "2026-11-27",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
@@ -17406,10 +17406,10 @@
 "verdict": "PASS"
 },
 "/pdufa/DYN-z-rostudirsen": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-12-02",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/pdufa/ETON": {
 "checked": "2026-11-29",
@@ -17442,7 +17442,7 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/GILD-anito-cel": {
-"checked": "2026-11-24",
+"checked": "2026-12-02",
 "crawled": "2026-11-25",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -17538,10 +17538,10 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/INSM-arikayce": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-12-02",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/pdufa/IONS": {
 "checked": "2026-11-29",
@@ -17610,7 +17610,7 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/MLYS-lorundrostat": {
-"checked": "2026-11-24",
+"checked": "2026-12-02",
 "crawled": "2026-11-23",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -17784,10 +17784,10 @@
 "verdict": "PASS"
 },
 "/pdufa/PHAR-joenja": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-12-02",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/pdufa/PHVS-deucrictibant-ir": {
 "checked": "2026-11-29",
@@ -17802,16 +17802,16 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/PRAX-relutrigine": {
-"checked": "2026-11-27",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-11-27",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/pdufa/PRAX-ulixacaltamide": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "URL is unknown to Google",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-12-02",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/pdufa/PTGX": {
 "checked": "2026-11-29",
@@ -17886,10 +17886,10 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/RHHBY-enspryng-mogad": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-12-02",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/pdufa/RHHBY-gazyva": {
 "checked": "2026-11-29",
@@ -17904,7 +17904,7 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/RHHBY-giredestrant": {
-"checked": "2026-11-24",
+"checked": "2026-12-02",
 "crawled": "2026-11-23",
 "state": "Crawled - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18024,8 +18024,8 @@
 "verdict": "PASS"
 },
 "/pdufa/VNDA-imsidolimab": {
-"checked": "2026-11-24",
-"crawled": "2026-11-23",
+"checked": "2026-12-02",
+"crawled": "2026-11-27",
 "state": "Crawled - currently not indexed",
 "verdict": "NEUTRAL"
 },
@@ -18036,8 +18036,8 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/VRTX-povetacicept": {
-"checked": "2026-11-24",
-"crawled": "2026-11-23",
+"checked": "2026-12-02",
+"crawled": "2026-11-26",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
@@ -18066,10 +18066,10 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/VTRS-mr-107a-02": {
-"checked": "2026-11-27",
-"crawled": null,
-"state": "URL is unknown to Google",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-11-27",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/pdufa/ZBIO-obexelimab": {
 "checked": "2026-11-29",
@@ -18108,10 +18108,10 @@
 "verdict": "NEUTRAL"
 },
 "/readouts/2026/december": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "URL is unknown to Google",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-12-02",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/readouts/2026/july": {
 "checked": "2026-11-29",
@@ -18162,16 +18162,16 @@
 "verdict": "NEUTRAL"
 },
 "/readouts/2027/february": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-12-02",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/readouts/2027/january": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-12-02",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/readouts/2027/july": {
 "checked": "2026-11-29",
@@ -18216,7 +18216,7 @@
 "verdict": "NEUTRAL"
 },
 "/readouts/oncology": {
-"checked": "2026-11-24",
+"checked": "2026-12-02",
 "crawled": "2026-11-25",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -18234,10 +18234,10 @@
 "verdict": "PASS"
 },
 "/research/conference-runup": {
-"checked": "2026-11-29",
-"crawled": "2026-07-31",
-"state": "Crawled - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-12-02",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/research/fda-approval-weekdays": {
 "checked": "2026-12-01",
@@ -18252,16 +18252,10 @@
 "verdict": "PASS"
 },
 "/research/fda-decision-timing/since-2024": {
-"checked": "2026-11-26",
-"crawled": null,
-"state": "URL is unknown to Google",
-"verdict": "NEUTRAL"
-},
-"/research/implied-vs-actual": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-11-27",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/research/pdufa-stock-run-up-by-market-cap": {
 "checked": "2026-11-29",
@@ -18270,10 +18264,10 @@
 "verdict": "PASS"
 },
 "/research/posting-speed": {
-"checked": "2026-11-27",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-02",
+"crawled": "2026-12-02",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/research/readout-reaction": {
 "checked": "2026-11-29",
@@ -18288,7 +18282,7 @@
 "verdict": "PASS"
 },
 "/research/sls-deep-dive": {
-"checked": "2026-11-29",
+"checked": "2026-12-02",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18306,7 +18300,7 @@
 "verdict": "PASS"
 },
 "/sitemap": {
-"checked": "2026-11-24",
+"checked": "2026-12-02",
 "crawled": "2026-11-25",
 "state": "Submitted and indexed",
 "verdict": "PASS"

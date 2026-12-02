@@ -350,6 +350,22 @@ def held_paths(row, slug_hint=None):
     return out
 
 
+STUDY_BLOCK = re.compile(r"<!--STOCKRUNUP:BEGIN-->.*?<!--STOCKRUNUP:END-->", re.S)
+STUDY_SIZE = re.compile(r"(across |run-up study</a>, built on )([\d,]+)( (?:past )?decisions)")
+
+
+def study_size_now(doc, stats=os.path.join(HERE, "runup_study_stats.json")):
+    """A restored /ticker hub's run-up block states the study's size as of its commit. Run 672 (2026-12-02) held
+    /ticker/INSM while the study grew from 1,149 to 1,150, and tests/test_runup_study_size_one_owner.py blocked the
+    deploy over a page the hold only froze. The size is the study's (runup_study_stats.json), never the held row's,
+    so only those two numbers inside the marker-bounded block are brought current; the rest stays as committed."""
+    try:
+        n = int(json.load(io.open(stats, encoding="utf-8"))["n_events"])
+    except Exception:  # noqa: BLE001
+        return doc
+    return STUDY_BLOCK.sub(lambda m: STUDY_SIZE.sub(lambda x: f"{x.group(1)}{n:,}{x.group(3)}", m.group(0)), doc)
+
+
 def restore_rows(dataset_text, head_text, row_ids):
     """Replace each held row in the working dataset by its last-committed version."""
     i, j = dataset_text.index("["), dataset_text.rindex("]") + 1
@@ -445,6 +461,7 @@ def cmd_apply(a):
                 # a page committed before the accessibility pass gets it too (named charts first, then the phone
                 # copies that carry their names), or the page it restores would fail tests/test_accessibility.py
                 old = inject_mobile_polish.apply(inject_a11y.apply(old))[0]
+                old = study_size_now(old)
             cur = io.open(p, encoding="utf-8", errors="replace").read() if os.path.exists(p) else None
             if cur != old:
                 if not a.dry_run:
