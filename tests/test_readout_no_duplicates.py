@@ -56,6 +56,21 @@ def abstract_no(r):
     return m.group(1) if m else None
 
 
+def presentations(r):
+    """Poster/oral/abstract numbers the row names ("poster #5317", "oral #E.08", SABCS "PS3-8", "P5-10-11").
+
+    2026-12-02: three posters each from BriaCell (P5-13-20, P5-10-11), Jazz (PS3-8, PS3-9) and BeOne (#5317, #5636)
+    share one poster session, so the session-time test read each pair as one statement listed twice. Two rows
+    naming different presentation numbers are two presentations; rows naming the same one, or none, are judged
+    as before."""
+    d = r.get("_d") or {}
+    txt = " ".join(str(x or "") for x in (r.get("name"), d.get("readout_described"), d.get("guidance_text"),
+                                          d.get("date_quote"), d.get("guided_label")))
+    out = {norm(m) for m in re.findall(r"\b(?:P|PS|RF|GS|LB|LBA)\d+(?:-\d+)+\b", txt)}
+    out |= {norm(m) for m in re.findall(r"(?:poster|oral|abstract|presentation)\s*#\s*([A-Z]?\.?\d+(?:\.\d+)?)", txt, re.I)}
+    return out
+
+
 def session_times(d):
     # a session time ("December 14, 2026, 3:00 - 3:15 p.m."); "Q4 2026" or "late 2027" has none
     lab = f"{d.get('guided_label') or ''} {d.get('date_quote') or ''}"
@@ -77,6 +92,9 @@ def duplicates(rows):
             ca, cb = trial_codes(a), trial_codes(b)
             if ca - cb and cb - ca:
                 continue  # two named trials of one drug (ECLIPSE 2 and ECLIPSE 3), even when one sentence guides both
+            pa, pb = presentations(a), presentations(b)
+            if pa and pb and not (pa & pb):
+                continue  # two different posters or talks in one session
             ab = abstract_no(a)
             sa = session_times(da)
             qa, qb = norm(da.get("guidance_text"))[:80], norm(db.get("guidance_text"))[:80]

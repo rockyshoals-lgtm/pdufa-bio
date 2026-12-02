@@ -4455,6 +4455,11 @@
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
    "permanent": true
+  },
+  {
+   "source": "/fda-decision/MRK-2026-02-20",
+   "destination": "/fda-decision/MRK-2026-02-11",
+   "permanent": true
   }
  ],
  "headers": [
