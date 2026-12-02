@@ -153,6 +153,24 @@ def parse_checks():
     got = S.classify(seg, "2024-04-30 06:45")
     if got[0] != "results" or got[2] != "2024Q1" or "Item 9.01" in seg or "Exhibits 99.1" in seg:
         f.append(f"a self-referencing Item 2.02 paragraph was cut short or misread: {got} {seg[:80]!r}")
+    for disc in ("The information in this Item 2.02, including the unaudited financial information in Exhibit 99.1, shall "
+                 "not be deemed \"filed\" for purposes of Section 18 of the Exchange Act.",
+                 "The information in this Item 2.02 includes selected financial information and shall not be deemed "
+                 "\"filed\" for purposes of Section 18 of the Exchange Act.",
+                 "The cash and revenue figures furnished in this Item 2.02 are not subject to Section 18 of the Exchange Act."):
+        for order in (0, 1):
+            res = ("On July 17, 2024, the Company issued a press release announcing its financial results for the second "
+                   "quarter ended June 30, 2024.")
+            body = "Item 2.02 Results of Operations and Financial Condition. " + \
+                (f"{disc} {res}" if order else f"{res} {disc}") + " Item 9.01 Financial Statements and Exhibits."
+            got = S.classify(S.item_202(body), "2024-07-17 06:45")
+            if (got[0], got[2]) != ("results", "2024Q2"):
+                f.append(f"the furnishing disclaimer turned results into {got[0]}: {disc[:60]!r} order {order}")
+    pre = ("Item 2.02 Results of Operations and Financial Condition. On January 8, 2025, the Company announced certain "
+           "preliminary unaudited cash figures as of December 31, 2024, which shall not be deemed filed under Section 18. "
+           "Item 7.01 Regulation FD Disclosure.")
+    if S.classify(S.item_202(pre), "2025-01-08 07:00")[0] != "preliminary":
+        f.append("a preliminary update inside the furnishing sentence was not read as preliminary")
     ref = S.item_202("Item 2.02 Results of Operations and Financial Condition. The company furnished its results under "
                      "Item 7.01 as well. Item 7.01 Regulation FD Disclosure. Slides.")
     if "Slides" in ref or "as well" not in ref:

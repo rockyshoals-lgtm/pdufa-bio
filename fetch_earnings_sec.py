@@ -154,6 +154,7 @@ P_NOT = re.compile(r"\bwill\b|\bto\s+(?:report|release|announce|host|present)\b|
 P_ABOUT = re.compile(r"\bresults\b|\bfinancial\s+information\b|\brevenues?\b|\bcash\b", re.I)
 P_BOILER = re.compile(r"\bsubject\s+to\s+the\s+liabilit\w*|\bin\s+connection\s+with\s+(?:this|the)\s+(?:item|filing|report)",
                       re.I)
+P_FURNISH = re.compile(r"\bshall\s+not\s+be\s+deemed\b|\bSection\s+18\b", re.I)
 # the company says it put the results out: "issued a press release announcing its financial results for ..."
 P_DID = re.compile(r"\b(?:issued|released|published|disseminated|announced|reported|announcing|reporting)\b"
                    r"[^.]{0,160}?\b(?:financial|operating|quarterly|annual|fiscal|earnings)\s+results\b|"
@@ -256,6 +257,11 @@ def classify(seg, accepted):
     pub = dt.date.fromisoformat(accepted[:10]) if accepted else None
     sent = [P_BOILER.sub(" ", x) for x in re.split(r"(?<=[a-z0-9\)])\.\s+(?=[A-Z])", seg)]
     for x in sent[:3]:
+        # the furnishing disclaimer ('... including the unaudited financial information in Exhibit 99.1, shall not be
+        # deemed "filed" for purposes of Section 18 ...') describes the item, not the figures: red team 2026-12-02,
+        # once 'this Item 2.02' stopped cutting the paragraph before it
+        if P_FURNISH.search(x) and not re.search(r"\bpreliminary\b|\bestimated\b", x, re.I):
+            continue
         # a sentence about the figures themselves (not forward-looking boilerplate or a non-GAAP note)
         if (P_DID.search(x) or re.search(r"\bfinancial\s+information\b|\brevenues?\b|\bcash\b", x, re.I)) and \
                 not re.search(r"\bnon-GAAP\b|\bforward-looking\b", x, re.I) and P_PRELIM.search(x):
