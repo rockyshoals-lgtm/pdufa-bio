@@ -6916,6 +6916,13 @@
    "source": "https://ir.canfite.com/news-events/press-releases/detail/1128/can-fite-presents-final-positive-data-from-phase-iia",
    "by": "red_team_at_apply",
    "note": "red team FIX before apply"
+  },
+  "readout_smmt_2026-11-30": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
   }
  }
 }

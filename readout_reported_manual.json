@@ -1036,6 +1036,28 @@
    "source_url": "https://ir.canfite.com/news-events/press-releases/detail/1128/can-fite-presents-final-positive-data-from-phase-iia",
    "guided_window": "",
    "note": "readout mine 2026-12-02, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_argx_2026-12-31",
+   "t": "ARGX",
+   "drug": "Empasiprubart",
+   "reported_date": "2026-12-02",
+   "outcome": "reported",
+   "summary": "argenx reported this readout on 2026-12-02: “argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html",
+   "guided_window": "2026-12",
+   "note": "readout mine 2026-12-02, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_smmt_2026-11-30",
+   "t": "SMMT",
+   "drug": "ivonescimab",
+   "reported_date": "2026-11-30",
+   "outcome": "reported",
+   "summary": "Summit Therapeutics reported this readout on 2026-11-30: “Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC, Reducing Risk of Disease Progression or Death by 30% & Improving Median PFS by 4.0 Months” (press release (8-K Exhibit 99.1)).",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm",
+   "guided_window": "",
+   "note": "readout mine 2026-12-02, red-teamed against the company's release"
   }
  ]
 }

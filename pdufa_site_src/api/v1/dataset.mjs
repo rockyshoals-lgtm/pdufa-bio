@@ -25550,15 +25550,15 @@ export default [
   "id": "readout_argx_2026-12-31",
   "t": "ARGX",
   "company": "argenx SE",
-  "d": "2026-12-31",
-  "dp": "month",
+  "d": "2026-12-02",
+  "dp": "day",
   "name": "Empasiprubart Phase 3 EMPASSION Phase 3 topline",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html",
+  "ua": "2026-12-02T09:00:01Z",
   "_d": {
    "nct_id": null,
    "indication": "Multifocal motor neuropathy",
@@ -25579,11 +25579,17 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-10-22)"
+    },
+    {
+     "date": "2026-12-02",
+     "changed": "2026-12-02",
+     "why": "The company's release of 2026-12-02 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Multifocal motor neuropathy"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as Multifocal motor neuropathy",
+   "review": "argenx reported this readout on 2026-12-02: “argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html"
+  }
  },
  {
   "id": "readout_argx_2027-12-31",
@@ -48807,6 +48813,41 @@ export default [
    ],
    "review": "Can-Fite BioPharma reported this readout on 2026-10-26: “Can-Fite Presents Final Positive Data from Phase IIa Pancreatic Cancer Study of Namodenoson at ESMO 2026” (press release).",
    "reported_source_url": "https://ir.canfite.com/news-events/press-releases/detail/1128/can-fite-presents-final-positive-data-from-phase-iia"
+  }
+ },
+ {
+  "id": "readout_smmt_2026-11-30",
+  "t": "SMMT",
+  "company": "Summit Therapeutics Inc.",
+  "d": "2026-11-30",
+  "dp": "day",
+  "name": "ivonescimab Phase 3 HARMONi-3 (squamous cohort) PFS results",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm",
+  "ua": "2026-12-02T09:00:01Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "First-line metastatic squamous non-small cell lung cancer (NSCLC), irrespective of PD-L1 expression; ivonescimab + chemotherapy vs pembrolizumab + chemotherapy",
+   "market_cap_usd": null,
+   "program": "ivonescimab",
+   "trial": "HARMONi-3 Phase 3 (squamous cohort)",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm",
+   "readout_described": "PFS results",
+   "reported_quote": "In the primary PFS analysis of the HARMONi-3 squamous cohort, ivonescimab plus chemotherapy demonstrated a statistically significant and clinically meaningful improvement in PFS compared to pembrolizumab plus chemotherapy.",
+   "date_quote": "Miami, Florida, November 30, 2026",
+   "red_team": "2026-12-02: release re-opened by an independent red-team pass; headline, result quote and date checked. Opened the 8-K Exhibit 99.1 (dateline Miami, Florida, November 30, 2026). Headline matches the release's main title word for word (with '&'; the release runs straight into subheads starting 'Global Phase III HARMONi-3 Study...'), and the quote is one body sentence checked word for word; ticker…",
+   "date_history": [
+    {
+     "date": "2026-11-30",
+     "note": "created 2026-12-02 from the company's release of 2026-11-30, which reports this readout"
+    }
+   ],
+   "review": "Summit Therapeutics reported this readout on 2026-11-30: “Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC, Reducing Risk of Disease Progression or Death by 30% & Improving Median PFS by 4.0 Months” (press release (8-K Exhibit 99.1)).",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm"
   }
  }
 ];
