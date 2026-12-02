@@ -1,8 +1,8 @@
 {
- "built": "2026-12-02T08:42:01+00:00",
- "data_built_at": "2026-12-02T08:42:01+00:00",
- "commit": "eb6c866db",
- "commit_at_build": "eb6c866db",
+ "built": "2026-12-02T09:27:51+00:00",
+ "data_built_at": "2026-12-02T09:27:51+00:00",
+ "commit": "0e009a46a",
+ "commit_at_build": "0e009a46a",
  "as_of_eastern": "2026-12-02",
  "next_date": "2026-11-22",
  "next_ticker": "SVRA",
@@ -202,14 +202,14 @@
  "held_since": "2026-11-27T06:08:08Z",
  "held_leads": [
   {
-   "row_id": "drug:abs-201-headline",
-   "source": "drug_pages",
-   "first_seen": "2026-12-01T05:09:32Z"
-  },
-  {
    "row_id": "drug:ziftomenib-clinical",
    "source": "drug_pages",
    "first_seen": "2026-12-02T08:06:06Z"
+  },
+  {
+   "row_id": "drug:abs-201-headline",
+   "source": "drug_pages",
+   "first_seen": "2026-12-01T05:09:32Z"
   },
   {
    "row_id": "drug:abs-201-headline",
@@ -227,7 +227,7 @@
    "first_seen": "2026-12-01T05:09:32Z"
   },
   {
-   "row_id": "drug:escmid-global",
+   "row_id": "drug:ov329-global",
    "source": "drug_pages",
    "first_seen": "2026-12-01T05:09:32Z"
   },
@@ -237,7 +237,12 @@
    "first_seen": "2026-12-01T05:09:32Z"
   },
   {
-   "row_id": "drug:ov329-global",
+   "row_id": "drug:escmid-global",
+   "source": "drug_pages",
+   "first_seen": "2026-12-01T05:09:32Z"
+  },
+  {
+   "row_id": "drug:abs-201-headline",
    "source": "drug_pages",
    "first_seen": "2026-12-01T05:09:32Z"
   },
@@ -248,11 +253,6 @@
   },
   {
    "row_id": "drug:sonesitatug-vedotin",
-   "source": "drug_pages",
-   "first_seen": "2026-12-01T05:09:32Z"
-  },
-  {
-   "row_id": "drug:abs-201-headline",
    "source": "drug_pages",
    "first_seen": "2026-12-01T05:09:32Z"
   },
