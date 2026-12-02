@@ -45746,5 +45746,1259 @@ export default [
     }
    ]
   }
+ },
+ {
+  "id": "readout_adct_2026-12-12",
+  "t": "ADCT",
+  "company": "ADC Therapeutics SA",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "ZYNLONTA (loncastuximab tesirine) Phase 2 FIL Column (Fondazione Italiana Linfomi)…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "BTKi-exposed relapsed/refractory mantle cell lymphoma",
+   "market_cap_usd": null,
+   "program": "ZYNLONTA (loncastuximab tesirine)",
+   "trial": "FIL Column (Phase 2, Fondazione Italiana Linfomi)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Saturday, December 12, 2026, 2:45-3:00 PM CT (ASH oral)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Loncastuximab Tesirine Consolidation After Short-Course R-BAC Induction in BTKi-Exposed R/R Mantle Cell Lymphoma: Primary Endpoint Analysis from the Phase II Column Trial from Fondazione Italiana Linfomi (FIL)",
+   "source_url": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Primary endpoint analysis, ASH 2026 oral, Abstract #238",
+   "date_quote": "Saturday, December 12, 2026 ... 2:45 PM - 3:00 PM CT",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. ADC Therapeutics' own PRNewswire release (Nov. 4, 2026) lists #238 as an oral, Saturday, December 12, 2026, 2:45-3:00 PM CT (3:45-4:00 PM ET), title verbatim; Phase II Column trial of loncastuximab (ADC's drug) from the FIL cooperative group, and the release's intro groups it under…",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_adct_2026-12-14-zynlonta-2",
+  "t": "ADCT",
+  "company": "ADC Therapeutics SA",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "ZYNLONTA (loncastuximab tesirine) Phase 2 WM-NET1 (investigator-initiated) results, ASH…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory and high-risk Waldenström macroglobulinemia",
+   "market_cap_usd": null,
+   "program": "ZYNLONTA (loncastuximab tesirine)",
+   "trial": "WM-NET1 (Phase 2, investigator-initiated)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, December 14, 2026, 11:00-11:15 AM CT (ASH oral)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Phase II Trial of Loncastuximab Tesirine (WM-NET1 Trial) in Patients with Relapsed/Refractory and High-Risk Waldenström Macroglobulinemia",
+   "source_url": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Phase 2 results, ASH 2026 oral, Abstract #783",
+   "date_quote": "Monday, December 14, 2026 ... 11:00 - 11:15 AM CT",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same ADC release: #783 oral, Monday, December 14, 2026, 11:00-11:15 AM CT (12:00-12:15 PM ET), title verbatim; Phase II trial of loncastuximab, and the intro calls the r/r WM data investigator-initiated. Existing ADCT Dec 14 rows are LOTIS-5 and the MZL study, a different trial and indication.",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_atnm_2026-12-13-actimaba",
+  "t": "ATNM",
+  "company": "Actinium Pharmaceuticals, Inc.",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "Actimab-A (lintuzumab-Ac225) + CLAG-M Phase 1 Long-term safety/tolerability follow-up,…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/actinium-pharmaceuticals-announces-ash-2026-abstract-highlighting-long-term-results-of-actimab-a-in-combination-with-clag-m-in-relapsed-or-refractory-aml-302928605.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory acute myeloid leukemia",
+   "market_cap_usd": null,
+   "program": "Actimab-A (lintuzumab-Ac225) + CLAG-M",
+   "trial": "Phase 1",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Sunday, December 13, 2026, 6:00-8:00 PM (ASH poster; time…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Long-Term Safety and Tolerability after Intensive Salvage therapy with CLAG-M for Relapsed/Refractory AML",
+   "source_url": "https://www.prnewswire.com/news-releases/actinium-pharmaceuticals-announces-ash-2026-abstract-highlighting-long-term-results-of-actimab-a-in-combination-with-clag-m-in-relapsed-or-refractory-aml-302928605.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Long-term safety/tolerability follow-up, ASH 2026 poster (Poster I session 616)",
+   "date_quote": "Sunday, December 13, 2026 ... 6:00 PM – 8:00 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Actinium's own PRNewswire release (Nov. 4, 2026) prints Sunday, December 13, 2026, 6:00 PM - 8:00 PM with no time zone, poster session 616, no abstract number; it says the abstract presents follow-up from a Phase 1 study of Actimab-A plus CLAG-M (clinical trial data). The day holds under CT or ET;…",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_crbu_2026-12-13",
+  "t": "CRBU",
+  "company": "Caribou Biosciences, Inc.",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "vispa-cel (CB-010, allogeneic anti-CD19 CAR-T), ANTLER Clinical data in…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395356/0/en/caribou-biosciences-announces-presentations-at-the-2026-american-society-of-hematology-ash-annual-meeting.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Large B cell lymphoma relapsed after prior CD19-directed treatment",
+   "market_cap_usd": null,
+   "program": "vispa-cel (CB-010, allogeneic anti-CD19 CAR-T)",
+   "trial": "ANTLER",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Sunday, December 13, 2026, 6:00-8:00 pm CST (ASH poster)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Vispa-cel, an off-the-shelf CAR-T cell therapy, in patients with large B cell lymphoma who relapsed after prior CD19-directed treatment (ANTLER trial)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395356/0/en/caribou-biosciences-announces-presentations-at-the-2026-american-society-of-hematology-ash-annual-meeting.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Clinical data in post-CD19-therapy LBCL, ASH 2026 poster #3681",
+   "date_quote": "Sunday, December 13, 2026, 6:00-8:00 pm CST",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Caribou's own GlobeNewswire release (Nov. 4, 2026) prints publication number 3681, Aggressive Lymphomas Cellular Therapies: Poster II, Sunday, December 13, 2026, 6:00-8:00 pm CST (7:00-9:00 PM ET); title verbatim. It is a separate presentation from the existing Dec 14 ANTLER oral (#1029).",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_gern_2026-12-13",
+  "t": "GERN",
+  "company": "Geron Corporation",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "imetelstat (RYTELO) + azacitidine with or without venetoclax Phase 1/1b IMAGINE data,…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395386/35501/en/geron-corporation-to-present-data-highlighting-clinical-and-biological-activity-of-rytelo-imetelstat-at-ash-2026.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed acute myeloid leukemia",
+   "market_cap_usd": null,
+   "program": "imetelstat (RYTELO) + azacitidine with or without venetoclax",
+   "trial": "IMAGINE (Phase 1/1b)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Dec. 13, 2026, 6:00-8:00 PM ET (ASH poster)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Phase 1/1b trial of imetelstat and azacitidine with or without venetoclax in relapsed acute myeloid leukemia (IMAGINE trial)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395386/35501/en/geron-corporation-to-present-data-highlighting-clinical-and-biological-activity-of-rytelo-imetelstat-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Phase 1/1b data, ASH 2026 poster, Abstract #3402",
+   "date_quote": "Dec. 13, 2026; 6:00pm – 8:00pm ET",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Geron's own GlobeNewswire release (Nov. 4, 2026) prints #3402 as 'Dec. 13, 2026; 6:00pm - 8:00pm ET' (zone printed as ET; ASH posters run in local CT, so the label may be a mislabel, but the day is Dec 13 under either zone); title verbatim. The existing GERN row is IMproveMF on Dec 12.",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_gild_2026-12-14",
+  "t": "GILD",
+  "company": "Gilead Sciences, Inc.",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "Yescarta (axicabtagene ciloleucel) Phase 2 GELTAMO LATE-R Second interim analysis, ASH…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Late-relapsed aggressive large B-cell lymphoma (second line)",
+   "market_cap_usd": null,
+   "program": "Yescarta (axicabtagene ciloleucel)",
+   "trial": "GELTAMO LATE-R (Phase 2)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, December 14, 2026, 5:30-5:45 PM CT (ASH oral)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Axicabtagene Ciloleucel as Second-line Treatment for Late-relapsed Aggressive Large B-cell Lymphoma: Second Interim Analysis of the GELTAMO LATE-R Phase II Trial",
+   "source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "Second interim analysis, ASH 2026 oral #1031",
+   "date_quote": "Monday, December 14 | 5:30 – 5:45 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Gilead's own page (gilead.com, dated November 4, 2026; Business Wire copy prints no date) lists #1031 as an oral, Monday, December 14, 5:30-5:45 PM, with 'Dates and times are listed in CT' (6:30-6:45 PM ET); title verbatim. It is a clinical trial, not real-world: 'Phase 2, single-arm, open-label…",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_gild_2026-12-13",
+  "t": "GILD",
+  "company": "Gilead Sciences, Inc.",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "Axi-Cel-2 (double-dose axicabtagene ciloleucel) Phase 1b ENCORE-1 results, ASH 2026 oral…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "High-risk relapsed or refractory large B-cell lymphoma (second line)",
+   "market_cap_usd": null,
+   "program": "Axi-Cel-2 (double-dose axicabtagene ciloleucel)",
+   "trial": "ENCORE-1 (Phase 1b)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Sunday, December 13, 2026, 4:30-4:45 PM CT (ASH oral)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Double-dose Axicabtagene Ciloleucel (Axi-Cel-2) as Second-line Therapy for High-risk Relapsed or Refractory Large B-cell Lymphoma: Results from the Phase 1b ENCORE-1 Trial",
+   "source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "Phase 1b results, ASH 2026 oral #703",
+   "date_quote": "Sunday, December 13 | 4:30 – 4:45 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Gilead release (Nov. 4, 2026; times in CT): #703 oral, Sunday, December 13, 4:30-4:45 PM CT (5:30-5:45 PM ET); title verbatim; Phase 1b ENCORE-1 trial of double-dose axi-cel, Kite's product. No GILD row on this day.",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_gild_2026-12-14-kite753",
+  "t": "GILD",
+  "company": "Gilead Sciences, Inc.",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "KITE-753 Phase 1 PALISADES-1 (multicenter) Updated Phase 1 results, ASH 2026 poster #5944",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory B-cell lymphoma",
+   "market_cap_usd": null,
+   "program": "KITE-753",
+   "trial": "PALISADES-1 (Phase 1, multicenter)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, December 14, 2026, 6:00-8:00 PM CT (ASH poster)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Response Durability and Early Immune Cell Recovery: Updated Results from the Phase 1 Multicenter PALISADES-1 Study of KITE-753 in Relapsed/Refractory B-cell Lymphoma",
+   "source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated Phase 1 results, ASH 2026 poster #5944",
+   "date_quote": "Monday, December 14 | 6:00 – 8:00 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Gilead release (Nov. 4, 2026; times in CT): #5944 poster, Monday, December 14, 6:00-8:00 PM CT (7:00-9:00 PM ET); title verbatim; PALISADES-1 Phase 1 study; the release's 'About KITE-753' section describes it as Kite's investigational autologous bicistronic CAR T-cell therapy.",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_gild_2026-12-12-yescarta",
+  "t": "GILD",
+  "company": "Gilead Sciences, Inc.",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "Yescarta (axicabtagene ciloleucel) Phase 2 ZUMA-12 5-year follow-up, ASH 2026 poster #1912",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "First-line high-risk large B-cell lymphoma",
+   "market_cap_usd": null,
+   "program": "Yescarta (axicabtagene ciloleucel)",
+   "trial": "ZUMA-12 (Phase 2)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Saturday, December 12, 2026, 5:30-7:30 PM CT (ASH poster)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "5-year Follow-up of the Phase 2 ZUMA-12 Study of Axicabtagene Ciloleucel (Axi-cel) as First-line Therapy in Patients (Pts) with High-risk Large B-cell Lymphoma (LBCL)",
+   "source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "5-year follow-up, ASH 2026 poster #1912",
+   "date_quote": "Saturday, December 12 | 5:30 – 7:30 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Gilead release (Nov. 4, 2026; times in CT): #1912 poster, Saturday, December 12, 5:30-7:30 PM CT (6:30-8:30 PM ET); title verbatim; Phase 2 ZUMA-12 of Yescarta (Kite). Existing GILD Dec 12 rows are anito-cel, a different program.",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_gmab_2026-12-12-epcoritama",
+  "t": "GMAB",
+  "company": "Genmab A/S",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "epcoritamab alone or with lenalidomide and rituximab, EpLCART (investigator-led) Interim…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Large B-cell lymphoma, early post-CAR-T, ctDNA-detected high relapse risk",
+   "market_cap_usd": null,
+   "program": "epcoritamab alone or with lenalidomide and rituximab",
+   "trial": "EpLCART (investigator-led)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "December 12, 2026, 9:30-9:45 AM presentation (session…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "ctDNA-directed intervention with epcoritamab alone or in combination with lenalidomide and rituximab is feasible in the early post-CAR-T population at high risk of relapse: Interim results from EpLCART",
+   "source_url": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+   "source": "company guidance (company release)",
+   "readout_described": "Interim results, ASH 2026 oral, Abstract 79",
+   "date_quote": "December 12, 9:30-11:00 AM (Presentation: 9:30-9:45 AM)",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Genmab's own IR copy (ir.genmab.com, November 4, 2026): Abstract 79* (asterisk = investigator-led trial), oral, December 12, 9:30-11:00 AM, presentation 9:30-9:45 AM, no zone printed (CT assumed: 10:30-10:45 AM ET); title verbatim; the EpLCART interventional trial, not real-world or design-only.",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_gmab_2026-12-12-rituximab",
+  "t": "GMAB",
+  "company": "Genmab A/S",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "rituximab + epcoritamab Phase 2 investigator-led results, ASH 2026 oral, Abstract 166",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "First-line high tumor burden follicular lymphoma",
+   "market_cap_usd": null,
+   "program": "rituximab + epcoritamab",
+   "trial": "investigator-led Phase 2",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "December 12, 2026, 12:45-1:00 PM presentation (session…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "A phase II trial of rituximab and epcoritamab as first-line therapy for patients with high tumor burden follicular lymphoma: Results from initial and expansion cohorts",
+   "source_url": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+   "source": "company guidance (company release)",
+   "readout_described": "Phase 2 results, ASH 2026 oral, Abstract 166",
+   "date_quote": "December 12, 12:00-1:30 PM (Presentation: 12:45-1:00 PM)",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Genmab IR release (Nov. 4, 2026): Abstract 166*, oral, December 12, 12:00-1:30 PM, presentation 12:45-1:00 PM, no zone printed; title verbatim; an investigator-led phase II trial of rituximab plus epcoritamab in first-line high tumor burden FL (the release names it by title only).",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_gmab_2026-12-12-epcoritama-2",
+  "t": "GMAB",
+  "company": "Genmab A/S",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "epcoritamab + lenalidomide Phase 2 investigator-initiated results, ASH 2026 oral,…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Treatment-naive follicular lymphoma",
+   "market_cap_usd": null,
+   "program": "epcoritamab + lenalidomide",
+   "trial": "investigator-initiated Phase 2",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "December 12, 2026, 1:00-1:15 PM presentation (session…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Phase II investigator-initiated trial of epcoritamab-lenalidomide in treatment naïve follicular lymphoma",
+   "source_url": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+   "source": "company guidance (company release)",
+   "readout_described": "Phase 2 results, ASH 2026 oral, Abstract 167",
+   "date_quote": "December 12, 12:00-1:30 PM (Presentation: 1:00-1:15 PM)",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Genmab IR release (Nov. 4, 2026): Abstract 167*, oral, December 12, 12:00-1:30 PM, presentation 1:00-1:15 PM, no zone printed; title verbatim; a Phase II investigator-initiated trial of epcoritamab-lenalidomide (named by title only).",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_gmab_2026-12-12-epcoritama-3",
+  "t": "GMAB",
+  "company": "Genmab A/S",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "epcoritamab + R-ICE, EPCORE NHL-2 Updated results, ASH 2026 poster, Abstract 1932",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory diffuse large B-cell lymphoma",
+   "market_cap_usd": null,
+   "program": "epcoritamab + R-ICE",
+   "trial": "EPCORE NHL-2",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "December 12, 2026, 5:30-7:30 PM (ASH poster; time zone not…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Efficacy and safety of epcoritamab + R-ICE in relapsed/refractory diffuse large B-cell lymphoma (R/R DLBCL): Updated results from EPCORE NHL-2",
+   "source_url": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated results, ASH 2026 poster, Abstract 1932",
+   "date_quote": "December 12, 5:30-7:30 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Genmab IR release (Nov. 4, 2026): Abstract 1932, poster, December 12, 5:30-7:30 PM, no zone printed; title verbatim; updated clinical results from EPCORE NHL-2. The existing GMAB Dec 12 row is EPCORE CLL-1.",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_gmab_2026-12-12-epcoritama-4",
+  "t": "GMAB",
+  "company": "Genmab A/S",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "epcoritamab + gemcitabine, dexamethasone and cisplatin (Epco-GDP) Phase 2 multicenter…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory large B-cell lymphoma eligible for ASCT or CAR T-cell therapy",
+   "market_cap_usd": null,
+   "program": "epcoritamab + gemcitabine, dexamethasone and cisplatin (Epco-GDP)",
+   "trial": "multicenter investigator-initiated Phase 2",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "December 12, 2026, 5:30-7:30 PM (ASH poster; time zone not…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Epcoritamab plus gemcitabine, dexamethasone, and cisplatin (Epco-GDP) demonstrates high complete response rates in relapsed/refractory large B-cell lymphoma eligible for autologous stem cell transplantation or CAR T-cell therapy: Results from a multicenter phase II investigator initiated trial",
+   "source_url": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+   "source": "company guidance (company release)",
+   "readout_described": "Phase 2 results, ASH 2026 poster, Abstract 1933",
+   "date_quote": "December 12, 5:30-7:30 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Genmab IR release (Nov. 4, 2026): Abstract 1933*, poster, December 12, 5:30-7:30 PM, no zone printed; title verbatim; a multicenter phase II investigator-initiated trial of Epco-GDP (named by title only).",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_gmab_2026-12-13-epcoritama",
+  "t": "GMAB",
+  "company": "Genmab A/S",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "epcoritamab + lenalidomide and rituximab (E+R2) Phase 3 EPCORE FL-1 Updated subgroup…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed or refractory follicular lymphoma",
+   "market_cap_usd": null,
+   "program": "epcoritamab + lenalidomide and rituximab (E+R2)",
+   "trial": "EPCORE FL-1 (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "December 13, 2026, 6:00-8:00 PM (ASH poster; time zone not…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Epcoritamab plus lenalidomide and rituximab (E+R2) shows a consistent safety profile and efficacy benefit over R2 in patients with relapsed or refractory follicular lymphoma (R/R FL): Updated subgroup analyses from the randomized phase 3 EPCORE FL-1 trial",
+   "source_url": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated subgroup analyses, ASH 2026 poster, Abstract 3550",
+   "date_quote": "December 13, 6:00-8:00 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Genmab IR release (Nov. 4, 2026): Abstract 3550, poster, December 13, 6:00-8:00 PM, no zone printed; title verbatim; updated subgroup analyses of the randomized phase 3 EPCORE FL-1 trial (clinical trial data). The existing GMAB Dec 13 row is EPCORE NHL-5.",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_kura_2026-12-14",
+  "t": "KURA",
+  "company": "Kura Oncology, Inc.",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "ziftomenib (KOMZIFTI) Clinical activity in MEIS1-associated subtypes, ASH 2026 poster…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395401/35186/en/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-inhibitor-clinical-data-at-ash-2026.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "R/R AML without NPM1 mutation or KMT2A rearrangement, MEIS1-associated genomic subtypes",
+   "market_cap_usd": null,
+   "program": "ziftomenib (KOMZIFTI)",
+   "trial": "",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "December 14, 6:00-8:00 p.m. CST (ASH poster, Session 617,…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Clinical activity of ziftomenib extends beyond NPM1-mutated and KMT2A-rearranged acute myeloid leukemia (AML) into MEIS1-associated genomic subtypes",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395401/35186/en/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-inhibitor-clinical-data-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Clinical activity in MEIS1-associated subtypes, ASH 2026 poster #5190",
+   "date_quote": "December 14 6:00-8:00 p.m. CST",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Kura/Kyowa Kirin release (GlobeNewswire, Nov 4 2026) read: title and 'December 14 / 6:00-8:00 p.m. CST' (Poster #5190, Session 617, Hall F) verbatim. The #5190 table row names no trial, and the KOMET-001 body paragraph cites no poster number, so the link to KOMET-001 is topic-only; trial set to…",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_sndx_2026-12-13-revumenib",
+  "t": "SNDX",
+  "company": "Syndax Pharmaceuticals Inc",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "revumenib (Revuforj) + intensive chemotherapy Phase 1/2 SNDX-5613-0708 Updated phase 1/2…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Newly diagnosed AML with NPM1, KMT2A or NUP98 alterations",
+   "market_cap_usd": null,
+   "program": "revumenib (Revuforj) + intensive chemotherapy",
+   "trial": "SNDX-5613-0708 (Phase 1/2)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Sunday, December 13th, Session Time 6:00-8:00 PM (all…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Revumenib + intensive chemotherapy for newly diagnosed acute myeloid leukemia harboring genetic alterations in NPM1, KMT2A, or NUP98: updated phase 1/2 and pharmacokinetic results from SNDX-5613-0708",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated phase 1/2 and PK results, ASH 2026 poster, Publication 3406",
+   "date_quote": "Sunday, December 13th / Session Time: 6:00–8:00 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Syndax release (GlobeNewswire, Nov 4 2026) read: title verbatim (names SNDX-5613-0708, 'updated phase 1/2'), Poster, Publication 3406, 'Sunday, December 13th', 'Session Time: 6:00–8:00 PM', list header '(all times in CT):'. Listed under Frontline combinations, not real-world or trial-in-progress;…",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_sndx_2026-12-14-revumenib",
+  "t": "SNDX",
+  "company": "Syndax Pharmaceuticals Inc",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "revumenib (Revuforj) monotherapy Phase 1/2 pivotal Transplant outcomes after revumenib…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "R/R acute leukemia (KMT2Ar, NPM1m, NUP98r) proceeding to HSCT",
+   "market_cap_usd": null,
+   "program": "revumenib (Revuforj) monotherapy",
+   "trial": "pivotal Phase 1/2",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, December 14th, Session Time 2:45-4:15 PM (all…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Revumenib monotherapy enables patients with relapsed/refractory acute leukemia to proceed to hematopoietic stem cell transplant",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Transplant outcomes after revumenib monotherapy, ASH 2026 oral, Publication 905",
+   "date_quote": "Monday, December 14th / Session Time: 2:45–4:15 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Syndax release read: title verbatim, Oral, Publication 905, 'Monday, December 14th', 'Session Time: 2:45–4:15 PM' (CT). Release names no trial for 905; its 'Pre- and post-transplant data' bullet says the data are 'in the pivotal Phase 1/2 trial of revumenib'. Trial set to that wording; unsourced…",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_sndx_2026-12-13-revumenib-2",
+  "t": "SNDX",
+  "company": "Syndax Pharmaceuticals Inc",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "revumenib (Revuforj) post-transplant maintenance Phase 1 multicenter First results, ASH…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "KMT2A-rearranged or NPM1-mutated acute leukemia after allogeneic SCT",
+   "market_cap_usd": null,
+   "program": "revumenib (Revuforj) post-transplant maintenance",
+   "trial": "multicenter Phase 1",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Sunday, December 13th, Session Time 4:30-6:00 PM (all…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "A multicenter phase 1 trial of revumenib as post-transplant maintenance after allogeneic stem cell transplant in patients with KMT2A-rearranged or NPM1-mutated acute leukemia",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "First results, ASH 2026 oral, Publication 715",
+   "date_quote": "Sunday, December 13th / Session Time: 4:30–6:00 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Syndax release read: title verbatim ('A multicenter phase 1 trial of revumenib as post-transplant maintenance...'), Oral, Publication 715, 'Sunday, December 13th', 'Session Time: 4:30–6:00 PM' (CT), under 'Pre- and post-transplant data'; 'First results'. 5:30-7:00 PM ET, same day. Not real-world…",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_sndx_2026-12-12-axatilimab",
+  "t": "SNDX",
+  "company": "Syndax Pharmaceuticals Inc",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "axatilimab (Niktimvo), AGAVE-201 (subgroup analysis) Subgroup analysis, ASH 2026 poster,…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Chronic graft-versus-host disease (patients without baseline corticosteroids)",
+   "market_cap_usd": null,
+   "program": "axatilimab (Niktimvo)",
+   "trial": "AGAVE-201 (subgroup analysis)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Saturday, December 12th, Session Time 5:30-7:30 PM (all…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Axatilimab demonstrated clinical benefit without baseline corticosteroid use in patients with chronic graft-versus-host-disease: a subgroup analysis of the AGAVE-201 study",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Subgroup analysis, ASH 2026 poster, Publication 2478",
+   "date_quote": "Saturday, December 12th / Session Time: 5:30–7:30 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Syndax release read: title verbatim (including 'graft-versus-host-disease' as printed), Poster, Publication 2478, 'Saturday, December 12th', 'Session Time: 5:30–7:30 PM' (CT). Subgroup analysis of AGAVE-201; distinct from existing readout_sndx_2026-12-15 (Publication 5995). 6:30-8:30 PM ET, same…",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_legn_2026-12-12-ciltacabta",
+  "t": "LEGN",
+  "company": "Legend Biotech Corp",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "ciltacabtagene autoleucel (CARVYKTI) Phase 3 CARTITUDE-4 Tumor burden at infusion vs…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395361/0/en/legend-biotech-to-showcase-carvykti-leadership-and-next-generation-cell-therapy-innovation-at-ash-2026.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory multiple myeloma",
+   "market_cap_usd": null,
+   "program": "ciltacabtagene autoleucel (CARVYKTI)",
+   "trial": "CARTITUDE-4 (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Dec 12, 2026, 5:30-7:30 PM (time zone not printed)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Tumor burden at ciltacabtagene autoleucel (cilta-cel) infusion as a predictor for clinical outcomes in patients (pts) with relapsed/refractory multiple myeloma (RRMM) in CARTITUDE-4",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395361/0/en/legend-biotech-to-showcase-carvykti-leadership-and-next-generation-cell-therapy-innovation-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Tumor burden at infusion vs outcomes, ASH 2026 poster #2272",
+   "date_quote": "Dec 12, 2026 5:30–7:30 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Legend release (GlobeNewswire, Nov 4 2026) read: title verbatim, Poster #2272, session '655. Multiple Myeloma: Cellular Therapies: Poster I', 'Dec 12, 2026', '5:30–7:30 PM', MCCNO Hall F; day Dec 12 confirmed. No time zone printed anywhere for sessions. Release does not call it post hoc; only the…",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_rigl_2026-12-14",
+  "t": "RIGL",
+  "company": "Rigel Pharmaceuticals, Inc.",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "fostamatinib (TAVALISSE), Long-term extension trial (open-label) Hemoglobin responses in…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/rigel-announces-oral-presentation-of-phase-1b-data-for-r289-in-patients-with-lower-risk-mds-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition-302929341.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Warm autoimmune hemolytic anemia",
+   "market_cap_usd": null,
+   "program": "fostamatinib (TAVALISSE)",
+   "trial": "Long-term extension trial (open-label)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, December 14, 2026, 6:00pm-8:00pm (CT)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Hemoglobin Responses With Fostamatinib in a Long-Term Extension Trial in Warm Autoimmune Hemolytic Anemia",
+   "source_url": "https://www.prnewswire.com/news-releases/rigel-announces-oral-presentation-of-phase-1b-data-for-r289-in-patients-with-lower-risk-mds-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition-302929341.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Hemoglobin responses in long-term extension, ASH 2026 poster #4619",
+   "date_quote": "Monday, December 14, 2026 6:00pm – 8:00pm",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Rigel ASH release (PR Newswire, Nov 4 2026) read: title verbatim, Poster #4619, session '101. Red Cells and Erythropoiesis, Excluding Iron: Poster III', 'Monday, December 14, 2026 6:00pm–8:00pm', column header 'Session Date / Time (CT)', presenter David J. Kuter. Release describes an open-label…",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_rigl_2026-12-10-vepdegestr",
+  "t": "RIGL",
+  "company": "Rigel Pharmaceuticals, Inc.",
+  "d": "2026-12-10",
+  "dp": "day",
+  "name": "vepdegestrant (VEPPANU) + palbociclib Phase 1b combination cohort Final safety and…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "ER+/HER2- metastatic, recurrent or locally advanced unresectable breast cancer",
+   "market_cap_usd": null,
+   "program": "vepdegestrant (VEPPANU) + palbociclib",
+   "trial": "Phase 1b combination cohort",
+   "guided_precision": "day",
+   "guided_window": "2026-12-10",
+   "guided_label": "Thursday, December 10, 2026, 5:00 PM - 6:30 PM (CT)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-24",
+   "guidance_text": "Vepdegestrant, a PROteolysis TArgeting Chimera (PROTAC) ER degrader, plus palbociclib in ER+/HER2− metastatic, recurrent, or locally advanced unresectable breast cancer: final safety and efficacy results from a phase 1b cohort",
+   "source_url": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Final safety and efficacy results, SABCS 2026 poster P4-14-10",
+   "date_quote": "Thursday, December 10, 2026, 5:00 PM - 6:30 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Rigel SABCS release (PR Newswire, Nov 24 2026) read: title, 'Thursday, December 10, 2026, 5:00 PM - 6:30 PM' and header '(CT)' verbatim; P4-14-10, lead author Erika P. Hamilton. Rigel's own release of 2026-05-12 (rigel.com, 'Rigel Enters Exclusive Global Licensing Agreement for VEPPANU…",
+   "date_history": [
+    {
+     "date": "2026-12-10",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-24)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_rigl_2026-12-11",
+  "t": "RIGL",
+  "company": "Rigel Pharmaceuticals, Inc.",
+  "d": "2026-12-11",
+  "dp": "day",
+  "name": "vepdegestrant (VEPPANU) Phase 3 VERITAC-2 (exploratory ctDNA analysis) Baseline ctDNA…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "ER+/HER2- advanced breast cancer (vs fulvestrant)",
+   "market_cap_usd": null,
+   "program": "vepdegestrant (VEPPANU)",
+   "trial": "VERITAC-2 (Phase 3, exploratory ctDNA analysis)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-11",
+   "guided_label": "Friday, December 11, 2026, 12:30 PM - 2:00 PM (CT)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-24",
+   "guidance_text": "Baseline ctDNA biomarkers associated with PFS benefit from vepdegestrant, a PROteolysis TArgeting Chimera estrogen receptor (ER) degrader vs fulvestrant in ER+/HER2− advanced breast cancer: exploratory analysis from the phase III VERITAC-2 study",
+   "source_url": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Baseline ctDNA biomarkers and PFS benefit, SABCS 2026 poster P5-10-19",
+   "date_quote": "Friday, December 11, 2026, 12:30 PM - 2:00 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Rigel SABCS release read: title verbatim, 'Friday, December 11, 2026, 12:30 PM - 2:00 PM' (CT header), P5-10-19, lead author Seth A. Wander; exploratory VERITAC-2 analysis. Rigel's own release of 2026-05-12 (rigel.com, 'Rigel Enters Exclusive Global Licensing Agreement for VEPPANU…",
+   "date_history": [
+    {
+     "date": "2026-12-11",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-24)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_nvs_2026-12-09-ribociclib",
+  "t": "NVS",
+  "company": "Novartis Ag",
+  "d": "2026-12-09",
+  "dp": "day",
+  "name": "ribociclib (Kisqali) + NSAI Phase 3 NATALEE Six-year efficacy by nodal status, SABCS…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "HR+/HER2- early breast cancer",
+   "market_cap_usd": null,
+   "program": "ribociclib (Kisqali) + NSAI",
+   "trial": "NATALEE (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-09",
+   "guided_label": "December 9, 12:30-2:00 pm CT",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-18",
+   "guidance_text": "Six-year efficacy outcomes by nodal status from the NATALEE trial of ribociclib (RIB) + nonsteroidal aromatase inhibitor (NSAI) in patients (pts) with HR+/HER2− early breast cancer (EBC)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Six-year efficacy by nodal status, SABCS 2026 late-breaking poster P1-15-27",
+   "date_quote": "December 9, 12:30 – 2:00 pm CT",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Novartis release (GlobeNewswire copy, dateline 'Basel, November 18, 2026') read: title verbatim, 'Late-breaking Poster' P1-15-27, 'December 9, 12:30 – 2:00 pm CT'. 1:30-3:00 PM ET, same day.",
+   "date_history": [
+    {
+     "date": "2026-12-09",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_nvs_2026-12-08",
+  "t": "NVS",
+  "company": "Novartis Ag",
+  "d": "2026-12-08",
+  "dp": "day",
+  "name": "ribociclib (Kisqali) + NSAI Phase 3 NATALEE (biomarker analysis) IHC biomarker…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "HR+/HER2- early breast cancer",
+   "market_cap_usd": null,
+   "program": "ribociclib (Kisqali) + NSAI",
+   "trial": "NATALEE (Phase 3, biomarker analysis)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-08",
+   "guided_label": "December 8, 5:30-6:30 pm CT",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-18",
+   "guidance_text": "Prognostic and predictive value of key immunohistochemistry (IHC) protein biomarker expression levels in the NATALEE trial of adjuvant ribociclib (RIB) and nonsteroidal aromatase inhibitor (NSAI) in hormone receptor-positive/human epidermal growth factor receptor 2− early breast cancer (HR+/HER2− EBC)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "source": "company guidance (company release)",
+   "readout_described": "IHC biomarker prognostic/predictive analysis, SABCS 2026 rapid fire mini oral RF2-2",
+   "date_quote": "December 8, 5:30 – 6:30 pm CT",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Novartis release read: title verbatim, 'Rapid Fire Mini Oral' RF2-2, 'December 8, 5:30 – 6:30 pm CT'. 6:30-7:30 PM ET, same day.",
+   "date_history": [
+    {
+     "date": "2026-12-08",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_nvs_2026-12-14",
+  "t": "NVS",
+  "company": "Novartis Ag",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "pelabresib (DAK539) monotherapy Phase 2 MANIFEST (Arm 4) Arm 4 results, ASH 2026 oral…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "High-risk essential thrombocythemia after hydroxyurea resistance/intolerance",
+   "market_cap_usd": null,
+   "program": "pelabresib (DAK539) monotherapy",
+   "trial": "MANIFEST (Phase 2, Arm 4)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "December 14, 5:45-7 pm CT",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-18",
+   "guidance_text": "Pelabresib monotherapy in high-risk essential thrombocythemia after hydroxyurea resistance or intolerance: Results from Arm 4 of the open-label, phase 2 MANIFEST study",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Arm 4 results, ASH 2026 oral #1038",
+   "date_quote": "December 14, 5:45 – 7 pm CT",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Novartis release read: title verbatim (Arm 4, open-label phase 2 MANIFEST), Oral abstract 1038, 'December 14, 5:45 – 7 pm CT'. 6:45-8:00 PM ET, same day. Distinct from existing MANIFEST-2 #525 row.",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_nvs_2026-12-14-asciminib",
+  "t": "NVS",
+  "company": "Novartis Ag",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "asciminib (Scemblix), ASC4START Tolerability and patient-reported outcomes, ASH 2026…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Newly diagnosed CML in chronic phase (vs nilotinib)",
+   "market_cap_usd": null,
+   "program": "asciminib (Scemblix)",
+   "trial": "ASC4START",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "December 14, 11:00-11:15 am CT",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-18",
+   "guidance_text": "Sustained superior tolerability and patient-reported benefits with asciminib vs nilotinib in newly diagnosed chronic myeloid leukemia in chronic phase (CML-CP): Results from the ASC4START trial",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Tolerability and patient-reported outcomes, ASH 2026 oral #801",
+   "date_quote": "December 14, 11:00 – 11:15 am CT",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Novartis release read: title verbatim, Oral abstract 801, 'December 14, 11:00 – 11:15 am CT' (12:00-12:15 PM ET). The release names 'ASC4START trial' but prints no phase; 'Phase 3b' came from general knowledge and is removed.",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_nvs_2026-12-14-asciminib-2",
+  "t": "NVS",
+  "company": "Novartis Ag",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "asciminib (Scemblix) Phase 2 ASC2ESCALATE (Week 96 interim) Week 96 interim, first-line…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "CML in chronic phase, first-line cohort",
+   "market_cap_usd": null,
+   "program": "asciminib (Scemblix)",
+   "trial": "ASC2ESCALATE (Phase 2, Week 96 interim)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "December 14, 6:00-8:00 pm CT",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-18",
+   "guidance_text": "Week 96 interim analysis (IA) of efficacy and safety in the Phase 2 ASC2ESCALATE trial: Asciminib (ASC) in the first-line (1L) cohort of patients (pts) with chronic myeloid leukemia in chronic phase (CML-CP)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Week 96 interim, first-line cohort, ASH 2026 poster #5507",
+   "date_quote": "December 14, 6:00 – 8:00 pm CT",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Novartis release read: title verbatim (Phase 2 ASC2ESCALATE, first-line cohort), Poster abstract 5507, 'December 14, 6:00 – 8:00 pm CT'. 7:00-9:00 PM ET, same day.",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_nvs_2026-12-12",
+  "t": "NVS",
+  "company": "Novartis Ag",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "asciminib (Scemblix) Phase 2 ASC2ESCALATE (Week 96 interim) Week 96 interim, post-1…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "CML in chronic phase after 1 prior TKI",
+   "market_cap_usd": null,
+   "program": "asciminib (Scemblix)",
+   "trial": "ASC2ESCALATE (Phase 2, Week 96 interim)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "December 12, 5:30-7:30 pm CT",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-18",
+   "guidance_text": "Week 96 interim analysis (IA) of efficacy and safety results in the Phase 2 ASC2ESCALATE trial: Asciminib (ASC) in patients (pts) with chronic myeloid leukemia in chronic phase (CML-CP) after 1 prior tyrosine kinase inhibitor (TKI)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Week 96 interim, post-1 prior TKI cohort, ASH 2026 poster #1987",
+   "date_quote": "December 12, 5:30 – 7:30 pm CT",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Novartis release read: title verbatim (Phase 2 ASC2ESCALATE, after 1 prior TKI), Poster abstract 1987, 'December 12, 5:30 – 7:30 pm CT'. 6:30-8:30 PM ET, same day.",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_nvs_2026-12-12-rapcabtage",
+  "t": "NVS",
+  "company": "Novartis Ag",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "rapcabtagene autoleucel (YTB323) Phase 2 1-year follow-up, ASH 2026 poster #1922",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "First-line high-risk large B-cell lymphoma",
+   "market_cap_usd": null,
+   "program": "rapcabtagene autoleucel (YTB323)",
+   "trial": "Phase 2",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "December 12, 5:30-7:30 pm CT",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-18",
+   "guidance_text": "Rapcabtagene autoleucel (YTB323) phase 2 trial in patients (pts) with first-line high-risk large B-cell lymphoma (1L HR LBCL): 1 year follow-up",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "source": "company guidance (company release)",
+   "readout_described": "1-year follow-up, ASH 2026 poster #1922",
+   "date_quote": "December 12, 5:30 – 7:30 pm CT",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Novartis release read: title verbatim, Poster abstract 1922, 'December 12, 5:30 – 7:30 pm CT'; release gives no trial name beyond 'phase 2 trial'. 6:30-8:30 PM ET, same day.",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_nvs_2026-12-13-rapcabtage",
+  "t": "NVS",
+  "company": "Novartis Ag",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "rapcabtagene autoleucel (YTB323) Phase 2 clinical update, ASH 2026 poster #3690",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Third-line or later diffuse large B-cell lymphoma",
+   "market_cap_usd": null,
+   "program": "rapcabtagene autoleucel (YTB323)",
+   "trial": "Phase 2",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "December 13, 6:00-8:00 pm CT",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-18",
+   "guidance_text": "Rapcabtagene autoleucel (YTB323) in third-line or later diffuse large B-cell lymphoma (DLBCL): Phase 2 clinical update",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Phase 2 clinical update, ASH 2026 poster #3690",
+   "date_quote": "December 13, 6:00 – 8:00 pm CT",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Novartis release read: title verbatim, Poster abstract 3690, 'December 13, 6:00 – 8:00 pm CT'; no trial name beyond 'Phase 2 clinical update'. 7:00-9:00 PM ET, same day.",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_nvs_2026-12-13-iptacopan",
+  "t": "NVS",
+  "company": "Novartis Ag",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "iptacopan (Fabhalta) Phase 3b APPULSE-PNH 18-month follow-up, ASH 2026 poster #3167",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+  "ua": "2026-12-02T06:47:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Paroxysmal nocturnal hemoglobinuria",
+   "market_cap_usd": null,
+   "program": "iptacopan (Fabhalta)",
+   "trial": "APPULSE-PNH (Phase 3b)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "December 13, 6:00-8:00 pm ET (as printed)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-18",
+   "guidance_text": "Iptacopan demonstrates sustained hemolysis control in patients with paroxysmal nocturnal hemoglobinuria (PNH): 18-month follow-up in the APPULSE-PNH phase 3b trial",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "source": "company guidance (company release)",
+   "readout_described": "18-month follow-up, ASH 2026 poster #3167",
+   "date_quote": "December 13, 6:00 – 8:00 pm ET",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Novartis release read: title verbatim (APPULSE-PNH phase 3b), Poster abstract 3167, 'December 13, 6:00 – 8:00 pm ET'. The release prints ET only for the two iptacopan posters (3167, 3175); every other ASH and SABCS entry prints CT. Taken as printed, 6:00-8:00 PM ET; if it is a CT misprint it is…",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
+    }
+   ]
+  }
  }
 ];
