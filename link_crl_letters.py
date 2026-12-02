@@ -295,6 +295,15 @@ def main():
                     "decision_source": f"FDA Complete Response Letter, {app}, dated {pretty(letter_iso)} (openFDA transparency/crl)",
                     "decision_source_url": url}
             if any(d_.get(k) != v for k, v in want.items()):
+                # 2026-12-02 (CRL round 6): LNTH-2026-06-26's row cited Lantheus's release as its decision source;
+                # the letter replaced it, and the page's "Announcement June 26" then named the FDA letter as the
+                # announcer. The FDA's letter is the action's record, not the company's announcement, so a company
+                # source already on the row is kept as the announcement.
+                prev, prev_url = d_.get("decision_source"), d_.get("decision_source_url")
+                if prev and "open.fda.gov" not in str(prev_url or "") and not d_.get("announcement"):
+                    d_["announcement"], d_["announcement_url"] = prev, prev_url
+                d_.setdefault("fda_action_record", f"FDA Complete Response Letter, {app}")
+                d_.setdefault("fda_action_source_url", url)
                 d_.update(want)
                 if action != dcd:
                     d_["decision_date_note"] = (f"{dcd} is the company's announcement date; the FDA's letter "
