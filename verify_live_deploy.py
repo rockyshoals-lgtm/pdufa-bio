@@ -33,6 +33,31 @@ PAGES = ["/calendar", "/fda-this-month", "/api/v1/events?limit=5",
 EASTERN = ZoneInfo("America/New_York")
 
 
+def stable_digest(path, body):
+    """md5 of the body without the fields a function writes per request.
+
+    2026-10-17: /build-info.json carries served_at (api/build-info.mjs), so any edge MISS returned a new body.
+    2026-12-02: /api/v1/* JSON carries meta.request_id, a fresh random id per request (api/v1/_lib.mjs). Run 669
+    (2026-12-01 13:33Z) failed "BODY CHANGED on the last pass" on /api/v1/events?limit=5: passes 1 and 3 were edge
+    MISSes, so each got a new request_id, though the data, as_of and data_built_at were the same build. Only these
+    per-request fields are dropped; every other byte still has to hold across passes."""
+    bare = path.split("?")[0]
+    drop_top = ("served_at",) if bare.endswith("build-info.json") else ()
+    drop_meta = ("request_id",) if bare.startswith("/api/") else ()
+    if not (drop_top or drop_meta):
+        return hashlib.md5(body).hexdigest()
+    try:
+        j = json.loads(body)
+    except Exception:  # noqa: BLE001  (CSV or non-JSON: compare the raw bytes)
+        return hashlib.md5(body).hexdigest()
+    if isinstance(j, dict):
+        for k in drop_top:
+            j.pop(k, None)
+        if isinstance(j.get("meta"), dict):
+            for k in drop_meta:
+                j["meta"].pop(k, None)
+    return hashlib.md5(json.dumps(j, sort_keys=True).encode()).hexdigest()
+
 def fetch(path):
     req = urllib.request.Request(BASE + path, headers={
         "Cache-Control": "no-cache", "Pragma": "no-cache",
@@ -163,14 +188,7 @@ def main():
             # any edge cache MISS returns a new body. Run 39043463353 failed "body differs from pass 1" on a
             # deploy that was correct (commit and built identical on all three passes). Stability is asserted
             # on the body without its per-request field; every other field must still match.
-            stable = md5
-            if path.split("?")[0].endswith("build-info.json"):
-                try:
-                    _j = json.loads(body)
-                    _j.pop("served_at", None)
-                    stable = hashlib.md5(json.dumps(_j, sort_keys=True).encode()).hexdigest()
-                except Exception:  # noqa: BLE001
-                    pass
+            stable = stable_digest(path, body)
             same = first.setdefault(path, stable) == stable
             note = []
             # Audit 2026-09-10 item 2. The reported /calendar-vs-/calendar/ split turned out
