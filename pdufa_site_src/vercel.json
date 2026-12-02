@@ -32,6 +32,11 @@
  },
  "redirects": [
   {
+   "source": "/research/implied-vs-actual",
+   "destination": "/research",
+   "permanent": true
+  },
+  {
    "source": "/pdufa/COGT-bezuclastinib-summit/summit_bak",
    "destination": "/pdufa/COGT-bezuclastinib-summit",
    "permanent": true
