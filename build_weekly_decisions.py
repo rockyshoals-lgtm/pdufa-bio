@@ -83,6 +83,23 @@ def fda_record_rows(start_iso, end_iso, rows, esc, pretty):
     return note + '<div class="grid">' + "".join(out) + "</div>", len(extra), extra
 
 
+def title_counts(decided, pending, ahead):
+    """The title's answer: '2 decided (CYTK, TEVA), 1 due (VNDA)'; 'none decided or due; next VNDA Dec 12' on a quiet
+    week; the next goal date is named whenever nothing is still due this week."""
+    def tks(rs):
+        names = list(dict.fromkeys(str(r.get("t")) for r in rs))
+        return ", ".join(names[:3]) + (f" +{len(names) - 3}" if len(names) > 3 else "")
+    parts = []
+    if decided:
+        parts.append(f"{len(decided)} decided ({tks(decided)})")
+    if pending:
+        parts.append(f"{len(pending)} due ({tks(pending)})")
+    out = ", ".join(parts) or "none decided or due"
+    if not pending and ahead:
+        out += f"; next {ahead[0].get('t')} {short(dt.date.fromisoformat(str(ahead[0].get('d'))[:10]))}"
+    return out
+
+
 def main():
     src = io.open(os.path.join(SITE, "api", "v1", "dataset.mjs"), encoding="utf-8", errors="replace").read().replace("\x00", "")
     rows = json.loads(src[src.index("["):src.rindex("]") + 1])
@@ -131,7 +148,12 @@ def main():
     span = f"{short(mon)} to {short(sun)}, {sun.year}"
     n_dec, n_pend = len(decided), len(pending)
     # Audit 2026-11-11 order 5: the title answers in the SERP ("fda approval decision biotech": 1.1K impressions, 0 clicks)
-    title = f"FDA approval decisions this week ({span}): {n_dec} decided, {n_pend} due | pdufa.bio"
+    # 2026-12-02: still 1.1K impressions and 0 clicks on Bing. On a quiet week the title read "0 decided, 0 due", which
+    # tells a searcher there is nothing to click for. It now names the tickers decided or due, and on a week with
+    # nothing still due, the next day-dated goal date after it (title_counts; tests/test_weekly_title.py).
+    ahead = sorted((r for r in pd if str(r.get("st") or "").lower() not in ("decided", "withdrawn")
+                    and r.get("dp") == "day" and str(r.get("d") or "") > sun.isoformat()), key=lambda r: str(r.get("d")))
+    title = f"FDA approval decisions this week ({span}): {title_counts(decided, pending, ahead)} | pdufa.bio"
     # Audit 2026-10-16 3b: "fda approval decision biotech" (477 impressions, 0 clicks) -- the page never said biotech.
     desc = (f"FDA approval decisions for biotech and pharma, week of {span}: {n_dec} decided"
             + ((" (" + ", ".join(str(r.get("t")) + " " + str(r.get("oc")) for r in decided[:3]) + ")") if decided else "")
@@ -139,6 +161,10 @@ def main():
     if len(desc) > 158:
         desc = (f"FDA approval decisions for biotech and pharma, week of {span}: {n_dec} decided, "
                 f"{n_pend} goal date{'s' if n_pend != 1 else ''} still ahead. Dated by FDA record.")
+    if not pending and ahead:   # 2026-12-02: a quiet week's snippet says what comes next
+        nx = f" Next: {ahead[0].get('t')} {_cdn(ahead[0].get('name'))}, {pretty(ahead[0].get('d'))}."
+        if len(desc + nx) <= 200:
+            desc += nx
     lede = (f"FDA approval decisions for biotech and pharma this week. In the week of {span}, the FDA decided "
             f"{n_dec} tracked application{'s' if n_dec != 1 else ''}"
             + ("" if not decided else ": " + "; ".join(
