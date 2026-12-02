@@ -131,6 +131,22 @@ def main():
     #    and sitemap <lastmod> stayed at the rebuild's date, so every deploy was blocked. Replayed in a temp tree.
     fails += replay_restore_keeps_lastmod()
 
+    # 5. (2026-12-02, run 672) a restored /ticker hub states the study's CURRENT size: the hold froze /ticker/INSM at
+    #    "1,149" while the study reached 1,150, and test_runup_study_size_one_owner blocked the deploy. Only the two
+    #    size numbers inside the STOCKRUNUP block move; the same words outside the block stay as committed.
+    import tempfile
+    st = os.path.join(tempfile.mkdtemp(), "stats.json")
+    json.dump({"n_events": 1150}, open(st, "w"))
+    blk = ('<p>across 1,149 past decisions</p><!--STOCKRUNUP:BEGIN-->Cohort context: across 1,149 past decisions the median'
+           ' ... <a href="/runup-by-year">run-up study</a>, built on 1,149 decisions.<!--STOCKRUNUP:END-->')
+    want = ('<p>across 1,149 past decisions</p><!--STOCKRUNUP:BEGIN-->Cohort context: across 1,150 past decisions the median'
+            ' ... <a href="/runup-by-year">run-up study</a>, built on 1,150 decisions.<!--STOCKRUNUP:END-->')
+    got = Q.study_size_now(blk, st)
+    if os.environ.get("PLANT") == "size":
+        got = blk
+    if got != want:
+        fails.append(f"study_size_now must restate the study size inside the run-up block only: {got!r}")
+
     if fails:
         print(f"FAIL: {len(fails)} quarantine failure(s):")
         for f in fails:
