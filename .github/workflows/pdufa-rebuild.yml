@@ -1653,7 +1653,7 @@ jobs:
                    [ "$got" = "$want" ] && { echo "live build-info commit $got after re-request"; break; }
                    sleep 10
                  done \
-              || echo "::warning::Vercel re-request did not run; see the step log"
+              || echo "::warning::Vercel re-request failed or was skipped; see the step log"
           fi
           if [ -z "$VERCEL_TOKEN" ]; then
             echo "::warning::VERCEL_TOKEN secret not set -- CDN purge skipped (add a Vercel token as VERCEL_TOKEN to enable)"

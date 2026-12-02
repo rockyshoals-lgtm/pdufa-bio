@@ -11,6 +11,7 @@ Never prints the token.
 """
 import json
 import os
+import subprocess
 import sys
 import urllib.error
 import urllib.parse
@@ -34,18 +35,29 @@ def main():
     sha = sys.argv[1]
     pid = os.environ["VERCEL_PROJECT_ID"]
     try:
-        have = call("GET", f"/v6/deployments?projectId={pid}&sha={sha}&limit=5").get("deployments", [])
+        have = call("GET", f"/v7/deployments?projectId={pid}&sha={sha}&target=production&limit=5").get("deployments", [])
     except urllib.error.HTTPError as e:
         print(f"::warning::Vercel deployment lookup failed: HTTP {e.code}")
         return 1
-    live = [d for d in have if d.get("state") not in ("ERROR", "CANCELED")]
+    # check the sha ourselves: if the API ignored the filter, the newest deployments would read as "already there"
+    live = [d for d in have if sha in ((d.get("meta") or {}).get("githubCommitSha"), (d.get("gitSource") or {}).get("sha"))
+            and d.get("state") not in ("ERROR", "CANCELED", "DELETED")]
     if live:
         print(f"Vercel already has {len(live)} deployment(s) for {sha[:9]} ({live[0].get('state')}); waiting for it")
         return 0
+    # never roll production back: if main has moved on, the newer commit's own deployment is the one to keep
+    try:
+        head = subprocess.run(["git", "ls-remote", "origin", "refs/heads/main"], capture_output=True, text=True,
+                              timeout=60).stdout.split()[:1]
+    except Exception:
+        head = []
+    if head != [sha]:
+        print(f"::warning::main is at {(head or ['?'])[0][:9]}, not {sha[:9]}; not re-requesting an older commit")
+        return 1
     body = {"name": PROJECT_NAME, "project": pid, "target": "production",
             "gitSource": {"type": "github", "org": "rockyshoals-lgtm", "repo": "pdufa-bio", "ref": "main", "sha": sha}}
     try:
-        d = call("POST", "/v13/deployments", body)
+        d = call("POST", "/v13/deployments?skipAutoDetectionConfirmation=1", body)
     except urllib.error.HTTPError as e:
         print(f"::warning::Vercel redeploy request failed: HTTP {e.code} {e.read()[:300]!r}")
         return 1

@@ -24,6 +24,7 @@ import os
 import re
 import subprocess
 import sys
+from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LEDGER = os.path.join(HERE, "_decision_goal_dates_manual.json")
@@ -35,10 +36,13 @@ FIELDS = ("goal", "source_url", "doc_date", "source_type", "extended", "goal_ori
 def quote_names(quote, iso):
     """True when the quote states this calendar day (e.g. 'March 20, 2026', 'March 20th', '20 March 2026', '3/20/2026')."""
     d = dt.date.fromisoformat(iso)
-    q = quote.replace(" ", " ")
-    mon = d.strftime("%B")
-    pats = [rf"\b{mon}\s+{d.day}(st|nd|rd|th)?\b", rf"\b{d.day}(st|nd|rd|th)?\s+{mon}\b",
-            rf"\b{mon[:3]}\.?\s+{d.day}(st|nd|rd|th)?\b", rf"\b{d.month}/{d.day}/({d.year}|{d.year % 100})\b", iso]
+    q = quote
+    mon = ("January February March April May June July August September October November December").split()[d.month - 1]
+    ab = "Sept?" if d.month == 9 else mon[:3]
+    sfx = r"(st|nd|rd|th)?\b"
+    noyr = rf"(?!,?\s+(?!{d.year}\b)\d{{4}}\b)"  # a year right after the day must be the goal year
+    pats = [rf"\b{mon}\s+{d.day}{sfx}{noyr}", rf"\b{d.day}{sfx}\s+{mon}\b{noyr}",
+            rf"\b{ab}\.?\s+{d.day}{sfx}{noyr}", rf"\b0?{d.month}/0?{d.day}/({d.year}|{d.year % 100})\b", iso]
     return any(re.search(p, q, re.I) for p in pats)
 
 
@@ -73,7 +77,7 @@ def main():
     a = ap.parse_args()
     mine = json.load(io.open(a.mine, encoding="utf-8"))
     led = json.load(io.open(LEDGER, encoding="utf-8"))
-    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=-5))).date().isoformat()  # ET day (EST in December)
+    today = dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat()  # ET day (RULE 1)
     add, bad, skip = 0, 0, 0
     for slug, e in sorted(mine.items()):
         if str(e.get("rt_verdict", "")).upper() != "CONFIRMED":
