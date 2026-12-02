@@ -34,7 +34,8 @@ DECISIONS = re.compile(r"(\d+)\s+past FDA decision")
 # the description may phrase it either way ("10 past FDA decisions", "1 FDA decision on record")
 DESC_DECISIONS = re.compile(r"(\d+)\s+(?:past\s+)?FDA decision")
 # A dangling function word or an unclosed bracket reads as truncated on its own.
-DANGLING = re.compile(r"(?:\b(?:in|and|for|with|plus|of|the|a|to)|\()\s*$", re.I)
+# A word joined by a hyphen is part of a name ("Actimab-A", 2026-12-02), not a dangling article.
+DANGLING = re.compile(r"(?:(?<!-)\b(?:in|and|for|with|plus|of|the|a|to)|\()\s*$", re.I)
 # Mid-word is judged against the PAGE, not by guessing at the shape of the last token. A first
 # attempt flagged any trailing one- or two-letter token and produced three false positives on
 # real names ("ALPHA-1 MP", "Deucrictibant IR", "Neffy 1 mg"). Titles legitimately carry a
