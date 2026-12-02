@@ -1641,6 +1641,20 @@ jobs:
             [ "$got" = "$want" ] && { echo "live build-info commit $got after $((i*10)) s"; break; }
             sleep 10
           done
+          # 2026-12-01 (run 46598955246): the refresh push 8ea989962 never reached Vercel -- no deployment and no
+          # Vercel commit status at all -- so the site kept the previous build and only the verifier noticed. If the
+          # live stamp is still not ours and Vercel holds no deployment for the pushed commit, ask Vercel for the same
+          # git deployment its webhook would have made (same repo, same commit, production), then wait again.
+          # Never fatal: the verifier below still decides the run.
+          if [ "$got" != "$want" ] && [ -n "$VERCEL_TOKEN" ]; then
+            python .github/scripts/vercel_redeploy_missing.py "$(git rev-parse HEAD)" \
+              && for i in $(seq 1 36); do
+                   got=$(curl -s -H 'Cache-Control: no-cache' https://www.pdufa.bio/build-info.json | python -c 'import json,sys; print(json.load(sys.stdin).get("commit",""))' 2>/dev/null || true)
+                   [ "$got" = "$want" ] && { echo "live build-info commit $got after re-request"; break; }
+                   sleep 10
+                 done \
+              || echo "::warning::Vercel re-request failed or was skipped; see the step log"
+          fi
           if [ -z "$VERCEL_TOKEN" ]; then
             echo "::warning::VERCEL_TOKEN secret not set -- CDN purge skipped (add a Vercel token as VERCEL_TOKEN to enable)"
           else

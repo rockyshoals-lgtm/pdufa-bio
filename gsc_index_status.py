@@ -70,6 +70,22 @@ def pick(sitemap_paths, status, today, n):
     for p in req:
         if p in sitemap_paths and status.get(p, {}).get("checked") != today and p not in out:
             out.append(p)
+    # 2026-12-02: then every page asked for in the last 21 days that the last check did not find indexed, once two days
+    # have passed, newest request first. A requested page is usually indexed within days (Nov 20-27: all of them), but
+    # its last inspection predates that, so it stayed "not indexed" here for weeks (/research/fda-decision-timing/
+    # since-2024, requested Nov 27, indexed and ranking by Dec 1, still "unknown to Google" here) and the request list
+    # kept offering it.
+    asked = load(os.path.join(HERE, "_google_requested.json"), {})
+    t = dt.date.fromisoformat(today)
+    for p, d in sorted(asked.items(), key=lambda x: x[1], reverse=True):
+        try:
+            age = (t - dt.date.fromisoformat(d)).days
+        except ValueError:
+            continue
+        st = status.get(p, {})
+        if (age <= 21 and p in sitemap_paths and p not in out and st.get("state") != "Submitted and indexed"
+                and (t - dt.date.fromisoformat(st.get("checked") or "2000-01-01")).days >= 2):
+            out.append(p)
     fresh = {}
     for p in sorted(sitemap_paths):
         if p not in status:

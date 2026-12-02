@@ -204,7 +204,8 @@ def rows_with_tickers(parsed, sec, aliases):
     out = []
     for r in parsed:
         one_line = r["applicant"] and r.get("applicant_lines", 1) == 1
-        tk, how = D.ticker_for(r["applicant"], sec, aliases) if one_line else (None, None)
+        tk, how = (D.ticker_for(r["applicant"], sec, aliases, r.get("decision_date"))
+                   if one_line else (None, None))
         out.append(dict(r, pathway="HDE", decision_code="APPR", fda_url=D.HDE_URL.format(id=r["id"]),
                         ticker=tk, ticker_match=how))
     return out

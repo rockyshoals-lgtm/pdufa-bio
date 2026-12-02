@@ -19893,15 +19893,15 @@ export default [
   "id": "readout_rapp_2026-12-31-rap219",
   "t": "RAPP",
   "company": "Rapport Therapeutics, Inc.",
-  "d": "2026-12-06",
+  "d": "2026-12-01",
   "dp": "day",
   "name": "RAP-219 Phase 2 open-label long-term safety trial new long-term open-label safety data…",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/24/3409113/0/en/rapport-to-present-new-long-term-open-label-safety-data-in-focal-onset-seizures-and-analyses-of-seizure-severity-and-burden-at-the-2026-aes-annual-meeting.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/01/3412707/0/en/rapport-reports-favorable-tolerability-and-sustained-seizure-reductions-with-rap-219-in-long-term-open-label-trial.html",
+  "ua": "2026-12-02T04:24:01Z",
   "_d": {
    "nct_id": null,
    "indication": "focal onset seizures",
@@ -19928,9 +19928,16 @@ export default [
      "date": "2026-12-06",
      "changed": "2026-11-26",
      "why": "Re-sourced to the company's newest statement (press release 2026-11-24): “December 6, 2026 (AES 2026 poster 2.510)”. Was 2026-12-31 (quarter)."
+    },
+    {
+     "date": "2026-12-01",
+     "changed": "2026-12-01",
+     "why": "The company's release of 2026-12-01 reports this readout; a reported row carries the day it was reported. Was 2026-12-06 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Focal onset seizures"
+   "ta_basis": "Company release: indication stated as Focal onset seizures",
+   "review": "Rapport Therapeutics, Inc. reported this readout on 2026-12-01: “Rapport Reports Favorable Tolerability and Sustained Seizure Reductions with RAP-219 in Long-Term Open-Label Trial” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/01/3412707/0/en/rapport-reports-favorable-tolerability-and-sustained-seizure-reductions-with-rap-219-in-long-term-open-label-trial.html"
   }
  },
  {
@@ -28693,39 +28700,44 @@ export default [
   "t": "XENE",
   "company": "Xenon Pharmaceuticals Inc.",
   "d": "2026-12-07",
-  "dp": "month",
-  "name": "azetukalner integrated Phase 3/long-term analyses (AES 2026) Data presentations at AES…",
+  "dp": "day",
+  "name": "azetukalner Phase 3/ integrated long-term analyses (AES 2026) Integrated safety and…",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
   "url": "https://www.globenewswire.com/news-release/2026/11/24/3409267/33485/en/xenon-to-present-new-azetukalner-data-in-focal-seizures-at-aes-2026.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "ua": "2026-12-02T04:24:01Z",
   "_d": {
    "nct_id": null,
-   "indication": "focal seizures",
+   "indication": "Focal seizures (focal epilepsy)",
    "market_cap_usd": null,
    "program": "azetukalner",
    "trial": "integrated Phase 3/long-term analyses (AES 2026)",
-   "guided_precision": "window",
-   "guided_window": "2026-12-05..2026-12-07",
-   "guided_label": "Date & Time: Saturday, December 5, 12:00 – 2:00 pm MST ...…",
+   "guided_precision": "day",
+   "guided_window": "2026-12-07",
+   "guided_label": "Saturday, December 5, 12:00-2:00 pm MST (posters #1.294,…",
    "guided_form": "press release",
    "guided_filed": "2026-11-24",
-   "guidance_text": "six presentations at the upcoming American Epilepsy Society Annual Meeting (AES 2026), taking place December 4 – 8, 2026 at the Colorado Convention Center in Denver, Colorado.",
+   "guidance_text": "Sustained Tolerability and Seizure Reduction with Long-Term Azetukalner Treatment in Adults with Focal Epilepsy: Interim Results from the Ongoing X-TOLE Open-Label Extension",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/24/3409267/33485/en/xenon-to-present-new-azetukalner-data-in-focal-seizures-at-aes-2026.html",
    "source": "company guidance (company release)",
-   "readout_described": "Data presentations at AES 2026 (integrated safety/efficacy oral; long-term and efficacy posters)",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the 11-24 Xenon release (dateline Nov. 24, 2026): quote verbatim; azetukalner posters Saturday Dec 5 and oral E.08 Monday Dec 7, which matches the 12-05..12-07 window, so timing_stated set to those stated dates instead of the Dec 4-8 meeting span.",
+   "readout_described": "Integrated safety and efficacy (oral #E.08, poster #1.294); X-TOLE OLE interim (poster #1.295); post hoc efficacy by…",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Xenon's Nov. 24, 2026 release: X-TOLE poster #1.295 title verbatim; posters #1.294/#1.295/#1.296 'Saturday, December 5, 12:00 – 2:00 pm MST' (= 2:00-4:00 pm ET) and oral #E.08 'Monday, December 7, 8:30 – 10:45 am MST' (= 10:30 am-12:45 pm ET). Both exact days printed, so Dec 5-7 window…",
    "date_history": [
     {
      "date": "2026-12-07",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-24)"
+    },
+    {
+     "date": "2026-12-07",
+     "changed": "2026-12-01",
+     "why": "Re-sourced to the company's newest statement (press release 2026-11-24): “Saturday, December 5, 12:00-2:00 pm MST (posters #1.294,…”. Was 2026-12-07 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as focal seizures"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as focal seizures",
+   "date_quote": "Oral Session Date & Time: Monday, December 7, 8:30 – 10:45 am MST ... Poster Session Date & Time: Saturday, December 5, 12:00 – 2:00 pm MST"
+  }
  },
  {
   "id": "readout_pbyi_2026-12-31",
@@ -34431,15 +34443,15 @@ export default [
   "id": "readout_cgon_2026-12-02",
   "t": "CGON",
   "company": "CG Oncology, Inc.",
-  "d": "2026-12-02",
+  "d": "2026-11-16",
   "dp": "day",
   "name": "cretostimogene grenadenorepvec (adjuvant intravesical) PIVOT-006, Phase 3 topline…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/25/3410154/0/en/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/11/16/3403439/0/en/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-ca.html",
+  "ua": "2026-12-02T04:24:01Z",
   "_d": {
    "nct_id": null,
    "indication": "intermediate-risk non-muscle invasive bladder cancer",
@@ -34461,9 +34473,16 @@ export default [
     {
      "date": "2026-12-02",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-25)"
+    },
+    {
+     "date": "2026-11-16",
+     "changed": "2026-12-01",
+     "why": "The company's release of 2026-11-16 reports this readout; a reported row carries the day it was reported. Was 2026-12-02 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as intermediate-risk non-muscle invasive bladder cancer"
+   "ta_basis": "Company release: indication stated as intermediate-risk non-muscle invasive bladder cancer",
+   "review": "CG Oncology, Inc. reported this readout on 2026-11-16: “PIVOT-006 Phase 3 Registrational Trial Demonstrates Unprecedented Improvement in Recurrence-Free Survival (RFS) for Intermediate-Risk and High-Grade Ta Non-Muscle Invasive Bladder Cancer (NMIBC)” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/11/16/3403439/0/en/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-ca.html"
   }
  },
  {
@@ -44806,6 +44825,919 @@ export default [
    "date_history": [
     {
      "date": "2026-12-06",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_bctx_2026-12-11-briaimt-2",
+  "t": "BCTX",
+  "company": "BriaCell Therapeutics Corp.",
+  "d": "2026-12-11",
+  "dp": "day",
+  "name": "Bria-IMT Phase 3 Bria-ABC Differential lesion responses by metastatic location (SABCS…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Metastatic breast cancer",
+   "market_cap_usd": null,
+   "program": "Bria-IMT",
+   "trial": "Bria-ABC (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-11",
+   "guided_label": "Friday December 11, 2026, 12:30-2:00 PM CST (SABCS poster)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-24",
+   "guidance_text": "Differential Lesion Responses by Metastatic Location in Bria-ABC Metastatic Breast Cancer Trial",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Differential lesion responses by metastatic location (SABCS 2026 poster P5-10-11)",
+   "date_quote": "Presentation Date/Time: Friday December 11, 2026, 12:30 - 2:00 PM CST",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened BriaCell GlobeNewswire release (Nov 24, 2026 07:00 ET; NCT06072612, 'pivotal Phase 3 Bria-ABC'). Quote and date line verbatim: abstract 2860, poster P5-10-11, 'Friday December 11, 2026, 12:30 - 2:00 PM CST' (CST; = 1:30-3:00 PM ET, no midnight crossing). Dec 11, 2026 is a Friday, so this…",
+   "nct_stated": "NCT06072612",
+   "date_history": [
+    {
+     "date": "2026-12-11",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-24)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_lly_2026-12-11-abemacicli",
+  "t": "LLY",
+  "company": "ELI LILLY & Co",
+  "d": "2026-12-11",
+  "dp": "day",
+  "name": "abemaciclib (Verzenio) Phase 3 monarchE Clinical outcomes by histologic, molecular and…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "HR+, HER2-, node-positive, high-risk early breast cancer",
+   "market_cap_usd": null,
+   "program": "abemaciclib (Verzenio)",
+   "trial": "monarchE (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-11",
+   "guided_label": "Friday, December 11, 9:15-11:45 a.m. CST (SABCS general…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-23",
+   "guidance_text": "Characterization of clinical outcomes in monarchE by histologic, molecular, and genomic subtypes:",
+   "source_url": "https://www.prnewswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Clinical outcomes by histologic, molecular and genomic subtypes; biomarker analysis (SABCS 2026 oral GS3-4)",
+   "date_quote": "Friday, December 11, 9:15-11:45 a.m.",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Lilly PR Newswire release (Nov 23, 2026, 16:30 ET). Title, 'Oral Presentation #GS3-4', and 'Friday, December 11, 9:15-11:45 a.m.' under header 'Session Date/Time (CST)' verbatim; body labels it 'Phase 3 monarchE trial'. No existing monarchE row; distinct from EMBER-3 GS3-1.",
+   "date_history": [
+    {
+     "date": "2026-12-11",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-23)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_lly_2026-12-11-tersolisib",
+  "t": "LLY",
+  "company": "ELI LILLY & Co",
+  "d": "2026-12-11",
+  "dp": "day",
+  "name": "tersolisib (LY4064809/STX-478) Phase 1/2 PIKALO-1 Updated triplet cohort results (SABCS…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "PIK3CA-mutant HR+, HER2- advanced breast cancer",
+   "market_cap_usd": null,
+   "program": "tersolisib (LY4064809/STX-478)",
+   "trial": "PIKALO-1 (Phase 1/2)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-11",
+   "guided_label": "Friday, December 11, 12:30-2:00 p.m. CST (SABCS poster)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-23",
+   "guidance_text": "in PIK3CA-mutant HR+, HER2– advanced breast cancer: updated triplet cohort results from PIKALO-1",
+   "source_url": "https://www.prnewswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated triplet cohort results (SABCS 2026 poster P5-10-15)",
+   "date_quote": "Friday, December 11, 12:30-2:00 p.m.",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Lilly release. Title (Phase 1/2 tersolisib, 'updated triplet cohort results from PIKALO-1'), 'Poster #P5-10-15' and 'Friday, December 11, 12:30-2:00 p.m.' (CST) verbatim. No existing PIKALO-1 row.",
+   "date_history": [
+    {
+     "date": "2026-12-11",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-23)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_bmy_2026-12-12-luspaterce",
+  "t": "BMY",
+  "company": "Bristol-Myers Squibb Company",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "luspatercept-aamt (Reblozyl) Phase 2 (double-blind, randomized, placebo-controlled)…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Non-transfusion-dependent alpha-thalassemia hemoglobin H (HbH) disease",
+   "market_cap_usd": null,
+   "program": "luspatercept-aamt (Reblozyl)",
+   "trial": "Phase 2 (double-blind, randomized, placebo-controlled)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Saturday, December 12, 9:30-9:45 AM CST (ASH oral)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-19",
+   "guidance_text": "Luspatercept in adults with non-transfusion-dependent α-thalassemia hemoglobin H disease: Primary efficacy and safety",
+   "source_url": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "Primary efficacy and safety data (ASH 2026 oral #7)",
+   "date_quote": "Saturday, December 12 9:30-9:45 AM",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened BMS Business Wire release: Oral #7, title and 'Saturday, December 12 9:30-9:45 AM' under 'Date/Time (CST)' verbatim; ASH Dec 12-15, 2026, New Orleans. Page undated; a release mirror timestamps it 2026-11-19 11:59 UTC = 06:59 ET, so source_date 2026-11-19 holds (existing BMY rows from this…",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_bmy_2026-12-12-luspaterce-2",
+  "t": "BMY",
+  "company": "Bristol-Myers Squibb Company",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "luspatercept-aamt (Reblozyl) Phase 2a Efficacy and safety results in adolescents (ASH…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Transfusion-dependent beta-thalassemia (adolescents)",
+   "market_cap_usd": null,
+   "program": "luspatercept-aamt (Reblozyl)",
+   "trial": "Phase 2a",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Saturday, December 12, 10:45-11 AM CST (ASH oral)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-19",
+   "guidance_text": "Luspatercept in adolescent patients with transfusion-dependent β thalassemia: Efficacy and safety results",
+   "source_url": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "Efficacy and safety results in adolescents (ASH 2026 oral #12)",
+   "date_quote": "Saturday, December 12 10:45-11 AM",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same BMS release: Oral #12, title ('from a phase 2a trial') and 'Saturday, December 12 10:45-11 AM' (CST) verbatim. No existing row for this abstract.",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_bmy_2026-12-12-golcadomid-2",
+  "t": "BMY",
+  "company": "Bristol-Myers Squibb Company",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "golcadomide + obinutuzumab Phase 2 results (ASH 2026 oral #164)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Previously untreated high tumor burden follicular lymphoma",
+   "market_cap_usd": null,
+   "program": "golcadomide + obinutuzumab",
+   "trial": "Phase 2",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Saturday, December 12, 12:15-12:30 PM CST (ASH oral)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-19",
+   "guidance_text": "Phase 2 trial of obinutuzumab and golcadomide for patients with previously untreated high tumor burden follicular lymphoma",
+   "source_url": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "Phase 2 results (ASH 2026 oral #164)",
+   "date_quote": "Saturday, December 12 12:15-12:30 PM",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same BMS release: Oral #164 (Chihara), title and 'Saturday, December 12 12:15-12:30 PM' (CST) verbatim; title only, no body text. Distinct from GOLSEEK-2 golcadomide+rituximab row (#165).",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_bmy_2026-12-13",
+  "t": "BMY",
+  "company": "Bristol-Myers Squibb Company",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "BMS-986458 (BCL6 degrader) Phase 1/2 Updated safety and efficacy of monotherapy (ASH…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory follicular lymphoma",
+   "market_cap_usd": null,
+   "program": "BMS-986458 (BCL6 degrader)",
+   "trial": "Phase 1/2",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Sunday, December 13, 6-8 PM CST (ASH poster)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-19",
+   "guidance_text": "Updated safety and efficacy of BMS-986458 monotherapy in a phase 1/2 study",
+   "source_url": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated safety and efficacy of monotherapy (ASH 2026 poster #3549)",
+   "date_quote": "Sunday, December 13 6-8 PM",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same BMS release: Poster #3549, Poster Session II, title ('phase 1/2 study') and 'Sunday, December 13 6-8 PM' (CST) verbatim.",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_bmy_2026-12-13-mezigdomid",
+  "t": "BMY",
+  "company": "Bristol-Myers Squibb Company",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "mezigdomide + carfilzomib + dexamethasone, SUCCESSOR-2 PFS update and outcomes by prior…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory multiple myeloma",
+   "market_cap_usd": null,
+   "program": "mezigdomide + carfilzomib + dexamethasone",
+   "trial": "SUCCESSOR-2",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Sunday, December 13, 6-8 PM CST (ASH poster)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-19",
+   "guidance_text": "SUCCESSOR-2 update: Progression-free survival and outcomes by prior exposure to pomalidomide or T-cell-redirecting",
+   "source_url": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "PFS update and outcomes by prior pomalidomide or T-cell-redirecting therapy vs Kd (ASH 2026 poster #4012)",
+   "date_quote": "Sunday, December 13 6-8 PM",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same BMS release: Poster #4012, Poster Session II, title and 'Sunday, December 13 6-8 PM' (CST) verbatim; release states no phase for SUCCESSOR-2, matching the record. Distinct from the PDUFA row for MeziKd.",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_regn_2026-12-14-odronextam",
+  "t": "REGN",
+  "company": "Regeneron Pharmaceuticals Inc.",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "odronextamab (Ordspono) Phase 3 OLYMPIA-1 (part 1 safety lead-in) Long-term follow-up…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Previously untreated high-risk follicular lymphoma",
+   "market_cap_usd": null,
+   "program": "odronextamab (Ordspono)",
+   "trial": "Phase 3 OLYMPIA-1 (part 1 safety lead-in)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, December 14, 6:00-8:00 PM CT (ASH poster)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-19",
+   "guidance_text": "long-term follow-up from part 1 (safety lead-in) of the phase 3 OLYMPIA-1 study",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Long-term follow-up from part 1 (ASH 2026 poster #5316)",
+   "date_quote": "Monday, December 14 6:00 PM – 8:00 PM",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Regeneron GlobeNewswire release (Nov 19, 2026 07:00 ET): Poster #5316, Session 623, title and 'Monday, December 14 / 6:00 PM - 8:00 PM' under 'Session Date/Time (CT)' verbatim. Distinct from ELM-2 oral #785 row.",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_regn_2026-12-14-cemdisiran",
+  "t": "REGN",
+  "company": "Regeneron Pharmaceuticals Inc.",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "cemdisiran + pozelimab Phase 3 trial, pilot cohort (vs ravulizumab) LDH normalization…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Paroxysmal nocturnal hemoglobinuria (PNH)",
+   "market_cap_usd": null,
+   "program": "cemdisiran + pozelimab",
+   "trial": "Phase 3 trial, pilot cohort (vs ravulizumab)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, December 14, 6:00-8:00 PM CT (ASH poster)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-19",
+   "guidance_text": "in paroxysmal nocturnal hemoglobinuria (PNH): endpoint analyses from a phase 3 trial",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
+   "source": "company guidance (company release)",
+   "readout_described": "LDH normalization and transfusion avoidance endpoint analyses in a pilot cohort, vs ravulizumab (ASH 2026 poster #4926)",
+   "date_quote": "Monday, December 14 6:00 PM – 8:00 PM",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Regeneron release: Poster #4926, Session 508, Monday Dec 14 6-8 PM CT verbatim. Title says 'endpoint analyses from a phase 3 trial'; body says 'an analysis of combination therapy with cemdisiran and pozelimab (cemdi-poze) in a pilot cohort of patients with paroxysmal nocturnal hemoglobinuria…",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_regn_2026-12-14-alncfb",
+  "t": "REGN",
+  "company": "Regeneron Pharmaceuticals Inc.",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "ALN-CFB (siRNA targeting complement factor B), First-in-human, first-in-patient study…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Persistent anemia in paroxysmal nocturnal hemoglobinuria (PNH)",
+   "market_cap_usd": null,
+   "program": "ALN-CFB (siRNA targeting complement factor B)",
+   "trial": "First-in-human, first-in-patient study",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, December 14, 6:00-8:00 PM CT (ASH poster)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-19",
+   "guidance_text": "First-in-human, first-in-patient study of ALN-CFB, an investigational siRNA targeting hepatic complement factor B:",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
+   "source": "company guidance (company release)",
+   "readout_described": "First clinical data (ASH 2026 poster #4923)",
+   "date_quote": "Monday, December 14 6:00 PM – 8:00 PM",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Regeneron release: Poster #4923, Session 508, title and Monday Dec 14 6-8 PM CT verbatim; no phase stated. The release's '*Agreement with Alnylam' footnote is attached only to the cemdi-poze heading, not ALN-CFB, so the notes' Alnylam remark is inference, not source.",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_arwr_2026-12-04",
+  "t": "ARWR",
+  "company": "Arrowhead Pharmaceuticals, Inc.",
+  "d": "2026-12-04",
+  "dp": "day",
+  "name": "ARO-ALK7 + tirzepatide Phase 1/2a Interim results, WCIRDC 2026 oral (Abstract #0064)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261201666559/en/Arrowhead-Pharmaceuticals-to-Present-New-Data-at-the-Upcoming-World-Congress-of-Insulin-Resistance-Diabetes-and-Cardiovascular-Disease/",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Obesity and type 2 diabetes",
+   "market_cap_usd": null,
+   "program": "ARO-ALK7 + tirzepatide",
+   "trial": "Phase 1/2a",
+   "guided_precision": "day",
+   "guided_window": "2026-12-04",
+   "guided_label": "Friday, December 4, 7:45 PM PT (WCIRDC oral)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-01",
+   "guidance_text": "and Type 2 Diabetes: Interim Phase 1/2a Results (Abstract #0064)",
+   "source_url": "https://www.businesswire.com/news/home/20261201666559/en/Arrowhead-Pharmaceuticals-to-Present-New-Data-at-the-Upcoming-World-Congress-of-Insulin-Resistance-Diabetes-and-Cardiovascular-Disease/",
+   "source": "company guidance (company release)",
+   "readout_described": "Interim results, WCIRDC 2026 oral (Abstract #0064)",
+   "date_quote": "Date & Time: Friday, December 4, 7:45 PM PT",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Arrowhead's Business Wire release: oral Abstract #0064 title fragment and 'Date & Time: Friday, December 4, 7:45 PM PT' appear verbatim (7:45 PM PT = 10:45 PM ET Dec 4, same day). No ARWR row on the site. Page prints no date; Dec 1, 2026 rests on the URL stamp.",
+   "date_history": [
+    {
+     "date": "2026-12-04",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-12-01)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_arwr_2026-12-03",
+  "t": "ARWR",
+  "company": "Arrowhead Pharmaceuticals, Inc.",
+  "d": "2026-12-03",
+  "dp": "day",
+  "name": "ARO-ALK7 Phase 1/2a Interim safety and pharmacodynamics results, WCIRDC 2026 poster…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261201666559/en/Arrowhead-Pharmaceuticals-to-Present-New-Data-at-the-Upcoming-World-Congress-of-Insulin-Resistance-Diabetes-and-Cardiovascular-Disease/",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Obesity",
+   "market_cap_usd": null,
+   "program": "ARO-ALK7",
+   "trial": "Phase 1/2a",
+   "guided_precision": "day",
+   "guided_window": "2026-12-03",
+   "guided_label": "Thursday, December 3, 6:00 PM PT (WCIRDC poster session)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-01",
+   "guidance_text": "Interim Results of a Phase 1/2a Study of the Safety and Pharmacodynamics of ARO-ALK7 in Adults with Obesity",
+   "source_url": "https://www.businesswire.com/news/home/20261201666559/en/Arrowhead-Pharmaceuticals-to-Present-New-Data-at-the-Upcoming-World-Congress-of-Insulin-Resistance-Diabetes-and-Cardiovascular-Disease/",
+   "source": "company guidance (company release)",
+   "readout_described": "Interim safety and pharmacodynamics results, WCIRDC 2026 poster (Abstract #0062)",
+   "date_quote": "Date & Time: Thursday, December 3, 6:00 PM PT",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Arrowhead release: poster Abstract #0062 title and 'Date & Time: Thursday, December 3, 6:00 PM PT' verbatim (= 9:00 PM ET Dec 3). Monotherapy obesity cohort, distinct from the tirzepatide combo oral. Page prints no date; URL stamp Dec 1, 2026.",
+   "date_history": [
+    {
+     "date": "2026-12-03",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-12-01)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_blte_2026-12-03",
+  "t": "BLTE",
+  "company": "Belite Bio, Inc",
+  "d": "2026-12-03",
+  "dp": "day",
+  "name": "tinlarebant Phase 3 DRAGON Results, FLORetina ICOOR 2026 free paper",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/30/3411882/0/en/belite-bio-announces-oral-presentations-at-the-floretina-icoor-meeting-2026-and-the-eyenovate-retina-futura-clinical-trials-conference.html",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Adolescent Stargardt disease (STGD1)",
+   "market_cap_usd": null,
+   "program": "tinlarebant",
+   "trial": "DRAGON (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-03",
+   "guided_label": "December 3, 2026, 12:27-12:30 p.m. CET (FLORetina, Florence)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-30",
+   "guidance_text": "Title: Results From the Phase 3 DRAGON Study of Tinlarebant for Adolescent Stargardt Disease",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/30/3411882/0/en/belite-bio-announces-oral-presentations-at-the-floretina-icoor-meeting-2026-and-the-eyenovate-retina-futura-clinical-trials-conference.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Results, FLORetina ICOOR 2026 free paper",
+   "date_quote": "Date and Time: December 3, 2026, 12:27-12:30 p.m. CET",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Belite Bio's release, dateline 'SAN DIEGO, Nov. 30, 2026': FLORetina free paper title and 'December 3, 2026, 12:27-12:30 p.m. CET' verbatim, presenter Bart Leroy (Ghent); 12:27 CET = 6:27 a.m. ET same day. Existing BLTE rows are a PDUFA and a 2027-06 readout, not this window. Presentation…",
+   "date_history": [
+    {
+     "date": "2026-12-03",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_agen_2026-12-05",
+  "t": "AGEN",
+  "company": "Agenus Inc",
+  "d": "2026-12-05",
+  "dp": "day",
+  "name": "botensilimab + balstilimab Phase 1b (>400 patients) Expanded outcomes analysis, ESMO…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261129405521/en/Agenus-to-Present-Expanded-Outcomes-Analysis-of-BOTBAL-Across-Historically-Immunotherapy-Resistant-Solid-Tumors-at-ESMO-Asia-Congress-2026/",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Historically immunotherapy-resistant advanced solid tumors",
+   "market_cap_usd": null,
+   "program": "botensilimab + balstilimab",
+   "trial": "Phase 1b (>400 patients)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-05",
+   "guided_label": "December 6, 2026, 10:55-11:00 a.m. SGT = December 5,…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-29",
+   "guidance_text": "across historically immunotherapy-resistant solid tumors",
+   "source_url": "https://www.businesswire.com/news/home/20261129405521/en/Agenus-to-Present-Expanded-Outcomes-Analysis-of-BOTBAL-Across-Historically-Immunotherapy-Resistant-Solid-Tumors-at-ESMO-Asia-Congress-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "Expanded outcomes analysis, ESMO Asia 2026 rapid oral 242RO",
+   "date_quote": "Presentation Date & Time: December 6, 2026, from 10:55 - 11:00 a.m. SGT | December 5, 9:55–10:00 p.m. EST",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Agenus release: 242RO title fragment and SGT time line verbatim; it also prints 'December 5, 9:55-10:00 p.m. EST' (ET conversion crosses midnight back to Dec 5; local Singapore day is Dec 6). Trial is the >400-patient Phase 1b BOT+BAL study across five tumor types; release names no NCT and no…",
+   "date_history": [
+    {
+     "date": "2026-12-05",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-29)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_jazz_2026-12-08",
+  "t": "JAZZ",
+  "company": "Jazz Pharmaceuticals plc",
+  "d": "2026-12-08",
+  "dp": "day",
+  "name": "zanidatamab (Ziihera) neoadjuvant, I-SPY2.2 Results, SABCS 2026 rapid fire oral RF1-1",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "HER2+ early breast cancer (neoadjuvant)",
+   "market_cap_usd": null,
+   "program": "zanidatamab (Ziihera) neoadjuvant",
+   "trial": "I-SPY2.2",
+   "guided_precision": "day",
+   "guided_window": "2026-12-08",
+   "guided_label": "Tuesday, December 8, 4:30-5:30 p.m. CDT (SABCS)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-01",
+   "guidance_text": "Results from the I-SPY2.2 Trial",
+   "source_url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Results, SABCS 2026 rapid fire oral RF1-1",
+   "date_quote": "Tuesday, December 8, 4:30-5:30 p.m. CDT",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Jazz PR Newswire release, dateline 'DUBLIN, Dec. 1, 2026': RF1-1 'Zanidatamab as a component of neoadjuvant therapy in HER2+ breast cancer: Results from the I-SPY2.2 Trial', Elias A., Rapid Fire Oral, 'Tuesday, December 8' / '4:30-5:30 p.m. CDT' (date and time are separate table cells; date_quote…",
+   "date_history": [
+    {
+     "date": "2026-12-08",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-12-01)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_jazz_2026-12-09",
+  "t": "JAZZ",
+  "company": "Jazz Pharmaceuticals plc",
+  "d": "2026-12-09",
+  "dp": "day",
+  "name": "zanidatamab + palbociclib + fulvestrant Phase 2a Final results and biomarker analyses,…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "HR+/HER2+ metastatic breast cancer",
+   "market_cap_usd": null,
+   "program": "zanidatamab + palbociclib + fulvestrant",
+   "trial": "Phase 2a",
+   "guided_precision": "day",
+   "guided_window": "2026-12-09",
+   "guided_label": "Wednesday, December 9, 7-8:30 a.m. CDT (SABCS)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-01",
+   "guidance_text": "Final results and biomarker analyses from a phase 2a trial",
+   "source_url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Final results and biomarker analyses, SABCS 2026 poster spotlight PS3-8",
+   "date_quote": "Wednesday, December 9, 7-8:30 a.m. CDT",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Jazz release: PS3-8 Poster Spotlight, Escrivá-de-Romani S., 'Final results and biomarker analyses / from a phase 2a trial', 'Wednesday, December 9' / '7-8:30 a.m. CDT' (CT = ET-1, same day).",
+   "date_history": [
+    {
+     "date": "2026-12-09",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-12-01)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_jazz_2026-12-09-zanidatama",
+  "t": "JAZZ",
+  "company": "Jazz Pharmaceuticals plc",
+  "d": "2026-12-09",
+  "dp": "day",
+  "name": "zanidatamab + tucatinib Phase Ib PRE-ISPY Results, SABCS 2026 poster spotlight PS3-9",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "HER2+ metastatic breast cancer",
+   "market_cap_usd": null,
+   "program": "zanidatamab + tucatinib",
+   "trial": "PRE-ISPY (Phase Ib)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-09",
+   "guided_label": "Wednesday, December 9, 7-8:30 a.m. CDT (SABCS)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-01",
+   "guidance_text": "cancer (mBC): results from the PRE-ISPY phase Ib trial",
+   "source_url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Results, SABCS 2026 poster spotlight PS3-9",
+   "date_quote": "Wednesday, December 9, 7-8:30 a.m. CDT",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Jazz release: PS3-9 Poster Spotlight, Mouabbi J., '(mBC): results from the PRE-ISPY phase Ib trial', 'Wednesday, December 9' / '7-8:30 a.m. CDT'.",
+   "date_history": [
+    {
+     "date": "2026-12-09",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-12-01)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_onc_2026-12-12",
+  "t": "ONC",
+  "company": "BeOne Medicines Ltd.",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "sonrotoclax (BEQALZI) + azacitidine ASH 2026 oral presentation #60",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Treatment-naive AML unfit for intensive chemotherapy",
+   "market_cap_usd": null,
+   "program": "sonrotoclax (BEQALZI) + azacitidine",
+   "trial": "",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "December 12, 2026, 10:45-11:00 AM (ASH oral; time zone not…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-30",
+   "guidance_text": "Sonrotoclax plus azacitidine demonstrates broad antileukemic activity across ELN 2024 genetic risk groups in",
+   "source_url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "ASH 2026 oral presentation #60",
+   "date_quote": "December 12, 2026, 10:45–11:00 AM",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. BeOne Business Wire release: Oral 60 title fragment and 'December 12, 2026, 10:45–11:00 AM' verbatim; presenter Guru Subramanian Guru Murthy; AML trial not named. BEQALZI table header prints no zone (BRUKINSA table prints CT); any US zone keeps Dec 12. Page prints no date; URL stamp Nov 30, 2026.",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_onc_2026-12-12-sonrotocla",
+  "t": "ONC",
+  "company": "BeOne Medicines Ltd.",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "sonrotoclax + dexamethasone + daratumumab Phase 1b/2 BGB-11417-105 Preliminary safety…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "t(11;14) relapsed/refractory multiple myeloma",
+   "market_cap_usd": null,
+   "program": "sonrotoclax + dexamethasone + daratumumab",
+   "trial": "BGB-11417-105 (Phase 1b/2)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "December 12, 2026, 2:30-2:45 PM (ASH oral; time zone not…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-30",
+   "guidance_text": "Preliminary safety and efficacy results from the phase 1b/2 BGB-11417-105 study",
+   "source_url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "Preliminary safety and efficacy, ASH 2026 oral #267",
+   "date_quote": "December 12, 2026, 2:30–2:45 PM",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. BeOne release: Oral 267, Binod Dhakal, 'Preliminary safety and efficacy results from the phase 1b/2 BGB-11417-105 study' and 'December 12, 2026, 2:30–2:45 PM' verbatim. Zone not printed (CT assumed, noted).",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_onc_2026-12-13",
+  "t": "ONC",
+  "company": "BeOne Medicines Ltd.",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "tacabrutideg (BGB-16673) Phase 1 CaDAnCe-101 Updated safety and efficacy, ASH 2026…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory CLL/SLL",
+   "market_cap_usd": null,
+   "program": "tacabrutideg (BGB-16673)",
+   "trial": "CaDAnCe-101 (Phase 1)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "December 13, 2026, 6:00-8:00 PM (ASH poster; time zone not…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-30",
+   "guidance_text": "Updated safety and efficacy data from the phase 1 CaDAnCe-101 study",
+   "source_url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated safety and efficacy, ASH 2026 poster #3911",
+   "date_quote": "December 13, 2026, 6:00–8:00 PM",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. BeOne release: Poster 3911, John N. Allan, R/R CLL/SLL CaDAnCe-101 quote and 'December 13, 2026, 6:00–8:00 PM' verbatim. Zone not printed; 8 PM CT/ET stays Dec 13.",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_onc_2026-12-14",
+  "t": "ONC",
+  "company": "BeOne Medicines Ltd.",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "tacabrutideg (BGB-16673) Phase 1 CaDAnCe-101 Updated safety and efficacy, ASH 2026…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory Waldenström macroglobulinemia",
+   "market_cap_usd": null,
+   "program": "tacabrutideg (BGB-16673)",
+   "trial": "CaDAnCe-101 (Phase 1)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "December 14, 2026, 6:00-8:00 PM (ASH poster; time zone not…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-30",
+   "guidance_text": "Waldenström macroglobulinemia: Updated safety and efficacy data from the phase 1 CaDAnCe-101 study",
+   "source_url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated safety and efficacy, ASH 2026 poster #5317",
+   "date_quote": "December 14, 2026, 6:00–8:00 PM",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. BeOne release: Poster 5317, Mazyar Shadman, WM CaDAnCe-101 quote and 'December 14, 2026, 6:00–8:00 PM' verbatim.",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_onc_2026-12-14-tacabrutid",
+  "t": "ONC",
+  "company": "BeOne Medicines Ltd.",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "tacabrutideg (BGB-16673), CaDAnCe-101 Updated efficacy and safety, ASH 2026 poster #5636",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+  "ua": "2026-12-02T04:18:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "BTK inhibitor-naive CLL/SLL and other B-cell malignancies",
+   "market_cap_usd": null,
+   "program": "tacabrutideg (BGB-16673)",
+   "trial": "CaDAnCe-101",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "December 14, 2026, 6:00-8:00 PM (ASH poster; time zone not…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-30",
+   "guidance_text": "Updated efficacy and safety of the Bruton tyrosine kinase degrader tacabrutideg (BGB-16673) in BTK inhibitor-naive",
+   "source_url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated efficacy and safety, ASH 2026 poster #5636",
+   "date_quote": "December 14, 2026, 6:00–8:00 PM",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. BeOne release: Poster 5636, Anna Maria Frustaci, BTKi-naive tacabrutideg quote and 'December 14, 2026, 6:00–8:00 PM' verbatim.",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_onc_2026-12-13-sonrotocla",
+  "t": "ONC",
+  "company": "BeOne Medicines Ltd.",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "sonrotoclax + zanubrutinib Phase 1/1b (BGB-11417-101) ~40-month follow-up, ASH 2026 oral…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+  "ua": "2026-12-02T04:24:01Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Treatment-naive CLL/SLL",
+   "market_cap_usd": null,
+   "program": "sonrotoclax + zanubrutinib",
+   "trial": "Phase 1/1b (BGB-11417-101)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "December 13, 2026, 10:00-10:15 AM (ASH oral; time zone not…",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-30",
+   "guidance_text": "~40-month follow-up from a phase 1/1b trial",
+   "source_url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "~40-month follow-up, ASH 2026 oral #537",
+   "date_quote": "December 13, 2026, 10:00–10:15 AM",
+   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. BeOne release: Oral 537, Constantine S. Tam, '~40-month follow-up from a phase 1/1b trial' and 'December 13, 2026, 10:00–10:15 AM' verbatim; highlights name BGB-11417-101. Zone not printed.",
+   "date_history": [
+    {
+     "date": "2026-12-13",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
     }
    ]

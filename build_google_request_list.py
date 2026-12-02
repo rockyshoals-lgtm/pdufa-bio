@@ -5,9 +5,18 @@ Google Search Console allows about 10 indexing requests a day per property, and 
 day three times out of three (Nov 10-11). This writes `_google_request_indexing.txt` each run, in priority order:
 
   1. decision pages for FDA actions in the last 7 days (Eastern);
-  2. event pages for goal dates in the next 30 days, soonest first;
-  3. the studies and hubs (calendar, decisions/2026, CRL, timing study, run-up study);
-  4. every other page in sitemap-hubs.xml, most recently changed and shallowest first.
+  2. event pages for goal dates in the next 60 days, soonest first;
+  3. the month pages people search for now: this month and the next two (PDUFA calendar, readouts), and last month
+     and this month (FDA approvals, CRLs), this month first;
+  4. the studies and hubs (calendar, decisions/2026, CRL, timing study, run-up study);
+  5. every other hub (sitemap-hubs.xml, plus the /crl and /fda-approvals hubs), by kind of page (studies and
+     explainers first, per-company earnings pages last), then shallowest first.
+
+2026-12-02 (OMW "sharpen the plow"): Search Console showed every page requested Nov 20-27 indexed within days, while
+97% of Google's own crawl went to re-crawling pages it already had and 2,355 sitemap URLs sat "Discovered - currently
+not indexed". So the 10 requests a day are what moves pages into the index, and they go to the pages people search
+for. Tier 5 used to sort by sitemap lastmod, which the nightly refresh bumps on hundreds of hubs at once, so the list
+fell back to alphabetical conference pages; the month pages in tier 3 were only reached when nothing else was left.
 
 URLs known to be indexed (`_google_indexed.json`, list of paths, kept by whoever reads the console) and URLs requested
 in the last 7 days (`_google_requested.json`, {path: "YYYY-MM-DD"}) are skipped, so the list moves on each day. Mark a
@@ -39,6 +48,41 @@ def load(p, d):
     return json.load(io.open(p, encoding="utf-8")) if os.path.exists(p) else d
 
 
+MON = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november",
+       "december"]
+# Tier 5 order: lower first. Unlisted top-level pages sit with the explainers; unlisted deeper pages after conferences.
+KINDS = [("/research", "study"), ("/learn", "explainer"), ("/readouts", "readouts"), ("/calendar", "calendar"),
+         ("/condition", "condition"), ("/decisions", "decisions"), ("/crl", "CRLs"), ("/fda-approvals", "approvals"),
+         ("/devices", "devices"), ("/conferences", "conferences"), ("/conference/", "conference"),
+         ("/patent-cliff", "patent cliff"), ("/earnings", "earnings")]
+
+
+def kind(u):
+    for i, (pre, name) in enumerate(KINDS):
+        if u == pre or u.startswith(pre + "/") or (pre.endswith("/") and u.startswith(pre)):
+            return (i, name)
+    return (1.5, "page") if u.count("/") <= 1 else (len(KINDS) - 2.5, "page")
+
+
+def name_ok(u):
+    """Tier 5 takes hubs only: decision, event and ticker leaves come through tiers 1-2 or not at all."""
+    return not u.startswith(("/fda-decision/", "/pdufa/", "/adcomm/", "/ticker/", "/drug/", "/fda-application/"))
+
+
+def month_pages(today):
+    """Tier 3: (path, why) for the month pages people search for around today, this month first."""
+    out = []
+    for k in (0, 1, 2, -1):
+        y, m = divmod(today.month - 1 + k, 12)
+        y, m = today.year + y, MON[m]
+        ym = f"{m.capitalize()} {y}"
+        if k >= 0:
+            out += [(f"/calendar/{y}/{m}", f"PDUFA dates in {ym}"), (f"/readouts/{y}/{m}", f"readouts in {ym}")]
+        if k < 0 or (k == 0 and today.day >= 8):   # this month's approvals/CRLs page is near-empty in its first week
+            out += [(f"/fda-approvals/{y}/{m}", f"FDA approvals in {ym}"), (f"/crl/{y}/{m}", f"CRLs in {ym}")]
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--requested", nargs="*"); a = ap.parse_args()
     today = eastern_today()
@@ -53,7 +97,7 @@ def main():
     rows = json.loads(src[src.index("["):src.rindex("]") + 1])
     exists = lambda u: os.path.exists(os.path.join(SITE, *u.strip("/").split("/"), "index.html"))
     week = (today - dt.timedelta(days=7)).isoformat()
-    soon = (today + dt.timedelta(days=30)).isoformat()
+    soon = (today + dt.timedelta(days=60)).isoformat()
     cand = []
     for r in sorted(rows, key=lambda r: str(r.get("dcd") or ""), reverse=True):
         u = str(r.get("url") or "")
@@ -64,15 +108,17 @@ def main():
         if (r.get("type") == "PDUFA" and r.get("st") in ("Upcoming", "Awaiting") and u.startswith("/pdufa/")
                 and today.isoformat() <= str(r.get("d") or "") <= soon):
             cand.append((u, f"goal date {r['d']}: {r['t']} {str(r.get('name') or '')[:50]}"))
+    cand += month_pages(today)
     cand += [(u, "hub / study") for u in HUBS]
-    # 4. (2026-11-27) any other hub in the hubs sitemap, most recently changed and shallowest first, so the list never
-    #    runs dry while hubs Google has not indexed remain (on 11-27 tiers 1-3 left 2 URLs and 10 slots).
-    sm = os.path.join(SITE, "sitemap-hubs.xml")
-    if os.path.exists(sm):
-        pairs = re.findall(r"<loc>https://www\.pdufa\.bio([^<]*)</loc>\s*<lastmod>([^<]*)</lastmod>",
-                           io.open(sm, encoding="utf-8").read())
-        pairs.sort(key=lambda p: (-int(re.sub(r"\D", "", p[1][:10]) or 0), p[0].count("/"), p[0]))
-        cand += [(u or "/", f"hub, changed {lm[:10]}") for u, lm in pairs]
+    # 5. (2026-11-27) any other hub, so the list never runs dry while hubs Google has not indexed remain (on 11-27
+    #    tiers 1-3 left 2 URLs and 10 slots). 2026-12-02: ordered by kind of page, not by lastmod (see the docstring).
+    paths = []
+    for name in ("sitemap-hubs.xml", "sitemap-decisions.xml"):
+        sm = os.path.join(SITE, name)
+        if os.path.exists(sm):
+            paths += re.findall(r"<loc>https://www\.pdufa\.bio([^<]*)</loc>", io.open(sm, encoding="utf-8").read())
+    paths = [u or "/" for u in paths if name_ok(u or "/")]
+    cand += [(u, f"hub ({kind(u)[1]})") for u in sorted(set(paths), key=lambda u: (kind(u)[0], u.count("/"), u))]
     out, seen = [], set()
     for u, why in cand:
         if u in seen or u in indexed or u in recent or not exists(u):

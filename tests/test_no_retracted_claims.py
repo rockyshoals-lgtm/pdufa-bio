@@ -84,6 +84,12 @@ try:
     RETRACTED.update({s: v[1] for s, v in _R1127C.items()})
 except Exception:  # noqa: BLE001
     pass
+# 2026-12-01: Keytruda ovarian approval dated to its Feb 20 goal date; FDA approved Feb 10 (apply_1201_keytruda_ovarian.py).
+try:
+    from apply_1201_keytruda_ovarian import RETIRE as _R1201
+    RETRACTED.update({s: v[1] for s, v in _R1201.items()})
+except Exception:  # noqa: BLE001
+    pass
 # Pages allowed to mention a retracted slug, because their job is to document the retraction.
 ALLOWED = {"corrections/index.html", "changelog/index.html"}
 DEC_LINK = re.compile(r"/fda-decision/([A-Z]+-\d{4}-\d{2}-\d{2})")

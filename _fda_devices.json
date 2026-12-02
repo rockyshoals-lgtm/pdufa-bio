@@ -40,8 +40,8 @@
    "supplement_number": "S031",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne Liquid CDx (F1 Liquid CDx)"
   },
   {
@@ -225,8 +225,8 @@
    "id": "DEN260027",
    "pathway": "De Novo",
    "product_code": "SJM",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "Elecsys HBsAg II quant II RxDx"
   },
   {
@@ -488,8 +488,8 @@
    "supplement_number": "S060",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "PATHWAY anti-HER-2/neu (4B5) Rabbit Monoclonal Primary Antibody"
   },
   {
@@ -509,8 +509,8 @@
    "supplement_number": "S016",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA HER2 Dual ISH DNA Probe Cocktail"
   },
   {
@@ -694,8 +694,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "LH",
+   "ticker_match": "alias",
    "trade_name": "PGDx elio tissue complete CDx"
   },
   {
@@ -768,8 +768,8 @@
    "id": "DEN250068",
    "pathway": "De Novo",
    "product_code": "SIR",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "OTTAVA\u0099 Robotic Surgical System"
   },
   {
@@ -784,8 +784,8 @@
    "id": "DEN250040",
    "pathway": "De Novo",
    "product_code": "SIT",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SYK",
+   "ticker_match": "alias",
    "trade_name": "SportSuite Vision Software"
   },
   {
@@ -847,8 +847,8 @@
    "supplement_number": "S022",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SYK",
+   "ticker_match": "alias",
    "trade_name": "Adherus AutoSpray Dural Sealant; Adherus AutoSpray ET Dural Sealant"
   },
   {
@@ -1063,8 +1063,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA PTEN (SP218) RxDx Assay"
   },
   {
@@ -1147,8 +1147,8 @@
    "supplement_number": "S029",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne Liquid CDx"
   },
   {
@@ -1168,8 +1168,8 @@
    "supplement_number": "S060",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne CDx (F1CDx)"
   },
   {
@@ -1511,8 +1511,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "LIVN",
+   "ticker_match": "alias",
    "trade_name": "aura6000\u0099 system"
   },
   {
@@ -2122,8 +2122,8 @@
    "supplement_number": "S034",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "TRUFILL n-BCA Liquid Embolic System (LES), TRUFILL n-BCA Liquid Embolic System Procedural Set"
   },
   {
@@ -2269,8 +2269,8 @@
    "supplement_number": "S035",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Onyx Liquid Embolic System (LES)"
   },
   {
@@ -2485,8 +2485,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DHR",
+   "ticker_match": "alias",
    "trade_name": "Access HBsAg, Access HBsAg Confirmatory, Access HBsAg Calibrator, Access HBsAg QC"
   },
   {
@@ -3012,8 +3012,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DGX",
+   "ticker_match": "alias",
    "trade_name": "Quest Diagnostics AAVrh74 Antibody ELISA CDx"
   },
   {
@@ -3402,8 +3402,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA MET (SP44) RxDx Assay"
   },
   {
@@ -3787,8 +3787,8 @@
    "supplement_number": "S055",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "PATHWAY anti-HER-2/neu (4B5) Rabbit Monoclonal Primary Antibody"
   },
   {
@@ -3887,8 +3887,8 @@
    "supplement_number": "S054",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne CDx"
   },
   {
@@ -3961,8 +3961,8 @@
    "id": "DEN240025",
    "pathway": "De Novo",
    "product_code": "SDP",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA Kappa and Lambda Dual ISH mRNA Probe Cocktail (08507023001)"
   },
   {
@@ -4024,8 +4024,8 @@
    "supplement_number": "S105",
    "supplement_reason": "Location Change - Manufacturer/Sterilizer/Packager/Supplier",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ZBH",
+   "ticker_match": "alias",
    "trade_name": "Oxford\u0099 Cementless Partial Knee System"
   },
   {
@@ -4045,8 +4045,8 @@
    "supplement_number": "S054",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "PATHWAY anti-HER-2/neu (4B5) Rabbit Monoclonal Primary Antibody"
   },
   {
@@ -4230,8 +4230,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA CLDN18 (43-14A) RxDx Assay"
   },
   {
@@ -4658,8 +4658,8 @@
    "id": "DEN230046",
    "pathway": "De Novo",
    "product_code": "SBY",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "LH",
+   "ticker_match": "alias",
    "trade_name": "PGDx elio plasma focus Dx"
   },
   {
@@ -4838,8 +4838,8 @@
    "id": "DEN240016",
    "pathway": "De Novo",
    "product_code": "SBP",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DHR",
+   "ticker_match": "alias",
    "trade_name": "Xpert HCV; GeneXpert Xpress System"
   },
   {
@@ -5002,8 +5002,8 @@
    "supplement_number": "S009",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "cobas HPV"
   },
   {
@@ -5044,8 +5044,8 @@
    "supplement_number": "S055",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "cobas HPV Test"
   },
   {
@@ -5773,8 +5773,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "PHG",
+   "ticker_match": "alias",
    "trade_name": "Duo Venous Stent System"
   },
   {
@@ -5826,8 +5826,8 @@
    "id": "DEN230050",
    "pathway": "De Novo",
    "product_code": "QZA",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "GOOGL",
+   "ticker_match": "alias",
    "trade_name": "Body Temperature Software (BTS)"
   },
   {
@@ -5942,8 +5942,8 @@
    "supplement_number": "S048",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne CDx (F1CDx)"
   },
   {
@@ -6153,8 +6153,8 @@
    "supplement_number": "S011",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne Liquid CDx (F1LCDx)"
   },
   {
@@ -6174,8 +6174,8 @@
    "supplement_number": "S043",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne CDx (F1CDx)"
   },
   {
@@ -6877,8 +6877,8 @@
    "supplement_number": "S010",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne Liquid CDx (F1 Liquid CDx)"
   },
   {
@@ -7051,8 +7051,8 @@
    "id": "DEN220027",
    "pathway": "De Novo",
    "product_code": "QWH",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMO",
+   "ticker_match": "alias",
    "trade_name": "B\u00b7R\u00b7A\u00b7H\u00b7M\u00b7S sFlt-1/ PlGF KRYPTOR Test System"
   },
   {
@@ -7204,8 +7204,8 @@
    "supplement_number": "S005",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne Liquid CDx (F1 Liquid CDx)"
   },
   {
@@ -7563,8 +7563,8 @@
    "id": "DEN220039",
    "pathway": "De Novo",
    "product_code": "QVF",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QDEL",
+   "ticker_match": "alias",
    "trade_name": "Sofia 2 SARS Antigen+ FIA, Sofia 2 SARS Antigen+ FIA Control Swab Set"
   },
   {
@@ -7642,8 +7642,8 @@
    "supplement_number": "S013",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA PD-L1 (SP263) Assay"
   },
   {
@@ -7843,8 +7843,8 @@
    "supplement_number": "S004",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne Liquid CDx (F1LCDx)"
   },
   {
@@ -7859,8 +7859,8 @@
    "id": "DEN220012",
    "pathway": "De Novo",
    "product_code": "QKW",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SYK",
+   "ticker_match": "alias",
    "trade_name": "Tornier Pyrocarbon Humeral Head"
   },
   {
@@ -7964,8 +7964,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA FOLR1 (FOLR-2.1) RxDx Assay"
   },
   {
@@ -7980,8 +7980,8 @@
    "id": "DEN200044",
    "pathway": "De Novo",
    "product_code": "QUE",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RVTY",
+   "ticker_match": "alias",
    "trade_name": "Eonis SCID-SMA Kit"
   },
   {
@@ -8096,8 +8096,8 @@
    "supplement_number": "S047",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "PATHWAY anti-HER-2/neu (4B5) Rabbit Monoclonal Primary Antibody"
   },
   {
@@ -8439,8 +8439,8 @@
    "id": "DEN220006",
    "pathway": "De Novo",
    "product_code": "QSW",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "ProdiGI"
   },
   {
@@ -8460,8 +8460,8 @@
    "supplement_number": "S014",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne CDx"
   },
   {
@@ -8608,8 +8608,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "OFIX",
+   "ticker_match": "alias",
    "trade_name": "AccelStimTM Bone Growth Stimulator"
   },
   {
@@ -8803,8 +8803,8 @@
    "supplement_number": "S015",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "PHG",
+   "ticker_match": "alias",
    "trade_name": "Stellarex 0.035OTW Drug-coated Angioplasty Balloon"
   },
   {
@@ -8924,8 +8924,8 @@
    "supplement_number": "S029",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne CDx (F1CDx)"
   },
   {
@@ -9140,8 +9140,8 @@
    "id": "DEN210024",
    "pathway": "De Novo",
    "product_code": "QRJ",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "PHG",
+   "ticker_match": "alias",
    "trade_name": "CavaClear Laser Sheath"
   },
   {
@@ -9462,8 +9462,8 @@
    "supplement_number": "S010",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA PD-L1 (SP263) Assay"
   },
   {
@@ -9805,8 +9805,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA MMR RxDx Panel"
   },
   {
@@ -9931,8 +9931,8 @@
    "supplement_number": "S001",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne Liquid CDx (F1 Liquid CDx)"
   },
   {
@@ -10268,8 +10268,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA MMR RxDx Panel"
   },
   {
@@ -10395,8 +10395,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BHC",
+   "ticker_match": "alias",
    "trade_name": "ClearVisc Ophthalmic Viscosurgical Device (OVD)"
   },
   {
@@ -10517,8 +10517,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "Elecsys Anti-HBs II, PreciControl Anti-HBs, Anti-HBs CalCheck"
   },
   {
@@ -10591,8 +10591,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "Elecsys Anti-HBe, PreciControl Anti-HBe"
   },
   {
@@ -10913,8 +10913,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne Liquid CDx"
   },
   {
@@ -10971,8 +10971,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne Liquid CDx (F1 Liquid CDx)"
   },
   {
@@ -10992,8 +10992,8 @@
    "supplement_number": "S017",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne CDx (F1CDx)"
   },
   {
@@ -11408,8 +11408,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne Liquid CDx (F1 Liquid CDx)"
   },
   {
@@ -11524,8 +11524,8 @@
    "id": "DEN200015",
    "pathway": "De Novo",
    "product_code": "QLX",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "cobas EBV, cobas EBV/BKV Control Kit, cobas Buffer Negative Control Kit"
   },
   {
@@ -11545,8 +11545,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "HER2 Dual ISH DNA Probe Cocktail"
   },
   {
@@ -11608,8 +11608,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "cobas\u00ae EZH2 Mutation Test"
   },
   {
@@ -11650,8 +11650,8 @@
    "supplement_number": "S016",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne CDx (F1CDx)"
   },
   {
@@ -11724,8 +11724,8 @@
    "supplement_number": "S015",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne CDx"
   },
   {
@@ -11766,8 +11766,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "PHG",
+   "ticker_match": "alias",
    "trade_name": "HeartStart FRx Defibrillator"
   },
   {
@@ -11787,8 +11787,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "PHG",
+   "ticker_match": "alias",
    "trade_name": "Philips HeartStart FR3 Defibrillator"
   },
   {
@@ -11824,8 +11824,8 @@
    "supplement_number": "S011",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne CDx (F1CDx)"
   },
   {
@@ -11914,8 +11914,8 @@
    "supplement_number": "S013",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne CDx (F1CDx)"
   },
   {
@@ -12035,8 +12035,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "cobas HPV for use on the cobas 6800/8800 Systems"
   },
   {
@@ -12161,8 +12161,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "CINtec PLUS Cytology"
   },
   {
@@ -12441,8 +12441,8 @@
    "id": "DEN180056",
    "pathway": "De Novo",
    "product_code": "QJE",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RVTY",
+   "ticker_match": "alias",
    "trade_name": "GSP Neonatal Creatine Kinase - MM kit"
   },
   {
@@ -12462,8 +12462,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "CentriMag Circulatory Support System"
   },
   {
@@ -12478,8 +12478,8 @@
    "id": "DEN190016",
    "pathway": "De Novo",
    "product_code": "QIV",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "cobas vivoDx MRSA"
   },
   {
@@ -12499,8 +12499,8 @@
    "supplement_number": "S006",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "FoundationOne CDx"
   },
   {
@@ -12615,8 +12615,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "COO",
+   "ticker_match": "alias",
    "trade_name": "MiSight 1 Day (omafilcon A) Soft (Hydrophilic) Contact Lenses for Daily Wear"
   },
   {
@@ -12657,8 +12657,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MYGN",
+   "ticker_match": "alias",
    "trade_name": "myChoice HRD CDx"
   },
   {
@@ -12941,8 +12941,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "PHG",
+   "ticker_match": "alias",
    "trade_name": "HeartStart OnSite Defibrillator (Model M5066A) and HeartStart Home Defibrillator (Model M5068A)"
   },
   {
@@ -13284,8 +13284,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "PHG",
+   "ticker_match": "alias",
    "trade_name": "Tack Endovascular System (6F)"
   },
   {
@@ -13342,8 +13342,8 @@
    "id": "DEN180024",
    "pathway": "De Novo",
    "product_code": "QFX",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DHR",
+   "ticker_match": "alias",
    "trade_name": "Leica FL400"
   },
   {
@@ -13495,8 +13495,8 @@
    "supplement_number": "S009",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA PD-L1(SP142) Assay."
   },
   {
@@ -13632,8 +13632,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TFX",
+   "ticker_match": "alias",
    "trade_name": "MANTA Vascular Closure Device"
   },
   {
@@ -14033,8 +14033,8 @@
    "supplement_number": "S024",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": "HAE",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "VASCADE MVP Venous Vascular Closure System (VVCS)"
   },
   {
@@ -14049,8 +14049,8 @@
    "id": "DEN180030",
    "pathway": "De Novo",
    "product_code": "QDR",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMO",
+   "ticker_match": "alias",
    "trade_name": "QMS Plazomicin Immunoassay"
   },
   {
@@ -14952,8 +14952,8 @@
    "id": "DEN170086",
    "pathway": "De Novo",
    "product_code": "QBR",
-   "ticker": "ABBV",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "TrueTear Intranasal Tear Neurostimulator"
   },
   {
@@ -15982,8 +15982,8 @@
    "id": "DEN170030",
    "pathway": "De Novo",
    "product_code": "PZJ",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA anti-MLH-1(M1) Mouse Monoclonal Primary Antibody, VENTANA anti-PMS2 (A16-4) Mouse Monoclonal Primary Antibody, VENTANA anti-MSH2 (G219-1129)  Mouse Monoclonal Primary Antibody, VENTANA anti-MSH6 (SP 93) Mouse Monoclonal Primary Antibody, VENTANA anti-BRAF V600E (VE1) Mouse Monoclonal Primary Antibody"
   },
   {
@@ -16271,8 +16271,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "BDX",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "LUTONIX\u00ae 035 Drug Coated Balloon PTA Catheter, Model 9010"
   },
   {
@@ -16582,8 +16582,8 @@
    "id": "DEN160047",
    "pathway": "De Novo",
    "product_code": "PWD",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DHR",
+   "ticker_match": "alias",
    "trade_name": "ClearLLab T1, ClearLLab T2, ClearLLab B1, ClearLLab B2, ClearLLab M"
   },
   {
@@ -16624,8 +16624,8 @@
    "supplement_number": "S207",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "LIVN",
+   "ticker_match": "alias",
    "trade_name": "VNS THERAPY SYSTEM"
   },
   {
@@ -16682,8 +16682,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "COO",
+   "ticker_match": "alias",
    "trade_name": "MARA\u0099 Vapor System, MARA\u0099 Vapor Probe Procedure Kit, MARA\u0099 Vapor Generator and MARA\u0099 Vapor Generator Accessory Kit"
   },
   {
@@ -16745,8 +16745,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "COBAS CMV"
   },
   {
@@ -16819,8 +16819,8 @@
    "id": "DEN170019",
    "pathway": "De Novo",
    "product_code": "PSL",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DHR",
+   "ticker_match": "alias",
    "trade_name": "Vitamin D 200M Assay for the Topaz System"
   },
   {
@@ -16856,8 +16856,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA PD-L1 (SP263) ASSAY"
   },
   {
@@ -16919,8 +16919,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "BDX",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "LIFESTREAM BALLOON EXPANDABLE VASCULAR COVERED STENT"
   },
   {
@@ -16967,8 +16967,8 @@
    "id": "DEN160056",
    "pathway": "De Novo",
    "product_code": "PSY",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "PHG",
+   "ticker_match": "alias",
    "trade_name": "Philips IntelliSite Pathology Solution"
   },
   {
@@ -17062,8 +17062,8 @@
    "supplement_number": "S020",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": "ABBV",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "JUVEDERM VOLLURE XC"
   },
   {
@@ -17099,8 +17099,8 @@
    "id": "DEN160019",
    "pathway": "De Novo",
    "product_code": "PRB",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "CINtec Histology (50 tests), CINtec Histology (250 tests)"
   },
   {
@@ -17294,8 +17294,8 @@
    "supplement_number": "S009",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": "BDX",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "LUTONIX 035 DRUG COATED BALLOON PTA CATHETER"
   },
   {
@@ -17452,8 +17452,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "Elecsys HBsAg II/Elecsys HBsAg Confirmatory Test/ PreciControl HBsAg II"
   },
   {
@@ -17595,8 +17595,8 @@
    "id": "DEN150057",
    "pathway": "De Novo",
    "product_code": "PQO",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "Elecsys AMH, AMH CalSet, PreciControl AMH, AMH CalCheck 5"
   },
   {
@@ -17695,8 +17695,8 @@
    "supplement_number": "S045",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": "JNJ",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "IDESIGN ADVANCED WAVESCAN STUDIO, STAR EXCIMER LASER SYSTEM"
   },
   {
@@ -17737,8 +17737,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "ABT",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "AMPLATZER PFO OCCLUDER"
   },
   {
@@ -17795,8 +17795,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA PD-L1 (SP142) Assay"
   },
   {
@@ -17874,8 +17874,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "cobas EGFR MUTATION TEST v2"
   },
   {
@@ -18048,8 +18048,8 @@
    "id": "DEN150049",
    "pathway": "De Novo",
    "product_code": "POL",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SYK",
+   "ticker_match": "alias",
    "trade_name": "Modified Trevo ProVue Retriever, Trevo XP ProVue Retriever 4x20mm, Trevo XP ProVue Retriever 3x20mm, Trevo XP ProVue Retriever 6x25mm, Trevo XP ProVue Retriever 4x30mm"
   },
   {
@@ -18322,8 +18322,8 @@
    "supplement_number": "S065",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": "JNJ",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "TECNIS SYMFONY EXTENDED RANGE OF VISION INTRAOCULAR LENS"
   },
   {
@@ -18380,8 +18380,8 @@
    "supplement_number": "S017",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "COBAS HPV TEST, 240 TESTS; COBAS HPV TEST, 960 TESTS"
   },
   {
@@ -18575,8 +18575,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "cobas EGFR MUTATION TEST v2"
   },
   {
@@ -18596,8 +18596,8 @@
    "supplement_number": "S018",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": "ABBV",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "JUVEDERM VOLBELLA XC"
   },
   {
@@ -18617,8 +18617,8 @@
    "supplement_number": "S037",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": "BDX",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "BARD LIFESTENT VASCULAR STENT SYSTEM"
   },
   {
@@ -18638,8 +18638,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA PD-L1(SP142) CDX ASSAY"
   },
   {
@@ -18675,8 +18675,8 @@
    "supplement_number": "S002",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": "BDX",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "FLUENCY PLUS ENDOVASCULAR STENT GRAFT"
   },
   {
@@ -18791,8 +18791,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "BDX",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "TRIDYNE VASCULAR SEALANT"
   },
   {
@@ -19044,8 +19044,8 @@
    "id": "DEN150009",
    "pathway": "De Novo",
    "product_code": "PMT",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMO",
+   "ticker_match": "alias",
    "trade_name": "B.R.A.H.M.S PCT sensitive KRYPTOR"
   },
   {
@@ -19107,8 +19107,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "ABT",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "Axium Neurostimulator System"
   },
   {
@@ -19128,8 +19128,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "A",
+   "ticker_match": "alias",
    "trade_name": "PD-L1 IHC 28-8 pharmDx"
   },
   {
@@ -19191,8 +19191,8 @@
    "supplement_number": "S042",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "IART",
+   "ticker_match": "alias",
    "trade_name": "INTEGRA(R) DERMAL REGENERATION TEMPLATE,INTEGRA(R) MESHED DERMAL REGENERATION TEMPLATE,OMNIGRAFT (TM) DERMAL REGENERATIO"
   },
   {
@@ -19481,8 +19481,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "COBAS HCV TEST"
   },
   {
@@ -19502,8 +19502,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "COBAS HBV TEST"
   },
   {
@@ -19681,8 +19681,8 @@
    "supplement_number": "S044",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": "ABBV",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "JUVEDERM ULTRA XC INJECTABLE GEL"
   },
   {
@@ -20023,8 +20023,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "VENTANA ALK (D5F3) CDX ASSAY"
   },
   {
@@ -20044,8 +20044,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "ABT",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "BRIO NEUROSTIMULATION SYSTEM"
   },
   {
@@ -20270,8 +20270,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "COBAS KRAS MUTATION TEST"
   },
   {
@@ -20291,8 +20291,8 @@
    "supplement_number": "S044",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": "JNJ",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "STAR S4 IR EXCIMER LASER SYSTEM WITH IDESIGN WAVESCAN STUDIO SYSTEM"
   },
   {
@@ -20491,8 +20491,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SYK",
+   "ticker_match": "alias",
    "trade_name": "ADHERUS AUTOSPRAY DURAL SEALANT"
   },
   {
@@ -20644,8 +20644,8 @@
    "supplement_number": "S036",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": "BDX",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "PROGEL PLEURAL AIR LEAK SEALANT"
   },
   {
@@ -20844,8 +20844,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MYGN",
+   "ticker_match": "alias",
    "trade_name": "BRACANALYSIS CDX"
   },
   {
@@ -20897,8 +20897,8 @@
    "supplement_number": "S049",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": "JNJ",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "TECNIS MULTIFOCAL 1-PIECE INTRAOCULAR LENS (IOL)"
   },
   {
@@ -20913,8 +20913,8 @@
    "id": "DEN140010",
    "pathway": "De Novo",
    "product_code": "PJI",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RVTY",
+   "ticker_match": "alias",
    "trade_name": "PERKINELMER ENLITE NEONATAL TREC TEST SYSTEM"
   },
   {
@@ -21119,8 +21119,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "BDX",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "LUTONIX DRUG COATED BALLOON PTA CATETER"
   },
   {
@@ -21251,8 +21251,8 @@
    "id": "DEN120017",
    "pathway": "De Novo",
    "product_code": "PCB",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Medtronic DUET External Drainage and Monitoring System"
   },
   {
@@ -21383,8 +21383,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "BDX",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "FLUENCY PLUS ENDOVASCULAR STENT GRAFT"
   },
   {
@@ -21520,8 +21520,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "ABT",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "CARDIOMEMS HF PRESSURE MEASUREMENT SYSTEM"
   },
   {
@@ -21578,8 +21578,8 @@
    "id": "DEN140004",
    "pathway": "De Novo",
    "product_code": "PGI",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QDEL",
+   "ticker_match": "alias",
    "trade_name": "QUIDEL MOLECULAR DIRECT HSV 1 +2/VZV ASSAY"
   },
   {
@@ -21673,8 +21673,8 @@
    "supplement_number": "S008",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "COBAS HPV TEST"
   },
   {
@@ -21689,8 +21689,8 @@
    "id": "DEN140005",
    "pathway": "De Novo",
    "product_code": "PGX",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QDEL",
+   "ticker_match": "alias",
    "trade_name": "LYRA DIRECT STREP ASSAY"
   },
   {
@@ -21768,8 +21768,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "SUPERA PERIPHERAL STENT SYSTEM"
   },
   {
@@ -22048,8 +22048,8 @@
    "supplement_number": "S008",
    "supplement_reason": null,
    "supplement_type": "Panel Track",
-   "ticker": "ABT",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "THERAPY COOL FLEX ABLATION CATHETER"
   },
   {
@@ -22207,8 +22207,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "ABT",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "MITRACLIP DELIVERY SYSTEM"
   },
   {
@@ -22228,8 +22228,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "ABBV",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "JUVEDERM VOLUMA XC"
   },
   {
@@ -22629,8 +22629,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "MENTOR MEMORYSHAPE BREAST IMPLANTS"
   },
   {
@@ -22666,8 +22666,8 @@
    "id": "DEN130002",
    "pathway": "De Novo",
    "product_code": "PDJ",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "TINA-QUANT HBA1C GEN. 2 TEST SYSTEM"
   },
   {
@@ -22787,8 +22787,8 @@
    "supplement_number": "S039",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": "JNJ",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "TECNIS TORIC 1-PEICE INTRAOCULAR LENS"
   },
   {
@@ -22892,8 +22892,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "ABBV",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "NATRELLE HIGHLY COHESIVE SILICONE-FILLED BREAST IMPLANTS"
   },
   {
@@ -22934,8 +22934,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "HAE",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "VASCADE VASCULAR CLOSURE SYSTEM"
   },
   {
@@ -23413,8 +23413,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "OMNILINK ELITE PERIPHERAL BALLOON-EXPANDABLE STENT SYSTEM"
   },
   {
@@ -23471,8 +23471,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "COBAS\u00ae AMPLIPREP/COBAS\u00ae TAQMAN\u00ae CMV TEST (CAP/CTM CMV TEST)"
   },
   {
@@ -23492,8 +23492,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "JNJ",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "HEALON ENDOCOAT OPVISCOSURGICAL OPHTHALMIC DEVICE (OVD) (3% SODIUM HYALURONATE)"
   },
   {
@@ -23550,8 +23550,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DHR",
+   "ticker_match": "alias",
    "trade_name": "ACCESS HYBRITECH P2PSA ON THE ACCESS IMMUNOASSAY SYSTEMS"
   },
   {
@@ -23635,8 +23635,8 @@
    "id": "DEN110016",
    "pathway": "De Novo",
    "product_code": "OXT",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "PERCUTANEOUS SURGICAL SET WITH 5MM OR 10MM ATTACHMENTS"
   },
   {
@@ -23672,8 +23672,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DHR",
+   "ticker_match": "alias",
    "trade_name": "BOND ORACLE HER2 IHC SYSTEM"
   },
   {
@@ -24082,8 +24082,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "ABT",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "THERAPY COOL PATH DUO/ SAFIRE BLU DUO ABLATION CATHETER AND IBI 1500T9-CP V1.6 CARDIAC ABLATION GENERATOR"
   },
   {
@@ -24182,8 +24182,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "ELECSYS ANTI-HBC IGM IMMUNOASSAY AND ELECSYS PRECICONTROL ANTI-HBC IGM"
   },
   {
@@ -24219,8 +24219,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "ELECSYS ANTI-HBC IGM IMMUNOASSAY & ELECSYS PREICONTROL ANTI-HBC IGM FOR USE ON THE MODULAR ANAYTICS E170 IMMUNOASSAY ANA"
   },
   {
@@ -24440,8 +24440,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "ELECSYS ANTI-HBC IGM IMMUNOASSAY AND ELECSYS PRECICONTROL ANTI-HBC IGM"
   },
   {
@@ -24461,8 +24461,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "ASSURANT COBALT ILIAC BALLOON-EXPANDABLE STENT SYSTEM"
   },
   {
@@ -24545,8 +24545,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SNY",
+   "ticker_match": "alias",
    "trade_name": "LEGOO"
   },
   {
@@ -24587,8 +24587,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "COBAS 4800 BRAF V600 MUTATION TEST"
   },
   {
@@ -24650,8 +24650,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "QDEL",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "VITROS IMMUNODIAGNOSTIC PRODUCTS ANTI-HBE REAGENT PACK/ANTI-HBE CALIBRATOR/ANTI HBE CONTROLS"
   },
   {
@@ -24687,8 +24687,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "ELECSYS ANTI-HBC IMMUNOASSAY, ELECSYS PRECICONTROL ANTI-HBC FOR USE ON THE ELECSYS 2010 IMMUNOASSAY ANALYZER"
   },
   {
@@ -24708,8 +24708,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "ELECSYS ANTI-HBC IMMUNOASSAY & ELECSYS PRECICONTROL ANTI-HBC"
   },
   {
@@ -24729,8 +24729,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "INFORM HER2 DUAL ISH DNA PROBE COCKTAIL"
   },
   {
@@ -24855,8 +24855,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "QDEL",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "VITROS IMMUNODIAGNOSTIC PRODUCTS HBEAG REAGENT PACK/PRODUCTS HBEAG CALIBRATOR/PRODUCTS HBE CONTROLS"
   },
   {
@@ -24939,8 +24939,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "ABT",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "ST JUDE MEDICAL TRIFECTA VALVE"
   },
   {
@@ -24960,8 +24960,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "COBAS HPV TEST"
   },
   {
@@ -25329,8 +25329,8 @@
    "supplement_number": "S010",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": "BDX",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "LIFESTENT AND LIFESTENT XL VASCULAR STENT SYSTEMS"
   },
   {
@@ -25650,8 +25650,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "ELECSYS ANTI-HCV IMMUNOASSAY & ELECSYS PRECICONTROL ANTI-HCV FOR USE ON MODULAR ANALYTICS E170 IMMUNOSSAY ANALYZER"
   },
   {
@@ -25671,8 +25671,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "ELECSYS ANTI-HCV IMMUNOASSAY & ELECSYS PRECICONTROL ANTI-HCV FOR USE ON COBAS E601 IMMUNOSSAY ANALYZER"
   },
   {
@@ -25692,8 +25692,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "ELECSYS ANTI-HCV IMMUNOASSAY, ELECSYS PRECICONTROL ANTI-HCV FOR USE ON COBAS E411 IMMUNOSSAY ANALYZER"
   },
   {
@@ -25755,8 +25755,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "HAE",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "QUICK-CLOSE VASCULAR SUTURING SYSTEM (QUICK-CLOSE SYSTEM)"
   },
   {
@@ -25839,8 +25839,8 @@
    "supplement_number": "S005",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": "ABT",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "THORATEC HEARTMATE II LEFT VENTRICULAR ASSIST SYSTEM"
   },
   {
@@ -25860,8 +25860,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "BDX",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "PROGEL PLEURAL AIR LEAK SEALANT"
   }
  ],
