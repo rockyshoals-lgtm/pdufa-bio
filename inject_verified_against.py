@@ -255,6 +255,14 @@ def census_goal(slug):
     if _GOALS is None:
         p = os.path.join(HERE, "_decision_goal_dates.json")
         _GOALS = json.load(io.open(p, encoding="utf-8")) if os.path.exists(p) else {}
+        # 2026-12-01: a goal date read by hand from the sponsor's own dated document, for a decision page the census
+        # does not cover (Infilbray, SNY-2026-11-18: Sanofi's May 28, 2026 release gives Nov 25, 2026; the page said
+        # "none on record"). The census rewrites its ledger every run, so hand entries live in their own file.
+        pm = os.path.join(HERE, "_decision_goal_dates_manual.json")
+        if os.path.exists(pm):
+            for k, v in json.load(io.open(pm, encoding="utf-8")).items():
+                if not k.startswith("_"):
+                    _GOALS.setdefault(k, v)
     g = _GOALS.get(slug or "")
     st = (g or {}).get("source_type") or "sponsor"
     fda_doc = st in ("fda_review", "fda_letter")

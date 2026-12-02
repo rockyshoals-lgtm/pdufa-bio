@@ -65,6 +65,8 @@ export function liveStatus(e, today = easternToday()) {
        (resolve_past_readouts.py). A sponsor's own results release is the strongest fact and is served
        first, dated; "No topline as of {date}" replaces a bare "Window passed" once a check has run. */
     const res = e._d && e._d.resolution;
+    /* 2026-12-01: a talk or poster the company posted on its own site (no press release) is named as that. */
+    if (res && res.state === 'sponsor_release' && res.date && res.kind === 'presentation') return 'Company-posted presentation ' + String(res.date).slice(0, 10);
     if (res && res.state === 'sponsor_release' && res.date) return 'Sponsor release ' + String(res.date).slice(0, 10);
     /* 2026-11-17 stale-window check: the company itself stopped the trial (quoted and linked on the row). */
     if (res && res.state === 'company_stopped' && res.date) return 'Stopped per company ' + String(res.date).slice(0, 10);

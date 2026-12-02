@@ -1,6 +1,6 @@
 {
  "count": 1337,
- "fetched": "2026-11-30T22:17:07Z",
+ "fetched": "2026-12-01T22:01:56Z",
  "rows": [
   {
    "advisory_committee": "Cardiovascular",
@@ -346,8 +346,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "Liverty\u0099 TIPS Stent Graft"
   },
   {
@@ -430,8 +430,8 @@
    "supplement_number": "S005",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMO",
+   "ticker_match": "alias",
    "trade_name": "Oncomine\u0099 Dx Express Test"
   },
   {
@@ -525,8 +525,8 @@
    "id": "DEN250049",
    "pathway": "De Novo",
    "product_code": "SJD",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Libre Duo 10 Day Continuous Dual Glucose Ketone Monitoring System"
   },
   {
@@ -942,8 +942,8 @@
    "supplement_number": "S141",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "Dual Energy THERMOCOOL SMARTTOUCH SF\u0099 System"
   },
   {
@@ -984,8 +984,8 @@
    "supplement_number": "S002",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "ETHIZIA Hemostatic Patch"
   },
   {
@@ -1105,8 +1105,8 @@
    "supplement_number": "S099",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABBV",
+   "ticker_match": "alias",
    "trade_name": "SKINVIVE by JUVEDERM\u00ae"
   },
   {
@@ -1469,8 +1469,8 @@
    "supplement_number": "S039",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "HAE",
+   "ticker_match": "alias",
    "trade_name": "VASCADE MVP XL VVCS Model 800-1014XL"
   },
   {
@@ -1569,8 +1569,8 @@
    "supplement_number": "S176",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "TECNIS PureSee IOL, Model DEN00V TECNIS PureSee Toric II IOLs, Model DET150, DET225, DET300, DET375"
   },
   {
@@ -1690,8 +1690,8 @@
    "supplement_number": "S096",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Infuse Bone Graft"
   },
   {
@@ -1964,8 +1964,8 @@
    "supplement_number": "S012",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BSX",
+   "ticker_match": "alias",
    "trade_name": "FARAPULSE\u0099 Pulsed Field Ablation System (FARAWAVE\u0099 Pulsed Field Ablation Catheter, FARAWAVE\u0099 NAV Pulsed Field Ablation C"
   },
   {
@@ -2143,8 +2143,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "ETHIZIA"
   },
   {
@@ -2185,8 +2185,8 @@
    "supplement_number": "S125",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "MiniMed 780G System"
   },
   {
@@ -2791,8 +2791,8 @@
    "supplement_number": "S124",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "MiniMed 780G System"
   },
   {
@@ -2933,8 +2933,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "Simplera Sync Sensor, Guardian 4 Sensor"
   },
   {
@@ -3075,8 +3075,8 @@
    "supplement_number": "S007",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BSX",
+   "ticker_match": "alias",
    "trade_name": "FARAPULSE\u0099 Pulsed Field Ablation System (FARAWAVE\u0099 Pulsed Field Ablation Catheter, FARAWAVE\u0099 NAV Pulsed Field Ablation C"
   },
   {
@@ -3117,8 +3117,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMO",
+   "ticker_match": "alias",
    "trade_name": "Oncomine Dx Express Test"
   },
   {
@@ -3502,8 +3502,8 @@
    "supplement_number": "S118",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "MiniMed 780G System"
   },
   {
@@ -3703,8 +3703,8 @@
    "supplement_number": "S043",
    "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ALC",
+   "ticker_match": "alias",
    "trade_name": "WaveLight EX500 Laser"
   },
   {
@@ -4119,8 +4119,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "VARIPULSE\u0099 Platform (VARIPULSE\u0099 Catheter; TRUPULSE\u0099 Generator; Sterile Interface Cable; nGEN\u0099 Pump)"
   },
   {
@@ -4251,8 +4251,8 @@
    "supplement_number": "S046",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMO",
+   "ticker_match": "alias",
    "trade_name": "Oncomine Dx Target Test"
   },
   {
@@ -4568,8 +4568,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ALC",
+   "ticker_match": "alias",
    "trade_name": "UNIPURE SF6 Ophthalmic Gas in the UNIFEYE Gas Delivery System, UNIPURE SF6 Ophthalmic Gas in the UNIPEXY Gas Delivery Sy"
   },
   {
@@ -4700,8 +4700,8 @@
    "supplement_number": "S047",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "Simplera\u0099 System"
   },
   {
@@ -4769,8 +4769,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ALC",
+   "ticker_match": "alias",
    "trade_name": "UNIPURE C3F8 Ophthalmic Gas in the UNIFEYE Gas Delivery System, UNIPURE C3F8 Ophthalmic Gas in the UNIPEXY Gas Delivery"
   },
   {
@@ -5081,8 +5081,8 @@
    "id": "DEN230052",
    "pathway": "De Novo",
    "product_code": "SBA",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SENS",
+   "ticker_match": "alias",
    "trade_name": "Eversense AP CGM System"
   },
   {
@@ -5493,8 +5493,8 @@
    "supplement_number": "S043",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "XACT Carotid Stent System"
   },
   {
@@ -5588,8 +5588,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BSX",
+   "ticker_match": "alias",
    "trade_name": "FARAPULSE\u0099 Pulsed Field Ablation System (FARAWAVE\u0099 Pulsed Field Ablation Catheter, FARASTAR\u0099 Catheter Connection Cable,"
   },
   {
@@ -6195,8 +6195,8 @@
    "supplement_number": "S070",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABBV",
+   "ticker_match": "alias",
    "trade_name": "Juv\u00e9derm\u00ae Voluma\u00ae XC"
   },
   {
@@ -6290,8 +6290,8 @@
    "supplement_number": "S025",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMO",
+   "ticker_match": "alias",
    "trade_name": "Oncomine Dx Target Test"
   },
   {
@@ -6703,8 +6703,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QGEN",
+   "ticker_match": "alias",
    "trade_name": "therascreen PDGFRA RGQ PCR Kit"
   },
   {
@@ -6956,8 +6956,8 @@
    "supplement_number": "S118",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Perclose ProStyle Suture-Mediated Closure and Repair System, Perclose ProGlide Suture-Mediated Closure System"
   },
   {
@@ -7014,8 +7014,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BAX",
+   "ticker_match": "alias",
    "trade_name": "PerClot\u00ae Polysaccharide Hemostatic System"
   },
   {
@@ -7093,8 +7093,8 @@
    "supplement_number": "S059",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABBV",
+   "ticker_match": "alias",
    "trade_name": "Skinvive by Juv\u00e9derm"
   },
   {
@@ -7167,8 +7167,8 @@
    "id": "DEN210040",
    "pathway": "De Novo",
    "product_code": "QVP",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QDEL",
+   "ticker_match": "alias",
    "trade_name": "VITROS Immunodiagnostic Products Anti-SARS-CoV-2 Total Reagent Pack, VITROS Immunodiagnostic Products Anti-SARS-CoV-2 Total Calibrators"
   },
   {
@@ -7183,8 +7183,8 @@
    "id": "DEN210038",
    "pathway": "De Novo",
    "product_code": "QVP",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QDEL",
+   "ticker_match": "alias",
    "trade_name": "VITROS Immunodiagnostic Products Anti-SARS-CoV-2 IgG Reagent Pack, VITROS Immunodiagnostic Products Anti-SARS-CoV-2 IgG Calibrator"
   },
   {
@@ -7267,8 +7267,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ALC",
+   "ticker_match": "alias",
    "trade_name": "Precision7\u0099; Precision7\u0099 for Astigmatism; Precision7\u0099 Multifocal; Precision7\u0099 Multifocal Toric (serafilcon A) Soft Conta"
   },
   {
@@ -7309,8 +7309,8 @@
    "supplement_number": "S091",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "MiniMed 780G System"
   },
   {
@@ -7489,8 +7489,8 @@
    "supplement_number": "S021",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SENS",
+   "ticker_match": "alias",
    "trade_name": "Eversense\u00ae E3 Continuous Glucose Monitoring (CGM) System"
   },
   {
@@ -7943,8 +7943,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "QDOT MICRO\u0099 System"
   },
   {
@@ -8133,8 +8133,8 @@
    "supplement_number": "S031",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMO",
+   "ticker_match": "alias",
    "trade_name": "Oncomine Dx Target Test"
   },
   {
@@ -8249,8 +8249,8 @@
    "supplement_number": "S035",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMO",
+   "ticker_match": "alias",
    "trade_name": "Oncomine Dx Target Test"
   },
   {
@@ -8291,8 +8291,8 @@
    "supplement_number": "S065",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABBV",
+   "ticker_match": "alias",
    "trade_name": "Juv\u00e9derm Volux XC"
   },
   {
@@ -8966,8 +8966,8 @@
    "supplement_number": "S016",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SENS",
+   "ticker_match": "alias",
    "trade_name": "Eversense\u00ae E3 Continuous Glucose Monitoring System"
   },
   {
@@ -9620,8 +9620,8 @@
    "supplement_number": "S029",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMO",
+   "ticker_match": "alias",
    "trade_name": "Oncomine Dx Target Test (ODxT Test)"
   },
   {
@@ -9736,8 +9736,8 @@
    "supplement_number": "S028",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMO",
+   "ticker_match": "alias",
    "trade_name": "Oncomine\u0099 Dx Target Test"
   },
   {
@@ -10010,8 +10010,8 @@
    "supplement_number": "S115",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "XIENCE Alpine Everolimus Eluting Coronary Stent Systems (XIENCE Alpine EECSS), XIENCE Sierra Everolimus Eluting Coronary"
   },
   {
@@ -10052,8 +10052,8 @@
    "supplement_number": "S110",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Arctic Front Advance and Arctic Front Advance Pro Cryoablation Catheter"
   },
   {
@@ -10110,8 +10110,8 @@
    "supplement_number": "S053",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABBV",
+   "ticker_match": "alias",
    "trade_name": "Juvederm Volbella XC"
   },
   {
@@ -10131,8 +10131,8 @@
    "supplement_number": "S012",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QGEN",
+   "ticker_match": "alias",
    "trade_name": "therascreen KRAS RGQ PCR KIT"
   },
   {
@@ -10210,8 +10210,8 @@
    "supplement_number": "S124",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "TECNIS Synergy Intraocular Lens, TECNIS Synergy Toric II Intraocular Lens, TECNIS Synergy IOL with TECNIS Simplicity Del"
   },
   {
@@ -11055,8 +11055,8 @@
    "supplement_number": "S100",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "THERMOCOOL SMARTTOUCH\u00ae SF Catheter"
   },
   {
@@ -11224,8 +11224,8 @@
    "supplement_number": "S019",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMO",
+   "ticker_match": "alias",
    "trade_name": "Oncomine Dx Target Test"
   },
   {
@@ -11266,8 +11266,8 @@
    "supplement_number": "S076",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "MiniMed 770G System"
   },
   {
@@ -11387,8 +11387,8 @@
    "id": "DEN190042",
    "pathway": "De Novo",
    "product_code": "QAX",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BAX",
+   "ticker_match": "alias",
    "trade_name": "Theranova Dialyzers, Theranova 400 Dialyzer, Theranova 500 Dialyzer"
   },
   {
@@ -11508,8 +11508,8 @@
    "supplement_number": "S001",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SYK",
+   "ticker_match": "alias",
    "trade_name": "Neuroform Atlas\u00ae Stent System"
   },
   {
@@ -11587,8 +11587,8 @@
    "supplement_number": "S098",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Arctic Front Advance, Arctic Front Advance Pro and Freezor MAX Cardiac Cryoablation Catheters"
   },
   {
@@ -11687,8 +11687,8 @@
    "supplement_number": "S047",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABBV",
+   "ticker_match": "alias",
    "trade_name": "Juvederm Voluma XC for Chin Augmentation"
   },
   {
@@ -11951,8 +11951,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QGEN",
+   "ticker_match": "alias",
    "trade_name": "therascreen BRAF V600E RGQ PCR Kit"
   },
   {
@@ -12182,8 +12182,8 @@
    "supplement_number": "S126",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ALC",
+   "ticker_match": "alias",
    "trade_name": "AcrySof\u0099 IQ Vivity\u0099 Extended Vision, Toric Extended Vision, Extended Vision UV Absorbing, and Toric Extended Vision UV A"
   },
   {
@@ -12330,8 +12330,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ALC",
+   "ticker_match": "alias",
    "trade_name": "Clareon Aspheric Hydrophobic Acrylic Intraocular Lens (IOL), Clareon Toric Aspheric Hydrophobic Acrylic Intraocular Lens"
   },
   {
@@ -12715,8 +12715,8 @@
    "supplement_number": "S057",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "STAR S4 IR Excimer Laser System and iDESIGN Refractive Studio"
   },
   {
@@ -12757,8 +12757,8 @@
    "supplement_number": "S087",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ALC",
+   "ticker_match": "alias",
    "trade_name": "AcrySof IQ PanOptix Trifocal Intraocular Lens and AcrySof IQ PanOptix Toric Trifocal Intraocular Lens"
   },
   {
@@ -12920,8 +12920,8 @@
    "supplement_number": "S006",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SENS",
+   "ticker_match": "alias",
    "trade_name": "Eversense Continuous Glucose Monitoring System"
   },
   {
@@ -13004,8 +13004,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QGEN",
+   "ticker_match": "alias",
    "trade_name": "therascreen PIK3CA RGQ PCR Kit"
   },
   {
@@ -13025,8 +13025,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QGEN",
+   "ticker_match": "alias",
    "trade_name": "therascreen PIK3CA RGQ PCR Kit"
   },
   {
@@ -13094,8 +13094,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SYK",
+   "ticker_match": "alias",
    "trade_name": "Neuroform Atlas\u00ae Stent System"
   },
   {
@@ -13247,8 +13247,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QGEN",
+   "ticker_match": "alias",
    "trade_name": "therascreen FGFR RGQ RT-PCR Kit"
   },
   {
@@ -13458,8 +13458,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "Venovo Venous Stent System"
   },
   {
@@ -13748,8 +13748,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SYK",
+   "ticker_match": "alias",
    "trade_name": "LIFEPAK\u00ae CR2 Defibrillator"
   },
   {
@@ -14033,8 +14033,8 @@
    "supplement_number": "S024",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "HAE",
+   "ticker_match": "alias",
    "trade_name": "VASCADE MVP Venous Vascular Closure System (VVCS)"
   },
   {
@@ -14430,8 +14430,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ALC",
+   "ticker_match": "alias",
    "trade_name": "HYDRUS MICROSTENT"
   },
   {
@@ -14546,8 +14546,8 @@
    "supplement_number": "S017",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "FreeStyle Libre 14 Day Flash Glucose Monitoring System"
   },
   {
@@ -14604,8 +14604,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SYK",
+   "ticker_match": "alias",
    "trade_name": "Surpass Streamline Flow Diverter"
   },
   {
@@ -14625,8 +14625,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SYK",
+   "ticker_match": "alias",
    "trade_name": "LIFEPAK 1000 DEFIBRILLATOR, LIFEPAK 20 DEFIBRILLATOR/ MONITOR, LIFEPAK 20E DEFIBRILLATOR/ MONITOR, LIFEPAK 15 MONITOR/DE"
   },
   {
@@ -14741,8 +14741,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SENS",
+   "ticker_match": "alias",
    "trade_name": "EVERSENSE CONTINUOUS GLUCOSE MONITORING SYSTEM"
   },
   {
@@ -14762,8 +14762,8 @@
    "supplement_number": "S031",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "MiniMed 670G System"
   },
   {
@@ -14952,8 +14952,8 @@
    "id": "DEN170086",
    "pathway": "De Novo",
    "product_code": "QBR",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABBV",
+   "ticker_match": "alias",
    "trade_name": "TrueTear Intranasal Tear Neurostimulator"
   },
   {
@@ -15142,8 +15142,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QGEN",
+   "ticker_match": "alias",
    "trade_name": "PartoSure test"
   },
   {
@@ -15359,8 +15359,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "Guardian Connect system"
   },
   {
@@ -15412,8 +15412,8 @@
    "supplement_number": "S097",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Perclose ProGlide Suture-Mediated Closure System"
   },
   {
@@ -15449,8 +15449,8 @@
    "supplement_number": "S017",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "MiniMed 670G System"
   },
   {
@@ -15470,8 +15470,8 @@
    "supplement_number": "S021",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "MiniMed 630G System"
   },
   {
@@ -15665,8 +15665,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "SYK",
+   "ticker_match": "alias",
    "trade_name": "LIFEPAK CR\u00ae Plus Defibrillator, LIFEPAK EXPRESS\u00ae Defibrillator, and CHARGE-PAK\u00ae Battery Charger"
   },
   {
@@ -15707,8 +15707,8 @@
    "supplement_number": "S008",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BAX",
+   "ticker_match": "alias",
    "trade_name": "PreveLeak Surgical Sealant"
   },
   {
@@ -16087,8 +16087,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Freestyle Libre Flash Glucose Monitoring System"
   },
   {
@@ -16271,8 +16271,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "LUTONIX\u00ae 035 Drug Coated Balloon PTA Catheter, Model 9010"
   },
   {
@@ -16508,8 +16508,8 @@
    "supplement_number": "S048",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "STAR S4 IR Excimer Laser System and iDesign Advanced WaveScan Studio System"
   },
   {
@@ -16645,8 +16645,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TMO",
+   "ticker_match": "alias",
    "trade_name": "Oncomine Dx Target Test"
   },
   {
@@ -16919,8 +16919,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "LIFESTREAM BALLOON EXPANDABLE VASCULAR COVERED STENT"
   },
   {
@@ -16999,8 +16999,8 @@
    "id": "DEN160028",
    "pathway": "De Novo",
    "product_code": "PSU",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QGEN",
+   "ticker_match": "alias",
    "trade_name": "ipsogen JAK2 RGQ PCR Kit"
   },
   {
@@ -17062,8 +17062,8 @@
    "supplement_number": "S020",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABBV",
+   "ticker_match": "alias",
    "trade_name": "JUVEDERM VOLLURE XC"
   },
   {
@@ -17294,8 +17294,8 @@
    "supplement_number": "S009",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "LUTONIX 035 DRUG COATED BALLOON PTA CATHETER"
   },
   {
@@ -17473,8 +17473,8 @@
    "supplement_number": "S049",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ALC",
+   "ticker_match": "alias",
    "trade_name": "ACRYSOF IQ RESTOR +3.0 D MULTIFOCAL TORIC INTRAOCULAR LENS"
   },
   {
@@ -17674,8 +17674,8 @@
    "supplement_number": "S023",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ALC",
+   "ticker_match": "alias",
    "trade_name": "WAVELIGHT EX500 EXCIMER LASER SYSTEM, ALLEGRETTO WAVE EYE-Q EXCIMER LASER SYSTEM"
   },
   {
@@ -17695,8 +17695,8 @@
    "supplement_number": "S045",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "IDESIGN ADVANCED WAVESCAN STUDIO, STAR EXCIMER LASER SYSTEM"
   },
   {
@@ -17853,8 +17853,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "MiniMed 670G System"
   },
   {
@@ -17932,8 +17932,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "FREESTYLE LIBRE PRO FLASH GLUCOSE MONITORING SYSTEM"
   },
   {
@@ -18069,8 +18069,8 @@
    "supplement_number": "S073",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "FREEZOR XTRA SURGICAL CARDIAC CRYOABLATION DEVICE"
   },
   {
@@ -18169,8 +18169,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "MINIMED 630G SYSTEM WITH SMARTGUARD(TM)"
   },
   {
@@ -18206,8 +18206,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ALC",
+   "ticker_match": "alias",
    "trade_name": "CyPass Micro-Stent"
   },
   {
@@ -18322,8 +18322,8 @@
    "supplement_number": "S065",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "TECNIS SYMFONY EXTENDED RANGE OF VISION INTRAOCULAR LENS"
   },
   {
@@ -18401,8 +18401,8 @@
    "supplement_number": "S003",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "PRESTIGE LP(TM) CERVICAL DISC"
   },
   {
@@ -18422,8 +18422,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "ABSORB GT1 BIORESORBABLE VASCULAR SCAFFOLD (BVS) SYSTEM"
   },
   {
@@ -18485,8 +18485,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "IPRO2 CGM SYSTEM WITH ENLITE SENSOR"
   },
   {
@@ -18596,8 +18596,8 @@
    "supplement_number": "S018",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABBV",
+   "ticker_match": "alias",
    "trade_name": "JUVEDERM VOLBELLA XC"
   },
   {
@@ -18617,8 +18617,8 @@
    "supplement_number": "S037",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "BARD LIFESTENT VASCULAR STENT SYSTEM"
   },
   {
@@ -18675,8 +18675,8 @@
    "supplement_number": "S002",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "FLUENCY PLUS ENDOVASCULAR STENT GRAFT"
   },
   {
@@ -18791,8 +18791,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "TRIDYNE VASCULAR SEALANT"
   },
   {
@@ -19344,8 +19344,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MMED",
+   "ticker_match": "alias",
    "trade_name": "PARADIGM REAL-TIME REVEL SYSTEM"
   },
   {
@@ -19681,8 +19681,8 @@
    "supplement_number": "S044",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABBV",
+   "ticker_match": "alias",
    "trade_name": "JUVEDERM ULTRA XC INJECTABLE GEL"
   },
   {
@@ -19718,8 +19718,8 @@
    "supplement_number": "S075",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "XIENCE PRIME/LL, XPEDITION, XPEDITION SV,LL, AND ALPINE EVEROLIMUS ELUTING CORONARY STENT SYSTEM"
   },
   {
@@ -19739,8 +19739,8 @@
    "supplement_number": "S128",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "XIENCE V AND NANO EVEROLIMUS ELUTING CORONARY STENT SYSTEM"
   },
   {
@@ -20291,8 +20291,8 @@
    "supplement_number": "S044",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "STAR S4 IR EXCIMER LASER SYSTEM WITH IDESIGN WAVESCAN STUDIO SYSTEM"
   },
   {
@@ -20396,8 +20396,8 @@
    "supplement_number": "S050",
    "supplement_reason": null,
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ALC",
+   "ticker_match": "alias",
    "trade_name": "ACRYSOF IQ RESTOR +2.5 D MULTIFOCAL INTRAOCULAR LENS"
   },
   {
@@ -20644,8 +20644,8 @@
    "supplement_number": "S036",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "PROGEL PLEURAL AIR LEAK SEALANT"
   },
   {
@@ -20897,8 +20897,8 @@
    "supplement_number": "S049",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "TECNIS MULTIFOCAL 1-PIECE INTRAOCULAR LENS (IOL)"
   },
   {
@@ -21119,8 +21119,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "LUTONIX DRUG COATED BALLOON PTA CATETER"
   },
   {
@@ -21140,8 +21140,8 @@
    "supplement_number": "S066",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "XIENCE PRIME EVERLIMUS ELUTING CORONARY STENT SYSTEM, XIENCE X PEDITION EVEROLIMUS ELUTING CORONARY STENT SYSTEM"
   },
   {
@@ -21161,8 +21161,8 @@
    "supplement_number": "S122",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "XIENCE V EVEROLIMUS ELUTING CORONARY STENT SYSTEM"
   },
   {
@@ -21325,8 +21325,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "PRESTIGE LP CERVICAL DISC"
   },
   {
@@ -21383,8 +21383,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "FLUENCY PLUS ENDOVASCULAR STENT GRAFT"
   },
   {
@@ -21483,8 +21483,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QGEN",
+   "ticker_match": "alias",
    "trade_name": "ARTUS CMV RGQ MDX KIT"
   },
   {
@@ -21541,8 +21541,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QGEN",
+   "ticker_match": "alias",
    "trade_name": "THERASCREEN KRAS RGQ PCR KIT"
   },
   {
@@ -22228,8 +22228,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABBV",
+   "ticker_match": "alias",
    "trade_name": "JUVEDERM VOLUMA XC"
   },
   {
@@ -22291,8 +22291,8 @@
    "supplement_number": "S012",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ALC",
+   "ticker_match": "alias",
    "trade_name": "ALLEGRETTO WAVE EYE-Q EXCIMER LASER SYSTEM"
   },
   {
@@ -22555,8 +22555,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QGEN",
+   "ticker_match": "alias",
    "trade_name": "THERASCREEN EGFR RGQ PCR KIT"
   },
   {
@@ -22787,8 +22787,8 @@
    "supplement_number": "S039",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "TECNIS TORIC 1-PEICE INTRAOCULAR LENS"
   },
   {
@@ -22808,8 +22808,8 @@
    "supplement_number": "S080",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "PERCLOSE PROGLIDE SUTURE MEDIATED CLOSURE SYSTEM"
   },
   {
@@ -22850,8 +22850,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BAX",
+   "ticker_match": "alias",
    "trade_name": "ARTERX SURGICAL SEALANT"
   },
   {
@@ -22892,8 +22892,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABBV",
+   "ticker_match": "alias",
    "trade_name": "NATRELLE HIGHLY COHESIVE SILICONE-FILLED BREAST IMPLANTS"
   },
   {
@@ -22934,8 +22934,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "HAE",
+   "ticker_match": "alias",
    "trade_name": "VASCADE VASCULAR CLOSURE SYSTEM"
   },
   {
@@ -23492,8 +23492,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "HEALON ENDOCOAT OPVISCOSURGICAL OPHTHALMIC DEVICE (OVD) (3% SODIUM HYALURONATE)"
   },
   {
@@ -23877,8 +23877,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "ABSOLUTE PRO VASCULAR SELF-EXPANDING STENT SYSTEM"
   },
   {
@@ -24377,8 +24377,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "Xience Skypoint Everolimus Eluting Coronary Stent System"
   },
   {
@@ -24629,8 +24629,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "RX HERCULINK ELITE RENAL STENT SYSTEM"
   },
   {
@@ -24650,8 +24650,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QDEL",
+   "ticker_match": "alias",
    "trade_name": "VITROS IMMUNODIAGNOSTIC PRODUCTS ANTI-HBE REAGENT PACK/ANTI-HBE CALIBRATOR/ANTI HBE CONTROLS"
   },
   {
@@ -24792,8 +24792,8 @@
    "supplement_number": "S054",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "XIENCE NANO EVEROLIMUS ELUTING CORONARY STENT SYSTEM"
   },
   {
@@ -24855,8 +24855,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QDEL",
+   "ticker_match": "alias",
    "trade_name": "VITROS IMMUNODIAGNOSTIC PRODUCTS HBEAG REAGENT PACK/PRODUCTS HBEAG CALIBRATOR/PRODUCTS HBE CONTROLS"
   },
   {
@@ -24876,8 +24876,8 @@
    "supplement_number": "S034",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "RX ACCULINK CAROTID STENT SYSTEM"
   },
   {
@@ -24897,8 +24897,8 @@
    "supplement_number": "S045",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ALC",
+   "ticker_match": "alias",
    "trade_name": "ACRYSOF TORIC IOL & ACRYSOF IQ TORIC IOL"
   },
   {
@@ -25329,8 +25329,8 @@
    "supplement_number": "S010",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "LIFESTENT AND LIFESTENT XL VASCULAR STENT SYSTEMS"
   },
   {
@@ -25350,8 +25350,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "ARCTIC FRONT CRYOCATHETER SYSTEM"
   },
   {
@@ -25592,8 +25592,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "ETHICON OMNEX SURGICAL SEALANT"
   },
   {
@@ -25755,8 +25755,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "HAE",
+   "ticker_match": "alias",
    "trade_name": "QUICK-CLOSE VASCULAR SUTURING SYSTEM (QUICK-CLOSE SYSTEM)"
   },
   {
@@ -25860,8 +25860,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "PROGEL PLEURAL AIR LEAK SEALANT"
   }
  ],

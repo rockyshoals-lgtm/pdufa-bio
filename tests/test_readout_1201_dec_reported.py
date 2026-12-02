@@ -26,7 +26,7 @@ def main():
         bad.append(f'{CRSP_ID} link fell back to the 2026/11/2 path')
     if bad:
         print('FAIL --', '; '.join(bad)); sys.exit(1)
-    print('OK -- seven Nov 30 readouts stay Reported with their releases and the companies\' own outcome words.')
+    print('OK -- Nov 30 readouts stay Reported with their releases and the companies\' own outcome words.')
 
 
 if __name__ == '__main__':
