@@ -2,7 +2,7 @@ import SERIES from './runup_series.mjs';
 import { resolveTier, meter, TIERS, head, fail, quota402 } from './_lib.mjs';
 import crypto from 'node:crypto';
 
-/** Pro and ULTRA (API tier `quant`). The per-event daily T-120 → T+5 price path — the one thing we
+/** Pro only. The per-event daily T-120 → T+5 price path — the one thing we
  *  do NOT publish as numbers anywhere on the site. This is the actual moat. */
 export default async (req, res) => {
   const rid = 'req_' + crypto.randomUUID().slice(0, 18);

@@ -15,18 +15,19 @@ export { DATA_BUILT_AT };
 
 /* ---------------- tiers ---------------- */
 export const TIERS = {
-  anonymous: { quota: 1000,    window: 'day',   burst: 10,  depth: false, history: false },
-  free:      { quota: 10000,   window: 'month', burst: 30,  depth: false, history: false },
-  pro:       { quota: 100000,  window: 'month', burst: 120, depth: true,  history: false },
-  quant:     { quota: 2000000, window: 'month', burst: 600, depth: true,  history: true  },
+  anonymous: { quota: 1000,    window: 'day',   burst: 10,  depth: false },
+  free:      { quota: 10000,   window: 'month', burst: 30,  depth: false },
+  pro:       { quota: 100000,  window: 'month', burst: 120, depth: true  },
 };
+// 2026-12-02 (David: "Remove Ultra entirely for now"): the ULTRA tier (`quant`), its feeds /api/v1/history and
+// /api/v1/implied, and its env key list are gone. A stored key that still says `quant`
+// falls back to Free in tierFromStore (no ULTRA key was ever sold).
 const list = v => (process.env[v] || '').split(',').map(s => s.trim()).filter(Boolean);
 
 export async function resolveTier(req) {
   const key = req.headers['x-api-key'] || (req.query && req.query.key) || null;
   if (!key) return { tier: 'anonymous', key: null };
   // env lists first (manual override / internal keys)
-  if (list('API_KEYS_QUANT').includes(key)) return { tier: 'quant', key };
   if (list('API_KEYS_PRO').includes(key))   return { tier: 'pro',   key };
   if (list('API_KEYS_FREE').includes(key) || list('API_KEYS').includes(key)) return { tier: 'free', key };
   // then the paid store (Stripe-issued)
@@ -379,7 +380,7 @@ export async function serve(req, res, type) {
       source: 'pdufa.bio', license: 'Attribution + link-back required. Facts and historical statistics only — not investment advice.',
       tier: tier, quota_state: m.state, total, limit, offset, returned: data.length,
       as_of: new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }), data_built_at: DATA_BUILT_AT, request_id: rid,
-      ...(TIERS[tier].depth ? {} : { pro_features: ['runup_series','export','calendar.ics'], ultra_features: ['history','implied'], upgrade: 'https://www.pdufa.bio/pricing?ref=api_meta' }),
+      ...(TIERS[tier].depth ? {} : { pro_features: ['runup_series','export','calendar.ics'], upgrade: 'https://www.pdufa.bio/pricing?ref=api_meta' }),
     },
     data,
   });

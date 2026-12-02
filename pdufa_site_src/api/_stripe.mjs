@@ -119,7 +119,6 @@ export async function addCredits(customer, n, idemKey) {
 export const PRICES = {
   pro_monthly:  { id: process.env.STRIPE_PRICE_PRO_MONTHLY,  mode: 'subscription', tier: 'pro' },
   pro_annual:   { id: process.env.STRIPE_PRICE_PRO_ANNUAL,   mode: 'subscription', tier: 'pro' },
-  quant_monthly:{ id: process.env.STRIPE_PRICE_QUANT_MONTHLY,mode: 'subscription', tier: 'quant' },
   credits_25k:  { id: process.env.STRIPE_PRICE_CREDITS_25K,  mode: 'payment', credits: 25000 },
   credits_100k: { id: process.env.STRIPE_PRICE_CREDITS_100K, mode: 'payment', credits: 100000 },
   credits_300k: { id: process.env.STRIPE_PRICE_CREDITS_300K, mode: 'payment', credits: 300000 },

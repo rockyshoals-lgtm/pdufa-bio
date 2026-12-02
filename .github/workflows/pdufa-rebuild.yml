@@ -179,11 +179,8 @@ jobs:
       - name: "Run-up study: recompute the published statistics (single source of truth)"
         run: python runup_study_stats.py
 
-      # 2026-11-26 (David: ULTRA subscribers "get a lot of information"): the ULTRA-only feeds /api/v1/history (the whole
-      # study, allow-listed columns, never the model columns the CSV also holds) and /api/v1/implied (options-priced vs
-      # actual, decisions still in the curated study only). tests/test_history_api.py fails a stale or leaky feed.
-      - name: "Run-up study: ULTRA history and options-priced feeds from the curated study"
-        run: python build_history_api.py
+      # 2026-12-02 (David: "Remove Ultra entirely for now"): the ULTRA feeds /api/v1/history and /api/v1/implied and
+      # build_history_api.py are retired; tests/test_no_options_pages.py fails if they come back.
 
       # 2026-11-18: each decision page's run-up and decision-day chips are the study's figures for that event (306
       # pages showed an old "low→high" figure matching nothing). Before build_decision_faq.py, which quotes them.
