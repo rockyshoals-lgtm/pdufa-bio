@@ -6818,5 +6818,67 @@
  "elsunersen": {
   "name": "elsunersen",
   "synonyms": []
+ },
+ "abemaciclib": {
+  "name": "abemaciclib",
+  "synonyms": [
+   "ABEMACICLIB (LY2835219)",
+   "CDK4/6 DUAL INHIBITOR",
+   "LY-2835219",
+   "LY2835219",
+   "LY-28352192-PYRIMIDINAMINE",
+   "LY2835219 FREE BASE",
+   "VERZENIO",
+   "VERZENIOS"
+  ]
+ },
+ "aln-cfb": {
+  "name": "ALN-CFB",
+  "synonyms": []
+ },
+ "aro-alk7": {
+  "name": "ARO-ALK7",
+  "synonyms": []
+ },
+ "azetukalner": {
+  "name": "azetukalner",
+  "synonyms": [
+   "Encukalner",
+   "XEN-1101",
+   "XEN1101"
+  ]
+ },
+ "bms-986458": {
+  "name": "BMS-986458",
+  "synonyms": []
+ },
+ "bria-imt": {
+  "name": "Bria-IMT",
+  "synonyms": []
+ },
+ "luspatercept-aamt": {
+  "name": "luspatercept-aamt",
+  "synonyms": [
+   "ACE-536",
+   "Luspatercept",
+   "Luspatercept aamt",
+   "Reblozyl"
+  ]
+ },
+ "sonrotoclax": {
+  "name": "sonrotoclax",
+  "synonyms": [
+   "Bgb 11417",
+   "BGB-11417",
+   "BGB11417"
+  ]
+ },
+ "tacabrutideg": {
+  "name": "tacabrutideg",
+  "synonyms": []
+ },
+ "tersolisib": {
+  "name": "tersolisib",
+  "synonyms": []
  }
 }

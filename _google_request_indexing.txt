@@ -1,6 +1,6 @@
 # Google Search Console: request indexing for these, in order (2026-12-02 Eastern).
 # About 10 requests a day per property. Then run: python build_google_request_list.py --requested <paths>
-# Skipped: 128 known indexed (_google_indexed.json), 42 requested in the last 7 days.
+# Skipped: 147 known indexed (_google_indexed.json), 42 requested in the last 7 days.
 https://www.pdufa.bio/research/sls-deep-dive	# hub (study)
 https://www.pdufa.bio/learn	# hub (explainer)
 https://www.pdufa.bio/learn/accelerated-approval-explained	# hub (explainer)
