@@ -78,6 +78,9 @@ def presentations(r):
     for m in re.findall(r"\bpublication(?:\s+number)?\s*[:#]?\s*(\d{2,5})(?![\w.-])", txt, re.I):
         if not 1900 <= int(m) <= 2099:
             num.add(m.lstrip("0") or "0")
+    # AES numbers its posters by session and board ("poster 3.295", "poster 3.300"), printed without a "#"
+    for m in re.findall(r"\bposter\s+(\d{1,2}\.\d{3})(?![\w.-])", txt, re.I):
+        num.add(m)
     return {"num": num, "code": code}
 
 
