@@ -6779,12 +6779,6 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
-"/drug/cabozantinib": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
-},
 "/drug/cadisegliatin": {
 "checked": "2026-11-27",
 "crawled": null,
@@ -7613,12 +7607,6 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
-"/drug/ensifentrine": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
-},
 "/drug/enspryng": {
 "checked": "2026-11-29",
 "crawled": null,
@@ -7975,12 +7963,6 @@
 },
 "/drug/gsk-116": {
 "checked": "2026-11-27",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
-},
-"/drug/gtx-102": {
-"checked": "2026-11-30",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -8879,12 +8861,6 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
-"/drug/lurbinectedin": {
-"checked": "2026-11-30",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
-},
 "/drug/luspatercept": {
 "checked": "2026-11-27",
 "crawled": null,
@@ -9325,12 +9301,6 @@
 },
 "/drug/nivegacetor": {
 "checked": "2026-11-27",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
-},
-"/drug/nivolumab": {
-"checked": "2026-11-30",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -10949,12 +10919,6 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
-"/drug/topical-roflumilast": {
-"checked": "2026-11-30",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
-},
 "/drug/tp-04-kore": {
 "checked": "2026-11-30",
 "crawled": null,
@@ -11367,12 +11331,6 @@
 "checked": "2026-11-30",
 "crawled": null,
 "state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
-},
-"/drug/vsj-110": {
-"checked": "2026-11-30",
-"crawled": null,
-"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/vx-670": {
