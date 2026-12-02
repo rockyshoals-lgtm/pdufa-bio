@@ -107,8 +107,13 @@ def load_aliases(path=ALIASES):
     out = {}
     for k, v in (d.get("aliases") or {}).items():
         if isinstance(v, dict) and v.get("ticker") and v.get("source"):
-            if v.get("owned_from") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(v["owned_from"])):
-                continue  # a malformed start date drops the alias rather than guessing
+            if "owned_from" in v:
+                try:   # a malformed or empty start date drops the alias rather than guessing
+                    ok = datetime.strptime(str(v["owned_from"]), "%Y-%m-%d").strftime("%Y-%m-%d") == v["owned_from"]
+                except ValueError:
+                    ok = False
+                if not ok:
+                    continue
             out[norm(k)] = v
     return out
 

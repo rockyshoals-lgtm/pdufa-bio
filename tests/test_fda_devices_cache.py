@@ -100,12 +100,14 @@ r = D.pma_row(dict(bramble, decision_date=""), sec, aliases)
 check(r and r["ticker"] is None, f"an undated decision got a dated alias's ticker: {r and r['ticker']}")
 tmp_al = os.path.join(HERE, "tests", "_tmp_aliases.json")
 json.dump({"aliases": {"Bad Date Co": {"ticker": "ZZQF", "source": "x", "owned_from": "June 2025"},
+                       "Feb Thirty Co": {"ticker": "ZZQH", "source": "x", "owned_from": "2017-02-30"},
+                       "Empty Date Co": {"ticker": "ZZQI", "source": "x", "owned_from": ""},
                        "Good Co": {"ticker": "ZZQG", "source": "x", "owned_from": "2025-06-01"}}}, open(tmp_al, "w"))
 try:
     la = D.load_aliases(tmp_al)
 finally:
     os.remove(tmp_al)
-check(D.norm("Bad Date Co") not in la and D.norm("Good Co") in la, f"a malformed owned_from was not dropped: {sorted(la)}")
+check(not {D.norm("Bad Date Co"), D.norm("Feb Thirty Co"), D.norm("Empty Date Co")} & set(la) and D.norm("Good Co") in la, f"a malformed owned_from was not dropped: {sorted(la)}")
 r = D.pma_row(twin, sec, aliases)
 check(r and r["ticker"] is None, f"an SEC name shared by two companies gave a ticker: {r and r['ticker']}")
 

@@ -276,7 +276,8 @@
   "Foundation Medicine, Inc.": {
    "ticker": "RHHBY",
    "source": "https://www.roche.com/innovation/structure/foundation-medicine",
-   "note": "Roche's page says Foundation Medicine became an independent affiliate of the Roche Group in 2018 following the complete acquisition; most of its decisions came after. Read 2026-12-02."
+   "note": "Roche's page says Foundation Medicine became an independent affiliate of the Roche Group in 2018 following the complete acquisition; most of its decisions came after. Read 2026-12-02. Roche held a majority from 2015 but FMI stayed separately listed until Roche bought the remaining shares in its tender offer on July 31, 2018 (Roche investor update of that date), so earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2018-07-31"
   },
   "Ventana Medical Systems, Inc.": {
    "ticker": "RHHBY",
@@ -336,7 +337,8 @@
   "Covidien, LLC": {
    "ticker": "MDT",
    "source": "https://www.sec.gov/Archives/edgar/data/1613103/000161310325000091/mdt-202510kxex21.htm",
-   "note": "Medtronic completed its Covidien acquisition on 2015-01-26; Medtronic's FY2025 Exhibit 21 lists Covidien llc and Covidien LP. Read 2026-12-02."
+   "note": "Medtronic completed its Covidien acquisition on 2015-01-26; Medtronic's FY2025 Exhibit 21 lists Covidien llc and Covidien LP. Read 2026-12-02. Medtronic completed its acquisition of Covidien on January 26, 2015 (Medtronic 8-K of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2015-01-26"
   },
   "Medtronic Neurosurgery": {
    "ticker": "MDT",
@@ -351,7 +353,8 @@
   "Ev3 Neurovascular": {
    "ticker": "MDT",
    "source": "https://www.sec.gov/Archives/edgar/data/1613103/000161310325000091/mdt-202510kxex21.htm",
-   "note": "Covidien bought ev3 in 2010 and Medtronic acquired Covidien in 2015; Medtronic's FY2025 Exhibit 21 lists Ev3, Inc. The decision is from 2025. Read 2026-12-02."
+   "note": "Covidien bought ev3 in 2010 and Medtronic acquired Covidien in 2015; Medtronic's FY2025 Exhibit 21 lists Ev3, Inc. The decision is from 2025. Read 2026-12-02. ev3 came to Medtronic with Covidien, closed January 26, 2015 (Medtronic 8-K of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2015-01-26"
   },
   "Abbott": {
    "ticker": "ABT",
