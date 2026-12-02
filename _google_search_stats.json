@@ -1,11 +1,6 @@
 {
 "_note": "Google Search daily totals, from the Search Console API (gsc_index_status.py).",
 "daily": {
-"2026-09-02": {
-"clicks": 0,
-"impressions": 94,
-"position": 5.8
-},
 "2026-09-03": {
 "clicks": 1,
 "impressions": 105,

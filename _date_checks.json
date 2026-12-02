@@ -2998,11 +2998,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_pbyi_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1401667/000143774926035279/ex_1011140.htm",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/1401667/000143774926035279/ex_1011140.htm",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_pbyi_2027-12-31": {
    "checked": "2026-11-25",
@@ -3110,18 +3117,32 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_srpt_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_srpt_2026-12-31-srp1001": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_tara_2026-12-31": {
    "checked": "2026-11-25",
@@ -3222,11 +3243,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_vrtx_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_wve_2027-12-31": {
    "checked": "2026-11-25",

@@ -2942,6 +2942,11 @@
    "permanent": true
   },
   {
+   "source": "/fda-decision/MRK-2026-02-20",
+   "destination": "/fda-decision/MRK-2026-02-11",
+   "permanent": true
+  },
+  {
    "source": "/drug/aceclidine-ophthalmic-solution",
    "destination": "/drug/vizz",
    "permanent": true
@@ -3084,6 +3089,11 @@
   {
    "source": "/drug/axpaxli-phase",
    "destination": "/drug/axpaxli",
+   "permanent": true
+  },
+  {
+   "source": "/drug/azetukalner-integrated",
+   "destination": "/drug/azetukalner",
    "permanent": true
   },
   {
@@ -4459,11 +4469,6 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
-   "permanent": true
-  },
-  {
-   "source": "/fda-decision/MRK-2026-02-20",
-   "destination": "/fda-decision/MRK-2026-02-11",
    "permanent": true
   }
  ],
