@@ -21,14 +21,16 @@ def check(cond, msg):
         bad.append(msg)
 
 
-def api(rid, as_of="2026-12-01", built="2026-12-01T13:26:27Z", data=({"ticker": "ZZQA", "date": "2026-12-09"},)):
-    return json.dumps({"meta": {"as_of": as_of, "data_built_at": built, "request_id": rid, "total": 1},
+def api(rid, as_of="2026-12-01", qs="ok", built="2026-12-01T13:26:27Z", data=({"ticker": "ZZQA", "date": "2026-12-09"},)):
+    return json.dumps({"meta": {"as_of": as_of, "data_built_at": built, "request_id": rid, "quota_state": qs,
+                                "total": 1},
                        "data": list(data)}).encode()
 
 
 E = "/api/v1/events?limit=5"
 base = V.stable_digest(E, api("req_aaaa"))
 check(V.stable_digest(E, api("req_bbbb")) == base, "a new request_id alone counted as a body change")
+check(V.stable_digest(E, api("req_bbbb", qs="unmetered")) == base, "a per-request quota_state counted as a change")
 check(V.stable_digest(E, api("req_bbbb", as_of="2026-12-02")) != base, "a changed as_of was ignored")
 check(V.stable_digest(E, api("req_bbbb", built="2026-12-01T15:00:00Z")) != base, "a changed data_built_at was ignored")
 check(V.stable_digest(E, api("req_bbbb", data=({"ticker": "ZZQA", "date": "2026-12-10"},))) != base,

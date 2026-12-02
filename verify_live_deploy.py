@@ -39,11 +39,12 @@ def stable_digest(path, body):
     2026-10-17: /build-info.json carries served_at (api/build-info.mjs), so any edge MISS returned a new body.
     2026-12-02: /api/v1/* JSON carries meta.request_id, a fresh random id per request (api/v1/_lib.mjs). Run 669
     (2026-12-01 13:33Z) failed "BODY CHANGED on the last pass" on /api/v1/events?limit=5: passes 1 and 3 were edge
-    MISSes, so each got a new request_id, though the data, as_of and data_built_at were the same build. Only these
+    MISSes, so each got a new request_id, though the data, as_of and data_built_at were the same build. meta.quota_state
+    can also flip per request (a metering timeout reads "unmetered") and says nothing about the build. Only these
     per-request fields are dropped; every other byte still has to hold across passes."""
     bare = path.split("?")[0]
     drop_top = ("served_at",) if bare.endswith("build-info.json") else ()
-    drop_meta = ("request_id",) if bare.startswith("/api/") else ()
+    drop_meta = ("request_id", "quota_state") if bare.startswith("/api/") else ()
     if not (drop_top or drop_meta):
         return hashlib.md5(body).hexdigest()
     try:
@@ -57,6 +58,7 @@ def stable_digest(path, body):
             for k in drop_meta:
                 j["meta"].pop(k, None)
     return hashlib.md5(json.dumps(j, sort_keys=True).encode()).hexdigest()
+
 
 def fetch(path):
     req = urllib.request.Request(BASE + path, headers={
