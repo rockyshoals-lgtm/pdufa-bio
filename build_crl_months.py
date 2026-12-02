@@ -102,6 +102,7 @@ INFERRED = collections.Counter()
 # the FDA's letter (Summit: letter Nov 13, announced Nov 15), and these pages printed that day as "FDA action". 30 of 46
 # tracked CRLs carried the wrong day. Each row's own decision page states the FDA action day and the announcement day
 # from their sources; the pages now print those. Rows stay filed (counted, matched, linked) under their listed day.
+COMPANY = {}                           # href -> the company-announced record matched to it (set in main)
 ACTION = {}                            # href -> (FDA action day or None, announcement day or None), from the page itself
 _MONTHS = {m: i for i, m in enumerate(("January", "February", "March", "April", "May", "June", "July", "August",
                                        "September", "October", "November", "December"), 1)}
@@ -124,6 +125,15 @@ def act_label(iso, href, short=False):
     a, an = ACTION.get(href) or page_dates(href)
     if a:
         return a if short else f"FDA action {a}"
+    # 2026-12-02 (CRL round 6): no FDA record of the day (supplements are not in openFDA's release), but the
+    # red-teamed company announcement matched to this page prints the letter's date (Incyte: Feb 27, 2026) or its
+    # own date. That is the company's word, labelled as such, never called the FDA's action day.
+    rec = COMPANY.get(href)
+    if rec and rec["crl_date"]:
+        return (f"{rec['crl_date']} (letter, per {rec['company_short']})" if short
+                else f"letter dated {rec['crl_date']}, per {rec['company_short']}")
+    if rec and rec["announce_date"] == iso:
+        an = iso
     if an == iso:
         return f"{iso} (announced)" if short else f"announced {iso}"
     return f"{iso} (no FDA action day on record)" if short else f"listed {iso}; no FDA action day on record"
@@ -740,6 +750,8 @@ def main():
     ann = announced()
     trk_all = [o for v in ours.values() for o in v]
     thref = match_all(ann, trk_all)
+    byid = {r["id"]: r for r in ann}
+    COMPANY.update({h: byid[i] for i, h in thref.items() if h})
     track_start = min(alld) if alld else "9999-99"
     global TRACK_FROM
     if alld:

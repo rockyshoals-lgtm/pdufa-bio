@@ -1483,11 +1483,12 @@
  },
  "MRK-2026-02-11": {
   "checked": "2026-12-01",
-  "name": "KEYTRUDA and KEYTRUDA QLEX",
-  "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "KEYTRUDA"
-  ]
+  "date": "2026-02-10",
+  "record": "BLA 125514 S-186",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s186ltr.pdf",
+  "name": "KEYTRUDA and KEYTRUDA QLEX (pembrolizumab) with paclitaxel, with or without bevacizumab",
+  "oc": "Approved",
+  "basis": "red team 2026-12-01: FDA letter read directly (e-signed 02/10/2026)"
  },
  "MRK-2026-04-21": {
   "checked": "2026-10-03",

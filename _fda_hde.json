@@ -43,8 +43,8 @@
    "pathway": "HDE",
    "decision_code": "APPR",
    "fda_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfhde/hde.cfm?id=H240004",
-   "ticker": null,
-   "ticker_match": null
+   "ticker": "TRUMY",
+   "ticker_match": "alias"
   },
   {
    "id": "H240001",
@@ -394,8 +394,8 @@
    "pathway": "HDE",
    "decision_code": "APPR",
    "fda_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfhde/hde.cfm?id=H130005",
-   "ticker": null,
-   "ticker_match": null
+   "ticker": "TRUMY",
+   "ticker_match": "alias"
   },
   {
    "id": "H120005",

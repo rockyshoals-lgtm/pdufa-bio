@@ -904,6 +904,28 @@
    "trial": "Phase 1/2",
    "indication": "AR-mutant metastatic castration-resistant prostate cancer",
    "note": "December-window sweep 2026-11-30: reported inside the company's guided window; red-teamed against the primary release"
+  },
+  {
+   "id": "readout_cgon_2026-12-02",
+   "t": "CGON",
+   "drug": "cretostimogene grenadenorepvec (adjuvant intravesical)",
+   "reported_date": "2026-11-16",
+   "outcome": "reported",
+   "summary": "CG Oncology, Inc. reported this readout on 2026-11-16: “PIVOT-006 Phase 3 Registrational Trial Demonstrates Unprecedented Improvement in Recurrence-Free Survival (RFS) for Intermediate-Risk and High-Grade Ta Non-Muscle Invasive Bladder Cancer (NMIBC)” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/16/3403439/0/en/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-ca.html",
+   "guided_window": "2026-12-02",
+   "note": "readout mine 2026-12-01, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_rapp_2026-12-31-rap219",
+   "t": "RAPP",
+   "drug": "RAP-219",
+   "reported_date": "2026-12-01",
+   "outcome": "reported",
+   "summary": "Rapport Therapeutics, Inc. reported this readout on 2026-12-01: “Rapport Reports Favorable Tolerability and Sustained Seizure Reductions with RAP-219 in Long-Term Open-Label Trial” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/01/3412707/0/en/rapport-reports-favorable-tolerability-and-sustained-seizure-reductions-with-rap-219-in-long-term-open-label-trial.html",
+   "guided_window": "2026-12-06",
+   "note": "readout mine 2026-12-01, red-teamed against the company's release"
   }
  ]
 }

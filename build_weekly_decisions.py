@@ -83,9 +83,17 @@ def fda_record_rows(start_iso, end_iso, rows, esc, pretty):
     return note + '<div class="grid">' + "".join(out) + "</div>", len(extra), extra
 
 
-def title_counts(decided, pending, ahead):
+TITLE_MAX = 100   # fix_meta_lengths.TITLE_HARD: a longer title is cut at its last comma or semicolon
+
+
+def title_counts(decided, pending, ahead, room=None):
     """The title's answer: '2 decided (CYTK, TEVA), 1 due (VNDA)'; 'none decided or due; next VNDA Dec 12' on a quiet
-    week; the next goal date is named whenever nothing is still due this week."""
+    week; the next goal date is named whenever nothing is still due this week.
+
+    room: the characters the answer may use. fix_meta_lengths.py cuts any title over TITLE_HARD (100) at its last
+    ", " or "; ", and on Dec 2 that cut "; next VNDA Dec 12" off the quiet-week title (107 characters) in CI. When the
+    full answer does not fit, the ticker lists go first ('2 decided, 1 due'), and a quiet week reads
+    'no decisions; next VNDA Dec 12', then 'none due; next ...', then 'next ...'; the next goal date is the part kept."""
     def tks(rs):
         names = list(dict.fromkeys(str(r.get("t")) for r in rs))
         return ", ".join(names[:3]) + (f" +{len(names) - 3}" if len(names) > 3 else "")
@@ -95,9 +103,18 @@ def title_counts(decided, pending, ahead):
     if pending:
         parts.append(f"{len(pending)} due ({tks(pending)})")
     out = ", ".join(parts) or "none decided or due"
-    if not pending and ahead:
-        out += f"; next {ahead[0].get('t')} {short(dt.date.fromisoformat(str(ahead[0].get('d'))[:10]))}"
-    return out
+    nxt = (f"; next {ahead[0].get('t')} {short(dt.date.fromisoformat(str(ahead[0].get('d'))[:10]))}"
+           if not pending and ahead else "")
+    if room is None or len(out + nxt) <= room:
+        return out + nxt
+    bare = ", ".join(([f"{len(decided)} decided"] if decided else []) + ([f"{len(pending)} due"] if pending else []))
+    alts = [(bare or "none decided or due") + nxt, (bare or "no decisions") + nxt]
+    if not bare and nxt:   # red team: a 22-character span and a 5-character ticker leave 29, too few for both above
+        alts += ["none due" + nxt, nxt[2:]]
+    for alt in alts:
+        if len(alt) <= room:
+            return alt
+    return bare or "none decided or due"
 
 
 def main():
@@ -153,7 +170,8 @@ def main():
     # nothing still due, the next day-dated goal date after it (title_counts; tests/test_weekly_title.py).
     ahead = sorted((r for r in pd if str(r.get("st") or "").lower() not in ("decided", "withdrawn")
                     and r.get("dp") == "day" and str(r.get("d") or "") > sun.isoformat()), key=lambda r: str(r.get("d")))
-    title = f"FDA approval decisions this week ({span}): {title_counts(decided, pending, ahead)} | pdufa.bio"
+    head, tail = f"FDA approval decisions this week ({span}): ", " | pdufa.bio"
+    title = head + title_counts(decided, pending, ahead, room=TITLE_MAX - len(head) - len(tail)) + tail
     # Audit 2026-10-16 3b: "fda approval decision biotech" (477 impressions, 0 clicks) -- the page never said biotech.
     desc = (f"FDA approval decisions for biotech and pharma, week of {span}: {n_dec} decided"
             + ((" (" + ", ".join(str(r.get("t")) + " " + str(r.get("oc")) for r in decided[:3]) + ")") if decided else "")
@@ -162,9 +180,16 @@ def main():
         desc = (f"FDA approval decisions for biotech and pharma, week of {span}: {n_dec} decided, "
                 f"{n_pend} goal date{'s' if n_pend != 1 else ''} still ahead. Dated by FDA record.")
     if not pending and ahead:   # 2026-12-02: a quiet week's snippet says what comes next
-        nx = f" Next: {ahead[0].get('t')} {_cdn(ahead[0].get('name'))}, {pretty(ahead[0].get('d'))}."
-        if len(desc + nx) <= 200:
-            desc += nx
+        a0, a0d = ahead[0], dt.date.fromisoformat(str(ahead[0].get("d"))[:10])
+        base = desc[:-len(" Dated by FDA record.")] if desc.endswith(" Dated by FDA record.") else desc
+        # fix_meta_lengths.py trims a description over 158 (DESC_MAX), which would cut the Next sentence; take the
+        # longest form that fits, dropping the drug name and then the "Dated by FDA record." tail before the date.
+        for cand in (f"{desc} Next: {a0.get('t')} {_cdn(a0.get('name'))}, {pretty(a0.get('d'))}.",
+                     f"{desc} Next: {a0.get('t')}, {short(a0d)}.",
+                     f"{base} Next: {a0.get('t')}, {short(a0d)}."):
+            if len(cand) <= 158:
+                desc = cand
+                break
     lede = (f"FDA approval decisions for biotech and pharma this week. In the week of {span}, the FDA decided "
             f"{n_dec} tracked application{'s' if n_dec != 1 else ''}"
             + ("" if not decided else ": " + "; ".join(
