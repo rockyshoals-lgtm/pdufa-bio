@@ -9,7 +9,9 @@ tracked CRLs carried a wrong day. Checks, on every /crl/{y}, /crl/{y}/{m} and /c
 
   1. every "(..., FDA action YYYY-MM-DD)" in a lede names a tracked decision whose page states that FDA action day;
   2. every tracked-CRL table row (date cell, then the decision page link) shows that page's FDA action day, or, where
-     the page has none, marks the date "(announced)" or "(no FDA action day on record)".
+     the page has none, marks the date "(announced)" or "(no FDA action day on record)", or shows the letter date
+     printed by the red-teamed company announcement matched to that page, as "YYYY-MM-DD (letter, per Company)"
+     (2026-12-02: Zynyz, letter Feb 27, 2026 per Incyte's 8-K; the FDA's letter for a supplement is not released).
 
 Plant (must FAIL): PLANT=filed (the November page shows Summit's filing day as the FDA action day).
 
@@ -40,6 +42,9 @@ def test_crl_action_dates():
     for rows in crl.values():
         for iso, t, _, href in rows:
             by_tk.setdefault(t, []).append(href)
+    ann = b.announced()
+    byid = {r["id"]: r for r in ann}
+    company = {h: byid[i] for i, h in b.match_all(ann, [o for v in crl.values() for o in v]).items() if h}
     bad, n = [], 0
     pages = glob.glob(os.path.join(SITE, "crl", "20[0-9][0-9]", "index.html")) \
         + glob.glob(os.path.join(SITE, "crl", "20[0-9][0-9]", "*", "index.html")) \
@@ -53,7 +58,10 @@ def test_crl_action_dates():
             n += 1
             a, an = b.page_dates(href)
             cell = cell.strip()
-            ok = cell == a if a else (cell.endswith("(announced)") or cell.endswith("(no FDA action day on record)"))
+            rec = company.get(href) or {}
+            said = f"{rec['crl_date']} (letter, per {rec['company_short']})" if rec.get("crl_date") else None
+            ok = cell == a if a else (cell.endswith("(announced)") or cell.endswith("(no FDA action day on record)")
+                                      or cell == said)
             if not ok:
                 bad.append(f"{rel}: {t} row shows {cell!r}; {href} states FDA action day {a}")
         for t, iso in LEDE.findall(doc):
