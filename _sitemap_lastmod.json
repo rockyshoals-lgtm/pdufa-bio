@@ -121,15 +121,15 @@
 },
 "pdufa_site_src/calendar/index.html": {
 "date": "2026-12-02",
-"hash": "6dbfd9c351757718",
+"hash": "d55c0594c7cbe05b",
 "hv": 3,
-"ts": "2026-12-02T02:48:26-05:00"
+"ts": "2026-12-02T03:42:01-05:00"
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-02",
-"hash": "1187f145d211c518",
+"hash": "e21ae7b00d06ed7b",
 "hv": 3,
-"ts": "2026-12-02T03:10:40-05:00"
+"ts": "2026-12-02T03:41:59-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -6623,6 +6623,11 @@
 "hv": 3,
 "ts": "2026-11-20T08:21:00-05:00"
 },
+"pdufa_site_src/drug/bretisilocin/index.html": {
+"date": "2026-12-02",
+"hash": "7c3971737e65cbdf",
+"hv": 3
+},
 "pdufa_site_src/drug/breyanzi/index.html": {
 "date": "2026-11-26",
 "hash": "77c6f818f639eac7",
@@ -8159,6 +8164,11 @@
 "hv": 3,
 "ts": "2026-11-18T19:21:57-05:00"
 },
+"pdufa_site_src/drug/icotrokinra/index.html": {
+"date": "2026-12-02",
+"hash": "fc4248ab44905ac4",
+"hv": 3
+},
 "pdufa_site_src/drug/icotyde/index.html": {
 "date": "2026-11-20",
 "hash": "e280fcbb41e3dd74",
@@ -8353,9 +8363,9 @@
 },
 "pdufa_site_src/drug/index.html": {
 "date": "2026-12-02",
-"hash": "4b6c57d853f3e54b",
+"hash": "dac7519a64ef22fc",
 "hv": 3,
-"ts": "2026-12-02T02:48:29-05:00"
+"ts": "2026-12-02T03:41:56-05:00"
 },
 "pdufa_site_src/drug/inlexzo/index.html": {
 "date": "2026-11-18",
@@ -8550,6 +8560,11 @@
 "date": "2026-10-03",
 "hash": "3109dce09c6d46b9",
 "ts": "2026-10-03T15:42:48-04:00"
+},
+"pdufa_site_src/drug/jnj-7528/index.html": {
+"date": "2026-12-02",
+"hash": "bcc3216a54574bd7",
+"hv": 3
 },
 "pdufa_site_src/drug/jnj-88549968/index.html": {
 "date": "2026-11-27",
@@ -9384,6 +9399,11 @@
 "hash": "748daa6073aefb57",
 "hv": 3,
 "ts": "2026-11-27T01:44:52-05:00"
+},
+"pdufa_site_src/drug/namodenoson/index.html": {
+"date": "2026-12-02",
+"hash": "a798f37692f57a72",
+"hv": 3
 },
 "pdufa_site_src/drug/naporafenib/index.html": {
 "date": "2026-11-18",
@@ -11167,6 +11187,11 @@
 "hv": 3,
 "ts": "2026-11-27T05:50:34-05:00"
 },
+"pdufa_site_src/drug/tara-002/index.html": {
+"date": "2026-12-02",
+"hash": "d4998047366d997a",
+"hv": 3
+},
 "pdufa_site_src/drug/tarlatamab/index.html": {
 "date": "2026-11-18",
 "hash": "a61bbbf6c6b2933e",
@@ -11387,6 +11412,11 @@
 "hv": 3,
 "ts": "2026-11-18T19:21:57-05:00"
 },
+"pdufa_site_src/drug/tpst-4903/index.html": {
+"date": "2026-12-02",
+"hash": "26629ae5f86de578",
+"hv": 3
+},
 "pdufa_site_src/drug/tradipitant/index.html": {
 "date": "2026-11-27",
 "hash": "0c8bc47b954bcec0",
@@ -11562,6 +11592,11 @@
 "hv": 3,
 "ts": "2026-11-27T05:50:35-05:00"
 },
+"pdufa_site_src/drug/ubrogepant/index.html": {
+"date": "2026-12-02",
+"hash": "e472f3102b213f64",
+"hv": 3
+},
 "pdufa_site_src/drug/ubt251/index.html": {
 "date": "2026-11-27",
 "hash": "25d433d1d40fd64d",
@@ -11574,10 +11609,10 @@
 "ts": "2026-11-27T01:44:51-05:00"
 },
 "pdufa_site_src/drug/ugn-103/index.html": {
-"date": "2026-11-27",
-"hash": "9342468bbc4853ed",
+"date": "2026-12-02",
+"hash": "63368ad1d932b989",
 "hv": 3,
-"ts": "2026-11-27T01:44:52-05:00"
+"ts": "2026-12-02T03:41:57-05:00"
 },
 "pdufa_site_src/drug/ulixacaltamide/index.html": {
 "date": "2026-11-27",
@@ -11667,10 +11702,10 @@
 "ts": "2026-11-17T02:59:03-05:00"
 },
 "pdufa_site_src/drug/vax-31/index.html": {
-"date": "2026-11-18",
-"hash": "0c20087848764df4",
+"date": "2026-12-02",
+"hash": "b750b1527e51f12e",
 "hv": 3,
-"ts": "2026-11-18T19:21:57-05:00"
+"ts": "2026-12-02T03:41:56-05:00"
 },
 "pdufa_site_src/drug/vax-a1/index.html": {
 "date": "2026-11-18",
@@ -18468,9 +18503,9 @@
 },
 "pdufa_site_src/pdufa/MRK-ifinatamab-deruxtecan/index.html": {
 "date": "2026-12-02",
-"hash": "be12f9e7c95415a2",
+"hash": "af4ba26110ad055e",
 "hv": 3,
-"ts": "2026-12-02T03:10:40-05:00"
+"ts": "2026-12-02T03:41:59-05:00"
 },
 "pdufa_site_src/pdufa/MRK-keytruda/index.html": {
 "date": "2026-12-02",
@@ -19033,9 +19068,9 @@
 },
 "pdufa_site_src/readouts/2026/december/index.html": {
 "date": "2026-12-02",
-"hash": "8d533f5691eb7a4d",
+"hash": "666c9787ed393837",
 "hv": 3,
-"ts": "2026-12-02T02:48:24-05:00"
+"ts": "2026-12-02T03:41:59-05:00"
 },
 "pdufa_site_src/readouts/2026/july/index.html": {
 "date": "2026-12-02",
@@ -19051,15 +19086,15 @@
 },
 "pdufa_site_src/readouts/2026/november/index.html": {
 "date": "2026-12-02",
-"hash": "aac333034da7f128",
+"hash": "3252e4241e8e798c",
 "hv": 3,
-"ts": "2026-12-02T01:23:59-05:00"
+"ts": "2026-12-02T03:41:59-05:00"
 },
 "pdufa_site_src/readouts/2026/october/index.html": {
-"date": "2026-12-01",
-"hash": "6171a3b2410d83e0",
+"date": "2026-12-02",
+"hash": "bc3bd2d9119ea6c0",
 "hv": 3,
-"ts": "2026-12-01T00:16:46-05:00"
+"ts": "2026-12-02T03:41:59-05:00"
 },
 "pdufa_site_src/readouts/2026/september/index.html": {
 "date": "2026-12-02",
@@ -19141,9 +19176,9 @@
 },
 "pdufa_site_src/readouts/index.html": {
 "date": "2026-12-02",
-"hash": "3788bf0f40312a65",
+"hash": "ba0dccffc4fc03e5",
 "hv": 3,
-"ts": "2026-12-02T02:48:24-05:00"
+"ts": "2026-12-02T03:41:59-05:00"
 },
 "pdufa_site_src/readouts/oncology/index.html": {
 "date": "2026-12-02",
@@ -19230,15 +19265,15 @@
 },
 "pdufa_site_src/screener/index.html": {
 "date": "2026-12-02",
-"hash": "35e8da9c4e943f3b",
+"hash": "2d39f2e56b4f6239",
 "hv": 3,
-"ts": "2026-12-02T02:48:28-05:00"
+"ts": "2026-12-02T03:42:01-05:00"
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-02",
-"hash": "f97440c4a8d96fa5",
+"hash": "10a4bd76987fbb3d",
 "hv": 3,
-"ts": "2026-12-02T03:10:40-05:00"
+"ts": "2026-12-02T03:41:59-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-11-27",
@@ -19271,9 +19306,9 @@
 },
 "pdufa_site_src/ticker/ABBV/index.html": {
 "date": "2026-12-02",
-"hash": "ef110e67a72fd1d8",
+"hash": "a06cd57a75a09c17",
 "hv": 3,
-"ts": "2026-12-02T01:24:00-05:00"
+"ts": "2026-12-02T03:41:59-05:00"
 },
 "pdufa_site_src/ticker/ABCL/index.html": {
 "date": "2026-12-01",
@@ -19889,10 +19924,10 @@
 "ts": "2026-11-30T09:39:23-05:00"
 },
 "pdufa_site_src/ticker/CANF/index.html": {
-"date": "2026-11-27",
-"hash": "5b0f4c35191aecb9",
+"date": "2026-12-02",
+"hash": "42a62c9670071b32",
 "hv": 3,
-"ts": "2026-11-27T22:22:42-05:00"
+"ts": "2026-12-02T03:42:00-05:00"
 },
 "pdufa_site_src/ticker/CAPR/index.html": {
 "date": "2026-11-30",
@@ -20655,9 +20690,9 @@
 },
 "pdufa_site_src/ticker/JNJ/index.html": {
 "date": "2026-12-02",
-"hash": "60dc3f25302eb451",
+"hash": "c92d871ff943b236",
 "hv": 3,
-"ts": "2026-12-02T01:24:00-05:00"
+"ts": "2026-12-02T03:41:59-05:00"
 },
 "pdufa_site_src/ticker/JSPR/index.html": {
 "date": "2026-11-27",
@@ -21201,10 +21236,10 @@
 "ts": "2026-11-30T00:22:54-05:00"
 },
 "pdufa_site_src/ticker/PCVX/index.html": {
-"date": "2026-11-30",
-"hash": "746cd29073e73e9c",
+"date": "2026-12-02",
+"hash": "721075263c057f04",
 "hv": 3,
-"ts": "2026-11-30T09:39:23-05:00"
+"ts": "2026-12-02T03:41:59-05:00"
 },
 "pdufa_site_src/ticker/PEPG/index.html": {
 "date": "2026-11-27",
@@ -21698,10 +21733,10 @@
 "ts": "2026-11-29T20:45:05-05:00"
 },
 "pdufa_site_src/ticker/TARA/index.html": {
-"date": "2026-11-27",
-"hash": "bff7118508d46cd3",
+"date": "2026-12-02",
+"hash": "393bee8296ac90c8",
 "hv": 3,
-"ts": "2026-11-27T22:22:42-05:00"
+"ts": "2026-12-02T03:41:59-05:00"
 },
 "pdufa_site_src/ticker/TARS/index.html": {
 "date": "2026-11-30",
@@ -21762,6 +21797,11 @@
 "hash": "b1d1bdc8969c2234",
 "hv": 3,
 "ts": "2026-11-30T00:22:55-05:00"
+},
+"pdufa_site_src/ticker/TPST/index.html": {
+"date": "2026-12-02",
+"hash": "d4d72b7328c0ecae",
+"hv": 3
 },
 "pdufa_site_src/ticker/TRAW/index.html": {
 "date": "2026-11-27",
@@ -21848,10 +21888,10 @@
 "ts": "2026-11-30T09:39:23-05:00"
 },
 "pdufa_site_src/ticker/URGN/index.html": {
-"date": "2026-11-30",
-"hash": "fd8f1999f0ce1ac4",
+"date": "2026-12-02",
+"hash": "7bd12bc53eee6f8f",
 "hv": 3,
-"ts": "2026-11-30T00:22:55-05:00"
+"ts": "2026-12-02T03:41:59-05:00"
 },
 "pdufa_site_src/ticker/UTHR/index.html": {
 "date": "2026-11-30",
@@ -22041,9 +22081,9 @@
 },
 "pdufa_site_src/tickers/index.html": {
 "date": "2026-12-02",
-"hash": "68d40e39f4101201",
+"hash": "8651db4aa884ce67",
 "hv": 3,
-"ts": "2026-12-02T02:48:26-05:00"
+"ts": "2026-12-02T03:42:01-05:00"
 },
 "pdufa_site_src/vktx/index.html": {
 "date": "2026-12-02",

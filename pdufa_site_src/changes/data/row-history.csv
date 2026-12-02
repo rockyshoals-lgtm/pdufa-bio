@@ -3375,3 +3375,13 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-02 02:23 ET,ae40d7e299982b1ddecc50dbbdc84b77331bce3e,readout_stok_2026-12-07-zorevuners,STOK,"zorevunersen Phase 1/2a open-label extension studies Seizure burden outcomes, AES 2026…",row,,entered,,Guided
 2026-12-02 02:23 ET,ae40d7e299982b1ddecc50dbbdc84b77331bce3e,readout_xene_2026-12-05,XENE,"azetukalner, X-TOLE open-label extension Interim long-term tolerability and seizure…",row,,entered,,Guided
 2026-12-02 02:23 ET,ae40d7e299982b1ddecc50dbbdc84b77331bce3e,readout_xene_2026-12-05-azetukalne,XENE,"azetukalner, pooled clinical program (post hoc) Post hoc short- and long-term efficacy…",row,,entered,,Guided
+2026-12-02 03:16 ET,eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc,readout_abbv_2026-12-01,ABBV,ubrogepant (UBRELVY) Phase 3 MOSAIC results,row,,entered,,Reported
+2026-12-02 03:16 ET,eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc,readout_abbv_2026-12-01-bretisiloc,ABBV,bretisilocin Phase 2 proof-of-concept study topline results (monotherapy cohorts),row,,entered,,Reported
+2026-12-02 03:16 ET,eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc,readout_canf_2026-10-26,CANF,namodenoson Phase IIa study final results (ESMO 2026),row,,entered,,Reported
+2026-12-02 03:16 ET,eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc,readout_jnj_2026-11-30,JNJ,JNJ-7528 (JNJ-95597528) Phase 2b READY-AD topline results,row,,entered,,Reported
+2026-12-02 03:16 ET,eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc,readout_jnj_2026-12-01,JNJ,icotrokinra (ICOTYDE) Phase 2b ICONIC-CD Week 12 primary endpoint results,row,,entered,,Reported
+2026-12-02 03:16 ET,eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc,readout_pcvx_2026-12-01,PCVX,"VAX-31 Phase 2 infant dose-finding study topline safety, tolerability and IgG results",row,,entered,,Reported
+2026-12-02 03:16 ET,eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc,readout_tara_2026-11-30,TARA,TARA-002 Phase 2 ADVANCED-2 updated interim results (12-month CR),row,,entered,,Reported
+2026-12-02 03:16 ET,eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc,readout_tara_2026-11-30-tara002,TARA,TARA-002 Phase 2 STARBORN-1 interim analysis results,row,,entered,,Reported
+2026-12-02 03:16 ET,eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc,readout_tpst_2026-12-01,TPST,TPST-4903 Phase 1 DELIVER-1 initial results,row,,entered,,Reported
+2026-12-02 03:16 ET,eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc,readout_urgn_2026-12-01,URGN,UGN-103 (mitomycin) Phase 3 UTOPIA 12-month duration of response,row,,entered,,Reported

@@ -20693,6 +20693,12 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/ticker/TPST": {
+"checked": "2026-12-02",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/ticker/TRAW": {
 "checked": "2026-11-30",
 "crawled": null,

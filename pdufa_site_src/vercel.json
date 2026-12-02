@@ -3452,11 +3452,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/icotrokinra",
-   "destination": "/drug/icotyde",
-   "permanent": true
-  },
-  {
    "source": "/drug/im-1021-phase",
    "destination": "/drug/im-1021",
    "permanent": true
