@@ -114,6 +114,8 @@ def found(r):
     res, reg = d.get("resolution") or {}, d.get("registry") or {}
     ros = str(reg.get("overall_status") or "").upper()
     if res.get("state") == "sponsor_release" and res.get("date"):
+        if res.get("kind") == "presentation":  # 2026-12-01: posted on the company's site, no press release
+            return f"company-posted presentation {day(res['date'])}", res.get("url")
         return f"sponsor release {day(res['date'])}", res.get("url")
     if res.get("state") == "company_stopped" and res.get("date"):
         return f"stopped per the company {day(res['date'])}", res.get("url")
@@ -150,6 +152,75 @@ def row(tk, when, bits, site):
             f'<div class="d">{" &middot; ".join(bits)}</div></div>')
 
 
+def _co(r):
+    """Company name without its legal suffix, from build_month_pdufa_faq's rule (one spelling across the site)."""
+    from build_month_pdufa_faq import company_name
+    c = company_name(r.get("company"))
+    return c if c and c.upper() != str(r.get("t") or "").upper() else ""
+
+
+def _prog_short(r):
+    p = program(r).rstrip("…").strip()
+    if len(p) > 80 and p.find(" (") >= 15:
+        p = p[:p.find(" (")]
+    return p if len(p) <= 100 else ""
+
+
+def _item(r, when):
+    who = ", ".join(x for x in (_co(r), str(r.get("t") or "")) if x)
+    pr = _prog_short(r)
+    return f"{when}: {pr} ({who})" if pr else f"{when}: {who}"
+
+
+def summary(rows, ym, today):
+    """The plain-sentence answer to "How many clinical-trial readouts are scheduled for <Month Year>?", from the same
+    rows the page lists (2026-12-01, OMW AI citations: the answer was a bare count with no program in it)."""
+    y, m = int(ym[:4]), int(ym[5:7])
+    name = f"{MONTHS[m - 1]} {y}"
+    rep, gd, est, loose = sections(rows, ym)
+    n = len(rep) + len(gd) + len(est)
+    parts = [f"pdufa.bio currently tracks {n} clinical-trial readout{'s' if n != 1 else ''} with dates in {name}"
+             + (f", as of {MONTHS[today.month - 1]} {today.day}, {today.year}" if ym >= today.strftime('%Y-%m') else "")]
+    kinds = []
+    if rep:
+        kinds.append(f"{len(rep)} reported by the company")
+    if gd:
+        nd = sum(1 for r in gd if r.get("dp") == "day")
+        kinds.append(f"{len(gd)} with a company-guided date ({nd} on a stated day)" if nd and nd != len(gd)
+                     else f"{len(gd)} with a company-guided {'day' if nd else 'month'}")
+    if est:
+        kinds.append(f"{len(est)} ClinicalTrials.gov primary-completion estimate{'s' if len(est) != 1 else ''}")
+    parts[0] += (": " + ", ".join(kinds[:-1]) + (" and " if len(kinds) > 1 else "") + kinds[-1] + ".") if kinds else "."
+    seen, nxt = set(), []
+    for r in gd:
+        if r.get("dp") == "day" and str(r["d"]) >= today.isoformat():
+            k = (r.get("t"), _prog_short(r))
+            if k not in seen:
+                seen.add(k)
+                nxt.append(_item(r, day(r["d"]).replace(f", {y}", "")))
+    if nxt:
+        parts.append(f"The next company-guided dates: " + "; ".join(nxt[:5])
+                     + (f"; and {len(nxt) - 5} more" if len(nxt) > 5 else "") + ".")
+    mo = [r for r in gd if r.get("dp") == "month"]
+    if mo and not nxt and ym >= today.strftime("%Y-%m"):
+        items = [_item(r, "")[2:] for r in mo]
+        parts.append(f"Guided by the company for {name}, with no day given: " + "; ".join(items[:5])
+                     + (f"; and {len(items) - 5} more" if len(items) > 5 else "") + ".")
+    if rep:
+        items = [_item(r, day(r["d"]).replace(f", {y}", "") if r.get("dp") == "day" else name) for r in rep]
+        parts.append("Reported: " + "; ".join(items[:5]) + (f"; and {len(items) - 5} more" if len(items) > 5 else "") + ".")
+    if loose:
+        parts.append(f"{loose} more company-guided date{'s give' if loose != 1 else ' gives'} only a quarter or a looser "
+                     f"window ending in {name}, and {'are' if loose != 1 else 'is'} not counted here.")
+    if est:
+        parts.append("A registry estimate is when a trial is expected to finish collecting its main data, not an "
+                     "announced readout date.")
+    out = " ".join(parts)
+    # strip_dashes.py rewrites dashes in visible text later in the rebuild; the FAQ copy must stay word for word
+    out = re.sub(r"\s*[\u2014]\s*", ", ", out)
+    return re.sub(r"(?<=\w)\s*\u2013\s*(?=\w)", " to ", out)
+
+
 def render(rows, ym, today, site):
     y, m = int(ym[:4]), int(ym[5:7])
     name = f"{MONTHS[m - 1]} {y}"
@@ -162,6 +233,9 @@ def render(rows, ym, today, site):
             f"company used.")
     out.append(f'<div class="sub">{lede}</div>')
     out.append(f'<span class="count">{n} readout{"s" if n != 1 else ""}</span>')
+    if n:
+        out.append(f'<p class="rsum" style="color:#dce6f5;font-size:15px;line-height:1.6;margin:8px 0 14px">'
+                   f'{esc(summary(rows, ym, today))}</p>')
     if rep:
         out.append(f'<div class="mhead">Reported ({len(rep)})</div><div class="grid">')
         for r in rep:
@@ -204,7 +278,7 @@ def render(rows, ym, today, site):
     return "".join(out), n
 
 
-def apply(doc, blk, n):
+def apply(doc, blk, n, ans=None):
     if B in doc and E in doc:
         a, b = doc.index(B), doc.index(E) + len(E)
         new = doc[:a] + blk + doc[b:]
@@ -214,8 +288,17 @@ def apply(doc, blk, n):
             return None
         pn = re.search(r'<div class="pn">.*?</div>', doc[a:b], re.S)  # the month-to-month links stay above the rows
         new = doc[:a] + (pn.group(0) if pn else "") + blk + doc[b:]
-    return re.sub(r"currently tracks \d+ clinical-trial readouts with dates in",
-                  f"currently tracks {n} clinical-trial readouts with dates in", new)
+    new = re.sub(r"currently tracks \d+ clinical-trial readouts with dates in",
+                 f"currently tracks {n} clinical-trial readouts with dates in", new)
+    if ans:   # the FAQ answer says what the visible summary says (same text, JSON-escaped)
+        def one(m):
+            data = json.loads(m.group(1))
+            for q in (data.get("mainEntity") or []) if isinstance(data, dict) else []:
+                if str(q.get("name", "")).startswith("How many clinical-trial readouts are scheduled for"):
+                    q["acceptedAnswer"]["text"] = ans
+            return m.group(0).replace(m.group(1), json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
+        new = re.sub(r'<script type="application/ld\+json">(\{[^<]*?"FAQPage".*?)</script>', one, new, flags=re.S)
+    return new
 
 
 def month_pages(site):
@@ -241,7 +324,7 @@ def main(argv=None):
     for ym, p in sorted(month_pages(a.site)):
         doc = io.open(p, encoding="utf-8").read()
         blk, n = render(rows, ym, today, a.site)
-        new = apply(doc, blk, n)
+        new = apply(doc, blk, n, summary(rows, ym, today) if n else None)
         if new is None:
             print(f"  {p}: anchors not found; left alone")
             continue

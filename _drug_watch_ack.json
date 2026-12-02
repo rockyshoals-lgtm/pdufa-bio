@@ -131,6 +131,12 @@
    "source": "fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
    "acked": "2026-11-25",
    "reason": "Not this drug: the FDA press item is about the first limb-girdle muscular dystrophy treatment (the Welgemda approval of Nov 23, 2026, published as /fda-decision/BBIO-2026-11-23). RAP-219 is not named; matched only on the word 'acting'."
+  },
+  {
+   "slug": "bezuclastinib-summit",
+   "source": "openfda:20261124",
+   "acked": "2026-11-30",
+   "reason": "Not this drug page's application: openFDA's AP 2026-11-24 ORIG-1 is NDA221283 EKITNA (Cogent), the GIST approval with sunitinib (PEAK), the only bezuclastinib application openFDA lists (read 2026-11-30). Cogent's own Q3 2026 release (8-K EX-99.1, Nov 5, 2026) lists GIST (Nov 30), NonAdvSM (Dec 30, 2026) and AdvSM (Jun 29, 2027) as three separate PDUFA dates, and its Nov 24 release names GIST only. The SUMMIT NonAdvSM application has no FDA action."
   }
  ]
 }

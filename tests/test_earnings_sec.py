@@ -383,6 +383,24 @@ def six_k_checks():
     st, _, k, _ = S.status_6k(S.text_of(b), "2026-08-06 16:35", S.first_block(b))
     if (st, k) != ("results", "2026Q2"):
         f.append(f"6-K: Cellectis-shaped exhibit read as {st} {k}")
+    # Ascentage FY 2024 as the search showed its exhibit (2026-11-30): 'Unaudited' just before the results words is a
+    # foreign filer's annual results release, not preliminary figures; 'Preliminary' or 'Selected' still are
+    for head, want in (("Ascentage Pharma Reports Full Year 2024 Unaudited Financial Results and Business Updates",
+                        ("results", "2024FY")),
+                       ("Acme Reports Preliminary Unaudited Full Year 2024 Financial Results", ("preliminary", "2024FY")),
+                       ("Acme Announces Selected Unaudited Full Year 2024 Financial Results", ("preliminary", "2024FY")),
+                       # red team 2026-11-30: a qualified 'unaudited' still marks figures ahead of the results
+                       ("Acme Announces Estimated Unaudited Financial Results for Full Year 2024", ("preliminary", "2024FY")),
+                       ("Acme Announces Expected Unaudited Financial Results for Full Year 2024", ("preliminary", "2024FY")),
+                       ("Acme Announces Anticipated Unaudited Financial Results for Full Year 2024",
+                        ("preliminary", "2024FY")),
+                       ("Acme Reports Full Year 2024 Pro Forma Unaudited Financial Results", ("preliminary", "2024FY"))):
+        b = S.body_of("<TYPE>EX-99.1\n<SEQUENCE>2\n<FILENAME>ex99-1.htm\n<DESCRIPTION>PRESS RELEASE DATED MARCH 27, 2025"
+                      "\n<TEXT>\n<html><body><p>Exhibit 99.1</p><p>" + head + "</p><p>ROCKVILLE, Md., March 27, 2025 "
+                      "(GLOBE NEWSWIRE) -- x</p></body></html>")
+        st, _, k, _ = S.status_6k(S.text_of(b), "2025-03-27 16:05", S.first_block(b))
+        if (st, k) != want:
+            f.append(f"6-K: {head[:50]!r} read as {st} {k}, expected {want}")
     # the block alone is read only as a results headline: a buyback or licensing title stays not results
     for t in ("BioNTech Announces New ADS Repurchase Program", "Alvotech Announces Licensing Agreement with Lotus"):
         st = S.status_6k(S.text_of("<p>" + t + "</p><ul><li>Q2 2026 results</li></ul><p>MAINZ, Germany, May 7, 2026 "
@@ -399,7 +417,7 @@ def six_k_checks():
         f.append("6-K: a header-like tag inside the body was cut")
     if S.first_block("<p> - </p><p>|</p><div>" + T26 + "</div>") != T26:
         f.append("6-K: a separator line was taken as the first block")
-    # a 6-K rules change re-reads only 6-Ks read as not results
+    # a 6-K rules change re-reads only 6-Ks read as not results, preliminary or with no EX-99.1
     cache = {"rules_6k": 1, "tickers": {"ZZZ": {"filings": {
         "a": {"form": "6-K", "status": "not_results", "seen": {"text": "old"}}, "b": {"form": "6-K", "status": "results"},
         "c": {"form": "8-K", "status": "not_results"}, "d": {"form": "6-K", "status": "covered"},
@@ -409,7 +427,7 @@ def six_k_checks():
     got = {k: v.get("status") for k, v in cache["tickers"]["ZZZ"]["filings"].items()}
     if "seen" in cache["tickers"]["ZZZ"]["filings"]["a"] or set(cache["tickers"]["ZZZ"]["filings"]["g"]) != {"form"}:
         f.append("6-K: a re-opened 6-K kept what the old read saw")
-    if got != {"a": None, "b": "results", "c": "not_results", "d": "covered", "e": "no_item", "g": None} or \
+    if got != {"a": None, "b": "results", "c": "not_results", "d": "covered", "e": None, "g": None} or \
             cache["rules_6k"] != S.RULES_6K:
         f.append(f"6-K: rules change re-opened {got}")
     # read_6k keeps what it read (the exhibit's name, opening text and first block), so a 6-K read as not results
@@ -429,6 +447,57 @@ def six_k_checks():
     if st != "not_results" or seen.get("exhibit") != "ex.htm" or seen.get("block") != "Notice of General Meeting" \
             or not seen.get("text", "").startswith("Notice of General Meeting") or len(seen["text"]) > S.SEEN:
         f.append(f"6-K: read_6k kept {seen} ({st})")
+    # a 6-K with no EX-99.1 file whose own document carries the release after its dated signature (Pharming, SEC
+    # EDGAR 0001828316-24-000003, accepted 2024-03-14 06:33 ET: cover, exhibit index naming 99.1, signature, release)
+    cover = ("<p>UNITED STATES SECURITIES AND EXCHANGE COMMISSION</p><p>FORM 6-K</p><p>REPORT OF FOREIGN PRIVATE "
+             "ISSUER</p><table><tr><td>EXHIBIT INDEX</td></tr><tr><td>99.1</td><td>Pharming Group reports fourth "
+             "quarter and full year 2023 financial results</td></tr></table>")
+    sig = ("<p>SIGNATURE</p><p>Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has "
+           "duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized.</p>"
+           "<p>Pharming Group N.V.</p><p>By: /s/ Sijmen de Vries</p><p>Name: Sijmen de Vries</p><p>Title: CEO</p>"
+           "<p>Date: March 14, 2024</p>")
+    rel = ("<p>Pharming Group reports fourth quarter and full year 2023 financial results</p><p>Leiden, The "
+           "Netherlands, March 14, 2024: Pharming Group N.V. (\u201cPharming\u201d or \u201cthe Company\u201d) presents "
+           "its preliminary (unaudited) financial report for the three months and year ended December 31, 2023.</p>"
+           + "<p>" + "x " * 150 + "</p>")
+    idx6 = ('<table><tr><td>1</td><td>6-K</td><td><a href="/Archives/edgar/data/1828316/000182831624000003/'
+            'pharminggroup4q2023financi.htm">pharminggroup4q2023financi.htm</a></td><td>6-K</td></tr><tr><td>2</td>'
+            '<td>GRAPHIC</td><td><a href="/Archives/edgar/data/1828316/000182831624000003/img.jpg">img.jpg</a></td>'
+            '<td>GRAPHIC</td></tr></table>')
+    if S.ex991_of_index(idx6) or S.primary_of_index(idx6) != "pharminggroup4q2023financi.htm":
+        f.append("6-K: the filing's own document was not found by its Type column")
+    # as served (run 661): the page number opens the release and bullets, not the dateline, follow the headline
+    rel_b = ("<p>2</p><p>Pharming Group reports fourth quarter and full year 2023 financial results</p><ul><li>\u2022 "
+             "Full year 2023 total revenues increased by 19% to US$245.3 million</li><li>\u2022 Record fourth quarter "
+             "RUCONEST\u00ae revenues of US$73.3 million</li><li>\u2022 Cash and marketable securities increased to "
+             "US$215.0 million</li></ul><p>Leiden, The Netherlands, March 14, 2024: Pharming Group N.V. presents its "
+             "preliminary (unaudited) financial report.</p>" + "<p>" + "x " * 150 + "</p>")
+    for doc, want in ((cover + sig + rel, ("results", "2023Q4+FY", "6-K body")),
+                      (cover + sig + rel_b, ("results", "2023Q4+FY", "6-K body")),
+                      (cover + sig + rel_b.replace("reports fourth quarter and full year 2023 financial results",
+                                                   "publishes its 2023 Annual Report"), ("not_results", None, "6-K")),
+                      (cover + rel + sig, ("no_item", None, "6-K")),          # the usual order: release, then signature
+                      (cover + sig.replace("/s/ ", "") + rel, ("no_item", None, "6-K")),   # no signed block
+                      (sig + cover.replace("<p>UNITED STATES SECURITIES AND EXCHANGE COMMISSION</p><p>FORM 6-K</p><p>"
+                                           "REPORT OF FOREIGN PRIVATE ISSUER</p>", "") + rel,
+                       ("no_item", None, "6-K")),                            # an exhibit index right after it
+                      (cover + "<p>" + "y " * 12000 + "</p>" + sig + rel, ("no_item", None, "6-K"))):   # signed late
+        S.get = lambda u, d=doc: idx6 if u.endswith("-index.htm") else d
+        try:
+            st, _, k, where = S.read_6k("1828316", "0001828316-24-000003", "2024-03-14 06:33")
+        finally:
+            S.get = real_get
+        if (st, k, where) != want:
+            f.append(f"6-K: an embedded release read as {(st, k, where)}, expected {want}")
+    # a non-results release after the signature stays not results
+    S.get = lambda u: idx6 if u.endswith("-index.htm") else cover + sig + rel.replace(
+        "reports fourth quarter and full year 2023 financial results", "publishes its 2023 Annual Report")
+    try:
+        st = S.read_6k("1828316", "0001828316-24-000003", "2024-03-14 06:33")[0]
+    finally:
+        S.get = real_get
+    if st == "results":
+        f.append("6-K: an annual report notice after the signature read as results")
     # only 6-Ks on or up to three days after an announced day are opened
     for day, want in (("2026-10-22", True), ("2026-10-25", True), ("2026-10-26", False), ("2026-10-21", False)):
         if S.near_announced(day, ["2026-10-22"]) != want:
@@ -462,6 +531,13 @@ def six_k_checks():
         f.append(f"6-K: argenx-shaped row not used or not marked 6-K: {r}")
     if T["XXX"]["P"]["2025Q3"]["results"]:
         f.append("6-K: a 6-K whose results were not read from its EX-99.1 was used")
+    # a release read after the signature in the 6-K itself stands in the same way, titled so
+    json.dump(dict(sec, tickers={"ZZZ": {"filings": {"0001697862-25-000059": dict(six_f, where="6-K body")}}}),
+              io.open(sp, "w", encoding="utf-8"))
+    _, T = B.load(wp, sp)
+    r = T["ZZZ"]["P"]["2025Q3"]["results"]
+    if not r or B.form_of(r) != "6-K" or "in the filing itself" not in str(r.get("title")):
+        f.append(f"6-K: a release read in the 6-K itself was not used or not titled so: {r}")
     # red team 2026-11-29: a 6-K never stands in without an announced day, beside newswire results for the same
     # period in other words (H1 against Q2, nine months against Q3), or when two SEC rows claim it in other words
     def six_row(acc, k, a):
@@ -637,8 +713,8 @@ def cache_checks():
                 f.append(f"{tk} {acc}: not an 8-K with Item 2.02, a 6-K, or a kept 10-Q or 10-K")
             if x.get("form") in S.PERIODIC and not re.fullmatch(r"20\d\d-\d\d-\d\d", str(x.get("report_date") or "")):
                 f.append(f"{tk} {acc}: {x.get('form')} kept without EDGAR's period end")
-            if x.get("form") == "6-K" and x.get("status") == "results" and x.get("where") != "EX-99.1":
-                f.append(f"{tk} {acc}: 6-K results not read from its EX-99.1 headline")
+            if x.get("form") == "6-K" and x.get("status") == "results" and x.get("where") not in ("EX-99.1", "6-K body"):
+                f.append(f"{tk} {acc}: 6-K results not read from its release's headline")
             if not str(x.get("url", "")).startswith("https://www.sec.gov/Archives/edgar/data/"):
                 f.append(f"{tk} {acc}: link is not an EDGAR filing")
             if x.get("status") == "results" and not S.fresh(x.get("period_key"), B.d_of(x.get("accepted_et"))):

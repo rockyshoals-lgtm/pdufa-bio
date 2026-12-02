@@ -6798,5 +6798,25 @@
    "KER050",
    "KER-050 (ACTRIIA/B-FC)"
   ]
+ },
+ "advanced-technologies": {
+  "name": "Advanced Technologies",
+  "synonyms": []
+ },
+ "acaai-2027": {
+  "name": "ACAAI 2027",
+  "synonyms": []
+ },
+ "asbmr-2027": {
+  "name": "ASBMR 2027",
+  "synonyms": []
+ },
+ "wms-32": {
+  "name": "WMS 32",
+  "synonyms": []
+ },
+ "elsunersen": {
+  "name": "elsunersen",
+  "synonyms": []
  }
 }

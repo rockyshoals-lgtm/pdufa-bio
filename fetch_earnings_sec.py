@@ -42,7 +42,7 @@ Writes _earnings_sec.json:
       "filing_date": "2026-10-28", "form": "8-K", "items": "2.02,9.01", "url": ".../...-index.htm",
       "status": "results"|"preliminary"|"no_period"|"not_results"|"covered"|"periodic", "period": "...",
       "period_key": "2026Q3", "report_date": "2026-09-30" (10-Q and 10-K only),
-      "where": "8-K"|"EX-99.1"}}}}}
+      "where": "8-K"|"EX-99.1"|"6-K body"}}}}}
 
 Network only in CI (sec.gov is unreachable from the build sandbox); the parse rules are tested offline in
 tests/test_earnings_sec.py.
@@ -70,7 +70,7 @@ except Exception:
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from fetch_earnings_dates import is_results, period_end, period_of  # noqa: E402
+from fetch_earnings_dates import is_results, period_end, period_of, plain_unaudited  # noqa: E402
 
 CACHE = os.path.join(HERE, "_earnings_sec.json")
 NEWSWIRE = os.path.join(HERE, "_earnings_dates.json")
@@ -90,7 +90,13 @@ RULES_VERSION = 4                  # bump when the parse rules change: every ope
 # and it was read as the headline: run 641's 'seen' showed every 6-K exhibit opening "EX-99.1 2 <file>.htm EX-99.1",
 # so no 6-K was ever read as results (argenx Q1 and Q3 2026, Cellectis Q2 2026, PolyPid Q2 and Q3 2024). Those read as
 # not results or preliminary are re-read once without it
-RULES_6K = 4
+# 5: 'unaudited' just before the results words no longer makes a 6-K headline preliminary (Ascentage, March 27, 2025)
+# 6: a 6-K with no EX-99.1 file whose own document carries the release after its signature (Pharming, March 14, 2024:
+# cover, exhibit index naming 99.1, signature dated that day, then the release) is read there; 6-Ks read as having
+# no EX-99.1 are re-read once
+# 7: in that case a leading page number is dropped and the text before the first bullet is the headline block (run
+# 661 read Pharming's as not results: '2 Pharming Group reports ... results • Full year 2023 ...', no dateline in reach)
+RULES_6K = 7
 # bump when only the 8-K period rules change: 8-Ks read as results with no period are re-read (status kept meanwhile)
 # (2026-11-30, 1: a fiscal quarter whose ordinal matches the calendar quarter ending that day is that calendar quarter,
 # Incyte's 'first fiscal quarter ended March 31, 2024')
@@ -380,7 +386,13 @@ def exhibit_status(text, accepted):
     update is not a results headline."""
     head = re.sub(r"^(?:EX-99\.?1\s+)?(?:\S+\.html?\s+)?(?:Exhibit\s+99\.?1\s+)?", "", text[:600], flags=re.I)[:220]
     pub = dt.date.fromisoformat(accepted[:10]) if accepted else None
-    if P_PRELIM.search(head):
+    # 'Ascentage Pharma Reports Full Year 2024 Unaudited Financial Results and Business Updates': 'unaudited' right
+    # before the results words is the state a foreign filer's annual results release is in when it goes out (the
+    # audit comes with the 20-F), as the newswire rules already read it; 'Preliminary', 'Selected' or 'Estimated'
+    # still mark preliminary figures. 2026-11-30: Ascentage's 6-K of March 27, 2025, the day it had announced, was
+    # read as preliminary and its full year 2024 stayed on /earnings as passed with no results.
+    plain = plain_unaudited(head)
+    if P_PRELIM.search(plain):
         p, k = period_of(head, pub)
         return "preliminary", p, k
     if is_results(head):
@@ -404,6 +416,42 @@ def ex991_of_index(idx_html):
         if h and any(P_EX991.match(c) for c in cells):
             return h.group(2)
     return None
+
+
+def primary_of_index(idx_html):
+    """The file name of a filing's own 6-K document (Type '6-K' exactly, never an amendment), or None."""
+    for row in P_ROW.findall(idx_html or ""):
+        h = P_HREF.search(row)
+        cells = [text_of(c) for c in re.findall(r"(?is)<td[^>]*>(.*?)</td>", row)]
+        if h and any(c.upper() == "6-K" for c in cells):
+            return h.group(2)
+    return None
+
+
+# the signature block of a 6-K whose release follows it in the same document: 'SIGNATURE', the attestation, the
+# registrant, 'By: /s/ ...', name and title, then 'Date: March 14, 2024' (Pharming, 0001828316-24-000003)
+P_SIGNED = re.compile(r"\bSIGNATURES?\b.{0,600}?/s/.{0,300}?\bDate:?\s*(?:(?:January|February|March|April|May|June|"
+                      r"July|August|September|October|November|December)\s+\d{1,2},?\s+20\d\d|\d{1,2}\s+(?:January|"
+                      r"February|March|April|May|June|July|August|September|October|November|December)\s+20\d\d|"
+                      r"20\d\d-\d\d-\d\d)\s*", re.S)
+
+
+P_BULLET = re.compile(r"[\u2022\u25aa\u25cf\u25e6\u2023\u2043]")   # a bullet ends a headline set on its own
+SIGN_WITHIN = 20000   # characters from the document's start in which the signature must close the cover
+P_INDEX_AFTER = re.compile(r"^(?:EXHIBIT\s+INDEX|INDEX\s+TO\s+EXHIBITS|Exhibit\s+(?:No\.?|Number|Index))", re.I)
+
+
+def after_signature(text):
+    """The text after a 6-K's dated signature block, where the release is the rest of the document, or ''. Nothing
+    is read where the signature closes the document (the usual order: the block must come within the first
+    SIGN_WITHIN characters, which also bounds the search on a long filing), where no dated, signed block is found, or
+    where an exhibit index follows it (its row would read as the headline; red team #470)."""
+    head = (text or "")[:SIGN_WITHIN]
+    m = P_SIGNED.search(head)
+    rest = (text or "")[m.end():].strip() if m else ""
+    if P_INDEX_AFTER.match(rest):
+        return ""
+    return rest if len(rest) >= 200 else ""
 
 
 # Red team 2026-11-29: a 6-K's exhibit is read by its headline alone, never by the body's opening lines (Pharming's
@@ -469,13 +517,14 @@ def first_block(raw):
 
 def reopen_6k(cache):
     """On a RULES_6K change, 6-Ks read as not results are re-read; nothing else is touched (8-Ks, 6-K results, filings
-    covered by a newswire release, 6-Ks with no EX-99.1: finding the exhibit did not change). 6-Ks read as preliminary
-    are re-read too: a header's description ('PRESS RELEASE DATED ...') could have been read as the headline."""
+    covered by a newswire release). 6-Ks read as preliminary are re-read too: a header's description ('PRESS RELEASE
+    DATED ...') could have been read as the headline. 6-Ks with no EX-99.1 are re-read since rules 6, as one can carry
+    its release in its own document after the signature."""
     if cache.get("rules_6k") == RULES_6K:
         return
     for ent in (cache.get("tickers") or {}).values():
         for f in (ent.get("filings") or {}).values():
-            if f.get("form") == "6-K" and f.get("status") in ("not_results", "preliminary"):
+            if f.get("form") == "6-K" and f.get("status") in ("not_results", "preliminary", "no_item"):
                 for x in ("status", "seen", "period", "period_key", "where"):
                     f.pop(x, None)
     cache["rules_6k"] = RULES_6K
@@ -515,11 +564,23 @@ LAST_SEEN = []   # what read_6k read last: kept on a 6-K read as not results, so
 
 
 def read_6k(cik, acc, accepted):
-    """(status, period, period key, where) for one 6-K: its EX-99.1 headline only."""
+    """(status, period, period key, where) for one 6-K: its EX-99.1 headline only, or, with no EX-99.1 file, the
+    headline of a release that follows the signature in the filing's own document ('6-K body')."""
     idx = get(doc_url(cik, acc, f"{acc}-index.htm"))
     name = ex991_of_index(idx)
     if not name:
-        return "no_item", None, None, "6-K"
+        prim = primary_of_index(idx)
+        rest = after_signature(text_of(body_of(get(doc_url(cik, acc, prim)) or ""))) if prim else ""
+        if not rest:
+            return "no_item", None, None, "6-K"
+        # run 661: Pharming's release opens with the page number ('2 Pharming Group reports ...') and puts bullets,
+        # not a dateline, after the headline, so the headline is what comes before the first bullet
+        rest = re.sub(r"^\d{1,3}\s+(?=[A-Z])", "", rest)
+        b = P_BULLET.search(rest[:201])
+        block = rest[:b.start()].strip() if b else ""
+        LAST_SEEN[:] = [{"exhibit": prim, "text": rest[:SEEN], "block": block[:SEEN]}]
+        st, p, k, where = status_6k(rest, accepted, block)
+        return st, p, k, ("6-K body" if where == "EX-99.1" else where)
     rel = body_of(get(doc_url(cik, acc, name)) or "")
     text, block = text_of(rel), first_block(rel)
     LAST_SEEN[:] = [{"exhibit": name, "text": text[:SEEN], "block": block[:SEEN]}]

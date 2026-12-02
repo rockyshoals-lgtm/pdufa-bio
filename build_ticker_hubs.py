@@ -266,6 +266,7 @@ def load_data():
                                       resolution=((r.get('_d') or {}).get('resolution') or {}).get('state'),
                                       res_date=str(((r.get('_d') or {}).get('resolution') or {}).get('date') or ''),
                                       res_url=((r.get('_d') or {}).get('resolution') or {}).get('url'),
+                                      res_kind=((r.get('_d') or {}).get('resolution') or {}).get('kind'),
                                       reg_status=str(((r.get('_d') or {}).get('registry') or {}).get('overall_status') or ''),
                                       drug_page=_drug_page(r)))
             nm = r.get('company')
@@ -483,10 +484,20 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
             badge = (f'<span class="badge app">✓ {esc(oc)}</span>' if oc.lower().startswith('pos')
                      else (f'<span class="badge crl">✕ {esc(oc)}</span>'
                            if oc.lower().startswith('neg') else ''))
+            if not badge and r.get('status') == 'Reported':
+                # 2026-11-30 (live check): /ticker/SLGL listed Sol-Gel's Nov 30 Phase 3 top-line, reported that morning,
+                # as a bare "Nov 30, 2026" row, because its outcome is worded "Met primary endpoint" (not pos/neg). A
+                # reported row always says so, with the outcome in the row's own words when it has one.
+                # red team: KYTX's row reads "Trial terminated; no readout"; "Reported ·" in front would contradict it.
+                badge = ('<span class="badge past">' + esc(oc) + '</span>'
+                         if re.search(r'terminat|no readout|withdrawn|discontinu', oc, re.I) else
+                         '<span class="badge past">Reported' + (f' · {esc(oc)}' if oc else '') + '</span>')
             if not badge and r.get('status') != 'Reported' and _window_end(r['date'], r.get('precision')) < _ET_TODAY:
                 # red team 2026-11-17: SRPT's Sep 2026 registry window was listed with no status, two
                 # months after it closed, reading like a catalyst still to come.
                 lab = _PAST_LABEL.get(r.get('resolution'), 'Date passed, no result yet')
+                if r.get('resolution') == 'sponsor_release' and r.get('res_kind') == 'presentation':
+                    lab = 'Results presented'  # 2026-12-01: a company-posted talk/poster, not a press release
                 # 2026-11-27: a registry-dated row whose trial ClinicalTrials.gov lists as terminated, withdrawn or
                 # suspended said "Date passed, no result yet" here while the API and /readouts said "Terminated per
                 # registry". With no sponsor finding on the row, the hub now states the registry's status too.
@@ -499,7 +510,8 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
                     # 2026-11-27 (live check): KPTI's XPORT-EC-042 row read "2026-05 Results released", the registry
                     # month beside the label, as if results came out in May. They came out on Jul 30 (PR Newswire).
                     # The hub now names the release day and links the release.
-                    lab = 'Results released ' + pretty(r['res_date'])
+                    lab = ('Results presented ' if r.get('res_kind') == 'presentation' else 'Results released ') \
+                        + pretty(r['res_date'])
                 badge = '<span class="badge past">' + lab + '</span>'
             when = (pretty(r['date']) if r.get('precision') == 'day' else esc(r['label']) if (r.get('precision') == 'year' and r.get('label')) else r['date'][:4] if r.get('precision') == 'year' else r['date'][:7])  # 2026-11-17: a year-precision window is not its December
             href = r.get('url') or '/readouts'

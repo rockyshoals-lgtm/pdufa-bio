@@ -22,7 +22,8 @@ def main():
         if not os.path.exists(p):
             continue
         n += 1
-        if 'Results released ' + pretty(res['date']) not in open(p, encoding='utf-8').read():
+        lab = 'Results presented ' if res.get('kind') == 'presentation' else 'Results released '
+        if lab + pretty(res['date']) not in open(p, encoding='utf-8').read():
             bad.append(r['id'])
     if bad:
         print('FAIL -- hub shows the registry month, not the release day, for:', ', '.join(bad)); sys.exit(1)

@@ -1227,6 +1227,10 @@ jobs:
         run: |
           python fix_calendar_row_labels.py
           python retitle_calendar_months.py
+          # 2026-11-30 (OMW, AI citations): each month page answers "What are the PDUFA dates in <Month Year>?" in plain
+          # sentences from its own rows, visible and as the first FAQPage question. After the row labels and counts above;
+          # tests/test_month_pdufa_faq.py fails on a row left out, a stale date, or a JSON-LD answer that differs.
+          python build_month_pdufa_faq.py
           python sync_jsonld_name_to_title.py
 
       - name: Normalise copy (remove em dashes used as punctuation)
