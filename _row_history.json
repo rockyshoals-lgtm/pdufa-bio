@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 567,
-"last_sha": "ae40d7e299982b1ddecc50dbbdc84b77331bce3e",
-"last_ts": "2026-12-02 02:23 ET",
+"versions": 570,
+"last_sha": "eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc",
+"last_ts": "2026-12-02 03:16 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -40518,6 +40518,126 @@
 "name": "azetukalner, pooled clinical program (post hoc) Post hoc short- and long-term efficacy…",
 "st_was": "",
 "st_now": "Guided"
+},
+{
+"sha": "eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc",
+"ts": "2026-12-02 03:16 ET",
+"id": "readout_abbv_2026-12-01",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "ABBV",
+"name": "ubrogepant (UBRELVY) Phase 3 MOSAIC results",
+"st_was": "",
+"st_now": "Reported"
+},
+{
+"sha": "eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc",
+"ts": "2026-12-02 03:16 ET",
+"id": "readout_abbv_2026-12-01-bretisiloc",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "ABBV",
+"name": "bretisilocin Phase 2 proof-of-concept study topline results (monotherapy cohorts)",
+"st_was": "",
+"st_now": "Reported"
+},
+{
+"sha": "eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc",
+"ts": "2026-12-02 03:16 ET",
+"id": "readout_canf_2026-10-26",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "CANF",
+"name": "namodenoson Phase IIa study final results (ESMO 2026)",
+"st_was": "",
+"st_now": "Reported"
+},
+{
+"sha": "eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc",
+"ts": "2026-12-02 03:16 ET",
+"id": "readout_jnj_2026-11-30",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "JNJ",
+"name": "JNJ-7528 (JNJ-95597528) Phase 2b READY-AD topline results",
+"st_was": "",
+"st_now": "Reported"
+},
+{
+"sha": "eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc",
+"ts": "2026-12-02 03:16 ET",
+"id": "readout_jnj_2026-12-01",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "JNJ",
+"name": "icotrokinra (ICOTYDE) Phase 2b ICONIC-CD Week 12 primary endpoint results",
+"st_was": "",
+"st_now": "Reported"
+},
+{
+"sha": "eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc",
+"ts": "2026-12-02 03:16 ET",
+"id": "readout_pcvx_2026-12-01",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "PCVX",
+"name": "VAX-31 Phase 2 infant dose-finding study topline safety, tolerability and IgG results",
+"st_was": "",
+"st_now": "Reported"
+},
+{
+"sha": "eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc",
+"ts": "2026-12-02 03:16 ET",
+"id": "readout_tara_2026-11-30",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "TARA",
+"name": "TARA-002 Phase 2 ADVANCED-2 updated interim results (12-month CR)",
+"st_was": "",
+"st_now": "Reported"
+},
+{
+"sha": "eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc",
+"ts": "2026-12-02 03:16 ET",
+"id": "readout_tara_2026-11-30-tara002",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "TARA",
+"name": "TARA-002 Phase 2 STARBORN-1 interim analysis results",
+"st_was": "",
+"st_now": "Reported"
+},
+{
+"sha": "eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc",
+"ts": "2026-12-02 03:16 ET",
+"id": "readout_tpst_2026-12-01",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "TPST",
+"name": "TPST-4903 Phase 1 DELIVER-1 initial results",
+"st_was": "",
+"st_now": "Reported"
+},
+{
+"sha": "eb6c866db5472c0a40d5b83a8ec4c5b01c59a2dc",
+"ts": "2026-12-02 03:16 ET",
+"id": "readout_urgn_2026-12-01",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "URGN",
+"name": "UGN-103 (mitomycin) Phase 3 UTOPIA 12-month duration of response",
+"st_was": "",
+"st_now": "Reported"
 }
 ]
 }

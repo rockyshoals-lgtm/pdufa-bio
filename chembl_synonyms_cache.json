@@ -6986,5 +6986,43 @@
  "ziftomenib-clinical": {
   "name": "ziftomenib Clinical",
   "synonyms": []
+ },
+ "bretisilocin": {
+  "name": "bretisilocin",
+  "synonyms": []
+ },
+ "icotrokinra": {
+  "name": "icotrokinra",
+  "synonyms": []
+ },
+ "jnj-7528": {
+  "name": "JNJ-7528",
+  "synonyms": []
+ },
+ "namodenoson": {
+  "name": "namodenoson",
+  "synonyms": [
+   "CF-102",
+   "CF102",
+   "Chloro-ib-meca",
+   "CI-IB-MECA",
+   "CL-IB-MECA"
+  ]
+ },
+ "tara-002": {
+  "name": "TARA-002",
+  "synonyms": []
+ },
+ "tpst-4903": {
+  "name": "TPST-4903",
+  "synonyms": []
+ },
+ "ubrogepant": {
+  "name": "ubrogepant",
+  "synonyms": [
+   "MK-1602",
+   "Ubrelvy",
+   "Ubrogepant anhydrous"
+  ]
  }
 }
