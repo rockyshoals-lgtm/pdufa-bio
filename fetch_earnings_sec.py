@@ -100,7 +100,10 @@ RULES_6K = 7
 # bump when only the 8-K period rules change: 8-Ks read as results with no period are re-read (status kept meanwhile)
 # (2026-11-30, 1: a fiscal quarter whose ordinal matches the calendar quarter ending that day is that calendar quarter,
 # Incyte's 'first fiscal quarter ended March 31, 2024')
-RULES_8K = 1
+# (2026-12-02, 2: 'this Item 2.02' inside the paragraph no longer ends it; 8-Ks read as not results or with no Item 2.02
+# text are re-read as well)
+RULES_8K = 2
+REOPEN_8K = ("no_period", "not_results", "no_item")
 SEEN = 200                         # characters of the exhibit's opening text and first block kept on a not-results 6-K
 PERIODIC = ("10-Q", "10-K")       # kept only when accepted on an announced report day, never opened (periodic())
 GAP_6K = 3                         # days after the announced day a 6-K may land and still count (build_earnings_pages)
@@ -163,13 +166,28 @@ P_RESULTS = re.compile(r"\b(?:financial|operating|quarterly|annual|fiscal|earnin
                        r"\bfinancial\s+condition\s+(?:as\s+of|for)\b", re.I)
 
 
+# 2026-12-02: a reference to an item inside the text ('The information in this Item 2.02, including Exhibit 99.1 ...',
+# 'incorporated by reference into this Item 2.02') is not the next item's heading. Eli Lilly's Q1 2024 8-K (accepted
+# 2024-04-30) and J&J's Q2 2024 8-K (2024-07-17) open Item 2.02 with that sentence, so the paragraph was cut to 'The
+# information in this' and read as not results.
+P_REF_BEFORE = re.compile(r"\b(?:this|such|said|under|in|into|to|of|by|with|pursuant|and|or|the|see|per)\s*$", re.I)
+
+
+def next_heading(rest):
+    """The first 'Item N.NN' in rest that is a heading, not a reference preceded by 'this', 'under', 'into' ..."""
+    for n in P_NEXT.finditer(rest):
+        if not P_REF_BEFORE.search(rest[max(0, n.start() - 12):n.start()]):
+            return n
+    return None
+
+
 def item_202(body):
     """The Item 2.02 paragraph of an 8-K body (text), or '' when the body has no Item 2.02 heading. The body's
     first Item 2.02 heading with words after it (a table of contents can print the heading twice)."""
     best = ""
     for m in P_ITEM.finditer(body):
         rest = body[m.end():m.end() + 4000]
-        n = P_NEXT.search(rest)
+        n = next_heading(rest)
         seg = rest[:n.start()] if n else rest[:1500]
         if len(seg.strip()) > len(best.strip()):
             best = seg
@@ -531,14 +549,15 @@ def reopen_6k(cache):
 
 
 def reopen_8k(cache):
-    """On a RULES_8K change, 8-Ks read as results with no period are marked to be re-read; nothing else is touched.
+    """On a RULES_8K change, 8-Ks read as results with no period, as not results or with no Item 2.02 text are marked to
+    be re-read; nothing else is touched.
     The status is kept until the re-read lands (red team 2026-11-30: build_earnings_pages' day-of-8-K rows need
     no_period, so a run that hit its time budget before the re-read would have dropped six published periods)."""
     if cache.get("rules_8k") == RULES_8K:
         return
     for ent in (cache.get("tickers") or {}).values():
         for f in (ent.get("filings") or {}).values():
-            if f.get("form") == "8-K" and f.get("status") == "no_period":
+            if f.get("form") == "8-K" and f.get("status") in REOPEN_8K:
                 f["reread"] = True
     cache["rules_8k"] = RULES_8K
 
