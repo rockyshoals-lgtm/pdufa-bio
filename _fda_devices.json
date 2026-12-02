@@ -805,8 +805,8 @@
    "supplement_number": "S032",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TRUMY",
+   "ticker_match": "alias",
    "trade_name": "MISAGO(TM) RX Self-expanding Peripheral Stent"
   },
   {
@@ -1342,8 +1342,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DSRNY",
+   "ticker_match": "alias",
    "trade_name": "LIAISON Biotrin Parvovirus B19 IgM Plus, LIAISON Biotrin Control Parvovirus B19 IgM Plus"
   },
   {
@@ -2022,8 +2022,8 @@
    "id": "DEN250032",
    "pathway": "De Novo",
    "product_code": "SGW",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DSRNY",
+   "ticker_match": "alias",
    "trade_name": "LIAISON\u00ae XL MUREX Anti-HDV (318260); LIAISON\u00ae XL MUREX Control Anti-HDV (318261)"
   },
   {
@@ -4066,8 +4066,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TRUMY",
+   "ticker_match": "alias",
    "trade_name": "Roadsaver/CASPER Carotid Stent Device"
   },
   {
@@ -5287,8 +5287,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DSRNY",
+   "ticker_match": "alias",
    "trade_name": "LIAISON Biotrin Parvovirus B19 IgG Plus, LIAISON Biotrin Control Parvovirus B19 IgG Plus"
   },
   {
@@ -6380,8 +6380,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TRUMY",
+   "ticker_match": "alias",
    "trade_name": "Cross-Seal Suture-Mediated Vascular Closure Device System"
   },
   {
@@ -7584,8 +7584,8 @@
    "supplement_number": "S002",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TRUMY",
+   "ticker_match": "alias",
    "trade_name": "RelayPro Thoracic Stent-Graft System"
   },
   {
@@ -9847,8 +9847,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TRUMY",
+   "ticker_match": "alias",
    "trade_name": "RelayPro Thoracic Stent-Graft System"
   },
   {
@@ -11308,8 +11308,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DSRNY",
+   "ticker_match": "alias",
    "trade_name": "LIAISON\u00ae XL MUREX HBsAg Qual, LIAISON\u00ae MUREX Control HBsAg, and LIAISON\u00ae XL MUREX HBsAg Confirmatory Test"
   },
   {
@@ -11329,8 +11329,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DSRNY",
+   "ticker_match": "alias",
    "trade_name": "LIAISON\u00ae XL MUREX anti-HBe, LIAISON\u00ae XL MUREX Control anti-HBe"
   },
   {
@@ -11350,8 +11350,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DSRNY",
+   "ticker_match": "alias",
    "trade_name": "LIAISON\u00ae XL MUREX HBeAg, LIAISON\u00ae XL MUREX Control HBeAg"
   },
   {
@@ -11371,8 +11371,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DSRNY",
+   "ticker_match": "alias",
    "trade_name": "LIAISON\u00ae XL MUREX HBc IgM, LIAISON\u00ae XL MUREX Control HBc IgM"
   },
   {
@@ -11845,8 +11845,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TRUMY",
+   "ticker_match": "alias",
    "trade_name": "TREO\u00ae Abdominal Stent-Graft System"
   },
   {
@@ -12219,8 +12219,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DSRNY",
+   "ticker_match": "alias",
    "trade_name": "LIAISON\u00ae XL MUREX Anti-HBs, LIAISON\u00ae XL MUREX Control Anti-HBs and LIAISON\u00ae XL MUREX Anti-HBs Verifiers"
   },
   {
@@ -12351,8 +12351,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DSRNY",
+   "ticker_match": "alias",
    "trade_name": "LIAISON XL MUREX Anti-HBc, LIAISON MUREX Control Anti-HBc"
   },
   {
@@ -12409,8 +12409,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TRUMY",
+   "ticker_match": "alias",
    "trade_name": "Flow Re-Direction Endoluminal Device (FRED\u00ae) System"
   },
   {
@@ -12536,8 +12536,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DSRNY",
+   "ticker_match": "alias",
    "trade_name": "LIAISON QuantiFERON - TB Gold Plus, LIAISON Control QuantiFERON - TB Gold Plus and LIAISON QuantiFERON Software"
   },
   {
@@ -12678,8 +12678,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DSRNY",
+   "ticker_match": "alias",
    "trade_name": "LIAISON XL MUREX HCV Ab; LIAISON XL MUREX Control HCV Ab"
   },
   {
@@ -13711,8 +13711,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TRUMY",
+   "ticker_match": "alias",
    "trade_name": "Woven EndoBridge (WEB) Aneurysm Embolization System"
   },
   {
@@ -13933,8 +13933,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "AHKSY",
+   "ticker_match": "alias",
    "trade_name": "Powerheart\u00ae G5 AED, Powerheart\u00ae AED G3 Plus, and Powerheart\u00ae AED G3"
   },
   {
@@ -13954,8 +13954,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "AHKSY",
+   "ticker_match": "alias",
    "trade_name": "Powerheart\u00ae AED G3 Pro"
   },
   {
@@ -14899,8 +14899,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TRUMY",
+   "ticker_match": "alias",
    "trade_name": "Low-Profile Visualized Intraluminal Support (LVIS) and LVIS Jr."
   },
   {
@@ -15607,8 +15607,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "AHKSY",
+   "ticker_match": "alias",
    "trade_name": "X Series\u00ae, R Series\u00ae, AED Pro\u00ae, AED 3\u0099 BLS Professional Defibrillators, Pro-Padz Radiotransparent Electrode, SurePower\u0099"
   },
   {
@@ -16782,8 +16782,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "AHKSY",
+   "ticker_match": "alias",
    "trade_name": "AED Plus and Fully Automatic AED Plus"
   },
   {
@@ -17616,8 +17616,8 @@
    "supplement_number": "S016",
    "supplement_reason": "Change Design/Components/Specifications/Material",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "OneTouch Vibe\u0099 Plus System"
   },
   {
@@ -19212,8 +19212,8 @@
    "supplement_number": "S004",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "ANIMAS VIBE SYSTEM"
   },
   {
@@ -20165,8 +20165,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "TRUMY",
+   "ticker_match": "alias",
    "trade_name": "MISAGO PERIPHERAL SELF-EXPANDING STENT SYSTEM"
   },
   {
@@ -20570,8 +20570,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "AHKSY",
+   "ticker_match": "alias",
    "trade_name": "RESQCPR SYSTEM"
   },
   {
@@ -20950,8 +20950,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "ANIMAS VIBE SYSTEM"
   },
   {
@@ -22829,8 +22829,8 @@
    "supplement_number": "S004",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "DEPUY CERAMAX CERAMIC TOTAL HIP SYSTEM"
   },
   {
@@ -24750,8 +24750,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "PINNACLE COMPLETE ACETABULAR HIP SYSTEM"
   },
   {
@@ -25308,8 +25308,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "JNJ",
+   "ticker_match": "alias",
    "trade_name": "CERAMAX CERAMIC HIP SYSTEM"
   },
   {

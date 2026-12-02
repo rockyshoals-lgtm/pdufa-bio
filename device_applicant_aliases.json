@@ -435,6 +435,45 @@
    "ticker": "GOOGL",
    "source": "https://blog.google/products/devices-services/fitbit-acquisition/",
    "note": "Google's own blog says it completed the Fitbit acquisition on 2021-01-14, before the 2023-12-15 decision. Read 2026-12-02."
+  },
+  "Animas Corp.": {
+   "ticker": "JNJ",
+   "source": "https://www.sec.gov/Archives/edgar/data/200406/000095015706000138/ex99-1.htm",
+   "note": "Johnson & Johnson 8-K exhibit 99.1 announces the completion of its acquisition of Animas Corporation on Feb. 17, 2006; J&J's FY2006 Exhibit 21 lists Animas Corporation (Delaware). All Animas decisions in the cache (2014-2016) are after. Read 2026-12-02.",
+   "owned_from": "2006-02-17"
+  },
+  "DePuy Orthopaedics, Inc.": {
+   "ticker": "JNJ",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000200406/000095012307002542/y29901exv21.htm",
+   "note": "Johnson & Johnson's Exhibit 21 subsidiary list names DePuy Orthopaedics, Inc. (Indiana). J&J's FY1998 10-K says it completed the DePuy acquisition in November 1998, before the cache starts (2010), so no start date is needed. Read 2026-12-02."
+  },
+  "DiaSorin, Inc.": {
+   "ticker": "DSRNY",
+   "source": "https://us.diasorin.com/sites/default/files/annual-interim-reports/2024%20Annual%20Report_eng.pdf",
+   "note": "DiaSorin S.p.A.'s 2024 Annual Report shows DiaSorin Inc. (USA) in the group and names it as borrower under the group loan. DSRNY is the SEC-listed DiaSorin SpA/ADR (sec_company_tickers.json); Citi is depositary for the unsponsored program. Read 2026-12-02."
+  },
+  "MicroVention, Inc.": {
+   "ticker": "TRUMY",
+   "source": "https://www.biospace.com/microvention-inc-and-terumo-corporation-announce-completion-of-merger",
+   "note": "MicroVention's release (BioSpace copy) announces completion of its merger with Terumo Corporation on March 30, 2006. TRUMY is Terumo's unsponsored ADR (Citi depositary notice). Read 2026-12-02.",
+   "owned_from": "2006-03-30"
+  },
+  "Terumo Medical Corporation": {
+   "ticker": "TRUMY",
+   "source": "https://www.terumo.com/contact/locations/north-america",
+   "note": "Terumo's own group locations page lists Terumo Medical Corporation, Somerset NJ. TRUMY is Terumo's unsponsored ADR (Citi depositary notice). Read 2026-12-02."
+  },
+  "Bolton Medical, Inc.": {
+   "ticker": "TRUMY",
+   "source": "https://terumo.com/newsrelease/detail/20170403/248",
+   "note": "Terumo's release says it completed its acquisition of Bolton Medical, Inc. on March 31, 2017; earlier Bolton decisions get no ticker. Read 2026-12-02.",
+   "owned_from": "2017-03-31"
+  },
+  "ZOLL Medical Corporation": {
+   "ticker": "AHKSY",
+   "source": "https://www.asahi-kasei.co.jp/asahi/en/news/2012/e120427.html",
+   "note": "Asahi Kasei's release says all procedures for the ZOLL acquisition were completed on April 26, 2012 (US Eastern). AHKSY is Asahi Kasei's ADR (Citi depositary notice). Read 2026-12-02.",
+   "owned_from": "2012-04-26"
   }
  }
 }
