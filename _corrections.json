@@ -1197,6 +1197,13 @@
    "was": "Novartis's Phase III RECHARGE-1 and RECHARGE-2 readout of remibrutinib (Rhapsido) in hidradenitis suppurativa was badged “Did not meet primary endpoint”.",
    "now": "Badged “RECHARGE-2 met primary endpoint; RECHARGE-1 did not”, as Novartis reported it. An automatic step had reduced the split result to its second half; it now keeps both.",
    "source": "Novartis media release, Nov 30, 2026 (novartis.com)"
+  },
+  {
+   "date": "2026-12-01",
+   "page": "/fda-decision/MRK-2026-02-20",
+   "was": "A decision page for MRK dated 2026-02-20 saying Keytruda plus chemotherapy, with or without bevacizumab, was approved and announced on February 20, 2026.",
+   "now": "The FDA approved Keytruda with paclitaxel, with or without bevacizumab, for platinum-resistant ovarian cancer on February 10, 2026 (BLA 125514 S-186), and Merck announced it on February 11, 2026. February 20, 2026 was the PDUFA goal date, not the decision. The approval has its page dated February 11. The page is retired and redirects to /fda-decision/MRK-2026-02-11.",
+   "source": "FDA approval letter, BLA 125514 S-186, February 10, 2026 https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s186ltr.pdf"
   }
  ],
  "legacy": [
