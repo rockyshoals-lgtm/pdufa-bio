@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-02T06:12:47Z",
+"fetched": "2026-12-02T07:32:23Z",
 "from": "2024-01-01",
 "parser_version": 9,
 "tickers": {
@@ -31199,7 +31199,7 @@
 },
 "LLY": {
 "backfilled": "2026-11-30",
-"name": "Eli Lilly and Company",
+"name": "ELI Lilly & Co",
 "read": "2026-12-02",
 "releases": [
 {
