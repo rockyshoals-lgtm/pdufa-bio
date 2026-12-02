@@ -1,7 +1,7 @@
 {
  "_note": "Leads only, never published: a sponsor headline with results language for a trial whose registry or company-guided window is still open. Verify the release is this trial's readout (not an interim, a different stage or a different trial) before a row is changed. Written by resolve_past_readouts.py.",
  "checked": "2026-12-02",
- "rows_checked": 699,
+ "rows_checked": 698,
  "leads": [
   {
    "id": "readout_idya_2027-04-15",

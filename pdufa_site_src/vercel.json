@@ -3292,6 +3292,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/double-dose-axicabtagene-ciloleucel",
+   "destination": "/drug/axi-cel-2",
+   "permanent": true
+  },
+  {
    "source": "/drug/doxycycline-hyclate",
    "destination": "/drug/bacfenssi",
    "permanent": true
@@ -3564,11 +3569,6 @@
   {
    "source": "/drug/linvoseltamab-gcpt",
    "destination": "/drug/lynozyfic",
-   "permanent": true
-  },
-  {
-   "source": "/drug/lisocabtagene-maraleucel",
-   "destination": "/drug/breyanzi",
    "permanent": true
   },
   {
@@ -4007,11 +4007,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/tafasitamab",
-   "destination": "/drug/monjuvi",
-   "permanent": true
-  },
-  {
    "source": "/drug/talazoparib",
    "destination": "/drug/talzenna",
    "permanent": true
@@ -4099,11 +4094,6 @@
   {
    "source": "/drug/venetoclax",
    "destination": "/drug/venclexta",
-   "permanent": true
-  },
-  {
-   "source": "/drug/vepdegestrant",
-   "destination": "/drug/veppanu",
    "permanent": true
   },
   {

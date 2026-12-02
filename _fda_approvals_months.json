@@ -17833,6 +17833,31 @@
 ]
 },
 {
+"app": "NDA213246",
+"brand": "Retevmo",
+"generic": "selpercatinib",
+"sponsor": "Eli Lilly And Co",
+"kind": "efficacy supplement",
+"sub": "SUPPL-18",
+"class": "Efficacy",
+"date": "2026-11-16",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018,218160Orig1s009ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "40MG"
+},
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "80MG"
+}
+]
+},
+{
 "app": "NDA218160",
 "brand": "Retevmo",
 "generic": "selpercatinib",
@@ -17872,31 +17897,6 @@
 },
 {
 "form": "TABLET",
-"route": "ORAL",
-"strength": "80MG"
-}
-]
-},
-{
-"app": "NDA213246",
-"brand": "Retevmo",
-"generic": "selpercatinib",
-"sponsor": "Eli Lilly And Co",
-"kind": "efficacy supplement",
-"sub": "SUPPL-18",
-"class": "Efficacy",
-"date": "2026-11-16",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018,218160Orig1s009ltr.pdf",
-"label": "",
-"priority": "STANDARD",
-"products": [
-{
-"form": "CAPSULE",
-"route": "ORAL",
-"strength": "40MG"
-},
-{
-"form": "CAPSULE",
 "route": "ORAL",
 "strength": "80MG"
 }
@@ -17983,20 +17983,6 @@
 ]
 },
 {
-"app": "NDA221313",
-"brand": "",
-"generic": "",
-"sponsor": "Lupin Ltd",
-"kind": "new application",
-"sub": "ORIG-1",
-"class": "Type 3 - New Dosage Form",
-"date": "2026-11-18",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221313Orig1s000ltr.pdf",
-"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221313s000lbl.pdf",
-"priority": "STANDARD",
-"products": []
-},
-{
 "app": "NDA217062",
 "brand": "",
 "generic": "",
@@ -18007,6 +17993,20 @@
 "date": "2026-11-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217062Orig1s000ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217062s000lbl.pdf",
+"priority": "STANDARD",
+"products": []
+},
+{
+"app": "NDA221313",
+"brand": "",
+"generic": "",
+"sponsor": "Lupin Ltd",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 3 - New Dosage Form",
+"date": "2026-11-18",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221313Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221313s000lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },
