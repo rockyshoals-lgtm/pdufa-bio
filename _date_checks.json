@@ -2305,18 +2305,18 @@
    "note": "2026-11-25 readout mine: source re-opened by an independent red-team pass"
   },
   "readout_xene_2026-12-07": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/24/3409267/33485/en/xenon-to-present-new-azetukalner-data-in-focal-seizures-at-aes-2026.html",
    "by": "manual",
-   "note": "2026-11-25 readout mine: source re-opened by an independent red-team pass"
+   "note": "Oral #E.08 Monday, December 7, 8:30-10:45 am MST (10:30 am-12:45 pm ET); row narrowed to the oral, posters #1.295/#1.296 (Dec 5) now separate rows"
   },
   "readout_bctx_2026-12-11": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial"
+   "by": "manual",
+   "note": "Release prints 'Friday December 9, 2026, 5:00 - 6:30 PM CST' for poster P2-10-01; Dec 9, 2026 is a Wednesday. SABCS 2026 program: Poster Session 2 is Wednesday Dec 9, 5:00-6:30 PM CST, and the same release dates a P1 poster Wednesday December 9. Dec 9 holds; the weekday in the release is a typo."
   },
   "readout_beam_2026-12-15-ristogloge": {
    "checked": "2026-11-25",
@@ -6424,6 +6424,272 @@
    "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_aapg_2026-12-12": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395961/0/en/ascentage-pharma-to-present-data-from-multiple-trials-including-an-oral-presentation-of-apg-5918-at-ash-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_aapg_2026-12-13-olverembat-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395961/0/en/ascentage-pharma-to-present-data-from-multiple-trials-including-an-oral-presentation-of-apg-5918-at-ash-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_aapg_2026-12-14": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395961/0/en/ascentage-pharma-to-present-data-from-multiple-trials-including-an-oral-presentation-of-apg-5918-at-ash-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_agio_2026-12-12": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.agios.com/news-releases/news-release-details/agios-highlight-strength-and-differentiation-rare-hematology",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_agio_2026-12-12-mitapivat": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.agios.com/news-releases/news-release-details/agios-highlight-strength-and-differentiation-rare-hematology",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_agio_2026-12-14": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.agios.com/news-releases/news-release-details/agios-highlight-strength-and-differentiation-rare-hematology",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_agio_2026-12-14-mitapivat": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.agios.com/news-releases/news-release-details/agios-highlight-strength-and-differentiation-rare-hematology",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-12-luspaterce-3": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-12-golcadomid-3": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-13-mezigdomid-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-13-lisocabtag": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-13-lisocabtag-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-13-luspaterce": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-14": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-14-arlocabtag": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_incy_2026-12-12-tafasitama": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_incy_2026-12-12-axatilimab": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_incy_2026-12-13": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_incy_2026-12-13-tafasitama": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_incy_2026-12-14-inca033989": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_incy_2026-12-14-inca033989-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_incy_2026-12-14-axatilimab": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-12-zanubrutin": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-12-zanubrutin-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-12-zanubrutin-3": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-12-zanubrutin-4": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-13-zanubrutin": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-13-zanubrutin-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-12-sonrotocla-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-12-sonrotocla-3": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-13-sonrotocla-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-13-sonrotocla-3": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-14-sonrotocla": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_regn_2026-12-14-odronextam-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_regn_2026-12-12-linvoselta": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_stok_2026-12-07-zorevuners": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.stoketherapeutics.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-announce-presentations-long-term",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_xene_2026-12-05": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/24/3409267/33485/en/xenon-to-present-new-azetukalner-data-in-focal-seizures-at-aes-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_xene_2026-12-05-azetukalne": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/24/3409267/33485/en/xenon-to-present-new-azetukalner-data-in-focal-seizures-at-aes-2026.html",
    "by": "red_team_at_apply",
    "note": "red team CONFIRMED before apply"
   }
