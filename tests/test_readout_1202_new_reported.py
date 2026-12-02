@@ -1,4 +1,4 @@
-"""Guard (2026-12-02 ET): ten results companies reported for readouts the site never listed (Nov 30-Dec 1, 2026,
+"""Guard (2026-12-02 ET): ten results (plus batch u, below) companies reported for readouts the site never listed (Nov 30-Dec 1, 2026,
 and Can-Fite's Oct 26, 2026 release) went up as rows already Reported (apply_1126_readout_mine.py, status
 new_reported, odin_cowork_dropbox/2026-12-02_readout_mine_n.json). Each stays Reported on its release day with the
 company's release as its source, and each has its entry in readout_reported_manual.json. A dataset row and a
@@ -11,6 +11,9 @@ EXPECT = {  # id -> (reported day, ticker)
     "readout_jnj_2026-12-01": ("2026-12-01", "JNJ"), "readout_jnj_2026-11-30": ("2026-11-30", "JNJ"),
     "readout_pcvx_2026-12-01": ("2026-12-01", "PCVX"), "readout_tara_2026-11-30": ("2026-11-30", "TARA"),
     "readout_tara_2026-11-30-tara002": ("2026-11-30", "TARA"), "readout_canf_2026-10-26": ("2026-10-26", "CANF"),
+    # batch u: Summit's HARMONi-3 squamous-cohort PFS result (Nov 30, 8-K Exhibit 99.1) had no row; argenx's
+    # EMPASSION topline (Dec 2, 01:00 ET) marked its guided row reported
+    "readout_smmt_2026-11-30": ("2026-11-30", "SMMT"), "readout_argx_2026-12-31": ("2026-12-02", "ARGX"),
 }
 
 
@@ -33,7 +36,7 @@ def main():
             bad.append(f'{rid} lost or changed its reported entry')
     if bad:
         print('FAIL --', '; '.join(bad)); sys.exit(1)
-    print('OK -- the ten results reported before the site listed them stay Reported with their releases.')
+    print('OK -- the twelve results reported before the site listed them stay Reported with their releases.')
 
 
 if __name__ == '__main__':
