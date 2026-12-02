@@ -1,10 +1,11 @@
 {
- "_about": "Curated FDA device applicant -> ticker map for fetch_fda_devices.py. Add an entry only for an applicant name exactly as the FDA prints it, with a source showing that applicant is the listed company (its 10-K subsidiary list, or the company's own release naming the approval). Entries without a source are ignored.",
+ "_about": "Curated FDA device applicant -> ticker map for fetch_fda_devices.py. Add an entry only for an applicant name exactly as the FDA prints it, with a source showing that applicant is the listed company (its 10-K subsidiary list, or the company's own release naming the approval). Entries without a source are ignored. An optional \"owned_from\" date (YYYY-MM-DD, when the parent closed its purchase) limits the ticker to decisions on or after it, because FDA prints the current holder on older records.",
  "aliases": {
   "ABBOTT MEDICAL": {
    "ticker": "ABT",
    "source": "https://www.prnewswire.com/news-releases/abbott-receives-fda-approval-for-its-tactiflex-duo-ablation-catheter-to-treat-people-with-abnormal-heart-rhythms-302871643.html",
-   "note": "Abbott's own release of Sept. 8, 2026 announces the FDA approval of the TactiFlex Duo Ablation Catheter, Sensor Enabled, the PMA supplement P220013S028 the FDA lists under applicant ABBOTT MEDICAL (decision 2026-09-04). Read 2026-11-30."
+   "note": "Abbott's own release of Sept. 8, 2026 announces the FDA approval of the TactiFlex Duo Ablation Catheter, Sensor Enabled, the PMA supplement P220013S028 the FDA lists under applicant ABBOTT MEDICAL (decision 2026-09-04). Read 2026-11-30. FDA prints the current holder, so older St. Jude Medical and Thoratec records read Abbott Medical; Abbott completed its acquisition of St. Jude Medical on Jan 4, 2017 (Abbott release of that date), so earlier decisions get no ticker, including Abbott's own 2013 MitraClip decision. Checked 2026-12-02.",
+   "owned_from": "2017-01-04"
   },
   "Abbott Molecular, Inc.": {
    "ticker": "ABT",
@@ -54,22 +55,26 @@
   "Bard Peripheral Vascular, Inc.": {
    "ticker": "BDX",
    "source": "https://news.bd.com/2019-03-14-BD-Receives-U-S-FDA-Approval-for-First-Venous-Stent-to-Treat-Iliofemoral-Venous-Occlusive-Disease",
-   "note": "BD (NYSE: BDX) release of Mar 14, 2019 announces premarket approval of the Venovo venous stent, P180037, listed under this applicant (decision 2019-03-13); BD's FY2025 10-K Exhibit 21 lists Bard Peripheral Vascular, Inc. Read 2026-12-01."
+   "note": "BD (NYSE: BDX) release of Mar 14, 2019 announces premarket approval of the Venovo venous stent, P180037, listed under this applicant (decision 2019-03-13); BD's FY2025 10-K Exhibit 21 lists Bard Peripheral Vascular, Inc. Read 2026-12-01. BD completed its acquisition of C. R. Bard on Dec 29, 2017 (BD release of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2017-12-29"
   },
   "Lutonix": {
    "ticker": "BDX",
    "source": "https://www.sec.gov/Archives/edgar/data/0000010795/000001079525000099/a09-30x2025ex21.htm",
-   "note": "BD's FY2025 10-K Exhibit 21 (filed Nov 2025) lists Lutonix, Inc. (Delaware). Read 2026-12-01."
+   "note": "BD's FY2025 10-K Exhibit 21 (filed Nov 2025) lists Lutonix, Inc. (Delaware). Read 2026-12-01. Lutonix came to BD with C. R. Bard, closed Dec 29, 2017 (BD release of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2017-12-29"
   },
   "Neomend, Inc.": {
    "ticker": "BDX",
    "source": "https://www.sec.gov/Archives/edgar/data/0000010795/000001079525000099/a09-30x2025ex21.htm",
-   "note": "BD's FY2025 10-K Exhibit 21 (filed Nov 2025) lists Neomend, Inc. (Delaware). Read 2026-12-01."
+   "note": "BD's FY2025 10-K Exhibit 21 (filed Nov 2025) lists Neomend, Inc. (Delaware). Read 2026-12-01. NeoMend came to BD with C. R. Bard, closed Dec 29, 2017 (BD release of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2017-12-29"
   },
   "Johnson & Johnson Surgical Vision, Inc.": {
    "ticker": "JNJ",
    "source": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-fda-approval-of-tecnis-puresee-intraocular-lens-a-breakthrough-solution-for-u-s-cataract-patients",
-   "note": "J&J (NYSE: JNJ) release of Mar 12, 2026 announces FDA approval of the TECNIS PureSee IOL, P980040S176 (decision 2026-03-11), and names Johnson & Johnson Surgical Vision, Inc.; J&J's 10-K Exhibit 21 (Dec 28, 2025) lists it. Read 2026-12-01."
+   "note": "J&J (NYSE: JNJ) release of Mar 12, 2026 announces FDA approval of the TECNIS PureSee IOL, P980040S176 (decision 2026-03-11), and names Johnson & Johnson Surgical Vision, Inc.; J&J's 10-K Exhibit 21 (Dec 28, 2025) lists it. Read 2026-12-01. FDA prints the current holder; J&J completed its acquisition of Abbott Medical Optics on Feb 27, 2017 (J&J release of that date), so earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2017-02-27"
   },
   "Biosense Webster, Inc.": {
    "ticker": "JNJ",
@@ -79,7 +84,8 @@
   "Amo Manufacturing USA, LLC": {
    "ticker": "JNJ",
    "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/ex21-subsidiariesxform10xk.htm",
-   "note": "J&J's 10-K Exhibit 21 (as of Dec 28, 2025) lists AMO Manufacturing USA, LLC (Delaware). Read 2026-12-01."
+   "note": "J&J's 10-K Exhibit 21 (as of Dec 28, 2025) lists AMO Manufacturing USA, LLC (Delaware). Read 2026-12-01. J&J completed its acquisition of Abbott Medical Optics on Feb 27, 2017 (J&J release of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2017-02-27"
   },
   "ETHICON, Inc.": {
    "ticker": "JNJ",
@@ -104,7 +110,8 @@
   "Allergan": {
    "ticker": "ABBV",
    "source": "https://news.abbvie.com/2026-06-16-Allergan-Aesthetics-Receives-U-S-FDA-Approval-for-SKINVIVE-by-JUVEDERM-R-for-the-Improvement-of-Neck-Appearance",
-   "note": "Release of June 16, 2026 from Allergan Aesthetics, an AbbVie company (NYSE: ABBV), announces FDA approval of SKINVIVE by JUVEDERM for neck lines, P110033S099, listed under applicant Allergan (decision 2026-06-11). Read 2026-12-01."
+   "note": "Release of June 16, 2026 from Allergan Aesthetics, an AbbVie company (NYSE: ABBV), announces FDA approval of SKINVIVE by JUVEDERM for neck lines, P110033S099, listed under applicant Allergan (decision 2026-06-11). Read 2026-12-01. AbbVie completed its acquisition of Allergan on May 8, 2020 (AbbVie release of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2020-05-08"
   },
   "Baxter Healthcare Corporation": {
    "ticker": "BAX",
@@ -119,7 +126,8 @@
   "Cardiva Medical, Inc.": {
    "ticker": "HAE",
    "source": "https://haemonetics.gcs-web.com/news-releases/news-release-details/haemonetics-receives-fda-approval-expanded-labeling-vascade-mvpr",
-   "note": "Haemonetics release of Mar 30, 2026 announces FDA approval of expanded labeling for its VASCADE MVP XL device, P120016S039, which the FDA lists under applicant Cardiva Medical, Inc. (decision 2026-03-27); Haemonetics (NYSE: HAE) completed its acquisition of Cardiva Medical on Mar 1, 2021. Read 2026-12-01."
+   "note": "Haemonetics release of Mar 30, 2026 announces FDA approval of expanded labeling for its VASCADE MVP XL device, P120016S039, which the FDA lists under applicant Cardiva Medical, Inc. (decision 2026-03-27); Haemonetics (NYSE: HAE) completed its acquisition of Cardiva Medical on Mar 1, 2021. Read 2026-12-01. Decisions before Haemonetics closed on Mar 1, 2021 get no ticker. Checked 2026-12-02.",
+   "owned_from": "2021-03-01"
   },
   "QIAGEN GmbH": {
    "ticker": "QGEN",
@@ -144,7 +152,8 @@
   "Ortho-Clinical Diagnostics, Inc.": {
    "ticker": "QDEL",
    "source": "https://www.sec.gov/Archives/edgar/data/1906324/000190632426000008/ex21110-kx2025.htm",
-   "note": "QuidelOrtho's FY2025 10-K Exhibit 21.1 lists Ortho-Clinical Diagnostics, Inc. (New York). Read 2026-12-01."
+   "note": "QuidelOrtho's FY2025 10-K Exhibit 21.1 lists Ortho-Clinical Diagnostics, Inc. (New York). Read 2026-12-01. Quidel and Ortho combined as QuidelOrtho on May 27, 2022 (Ortho 8-K of that date); earlier decisions get no ticker. Checked 2026-12-02.",
+   "owned_from": "2022-05-27"
   },
   "Beckman Coulter, Inc.": {
    "ticker": "DHR",
@@ -159,7 +168,8 @@
   "Cepheid": {
    "ticker": "DHR",
    "source": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231xexx211.htm",
-   "note": "Danaher acquired Cepheid in 2016; its FY2025 Exhibit 21.1 lists Cepheid as a subsidiary. Read 2026-12-02."
+   "note": "Danaher acquired Cepheid in 2016; its FY2025 Exhibit 21.1 lists Cepheid as a subsidiary. Read 2026-12-02. Danaher completed its acquisition of Cepheid on Nov 4, 2016 (Danaher release of that date); decisions before then get no ticker. Checked 2026-12-02.",
+   "owned_from": "2016-11-04"
   },
   "Leica Biosystems": {
    "ticker": "DHR",
@@ -194,12 +204,14 @@
   "The Spectranetics Corp.": {
    "ticker": "PHG",
    "source": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2017/20170809-philips-completes-acquisition-of-the-spectranetics-corporation.html",
-   "note": "Philips completed its acquisition of The Spectranetics Corporation on August 9, 2017; the 2017-07-26 decision predates it, the 2022 one does not. Read 2026-12-02."
+   "note": "Philips completed its acquisition of The Spectranetics Corporation on August 9, 2017; the 2017-07-26 decision predates it, the 2022 one does not. Read 2026-12-02. Decisions before Philips closed on Aug 9, 2017 get no ticker. Checked 2026-12-02.",
+   "owned_from": "2017-08-09"
   },
   "Spectranetics, Inc.": {
    "ticker": "PHG",
    "source": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2017/20170809-philips-completes-acquisition-of-the-spectranetics-corporation.html",
-   "note": "Philips completed its acquisition of Spectranetics on August 9, 2017, before this 2021 decision. Read 2026-12-02."
+   "note": "Philips completed its acquisition of Spectranetics on August 9, 2017, before this 2021 decision. Read 2026-12-02. Decisions before Philips closed on Aug 9, 2017 get no ticker. Checked 2026-12-02.",
+   "owned_from": "2017-08-09"
   },
   "Perkinelmer, Inc.": {
    "ticker": "RVTY",

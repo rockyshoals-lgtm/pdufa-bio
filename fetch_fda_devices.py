@@ -107,15 +107,23 @@ def load_aliases(path=ALIASES):
     out = {}
     for k, v in (d.get("aliases") or {}).items():
         if isinstance(v, dict) and v.get("ticker") and v.get("source"):
+            if v.get("owned_from") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(v["owned_from"])):
+                continue  # a malformed start date drops the alias rather than guessing
             out[norm(k)] = v
     return out
 
 
-def ticker_for(applicant, sec, aliases):
+def ticker_for(applicant, sec, aliases, decided=None):
+    """An alias with "owned_from" (YYYY-MM-DD, the day the parent closed its purchase) gives its ticker only to
+    decisions on or after that day. FDA prints the current holder's name on older records, so a decision made
+    before the purchase belonged to someone else and gets no ticker, as does one with no readable date."""
     n = norm(applicant)
     if not n:
         return None, None
     if n in aliases:
+        since = aliases[n].get("owned_from")
+        if since and not (decided and decided >= since):
+            return None, None
         return aliases[n]["ticker"], "alias"
     if n in sec:
         return sec[n], "sec_name"
@@ -147,7 +155,7 @@ def pma_row(r, sec, aliases):
     if sup and not is_panel_track(r.get("supplement_type")):
         return None   # 180-day, real-time, 30-day notices etc. are not collected
     rid = num + (f"S{sup.lstrip('S')}" if sup else "")
-    tk, how = ticker_for(r.get("applicant"), sec, aliases)
+    tk, how = ticker_for(r.get("applicant"), sec, aliases, iso(r.get("decision_date")))
     return {
         "id": rid,
         # H-numbers are Humanitarian Device Exemptions, not PMAs
@@ -176,7 +184,7 @@ def den_row(r, sec, aliases):
     num = (r.get("k_number") or "").strip().upper()
     if not re.fullmatch(r"DEN\d{6}", num):
         return None
-    tk, how = ticker_for(r.get("applicant"), sec, aliases)
+    tk, how = ticker_for(r.get("applicant"), sec, aliases, iso(r.get("decision_date")))
     return {
         "id": num,
         "pathway": "De Novo",
