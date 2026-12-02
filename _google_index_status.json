@@ -6677,6 +6677,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/bretisilocin": {
+"checked": "2026-12-02",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/breyanzi": {
 "checked": "2026-11-26",
 "crawled": null,
@@ -8117,6 +8123,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/icotrokinra": {
+"checked": "2026-12-02",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/icotyde": {
 "checked": "2026-11-30",
 "crawled": null,
@@ -8469,6 +8481,12 @@
 "checked": "2026-11-30",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/jnj-7528": {
+"checked": "2026-12-02",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/jnj-88549968": {
@@ -9213,6 +9231,12 @@
 "checked": "2026-11-30",
 "crawled": null,
 "state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
+"/drug/namodenoson": {
+"checked": "2026-12-02",
+"crawled": null,
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/navenibart-alpha-orbit": {
@@ -10757,6 +10781,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/tara-002": {
+"checked": "2026-12-02",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/tarlatamab": {
 "checked": "2026-11-30",
 "crawled": null,
@@ -10937,6 +10967,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/tpst-4903": {
+"checked": "2026-12-02",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/drug/tradipitant": {
 "checked": "2026-11-30",
 "crawled": null,
@@ -11079,6 +11115,12 @@
 "checked": "2026-11-30",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/ubrogepant": {
+"checked": "2026-12-02",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/ubt251": {
@@ -14013,6 +14055,12 @@
 "checked": "2026-11-27",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/earnings/TPST": {
+"checked": "2026-12-02",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/earnings/TRAW": {

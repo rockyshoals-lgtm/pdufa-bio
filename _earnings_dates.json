@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-02T08:26:51Z",
+"fetched": "2026-12-02T09:11:52Z",
 "from": "2024-01-01",
 "parser_version": 9,
 "tickers": {
@@ -139,7 +139,7 @@
 },
 "ABBV": {
 "backfilled": "2026-11-30",
-"name": "AbbVie Inc.",
+"name": "AbbVie",
 "read": "2026-12-02",
 "releases": [
 {
@@ -51059,6 +51059,104 @@
 "stem": "Tonix",
 "title": "Tonix Pharmaceuticals Reports Third Quarter 2026 Financial Results and Operational Highlights",
 "url": "https://www.globenewswire.com/news-release/2026/11/09/3398260/28908/en/tonix-pharmaceuticals-reports-third-quarter-2026-financial-results-and-operational-highlights.html"
+}
+],
+"tracked": true
+},
+"TPST": {
+"backfilled": "2026-12-02",
+"name": "Tempest Therapeutics",
+"read": "2026-12-02",
+"releases": [
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-09 16:29",
+"site": "globenewswire.com",
+"stem": "Tempest",
+"title": "Tempest Reports First Quarter 2024 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2024/05/09/2879243/0/en/Tempest-Reports-First-Quarter-2024-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-08 16:56",
+"site": "globenewswire.com",
+"stem": "Tempest",
+"title": "Tempest Reports Second Quarter 2024 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2024/08/08/2927434/0/en/Tempest-Reports-Second-Quarter-2024-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-12 16:21",
+"site": "globenewswire.com",
+"stem": "Tempest",
+"title": "Tempest Reports Third Quarter 2024 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2024/11/12/2979758/0/en/Tempest-Reports-Third-Quarter-2024-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-13 16:28",
+"site": "globenewswire.com",
+"stem": "Tempest",
+"title": "Tempest Reports First Quarter 2025 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2025/05/13/3080685/0/en/Tempest-Reports-First-Quarter-2025-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-11 16:12",
+"site": "globenewswire.com",
+"stem": "Tempest",
+"title": "Tempest Reports Second Quarter 2025 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2025/08/11/3131269/0/en/Tempest-Reports-Second-Quarter-2025-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-05 08:30",
+"site": "globenewswire.com",
+"stem": "Tempest",
+"title": "Tempest Reports Third Quarter 2025 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2025/11/05/3181474/0/en/Tempest-Reports-Third-Quarter-2025-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-14 16:15",
+"site": "globenewswire.com",
+"stem": "Tempest",
+"title": "Tempest Reports First Quarter 2026 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2026/05/14/3295395/0/en/Tempest-Reports-First-Quarter-2026-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-13 16:25",
+"site": "globenewswire.com",
+"stem": "Tempest",
+"title": "Tempest Reports Second Quarter 2026 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2026/08/13/3344974/0/en/tempest-reports-second-quarter-2026-financial-results-and-provides-business-update.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-13 16:47",
+"site": "globenewswire.com",
+"stem": "Tempest",
+"title": "Tempest Reports Third Quarter 2026 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2026/11/13/3402983/0/en/tempest-reports-third-quarter-2026-financial-results-and-provides-business-update.html"
 }
 ],
 "tracked": true
