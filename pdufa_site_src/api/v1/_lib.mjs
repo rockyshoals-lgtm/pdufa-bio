@@ -20,7 +20,8 @@ export const TIERS = {
   pro:       { quota: 100000,  window: 'month', burst: 120, depth: true  },
 };
 // 2026-12-02 (David: "Remove Ultra entirely for now"): the ULTRA tier (`quant`), its feeds /api/v1/history and
-// /api/v1/implied, and its env key list are gone. A stored key that still says `quant` is served as Pro.
+// /api/v1/implied, and its env key list are gone. A stored key that still says `quant`
+// falls back to Free in tierFromStore (no ULTRA key was ever sold).
 const list = v => (process.env[v] || '').split(',').map(s => s.trim()).filter(Boolean);
 
 export async function resolveTier(req) {
@@ -31,7 +32,7 @@ export async function resolveTier(req) {
   if (list('API_KEYS_FREE').includes(key) || list('API_KEYS').includes(key)) return { tier: 'free', key };
   // then the paid store (Stripe-issued)
   const t = await tierFromStore(key);
-  if (t) return { tier: TIERS[t] ? t : 'pro', key };
+  if (t) return { tier: t, key };
   return { tier: null, key };            // key supplied but unknown -> 401
 }
 
