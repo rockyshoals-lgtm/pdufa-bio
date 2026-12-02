@@ -57,18 +57,29 @@ def abstract_no(r):
 
 
 def presentations(r):
-    """Poster/oral/abstract numbers the row names ("poster #5317", "oral #E.08", SABCS "PS3-8", "P5-10-11").
+    """Poster/oral/abstract numbers the row names, by kind: {"num": {"5317", "e8"}, "code": {"ps38"}}.
 
     2026-12-02: three posters each from BriaCell (P5-13-20, P5-10-11), Jazz (PS3-8, PS3-9) and BeOne (#5317, #5636)
     share one poster session, so the session-time test read each pair as one statement listed twice. Two rows
-    naming different presentation numbers are two presentations; rows naming the same one, or none, are judged
-    as before."""
+    naming different identifiers of the same kind are two presentations. A row giving an abstract number and
+    another giving a board code may be one poster, so mixed kinds are judged as before (review of PR 485)."""
     d = r.get("_d") or {}
     txt = " ".join(str(x or "") for x in (r.get("name"), d.get("readout_described"), d.get("guidance_text"),
                                           d.get("date_quote"), d.get("guided_label")))
-    out = {norm(m) for m in re.findall(r"\b(?:P|PS|RF|GS|LB|LBA)\d+(?:-\d+)+\b", txt)}
-    out |= {norm(m) for m in re.findall(r"(?:poster|oral|abstract|presentation)\s*#\s*([A-Z]?\.?\d+(?:\.\d+)?)", txt, re.I)}
-    return out
+    code = {norm(m) for m in re.findall(r"\b(?:P|PS|RF|GS|LB|LBA)\d+(?:-\d+)+\b", txt)}
+    num = set()
+    for m in re.findall(r"(?:poster|oral|abstract|presentation)\s*#\s*([A-Z]?\.?\d+(?:\.\d+)?)", txt, re.I):
+        n = norm(m)
+        num.add(re.sub(r"^([a-z]?)0+(?=\d)", r"\1", n))
+    return {"num": num, "code": code}
+
+
+def different_presentations(a, b):
+    pa, pb = presentations(a), presentations(b)
+    same = any(pa[k] & pb[k] for k in pa)
+    differ = any(pa[k] and pb[k] and not (pa[k] & pb[k]) for k in pa)
+    ab = abstract_no(a)
+    return differ and not same and not (ab and ab == abstract_no(b))
 
 
 def session_times(d):
@@ -92,8 +103,7 @@ def duplicates(rows):
             ca, cb = trial_codes(a), trial_codes(b)
             if ca - cb and cb - ca:
                 continue  # two named trials of one drug (ECLIPSE 2 and ECLIPSE 3), even when one sentence guides both
-            pa, pb = presentations(a), presentations(b)
-            if pa and pb and not (pa & pb):
+            if different_presentations(a, b):
                 continue  # two different posters or talks in one session
             ab = abstract_no(a)
             sa = session_times(da)
