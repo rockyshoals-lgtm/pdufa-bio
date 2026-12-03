@@ -45,6 +45,11 @@ LABELS = {
 # points at the section's hub (HUB_FOR) or is left out of the trail: Google rejects a BreadcrumbList
 # whose non-last ListItem has no "item" URL (Search Console "Missing field 'item'", 2026-12-03).
 HUB_FOR = {"pdufa": "calendar"}   # /pdufa/<TICKER> pages are listed on /calendar
+try:                              # paths served by a vercel.json rewrite (no cleanUrls on this site)
+    REWRITES = {r.get("source") for r in json.load(open(os.path.join(SITE, "vercel.json"),
+                                                         encoding="utf-8")).get("rewrites", [])}
+except Exception:
+    REWRITES = set()
 
 
 def leaf_name(doc, fallback):
@@ -85,7 +90,7 @@ def crumb_for(rel, doc):
             entry["item"] = f"{BASE}/crl"
         elif not last and target in HUB_FOR:
             entry["item"] = f"{BASE}/{HUB_FOR[target]}"
-        elif not last and os.path.exists(os.path.join(SITE, target + ".html")):
+        elif not last and "/" + target in REWRITES:
             entry["item"] = f"{BASE}/{target}"         # e.g. /pricing is served from pricing.html
         elif last:
             entry["item"] = f"{BASE}/{target}"
