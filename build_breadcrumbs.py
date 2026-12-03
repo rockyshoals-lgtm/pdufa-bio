@@ -41,7 +41,10 @@ LABELS = {
     "corrections": "Corrections", "methodology": "Methodology", "account": "Account",
     "pricing": "Pricing", "search": "Search", "login": "Sign in", "crl": "Complete Response Letters",
 }
-# Path segments that map to a real hub page get a link; others are labels only.
+# Path segments that map to a real hub page get a link. A segment with no page of its own either
+# points at the section's hub (HUB_FOR) or is left out of the trail: Google rejects a BreadcrumbList
+# whose non-last ListItem has no "item" URL (Search Console "Missing field 'item'", 2026-12-03).
+HUB_FOR = {"pdufa": "calendar"}   # /pdufa/<TICKER> pages are listed on /calendar
 
 
 def leaf_name(doc, fallback):
@@ -80,8 +83,14 @@ def crumb_for(rel, doc):
         elif not last and target == "crl/letter":
             entry["name"] = "Letters"                     # 2026-11-23: /crl/letter/<slug> pages are listed on /crl
             entry["item"] = f"{BASE}/crl"
+        elif not last and target in HUB_FOR:
+            entry["item"] = f"{BASE}/{HUB_FOR[target]}"
+        elif not last and os.path.exists(os.path.join(SITE, target + ".html")):
+            entry["item"] = f"{BASE}/{target}"         # e.g. /pricing is served from pricing.html
         elif last:
             entry["item"] = f"{BASE}/{target}"
+        if "item" not in entry:
+            continue                                     # no page to link: leave the crumb out
         items.append(entry)
         pos += 1
     if len(items) < 2:
@@ -121,6 +130,14 @@ def main():
             else:
                 kept += 1
             continue
+
+        # 2026-12-03: three pages carried piles of EMPTY marker pairs (291 on
+        # /pdufa/MRK-ifinatamab-deruxtecan, one more per rebuild). The marker search below took the
+        # first, empty pair as "the" block and kept a stale link-less breadcrumb. Drop them first.
+        if "<!--BC:BEGIN--><!--BC:END-->" in doc:
+            doc = doc.replace("<!--BC:BEGIN--><!--BC:END-->", "")
+            if not a.dry_run:
+                open(p, "w", encoding="utf-8").write(doc)
 
         if "BreadcrumbList" in doc:
             # 2026-10-04 red team: 29 decision pages built from the VERA template carried VERA's own
