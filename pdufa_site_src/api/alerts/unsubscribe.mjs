@@ -20,6 +20,7 @@ export default async (req, res) => {
   if (!ok) return res.status(400).json({ error: { code: 'bad_link' } });
   try {
     await kv('SREM', 'alerts:list', id);
+    await kv('SREM', 'alerts:list:decisions', id);
     await kv('DEL', 'alerts:sub:' + id);
     return res.status(200).json({ ok: true });
   } catch (e) {

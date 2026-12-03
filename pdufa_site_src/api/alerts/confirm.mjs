@@ -14,6 +14,8 @@ export default async (req, res) => {
     const id = emailId(p.email);
     await kvSet('alerts:sub:' + id, JSON.stringify({ email: p.email, freq: p.freq, signed_up: p.at, confirmed: new Date().toISOString() }));
     await kv('SADD', 'alerts:list', id);
+    // Readers of the decision-day emails, kept apart so the every-minute sender reads one set.
+    await kv(p.freq === 'decisions' ? 'SADD' : 'SREM', 'alerts:list:decisions', id);
     await kv('DEL', 'alerts:pending:' + token);
     return go('confirmed');
   } catch (e) {
