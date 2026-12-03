@@ -1,8 +1,22 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 64,
+ "consecutive_held_runs": 65,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
+  {
+   "source": "drug_pages",
+   "row_id": "drug:abs-201-headline",
+   "key": "abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
+   "text": "/drug/abs-201-headline fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain 'headline' appears with approval language",
+   "first_seen": "2026-12-03T21:01:08Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:licaminlimab-predict-1",
+   "key": "licaminlimab-predict-1|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
+   "text": "/drug/licaminlimab-predict-1 fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain 'predict' appears with approval language",
+   "first_seen": "2026-12-03T21:01:08Z"
+  },
   {
    "source": "drug_pages",
    "row_id": "drug:ziftomenib-clinical",
@@ -104,6 +118,7 @@
  ],
  "issued_keys": [
   "drug_pages|abs-201-headline|fda-oncology-notifications",
+  "drug_pages|abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
   "drug_pages|abs-201-headline|fda-press:fda-approves-first-drug-shown-help-patients-infantile-onset-",
   "drug_pages|abs-201-headline|fda-press:fda-approves-first-drug-treat-neurological-symptoms-type-3-g",
   "drug_pages|abs-201-headline|fda-press:fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-",
@@ -120,6 +135,7 @@
   "drug_pages|escmid-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
   "drug_pages|european-respiratory|fda-press:fda-approves-first-plasmid-dna-based-immunotherapy-adults-re",
   "drug_pages|european-respiratory|sponsor:INO:2026-10-30",
+  "drug_pages|licaminlimab-predict-1|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
   "drug_pages|neladalkib|fda-oncology-notifications",
   "drug_pages|neladalkib|sponsor:GSK:2026-11-17",
   "drug_pages|ov329-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
