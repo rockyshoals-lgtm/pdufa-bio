@@ -8593,15 +8593,15 @@ export default [
   "id": "readout_biib_2026-10-15",
   "t": "BIIB",
   "company": "Biogen Inc.",
-  "d": "2027-06-30",
-  "dp": "year",
+  "d": "2026-12-03",
+  "dp": "day",
   "name": "Litifilimab (AMETHYST Phase 3, cutaneous lupus)",
   "type": "Readout",
   "ta": "Immunology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://investors.biogen.com/node/31031",
-  "ua": "2026-07-11T15:23:27Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/03/3414567/0/en/biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus.html",
+  "ua": "2026-12-03T21:00:30Z",
   "_d": {
    "nct_id": null,
    "indication": null,
@@ -8616,6 +8616,11 @@ export default [
      "date": "2027-06-30",
      "changed": "2026-11-18",
      "why": "Row had no trial. The only litifilimab trial completing in October 2026 is AMETHYST (NCT05531565, CLE). Biogen released Phase 2 (Part A) 52-week data Oct 2, 2026 and said the Phase 3 part remains blinded, with a readout in the first half of 2027."
+    },
+    {
+     "date": "2026-12-03",
+     "changed": "2026-12-03",
+     "why": "The company's release of 2026-12-03 reports this readout; a reported row carries the day it was reported. Was 2027-06-30 (year)."
     }
    ],
    "guided_precision": "half",
@@ -8625,7 +8630,10 @@ export default [
    "guided_filed": "2026-10-02",
    "guidance_text": "The Phase 3 part of the AMETHYST study remains blinded and is expected to read out in the first half of 2027.",
    "source_url": "https://investors.biogen.com/node/31031",
-   "red_team": "2026-11-18: stale-window check; source re-opened by an independent red-team pass. "
+   "red_team": "2026-11-18: stale-window check; source re-opened by an independent red-team pass. ",
+   "review": "Biogen reported this readout on 2026-12-03: “Biogen Announces Topline Phase 3 Results from the Litifilimab Program in Both Cutaneous Lupus Erythematosus and Systemic Lupus Erythematosus” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414567/0/en/biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus.html",
+   "program": "litifilimab"
   }
  },
  {
@@ -8795,15 +8803,15 @@ export default [
   "id": "readout_incy_2026-10-15",
   "t": "INCY",
   "company": "Incyte Corp",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-03",
+  "dp": "day",
   "name": "Povorcitinib (STOP-PN1/STOP-PN2, prurigo nodularis)",
   "type": "Readout",
   "ta": "Dermatology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261029846124/en/Incyte-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Updates/",
-  "ua": "2026-07-11T15:23:27Z",
+  "st": "Reported",
+  "url": "https://investor.incyte.com/news-releases/news-release-details/incyte-announces-positive-topline-results-phase-3-povorcitinib",
+  "ua": "2026-12-03T21:00:30Z",
   "_d": {
    "nct_id": {
     "nct": "NCT06516952",
@@ -8827,6 +8835,11 @@ export default [
      "date": "2026-12-31",
      "changed": "2026-11-18",
      "why": "No STOP-PN1 results yet. Incyte's Q3 release (Oct 29, 2026) guides the prurigo nodularis Phase 3 data to Q4 2026."
+    },
+    {
+     "date": "2026-12-03",
+     "changed": "2026-12-03",
+     "why": "The company's release of 2026-12-03 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (quarter)."
     }
    ],
    "guided_precision": "quarter",
@@ -8843,9 +8856,11 @@ export default [
     "results_first_submitted": null,
     "checked": "2026-12-03",
     "source_url": "https://clinicaltrials.gov/study/NCT06516952"
-   }
-  },
-  "dm": "2026-12"
+   },
+   "review": "Incyte reported this readout on 2026-12-03: “Incyte Announces Positive Topline Results from Phase 3 Povorcitinib Trials in Prurigo Nodularis” (press release).",
+   "reported_source_url": "https://investor.incyte.com/news-releases/news-release-details/incyte-announces-positive-topline-results-phase-3-povorcitinib",
+   "program": "povorcitinib"
+  }
  },
  {
   "id": "readout_ogn_2026-10-15",
@@ -25725,15 +25740,15 @@ export default [
   "id": "readout_biib_2026-12-15-litifilima",
   "t": "BIIB",
   "company": "Biogen Inc.",
-  "d": "2026-12-15",
-  "dp": "month",
+  "d": "2026-12-03",
+  "dp": "day",
   "name": "litifilimab TOPAZ-1 and TOPAZ-2 (Phase 3) Phase 3 topline (both studies)",
   "type": "Readout",
   "ta": "Immunology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/03/3414567/0/en/biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus.html",
+  "ua": "2026-12-03T21:00:30Z",
   "_d": {
    "nct_id": null,
    "indication": "systemic lupus erythematosus",
@@ -25754,11 +25769,17 @@ export default [
     {
      "date": "2026-12-15",
      "note": "created 2026-11-25 from the company's own statement (8-K 2026-10-28)"
+    },
+    {
+     "date": "2026-12-03",
+     "changed": "2026-12-03",
+     "why": "The company's release of 2026-12-03 reports this readout; a reported row carries the day it was reported. Was 2026-12-15 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as systemic lupus erythematosus"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as systemic lupus erythematosus",
+   "review": "Biogen reported this readout on 2026-12-03: “Biogen Announces Topline Phase 3 Results from the Litifilimab Program in Both Cutaneous Lupus Erythematosus and Systemic Lupus Erythematosus” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414567/0/en/biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus.html"
+  }
  },
  {
   "id": "readout_biib_2027-06-30",
@@ -44846,15 +44867,15 @@ export default [
   "id": "readout_arwr_2026-12-04",
   "t": "ARWR",
   "company": "Arrowhead Pharmaceuticals, Inc.",
-  "d": "2026-12-04",
+  "d": "2026-12-03",
   "dp": "day",
   "name": "ARO-ALK7 + tirzepatide Phase 1/2a Interim results, WCIRDC 2026 oral (Abstract #0064)",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261201666559/en/Arrowhead-Pharmaceuticals-to-Present-New-Data-at-the-Upcoming-World-Congress-of-Insulin-Resistance-Diabetes-and-Cardiovascular-Disease/",
-  "ua": "2026-12-02T04:18:09Z",
+  "st": "Reported",
+  "url": "https://ir.arrowheadpharma.com/news-releases/news-release-details/arrowhead-pharmaceuticals-presents-interim-clinical-data-aro",
+  "ua": "2026-12-03T21:00:30Z",
   "_d": {
    "nct_id": null,
    "indication": "Obesity and type 2 diabetes",
@@ -44876,8 +44897,15 @@ export default [
     {
      "date": "2026-12-04",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-12-01)"
+    },
+    {
+     "date": "2026-12-03",
+     "changed": "2026-12-03",
+     "why": "The company's release of 2026-12-03 reports this readout; a reported row carries the day it was reported. Was 2026-12-04 (day)."
     }
-   ]
+   ],
+   "review": "Arrowhead Pharmaceuticals reported this readout on 2026-12-03: “Arrowhead Pharmaceuticals Presents Interim Clinical Data on ARO-ALK7 – the First Adipocyte Targeted RNAi-based Therapeutic Candidate for Treatment of Obesity” (press release).",
+   "reported_source_url": "https://ir.arrowheadpharma.com/news-releases/news-release-details/arrowhead-pharmaceuticals-presents-interim-clinical-data-aro"
   }
  },
  {
@@ -48425,6 +48453,114 @@ export default [
    ],
    "review": "Summit Therapeutics reported this readout on 2026-11-30: “Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC, Reducing Risk of Disease Progression or Death by 30% & Improving Median PFS by 4.0 Months” (press release (8-K Exhibit 99.1)).",
    "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm"
+  }
+ },
+ {
+  "id": "readout_jnj_2026-12-03",
+  "t": "JNJ",
+  "company": "Johnson & Johnson",
+  "d": "2026-12-03",
+  "dp": "day",
+  "name": "erdafitinib intravesical drug-releasing system (erda-iDRS), MoonRISe-1 Phase 3 interim…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-statistically-significant-improvement-in-disease-free-survival-with-erda-idrs-the-first-locally-delivered-targeted-therapy-in-intermediate-risk-bladder-cancer-302956226.html",
+  "ua": "2026-12-03T21:00:30Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "FGFR-altered, intermediate-risk non-muscle-invasive bladder cancer (IR-NMIBC)",
+   "market_cap_usd": null,
+   "program": "erdafitinib intravesical drug-releasing system (erda-iDRS)",
+   "trial": "MoonRISe-1",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-statistically-significant-improvement-in-disease-free-survival-with-erda-idrs-the-first-locally-delivered-targeted-therapy-in-intermediate-risk-bladder-cancer-302956226.html",
+   "readout_described": "Phase 3 interim analysis (DFS)",
+   "reported_quote": "The study met its primary endpoint, with a statistically significant and clinically meaningful improvement in disease-free survival (DFS) compared with intravesical chemotherapy.",
+   "date_quote": "Dec. 3, 2026",
+   "red_team": "2026-12-03: release re-opened by an independent red-team pass; headline, result quote and date checked. Opened the PR Newswire release: headline, dateline Dec. 3, 2026, MoonRISe-1 Phase 3 and NCT06319820 match; these are new (first interim) results. Replaced the fragment quote with the full sentence, and set drug and indication to J&J's printed wording.",
+   "date_history": [
+    {
+     "date": "2026-12-03",
+     "note": "created 2026-12-03 from the company's release of 2026-12-03, which reports this readout"
+    }
+   ],
+   "nct_stated": "NCT06319820",
+   "review": "Johnson & Johnson reported this readout on 2026-12-03: “Johnson & Johnson reports statistically significant improvement in disease-free survival with erda-iDRS, the first locally delivered targeted therapy in intermediate-risk bladder cancer” (press release).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-statistically-significant-improvement-in-disease-free-survival-with-erda-idrs-the-first-locally-delivered-targeted-therapy-in-intermediate-risk-bladder-cancer-302956226.html"
+  }
+ },
+ {
+  "id": "readout_jnj_2026-12-02",
+  "t": "JNJ",
+  "company": "Johnson & Johnson",
+  "d": "2026-12-02",
+  "dp": "day",
+  "name": "INLEXZO (gemcitabine intravesical system), SunRISe-1 Cohort 4 24-month follow-up (SUO…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-24-month-data-for-inlexzo-gemcitabine-intravesical-system-in-bcg-unresponsive-papillary-only-high-risk-nmibc-302956031.html",
+  "ua": "2026-12-03T21:00:30Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "BCG-unresponsive papillary-only high-risk NMIBC",
+   "market_cap_usd": null,
+   "program": "INLEXZO (gemcitabine intravesical system)",
+   "trial": "SunRISe-1 Cohort 4",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-24-month-data-for-inlexzo-gemcitabine-intravesical-system-in-bcg-unresponsive-papillary-only-high-risk-nmibc-302956031.html",
+   "readout_described": "24-month follow-up (SUO 2026)",
+   "reported_quote": "The primary endpoint was disease-free survival (DFS), and at 24 months, the DFS rate was 60.0% (95% confidence interval [CI], 44.2-72.7) with consistent rates in high-grade Ta and T1 disease.",
+   "date_quote": "Dec. 2, 2026",
+   "red_team": "2026-12-03: release re-opened by an independent red-team pass; headline, result quote and date checked. Opened the PR Newswire release: headline, dateline Dec. 2, 2026, SunRISe-1 Cohort 4 Phase 2b, NCT04640623 and SUO 2026 late-breaking oral match; these are new 24-month follow-up data. Replaced the fragment quote with the full sentence and labelled the readout as 24-month follow-up at SUO 2026.",
+   "date_history": [
+    {
+     "date": "2026-12-02",
+     "note": "created 2026-12-03 from the company's release of 2026-12-02, which reports this readout"
+    }
+   ],
+   "nct_stated": "NCT04640623",
+   "review": "Johnson & Johnson reported this readout on 2026-12-02: “Johnson & Johnson reports 24-month data for INLEXZO (gemcitabine intravesical system) in BCG-unresponsive papillary-only high-risk NMIBC” (press release).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-24-month-data-for-inlexzo-gemcitabine-intravesical-system-in-bcg-unresponsive-papillary-only-high-risk-nmibc-302956031.html"
+  }
+ },
+ {
+  "id": "readout_mbrx_2026-12-03",
+  "t": "MBRX",
+  "company": "Moleculin Biotech, Inc.",
+  "d": "2026-12-03",
+  "dp": "day",
+  "name": "Annamycin (naxtarubicin), MIRACLE Part A Preliminary blinded FLT3 subgroup data",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/03/3414737/0/en/moleculin-reports-complete-remissions-of-38-n-8-flt3-mutated-aml-subjects-after-a-single-cycle-in-pivotal-miracle-trial.html",
+  "ua": "2026-12-03T21:00:30Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory AML (FLT3-mutated subgroup)",
+   "market_cap_usd": null,
+   "program": "Annamycin (naxtarubicin)",
+   "trial": "MIRACLE Part A",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414737/0/en/moleculin-reports-complete-remissions-of-38-n-8-flt3-mutated-aml-subjects-after-a-single-cycle-in-pivotal-miracle-trial.html",
+   "readout_described": "Preliminary blinded FLT3 subgroup data",
+   "reported_quote": "Three of the eight Part A subjects (38%) with a FLT3 mutation at study entry achieved a complete remission (CR) after a single cycle of therapy.",
+   "date_quote": "Dec. 03, 2026",
+   "red_team": "2026-12-03: release re-opened by an independent red-team pass; headline, result quote and date checked. Opened the GlobeNewswire release and the Q3 2026 release (SEC 8-K exhibit): this is a blinded, pooled FLT3 subgroup update, not the guided ASH first-interim results (poster still to come Dec 12-15), not the Q1 2027 comprehensive unblinded Part A, and not the 2028 readout, so it stays new_reported…",
+   "date_history": [
+    {
+     "date": "2026-12-03",
+     "note": "created 2026-12-03 from the company's release of 2026-12-03, which reports this readout"
+    }
+   ],
+   "nct_stated": "NCT06788756",
+   "review": "Moleculin Biotech reported this readout on 2026-12-03: “Moleculin Reports Complete Remissions of 38% (n=8) FLT3-Mutated AML Subjects After a Single Cycle in Pivotal MIRACLE Trial” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414737/0/en/moleculin-reports-complete-remissions-of-38-n-8-flt3-mutated-aml-subjects-after-a-single-cycle-in-pivotal-miracle-trial.html"
   }
  }
 ];
