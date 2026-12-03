@@ -3390,3 +3390,21 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-02 04:03 ET,0e009a46a84ca5c54c5fe3c9a5348b72760e8ee6,readout_argx_2026-12-31,ARGX,Empasiprubart Phase 3 EMPASSION Phase 3 topline,st,Guided,Reported,Guided,Reported
 2026-12-02 04:03 ET,0e009a46a84ca5c54c5fe3c9a5348b72760e8ee6,readout_argx_2026-12-31,ARGX,Empasiprubart Phase 3 EMPASSION Phase 3 topline,url,https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html,https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html,Guided,Reported
 2026-12-02 04:03 ET,0e009a46a84ca5c54c5fe3c9a5348b72760e8ee6,readout_smmt_2026-11-30,SMMT,ivonescimab Phase 3 HARMONi-3 (squamous cohort) PFS results,row,,entered,,Reported
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_arqt_2026-09-15,ARQT,Topical Roflumilast,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_biib_2026-09-15,BIIB,Litifilimab,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_bmy_2026-06-15,BMY,Nivolumab,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_celc_2026-06-15,CELC,Gedatolisib,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_exel_2026-07-15,EXEL,Cabozantinib,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_exel_2026-09-15,EXEL,Cabozantinib,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_gild_2026-09-15,GILD,Sacituzumab Govitecan,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_jazz_2026-06-15,JAZZ,Zanidatamab,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_jazz_2026-07-15,JAZZ,Lurbinectedin,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_mrk_2026-08-15,MRK,Ensifentrine,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_mrk_2026-09-15,MRK,Pembrolizumab,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_nvo_2026-08-15,NVO,Semaglutide,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_rare_2026-07-15,RARE,GTX-102,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_smmt_2026-07-15,SMMT,Ivonescimab,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_tlx_2026-06-15,TLX,177Lu-TLX591,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_vera_2026-09-15,VERA,Atacicept,row,,left,Estimated,
+2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_vnda_2026-09-15,VNDA,VSJ-110,row,,left,Estimated,
+2026-12-02 12:02 ET,e7a18e00bf70449088c9838715142e6ac5955ad6,readout_bysi_2026-11-15,BYSI,Plinabulin,d,2026-11-15,2027-11-15,Estimated,Estimated

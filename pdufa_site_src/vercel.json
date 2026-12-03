@@ -3172,6 +3172,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/cabozantinib",
+   "destination": "/drug/cabometyx",
+   "permanent": true
+  },
+  {
    "source": "/drug/calquence-plus",
    "destination": "/drug/calquence",
    "permanent": true
@@ -3587,6 +3592,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/lurbinectedin",
+   "destination": "/drug/zepzelca",
+   "permanent": true
+  },
+  {
    "source": "/drug/mar002-phase",
    "destination": "/drug/mar002",
    "permanent": true
@@ -3679,6 +3689,11 @@
   {
    "source": "/drug/neldaleucel",
    "destination": "/drug/mt-601",
+   "permanent": true
+  },
+  {
+   "source": "/drug/nivolumab",
+   "destination": "/drug/opdivo",
    "permanent": true
   },
   {
