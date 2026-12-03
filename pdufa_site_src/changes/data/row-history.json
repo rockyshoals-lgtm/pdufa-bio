@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "d96d35f89130767960c545fa5bdefd5cdeb70148",
- "last_time_et": "2026-12-02 08:09 ET",
- "versions": 577,
+ "last_commit": "e7a18e00bf70449088c9838715142e6ac5955ad6",
+ "last_time_et": "2026-12-02 12:02 ET",
+ "versions": 578,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -40917,6 +40917,18 @@
    "name": "VSJ-110",
    "st_was": "Estimated",
    "st_now": ""
+  },
+  {
+   "sha": "e7a18e00bf70449088c9838715142e6ac5955ad6",
+   "ts": "2026-12-02 12:02 ET",
+   "id": "readout_bysi_2026-11-15",
+   "field": "d",
+   "old": "2026-11-15",
+   "new": "2027-11-15",
+   "t": "BYSI",
+   "name": "Plinabulin",
+   "st_was": "Estimated",
+   "st_now": "Estimated"
   }
  ]
 }

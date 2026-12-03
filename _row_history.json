@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 577,
-"last_sha": "d96d35f89130767960c545fa5bdefd5cdeb70148",
-"last_ts": "2026-12-02 08:09 ET",
+"versions": 578,
+"last_sha": "e7a18e00bf70449088c9838715142e6ac5955ad6",
+"last_ts": "2026-12-02 12:02 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -40902,6 +40902,18 @@
 "name": "VSJ-110",
 "st_was": "Estimated",
 "st_now": ""
+},
+{
+"sha": "e7a18e00bf70449088c9838715142e6ac5955ad6",
+"ts": "2026-12-02 12:02 ET",
+"id": "readout_bysi_2026-11-15",
+"field": "d",
+"old": "2026-11-15",
+"new": "2027-11-15",
+"t": "BYSI",
+"name": "Plinabulin",
+"st_was": "Estimated",
+"st_now": "Estimated"
 }
 ]
 }

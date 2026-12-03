@@ -3407,3 +3407,4 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_tlx_2026-06-15,TLX,177Lu-TLX591,row,,left,Estimated,
 2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_vera_2026-09-15,VERA,Atacicept,row,,left,Estimated,
 2026-12-02 04:44 ET,d52c2bbe8026a259e618263adc2864ac805a2cb5,readout_vnda_2026-09-15,VNDA,VSJ-110,row,,left,Estimated,
+2026-12-02 12:02 ET,e7a18e00bf70449088c9838715142e6ac5955ad6,readout_bysi_2026-11-15,BYSI,Plinabulin,d,2026-11-15,2027-11-15,Estimated,Estimated
