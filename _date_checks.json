@@ -7133,6 +7133,27 @@
    "source": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm",
    "by": "red_team_at_apply",
    "note": "red team CONFIRMED before apply"
+  },
+  "readout_jnj_2026-12-03": {
+   "checked": "2026-12-03",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-statistically-significant-improvement-in-disease-free-survival-with-erda-idrs-the-first-locally-delivered-targeted-therapy-in-intermediate-risk-bladder-cancer-302956226.html",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
+  },
+  "readout_jnj_2026-12-02": {
+   "checked": "2026-12-03",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-24-month-data-for-inlexzo-gemcitabine-intravesical-system-in-bcg-unresponsive-papillary-only-high-risk-nmibc-302956031.html",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
+  },
+  "readout_mbrx_2026-12-03": {
+   "checked": "2026-12-03",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/03/3414737/0/en/moleculin-reports-complete-remissions-of-38-n-8-flt3-mutated-aml-subjects-after-a-single-cycle-in-pivotal-miracle-trial.html",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
   }
  }
 }
