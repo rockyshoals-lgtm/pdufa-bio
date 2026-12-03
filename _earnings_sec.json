@@ -1,11 +1,11 @@
 {
 "check": {
-"dated": 9753,
+"dated": 9756,
 "dated_bad": 14,
 "median_min": 5.0,
 "n": 3048
 },
-"fetched": "2026-12-03T01:31:32Z",
+"fetched": "2026-12-03T12:23:16Z",
 "rules_6k": 7,
 "rules_8k": 2,
 "rules_version": 4,
@@ -29118,6 +29118,13 @@
 "items": "",
 "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000173/0001434265-26-000173-index.htm"
 },
+"0001434265-26-000175": {
+"accepted_et": "2026-12-02 17:57",
+"filing_date": "2026-12-03",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000175/0001434265-26-000175-index.htm"
+},
 "0001558370-24-000023": {
 "accepted_et": "2024-01-03 08:35",
 "filing_date": "2024-01-03",
@@ -35808,6 +35815,13 @@
 "form": "6-K",
 "items": "",
 "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010270/0001654954-26-010270-index.htm"
+},
+"0001654954-26-010318": {
+"accepted_et": "2026-12-03 06:39",
+"filing_date": "2026-12-03",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010318/0001654954-26-010318-index.htm"
 },
 "0001999371-24-000463": {
 "accepted_et": "2024-01-17 10:35",
@@ -55089,6 +55103,13 @@
 "form": "6-K",
 "items": "",
 "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007766/0001171843-26-007766-index.htm"
+},
+"0001171843-26-007864": {
+"accepted_et": "2026-12-03 06:00",
+"filing_date": "2026-12-03",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007864/0001171843-26-007864-index.htm"
 },
 "0001628280-24-002630": {
 "accepted_et": "2024-01-31 06:27",
