@@ -2912,8 +2912,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "NYXH",
+   "ticker_match": "alias",
    "trade_name": "Genio\u00ae System 2.1"
   },
   {
@@ -11893,8 +11893,8 @@
    "id": "DEN180055",
    "pathway": "De Novo",
    "product_code": "QIR",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "CARPEDIEM System"
   },
   {
@@ -21710,8 +21710,8 @@
    "supplement_number": "S381",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "CARDIAC RESYNCHRONIZATION THERAPY DEFIBRILLATOR (CRT-D) DEVICES"
   },
   {
@@ -23777,8 +23777,8 @@
    "supplement_number": "S232",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "CONCERTO/CONCERTO II; CONSULTA; MAXIMO II; AND PROTECTA/PROTECTA XT"
   },
   {
