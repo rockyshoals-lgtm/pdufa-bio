@@ -42,11 +42,33 @@ def main():
         for m in re.finditer(
                 r'<script type="application/ld\+json">(.*?)</script>', doc, re.S):
             try:
-                json.loads(m.group(1))
+                j = json.loads(m.group(1))
                 parsed += 1
             except Exception as e:
                 bad.append(f"{rel}: JSON-LD does not parse ({e}) -- engines drop ALL "
                            f"structured data on a page with one bad block")
+                continue
+            # 3. Google requires "item" (a URL) on every ListItem but the last; one link-less middle
+            #    crumb is a CRITICAL Search Console error ("Missing field 'item'", 2026-12-03).
+            stack = [j]
+            while stack:
+                o = stack.pop()
+                if isinstance(o, list):
+                    stack.extend(o)
+                    continue
+                if not isinstance(o, dict):
+                    continue
+                if o.get("@type") == "BreadcrumbList":
+                    els = o.get("itemListElement") or []
+                    for k, li in enumerate(els[:-1]):
+                        it = li.get("item") if isinstance(li, dict) else None
+                        if isinstance(it, dict):
+                            it = it.get("@id") or it.get("url")
+                        if not it:
+                            bad.append(f"{rel}: breadcrumb {k + 1}/{len(els)} "
+                                       f"({li.get('name') if isinstance(li, dict) else li!r}) has no "
+                                       f"item URL -- run build_breadcrumbs.py")
+                stack.extend(o.values())
         if (not re.search(r'<meta[^>]+name="robots"[^>]+noindex', doc)
                 and "BreadcrumbList" not in doc and rel != "/."):
             missing += 1
