@@ -42,6 +42,22 @@ def text(doc):
     doc = re.sub(r"(?s)<script.*?</script>|<style.*?</style>", "", doc)
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", doc))).strip()
 
+def fda_names_out(s):
+    """Blank FDA's own product names that carry a strength, such as 'Phenylephrine Hydrochloride In 0.9% Sodium
+    Chloride' (run 46979147025). The '%' there is part of the name in the Drugs@FDA record, not a statistic. Only a
+    name with a number right before its '%' is blanked, and only where the page prints that exact name; any other
+    '%' on the page still fails."""
+    try:
+        raw = json.load(io.open(CACHE, encoding="utf-8"))
+    except (OSError, ValueError):
+        return s
+    names = {re.sub(r"\s+", " ", str(x.get(k) or "")).strip()
+             for v in raw.values() if isinstance(v, dict) for x in v.get("items") or [] for k in ("brand", "generic")}
+    for n in sorted((n for n in names if re.search(r"\d%", n)), key=len, reverse=True):
+        s = re.sub(r"(?<![A-Za-z0-9])" + re.escape(n).replace(r"\ ", r"\s+") + r"(?![A-Za-z0-9])", " ", s, flags=re.I)
+    return s
+
+
 
 def long_day(d):
     return f"{MON[d.month - 1]} {d.day}, {d.year}"
@@ -226,7 +242,7 @@ def main():
             fails.append(f"grouping rule: {a!r} and {b!r} {'split' if same else 'merged'}")
     end = min([i for i in (doc.find("<!--SITELINKS:BEGIN-->"), doc.find("<footer"), doc.find('<div class="legal"'))
                if i > 0] or [len(doc)])               # the page's own words, not the site-wide links and footer
-    body = text(doc[doc.index("<h1"):end])
+    body = fda_names_out(text(doc[doc.index("<h1"):end]))
     for w in sorted({m.group(0) for m in BAD.finditer(body)}):
         fails.append(f"the page says {w!r}")
 
