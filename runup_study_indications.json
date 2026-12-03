@@ -260,12 +260,13 @@
    "note": "drug renamed 2026-11-18 to the FDA letter's name (was 'CARDAMYST (etripamil)')"
   },
   "MRK-2026-02-11": {
-   "drug": "KEYTRUDA and KEYTRUDA QLEX",
+   "drug": "KEYTRUDA and KEYTRUDA QLEX plus paclitaxel ± bevacizumab",
    "indication": "PD-L1+ (CPS>=1) platinum-resistant ovarian, fallopian tube or peritoneal cancer",
    "source": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-pembrolizumab-paclitaxel-platinum-resistant-epithelial-ovarian-fallopian-tube-or",
    "kind": "fda_page",
    "quote": "for adult patients with platinum-resistant epithelial ovarian, fallopian tube, or primary peritoneal carcinoma",
-   "checked": "2026-11-18"
+   "checked": "2026-11-18",
+   "note": "drug renamed 2026-12-02 to the decision page's Drug line (apply_1201_keytruda_ovarian.py, same FDA action BLA 125514 S-186); was 'KEYTRUDA and KEYTRUDA QLEX'"
   },
   "MRK-2026-06-12": {
    "drug": "KEYTRUDA (pembrolizumab) and KEYTRUDA QLEX (",

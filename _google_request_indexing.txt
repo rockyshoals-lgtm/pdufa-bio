@@ -1,13 +1,13 @@
-# Google Search Console: request indexing for these, in order (2026-12-01 Eastern).
+# Google Search Console: request indexing for these, in order (2026-12-03 Eastern).
 # About 10 requests a day per property. Then run: python build_google_request_list.py --requested <paths>
-# Skipped: 128 known indexed (_google_indexed.json), 33 requested in the last 7 days.
-https://www.pdufa.bio/pdufa/RHHBY-enspryng-mogad	# goal date 2027-01-10: RHHBY Enspryng (satralizumab) - MOGAD (METEOROID)
-https://www.pdufa.bio/pdufa/DYN-z-rostudirsen	# goal date 2027-01-21: DYN Z-rostudirsen - Duchenne muscular dystrophy, exon 
-https://www.pdufa.bio/pdufa/INSM-arikayce	# goal date 2027-01-28: INSM ARIKAYCE (amikacin liposome inhalation suspension)
-https://www.pdufa.bio/pdufa/PRAX-ulixacaltamide	# goal date 2027-01-29: PRAX ulixacaltamide
-https://www.pdufa.bio/pdufa/PHAR-joenja	# goal date 2027-01-30: PHAR Joenja (leniolisib) lower doses - APDS, ages 4+ fr
-https://www.pdufa.bio/readouts/2027/january	# readouts in January 2027
-https://www.pdufa.bio/readouts/2027/february	# readouts in February 2027
-https://www.pdufa.bio/research/conference-runup	# hub (study)
-https://www.pdufa.bio/research/implied-vs-actual	# hub (study)
-https://www.pdufa.bio/research/posting-speed	# hub (study)
+# Skipped: 149 known indexed (_google_indexed.json), 42 requested in the last 7 days.
+https://www.pdufa.bio/pdufa/AGIO-mitapivat	# goal date 2027-02-01: AGIO Mitapivat (PYRUKYND) - (RISE UP)
+https://www.pdufa.bio/research/sls-deep-dive	# hub (study)
+https://www.pdufa.bio/learn	# hub (explainer)
+https://www.pdufa.bio/learn/accelerated-approval-explained	# hub (explainer)
+https://www.pdufa.bio/learn/pdufa-vs-bsufa-vs-gdufa	# hub (explainer)
+https://www.pdufa.bio/learn/priority-review-vs-standard-review	# hub (explainer)
+https://www.pdufa.bio/learn/what-happens-to-a-stock-on-a-pdufa-date	# hub (explainer)
+https://www.pdufa.bio/learn/what-is-a-crl	# hub (explainer)
+https://www.pdufa.bio/learn/why-cross-trial-comparisons-mislead	# hub (explainer)
+https://www.pdufa.bio/about	# hub (page)

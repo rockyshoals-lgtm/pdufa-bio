@@ -846,13 +846,13 @@
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761464"
  },
  "EBS-2026-01-14": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-03",
   "name": "OTC NARCAN Nasal Spray - carrying case",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": []
  },
  "EBS-2026-02-12": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-03",
   "name": "OTC NARCAN Nasal Spray - 6-count and 24-count multipacks",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": []
@@ -1482,13 +1482,13 @@
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761363"
  },
  "MRK-2026-02-11": {
+  "basis": "red team 2026-12-01: FDA letter read directly (e-signed 02/10/2026)",
   "checked": "2026-12-01",
   "date": "2026-02-10",
-  "record": "BLA 125514 S-186",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s186ltr.pdf",
   "name": "KEYTRUDA and KEYTRUDA QLEX (pembrolizumab) with paclitaxel, with or without bevacizumab",
   "oc": "Approved",
-  "basis": "red team 2026-12-01: FDA letter read directly (e-signed 02/10/2026)"
+  "record": "BLA 125514 S-186",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s186ltr.pdf"
  },
  "MRK-2026-04-21": {
   "checked": "2026-10-03",
@@ -1599,7 +1599,7 @@
   "source_url": "https://www.fda.gov/vaccines-blood-biologics/vaccines/nuvaxovid"
  },
  "NVCR-2026-02-11": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-03",
   "name": "Optune Pax (Tumor Treating Fields) - locally advanced pancreatic cancer",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [

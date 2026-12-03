@@ -48,6 +48,22 @@ def text(doc):
     doc = re.sub(r"(?s)<script.*?</script>|<style.*?</style>", "", doc)
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", doc))).strip()
 
+def fda_names_out(s):
+    """Blank FDA's own product names that carry a strength, such as 'Phenylephrine Hydrochloride In 0.9% Sodium
+    Chloride' (run 46979147025). The '%' there is part of the name in the Drugs@FDA record, not a statistic. Only a
+    name with a number right before its '%' is blanked, and only where the page prints that exact name; any other
+    '%' on the page still fails."""
+    try:
+        raw = json.load(io.open(CACHE, encoding="utf-8"))
+    except (OSError, ValueError):
+        return s
+    names = {re.sub(r"\s+", " ", str(x.get(k) or "")).strip()
+             for v in raw.values() if isinstance(v, dict) for x in v.get("items") or [] for k in ("brand", "generic")}
+    for n in sorted((n for n in names if re.search(r"\d%", n)), key=len, reverse=True):
+        s = re.sub(r"(?<![A-Za-z0-9])" + re.escape(n).replace(r"\ ", r"\s+") + r"(?![A-Za-z0-9])", " ", s, flags=re.I)
+    return s
+
+
 
 def long_day(d):
     return f"{MON[d.month - 1]} {d.day}, {d.year}"
@@ -234,7 +250,7 @@ def main():
                 if f'/fda-approvals/drugs#{re.sub(r"[^a-z0-9]", "", a.lower())}' not in blk[0]:
                     fails.append(f"/crl/letter/{slug}: the approvals line does not link {a}'s anchor")
 
-                for m in BAD.finditer(t):
+                for m in BAD.finditer(fda_names_out(t)):
                     fails.append(f"/crl/letter/{slug}: forbidden word in the approvals line: "
                                  f"{t[max(0, m.start() - 40):m.end() + 40]!r}")
 
@@ -271,7 +287,7 @@ def main():
     # The site-wide link bar (inject_site_links.py, run after this builder) names other pages, such as "Trial success
     # rates" and "FDA approval rate"; those are page titles elsewhere, not words this page uses. Rebuild 45553137101.
     main_ = re.sub(r"(?s)<!--SITELINKS:BEGIN-->.*?<!--SITELINKS:END-->", "", doc)
-    body = text(main_[main_.index("<h1"):main_.index("<footer") if "<footer" in main_ else len(main_)])
+    body = fda_names_out(text(main_[main_.index("<h1"):main_.index("<footer") if "<footer" in main_ else len(main_)]))
     for m in BAD.finditer(body):
         fails.append(f"forbidden word on the page: {body[max(0, m.start() - 40):m.end() + 40]!r}")
 

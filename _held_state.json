@@ -1,8 +1,15 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 51,
+ "consecutive_held_runs": 64,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
+  {
+   "source": "drug_pages",
+   "row_id": "drug:ziftomenib-clinical",
+   "key": "ziftomenib-clinical|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
+   "text": "/drug/ziftomenib-clinical fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy- 'clinical' appears with approval language",
+   "first_seen": "2026-12-02T08:06:06Z"
+  },
   {
    "source": "drug_pages",
    "row_id": "drug:abs-201-headline",
@@ -75,17 +82,17 @@
   },
   {
    "source": "drug_pages",
-   "row_id": "drug:cabotegravir",
-   "key": "cabotegravir|openfda:20261116",
-   "text": "/drug/cabotegravir openfda:20261116 AP 20261116 (SUPPL-12, class EFFICACY)",
-   "first_seen": "2026-11-27T08:26:54Z"
-  },
-  {
-   "source": "drug_pages",
    "row_id": "drug:phenylephrine-hydrochloride",
    "key": "phenylephrine-hydrochloride|openfda:20261116",
    "text": "/drug/phenylephrine-hydrochloride openfda:20261116 AP 20261116 (ORIG-1, class TYPE 5)",
    "first_seen": "2026-11-27T06:08:08Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:cabotegravir",
+   "key": "cabotegravir|openfda:20261116",
+   "text": "/drug/cabotegravir openfda:20261116 AP 20261116 (SUPPL-12, class EFFICACY)",
+   "first_seen": "2026-11-27T08:26:54Z"
   },
   {
    "source": "edgar_8k",
@@ -127,6 +134,7 @@
   "drug_pages|ultomiris|openfda:20261021",
   "drug_pages|venglustat|fda-press:fda-approves-first-drug-treat-neurological-symptoms-type-3-g",
   "drug_pages|vidofludimus-calcium|openfda:20261019",
+  "drug_pages|ziftomenib-clinical|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
   "drugs_at_fda|MRK|2026-10-14",
   "edgar_8k|pdufa_insm_2027-01-28|0001140361-26-045364",
   "edgar_8k|pdufa_nuvl_2026-11-27|0001654954-26-009181",

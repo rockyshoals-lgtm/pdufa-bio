@@ -256,6 +256,22 @@
    "approved": 312,
    "unapproved": 155,
    "snapshot": null
+  },
+  {
+   "checked": "2026-12-02",
+   "last_updated": "2026-11-27",
+   "total": 467,
+   "approved": 312,
+   "unapproved": 155,
+   "snapshot": null
+  },
+  {
+   "checked": "2026-12-03",
+   "last_updated": "2026-11-27",
+   "total": 467,
+   "approved": 312,
+   "unapproved": 155,
+   "snapshot": null
   }
  ]
 }

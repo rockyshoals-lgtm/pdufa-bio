@@ -17451,7 +17451,7 @@
 "complete": true
 },
 "2026-11": {
-"fetched": "2026-12-01",
+"fetched": "2026-12-03",
 "items": [
 {
 "app": "BLA761433",
@@ -17481,8 +17481,8 @@
 {
 "app": "NDA219457",
 "brand": "Multibic",
-"generic": "multibic",
-"sponsor": "Fresenius Medical Care Renal Therapies Group Llc",
+"generic": "calcium chloride, dextrose, magnesium chloride, potassium chloride, sodium bicarbonate, sodium chloride",
+"sponsor": "Fresenius Medcl Care",
 "kind": "new application",
 "sub": "ORIG-1",
 "class": "Type 2 - New Active Ingredient",
@@ -17493,8 +17493,18 @@
 "products": [
 {
 "form": "SOLUTION",
-"route": "",
-"strength": "N/A"
+"route": "INJECTION",
+"strength": "0.2205GM/1000ML; 1.1GM/1000ML; 0.1017GM/1000ML; 0.2982GM/1000ML; 2.94GM/1000ML; 6.136GM/1000ML (5000ML)"
+},
+{
+"form": "SOLUTION",
+"route": "INJECTION",
+"strength": "0.2205GM/1000ML; 1.1GM/1000ML; 0.1017GM/1000ML; 0.1491GM/1000ML; 2.94GM/1000ML; 6.136GM/1000ML (5000ML)"
+},
+{
+"form": "SOLUTION",
+"route": "INJECTION",
+"strength": "0.2205GM/1000ML; 1.1GM/1000ML; 0.1017GM/1000ML; 0.2237GM/1000ML; 2.94GM/1000ML; 6.136GM/1000ML (5000ML)"
 }
 ]
 },
@@ -17512,13 +17522,13 @@
 "priority": "STANDARD",
 "products": [
 {
-"form": "VIAL",
-"route": "MULTIDOSE",
+"form": "SOLUTION",
+"route": "INTRAVENOUS",
 "strength": "160MG/80ML (2MG/ML)"
 },
 {
-"form": "VIAL",
-"route": "MULTIDOSE",
+"form": "SOLUTION",
+"route": "INTRAVENOUS",
 "strength": "40MG/20ML (2MG/ML)"
 }
 ]
@@ -17538,7 +17548,7 @@
 "products": [
 {
 "form": "TABLET",
-"route": "FILM COATED",
+"route": "ORAL",
 "strength": "50MG"
 }
 ]
@@ -17561,7 +17571,7 @@
 "app": "NDA220414",
 "brand": "Pimjetmi",
 "generic": "pimicotinib",
-"sponsor": "Emd Serono",
+"sponsor": "Emd Serono Inc",
 "kind": "new application",
 "sub": "ORIG-1",
 "class": "Type 1 - New Molecular Entity",
@@ -17573,7 +17583,7 @@
 {
 "form": "CAPSULE",
 "route": "ORAL",
-"strength": "50MG"
+"strength": "EQ 25MG BASE"
 }
 ]
 },
@@ -17814,8 +17824,8 @@
 },
 {
 "app": "NDA215783",
-"brand": "Phenylephrine Hydrochloride In Sodium Chloride",
-"generic": "phenylephrine hydrochloride in sodium chloride",
+"brand": "Phenylephrine Hydrochloride In 0.9% Sodium Chloride",
+"generic": "phenylephrine hydrochloride",
 "sponsor": "Inforlife",
 "kind": "new application",
 "sub": "ORIG-1",
@@ -17827,8 +17837,8 @@
 "products": [
 {
 "form": "SOLUTION",
-"route": "INJECTION",
-"strength": "100MG/250ML 400MCG/ML"
+"route": "INTRAVENOUS",
+"strength": "100MG/250ML (0.4MG/ML)"
 }
 ]
 },
@@ -17925,7 +17935,7 @@
 {
 "app": "NDA220791",
 "brand": "Wilserdly",
-"generic": "giredestran",
+"generic": "giredestrant tartrate",
 "sponsor": "Genentech Inc",
 "kind": "new application",
 "sub": "ORIG-1",
@@ -17938,7 +17948,7 @@
 {
 "form": "CAPSULE",
 "route": "ORAL",
-"strength": "30MG"
+"strength": "EQ 30MG BASE"
 }
 ]
 },
@@ -17946,7 +17956,7 @@
 "app": "NDA220996",
 "brand": "Lembaz",
 "generic": "adrabetadex",
-"sponsor": "Mandos Llc",
+"sponsor": "Mandos",
 "kind": "new application",
 "sub": "ORIG-1",
 "class": "Type 1 - New Molecular Entity",
@@ -17956,8 +17966,8 @@
 "priority": "PRIORITY",
 "products": [
 {
-"form": "INJECTION",
-"route": "SOLUTION",
+"form": "SOLUTION",
+"route": "INTRATHECAL",
 "strength": "900MG/4.5ML (200MG/ML)"
 }
 ]
@@ -17978,29 +17988,20 @@
 {
 "form": "TABLET",
 "route": "ORAL",
+"strength": "50MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
 "strength": "150MG"
 }
 ]
 },
 {
-"app": "NDA221313",
-"brand": "",
-"generic": "",
-"sponsor": "Lupin Ltd",
-"kind": "new application",
-"sub": "ORIG-1",
-"class": "Type 3 - New Dosage Form",
-"date": "2026-11-18",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221313Orig1s000ltr.pdf",
-"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221313s000lbl.pdf",
-"priority": "STANDARD",
-"products": []
-},
-{
 "app": "NDA217062",
-"brand": "",
-"generic": "",
-"sponsor": "Auson Pharm",
+"brand": "Aususvar",
+"generic": "rivaroxaban",
+"sponsor": "Auson",
 "kind": "new application",
 "sub": "ORIG-1",
 "class": "Type 3 - New Dosage Form",
@@ -18008,13 +18009,54 @@
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217062Orig1s000ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217062s000lbl.pdf",
 "priority": "STANDARD",
-"products": []
+"products": [
+{
+"form": "TABLET, FOR SUSPENSION",
+"route": "ORAL",
+"strength": "20MG"
+},
+{
+"form": "TABLET, FOR SUSPENSION",
+"route": "ORAL",
+"strength": "10MG"
+},
+{
+"form": "TABLET, FOR SUSPENSION",
+"route": "ORAL",
+"strength": "15MG"
+},
+{
+"form": "TABLET, FOR SUSPENSION",
+"route": "ORAL",
+"strength": "2.5MG"
+}
+]
+},
+{
+"app": "NDA221313",
+"brand": "Dalbavancin Hydrochloride",
+"generic": "dalbavancin hydrochloride",
+"sponsor": "Lupin",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 3 - New Dosage Form",
+"date": "2026-11-18",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221313Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221313s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "SOLUTION",
+"route": "INTRAVENOUS",
+"strength": "EQ 500MG BASE/5ML (EQ 100MG BASE/ML)"
+}
+]
 },
 {
 "app": "NDA221144",
 "brand": "Infilbray",
-"generic": "venglustat",
-"sponsor": "Genzyme Corp A Sanofi Co",
+"generic": "venglustat malate",
+"sponsor": "Genzyme Sanofi",
 "kind": "new application",
 "sub": "ORIG-1",
 "class": "Type 1 - New Molecular Entity",
@@ -18026,20 +18068,20 @@
 {
 "form": "TABLET",
 "route": "ORAL",
-"strength": "15MG"
+"strength": "EQ 15MG BASE"
 },
 {
 "form": "TABLET",
 "route": "ORAL",
-"strength": "6MG"
+"strength": "EQ 6MG BASE"
 }
 ]
 },
 {
 "app": "NDA221251",
 "brand": "Livsayis",
-"generic": "cemdisiran",
-"sponsor": "Regeneron Pharmaceuticals",
+"generic": "cemdisiran sodium",
+"sponsor": "Regeneron",
 "kind": "new application",
 "sub": "ORIG-1",
 "class": "Type 1 - New Molecular Entity",
@@ -18049,9 +18091,9 @@
 "priority": "PRIORITY",
 "products": [
 {
-"form": "VIAL",
-"route": "SINGLE-DOSE",
-"strength": "189MG/ML"
+"form": "SOLUTION",
+"route": "SUBCUTANEOUS",
+"strength": "EQ 189MG BASE/ML (EQ 189MG BASE/ML)"
 }
 ]
 },
@@ -18195,7 +18237,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-11-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221283Orig1s000ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221283s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -18215,7 +18257,7 @@
 "class": "Efficacy",
 "date": "2026-11-25",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215133Orig1s003ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215133s003lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18240,7 +18282,7 @@
 "class": "Efficacy",
 "date": "2026-11-27",
 "letter": "",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021588s68lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18254,13 +18296,43 @@
 "strength": "EQ 400MG BASE"
 }
 ]
+},
+{
+"app": "NDA208297",
+"brand": "Pemetrexed For Injection",
+"generic": "pemetrexed",
+"sponsor": "Dr Reddys Labs Inc",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 5 - New Formulation or New Manufacturer",
+"date": "2026-11-30",
+"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/208297Orig1s000TAltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208297Orig1s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "1G"
+},
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "100MG"
+},
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "500MG"
+}
+]
 }
 ],
-"openfda_total": 272,
+"openfda_total": 286,
 "complete": true
 },
 "2026-12": {
-"fetched": "2026-12-01",
+"fetched": "2026-12-03",
 "items": [],
 "openfda_total": 0,
 "complete": true

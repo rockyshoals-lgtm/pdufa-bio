@@ -47,11 +47,10 @@ def main():
         "index.html": [rf"{n:,} events in the run-up study"],
         "decisions/index.html": [rf"{n:,} PDUFA decisions, 2020 to \d{{4}}, {rate:.1f}% approved"],
         "pricing.html": [rf"T-120→T\+5 daily data for {t120:,} of the study’s {n:,} events \(those with 120 trading "
-                         r"days of history before the decision; the days after fill in as they trade\)",
-                         rf": all {n:,} FDA decisions from 2020 on in one feed"],
+                         r"days of history before the decision; the days after fill in as they trade\)"],
+        # 2026-12-02: the ULTRA history-feed sentences on /pricing and /developers left with ULTRA ("Remove Ultra entirely").
         "developers/index.html": [rf"price path for {t120:,} FDA decisions \(of the study’s {n:,}, those with 120 "
-                                  r"trading days of history before the decision; the days after fill in as they trade\)",
-                                  rf"one row per FDA decision \(all {n:,} in the study, 2020 on\)"],
+                                  r"trading days of history before the decision; the days after fill in as they trade\)"],
         "vktx/index.html": [rf"run-up study \({n:,} FDA decisions\)"],
         "fda-approval-rate/index.html": [rf"{rate:.1f}% approvals / \(approvals \+ CRLs\), all review cycles: our universe, n={n:,}",
                                          rf"Our figure: {n:,} FDA decisions on listed biotechs"],
@@ -68,10 +67,25 @@ def main():
 
     # 2. census: no other study size anywhere near the study's name
     pages = 0
+    # 2026-12-02 (rebuild 46810103379): the study grew to 1,150 while /ticker/INSM, held by the quarantine for
+    # pdufa_insm_2027-01-28, was put back as last committed (1,149). A page the quarantine restored unchanged is
+    # frozen by design until its lead is resolved, then rebuilt and checked here (as tests/test_ticker_faq_runup.py).
+    sys.path.insert(0, os.path.join(HERE, "tests"))
+    sys.path.insert(0, HERE)
+    try:
+        from test_ticker_faq_runup import held_pages
+        held = held_pages()
+    except Exception:  # noqa: BLE001
+        held = set()
     for f in glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True):
         if SKIP.search(f):
             continue
         doc = io.open(f, encoding="utf-8", errors="replace").read()
+        if os.path.normcase(os.path.abspath(f)) in held:
+            import quarantine_leads as Q
+            if doc == (Q._git_show(f) or None):
+                print(f"  skip (held by the quarantine, as last committed): /{os.path.relpath(f, SITE)}")
+                continue
         if re.search(r'name="robots"[^>]*noindex', doc[:4000]):
             continue
         pages += 1

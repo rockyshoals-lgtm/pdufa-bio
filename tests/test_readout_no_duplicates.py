@@ -60,7 +60,8 @@ def presentations(r):
     """Poster/oral/abstract numbers the row names, by kind: {"num": {"5317", "e8"}, "code": {"ps38"}}.
 
     2026-12-02: three posters each from BriaCell (P5-13-20, P5-10-11), Jazz (PS3-8, PS3-9) and BeOne (#5317, #5636)
-    share one poster session, so the session-time test read each pair as one statement listed twice. Two rows
+    share one poster session, so the session-time test read each pair as one statement listed twice. ASH numbers
+    printed as "Publication 905" count the same way. Two rows
     naming different identifiers of the same kind are two presentations. A row giving an abstract number and
     another giving a board code may be one poster, so mixed kinds are judged as before (review of PR 485)."""
     d = r.get("_d") or {}
@@ -71,6 +72,15 @@ def presentations(r):
     for m in re.findall(r"(?:poster|oral|abstract|presentation)\s*#\s*([A-Z]?\.?\d+(?:\.\d+)?)", txt, re.I):
         n = norm(m)
         num.add(re.sub(r"^([a-z]?)0+(?=\d)", r"\1", n))
+    # Syndax prints "Publication Number: 904" (an oral) and "Publication 905" (2026-12-02): ASH's own numbering
+    # a year ("accepted for publication: 2026") or a measure ("Publication 52-week") is not a number of a talk, and
+    # a number read wrongly could let a real duplicate through, so those are left to the session-time test
+    for m in re.findall(r"\bpublication(?:\s+number)?\s*[:#]?\s*(\d{2,5})(?![\w.-])", txt, re.I):
+        if not 1900 <= int(m) <= 2099:
+            num.add(m.lstrip("0") or "0")
+    # AES numbers its posters by session and board ("poster 3.295", "poster 3.300"), printed without a "#"
+    for m in re.findall(r"\bposter\s+(\d{1,2}\.\d{3})(?![\w.-])", txt, re.I):
+        num.add(m)
     return {"num": num, "code": code}
 
 

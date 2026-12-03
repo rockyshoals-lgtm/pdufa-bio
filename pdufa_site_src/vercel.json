@@ -32,6 +32,11 @@
  },
  "redirects": [
   {
+   "source": "/research/implied-vs-actual",
+   "destination": "/research",
+   "permanent": true
+  },
+  {
    "source": "/pdufa/COGT-bezuclastinib-summit/summit_bak",
    "destination": "/pdufa/COGT-bezuclastinib-summit",
    "permanent": true
@@ -2937,6 +2942,11 @@
    "permanent": true
   },
   {
+   "source": "/fda-decision/MRK-2026-02-20",
+   "destination": "/fda-decision/MRK-2026-02-11",
+   "permanent": true
+  },
+  {
    "source": "/drug/aceclidine-ophthalmic-solution",
    "destination": "/drug/vizz",
    "permanent": true
@@ -3082,6 +3092,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/azetukalner-integrated",
+   "destination": "/drug/azetukalner",
+   "permanent": true
+  },
+  {
    "source": "/drug/aztreonam-and-avibactam",
    "destination": "/drug/emblaveo",
    "permanent": true
@@ -3154,6 +3169,11 @@
   {
    "source": "/drug/buprenorphine-extended-release",
    "destination": "/drug/sublocade",
+   "permanent": true
+  },
+  {
+   "source": "/drug/cabozantinib",
+   "destination": "/drug/cabometyx",
    "permanent": true
   },
   {
@@ -3274,6 +3294,11 @@
   {
    "source": "/drug/dostarlimab-gxly",
    "destination": "/drug/jemperli",
+   "permanent": true
+  },
+  {
+   "source": "/drug/double-dose-axicabtagene-ciloleucel",
+   "destination": "/drug/axi-cel-2",
    "permanent": true
   },
   {
@@ -3432,11 +3457,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/icotrokinra",
-   "destination": "/drug/icotyde",
-   "permanent": true
-  },
-  {
    "source": "/drug/im-1021-phase",
    "destination": "/drug/im-1021",
    "permanent": true
@@ -3552,11 +3572,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/lisocabtagene-maraleucel",
-   "destination": "/drug/breyanzi",
-   "permanent": true
-  },
-  {
    "source": "/drug/long-acting-anti-myostatin-antibody",
    "destination": "/drug/ibio-600",
    "permanent": true
@@ -3574,6 +3589,11 @@
   {
    "source": "/drug/lunsotogene-parvec-cwha",
    "destination": "/drug/otarmeni",
+   "permanent": true
+  },
+  {
+   "source": "/drug/lurbinectedin",
+   "destination": "/drug/zepzelca",
    "permanent": true
   },
   {
@@ -3669,6 +3689,11 @@
   {
    "source": "/drug/neldaleucel",
    "destination": "/drug/mt-601",
+   "permanent": true
+  },
+  {
+   "source": "/drug/nivolumab",
+   "destination": "/drug/opdivo",
    "permanent": true
   },
   {
@@ -3992,11 +4017,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/tafasitamab",
-   "destination": "/drug/monjuvi",
-   "permanent": true
-  },
-  {
    "source": "/drug/talazoparib",
    "destination": "/drug/talzenna",
    "permanent": true
@@ -4084,11 +4104,6 @@
   {
    "source": "/drug/venetoclax",
    "destination": "/drug/venclexta",
-   "permanent": true
-  },
-  {
-   "source": "/drug/vepdegestrant",
-   "destination": "/drug/veppanu",
    "permanent": true
   },
   {
@@ -4454,11 +4469,6 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
-   "permanent": true
-  },
-  {
-   "source": "/fda-decision/MRK-2026-02-20",
-   "destination": "/fda-decision/MRK-2026-02-11",
    "permanent": true
   }
  ],

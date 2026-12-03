@@ -1204,6 +1204,20 @@
    "was": "A decision page for MRK dated 2026-02-20 saying Keytruda plus chemotherapy, with or without bevacizumab, was approved and announced on February 20, 2026.",
    "now": "The FDA approved Keytruda with paclitaxel, with or without bevacizumab, for platinum-resistant ovarian cancer on February 10, 2026 (BLA 125514 S-186), and Merck announced it on February 11, 2026. February 20, 2026 was the PDUFA goal date, not the decision. The approval has its page dated February 11. The page is retired and redirects to /fda-decision/MRK-2026-02-11.",
    "source": "FDA approval letter, BLA 125514 S-186, February 10, 2026 https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s186ltr.pdf"
+  },
+  {
+   "date": "2026-12-02",
+   "page": "/research/implied-vs-actual",
+   "was": "A research page, and a \"Positioning before the decision\" box on 181 FDA decision pages, showed what at-the-money options priced before each FDA decision (the straddle and its implied volatility) beside the stock's move after.",
+   "now": "Both are removed. pdufa.bio reports sourced facts about FDA decisions, not options-market pricing. The page address redirects to /research, and the decision pages keep their FDA dates, sources and price history.",
+   "source": "pdufa.bio editorial decision, December 2, 2026; the facts-only policy at https://www.pdufa.bio/methodology"
+  },
+  {
+   "date": "2026-12-02",
+   "page": "/readouts",
+   "was": "17 readout rows estimated from an early registry import, each giving only a drug and a month (June to September 2026) and none naming a trial, an NCT number or a source, were listed as 'No topline found' on /readouts and 'Window passed, no topline announced' on their ticker pages: BMY Nivolumab (2026-06); CELC Gedatolisib (2026-06); JAZZ Zanidatamab (2026-06); TLX 177Lu-TLX591 (2026-06); EXEL Cabozantinib (2026-07); JAZZ Lurbinectedin (2026-07); RARE GTX-102 (2026-07); SMMT Ivonescimab (2026-07); MRK Ensifentrine (2026-08); NVO Semaglutide (2026-08); ARQT Topical Roflumilast (2026-09); BIIB Litifilimab (2026-09); EXEL Cabozantinib (2026-09); GILD Sacituzumab Govitecan (2026-09); MRK Pembrolizumab (2026-09); VERA Atacicept (2026-09); VNDA VSJ-110 (2026-09).",
+   "now": "They are removed. Without a named trial the window could not be checked, and 'no topline announced' cannot be said of a drug with several trials running (Summit reported HARMONi-3 results for ivonescimab on November 30, 2026). A check now keeps any estimated readout row without a trial, NCT number, program or source off the site.",
+   "source": "pdufa.bio data review, December 2, 2026: the rows' own records (no trial, NCT or source); the readout listing standard at https://www.pdufa.bio/methodology"
   }
  ],
  "legacy": [
