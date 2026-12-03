@@ -1,21 +1,21 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 61,
+ "consecutive_held_runs": 62,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
-  {
-   "source": "drug_pages",
-   "row_id": "drug:ziftomenib-clinical",
-   "key": "ziftomenib-clinical|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
-   "text": "/drug/ziftomenib-clinical fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy- 'clinical' appears with approval language",
-   "first_seen": "2026-12-02T08:06:06Z"
-  },
   {
    "source": "drug_pages",
    "row_id": "drug:abs-201-headline",
    "key": "abs-201-headline|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
    "text": "/drug/abs-201-headline fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy- 'headline' appears with approval language",
    "first_seen": "2026-12-01T05:09:32Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:ziftomenib-clinical",
+   "key": "ziftomenib-clinical|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
+   "text": "/drug/ziftomenib-clinical fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy- 'clinical' appears with approval language",
+   "first_seen": "2026-12-02T08:06:06Z"
   },
   {
    "source": "drug_pages",
@@ -33,9 +33,9 @@
   },
   {
    "source": "drug_pages",
-   "row_id": "drug:pm577a-global",
-   "key": "pm577a-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
-   "text": "/drug/pm577a-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
+   "row_id": "drug:budoprutug-global",
+   "key": "budoprutug-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
+   "text": "/drug/budoprutug-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
    "first_seen": "2026-12-01T05:09:32Z"
   },
   {
@@ -47,9 +47,9 @@
   },
   {
    "source": "drug_pages",
-   "row_id": "drug:budoprutug-global",
-   "key": "budoprutug-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
-   "text": "/drug/budoprutug-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
+   "row_id": "drug:pm577a-global",
+   "key": "pm577a-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
+   "text": "/drug/pm577a-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
    "first_seen": "2026-12-01T05:09:32Z"
   },
   {
@@ -82,17 +82,17 @@
   },
   {
    "source": "drug_pages",
-   "row_id": "drug:cabotegravir",
-   "key": "cabotegravir|openfda:20261116",
-   "text": "/drug/cabotegravir openfda:20261116 AP 20261116 (SUPPL-10, class EFFICACY)",
-   "first_seen": "2026-11-27T08:26:54Z"
-  },
-  {
-   "source": "drug_pages",
    "row_id": "drug:phenylephrine-hydrochloride",
    "key": "phenylephrine-hydrochloride|openfda:20261116",
    "text": "/drug/phenylephrine-hydrochloride openfda:20261116 AP 20261116 (ORIG-1, class TYPE 5)",
    "first_seen": "2026-11-27T06:08:08Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:cabotegravir",
+   "key": "cabotegravir|openfda:20261116",
+   "text": "/drug/cabotegravir openfda:20261116 AP 20261116 (SUPPL-12, class EFFICACY)",
+   "first_seen": "2026-11-27T08:26:54Z"
   },
   {
    "source": "edgar_8k",

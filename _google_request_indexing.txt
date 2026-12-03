@@ -1,6 +1,7 @@
-# Google Search Console: request indexing for these, in order (2026-12-02 Eastern).
+# Google Search Console: request indexing for these, in order (2026-12-03 Eastern).
 # About 10 requests a day per property. Then run: python build_google_request_list.py --requested <paths>
-# Skipped: 147 known indexed (_google_indexed.json), 42 requested in the last 7 days.
+# Skipped: 149 known indexed (_google_indexed.json), 42 requested in the last 7 days.
+https://www.pdufa.bio/pdufa/AGIO-mitapivat	# goal date 2027-02-01: AGIO Mitapivat (PYRUKYND) - (RISE UP)
 https://www.pdufa.bio/research/sls-deep-dive	# hub (study)
 https://www.pdufa.bio/learn	# hub (explainer)
 https://www.pdufa.bio/learn/accelerated-approval-explained	# hub (explainer)
@@ -10,4 +11,3 @@ https://www.pdufa.bio/learn/what-happens-to-a-stock-on-a-pdufa-date	# hub (expla
 https://www.pdufa.bio/learn/what-is-a-crl	# hub (explainer)
 https://www.pdufa.bio/learn/why-cross-trial-comparisons-mislead	# hub (explainer)
 https://www.pdufa.bio/about	# hub (page)
-https://www.pdufa.bio/coverage	# hub (page)
