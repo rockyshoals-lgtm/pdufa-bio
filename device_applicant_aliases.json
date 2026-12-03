@@ -482,8 +482,9 @@
   },
   "Boston Scientific Neuromodulation": {
    "ticker": "BSX",
-   "source": "https://www.sec.gov/Archives/edgar/data/0000885725/000088572526000010/exhibit21-listofsubsidiari.htm",
-   "note": "Boston Scientific's Exhibit 21 (subsidiaries as of Jan. 31, 2026) lists Boston Scientific Neuromodulation Corporation (Delaware). Read 2026-12-03."
+   "source": "https://news.bostonscientific.com/2019-06-11-Boston-Scientific-Closes-Acquisition-Of-Vertiflex-Inc",
+   "note": "Boston Scientific's Exhibit 21 (subsidiaries as of Jan. 31, 2026) lists Boston Scientific Neuromodulation Corporation (Delaware). The FDA lists this name on Superion (P140004), approved in 2015 to VertiFlex; Boston Scientific announced the close of its Vertiflex purchase on June 11, 2019, so the ticker starts that day. Read 2026-12-03.",
+   "owned_from": "2019-06-11"
   },
   "Medtronic Cardiac Rhythm Disease Management": {
    "ticker": "MDT",
