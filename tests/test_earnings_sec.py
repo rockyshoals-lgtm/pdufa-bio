@@ -108,6 +108,11 @@ PARSE = [
      "preliminary", "2025Q4+FY"),
     ("The Company expects to report cash, cash equivalents and marketable securities of approximately $400 million "
      "as of December 31, 2025.", "2026-01-09 08:00", "preliminary", None),
+    # Johnson & Johnson says 'sales and earnings' (8-K 0000200406-24-000071); a notice of the date is still not results
+    ("On July 17, 2024, Johnson & Johnson issued the attached press release (Exhibit 99.1) announcing its sales and "
+     "earnings for the second quarter ended June 30, 2024.", "2024-07-17 08:14", "results", "2024Q2"),
+    ("On July 10, 2024, Johnson & Johnson announced that it will report its sales and earnings for the second quarter "
+     "ended June 30, 2024 on July 17, 2024.", "2024-07-10 08:00", "not_results", None),
     ("On May 1, 2026, the Company made available an investor presentation, which includes its cash position. The "
      "presentation is furnished as Exhibit 99.1.", "2026-05-01 08:00", "not_results", None),
 ]

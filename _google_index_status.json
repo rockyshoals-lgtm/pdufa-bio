@@ -14280,7 +14280,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-application": {
-"checked": "2026-11-29",
+"checked": "2026-12-03",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14394,7 +14394,7 @@
 "verdict": "PASS"
 },
 "/fda-approval-rate": {
-"checked": "2026-11-29",
+"checked": "2026-12-03",
 "crawled": "2026-07-21",
 "state": "Crawled - currently not indexed",
 "verdict": "NEUTRAL"
@@ -16932,15 +16932,15 @@
 "verdict": "PASS"
 },
 "/feed": {
-"checked": "2026-11-29",
+"checked": "2026-12-03",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/glossary": {
-"checked": "2026-11-29",
+"checked": "2026-12-03",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/learn": {
@@ -18246,7 +18246,7 @@
 "verdict": "PASS"
 },
 "/readouts/2026/august": {
-"checked": "2026-11-29",
+"checked": "2026-12-03",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -18258,15 +18258,15 @@
 "verdict": "PASS"
 },
 "/readouts/2026/july": {
-"checked": "2026-11-29",
+"checked": "2026-12-03",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/readouts/2026/june": {
-"checked": "2026-11-29",
+"checked": "2026-12-03",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/readouts/2026/november": {
@@ -18366,7 +18366,7 @@
 "verdict": "PASS"
 },
 "/readouts/rare-disease": {
-"checked": "2026-11-29",
+"checked": "2026-12-03",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18450,7 +18450,7 @@
 "verdict": "PASS"
 },
 "/sls": {
-"checked": "2026-11-29",
+"checked": "2026-12-03",
 "crawled": "2026-08-08",
 "state": "Crawled - currently not indexed",
 "verdict": "NEUTRAL"
