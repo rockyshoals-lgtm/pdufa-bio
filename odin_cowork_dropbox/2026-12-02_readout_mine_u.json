@@ -1,0 +1,62 @@
+{
+ "_comment": "2026-12-02 ET: argenx EMPASSION topline (Dec 2, 01:00 ET) marks its guided row reported; Summit HARMONi-3 squamous-cohort PFS result (Nov 30) added as reported. Each re-opened at the company's release by an independent red team. Facts only, not investment advice.",
+ "rows": [
+  {
+   "rid": "u-01",
+   "status": "reported",
+   "existing_row_id": "readout_argx_2026-12-31",
+   "supersedes_id": null,
+   "nct_id": "NCT06742190",
+   "ticker": "ARGX",
+   "company": "argenx",
+   "drug": "empasiprubart",
+   "indication": "Multifocal motor neuropathy (MMN)",
+   "trial": "EMPASSION Phase 3",
+   "readout": "Phase 3 topline",
+   "reported_date": "2026-12-02",
+   "reported_headline": "argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy",
+   "timing_stated": "December 2, 2026, 7:00 AM CET",
+   "precision": "day",
+   "window_start": "2026-12-02",
+   "window_end": "2026-12-02",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html",
+   "source_type": "press release",
+   "source_date": "2026-12-02",
+   "quote": "Empasiprubart met the primary endpoint, demonstrating non-inferiority to IVIg on grip strength, and was superior to IVIg on all key secondary endpoints including MMN-RODS.",
+   "date_quote": "December 2, 2026",
+   "notes": "GlobeNewswire listing: December 02, 2026 01:00 ET (= 7:00 AM CET). 154-patient study vs IVIg; primary endpoint change from baseline in grip strength of most affected hand (4-week average) at Week 24, '(95%CI 14.32-23.33; p<0.0001)'. Safety: 'Most adverse events were mild to moderate.' Detailed results at an upcoming medical meeting; open-label Part B continues. Quote reassembled from consecutive fragments returned by the fetch tool; spot-check wording. Existing Guided row readout_argx_2026-12-31 (Empasiprubart Phase 3 EMPASSION Phase 3 topline).",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Opened the GlobeNewswire release (posted December 02, 2026 01:00 ET; dateline Amsterdam, December 2, 2026, 7:00 AM CET). Headline, quote (one body sentence, checked word for word in two pieces split at the comma), date, ticker, drug, MMN indication, EMPASSION Phase 3, 154 patients and NCT06742190 (printed in the release) all match; the release reports primary and key secondary efficacy results plus safety."
+  },
+  {
+   "rid": "u-02",
+   "status": "new_reported",
+   "existing_row_id": null,
+   "supersedes_id": null,
+   "nct_id": null,
+   "ticker": "SMMT",
+   "company": "Summit Therapeutics",
+   "drug": "ivonescimab",
+   "indication": "First-line metastatic squamous non-small cell lung cancer (NSCLC), irrespective of PD-L1 expression; ivonescimab + chemotherapy vs pembrolizumab + chemotherapy",
+   "trial": "HARMONi-3 Phase 3 (squamous cohort)",
+   "readout": "PFS results",
+   "reported_date": "2026-11-30",
+   "reported_headline": "Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC, Reducing Risk of Disease Progression or Death by 30% & Improving Median PFS by 4.0 Months",
+   "timing_stated": "Miami, Florida, November 30, 2026",
+   "precision": "day",
+   "window_start": "2026-11-30",
+   "window_end": "2026-11-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm",
+   "source_type": "press release (8-K Exhibit 99.1)",
+   "source_date": "2026-11-30",
+   "quote": "In the primary PFS analysis of the HARMONi-3 squamous cohort, ivonescimab plus chemotherapy demonstrated a statistically significant and clinically meaningful improvement in PFS compared to pembrolizumab plus chemotherapy.",
+   "date_quote": "Miami, Florida, November 30, 2026",
+   "notes": "Business Wire publish time 2026-11-30 07:00 ET (FMP press-release feed; FMP timestamps are Eastern). 8-K (acc. 0001599298-26-000097, Item 8.01) accepted 2026-11-30 09:13:25 ET; conference call stated 'at 8:00 a.m. EST'. Release also states: 'Median PFS improved by 4.0 months in the ivonescimab arm compared to the pembrolizumab arm, with a hazard ratio of 0.70.' No p-value or CI printed for PFS. Release says PFS and OS 'are dual primary endpoints'; OS at prespecified interim analysis: 'ivonescimab plus chemotherapy showed a favorable trend compared to pembrolizumab plus chemotherapy' (OS not stated as met). Quotes reassembled from consecutive fragments returned by the fetch tool (125-char cap); headline full text matches FMP/Business Wire title. No NCT number printed in the release.",
+   "distinct_from": [
+    "readout_smmt_2026-07-15"
+   ],
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Opened the 8-K Exhibit 99.1 (dateline Miami, Florida, November 30, 2026). Headline matches the release's main title word for word (with '&'; the release runs straight into subheads starting 'Global Phase III HARMONi-3 Study...'), and the quote is one body sentence checked word for word; ticker NASDAQ: SMMT, squamous cohort n=603, PD-L1 wording, no NCT printed. OS is NOT stated as met: PFS and OS are dual primary endpoints, and at the interim OS analysis the release says only that ivonescimab plus chemotherapy 'showed a favorable trend'; OS follow-up continues."
+  }
+ ]
+}

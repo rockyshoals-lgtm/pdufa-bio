@@ -485,7 +485,7 @@
    }
   },
   "readout_atos_2026-12-31-x": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/atossa-therapeutics-reports-third-quarter-2026-financial-results-and-provides-a-corporate-update-302933991.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -590,11 +590,18 @@
    "note": "Opened Immutep 2026-11-10 (Sydney 11-11): 'Further detail and analyses will be presented in a poster discussion session on 19 November 2026' at CTOS (18-21 Nov, Seoul). Companion 11-05 release: '19 No"
   },
   "readout_immp_2026-12-14": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396391/0/en/immutep-announces-upcoming-poster-presentations-at-ctos-2026-and-esmo-immuno-oncology-advanced-therapies-congress-2026.html",
-   "by": "manual",
-   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396391/0/en/immutep-announces-upcoming-poster-presentations-at-ctos-2026-and-esmo-immuno-oncology-advanced-therapies-congress-2026.html",
+    "by": "manual",
+    "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
+   }
   },
   "readout_mbrx_2026-09-30": {
    "checked": "2026-11-27",
@@ -1381,7 +1388,7 @@
    "note": "Re-opened Corcept Q3 release (BW 2026-11-03): SYNERGY bullet and 'Results expected by the end of next year' verbatim; 'next year' from a 2026 release = 2027. Corcept IR list shows only the 11-16 case-"
   },
   "readout_adct_2026-12-14": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -1395,7 +1402,7 @@
    }
   },
   "readout_adct_2026-12-13": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -1409,7 +1416,7 @@
    }
   },
   "readout_adct_2026-12-14-zynlonta": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -1885,11 +1892,18 @@
    "note": "Tarsus Q3 release 2026-11-03: 'Topline results are expected in the first half of 2027 and are anticipated to support a Phase 3-ready package.' verbatim (TP-05 Calliope). No newer release."
   },
   "readout_xene_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398912/33485/en/xenon-reports-q3-2026-financial-results-and-provides-business-update.html",
-   "by": "manual",
-   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398912/33485/en/xenon-reports-q3-2026-financial-results-and-provides-business-update.html",
+    "by": "manual",
+    "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
+   }
   },
   "readout_xene_2027-12-31": {
    "checked": "2026-11-25",
@@ -2277,18 +2291,32 @@
    "note": "Tyra Nov 10 Q3 release milestone list: 'LG-UTUC: Initial Phase 2 results – 2027' verbatim. No newer Tyra release beyond conference notices."
   },
   "readout_cgon_2026-12-04": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/25/3410154/0/en/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting.html",
-   "by": "manual",
-   "note": "2026-11-25 readout mine: source re-opened by an independent red-team pass"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/25/3410154/0/en/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting.html",
+    "by": "manual",
+    "note": "2026-11-25 readout mine: source re-opened by an independent red-team pass"
+   }
   },
   "readout_cgon_2026-12-04-cretostimo": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/25/3410154/0/en/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting.html",
-   "by": "manual",
-   "note": "2026-11-25 readout mine: source re-opened by an independent red-team pass"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/25/3410154/0/en/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting.html",
+    "by": "manual",
+    "note": "2026-11-25 readout mine: source re-opened by an independent red-team pass"
+   }
   },
   "readout_rapp_2026-12-07": {
    "checked": "2026-11-25",
@@ -2305,60 +2333,81 @@
    "note": "2026-11-25 readout mine: source re-opened by an independent red-team pass"
   },
   "readout_xene_2026-12-07": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/24/3409267/33485/en/xenon-to-present-new-azetukalner-data-in-focal-seizures-at-aes-2026.html",
    "by": "manual",
-   "note": "2026-11-25 readout mine: source re-opened by an independent red-team pass"
+   "note": "Oral #E.08 Monday, December 7, 8:30-10:45 am MST (10:30 am-12:45 pm ET); row narrowed to the oral, posters #1.295/#1.296 (Dec 5) now separate rows"
   },
   "readout_bctx_2026-12-11": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial"
+   "by": "manual",
+   "note": "Release prints 'Friday December 9, 2026, 5:00 - 6:30 PM CST' for poster P2-10-01; Dec 9, 2026 is a Wednesday. SABCS 2026 program: Poster Session 2 is Wednesday Dec 9, 5:00-6:30 PM CST, and the same release dates a P1 poster Wednesday December 9. Dec 9 holds; the weekday in the release is a typo."
   },
   "readout_beam_2026-12-15-ristogloge": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/10/3399328/0/en/beam-therapeutics-announces-positive-topline-pivotal-data-from-beacon-phase-1-2-trial-of-risto-cel-in-patients-with-sickle-cell-disease.html",
+   "source": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-present-updated-clinical-data-beacon-phase-12",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial"
   },
   "readout_nrix_2026-12-15": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/05/3396262/0/en/nurix-therapeutics-to-present-new-and-updated-data-from-ongoing-phase-1a-1b-trial-of-bexobrutideg-nx-5948-in-relapsed-refractory-cll-sll-at-the-68th-ash-annual-meeting-and-expositi.html",
+   "source": "https://ir.nurixtx.com/news-releases/news-release-details/nurix-therapeutics-present-new-and-updated-data-ongoing-phase",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial"
   },
   "readout_sndx_2026-12-15": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial"
   },
   "readout_olma_2026-12-09": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136",
-   "by": "manual",
-   "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136",
+    "by": "manual",
+    "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
+   }
   },
   "readout_olma_2026-12-10": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136",
-   "by": "manual",
-   "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136",
+    "by": "manual",
+    "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
+   }
   },
   "readout_rigl_2026-12-10": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-   "by": "manual",
-   "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
+    "by": "manual",
+    "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
+   }
   },
   "readout_stok_2026-12-07": {
    "checked": "2026-11-26",
@@ -2368,11 +2417,18 @@
    "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
   },
   "readout_nvs_2026-12-09": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
-   "by": "manual",
-   "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+    "by": "manual",
+    "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
+   }
   },
   "readout_cgon_2026-12-02": {
    "checked": "2026-11-26",
@@ -2382,7 +2438,7 @@
    "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
   },
   "readout_lly_2026-12-11": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -2410,11 +2466,18 @@
    "note": "Re-opened BriaCell's Nov 24, 2026 release: poster P5-13-20, Friday Dec 11, 2026, 12:30-2:00 PM CST."
   },
   "readout_aapg_2026-12-13": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395961/0/en/ascentage-pharma-to-present-data-from-multiple-trials-including-an-oral-presentation-of-apg-5918-at-ash-2026.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395961/0/en/ascentage-pharma-to-present-data-from-multiple-trials-including-an-oral-presentation-of-apg-5918-at-ash-2026.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_aapg_2026-12-13-olverembat": {
    "checked": "2026-11-25",
@@ -2452,11 +2515,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_alms_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402170/0/en/alumis-reports-third-quarter-2026-financial-results-and-highlights-recent-business-updates.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402170/0/en/alumis-reports-third-quarter-2026-financial-results-and-highlights-recent-business-updates.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_alxo_2027-12-31": {
    "checked": "2026-11-25",
@@ -2466,11 +2536,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_alxo_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/16/3403470/0/en/alx-oncology-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/16/3403470/0/en/alx-oncology-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_anab_2028-12-31": {
    "checked": "2026-11-25",
@@ -2494,11 +2571,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_argx_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_argx_2027-12-31": {
    "checked": "2026-11-25",
@@ -2522,11 +2606,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_autl_2026-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395437/0/en/autolus-therapeutics-to-present-clinical-data-updates-at-the-american-society-of-hematology-ash-annual-meeting-2026.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395437/0/en/autolus-therapeutics-to-present-clinical-data-updates-at-the-american-society-of-hematology-ash-annual-meeting-2026.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_autl_2027-10-31": {
    "checked": "2026-11-25",
@@ -2571,11 +2662,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_bcrx_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395167/29446/en/biocryst-reports-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395167/29446/en/biocryst-reports-third-quarter-2026-financial-results.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_beam_2027-12-31": {
    "checked": "2026-11-25",
@@ -2585,11 +2683,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_biib_2026-12-15-litifilima": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_biib_2027-06-30": {
    "checked": "2026-11-25",
@@ -2613,11 +2718,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_bntx_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394017/0/en/biontech-announces-third-quarter-2026-financial-results-and-corporate-update.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394017/0/en/biontech-announces-third-quarter-2026-financial-results-and-corporate-update.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_calc_2027-12-31": {
    "checked": "2026-11-25",
@@ -2655,39 +2767,74 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_clrb_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399351/29076/en/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399351/29076/en/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_clrb_2026-12-15": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.cellectar.com/investors/news-events/press-releases/detail/401",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.cellectar.com/investors/news-events/press-releases/detail/401",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_cocp_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/15/3403093/0/en/cocrystal-pharma-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/15/3403093/0/en/cocrystal-pharma-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_crsp_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/2/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.globenewswire.com/news-release/2026/11/02/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/2/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_crsp_2026-12-31-zugocabtag": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395391/0/en/crispr-therapeutics-to-present-clinical-data-from-zugo-cel-in-large-b-cell-lymphoma-at-the-68th-american-society-of-hematology-ash-annual-meeting-and-exposition.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395391/0/en/crispr-therapeutics-to-present-clinical-data-from-zugo-cel-in-large-b-cell-lymphoma-at-the-68th-american-society-of-hematology-ash-annual-meeting-and-exposition.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_dftx_2027-12-31": {
    "checked": "2026-11-25",
@@ -2753,11 +2900,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_gmab_2026-12-14": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395343/0/en/genmab-to-present-results-from-comprehensive-epcoritamab-development-program-highlighting-potential-across-b-cell-malignancies-at-the-2026-american-society-of-hematology-ash-annual.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395343/0/en/genmab-to-present-results-from-comprehensive-epcoritamab-development-program-highlighting-potential-across-b-cell-malignancies-at-the-2026-american-society-of-hematology-ash-annual.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_immp_2027-12-31": {
    "checked": "2026-11-25",
@@ -2767,32 +2921,60 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_immx_2026-12-14": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402248/0/en/immix-biopharma-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402248/0/en/immix-biopharma-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_iron_2026-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395409/0/en/disc-medicine-announces-multiple-presentations-across-portfolio-at-the-68th-american-society-of-hematology-ash-annual-meeting.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395409/0/en/disc-medicine-announces-multiple-presentations-across-portfolio-at-the-68th-american-society-of-hematology-ash-annual-meeting.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_iron_2026-12-31-disc3405": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395409/0/en/disc-medicine-announces-multiple-presentations-across-portfolio-at-the-68th-american-society-of-hematology-ash-annual-meeting.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395409/0/en/disc-medicine-announces-multiple-presentations-across-portfolio-at-the-68th-american-society-of-hematology-ash-annual-meeting.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_iron_2026-12-15": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395409/0/en/disc-medicine-announces-multiple-presentations-across-portfolio-at-the-68th-american-society-of-hematology-ash-annual-meeting.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395409/0/en/disc-medicine-announces-multiple-presentations-across-portfolio-at-the-68th-american-society-of-hematology-ash-annual-meeting.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_iron_2027-12-31": {
    "checked": "2026-11-25",
@@ -2816,11 +2998,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_jspr_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_jspr_2027-03-31": {
    "checked": "2026-11-25",
@@ -2830,18 +3019,32 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_jspr_2026-12-31-briquilima": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_kod_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results-302938390.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results-302938390.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_kod_2027-06-30": {
    "checked": "2026-11-25",
@@ -2851,11 +3054,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_krys_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3392990/0/en/krystal-biotech-announces-third-quarter-2026-financial-and-operating-results.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/02/3392990/0/en/krystal-biotech-announces-third-quarter-2026-financial-and-operating-results.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_krys_2027-12-31": {
    "checked": "2026-11-25",
@@ -2893,11 +3103,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_kura_2026-12-15": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395401/35186/en/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-inhibitor-clinical-data-at-ash-2026.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395401/35186/en/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-inhibitor-clinical-data-at-ash-2026.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_kura_2026-12-15-ziftomenib": {
    "checked": "2026-11-26",
@@ -2977,11 +3194,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_mrkr_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/19/3406436/0/en/marker-therapeutics-awarded-16-2-million-cprit-grant-to-advance-mt-601-in-phase-2-apollo-study.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/19/3406436/0/en/marker-therapeutics-awarded-16-2-million-cprit-grant-to-advance-mt-601-in-phase-2-apollo-study.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_prax_2027-12-31-prax215": {
    "checked": "2026-12-01",
@@ -3264,11 +3488,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_wve_2026-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "verdict": "CONFIRMED",
    "source": "https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-reports-third-quarter-2026-financial-results",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-reports-third-quarter-2026-financial-results",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_xers_2028-12-31": {
    "checked": "2026-11-25",
@@ -3509,11 +3740,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_rlay_2026-12-14": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395819/0/en/relay-therapeutics-reports-third-quarter-2026-financial-results-and-corporate-updates.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395819/0/en/relay-therapeutics-reports-third-quarter-2026-financial-results-and-corporate-updates.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_rlay_2027-12-31": {
    "checked": "2026-11-26",
@@ -3572,11 +3810,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_ocs_2026-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394805/0/en/oculis-reports-q3-2026-financial-results-and-builds-momentum-toward-multiple-upcoming-pipeline-catalysts.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394805/0/en/oculis-reports-q3-2026-financial-results-and-builds-momentum-toward-multiple-upcoming-pipeline-catalysts.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_maze_2027-12-31": {
    "checked": "2026-11-26",
@@ -3600,11 +3845,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_dnth_2026-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395769/0/en/dianthus-therapeutics-highlights-recent-business-achievements-and-reports-q3-2026-financial-results.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395769/0/en/dianthus-therapeutics-highlights-recent-business-achievements-and-reports-q3-2026-financial-results.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_dnth_2028-12-31": {
    "checked": "2026-11-26",
@@ -3656,11 +3908,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_crvs_2026-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://investor.corvuspharma.com/news-releases/news-release-details/corvus-pharmaceuticals-announces-initial-data-soquelitinib",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://investor.corvuspharma.com/news-releases/news-release-details/corvus-pharmaceuticals-announces-initial-data-soquelitinib",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_ctmx_2027-01-31": {
    "checked": "2026-11-26",
@@ -3698,11 +3957,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_nams_2026-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395208/0/en/newamsterdam-pharma-provides-corporate-update-and-reports-third-quarter-financial-results.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395208/0/en/newamsterdam-pharma-provides-corporate-update-and-reports-third-quarter-financial-results.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_sana_2027-12-31": {
    "checked": "2026-11-26",
@@ -3852,11 +4118,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_absi_2026-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401436/0/en/absci-reports-business-updates-and-third-quarter-2026-financial-and-operating-results.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401436/0/en/absci-reports-business-updates-and-third-quarter-2026-financial-and-operating-results.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_absi_2027-12-31": {
    "checked": "2026-11-26",
@@ -3901,18 +4174,32 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_kura_2026-12-12": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395401/35186/en/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-inhibitor-clinical-data-at-ash-2026.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395401/35186/en/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-inhibitor-clinical-data-at-ash-2026.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_kura_2026-12-13": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395401/35186/en/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-inhibitor-clinical-data-at-ash-2026.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395401/35186/en/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-inhibitor-clinical-data-at-ash-2026.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_sndx_2026-12-13": {
    "checked": "2026-11-26",
@@ -3936,11 +4223,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_rigl_2026-12-12": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/rigel-announces-oral-presentation-of-phase-1b-data-for-r289-in-patients-with-lower-risk-mds-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition-302929341.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/rigel-announces-oral-presentation-of-phase-1b-data-for-r289-in-patients-with-lower-risk-mds-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition-302929341.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_gern_2026-12-12": {
    "checked": "2026-11-26",
@@ -3950,18 +4244,32 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_crbu_2026-12-14": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395356/0/en/caribou-biosciences-announces-presentations-at-the-2026-american-society-of-hematology-ash-annual-meeting.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395356/0/en/caribou-biosciences-announces-presentations-at-the-2026-american-society-of-hematology-ash-annual-meeting.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_crbu_2026-12-12": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395356/0/en/caribou-biosciences-announces-presentations-at-the-2026-american-society-of-hematology-ash-annual-meeting.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395356/0/en/caribou-biosciences-announces-presentations-at-the-2026-american-society-of-hematology-ash-annual-meeting.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_atnm_2026-12-13": {
    "checked": "2026-11-26",
@@ -4020,11 +4328,18 @@
    "note": "Duplicate of readout_sls_2026-12-14 (same company release and session/statement, drug named in the other order); removed 2026-11-27, readout_sls_2026-12-14 is the one listing."
   },
   "readout_clym_2026-12-13": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395354/0/en/climb-bio-to-present-new-data-for-budoprutug-in-immune-thrombocytopenia-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395354/0/en/climb-bio-to-present-new-data-for-budoprutug-in-immune-thrombocytopenia-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_nvs_2026-12-13": {
    "checked": "2026-11-26",
@@ -4230,11 +4545,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_prqr_2026-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926125795/prqr-ex99d2.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.globenewswire.com/news-release/2026/10/28/3390087/33039/en/proqr-to-present-clinical-and-preclinical-progress-from-ax-0810-and-ax-0811-at-upcoming-conferences.html",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926125795/prqr-ex99d2.htm",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_prqr_2027-01-31": {
    "checked": "2026-11-26",
@@ -4251,11 +4573,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_cty_2026-12-12": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130823/tm2630160d1_ex99-1.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130823/tm2630160d1_ex99-1.htm",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_vogx_2027-12-31": {
    "checked": "2026-11-26",
@@ -4419,11 +4748,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_acrv_2026-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1781174/000119312526463444/acrv-ex99_1.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/1781174/000119312526463444/acrv-ex99_1.htm",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_blsm_2027-06-30": {
    "checked": "2026-11-26",
@@ -4636,11 +4972,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_clrb_2026-12-12": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.cellectar.com/investors/news-events/press-releases/detail/401",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.cellectar.com/investors/news-events/press-releases/detail/401",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_ptix_2027-12-31": {
    "checked": "2026-11-26",
@@ -4664,11 +5007,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_dtil_2026-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069115/q32026earningsrelease_final.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069115/q32026earningsrelease_final.htm",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_dtil_2027-06-30": {
    "checked": "2026-11-26",
@@ -4727,11 +5077,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_moln_2026-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1745114/000174511426000033/pr_molecularpartnersxq3202.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/1745114/000174511426000033/pr_molecularpartnersxq3202.htm",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_tcrx_2026-12-13": {
    "checked": "2026-11-26",
@@ -4979,11 +5336,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_coag_2026-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399342/0/en/hemab-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399342/0/en/hemab-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_coag_2027-02-28": {
    "checked": "2026-11-26",
@@ -6193,6 +6557,580 @@
    "checked": "2026-12-01",
    "verdict": "CONFIRMED",
    "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_adct_2026-12-12": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_adct_2026-12-14-zynlonta-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_atnm_2026-12-13-actimaba": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/actinium-pharmaceuticals-announces-ash-2026-abstract-highlighting-long-term-results-of-actimab-a-in-combination-with-clag-m-in-relapsed-or-refractory-aml-302928605.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_crbu_2026-12-13": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395356/0/en/caribou-biosciences-announces-presentations-at-the-2026-american-society-of-hematology-ash-annual-meeting.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_gern_2026-12-13": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395386/35501/en/geron-corporation-to-present-data-highlighting-clinical-and-biological-activity-of-rytelo-imetelstat-at-ash-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_gild_2026-12-14": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_gild_2026-12-13": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_gild_2026-12-14-kite753": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_gild_2026-12-12-yescarta": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_gmab_2026-12-12-epcoritama": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_gmab_2026-12-12-rituximab": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_gmab_2026-12-12-epcoritama-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_gmab_2026-12-12-epcoritama-3": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_gmab_2026-12-12-epcoritama-4": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_gmab_2026-12-13-epcoritama": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_kura_2026-12-14": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395401/35186/en/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-inhibitor-clinical-data-at-ash-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_sndx_2026-12-13-revumenib": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_sndx_2026-12-14-revumenib": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_sndx_2026-12-13-revumenib-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_sndx_2026-12-12-axatilimab": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_legn_2026-12-12-ciltacabta": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395361/0/en/legend-biotech-to-showcase-carvykti-leadership-and-next-generation-cell-therapy-innovation-at-ash-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_rigl_2026-12-14": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/rigel-announces-oral-presentation-of-phase-1b-data-for-r289-in-patients-with-lower-risk-mds-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition-302929341.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_rigl_2026-12-10-vepdegestr": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_rigl_2026-12-11": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_nvs_2026-12-09-ribociclib": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_nvs_2026-12-08": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_nvs_2026-12-14": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_nvs_2026-12-14-asciminib": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_nvs_2026-12-14-asciminib-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_nvs_2026-12-12": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_nvs_2026-12-12-rapcabtage": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_nvs_2026-12-13-rapcabtage": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_nvs_2026-12-13-iptacopan": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_aapg_2026-12-12": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395961/0/en/ascentage-pharma-to-present-data-from-multiple-trials-including-an-oral-presentation-of-apg-5918-at-ash-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_aapg_2026-12-13-olverembat-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395961/0/en/ascentage-pharma-to-present-data-from-multiple-trials-including-an-oral-presentation-of-apg-5918-at-ash-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_aapg_2026-12-14": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395961/0/en/ascentage-pharma-to-present-data-from-multiple-trials-including-an-oral-presentation-of-apg-5918-at-ash-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_agio_2026-12-12": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.agios.com/news-releases/news-release-details/agios-highlight-strength-and-differentiation-rare-hematology",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_agio_2026-12-12-mitapivat": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.agios.com/news-releases/news-release-details/agios-highlight-strength-and-differentiation-rare-hematology",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_agio_2026-12-14": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.agios.com/news-releases/news-release-details/agios-highlight-strength-and-differentiation-rare-hematology",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_agio_2026-12-14-mitapivat": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.agios.com/news-releases/news-release-details/agios-highlight-strength-and-differentiation-rare-hematology",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-12-luspaterce-3": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-12-golcadomid-3": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-13-mezigdomid-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-13-lisocabtag": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-13-lisocabtag-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-13-luspaterce": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-14": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bmy_2026-12-14-arlocabtag": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_incy_2026-12-12-tafasitama": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_incy_2026-12-12-axatilimab": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_incy_2026-12-13": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_incy_2026-12-13-tafasitama": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_incy_2026-12-14-inca033989": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_incy_2026-12-14-inca033989-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_incy_2026-12-14-axatilimab": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-12-zanubrutin": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-12-zanubrutin-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-12-zanubrutin-3": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-12-zanubrutin-4": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-13-zanubrutin": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-13-zanubrutin-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-12-sonrotocla-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-12-sonrotocla-3": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-13-sonrotocla-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-13-sonrotocla-3": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_onc_2026-12-14-sonrotocla": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_regn_2026-12-14-odronextam-2": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_regn_2026-12-12-linvoselta": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_stok_2026-12-07-zorevuners": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.stoketherapeutics.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-announce-presentations-long-term",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_xene_2026-12-05": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/24/3409267/33485/en/xenon-to-present-new-azetukalner-data-in-focal-seizures-at-aes-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_xene_2026-12-05-azetukalne": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/24/3409267/33485/en/xenon-to-present-new-azetukalner-data-in-focal-seizures-at-aes-2026.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_abbv_2026-12-01": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/abbvie-announces-positive-phase-3-ubrelvy-ubrogepant-results-addressing-an-important-unmet-need-in-menstrual-migraine-302953239.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_abbv_2026-12-01-bretisiloc": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/abbvie-plans-to-advance-bretisilocin-to-phase-3-development-in-major-depressive-disorder-following-results-from-phase-2-study-302953408.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_tpst_2026-12-01": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/01/3412879/0/en/tempest-therapeutics-reports-positive-initial-phase-1-results-for-tpst-4903-dual-targeting-in-vivo-car-t-in-relapsed-or-refractory-multiple-myeloma.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_urgn_2026-12-01": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/01/3412822/0/en/urogen-reports-85-6-twelve-month-duration-of-response-in-phase-3-utopia-trial-of-ugn-103-for-recurrent-low-grade-intermediate-risk-nmibc.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_jnj_2026-12-01": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-icotyde-icotrokinra-study-met-primary-endpoint-in-first-crohns-disease-data-readout-with-nearly-70-of-patients-achieving-clinical-response-at-week-12-302953173.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_jnj_2026-11-30": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-jnj-7528-in-atopic-dermatitis-302952274.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_pcvx_2026-12-01": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/01/3412718/0/en/vaxcyte-announces-positive-topline-safety-tolerability-and-post-dose-3-igg-results-from-vax-31-infant-phase-2-dose-finding-study.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_tara_2026-11-30": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/30/3411870/0/en/protara-reports-updated-interim-advanced-2-results-tara-002-demonstrates-a-landmark-43-complete-response-rate-at-12-months-in-bcg-unresponsive-nmibc.html",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
+  },
+  "readout_tara_2026-11-30-tara002": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/30/3411869/0/en/100-of-evaluable-patients-achieved-clinical-success-in-interim-analysis-of-the-starborn-1-trial-of-tara-002-in-lymphatic-malformations.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_canf_2026-10-26": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.canfite.com/news-events/press-releases/detail/1128/can-fite-presents-final-positive-data-from-phase-iia",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
+  },
+  "readout_smmt_2026-11-30": {
+   "checked": "2026-12-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm",
    "by": "red_team_at_apply",
    "note": "red team CONFIRMED before apply"
   }

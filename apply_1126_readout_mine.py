@@ -170,6 +170,21 @@ _GENERIC_NAMES = {"sirna", "oral", "antibody", "partnered", "subcutaneous", "int
                   "chemotherapy"}
 
 
+def loose_names(s):
+    """prog_names plus the keys it drops, for the new_reported duplicate check (2026-12-02 review): a short code
+    ("AMG 133" -> "amg133", "amg") and a first word under four letters. Used on both sides of the match."""
+    s = str(s or "").lower()
+    out = set(prog_names(s))
+    t = prog_token(s)
+    if t:
+        out.add(t)
+    words = re.sub(r"\([^)]*\)", " ", s).split()
+    if len(words) >= 2 and re.fullmatch(r"[a-z]{2,6}-?", words[0]) and re.fullmatch(r"-?\d+[a-z]?", words[1]):
+        out.add(re.sub(r"[^a-z0-9]", "", words[0] + words[1]))
+        out.discard(re.sub(r"[^a-z0-9]", "", words[0]))  # "amg" alone would match every Amgen code
+    return {w for w in out if len(w) >= 3 and w not in _GENERIC_NAMES}
+
+
 def source_label(url):
     return "company guidance (SEC filing)" if "sec.gov" in str(url or "") else "company guidance (company release)"
 
@@ -292,6 +307,41 @@ def publish_gate(orig_rows, new_rows, recs):
     return probs
 
 
+def mark_reported(row, r, man, have_man, log):
+    """Mark a row Reported on the day the company's release reports it, and list it in readout_reported_manual.json.
+    Shared by a record for an existing row (status "reported") and one for a row added already reported
+    (status "new_reported", 2026-12-02). False when the record gives no reported day."""
+    rid, dd = row["id"], row.setdefault("_d", {})
+    rdate = str(r.get("reported_date") or "")[:10]
+    head = short(r.get("reported_headline") or r.get("quote"), 300)
+    if not re.match(r"^\d{4}-\d{2}-\d{2}$", rdate):
+        log["skipped"].append(f"{rid}: reported without a date")
+        return False
+    if row.get("st") != "Reported" or row.get("d") != rdate:
+        old = f"{row.get('d')} ({row.get('dp')})"
+        hist_add(dd, rid, rdate, f"The company's release of {rdate} reports this readout; a reported row "
+                                 f"carries the day it was reported. Was {old}.")
+    review = (f"{r.get('company') or row.get('company')} reported this readout on {rdate}: "
+              f"“{head}” ({r.get('source_type') or 'company release'}).")
+    row.update({"st": "Reported", "d": rdate, "dp": "day", "url": r.get("source_url") or row.get("url"),
+                "ua": NOW})
+    row.pop("dm", None)
+    dd["review"] = review
+    dd["reported_source_url"] = r.get("source_url")
+    dd.pop("resolution", None)
+    if r.get("drug") and not dd.get("program"):
+        dd["program"] = r.get("drug")
+    if rid not in have_man:
+        man["reported"].append({"id": rid, "t": row["t"], "drug": dd.get("program") or row["name"],
+                                "reported_date": rdate, "outcome": "reported", "summary": review,
+                                "source_url": r.get("source_url"),
+                                "guided_window": dd.get("guided_window") or row.get("dm") or "",
+                                "note": f"readout mine {MINED_ON}, red-teamed against the company's release"})
+        have_man.add(rid)
+    log["reported"].append(f"{rid} -> Reported {rdate}")
+    return True
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -324,33 +374,7 @@ def main():
         dd = row.setdefault("_d", {})
         st = r.get("status")
         if st == "reported":
-            rdate = str(r.get("reported_date") or "")[:10]
-            head = short(r.get("reported_headline") or r.get("quote"), 300)
-            if not re.match(r"^\d{4}-\d{2}-\d{2}$", rdate):
-                log["skipped"].append(f"{rid}: reported without a date")
-                continue
-            if row.get("st") != "Reported" or row.get("d") != rdate:
-                old = f"{row.get('d')} ({row.get('dp')})"
-                hist_add(dd, rid, rdate, f"The company's release of {rdate} reports this readout; a reported row "
-                                         f"carries the day it was reported. Was {old}.")
-            review = (f"{r.get('company') or row.get('company')} reported this readout on {rdate}: "
-                      f"“{head}” ({r.get('source_type') or 'company release'}).")
-            row.update({"st": "Reported", "d": rdate, "dp": "day", "url": r.get("source_url") or row.get("url"),
-                        "ua": NOW})
-            row.pop("dm", None)
-            dd["review"] = review
-            dd["reported_source_url"] = r.get("source_url")
-            dd.pop("resolution", None)
-            if r.get("drug") and not dd.get("program"):
-                dd["program"] = r.get("drug")
-            if rid not in have_man:
-                man["reported"].append({"id": rid, "t": row["t"], "drug": dd.get("program") or row["name"],
-                                        "reported_date": rdate, "outcome": "reported", "summary": review,
-                                        "source_url": r.get("source_url"),
-                                        "guided_window": dd.get("guided_window") or row.get("dm") or "",
-                                        "note": f"readout mine {MINED_ON}, red-teamed against the company's release"})
-                have_man.add(rid)
-            log["reported"].append(f"{rid} -> Reported {rdate}")
+            mark_reported(row, r, man, have_man, log)
         elif st in ("still_guided", "window_moved"):
             w = site_window(r)
             if (not w or w[0] < TODAY) and str(row.get("d") or "") < TODAY:
@@ -457,7 +481,10 @@ def main():
         # 2026-11-26: the same drug can have two readouts due the same day in different trials (Incyte's povorcitinib:
         # prurigo nodularis Phase 3 and asthma Phase 2, both "Q4 2026"). A record that names the row it was checked
         # against in "distinct_from" is not a duplicate of that row.
-        same = [e for e in same if e["id"] != r.get("distinct_from")]
+        # 2026-12-02: a list names several rows checked against (ASH: one company, two posters the same day)
+        df = r.get("distinct_from")
+        df = set(df) if isinstance(df, list) else {df}
+        same = [e for e in same if e["id"] not in df]
         if same:
             log["dup"].append(f"{tk} {r.get('drug')} {d}: already on site as {same[0]['id']}")
             sup = r.get("supersedes_id")
@@ -497,6 +524,69 @@ def main():
         by[rid] = row
         checked.append((rid, r.get("source_url"), r.get("rt_verdict")))
         log["added"].append(f"{rid}: {row['name']} | {short(r.get('timing_stated'), 40)}")
+
+    # ---------------------------------------------------------------- rows added already reported (2026-12-02)
+    # A result a company reported before the site ever listed its readout (ten from Nov 30-Dec 1, 2026 had no row).
+    # The row carries the day of the release and no guided_* fields, because the site never held a company timing
+    # for it. A record is refused when the site already holds any readout row for the same ticker and drug: that
+    # row is marked reported instead (status "reported"), unless the record names it in "distinct_from".
+    import record_date_check as _rdc
+    used_check_ids = set(_rdc.load().get("checks", {}))  # an id with a check on file is never reused for another row
+    for r in use:
+        if r.get("existing_row_id") or r.get("status") != "new_reported":
+            continue
+        tk = str(r.get("ticker") or "").upper()
+        rdate = str(r.get("reported_date") or "")[:10]
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", rdate) or rdate > TODAY or not r.get("source_url"):
+            log["skipped"].append(f"{tk} {r.get('drug')}: new_reported needs a reported day on or before {TODAY} "
+                                  f"and a source")
+            continue
+        names = loose_names(r.get("drug"))
+        if not names:
+            log["skipped"].append(f"{tk} {r.get('drug')}: new_reported gives no drug name to check for duplicates")
+            continue
+        df = r.get("distinct_from")
+        df = set(df) if isinstance(df, list) else {df}
+        # every readout the site already publishes for this ticker: dataset rows, and the reported list's entries
+        # with no dataset row (the Nov 29 past-results sweep wrote 21 of those)
+        hits = [x["id"] for x in rows if x.get("type") == "Readout" and x.get("t") == tk and x["id"] not in remove
+                and x["id"] not in df and names & loose_names((x.get("_d") or {}).get("program") or x.get("name"))]
+        hits += [m["id"] for m in man["reported"] if m.get("t") == tk and m["id"] not in by and m["id"] not in df
+                 and names & loose_names(m.get("drug"))]
+        if hits:
+            log["dup"].append(f"{tk} {r.get('drug')} {rdate}: site already has {', '.join(hits[:3])}"
+                              f" (mark that row reported, or name it in distinct_from)")
+            continue
+        taken = set(by) | have_man | ack_ids | used_check_ids
+        rid = base = f"readout_{tk.lower()}_{rdate}"
+        if rid in taken:
+            rid = base = f"{base}-{(prog_token(r.get('drug')) or 'x')[:10]}"
+        n = 2
+        while rid in taken:
+            rid = f"{base}-{n}"; n += 1
+        company = (canon[tk].most_common(1)[0][0] if canon.get(tk)
+                   else re.sub(r"\s*\(\s*" + re.escape(tk) + r"\s*\)\s*$", "", r.get("company") or "") or tk)
+        row = {"id": rid, "t": tk, "company": company, "d": rdate, "dp": "day", "name": row_name(r),
+               "type": "Readout", "ta": "", "cap": "", "st": "Reported", "url": r.get("source_url"), "ua": NOW,
+               "_d": {"nct_id": None, "indication": r.get("indication") or None, "market_cap_usd": None,
+                      "program": r.get("drug"), "trial": r.get("trial"),
+                      "source": "company release (results reported before the site listed this readout)",
+                      "source_url": r.get("source_url"),
+                      "readout_described": short(r.get("readout"), 120),
+                      "reported_quote": short(r.get("quote"), 600),
+                      **({"date_quote": short(r.get("date_quote"), 200)} if r.get("date_quote") else {}),
+                      "red_team": f"{MINED_ON}: release re-opened by an independent red-team pass; headline, "
+                                  f"result quote and date checked. {short(r.get('rt_reason'), 300)}",
+                      "date_history": [{"date": rdate, "note": f"created {MINED_ON} from the company's release of "
+                                                               f"{rdate}, which reports this readout"}]}}
+        canon.setdefault(tk, collections.Counter())[company] += 1
+        if r.get("nct_id"):
+            row["_d"]["nct_stated"] = r.get("nct_id")
+        rows.append(row)
+        by[rid] = row
+        if mark_reported(row, r, man, have_man, log):
+            checked.append((rid, r.get("source_url"), r.get("rt_verdict")))
+            log["added"].append(f"{rid}: {row['name']} | reported {rdate}")
 
     rows = [x for x in rows if x["id"] not in remove]
     for k, v in log.items():

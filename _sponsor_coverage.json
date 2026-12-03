@@ -1,7 +1,18 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "horizon_days": 60,
  "sponsors": {
+  "AGIO": {
+   "company": "Agios Pharmaceuticals",
+   "goals": [
+    "2027-02-01"
+   ],
+   "channels": [
+    "edgar_8k",
+    "fda_feeds"
+   ],
+   "cik": 1439222
+  },
   "COGT": {
    "company": "Cogent Biosciences",
    "goals": [

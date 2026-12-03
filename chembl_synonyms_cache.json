@@ -6880,5 +6880,149 @@
  "tersolisib": {
   "name": "tersolisib",
   "synonyms": []
+ },
+ "actimab-a": {
+  "name": "Actimab-A",
+  "synonyms": []
+ },
+ "asciminib": {
+  "name": "asciminib",
+  "synonyms": [
+   "ABL-001",
+   "ABL001",
+   "ABL-0013-PYRIDINECARBOXAMIDE",
+   "ABL001-NX",
+   "ASCIMINIB (ABL001)",
+   "AY7",
+   "NVP-ABL001"
+  ]
+ },
+ "axi-cel-2": {
+  "name": "Axi-Cel-2",
+  "synonyms": []
+ },
+ "epcoritamab-alone": {
+  "name": "epcoritamab alone",
+  "synonyms": []
+ },
+ "fostamatinib": {
+  "name": "fostamatinib",
+  "synonyms": [
+   "R-788",
+   "R-788 FREE ACID",
+   "R788 FREE ACID",
+   "R-935788",
+   "R-935788 FREE ACID",
+   "R935788 FREE ACID"
+  ]
+ },
+ "kite-753": {
+  "name": "KITE-753",
+  "synonyms": []
+ },
+ "lisocabtagene-maraleucel": {
+  "name": "lisocabtagene maraleucel",
+  "synonyms": [
+   "Breyanzi",
+   "JCAR-017",
+   "JCAR017",
+   "Lisocabtagen maraleucel"
+  ]
+ },
+ "rapcabtagene-autoleucel": {
+  "name": "rapcabtagene autoleucel",
+  "synonyms": [
+   "Rapcabtagen autoleucel",
+   "YTB-323",
+   "YTB323"
+  ]
+ },
+ "ribociclib": {
+  "name": "ribociclib",
+  "synonyms": [
+   "LEE-011",
+   "LEE011",
+   "LEE-011A",
+   "LEE011A",
+   "NVP-LEE011"
+  ]
+ },
+ "rituximab": {
+  "name": "rituximab",
+  "synonyms": [
+   "ABP-798",
+   "ABP798",
+   "Bi 695500",
+   "Bi-695500",
+   "BI695500",
+   "Blitzima",
+   "CT-P10",
+   "GP-2013"
+  ]
+ },
+ "tafasitamab": {
+  "name": "tafasitamab",
+  "synonyms": [
+   "Minjuvi",
+   "Monjuvi",
+   "Monjuvi (tafasitamab-cxix) for injection",
+   "MOR-00208",
+   "MOR00208",
+   "Mor-208",
+   "MOR208",
+   "Tafasitamab cxix"
+  ]
+ },
+ "vepdegestrant": {
+  "name": "vepdegestrant",
+  "synonyms": [
+   "Arv 471",
+   "ARV-471",
+   "ARV471",
+   "ARV-471 (PROTAC)",
+   "PF-07850327"
+  ]
+ },
+ "ziftomenib-clinical": {
+  "name": "ziftomenib Clinical",
+  "synonyms": []
+ },
+ "bretisilocin": {
+  "name": "bretisilocin",
+  "synonyms": []
+ },
+ "icotrokinra": {
+  "name": "icotrokinra",
+  "synonyms": []
+ },
+ "jnj-7528": {
+  "name": "JNJ-7528",
+  "synonyms": []
+ },
+ "namodenoson": {
+  "name": "namodenoson",
+  "synonyms": [
+   "CF-102",
+   "CF102",
+   "Chloro-ib-meca",
+   "CI-IB-MECA",
+   "CL-IB-MECA"
+  ]
+ },
+ "tara-002": {
+  "name": "TARA-002",
+  "synonyms": []
+ },
+ "tpst-4903": {
+  "name": "TPST-4903",
+  "synonyms": []
+ },
+ "ubrogepant": {
+  "name": "ubrogepant",
+  "synonyms": [
+   "MK-1602",
+   "Ubrelvy",
+   "Ubrogepant anhydrous"
+  ]
  }
 }
