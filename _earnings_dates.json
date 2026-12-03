@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-03T12:20:56Z",
+"fetched": "2026-12-03T14:43:07Z",
 "from": "2024-01-01",
 "parser_version": 9,
 "tickers": {
@@ -27190,6 +27190,16 @@
 "stem": "I-ON Digital",
 "title": "I-ON Digital Corp. Reports First Quarter 2026 Financial Results, Reflecting Multiple Revenue Streams and Net Profit",
 "url": "https://www.prnewswire.com/news-releases/i-on-digital-corp-reports-first-quarter-2026-financial-results-reflecting-multiple-revenue-streams-and-net-profit-302778649.html"
+},
+{
+"kind": "results",
+"period": "three and nine months ended September 30, 2026",
+"period_key": "2026Q3",
+"published_et": "2026-12-03 08:00",
+"site": "globenewswire.com",
+"stem": "I-ON Digital",
+"title": "I-On Digital Corp. Reports Third Quarter and Nine-Month 2026 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/12/03/3414680/0/en/i-on-digital-corp-reports-third-quarter-and-nine-month-2026-financial-results.html"
 }
 ],
 "tracked": true

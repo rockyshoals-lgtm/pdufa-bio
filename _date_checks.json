@@ -485,7 +485,7 @@
    }
   },
   "readout_atos_2026-12-31-x": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/atossa-therapeutics-reports-third-quarter-2026-financial-results-and-provides-a-corporate-update-302933991.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -2396,11 +2396,18 @@
    }
   },
   "readout_rigl_2026-12-10": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-   "by": "manual",
-   "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
+    "by": "manual",
+    "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
+   }
   },
   "readout_stok_2026-12-07": {
    "checked": "2026-11-26",
@@ -2431,7 +2438,7 @@
    "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
   },
   "readout_lly_2026-12-11": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -4216,11 +4223,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_rigl_2026-12-12": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/rigel-announces-oral-presentation-of-phase-1b-data-for-r289-in-patients-with-lower-risk-mds-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition-302929341.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/rigel-announces-oral-presentation-of-phase-1b-data-for-r289-in-patients-with-lower-risk-mds-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition-302929341.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_gern_2026-12-12": {
    "checked": "2026-11-26",
