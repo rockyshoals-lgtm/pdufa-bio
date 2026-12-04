@@ -556,6 +556,16 @@
    "ticker": "DSRNY",
    "source": "https://us.diasorin.com/sites/default/files/annual-interim-reports/2024%20Annual%20Report_eng.pdf",
    "note": "DiaSorin S.p.A.'s 2024 Annual Report lists Diasorin Molecular LLC in the group structure (section 1.1.4). DSRNY is DiaSorin SpA/ADR in sec_company_tickers.json, as for the DiaSorin, Inc. entry. Read 2026-12-04."
+  },
+  "QIAGEN Manchester, Ltd.": {
+   "ticker": "QGEN",
+   "source": "https://www.sec.gov/Archives/edgar/data/1015820/000101582013000005/a201220-flistofsubsidiarie.htm",
+   "note": "QIAGEN N.V.'s 20-F subsidiary list as of December 31, 2012 (and the 2011 list) names QIAGEN Manchester Ltd. (UK); FDA's July 6, 2012 approval order for P110030 is addressed to QIAGEN Manchester, Ltd. Read 2026-12-04."
+  },
+  "Roche": {
+   "ticker": "RHHBY",
+   "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf12/P120019S007A.pdf",
+   "note": "FDA's approval orders for P120019 (May 14, 2013) and P120019S007 (Nov 13, 2015) are addressed to Roche Molecular Systems, Inc., Pleasanton, CA; Roche's own release of Nov 13, 2015 announces the cobas EGFR Mutation Test v2 approval. Read 2026-12-04."
   }
  }
 }
