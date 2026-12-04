@@ -144,14 +144,25 @@ P_NEXT = re.compile(r"\bItem\s*(?:[1-8]\.\d\d|9\.01)\b", re.I)
 P_PRELIM = re.compile(r"\bpreliminary\b|\bestimated\s+(?:unaudited\s+)?(?:revenue|cash|net\s+product)|"
                       r"\bexpects?\s+to\s+report\b|\banticipates?\s+reporting\b|\bunaudited\b|\bselected\b|"
                       r"\bcertain\s+(?:\w+\s+){0,3}(?:results|information|figures)\b|\bsubject\s+to\b|"
-                      r"\bin\s+connection\s+with\b|\boffering\b|\bprospectus\b", re.I)
+                      r"\bin\s+connection\s+with\b|\boffering\b|\bprospectus\b|"
+                      # 2026-12-04 (red team of #508): an estimate or a pre-announcement, said of the figures themselves
+                      r"\b(?:expected|estimated|anticipated|projected)\s+(?:\w+\s+){0,2}(?:sales|earnings|results|revenues?)\b|"
+                      r"\b(?:expects?|anticipates?)\s+(?:that\s+)?(?:its\s+)?(?:\w+\s+){0,3}(?:sales|earnings|results|revenues?)\b|"
+                      r"\b(?:are|is|were|was)\s+(?:expected|anticipated|likely)\s+to\b|\blikely\b|"
+                      r"\b(?:below|above|exceed\w*|short\s+of|lower\s+than|higher\s+than|relative\s+to)\s+(?:its\s+)?(?:prior\s+)?"
+                      r"(?:guidance|expectations|consensus|outlook)\b|\bpre-?announc\w*", re.I)
 # an 8-K that only mentions results: a notice of the report date or call, a presentation, a non-reliance, restatement
 # or late-filing notice
 P_NOT = re.compile(r"\bwill\b|\bto\s+(?:report|release|announce|host|present)\b|\bdate\s+of\b|\bconference\s+call\b|"
                    r"\bwebcast\b|\bscheduled?\b|\bplans?\s+to\b|\bpresentation\b|\bslides?\b|\bpreviously\s+issued\b|"
                    r"\bnon-?reliance\b|\brestate|\b12b-25\b|\blate\s+fil|\bunable\s+to\s+file\b|\bpreviously\s+reported\b|\berrors?\b|"
                    r"\brevised\b|\bcorrect(?:ed|ion|s)?\b|\bamend(?:ed|ment)\b|\bupdated\b|\bForm\s+10-[QK]\b|"
-                   r"\b(?:quarterly|annual)\s+report\b|\brecast\b|\bsupplement(?:al|ary)?\b|\bdiffer\b|\breported\s+on\b", re.I)
+                   r"\b(?:quarterly|annual)\s+report\b|\brecast\b|\bsupplement(?:al|ary)?\b|\bdiffer\b|\breported\s+on\b|"
+                   # 2026-12-04 (red team of #508): a conditional, a postponement, a notice of timing, a non-reliance in words
+                   r"\bwould\b|\bpostpon\w*|\bdelay(?:ed|s)?\b|\bno\s+longer\s+be\s+relied\b|\btiming\s+of\b|"
+                   r"\brelease\s+(?:day|date)\b|\bnext\s+week\b|\bahead\s+of\b|\bare\s+due\b|"
+                   # someone else's figures, or an event's effect on the figures
+                   r"\bpartner\b|\bsubsidiary\b|\bimpact\w*|\bcharge\s+(?:that|to)\b", re.I)
 P_ABOUT = re.compile(r"\bresults\b|\bfinancial\s+information\b|\brevenues?\b|\bcash\b", re.I)
 P_BOILER = re.compile(r"\bsubject\s+to\s+the\s+liabilit\w*|\bin\s+connection\s+with\s+(?:this|the)\s+(?:item|filing|report)",
                       re.I)

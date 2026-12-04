@@ -113,6 +113,20 @@ PARSE = [
      "earnings for the second quarter ended June 30, 2024.", "2024-07-17 08:14", "results", "2024Q2"),
     ("On July 10, 2024, Johnson & Johnson announced that it will report its sales and earnings for the second quarter "
      "ended June 30, 2024 on July 17, 2024.", "2024-07-10 08:00", "not_results", None),
+    # estimates, pre-announcements, postponements, timing notices and someone else's figures are not results
+    # (red team of #508, 2026-12-04)
+    ("On July 17, 2024, the Company announced that sales and earnings for the second quarter ended June 30, 2024 are "
+     "expected to be lower than consensus.", "2024-07-17 08:00", "preliminary", "2024Q2"),
+    ("On January 13, 2025, the Company announced its expected financial results for the fourth quarter ended December "
+     "31, 2024.", "2025-01-13 07:00", "preliminary", "2024Q4"),
+    ("On July 17, 2024, the Company announced it would discuss its sales and earnings for the second quarter ended "
+     "June 30, 2024 on a call.", "2024-07-17 08:00", "not_results", None),
+    ("On July 10, 2024, the Company announced it postponed the release of its financial results for the second "
+     "quarter ended June 30, 2024.", "2024-07-10 08:00", "not_results", None),
+    ("On July 17, 2024, the Company announced that its financial results for the second quarter ended June 30, 2024 "
+     "should no longer be relied upon.", "2024-07-17 08:00", "not_results", None),
+    ("On July 17, 2024, the Company's partner Acme Corp. reported its financial results for the second quarter ended "
+     "June 30, 2024.", "2024-07-17 08:00", "not_results", None),
     ("On May 1, 2026, the Company made available an investor presentation, which includes its cash position. The "
      "presentation is furnished as Exhibit 99.1.", "2026-05-01 08:00", "not_results", None),
 ]
