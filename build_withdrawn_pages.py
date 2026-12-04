@@ -128,6 +128,9 @@ def page_for(r, shell):
             'investment advice.</p>')
     head, nav, footer = shell
     head = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", head, count=1, flags=re.S)
+    # The shell page's breadcrumb block goes whole, markers included: stripping only its <script> left
+    # an empty BC marker pair behind on every rebuild (291 on MRK-ifinatamab-deruxtecan by 2026-12-03).
+    head = re.sub(r"<!--BC:BEGIN-->.*?<!--BC:END-->", "", head, flags=re.S)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>', "", head, flags=re.S)
     for pat, val in ((r'(<meta name="description" content=")[^"]*(")', desc),
                      (r'(<meta property="og:title" content=")[^"]*(")', title),

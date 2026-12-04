@@ -102,7 +102,8 @@ RULES_6K = 7
 # Incyte's 'first fiscal quarter ended March 31, 2024')
 # (2026-12-02, 2: 'this Item 2.02' inside the paragraph no longer ends it; 8-Ks read as not results or with no Item 2.02
 # text are re-read as well)
-RULES_8K = 2
+# (2026-12-03, 3: 'announcing its sales and earnings for the second quarter ended ...' reads as results, J&J's wording)
+RULES_8K = 3
 REOPEN_8K = ("no_period", "not_results", "no_item")
 SEEN = 200                         # characters of the exhibit's opening text and first block kept on a not-results 6-K
 PERIODIC = ("10-Q", "10-K")       # kept only when accepted on an announced report day, never opened (periodic())
@@ -158,13 +159,17 @@ P_FURNISH = re.compile(r"\bshall\s+not\s+be\s+deemed\b|\bSection\s+18\b", re.I)
 # the company says it put the results out: "issued a press release announcing its financial results for ..."
 P_DID = re.compile(r"\b(?:issued|released|published|disseminated|announced|reported|announcing|reporting)\b"
                    r"[^.]{0,160}?\b(?:financial|operating|quarterly|annual|fiscal|earnings)\s+results\b|"
-                   r"\b(?:announced|reported|announcing|reporting)\s+(?:its\s+)?results\s+of\s+operations\b", re.I)
+                   r"\b(?:announced|reported|announcing|reporting)\s+(?:its\s+)?results\s+of\s+operations\b|"
+                   # Johnson & Johnson's own wording: 'announcing its sales and earnings for the second quarter ended
+                   # June 30, 2024' (8-K 0000200406-24-000071, read 2026-12-03)
+                   r"\b(?:issued|released|announced|reported|announcing|reporting)\b[^.]{0,160}?\b(?:its\s+)?"
+                   r"sales\s+and\s+earnings\s+for\s+the\b", re.I)
 P_ENDED = re.compile(r"\bended\s+(january|february|march|april|may|june|july|august|september|october|november|"
                      r"december)\s+(\d{1,2}),?\s+(20\d\d)\b", re.I)
 MAX_DAYS = 135                     # a quarter's results come within weeks of its end; a 10-K filer's within 90 days
 P_RESULTS = re.compile(r"\b(?:financial|operating|quarterly|annual|fiscal|earnings)\s+results\b|"
                        r"\bresults\s+of\s+operations\s+for\b|\breport(?:ed|ing)?\s+(?:its\s+)?(?:financial\s+)?results\b|"
-                       r"\bfinancial\s+condition\s+(?:as\s+of|for)\b", re.I)
+                       r"\bfinancial\s+condition\s+(?:as\s+of|for)\b|\bsales\s+and\s+earnings\s+for\s+the\b", re.I)
 
 
 # 2026-12-02: a reference to an item inside the text ('The information in this Item 2.02, including Exhibit 99.1 ...',

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03T14:44:58Z",
+ "fetched": "2026-12-03T21:32:38Z",
  "source": "FDA, Listing of CDRH Humanitarian Device Exemptions",
  "listing_url": "https://www.fda.gov/medical-devices/hde-approvals/listing-cdrh-humanitarian-device-exemptions",
  "content_current_as_of": "2026-08-27",
@@ -784,8 +784,8 @@
    "pathway": "HDE",
    "decision_code": "APPR",
    "fda_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfhde/hde.cfm?id=H020007",
-   "ticker": null,
-   "ticker_match": null
+   "ticker": "MDT",
+   "ticker_match": "alias"
   },
   {
    "id": "H020002",
@@ -888,8 +888,8 @@
    "pathway": "HDE",
    "decision_code": "APPR",
    "fda_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfhde/hde.cfm?id=H000004",
-   "ticker": null,
-   "ticker_match": null
+   "ticker": "JNJ",
+   "ticker_match": "alias"
   },
   {
    "id": "H990013",
