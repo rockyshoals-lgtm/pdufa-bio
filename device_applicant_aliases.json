@@ -507,6 +507,24 @@
    "source": "https://www.sec.gov/Archives/edgar/data/0000200406/000095012307002542/y29901exv21.htm",
    "note": "Same entity as the 'DePuy Orthopaedics, Inc.' alias: J&J's Exhibit 21 lists DePuy Orthopaedics, Inc. (Indiana), and J&J's FY1998 10-K says it completed the DePuy acquisition in November 1998, before this 2001 HDE approval. Read 2026-12-03.",
    "owned_from": "1998-11-30"
+  },
+  "C.R. Bard, Inc.": {
+   "ticker": "BDX",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000010795/000001079525000099/a09-30x2025ex21.htm",
+   "note": "BD's FY2025 10-K Exhibit 21 lists C. R. Bard, Inc. (New Jersey). BD completed its acquisition of C. R. Bard on Dec 29, 2017 (as in the Bard Peripheral Vascular alias); earlier decisions get no ticker. Read 2026-12-04.",
+   "owned_from": "2017-12-29"
+  },
+  "Micro Therapeutics, Inc. d/b/a ev3 Neurovascular": {
+   "ticker": "MDT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1613103/000161310325000091/mdt-202510kxex21.htm",
+   "note": "Medtronic's FY2025 Exhibit 21 lists Micro Therapeutics, Inc. (Maryland) and Ev3, Inc. ev3 came to Medtronic with Covidien, closed January 26, 2015 (as in the Ev3 Neurovascular alias); earlier decisions get no ticker. Read 2026-12-04.",
+   "owned_from": "2015-01-26"
+  },
+  "St Jude Medical": {
+   "ticker": "ABT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1800/000162828025007110/subsidiariesofabbottlabora.htm",
+   "note": "Abbott's subsidiaries list as of January 31, 2025 (10-K Exhibit 21) includes St. Jude Medical, LLC. Abbott completed its acquisition of St. Jude Medical on Jan 4, 2017 (as in the ABBOTT MEDICAL alias); earlier decisions get no ticker. Read 2026-12-04.",
+   "owned_from": "2017-01-04"
   }
  }
 }
