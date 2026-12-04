@@ -1058,6 +1058,83 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm",
    "guided_window": "",
    "note": "readout mine 2026-12-02, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_biib_2026-10-15",
+   "t": "BIIB",
+   "drug": "litifilimab",
+   "reported_date": "2026-12-03",
+   "outcome": "reported",
+   "summary": "Biogen reported this readout on 2026-12-03: “Biogen Announces Topline Phase 3 Results from the Litifilimab Program in Both Cutaneous Lupus Erythematosus and Systemic Lupus Erythematosus” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414567/0/en/biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus.html",
+   "guided_window": "2027-H1",
+   "note": "readout mine 2026-12-03, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_biib_2026-12-15-litifilima",
+   "t": "BIIB",
+   "drug": "litifilimab",
+   "reported_date": "2026-12-03",
+   "outcome": "reported",
+   "summary": "Biogen reported this readout on 2026-12-03: “Biogen Announces Topline Phase 3 Results from the Litifilimab Program in Both Cutaneous Lupus Erythematosus and Systemic Lupus Erythematosus” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414567/0/en/biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus.html",
+   "guided_window": "2026-12-01..2026-12-15",
+   "note": "readout mine 2026-12-03, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_incy_2026-10-15",
+   "t": "INCY",
+   "drug": "povorcitinib",
+   "reported_date": "2026-12-03",
+   "outcome": "reported",
+   "summary": "Incyte reported this readout on 2026-12-03: “Incyte Announces Positive Topline Results from Phase 3 Povorcitinib Trials in Prurigo Nodularis” (press release).",
+   "source_url": "https://investor.incyte.com/news-releases/news-release-details/incyte-announces-positive-topline-results-phase-3-povorcitinib",
+   "guided_window": "2026-Q4",
+   "note": "readout mine 2026-12-03, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_arwr_2026-12-04",
+   "t": "ARWR",
+   "drug": "ARO-ALK7 + tirzepatide",
+   "reported_date": "2026-12-03",
+   "outcome": "reported",
+   "summary": "Arrowhead Pharmaceuticals reported this readout on 2026-12-03: “Arrowhead Pharmaceuticals Presents Interim Clinical Data on ARO-ALK7 – the First Adipocyte Targeted RNAi-based Therapeutic Candidate for Treatment of Obesity” (press release).",
+   "source_url": "https://ir.arrowheadpharma.com/news-releases/news-release-details/arrowhead-pharmaceuticals-presents-interim-clinical-data-aro",
+   "guided_window": "2026-12-04",
+   "note": "readout mine 2026-12-03, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_jnj_2026-12-03",
+   "t": "JNJ",
+   "drug": "erdafitinib intravesical drug-releasing system (erda-iDRS)",
+   "reported_date": "2026-12-03",
+   "outcome": "reported",
+   "summary": "Johnson & Johnson reported this readout on 2026-12-03: “Johnson & Johnson reports statistically significant improvement in disease-free survival with erda-iDRS, the first locally delivered targeted therapy in intermediate-risk bladder cancer” (press release).",
+   "source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-statistically-significant-improvement-in-disease-free-survival-with-erda-idrs-the-first-locally-delivered-targeted-therapy-in-intermediate-risk-bladder-cancer-302956226.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-03, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_jnj_2026-12-02",
+   "t": "JNJ",
+   "drug": "INLEXZO (gemcitabine intravesical system)",
+   "reported_date": "2026-12-02",
+   "outcome": "reported",
+   "summary": "Johnson & Johnson reported this readout on 2026-12-02: “Johnson & Johnson reports 24-month data for INLEXZO (gemcitabine intravesical system) in BCG-unresponsive papillary-only high-risk NMIBC” (press release).",
+   "source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-24-month-data-for-inlexzo-gemcitabine-intravesical-system-in-bcg-unresponsive-papillary-only-high-risk-nmibc-302956031.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-03, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_mbrx_2026-12-03",
+   "t": "MBRX",
+   "drug": "Annamycin (naxtarubicin)",
+   "reported_date": "2026-12-03",
+   "outcome": "reported",
+   "summary": "Moleculin Biotech reported this readout on 2026-12-03: “Moleculin Reports Complete Remissions of 38% (n=8) FLT3-Mutated AML Subjects After a Single Cycle in Pivotal MIRACLE Trial” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414737/0/en/moleculin-reports-complete-remissions-of-38-n-8-flt3-mutated-aml-subjects-after-a-single-cycle-in-pivotal-miracle-trial.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-03, red-teamed against the company's release"
   }
  ]
 }

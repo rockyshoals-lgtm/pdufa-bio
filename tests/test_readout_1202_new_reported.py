@@ -14,6 +14,10 @@ EXPECT = {  # id -> (reported day, ticker)
     # batch u: Summit's HARMONi-3 squamous-cohort PFS result (Nov 30, 8-K Exhibit 99.1) had no row; argenx's
     # EMPASSION topline (Dec 2, 01:00 ET) marked its guided row reported
     "readout_smmt_2026-11-30": ("2026-11-30", "SMMT"), "readout_argx_2026-12-31": ("2026-12-02", "ARGX"),
+    "readout_biib_2026-10-15": ("2026-12-03", "BIIB"), "readout_biib_2026-12-15-litifilima": ("2026-12-03", "BIIB"),
+    "readout_incy_2026-10-15": ("2026-12-03", "INCY"), "readout_arwr_2026-12-04": ("2026-12-03", "ARWR"),
+    "readout_jnj_2026-12-03": ("2026-12-03", "JNJ"), "readout_jnj_2026-12-02": ("2026-12-02", "JNJ"),
+    "readout_mbrx_2026-12-03": ("2026-12-03", "MBRX"),
 }
 
 
@@ -36,7 +40,7 @@ def main():
             bad.append(f'{rid} lost or changed its reported entry')
     if bad:
         print('FAIL --', '; '.join(bad)); sys.exit(1)
-    print('OK -- the twelve results reported before the site listed them stay Reported with their releases.')
+    print('OK -- the results reported before the site listed them stay Reported with their releases.')
 
 
 if __name__ == '__main__':
