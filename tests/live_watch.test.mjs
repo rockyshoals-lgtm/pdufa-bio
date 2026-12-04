@@ -1039,7 +1039,7 @@ test('one closing tagline after an approval posts only when the release opens by
     const html = channel === 'rss' ? `<nav><a href="/">Home</a></nav><h1>${title}</h1><p>${open}</p><p>About Vanda</p>`
       : `<p>Exhibit 99.1</p><p><b>${title}</b></p><p>${open}</p><p>About Vanda</p>`;   // an 8-K exhibit has no site menu
     const kind = decisionKind(title);
-    const print = kind ? sourcePrint(html, channel, channel === 'edgar' ? exhibitHeadline(html, [v.company]) : title, [v.company], kind, v.terms, U) : null;
+    const print = kind ? sourcePrint(html, channel, channel === 'edgar' ? exhibitHeadline(html, [v.company]) : title, [v.company], kind, v.terms, U, [v]) : null;
     const it = channel === 'rss'
       ? { channel, feed: FEED, url: U, title, atMs: now - 60000, fresh: true, exDay: pageDay(html, title), key: 'rss|' + U, print }
       : { channel, form: '8-K', cik: v.cik, title: exhibitHeadline(html, [v.company]), exDay: exhibitDate(html), url: 'https://www.sec.gov/v', atMs: Date.parse('2026-12-14T13:30:00Z'), key: 'edgar|v', nex: 1, print };
@@ -1067,4 +1067,44 @@ test('one closing tagline after an approval posts only when the release opens by
   assert.equal(taglineSplit('Short - x'), null, 'a head under 20 characters is not a head');
   assert.equal(taglineWhy('A Milestone for GPP', v, armed.rows), '');
   assert.match(taglineWhy('Also Lorundrostat', v, armed.rows), /another armed application|says/);
+  // red team, Dec 4 (round 1): a tagline is a short list of plain words, never a list of bad ones
+  for (const tag of [' - Scrapped', ' - Vetoed', ': Bid Fails', ' - Embargoed Copy', ' - A Work of Fiction', ' - Reportedly',
+    ' - Response Letter Issued', ' - In Dogs and Cats', ' - Vanda Disputes', ' - Under Appeal', ' - Fa&shy;ke', ' - Fa<b></b>ke',
+    ' - Fa&lrm;ke', ' - Ret&ZeroWidthSpace;racted', ' - A Decade On', ' - Scotland', ' - Provisional', ' - With Spesolimab'])
+    for (const ch of ['rss', 'edgar']) assert.equal(run(H + tag, OPEN, ch).ok, false, ch + tag);
+  // the opening is one plain shape, naming this drug, with nothing in its paragraph that undoes, delays or doubts it
+  const P = 'WASHINGTON, Dec. 11, 2026 /PRNewswire/ -- Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) ';
+  for (const o of ['today announced that the FDA has declined to grant approval of QUIMILZA (imsidolimab) for GPP.',
+    'today announced that the FDA has refused approval of QUIMILZA (imsidolimab) for GPP.',
+    'today announced that the FDA postponed its approval decision on QUIMILZA (imsidolimab) for GPP.',
+    'today announced that the FDA approved the Investigational New Drug application for imsidolimab.',
+    'today announced that the FDA approved QUIMILZA (imsidolimab) for GPP in December 2025.',
+    'today announced that the FDA has approved QUIMILZA (imsidolimab) for GPP. The approval was later revoked.',
+    'today announced that the FDA has n<i></i>ot approved QUIMILZA (imsidolimab) for GPP.',
+    'today announced that the FDA has n&shy;ot approved QUIMILZA (imsidolimab) for GPP.',
+    'today disputed claims that the FDA approved QUIMILZA (imsidolimab) for GPP.',
+    'today announced that the FDA has approved QUIMILZA (imsidolimab) for GPP in Japan.',
+    'today announced that the FDA has approved QUIMILZA (imsidolimab) for GPP, subject to a pre-approval inspection.'])
+    for (const ch of ['rss', 'edgar']) assert.equal(run(H + ' - A Milestone for GPP', P + o, ch).ok, false, ch + ' ' + o);
+  for (const o of [OPEN.replace('in adults.', 'in adults. QUIMILZA is the first IL-36 receptor antibody for GPP.'),
+    OPEN.replace('(GPP) in adults', '(GPP) flares in adults and pediatric patients 12 years of age and older weighing at least 40 kg')])
+    for (const ch of ['rss', 'edgar']) assert.equal(run(H + ' - A Milestone for People Living with GPP', o, ch).ok, true, ch + ' ' + o);
+  // one sponsor's opening never vouches for its other drug (Praxis has two armed rows)
+  const px = REAL.rows.filter(x => Number(x.cik) === 1689548);
+  if (px.length > 1) {
+    const pt = 'Praxis Precision Medicines Announces FDA Approval of Ulixacaltamide for the Treatment of Essential Tremor - A Milestone for Patients';
+    const ph = `<p>Exhibit 99.1</p><p><b>${pt}</b></p><p>BOSTON, Dec. 21, 2026 /PRNewswire/ -- Praxis Precision Medicines, Inc. (Nasdaq: PRAX) today announced that the U.S. FDA has approved relutrigine for the treatment of developmental and epileptic encephalopathy, and that ulixacaltamide for essential tremor remains on track for its goal date.</p><p>About Praxis</p>`;
+    const pcos = px.map(x => x.company), phd = exhibitHeadline(ph, pcos);
+    const ppr = sourcePrint(ph, 'edgar', phd, pcos, decisionKind(phd), px.flatMap(x => x.terms), '', px);
+    const at = Date.parse('2026-12-21T13:30:00Z');
+    const RA = { ...REAL, status: {}, stopped: {}, stopAt: 0, done: {} };
+    assert.equal(check({ channel: 'edgar', form: '8-K', cik: 1689548, title: phd, exDay: exhibitDate(ph), url: 'https://www.sec.gov/p', atMs: at, key: 'edgar|p', nex: 1, print: ppr }, RA, {}, at + 120000).ok, false);
+  }
+  // a later headline that is the posted one with a tagline that is not plain praise pauses the post
+  const PH = 'Vanda Pharmaceuticals Announces FDA Approval of QUIMILZA (imsidolimab) for the Treatment of Generalized Pustular Psoriasis';
+  const src = '2026-12-11T23:04:00Z';
+  const vpub = { [v.id]: { status: 'posted', kind: 'approval', headline: PH, source: { url: U, published_at: src }, run_ms: Date.parse(src) + 60000 } };
+  const later = t => ({ channel: 'edgar', cik: v.cik, form: '8-K', title: t, ctitle: t + ' ' + OPEN, url: 'https://www.sec.gov/z', atMs: Date.parse('2026-12-14T13:30:00Z'), firstMs: Date.parse('2026-12-14T13:31:00Z') });
+  for (const tg of [' - Scrapped', ' - Embargoed Copy', ': Bid Fails', ' - A Work of Fiction']) assert.deepEqual(corrections(later(PH + tg), armed, vpub), [v.id], tg);
+  assert.deepEqual(corrections(later(PH + ' - A Milestone for GPP'), armed, vpub), [], 'its own 8-K with a plain tagline is the same release');
 });

@@ -67,7 +67,7 @@ async function getStatus(url, { ua = UA_SITE, ms = 6000, limit = 1500000, until 
 function printOf(html, channel, title, cos, rows, finalUrl = '', key = 'print') {
   const kind = decisionKind(title);
   const terms = rows.flatMap(r => r.terms || []);
-  const pr = kind ? sourcePrint(html, channel, title, cos, kind, terms, finalUrl) : null;
+  const pr = kind ? sourcePrint(html, channel, title, cos, kind, terms, finalUrl, rows) : null;
   return pr ? { [key]: pr } : {};
 }
 

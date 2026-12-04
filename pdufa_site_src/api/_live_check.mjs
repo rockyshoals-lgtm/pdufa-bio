@@ -84,7 +84,9 @@ export function termIn(term, text) {
 }
 
 const NAMED = { nbsp: ' ', ndash: '-', mdash: '-', lsquo: "'", rsquo: "'", ldquo: '"', rdquo: '"', amp: '&',
-  quot: '"', apos: "'", trade: ' ', reg: ' ', copy: ' ', hellip: '...' };
+  quot: '"', apos: "'", trade: ' ', reg: ' ', copy: ' ', hellip: '...',
+  // invisible marks a browser shows as nothing: never a space that splits a word (red team, Dec 4)
+  shy: '\u00AD', zwnj: '\u200C', zwj: '\u200D', lrm: '\u200E', rlm: '\u200F', zerowidthspace: '\u200B', nobreak: '\u2060' };
 // Windows-1252 code points written as numeric entities (&#146; is an apostrophe in a Word export).
 const W1252 = { 145: "'", 146: "'", 147: '"', 148: '"', 150: '-', 151: '-', 153: ' ' };
 const cp = n => (W1252[n] ?? (Number.isFinite(n) && n > 0 && n <= 0x10FFFF ? String.fromCodePoint(n) : ' '));
@@ -354,7 +356,28 @@ export function taglineWhy(tail, row, all = []) {
   if (nw) return `the tagline names "${nw}", which may mark another use`;
   const other = all.find(o => o.id !== row.id && (o.terms || []).some(x => termIn(x, t)));
   if (other) return `the tagline names another armed application (${other.id})`;
+  // Last and decisive: every word is plain praise or the application's own words (red team, Dec 4: a word list of
+  // bad words never closes; "Scrapped", "Vetoed", "Embargoed", "Reportedly" all read plainly to a person).
+  const bad = rowWordsOut(t, TAG_WORDS, row);
+  if (bad) return `the tagline says "${bad}", which is not one of the plain words a tagline may use`;
   return '';
+}
+/** Words a closing tagline may use, besides the application's own: praise and the words that join it. */
+const TAG_WORDS = new Set(('a an the for of in with and to people patients living first historic scientific milestone milestones '
+  + 'new chemical entity opening opens horizons innovation innovative psychiatric psychiatry dermatology dermatologic '
+  + 'community communities families care').split(' '));
+/** The application's own words: its drug names, indication phrases and their tokens. */
+function rowWords(row) {
+  const w = new Set();
+  for (const x of [...(row.terms || []), ...(row.aliases || []), ...(row.phrases || []), ...(row.need || []), ...(row.tok || [])])
+    for (const y of String(x).toLowerCase().match(/[a-z0-9]+/g) || []) w.add(y);
+  return w;
+}
+/** The first word of text that is neither in the allowed set nor one of the row's own words, or ''. */
+function rowWordsOut(text, allowed, row) {
+  const own = rowWords(row);
+  const words = String(text).toLowerCase().replace(/'s\b/g, '').match(/[a-z0-9]+/g) || [];
+  return words.find(x => !allowed.has(x) && !own.has(x)) || '';
 }
 
 /** The decision a headline names: its own kind, or an approval whose head parses before a tagline. */
@@ -444,7 +467,7 @@ export function check(item, armed, posted, nowMs) {
     if (tw) return { ok: false, why: tw };
     // the release itself must open by stating it, in a sentence that names the drug and the FDA's approval and nothing
     // that denies, delays or retracts it (sourcePrint's o)
-    if (!(plain(item.print) && item.print.o === 1)) return { ok: false, why: 'a headline with a tagline posts only when the release opens by stating the FDA approval of the drug' };
+    if (!(plain(item.print) && Array.isArray(item.print.o) && item.print.o.includes(r.id))) return { ok: false, why: 'a headline with a tagline posts only when the release opens by stating the FDA approval of the drug' };
   }
   if (isRetracted(armed.retract, r.id)) return { ok: false, why: 'withdrawn by hand' };
   // First seen while posting was stopped: never posted on its own when posting resumes (red team 4).
@@ -602,7 +625,6 @@ const RETRACTS = /\b(?:retract\w*|withdr[ae]w\w*|correct(?:s|ed|ion|ions|ing)|wr
 export const CORRECTS = RETRACTS;
 const CRL_WORDS = /\b(?:complete response|CRL|not approvable)\b/i;
 // Words that keep an opening sentence from standing as a plain statement of the approval (sourcePrint's o).
-const OPENING_HEDGE = /\b(?:not|no|never|if|unless|whether|potential\w*|would|could|may|might|should|pending|seek\w*|expect\w*|anticipat\w*|plan\w*|intend\w*|hope\w*|tentative\w*|conditional\w*|withdr\w*|revok\w*|suspend\w*|rescind\w*|previously|earlier|last year|ago|\w+n't|cannot)\b/i;
 const APPROVAL_WORDS = /\bFDA\b[^.;]*\bapprov(?:es|ed|al)\b(?!able)|\bapprov(?:es|ed|al)\b[^.;]*\bFDA\b/i;
 // A filing's own prose (Item 7.01 / 8.01, no press release exhibit) says many things in passing ("approved to correct
 // the underlying cause"), so only plain retraction phrases count there (red team 11).
@@ -610,7 +632,7 @@ const BODY_RETRACTS = /\b(?:retract\w*|disavow\w*|forg(?:ed|ery)|erratum|counter
 const TWIN_BREAK = /\b(?:disavow\w*|fraud\w*|forg\w*|errat\w*|phony|counterfeit\w*|debunk\w*|refut\w*|scam\w*|spoof\w*|hoax\w*|alert\w*|warn\w*|statements?|says?|said|claim\w*|reports?|reported|rumou?r\w*|den(?:y|ies|ied|ial)|no|never|\w+n't|cannot|error\w*|mistak\w*|wrong\w*|inaccura\w*|incorrect\w*|untrue|unauthori[sz]\w*|supersed\w*|mislead\w*|misstat\w*|invalid\w*|void\w*|impost\w*|fictitious|correction\w*|corrected|correcting|retraction\w*|replac\w*|updat\w*|clarif\w*|amend\w*|revis\w*|withdr[ae]w\w*|rescind\w*|disregard\w*|false|fake|premature\w*|not)\b/i;
 // Headlines compared as words only: case, punctuation and "U.S." do not matter (red team 13).
 const canon = x => norm(clean(x || '')).toLowerCase().replace(/\bu\.?\s?s\.?(?=\s|$)/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
-function isTwin(item, p) {
+function isTwin(item, p, row) {
   const ph = canon(typeof p.headline === 'string' ? p.headline : '');
   if (ph.length < 20) return false;
   const rest = x => { const l = canon(x), i = l.indexOf(ph); return i < 0 ? null : [l.slice(0, i).trim(), l.slice(i + ph.length)]; };
@@ -619,6 +641,14 @@ function isTwin(item, p) {
   const rt = rest(item.title);
   if (rt === null || rt[0] || RETRACTS.test(rt[1]) || BODY_RETRACTS.test(rt[1]) || TWIN_BREAK.test(rt[1])
       || (p.kind === 'crl' ? APPROVAL_WORDS : CRL_WORDS).test(rt[1])) return false;
+  // Words after it are the same release only when they read as a closing tagline of plain praise (red team, Dec 4:
+  // "... - Scrapped" or "... - Embargoed Copy" talks about the post).
+  // (A subheadline set as its own line, with no dash or colon, is judged by the lists above, as before.)
+  if (rt[1]) {
+    const nt = norm(item.title || ''), nh = norm(p.headline);
+    const tail = nt.toLowerCase().startsWith(nh.toLowerCase()) ? nt.slice(nh.length) : '';
+    if (/^\s*(?:-|:)/.test(tail) && (!row || rowWordsOut(tail, TAG_WORDS, row) || /[-:]/.test(tail.replace(/^\s*(?:-|:)/, '')))) return false;
+  }
   // The text through the dateline paragraph: no plain correction phrase (ordinary words like "not received prior
   // treatment" or a resubmission after a letter are allowed there).
   if (item.ctitle) { const l = canon(item.ctitle); if (!l.includes(ph) || BODY_RETRACTS.test(l.replace(ph, ' '))) return false; }
@@ -657,7 +687,7 @@ export function corrections(item, armed, pub) {
     // contradicting it: its headline holds the post's own headline, and nothing beside it, in the headline or in the
     // text above and at the dateline, says anything was wrong or states the other outcome. An amended filing is never
     // a twin (red teams 11 and 12).
-    if (!amended && isTwin(item, p)) return false;
+    if (!amended && isTwin(item, p, r)) return false;
     // Any other headline that quotes the post's headline is talking about the post ("Spurious Release: ...",
     // "... Was Never Issued"): it pauses, whatever its words (red team 13).
     const ph = canon(typeof p.headline === 'string' ? p.headline : '');
@@ -1022,18 +1052,51 @@ function outcomeSentence(r, kind, terms) {
   return '';
 }
 
+/** Words the opening sentence may use after "has approved", besides the drug's and indication's own words. */
+const OPEN_REST = new Set(('the a an for of in with and or to as its treatment adults adult adolescents adolescent pediatric '
+  + 'children patients aged people living acute chronic flares flare tablets tablet capsules capsule injection injectable '
+  + 'intravenous subcutaneous infusion oral solution use first line therapy monotherapy associated episodes manic mixed '
+  + 'who are have older years months weighing at least kg mg').split(' '));
+const OPEN_PREFIX = new Set('inc incorporated corp corporation ltd limited plc co company the nasdaq nyse'.split(' '));
+/** Anything in the opening paragraph that may undo, delay or doubt the approval it states. */
+const OPEN_PARA_BAD = /\b(?:not|no|never|none|neither|nor|revok\w*|rescind\w*|withdr\w*|suspend\w*|vacat\w*|revers\w*|overturn\w*|later|refus\w*|declin\w*|reject\w*|defer\w*|postpon\w*|delay\w*|deni\w*|deny\w*|halt\w*|paus\w*|error\w*|erroneous\w*|incorrect\w*|correct\w*|retract\w*|mistak\w*|false\w*|fake|hoax|satire|parody|if|unless|whether|pending|conditional\w*|tentative\w*|subject|contingent\w*|provisional\w*|interim|temporar\w*|previously|earlier|formerly|ago|dispute\w*|contest\w*|appeal\w*|lawsuit|court|sue\w*|reportedly|alleged\w*|rumou?r\w*|\w+n't|cannot)\b/i;
+/** Does the opening of the release state, in its plainest form, that the FDA approved this row's drug today?
+ *  "<company> today announced that the (U.S.) FDA has approved <the drug> for <its indication> ...", every word after
+ *  "has approved" one of a short list or the row's own, the drug named, no other armed drug named, and nothing in
+ *  that paragraph that may undo, delay or doubt it. The first sentence of the opening that names the drug decides. */
+export function openingStates(r, row, all = []) {
+  if (!r || !r.dl) return false;
+  for (const b of r.bl.slice(r.dl.i, r.dl.i + 2)) {
+    if (b.hidden) continue;
+    for (const x of sentences(b.text)) {
+      if (!(row.terms || []).some(t => termIn(t, x))) continue;
+      const t = norm(x).replace(/\s*\.\s*$/, '');
+      const m = t.match(/^(.*?)\b(?:today announced|announced today) that (?:the )?(?:U\.?\s?S\.?\s+)?FDA has approved (.+)$/);
+      if (!m || OPEN_PARA_BAD.test(norm(b.text)) || CRL_WORDS.test(b.text) || hiddenMarks(b.raw || '')) return false;
+      const lead = m[1].split(/\s-{1,2}\s|--/).pop();
+      const co = new Set(String(row.company || '').toLowerCase().match(/[a-z0-9]+/g) || []);
+      const lw = lead.match(/[A-Za-z0-9.]+/g) || [];
+      if (!lw.length || lw.some(w => { const k = w.toLowerCase().replace(/\./g, ''); return !(co.has(k) || OPEN_PREFIX.has(k) || /^[A-Z]{2,5}$/.test(w)); })) return false;
+      if (!(row.terms || []).some(x2 => termIn(x2, m[2]))) return false;
+      if (all.some(o => o.id !== row.id && (o.terms || []).some(x2 => !(row.terms || []).some(y => termIn(x2, y)) && termIn(x2, m[2])))) return false;
+      return !rowWordsOut(m[2].replace(/\b\d{1,3}\s*(?:kg|mg)\b/gi, ' '), OPEN_REST, row);
+    }
+  }
+  return false;
+}
+
 /** The print of a source for the right-after check, or null when the page does not read as the release. */
-export function sourcePrint(html, channel, title, companies = [], kind = 'approval', terms = [], finalUrl = '') {
+export function sourcePrint(html, channel, title, companies = [], kind = 'approval', terms = [], finalUrl = '', rows = []) {
   const r = readPage(html, channel, title, companies);
   if (!r.dl || (channel !== 'edgar' && !r.head)) return null;
   let u = '';
   try { u = finalUrl ? new URL(finalUrl).pathname : ''; } catch {}
   const a = outcomeSentence(r, kind, terms);
-  // o: the opening states the approval plainly, so a headline with a tagline may post (check, taglineSplit)
-  const o = kind === 'approval' && a && FDA_RE.test(a) && !CRL_WORDS.test(a) && !NEW_PENDING.test(a) && !RETRACTS.test(a)
-    && !BODY_RETRACTS.test(a) && !OPENING_HEDGE.test(a) ? 1 : 0;
+  // o: the rows whose approval the opening states plainly, so a headline with a tagline may post for that row only
+  // (check, taglineSplit; red team, Dec 4: one sponsor's opening never vouches for its other drug)
+  const o = kind === 'approval' ? rows.filter(x => openingStates(r, x, rows)).map(x => x.id) : [];
   const w = Object.entries(tally(r.vis, kind, terms)).map(([k, n]) => `${hash(k)}:${n}`).join(',');
-  return { d: r.dl.day, a: a ? key(a) : '', ...(o ? { o } : {}), s: [...new Set(r.vis.map(v => key(v.x)))].slice(0, 800).join(','), w, ...(u ? { u } : {}) };
+  return { d: r.dl.day, a: a ? key(a) : '', ...(o.length ? { o } : {}), s: [...new Set(r.vis.map(v => key(v.x)))].slice(0, 800).join(','), w, ...(u ? { u } : {}) };
 }
 
 /** What a re-read means for a post: {ok}; {ok, print} for a post with no print yet (taken now, compared later);
