@@ -4,7 +4,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { headlineKind, check, bound, reconcile, etWallToMs, etIso, parseFeed, sentence, timeOk, clean, norm,
-         exhibitHeadline, exhibitDate, pickRow, readControl, readState, isRetracted, pageDay, corrections, correctionHeadline, itemText, compareSource, sourcePrint, RECHECK_AT } from '../pdufa_site_src/api/_live_check.mjs';
+         exhibitHeadline, exhibitDate, pickRow, readControl, readState, isRetracted, pageDay, corrections, correctionHeadline, itemText, compareSource, sourcePrint, RECHECK_AT, sameNewsDay, newsDay, etDayStart } from '../pdufa_site_src/api/_live_check.mjs';
 import REAL from '../pdufa_site_src/api/_watch_armed.mjs';
 
 const NOW = Date.parse('2026-12-01T21:10:00Z');           // Dec 1, 2026, 4:10 PM ET
@@ -949,4 +949,74 @@ test('the right-after check, red team 20: screen-reader labels, responsive copie
   for (const x of ['Mineralys filed an amended registration statement.', 'Apnimed Files Amended Proxy Statement', 'Mineralys removed its paywall from the news release archive.',
     'Lorundrostat has not been approved in any jurisdiction for other uses.', 'It is not approved in children.'])
     assert.deepEqual(cmp(base, base.replace('<p>About', `<p>${x}</p><p>About`)), { ok: true }, x);
+});
+
+test('an SEC filing may carry a release from just before a weekend (David, Dec 4: "Add it"; red team 21)', () => {
+  // Dec 2026: Thu 10, Fri 11, Sat 12, Sun 13, Mon 14, Tue 15.
+  for (const x of ['2026-12-11', '2026-12-12']) assert.equal(newsDay('2026-12-14', x, 'edgar'), 'weekend', x);
+  for (const x of ['2026-12-13', '2026-12-14', '2026-12-15']) assert.equal(newsDay('2026-12-14', x, 'edgar'), 'same', x);
+  for (const x of ['2026-12-10', '2026-12-09', '2026-12-16', '2025-12-11', '', 'x', '2026-12-11T00:00', '2026-12-32'])
+    assert.equal(sameNewsDay('2026-12-14', x, 'edgar'), false, x);
+  // a holiday Monday (Fri release, Tue filing), a Sunday filing day, midweek two days apart, an impossible date
+  assert.equal(sameNewsDay('2026-12-15', '2026-12-11', 'edgar'), false);
+  assert.equal(sameNewsDay('2026-12-13', '2026-12-11', 'edgar'), false);
+  assert.equal(sameNewsDay('2026-12-10', '2026-12-08', 'edgar'), false);
+  assert.equal(sameNewsDay('2026-03-02', '2026-02-27', 'edgar'), true);
+  assert.equal(sameNewsDay('2026-03-02', '2026-02-30', 'edgar'), false, 'Feb 30 does not roll over to Mar 2');
+  // a sponsor feed item: one day apart only, never across the weekend
+  for (const x of ['2026-12-11', '2026-12-12']) assert.equal(sameNewsDay('2026-12-14', x, 'rss'), false, x);
+  assert.equal(newsDay('2026-12-14', '2026-12-13', 'rss'), 'same');
+  // DST: Fri Oct 30 to Mon Nov 2, 2026
+  assert.equal(newsDay('2026-11-02', '2026-10-30', 'edgar'), 'weekend');
+  assert.equal(etDayStart('2026-12-11'), Date.parse('2026-12-11T05:00:00Z'));
+
+  // Vanda's real row, the BYSANTI pattern: release Fri Dec 11, 8-K Mon Dec 14 7:00 AM ET with one release in it.
+  const r = REAL.rows.find(x => x.t === 'VNDA');
+  const title = 'Vanda Pharmaceuticals Announces FDA Approval of Quimilza (imsidolimab) for Generalized Pustular Psoriasis';
+  const mon = Date.parse('2026-12-14T12:00:00Z');
+  const A = { ...REAL, status: {}, retract: {} };
+  const it = (o, a = A) => check({ channel: 'edgar', form: '8-K', nex: 1, cik: r.cik, title, exDay: '2026-12-11', atMs: mon,
+                                   url: 'https://www.sec.gov/vnda', ...o }, a, {}, mon + 2 * 60000);
+  assert.deepEqual([it().ok, it().why, it().weekend], [true, '', true]);
+  assert.equal(it({ exDay: '2026-12-14' }).weekend, false);
+  assert.match(it({ exDay: '2026-12-10' }).why, /not the day it was published/);
+  assert.match(it({ form: '8-K/A' }).why, /amended filing/);
+  assert.match(it({ nex: 2 }).why, /more than one release/);
+  assert.match(it({ nex: undefined }).why, /more than one release/, 'a filing read before this rule is not taken');
+  // posting stopped Saturday and resumed: a person releases it; stopped the week before: it goes
+  assert.match(it({}, { ...A, stopAt: Date.parse('2026-12-12T15:00:00Z') }).why, /stopped after the release/);
+  assert.equal(it({}, { ...A, stopAt: Date.parse('2026-12-10T15:00:00Z') }).ok, true);
+  assert.match(it({}, { ...A, stopAt: Date.parse('2026-12-11T05:30:00Z') }).why, /stopped after the release/, 'stopped 12:30 AM ET Friday');
+  // the reviewed record already shows the decision: held
+  assert.match(it({}, { ...A, status: { [r.id]: { st: 'Decided' } } }).why, /already shows/);
+  // a feed item re-stamped Monday is held for its date
+  assert.match(check({ channel: 'rss', feed: 'https://ir.mineralys.com/rss', title: 'FDA Approves Lorundrostat for Hypertension',
+    atMs: Date.parse('2026-11-30T15:00:00Z'), url: 'https://ir.mineralys.com/b', fresh: true, exDay: '2026-11-27' }, ARMED, {},
+    Date.parse('2026-11-30T15:05:00Z')).why, /not the day it was published/);
+
+  // A correction the sponsor filed Friday night holds the Monday filing when looked for from the release's own day
+  // (as news-watch does for a weekend post), though not from one day back.
+  const fri9 = Date.parse('2026-12-12T02:00:00Z');
+  const corr = { channel: 'edgar', form: '8-K', cik: r.cik, title: 'Vanda Pharmaceuticals Corrects Earlier Press Release Regarding Quimilza',
+    ctitle: 'Vanda Pharmaceuticals Corrects Earlier Press Release Regarding Quimilza', exDay: '2026-12-11', url: 'https://www.sec.gov/corr',
+    atMs: fri9, key: 'edgar|corr', firstMs: fri9 + 60000, cbody: false };
+  const rec = { id: r.id, kind: 'approval', headline: title, status: 'posted',
+    source: { channel: 'edgar', url: 'https://www.sec.gov/vnda', published_at: etIso(mon) } };
+  assert.deepEqual(corrections(corr, A, { [r.id]: { ...rec, run_ms: Math.min(mon - 86400000, etDayStart('2026-12-11')) } }), [r.id]);
+  assert.deepEqual(corrections(corr, A, { [r.id]: { ...rec, run_ms: mon - 86400000 } }), [], 'one day back misses it');
+
+  // the re-read of a weekend filing: the Friday dateline stands, a move does not; a feed page never
+  const m = ARMED.rows[0];
+  const H = 'Mineralys Therapeutics Announces FDA Approval of Lorundrostat for Hypertension';
+  const ex = d => `<p>${H}</p><p>RADNOR, Pa., ${d}, 2026 (GLOBE NEWSWIRE) -- Mineralys Therapeutics today announced that the U.S. Food and Drug Administration (FDA) has approved lorundrostat for adults with hypertension.</p><p>About Mineralys</p>`;
+  const cos = [m.company];
+  const mrec = { id: m.id, kind: 'approval', headline: H, status: 'posted',
+    source: { channel: 'edgar', url: 'https://www.sec.gov/m', published_at: '2026-11-30T07:00:00-05:00' } };
+  const first = compareSource(ex('Nov. 27'), mrec, m, cos);
+  assert.equal(first.ok, true, JSON.stringify(first));
+  const mrec2 = { ...mrec, source_print: first.print };
+  assert.deepEqual(compareSource(ex('Nov. 27'), mrec2, m, cos), { ok: true });
+  assert.equal(compareSource(ex('Nov. 26'), mrec2, m, cos).why, 'the source is now dated 2026-11-26');
+  assert.equal(compareSource(ex('Nov. 26'), mrec, m, cos).why, 'the source is now dated 2026-11-26');
+  assert.equal(compareSource(ex('Nov. 27'), { ...mrec, source: { ...mrec.source, channel: 'rss' } }, m, cos).why, 'the source is now dated 2026-11-27');
 });
