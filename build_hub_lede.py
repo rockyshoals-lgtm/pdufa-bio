@@ -386,8 +386,12 @@ def hub_snippets(rel, rows, counts):
     db = counts.get("crl_db")
     if rel == "calendar":
         # Keyword-first: "FDA Calendar 2026" is the phrase /calendar ranks on (see the note above), so it stays first.
-        return (f"FDA Calendar 2026: {len(rows)} PDUFA Dates, Approvals and CRLs | pdufa.bio",
-                "2026 PDUFA dates by month, from company filings, press releases and FDA notices, with drug, "
+        # 2026-12-04: the year is the grid's own, read from its rows, so the title cannot keep saying 2026 once the
+        # calendar shows 2027 months (it was a literal). A grid spanning two years names both.
+        yrs = sorted({r["date"][0] for r in rows if r["date"]}) or [_eastern_today().year]
+        label = str(yrs[0]) if len(yrs) == 1 else f"{yrs[0]}-{yrs[-1]}"
+        return (f"FDA Calendar {label}: {len(rows)} PDUFA Dates, Approvals and CRLs | pdufa.bio",
+                f"{label} PDUFA dates by month, from company filings, press releases and FDA notices, with drug, "
                 "company and indication. Decided dates show the approval or CRL.")
     if rel == "decisions":
         d = f"FDA decisions by date: {ap} approvals and {crl} Complete Response Letters"
