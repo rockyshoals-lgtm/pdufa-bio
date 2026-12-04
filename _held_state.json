@@ -1,6 +1,6 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 66,
+ "consecutive_held_runs": 67,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
   {
@@ -96,17 +96,17 @@
   },
   {
    "source": "drug_pages",
-   "row_id": "drug:phenylephrine-hydrochloride",
-   "key": "phenylephrine-hydrochloride|openfda:20261116",
-   "text": "/drug/phenylephrine-hydrochloride openfda:20261116 AP 20261116 (ORIG-1, class TYPE 5)",
-   "first_seen": "2026-11-27T06:08:08Z"
-  },
-  {
-   "source": "drug_pages",
    "row_id": "drug:cabotegravir",
    "key": "cabotegravir|openfda:20261116",
    "text": "/drug/cabotegravir openfda:20261116 AP 20261116 (SUPPL-12, class EFFICACY)",
    "first_seen": "2026-11-27T08:26:54Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:phenylephrine-hydrochloride",
+   "key": "phenylephrine-hydrochloride|openfda:20261116",
+   "text": "/drug/phenylephrine-hydrochloride openfda:20261116 AP 20261116 (ORIG-1, class TYPE 5)",
+   "first_seen": "2026-11-27T06:08:08Z"
   },
   {
    "source": "edgar_8k",

@@ -1,6 +1,6 @@
 {
  "count": 1337,
- "fetched": "2026-12-03T01:33:52Z",
+ "fetched": "2026-12-04T05:24:49Z",
  "rows": [
   {
    "advisory_committee": "Cardiovascular",
@@ -9346,8 +9346,8 @@
    "supplement_number": "S070",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "TactiCath\u0099 Contact Force Ablation Catheter, Sensor Enabled\u0099"
   },
   {
@@ -13516,8 +13516,8 @@
    "supplement_number": "S002",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "Covera\u0099 Vascular Covered Stent"
   },
   {
@@ -13896,8 +13896,8 @@
    "supplement_number": "S015",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDT",
+   "ticker_match": "alias",
    "trade_name": "Pipeline Flex Embolization Device"
   },
   {
@@ -14504,8 +14504,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BDX",
+   "ticker_match": "alias",
    "trade_name": "Covera\u0099 Vascular Covered Stent"
   },
   {
