@@ -19423,8 +19423,8 @@
    "supplement_number": "S007",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "COBAS EGFR MUTATION TEST V2"
   },
   {
@@ -22729,8 +22729,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "COBAS EGFR MUTATION TEST"
   },
   {
@@ -23450,8 +23450,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QGEN",
+   "ticker_match": "alias",
    "trade_name": "THERASCREEN KRAS RGQ PCR KIT"
   },
   {
