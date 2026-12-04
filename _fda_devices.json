@@ -13305,8 +13305,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": "AHKSY",
-   "ticker_match": "alias",
+   "ticker": null,
+   "ticker_match": null,
    "trade_name": "TherOx Downstream System"
   },
   {

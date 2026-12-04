@@ -544,19 +544,13 @@
   },
   "Cardinalhealth": {
    "ticker": "CAH",
-   "source": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P190007",
-   "note": "FDA's PMA record P190007 names the applicant Cardinalhealth for the Cardinal Health Multifunctional Defibrillation Electrode; CAH is Cardinal Health, Inc. Read 2026-12-04."
-  },
-  "Zoll Circulation, Inc.": {
-   "ticker": "AHKSY",
-   "source": "https://www.sec.gov/Archives/edgar/data/0000887568/000119312511321014/d221219dex211.htm",
-   "note": "ZOLL Medical's Exhibit 21.1 to its FY2011 10-K lists ZOLL Circulation, Inc.; Asahi Kasei completed its ZOLL acquisition on April 26, 2012 (see the ZOLL Medical Corporation entry). Read 2026-12-04.",
-   "owned_from": "2012-04-26"
+   "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190007A.pdf",
+   "note": "FDA's approval order of August 7, 2020 for P190007 is addressed to Cardinal Health, 777 West Street, Mansfield, MA; CAH is Cardinal Health, Inc. Read 2026-12-04."
   },
   "LabCorp Drug Development": {
    "ticker": "LH",
    "source": "https://ir.labcorp.com/node/36111",
-   "note": "Labcorp's release of April 29, 2024, after the June 30, 2023 Fortrea spin-off, announces FDA approval of its nAbCyte Anti-AAVRh74var HB-FE Assay (HDE H230005). Read 2026-12-04."
+   "note": "Labcorp's release of April 29, 2024, after the June 30, 2023 Fortrea spin-off, says the FDA approved its nAbCyte Anti-AAVRh74var HB-FE Assay, the device in HDE H230005 (decision 2024-04-25). Read 2026-12-04."
   }
  }
 }
