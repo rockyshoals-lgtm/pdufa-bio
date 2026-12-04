@@ -351,6 +351,26 @@ export function shortCompany(name) {
 
 function etDay(ms) { return etIso(ms).slice(0, 10); }
 
+/** May a source published on filedDay carry a dateline of exDay ('YYYY-MM-DD', Eastern)? 'same' when the same day or
+ *  one day apart. 'weekend' when an SEC filing made on a Monday carries a release dated the Friday, Saturday or Sunday
+ *  before it (every day between them a Saturday or a Sunday). Vanda's BYSANTI (goal date Sat Feb 21, 2026): release
+ *  Fri Feb 20 5:59 PM ET, 8-K Mon Feb 23 7:00 AM ET with that release. David, 2026-12-04: "Add it". A sponsor feed
+ *  item never: there a later time on an older page is a re-stamp. Else ''. */
+export function newsDay(filedDay, exDay, channel) {
+  const day = x => { const s = String(x); if (!/^\d{4}-\d{2}-\d{2}$/.test(s)) return NaN;
+    const t = Date.parse(s + 'T12:00:00Z'); return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === s ? t : NaN; };
+  const fd = day(filedDay), xd = day(exDay);
+  if (!Number.isFinite(fd) || !Number.isFinite(xd)) return '';
+  if (Math.abs(fd - xd) <= DAY) return 'same';
+  if (channel !== 'edgar' || new Date(fd).getUTCDay() !== 1 || xd > fd || fd - xd > 3 * DAY) return '';
+  for (let t = xd + DAY; t < fd; t += DAY) { const w = new Date(t).getUTCDay(); if (w !== 0 && w !== 6) return ''; }
+  return 'weekend';
+}
+export const sameNewsDay = (filedDay, exDay, channel) => !!newsDay(filedDay, exDay, channel);
+
+/** UTC ms of 00:00 Eastern on 'YYYY-MM-DD', or NaN. */
+export function etDayStart(day) { return etWallToMs(String(day) + ' 00:00'); }
+
 /** Full check of one item. item: {channel: 'edgar'|'rss', title, url, atMs, cik?, form?, exDay?, feed?}
  *  armed: the _watch_armed module (with the owner's live:control applied). Returns {ok, row, kind, term, why}. */
 export function check(item, armed, posted, nowMs) {
@@ -378,11 +398,21 @@ export function check(item, armed, posted, nowMs) {
   // A feed item is new only if it was not in the feed when the watch first read it, so an old release whose date
   // the feed re-stamps never posts (red team 4).
   if (item.channel === 'rss' && item.fresh !== true) return { ok: false, why: 'the feed item was already in the feed when the watch first read it' };
+  let nd = '';
   if (item.channel === 'edgar' || item.channel === 'rss') {
     if (!item.exDay) return { ok: false, why: item.channel === 'edgar' ? 'the exhibit carries no dateline' : 'the release page carries no dateline' };
-    const fd = Number.isFinite(item.atMs) ? Date.parse(etDay(item.atMs) + 'T12:00:00Z') : NaN;
-    const xd = Date.parse(item.exDay + 'T12:00:00Z');
-    if (!Number.isFinite(fd) || !Number.isFinite(xd) || Math.abs(fd - xd) > DAY) return { ok: false, why: `the source is dated ${item.exDay}, not the day it was published` };
+    nd = Number.isFinite(item.atMs) ? newsDay(etDay(item.atMs), item.exDay, item.channel) : '';
+    if (!nd) return { ok: false, why: `the source is dated ${item.exDay}, not the day it was published` };
+    // A Monday filing of a release from before the weekend (red team 21): never an amended filing (an /A of that
+    // release says the first version was wrong or held), never a filing with more than one release in it (only the
+    // first is read), and never when posting was stopped at any time since the release's own day.
+    if (nd === 'weekend') {
+      if (/\/A$/i.test(String(item.form || ''))) return { ok: false, why: 'an amended filing of a release from before the weekend' };
+      if (Number(item.nex) !== 1) return { ok: false, why: 'a filing from after the weekend that holds more than one release' };
+      const from = etDayStart(item.exDay);
+      if (stopAt > 0 && !(Number.isFinite(from) && stopAt < from))
+        return { ok: false, why: 'posting was stopped after the release\'s own day; a person must release it' };
+    }
   }
   if (item.channel === 'rss' && !onFeedSite(item))
     return { ok: false, why: 'the feed item links off the sponsor\'s own site' };
@@ -395,7 +425,7 @@ export function check(item, armed, posted, nowMs) {
   if (posted && Object.values(posted).some(x => x && (x.source || {}).url === item.url)) return { ok: false, why: 'this source is already posted' };
   const tw = timeOk(item.atMs, nowMs, r.d);
   if (tw) return { ok: false, why: tw };
-  return { ok: true, row: r, kind: k.kind, term: p.term, why: '' };
+  return { ok: true, row: r, kind: k.kind, term: p.term, why: '', weekend: nd === 'weekend' };
 }
 
 // ---------- the store (live:state, live:control) ----------
@@ -967,8 +997,7 @@ export function compareSource(html, rec, row, companies = [], finalUrl = '') {
   if (ch === 'edgar' ? canon(r.head) !== canon(rec.headline || '') : !r.head)
     return { ok: false, why: ch === 'edgar' ? 'the exhibit headline has changed' : 'the page no longer shows the headline above its dateline' };
   const srcDay = String((rec.source || {}).published_at || '').slice(0, 10);
-  const da = Date.parse(r.dl.day + 'T12:00:00Z'), db = Date.parse(srcDay + 'T12:00:00Z');
-  if (!Number.isFinite(da) || !Number.isFinite(db) || Math.abs(da - db) > DAY || (was && was.d && was.d !== r.dl.day))
+  if (!sameNewsDay(srcDay, r.dl.day, ch) || (was && was.d && was.d !== r.dl.day))
     return { ok: false, why: `the source is now dated ${r.dl.day}` };
   if (!was) return { ok: true, print: sourcePrint(html, ch, rec.headline || '', companies, rec.kind, terms, finalUrl) };
   const nowVis = new Set(r.vis.map(v => key(v.x)));
