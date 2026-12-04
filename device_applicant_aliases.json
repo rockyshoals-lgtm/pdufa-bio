@@ -525,6 +525,38 @@
    "source": "https://www.sec.gov/Archives/edgar/data/1800/000162828025007110/subsidiariesofabbottlabora.htm",
    "note": "Abbott's subsidiaries list as of January 31, 2025 (10-K Exhibit 21) includes St. Jude Medical, LLC. Abbott completed its acquisition of St. Jude Medical on Jan 4, 2017 (as in the ABBOTT MEDICAL alias); earlier decisions get no ticker. Read 2026-12-04.",
    "owned_from": "2017-01-04"
+  },
+  "Owlet Babycare, Inc.": {
+   "ticker": "OWLT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1816708/000162828024010048/ex-211owletincsubsidiaries2.htm",
+   "note": "Owlet, Inc.'s Exhibit 21.1 to its FY2023 10-K lists Owlet Baby Care, Inc. (Delaware) as its subsidiary. Read 2026-12-04."
+  },
+  "Opko Diagnostics, LLC": {
+   "ticker": "OPK",
+   "source": "https://www.sec.gov/Archives/edgar/data/944809/000094480919000017/opk-1231201810kex21.htm",
+   "note": "OPKO Health's Exhibit 21 to its FY2018 10-K lists OPKO Diagnostics, LLC (Delaware). Read 2026-12-04."
+  },
+  "Alere Scarborough, Inc.": {
+   "ticker": "ABT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1800/000104746919000624/a2237733zex-21.htm",
+   "note": "Abbott's Exhibit 21 (as of January 31, 2019) lists Alere Scarborough, Inc.; Abbott's release of Oct. 4, 2017 says the Alere acquisition closed on Oct. 3, 2017. Read 2026-12-04.",
+   "owned_from": "2017-10-03"
+  },
+  "Cardinalhealth": {
+   "ticker": "CAH",
+   "source": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P190007",
+   "note": "FDA's PMA record P190007 names the applicant Cardinalhealth for the Cardinal Health Multifunctional Defibrillation Electrode; CAH is Cardinal Health, Inc. Read 2026-12-04."
+  },
+  "Zoll Circulation, Inc.": {
+   "ticker": "AHKSY",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000887568/000119312511321014/d221219dex211.htm",
+   "note": "ZOLL Medical's Exhibit 21.1 to its FY2011 10-K lists ZOLL Circulation, Inc.; Asahi Kasei completed its ZOLL acquisition on April 26, 2012 (see the ZOLL Medical Corporation entry). Read 2026-12-04.",
+   "owned_from": "2012-04-26"
+  },
+  "LabCorp Drug Development": {
+   "ticker": "LH",
+   "source": "https://ir.labcorp.com/node/36111",
+   "note": "Labcorp's release of April 29, 2024, after the June 30, 2023 Fortrea spin-off, announces FDA approval of its nAbCyte Anti-AAVRh74var HB-FE Assay (HDE H230005). Read 2026-12-04."
   }
  }
 }
