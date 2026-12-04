@@ -4732,8 +4732,8 @@
    "id": "DEN230092",
    "pathway": "De Novo",
    "product_code": "SBT",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DSRNY",
+   "ticker_match": "alias",
    "trade_name": "Simplexa C. auris Direct, Simplexa C. auris Positive Control Pack, Simplexa C. auris Sample Prep Kit (MOL3950, MOL3960, MOL5390)"
   },
   {

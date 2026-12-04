@@ -551,6 +551,11 @@
    "ticker": "LH",
    "source": "https://ir.labcorp.com/node/36111",
    "note": "Labcorp's release of April 29, 2024, after the June 30, 2023 Fortrea spin-off, says the FDA approved its nAbCyte Anti-AAVRh74var HB-FE Assay, the device in HDE H230005 (decision 2024-04-25). Read 2026-12-04."
+  },
+  "Diasorin Molecular, LLC": {
+   "ticker": "DSRNY",
+   "source": "https://us.diasorin.com/sites/default/files/annual-interim-reports/2024%20Annual%20Report_eng.pdf",
+   "note": "DiaSorin S.p.A.'s 2024 Annual Report lists Diasorin Molecular LLC in the group structure (section 1.1.4). DSRNY is DiaSorin SpA/ADR in sec_company_tickers.json, as for the DiaSorin, Inc. entry. Read 2026-12-04."
   }
  }
 }
