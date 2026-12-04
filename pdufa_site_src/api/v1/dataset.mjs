@@ -48580,5 +48580,44 @@ export default [
    "review": "Moleculin Biotech reported this readout on 2026-12-03: “Moleculin Reports Complete Remissions of 38% (n=8) FLT3-Mutated AML Subjects After a Single Cycle in Pivotal MIRACLE Trial” (press release).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414737/0/en/moleculin-reports-complete-remissions-of-38-n-8-flt3-mutated-aml-subjects-after-a-single-cycle-in-pivotal-miracle-trial.html"
   }
+ },
+ {
+  "id": "readout_ints_2026-12-10",
+  "t": "INTS",
+  "company": "Intensity Therapeutics, Inc.",
+  "d": "2026-12-10",
+  "dp": "day",
+  "name": "INT230-6, INVINCIBLE-4-SAKK 66/22 Efficacy and safety, first 14 patients (SABCS 2026…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/intensity-therapeutics-invincible-4-study-data-accepted-for-a-reception-session-poster-presentation-at-the-san-antonio-breast-cancer-symposium-sabcs-302956219.html",
+  "ua": "2026-12-04T09:47:58Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Early-stage triple negative breast cancer",
+   "market_cap_usd": null,
+   "program": "INT230-6",
+   "trial": "INVINCIBLE-4-SAKK 66/22",
+   "guided_precision": "day",
+   "guided_window": "2026-12-10",
+   "guided_label": "Thursday, December 10, 2026, 5:00 PM - 6:30 PM CST (=…",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-03",
+   "guidance_text": "Intratumoral Injections of INT230-6 Prior to Neoadjuvant Therapy in Early-Stage Triple Negative Breast Cancer",
+   "source_url": "https://www.prnewswire.com/news-releases/intensity-therapeutics-invincible-4-study-data-accepted-for-a-reception-session-poster-presentation-at-the-san-antonio-breast-cancer-symposium-sabcs-302956219.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Efficacy and safety, first 14 patients (SABCS 2026 poster PA-10-05)",
+   "date_quote": "Thursday, December 10, 2026",
+   "red_team": "2026-12-04: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Dec 3, 2026 PRNewswire release (dateline SHELTON, Conn., Dec. 3, 2026): confirmed Thursday, December 10, 2026, Time: 5:00 PM - 6:30 PM CST, Abstract ID 2165, Poster ID PA-10-05, Reception Poster Discussion Presentation, INVINCIBLE-4-SAKK 66/22, NCT06358573, and a title reporting…",
+   "nct_stated": "NCT06358573",
+   "date_history": [
+    {
+     "date": "2026-12-10",
+     "note": "created 2026-12-04 from the company's own statement (press release 2026-12-03)"
+    }
+   ]
+  }
  }
 ];
