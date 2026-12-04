@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "cebfc838544f84c600c12a988dde97c9b9185ab1",
- "last_time_et": "2026-12-04 00:05 ET",
- "versions": 586,
+ "last_commit": "80a419433f6919bb8d39a521b77969d2564984b9",
+ "last_time_et": "2026-12-04 00:37 ET",
+ "versions": 587,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -41145,6 +41145,30 @@
    "name": "Annamycin (naxtarubicin), MIRACLE Part A Preliminary blinded FLT3 subgroup data",
    "st_was": "",
    "st_now": "Reported"
+  },
+  {
+   "sha": "80a419433f6919bb8d39a521b77969d2564984b9",
+   "ts": "2026-12-04 00:37 ET",
+   "id": "conf_aes_2026-12-04",
+   "field": "st",
+   "old": "Scheduled",
+   "new": "In progress",
+   "t": "AES",
+   "name": "American Epilepsy Society Annual Meeting",
+   "st_was": "Scheduled",
+   "st_now": "In progress"
+  },
+  {
+   "sha": "80a419433f6919bb8d39a521b77969d2564984b9",
+   "ts": "2026-12-04 00:37 ET",
+   "id": "conf_esmo asia_2026-12-04",
+   "field": "st",
+   "old": "Scheduled",
+   "new": "In progress",
+   "t": "ESMO Asia",
+   "name": "ESMO Asia Congress",
+   "st_was": "Scheduled",
+   "st_now": "In progress"
   }
  ]
 }
