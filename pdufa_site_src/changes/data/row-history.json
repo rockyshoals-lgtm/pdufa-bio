@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "80a419433f6919bb8d39a521b77969d2564984b9",
- "last_time_et": "2026-12-04 00:37 ET",
- "versions": 587,
+ "last_commit": "008241d7076da34b49048bd3e49e46461f6095cb",
+ "last_time_et": "2026-12-04 05:11 ET",
+ "versions": 589,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -41169,6 +41169,18 @@
    "name": "ESMO Asia Congress",
    "st_was": "Scheduled",
    "st_now": "In progress"
+  },
+  {
+   "sha": "cdb91ea9a7ce475791d568e4636e7179e65a0776",
+   "ts": "2026-12-04 04:52 ET",
+   "id": "readout_ints_2026-12-10",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "INTS",
+   "name": "INT230-6, INVINCIBLE-4-SAKK 66/22 Efficacy and safety, first 14 patients (SABCS 2026…",
+   "st_was": "",
+   "st_now": "Guided"
   }
  ]
 }

@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 587,
-"last_sha": "80a419433f6919bb8d39a521b77969d2564984b9",
-"last_ts": "2026-12-04 00:37 ET",
+"versions": 589,
+"last_sha": "008241d7076da34b49048bd3e49e46461f6095cb",
+"last_ts": "2026-12-04 05:11 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -41154,6 +41154,18 @@
 "name": "ESMO Asia Congress",
 "st_was": "Scheduled",
 "st_now": "In progress"
+},
+{
+"sha": "cdb91ea9a7ce475791d568e4636e7179e65a0776",
+"ts": "2026-12-04 04:52 ET",
+"id": "readout_ints_2026-12-10",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "INTS",
+"name": "INT230-6, INVINCIBLE-4-SAKK 66/22 Efficacy and safety, first 14 patients (SABCS 2026…",
+"st_was": "",
+"st_now": "Guided"
 }
 ]
 }

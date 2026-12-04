@@ -122,6 +122,7 @@
     "2026-12-12"
    ],
    "channels": [
+    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
