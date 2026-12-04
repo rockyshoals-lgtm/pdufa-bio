@@ -1107,4 +1107,18 @@ test('one closing tagline after an approval posts only when the release opens by
   const later = t => ({ channel: 'edgar', cik: v.cik, form: '8-K', title: t, ctitle: t + ' ' + OPEN, url: 'https://www.sec.gov/z', atMs: Date.parse('2026-12-14T13:30:00Z'), firstMs: Date.parse('2026-12-14T13:31:00Z') });
   for (const tg of [' - Scrapped', ' - Embargoed Copy', ': Bid Fails', ' - A Work of Fiction']) assert.deepEqual(corrections(later(PH + tg), armed, vpub), [v.id], tg);
   assert.deepEqual(corrections(later(PH + ' - A Milestone for GPP'), armed, vpub), [], 'its own 8-K with a plain tagline is the same release');
+  // red team, Dec 4 (round 2): the dateline paragraph itself decides, read whole and seen whole
+  const D = 'Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) today announced that the U.S. Food and Drug Administration (FDA) has approved QUIMILZA&trade; (imsidolimab) for the treatment of generalized pustular psoriasis (GPP) in adults.';
+  for (const o of [P + 'Vanda issued the release below in error. It should be disregarded.</p><p>' + D,
+    P + 'Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) today announced that the FDA has <del>approved</del> not approved QUIMILZA (imsidolimab) for GPP.</p><p>' + D,
+    P + D + ' The approval was subsequently annulled.', P + D + ' This release was issued prematurely; please disregard it.',
+    'THIS IS A DRILL. ' + P + D, 'DRAFT FOR USE UPON APPROVAL: ' + P + D,
+    P + 'SPOOF today announced that the FDA has approved QUIMILZA (imsidolimab) for GPP.',
+    P + 'Acme Corp. (Nasdaq: ACME) today announced that the FDA has approved QUIMILZA (imsidolimab) for GPP.',
+    P + 'Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) today announced that the FDA has <img src=x.png alt="NOT"> approved QUIMILZA (imsidolimab) for GPP.'])
+    for (const ch of ['rss', 'edgar']) assert.equal(run(H + ' - A Milestone for GPP', o, ch).ok, false, ch + ' ' + o.slice(0, 120));
+  for (const tg of [' Revoked', ' Vacated', ' (Scrapped)', ' | Revoked', ', Then Revoked', ' Is Vacated by Court', ' Suspended', ' Overturned'])
+    assert.deepEqual(corrections(later(PH + tg), armed, vpub), [v.id], tg);
+  const upub = { [v.id]: { ...vpub[v.id], headline: PH.replace('FDA', 'U.S. FDA') } };
+  assert.deepEqual(corrections(later(PH + ' - Scrapped'), armed, upub), [v.id], 'a posted headline that reads the same in other letters');
 });

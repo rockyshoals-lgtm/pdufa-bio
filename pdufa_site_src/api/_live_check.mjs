@@ -641,13 +641,14 @@ function isTwin(item, p, row) {
   const rt = rest(item.title);
   if (rt === null || rt[0] || RETRACTS.test(rt[1]) || BODY_RETRACTS.test(rt[1]) || TWIN_BREAK.test(rt[1])
       || (p.kind === 'crl' ? APPROVAL_WORDS : CRL_WORDS).test(rt[1])) return false;
-  // Words after it are the same release only when they read as a closing tagline of plain praise (red team, Dec 4:
-  // "... - Scrapped" or "... - Embargoed Copy" talks about the post).
-  // (A subheadline set as its own line, with no dash or colon, is judged by the lists above, as before.)
+  // Words after it are the same release only when they read as plain praise (red team, Dec 4: "... - Scrapped",
+  // "... (Revoked)", "... | Vacated" talk about the post). A title set with a separator anywhere after the posted
+  // headline's words is a tagline and must use the tagline's words; a subheadline set as its own line (an 8-K
+  // exhibit joins the lines above its dateline) must not undo the approval.
   if (rt[1]) {
-    const nt = norm(item.title || ''), nh = norm(p.headline);
-    const tail = nt.toLowerCase().startsWith(nh.toLowerCase()) ? nt.slice(nh.length) : '';
-    if (/^\s*(?:-|:)/.test(tail) && (!row || rowWordsOut(tail, TAG_WORDS, row) || /[-:]/.test(tail.replace(/^\s*(?:-|:)/, '')))) return false;
+    if (/\b(?:revok\w*|vacat\w*|suspend\w*|overturn\w*|scrap\w*|annul\w*|nullif\w*|undone|undo\w*|stay(?:ed|s)?|set aside|reject\w*|refus\w*|declin\w*|cancel\w*|halt\w*|paus\w*|delay\w*|postpon\w*|withheld|withhold\w*|terminat\w*|abandon\w*|block\w*|veto\w*|fail\w*|embargo\w*|fiction\w*|prank\w*|joke\w*|satir\w*|parod\w*|disput\w*|contest\w*|appeal\w*|sue\w*|lawsuit|court|judge|letter)\b/i.test(rt[1])) return false;
+    const seps = x => (norm(x || '').match(/\s-+\s|\s-+$|[:|()\[\]]/g) || []).length;
+    if (seps(item.title) > seps(p.headline) && (!row || rowWordsOut(rt[1], TAG_WORDS, row))) return false;
   }
   // The text through the dateline paragraph: no plain correction phrase (ordinary words like "not received prior
   // treatment" or a resubmission after a letter are allowed there).
@@ -1060,29 +1061,47 @@ const OPEN_REST = new Set(('the a an for of in with and or to as its treatment a
 const OPEN_PREFIX = new Set('inc incorporated corp corporation ltd limited plc co company the nasdaq nyse'.split(' '));
 /** Anything in the opening paragraph that may undo, delay or doubt the approval it states. */
 const OPEN_PARA_BAD = /\b(?:not|no|never|none|neither|nor|revok\w*|rescind\w*|withdr\w*|suspend\w*|vacat\w*|revers\w*|overturn\w*|later|refus\w*|declin\w*|reject\w*|defer\w*|postpon\w*|delay\w*|deni\w*|deny\w*|halt\w*|paus\w*|error\w*|erroneous\w*|incorrect\w*|correct\w*|retract\w*|mistak\w*|false\w*|fake|hoax|satire|parody|if|unless|whether|pending|conditional\w*|tentative\w*|subject|contingent\w*|provisional\w*|interim|temporar\w*|previously|earlier|formerly|ago|dispute\w*|contest\w*|appeal\w*|lawsuit|court|sue\w*|reportedly|alleged\w*|rumou?r\w*|\w+n't|cannot)\b/i;
-/** Does the opening of the release state, in its plainest form, that the FDA approved this row's drug today?
- *  "<company> today announced that the (U.S.) FDA has approved <the drug> for <its indication> ...", every word after
- *  "has approved" one of a short list or the row's own, the drug named, no other armed drug named, and nothing in
- *  that paragraph that may undo, delay or doubt it. The first sentence of the opening that names the drug decides. */
+/** Words another sentence of the dateline paragraph may use, besides the row's own: a plain description of the drug. */
+const OPEN_EXTRA = new Set(('is the a an first only new chemical entity receptor antibody monoclonal treatment therapy for of in '
+  + 'with and to people patients living il').split(' '));
+const OPEN_PLACE_BAD = /\b(?:draft|drill|test\w*|embargo\w*|example|sample|mock|hypothetical|fake|spoof|template|placeholder|preview|simulat\w*|training|upon|if|when|until)\b/i;
+const WIRE = /^(?:PRNewswire|PR Newswire|GLOBE NEWSWIRE|Globe Newswire|BUSINESS WIRE|Business Wire|ACCESSWIRE|ACCESS Newswire)$/;
+/** Does the release open, in its plainest form, by stating that the FDA approved this row's drug today? The dateline
+ *  paragraph itself, read whole and seen whole: "<PLACE>, <Mon. D, YYYY> /<wire>/ -- <the sponsor's name> (<exchange>:
+ *  <its ticker>) today announced that the (U.S.) FDA has approved <this drug> for <its indication>.", every word after
+ *  "has approved" on a short list or the row's own, no other armed drug, and any later sentence of that paragraph a
+ *  plain description of the drug (red team, Dec 4: a list of bad words never closes, so this is a list of good ones). */
 export function openingStates(r, row, all = []) {
   if (!r || !r.dl) return false;
-  for (const b of r.bl.slice(r.dl.i, r.dl.i + 2)) {
-    if (b.hidden) continue;
-    for (const x of sentences(b.text)) {
-      if (!(row.terms || []).some(t => termIn(t, x))) continue;
-      const t = norm(x).replace(/\s*\.\s*$/, '');
-      const m = t.match(/^(.*?)\b(?:today announced|announced today) that (?:the )?(?:U\.?\s?S\.?\s+)?FDA has approved (.+)$/);
-      if (!m || OPEN_PARA_BAD.test(norm(b.text)) || CRL_WORDS.test(b.text) || hiddenMarks(b.raw || '')) return false;
-      const lead = m[1].split(/\s-{1,2}\s|--/).pop();
-      const co = new Set(String(row.company || '').toLowerCase().match(/[a-z0-9]+/g) || []);
-      const lw = lead.match(/[A-Za-z0-9.]+/g) || [];
-      if (!lw.length || lw.some(w => { const k = w.toLowerCase().replace(/\./g, ''); return !(co.has(k) || OPEN_PREFIX.has(k) || /^[A-Z]{2,5}$/.test(w)); })) return false;
-      if (!(row.terms || []).some(x2 => termIn(x2, m[2]))) return false;
-      if (all.some(o => o.id !== row.id && (o.terms || []).some(x2 => !(row.terms || []).some(y => termIn(x2, y)) && termIn(x2, m[2])))) return false;
-      return !rowWordsOut(m[2].replace(/\b\d{1,3}\s*(?:kg|mg)\b/gi, ' '), OPEN_REST, row);
-    }
+  const b = r.bl[r.dl.i];
+  if (!b || b.hidden || b.furn) return false;
+  const raw = String(b.raw || '');
+  if (HIDDEN.test(raw) || /<\s*(?:img|svg|input|object|iframe|embed|picture|canvas|video)\b/i.test(raw) || hiddenMarks(raw)) return false;
+  const t = norm(b.text).replace(/\s+/g, ' ').trim();
+  const m = t.match(/^(.+?)\s+(?:--|-)\s+(.+?)\s+(?:today announced|announced today) that (?:the )?(?:U\.?\s?S\.?\s+)?FDA has approved (.+?)\.(?:\s+(.*))?$/);
+  if (!m) return false;
+  // the dateline: a place of up to three plain words, the date, and a newswire's name
+  const dm = m[1].match(/^([A-Z][A-Za-z.']*(?:\s+[A-Z][A-Za-z.']*){0,2}(?:,\s*[A-Z][A-Za-z.']*(?:\s+[A-Z][A-Za-z.']*){0,2})?),\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2},\s+\d{4}\s*(?:\/\s*([A-Za-z ]+?)\s*\/|\(\s*([A-Za-z ]+?)\s*\))?$/);
+  if (!dm || OPEN_PLACE_BAD.test(dm[1]) || ((dm[2] || dm[3]) && !WIRE.test((dm[2] || dm[3]).trim()))) return false;
+  // the sponsor: its own name's words and, if given, its own ticker on its exchange, and nothing else
+  let lead = m[2], tick = '';
+  lead = lead.replace(/\(\s*(?:Nasdaq|NASDAQ|NYSE|NYSE American)(?:\s*[A-Z]{2})?\s*:\s*([A-Z]{1,5})\s*\)\s*$/, (_, x) => { tick = x; return ''; });
+  if (tick && tick !== String(row.t || '')) return false;
+  const co = new Set(String(row.company || '').toLowerCase().match(/[a-z0-9]+/g) || []);
+  const lw = lead.toLowerCase().match(/[a-z0-9]+/g) || [];
+  if (!lw.some(w => co.has(w) && !OPEN_PREFIX.has(w)) || lw.some(w => !(co.has(w) || OPEN_PREFIX.has(w)))) return false;
+  // what it approved: this drug, for its use, in a short list of words
+  if (!(row.terms || []).some(x => termIn(x, m[3]))) return false;
+  if (all.some(o => o.id !== row.id && (o.terms || []).some(x => !(row.terms || []).some(y => termIn(x, y)) && termIn(x, m[3])))) return false;
+  if (rowWordsOut(m[3].replace(/\b\d{1,3}\s*(?:kg|mg)\b/gi, ' '), OPEN_REST, row)) return false;
+  // anything after it in the paragraph: a plain description of the drug
+  if (m[4]) {
+    if (OPEN_PARA_BAD.test(m[4]) || CRL_WORDS.test(m[4])) return false;
+    const words = m[4].toLowerCase().replace(/'s\b/g, '').match(/[a-z0-9]+/g) || [];
+    const own = rowWords(row);
+    if (words.some(w => !(OPEN_EXTRA.has(w) || OPEN_REST.has(w) || own.has(w) || /^\d{1,3}$/.test(w)))) return false;
   }
-  return false;
+  return true;
 }
 
 /** The print of a source for the right-after check, or null when the page does not read as the release. */
