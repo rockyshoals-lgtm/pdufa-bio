@@ -1,0 +1,31 @@
+{
+ "_comment": "Dec 4 2026 mining: December talks announced Dec 2-4; red-teamed against the company release.",
+ "rows": [
+  {
+   "rid": "d4-01",
+   "status": "new",
+   "existing_row_id": null,
+   "supersedes_id": null,
+   "nct_id": "NCT06358573",
+   "ticker": "INTS",
+   "company": "Intensity Therapeutics, Inc.",
+   "drug": "INT230-6",
+   "indication": "Early-stage triple negative breast cancer",
+   "trial": "INVINCIBLE-4-SAKK 66/22",
+   "readout": "Efficacy and safety, first 14 patients (SABCS 2026 poster PA-10-05)",
+   "timing_stated": "Thursday, December 10, 2026, 5:00 PM - 6:30 PM CST (= 6:00-7:30 PM ET, same day; SABCS Reception Poster Discussion Presentation)",
+   "precision": "day",
+   "window_start": "2026-12-10",
+   "window_end": "2026-12-10",
+   "source_url": "https://www.prnewswire.com/news-releases/intensity-therapeutics-invincible-4-study-data-accepted-for-a-reception-session-poster-presentation-at-the-san-antonio-breast-cancer-symposium-sabcs-302956219.html",
+   "source_type": "press release",
+   "source_date": "2026-12-03",
+   "quote": "Intratumoral Injections of INT230-6 Prior to Neoadjuvant Therapy in Early-Stage Triple Negative Breast Cancer",
+   "date_quote": "Thursday, December 10, 2026",
+   "notes": "Abstract ID 2165; Poster ID PA-10-05; presenter Andreas Muller, M.D. (Kantonsspital Winterthur) for the Swiss Cancer Institute and Intensity. Full printed title continues 'Efficacy and Safety in the first 14 patients from INVINCIBLE-4-SAKK 66/22 (NCT06358573), a Phase II Clinical Trial'. Time printed as CST: 5:00-6:30 PM CT = 6:00-7:30 PM ET, same day (Dec 10 ET). Red team: two separate reads of the release both printed \"Time: 5:00 PM - 6:30 PM CST\" (stored as time_quote); date line printed \"Reception Session Date: Thursday, December 10, 2026\". Release dateline SHELTON, Conn., Dec. 3, 2026 /PRNewswire/, FMP publish 07:30 ET. Existing INTS row readout_ints_2027-12-15 is INVINCIBLE-3 (sarcoma, NCT06263231), a different trial, so this is new.",
+   "time_quote": "5:00 PM - 6:30 PM CST",
+   "rt_verdict": "FIX",
+   "rt_reason": "Opened the Dec 3, 2026 PRNewswire release (dateline SHELTON, Conn., Dec. 3, 2026): confirmed Thursday, December 10, 2026, Time: 5:00 PM - 6:30 PM CST, Abstract ID 2165, Poster ID PA-10-05, Reception Poster Discussion Presentation, INVINCIBLE-4-SAKK 66/22, NCT06358573, and a title reporting efficacy and safety in the first 14 patients (not trials-in-progress); quote is a verbatim title fragment. Fixed timing_stated to the printed dash format and added verbatim time_quote; dataset.mjs has only the INVINCIBLE-3 sarcoma INTS row (NCT06263231), no INVINCIBLE-4 row."
+  }
+ ]
+}
