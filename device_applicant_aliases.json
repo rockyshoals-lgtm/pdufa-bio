@@ -564,8 +564,8 @@
   },
   "Roche": {
    "ticker": "RHHBY",
-   "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf12/P120019S007A.pdf",
-   "note": "FDA's approval orders for P120019 (May 14, 2013) and P120019S007 (Nov 13, 2015) are addressed to Roche Molecular Systems, Inc., Pleasanton, CA; Roche's own release of Nov 13, 2015 announces the cobas EGFR Mutation Test v2 approval. Read 2026-12-04."
+   "source": "https://diagnostics.roche.com/content/dam/diagnostics/Blueprint/en/pdf/rmd/roche-receives-fda-approval-for-cobas-egfr-mutation-test-v2-as-a-companion-diagnostic-for-non-small-cell-lung-cancer-therapies.pdf",
+   "note": "Roche's own release of Nov 13, 2015 (Pleasanton; OTCQX: RHHBY) announces FDA approval of the cobas EGFR Mutation Test v2; FDA's approval orders for P120019 (May 14, 2013) and P120019S007 (Nov 13, 2015) are addressed to Roche Molecular Systems, Inc., Pleasanton, CA. Read 2026-12-04."
   }
  }
 }
