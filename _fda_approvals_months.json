@@ -17451,7 +17451,7 @@
 "complete": true
 },
 "2026-11": {
-"fetched": "2026-12-03",
+"fetched": "2026-12-04",
 "items": [
 {
 "app": "BLA761433",
@@ -17480,8 +17480,8 @@
 },
 {
 "app": "NDA219457",
-"brand": "Multibic",
-"generic": "calcium chloride, dextrose, magnesium chloride, potassium chloride, sodium bicarbonate, sodium chloride",
+"brand": "Multibic 2 Mmol/L Potassium",
+"generic": "potassium chloride, sodium chloride, sodium bicarbonate, calcium chloride, magnesium chloride, dextrose monohydrate",
 "sponsor": "Fresenius Medcl Care",
 "kind": "new application",
 "sub": "ORIG-1",
@@ -17779,8 +17779,8 @@
 },
 {
 "app": "NDA212888",
-"brand": "Cabenuva",
-"generic": "cabotegravir and rilpivirine",
+"brand": "Cabenuva Kit",
+"generic": "cabotegravir, rilpivirine",
 "sponsor": "Viiv Hlthcare",
 "kind": "efficacy supplement",
 "sub": "SUPPL-18",
@@ -18332,7 +18332,7 @@
 "complete": true
 },
 "2026-12": {
-"fetched": "2026-12-03",
+"fetched": "2026-12-04",
 "items": [],
 "openfda_total": 0,
 "complete": true
