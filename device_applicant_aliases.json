@@ -474,6 +474,57 @@
    "source": "https://www.asahi-kasei.co.jp/asahi/en/news/2012/e120427.html",
    "note": "Asahi Kasei's release says all procedures for the ZOLL acquisition were completed on April 26, 2012 (US Eastern). AHKSY is Asahi Kasei's ADR (Citi depositary notice). Read 2026-12-02.",
    "owned_from": "2012-04-26"
+  },
+  "Nyxoah S.A.": {
+   "ticker": "NYXH",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001857190/000110465925075831/tm2523064d1_ex99-1.htm",
+   "note": "Nyxoah's 6-K exhibit 99.1 of Aug. 8, 2025 announces the FDA approval of the Genio System and gives its listing as Euronext Brussels/Nasdaq: NYXH. The SEC lists the company as 'Nyxoah SA', which the exact-name match does not join to 'Nyxoah S.A.'. Read 2026-12-03."
+  },
+  "Boston Scientific Neuromodulation": {
+   "ticker": "BSX",
+   "source": "https://news.bostonscientific.com/2019-06-11-Boston-Scientific-Closes-Acquisition-Of-Vertiflex-Inc",
+   "note": "Boston Scientific's Exhibit 21 (subsidiaries as of Jan. 31, 2026) lists Boston Scientific Neuromodulation Corporation (Delaware). The FDA lists this name on Superion (P140004), approved in 2015 to VertiFlex; Boston Scientific announced the close of its Vertiflex purchase on June 11, 2019, so the ticker starts that day. Read 2026-12-03.",
+   "owned_from": "2019-06-11"
+  },
+  "Medtronic Cardiac Rhythm Disease Management": {
+   "ticker": "MDT",
+   "source": "https://www.sec.gov/Archives/edgar/data/64670/000089710112001054/medtronic122599_10k.htm",
+   "note": "Medtronic's FY2012 10-K describes Cardiac Rhythm Disease Management (CRDM) as one of its businesses. Read 2026-12-03."
+  },
+  "Medtronic Neurological": {
+   "ticker": "MDT",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000064670/000104746903024039/a2114335z10-k.htm",
+   "note": "Medtronic's FY2003 10-K reports a Neurological and Diabetes operating segment; the 2003 HDE applicant is that Medtronic business. Read 2026-12-03."
+  },
+  "Bellco Srl (Now Part of Medtronic, Inc)": {
+   "ticker": "MDT",
+   "source": "https://news.medtronic.com/2016-02-01-Medtronic-Adds-Life-Extending-Dialysis-Portfolio-to-Recently-Formed-Renal-Care-Solutions-Business-with-Acquisition-of-Bellco",
+   "note": "Medtronic's release of Feb. 1, 2016 announces it acquired Bellco (deal completed as of that release); the 2020 decision is after. Read 2026-12-03.",
+   "owned_from": "2016-02-01"
+  },
+  "DePuy Orthopaedics, Inc., a Johnson & Johnson Company": {
+   "ticker": "JNJ",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000200406/000095012307002542/y29901exv21.htm",
+   "note": "Same entity as the 'DePuy Orthopaedics, Inc.' alias: J&J's Exhibit 21 lists DePuy Orthopaedics, Inc. (Indiana), and J&J's FY1998 10-K says it completed the DePuy acquisition in November 1998, before this 2001 HDE approval. Read 2026-12-03.",
+   "owned_from": "1998-11-30"
+  },
+  "C.R. Bard, Inc.": {
+   "ticker": "BDX",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000010795/000001079525000099/a09-30x2025ex21.htm",
+   "note": "BD's FY2025 10-K Exhibit 21 lists C. R. Bard, Inc. (New Jersey). BD completed its acquisition of C. R. Bard on Dec 29, 2017 (as in the Bard Peripheral Vascular alias); earlier decisions get no ticker. Read 2026-12-04.",
+   "owned_from": "2017-12-29"
+  },
+  "Micro Therapeutics, Inc. d/b/a ev3 Neurovascular": {
+   "ticker": "MDT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1613103/000161310325000091/mdt-202510kxex21.htm",
+   "note": "Medtronic's FY2025 Exhibit 21 lists Micro Therapeutics, Inc. (Maryland) and Ev3, Inc. ev3 came to Medtronic with Covidien, closed January 26, 2015 (as in the Ev3 Neurovascular alias); earlier decisions get no ticker. Read 2026-12-04.",
+   "owned_from": "2015-01-26"
+  },
+  "St Jude Medical": {
+   "ticker": "ABT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1800/000162828025007110/subsidiariesofabbottlabora.htm",
+   "note": "Abbott's subsidiaries list as of January 31, 2025 (10-K Exhibit 21) includes St. Jude Medical, LLC. Abbott completed its acquisition of St. Jude Medical on Jan 4, 2017 (as in the ABBOTT MEDICAL alias); earlier decisions get no ticker. Read 2026-12-04.",
+   "owned_from": "2017-01-04"
   }
  }
 }
