@@ -1158,7 +1158,8 @@ export default {
    "siblings": [],
    "t": "VNDA",
    "terms": [
-    "imsidolimab"
+    "imsidolimab",
+    "Quimilza"
    ],
    "tok": [
     "flares",

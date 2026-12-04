@@ -23,10 +23,17 @@
   {
    "path": "/api/cron/news-watch",
    "schedule": "* * * * *"
+  },
+  {
+   "path": "/api/cron/alerts-decisions",
+   "schedule": "* * * * *"
   }
  ],
  "functions": {
   "api/cron/news-watch.mjs": {
+   "maxDuration": 55
+  },
+  "api/cron/alerts-decisions.mjs": {
    "maxDuration": 55
   }
  },
