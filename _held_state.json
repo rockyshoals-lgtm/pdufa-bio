@@ -1,22 +1,8 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 70,
+ "consecutive_held_runs": 71,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
-  {
-   "source": "drug_pages",
-   "row_id": "drug:abs-201-headline",
-   "key": "abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
-   "text": "/drug/abs-201-headline fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain 'headline' appears with approval language",
-   "first_seen": "2026-12-03T21:01:08Z"
-  },
-  {
-   "source": "drug_pages",
-   "row_id": "drug:licaminlimab-predict-1",
-   "key": "licaminlimab-predict-1|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
-   "text": "/drug/licaminlimab-predict-1 fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain 'predict' appears with approval language",
-   "first_seen": "2026-12-03T21:01:08Z"
-  },
   {
    "source": "drug_pages",
    "row_id": "drug:ziftomenib-clinical",
