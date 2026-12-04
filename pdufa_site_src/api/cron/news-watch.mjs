@@ -1,7 +1,7 @@
 import ARMED from '../_watch_armed.mjs';
 import { kvReady, kv } from '../_stripe.mjs';
 import { READ_LUA, WRITE_LUA } from '../_live_read.mjs';
-import { check, etDayStart, etIso, sentence, sourceLabel, reconcile, corrections, correctionHeadline, itemText, parseFeed, exhibitHeadline, exhibitDate, headlineKind, pageDay,
+import { check, etDayStart, etIso, sentence, sourceLabel, reconcile, corrections, correctionHeadline, itemText, parseFeed, exhibitHeadline, exhibitDate, decisionKind, pageDay,
   readState, readControl, compareSource, sourcePrint, RECHECK_AT }
   from '../_live_check.mjs';
 
@@ -65,7 +65,7 @@ async function getStatus(url, { ua = UA_SITE, ms = 6000, limit = 1500000, until 
 
 /** The source's print for the right-after check, kept only for a headline that names a decision. */
 function printOf(html, channel, title, cos, rows, finalUrl = '', key = 'print') {
-  const kind = headlineKind(title).kind;
+  const kind = decisionKind(title);
   const terms = rows.flatMap(r => r.terms || []);
   const pr = kind ? sourcePrint(html, channel, title, cos, kind, terms, finalUrl) : null;
   return pr ? { [key]: pr } : {};
@@ -205,7 +205,7 @@ async function rssItems(beat, until, rss, nowMs) {
     }
   }
   // Read the page of a fresh item that could be a decision (at most 4 a minute, 5 reads each).
-  const want = items.filter(i => i.fresh && !rss.urls[i.url].d && rss.urls[i.url].n < 5 && headlineKind(i.title).kind
+  const want = items.filter(i => i.fresh && !rss.urls[i.url].d && rss.urls[i.url].n < 5 && decisionKind(i.title)
     && Number.isFinite(i.atMs) && i.atMs > nowMs - 12 * 3600000).slice(0, 4);
   await Promise.all(want.map(async i => {
     rss.urls[i.url].n++;

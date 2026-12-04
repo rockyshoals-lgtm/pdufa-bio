@@ -4,7 +4,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { headlineKind, check, bound, reconcile, etWallToMs, etIso, parseFeed, sentence, timeOk, clean, norm,
-         exhibitHeadline, exhibitDate, pickRow, readControl, readState, isRetracted, pageDay, corrections, correctionHeadline, itemText, compareSource, sourcePrint, RECHECK_AT, sameNewsDay, newsDay, etDayStart } from '../pdufa_site_src/api/_live_check.mjs';
+         exhibitHeadline, exhibitDate, pickRow, readControl, readState, isRetracted, pageDay, corrections, correctionHeadline, itemText, compareSource, sourcePrint, RECHECK_AT, sameNewsDay, newsDay, etDayStart, taglineSplit, taglineWhy, decisionKind } from '../pdufa_site_src/api/_live_check.mjs';
 import REAL from '../pdufa_site_src/api/_watch_armed.mjs';
 
 const NOW = Date.parse('2026-12-01T21:10:00Z');           // Dec 1, 2026, 4:10 PM ET
@@ -1019,4 +1019,52 @@ test('an SEC filing may carry a release from just before a weekend (David, Dec 4
   assert.equal(compareSource(ex('Nov. 26'), mrec2, m, cos).why, 'the source is now dated 2026-11-26');
   assert.equal(compareSource(ex('Nov. 26'), mrec, m, cos).why, 'the source is now dated 2026-11-26');
   assert.equal(compareSource(ex('Nov. 27'), { ...mrec, source: { ...mrec.source, channel: 'rss' } }, m, cos).why, 'the source is now dated 2026-11-27');
+});
+
+test('one closing tagline after an approval posts only when the release opens by stating it (Vanda, Dec 12 2026)', () => {
+  // David 2026-12-04: Vanda's decision must post as soon as it is out. Vanda wrote its last two approvals with a
+  // tagline: "... Schizophrenia - A New Chemical Entity ..." (Feb 20, 2026) and "... Motion: A Historic Scientific
+  // Milestone ..." (Dec 30, 2025). The head must parse whole; the tagline is praise only; the opening states it.
+  const FEED = 'https://vandapharmaceuticalsinc.gcs-web.com/rss/news-releases.xml';
+  const U = 'https://vandapharmaceuticalsinc.gcs-web.com/news-releases/news-release-details/x';
+  const real = REAL.rows.find(r => r.t === 'VNDA' && (r.terms || []).includes('imsidolimab'));
+  assert.ok(real, 'Vanda imsidolimab is armed');
+  assert.deepEqual(real.feeds, [FEED], 'Vanda\'s own news feed is armed, so a Friday release posts before the Monday 8-K');
+  const v = { ...real, feeds: [FEED] };
+  const armed = { ...ARMED, rows: [...ARMED.rows, v], status: {}, stopped: {}, stopAt: 0, done: {} };
+  const now = Date.parse('2026-12-11T23:05:00Z');          // Fri Dec 11, 6:05 PM ET
+  const H = 'Vanda Pharmaceuticals Announces FDA Approval of QUIMILZA&trade; (imsidolimab) for the Treatment of Generalized Pustular Psoriasis';
+  const OPEN = 'WASHINGTON, Dec. 11, 2026 /PRNewswire/ -- Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) today announced that the U.S. Food and Drug Administration (FDA) has approved QUIMILZA&trade; (imsidolimab) for the treatment of generalized pustular psoriasis (GPP) in adults.';
+  const run = (title, open = OPEN, channel = 'rss') => {
+    const html = channel === 'rss' ? `<nav><a href="/">Home</a></nav><h1>${title}</h1><p>${open}</p><p>About Vanda</p>`
+      : `<p>Exhibit 99.1</p><p><b>${title}</b></p><p>${open}</p><p>About Vanda</p>`;   // an 8-K exhibit has no site menu
+    const kind = decisionKind(title);
+    const print = kind ? sourcePrint(html, channel, channel === 'edgar' ? exhibitHeadline(html, [v.company]) : title, [v.company], kind, v.terms, U) : null;
+    const it = channel === 'rss'
+      ? { channel, feed: FEED, url: U, title, atMs: now - 60000, fresh: true, exDay: pageDay(html, title), key: 'rss|' + U, print }
+      : { channel, form: '8-K', cik: v.cik, title: exhibitHeadline(html, [v.company]), exDay: exhibitDate(html), url: 'https://www.sec.gov/v', atMs: Date.parse('2026-12-14T13:30:00Z'), key: 'edgar|v', nex: 1, print };
+    return check(it, armed, {}, channel === 'rss' ? now : Date.parse('2026-12-14T13:32:00Z'));
+  };
+  for (const tag of [' - A Milestone for People Living with GPP', ': A Historic First for Patients', ' - A New Chemical Entity Opening New Horizons in Dermatology', ''])
+    assert.equal(run(H + tag).ok, true, tag + ': ' + run(H + tag).why);
+  { const e = run(H + ' - A Milestone for People Living with GPP', OPEN, 'edgar'); assert.equal(e.ok, true, 'the Monday 8-K of the Friday release: ' + e.why); }
+  // red team: a tagline that denies, delays, retracts, narrows, dates or moves it, or names another decision
+  for (const tag of [' - Report Is False', ': Decision Expected Monday', ' - Not Yet', ' - Correction', ' - Retracted', ' - First Since 2019',
+    ' - Europe Next', ' - Approved in Dogs', ': FDA Says Otherwise', ' - Complete Response Letter to Follow', ' - Under Review',
+    ' - A Milestone: Not Really', ' - Prevention Only', ' - Press Release Withdrawn', ' - Pending Label', ' - Fake', ' - Satire',
+    ' - Later This Year', ' - 47 Years', ' -- Milestone', ' - Statement From the Company', ' - Says Analyst', ' - If Approved'])
+    assert.equal(run(H + tag).ok, false, tag);
+  // the opening must state the approval plainly, or a tagline never posts
+  for (const o of [OPEN.replace('has approved', 'has issued a complete response letter for'), OPEN.replace('has approved', 'may approve'),
+    OPEN.replace('has approved', 'has not approved'), OPEN.replace('has approved', 'is expected to approve'),
+    OPEN.replace('today announced that the U.S. Food and Drug Administration (FDA) has approved QUIMILZA&trade; (imsidolimab)', 'today announced news')])
+    assert.equal(run(H + ' - A Milestone for GPP', o).ok, false, o.slice(60, 160));
+  // a head that does not parse whole never gets a tagline's pass
+  assert.equal(run('Vanda Announces FDA Approval of QUIMILZA (imsidolimab) in Dogs - A Milestone').ok, false);
+  assert.equal(run('FDA Approval of QUIMILZA (imsidolimab) Is Untrue - A Milestone for GPP').ok, false);
+  // a letter never takes a tagline
+  assert.equal(decisionKind('Vanda Pharmaceuticals Receives Complete Response Letter for Imsidolimab for Generalized Pustular Psoriasis - Plans to Meet FDA'), null);
+  assert.equal(taglineSplit('Short - x'), null, 'a head under 20 characters is not a head');
+  assert.equal(taglineWhy('A Milestone for GPP', v, armed.rows), '');
+  assert.match(taglineWhy('Also Lorundrostat', v, armed.rows), /another armed application|says/);
 });

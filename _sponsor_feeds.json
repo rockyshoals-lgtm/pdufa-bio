@@ -173,9 +173,12 @@
   "feeds": []
  },
  "VNDA": {
-  "checked": "2026-09-27",
+  "checked": "2026-12-04",
   "company": "Vanda Pharmaceuticals Inc.",
-  "feeds": []
+  "feeds": [
+   "https://vandapharmaceuticalsinc.gcs-web.com/rss/news-releases.xml"
+  ],
+  "how": "hand-verified 2026-12-04: RSS 2.0, channel 'Vanda Pharmaceuticals Inc. News Releases', items link to the same host with zoned pubDates; Vanda's own IR site"
  },
  "VRTX": {
   "checked": "2026-09-27",

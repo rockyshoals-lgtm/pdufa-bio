@@ -318,6 +318,53 @@ export function pickRow(title, kind, rows, all = rows) {
   if (other) return { row: null, why: `the headline also names another armed application (${other.id})` };
   return { row: r, term, why: '' };
 }
+/** A headline with ONE closing tagline (David, 2026-12-04, Vanda's Dec 12 decision). Vanda wrote both of its last
+ *  approvals this way: "... for the Prevention of Vomiting Induced by Motion: A Historic Scientific Milestone ..."
+ *  (Dec 30, 2025) and "... Bipolar I Disorder and Schizophrenia - A New Chemical Entity Opening New Horizons in
+ *  Psychiatric Innovation" (Feb 20, 2026). Returns {head, tail}: the head runs to the first " - " or ": ", and the
+ *  tail holds no second one; else null. The head must still parse whole as one decision (the grammar above). */
+export function taglineSplit(title) {
+  const t = norm(title);
+  const m = t.match(/^(.+?)(?:\s+-\s+|:\s+)(.+)$/);
+  if (!m || m[1].length < 20 || /\s-\s|:/.test(m[2])) return null;
+  return { head: m[1].trim(), tail: m[2].trim() };
+}
+
+/** Why a tagline may not stand after an approval, or '' when it may. A tagline is praise, nothing more: no word that
+ *  could deny, narrow, retract, delay or move the decision, no other regulator, no other decision, no FDA, no number
+ *  (no year, no count), no other armed drug, plain text only. A release whose headline has one posts only when the
+ *  release itself opens by stating the FDA approval of the drug (print.o, see sourcePrint). */
+const TAG_OK_WORDS = /\bmilestones?\b/gi;
+const TAG_TIME = /\b(?:today|tonight|tomorrow|yesterday|now|soon|later|next|last|upcoming|ahead|future|year|years|month|months|week|weeks|weekend|day|days|date|quarter|monday|tuesday|wednesday|thursday|friday|saturday|sunday|january|february|march|april|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|spring|summer|fall|autumn|winter|q[1-4]|h[12]|until|by|before|after|since|again|once|still|yet|expected|awaited|coming)\b/i;   // praise that NEG_RE holds in a headline's head ("Milestone Payment")
+export function taglineWhy(tail, row, all = []) {
+  const t = String(tail || '');
+  if (t.length < 3 || t.length > 160) return 'the tagline after the decision is too long to read whole';
+  if (/[^A-Za-z ',.()&-]/.test(t)) return 'the tagline has a number or a character outside plain text';
+  if (/(?:^|[^A-Za-z])-|-(?:[^A-Za-z]|$)/.test(t)) return 'the tagline has a dash between clauses';
+  if (FDA_RE.test(t) || /\bapprov\w*|\bclear\w*|\bauthori[sz]\w*|\blicen[cs]\w*/i.test(t) || CRL_RE.test(t) || CRL_WORDS.test(t))
+    return 'the tagline names the FDA or a decision of its own';
+  if (OTHER_REG.test(t)) return 'the tagline names another regulator or place';
+  // A tagline that dates or times anything may move the decision to another day (red team: "Later This Year").
+  if (TAG_TIME.test(t)) return 'the tagline names a time or a date';
+  const neg = t.replace(TAG_OK_WORDS, ' ').match(NEG_RE);
+  if (neg) return `the tagline says "${neg[0]}"`;
+  if (RETRACTS.test(t) || BODY_RETRACTS.test(t) || TWIN_BREAK.test(t)) return 'the tagline may say something was wrong';
+  const own = [...(row.need || []), ...(row.tok || []), ...(row.phrases || [])];
+  const nw = NARROW.find(w => termIn(w, t) && !own.some(n => termIn(w, n)));
+  if (nw) return `the tagline names "${nw}", which may mark another use`;
+  const other = all.find(o => o.id !== row.id && (o.terms || []).some(x => termIn(x, t)));
+  if (other) return `the tagline names another armed application (${other.id})`;
+  return '';
+}
+
+/** The decision a headline names: its own kind, or an approval whose head parses before a tagline. */
+export function decisionKind(title) {
+  const k = headlineKind(title);
+  if (k.kind) return k.kind;
+  const s = taglineSplit(title);
+  return s && !hiddenMarks(title) && headlineKind(s.head).kind === 'approval' ? 'approval' : null;
+}
+
 /** Is the source time usable: a real time, at most 12 h old (5 min of clock skew allowed), within the goal window. */
 export function timeOk(atMs, nowMs, goal) {
   if (!Number.isFinite(atMs)) return 'the source gives no time with a zone';
@@ -375,7 +422,12 @@ export function etDayStart(day) { return etWallToMs(String(day) + ' 00:00'); }
  *  armed: the _watch_armed module (with the owner's live:control applied). Returns {ok, row, kind, term, why}. */
 export function check(item, armed, posted, nowMs) {
   if (String(item.title || '').length > 300) return { ok: false, why: 'headline too long to read whole' };
-  const k = headlineKind(item.title);
+  let k = headlineKind(item.title), tl = null;
+  if (!k.kind) {
+    // one closing tagline after an approval (Vanda): the head must parse whole; the tagline is read below
+    const s = taglineSplit(item.title), hk = s && !hiddenMarks(item.title) ? headlineKind(s.head) : null;
+    if (hk && hk.kind === 'approval') { k = hk; tl = s; }
+  }
   if (!k.kind) return { ok: false, why: k.why };
   let rows;
   if (item.channel === 'edgar') rows = armed.rows.filter(r => r.cik && Number(r.cik) === Number(item.cik));
@@ -384,9 +436,16 @@ export function check(item, armed, posted, nowMs) {
   // itself, because the forger writes the headline, the ticker and the dateline (red team 3).
   else return { ok: false, why: item.channel === 'wire' ? 'a newswire release alone is never posted' : 'unknown channel' };
   if (!rows.length) return { ok: false, why: 'source is not an armed sponsor\'s own' };
-  const p = pickRow(item.title, k.kind, rows, armed.rows);
+  const p = pickRow(tl ? tl.head : item.title, k.kind, rows, armed.rows);
   if (!p.row) return { ok: false, why: p.why };
   const r = p.row;
+  if (tl) {
+    const tw = taglineWhy(tl.tail, r, armed.rows);
+    if (tw) return { ok: false, why: tw };
+    // the release itself must open by stating it, in a sentence that names the drug and the FDA's approval and nothing
+    // that denies, delays or retracts it (sourcePrint's o)
+    if (!(plain(item.print) && item.print.o === 1)) return { ok: false, why: 'a headline with a tagline posts only when the release opens by stating the FDA approval of the drug' };
+  }
   if (isRetracted(armed.retract, r.id)) return { ok: false, why: 'withdrawn by hand' };
   // First seen while posting was stopped: never posted on its own when posting resumes (red team 4).
   const has = k => !!k && plain(armed.stopped) && Object.prototype.hasOwnProperty.call(armed.stopped, k);
@@ -542,6 +601,8 @@ export function onFeedSite(item) {
 const RETRACTS = /\b(?:retract\w*|withdr[ae]w\w*|correct(?:s|ed|ion|ions|ing)|wrong\w*|disavow\w*|fraud\w*|forg(?:ed|ery|eries)|erratum|errata|phony|counterfeit\w*|debunk\w*|refut\w*|scam\w*|spoof\w*|unauthori[sz]\w*|mislead\w*|impost\w*|imposter|invalid\w*|void\w*|incorrect\w*|clarif\w*|erroneous\w*|in error|mistaken\w*|misstat\w*|inaccura\w*|disregard\w*|rescind\w*|supersed\w*|prematur\w*|inadvertent\w*|fabricat\w*|fraudulent\w*|fake|false|untrue|bogus|forged|spoofed|hoax\w*|unfounded|unauthori[sz]ed|not authentic|did not (?:issue|occur|receive|approve)|(?:has|have) not (?:yet )?(?:acted|taken action|ruled|decided|completed)|yet to (?:act|take action|rule|decide|approve)|has not (?:occurred|been (?:received|issued|approved|granted))|not (?:yet )?(?:received|approved|issued)|no (?:fda |u\.s\. )?(?:decision|approval|action)|(?:remains|still|continues to be) under (?:fda |regulatory )?review|(?:amend|updat|revis|reissu|restat)(?:s|ed|es|ing|e)? (?:(?:its|the|an?|earlier|previous|previously issued|prior)\s+)*(?:press |news )?release|den(?:y|ies|ied|ying|ial)|misinformation|misleading|fictitious|fictional|impostor|imposter|not (?:issued|authori[sz]ed) by|regulatory update|update on (?:the )?(?:FDA|regulatory|PDUFA|NDA|BLA|sNDA|sBLA)|extend\w* (?:the |its )?(?:FDA |regulatory |PDUFA )?(?:review|goal|action)|(?:PDUFA|goal|action) (?:goal )?date (?:extension|extended|moved|chang\w*|delay\w*)|major amendment)\b/i;
 export const CORRECTS = RETRACTS;
 const CRL_WORDS = /\b(?:complete response|CRL|not approvable)\b/i;
+// Words that keep an opening sentence from standing as a plain statement of the approval (sourcePrint's o).
+const OPENING_HEDGE = /\b(?:not|no|never|if|unless|whether|potential\w*|would|could|may|might|should|pending|seek\w*|expect\w*|anticipat\w*|plan\w*|intend\w*|hope\w*|tentative\w*|conditional\w*|withdr\w*|revok\w*|suspend\w*|rescind\w*|previously|earlier|last year|ago|\w+n't|cannot)\b/i;
 const APPROVAL_WORDS = /\bFDA\b[^.;]*\bapprov(?:es|ed|al)\b(?!able)|\bapprov(?:es|ed|al)\b[^.;]*\bFDA\b/i;
 // A filing's own prose (Item 7.01 / 8.01, no press release exhibit) says many things in passing ("approved to correct
 // the underlying cause"), so only plain retraction phrases count there (red team 11).
@@ -606,7 +667,7 @@ export function corrections(item, armed, pub) {
     let opposite = p.kind === 'crl' ? APPROVAL_WORDS.test(t) : CRL_WORDS.test(t);
     // A new headline that itself states an FDA decision on this drug, and is not the post's own headline again
     // ("FDA Accelerated Approval" after "FDA Full Approval"): the review decides which stands (red team 12).
-    if (!body && item.title && headlineKind(item.title).kind && (r.terms || []).some(x => termIn(x, norm(item.title)))) opposite = true;
+    if (!body && item.title && decisionKind(item.title) && (r.terms || []).some(x => termIn(x, norm(item.title)))) opposite = true;
     // in a filing's prose the opposite outcome counts only when the post's own outcome is not also stated
     if (body && opposite && (p.kind === 'crl' ? CRL_WORDS.test(t) : APPROVAL_WORDS.test(t))) opposite = false;
     // An outcome with no drug named ("Receives Complete Response Letter from the FDA") pauses; one naming another
@@ -968,8 +1029,11 @@ export function sourcePrint(html, channel, title, companies = [], kind = 'approv
   let u = '';
   try { u = finalUrl ? new URL(finalUrl).pathname : ''; } catch {}
   const a = outcomeSentence(r, kind, terms);
+  // o: the opening states the approval plainly, so a headline with a tagline may post (check, taglineSplit)
+  const o = kind === 'approval' && a && FDA_RE.test(a) && !CRL_WORDS.test(a) && !NEW_PENDING.test(a) && !RETRACTS.test(a)
+    && !BODY_RETRACTS.test(a) && !OPENING_HEDGE.test(a) ? 1 : 0;
   const w = Object.entries(tally(r.vis, kind, terms)).map(([k, n]) => `${hash(k)}:${n}`).join(',');
-  return { d: r.dl.day, a: a ? key(a) : '', s: [...new Set(r.vis.map(v => key(v.x)))].slice(0, 800).join(','), w, ...(u ? { u } : {}) };
+  return { d: r.dl.day, a: a ? key(a) : '', ...(o ? { o } : {}), s: [...new Set(r.vis.map(v => key(v.x)))].slice(0, 800).join(','), w, ...(u ? { u } : {}) };
 }
 
 /** What a re-read means for a post: {ok}; {ok, print} for a post with no print yet (taken now, compared later);

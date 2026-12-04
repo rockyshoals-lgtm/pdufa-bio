@@ -1139,7 +1139,9 @@ export default {
    "cls": [],
    "company": "Vanda Pharmaceuticals Inc.",
    "d": "2026-12-12",
-   "feeds": [],
+   "feeds": [
+    "https://vandapharmaceuticalsinc.gcs-web.com/rss/news-releases.xml"
+   ],
    "forms": [],
    "id": "pdufa_vnda_2026-12-12",
    "ind": [],
