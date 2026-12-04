@@ -4462,7 +4462,8 @@ export default [
    "decision_date_note": "The FDA's action date, September 11, 2026, is from Drugs@FDA (NDA 218592 ORIG-1). 2026-09-14 is the day the sponsor announced it.",
    "fda_action_date": "2026-09-11",
    "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218592Orig1s000ltr.pdf",
-   "fda_action_record": "NDA 218592 ORIG-1"
+   "fda_action_record": "NDA 218592 ORIG-1",
+   "title_indication": "Glioma PET Imaging"
   },
   "oc": "Approved",
   "dcd": "2026-09-14"
@@ -5927,7 +5928,8 @@ export default [
     "post_1d": 0.04,
     "post_5d": 2.56,
     "source": "pdufa.bio run-up study (split-adjusted daily closes)"
-   }
+   },
+   "title_indication": "ESR1m Breast Cancer"
   },
   "oc": "Approved",
   "dcd": "2026-09-18"
@@ -6036,7 +6038,8 @@ export default [
    "review": "Standard full approval on September 17, 2026, two days before the September 19 PDUFA goal date; the first FDA-approved treatment for Sanfilippo syndrome type A and Ultragenyx's second gene therapy approval. A Priority Review Voucher was awarded. UX111 (ABO-102) was licensed from Abeona Therapeutics (ABEO).",
    "fda_action_date": "2026-09-17",
    "fda_action_source_url": "https://www.fda.gov/media/194921/download",
-   "fda_action_record": "CBER approval letter (FAYUVI)"
+   "fda_action_record": "CBER approval letter (FAYUVI)",
+   "title_indication": "Sanfilippo Type A"
   },
   "oc": "Approved",
   "dcd": "2026-09-17"
@@ -6188,7 +6191,8 @@ export default [
     "post_1d": -0.64,
     "post_5d": -4.47,
     "source": "pdufa.bio run-up study (split-adjusted daily closes)"
-   }
+   },
+   "title_indication": "Childhood-Onset Nephrotic Syndrome"
   }
  },
  {
@@ -6239,7 +6243,8 @@ export default [
    "fda_notice_title": "FDA Approves Third Treatment for Fibrodysplasia Ossificans Progressiva",
    "fda_action_date": "2026-09-25",
    "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221198Orig1s000ltr.pdf",
-   "fda_action_record": "NDA 221198 ORIG-1"
+   "fda_action_record": "NDA 221198 ORIG-1",
+   "title_indication": "FOP"
   },
   "oc": "Approved",
   "dcd": "2026-09-25"
@@ -6288,7 +6293,8 @@ export default [
     "post_1d": 0.38,
     "post_5d": -6.09,
     "source": "pdufa.bio run-up study (split-adjusted daily closes)"
-   }
+   },
+   "title_indication": "FOP"
   },
   "oc": "Approved",
   "dcd": "2026-09-25"
@@ -6345,7 +6351,8 @@ export default [
    "announced": "2026-09-14",
    "fda_action_date": "2026-09-09",
    "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208081Orig1s040ltr.pdf",
-   "fda_action_record": "NDA 208081 S-040"
+   "fda_action_record": "NDA 208081 S-040",
+   "title_indication": "Superficial BCC"
   },
   "oc": "Approved",
   "dcd": "2026-09-09"
@@ -7090,7 +7097,8 @@ export default [
     "post_1d": -0.47,
     "post_5d": -11.95,
     "source": "pdufa.bio run-up study (split-adjusted daily closes)"
-   }
+   },
+   "title_indication": "SMA"
   },
   "oc": "Approved",
   "dcd": "2026-09-11"
@@ -9585,7 +9593,8 @@ export default [
    "goal_source_url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000031/pharmingannouncesusfdaacce.htm",
    "fda_action_date": "2026-09-11",
    "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217759Orig1s006ltr.pdf",
-   "fda_action_record": "NDA 217759 S-006"
+   "fda_action_record": "NDA 217759 S-006",
+   "title_indication": "APDS in Children"
   },
   "oc": "Approved",
   "dcd": "2026-09-11"
@@ -9765,7 +9774,8 @@ export default [
    "fda_action_date": "2026-11-13",
    "fda_action_source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219083",
    "fda_action_record": "NDA 219083 S-002",
-   "decision_date_note": "The FDA's action date, November 13, 2026, is from Drugs@FDA (NDA 219083 S-002). 2026-11-16 is the day the sponsor announced it."
+   "decision_date_note": "The FDA's action date, November 13, 2026, is from Drugs@FDA (NDA 219083 S-002). 2026-11-16 is the day the sponsor announced it.",
+   "title_indication": "Obstructive HCM"
   },
   "oc": "Approved",
   "dcd": "2026-11-16"
@@ -9886,7 +9896,8 @@ export default [
    "fda_action_date": "2026-11-13",
    "fda_action_source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215390",
    "fda_action_record": "NDA 215390 S-003",
-   "decision_date_note": "The FDA's action date, November 13, 2026, is from Drugs@FDA (NDA 215390 S-003). 2026-11-16 is the day the sponsor announced it."
+   "decision_date_note": "The FDA's action date, November 13, 2026, is from Drugs@FDA (NDA 215390 S-003). 2026-11-16 is the day the sponsor announced it.",
+   "title_indication": "At-Home Agitation"
   },
   "oc": "Approved",
   "dcd": "2026-11-16"
@@ -10178,7 +10189,8 @@ export default [
    "review": "NDA accepted with Priority Review, PDUFA goal date November 27, 2026 (BridgeBio 8-K, August 10, 2026). BridgeBio states the FDA granted traditional (full) approval. Per BridgeBio, in the Phase 3 FORTIFY trial the 100-meter timed test showed a 0.27 m/s velocity benefit relative to placebo at 12 months (p<0.0001), and forced vital capacity (percent predicted) a 4.89% benefit at 12 months (p=0.0071).",
    "fda_action_date": "2026-11-23",
    "fda_action_source_url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-   "fda_action_record": "FDA, Novel Drug Approvals for 2026 table"
+   "fda_action_record": "FDA, Novel Drug Approvals for 2026 table",
+   "title_indication": "LGMD2I/R9"
   },
   "oc": "Approved",
   "dcd": "2026-11-23"
@@ -10230,7 +10242,8 @@ export default [
    "fda_action_date": "2026-11-24",
    "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220740Orig1s000ltr.pdf",
    "fda_action_record": "NDA 220740 ORIG-1",
-   "decision_date_note": "The FDA's action date, November 24, 2026, is from Drugs@FDA (NDA 220740 ORIG-1). 2026-11-24 is the day the sponsor announced it."
+   "decision_date_note": "The FDA's action date, November 24, 2026, is from Drugs@FDA (NDA 220740 ORIG-1). 2026-11-24 is the day the sponsor announced it.",
+   "title_indication": "Colorectal SSI"
   },
   "oc": "Approved",
   "dcd": "2026-11-24"
@@ -10336,7 +10349,8 @@ export default [
    "fda_action_record": "NDA 221283 ORIG-1",
    "announcement": "FDA oncology approval notification, November 24, 2026",
    "announcement_url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
-   "review": "NDA under Priority Review. Per the FDA, PEAK (NCT05208047) is an open-label, randomized trial in 413 patients: median progression-free survival was 16.5 months with bezuclastinib plus sunitinib and 9.2 months with sunitinib alone (hazard ratio 0.50, 95% CI 0.39 to 0.65); overall response rate 46% and 26%. Overall survival data were not mature."
+   "review": "NDA under Priority Review. Per the FDA, PEAK (NCT05208047) is an open-label, randomized trial in 413 patients: median progression-free survival was 16.5 months with bezuclastinib plus sunitinib and 9.2 months with sunitinib alone (hazard ratio 0.50, 95% CI 0.39 to 0.65); overall response rate 46% and 26%. Overall survival data were not mature.",
+   "title_indication": "GIST After Imatinib"
   },
   "oc": "Approved",
   "dcd": "2026-11-24"
@@ -10433,7 +10447,8 @@ export default [
    "fda_action_record": "NDA 220936 ORIG-1",
    "announcement": "GSK plc press release (London), November 17, 2026",
    "announcement_url": "https://www.gsk.com/en-gb/media/press-releases/nelkarmi-neladalkib-approved-in-the-us-for-previously-treated-advanced-alk-positive-non-small-cell-lung-cancer/",
-   "review": "NDA under the accelerated approval pathway with Priority Review; Breakthrough Therapy and Orphan Drug designations. Per the FDA, ALKOVE-1 (NCT05384626) is a single-arm, open-label, multi-cohort trial: confirmed ORR by blinded independent central review was 49% (95% CI 37 to 62) in 67 patients after alectinib alone and 32% (95% CI 24 to 40) in 155 patients after two or more ALK TKIs and platinum-based chemotherapy. Recommended dose 150 mg orally once daily. Continued approval may be contingent on a confirmatory trial."
+   "review": "NDA under the accelerated approval pathway with Priority Review; Breakthrough Therapy and Orphan Drug designations. Per the FDA, ALKOVE-1 (NCT05384626) is a single-arm, open-label, multi-cohort trial: confirmed ORR by blinded independent central review was 49% (95% CI 37 to 62) in 67 patients after alectinib alone and 32% (95% CI 24 to 40) in 155 patients after two or more ALK TKIs and platinum-based chemotherapy. Recommended dose 150 mg orally once daily. Continued approval may be contingent on a confirmatory trial.",
+   "title_indication": "ALK-Positive NSCLC"
   },
   "oc": "Approved",
   "dcd": "2026-11-17"
@@ -10503,7 +10518,8 @@ export default [
    "fda_action_date": "2026-11-18",
    "fda_action_source_url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
    "fda_action_record": "FDA Novel Drug Approvals for 2026 (Livsayis, no. 55)",
-   "decision_date_note": "The FDA's action date, November 18, 2026, is from the FDA's Novel Drug Approvals list (FDA Novel Drug Approvals for 2026 (Livsayis, no. 55)). 2026-11-18 is the day the sponsor announced it."
+   "decision_date_note": "The FDA's action date, November 18, 2026, is from the FDA's Novel Drug Approvals list (FDA Novel Drug Approvals for 2026 (Livsayis, no. 55)). 2026-11-18 is the day the sponsor announced it.",
+   "title_indication": "Generalized Myasthenia Gravis"
   },
   "dm": "2026-11",
   "oc": "Approved",
@@ -11567,7 +11583,8 @@ export default [
    "goal_unsourced": true,
    "goal_note": "AbbVie never published a PDUFA goal date for tavapadon: EDGAR full-text search for \"tavapadon\" with \"target action date\" returns no filings, and the day we once carried was withdrawn on 2026-09-10. The approval is sourced to the FDA's letter; no early/late margin is computed.",
    "review": "NDA 220415, approved September 25, 2026 (FDA letter); AbbVie announced it September 28, 2026. AbbVie describes JUVMO as the first selective D1/D5 receptor agonist approved for adults with Parkinson's disease, taken once daily with or without levodopa, and expects U.S. availability in October 2026. Supported by the Phase 3 TEMPO program (TEMPO-1, -2 and -3, with the TEMPO-4 open-label extension).",
-   "census_note": "Not in the decision-timing census (checked 2026-10-24): AbbVie stated no goal date for tavapadon."
+   "census_note": "Not in the decision-timing census (checked 2026-10-24): AbbVie stated no goal date for tavapadon.",
+   "title_indication": "Parkinson's Disease"
   },
   "dm": "2026-12",
   "oc": "Approved",
@@ -11726,7 +11743,8 @@ export default [
    "review": "Supplemental NDA (S-011, submitted March 16, 2026, Priority Review) approved September 16, 2026: a third U.S. indication, CKD associated with type 1 diabetes, based on the Phase III FINE-ONE study. Bayer announced it on September 17, 2026.",
    "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215341Orig1s011ltr.pdf",
    "fda_action_record": "NDA 215341 S-011",
-   "census_note": "Not in the decision-timing census (checked 2026-10-24): Bayer's priority-review release (May 21, 2026) states no goal date."
+   "census_note": "Not in the decision-timing census (checked 2026-10-24): Bayer's priority-review release (May 21, 2026) states no goal date.",
+   "title_indication": "CKD in Type 1 Diabetes"
   },
   "dm": "2026-12",
   "oc": "Approved",
