@@ -5974,8 +5974,8 @@
    "id": "DEN220091",
    "pathway": "De Novo",
    "product_code": "QYU",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "OWLT",
+   "ticker_match": "alias",
    "trade_name": "Dream Sock"
   },
   {
@@ -11471,8 +11471,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "CAH",
+   "ticker_match": "alias",
    "trade_name": "Cardinal Health Multifunctional Defibrillation Electrode"
   },
   {
@@ -12515,8 +12515,8 @@
    "id": "DEN180014",
    "pathway": "De Novo",
    "product_code": "QFA",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "WOUNDCHEK Bacterial Status"
   },
   {
@@ -13653,8 +13653,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "OPK",
+   "ticker_match": "alias",
    "trade_name": "Sangia Total PSA Test"
   },
   {

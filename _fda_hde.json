@@ -69,8 +69,8 @@
    "pathway": "HDE",
    "decision_code": "APPR",
    "fda_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfhde/hde.cfm?id=H230005",
-   "ticker": null,
-   "ticker_match": null
+   "ticker": "LH",
+   "ticker_match": "alias"
   },
   {
    "id": "H230003",
