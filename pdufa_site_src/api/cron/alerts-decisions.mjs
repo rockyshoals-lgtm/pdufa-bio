@@ -81,7 +81,7 @@ export default async (req, res) => {
         try {
           mails = chunk.map(r => ({ to: r.email, ...composeDecision(p, { site: SITE, unsubUrl: unsubUrl(r.id),
             postal: postal || 'Sent by pdufa.bio to its owner as a test.' }) }));
-        } catch (e) { console.error('alerts_decisions_compose', p.id, e.message); failed.push(p.id); stop = true; break; }
+        } catch (e) { console.error('alerts_decisions_compose', p.id, e.message); failed.push(p.id); break; }   // this post only; later posts still go
         const ids = chunk.map(r => r.id);
         if (batches++) await new Promise(r => setTimeout(r, 600));          // Resend: 2 requests a second
         await kv('EVAL', MARK, '1', doneKey, DONE_TTL, ...ids);
