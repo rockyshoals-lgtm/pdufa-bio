@@ -1,7 +1,7 @@
 import ARMED from '../_watch_armed.mjs';
 import { kvReady, kv } from '../_stripe.mjs';
 import { READ_LUA, WRITE_LUA } from '../_live_read.mjs';
-import { check, etIso, sentence, sourceLabel, reconcile, corrections, correctionHeadline, itemText, parseFeed, exhibitHeadline, exhibitDate, headlineKind, pageDay,
+import { check, etDayStart, etIso, sentence, sourceLabel, reconcile, corrections, correctionHeadline, itemText, parseFeed, exhibitHeadline, exhibitDate, headlineKind, pageDay,
   readState, readControl, compareSource, sourcePrint, RECHECK_AT }
   from '../_live_check.mjs';
 
@@ -151,7 +151,7 @@ async function edgarItems(ua, beat, seen, until, listed, nowMs) {
     if (!idx) return miss();                                 // unread: try again next minute
     let names = [];
     try { names = JSON.parse(idx).directory.item.map(x => x.name).filter(n => /\.html?$/i.test(n)); } catch {}
-    const ex = names.filter(n => /ex(?:hibit)?[-_]?99|press/i.test(n)).sort()[0];
+    const exs = names.filter(n => /ex(?:hibit)?[-_]?99|press/i.test(n)).sort(), ex = exs[0];
     const doc = ex ? await get(`${base}/${ex}`, { ua, until }) : '';
     if (ex && !doc) return miss();
     // No press release exhibit: the filing's own text (Item 7.01 or 8.01) is read for corrections only (red team 10).
@@ -167,7 +167,7 @@ async function edgarItems(ua, beat, seen, until, listed, nowMs) {
       if (text) break;
     }
     const cos = ARMED.rows.filter(r => Number(r.cik) === f.cik).flatMap(r => [r.company, ...(r.aliases || [])]);
-    seen[`edgar|${f.acc}`] = { form: f.form, cik: f.cik, atMs: f.atMs, first: f.first, url: ex ? `${base}/${ex}` : base,
+    seen[`edgar|${f.acc}`] = { form: f.form, cik: f.cik, atMs: f.atMs, first: f.first, url: ex ? `${base}/${ex}` : base, nex: exs.length,
                                title: ex ? exhibitHeadline(doc, cos) : '', exDay: ex ? exhibitDate(doc) : '',
                                // what a correction is read from: the text above the dateline, struck-out text included
                                ctitle: ex ? correctionHeadline(doc) : text, ...(ex ? {} : { cbody: true }),
@@ -179,7 +179,8 @@ async function edgarItems(ua, beat, seen, until, listed, nowMs) {
       && ((typeof v.title === 'string' && v.title) || (typeof v.ctitle === 'string' && v.ctitle) || /\/A$/i.test(String(v.form || ''))))
     .map(([k, v]) => ({ channel: 'edgar', form: v.form, cik: v.cik, title: typeof v.title === 'string' ? v.title : '',
                         ctitle: typeof v.ctitle === 'string' ? v.ctitle : '', exDay: v.exDay, url: v.url, atMs: v.atMs, key: k,
-                        firstMs: Number(v.first) || 0, cbody: v.cbody === true, print: plain(v.print) ? v.print : null }));
+                        firstMs: Number(v.first) || 0, cbody: v.cbody === true, print: plain(v.print) ? v.print : null,
+                        nex: Number.isFinite(Number(v.nex)) ? Number(v.nex) : 0 }));
 }
 
 /** Sponsor feeds. A feed is first read as a baseline: nothing in it then is ever posted, so an old release the feed
@@ -255,7 +256,7 @@ function rssFirst(rss) {
 
 function trimSeen(seen, nowMs) {
   const keep = Object.entries(seen).filter(([, v]) => v && typeof v === 'object')
-    .filter(([, v]) => !Number.isFinite(v.atMs) || v.atMs > nowMs - 3 * 86400000)
+    .filter(([, v]) => !Number.isFinite(v.atMs) || v.atMs > nowMs - 4 * 86400000)   // a weekend and a day: red team 21
     .sort((a, b) => (b[1].atMs || 0) - (a[1].atMs || 0)).slice(0, SEEN_MAX);
   return Object.fromEntries(keep);
 }
@@ -280,12 +281,13 @@ export default async (req, res) => {
   if (state === null) return res.status(503).json({ error: 'live:state is damaged' });
   // Sources first seen while posting was stopped; they never post on their own (a person releases them by hand).
   const stopped0 = plain(state.stopped) ? state.stopped : {};
-  const stopped = Object.fromEntries(Object.entries(stopped0).filter(([, t]) => Number(t) > nowMs - 3 * 86400000));
+  // kept 4 days, as long as a Monday filing of a release from before the weekend can reach back (red team 21)
+  const stopped = Object.fromEntries(Object.entries(stopped0).filter(([, t]) => Number(t) > nowMs - 4 * 86400000));
   // The last minute posting was stopped. A source published at or before it never posts on its own, even one the
   // watch could not list while stopped (SEC or a feed down then).
   // With no state at all (the first run, or the key deleted by hand) this run is a baseline: nothing published before
   // it posts on its own, so deleting the state never posts again what was posted or held (red team 6).
-  const stopAt0 = fresh ? nowMs : Number(state.stopAt) > nowMs - 3 * 86400000 ? Number(state.stopAt) : 0;
+  const stopAt0 = fresh ? nowMs : Number(state.stopAt) > nowMs - 4 * 86400000 ? Number(state.stopAt) : 0;
   const done0 = plain(state.done) ? state.done : {};
   const done = Object.fromEntries(Object.entries(done0).filter(([, t]) => Number(t) > nowMs - 400 * 86400000)
     .sort((a, b) => b[1] - a[1]).slice(0, 2000));
@@ -349,7 +351,10 @@ export default async (req, res) => {
     };
     // A release by the sponsor in this same read that contradicts or retracts it, first seen in the last day (so one
     // read a minute earlier counts too, red team 10), never lets it post; the feed's baseline never does (red team 11).
-    const would = { ...pub, [rec.id]: { ...rec, run_ms: nowMs - 86400000 } };
+    // A release from before the weekend (red team 21): from the start of its own day, so a correction the sponsor made
+    // between the release and the Monday filing holds it.
+    const from = c.weekend ? etDayStart(item.exDay) : NaN;
+    const would = { ...pub, [rec.id]: { ...rec, run_ms: Math.min(nowMs - 86400000, Number.isFinite(from) ? from : Infinity) } };
     if ([...edgar, ...rssList].some(x => x !== item && corrections(x, armed, would).includes(rec.id))) {
       held.push({ key: item.key, why: 'a release by the sponsor in the same read may contradict it' });
       continue;
