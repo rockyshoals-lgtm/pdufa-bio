@@ -1135,6 +1135,105 @@
    "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414737/0/en/moleculin-reports-complete-remissions-of-38-n-8-flt3-mutated-aml-subjects-after-a-single-cycle-in-pivotal-miracle-trial.html",
    "guided_window": "",
    "note": "readout mine 2026-12-03, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_cgon_2026-12-04",
+   "t": "CGON",
+   "drug": "cretostimogene grenadenorepvec + gemcitabine",
+   "reported_date": "2026-12-04",
+   "outcome": "reported",
+   "summary": "CG Oncology reported this readout on 2026-12-04: “Late-Breaking Cretostimogene Grenadenorepvec Data at the Society of Urologic Oncology’s Annual Meeting Continue to Reinforce Its Potential as a Backbone Therapy Across the NMIBC Disease Spectrum” (press release).",
+   "source_url": "https://ir.cgoncology.com/news-releases/news-release-details/late-breaking-cretostimogene-grenadenorepvec-data-society",
+   "guided_window": "2026-12-04",
+   "note": "readout mine 2026-12-04, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_jazz_2026-12-31",
+   "t": "JAZZ",
+   "drug": "ABS-1230 (JZP6979)",
+   "reported_date": "2026-12-04",
+   "outcome": "reported",
+   "summary": "Jazz Pharmaceuticals reported this readout on 2026-12-04: “Jazz Pharmaceuticals Announces Preliminary Data and Profound Seizure Reductions with JZP6979 in Patients with KCNT1-Related Epilepsy” (press release).",
+   "source_url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy-302957932.html",
+   "guided_window": "2026-Q4",
+   "note": "readout mine 2026-12-04, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_stok_2026-12-07-zorevuners",
+   "t": "STOK",
+   "drug": "zorevunersen",
+   "reported_date": "2026-12-04",
+   "outcome": "reported",
+   "summary": "Stoke Therapeutics (with Biogen) reported this readout on 2026-12-04: “Stoke Therapeutics and Biogen Present Long-Term Clinical Data that Support the Disease-Modifying Potential of Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting” (press release).",
+   "source_url": "https://investors.biogen.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-present-long-term-clinical-data-0",
+   "guided_window": "2026-12-07",
+   "note": "readout mine 2026-12-04, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_stok_2026-12-07",
+   "t": "STOK",
+   "drug": "zorevunersen",
+   "reported_date": "2026-12-04",
+   "outcome": "reported",
+   "summary": "Stoke Therapeutics (with Biogen) reported this readout on 2026-12-04: “Stoke Therapeutics and Biogen Present Long-Term Clinical Data that Support the Disease-Modifying Potential of Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting” (press release).",
+   "source_url": "https://investors.biogen.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-present-long-term-clinical-data-0",
+   "guided_window": "2026-12-07",
+   "note": "readout mine 2026-12-04, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_xene_2026-12-05",
+   "t": "XENE",
+   "drug": "azetukalner",
+   "reported_date": "2026-12-04",
+   "outcome": "reported",
+   "summary": "Xenon Pharmaceuticals reported this readout on 2026-12-04: “Xenon Announces New Data at AES 2026 Highlighting Efficacy and Safety Profile for Azetukalner in Focal Seizures” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/04/3415514/33485/en/xenon-announces-new-data-at-aes-2026-highlighting-efficacy-and-safety-profile-for-azetukalner-in-focal-seizures.html",
+   "guided_window": "2026-12-05",
+   "note": "readout mine 2026-12-04, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_xene_2026-12-05-azetukalne",
+   "t": "XENE",
+   "drug": "azetukalner",
+   "reported_date": "2026-12-04",
+   "outcome": "reported",
+   "summary": "Xenon Pharmaceuticals reported this readout on 2026-12-04: “Xenon Announces New Data at AES 2026 Highlighting Efficacy and Safety Profile for Azetukalner in Focal Seizures” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/04/3415514/33485/en/xenon-announces-new-data-at-aes-2026-highlighting-efficacy-and-safety-profile-for-azetukalner-in-focal-seizures.html",
+   "guided_window": "2026-12-05",
+   "note": "readout mine 2026-12-04, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_xene_2026-12-07",
+   "t": "XENE",
+   "drug": "azetukalner",
+   "reported_date": "2026-12-04",
+   "outcome": "reported",
+   "summary": "Xenon Pharmaceuticals reported this readout on 2026-12-04: “Xenon Announces New Data at AES 2026 Highlighting Efficacy and Safety Profile for Azetukalner in Focal Seizures” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/04/3415514/33485/en/xenon-announces-new-data-at-aes-2026-highlighting-efficacy-and-safety-profile-for-azetukalner-in-focal-seizures.html",
+   "guided_window": "2026-12-07",
+   "note": "readout mine 2026-12-04, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_moln_2026-12-05",
+   "t": "MOLN",
+   "drug": "MP0712 ([212Pb]Pb-MP0712, DLL3 Radio-DARPin)",
+   "reported_date": "2026-12-04",
+   "outcome": "reported",
+   "summary": "Molecular Partners reported this readout on 2026-12-04: “Molecular Partners Presents Encouraging Initial Data from ongoing Phase 1/2a Trial of DLL3 Radio-DARPin MP0712 at NACLC 2026, Supporting Continued Dose Escalation” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/04/3415369/0/en/molecular-partners-presents-encouraging-initial-data-from-ongoing-phase-1-2a-trial-of-dll3-radio-darpin-mp0712-at-naclc-2026-supporting-continued-dose-escalation.html",
+   "guided_window": "2026-12-05",
+   "note": "readout mine 2026-12-04, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_jazz_2026-12-04",
+   "t": "JAZZ",
+   "drug": "Epidiolex (cannabidiol)",
+   "reported_date": "2026-12-04",
+   "outcome": "reported",
+   "summary": "Jazz Pharmaceuticals reported this readout on 2026-12-04: “Jazz Pharmaceuticals Showcases Expanding Commitment to Epilepsy Research and Innovation at AES 2026” (press release).",
+   "source_url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-showcases-expanding-commitment-to-epilepsy-research-and-innovation-at-aes-2026-302957929.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-04, red-teamed against the company's release"
   }
  ]
 }
