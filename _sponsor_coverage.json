@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "horizon_days": 60,
  "sponsors": {
   "AGIO": {
@@ -51,7 +51,8 @@
   "GILD": {
    "company": "Gilead Sciences, Inc.",
    "goals": [
-    "2026-12-23"
+    "2026-12-23",
+    "2027-02-02"
    ],
    "channels": [
     "sponsor_feed",
@@ -123,6 +124,7 @@
     "2026-12-12"
    ],
    "channels": [
+    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],

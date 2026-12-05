@@ -4,7 +4,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { headlineKind, check, bound, reconcile, etWallToMs, etIso, parseFeed, sentence, timeOk, clean, norm,
-         exhibitHeadline, exhibitDate, pickRow, readControl, readState, isRetracted, pageDay, corrections, correctionHeadline, itemText, compareSource, sourcePrint, RECHECK_AT } from '../pdufa_site_src/api/_live_check.mjs';
+         exhibitHeadline, exhibitDate, pickRow, readControl, readState, isRetracted, pageDay, corrections, correctionHeadline, itemText, compareSource, sourcePrint, RECHECK_AT, sameNewsDay, newsDay, etDayStart, taglineSplit, taglineWhy, decisionKind } from '../pdufa_site_src/api/_live_check.mjs';
 import REAL from '../pdufa_site_src/api/_watch_armed.mjs';
 
 const NOW = Date.parse('2026-12-01T21:10:00Z');           // Dec 1, 2026, 4:10 PM ET
@@ -949,4 +949,176 @@ test('the right-after check, red team 20: screen-reader labels, responsive copie
   for (const x of ['Mineralys filed an amended registration statement.', 'Apnimed Files Amended Proxy Statement', 'Mineralys removed its paywall from the news release archive.',
     'Lorundrostat has not been approved in any jurisdiction for other uses.', 'It is not approved in children.'])
     assert.deepEqual(cmp(base, base.replace('<p>About', `<p>${x}</p><p>About`)), { ok: true }, x);
+});
+
+test('an SEC filing may carry a release from just before a weekend (David, Dec 4: "Add it"; red team 21)', () => {
+  // Dec 2026: Thu 10, Fri 11, Sat 12, Sun 13, Mon 14, Tue 15.
+  for (const x of ['2026-12-11', '2026-12-12']) assert.equal(newsDay('2026-12-14', x, 'edgar'), 'weekend', x);
+  for (const x of ['2026-12-13', '2026-12-14', '2026-12-15']) assert.equal(newsDay('2026-12-14', x, 'edgar'), 'same', x);
+  for (const x of ['2026-12-10', '2026-12-09', '2026-12-16', '2025-12-11', '', 'x', '2026-12-11T00:00', '2026-12-32'])
+    assert.equal(sameNewsDay('2026-12-14', x, 'edgar'), false, x);
+  // a holiday Monday (Fri release, Tue filing), a Sunday filing day, midweek two days apart, an impossible date
+  assert.equal(sameNewsDay('2026-12-15', '2026-12-11', 'edgar'), false);
+  assert.equal(sameNewsDay('2026-12-13', '2026-12-11', 'edgar'), false);
+  assert.equal(sameNewsDay('2026-12-10', '2026-12-08', 'edgar'), false);
+  assert.equal(sameNewsDay('2026-03-02', '2026-02-27', 'edgar'), true);
+  assert.equal(sameNewsDay('2026-03-02', '2026-02-30', 'edgar'), false, 'Feb 30 does not roll over to Mar 2');
+  // a sponsor feed item: one day apart only, never across the weekend
+  for (const x of ['2026-12-11', '2026-12-12']) assert.equal(sameNewsDay('2026-12-14', x, 'rss'), false, x);
+  assert.equal(newsDay('2026-12-14', '2026-12-13', 'rss'), 'same');
+  // DST: Fri Oct 30 to Mon Nov 2, 2026
+  assert.equal(newsDay('2026-11-02', '2026-10-30', 'edgar'), 'weekend');
+  assert.equal(etDayStart('2026-12-11'), Date.parse('2026-12-11T05:00:00Z'));
+
+  // Vanda's real row, the BYSANTI pattern: release Fri Dec 11, 8-K Mon Dec 14 7:00 AM ET with one release in it.
+  const r = REAL.rows.find(x => x.t === 'VNDA');
+  const title = 'Vanda Pharmaceuticals Announces FDA Approval of Quimilza (imsidolimab) for Generalized Pustular Psoriasis';
+  const mon = Date.parse('2026-12-14T12:00:00Z');
+  const A = { ...REAL, status: {}, retract: {} };
+  const it = (o, a = A) => check({ channel: 'edgar', form: '8-K', nex: 1, cik: r.cik, title, exDay: '2026-12-11', atMs: mon,
+                                   url: 'https://www.sec.gov/vnda', ...o }, a, {}, mon + 2 * 60000);
+  assert.deepEqual([it().ok, it().why, it().weekend], [true, '', true]);
+  assert.equal(it({ exDay: '2026-12-14' }).weekend, false);
+  assert.match(it({ exDay: '2026-12-10' }).why, /not the day it was published/);
+  assert.match(it({ form: '8-K/A' }).why, /amended filing/);
+  assert.match(it({ nex: 2 }).why, /more than one release/);
+  assert.match(it({ nex: undefined }).why, /more than one release/, 'a filing read before this rule is not taken');
+  // posting stopped Saturday and resumed: a person releases it; stopped the week before: it goes
+  assert.match(it({}, { ...A, stopAt: Date.parse('2026-12-12T15:00:00Z') }).why, /stopped after the release/);
+  assert.equal(it({}, { ...A, stopAt: Date.parse('2026-12-10T15:00:00Z') }).ok, true);
+  assert.match(it({}, { ...A, stopAt: Date.parse('2026-12-11T05:30:00Z') }).why, /stopped after the release/, 'stopped 12:30 AM ET Friday');
+  // the reviewed record already shows the decision: held
+  assert.match(it({}, { ...A, status: { [r.id]: { st: 'Decided' } } }).why, /already shows/);
+  // a feed item re-stamped Monday is held for its date
+  assert.match(check({ channel: 'rss', feed: 'https://ir.mineralys.com/rss', title: 'FDA Approves Lorundrostat for Hypertension',
+    atMs: Date.parse('2026-11-30T15:00:00Z'), url: 'https://ir.mineralys.com/b', fresh: true, exDay: '2026-11-27' }, ARMED, {},
+    Date.parse('2026-11-30T15:05:00Z')).why, /not the day it was published/);
+
+  // A correction the sponsor filed Friday night holds the Monday filing when looked for from the release's own day
+  // (as news-watch does for a weekend post), though not from one day back.
+  const fri9 = Date.parse('2026-12-12T02:00:00Z');
+  const corr = { channel: 'edgar', form: '8-K', cik: r.cik, title: 'Vanda Pharmaceuticals Corrects Earlier Press Release Regarding Quimilza',
+    ctitle: 'Vanda Pharmaceuticals Corrects Earlier Press Release Regarding Quimilza', exDay: '2026-12-11', url: 'https://www.sec.gov/corr',
+    atMs: fri9, key: 'edgar|corr', firstMs: fri9 + 60000, cbody: false };
+  const rec = { id: r.id, kind: 'approval', headline: title, status: 'posted',
+    source: { channel: 'edgar', url: 'https://www.sec.gov/vnda', published_at: etIso(mon) } };
+  assert.deepEqual(corrections(corr, A, { [r.id]: { ...rec, run_ms: Math.min(mon - 86400000, etDayStart('2026-12-11')) } }), [r.id]);
+  assert.deepEqual(corrections(corr, A, { [r.id]: { ...rec, run_ms: mon - 86400000 } }), [], 'one day back misses it');
+
+  // the re-read of a weekend filing: the Friday dateline stands, a move does not; a feed page never
+  const m = ARMED.rows[0];
+  const H = 'Mineralys Therapeutics Announces FDA Approval of Lorundrostat for Hypertension';
+  const ex = d => `<p>${H}</p><p>RADNOR, Pa., ${d}, 2026 (GLOBE NEWSWIRE) -- Mineralys Therapeutics today announced that the U.S. Food and Drug Administration (FDA) has approved lorundrostat for adults with hypertension.</p><p>About Mineralys</p>`;
+  const cos = [m.company];
+  const mrec = { id: m.id, kind: 'approval', headline: H, status: 'posted',
+    source: { channel: 'edgar', url: 'https://www.sec.gov/m', published_at: '2026-11-30T07:00:00-05:00' } };
+  const first = compareSource(ex('Nov. 27'), mrec, m, cos);
+  assert.equal(first.ok, true, JSON.stringify(first));
+  const mrec2 = { ...mrec, source_print: first.print };
+  assert.deepEqual(compareSource(ex('Nov. 27'), mrec2, m, cos), { ok: true });
+  assert.equal(compareSource(ex('Nov. 26'), mrec2, m, cos).why, 'the source is now dated 2026-11-26');
+  assert.equal(compareSource(ex('Nov. 26'), mrec, m, cos).why, 'the source is now dated 2026-11-26');
+  assert.equal(compareSource(ex('Nov. 27'), { ...mrec, source: { ...mrec.source, channel: 'rss' } }, m, cos).why, 'the source is now dated 2026-11-27');
+});
+
+test('one closing tagline after an approval posts only when the release opens by stating it (Vanda, Dec 12 2026)', () => {
+  // David 2026-12-04: Vanda's decision must post as soon as it is out. Vanda wrote its last two approvals with a
+  // tagline: "... Schizophrenia - A New Chemical Entity ..." (Feb 20, 2026) and "... Motion: A Historic Scientific
+  // Milestone ..." (Dec 30, 2025). The head must parse whole; the tagline is praise only; the opening states it.
+  const FEED = 'https://vandapharmaceuticalsinc.gcs-web.com/rss/news-releases.xml';
+  const U = 'https://vandapharmaceuticalsinc.gcs-web.com/news-releases/news-release-details/x';
+  const real = REAL.rows.find(r => r.t === 'VNDA' && (r.terms || []).includes('imsidolimab'));
+  assert.ok(real, 'Vanda imsidolimab is armed');
+  assert.deepEqual(real.feeds, [FEED], 'Vanda\'s own news feed is armed, so a Friday release posts before the Monday 8-K');
+  const v = { ...real, feeds: [FEED] };
+  const armed = { ...ARMED, rows: [...ARMED.rows, v], status: {}, stopped: {}, stopAt: 0, done: {} };
+  const now = Date.parse('2026-12-11T23:05:00Z');          // Fri Dec 11, 6:05 PM ET
+  const H = 'Vanda Pharmaceuticals Announces FDA Approval of QUIMILZA&trade; (imsidolimab) for the Treatment of Generalized Pustular Psoriasis';
+  const OPEN = 'WASHINGTON, Dec. 11, 2026 /PRNewswire/ -- Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) today announced that the U.S. Food and Drug Administration (FDA) has approved QUIMILZA&trade; (imsidolimab) for the treatment of generalized pustular psoriasis (GPP) in adults.';
+  const run = (title, open = OPEN, channel = 'rss') => {
+    const html = channel === 'rss' ? `<nav><a href="/">Home</a></nav><h1>${title}</h1><p>${open}</p><p>About Vanda</p>`
+      : `<p>Exhibit 99.1</p><p><b>${title}</b></p><p>${open}</p><p>About Vanda</p>`;   // an 8-K exhibit has no site menu
+    const kind = decisionKind(title);
+    const print = kind ? sourcePrint(html, channel, channel === 'edgar' ? exhibitHeadline(html, [v.company]) : title, [v.company], kind, v.terms, U, [v]) : null;
+    const it = channel === 'rss'
+      ? { channel, feed: FEED, url: U, title, atMs: now - 60000, fresh: true, exDay: pageDay(html, title), key: 'rss|' + U, print }
+      : { channel, form: '8-K', cik: v.cik, title: exhibitHeadline(html, [v.company]), exDay: exhibitDate(html), url: 'https://www.sec.gov/v', atMs: Date.parse('2026-12-14T13:30:00Z'), key: 'edgar|v', nex: 1, print };
+    return check(it, armed, {}, channel === 'rss' ? now : Date.parse('2026-12-14T13:32:00Z'));
+  };
+  for (const tag of [' - A Milestone for People Living with GPP', ': A Historic First for Patients', ' - A New Chemical Entity Opening New Horizons in Dermatology', ''])
+    assert.equal(run(H + tag).ok, true, tag + ': ' + run(H + tag).why);
+  { const e = run(H + ' - A Milestone for People Living with GPP', OPEN, 'edgar'); assert.equal(e.ok, true, 'the Monday 8-K of the Friday release: ' + e.why); }
+  // red team: a tagline that denies, delays, retracts, narrows, dates or moves it, or names another decision
+  for (const tag of [' - Report Is False', ': Decision Expected Monday', ' - Not Yet', ' - Correction', ' - Retracted', ' - First Since 2019',
+    ' - Europe Next', ' - Approved in Dogs', ': FDA Says Otherwise', ' - Complete Response Letter to Follow', ' - Under Review',
+    ' - A Milestone: Not Really', ' - Prevention Only', ' - Press Release Withdrawn', ' - Pending Label', ' - Fake', ' - Satire',
+    ' - Later This Year', ' - 47 Years', ' -- Milestone', ' - Statement From the Company', ' - Says Analyst', ' - If Approved'])
+    assert.equal(run(H + tag).ok, false, tag);
+  // the opening must state the approval plainly, or a tagline never posts
+  for (const o of [OPEN.replace('has approved', 'has issued a complete response letter for'), OPEN.replace('has approved', 'may approve'),
+    OPEN.replace('has approved', 'has not approved'), OPEN.replace('has approved', 'is expected to approve'),
+    OPEN.replace('today announced that the U.S. Food and Drug Administration (FDA) has approved QUIMILZA&trade; (imsidolimab)', 'today announced news')])
+    assert.equal(run(H + ' - A Milestone for GPP', o).ok, false, o.slice(60, 160));
+  // a head that does not parse whole never gets a tagline's pass
+  assert.equal(run('Vanda Announces FDA Approval of QUIMILZA (imsidolimab) in Dogs - A Milestone').ok, false);
+  assert.equal(run('FDA Approval of QUIMILZA (imsidolimab) Is Untrue - A Milestone for GPP').ok, false);
+  // a letter never takes a tagline
+  assert.equal(decisionKind('Vanda Pharmaceuticals Receives Complete Response Letter for Imsidolimab for Generalized Pustular Psoriasis - Plans to Meet FDA'), null);
+  assert.equal(taglineSplit('Short - x'), null, 'a head under 20 characters is not a head');
+  assert.equal(taglineWhy('A Milestone for GPP', v, armed.rows), '');
+  assert.match(taglineWhy('Also Lorundrostat', v, armed.rows), /another armed application|says/);
+  // red team, Dec 4 (round 1): a tagline is a short list of plain words, never a list of bad ones
+  for (const tag of [' - Scrapped', ' - Vetoed', ': Bid Fails', ' - Embargoed Copy', ' - A Work of Fiction', ' - Reportedly',
+    ' - Response Letter Issued', ' - In Dogs and Cats', ' - Vanda Disputes', ' - Under Appeal', ' - Fa&shy;ke', ' - Fa<b></b>ke',
+    ' - Fa&lrm;ke', ' - Ret&ZeroWidthSpace;racted', ' - A Decade On', ' - Scotland', ' - Provisional', ' - With Spesolimab'])
+    for (const ch of ['rss', 'edgar']) assert.equal(run(H + tag, OPEN, ch).ok, false, ch + tag);
+  // the opening is one plain shape, naming this drug, with nothing in its paragraph that undoes, delays or doubts it
+  const P = 'WASHINGTON, Dec. 11, 2026 /PRNewswire/ -- Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) ';
+  for (const o of ['today announced that the FDA has declined to grant approval of QUIMILZA (imsidolimab) for GPP.',
+    'today announced that the FDA has refused approval of QUIMILZA (imsidolimab) for GPP.',
+    'today announced that the FDA postponed its approval decision on QUIMILZA (imsidolimab) for GPP.',
+    'today announced that the FDA approved the Investigational New Drug application for imsidolimab.',
+    'today announced that the FDA approved QUIMILZA (imsidolimab) for GPP in December 2025.',
+    'today announced that the FDA has approved QUIMILZA (imsidolimab) for GPP. The approval was later revoked.',
+    'today announced that the FDA has n<i></i>ot approved QUIMILZA (imsidolimab) for GPP.',
+    'today announced that the FDA has n&shy;ot approved QUIMILZA (imsidolimab) for GPP.',
+    'today disputed claims that the FDA approved QUIMILZA (imsidolimab) for GPP.',
+    'today announced that the FDA has approved QUIMILZA (imsidolimab) for GPP in Japan.',
+    'today announced that the FDA has approved QUIMILZA (imsidolimab) for GPP, subject to a pre-approval inspection.'])
+    for (const ch of ['rss', 'edgar']) assert.equal(run(H + ' - A Milestone for GPP', P + o, ch).ok, false, ch + ' ' + o);
+  for (const o of [OPEN.replace('in adults.', 'in adults. QUIMILZA is the first IL-36 receptor antibody for GPP.'),
+    OPEN.replace('(GPP) in adults', '(GPP) flares in adults and pediatric patients 12 years of age and older weighing at least 40 kg')])
+    for (const ch of ['rss', 'edgar']) assert.equal(run(H + ' - A Milestone for People Living with GPP', o, ch).ok, true, ch + ' ' + o);
+  // one sponsor's opening never vouches for its other drug (Praxis has two armed rows)
+  const px = REAL.rows.filter(x => Number(x.cik) === 1689548);
+  if (px.length > 1) {
+    const pt = 'Praxis Precision Medicines Announces FDA Approval of Ulixacaltamide for the Treatment of Essential Tremor - A Milestone for Patients';
+    const ph = `<p>Exhibit 99.1</p><p><b>${pt}</b></p><p>BOSTON, Dec. 21, 2026 /PRNewswire/ -- Praxis Precision Medicines, Inc. (Nasdaq: PRAX) today announced that the U.S. FDA has approved relutrigine for the treatment of developmental and epileptic encephalopathy, and that ulixacaltamide for essential tremor remains on track for its goal date.</p><p>About Praxis</p>`;
+    const pcos = px.map(x => x.company), phd = exhibitHeadline(ph, pcos);
+    const ppr = sourcePrint(ph, 'edgar', phd, pcos, decisionKind(phd), px.flatMap(x => x.terms), '', px);
+    const at = Date.parse('2026-12-21T13:30:00Z');
+    const RA = { ...REAL, status: {}, stopped: {}, stopAt: 0, done: {} };
+    assert.equal(check({ channel: 'edgar', form: '8-K', cik: 1689548, title: phd, exDay: exhibitDate(ph), url: 'https://www.sec.gov/p', atMs: at, key: 'edgar|p', nex: 1, print: ppr }, RA, {}, at + 120000).ok, false);
+  }
+  // a later headline that is the posted one with a tagline that is not plain praise pauses the post
+  const PH = 'Vanda Pharmaceuticals Announces FDA Approval of QUIMILZA (imsidolimab) for the Treatment of Generalized Pustular Psoriasis';
+  const src = '2026-12-11T23:04:00Z';
+  const vpub = { [v.id]: { status: 'posted', kind: 'approval', headline: PH, source: { url: U, published_at: src }, run_ms: Date.parse(src) + 60000 } };
+  const later = t => ({ channel: 'edgar', cik: v.cik, form: '8-K', title: t, ctitle: t + ' ' + OPEN, url: 'https://www.sec.gov/z', atMs: Date.parse('2026-12-14T13:30:00Z'), firstMs: Date.parse('2026-12-14T13:31:00Z') });
+  for (const tg of [' - Scrapped', ' - Embargoed Copy', ': Bid Fails', ' - A Work of Fiction']) assert.deepEqual(corrections(later(PH + tg), armed, vpub), [v.id], tg);
+  assert.deepEqual(corrections(later(PH + ' - A Milestone for GPP'), armed, vpub), [], 'its own 8-K with a plain tagline is the same release');
+  // red team, Dec 4 (round 2): the dateline paragraph itself decides, read whole and seen whole
+  const D = 'Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) today announced that the U.S. Food and Drug Administration (FDA) has approved QUIMILZA&trade; (imsidolimab) for the treatment of generalized pustular psoriasis (GPP) in adults.';
+  for (const o of [P + 'Vanda issued the release below in error. It should be disregarded.</p><p>' + D,
+    P + 'Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) today announced that the FDA has <del>approved</del> not approved QUIMILZA (imsidolimab) for GPP.</p><p>' + D,
+    P + D + ' The approval was subsequently annulled.', P + D + ' This release was issued prematurely; please disregard it.',
+    'THIS IS A DRILL. ' + P + D, 'DRAFT FOR USE UPON APPROVAL: ' + P + D,
+    P + 'SPOOF today announced that the FDA has approved QUIMILZA (imsidolimab) for GPP.',
+    P + 'Acme Corp. (Nasdaq: ACME) today announced that the FDA has approved QUIMILZA (imsidolimab) for GPP.',
+    P + 'Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) today announced that the FDA has <img src=x.png alt="NOT"> approved QUIMILZA (imsidolimab) for GPP.'])
+    for (const ch of ['rss', 'edgar']) assert.equal(run(H + ' - A Milestone for GPP', o, ch).ok, false, ch + ' ' + o.slice(0, 120));
+  for (const tg of [' Revoked', ' Vacated', ' (Scrapped)', ' | Revoked', ', Then Revoked', ' Is Vacated by Court', ' Suspended', ' Overturned'])
+    assert.deepEqual(corrections(later(PH + tg), armed, vpub), [v.id], tg);
+  const upub = { [v.id]: { ...vpub[v.id], headline: PH.replace('FDA', 'U.S. FDA') } };
+  assert.deepEqual(corrections(later(PH + ' - Scrapped'), armed, upub), [v.id], 'a posted headline that reads the same in other letters');
 });

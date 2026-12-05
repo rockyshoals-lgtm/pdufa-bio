@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 584,
-"last_sha": "bbd37d340a64c55e661010fd9bc8fc583e6392d4",
-"last_ts": "2026-12-03 16:14 ET",
+"versions": 594,
+"last_sha": "c0a0866b22028f87c7326c53bbe000943c7d8b47",
+"last_ts": "2026-12-04 15:54 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -41130,6 +41130,42 @@
 "name": "Annamycin (naxtarubicin), MIRACLE Part A Preliminary blinded FLT3 subgroup data",
 "st_was": "",
 "st_now": "Reported"
+},
+{
+"sha": "80a419433f6919bb8d39a521b77969d2564984b9",
+"ts": "2026-12-04 00:37 ET",
+"id": "conf_aes_2026-12-04",
+"field": "st",
+"old": "Scheduled",
+"new": "In progress",
+"t": "AES",
+"name": "American Epilepsy Society Annual Meeting",
+"st_was": "Scheduled",
+"st_now": "In progress"
+},
+{
+"sha": "80a419433f6919bb8d39a521b77969d2564984b9",
+"ts": "2026-12-04 00:37 ET",
+"id": "conf_esmo asia_2026-12-04",
+"field": "st",
+"old": "Scheduled",
+"new": "In progress",
+"t": "ESMO Asia",
+"name": "ESMO Asia Congress",
+"st_was": "Scheduled",
+"st_now": "In progress"
+},
+{
+"sha": "cdb91ea9a7ce475791d568e4636e7179e65a0776",
+"ts": "2026-12-04 04:52 ET",
+"id": "readout_ints_2026-12-10",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "INTS",
+"name": "INT230-6, INVINCIBLE-4-SAKK 66/22 Efficacy and safety, first 14 patients (SABCS 2026…",
+"st_was": "",
+"st_now": "Guided"
 }
 ]
 }

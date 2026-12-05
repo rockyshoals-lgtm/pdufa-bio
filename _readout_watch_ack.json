@@ -359,6 +359,10 @@
   {
    "id": "readout_incy_2026-10-15",
    "reason": "Ruling 2026-10-03: recorded as the registry states it (ACTIVE_NOT_RECRUITING, primary completion ACTUAL 2026-10-15); served as '... per registry'; no outcome inferred."
+  },
+  {
+   "id": "readout_kpti_2026-09-15",
+   "reason": "Ruling 2026-10-03: recorded as the registry states it (TERMINATED, primary completion ACTUAL 2026-09-15); served as '... per registry'; no outcome inferred."
   }
  ],
  "note": "Reviewed readout-watcher signals. Shrink this list; never grow it silently."

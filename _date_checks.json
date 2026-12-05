@@ -2452,18 +2452,32 @@
    "note": "Re-opened Molecular Partners' 2026-11-05 release by an independent red-team pass on 2026-11-26: NACLC poster Saturday, December 5, 2026, 4:15 - 5:45 pm MST."
   },
   "readout_olma_2026-12-11": {
-   "checked": "2026-11-27",
+   "checked": "2026-12-04",
    "verdict": "CONFIRMED",
    "source": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136",
-   "by": "manual",
-   "note": "Re-opened Olema's Nov 4, 2026 release: poster PS10-11, Friday Dec 11, 2026, 7:00-8:30 AM CT."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-27",
+    "verdict": "CONFIRMED",
+    "source": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136",
+    "by": "manual",
+    "note": "Re-opened Olema's Nov 4, 2026 release: poster PS10-11, Friday Dec 11, 2026, 7:00-8:30 AM CT."
+   }
   },
   "readout_bctx_2026-12-11-briaimt": {
-   "checked": "2026-11-27",
+   "checked": "2026-12-04",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
-   "by": "manual",
-   "note": "Re-opened BriaCell's Nov 24, 2026 release: poster P5-13-20, Friday Dec 11, 2026, 12:30-2:00 PM CST."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-27",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
+    "by": "manual",
+    "note": "Re-opened BriaCell's Nov 24, 2026 release: poster P5-13-20, Friday Dec 11, 2026, 12:30-2:00 PM CST."
+   }
   },
   "readout_aapg_2026-12-13": {
    "checked": "2026-12-02",
@@ -2984,11 +2998,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_iva_2026-12-31": {
-   "checked": "2026-11-27",
+   "checked": "2026-12-04",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/23/3408877/0/en/inventiva-reports-unaudited-2026-third-quarter-financial-results.html",
-   "by": "manual",
-   "note": "Inventiva Q3 release Nov 23: NATiV3 topline expected Q4 2026; the one record after IVEVF and IVA337 duplicates retired"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-27",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/23/3408877/0/en/inventiva-reports-unaudited-2026-third-quarter-financial-results.html",
+    "by": "manual",
+    "note": "Inventiva Q3 release Nov 23: NATiV3 topline expected Q4 2026; the one record after IVEVF and IVA337 duplicates retired"
+   }
   },
   "readout_janx_2027-06-30": {
    "checked": "2026-11-25",
@@ -6260,11 +6281,18 @@
    "note": "Retired 2026-11-27: registry row for NCT04849728 duplicated readout_iva_2026-12-31"
   },
   "readout_annx_2026-10-15": {
-   "checked": "2026-11-27",
+   "checked": "2026-12-04",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398918/0/en/annexon-reports-third-quarter-2026-financial-results-business-updates-and-key-anticipated-milestones.html",
-   "by": "manual",
-   "note": "Annexon Q3 release Nov 9: ARCHER II Month 15 primary endpoint assessment on track for Q4 2026"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-11-27",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398918/0/en/annexon-reports-third-quarter-2026-financial-results-business-updates-and-key-anticipated-milestones.html",
+    "by": "manual",
+    "note": "Annexon Q3 release Nov 9: ARCHER II Month 15 primary endpoint assessment on track for Q4 2026"
+   }
   },
   "readout_goss_2026-12-15": {
    "checked": "2026-11-27",
@@ -7159,6 +7187,13 @@
    "checked": "2026-12-03",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/03/3414737/0/en/moleculin-reports-complete-remissions-of-38-n-8-flt3-mutated-aml-subjects-after-a-single-cycle-in-pivotal-miracle-trial.html",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
+  },
+  "readout_ints_2026-12-10": {
+   "checked": "2026-12-04",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/intensity-therapeutics-invincible-4-study-data-accepted-for-a-reception-session-poster-presentation-at-the-san-antonio-breast-cancer-symposium-sabcs-302956219.html",
    "by": "red_team_at_apply",
    "note": "red team FIX before apply"
   }

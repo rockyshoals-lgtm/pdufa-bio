@@ -386,8 +386,12 @@ def hub_snippets(rel, rows, counts):
     db = counts.get("crl_db")
     if rel == "calendar":
         # Keyword-first: "FDA Calendar 2026" is the phrase /calendar ranks on (see the note above), so it stays first.
-        return (f"FDA Calendar 2026: {len(rows)} PDUFA Dates, Approvals and CRLs | pdufa.bio",
-                "2026 PDUFA dates by month, from company filings, press releases and FDA notices, with drug, "
+        # 2026-12-04: the year is the grid's own, read from its rows, so the title cannot keep saying 2026 once the
+        # calendar shows 2027 months (it was a literal). A grid spanning two years names both.
+        yrs = sorted({r["date"][0] for r in rows if r["date"]}) or [_eastern_today().year]
+        label = str(yrs[0]) if len(yrs) == 1 else f"{yrs[0]}-{yrs[-1]}"
+        return (f"FDA Calendar {label}: {len(rows)} PDUFA Dates, Approvals and CRLs | pdufa.bio",
+                f"{label} PDUFA dates by month, from company filings, press releases and FDA notices, with drug, "
                 "company and indication. Decided dates show the approval or CRL.")
     if rel == "decisions":
         d = f"FDA decisions by date: {ap} approvals and {crl} Complete Response Letters"
@@ -395,12 +399,66 @@ def hub_snippets(rel, rows, counts):
         d += f", and a database of {db} CRLs the FDA has released." if db else "."
         return f"FDA Decisions Archive: {ap} Approvals and {crl} CRLs by Date | pdufa.bio", d
     # homepage: without both counts the sentence is too thin to beat the description already on the page, so keep that
-    title = "PDUFA Dates 2026: FDA Decision Calendar and CRL Database | pdufa.bio"
+    title = f"PDUFA Dates {home_years()}: FDA Decision Calendar and CRL Database | pdufa.bio"
     if not (src and db):
         return title, None
+    # 2026-12-04 (Bing 3 months to Dec 2: "pdufa" 3.1K impressions at 0.62% CTR, the homepage 8.5K at 1.04%, both
+    # around position 6): the description now opens with the one fact a searcher came for, the next goal date, read
+    # from /calendar's own rows like every other figure here. No next date, no clause.
+    nxt = next_goal_clause()
+    if nxt:
+        # kept near 155 characters so the CRL database, the part rivals lack, is not cut off the snippet
+        for d in (f"{nxt} Upcoming goal dates, {ap + crl} dated FDA decisions ({src} source-linked) and "
+                  f"{db} CRLs the FDA has released.",
+                  f"{nxt} Upcoming goal dates, {ap + crl} dated FDA decisions and {db} CRLs the FDA has released.",
+                  f"{nxt} Plus {ap + crl} dated FDA decisions and {db} FDA-released CRLs."):
+            if len(d) <= HOME_DESC_MAX:
+                return title, d
     d = f"Upcoming PDUFA dates and {ap + crl} dated FDA decisions"
     d += f", {src} linked to a primary source, plus a database of {db} CRLs the FDA has released."
     return title, d
+
+
+HOME_DESC_MAX = 158   # fix_meta_lengths.DESC_MAX: a longer description is cut there, later in the rebuild
+
+
+def home_years():
+    """'2026', or '2026-2027' from October on once goal dates for next year are published on /calendar's year pages,
+    so the homepage title stops reading as last year's when searchers start typing the new year."""
+    td = _eastern_today()
+    later, first_year = later_rows(td.isoformat())
+    if td.month >= 10 and later and first_year == td.year + 1:
+        return f"{td.year}-{td.year + 1}"
+    return str(td.year)
+
+
+NEXT_ROW = re.compile(r"^(?P<tk>[A-Z0-9.]+(?:\s*/\s*[A-Z0-9.]+)*) \u00b7 (?P<iso>\d{4}-\d{2}-\d{2}) (?P<drug>[^:]+):")
+
+
+def next_goal_clause():
+    """'Next PDUFA date: Imsidolimab (ANAB/VNDA), Dec 12, 2026.' from the earliest pending, dated, non-estimate row on
+    /calendar (the same rows its lede counts). Several rows on that day: the first, '+ N more'. None when unreadable."""
+    f = os.path.join(SITE, "calendar", "index.html")
+    if not os.path.exists(f):
+        return None
+    doc = open(f, encoding="utf-8", errors="replace").read()
+    today = _eastern_today().isoformat()
+    rows = [r for r in parse(re.sub(re.escape(B) + ".*?" + re.escape(E), "", doc, flags=re.S))
+            if not (r["approved"] or r["crl"] or r["est"]) and r["iso"] and r["iso"] >= today]
+    if not rows:
+        return None
+    day = min(r["iso"] for r in rows)
+    same = [r for r in rows if r["iso"] == day]
+    m = NEXT_ROW.match(same[0]["text"])
+    if not m or m.group("iso") != day:
+        return None
+    drug = re.sub(r"\s*\([^)]*\)", "", m.group("drug")).strip()
+    tk = re.sub(r"\s*/\s*", "/", m.group("tk"))
+    if not drug:
+        return None
+    y, mo, d = (int(x) for x in day.split("-"))
+    more = f" and {len(same) - 1} more" if len(same) > 1 else ""
+    return f"Next PDUFA date: {drug} ({tk}){more}, {MONTHS[mo - 1][:3]} {d}, {y}."
 
 
 TARGETS = ["calendar", "decisions", "decisions/approvals", "decisions/crl", "readouts", "adcomm"]
