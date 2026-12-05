@@ -1,6 +1,6 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 67,
+ "consecutive_held_runs": 74,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
   {
@@ -8,14 +8,14 @@
    "row_id": "drug:abs-201-headline",
    "key": "abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
    "text": "/drug/abs-201-headline fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain 'headline' appears with approval language",
-   "first_seen": "2026-12-03T21:01:08Z"
+   "first_seen": "2026-12-04T18:51:59Z"
   },
   {
    "source": "drug_pages",
    "row_id": "drug:licaminlimab-predict-1",
    "key": "licaminlimab-predict-1|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
    "text": "/drug/licaminlimab-predict-1 fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain 'predict' appears with approval language",
-   "first_seen": "2026-12-03T21:01:08Z"
+   "first_seen": "2026-12-04T18:51:59Z"
   },
   {
    "source": "drug_pages",
@@ -109,11 +109,32 @@
    "first_seen": "2026-11-27T06:08:08Z"
   },
   {
+   "source": "sponsor_feed",
+   "row_id": "pdufa_rhhby_2026-12-31_sle",
+   "key": "pdufa_rhhby_2026-12-31_sle|https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste",
+   "text": "[decision] 2026-12-04 \"FDA Approves Genentech’s Gazyva for Systemic Lupus Erythematosus, the Most Common Form of Lupus\" [Gazyva] https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste",
+   "first_seen": "2026-12-04T18:51:59Z"
+  },
+  {
    "source": "edgar_8k",
    "row_id": "pdufa_insm_2027-01-28",
    "key": "pdufa_insm_2027-01-28|0001140361-26-045364",
    "text": "8-K 2026-11-24 [ARIKAYCE] ARIKAYCE was approved by FDA using the limited population pathway. https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/ef20086426_ex99-1.htm",
    "first_seen": "2026-11-29T21:20:14Z"
+  },
+  {
+   "source": "fmp_press",
+   "row_id": "pdufa_rhhby_2026-12-31_sle",
+   "key": "pdufa_rhhby_2026-12-31_sle|https://www.globenewswire.com/news-release/2026/12/04/3415768/0/en/fda-approves-roche-s-gazyva-gazyvaro-for-systemic-lupus-erythematosus-the-most-common-form-of-lupus.html",
+   "text": "[decision] 2026-12-04 11:45:00 ET \"FDA approves Roche's Gazyva/Gazyvaro for systemic lupus erythematosus, the most common form of lupus\" [Gazyva] https://www.globenewswire.com/news-release/2026/12/04/3415768/0/en/fda-approves-roche-s-gazyva-gazyvaro-for-systemic-lupus-erythematosus-the-most-common-form-of-lupus.html",
+   "first_seen": "2026-12-04T18:51:59Z"
+  },
+  {
+   "source": "fmp_press",
+   "row_id": "pdufa_rhhby_2026-12-31_sle",
+   "key": "pdufa_rhhby_2026-12-31_sle|https://www.businesswire.com/news/home/20261204794822/en/FDA-Approves-Genentech%E2%80%99s-Gazyva-for-Systemic-Lupus-Erythematosus-the-Most-Common-Form-of-Lupus/",
+   "text": "[decision] 2026-12-04 11:45:00 ET \"FDA Approves Genentech's Gazyva for Systemic Lupus Erythematosus, the Most Common Form of Lupus\" [Gazyva] https://www.businesswire.com/news/home/20261204794822/en/FDA-Approves-Genentech%E2%80%99s-Gazyva-for-Systemic-Lupus-Erythematosus-the-Most-Common-Form-of-Lupus/",
+   "first_seen": "2026-12-04T18:51:59Z"
   }
  ],
  "issued_keys": [
@@ -174,10 +195,13 @@
   "fda_drugs_feed|pdufa_rhhby_2026-11-30_pmn|http://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-treat-adults-primary-membranous-nephropathy",
   "fda_drugs_feed|pdufa_rhhby_2026-12-31_sle|http://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-treat-adults-primary-membranous-nephropathy",
   "fda_press|press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis",
+  "fmp_press|pdufa_rhhby_2026-12-31_sle|https://www.businesswire.com/news/home/20261204794822/en/FDA-Approves-Genentech%E2%80%99s-Gazyva-for-Systemic-Lupus-Erythematosus-the-Most-Common-Form-of-Lupus/",
+  "fmp_press|pdufa_rhhby_2026-12-31_sle|https://www.globenewswire.com/news-release/2026/12/04/3415768/0/en/fda-approves-roche-s-gazyva-gazyvaro-for-systemic-lupus-erythematosus-the-most-common-form-of-lupus.html",
   "sponsor_feed|pdufa_ino_2026-10-30|https://ir.inovio.com/news/news-details/2026/INOVIO-Announces-FDA-Accelerated-Approval-of-VOCERYQ-an-Immunotherapy-to-Reduce-the-Frequency-of-Surgery-in-Adults-with-Recurrent-Respiratory-Papillomatosis-RRP/default.aspx",
   "sponsor_feed|pdufa_ird_2026-10-17|https://ir.opusgtx.com/press-releases/detail/546/opus-genetics-announces-fda-approval-of-phentolamine-ophthalmic-solution-0-75-for-the-treatment-of-presbyopia",
   "sponsor_feed|pdufa_regn_2026-11-30|https://investor.regeneron.com/news-releases/news-release-details/livsayistm-cemdisiran-approved-fda-first-and-only-sirna-therapy",
-  "sponsor_feed|pdufa_rhhby_2026-11-30|https://www.gene.com/media/press-releases/15145/2026-11-23/fda-approves-genentechs-wilserdly-girede"
+  "sponsor_feed|pdufa_rhhby_2026-11-30|https://www.gene.com/media/press-releases/15145/2026-11-23/fda-approves-genentechs-wilserdly-girede",
+  "sponsor_feed|pdufa_rhhby_2026-12-31_sle|https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste"
  ],
  "last_clear_run": "2026-11-25T05:47:00Z",
  "email_status": "mention-issue (already open)"

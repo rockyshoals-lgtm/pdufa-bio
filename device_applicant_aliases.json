@@ -525,6 +525,47 @@
    "source": "https://www.sec.gov/Archives/edgar/data/1800/000162828025007110/subsidiariesofabbottlabora.htm",
    "note": "Abbott's subsidiaries list as of January 31, 2025 (10-K Exhibit 21) includes St. Jude Medical, LLC. Abbott completed its acquisition of St. Jude Medical on Jan 4, 2017 (as in the ABBOTT MEDICAL alias); earlier decisions get no ticker. Read 2026-12-04.",
    "owned_from": "2017-01-04"
+  },
+  "Owlet Babycare, Inc.": {
+   "ticker": "OWLT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1816708/000162828024010048/ex-211owletincsubsidiaries2.htm",
+   "note": "Owlet, Inc.'s Exhibit 21.1 to its FY2023 10-K lists Owlet Baby Care, Inc. (Delaware) as its subsidiary. Read 2026-12-04."
+  },
+  "Opko Diagnostics, LLC": {
+   "ticker": "OPK",
+   "source": "https://www.sec.gov/Archives/edgar/data/944809/000094480919000017/opk-1231201810kex21.htm",
+   "note": "OPKO Health's Exhibit 21 to its FY2018 10-K lists OPKO Diagnostics, LLC (Delaware). Read 2026-12-04."
+  },
+  "Alere Scarborough, Inc.": {
+   "ticker": "ABT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1800/000104746919000624/a2237733zex-21.htm",
+   "note": "Abbott's Exhibit 21 (as of January 31, 2019) lists Alere Scarborough, Inc.; Abbott's release of Oct. 4, 2017 says the Alere acquisition closed on Oct. 3, 2017. Read 2026-12-04.",
+   "owned_from": "2017-10-03"
+  },
+  "Cardinalhealth": {
+   "ticker": "CAH",
+   "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190007A.pdf",
+   "note": "FDA's approval order of August 7, 2020 for P190007 is addressed to Cardinal Health, 777 West Street, Mansfield, MA; CAH is Cardinal Health, Inc. Read 2026-12-04."
+  },
+  "LabCorp Drug Development": {
+   "ticker": "LH",
+   "source": "https://ir.labcorp.com/node/36111",
+   "note": "Labcorp's release of April 29, 2024, after the June 30, 2023 Fortrea spin-off, says the FDA approved its nAbCyte Anti-AAVRh74var HB-FE Assay, the device in HDE H230005 (decision 2024-04-25). Read 2026-12-04."
+  },
+  "Diasorin Molecular, LLC": {
+   "ticker": "DSRNY",
+   "source": "https://us.diasorin.com/sites/default/files/annual-interim-reports/2024%20Annual%20Report_eng.pdf",
+   "note": "DiaSorin S.p.A.'s 2024 Annual Report lists Diasorin Molecular LLC in the group structure (section 1.1.4). DSRNY is DiaSorin SpA/ADR in sec_company_tickers.json, as for the DiaSorin, Inc. entry. Read 2026-12-04."
+  },
+  "QIAGEN Manchester, Ltd.": {
+   "ticker": "QGEN",
+   "source": "https://www.sec.gov/Archives/edgar/data/1015820/000101582013000005/a201220-flistofsubsidiarie.htm",
+   "note": "QIAGEN N.V.'s 20-F subsidiary list as of December 31, 2012 (and the 2011 list) names QIAGEN Manchester Ltd. (UK); FDA's July 6, 2012 approval order for P110030 is addressed to QIAGEN Manchester, Ltd. Read 2026-12-04."
+  },
+  "Roche": {
+   "ticker": "RHHBY",
+   "source": "https://diagnostics.roche.com/content/dam/diagnostics/Blueprint/en/pdf/rmd/roche-receives-fda-approval-for-cobas-egfr-mutation-test-v2-as-a-companion-diagnostic-for-non-small-cell-lung-cancer-therapies.pdf",
+   "note": "Roche's own release of Nov 13, 2015 (Pleasanton; OTCQX: RHHBY) announces FDA approval of the cobas EGFR Mutation Test v2; FDA's approval orders for P120019 (May 14, 2013) and P120019S007 (Nov 13, 2015) are addressed to Roche Molecular Systems, Inc., Pleasanton, CA. Read 2026-12-04."
   }
  }
 }

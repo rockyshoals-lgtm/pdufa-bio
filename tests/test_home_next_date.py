@@ -13,6 +13,9 @@ published (from October). Checks:
      carries, the description fits fix_meta_lengths.DESC_MAX (so the later trim never cuts it), and the og: and
      twitter: mirrors say the same.
 
+  3. the /calendar title year comes from its own rows (one year, or "2026-2027" when the grid spans two), so it
+     cannot keep a literal 2026 once the grid shows 2027 months; the built /calendar title names its rows' year(s).
+
 Plants (must FAIL): PLANT=wrong (a clause naming a drug no calendar row carries); PLANT=long (a 190-character
 description).
 
@@ -109,9 +112,29 @@ def test_built_homepage():
     assert not bad, "\n".join(bad)
 
 
+def test_calendar_title_year():
+    R = lambda y, m: {"date": (y, m), "approved": False, "crl": False}  # noqa: E731
+    bad = []
+    for rows, want in (([R(2026, 6), R(2026, 12)], "FDA Calendar 2026:"),
+                       ([R(2027, 1), R(2027, 3)], "FDA Calendar 2027:"),
+                       ([R(2026, 12), R(2027, 1)], "FDA Calendar 2026-2027:")):
+        t = h.hub_snippets("calendar", rows, {})[0]
+        if not t.startswith(want):
+            bad.append(f"calendar title {t!r}, expected it to start {want!r}")
+    cal = open(CAL, encoding="utf-8", errors="replace").read()
+    rows = h.parse(re.sub(re.escape(h.B) + ".*?" + re.escape(h.E), "", cal, flags=re.S))
+    yrs = sorted({r["date"][0] for r in rows if r["date"]})
+    m = re.search(r"<title>FDA Calendar ([\d-]+):", cal)
+    if yrs and m:
+        want = str(yrs[0]) if len(yrs) == 1 else f"{yrs[0]}-{yrs[-1]}"
+        if m.group(1) != want:
+            bad.append(f"built /calendar title says {m.group(1)}, its rows cover {want}")
+    assert not bad, "\n".join(bad)
+
+
 if __name__ == "__main__":
     fails = 0
-    for t in (test_next_goal_clause, test_built_homepage):
+    for t in (test_next_goal_clause, test_built_homepage, test_calendar_title_year):
         try:
             t()
             print(f"PASS {t.__name__}")

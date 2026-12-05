@@ -4732,8 +4732,8 @@
    "id": "DEN230092",
    "pathway": "De Novo",
    "product_code": "SBT",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "DSRNY",
+   "ticker_match": "alias",
    "trade_name": "Simplexa C. auris Direct, Simplexa C. auris Positive Control Pack, Simplexa C. auris Sample Prep Kit (MOL3950, MOL3960, MOL5390)"
   },
   {
@@ -5974,8 +5974,8 @@
    "id": "DEN220091",
    "pathway": "De Novo",
    "product_code": "QYU",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "OWLT",
+   "ticker_match": "alias",
    "trade_name": "Dream Sock"
   },
   {
@@ -11471,8 +11471,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "CAH",
+   "ticker_match": "alias",
    "trade_name": "Cardinal Health Multifunctional Defibrillation Electrode"
   },
   {
@@ -12515,8 +12515,8 @@
    "id": "DEN180014",
    "pathway": "De Novo",
    "product_code": "QFA",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "ABT",
+   "ticker_match": "alias",
    "trade_name": "WOUNDCHEK Bacterial Status"
   },
   {
@@ -13653,8 +13653,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "OPK",
+   "ticker_match": "alias",
    "trade_name": "Sangia Total PSA Test"
   },
   {
@@ -19423,8 +19423,8 @@
    "supplement_number": "S007",
    "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
    "supplement_type": "Panel Track",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "COBAS EGFR MUTATION TEST V2"
   },
   {
@@ -22729,8 +22729,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "RHHBY",
+   "ticker_match": "alias",
    "trade_name": "COBAS EGFR MUTATION TEST"
   },
   {
@@ -23450,8 +23450,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "QGEN",
+   "ticker_match": "alias",
    "trade_name": "THERASCREEN KRAS RGQ PCR KIT"
   },
   {
