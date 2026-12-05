@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-05",
  "horizon_days": 60,
  "sponsors": {
   "AGIO": {
@@ -8,6 +8,7 @@
     "2027-02-01"
    ],
    "channels": [
+    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -30,6 +31,7 @@
     "2026-12-17"
    ],
    "channels": [
+    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
