@@ -18276,39 +18276,39 @@
 "verdict": "NEUTRAL"
 },
 "/readouts/2026/november": {
-"checked": "2026-11-29",
+"checked": "2026-12-04",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/readouts/2026/october": {
-"checked": "2026-11-29",
+"checked": "2026-12-04",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/readouts/2026/september": {
-"checked": "2026-11-29",
+"checked": "2026-12-04",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/readouts/2027/april": {
-"checked": "2026-11-29",
+"checked": "2026-12-04",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/readouts/2027/august": {
-"checked": "2026-11-29",
+"checked": "2026-12-04",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/readouts/2027/december": {
-"checked": "2026-11-29",
+"checked": "2026-12-04",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/readouts/2027/february": {
@@ -18324,13 +18324,13 @@
 "verdict": "PASS"
 },
 "/readouts/2027/july": {
-"checked": "2026-11-29",
+"checked": "2026-12-04",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/readouts/2027/june": {
-"checked": "2026-11-29",
+"checked": "2026-12-04",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
