@@ -26090,9 +26090,9 @@ export default [
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/25/3410154/0/en/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://ir.cgoncology.com/news-releases/news-release-details/late-breaking-cretostimogene-grenadenorepvec-data-society",
+  "ua": "2026-12-05T02:09:09Z",
   "_d": {
    "nct_id": null,
    "indication": "high-risk BCG-exposed or BCG-unresponsive NMIBC",
@@ -26118,10 +26118,17 @@ export default [
      "date": "2026-12-04",
      "changed": "2026-11-26",
      "why": "Re-sourced to the company's newest statement (press release 2026-11-25): “December 4, 2026, 3:45-3:50 p.m. PT (SUO late-breaking…”. Was 2026-12-04 (month)."
+    },
+    {
+     "date": "2026-12-04",
+     "changed": "2026-12-04",
+     "why": "The company's release of 2026-12-04 reports this readout; a reported row carries the day it was reported. Was 2026-12-04 (day)."
     }
    ],
    "ta_basis": "Company release: indication stated as BCG-exposed high-risk and BCG-unresponsive NMIBC",
-   "date_quote": "December 4, 2026, from 3:45-3:50 p.m. PT"
+   "date_quote": "December 4, 2026, from 3:45-3:50 p.m. PT",
+   "review": "CG Oncology reported this readout on 2026-12-04: “Late-Breaking Cretostimogene Grenadenorepvec Data at the Society of Urologic Oncology’s Annual Meeting Continue to Reinforce Its Potential as a Backbone Therapy Across the NMIBC Disease Spectrum” (press release).",
+   "reported_source_url": "https://ir.cgoncology.com/news-releases/news-release-details/late-breaking-cretostimogene-grenadenorepvec-data-society"
   }
  },
  {
@@ -28334,15 +28341,15 @@ export default [
   "id": "readout_xene_2026-12-07",
   "t": "XENE",
   "company": "Xenon Pharmaceuticals Inc.",
-  "d": "2026-12-07",
+  "d": "2026-12-04",
   "dp": "day",
   "name": "azetukalner Phase 3/ integrated long-term analyses (AES 2026) Integrated safety and…",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/24/3409267/33485/en/xenon-to-present-new-azetukalner-data-in-focal-seizures-at-aes-2026.html",
-  "ua": "2026-12-02T04:24:01Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/04/3415514/33485/en/xenon-announces-new-data-at-aes-2026-highlighting-efficacy-and-safety-profile-for-azetukalner-in-focal-seizures.html",
+  "ua": "2026-12-05T02:09:09Z",
   "_d": {
    "nct_id": null,
    "indication": "Focal seizures (focal epilepsy)",
@@ -28368,11 +28375,18 @@ export default [
      "date": "2026-12-07",
      "changed": "2026-12-01",
      "why": "Re-sourced to the company's newest statement (press release 2026-11-24): “Saturday, December 5, 12:00-2:00 pm MST (posters #1.294,…”. Was 2026-12-07 (month)."
+    },
+    {
+     "date": "2026-12-04",
+     "changed": "2026-12-04",
+     "why": "The company's release of 2026-12-04 reports this readout; a reported row carries the day it was reported. Was 2026-12-07 (day)."
     }
    ],
    "split": "2026-12-02 (ET): this row is the Dec 7 oral #E.08 only; it had quoted the title of the Dec 5 X-TOLE poster #1.295. Posters #1.295 and #1.296 (Saturday, December 5, 12:00 – 2:00 pm MST = 2:00-4:00 pm ET) have their own rows. Titles and times re-read from the release by an independent red team.",
    "ta_basis": "Company release: indication stated as focal seizures",
-   "date_quote": "Oral Session Date & Time: Monday, December 7, 8:30 – 10:45 am MST"
+   "date_quote": "Oral Session Date & Time: Monday, December 7, 8:30 – 10:45 am MST",
+   "review": "Xenon Pharmaceuticals reported this readout on 2026-12-04: “Xenon Announces New Data at AES 2026 Highlighting Efficacy and Safety Profile for Azetukalner in Focal Seizures” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/04/3415514/33485/en/xenon-announces-new-data-at-aes-2026-highlighting-efficacy-and-safety-profile-for-azetukalner-in-focal-seizures.html"
   }
  },
  {
@@ -33923,15 +33937,15 @@ export default [
   "id": "readout_stok_2026-12-07",
   "t": "STOK",
   "company": "Stoke Therapeutics, Inc.",
-  "d": "2026-12-07",
+  "d": "2026-12-04",
   "dp": "day",
   "name": "zorevunersen Phase 1/2a studies and open-label extensions long-term results through 4…",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
-  "st": "Guided",
-  "url": "https://investor.stoketherapeutics.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-announce-presentations-long-term",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://investors.biogen.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-present-long-term-clinical-data-0",
+  "ua": "2026-12-05T02:09:09Z",
   "_d": {
    "nct_id": null,
    "indication": "Dravet syndrome",
@@ -33953,9 +33967,16 @@ export default [
     {
      "date": "2026-12-07",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-23)"
+    },
+    {
+     "date": "2026-12-04",
+     "changed": "2026-12-04",
+     "why": "The company's release of 2026-12-04 reports this readout; a reported row carries the day it was reported. Was 2026-12-07 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Dravet syndrome"
+   "ta_basis": "Company release: indication stated as Dravet syndrome",
+   "review": "Stoke Therapeutics (with Biogen) reported this readout on 2026-12-04: “Stoke Therapeutics and Biogen Present Long-Term Clinical Data that Support the Disease-Modifying Potential of Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting” (press release).",
+   "reported_source_url": "https://investors.biogen.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-present-long-term-clinical-data-0"
   }
  },
  {
@@ -36669,15 +36690,15 @@ export default [
   "id": "readout_jazz_2026-12-31",
   "t": "JAZZ",
   "company": "Jazz Pharmaceuticals plc",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-04",
+  "dp": "day",
   "name": "ABS-1230 (JZP6979) KYRON Phase 1b/2a Initial patient data at a medical meeting",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-third-quarter-2026-financial-results-302926800.html",
-  "ua": "2026-11-26T23:19:37Z",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy-302957932.html",
+  "ua": "2026-12-05T02:09:09Z",
   "_d": {
    "nct_id": null,
    "indication": "KCNT1-related epilepsy",
@@ -36698,11 +36719,17 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-02)"
+    },
+    {
+     "date": "2026-12-04",
+     "changed": "2026-12-04",
+     "why": "The company's release of 2026-12-04 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (quarter)."
     }
    ],
-   "ta_basis": "Company release: indication stated as KCNT1-related epilepsy"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as KCNT1-related epilepsy",
+   "review": "Jazz Pharmaceuticals reported this readout on 2026-12-04: “Jazz Pharmaceuticals Announces Preliminary Data and Profound Seizure Reductions with JZP6979 in Patients with KCNT1-Related Epilepsy” (press release).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy-302957932.html"
+  }
  },
  {
   "id": "readout_stok_2027-06-30",
@@ -37859,15 +37886,15 @@ export default [
   "id": "readout_moln_2026-12-05",
   "t": "MOLN",
   "company": "Molecular Partners AG",
-  "d": "2026-12-05",
+  "d": "2026-12-04",
   "dp": "day",
   "name": "MP0712 ([212Pb]Pb-MP0712, DLL3 Radio-DARPin) first-in-human Phase 1/2a study (initial…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/05/3396020/0/en/molecular-partners-to-present-on-dll3-targeting-radio-darpin-mp0712-at-2026-snmmi-theranostics-conference-and-naclc-2026.html",
-  "ua": "2026-11-27T00:25:55Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/04/3415369/0/en/molecular-partners-presents-encouraging-initial-data-from-ongoing-phase-1-2a-trial-of-dll3-radio-darpin-mp0712-at-naclc-2026-supporting-continued-dose-escalation.html",
+  "ua": "2026-12-05T02:09:09Z",
   "_d": {
    "nct_id": null,
    "indication": "small cell lung cancer (SCLC) and other Delta-like ligand 3 (DLL3) expressing solid tumors",
@@ -37888,9 +37915,16 @@ export default [
     {
      "date": "2026-12-05",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-05)"
+    },
+    {
+     "date": "2026-12-04",
+     "changed": "2026-12-04",
+     "why": "The company's release of 2026-12-04 reports this readout; a reported row carries the day it was reported. Was 2026-12-05 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as small cell lung cancer (SCLC) and other Delta-like ligand 3 (DLL3) expressing solid tumors"
+   "ta_basis": "Company release: indication stated as small cell lung cancer (SCLC) and other Delta-like ligand 3 (DLL3) expressing solid tumors",
+   "review": "Molecular Partners reported this readout on 2026-12-04: “Molecular Partners Presents Encouraging Initial Data from ongoing Phase 1/2a Trial of DLL3 Radio-DARPin MP0712 at NACLC 2026, Supporting Continued Dose Escalation” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/04/3415369/0/en/molecular-partners-presents-encouraging-initial-data-from-ongoing-phase-1-2a-trial-of-dll3-radio-darpin-mp0712-at-naclc-2026-supporting-continued-dose-escalation.html"
   }
  },
  {
@@ -47980,15 +48014,15 @@ export default [
   "id": "readout_stok_2026-12-07-zorevuners",
   "t": "STOK",
   "company": "Stoke Therapeutics, Inc.",
-  "d": "2026-12-07",
+  "d": "2026-12-04",
   "dp": "day",
   "name": "zorevunersen Phase 1/2a open-label extension studies Seizure burden outcomes, AES 2026…",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://investor.stoketherapeutics.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-announce-presentations-long-term",
-  "ua": "2026-12-02T07:10:20Z",
+  "st": "Reported",
+  "url": "https://investors.biogen.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-present-long-term-clinical-data-0",
+  "ua": "2026-12-05T02:09:09Z",
   "_d": {
    "nct_id": null,
    "indication": "Dravet syndrome",
@@ -48010,23 +48044,30 @@ export default [
     {
      "date": "2026-12-07",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-23)"
+    },
+    {
+     "date": "2026-12-04",
+     "changed": "2026-12-04",
+     "why": "The company's release of 2026-12-04 reports this readout; a reported row carries the day it was reported. Was 2026-12-07 (day)."
     }
-   ]
+   ],
+   "review": "Stoke Therapeutics (with Biogen) reported this readout on 2026-12-04: “Stoke Therapeutics and Biogen Present Long-Term Clinical Data that Support the Disease-Modifying Potential of Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting” (press release).",
+   "reported_source_url": "https://investors.biogen.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-present-long-term-clinical-data-0"
   }
  },
  {
   "id": "readout_xene_2026-12-05",
   "t": "XENE",
   "company": "Xenon Pharmaceuticals Inc.",
-  "d": "2026-12-05",
+  "d": "2026-12-04",
   "dp": "day",
   "name": "azetukalner, X-TOLE open-label extension Interim long-term tolerability and seizure…",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/24/3409267/33485/en/xenon-to-present-new-azetukalner-data-in-focal-seizures-at-aes-2026.html",
-  "ua": "2026-12-02T07:10:20Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/04/3415514/33485/en/xenon-announces-new-data-at-aes-2026-highlighting-efficacy-and-safety-profile-for-azetukalner-in-focal-seizures.html",
+  "ua": "2026-12-05T02:09:09Z",
   "_d": {
    "nct_id": null,
    "indication": "Focal epilepsy (adults)",
@@ -48048,23 +48089,30 @@ export default [
     {
      "date": "2026-12-05",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-24)"
+    },
+    {
+     "date": "2026-12-04",
+     "changed": "2026-12-04",
+     "why": "The company's release of 2026-12-04 reports this readout; a reported row carries the day it was reported. Was 2026-12-05 (day)."
     }
-   ]
+   ],
+   "review": "Xenon Pharmaceuticals reported this readout on 2026-12-04: “Xenon Announces New Data at AES 2026 Highlighting Efficacy and Safety Profile for Azetukalner in Focal Seizures” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/04/3415514/33485/en/xenon-announces-new-data-at-aes-2026-highlighting-efficacy-and-safety-profile-for-azetukalner-in-focal-seizures.html"
   }
  },
  {
   "id": "readout_xene_2026-12-05-azetukalne",
   "t": "XENE",
   "company": "Xenon Pharmaceuticals Inc.",
-  "d": "2026-12-05",
+  "d": "2026-12-04",
   "dp": "day",
   "name": "azetukalner, pooled clinical program (post hoc) Post hoc short- and long-term efficacy…",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/24/3409267/33485/en/xenon-to-present-new-azetukalner-data-in-focal-seizures-at-aes-2026.html",
-  "ua": "2026-12-02T07:10:20Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/04/3415514/33485/en/xenon-announces-new-data-at-aes-2026-highlighting-efficacy-and-safety-profile-for-azetukalner-in-focal-seizures.html",
+  "ua": "2026-12-05T02:09:09Z",
   "_d": {
    "nct_id": null,
    "indication": "Focal seizures (adults)",
@@ -48086,8 +48134,15 @@ export default [
     {
      "date": "2026-12-05",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-24)"
+    },
+    {
+     "date": "2026-12-04",
+     "changed": "2026-12-04",
+     "why": "The company's release of 2026-12-04 reports this readout; a reported row carries the day it was reported. Was 2026-12-05 (day)."
     }
-   ]
+   ],
+   "review": "Xenon Pharmaceuticals reported this readout on 2026-12-04: “Xenon Announces New Data at AES 2026 Highlighting Efficacy and Safety Profile for Azetukalner in Focal Seizures” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/04/3415514/33485/en/xenon-announces-new-data-at-aes-2026-highlighting-efficacy-and-safety-profile-for-azetukalner-in-focal-seizures.html"
   }
  },
  {
@@ -48627,6 +48682,41 @@ export default [
      "note": "created 2026-12-04 from the company's own statement (press release 2026-12-03)"
     }
    ]
+  }
+ },
+ {
+  "id": "readout_jazz_2026-12-04",
+  "t": "JAZZ",
+  "company": "Jazz Pharmaceuticals plc",
+  "d": "2026-12-04",
+  "dp": "day",
+  "name": "Epidiolex (cannabidiol) Phase 3b/4 EpiCom 52-week results (AES 2026 late-breaker)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-showcases-expanding-commitment-to-epilepsy-research-and-innovation-at-aes-2026-302957929.html",
+  "ua": "2026-12-05T02:09:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Behavioral problems in tuberous sclerosis complex (TSC)",
+   "market_cap_usd": null,
+   "program": "Epidiolex (cannabidiol)",
+   "trial": "EpiCom Phase 3b/4",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-showcases-expanding-commitment-to-epilepsy-research-and-innovation-at-aes-2026-302957929.html",
+   "readout_described": "52-week results (AES 2026 late-breaker)",
+   "reported_quote": "Notably, at baseline, 56% of caregivers and 53% clinicians rated behavioral problems as severe or very severe; these ratings dropped to 8% and 4%, respectively.",
+   "date_quote": "Dec. 4, 2026",
+   "red_team": "2026-12-04: release re-opened by an independent red-team pass; headline, result quote and date checked. Opened the PR Newswire release (DUBLIN, Dec. 4, 2026); headline exact. It reports full 52-week results from the named open-label Phase 3b/4 EpiCom trial in TSC, in the past tense (late-breaking poster Dec 6), so keep. The original quote was a 'to be presented' sentence and could not be confirmed…",
+   "date_history": [
+    {
+     "date": "2026-12-04",
+     "note": "created 2026-12-04 from the company's release of 2026-12-04, which reports this readout"
+    }
+   ],
+   "review": "Jazz Pharmaceuticals reported this readout on 2026-12-04: “Jazz Pharmaceuticals Showcases Expanding Commitment to Epilepsy Research and Innovation at AES 2026” (press release).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-showcases-expanding-commitment-to-epilepsy-research-and-innovation-at-aes-2026-302957929.html"
   }
  }
 ];
