@@ -18,12 +18,13 @@ jobs:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
         run: |
           MODE=$(cat _harvest_trigger.txt 2>/dev/null | head -1)
-          if [ "$MODE" = "verify" ]; then python pdufa_evidence.py --verify > _pdufa_evidence_verify.txt 2>&1 || true; cat _pdufa_evidence_verify.txt; 
+          if [ "$MODE" = "dump" ]; then python _dump_tmp.py;
+          elif [ "$MODE" = "verify" ]; then python pdufa_evidence.py --verify > _pdufa_evidence_verify.txt 2>&1 || true; cat _pdufa_evidence_verify.txt; 
           else python pdufa_evidence.py --harvest _pdufa_evidence_harvest.json; fi
       - name: Commit result to this branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in _pdufa_evidence_harvest.json _pdufa_evidence_verify.txt; do [ -f "$f" ] && git add -f "$f"; done; true
+          for f in _pdufa_evidence_harvest.json _pdufa_evidence_verify.txt _dump_out.json; do [ -f "$f" ] && git add -f "$f"; done; true
           git commit -m "TEMP: evidence harvest output" || exit 0
           git push origin HEAD:claude/project-thread-bl7g9p
