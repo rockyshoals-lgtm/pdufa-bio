@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 608,
-"last_sha": "b4350cfcb6792ed4c98500c01da01aeaca9eebb3",
-"last_ts": "2026-12-06 15:15 ET",
+"versions": 610,
+"last_sha": "659eb785e0cfd9b51e3a6e0507acef9e1baf7237",
+"last_ts": "2026-12-06 16:32 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -41464,6 +41464,30 @@
 "new": "https://www.globenewswire.com/news-release/2026/12/04/3415514/33485/en/xenon-announces-new-data-at-aes-2026-highlighting-efficacy-and-safety-profile-for-azetukalner-in-focal-seizures.html",
 "t": "XENE",
 "name": "azetukalner Phase 3/ integrated long-term analyses (AES 2026) Integrated safety and…",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "da868b5aa9005ac07e073adad0ba9f3c43bbde0d",
+"ts": "2026-12-06 16:12 ET",
+"id": "readout_vstm_2026-12-05",
+"field": "st",
+"old": "Guided",
+"new": "Reported",
+"t": "VSTM",
+"name": "VS-7375 (oral KRAS G12D ON/OFF inhibitor) TARGET-D-101 (Phase 1/2) Updated Phase 1/2…",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "da868b5aa9005ac07e073adad0ba9f3c43bbde0d",
+"ts": "2026-12-06 16:12 ET",
+"id": "readout_vstm_2026-12-05",
+"field": "url",
+"old": "https://www.businesswire.com/news/home/20261110841945/en/Verastem-Oncology-Announces-Late-Breaking-Oral-Presentation-of-VS-7375-Lung-Cancer-Data-at-IASLCASCO-2026-North-America-Conference-on-Lung-Cancer/",
+"new": "https://investor.verastem.com/news-releases/news-release-details/vs-7375-potential-best-class-oral-kras-g12d-inhibitor",
+"t": "VSTM",
+"name": "VS-7375 (oral KRAS G12D ON/OFF inhibitor) TARGET-D-101 (Phase 1/2) Updated Phase 1/2…",
 "st_was": "Guided",
 "st_now": "Reported"
 }
