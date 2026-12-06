@@ -38,6 +38,17 @@ from site_dates import eastern_today as _eastern_today
 
 SITE = os.path.join(HERE, "pdufa_site_src")
 BASE = "https://www.pdufa.bio"
+
+
+def study_n(slug, pat):
+    """A study's sample size as its own page's <title> states it (the study builders keep that title current), so
+    /research never quotes a frozen count. 2026-12-06 (audit of Dec 2): /research said "763 decisions" for the
+    market-cap study while the study's own page said 555. None when the title does not state it."""
+    fp = os.path.join(SITE, "research", slug, "index.html")
+    if not os.path.exists(fp):
+        return None
+    m = re.search(r"<title>[^<]*?(\d[\d,]*) " + pat, io.open(fp, encoding="utf-8").read())
+    return m.group(1) if m else None
 B, E = "<!--HUBFAQ:BEGIN-->", "<!--HUBFAQ:END-->"
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
           "September", "October", "November", "December"]
@@ -313,12 +324,18 @@ def main():
          "its source or says plainly that it has none; one inferred from the stock's move is marked Inferred.",
          "")], a.dry_run)
 
-    # /research
+    # /research (counts read from each study's own title, never typed here)
+    _c, _r, _f = (study_n("pdufa-stock-run-up-by-market-cap", "FDA Decisions"),
+                  study_n("readout-reaction", "Readouts"), study_n("conference-runup", "Biotech Presentations"))
+    _n_cap = f" ({_c} decisions)" if _c else ""
+    _n_ro = f" ({_r} readouts)" if _r else ""
+    _n_cf = f" ({_f} presentations)" if _f else ""
     ok &= inject("research", [
         ("What datasets does pdufa.bio publish?",
-         "Four studies: PDUFA stock run-up by market cap (763 decisions), readout reactions "
-         "(1,752 readouts), conference run-ups (1,425 presentations), and short interest into "
-         "FDA decisions.", ""),
+         "Studies on how biotech stocks traded around catalysts, each with its data: PDUFA stock "
+         f"run-up by market cap{_n_cap}, readout reactions{_n_ro}, conference "
+         f"run-ups{_n_cf}, short interest into FDA decisions, FDA action weekdays and decision "
+         "timing. The research page lists every study.", ""),
         ("Can the data be reused?",
          "Yes. The study data tables are published under CC BY 4.0; reuse with attribution to "
          "pdufa.bio.", ""),
@@ -389,11 +406,13 @@ def main():
     DS, DE = "<!--DSCAT:BEGIN-->", "<!--DSCAT:END-->"
     studies = [
         ("PDUFA Stock Run-Up by Market Cap", "pdufa-stock-run-up-by-market-cap",
-         "763 FDA decisions (2024-2026) with pre-decision stock run-up by market-cap cohort."),
+         (f"{_c} FDA decisions" if _c else "FDA decisions") + " (2024-2026) with pre-decision stock run-up by "
+         "market-cap cohort."),
         ("Clinical Trial Readout Reactions", "readout-reaction",
-         "1,752 phase readouts with measured next-day stock reactions."),
+         (f"{_r} phase readouts" if _r else "Phase readouts") + " with measured next-day stock reactions."),
         ("Conference Run-up Study", "conference-runup",
-         "1,425 biotech conference presentations (2017-2026) with pre-event run-up data."),
+         (f"{_f} biotech conference presentations" if _f else "Biotech conference presentations")
+         + " (2017-2026) with pre-event run-up data."),
         ("Short Interest into FDA Decisions", "short-interest-fda",
          "Short interest positioning ahead of FDA decisions and what followed.")]
     def ds_node(name, slug, desc):

@@ -203,7 +203,7 @@ def apps_short(L):
     return a[0] + (f" and {len(a) - 1} more" if len(a) > 1 else "")
 
 
-def facts(L):
+def facts(L, later=None):
     g = L["sig"]
     tidy = lambda s: re.sub(r"[\s|]+$", "", s or "")   # noqa: E731  (a table rule the scan read as "|")
     unit = ", ".join(x for x in (tidy(g["division"]), tidy(g["office"])) if x)
@@ -220,6 +220,9 @@ def facts(L):
     if ca:
         rows.insert(1, ("Corrected letter", f"yes; it states the FDA's action date remains {ca}, the date of the "
                                             f"original letter"))
+    if later:
+        rows.append(("Later approval (FDA Orange Book)", f"{later[0]}, first listed as approved on "
+                                                          f"{pretty(dt.date.fromisoformat(later[1]))}, after this letter"))
     if L["rescinded"]:
         rows.append(("Rescinded by the FDA", f"yes, by a letter dated {pretty(L['resc_date'])}, as issued in error"))
     return rows
@@ -234,25 +237,68 @@ def lede_text(L, last_updated):
                f"date of the original letter." if corrected_action(L) else ""))
 
 
-def title_desc(L):
-    a = apps_short(L)
-    title = (f"FDA Complete Response Letter, {a}, {pretty(L['date'])}"
-             + (" (rescinded)" if L["rescinded"] else "") + " | pdufa.bio")
-    desc = (f"The FDA's Complete Response Letter on {a}, dated {pretty(L['date'])}"
-            + (", later rescinded" if L["rescinded"] else "") + ": its text as the FDA released it, its facts and its PDF.")
-    if len(desc) > 158:
-        desc = desc.replace(", its facts and its PDF.", " and its PDF.")
+def later_names(letters):
+    """{letter key: Orange Book trade name} for a letter on ONE original NDA that the Orange Book lists as first
+    approved after the letter's date (build_crl_dataset's orange_book_trade_name rule), and only where the date and
+    PDF name one letter. 2026-12-06 (Dec 2 audit): people search a CRL by drug name, and the title gave only the
+    application number. Not shown for a rescinded letter."""
+    import build_crl_dataset as D
+    rows, _, _ = D.rows()
+    want = collections.Counter((L["date"].isoformat(), L["url"]) for L in letters)
+    tn = {(r["letter_date"], r["letter_pdf"]): (r["orange_book_trade_name"],
+                                                 r["orange_book_nda_first_approval_after_letter"]) for r in rows
+          if r["orange_book_trade_name"] and re.fullmatch(r"NDA \d{6}", str(r["application_numbers"]).strip())
+          and want[(r["letter_date"], r["letter_pdf"])] == 1}
+    return {L["key"]: tn[(L["date"].isoformat(), L["url"])] for L in letters
+            if (L["date"].isoformat(), L["url"]) in tn and not L["rescinded"]}
+
+
+TITLE_MAX = 100   # tests/test_meta_lengths.py
+
+
+def title_desc(L, later=None):
+    """Title: the company (openFDA's field, when it reads as a name), the application and, for an NDA the Orange Book
+    lists as approved after the letter, that trade name; shorter forms when the whole will not fit in 100 characters.
+    Every part is a fact the page itself shows."""
+    a, d = apps_short(L), pretty(L["date"])
+    nm = name_of(L)
+    later = later[0] if later else ""
+    resc = " (rescinded)" if L["rescinded"] else ""
+    tail = resc + " | pdufa.bio"
+    forms = []
+    for head in ("FDA Complete Response Letter", "FDA CRL"):
+        for lat in ((f" (later approved as {later})", f" (later {later})") if later else ("",)):
+            if nm:
+                forms.append(f"{head} to {nm}, {a}{lat}, {d}{tail}")
+    if later:
+        forms += [f"FDA CRL to {nm}, {a}, {d}{tail}"] if nm else []
+        forms += [f"FDA CRL, {a} (later {later}), {d}{tail}"]
+    forms += [f"FDA Complete Response Letter, {a}, {d}{tail}", f"FDA CRL, {a}, {d}{tail}"]
+    title = next((t for t in forms if len(t) <= TITLE_MAX), forms[-1])
+    who = f" to {nm}" if nm else ""
+    desc = (f"The FDA's Complete Response Letter on {a}{who}, dated {d}"   # a name ending "S.A." never meets a lowercase word
+            + (", later rescinded" if L["rescinded"] else "")
+            + (f"; the Orange Book lists the NDA approved later as {later}" if later else "")
+            + ": its text as the FDA released it, its facts and its PDF.")
+    for cut in ((", its facts and its PDF.", " and its PDF."),
+                (f"; the Orange Book lists the NDA approved later as {later}", f" (later approved as {later})"),
+                (f" (later approved as {later})", ""), (who, "")):
+        if len(desc) <= 158:
+            break
+        if cut[0]:
+            desc = desc.replace(cut[0], cut[1])
     return title, desc
 
 
-def write(L, slug, comp, dec, last_updated):
+def write(L, slug, comp, dec, last_updated, later=None):
     paras = paragraphs(L["text"])
     readable = len(norm(L["text"])) >= MIN_TEXT
-    title, desc = title_desc(L)
-    B = [f'<h1>Complete Response Letter, <span class="g">{esc(L["app_txt"] or "application not given")}</span></h1>',
+    title, desc = title_desc(L, later)
+    to = f" to {esc(name_of(L))}" if name_of(L) else ""
+    B = [f'<h1>Complete Response Letter{to}, <span class="g">{esc(L["app_txt"] or "application not given")}</span></h1>',
          f'<p class="sub" data-crl-letter="lede">{esc(lede_text(L, last_updated))}</p>',
          '<table data-crl-letter="facts">' + "".join(f'<tr><th>{esc(k)}</th><td>{esc(v)}</td></tr>'
-                                                       for k, v in facts(L)) + '</table>']
+                                                       for k, v in facts(L, later)) + '</table>']
     links = []
     if L["url"]:
         links.append(f'<a href="{esc(L["url"])}" rel="noopener" data-crl-letter="pdf">the letter as the FDA released '
@@ -302,7 +348,9 @@ def main():
     comp = {L["key"]: company_page(L, rows) for L in letters}
     if os.path.isdir(ROOT):                       # a letter the FDA drops from its release leaves no stale page
         shutil.rmtree(ROOT)
-    n_read = sum(write(L, sl[L["key"]], comp[L["key"]], dec.get(L["key"]), last_updated) for L in letters)
+    later = later_names(letters)
+    n_read = sum(write(L, sl[L["key"]], comp[L["key"]], dec.get(L["key"]), last_updated, later.get(L["key"]))
+                 for L in letters)
     print(f"/crl/letter: {len(letters)} pages ({n_read} indexable, {len(letters) - n_read} noindex for too little "
           f"text); {sum(1 for v in comp.values() if v)} link a company page, {len(dec)} a decision page "
           f"(corpus {os.path.basename(CORPUS)})")
