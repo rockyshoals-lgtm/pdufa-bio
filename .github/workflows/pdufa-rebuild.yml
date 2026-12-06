@@ -1386,6 +1386,15 @@ jobs:
           python recheck_upcoming_dates.py > recheck.txt 2>&1 || echo "*** DATE RECHECK NEEDS A HUMAN - the re-check exited with an error (above) ***" >> recheck.txt
           cat recheck.txt
 
+      # 2026-12-06: the publish gate (tests/test_pdufa_publish_gate.py) requires each open PDUFA row's
+      # application-type and filed-indication quotes; this re-reads their pages and says if a quote is gone.
+      # Advisory: a sponsor site that blocks the build server confirms nothing and is listed, not failed.
+      - name: "Re-read open PDUFA rows' application-type and indication quotes (advisory)"
+        continue-on-error: true
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python pdufa_evidence.py --verify || echo "*** PDUFA EVIDENCE NEEDS A HUMAN - the re-read exited with an error (above) ***"
+
       - name: CI guards — BLOCK the run (no commit, no deploy) if any hard-fails
         env:
           # tests/test_readouts_passed_windows_resolved.py is strict about unchecked passed windows only

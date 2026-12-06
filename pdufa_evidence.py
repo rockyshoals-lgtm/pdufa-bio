@@ -4,18 +4,18 @@
 WHY (2026-12-06, David: "can we do it and remain factual?")
 Every open PDUFA row will show an application-type pill (NDA, BLA, sNDA, sBLA) and the filed indication next to its
 date. A pill nobody can trace is worse than no pill, so each row carries the sponsor's or the FDA's own words for both
-(`_d.app_type_quote`, `_d.indication_quote`), the page they were read on, and the day they were read
-(`_d.verified_at`). tests/test_pdufa_publish_gate.py refuses an open row without them.
+(`_d.app_type_quote`, `_d.indication_quote`), the page they were read on (`_d.evidence_source_url`, else
+`_d.source_url`), and the day they were read (`_d.verified_at`). tests/test_pdufa_publish_gate.py refuses an open row without them.
 
 Two modes, both read-only on the dataset:
 
     python pdufa_evidence.py --harvest _pdufa_evidence_harvest.json
         For every open PDUFA row, fetch its cited pages (source_url, source_url_2, goal_source_url,
-        date_provenance, announcement_url, decision_source_url) and list, word for word, every sentence that
+        date_provenance, announcement_url, decision_source_url, evidence_source_url) and list, word for word, every sentence that
         names an application type and every sentence that names the indication. A person picks from these.
 
     python pdufa_evidence.py --verify [--strict]
-        Re-read each row's cited page and confirm that the stored quotes are still on it, word for word
+        Re-read each row's evidence page (evidence_source_url, else source_url) and confirm that the stored quotes are still on it, word for word
         (same normaliser as the date re-check). Advisory unless --strict: a site that blocks the build server
         confirms nothing and is listed, not failed.
 
@@ -45,7 +45,7 @@ WEB_UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko
 TYPE_RE = re.compile(r"\b(s?NDA|s?BLA|supplemental (?:new drug|biologics? license) application|"
                      r"new drug application|biologics? license application|marketing application)s?\b", re.I)
 URL_KEYS = ("source_url", "source_url_2", "goal_source_url", "date_provenance", "announcement_url",
-            "decision_source_url", "app_type_source_url", "indication_source_url")
+            "decision_source_url", "evidence_source_url")
 STOP = {"with", "from", "that", "this", "patients", "patient", "adults", "adult", "treatment", "aged", "years",
         "older", "children", "disease", "after", "their", "receiving", "previously", "treated", "application",
         "approval", "full", "class", "resubmission", "accelerated", "pathway", "label", "expansion"}
@@ -149,11 +149,11 @@ def verify(strict=False):
     cache, bad, unread, ok = {}, [], [], 0
     for r in rows:
         d = r.get("_d") or {}
-        for qk, uk in (("app_type_quote", "app_type_source_url"), ("indication_quote", "indication_source_url")):
+        for qk in ("app_type_quote", "indication_quote"):
             q = d.get(qk)
             if not q:
                 continue
-            u = d.get(uk) or d.get("source_url")
+            u = d.get("evidence_source_url") or d.get("source_url")
             if u not in cache:
                 cache[u] = fetch(u)
             t = cache[u]
