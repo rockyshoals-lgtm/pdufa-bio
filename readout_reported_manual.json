@@ -1234,6 +1234,17 @@
    "source_url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-showcases-expanding-commitment-to-epilepsy-research-and-innovation-at-aes-2026-302957929.html",
    "guided_window": "",
    "note": "readout mine 2026-12-04, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_vstm_2026-12-05",
+   "t": "VSTM",
+   "drug": "VS-7375 (oral KRAS G12D ON/OFF inhibitor)",
+   "reported_date": "2026-12-05",
+   "outcome": "reported",
+   "summary": "Verastem Oncology reported this readout on 2026-12-05: “VS-7375, a Potential Best-in-Class Oral KRAS G12D Inhibitor, Demonstrates Consistent Overall Response Rates in Patients with Previously Treated KRAS G12D-Mutated NSCLC in Data Presented at the IASLC/ASCO 2026 North America Conference on Lung Cancer” (press release).",
+   "source_url": "https://investor.verastem.com/news-releases/news-release-details/vs-7375-potential-best-class-oral-kras-g12d-inhibitor",
+   "guided_window": "2026-12-05",
+   "note": "readout mine 2026-12-06, red-teamed against the company's release"
   }
  ]
 }
