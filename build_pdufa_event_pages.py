@@ -148,6 +148,11 @@ def page(r, slug):
           ("Drug / candidate", drug), ("Company", comp)]
     if ind:
         kv.insert(2, ("Indication", ind))
+    # 2026-12-06: a sponsor listed outside the US (Hansa, Camurus: Nasdaq Stockholm) carries its US OTC symbol as the
+    # ticker; `_d.listing` names the primary listing so the symbol is not taken for a US exchange listing.
+    listing = (r.get("_d") or {}).get("listing")
+    if listing:
+        kv.append(("Listing", listing))
     if r.get("cap"):
         kv.append(("Market-cap tier", r["cap"]))
     nct = (r.get("_d") or {}).get("nct_id")

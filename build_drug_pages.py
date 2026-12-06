@@ -595,6 +595,16 @@ def main():
         pend_inds = [i for i in inds if i not in ap_inds and not any(
             (r.get("_d") or {}).get("indication") == i and str(r.get("st")) in ("Decided", "Withdrawn")
             for r in rs)]
+        # 2026-12-06 red team (/drug/povetacicept): "Indications under review: Generalized myasthenia
+        # gravis; IgA nephropathy" -- the BLA is IgA nephropathy only; gMG came from a Phase 2 readout
+        # row. Only an indication on a pending PDUFA (or AdComm / manual under-review) row is under FDA
+        # review; an indication seen only on readout or conference rows is in clinical trials.
+        def _rev_row(r):
+            return (str(r.get("type") or "").upper() in ("PDUFA", "ADCOMM")
+                    or str(r.get("st") or "").lower() == "under review")
+        rev_inds = [i for i in pend_inds if any(
+            (r.get("_d") or {}).get("indication") == i and _rev_row(r) for r in rs)]
+        dev_inds = [i for i in pend_inds if i not in rev_inds]
         _art = lambda w: "an" if str(w)[:1].lower() in "aeiou" else "a"  # noqa: E731
 
         events = []
@@ -804,9 +814,12 @@ def main():
             about.append(f"FDA approval{'s' if len(ap_inds) > 1 else ''} tracked on pdufa.bio: "
                          + "; ".join(esc(_ap_txt(i)) for i in ap_inds[:3])
                          + ". Earlier approvals may not be listed here; the FDA label is the full record.")
-        if pend_inds:
-            about.append(f"Indication{'s' if len(pend_inds) > 1 else ''} under review: "
-                         + "; ".join(esc(i) for i in pend_inds[:3]) + ".")
+        if rev_inds:
+            about.append(f"Indication{'s' if len(rev_inds) > 1 else ''} under FDA review: "
+                         + "; ".join(esc(i) for i in rev_inds[:3]) + ".")
+        if dev_inds:
+            about.append(("Also in clinical trials for: " if rev_inds or ap_inds else "In clinical trials for: ")
+                         + "; ".join(esc(i) for i in dev_inds[:3]) + ".")
         if comps:
             about.append(f"Sponsor: {esc(', '.join(comps[:2]))}"
                          + (f" ({esc(', '.join(tks))})" if tks else "") + ".")
@@ -901,8 +914,10 @@ def main():
             if ap_inds:
                 _ap0 = "; ".join(_ap_txt(i) for i in ap_inds[:2])
                 _parts.append("FDA-approved " + ("" if _ap0.startswith("to ") else "for ") + _ap0)
-            if pend_inds:
-                _parts.append(f"under review or in development for " + "; ".join(pend_inds[:2]))
+            if rev_inds:
+                _parts.append("under FDA review for " + "; ".join(rev_inds[:2]))
+            if dev_inds:
+                _parts.append("in clinical trials for " + "; ".join(dev_inds[:2]))
             qa.append((f"What is {name} used for?",
                        f"In our records {name} is " + ", and ".join(_parts) + "."
                        + (" Other approved uses may not be tracked here; the FDA label is the full record."
