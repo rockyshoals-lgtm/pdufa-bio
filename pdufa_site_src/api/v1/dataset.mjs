@@ -28396,9 +28396,9 @@ export default [
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261110841945/en/Verastem-Oncology-Announces-Late-Breaking-Oral-Presentation-of-VS-7375-Lung-Cancer-Data-at-IASLCASCO-2026-North-America-Conference-on-Lung-Cancer/",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://investor.verastem.com/news-releases/news-release-details/vs-7375-potential-best-class-oral-kras-g12d-inhibitor",
+  "ua": "2026-12-06T21:07:21Z",
   "_d": {
    "nct_id": null,
    "indication": "KRAS G12D-mutated metastatic NSCLC (previously treated)",
@@ -28419,9 +28419,16 @@ export default [
     {
      "date": "2026-12-05",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-18)"
+    },
+    {
+     "date": "2026-12-05",
+     "changed": "2026-12-06",
+     "why": "The company's release of 2026-12-05 reports this readout; a reported row carries the day it was reported. Was 2026-12-05 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as KRAS G12D-mutated metastatic NSCLC (previously treated)"
+   "ta_basis": "Company release: indication stated as KRAS G12D-mutated metastatic NSCLC (previously treated)",
+   "review": "Verastem Oncology reported this readout on 2026-12-05: “VS-7375, a Potential Best-in-Class Oral KRAS G12D Inhibitor, Demonstrates Consistent Overall Response Rates in Patients with Previously Treated KRAS G12D-Mutated NSCLC in Data Presented at the IASLC/ASCO 2026 North America Conference on Lung Cancer” (press release).",
+   "reported_source_url": "https://investor.verastem.com/news-releases/news-release-details/vs-7375-potential-best-class-oral-kras-g12d-inhibitor"
   }
  },
  {
