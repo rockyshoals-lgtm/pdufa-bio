@@ -363,6 +363,21 @@ def event_link(tk, date, drug, ds):
                 and u.startswith("/pdufa/") and (not gtok or gtok & _drug_tokens(r.get("name")))
                 and os.path.exists(os.path.join(SITE, *u.strip("/").split("/"), "index.html"))):
             return u
+    # 2026-12-06 (BLOCKED run 47712552944): this board runs before build_pdufa_event_pages.py, so a newly added goal
+    # whose page this same run writes (Hansa HNSBF, Camurus CAMRF) had no page yet and its card fell back to /calendar;
+    # test_home_first_screen and test_one_event_one_page then blocked every run, and a blocked run never commits the
+    # page. Trust the row's URL only when that builder is bound to write exactly it: an open, day-dated, not-yet-past
+    # PDUFA whose hand-assigned _d.event_slug names the URL (build_pdufa_event_pages uses event_slug as the slug).
+    today = dt.date.today().isoformat()
+    for r in ds:
+        u = str(r.get("url") or "")
+        d = str(r.get("d") or "")[:10]
+        es = str((r.get("_d") or {}).get("event_slug") or "")
+        if (r.get("t") == tk and r.get("type") == "PDUFA" and d == date and d >= today
+                and str(r.get("st") or "").lower() not in ("decided", "withdrawn")
+                and re.match(r"^\d{4}-\d{2}-\d{2}$", str(r.get("d") or ""))
+                and es and u == f"/pdufa/{es}" and (not gtok or gtok & _drug_tokens(r.get("name")))):
+            return u
     return link_for(tk)
 
 
