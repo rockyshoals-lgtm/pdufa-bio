@@ -1218,6 +1218,13 @@
    "was": "17 readout rows estimated from an early registry import, each giving only a drug and a month (June to September 2026) and none naming a trial, an NCT number or a source, were listed as 'No topline found' on /readouts and 'Window passed, no topline announced' on their ticker pages: BMY Nivolumab (2026-06); CELC Gedatolisib (2026-06); JAZZ Zanidatamab (2026-06); TLX 177Lu-TLX591 (2026-06); EXEL Cabozantinib (2026-07); JAZZ Lurbinectedin (2026-07); RARE GTX-102 (2026-07); SMMT Ivonescimab (2026-07); MRK Ensifentrine (2026-08); NVO Semaglutide (2026-08); ARQT Topical Roflumilast (2026-09); BIIB Litifilimab (2026-09); EXEL Cabozantinib (2026-09); GILD Sacituzumab Govitecan (2026-09); MRK Pembrolizumab (2026-09); VERA Atacicept (2026-09); VNDA VSJ-110 (2026-09).",
    "now": "They are removed. Without a named trial the window could not be checked, and 'no topline announced' cannot be said of a drug with several trials running (Summit reported HARMONi-3 results for ivonescimab on November 30, 2026). A check now keeps any estimated readout row without a trial, NCT number, program or source off the site.",
    "source": "pdufa.bio data review, December 2, 2026: the rows' own records (no trial, NCT or source); the readout listing standard at https://www.pdufa.bio/methodology"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/drug/povetacicept",
+   "was": "Drug pages listed every pending indication as \"under review\", including indications seen only on clinical-trial readout or conference rows. /drug/povetacicept read \"Indications under review: Generalized myasthenia gravis; IgA nephropathy\", though the FDA application covers IgA nephropathy only; about 585 drug pages carried the same mix-up.",
+   "now": "Drug pages now separate the two: an indication on a pending FDA decision date is \"under FDA review\", and one seen only in trials is \"in clinical trials\". /drug/povetacicept reads \"Indication under FDA review: IgA nephropathy. Also in clinical trials for: Generalized myasthenia gravis.\"",
+   "source": "Vertex Pharmaceuticals release, November 25, 2026 (FDA accepts the povetacicept BLA in IgA nephropathy); pdufa.bio data review, December 6, 2026"
   }
  ],
  "legacy": [
