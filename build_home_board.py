@@ -472,7 +472,7 @@ def render_upcoming(cats, key, decided_tickers=()):
             f'<span class="mid"><span class="tk">{esc(tk)} <em class="cap">{esc(cap)}</em></span>'
             f'<span class="dg"><bdi class="dn">{drug}</bdi> · PDUFA {date}</span>{_ap(c, tk, date, ds)}</span>{spk}'
             f'{coh_chip(cap)}</a>')
-    return (APL.CSS if rows else "") + "".join(rows)
+    return "".join(rows)
 
 
 def _ap(c, tk, date, ds):
@@ -682,8 +682,9 @@ def stamp_study_size(html):
 
 
 def place_legend(html):
-    """One legend line under the Next FDA decisions list, between APLG markers (idempotent)."""
-    html = re.sub(r"<!--APLG:B-->.*?<!--APLG:E-->", "", html, flags=re.S)
+    """One legend line under the Next FDA decisions list, and the pill CSS in <head>, between markers (idempotent)."""
+    html = re.sub(r"<!--APL(?:G|CSS):B-->.*?<!--APL(?:G|CSS):E-->", "", html, flags=re.S)
+    html = html.replace("</head>", "<!--APLCSS:B-->" + APL.CSS + "<!--APLCSS:E--></head>", 1)
     i = html.find('<div class="list">')
     if i < 0:
         return html

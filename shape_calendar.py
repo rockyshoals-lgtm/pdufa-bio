@@ -388,11 +388,10 @@ def main():
 
 
 def _apt(strip):
-    try:
-        import mark_calendar_app_types
-        mark_calendar_app_types.run(strip=strip)
-    except Exception as e:  # noqa: BLE001  -- the pills are extra; never block the calendar for them
-        print(f"application-type lines skipped: {e}")
+    # no try/except: a failed strip would leave pill markup for the writers to read as row names, and a failed add
+    # is caught by tests/test_app_type_pills.py anyway, so fail here where the cause is visible
+    import mark_calendar_app_types
+    mark_calendar_app_types.run(strip=strip)
 
 
 if __name__ == "__main__":

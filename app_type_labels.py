@@ -18,17 +18,19 @@ TYPE_NAMES = {
     "sBLA": "supplemental Biologics License Application",
 }
 
-CSS = ('<style id="apt-css">.ap{display:block;font-size:11.5px;line-height:1.4;color:var(--mut2,#94a9c9);white-space:nowrap;'
-       'overflow:hidden;text-overflow:ellipsis;margin-top:2px}.ap .apt{display:inline-block;font-family:\'IBM Plex Mono\','
-       'ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;font-weight:700;line-height:1.35;color:var(--ink,#eef4fc);'
-       'border:1px solid var(--line,#294d80);border-radius:5px;padding:0 4px;margin-right:1px;vertical-align:1px}'
+CSS = ('<style id="apt-css">.apl{display:block;font-size:11.5px;line-height:1.4;color:var(--mut2,#94a9c9);'
+       'margin-top:2px;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}'
+       '.apl .apl-t{display:inline-block;font-family:\'IBM Plex Mono\',ui-monospace,SFMono-Regular,Menlo,monospace;'
+       'font-size:10.5px;font-weight:700;line-height:1.35;color:var(--ink,#eef4fc);border:1px solid var(--line,#294d80);'
+       'border-radius:5px;padding:0 4px;margin-right:1px;vertical-align:1px;text-decoration:none}'
        '.aplg{margin:10px 2px 0;font-size:11.5px;line-height:1.5;color:var(--mut2,#94a9c9)}'
-       '@media(max-width:560px){.ap{white-space:normal}}</style>')
+       '.apl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}</style>')
 
-LEGEND_TYPES = ("NDA / BLA: a new drug or biologic application. sNDA / sBLA: a supplement to an approved one, such as a "
-                "new use or age group. “Filed for” is the use named in the sponsor’s own filing or "
-                "release.")
-LEGEND_COHORT = ("Cohort: the median decision-day stock move, up or down, for the company’s market-cap tier in our "
+LEGEND_TYPES = ("NDA / BLA: an original application, usually for a product not yet approved, sometimes for a new form "
+                "or use of an approved one. sNDA / sBLA: a supplement to an approved application, such as a new use or "
+                "age group. \u201cFiled for\u201d is our short label for the use the sponsor\u2019s filing or release "
+                "names; the sentence itself is on the event page\u2019s source.")
+LEGEND_COHORT = ("Cohort: the median decision-day stock move, up or down, for the company\u2019s market-cap tier in our "
                  "run-up study. It is history, not a forecast.")
 
 
@@ -52,12 +54,15 @@ def line(d, tag="span"):
         return ""
     bits = []
     if at:
-        bits.append(f'<span class="apt" title="{esc(TYPE_NAMES[at])}">{esc(at)}</span>')
+        # the pill shows the abbreviation; a screen reader hears the full name
+        bits.append(f'<abbr class="apl-t" title="{esc(TYPE_NAMES[at])}" aria-hidden="true">{esc(at)}</abbr>'
+                    f'<span class="apl-sr">{esc(TYPE_NAMES[at])}</span>')
     if fi:
         bits.append(f'filed for <bdi>{esc(fi)}</bdi>')
     elif at:
         bits.append(esc(TYPE_NAMES[at][0].upper() + TYPE_NAMES[at][1:]))
-    return f'<{tag} class="ap">{" ".join(bits)}</{tag}>'
+    full = (TYPE_NAMES[at] if at else "") + (", filed for " + fi if fi else "")
+    return f'<{tag} class="apl" title="{esc(full)}">{" ".join(bits)}</{tag}>'
 
 
 def legend(cohort=False):

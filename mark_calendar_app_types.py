@@ -25,7 +25,8 @@ DATASET = os.path.join(SITE, "api", "v1", "dataset.mjs")
 
 ROW = re.compile(r'(<a class="row"[^>]*\bhref="(/pdufa/[^"]+)"[^>]*>)(.*?)(</a>)', re.S)
 DAY = re.compile(r'<div class="t">[^<]*?(\d{4}-\d{2}-\d{2})')
-STRIP = re.compile(r"<!--APT(?:CSS|LG)?:B-->.*?<!--APT(?:CSS|LG)?:E-->", re.S)
+# never runs past a row's end or into another marker, so an orphan B marker cannot eat the rows after it
+STRIP = re.compile(r"<!--APT(CSS|LG|):B-->(?:(?!<!--APT|</a>).)*?<!--APT\1:E-->", re.S)
 
 
 def pages():

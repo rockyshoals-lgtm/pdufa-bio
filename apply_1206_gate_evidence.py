@@ -44,7 +44,7 @@ E = {
  "pdufa_cort_2026-12-17": dict(app_type="NDA",
     app_type_quote="New Drug Application for relacorilant resubmitted",
     filed_indication="Cushing's syndrome",
-    indication_quote="Relacorilant for patients with Cushing’s syndrome"),
+    indication_quote="We resubmitted our New Drug Application (NDA) for relacorilant in Cushing’s syndrome in June"),
  "pdufa_mlys_2026-12-22": dict(app_type="NDA",
     app_type_quote="continues its review of the NDA for lorundrostat for the treatment of hypertension in combination with other antihypertensive drugs",
     filed_indication="Hypertension, in combination with other antihypertensive drugs",
@@ -164,7 +164,7 @@ E = {
     app_type_quote="The PDUFA target action date for our New Drug Application (NDA) for the oral cannabidiol capsule formulation is April 16, 2027"),
  "pdufa_mrk_2027-04-22": dict(app_type="sNDA",
     app_type_quote="FDA accepted a supplemental New Drug Application (sNDA) for IDVYNSO for the treatment of certain adults with HIV-1 infection who had not previously received antiretroviral treatment",
-    filed_indication="HIV-1 infection in certain treatment-naive adults; 96-week data in certain virologically suppressed adults",
+    filed_indication="HIV-1 in certain treatment-naive adults; also 96-week data label update in certain virologically suppressed adults",
     indication_quote="for the treatment of certain adults with HIV-1 infection who had not previously received antiretroviral treatment ... FDA also accepted an sNDA to include 96-week data for IDVYNSO in certain virologically suppressed adults"),
  "pdufa_phvs_2027-04-23": dict(app_type="NDA",
     app_type_quote="the outcome of our NDA and MAA for the on-demand treatment of acute attacks of HAE",
@@ -222,7 +222,7 @@ E = {
     evidence_source_url="https://www.sec.gov/Archives/edgar/data/882095/000088209526000028/exhibit991earningspressrel.htm"),
  "pdufa_hnsbf_2026-12-19": dict(app_type="BLA",
     app_type_quote="the previously accepted Biologics License Application (BLA) for imlifidase",
-    filed_indication="Highly sensitized patients awaiting kidney transplantation",
+    filed_indication="Kidney transplantation in highly sensitized patients",
     indication_quote="for highly sensitized patients in the U.S. awaiting kidney transplantation"),
 }
 

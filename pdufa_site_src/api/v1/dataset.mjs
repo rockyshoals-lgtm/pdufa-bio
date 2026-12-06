@@ -11434,7 +11434,7 @@ export default [
    "app_type": "NDA",
    "app_type_quote": "New Drug Application for relacorilant resubmitted",
    "filed_indication": "Cushing's syndrome",
-   "indication_quote": "Relacorilant for patients with Cushing’s syndrome",
+   "indication_quote": "We resubmitted our New Drug Application (NDA) for relacorilant in Cushing’s syndrome in June",
    "verified_at": "2026-12-06"
   },
   "dm": "2026-12"
@@ -15017,7 +15017,7 @@ export default [
    },
    "app_type": "sNDA",
    "app_type_quote": "FDA accepted a supplemental New Drug Application (sNDA) for IDVYNSO for the treatment of certain adults with HIV-1 infection who had not previously received antiretroviral treatment",
-   "filed_indication": "HIV-1 infection in certain treatment-naive adults; 96-week data in certain virologically suppressed adults",
+   "filed_indication": "HIV-1 in certain treatment-naive adults; also 96-week data label update in certain virologically suppressed adults",
    "indication_quote": "for the treatment of certain adults with HIV-1 infection who had not previously received antiretroviral treatment ... FDA also accepted an sNDA to include 96-week data for IDVYNSO in certain virologically suppressed adults",
    "verified_at": "2026-12-06"
   }
@@ -17392,7 +17392,7 @@ export default [
    "source_note": "Release (Lund, 4 March 2026): the PDUFA action date applies to the previously accepted BLA for imlifidase. The release gives the listing as Nasdaq Stockholm: HNSA. The date is restated in Hansa's Q3 2026 report (11 Nov 2026). Found 2026-12-06 by the December PDUFA sweep.",
    "app_type": "BLA",
    "app_type_quote": "the previously accepted Biologics License Application (BLA) for imlifidase",
-   "filed_indication": "Highly sensitized patients awaiting kidney transplantation",
+   "filed_indication": "Kidney transplantation in highly sensitized patients",
    "indication_quote": "for highly sensitized patients in the U.S. awaiting kidney transplantation",
    "verified_at": "2026-12-06"
   }

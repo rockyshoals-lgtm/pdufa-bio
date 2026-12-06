@@ -9,7 +9,7 @@ publish gate (test_pdufa_publish_gate.py) ties to a primary-source quote. This f
   2. a row with no sourced field shows one anyway, or a pill sits on a row that is not an open PDUFA goal;
   3. a calendar page with pills has no legend line, or the homepage list has none.
 
-    python tests/test_app_type_pills.py      (PLANT=wrong swaps a pill's type and must FAIL)
+    python tests/test_app_type_pills.py      (PLANT=wrong / PLANT=home swap a pill's type and must FAIL)
 """
 import glob
 import html
@@ -24,8 +24,8 @@ SITE = os.path.join(HERE, "pdufa_site_src")
 sys.path.insert(0, HERE)
 import app_type_labels as APL  # noqa: E402
 
-AP = re.compile(r'<span class="ap">(.*?)</span>(?=<!--APT:E-->|</span>)', re.S)
-PILL = re.compile(r'<span class="apt"[^>]*>([^<]*)</span>')
+AP = re.compile(r'<span class="apl"[^>]*>(.*?)</span>(?=<!--APT:E-->|</span>)', re.S)
+PILL = re.compile(r'<abbr class="apl-t"[^>]*>([^<]*)</abbr>')
 FI = re.compile(r'filed for <bdi>(.*?)</bdi>', re.S)
 
 
@@ -61,13 +61,17 @@ def main():
         doc = io.open(p, encoding="utf-8", errors="replace").read()
         rel = os.path.relpath(p, SITE)
         if plant == "wrong":
-            doc = re.sub(r'(<span class="apt"[^>]*>)BLA<', r"\1sBLA<", doc, count=1)
+            doc = re.sub(r'(<abbr class="apl-t"[^>]*>)BLA<', r"\1sBLA<", doc, count=1)
         seen = 0
+        if doc.count("<!--APT:B-->") != doc.count("<!--APT:E-->"):
+            bad.append(f"{rel}: unbalanced APT markers (python shape_calendar.py --undo && python shape_calendar.py)")
         for m in re.finditer(r'<a class="row"[^>]*\bhref="([^"]+)"[^>]*>(.*?)</a>', doc, re.S):
             href, body = m.group(1), m.group(2)
             day = re.search(r'<div class="t">[^<]*?(\d{4}-\d{2}-\d{2})', body)
             r = APL.open_row(ds, url=href, date=day.group(1) if day else None) if href.startswith("/pdufa/") else None
             a = AP.search(body)
+            if body.count("<!--APT:B-->") > 1:
+                bad.append(f"{rel} {href}: more than one application-type line on the row")
             if a:
                 seen += 1
                 n += 1
@@ -78,6 +82,8 @@ def main():
             bad.append(f"{rel}: pills without the legend line")
     # homepage cards
     home = io.open(os.path.join(SITE, "index.html"), encoding="utf-8", errors="replace").read()
+    if plant == "home":
+        home = re.sub(r'(<abbr class="apl-t"[^>]*>)(s?)(NDA|BLA)<', lambda m: m.group(1) + ("" if m.group(2) else "s") + m.group(3) + "<", home, count=1)
     lst = home[home.find('<div class="list">'):]
     lst = lst[:lst.find("</div>")]
     for m in re.finditer(r'<a class="row" href="([^"]+)">(.*?)</a>', lst, re.S):
@@ -89,7 +95,7 @@ def main():
             check_line(f"home {href}", a.group(1), r, bad)
         elif r is not None and any(APL.fields(r.get("_d"))):
             bad.append(f"home {href}: sourced application type or indication not shown (python build_home_board.py)")
-    if '<div class="list">' in home and 'class="ap"' in lst and 'class="aplg"' not in home:
+    if '<div class="list">' in home and 'class="apl"' in lst and 'class="aplg"' not in home:
         bad.append("home: pills without the legend line")
     print(f"application-type lines checked: {n}")
     if bad:
