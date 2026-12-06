@@ -9,9 +9,10 @@ existing guards already require a source URL and a quote stating the date (test_
 ban aggregator sources (test_no_aggregator_sources.py). This gate adds what they do not check. Every open
 PDUFA row (Upcoming / Under review / Awaiting) must carry:
 
-  1. `_d.source_url` on a primary host: a .gov site (sec.gov, fda.gov, ...; not clinicaltrials.gov), a
-     newswire carrying the sponsor's own release, or the sponsor's own domain (SPONSOR_HOSTS). If
-     `_d.evidence_source_url` is set (the page the two quotes below come from), the same rule applies to it.
+  1. `_d.source_url` over https on a primary host: sec.gov, fda.gov, federalregister.gov or regulations.gov
+     (not clinicaltrials.gov or any other .gov), a newswire carrying the sponsor's own release, or the
+     sponsor's own domain (SPONSOR_HOSTS). If `_d.evidence_source_url` is set (the page the two quotes below
+     come from), the same rule applies to it, reported under its own key so a source_url ack can't excuse it.
   2. `_d.source_quote`, the sponsor's words for the date (its wording is checked by the date guard).
   3. `_d.app_type` in NDA / BLA / sNDA / sBLA, and `_d.app_type_quote`, the source's own words naming that
      application. A supplement must be called a supplement (sNDA, "supplemental NDA", "supplemental New
@@ -19,7 +20,8 @@ PDUFA row (Upcoming / Under review / Awaiting) must carry:
   4. `_d.filed_indication`, a short label (at most 120 characters), and `_d.indication_quote`, the source's
      own words for the indication, sharing at least one content word with the label. The label is kept
      apart from `_d.indication` (the pipeline / trial description used elsewhere on the site).
-  5. `_d.verified_at`, the ISO day the quotes were read from the page, not in the future.
+  5. `_d.verified_at`, the ISO day the quotes were read from the page, not in the future and not more than
+     365 days old.
 
 That the quotes are really on the page, word for word, is checked over the network by
 `python pdufa_evidence.py --verify` (advisory in the daily rebuild; a blocked site confirms nothing).
@@ -45,6 +47,7 @@ from date_quote_match import norm  # noqa: E402
 DATASET = os.path.join(HERE, "pdufa_site_src", "api", "v1", "dataset.mjs")
 ACK = os.path.join(HERE, "_publish_gate_ack.json")
 OPEN = ("Upcoming", "Under review", "Awaiting")
+OPEN_LC = tuple(x.lower() for x in OPEN)
 MAX_ACK_DAYS = 30
 APP_TYPES = ("NDA", "BLA", "sNDA", "sBLA")
 FIELDS = ("source_url", "source_quote", "app_type", "app_type_quote", "filed_indication", "indication_quote",
@@ -66,7 +69,14 @@ SUPP = re.compile(r"\bs(?:nda|bla)s?\b|\bsupplemental\s+(?:nda|bla|new drug appl
 NDA = re.compile(r"\bs?ndas?\b|\bnew drug applications?\b", re.I)
 BLA = re.compile(r"\bs?blas?\b|\bbiologics? license applications?\b", re.I)
 STOP = {"and", "the", "for", "with", "from", "after", "adults", "adult", "patients", "children", "aged", "older",
-        "years", "lower", "doses", "full", "approval", "accelerated", "line", "in", "or", "of", "to", "a", "an"}
+        "years", "lower", "doses", "full", "approval", "accelerated", "line", "in", "or", "of", "to", "a", "an",
+        # generic medical words: a shared "disease" or "cancer" says nothing about whether the label matches
+        "disease", "diseases", "cancer", "cancers", "syndrome", "treatment", "treat", "treating", "tumor", "tumors",
+        "disorder", "disorders", "infection", "infections", "chronic", "acute", "advanced", "metastatic",
+        "relapsed", "refractory", "therapy", "people", "certain", "use", "who", "have", "has", "been", "not",
+        "previously", "received", "patient", "first", "second", "third", "fourth", "adding", "ages"}
+GOV_HOSTS = ("sec.gov", "fda.gov", "federalregister.gov", "regulations.gov")
+MAX_VERIFIED_AGE_DAYS = 365
 
 
 def eastern_today():
@@ -84,14 +94,10 @@ def load_rows(path=DATASET):
 
 def host_ok(url, ticker):
     u = urlparse(str(url or ""))
-    if u.scheme not in ("http", "https") or not u.hostname:
+    if u.scheme != "https" or not u.hostname:
         return False
     h = u.hostname.lower()
-    if h == "clinicaltrials.gov" or h.endswith(".clinicaltrials.gov"):
-        return False
-    if h.endswith(".gov"):
-        return True
-    doms = NEWSWIRES + SPONSOR_HOSTS.get(str(ticker or "").upper(), ())
+    doms = GOV_HOSTS + NEWSWIRES + SPONSOR_HOSTS.get(str(ticker or "").upper(), ())
     return any(h == d or h.endswith("." + d) for d in doms)
 
 
@@ -116,10 +122,10 @@ def problems(r, today):
     d = r.get("_d") or {}
     out = {}
     if not host_ok(d.get("source_url"), r.get("t")):
-        out["source_url"] = "source_url is not a primary source (.gov, a newswire, or the sponsor's own domain): %r" % d.get("source_url")
+        out["source_url"] = "source_url is not an https primary source (sec.gov/fda.gov, a newswire, or the sponsor's own domain): %r" % d.get("source_url")
     ev = d.get("evidence_source_url")
     if ev and not host_ok(ev, r.get("t")):
-        out["source_url"] = "evidence_source_url is not a primary source: %r" % ev
+        out["evidence_source_url"] = "evidence_source_url is not an https primary source: %r" % ev
     if not str(d.get("source_quote") or "").strip():
         out["source_quote"] = "no source_quote"
     at, atq = d.get("app_type"), str(d.get("app_type_quote") or "").strip()
@@ -138,12 +144,15 @@ def problems(r, today):
         out["indication_quote"] = "no indication_quote"
     elif fi and not (words(fi) & words(iq)):
         out["indication_quote"] = "indication_quote shares no word with filed_indication %r" % fi
-    va = str(d.get("verified_at") or "")
+    va = str(d.get("verified_at") or "").strip()
     try:
-        if dt.date.fromisoformat(va[:10]) > today:
+        vd = dt.date.fromisoformat(va)
+        if vd > today:
             out["verified_at"] = "verified_at %s is in the future" % va
+        elif (today - vd).days > MAX_VERIFIED_AGE_DAYS:
+            out["verified_at"] = "verified_at %s is more than %d days old; re-read the source" % (va, MAX_VERIFIED_AGE_DAYS)
     except ValueError:
-        out["verified_at"] = "no verified_at (ISO day)"
+        out["verified_at"] = "no verified_at (ISO day YYYY-MM-DD): %r" % va
     return out
 
 
@@ -155,7 +164,7 @@ def run(rows=None, acks=None, today=None):
     fails, acked, passing = [], [], 0
     open_ids = set()
     for r in rows:
-        if r.get("type") != "PDUFA" or r.get("st") not in OPEN:
+        if r.get("type") != "PDUFA" or str(r.get("st") or "").strip().lower() not in OPEN_LC:
             continue
         open_ids.add(r["id"])
         p = problems(r, today)
@@ -226,6 +235,29 @@ def test_gate_logic():
     assert run([bad], {"x": dict(ack["x"], until="2026-12-01")}, today)[0]  # expired
     assert run([bad], {"x": dict(ack["x"], until="2027-02-01")}, today)[0]  # too far out
     assert run([good], ack, today)[0]  # stale ack
+    bad = json.loads(json.dumps(good))
+    bad["_d"]["source_url"] = "http://www.sec.gov/Archives/x.htm"  # not https
+    assert run([bad], {}, today)[0]
+    bad = json.loads(json.dumps(good))
+    bad["_d"]["source_url"] = "https://www.example.gov/x"  # a .gov outside the list
+    assert run([bad], {}, today)[0]
+    bad = json.loads(json.dumps(good))
+    bad["_d"]["verified_at"] = "2025-11-01"  # stale
+    assert run([bad], {}, today)[0]
+    bad = json.loads(json.dumps(good))
+    bad["_d"]["verified_at"] = "2026-12-06garbage"
+    assert run([bad], {}, today)[0]
+    bad = json.loads(json.dumps(good))
+    bad["_d"]["filed_indication"] = "Chronic kidney disease"
+    bad["_d"]["indication_quote"] = "for patients with chronic liver disease"  # only generic words shared
+    assert run([bad], {}, today)[0]
+    bad = json.loads(json.dumps(good))
+    bad["_d"]["evidence_source_url"] = "https://www.stocktitan.net/x"
+    ack = {"x": {"missing": ["source_url"], "reason": "r", "until": "2026-12-20"}}
+    assert run([bad], ack, today)[0]  # a source_url ack does not excuse evidence_source_url
+    lower = dict(good, st="upcoming")
+    lower["_d"] = {}
+    assert run([lower], {}, today)[0]  # status case does not hide a row
     closed = dict(good, st="Approved")
     closed["_d"] = {}
     assert run([closed], {}, today)[0] == []

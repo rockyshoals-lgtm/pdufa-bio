@@ -154,6 +154,9 @@ def verify(strict=False):
             if not q:
                 continue
             u = d.get("evidence_source_url") or d.get("source_url")
+            if not u:
+                bad.append(f"{r['id']}.{qk}: no source URL to re-read")
+                continue
             if u not in cache:
                 cache[u] = fetch(u)
             t = cache[u]

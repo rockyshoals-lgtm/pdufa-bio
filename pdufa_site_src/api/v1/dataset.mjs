@@ -10286,7 +10286,7 @@ export default [
    "app_type": "BLA",
    "app_type_quote": "the submission of the Biologics License Application (\"BLA\") to the FDA for MOLBREEVI in autoimmune PAP",
    "filed_indication": "Autoimmune pulmonary alveolar proteinosis (autoimmune PAP)",
-   "indication_quote": "the submission of the Biologics License Application (\"BLA\") to the FDA for MOLBREEVI in autoimmune PAP",
+   "indication_quote": "the submission of the Biologics License Application (\"BLA\") to the FDA for MOLBREEVI in autoimmune PAP ... in Phase 3 development for autoimmune pulmonary alveolar proteinosis (“autoimmune PAP”)",
    "verified_at": "2026-12-06"
   }
  },
@@ -11433,7 +11433,7 @@ export default [
    },
    "app_type": "NDA",
    "app_type_quote": "New Drug Application for relacorilant resubmitted",
-   "filed_indication": "Cushing's syndrome (hypercortisolism)",
+   "filed_indication": "Cushing's syndrome",
    "indication_quote": "Relacorilant for patients with Cushing’s syndrome",
    "verified_at": "2026-12-06"
   },
@@ -13426,7 +13426,7 @@ export default [
    "app_type": "sNDA",
    "app_type_quote": "the supplemental New Drug Application (sNDA) for mitapivat, an oral pyruvate kinase (PK) activator, in sickle cell disease",
    "filed_indication": "Sickle cell disease, accelerated approval",
-   "indication_quote": "the supplemental New Drug Application (sNDA) for mitapivat, an oral pyruvate kinase (PK) activator, in sickle cell disease",
+   "indication_quote": "the supplemental New Drug Application (sNDA) for mitapivat, an oral pyruvate kinase (PK) activator, in sickle cell disease ... Mitapivat sNDA was submitted under the FDA’s accelerated approval pathway",
    "verified_at": "2026-12-06"
   }
  },
@@ -14362,8 +14362,8 @@ export default [
    },
    "app_type": "NDA",
    "app_type_quote": "a Type 9 New Drug Application (NDA) is under review with the U.S. FDA to add ages 6 to 11 to the product’s label",
-   "filed_indication": "Seizure clusters in epilepsy, adding ages 6 to 11",
-   "indication_quote": "for the acute treatment of intermittent, stereotypic episodes of frequent seizure activity (i.e., seizure clusters, acute repetitive seizures) ... to add ages 6 to 11 to the product’s label",
+   "filed_indication": "Seizure clusters in patients with epilepsy, adding ages 6 to 11",
+   "indication_quote": "seizure clusters, acute repetitive seizures) that are distinct from a patient’s usual seizure pattern in patients with epilepsy ... a Type 9 New Drug Application (NDA) is under review with the U.S. FDA to add ages 6 to 11 to the product’s label",
    "verified_at": "2026-12-06"
   }
  },
@@ -15017,8 +15017,8 @@ export default [
    },
    "app_type": "sNDA",
    "app_type_quote": "FDA accepted a supplemental New Drug Application (sNDA) for IDVYNSO for the treatment of certain adults with HIV-1 infection who had not previously received antiretroviral treatment",
-   "filed_indication": "HIV-1 infection in certain treatment-naive adults; 96-week data in virologically suppressed adults",
-   "indication_quote": "for the treatment of certain adults with HIV-1 infection who had not previously received antiretroviral treatment",
+   "filed_indication": "HIV-1 infection in certain treatment-naive adults; 96-week data in certain virologically suppressed adults",
+   "indication_quote": "for the treatment of certain adults with HIV-1 infection who had not previously received antiretroviral treatment ... FDA also accepted an sNDA to include 96-week data for IDVYNSO in certain virologically suppressed adults",
    "verified_at": "2026-12-06"
   }
  },
