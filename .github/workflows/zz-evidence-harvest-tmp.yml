@@ -1,0 +1,29 @@
+name: TEMP evidence harvest (thread branch only; deleted before merge)
+on:
+  push:
+    branches: [claude/project-thread-bl7g9p]
+    paths: ['.github/workflows/zz-evidence-harvest-tmp.yml', '_harvest_trigger.txt']
+permissions:
+  contents: write
+jobs:
+  harvest:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: '3.12'}
+      - run: pip install --quiet pypdf
+      - name: Harvest
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: |
+          MODE=$(cat _harvest_trigger.txt 2>/dev/null | head -1)
+          if [ "$MODE" = "verify" ]; then python pdufa_evidence.py --verify > _pdufa_evidence_verify.txt 2>&1 || true; cat _pdufa_evidence_verify.txt; 
+          else python pdufa_evidence.py --harvest _pdufa_evidence_harvest.json; fi
+      - name: Commit result to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f _pdufa_evidence_harvest.json _pdufa_evidence_verify.txt 2>/dev/null || true
+          git commit -m "TEMP: evidence harvest output" || exit 0
+          git push origin HEAD:claude/project-thread-bl7g9p
