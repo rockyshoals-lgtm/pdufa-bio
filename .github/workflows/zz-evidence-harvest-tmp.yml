@@ -18,7 +18,7 @@ jobs:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
         run: |
           MODE=$(cat _harvest_trigger.txt 2>/dev/null | head -1)
-          if [ "$MODE" = "dump" ]; then python _dump_tmp.py;
+          if [ "$MODE" = "dump" ] || [ "$MODE" = "dump2" ]; then python _dump_tmp.py;
           elif [ "$MODE" = "verify" ]; then python pdufa_evidence.py --verify > _pdufa_evidence_verify.txt 2>&1 || true; cat _pdufa_evidence_verify.txt; 
           else python pdufa_evidence.py --harvest _pdufa_evidence_harvest.json; fi
       - name: Commit result to this branch
