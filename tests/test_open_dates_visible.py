@@ -45,7 +45,8 @@ def home(bad):
     if not rule or "white-space:normal" not in rule.group(1) or "-webkit-line-clamp:2" not in rule.group(1):
         bad.append("home: on a phone the drug name must wrap to two lines (white-space:normal, line-clamp 2)")
     lst = doc[doc.find('<div class="list">'):doc.find("Recently decided")]
-    cards = re.findall(r'<span class="dg">(.*?)</span></span>', lst, re.S)
+    # 2026-12-06: a card may carry the application-type line (<span class="ap">) after its .dg line
+    cards = re.findall(r'<span class="dg">(.*?)</span>(?=</span>|<span class="apl")', lst, re.S)
     if not cards:
         bad.append("home: no Next FDA decisions cards parsed -- markup changed?")
     for dg in cards:
