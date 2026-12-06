@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-06",
  "horizon_days": 60,
  "sponsors": {
   "AGIO": {
@@ -8,11 +8,22 @@
     "2027-02-01"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
    "cik": 1439222
+  },
+  "BBIO": {
+   "company": "BridgeBio Pharma, Inc.",
+   "goals": [
+    "2027-02-04"
+   ],
+   "channels": [
+    "sponsor_feed",
+    "edgar_8k",
+    "fda_feeds"
+   ],
+   "cik": 1743881
   },
   "COGT": {
    "company": "Cogent Biosciences",
@@ -31,7 +42,6 @@
     "2026-12-17"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],

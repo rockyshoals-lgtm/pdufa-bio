@@ -7028,5 +7028,18 @@
  "erdafitinib-intravesical": {
   "name": "erdafitinib intravesical",
   "synonyms": []
+ },
+ "epidiolex": {
+  "name": "Epidiolex",
+  "synonyms": [
+   "BTX-1204",
+   "BTX-1503",
+   "(-)-cannabidiol",
+   "Cannabidiol",
+   "Cannabidiol solution",
+   "Cardiolrx",
+   "(-)-cbd",
+   ".delta.1(2)-trans-cannabidiol"
+  ]
  }
 }

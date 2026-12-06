@@ -471,7 +471,7 @@
    "note": "Opened Atossa Q3 release 2026-11-10: 'The Company anticipates topline data from the Phase 2 EVANGELINE study' ... 'in the second quarter of 2027.' FMP press-release index (lead only) shows no later co"
   },
   "readout_atos_2026-12-31": {
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/atossa-therapeutics-reports-third-quarter-2026-financial-results-and-provides-a-corporate-update-302933991.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
