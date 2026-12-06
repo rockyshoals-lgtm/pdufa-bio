@@ -74,7 +74,12 @@ SITE_LINKS = [
     ("Earnings dates", "/earnings"),
     # 2026-11-26 (moat: device decisions): FDA device approvals and De Novo grants since 2010, from FDA records
     ("Device approvals", "/devices/decisions"),
-    ("Readouts", "/readouts"), ("Conferences", "/conferences"), ("Corrections", "/corrections"), ("All pages", "/sitemap"),
+    ("Readouts", "/readouts"), ("Conferences", "/conferences"), ("Corrections", "/corrections"),
+    # 2026-12-06 (David's Dec 2 search audit, A9): /llms.txt, the site's guide for AI assistants, was linked only from
+    # /developers; a site-wide link lets crawlers and assistants find it from any page (the homepage also sends a
+    # Link header to it, pdufa_site_src/vercel.json)
+    ("llms.txt for AI assistants", "/llms.txt"),
+    ("All pages", "/sitemap"),
 ]
 
 # 2026-11-26 (David: the "Browse pdufa.bio" row at the bottom "is not even"): the 30 links ran together as one
@@ -91,7 +96,8 @@ SITE_GROUPS = [
                    "/research/fda-approval-weekdays", "/devices/decisions"]),
     ("CRLs", ["/crl", "/crl/facts", "/crl/companies", "/crl/review-clock", "/learn/what-is-a-crl"]),
     ("Trials", ["/readouts", "/readouts/oncology", "/conferences", "/clinical-trial-success-rates"]),
-    ("Studies and data", ["/research/fda-decision-timing", "/research/fda-decision-timing/since-2024", "/runup-by-year", "/coverage", "/changes", "/corrections"]),
+    ("Studies and data", ["/research/fda-decision-timing", "/research/fda-decision-timing/since-2024", "/runup-by-year", "/coverage", "/changes", "/corrections",
+                          "/llms.txt"]),
 ]
 SITE_LAST = "/sitemap"   # "All pages" closes the block on a line of its own
 
@@ -112,6 +118,8 @@ def shown_date(r):
 def page_exists(href):
     if href in ("/", "/sitemap"):   # /sitemap is written by this script
         return True
+    if href.endswith(".txt"):       # a file served as itself, like /llms.txt
+        return os.path.isfile(os.path.join(SITE, *href.strip("/").split("/")))
     return os.path.exists(os.path.join(SITE, *href.strip("/").split("/"), "index.html"))
 
 

@@ -203,7 +203,7 @@ def apps_short(L):
     return a[0] + (f" and {len(a) - 1} more" if len(a) > 1 else "")
 
 
-def facts(L, later=None):
+def facts(L, later=None, tk=""):
     g = L["sig"]
     tidy = lambda s: re.sub(r"[\s|]+$", "", s or "")   # noqa: E731  (a table rule the scan read as "|")
     unit = ", ".join(x for x in (tidy(g["division"]), tidy(g["office"])) if x)
@@ -216,6 +216,8 @@ def facts(L, later=None):
             ("Signed by (division, office)", unit or "none named in text this page can read"),
             ("Center", CENTER.get(g["center"], "none named in the letter's text or openFDA's center field")),
             ("Signature shows (b) (4)", "yes" if g["withheld"] else "no")]
+    if tk:
+        rows.insert(3, ("Ticker (this site's decision page)", tk))
     ca = corrected_action(L)
     if ca:
         rows.insert(1, ("Corrected letter", f"yes; it states the FDA's action date remains {ca}, the date of the "
@@ -237,6 +239,21 @@ def lede_text(L, last_updated):
                f"date of the original letter." if corrected_action(L) else ""))
 
 
+def short_answer(L, later=None, tk=""):
+    """One paragraph that answers "what did the FDA do?" from the facts the page already shows (2026-12-06, Dec 2
+    audit A10: answer capsules). The meaning of a CRL is the site's standing wording (21 CFR 314.110)."""
+    who = name_of(L) or "the applicant"
+    s = (f"Short answer: the FDA sent {who}{f' ({tk})' if tk else ''} a Complete Response Letter on {apps_short(L)}, "
+         f"dated {pretty(L['date'])}. In a Complete Response Letter the FDA declines to approve the application in its "
+         f"current form; the sponsor can resubmit.")
+    if L["rescinded"]:
+        s += f" The FDA later rescinded this letter as issued in error, by a letter dated {pretty(L['resc_date'])}."
+    elif later:
+        s += (f" The FDA Orange Book lists {later[0]} as first approved on "
+              f"{pretty(dt.date.fromisoformat(later[1]))}, after this letter.")
+    return s
+
+
 def later_names(letters):
     """{letter key: Orange Book trade name} for a letter on ONE original NDA that the Orange Book lists as first
     approved after the letter's date (build_crl_dataset's orange_book_trade_name rule), and only where the date and
@@ -256,7 +273,16 @@ def later_names(letters):
 TITLE_MAX = 100   # tests/test_meta_lengths.py
 
 
-def title_desc(L, later=None):
+def ticker_of(dec):
+    """The ticker of the site's decision page that cites this letter's PDF (/fda-decision/<TICKER>-<date>), else "".
+    2026-12-06 (Dec 2 audit, A6): titles should carry the ticker people search with; only the 37-odd letters that a
+    decision page cites have one this site has sourced, so no other letter gets a ticker."""
+    import re as _re
+    m = _re.fullmatch(r"/fda-decision/([A-Z][A-Z0-9.]{0,6})-\d{4}-\d{2}-\d{2}", dec or "")
+    return m.group(1) if m else ""
+
+
+def title_desc(L, later=None, tk=""):
     """Title: the company (openFDA's field, when it reads as a name), the application and, for an NDA the Orange Book
     lists as approved after the letter, that trade name; shorter forms when the whole will not fit in 100 characters.
     Every part is a fact the page itself shows."""
@@ -266,10 +292,13 @@ def title_desc(L, later=None):
     resc = " (rescinded)" if L["rescinded"] else ""
     tail = resc + " | pdufa.bio"
     forms = []
-    for head in ("FDA Complete Response Letter", "FDA CRL"):
-        for lat in ((f" (later approved as {later})", f" (later {later})") if later else ("",)):
-            if nm:
-                forms.append(f"{head} to {nm}, {a}{lat}, {d}{tail}")
+    for tkp in ((f" ({tk})", "") if tk else ("",)):
+        for head in ("FDA Complete Response Letter", "FDA CRL"):
+            for lat in ((f" (later approved as {later})", f" (later {later})") if later else ("",)):
+                if nm:
+                    forms.append(f"{head} to {nm}{tkp}, {a}{lat}, {d}{tail}")
+    if tk and nm:
+        forms.append(f"FDA CRL to {nm} ({tk}), {a}, {d}{tail}")
     if later:
         forms += [f"FDA CRL to {nm}, {a}, {d}{tail}"] if nm else []
         forms += [f"FDA CRL, {a} (later {later}), {d}{tail}"]
@@ -293,12 +322,14 @@ def title_desc(L, later=None):
 def write(L, slug, comp, dec, last_updated, later=None):
     paras = paragraphs(L["text"])
     readable = len(norm(L["text"])) >= MIN_TEXT
-    title, desc = title_desc(L, later)
+    tk = ticker_of(dec)
+    title, desc = title_desc(L, later, tk)
     to = f" to {esc(name_of(L))}" if name_of(L) else ""
     B = [f'<h1>Complete Response Letter{to}, <span class="g">{esc(L["app_txt"] or "application not given")}</span></h1>',
+         f'<p class="sub" data-crl-letter="answer">{esc(short_answer(L, later, tk))}</p>',
          f'<p class="sub" data-crl-letter="lede">{esc(lede_text(L, last_updated))}</p>',
          '<table data-crl-letter="facts">' + "".join(f'<tr><th>{esc(k)}</th><td>{esc(v)}</td></tr>'
-                                                       for k, v in facts(L, later)) + '</table>']
+                                                       for k, v in facts(L, later, tk)) + '</table>']
     links = []
     if L["url"]:
         links.append(f'<a href="{esc(L["url"])}" rel="noopener" data-crl-letter="pdf">the letter as the FDA released '
