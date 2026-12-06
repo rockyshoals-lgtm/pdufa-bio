@@ -42,9 +42,9 @@
 "verdict": "PASS"
 },
 "/calendar/2025": {
-"checked": "2026-11-29",
+"checked": "2026-12-06",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/calendar/2026/august": {
@@ -60,13 +60,13 @@
 "verdict": "PASS"
 },
 "/calendar/2026/july": {
-"checked": "2026-11-29",
+"checked": "2026-12-06",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/calendar/2026/june": {
-"checked": "2026-11-29",
+"checked": "2026-12-06",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -96,7 +96,7 @@
 "verdict": "PASS"
 },
 "/calendar/2027/april": {
-"checked": "2026-11-29",
+"checked": "2026-12-06",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18342,33 +18342,33 @@
 "verdict": "NEUTRAL"
 },
 "/readouts/2027/march": {
-"checked": "2026-11-29",
+"checked": "2026-12-06",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/readouts/2027/may": {
-"checked": "2026-11-29",
+"checked": "2026-12-06",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/readouts/2027/november": {
-"checked": "2026-11-29",
+"checked": "2026-12-06",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/readouts/2027/october": {
-"checked": "2026-11-29",
+"checked": "2026-12-06",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/readouts/2027/september": {
-"checked": "2026-11-29",
+"checked": "2026-12-06",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/readouts/oncology": {

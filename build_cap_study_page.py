@@ -18,6 +18,7 @@ import argparse
 import csv
 import html
 import io
+import json
 import os
 import re
 import statistics as st
@@ -122,6 +123,25 @@ def main():
     new = re.sub(r"internal cohort of [\d,]+ FDA decisions \(2024-\d\d\) with complete price data",
                  f"run-up study: {N:,} FDA decisions ({span}) with a market-cap tier and decision-day prices", new)
     new = re.sub(r"\(2024-20\d\d\)</a>?, n=[\d,]+ FDA decisions", f"(2024-20{y1}), n={N:,} FDA decisions", new)
+    # 2026-12-06 (Dec 2 audit): the source note's first rewrite left "run-up study: 837 FDA decisions", which no
+    # pattern above matched again, so it stayed frozen while the title moved to 555.
+    new = re.sub(r"run-up study: [\d,]+ FDA decisions \(2024-\d\d\) with a market-cap tier",
+                 f"run-up study: {N:,} FDA decisions ({span}) with a market-cap tier", new)
+    # One schema.org Dataset for the study (license stated: CC BY 4.0, like every study's data). The page lost its
+    # Dataset node when a duplicate was removed (tests/test_dataset_schema_license.py); /research names it in its
+    # DataCatalog, so the page itself carries it again, rebuilt each run inside its own markers.
+    ds = {"@context": "https://schema.org", "@type": "Dataset", "name": "PDUFA stock run-up by market cap",
+          "description": (f"Median decision-day reaction and median T-120 run-up by market-cap tier across {N:,} FDA "
+                          f"decisions ({span}) in the pdufa.bio run-up study, with n per tier."),
+          "url": "https://www.pdufa.bio/research/pdufa-stock-run-up-by-market-cap",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "creator": {"@type": "Organization", "name": "pdufa.bio", "url": "https://www.pdufa.bio"},
+          "temporalCoverage": f"2024/20{y1}", "isAccessibleForFree": True,
+          "variableMeasured": ["market-cap tier", "decision-day reaction", "T-120 run-up"]}
+    tag = ("<!--CAPDS:BEGIN--><script type=\"application/ld+json\">" + json.dumps(ds, separators=(",", ":"))
+           + "</script><!--CAPDS:END-->")
+    new = re.sub(r"<!--CAPDS:BEGIN-->.*?<!--CAPDS:END-->", "", new, flags=re.S)
+    new = new.replace("</head>", tag + "</head>", 1)
     new = re.sub(r"\(2024-20\d\d\), n=[\d,]+ FDA decisions", f"(2024-20{y1}), n={N:,} FDA decisions", new)
     new = re.sub(r"\(2024-20\d\d\)</i>, n=[\d,]+ FDA decisions", f"(2024-20{y1})</i>, n={N:,} FDA decisions", new)
     # the /research hub's card, ItemList description and FAQ quote the same count

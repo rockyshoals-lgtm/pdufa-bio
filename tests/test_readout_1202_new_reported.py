@@ -23,6 +23,7 @@ EXPECT = {  # id -> (reported day, ticker)
     "readout_stok_2026-12-07": ("2026-12-04", "STOK"), "readout_xene_2026-12-05": ("2026-12-04", "XENE"),
     "readout_xene_2026-12-05-azetukalne": ("2026-12-04", "XENE"), "readout_xene_2026-12-07": ("2026-12-04", "XENE"),
     "readout_moln_2026-12-05": ("2026-12-04", "MOLN"),
+    "readout_vstm_2026-12-05": ("2026-12-05", "VSTM"),
 }
 
 
