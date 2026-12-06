@@ -7203,6 +7203,20 @@
    "source": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-showcases-expanding-commitment-to-epilepsy-research-and-innovation-at-aes-2026-302957929.html",
    "by": "red_team_at_apply",
    "note": "red team FIX before apply"
+  },
+  "pdufa_hnsbf_2026-12-19": {
+   "checked": "2026-12-06",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/hansa-biopharma-reports-third-quarter-and-interim-year-to-date-2026-financial-results-302936144.html",
+   "by": "manual",
+   "note": "Hansa Q3 2026 report (Nov 11) still gives Dec 19, 2026; no later release moves it as of Dec 6"
+  },
+  "pdufa_camrf_2026-12-18": {
+   "checked": "2026-12-06",
+   "verdict": "CONFIRMED",
+   "source": "https://www.inderes.fi/en/releases/camurus-ab-camurus-interim-report-third-quarter-2026",
+   "by": "manual",
+   "note": "Camurus Q3 2026 interim report (Nov 5) still gives Dec 18, 2026; CEO said a major amendment could extend it 3 months, none announced as of Dec 6"
   }
  }
 }

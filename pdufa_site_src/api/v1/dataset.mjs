@@ -17106,6 +17106,54 @@ export default [
   }
  },
  {
+  "id": "pdufa_camrf_2026-12-18",
+  "t": "CAMRF",
+  "company": "Camurus AB",
+  "d": "2026-12-18",
+  "dp": "day",
+  "name": "CAM2029 (octreotide) - acromegaly (NDA resubmission)",
+  "type": "PDUFA",
+  "ta": "Endocrinology / Metabolic",
+  "cap": "Mid",
+  "st": "Upcoming",
+  "ua": "2026-12-06T22:41:33Z",
+  "url": "/pdufa/CAMRF-cam2029-acromegaly",
+  "_d": {
+   "indication": "Acromegaly",
+   "event_slug": "CAMRF-cam2029-acromegaly",
+   "application": "NDA (resubmission after a June 10, 2026 CRL)",
+   "listing": "Nasdaq Stockholm: CAMX (primary listing); US over the counter: CAMRF",
+   "source": "Camurus press release 2026-07-17",
+   "source_url": "https://www.camurus.com/media/press-releases/2026/camurus-nda-resubmission-for-cam2029-in-acromegaly-accepted-for-review-by-the-us-fda/",
+   "source_quote": "The FDA has assigned a Prescription Drug User Fee Act (PDUFA) target action date of 18 December 2026.",
+   "source_note": "Release (Lund, 17 July 2026): the FDA accepted the resubmitted NDA for CAM2029 (octreotide) for the treatment of patients with acromegaly; the resubmission follows the CRL of 10 June 2026. Restated in the Q3 2026 interim report (5 Nov 2026). On the Q3 audiocast Camurus said adding its US secondary manufacturing site would be a major amendment, which can extend the goal date by three months; no extension announced as of 2026-12-06. Found 2026-12-06 by the December PDUFA sweep."
+  }
+ },
+ {
+  "id": "pdufa_hnsbf_2026-12-19",
+  "t": "HNSBF",
+  "company": "Hansa Biopharma AB",
+  "d": "2026-12-19",
+  "dp": "day",
+  "name": "Imlifidase - kidney transplant desensitization (BLA)",
+  "type": "PDUFA",
+  "ta": "Nephrology",
+  "cap": "Small",
+  "st": "Upcoming",
+  "ua": "2026-12-06T22:41:33Z",
+  "url": "/pdufa/HNSBF-imlifidase",
+  "_d": {
+   "indication": "Highly sensitized patients awaiting kidney transplantation",
+   "event_slug": "HNSBF-imlifidase",
+   "application": "BLA",
+   "listing": "Nasdaq Stockholm: HNSA (primary listing); US over the counter: HNSBF",
+   "source": "Hansa Biopharma press release 2026-03-04",
+   "source_url": "https://www.hansabiopharma.com/files/Main/1219/4317024/2026-03-04-bla-fda-pdufa-dec-imlifidase-pr-eng-final.pdf",
+   "source_quote": "has been assigned a Prescription Drug User Fee Act (PDUFA) action date of December 19, 2026",
+   "source_note": "Release (Lund, 4 March 2026): the PDUFA action date applies to the previously accepted BLA for imlifidase. The release gives the listing as Nasdaq Stockholm: HNSA. The date is restated in Hansa's Q3 2026 report (11 Nov 2026). Found 2026-12-06 by the December PDUFA sweep."
+  }
+ },
+ {
   "id": "readout_sttk_2028-06-30",
   "t": "STTK",
   "company": "Shattuck Labs, Inc.",
