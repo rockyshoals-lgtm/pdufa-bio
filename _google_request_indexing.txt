@@ -1,13 +1,13 @@
-# Google Search Console: request indexing for these, in order (2026-12-04 Eastern).
+# Google Search Console: request indexing for these, in order (2026-12-06 Eastern).
 # About 10 requests a day per property. Then run: python build_google_request_list.py --requested <paths>
-# Skipped: 149 known indexed (_google_indexed.json), 41 requested in the last 7 days.
-https://www.pdufa.bio/pdufa/VNDA-imsidolimab	# goal date 2026-12-12: VNDA Imsidolimab
-https://www.pdufa.bio/pdufa/GILD-yeztugo	# goal date 2027-02-02: GILD Yeztugo (lenacapavir) once-weekly oral
-https://www.pdufa.bio/coverage	# hub (page)
-https://www.pdufa.bio/fda-application	# hub (page)
-https://www.pdufa.bio/fda-approval-rate	# hub (page)
-https://www.pdufa.bio/feed	# hub (page)
-https://www.pdufa.bio/glossary	# hub (page)
-https://www.pdufa.bio/sls	# hub (page)
-https://www.pdufa.bio/readouts/rare-disease	# hub (readouts)
-https://www.pdufa.bio/readouts/2026/august	# hub (readouts)
+# Skipped: 166 known indexed (_google_indexed.json), 41 requested in the last 7 days.
+https://www.pdufa.bio/pdufa/BBIO-infigratinib	# goal date 2027-02-04: BBIO Oral infigratinib - achondroplasia in children (PR
+https://www.pdufa.bio/readouts/2026/july	# hub (readouts)
+https://www.pdufa.bio/readouts/2026/june	# hub (readouts)
+https://www.pdufa.bio/readouts/2026/november	# hub (readouts)
+https://www.pdufa.bio/readouts/2026/october	# hub (readouts)
+https://www.pdufa.bio/readouts/2026/september	# hub (readouts)
+https://www.pdufa.bio/readouts/2027/april	# hub (readouts)
+https://www.pdufa.bio/readouts/2027/august	# hub (readouts)
+https://www.pdufa.bio/readouts/2027/december	# hub (readouts)
+https://www.pdufa.bio/readouts/2027/july	# hub (readouts)
