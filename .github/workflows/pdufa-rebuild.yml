@@ -1386,6 +1386,18 @@ jobs:
           python recheck_upcoming_dates.py > recheck.txt 2>&1 || echo "*** DATE RECHECK NEEDS A HUMAN - the re-check exited with an error (above) ***" >> recheck.txt
           cat recheck.txt
 
+      # 2026-12-06: the publish gate (tests/test_pdufa_publish_gate.py) requires each open PDUFA row's
+      # application-type and filed-indication quotes; this re-reads their pages and says if a quote is gone.
+      # Advisory: a sponsor site that blocks the build server confirms nothing and is listed, not failed.
+      - name: "Re-read open PDUFA rows' application-type and indication quotes (advisory)"
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: |
+          python pdufa_evidence.py --verify > evidence.txt 2>&1 || echo "*** PDUFA EVIDENCE NEEDS A HUMAN - the re-read exited with an error (above) ***" >> evidence.txt
+          cat evidence.txt
+
       - name: CI guards — BLOCK the run (no commit, no deploy) if any hard-fails
         env:
           # tests/test_readouts_passed_windows_resolved.py is strict about unchecked passed windows only
@@ -1455,6 +1467,7 @@ jobs:
           grep -q "READOUT NEEDS VERIFICATION" readouts.txt 2>/dev/null && NEED=1
           grep -q "READOUT WATCH:" readouts_watch.txt 2>/dev/null && NEED=1
           grep -q "DATE RECHECK NEEDS A HUMAN" recheck.txt 2>/dev/null && NEED=1
+          grep -q "PDUFA EVIDENCE NEEDS A HUMAN" evidence.txt 2>/dev/null && NEED=1
           if [ "$NEED" = "1" ]; then
             {
               echo "The server-side rebuild found item(s) needing primary-source verification before publishing."
@@ -1474,6 +1487,8 @@ jobs:
               echo; echo "## Date re-check — open dates due in 30 days that could not be confirmed automatically"
               echo "(re-open the source, then record_date_check.py; the date guard blocks once a row is 14 days out)"
               echo '```'; cat recheck.txt 2>/dev/null || echo "(not run)"; echo '```'
+              echo; echo "## PDUFA evidence re-read -- an application-type or filed-indication quote is no longer on its page"
+              echo '```'; cat evidence.txt 2>/dev/null || echo "(not run)"; echo '```'
             } > issue.md
             # 2026-11-18: the "reconciliation" label never existed in this repo, so every create failed
             # ("could not add label") and no review issue was ever opened. No label now, and one open
