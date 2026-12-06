@@ -471,7 +471,7 @@
    "note": "Opened Atossa Q3 release 2026-11-10: 'The Company anticipates topline data from the Phase 2 EVANGELINE study' ... 'in the second quarter of 2027.' FMP press-release index (lead only) shows no later co"
   },
   "readout_atos_2026-12-31": {
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/atossa-therapeutics-reports-third-quarter-2026-financial-results-and-provides-a-corporate-update-302933991.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -7194,6 +7194,13 @@
    "checked": "2026-12-04",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/intensity-therapeutics-invincible-4-study-data-accepted-for-a-reception-session-poster-presentation-at-the-san-antonio-breast-cancer-symposium-sabcs-302956219.html",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
+  },
+  "readout_jazz_2026-12-04": {
+   "checked": "2026-12-04",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-showcases-expanding-commitment-to-epilepsy-research-and-innovation-at-aes-2026-302957929.html",
    "by": "red_team_at_apply",
    "note": "red team FIX before apply"
   }
