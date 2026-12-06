@@ -84,6 +84,13 @@ def row_html(r):
     # Jaypirca 2026-10-02, Gazyva 2026-09-25) sat on a page headed "PDUFA target dates are FDA-set goal
     # dates". Say what the date is.
     dd = r.get("_d") or {}
+    # 2026-12-06: a sponsor listed outside the US (Hansa, Camurus on Nasdaq Stockholm) carries its US OTC symbol as
+    # the row's ticker; name the primary listing in the row so the symbol is not read as a US exchange listing.
+    # No colon in the tag: sync_calendar_row_ta.py splits "<drug>: <area>" at the first ": ".
+    lm = re.match(r"\s*([^:;]+?):\s*([A-Z0-9]{1,8}) \(primary listing\)", str(dd.get("listing") or ""))
+    if lm:
+        tag = f" (listed on {lm.group(1)} as {lm.group(2)})"
+        desc = (f"{drug}{tag}: {ta}" if ta and ta.lower() not in drug.lower() else f"{drug}{tag}")
     if dd.get("goal_unsourced") and str(r.get("dcd") or "")[:10] == str(r.get("d") or "")[:10]:
         desc += " (FDA action date; no goal date on record)"
     return (f'<a class="row" href="{esc(internal_url(r))}">'
