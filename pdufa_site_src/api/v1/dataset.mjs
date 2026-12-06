@@ -5734,7 +5734,12 @@ export default [
     "t30": 10.66,
     "t7": 15.34,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "has accepted the resubmission of its New Drug Application (NDA) for oxylanthanum carbonate (OLC)",
+   "filed_indication": "Hyperphosphatemia in patients with chronic kidney disease on dialysis",
+   "indication_quote": "for the treatment of hyperphosphatemia in patients with chronic kidney disease (CKD) on dialysis",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -10277,7 +10282,12 @@ export default [
    "source": "Savara Inc 10-Q 2026-05-12",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526219371/svra-20260331.htm",
    "source_quote": "Company s responses to recent information requests by the Agency during their review constituted a major amendment to the BLA, resulting in a three-month extension of the Prescription Drug User Fee Act (\"PDUFA\") date to November 22, 2026. MOLBREEVI for the treatment of autoimmune PAP has been granted Fast Track and Breakthrough Therapy Designations by the",
-   "runup_note": "Run-up is measured for day-dated goals and decided events only"
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "app_type": "BLA",
+   "app_type_quote": "the submission of the Biologics License Application (\"BLA\") to the FDA for MOLBREEVI in autoimmune PAP",
+   "filed_indication": "Autoimmune pulmonary alveolar proteinosis (autoimmune PAP)",
+   "indication_quote": "the submission of the Biologics License Application (\"BLA\") to the FDA for MOLBREEVI in autoimmune PAP ... in Phase 3 development for autoimmune pulmonary alveolar proteinosis (“autoimmune PAP”)",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -10832,7 +10842,13 @@ export default [
     }
    ],
    "source_wire_url": "https://www.businesswire.com/news/home/20261125185870/en/",
-   "source_note": "Extension found 2026-11-26 by the press-release watch; the date is the sponsor's own statement and is a latest date (\"no later than\"), so a decision can come earlier."
+   "source_note": "Extension found 2026-11-26 by the press-release watch; the date is the sponsor's own statement and is a latest date (\"no later than\"), so a decision can come earlier.",
+   "app_type": "BLA",
+   "app_type_quote": "The biologics license application for accelerated approval of povetacicept for adults with IgAN is under priority",
+   "filed_indication": "IgA nephropathy (IgAN) in adults, accelerated approval",
+   "indication_quote": "The biologics license application for accelerated approval of povetacicept for adults with IgAN is under priority",
+   "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -10869,7 +10885,12 @@ export default [
    },
    "source": "Vanda Pharmaceuticals Inc. 8-K 2026-08-05",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026053308/vnda8-k852026exhibit991.htm",
-   "source_quote": "done) received FDA approval for bipolar I disorder and schizophrenia in Q1 2026 commercial launch expected in second half of 2026 Quimilza TM (imsidolimab) BLA for GPP under review by the FDA PDUFA target action date of December 12, 2026 NEREUS for prevention of vomiting induced by motion became commercially available in Q2 2026 Results for three Phase II"
+   "source_quote": "done) received FDA approval for bipolar I disorder and schizophrenia in Q1 2026 commercial launch expected in second half of 2026 Quimilza TM (imsidolimab) BLA for GPP under review by the FDA PDUFA target action date of December 12, 2026 NEREUS for prevention of vomiting induced by motion became commercially available in Q2 2026 Results for three Phase II",
+   "app_type": "BLA",
+   "app_type_quote": "The Biologics License Application (BLA) for Quimilza TM in Generalized Pustular Psoriasis (GPP) is under review by the FDA",
+   "filed_indication": "Generalized pustular psoriasis (GPP)",
+   "indication_quote": "The Biologics License Application (BLA) for Quimilza TM in Generalized Pustular Psoriasis (GPP) is under review by the FDA",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -11409,7 +11430,12 @@ export default [
     "t30": -31.12,
     "t7": 10.87,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "New Drug Application for relacorilant resubmitted",
+   "filed_indication": "Cushing's syndrome",
+   "indication_quote": "Relacorilant for patients with Cushing’s syndrome",
+   "verified_at": "2026-12-06"
   },
   "dm": "2026-12"
  },
@@ -11504,7 +11530,12 @@ export default [
    "source": "Mineralys Q3 2026 results press release 2026-11-04 (GlobeNewswire)",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395833/0/en/mineralys-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
    "source_quote": "Commercialization plans for lorundrostat are on track ahead of PDUFA target date of December 22, 2026",
-   "red_team": "2026-11-17: date red team; source re-opened and checked against the company's newest disclosure. Date is right, but the stored source_quote is raw EDGAR wrapper text ('EX-99.1 3 mlys2026q28kex991.htm EX-99.1 Document Exhibit 99.1 ...'), not a clean quote. The Q2 8-K does say 'with a Prescription Drug User Fee Act (PDUFA) target date of December 22, 2026.' The newer Q3 release (2026-11-04) says"
+   "red_team": "2026-11-17: date red team; source re-opened and checked against the company's newest disclosure. Date is right, but the stored source_quote is raw EDGAR wrapper text ('EX-99.1 3 mlys2026q28kex991.htm EX-99.1 Document Exhibit 99.1 ...'), not a clean quote. The Q2 8-K does say 'with a Prescription Drug User Fee Act (PDUFA) target date of December 22, 2026.' The newer Q3 release (2026-11-04) says",
+   "app_type": "NDA",
+   "app_type_quote": "continues its review of the NDA for lorundrostat for the treatment of hypertension in combination with other antihypertensive drugs",
+   "filed_indication": "Hypertension, in combination with other antihypertensive drugs",
+   "indication_quote": "the NDA for lorundrostat for the treatment of hypertension in combination with other antihypertensive drugs",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -11536,7 +11567,12 @@ export default [
     "t30": 11.28,
     "t7": -1.89,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "BLA",
+   "app_type_quote": "The BLA for anito-cel as a fourth-line treatment for patients with relapsed or refractory multiple myeloma",
+   "filed_indication": "Relapsed or refractory multiple myeloma, fourth line",
+   "indication_quote": "The BLA for anito-cel as a fourth-line treatment for patients with relapsed or refractory multiple myeloma",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -11601,7 +11637,12 @@ export default [
     }
    ],
    "review": "NDA for SCN2A and SCN8A developmental and epileptic encephalopathies. Review extended by three months (major amendment) to December 27, 2026; mid-cycle meeting complete with no major safety or efficacy concerns identified to date and no advisory committee planned (Praxis, August 6, 2026).",
-   "source_quote": "for its New Drug Application (“NDA”) for relutrigine for the treatment of SCN2A and SCN8A developmental and epileptic encephalopathies (“DEEs”), setting an updated PDUFA target action date from September 27, 2026 to December 27, 2026."
+   "source_quote": "for its New Drug Application (“NDA”) for relutrigine for the treatment of SCN2A and SCN8A developmental and epileptic encephalopathies (“DEEs”), setting an updated PDUFA target action date from September 27, 2026 to December 27, 2026.",
+   "app_type": "NDA",
+   "app_type_quote": "New Drug Application (“NDA”) for relutrigine for the treatment of SCN2A and SCN8A developmental and epileptic encephalopathies",
+   "filed_indication": "SCN2A and SCN8A developmental and epileptic encephalopathies (DEEs)",
+   "indication_quote": "for relutrigine for the treatment of SCN2A and SCN8A developmental and epileptic encephalopathies",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -11632,7 +11673,12 @@ export default [
     "t30": 10.71,
     "t7": 3.07,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "the FDA accepted for review the New Drug Application for MR-107A-02 (fast-acting meloxicam), a non-opioid, for the treatment of moderate-to-severe acute pain",
+   "filed_indication": "Moderate-to-severe acute pain",
+   "indication_quote": "a non-opioid, for the treatment of moderate-to-severe acute pain",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -11671,7 +11717,13 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm",
    "source_quote": "n with improved hematologic tolerability. Anticipated Upcoming Milestones Potential FDA approval of bezuclastinib in GIST PDUFA date of November 30, 2026 Potential FDA approval of bezuclastinib in NonAdvSM PDUFA date of December 30, 2026 Submit Investigational New Drug (IND) applications for CGT1815, Cogent s novel, selective pan-KRAS(ON) inhibitor, and C",
    "trial": "SUMMIT",
-   "event_slug": "COGT-bezuclastinib-summit"
+   "event_slug": "COGT-bezuclastinib-summit",
+   "app_type": "NDA",
+   "app_type_quote": "Announced the FDA accepted its NDA for bezuclastinib in patients with NonAdvanced Systemic Mastocytosis (NonAdvSM)",
+   "filed_indication": "Nonadvanced systemic mastocytosis (NonAdvSM)",
+   "indication_quote": "its NDA for bezuclastinib in patients with NonAdvanced Systemic Mastocytosis (NonAdvSM)",
+   "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526205124/cogt-ex99_1.htm",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -12389,7 +12441,10 @@ export default [
     "source": "Novo Nordisk 6-K 2026-11-04, Anticipated key R&D milestones table",
     "source_url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
     "checked": "2026-11-27"
-   }
+   },
+   "app_type": "BLA",
+   "app_type_quote": "In the US, the FDA review of the Biologics License Application (BLA) for denecimig remains ongoing",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -12532,7 +12587,12 @@ export default [
    "source_note": "Month precision: Genentech states the month of the expected FDA decision, not a day.",
    "market_cap_usd": 331732812177.0,
    "runup_summary": null,
-   "runup_note": "Run-up is measured for day-dated goals and decided events only"
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "app_type": "sBLA",
+   "app_type_quote": "has accepted the company’s supplemental Biologics License Application (sBLA) for Gazyva ® (obinutuzumab) for the treatment of systemic lupus erythematosus (SLE)",
+   "filed_indication": "Systemic lupus erythematosus (SLE)",
+   "indication_quote": "for the treatment of systemic lupus erythematosus (SLE)",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -12955,7 +13015,12 @@ export default [
     "t30": 0.22,
     "t7": -2.27,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "sBLA",
+   "app_type_quote": "supplemental Biologics License Application (sBLA) for Enspryng ® (satralizumab) for the treatment of myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD)",
+   "filed_indication": "Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD)",
+   "indication_quote": "for the treatment of myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD)",
+   "verified_at": "2026-12-06"
   },
   "url": "/pdufa/RHHBY-enspryng-mogad"
  },
@@ -13169,7 +13234,12 @@ export default [
     "t30": 17.76,
     "t7": 4.62,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "BLA",
+   "app_type_quote": "Biologics License Application (BLA) for z-rostudirsen in exon 51 DMD accepted for review by FDA",
+   "filed_indication": "Duchenne muscular dystrophy amenable to exon 51 skipping",
+   "indication_quote": "individuals living with DMD amenable to exon 51 skipping",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13202,7 +13272,13 @@ export default [
     "t7": 0.21,
     "source": "FMP split-adjusted daily closes"
    },
-   "red_team": "2026-11-17: date red team; source re-opened and checked against the company's newest disclosure. Date is right, but the cited 10-Q quote could not be located: WebFetch returned only the first ~107k characters of the 10-Q (financial statements/notes), not the MD&A section where the sentence would be. The Q3 2026 results release (Oct 29 2026, PRNewswire) verifiably states the date; the Sep 21 202"
+   "red_team": "2026-11-17: date red team; source re-opened and checked against the company's newest disclosure. Date is right, but the cited 10-Q quote could not be located: WebFetch returned only the first ~107k characters of the 10-Q (financial statements/notes), not the MD&A section where the sentence would be. The Q3 2026 results release (Oct 29 2026, PRNewswire) verifiably states the date; the Sep 21 202",
+   "app_type": "sNDA",
+   "app_type_quote": "accepted Insmed’s Supplemental New Drug Application (sNDA) for review of ARIKAYCE for the treatment of Mycobacterium avium complex (MAC) lung disease as part of a combination antibacterial drug regimen",
+   "filed_indication": "Mycobacterium avium complex (MAC) lung disease, as part of a combination antibacterial regimen",
+   "indication_quote": "for the treatment of Mycobacterium avium complex (MAC) lung disease as part of a combination antibacterial drug regimen",
+   "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126041097/ef20084500_ex99-1.htm",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13253,7 +13329,12 @@ export default [
    "source": "Praxis 8-K 2026-08-06 (EX-99.1)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm",
    "review": "NDA for essential tremor; Breakthrough Therapy designation December 2025. PDUFA date January 29, 2027; mid-cycle meeting complete with no major safety or efficacy concerns identified to date and no advisory committee planned (Praxis, August 6, 2026).",
-   "source_quote": "Quarter 2026 Financial Results Mid-cycle meeting completed for ulixacaltamide HCl; FDA identified no major safety or efficacy concerns to date and does not plan to request an advisory committee meeting; PDUFA date of January 29, 2027"
+   "source_quote": "Quarter 2026 Financial Results Mid-cycle meeting completed for ulixacaltamide HCl; FDA identified no major safety or efficacy concerns to date and does not plan to request an advisory committee meeting; PDUFA date of January 29, 2027",
+   "app_type": "NDA",
+   "app_type_quote": "its NDAs for ulixacaltamide HCl for Essential Tremor",
+   "filed_indication": "Essential tremor",
+   "indication_quote": "its NDAs for ulixacaltamide HCl for Essential Tremor",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13288,7 +13369,12 @@ export default [
     "t30": 14.9,
     "t7": -7.26,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "sNDA",
+   "app_type_quote": "has accepted its supplemental New Drug Application (sNDA) seeking approval for lower doses of Joenja® (leniolisib)",
+   "filed_indication": "Activated PI3K-delta syndrome (APDS), lower doses for children aged 4 and older weighing 13 to 27 kg",
+   "indication_quote": "for children aged 4 years and older who weigh between 13 kg and 27 kg with activated phosphoinositide 3-kinase delta syndrome (APDS)",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13336,7 +13422,12 @@ export default [
      "changed": "2026-11-01",
      "why": "Major amendment: the FDA extended the goal by three months after Agios's October 19 response on a possible REMS (Agios release 2026-10-30)."
     }
-   ]
+   ],
+   "app_type": "sNDA",
+   "app_type_quote": "the supplemental New Drug Application (sNDA) for mitapivat, an oral pyruvate kinase (PK) activator, in sickle cell disease",
+   "filed_indication": "Sickle cell disease, accelerated approval",
+   "indication_quote": "the supplemental New Drug Application (sNDA) for mitapivat, an oral pyruvate kinase (PK) activator, in sickle cell disease ... Mitapivat sNDA was submitted under the FDA’s accelerated approval pathway",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13386,7 +13477,13 @@ export default [
    },
    "source": "GILEAD SCIENCES, INC. 10-Q 2026-08-06",
    "source_url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000031/gild-20260630.htm",
-   "source_quote": "ental New Drug Application ( NDA ) submission for Yeztugo 300-mg tablet as a potential once-weekly oral formulation for HIV pre-exposure prophylaxis, with a Prescription Drug User Fee Act ( PDUFA ) target action date of February 2, 2027. Received FDA accelerated approval for Hepcludex for the treatment chronic hepatitis delta virus ( HDV ) infection in a"
+   "source_quote": "ental New Drug Application ( NDA ) submission for Yeztugo 300-mg tablet as a potential once-weekly oral formulation for HIV pre-exposure prophylaxis, with a Prescription Drug User Fee Act ( PDUFA ) target action date of February 2, 2027. Received FDA accelerated approval for Hepcludex for the treatment chronic hepatitis delta virus ( HDV ) infection in a",
+   "app_type": "sNDA",
+   "app_type_quote": "accepted a supplemental New Drug Application submission for Yeztugo® (lenacapavir) 300-mg tablets as a potential once-weekly oral formulation for HIV pre-exposure prophylaxis",
+   "filed_indication": "HIV pre-exposure prophylaxis (PrEP), once-weekly oral tablets",
+   "indication_quote": "300-mg tablets as a potential once-weekly oral formulation for HIV pre-exposure prophylaxis",
+   "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000028/exhibit991earningspressrel.htm",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13419,7 +13516,12 @@ export default [
     "t30": 33.22,
     "t7": 5.68,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "has accepted for filing its New Drug Application (NDA) with Priority Review for oral infigratinib for the treatment of children with achondroplasia",
+   "filed_indication": "Achondroplasia in children",
+   "indication_quote": "for oral infigratinib for the treatment of children with achondroplasia",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13450,7 +13552,10 @@ export default [
     "t30": -9.74,
     "t7": 17.31,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "FDA decision on NDA for AVMAPKI FAKZYNJA CO - PACK Blister Pack by February 7, 2027",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13484,7 +13589,12 @@ export default [
     "t30": 0.22,
     "t7": -2.27,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "sBLA",
+   "app_type_quote": "has accepted the company’s supplemental Biologics License Application (sBLA) for Lunsumio VELO™ (mosunetuzumab), as a subcutaneous formulation, in combination with Polivy® (polatuzumab vedotin)",
+   "filed_indication": "Relapsed or refractory large B-cell lymphoma (LBCL), with Polivy",
+   "indication_quote": "in combination with Polivy® (polatuzumab vedotin) for the treatment of adult patients with relapsed or refractory large B-cell lymphoma (LBCL)",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13534,7 +13644,12 @@ export default [
     }
    ],
    "source_sec_url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926130425/0001104659-26-130425-index.htm",
-   "review": "NDA for Stargardt disease type 1, priority review. Review extended by three months to May 12, 2027 (Belite Bio, November 20, 2026)."
+   "review": "NDA for Stargardt disease type 1, priority review. Review extended by three months to May 12, 2027 (Belite Bio, November 20, 2026).",
+   "app_type": "NDA",
+   "app_type_quote": "the review period for the New Drug Application (NDA) for tinlarebant for the treatment of Stargardt disease type 1 (STGD1)",
+   "filed_indication": "Stargardt disease type 1 (STGD1)",
+   "indication_quote": "for tinlarebant for the treatment of Stargardt disease type 1 (STGD1)",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13648,7 +13763,12 @@ export default [
    },
    "source": "Arcutis Biotherapeutics, Inc. 8-K 2026-08-05",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1787306/000178730626000049/pressreleaseex991q22026.htm",
-   "source_quote": "age of 2, the seventh FDA approval in four years FDA accepted sNDA for ZORYVE cream 0.05% to expand indication to include infants with mild to moderate atopic dermatitis aged 3 to 24 months and set target action date of February 23, 2027 Completed enrollment of the Phase 2 trial of ZORYVE foam 0.3% in individuals with vitiligo with disclosure of topline r"
+   "source_quote": "age of 2, the seventh FDA approval in four years FDA accepted sNDA for ZORYVE cream 0.05% to expand indication to include infants with mild to moderate atopic dermatitis aged 3 to 24 months and set target action date of February 23, 2027 Completed enrollment of the Phase 2 trial of ZORYVE foam 0.3% in individuals with vitiligo with disclosure of topline r",
+   "app_type": "sNDA",
+   "app_type_quote": "the FDA acceptance of our sNDA for ZORYVE cream 0.05% for infants with atopic dermatitis",
+   "filed_indication": "Atopic dermatitis in infants",
+   "indication_quote": "our sNDA for ZORYVE cream 0.05% for infants with atopic dermatitis",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13686,7 +13806,12 @@ export default [
    "source": "Cullinan Therapeutics, Inc. 8-K 2026-05-07",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526210290/cgem-ex99_1.htm",
    "source_quote": "19 T cell engager, to be presented at the EULAR 2026 Congress in June; multi-dose regimen data in RA expected in Q3 2026 Zipalertinib NDA for relapsed EGFR ex20ins NSCLC accepted by U.S. FDA; PDUFA target action date of February 27, 2027 Cash and investments of $393.3 million as of March 31, 2026; runway into 2029 CAMBRIDGE, Mass. May 7, 2026 (GLOBE NEWSW",
-   "inn": "zipalertinib"
+   "inn": "zipalertinib",
+   "app_type": "NDA",
+   "app_type_quote": "FDA accepted an NDA for zipalertinib for the treatment of patients with locally advanced or metastatic EGFR ex20ins NSCLC whose disease has progressed on or after platinum-based chemotherapy",
+   "filed_indication": "Locally advanced or metastatic EGFR exon 20 insertion NSCLC after platinum-based chemotherapy",
+   "indication_quote": "for the treatment of patients with locally advanced or metastatic EGFR ex20ins NSCLC whose disease has progressed on or after platinum-based chemotherapy",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13718,7 +13843,12 @@ export default [
     "t30": 10.63,
     "t7": 20.66,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "Announced the FDA accepted for review the New Drug Application (“NDA”) for AD109 (proposed proprietary name Oxnimbi)",
+   "filed_indication": "Obstructive sleep apnea (OSA) in adults",
+   "indication_quote": "for the treatment of adults with obstructive sleep apnea (“OSA”)",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13750,7 +13880,10 @@ export default [
     "t30": 17.48,
     "t7": 0.26,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "filed_indication": "Achondroplasia in children, full approval",
+   "indication_quote": "BioMarin’s application for full approval of VOXZOGO in children with achondroplasia is under review by the FDA",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13839,7 +13972,12 @@ export default [
     "t30": 30.28,
     "t7": 3.35,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "the Company’s New Drug Application (NDA) for QTORIN™ 3.9% rapamycin anhydrous gel (QTORIN™ rapamycin)",
+   "filed_indication": "Microcystic lymphatic malformations",
+   "indication_quote": "for the treatment of microcystic lymphatic malformations (microcystic LMs)",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13887,7 +14025,12 @@ export default [
      "changed": "2026-11-01",
      "why": "Three-month extension after Exelixis submitted updated safety and efficacy data in response to an FDA information request (announced September 2026; Exelixis 8-K 2026-10-29)."
     }
-   ]
+   ],
+   "app_type": "NDA",
+   "app_type_quote": "FDA is actively reviewing Exelixis’ NDA for zanzalintinib, in combination with atezolizumab",
+   "filed_indication": "Previously treated metastatic colorectal cancer, with atezolizumab",
+   "indication_quote": "for the treatment of patients with metastatic CRC who have been previously treated with fluoropyrimidine-, oxaliplatin- and irinotecan-based chemotherapy",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13919,7 +14062,12 @@ export default [
     "t30": -0.45,
     "t7": 5.61,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "BLA",
+   "app_type_quote": "has accepted the Biologics License Application (BLA) for lonvo-z",
+   "filed_indication": "Hereditary angioedema (HAE)",
+   "indication_quote": "Biologics License Application with Priority Review for Lonvoguran Ziclumeran (Lonvo-z) for Hereditary Angioedema (HAE)",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -13951,7 +14099,12 @@ export default [
     "t30": 2.98,
     "t7": 4.61,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "sBLA",
+   "app_type_quote": "accepted the supplemental Biologics License Application for Reblozyl with concomitant janus kinase inhibitor therapy",
+   "filed_indication": "Myelofibrosis-associated anemia in adults receiving transfusions, with a JAK inhibitor",
+   "indication_quote": "in adult patients with myelofibrosis-associated anemia receiving red blood cell transfusions",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -14132,7 +14285,12 @@ export default [
     "t30": -7.26,
     "t7": -2.3,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "its resubmission of the New Drug Application (NDA) for Anaphylm™ (dibutepinephrine) sublingual film",
+   "filed_indication": "Type I allergic reactions, including anaphylaxis",
+   "indication_quote": "for the treatment of Type I allergic reactions, including anaphylaxis",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -14164,7 +14322,12 @@ export default [
     "t30": -1.82,
     "t7": 2.11,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "sBLA",
+   "app_type_quote": "FDA accepted a supplemental BLA (sBLA) for ENFLONSIA to expand its indication",
+   "filed_indication": "Prevention of RSV lower respiratory tract disease in children under 2 at increased risk, second RSV season",
+   "indication_quote": "to include prevention of respiratory syncytial virus (RSV) lower respiratory tract disease (LRTD) in children under 2 years of age at increased risk for severe RSV disease through their second RSV season",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -14196,7 +14359,12 @@ export default [
     "t30": 44.26,
     "t7": 6.95,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "a Type 9 New Drug Application (NDA) is under review with the U.S. FDA to add ages 6 to 11 to the product’s label",
+   "filed_indication": "Seizure clusters in patients with epilepsy, adding ages 6 to 11",
+   "indication_quote": "seizure clusters, acute repetitive seizures) that are distinct from a patient’s usual seizure pattern in patients with epilepsy ... a Type 9 New Drug Application (NDA) is under review with the U.S. FDA to add ages 6 to 11 to the product’s label",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -14504,7 +14672,10 @@ export default [
     "t30": 0.94,
     "t7": 3.59,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "Pitolisant GR NDA Accepted in July",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -14543,7 +14714,12 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000033/inhibrx-20260615.htm",
    "source_quote": "has accepted for filing its Biologics License Application (the BLA) seeking approval of ozekibart (INBRX-109) for the treatment of patients with unresectable or metastatic conventional chondrosarcoma ... has assigned a Prescription Drug User Fee Act (PDUFA) goal date of April 14, 2027.",
    "event_slug": "INBX-ozekibart",
-   "inn": "ozekibart"
+   "inn": "ozekibart",
+   "app_type": "BLA",
+   "app_type_quote": "has accepted for filing its Biologics License Application (the “BLA”) seeking approval of ozekibart (INBRX-109)",
+   "filed_indication": "Unresectable or metastatic conventional chondrosarcoma",
+   "indication_quote": "for the treatment of patients with unresectable or metastatic conventional chondrosarcoma",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -14803,7 +14979,10 @@ export default [
     "t30": 20.41,
     "t7": 6.89,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "The PDUFA target action date for our New Drug Application (NDA) for the oral cannabidiol capsule formulation is April 16, 2027",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -14835,7 +15014,12 @@ export default [
     "t30": -1.82,
     "t7": 2.11,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "sNDA",
+   "app_type_quote": "FDA accepted a supplemental New Drug Application (sNDA) for IDVYNSO for the treatment of certain adults with HIV-1 infection who had not previously received antiretroviral treatment",
+   "filed_indication": "HIV-1 infection in certain treatment-naive adults; 96-week data in certain virologically suppressed adults",
+   "indication_quote": "for the treatment of certain adults with HIV-1 infection who had not previously received antiretroviral treatment ... FDA also accepted an sNDA to include 96-week data for IDVYNSO in certain virologically suppressed adults",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -14872,7 +15056,12 @@ export default [
    },
    "source": "Pharvaris N.V. 6-K 2026-09-08",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1830487/000119312526384472/phvs-ex99_1.htm",
-   "source_quote": "Pharvaris Peng Lu, M.D. Ph.D., President, Pharvaris Strong momentum across ODT and LTP with key milestones ahead Positive RAPIDe-1 Phase 2 Data Positive RAPIDe-3 Phase 3 Data U.S. NDA and EU MAA Accepted FDA PDUFA goal April 23, 2027 U.S. ODT Launch Positive CHAPTER-1 Phase 2 Data Positive CHAPTER-3 Phase 3 Data CREAATE Phase 3 Part 1 Data: 1Q2027 U.S"
+   "source_quote": "Pharvaris Peng Lu, M.D. Ph.D., President, Pharvaris Strong momentum across ODT and LTP with key milestones ahead Positive RAPIDe-1 Phase 2 Data Positive RAPIDe-3 Phase 3 Data U.S. NDA and EU MAA Accepted FDA PDUFA goal April 23, 2027 U.S. ODT Launch Positive CHAPTER-1 Phase 2 Data Positive CHAPTER-3 Phase 3 Data CREAATE Phase 3 Part 1 Data: 1Q2027 U.S",
+   "app_type": "NDA",
+   "app_type_quote": "the outcome of our NDA and MAA for the on-demand treatment of acute attacks of HAE",
+   "filed_indication": "On-demand treatment of acute attacks of hereditary angioedema (HAE)",
+   "indication_quote": "the outcome of our NDA and MAA for the on-demand treatment of acute attacks of HAE",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -14904,7 +15093,12 @@ export default [
     "t30": 8.0,
     "t7": 6.88,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "In July 2026, the U.S. FDA accepted Immunome’s NDA for varegacestat for the treatment of adults with desmoid tumors",
+   "filed_indication": "Desmoid tumors in adults",
+   "indication_quote": "In July 2026, the U.S. FDA accepted Immunome’s NDA for varegacestat for the treatment of adults with desmoid tumors",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -14936,7 +15130,12 @@ export default [
     "t7": 2.97,
     "source": "FMP split-adjusted daily closes"
    },
-   "red_team": "2026-11-17: date red team; source re-opened and checked against the company's newest disclosure. Exact filing for the cited exhibit: Axsome Form 8-K filed 2026-07-15 (Item 8.01, accession 0001193125-26-304039), EX-99.1 press release dated July 15, 2026: 'The FDA has set a Prescription Drug User Fee Act (PDUFA) target action date of May 1, 2027.' Date is right; fix the source label from 'company"
+   "red_team": "2026-11-17: date red team; source re-opened and checked against the company's newest disclosure. Exact filing for the cited exhibit: Axsome Form 8-K filed 2026-07-15 (Item 8.01, accession 0001193125-26-304039), EX-99.1 press release dated July 15, 2026: 'The FDA has set a Prescription Drug User Fee Act (PDUFA) target action date of May 1, 2027.' Date is right; fix the source label from 'company",
+   "app_type": "NDA",
+   "app_type_quote": "Axsome’s NDA for AXS-12 for the treatment of cataplexy in narcolepsy is currently under review by the FDA",
+   "filed_indication": "Cataplexy in narcolepsy",
+   "indication_quote": "Axsome’s NDA for AXS-12 for the treatment of cataplexy in narcolepsy is currently under review by the FDA",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -14968,7 +15167,12 @@ export default [
     "t30": 0.0,
     "t7": 4.9,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "BLA",
+   "app_type_quote": "has accepted for review the Biologics License Application (BLA) for ifezuntirgene inilparvovec",
+   "filed_indication": "Huntington's disease, accelerated approval",
+   "indication_quote": "an investigational gene therapy for the treatment of Huntington’s disease submitted under the Accelerated Approval pathway",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -14999,7 +15203,12 @@ export default [
     "t30": 33.22,
     "t7": 5.68,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "the FDA has accepted for filing its New Drug Application (NDA) for encaleret",
+   "filed_indication": "Autosomal dominant hypocalcemia type 1 (ADH1)",
+   "indication_quote": "for encaleret for the treatment of individuals living with autosomal dominant hypocalcemia type 1 (ADH1)",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -15031,7 +15240,12 @@ export default [
     "t30": 2.98,
     "t7": 4.61,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "The FDA accepted a New Drug Application for mezigdomide in combination with carfilzomib and dexamethasone (MeziKd)",
+   "filed_indication": "Relapsed or refractory multiple myeloma, with carfilzomib and dexamethasone",
+   "indication_quote": "mezigdomide in combination with carfilzomib and dexamethasone (MeziKd) in patients with relapsed or refractory multiple myeloma (RRMM)",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -15202,7 +15416,12 @@ export default [
     "t30": -7.26,
     "t7": -4.52,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "BLA",
+   "app_type_quote": "accepted the Company’s Biologics License Application (BLA) for obexelimab",
+   "filed_indication": "Immunoglobulin G4-related disease (IgG4-RD)",
+   "indication_quote": "for obexelimab for the treatment of Immunoglobulin G4-Related Disease (IgG4-RD)",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -15234,7 +15453,12 @@ export default [
     "t30": 17.48,
     "t7": 0.26,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "sNDA",
+   "app_type_quote": "its supplemental NDA to expand the use of VOXZOGO for the treatment of HCH",
+   "filed_indication": "Hypochondroplasia (HCH)",
+   "indication_quote": "VOXZOGO ® for the Treatment of Hypochondroplasia (HCH)",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -15265,7 +15489,12 @@ export default [
     "t30": -15.73,
     "t7": 1.79,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "acceptance of the UGN-103 New Drug Application (NDA) in low-grade intermediate-risk non-muscle invasive bladder cancer (LG-IR-NMIBC)",
+   "filed_indication": "Low-grade intermediate-risk non-muscle invasive bladder cancer (LG-IR-NMIBC)",
+   "indication_quote": "acceptance of the UGN-103 New Drug Application (NDA) in low-grade intermediate-risk non-muscle invasive bladder cancer (LG-IR-NMIBC)",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -15487,7 +15716,12 @@ export default [
     "t30": -1.82,
     "t7": 2.11,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "BLA",
+   "app_type_quote": "FDA accepted a Biologics License Application (BLA) seeking approval of sac-TMT",
+   "filed_indication": "Endometrial cancer after platinum chemotherapy and a PD-1/PD-L1 inhibitor",
+   "indication_quote": "for the treatment of adult patients with endometrial cancer who have previously received platinum containing chemotherapy and a programmed death receptor 1 or programmed death ligand 1 inhibitor",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -15554,7 +15788,12 @@ export default [
     "t30": 27.72,
     "t7": 21.15,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "NDA",
+   "app_type_quote": "acceptance of the New Drug Application (NDA) for bezuclastinib in Advanced Systemic Mastocytosis (AdvSM)",
+   "filed_indication": "Advanced systemic mastocytosis (AdvSM)",
+   "indication_quote": "acceptance of the New Drug Application (NDA) for bezuclastinib in Advanced Systemic Mastocytosis (AdvSM)",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -17150,7 +17389,12 @@ export default [
    "source": "Hansa Biopharma press release 2026-03-04",
    "source_url": "https://www.hansabiopharma.com/files/Main/1219/4317024/2026-03-04-bla-fda-pdufa-dec-imlifidase-pr-eng-final.pdf",
    "source_quote": "has been assigned a Prescription Drug User Fee Act (PDUFA) action date of December 19, 2026",
-   "source_note": "Release (Lund, 4 March 2026): the PDUFA action date applies to the previously accepted BLA for imlifidase. The release gives the listing as Nasdaq Stockholm: HNSA. The date is restated in Hansa's Q3 2026 report (11 Nov 2026). Found 2026-12-06 by the December PDUFA sweep."
+   "source_note": "Release (Lund, 4 March 2026): the PDUFA action date applies to the previously accepted BLA for imlifidase. The release gives the listing as Nasdaq Stockholm: HNSA. The date is restated in Hansa's Q3 2026 report (11 Nov 2026). Found 2026-12-06 by the December PDUFA sweep.",
+   "app_type": "BLA",
+   "app_type_quote": "the previously accepted Biologics License Application (BLA) for imlifidase",
+   "filed_indication": "Highly sensitized patients awaiting kidney transplantation",
+   "indication_quote": "for highly sensitized patients in the U.S. awaiting kidney transplantation",
+   "verified_at": "2026-12-06"
   }
  },
  {
@@ -24605,7 +24849,13 @@ export default [
     "t30": -95.66,
     "t7": -25.0,
     "source": "FMP split-adjusted daily closes"
-   }
+   },
+   "app_type": "sNDA",
+   "app_type_quote": "its supplemental new drug application for selinexor in combination with ruxolitinib for the treatment of myelofibrosis",
+   "filed_indication": "Myelofibrosis, with ruxolitinib",
+   "indication_quote": "its supplemental new drug application for selinexor in combination with ruxolitinib for the treatment of myelofibrosis",
+   "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526395517/d141487d8k.htm",
+   "verified_at": "2026-12-06"
   }
  },
  {
