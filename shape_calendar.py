@@ -368,15 +368,31 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--page", default=PAGE)
     a = ap.parse_args()
+    # 2026-12-06: the application-type pill line (mark_calendar_app_types.py) breaks writers that expect a row to end
+    # '<div class="d">...</div></a>', so it rides on this script: stripped before the undo, added after the shape,
+    # on every calendar page, in any chain (CI or local) that already runs this script first and last.
+    apt = (not a.dry_run) and os.path.abspath(a.page) == os.path.abspath(PAGE)
+    if apt and a.undo:
+        _apt(strip=True)
     doc = io.open(a.page, encoding="utf-8", errors="replace").read()
     new = unshape(doc) if a.undo else shape(doc)
     if new == doc:
         print(f"calendar {'undo' if a.undo else 'shape'}: unchanged")
-        return 0
-    if not a.dry_run:
-        io.open(a.page, "w", encoding="utf-8", newline="").write(new)
-    print(f"calendar {'undo' if a.undo else 'shape'}: {'would write' if a.dry_run else 'written'}")
+    else:
+        if not a.dry_run:
+            io.open(a.page, "w", encoding="utf-8", newline="").write(new)
+        print(f"calendar {'undo' if a.undo else 'shape'}: {'would write' if a.dry_run else 'written'}")
+    if apt and not a.undo:
+        _apt(strip=False)
     return 0
+
+
+def _apt(strip):
+    try:
+        import mark_calendar_app_types
+        mark_calendar_app_types.run(strip=strip)
+    except Exception as e:  # noqa: BLE001  -- the pills are extra; never block the calendar for them
+        print(f"application-type lines skipped: {e}")
 
 
 if __name__ == "__main__":
