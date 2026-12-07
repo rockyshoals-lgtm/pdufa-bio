@@ -291,3 +291,39 @@ if os.path.exists(RATE):
             open(RATE, "w", encoding="utf-8").write(h2)
 print(f"{'would update' if a.dry_run else 'updated'} {n_ev} event page(s) ({n_chip} chip(s), {n_faq} FAQ sentence(s)); "
       f"{n_misc} explainer page(s) (/learn, /fda-approval-rate)")
+
+# ---------------------------------------------------------------------------------------------------------------
+# 2026-12-06 (quote-accuracy audit; Eastern): the dataset's cohort fields (cohort_move_median_pct / _p25_pct /
+# _p75_pct / cohort_n, published in /api/v1 and on /developers) were a July one-off cut that nothing refreshed. INOVIO's
+# row read "-0.9% median, n=302" while its decision page, from the current study, said 4.1% (n=137): two counts for one
+# micro-cap cohort. Ten rows also carried another tier's cohort (a Large-cap row with the Mid-cap n=222). The fields are
+# now written here from the same study rows as the chips (post_1d by mcap_tier, signed: these fields are the direction
+# of the move, the chip is its size), for the row's own market-cap tier, on the rows that carry them.
+DATASET = os.path.join(SITE, "api", "v1", "dataset.mjs")
+
+
+def _q(vals):
+    q = _st.quantiles(vals, n=4)
+    return round(_st.median(vals), 2), round(q[0], 2), round(q[2], 2), len(vals)
+
+
+if MOVES:
+    _src = open(DATASET, encoding="utf-8").read()
+    _rows = json.loads(_src[_src.index("["):_src.rindex("]") + 1])
+    n_ds = 0
+    for _r in _rows:
+        _d = _r.get("_d")
+        if not isinstance(_d, dict) or "cohort_n" not in _d:
+            continue
+        _vals = MOVES.get(TIER_KEY.get(str(_r.get("cap") or ""), ""), [])
+        if len(_vals) < 4:
+            continue
+        med_, p25_, p75_, n_ = _q(_vals)
+        want = {"cohort_move_median_pct": med_, "cohort_move_p25_pct": p25_, "cohort_move_p75_pct": p75_, "cohort_n": n_}
+        if any(_d.get(k) != v for k, v in want.items()):
+            _d.update(want)
+            n_ds += 1
+    if n_ds and not a.dry_run:
+        open(DATASET, "w", encoding="utf-8", newline="\n").write(
+            "export default " + json.dumps(_rows, indent=1, ensure_ascii=False) + ";\n")
+    print(f"{'would update' if a.dry_run else 'updated'} the cohort fields on {n_ds} dataset row(s)")

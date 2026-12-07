@@ -942,13 +942,13 @@
   ]
  },
  "GILD-2026-06-24": {
-  "checked": "2026-12-01",
-  "name": "Trodelvy (sacituzumab govitecan-hziy) plus K",
-  "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "Trodelvy",
-   "sacituzumab"
-  ]
+  "checked": "2026-12-06",
+  "date": "2026-06-24",
+  "record": "BLA 761115 S-063/S-064",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761115Orig1s064ltr.pdf",
+  "name": "Trodelvy (sacituzumab govitecan-hziy), alone or with Keytruda (pembrolizumab)",
+  "oc": "Approved",
+  "basis": "quote audit 2026-12-06: FDA approval letters (S-063, S-064) and FDA notice read directly"
  },
  "GKOS-2025-10-20": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
@@ -1535,13 +1535,13 @@
   ]
  },
  "MRK-2026-06-24": {
-  "checked": "2026-12-01",
-  "name": "Trodelvy (sacituzumab govitecan-hziy) plus K",
-  "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "Trodelvy",
-   "sacituzumab"
-  ]
+  "checked": "2026-12-06",
+  "date": "2026-06-24",
+  "record": "BLA 761115 S-063/S-064",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761115Orig1s064ltr.pdf",
+  "name": "Trodelvy (sacituzumab govitecan-hziy), alone or with Keytruda (pembrolizumab)",
+  "oc": "Approved",
+  "basis": "quote audit 2026-12-06: FDA approval letters (S-063, S-064) and FDA notice read directly"
  },
  "MRK-2026-07-10": {
   "checked": "2026-12-01",
