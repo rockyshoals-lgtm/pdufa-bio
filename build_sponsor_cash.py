@@ -51,11 +51,11 @@ FORMS = ("10-Q", "10-K")
 CASH = "CashAndCashEquivalentsAtCarryingValue"
 STI = [("ShortTermInvestments", "Short-term investments"),
        ("MarketableSecuritiesCurrent", "Marketable securities, current"),
+       ("DebtSecuritiesCurrent", "Debt securities, current"),
        ("AvailableForSaleSecuritiesDebtSecuritiesCurrent", "Available-for-sale debt securities, current"),
        ("DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent", "Available-for-sale debt securities, current"),
        ("AvailableForSaleSecuritiesCurrent", "Available-for-sale securities, current"),
        ("HeldToMaturitySecuritiesCurrent", "Held-to-maturity securities, current"),
-       ("DebtSecuritiesCurrent", "Debt securities, current"),
        ("OtherShortTermInvestments", "Other short-term investments")]
 OCF = "NetCashProvidedByUsedInOperatingActivities"
 MAX_AGE_DAYS = 200
@@ -70,13 +70,22 @@ def _d(s):
     return dt.date.fromisoformat(str(s)[:10])
 
 
-def _usd(facts, concept):
+DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def _all(facts, concept):
+    """Every USD fact for a concept, amendments included, with well-formed dates."""
     try:
         rows = facts["facts"]["us-gaap"][concept]["units"]["USD"]
-    except (KeyError, TypeError):
+    except (KeyError, TypeError, AttributeError):
         return []
-    return [r for r in rows if r.get("form") in FORMS and isinstance(r.get("val"), (int, float))
-            and re.match(r"^\d{4}-\d{2}-\d{2}$", str(r.get("end", ""))) and r.get("accn")]
+    return [r for r in rows if isinstance(r, dict) and isinstance(r.get("val"), (int, float)) and r.get("accn")
+            and DATE.match(str(r.get("end", ""))) and DATE.match(str(r.get("filed", "")))
+            and ("start" not in r or DATE.match(str(r.get("start", ""))))]
+
+
+def _usd(facts, concept):
+    return [r for r in _all(facts, concept) if r.get("form") in FORMS]
 
 
 def _original(rows, **match):
@@ -85,40 +94,71 @@ def _original(rows, **match):
     return min(hits, key=lambda r: (r.get("filed", ""), r["accn"])) if hits else None
 
 
+def _clean(facts, concept, r):
+    """True when no filing (amendments and later comparatives included) gives this concept a different value for the
+    same period: a restated, recast or doubly tagged figure is left out rather than guessed between."""
+    return all(o["val"] == r["val"] for o in _all(facts, concept)
+               if o["end"] == r["end"] and o.get("start") == r.get("start"))
+
+
 def _ref(r):
-    return {"accn": r["accn"], "form": r["form"], "filed": r.get("filed", "")}
+    return {"accn": r["accn"], "form": r["form"], "filed": r["filed"]}
 
 
-def compute(facts):
-    """The cash record for one company's companyfacts JSON, or None. Pure: tests/test_sponsor_cash.py drives it."""
-    cash_rows = _usd(facts, CASH)
-    if not cash_rows:
+def latest_filing(facts):
+    """(accn, filed) of the newest 10-Q/10-K that tags any us-gaap USD fact, or None."""
+    best = None
+    for concept in (facts.get("facts", {}).get("us-gaap") or {}):
+        for r in _usd(facts, concept):
+            k = (r["filed"], r["accn"])
+            best = k if best is None or k > best else best
+    return best
+
+
+def compute(facts, today=None):
+    """The cash record for one company's companyfacts JSON, or None. Pure: tests/test_sponsor_cash.py drives it.
+
+    The filing is the company's newest 10-Q/10-K; its period end is the latest end of that filing's operating cash flow
+    (a duration fact, so never a 'cash as of the filing date' note); the cash fact must come from that filing at that
+    end, filed on or after it and not in the future. Otherwise nothing."""
+    today = today or U.eastern_today()
+    lf = latest_filing(facts)
+    if not lf:
         return None
-    end = max(r["end"] for r in cash_rows)
-    cash = _original(cash_rows, end=end)
-    accn = cash["accn"]
+    filed, accn = lf
+    ocf_rows = [r for r in _usd(facts, OCF) if r.get("start")]
+    cur_all = [r for r in ocf_rows if r["accn"] == accn]
+    if not cur_all:
+        return None
+    end = max(r["end"] for r in cur_all)
+    if not (end <= filed <= today.isoformat()):
+        return None
+    cash = _original(_usd(facts, CASH), end=end, accn=accn)
+    if not cash or "start" in cash or not _clean(facts, CASH, cash):
+        return None
     rec = {"cik": str(facts.get("cik", "")), "entity": facts.get("entityName", ""), "end": end,
            "cash": cash["val"], "filing": _ref(cash)}
     for concept, label in STI:
         s = _original(_usd(facts, concept), end=end, accn=accn)
         if s and "start" not in s:
-            rec["sti"], rec["sti_label"], rec["sti_concept"] = s["val"], label, concept
+            if _clean(facts, concept, s):
+                rec["sti"], rec["sti_label"], rec["sti_concept"] = s["val"], label, concept
             break
-    ocf_rows = [r for r in _usd(facts, OCF) if r.get("start")]
-    cur = [r for r in ocf_rows if r["end"] == end and r["accn"] == accn]
-    q = next((r for r in cur if QUARTER_DAYS[0] <= (_d(r["end"]) - _d(r["start"])).days <= QUARTER_DAYS[1]), None)
+    cur = [r for r in cur_all if r["end"] == end]
+    q = [r for r in cur if QUARTER_DAYS[0] <= (_d(r["end"]) - _d(r["start"])).days <= QUARTER_DAYS[1]]
     if q:
-        rec["ocf"] = {"val": q["val"], "start": q["start"], "end": end, "how": "reported"}
+        if len(q) == 1 and _clean(facts, OCF, q[0]):
+            rec["ocf"] = {"val": q[0]["val"], "start": q[0]["start"], "end": end, "how": "reported"}
     else:
         ytd = [r for r in cur if (_d(r["end"]) - _d(r["start"])).days > QUARTER_DAYS[1]]
-        if len(ytd) == 1:
+        if len(ytd) == 1 and _clean(facts, OCF, ytd[0]):
             y = ytd[0]
             prior = [r for r in ocf_rows if r["start"] == y["start"]
                      and QUARTER_DAYS[0] <= (_d(end) - _d(r["end"])).days <= QUARTER_DAYS[1]]
             prior_ends = {r["end"] for r in prior}
             if len(prior_ends) == 1:
                 p = _original(prior, end=prior_ends.pop(), start=y["start"])
-                if p["accn"] != accn:
+                if p["accn"] != accn and _clean(facts, OCF, p):
                     rec["ocf"] = {"val": y["val"] - p["val"], "start": p["end"], "end": end, "how": "derived",
                                   "ytd": {"val": y["val"], "start": y["start"], "end": end, **_ref(y)},
                                   "prior": {"val": p["val"], "start": p["start"], "end": p["end"], **_ref(p)}}
@@ -147,7 +187,7 @@ def fetch():
     cik = {}
     for row in table.values():
         cik.setdefault(str(row.get("ticker", "")).upper(), int(row["cik_str"]))
-    old = json.load(io.open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {"companies": {}}
+    old = {"companies": load_cache()}
     out, read, failed = {}, 0, []
     for t in tickers:
         if t not in cik:
@@ -161,7 +201,11 @@ def fetch():
                 out[t] = old["companies"][t]   # last good read, still dated by its own filing
             continue
         read += 1
-        rec = compute(facts)
+        try:
+            rec = compute(facts)
+        except Exception as e:  # noqa: BLE001  one odd filing never stops the others
+            failed.append(f"{t} (compute {e.__class__.__name__})")
+            rec = None
         if EXPLAIN and rec and "sti" not in rec:
             us = facts.get("facts", {}).get("us-gaap", {})
             cand = sorted(c for c, v in us.items() if re.search(r"Invest|Securit|Marketable|Deposit", c)
@@ -173,7 +217,9 @@ def fetch():
             rec["fetched"] = U.eastern_today().isoformat()
             out[t] = rec
     body = {"source": "SEC XBRL company facts (data.sec.gov/api/xbrl/companyfacts)", "companies": out}
-    io.open(CACHE, "w", encoding="utf-8", newline="\n").write(json.dumps(body, indent=1, sort_keys=True) + "\n")
+    tmp = CACHE + ".tmp"   # write then rename: a timeout mid-write never leaves a half file for the render
+    io.open(tmp, "w", encoding="utf-8", newline="\n").write(json.dumps(body, indent=1, sort_keys=True) + "\n")
+    os.replace(tmp, CACHE)
     print(f"SEC cash: {sum(t in cik for t in tickers)} of {len(tickers)} open-PDUFA sponsor(s) have a CIK; read {read}; "
           f"{len(out)} with figures; no CIK: {', '.join(t for t in tickers if t not in cik) or 'none'}"
           + (f"; unreadable: {', '.join(failed)}" if failed else ""))
@@ -213,7 +259,22 @@ def flink(cik, f):
 
 
 def showable(rec, today):
-    return bool(rec) and (today - _d(rec["end"])).days <= MAX_AGE_DAYS and rec.get("cik", "").isdigit()
+    try:
+        age = (today - _d(rec["end"])).days
+        return 0 <= age <= MAX_AGE_DAYS and str(rec.get("cik", "")).isdigit() and isinstance(rec["cash"], (int, float))
+    except (TypeError, KeyError, ValueError):
+        return False
+
+
+def span(start, end):
+    """'nine months to September 30, 2026' for a year-to-date period."""
+    n = round((_d(end) - _d(start)).days / 30.44)
+    words = {3: "three", 6: "six", 9: "nine", 12: "twelve"}
+    return f"{words.get(n, str(n))} months to {day(end)}"
+
+
+def flow(v):
+    return ("cash used " if v < 0 else "cash provided ") + money(v)
 
 
 def block(company, rec):
@@ -224,20 +285,26 @@ def block(company, rec):
     o = rec.get("ocf")
     if o:
         verb = "Cash used in operations" if o["val"] < 0 else "Cash provided by operations"
-        how = ("as reported" if o["how"] == "reported" else
-               f"{flink(cik, o['ytd'])} year to date less {flink(cik, o['prior'])} year to date")
-        kv.append((f"{verb}, quarter ended {day(o['end'])}", f"{money(o['val'])} ({how})"))
+        if o["how"] == "reported":
+            how = "as reported for the quarter"
+        else:
+            y, p = o["ytd"], o["prior"]
+            how = (f"{span(y['start'], y['end'])}, {flow(y['val'])} ({flink(cik, y)}), less "
+                   f"{span(p['start'], p['end'])}, {flow(p['val'])} ({flink(cik, p)})")
+        kv.append((f"{verb}, quarter ended {day(o['end'])}", f"{money(o['val'])}: {how}"))
     rows = "".join(f'<div class="kv"><span>{esc(k)}</span><b>{v if "<a " in v else esc(v)}</b></div>' for k, v in kv)
-    return (f'{B}<p class="sub" style="margin-top:14px"><b>Cash in {esc(company)}&rsquo;s latest SEC filing</b> '
-            f'({flink(cik, rec["filing"])}, period ended {esc(day(end))}), as the company tagged it in its XBRL '
+    return (f'{B}<p class="sub" style="margin-top:14px"><b>Cash in {esc(company)}&rsquo;s SEC filing for the period ended {esc(day(end))}</b> '
+            f'({flink(cik, rec["filing"])}), as the company tagged it in its XBRL '
             f'filing data. Investments the filing lists under other names, or as long-term, are not shown; its balance '
             f'sheet has them all (<a href="/methodology#sponsor-cash">how we read these</a>).</p><div class="card">{rows}</div>{E}')
 
 
 def load_cache():
-    if not os.path.exists(CACHE):
+    try:
+        c = json.load(io.open(CACHE, encoding="utf-8")).get("companies", {})
+        return c if isinstance(c, dict) else {}
+    except (OSError, ValueError, AttributeError):
         return {}
-    return json.load(io.open(CACHE, encoding="utf-8")).get("companies", {})
 
 
 def wanted(today=None):
@@ -252,8 +319,21 @@ def wanted(today=None):
         p = x["pdufa_bio_page"].replace(U.BASE, "")
         f = os.path.join(SITE, p.strip("/"), "index.html") if p.startswith("/pdufa/") and ".." not in p else ""
         if f and os.path.exists(f) and f not in want and showable(rec, today):
-            want[f] = (x["company"], rec)
+            if slot(io.open(f, encoding="utf-8", errors="replace").read()) is not None:
+                want[f] = (x["company"], rec)
     return want
+
+
+def slot(doc):
+    """Index just after the Key facts card (a card of kv rows only), in doc without a cash block; None if no such card."""
+    base = STRIP.sub("", doc)
+    i = base.find(KF)
+    if i < 0:
+        return None
+    j = base.find("</div></div>", i)
+    if j < 0 or "<div" in base[i + len(KF):j + 6].replace('<div class="kv">', ""):
+        return None
+    return j + len("</div></div>")
 
 
 def render(dry=False):
@@ -265,14 +345,10 @@ def render(dry=False):
             continue
         base = STRIP.sub("", doc)
         new = base
-        i = base.find(KF)
-        if f in want and i >= 0:
-            j = base.find("</div></div>", i)
-            inner = base[i + len(KF):j + 6]
-            if j > 0 and "<div" not in inner.replace('<div class="kv">', ""):
-                k = j + len("</div></div>")
-                new = base[:k] + block(*want[f]) + base[k:]
-                placed += 1
+        k = slot(base)
+        if f in want and k is not None:
+            new = base[:k] + block(*want[f]) + base[k:]
+            placed += 1
         if new != doc:
             changed += 1
             if not dry:
