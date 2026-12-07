@@ -1232,6 +1232,48 @@
    "was": "RINVOQ (upadacitinib) in nonsegmental vitiligo was described as \"under FDA review\" with \"Date not sourced\", and the calendar listed it as \"Q4 2026 (est.)\", until December 6, 2026.",
    "now": "The FDA approved RINVOQ for adults and children 12 years and older with nonsegmental vitiligo on November 23, 2026. The page says so and links /fda-decision/ABBV-2026-11-23; the estimated calendar row is removed.",
    "source": "FDA approval letter, NDA 211675/S-032, November 23, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf); AbbVie release, November 23, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/TEVA-igalmi",
+   "was": "IGALMI's at-home sNDA FAQ and key facts gave November 16, 2026 (Teva's announcement day) and said the FDA's action day was not stated, until December 6, 2026.",
+   "now": "The FDA approved NDA 215390 S-003 on November 13, 2026, one day before its November 14 goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 215390 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215390)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/CYTK-aficamten",
+   "was": "MYQORZO's MAPLE-HCM sNDA FAQ, key facts and description gave November 16, 2026 (Cytokinetics' announcement day) and said the FDA's action day was not on record, until December 6, 2026.",
+   "now": "The FDA approved NDA 219083 S-002 on November 13, 2026, one day before its November 14 goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 219083 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219083)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/CAPR-deramiocel",
+   "was": "The deramiocel FAQ, key facts and description said the Complete Response Letter's own date was not public, until December 6, 2026.",
+   "now": "The FDA's Complete Response Letter on BLA 125842 is dated November 20, 2026; the page states it.",
+   "source": "FDA Complete Response Letter, BLA 125842, November 20, 2026 (https://download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/TLX-tlx101-px",
+   "was": "The Pixclara page's FAQ and key facts gave September 14, 2026 (Telix's announcement day) as the approval day, until December 6, 2026.",
+   "now": "The FDA approved NDA 218592 on September 11, 2026, its goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 218592 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218592)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/BTAI",
+   "was": "The IGALMI at-home sNDA page (BTAI) gave November 16, 2026 (Teva's announcement day) as the approval day and said the FDA's action day was not stated, until December 6, 2026.",
+   "now": "The FDA approved NDA 215390 S-003 on November 13, 2026, one day before its November 14 goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 215390 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215390)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/TLX",
+   "was": "The TLX page gave September 14, 2026 (Telix's announcement day) as Pixclara's approval day and said the FDA's action day was not stated, until December 6, 2026.",
+   "now": "The FDA approved NDA 218592 on September 11, 2026, its goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 218592 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218592)"
   }
  ],
  "legacy": [
