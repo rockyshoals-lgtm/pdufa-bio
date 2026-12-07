@@ -190,6 +190,16 @@ doc2 = re.sub(r'(<meta (?:name="description"|property="og:description"|name="twi
 if doc2 != doc:
     wr(P, doc2)
     print("  /pdufa/ABBV-rinvoq: description rewritten")
+# red team 2026-12-06: the page linked NCT04927975, the adult Phase 2 dose-ranging study, not the Phase 3 Viti-Up trial
+# (NCT06118411, ClinicalTrials.gov: "Phase 3 ... Upadacitinib in Adult and Adolescent Subjects With Non-Segmental
+# Vitiligo", acronym Viti-Up) on which the approval rests; and the decided FAQ answer kept the pending-tense trailer.
+doc = rd(P)
+doc2 = doc.replace("NCT04927975", "NCT06118411")
+doc2 = doc2.replace("AbbVie never published a PDUFA goal date for it. Dates are company/FDA-sourced and can slip. Verify "
+                    "against primary filings.", "AbbVie never published a PDUFA goal date for it.")
+if doc2 != doc:
+    wr(P, doc2)
+    print("  /pdufa/ABBV-rinvoq: Viti-Up NCT06118411 linked; FAQ trailer removed")
 left = [s for s in ("under FDA review", "candidate under") if s in rd(P)]
 print("  /pdufa/ABBV-rinvoq: pending phrasing left:", left or "none")
 
