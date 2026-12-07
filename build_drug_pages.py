@@ -395,6 +395,11 @@ def main():
         ttl_ = html.unescape(re.sub(r"\s+", " ", tm_.group(1))).strip()
         m1, m2 = T1.match(ttl_), T2.match(ttl_)
         drug_ = m1.group(4) if m1 else (m2.group(3) if m2 else "")
+        # 2026-12-07: the decision title is fitted to 70 characters and may carry a shorter name; the name this source
+        # keys drug pages on is kept beside it (rewrite_decision_snippets.py), so a fitted title renames nothing
+        _kn = re.search(r"<!--TITLEDRUG:(.*?)-->", doc_)
+        if not drug_ and _kn and re.match(r"^.+?\s+(?:Approved|CRL|Withdrawn)\b", ttl_):   # where the title form read one
+            drug_ = html.unescape(_kn.group(1)).strip()
         if not drug_:
             # ANSWER-FORMAT titles (rewrite_decision_snippets.py, 2026-09-02):
             # "{drug} Approved Aug 19, 2026, 4 Days Early | RARE FDA Decision | pdufa.bio".
@@ -403,8 +408,9 @@ def main():
             # because a drug that vanishes from the data loses its page BY DESIGN. The
             # prune was correct; the parser was blind. Never let a title-format change
             # starve this source again without test_corpus_floor.py catching it.
+            # 2026-12-07: a title fitted to 70 characters may end at "| TK FDA Decision" or "| TK FDA"
             m3 = re.match(r"^(.+?)\s+(?:Approved|CRL|Withdrawn)\b.*\|\s*[A-Z]{1,6} "
-                          r"FDA Decision\s*\|", ttl_)
+                          r"FDA(?: Decision)?\s*(?:\||$)", ttl_)
             drug_ = m3.group(1).strip() if m3 else ""
             if drug_.lower() in ("price-only", "source-verified", "primary-sourced",
                                  "the application under review"):
@@ -979,13 +985,35 @@ def main():
                 + "<h2>Catalyst history</h2>" + "".join(events)
                 + faq_html + faq_ld)
 
-        title = f"{name}: FDA Decision Dates &amp; Catalyst History | pdufa.bio"
+        # 2026-12-07 (SEO thread): Bing cuts titles at 70 characters and 465 drug titles ran past it. Each title lists
+        # its forms richest first and keeps the first that fits: " | pdufa.bio" goes first, then the trailing words,
+        # then the parenthetical second name; the drug's own name, the outcome and the date stay.
+        from title_fit import TITLE_LIMIT as _TL
+
+        def _fit(forms):
+            forms = [f for f in forms if f]
+            for f in forms:
+                if len(html.unescape(f)) <= _TL:
+                    return f
+            return min(forms, key=lambda f: len(html.unescape(f)))
+
+        _bare = re.sub(r"\s*\([^)]*\)", "", name).strip() or name   # "xanomeline-trospium (Cobenfy)" -> first name
+        _names = [name] + ([_bare] if _bare != name else [])
+        title = _fit([f"{n}{t}" for n in _names for t in (
+            ": FDA Decision Dates &amp; Catalyst History | pdufa.bio", ": FDA Decision Dates &amp; Catalyst History",
+            ": FDA Decision Dates | pdufa.bio", ": FDA Decision Dates", " FDA Catalysts")])
         if not up and dec0 is not None and dec0[2] == "sourced":
             # decided and nothing pending: the title answers "{drug} pdufa date / fda approval" with the outcome
-            title = (f"{name} FDA {'Approval' if dec0[1] == 'Approved' else 'Decision'}: "
-                     + (("Announced" if dec0[1] == "Approved" else "Complete Response Letter announced")
-                        if dec0[3] else ("Approved" if dec0[1] == "Approved" else "Complete Response Letter"))
-                     + f" {pretty(dec0[0])} | pdufa.bio")
+            _ok = dec0[1] == "Approved"
+            _word = (("Announced" if _ok else "Complete Response Letter announced") if dec0[3]
+                     else ("Approved" if _ok else "Complete Response Letter"))
+            _short = ("FDA Approval Announced" if _ok else "FDA CRL Announced") if dec0[3] else \
+                     ("FDA Approved" if _ok else "FDA CRL")
+            _d = pretty(dec0[0])
+            title = _fit([f"{n}{t}" for n in _names for t in (
+                f" FDA {'Approval' if _ok else 'Decision'}: {_word} {_d} | pdufa.bio",
+                f" FDA {'Approval' if _ok else 'Decision'}: {_word} {_d}",
+                f" {_short} {_d} | pdufa.bio", f" {_short} {_d}")])
         # 2026-11-27 (Bing AI citations): "<drug> pdufa date" is the query shape we win most often
         # (asundexian 78%, cemdisiran 59%), and the drug page answered it only in the description.
         # A drug with a live day-precision PDUFA date now states that date in its title, from the
@@ -997,11 +1025,9 @@ def main():
                      and (r.get("dp") or "day") == "day"
                      and re.match(r"^\d{4}-\d{2}-\d{2}$", str(r.get("d") or ""))), None)
         if _upd is not None:
-            title = f"{name} PDUFA Date: {pretty(_upd['d'])} and Catalyst History | pdufa.bio"
-            if len(html.unescape(title)) > 100:
-                title = f"{name} PDUFA Date: {pretty(_upd['d'])} | pdufa.bio"
-        if len(html.unescape(title)) > 100:
-            title = f"{name} FDA Catalysts | pdufa.bio"
+            _d = pretty(_upd["d"])
+            title = _fit([f"{n} PDUFA Date: {_d}{t}" for n in _names for t in (
+                " and Catalyst History | pdufa.bio", " | pdufa.bio", "")])
         # Clause-fitting, not slicing: desc[:158] cut two long drug names mid-word on the first
         # run ("...links its primary sourc"), which is the exact defect test_meta_lengths exists
         # to block. Clauses are dropped whole, never cut.

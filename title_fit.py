@@ -25,10 +25,14 @@ def short_company(name):
     s = re.sub(r"\s+", " ", str(name or "")).strip().rstrip(",")
     s = re.split(r"\s+d/b/a/?\s+", s, flags=re.I)[0]     # "Heritage Pharmaceuticals Inc. d/b/a/ Avet ..." -> legal name
     s = re.split(r",\s+an?\s+(?=[a-z])", s)[0]           # "Actavis LLC, an indirect wholly-owned subsidiary ..." -> "Actavis LLC"
+    s = re.sub(r"\s*\((?:formerly|f/k/a|fka)\b[^)]*\)\s*$", "", s, flags=re.I)   # "IRulya Therapeutics Inc. (formerly Quince ...)"
     prev = None
     while prev != s:
         prev = s
         s = _LEGAL.sub("", s).strip().rstrip(",").strip()
+        if re.search(r"(?:&|\band)$", s, re.I):   # "Merck & Co., Inc." -> "Merck & Co.", never "Merck &"
+            s = re.sub(r",?\s+(?:Inc\.?|Incorporated|LLC|Ltd\.?|Limited|Corp\.?|Corporation|plc|PLC)\.?$", "", prev).strip().rstrip(",")
+            break
     return s or str(name or "").strip()
 
 
