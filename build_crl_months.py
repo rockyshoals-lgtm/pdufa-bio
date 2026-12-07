@@ -372,6 +372,24 @@ def fit_names(items, room, more_word="More"):
     return _short(items[0], max(12, room - len(tail))) + tail
 
 
+def fit_title(heads, line_for, limit=70, brand=" | pdufa.bio"):
+    """2026-12-07 (SEO thread: Bing cuts titles at 70): the first head whose names fit whole (no cut name), with the
+    site name, then without it; heads go from the phrase people search ("FDA Complete Response Letters") to "FDA CRLs".
+    line_for(room) gives the names that fit in room."""
+    tries = [(h, b) for h in heads for b in (brand, "")]
+    # every name whole before any "and N More": the second company is worth more than the site name
+    for whole in (True, False):
+        for h, b in tries:
+            room = limit - len(h) - len(b)
+            if room < 10:
+                continue
+            line = line_for(room)
+            if len(line) <= room and "\u2026" not in line and not (whole and re.search(r"\band \d+ More\b", line)):
+                return h + line + b
+    h = heads[-1]
+    return h + line_for(max(10, limit - len(h))) if len(h) < limit - 10 else h.rstrip(": ")
+
+
 def names_line(y_m_name, letters, ours, room, ann=()):
     """2026-11-24: Bing ranks these pages ~7-9 for 'fda complete response letter {month} 2026' with 0 clicks, and the
     title said only '1 Released, 0 Tracked'. The title now names what is on the page: the drugs among tracked CRLs
@@ -413,7 +431,8 @@ def page(y, m, letters, ours, n_dec, upd, prev_, next_, ann=(), days=(), trackin
     n = len(letters)
     url = f"{BASE}/crl/{y}/{MON[m - 1]}"
     head = f"FDA Complete Response Letters {name}: "
-    title = head + names_line(name, letters, ours, 98 - len(head) - len(" | pdufa.bio"), ann) + " | pdufa.bio"
+    title = fit_title([head, f"FDA CRLs {name}: ", f"CRLs {MON[m - 1].capitalize()[:3]} {y}: "],
+                      lambda room: names_line(name, letters, ours, room, ann))
     first = (f"The FDA's public release of complete response letters holds {n} letter{'s' if n != 1 else ''} dated "
              f"{name}" + (f" (openFDA, last updated {upd})" if upd else "") + ". ")
     if n == 0:
@@ -548,9 +567,14 @@ def year_page(y, months_here, by, ours, alld, upd, years, annm=None, tracking=Tr
              + (f" Companies also announced {nlet(ann)} {'more ' if trk else ''}Complete Response Letter"
                 f"{'s' if nlet(ann) != 1 else ''} in {span} in their own press releases or filings"
                 + (", not among the tracked decisions" if trk else "") + "." if ann else ""))
-    title = (f"FDA Complete Response Letters {y}: {len(trk)} Tracked CRLs, {len(letters)} Released Letters | pdufa.bio"
-             if tracking else f"FDA Complete Response Letters {y}: {nlet(ann)} Company-Announced, {len(letters)} "
-                              f"Released Letters | pdufa.bio")
+    from title_fit import fit
+    title = fit([f"FDA Complete Response Letters {y}: {len(trk)} Tracked, {len(letters)} Released | pdufa.bio",
+                 f"FDA Complete Response Letters {y}: {len(trk)} Tracked, {len(letters)} Released",
+                 f"FDA CRLs {y}: {len(trk)} Tracked CRLs, {len(letters)} Released Letters | pdufa.bio"]
+                if tracking else
+                [f"FDA Complete Response Letters {y}: {len(letters)} Released, {nlet(ann)} Announced | pdufa.bio",
+                 f"FDA Complete Response Letters {y}: {len(letters)} Released, {nlet(ann)} Announced",
+                 f"FDA CRLs {y}: {len(letters)} Released, {nlet(ann)} Company-Announced | pdufa.bio"])
     desc = (f"FDA complete response letters of {y} by month: {len(letters)} in the FDA's release (openFDA), "
             f"{len(trk)} among PDUFA decisions pdufa.bio tracked" + (f", {nlet(ann)} more announced by companies."
                                                                     if nlet(ann) else ". Sources linked.")
@@ -676,8 +700,9 @@ def day_page(iso, A, A2, T, F, upd, prev_, next_, thref):
             items.append(c)
     many = len(items) > 1 or nlet(A) + nlet(A2) > 1
     head = f"FDA Complete Response Letter{'s' if many else ''} {when}: "
-    room = 98 - len(head) - len(" | pdufa.bio")
-    title = head + fit_names(items, room) + " | pdufa.bio"
+    from title_fit import short_date
+    title = fit_title([head, f"FDA CRL{'s' if many else ''} {when}: ", f"FDA CRL{'s' if many else ''} {short_date(when)}: "],
+                      lambda room: fit_names(items, room))
     d0 = f"FDA complete response letter{'s' if many else ''} {when}: "
     srcs = (["the company's dated release or filing"] if A or A2 else []) + (["the FDA's own letter"] if F else []) \
         + (["pdufa.bio's decision page"] if T and not (A or A2 or F) else [])

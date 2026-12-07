@@ -314,6 +314,40 @@ def announcement_wording(doc, dcd):
     return doc
 
 
+def sourced_wording(doc, dcd, acted):
+    """2026-12-07 (quote audit): the reverse of announcement_wording(). A row first held as announcement-only
+    (decision_date_unsourced) got those phrases; when the FDA's own record later dates the action
+    (sync_fda_action_dates: Drugs@FDA, the letter), nothing took them back out, so TEVA IGALMI and CYTK MYQORZO
+    kept "on November 16, 2026: Approved (the sponsor's announcement date; the filing does not state the day the
+    FDA acted)" under a banner giving the FDA's November 13, and CAPR said its letter's date "is not public" beside
+    the November 20 letter. Idempotent: each replacement matches only the announcement form."""
+    P, A = pretty(dcd), pretty(acted)
+    rep = [(f"had its FDA approval announced by the sponsor on {P} (the filing does not state the day the FDA acted)",
+            f"was approved by the FDA on {A}"),
+           (f"drug whose FDA approval the sponsor announced on {P} (FDA action day not stated), for",
+            f"drug, approved by the FDA on {A} for"),
+           (f"whose FDA approval the sponsor announced on {P} (FDA action day not stated), for",
+            f"approved by the FDA on {A} for"),
+           (f"FDA decision <b>Approved (announced {P})</b>", f"FDA decision <b>Approved {A}</b>"),
+           (f"FDA decision</span><b>Approved (announced {P})</b>", f"FDA decision</span><b>Approved {A}</b>"),
+           (f"on {P}: Approved (the sponsor's announcement date; the filing does not state the day the FDA acted).",
+            f"on {A}: Approved."),
+           (f", Approval announced {P}", f", Approved {A}"),
+           (f"FDA decision: Approval announced by the sponsor on {P}. Facts only", f"FDA decision: Approved on {A}. Facts only"),
+           (f"received a Complete Response Letter from the FDA, announced on {P}",
+            f"received a Complete Response Letter from the FDA on {A}"),
+           (f" (announced {P}; the letter's own date is not public): Complete Response Letter.",
+            f" on {A}: Complete Response Letter."),
+           (f"FDA decision <b>Complete Response Letter (announced {P})</b>", f"FDA decision <b>Complete Response Letter {A}</b>"),
+           (f"FDA decision</span><b>Complete Response Letter (announced {P})</b>",
+            f"FDA decision</span><b>Complete Response Letter {A}</b>")]
+    for a, b in rep:
+        doc = doc.replace(a, b)
+        # the same sentences sit in JSON-LD with the apostrophe escaped
+        doc = doc.replace(a.replace("'", "&#x27;"), b.replace("'", "&#x27;"))
+    return doc
+
+
 def load_hand_links():
     """{event-page slug: decision slug} a human verified. Audit 2026-09-06 NEW-2: two shapes
     the automatic rules refuse and should keep refusing -- several same-sponsor decisions
@@ -605,6 +639,8 @@ def main():
                 new = new.replace(pre, pre.replace(page_drug, f"{brand} ({page_drug})", 1))
         if _d.get("decision_date_unsourced"):
             new = announcement_wording(new, dcd)
+        elif _d.get("fda_action_date") and re.match(r"^\d{4}-\d{2}-\d{2}$", str(_d.get("fda_action_date"))):
+            new = sourced_wording(new, dcd, acted)
         if new != doc:
             io.open(p, "w", encoding="utf-8").write(new)
             changed += 1

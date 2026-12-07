@@ -1225,6 +1225,69 @@
    "was": "Drug pages listed every pending indication as \"under review\", including indications seen only on clinical-trial readout or conference rows. /drug/povetacicept read \"Indications under review: Generalized myasthenia gravis; IgA nephropathy\", though the FDA application covers IgA nephropathy only; about 585 drug pages carried the same mix-up.",
    "now": "Drug pages now separate the two: an indication on a pending FDA decision date is \"under FDA review\", and one seen only in trials is \"in clinical trials\". /drug/povetacicept reads \"Indication under FDA review: IgA nephropathy. Also in clinical trials for: Generalized myasthenia gravis.\"",
    "source": "Vertex release, November 25, 2026 (the povetacicept BLA in IgA nephropathy, review extended to no later than February 28, 2027); Vertex Q3 2026 release, November 2, 2026 (myasthenia gravis Phase 2 results expected first half of 2027); pdufa.bio data review, December 6, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/ABBV-rinvoq",
+   "was": "RINVOQ (upadacitinib) in nonsegmental vitiligo was described as \"under FDA review\" with \"Date not sourced\", and the calendar listed it as \"Q4 2026 (est.)\", until December 6, 2026.",
+   "now": "The FDA approved RINVOQ for adults and children 12 years and older with nonsegmental vitiligo on November 23, 2026. The page says so and links /fda-decision/ABBV-2026-11-23; the estimated calendar row is removed.",
+   "source": "FDA approval letter, NDA 211675/S-032, November 23, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf); AbbVie release, November 23, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/TEVA-igalmi",
+   "was": "IGALMI's at-home sNDA FAQ and key facts gave November 16, 2026 (Teva's announcement day) and said the FDA's action day was not stated, until December 6, 2026.",
+   "now": "The FDA approved NDA 215390 S-003 on November 13, 2026, one day before its November 14 goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 215390 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215390)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/CYTK-aficamten",
+   "was": "MYQORZO's MAPLE-HCM sNDA FAQ, key facts and description gave November 16, 2026 (Cytokinetics' announcement day) and said the FDA's action day was not on record, until December 6, 2026.",
+   "now": "The FDA approved NDA 219083 S-002 on November 13, 2026, one day before its November 14 goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 219083 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219083)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/CAPR-deramiocel",
+   "was": "The deramiocel FAQ, key facts and description said the Complete Response Letter's own date was not public, until December 6, 2026.",
+   "now": "The FDA's Complete Response Letter on BLA 125842 is dated November 20, 2026; the page states it.",
+   "source": "FDA Complete Response Letter, BLA 125842, November 20, 2026 (https://download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/TLX-tlx101-px",
+   "was": "The Pixclara page's FAQ and key facts gave September 14, 2026 (Telix's announcement day) as the approval day, until December 6, 2026.",
+   "now": "The FDA approved NDA 218592 on September 11, 2026, its goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 218592 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218592)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/BTAI",
+   "was": "The IGALMI at-home sNDA page (BTAI) gave November 16, 2026 (Teva's announcement day) as the approval day and said the FDA's action day was not stated, until December 6, 2026.",
+   "now": "The FDA approved NDA 215390 S-003 on November 13, 2026, one day before its November 14 goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 215390 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215390)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/TLX",
+   "was": "The TLX page gave September 14, 2026 (Telix's announcement day) as Pixclara's approval day and said the FDA's action day was not stated, until December 6, 2026.",
+   "now": "The FDA approved NDA 218592 on September 11, 2026, its goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 218592 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218592)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/fda-decision/INO-2026-10-30",
+   "was": "The VOCERYQ decision page gave INO's -21.9% October 30, 2026 close-to-close move as the stock's reaction to the FDA decision, until December 6, 2026.",
+   "now": "The FDA's press announcement posted at 4:32 PM ET and INOVIO's release at 6:01 PM ET on October 30, both after the 4:00 PM close, so that day's move came before the news. The page says so and no longer calls it the reaction.",
+   "source": "INOVIO press release, PR Newswire, October 30, 2026, 18:01 ET (https://www.prnewswire.com/news-releases/inovio-announces-fda-accelerated-approval-of-voceryq-an-immunotherapy-to-reduce-the-frequency-of-surgery-in-adults-with-recurrent-respiratory-papillomatosis-rrp-302925406.html); FDA press announcement, October 30, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/COGT-bezuclastinib-summit",
+   "was": "The bezuclastinib NonAdvSM page said the GIST (PEAK) application's PDUFA date \"is November 30, 2026\", until December 6, 2026.",
+   "now": "The FDA approved the GIST application, as Ekitna, on November 24, 2026; the page says the November 30 date was the goal and that the GIST application is approved. The NonAdvSM date stays December 30, 2026.",
+   "source": "FDA oncology approval notification, November 24, 2026 (NDA 221283); Cogent 8-K, August 10, 2026"
   }
  ],
  "legacy": [
