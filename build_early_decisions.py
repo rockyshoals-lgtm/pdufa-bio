@@ -336,8 +336,8 @@ def main():
               f'came before the goal date; for the rest we do not know, and we would rather say '
               f'so than publish a number that reads better than the evidence.</div>')
 
-    title = (f"Does the FDA decide on the PDUFA date? {a.year} decisions, "
-             f"goal date vs actual | pdufa.bio")
+    # 2026-12-07: within Bing's 70 characters (title_fit.TITLE_LIMIT)
+    title = f"Does the FDA decide on the PDUFA date? {a.year} goal date vs actual"
     desc = (f"For {n} sourced {a.year} FDA decisions we hold both the PDUFA goal date and the "
             f"actual action date. {len(early)} came early. Every case links its primary source.")
     if len(desc) > 158:

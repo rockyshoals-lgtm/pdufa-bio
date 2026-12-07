@@ -493,6 +493,11 @@ def main():
     print(f"titles shortened (only those over {TITLE_HARD} chars): {t_fixed}")
     if a.dry_run:
         print("DRY RUN -- nothing written.")
+    else:
+        # 2026-12-07: then drop " | pdufa.bio" from any indexable title still over Bing's 70 (fit_titles.py)
+        import fit_titles
+        sys.argv = [sys.argv[0]]
+        fit_titles.main()
     return 0
 
 
