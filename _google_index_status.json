@@ -14669,6 +14669,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/fda-decision/ABBV-2026-11-23": {
+"checked": "2026-12-06",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/fda-decision/ABEO-2025-04-29": {
 "checked": "2026-11-29",
 "crawled": null,
@@ -17326,12 +17332,6 @@
 "crawled": "2026-12-03",
 "state": "Submitted and indexed",
 "verdict": "PASS"
-},
-"/pdufa/ANAB": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
 },
 "/pdufa/APMD-ad109": {
 "checked": "2026-11-29",

@@ -25,8 +25,8 @@ the price move. /decisions publishes how many of each there are.
 
 ## Key facts you may want to cite (each with its n; updated by the daily build)
 
-- FDA decisions in our run-up study: **n=1,150** (2020-2026). Share ending in
-  approval rather than a Complete Response Letter, all review cycles: **86.5%**.
+- FDA decisions in our run-up study: **n=1,153** (2020-2026). Share ending in
+  approval rather than a Complete Response Letter, all review cycles: **86.6%**.
   That is a description of our archive, not a forecast for any pending application.
 - Clinical readouts matched to real stock returns: **n=1,752** (2022-2026).
   **56.5%** moved the stock less than ±5%.
@@ -58,7 +58,7 @@ Each date is the goal date the sponsor or the FDA disclosed; each page links tha
 date is a deadline, not a prediction: the FDA can act before it, on it, or after it.
 
 - 2026-11-22: SVRA (Savara), MOLBREEVI (molgramostim inhalation) - (IMPALA-2). Indication: Autoimmune pulmonary alveolar proteinosis (aPAP). The sponsor said on 2026-11-20 that the FDA will not act by this date; the review is ongoing. https://www.pdufa.bio/pdufa/SVRA-molbreevi
-- 2026-12-12: VNDA (Vanda Pharmaceuticals Inc.), Imsidolimab. https://www.pdufa.bio/pdufa/VNDA-imsidolimab
+- 2026-12-12: VNDA (Vanda Pharmaceuticals Inc.), Imsidolimab. Indication: Generalized pustular psoriasis (GPP). https://www.pdufa.bio/pdufa/VNDA-imsidolimab
 - 2026-12-17: CORT (Corcept Therapeutics Inc), Relacorilant - (GRACE resubmission). Indication: Cushing's syndrome (hypercortisolism). https://www.pdufa.bio/pdufa/CORT-relacorilant
 - 2026-12-18: CAMRF (Camurus AB), CAM2029 (octreotide) - acromegaly (NDA resubmission). Indication: Acromegaly. https://www.pdufa.bio/pdufa/CAMRF-cam2029-acromegaly
 - 2026-12-19: HNSBF (Hansa Biopharma AB), Imlifidase - kidney transplant desensitization (BLA). Indication: Highly sensitized patients awaiting kidney transplantation. https://www.pdufa.bio/pdufa/HNSBF-imlifidase
