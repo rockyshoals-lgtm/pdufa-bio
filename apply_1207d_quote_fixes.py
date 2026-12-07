@@ -133,11 +133,19 @@ FDA_PAGE = ("https://www.fda.gov/drugs/resources-information-approved-drugs/fda-
             "monotherapy-and-combination-pembrolizumab-first-line")
 L = "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/"
 DRUG = "Trodelvy (sacituzumab govitecan-hziy), alone or with Keytruda (pembrolizumab)"
-SRC_ROW = ('<div class="kv"><span>Primary source</span><b><a href="' + FDA_PAGE + '" rel="nofollow noopener">FDA approval '
-           'notice, June 24, 2026: sacituzumab govitecan-hziy alone and with pembrolizumab, first-line TNBC</a></b></div>'
-           '<div class="kv"><span>Validation</span><b>Verified ' + TODAY + ': <a href="' + L + '761115Orig1s063ltr.pdf" '
-           'rel="nofollow noopener">FDA approval letter, BLA 761115 S-063, June 24, 2026</a> (Trodelvy alone); '
-           '<a href="' + L + '761115Orig1s064ltr.pdf" rel="nofollow noopener">S-064</a> (with pembrolizumab)</b></div>')
+def src_row(slug):
+    """Merck's page is the combination with Keytruda (S-064); Gilead's leads with Trodelvy alone (S-063). The page's
+    "Verified against" line names the first letter in the Validation row, so each page lists its own first."""
+    a = ('<a href="' + L + '761115Orig1s063ltr.pdf" rel="nofollow noopener">', "S-063", "(Trodelvy alone)")
+    b = ('<a href="' + L + '761115Orig1s064ltr.pdf" rel="nofollow noopener">', "S-064", "(with pembrolizumab)")
+    first, second = (b, a) if slug.startswith("MRK") else (a, b)
+    return ('<div class="kv"><span>Primary source</span><b><a href="' + FDA_PAGE + '" rel="nofollow noopener">FDA approval '
+            'notice, June 24, 2026: sacituzumab govitecan-hziy alone and with pembrolizumab, first-line TNBC</a></b></div>'
+            '<div class="kv"><span>Validation</span><b>Verified ' + TODAY + ': ' + first[0] + 'FDA approval letter, BLA '
+            '761115 ' + first[1] + ', June 24, 2026</a> ' + first[2] + '; ' + second[0] + second[1] + '</a> ' + second[2] +
+            '</b></div>')
+
+
 ver = jload("_decision_verification.json")
 arch = jload("_fda_action_archive.json")
 for slug in ("GILD-2026-06-24", "MRK-2026-06-24"):
@@ -145,8 +153,11 @@ for slug in ("GILD-2026-06-24", "MRK-2026-06-24"):
     s0 = s = rd(p)
     s = re.sub(r'(<div class="kv"><span>Drug / candidate</span><b>)[^<]*(</b></div>)',
                lambda m: m.group(1) + DRUG + m.group(2), s, count=1)
-    if FDA_PAGE not in s:
-        s = re.sub(r'(<div class="kv"><span>Company</span><b>[^<]*</b></div>)', lambda m: m.group(1) + SRC_ROW, s, count=1)
+    if FDA_PAGE in s:
+        s = re.sub(r'<div class="kv"><span>Primary source</span><b><a href="' + re.escape(FDA_PAGE) + r'".*?</b></div>'
+                   r'<div class="kv"><span>Validation</span><b>.*?</b></div>', lambda m: src_row(slug), s, count=1, flags=re.S)
+    else:
+        s = re.sub(r'(<div class="kv"><span>Company</span><b>[^<]*</b></div>)', lambda m: m.group(1) + src_row(slug), s, count=1)
     if FDA_PAGE not in s:
         raise SystemExit(f"{slug}: source row not placed")
     if s != s0:
@@ -164,6 +175,28 @@ for slug in ("GILD-2026-06-24", "MRK-2026-06-24"):
                   "basis": "quote audit 2026-12-06: FDA approval letters (S-063, S-064) and FDA notice read directly"}
 jsave("_decision_verification.json", ver)
 jsave("_fda_action_archive.json", dict(sorted(arch.items())))
+
+# ---- 3b. pages built from those rows, until the nightly rebuild writes them the same way ---------------------
+TROD_OLD = ("Trodelvy (sacituzumab govitecan-hziy): our record shows an FDA approval on June 24, 2026, source not yet cited.")
+TROD_NEW = "Trodelvy (sacituzumab govitecan-hziy): FDA approved on June 24, 2026."   # build_drug_pages.py's sourced form
+p = os.path.join(SITE, "drug", "trodelvy", "index.html")
+s = rd(p)
+if TROD_OLD in s:
+    wr(p, s.replace(TROD_OLD, TROD_NEW))
+    print("drug/trodelvy: description states the sourced approval")
+for rel in ("drug/molbreevi/index.html", "drug/molgramostim/index.html", "search-index.json"):
+    p = os.path.join(SITE, rel)
+    s = rd(p)
+    if "(aPAP) BLA" in s:
+        wr(p, s.replace("(aPAP) BLA", "(aPAP)"))
+        print(f"{rel}: indication without the application type")
+p = os.path.join(SITE, "sitemap", "index.html")
+s0 = s = rd(p)
+for slug in ("GILD-2026-06-24", "MRK-2026-06-24"):
+    s = re.sub(r'(href="/fda-decision/' + slug + r'"[^>]*>[^<]*)<!--PV:B-->.*?<!--PV:E-->', r"\1", s, flags=re.S)
+if s != s0:
+    wr(p, s)
+    print("sitemap: Unsourced badge off the two Trodelvy decisions")
 
 # ---- 4. /corrections ------------------------------------------------------------------------------------------
 E = [
