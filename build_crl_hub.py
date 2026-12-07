@@ -115,8 +115,9 @@ def main():
     # Audit 2026-10-11 section 4b item 6: the grounding query is "fda complete response letter
     # database" (36 citations, 15.79% share); the phrase now sits in the title, the h1 and the first
     # sentence, with the count and the FDA release-policy caveat.
-    title = (f"FDA Complete Response Letter Database: {n_cr} Released CRLs by Year "
-             f"| pdufa.bio")
+    from title_fit import fit   # 2026-12-07: Bing cuts titles at 70
+    title = fit([f"FDA Complete Response Letter Database: {n_cr} Released CRLs | pdufa.bio",
+                 f"FDA Complete Response Letter Database: {n_cr} Released CRLs"])
     desc = (f"FDA complete response letter database: {n_cr} CRLs the FDA has released "
             f"(openFDA), by year, each linking the FDA's PDF. {n_approved} went to applications "
             f"since approved; why that is not an approval rate.")
