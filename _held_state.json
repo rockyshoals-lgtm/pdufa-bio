@@ -19,17 +19,17 @@
   },
   {
    "source": "drug_pages",
-   "row_id": "drug:ziftomenib-clinical",
-   "key": "ziftomenib-clinical|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
-   "text": "/drug/ziftomenib-clinical fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy- 'clinical' appears with approval language",
-   "first_seen": "2026-12-02T08:06:06Z"
-  },
-  {
-   "source": "drug_pages",
    "row_id": "drug:abs-201-headline",
    "key": "abs-201-headline|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
    "text": "/drug/abs-201-headline fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy- 'headline' appears with approval language",
    "first_seen": "2026-12-01T05:09:32Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:ziftomenib-clinical",
+   "key": "ziftomenib-clinical|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
+   "text": "/drug/ziftomenib-clinical fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy- 'clinical' appears with approval language",
+   "first_seen": "2026-12-02T08:06:06Z"
   },
   {
    "source": "drug_pages",
@@ -47,9 +47,9 @@
   },
   {
    "source": "drug_pages",
-   "row_id": "drug:pm577a-global",
-   "key": "pm577a-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
-   "text": "/drug/pm577a-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
+   "row_id": "drug:budoprutug-global",
+   "key": "budoprutug-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
+   "text": "/drug/budoprutug-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
    "first_seen": "2026-12-01T05:09:32Z"
   },
   {
@@ -61,9 +61,9 @@
   },
   {
    "source": "drug_pages",
-   "row_id": "drug:budoprutug-global",
-   "key": "budoprutug-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
-   "text": "/drug/budoprutug-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
+   "row_id": "drug:pm577a-global",
+   "key": "pm577a-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
+   "text": "/drug/pm577a-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
    "first_seen": "2026-12-01T05:09:32Z"
   },
   {
