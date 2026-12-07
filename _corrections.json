@@ -1224,7 +1224,7 @@
    "page": "/drug/povetacicept",
    "was": "Drug pages listed every pending indication as \"under review\", including indications seen only on clinical-trial readout or conference rows. /drug/povetacicept read \"Indications under review: Generalized myasthenia gravis; IgA nephropathy\", though the FDA application covers IgA nephropathy only; about 585 drug pages carried the same mix-up.",
    "now": "Drug pages now separate the two: an indication on a pending FDA decision date is \"under FDA review\", and one seen only in trials is \"in clinical trials\". /drug/povetacicept reads \"Indication under FDA review: IgA nephropathy. Also in clinical trials for: Generalized myasthenia gravis.\"",
-   "source": "Vertex Pharmaceuticals release, November 25, 2026 (FDA accepts the povetacicept BLA in IgA nephropathy); pdufa.bio data review, December 6, 2026"
+   "source": "Vertex release, November 25, 2026 (the povetacicept BLA in IgA nephropathy, review extended to no later than February 28, 2027); Vertex Q3 2026 release, November 2, 2026 (myasthenia gravis Phase 2 results expected first half of 2027); pdufa.bio data review, December 6, 2026"
   }
  ],
  "legacy": [

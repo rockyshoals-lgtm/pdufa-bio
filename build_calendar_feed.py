@@ -232,6 +232,9 @@ def main():
         f.write(ics)
     print(f"wrote {os.path.relpath(OUT, HERE)} ({len(ics):,} bytes)")
 
+    # 2026-12-06: the open goal dates as a spreadsheet, linked from the same box
+    import build_upcoming_csv
+    build_upcoming_csv.main()
     inject_subscribe(kept, by_prec, stats)
 
 
@@ -294,7 +297,11 @@ def inject_subscribe(kept, by_prec, stats):
         f'<a href="/calendar.ics" download '
         f'style="display:inline-flex;align-items:center;min-height:40px;padding:9px 15px;'
         f'border-radius:10px;border:1px solid var(--line);color:#eef4fc;font-size:13.5px;'
-        f'text-decoration:none">Download .ics</a></div></div>'
+        f'text-decoration:none">Download .ics</a>'
+        f'<a href="/calendar/upcoming-pdufa.csv" download '
+        f'style="display:inline-flex;align-items:center;min-height:40px;padding:9px 15px;'
+        f'border-radius:10px;border:1px solid var(--line);color:#eef4fc;font-size:13.5px;'
+        f'text-decoration:none">Upcoming PDUFAs (.csv)</a></div></div>'
         f'<div style="font-size:12px;color:var(--mut2);margin-top:11px;line-height:1.6">'
         f'Subscribing keeps it current: new dates and changes arrive automatically. '
         f'<b style="color:#eef4fc">{exact:,}</b> entries have a confirmed date and appear on that '

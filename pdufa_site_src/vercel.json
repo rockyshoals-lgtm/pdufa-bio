@@ -3734,6 +3734,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/octreotide",
+   "destination": "/drug/cam2029",
+   "permanent": true
+  },
+  {
    "source": "/drug/ocu400-phase",
    "destination": "/drug/ocu400",
    "permanent": true
@@ -4481,6 +4486,16 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/CAMRF",
+   "destination": "/pdufa/CAMRF-cam2029-acromegaly",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/HNSBF",
+   "destination": "/pdufa/HNSBF-imlifidase",
    "permanent": true
   }
  ],
