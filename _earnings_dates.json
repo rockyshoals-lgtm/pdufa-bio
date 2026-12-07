@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-07T17:05:23Z",
+"fetched": "2026-12-07T19:56:52Z",
 "from": "2024-01-01",
 "parser_version": 9,
 "tickers": {
@@ -20839,6 +20839,124 @@
 "stem": "Enanta",
 "title": "Enanta Pharmaceuticals Reports Financial Results for its Fiscal Fourth Quarter and Year-Ended September 30, 2026",
 "url": "https://www.businesswire.com/news/home/20261116633822/en/Enanta-Pharmaceuticals-Reports-Financial-Results-for-its-Fiscal-Fourth-Quarter-and-Year-Ended-September-30-2026/"
+}
+],
+"tracked": true
+},
+"EPRX": {
+"backfilled": "2026-12-07",
+"name": "Eupraxia Pharmaceuticals",
+"read": "2026-12-07",
+"releases": [
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-08 17:03",
+"site": "prnewswire.com",
+"stem": "Eupraxia",
+"title": "Eupraxia Pharmaceuticals Reports First Quarter 2024 Financial Results and Provides Corporate Update",
+"url": "https://www.prnewswire.com/news-releases/eupraxia-pharmaceuticals-reports-first-quarter-2024-financial-results-and-provides-corporate-update-302140476.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-07 17:00",
+"site": "prnewswire.com",
+"stem": "Eupraxia",
+"title": "Eupraxia Pharmaceuticals Reports Second Quarter 2024 Financial Results",
+"url": "https://www.prnewswire.com/news-releases/eupraxia-pharmaceuticals-reports-second-quarter-2024-financial-results-302217162.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-07 17:00",
+"site": "prnewswire.com",
+"stem": "Eupraxia",
+"title": "Eupraxia Pharmaceuticals Reports Third Quarter 2024 Financial Results",
+"url": "https://www.prnewswire.com/news-releases/eupraxia-pharmaceuticals-reports-third-quarter-2024-financial-results-302299264.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter 2024",
+"period_key": "2024Q4",
+"published_et": "2025-03-20 17:31",
+"site": "prnewswire.com",
+"stem": "Eupraxia",
+"title": "Eupraxia Pharmaceuticals Reports Fourth Quarter 2024 Financial Results",
+"url": "https://www.prnewswire.com/news-releases/eupraxia-pharmaceuticals-reports-fourth-quarter-2024-financial-results-302407535.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-06 18:00",
+"site": "globenewswire.com",
+"stem": "Eupraxia",
+"title": "Eupraxia Pharmaceuticals Reports First Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/05/06/3075659/0/en/Eupraxia-Pharmaceuticals-Reports-First-Quarter-2025-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-12 16:25",
+"site": "globenewswire.com",
+"stem": "Eupraxia",
+"title": "Eupraxia Pharmaceuticals Reports Second Quarter 2025 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2025/08/12/3132175/0/en/Eupraxia-Pharmaceuticals-Reports-Second-Quarter-2025-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-04 16:39",
+"site": "globenewswire.com",
+"stem": "Eupraxia",
+"title": "Eupraxia Pharmaceuticals Reports Third Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/11/04/3180937/0/en/Eupraxia-Pharmaceuticals-Reports-Third-Quarter-2025-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter 2025",
+"period_key": "2025Q4",
+"published_et": "2026-03-12 21:03",
+"site": "globenewswire.com",
+"stem": "Eupraxia",
+"title": "Eupraxia Pharmaceuticals Reports Fourth Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/03/13/3255235/0/en/Eupraxia-Pharmaceuticals-Reports-Fourth-Quarter-2025-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-12 17:00",
+"site": "globenewswire.com",
+"stem": "Eupraxia",
+"title": "Eupraxia Pharmaceuticals Reports First Quarter 2026 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/05/12/3293518/0/en/Eupraxia-Pharmaceuticals-Reports-First-Quarter-2026-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-11 17:21",
+"site": "globenewswire.com",
+"stem": "Eupraxia",
+"title": "Eupraxia Pharmaceuticals Reports Second Quarter 2026 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/08/11/3343238/0/en/eupraxia-pharmaceuticals-reports-second-quarter-2026-financial-results.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-10 16:01",
+"site": "globenewswire.com",
+"stem": "Eupraxia",
+"title": "Eupraxia Pharmaceuticals Reports Third Quarter 2026 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/11/10/3400184/0/en/eupraxia-pharmaceuticals-reports-third-quarter-2026-financial-results.html"
 }
 ],
 "tracked": true
