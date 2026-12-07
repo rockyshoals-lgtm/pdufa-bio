@@ -21875,15 +21875,15 @@ export default [
   "id": "readout_hrmy_2026-12-31",
   "t": "HRMY",
   "company": "Harmony Biosciences Holdings, Inc.",
-  "d": "2026-12-06",
+  "d": "2026-12-07",
   "dp": "day",
   "name": "EPX-100 (clemizole) ARGUS, Phase 3 open-label extension updated preliminary OLE results…",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/24/3409238/0/en/harmony-biosciences-to-present-new-18-month-open-label-extension-data-from-the-epx-100-phase-3-dravet-syndrome-trial-at-the-2026-american-epilepsy-society-annual-meeting.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/07/3416280/0/en/harmony-biosciences-announces-clinically-meaningful-durable-18-month-open-label-extension-data-from-epx-100-phase-3-dravet-syndrome-trial.html",
+  "ua": "2026-12-07T13:14:49Z",
   "_d": {
    "nct_id": null,
    "indication": "Dravet syndrome",
@@ -21909,10 +21909,17 @@ export default [
      "date": "2026-12-06",
      "changed": "2026-11-26",
      "why": "Re-sourced to the company's newest statement (press release 2026-11-24): “Sunday, December 6, Noon-2 pm MT (AES poster)”. Was 2026-12-31 (month)."
+    },
+    {
+     "date": "2026-12-07",
+     "changed": "2026-12-07",
+     "why": "The company's release of 2026-12-07 reports this readout; a reported row carries the day it was reported. Was 2026-12-06 (day)."
     }
    ],
    "date_quote": "Poster Session 2; Sunday, December 6, Noon - 2 pm MT",
-   "ta_basis": "Company release: indication stated as Dravet syndrome"
+   "ta_basis": "Company release: indication stated as Dravet syndrome",
+   "review": "Harmony Biosciences reported this readout on 2026-12-07: “Harmony Biosciences Announces Clinically Meaningful, Durable 18-Month Open-Label Extension Data from EPX-100 Phase 3 Dravet Syndrome Trial” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416280/0/en/harmony-biosciences-announces-clinically-meaningful-durable-18-month-open-label-extension-data-from-epx-100-phase-3-dravet-syndrome-trial.html"
   }
  },
  {
@@ -49219,6 +49226,77 @@ export default [
    ],
    "review": "Jazz Pharmaceuticals reported this readout on 2026-12-04: “Jazz Pharmaceuticals Showcases Expanding Commitment to Epilepsy Research and Innovation at AES 2026” (press release).",
    "reported_source_url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-showcases-expanding-commitment-to-epilepsy-research-and-innovation-at-aes-2026-302957929.html"
+  }
+ },
+ {
+  "id": "readout_lly_2026-12-07",
+  "t": "LLY",
+  "company": "ELI LILLY & Co",
+  "d": "2026-12-07",
+  "dp": "day",
+  "name": "retatrutide Phase 3 TRIUMPH-5 Topline vs. Zepbound (head-to-head)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html",
+  "ua": "2026-12-07T13:14:49Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Obesity, with or without type 2 diabetes",
+   "market_cap_usd": null,
+   "program": "retatrutide",
+   "trial": "TRIUMPH-5 Phase 3",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html",
+   "readout_described": "Topline vs. Zepbound (head-to-head)",
+   "reported_quote": "At 80 weeks, retatrutide met the primary and all key secondary endpoints, delivering superior weight loss vs. Zepbound.",
+   "date_quote": "Dec. 7, 2026",
+   "red_team": "2026-12-07: release re-opened by an independent red-team pass; headline, result quote and date checked. Opened the PR Newswire release: the headline, dateline (Dec. 7, 2026), trial and drug match, and the quote was returned as one whole sentence (only the footnote marker was dropped). The release prints NCT06662383, so nct_id stays. None of the open LLY rows (tirzepatide SURMOUNT-MMO, mirikizumab,…",
+   "date_history": [
+    {
+     "date": "2026-12-07",
+     "note": "created 2026-12-07 from the company's release of 2026-12-07, which reports this readout"
+    }
+   ],
+   "nct_stated": "NCT06662383",
+   "review": "Eli Lilly and Company reported this readout on 2026-12-07: “Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial” (press release).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html"
+  }
+ },
+ {
+  "id": "readout_dnli_2026-12-07",
+  "t": "DNLI",
+  "company": "Denali Therapeutics Inc.",
+  "d": "2026-12-07",
+  "dp": "day",
+  "name": "zafinofusp alfa (DNL126) Phase 1/2 (pivotal) Topline results",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/07/3416243/0/en/denali-therapeutics-announces-positive-topline-results-from-pivotal-phase-1-2-study-of-zafinofusp-alfa-dnl126-in-sanfilippo-syndrome-type-a-mps-iiia.html",
+  "ua": "2026-12-07T13:14:49Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Sanfilippo syndrome type A (MPS IIIA)",
+   "market_cap_usd": null,
+   "program": "zafinofusp alfa (DNL126)",
+   "trial": "Phase 1/2 (pivotal)",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416243/0/en/denali-therapeutics-announces-positive-topline-results-from-pivotal-phase-1-2-study-of-zafinofusp-alfa-dnl126-in-sanfilippo-syndrome-type-a-mps-iiia.html",
+   "readout_described": "Topline results",
+   "reported_quote": "The study met its primary endpoint, demonstrating a greater than 90% mean reduction from baseline in cerebrospinal fluid heparan sulfate (CSF HS) after 49 weeks of treatment, including the ability to normalize CSF HS levels.",
+   "date_quote": "Dec. 07, 2026",
+   "red_team": "2026-12-07: release re-opened by an independent red-team pass; headline, result quote and date checked. Opened the GlobeNewswire release (WebFetch) and the FMP full text: the headline, the dateline Dec. 07, 2026 and the quote are verbatim, and it reports primary-endpoint results. nct_id was set to null because the release does not print it; readout_dnli_2027-03-31 is the WORLDSymposium 2027 detailed…",
+   "date_history": [
+    {
+     "date": "2026-12-07",
+     "note": "created 2026-12-07 from the company's release of 2026-12-07, which reports this readout"
+    }
+   ],
+   "review": "Denali Therapeutics reported this readout on 2026-12-07: “Denali Therapeutics Announces Positive Topline Results from Pivotal Phase 1/2 Study of Zafinofusp Alfa (DNL126) in Sanfilippo Syndrome Type A (MPS IIIA)” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416243/0/en/denali-therapeutics-announces-positive-topline-results-from-pivotal-phase-1-2-study-of-zafinofusp-alfa-dnl126-in-sanfilippo-syndrome-type-a-mps-iiia.html"
   }
  }
 ];
