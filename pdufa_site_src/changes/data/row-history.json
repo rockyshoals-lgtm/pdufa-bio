@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "ac9622cd03fd22f9079d0b45a60ce55d84a14358",
- "last_time_et": "2026-12-06 18:50 ET",
- "versions": 615,
+ "last_commit": "3af962514f1453d39484c96e9aa4d91836925952",
+ "last_time_et": "2026-12-06 19:34 ET",
+ "versions": 616,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -41529,6 +41529,18 @@
    "name": "Imlifidase - kidney transplant desensitization (BLA)",
    "st_was": "",
    "st_now": "Upcoming"
+  },
+  {
+   "sha": "3af962514f1453d39484c96e9aa4d91836925952",
+   "ts": "2026-12-06 19:34 ET",
+   "id": "conf_aasld_2027-11-12",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "AASLD",
+   "name": "AASLD The Liver Meeting",
+   "st_was": "",
+   "st_now": "Scheduled"
   }
  ]
 }

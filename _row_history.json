@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 615,
-"last_sha": "ac9622cd03fd22f9079d0b45a60ce55d84a14358",
-"last_ts": "2026-12-06 18:50 ET",
+"versions": 616,
+"last_sha": "3af962514f1453d39484c96e9aa4d91836925952",
+"last_ts": "2026-12-06 19:34 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -41514,6 +41514,18 @@
 "name": "Imlifidase - kidney transplant desensitization (BLA)",
 "st_was": "",
 "st_now": "Upcoming"
+},
+{
+"sha": "3af962514f1453d39484c96e9aa4d91836925952",
+"ts": "2026-12-06 19:34 ET",
+"id": "conf_aasld_2027-11-12",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "AASLD",
+"name": "AASLD The Liver Meeting",
+"st_was": "",
+"st_now": "Scheduled"
 }
 ]
 }
