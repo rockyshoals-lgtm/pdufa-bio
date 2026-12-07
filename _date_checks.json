@@ -7217,6 +7217,27 @@
    "source": "https://www.inderes.fi/en/releases/camurus-ab-camurus-interim-report-third-quarter-2026",
    "by": "manual",
    "note": "Camurus Q3 2026 interim report (Nov 5) still gives Dec 18, 2026; CEO said a major amendment could extend it 3 months, none announced as of Dec 6"
+  },
+  "readout_lly_2026-12-07": {
+   "checked": "2026-12-07",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
+  },
+  "readout_dnli_2026-12-07": {
+   "checked": "2026-12-07",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/07/3416243/0/en/denali-therapeutics-announces-positive-topline-results-from-pivotal-phase-1-2-study-of-zafinofusp-alfa-dnl126-in-sanfilippo-syndrome-type-a-mps-iiia.html",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
+  },
+  "readout_eprx_2026-12-07": {
+   "checked": "2026-12-07",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/07/3416141/0/en/eupraxia-pharmaceuticals-achieves-statistical-significance-in-the-primary-endpoint-and-in-multiple-secondary-endpoints-on-interim-analysis-of-its-resolve-2b-trial.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
   }
  }
 }

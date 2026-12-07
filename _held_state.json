@@ -1,8 +1,15 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 93,
+ "consecutive_held_runs": 98,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
+  {
+   "source": "fda_press",
+   "row_id": "pdufa_dyn_2027-01-21",
+   "key": "press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+   "text": "Mon, 23 Nov 2026 'FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9' http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+   "first_seen": "2026-12-07T13:46:17Z"
+  },
   {
    "source": "drug_pages",
    "row_id": "drug:abs-201-headline",
@@ -181,6 +188,7 @@
   "fda_drugs_feed|pdufa_rhhby_2026-11-30_pmn|http://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-treat-adults-primary-membranous-nephropathy",
   "fda_drugs_feed|pdufa_rhhby_2026-12-31_sle|http://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-treat-adults-primary-membranous-nephropathy",
   "fda_press|press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis",
+  "fda_press|press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
   "fmp_press|pdufa_rhhby_2026-12-31_sle|https://www.businesswire.com/news/home/20261204794822/en/FDA-Approves-Genentech%E2%80%99s-Gazyva-for-Systemic-Lupus-Erythematosus-the-Most-Common-Form-of-Lupus/",
   "fmp_press|pdufa_rhhby_2026-12-31_sle|https://www.globenewswire.com/news-release/2026/12/04/3415768/0/en/fda-approves-roche-s-gazyva-gazyvaro-for-systemic-lupus-erythematosus-the-most-common-form-of-lupus.html",
   "sponsor_feed|pdufa_ino_2026-10-30|https://ir.inovio.com/news/news-details/2026/INOVIO-Announces-FDA-Accelerated-Approval-of-VOCERYQ-an-Immunotherapy-to-Reduce-the-Frequency-of-Surgery-in-Adults-with-Recurrent-Respiratory-Papillomatosis-RRP/default.aspx",
