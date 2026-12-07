@@ -653,6 +653,16 @@ jobs:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
         run: python readout_miner.py --source edgar --edgar-days 30 --edgar-docs 200
 
+      # 2026-12-06: each open PDUFA sponsor's cash, investments and single-quarter operating cash flow from its latest
+      # 10-Q/10-K, read from SEC XBRL company facts into _sponsor_cash.json. Advisory: if SEC cannot be read the last
+      # cache stays, every figure dated by its own filing. build_sponsor_cash.py (no flag) writes the pages below.
+      - name: "Sponsor cash from SEC XBRL company facts (advisory)"
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python build_sponsor_cash.py --fetch
+
       # 2026-11-20: 60 readout names read "TP-04 Kore Phase 2 Phase 2 topline" (program + trial + readout joined
       # with the shared phrase written twice), and every page built from the dataset showed it. Drop the second copy
       # of any phrase repeated back to back in a row name, after the writers above and before the first page that
@@ -1330,8 +1340,8 @@ jobs:
       # 2026-12-06: a "Copy as Markdown" note on each open PDUFA event page (drug, goal day or window, status, sourced
       # application type and filed indication, primary source, canonical URL, "Source: pdufa.bio"), from the same
       # records as /calendar/upcoming-pdufa.csv. After every event-page writer. tests/test_copy_markdown.py.
-      - name: "Event pages: Copy as Markdown"
-        run: python inject_copy_markdown.py
+      - name: "Event pages: Copy as Markdown and sponsor cash from SEC filings"
+        run: python inject_copy_markdown.py && python build_sponsor_cash.py
 
       # 2026-11-27: the every-minute news watch (Vercel cron, api/cron/news-watch.mjs) listens for the rows armed in
       # this run's dataset (api/_watch_armed.mjs), and its "Just in" banner loads on the home page and every armed
@@ -1383,7 +1393,7 @@ jobs:
       # each held row and page back as last published; tests/test_upcoming_csv.py and test_copy_markdown.py recompute
       # both. Idempotent.
       - name: "Upcoming-PDUFA CSV and Copy as Markdown again, from the final dataset"
-        run: python build_upcoming_csv.py && python inject_copy_markdown.py
+        run: python build_upcoming_csv.py && python inject_copy_markdown.py && python build_sponsor_cash.py
 
       # 2026-11-27: the FDA label record on each approval page matches its page to the dataset, which later steps
       # (fix_dead_internal_links.py, the held-row quarantine) can still change. Write it once more from the final
@@ -1550,6 +1560,7 @@ jobs:
           git add pdufa_site_src
           git reset -q -- 'pdufa_site_src/*.bak*' 'pdufa_site_src/**/*.bak*' 2>/dev/null || true
           git add runup_study_stats.json pdufa_runup_bifrost_v2.csv runup_study_exclusions.json runup_t120_short.json _sitemap_lastmod.json _decision_published.json _decision_first_recorded.json _crl_first_seen.json _crl_letter_slugs.json _row_history.json
+          git add _sponsor_cash.json 2>/dev/null || true   # 2026-12-06: SEC cash cache, so a day SEC is unreadable still shows the last read
           git add -f _readout_early_leads.json 2>/dev/null || true   # 2026-11-27: early sponsor results releases for future registry windows (leads to verify, never published)
           git add -f runup_study_excluded.csv   # .gitignore has *.csv; this one is the study's audit trail of removed rows
           git add -f pdufa_site_src/crl/data/crl-letters.csv 2>/dev/null || true   # *.csv is ignored; the CRL dataset download

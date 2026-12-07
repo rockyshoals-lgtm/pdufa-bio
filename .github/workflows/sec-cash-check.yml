@@ -1,0 +1,40 @@
+# 2026-12-06: when build_sponsor_cash.py changes, read the open PDUFA sponsors' SEC XBRL company facts and show what the
+# event pages would print, before the change merges. Read-only: it writes nothing back and deploys nothing.
+name: sponsor cash check (SEC XBRL)
+
+on:
+  pull_request:
+    paths:
+      - build_sponsor_cash.py
+      - tests/test_sponsor_cash.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: "Read SEC company facts for each open PDUFA sponsor"
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python build_sponsor_cash.py --fetch
+      - name: "Render the event-page blocks and run the guard"
+        run: python build_sponsor_cash.py && python tests/test_sponsor_cash.py
+      - name: "What the pages would show"
+        run: |
+          python - <<'PY'
+          import glob, io, re
+          for f in sorted(glob.glob("pdufa_site_src/pdufa/*/index.html")):
+              d = io.open(f, encoding="utf-8").read()
+              m = re.search(r"<!--CASH:B-->(.*?)<!--CASH:E-->", d, re.S)
+              if m:
+                  t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", m.group(1))).strip()
+                  print(f.split("/")[-2] + ": " + t + "\n")
+          PY
