@@ -4,7 +4,7 @@
 Self-tests build_sponsor_cash.compute() on small company-facts fixtures: a three-month figure is used as reported; a
 year-to-date figure is turned into a quarter only by subtracting the previous filing's year-to-date figure from the same
 fiscal-year start, and never shown as a quarter itself; an investment figure from another filing or date is not added;
-a later filing's comparative never replaces the original; the quarters figure appears only when the quarter used cash.
+a later filing's comparative never replaces the original; no quarters-of-cash division is ever made.
 Then checks every event page: the block is there exactly when the cache holds a showable record for the open event's
 sponsor, it is what build_sponsor_cash.py renders from that record, and it uses no runway, risk or trading words.
 
@@ -45,7 +45,7 @@ def self_tests():
     # 1. three-month figure reported in the filing: used as is
     r = C.compute(fx(cash=[("2026-03-31", 500, q1, "10-Q", "2026-05-05")],
                      ocf=[("2026-03-31", -50, q1, "10-Q", "2026-05-05", "2026-01-01")]))
-    if not r or r.get("ocf", {}).get("how") != "reported" or r["ocf"]["val"] != -50 or r.get("quarters") != 10.0:
+    if not r or r.get("ocf", {}).get("how") != "reported" or r["ocf"]["val"] != -50:
         bad.append(f"reported quarter: {r}")
     # 2. Q3 tags only nine months: quarter = 9M - 6M, both filings named; investments from the same filing added
     r = C.compute(fx(cash=[("2026-09-30", 300, q3, "10-Q", "2026-11-05"), ("2026-06-30", 380, q2, "10-Q", "2026-08-05")],
@@ -56,12 +56,12 @@ def self_tests():
     o = (r or {}).get("ocf", {})
     if o.get("how") != "derived" or o.get("val") != -80 or o["ytd"]["accn"] != q3 or o["prior"]["accn"] != q2:
         bad.append(f"derived quarter: {o}")
-    if (r or {}).get("sti") != 100 or (r or {}).get("quarters") != 5.0:
-        bad.append(f"cash plus same-filing investments / 80: {r}")
+    if (r or {}).get("sti") != 100:
+        bad.append(f"same-filing investments: {r}")
     # 3. a year-to-date figure with no earlier filing from the same start is never shown as a quarter
     r = C.compute(fx(cash=[("2026-09-30", 300, q3, "10-Q", "2026-11-05")],
                      ocf=[("2026-09-30", -240, q3, "10-Q", "2026-11-05", "2026-01-01")]))
-    if (r or {}).get("ocf") or "quarters" in (r or {}):
+    if (r or {}).get("ocf"):
         bad.append(f"lone year-to-date shown as a quarter: {r}")
     # 4. investments tagged in another filing are not added
     r = C.compute(fx(cash=[("2026-09-30", 300, q3, "10-Q", "2026-11-05")],
@@ -72,11 +72,11 @@ def self_tests():
     r = C.compute(fx(cash=[("2026-09-30", 300, q3, "10-Q", "2026-11-05"), ("2026-09-30", 301, k10, "10-K", "2027-02-20")]))
     if (r or {}).get("filing", {}).get("accn") != q3 or r["cash"] != 300:
         bad.append(f"comparative replaced the original: {r}")
-    # 6. a quarter that generated cash gets no quarters figure
+    # 6. a cash-generating quarter reads as provided, not used
     r = C.compute(fx(cash=[("2026-03-31", 500, q1, "10-Q", "2026-05-05")],
                      ocf=[("2026-03-31", 50, q1, "10-Q", "2026-05-05", "2026-01-01")]))
-    if "quarters" in (r or {"quarters": 1}):
-        bad.append(f"quarters on a cash-generating quarter: {r}")
+    if "Cash provided by operations" not in C.block("Fixture Bio", dict(r, cik="123")):
+        bad.append(f"cash-generating quarter label: {r}")
     # 7. the 10-K quarter is the year less nine months
     r = C.compute(fx(cash=[("2026-12-31", 200, k10, "10-K", "2027-02-20")],
                      ocf=[("2026-12-31", -330, k10, "10-K", "2027-02-20", "2026-01-01"),
@@ -112,10 +112,8 @@ def main():
         n += 1
     for t, rec in C.load_cache().items():
         o = rec.get("ocf") or {}
-        if "quarters" in rec:
-            want_q = round((rec["cash"] + rec.get("sti", 0)) / -o.get("val", 1), 1) if o.get("val", 0) < 0 else None
-            if want_q != rec["quarters"]:
-                bad.append(f"_sponsor_cash.json {t}: quarters {rec['quarters']} is not the arithmetic ({want_q})")
+        if "quarters" in rec or re.search(r"\bquarters\b", C.block("x", rec) if rec.get("cik", "").isdigit() else ""):
+            bad.append(f"_sponsor_cash.json {t}: a quarters-of-cash figure (retired on purpose)")
         if o.get("how") == "derived" and o["ytd"]["val"] - o["prior"]["val"] != o["val"]:
             bad.append(f"_sponsor_cash.json {t}: derived quarter is not year-to-date less prior year-to-date")
     if bad:

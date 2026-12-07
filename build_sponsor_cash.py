@@ -5,14 +5,17 @@ Facts only, read from the SEC's XBRL company facts (data.sec.gov/api/xbrl/compan
 
   * cash and cash equivalents (us-gaap CashAndCashEquivalentsAtCarryingValue) at the period end of the sponsor's latest
     10-Q or 10-K, and short-term investments tagged in the SAME filing at the SAME date (the first of ShortTermInvestments,
-    MarketableSecuritiesCurrent, AvailableForSaleSecuritiesDebtSecuritiesCurrent; never two of them added, since one can
-    contain another);
+    MarketableSecuritiesCurrent and the other current-investment concepts in STI below; never two of them added, since
+    one can contain another);
   * operating cash flow (NetCashProvidedByUsedInOperatingActivities) for the single quarter that ends on that date: as
     reported when the filing tags a three-month figure, otherwise the filing's year-to-date figure minus the previous
     filing's year-to-date figure from the same fiscal-year start (both named and linked). A year-to-date figure is never
     shown as a quarter, and a quarter is never compared with a year-to-date figure;
-  * only when that quarter used cash: cash plus those investments divided by the quarter's cash used, labelled as
-    arithmetic and not a forecast. The formula is on /methodology#sponsor-cash.
+  * the filing's own cash-plus-short-term-investments total (CashCashEquivalentsAndShortTermInvestments) when it tags one.
+
+No quarters-of-cash division: the SEC data showed sponsors tagging investments under many names (uniQure's
+$570 million and Vanda's $79 million under none of the usual ones), so any total we built could leave money out.
+The rules are on /methodology#sponsor-cash.
 
 Every figure carries its form, period end and a link to its filing. Anything that does not fit these rules is left out
 rather than estimated; a sponsor that files no 10-Q/10-K in us-gaap XBRL (most non-US companies) shows no block, and a
@@ -49,7 +52,13 @@ FORMS = ("10-Q", "10-K")
 CASH = "CashAndCashEquivalentsAtCarryingValue"
 STI = [("ShortTermInvestments", "Short-term investments"),
        ("MarketableSecuritiesCurrent", "Marketable securities, current"),
-       ("AvailableForSaleSecuritiesDebtSecuritiesCurrent", "Available-for-sale debt securities, current")]
+       ("AvailableForSaleSecuritiesDebtSecuritiesCurrent", "Available-for-sale debt securities, current"),
+       ("DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent", "Available-for-sale debt securities, current"),
+       ("AvailableForSaleSecuritiesCurrent", "Available-for-sale securities, current"),
+       ("HeldToMaturitySecuritiesCurrent", "Held-to-maturity securities, current"),
+       ("DebtSecuritiesCurrent", "Debt securities, current"),
+       ("OtherShortTermInvestments", "Other short-term investments")]
+TOTAL = "CashCashEquivalentsAndShortTermInvestments"
 OCF = "NetCashProvidedByUsedInOperatingActivities"
 MAX_AGE_DAYS = 200
 QUARTER_DAYS = (80, 100)
@@ -97,6 +106,9 @@ def compute(facts):
         if s and "start" not in s:
             rec["sti"], rec["sti_label"], rec["sti_concept"] = s["val"], label, concept
             break
+    t = _original(_usd(facts, TOTAL), end=end, accn=accn)
+    if t and "start" not in t:
+        rec["total"] = t["val"]
     ocf_rows = [r for r in _usd(facts, OCF) if r.get("start")]
     cur = [r for r in ocf_rows if r["end"] == end and r["accn"] == accn]
     q = next((r for r in cur if QUARTER_DAYS[0] <= (_d(r["end"]) - _d(r["start"])).days <= QUARTER_DAYS[1]), None)
@@ -115,10 +127,6 @@ def compute(facts):
                     rec["ocf"] = {"val": y["val"] - p["val"], "start": p["end"], "end": end, "how": "derived",
                                   "ytd": {"val": y["val"], "start": y["start"], "end": end, **_ref(y)},
                                   "prior": {"val": p["val"], "start": p["start"], "end": p["end"], **_ref(p)}}
-    o = rec.get("ocf")
-    if o and o["val"] < 0:
-        liquid = rec["cash"] + rec.get("sti", 0)
-        rec["quarters"] = round(liquid / -o["val"], 1)
     return rec
 
 
@@ -177,7 +185,7 @@ def fetch():
     for t, r in sorted(out.items()):
         o = r.get("ocf") or {}
         print(f"  {t:6} end {r['end']} {r['filing']['form']} cash {r['cash']:>16,} sti {r.get('sti', 0):>16,} "
-              f"ocf {o.get('val', 0):>16,} {o.get('how', '-'):8} q {r.get('quarters', '-')}")
+              f"total {r.get('total', 0):>16,} ocf {o.get('val', 0):>16,} {o.get('how', '-')}")
     return len(out)
 
 
@@ -218,21 +226,20 @@ def block(company, rec):
     kv = [("Cash and cash equivalents", f"{money(rec['cash'])} at {day(end)}")]
     if "sti" in rec:
         kv.append((rec["sti_label"], f"{money(rec['sti'])} at {day(end)}"))
+    if "total" in rec:
+        kv.append(("Cash, cash equivalents and short-term investments (the filing's total)",
+                   f"{money(rec['total'])} at {day(end)}"))
     o = rec.get("ocf")
     if o:
         verb = "Cash used in operations" if o["val"] < 0 else "Cash provided by operations"
         how = ("as reported" if o["how"] == "reported" else
                f"{flink(cik, o['ytd'])} year to date less {flink(cik, o['prior'])} year to date")
         kv.append((f"{verb}, quarter ended {day(o['end'])}", f"{money(o['val'])} ({how})"))
-    if "quarters" in rec:
-        what = "Cash and those investments" if "sti" in rec else "Cash"
-        kv.append((f"{what} divided by that quarter's cash used",
-                   f'{rec["quarters"]:.1f} quarters. Arithmetic on the figures above, not a forecast '
-                   f'(<a href="/methodology#sponsor-cash">how</a>)'))
     rows = "".join(f'<div class="kv"><span>{esc(k)}</span><b>{v if "<a " in v else esc(v)}</b></div>' for k, v in kv)
     return (f'{B}<p class="sub" style="margin-top:14px"><b>Cash in {esc(company)}&rsquo;s latest SEC filing</b> '
-            f'({flink(cik, rec["filing"])}, period ended {esc(day(end))}). Figures as the company tagged them in its '
-            f'XBRL filing data, read from the SEC.</p><div class="card">{rows}</div>{E}')
+            f'({flink(cik, rec["filing"])}, period ended {esc(day(end))}), as the company tagged it in its XBRL '
+            f'filing data. Investments the filing lists under other names, or as long-term, are not shown; its balance '
+            f'sheet has them all (<a href="/methodology#sponsor-cash">how we read these</a>).</p><div class="card">{rows}</div>{E}')
 
 
 def load_cache():
