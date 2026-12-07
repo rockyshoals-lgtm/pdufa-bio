@@ -148,7 +148,14 @@ def phrase_lede(n_hit, n, forms):
 
 
 def title_desc(term, n, N):
-    title = f"CRLs Containing {term}: {n} of {N} FDA Letters | pdufa.bio"
+    from title_fit import fit   # 2026-12-07: Bing cuts titles at 70; the term is what people search
+    t2 = re.sub(r"\s*\([^)]*\)", "", term)   # "REMS (Risk Evaluation and Mitigation Strategy)" -> "REMS"
+    title = fit([f"CRLs Containing {term}: {n} of {N} FDA Letters | pdufa.bio",
+                 f"CRLs Containing {term}: {n} of {N} FDA Letters",
+                 f"FDA CRLs Containing {term}: {n} of {N}",
+                 f"CRLs Containing {term}: {n} of {N}",
+                 f"CRLs Containing {t2}: {n} of {N} FDA Letters",
+                 f"CRLs Containing {t2}: {n} of {N}"])
     desc = (f"{n} of {N} FDA Complete Response Letters in the FDA's release contain the term {term} in their text, "
             "each listed with its text and PDF.")
     if len(desc) > 158:
@@ -213,7 +220,7 @@ def main():
         if hits[s]:                               # a term no letter contains gets a row, not an empty page
             write_phrase(s, term, forms, hits[s], letters, sl, last_updated)
     n = len(letters)
-    title = f"What FDA Complete Response Letters Say: {len(PHRASES)} Terms in {n} Letters | pdufa.bio"
+    title = f"What FDA Complete Response Letters Say: {len(PHRASES)} Terms, {n} Letters"   # 2026-12-07: <=70
     desc = (f"How many of the {n} released FDA Complete Response Letters contain each of {len(PHRASES)} regulatory "
             "terms, counted from the letters' own text, each letter listed.")
     B = ['<h1>What the FDA\'s <span class="g">CRLs say</span></h1>',

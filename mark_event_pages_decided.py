@@ -183,6 +183,11 @@ def archive_candidates(archive, tk, drug_part, doc0):
     return out
 
 
+def decided_heading(doc):
+    """'<h1>{TK} PDUFA Date: <span class="g">' -> '<h1>{TK} FDA decision: <span class="g">' (idempotent)."""
+    return re.sub(r'(<h1>[^<]{1,40}?) PDUFA Date:( <span class="g">)', r'\1 FDA decision:\2', doc, count=1)
+
+
 def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=True):
     """Rewrite the machine-written PENDING phrasing on an event page whose event has decided.
 
@@ -311,6 +316,40 @@ def announcement_wording(doc, dcd):
         return m.group(1) + _html.escape(new, quote=True) + m.group(3)
     doc = re.sub(r'(<meta name="description" content=")([^"]*)(")', _desc, doc, count=1)
     doc = re.sub(r'(<meta property="og:description" content=")([^"]*)(")', _desc, doc, count=1)
+    return doc
+
+
+def sourced_wording(doc, dcd, acted):
+    """2026-12-07 (quote audit): the reverse of announcement_wording(). A row first held as announcement-only
+    (decision_date_unsourced) got those phrases; when the FDA's own record later dates the action
+    (sync_fda_action_dates: Drugs@FDA, the letter), nothing took them back out, so TEVA IGALMI and CYTK MYQORZO
+    kept "on November 16, 2026: Approved (the sponsor's announcement date; the filing does not state the day the
+    FDA acted)" under a banner giving the FDA's November 13, and CAPR said its letter's date "is not public" beside
+    the November 20 letter. Idempotent: each replacement matches only the announcement form."""
+    P, A = pretty(dcd), pretty(acted)
+    rep = [(f"had its FDA approval announced by the sponsor on {P} (the filing does not state the day the FDA acted)",
+            f"was approved by the FDA on {A}"),
+           (f"drug whose FDA approval the sponsor announced on {P} (FDA action day not stated), for",
+            f"drug, approved by the FDA on {A} for"),
+           (f"whose FDA approval the sponsor announced on {P} (FDA action day not stated), for",
+            f"approved by the FDA on {A} for"),
+           (f"FDA decision <b>Approved (announced {P})</b>", f"FDA decision <b>Approved {A}</b>"),
+           (f"FDA decision</span><b>Approved (announced {P})</b>", f"FDA decision</span><b>Approved {A}</b>"),
+           (f"on {P}: Approved (the sponsor's announcement date; the filing does not state the day the FDA acted).",
+            f"on {A}: Approved."),
+           (f", Approval announced {P}", f", Approved {A}"),
+           (f"FDA decision: Approval announced by the sponsor on {P}. Facts only", f"FDA decision: Approved on {A}. Facts only"),
+           (f"received a Complete Response Letter from the FDA, announced on {P}",
+            f"received a Complete Response Letter from the FDA on {A}"),
+           (f" (announced {P}; the letter's own date is not public): Complete Response Letter.",
+            f" on {A}: Complete Response Letter."),
+           (f"FDA decision <b>Complete Response Letter (announced {P})</b>", f"FDA decision <b>Complete Response Letter {A}</b>"),
+           (f"FDA decision</span><b>Complete Response Letter (announced {P})</b>",
+            f"FDA decision</span><b>Complete Response Letter {A}</b>")]
+    for a, b in rep:
+        doc = doc.replace(a, b)
+        # the same sentences sit in JSON-LD with the apostrophe escaped
+        doc = doc.replace(a.replace("'", "&#x27;"), b.replace("'", "&#x27;"))
     return doc
 
 
@@ -576,7 +615,7 @@ def main():
         # The pending template phrasing must go with the banner, every run (idempotent:
         # each rewrite matches only the pending form). Drug name for the FAQ question comes
         # from the h1's highlighted span, which is what the page itself calls the drug.
-        hm = re.search(r'<h1>[A-Z]{1,6} PDUFA Date: <span class="g">(.+?)</span></h1>', new)
+        hm = re.search(r'<h1>[A-Z]{1,6} (?:PDUFA Date|FDA decision): <span class="g">(.+?)</span></h1>', new)
         page_drug = _html.unescape(hm.group(1)) if hm else str(r.get("name") or "")
         # 2026-09-20: goal_sourced is about the GOAL's provenance only. earliness_allowed now
         # also refuses a row whose ACTION date is an announcement day (TLX), and that row's goal
@@ -603,13 +642,33 @@ def main():
         if brand and word == "Approved" and brand.lower() not in page_drug.lower():
             for pre in (f"{tk} FDA decision: {page_drug},", f'<span class="g">{page_drug}</span></h1>'):
                 new = new.replace(pre, pre.replace(page_drug, f"{brand} ({page_drug})", 1))
+        # 2026-12-07: the heading says what the page now is. A decided page kept the template's
+        # "{TK} PDUFA Date:" h1 under a title and banner that already read as the decision, which a
+        # reader (and a site quoting us) takes as a date still to come. Any ticker label ("IRD / VTRS")
+        # keeps its place; the drug span is untouched, so the brand step and the readers of the
+        # highlighted drug name see the same text.
+        new = decided_heading(new)
         if _d.get("decision_date_unsourced"):
             new = announcement_wording(new, dcd)
+        elif _d.get("fda_action_date") and re.match(r"^\d{4}-\d{2}-\d{2}$", str(_d.get("fda_action_date"))):
+            new = sourced_wording(new, dcd, acted)
         if new != doc:
             io.open(p, "w", encoding="utf-8").write(new)
             changed += 1
             print(f"  /pdufa/{slug}: {word} {dcd}{timing}")
-    print(f"decided banners: {changed} page(s) updated, {skipped} skipped")
+    # The heading rewrite above runs only on pages this run matched. A bare-ticker page bannered on an earlier run
+    # (ROIV, TAK) no longer matches once fix_decided_event_meta has made its title decided, so every page that
+    # carries a banner gets the same heading here.
+    heads = 0
+    for p in glob.glob(os.path.join(SITE, "pdufa", "*", "index.html")):
+        doc = io.open(p, encoding="utf-8", errors="replace").read()
+        if B not in doc:
+            continue
+        new = decided_heading(doc)
+        if new != doc:
+            io.open(p, "w", encoding="utf-8").write(new)
+            heads += 1
+    print(f"decided banners: {changed} page(s) updated, {skipped} skipped; {heads} more heading(s) made decided")
     return 0
 
 

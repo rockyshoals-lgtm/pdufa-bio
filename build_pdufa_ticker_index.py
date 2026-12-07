@@ -198,6 +198,30 @@ def carry_registry(twin, dest):
     return True
 
 
+
+def short_name(s, n):
+    """A drug name that fits n characters without stopping mid-word or leaving a bracket open.
+
+    /pdufa/BBIO's title read "Oral infigratinib - achondroplasia in ch" and its description ended "(PR," because
+    the row name was cut at a fixed length (2026-12-07). Drop a trailing parenthetical first, then anything after
+    " - ", then whole words, so what remains is a name the sponsor actually wrote."""
+    s = re.sub(r"\s+", " ", str(s or "")).strip()
+    if len(s) <= n:
+        return s
+    s2 = re.sub(r"\s*\([^()]*\)\s*$", "", s).strip(" -,;:")
+    if len(s2) <= n:
+        return s2
+    s3 = s2.split(" - ")[0].strip(" -,;:")
+    if len(s3) <= n:
+        return s3
+    # a name in brackets ("Reblozyl (luspatercept)") ends cleaner than a phrase cut between words
+    if ")" in s3[:n]:
+        return s3[:s3[:n].rfind(")") + 1]
+    cut = s3[:n + 1].rsplit(" ", 1)[0].rstrip(" -,;:(")
+    if cut.count("(") > cut.count(")"):
+        cut = cut[:cut.rfind("(")].rstrip(" -,;:")
+    return cut or s3[:n]
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
@@ -389,7 +413,7 @@ def main():
                 lede = (f"{t} has {len(dated)} upcoming FDA decision date"
                         f"{'s' if len(dated) != 1 else ''}; the nearest is "
                         f"{esc(pretty(nearest['d'], nearest.get('dp') or 'day'))} for "
-                        f"{esc(drug0[:60])}.")
+                        f"{esc(short_name(drug0, 60))}.")
                 if nd:
                     lede += (f" {nd} more application{'s are' if nd != 1 else ' is'} under FDA review with no goal "
                              f"date announced.")
@@ -412,10 +436,10 @@ def main():
                 + ("<h2>Withdrawn before a decision</h2>" + wd_html if wd_html else "")
                 + ("<h2>Decided</h2>" + hist if hist else ""))
         page = SHELL.format(
-            title=(f"{t} PDUFA Dates: {esc(drug0[:40])} &amp; History | pdufa.bio" if ups
+            title=(f"{t} PDUFA Dates: {esc(short_name(drug0, 40))} &amp; History | pdufa.bio" if ups
                    else f"{t} FDA Decision History and PDUFA Dates | pdufa.bio"),
             desc=esc((f"{t}'s FDA decision dates: {when(nearest)}"
-                      f" for {drug0[:50]}, plus every past decision with its outcome." if dated else
+                      f" for {short_name(drug0, 50)}, plus every past decision with its outcome." if dated else
                       f"{t}: {len(ups)} application{'s' if len(ups) != 1 else ''} under FDA review with no goal date "
                       f"announced, plus every past decision with its outcome." if ups else
                       f"{t} has no FDA decision date ahead. Every past {t} FDA decision with its outcome"

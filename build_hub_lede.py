@@ -399,7 +399,7 @@ def hub_snippets(rel, rows, counts):
         d += f", and a database of {db} CRLs the FDA has released." if db else "."
         return f"FDA Decisions Archive: {ap} Approvals and {crl} CRLs by Date | pdufa.bio", d
     # homepage: without both counts the sentence is too thin to beat the description already on the page, so keep that
-    title = f"PDUFA Dates {home_years()}: FDA Decision Calendar and CRL Database | pdufa.bio"
+    title = f"PDUFA Dates {home_years()}: FDA Decision Calendar and CRLs | pdufa.bio"   # <= 70: Bing flags longer (Dec 6)
     if not (src and db):
         return title, None
     # 2026-12-04 (Bing 3 months to Dec 2: "pdufa" 3.1K impressions at 0.62% CTR, the homepage 8.5K at 1.04%, both

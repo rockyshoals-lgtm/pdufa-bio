@@ -1224,7 +1224,147 @@
    "page": "/drug/povetacicept",
    "was": "Drug pages listed every pending indication as \"under review\", including indications seen only on clinical-trial readout or conference rows. /drug/povetacicept read \"Indications under review: Generalized myasthenia gravis; IgA nephropathy\", though the FDA application covers IgA nephropathy only; about 585 drug pages carried the same mix-up.",
    "now": "Drug pages now separate the two: an indication on a pending FDA decision date is \"under FDA review\", and one seen only in trials is \"in clinical trials\". /drug/povetacicept reads \"Indication under FDA review: IgA nephropathy. Also in clinical trials for: Generalized myasthenia gravis.\"",
-   "source": "Vertex Pharmaceuticals release, November 25, 2026 (FDA accepts the povetacicept BLA in IgA nephropathy); pdufa.bio data review, December 6, 2026"
+   "source": "Vertex release, November 25, 2026 (the povetacicept BLA in IgA nephropathy, review extended to no later than February 28, 2027); Vertex Q3 2026 release, November 2, 2026 (myasthenia gravis Phase 2 results expected first half of 2027); pdufa.bio data review, December 6, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/ABBV-rinvoq",
+   "was": "RINVOQ (upadacitinib) in nonsegmental vitiligo was described as \"under FDA review\" with \"Date not sourced\", and the calendar listed it as \"Q4 2026 (est.)\", until December 6, 2026.",
+   "now": "The FDA approved RINVOQ for adults and children 12 years and older with nonsegmental vitiligo on November 23, 2026. The page says so and links /fda-decision/ABBV-2026-11-23; the estimated calendar row is removed.",
+   "source": "FDA approval letter, NDA 211675/S-032, November 23, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf); AbbVie release, November 23, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/TEVA-igalmi",
+   "was": "IGALMI's at-home sNDA FAQ and key facts gave November 16, 2026 (Teva's announcement day) and said the FDA's action day was not stated, until December 6, 2026.",
+   "now": "The FDA approved NDA 215390 S-003 on November 13, 2026, one day before its November 14 goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 215390 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215390)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/CYTK-aficamten",
+   "was": "MYQORZO's MAPLE-HCM sNDA FAQ, key facts and description gave November 16, 2026 (Cytokinetics' announcement day) and said the FDA's action day was not on record, until December 6, 2026.",
+   "now": "The FDA approved NDA 219083 S-002 on November 13, 2026, one day before its November 14 goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 219083 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219083)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/CAPR-deramiocel",
+   "was": "The deramiocel FAQ, key facts and description said the Complete Response Letter's own date was not public, until December 6, 2026.",
+   "now": "The FDA's Complete Response Letter on BLA 125842 is dated November 20, 2026; the page states it.",
+   "source": "FDA Complete Response Letter, BLA 125842, November 20, 2026 (https://download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/TLX-tlx101-px",
+   "was": "The Pixclara page's FAQ and key facts gave September 14, 2026 (Telix's announcement day) as the approval day, until December 6, 2026.",
+   "now": "The FDA approved NDA 218592 on September 11, 2026, its goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 218592 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218592)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/BTAI",
+   "was": "The IGALMI at-home sNDA page (BTAI) gave November 16, 2026 (Teva's announcement day) as the approval day and said the FDA's action day was not stated, until December 6, 2026.",
+   "now": "The FDA approved NDA 215390 S-003 on November 13, 2026, one day before its November 14 goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 215390 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215390)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/TLX",
+   "was": "The TLX page gave September 14, 2026 (Telix's announcement day) as Pixclara's approval day and said the FDA's action day was not stated, until December 6, 2026.",
+   "now": "The FDA approved NDA 218592 on September 11, 2026, its goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 218592 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218592)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/fda-decision/INO-2026-10-30",
+   "was": "The VOCERYQ decision page gave INO's -21.9% October 30, 2026 close-to-close move as the stock's reaction to the FDA decision, until December 6, 2026.",
+   "now": "The FDA's press announcement posted at 4:32 PM ET and INOVIO's release at 6:01 PM ET on October 30, both after the 4:00 PM close, so that day's move came before the news. The page says so and no longer calls it the reaction.",
+   "source": "INOVIO press release, PR Newswire, October 30, 2026, 18:01 ET (https://www.prnewswire.com/news-releases/inovio-announces-fda-accelerated-approval-of-voceryq-an-immunotherapy-to-reduce-the-frequency-of-surgery-in-adults-with-recurrent-respiratory-papillomatosis-rrp-302925406.html); FDA press announcement, October 30, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/COGT-bezuclastinib-summit",
+   "was": "The bezuclastinib NonAdvSM page said the GIST (PEAK) application's PDUFA date \"is November 30, 2026\", until December 6, 2026.",
+   "now": "The FDA approved the GIST application, as Ekitna, on November 24, 2026; the page says the November 30 date was the goal and that the GIST application is approved. The NonAdvSM date stays December 30, 2026.",
+   "source": "FDA oncology approval notification, November 24, 2026 (NDA 221283); Cogent 8-K, August 10, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/PRAX-relutrigine",
+   "was": "The relutrigine page's source quote stopped at \"from September 27, 2026\", before the new goal date, until December 6, 2026.",
+   "now": "The quote now runs on to the date it is cited for: the PDUFA target action date moved from September 27, 2026 to December 27, 2026.",
+   "source": "Praxis 8-K, June 29, 2026 (extension); 8-K exhibit 99.1, August 6, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/VTRS-mr-107a-02",
+   "was": "The MR-107A-02 page gave the indication as \"Pain\" and linked a duplicate imsidolimab page under AnaptysBio, until December 6, 2026.",
+   "now": "The indication is moderate-to-severe acute pain, as Viatris states it; the related link goes to Vanda's imsidolimab page.",
+   "source": "Viatris 8-K exhibit 99.1, August 6, 2026 (https://www.sec.gov/Archives/edgar/data/1792044/000179204426000037/exhibit991-2q26earningsrel.htm)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/VTRS-mr-141",
+   "was": "The MR-141 page said the drug \"was approved by the FDA (announced October 16, 2026)\", until December 6, 2026.",
+   "now": "October 16, 2026 is the FDA's own approval day, not only the announcement day; the page says so.",
+   "source": "FDA action day for NDA 217064 S-005, October 16, 2026, as recorded on /fda-decision/VTRS-2026-10-16"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/VNDA-imsidolimab",
+   "was": "The imsidolimab page named no indication, until December 6, 2026.",
+   "now": "The BLA is for generalized pustular psoriasis (GPP); the page and the dataset row now say so.",
+   "source": "Vanda 8-K exhibit 99.1, August 5, 2026 (https://www.sec.gov/Archives/edgar/data/1347178/000162828026053308/vnda8-k852026exhibit991.htm)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/ANAB",
+   "was": "A second imsidolimab page at /pdufa/ANAB repeated Vanda's December 12, 2026 PDUFA date under AnaptysBio, until December 6, 2026.",
+   "now": "Vanda holds the BLA; /pdufa/ANAB now redirects to the Vanda imsidolimab page.",
+   "source": "Vanda 8-K exhibit 99.1, August 5, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/GILD-anito-cel",
+   "was": "The anito-cel page cited Gilead's Arcellx acquisition release, which gave an \"anticipated\" December 23, 2026 PDUFA date, until December 6, 2026.",
+   "now": "The page cites Gilead and Kite's November 4, 2026 release, which says the BLA is under review with a PDUFA target date of December 23, 2026. The date is unchanged.",
+   "source": "Gilead and Kite release, Business Wire, November 4, 2026 (https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/SVRA-molbreevi",
+   "was": "The MOLBREEVI page's search description said the PDUFA target \"is\" November 22, 2026, and its indication ended in \"BLA\", until December 6, 2026.",
+   "now": "The description says the November 22 goal date passed and that Savara said the FDA will not act by it; the indication is autoimmune pulmonary alveolar proteinosis (aPAP).",
+   "source": "Savara release, November 20, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/fda-decision/GILD-2026-06-24",
+   "was": "The June 24, 2026 Trodelvy decision page cited no source and named the drug \"Trodelvy (sacituzumab govitecan-hziy) plus K\", until December 6, 2026.",
+   "now": "The page cites the FDA's approval notice and letters (BLA 761115 S-063, Trodelvy alone; S-064, with pembrolizumab), both June 24, 2026, and names the drug in full.",
+   "source": "FDA approval letters, BLA 761115 S-063 and S-064, June 24, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761115Orig1s064ltr.pdf)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/fda-decision/MRK-2026-06-24",
+   "was": "The June 24, 2026 Trodelvy with Keytruda decision page cited no source and named the drug \"Trodelvy (sacituzumab govitecan-hziy) plus K\", until December 6, 2026.",
+   "now": "The page cites the FDA's approval notice and letters (BLA 761115 S-063 and S-064, June 24, 2026) and names the drug in full.",
+   "source": "FDA approval letter, BLA 761115 S-064, June 24, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761115Orig1s064ltr.pdf)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/developers",
+   "was": "The API's cohort fields (cohort_move_median_pct, p25, p75, cohort_n) came from a July cut of the run-up study; INOVIO's row read -0.9% (n=302) while its decision page gave the current 4.1% (n=137), until December 6, 2026.",
+   "now": "The fields are recomputed from the current study for each row's market-cap tier, every rebuild; for micro-caps the signed median is -1.27% (n=137). The page's 4.1% is the median size of the move, either direction.",
+   "source": "pdufa.bio run-up study (runup_study_stats.json, pdufa_runup_bifrost_v2.csv)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/fda-decision/MRK-2026-06-24",
+   "was": "For part of December 6, 2026, Merck's June 24, 2026 decision page named the drug as Gilead's Trodelvy, alone or with Keytruda, and cited Gilead's Trodelvy letters (BLA 761115 S-063 and S-064).",
+   "now": "The page names Merck's own approval: Keytruda (pembrolizumab) with Trodelvy (sacituzumab govitecan-hziy), and Keytruda Qlex with it, first-line PD-L1-positive (CPS 10 or higher) triple-negative breast cancer, and cites Merck's letters BLA 125514 S-187 and BLA 761467 S-004.",
+   "source": "FDA approval letter, BLA 125514 S-187, June 24, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s187ltr.pdf)"
   }
  ],
  "legacy": [

@@ -5601,10 +5601,18 @@
   "GILD-2026-06-24": {
    "ticker": "GILD",
    "date": "2026-06-24",
-   "asset": "",
+   "asset": "Trodelvy (sacituzumab govitecan-hziy), alone or with Keytruda (pembrolizumab)",
    "claimed": "approval",
-   "status": "unverified",
-   "evidence": null
+   "status": "verified_approved",
+   "evidence": {
+    "kind": "primary",
+    "source_url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-sacituzumab-govitecan-hziy-monotherapy-and-combination-pembrolizumab-first-line",
+    "source_label": "FDA approval notice, June 24, 2026 (BLA 761115 S-063 and S-064)",
+    "quote": "On June 24, 2026, the Food and Drug Administration approved sacituzumab govitecan-hziy",
+    "quote_checked": "2026-12-06",
+    "fda_action_date": "2026-06-24",
+    "announced": null
+   }
   },
   "GRCE-2026-04-23": {
    "ticker": "GRCE",
@@ -6053,10 +6061,18 @@
   "MRK-2026-06-24": {
    "ticker": "MRK",
    "date": "2026-06-24",
-   "asset": "",
+   "asset": "Keytruda (pembrolizumab) with Trodelvy (sacituzumab govitecan-hziy)",
    "claimed": "approval",
-   "status": "unverified",
-   "evidence": null
+   "status": "verified_approved",
+   "evidence": {
+    "kind": "primary",
+    "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s187ltr.pdf",
+    "source_label": "FDA approval letter, BLA 125514 S-187, June 24, 2026 (Keytruda); BLA 761467 S-004 (Keytruda Qlex)",
+    "quote": "This Prior Approval sBLA provides for a new indication for KEYTRUDA, in combination with sacituzumab govitecan-hziy",
+    "quote_checked": "2026-12-06",
+    "fda_action_date": "2026-06-24",
+    "announced": null
+   }
   },
   "NVCR-2026-02-12": {
    "ticker": "NVCR",
@@ -6771,6 +6787,22 @@
     "quote_checked": "2026-11-26",
     "fda_action_date": "2025-02-14",
     "announced": "2025-02-15"
+   }
+  },
+  "ABBV-2026-11-23": {
+   "ticker": "ABBV",
+   "date": "2026-11-23",
+   "asset": "RINVOQ (upadacitinib), nonsegmental vitiligo",
+   "claimed": "approval",
+   "status": "verified_approved",
+   "evidence": {
+    "kind": "primary",
+    "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf",
+    "source_label": "FDA approval letter, NDA 211675/S-032, November 23, 2026",
+    "quote": "approved, effective on the date of this letter, for use as recommended in the enclosed agreed-upon labeling",
+    "quote_checked": "2026-12-06",
+    "fda_action_date": "2026-11-23",
+    "announced": "2026-11-23"
    }
   }
  }

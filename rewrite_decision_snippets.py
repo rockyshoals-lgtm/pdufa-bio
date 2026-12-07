@@ -27,6 +27,7 @@ import json
 import os
 import re
 from announced_day import announced_iso
+import title_fit
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -95,8 +96,11 @@ def page_facts(doc):
           # already-rewritten format: "{drug} Approved {date}... | TK FDA Decision |"
           # 2026-09-26: "Approval Announced" titles were unparseable, so a row whose action date
           # later arrived from Drugs@FDA (TLX Pixclara) kept its "announced" title forever.
-          or re.match(r"^(.+?)\s+(?:FDA Approval Announced|Approved|Approval Announced|CRL|Withdrawn)\b.*\|\s*[A-Z]{1,6} FDA "
-                      r"Decision\s*\|", ttl))
+          or re.match(r"^(.+?)\s+(?:FDA Approval Announced|Approved|Approval Announced|CRL|Withdrawn)\b.*\|\s*[A-Z]{1,6} FDA"
+                      r"(?: Decision)?\s*(?:\||$)", ttl))   # 2026-12-07: a title fitted to 70 may end at "FDA Decision"
+    km = re.search(r"<!--TITLEDRUG:(.*?)-->", doc)
+    if km:
+        return oc, _html.unescape(km.group(1)).strip()
     return oc, (dm.group(1).strip() if dm else "")
 
 
@@ -275,38 +279,67 @@ def main():
             word_t, verb = f"Withdrawn {pretty(dcd, short=True)}", "was withdrawn on"
         # title budget 100 chars (test_meta_lengths.py); the drug name gives way at a
         # word boundary, WITHOUT an ellipsis (". w" reads as a mangled sentence stop)
-        if drug == "the application under review":
-            title = f"{tk} FDA Decision: {word_t} | pdufa.bio"
-        else:
-            suffix = f" {word_t} | {tk} FDA Decision | pdufa.bio"
-            room = 100 - len(suffix)
-            dshort = drug
-            if len(dshort) > room:
-                dshort = dshort[:room].rsplit(" ", 1)[0].rstrip(" ,(-/")
-                while dshort.count("(") > dshort.count(")"):   # never "(vusolimogene"
-                    dshort = dshort[:dshort.rindex("(")].rstrip(" ,(-/")
-                # 2026-10-16: "Degevma (denosumab-adet), biosimilar to and Approved Sep 25" -- a cut must not
-                # leave a dangling connector or a trailing clause; fall back to the name before the comma.
-                while dshort.count("[") > dshort.count("]"):     # nor "GAMMAGARD LIQUID ERC [Immune Globulin In"
-                    dshort = dshort[:dshort.rindex("[")].rstrip(" ,(-/")
-                while re.search(r"\s(?:and|or|to|of|with|for|the|in|plus|a)$", dshort, re.I):
-                    dshort = dshort.rsplit(" ", 1)[0].rstrip(" ,(-/")
-                if "," in dshort and len(dshort) < len(drug):
-                    dshort = dshort.split(",", 1)[0].strip()
-            title = f"{dshort}{suffix}"
-
+        # dshort stays the 100-character cut: the description's last fallback below still uses it.
         _seo = seo.get((tk, dcd)) or {}
+        suffix = f" {word_t} | {tk} FDA Decision | pdufa.bio"
+        room = 100 - len(suffix)
+        dshort = drug
+        if drug != "the application under review" and len(dshort) > room:
+            dshort = dshort[:room].rsplit(" ", 1)[0].rstrip(" ,(-/")
+            while dshort.count("(") > dshort.count(")"):   # never "(vusolimogene"
+                dshort = dshort[:dshort.rindex("(")].rstrip(" ,(-/")
+            # 2026-10-16: "Degevma (denosumab-adet), biosimilar to and Approved Sep 25" -- a cut must not
+            # leave a dangling connector or a trailing clause; fall back to the name before the comma.
+            while dshort.count("[") > dshort.count("]"):     # nor "GAMMAGARD LIQUID ERC [Immune Globulin In"
+                dshort = dshort[:dshort.rindex("[")].rstrip(" ,(-/")
+            while re.search(r"\s(?:and|or|to|of|with|for|the|in|plus|a)$", dshort, re.I):
+                dshort = dshort.rsplit(" ", 1)[0].rstrip(" ,(-/")
+            if "," in dshort and len(dshort) < len(drug):
+                dshort = dshort.split(",", 1)[0].strip()
+        # 2026-12-07 (audit thread): Bing cuts a title past 70 characters, and 202 decision titles ran past it. The
+        # forms below are tried richest first and the first within 70 wins. What gives way, in order: the
+        # " | pdufa.bio" brand, then the early/late margin (the page states it), then the parenthetical generic name
+        # (the brand stays; the generic is in the h1), then the indication. The drug name is never cut mid-word, the
+        # outcome and its date always stay, and every form ends "| TK FDA Decision" or "| TK FDA", which build_drug_pages.py
+        # and page_facts() read the drug name back from.
+        # The name the 100-character title carried before 2026-12-07. build_drug_pages.py keys drug pages on the name
+        # it reads back from this page, so a fitted title must not rename them ("ZORYVE Cream 0.3%" opened a second
+        # /drug/zoryve-cream). It is kept in a comment beside the title and read before the title.
+        key_name = dshort
         if _seo.get("title_indication") and drug != "the application under review":
-            t2 = f"{dshort} {word_t} for {_seo['title_indication']} | {tk} FDA Decision | pdufa.bio"
-            # 2026-10-16: "Enspryng (satralizumab) Approval Announced Oct 15, 2026 for Thyroid Eye Disease" is
-            # 105 characters, so the indication (the query: "enspryng fda approval thyroid eye disease") was
-            # silently dropped. The brand without its parenthetical INN keeps the indication; the INN stays in h1.
-            bare = re.sub(r"\s*\([^)]*\)", "", dshort).strip()
-            t3 = f"{bare} {word_t} for {_seo['title_indication']} | {tk} FDA Decision | pdufa.bio"
-            if len(t2) <= 100:
-                title = t2
-            elif bare and bare != dshort and len(t3) <= 100:
-                title = t3
+            _b = re.sub(r"\s*\([^)]*\)", "", dshort).strip()
+            if len(f"{dshort} {word_t} for {_seo['title_indication']} | {tk} FDA Decision | pdufa.bio") > 100 and \
+                    _b and _b != dshort and len(f"{_b} {word_t} for {_seo['title_indication']} | {tk} FDA Decision | pdufa.bio") <= 100:
+                key_name = _b
+        word_s = re.sub(r",\s*(?:\d+ Days? (?:Early|Late)|On Goal Date)$", "", word_t)
+        if drug == "the application under review":
+            title = title_fit.fit([f"{tk} FDA Decision: {w}{b}" for w in dict.fromkeys((word_t, word_s))
+                                   for b in (" | pdufa.bio", "")])
+        else:
+            def _unparen(x):
+                return re.sub(r"\s*\([^)]*\)", "", x).strip().rstrip(" ,;:-\u2013\u00b1+/").strip()
+            _names = [drug, dshort, _unparen(drug)]
+            # the approved product before a combination partner or a label note: "Tukysa (tucatinib) + trastuzumab +
+            # pertuzumab" -> "Tukysa (tucatinib)"; "Repatha (evolocumab) - cardiovascular risk" -> "Repatha (evolocumab)"
+            _head = re.split(r",\s|\s+(?:-|\u2013|\+|\u00b1|plus|with|in combination with)\s+", drug, maxsplit=1)[0].strip()
+            if _head and _head != drug:
+                _names += [_head, _unparen(_head)]
+            # a strength or "USP" is the last word of a generic's name, not part of the drug: "Sodium oxybate oral
+            # solution 500 mg/mL" -> "Sodium oxybate oral solution" (the page's fact line keeps the strength)
+            _names += [re.sub(r"(?:\s+(?:USP|\d[\d.,]*\s*(?:%|mg|mcg|g|mL|units?)(?:/\s*[\d.]*\s*m?L)?))+$", "", n).strip()
+                       for n in list(_names)]
+            _br0 = (_unparen(_br[0]).lower() if _br else "")
+            _names = [n for n in dict.fromkeys(_names)
+                      if n and n.count("(") == n.count(")") and (not _br0 or _br0 in n.lower())
+                      and not re.search(r"\s(?:and|or|to|of|with|for|the|in|plus|a)$", n, re.I)]
+            _inds = ([f" for {_seo['title_indication']}"] if _seo.get("title_indication") else []) + [""]
+            # " | TK FDA" (no "Decision") is the last thing to go before the indication: "Pixclara Approved Sep 11,
+            # 2026 for Glioma PET Imaging | TLX FDA" keeps the disease people search for.
+            _forms = [f"{n} {w}{ind} | {tk} {tail}"
+                      for ind in _inds for grp in (("FDA Decision | pdufa.bio", "FDA Decision"), ("FDA",))
+                      for n in _names for w in dict.fromkeys((word_t, word_s)) for tail in grp]
+            _forms = [f for f in _forms if len(f) <= 100]
+            title = title_fit.fit(_forms) if _forms else f"{dshort}{suffix}"
         if (tk, dcd) in fda_dates:
             fd = fda_dates[(tk, dcd)]
             fdelta = (dt.date.fromisoformat(fd) - dt.date.fromisoformat(goal)).days if goal else None
@@ -377,8 +410,11 @@ def main():
             desc = hedge_unsourced(desc, tk, dcd)
         # 2026-11-26 (CRL red team): 176 pages carried content="...date."""> since 09-02; the old patterns stopped at
         # the first quote and kept the stray ones. ("+) takes every quote, and a single one is written back.
+        new = re.sub(r"<!--TITLEDRUG:.*?-->", "", doc)
+        _kc = ("" if drug == "the application under review"
+               else f"<!--TITLEDRUG:{_html.escape(key_name).replace('--', '&#45;&#45;')}-->")
         new = re.sub(r"<title[^>]*>.*?</title>",
-                     f"<title>{_html.escape(title)}</title>", doc, count=1, flags=re.S)
+                     lambda mm: f"<title>{_html.escape(title)}</title>{_kc}", new, count=1, flags=re.S)
         new = re.sub(r'(<meta name="description" content=")[^"]*("+)',
                      lambda mm: mm.group(1) + _html.escape(desc, quote=True) + "\"",
                      new, count=1)

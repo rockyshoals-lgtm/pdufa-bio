@@ -149,7 +149,7 @@ def main():
     appr_all = sum(1 for r in rows if r.get("outcome") == "APPROVAL")
 
     html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="index,follow,max-image-preview:large">
-<title>PDUFA Run-up by Year (2020-2026): {len(rows):,} FDA Decisions With Real Price Data | pdufa.bio</title>
+<title>PDUFA Run-up by Year (2020-2026): {len(rows):,} FDA Decisions, Real Prices</title>
 <meta name="description" content="How biotech stocks actually behave into and out of an FDA decision, by year: {len(rows):,} PDUFA events from {dmin} to {dmax} with real daily closes. Median run-up, decision-day move, T+5 move and approval rate per year, plus decision-day move by market-cap tier. Free, sourced, no login.">
 <link rel="canonical" href="https://www.pdufa.bio/runup-by-year"><meta name="theme-color" content="#060b14">
 <meta property="og:type" content="article"><meta property="og:title" content="PDUFA run-up by year: {len(rows):,} FDA decisions with real price data"><meta property="og:url" content="https://www.pdufa.bio/runup-by-year">

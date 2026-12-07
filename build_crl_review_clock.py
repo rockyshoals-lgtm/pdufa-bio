@@ -208,7 +208,7 @@ def main():
         print("crl review clock: no receipt-to-letter or response letters read; nothing written")
         return 1
     n, med, q1, q3, lo, hi = f["s_first"]
-    title = f"Days From Receipt to a CRL, as {f['n']} FDA Letters Print the Dates | pdufa.bio"
+    title = f"Days From Receipt to a CRL in {f['n']} FDA Letters' Own Dates | pdufa.bio"   # 2026-12-07: <=70
     desc = (f"Days from the received date {n} released FDA CRLs print to each letter's date (median {g(med)}), and "
             f"from a resubmission to the next CRL. Not FDA review time.")
     B = ['<h1>Days from receipt to a CRL, <span class="g">by the letters\' own dates</span></h1>',
