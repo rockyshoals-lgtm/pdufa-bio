@@ -210,7 +210,12 @@ def main():
             n_t += 1
         dm = re.search(r'<meta name="description" content="([^"]*)"', doc)
         cur = html.unescape(dm.group(1)) if dm else ""
-        if dm and (STALE.search(cur) or (code_led and title_drug.split(" (")[0] in cur)):
+        # 2026-12-07 (quote audit): a row first held as announcement-only keeps "the FDA's action day is not yet on
+        # record" / "a Complete Response Letter ..., announced on" after sync_fda_action_dates writes the FDA's own day
+        # (TEVA IGALMI and CYTK MYQORZO: Drugs@FDA Nov 13, release Nov 16; CAPR: letter dated Nov 20). Restate it.
+        announced_stale = bool(rd.get("fda_action_date")) and not unsrc and bool(
+            re.search(r"action day is not yet on record|from the FDA, announced on", cur))
+        if dm and (STALE.search(cur) or announced_stale or (code_led and title_drug.split(" (")[0] in cur)):
             nd = describe(row, drug, word, dcd) if row else (
                 f"{drug}: {word} on {pretty(dcd)}. The decision record and its source are linked from this page.")
             esc = html.escape(nd, quote=True)
