@@ -14,7 +14,8 @@ the page named in evidence_source_url (or the row's own source_url when none is 
 
 Harmony, Jazz and Verastem file new formulations or packs of approved drugs. None of the three
 sources states the indication the NDA seeks, so each label says what the sponsor does say and that the
-indication is not stated (red team, 2026-12-06).
+indication is not stated (red team, 2026-12-06). Labels avoid the word "approved", which the
+calendar reads as a decided row.
 
     python apply_1206b_gate_evidence.py
 """
@@ -56,10 +57,10 @@ E = {
     filed_indication="Gastro-resistant pitolisant tablet designed for patients with narcolepsy (indication sought not stated)",
     indication_quote="Designed with enteric coating meant to reduce the potential for GI side effects in patients with narcolepsy"),
  "pdufa_jazz_2027-04-16": dict(
-    filed_indication="Oral cannabidiol capsule for potential use in existing approved Epidiolex formulations (indication not stated)",
+    filed_indication="Oral cannabidiol capsule for potential use in existing Epidiolex formulations (indication not stated)",
     indication_quote="cannabidiol oral capsule formulation for potential use in existing approved Epidiolex/Epidyolex formulations"),
  "pdufa_vstm_2027-02-07": dict(
-    filed_indication="New blister pack of the approved co-pack (approved for KRAS-mutated recurrent LGSOC); NDA indication not stated",
+    filed_indication="New blister pack of the AVMAPKI FAKZYNJA co-pack, marketed for KRAS-mutated recurrent LGSOC; NDA indication not stated",
     indication_quote="Commercially Launched in the U.S. for KRAS - mutated Recurrent LGSOC"),
 }
 

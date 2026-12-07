@@ -13586,7 +13586,7 @@ export default [
    "app_type": "NDA",
    "app_type_quote": "FDA decision on NDA for AVMAPKI FAKZYNJA CO - PACK Blister Pack by February 7, 2027",
    "verified_at": "2026-12-06",
-   "filed_indication": "New blister pack of the approved co-pack (approved for KRAS-mutated recurrent LGSOC); NDA indication not stated",
+   "filed_indication": "New blister pack of the AVMAPKI FAKZYNJA co-pack, marketed for KRAS-mutated recurrent LGSOC; NDA indication not stated",
    "indication_quote": "Commercially Launched in the U.S. for KRAS - mutated Recurrent LGSOC"
   }
  },
@@ -15020,7 +15020,7 @@ export default [
    "app_type": "NDA",
    "app_type_quote": "The PDUFA target action date for our New Drug Application (NDA) for the oral cannabidiol capsule formulation is April 16, 2027",
    "verified_at": "2026-12-06",
-   "filed_indication": "Oral cannabidiol capsule for potential use in existing approved Epidiolex formulations (indication not stated)",
+   "filed_indication": "Oral cannabidiol capsule for potential use in existing Epidiolex formulations (indication not stated)",
    "indication_quote": "cannabidiol oral capsule formulation for potential use in existing approved Epidiolex/Epidyolex formulations"
   }
  },
