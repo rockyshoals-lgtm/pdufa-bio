@@ -100,8 +100,17 @@ def test_abstract_dates_page():
     hub = io.open(os.path.join(SITE, "conferences", "index.html"), encoding="utf-8", errors="replace").read()
     if 'href="/conferences/abstract-dates"' not in hub:
         bad.append("/conferences does not link /conferences/abstract-dates")
+    # a code's page shows its next edition (build_conference_pages.py); once the edition with key dates has ended and
+    # a later one without them is up (ESMO Asia, 2026-12-07), the page has no abstract dates to link to
+    today = eastern_today().isoformat()
+    nxt = {}
+    for c in sorted(confs, key=lambda c: c["start"]):
+        if c["end"] >= today and c["code"] not in nxt:
+            nxt[c["code"]] = c
     for code, c in by_code.items():
         p = os.path.join(SITE, "conference", AD.slug(code), "index.html")
+        if nxt.get(code, c) is not c:
+            continue
         if c.get("key_dates_source") and os.path.exists(p) and \
                 'href="/conferences/abstract-dates"' not in io.open(p, encoding="utf-8", errors="replace").read():
             bad.append(f"/conference/{AD.slug(code)} does not link /conferences/abstract-dates")
