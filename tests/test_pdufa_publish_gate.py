@@ -63,6 +63,7 @@ SPONSOR_HOSTS = {
     "RHHBY": ("gene.com", "roche.com"),
     "HNSBF": ("hansabiopharma.com",),
     "CAMRF": ("camurus.com",),
+    "NVO": ("novonordisk.com",),
 }
 
 SUPP = re.compile(r"\bs(?:nda|bla)s?\b|\bsupplemental\s+(?:nda|bla|new drug application|biologics? license application)", re.I)

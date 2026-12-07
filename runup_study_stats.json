@@ -1,34 +1,34 @@
 {
- "n_events": 1150,
+ "n_events": 1151,
  "date_min": "2020-01-08",
  "date_max": "2026-11-24",
- "n_approval": 995,
+ "n_approval": 996,
  "n_crl": 155,
  "approval_rate": 86.5,
- "t120_coverage_n": 1116,
+ "t120_coverage_n": 1117,
  "t120_coverage_pct": 97.0,
- "T-120_T-1_median_pct": 4.22,
- "T-120_T-1_mean_pct": 9.63,
- "T-120_T-7_median_pct": 4.38,
- "T-120_T-7_mean_pct": 9.49,
- "T-120_T-3_median_pct": 4.73,
- "T-120_T-3_mean_pct": 10.03,
- "T-120_peak_median_pct": 17.09,
- "T-120_peak_mean_pct": 28.67,
- "runup_30d_median": 0.81,
- "runup_21d_median": 0.42,
+ "T-120_T-1_median_pct": 4.28,
+ "T-120_T-1_mean_pct": 9.65,
+ "T-120_T-7_median_pct": 4.41,
+ "T-120_T-7_mean_pct": 9.52,
+ "T-120_T-3_median_pct": 4.76,
+ "T-120_T-3_mean_pct": 10.06,
+ "T-120_peak_median_pct": 17.1,
+ "T-120_peak_mean_pct": 28.68,
+ "runup_30d_median": 0.82,
+ "runup_21d_median": 0.41,
  "runup_14d_median": 0.2,
  "runup_7d_median": 0.0,
  "runup_5d_median": 0.0,
  "runup_3d_median": 0.0,
  "post_1d_median": -0.04,
- "post_1d_median_approval": 0.1,
+ "post_1d_median_approval": 0.11,
  "post_1d_median_crl": -2.17,
- "post_2d_median": 0.1,
- "post_2d_median_approval": 0.46,
+ "post_2d_median": 0.11,
+ "post_2d_median_approval": 0.47,
  "post_2d_median_crl": -5.95,
  "post_5d_median": -0.01,
- "post_5d_median_approval": 0.41,
+ "post_5d_median_approval": 0.42,
  "post_5d_median_crl": -6.28,
  "cohort_abs_move": {
   "Nano (<$50M)": {
@@ -48,8 +48,8 @@
    "n": 163
   },
   "Large (>$10B)": {
-   "median_abs_pct": 0.9878,
-   "n": 666
+   "median_abs_pct": 0.9877,
+   "n": 667
   }
  },
  "by_year": {
@@ -108,13 +108,13 @@
    "approval_rate": 88.9
   },
   "2026": {
-   "n": 172,
-   "t120_median_pct": 12.81,
-   "t120_peak_median_pct": 25.88,
-   "t120_n": 172,
-   "runup_30d_median": 2.94,
-   "post_1d_median": -0.12,
-   "approval_rate": 90.7
+   "n": 173,
+   "t120_median_pct": 12.95,
+   "t120_peak_median_pct": 25.91,
+   "t120_n": 173,
+   "runup_30d_median": 3.04,
+   "post_1d_median": -0.1,
+   "approval_rate": 90.8
   }
  }
 }

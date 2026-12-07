@@ -1,12 +1,4 @@
 {
  "_about": "Open PDUFA rows the publish gate (tests/test_pdufa_publish_gate.py) excuses for now. Each ack lists the missing fields, why, and an until day no more than 30 days out. Remove an ack as soon as the row is sourced.",
- "acks": {
-  "pdufa_nvo_2026-12-31": {"missing": ["app_type", "app_type_quote", "filed_indication", "indication_quote", "verified_at"], "reason": "Novo's Q3 2026 report (6-K) names the China NDA for CagriSema and the planned US launch, but no sentence we read names the US application or its filed indication. Needs Novo's US filing release.", "until": "2027-01-05"},
-  "pdufa_nvo_mim8_2026-09-30": {"missing": ["filed_indication", "indication_quote"], "reason": "Novo's Q3 2026 report (6-K) confirms the US BLA for denecimig is under review; the only indication sentence is the EU CHMP opinion (haemophilia A), not the US filing.", "until": "2027-01-05"},
-  "pdufa_vstm_2027-02-07": {"missing": ["filed_indication", "indication_quote"], "reason": "Verastem's Nov 2026 deck names the NDA for the AVMAPKI FAKZYNJA CO-PACK blister pack, a new presentation; no sentence states the indication the NDA covers.", "until": "2027-01-05"},
-  "pdufa_bmrn_2027-02-28": {"missing": ["app_type", "app_type_quote"], "reason": "BioMarin's Q3 2026 release calls it an 'application for full approval of VOXZOGO in children with achondroplasia' without naming the application type.", "until": "2027-01-05"},
-  "pdufa_hrmy_2027-04-01": {"missing": ["filed_indication", "indication_quote"], "reason": "Harmony's Q2 2026 release names the Pitolisant GR NDA (a new formulation) but no sentence states the indication it seeks.", "until": "2027-01-05"},
-  "pdufa_jazz_2027-04-16": {"missing": ["filed_indication", "indication_quote"], "reason": "Jazz's Q3 2026 release names \"its NDA for a cannabidiol oral capsule formulation for potential use in existing approved Epidiolex/Epidyolex formulations\" and lists no indications, so there is no filed-indication sentence to quote.", "until": "2027-01-05"},
-  "pdufa_camrf_2026-12-18": {"missing": ["app_type", "app_type_quote", "filed_indication", "indication_quote", "verified_at"], "reason": "Added Dec 6 from Camurus's July 17, 2026 release; the release page returned no readable text to the build server, so the NDA and acromegaly quotes are not verified yet.", "until": "2027-01-05"}
- }
+ "acks": {}
 }
