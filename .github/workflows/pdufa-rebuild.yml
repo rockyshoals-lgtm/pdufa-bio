@@ -1339,6 +1339,12 @@ jobs:
       - name: "Every-minute news watch: what to listen for, and the Just in banner"
         run: python build_watch_armed.py && python inject_live_banner.py
 
+      # 2026-12-06 (SEO): a link to a URL vercel.json redirects (/ticker/SLS -> /sls, /ticker/VKTX -> /vktx, a
+      # retired /drug alias) goes straight to the page that serves, and a redirect never points at another redirect.
+      # After the last link writer, before the sitemap. tests/test_no_links_through_redirects.py.
+      - name: "Internal links skip redirects (one hop at most)"
+        run: python unredirect_internal_links.py
+
       - name: Regenerate sitemap after normalisers (picks up newly indexable pages)
         run: python build_sitemap.py
 

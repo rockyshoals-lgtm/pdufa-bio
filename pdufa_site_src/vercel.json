@@ -1820,7 +1820,7 @@
   },
   {
    "source": "/company/sellas-life",
-   "destination": "/ticker/SLS",
+   "destination": "/sls",
    "permanent": true
   },
   {
@@ -2045,7 +2045,7 @@
   },
   {
    "source": "/company/viking",
-   "destination": "/ticker/VKTX",
+   "destination": "/vktx",
    "permanent": true
   },
   {
