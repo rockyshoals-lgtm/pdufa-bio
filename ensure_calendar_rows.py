@@ -168,6 +168,41 @@ def main():
         added += 1
         print(f"  added {t} {r['d']} -> {os.path.relpath(page, SITE)}  ({internal_url(r)})")
 
+    # 2026-12-07: /calendar itself lists every month that holds an open goal date, but rows reached it only by hand,
+    # so Hansa (Dec 19), Camurus (Dec 18) and Viatris (Dec 27) sat on /calendar/2026/december and not on /calendar.
+    # Add a dated PDUFA to /calendar when the page already lists that month; a month the page does not show (2027
+    # has its own list) is left alone.
+    main_page = os.path.join(SITE, "calendar", "index.html")
+    main_added = 0
+    if os.path.exists(main_page):
+        doc = open(main_page, encoding="utf-8", errors="replace").read()
+        orig = doc
+        today = dt.date.today().isoformat()
+        row_re = (r'<a class="row"[^>]*>\s*<div class="t">[A-Z./ ]+\s*(?:&middot;|·)\s*(\d{4}-\d{2}-\d{2})')
+        for r in pdufas:
+            t = (r.get("t") or "").upper()
+            # a shared row reads "ANAB / VNDA &middot; 2026-12-12": the ticker may stand anywhere before the date
+            if r["d"] < today or re.search(r'<div class="t">[A-Z./ ]*\b' + re.escape(t) + r'\b[A-Z./ ]*?'
+                                            r'(?:&middot;|·)\s*' + re.escape(r["d"]), doc):
+                continue
+            same = [m for m in re.finditer(row_re, doc) if m.group(1)[:7] == r["d"][:7]]
+            if not same:
+                continue
+            later = [m for m in same if m.group(1) > r["d"]]
+            if later:
+                at = later[0].start()
+            else:
+                end = re.compile(r'<a class="row".*?</a>', re.S).match(doc, same[-1].start())
+                if not end:
+                    continue
+                at = end.end()
+            doc = doc[:at] + row_html(r) + doc[at:]
+            main_added += 1
+            print(f"  added {t} {r['d']} -> calendar/index.html  ({internal_url(r)})")
+        if doc != orig and not a.dry_run:
+            open(main_page, "w", encoding="utf-8").write(doc)
+    added += main_added
+
     print(f"\n{added} calendar row(s) added, {repointed} repointed on-site"
           + (" [dry run]" if a.dry_run else "")
           + f"; {len(pdufas)} dated PDUFAs checked")
