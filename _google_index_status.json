@@ -6803,6 +6803,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/cam2029": {
+"checked": "2026-12-06",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/drug/camizestrant": {
 "checked": "2026-11-29",
 "crawled": null,
@@ -8233,6 +8239,12 @@
 },
 "/drug/imfinzi": {
 "checked": "2026-11-29",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/imlifidase": {
+"checked": "2026-12-06",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -12831,6 +12843,12 @@
 "checked": "2026-12-05",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/earnings/HNSBF": {
+"checked": "2026-12-06",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/earnings/HOWL": {
@@ -17495,6 +17513,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/pdufa/CAMRF-cam2029-acromegaly": {
+"checked": "2026-12-06",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/pdufa/CAPR": {
 "checked": "2026-11-29",
 "crawled": "2026-08-03",
@@ -17635,6 +17659,12 @@
 },
 "/pdufa/GSK-neladalkib": {
 "checked": "2026-11-29",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/pdufa/HNSBF-imlifidase": {
+"checked": "2026-12-06",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"

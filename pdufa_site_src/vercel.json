@@ -2954,6 +2954,16 @@
    "permanent": true
   },
   {
+   "source": "/pdufa/CAMRF",
+   "destination": "/pdufa/CAMRF-cam2029-acromegaly",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/HNSBF",
+   "destination": "/pdufa/HNSBF-imlifidase",
+   "permanent": true
+  },
+  {
    "source": "/drug/aceclidine-ophthalmic-solution",
    "destination": "/drug/vizz",
    "permanent": true
@@ -4486,16 +4496,6 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/CAMRF",
-   "destination": "/pdufa/CAMRF-cam2029-acromegaly",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/HNSBF",
-   "destination": "/pdufa/HNSBF-imlifidase",
    "permanent": true
   }
  ],
