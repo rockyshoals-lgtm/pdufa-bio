@@ -165,7 +165,10 @@ def main():
         t = html.unescape(re.search(r"<title>(.*?)</title>", doc, re.S).group(1))
         y, mon, dd = x.split("/")[2:]
         when = f"{mon.capitalize()} {dd}, {y}"
-        if not t.startswith("FDA Complete Response Letter") or when not in t or len(t) > 100:
+        # 2026-12-07: Bing cuts titles at 70, so a busy day reads "FDA CRLs Dec. 11, 2024: ..." (AP month)
+        from title_fit import short_date, TITLE_LIMIT
+        if not t.startswith(("FDA Complete Response Letter", "FDA CRL")) \
+                or (when not in t and short_date(when) not in t) or len(t) > TITLE_LIMIT:
             bad.append(f"{x}: title {t!r}")
         for blob in re.findall(r'<script type="application/ld\+json">(.*?)</script>', doc, re.S):
             json.loads(blob)

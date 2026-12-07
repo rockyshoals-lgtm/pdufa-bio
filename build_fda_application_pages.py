@@ -46,6 +46,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import fda_applications_lib as L  # noqa: E402
 from site_dates import eastern_today as _eastern_today  # noqa: E402
+import title_fit  # noqa: E402  (2026-12-07: titles fit Bing's 70 characters)
 
 SITE = os.path.join(HERE, "pdufa_site_src")
 OUT = os.path.join(SITE, "fda-application")
@@ -280,9 +281,11 @@ def page_for(e, rows, as_of, today):
     ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>'
                  for x in (ld_ent, ld_bc))
 
-    title = f"{brand} ({ing}) {appl}: applicant, code name, owner | pdufa.bio"
-    if len(title) > 95:
-        title = f"{brand} {appl}: applicant, code name, owner | pdufa.bio"
+    # 2026-12-07: Bing cuts a title at 70. The brand, ingredient and application number outlast the list of what the
+    # page holds, which outlasts " | pdufa.bio".
+    _what = ": applicant, code name, owner"
+    title = title_fit.fit([f"{brand} ({ing}) {appl}{_what} | pdufa.bio", f"{brand} ({ing}) {appl}{_what}",
+                           f"{brand} ({ing}) {appl}", f"{brand} {appl}{_what}", f"{brand} {appl}"])
     desc = f"{brand} ({ing}), FDA {appl}."
     for extra in ((f" Code name {codes[0]}." if codes else ""),
                   (f" Owner today: {own['company']} ({own['ticker']})." if own else ""),

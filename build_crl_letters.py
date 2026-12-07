@@ -284,26 +284,54 @@ def ticker_of(dec):
 
 def title_desc(L, later=None, tk=""):
     """Title: the company (openFDA's field, when it reads as a name), the application and, for an NDA the Orange Book
-    lists as approved after the letter, that trade name; shorter forms when the whole will not fit in 100 characters.
+    lists as approved after the letter, that trade name; shorter forms when the whole will not fit in title_fit.TITLE_LIMIT (70) characters.
     Every part is a fact the page itself shows."""
+    from title_fit import fit, short_company, short_date, clip_words, TITLE_LIMIT
     a, d = apps_short(L), pretty(L["date"])
     nm = name_of(L)
     later = later[0] if later else ""
     resc = " (rescinded)" if L["rescinded"] else ""
     tail = resc + " | pdufa.bio"
+    # 2026-12-07 (SEO thread: Bing cuts titles at 70): company first ("Revance Therapeutics CRL"), its legal-form
+    # words dropped; then the ticker, the application, the later trade name and the date, shed in that order of
+    # least use when the whole will not fit. The page's h1 and facts carry the full company name.
+    co = short_company(nm) if nm else ""
+    app = "" if a.startswith("an application") else a
+    sd = short_date(d)
+
+    def form(tkp, keep_app, lat, D, fda=True, brand=True):
+        head = (f"{co}{tkp} FDA CRL" if fda else f"{co}{tkp} CRL") if co else "FDA CRL"
+        a_ = app if keep_app else ""
+        l_ = f" (later {lat})" if lat else ""
+        mid = f", {a_}{l_}" if a_ else l_
+        return f"{head}{mid}, {D}" + (tail if brand else resc)
+
+    def tier(specs):
+        """Each set of parts with the site name, then (only if none fits) without it: a drug name or ticker
+        is worth more in 70 characters than " | pdufa.bio"."""
+        return [form(*sp, brand=True) for sp in specs] + [form(*sp, brand=False) for sp in specs]
+
+    tks = ([f" ({tk})"] if tk and co else []) + [""]
     forms = []
-    for tkp in ((f" ({tk})", "") if tk else ("",)):
-        for head in ("FDA Complete Response Letter", "FDA CRL"):
-            for lat in ((f" (later approved as {later})", f" (later {later})") if later else ("",)):
-                if nm:
-                    forms.append(f"{head} to {nm}{tkp}, {a}{lat}, {d}{tail}")
-    if tk and nm:
-        forms.append(f"FDA CRL to {nm} ({tk}), {a}, {d}{tail}")
-    if later:
-        forms += [f"FDA CRL to {nm}, {a}, {d}{tail}"] if nm else []
-        forms += [f"FDA CRL, {a} (later {later}), {d}{tail}"]
-    forms += [f"FDA Complete Response Letter, {a}, {d}{tail}", f"FDA CRL, {a}, {d}{tail}"]
-    title = next((t for t in forms if len(t) <= TITLE_MAX), forms[-1])
+    for t in tks:   # the ticker people search with outranks the application number and the site name
+        if later:   # the later trade name outranks the ticker: it is the drug people look up
+            forms += tier([(t, True, later, D, f) for D in (d, sd) for f in (True, False)])
+            forms += tier([(t, False, later, sd, f) for f in (True, False)])
+        else:
+            forms += tier([(t, True, "", D, f) for D in (d, sd) for f in (True, False)])
+            if t:   # ticker and date name the letter (its page has the number)
+                forms += tier([(t, False, "", sd, f) for f in (True, False)])
+    if later and co:   # a long company name, cut at a word, rather than lose the drug's later name
+        rest = form("", False, later, sd, False, brand=False)[len(co):]
+        if TITLE_LIMIT - len(rest) >= 12:
+            forms.append(clip_words(co, TITLE_LIMIT - len(rest)) + rest)
+    forms += [form("", True, "", sd, f) for f in (True, False)]   # company, number, date
+    if co:   # a long company name, cut at a word; the number and date kept
+        rest = form("", True, "", sd, False)[len(co):]
+        if TITLE_LIMIT - len(rest) >= 12:
+            forms.append(clip_words(co, TITLE_LIMIT - len(rest)) + rest)
+    forms.append(f"FDA CRL, {app + ', ' if app else ''}{sd}{tail}")
+    title = fit(forms)
     who = f" to {nm}" if nm else ""
     desc = (f"The FDA's Complete Response Letter on {a}{who}, dated {d}"   # a name ending "S.A." never meets a lowercase word
             + (", later rescinded" if L["rescinded"] else "")

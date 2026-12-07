@@ -27,6 +27,7 @@ Nothing here is estimated: a conference whose dates the organiser has not publis
     python build_conferences.py [--dry-run]
 """
 import argparse, csv, datetime as dt, html, json, os, re, sys
+import title_fit  # noqa: E402  (2026-12-07: titles fit Bing's 70 characters)
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -232,7 +233,9 @@ def hub_title(confs):
         if len(named) == 3:
             break
     lead = f"Biotech Conference Calendar {calendar_span(confs)}"
-    return (f'{lead}: {", ".join(named)} &amp; more | pdufa.bio' if named else f"{lead} | pdufa.bio")
+    # 2026-12-07: Bing cuts a title at 70; name fewer flagships before dropping the span.
+    forms = [f'{lead}: {", ".join(named[:k])} & more{b}' for k in range(len(named), 0, -1) for b in (" | pdufa.bio", "")]
+    return html.escape(title_fit.fit(forms + [f"{lead} | pdufa.bio", lead]), quote=False)
 
 
 LEGACY_LD = re.compile(r'<script type="application/ld\+json">\{"@context":"https://schema.org","@type":"ItemList"'

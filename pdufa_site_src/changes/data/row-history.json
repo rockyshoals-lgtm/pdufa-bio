@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "83ec60e018c72630ab2a1f155e86f32bc1b7e52b",
- "last_time_et": "2026-12-06 16:58 ET",
- "versions": 611,
+ "last_commit": "b1cae73cd09934c9e2ac5a092de9f02ec807f9be",
+ "last_time_et": "2026-12-06 21:06 ET",
+ "versions": 619,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -41505,6 +41505,54 @@
    "name": "VS-7375 (oral KRAS G12D ON/OFF inhibitor) TARGET-D-101 (Phase 1/2) Updated Phase 1/2…",
    "st_was": "Guided",
    "st_now": "Reported"
+  },
+  {
+   "sha": "be270dffa781aded765c79c022e660552d87de19",
+   "ts": "2026-12-06 17:50 ET",
+   "id": "pdufa_camrf_2026-12-18",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "CAMRF",
+   "name": "CAM2029 (octreotide) - acromegaly (NDA resubmission)",
+   "st_was": "",
+   "st_now": "Upcoming"
+  },
+  {
+   "sha": "be270dffa781aded765c79c022e660552d87de19",
+   "ts": "2026-12-06 17:50 ET",
+   "id": "pdufa_hnsbf_2026-12-19",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "HNSBF",
+   "name": "Imlifidase - kidney transplant desensitization (BLA)",
+   "st_was": "",
+   "st_now": "Upcoming"
+  },
+  {
+   "sha": "3af962514f1453d39484c96e9aa4d91836925952",
+   "ts": "2026-12-06 19:34 ET",
+   "id": "conf_aasld_2027-11-12",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "AASLD",
+   "name": "AASLD The Liver Meeting",
+   "st_was": "",
+   "st_now": "Scheduled"
+  },
+  {
+   "sha": "b75fa3e8a1c4da8c1d2c5e4484526ac1437c53f2",
+   "ts": "2026-12-06 20:29 ET",
+   "id": "pdufa_gild_2026-12-23",
+   "field": "source_url",
+   "old": "https://www.gilead.com/news/news-details/2026/gilead-sciences-to-acquire-arcellx-to-maximize-long-term-potential-of-anito-cel",
+   "new": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+   "t": "GILD",
+   "name": "Anito-cel (anitocabtagene autoleucel)",
+   "st_was": "Upcoming",
+   "st_now": "Upcoming"
   }
  ]
 }

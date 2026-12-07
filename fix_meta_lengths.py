@@ -453,8 +453,14 @@ def main():
             md2 = re.match(r"^/fda-decision/([A-Z]{1,6})-(\d{4}-\d{2}-\d{2})$",
                            "/" + os.path.relpath(os.path.dirname(p), SITE).replace("\\", "/"))
             nt = decision_title(md2.group(1), md2.group(2)) if md2 else None
-            if nt and re.search(r"\b(Approved|Approval Announced|CRL|Withdrawn)\b.*\| pdufa\.bio$", cur_t) \
-                    and " FDA Decision" in cur_t and not cur_t.startswith(md2.group(1) + " FDA Decision ("):
+            # 2026-12-07: answer-format titles are fitted to 70 characters and may end "| TK FDA Decision" or "| TK FDA"
+            if nt and (re.search(r"\b(Approved|Approval Announced|CRL|Withdrawn)\b.*\| [A-Z]{1,6}(?: / [A-Z]{1,6})? FDA"
+                                 r"(?: Decision)?(?: \| pdufa\.bio)?$", cur_t)
+                       or re.match(r"^[A-Z]{1,6} FDA Decision: (?:Approved|Approval Announced|FDA Approval Announced|CRL|"
+                                   r"Withdrawn)\b", cur_t)
+                       or (re.search(r"\b(Approved|Approval Announced|CRL|Withdrawn)\b.*\| pdufa\.bio$", cur_t)
+                           and " FDA Decision" in cur_t)) \
+                    and not cur_t.startswith(md2.group(1) + " FDA Decision ("):
                 nt = None          # answer-format title: the snippet rewriter owns it
 
             # A ticker title carrying legal boilerplate is broken regardless of length. TAK's read
@@ -487,6 +493,11 @@ def main():
     print(f"titles shortened (only those over {TITLE_HARD} chars): {t_fixed}")
     if a.dry_run:
         print("DRY RUN -- nothing written.")
+    else:
+        # 2026-12-07: then drop " | pdufa.bio" from any indexable title still over Bing's 70 (fit_titles.py)
+        import fit_titles
+        sys.argv = [sys.argv[0]]
+        fit_titles.main()
     return 0
 
 

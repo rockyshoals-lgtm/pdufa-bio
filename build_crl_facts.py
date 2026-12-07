@@ -262,7 +262,7 @@ def main():
 
     # --- page ---------------------------------------------------------------------------------------------------
     yr0, yr1 = min(by_year), max(by_year)
-    title = f"FDA Complete Response Letter Facts: What {n_cr} Released CRLs Show | pdufa.bio"
+    title = f"FDA Complete Response Letter Facts: What {n_cr} CRLs Show | pdufa.bio"   # 2026-12-07: <=70
     desc = (f"Counts from {n_cr} FDA Complete Response Letters: sections cited, repeat CRLs, days from a CRL to "
             f"approval (Orange Book), each reproducible from FDA files.")
     B = []

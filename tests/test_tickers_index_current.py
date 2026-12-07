@@ -50,6 +50,13 @@ def main():
 
     hubs = {d for d in os.listdir(TICKERS) if os.path.exists(os.path.join(TICKERS, d, "index.html"))}
     listed = set(re.findall(r'<a class="trow" href="/ticker/([^"]+)"', doc))
+    # 2026-12-06: a hub behind a redirect (/ticker/SLS -> /sls) is listed by the page it redirects to, which is
+    # where unredirect_internal_links.py sends the link.
+    sys.path.insert(0, HERE)
+    import unredirect_internal_links as U
+    red = U.redirect_map(json.load(io.open(os.path.join(os.path.dirname(TICKERS), "vercel.json"), encoding="utf-8")))
+    hrefs = set(re.findall(r'<a class="trow" href="([^"]+)"', doc))
+    listed |= {h for h in hubs if U.final(f"/ticker/{h}", red) in hrefs}
     if hubs - listed:
         fails.append(f"{len(hubs - listed)} ticker hub(s) not on /tickers, e.g. {sorted(hubs - listed)[:5]}")
     if listed - hubs:

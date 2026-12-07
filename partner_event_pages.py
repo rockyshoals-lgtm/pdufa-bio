@@ -76,7 +76,7 @@ def main():
         for tk in tks:
             doc = re.sub(rf"(<title>|og:title\" content=\"|twitter:title\" content=\"){re.escape(tk)} PDUFA date:",
                          lambda m: m.group(1) + html.escape(label) + " PDUFA date:", doc)
-            doc = re.sub(rf"<h1>{re.escape(tk)} PDUFA Date:", f"<h1>{html.escape(label)} PDUFA Date:", doc, count=1)
+            doc = re.sub(rf"<h1>{re.escape(tk)} (PDUFA Date|FDA decision):", lambda m: f"<h1>{html.escape(label)} {m.group(1)}:", doc, count=1)
             doc = re.sub(rf"(PDUFA Calendar</a> &rsaquo; ){re.escape(tk)}</div>", lambda m: m.group(1) + html.escape(label) + "</div>", doc, count=1)
         if "<!--PARTNERS:BEGIN-->" not in doc:
             note = (f'<!--PARTNERS:BEGIN--><p class="sub" style="margin:6px 0 0">One application, two listed sponsors: '
