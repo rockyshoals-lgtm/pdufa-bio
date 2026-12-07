@@ -1358,6 +1358,13 @@
    "was": "The API's cohort fields (cohort_move_median_pct, p25, p75, cohort_n) came from a July cut of the run-up study; INOVIO's row read -0.9% (n=302) while its decision page gave the current 4.1% (n=137), until December 6, 2026.",
    "now": "The fields are recomputed from the current study for each row's market-cap tier, every rebuild; for micro-caps the signed median is -1.27% (n=137). The page's 4.1% is the median size of the move, either direction.",
    "source": "pdufa.bio run-up study (runup_study_stats.json, pdufa_runup_bifrost_v2.csv)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/fda-decision/MRK-2026-06-24",
+   "was": "For part of December 6, 2026, Merck's June 24, 2026 decision page named the drug as Gilead's Trodelvy, alone or with Keytruda, and cited Gilead's Trodelvy letters (BLA 761115 S-063 and S-064).",
+   "now": "The page names Merck's own approval: Keytruda (pembrolizumab) with Trodelvy (sacituzumab govitecan-hziy), and Keytruda Qlex with it, first-line PD-L1-positive (CPS 10 or higher) triple-negative breast cancer, and cites Merck's letters BLA 125514 S-187 and BLA 761467 S-004.",
+   "source": "FDA approval letter, BLA 125514 S-187, June 24, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s187ltr.pdf)"
   }
  ],
  "legacy": [
