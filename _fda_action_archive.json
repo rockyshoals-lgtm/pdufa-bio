@@ -1535,13 +1535,13 @@
   ]
  },
  "MRK-2026-06-24": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-06",
   "date": "2026-06-24",
   "record": "BLA 125514 S-187; BLA 761467 S-004",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s187ltr.pdf",
   "name": "Keytruda (pembrolizumab) with Trodelvy (sacituzumab govitecan-hziy)",
   "oc": "Approved",
-  "basis": "quote audit 2026-12-07: Merck's FDA approval letters (Keytruda S-187, Keytruda Qlex S-004) read directly"
+  "basis": "quote audit 2026-12-06: Merck's FDA approval letters (Keytruda S-187, Keytruda Qlex S-004) read directly"
  },
  "MRK-2026-07-10": {
   "checked": "2026-12-01",
