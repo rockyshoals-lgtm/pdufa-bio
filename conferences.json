@@ -2048,6 +2048,16 @@
    "venue": "Venetian Expo & Hotel"
   },
   {
+   "code": "AASLD",
+   "name": "AASLD The Liver Meeting",
+   "start": "2027-11-12",
+   "end": "2027-11-16",
+   "city": "Philadelphia, US",
+   "focus": "Hepatology",
+   "source": "https://www.aasld.org/liver-meetingr-2026-draws-highest-registration-total-2019-features-new-research-mash-hepatitis-b",
+   "verified_on": "2026-12-06"
+  },
+  {
    "code": "SNO",
    "name": "32nd Society for Neuro-Oncology Annual Meeting & Education Day",
    "start": "2027-11-18",

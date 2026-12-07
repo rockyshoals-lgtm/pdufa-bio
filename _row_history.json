@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 611,
-"last_sha": "83ec60e018c72630ab2a1f155e86f32bc1b7e52b",
-"last_ts": "2026-12-06 16:58 ET",
+"versions": 613,
+"last_sha": "be270dffa781aded765c79c022e660552d87de19",
+"last_ts": "2026-12-06 17:50 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -41490,6 +41490,30 @@
 "name": "VS-7375 (oral KRAS G12D ON/OFF inhibitor) TARGET-D-101 (Phase 1/2) Updated Phase 1/2…",
 "st_was": "Guided",
 "st_now": "Reported"
+},
+{
+"sha": "be270dffa781aded765c79c022e660552d87de19",
+"ts": "2026-12-06 17:50 ET",
+"id": "pdufa_camrf_2026-12-18",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "CAMRF",
+"name": "CAM2029 (octreotide) - acromegaly (NDA resubmission)",
+"st_was": "",
+"st_now": "Upcoming"
+},
+{
+"sha": "be270dffa781aded765c79c022e660552d87de19",
+"ts": "2026-12-06 17:50 ET",
+"id": "pdufa_hnsbf_2026-12-19",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "HNSBF",
+"name": "Imlifidase - kidney transplant desensitization (BLA)",
+"st_was": "",
+"st_now": "Upcoming"
 }
 ]
 }
