@@ -24,7 +24,7 @@ jobs:
       - name: "Read SEC company facts for each open PDUFA sponsor"
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
-        run: python build_sponsor_cash.py --fetch
+        run: python build_sponsor_cash.py --fetch --explain
       - name: "Render the event-page blocks and run the guard"
         run: python build_sponsor_cash.py && python tests/test_sponsor_cash.py
       - name: "What the pages would show"

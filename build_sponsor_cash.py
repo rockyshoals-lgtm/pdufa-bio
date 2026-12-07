@@ -55,6 +55,7 @@ MAX_AGE_DAYS = 200
 QUARTER_DAYS = (80, 100)
 SEC_UA = os.environ.get("SEC_USER_AGENT", "").strip() or "pdufa.bio research support@pdufa.bio"
 MONTHS = U.MONTHS
+EXPLAIN = "--explain" in sys.argv
 
 
 # ---------------------------------------------------------------------------------------------------------- compute
@@ -158,12 +159,20 @@ def fetch():
             continue
         read += 1
         rec = compute(facts)
+        if EXPLAIN and rec and "sti" not in rec:
+            us = facts.get("facts", {}).get("us-gaap", {})
+            cand = sorted(c for c, v in us.items() if re.search(r"Invest|Securit|Marketable|Deposit", c)
+                          and not re.search(r"Noncurrent|Income|Gain|Loss|Proceeds|Payments|Purchase|Sale[s]?Of", c)
+                          and any(r.get("accn") == rec["filing"]["accn"] and r.get("end") == rec["end"]
+                                  and "start" not in r for r in v.get("units", {}).get("USD", [])))
+            print(f"  explain {t}: no investment line found; same-filing instant concepts: {cand}")
         if rec:
             rec["fetched"] = U.eastern_today().isoformat()
             out[t] = rec
     body = {"source": "SEC XBRL company facts (data.sec.gov/api/xbrl/companyfacts)", "companies": out}
     io.open(CACHE, "w", encoding="utf-8", newline="\n").write(json.dumps(body, indent=1, sort_keys=True) + "\n")
-    print(f"SEC cash: read {read} of {len(tickers)} open-PDUFA sponsor(s) with a CIK; {len(out)} with figures"
+    print(f"SEC cash: {sum(t in cik for t in tickers)} of {len(tickers)} open-PDUFA sponsor(s) have a CIK; read {read}; "
+          f"{len(out)} with figures; no CIK: {', '.join(t for t in tickers if t not in cik) or 'none'}"
           + (f"; unreadable: {', '.join(failed)}" if failed else ""))
     for t, r in sorted(out.items()):
         o = r.get("ocf") or {}
