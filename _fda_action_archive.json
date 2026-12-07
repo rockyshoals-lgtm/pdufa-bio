@@ -79,6 +79,20 @@
    "risankizumab-rzaa"
   ]
  },
+ "ABBV-2026-11-23": {
+  "checked": "2026-12-06",
+  "class": "SUPPL",
+  "date": "2026-11-23",
+  "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf",
+  "name": "RINVOQ (upadacitinib)",
+  "record": "NDA 211675/S-032",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf",
+  "terms": [
+   "RINVOQ",
+   "upadacitinib",
+   "vitiligo"
+  ]
+ },
  "ADMA-2026-05-04": {
   "checked": "2026-12-01",
   "name": "ASCENIV (RI-002)",
