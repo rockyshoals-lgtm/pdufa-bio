@@ -12,9 +12,9 @@ the page named in evidence_source_url (or the row's own source_url when none is 
   Jazz cannabidiol capsule - Jazz 8-K EX-99.1, Nov 2, 2026 (row's own source_url)
   Verastem blister pack - Verastem 8-K EX-99.1 deck, Nov 5, 2026 (row's own source_url)
 
-Harmony, Jazz and Verastem file new formulations or packs of approved drugs. Their labels say what the
-sponsor says and no more: Jazz names "existing approved Epidiolex" uses, Harmony names narcolepsy,
-and Verastem names the approved co-pack's KRAS-mutated recurrent LGSOC use.
+Harmony, Jazz and Verastem file new formulations or packs of approved drugs. None of the three
+sources states the indication the NDA seeks, so each label says what the sponsor does say and that the
+indication is not stated (red team, 2026-12-06).
 
     python apply_1206b_gate_evidence.py
 """
@@ -34,14 +34,14 @@ NVO_CAGRI = "https://www.novonordisk.com/news-and-media/news-and-ir-materials/ne
 
 E = {
  "pdufa_bmrn_2027-02-28": dict(app_type="sNDA",
-    app_type_quote="supplemental New Drug Application (sNDA) for VOXZOGO (vosoritide) for full approval in children with achondroplasia",
+    app_type_quote="supplemental New Drug Application (sNDA) for VOXZOGO ... (vosoritide) for full approval in children with achondroplasia",
     filed_indication="Achondroplasia in children, full approval",
-    indication_quote="supplemental New Drug Application (sNDA) for VOXZOGO (vosoritide) for full approval in children with achondroplasia",
+    indication_quote="supplemental New Drug Application (sNDA) for VOXZOGO ... (vosoritide) for full approval in children with achondroplasia",
     evidence_source_url=BMRN_PR),
  "pdufa_nvo_2026-12-31": dict(app_type="NDA",
     app_type_quote="announced the submission of a New Drug Application (NDA) to the U.S. Food and Drug Administration (FDA) for once-weekly CagriSema",
     filed_indication="Weight reduction and maintenance in adults with obesity, or overweight with a weight-related comorbidity",
-    indication_quote="to reduce excess body weight and maintain weight reduction long term in adults with obesity or overweight",
+    indication_quote="to reduce excess body weight and maintain weight reduction long term in adults with obesity or overweight in the presence of at least one weight-related comorbid condition",
     evidence_source_url=NVO_CAGRI),
  "pdufa_nvo_mim8_2026-09-30": dict(app_type="BLA",
     app_type_quote="has been submitted for review to the US Food and Drug Administration (FDA) through a Biologics License Application (BLA)",
@@ -53,13 +53,13 @@ E = {
     filed_indication="Acromegaly",
     indication_quote="octreotide extended-release injection, for the treatment of patients with acromegaly"),
  "pdufa_hrmy_2027-04-01": dict(
-    filed_indication="Narcolepsy (gastro-resistant pitolisant tablets)",
-    indication_quote="to reduce the potential for GI side effects in patients with narcolepsy"),
+    filed_indication="Gastro-resistant pitolisant tablet designed for patients with narcolepsy (indication sought not stated)",
+    indication_quote="Designed with enteric coating meant to reduce the potential for GI side effects in patients with narcolepsy"),
  "pdufa_jazz_2027-04-16": dict(
-    filed_indication="Existing approved Epidiolex uses (new oral capsule formulation)",
+    filed_indication="Oral cannabidiol capsule for potential use in existing approved Epidiolex formulations (indication not stated)",
     indication_quote="cannabidiol oral capsule formulation for potential use in existing approved Epidiolex/Epidyolex formulations"),
  "pdufa_vstm_2027-02-07": dict(
-    filed_indication="KRAS-mutated recurrent LGSOC (approved co-pack, new blister pack)",
+    filed_indication="New blister pack of the approved co-pack (approved for KRAS-mutated recurrent LGSOC); NDA indication not stated",
     indication_quote="Commercially Launched in the U.S. for KRAS - mutated Recurrent LGSOC"),
 }
 

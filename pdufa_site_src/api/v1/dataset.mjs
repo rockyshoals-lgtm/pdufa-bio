@@ -12406,7 +12406,7 @@ export default [
    "app_type": "NDA",
    "app_type_quote": "announced the submission of a New Drug Application (NDA) to the U.S. Food and Drug Administration (FDA) for once-weekly CagriSema",
    "filed_indication": "Weight reduction and maintenance in adults with obesity, or overweight with a weight-related comorbidity",
-   "indication_quote": "to reduce excess body weight and maintain weight reduction long term in adults with obesity or overweight",
+   "indication_quote": "to reduce excess body weight and maintain weight reduction long term in adults with obesity or overweight in the presence of at least one weight-related comorbid condition",
    "evidence_source_url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916470",
    "verified_at": "2026-12-06"
   }
@@ -13586,7 +13586,7 @@ export default [
    "app_type": "NDA",
    "app_type_quote": "FDA decision on NDA for AVMAPKI FAKZYNJA CO - PACK Blister Pack by February 7, 2027",
    "verified_at": "2026-12-06",
-   "filed_indication": "KRAS-mutated recurrent LGSOC (approved co-pack, new blister pack)",
+   "filed_indication": "New blister pack of the approved co-pack (approved for KRAS-mutated recurrent LGSOC); NDA indication not stated",
    "indication_quote": "Commercially Launched in the U.S. for KRAS - mutated Recurrent LGSOC"
   }
  },
@@ -13914,10 +13914,10 @@ export default [
     "source": "FMP split-adjusted daily closes"
    },
    "filed_indication": "Achondroplasia in children, full approval",
-   "indication_quote": "supplemental New Drug Application (sNDA) for VOXZOGO (vosoritide) for full approval in children with achondroplasia",
+   "indication_quote": "supplemental New Drug Application (sNDA) for VOXZOGO ... (vosoritide) for full approval in children with achondroplasia",
    "verified_at": "2026-12-06",
    "app_type": "sNDA",
-   "app_type_quote": "supplemental New Drug Application (sNDA) for VOXZOGO (vosoritide) for full approval in children with achondroplasia",
+   "app_type_quote": "supplemental New Drug Application (sNDA) for VOXZOGO ... (vosoritide) for full approval in children with achondroplasia",
    "evidence_source_url": "https://www.prnewswire.com/news-releases/us-food-and-drug-administration-accepts-biomarins-supplemental-new-drug-application-for-full-approval-of-voxzogo-vosoritide-for-children-with-achondroplasia-302823072.html"
   }
  },
@@ -14711,8 +14711,8 @@ export default [
    "app_type": "NDA",
    "app_type_quote": "Pitolisant GR NDA Accepted in July",
    "verified_at": "2026-12-06",
-   "filed_indication": "Narcolepsy (gastro-resistant pitolisant tablets)",
-   "indication_quote": "to reduce the potential for GI side effects in patients with narcolepsy"
+   "filed_indication": "Gastro-resistant pitolisant tablet designed for patients with narcolepsy (indication sought not stated)",
+   "indication_quote": "Designed with enteric coating meant to reduce the potential for GI side effects in patients with narcolepsy"
   }
  },
  {
@@ -15020,7 +15020,7 @@ export default [
    "app_type": "NDA",
    "app_type_quote": "The PDUFA target action date for our New Drug Application (NDA) for the oral cannabidiol capsule formulation is April 16, 2027",
    "verified_at": "2026-12-06",
-   "filed_indication": "Existing approved Epidiolex uses (new oral capsule formulation)",
+   "filed_indication": "Oral cannabidiol capsule for potential use in existing approved Epidiolex formulations (indication not stated)",
    "indication_quote": "cannabidiol oral capsule formulation for potential use in existing approved Epidiolex/Epidyolex formulations"
   }
  },
