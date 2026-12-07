@@ -7041,5 +7041,27 @@
    "(-)-cbd",
    ".delta.1(2)-trans-cannabidiol"
   ]
+ },
+ "cam2029": {
+  "name": "CAM2029",
+  "synonyms": [
+   "CAM-2029",
+   "Octreotide dihydrochloride",
+   "Octreotide hydrochloride",
+   "Octreotide hydrochloride, (-)-",
+   "SMS-995-AAA",
+   "SMS995-AAA"
+  ]
+ },
+ "imlifidase": {
+  "name": "Imlifidase",
+  "synonyms": [
+   "HMED-IdeS",
+   "HMEDIDES",
+   "Idefirix",
+   "IdeS",
+   "Ides recombinant",
+   "Imlifidasa"
+  ]
  }
 }
