@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 616,
-"last_sha": "3af962514f1453d39484c96e9aa4d91836925952",
-"last_ts": "2026-12-06 19:34 ET",
+"versions": 619,
+"last_sha": "b1cae73cd09934c9e2ac5a092de9f02ec807f9be",
+"last_ts": "2026-12-06 21:06 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -41526,6 +41526,18 @@
 "name": "AASLD The Liver Meeting",
 "st_was": "",
 "st_now": "Scheduled"
+},
+{
+"sha": "b75fa3e8a1c4da8c1d2c5e4484526ac1437c53f2",
+"ts": "2026-12-06 20:29 ET",
+"id": "pdufa_gild_2026-12-23",
+"field": "source_url",
+"old": "https://www.gilead.com/news/news-details/2026/gilead-sciences-to-acquire-arcellx-to-maximize-long-term-potential-of-anito-cel",
+"new": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+"t": "GILD",
+"name": "Anito-cel (anitocabtagene autoleucel)",
+"st_was": "Upcoming",
+"st_now": "Upcoming"
 }
 ]
 }

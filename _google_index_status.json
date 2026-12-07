@@ -17333,12 +17333,6 @@
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
-"/pdufa/ANAB": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
-},
 "/pdufa/APMD-ad109": {
 "checked": "2026-11-29",
 "crawled": null,

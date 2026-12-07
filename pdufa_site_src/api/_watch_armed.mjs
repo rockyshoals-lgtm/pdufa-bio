@@ -1144,7 +1144,12 @@ export default {
    ],
    "forms": [],
    "id": "pdufa_vnda_2026-12-12",
-   "ind": [],
+   "ind": [
+    "Generalized",
+    "GPP",
+    "psoriasis",
+    "pustular"
+   ],
    "name": "Imsidolimab",
    "need": [
     "pustular psoriasis",
