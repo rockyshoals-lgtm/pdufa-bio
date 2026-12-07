@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "444fa35c21f36414b43d9e41b22a2ed6300c80e2",
- "last_time_et": "2026-12-07 08:19 ET",
- "versions": 621,
+ "last_commit": "cde1ade4f230a9e92cbfb7eb8d418b5fef2b6fbf",
+ "last_time_et": "2026-12-07 09:04 ET",
+ "versions": 622,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -41613,6 +41613,18 @@
    "name": "retatrutide Phase 3 TRIUMPH-5 Topline vs. Zepbound (head-to-head)",
    "st_was": "",
    "st_now": "Reported"
+  },
+  {
+   "sha": "cde1ade4f230a9e92cbfb7eb8d418b5fef2b6fbf",
+   "ts": "2026-12-07 09:04 ET",
+   "id": "conf_esmo asia_2026-12-04",
+   "field": "st",
+   "old": "In progress",
+   "new": "Ended",
+   "t": "ESMO Asia",
+   "name": "ESMO Asia Congress",
+   "st_was": "In progress",
+   "st_now": "Ended"
   }
  ]
 }
