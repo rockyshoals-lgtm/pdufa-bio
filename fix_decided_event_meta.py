@@ -119,7 +119,17 @@ def describe(row, drug, word, dcd):
     goal = (row.get("d") if str(row.get("dp") or "day") == "day" and not d.get("goal_unsourced") else None)
     g = f" The PDUFA goal date was {pretty(goal)}." if goal else ""
     f_ind = f" for {ind}" if ind else ""
-    if word == "Approved" and fday:
+    # 2026-12-07 red team: a supplement (record "NDA 219083 S-002") is not the drug's first approval; MYQORZO was
+    # first approved for oHCM on 2025-12-19, so "MYQORZO was approved by the FDA on November 13, 2026 for
+    # Obstructive HCM" misdated it. Say it was a supplemental application.
+    supp = bool(re.search(r"\bS-\d+", str(d.get("fda_action_record") or "")))
+    if word == "Approved" and fday and supp:
+        cands = [f"The FDA approved a supplemental application for {drug} on {pretty(fday)}{f_ind}.{g} Source linked.",
+                 f"The FDA approved a supplemental application for {drug} on {pretty(fday)}{f_ind}.{g}",
+                 f"The FDA approved a supplemental application for {drug} on {pretty(fday)}{f_ind}.",
+                 f"The FDA approved a supplemental application for {drug} on {pretty(fday)}.{g}",
+                 f"The FDA approved a supplemental application for {drug} on {pretty(fday)}."]
+    elif word == "Approved" and fday:
         cands = [f"{drug} was approved by the FDA on {pretty(fday)}{f_ind}.{g} Decision record, source and stock reaction linked.",
                  f"{drug} was approved by the FDA on {pretty(fday)}{f_ind}.{g}",
                  f"{drug} was approved by the FDA on {pretty(fday)}.{g}"]
@@ -214,8 +224,11 @@ def main():
         # record" / "a Complete Response Letter ..., announced on" after sync_fda_action_dates writes the FDA's own day
         # (TEVA IGALMI and CYTK MYQORZO: Drugs@FDA Nov 13, release Nov 16; CAPR: letter dated Nov 20). Restate it.
         announced_stale = bool(rd.get("fda_action_date")) and not unsrc and bool(
-            re.search(r"action day is not yet on record|from the FDA, announced on", cur))
-        if dm and (STALE.search(cur) or announced_stale or (code_led and title_drug.split(" (")[0] in cur)):
+            re.search(r"action day is not yet on record|action day is not stated|announced by the sponsor|"
+                      r"from the FDA, announced on", cur))
+        supp_first = (word == "Approved" and bool(re.search(r"\bS-\d+", str(rd.get("fda_action_record") or "")))
+                      and cur.startswith(f"{drug} was approved by the FDA on "))   # describe()'s own first-approval form
+        if dm and (STALE.search(cur) or announced_stale or supp_first or (code_led and title_drug.split(" (")[0] in cur)):
             nd = describe(row, drug, word, dcd) if row else (
                 f"{drug}: {word} on {pretty(dcd)}. The decision record and its source are linked from this page.")
             esc = html.escape(nd, quote=True)

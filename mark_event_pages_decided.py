@@ -326,8 +326,6 @@ def sourced_wording(doc, dcd, acted):
             f"was approved by the FDA on {A}"),
            (f"drug whose FDA approval the sponsor announced on {P} (FDA action day not stated), for",
             f"drug, approved by the FDA on {A} for"),
-           (f"drug whose FDA approval the sponsor announced on {P} (FDA action day not stated), for",
-            f"drug, approved by the FDA on {A} for"),
            (f"whose FDA approval the sponsor announced on {P} (FDA action day not stated), for",
             f"approved by the FDA on {A} for"),
            (f"FDA decision <b>Approved (announced {P})</b>", f"FDA decision <b>Approved {A}</b>"),

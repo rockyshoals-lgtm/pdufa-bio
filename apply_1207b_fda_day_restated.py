@@ -27,6 +27,14 @@ E = [
      "The Pixclara page's FAQ and key facts gave September 14, 2026 (Telix's announcement day) as the approval day, until December 6, 2026.",
      "The FDA approved NDA 218592 on September 11, 2026, its goal date; the page states the FDA's day.",
      f"Drugs@FDA, NDA 218592 ({DAF}218592)"),
+    ("/pdufa/BTAI",
+     "The IGALMI at-home sNDA page (BTAI) gave November 16, 2026 (Teva's announcement day) as the approval day and said the FDA's action day was not stated, until December 6, 2026.",
+     "The FDA approved NDA 215390 S-003 on November 13, 2026, one day before its November 14 goal date; the page states the FDA's day.",
+     f"Drugs@FDA, NDA 215390 ({DAF}215390)"),
+    ("/pdufa/TLX",
+     "The TLX page gave September 14, 2026 (Telix's announcement day) as Pixclara's approval day and said the FDA's action day was not stated, until December 6, 2026.",
+     "The FDA approved NDA 218592 on September 11, 2026, its goal date; the page states the FDA's day.",
+     f"Drugs@FDA, NDA 218592 ({DAF}218592)"),
 ]
 p = "_corrections.json"
 cor = json.load(io.open(p, encoding="utf-8"))
