@@ -37,6 +37,10 @@ def test_event_pages_decided_language():
         hits = [k for k in PENDING if k in doc]
         if hits:
             bad.append(f"/pdufa/{slug}: still says {hits}")
+        # 2026-12-07: the heading too. 73 decided pages still opened "{TK} PDUFA Date: <drug>" under a title
+        # and banner that read as the decision (mark_event_pages_decided.py now rewrites it).
+        if re.search(r"<h1>[^<]*PDUFA Date:", doc):
+            bad.append(f"/pdufa/{slug}: heading still reads 'PDUFA Date:'")
         if not re.search(r"What did the FDA decide on", doc):
             bad.append(f"/pdufa/{slug}: FAQ does not name the decision")
     assert n > 0, "no bannered event pages found -- the injector did not run or the marker changed"
