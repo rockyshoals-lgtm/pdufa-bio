@@ -11,10 +11,9 @@ Facts only, read from the SEC's XBRL company facts (data.sec.gov/api/xbrl/compan
     reported when the filing tags a three-month figure, otherwise the filing's year-to-date figure minus the previous
     filing's year-to-date figure from the same fiscal-year start (both named and linked). A year-to-date figure is never
     shown as a quarter, and a quarter is never compared with a year-to-date figure;
-  * the filing's own cash-plus-short-term-investments total (CashCashEquivalentsAndShortTermInvestments) when it tags one.
-
-No quarters-of-cash division: the SEC data showed sponsors tagging investments under many names (uniQure's
-$570 million and Vanda's $79 million under none of the usual ones), so any total we built could leave money out.
+No total and no quarters-of-cash division: the SEC data showed sponsors tagging investments under many names (uniQure's
+$570 million and Vanda's $79 million under none of the usual ones), so any total we built could leave money out; and the "cash and short-term investments" totals some filings tag
+(Agios $907 million, Praxis $1.3 billion) are rounded narrative figures that can include long-term holdings.
 The rules are on /methodology#sponsor-cash.
 
 Every figure carries its form, period end and a link to its filing. Anything that does not fit these rules is left out
@@ -58,7 +57,6 @@ STI = [("ShortTermInvestments", "Short-term investments"),
        ("HeldToMaturitySecuritiesCurrent", "Held-to-maturity securities, current"),
        ("DebtSecuritiesCurrent", "Debt securities, current"),
        ("OtherShortTermInvestments", "Other short-term investments")]
-TOTAL = "CashCashEquivalentsAndShortTermInvestments"
 OCF = "NetCashProvidedByUsedInOperatingActivities"
 MAX_AGE_DAYS = 200
 QUARTER_DAYS = (80, 100)
@@ -106,9 +104,6 @@ def compute(facts):
         if s and "start" not in s:
             rec["sti"], rec["sti_label"], rec["sti_concept"] = s["val"], label, concept
             break
-    t = _original(_usd(facts, TOTAL), end=end, accn=accn)
-    if t and "start" not in t:
-        rec["total"] = t["val"]
     ocf_rows = [r for r in _usd(facts, OCF) if r.get("start")]
     cur = [r for r in ocf_rows if r["end"] == end and r["accn"] == accn]
     q = next((r for r in cur if QUARTER_DAYS[0] <= (_d(r["end"]) - _d(r["start"])).days <= QUARTER_DAYS[1]), None)
@@ -185,7 +180,7 @@ def fetch():
     for t, r in sorted(out.items()):
         o = r.get("ocf") or {}
         print(f"  {t:6} end {r['end']} {r['filing']['form']} cash {r['cash']:>16,} sti {r.get('sti', 0):>16,} "
-              f"total {r.get('total', 0):>16,} ocf {o.get('val', 0):>16,} {o.get('how', '-')}")
+              f"ocf {o.get('val', 0):>16,} {o.get('how', '-')}")
     return len(out)
 
 
@@ -226,9 +221,6 @@ def block(company, rec):
     kv = [("Cash and cash equivalents", f"{money(rec['cash'])} at {day(end)}")]
     if "sti" in rec:
         kv.append((rec["sti_label"], f"{money(rec['sti'])} at {day(end)}"))
-    if "total" in rec:
-        kv.append(("Cash, cash equivalents and short-term investments (the filing's total)",
-                   f"{money(rec['total'])} at {day(end)}"))
     o = rec.get("ocf")
     if o:
         verb = "Cash used in operations" if o["val"] < 0 else "Cash provided by operations"
