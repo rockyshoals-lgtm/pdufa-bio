@@ -1,15 +1,16 @@
 # -*- coding: utf-8 -*-
 """inject_copy_markdown.py -- a "Copy as Markdown" button on every open PDUFA event page (2026-12-06).
 
-Analysts, writers and answer engines quote these pages. The button copies a short Markdown note that carries only what
-the page and /calendar/upcoming-pdufa.csv already state for the event (build_upcoming_csv.records is the one source of
-both, so the two can never disagree): drug, sponsor and ticker, the goal day or the stated window (never an invented
-day), status, application type and filed indication where the publish gate holds a source sentence for them, the
-primary source, the canonical pdufa.bio URL, the date the row was last checked, and "Source: pdufa.bio".
+Analysts, writers and answer engines quote these pages. The button copies a short Markdown note built from the same
+records as /calendar/upcoming-pdufa.csv (build_upcoming_csv.records), so the two can never disagree: drug, sponsor and
+ticker, the goal day, or the month, quarter or year it is known to (never an invented day) or "Not announced", status, the source of
+the date, and the application type and filed indication only where the publish gate holds a source sentence for them,
+with that source and the day it was read. It ends with the canonical pdufa.bio URL and "Source: pdufa.bio".
 
 Pages whose event is no longer open lose the block. Without JavaScript the button stays hidden (nothing to press that
-does nothing). Idempotent; marker block <!--MDCOPY:B--> ... <!--MDCOPY:E-->, placed just before "Key facts".
-tests/test_copy_markdown.py.
+does nothing); if the browser refuses the clipboard, the note is shown, selected, for the reader to copy. Idempotent;
+marker block <!--MDCOPY:B--> ... <!--MDCOPY:E-->, placed just before "Key facts". The rebuild runs it after the last
+event-page writer and again after quarantine. tests/test_copy_markdown.py.
 
     python inject_copy_markdown.py [--dry-run]
 """
@@ -33,22 +34,28 @@ MONTHS = U.MONTHS
 CSS = (".mdc{margin:10px 0 4px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}"
        ".mdc-b{font:inherit;font-size:13px;padding:5px 11px;border:1px solid var(--line,#8a8f98);border-radius:6px;"
        "background:transparent;color:inherit;cursor:pointer}.mdc-b:focus-visible{outline:2px solid currentColor;"
-       "outline-offset:2px}.mdc-s{font-size:12.5px;color:var(--mut2,#6b7280)}")
+       "outline-offset:2px}.mdc-s{font-size:12.5px;color:var(--mut2,#6b7280)}"
+       ".mdc-p{white-space:pre-wrap;font-size:12.5px;padding:8px 10px;border:1px solid var(--line,#8a8f98);"
+       "border-radius:6px;margin:6px 0 0;max-width:100%;overflow:auto}")
 
 JS = ("(function(){var b=document.querySelector('[data-mdc]'),t=document.getElementById('mdc-src'),"
-      "s=document.querySelector('.mdc-s');if(!b||!t)return;b.hidden=false;b.addEventListener('click',function(){"
-      "var v=t.textContent;function ok(){if(s)s.textContent='Copied';}function no(){if(s)s.textContent="
-      "'Copy failed; select the text from your browser instead';}"
+      "s=document.querySelector('.mdc-s'),p=document.querySelector('.mdc-p');if(!b||!t)return;b.hidden=false;"
+      "function say(m){if(!s)return;s.textContent='';setTimeout(function(){s.textContent=m;},50);}"
+      "function no(){say('Copy blocked by the browser; the text is shown below to select');"
+      "if(p){p.textContent=t.textContent;p.hidden=false;p.focus();var r=document.createRange();r.selectNodeContents(p);"
+      "var g=window.getSelection();g.removeAllRanges();g.addRange(r);}}"
+      "b.addEventListener('click',function(){var v=t.textContent;function ok(){say('Copied');}"
       "if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(ok,no);}"
       "else{var a=document.createElement('textarea');a.value=v;a.setAttribute('readonly','');a.style.position="
-      "'fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')?ok():no();}"
-      "catch(e){no();}document.body.removeChild(a);}});})();")
+      "'fixed';a.style.opacity='0';document.body.appendChild(a);a.select();var c=false;try{c=document.execCommand('copy');}"
+      "catch(e){}document.body.removeChild(a);c?ok():no();}});})();")
 
 
 def md(s):
-    """Plain text made safe for Markdown: no stray emphasis, links or HTML."""
+    """Plain text made safe for Markdown: no stray emphasis, links or HTML (< and > become entities)."""
     s = re.sub(r"\s+", " ", str(s or "")).strip()
-    return re.sub(r"([\\`*_\[\]<>#|])", r"\\\1", s)
+    s = re.sub(r"([\\`*_\[\]#|])", r"\\\1", s)
+    return s.replace("<", "&lt;").replace(">", "&gt;")
 
 
 def human_day(d):
@@ -58,34 +65,39 @@ def human_day(d):
 
 def markdown(x):
     drug, tk, co = md(x["drug"]), md(x["ticker"]), md(x["company"])
-    when = human_day(x["goal_date"]) if x["goal_date"] else md(x["window"])
-    lines = [f"**{drug} ({tk}): FDA PDUFA goal date {when}**", ""]
-    lines.append(f"- Sponsor: {co} ({tk})")
-    if x["goal_date"]:
-        lines.append(f"- PDUFA goal date: {human_day(x['goal_date'])}")
+    if x["date"]:
+        when, head = human_day(x["date"]), "FDA PDUFA goal date " + human_day(x["date"])
+    elif x["date_precision"] == "not_announced":
+        when, head = "Not announced", "FDA PDUFA goal date not announced"
     else:
-        lines.append(f"- PDUFA goal date: {when} (window only; no exact day in the source)")
-    lines.append(f"- Status: {md(x['status'])}")
+        when = f"{md(x['window'])} (known to the {x['date_precision']} only, no day)"
+        head = "FDA PDUFA goal date in " + md(x["window"])
+    lines = [f"**{drug} ({tk}): {head}**", "", f"- Sponsor: {co} ({tk})", f"- PDUFA goal date: {when}",
+             f"- Status: {md(x['status'])}"]
+    if x["date_source_url"]:
+        what = "the review status" if x["date_precision"] == "not_announced" else "the date"
+        lines.append(f"- Source for {what}: <{x['date_source_url']}>")
     if x["application_type"]:
         lines.append(f"- Application type: {md(x['application_type'])}")
     if x["filed_for"]:
         lines.append(f"- Filed for: {md(x['filed_for'])}")
-    if re.match(r"^https://[^\s<>]+$", x["source_url"]):
-        lines.append(f"- Primary source: <{x['source_url']}>")
-    if x["verified_at"]:
-        lines.append(f"- Last checked against the source: {md(x['verified_at'][:10])}")
+    if x["label_source_url"] and x["label_source_url"] != x["date_source_url"]:
+        lines.append(f"- Source for the application type and use: <{x['label_source_url']}>")
+    if x["labels_checked_at"]:
+        lines.append(f"- Application type and use last read from their source: {md(x['labels_checked_at'])}")
     lines += ["", f"Source: pdufa.bio, <{x['pdufa_bio_page']}>. Facts only, not investment advice."]
     return "\n".join(lines) + "\n"
 
 
 def block(x):
     # textContent of a <script type="text/plain"> is read verbatim, so nothing in it may close or comment the script.
-    # md() escapes every "<" in the text; the only "<" left open the two autolinks, which never hold "</" or "<!".
+    # md() turns every "<" in the text into &lt;; the only "<" left open autolinks, whose URLs https() vetted.
     body = markdown(x)
     if re.search(r"</|<!", body):
         return ""
     return (f'{B}<style>{CSS}</style><div class="mdc"><button type="button" class="mdc-b" data-mdc hidden>'
             f'Copy as Markdown</button><span class="mdc-s" role="status" aria-live="polite"></span></div>'
+            f'<pre class="mdc-p" tabindex="-1" hidden></pre>'
             f'<script type="text/plain" id="mdc-src">{body}</script><script>{JS}</script>{E}')
 
 

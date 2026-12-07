@@ -46,17 +46,19 @@ def main():
         blk = doc.split(M.B, 1)[1].split(M.E, 1)[0]
         m = NOTE.search(blk)
         text = m.group(1) if m else ""
-        if plant and not x["goal_date"]:
+        if plant is True and not x["date"]:
             text = text.replace("PDUFA goal date: ", "PDUFA goal date: December 31, 2026 ", 1)
-            plant = False
+            plant = "done"
         if text != M.markdown(x):
             bad.append(f"{rel}: note differs from today's dataset (python inject_copy_markdown.py)")
-        if not x["goal_date"] and re.search(r"PDUFA goal date: [A-Z][a-z]+ \d{1,2}, \d{4}", text):
+        if not x["date"] and re.search(r"PDUFA goal date: [A-Z][a-z]+ \d{1,2}, \d{4}", text):
             bad.append(f"{rel}: note names a goal day for a {x['date_precision']}-precision event")
         if x["pdufa_bio_page"] not in text or "Source: pdufa.bio" not in text:
             bad.append(f"{rel}: note lacks the canonical URL or the pdufa.bio attribution")
         if not re.search(r'<button type="button" class="mdc-b" data-mdc hidden>', blk):
             bad.append(f"{rel}: the Copy button is not hidden until JavaScript shows it")
+    if plant is True:
+        bad.append("PLANT=day found no windowed or unannounced note to plant a day on")
     if bad:
         print("FAIL:\n  " + "\n  ".join(bad))
         return 1

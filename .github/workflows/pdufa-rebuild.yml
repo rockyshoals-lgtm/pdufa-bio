@@ -91,6 +91,11 @@ jobs:
             echo "::warning::newest main $(git rev-parse --short=9 FETCH_HEAD) changes this workflow; building $before, the tree these steps belong to (the next run builds the newest)"
           fi
 
+      # 2026-12-06 (red team): one Eastern "today" for the whole run. build_upcoming_csv.py, inject_copy_markdown.py and
+      # their tests read PDUFA_ET_DATE, so a run that crosses midnight Eastern cannot write one day and test another.
+      - name: "Pin today's Eastern date for the run"
+        run: echo "PDUFA_ET_DATE=$(TZ=America/New_York date +%F)" >> "$GITHUB_ENV"
+
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -1372,6 +1377,13 @@ jobs:
       # Build it once more from the final dataset so the two always agree.
       - name: "/llms.txt again, from the final dataset (after held rows are restored)"
         run: python build_llms_txt.py
+
+      # 2026-12-06 (red team): /calendar/upcoming-pdufa.csv and the event pages' Copy as Markdown notes again, from the
+      # final dataset. fix_dead_internal_links.py rewrites dataset URLs after the first write, and the quarantine puts
+      # each held row and page back as last published; tests/test_upcoming_csv.py and test_copy_markdown.py recompute
+      # both. Idempotent.
+      - name: "Upcoming-PDUFA CSV and Copy as Markdown again, from the final dataset"
+        run: python build_upcoming_csv.py && python inject_copy_markdown.py
 
       # 2026-11-27: the FDA label record on each approval page matches its page to the dataset, which later steps
       # (fix_dead_internal_links.py, the held-row quarantine) can still change. Write it once more from the final

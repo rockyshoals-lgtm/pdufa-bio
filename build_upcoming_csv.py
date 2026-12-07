@@ -1,13 +1,17 @@
 # -*- coding: utf-8 -*-
 """build_upcoming_csv.py -- /calendar/upcoming-pdufa.csv, the open FDA goal dates as a spreadsheet (2026-12-06).
 
-One row per open PDUFA goal (Upcoming / Under review / Awaiting) and per upcoming FDA advisory committee meeting,
-with exactly what the calendar pages already show: ticker, company, drug, the goal day or the stated window, the
-application type and filed indication (only where the publish gate holds a source sentence for them), the primary
-source and the pdufa.bio page. A goal known only to a month, quarter or year gets an empty goal_date and its window,
-never an invented day. It is free and small on purpose; the paid API keeps the full dataset and history.
+One row per open PDUFA goal (Upcoming / Under review / Awaiting) and per upcoming FDA advisory committee meeting:
+ticker, company, drug, the goal day or the window the source states, status, the application type and filed indication
+(only where the publish gate holds a source sentence for them), the source of the date, the source of those two labels,
+and the pdufa.bio page. A goal known only to a month, quarter or year gets an empty date and its window, never an
+invented day; a goal the sponsor has not announced (the dataset's goal_date "not announced", whose `d` is only a sort
+key) gets neither. It is free and small on purpose; the paid API keeps the full dataset and history.
 
-build_calendar_feed.py calls this on every rebuild and links the file from the /calendar subscribe box.
+build_calendar_feed.py calls this on every rebuild and links the file from the /calendar subscribe box;
+inject_copy_markdown.py builds each event page's Markdown note from the same records. The rebuild runs both again
+after quarantine, and pins "today" for the whole run with PDUFA_ET_DATE so a run that crosses midnight Eastern cannot
+disagree with itself.
 
     python build_upcoming_csv.py
 """
@@ -28,13 +32,17 @@ BASE = "https://www.pdufa.bio"
 OPEN = ("upcoming", "under review", "awaiting")
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
           "November", "December"]
-COLUMNS = ["event", "ticker", "company", "drug", "goal_date", "date_precision", "window", "status",
-           "application_type", "filed_for", "source_url", "pdufa_bio_page", "verified_at"]
+COLUMNS = ["event", "ticker", "company", "drug", "date", "date_precision", "window", "status",
+           "application_type", "filed_for", "date_source_url", "label_source_url", "labels_checked_at",
+           "pdufa_bio_page"]
 
 sys.path.insert(0, HERE)
 
 
 def eastern_today():
+    pin = os.environ.get("PDUFA_ET_DATE", "")
+    if re.match(r"^\d{4}-\d{2}-\d{2}$", pin):
+        return dt.date.fromisoformat(pin)
     try:
         from site_dates import eastern_today as et
         return et()
@@ -60,6 +68,21 @@ def window_label(d, dp):
     return ""
 
 
+def window_end(d, dp):
+    """Last day of the stated window (month, quarter or year), or None."""
+    if not re.match(r"^\d{4}-\d{2}-\d{2}$", str(d or "")) or dp not in ("month", "quarter", "year"):
+        return None
+    y, m = int(d[:4]), int(d[5:7])
+    last = {"month": m, "quarter": ((m - 1) // 3 + 1) * 3, "year": 12}[dp]
+    nxt = dt.date(y + 1, 1, 1) if last == 12 else dt.date(y, last + 1, 1)
+    return nxt - dt.timedelta(days=1)
+
+
+def https(u):
+    u = str(u or "").strip()
+    return u if re.match(r"^https://[^\s<>\"]+$", u) else ""
+
+
 def records(rows, today):
     import app_type_labels as APL
     out = []
@@ -75,24 +98,36 @@ def records(rows, today):
             continue
         at, fi = APL.fields(dd)
         page = str(r.get("url") or "")
+        na = typ == "PDUFA" and str(dd.get("goal_date") or "").strip().lower() == "not announced"
+        if na:
+            dp = "not_announced"
+        status = r.get("st") or ""
+        if typ == "PDUFA" and dp == "day" and d < today.isoformat():
+            # the calendar marks a passed goal with no announced decision "Awaiting"; say the same here
+            status = "Awaiting decision (goal date passed)"
+        elif typ == "PDUFA" and window_end(d, dp) and window_end(d, dp) < today:
+            status = "Awaiting decision (stated window passed)"
+        src = https(dd.get("source_url")) or (https(r.get("url")) if not page.startswith("/") else "")
         out.append({
             "event": "PDUFA goal date" if typ == "PDUFA" else "FDA advisory committee",
             "ticker": r.get("t") or "",
             "company": r.get("company") or "",
             "drug": r.get("name") or "",
-            "goal_date": d if dp == "day" else "",
+            "date": d if dp == "day" else "",
             "date_precision": dp,
             "window": window_label(d, dp),
-            # the calendar marks a passed goal with no announced decision "Awaiting"; say the same here
-            "status": ("Awaiting decision (goal date passed)" if typ == "PDUFA" and dp == "day" and d < today.isoformat()
-                       else r.get("st") or ""),
+            "status": status,
             "application_type": at or "",
             "filed_for": fi or "",
-            "source_url": dd.get("evidence_source_url") or dd.get("source_url") or "",
+            "date_source_url": src,
+            # the publish gate reads the label quotes from evidence_source_url when set, else from the date source
+            "label_source_url": (https(dd.get("evidence_source_url")) or src) if (at or fi) else "",
+            "labels_checked_at": str(dd.get("verified_at") or "")[:10] if (at or fi) else "",
             "pdufa_bio_page": (BASE + page) if page.startswith("/") else "",
-            "verified_at": dd.get("verified_at") or "",
+            "_sort": d,
         })
-    out.sort(key=lambda x: (x["goal_date"] or x["window"][-4:] + "-99", x["ticker"]))
+    # undated goals after dated ones; ties broken by ticker then drug so the order never depends on the dataset's
+    out.sort(key=lambda x: (x["date_precision"] == "not_announced", x.pop("_sort") or "9999", x["ticker"], x["drug"]))
     return out
 
 
@@ -102,7 +137,7 @@ def render(recs):
     w.writeheader()
     for x in recs:
         # a cell that starts with = + - @ is a formula to a spreadsheet; none of ours should, but never let one run
-        w.writerow({k: ("'" + v if isinstance(v, str) and v and v[0] in "=+-@" else v) for k, v in x.items()})
+        w.writerow({k: ("'" + v if isinstance(v, str) and v and v[0] in "=+-@\t\r" else v) for k, v in x.items()})
     return buf.getvalue()
 
 
@@ -110,9 +145,10 @@ def main():
     recs = records(load_rows(), eastern_today())
     body = render(recs)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    old = io.open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else None
+    # utf-8-sig: Excel on Windows reads a BOM-less file as the local code page and garbles ® ’ é
+    old = io.open(OUT, encoding="utf-8-sig", newline="").read() if os.path.exists(OUT) else None
     if old != body:
-        io.open(OUT, "w", encoding="utf-8", newline="").write(body)
+        io.open(OUT, "w", encoding="utf-8-sig", newline="").write(body)
     print(f"{URL}: {len(recs)} upcoming row(s){'' if old != body else ' (unchanged)'}")
     return len(recs)
 
