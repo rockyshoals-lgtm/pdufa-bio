@@ -12,7 +12,7 @@ Facts only, read from the SEC's XBRL company facts (data.sec.gov/api/xbrl/compan
     filing's year-to-date figure from the same fiscal-year start (both named and linked). A year-to-date figure is never
     shown as a quarter, and a quarter is never compared with a year-to-date figure;
 No total and no quarters-of-cash division: the SEC data showed sponsors tagging investments under many names (uniQure's
-$570 million and Vanda's $79 million under none of the usual ones), so any total we built could leave money out; and the "cash and short-term investments" totals some filings tag
+$570 million under none of the us-gaap current-investment concepts), so any total we built could leave money out; and the "cash and short-term investments" totals some filings tag
 (Agios $907 million, Praxis $1.3 billion) are rounded narrative figures that can include long-term holdings.
 The rules are on /methodology#sponsor-cash.
 
