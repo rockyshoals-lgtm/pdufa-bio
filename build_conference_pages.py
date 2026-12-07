@@ -38,6 +38,7 @@ SITE = os.path.join(HERE, "pdufa_site_src")
 sys.path.insert(0, HERE)
 import build_conferences as BC  # noqa: E402
 from site_dates import eastern_today  # noqa: E402
+import title_fit  # noqa: E402
 
 TEMPLATE = os.path.join(SITE, "conference", "AASLD", "index.html")
 CB, CE = "<!--CONFCORE:BEGIN-->", "<!--CONFCORE:END-->"
@@ -179,9 +180,18 @@ def core_html(c, pres, mined):
 def head_bits(c, pres):
     code, name, year = c["code"], c["name"], c["start"][:4]
     city = city_short(c)
-    title = f"{name} {year}: {short_span(c)}" + (f", {city}" if city else "") + ": biotech presenters | pdufa.bio"
-    if len(title) > 100:
-        title = f"{code} {year}: {short_span(c)}" + (f", {city}" if city else "") + ": biotech presenters | pdufa.bio"
+    # 2026-12-07 (SEO thread): Bing cuts a title at 70. A name that already carries the year ("ESMO Congress 2027",
+    # "ASBMR 2027 Annual Meeting") read "ESMO Congress 2027 2027". Forms richest first; the meeting's name, dates and
+    # city outlast "biotech presenters", which outlasts the brand, and the code form comes last.
+    span = short_span(c)
+    span_ny = re.sub(r",\s*" + re.escape(year) + r"$", "", span)   # "Aug 27-30" when the name already says 2027
+    at = f", {city}" if city and city.lower() not in name.lower() else ""
+    forms = []
+    for nm in ((name if re.search(r"\b" + re.escape(year) + r"\b", name) else f"{name} {year}"), f"{code} {year}"):
+        for sp in dict.fromkeys((span, span_ny)):
+            forms += [f"{nm}: {sp}{at}: biotech presenters | pdufa.bio", f"{nm}: {sp}{at}: biotech presenters",
+                      f"{nm}: {sp}{at}"]
+    title = title_fit.fit(forms)
     tail = (f"{len(pres)} biotech presenter{'s' if len(pres) != 1 else ''} sourced to company filings."
             if pres else "Biotech presenters listed as companies announce them in filings and releases.")
     rel = next((k for k in c.get("key_dates") or [] if k.get("kind") == "release"), None)
