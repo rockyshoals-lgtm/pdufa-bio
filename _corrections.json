@@ -1225,6 +1225,13 @@
    "was": "Drug pages listed every pending indication as \"under review\", including indications seen only on clinical-trial readout or conference rows. /drug/povetacicept read \"Indications under review: Generalized myasthenia gravis; IgA nephropathy\", though the FDA application covers IgA nephropathy only; about 585 drug pages carried the same mix-up.",
    "now": "Drug pages now separate the two: an indication on a pending FDA decision date is \"under FDA review\", and one seen only in trials is \"in clinical trials\". /drug/povetacicept reads \"Indication under FDA review: IgA nephropathy. Also in clinical trials for: Generalized myasthenia gravis.\"",
    "source": "Vertex release, November 25, 2026 (the povetacicept BLA in IgA nephropathy, review extended to no later than February 28, 2027); Vertex Q3 2026 release, November 2, 2026 (myasthenia gravis Phase 2 results expected first half of 2027); pdufa.bio data review, December 6, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/ABBV-rinvoq",
+   "was": "RINVOQ (upadacitinib) in nonsegmental vitiligo was described as \"under FDA review\" with \"Date not sourced\", and the calendar listed it as \"Q4 2026 (est.)\", until December 6, 2026.",
+   "now": "The FDA approved RINVOQ for adults and children 12 years and older with nonsegmental vitiligo on November 23, 2026. The page says so and links /fda-decision/ABBV-2026-11-23; the estimated calendar row is removed.",
+   "source": "FDA approval letter, NDA 211675/S-032, November 23, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf); AbbVie release, November 23, 2026"
   }
  ],
  "legacy": [
