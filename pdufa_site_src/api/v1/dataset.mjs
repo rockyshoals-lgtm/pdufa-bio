@@ -12046,15 +12046,15 @@ export default [
   "id": "readout_cris_2026-12-31",
   "t": "CRIS",
   "company": "Curis Inc",
-  "d": "2026-12-31",
-  "dp": "month",
-  "name": "emavusertib (CA-4948) + zanubrutinib TakeAim CLL (CA-4948-203) Initial data",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "emavusertib (CA-4948) + zanubrutinib, TakeAim CLL (CA-4948-203) Initial data",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.prnewswire.com/news-releases/curis-provides-third-quarter-2026-business-update-302938385.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "url": "https://www.prnewswire.com/news-releases/curis-to-present-initial-data-from-the-takeaim-cll-study-on-december-14-2026-302958824.html",
+  "ua": "2026-12-07T16:52:55Z",
   "_d": {
    "nct_id": {
     "nct": "NCT07271667",
@@ -12067,21 +12067,32 @@ export default [
    "indication": "Frontline chronic lymphocytic leukemia",
    "market_cap_usd": null,
    "source": "company guidance (company release)",
-   "guided_precision": "month",
+   "guided_precision": "day",
    "guided_form": "press release",
-   "guided_filed": "2026-11-12",
+   "guided_filed": "2026-12-07",
    "program": "emavusertib (CA-4948) + zanubrutinib",
    "accession": "0001108205-26-000061",
-   "guidance_text": "TakeAim CLL ... To date, 12 patients have been enrolled in the study with initial data expected in December 2026.",
-   "source_url": "https://www.prnewswire.com/news-releases/curis-provides-third-quarter-2026-business-update-302938385.html",
+   "guidance_text": "Curis to Present Initial Data from the TakeAim CLL Study on December 14, 2026",
+   "source_url": "https://www.prnewswire.com/news-releases/curis-to-present-initial-data-from-the-takeaim-cll-study-on-december-14-2026-302958824.html",
    "ta_basis": "ClinicalTrials.gov conditions: Chronic Lymphocytic Leukemia, B-cell Malignancies",
-   "guided_window": "2026-12",
-   "guided_label": "December 2026",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, December 14, 2026, at 8:00 a.m. ET",
    "readout_described": "Initial data",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Curis PRN 2026-11-12; quote verbatim under 'TakeAim CLL' (Ph2 emavusertib + zanubrutinib); NCT07271667 sponsor Curis, emavusertib+zanubrutinib CLL; no newer release.",
-   "nct_stated": "NCT07271667"
-  },
-  "dm": "2026-12"
+   "red_team": "2026-12-07: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Curis's Dec. 7, 2026 PR Newswire release (WebFetch): headline verbatim names TakeAim CLL initial data on December 14, 2026; FMP's newswire text gives 'on Monday, December 14, 2026, at 8:00 a.m.'; matches row readout_cris_2026-12-31 (emavusertib + zanubrutinib, CA-4948-203).",
+   "nct_stated": "NCT07271667",
+   "date_history": [
+    {
+     "date": "2026-12-31",
+     "note": "date the row was keyed on when created"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-07",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-07): “Monday, December 14, 2026, at 8:00 a.m. ET”. Was 2026-12-31 (month)."
+    }
+   ],
+   "date_quote": "December 14, 2026"
+  }
  },
  {
   "id": "readout_enta_2026-12-31",
@@ -49304,6 +49315,41 @@ export default [
    ],
    "review": "Denali Therapeutics reported this readout on 2026-12-07: “Denali Therapeutics Announces Positive Topline Results from Pivotal Phase 1/2 Study of Zafinofusp Alfa (DNL126) in Sanfilippo Syndrome Type A (MPS IIIA)” (press release).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416243/0/en/denali-therapeutics-announces-positive-topline-results-from-pivotal-phase-1-2-study-of-zafinofusp-alfa-dnl126-in-sanfilippo-syndrome-type-a-mps-iiia.html"
+  }
+ },
+ {
+  "id": "readout_eprx_2026-12-07",
+  "t": "EPRX",
+  "company": "Eupraxia Pharmaceuticals",
+  "d": "2026-12-07",
+  "dp": "day",
+  "name": "EP-104GI Phase 2b RESOLVE (placebo-controlled portion) Interim analysis, 24-week primary…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/07/3416141/0/en/eupraxia-pharmaceuticals-achieves-statistical-significance-in-the-primary-endpoint-and-in-multiple-secondary-endpoints-on-interim-analysis-of-its-resolve-2b-trial.html",
+  "ua": "2026-12-07T16:50:54Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Eosinophilic esophagitis (EoE)",
+   "market_cap_usd": null,
+   "program": "EP-104GI",
+   "trial": "RESOLVE Phase 2b (placebo-controlled portion)",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416141/0/en/eupraxia-pharmaceuticals-achieves-statistical-significance-in-the-primary-endpoint-and-in-multiple-secondary-endpoints-on-interim-analysis-of-its-resolve-2b-trial.html",
+   "readout_described": "Interim analysis, 24-week primary endpoint",
+   "reported_quote": "Eupraxia Pharmaceuticals Inc. (\"Eupraxia\" or the \"Company\") (Nasdaq:EPRX) (TSX:EPRX), a clinical-stage biotechnology company leveraging its proprietary Diffusphere™ technology designed to optimize local, controlled drug delivery for applications with significant unmet need, today announced that the interim analysis from the ongoing Phase 2b placebo-controlled portion of the RESOLVE trial met its primary endpoint for EoEHSS grade and stage in the 120mg dose group at 24 weeks.",
+   "date_quote": "Dec. 07, 2026",
+   "red_team": "2026-12-07: release re-opened by an independent red-team pass; headline, result quote and date checked. Opened the GlobeNewswire release (WebFetch, independent pass): headline, dateline Dec. 07, 2026 06:30 ET, EP-104GI, EoE, RESOLVE Phase 2b placebo-controlled portion, interim analysis meeting the primary endpoint (EoEHSS grade p=0.025, stage p=0.041, 120mg vs placebo at week 24) all match. Quote is…",
+   "date_history": [
+    {
+     "date": "2026-12-07",
+     "note": "created 2026-12-07 from the company's release of 2026-12-07, which reports this readout"
+    }
+   ],
+   "review": "Eupraxia Pharmaceuticals reported this readout on 2026-12-07: “Eupraxia Pharmaceuticals Achieves Statistical Significance in the Primary Endpoint and in Multiple Secondary Endpoints on Interim Analysis of its RESOLVE 2b Trial” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416141/0/en/eupraxia-pharmaceuticals-achieves-statistical-significance-in-the-primary-endpoint-and-in-multiple-secondary-endpoints-on-interim-analysis-of-its-resolve-2b-trial.html"
   }
  }
 ];
