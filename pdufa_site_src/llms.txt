@@ -63,7 +63,7 @@ date is a deadline, not a prediction: the FDA can act before it, on it, or after
 - 2026-12-18: CAMRF (Camurus AB), CAM2029 (octreotide) - acromegaly (NDA resubmission). Indication: Acromegaly. https://www.pdufa.bio/pdufa/CAMRF-cam2029-acromegaly
 - 2026-12-19: HNSBF (Hansa Biopharma AB), Imlifidase - kidney transplant desensitization (BLA). Indication: Highly sensitized patients awaiting kidney transplantation. https://www.pdufa.bio/pdufa/HNSBF-imlifidase
 - 2026-12-22: MLYS (Mineralys Therapeutics, Inc.), Lorundrostat. Indication: Hypertension. https://www.pdufa.bio/pdufa/MLYS-lorundrostat
-- 2026-12-23: GILD (Gilead Sciences, Inc.), Anito-cel (anitocabtagene autoleucel). Indication: Relapsed or refractory multiple myeloma (fourth-line), BCMA CAR-T. https://www.pdufa.bio/pdufa/GILD-anito-cel
+- 2026-12-23: GILD (Gilead Sciences, Inc.), Anito-cel (anitocabtagene autoleucel). https://www.pdufa.bio/pdufa/GILD-anito-cel
 - 2026-12-27: PRAX (Praxis Precision Medicines Inc.), Relutrigine (PRAX-562) - (EMBOLD). Indication: Developmental epileptic encephalopathies (DEEs). https://www.pdufa.bio/pdufa/PRAX-relutrigine
 - 2026-12-27: VTRS (Viatris Inc.), MR-107A-02 (fast-acting meloxicam). Indication: Moderate-to-severe acute pain (non-opioid). https://www.pdufa.bio/pdufa/VTRS-mr-107a-02
 - 2026-12-30: COGT (Cogent Biosciences), Bezuclastinib (CGT9486) - (SUMMIT). Indication: Nonadvanced systemic mastocytosis (NonAdvSM). https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit
@@ -72,6 +72,7 @@ Full list: https://www.pdufa.bio/calendar
 
 ## Latest FDA decisions in our archive
 
+- RHHBY, Gazyva (obinutuzumab) - systemic lupus erythematosus (ALLEGORY): Approved, FDA action 2026-12-04. https://www.pdufa.bio/fda-decision/RHHBY-2026-12-04
 - PYPD, D-PLEX100 - prevention of surgical site infections: Approved, FDA action 2026-11-24. https://www.pdufa.bio/fda-decision/PYPD-2026-11-24
 - COGT, Bezuclastinib + sunitinib - (PEAK): Approved, FDA action 2026-11-24. https://www.pdufa.bio/fda-decision/COGT-2026-11-24
 - RHHBY, Giredestrant (lidERA): Approved, FDA action 2026-11-23. https://www.pdufa.bio/fda-decision/RHHBY-2026-11-23
@@ -79,7 +80,6 @@ Full list: https://www.pdufa.bio/calendar
 - CAPR, Deramiocel (CAP-1002) - (HOPE-3): CRL, FDA action 2026-11-20. https://www.pdufa.bio/fda-decision/CAPR-2026-11-20
 - REGN, Cemdisiran (C5 RNAi) - (NIMBLE): Approved, FDA action 2026-11-18. https://www.pdufa.bio/fda-decision/REGN-2026-11-18
 - GSK, Neladalkib (NVL-655) - (ALKOVE-1): Approved, FDA action 2026-11-17. https://www.pdufa.bio/fda-decision/GSK-2026-11-17
-- TEVA, IGALMI (dexmedetomidine sublingual film) - (SERENITY At-Home): Approved, FDA action 2026-11-13. https://www.pdufa.bio/fda-decision/TEVA-2026-11-16
 
 Full archive: https://www.pdufa.bio/decisions
 
