@@ -54,7 +54,7 @@ def main():
               "app_type_quote": "Biologics License Application (BLA) submission, which is under review with a "
                                 "Prescription Drug User Fee Act (PDUFA) target date of December 23, 2026",
               "indication_quote": "study of anito-cel in people who received three or more prior lines of therapy",
-              "filed_indication": "Relapsed or refractory multiple myeloma, after three or more prior lines of therapy",
+              "filed_indication": "Relapsed or refractory multiple myeloma after three or more prior lines of therapy",
               "verified_at": DAY})
     if g.get("indication") == OLD_IND:
         g["indication"] = NEW_IND

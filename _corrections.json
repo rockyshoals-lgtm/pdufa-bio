@@ -1442,6 +1442,13 @@
    "was": "The anito-cel (anitocabtagene autoleucel) PDUFA row gave the indication as “Relapsed or refractory multiple myeloma (fourth-line)”, while Gilead's release says the study enrolled people who received three or more prior lines of therapy (4L+).",
    "now": "The indication reads “after three or more prior lines of therapy (4L+)”, in the release's own words.",
    "source": "Gilead and Kite release, Business Wire, November 4, 2026 (https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/)"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/drug/anito-cel",
+   "was": "The anito-cel and annamycin drug pages called a generic name (anitocabtagene autoleucel, naxtarubicin) “the brand name” and said it was the name carried “since FDA approval”. Neither drug is approved.",
+   "now": "Each of those pages now says the name is another name for the same drug. Five pages for approved drugs (Rezdiffra, XPOVIO, VOQUEZNA, VOXZOGO, BRUKINSA) still say brand name, without the approval clause.",
+   "source": "Gilead and Kite release, Business Wire, November 4, 2026: the BLA for anitocabtagene autoleucel is under FDA review (https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/)"
   }
  ],
  "legacy": [
