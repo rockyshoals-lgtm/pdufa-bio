@@ -3047,11 +3047,11 @@
    }
   },
   "readout_jspr_2027-03-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-08",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea031473601ex99-1.htm",
+   "by": "manual",
+   "note": "Re-read Jasper's Dec 8 2026 release (8-K Ex. 99.1): it guides interim 13-week IgAN data in early January 2027 and does not mention or change the updated IgAN data guided for the first quarter of 2027 in the Nov 16 release, which still carries that quote."
   },
   "readout_jspr_2026-12-31-briquilima": {
    "checked": "2026-12-02",
