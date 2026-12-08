@@ -1300,6 +1300,12 @@ jobs:
       - name: "Event links go to the event's own page (one page per event)"
         run: python retarget_event_links.py
 
+      # 2026-12-08 (SEO thread): a decided /pdufa/ page drops off every date list and was left with no inbound link
+      # but /sitemap (16 such orphans). Each decision page links back to the event page its decided banner names.
+      # After retarget_event_links.py (event pages' own URLs), before the sitemap. tests/test_decision_links_event_page.py.
+      - name: "Decision pages link back to their PDUFA date page"
+        run: python link_decision_event_page.py
+
       # 2026-11-18 (design red team, change 5): every link to a decision page whose outcome was inferred from the price
       # move, or whose page cites no source, carries an "Inferred" or "Unsourced" badge wherever it is listed. After
       # every writer of those lists (archive, calendar, hubs, drug pages, /sitemap). tests/test_provenance_badges.py.
