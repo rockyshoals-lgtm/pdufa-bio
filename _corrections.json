@@ -1428,6 +1428,13 @@
    "was": "The Cellectar CLR 125 Phase 1b row still showed initial data as due in the fourth quarter of 2026 after Cellectar announced initial dosimetry data on December 2, 2026.",
    "now": "Marked Reported December 2, 2026, linking Cellectar's release, which puts further safety and activity results in the first half of 2027.",
    "source": "https://www.globenewswire.com/news-release/2026/12/02/3413860/29076/en/cellectar-biosciences-to-present-two-posters-highlighting-initial-clinical-data-from-phase-1b-trial-of-clr-125-in-triple-negative-breast-cancer-tnbc-patients-at-the-san-antonio-bre.html"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/pdufa/GILD-yeztugo",
+   "was": "The FAQ on 15 open PDUFA date pages called an already-approved product a “candidate under FDA review” (for example Yeztugo, IDVYNSO and Joenja), although each pending application is a supplement or a new presentation of a drug the FDA has already approved.",
+   "now": "Each FAQ now says the company's supplemental application (sNDA or sBLA), or its NDA, is under FDA review, and explains what a supplement is.",
+   "source": "Each row's own application type, from the sponsor's filing or release cited on the page"
   }
  ],
  "legacy": [
