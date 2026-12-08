@@ -11724,9 +11724,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/zipalertinib": {
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/zircaix": {
