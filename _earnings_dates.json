@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-08T19:27:57Z",
+"fetched": "2026-12-08T21:46:36Z",
 "from": "2024-01-01",
 "parser_version": 9,
 "tickers": {
@@ -6384,6 +6384,13 @@
 "url": "https://www.globenewswire.com/news-release/2026/11/05/3396206/0/en/ani-pharmaceuticals-reports-third-quarter-2026-financial-results.html"
 }
 ],
+"tracked": true
+},
+"ANIX": {
+"backfilled": "2026-12-08",
+"name": "Anixa Biosciences",
+"read": "2026-12-08",
+"releases": [],
 "tracked": true
 },
 "ANL": {
@@ -50729,6 +50736,20 @@
 "timing_words": null,
 "title": "Teva to Host Conference Call to Discuss Third Quarter 2026 Financial Results on November 3, 2026 at 8 a.m. ET",
 "url": "https://www.globenewswire.com/news-release/2026/09/23/3367868/0/en/teva-to-host-conference-call-to-discuss-third-quarter-2026-financial-results-on-november-3-2026-at-8-a-m-et.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Fourth Quarter and Full Year 2026",
+"period_key": "2026Q4+FY",
+"published_et": "2026-12-08 16:30",
+"report_date": "2027-01-27",
+"site": "globenewswire.com",
+"stem": "Teva",
+"timing": null,
+"timing_words": null,
+"title": "Teva to Host Conference Call to Discuss Fourth Quarter and Full Year 2026 Financial Results on January 27, 2027 at 8 a.m. ET",
+"url": "https://www.globenewswire.com/news-release/2026/12/08/3417790/0/en/teva-to-host-conference-call-to-discuss-fourth-quarter-and-full-year-2026-financial-results-on-january-27-2027-at-8-a-m-et.html"
 }
 ],
 "tracked": true

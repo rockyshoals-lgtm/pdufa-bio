@@ -5939,6 +5939,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/alpha-lactalbumin-breast": {
+"checked": "2026-12-08",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/alt-803": {
 "checked": "2026-12-07",
 "crawled": null,
