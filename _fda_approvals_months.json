@@ -17843,6 +17843,31 @@
 ]
 },
 {
+"app": "NDA213246",
+"brand": "Retevmo",
+"generic": "selpercatinib",
+"sponsor": "Eli Lilly And Co",
+"kind": "efficacy supplement",
+"sub": "SUPPL-18",
+"class": "Efficacy",
+"date": "2026-11-16",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018,218160Orig1s009ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "40MG"
+},
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "80MG"
+}
+]
+},
+{
 "app": "NDA218160",
 "brand": "Retevmo",
 "generic": "selpercatinib",
@@ -17882,31 +17907,6 @@
 },
 {
 "form": "TABLET",
-"route": "ORAL",
-"strength": "80MG"
-}
-]
-},
-{
-"app": "NDA213246",
-"brand": "Retevmo",
-"generic": "selpercatinib",
-"sponsor": "Eli Lilly And Co",
-"kind": "efficacy supplement",
-"sub": "SUPPL-18",
-"class": "Efficacy",
-"date": "2026-11-16",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018,218160Orig1s009ltr.pdf",
-"label": "",
-"priority": "STANDARD",
-"products": [
-{
-"form": "CAPSULE",
-"route": "ORAL",
-"strength": "40MG"
-},
-{
-"form": "CAPSULE",
 "route": "ORAL",
 "strength": "80MG"
 }
@@ -18281,7 +18281,7 @@
 "sub": "SUPPL-68",
 "class": "Efficacy",
 "date": "2026-11-27",
-"letter": "",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/021588Orig1s068ltr_rev1rev2LNF.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021588s68lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -18343,8 +18343,8 @@
 "sub": "SUPPL-32",
 "class": "Efficacy",
 "date": "2026-12-02",
-"letter": "",
-"label": "",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032, 213051Orig1s035ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18378,9 +18378,89 @@
 "strength": "3MG"
 }
 ]
+},
+{
+"app": "BLA761377",
+"brand": "Eydenzelt",
+"generic": "aflibercept-boav",
+"sponsor": "Celltrion Inc",
+"kind": "new application",
+"sub": "ORIG-2",
+"class": "Type 3 - New Dosage Form",
+"date": "2026-12-03",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761377Orig2s000ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "2MG(0.05ML"
+}
+]
+},
+{
+"app": "BLA761435",
+"brand": "Jyelei",
+"generic": "aflibercept-cyyn",
+"sponsor": "Alvotech Usa Inc",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "",
+"date": "2026-12-03",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435Orig1s000ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INTRAVITREAL",
+"strength": "2MG(0.05ML/ of 40MG/ML)"
+}
+]
+},
+{
+"app": "NDA219758",
+"brand": "Velexbru",
+"generic": "tirabrutinib",
+"sponsor": "Deciphera Pharms",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 1 - New Molecular Entity",
+"date": "2026-12-03",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219758Orig1s000ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "80MG"
+}
+]
+},
+{
+"app": "BLA125486",
+"brand": "Gazyva",
+"generic": "obinutuzumab",
+"sponsor": "Genentech",
+"kind": "efficacy supplement",
+"sub": "SUPPL-42",
+"class": "Efficacy",
+"date": "2026-12-04",
+"letter": "",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "1000MG/40ML"
+}
+]
 }
 ],
-"openfda_total": 10,
+"openfda_total": 27,
 "complete": true
 }
 }

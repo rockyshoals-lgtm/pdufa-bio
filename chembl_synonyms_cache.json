@@ -7087,5 +7087,9 @@
  "inb-100": {
   "name": "INB-100",
   "synonyms": []
+ },
+ "alpha-lactalbumin-breast": {
+  "name": "alpha-lactalbumin breast",
+  "synonyms": []
  }
 }
