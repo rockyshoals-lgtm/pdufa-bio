@@ -49585,5 +49585,40 @@ export default [
     }
    ]
   }
+ },
+ {
+  "id": "readout_anix_2026-12-08",
+  "t": "ANIX",
+  "company": "Anixa Biosciences, Inc.",
+  "d": "2026-12-08",
+  "dp": "day",
+  "name": "alpha-lactalbumin breast cancer vaccine Phase 1 (completed) data, SABCS presentation",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/anixa-biosciences-announces-positive-data-from-completed-breast-cancer-vaccine-phase-1-trial-at-2026-san-antonio-breast-cancer-symposium-302960928.html",
+  "ua": "2026-12-08T18:52:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Breast cancer",
+   "market_cap_usd": null,
+   "program": "alpha-lactalbumin breast cancer vaccine",
+   "trial": "Phase 1 (completed)",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.prnewswire.com/news-releases/anixa-biosciences-announces-positive-data-from-completed-breast-cancer-vaccine-phase-1-trial-at-2026-san-antonio-breast-cancer-symposium-302960928.html",
+   "readout_described": "Data, SABCS presentation",
+   "reported_quote": "Anixa Biosciences Announces Positive Data from Completed Breast Cancer Vaccine Phase 1 Trial at 2026 San Antonio Breast Cancer Symposium",
+   "date_quote": "Dec. 8, 2026",
+   "red_team": "2026-12-08: release re-opened by an independent red-team pass; headline, result quote and date checked. Opened the Dec 8 2026 PR Newswire release (WebFetch): og:title exact match, dateline SAN JOSE, Calif., Dec. 8, 2026 and NASDAQ: ANIX read verbatim; meta-date 18:31 UTC. Grep shows no ANIX readout row in dataset.mjs.",
+   "date_history": [
+    {
+     "date": "2026-12-08",
+     "note": "created 2026-12-08 from the company's release of 2026-12-08, which reports this readout"
+    }
+   ],
+   "review": "Anixa Biosciences, Inc. reported this readout on 2026-12-08: “Anixa Biosciences Announces Positive Data from Completed Breast Cancer Vaccine Phase 1 Trial at 2026 San Antonio Breast Cancer Symposium” (press release).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/anixa-biosciences-announces-positive-data-from-completed-breast-cancer-vaccine-phase-1-trial-at-2026-san-antonio-breast-cancer-symposium-302960928.html"
+  }
  }
 ];
