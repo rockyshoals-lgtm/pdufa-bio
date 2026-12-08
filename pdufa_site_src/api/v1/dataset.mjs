@@ -10894,11 +10894,11 @@ export default [
    "source_wire_url": "https://www.businesswire.com/news/home/20261125185870/en/",
    "source_note": "Extension found 2026-11-26 by the press-release watch; the date is the sponsor's own statement and is a latest date (\"no later than\"), so a decision can come earlier.",
    "app_type": "BLA",
-   "app_type_quote": "The biologics license application for accelerated approval of povetacicept for adults with IgAN is under priority",
+   "app_type_quote": "has accepted its Biologics License Application (BLA) submission for povetacicept",
    "filed_indication": "IgA nephropathy (IgAN) in adults, accelerated approval",
-   "indication_quote": "The biologics license application for accelerated approval of povetacicept for adults with IgAN is under priority",
-   "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm",
-   "verified_at": "2026-12-06"
+   "indication_quote": "in adults with immunoglobulin A nephropathy (IgAN)",
+   "evidence_source_url": "https://www.businesswire.com/news/home/20260601424914/en",
+   "verified_at": "2026-12-08"
   }
  },
  {
@@ -11604,7 +11604,7 @@ export default [
   "_d": {
    "review": "BLA accepted; pivotal Phase 2 iMMagine-1",
    "note": "PDUFA action date stated by the sponsor",
-   "indication": "Relapsed or refractory multiple myeloma (fourth-line), BCMA CAR-T",
+   "indication": "Relapsed or refractory multiple myeloma after three or more prior lines of therapy (4L+), BCMA CAR-T",
    "market_cap_usd": 214243688796.0,
    "source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
    "source": "Gilead and Kite release, Business Wire, November 4, 2026",
@@ -11619,10 +11619,11 @@ export default [
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "BLA",
-   "app_type_quote": "The BLA for anito-cel as a fourth-line treatment for patients with relapsed or refractory multiple myeloma",
-   "filed_indication": "Relapsed or refractory multiple myeloma, fourth line",
-   "indication_quote": "The BLA for anito-cel as a fourth-line treatment for patients with relapsed or refractory multiple myeloma",
-   "verified_at": "2026-12-06"
+   "app_type_quote": "Biologics License Application (BLA) submission, which is under review with a Prescription Drug User Fee Act (PDUFA) target date of December 23, 2026",
+   "filed_indication": "Relapsed or refractory multiple myeloma, after three or more prior lines of therapy",
+   "indication_quote": "study of anito-cel in people who received three or more prior lines of therapy",
+   "verified_at": "2026-12-08",
+   "evidence_source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/"
   }
  },
  {
