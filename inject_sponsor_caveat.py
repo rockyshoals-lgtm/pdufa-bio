@@ -99,6 +99,8 @@ def main():
 CB, CE = "<!--SCAV:", "-->"
 # \s* not ' ': a calendar label pass can drop the space before the tag, and a remover that missed it doubled the tag
 # on /calendar and /calendar/2026/december (2026-12-08 rebuild); every copy goes, then exactly one is written back.
+# The tag is its own line (display:block): fix_calendar_row_labels.py rewrites the label text up to the first tag and
+# drops the space, which ran the label into the tag ("(SUMMIT)Cogent expects ...").
 _CAL_OLD = re.compile(r'\s*<span class="scav"><!--SCAV:[^>]*--><span[^>]*>[^<]*</span></span>')
 
 
@@ -126,7 +128,7 @@ def tag_calendar(rows):
         for url, (rid, txt) in tags.items():
             rx = re.compile(r'(<a class="row" href="' + re.escape(url) + r'"[^>]*>\s*<div class="t">.*?<div class="d">)(.*?)(</div>)', re.S)
             out = rx.sub(lambda m: m.group(1) + m.group(2) + f' <span class="scav">{CB}{_html.escape(rid)}{CE}'
-                         f'<span style="color:#f0c86a;font-size:11.5px">{_html.escape(txt)}</span></span>' + m.group(3),
+                         f'<span style="display:block;margin-top:2px;color:#f0c86a;font-size:11.5px">{_html.escape(txt)}</span></span>' + m.group(3),
                          out, count=1)
         if out != doc:
             io.open(cp, "w", encoding="utf-8").write(out)
