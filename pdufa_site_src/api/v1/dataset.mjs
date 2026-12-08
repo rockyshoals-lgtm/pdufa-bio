@@ -10894,11 +10894,11 @@ export default [
    "source_wire_url": "https://www.businesswire.com/news/home/20261125185870/en/",
    "source_note": "Extension found 2026-11-26 by the press-release watch; the date is the sponsor's own statement and is a latest date (\"no later than\"), so a decision can come earlier.",
    "app_type": "BLA",
-   "app_type_quote": "The biologics license application for accelerated approval of povetacicept for adults with IgAN is under priority",
+   "app_type_quote": "has accepted its Biologics License Application (BLA) submission for povetacicept",
    "filed_indication": "IgA nephropathy (IgAN) in adults, accelerated approval",
-   "indication_quote": "The biologics license application for accelerated approval of povetacicept for adults with IgAN is under priority",
-   "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm",
-   "verified_at": "2026-12-06"
+   "indication_quote": "in adults with immunoglobulin A nephropathy (IgAN)",
+   "evidence_source_url": "https://www.businesswire.com/news/home/20260601424914/en",
+   "verified_at": "2026-12-08"
   }
  },
  {
@@ -11604,7 +11604,7 @@ export default [
   "_d": {
    "review": "BLA accepted; pivotal Phase 2 iMMagine-1",
    "note": "PDUFA action date stated by the sponsor",
-   "indication": "Relapsed or refractory multiple myeloma (fourth-line), BCMA CAR-T",
+   "indication": "Relapsed or refractory multiple myeloma after three or more prior lines of therapy (4L+), BCMA CAR-T",
    "market_cap_usd": 214243688796.0,
    "source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
    "source": "Gilead and Kite release, Business Wire, November 4, 2026",
@@ -11619,10 +11619,11 @@ export default [
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "BLA",
-   "app_type_quote": "The BLA for anito-cel as a fourth-line treatment for patients with relapsed or refractory multiple myeloma",
-   "filed_indication": "Relapsed or refractory multiple myeloma, fourth line",
-   "indication_quote": "The BLA for anito-cel as a fourth-line treatment for patients with relapsed or refractory multiple myeloma",
-   "verified_at": "2026-12-06"
+   "app_type_quote": "Biologics License Application (BLA) submission, which is under review with a Prescription Drug User Fee Act (PDUFA) target date of December 23, 2026",
+   "filed_indication": "Relapsed or refractory multiple myeloma after three or more prior lines of therapy",
+   "indication_quote": "study of anito-cel in people who received three or more prior lines of therapy",
+   "verified_at": "2026-12-08",
+   "evidence_source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/"
   }
  },
  {
@@ -12649,9 +12650,9 @@ export default [
   "type": "PDUFA",
   "ta": "Immunology",
   "cap": "Large",
-  "st": "Upcoming",
-  "ua": "2026-12-04T12:57:56Z",
-  "url": "/pdufa/RHHBY-gazyva",
+  "st": "Decided",
+  "ua": "2026-12-08T17:28:43Z",
+  "url": "/fda-decision/RHHBY-2026-12-04",
   "_d": {
    "indication": "Systemic lupus erythematosus (SLE)",
    "brand": "Gazyva",
@@ -12668,8 +12669,21 @@ export default [
    "app_type_quote": "has accepted the company’s supplemental Biologics License Application (sBLA) for Gazyva ® (obinutuzumab) for the treatment of systemic lupus erythematosus (SLE)",
    "filed_indication": "Systemic lupus erythematosus (SLE)",
    "indication_quote": "for the treatment of systemic lupus erythematosus (SLE)",
-   "verified_at": "2026-12-06"
-  }
+   "verified_at": "2026-12-06",
+   "decision_date_unsourced": true,
+   "trial": "ALLEGORY",
+   "indication_short": "systemic lupus erythematosus",
+   "title_indication": "Systemic Lupus Erythematosus",
+   "decision_source": "Roche media release, December 4, 2026",
+   "decision_source_url": "https://www.roche.com/media/releases/med-cor-2026-12-04",
+   "announcement": "Roche and Genentech releases, December 4, 2026",
+   "announcement_url": "https://www.roche.com/media/releases/med-cor-2026-12-04",
+   "decision_quote": "Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today that the US Food and Drug Administration (FDA) has approved Gazyva/Gazyvaro (obinutuzumab) for the treatment of moderate-to-severe systemic lupus erythematosus (SLE) in adult patients who are receiving standard therapy",
+   "decision_note": "Roche's and Genentech's releases are dated December 4, 2026 and do not state the FDA's action day; the day will be taken from Drugs@FDA when the supplement posts. The goal was guided only to December 2026, so no early or late margin is stated.",
+   "seo_desc": "Gazyva (obinutuzumab) was approved by the FDA for moderate-to-severe systemic lupus erythematosus in adults receiving standard therapy, per Roche's release of December 4, 2026."
+  },
+  "oc": "Approved",
+  "dcd": "2026-12-04"
  },
  {
   "id": "readout_slgl_2026-12-31",
@@ -26826,15 +26840,15 @@ export default [
   "id": "readout_clrb_2026-12-31",
   "t": "CLRB",
   "company": "Cellectar Biosciences, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-02",
+  "dp": "day",
   "name": "CLR 125 (CLR 121125), iodine-125 Auger emitter Phase 1b dose-finding Phase 1b data at a…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/10/3399351/29076/en/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/02/3413860/29076/en/cellectar-biosciences-to-present-two-posters-highlighting-initial-clinical-data-from-phase-1b-trial-of-clr-125-in-triple-negative-breast-cancer-tnbc-patients-at-the-san-antonio-bre.html",
+  "ua": "2026-12-08T17:38:04Z",
   "_d": {
    "nct_id": null,
    "indication": "Refractory triple-negative breast cancer",
@@ -26850,16 +26864,22 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/11/10/3399351/29076/en/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates.html",
    "source": "company guidance (company release)",
    "readout_described": "Phase 1b data at a medical meeting",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GNW Q3 release (Nov 10 2026 07:15 ET): 'Initial dosimetry, and safety data from the dose-escalation Phase 1b trial are expected to be shared in the fourth quarter of 2026 at a medical meeting.' No later CLRB release on CLR 125.",
+   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GNW Q3 release (Nov 10 2026 07:15 ET): 'Initial dosimetry, and safety data from the dose-escalation Phase 1b trial are expected to be shared in the fourth quarter of 2026 at a medical meeting.' No later CLRB release on CLR 125.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-10)"
+    },
+    {
+     "date": "2026-12-02",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-02 reports this readout: “Cellectar Biosciences to Present Two Posters Highlighting Initial Clinical Data from Phase 1b Trial of CLR 125 in Triple Negative Breast Cancer (TNBC) Patients at the San Antonio Breast Cancer Symposium”. A reported row carries the day it was reported. Was 2026-12-31 (quarter, fourth quarter of 2026)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Refractory triple-negative breast cancer"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as Refractory triple-negative breast cancer",
+   "review": "Cellectar announced initial first-in-human dosimetry data from the Phase 1b CLR 125 trial on December 2, 2026, with two posters at SABCS (December 8 to 11): “Selective tumor uptake demonstrated by first-in-human dosimetry data from Phase 1b clinical trial of CLR 125 in TNBC”. Cellectar says “Additional patient safety and antitumor activity results anticipated in 1H 2027” (company release, GlobeNewswire).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413860/29076/en/cellectar-biosciences-to-present-two-posters-highlighting-initial-clinical-data-from-phase-1b-trial-of-clr-125-in-triple-negative-breast-cancer-tnbc-patients-at-the-san-antonio-bre.html"
+  }
  },
  {
   "id": "readout_clrb_2026-12-15",
@@ -27736,40 +27756,46 @@ export default [
   "id": "readout_jspr_2026-12-31",
   "t": "JSPR",
   "company": "Jasper Therapeutics, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2027-01-31",
+  "dp": "month",
   "name": "Vensobafusp alfa (KP104) Phase 2 renal basket study, Stage 1 Interim IgAN data",
   "type": "Readout",
   "ta": "Nephrology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea031473601ex99-1.htm",
+  "ua": "2026-12-08T17:38:04Z",
   "_d": {
    "nct_id": null,
    "indication": "IgA nephropathy",
    "market_cap_usd": null,
    "program": "Vensobafusp alfa (KP104)",
    "trial": "Phase 2 renal basket study, Stage 1",
-   "guided_precision": "quarter",
-   "guided_window": "2026-Q4",
-   "guided_label": "fourth quarter of 2026",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-16",
-   "guidance_text": "Jasper expects to report interim IgAN data from Stage 1 of the renal basket study in the fourth quarter of 2026",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "source": "company guidance (company release)",
+   "guided_precision": "month",
+   "guided_window": "2027-01",
+   "guided_label": "early January 2027",
+   "guided_form": "8-K",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "Interim 13-week Phase 2 proof-of-concept data of vensobafusp alfa (KP104) in IgAN patients expected in early January 2027",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea031473601ex99-1.htm",
+   "source": "company guidance (SEC filing)",
    "readout_described": "Interim IgAN data",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GlobeNewswire Jasper Q3 release (Nov 16, 2026): exact quote present. Only later JSPR release is a conference notice (11-24); no IgAN data released yet.",
+   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GlobeNewswire Jasper Q3 release (Nov 16, 2026): exact quote present. Only later JSPR release is a conference notice (11-24); no IgAN data released yet.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-16)"
+    },
+    {
+     "date": "2027-01-31",
+     "changed": "2026-12-08",
+     "why": "Re-sourced to the company's newest statement (8-K 2026-12-08): “Interim 13-week Phase 2 proof-of-concept data of vensobafusp alfa (KP104) in IgAN patients expected in early January 2027”. Was 2026-12-31 (quarter, fourth quarter of 2026)."
     }
    ],
-   "ta_basis": "Company release: indication stated as IgA nephropathy"
+   "ta_basis": "Company release: indication stated as IgA nephropathy",
+   "date_quote": "Interim 13-week Phase 2 proof-of-concept data of vensobafusp alfa (KP104) in IgAN patients expected in early January 2027"
   },
-  "dm": "2026-12"
+  "dm": "2027-01"
  },
  {
   "id": "readout_jspr_2027-03-31",
@@ -31988,39 +32014,46 @@ export default [
   "id": "readout_ocs_2026-12-31",
   "t": "OCS",
   "company": "Oculis Holding AG",
-  "d": "2026-12-31",
-  "dp": "year",
+  "d": "2027-01-31",
+  "dp": "month",
   "name": "licaminlimab PREDICT-1 registrational symptoms trial topline results",
   "type": "Readout",
   "ta": "Ophthalmology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/03/3394805/0/en/oculis-reports-q3-2026-financial-results-and-builds-momentum-toward-multiple-upcoming-pipeline-catalysts.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417199/0/en/r-d-day-highlights-advances-in-precision-dry-eye-treatment-and-eye-to-brain-neuroprotection.html",
+  "ua": "2026-12-08T17:38:04Z",
   "_d": {
    "nct_id": null,
    "indication": "TNFR1-mediated dry eye disease",
    "market_cap_usd": null,
    "program": "licaminlimab",
    "trial": "PREDICT-1 registrational symptoms trial",
-   "guided_precision": "year",
-   "guided_window": "2026",
-   "guided_label": "around year-end 2026",
+   "guided_precision": "month",
+   "guided_window": "2027-01",
+   "guided_label": "early January 2027",
    "guided_form": "press release",
-   "guided_filed": "2026-11-03",
-   "guidance_text": "Topline results are anticipated around year-end 2026.",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/03/3394805/0/en/oculis-reports-q3-2026-financial-results-and-builds-momentum-toward-multiple-upcoming-pipeline-catalysts.html",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "topline results are expected by the beginning of January 2027",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417199/0/en/r-d-day-highlights-advances-in-precision-dry-eye-treatment-and-eye-to-brain-neuroprotection.html",
    "source": "company guidance (company release)",
    "readout_described": "topline results",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Oculis 11/3/2026 release: 'Topline results are anticipated around year-end 2026' for PREDICT-1 registrational symptoms trial (phase not stated) in TNFR1-mediated DED. OCS on Nasdaq; 12/8 R&D Day announced, no results yet.",
+   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Oculis 11/3/2026 release: 'Topline results are anticipated around year-end 2026' for PREDICT-1 registrational symptoms trial (phase not stated) in TNFR1-mediated DED. OCS on Nasdaq; 12/8 R&D Day announced, no results yet.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-03)"
+    },
+    {
+     "date": "2027-01-31",
+     "changed": "2026-12-08",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-08): “topline results are expected by the beginning of January 2027”. Was 2026-12-31 (year, around year-end 2026)."
     }
    ],
-   "ta_basis": "Company release: indication stated as TNFR1-mediated dry eye disease"
-  }
+   "ta_basis": "Company release: indication stated as TNFR1-mediated dry eye disease",
+   "date_quote": "topline results are expected by the beginning of January 2027"
+  },
+  "dm": "2027-01"
  },
  {
   "id": "readout_maze_2027-12-31",
@@ -34022,15 +34055,15 @@ export default [
   "id": "readout_olma_2026-12-09",
   "t": "OLMA",
   "company": "Olema Pharmaceuticals, Inc.",
-  "d": "2026-12-09",
+  "d": "2026-12-08",
   "dp": "day",
   "name": "OP-3136 (KAT6A/B inhibitor), monotherapy and combination Phase 1 data, SABCS poster…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html",
+  "ua": "2026-12-08T17:38:04Z",
   "_d": {
    "nct_id": null,
    "indication": "ER+/HER2- advanced breast cancer",
@@ -34047,29 +34080,36 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Phase 1 data, SABCS poster P1-4-16",
    "date_quote": "Wednesday, December 9, 2026, 12:30 PM – 2:00 PM CT/11:30 AM – 1:00 PM ET",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Olema IR 11/04/2026 release: phase 1 OP-3136 monotherapy/combination, poster P1-4-16, Wed Dec 9, 2026 12:30-2:00 PM CT; SABCS program confirms Poster Session 1 is Wed Dec 9 12:30-2:00 PM.",
+   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Olema IR 11/04/2026 release: phase 1 OP-3136 monotherapy/combination, poster P1-4-16, Wed Dec 9, 2026 12:30-2:00 PM CT; SABCS program confirms Poster Session 1 is Wed Dec 9 12:30-2:00 PM.",
    "date_history": [
     {
      "date": "2026-12-09",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout: “Olema Oncology Announces Data Highlighting Advancement of Palazestrant and OP-3136 Programs at the 2026 San Antonio Breast Cancer Symposium”. A reported row carries the day it was reported. Was 2026-12-09 (day, Wednesday, December 9, 2026, 12:30 PM-2:00 PM CT (SABCS…)."
     }
    ],
-   "ta_basis": "Company release: indication stated as ER+/HER2- advanced breast cancer"
+   "ta_basis": "Company release: indication stated as ER+/HER2- advanced breast cancer",
+   "review": "Olema released these data on December 8, 2026 at 12:00 PM ET, ahead of the SABCS poster (poster P1-4-16, Wednesday, December 9, 2026, 11:30 AM to 1:00 PM ET): “OP-3136 showed promising anti-tumor activity, both as a monotherapy and in combination with fulvestrant” (company release, GlobeNewswire).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
   }
  },
  {
   "id": "readout_olma_2026-12-10",
   "t": "OLMA",
   "company": "Olema Pharmaceuticals, Inc.",
-  "d": "2026-12-10",
+  "d": "2026-12-08",
   "dp": "day",
   "name": "palazestrant (OP-1250) + everolimus Phase 1b/2 combination data, SABCS poster P4-13-28",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html",
+  "ua": "2026-12-08T17:38:04Z",
   "_d": {
    "nct_id": null,
    "indication": "ER+/HER2- advanced or metastatic breast cancer",
@@ -34086,29 +34126,36 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "combination data, SABCS poster P4-13-28",
    "date_quote": "Thursday, December 10, 2026, 5:00 PM - 6:30 PM CT/6:00 PM - 7:30 PM ET",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Olema release: palazestrant + everolimus phase 1b/2, poster P4-13-28, Thu Dec 10, 2026 5:00-6:30 PM CT (matches SABCS Poster Session 4).",
+   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Olema release: palazestrant + everolimus phase 1b/2, poster P4-13-28, Thu Dec 10, 2026 5:00-6:30 PM CT (matches SABCS Poster Session 4).",
    "date_history": [
     {
      "date": "2026-12-10",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout: “Olema Oncology Announces Data Highlighting Advancement of Palazestrant and OP-3136 Programs at the 2026 San Antonio Breast Cancer Symposium”. A reported row carries the day it was reported. Was 2026-12-10 (day, Thursday, December 10, 2026, 5:00 PM-6:30 PM CT (SABCS…)."
     }
    ],
-   "ta_basis": "Company release: indication stated as ER+/HER2- advanced or metastatic breast cancer"
+   "ta_basis": "Company release: indication stated as ER+/HER2- advanced or metastatic breast cancer",
+   "review": "Olema released these data on December 8, 2026 at 12:00 PM ET, ahead of the SABCS poster (poster P4-13-28, Thursday, December 10, 2026, 6:00 to 7:30 PM ET): “Efficacy data are mature; median progression-free survival (PFS) was 13.3 months overall” (company release, GlobeNewswire).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
   }
  },
  {
   "id": "readout_olma_2026-12-11",
   "t": "OLMA",
   "company": "Olema Pharmaceuticals, Inc.",
-  "d": "2026-12-11",
+  "d": "2026-12-08",
   "dp": "day",
   "name": "palazestrant (OP-1250) + atirmociclib Phase 1b combination data, SABCS poster spotlight…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html",
+  "ua": "2026-12-08T17:38:04Z",
   "_d": {
    "nct_id": null,
    "indication": "ER+/HER2- advanced or metastatic breast cancer",
@@ -34125,14 +34172,21 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "combination data, SABCS poster spotlight PS10-11",
    "date_quote": "Friday, December 11, 2026, 7:00 AM - 8:30 AM CT/8:00 AM - 9:30 AM ET",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Olema release: palazestrant + atirmociclib phase 1b, poster spotlight PS10-11, Fri Dec 11, 2026 7:00-8:30 AM CT (matches SABCS Spotlight 10).",
+   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Olema release: palazestrant + atirmociclib phase 1b, poster spotlight PS10-11, Fri Dec 11, 2026 7:00-8:30 AM CT (matches SABCS Spotlight 10).",
    "date_history": [
     {
      "date": "2026-12-11",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout: “Olema Oncology Announces Data Highlighting Advancement of Palazestrant and OP-3136 Programs at the 2026 San Antonio Breast Cancer Symposium”. A reported row carries the day it was reported. Was 2026-12-11 (day, Friday, December 11, 2026, 7:00 AM-8:30 AM CT (SABCS))."
     }
    ],
-   "ta_basis": "Company release: indication stated as ER+/HER2- advanced or metastatic breast cancer"
+   "ta_basis": "Company release: indication stated as ER+/HER2- advanced or metastatic breast cancer",
+   "review": "Olema released these data on December 8, 2026 at 12:00 PM ET, ahead of the SABCS poster (presentation PS10-11, Friday, December 11, 2026, 8:00 to 9:30 AM ET): “Preliminary antitumor activity was encouraging and data continue to mature.” (company release, GlobeNewswire).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
   }
  },
  {
@@ -45647,9 +45701,9 @@ export default [
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261129405521/en/Agenus-to-Present-Expanded-Outcomes-Analysis-of-BOTBAL-Across-Historically-Immunotherapy-Resistant-Solid-Tumors-at-ESMO-Asia-Congress-2026/",
-  "ua": "2026-12-02T04:18:09Z",
+  "st": "Reported",
+  "url": "https://www.businesswire.com/news/home/20261205960571/en/",
+  "ua": "2026-12-08T17:38:04Z",
   "_d": {
    "nct_id": null,
    "indication": "Historically immunotherapy-resistant advanced solid tumors",
@@ -45666,13 +45720,20 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Expanded outcomes analysis, ESMO Asia 2026 rapid oral 242RO",
    "date_quote": "Presentation Date & Time: December 6, 2026, from 10:55 - 11:00 a.m. SGT | December 5, 9:55–10:00 p.m. EST",
-   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Agenus release: 242RO title fragment and SGT time line verbatim; it also prints 'December 5, 9:55-10:00 p.m. EST' (ET conversion crosses midnight back to Dec 5; local Singapore day is Dec 6). Trial is the >400-patient Phase 1b BOT+BAL study across five tumor types; release names no NCT and no…",
+   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Agenus release: 242RO title fragment and SGT time line verbatim; it also prints 'December 5, 9:55-10:00 p.m. EST' (ET conversion crosses midnight back to Dec 5; local Singapore day is Dec 6). Trial is the >400-patient Phase 1b BOT+BAL study across five tumor types; release names no NCT and no…",
    "date_history": [
     {
      "date": "2026-12-05",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-29)"
+    },
+    {
+     "date": "2026-12-05",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-05 reports this readout: “Agenus Reports Long-Term Survival and Broad Clinical Activity with BOT+BAL Across Five Historically Immunotherapy-Resistant Cancers at ESMO Asia 2026”. A reported row carries the day it was reported. Was 2026-12-05 (day, December 6, 2026, 10:55-11:00 a.m. SGT = December 5,…)."
     }
-   ]
+   ],
+   "review": "Agenus released its ESMO Asia 2026 expanded outcomes analysis of botensilimab plus balstilimab on December 5, 2026 at 9:50 PM ET: “Agenus Reports Long-Term Survival and Broad Clinical Activity with BOT+BAL Across Five Historically Immunotherapy-Resistant Cancers at ESMO Asia 2026” (company release, Business Wire).",
+   "reported_source_url": "https://www.businesswire.com/news/home/20261205960571/en/"
   }
  },
  {
