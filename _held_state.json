@@ -1,6 +1,6 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 101,
+ "consecutive_held_runs": 106,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
   {
@@ -98,7 +98,7 @@
    "source": "drug_pages",
    "row_id": "drug:cabotegravir",
    "key": "cabotegravir|openfda:20261116",
-   "text": "/drug/cabotegravir openfda:20261116 AP 20261116 (SUPPL-18, class EFFICACY)",
+   "text": "/drug/cabotegravir openfda:20261116 AP 20261116 (SUPPL-10, class EFFICACY)",
    "first_seen": "2026-11-27T08:26:54Z"
   },
   {
@@ -113,20 +113,6 @@
    "row_id": "pdufa_rhhby_2026-12-31_sle",
    "key": "pdufa_rhhby_2026-12-31_sle|https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste",
    "text": "[decision] 2026-12-04 \"FDA Approves Genentech’s Gazyva for Systemic Lupus Erythematosus, the Most Common Form of Lupus\" [Gazyva] https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste",
-   "first_seen": "2026-12-04T18:51:59Z"
-  },
-  {
-   "source": "fmp_press",
-   "row_id": "pdufa_rhhby_2026-12-31_sle",
-   "key": "pdufa_rhhby_2026-12-31_sle|https://www.globenewswire.com/news-release/2026/12/04/3415768/0/en/fda-approves-roche-s-gazyva-gazyvaro-for-systemic-lupus-erythematosus-the-most-common-form-of-lupus.html",
-   "text": "[decision] 2026-12-04 11:45:00 ET \"FDA approves Roche's Gazyva/Gazyvaro for systemic lupus erythematosus, the most common form of lupus\" [Gazyva] https://www.globenewswire.com/news-release/2026/12/04/3415768/0/en/fda-approves-roche-s-gazyva-gazyvaro-for-systemic-lupus-erythematosus-the-most-common-form-of-lupus.html",
-   "first_seen": "2026-12-04T18:51:59Z"
-  },
-  {
-   "source": "fmp_press",
-   "row_id": "pdufa_rhhby_2026-12-31_sle",
-   "key": "pdufa_rhhby_2026-12-31_sle|https://www.businesswire.com/news/home/20261204794822/en/FDA-Approves-Genentech%E2%80%99s-Gazyva-for-Systemic-Lupus-Erythematosus-the-Most-Common-Form-of-Lupus/",
-   "text": "[decision] 2026-12-04 11:45:00 ET \"FDA Approves Genentech's Gazyva for Systemic Lupus Erythematosus, the Most Common Form of Lupus\" [Gazyva] https://www.businesswire.com/news/home/20261204794822/en/FDA-Approves-Genentech%E2%80%99s-Gazyva-for-Systemic-Lupus-Erythematosus-the-Most-Common-Form-of-Lupus/",
    "first_seen": "2026-12-04T18:51:59Z"
   }
  ],

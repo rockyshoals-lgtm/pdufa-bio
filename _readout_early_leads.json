@@ -1,7 +1,7 @@
 {
  "_note": "Leads only, never published: a sponsor headline with results language for a trial whose registry or company-guided window is still open. Verify the release is this trial's readout (not an interim, a different stage or a different trial) before a row is changed. Written by resolve_past_readouts.py.",
- "checked": "2026-12-07",
- "rows_checked": 692,
+ "checked": "2026-12-08",
+ "rows_checked": 691,
  "leads": [
   {
    "id": "readout_idya_2027-04-15",
@@ -12,7 +12,7 @@
    "headline": "IDEAYA Biosciences and Servier Announce Data From Three Clinical Trials at ESMO 2026 Supporting the Potential of Darovasertib to Become a Foundational New Therapy for Patients Across the Treatment Jou",
    "date": "2026-10-19",
    "url": "https://www.prnewswire.com/news-releases/ideaya-biosciences-and-servier-announce-data-from-three-clinical-trials-at-esmo-2026-supporting-the-potential-of-darovasertib-to-become-a-foundational-new-therapy-for-patients-across-the-treatment-journey-of-uveal-melanoma-302911853.html",
-   "found": "2026-12-07"
+   "found": "2026-12-08"
   },
   {
    "id": "readout_vktx_2027-07-15",
@@ -23,7 +23,7 @@
    "headline": "Viking Therapeutics Announces Positive Topline Results from Maintenance Study of GLP-1/GIP Agonist VK2735 Demonstrating the Promise of Multiple Maintenance Dosing Regimens",
    "date": "2026-09-22",
    "url": "https://www.prnewswire.com/news-releases/viking-therapeutics-announces-positive-topline-results-from-maintenance-study-of-glp-1gip-agonist-vk2735-demonstrating-the-promise-of-multiple-maintenance-dosing-regimens-302885584.html",
-   "found": "2026-12-07"
+   "found": "2026-12-08"
   },
   {
    "id": "readout_nvcr_2027-08-15",
@@ -34,7 +34,7 @@
    "headline": "Novocure Announces Topline Data from the Phase 3 TRIDENT Trial Evaluating Earlier Use of Tumor Treating Fields Therapy in Newly Diagnosed Glioblastoma",
    "date": "2026-06-18",
    "url": "https://www.businesswire.com/news/home/20260618609714/en/Novocure-Announces-Topline-Data-from-the-Phase-3-TRIDENT-Trial-Evaluating-Earlier-Use-of-Tumor-Treating-Fields-Therapy-in-Newly-Diagnosed-Glioblastoma/",
-   "found": "2026-12-07"
+   "found": "2026-12-08"
   },
   {
    "id": "readout_dnli_2027-03-31",
@@ -45,7 +45,7 @@
    "headline": "Denali Therapeutics Announces Positive Topline Results from Pivotal Phase 1/2 Study of Zafinofusp Alfa (DNL126) in Sanfilippo Syndrome Type A (MPS IIIA)",
    "date": "2026-12-07",
    "url": "https://www.globenewswire.com/news-release/2026/12/07/3416243/0/en/denali-therapeutics-announces-positive-topline-results-from-pivotal-phase-1-2-study-of-zafinofusp-alfa-dnl126-in-sanfilippo-syndrome-type-a-mps-iiia.html",
-   "found": "2026-12-07"
+   "found": "2026-12-08"
   }
  ]
 }

@@ -1,6 +1,8 @@
-# Google Search Console: request indexing for these, in order (2026-12-07 Eastern).
+# Google Search Console: request indexing for these, in order (2026-12-08 Eastern).
 # About 10 requests a day per property. Then run: python build_google_request_list.py --requested <paths>
-# Skipped: 165 known indexed (_google_indexed.json), 50 requested in the last 7 days.
+# Skipped: 175 known indexed (_google_indexed.json), 40 requested in the last 7 days.
+https://www.pdufa.bio/fda-approvals/2026/december	# FDA approvals in December 2026
+https://www.pdufa.bio/crl/2026/december	# CRLs in December 2026
 https://www.pdufa.bio/calendar/2026/july	# hub (calendar)
 https://www.pdufa.bio/calendar/2026/june	# hub (calendar)
 https://www.pdufa.bio/calendar/2027/april	# hub (calendar)
@@ -9,5 +11,3 @@ https://www.pdufa.bio/calendar/2027/may	# hub (calendar)
 https://www.pdufa.bio/condition/cardiovascular	# hub (condition)
 https://www.pdufa.bio/condition/cns-neurology	# hub (condition)
 https://www.pdufa.bio/condition/hematology	# hub (condition)
-https://www.pdufa.bio/condition/immunology	# hub (condition)
-https://www.pdufa.bio/condition/infectious-disease	# hub (condition)

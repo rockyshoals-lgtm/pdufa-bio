@@ -17451,7 +17451,7 @@
 "complete": true
 },
 "2026-11": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-08",
 "items": [
 {
 "app": "BLA761433",
@@ -17843,31 +17843,6 @@
 ]
 },
 {
-"app": "NDA213246",
-"brand": "Retevmo",
-"generic": "selpercatinib",
-"sponsor": "Eli Lilly And Co",
-"kind": "efficacy supplement",
-"sub": "SUPPL-18",
-"class": "Efficacy",
-"date": "2026-11-16",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018,218160Orig1s009ltr.pdf",
-"label": "",
-"priority": "STANDARD",
-"products": [
-{
-"form": "CAPSULE",
-"route": "ORAL",
-"strength": "40MG"
-},
-{
-"form": "CAPSULE",
-"route": "ORAL",
-"strength": "80MG"
-}
-]
-},
-{
 "app": "NDA218160",
 "brand": "Retevmo",
 "generic": "selpercatinib",
@@ -17907,6 +17882,31 @@
 },
 {
 "form": "TABLET",
+"route": "ORAL",
+"strength": "80MG"
+}
+]
+},
+{
+"app": "NDA213246",
+"brand": "Retevmo",
+"generic": "selpercatinib",
+"sponsor": "Eli Lilly And Co",
+"kind": "efficacy supplement",
+"sub": "SUPPL-18",
+"class": "Efficacy",
+"date": "2026-11-16",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018,218160Orig1s009ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "40MG"
+},
+{
+"form": "CAPSULE",
 "route": "ORAL",
 "strength": "80MG"
 }
@@ -18332,7 +18332,7 @@
 "complete": true
 },
 "2026-12": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-08",
 "items": [
 {
 "app": "NDA213051",

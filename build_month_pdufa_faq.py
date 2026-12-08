@@ -150,7 +150,7 @@ def parse_rows(doc):
         am = re.search(r"FDA action (\w{3}) (\d{1,2}), (\d{4})", tt)
         if am and am.group(1) in MON3:
             act = dt.date(int(am.group(3)), MON3[am.group(1)], int(am.group(2)))
-        d = re.sub(r'<span class="dm">.*?</span></span>', "", d, flags=re.S)
+        d = re.sub(r'<span class="(?:dm|scav)">.*?</span></span>', "", d, flags=re.S)
         outcome = ""
         om = re.match(r'\s*<span[^>]*>([^<]*)</span>\s*:\s*', d)
         if om:

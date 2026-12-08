@@ -85,7 +85,7 @@ def ahead_rows(doc, today):
         # 2026-10-18: the row's "goal date moved from ..." tag (inject_goal_date_moves.py) is row furniture, not
         # the event's name; strip it before the name is taken.
         dfrag = re.search(r'<div class="d">(.*?)</div>', frag, re.S)
-        desc = text_of(re.sub(r'<span class="dm">.*?</span></span>', "", dfrag.group(1), flags=re.S)) if dfrag else t
+        desc = text_of(re.sub(r'<span class="(?:dm|scav)">.*?</span></span>', "", dfrag.group(1), flags=re.S)) if dfrag else t
         out.append((href.group(1), ticker, desc, d, qq))
     return out
 
