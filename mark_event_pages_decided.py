@@ -403,6 +403,33 @@ def main():
                and str(r.get("st", "")).lower() == "decided" and r.get("dcd")]
     archive = load_archive()
     hand = load_hand_links()
+    # 2026-12-08 red team (RHHBY-gazyva-pmn): enrich_event_pages.py writes the sibling note
+    # ("Also under FDA review from ...: Gazyva, Dec 2026") on PENDING pages only and never
+    # revisits a decided one, so the note outlived the sibling's own decision. A decided page's
+    # note is rebuilt from the siblings still pending, and removed when none is.
+    import event_pages as EP            # noqa: E402
+    import enrich_event_pages as EN     # noqa: E402
+    sib_groups = {}
+    for x in EP.pending_rows(rows):
+        sib_groups.setdefault((str(x.get("t") or "").upper(), EP.drug_token(x)), []).append(x)
+
+    def sib_note(r, doc):
+        if "<!--SIB:BEGIN-->" not in doc:
+            return doc
+        sibs = [x for x in sib_groups.get((str(r.get("t") or "").upper(), EP.drug_token(r)), [])
+                if x.get("id") != r.get("id")]
+        html_ = ""
+        if sibs:
+            parts = []
+            for x in sorted(sibs, key=lambda x: x.get("d") or ""):
+                xu = EP.resolve(x)
+                tr = (x.get("_d") or {}).get("trial")
+                lab = f"{EN.esc(EP.drug_of(x))}" + (f" ({EN.esc(tr)})" if tr else "") + f", {EN.esc(EN.pretty(x))}"
+                parts.append(f'<a href="{EN.esc(xu)}">{lab}</a>' if xu else lab)
+            html_ = ('<!--SIB:BEGIN--><p class="note" style="margin:8px 0">Also under FDA review from '
+                     f'{EN.esc(r.get("company") or str(r.get("t") or "").upper())}, as a separate application: '
+                     + "; ".join(parts) + ".</p><!--SIB:END-->")
+        return re.sub(r"<!--SIB:BEGIN-->.*?<!--SIB:END-->", lambda m: html_, doc, flags=re.S)
 
     changed = skipped = 0
     for p in sorted(glob.glob(os.path.join(SITE, "pdufa", "*", "index.html"))):
@@ -656,6 +683,8 @@ def main():
                 _gw = ""
         new = decided_language(new, tk, page_drug, word, dcd, goal, archive_only,
                                goal_sourced=goal_ok, goal_window=_gw)
+        if not archive_only:
+            new = sib_note(r, new)
         if acted != dcd:
             new = new.replace(f"approved by the FDA on {pretty(dcd)}", f"approved by the FDA on {pretty(acted)}")
             # Audit 2026-10-03 (Tier 0 acceptance, 2.3, 3.1): the title, sub line and key fact said
