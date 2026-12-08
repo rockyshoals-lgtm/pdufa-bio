@@ -27806,15 +27806,15 @@ export default [
   "id": "readout_jspr_2026-12-31-briquilima",
   "t": "JSPR",
   "company": "Jasper Therapeutics, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-08",
+  "dp": "day",
   "name": "Briquilimab Phase 1/2 case control study Initial data",
   "type": "Readout",
   "ta": "Immunology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea0314736-8k_jasper.htm",
+  "ua": "2026-12-08T14:59:40Z",
   "_d": {
    "nct_id": null,
    "indication": "Conditioning for HSCT in SCID",
@@ -27835,11 +27835,17 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-16)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (quarter)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Conditioning for HSCT in SCID"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as Conditioning for HSCT in SCID",
+   "review": "Jasper Therapeutics, Inc. reported this readout on 2026-12-08: “positive preliminary topline results from its study evaluating briquilimab as a non-chemotherapeutic conditioning agent” (SEC filing (Form 8-K)).",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea0314736-8k_jasper.htm"
+  }
  },
  {
   "id": "readout_kod_2026-12-31",
@@ -49471,6 +49477,44 @@ export default [
    ],
    "review": "AbbVie Inc. reported this readout on 2026-12-08: “AbbVie Presents Full Phase 3 LUNA Results Showing 3 in 4 Women on AQUIPTA® (atogepant) Had at Least 50% Fewer Menstrual Migraine Days” (press release).",
    "reported_source_url": "https://www.prnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-showing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migraine-days-302959564.html"
+  }
+ },
+ {
+  "id": "readout_inab_2026-12-13",
+  "t": "INAB",
+  "company": "IN8bio, Inc.",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "INB-100 Phase 1 (expansion) Updated Phase 1 clinical data (ASH 2026 poster, Abstract 4173)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417146/0/en/in8bio-to-present-updated-phase-1-clinical-data-from-inb-100-at-the-2026-ash-annual-meeting.html",
+  "ua": "2026-12-08T14:59:40Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "High-risk leukemia after haploidentical HSCT",
+   "market_cap_usd": null,
+   "program": "INB-100",
+   "trial": "Phase 1 (expansion)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Sunday, December 13, 2026, 6:00–8:00 p.m. CT (= 7:00–9:00…",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "IN8bio to Present Updated Phase 1 Clinical Data from INB-100 at the 2026 ASH Annual Meeting",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417146/0/en/in8bio-to-present-updated-phase-1-clinical-data-from-inb-100-at-the-2026-ash-annual-meeting.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated Phase 1 clinical data (ASH 2026 poster, Abstract 4173)",
+   "date_quote": "Sunday, December 13, 2026",
+   "red_team": "2026-12-08: source re-opened by an independent red-team pass; quote, program, timing and date checked. Release fully read: headline (exact og:title match), dateline Dec. 08, 2026, Abstract 4173, Date/Time 'Sunday, December 13, 2026, 6:00–8:00 p.m. CT', INB-100 updated Phase 1 data. dataset.mjs has no INAB row, so new.",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-08 from the company's own statement (press release 2026-12-08)"
+    }
+   ]
   }
  }
 ];
