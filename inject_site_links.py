@@ -52,6 +52,9 @@ A = 'style="color:#9ec5ff;text-decoration:none"'
 
 SITE_LINKS = [
     ("FDA calendar 2026", "/calendar"), ("2027 PDUFA dates", "/calendar/2027"), ("FDA decisions today", "/fda-decisions-today"),
+    # 2026-12-08 (SEO thread): /calendar/2025 (208 decisions, demand "pdufa dates 2025") had no inbound link but /sitemap;
+    # Google URL Inspection Dec 7: "URL is unknown to Google", referring page "None detected"
+    ("2025 PDUFA calendar", "/calendar/2025"),
     ("This week", "/fda-approval-decisions-this-week"), ("This month", "/fda-this-month"),
     # 2026-11-21 (round 4, internal links): each of these had ONE inbound link site-wide
     ("PDUFA date changes", "/pdufa-date-changes"), ("Trial success rates", "/clinical-trial-success-rates"),
@@ -88,7 +91,7 @@ SITE_LINKS = [
 # layout lives in inject_mobile_polish.py's stylesheet (.pd-browse). Every SITE_LINKS href belongs to one group;
 # tests/test_browse_footer.py fails if one does not.
 SITE_GROUPS = [
-    ("Calendar", ["/calendar", "/calendar/2027", "/fda-decisions-today", "/fda-approval-decisions-this-week",
+    ("Calendar", ["/calendar", "/calendar/2027", "/calendar/2025", "/fda-decisions-today", "/fda-approval-decisions-this-week",
                   "/fda-this-month", "/earnings"]),
     ("Decisions", ["/decisions/2026", "/decisions/2025", "/pdufa-date-changes", "/fda-approval-letters",
                    "/fda-approval-rate"]),
