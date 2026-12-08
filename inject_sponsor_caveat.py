@@ -97,7 +97,9 @@ def main():
 
 
 CB, CE = "<!--SCAV:", "-->"
-_CAL_OLD = re.compile(r' <span class="scav"><!--SCAV:[^>]*--><span[^>]*>[^<]*</span></span>')
+# \s* not ' ': a calendar label pass can drop the space before the tag, and a remover that missed it doubled the tag
+# on /calendar and /calendar/2026/december (2026-12-08 rebuild); every copy goes, then exactly one is written back.
+_CAL_OLD = re.compile(r'\s*<span class="scav"><!--SCAV:[^>]*--><span[^>]*>[^<]*</span></span>')
 
 
 def tag_calendar(rows):
