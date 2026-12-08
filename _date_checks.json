@@ -3033,17 +3033,17 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_jspr_2026-12-31": {
-   "checked": "2026-12-02",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "checked": "2026-12-08",
+   "verdict": "FIXED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea031473601ex99-1.htm",
+   "by": "manual",
+   "note": "Jasper's Dec 8 2026 release (8-K Ex. 99.1): \"Interim 13-week Phase 2 proof-of-concept data of vensobafusp alfa (KP104) in IgAN patients expected in early January 2027\". Row moved from Q4 2026 to January 2027 (month window) on Dec 8 with a /corrections entry.",
    "prior": {
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-    "by": "red team 2026-11-25",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    "by": "auto re-check (recheck_upcoming_dates.py)",
+    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial"
    }
   },
   "readout_jspr_2027-03-31": {
@@ -3051,7 +3051,13 @@
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea031473601ex99-1.htm",
    "by": "manual",
-   "note": "Re-read Jasper's Dec 8 2026 release (8-K Ex. 99.1): it guides interim 13-week IgAN data in early January 2027 and does not mention or change the updated IgAN data guided for the first quarter of 2027 in the Nov 16 release, which still carries that quote."
+   "note": "Re-read Jasper's Dec 8 2026 release (8-K Ex. 99.1): it moves the interim 13-week IgAN data to early January 2027 and does not mention or withdraw the updated IgAN data guided for the first quarter of 2027; the Nov 16 release still says \"updated data in the first quarter of 2027\".",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-25"
+   }
   },
   "readout_jspr_2026-12-31-briquilima": {
    "checked": "2026-12-02",
@@ -3852,17 +3858,17 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_ocs_2026-12-31": {
-   "checked": "2026-12-03",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/03/3394805/0/en/oculis-reports-q3-2026-financial-results-and-builds-momentum-toward-multiple-upcoming-pipeline-catalysts.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "checked": "2026-12-08",
+   "verdict": "FIXED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417199/0/en/r-d-day-highlights-advances-in-precision-dry-eye-treatment-and-eye-to-brain-neuroprotection.html",
+   "by": "manual",
+   "note": "Oculis R&D Day release, Dec 8 2026: \"topline results are expected by the beginning of January 2027\". Row moved from Q4 2026 to January 2027 (month window) on Dec 8 with a /corrections entry.",
    "prior": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-03",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/03/3394805/0/en/oculis-reports-q3-2026-financial-results-and-builds-momentum-toward-multiple-upcoming-pipeline-catalysts.html",
-    "by": "red team 2026-11-26",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    "by": "auto re-check (recheck_upcoming_dates.py)",
+    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial"
    }
   },
   "readout_maze_2027-12-31": {
