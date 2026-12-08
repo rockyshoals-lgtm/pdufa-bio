@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 630,
-"last_sha": "b89cf5e009fbdd64e4b8978dc41d12da4ac67c6e",
-"last_ts": "2026-12-07 20:55 ET",
+"versions": 633,
+"last_sha": "ecc17af6744440483f62e8fa4132eea20292283a",
+"last_ts": "2026-12-08 01:02 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -41682,6 +41682,78 @@
 "name": "EP-104GI Phase 2b RESOLVE (placebo-controlled portion) Interim analysis, 24-week primary…",
 "st_was": "",
 "st_now": "Reported"
+},
+{
+"sha": "77bad9160c18d66e6a70f9000767085b54581cf2",
+"ts": "2026-12-08 00:32 ET",
+"id": "readout_alxo_2026-12-31",
+"field": "d",
+"old": "2026-12-31",
+"new": "2026-12-08",
+"t": "ALXO",
+"name": "ALX2004 (EGFR-targeted antibody-drug conjugate) Phase 1 ALX2004 dose-escalation Initial…",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "77bad9160c18d66e6a70f9000767085b54581cf2",
+"ts": "2026-12-08 00:32 ET",
+"id": "readout_alxo_2026-12-31",
+"field": "dp",
+"old": "month",
+"new": "day",
+"t": "ALXO",
+"name": "ALX2004 (EGFR-targeted antibody-drug conjugate) Phase 1 ALX2004 dose-escalation Initial…",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "77bad9160c18d66e6a70f9000767085b54581cf2",
+"ts": "2026-12-08 00:32 ET",
+"id": "readout_alxo_2026-12-31",
+"field": "name",
+"old": "ALX2004 Phase 1 dose-escalation safety and early efficacy data",
+"new": "ALX2004 (EGFR-targeted antibody-drug conjugate) Phase 1 ALX2004 dose-escalation Initial…",
+"t": "ALXO",
+"name": "ALX2004 (EGFR-targeted antibody-drug conjugate) Phase 1 ALX2004 dose-escalation Initial…",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "77bad9160c18d66e6a70f9000767085b54581cf2",
+"ts": "2026-12-08 00:32 ET",
+"id": "readout_alxo_2026-12-31",
+"field": "url",
+"old": "https://www.globenewswire.com/news-release/2026/11/16/3403470/0/en/alx-oncology-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+"new": "https://www.globenewswire.com/news-release/2026/12/07/3416840/0/en/alx-oncology-to-host-kol-webinar-highlighting-initial-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors-on-december-8-2026.html",
+"t": "ALXO",
+"name": "ALX2004 (EGFR-targeted antibody-drug conjugate) Phase 1 ALX2004 dose-escalation Initial…",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "77bad9160c18d66e6a70f9000767085b54581cf2",
+"ts": "2026-12-08 00:32 ET",
+"id": "readout_alxo_2026-12-31",
+"field": "source_url",
+"old": "https://www.globenewswire.com/news-release/2026/11/16/3403470/0/en/alx-oncology-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+"new": "https://www.globenewswire.com/news-release/2026/12/07/3416840/0/en/alx-oncology-to-host-kol-webinar-highlighting-initial-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors-on-december-8-2026.html",
+"t": "ALXO",
+"name": "ALX2004 (EGFR-targeted antibody-drug conjugate) Phase 1 ALX2004 dose-escalation Initial…",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "ecc17af6744440483f62e8fa4132eea20292283a",
+"ts": "2026-12-08 01:02 ET",
+"id": "conf_sabcs_2026-12-08",
+"field": "st",
+"old": "Scheduled",
+"new": "In progress",
+"t": "SABCS",
+"name": "San Antonio Breast Cancer Symposium",
+"st_was": "Scheduled",
+"st_now": "In progress"
 }
 ]
 }
