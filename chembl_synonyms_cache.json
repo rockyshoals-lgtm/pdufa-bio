@@ -7074,5 +7074,22 @@
    "LY-3437943",
    "LY3437943"
   ]
+ },
+ "atogepant": {
+  "name": "atogepant",
+  "synonyms": [
+   "AGN-241689",
+   "Aquipta",
+   "MK-8031",
+   "Qulipta"
+  ]
+ },
+ "inb-100": {
+  "name": "INB-100",
+  "synonyms": []
+ },
+ "alpha-lactalbumin-breast": {
+  "name": "alpha-lactalbumin breast",
+  "synonyms": []
  }
 }

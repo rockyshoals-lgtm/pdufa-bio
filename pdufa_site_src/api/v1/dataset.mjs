@@ -745,7 +745,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESC",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-08-31",
    "location": "Munich, DE",
@@ -781,7 +781,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ERS",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-09-09",
    "location": "Barcelona, ES",
@@ -866,7 +866,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WCLC",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-09-15",
    "location": "Seoul, KR",
@@ -1017,7 +1017,7 @@ export default [
    "resolution": {
     "state": "no_topline",
     "checked": "2026-12-08",
-    "searched": "27 sponsor press releases (FMP) through 2026-12-08; ClinicalTrials.gov 2026-12-08"
+    "searched": "28 sponsor press releases (FMP) through 2026-12-08; ClinicalTrials.gov 2026-12-08"
    }
   },
   "dm": "2026-06"
@@ -1151,9 +1151,9 @@ export default [
    "cash_runway_months": 15.82,
    "days_to_decision": -22,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -1494,9 +1494,9 @@ export default [
    "cash_runway_months": 11.41,
    "days_to_decision": -10,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -1548,9 +1548,9 @@ export default [
    "cash_runway_months": 4.93,
    "days_to_decision": -10,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -1697,9 +1697,9 @@ export default [
    "cash_runway_months": null,
    "days_to_decision": -108,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -1953,7 +1953,7 @@ export default [
    "resolution": {
     "state": "no_topline",
     "checked": "2026-12-08",
-    "searched": "123 sponsor press releases (FMP) through 2026-12-08; ClinicalTrials.gov 2026-12-08"
+    "searched": "124 sponsor press releases (FMP) through 2026-12-08; ClinicalTrials.gov 2026-12-08"
    }
   },
   "dm": "2026-07"
@@ -2050,6 +2050,11 @@ export default [
      "date": "2026-07-15",
      "changed": "2026-07-11",
      "why": "ClinicalTrials.gov's primary-completion estimate for this trial moved; the row was re-synced to the registry on 2026-07-11. /readouts defines an estimated date as that registry window, so the row follows it."
+    },
+    {
+     "date": "2026-07-15",
+     "changed": "2026-12-08",
+     "why": "A Dec 8, 2026 Jasper release on briquilimab as a transplant conditioning agent in SCID was matched to this chronic spontaneous urticaria trial by the drug name alone and shown as this window's sponsor release for part of Dec 8. It reports a different study, which has its own SCID row, so the match was removed and that release is excluded for this row."
     }
    ],
    "source_url": "https://clinicaltrials.gov/study/NCT06162728",
@@ -2062,10 +2067,13 @@ export default [
     "checked": "2026-12-08",
     "source_url": "https://clinicaltrials.gov/study/NCT06162728"
    },
+   "resolution_not": [
+    "https://www.globenewswire.com/news-release/2026/12/08/3417155/0/en/jasper-therapeutics-announces-positive-topline-results-from-study-evaluating-briquilimab-as-a-transplant-conditioning-agent-in-patients-with-severe-combined-immunodeficiencies-when.html"
+   ],
    "resolution": {
     "state": "no_topline",
     "checked": "2026-12-08",
-    "searched": "12 sponsor press releases (FMP) through 2026-12-08; ClinicalTrials.gov 2026-12-08"
+    "searched": "13 sponsor press releases (FMP) through 2026-12-08; ClinicalTrials.gov 2026-12-08"
    }
   },
   "dm": "2026-07"
@@ -2246,9 +2254,9 @@ export default [
    "cash_runway_months": null,
    "days_to_decision": 14,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -2473,9 +2481,9 @@ export default [
    "cash_runway_months": 16.27,
    "days_to_decision": 20,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -2570,9 +2578,9 @@ export default [
    "cash_runway_months": 43.2,
    "days_to_decision": 26,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -2746,7 +2754,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AACR-PANC",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-09-28",
    "location": "San Diego, US",
@@ -2775,7 +2783,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASTRO",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-09-30",
    "location": "Boston, US",
@@ -2811,7 +2819,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/EASD",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-10-02",
    "location": "Milan, IT",
@@ -2861,7 +2869,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WMS",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-10-03",
    "location": "Hiroshima, JP",
@@ -2882,7 +2890,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AAO",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-10-12",
    "location": "New Orleans, US",
@@ -2903,7 +2911,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACG",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-10-14",
    "location": "Nashville, US",
@@ -2924,7 +2932,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASBMR",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-10-12",
    "location": "Boston, US",
@@ -2953,7 +2961,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASN",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-10-25",
    "location": "Denver, US",
@@ -2989,7 +2997,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-10-23",
    "location": "Toronto, CA",
@@ -3046,7 +3054,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/IDWeek",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-10-24",
    "location": "Washington DC, US",
@@ -3067,7 +3075,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-10-27",
    "location": "Madrid, ES",
@@ -3215,7 +3223,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SITC",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-11-08",
    "location": "Phoenix, US",
@@ -3465,7 +3473,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AASLD",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-11-09",
    "location": "Denver, US",
@@ -3501,7 +3509,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACR",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-11-11",
    "location": "Orlando, US",
@@ -3537,7 +3545,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AHA",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-11-09",
    "location": "Chicago, US",
@@ -3558,7 +3566,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACAAI",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-11-16",
    "location": "Phoenix, US",
@@ -3579,7 +3587,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SNO",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-11-15",
    "location": "Philadelphia, US",
@@ -3600,7 +3608,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-11-17",
    "location": "National Harbor, US",
@@ -3629,7 +3637,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/CTAD",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-11-19",
    "location": "Boston, US",
@@ -3658,7 +3666,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ENA",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-11-20",
    "location": "Barcelona, ES",
@@ -3860,9 +3868,9 @@ export default [
    "cash_runway_months": 30.79,
    "days_to_decision": 38,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -3998,9 +4006,9 @@ export default [
    "cash_runway_months": 15.89,
    "days_to_decision": 46,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -4120,9 +4128,9 @@ export default [
    "cash_runway_months": 1.64,
    "days_to_decision": 48,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -4168,9 +4176,9 @@ export default [
    "cash_runway_months": 26.56,
    "days_to_decision": 52,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -4767,7 +4775,7 @@ export default [
   "cap": "",
   "st": "In progress",
   "url": "/conference/AES",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-12-08",
    "location": "Denver, US",
@@ -4824,7 +4832,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-12-06",
    "location": "Singapore, SG",
@@ -4853,7 +4861,7 @@ export default [
   "cap": "",
   "st": "In progress",
   "url": "/conference/SABCS",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-12-11",
    "location": "San Antonio, US",
@@ -5029,7 +5037,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASH",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-12-15",
    "location": "New Orleans, US",
@@ -5443,7 +5451,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-IO",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2026-12-16",
    "location": "London, UK",
@@ -5486,7 +5494,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/JPM",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-01-14",
    "location": "San Francisco, US",
@@ -5507,7 +5515,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GI",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-01-23",
    "location": "San Francisco, US",
@@ -5528,7 +5536,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WORLD",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-02-04",
    "location": "San Diego, US",
@@ -5549,7 +5557,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISC",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-02-12",
    "location": "Houston, US",
@@ -5570,7 +5578,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GU",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-02-13",
    "location": "San Francisco, US",
@@ -5591,7 +5599,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAAAI",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-02-22",
    "location": "New Orleans, US",
@@ -5612,7 +5620,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATTD",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-03-06",
    "location": "Paris, FR",
@@ -5633,7 +5641,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECCO",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-03-06",
    "location": "Copenhagen, DK",
@@ -5654,7 +5662,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADPD",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-03-20",
    "location": "Barcelona, ES",
@@ -5675,7 +5683,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAD",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-03-23",
    "location": "San Francisco, US",
@@ -5696,7 +5704,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAU",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-03-22",
    "location": "Amsterdam, NL",
@@ -5717,7 +5725,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/CROI",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-03-24",
    "location": "San Diego, US",
@@ -5737,7 +5745,7 @@ export default [
   "ta": "Nephrology",
   "cap": "Micro",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/UNCY-olc",
   "_d": {
    "indication": "Hyperphosphatemia in patients with chronic kidney disease on dialysis (Class 2 resubmission after the June 29, 2026 CRL)",
@@ -5746,14 +5754,14 @@ export default [
    "source_url": "https://ir.unicycive.com/news/detail/128/unicycive-therapeutics-announces-fda-acceptance-of",
    "source_quote": "Unicycive Therapeutics Announces FDA Acceptance of Oxylanthanum Carbonate New Drug Application Resubmission and PDUFA Date of March 25, 2027",
    "source_note": "Resubmitted with CMC data from a new third-party drug product manufacturing vendor (Unicycive 8-K 2026-09-29, EX-99.1: https://www.sec.gov/Archives/edgar/data/1766140/000121390026104314/ea030696701ex99-1.htm). The FDA classed it a Class 2 resubmission with a six-month review (Unicycive release 2026-10-21), and Unicycive restated the date in its Q3 2026 8-K (2026-11-16, EX-99.1: https://www.sec.gov/Archives/edgar/data/1766140/000121390026120261/ea031236501ex99-1.htm). Both earlier CRLs on NDA 218607 (June 27, 2025 and June 29, 2026) cited inspection deficiencies at a manufacturing facility listed in the application, which Unicycive says is a third-party vendor; neither letter names a clinical efficacy or safety deficiency.",
-   "market_cap_usd": 117905416.0,
+   "market_cap_usd": 112360360.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": -43.65,
-    "t30": 3.86,
-    "t7": 2.28,
+    "as_of": "2026-12-08",
+    "t120": -45.46,
+    "t30": 7.4,
+    "t7": -2.9,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -7116,9 +7124,9 @@ export default [
    "cash_runway_months": 68.7,
    "days_to_decision": 82,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -7283,7 +7291,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-04-07",
    "location": "Orlando, US",
@@ -7304,7 +7312,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESCMID",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-04-13",
    "location": "Stockholm, SE",
@@ -7325,7 +7333,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACC",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-04-12",
    "location": "Houston, US",
@@ -7346,7 +7354,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAN",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-05-05",
    "location": "Washington DC, US",
@@ -7367,7 +7375,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/APA",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-05-05",
    "location": "New York, US",
@@ -7388,7 +7396,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASGCT",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-05-07",
    "location": "Philadelphia, US",
@@ -7409,7 +7417,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Breast",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-05-14",
    "location": "Milan, IT",
@@ -7430,7 +7438,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/HRS",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-05-16",
    "location": "San Francisco, US",
@@ -7451,7 +7459,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATS",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-05-19",
    "location": "New Orleans, US",
@@ -7472,7 +7480,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/DDW",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-05-18",
    "location": "Washington DC, US",
@@ -7493,7 +7501,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AUA",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-05-24",
    "location": "San Diego, US",
@@ -7514,7 +7522,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERA",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-06-06",
    "location": "Rotterdam, NL",
@@ -7535,7 +7543,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-06-08",
    "location": "Chicago, US",
@@ -7556,7 +7564,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENDO",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-06-07",
    "location": "Toronto, CA",
@@ -7577,7 +7585,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EULAR",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-06-12",
    "location": "Berlin, DE",
@@ -7598,7 +7606,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EHA",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-06-13",
    "location": "Barcelona, ES",
@@ -7619,7 +7627,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAN",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-06-15",
    "location": "Gothenburg, SE",
@@ -7640,7 +7648,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASL",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-06-19",
    "location": "London, UK",
@@ -7661,7 +7669,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADA",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-06-21",
    "location": "Washington DC, US",
@@ -7682,7 +7690,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISTH",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-06-30",
    "location": "Vancouver, CA",
@@ -7703,7 +7711,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAIC",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-07-21",
    "location": "Chicago, US",
@@ -7724,7 +7732,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESC",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-08-30",
    "location": "Milan, IT",
@@ -7745,7 +7753,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR-PANC",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-09-11",
    "location": "Boston, US",
@@ -7766,7 +7774,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERS",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-09-14",
    "location": "Milan, IT",
@@ -7787,7 +7795,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WCLC",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-09-14",
    "location": "Denver, US",
@@ -7808,7 +7816,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-09-21",
    "location": "Barcelona, ES",
@@ -7829,7 +7837,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASTRO",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-09-22",
    "location": "Chicago, US",
@@ -7850,7 +7858,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASD",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-09-24",
    "location": "Budapest, HU",
@@ -7871,7 +7879,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WMS",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-10-02",
    "location": "Helsinki, FI",
@@ -7892,7 +7900,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-10-08",
    "location": "Vienna, AT",
@@ -7913,7 +7921,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/IDWeek",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-10-09",
    "location": "Boston, US",
@@ -7934,7 +7942,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASBMR",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-10-18",
    "location": "Toronto, CA",
@@ -7955,7 +7963,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENA",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-10-30",
    "location": "Chicago, US",
@@ -7976,7 +7984,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASN",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-10-31",
    "location": "San Diego, US",
@@ -7997,7 +8005,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACR",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-11-03",
    "location": "San Francisco, US",
@@ -8018,7 +8026,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SITC",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-11-07",
    "location": "National Harbor, US",
@@ -8039,7 +8047,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AHA",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-11-08",
    "location": "Boston, US",
@@ -8060,7 +8068,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-11-10",
    "location": "Orlando, US",
@@ -8081,7 +8089,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACAAI",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-11-15",
    "location": "Nashville, US",
@@ -8102,7 +8110,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAO",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-11-15",
    "location": "Las Vegas, US",
@@ -8123,7 +8131,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AASLD",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-11-16",
    "location": "Philadelphia, US",
@@ -8144,7 +8152,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SNO",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-11-21",
    "location": "Phoenix, US",
@@ -8165,7 +8173,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AES",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-12-07",
    "location": "Baltimore, US",
@@ -8186,7 +8194,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-12-05",
    "location": "Singapore, SG",
@@ -8207,7 +8215,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/CTAD",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-12-10",
    "location": "Barcelona, ES",
@@ -8228,7 +8236,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SABCS",
-  "ua": "2026-12-08T05:51:19Z",
+  "ua": "2026-12-08T19:36:56Z",
   "_d": {
    "end": "2027-12-10",
    "location": "San Antonio, US",
@@ -8347,9 +8355,9 @@ export default [
    "cash_runway_months": null,
    "days_to_decision": 82,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -8722,9 +8730,9 @@ export default [
    "market_cap_usd": 352287438190.01996,
    "cash_runway_months": null,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": null,
    "source": "Merck & Co., Inc. 10-Q 2026-05-04",
    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000162828026029802/mrk-20260331.htm",
@@ -9699,9 +9707,9 @@ export default [
    "cash_runway_months": null,
    "days_to_decision": 99,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -9816,9 +9824,9 @@ export default [
    "cash_runway_months": null,
    "days_to_decision": 108,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -9989,9 +9997,9 @@ export default [
    "cash_runway_months": 19.0,
    "days_to_decision": 127,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -10042,9 +10050,9 @@ export default [
    "cash_runway_months": 3.6,
    "days_to_decision": 127,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -10352,9 +10360,9 @@ export default [
    "cash_runway_months": 25.4,
    "days_to_decision": 140,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -10462,9 +10470,9 @@ export default [
    "cash_runway_months": null,
    "days_to_decision": 143,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -10575,9 +10583,9 @@ export default [
    "market_cap_usd": 99094107130.0,
    "cash_runway_months": 49.4,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -10667,9 +10675,9 @@ export default [
    "cash_runway_months": null,
    "days_to_decision": 143,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -10739,9 +10747,9 @@ export default [
    "cash_runway_months": null,
    "days_to_decision": 143,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -10843,24 +10851,24 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/VRTX-povetacicept",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": null,
    "indication": "IgA nephropathy",
-   "market_cap_usd": 138444246888.0,
+   "market_cap_usd": 137270363124.0,
    "cash_runway_months": null,
    "days_to_decision": 143,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 20.5,
-    "t30": 4.22,
-    "t7": -3.2,
+    "as_of": "2026-12-08",
+    "t120": 17.97,
+    "t30": 4.64,
+    "t7": 1.29,
     "source": "FMP split-adjusted daily closes"
    },
    "source": "Vertex release, Business Wire, November 25, 2026 (Vertex investor site)",
@@ -10886,11 +10894,11 @@ export default [
    "source_wire_url": "https://www.businesswire.com/news/home/20261125185870/en/",
    "source_note": "Extension found 2026-11-26 by the press-release watch; the date is the sponsor's own statement and is a latest date (\"no later than\"), so a decision can come earlier.",
    "app_type": "BLA",
-   "app_type_quote": "The biologics license application for accelerated approval of povetacicept for adults with IgAN is under priority",
+   "app_type_quote": "has accepted its Biologics License Application (BLA) submission for povetacicept",
    "filed_indication": "IgA nephropathy (IgAN) in adults, accelerated approval",
-   "indication_quote": "The biologics license application for accelerated approval of povetacicept for adults with IgAN is under priority",
-   "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm",
-   "verified_at": "2026-12-06"
+   "indication_quote": "in adults with immunoglobulin A nephropathy (IgAN)",
+   "evidence_source_url": "https://www.businesswire.com/news/home/20260601424914/en",
+   "verified_at": "2026-12-08"
   }
  },
  {
@@ -10905,11 +10913,11 @@ export default [
   "cap": "Micro",
   "st": "Upcoming",
   "url": "/pdufa/VNDA-imsidolimab",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": null,
    "indication": "Generalized pustular psoriasis (GPP)",
-   "market_cap_usd": 256996183.0,
+   "market_cap_usd": 242785805.0,
    "cash_runway_months": 19.2,
    "days_to_decision": 155,
    "cohort_move_median_pct": -1.27,
@@ -10919,10 +10927,10 @@ export default [
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": -25.83,
-    "t30": 5.99,
-    "t7": 8.97,
+    "as_of": "2026-12-08",
+    "t120": -32.45,
+    "t30": 2.18,
+    "t7": 0.39,
     "source": "FMP split-adjusted daily closes"
    },
    "source": "Vanda Pharmaceuticals Inc. 8-K 2026-08-05",
@@ -11453,13 +11461,13 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/CORT-relacorilant",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": {
     "nct": "NCT06108219"
    },
    "indication": "Cushing's syndrome (hypercortisolism)",
-   "market_cap_usd": 7838307660.0,
+   "market_cap_usd": 7674143160.0,
    "source": "Corcept 8-K 2026-07-29 (EX-99.1)",
    "review": "Corcept resubmitted the NDA for relacorilant in Cushing's syndrome in June 2026, after a December 2025 CRL, and states a PDUFA date of December 17, 2026 in its second-quarter release.",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort072926ex991pressrelease.htm",
@@ -11467,10 +11475,10 @@ export default [
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": -14.44,
-    "t30": -16.59,
-    "t7": 8.6,
+    "as_of": "2026-12-08",
+    "t120": -14.19,
+    "t30": -19.49,
+    "t7": 5.68,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -11501,9 +11509,9 @@ export default [
    "cash_runway_months": null,
    "days_to_decision": 161,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -11549,11 +11557,11 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/MLYS-lorundrostat",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": null,
    "indication": "Hypertension",
-   "market_cap_usd": 1263709660.0,
+   "market_cap_usd": 1184893851.0,
    "cash_runway_months": 56.8,
    "days_to_decision": 165,
    "cohort_move_median_pct": 0.0,
@@ -11563,10 +11571,10 @@ export default [
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": -40.52,
-    "t30": -30.56,
-    "t7": -7.4,
+    "as_of": "2026-12-08",
+    "t120": -46.73,
+    "t30": -34.88,
+    "t7": -12.55,
     "source": "FMP split-adjusted daily closes"
    },
    "source": "Mineralys Q3 2026 results press release 2026-11-04 (GlobeNewswire)",
@@ -11592,29 +11600,30 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/GILD-anito-cel",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "review": "BLA accepted; pivotal Phase 2 iMMagine-1",
    "note": "PDUFA action date stated by the sponsor",
-   "indication": "Relapsed or refractory multiple myeloma (fourth-line), BCMA CAR-T",
-   "market_cap_usd": 215012698737.0,
+   "indication": "Relapsed or refractory multiple myeloma after three or more prior lines of therapy (4L+), BCMA CAR-T",
+   "market_cap_usd": 212494811350.0,
    "source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
    "source": "Gilead and Kite release, Business Wire, November 4, 2026",
    "source_quote": "under review with a Prescription Drug User Fee Act (PDUFA) target date of December 23, 2026",
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 36.25,
-    "t30": 11.09,
-    "t7": -1.92,
+    "as_of": "2026-12-08",
+    "t120": 36.55,
+    "t30": 7.95,
+    "t7": -3.22,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "BLA",
-   "app_type_quote": "The BLA for anito-cel as a fourth-line treatment for patients with relapsed or refractory multiple myeloma",
-   "filed_indication": "Relapsed or refractory multiple myeloma, fourth line",
-   "indication_quote": "The BLA for anito-cel as a fourth-line treatment for patients with relapsed or refractory multiple myeloma",
-   "verified_at": "2026-12-06"
+   "app_type_quote": "Biologics License Application (BLA) submission, which is under review with a Prescription Drug User Fee Act (PDUFA) target date of December 23, 2026",
+   "filed_indication": "Relapsed or refractory multiple myeloma after three or more prior lines of therapy",
+   "indication_quote": "study of anito-cel in people who received three or more prior lines of therapy",
+   "verified_at": "2026-12-08",
+   "evidence_source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/"
   }
  },
  {
@@ -11629,7 +11638,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/PRAX-relutrigine",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": {
     "nct": "NCT05818553",
@@ -11646,20 +11655,20 @@ export default [
     }
    },
    "indication": "Developmental epileptic encephalopathies (DEEs)",
-   "market_cap_usd": 10981885658.0,
+   "market_cap_usd": 10376318058.0,
    "cash_runway_months": 33.4,
    "days_to_decision": 170,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 52.73,
-    "t30": 55.32,
-    "t7": 13.2,
+    "as_of": "2026-12-08",
+    "t120": 37.77,
+    "t30": 39.12,
+    "t7": 3.43,
     "source": "FMP split-adjusted daily closes"
    },
    "source": "Praxis 8-K 2026-06-29 (extension); 8-K 2026-08-06 EX-99.1 (restated)",
@@ -11699,21 +11708,21 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/VTRS-mr-107a-02",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "indication": "Moderate-to-severe acute pain (non-opioid)",
    "source_note": "Re-added 2026-08-13 after dataset loss; NDA accepted 2026-05-18, PDUFA 2026-12-27 per Viatris release.",
-   "market_cap_usd": 23502321945.0,
+   "market_cap_usd": 23611234357.0,
    "source": "Viatris Inc 8-K 2026-08-06",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1792044/000179204426000037/exhibit991-2q26earningsrel.htm",
    "source_quote": "any announced that the FDA accepted for review the New Drug Application for MR-107A-02 (fast-acting meloxicam), a non-opioid, for the treatment of moderate-to-severe acute pain. The FDA has assigned a PDUFA goal date of December 27, 2026. The Company signed a distribution agreement with Accord Healthcare to commercialize three biosimilar products (filgras",
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 27.81,
-    "t30": 13.89,
-    "t7": 3.38,
+    "as_of": "2026-12-08",
+    "t120": 30.96,
+    "t30": 12.63,
+    "t7": 1.98,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -11735,11 +11744,11 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/COGT-bezuclastinib-summit",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": null,
    "indication": "Nonadvanced systemic mastocytosis (NonAdvSM)",
-   "market_cap_usd": 6693549180.0,
+   "market_cap_usd": 4555162920.0,
    "cash_runway_months": 36.5,
    "days_to_decision": 173,
    "cohort_move_median_pct": -0.04,
@@ -11749,10 +11758,10 @@ export default [
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 16.33,
-    "t30": 23.26,
-    "t7": 6.62,
+    "as_of": "2026-12-08",
+    "t120": -22.29,
+    "t30": -15.35,
+    "t7": -26.58,
     "source": "FMP split-adjusted daily closes"
    },
    "source": "Cogent Biosciences, Inc. 8-K 2026-08-10",
@@ -11770,7 +11779,8 @@ export default [
    "sponsor_caveat_source": "Cogent release, December 7, 2026",
    "sponsor_caveat_url": "https://www.globenewswire.com/news-release/2026/12/07/3416860/0/en/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients.html",
    "sponsor_caveat_date": "2026-12-07",
-   "sponsor_caveat_checked": "2026-12-08"
+   "sponsor_caveat_checked": "2026-12-08",
+   "sponsor_caveat_cal": "Cogent expects this PDUFA date to be extended (release 2026-12-07)"
   }
  },
  {
@@ -11793,9 +11803,9 @@ export default [
    "cash_runway_months": null,
    "days_to_decision": 174,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -11900,9 +11910,9 @@ export default [
    "cash_runway_months": null,
    "days_to_decision": 174,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -11956,9 +11966,9 @@ export default [
    "cash_runway_months": null,
    "days_to_decision": 174,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -12423,9 +12433,9 @@ export default [
    "cash_runway_months": null,
    "days_to_decision": 174,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": null,
    "date_note": "FDA goal date not announced. Novo Nordisk's Q3 2026 6-K (Nov 4) states no goal date. Its R&D milestones table lists the CagriSema US decision under Q4 2026, so the row is keyed to that quarter as a sort key only; it stays off the calendar and out of counts of dated goals. Relabelled 2026-11-10 (David); quarter set 2026-11-17 (red team).",
    "source": "Novo Nordisk 6-K 2026-11-04 (Q3 2026 company announcement)",
@@ -12640,9 +12650,9 @@ export default [
   "type": "PDUFA",
   "ta": "Immunology",
   "cap": "Large",
-  "st": "Upcoming",
-  "ua": "2026-12-04T12:57:56Z",
-  "url": "/pdufa/RHHBY-gazyva",
+  "st": "Decided",
+  "ua": "2026-12-08T17:28:43Z",
+  "url": "/fda-decision/RHHBY-2026-12-04",
   "_d": {
    "indication": "Systemic lupus erythematosus (SLE)",
    "brand": "Gazyva",
@@ -12653,14 +12663,41 @@ export default [
    "event_slug": "RHHBY-gazyva",
    "source_note": "Month precision: Genentech states the month of the expected FDA decision, not a day.",
    "market_cap_usd": 331732812177.0,
-   "runup_summary": null,
-   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "runup_summary": {
+    "basis": "decided",
+    "unit": "pct",
+    "eve_date": "2026-12-03",
+    "t120": 16.36,
+    "t30": 1.67,
+    "t14": -0.66,
+    "t7": 1.73,
+    "t3": -0.55,
+    "post_1d": -0.58,
+    "post_5d": null,
+    "source": "pdufa.bio run-up study (split-adjusted daily closes)"
+   },
    "app_type": "sBLA",
    "app_type_quote": "has accepted the company’s supplemental Biologics License Application (sBLA) for Gazyva ® (obinutuzumab) for the treatment of systemic lupus erythematosus (SLE)",
    "filed_indication": "Systemic lupus erythematosus (SLE)",
    "indication_quote": "for the treatment of systemic lupus erythematosus (SLE)",
-   "verified_at": "2026-12-06"
-  }
+   "verified_at": "2026-12-06",
+   "trial": "ALLEGORY",
+   "indication_short": "systemic lupus erythematosus",
+   "title_indication": "Systemic Lupus Erythematosus",
+   "decision_source": "Roche media release, December 4, 2026",
+   "decision_source_url": "https://www.roche.com/media/releases/med-cor-2026-12-04",
+   "announcement": "Roche and Genentech releases, December 4, 2026",
+   "announcement_url": "https://www.roche.com/media/releases/med-cor-2026-12-04",
+   "decision_quote": "Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today that the US Food and Drug Administration (FDA) has approved Gazyva/Gazyvaro (obinutuzumab) for the treatment of moderate-to-severe systemic lupus erythematosus (SLE) in adult patients who are receiving standard therapy",
+   "decision_note": "Roche's and Genentech's releases are dated December 4, 2026 and do not state the FDA's action day; the day will be taken from Drugs@FDA when the supplement posts. The goal was guided only to December 2026, so no early or late margin is stated.",
+   "seo_desc": "Gazyva (obinutuzumab) was approved by the FDA for moderate-to-severe systemic lupus erythematosus in adults receiving standard therapy, per Roche's release of December 4, 2026.",
+   "fda_action_date": "2026-12-04",
+   "fda_action_source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125486",
+   "fda_action_record": "BLA 125486 S-042",
+   "decision_date_note": "The FDA's action date, December 4, 2026, is from Drugs@FDA (BLA 125486 S-042). 2026-12-04 is the day the sponsor announced it."
+  },
+  "oc": "Approved",
+  "dcd": "2026-12-04"
  },
  {
   "id": "readout_slgl_2026-12-31",
@@ -13009,9 +13046,9 @@ export default [
    "cash_runway_months": 15.5,
    "days_to_decision": 180,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -13061,7 +13098,7 @@ export default [
   "ta": "Neurology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": null,
    "indication": "Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD)",
@@ -13073,14 +13110,14 @@ export default [
    "trial": "METEOROID",
    "event_slug": "RHHBY-enspryng-mogad",
    "source_note": "sBLA, Priority Review, per Genentech release of September 9, 2026.",
-   "market_cap_usd": 329634984442.0,
+   "market_cap_usd": 328696482560.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 16.67,
-    "t30": -2.39,
-    "t7": -1.79,
+    "as_of": "2026-12-08",
+    "t120": 16.55,
+    "t30": -0.78,
+    "t7": -1.86,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "sBLA",
@@ -13283,7 +13320,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-12-07T02:52:20Z",
+  "ua": "2026-12-08T16:29:29Z",
   "url": "/pdufa/DYN-z-rostudirsen",
   "_d": {
    "indication": "Duchenne muscular dystrophy amenable to exon 51 skipping",
@@ -13292,14 +13329,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1818794/000119312526323940/dyn-ex99_1.htm",
    "source_quote": "Biologics License Application (BLA) for z-rostudirsen in exon 51 DMD accepted for review by FDA; Priority Review granted; PDUFA target action date set for January 21, 2027",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 3479775903.0,
+   "market_cap_usd": 3313001506.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-04",
-    "t120": -0.85,
-    "t30": 17.76,
-    "t7": 4.62,
+    "as_of": "2026-12-08",
+    "t120": -7.97,
+    "t30": 12.4,
+    "t7": -1.45,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "BLA",
@@ -13320,7 +13357,7 @@ export default [
   "ta": "Infectious Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/INSM-arikayce",
   "_d": {
    "indication": "MAC lung disease, as part of a combination antibacterial drug regimen",
@@ -13329,14 +13366,14 @@ export default [
    "source_url": "https://www.prnewswire.com/news-releases/insmed-reports-third-quarter-2026-financial-results-and-provides-business-update-302922707.html",
    "source_quote": "The FDA granted Priority Review to the sNDA and set a target action date of January 28, 2027,",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 37469699871.0,
+   "market_cap_usd": 37547711386.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 78.51,
-    "t30": 82.58,
-    "t7": 0.12,
+    "as_of": "2026-12-08",
+    "t120": 73.55,
+    "t30": 83.07,
+    "t7": 0.25,
     "source": "FMP split-adjusted daily closes"
    },
    "red_team": "2026-11-17: date red team; source re-opened and checked against the company's newest disclosure. Date is right, but the cited 10-Q quote could not be located: WebFetch returned only the first ~107k characters of the 10-Q (financial statements/notes), not the MD&A section where the sentence would be. The Q3 2026 results release (Oct 29 2026, PRNewswire) verifiably states the date; the Sep 21 202",
@@ -13360,7 +13397,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/PRAX-ulixacaltamide",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": {
     "nct": "NCT05818553",
@@ -13377,20 +13414,20 @@ export default [
     }
    },
    "indication": "Essential tremor",
-   "market_cap_usd": 10981885658.0,
+   "market_cap_usd": 10376318058.0,
    "cash_runway_months": 33.4,
    "days_to_decision": 203,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 52.73,
-    "t30": 55.32,
-    "t7": 13.2,
+    "as_of": "2026-12-08",
+    "t120": 37.77,
+    "t30": 39.12,
+    "t7": 3.43,
     "source": "FMP split-adjusted daily closes"
    },
    "source": "Praxis 8-K 2026-08-06 (EX-99.1)",
@@ -13418,7 +13455,7 @@ export default [
   "oc": null,
   "dcd": null,
   "url": "/pdufa/PHAR-joenja",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": null,
    "indication": "Activated PI3K-delta syndrome (APDS), children aged 4 years and older weighing 13 kg or more (lower-dose formulation)",
@@ -13427,14 +13464,14 @@ export default [
    "source_quote": "PDUFA target action date of January 30, 2027",
    "review": "Supplemental NDA for lower doses of Joenja, accepted with Priority Review (6-K of September 25, 2026). Follows the September 11, 2026 approval for children aged 4 to 11 weighing at least 27 kg.",
    "prior_decision": "/fda-decision/PHAR-2026-09-11",
-   "market_cap_usd": 840136047.0,
+   "market_cap_usd": 823857084.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": -5.12,
-    "t30": 5.98,
-    "t7": 18.11,
+    "as_of": "2026-12-08",
+    "t120": -7.98,
+    "t30": -2.18,
+    "t7": -0.94,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "sNDA",
@@ -13456,11 +13493,11 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/AGIO-mitapivat",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": null,
    "indication": "Sickle cell disease (sNDA)",
-   "market_cap_usd": 1957569877.0,
+   "market_cap_usd": 1898782971.0,
    "cash_runway_months": 23.2,
    "days_to_decision": 114,
    "cohort_move_median_pct": 0.0,
@@ -13470,10 +13507,10 @@ export default [
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 2.8,
-    "t30": -11.54,
-    "t7": 3.9,
+    "as_of": "2026-12-08",
+    "t120": -3.99,
+    "t30": -13.81,
+    "t7": -1.03,
     "source": "FMP split-adjusted daily closes"
    },
    "source": "Agios press release 2026-10-30 (GlobeNewswire)",
@@ -13509,7 +13546,7 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/GILD-yeztugo",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": {
     "nct": "NCT06333808",
@@ -13526,20 +13563,20 @@ export default [
     }
    },
    "indication": "HIV pre-exposure prophylaxis (PrEP)",
-   "market_cap_usd": 215012698737.0,
+   "market_cap_usd": 212494811350.0,
    "cash_runway_months": null,
    "days_to_decision": 207,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 36.25,
-    "t30": 11.09,
-    "t7": -1.92,
+    "as_of": "2026-12-08",
+    "t120": 36.55,
+    "t30": 7.95,
+    "t7": -3.22,
     "source": "FMP split-adjusted daily closes"
    },
    "source": "GILEAD SCIENCES, INC. 10-Q 2026-08-06",
@@ -13564,7 +13601,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/BBIO-infigratinib",
   "_d": {
    "indication": "Children with achondroplasia",
@@ -13574,14 +13611,14 @@ export default [
    "source": "BridgeBio 8-K 2026-10-06 (EX-99.1, NDA accepted, priority review)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1743881/000114036126039334/ef20083591_ex99-1.htm",
    "source_quote": "The FDA has assigned a Prescription Drug User Fee Act (PDUFA) target action date of February 4, 2027",
-   "market_cap_usd": 17493129800.0,
+   "market_cap_usd": 17263264620.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 34.75,
-    "t30": 30.98,
-    "t7": 0.01,
+    "as_of": "2026-12-08",
+    "t120": 31.52,
+    "t30": 30.05,
+    "t7": -2.73,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -13602,7 +13639,7 @@ export default [
   "ta": "Oncology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/VSTM-avmapki-fakzynja-blister-pack",
   "_d": {
    "indication": "New blister-pack presentation of the approved AVMAPKI FAKZYNJA co-pack (priority review)",
@@ -13610,14 +13647,14 @@ export default [
    "source": "Verastem 8-K 2026-11-05 (EX-99.1, Q3 2026 results presentation)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926123386/tm2628982d2_ex99-1.htm",
    "source_quote": "FDA decision on NDA for AVMAPKI FAKZYNJA CO-PACK Blister Pack by February 7, 2027",
-   "market_cap_usd": 1020719912.0,
+   "market_cap_usd": 988586137.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 102.0,
-    "t30": -19.32,
-    "t7": 4.79,
+    "as_of": "2026-12-08",
+    "t120": 88.51,
+    "t30": -21.39,
+    "t7": 1.3,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -13638,7 +13675,7 @@ export default [
   "ta": "Oncology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/RHHBY-lunsumio-polivy",
   "_d": {
    "indication": "With Polivy (polatuzumab vedotin), relapsed or refractory large B-cell lymphoma after at least one prior line of systemic therapy",
@@ -13649,14 +13686,14 @@ export default [
    "source": "Roche press release 2026-06-18 (sBLA accepted)",
    "source_url": "https://www.roche.com/media/releases/med-cor-2026-06-18",
    "source_quote": "The FDA is expected to make a decision on approval by 9 February 2027.",
-   "market_cap_usd": 329634984442.0,
+   "market_cap_usd": 328696482560.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 16.67,
-    "t30": -2.39,
-    "t7": -1.79,
+    "as_of": "2026-12-08",
+    "t120": 16.55,
+    "t30": -0.78,
+    "t7": -1.86,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "sBLA",
@@ -13677,7 +13714,7 @@ export default [
   "ta": "Ophthalmology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/BLTE-tinlarebant",
   "_d": {
    "indication": "Stargardt disease type 1 (STGD1)",
@@ -13686,14 +13723,14 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/11/20/3407395/0/en/belite-bio-announces-extension-of-fda-review-timeline-for-tinlarebant-nda.html",
    "source_quote": "with the extended Prescription Drug User Fee Act (PDUFA) action date being May 12, 2027",
    "source_note": "Extension found 2026-11-26 by the press-release watch; the date is the sponsor's own statement.",
-   "market_cap_usd": 5654303216.0,
+   "market_cap_usd": 5465041235.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 0.75,
-    "t30": -5.5,
-    "t7": 0.64,
+    "as_of": "2026-12-08",
+    "t120": -9.15,
+    "t30": -5.99,
+    "t7": -3.46,
     "source": "FMP split-adjusted daily closes"
    },
    "prior_pdufa_date": "2027-02-12",
@@ -13802,7 +13839,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/ARQT-zoryve",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": {
     "nct": "NCT04655313",
@@ -13814,7 +13851,7 @@ export default [
     "slip": null
    },
    "indication": "Atopic dermatitis, infants 3-24 months",
-   "market_cap_usd": 3786062700.0,
+   "market_cap_usd": 3778475400.0,
    "cash_runway_months": null,
    "days_to_decision": 228,
    "cohort_move_median_pct": -0.04,
@@ -13824,10 +13861,10 @@ export default [
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 16.63,
-    "t30": -4.04,
-    "t7": 1.18,
+    "as_of": "2026-12-08",
+    "t120": 14.05,
+    "t30": -5.99,
+    "t7": -1.27,
     "source": "FMP split-adjusted daily closes"
    },
    "source": "Arcutis Biotherapeutics, Inc. 8-K 2026-08-05",
@@ -13852,11 +13889,11 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/CGEM-zipalertinib",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": null,
    "indication": "Relapsed EGFR exon 20 insertion non-small cell lung cancer",
-   "market_cap_usd": 684266286.0,
+   "market_cap_usd": 644846316.0,
    "cash_runway_months": 23.6,
    "days_to_decision": 232,
    "cohort_move_median_pct": 0.0,
@@ -13866,10 +13903,10 @@ export default [
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": -22.21,
-    "t30": -26.65,
-    "t7": 4.67,
+    "as_of": "2026-12-08",
+    "t120": -31.23,
+    "t30": -31.71,
+    "t7": -3.03,
     "source": "FMP split-adjusted daily closes"
    },
    "source": "Cullinan Therapeutics, Inc. 8-K 2026-05-07",
@@ -13894,7 +13931,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/APMD-ad109",
   "_d": {
    "indication": "Obstructive sleep apnea",
@@ -13903,14 +13940,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526385355/apmd-ex99_1.htm",
    "source_quote": "U.S. Food and Drug Administration (FDA) Accepted the NDA for AD109, with a proposed proprietary name Oxnimbi, and assigned a PDUFA target action date of February 28, 2027",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 830117733.0,
+   "market_cap_usd": 765698266.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "t120": null,
-    "t30": 5.0,
-    "t7": 28.07,
+    "t30": -2.53,
+    "t7": 20.64,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -13931,7 +13968,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/BMRN-voxzogo-achondroplasia",
   "_d": {
    "indication": "Children with achondroplasia (application for full approval)",
@@ -13940,14 +13977,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.htm",
    "source_quote": "BioMarin's application for full approval of VOXZOGO in children with achondroplasia is under review by the FDA, with a PDUFA target action date of February 28, 2027.",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 12745113497.0,
+   "market_cap_usd": 12690878972.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 19.38,
+    "as_of": "2026-12-08",
+    "t120": 19.17,
     "t30": 17.61,
-    "t7": -4.44,
+    "t7": -3.49,
     "source": "FMP split-adjusted daily closes"
    },
    "filed_indication": "Achondroplasia in children, full approval",
@@ -14026,7 +14063,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/PVLA-qtorin-rapamycin",
   "_d": {
    "indication": "Microcystic lymphatic malformations",
@@ -14035,14 +14072,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526435113/pvla-ex99_1.htm",
    "source_quote": "The FDA has assigned a Prescription Drug User Fee Act (PDUFA) target action date of February 28, 2027.",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 2294220642.0,
+   "market_cap_usd": 2290566027.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 42.52,
-    "t30": 25.45,
-    "t7": -1.14,
+    "as_of": "2026-12-08",
+    "t120": 39.27,
+    "t30": 24.27,
+    "t7": -3.76,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -14064,24 +14101,24 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/EXEL-zanzalintinib",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": null,
    "indication": "2L metastatic colorectal cancer",
-   "market_cap_usd": 17449069862.0,
+   "market_cap_usd": 17320702821.0,
    "cash_runway_months": null,
    "days_to_decision": 146,
    "cohort_move_median_pct": 0.02,
-   "cohort_move_p25_pct": -0.95,
+   "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
-   "cohort_n": 669,
+   "cohort_n": 670,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 33.24,
-    "t30": 7.58,
-    "t7": 3.23,
+    "as_of": "2026-12-08",
+    "t120": 31.42,
+    "t30": 5.85,
+    "t7": 1.93,
     "source": "FMP split-adjusted daily closes"
    },
    "source": "Exelixis 8-K 2026-10-29 (EX-99.1, Q3 2026 results)",
@@ -14116,7 +14153,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/NTLA-lonvo-z",
   "_d": {
    "indication": "Hereditary angioedema",
@@ -14125,14 +14162,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526385194/ntla-ex99_1.htm",
    "source_quote": "FDA sets Prescription Drug User Fee Act (PDUFA) date of March 10, 2027",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 1518673560.0,
+   "market_cap_usd": 1459203875.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": -25.64,
-    "t30": -3.48,
-    "t7": 4.95,
+    "as_of": "2026-12-08",
+    "t120": -31.49,
+    "t30": -7.52,
+    "t7": 0.9,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "BLA",
@@ -14153,7 +14190,7 @@ export default [
   "ta": "Hematology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/BMY-reblozyl-mf",
   "_d": {
    "indication": "Adults with myelofibrosis-associated anemia receiving red blood cell transfusions, with concomitant JAK inhibitor therapy",
@@ -14162,14 +14199,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000018/a2026q2ex991-filing.htm",
    "source_quote": "The FDA granted a Prescription Drug User Fee Act (PDUFA) date of March 11, 2027.",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 132231912407.0,
+   "market_cap_usd": 131291639787.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 15.68,
-    "t30": 5.22,
-    "t7": 5.08,
+    "as_of": "2026-12-08",
+    "t120": 16.12,
+    "t30": 4.19,
+    "t7": 5.03,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "sBLA",
@@ -14339,7 +14376,7 @@ export default [
   "ta": "Immunology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/AQST-anaphylm",
   "_d": {
    "indication": "Anaphylaxis (Class 2 resubmission after the January 30, 2026 CRL)",
@@ -14348,14 +14385,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1398733/000139873326000058/a2026-10x19aquestivepduf.htm",
    "source_quote": "Aquestive Therapeutics Announces FDA Acceptance of Anaphylm NDA Resubmission and PDUFA Goal Date of March 16, 2027",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 485154541.0,
+   "market_cap_usd": 497094873.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": -9.39,
-    "t30": -3.5,
-    "t7": 1.58,
+    "as_of": "2026-12-08",
+    "t120": -10.5,
+    "t30": -0.13,
+    "t7": 2.19,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -14376,7 +14413,7 @@ export default [
   "ta": "Infectious Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/MRK-enflonsia",
   "_d": {
    "indication": "RSV lower respiratory tract disease in children under 2 at increased risk, through their second RSV season",
@@ -14385,14 +14422,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
    "source_quote": "U.S. FDA set PDUFA date of March 22, 2027.",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 352654012500.0,
+   "market_cap_usd": 354022226250.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 24.21,
-    "t30": -1.53,
-    "t7": 1.97,
+    "as_of": "2026-12-08",
+    "t120": 24.49,
+    "t30": 2.21,
+    "t7": 1.69,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "sBLA",
@@ -14413,7 +14450,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/ETON-libervant",
   "_d": {
    "indication": "Seizure clusters, expansion to patients ages 6 to 11",
@@ -14422,14 +14459,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926032600/ex_1025429.htm",
    "source_quote": "The NDA has a Prescription Drug User Fee Act (PDUFA) target action date of March 29, 2027.",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 1774948988.0,
+   "market_cap_usd": 1794235767.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 90.23,
-    "t30": 23.08,
-    "t7": -5.66,
+    "as_of": "2026-12-08",
+    "t120": 89.8,
+    "t30": 23.94,
+    "t7": -7.03,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -14726,7 +14763,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/HRMY-pitolisant-gr",
   "_d": {
    "indication": "Pitolisant gastro-resistant formulation (NDA accepted July 2026)",
@@ -14735,14 +14772,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926090086/hrmy-20260804xex99d1.htm",
    "source_quote": "Pitolisant GR NDA Accepted in July; Target PDUFA Date April 1, 2027",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 2040043933.0,
+   "market_cap_usd": 2060009821.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 2.69,
-    "t30": -3.85,
-    "t7": -1.47,
+    "as_of": "2026-12-08",
+    "t120": 3.87,
+    "t30": -4.76,
+    "t7": -1.19,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -14764,11 +14801,11 @@ export default [
   "cap": "Small",
   "st": "Upcoming",
   "url": "/pdufa/INBX-ozekibart",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": null,
    "indication": "Unresectable or metastatic conventional chondrosarcoma",
-   "market_cap_usd": 1140320358.0,
+   "market_cap_usd": 1127720859.0,
    "cash_runway_months": 14.7,
    "days_to_decision": 278,
    "cohort_move_median_pct": 0.0,
@@ -14778,10 +14815,10 @@ export default [
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": -17.08,
-    "t30": -17.32,
-    "t7": -3.29,
+    "as_of": "2026-12-08",
+    "t120": -19.12,
+    "t30": -14.02,
+    "t7": -4.86,
     "source": "FMP split-adjusted daily closes"
    },
    "source": "Inhibrx Biosciences, Inc. 8-K 2026-06-15",
@@ -15035,7 +15072,7 @@ export default [
   "ta": "CNS/Neurology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/JAZZ-cannabidiol-capsule",
   "_d": {
    "indication": "Oral cannabidiol capsule formulation",
@@ -15044,14 +15081,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm",
    "source_quote": "The PDUFA target action date for our New Drug Application (NDA) for the oral cannabidiol capsule formulation is April 16, 2027.",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 16366924479.0,
+   "market_cap_usd": 16380404180.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "t120": 12.39,
-    "t30": 19.15,
-    "t7": 3.95,
+    "t30": 23.99,
+    "t7": 3.58,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -15072,7 +15109,7 @@ export default [
   "ta": "Infectious Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/MRK-idvynso",
   "_d": {
    "indication": "Adults with HIV-1 infection (treatment-naive; 96-week data in virologically suppressed adults)",
@@ -15081,14 +15118,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
    "source_quote": "U.S. FDA set a PDUFA date for both sNDAs of April 22, 2027.",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 352654012500.0,
+   "market_cap_usd": 354022226250.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 24.21,
-    "t30": -1.53,
-    "t7": 1.97,
+    "as_of": "2026-12-08",
+    "t120": 24.49,
+    "t30": 2.21,
+    "t7": 1.69,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "sNDA",
@@ -15110,11 +15147,11 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/PHVS-deucrictibant-ir",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": null,
    "indication": "Hereditary angioedema, on-demand",
-   "market_cap_usd": 2338256457.0,
+   "market_cap_usd": 2323991889.0,
    "cash_runway_months": 20.0,
    "days_to_decision": 287,
    "cohort_move_median_pct": -0.04,
@@ -15124,10 +15161,10 @@ export default [
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 4.99,
-    "t30": 5.16,
-    "t7": -3.02,
+    "as_of": "2026-12-08",
+    "t120": -1.77,
+    "t30": 4.06,
+    "t7": -4.65,
     "source": "FMP split-adjusted daily closes"
    },
    "source": "Pharvaris N.V. 6-K 2026-09-08",
@@ -15151,7 +15188,7 @@ export default [
   "ta": "Oncology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/IMNM-varegacestat",
   "_d": {
    "indication": "Adults with desmoid tumors",
@@ -15160,14 +15197,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526344577/imnm-ex99_1.htm",
    "source_quote": "Varegacestat PDUFA target action date set for April 28, 2027, following U.S. FDA acceptance of New Drug Application (NDA) for adults with desmoid tumors",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 2239843729.0,
+   "market_cap_usd": 2115867139.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 5.92,
-    "t30": 5.45,
-    "t7": 3.15,
+    "as_of": "2026-12-08",
+    "t120": -3.89,
+    "t30": -0.45,
+    "t7": -5.67,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -15189,21 +15226,21 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/AXSM-axs-12",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": null,
    "indication": "Cataplexy in narcolepsy",
-   "market_cap_usd": 7928395739.0,
+   "market_cap_usd": 8054057103.0,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526442628/axsm-ex99_1.htm",
    "source": "Axsome 8-K 2026-11-02 (EX-99.1, Q3 2026 results)",
    "source_quote": "The PDUFA target action date is May 1, 2027.",
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": -40.17,
-    "t30": 3.92,
-    "t7": 1.63,
+    "as_of": "2026-12-08",
+    "t120": -39.25,
+    "t30": 6.34,
+    "t7": 3.58,
     "source": "FMP split-adjusted daily closes"
    },
    "red_team": "2026-11-17: date red team; source re-opened and checked against the company's newest disclosure. Exact filing for the cited exhibit: Axsome Form 8-K filed 2026-07-15 (Item 8.01, accession 0001193125-26-304039), EX-99.1 press release dated July 15, 2026: 'The FDA has set a Prescription Drug User Fee Act (PDUFA) target action date of May 1, 2027.' Date is right; fix the source label from 'company",
@@ -15225,7 +15262,7 @@ export default [
   "ta": "Neurology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/QURE-amt-130",
   "_d": {
    "indication": "Huntington's disease (Accelerated Approval pathway; FDA tentatively plans an advisory committee)",
@@ -15234,14 +15271,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926120915/tm2628699d1_ex99-1.htm",
    "source_quote": "The application has been granted Priority Review with a Prescription Drug User Fee Act (PDUFA) target action date of May 1, 2027.",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 1576020184.0,
+   "market_cap_usd": 1550770195.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": -16.75,
-    "t30": 0.18,
-    "t7": 0.31,
+    "as_of": "2026-12-08",
+    "t120": -54.16,
+    "t30": 1.96,
+    "t7": -0.83,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "BLA",
@@ -15263,21 +15300,21 @@ export default [
   "cap": "Large",
   "st": "Upcoming",
   "url": "/pdufa/BBIO-encaleret",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "_d": {
    "nct_id": null,
    "indication": null,
-   "market_cap_usd": 17493129800.0,
+   "market_cap_usd": 17263264620.0,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1743881/000114036126029291/ef20078442_ex99-1.htm",
    "source": "company filing (SEC)",
    "source_quote": "BridgeBio Announces FDA Acceptance of NDA for Encaleret for ADH1 - PDUFA target action date of May 8, 2027",
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 34.75,
-    "t30": 30.98,
-    "t7": 0.01,
+    "as_of": "2026-12-08",
+    "t120": 31.52,
+    "t30": 30.05,
+    "t7": -2.73,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -15298,7 +15335,7 @@ export default [
   "ta": "Hematology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/BMY-mezigdomide",
   "_d": {
    "indication": "Relapsed or refractory multiple myeloma",
@@ -15307,14 +15344,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000018/a2026q2ex991-filing.htm",
    "source_quote": "The FDA accepted a New Drug Application for mezigdomide in combination with carfilzomib and dexamethasone (MeziKd) in patients with relapsed or refractory multiple myeloma (RRMM), granting a PDUFA date of May 13, 2027.",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 132231912407.0,
+   "market_cap_usd": 131291639787.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 15.68,
-    "t30": 5.22,
-    "t7": 5.08,
+    "as_of": "2026-12-08",
+    "t120": 16.12,
+    "t30": 4.19,
+    "t7": 5.03,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -15474,7 +15511,7 @@ export default [
   "ta": "Immunology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/ZBIO-obexelimab",
   "_d": {
    "indication": "IgG4-related disease",
@@ -15483,14 +15520,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926095437/tm2622871d1_ex99-1.htm",
    "source_quote": "Obexelimab BLA submission for the treatment of IgG4-RD accepted by FDA; PDUFA target action date of May 27, 2027",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 1680524911.0,
+   "market_cap_usd": 1743425914.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 36.23,
-    "t30": -7.78,
-    "t7": -8.66,
+    "as_of": "2026-12-08",
+    "t120": 38.47,
+    "t30": -5.55,
+    "t7": -6.82,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "BLA",
@@ -15511,7 +15548,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/BMRN-voxzogo-hypochondroplasia",
   "_d": {
    "indication": "Hypochondroplasia",
@@ -15520,14 +15557,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.htm",
    "source_quote": "Food and Drug Administration (FDA) has set a PDUFA target action date of May 30, 2027 for its supplemental NDA to expand the use of VOXZOGO for the treatment of HCH",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 12745113497.0,
+   "market_cap_usd": 12690878972.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 19.38,
+    "as_of": "2026-12-08",
+    "t120": 19.17,
     "t30": 17.61,
-    "t7": -4.44,
+    "t7": -3.49,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "sNDA",
@@ -15548,7 +15585,7 @@ export default [
   "ta": "Oncology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/URGN-ugn-103",
   "_d": {
    "indication": "Low-grade intermediate-risk non-muscle invasive bladder cancer (LG-IR-NMIBC)",
@@ -15556,14 +15593,14 @@ export default [
    "source": "UroGen 8-K 2026-11-04 (EX-99.1, Q3 2026 results)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm",
    "source_quote": "The FDA accepted UroGen's NDA for UGN-103 (next-generation novel mitomycin-based formulation) for review; PDUFA goal date set for June 14, 2027",
-   "market_cap_usd": 1453286314.0,
+   "market_cap_usd": 1406690904.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": -7.26,
-    "t30": -14.09,
-    "t7": 2.49,
+    "as_of": "2026-12-08",
+    "t120": -12.62,
+    "t30": -15.78,
+    "t7": -2.95,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -15774,7 +15811,7 @@ export default [
   "ta": "Oncology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/MRK-sac-tmt",
   "_d": {
    "indication": "Adults with endometrial cancer previously treated with platinum chemotherapy and a PD-1/PD-L1 inhibitor",
@@ -15783,14 +15820,14 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
    "source_quote": "U.S. FDA set Prescription Drug User Fee Act (PDUFA) date of June 15, 2027.",
    "source_note": "Found 2026-11-03 by an EDGAR full-text sweep; the date is the sponsor's own statement.",
-   "market_cap_usd": 352654012500.0,
+   "market_cap_usd": 354022226250.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 24.21,
-    "t30": -1.53,
-    "t7": 1.97,
+    "as_of": "2026-12-08",
+    "t120": 24.49,
+    "t30": 2.21,
+    "t7": 1.69,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "BLA",
@@ -15847,7 +15884,7 @@ export default [
   "ta": "Oncology",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/COGT-bezuclastinib-advsm",
   "_d": {
    "indication": "Advanced systemic mastocytosis",
@@ -15855,14 +15892,14 @@ export default [
    "source": "Cogent 8-K 2026-11-05 (EX-99.1, Q3 2026 results)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
    "source_quote": "AdvSM PDUFA target action date June 29, 2027",
-   "market_cap_usd": 6693549180.0,
+   "market_cap_usd": 4555162920.0,
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-07",
-    "t120": 16.33,
-    "t30": 23.26,
-    "t7": 6.62,
+    "as_of": "2026-12-08",
+    "t120": -22.29,
+    "t30": -15.35,
+    "t7": -26.58,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "NDA",
@@ -15967,7 +16004,7 @@ export default [
     "status": "recruiting",
     "pcd": "2027-07-31",
     "pcd_type": "estimated",
-    "updated": "2026-11-10",
+    "updated": "2026-12-07",
     "ongoing": true,
     "title": "A Randomized, Double-masked, Comparative Clinical Study Evaluating the Efficacy, Safety, and Immunogenicity of ABP 938 8 mg Versus EYLEA® HD (Aflibercept) Delivered Via Intravitreal Injection in Participants With Neovascular Age-related Macular Degeneration",
     "brief_title": "A Study to Evaluate Efficacy, Safety, and Immunogenicity With ABP 938 8 mg Versus EYLEA® HD (Aflibercept) in Participants With Neovascular Age-related Macular Degeneration"
@@ -16306,7 +16343,7 @@ export default [
     "status": "active_not_recruiting",
     "pcd": "2027-10",
     "pcd_type": "estimated",
-    "updated": "2026-11-23",
+    "updated": "2026-12-07",
     "ongoing": true,
     "title": "A Phase 3, Randomized, Double-blind, Placebo-Controlled Study to Investigate the Effect of Tirzepatide on the Reduction of Morbidity and Mortality in Adults With Obesity",
     "brief_title": "A Study of Tirzepatide (LY3298176) on the Reduction on Morbidity and Mortality in Adults With Obesity"
@@ -17431,7 +17468,7 @@ export default [
   "ta": "Endocrinology / Metabolic",
   "cap": "Mid",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/CAMRF-cam2029-acromegaly",
   "_d": {
    "indication": "Acromegaly",
@@ -17470,7 +17507,7 @@ export default [
   "ta": "Nephrology",
   "cap": "Small",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/HNSBF-imlifidase",
   "_d": {
    "indication": "Highly sensitized patients awaiting kidney transplantation",
@@ -18556,15 +18593,15 @@ export default [
   "id": "readout_arqt_2026-12-31",
   "t": "ARQT",
   "company": "Arcutis Biotherapeutics Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-08",
+  "dp": "day",
   "name": "ZORYVE (roflumilast) foam 0.3% Phase 2 proof-of-concept study Phase 2 topline results",
   "type": "Readout",
   "ta": "Dermatology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395758/0/en/arcutis-announces-third-quarter-2026-financial-results-and-provides-business-update.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417048/0/en/arcutis-announces-positive-results-from-proof-of-concept-study-of-zoryve-roflumilast-foam-0-3-in-vitiligo-and-decision-to-advance-into-registrational-program.html",
+  "ua": "2026-12-08T12:13:12Z",
   "_d": {
    "nct_id": null,
    "indication": "Vitiligo",
@@ -18585,11 +18622,17 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (quarter)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Vitiligo"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as Vitiligo",
+   "review": "Arcutis Biotherapeutics reported this readout on 2026-12-08: “Arcutis Announces Positive Results from Proof-of-Concept Study of ZORYVE® (roflumilast) Foam 0.3% in Vitiligo and Decision to Advance into Registrational Program” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417048/0/en/arcutis-announces-positive-results-from-proof-of-concept-study-of-zoryve-roflumilast-foam-0-3-in-vitiligo-and-decision-to-advance-into-registrational-program.html"
+  }
  },
  {
   "id": "readout_arqt_2027-03-31",
@@ -21447,15 +21490,15 @@ export default [
   "id": "readout_imux_2026-12-31",
   "t": "IMUX",
   "company": "Immunic, Inc.",
-  "d": "2026-12-31",
-  "dp": "month",
+  "d": "2026-12-08",
+  "dp": "day",
   "name": "vidofludimus calcium (IMU-838) ENSURE-1 and ENSURE-2 Phase 3 top-line data",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.prnewswire.com/news-releases/immunic-inc-reports-third-quarter-2026-financial-results-and-provides-corporate-update-302938612.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/immunic-announces-topline-results-for-phase-3-ensure-1-and-ensure-2-trials-of-vidofludimus-calcium-in-relapsing-multiple-sclerosis-302960434.html",
+  "ua": "2026-12-08T12:13:12Z",
   "_d": {
    "nct_id": null,
    "indication": "relapsing multiple sclerosis",
@@ -21476,11 +21519,17 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-13)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as relapsing multiple sclerosis"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as relapsing multiple sclerosis",
+   "review": "Immunic reported this readout on 2026-12-08: “Immunic Announces Topline Results for Phase 3 ENSURE-1 and ENSURE-2 Trials of Vidofludimus Calcium in Relapsing Multiple Sclerosis” (press release).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/immunic-announces-topline-results-for-phase-3-ensure-1-and-ensure-2-trials-of-vidofludimus-calcium-in-relapsing-multiple-sclerosis-302960434.html"
+  }
  },
  {
   "id": "readout_iova_2027-06-30",
@@ -24937,7 +24986,7 @@ export default [
   "ta": "Hematology",
   "cap": "Nano",
   "st": "Upcoming",
-  "ua": "2026-12-08T05:29:08Z",
+  "ua": "2026-12-08T19:22:44Z",
   "url": "/pdufa/KPTI-xpovio-myelofibrosis",
   "_d": {
    "indication": "Myelofibrosis, in combination with ruxolitinib",
@@ -24952,10 +25001,10 @@ export default [
    "runup_summary": {
     "basis": "so far",
     "unit": "pct",
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "t120": -99.84,
-    "t30": -95.66,
-    "t7": -25.0,
+    "t30": -96.1,
+    "t7": -30.0,
     "source": "FMP split-adjusted daily closes"
    },
    "app_type": "sNDA",
@@ -25560,9 +25609,9 @@ export default [
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/12/07/3416840/0/en/alx-oncology-to-host-kol-webinar-highlighting-initial-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors-on-december-8-2026.html",
-  "ua": "2026-12-08T05:27:13Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417076/0/en/alx-oncology-announces-promising-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors.html",
+  "ua": "2026-12-08T12:13:12Z",
   "_d": {
    "nct_id": null,
    "indication": "EGFR-expressing solid tumors",
@@ -25589,10 +25638,17 @@ export default [
      "date": "2026-12-08",
      "changed": "2026-12-08",
      "why": "Re-sourced to the company's newest statement (press release 2026-12-07): “Tuesday, December 8, 2026, 8:00 a.m. ET”. Was 2026-12-31 (month)."
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout; a reported row carries the day it was reported. Was 2026-12-08 (day)."
     }
    ],
    "ta_basis": "Company release: indication stated as EGFR-expressing advanced/metastatic solid tumors",
-   "date_quote": "Tuesday, December 8, 2026, 8:00 a.m. ET"
+   "date_quote": "Tuesday, December 8, 2026, 8:00 a.m. ET",
+   "review": "ALX Oncology reported this readout on 2026-12-08: “ALX Oncology Announces Promising Data from Phase 1 Dose Escalation Study of ALX2004 in EGFR-Expressing Solid Tumors” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417076/0/en/alx-oncology-announces-promising-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors.html"
   }
  },
  {
@@ -26798,15 +26854,15 @@ export default [
   "id": "readout_clrb_2026-12-31",
   "t": "CLRB",
   "company": "Cellectar Biosciences, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-02",
+  "dp": "day",
   "name": "CLR 125 (CLR 121125), iodine-125 Auger emitter Phase 1b dose-finding Phase 1b data at a…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/10/3399351/29076/en/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/02/3413860/29076/en/cellectar-biosciences-to-present-two-posters-highlighting-initial-clinical-data-from-phase-1b-trial-of-clr-125-in-triple-negative-breast-cancer-tnbc-patients-at-the-san-antonio-bre.html",
+  "ua": "2026-12-08T17:38:04Z",
   "_d": {
    "nct_id": null,
    "indication": "Refractory triple-negative breast cancer",
@@ -26822,16 +26878,22 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/11/10/3399351/29076/en/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates.html",
    "source": "company guidance (company release)",
    "readout_described": "Phase 1b data at a medical meeting",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GNW Q3 release (Nov 10 2026 07:15 ET): 'Initial dosimetry, and safety data from the dose-escalation Phase 1b trial are expected to be shared in the fourth quarter of 2026 at a medical meeting.' No later CLRB release on CLR 125.",
+   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GNW Q3 release (Nov 10 2026 07:15 ET): 'Initial dosimetry, and safety data from the dose-escalation Phase 1b trial are expected to be shared in the fourth quarter of 2026 at a medical meeting.' No later CLRB release on CLR 125.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-10)"
+    },
+    {
+     "date": "2026-12-02",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-02 reports this readout: “Cellectar Biosciences to Present Two Posters Highlighting Initial Clinical Data from Phase 1b Trial of CLR 125 in Triple Negative Breast Cancer (TNBC) Patients at the San Antonio Breast Cancer Symposium”. A reported row carries the day it was reported. Was 2026-12-31 (quarter, fourth quarter of 2026)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Refractory triple-negative breast cancer"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as Refractory triple-negative breast cancer",
+   "review": "Cellectar announced initial first-in-human dosimetry data from the Phase 1b CLR 125 trial on December 2, 2026, with two posters at SABCS (December 8 to 11): “Selective tumor uptake demonstrated by first-in-human dosimetry data from Phase 1b clinical trial of CLR 125 in TNBC”. Cellectar says “Additional patient safety and antitumor activity results anticipated in 1H 2027” (company release, GlobeNewswire).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413860/29076/en/cellectar-biosciences-to-present-two-posters-highlighting-initial-clinical-data-from-phase-1b-trial-of-clr-125-in-triple-negative-breast-cancer-tnbc-patients-at-the-san-antonio-bre.html"
+  }
  },
  {
   "id": "readout_clrb_2026-12-15",
@@ -27708,40 +27770,46 @@ export default [
   "id": "readout_jspr_2026-12-31",
   "t": "JSPR",
   "company": "Jasper Therapeutics, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2027-01-31",
+  "dp": "month",
   "name": "Vensobafusp alfa (KP104) Phase 2 renal basket study, Stage 1 Interim IgAN data",
   "type": "Readout",
   "ta": "Nephrology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea031473601ex99-1.htm",
+  "ua": "2026-12-08T17:38:04Z",
   "_d": {
    "nct_id": null,
    "indication": "IgA nephropathy",
    "market_cap_usd": null,
    "program": "Vensobafusp alfa (KP104)",
    "trial": "Phase 2 renal basket study, Stage 1",
-   "guided_precision": "quarter",
-   "guided_window": "2026-Q4",
-   "guided_label": "fourth quarter of 2026",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-16",
-   "guidance_text": "Jasper expects to report interim IgAN data from Stage 1 of the renal basket study in the fourth quarter of 2026",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "source": "company guidance (company release)",
+   "guided_precision": "month",
+   "guided_window": "2027-01",
+   "guided_label": "early January 2027",
+   "guided_form": "8-K",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "Interim 13-week Phase 2 proof-of-concept data of vensobafusp alfa (KP104) in IgAN patients expected in early January 2027",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea031473601ex99-1.htm",
+   "source": "company guidance (SEC filing)",
    "readout_described": "Interim IgAN data",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GlobeNewswire Jasper Q3 release (Nov 16, 2026): exact quote present. Only later JSPR release is a conference notice (11-24); no IgAN data released yet.",
+   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GlobeNewswire Jasper Q3 release (Nov 16, 2026): exact quote present. Only later JSPR release is a conference notice (11-24); no IgAN data released yet.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-16)"
+    },
+    {
+     "date": "2027-01-31",
+     "changed": "2026-12-08",
+     "why": "Re-sourced to the company's newest statement (8-K 2026-12-08): “Interim 13-week Phase 2 proof-of-concept data of vensobafusp alfa (KP104) in IgAN patients expected in early January 2027”. Was 2026-12-31 (quarter, fourth quarter of 2026)."
     }
    ],
-   "ta_basis": "Company release: indication stated as IgA nephropathy"
+   "ta_basis": "Company release: indication stated as IgA nephropathy",
+   "date_quote": "Interim 13-week Phase 2 proof-of-concept data of vensobafusp alfa (KP104) in IgAN patients expected in early January 2027"
   },
-  "dm": "2026-12"
+  "dm": "2027-01"
  },
  {
   "id": "readout_jspr_2027-03-31",
@@ -27786,15 +27854,15 @@ export default [
   "id": "readout_jspr_2026-12-31-briquilima",
   "t": "JSPR",
   "company": "Jasper Therapeutics, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-08",
+  "dp": "day",
   "name": "Briquilimab Phase 1/2 case control study Initial data",
   "type": "Readout",
   "ta": "Immunology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea0314736-8k_jasper.htm",
+  "ua": "2026-12-08T14:59:40Z",
   "_d": {
    "nct_id": null,
    "indication": "Conditioning for HSCT in SCID",
@@ -27815,11 +27883,17 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-16)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (quarter)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Conditioning for HSCT in SCID"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as Conditioning for HSCT in SCID",
+   "review": "Jasper Therapeutics, Inc. reported this readout on 2026-12-08: “positive preliminary topline results from its study evaluating briquilimab as a non-chemotherapeutic conditioning agent” (SEC filing (Form 8-K)).",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea0314736-8k_jasper.htm"
+  }
  },
  {
   "id": "readout_kod_2026-12-31",
@@ -28604,15 +28678,15 @@ export default [
   "id": "readout_mrkr_2026-12-31",
   "t": "MRKR",
   "company": "Marker Therapeutics, Inc.",
-  "d": "2026-12-31",
-  "dp": "year",
+  "d": "2026-12-08",
+  "dp": "day",
   "name": "MT-601 (neldaleucel) APOLLO (Phase 1) Additional patient data and updated response…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/19/3406436/0/en/marker-therapeutics-awarded-16-2-million-cprit-grant-to-advance-mt-601-in-phase-2-apollo-study.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417044/0/en/marker-therapeutics-reports-positive-clinical-activity-and-durability-of-response-in-phase-1-apollo-study-of-neldaleucel-mt-601-in-lymphoma.html",
+  "ua": "2026-12-08T12:13:12Z",
   "_d": {
    "nct_id": null,
    "indication": "Relapsed/refractory lymphoma after CAR-T therapy",
@@ -28634,9 +28708,16 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-19)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (year)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Relapsed/refractory lymphoma after CAR-T therapy"
+   "ta_basis": "Company release: indication stated as Relapsed/refractory lymphoma after CAR-T therapy",
+   "review": "Marker Therapeutics reported this readout on 2026-12-08: “Marker Therapeutics Reports Positive Clinical Activity and Durability of Response in Phase 1 APOLLO Study of Neldaleucel (MT-601) in Lymphoma” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417044/0/en/marker-therapeutics-reports-positive-clinical-activity-and-durability-of-response-in-phase-1-apollo-study-of-neldaleucel-mt-601-in-lymphoma.html"
   }
  },
  {
@@ -31947,39 +32028,46 @@ export default [
   "id": "readout_ocs_2026-12-31",
   "t": "OCS",
   "company": "Oculis Holding AG",
-  "d": "2026-12-31",
-  "dp": "year",
+  "d": "2027-01-31",
+  "dp": "month",
   "name": "licaminlimab PREDICT-1 registrational symptoms trial topline results",
   "type": "Readout",
   "ta": "Ophthalmology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/03/3394805/0/en/oculis-reports-q3-2026-financial-results-and-builds-momentum-toward-multiple-upcoming-pipeline-catalysts.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417199/0/en/r-d-day-highlights-advances-in-precision-dry-eye-treatment-and-eye-to-brain-neuroprotection.html",
+  "ua": "2026-12-08T17:38:04Z",
   "_d": {
    "nct_id": null,
    "indication": "TNFR1-mediated dry eye disease",
    "market_cap_usd": null,
    "program": "licaminlimab",
    "trial": "PREDICT-1 registrational symptoms trial",
-   "guided_precision": "year",
-   "guided_window": "2026",
-   "guided_label": "around year-end 2026",
+   "guided_precision": "month",
+   "guided_window": "2027-01",
+   "guided_label": "early January 2027",
    "guided_form": "press release",
-   "guided_filed": "2026-11-03",
-   "guidance_text": "Topline results are anticipated around year-end 2026.",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/03/3394805/0/en/oculis-reports-q3-2026-financial-results-and-builds-momentum-toward-multiple-upcoming-pipeline-catalysts.html",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "topline results are expected by the beginning of January 2027",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417199/0/en/r-d-day-highlights-advances-in-precision-dry-eye-treatment-and-eye-to-brain-neuroprotection.html",
    "source": "company guidance (company release)",
    "readout_described": "topline results",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Oculis 11/3/2026 release: 'Topline results are anticipated around year-end 2026' for PREDICT-1 registrational symptoms trial (phase not stated) in TNFR1-mediated DED. OCS on Nasdaq; 12/8 R&D Day announced, no results yet.",
+   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Oculis 11/3/2026 release: 'Topline results are anticipated around year-end 2026' for PREDICT-1 registrational symptoms trial (phase not stated) in TNFR1-mediated DED. OCS on Nasdaq; 12/8 R&D Day announced, no results yet.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-03)"
+    },
+    {
+     "date": "2027-01-31",
+     "changed": "2026-12-08",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-08): “topline results are expected by the beginning of January 2027”. Was 2026-12-31 (year, around year-end 2026)."
     }
    ],
-   "ta_basis": "Company release: indication stated as TNFR1-mediated dry eye disease"
-  }
+   "ta_basis": "Company release: indication stated as TNFR1-mediated dry eye disease",
+   "date_quote": "topline results are expected by the beginning of January 2027"
+  },
+  "dm": "2027-01"
  },
  {
   "id": "readout_maze_2027-12-31",
@@ -33981,15 +34069,15 @@ export default [
   "id": "readout_olma_2026-12-09",
   "t": "OLMA",
   "company": "Olema Pharmaceuticals, Inc.",
-  "d": "2026-12-09",
+  "d": "2026-12-08",
   "dp": "day",
   "name": "OP-3136 (KAT6A/B inhibitor), monotherapy and combination Phase 1 data, SABCS poster…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html",
+  "ua": "2026-12-08T17:38:04Z",
   "_d": {
    "nct_id": null,
    "indication": "ER+/HER2- advanced breast cancer",
@@ -34006,29 +34094,36 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Phase 1 data, SABCS poster P1-4-16",
    "date_quote": "Wednesday, December 9, 2026, 12:30 PM – 2:00 PM CT/11:30 AM – 1:00 PM ET",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Olema IR 11/04/2026 release: phase 1 OP-3136 monotherapy/combination, poster P1-4-16, Wed Dec 9, 2026 12:30-2:00 PM CT; SABCS program confirms Poster Session 1 is Wed Dec 9 12:30-2:00 PM.",
+   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Olema IR 11/04/2026 release: phase 1 OP-3136 monotherapy/combination, poster P1-4-16, Wed Dec 9, 2026 12:30-2:00 PM CT; SABCS program confirms Poster Session 1 is Wed Dec 9 12:30-2:00 PM.",
    "date_history": [
     {
      "date": "2026-12-09",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout: “Olema Oncology Announces Data Highlighting Advancement of Palazestrant and OP-3136 Programs at the 2026 San Antonio Breast Cancer Symposium”. A reported row carries the day it was reported. Was 2026-12-09 (day, Wednesday, December 9, 2026, 12:30 PM-2:00 PM CT (SABCS…)."
     }
    ],
-   "ta_basis": "Company release: indication stated as ER+/HER2- advanced breast cancer"
+   "ta_basis": "Company release: indication stated as ER+/HER2- advanced breast cancer",
+   "review": "Olema released these data on December 8, 2026 at 12:00 PM ET, ahead of the SABCS poster (poster P1-4-16, Wednesday, December 9, 2026, 11:30 AM to 1:00 PM ET): “OP-3136 showed promising anti-tumor activity, both as a monotherapy and in combination with fulvestrant” (company release, GlobeNewswire).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
   }
  },
  {
   "id": "readout_olma_2026-12-10",
   "t": "OLMA",
   "company": "Olema Pharmaceuticals, Inc.",
-  "d": "2026-12-10",
+  "d": "2026-12-08",
   "dp": "day",
   "name": "palazestrant (OP-1250) + everolimus Phase 1b/2 combination data, SABCS poster P4-13-28",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html",
+  "ua": "2026-12-08T17:38:04Z",
   "_d": {
    "nct_id": null,
    "indication": "ER+/HER2- advanced or metastatic breast cancer",
@@ -34045,29 +34140,36 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "combination data, SABCS poster P4-13-28",
    "date_quote": "Thursday, December 10, 2026, 5:00 PM - 6:30 PM CT/6:00 PM - 7:30 PM ET",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Olema release: palazestrant + everolimus phase 1b/2, poster P4-13-28, Thu Dec 10, 2026 5:00-6:30 PM CT (matches SABCS Poster Session 4).",
+   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Olema release: palazestrant + everolimus phase 1b/2, poster P4-13-28, Thu Dec 10, 2026 5:00-6:30 PM CT (matches SABCS Poster Session 4).",
    "date_history": [
     {
      "date": "2026-12-10",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout: “Olema Oncology Announces Data Highlighting Advancement of Palazestrant and OP-3136 Programs at the 2026 San Antonio Breast Cancer Symposium”. A reported row carries the day it was reported. Was 2026-12-10 (day, Thursday, December 10, 2026, 5:00 PM-6:30 PM CT (SABCS…)."
     }
    ],
-   "ta_basis": "Company release: indication stated as ER+/HER2- advanced or metastatic breast cancer"
+   "ta_basis": "Company release: indication stated as ER+/HER2- advanced or metastatic breast cancer",
+   "review": "Olema released these data on December 8, 2026 at 12:00 PM ET, ahead of the SABCS poster (poster P4-13-28, Thursday, December 10, 2026, 6:00 to 7:30 PM ET): “Efficacy data are mature; median progression-free survival (PFS) was 13.3 months overall” (company release, GlobeNewswire).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
   }
  },
  {
   "id": "readout_olma_2026-12-11",
   "t": "OLMA",
   "company": "Olema Pharmaceuticals, Inc.",
-  "d": "2026-12-11",
+  "d": "2026-12-08",
   "dp": "day",
   "name": "palazestrant (OP-1250) + atirmociclib Phase 1b combination data, SABCS poster spotlight…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html",
+  "ua": "2026-12-08T17:38:04Z",
   "_d": {
    "nct_id": null,
    "indication": "ER+/HER2- advanced or metastatic breast cancer",
@@ -34084,14 +34186,21 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "combination data, SABCS poster spotlight PS10-11",
    "date_quote": "Friday, December 11, 2026, 7:00 AM - 8:30 AM CT/8:00 AM - 9:30 AM ET",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Olema release: palazestrant + atirmociclib phase 1b, poster spotlight PS10-11, Fri Dec 11, 2026 7:00-8:30 AM CT (matches SABCS Spotlight 10).",
+   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Olema release: palazestrant + atirmociclib phase 1b, poster spotlight PS10-11, Fri Dec 11, 2026 7:00-8:30 AM CT (matches SABCS Spotlight 10).",
    "date_history": [
     {
      "date": "2026-12-11",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout: “Olema Oncology Announces Data Highlighting Advancement of Palazestrant and OP-3136 Programs at the 2026 San Antonio Breast Cancer Symposium”. A reported row carries the day it was reported. Was 2026-12-11 (day, Friday, December 11, 2026, 7:00 AM-8:30 AM CT (SABCS))."
     }
    ],
-   "ta_basis": "Company release: indication stated as ER+/HER2- advanced or metastatic breast cancer"
+   "ta_basis": "Company release: indication stated as ER+/HER2- advanced or metastatic breast cancer",
+   "review": "Olema released these data on December 8, 2026 at 12:00 PM ET, ahead of the SABCS poster (presentation PS10-11, Friday, December 11, 2026, 8:00 to 9:30 AM ET): “Preliminary antitumor activity was encouraging and data continue to mature.” (company release, GlobeNewswire).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
   }
  },
  {
@@ -45606,9 +45715,9 @@ export default [
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261129405521/en/Agenus-to-Present-Expanded-Outcomes-Analysis-of-BOTBAL-Across-Historically-Immunotherapy-Resistant-Solid-Tumors-at-ESMO-Asia-Congress-2026/",
-  "ua": "2026-12-02T04:18:09Z",
+  "st": "Reported",
+  "url": "https://www.businesswire.com/news/home/20261205960571/en/",
+  "ua": "2026-12-08T17:38:04Z",
   "_d": {
    "nct_id": null,
    "indication": "Historically immunotherapy-resistant advanced solid tumors",
@@ -45625,13 +45734,20 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Expanded outcomes analysis, ESMO Asia 2026 rapid oral 242RO",
    "date_quote": "Presentation Date & Time: December 6, 2026, from 10:55 - 11:00 a.m. SGT | December 5, 9:55–10:00 p.m. EST",
-   "red_team": "2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Agenus release: 242RO title fragment and SGT time line verbatim; it also prints 'December 5, 9:55-10:00 p.m. EST' (ET conversion crosses midnight back to Dec 5; local Singapore day is Dec 6). Trial is the >400-patient Phase 1b BOT+BAL study across five tumor types; release names no NCT and no…",
+   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-12-01: source re-opened by an independent red-team pass; quote, program, timing and date checked. Agenus release: 242RO title fragment and SGT time line verbatim; it also prints 'December 5, 9:55-10:00 p.m. EST' (ET conversion crosses midnight back to Dec 5; local Singapore day is Dec 6). Trial is the >400-patient Phase 1b BOT+BAL study across five tumor types; release names no NCT and no…",
    "date_history": [
     {
      "date": "2026-12-05",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-29)"
+    },
+    {
+     "date": "2026-12-05",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-05 reports this readout: “Agenus Reports Long-Term Survival and Broad Clinical Activity with BOT+BAL Across Five Historically Immunotherapy-Resistant Cancers at ESMO Asia 2026”. A reported row carries the day it was reported. Was 2026-12-05 (day, December 6, 2026, 10:55-11:00 a.m. SGT = December 5,…)."
     }
-   ]
+   ],
+   "review": "Agenus released its ESMO Asia 2026 expanded outcomes analysis of botensilimab plus balstilimab on December 5, 2026 at 9:50 PM ET: “Agenus Reports Long-Term Survival and Broad Clinical Activity with BOT+BAL Across Five Historically Immunotherapy-Resistant Cancers at ESMO Asia 2026” (company release, Business Wire).",
+   "reported_source_url": "https://www.businesswire.com/news/home/20261205960571/en/"
   }
  },
  {
@@ -49374,6 +49490,149 @@ export default [
    ],
    "review": "Eupraxia Pharmaceuticals reported this readout on 2026-12-07: “Eupraxia Pharmaceuticals Achieves Statistical Significance in the Primary Endpoint and in Multiple Secondary Endpoints on Interim Analysis of its RESOLVE 2b Trial” (press release).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416141/0/en/eupraxia-pharmaceuticals-achieves-statistical-significance-in-the-primary-endpoint-and-in-multiple-secondary-endpoints-on-interim-analysis-of-its-resolve-2b-trial.html"
+  }
+ },
+ {
+  "id": "readout_abbv_2026-09-10",
+  "t": "ABBV",
+  "company": "AbbVie",
+  "d": "2026-09-10",
+  "dp": "day",
+  "name": "atogepant (QULIPTA / AQUIPTA) Phase 3 LUNA Topline results",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/abbvie-extends-migraine-leadership-with-positive-phase-3-atogepant-results-in-menstrual-migraine-302874436.html",
+  "ua": "2026-12-08T09:24:26Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Menstrual migraine (prevention)",
+   "market_cap_usd": null,
+   "program": "atogepant (QULIPTA / AQUIPTA)",
+   "trial": "LUNA Phase 3",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-extends-migraine-leadership-with-positive-phase-3-atogepant-results-in-menstrual-migraine-302874436.html",
+   "readout_described": "Topline results",
+   "reported_quote": "AbbVie Extends Migraine Leadership with Positive Phase 3 Atogepant Results in Menstrual Migraine",
+   "date_quote": "Sept. 10, 2026",
+   "red_team": "2026-12-08: release re-opened by an independent red-team pass; headline, result quote and date checked. Opened the Sept 10 2026 PR Newswire release (WebFetch): headline, dateline Sept. 10, 2026, and 08:55 ET timestamp read verbatim; drug atogepant, Phase 3 LUNA, menstrual migraine match. Existing ABBV rows are ubrogepant (UBRELVY) and bretisilocin, so this is new.",
+   "date_history": [
+    {
+     "date": "2026-09-10",
+     "note": "created 2026-12-08 from the company's release of 2026-09-10, which reports this readout"
+    }
+   ],
+   "review": "AbbVie Inc. reported this readout on 2026-09-10: “AbbVie Extends Migraine Leadership with Positive Phase 3 Atogepant Results in Menstrual Migraine” (press release).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/abbvie-extends-migraine-leadership-with-positive-phase-3-atogepant-results-in-menstrual-migraine-302874436.html"
+  }
+ },
+ {
+  "id": "readout_abbv_2026-12-08",
+  "t": "ABBV",
+  "company": "AbbVie",
+  "d": "2026-12-08",
+  "dp": "day",
+  "name": "atogepant (QULIPTA / AQUIPTA) Phase 3 LUNA Full results (European Headache Congress…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-showing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migraine-days-302959564.html",
+  "ua": "2026-12-08T09:24:26Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Menstrual migraine (prevention)",
+   "market_cap_usd": null,
+   "program": "atogepant (QULIPTA / AQUIPTA)",
+   "trial": "LUNA Phase 3",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-showing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migraine-days-302959564.html",
+   "readout_described": "Full results (European Headache Congress late-breaker)",
+   "reported_quote": "AbbVie Presents Full Phase 3 LUNA Results Showing 3 in 4 Women on AQUIPTA® (atogepant) Had at Least 50% Fewer Menstrual Migraine Days",
+   "date_quote": "Dec. 8, 2026",
+   "red_team": "2026-12-08: release re-opened by an independent red-team pass; headline, result quote and date checked. Opened the Dec 8 2026 PR Newswire release (WebFetch): title/og:title exactly match the quote, dateline Dec. 8, 2026 and 07:30Z publish time read verbatim; late-breaking oral at EHC in the verbatim description. Full results of the same LUNA study as af-01, a separate reported event.",
+   "date_history": [
+    {
+     "date": "2026-12-08",
+     "note": "created 2026-12-08 from the company's release of 2026-12-08, which reports this readout"
+    }
+   ],
+   "review": "AbbVie Inc. reported this readout on 2026-12-08: “AbbVie Presents Full Phase 3 LUNA Results Showing 3 in 4 Women on AQUIPTA® (atogepant) Had at Least 50% Fewer Menstrual Migraine Days” (press release).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-showing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migraine-days-302959564.html"
+  }
+ },
+ {
+  "id": "readout_inab_2026-12-13",
+  "t": "INAB",
+  "company": "IN8bio, Inc.",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "INB-100 Phase 1 (expansion) Updated Phase 1 clinical data (ASH 2026 poster, Abstract 4173)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417146/0/en/in8bio-to-present-updated-phase-1-clinical-data-from-inb-100-at-the-2026-ash-annual-meeting.html",
+  "ua": "2026-12-08T14:59:40Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "High-risk leukemia after haploidentical HSCT",
+   "market_cap_usd": null,
+   "program": "INB-100",
+   "trial": "Phase 1 (expansion)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Sunday, December 13, 2026, 6:00–8:00 p.m. CT (= 7:00–9:00…",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "IN8bio to Present Updated Phase 1 Clinical Data from INB-100 at the 2026 ASH Annual Meeting",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417146/0/en/in8bio-to-present-updated-phase-1-clinical-data-from-inb-100-at-the-2026-ash-annual-meeting.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated Phase 1 clinical data (ASH 2026 poster, Abstract 4173)",
+   "date_quote": "Sunday, December 13, 2026",
+   "red_team": "2026-12-08: source re-opened by an independent red-team pass; quote, program, timing and date checked. Release fully read: headline (exact og:title match), dateline Dec. 08, 2026, Abstract 4173, Date/Time 'Sunday, December 13, 2026, 6:00–8:00 p.m. CT', INB-100 updated Phase 1 data. dataset.mjs has no INAB row, so new.",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-08 from the company's own statement (press release 2026-12-08)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_anix_2026-12-08",
+  "t": "ANIX",
+  "company": "Anixa Biosciences, Inc.",
+  "d": "2026-12-08",
+  "dp": "day",
+  "name": "alpha-lactalbumin breast cancer vaccine Phase 1 (completed) data, SABCS presentation",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/anixa-biosciences-announces-positive-data-from-completed-breast-cancer-vaccine-phase-1-trial-at-2026-san-antonio-breast-cancer-symposium-302960928.html",
+  "ua": "2026-12-08T18:52:52Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Breast cancer",
+   "market_cap_usd": null,
+   "program": "alpha-lactalbumin breast cancer vaccine",
+   "trial": "Phase 1 (completed)",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.prnewswire.com/news-releases/anixa-biosciences-announces-positive-data-from-completed-breast-cancer-vaccine-phase-1-trial-at-2026-san-antonio-breast-cancer-symposium-302960928.html",
+   "readout_described": "Data, SABCS presentation",
+   "reported_quote": "Anixa Biosciences Announces Positive Data from Completed Breast Cancer Vaccine Phase 1 Trial at 2026 San Antonio Breast Cancer Symposium",
+   "date_quote": "Dec. 8, 2026",
+   "red_team": "2026-12-08: release re-opened by an independent red-team pass; headline, result quote and date checked. Opened the Dec 8 2026 PR Newswire release (WebFetch): og:title exact match, dateline SAN JOSE, Calif., Dec. 8, 2026 and NASDAQ: ANIX read verbatim; meta-date 18:31 UTC. Grep shows no ANIX readout row in dataset.mjs.",
+   "date_history": [
+    {
+     "date": "2026-12-08",
+     "note": "created 2026-12-08 from the company's release of 2026-12-08, which reports this readout"
+    }
+   ],
+   "review": "Anixa Biosciences, Inc. reported this readout on 2026-12-08: “Anixa Biosciences Announces Positive Data from Completed Breast Cancer Vaccine Phase 1 Trial at 2026 San Antonio Breast Cancer Symposium” (press release).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/anixa-biosciences-announces-positive-data-from-completed-breast-cancer-vaccine-phase-1-trial-at-2026-san-antonio-breast-cancer-symposium-302960928.html"
   }
  }
 ];

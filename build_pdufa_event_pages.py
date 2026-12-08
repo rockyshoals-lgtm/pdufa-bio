@@ -113,6 +113,14 @@ def page(r, slug):
     q2 = f"What is {tk}'s drug {drug.split('(')[0].strip()}?"
     a2 = (f"{drug} is {comp}'s candidate under FDA review"
           + (f" for {ind}" if ind else "") + ".")
+    # 2026-12-08 accuracy sweep (apply_1208c_supplement_faq.py): a supplement (sNDA/sBLA) is for a product the FDA has
+    # already approved, so "candidate" was false. " is under FDA review for" is the phrase the decided/goal-passed
+    # restaters already rewrite.
+    app = str((r.get("_d") or {}).get("app_type") or "")
+    if app.lower().startswith("s") and ind:
+        ind_mid = ind[0].lower() + ind[1:] if ind[:1].isupper() and ind[1:2].islower() else ind
+        a2 = (f"{comp}'s supplemental application ({app}) for {drug} is under FDA review for {ind_mid}. "
+              "A supplemental application asks the FDA to change the label of a product it has already approved.")
 
     jsonld = json.dumps({
         "@context": "https://schema.org",

@@ -553,11 +553,12 @@ export default {
    "id": "pdufa_gild_2026-12-23",
    "ind": [
     "CAR-T",
-    "fourth-line",
+    "lines",
     "multiple",
     "myeloma",
     "refractory",
-    "Relapsed"
+    "Relapsed",
+    "three"
    ],
    "name": "Anito-cel (anitocabtagene autoleucel)",
    "need": [
@@ -1880,10 +1881,10 @@ export default {
    "url": "/fda-decision/RHHBY-2026-11-16"
   },
   "pdufa_rhhby_2026-12-31_sle": {
-   "dcd": "",
-   "oc": "",
-   "st": "Upcoming",
-   "url": "/pdufa/RHHBY-gazyva"
+   "dcd": "2026-12-04",
+   "oc": "Approved",
+   "st": "Decided",
+   "url": "/fda-decision/RHHBY-2026-12-04"
   },
   "pdufa_rhhby_2027-01-10": {
    "dcd": "",

@@ -1,6 +1,6 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 102,
+ "consecutive_held_runs": 115,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
   {
@@ -8,97 +8,97 @@
    "row_id": "pdufa_dyn_2027-01-21",
    "key": "press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
    "text": "Mon, 23 Nov 2026 'FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9' http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-   "first_seen": "2026-12-07T13:46:17Z"
+   "first_seen": "2026-12-08T19:05:18Z"
   },
   {
    "source": "drug_pages",
    "row_id": "drug:abs-201-headline",
    "key": "abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
    "text": "/drug/abs-201-headline fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain 'headline' appears with approval language",
-   "first_seen": "2026-12-04T18:51:59Z"
+   "first_seen": "2026-12-08T19:05:18Z"
   },
   {
    "source": "drug_pages",
    "row_id": "drug:licaminlimab-predict-1",
    "key": "licaminlimab-predict-1|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
    "text": "/drug/licaminlimab-predict-1 fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain 'predict' appears with approval language",
-   "first_seen": "2026-12-04T18:51:59Z"
-  },
-  {
-   "source": "drug_pages",
-   "row_id": "drug:abs-201-headline",
-   "key": "abs-201-headline|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
-   "text": "/drug/abs-201-headline fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy- 'headline' appears with approval language",
-   "first_seen": "2026-12-01T05:09:32Z"
+   "first_seen": "2026-12-08T19:05:18Z"
   },
   {
    "source": "drug_pages",
    "row_id": "drug:ziftomenib-clinical",
    "key": "ziftomenib-clinical|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
    "text": "/drug/ziftomenib-clinical fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy- 'clinical' appears with approval language",
-   "first_seen": "2026-12-02T08:06:06Z"
+   "first_seen": "2026-12-08T19:05:18Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:abs-201-headline",
+   "key": "abs-201-headline|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
+   "text": "/drug/abs-201-headline fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy- 'headline' appears with approval language",
+   "first_seen": "2026-12-08T19:05:18Z"
   },
   {
    "source": "drug_pages",
    "row_id": "drug:abs-201-headline",
    "key": "abs-201-headline|fda-press:fda-approves-first-new-hormone-therapy-early-stage-breast-ca",
    "text": "/drug/abs-201-headline fda-press:fda-approves-first-new-hormone-therapy-early-stage-breast-ca 'headline' appears with approval language",
-   "first_seen": "2026-12-01T05:09:32Z"
+   "first_seen": "2026-12-08T19:05:18Z"
   },
   {
    "source": "drug_pages",
    "row_id": "drug:abs-201-headline",
    "key": "abs-201-headline|fda-press:fda-approves-first-drug-treat-neurological-symptoms-type-3-g",
    "text": "/drug/abs-201-headline fda-press:fda-approves-first-drug-treat-neurological-symptoms-type-3-g 'headline' appears with approval language",
-   "first_seen": "2026-12-01T05:09:32Z"
-  },
-  {
-   "source": "drug_pages",
-   "row_id": "drug:budoprutug-global",
-   "key": "budoprutug-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
-   "text": "/drug/budoprutug-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
-   "first_seen": "2026-12-01T05:09:32Z"
-  },
-  {
-   "source": "drug_pages",
-   "row_id": "drug:ov329-global",
-   "key": "ov329-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
-   "text": "/drug/ov329-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
-   "first_seen": "2026-12-01T05:09:32Z"
+   "first_seen": "2026-12-08T19:05:18Z"
   },
   {
    "source": "drug_pages",
    "row_id": "drug:pm577a-global",
    "key": "pm577a-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
    "text": "/drug/pm577a-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
-   "first_seen": "2026-12-01T05:09:32Z"
+   "first_seen": "2026-12-08T19:05:18Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:ov329-global",
+   "key": "ov329-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
+   "text": "/drug/ov329-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
+   "first_seen": "2026-12-08T19:05:18Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:budoprutug-global",
+   "key": "budoprutug-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
+   "text": "/drug/budoprutug-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
+   "first_seen": "2026-12-08T19:05:18Z"
   },
   {
    "source": "drug_pages",
    "row_id": "drug:escmid-global",
    "key": "escmid-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
    "text": "/drug/escmid-global fda-press:fda-launches-global-reliance-disclosure-program-expand-patie 'global' appears with approval language",
-   "first_seen": "2026-12-01T05:09:32Z"
+   "first_seen": "2026-12-08T19:05:18Z"
   },
   {
    "source": "drug_pages",
    "row_id": "drug:abs-201-headline",
    "key": "abs-201-headline|fda-press:fda-approves-first-drug-shown-help-patients-infantile-onset-",
    "text": "/drug/abs-201-headline fda-press:fda-approves-first-drug-shown-help-patients-infantile-onset- 'headline' appears with approval language",
-   "first_seen": "2026-12-01T05:09:32Z"
+   "first_seen": "2026-12-08T19:05:18Z"
   },
   {
    "source": "drug_pages",
    "row_id": "drug:abs-201-headline",
    "key": "abs-201-headline|fda-oncology-notifications",
    "text": "/drug/abs-201-headline fda-oncology-notifications 'headline' appears with approval language",
-   "first_seen": "2026-12-01T05:09:32Z"
+   "first_seen": "2026-12-08T19:05:18Z"
   },
   {
    "source": "drug_pages",
    "row_id": "drug:cabotegravir",
    "key": "cabotegravir|openfda:20261116",
-   "text": "/drug/cabotegravir openfda:20261116 AP 20261116 (SUPPL-18, class EFFICACY)",
+   "text": "/drug/cabotegravir openfda:20261116 AP 20261116 (SUPPL-12, class EFFICACY)",
    "first_seen": "2026-11-27T08:26:54Z"
   },
   {
@@ -107,13 +107,6 @@
    "key": "phenylephrine-hydrochloride|openfda:20261116",
    "text": "/drug/phenylephrine-hydrochloride openfda:20261116 AP 20261116 (ORIG-1, class TYPE 5)",
    "first_seen": "2026-11-27T06:08:08Z"
-  },
-  {
-   "source": "sponsor_feed",
-   "row_id": "pdufa_rhhby_2026-12-31_sle",
-   "key": "pdufa_rhhby_2026-12-31_sle|https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste",
-   "text": "[decision] 2026-12-04 \"FDA Approves Genentech’s Gazyva for Systemic Lupus Erythematosus, the Most Common Form of Lupus\" [Gazyva] https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste",
-   "first_seen": "2026-12-04T18:51:59Z"
   }
  ],
  "issued_keys": [

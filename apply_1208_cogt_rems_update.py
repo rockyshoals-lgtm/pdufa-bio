@@ -23,6 +23,8 @@ SET = {
                            "fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients.html"),
     "sponsor_caveat_date": "2026-12-07",
     "sponsor_caveat_checked": "2026-12-08",
+    # short calendar-row tag (inject_sponsor_caveat.tag_calendar); the row date stays 2026-12-30
+    "sponsor_caveat_cal": "Cogent expects this PDUFA date to be extended (release 2026-12-07)",
 }
 
 s = io.open(P, encoding="utf-8").read()

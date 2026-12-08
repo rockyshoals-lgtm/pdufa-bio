@@ -516,6 +516,12 @@ def main():
         d = drugs.setdefault(slug, {"name": name, "rows": []})
         if brand_alias:
             d["brand_alias"] = brand_alias
+            # Red team 2026-12-08: the same merge also catches a generic name or INN on rows still
+            # in trials ("anitocabtagene autoleucel (anito-cel)", "naxtarubicin (annamycin)"), and
+            # the page called each "the brand name ... since FDA approval". A lower-case name is
+            # never called a brand; the About block also needs a decided row (see below).
+            if not brand_alias[:1].islower() and not re.search(r"\d", brand_alias):
+                d["alias_is_brand"] = True
         cur_has = "(" in d["name"] and re.search(r"\([^)]*[a-z]", d["name"])
         new_has = "(" in name and re.search(r"\([^)]*[a-z]", name)
         if (new_has and not cur_has) or (bool(new_has) == bool(cur_has) and len(name) > len(d["name"])):
@@ -808,7 +814,16 @@ def main():
         # ABOUT: only fields we actually hold. The audit's ask was 400-600 words; the ceiling on
         # honest length is the data, so every sentence below is a held fact and none is filler.
         about = []
-        if d.get("brand_alias") and not d.get("marketed_as"):
+        _alias_decided = any(str(x.get("st") or "") == "Decided" for x in d.get("rows", []))
+        if os.environ.get("ALIAS_DEBUG") and d.get("brand_alias"):
+            print("ALIAS", slug, "|", d["brand_alias"], "|", d.get("alias_is_brand"), _alias_decided)
+        if d.get("brand_alias") and not d.get("marketed_as") and not d.get("alias_is_brand"):
+            about.append(f"{esc(d['brand_alias'])} is another name for {esc(slug)}; "
+                         f"this page tracks both names.")
+        elif d.get("brand_alias") and not d.get("marketed_as") and not _alias_decided:
+            about.append(f"{esc(d['brand_alias'])} is the brand name of {esc(slug)}; "
+                         f"this page tracks both names.")
+        elif d.get("brand_alias") and not d.get("marketed_as"):
             about.append(f"{esc(d['brand_alias'])} is the brand name of {esc(slug)} "
                          f"(the name it carries since FDA approval); this page tracks both names.")
         if d.get("marketed_as"):
