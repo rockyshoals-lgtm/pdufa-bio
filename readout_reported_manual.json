@@ -1289,6 +1289,28 @@
    "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416141/0/en/eupraxia-pharmaceuticals-achieves-statistical-significance-in-the-primary-endpoint-and-in-multiple-secondary-endpoints-on-interim-analysis-of-its-resolve-2b-trial.html",
    "guided_window": "",
    "note": "readout mine 2026-12-07, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_abbv_2026-09-10",
+   "t": "ABBV",
+   "drug": "atogepant (QULIPTA / AQUIPTA)",
+   "reported_date": "2026-09-10",
+   "outcome": "reported",
+   "summary": "AbbVie Inc. reported this readout on 2026-09-10: “AbbVie Extends Migraine Leadership with Positive Phase 3 Atogepant Results in Menstrual Migraine” (press release).",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-extends-migraine-leadership-with-positive-phase-3-atogepant-results-in-menstrual-migraine-302874436.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-08, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_abbv_2026-12-08",
+   "t": "ABBV",
+   "drug": "atogepant (QULIPTA / AQUIPTA)",
+   "reported_date": "2026-12-08",
+   "outcome": "reported",
+   "summary": "AbbVie Inc. reported this readout on 2026-12-08: “AbbVie Presents Full Phase 3 LUNA Results Showing 3 in 4 Women on AQUIPTA® (atogepant) Had at Least 50% Fewer Menstrual Migraine Days” (press release).",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-showing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migraine-days-302959564.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-08, red-teamed against the company's release"
   }
  ]
 }
