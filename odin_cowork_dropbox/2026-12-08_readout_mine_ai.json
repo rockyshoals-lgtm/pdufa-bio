@@ -1,0 +1,32 @@
+{
+ "_comment": "2026-12-08 afternoon sweep (FMP press releases to 13:47 ET; primary release read via WebFetch). Jazz/Novartis SABCS Dec 8 releases not out as of 13:47 ET. Olema (3 rows) already marked Reported by the accuracy sweep (PR 579). Roche giredestrant SABCS item is new analyses of already-reported Phase 3 trials, not a new readout; skipped. Insilico/Menarini MEN2312 and Faeth (preclinical) skipped.",
+ "rows": [
+  {
+   "rid": "ai-01",
+   "status": "new_reported",
+   "existing_row_id": null,
+   "supersedes_id": null,
+   "nct_id": null,
+   "ticker": "ANIX",
+   "company": "Anixa Biosciences, Inc.",
+   "drug": "alpha-lactalbumin breast cancer vaccine",
+   "indication": "Breast cancer",
+   "trial": "Phase 1 (completed)",
+   "readout": "Data, SABCS presentation",
+   "reported_date": "2026-12-08",
+   "reported_headline": "Anixa Biosciences Announces Positive Data from Completed Breast Cancer Vaccine Phase 1 Trial at 2026 San Antonio Breast Cancer Symposium",
+   "timing_stated": "SAN JOSE, Calif., Dec. 8, 2026",
+   "precision": "day",
+   "window_start": "2026-12-08",
+   "window_end": "2026-12-08",
+   "source_url": "https://www.prnewswire.com/news-releases/anixa-biosciences-announces-positive-data-from-completed-breast-cancer-vaccine-phase-1-trial-at-2026-san-antonio-breast-cancer-symposium-302960928.html",
+   "source_type": "press release",
+   "source_date": "2026-12-08",
+   "quote": "Anixa Biosciences Announces Positive Data from Completed Breast Cancer Vaccine Phase 1 Trial at 2026 San Antonio Breast Cancer Symposium",
+   "date_quote": "Dec. 8, 2026",
+   "notes": "PR Newswire meta-date 2026-12-08T18:31:00Z (13:31 ET). Quote is the release headline (og:title read verbatim, exact match); it runs past the fetch tool's quote cap. Endpoint sentence and cohort wording seen only in the fetch summary, so not quoted and no outcome wording on the site. No NCT printed. Vaccine name from the company's earlier SABCS notice already on the site's SABCS presenter list. No ANIX readout row existed.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Opened the Dec 8 2026 PR Newswire release (WebFetch): og:title exact match, dateline SAN JOSE, Calif., Dec. 8, 2026 and NASDAQ: ANIX read verbatim; meta-date 18:31 UTC. Grep shows no ANIX readout row in dataset.mjs."
+  }
+ ]
+}

@@ -1431,6 +1431,17 @@
    "trial": "Phase 1b dose-finding",
    "indication": "Triple-negative breast cancer",
    "note": "accuracy sweep 2026-12-08: reported by the company; red-teamed against the primary release"
+  },
+  {
+   "id": "readout_anix_2026-12-08",
+   "t": "ANIX",
+   "drug": "alpha-lactalbumin breast cancer vaccine",
+   "reported_date": "2026-12-08",
+   "outcome": "reported",
+   "summary": "Anixa Biosciences, Inc. reported this readout on 2026-12-08: “Anixa Biosciences Announces Positive Data from Completed Breast Cancer Vaccine Phase 1 Trial at 2026 San Antonio Breast Cancer Symposium” (press release).",
+   "source_url": "https://www.prnewswire.com/news-releases/anixa-biosciences-announces-positive-data-from-completed-breast-cancer-vaccine-phase-1-trial-at-2026-san-antonio-breast-cancer-symposium-302960928.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-08, red-teamed against the company's release"
   }
  ]
 }
