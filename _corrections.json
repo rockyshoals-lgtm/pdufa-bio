@@ -1369,8 +1369,8 @@
   {
    "date": "2026-12-08",
    "page": "/readouts",
-   "was": "For part of December 8, 2026, /readouts and /ticker/JSPR listed Jasper's Dec 8 release on briquilimab as a transplant conditioning agent in severe combined immunodeficiency (SCID) as the sponsor release for its separate briquilimab chronic spontaneous urticaria trial (NCT06162728), with a stock move over that trial's July 2026 window.",
-   "now": "The urticaria trial no longer cites that release. The Dec 8 release is listed only on the SCID conditioning study's row, as Reported.",
+   "was": "For part of December 8, 2026, /readouts and /ticker/JSPR listed Jasper's Dec 8 release on briquilimab as a transplant conditioning agent in severe combined immunodeficiency (SCID) as the sponsor release for its separate briquilimab chronic spontaneous urticaria trial (NCT06162728).",
+   "now": "The urticaria trial's row now reads no topline found as of December 8, 2026. Its share move over the July 2026 window is still shown, as on every passed window, and is not tied to any release. The Dec 8 release is listed only on the SCID conditioning study's row, as Reported.",
    "source": "Jasper Therapeutics Form 8-K, December 8, 2026 (https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea0314736-8k_jasper.htm); ClinicalTrials.gov NCT06162728 (https://clinicaltrials.gov/study/NCT06162728)"
   }
  ],
