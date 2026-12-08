@@ -1,8 +1,8 @@
 {
- "built": "2026-12-08T22:27:39+00:00",
- "data_built_at": "2026-12-08T22:27:39+00:00",
- "commit": "cd646cf6e",
- "commit_at_build": "cd646cf6e",
+ "built": "2026-12-08T23:24:44+00:00",
+ "data_built_at": "2026-12-08T23:24:44+00:00",
+ "commit": "24a4fcf8e",
+ "commit_at_build": "24a4fcf8e",
  "as_of_eastern": "2026-12-08",
  "next_date": "2026-11-22",
  "next_ticker": "SVRA",
@@ -225,12 +225,12 @@
    "first_seen": "2026-12-08T19:05:18Z"
   },
   {
-   "row_id": "drug:ziftomenib-clinical",
+   "row_id": "drug:abs-201-headline",
    "source": "drug_pages",
    "first_seen": "2026-12-08T19:05:18Z"
   },
   {
-   "row_id": "drug:abs-201-headline",
+   "row_id": "drug:ziftomenib-clinical",
    "source": "drug_pages",
    "first_seen": "2026-12-08T19:05:18Z"
   },
@@ -250,7 +250,7 @@
    "first_seen": "2026-12-08T19:05:18Z"
   },
   {
-   "row_id": "drug:pm577a-global",
+   "row_id": "drug:budoprutug-global",
    "source": "drug_pages",
    "first_seen": "2026-12-08T19:05:18Z"
   },
@@ -260,7 +260,7 @@
    "first_seen": "2026-12-08T19:05:18Z"
   },
   {
-   "row_id": "drug:budoprutug-global",
+   "row_id": "drug:pm577a-global",
    "source": "drug_pages",
    "first_seen": "2026-12-08T19:05:18Z"
   },
