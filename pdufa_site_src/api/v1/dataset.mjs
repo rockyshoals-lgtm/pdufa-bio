@@ -11758,7 +11758,12 @@ export default [
    "filed_indication": "Nonadvanced systemic mastocytosis (NonAdvSM)",
    "indication_quote": "its NDA for bezuclastinib in patients with NonAdvanced Systemic Mastocytosis (NonAdvSM)",
    "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526205124/cogt-ex99_1.htm",
-   "verified_at": "2026-12-06"
+   "verified_at": "2026-12-06",
+   "sponsor_caveat": "Late in the review cycle, the FDA notified the company that it will require a Risk Evaluation and Mitigation Strategy (REMS) with Elements to Assure Safe Use (ETASU) as part of a potential bezuclastinib approval in NonAdvSM patients. Based on this update, Cogent expects that its Prescription Drug User Fee Act (PDUFA) target action date of December 30, 2026 will be extended.",
+   "sponsor_caveat_source": "Cogent release, December 7, 2026",
+   "sponsor_caveat_url": "https://www.globenewswire.com/news-release/2026/12/07/3416860/0/en/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients.html",
+   "sponsor_caveat_date": "2026-12-07",
+   "sponsor_caveat_checked": "2026-12-08"
   }
  },
  {
