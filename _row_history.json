@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 652,
-"last_sha": "79fee541d8ae3b59e4d393cf63b216100fb7896d",
-"last_ts": "2026-12-08 12:58 ET",
+"versions": 654,
+"last_sha": "622b16f45e95e8100b3af580eaa3930ca34b5304",
+"last_ts": "2026-12-08 14:18 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -42329,6 +42329,18 @@
 "t": "OLMA",
 "name": "palazestrant (OP-1250) + atirmociclib Phase 1b combination data, SABCS poster spotlight…",
 "st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "98d931c1a443efa2f26a8adcdddb3e3a6863fa1d",
+"ts": "2026-12-08 13:58 ET",
+"id": "readout_anix_2026-12-08",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "ANIX",
+"name": "alpha-lactalbumin breast cancer vaccine Phase 1 (completed) data, SABCS presentation",
+"st_was": "",
 "st_now": "Reported"
 }
 ]

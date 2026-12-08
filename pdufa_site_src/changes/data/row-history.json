@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "79fee541d8ae3b59e4d393cf63b216100fb7896d",
- "last_time_et": "2026-12-08 12:58 ET",
- "versions": 652,
+ "last_commit": "622b16f45e95e8100b3af580eaa3930ca34b5304",
+ "last_time_et": "2026-12-08 14:18 ET",
+ "versions": 654,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -42344,6 +42344,18 @@
    "t": "OLMA",
    "name": "palazestrant (OP-1250) + atirmociclib Phase 1b combination data, SABCS poster spotlight…",
    "st_was": "Guided",
+   "st_now": "Reported"
+  },
+  {
+   "sha": "98d931c1a443efa2f26a8adcdddb3e3a6863fa1d",
+   "ts": "2026-12-08 13:58 ET",
+   "id": "readout_anix_2026-12-08",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "ANIX",
+   "name": "alpha-lactalbumin breast cancer vaccine Phase 1 (completed) data, SABCS presentation",
+   "st_was": "",
    "st_now": "Reported"
   }
  ]
