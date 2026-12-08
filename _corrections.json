@@ -1435,6 +1435,20 @@
    "was": "The FAQ on 15 open PDUFA date pages called an already-approved product a “candidate under FDA review” (for example Yeztugo, IDVYNSO and Joenja), although each pending application is a supplement or a new presentation of a drug the FDA has already approved.",
    "now": "Each FAQ now says the company's supplemental application (sNDA or sBLA), or its NDA, is under FDA review, and explains what a supplement is.",
    "source": "Each row's own application type, from the sponsor's filing or release cited on the page"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/pdufa/GILD-anito-cel",
+   "was": "The anito-cel (anitocabtagene autoleucel) PDUFA row gave the indication as “Relapsed or refractory multiple myeloma (fourth-line)”, while Gilead's release says the study enrolled people who received three or more prior lines of therapy (4L+).",
+   "now": "The indication reads “after three or more prior lines of therapy (4L+)”, in the release's own words.",
+   "source": "Gilead and Kite release, Business Wire, November 4, 2026 (https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/)"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/drug/anito-cel",
+   "was": "The anito-cel and annamycin drug pages called a generic name (anitocabtagene autoleucel, naxtarubicin) “the brand name” and said it was the name carried “since FDA approval”. Neither drug is approved.",
+   "now": "Each of those pages now says the name is another name for the same drug. Five pages for approved drugs (Rezdiffra, XPOVIO, VOQUEZNA, VOXZOGO, BRUKINSA) still say brand name, without the approval clause.",
+   "source": "Gilead and Kite release, Business Wire, November 4, 2026: the BLA for anitocabtagene autoleucel is under FDA review (https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/)"
   }
  ],
  "legacy": [
