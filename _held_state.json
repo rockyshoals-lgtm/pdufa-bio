@@ -1,6 +1,6 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 99,
+ "consecutive_held_runs": 100,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
   {
@@ -98,7 +98,7 @@
    "source": "drug_pages",
    "row_id": "drug:cabotegravir",
    "key": "cabotegravir|openfda:20261116",
-   "text": "/drug/cabotegravir openfda:20261116 AP 20261116 (SUPPL-12, class EFFICACY)",
+   "text": "/drug/cabotegravir openfda:20261116 AP 20261116 (SUPPL-18, class EFFICACY)",
    "first_seen": "2026-11-27T08:26:54Z"
   },
   {

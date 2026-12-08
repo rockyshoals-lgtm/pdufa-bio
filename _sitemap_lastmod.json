@@ -127,9 +127,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-07",
-"hash": "8864e4d06f8c0ec7",
+"hash": "cc6aea1a721792e9",
 "hv": 3,
-"ts": "2026-12-07T17:18:10-05:00"
+"ts": "2026-12-07T18:56:22-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -15543,9 +15543,9 @@
 },
 "pdufa_site_src/fda-approvals/2026/december/index.html": {
 "date": "2026-12-07",
-"hash": "512273d99a961f72",
+"hash": "5cf0f7be1b677f24",
 "hv": 3,
-"ts": "2026-12-07T08:57:10-05:00"
+"ts": "2026-12-07T18:56:27-05:00"
 },
 "pdufa_site_src/fda-approvals/2026/february/index.html": {
 "date": "2026-12-06",
@@ -15585,9 +15585,9 @@
 },
 "pdufa_site_src/fda-approvals/2026/november/index.html": {
 "date": "2026-12-07",
-"hash": "828b7dbf7ac67896",
+"hash": "785067d861f6aa5a",
 "hv": 3,
-"ts": "2026-12-07T08:57:10-05:00"
+"ts": "2026-12-07T18:56:27-05:00"
 },
 "pdufa_site_src/fda-approvals/2026/october/index.html": {
 "date": "2026-12-06",
@@ -15603,27 +15603,27 @@
 },
 "pdufa_site_src/fda-approvals/companies/index.html": {
 "date": "2026-12-07",
-"hash": "d6cd5060cf16a140",
+"hash": "ade675647fe2cb5a",
 "hv": 3,
-"ts": "2026-12-07T08:57:10-05:00"
+"ts": "2026-12-07T18:56:27-05:00"
 },
 "pdufa_site_src/fda-approvals/drugs/index.html": {
 "date": "2026-12-07",
-"hash": "bd2905e19c58b8b4",
+"hash": "e70c5f8870b5d0bb",
 "hv": 3,
-"ts": "2026-12-07T08:57:10-05:00"
+"ts": "2026-12-07T18:56:26-05:00"
 },
 "pdufa_site_src/fda-approvals/index.html": {
-"date": "2026-12-06",
-"hash": "5dfc003c60651976",
+"date": "2026-12-07",
+"hash": "e693455816bb878b",
 "hv": 3,
-"ts": "2026-12-06T22:16:27-05:00"
+"ts": "2026-12-07T18:56:26-05:00"
 },
 "pdufa_site_src/fda-approvals/types/index.html": {
 "date": "2026-12-07",
-"hash": "3ded22992232fdde",
+"hash": "3cb82e7b1d017570",
 "hv": 3,
-"ts": "2026-12-07T08:57:10-05:00"
+"ts": "2026-12-07T18:56:27-05:00"
 },
 "pdufa_site_src/fda-decision/ABBV-2025-02-07/index.html": {
 "date": "2026-12-07",
@@ -17667,9 +17667,9 @@
 },
 "pdufa_site_src/fda-decision/RHHBY-2026-11-16/index.html": {
 "date": "2026-12-07",
-"hash": "c1a5210729309063",
+"hash": "8c122121b5091854",
 "hv": 3,
-"ts": "2026-12-07T08:57:14-05:00"
+"ts": "2026-12-07T18:56:26-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2026-11-23/index.html": {
 "date": "2026-12-07",
@@ -17876,9 +17876,9 @@
 },
 "pdufa_site_src/fda-decision/TEVA-2026-11-16/index.html": {
 "date": "2026-12-07",
-"hash": "1956b1e26faf076c",
+"hash": "541920b94bcfdbf6",
 "hv": 3,
-"ts": "2026-12-07T08:57:14-05:00"
+"ts": "2026-12-07T18:56:26-05:00"
 },
 "pdufa_site_src/fda-decision/TLX-2025-03-21/index.html": {
 "date": "2026-12-07",
@@ -18030,9 +18030,9 @@
 },
 "pdufa_site_src/fda-decisions-today/index.html": {
 "date": "2026-12-07",
-"hash": "0799f3eaba914044",
+"hash": "2d3c646ff12c8a94",
 "hv": 3,
-"ts": "2026-12-07T08:57:10-05:00"
+"ts": "2026-12-07T18:56:25-05:00"
 },
 "pdufa_site_src/fda-this-month/index.html": {
 "date": "2026-12-07",
@@ -19693,9 +19693,9 @@
 },
 "pdufa_site_src/research/fda-approval-weekdays/index.html": {
 "date": "2026-12-07",
-"hash": "24e4f556dee3624c",
+"hash": "9d862aca0da1ddfe",
 "hv": 3,
-"ts": "2026-12-07T08:57:10-05:00"
+"ts": "2026-12-07T18:56:28-05:00"
 },
 "pdufa_site_src/research/fda-decision-timing/index.html": {
 "date": "2026-12-06",
@@ -19764,9 +19764,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-07",
-"hash": "929ae9c80305f1ae",
+"hash": "c7c97f58d05cdef7",
 "hv": 3,
-"ts": "2026-12-07T15:49:17-05:00"
+"ts": "2026-12-07T18:56:26-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-06",
