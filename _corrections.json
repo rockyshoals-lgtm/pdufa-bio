@@ -1379,6 +1379,55 @@
    "was": "The Gazyva systemic lupus erythematosus row still showed the FDA decision as upcoming (expected by December 2026) after the approval, from December 4 to December 8, 2026.",
    "now": "The row is marked Approved, dated to the December 4, 2026 announcement, with its own decision page.",
    "source": "Roche media release, December 4, 2026 (https://www.roche.com/media/releases/med-cor-2026-12-04); Genentech release, Business Wire, December 4, 2026"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/ticker/OCS",
+   "was": "The Oculis licaminlimab PREDICT-1 topline row still said “around year-end 2026” after Oculis's December 8, 2026 R&D Day release moved it to early January 2027.",
+   "now": "Dated early January 2027 (month precision), quoting the December 8 release.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417199/0/en/r-d-day-highlights-advances-in-precision-dry-eye-treatment-and-eye-to-brain-neuroprotection.html"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/ticker/JSPR",
+   "was": "The Jasper vensobafusp alfa (KP104) interim IgAN row still said the fourth quarter of 2026 after Jasper's December 8, 2026 release moved it to early January 2027.",
+   "now": "Dated early January 2027 (month precision), quoting the December 8 release (SEC Form 8-K, Exhibit 99.1).",
+   "source": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea031473601ex99-1.htm"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/ticker/AGEN",
+   "was": "The Agenus BOT+BAL ESMO Asia row still showed the December 5, 2026 presentation as passed with no results release, although Agenus released the results that evening (9:50 PM ET).",
+   "now": "Marked Reported December 5, 2026, linking Agenus's release.",
+   "source": "https://www.businesswire.com/news/home/20261205960571/en/"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/ticker/OLMA",
+   "was": "The Olema OP-3136 Phase 1 row still showed the poster P1-4-16, Wednesday, December 9, 2026, 11:30 AM to 1:00 PM ET as upcoming after Olema released the data on December 8, 2026.",
+   "now": "Marked Reported December 8, 2026, linking Olema's release; the poster day stays in the row's history.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/ticker/OLMA",
+   "was": "The Olema palazestrant plus everolimus row still showed the poster P4-13-28, Thursday, December 10, 2026, 6:00 to 7:30 PM ET as upcoming after Olema released the data on December 8, 2026.",
+   "now": "Marked Reported December 8, 2026, linking Olema's release; the poster day stays in the row's history.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/ticker/OLMA",
+   "was": "The Olema palazestrant plus atirmociclib row still showed the presentation PS10-11, Friday, December 11, 2026, 8:00 to 9:30 AM ET as upcoming after Olema released the data on December 8, 2026.",
+   "now": "Marked Reported December 8, 2026, linking Olema's release; the poster day stays in the row's history.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/ticker/CLRB",
+   "was": "The Cellectar CLR 125 Phase 1b row still showed initial data as due in the fourth quarter of 2026 after Cellectar announced initial dosimetry data on December 2, 2026.",
+   "now": "Marked Reported December 2, 2026, linking Cellectar's release, which puts further safety and activity results in the first half of 2027.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/02/3413860/29076/en/cellectar-biosciences-to-present-two-posters-highlighting-initial-clinical-data-from-phase-1b-trial-of-clr-125-in-triple-negative-breast-cancer-tnbc-patients-at-the-san-antonio-bre.html"
   }
  ],
  "legacy": [
