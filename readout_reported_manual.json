@@ -1311,6 +1311,50 @@
    "source_url": "https://www.prnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-showing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migraine-days-302959564.html",
    "guided_window": "",
    "note": "readout mine 2026-12-08, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_alxo_2026-12-31",
+   "t": "ALXO",
+   "drug": "ALX2004 (EGFR-targeted antibody-drug conjugate)",
+   "reported_date": "2026-12-08",
+   "outcome": "reported",
+   "summary": "ALX Oncology reported this readout on 2026-12-08: “ALX Oncology Announces Promising Data from Phase 1 Dose Escalation Study of ALX2004 in EGFR-Expressing Solid Tumors” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417076/0/en/alx-oncology-announces-promising-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors.html",
+   "guided_window": "2026-12-08",
+   "note": "readout mine 2026-12-08, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_imux_2026-12-31",
+   "t": "IMUX",
+   "drug": "vidofludimus calcium (IMU-838)",
+   "reported_date": "2026-12-08",
+   "outcome": "reported",
+   "summary": "Immunic reported this readout on 2026-12-08: “Immunic Announces Topline Results for Phase 3 ENSURE-1 and ENSURE-2 Trials of Vidofludimus Calcium in Relapsing Multiple Sclerosis” (press release).",
+   "source_url": "https://www.prnewswire.com/news-releases/immunic-announces-topline-results-for-phase-3-ensure-1-and-ensure-2-trials-of-vidofludimus-calcium-in-relapsing-multiple-sclerosis-302960434.html",
+   "guided_window": "2026-12",
+   "note": "readout mine 2026-12-08, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_mrkr_2026-12-31",
+   "t": "MRKR",
+   "drug": "MT-601 (neldaleucel)",
+   "reported_date": "2026-12-08",
+   "outcome": "reported",
+   "summary": "Marker Therapeutics reported this readout on 2026-12-08: “Marker Therapeutics Reports Positive Clinical Activity and Durability of Response in Phase 1 APOLLO Study of Neldaleucel (MT-601) in Lymphoma” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417044/0/en/marker-therapeutics-reports-positive-clinical-activity-and-durability-of-response-in-phase-1-apollo-study-of-neldaleucel-mt-601-in-lymphoma.html",
+   "guided_window": "2026",
+   "note": "readout mine 2026-12-08, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_arqt_2026-12-31",
+   "t": "ARQT",
+   "drug": "ZORYVE (roflumilast) foam 0.3%",
+   "reported_date": "2026-12-08",
+   "outcome": "reported",
+   "summary": "Arcutis Biotherapeutics reported this readout on 2026-12-08: “Arcutis Announces Positive Results from Proof-of-Concept Study of ZORYVE® (roflumilast) Foam 0.3% in Vitiligo and Decision to Advance into Registrational Program” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417048/0/en/arcutis-announces-positive-results-from-proof-of-concept-study-of-zoryve-roflumilast-foam-0-3-in-vitiligo-and-decision-to-advance-into-registrational-program.html",
+   "guided_window": "2026-Q4",
+   "note": "readout mine 2026-12-08, red-teamed against the company's release"
   }
  ]
 }

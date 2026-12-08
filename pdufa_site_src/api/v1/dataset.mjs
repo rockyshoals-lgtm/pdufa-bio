@@ -18557,15 +18557,15 @@ export default [
   "id": "readout_arqt_2026-12-31",
   "t": "ARQT",
   "company": "Arcutis Biotherapeutics Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-08",
+  "dp": "day",
   "name": "ZORYVE (roflumilast) foam 0.3% Phase 2 proof-of-concept study Phase 2 topline results",
   "type": "Readout",
   "ta": "Dermatology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395758/0/en/arcutis-announces-third-quarter-2026-financial-results-and-provides-business-update.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417048/0/en/arcutis-announces-positive-results-from-proof-of-concept-study-of-zoryve-roflumilast-foam-0-3-in-vitiligo-and-decision-to-advance-into-registrational-program.html",
+  "ua": "2026-12-08T12:13:12Z",
   "_d": {
    "nct_id": null,
    "indication": "Vitiligo",
@@ -18586,11 +18586,17 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (quarter)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Vitiligo"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as Vitiligo",
+   "review": "Arcutis Biotherapeutics reported this readout on 2026-12-08: “Arcutis Announces Positive Results from Proof-of-Concept Study of ZORYVE® (roflumilast) Foam 0.3% in Vitiligo and Decision to Advance into Registrational Program” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417048/0/en/arcutis-announces-positive-results-from-proof-of-concept-study-of-zoryve-roflumilast-foam-0-3-in-vitiligo-and-decision-to-advance-into-registrational-program.html"
+  }
  },
  {
   "id": "readout_arqt_2027-03-31",
@@ -21448,15 +21454,15 @@ export default [
   "id": "readout_imux_2026-12-31",
   "t": "IMUX",
   "company": "Immunic, Inc.",
-  "d": "2026-12-31",
-  "dp": "month",
+  "d": "2026-12-08",
+  "dp": "day",
   "name": "vidofludimus calcium (IMU-838) ENSURE-1 and ENSURE-2 Phase 3 top-line data",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.prnewswire.com/news-releases/immunic-inc-reports-third-quarter-2026-financial-results-and-provides-corporate-update-302938612.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/immunic-announces-topline-results-for-phase-3-ensure-1-and-ensure-2-trials-of-vidofludimus-calcium-in-relapsing-multiple-sclerosis-302960434.html",
+  "ua": "2026-12-08T12:13:12Z",
   "_d": {
    "nct_id": null,
    "indication": "relapsing multiple sclerosis",
@@ -21477,11 +21483,17 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-13)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as relapsing multiple sclerosis"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as relapsing multiple sclerosis",
+   "review": "Immunic reported this readout on 2026-12-08: “Immunic Announces Topline Results for Phase 3 ENSURE-1 and ENSURE-2 Trials of Vidofludimus Calcium in Relapsing Multiple Sclerosis” (press release).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/immunic-announces-topline-results-for-phase-3-ensure-1-and-ensure-2-trials-of-vidofludimus-calcium-in-relapsing-multiple-sclerosis-302960434.html"
+  }
  },
  {
   "id": "readout_iova_2027-06-30",
@@ -25561,9 +25573,9 @@ export default [
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/12/07/3416840/0/en/alx-oncology-to-host-kol-webinar-highlighting-initial-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors-on-december-8-2026.html",
-  "ua": "2026-12-08T05:27:13Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417076/0/en/alx-oncology-announces-promising-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors.html",
+  "ua": "2026-12-08T12:13:12Z",
   "_d": {
    "nct_id": null,
    "indication": "EGFR-expressing solid tumors",
@@ -25590,10 +25602,17 @@ export default [
      "date": "2026-12-08",
      "changed": "2026-12-08",
      "why": "Re-sourced to the company's newest statement (press release 2026-12-07): “Tuesday, December 8, 2026, 8:00 a.m. ET”. Was 2026-12-31 (month)."
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout; a reported row carries the day it was reported. Was 2026-12-08 (day)."
     }
    ],
    "ta_basis": "Company release: indication stated as EGFR-expressing advanced/metastatic solid tumors",
-   "date_quote": "Tuesday, December 8, 2026, 8:00 a.m. ET"
+   "date_quote": "Tuesday, December 8, 2026, 8:00 a.m. ET",
+   "review": "ALX Oncology reported this readout on 2026-12-08: “ALX Oncology Announces Promising Data from Phase 1 Dose Escalation Study of ALX2004 in EGFR-Expressing Solid Tumors” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417076/0/en/alx-oncology-announces-promising-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors.html"
   }
  },
  {
@@ -28605,15 +28624,15 @@ export default [
   "id": "readout_mrkr_2026-12-31",
   "t": "MRKR",
   "company": "Marker Therapeutics, Inc.",
-  "d": "2026-12-31",
-  "dp": "year",
+  "d": "2026-12-08",
+  "dp": "day",
   "name": "MT-601 (neldaleucel) APOLLO (Phase 1) Additional patient data and updated response…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/19/3406436/0/en/marker-therapeutics-awarded-16-2-million-cprit-grant-to-advance-mt-601-in-phase-2-apollo-study.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417044/0/en/marker-therapeutics-reports-positive-clinical-activity-and-durability-of-response-in-phase-1-apollo-study-of-neldaleucel-mt-601-in-lymphoma.html",
+  "ua": "2026-12-08T12:13:12Z",
   "_d": {
    "nct_id": null,
    "indication": "Relapsed/refractory lymphoma after CAR-T therapy",
@@ -28635,9 +28654,16 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-19)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "The company's release of 2026-12-08 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (year)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Relapsed/refractory lymphoma after CAR-T therapy"
+   "ta_basis": "Company release: indication stated as Relapsed/refractory lymphoma after CAR-T therapy",
+   "review": "Marker Therapeutics reported this readout on 2026-12-08: “Marker Therapeutics Reports Positive Clinical Activity and Durability of Response in Phase 1 APOLLO Study of Neldaleucel (MT-601) in Lymphoma” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417044/0/en/marker-therapeutics-reports-positive-clinical-activity-and-durability-of-response-in-phase-1-apollo-study-of-neldaleucel-mt-601-in-lymphoma.html"
   }
  },
  {
