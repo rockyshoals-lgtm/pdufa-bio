@@ -24886,40 +24886,45 @@ export default [
   "id": "readout_mbx_2026-12-31",
   "t": "MBX",
   "company": "MBX Biosciences, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
-  "name": "MBX 4291 (GLP-1/GIP co-agonist prodrug) Phase 1 MAD (Part C, Cohort 1) Unblinded 12-week…",
+  "d": "2026-12-09",
+  "dp": "day",
+  "name": "MBX 4291 (GLP-1/GIP co-agonist prodrug) Phase 1 MAD (Part C) Topline 12-week results",
   "type": "Readout",
   "ta": "Metabolic",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/09/3398915/0/en/mbx-biosciences-reports-third-quarter-2026-financial-results-and-corporate-highlights.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417760/0/en/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9.html",
+  "ua": "2026-12-08T21:52:56Z",
   "_d": {
    "nct_id": null,
    "indication": "obesity",
    "market_cap_usd": null,
    "program": "MBX 4291 (GLP-1/GIP co-agonist prodrug)",
    "trial": "Phase 1 MAD (Part C, Cohort 1)",
-   "guided_precision": "quarter",
-   "guided_window": "2026-Q4",
-   "guided_label": "Q4 2026",
+   "guided_precision": "day",
+   "guided_window": "2026-12-09",
+   "guided_label": "will host a conference call and webcast at 8:00 a.m.…",
    "guided_form": "press release",
-   "guided_filed": "2026-11-09",
-   "guidance_text": "12-week MAD (Part C, Cohort 1) data for MBX 4291, a GLP-1/GIP co-agonist prodrug for obesity designed for once-monthly dosing, on track for Q4 2026",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398915/0/en/mbx-biosciences-reports-third-quarter-2026-financial-results-and-corporate-highlights.html",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "MBX Biosciences to Report Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity on Wednesday, December 9",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417760/0/en/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9.html",
    "source": "company guidance (company release)",
-   "readout_described": "Unblinded 12-week MAD Phase 1 data",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. MBX Q3 release 2026-11-09; subtitle verbatim; body: \"remains on track to report unblinded data from the first cohort of the 12-week multiple ascending dose\" ... Q4 2026; no newer MBX release reports it.",
+   "readout_described": "Topline 12-week results",
+   "red_team": "2026-12-08: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Dec. 8, 2026 GlobeNewswire release (WebFetch, read in full): og:title matches the quote exactly (yes/no check); body: conference call and webcast 'at 8:00 a.m. Eastern Time on Wednesday, December 9, 2026'; topline 12-week results from MAD Part C of the Phase 1 trial of MBX 4291 in…",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-09)"
+    },
+    {
+     "date": "2026-12-09",
+     "changed": "2026-12-08",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-08): “will host a conference call and webcast at 8:00 a.m.…”. Was 2026-12-31 (quarter)."
     }
    ],
-   "ta_basis": "Company release: indication stated as obesity"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as obesity",
+   "date_quote": "at 8:00 a.m. Eastern Time on Wednesday, December 9, 2026"
+  }
  },
  {
   "id": "pdufa_pfe_2026-12-31",
@@ -32187,40 +32192,45 @@ export default [
   "id": "readout_dnth_2026-12-31",
   "t": "DNTH",
   "company": "Dianthus Therapeutics, Inc.",
-  "d": "2026-12-31",
-  "dp": "month",
+  "d": "2026-12-09",
+  "dp": "day",
   "name": "claseprubart MoMeNtum Phase 2 top-line results",
   "type": "Readout",
   "ta": "Immunology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395769/0/en/dianthus-therapeutics-highlights-recent-business-achievements-and-reports-q3-2026-financial-results.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
+  "ua": "2026-12-08T21:52:56Z",
   "_d": {
    "nct_id": null,
    "indication": "multifocal motor neuropathy",
    "market_cap_usd": null,
    "program": "claseprubart",
    "trial": "MoMeNtum Phase 2",
-   "guided_precision": "month",
-   "guided_window": "2026-12",
-   "guided_label": "December 2026",
+   "guided_precision": "day",
+   "guided_window": "2026-12-09",
+   "guided_label": "scheduled for tomorrow, Wednesday, December 9, 2026 at…",
    "guided_form": "press release",
-   "guided_filed": "2026-11-04",
-   "guidance_text": "Top-line results with 46 patients are on track for December ’26.",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395769/0/en/dianthus-therapeutics-highlights-recent-business-achievements-and-reports-q3-2026-financial-results.html",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "Dianthus Therapeutics to Host Conference Call and Webcast to Discuss Results From the Phase 2 MoMeNtum Trial of Claseprubart in Multifocal Motor Neuropathy (MMN)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
    "source": "company guidance (company release)",
    "readout_described": "top-line results",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Dianthus 11/4/2026 release: 'Top-line results with 46 patients are on track for December ’26.' (MoMeNtum, MMN). DNTH on Nasdaq; no results release through 11/26.",
+   "red_team": "2026-12-08: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Dec. 8, 2026 GlobeNewswire release (WebFetch, read in full): og:title matches the quote exactly (yes/no check); body: 'scheduled for tomorrow, Wednesday, December 9, 2026 at 8:00 a.m. ET' to discuss the results of the Phase 2 MoMeNtum trial of claseprubart in MMN; Nasdaq: DNTH; no…",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-09",
+     "changed": "2026-12-08",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-08): “scheduled for tomorrow, Wednesday, December 9, 2026 at…”. Was 2026-12-31 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as multifocal motor neuropathy"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as multifocal motor neuropathy",
+   "date_quote": "scheduled for tomorrow, Wednesday, December 9, 2026 at 8:00 a.m. ET"
+  }
  },
  {
   "id": "readout_dnth_2028-12-31",
