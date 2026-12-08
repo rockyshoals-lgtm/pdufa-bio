@@ -121,15 +121,15 @@
 },
 "pdufa_site_src/calendar/index.html": {
 "date": "2026-12-08",
-"hash": "0b2f78d13b74482c",
+"hash": "dca67ec8c07f9f40",
 "hv": 3,
-"ts": "2026-12-08T14:38:39-05:00"
+"ts": "2026-12-08T17:27:34-05:00"
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-08",
-"hash": "a4dc5682198252b1",
+"hash": "3297a9124eccbb18",
 "hv": 3,
-"ts": "2026-12-08T16:59:57-05:00"
+"ts": "2026-12-08T17:27:31-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -163,9 +163,9 @@
 },
 "pdufa_site_src/condition/immunology/index.html": {
 "date": "2026-12-08",
-"hash": "0a6610fddf30d90b",
+"hash": "ecbd5b48272e155b",
 "hv": 3,
-"ts": "2026-12-08T14:11:10-05:00"
+"ts": "2026-12-08T17:27:33-05:00"
 },
 "pdufa_site_src/condition/index.html": {
 "date": "2026-12-08",
@@ -180,10 +180,10 @@
 "ts": "2026-12-06T22:16:27-05:00"
 },
 "pdufa_site_src/condition/obesity-metabolic/index.html": {
-"date": "2026-12-06",
-"hash": "a101352fc8d90efd",
+"date": "2026-12-08",
+"hash": "6bc01df8593afc49",
 "hv": 3,
-"ts": "2026-12-06T22:16:27-05:00"
+"ts": "2026-12-08T17:27:33-05:00"
 },
 "pdufa_site_src/condition/ophthalmology/index.html": {
 "date": "2026-12-08",
@@ -7168,10 +7168,10 @@
 "ts": "2026-12-06T19:00:16-05:00"
 },
 "pdufa_site_src/drug/claseprubart-momentum/index.html": {
-"date": "2026-12-06",
-"hash": "5e2b46919de6c283",
+"date": "2026-12-08",
+"hash": "f11cb663535eeab4",
 "hv": 3,
-"ts": "2026-12-06T22:16:33-05:00"
+"ts": "2026-12-08T17:27:38-05:00"
 },
 "pdufa_site_src/drug/clemidsogene-lanparvovec/index.html": {
 "date": "2026-12-06",
@@ -9459,10 +9459,10 @@
 "ts": "2026-11-18T19:21:57-05:00"
 },
 "pdufa_site_src/drug/mbx-4291/index.html": {
-"date": "2026-12-06",
-"hash": "fcd7a6fe0e11ee17",
+"date": "2026-12-08",
+"hash": "32515ff4a518aefb",
 "hv": 3,
-"ts": "2026-12-06T22:16:34-05:00"
+"ts": "2026-12-08T17:27:38-05:00"
 },
 "pdufa_site_src/drug/mecbotamab-vedotin/index.html": {
 "date": "2026-11-17",
@@ -19592,9 +19592,9 @@
 },
 "pdufa_site_src/readouts/2026/december/index.html": {
 "date": "2026-12-08",
-"hash": "e335c058285d7157",
+"hash": "da2ac3f58e73b90d",
 "hv": 3,
-"ts": "2026-12-08T14:38:37-05:00"
+"ts": "2026-12-08T17:27:32-05:00"
 },
 "pdufa_site_src/readouts/2026/july/index.html": {
 "date": "2026-12-08",
@@ -19700,9 +19700,9 @@
 },
 "pdufa_site_src/readouts/index.html": {
 "date": "2026-12-08",
-"hash": "1df09915657bc683",
+"hash": "4b947e8704d15207",
 "hv": 3,
-"ts": "2026-12-08T16:59:58-05:00"
+"ts": "2026-12-08T17:27:32-05:00"
 },
 "pdufa_site_src/readouts/oncology/index.html": {
 "date": "2026-12-08",
@@ -19789,15 +19789,15 @@
 },
 "pdufa_site_src/screener/index.html": {
 "date": "2026-12-08",
-"hash": "1021c930583e86ad",
+"hash": "19ec6094f90ead06",
 "hv": 3,
-"ts": "2026-12-08T14:38:41-05:00"
+"ts": "2026-12-08T17:27:36-05:00"
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-08",
-"hash": "bf3435ca8b8f111b",
+"hash": "2eb8a803322f0fbe",
 "hv": 3,
-"ts": "2026-12-08T17:00:07-05:00"
+"ts": "2026-12-08T17:27:39-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-06",
@@ -20719,10 +20719,10 @@
 "ts": "2026-12-07T08:57:09-05:00"
 },
 "pdufa_site_src/ticker/DNTH/index.html": {
-"date": "2026-12-06",
-"hash": "c221c28e0e2227d1",
+"date": "2026-12-08",
+"hash": "d4b6d57c278c8ecc",
 "hv": 3,
-"ts": "2026-12-06T22:16:27-05:00"
+"ts": "2026-12-08T17:27:33-05:00"
 },
 "pdufa_site_src/ticker/DSGN/index.html": {
 "date": "2026-12-06",
@@ -21458,10 +21458,10 @@
 "ts": "2026-12-06T22:16:26-05:00"
 },
 "pdufa_site_src/ticker/MBX/index.html": {
-"date": "2026-12-06",
-"hash": "75a15d962cc0ccb0",
+"date": "2026-12-08",
+"hash": "37c160a055051536",
 "hv": 3,
-"ts": "2026-12-06T22:16:27-05:00"
+"ts": "2026-12-08T17:27:33-05:00"
 },
 "pdufa_site_src/ticker/MDGL/index.html": {
 "date": "2026-12-06",
@@ -22636,9 +22636,9 @@
 },
 "pdufa_site_src/tickers/index.html": {
 "date": "2026-12-08",
-"hash": "3398ef8c918f0d38",
+"hash": "60471ee092ba1300",
 "hv": 3,
-"ts": "2026-12-08T14:38:39-05:00"
+"ts": "2026-12-08T17:27:34-05:00"
 },
 "pdufa_site_src/vktx/index.html": {
 "date": "2026-12-08",

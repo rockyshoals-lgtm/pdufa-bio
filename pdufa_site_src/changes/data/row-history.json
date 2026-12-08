@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "0f1196ee989ea1774912fcc5bfdda6720ed3657a",
- "last_time_et": "2026-12-08 14:46 ET",
- "versions": 655,
+ "last_commit": "cd646cf6e004388627b1eb7871fe317d1250a204",
+ "last_time_et": "2026-12-08 17:08 ET",
+ "versions": 657,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -42357,6 +42357,114 @@
    "name": "alpha-lactalbumin breast cancer vaccine Phase 1 (completed) data, SABCS presentation",
    "st_was": "",
    "st_now": "Reported"
+  },
+  {
+   "sha": "6053fa041e3f0bb2d8f69e811f1a2355cd38fed4",
+   "ts": "2026-12-08 16:57 ET",
+   "id": "readout_dnth_2026-12-31",
+   "field": "d",
+   "old": "2026-12-31",
+   "new": "2026-12-09",
+   "t": "DNTH",
+   "name": "claseprubart MoMeNtum Phase 2 top-line results",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "6053fa041e3f0bb2d8f69e811f1a2355cd38fed4",
+   "ts": "2026-12-08 16:57 ET",
+   "id": "readout_dnth_2026-12-31",
+   "field": "dp",
+   "old": "month",
+   "new": "day",
+   "t": "DNTH",
+   "name": "claseprubart MoMeNtum Phase 2 top-line results",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "6053fa041e3f0bb2d8f69e811f1a2355cd38fed4",
+   "ts": "2026-12-08 16:57 ET",
+   "id": "readout_dnth_2026-12-31",
+   "field": "url",
+   "old": "https://www.globenewswire.com/news-release/2026/11/04/3395769/0/en/dianthus-therapeutics-highlights-recent-business-achievements-and-reports-q3-2026-financial-results.html",
+   "new": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
+   "t": "DNTH",
+   "name": "claseprubart MoMeNtum Phase 2 top-line results",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "6053fa041e3f0bb2d8f69e811f1a2355cd38fed4",
+   "ts": "2026-12-08 16:57 ET",
+   "id": "readout_dnth_2026-12-31",
+   "field": "source_url",
+   "old": "https://www.globenewswire.com/news-release/2026/11/04/3395769/0/en/dianthus-therapeutics-highlights-recent-business-achievements-and-reports-q3-2026-financial-results.html",
+   "new": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
+   "t": "DNTH",
+   "name": "claseprubart MoMeNtum Phase 2 top-line results",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "6053fa041e3f0bb2d8f69e811f1a2355cd38fed4",
+   "ts": "2026-12-08 16:57 ET",
+   "id": "readout_mbx_2026-12-31",
+   "field": "d",
+   "old": "2026-12-31",
+   "new": "2026-12-09",
+   "t": "MBX",
+   "name": "MBX 4291 (GLP-1/GIP co-agonist prodrug) Phase 1 MAD (Part C) Topline 12-week results",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "6053fa041e3f0bb2d8f69e811f1a2355cd38fed4",
+   "ts": "2026-12-08 16:57 ET",
+   "id": "readout_mbx_2026-12-31",
+   "field": "dp",
+   "old": "quarter",
+   "new": "day",
+   "t": "MBX",
+   "name": "MBX 4291 (GLP-1/GIP co-agonist prodrug) Phase 1 MAD (Part C) Topline 12-week results",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "6053fa041e3f0bb2d8f69e811f1a2355cd38fed4",
+   "ts": "2026-12-08 16:57 ET",
+   "id": "readout_mbx_2026-12-31",
+   "field": "name",
+   "old": "MBX 4291 (GLP-1/GIP co-agonist prodrug) Phase 1 MAD (Part C, Cohort 1) Unblinded 12-week…",
+   "new": "MBX 4291 (GLP-1/GIP co-agonist prodrug) Phase 1 MAD (Part C) Topline 12-week results",
+   "t": "MBX",
+   "name": "MBX 4291 (GLP-1/GIP co-agonist prodrug) Phase 1 MAD (Part C) Topline 12-week results",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "6053fa041e3f0bb2d8f69e811f1a2355cd38fed4",
+   "ts": "2026-12-08 16:57 ET",
+   "id": "readout_mbx_2026-12-31",
+   "field": "url",
+   "old": "https://www.globenewswire.com/news-release/2026/11/09/3398915/0/en/mbx-biosciences-reports-third-quarter-2026-financial-results-and-corporate-highlights.html",
+   "new": "https://www.globenewswire.com/news-release/2026/12/08/3417760/0/en/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9.html",
+   "t": "MBX",
+   "name": "MBX 4291 (GLP-1/GIP co-agonist prodrug) Phase 1 MAD (Part C) Topline 12-week results",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "6053fa041e3f0bb2d8f69e811f1a2355cd38fed4",
+   "ts": "2026-12-08 16:57 ET",
+   "id": "readout_mbx_2026-12-31",
+   "field": "source_url",
+   "old": "https://www.globenewswire.com/news-release/2026/11/09/3398915/0/en/mbx-biosciences-reports-third-quarter-2026-financial-results-and-corporate-highlights.html",
+   "new": "https://www.globenewswire.com/news-release/2026/12/08/3417760/0/en/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9.html",
+   "t": "MBX",
+   "name": "MBX 4291 (GLP-1/GIP co-agonist prodrug) Phase 1 MAD (Part C) Topline 12-week results",
+   "st_was": "Guided",
+   "st_now": "Guided"
   }
  ]
 }

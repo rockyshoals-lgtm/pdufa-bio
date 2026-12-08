@@ -186,13 +186,13 @@
 "verdict": "NEUTRAL"
 },
 "/condition/obesity-metabolic": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/condition/ophthalmology": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -600,13 +600,13 @@
 "verdict": "PASS"
 },
 "/crl/2024": {
-"checked": "2026-12-05",
+"checked": "2026-12-08",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/2024/april": {
-"checked": "2026-12-05",
+"checked": "2026-12-08",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5334,7 +5334,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/offices": {
-"checked": "2026-12-01",
+"checked": "2026-12-08",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5526,7 +5526,7 @@
 "verdict": "PASS"
 },
 "/decisions/2025": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5538,9 +5538,9 @@
 "verdict": "PASS"
 },
 "/decisions/approvals": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/decisions/crl": {
