@@ -60,6 +60,35 @@ def test_sponsor_caveat_rendered():
     assert not bad, "sponsor caveat missing from event page(s):\n  " + "\n  ".join(bad)
 
 
+def test_sponsor_caveat_calendar_tag():
+    """2026-12-08 (COGT): a row with `_d.sponsor_caveat_cal` shows that tag on its /calendar row (and on its month page
+    when that page lists the row), and no row without the field carries one."""
+    src = io.open(DATASET, encoding="utf-8", errors="replace").read().replace("\x00", "")
+    rows = json.loads(src[src.index("["):src.rindex("]") + 1])
+    want = {str(r.get("url")): str(r["_d"]["sponsor_caveat_cal"]) for r in rows
+            if r.get("type") == "PDUFA" and (r.get("_d") or {}).get("sponsor_caveat_cal")
+            and str(r.get("url") or "").startswith("/pdufa/")}
+    pages = [os.path.join(SITE, "calendar", "index.html")] + sorted(
+        glob.glob(os.path.join(SITE, "calendar", "20[0-9][0-9]", "**", "index.html"), recursive=True))
+    bad, seen = [], set()
+    for p in pages:
+        doc = io.open(p, encoding="utf-8", errors="replace").read()
+        for m in re.finditer(r'<a class="row" href="([^"]+)"[^>]*>(.*?)</a>', doc, re.S):
+            url, body = m.group(1), m.group(2)
+            has = '<span class="scav">' in body
+            if url in want:
+                seen.add((url, p.endswith(os.path.join("calendar", "index.html"))))
+                if not has or want[url].replace("(", "").split(" ")[0] not in body:
+                    bad.append(f"{os.path.relpath(p, SITE)}: {url} has no sponsor-caveat tag")
+            elif has:
+                bad.append(f"{os.path.relpath(p, SITE)}: {url} carries a sponsor-caveat tag with no dataset field")
+    for url in want:
+        if (url, True) not in seen:
+            bad.append(f"calendar/index.html: no row for {url} (tagged row expected on /calendar)")
+    assert not bad, "sponsor-caveat calendar tags wrong:\n  " + "\n  ".join(bad)
+
+
 if __name__ == "__main__":
     test_sponsor_caveat_rendered()
+    test_sponsor_caveat_calendar_tag()
     print("OK")

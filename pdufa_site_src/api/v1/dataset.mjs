@@ -11770,7 +11770,8 @@ export default [
    "sponsor_caveat_source": "Cogent release, December 7, 2026",
    "sponsor_caveat_url": "https://www.globenewswire.com/news-release/2026/12/07/3416860/0/en/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients.html",
    "sponsor_caveat_date": "2026-12-07",
-   "sponsor_caveat_checked": "2026-12-08"
+   "sponsor_caveat_checked": "2026-12-08",
+   "sponsor_caveat_cal": "Cogent expects this PDUFA date to be extended (release 2026-12-07)"
   }
  },
  {
