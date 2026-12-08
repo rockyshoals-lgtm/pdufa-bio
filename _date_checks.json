@@ -7308,6 +7308,20 @@
    "source": "https://www.globenewswire.com/news-release/2026/12/07/3416141/0/en/eupraxia-pharmaceuticals-achieves-statistical-significance-in-the-primary-endpoint-and-in-multiple-secondary-endpoints-on-interim-analysis-of-its-resolve-2b-trial.html",
    "by": "red_team_at_apply",
    "note": "red team CONFIRMED before apply"
+  },
+  "readout_abbv_2026-09-10": {
+   "checked": "2026-12-08",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/abbvie-extends-migraine-leadership-with-positive-phase-3-atogepant-results-in-menstrual-migraine-302874436.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_abbv_2026-12-08": {
+   "checked": "2026-12-08",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-showing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migraine-days-302959564.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
   }
  }
 }

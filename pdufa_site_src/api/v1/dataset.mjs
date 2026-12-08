@@ -49376,5 +49376,75 @@ export default [
    "review": "Eupraxia Pharmaceuticals reported this readout on 2026-12-07: “Eupraxia Pharmaceuticals Achieves Statistical Significance in the Primary Endpoint and in Multiple Secondary Endpoints on Interim Analysis of its RESOLVE 2b Trial” (press release).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416141/0/en/eupraxia-pharmaceuticals-achieves-statistical-significance-in-the-primary-endpoint-and-in-multiple-secondary-endpoints-on-interim-analysis-of-its-resolve-2b-trial.html"
   }
+ },
+ {
+  "id": "readout_abbv_2026-09-10",
+  "t": "ABBV",
+  "company": "AbbVie",
+  "d": "2026-09-10",
+  "dp": "day",
+  "name": "atogepant (QULIPTA / AQUIPTA) Phase 3 LUNA Topline results",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/abbvie-extends-migraine-leadership-with-positive-phase-3-atogepant-results-in-menstrual-migraine-302874436.html",
+  "ua": "2026-12-08T09:24:26Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Menstrual migraine (prevention)",
+   "market_cap_usd": null,
+   "program": "atogepant (QULIPTA / AQUIPTA)",
+   "trial": "LUNA Phase 3",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-extends-migraine-leadership-with-positive-phase-3-atogepant-results-in-menstrual-migraine-302874436.html",
+   "readout_described": "Topline results",
+   "reported_quote": "AbbVie Extends Migraine Leadership with Positive Phase 3 Atogepant Results in Menstrual Migraine",
+   "date_quote": "Sept. 10, 2026",
+   "red_team": "2026-12-08: release re-opened by an independent red-team pass; headline, result quote and date checked. Opened the Sept 10 2026 PR Newswire release (WebFetch): headline, dateline Sept. 10, 2026, and 08:55 ET timestamp read verbatim; drug atogepant, Phase 3 LUNA, menstrual migraine match. Existing ABBV rows are ubrogepant (UBRELVY) and bretisilocin, so this is new.",
+   "date_history": [
+    {
+     "date": "2026-09-10",
+     "note": "created 2026-12-08 from the company's release of 2026-09-10, which reports this readout"
+    }
+   ],
+   "review": "AbbVie Inc. reported this readout on 2026-09-10: “AbbVie Extends Migraine Leadership with Positive Phase 3 Atogepant Results in Menstrual Migraine” (press release).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/abbvie-extends-migraine-leadership-with-positive-phase-3-atogepant-results-in-menstrual-migraine-302874436.html"
+  }
+ },
+ {
+  "id": "readout_abbv_2026-12-08",
+  "t": "ABBV",
+  "company": "AbbVie",
+  "d": "2026-12-08",
+  "dp": "day",
+  "name": "atogepant (QULIPTA / AQUIPTA) Phase 3 LUNA Full results (European Headache Congress…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-showing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migraine-days-302959564.html",
+  "ua": "2026-12-08T09:24:26Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Menstrual migraine (prevention)",
+   "market_cap_usd": null,
+   "program": "atogepant (QULIPTA / AQUIPTA)",
+   "trial": "LUNA Phase 3",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-showing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migraine-days-302959564.html",
+   "readout_described": "Full results (European Headache Congress late-breaker)",
+   "reported_quote": "AbbVie Presents Full Phase 3 LUNA Results Showing 3 in 4 Women on AQUIPTA® (atogepant) Had at Least 50% Fewer Menstrual Migraine Days",
+   "date_quote": "Dec. 8, 2026",
+   "red_team": "2026-12-08: release re-opened by an independent red-team pass; headline, result quote and date checked. Opened the Dec 8 2026 PR Newswire release (WebFetch): title/og:title exactly match the quote, dateline Dec. 8, 2026 and 07:30Z publish time read verbatim; late-breaking oral at EHC in the verbatim description. Full results of the same LUNA study as af-01, a separate reported event.",
+   "date_history": [
+    {
+     "date": "2026-12-08",
+     "note": "created 2026-12-08 from the company's release of 2026-12-08, which reports this readout"
+    }
+   ],
+   "review": "AbbVie Inc. reported this readout on 2026-12-08: “AbbVie Presents Full Phase 3 LUNA Results Showing 3 in 4 Women on AQUIPTA® (atogepant) Had at Least 50% Fewer Menstrual Migraine Days” (press release).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-showing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migraine-days-302959564.html"
+  }
  }
 ];
