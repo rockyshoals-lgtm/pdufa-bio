@@ -961,7 +961,7 @@
    "note": "Opened Dogwood Q3 release (GlobeNewswire, 2026-11-05): bullet 'Completed the Halneuron® Phase 2b trial in Chemotherapy Induced Neuropathy, top-line results to be announced in November 2026' verbatim;"
   },
   "readout_imux_2026-12-31": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/immunic-inc-reports-third-quarter-2026-financial-results-and-provides-corporate-update-302938612.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -1339,7 +1339,7 @@
    "note": "Pharvaris Q3 release (GNW 2026-11-12) verbatim: 'Pharvaris expects to announce topline data from part 1 of CREAATE in the first quarter of 2027.' Highlights: 'expected in 1Q2027'. Pharvaris IR newsroo"
   },
   "readout_rgnx_2026-12-31": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/regenxbio-reports-third-quarter-2026-financial-results-and-operational-highlights-302930190.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -2235,9 +2235,9 @@
    "note": "Cognition Nov 5 Q3 release: 'Top-line results from START are anticipated in the second half of 2027' verbatim. Nov 17 CTAD release is about p-Tau217 screening in the ongoing START study; no timing cha"
   },
   "readout_cris_2026-12-31": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "verdict": "CONFIRMED",
-   "source": "https://www.prnewswire.com/news-releases/curis-provides-third-quarter-2026-business-update-302938385.html",
+   "source": "https://www.prnewswire.com/news-releases/curis-to-present-initial-data-from-the-takeaim-cll-study-on-december-14-2026-302958824.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
    "prior": {
@@ -6463,11 +6463,18 @@
    }
   },
   "readout_lly_2026-12-11-abemacicli": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-01",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_lly_2026-12-11-tersolisib": {
    "checked": "2026-12-01",
@@ -6589,18 +6596,32 @@
    "note": "red team CONFIRMED before apply"
   },
   "readout_jazz_2026-12-09": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-01",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_jazz_2026-12-09-zanidatama": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-01",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_onc_2026-12-12": {
    "checked": "2026-12-01",
