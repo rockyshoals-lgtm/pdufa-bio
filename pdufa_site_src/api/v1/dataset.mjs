@@ -25542,41 +25542,46 @@ export default [
   "id": "readout_alxo_2026-12-31",
   "t": "ALXO",
   "company": "ALX Oncology Holdings Inc.",
-  "d": "2026-12-31",
-  "dp": "month",
-  "name": "ALX2004 Phase 1 dose-escalation safety and early efficacy data",
+  "d": "2026-12-08",
+  "dp": "day",
+  "name": "ALX2004 (EGFR-targeted antibody-drug conjugate) Phase 1 ALX2004 dose-escalation Initial…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/16/3403470/0/en/alx-oncology-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "url": "https://www.globenewswire.com/news-release/2026/12/07/3416840/0/en/alx-oncology-to-host-kol-webinar-highlighting-initial-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors-on-december-8-2026.html",
+  "ua": "2026-12-08T05:27:13Z",
   "_d": {
    "nct_id": null,
-   "indication": "EGFR-expressing advanced/metastatic solid tumors",
+   "indication": "EGFR-expressing solid tumors",
    "market_cap_usd": null,
-   "program": "ALX2004",
+   "program": "ALX2004 (EGFR-targeted antibody-drug conjugate)",
    "trial": "Phase 1 dose-escalation",
-   "guided_precision": "month",
-   "guided_window": "2026-12",
-   "guided_label": "December 2026",
+   "guided_precision": "day",
+   "guided_window": "2026-12-08",
+   "guided_label": "Tuesday, December 8, 2026, 8:00 a.m. ET",
    "guided_form": "press release",
-   "guided_filed": "2026-11-16",
-   "guidance_text": "Dose-escalation safety and early efficacy data from the ongoing ALX2004 Phase 1 clinical trial ... are expected in December 2026, and the Company plans to host a KOL webinar",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/16/3403470/0/en/alx-oncology-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+   "guided_filed": "2026-12-07",
+   "guidance_text": "ALX Oncology to Host KOL Webinar Highlighting Initial Data from Phase 1 Dose-Escalation Study of ALX2004 in EGFR-Expressing Solid Tumors on December 8, 2026",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416840/0/en/alx-oncology-to-host-kol-webinar-highlighting-initial-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors-on-december-8-2026.html",
    "source": "company guidance (company release)",
-   "readout_described": "Phase 1 dose-escalation safety and early efficacy data",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same 2026-11-16 ALX release: ALX2004 dose-escalation safety and early efficacy data 'are expected in December 2026, and the Company plans to host a KOL webinar'. Only later ALXO release (11-23) is a CMO appointment; data not yet out.",
+   "readout_described": "Initial safety and early efficacy data (KOL webinar)",
+   "red_team": "2026-12-08: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened ALX Oncology's Dec. 7, 2026 GlobeNewswire release (WebFetch, read in full): headline names initial data from the ALX2004 Phase 1 dose-escalation study on December 8, 2026; body prints 'Date & Time: Tuesday, December 8, 2026, 8:00 a.m. ET' and says management will review initial safety and…",
    "nct_stated": "NCT07085091",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-16)"
+    },
+    {
+     "date": "2026-12-08",
+     "changed": "2026-12-08",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-07): “Tuesday, December 8, 2026, 8:00 a.m. ET”. Was 2026-12-31 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as EGFR-expressing advanced/metastatic solid tumors"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as EGFR-expressing advanced/metastatic solid tumors",
+   "date_quote": "Tuesday, December 8, 2026, 8:00 a.m. ET"
+  }
  },
  {
   "id": "readout_anab_2028-12-31",

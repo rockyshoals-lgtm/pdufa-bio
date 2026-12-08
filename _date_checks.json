@@ -2543,11 +2543,11 @@
    }
   },
   "readout_alxo_2027-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-08",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/16/3403470/0/en/alx-oncology-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.globenewswire.com/news-release/2026/12/07/3416840/0/en/alx-oncology-to-host-kol-webinar-highlighting-initial-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors-on-december-8-2026.html",
+   "by": "manual",
+   "note": "ALXO's Dec 7, 2026 release (read in full) is about the ALX2004 Phase 1 webinar on Dec 8 only; it says nothing on ASPEN-09-Breast timing, so the 2027 window from the Nov 16 Q3 release stands."
   },
   "readout_alxo_2026-12-31": {
    "checked": "2026-12-02",
