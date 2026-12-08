@@ -127,9 +127,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-07",
-"hash": "c5987f723c273e45",
+"hash": "73230324810434f7",
 "hv": 3,
-"ts": "2026-12-07T15:49:11-05:00"
+"ts": "2026-12-07T20:49:29-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -2565,9 +2565,9 @@
 },
 "pdufa_site_src/crl/index.html": {
 "date": "2026-12-07",
-"hash": "8e1b12a91f94bf51",
+"hash": "6cd1cc68eff4d65c",
 "hv": 3,
-"ts": "2026-12-07T08:57:11-05:00"
+"ts": "2026-12-07T17:18:14-05:00"
 },
 "pdufa_site_src/crl/letter/bl-125706-2023-08-01/index.html": {
 "date": "2026-12-06",
@@ -15543,9 +15543,9 @@
 },
 "pdufa_site_src/fda-approvals/2026/december/index.html": {
 "date": "2026-12-07",
-"hash": "512273d99a961f72",
+"hash": "5cf0f7be1b677f24",
 "hv": 3,
-"ts": "2026-12-07T08:57:10-05:00"
+"ts": "2026-12-07T18:56:27-05:00"
 },
 "pdufa_site_src/fda-approvals/2026/february/index.html": {
 "date": "2026-12-06",
@@ -15585,9 +15585,9 @@
 },
 "pdufa_site_src/fda-approvals/2026/november/index.html": {
 "date": "2026-12-07",
-"hash": "828b7dbf7ac67896",
+"hash": "785067d861f6aa5a",
 "hv": 3,
-"ts": "2026-12-07T08:57:10-05:00"
+"ts": "2026-12-07T18:56:27-05:00"
 },
 "pdufa_site_src/fda-approvals/2026/october/index.html": {
 "date": "2026-12-06",
@@ -15603,27 +15603,27 @@
 },
 "pdufa_site_src/fda-approvals/companies/index.html": {
 "date": "2026-12-07",
-"hash": "d6cd5060cf16a140",
+"hash": "ade675647fe2cb5a",
 "hv": 3,
-"ts": "2026-12-07T08:57:10-05:00"
+"ts": "2026-12-07T18:56:27-05:00"
 },
 "pdufa_site_src/fda-approvals/drugs/index.html": {
 "date": "2026-12-07",
-"hash": "bd2905e19c58b8b4",
+"hash": "e70c5f8870b5d0bb",
 "hv": 3,
-"ts": "2026-12-07T08:57:10-05:00"
+"ts": "2026-12-07T18:56:26-05:00"
 },
 "pdufa_site_src/fda-approvals/index.html": {
-"date": "2026-12-06",
-"hash": "5dfc003c60651976",
+"date": "2026-12-07",
+"hash": "e693455816bb878b",
 "hv": 3,
-"ts": "2026-12-06T22:16:27-05:00"
+"ts": "2026-12-07T18:56:26-05:00"
 },
 "pdufa_site_src/fda-approvals/types/index.html": {
 "date": "2026-12-07",
-"hash": "3ded22992232fdde",
+"hash": "3cb82e7b1d017570",
 "hv": 3,
-"ts": "2026-12-07T08:57:10-05:00"
+"ts": "2026-12-07T18:56:27-05:00"
 },
 "pdufa_site_src/fda-decision/ABBV-2025-02-07/index.html": {
 "date": "2026-12-07",
@@ -17667,9 +17667,9 @@
 },
 "pdufa_site_src/fda-decision/RHHBY-2026-11-16/index.html": {
 "date": "2026-12-07",
-"hash": "c1a5210729309063",
+"hash": "8c122121b5091854",
 "hv": 3,
-"ts": "2026-12-07T08:57:14-05:00"
+"ts": "2026-12-07T18:56:26-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2026-11-23/index.html": {
 "date": "2026-12-07",
@@ -17876,9 +17876,9 @@
 },
 "pdufa_site_src/fda-decision/TEVA-2026-11-16/index.html": {
 "date": "2026-12-07",
-"hash": "1956b1e26faf076c",
+"hash": "541920b94bcfdbf6",
 "hv": 3,
-"ts": "2026-12-07T08:57:14-05:00"
+"ts": "2026-12-07T18:56:26-05:00"
 },
 "pdufa_site_src/fda-decision/TLX-2025-03-21/index.html": {
 "date": "2026-12-07",
@@ -18030,9 +18030,9 @@
 },
 "pdufa_site_src/fda-decisions-today/index.html": {
 "date": "2026-12-07",
-"hash": "0799f3eaba914044",
+"hash": "2d3c646ff12c8a94",
 "hv": 3,
-"ts": "2026-12-07T08:57:10-05:00"
+"ts": "2026-12-07T18:56:25-05:00"
 },
 "pdufa_site_src/fda-this-month/index.html": {
 "date": "2026-12-07",
@@ -18054,9 +18054,9 @@
 },
 "pdufa_site_src/index.html": {
 "date": "2026-12-07",
-"hash": "1bfbd12b30362d77",
+"hash": "5a2772a6d76f72bf",
 "hv": 3,
-"ts": "2026-12-07T15:49:11-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/learn/accelerated-approval-explained/index.html": {
 "date": "2026-11-27",
@@ -18317,10 +18317,10 @@
 "ts": "2026-11-20T07:35:04-05:00"
 },
 "pdufa_site_src/patent-cliff/index.html": {
-"date": "2026-12-06",
-"hash": "0afc05f899c02fe3",
+"date": "2026-12-07",
+"hash": "62a16cbfd92bb667",
 "hv": 3,
-"ts": "2026-12-06T22:16:24-05:00"
+"ts": "2026-12-07T20:49:30-05:00"
 },
 "pdufa_site_src/patent-cliff/infectious-disease/index.html": {
 "date": "2026-11-20",
@@ -19669,9 +19669,9 @@
 },
 "pdufa_site_src/readouts/index.html": {
 "date": "2026-12-07",
-"hash": "5230dc0ae1053dba",
+"hash": "9abe79bb5f607a01",
 "hv": 3,
-"ts": "2026-12-07T12:21:21-05:00"
+"ts": "2026-12-07T17:18:14-05:00"
 },
 "pdufa_site_src/readouts/oncology/index.html": {
 "date": "2026-12-07",
@@ -19693,9 +19693,9 @@
 },
 "pdufa_site_src/research/fda-approval-weekdays/index.html": {
 "date": "2026-12-07",
-"hash": "24e4f556dee3624c",
+"hash": "9d862aca0da1ddfe",
 "hv": 3,
-"ts": "2026-12-07T08:57:10-05:00"
+"ts": "2026-12-07T18:56:28-05:00"
 },
 "pdufa_site_src/research/fda-decision-timing/index.html": {
 "date": "2026-12-06",
@@ -19764,9 +19764,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-07",
-"hash": "929ae9c80305f1ae",
+"hash": "c7c97f58d05cdef7",
 "hv": 3,
-"ts": "2026-12-07T15:49:17-05:00"
+"ts": "2026-12-07T18:56:26-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-06",
@@ -19901,9 +19901,9 @@
 },
 "pdufa_site_src/ticker/AGIO/index.html": {
 "date": "2026-12-07",
-"hash": "85abcea0c2385bde",
+"hash": "7cc97b47ead7caac",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/AGMB/index.html": {
 "date": "2026-12-06",
@@ -20104,9 +20104,9 @@
 },
 "pdufa_site_src/ticker/APMD/index.html": {
 "date": "2026-12-07",
-"hash": "d04be7ad6a208876",
+"hash": "de14572522723abd",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/APTO/index.html": {
 "date": "2026-11-12",
@@ -20115,9 +20115,9 @@
 },
 "pdufa_site_src/ticker/AQST/index.html": {
 "date": "2026-12-07",
-"hash": "4e3c7531d8c0eb6a",
+"hash": "717b5c8a10a796f6",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/ARCT/index.html": {
 "date": "2026-12-06",
@@ -20234,9 +20234,9 @@
 },
 "pdufa_site_src/ticker/AXSM/index.html": {
 "date": "2026-12-07",
-"hash": "04b76895613cfa08",
+"hash": "8be8ea95888dd604",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/AZN/index.html": {
 "date": "2026-12-06",
@@ -20341,9 +20341,9 @@
 },
 "pdufa_site_src/ticker/BLTE/index.html": {
 "date": "2026-12-07",
-"hash": "b7a1b77e0a81fbab",
+"hash": "925562bc5f441ddf",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/BMEA/index.html": {
 "date": "2026-12-06",
@@ -20353,9 +20353,9 @@
 },
 "pdufa_site_src/ticker/BMRN/index.html": {
 "date": "2026-12-07",
-"hash": "01815f1b074ba6b2",
+"hash": "d243df709133df4e",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/BMY/index.html": {
 "date": "2026-12-06",
@@ -20465,9 +20465,9 @@
 },
 "pdufa_site_src/ticker/CGEM/index.html": {
 "date": "2026-12-07",
-"hash": "11b72bc80377e2b3",
+"hash": "64f6395de00d087a",
 "hv": 3,
-"ts": "2026-12-07T15:49:13-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/CGEN/index.html": {
 "date": "2026-12-06",
@@ -20785,9 +20785,9 @@
 },
 "pdufa_site_src/ticker/ETON/index.html": {
 "date": "2026-12-07",
-"hash": "75d310658ec5890a",
+"hash": "beb5b264400b7a67",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/EVMN/index.html": {
 "date": "2026-12-06",
@@ -20802,9 +20802,9 @@
 },
 "pdufa_site_src/ticker/EXEL/index.html": {
 "date": "2026-12-07",
-"hash": "f0d02df204cc5e55",
+"hash": "62d60ef923bad110",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/EYPT/index.html": {
 "date": "2026-12-06",
@@ -20950,9 +20950,9 @@
 },
 "pdufa_site_src/ticker/HRMY/index.html": {
 "date": "2026-12-07",
-"hash": "2d332684ead320a8",
+"hash": "363fcca8b03ff2ca",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/HUMA/index.html": {
 "date": "2026-12-06",
@@ -20968,9 +20968,9 @@
 },
 "pdufa_site_src/ticker/IBRX/index.html": {
 "date": "2026-12-07",
-"hash": "193d8973be3e1257",
+"hash": "6cb1c7fe99c9e04f",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/IDYA/index.html": {
 "date": "2026-12-06",
@@ -21040,9 +21040,9 @@
 },
 "pdufa_site_src/ticker/INBX/index.html": {
 "date": "2026-12-07",
-"hash": "223f02a9fe68e223",
+"hash": "d63bb3aacd065cf6",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/INCY/index.html": {
 "date": "2026-12-06",
@@ -21070,9 +21070,9 @@
 },
 "pdufa_site_src/ticker/INSM/index.html": {
 "date": "2026-12-07",
-"hash": "3327a5b25360bb06",
+"hash": "e2f6371cad25721c",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/INTE/index.html": {
 "date": "2026-11-18",
@@ -21470,9 +21470,9 @@
 },
 "pdufa_site_src/ticker/MLYS/index.html": {
 "date": "2026-12-07",
-"hash": "b79404fa0e169710",
+"hash": "a119933836a5e539",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/MNKD/index.html": {
 "date": "2026-12-06",
@@ -21582,15 +21582,15 @@
 },
 "pdufa_site_src/ticker/NTLA/index.html": {
 "date": "2026-12-07",
-"hash": "a6ef5edc7e703acb",
+"hash": "b187021e075ef5e7",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/NUVB/index.html": {
 "date": "2026-12-07",
-"hash": "7417528db5f9af48",
+"hash": "b042d99b20db0377",
 "hv": 3,
-"ts": "2026-12-07T15:49:13-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/NUVL/index.html": {
 "date": "2026-12-06",
@@ -21796,9 +21796,9 @@
 },
 "pdufa_site_src/ticker/PHVS/index.html": {
 "date": "2026-12-07",
-"hash": "ac111bf0d534290a",
+"hash": "df2630468cdf728b",
 "hv": 3,
-"ts": "2026-12-07T15:49:13-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/PLRX/index.html": {
 "date": "2026-12-06",
@@ -21825,9 +21825,9 @@
 },
 "pdufa_site_src/ticker/PRAX/index.html": {
 "date": "2026-12-07",
-"hash": "976a28cbdcba69c7",
+"hash": "7c2653b484047607",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/PRLD/index.html": {
 "date": "2026-12-06",
@@ -21884,9 +21884,9 @@
 },
 "pdufa_site_src/ticker/PVLA/index.html": {
 "date": "2026-12-07",
-"hash": "6ca2fe35357bd630",
+"hash": "a803e53b69d5c3b0",
 "hv": 3,
-"ts": "2026-12-07T15:49:13-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/PYPD/index.html": {
 "date": "2026-12-06",
@@ -21914,9 +21914,9 @@
 },
 "pdufa_site_src/ticker/QURE/index.html": {
 "date": "2026-12-07",
-"hash": "a4ce9b890fe334cc",
+"hash": "1551015e211ede10",
 "hv": 3,
-"ts": "2026-12-07T15:49:13-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/RAPP/index.html": {
 "date": "2026-12-06",
@@ -22440,9 +22440,9 @@
 },
 "pdufa_site_src/ticker/VNDA/index.html": {
 "date": "2026-12-07",
-"hash": "21b3517cad54ec3f",
+"hash": "409705f08ce5deb7",
 "hv": 3,
-"ts": "2026-12-07T15:49:13-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/VOGX/index.html": {
 "date": "2026-12-06",
@@ -22464,15 +22464,15 @@
 },
 "pdufa_site_src/ticker/VRTX/index.html": {
 "date": "2026-12-07",
-"hash": "ea5f4f2305ec105d",
+"hash": "f67b536891508c75",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/VSTM/index.html": {
 "date": "2026-12-07",
-"hash": "f11043335b7d8656",
+"hash": "8cd1171b82309031",
 "hv": 3,
-"ts": "2026-12-07T15:49:12-05:00"
+"ts": "2026-12-07T17:18:10-05:00"
 },
 "pdufa_site_src/ticker/VTGN/index.html": {
 "date": "2026-12-06",
@@ -22599,9 +22599,9 @@
 },
 "pdufa_site_src/vktx/index.html": {
 "date": "2026-12-07",
-"hash": "8103ed53bfdef09d",
+"hash": "0eb553a23eafc1dd",
 "hv": 3,
-"ts": "2026-12-07T15:49:15-05:00"
+"ts": "2026-12-07T17:18:11-05:00"
 },
 "pdufa_site_src/why-no-approval-probability/index.html": {
 "date": "2026-11-05",

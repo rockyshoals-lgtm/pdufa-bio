@@ -17630,7 +17630,7 @@
 {
 "app": "NDA215390",
 "brand": "Igalmi",
-"generic": "dexmedetomidine hydrochloride",
+"generic": "dexmedetomidine",
 "sponsor": "Teva",
 "kind": "efficacy supplement",
 "sub": "SUPPL-3",
@@ -17843,6 +17843,31 @@
 ]
 },
 {
+"app": "NDA213246",
+"brand": "Retevmo",
+"generic": "selpercatinib",
+"sponsor": "Eli Lilly And Co",
+"kind": "efficacy supplement",
+"sub": "SUPPL-18",
+"class": "Efficacy",
+"date": "2026-11-16",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018,218160Orig1s009ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "40MG"
+},
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "80MG"
+}
+]
+},
+{
 "app": "NDA218160",
 "brand": "Retevmo",
 "generic": "selpercatinib",
@@ -17888,31 +17913,6 @@
 ]
 },
 {
-"app": "NDA213246",
-"brand": "Retevmo",
-"generic": "selpercatinib",
-"sponsor": "Eli Lilly And Co",
-"kind": "efficacy supplement",
-"sub": "SUPPL-18",
-"class": "Efficacy",
-"date": "2026-11-16",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018,218160Orig1s009ltr.pdf",
-"label": "",
-"priority": "STANDARD",
-"products": [
-{
-"form": "CAPSULE",
-"route": "ORAL",
-"strength": "40MG"
-},
-{
-"form": "CAPSULE",
-"route": "ORAL",
-"strength": "80MG"
-}
-]
-},
-{
 "app": "NDA212887",
 "brand": "Vocabria",
 "generic": "cabotegravir sodium",
@@ -17935,7 +17935,7 @@
 {
 "app": "NDA220791",
 "brand": "Wilserdly",
-"generic": "giredestrant tartrate",
+"generic": "giredestrant",
 "sponsor": "Genentech Inc",
 "kind": "new application",
 "sub": "ORIG-1",
@@ -18328,13 +18328,59 @@
 ]
 }
 ],
-"openfda_total": 287,
+"openfda_total": 288,
 "complete": true
 },
 "2026-12": {
 "fetched": "2026-12-07",
-"items": [],
-"openfda_total": 5,
+"items": [
+{
+"app": "NDA213051",
+"brand": "Ozempic",
+"generic": "oral semaglutide",
+"sponsor": "Novo",
+"kind": "efficacy supplement",
+"sub": "SUPPL-32",
+"class": "Efficacy",
+"date": "2026-12-02",
+"letter": "",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "9MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "1.5MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "7MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "4MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "14MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "3MG"
+}
+]
+}
+],
+"openfda_total": 10,
 "complete": true
 }
 }
