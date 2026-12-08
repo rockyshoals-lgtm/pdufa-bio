@@ -1365,6 +1365,13 @@
    "was": "For part of December 6, 2026, Merck's June 24, 2026 decision page named the drug as Gilead's Trodelvy, alone or with Keytruda, and cited Gilead's Trodelvy letters (BLA 761115 S-063 and S-064).",
    "now": "The page names Merck's own approval: Keytruda (pembrolizumab) with Trodelvy (sacituzumab govitecan-hziy), and Keytruda Qlex with it, first-line PD-L1-positive (CPS 10 or higher) triple-negative breast cancer, and cites Merck's letters BLA 125514 S-187 and BLA 761467 S-004.",
    "source": "FDA approval letter, BLA 125514 S-187, June 24, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s187ltr.pdf)"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/readouts",
+   "was": "For part of December 8, 2026, /readouts and /ticker/JSPR listed Jasper's Dec 8 release on briquilimab as a transplant conditioning agent in severe combined immunodeficiency (SCID) as the sponsor release for its separate briquilimab chronic spontaneous urticaria trial (NCT06162728), with a stock move over that trial's July 2026 window.",
+   "now": "The urticaria trial no longer cites that release. The Dec 8 release is listed only on the SCID conditioning study's row, as Reported.",
+   "source": "Jasper Therapeutics Form 8-K, December 8, 2026 (https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea0314736-8k_jasper.htm); ClinicalTrials.gov NCT06162728 (https://clinicaltrials.gov/study/NCT06162728)"
   }
  ],
  "legacy": [

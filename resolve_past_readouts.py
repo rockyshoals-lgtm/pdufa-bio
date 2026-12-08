@@ -130,7 +130,10 @@ treatment treated previously advanced recurrent relapsed refractory maintenance 
 choice agent single after before first second line moderate severe moderately severely active chronic acute
 investigate investigating determine dose escalation expansion cohort monotherapy alone global international
 cancer cancers carcinoma tumors tumours tumor tumour solid disease diseases syndrome disorder metastatic malignant
-malignancies malignancy neoplasms positive negative results primary endpoint topline announces wildtype""".split())
+malignancies malignancy neoplasms positive negative results primary endpoint topline announces wildtype
+clinical preliminary activity cannot despite remain remains symptomatic tolerate pharmacokinetic pharmacodynamic
+""".split())  # 2026-12-08: the second line are trial-title words, not disease words. "Preliminary Clinical Activity"
+#               in a briquilimab urticaria title let Jasper's SCID topline release resolve the urticaria row.
 
 
 def phases(text):
@@ -155,8 +158,11 @@ def match_release(row, prs, toks, start, multi):
     hit = None
     dz = disease_words(row) - {t.lower() for t in toks}
     tph = phases(((d.get("nct_id") or {}) if isinstance(d.get("nct_id"), dict) else {}).get("title"))
+    not_this = set(d.get("resolution_not") or [])   # releases a person checked and found are for ANOTHER trial
     for title, body, pub, url in prs:
         if pub and pub < start:
+            continue
+        if url and url in not_this:
             continue
         if not RESULTS.search(title) or FUTURE.search(title) or FOLLOWUP.search(title):
             continue

@@ -2050,6 +2050,11 @@ export default [
      "date": "2026-07-15",
      "changed": "2026-07-11",
      "why": "ClinicalTrials.gov's primary-completion estimate for this trial moved; the row was re-synced to the registry on 2026-07-11. /readouts defines an estimated date as that registry window, so the row follows it."
+    },
+    {
+     "date": "2026-07-15",
+     "changed": "2026-12-08",
+     "why": "A Dec 8, 2026 Jasper release on briquilimab as a transplant conditioning agent in SCID was matched to this chronic spontaneous urticaria trial by the drug name alone and shown as this window's sponsor release for part of Dec 8. It reports a different study, which has its own SCID row, so the match was removed and that release is excluded for this row."
     }
    ],
    "source_url": "https://clinicaltrials.gov/study/NCT06162728",
@@ -2062,14 +2067,9 @@ export default [
     "checked": "2026-12-08",
     "source_url": "https://clinicaltrials.gov/study/NCT06162728"
    },
-   "resolution": {
-    "state": "sponsor_release",
-    "date": "2026-12-08",
-    "headline": "Jasper Therapeutics Announces Positive Topline Results from Study Evaluating Briquilimab as a Transplant Conditioning Agent in Patients with Severe Combined Immunodeficiencies When Compared to an Exte",
-    "url": "https://www.globenewswire.com/news-release/2026/12/08/3417155/0/en/jasper-therapeutics-announces-positive-topline-results-from-study-evaluating-briquilimab-as-a-transplant-conditioning-agent-in-patients-with-severe-combined-immunodeficiencies-when.html",
-    "checked": "2026-12-08",
-    "basis": "sponsor press-release headline with results language that names the drug, or names this trial's disease while its text names the drug; outcome not summarised here"
-   }
+   "resolution_not": [
+    "https://www.globenewswire.com/news-release/2026/12/08/3417155/0/en/jasper-therapeutics-announces-positive-topline-results-from-study-evaluating-briquilimab-as-a-transplant-conditioning-agent-in-patients-with-severe-combined-immunodeficiencies-when.html"
+   ]
   },
   "dm": "2026-07"
  },

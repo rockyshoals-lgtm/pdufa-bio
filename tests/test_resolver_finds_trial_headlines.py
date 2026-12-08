@@ -53,6 +53,24 @@ def main():
     hit = R.match_release(CRDF_PANC, CRDF_PRS, R.drug_tokens(CRDF_PANC), "2026-05-17", True)
     if hit:
         bad.append(f"an onvansertib colorectal results headline must not resolve its pancreatic trial: {hit}")
+    # 2026-12-08: Jasper's SCID conditioning topline named briquilimab; the urticaria trial's registry title words
+    # "Preliminary Clinical Activity" matched the release text, so the SCID release resolved the urticaria row.
+    jspr_csu = row("A Phase 1b/2a, Dose Escalation Trial of Safety, Pharmacokinetic/Pharmacodynamic and Preliminary "
+                   "Clinical Activity of Briquilimab in Adult Patients With Chronic Spontaneous Urticaria (CSU) Who "
+                   "Remain Symptomatic Despite Treatment With H1 Antihistamines and/or Omalizumab, or Who Cannot "
+                   "Tolerate Omalizumab", name="Briquilimab")
+    jspr_prs = [("Jasper Therapeutics Announces Positive Topline Results from Study Evaluating Briquilimab as a "
+                 "Transplant Conditioning Agent in Patients with Severe Combined Immunodeficiencies When Compared to "
+                 "an External Control", "positive preliminary topline results from its study evaluating briquilimab "
+                 "as a non-chemotherapeutic conditioning agent; Jasper is a clinical-stage company; clinical activity",
+                 "2026-12-08", "j1")]
+    hit = R.match_release(jspr_csu, jspr_prs, R.drug_tokens(jspr_csu), "2026-05-17", False)
+    if hit:
+        bad.append(f"a briquilimab SCID release must not resolve the briquilimab urticaria trial: {hit}")
+    jspr_csu["_d"]["resolution_not"] = ["j1"]
+    if R.match_release(jspr_csu, [(jspr_prs[0][0], "chronic spontaneous urticaria briquilimab", "2026-12-08", "j1")],
+                       R.drug_tokens(jspr_csu), "2026-05-17", False):
+        bad.append("a release listed in _d.resolution_not (checked by a person: another trial) must never match")
     hit = R.match_release(EC042, PRS, R.drug_tokens(EC042), "2026-03-17", True)
     if not hit or hit[2] != "u3":
         bad.append(f"XPORT-EC-042 row should resolve to the Jul 30 topline release, got {hit}")
