@@ -92,7 +92,44 @@ def main():
                 n += 1
                 print(f"  caveat rendered on {os.path.relpath(p, SITE)}")
     print(f"sponsor caveats: {n} page(s) updated")
+    print(f"sponsor caveat calendar tags: {tag_calendar(rows)} calendar page(s) updated")
     return 0
+
+
+CB, CE = "<!--SCAV:", "-->"
+_CAL_OLD = re.compile(r' <span class="scav"><!--SCAV:[^>]*--><span[^>]*>[^<]*</span></span>')
+
+
+def tag_calendar(rows):
+    """2026-12-08 (COGT): a short calendar-row tag from `_d.sponsor_caveat_cal`, for a sponsor statement that bears on
+    the date itself (Cogent: the Dec 30, 2026 goal date is expected to be extended, no new date given). The row's date
+    is NOT changed; inject_goal_date_moves.py owns real moves. The row is a link to the event page, which carries the
+    quote and the release link (a link cannot nest inside the row's <a>). Same pages and row anchor as the goal-date
+    tag; the date in the tag is ISO, not prose (see inject_goal_date_moves.py on Bing printing prose dates). Idempotent:
+    every tag is removed first, so a row whose field is cleared loses its tag."""
+    import glob
+    tags = {}
+    for r in rows:
+        d = r.get("_d") or {}
+        txt = str(d.get("sponsor_caveat_cal") or "").strip()
+        url = str(r.get("url") or "")
+        if txt and r.get("type") == "PDUFA" and url.startswith("/pdufa/"):
+            tags[url] = (str(r.get("id") or ""), txt)
+    n = 0
+    for cp in ([os.path.join(SITE, "calendar", "index.html")]
+               + sorted(glob.glob(os.path.join(SITE, "calendar", "20[0-9][0-9]", "index.html")))
+               + sorted(glob.glob(os.path.join(SITE, "calendar", "20[0-9][0-9]", "*", "index.html")))):
+        doc = io.open(cp, encoding="utf-8", errors="replace").read()
+        out = _CAL_OLD.sub("", doc)
+        for url, (rid, txt) in tags.items():
+            rx = re.compile(r'(<a class="row" href="' + re.escape(url) + r'"[^>]*>\s*<div class="t">.*?<div class="d">)(.*?)(</div>)', re.S)
+            out = rx.sub(lambda m: m.group(1) + m.group(2) + f' <span class="scav">{CB}{_html.escape(rid)}{CE}'
+                         f'<span style="color:#f0c86a;font-size:11.5px">{_html.escape(txt)}</span></span>' + m.group(3),
+                         out, count=1)
+        if out != doc:
+            io.open(cp, "w", encoding="utf-8").write(out)
+            n += 1
+    return n
 
 
 if __name__ == "__main__":
