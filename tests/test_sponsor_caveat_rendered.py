@@ -75,13 +75,23 @@ def test_sponsor_caveat_calendar_tag():
         doc = io.open(p, encoding="utf-8", errors="replace").read()
         for m in re.finditer(r'<a class="row" href="([^"]+)"[^>]*>(.*?)</a>', doc, re.S):
             url, body = m.group(1), m.group(2)
-            has = '<span class="scav">' in body
+            k = body.count('<span class="scav">')
+            has = k > 0
             if url in want:
                 seen.add((url, p.endswith(os.path.join("calendar", "index.html"))))
                 if not has or want[url].replace("(", "").split(" ")[0] not in body:
                     bad.append(f"{os.path.relpath(p, SITE)}: {url} has no sponsor-caveat tag")
+                elif k > 1:   # 2026-12-08: the first CI run doubled the tag (remover missed a tag with no leading space)
+                    bad.append(f"{os.path.relpath(p, SITE)}: {url} carries the sponsor-caveat tag {k} times")
             elif has:
                 bad.append(f"{os.path.relpath(p, SITE)}: {url} carries a sponsor-caveat tag with no dataset field")
+    # the tag is page text, never part of an Event name in the calendar ItemList or month FAQ
+    for p in pages:
+        doc = io.open(p, encoding="utf-8", errors="replace").read()
+        for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', doc, re.S):
+            for txt in want.values():
+                if txt[:30] in m.group(1):
+                    bad.append(f"{os.path.relpath(p, SITE)}: sponsor-caveat tag text inside JSON-LD")
     for url in want:
         if (url, True) not in seen:
             bad.append(f"calendar/index.html: no row for {url} (tagged row expected on /calendar)")
