@@ -32,17 +32,23 @@ STATS = os.path.join(HERE, "runup_study_stats.json")
 B, E = "<!--EXPLAIN:BEGIN-->", "<!--EXPLAIN:END-->"
 
 QA = [
+    # 2026-12-08 (SEO thread): the old answers called the date "the deadline", said the FDA "commits to answering
+    # by a specific day" and that "on that day" the drug is approved or sent back. Our own decision-timing study
+    # (/research/fda-decision-timing) shows most sourced 2026 decisions came BEFORE the goal date, and a PDUFA date
+    # also covers supplements (new uses), not only new medicines. Worded now as /learn/what-is-a-pdufa-date words it;
+    # the unsourced "does not have to explain a delay" is gone.
     ("What is a PDUFA date?",
-     "It is the deadline the FDA sets for itself to decide whether to approve a new medicine. "
-     "When a drug company applies, it pays a fee, and in return the FDA commits to answering by a "
-     "specific day. That day is the PDUFA date. The name comes from the Prescription Drug User Fee "
-     "Act, the 1992 law that set the system up."),
-    ("What actually happens on the day?",
-     "One of two things. The FDA approves the drug, or it sends the company a Complete Response "
-     "Letter, usually shortened to CRL, which says the FDA will not approve the application in "
-     "its current form and lists what would need to be fixed. A CRL is not final: companies "
-     "often fix the problem and reapply. The FDA can also decide early, or miss its own deadline "
-     "entirely, and it does not have to explain a delay."),
+     "It is the target date by which the FDA aims to decide on a drug application, whether for a new "
+     "medicine or a new use of an approved one. When a drug company applies, it pays a user fee, and in "
+     "return the FDA commits to review-time goals: about ten months for a standard review and about six "
+     "for a priority review. The goal date that comes out of that is the PDUFA date. The name comes from "
+     "the Prescription Drug User Fee Act, the 1992 law that set the system up."),
+    ("What happens at a PDUFA date?",
+     "The FDA acts in one of two ways. It approves the application, or it sends the company a Complete "
+     "Response Letter, usually shortened to CRL, which says the FDA will not approve the application in "
+     "its current form and lists what would need to be fixed. A CRL is not final: companies often fix "
+     "the problem and resubmit. The date is a goal, not a promise: the FDA often acts before it, can "
+     "extend the review, commonly by three months, and occasionally acts after it."),
     ("Does the stock usually move before or after the decision?",
      "Measured across {n:,} decisions since {y}, most of the movement happens in the months before "
      "the date rather than on it. The median stock rose {peak:.1f}% at its best point in the 120 "
@@ -93,10 +99,10 @@ def build(stats):
         f'padding:16px 18px">'
         f'<h2 style="font-size:17px;margin:0 0 7px">New here? Start with this.</h2>'
         f'<p style="font-size:15px;line-height:1.75;color:#dce7f7;margin:0 0 4px">'
-        f'A <b style="color:#eef4fc">PDUFA date</b> is the deadline the FDA sets for itself to '
-        f'decide whether to approve a new medicine. On that day the drug is either approved or '
+        f'A <b style="color:#eef4fc">PDUFA date</b> is the target date by which the FDA aims to '
+        f'decide on a drug application. By then, and often before it, the drug is either approved or '
         f'sent back with a letter saying what must be fixed before it can be. This site tracks '
-        f'every one of those deadlines, what the '
+        f'every one of those dates, what the '
         f'stock did on the way in, and what the FDA actually decided.</p>'
         f'<div style="margin-top:6px">{items}</div>'
         f'<p style="font-size:11.5px;color:var(--mut2);margin:12px 0 0;line-height:1.6">'
