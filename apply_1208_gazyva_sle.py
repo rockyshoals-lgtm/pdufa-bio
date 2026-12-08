@@ -53,7 +53,7 @@ bdp.build({"ticker": "RHHBY", "date": DAY, "outcome": "Approved", "drug": "Gazyv
            "company": "Roche Holding AG (Genentech)", "cap": "Large",
            "headline": ("The FDA approved Gazyva (obinutuzumab) for moderate-to-severe systemic lupus erythematosus in "
                         "adults receiving standard therapy, per Roche's and Genentech's releases of December 4, 2026."),
-           "pdufa_note": ("Genentech guided the decision to December 2026 (sBLA accepted April 20, 2026), so no early or "
+           "pdufa_note": ("Genentech guided the decision to December 2026 (sBLA acceptance announced April 20, 2026), so no early or "
                           "late margin is stated. Per Roche: in the Phase III ALLEGORY study, 76.7% on Gazyva plus "
                           "standard therapy reached an SRI-4 response at week 52 versus 53.5% on placebo (p<0.001)."),
            "source": ROCHE, "source_label": "Roche media release, December 4, 2026"}, px)
