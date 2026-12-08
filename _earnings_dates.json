@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-08T15:13:40Z",
+"fetched": "2026-12-08T15:58:01Z",
 "from": "2024-01-01",
 "parser_version": 9,
 "tickers": {
@@ -26066,6 +26066,104 @@
 "stem": "Immunovant",
 "title": "Immunovant Provides Corporate Updates and Reports Financial Results for the Fourth Quarter and Fiscal Year Ended March 31, 2026",
 "url": "https://www.globenewswire.com/news-release/2026/05/20/3298332/0/en/Immunovant-Provides-Corporate-Updates-and-Reports-Financial-Results-for-the-Fourth-Quarter-and-Fiscal-Year-Ended-March-31-2026.html"
+}
+],
+"tracked": true
+},
+"INAB": {
+"backfilled": "2026-12-08",
+"name": "IN8bio",
+"read": "2026-12-08",
+"releases": [
+{
+"kind": "results",
+"period": "Fourth Quarter and Full-Year 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-03-14 16:00",
+"site": "globenewswire.com",
+"stem": "IN8bio",
+"title": "IN8bio Reports Fourth Quarter and Full-Year 2023 Financial Results and Recent Business Highlights",
+"url": "https://www.globenewswire.com/news-release/2024/03/14/2846670/0/en/IN8bio-Reports-Fourth-Quarter-and-Full-Year-2023-Financial-Results-and-Recent-Business-Highlights.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-09 16:00",
+"site": "globenewswire.com",
+"stem": "IN8bio",
+"title": "IN8bio Reports First Quarter 2024 Financial Results and Recent Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2024/05/09/2879113/0/en/IN8bio-Reports-First-Quarter-2024-Financial-Results-and-Recent-Corporate-Highlights.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-12 16:26",
+"site": "globenewswire.com",
+"stem": "IN8bio",
+"title": "IN8bio Reports Third Quarter 2024 Financial Results and Recent Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2024/11/12/2979764/0/en/IN8bio-Reports-Third-Quarter-2024-Financial-Results-and-Recent-Corporate-Highlights.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full-Year 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-03-13 16:05",
+"site": "globenewswire.com",
+"stem": "IN8bio",
+"title": "IN8bio Reports Fourth Quarter and Full-Year 2024 Financial Results and Recent Business Highlights",
+"url": "https://www.globenewswire.com/news-release/2025/03/13/3042590/0/en/IN8bio-Reports-Fourth-Quarter-and-Full-Year-2024-Financial-Results-and-Recent-Business-Highlights.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-07 16:00",
+"site": "globenewswire.com",
+"stem": "IN8bio",
+"title": "IN8bio Reports First Quarter 2025 Financial Results and Recent Business Highlights",
+"url": "https://www.globenewswire.com/news-release/2025/05/07/3076515/0/en/IN8bio-Reports-First-Quarter-2025-Financial-Results-and-Recent-Business-Highlights.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-07 16:00",
+"site": "globenewswire.com",
+"stem": "IN8bio",
+"title": "IN8bio Reports Second Quarter 2025 Financial Results and Recent Business Highlights",
+"url": "https://www.globenewswire.com/news-release/2025/08/07/3129589/0/en/IN8bio-Reports-Second-Quarter-2025-Financial-Results-and-Recent-Business-Highlights.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-06 16:00",
+"site": "globenewswire.com",
+"stem": "IN8bio",
+"title": "IN8bio Reports Third Quarter 2025 Financial Results and Recent Business Highlights",
+"url": "https://www.globenewswire.com/news-release/2025/11/06/3183029/0/en/IN8bio-Reports-Third-Quarter-2025-Financial-Results-and-Recent-Business-Highlights.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full-Year 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-03-12 16:01",
+"site": "globenewswire.com",
+"stem": "IN8bio",
+"title": "IN8bio Reports Fourth Quarter and Full-Year 2025 Financial Results - Highlights Durable Survival Improvements in Glioblastoma, Advancing Pipeline and Strengthened Financial Position for 2026",
+"url": "https://www.globenewswire.com/news-release/2026/03/12/3255081/0/en/IN8bio-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results-Highlights-Durable-Survival-Improvements-in-Glioblastoma-Advancing-Pipeline-and-Strengthened-Financial-Position-f.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-07 16:30",
+"site": "globenewswire.com",
+"stem": "IN8bio",
+"title": "IN8bio Reports First Quarter 2026 Financial Results and Recent Business Highlights",
+"url": "https://www.globenewswire.com/news-release/2026/05/07/3290667/0/en/in8bio-reports-first-quarter-2026-financial-results-and-recent-business-highlights.html"
 }
 ],
 "tracked": true
