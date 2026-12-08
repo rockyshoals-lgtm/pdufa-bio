@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 638,
-"last_sha": "0b84f0dd3cedd1e050672c8111a49d992dea981a",
-"last_ts": "2026-12-08 03:55 ET",
+"versions": 640,
+"last_sha": "22500dfe3ad49aa43d91fbc632a08d045549f0ee",
+"last_ts": "2026-12-08 04:33 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -41754,6 +41754,30 @@
 "name": "San Antonio Breast Cancer Symposium",
 "st_was": "Scheduled",
 "st_now": "In progress"
+},
+{
+"sha": "3c952ade1dec164c47623f1951ca1fc1df847627",
+"ts": "2026-12-08 04:29 ET",
+"id": "readout_abbv_2026-09-10",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "ABBV",
+"name": "atogepant (QULIPTA / AQUIPTA) Phase 3 LUNA Topline results",
+"st_was": "",
+"st_now": "Reported"
+},
+{
+"sha": "3c952ade1dec164c47623f1951ca1fc1df847627",
+"ts": "2026-12-08 04:29 ET",
+"id": "readout_abbv_2026-12-08",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "ABBV",
+"name": "atogepant (QULIPTA / AQUIPTA) Phase 3 LUNA Full results (European Headache Congress…",
+"st_was": "",
+"st_now": "Reported"
 }
 ]
 }
