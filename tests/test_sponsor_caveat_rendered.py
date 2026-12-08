@@ -40,7 +40,10 @@ def test_sponsor_caveat_rendered():
         tk = str(r.get("t") or "").upper()
         nm = slugify(re.split(r"\s*[-(]", str(r.get("name") or ""))[0])
         pages = [os.path.join(SITE, "pdufa", tk, "index.html")]
-        if nm:
+        own = str(r.get("url") or "")
+        if own.startswith("/pdufa/"):           # the row's own event page (2026-12-08, COGT)
+            pages.append(os.path.join(SITE, own.strip("/"), "index.html"))
+        elif nm:
             pages.append(os.path.join(SITE, "pdufa", f"{tk}-{nm}", "index.html"))
         head = re.sub(r"\s+", " ", caveat)[:40]
         for p in pages:

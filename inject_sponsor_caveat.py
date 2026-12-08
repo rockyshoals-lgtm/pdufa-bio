@@ -46,8 +46,9 @@ def main():
             continue
         tk = str(r.get("t") or "").upper()
         company = str(r.get("company") or "the sponsor").strip()
-        url = str(d.get("source_url_2") or d.get("source_url") or r.get("url") or "")
-        label = str(d.get("source") or "the company's release")
+        # 2026-12-08 (COGT): a caveat may carry its own source; the row's source is often an older filing
+        url = str(d.get("sponsor_caveat_url") or d.get("source_url_2") or d.get("source_url") or r.get("url") or "")
+        label = str(d.get("sponsor_caveat_source") or d.get("source") or "the company's release")
         block = (
             f'{B}<div style="background:#0c1d38;border:1px solid #1e3a63;border-radius:12px;'
             f'padding:13px 15px;margin:12px 0"><b style="color:#e3ba5e">What the sponsor '
@@ -59,9 +60,14 @@ def main():
             + "</div></div>" + E)
 
         # every event page for this application: the bare ticker and the drug slug
+        # 2026-12-08 (COGT): when the row names its own event page, use it, not a slug guessed from the drug
+        # name -- /pdufa/COGT-bezuclastinib is a different application's decision page (Ekitna, GIST).
         cands = [os.path.join(SITE, "pdufa", tk, "index.html")]
+        own = str(r.get("url") or "")
         nm = slugify(re.split(r"\s*[-(]", str(r.get("name") or ""))[0])
-        if nm:
+        if own.startswith("/pdufa/"):
+            cands.append(os.path.join(SITE, own.strip("/"), "index.html"))
+        elif nm:
             cands.append(os.path.join(SITE, "pdufa", f"{tk}-{nm}", "index.html"))
         for p in cands:
             if not os.path.isfile(p):
