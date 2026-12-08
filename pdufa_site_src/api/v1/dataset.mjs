@@ -12649,9 +12649,9 @@ export default [
   "type": "PDUFA",
   "ta": "Immunology",
   "cap": "Large",
-  "st": "Upcoming",
-  "ua": "2026-12-04T12:57:56Z",
-  "url": "/pdufa/RHHBY-gazyva",
+  "st": "Decided",
+  "ua": "2026-12-08T17:28:43Z",
+  "url": "/fda-decision/RHHBY-2026-12-04",
   "_d": {
    "indication": "Systemic lupus erythematosus (SLE)",
    "brand": "Gazyva",
@@ -12668,8 +12668,21 @@ export default [
    "app_type_quote": "has accepted the company’s supplemental Biologics License Application (sBLA) for Gazyva ® (obinutuzumab) for the treatment of systemic lupus erythematosus (SLE)",
    "filed_indication": "Systemic lupus erythematosus (SLE)",
    "indication_quote": "for the treatment of systemic lupus erythematosus (SLE)",
-   "verified_at": "2026-12-06"
-  }
+   "verified_at": "2026-12-06",
+   "decision_date_unsourced": true,
+   "trial": "ALLEGORY",
+   "indication_short": "systemic lupus erythematosus",
+   "title_indication": "Systemic Lupus Erythematosus",
+   "decision_source": "Roche media release, December 4, 2026",
+   "decision_source_url": "https://www.roche.com/media/releases/med-cor-2026-12-04",
+   "announcement": "Roche and Genentech releases, December 4, 2026",
+   "announcement_url": "https://www.roche.com/media/releases/med-cor-2026-12-04",
+   "decision_quote": "Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today that the US Food and Drug Administration (FDA) has approved Gazyva/Gazyvaro (obinutuzumab) for the treatment of moderate-to-severe systemic lupus erythematosus (SLE) in adult patients who are receiving standard therapy",
+   "decision_note": "Roche's and Genentech's releases are dated December 4, 2026 and do not state the FDA's action day; the day will be taken from Drugs@FDA when the supplement posts. The goal was guided only to December 2026, so no early or late margin is stated.",
+   "seo_desc": "Gazyva (obinutuzumab) was approved by the FDA for moderate-to-severe systemic lupus erythematosus in adults receiving standard therapy, per Roche's release of December 4, 2026."
+  },
+  "oc": "Approved",
+  "dcd": "2026-12-04"
  },
  {
   "id": "readout_slgl_2026-12-31",
