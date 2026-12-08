@@ -188,7 +188,7 @@ def decided_heading(doc):
     return re.sub(r'(<h1>[^<]{1,40}?) PDUFA Date:( <span class="g">)', r'\1 FDA decision:\2', doc, count=1)
 
 
-def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=True):
+def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=True, goal_window=""):
     """Rewrite the machine-written PENDING phrasing on an event page whose event has decided.
 
     The banner alone left every decided page still saying "is under FDA review", "FDA PDUFA
@@ -216,12 +216,20 @@ def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=
                if show_goal else "")
     if show_goal:
         goal_sent = f" The FDA goal date for this application was {goal}."
+    elif goal and not archive_only and goal_window:
+        # 2026-12-08 red team (RHHBY-gazyva): a sponsor-guided WINDOW ("a decision by December
+        # 2026", Genentech) is sourced; "never sourced" was false. Say what was guided.
+        goal_sent = (f" The sponsor had guided an FDA decision by {goal_window}; "
+                     "it did not disclose an exact goal date.")
     elif goal and not archive_only:
         goal_sent = (" We do not state a goal date for this application: the date we had "
                      "carried was never sourced to a filing or company release.")
     else:
         goal_sent = " pdufa.bio does not hold a sponsor-disclosed goal date for this application."
 
+    if goal_window:   # idempotent repair of a page decided before goal_window existed
+        doc = doc.replace(" We do not state a goal date for this application: the date we had "
+                          "carried was never sourced to a filing or company release.", goal_sent)
     # 1. story line
     doc = doc.replace(" is under FDA review to treat", f" {verb_story}")
     doc = doc.replace(" is under FDA review for", f" {verb_story.replace(' to treat', ' for')}")
@@ -261,6 +269,17 @@ def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=
                       '"description":"' + _html.escape(drug) + f' FDA decision: {word} on {P}. Facts only, not advice."')
     doc = re.sub(r'"startDate":"\d{4}-\d{2}-\d{2}","endDate":"\d{4}-\d{2}-\d{2}"',
                  f'"startDate":"{dcd}","endDate":"{dcd}"', doc)
+    # 2026-12-08 red team (RHHBY-gazyva): pages written with json.dumps spacing and a month
+    # window ("startDate": "2026-12") kept the pending Event; match that shape too.
+    doc = re.sub(r'("description": ")' + re.escape(_html.escape(drug)) + r' FDA decision: FDA PDUFA target decision date\. Facts only, not advice\."',
+                 lambda m: m.group(1) + _html.escape(drug) + f' FDA decision: {word} on {P}. Facts only, not advice."', doc)
+    doc = re.sub(r'"startDate": "\d{4}-\d{2}(?:-\d{2})?", "endDate": "\d{4}-\d{2}(?:-\d{2})?"',
+                 f'"startDate": "{dcd}", "endDate": "{dcd}"', doc)
+    # the window shape of the meta/og description ("RHHBY's FDA PDUFA target is Dec 2026 for
+    # Gazyva (...)"): independent of the title, which an earlier run may already have rewritten
+    doc = re.sub(r"(" + re.escape(tk) + r"(?:&#x27;|')s) FDA PDUFA target is (?:Q[1-4] \d{4}|H[12] \d{4}|[A-Z][a-z]{2,8}\.? \d{4}) for (.+?)(?=\. )",
+                 lambda m: f"{m.group(1)} {m.group(2)} was "
+                           f"{'approved by the FDA' if ok else 'issued a Complete Response Letter by the FDA'} on {P}", doc)
     # 6. title / og:title / WebPage name / descriptions (one string, several carriers)
     # Audit 2026-09-07 C4: the " | pdufa.bio" suffix is optional. fix_meta_lengths.py strips it
     # on the same run, so a page decided on a later day than its title was fitted (GILD
@@ -625,8 +644,18 @@ def main():
         # tense change. announcement_wording() rewrites those phrases, idempotently, every run.
         _d = (r.get("_d") or {})
         goal_ok = str(r.get("dp") or "day") == "day" and not _d.get("goal_unsourced")
+        _gw = ""
+        if str(r.get("dp") or "day") == "month" and not _d.get("goal_unsourced"):
+            _gm = re.match(r"^(\d{4})-(\d{2})", str(r.get("dm") or goal))
+            if _gm:
+                _gw = dt.date(int(_gm.group(1)), int(_gm.group(2)), 1).strftime("%B %Y")
+            # say "by" only where the page's own quoted source says "by {Month YYYY}"; a window
+            # we cannot read on the page keeps the older sentence
+            _src = re.search(r"<!--SRC:BEGIN-->(.*?)<!--SRC:END-->", new, re.S)
+            if not (_gw and _src and f"by {_gw}" in _html.unescape(_src.group(1))):
+                _gw = ""
         new = decided_language(new, tk, page_drug, word, dcd, goal, archive_only,
-                               goal_sourced=goal_ok)
+                               goal_sourced=goal_ok, goal_window=_gw)
         if acted != dcd:
             new = new.replace(f"approved by the FDA on {pretty(dcd)}", f"approved by the FDA on {pretty(acted)}")
             # Audit 2026-10-03 (Tier 0 acceptance, 2.3, 3.1): the title, sub line and key fact said
