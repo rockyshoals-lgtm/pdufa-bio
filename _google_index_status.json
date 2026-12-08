@@ -1,7 +1,7 @@
 {
 "/": {
-"checked": "2026-11-29",
-"crawled": "2026-11-26",
+"checked": "2026-12-07",
+"crawled": "2026-12-07",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
@@ -18,13 +18,13 @@
 "verdict": "PASS"
 },
 "/adcomm/CAPR-2026-07-29": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/adcomm/REPL-2026-07-30": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -48,14 +48,14 @@
 "verdict": "NEUTRAL"
 },
 "/calendar/2026/august": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-29",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/calendar/2026/december": {
-"checked": "2026-11-29",
-"crawled": "2026-11-03",
+"checked": "2026-12-07",
+"crawled": "2026-12-01",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
@@ -66,25 +66,25 @@
 "verdict": "NEUTRAL"
 },
 "/calendar/2026/june": {
-"checked": "2026-12-06",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/calendar/2026/november": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-06",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/calendar/2026/october": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-24",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/calendar/2026/september": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-18",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -96,7 +96,7 @@
 "verdict": "PASS"
 },
 "/calendar/2027/april": {
-"checked": "2026-12-06",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -126,7 +126,7 @@
 "verdict": "PASS"
 },
 "/calendar/2027/may": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -150,7 +150,7 @@
 "verdict": "PASS"
 },
 "/condition/cancer": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-24",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -162,43 +162,43 @@
 "verdict": "NEUTRAL"
 },
 "/condition/cns-neurology": {
-"checked": "2026-12-01",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/condition/hematology": {
-"checked": "2026-12-01",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
-},
-"/condition/immunology": {
-"checked": "2026-12-01",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/condition/immunology": {
+"checked": "2026-12-07",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/condition/infectious-disease": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/condition/obesity-metabolic": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/condition/ophthalmology": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/condition/rare-disease": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-20",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -210,7 +210,7 @@
 "verdict": "NEUTRAL"
 },
 "/conference/AACR": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-29",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -258,7 +258,7 @@
 "verdict": "NEUTRAL"
 },
 "/conference/ACC": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-29",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -306,13 +306,13 @@
 "verdict": "NEUTRAL"
 },
 "/conference/ASBMR": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/conference/ASCO": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-29",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -330,7 +330,7 @@
 "verdict": "NEUTRAL"
 },
 "/conference/ASGCT": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -354,7 +354,7 @@
 "verdict": "NEUTRAL"
 },
 "/conference/ATS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -384,7 +384,7 @@
 "verdict": "NEUTRAL"
 },
 "/conference/DDW": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-29",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -420,19 +420,19 @@
 "verdict": "NEUTRAL"
 },
 "/conference/ECTRIMS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/conference/EHA": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-29",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/conference/ENA": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -456,7 +456,7 @@
 "verdict": "NEUTRAL"
 },
 "/conference/ESC": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -504,7 +504,7 @@
 "verdict": "NEUTRAL"
 },
 "/conference/IDWeek": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -528,33 +528,33 @@
 "verdict": "NEUTRAL"
 },
 "/conference/ObesityWeek": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/conference/SABCS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-29",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/conference/SITC": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/conference/SNO": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/conference/WCLC": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/conference/WMS": {
@@ -570,8 +570,8 @@
 "verdict": "NEUTRAL"
 },
 "/conferences": {
-"checked": "2026-11-29",
-"crawled": "2026-11-27",
+"checked": "2026-12-07",
+"crawled": "2026-12-04",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
@@ -1026,7 +1026,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2024/may/14": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -1050,9 +1050,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2024/november/12": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/2024/november/14": {
@@ -1224,9 +1224,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2025/august": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/2025/august/1": {
@@ -1332,13 +1332,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2025/february": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/2025/january": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -1542,7 +1542,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2025/november": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -1584,7 +1584,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2025/october": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -1650,13 +1650,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2025/october/8": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/2025/september": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -1686,7 +1686,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2025/september/8": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -1818,9 +1818,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2026/january": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/2026/january/12": {
@@ -1848,13 +1848,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2026/july": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/2026/july/1": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -1896,7 +1896,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2026/june": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -1974,7 +1974,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2026/march": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -1992,7 +1992,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2026/march/26": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -2010,7 +2010,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2026/may": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -2058,7 +2058,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2026/october": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-25",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -2070,7 +2070,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2026/september": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -2166,13 +2166,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/company/amgen": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/company/amneal-eu": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -2190,9 +2190,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/company/armstrong-pharmaceuticals": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/company/astellas-pharma": {
@@ -2292,7 +2292,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/company/conjupro-biotherapeutics": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -2340,7 +2340,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/company/ferring-pharmaceuticals": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -2388,9 +2388,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/company/hq-specialty-pharma": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/company/hugel": {
@@ -2424,7 +2424,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/company/laboratorios-farmaceuticos-rovi": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5520,7 +5520,7 @@
 "verdict": "PASS"
 },
 "/decisions": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-15",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -5544,13 +5544,13 @@
 "verdict": "NEUTRAL"
 },
 "/decisions/crl": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-22",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/developers": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-22",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -5676,9 +5676,9 @@
 "verdict": "PASS"
 },
 "/drug/177lu-tlx591": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/4d-110": {
@@ -5688,19 +5688,19 @@
 "verdict": "NEUTRAL"
 },
 "/drug/4d-150-4front-1": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/4d-150-4front-2": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/6-thio-2-deoxyguanosine": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5718,7 +5718,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/abcl635": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5766,7 +5766,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/accg-2671": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5832,7 +5832,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/aficamten": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-20",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -5862,19 +5862,19 @@
 "verdict": "NEUTRAL"
 },
 "/drug/ajovy": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/akeega": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/aky-1189": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -5892,9 +5892,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/aleniglipron": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/alisertib": {
@@ -5916,7 +5916,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/aln-2232": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5934,15 +5934,15 @@
 "verdict": "NEUTRAL"
 },
 "/drug/alpha-1-mp": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/alt-803": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/alto-100": {
@@ -5976,7 +5976,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/ameluz": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -5994,9 +5994,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/amt-191": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/amt-260": {
@@ -6018,9 +6018,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/an4035": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/anaphylm": {
@@ -6030,7 +6030,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/anb033": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6048,7 +6048,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/annamycin": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6060,13 +6060,13 @@
 "verdict": "NEUTRAL"
 },
 "/drug/ap01": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/ap02": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6084,21 +6084,21 @@
 "verdict": "NEUTRAL"
 },
 "/drug/apitegromab": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/apl-101": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/aqvesme": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/arct-032": {
@@ -6162,9 +6162,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/arv-393": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/arv-471": {
@@ -6174,9 +6174,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/arv-6723": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/asbmr-2027": {
@@ -6198,7 +6198,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/asundexian": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-17",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -6252,9 +6252,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/auvelity": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/auxora": {
@@ -6264,19 +6264,19 @@
 "verdict": "NEUTRAL"
 },
 "/drug/avance-nerve": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/avexitide": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/avlayah": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -6294,7 +6294,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/avt05": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6306,15 +6306,15 @@
 "verdict": "NEUTRAL"
 },
 "/drug/avutometinib": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/awiqli": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/ax-0422": {
@@ -6354,13 +6354,13 @@
 "verdict": "NEUTRAL"
 },
 "/drug/axs-05-summit": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/axs-12": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6378,7 +6378,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/azetukalner-x-nova2": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6396,21 +6396,21 @@
 "verdict": "NEUTRAL"
 },
 "/drug/balstilimab": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/barzolvolimab": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/baxfendy": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/bbo-10203": {
@@ -6426,13 +6426,13 @@
 "verdict": "NEUTRAL"
 },
 "/drug/bbp-418": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/bbp-418-fortify": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6450,7 +6450,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/bdc-4182": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6468,9 +6468,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/bemnifosbuvir-ruzasvir": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/bempikibart-signal-aa": {
@@ -6480,9 +6480,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/benlysta": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/bepirovirsen": {
@@ -6492,7 +6492,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/beqalzi": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6516,7 +6516,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/bezuclastinib": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-26",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -6528,7 +6528,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/bge-102": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6558,15 +6558,15 @@
 "verdict": "NEUTRAL"
 },
 "/drug/bhv-1530": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/bictegravir": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/biib122": {
@@ -6576,7 +6576,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/bimatoprost-ophthalmic": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6588,19 +6588,19 @@
 "verdict": "NEUTRAL"
 },
 "/drug/bis-001": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/bitopertin": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/blenrep": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6612,21 +6612,21 @@
 "verdict": "NEUTRAL"
 },
 "/drug/blujepa": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/bmf-650": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/bmn-333": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/bmn-440": {
@@ -6666,7 +6666,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/brekiya": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6714,9 +6714,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/briquilimab": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/budoprutug": {
@@ -6768,7 +6768,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/cabometyx": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6798,9 +6798,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/calquence": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/cam2029": {
@@ -6822,13 +6822,13 @@
 "verdict": "NEUTRAL"
 },
 "/drug/can-3110": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/cannabidiol-oral": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6846,7 +6846,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/capvaxive": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -6876,13 +6876,13 @@
 "verdict": "NEUTRAL"
 },
 "/drug/casdozokitug": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/casgevy": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6912,25 +6912,25 @@
 "verdict": "NEUTRAL"
 },
 "/drug/cemdisiran": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-20",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/drug/cemsidomide": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/cenerimod": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/centanafadine": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6966,13 +6966,13 @@
 "verdict": "NEUTRAL"
 },
 "/drug/clemidsogene-lanparvovec": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/cln-049": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6996,15 +6996,15 @@
 "verdict": "NEUTRAL"
 },
 "/drug/cm4620": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/cnty-813": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/columvi": {
@@ -7128,19 +7128,19 @@
 "verdict": "NEUTRAL"
 },
 "/drug/d-plex100": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-26",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/drug/da-1726": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/dabogratinib": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -7152,7 +7152,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/daraxonrasib": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -7164,21 +7164,21 @@
 "verdict": "NEUTRAL"
 },
 "/drug/darovasertib": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/darzalex-faspro": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/datopotamab-deruxtecan": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/datroway": {
@@ -7188,7 +7188,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/dawnzera": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -7206,9 +7206,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/degevma": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/delocamten": {
@@ -7266,7 +7266,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/deucrictibant-ir": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -7398,9 +7398,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/dupixent": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/duravyu": {
@@ -7416,21 +7416,21 @@
 "verdict": "NEUTRAL"
 },
 "/drug/ebglyss": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/ebribafusp-alfa": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/ebvallo": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/edit-401": {
@@ -7440,9 +7440,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/edp-978": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/efgartigimod": {
@@ -7488,13 +7488,13 @@
 "verdict": "NEUTRAL"
 },
 "/drug/ekterly": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/elebsiran": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -7506,21 +7506,21 @@
 "verdict": "NEUTRAL"
 },
 "/drug/eli-002-7p": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/elraglusib": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/elritercept": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/elsunersen": {
@@ -7536,19 +7536,19 @@
 "verdict": "NEUTRAL"
 },
 "/drug/elvn-002": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/emavusertib": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/emblaveo": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -7572,9 +7572,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/emrelis": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/encaleret": {
@@ -7584,9 +7584,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/encaleret-reclaim-hp": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/endo": {
@@ -7596,13 +7596,13 @@
 "verdict": "NEUTRAL"
 },
 "/drug/enflonsia": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/enhertu": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -7638,7 +7638,13 @@
 "verdict": "NEUTRAL"
 },
 "/drug/envudeucitinib-lumus": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/ep-104gi": {
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -7674,13 +7680,13 @@
 "verdict": "NEUTRAL"
 },
 "/drug/epkinly": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/epx-100": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -7692,19 +7698,19 @@
 "verdict": "NEUTRAL"
 },
 "/drug/eras-0015": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/eras-0015-auroras-1": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/eras-0015-combinations": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -7806,7 +7812,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/eyp-1901": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -7992,9 +7998,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/gvoke-vialdx": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/gx-03": {
@@ -8412,9 +8418,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/itvisma": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/iv-choline": {
@@ -8640,7 +8646,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/kyv-101-kysa-1": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -8700,13 +8706,13 @@
 "verdict": "NEUTRAL"
 },
 "/drug/lb1908": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/lb2501": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -8724,7 +8730,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/leqembi": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -9024,7 +9030,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/mitapivat-rise": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -9048,7 +9054,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/mk-8527": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -9270,7 +9276,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/neffy-1": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -9960,9 +9966,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/qtorin-rapamycin": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/r289": {
@@ -10290,7 +10296,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/ryzumvi": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -10356,7 +10362,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/scy-247": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -10380,7 +10386,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/selarsdi": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -10590,7 +10596,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/sotagliflozin-sonata-hcm": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -10620,9 +10626,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/spy001": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/spy072": {
@@ -10692,9 +10698,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/sublocade": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/surabgene-lomparvovec": {
@@ -10860,7 +10866,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/th103": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -11166,7 +11172,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/uzedy": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -11208,9 +11214,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/vax-31": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/vax-a1": {
@@ -11412,9 +11418,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/vyvgart-hytrulo": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/wakix": {
@@ -11610,7 +11616,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/zanzalintinib": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -11694,7 +11700,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/ziihera": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -11778,9 +11784,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/zoryve": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/zovegalisib-reinspire": {
@@ -12705,6 +12711,12 @@
 "checked": "2026-12-05",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/earnings/EPRX": {
+"checked": "2026-12-07",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/earnings/EQ": {
@@ -14328,7 +14340,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-application/nda-215960": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14358,7 +14370,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-application/nda-219908": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14388,7 +14400,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-application/nda-220605": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14400,15 +14412,15 @@
 "verdict": "NEUTRAL"
 },
 "/fda-application/nda-220848": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-application/nda-221198": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-application/nda-221276": {
@@ -14436,19 +14448,19 @@
 "verdict": "PASS"
 },
 "/fda-approvals": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2025/april": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2025/august": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14460,39 +14472,39 @@
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2025/february": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2025/january": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2025/july": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2025/june": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2025/march": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2025/may": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2025/november": {
@@ -14502,7 +14514,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2025/october": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14514,13 +14526,13 @@
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2026/april": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2026/august": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14538,13 +14550,13 @@
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2026/january": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2026/july": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14556,15 +14568,15 @@
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2026/march": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2026/may": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2026/november": {
@@ -14604,43 +14616,43 @@
 "verdict": "PASS"
 },
 "/fda-decision/ABBV-2025-02-07": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ABBV-2025-04-29": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ABBV-2025-05-14": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "URL is unknown to Google",
-"verdict": "NEUTRAL"
-},
-"/fda-decision/ABBV-2025-06-11": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/fda-decision/ABBV-2025-06-11": {
+"checked": "2026-12-07",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/fda-decision/ABBV-2025-10-13": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ABBV-2025-11-18": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ABBV-2026-02-20": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14652,9 +14664,9 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ABBV-2026-05-27": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ABBV-2026-06-16": {
@@ -14664,13 +14676,13 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ABBV-2026-06-26": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ABBV-2026-09-28": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14682,21 +14694,21 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ABEO-2025-04-29": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ACAD-2025-12-12": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ACHV-2026-06-22": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ADMA-2026-05-04": {
@@ -14706,9 +14718,9 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AGIO-2025-12-23": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ALC-2025-05-28": {
@@ -14718,7 +14730,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ALDX-2025-04-03": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14730,21 +14742,21 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ALNY-2025-03-20": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ALNY-2025-03-28": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ALPMY-2025-02-13": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ALPMY-2025-11-21": {
@@ -14772,25 +14784,25 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AMGN-2025-01-17": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AMGN-2025-04-03": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AMGN-2025-10-17": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AMGN-2025-11-19": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14808,7 +14820,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AMPH-2025-08-11": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14832,7 +14844,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AMRX-2025-01-23": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14844,7 +14856,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AMRX-2025-05-15": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14856,13 +14868,13 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AMRX-2025-09-04": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AMRX-2025-09-11": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -14874,7 +14886,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AMRX-2025-11-13": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -14898,57 +14910,57 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ANIP-2025-01-02": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
-},
-"/fda-decision/ANIP-2025-03-14": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
-"/fda-decision/ANIP-2026-04-08": {
-"checked": "2026-11-29",
+"/fda-decision/ANIP-2025-03-14": {
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/fda-decision/ANIP-2026-04-08": {
+"checked": "2026-12-07",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/fda-decision/APLS-2025-07-28": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ARGX-2025-04-10": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ARGX-2026-05-08": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ARQT-2025-05-22": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ARQT-2025-10-06": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ARQT-2026-06-29": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ARVN-2026-05-01": {
@@ -14982,7 +14994,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ATRA-2025-01-16": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-27",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -14994,19 +15006,19 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AXSM-2025-01-30": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AXSM-2026-04-30": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AZN-2025-01-17": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15018,15 +15030,15 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AZN-2025-03-31": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AZN-2025-06-23": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AZN-2025-10-17": {
@@ -15048,7 +15060,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AZN-2025-12-15": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15060,9 +15072,9 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AZN-2026-02-20": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AZN-2026-04-27": {
@@ -15108,13 +15120,13 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AZN-2026-09-04": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AZN-2026-10-21": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15132,7 +15144,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/BAYRY-2025-10-24": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15150,19 +15162,19 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/BAYRY-2026-09-09": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/BAYRY-2026-09-16": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/BAYRY-2026-11-09": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-17",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -15180,9 +15192,9 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/BFRI-2026-09-09": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/BHVN-2025-11-04": {
@@ -15198,7 +15210,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/BIIB-2025-08-29": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15210,13 +15222,13 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/BIIB-2026-03-30": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/BIIB-2026-07-13": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15246,13 +15258,13 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/BMY-2026-03-06": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/BMY-2026-03-20": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15264,21 +15276,21 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/BMY-2026-09-30": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/BNTX-2025-08-27": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/CAPR-2025-07-11": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/CAPR-2026-11-20": {
@@ -15294,7 +15306,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/CING-2026-06-02": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -15306,13 +15318,13 @@
 "verdict": "PASS"
 },
 "/fda-decision/CORT-2026-03-25": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/CRNX-2025-09-25": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15336,19 +15348,19 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/CYTK-2026-11-16": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-20",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/fda-decision/DNLI-2026-03-25": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/DSNKY-2025-01-27": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15378,25 +15390,25 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ENTA-2025-06-11": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ETON-2025-05-29": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ETON-2026-02-25": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/EXEL-2025-03-26": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15420,7 +15432,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/GILD-2026-05-26": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15438,15 +15450,15 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/GKOS-2025-10-20": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/GKOS-2026-01-28": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/GMAB-2025-11-18": {
@@ -15468,15 +15480,15 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/GSK-2025-03-25": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/GSK-2025-05-22": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/GSK-2025-06-24": {
@@ -15510,9 +15522,9 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/GSK-2026-03-13": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/GSK-2026-03-19": {
@@ -15522,13 +15534,13 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/GSK-2026-06-17": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/GSK-2026-10-19": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15564,7 +15576,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/IBRX-2026-10-14": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15582,15 +15594,15 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/INCY-2025-06-18": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/INCY-2025-09-19": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/INCY-2026-03-06": {
@@ -15600,7 +15612,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/INCY-2026-05-01": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15684,7 +15696,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/JAZZ-2025-08-06": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15816,9 +15828,9 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/LENZ-2025-07-31": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/LGND-2025-08-27": {
@@ -15888,7 +15900,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/LLY-2026-09-25": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -15990,7 +16002,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/MRK-2025-09-19": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -16098,7 +16110,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/NUVL-2026-07-22": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -16128,7 +16140,7 @@
 "verdict": "PASS"
 },
 "/fda-decision/NVO-2025-01-28": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -16362,7 +16374,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/PHRRF-2025-08-11": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -16506,7 +16518,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/REGN-2026-11-18": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-20",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -16578,7 +16590,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/RHHBY-2025-12-22": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -16602,13 +16614,13 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/RHHBY-2026-10-15": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/RHHBY-2026-11-13": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-17",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -16626,9 +16638,9 @@
 "verdict": "PASS"
 },
 "/fda-decision/ROIV-2026-08-27": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/RVMD-2026-08-26": {
@@ -16680,13 +16692,13 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/SNY-2025-06-20": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/SNY-2025-08-29": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -16734,9 +16746,9 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/SRRK-2025-09-23": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/SRRK-2026-09-11": {
@@ -16758,7 +16770,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/TAK-2025-06-30": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -16818,7 +16830,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/TEVA-2026-11-16": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-20",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -16842,9 +16854,9 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/TLX-2026-09-14": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/TNXP-2025-08-15": {
@@ -16908,7 +16920,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/VRDN-2026-06-26": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -16926,9 +16938,9 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/VSTM-2025-05-08": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/VTRS-2026-07-29": {
@@ -16968,7 +16980,7 @@
 "verdict": "PASS"
 },
 "/fda-this-month": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-20",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -17064,19 +17076,19 @@
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/2027": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/2028": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/2029": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17088,7 +17100,7 @@
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/2031": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -17106,9 +17118,9 @@
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/cardiovascular": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/company/abbvie": {
@@ -17124,7 +17136,7 @@
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/company/astrazeneca-ab": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17136,9 +17148,9 @@
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/company/bayer-healthcare-pharmaceuticals": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/company/boehringer-ingelheim-pharmaceuticals": {
@@ -17148,7 +17160,7 @@
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/company/cubist-pharmaceuticals": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17160,25 +17172,25 @@
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/company/haleon-us-holdings": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/company/harrow-eye": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/company/merck-sharp-and-dohme": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/company/novartis-pharmaceuticals": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17190,9 +17202,9 @@
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/company/pfizer": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/company/salix-pharmaceuticals": {
@@ -17208,7 +17220,7 @@
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/company/teva-branded-pharmaceutical-products-r-and-d": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17226,15 +17238,15 @@
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/diabetes": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/exclusivity": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/eye-ear": {
@@ -17244,7 +17256,7 @@
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/genitourinary-hormones": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17262,13 +17274,13 @@
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/musculoskeletal": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/neurology-psychiatry": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17286,15 +17298,15 @@
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/respiratory": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/patent-cliff/various": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa-date-changes": {
@@ -17304,7 +17316,7 @@
 "verdict": "PASS"
 },
 "/pdufa/ABBV": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17316,7 +17328,7 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/ABBV-tavapadon": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17328,9 +17340,9 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/AGIO": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/AGIO-mitapivat": {
@@ -17340,7 +17352,7 @@
 "verdict": "PASS"
 },
 "/pdufa/APMD-ad109": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17352,15 +17364,15 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/AQST-anaphylm": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/ARQT": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/ARQT-zoryve": {
@@ -17370,9 +17382,9 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/AXSM": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/AXSM-axs-12": {
@@ -17388,9 +17400,9 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/AZN-camizestrant": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/AZN-enhertu": {
@@ -17400,21 +17412,21 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/AZN-gefurulimab": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/AZN-ultomiris": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/BAYRY": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/BAYRY-hyrnuo": {
@@ -17430,7 +17442,7 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/BAYRY-sevabertinib": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17442,7 +17454,7 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/BBIO-bbp-418": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-15",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -17460,15 +17472,15 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/BFRI": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/BIIB": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/BLTE-tinlarebant": {
@@ -17490,9 +17502,9 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/BMRN-voxzogo-hypochondroplasia": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/BMY": {
@@ -17502,9 +17514,9 @@
 "verdict": "PASS"
 },
 "/pdufa/BMY-mezigdomide": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/BMY-reblozyl-mf": {
@@ -17526,19 +17538,19 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/CAPR": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-08-03",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/pdufa/CAPR-deramiocel": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-12",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/pdufa/CGEM-zipalertinib": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17580,13 +17592,13 @@
 "verdict": "PASS"
 },
 "/pdufa/CYTK": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/CYTK-aficamten": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-11",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -17598,7 +17610,7 @@
 "verdict": "PASS"
 },
 "/pdufa/ETON": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17616,9 +17628,9 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/EXEL-zanzalintinib": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/GILD": {
@@ -17634,13 +17646,13 @@
 "verdict": "PASS"
 },
 "/pdufa/GILD-bictegravir-and-lenacapavi": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/GILD-trodelvy": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17682,7 +17694,7 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/HRMY-pitolisant-gr": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17700,27 +17712,27 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/IMNM-varegacestat": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/INBX-ozekibart": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/INCY-zilurgisertib": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/INO-ino-3107-dna": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/INSM": {
@@ -17736,25 +17748,25 @@
 "verdict": "PASS"
 },
 "/pdufa/IONS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/IONS-zilganersen": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/IRD-phentolamine-ophthalmic": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/JAZZ": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17784,7 +17796,7 @@
 "verdict": "PASS"
 },
 "/pdufa/LNTH-florquinitau": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17814,9 +17826,9 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/MRK-enflonsia": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/MRK-idvynso": {
@@ -17844,7 +17856,7 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/MRK-trodelvy": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17868,9 +17880,9 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/NTLA-lonvo-z": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/NUVB": {
@@ -17880,33 +17892,33 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/NUVB-ibtrozi": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/NUVL": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/NUVL-zidesamtinib": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/NVCR": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/NVCR-ttfields-therapy": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/NVO": {
@@ -17916,15 +17928,15 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/NVO-am833": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/NVO-mim8": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/NVS": {
@@ -17940,40 +17952,40 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/OTLK": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/PFE": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/PFE-brepocitinib": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/PFE-keytruda": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/PFE-tukysa-trastuzumab-and": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/PHAR": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-07-29",
-"state": "Submitted and indexed",
-"verdict": "PASS"
+"state": "Crawled - currently not indexed",
+"verdict": "NEUTRAL"
 },
 "/pdufa/PHAR-joenja": {
 "checked": "2026-12-02",
@@ -18030,9 +18042,9 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/RARE": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/RARE-dtx401-aav-gene": {
@@ -18042,9 +18054,9 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/RARE-ux111": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/REGN": {
@@ -18066,9 +18078,9 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/RHHBY": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/RHHBY-enspryng": {
@@ -18084,15 +18096,15 @@
 "verdict": "PASS"
 },
 "/pdufa/RHHBY-gazyva": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-27",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/pdufa/RHHBY-gazyva-pmn": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/RHHBY-giredestrant": {
@@ -18108,9 +18120,9 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/RHHBY-lunsumio-polivy": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/RHHBY-tecentriq": {
@@ -18120,13 +18132,13 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/ROIV": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/RPRX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18138,7 +18150,7 @@
 "verdict": "PASS"
 },
 "/pdufa/SRRK": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18180,7 +18192,7 @@
 "verdict": "PASS"
 },
 "/pdufa/TLX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18198,13 +18210,13 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/URGN": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/URGN-ugn-103": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18222,7 +18234,7 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/VRTX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18240,9 +18252,9 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/VSTM-avmapki-fakzynja-blister-pack": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/VTRS": {
@@ -18252,7 +18264,7 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/VTRS-mr-100a-01": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -18270,19 +18282,19 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/ZYME": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pricing": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-11",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/pricing/credits": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18462,7 +18474,7 @@
 "verdict": "PASS"
 },
 "/research/readout-reaction": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-07-31",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -18486,8 +18498,8 @@
 "verdict": "PASS"
 },
 "/screener": {
-"checked": "2026-11-29",
-"crawled": "2026-11-20",
+"checked": "2026-12-07",
+"crawled": "2026-11-30",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
@@ -18504,19 +18516,19 @@
 "verdict": "NEUTRAL"
 },
 "/sources": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-11-24",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/ticker/AAPG": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/AARD": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18534,7 +18546,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/ABEO": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18564,9 +18576,9 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/ACHV": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/ACIU": {
@@ -18582,13 +18594,13 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/ACTU": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/ADAG": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -18606,7 +18618,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/AGEN": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18618,13 +18630,13 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/AGMB": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/AIM": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -18648,9 +18660,9 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/ALDX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/ALGS": {
@@ -18666,19 +18678,19 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/ALMS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/ALNY": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/ALPMY": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18690,15 +18702,15 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/ALVO": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/ALXO": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/ALZN": {
@@ -18708,7 +18720,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/AMGN": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-11",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -18732,7 +18744,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/ANAB": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18750,9 +18762,9 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/ANNX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/ANRO": {
@@ -18774,7 +18786,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/APLM": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18786,7 +18798,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/APMD": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18804,31 +18816,31 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/ARDX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/ARGX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/ARQT": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/ARVN": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/ARWR": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18846,13 +18858,13 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/ATOS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/ATRA": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18870,57 +18882,57 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/AUTL": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/AVBP": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/AVIR": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/AVLN": {
-"checked": "2026-11-29",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
-},
-"/ticker/AXGN": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
-"/ticker/AXSM": {
-"checked": "2026-11-29",
+"/ticker/AXGN": {
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/ticker/AXSM": {
+"checked": "2026-12-07",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/ticker/AZN": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-29",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/ticker/BAYRY": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/BBIO": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/BBOT": {
@@ -18942,7 +18954,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/BCRX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18978,21 +18990,21 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/BIIB": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/BIOA": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/BIVI": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/BLSM": {
@@ -19002,9 +19014,9 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/BLTE": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/BMEA": {
@@ -19020,7 +19032,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/BMY": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-12",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -19050,7 +19062,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/BYSI": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19062,15 +19074,15 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/CADL": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/CALC": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/CAMRF": {
@@ -19080,13 +19092,13 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/CANF": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/CAPR": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19098,7 +19110,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/CCCC": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19110,7 +19122,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/CERS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19128,21 +19140,21 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/CGON": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/CGTX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/CHRS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/CING": {
@@ -19152,13 +19164,13 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/CLDX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/CLLS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19176,7 +19188,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/CMPX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19200,13 +19212,13 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/COGT": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/CORT": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19230,13 +19242,13 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/CRDF": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/CRIS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19284,7 +19296,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/CYTK": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -19296,7 +19308,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/DNLI": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19356,21 +19368,21 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/ELTX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/ELVN": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/ENTA": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/EPRX": {
@@ -19386,15 +19398,15 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/ERAS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/ETON": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/EVMN": {
@@ -19416,19 +19428,19 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/FBIO": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/FDMT": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/FTH": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19446,7 +19458,7 @@
 "verdict": "PASS"
 },
 "/ticker/GKOS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19458,25 +19470,25 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/GMAB": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/GPCR": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/GRCE": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/GRFS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19494,7 +19506,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/HALO": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19506,7 +19518,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/HELP": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19518,7 +19530,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/HOWL": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19530,7 +19542,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/HUMA": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19560,7 +19572,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/IMA": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19596,19 +19608,19 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/IMUX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/IMVT": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/INBX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19632,7 +19644,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/INSM": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -19656,27 +19668,27 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/IOVA": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/IPHA": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/IPSC": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/IPSEY": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/IRD": {
@@ -19692,21 +19704,21 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/IRON": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/IRWD": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/IVA": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/IVVD": {
@@ -19716,21 +19728,21 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/IXHL": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/JANX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/JAZZ": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/JBIO": {
@@ -19746,9 +19758,9 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/JSPR": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/KALV": {
@@ -19770,19 +19782,19 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/KLRS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/KOD": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/KPTI": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19800,7 +19812,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/KRYS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19812,7 +19824,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/KYMR": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19824,7 +19836,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/KYTX": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19848,9 +19860,9 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/LENZ": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/ticker/LGND": {
@@ -19860,7 +19872,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/LLY": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-10",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -19998,7 +20010,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/MLYS": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -20028,7 +20040,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/MRK": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-11",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -20040,7 +20052,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/MRNA": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-10",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -20586,9 +20598,9 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/SLN": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/SLNO": {
@@ -20646,7 +20658,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/SRPT": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-10",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -20892,7 +20904,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/VNDA": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -21000,7 +21012,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/ZBIO": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -21036,13 +21048,13 @@
 "verdict": "PASS"
 },
 "/vktx": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-10",
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
 "/why-no-approval-probability": {
-"checked": "2026-11-29",
+"checked": "2026-12-07",
 "crawled": "2026-10-12",
 "state": "Submitted and indexed",
 "verdict": "PASS"
