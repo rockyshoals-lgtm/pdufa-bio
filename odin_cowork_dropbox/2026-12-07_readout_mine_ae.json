@@ -1,0 +1,30 @@
+{
+ "_comment": "Round ae, Dec 7 2026 evening (ET): ALX Oncology ALX2004 Phase 1 initial data day printed Dec 8 (tighten). Primary source only.",
+ "rows": [
+  {
+   "rid": "ae-01",
+   "status": "tighten",
+   "existing_row_id": "readout_alxo_2026-12-31",
+   "supersedes_id": null,
+   "nct_id": "NCT07085091",
+   "ticker": "ALXO",
+   "company": "ALX Oncology Holdings Inc.",
+   "drug": "ALX2004 (EGFR-targeted antibody-drug conjugate)",
+   "indication": "EGFR-expressing solid tumors",
+   "trial": "ALX2004 Phase 1 dose-escalation",
+   "readout": "Initial safety and early efficacy data (KOL webinar)",
+   "timing_stated": "Tuesday, December 8, 2026, 8:00 a.m. ET",
+   "precision": "day",
+   "window_start": "2026-12-08",
+   "window_end": "2026-12-08",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416840/0/en/alx-oncology-to-host-kol-webinar-highlighting-initial-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors-on-december-8-2026.html",
+   "source_type": "press release",
+   "source_date": "2026-12-07",
+   "quote": "ALX Oncology to Host KOL Webinar Highlighting Initial Data from Phase 1 Dose-Escalation Study of ALX2004 in EGFR-Expressing Solid Tumors on December 8, 2026",
+   "date_quote": "Tuesday, December 8, 2026, 8:00 a.m. ET",
+   "notes": "GlobeNewswire timestamp December 07, 2026 16:05 ET (21:05Z). Release: 'Management will review initial safety and early efficacy data from the Phase 1 dose-escalation study of ALX2004'. NCT07085091 printed in the About section. Existing row (month, Dec 2026, from the Nov 16 Q3 release) is this same dataset with no day. FMP tagged the item ALX; the release names Nasdaq: ALXO.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Opened ALX Oncology's Dec. 7, 2026 GlobeNewswire release (WebFetch, read in full): headline names initial data from the ALX2004 Phase 1 dose-escalation study on December 8, 2026; body prints 'Date & Time: Tuesday, December 8, 2026, 8:00 a.m. ET' and says management will review initial safety and early efficacy data; NCT07085091 printed. Matches readout_alxo_2026-12-31."
+  }
+ ]
+}
