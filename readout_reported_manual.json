@@ -1355,6 +1355,17 @@
    "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417048/0/en/arcutis-announces-positive-results-from-proof-of-concept-study-of-zoryve-roflumilast-foam-0-3-in-vitiligo-and-decision-to-advance-into-registrational-program.html",
    "guided_window": "2026-Q4",
    "note": "readout mine 2026-12-08, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_jspr_2026-12-31-briquilima",
+   "t": "JSPR",
+   "drug": "Briquilimab",
+   "reported_date": "2026-12-08",
+   "outcome": "reported",
+   "summary": "Jasper Therapeutics, Inc. reported this readout on 2026-12-08: “positive preliminary topline results from its study evaluating briquilimab as a non-chemotherapeutic conditioning agent” (SEC filing (Form 8-K)).",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea0314736-8k_jasper.htm",
+   "guided_window": "2026-Q4",
+   "note": "readout mine 2026-12-08, red-teamed against the company's release"
   }
  ]
 }
