@@ -26,7 +26,10 @@ export default async function handler(req,res){
    which mixed a UTC-midnight date against a wall-clock "now" — so the value flipped by one
    depending on the hour the API was hit. Normalise BOTH sides to UTC midnight; the difference is
    then an exact multiple of a day and cannot drift. Partial dates ("2026-11") pad to the 1st. */
-const T0=Date.UTC(today.getUTCFullYear(),today.getUTCMonth(),today.getUTCDate());
+/* 2026-12-09 (Gemini audit red team): "today" is the EASTERN day (RULE 1), the day the site's "Updated" stamp and the
+   page countdowns use. UTC midnight is 7 or 8 PM in New York, so t_minus ran one day short every evening. */
+let T0;try{const e=today.toLocaleDateString('en-CA',{timeZone:'America/New_York'}).split('-');T0=Date.UTC(+e[0],+e[1]-1,+e[2]);}catch(x){}
+if(T0==null||isNaN(T0))T0=Date.UTC(today.getUTCFullYear(),today.getUTCMonth(),today.getUTCDate());
 const tmin=s=>{const p=String(s||'').split('-');if(!p[0])return null;const v=Date.UTC(+p[0],+(p[1]||1)-1,+(p[2]||1));return isNaN(v)?null:Math.round((v-T0)/864e5);};
 const cats=SLATE.catalysts.map(({loa,pop,...c})=>({...c,t_minus:tmin(c.date)}));
   const fmp=FK?await fmpQuotes(cats.map(c=>c.ticker),FK):{};

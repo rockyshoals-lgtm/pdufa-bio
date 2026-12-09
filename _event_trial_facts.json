@@ -34,5 +34,24 @@
   "source_label": "Cogent Biosciences 8-K, August 10, 2026",
   "source_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm",
   "checked": "2026-10-10"
+ },
+ "pdufa_vnda_2026-12-12": {
+  "description": "Quimilza (imsidolimab, formerly ANB019) BLA for generalized pustular psoriasis: FDA goal date December 12, 2026, per Vanda. Licensed from AnaptysBio.",
+  "sentence": "Quimilza is the name Vanda uses for imsidolimab, the BLA under FDA review for generalized pustular psoriasis with a December 12, 2026 PDUFA target action date. Vanda holds an exclusive global license to imsidolimab from AnaptysBio (ANAB), announced February 3, 2025. AnaptysBio previously called it ANB019.",
+  "sources": [
+   {
+    "label": "Vanda 8-K, August 5, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026053308/vnda8-k852026exhibit991.htm"
+   },
+   {
+    "label": "Vanda and AnaptysBio release, February 3, 2025",
+    "url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-and-anaptys-announce-exclusive-global-license-agreement-for-vanda-to-develop-and-commercialize-imsidolimab-an-il-36r-antagonist-302366027.html"
+   },
+   {
+    "label": "AnaptysBio release, October 13, 2020",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370053/000137005320000053/gallopgpppressrelease1.htm"
+   }
+  ],
+  "checked": "2026-12-09"
  }
 }

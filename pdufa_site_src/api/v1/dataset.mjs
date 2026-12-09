@@ -10940,7 +10940,17 @@ export default [
    "app_type_quote": "The Biologics License Application (BLA) for Quimilza TM in Generalized Pustular Psoriasis (GPP) is under review by the FDA",
    "filed_indication": "Generalized pustular psoriasis (GPP)",
    "indication_quote": "The Biologics License Application (BLA) for Quimilza TM in Generalized Pustular Psoriasis (GPP) is under review by the FDA",
-   "verified_at": "2026-12-06"
+   "verified_at": "2026-12-06",
+   "brand": "Quimilza",
+   "inn": "imsidolimab",
+   "code": "ANB019",
+   "brand_quote": "Quimilza TM (imsidolimab) BLA for GPP under review by the FDA",
+   "code_quote": "Imsidolimab, previously known as ANB019",
+   "code_source_url": "https://www.sec.gov/Archives/edgar/data/1370053/000137005320000053/gallopgpppressrelease1.htm",
+   "licensor": "AnaptysBio (ANAB)",
+   "licensor_quote": "Vanda will receive an exclusive global license to develop, manufacture and commercialize imsidolimab",
+   "licensor_source_url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-and-anaptys-announce-exclusive-global-license-agreement-for-vanda-to-develop-and-commercialize-imsidolimab-an-il-36r-antagonist-302366027.html",
+   "title_indication": "Generalized Pustular Psoriasis"
   }
  },
  {
@@ -11780,7 +11790,7 @@ export default [
    "sponsor_caveat_url": "https://www.globenewswire.com/news-release/2026/12/07/3416860/0/en/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients.html",
    "sponsor_caveat_date": "2026-12-07",
    "sponsor_caveat_checked": "2026-12-08",
-   "sponsor_caveat_cal": "Cogent expects this PDUFA date to be extended (release 2026-12-07)"
+   "sponsor_caveat_cal": "FDA will require a REMS with ETASU; Cogent expects this PDUFA date to be extended (release 2026-12-07)"
   }
  },
  {
