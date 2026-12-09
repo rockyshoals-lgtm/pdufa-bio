@@ -35885,9 +35885,9 @@ export default [
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/10/28/3390087/33039/en/proqr-to-present-clinical-and-preclinical-progress-from-ax-0810-and-ax-0811-at-upcoming-conferences.html",
-  "ua": "2026-12-02T07:10:20Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/09/3418769/33039/en/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease.html",
+  "ua": "2026-12-09T23:11:54Z",
   "_d": {
    "nct_id": null,
    "indication": "Cholestatic disease",
@@ -35913,9 +35913,16 @@ export default [
      "date": "2026-12-09",
      "changed": "2026-12-02",
      "why": "Re-sourced to the company's newest statement (press release 2026-10-28): “December 9, 2026, 2:30-3:00pm PT (La Jolla, California)”. Was 2026-12-31 (month)."
+    },
+    {
+     "date": "2026-12-09",
+     "changed": "2026-12-09",
+     "why": "The company's release of 2026-12-09 reports this readout; a reported row carries the day it was reported. Was 2026-12-09 (day)."
     }
    ],
-   "date_quote": "December 9, 2026, 2:30-3:00pm PT"
+   "date_quote": "December 9, 2026, 2:30-3:00pm PT",
+   "review": "ProQR Therapeutics N.V. reported this readout on 2026-12-09: “ProQR Announces Positive Full Phase 1 Results for AX-0810 and Additional Preclinical Proof of Concept for AX-0811 in Cholestatic Disease” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418769/33039/en/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease.html"
   }
  },
  {
@@ -36917,15 +36924,15 @@ export default [
   "id": "readout_acrv_2026-12-31",
   "t": "ACRV",
   "company": "Acrivon Therapeutics, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-09",
+  "dp": "day",
   "name": "ACR-368 (prexasertib) Phase 2b registrational-intent study, prespecified interim analysis",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1781174/000119312526463444/acrv-ex99_1.htm",
-  "ua": "2026-11-26T23:19:37Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/09/3418748/0/en/acr-368-interim-analysis-of-phase-2-without-patient-selection-did-not-meet-clinical-bar-company-refocusing-resources-towards-wholly-owned-clinical-programs.html",
+  "ua": "2026-12-09T23:11:54Z",
   "_d": {
    "nct_id": null,
    "indication": "serous endometrial cancer (all-comer arms)",
@@ -36946,11 +36953,17 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (8-K 2026-11-16)"
+    },
+    {
+     "date": "2026-12-09",
+     "changed": "2026-12-09",
+     "why": "The company's release of 2026-12-09 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (quarter)."
     }
    ],
-   "ta_basis": "Sponsor SEC filing: indication stated as serous endometrial cancer (all-comer arms)"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Sponsor SEC filing: indication stated as serous endometrial cancer (all-comer arms)",
+   "review": "Acrivon Therapeutics, Inc. reported this readout on 2026-12-09: “ACR-368 Interim Analysis of Phase 2 Without Patient Selection Did Not Meet Clinical Bar; Company Refocusing Resources Towards Wholly Owned Clinical Programs” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418748/0/en/acr-368-interim-analysis-of-phase-2-without-patient-selection-did-not-meet-clinical-bar-company-refocusing-resources-towards-wholly-owned-clinical-programs.html"
+  }
  },
  {
   "id": "readout_blsm_2027-06-30",
