@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-3df9a992b2d077f1525e@pdufa.bio
-DTSTAMP:20261209T185737Z
+DTSTAMP:20261209T215548Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:MRK PDUFA: ENFLONSIA (clesrovimab) - second RSV season (SMART)
@@ -17,7 +17,7 @@ DESCRIPTION:ENFLONSIA (clesrovimab) - second RSV season (SMART)\, Merck & C
  119825/tm2628203d1_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-
  enflonsia\nAll-day\, on the US Eastern date. Facts only\, not investment a
  dvice.
-LAST-MODIFIED:20261209T185737Z
+LAST-MODIFIED:20261209T215548Z
 URL:https://www.pdufa.bio/pdufa/MRK-enflonsia
 TRANSP:TRANSPARENT
 END:VEVENT

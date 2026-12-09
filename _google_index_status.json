@@ -11381,6 +11381,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/vtp-1000": {
+"checked": "2026-12-09",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/vx-670": {
 "checked": "2026-12-03",
 "crawled": null,
@@ -19207,6 +19213,12 @@
 },
 "/ticker/CLRB": {
 "checked": "2026-12-07",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
+"/ticker/CLYD": {
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-f35f3adcdf44184f79d5@pdufa.bio
-DTSTAMP:20261209T185737Z
+DTSTAMP:20261209T215548Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:VTRS PDUFA: MR-107A-02 (fast-acting meloxicam)
@@ -15,7 +15,7 @@ DESCRIPTION:MR-107A-02 (fast-acting meloxicam)\, Viatris Inc. (VTRS).\nFDA
  ww.sec.gov/Archives/edgar/data/1792044/000179204426000037/exhibit991-2q26e
  arningsrel.htm\npdufa.bio: https://www.pdufa.bio/pdufa/VTRS-mr-107a-02\nAl
  l-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261209T185737Z
+LAST-MODIFIED:20261209T215548Z
 URL:https://www.pdufa.bio/pdufa/VTRS-mr-107a-02
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-a9c58e8ec2fdaa99ae51@pdufa.bio
-DTSTAMP:20261209T185737Z
+DTSTAMP:20261209T215548Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:URGN PDUFA: UGN-103 (mitomycin) - low-grade intermediate-risk NMIBC
@@ -16,7 +16,7 @@ DESCRIPTION:UGN-103 (mitomycin) - low-grade intermediate-risk NMIBC\, UroGe
  ec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm\npduf
  a.bio: https://www.pdufa.bio/pdufa/URGN-ugn-103\nAll-day\, on the US Easte
  rn date. Facts only\, not investment advice.
-LAST-MODIFIED:20261209T185737Z
+LAST-MODIFIED:20261209T215548Z
 URL:https://www.pdufa.bio/pdufa/URGN-ugn-103
 TRANSP:TRANSPARENT
 END:VEVENT

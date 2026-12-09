@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-693032d685409edcb575@pdufa.bio
-DTSTAMP:20261209T185737Z
+DTSTAMP:20261209T215548Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:BMRN PDUFA: VOXZOGO (vosoritide) - full approval\, children with ac
@@ -17,7 +17,7 @@ DESCRIPTION:VOXZOGO (vosoritide) - full approval\, children with achondropl
  rchives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.
  htm\npdufa.bio: https://www.pdufa.bio/pdufa/BMRN-voxzogo-achondroplasia\nA
  ll-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261209T185737Z
+LAST-MODIFIED:20261209T215548Z
 URL:https://www.pdufa.bio/pdufa/BMRN-voxzogo-achondroplasia
 TRANSP:TRANSPARENT
 END:VEVENT

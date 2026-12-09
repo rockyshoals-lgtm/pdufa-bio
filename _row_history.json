@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 670,
-"last_sha": "ec3e4a63ddaaaf9dd220bb1ae862e55093dd2fe1",
-"last_ts": "2026-12-09 13:56 ET",
+"versions": 673,
+"last_sha": "fb2607cf9cea0c69b05791f05b050b37687fe150",
+"last_ts": "2026-12-09 16:35 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -42726,6 +42726,18 @@
 "name": "IMVT-1402 (imeroprubart), Potentially registrational trials in GD and MG Topline data",
 "st_was": "Guided",
 "st_now": "Guided"
+},
+{
+"sha": "56c28972cb1ea0aa3c4328cbf14449f4494b1f94",
+"ts": "2026-12-09 15:59 ET",
+"id": "readout_clyd_2026-12-09",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "CLYD",
+"name": "VTP-1000 Phase 1 AVALON results",
+"st_was": "",
+"st_now": "Reported"
 }
 ]
 }
