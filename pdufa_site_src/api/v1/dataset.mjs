@@ -49695,5 +49695,41 @@ export default [
    "review": "Anixa Biosciences, Inc. reported this readout on 2026-12-08: “Anixa Biosciences Announces Positive Data from Completed Breast Cancer Vaccine Phase 1 Trial at 2026 San Antonio Breast Cancer Symposium” (press release).",
    "reported_source_url": "https://www.prnewswire.com/news-releases/anixa-biosciences-announces-positive-data-from-completed-breast-cancer-vaccine-phase-1-trial-at-2026-san-antonio-breast-cancer-symposium-302960928.html"
   }
+ },
+ {
+  "id": "readout_clyd_2026-12-09",
+  "t": "CLYD",
+  "company": "Clywedog Therapeutics Holdings, Inc.",
+  "d": "2026-12-09",
+  "dp": "day",
+  "name": "VTP-1000 Phase 1 AVALON results",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/09/3418168/0/en/clywedog-reports-symptom-benefit-following-gluten-challenge-in-a-phase-1-study-of-vtp-1000-in-celiac-disease-patients.html",
+  "ua": "2026-12-09T20:55:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Celiac disease",
+   "market_cap_usd": null,
+   "program": "VTP-1000",
+   "trial": "AVALON Phase 1",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418168/0/en/clywedog-reports-symptom-benefit-following-gluten-challenge-in-a-phase-1-study-of-vtp-1000-in-celiac-disease-patients.html",
+   "readout_described": "Phase 1 results",
+   "reported_quote": "today announced positive results from the Phase 1 AVALON clinical trial of VTP-1000 for the treatment of celiac disease",
+   "date_quote": "Dec. 09, 2026",
+   "red_team": "2026-12-09: release re-opened by an independent red-team pass; headline, result quote and date checked. Read the release in the browser 2026-12-09 ~20:58 UTC: headline, dateline, NASDAQ: CLYD, NCT06310291 and the quoted fragment verbatim.",
+   "date_history": [
+    {
+     "date": "2026-12-09",
+     "note": "created 2026-12-09 from the company's release of 2026-12-09, which reports this readout"
+    }
+   ],
+   "nct_stated": "NCT06310291",
+   "review": "Clywedog Therapeutics Holdings, Inc. reported this readout on 2026-12-09: “Clywedog Reports Symptom Benefit Following Gluten Challenge in a Phase 1 Study of VTP-1000 in Celiac Disease Patients” (press release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418168/0/en/clywedog-reports-symptom-benefit-following-gluten-challenge-in-a-phase-1-study-of-vtp-1000-in-celiac-disease-patients.html"
+  }
  }
 ];

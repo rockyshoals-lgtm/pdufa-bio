@@ -1920,18 +1920,11 @@
    "note": "Can-Fite release Nov 18, 2026: first 247 patients completed treatment; interim analysis expected Q1 2027. Row stands."
   },
   "readout_crdf_2026-12-13": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/12/3401392/0/en/cardiff-oncology-reports-third-quarter-2026-results-and-provides-business-update.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-17",
-    "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401392/0/en/cardiff-oncology-reports-third-quarter-2026-results-and-provides-business-update.html",
-    "by": "red team 2026-11-17",
-    "note": "Cardiff Q3 release GNW 2026-11-12: 'Updated data from an investigator-sponsored clinical trial in CMML will be presented at the American Society of Hematology (\"ASH\") Annual Meeting on December 13, 20"
-   }
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418084/0/en/cardiff-oncology-announces-updated-clinical-data-from-investigator-sponsored-trial-with-onvansertib-in-chronic-myelomonocytic-leukemia-at-ash-2026.html",
+   "by": "manual",
+   "note": "Dec 9 2026 07:00 ET company release: poster Date: Sunday, December 13, 2026 at 6:00-8:00 PM CST; no data in the release."
   },
   "readout_guts_2027-03-31": {
    "checked": "2026-11-17",
@@ -7508,6 +7501,13 @@
    "checked": "2026-12-08",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417146/0/en/in8bio-to-present-updated-phase-1-clinical-data-from-inb-100-at-the-2026-ash-annual-meeting.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_clyd_2026-12-09": {
+   "checked": "2026-12-09",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418168/0/en/clywedog-reports-symptom-benefit-following-gluten-challenge-in-a-phase-1-study-of-vtp-1000-in-celiac-disease-patients.html",
    "by": "red_team_at_apply",
    "note": "red team CONFIRMED before apply"
   }
