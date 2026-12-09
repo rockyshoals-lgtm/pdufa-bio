@@ -1449,6 +1449,34 @@
    "was": "The anito-cel and annamycin drug pages called a generic name (anitocabtagene autoleucel, naxtarubicin) “the brand name” and said it was the name carried “since FDA approval”. Neither drug is approved.",
    "now": "Each of those pages now says the name is another name for the same drug. Five pages for approved drugs (Rezdiffra, XPOVIO, VOQUEZNA, VOXZOGO, BRUKINSA) still say brand name, without the approval clause.",
    "source": "Gilead and Kite release, Business Wire, November 4, 2026: the BLA for anitocabtagene autoleucel is under FDA review (https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/)"
+  },
+  {
+   "date": "2026-12-09",
+   "page": "/ticker/IVA",
+   "was": "Inventiva's Phase 3 NATiV3 trial of lanifibranor in MASH was listed with topline results guided for the fourth quarter of 2026.",
+   "now": "Removed. On Dec 8, 2026 Inventiva said it “is not in a position to report topline results in Q4 2026 as previously communicated” and plans to give an update in Q1 2027 on the timeline for reporting them. It gave no new date, so none is listed until it does.",
+   "source": "Inventiva press release, GlobeNewswire, December 8, 2026 (https://www.globenewswire.com/news-release/2026/12/08/3417763/0/en/inventiva-provides-update-on-phase-3-nativ3-clinical-trial-of-lanifibranor-in-mash.html)"
+  },
+  {
+   "date": "2026-12-09",
+   "page": "/ticker/ARWR",
+   "was": "Arrowhead's ARO-ALK7 Part 1 poster at WCIRDC 2026 (Dec 3) showed as “Scheduled date passed” with no company results release found.",
+   "now": "Shown as a company-posted presentation of Dec 3, 2026, linking the Part 1 poster Arrowhead posted on its WCIRDC 2026 event page, with the poster's own conclusion.",
+   "source": "Arrowhead WCIRDC 2026 event page, which lists Abstract #0062 in the Dec 3 poster session and links the Part 1 poster (https://ir.arrowheadpharma.com/events/event-details/world-congress-insulin-resistance-diabetes-cardiovascular-disease-wcirdc-2026)"
+  },
+  {
+   "date": "2026-12-09",
+   "page": "/ticker/PRAX",
+   "was": "Praxis's elsunersen EMBRAVE Part A poster at AES 2026 (Dec 6) showed as “Scheduled date passed” with no company results release found.",
+   "now": "Shown as a company-posted presentation of Dec 6, 2026, linking the poster Praxis posted on its publications page, with the poster's primary-endpoint line.",
+   "source": "Praxis Scientific Publications page, AES 2026 poster (https://praxismedicines.com/wp-content/uploads/2026/12/AES2026_EMBRAVE-Part-A-Elsu-EAP-1.pdf)"
+  },
+  {
+   "date": "2026-12-09",
+   "page": "/calendar",
+   "was": "Every “days left” countdown on the site (homepage, /calendar, event and ticker pages) counted from the reader’s own date. Between midnight in New York and midnight where the reader was, a reader west of New York saw one day too many (after 9 PM Pacific on December 8, Vanda’s December 12 date showed 4 days instead of 3), and a reader east of New York saw one day too few between their own midnight and New York’s. The data API’s t_minus counted from the UTC date and ran one day short each evening.",
+   "now": "Every countdown and the API count from today’s date in New York, the same day the page’s Updated stamp names. The dates themselves were never wrong.",
+   "source": "Review of the site's countdown code, December 9, 2026, prompted by an outside audit. The page's Updated stamp and every goal date are kept in Eastern time."
   }
  ],
  "legacy": [
