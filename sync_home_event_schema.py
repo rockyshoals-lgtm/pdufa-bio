@@ -77,7 +77,7 @@ QNAME = "What are the next FDA PDUFA dates?"
 def drug_label(r):
     """2026-12-09 (Gemini audit red team): the homepage's first row says Quimilza while its FAQ said Imsidolimab.
     Brand (generic) when both are stored with the sponsor's brand quote, the rule the calendar feed uses
-    (build_pdufa_ics.drug_label); otherwise the row's own name, as before."""
+    (build_pdufa_ics.drug_label); otherwise None, and callers fall back to the row's own name as before."""
     dd = r.get("_d") or {}
     brand, inn = str(dd.get("brand") or "").strip(), str(dd.get("inn") or "").strip()
     if brand and inn and str(dd.get("brand_quote") or "").strip():
