@@ -865,7 +865,7 @@ def main():
             _rv, _rr = revs[-1]
             _lab = ("Approval record" if str(_rr.get("st")) == "Decided" and str(_rr.get("oc")) == "Approved"
                     else "Decision record" if str(_rr.get("st")) == "Decided" else "Review status")
-            about.append(f"{_lab}: {esc(_rv)}")
+            about.append(f"{_lab}: {esc(_rv)}" + ("" if _rv.rstrip().endswith((".", "!", "?")) else "."))
         # COMMON MISSPELLING (2026-08-24). "daraonrasib" -- the x dropped -- drives 47 Bing
         # impressions at position 7.26 with zero clicks and 14 AI citations at 8.43% share, and
         # the string appeared NOWHERE on the page that should own it, so neither an engine nor a
