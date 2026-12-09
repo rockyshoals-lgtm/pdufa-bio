@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-ab935668957a1fdc42aa@pdufa.bio
-DTSTAMP:20261209T133236Z
+DTSTAMP:20261209T161154Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:RHHBY PDUFA: Lunsumio VELO (mosunetuzumab) + Polivy - relapsed/refr
@@ -17,7 +17,7 @@ DESCRIPTION:Lunsumio VELO (mosunetuzumab) + Polivy - relapsed/refractory LB
  ps://www.roche.com/media/releases/med-cor-2026-06-18\npdufa.bio: https://w
  ww.pdufa.bio/pdufa/RHHBY-lunsumio-polivy\nAll-day\, on the US Eastern date
  . Facts only\, not investment advice.
-LAST-MODIFIED:20261209T133236Z
+LAST-MODIFIED:20261209T161154Z
 URL:https://www.pdufa.bio/pdufa/RHHBY-lunsumio-polivy
 TRANSP:TRANSPARENT
 END:VEVENT

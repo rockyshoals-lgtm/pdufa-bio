@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 666,
-"last_sha": "c3c03e4bb05d03fbaf7758add3f572b09f54f81d",
-"last_ts": "2026-12-09 08:12 ET",
+"versions": 668,
+"last_sha": "2dc7d10d6040a5cbdef033a21beb40cb5a460615",
+"last_ts": "2026-12-09 11:10 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -42580,6 +42580,78 @@
 "new": "https://www.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html",
 "t": "MBX",
 "name": "MBX 4291 (GLP-1/GIP co-agonist prodrug) Phase 1 MAD (Part C) Topline 12-week results",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "2dc7d10d6040a5cbdef033a21beb40cb5a460615",
+"ts": "2026-12-09 11:10 ET",
+"id": "readout_rigl_2026-12-10",
+"field": "d",
+"old": "2026-12-10",
+"new": "2026-12-09",
+"t": "RIGL",
+"name": "vepdegestrant (VEPPANU) VERITAC Phase 1/2 (Phase 2 expansion cohort) new data, SABCS…",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "2dc7d10d6040a5cbdef033a21beb40cb5a460615",
+"ts": "2026-12-09 11:10 ET",
+"id": "readout_rigl_2026-12-10",
+"field": "st",
+"old": "Guided",
+"new": "Reported",
+"t": "RIGL",
+"name": "vepdegestrant (VEPPANU) VERITAC Phase 1/2 (Phase 2 expansion cohort) new data, SABCS…",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "2dc7d10d6040a5cbdef033a21beb40cb5a460615",
+"ts": "2026-12-09 11:10 ET",
+"id": "readout_rigl_2026-12-10",
+"field": "url",
+"old": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
+"new": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+"t": "RIGL",
+"name": "vepdegestrant (VEPPANU) VERITAC Phase 1/2 (Phase 2 expansion cohort) new data, SABCS…",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "2dc7d10d6040a5cbdef033a21beb40cb5a460615",
+"ts": "2026-12-09 11:10 ET",
+"id": "readout_rigl_2026-12-10-vepdegestr",
+"field": "d",
+"old": "2026-12-10",
+"new": "2026-12-09",
+"t": "RIGL",
+"name": "vepdegestrant (VEPPANU) + palbociclib Phase 1b combination cohort Final safety and…",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "2dc7d10d6040a5cbdef033a21beb40cb5a460615",
+"ts": "2026-12-09 11:10 ET",
+"id": "readout_rigl_2026-12-10-vepdegestr",
+"field": "st",
+"old": "Guided",
+"new": "Reported",
+"t": "RIGL",
+"name": "vepdegestrant (VEPPANU) + palbociclib Phase 1b combination cohort Final safety and…",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "2dc7d10d6040a5cbdef033a21beb40cb5a460615",
+"ts": "2026-12-09 11:10 ET",
+"id": "readout_rigl_2026-12-10-vepdegestr",
+"field": "url",
+"old": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
+"new": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+"t": "RIGL",
+"name": "vepdegestrant (VEPPANU) + palbociclib Phase 1b combination cohort Final safety and…",
 "st_was": "Guided",
 "st_now": "Reported"
 }

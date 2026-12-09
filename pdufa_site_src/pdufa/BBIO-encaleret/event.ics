@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-88b6b6b7674df8c5cd9e@pdufa.bio
-DTSTAMP:20261209T133236Z
+DTSTAMP:20261209T161154Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:BBIO PDUFA: Encaleret
@@ -15,7 +15,7 @@ DESCRIPTION:Encaleret\, BridgeBio Pharma\, Inc. (BBIO).\nFDA PDUFA goal dat
  ec.gov/Archives/edgar/data/1743881/000114036126029291/ef20078442_ex99-1.ht
  m\npdufa.bio: https://www.pdufa.bio/pdufa/BBIO-encaleret\nAll-day\, on the
   US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261209T133236Z
+LAST-MODIFIED:20261209T161154Z
 URL:https://www.pdufa.bio/pdufa/BBIO-encaleret
 TRANSP:TRANSPARENT
 END:VEVENT
