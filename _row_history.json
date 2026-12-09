@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 668,
-"last_sha": "2dc7d10d6040a5cbdef033a21beb40cb5a460615",
-"last_ts": "2026-12-09 11:10 ET",
+"versions": 670,
+"last_sha": "ec3e4a63ddaaaf9dd220bb1ae862e55093dd2fe1",
+"last_ts": "2026-12-09 13:56 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -42654,6 +42654,78 @@
 "name": "vepdegestrant (VEPPANU) + palbociclib Phase 1b combination cohort Final safety and…",
 "st_was": "Guided",
 "st_now": "Reported"
+},
+{
+"sha": "ec3e4a63ddaaaf9dd220bb1ae862e55093dd2fe1",
+"ts": "2026-12-09 13:56 ET",
+"id": "readout_imvt_2027-12-31",
+"field": "name",
+"old": "IMVT-1402 Potentially registrational trial(s) in Graves' disease Topline data",
+"new": "IMVT-1402, FORWARD II and FORWARD in Graves' disease Topline data",
+"t": "IMVT",
+"name": "IMVT-1402, FORWARD II and FORWARD in Graves' disease Topline data",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "ec3e4a63ddaaaf9dd220bb1ae862e55093dd2fe1",
+"ts": "2026-12-09 13:56 ET",
+"id": "readout_imvt_2027-12-31",
+"field": "url",
+"old": "https://www.globenewswire.com/news-release/2026/11/09/3398263/0/en/immunovant-provides-corporate-updates-and-reports-financial-results-for-the-quarter-ended-september-30-2026.html",
+"new": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
+"t": "IMVT",
+"name": "IMVT-1402, FORWARD II and FORWARD in Graves' disease Topline data",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "ec3e4a63ddaaaf9dd220bb1ae862e55093dd2fe1",
+"ts": "2026-12-09 13:56 ET",
+"id": "readout_imvt_2027-12-31",
+"field": "source_url",
+"old": "https://www.globenewswire.com/news-release/2026/11/09/3398263/0/en/immunovant-provides-corporate-updates-and-reports-financial-results-for-the-quarter-ended-september-30-2026.html",
+"new": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
+"t": "IMVT",
+"name": "IMVT-1402, FORWARD II and FORWARD in Graves' disease Topline data",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "ec3e4a63ddaaaf9dd220bb1ae862e55093dd2fe1",
+"ts": "2026-12-09 13:56 ET",
+"id": "readout_roiv_2027-12-31",
+"field": "name",
+"old": "IMVT-1402 (imeroprubart) Potentially registrational trials in GD and MG Topline data…",
+"new": "IMVT-1402 (imeroprubart), Potentially registrational trials in GD and MG Topline data",
+"t": "ROIV",
+"name": "IMVT-1402 (imeroprubart), Potentially registrational trials in GD and MG Topline data",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "ec3e4a63ddaaaf9dd220bb1ae862e55093dd2fe1",
+"ts": "2026-12-09 13:56 ET",
+"id": "readout_roiv_2027-12-31",
+"field": "url",
+"old": "https://www.globenewswire.com/news-release/2026/11/09/3398229/34323/en/roivant-reports-financial-results-for-the-second-quarter-ended-september-30-2026-and-provides-business-update.html",
+"new": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
+"t": "ROIV",
+"name": "IMVT-1402 (imeroprubart), Potentially registrational trials in GD and MG Topline data",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "ec3e4a63ddaaaf9dd220bb1ae862e55093dd2fe1",
+"ts": "2026-12-09 13:56 ET",
+"id": "readout_roiv_2027-12-31",
+"field": "source_url",
+"old": "https://www.globenewswire.com/news-release/2026/11/09/3398229/34323/en/roivant-reports-financial-results-for-the-second-quarter-ended-september-30-2026-and-provides-business-update.html",
+"new": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
+"t": "ROIV",
+"name": "IMVT-1402 (imeroprubart), Potentially registrational trials in GD and MG Topline data",
+"st_was": "Guided",
+"st_now": "Guided"
 }
 ]
 }

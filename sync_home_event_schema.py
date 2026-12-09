@@ -74,6 +74,17 @@ QB, QE = "<!--NEXTQ:BEGIN-->", "<!--NEXTQ:END-->"
 QNAME = "What are the next FDA PDUFA dates?"
 
 
+def drug_label(r):
+    """2026-12-09 (Gemini audit red team): the homepage's first row says Quimilza while its FAQ said Imsidolimab.
+    Brand (generic) when both are stored with the sponsor's brand quote, the rule the calendar feed uses
+    (build_pdufa_ics.drug_label); otherwise None, and callers fall back to the row's own name as before."""
+    dd = r.get("_d") or {}
+    brand, inn = str(dd.get("brand") or "").strip(), str(dd.get("inn") or "").strip()
+    if brand and inn and str(dd.get("brand_quote") or "").strip():
+        return f"{brand} ({inn})"
+    return None
+
+
 def next_dates_faq(doc, up):
     """A visible FAQ answer naming the next goal dates, mirrored in FAQPage schema (the two must match).
 
@@ -88,7 +99,7 @@ def next_dates_faq(doc, up):
     parts = []
     for d, rs in list(by.items())[:4]:
         dd = f"{MONTHS[int(d[5:7]) - 1].capitalize()} {int(d[8:10])}, {d[:4]}"
-        names = "; ".join(f"{str(r.get('name') or '').split(' - ')[0].strip()} ({r['t']})" for r in rs)
+        names = "; ".join(f"{drug_label(r) or str(r.get('name') or '').split(' - ')[0].strip()} ({r['t']})" for r in rs)
         parts.append(f"{dd}: {names}")
     ans = ("The next FDA PDUFA goal dates on pdufa.bio are " + ". ".join(parts) + ". Each date comes from the "
            "sponsor's own filing or release and links its source on the event page; goal dates can move if the FDA "
@@ -132,7 +143,7 @@ def main():
                  and str(r.get("url") or "").startswith("/pdufa/")], key=lambda r: (r["d"], r["t"]))[:N]
     items = []
     for i, r in enumerate(up, 1):
-        drug = re.sub(r"\s+-\s+\(.*?\)$", "", str(r.get("name") or "")).strip()
+        drug = drug_label(r) or re.sub(r"\s+-\s+\(.*?\)$", "", str(r.get("name") or "")).strip()
         url = BASE + r["url"]
         items.append({"@type": "ListItem", "position": i, "item": {
             "@type": "Event", "name": f"{r['t']} FDA decision: {drug}",
