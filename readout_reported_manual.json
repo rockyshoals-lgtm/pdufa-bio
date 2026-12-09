@@ -1508,6 +1508,17 @@
    "source_url": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
    "guided_window": "2026-12-10",
    "note": "readout mine 2026-12-09, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_clyd_2026-12-09",
+   "t": "CLYD",
+   "drug": "VTP-1000",
+   "reported_date": "2026-12-09",
+   "outcome": "reported",
+   "summary": "Clywedog Therapeutics Holdings, Inc. reported this readout on 2026-12-09: “Clywedog Reports Symptom Benefit Following Gluten Challenge in a Phase 1 Study of VTP-1000 in Celiac Disease Patients” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418168/0/en/clywedog-reports-symptom-benefit-following-gluten-challenge-in-a-phase-1-study-of-vtp-1000-in-celiac-disease-patients.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-09, red-teamed against the company's release"
   }
  ]
 }
