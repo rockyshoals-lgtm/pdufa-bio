@@ -1,13 +1,13 @@
 # Google Search Console: request indexing for these, in order (2026-12-09 Eastern).
 # About 10 requests a day per property. Then run: python build_google_request_list.py --requested <paths>
-# Skipped: 184 known indexed (_google_indexed.json), 50 requested in the last 7 days.
-https://www.pdufa.bio/fda-decision/RHHBY-2026-12-04	# decision 2026-12-04: RHHBY Gazyva (obinutuzumab) - systemic lupus erythematos
-https://www.pdufa.bio/pdufa/VSTM-avmapki-fakzynja-blister-pack	# goal date 2027-02-07: VSTM AVMAPKI FAKZYNJA CO-PACK blister pack (NDA)
-https://www.pdufa.bio/condition/immunology	# hub (condition)
-https://www.pdufa.bio/condition/infectious-disease	# hub (condition)
-https://www.pdufa.bio/condition/obesity-metabolic	# hub (condition)
-https://www.pdufa.bio/condition/ophthalmology	# hub (condition)
-https://www.pdufa.bio/decisions/2025	# hub (decisions)
-https://www.pdufa.bio/decisions/approvals	# hub (decisions)
-https://www.pdufa.bio/crl/2024	# hub (CRLs)
-https://www.pdufa.bio/crl/offices	# hub (CRLs)
+# Skipped: 184 known indexed (_google_indexed.json), 60 requested in the last 7 days.
+https://www.pdufa.bio/crl/2024/april	# hub (CRLs)
+https://www.pdufa.bio/crl/2024/august	# hub (CRLs)
+https://www.pdufa.bio/crl/2024/december	# hub (CRLs)
+https://www.pdufa.bio/crl/2024/february	# hub (CRLs)
+https://www.pdufa.bio/crl/2024/january	# hub (CRLs)
+https://www.pdufa.bio/crl/2024/july	# hub (CRLs)
+https://www.pdufa.bio/crl/2024/june	# hub (CRLs)
+https://www.pdufa.bio/crl/2024/march	# hub (CRLs)
+https://www.pdufa.bio/crl/2024/may	# hub (CRLs)
+https://www.pdufa.bio/crl/2024/november	# hub (CRLs)
