@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 660,
-"last_sha": "bcdab061ec6833e0a67b81613e54c2a4421790eb",
-"last_ts": "2026-12-09 00:52 ET",
+"versions": 662,
+"last_sha": "ceb23a759e91b03525262c99363342da3add51ba",
+"last_ts": "2026-12-09 03:00 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -42462,6 +42462,18 @@
 "name": "American Epilepsy Society Annual Meeting",
 "st_was": "In progress",
 "st_now": "Ended"
+},
+{
+"sha": "66f5420fd8b9285b159b4c1b073601af88325f04",
+"ts": "2026-12-09 02:49 ET",
+"id": "readout_iva_2026-12-31",
+"field": "row",
+"old": "",
+"new": "left",
+"t": "IVA",
+"name": "Lanifibranor NATiV3 (Phase 3) Phase 3 topline",
+"st_was": "Guided",
+"st_now": ""
 }
 ]
 }

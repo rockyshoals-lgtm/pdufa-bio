@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "bcdab061ec6833e0a67b81613e54c2a4421790eb",
- "last_time_et": "2026-12-09 00:52 ET",
- "versions": 660,
+ "last_commit": "ceb23a759e91b03525262c99363342da3add51ba",
+ "last_time_et": "2026-12-09 03:00 ET",
+ "versions": 662,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -42477,6 +42477,18 @@
    "name": "American Epilepsy Society Annual Meeting",
    "st_was": "In progress",
    "st_now": "Ended"
+  },
+  {
+   "sha": "66f5420fd8b9285b159b4c1b073601af88325f04",
+   "ts": "2026-12-09 02:49 ET",
+   "id": "readout_iva_2026-12-31",
+   "field": "row",
+   "old": "",
+   "new": "left",
+   "t": "IVA",
+   "name": "Lanifibranor NATiV3 (Phase 3) Phase 3 topline",
+   "st_was": "Guided",
+   "st_now": ""
   }
  ]
 }

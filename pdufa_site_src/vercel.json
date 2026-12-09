@@ -3539,11 +3539,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/iva337",
-   "destination": "/drug/lanifibranor-nativ3",
-   "permanent": true
-  },
-  {
    "source": "/drug/iza-bren",
    "destination": "/drug/izalontamab-brengitecan",
    "permanent": true
@@ -4301,6 +4296,16 @@
   {
    "source": "/drug/fcx-007",
    "destination": "/drug",
+   "permanent": true
+  },
+  {
+   "source": "/drug/iva337",
+   "destination": "/ticker/IVA",
+   "permanent": true
+  },
+  {
+   "source": "/drug/lanifibranor-nativ3",
+   "destination": "/ticker/IVA",
    "permanent": true
   },
   {
