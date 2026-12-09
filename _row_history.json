@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 673,
-"last_sha": "fb2607cf9cea0c69b05791f05b050b37687fe150",
-"last_ts": "2026-12-09 16:35 ET",
+"versions": 675,
+"last_sha": "6af07532e7494f41fd399d76f2b5a09d466f62aa",
+"last_ts": "2026-12-09 18:15 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -42737,6 +42737,78 @@
 "t": "CLYD",
 "name": "VTP-1000 Phase 1 AVALON results",
 "st_was": "",
+"st_now": "Reported"
+},
+{
+"sha": "6af07532e7494f41fd399d76f2b5a09d466f62aa",
+"ts": "2026-12-09 18:15 ET",
+"id": "readout_acrv_2026-12-31",
+"field": "d",
+"old": "2026-12-31",
+"new": "2026-12-09",
+"t": "ACRV",
+"name": "ACR-368 (prexasertib) Phase 2b registrational-intent study, prespecified interim analysis",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "6af07532e7494f41fd399d76f2b5a09d466f62aa",
+"ts": "2026-12-09 18:15 ET",
+"id": "readout_acrv_2026-12-31",
+"field": "dp",
+"old": "quarter",
+"new": "day",
+"t": "ACRV",
+"name": "ACR-368 (prexasertib) Phase 2b registrational-intent study, prespecified interim analysis",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "6af07532e7494f41fd399d76f2b5a09d466f62aa",
+"ts": "2026-12-09 18:15 ET",
+"id": "readout_acrv_2026-12-31",
+"field": "st",
+"old": "Guided",
+"new": "Reported",
+"t": "ACRV",
+"name": "ACR-368 (prexasertib) Phase 2b registrational-intent study, prespecified interim analysis",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "6af07532e7494f41fd399d76f2b5a09d466f62aa",
+"ts": "2026-12-09 18:15 ET",
+"id": "readout_acrv_2026-12-31",
+"field": "url",
+"old": "https://www.sec.gov/Archives/edgar/data/1781174/000119312526463444/acrv-ex99_1.htm",
+"new": "https://www.globenewswire.com/news-release/2026/12/09/3418748/0/en/acr-368-interim-analysis-of-phase-2-without-patient-selection-did-not-meet-clinical-bar-company-refocusing-resources-towards-wholly-owned-clinical-programs.html",
+"t": "ACRV",
+"name": "ACR-368 (prexasertib) Phase 2b registrational-intent study, prespecified interim analysis",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "6af07532e7494f41fd399d76f2b5a09d466f62aa",
+"ts": "2026-12-09 18:15 ET",
+"id": "readout_prqr_2026-12-31",
+"field": "st",
+"old": "Guided",
+"new": "Reported",
+"t": "PRQR",
+"name": "AX-0810 (NTCP-targeting RNA editing oligonucleotide) Phase 1 AX-0810 Cohort 3 data and…",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "6af07532e7494f41fd399d76f2b5a09d466f62aa",
+"ts": "2026-12-09 18:15 ET",
+"id": "readout_prqr_2026-12-31",
+"field": "url",
+"old": "https://www.globenewswire.com/news-release/2026/10/28/3390087/33039/en/proqr-to-present-clinical-and-preclinical-progress-from-ax-0810-and-ax-0811-at-upcoming-conferences.html",
+"new": "https://www.globenewswire.com/news-release/2026/12/09/3418769/33039/en/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease.html",
+"t": "PRQR",
+"name": "AX-0810 (NTCP-targeting RNA editing oligonucleotide) Phase 1 AX-0810 Cohort 3 data and…",
+"st_was": "Guided",
 "st_now": "Reported"
 }
 ]

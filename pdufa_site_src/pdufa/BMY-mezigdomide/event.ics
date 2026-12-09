@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-f66cf457bcaebc972fa9@pdufa.bio
-DTSTAMP:20261209T215548Z
+DTSTAMP:20261209T231636Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:BMY PDUFA: Mezigdomide + carfilzomib + dexamethasone - RRMM (SUCCES
@@ -17,7 +17,7 @@ DESCRIPTION:Mezigdomide + carfilzomib + dexamethasone - RRMM (SUCCESSOR-2)\
  : https://www.sec.gov/Archives/edgar/data/14272/000001427226000018/a2026q2
  ex991-filing.htm\npdufa.bio: https://www.pdufa.bio/pdufa/BMY-mezigdomide\n
  All-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261209T215548Z
+LAST-MODIFIED:20261209T231636Z
 URL:https://www.pdufa.bio/pdufa/BMY-mezigdomide
 TRANSP:TRANSPARENT
 END:VEVENT
