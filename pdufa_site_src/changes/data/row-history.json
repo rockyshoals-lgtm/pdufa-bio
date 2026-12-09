@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "89eae100ab47731224b33e43fb32aa00d3d6e128",
- "last_time_et": "2026-12-08 18:31 ET",
- "versions": 659,
+ "last_commit": "c3a64f5a37290d26c9e7536eb86c669da07f6b1e",
+ "last_time_et": "2026-12-09 03:29 ET",
+ "versions": 664,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -42465,6 +42465,30 @@
    "name": "MBX 4291 (GLP-1/GIP co-agonist prodrug) Phase 1 MAD (Part C) Topline 12-week results",
    "st_was": "Guided",
    "st_now": "Guided"
+  },
+  {
+   "sha": "bcdab061ec6833e0a67b81613e54c2a4421790eb",
+   "ts": "2026-12-09 00:52 ET",
+   "id": "conf_aes_2026-12-04",
+   "field": "st",
+   "old": "In progress",
+   "new": "Ended",
+   "t": "AES",
+   "name": "American Epilepsy Society Annual Meeting",
+   "st_was": "In progress",
+   "st_now": "Ended"
+  },
+  {
+   "sha": "66f5420fd8b9285b159b4c1b073601af88325f04",
+   "ts": "2026-12-09 02:49 ET",
+   "id": "readout_iva_2026-12-31",
+   "field": "row",
+   "old": "",
+   "new": "left",
+   "t": "IVA",
+   "name": "Lanifibranor NATiV3 (Phase 3) Phase 3 topline",
+   "st_was": "Guided",
+   "st_now": ""
   }
  ]
 }

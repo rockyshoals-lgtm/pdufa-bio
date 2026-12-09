@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-e29d1b4425f534b44801@pdufa.bio
+DTSTAMP:20261209T105426Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:VSTM PDUFA: AVMAPKI FAKZYNJA CO-PACK blister pack (NDA)
+DESCRIPTION:AVMAPKI FAKZYNJA CO-PACK blister pack (NDA)\, Verastem\, Inc. (
+ VSTM).\nFDA PDUFA goal date: February 7\, 2027.\nStatus: Upcoming.\nApplic
+ ation: NDA. Filed for: New blister pack of the AVMAPKI FAKZYNJA co-pack\, 
+ marketed for KRAS-mutated recurrent LGSOC\; NDA indication not stated.\nSo
+ urce for the date: https://www.sec.gov/Archives/edgar/data/1526119/0001104
+ 65926123386/tm2628982d2_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa
+ /VSTM-avmapki-fakzynja-blister-pack\nAll-day\, on the US Eastern date. Fac
+ ts only\, not investment advice.
+LAST-MODIFIED:20261209T105426Z
+URL:https://www.pdufa.bio/pdufa/VSTM-avmapki-fakzynja-blister-pack
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

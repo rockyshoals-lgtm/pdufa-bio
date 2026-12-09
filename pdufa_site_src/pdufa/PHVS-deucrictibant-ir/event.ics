@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-c695bc42d15541956f3e@pdufa.bio
+DTSTAMP:20261209T105426Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:PHVS PDUFA: Deucrictibant IR - (RAPIDe-3)
+DESCRIPTION:Deucrictibant IR - (RAPIDe-3)\, Pharvaris N.V. (PHVS).\nFDA PDU
+ FA goal date: April 23\, 2027.\nStatus: Upcoming.\nApplication: NDA. Filed
+  for: On-demand treatment of acute attacks of hereditary angioedema (HAE).
+ \nSource for the date: https://www.sec.gov/Archives/edgar/data/1830487/000
+ 119312526384472/phvs-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/PH
+ VS-deucrictibant-ir\nAll-day\, on the US Eastern date. Facts only\, not in
+ vestment advice.
+LAST-MODIFIED:20261209T105426Z
+URL:https://www.pdufa.bio/pdufa/PHVS-deucrictibant-ir
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

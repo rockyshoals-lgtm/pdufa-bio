@@ -2979,11 +2979,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/adjuvant-intravesical",
-   "destination": "/drug/cretostimogene-grenadenorepvec",
-   "permanent": true
-  },
-  {
    "source": "/drug/aflibercept",
    "destination": "/drug/eylea-hd",
    "permanent": true
@@ -3544,11 +3539,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/iva337",
-   "destination": "/drug/lanifibranor-nativ3",
-   "permanent": true
-  },
-  {
    "source": "/drug/iza-bren",
    "destination": "/drug/izalontamab-brengitecan",
    "permanent": true
@@ -3691,11 +3681,6 @@
   {
    "source": "/drug/molgramostim-inhalation",
    "destination": "/drug/molbreevi",
-   "permanent": true
-  },
-  {
-   "source": "/drug/monotherapy",
-   "destination": "/drug/selinexor",
    "permanent": true
   },
   {
@@ -4314,6 +4299,16 @@
    "permanent": true
   },
   {
+   "source": "/drug/iva337",
+   "destination": "/ticker/IVA",
+   "permanent": true
+  },
+  {
+   "source": "/drug/lanifibranor-nativ3",
+   "destination": "/ticker/IVA",
+   "permanent": true
+  },
+  {
    "source": "/drug/lcar-b38m-car-t",
    "destination": "/ticker/LEGN",
    "permanent": true
@@ -4743,6 +4738,40 @@
   },
   {
    "source": "/calendar.ics",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "text/calendar; charset=utf-8"
+    },
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=3600"
+    },
+    {
+     "key": "Access-Control-Allow-Origin",
+     "value": "*"
+    }
+   ]
+  },
+  {
+   "source": "/calendar/pdufa.ics",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "text/calendar; charset=utf-8"
+    },
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=3600"
+    },
+    {
+     "key": "Access-Control-Allow-Origin",
+     "value": "*"
+    }
+   ]
+  },
+  {
+   "source": "/pdufa/:slug/event.ics",
    "headers": [
     {
      "key": "Content-Type",

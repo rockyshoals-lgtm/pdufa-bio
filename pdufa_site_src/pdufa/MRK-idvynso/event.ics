@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-0048a396935d36664ec9@pdufa.bio
+DTSTAMP:20261209T105426Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:MRK PDUFA: IDVYNSO - treatment-naive HIV-1 (P053) and 96-week data 
+ (sNDAs)
+DESCRIPTION:IDVYNSO - treatment-naive HIV-1 (P053) and 96-week data (sNDAs)
+ \, Merck & Co.\, Inc. (MRK).\nFDA PDUFA goal date: April 22\, 2027.\nStatu
+ s: Upcoming.\nApplication: sNDA. Filed for: HIV-1 in certain treatment-nai
+ ve adults\; also 96-week data label update in certain virologically suppre
+ ssed adults.\nSource for the date: https://www.sec.gov/Archives/edgar/data
+ /310158/000110465926119825/tm2628203d1_ex99-1.htm\npdufa.bio: https://www.
+ pdufa.bio/pdufa/MRK-idvynso\nAll-day\, on the US Eastern date. Facts only\
+ , not investment advice.
+LAST-MODIFIED:20261209T105426Z
+URL:https://www.pdufa.bio/pdufa/MRK-idvynso
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

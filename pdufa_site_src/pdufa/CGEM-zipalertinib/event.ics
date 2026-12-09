@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-0dad3f836a0ad589e452@pdufa.bio
+DTSTAMP:20261209T105426Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:CGEM PDUFA: Zipalertinib (CLN-081) - relapsed EGFR exon 20 insertio
+ n NSCLC
+DESCRIPTION:Zipalertinib (CLN-081) - relapsed EGFR exon 20 insertion NSCLC\
+ , Cullinan Therapeutics\, Inc. (CGEM).\nFDA PDUFA goal date: February 27\,
+  2027.\nStatus: Upcoming.\nApplication: NDA. Filed for: Locally advanced o
+ r metastatic EGFR exon 20 insertion NSCLC after platinum-based chemotherap
+ y.\nSource for the date: https://www.sec.gov/Archives/edgar/data/1789972/0
+ 00119312526210290/cgem-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/
+ CGEM-zipalertinib\nAll-day\, on the US Eastern date. Facts only\, not inve
+ stment advice.
+LAST-MODIFIED:20261209T105426Z
+URL:https://www.pdufa.bio/pdufa/CGEM-zipalertinib
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

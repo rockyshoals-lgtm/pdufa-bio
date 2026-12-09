@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-4c31d0f7812ec6a1b0bf@pdufa.bio
+DTSTAMP:20261209T105426Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:PVLA PDUFA: QTORIN rapamycin - microcystic lymphatic malformations 
+ (SELVA)
+DESCRIPTION:QTORIN rapamycin - microcystic lymphatic malformations (SELVA)\
+ , Palvella Therapeutics\, Inc. (PVLA).\nFDA PDUFA goal date: February 28\,
+  2027.\nStatus: Upcoming.\nApplication: NDA. Filed for: Microcystic lympha
+ tic malformations.\nSource for the date: https://www.sec.gov/Archives/edga
+ r/data/1583648/000119312526435113/pvla-ex99_1.htm\npdufa.bio: https://www.
+ pdufa.bio/pdufa/PVLA-qtorin-rapamycin\nAll-day\, on the US Eastern date. F
+ acts only\, not investment advice.
+LAST-MODIFIED:20261209T105426Z
+URL:https://www.pdufa.bio/pdufa/PVLA-qtorin-rapamycin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

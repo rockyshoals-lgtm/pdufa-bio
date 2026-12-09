@@ -3797,6 +3797,26 @@
 "status": "pending",
 "ticker": "RHHBY",
 "year": 2026
+},
+{
+"anchor": "2026-12-09",
+"anchor_basis": "earliest company release found reporting data from the meeting",
+"company": "Greenwich LifeSciences",
+"conf": "SABCS",
+"conf_full": "San Antonio Breast Cancer Symposium 2026",
+"found": "2026-12-09",
+"key": "GLSI|SABCS|2026",
+"meeting_code": "SABCS",
+"meeting_end": "2026-12-11",
+"meeting_source": "https://www.sabcs.org/",
+"meeting_start": "2026-12-08",
+"release_evidence": "",
+"release_excerpt": "STAFFORD, Texas, Dec. 09, 2026 (GLOBE NEWSWIRE) -- Greenwich LifeSciences, Inc. (Nasdaq: GLSI) (the \"Company\"), a clinical-stage biopharmaceutical company focused on its Phase III clinical trial, FLAMINGO-01, which is evaluating Fast Track designated GLSI-100, an immunotherapy to prevent breast cancer recurrences, today announced the publication at SABCS 2026 of a poster of the preliminary efficacy and safety analysis from the open-label arm in the Phase III clinical trial, FLAMINGO-01.",
+"release_title": "Greenwich LifeSciences Announces SABCS 2026 Poster Presentation Showing Reduced Recurrence Rate and Well Tolerated Safety for Open Label Arm of FLAMINGO-01",
+"release_url": "https://www.globenewswire.com/news-release/2026/12/09/3418041/0/en/greenwich-lifesciences-announces-sabcs-2026-poster-presentation-showing-reduced-recurrence-rate-and-well-tolerated-safety-for-open-label-arm-of-flamingo-01.html",
+"status": "pending",
+"ticker": "GLSI",
+"year": 2026
 }
 ],
 "rules_version": 5,

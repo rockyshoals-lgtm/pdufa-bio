@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-70b0e74c688fc46db0e6@pdufa.bio
+DTSTAMP:20261209T105426Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:PHAR PDUFA: Joenja (leniolisib) lower doses - APDS\, ages 4+ from 1
+ 3 kg (sNDA)
+DESCRIPTION:Joenja (leniolisib) lower doses - APDS\, ages 4+ from 13 kg (sN
+ DA)\, Pharming Group N.V. (PHAR).\nFDA PDUFA goal date: January 30\, 2027.
+ \nStatus: Upcoming.\nApplication: sNDA. Filed for: Activated PI3K-delta sy
+ ndrome (APDS)\, lower doses for children aged 4 and older weighing 13 to 2
+ 7 kg.\nSource for the date: https://www.sec.gov/Archives/edgar/data/182831
+ 6/000182831626000041/pharmingannouncesusfdaacce.htm\npdufa.bio: https://ww
+ w.pdufa.bio/pdufa/PHAR-joenja\nAll-day\, on the US Eastern date. Facts onl
+ y\, not investment advice.
+LAST-MODIFIED:20261209T105426Z
+URL:https://www.pdufa.bio/pdufa/PHAR-joenja
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-3afafd59d8649332bed9@pdufa.bio
+DTSTAMP:20261209T105426Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:UNCY PDUFA: Oxylanthanum Carbonate (OLC)
+DESCRIPTION:Oxylanthanum Carbonate (OLC)\, Unicycive Therapeutics Inc. (UNC
+ Y).\nFDA PDUFA goal date: March 25\, 2027.\nStatus: Upcoming.\nApplication
+ : NDA. Filed for: Hyperphosphatemia in patients with chronic kidney diseas
+ e on dialysis.\nSource for the date: https://ir.unicycive.com/news/detail/
+ 128/unicycive-therapeutics-announces-fda-acceptance-of\npdufa.bio: https:/
+ /www.pdufa.bio/pdufa/UNCY-olc\nAll-day\, on the US Eastern date. Facts onl
+ y\, not investment advice.
+LAST-MODIFIED:20261209T105426Z
+URL:https://www.pdufa.bio/pdufa/UNCY-olc
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

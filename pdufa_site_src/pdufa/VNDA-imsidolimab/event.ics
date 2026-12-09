@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-06af54a17e9486f17c6a@pdufa.bio
+DTSTAMP:20261209T105426Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:VNDA PDUFA: Quimilza (imsidolimab)
+DESCRIPTION:Quimilza (imsidolimab)\, Vanda Pharmaceuticals Inc. (VNDA).\nFD
+ A PDUFA goal date: December 12\, 2026.\nStatus: Upcoming.\nApplication: BL
+ A. Filed for: Generalized pustular psoriasis (GPP).\nSource for the date: 
+ https://www.sec.gov/Archives/edgar/data/1347178/000162828026053308/vnda8-k
+ 852026exhibit991.htm\npdufa.bio: https://www.pdufa.bio/pdufa/VNDA-imsidoli
+ mab\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T105426Z
+URL:https://www.pdufa.bio/pdufa/VNDA-imsidolimab
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
