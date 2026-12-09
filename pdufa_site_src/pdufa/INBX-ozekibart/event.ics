@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-04766004257dd874cde2@pdufa.bio
+DTSTAMP:20261209T080452Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:INBX PDUFA: Ozekibart (INBRX-109) - conventional chondrosarcoma
+DESCRIPTION:Ozekibart (INBRX-109) - conventional chondrosarcoma\, Inhibrx B
+ iosciences\, Inc. (INBX).\nFDA PDUFA goal date: April 14\, 2027.\nStatus: 
+ Upcoming.\nApplication: BLA. Filed for: Unresectable or metastatic convent
+ ional chondrosarcoma.\nSource for the date: https://www.sec.gov/Archives/e
+ dgar/data/2007919/000200791926000033/inhibrx-20260615.htm\npdufa.bio: http
+ s://www.pdufa.bio/pdufa/INBX-ozekibart\nAll-day\, on the US Eastern date. 
+ Facts only\, not investment advice.
+LAST-MODIFIED:20261209T080452Z
+URL:https://www.pdufa.bio/pdufa/INBX-ozekibart
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

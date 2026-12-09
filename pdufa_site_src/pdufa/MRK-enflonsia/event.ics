@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-3df9a992b2d077f1525e@pdufa.bio
+DTSTAMP:20261209T080452Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:MRK PDUFA: ENFLONSIA (clesrovimab) - second RSV season (SMART)
+DESCRIPTION:ENFLONSIA (clesrovimab) - second RSV season (SMART)\, Merck & C
+ o.\, Inc. (MRK).\nFDA PDUFA goal date: March 22\, 2027.\nStatus: Upcoming.
+ \nApplication: sBLA. Filed for: Prevention of RSV lower respiratory tract 
+ disease in children under 2 at increased risk\, second RSV season.\nSource
+  for the date: https://www.sec.gov/Archives/edgar/data/310158/000110465926
+ 119825/tm2628203d1_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-
+ enflonsia\nAll-day\, on the US Eastern date. Facts only\, not investment a
+ dvice.
+LAST-MODIFIED:20261209T080452Z
+URL:https://www.pdufa.bio/pdufa/MRK-enflonsia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

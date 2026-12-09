@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-9ddb6ff940058cd3af49@pdufa.bio
+DTSTAMP:20261209T080452Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:INSM PDUFA: ARIKAYCE (amikacin liposome inhalation suspension) - MA
+ C lung disease (sNDA)
+DESCRIPTION:ARIKAYCE (amikacin liposome inhalation suspension) - MAC lung d
+ isease (sNDA)\, INSMED Inc (INSM).\nFDA PDUFA goal date: January 28\, 2027
+ .\nStatus: Upcoming.\nApplication: sNDA. Filed for: Mycobacterium avium co
+ mplex (MAC) lung disease\, as part of a combination antibacterial regimen.
+ \nSource for the date: https://www.prnewswire.com/news-releases/insmed-rep
+ orts-third-quarter-2026-financial-results-and-provides-business-update-302
+ 922707.html\npdufa.bio: https://www.pdufa.bio/pdufa/INSM-arikayce\nAll-day
+ \, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T080452Z
+URL:https://www.pdufa.bio/pdufa/INSM-arikayce
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

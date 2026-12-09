@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-882aadd5e85e9cb78c75@pdufa.bio
+DTSTAMP:20261209T080452Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:GILD PDUFA: Anito-cel (anitocabtagene autoleucel)
+DESCRIPTION:Anito-cel (anitocabtagene autoleucel)\, Gilead Sciences\, Inc. 
+ (GILD).\nFDA PDUFA goal date: December 23\, 2026.\nStatus: Upcoming.\nAppl
+ ication: BLA. Filed for: Relapsed or refractory multiple myeloma after thr
+ ee or more prior lines of therapy.\nSource for the date: https://www.busin
+ esswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership
+ -With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/\npdufa.bio: http
+ s://www.pdufa.bio/pdufa/GILD-anito-cel\nAll-day\, on the US Eastern date. 
+ Facts only\, not investment advice.
+LAST-MODIFIED:20261209T080452Z
+URL:https://www.pdufa.bio/pdufa/GILD-anito-cel
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-548a2f23299867dbd386@pdufa.bio
+DTSTAMP:20261209T080452Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:MLYS PDUFA: Lorundrostat
+DESCRIPTION:Lorundrostat\, Mineralys Therapeutics\, Inc. (MLYS).\nFDA PDUFA
+  goal date: December 22\, 2026.\nStatus: Upcoming.\nApplication: NDA. File
+ d for: Hypertension\, in combination with other antihypertensive drugs.\nS
+ ource for the date: https://www.globenewswire.com/news-release/2026/11/04/
+ 3395833/0/en/mineralys-therapeutics-reports-third-quarter-2026-financial-r
+ esults-and-provides-corporate-update.html\npdufa.bio: https://www.pdufa.bi
+ o/pdufa/MLYS-lorundrostat\nAll-day\, on the US Eastern date. Facts only\, 
+ not investment advice.
+LAST-MODIFIED:20261209T080452Z
+URL:https://www.pdufa.bio/pdufa/MLYS-lorundrostat
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

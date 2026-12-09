@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-f66cf457bcaebc972fa9@pdufa.bio
+DTSTAMP:20261209T080452Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:BMY PDUFA: Mezigdomide + carfilzomib + dexamethasone - RRMM (SUCCES
+ SOR-2)
+DESCRIPTION:Mezigdomide + carfilzomib + dexamethasone - RRMM (SUCCESSOR-2)\
+ , Bristol-Myers Squibb Company (BMY).\nFDA PDUFA goal date: May 13\, 2027.
+ \nStatus: Upcoming.\nApplication: NDA. Filed for: Relapsed or refractory m
+ ultiple myeloma\, with carfilzomib and dexamethasone.\nSource for the date
+ : https://www.sec.gov/Archives/edgar/data/14272/000001427226000018/a2026q2
+ ex991-filing.htm\npdufa.bio: https://www.pdufa.bio/pdufa/BMY-mezigdomide\n
+ All-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T080452Z
+URL:https://www.pdufa.bio/pdufa/BMY-mezigdomide
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

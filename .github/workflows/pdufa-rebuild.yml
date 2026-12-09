@@ -1346,8 +1346,12 @@ jobs:
       # 2026-12-06: a "Copy as Markdown" note on each open PDUFA event page (drug, goal day or window, status, sourced
       # application type and filed indication, primary source, canonical URL, "Source: pdufa.bio"), from the same
       # records as /calendar/upcoming-pdufa.csv. After every event-page writer. tests/test_copy_markdown.py.
-      - name: "Event pages: Copy as Markdown and sponsor cash from SEC filings"
-        run: python inject_copy_markdown.py && python build_sponsor_cash.py
+      # 2026-12-09 (David: "Build calendar downloads"): /calendar/pdufa.ics, a free feed of PDUFA goal dates (one event
+      # per application, so a moved date updates in place and a decision shows its outcome), plus an event.ics and an
+      # "Add to calendar" block on each open /pdufa page. Runs after Copy as Markdown and sponsor cash (its block sits after the Markdown one).
+      # tests/test_pdufa_ics.py.
+      - name: "Event pages: Copy as Markdown, Add to calendar and sponsor cash from SEC filings"
+        run: python inject_copy_markdown.py && python build_sponsor_cash.py && python build_pdufa_ics.py
 
       # 2026-11-27: the every-minute news watch (Vercel cron, api/cron/news-watch.mjs) listens for the rows armed in
       # this run's dataset (api/_watch_armed.mjs), and its "Just in" banner loads on the home page and every armed
@@ -1405,7 +1409,7 @@ jobs:
       # each held row and page back as last published; tests/test_upcoming_csv.py and test_copy_markdown.py recompute
       # both. Idempotent.
       - name: "Upcoming-PDUFA CSV and Copy as Markdown again, from the final dataset"
-        run: python build_upcoming_csv.py && python inject_copy_markdown.py && python build_sponsor_cash.py
+        run: python build_upcoming_csv.py && python inject_copy_markdown.py && python build_sponsor_cash.py && python build_pdufa_ics.py
 
       # 2026-11-27: the FDA label record on each approval page matches its page to the dataset, which later steps
       # (fix_dead_internal_links.py, the held-row quarantine) can still change. Write it once more from the final

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-d23736aee95ae6851c3b@pdufa.bio
+DTSTAMP:20261209T080452Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:JAZZ PDUFA: Cannabidiol oral capsule formulation (NDA)
+DESCRIPTION:Cannabidiol oral capsule formulation (NDA)\, Jazz Pharmaceutica
+ ls plc (JAZZ).\nFDA PDUFA goal date: April 16\, 2027.\nStatus: Upcoming.\n
+ Application: NDA. Filed for: Oral cannabidiol capsule for potential use in
+  existing Epidiolex formulations (indication not stated).\nSource for the 
+ date: https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a
+ 3q26earningsrelease.htm\npdufa.bio: https://www.pdufa.bio/pdufa/JAZZ-canna
+ bidiol-capsule\nAll-day\, on the US Eastern date. Facts only\, not investm
+ ent advice.
+LAST-MODIFIED:20261209T080452Z
+URL:https://www.pdufa.bio/pdufa/JAZZ-cannabidiol-capsule
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
