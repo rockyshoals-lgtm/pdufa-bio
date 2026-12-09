@@ -1474,7 +1474,7 @@
   {
    "date": "2026-12-09",
    "page": "/calendar",
-   "was": "Every “days left” countdown on the site (homepage, /calendar, event and ticker pages) counted from the reader’s own date. Between midnight in New York and midnight where the reader was, a reader west of New York saw one day too many (on the evening of December 8 Pacific time, Vanda’s December 12 date showed 5 days instead of 4). The data API’s t_minus counted from the UTC date and ran one day short each evening.",
+   "was": "Every “days left” countdown on the site (homepage, /calendar, event and ticker pages) counted from the reader’s own date. Between midnight in New York and midnight where the reader was, a reader west of New York saw one day too many (after 9 PM Pacific on December 8, Vanda’s December 12 date showed 4 days instead of 3), and a reader east of New York saw one day too few between their own midnight and New York’s. The data API’s t_minus counted from the UTC date and ran one day short each evening.",
    "now": "Every countdown and the API count from today’s date in New York, the same day the page’s Updated stamp names. The dates themselves were never wrong.",
    "source": "Review of the site's countdown code, December 9, 2026, prompted by an outside audit. The page's Updated stamp and every goal date are kept in Eastern time."
   }
