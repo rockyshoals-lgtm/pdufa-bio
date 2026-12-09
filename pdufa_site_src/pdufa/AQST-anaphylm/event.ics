@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-abc7e9585cab0c17906f@pdufa.bio
-DTSTAMP:20261209T133236Z
+DTSTAMP:20261209T161154Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:AQST PDUFA: Anaphylm (dibutepinephrine) sublingual film - NDA resub
@@ -17,7 +17,7 @@ DESCRIPTION:Anaphylm (dibutepinephrine) sublingual film - NDA resubmission\
  rchives/edgar/data/1398733/000139873326000058/a2026-10x19aquestivepduf.htm
  \npdufa.bio: https://www.pdufa.bio/pdufa/AQST-anaphylm\nAll-day\, on the U
  S Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261209T133236Z
+LAST-MODIFIED:20261209T161154Z
 URL:https://www.pdufa.bio/pdufa/AQST-anaphylm
 TRANSP:TRANSPARENT
 END:VEVENT

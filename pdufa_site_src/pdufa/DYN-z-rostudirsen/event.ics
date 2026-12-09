@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-971a249f13fb32a28af3@pdufa.bio
-DTSTAMP:20261209T105426Z
+DTSTAMP:20261209T161154Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:DYN PDUFA: Z-rostudirsen - Duchenne muscular dystrophy\, exon 51
@@ -16,7 +16,7 @@ DESCRIPTION:Z-rostudirsen - Duchenne muscular dystrophy\, exon 51\, Dyne Th
  s/edgar/data/1818794/000119312526323940/dyn-ex99_1.htm\npdufa.bio: https:/
  /www.pdufa.bio/pdufa/DYN-z-rostudirsen\nAll-day\, on the US Eastern date. 
  Facts only\, not investment advice.
-LAST-MODIFIED:20261209T105426Z
+LAST-MODIFIED:20261209T161154Z
 URL:https://www.pdufa.bio/pdufa/DYN-z-rostudirsen
 TRANSP:TRANSPARENT
 END:VEVENT
