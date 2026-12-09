@@ -27693,47 +27693,6 @@ export default [
   }
  },
  {
-  "id": "readout_iva_2026-12-31",
-  "t": "IVA",
-  "company": "Inventiva S.A.",
-  "d": "2026-12-31",
-  "dp": "quarter",
-  "name": "Lanifibranor NATiV3 (Phase 3) Phase 3 topline",
-  "type": "Readout",
-  "ta": "Hepatology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/23/3408877/0/en/inventiva-reports-unaudited-2026-third-quarter-financial-results.html",
-  "ua": "2026-11-25T20:40:23Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "MASH",
-   "market_cap_usd": null,
-   "program": "Lanifibranor",
-   "trial": "NATiV3 (Phase 3)",
-   "guided_precision": "quarter",
-   "guided_window": "2026-Q4",
-   "guided_label": "fourth quarter of 2026",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-23",
-   "guidance_text": "Topline results of the Phase 3 NATiV3 clinical trial are expected in the fourth quarter of 2026",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/23/3408877/0/en/inventiva-reports-unaudited-2026-third-quarter-financial-results.html",
-   "source": "company guidance (company release)",
-   "readout_described": "Phase 3 topline",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GlobeNewswire Inventiva Q3 release (Nov 23, 2026 16:05 ET; IVA Euronext Paris and NASDAQ): exact quote present; NATiV3 topline Q4 2026, not yet released.",
-   "date_history": [
-    {
-     "date": "2026-12-31",
-     "note": "created 2026-11-25 from the company's own statement (press release 2026-11-23)"
-    }
-   ],
-   "ta_basis": "Company release: indication stated as MASH",
-   "nct_stated": "NCT04849728",
-   "dedupe_note": "2026-11-27: the one record of the NATiV3 topline. Retired as duplicates of this row: readout_ivevf_2026-12-31 (same trial, same company, filed under the OTC symbol IVEVF; Inventiva lists as IVA on Euronext Paris and Nasdaq) and readout_iva_2027-09-15 (\"IVA337\", the registry row for NCT04849728, the same trial)."
-  },
-  "dm": "2026-12"
- },
- {
   "id": "readout_janx_2027-06-30",
   "t": "JANX",
   "company": "Janux Therapeutics, Inc.",
@@ -45172,7 +45131,20 @@ export default [
      "date": "2026-12-06",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "kind": "presentation",
+    "date": "2026-12-06",
+    "headline": "Elsunersen, a Novel Antisense Oligonucleotide, Demonstrates Consistently Well-Tolerated Seizure Reduction and Quality-of-Life Improvements in Children with Early Onset SCN2A Developmental and Epileptic Encephalopathy (AES 2026 poster)",
+    "url": "https://praxismedicines.com/wp-content/uploads/2026/12/AES2026_EMBRAVE-Part-A-Elsu-EAP-1.pdf",
+    "page": "https://praxismedicines.com/publication/elsunersen-a-novel-antisense-oligonucleotide-demonstrates-seizure-reduction-and-broad-functional-improvements-in-pediatric-participants-with-early-onset-scn2a-developmental-and-epileptic-encephalopa/",
+    "quote": "77% Placebo-adjusted seizure reduction, p=0.015",
+    "note": "Poster 2.156, Dec 6, 2026, 12:00-2:00 PM MST (2:00-4:00 PM ET), AES 2026, Denver. Posted on Praxis's Scientific Publications page; EMBRAVE Part A, 7 on elsunersen and 2 on sham. The poster also covers the expanded access program. Praxis had issued no press release on it as of Dec 9, 2026.",
+    "checked": "2026-12-09",
+    "reviewed": "2026-12-09",
+    "basis": "company's own posting of the presentation, read by hand and by an independent red team"
+   }
   }
  },
  {
@@ -45674,7 +45646,20 @@ export default [
      "date": "2026-12-03",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-12-01)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "kind": "presentation",
+    "date": "2026-12-03",
+    "headline": "Safety and Pharmacodynamics of ARO-ALK7, an siRNA Targeting Adipose Activin Receptor-like Kinase 7 (ALK7), in Adults with Obesity: Interim Phase 1/2a Results (WCIRDC 2026 poster, Part 1)",
+    "url": "https://ir.arrowheadpharma.com/static-files/09a40ffe-2dea-4405-be73-a5e71107779a",
+    "page": "https://ir.arrowheadpharma.com/events/event-details/world-congress-insulin-resistance-diabetes-cardiovascular-disease-wcirdc-2026",
+    "quote": "ARO-ALK7 produced deep and sustained reductions in adipose ALK7 mRNA and was generally well-tolerated in adults with obesity",
+    "note": "Poster Abstract #0062, Dec 3, 2026, 6:00 PM PT (9:00 PM ET), WCIRDC 2026, Los Angeles. Posted on Arrowhead's WCIRDC 2026 event page as the Part 1 poster; Arrowhead's Dec 3 press release covers the Part 2 tirzepatide combination, not this poster.",
+    "checked": "2026-12-09",
+    "reviewed": "2026-12-09",
+    "basis": "company's own posting of the presentation, read by hand and by an independent red team"
+   }
   }
  },
  {
