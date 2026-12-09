@@ -1,8 +1,78 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 122,
+ "consecutive_held_runs": 123,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
+  {
+   "source": "fda_press",
+   "row_id": "pdufa_dyn_2027-01-21",
+   "key": "press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+   "text": "Mon, 23 Nov 2026 'FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9' http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+   "first_seen": "2026-12-09T13:11:23Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:abs-201-headline",
+   "key": "abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
+   "text": "/drug/abs-201-headline fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain 'headline' appears with approval language",
+   "first_seen": "2026-12-09T13:11:23Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:licaminlimab-predict-1",
+   "key": "licaminlimab-predict-1|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
+   "text": "/drug/licaminlimab-predict-1 fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain 'predict' appears with approval language",
+   "first_seen": "2026-12-09T13:11:23Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:abs-201-headline",
+   "key": "abs-201-headline|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
+   "text": "/drug/abs-201-headline fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy- 'headline' appears with approval language",
+   "first_seen": "2026-12-09T13:11:23Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:ziftomenib-clinical",
+   "key": "ziftomenib-clinical|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
+   "text": "/drug/ziftomenib-clinical fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy- 'clinical' appears with approval language",
+   "first_seen": "2026-12-09T13:11:23Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:abs-201-headline",
+   "key": "abs-201-headline|fda-press:fda-approves-first-new-hormone-therapy-early-stage-breast-ca",
+   "text": "/drug/abs-201-headline fda-press:fda-approves-first-new-hormone-therapy-early-stage-breast-ca 'headline' appears with approval language",
+   "first_seen": "2026-12-09T13:11:23Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:alpha-lactalbumin-breast",
+   "key": "alpha-lactalbumin-breast|fda-press:fda-approves-first-new-hormone-therapy-early-stage-breast-ca",
+   "text": "/drug/alpha-lactalbumin-breast fda-press:fda-approves-first-new-hormone-therapy-early-stage-breast-ca 'breast' appears with approval language",
+   "first_seen": "2026-12-09T13:11:23Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:abs-201-headline",
+   "key": "abs-201-headline|fda-press:fda-approves-first-drug-treat-neurological-symptoms-type-3-g",
+   "text": "/drug/abs-201-headline fda-press:fda-approves-first-drug-treat-neurological-symptoms-type-3-g 'headline' appears with approval language",
+   "first_seen": "2026-12-09T13:11:23Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:abs-201-headline",
+   "key": "abs-201-headline|fda-oncology-notifications",
+   "text": "/drug/abs-201-headline fda-oncology-notifications 'headline' appears with approval language",
+   "first_seen": "2026-12-09T13:11:23Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:alpha-lactalbumin-breast",
+   "key": "alpha-lactalbumin-breast|fda-oncology-notifications",
+   "text": "/drug/alpha-lactalbumin-breast fda-oncology-notifications 'breast' appears with approval language",
+   "first_seen": "2026-12-09T13:11:23Z"
+  },
   {
    "source": "drug_pages",
    "row_id": "drug:alpha-lactalbumin-breast",

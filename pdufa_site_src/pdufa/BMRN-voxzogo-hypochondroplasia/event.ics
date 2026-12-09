@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-47bed356684657e33514@pdufa.bio
-DTSTAMP:20261209T105426Z
+DTSTAMP:20261209T125430Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:BMRN PDUFA: VOXZOGO (vosoritide) - hypochondroplasia (sNDA)
@@ -16,7 +16,7 @@ DESCRIPTION:VOXZOGO (vosoritide) - hypochondroplasia (sNDA)\, Biomarin Phar
  1/earningsrelease-2nov26ex991.htm\npdufa.bio: https://www.pdufa.bio/pdufa/
  BMRN-voxzogo-hypochondroplasia\nAll-day\, on the US Eastern date. Facts on
  ly\, not investment advice.
-LAST-MODIFIED:20261209T105426Z
+LAST-MODIFIED:20261209T125430Z
 URL:https://www.pdufa.bio/pdufa/BMRN-voxzogo-hypochondroplasia
 TRANSP:TRANSPARENT
 END:VEVENT

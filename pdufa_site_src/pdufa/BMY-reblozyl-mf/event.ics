@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-88b80b133ffd17f48a46@pdufa.bio
-DTSTAMP:20261209T105426Z
+DTSTAMP:20261209T125430Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:BMY PDUFA: Reblozyl (luspatercept) with a JAK inhibitor - myelofibr
@@ -18,7 +18,7 @@ DESCRIPTION:Reblozyl (luspatercept) with a JAK inhibitor - myelofibrosis-as
  s/edgar/data/14272/000001427226000018/a2026q2ex991-filing.htm\npdufa.bio: 
  https://www.pdufa.bio/pdufa/BMY-reblozyl-mf\nAll-day\, on the US Eastern d
  ate. Facts only\, not investment advice.
-LAST-MODIFIED:20261209T105426Z
+LAST-MODIFIED:20261209T125430Z
 URL:https://www.pdufa.bio/pdufa/BMY-reblozyl-mf
 TRANSP:TRANSPARENT
 END:VEVENT
