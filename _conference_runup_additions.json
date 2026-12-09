@@ -3837,6 +3837,26 @@
 "status": "pending",
 "ticker": "GLSI",
 "year": 2026
+},
+{
+"anchor": "2026-12-09",
+"anchor_basis": "earliest company release found reporting data from the meeting",
+"company": "Rigel Pharmaceuticals",
+"conf": "SABCS",
+"conf_full": "San Antonio Breast Cancer Symposium 2026",
+"found": "2026-12-09",
+"key": "RIGL|SABCS|2026",
+"meeting_code": "SABCS",
+"meeting_end": "2026-12-11",
+"meeting_source": "https://www.sabcs.org/",
+"meeting_start": "2026-12-08",
+"release_evidence": "d studies and new collaborations SOUTH SAN FRANCISCO, Calif., Dec. 9, 2026 /PRNewswire/ -- Rigel Pharmaceuticals, Inc. (Nasdaq: RIGL), a commercial stage biotechnology company focused on hematologic disorders and cancer, today highlighted new clinical ",
+"release_excerpt": "In a Phase 1/2 post hoc analysis, vepdegestrant showed a 61.5% clinical benefit rate and median progression-free survival of 5.5 months in 13 patients with ESR1-mutated disease previously treated with a SERD Final Phase 1b data for vepdegestrant plus palbociclib showed a 78.6% clinical benefit rate and median progression-free survival of 16.3 months in 14 patients with ESR1-mutated disease with a safety profile consistent with the known profiles of each agent Findings will inform Rigel's potential future vepdegestrant studies following prior SERD treatment and as combination therapy, including",
+"release_title": "Rigel Presents New Clinical Data Highlighting the Potential of VEPPANU™ (vepdegestrant) Following Prior SERD Treatment and as Combination Therapy with Palbociclib at SABCS 2026",
+"release_url": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+"status": "pending",
+"ticker": "RIGL",
+"year": 2026
 }
 ],
 "rules_version": 5,
