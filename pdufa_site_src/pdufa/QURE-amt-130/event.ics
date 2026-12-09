@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-b94957c2f7df86ce2949@pdufa.bio
+DTSTAMP:20261209T080452Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:QURE PDUFA: Ifezuntirgene inilparvovec (AMT-130) - Huntington's dis
+ ease
+DESCRIPTION:Ifezuntirgene inilparvovec (AMT-130) - Huntington's disease\, u
+ niQure N.V. (QURE).\nFDA PDUFA goal date: May 1\, 2027.\nStatus: Upcoming.
+ \nApplication: BLA. Filed for: Huntington's disease\, accelerated approval
+ .\nSource for the date: https://www.sec.gov/Archives/edgar/data/1590560/00
+ 0110465926120915/tm2628699d1_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/
+ pdufa/QURE-amt-130\nAll-day\, on the US Eastern date. Facts only\, not inv
+ estment advice.
+LAST-MODIFIED:20261209T080452Z
+URL:https://www.pdufa.bio/pdufa/QURE-amt-130
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

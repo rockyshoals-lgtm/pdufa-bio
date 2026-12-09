@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-da224981d4cf58771582@pdufa.bio
+DTSTAMP:20261209T080452Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:RHHBY PDUFA: Enspryng (satralizumab) - MOGAD (METEOROID)
+DESCRIPTION:Enspryng (satralizumab) - MOGAD (METEOROID)\, Roche Holding AG 
+ (RHHBY).\nFDA PDUFA goal date: January 10\, 2027.\nStatus: Upcoming.\nAppl
+ ication: sBLA. Filed for: Myelin oligodendrocyte glycoprotein antibody-ass
+ ociated disease (MOGAD).\nSource for the date: https://www.gene.com/media/
+ press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent\n
+ pdufa.bio: https://www.pdufa.bio/pdufa/RHHBY-enspryng-mogad\nAll-day\, on 
+ the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T080452Z
+URL:https://www.pdufa.bio/pdufa/RHHBY-enspryng-mogad
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

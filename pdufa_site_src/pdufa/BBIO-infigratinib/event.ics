@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-c6f9a3e6f4d0250df4bc@pdufa.bio
+DTSTAMP:20261209T080452Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:BBIO PDUFA: Oral infigratinib - achondroplasia in children (PROPEL 
+ 3)
+DESCRIPTION:Oral infigratinib - achondroplasia in children (PROPEL 3)\, Bri
+ dgeBio Pharma\, Inc. (BBIO).\nFDA PDUFA goal date: February 4\, 2027.\nSta
+ tus: Upcoming.\nApplication: NDA. Filed for: Achondroplasia in children.\n
+ Source for the date: https://www.sec.gov/Archives/edgar/data/1743881/00011
+ 4036126039334/ef20083591_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pduf
+ a/BBIO-infigratinib\nAll-day\, on the US Eastern date. Facts only\, not in
+ vestment advice.
+LAST-MODIFIED:20261209T080452Z
+URL:https://www.pdufa.bio/pdufa/BBIO-infigratinib
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-b47ff8307f587837975b@pdufa.bio
+DTSTAMP:20261209T080452Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:ZBIO PDUFA: Obexelimab - IgG4-related disease
+DESCRIPTION:Obexelimab - IgG4-related disease\, Zenas BioPharma\, Inc. (ZBI
+ O).\nFDA PDUFA goal date: May 27\, 2027.\nStatus: Upcoming.\nApplication: 
+ BLA. Filed for: Immunoglobulin G4-related disease (IgG4-RD).\nSource for t
+ he date: https://www.sec.gov/Archives/edgar/data/1953926/00011046592609543
+ 7/tm2622871d1_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/ZBIO-obex
+ elimab\nAll-day\, on the US Eastern date. Facts only\, not investment advi
+ ce.
+LAST-MODIFIED:20261209T080452Z
+URL:https://www.pdufa.bio/pdufa/ZBIO-obexelimab
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
