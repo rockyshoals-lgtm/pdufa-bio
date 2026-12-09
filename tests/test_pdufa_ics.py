@@ -72,22 +72,34 @@ def main():
     rows = U.load_rows()
     seen = set()
     want = []
-    for r, kind in P.selected(rows, today):
-        want.append((r, kind, P.uid(r, seen)))
+    for r, kind, partners in P.grouped(P.selected(rows, today)):
+        want.append((r, kind, P.uid(r, seen), partners))
+    # one FDA action shared by co-sponsors is one entry naming every ticker
+    docs = {}
+    for r, kind, u, partners in want:
+        if kind == "decided" and P.decision_doc(r):
+            k = (str(r.get("dcd") or r.get("d"))[:10], P.decision_doc(r), str(r.get("oc")))
+            if k in docs:
+                bad.append(f"one FDA action listed twice: {docs[k]} and {r.get('t')} ({k[1]})")
+            docs[k] = r.get("t")
+            e = by_uid.get(u, {})
+            for p in partners:
+                if str(p.get("t")) not in e.get("SUMMARY", ""):
+                    bad.append(f"{r.get('t')}: co-sponsor {p.get('t')} missing from the merged entry's title")
     open_n = 0
     # a moved or extended goal keeps its UID: the same row with another date, ticker and name gives the same one
-    for r, kind, u in want:
+    for r, kind, u, partners in want:
         moved = dict(r, d="2031-01-02", dcd="2031-01-02", t="ZZZZ", name="renamed at decision")
         if P.uid(moved, set()) != P.uid(r, set()):
             bad.append(f"{r.get('t')} {r.get('name')}: UID depends on the date")
             break
-    for r, kind, u in want:
+    for r, kind, u, partners in want:
         e = by_uid.get(u)
         tag = f"{r.get('t')} {r.get('d')} {r.get('name')}"
         if not e:
             bad.append(f"missing from the feed: {tag}")
             continue
-        lines, s, end, summary, notes = P.event(r, kind, today, u)
+        lines, s, end, summary, notes = P.event(r, kind, today, u, partners)
         exp = events("\r\n".join(lines) + "\r\n")[0]
         for k in ("DTSTART;VALUE=DATE", "DTEND;VALUE=DATE", "SUMMARY", "DESCRIPTION", "URL"):
             if e.get(k) != exp.get(k):
@@ -126,7 +138,7 @@ def main():
 
     # event pages: one block and one event.ics per open page, none elsewhere
     pages = {}
-    for r, kind, u in want:
+    for r, kind, u, partners in want:
         url = str(r.get("url") or "")
         if kind == "open" and url.startswith("/pdufa/"):
             f = os.path.join(SITE, url.strip("/"), "index.html")

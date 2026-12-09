@@ -128,7 +128,31 @@ def selected(rows, today):
     return out
 
 
-def event(r, kind, today, uid_):
+def decision_doc(r):
+    dd = r.get("_d") or {}
+    return U.https(dd.get("decision_source_url")) or U.https(dd.get("fda_action_source_url"))
+
+
+def grouped(sel):
+    """(row, kind, partner rows): one FDA action shared by co-sponsors (one decision document, one decision date,
+    one outcome) is one entry naming every ticker. The lead row is the one with its own decision or event page."""
+    groups, order = {}, []
+    for r, kind in sel:
+        doc = decision_doc(r) if kind == "decided" else ""
+        key = (kind, str(r.get("dcd") or r.get("d"))[:10], doc, str(r.get("oc"))) if doc else (id(r),)
+        if key not in groups:
+            groups[key] = []
+            order.append(key)
+        groups[key].append((r, kind))
+    out = []
+    for key in order:
+        g = sorted(groups[key], key=lambda x: (not str(x[0].get("url") or "").startswith(("/fda-decision/", "/pdufa/")),
+                                              str(x[0].get("t"))))
+        out.append((g[0][0], g[0][1], [x[0] for x in g[1:]]))
+    return out
+
+
+def event(r, kind, today, uid_, partners=()):
     """(VEVENT lines, start date, end date, summary, plain notes) for one row."""
     dd = r.get("_d") or {}
     tk, drug = str(r.get("t") or ""), drug_label(r)
@@ -141,6 +165,12 @@ def event(r, kind, today, uid_):
     at, fi = __import__("app_type_labels").fields(dd)
     goal = human_day(d) if dp == "day" else U.window_label(d, dp)
     notes = [f"{drug}, {company} ({tk})." if company else f"{drug} ({tk})."]
+    if partners:   # co-sponsors of the same FDA action: one entry, every ticker
+        sponsors = [(company or tk, tk)] + [(str(p.get("company") or p.get("t")), str(p.get("t"))) for p in partners]
+        notes = [f"{drug}, " + " and ".join(f"{c} ({t})" for c, t in sponsors) + "."]
+        tk_all = "/".join(t for _, t in sponsors)
+    else:
+        tk_all = tk
 
     if kind == "decided":
         when = str(r.get("dcd") or d)[:10]
@@ -151,8 +181,8 @@ def event(r, kind, today, uid_):
                   "unsourced": ", no source cited yet"}.get(k, "")
         if not dsrc and not caveat:
             caveat = ", no source cited yet"
-        # the date source is the goal's: a decision document in source_url is the decision's source, not the date's
-        # the goal's own source names the date; any other source on the row is shown as a further source
+        # the goal's own source names the date; any other source on the row (often the decision document itself)
+        # is shown as a further source unless it is the decision source
         su = U.https(dd.get("source_url"))
         src = U.https(dd.get("goal_source_url"))
         if su and su not in (src, dsrc):
@@ -160,7 +190,7 @@ def event(r, kind, today, uid_):
         dpage = os.path.join(SITE, "fda-decision", f"{tk}-{when}", "index.html")
         if os.path.exists(dpage):
             page = f"{BASE}/fda-decision/{tk}-{when}"
-        summary = f"{tk} FDA decision ({r.get('oc')}{caveat}): {drug}"
+        summary = f"{tk_all} FDA decision ({r.get('oc')}{caveat}): {drug}"
         notes.append(f"FDA decision: {r.get('oc')}{caveat}. Decision date on record: {human_day(when)}. "
                      f"The PDUFA goal date was {goal}.")
         if dsrc:
@@ -263,9 +293,9 @@ def main(dry=False):
     seen = set()
     feed_events, pages = [], {}
     counts = {"open": 0, "decided": 0, "withdrawn": 0}
-    for r, kind in selected(rows, today):
+    for r, kind, partners in grouped(selected(rows, today)):
         u = uid(r, seen)
-        lines, s, end, summary, notes = event(r, kind, today, u)
+        lines, s, end, summary, notes = event(r, kind, today, u, partners)
         feed_events.append(lines)
         counts[kind] += 1
         url = str(r.get("url") or "")
@@ -315,7 +345,7 @@ def main(dry=False):
         os.makedirs(os.path.dirname(FEED), exist_ok=True)
         io.open(FEED, "w", encoding="utf-8", newline="").write(ics)
     print(f"PDUFA calendar: {FEED_PATH} carries {sum(counts.values())} event(s) ({counts['open']} open, "
-          f"{counts['decided']} decided and {counts['withdrawn']} withdrawn in the last {BACKFILL_DAYS} days); "
+          f"{counts['decided']} decided (co-sponsors merged) and {counts['withdrawn']} withdrawn in the last {BACKFILL_DAYS} days); "
           f"Add to calendar on {placed} of {len(pages)} open event page(s); {changed} page(s) changed"
           + (" (dry run)" if dry else ""))
 

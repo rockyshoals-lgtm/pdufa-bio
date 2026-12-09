@@ -71,37 +71,18 @@ UID:pdufa-c3e09c8d24172736d71e@pdufa.bio
 DTSTAMP:20260825T211931Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
-SUMMARY:JAZZ FDA decision (Approved): Ziihera (zanidatamab-hrii) - (HERIZON
- -GEA-01)
+SUMMARY:JAZZ/ZYME FDA decision (Approved): Ziihera (zanidatamab-hrii) - (HE
+ RIZON-GEA-01)
 DESCRIPTION:Ziihera (zanidatamab-hrii) - (HERIZON-GEA-01)\, Jazz Pharmaceut
- icals plc (JAZZ).\nFDA decision: Approved. Decision date on record: August
-  25\, 2026. The PDUFA goal date was August 25\, 2026.\nSource for the deci
- sion: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761416
- Orig1s003ltr.pdf\nSource for the date: https://www.sec.gov/Archives/edgar/
- data/1937653/000193765326000033/ex991q12026_earningsxrelea.htm\npdufa.bio:
-  https://www.pdufa.bio/fda-decision/JAZZ-2026-08-25\nAll-day\, on the US E
- astern date. Facts only\, not investment advice.
+ icals plc (JAZZ) and Zymeworks Inc. (ZYME).\nFDA decision: Approved. Decis
+ ion date on record: August 25\, 2026. The PDUFA goal date was August 25\, 
+ 2026.\nSource for the decision: https://www.accessdata.fda.gov/drugsatfda_
+ docs/appletter/2026/761416Orig1s003ltr.pdf\nSource for the date: https://w
+ ww.sec.gov/Archives/edgar/data/1937653/000193765326000033/ex991q12026_earn
+ ingsxrelea.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/JAZZ-2026-08
+ -25\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
 LAST-MODIFIED:20260825T211931Z
 URL:https://www.pdufa.bio/fda-decision/JAZZ-2026-08-25
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:pdufa-acf1661c005155120c7f@pdufa.bio
-DTSTAMP:20260825T211931Z
-DTSTART;VALUE=DATE:20260825
-DTEND;VALUE=DATE:20260826
-SUMMARY:ZYME FDA decision (Approved): Ziihera (zanidatamab-hrii) - (HERIZON
- -GEA-01)
-DESCRIPTION:Ziihera (zanidatamab-hrii) - (HERIZON-GEA-01)\, Zymeworks Inc. 
- (ZYME).\nFDA decision: Approved. Decision date on record: August 25\, 2026
- . The PDUFA goal date was August 25\, 2026.\nSource for the decision: http
- s://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761416Orig1s003l
- tr.pdf\nSource for the date: https://www.sec.gov/Archives/edgar/data/19376
- 53/000193765326000033/ex991q12026_earningsxrelea.htm\npdufa.bio: https://w
- ww.pdufa.bio/fda-decision/ZYME-2026-08-25\nAll-day\, on the US Eastern dat
- e. Facts only\, not investment advice.
-LAST-MODIFIED:20260825T211931Z
-URL:https://www.pdufa.bio/fda-decision/ZYME-2026-08-25
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -263,35 +244,18 @@ UID:pdufa-ddccb84616365506d349@pdufa.bio
 DTSTAMP:20260927T040110Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
-SUMMARY:INCY FDA decision (Approved): Atebrioz (zilurgisertib)
-DESCRIPTION:Atebrioz (zilurgisertib)\, Incyte Corp (INCY).\nFDA decision: A
- pproved. Decision date on record: September 25\, 2026. The PDUFA goal date
-  was September 26\, 2026.\nSource for the decision: https://www.fda.gov/dr
- ugs/news-events-human-drugs/fda-approves-third-treatment-fibrodysplasia-os
- sificans-progressiva\nFurther source: https://www.sec.gov/Archives/edgar/d
- ata/1759425/000175942526000036/mirm-20260506xexx991.htm\npdufa.bio: https:
- //www.pdufa.bio/fda-decision/INCY-2026-09-25\nAll-day\, on the US Eastern 
- date. Facts only\, not investment advice.
+SUMMARY:INCY/MIRM FDA decision (Approved): Atebrioz (zilurgisertib)
+DESCRIPTION:Atebrioz (zilurgisertib)\, Incyte Corp (INCY) and Mirum Pharmac
+ euticals\, Inc. (MIRM).\nFDA decision: Approved. Decision date on record: 
+ September 25\, 2026. The PDUFA goal date was September 26\, 2026.\nSource 
+ for the decision: https://www.fda.gov/drugs/news-events-human-drugs/fda-ap
+ proves-third-treatment-fibrodysplasia-ossificans-progressiva\nFurther sour
+ ce: https://www.sec.gov/Archives/edgar/data/1759425/000175942526000036/mir
+ m-20260506xexx991.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/INCY-
+ 2026-09-25\nAll-day\, on the US Eastern date. Facts only\, not investment 
+ advice.
 LAST-MODIFIED:20260927T040110Z
 URL:https://www.pdufa.bio/fda-decision/INCY-2026-09-25
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:pdufa-b56e46f5d5f25f09650a@pdufa.bio
-DTSTAMP:20260927T040110Z
-DTSTART;VALUE=DATE:20260925
-DTEND;VALUE=DATE:20260926
-SUMMARY:MIRM FDA decision (Approved): Atebrioz (zilurgisertib)
-DESCRIPTION:Atebrioz (zilurgisertib)\, Mirum Pharmaceuticals\, Inc. (MIRM).
- \nFDA decision: Approved. Decision date on record: September 25\, 2026. Th
- e PDUFA goal date was September 26\, 2026.\nSource for the decision: https
- ://www.fda.gov/drugs/news-events-human-drugs/fda-approves-third-treatment-
- fibrodysplasia-ossificans-progressiva\nFurther source: https://www.sec.gov
- /Archives/edgar/data/1759425/000175942526000036/mirm-20260506xexx991.htm\n
- pdufa.bio: https://www.pdufa.bio/fda-decision/MIRM-2026-09-25\nAll-day\, o
- n the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20260927T040110Z
-URL:https://www.pdufa.bio/fda-decision/MIRM-2026-09-25
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -319,14 +283,15 @@ UID:pdufa-b709f37ac43d0b4c1d49@pdufa.bio
 DTSTAMP:20260905T203906Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
-SUMMARY:PFE FDA decision (Approved): Brepocitinib (VALOR)
-DESCRIPTION:Brepocitinib (VALOR)\, Pfizer Inc. (PFE).\nFDA decision: Approv
- ed. Decision date on record: August 27\, 2026. The PDUFA goal date was Q3 
- 2026.\nSource for the decision: https://www.accessdata.fda.gov/drugsatfda_
- docs/appletter/2026/220106Orig1s000ltr.pdf\nFurther source: https://www.se
- c.gov/Archives/edgar/data/1635088/000114036126007447/ef20066998_ex99-1.htm
- \npdufa.bio: https://www.pdufa.bio/fda-decision/PFE-2026-08-27\nAll-day\, 
- on the US Eastern date. Facts only\, not investment advice.
+SUMMARY:PFE/ROIV FDA decision (Approved): Brepocitinib (VALOR)
+DESCRIPTION:Brepocitinib (VALOR)\, Pfizer Inc. (PFE) and Roivant Sciences L
+ td. (ROIV).\nFDA decision: Approved. Decision date on record: August 27\, 
+ 2026. The PDUFA goal date was Q3 2026.\nSource for the decision: https://w
+ ww.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220106Orig1s000ltr.pd
+ f\nFurther source: https://www.sec.gov/Archives/edgar/data/1635088/0001140
+ 36126007447/ef20066998_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/fda-de
+ cision/PFE-2026-08-27\nAll-day\, on the US Eastern date. Facts only\, not 
+ investment advice.
 LAST-MODIFIED:20260905T203906Z
 URL:https://www.pdufa.bio/fda-decision/PFE-2026-08-27
 TRANSP:TRANSPARENT
@@ -347,23 +312,6 @@ DESCRIPTION:Rusfertide - (REVIVE)\, Protagonist Therapeutics Inc. (PTGX).\n
  e.
 LAST-MODIFIED:20260903T010624Z
 URL:https://www.pdufa.bio/fda-decision/PTGX-2026-08-28
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:pdufa-23476fc94a943c203bfa@pdufa.bio
-DTSTAMP:20260905T203906Z
-DTSTART;VALUE=DATE:20260827
-DTEND;VALUE=DATE:20260828
-SUMMARY:ROIV FDA decision (Approved): Brepocitinib - (VALOR)
-DESCRIPTION:Brepocitinib - (VALOR)\, Roivant Sciences Ltd. (ROIV).\nFDA dec
- ision: Approved. Decision date on record: August 27\, 2026. The PDUFA goal
-  date was Q3 2026.\nSource for the decision: https://www.accessdata.fda.go
- v/drugsatfda_docs/appletter/2026/220106Orig1s000ltr.pdf\nFurther source: h
- ttps://www.sec.gov/Archives/edgar/data/1635088/000114036126007447/ef200669
- 98_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/ROIV-2026-08-
- 27\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20260905T203906Z
-URL:https://www.pdufa.bio/fda-decision/ROIV-2026-08-27
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -489,39 +437,21 @@ UID:pdufa-7e161f2b6fdf94f3da8c@pdufa.bio
 DTSTAMP:20261017T042951Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
-SUMMARY:IRD FDA decision (Approved): Phentolamine ophthalmic solution 0.75%
+SUMMARY:IRD/VTRS FDA decision (Approved): Phentolamine ophthalmic solution 
+ 0.75%
 DESCRIPTION:Phentolamine ophthalmic solution 0.75%\, Opus Genetics\, Inc. (
- IRD).\nFDA decision: Approved. Decision date on record: October 16\, 2026.
-  The PDUFA goal date was October 17\, 2026.\nSource for the decision: http
- s://ir.opusgtx.com/press-releases/detail/546/opus-genetics-announces-fda-a
- pproval-of-phentolamine-ophthalmic-solution-0-75-for-the-treatment-of-pres
- byopia\nFurther source: https://ir.opusgtx.com/press-releases/detail/519/o
- pus-genetics-announces-fda-acceptance-of-supplemental-new-drug-application
- -for-phentolamine-ophthalmic-solution-0-75-for-the-treatment-of-presbyopia
- \npdufa.bio: https://www.pdufa.bio/fda-decision/IRD-2026-10-16\nAll-day\, 
- on the US Eastern date. Facts only\, not investment advice.
+ IRD) and Viatris Inc. (VTRS).\nFDA decision: Approved. Decision date on re
+ cord: October 16\, 2026. The PDUFA goal date was October 17\, 2026.\nSourc
+ e for the decision: https://ir.opusgtx.com/press-releases/detail/546/opus-
+ genetics-announces-fda-approval-of-phentolamine-ophthalmic-solution-0-75-f
+ or-the-treatment-of-presbyopia\nFurther source: https://ir.opusgtx.com/pre
+ ss-releases/detail/519/opus-genetics-announces-fda-acceptance-of-supplemen
+ tal-new-drug-application-for-phentolamine-ophthalmic-solution-0-75-for-the
+ -treatment-of-presbyopia\npdufa.bio: https://www.pdufa.bio/fda-decision/IR
+ D-2026-10-16\nAll-day\, on the US Eastern date. Facts only\, not investmen
+ t advice.
 LAST-MODIFIED:20261017T042951Z
 URL:https://www.pdufa.bio/fda-decision/IRD-2026-10-16
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:pdufa-b10d91d8f1829d625af4@pdufa.bio
-DTSTAMP:20261017T041858Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-SUMMARY:VTRS FDA decision (Approved): MR-141 (phentolamine ophthalmic solut
- ion 0.75%)
-DESCRIPTION:MR-141 (phentolamine ophthalmic solution 0.75%)\, Viatris Inc. 
- (VTRS).\nFDA decision: Approved. Decision date on record: October 16\, 202
- 6. The PDUFA goal date was October 17\, 2026.\nSource for the decision: ht
- tps://ir.opusgtx.com/press-releases/detail/546/opus-genetics-announces-fda
- -approval-of-phentolamine-ophthalmic-solution-0-75-for-the-treatment-of-pr
- esbyopia\nFurther source: https://www.sec.gov/Archives/edgar/data/1792044/
- 000179204426000010/exhibit991-4q25earningsrel.htm\npdufa.bio: https://www.
- pdufa.bio/fda-decision/VTRS-2026-10-16\nAll-day\, on the US Eastern date. 
- Facts only\, not investment advice.
-LAST-MODIFIED:20261017T041858Z
-URL:https://www.pdufa.bio/fda-decision/VTRS-2026-10-16
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
