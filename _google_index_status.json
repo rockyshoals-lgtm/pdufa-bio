@@ -42,10 +42,10 @@
 "verdict": "PASS"
 },
 "/calendar/2025": {
-"checked": "2026-12-07",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-09",
+"crawled": "2026-12-07",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/calendar/2026/august": {
 "checked": "2026-12-07",
@@ -174,25 +174,25 @@
 "verdict": "NEUTRAL"
 },
 "/condition/immunology": {
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/condition/infectious-disease": {
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/condition/obesity-metabolic": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/condition/ophthalmology": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -204,7 +204,7 @@
 "verdict": "PASS"
 },
 "/conference/AAAAI": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -216,7 +216,7 @@
 "verdict": "PASS"
 },
 "/conference/AACR-PANC": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -252,7 +252,7 @@
 "verdict": "NEUTRAL"
 },
 "/conference/ACAAI": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -558,9 +558,9 @@
 "verdict": "NEUTRAL"
 },
 "/conference/WMS": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/conference/WORLD": {
@@ -600,13 +600,13 @@
 "verdict": "PASS"
 },
 "/crl/2024": {
-"checked": "2026-12-05",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/2024/april": {
-"checked": "2026-12-05",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -2652,7 +2652,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bl-125764-2023-01-20": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -2670,21 +2670,21 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bl-125827-2025-07-21": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bl-125827-2026-04-10": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bl-125840-2026-02-07": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bl-125842-2025-07-09": {
@@ -2706,9 +2706,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-125522-2015-08-27": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761027-2025-06-26": {
@@ -2730,9 +2730,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761062-2017-07-13": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761066-2018-03-23": {
@@ -2742,7 +2742,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761073-2018-05-25": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -2754,9 +2754,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761082-2018-05-10": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761082-2019-06-11": {
@@ -2796,9 +2796,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761091-2018-03-30": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761115-2019-01-17": {
@@ -2838,7 +2838,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761147-2024-04-05": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -2856,9 +2856,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761148-2021-08-03": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761151-2022-05-12": {
@@ -2928,7 +2928,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761211-2025-08-06": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -2940,9 +2940,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761215-2021-12-17": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761219-2021-11-24": {
@@ -2958,15 +2958,15 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761225-2022-03-31": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761225-2023-04-12": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761240-2022-04-29": {
@@ -3000,7 +3000,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761266-2026-06-23": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -3054,7 +3054,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761303-2025-07-30": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3072,7 +3072,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761306-2023-09-28": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3090,7 +3090,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761308-2026-07-09": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3126,9 +3126,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761320-2025-12-30": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761326-2024-07-10": {
@@ -3198,7 +3198,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761377-2024-06-27": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3246,7 +3246,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761424-2025-03-13": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3276,9 +3276,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761440-2025-10-23": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761451-2025-10-10": {
@@ -3288,9 +3288,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761458-2025-12-16": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761459-2026-04-22": {
@@ -3306,19 +3306,19 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761462-2025-10-31": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761463-2025-09-22": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761471-2025-12-30": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3330,7 +3330,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/bla-761524-2026-11-13": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3342,7 +3342,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-022231-2009-11-04": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3354,7 +3354,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-022231-2022-02-18": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3426,7 +3426,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-201848-2013-09-12": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3438,13 +3438,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-202049-2019-06-19": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-202158-2013-11-04": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3480,13 +3480,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-202971-2012-07-26": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-203202-2012-03-28": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3582,7 +3582,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-205054-2015-05-29": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3606,7 +3606,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-205508-2025-07-28": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3666,7 +3666,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-206610-2017-02-01": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3678,7 +3678,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-206610-2019-06-06": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3828,7 +3828,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-208564-2017-05-05": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3870,19 +3870,19 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-208969-2017-02-17": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-209128-2017-10-11": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-209191-2017-11-03": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -3900,7 +3900,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-209354-2018-06-15": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3912,7 +3912,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-209471-2017-12-22": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -3978,37 +3978,37 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-210063-2017-10-26": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-210136-2018-01-19": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-210136-2020-12-01": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-210136-2021-12-15": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-210168-2024-03-22": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-210168-2025-06-20": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4056,9 +4056,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-210583-2019-03-22": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-210605-2018-05-17": {
@@ -4074,7 +4074,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-210649-2018-03-13": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4092,9 +4092,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-210735-2018-04-26": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-210735-2019-01-15": {
@@ -4122,7 +4122,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-210852-2019-05-03": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4134,9 +4134,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-210852-2020-05-21": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-210852-2020-11-06": {
@@ -4218,9 +4218,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-211302-2020-01-28": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-211321-2019-03-29": {
@@ -4242,7 +4242,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-211413-2019-12-26": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -4260,7 +4260,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-211746-2019-06-20": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4272,7 +4272,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-211964-2020-11-06": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4284,19 +4284,19 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-211988-2019-04-30": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-211988-2020-06-26": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-212045-2020-02-28": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4368,15 +4368,15 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-212849-2022-02-18": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-212854-2019-11-22": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-212854-2020-11-13": {
@@ -4434,7 +4434,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-213135-2020-03-13": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4452,13 +4452,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-213378-original-1-2020-11-13": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-213426-2020-06-15": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4470,33 +4470,33 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-213586-2022-04-15": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-213593-2021-01-28": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-213645-2021-04-29": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-213895-2020-03-20": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-213931-2021-07-28": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-213953-2021-10-22": {
@@ -4512,15 +4512,15 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-213976-2021-12-17": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-214012-2020-12-18": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-214273-2021-05-28": {
@@ -4554,9 +4554,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-214439-2021-04-22": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-214520-2021-02-26": {
@@ -4578,7 +4578,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-214581-2021-02-12": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4620,21 +4620,21 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-214835-2022-07-15": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-214835-2023-07-27": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-214860-2022-06-15": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-214927-2021-06-17": {
@@ -4656,15 +4656,15 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-215000-2021-04-30": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-215029-2024-07-11": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-215040-2023-05-05": {
@@ -4674,9 +4674,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-215064-2022-02-26": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-215092-2021-11-09": {
@@ -4692,9 +4692,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-215179-2021-06-24": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-215179-2022-04-14": {
@@ -4716,13 +4716,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-215244-2025-05-15": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-215291-2024-01-17": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -4746,13 +4746,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-215455-2024-08-08": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-215559-2022-12-23": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4764,7 +4764,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-215644-2025-06-25": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4776,7 +4776,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-215749-2024-03-07": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4788,7 +4788,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-215818-2025-04-25": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4836,13 +4836,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-216442-2025-04-02": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-216442-2026-03-16": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -4854,13 +4854,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-216490-2023-04-28": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-216586-2024-05-16": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4932,13 +4932,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-217225-s-001-2024-11-15": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-217294-2024-01-12": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -4956,9 +4956,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-217363-2026-05-15": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-217379-2024-06-14": {
@@ -4980,7 +4980,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-217556-2024-02-22": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5016,7 +5016,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-218223-2024-03-08": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5034,9 +5034,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-218317-2024-05-24": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-218317-2025-10-21": {
@@ -5052,15 +5052,15 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-218345-2025-04-02": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-218353-2025-04-25": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-218408-2024-03-27": {
@@ -5094,13 +5094,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-218592-2025-04-25": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-218600-2024-10-21": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5142,9 +5142,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-218762-2024-04-17": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-218762-2024-12-05": {
@@ -5172,13 +5172,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-218923-2024-10-10": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-218923-2025-07-30": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5190,7 +5190,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-219029-2025-05-29": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -5232,9 +5232,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-219398-2026-01-28": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-219624-2025-12-23": {
@@ -5250,13 +5250,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-219846-2025-10-23": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-219870-2026-01-30": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5304,13 +5304,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-220304-2026-04-23": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/letter/nda-220381-2026-07-29": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5334,7 +5334,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/offices": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5382,7 +5382,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/phrase/confirmatory-trial": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5400,13 +5400,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/phrase/dissolution": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/phrase/drug-master-file": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5424,7 +5424,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/phrase/form-fda-483": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5448,13 +5448,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/phrase/liver-injury": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/phrase/microbiology": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -5472,13 +5472,13 @@
 "verdict": "NEUTRAL"
 },
 "/crl/phrase/qt": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/phrase/rems": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5526,7 +5526,7 @@
 "verdict": "PASS"
 },
 "/decisions/2025": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5538,7 +5538,7 @@
 "verdict": "PASS"
 },
 "/decisions/approvals": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -5670,7 +5670,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": "2026-12-01",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -5754,7 +5754,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/acaai-2027": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5935,6 +5935,12 @@
 },
 "/drug/alpha-1-mp": {
 "checked": "2026-12-07",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/alpha-lactalbumin-breast": {
+"checked": "2026-12-08",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -6180,7 +6186,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/asbmr-2027": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -11484,7 +11490,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/wms-32": {
-"checked": "2026-12-01",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -16656,9 +16662,9 @@
 "verdict": "PASS"
 },
 "/fda-decision/RHHBY-2026-12-04": {
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/ROIV-2026-08-27": {
@@ -17058,7 +17064,7 @@
 "verdict": "PASS"
 },
 "/learn/what-is-a-crl": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "crawled": "2026-12-03",
 "state": "Crawled - currently not indexed",
 "verdict": "NEUTRAL"
@@ -17556,10 +17562,10 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/CAMRF-cam2029-acromegaly": {
-"checked": "2026-12-07",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-09",
+"crawled": "2026-12-07",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/pdufa/CAPR": {
 "checked": "2026-12-07",
@@ -17706,10 +17712,10 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/HNSBF-imlifidase": {
-"checked": "2026-12-07",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-09",
+"crawled": "2026-12-07",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/pdufa/HRMY": {
 "checked": "2026-12-07",
@@ -18408,40 +18414,40 @@
 "verdict": "PASS"
 },
 "/readouts/2027/june": {
-"checked": "2026-12-07",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-09",
+"crawled": "2026-12-07",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/readouts/2027/march": {
-"checked": "2026-12-07",
-"crawled": null,
-"state": "URL is unknown to Google",
-"verdict": "NEUTRAL"
+"checked": "2026-12-09",
+"crawled": "2026-12-07",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/readouts/2027/may": {
-"checked": "2026-12-07",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-09",
+"crawled": "2026-12-07",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/readouts/2027/november": {
-"checked": "2026-12-07",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-09",
+"crawled": "2026-12-07",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/readouts/2027/october": {
-"checked": "2026-12-07",
-"crawled": null,
-"state": "URL is unknown to Google",
-"verdict": "NEUTRAL"
+"checked": "2026-12-09",
+"crawled": "2026-12-07",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/readouts/2027/september": {
-"checked": "2026-12-07",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-09",
+"crawled": "2026-12-07",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/readouts/oncology": {
 "checked": "2026-12-02",
