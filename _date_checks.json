@@ -2403,18 +2403,11 @@
    }
   },
   "readout_rigl_2026-12-10": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-26",
-    "verdict": "CONFIRMED",
-    "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-    "by": "manual",
-    "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
-   }
+   "source": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+   "by": "manual",
+   "note": "Rigel Dec 9 08:05 ET release reports P4-14-19 post hoc results; marked Reported Dec 9"
   },
   "readout_stok_2026-12-07": {
    "checked": "2026-11-26",
@@ -6870,30 +6863,16 @@
   "readout_rigl_2026-12-10-vepdegestr": {
    "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-12-02",
-    "verdict": "CONFIRMED",
-    "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-    "by": "red_team_at_apply",
-    "note": "red team CONFIRMED before apply"
-   }
+   "source": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+   "by": "manual",
+   "note": "Rigel Dec 9 08:05 ET release reports P4-14-10 final Phase 1b results; marked Reported Dec 9"
   },
   "readout_rigl_2026-12-11": {
    "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-12-02",
-    "verdict": "CONFIRMED",
-    "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-    "by": "red_team_at_apply",
-    "note": "red team CONFIRMED before apply"
-   }
+   "source": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+   "by": "manual",
+   "note": "Dec 9 release lists P5-10-19 Fri Dec 11 12:30-2:00 PM CT, no results; stays Guided"
   },
   "readout_nvs_2026-12-09-ribociclib": {
    "checked": "2026-12-09",

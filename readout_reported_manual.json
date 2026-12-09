@@ -1486,6 +1486,28 @@
    "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418125/0/en/briacell-highlights-sabcs-2026-posters-including-late-breaking-phase-3-biomarker-analysis.html",
    "guided_window": "2026-12-09",
    "note": "readout mine 2026-12-09, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_rigl_2026-12-10",
+   "t": "RIGL",
+   "drug": "vepdegestrant (VEPPANU)",
+   "reported_date": "2026-12-09",
+   "outcome": "reported",
+   "summary": "Rigel Pharmaceuticals, Inc. reported this readout on 2026-12-09: “Rigel Presents New Clinical Data Highlighting the Potential of VEPPANU™ (vepdegestrant) Following Prior SERD Treatment and as Combination Therapy with Palbociclib at SABCS 2026” (company press release (PR Newswire)).",
+   "source_url": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+   "guided_window": "2026-12-10",
+   "note": "readout mine 2026-12-09, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_rigl_2026-12-10-vepdegestr",
+   "t": "RIGL",
+   "drug": "vepdegestrant (VEPPANU) + palbociclib",
+   "reported_date": "2026-12-09",
+   "outcome": "reported",
+   "summary": "Rigel Pharmaceuticals, Inc. reported this readout on 2026-12-09: “Rigel Presents New Clinical Data Highlighting the Potential of VEPPANU™ (vepdegestrant) Following Prior SERD Treatment and as Combination Therapy with Palbociclib at SABCS 2026” (company press release (PR Newswire)).",
+   "source_url": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+   "guided_window": "2026-12-10",
+   "note": "readout mine 2026-12-09, red-teamed against the company's release"
   }
  ]
 }

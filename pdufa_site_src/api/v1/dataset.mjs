@@ -34540,15 +34540,15 @@ export default [
   "id": "readout_rigl_2026-12-10",
   "t": "RIGL",
   "company": "Rigel Pharmaceuticals, Inc.",
-  "d": "2026-12-10",
+  "d": "2026-12-09",
   "dp": "day",
   "name": "vepdegestrant (VEPPANU) VERITAC Phase 1/2 (Phase 2 expansion cohort) new data, SABCS…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+  "ua": "2026-12-09T16:06:37Z",
   "_d": {
    "nct_id": null,
    "indication": "ESR1-mutated ER+/HER2- advanced breast cancer after prior SERD",
@@ -34570,9 +34570,16 @@ export default [
     {
      "date": "2026-12-10",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-24)"
+    },
+    {
+     "date": "2026-12-09",
+     "changed": "2026-12-09",
+     "why": "The company's release of 2026-12-09 reports this readout; a reported row carries the day it was reported. Was 2026-12-10 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as ESR1-mutated ER+/HER2- advanced breast cancer after prior SERD"
+   "ta_basis": "Company release: indication stated as ESR1-mutated ER+/HER2- advanced breast cancer after prior SERD",
+   "review": "Rigel Pharmaceuticals, Inc. reported this readout on 2026-12-09: “Rigel Presents New Clinical Data Highlighting the Potential of VEPPANU™ (vepdegestrant) Following Prior SERD Treatment and as Combination Therapy with Palbociclib at SABCS 2026” (company press release (PR Newswire)).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html"
   }
  },
  {
@@ -46980,15 +46987,15 @@ export default [
   "id": "readout_rigl_2026-12-10-vepdegestr",
   "t": "RIGL",
   "company": "Rigel Pharmaceuticals, Inc.",
-  "d": "2026-12-10",
+  "d": "2026-12-09",
   "dp": "day",
   "name": "vepdegestrant (VEPPANU) + palbociclib Phase 1b combination cohort Final safety and…",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-  "ua": "2026-12-02T06:47:52Z",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+  "ua": "2026-12-09T16:06:37Z",
   "_d": {
    "nct_id": null,
    "indication": "ER+/HER2- metastatic, recurrent or locally advanced unresectable breast cancer",
@@ -47010,8 +47017,15 @@ export default [
     {
      "date": "2026-12-10",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-24)"
+    },
+    {
+     "date": "2026-12-09",
+     "changed": "2026-12-09",
+     "why": "The company's release of 2026-12-09 reports this readout; a reported row carries the day it was reported. Was 2026-12-10 (day)."
     }
-   ]
+   ],
+   "review": "Rigel Pharmaceuticals, Inc. reported this readout on 2026-12-09: “Rigel Presents New Clinical Data Highlighting the Potential of VEPPANU™ (vepdegestrant) Following Prior SERD Treatment and as Combination Therapy with Palbociclib at SABCS 2026” (company press release (PR Newswire)).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html"
   }
  },
  {
