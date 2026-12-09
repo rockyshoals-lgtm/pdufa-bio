@@ -1519,6 +1519,28 @@
    "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418168/0/en/clywedog-reports-symptom-benefit-following-gluten-challenge-in-a-phase-1-study-of-vtp-1000-in-celiac-disease-patients.html",
    "guided_window": "",
    "note": "readout mine 2026-12-09, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_prqr_2026-12-31",
+   "t": "PRQR",
+   "drug": "AX-0810 (NTCP-targeting RNA editing oligonucleotide)",
+   "reported_date": "2026-12-09",
+   "outcome": "reported",
+   "summary": "ProQR Therapeutics N.V. reported this readout on 2026-12-09: “ProQR Announces Positive Full Phase 1 Results for AX-0810 and Additional Preclinical Proof of Concept for AX-0811 in Cholestatic Disease” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418769/33039/en/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease.html",
+   "guided_window": "2026-12-09",
+   "note": "readout mine 2026-12-09, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_acrv_2026-12-31",
+   "t": "ACRV",
+   "drug": "ACR-368 (prexasertib)",
+   "reported_date": "2026-12-09",
+   "outcome": "reported",
+   "summary": "Acrivon Therapeutics, Inc. reported this readout on 2026-12-09: “ACR-368 Interim Analysis of Phase 2 Without Patient Selection Did Not Meet Clinical Bar; Company Refocusing Resources Towards Wholly Owned Clinical Programs” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418748/0/en/acr-368-interim-analysis-of-phase-2-without-patient-selection-did-not-meet-clinical-bar-company-refocusing-resources-towards-wholly-owned-clinical-programs.html",
+   "guided_window": "2026-Q4",
+   "note": "readout mine 2026-12-09, red-teamed against the company's release"
   }
  ]
 }
