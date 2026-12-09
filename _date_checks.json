@@ -1584,11 +1584,11 @@
    "note": "Viking Q3 (10-28): 'The company expects the results from Part 2 of this study to be available in 2027.' 11-15 ObesityWeek release reports no maintenance-study results."
   },
   "readout_bsem_2026-09-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/12/3402222/0/en/biostem-technologies-reports-third-quarter-2026-financial-results-grows-hospital-revenue-for-second-consecutive-quarter-as-customers-expand-use-of-portfolio.html",
-   "by": "red team 2026-11-17",
-   "note": "BioStem Q3 (11-12): 'Top-line results from the Company's VLU study scheduled to be reported at the Innovations in Wound Healing meeting in early December' (curly apostrophe). No VLU results release fo"
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418081/0/en/biostem-technologies-announces-positive-top-line-results-from-multicenter-randomized-controlled-trial-of-bioretain-placental-allograft-in-venous-leg-ulcers.html",
+   "by": "manual",
+   "note": "Reported Dec 9"
   },
   "readout_crbp_2027-03-31": {
    "checked": "2026-11-17",
@@ -1626,18 +1626,11 @@
    }
   },
   "readout_mbx_2026-12-31": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398915/0/en/mbx-biosciences-reports-third-quarter-2026-financial-results-and-corporate-highlights.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-17",
-    "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398915/0/en/mbx-biosciences-reports-third-quarter-2026-financial-results-and-corporate-highlights.html",
-    "by": "red team 2026-11-17",
-    "note": "MBX Q3 (11-09) subtitle: '12-week MAD (Part C) data for MBX 4291, a GLP-1/GIP co-agonist prodrug for obesity designed for once-monthly dosing, on track for Q4 2026'; body: 'remains on track to report"
-   }
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html",
+   "by": "manual",
+   "note": "Reported Dec 9"
   },
   "readout_mtva_2027-03-31": {
    "checked": "2026-11-17",
@@ -2355,17 +2348,10 @@
   },
   "readout_bctx_2026-12-11": {
    "checked": "2026-12-09",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-12-02",
-    "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
-    "by": "manual",
-    "note": "Release prints 'Friday December 9, 2026, 5:00 - 6:30 PM CST' for poster P2-10-01; Dec 9, 2026 is a Wednesday. SABCS 2026 program: Poster Session 2 is Wednesday Dec 9, 5:00-6:30 PM CST, and the same release dates a P1 poster Wednesday December 9. Dec 9 holds; the weekday in the release is a typo."
-   }
+   "verdict": "FIXED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418125/0/en/briacell-highlights-sabcs-2026-posters-including-late-breaking-phase-3-biomarker-analysis.html",
+   "by": "manual",
+   "note": "Reported Dec 9; poster number P2-9-30 (was P2-10-01)"
   },
   "readout_beam_2026-12-15-ristogloge": {
    "checked": "2026-12-09",
@@ -3893,18 +3879,11 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_dnth_2026-12-31": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395769/0/en/dianthus-therapeutics-highlights-recent-business-achievements-and-reports-q3-2026-financial-results.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-26",
-    "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395769/0/en/dianthus-therapeutics-highlights-recent-business-achievements-and-reports-q3-2026-financial-results.html",
-    "by": "red team 2026-11-26",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   }
+   "source": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm",
+   "by": "manual",
+   "note": "Reported Dec 9 (8-K Ex 99.1)"
   },
   "readout_dnth_2028-12-31": {
    "checked": "2026-12-08",

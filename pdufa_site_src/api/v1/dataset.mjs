@@ -6802,14 +6802,14 @@ export default [
   "t": "BSEM",
   "company": "BioStem Technologies, Inc.",
   "d": "2026-12-09",
-  "dp": "month",
+  "dp": "day",
   "name": "VLU study topline (Innovations in Wound Healing meeting)",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402222/0/en/biostem-technologies-reports-third-quarter-2026-financial-results-grows-hospital-revenue-for-second-consecutive-quarter-as-customers-expand-use-of-portfolio.html",
-  "ua": "2026-08-03T01:55:49Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/09/3418081/0/en/biostem-technologies-announces-positive-top-line-results-from-multicenter-randomized-controlled-trial-of-bioretain-placental-allograft-in-venous-leg-ulcers.html",
+  "ua": "2026-12-09T13:08:03Z",
   "_d": {
    "nct_id": null,
    "indication": null,
@@ -6832,19 +6832,26 @@ export default [
      "date": "2026-12-09",
      "changed": "2026-11-29",
      "why": "Tightened to the meeting the sponsor named (whinnovations.com states the meeting is December 6-9, 2026, Hawks Cay Resort, Duck Key, Florida). Was 2026-12-31 (month, early December, at the Innovations in Wound Healing meeting)."
+    },
+    {
+     "date": "2026-12-09",
+     "changed": "2026-12-09",
+     "why": "The company's release of 2026-12-09 reports this readout; a reported row carries the day it was reported. Was 2026-12-09 (month)."
     }
    ],
    "guided_window": "2026-12-06..2026-12-09",
    "guided_label": "Innovations in Wound Healing meeting, December 6-9, 2026",
    "guidance_text": "Top-line results from the Company's VLU study scheduled to be reported at the Innovations in Wound Healing meeting in early December",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3402222/0/en/biostem-technologies-reports-third-quarter-2026-financial-results-grows-hospital-revenue-for-second-consecutive-quarter-as-customers-expand-use-of-portfolio.html",
-   "red_team": "2026-11-29: sponsor release re-opened and the meeting dates read on the organizer's site by an independent pass. 2026-11-17: stale-window check; source re-opened by an independent red-team pass. Opened BioStem's Q3 release (dateline Nov. 12, 2026): 'Top-line results from the Company's VLU study scheduled to be reported at the Innovations in Wound Healing meeting in early December' is verbatim (page uses a curly apostrophe). Label and December 2026 window match; the release gives no\u2026",
+   "red_team": "2026-11-29: sponsor release re-opened and the meeting dates read on the organizer's site by an independent pass. 2026-11-17: stale-window check; source re-opened by an independent red-team pass. Opened BioStem's Q3 release (dateline Nov. 12, 2026): 'Top-line results from the Company's VLU study scheduled to be reported at the Innovations in Wound Healing meeting in early December' is verbatim (page uses a curly apostrophe). Label and December 2026 window match; the release gives no…",
    "date_quote": "Top-line results from the Company's VLU study scheduled to be reported at the Innovations in Wound Healing meeting in early December",
    "meeting_dates": "whinnovations.com states the meeting is December 6-9, 2026, Hawks Cay Resort, Duck Key, Florida",
    "meeting_dates_url": "https://whinnovations.com/",
-   "session_note": "the meeting schedule (whinnovations.com/schedule) names no BioStem or VLU session, so no presentation day is published"
-  },
-  "dm": "2026-12"
+   "session_note": "the meeting schedule (whinnovations.com/schedule) names no BioStem or VLU session, so no presentation day is published",
+   "review": "BioStem Technologies, Inc. reported this readout on 2026-12-09: “today announced positive top-line results from BR-AC-VLU-101” (company release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418081/0/en/biostem-technologies-announces-positive-top-line-results-from-multicenter-randomized-controlled-trial-of-bioretain-placental-allograft-in-venous-leg-ulcers.html",
+   "program": "BioRetain BR-AC placental allograft"
+  }
  },
  {
   "id": "readout_mnkd_2026-09-30",
@@ -24916,9 +24923,9 @@ export default [
   "type": "Readout",
   "ta": "Metabolic",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417760/0/en/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9.html",
-  "ua": "2026-12-08T21:52:56Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html",
+  "ua": "2026-12-09T13:08:03Z",
   "_d": {
    "nct_id": null,
    "indication": "obesity",
@@ -24927,14 +24934,14 @@ export default [
    "trial": "Phase 1 MAD (Part C, Cohort 1)",
    "guided_precision": "day",
    "guided_window": "2026-12-09",
-   "guided_label": "will host a conference call and webcast at 8:00 a.m.\u2026",
+   "guided_label": "will host a conference call and webcast at 8:00 a.m.…",
    "guided_form": "press release",
    "guided_filed": "2026-12-08",
    "guidance_text": "MBX Biosciences to Report Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity on Wednesday, December 9",
    "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417760/0/en/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9.html",
    "source": "company guidance (company release)",
    "readout_described": "Topline 12-week results",
-   "red_team": "2026-12-08: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Dec. 8, 2026 GlobeNewswire release (WebFetch, read in full): og:title matches the quote exactly (yes/no check); body: conference call and webcast 'at 8:00 a.m. Eastern Time on Wednesday, December 9, 2026'; topline 12-week results from MAD Part C of the Phase 1 trial of MBX 4291 in\u2026",
+   "red_team": "2026-12-08: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Dec. 8, 2026 GlobeNewswire release (WebFetch, read in full): og:title matches the quote exactly (yes/no check); body: conference call and webcast 'at 8:00 a.m. Eastern Time on Wednesday, December 9, 2026'; topline 12-week results from MAD Part C of the Phase 1 trial of MBX 4291 in…",
    "date_history": [
     {
      "date": "2026-12-31",
@@ -24943,11 +24950,18 @@ export default [
     {
      "date": "2026-12-09",
      "changed": "2026-12-08",
-     "why": "Re-sourced to the company's newest statement (press release 2026-12-08): \u201cwill host a conference call and webcast at 8:00 a.m.\u2026\u201d. Was 2026-12-31 (quarter)."
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-08): “will host a conference call and webcast at 8:00 a.m.…”. Was 2026-12-31 (quarter)."
+    },
+    {
+     "date": "2026-12-09",
+     "changed": "2026-12-09",
+     "why": "The company's release of 2026-12-09 reports this readout; a reported row carries the day it was reported. Was 2026-12-09 (day)."
     }
    ],
    "ta_basis": "Company release: indication stated as obesity",
-   "date_quote": "at 8:00 a.m. Eastern Time on Wednesday, December 9, 2026"
+   "date_quote": "at 8:00 a.m. Eastern Time on Wednesday, December 9, 2026",
+   "review": "MBX Biosciences, Inc. reported this readout on 2026-12-09: “today announced preliminary 12-week results from two multiple ascending dose (MAD) cohorts (C1 and C2)” (company release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html"
   }
  },
  {
@@ -26273,13 +26287,13 @@ export default [
   "company": "BriaCell Therapeutics Corp.",
   "d": "2026-12-09",
   "dp": "day",
-  "name": "Bria-IMT Bria-ABC, Phase 3 PD-L1 CPS and TMB exploratory correlates of overall survival,\u2026",
+  "name": "Bria-IMT Bria-ABC, Phase 3 PD-L1 CPS and TMB exploratory correlates of overall survival,…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/09/3418125/0/en/briacell-highlights-sabcs-2026-posters-including-late-breaking-phase-3-biomarker-analysis.html",
+  "ua": "2026-12-09T13:08:03Z",
   "_d": {
    "nct_id": null,
    "indication": "metastatic breast cancer",
@@ -26288,14 +26302,14 @@ export default [
    "trial": "Phase 3 Bria-ABC",
    "guided_precision": "day",
    "guided_window": "2026-12-09",
-   "guided_label": "December 9, 2026, 5:00-6:30 PM CST (SABCS Poster Session\u2026",
+   "guided_label": "December 9, 2026, 5:00-6:30 PM CST (SABCS Poster Session…",
    "guided_form": "press release",
    "guided_filed": "2026-11-24",
    "guidance_text": "Friday December 9, 2026, 5:00 - 6:30 PM CST",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
    "source": "company guidance (company release)",
-   "readout_described": "PD-L1 CPS and TMB exploratory correlates of overall survival, SABCS poster P2-10-01",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BriaCell 11/24/2026 release lists late-breaking P2-10-01 (PD-L1 CPS/TMB exploratory OS correlates, 228 Bria-ABC Phase 3 patients) as 'Friday December 9, 2026, 5:00 - 6:30 PM CST'. The SABCS 2026 program (sabcs.org program-print) lists Poster Session 2 as Wednesday, December 9, 2026, 5:00-6:30 PM,\u2026",
+   "readout_described": "PD-L1 CPS and TMB exploratory correlates of overall survival, SABCS late-breaking poster P2-9-30 (listed as P2-10-01 in the company's Nov 24 release)",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BriaCell 11/24/2026 release lists late-breaking P2-10-01 (PD-L1 CPS/TMB exploratory OS correlates, 228 Bria-ABC Phase 3 patients) as 'Friday December 9, 2026, 5:00 - 6:30 PM CST'. The SABCS 2026 program (sabcs.org program-print) lists Poster Session 2 as Wednesday, December 9, 2026, 5:00-6:30 PM,…",
    "date_history": [
     {
      "date": "2026-12-11",
@@ -26304,11 +26318,18 @@ export default [
     {
      "date": "2026-12-09",
      "changed": "2026-11-26",
-     "why": "Re-sourced to the company's newest statement (press release 2026-11-24): \u201cDecember 9, 2026, 5:00-6:30 PM CST (SABCS Poster Session\u2026\u201d. Was 2026-12-11 (month)."
+     "why": "Re-sourced to the company's newest statement (press release 2026-11-24): “December 9, 2026, 5:00-6:30 PM CST (SABCS Poster Session…”. Was 2026-12-11 (month)."
+    },
+    {
+     "date": "2026-12-09",
+     "changed": "2026-12-09",
+     "why": "The company's release of 2026-12-09 reports this readout; a reported row carries the day it was reported. Was 2026-12-09 (day)."
     }
    ],
    "ta_basis": "Company release: indication stated as Metastatic breast cancer",
-   "date_quote": "Friday December 9, 2026, 5:00 - 6:30 PM CST"
+   "date_quote": "Friday December 9, 2026, 5:00 - 6:30 PM CST",
+   "review": "BriaCell Therapeutics Corp. reported this readout on 2026-12-09: “BriaCell Highlights SABCS® 2026 Posters, Including Late-Breaking Phase 3 Biomarker Analysis” (company release).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418125/0/en/briacell-highlights-sabcs-2026-posters-including-late-breaking-phase-3-biomarker-analysis.html"
   }
  },
  {
@@ -32181,9 +32202,9 @@ export default [
   "type": "Readout",
   "ta": "Immunology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
-  "ua": "2026-12-08T21:52:56Z",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm",
+  "ua": "2026-12-09T13:08:03Z",
   "_d": {
    "nct_id": null,
    "indication": "multifocal motor neuropathy",
@@ -32192,14 +32213,14 @@ export default [
    "trial": "MoMeNtum Phase 2",
    "guided_precision": "day",
    "guided_window": "2026-12-09",
-   "guided_label": "scheduled for tomorrow, Wednesday, December 9, 2026 at\u2026",
+   "guided_label": "scheduled for tomorrow, Wednesday, December 9, 2026 at…",
    "guided_form": "press release",
    "guided_filed": "2026-12-08",
    "guidance_text": "Dianthus Therapeutics to Host Conference Call and Webcast to Discuss Results From the Phase 2 MoMeNtum Trial of Claseprubart in Multifocal Motor Neuropathy (MMN)",
    "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
    "source": "company guidance (company release)",
    "readout_described": "top-line results",
-   "red_team": "2026-12-08: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Dec. 8, 2026 GlobeNewswire release (WebFetch, read in full): og:title matches the quote exactly (yes/no check); body: 'scheduled for tomorrow, Wednesday, December 9, 2026 at 8:00 a.m. ET' to discuss the results of the Phase 2 MoMeNtum trial of claseprubart in MMN; Nasdaq: DNTH; no\u2026",
+   "red_team": "2026-12-08: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Dec. 8, 2026 GlobeNewswire release (WebFetch, read in full): og:title matches the quote exactly (yes/no check); body: 'scheduled for tomorrow, Wednesday, December 9, 2026 at 8:00 a.m. ET' to discuss the results of the Phase 2 MoMeNtum trial of claseprubart in MMN; Nasdaq: DNTH; no…",
    "date_history": [
     {
      "date": "2026-12-31",
@@ -32208,11 +32229,18 @@ export default [
     {
      "date": "2026-12-09",
      "changed": "2026-12-08",
-     "why": "Re-sourced to the company's newest statement (press release 2026-12-08): \u201cscheduled for tomorrow, Wednesday, December 9, 2026 at\u2026\u201d. Was 2026-12-31 (month)."
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-08): “scheduled for tomorrow, Wednesday, December 9, 2026 at…”. Was 2026-12-31 (month)."
+    },
+    {
+     "date": "2026-12-09",
+     "changed": "2026-12-09",
+     "why": "The company's release of 2026-12-09 reports this readout; a reported row carries the day it was reported. Was 2026-12-09 (day)."
     }
    ],
    "ta_basis": "Company release: indication stated as multifocal motor neuropathy",
-   "date_quote": "scheduled for tomorrow, Wednesday, December 9, 2026 at 8:00 a.m. ET"
+   "date_quote": "scheduled for tomorrow, Wednesday, December 9, 2026 at 8:00 a.m. ET",
+   "review": "Dianthus Therapeutics, Inc. reported this readout on 2026-12-09: “today announced positive top-line data from the Phase 2 MoMeNtum trial” (SEC filing (Form 8-K Exhibit 99.1, press release)).",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm"
   }
  },
  {
