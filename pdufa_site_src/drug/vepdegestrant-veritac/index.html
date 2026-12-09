@@ -32,14 +32,18 @@ font-size:12px;line-height:1.7}
 <h1>vepdegestrant VERITAC</h1><!--FRESH:BEGIN--><div data-fresh style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12.5px;color:var(--mut2);margin:0 0 10px"><span style="display:inline-flex;width:7px;height:7px;border-radius:50%;background:#46d17f"></span><span>Page updated <time datetime="2026-12-06" style="color:#eef4fc">December 6, 2026</time></span><span style="color:var(--mut2)">·</span><span>next FDA decision:<a data-fresh-tk href="/calendar" style="color:#eef4fc;margin-left:4px"></a><b data-fresh-next style="color:#eef4fc;font-weight:400"> on the calendar</b></span><span style="color:var(--mut2)">·</span><span data-fresh-built style="color:var(--mut2)" title="when the dataset was last rebuilt (Eastern)">Data as of Dec 9, 2026 2:50 AM ET</span></div><script>
 /* 2026-11-19 (David: "Fix the countdowns"): a row countdown carries its goal date in data-due and is recounted here at
    view time, with the same day math as the header's, so the two never disagree after midnight. No fetch needed. */
-(function(){function c(){var a=document.querySelectorAll('[data-due]'),td=new Date(),t0=Date.UTC(td.getFullYear(),td.getMonth(),td.getDate());
+/* 2026-12-09 (Gemini audit red team): every countdown counts from TODAY IN EASTERN TIME (RULE 1), the same day the
+   page's "Updated" stamp names. The viewer's own clock used to set "today", so a reader west of New York saw one day
+   too many between midnight Eastern and their own midnight. */
+window.pdET0=window.pdET0||function(){try{var e=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'}).split('-'),v=Date.UTC(+e[0],+e[1]-1,+e[2]);if(!isNaN(v))return v}catch(x){}var d=new Date();return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())};
+(function(){function c(){var a=document.querySelectorAll('[data-due]'),t0=window.pdET0();
 for(var i=0;i<a.length;i++){var p=(a[i].getAttribute('data-due')||'').split('-');if(p.length!==3)continue;var n=Math.round((Date.UTC(+p[0],+p[1]-1,+p[2])-t0)/86400000);if(isNaN(n))continue;
 a[i].textContent=n<0?'awaiting a decision':(n===0?'today':(n===1?'tomorrow':'in '+n+' days'));}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',c);else c();})();
 (function(){var e=document.querySelector('[data-fresh]');if(!e)return;
 (window.pdBI=window.pdBI||fetch('/build-info.json',{cache:'no-store'}).then(function(r){return r.json()})).then(function(j){
 var d=e.querySelector('[data-fresh-next]');
-var n=j.next_days;if(j.next_date){var td=new Date();var t0=Date.UTC(td.getFullYear(),td.getMonth(),td.getDate());var p=j.next_date.split('-');n=Math.round((Date.UTC(+p[0],+p[1]-1,+p[2])-t0)/86400000);}
+var n=j.next_days;if(j.next_date){var t0=window.pdET0();var p=j.next_date.split('-');n=Math.round((Date.UTC(+p[0],+p[1]-1,+p[2])-t0)/86400000);}
 /* A goal date that has PASSED with no decision is not "today" and not a negative countdown.
    Audit 09-14 P0-D: build-info published next_days:-3 for TLX. Say 'awaiting' instead. */
 /* 2026-11-26 design pass: the stamp read "next FDA decision awaiting a decision SVRA". The ticker now comes first and
