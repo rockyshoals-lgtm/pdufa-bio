@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-3b9f025b940f27cfec3b@pdufa.bio
-DTSTAMP:20261209T161154Z
+DTSTAMP:20261209T185737Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:PRAX PDUFA: Relutrigine (PRAX-562) - (EMBOLD)
@@ -16,7 +16,7 @@ DESCRIPTION:Relutrigine (PRAX-562) - (EMBOLD)\, Praxis Precision Medicines
  s/edgar/data/1689548/000168954826000069/prax-20260629.htm\npdufa.bio: http
  s://www.pdufa.bio/pdufa/PRAX-relutrigine\nAll-day\, on the US Eastern date
  . Facts only\, not investment advice.
-LAST-MODIFIED:20261209T161154Z
+LAST-MODIFIED:20261209T185737Z
 URL:https://www.pdufa.bio/pdufa/PRAX-relutrigine
 TRANSP:TRANSPARENT
 END:VEVENT
