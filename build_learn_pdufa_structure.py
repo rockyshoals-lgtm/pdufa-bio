@@ -61,8 +61,9 @@ SECTIONS = B + (
     '<h2 id="timeline">How the review timeline works</h2>'
     "<p class='sub'>When a company submits a New Drug Application (NDA) or Biologics License "
     "Application (BLA), the FDA first decides whether to <i>file</i> it for review, which takes "
-    "about 60 days. The goal clock for a new molecular entity runs from that filing date, not "
-    "from the day the company submitted. From filing, the goal is about <b>ten months under "
+    "about 60 days. For a new molecular entity the goal clock runs from that filing date, not "
+    "from the day the company submitted; for other applications it runs from submission. The "
+    "goal is about <b>ten months under "
     "standard review</b> and about <b>six months under priority review</b>, which is granted "
     "when a drug may offer a significant improvement over available options. If the company "
     "sends substantial new information late in the cycle, the FDA can treat it as a "

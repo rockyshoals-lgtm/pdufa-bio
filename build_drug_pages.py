@@ -130,6 +130,10 @@ def paren_rescue(raw):
     return None
 
 
+REGIMEN_WORDS = {"monotherapy", "combination", "combo", "adjuvant", "neoadjuvant", "maintenance",
+                 "intravesical", "and", "therapy"}
+
+
 def clean_name(raw, rescue=True):
     """The drug's CORE name, or None if this string does not confidently name a drug.
 
@@ -185,6 +189,12 @@ def clean_name(raw, rescue=True):
     # it so the entry merges with the drug's other rows instead of spawning a second page.
     inner = paren.strip(" ()")
     if inner and inner.isupper() and len(inner) >= 4 and "-" not in inner:
+        paren = ""
+    # 2026-12-09 red team: a parenthetical made only of regimen or setting words is not a generic
+    # name. "selinexor (monotherapy)" won the display-name contest (lower-case parenthetical) and
+    # titled the page "selinexor (monotherapy) PDUFA Date: Jun 28, 2027" while that PDUFA is for
+    # selinexor plus ruxolitinib. A fixed word list, never a free token.
+    if inner and set(re.findall(r"[a-z-]+", inner.lower())) <= REGIMEN_WORDS:
         paren = ""
     s = (m.group(1) + paren).strip()
     # "CALQUENCE plus venetoclax", "Keytruda and ...", "Opdivo in ...": CORE's two words end on the
@@ -435,6 +445,11 @@ def main():
             _ar["_d"] = {"fda_action_date": _fd}
         arch_rows.append(_ar)
     print(f"archive source: {len(arch_rows)} decided rows with a parseable drug name")
+    # 2026-12-09 red team: "No FDA decision for XPOVIO (selinexor) is in our archive yet" read as
+    # "never approved" for drugs approved before the archive begins (XPOVIO 2019, Reblozyl 2019).
+    # The answers now say where the archive starts and name the FDA's own record.
+    _ad = sorted(str(r.get("d") or "") for r in arch_rows if re.match(r"\d{4}-\d{2}-\d{2}$", str(r.get("d") or "")))
+    ARCH_START = pretty(_ad[0], "month") if _ad else ""
 
     # THIRD SOURCE (audit 2026-08-18c): curated under-review rows. AI grounding queries cite us
     # for drugs with a live FDA application but NO public action date ("pdufa date for
@@ -895,6 +910,18 @@ def main():
                 a1 = (f"The next tracked catalyst for {name} is a {n0.get('type', 'catalyst')} "
                       f"{'on' if (n0.get('dp') or 'day') == 'day' else 'in'} "
                       f"{pretty(n0['d'], n0.get('dp') or 'day')}.")
+                # 2026-12-09 (Bing AI citations: "anitocel fda approval" 17.6% share): when a
+                # readout comes first, the question still asks about the FDA decision, so name the
+                # PDUFA date too. Only a dated PDUFA row qualifies; an undated "under review" row
+                # has no date to state.
+                pd_up = next((r for r in up[1:]
+                              if str(r.get("type") or "").upper() == "PDUFA" and r.get("d")
+                              and str(r.get("st") or "").lower() != "under review"), None)
+                if pd_up:
+                    a1 += (f" Its PDUFA date, the FDA's goal date to decide on the application, "
+                           f"{'is' if (pd_up.get('dp') or 'day') == 'day' else 'falls in'} "
+                           f"{pretty(pd_up['d'], pd_up.get('dp') or 'day')}; the agency can act "
+                           f"earlier or extend it.")
         else:
             just = [confirmed[r["id"]] for r in rs if r.get("id") in confirmed]
             if just:
@@ -925,7 +952,10 @@ def main():
                       f". The decision page carries the source document and the measured share-price "
                       f"reaction.")
         else:
-            a2 = f"No FDA decision for {name} is in our archive yet."
+            a2 = (f"No FDA decision for {name} is in pdufa.bio's decision archive, which begins in "
+                  f"{ARCH_START}. Earlier approvals are not listed here; the FDA's Drugs@FDA database "
+                  f"is the full record." if ARCH_START else
+                  f"No FDA decision for {name} is in our archive yet.")
         # 2026-08-12 audit: 2 Q&A per page = ~620 answerable queries across the index; 5-6 makes
         # it 1,800+ with zero new pages. Each extra question exists ONLY when we hold the fact --
         # a skipped question is honest, an empty answer is not.
@@ -942,7 +972,9 @@ def main():
             qa.append((f"What is {name} used for?",
                        f"In our records {name} is " + ", and ".join(_parts) + "."
                        + (" Other approved uses may not be tracked here; the FDA label is the full record."
-                          if ap_inds else "")))
+                          if ap_inds else
+                          f" FDA approvals before {ARCH_START} are not tracked here; Drugs@FDA is the full "
+                          f"record." if ARCH_START else "")))
         if comps:
             qa.append((f"Who makes {name}?",
                        f"{', '.join(comps[:2])}"

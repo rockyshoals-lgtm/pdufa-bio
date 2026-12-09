@@ -2979,11 +2979,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/adjuvant-intravesical",
-   "destination": "/drug/cretostimogene-grenadenorepvec",
-   "permanent": true
-  },
-  {
    "source": "/drug/aflibercept",
    "destination": "/drug/eylea-hd",
    "permanent": true
@@ -3691,11 +3686,6 @@
   {
    "source": "/drug/molgramostim-inhalation",
    "destination": "/drug/molbreevi",
-   "permanent": true
-  },
-  {
-   "source": "/drug/monotherapy",
-   "destination": "/drug/selinexor",
    "permanent": true
   },
   {
