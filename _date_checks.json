@@ -1395,7 +1395,7 @@
    "note": "Re-opened Corcept Q3 release (BW 2026-11-03): SYNERGY bullet and 'Results expected by the end of next year' verbatim; 'next year' from a 2026 release = 2027. Corcept IR list shows only the 11-16 case-"
   },
   "readout_adct_2026-12-14": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -1409,7 +1409,7 @@
    }
   },
   "readout_adct_2026-12-13": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -1423,7 +1423,7 @@
    }
   },
   "readout_adct_2026-12-14-zynlonta": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -3074,7 +3074,7 @@
    }
   },
   "readout_kod_2026-12-31": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results-302938390.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -3263,7 +3263,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_pbyi_2026-12-31": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1401667/000143774926035279/ex_1011140.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -3382,7 +3382,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_srpt_2026-12-31": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -3396,7 +3396,7 @@
    }
   },
   "readout_srpt_2026-12-31-srp1001": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -3508,7 +3508,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_vrtx_2026-12-31": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -6672,25 +6672,46 @@
    "note": "red team CONFIRMED before apply"
   },
   "readout_adct_2026-12-12": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_adct_2026-12-14-zynlonta-2": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_atnm_2026-12-13-actimaba": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/actinium-pharmaceuticals-announces-ash-2026-abstract-highlighting-long-term-results-of-actimab-a-in-combination-with-clag-m-in-relapsed-or-refractory-aml-302928605.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/actinium-pharmaceuticals-announces-ash-2026-abstract-highlighting-long-term-results-of-actimab-a-in-combination-with-clag-m-in-relapsed-or-refractory-aml-302928605.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_crbu_2026-12-13": {
    "checked": "2026-12-02",
@@ -6819,25 +6840,46 @@
    "note": "red team CONFIRMED before apply"
   },
   "readout_rigl_2026-12-14": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/rigel-announces-oral-presentation-of-phase-1b-data-for-r289-in-patients-with-lower-risk-mds-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition-302929341.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/rigel-announces-oral-presentation-of-phase-1b-data-for-r289-in-patients-with-lower-risk-mds-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition-302929341.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_rigl_2026-12-10-vepdegestr": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_rigl_2026-12-11": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_nvs_2026-12-09-ribociclib": {
    "checked": "2026-12-02",
