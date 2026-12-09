@@ -534,25 +534,25 @@
    }
   },
   "readout_roiv_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398229/34323/en/roivant-reports-financial-results-for-the-second-quarter-ended-september-30-2026-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Roivant 2026-11-09: Immunovant 'expects to report topline data across potentially registrational trials of IMVT-1402 in GD and MG in calendar year 2027.' Same-day Immunovant release: 'All other"
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
+   "by": "manual",
+   "note": "Roivant Investor Day release Dec 9 2026 re-read twice: Graves FORWARD II mid-2027, FORWARD late-2027; MG on track; still calendar 2027"
   },
   "readout_roiv_2028-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398229/34323/en/roivant-reports-financial-results-for-the-second-quarter-ended-september-30-2026-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Roivant 2026-11-09: 'In calendar year 2028, topline data are expected for the potentially registrational trial of IMVT-1402 in CIDP.' verbatim."
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
+   "by": "manual",
+   "note": "Investor Day Dec 9 2026: CIDP potentially registrational trial timeline 'remain on track'; no new date, row stays 2028"
   },
   "readout_roiv_2028-12-31-brepocitin": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398229/34323/en/roivant-reports-financial-results-for-the-second-quarter-ended-september-30-2026-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Roivant 2026-11-09: Priovant 'expects topline data from the Phase 3 study in CS in calendar year 2028.' Later Priovant 11-10 release is a Phase 2 BEACON publication only, no timing change."
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
+   "by": "manual",
+   "note": "Investor Day Dec 9 2026: CS and LPP studies 'on track to meet or improve upon previously disclosed timelines'; no new date, row stays 2028"
   },
   "readout_aim_2027-03-31": {
    "checked": "2026-11-17",
@@ -877,18 +877,18 @@
    "note": "Same release: 'a second wholly owned INSPIRE program is expected to enter the clinic and generate initial clinical data in 2H 2027'. Nothing newer found. 2027-12-31 is the correct window end for 2H 20"
   },
   "readout_imvt_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398263/0/en/immunovant-provides-corporate-updates-and-reports-financial-results-for-the-quarter-ended-september-30-2026.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Immunovant release (2026-11-09): 'The Company expects to report topline data across potentially registrational trials of IMVT-1402 in Graves' disease (GD) and ... myasthenia gravis (MG) in cale"
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
+   "by": "manual",
+   "note": "Roivant Investor Day release Dec 9 2026 re-read twice: Graves FORWARD II mid-2027, FORWARD late-2027; MG on track; still calendar 2027"
   },
   "readout_imvt_2028-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398263/0/en/immunovant-provides-corporate-updates-and-reports-financial-results-for-the-quarter-ended-september-30-2026.html",
-   "by": "red team 2026-11-17",
-   "note": "Same release: 'In calendar year 2028, topline data are expected for the potentially registrational trial of IMVT-1402 in chronic inflammatory demyelinating polyneuropathy (CIDP).' Nothing newer."
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
+   "by": "manual",
+   "note": "Roivant Investor Day Dec 9 2026: CIDP potentially registrational trial timeline 'remain on track'; no new date, row stays 2028"
   },
   "readout_mirm_2027-03-31": {
    "checked": "2026-11-17",
