@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-cda015021d485840a958@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:AGIO PDUFA: Mitapivat (PYRUKYND) - (RISE UP)
+DESCRIPTION:Mitapivat (PYRUKYND) - (RISE UP)\, Agios Pharmaceuticals (AGIO)
+ .\nFDA PDUFA goal date: February 1\, 2027.\nStatus: Upcoming.\nApplication
+ : sNDA. Filed for: Sickle cell disease\, accelerated approval.\nSource for
+  the date: https://www.globenewswire.com/news-release/2026/10/30/3392151/3
+ 1990/en/agios-announces-new-pdufa-goal-date-of-february-1-2027-for-mitapiv
+ at-sickle-cell-disease-snda-company-is-launch-ready-and-in-labeling-discus
+ sions-with-fda.html\npdufa.bio: https://www.pdufa.bio/pdufa/AGIO-mitapivat
+ \nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/AGIO-mitapivat
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

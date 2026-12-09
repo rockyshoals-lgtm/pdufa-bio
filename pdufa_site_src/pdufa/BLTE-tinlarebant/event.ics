@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-e081339bc061ba152408@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:BLTE PDUFA: Tinlarebant - Stargardt disease type 1
+DESCRIPTION:Tinlarebant - Stargardt disease type 1\, Belite Bio\, Inc (BLTE
+ ).\nFDA PDUFA goal date: May 12\, 2027.\nStatus: Upcoming.\nApplication: N
+ DA. Filed for: Stargardt disease type 1 (STGD1).\nSource for the date: htt
+ ps://www.globenewswire.com/news-release/2026/11/20/3407395/0/en/belite-bio
+ -announces-extension-of-fda-review-timeline-for-tinlarebant-nda.html\npduf
+ a.bio: https://www.pdufa.bio/pdufa/BLTE-tinlarebant\nAll-day\, on the US E
+ astern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/BLTE-tinlarebant
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-4afd1c67d6c5afe4bbd6@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:HNSBF PDUFA: Imlifidase - kidney transplant desensitization (BLA)
+DESCRIPTION:Imlifidase - kidney transplant desensitization (BLA)\, Hansa Bi
+ opharma AB (HNSBF).\nFDA PDUFA goal date: December 19\, 2026.\nStatus: Upc
+ oming.\nApplication: BLA. Filed for: Kidney transplantation in highly sens
+ itized patients.\nSource for the date: https://www.hansabiopharma.com/file
+ s/Main/1219/4317024/2026-03-04-bla-fda-pdufa-dec-imlifidase-pr-eng-final.p
+ df\npdufa.bio: https://www.pdufa.bio/pdufa/HNSBF-imlifidase\nAll-day\, on 
+ the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/HNSBF-imlifidase
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -309,6 +309,16 @@ def inject_subscribe(kept, by_prec, stats):
         f'quarter, so they span that whole window and are prefixed with '
         f'<span class="lit">~</span>. We do not place an estimate on a specific day, because in a '
         f'calendar app a guess looks exactly like a confirmed FDA date.</div>'
+        # 2026-12-09 (David: "Build calendar downloads"): a feed of PDUFA goal dates alone, from build_pdufa_ics.py.
+        # One event per application, so a moved date updates in place and a decision shows its outcome.
+        f'<div style="font-size:12.5px;color:var(--mut2);margin-top:10px;line-height:1.7">'
+        f'<b style="color:#eef4fc">PDUFA dates only:</b> '
+        f'<a href="webcal://www.pdufa.bio/calendar/pdufa.ics">Subscribe</a>, '
+        f'<a href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fwww.pdufa.bio%2Fcalendar%2Fpdufa.ics" '
+        f'rel="noopener">add to Google Calendar</a> or '
+        f'<a href="/calendar/pdufa.ics" type="text/calendar">download the .ics</a>. '
+        f'A moved or extended goal date updates the same entry, a decision shows its outcome, and each entry '
+        f'links its primary source.</div>'
         f'{runup_line}</div>{SUB_END}')
 
     if SUB_BEGIN in html:

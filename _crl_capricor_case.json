@@ -7,7 +7,7 @@
  "application": "BL 125842",
  "letter_file": "CRL_BLA125842_20250709.pdf",
  "letter_date": "2025-07-09",
- "read": "2026-11-21, 2026-11-22 and 2026-11-25",
+ "read": "2026-11-21, 2026-11-22, 2026-11-25 and 2026-12-09",
  "letter_quotes": [
   {
    "topic": "Primary endpoint",
@@ -138,6 +138,14 @@
    "who": "Capricor",
    "what": "Capricor reschedules the conference call it had planned for that day and says details will follow. It says it \"is actively preparing its regulatory response\"; the release gives no date for a response or for the call.",
    "url": "https://www.globenewswire.com/news-release/2026/11/23/3408177/0/en/capricor-therapeutics-reschedules-conference-call-to-provide-deramiocel-update.html",
+   "src": "Capricor release"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "9:00 a.m.",
+   "who": "Capricor",
+   "what": "Capricor releases additional HOPE-3 analyses and says it \"plans to request a Type A meeting, will continue to engage with FDA and is evaluating all available options, including formal dispute resolution if warranted.\" The release gives no date for the meeting or for a resubmission.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417281/0/en/capricor-releases-additional-analyses-supporting-hope-3-results-for-deramiocel-in-duchenne-muscular-dystrophy.html",
    "src": "Capricor release"
   }
  ],

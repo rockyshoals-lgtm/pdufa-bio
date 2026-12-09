@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-6a9ba97f357b9582a028@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:MRK PDUFA: Sacituzumab tirumotecan (sac-TMT) - endometrial cancer (
+ TroFuse-005)
+DESCRIPTION:Sacituzumab tirumotecan (sac-TMT) - endometrial cancer (TroFuse
+ -005)\, Merck & Co.\, Inc. (MRK).\nFDA PDUFA goal date: June 15\, 2027.\nS
+ tatus: Upcoming.\nApplication: BLA. Filed for: Endometrial cancer after pl
+ atinum chemotherapy and a PD-1/PD-L1 inhibitor.\nSource for the date: http
+ s://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_
+ ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-sac-tmt\nAll-day\, 
+ on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/MRK-sac-tmt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

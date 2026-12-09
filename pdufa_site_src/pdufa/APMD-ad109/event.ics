@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-7eb6de9b696de7080b38@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:APMD PDUFA: AD109 (Oxnimbi) - obstructive sleep apnea
+DESCRIPTION:AD109 (Oxnimbi) - obstructive sleep apnea\, Apnimed\, Inc. (APM
+ D).\nFDA PDUFA goal date: February 28\, 2027.\nStatus: Upcoming.\nApplicat
+ ion: NDA. Filed for: Obstructive sleep apnea (OSA) in adults.\nSource for 
+ the date: https://www.sec.gov/Archives/edgar/data/1745648/0001193125263853
+ 55/apmd-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/APMD-ad109\nAll
+ -day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/APMD-ad109
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

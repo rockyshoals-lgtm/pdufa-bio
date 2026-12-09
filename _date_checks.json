@@ -534,25 +534,25 @@
    }
   },
   "readout_roiv_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398229/34323/en/roivant-reports-financial-results-for-the-second-quarter-ended-september-30-2026-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Roivant 2026-11-09: Immunovant 'expects to report topline data across potentially registrational trials of IMVT-1402 in GD and MG in calendar year 2027.' Same-day Immunovant release: 'All other"
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
+   "by": "manual",
+   "note": "Roivant Investor Day release Dec 9 2026 re-read twice: Graves FORWARD II mid-2027, FORWARD late-2027; MG on track; still calendar 2027"
   },
   "readout_roiv_2028-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398229/34323/en/roivant-reports-financial-results-for-the-second-quarter-ended-september-30-2026-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Roivant 2026-11-09: 'In calendar year 2028, topline data are expected for the potentially registrational trial of IMVT-1402 in CIDP.' verbatim."
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
+   "by": "manual",
+   "note": "Investor Day Dec 9 2026: CIDP potentially registrational trial timeline 'remain on track'; no new date, row stays 2028"
   },
   "readout_roiv_2028-12-31-brepocitin": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398229/34323/en/roivant-reports-financial-results-for-the-second-quarter-ended-september-30-2026-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Roivant 2026-11-09: Priovant 'expects topline data from the Phase 3 study in CS in calendar year 2028.' Later Priovant 11-10 release is a Phase 2 BEACON publication only, no timing change."
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
+   "by": "manual",
+   "note": "Investor Day Dec 9 2026: CS and LPP studies 'on track to meet or improve upon previously disclosed timelines'; no new date, row stays 2028"
   },
   "readout_aim_2027-03-31": {
    "checked": "2026-11-17",
@@ -597,7 +597,7 @@
    "note": "Opened Immutep 2026-11-10 (Sydney 11-11): 'Further detail and analyses will be presented in a poster discussion session on 19 November 2026' at CTOS (18-21 Nov, Seoul). Companion 11-05 release: '19 No"
   },
   "readout_immp_2026-12-14": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396391/0/en/immutep-announces-upcoming-poster-presentations-at-ctos-2026-and-esmo-immuno-oncology-advanced-therapies-congress-2026.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -877,18 +877,18 @@
    "note": "Same release: 'a second wholly owned INSPIRE program is expected to enter the clinic and generate initial clinical data in 2H 2027'. Nothing newer found. 2027-12-31 is the correct window end for 2H 20"
   },
   "readout_imvt_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398263/0/en/immunovant-provides-corporate-updates-and-reports-financial-results-for-the-quarter-ended-september-30-2026.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Immunovant release (2026-11-09): 'The Company expects to report topline data across potentially registrational trials of IMVT-1402 in Graves' disease (GD) and ... myasthenia gravis (MG) in cale"
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
+   "by": "manual",
+   "note": "Roivant Investor Day release Dec 9 2026 re-read twice: Graves FORWARD II mid-2027, FORWARD late-2027; MG on track; still calendar 2027"
   },
   "readout_imvt_2028-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398263/0/en/immunovant-provides-corporate-updates-and-reports-financial-results-for-the-quarter-ended-september-30-2026.html",
-   "by": "red team 2026-11-17",
-   "note": "Same release: 'In calendar year 2028, topline data are expected for the potentially registrational trial of IMVT-1402 in chronic inflammatory demyelinating polyneuropathy (CIDP).' Nothing newer."
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
+   "by": "manual",
+   "note": "Roivant Investor Day Dec 9 2026: CIDP potentially registrational trial timeline 'remain on track'; no new date, row stays 2028"
   },
   "readout_mirm_2027-03-31": {
    "checked": "2026-11-17",
@@ -1584,11 +1584,11 @@
    "note": "Viking Q3 (10-28): 'The company expects the results from Part 2 of this study to be available in 2027.' 11-15 ObesityWeek release reports no maintenance-study results."
   },
   "readout_bsem_2026-09-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/12/3402222/0/en/biostem-technologies-reports-third-quarter-2026-financial-results-grows-hospital-revenue-for-second-consecutive-quarter-as-customers-expand-use-of-portfolio.html",
-   "by": "red team 2026-11-17",
-   "note": "BioStem Q3 (11-12): 'Top-line results from the Company's VLU study scheduled to be reported at the Innovations in Wound Healing meeting in early December' (curly apostrophe). No VLU results release fo"
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418081/0/en/biostem-technologies-announces-positive-top-line-results-from-multicenter-randomized-controlled-trial-of-bioretain-placental-allograft-in-venous-leg-ulcers.html",
+   "by": "manual",
+   "note": "Reported Dec 9"
   },
   "readout_crbp_2027-03-31": {
    "checked": "2026-11-17",
@@ -1626,18 +1626,11 @@
    }
   },
   "readout_mbx_2026-12-31": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398915/0/en/mbx-biosciences-reports-third-quarter-2026-financial-results-and-corporate-highlights.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-17",
-    "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398915/0/en/mbx-biosciences-reports-third-quarter-2026-financial-results-and-corporate-highlights.html",
-    "by": "red team 2026-11-17",
-    "note": "MBX Q3 (11-09) subtitle: '12-week MAD (Part C) data for MBX 4291, a GLP-1/GIP co-agonist prodrug for obesity designed for once-monthly dosing, on track for Q4 2026'; body: 'remains on track to report"
-   }
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html",
+   "by": "manual",
+   "note": "Reported Dec 9"
   },
   "readout_mtva_2027-03-31": {
    "checked": "2026-11-17",
@@ -1899,7 +1892,7 @@
    "note": "Tarsus Q3 release 2026-11-03: 'Topline results are expected in the first half of 2027 and are anticipated to support a Phase 3-ready package.' verbatim (TP-05 Calliope). No newer release."
   },
   "readout_xene_2026-12-31": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398912/33485/en/xenon-reports-q3-2026-financial-results-and-provides-business-update.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -1927,18 +1920,11 @@
    "note": "Can-Fite release Nov 18, 2026: first 247 patients completed treatment; interim analysis expected Q1 2027. Row stands."
   },
   "readout_crdf_2026-12-13": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/12/3401392/0/en/cardiff-oncology-reports-third-quarter-2026-results-and-provides-business-update.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-17",
-    "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401392/0/en/cardiff-oncology-reports-third-quarter-2026-results-and-provides-business-update.html",
-    "by": "red team 2026-11-17",
-    "note": "Cardiff Q3 release GNW 2026-11-12: 'Updated data from an investigator-sponsored clinical trial in CMML will be presented at the American Society of Hematology (\"ASH\") Annual Meeting on December 13, 20"
-   }
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418084/0/en/cardiff-oncology-announces-updated-clinical-data-from-investigator-sponsored-trial-with-onvansertib-in-chronic-myelomonocytic-leukemia-at-ash-2026.html",
+   "by": "manual",
+   "note": "Dec 9 2026 07:00 ET company release: poster Date: Sunday, December 13, 2026 at 6:00-8:00 PM CST; no data in the release."
   },
   "readout_guts_2027-03-31": {
    "checked": "2026-11-17",
@@ -2354,28 +2340,28 @@
    "note": "Oral #E.08 Monday, December 7, 8:30-10:45 am MST (10:30 am-12:45 pm ET); row narrowed to the oral, posters #1.295/#1.296 (Dec 5) now separate rows"
   },
   "readout_bctx_2026-12-11": {
-   "checked": "2026-12-02",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
+   "checked": "2026-12-09",
+   "verdict": "FIXED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418125/0/en/briacell-highlights-sabcs-2026-posters-including-late-breaking-phase-3-biomarker-analysis.html",
    "by": "manual",
-   "note": "Release prints 'Friday December 9, 2026, 5:00 - 6:30 PM CST' for poster P2-10-01; Dec 9, 2026 is a Wednesday. SABCS 2026 program: Poster Session 2 is Wednesday Dec 9, 5:00-6:30 PM CST, and the same release dates a P1 poster Wednesday December 9. Dec 9 holds; the weekday in the release is a typo."
+   "note": "Reported Dec 9; poster number P2-9-30 (was P2-10-01)"
   },
   "readout_beam_2026-12-15-ristogloge": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-present-updated-clinical-data-beacon-phase-12",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial"
   },
   "readout_nrix_2026-12-15": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://ir.nurixtx.com/news-releases/news-release-details/nurix-therapeutics-present-new-and-updated-data-ongoing-phase",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial"
   },
   "readout_sndx_2026-12-15": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -2410,18 +2396,11 @@
    }
   },
   "readout_rigl_2026-12-10": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-26",
-    "verdict": "CONFIRMED",
-    "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-    "by": "manual",
-    "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
-   }
+   "source": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+   "by": "manual",
+   "note": "Rigel Dec 9 08:05 ET release reports P4-14-19 post hoc results; marked Reported Dec 9"
   },
   "readout_stok_2026-12-07": {
    "checked": "2026-11-26",
@@ -2543,7 +2522,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_alms_2026-12-31": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402170/0/en/alumis-reports-third-quarter-2026-financial-results-and-highlights-recent-business-updates.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -2690,7 +2669,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_bcrx_2026-12-31": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395167/29446/en/biocryst-reports-third-quarter-2026-financial-results.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -2746,7 +2725,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_bntx_2026-12-31": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394017/0/en/biontech-announces-third-quarter-2026-financial-results-and-corporate-update.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -2823,7 +2802,7 @@
    }
   },
   "readout_cocp_2026-12-31": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/15/3403093/0/en/cocrystal-pharma-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -2837,7 +2816,7 @@
    }
   },
   "readout_crsp_2026-12-31": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -2949,7 +2928,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_immx_2026-12-14": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402248/0/en/immix-biopharma-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -3088,7 +3067,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_krys_2026-12-31": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3392990/0/en/krystal-biotech-announces-third-quarter-2026-financial-and-operating-results.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -3522,7 +3501,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_wve_2026-12-31": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-reports-third-quarter-2026-financial-results",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -3886,18 +3865,11 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_dnth_2026-12-31": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395769/0/en/dianthus-therapeutics-highlights-recent-business-achievements-and-reports-q3-2026-financial-results.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-26",
-    "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395769/0/en/dianthus-therapeutics-highlights-recent-business-achievements-and-reports-q3-2026-financial-results.html",
-    "by": "red team 2026-11-26",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   }
+   "source": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm",
+   "by": "manual",
+   "note": "Reported Dec 9 (8-K Ex 99.1)"
   },
   "readout_dnth_2028-12-31": {
    "checked": "2026-12-08",
@@ -6707,18 +6679,32 @@
    }
   },
   "readout_crbu_2026-12-13": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395356/0/en/caribou-biosciences-announces-presentations-at-the-2026-american-society-of-hematology-ash-annual-meeting.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395356/0/en/caribou-biosciences-announces-presentations-at-the-2026-american-society-of-hematology-ash-annual-meeting.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_gern_2026-12-13": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395386/35501/en/geron-corporation-to-present-data-highlighting-clinical-and-biological-activity-of-rytelo-imetelstat-at-ash-2026.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395386/35501/en/geron-corporation-to-present-data-highlighting-clinical-and-biological-activity-of-rytelo-imetelstat-at-ash-2026.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_gild_2026-12-14": {
    "checked": "2026-12-02",
@@ -6805,11 +6791,18 @@
    "note": "red team CONFIRMED before apply"
   },
   "readout_sndx_2026-12-14-revumenib": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_sndx_2026-12-13-revumenib-2": {
    "checked": "2026-12-02",
@@ -6819,18 +6812,32 @@
    "note": "red team CONFIRMED before apply"
   },
   "readout_sndx_2026-12-12-axatilimab": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_legn_2026-12-12-ciltacabta": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395361/0/en/legend-biotech-to-showcase-carvykti-leadership-and-next-generation-cell-therapy-innovation-at-ash-2026.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395361/0/en/legend-biotech-to-showcase-carvykti-leadership-and-next-generation-cell-therapy-innovation-at-ash-2026.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_rigl_2026-12-14": {
    "checked": "2026-12-09",
@@ -6849,37 +6856,30 @@
   "readout_rigl_2026-12-10-vepdegestr": {
    "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-12-02",
-    "verdict": "CONFIRMED",
-    "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
-    "by": "red_team_at_apply",
-    "note": "red team CONFIRMED before apply"
-   }
+   "source": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+   "by": "manual",
+   "note": "Rigel Dec 9 08:05 ET release reports P4-14-10 final Phase 1b results; marked Reported Dec 9"
   },
   "readout_rigl_2026-12-11": {
    "checked": "2026-12-09",
    "verdict": "CONFIRMED",
-   "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
+   "source": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+   "by": "manual",
+   "note": "Dec 9 release lists P5-10-19 Fri Dec 11 12:30-2:00 PM CT, no results; stays Guided"
+  },
+  "readout_nvs_2026-12-09-ribociclib": {
+   "checked": "2026-12-09",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
    "prior": {
     "checked": "2026-12-02",
     "verdict": "CONFIRMED",
-    "source": "https://www.prnewswire.com/news-releases/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erher2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-302948831.html",
+    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
     "by": "red_team_at_apply",
     "note": "red team CONFIRMED before apply"
    }
-  },
-  "readout_nvs_2026-12-09-ribociclib": {
-   "checked": "2026-12-02",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
   },
   "readout_nvs_2026-12-08": {
    "checked": "2026-12-02",
@@ -6889,53 +6889,102 @@
    "note": "red team CONFIRMED before apply"
   },
   "readout_nvs_2026-12-14": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_nvs_2026-12-14-asciminib": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_nvs_2026-12-14-asciminib-2": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_nvs_2026-12-12": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_nvs_2026-12-12-rapcabtage": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_nvs_2026-12-13-rapcabtage": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_nvs_2026-12-13-iptacopan": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_aapg_2026-12-12": {
    "checked": "2026-12-02",
@@ -6959,25 +7008,46 @@
    "note": "red team CONFIRMED before apply"
   },
   "readout_agio_2026-12-12": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://investor.agios.com/news-releases/news-release-details/agios-highlight-strength-and-differentiation-rare-hematology",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://investor.agios.com/news-releases/news-release-details/agios-highlight-strength-and-differentiation-rare-hematology",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_agio_2026-12-12-mitapivat": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://investor.agios.com/news-releases/news-release-details/agios-highlight-strength-and-differentiation-rare-hematology",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://investor.agios.com/news-releases/news-release-details/agios-highlight-strength-and-differentiation-rare-hematology",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_agio_2026-12-14": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://investor.agios.com/news-releases/news-release-details/agios-highlight-strength-and-differentiation-rare-hematology",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://investor.agios.com/news-releases/news-release-details/agios-highlight-strength-and-differentiation-rare-hematology",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_agio_2026-12-14-mitapivat": {
    "checked": "2026-12-02",
@@ -7043,53 +7113,102 @@
    "note": "red team CONFIRMED before apply"
   },
   "readout_incy_2026-12-12-tafasitama": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_incy_2026-12-12-axatilimab": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_incy_2026-12-13": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_incy_2026-12-13-tafasitama": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_incy_2026-12-14-inca033989": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_incy_2026-12-14-inca033989-2": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_incy_2026-12-14-axatilimab": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_onc_2026-12-12-zanubrutin": {
    "checked": "2026-12-02",
@@ -7169,18 +7288,32 @@
    "note": "red team CONFIRMED before apply"
   },
   "readout_regn_2026-12-14-odronextam-2": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_regn_2026-12-12-linvoselta": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-02",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_stok_2026-12-07-zorevuners": {
    "checked": "2026-12-02",
@@ -7368,6 +7501,13 @@
    "checked": "2026-12-08",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417146/0/en/in8bio-to-present-updated-phase-1-clinical-data-from-inb-100-at-the-2026-ash-annual-meeting.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_clyd_2026-12-09": {
+   "checked": "2026-12-09",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418168/0/en/clywedog-reports-symptom-benefit-following-gluten-challenge-in-a-phase-1-study-of-vtp-1000-in-celiac-disease-patients.html",
    "by": "red_team_at_apply",
    "note": "red team CONFIRMED before apply"
   }

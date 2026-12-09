@@ -1442,6 +1442,83 @@
    "source_url": "https://www.prnewswire.com/news-releases/anixa-biosciences-announces-positive-data-from-completed-breast-cancer-vaccine-phase-1-trial-at-2026-san-antonio-breast-cancer-symposium-302960928.html",
    "guided_window": "",
    "note": "readout mine 2026-12-08, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_dnth_2026-12-31",
+   "t": "DNTH",
+   "drug": "claseprubart",
+   "reported_date": "2026-12-09",
+   "outcome": "reported",
+   "summary": "Dianthus Therapeutics, Inc. reported this readout on 2026-12-09: “today announced positive top-line data from the Phase 2 MoMeNtum trial” (SEC filing (Form 8-K Exhibit 99.1, press release)).",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm",
+   "guided_window": "2026-12-09",
+   "note": "readout mine 2026-12-09, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_mbx_2026-12-31",
+   "t": "MBX",
+   "drug": "MBX 4291 (GLP-1/GIP co-agonist prodrug)",
+   "reported_date": "2026-12-09",
+   "outcome": "reported",
+   "summary": "MBX Biosciences, Inc. reported this readout on 2026-12-09: “today announced preliminary 12-week results from two multiple ascending dose (MAD) cohorts (C1 and C2)” (company release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html",
+   "guided_window": "2026-12-09",
+   "note": "readout mine 2026-12-09, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_bsem_2026-09-30",
+   "t": "BSEM",
+   "drug": "BioRetain BR-AC placental allograft",
+   "reported_date": "2026-12-09",
+   "outcome": "reported",
+   "summary": "BioStem Technologies, Inc. reported this readout on 2026-12-09: “today announced positive top-line results from BR-AC-VLU-101” (company release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418081/0/en/biostem-technologies-announces-positive-top-line-results-from-multicenter-randomized-controlled-trial-of-bioretain-placental-allograft-in-venous-leg-ulcers.html",
+   "guided_window": "2026-12-06..2026-12-09",
+   "note": "readout mine 2026-12-09, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_bctx_2026-12-11",
+   "t": "BCTX",
+   "drug": "Bria-IMT",
+   "reported_date": "2026-12-09",
+   "outcome": "reported",
+   "summary": "BriaCell Therapeutics Corp. reported this readout on 2026-12-09: “BriaCell Highlights SABCS® 2026 Posters, Including Late-Breaking Phase 3 Biomarker Analysis” (company release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418125/0/en/briacell-highlights-sabcs-2026-posters-including-late-breaking-phase-3-biomarker-analysis.html",
+   "guided_window": "2026-12-09",
+   "note": "readout mine 2026-12-09, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_rigl_2026-12-10",
+   "t": "RIGL",
+   "drug": "vepdegestrant (VEPPANU)",
+   "reported_date": "2026-12-09",
+   "outcome": "reported",
+   "summary": "Rigel Pharmaceuticals, Inc. reported this readout on 2026-12-09: “Rigel Presents New Clinical Data Highlighting the Potential of VEPPANU™ (vepdegestrant) Following Prior SERD Treatment and as Combination Therapy with Palbociclib at SABCS 2026” (company press release (PR Newswire)).",
+   "source_url": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+   "guided_window": "2026-12-10",
+   "note": "readout mine 2026-12-09, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_rigl_2026-12-10-vepdegestr",
+   "t": "RIGL",
+   "drug": "vepdegestrant (VEPPANU) + palbociclib",
+   "reported_date": "2026-12-09",
+   "outcome": "reported",
+   "summary": "Rigel Pharmaceuticals, Inc. reported this readout on 2026-12-09: “Rigel Presents New Clinical Data Highlighting the Potential of VEPPANU™ (vepdegestrant) Following Prior SERD Treatment and as Combination Therapy with Palbociclib at SABCS 2026” (company press release (PR Newswire)).",
+   "source_url": "https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html",
+   "guided_window": "2026-12-10",
+   "note": "readout mine 2026-12-09, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_clyd_2026-12-09",
+   "t": "CLYD",
+   "drug": "VTP-1000",
+   "reported_date": "2026-12-09",
+   "outcome": "reported",
+   "summary": "Clywedog Therapeutics Holdings, Inc. reported this readout on 2026-12-09: “Clywedog Reports Symptom Benefit Following Gluten Challenge in a Phase 1 Study of VTP-1000 in Celiac Disease Patients” (press release).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418168/0/en/clywedog-reports-symptom-benefit-following-gluten-challenge-in-a-phase-1-study-of-vtp-1000-in-celiac-disease-patients.html",
+   "guided_window": "",
+   "note": "readout mine 2026-12-09, red-teamed against the company's release"
   }
  ]
 }

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-13c3d72ead094a0d08af@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:GILD PDUFA: Yeztugo (lenacapavir) once-weekly oral
+DESCRIPTION:Yeztugo (lenacapavir) once-weekly oral\, Gilead Sciences\, Inc.
+  (GILD).\nFDA PDUFA goal date: February 2\, 2027.\nStatus: Upcoming.\nAppl
+ ication: sNDA. Filed for: HIV pre-exposure prophylaxis (PrEP)\, once-weekl
+ y oral tablets.\nSource for the date: https://www.sec.gov/Archives/edgar/d
+ ata/882095/000088209526000031/gild-20260630.htm\npdufa.bio: https://www.pd
+ ufa.bio/pdufa/GILD-yeztugo\nAll-day\, on the US Eastern date. Facts only\,
+  not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/GILD-yeztugo
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

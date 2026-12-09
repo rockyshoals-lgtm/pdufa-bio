@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-5adb4c2c93c977a2f8a1@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:EXEL PDUFA: Zanzalintinib (XL092) + atezolizumab - (STELLAR-303)
+DESCRIPTION:Zanzalintinib (XL092) + atezolizumab - (STELLAR-303)\, Exelixis
+  (EXEL).\nFDA PDUFA goal date: March 3\, 2027.\nStatus: Upcoming.\nApplica
+ tion: NDA. Filed for: Previously treated metastatic colorectal cancer\, wi
+ th atezolizumab.\nSource for the date: https://www.sec.gov/Archives/edgar/
+ data/939767/000093976726000114/exel20260930exhibit991.htm\npdufa.bio: http
+ s://www.pdufa.bio/pdufa/EXEL-zanzalintinib\nAll-day\, on the US Eastern da
+ te. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/EXEL-zanzalintinib
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

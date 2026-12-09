@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-0eddb389f35d296593ce@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:COGT PDUFA: Bezuclastinib - advanced systemic mastocytosis (AdvSM)
+DESCRIPTION:Bezuclastinib - advanced systemic mastocytosis (AdvSM)\, Cogent
+  Biosciences (COGT).\nFDA PDUFA goal date: June 29\, 2027.\nStatus: Upcomi
+ ng.\nApplication: NDA. Filed for: Advanced systemic mastocytosis (AdvSM).\
+ nSource for the date: https://www.sec.gov/Archives/edgar/data/1622229/0001
+ 19312526449926/cogt-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/COG
+ T-bezuclastinib-advsm\nAll-day\, on the US Eastern date. Facts only\, not 
+ investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/COGT-bezuclastinib-advsm
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

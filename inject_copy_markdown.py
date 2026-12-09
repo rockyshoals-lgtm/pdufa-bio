@@ -125,7 +125,9 @@ def main(dry=False):
         new = base
         blk = block(want[f]) if f in want else ""
         if blk:
-            for anchor, after in (("<h2>Key facts</h2>", False), ("<!--SRC:END-->", True)):
+            # 2026-12-09: before the Add to calendar block when a page has one (build_pdufa_ics.py puts it after this
+            # one), so the two scripts never swap the blocks back and forth on each run
+            for anchor, after in (("<!--ICS:B-->", False), ("<h2>Key facts</h2>", False), ("<!--SRC:END-->", True)):
                 i = base.find(anchor)
                 if i >= 0:
                     j = i + len(anchor) if after else i

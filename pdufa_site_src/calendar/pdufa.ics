@@ -1,0 +1,1835 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:pdufa.bio PDUFA dates
+X-WR-CALDESC:FDA PDUFA goal dates from pdufa.bio\, refreshed daily. All-day
+  on the US Eastern date. A goal known only to a month or quarter spans tha
+ t window and starts with ~. Decided goals show the outcome. Each entry lin
+ ks its primary source. Facts only\, not investment advice.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:pdufa-dc38f5aa0869cf33dab8@pdufa.bio
+DTSTAMP:20260814T193712Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:LNTH FDA decision (Approved): MK-6240
+DESCRIPTION:MK-6240\, Lantheus Holdings Inc. (LNTH).\nFDA decision: Approve
+ d. Decision date on record: August 13\, 2026. The PDUFA goal date was Augu
+ st 13\, 2026.\nSource for the decision: https://www.accessdata.fda.gov/dru
+ gsatfda_docs/appletter/2026/220496Orig1s000ltr.pdf\nSource for the date: h
+ ttps://www.sec.gov/Archives/edgar/data/1521036/000119312525268103/lnth-ex9
+ 9_1.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/LNTH-2026-08-13\nAl
+ l-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20260814T193712Z
+URL:https://www.pdufa.bio/fda-decision/LNTH-2026-08-13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-f0ee45736d4c828610de@pdufa.bio
+DTSTAMP:20260817T211814Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:BMY FDA decision (Approved): iberdomide\, daratumumab\, and dexamet
+ hasone vs. daratumumab\, bortezomib\, and dexamethasone - (EXCALIBER RRMM)
+DESCRIPTION:iberdomide\, daratumumab\, and dexamethasone vs. daratumumab\, 
+ bortezomib\, and dexamethasone - (EXCALIBER RRMM)\, Bristol-Myers Squibb C
+ ompany (BMY).\nFDA decision: Approved. Decision date on record: August 13\
+ , 2026. The PDUFA goal date was August 17\, 2026.\nSource for the decision
+ : https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221075Orig
+ 1s000ltr.pdf\nFurther source: https://www.sec.gov/Archives/edgar/data/1427
+ 2/000001427226000020/bmy-20260630.htm\npdufa.bio: https://www.pdufa.bio/fd
+ a-decision/BMY-2026-08-13\nAll-day\, on the US Eastern date. Facts only\, 
+ not investment advice.
+LAST-MODIFIED:20260817T211814Z
+URL:https://www.pdufa.bio/fda-decision/BMY-2026-08-13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-6958fd774e638d7475c7@pdufa.bio
+DTSTAMP:20260818T181459Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:RARE FDA decision (Approved): DTX401 AAV gene therapy (pariglasgene
+  brecaparvovec)
+DESCRIPTION:DTX401 AAV gene therapy (pariglasgene brecaparvovec)\, Ultragen
+ yx Pharmaceutical Inc. (RARE).\nFDA decision: Approved. Decision date on r
+ ecord: August 19\, 2026. The PDUFA goal date was August 23\, 2026.\nSource
+  for the decision: https://www.fda.gov/media/194371/download\nFurther sour
+ ce: https://www.sec.gov/Archives/edgar/data/1515673/000119312526332802/rar
+ e-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/RARE-2026-08-1
+ 9\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20260818T181459Z
+URL:https://www.pdufa.bio/fda-decision/RARE-2026-08-19
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-c3e09c8d24172736d71e@pdufa.bio
+DTSTAMP:20260825T211931Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:JAZZ/ZYME FDA decision (Approved): Ziihera (zanidatamab-hrii) - (HE
+ RIZON-GEA-01)
+DESCRIPTION:Ziihera (zanidatamab-hrii) - (HERIZON-GEA-01)\, Jazz Pharmaceut
+ icals plc (JAZZ) and Zymeworks Inc. (ZYME).\nFDA decision: Approved. Decis
+ ion date on record: August 25\, 2026. The PDUFA goal date was August 25\, 
+ 2026.\nSource for the decision: https://www.accessdata.fda.gov/drugsatfda_
+ docs/appletter/2026/761416Orig1s003ltr.pdf\nSource for the date: https://w
+ ww.sec.gov/Archives/edgar/data/1937653/000193765326000033/ex991q12026_earn
+ ingsxrelea.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/JAZZ-2026-08
+ -25\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20260825T211931Z
+URL:https://www.pdufa.bio/fda-decision/JAZZ-2026-08-25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-e236df6768225c72ed60@pdufa.bio
+DTSTAMP:20260829T053700Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:GILD FDA decision (Approved): Bictegravir and Lenacapavir - (ARTIST
+ RY-2)
+DESCRIPTION:Bictegravir and Lenacapavir - (ARTISTRY-2)\, Gilead Sciences\, 
+ Inc. (GILD).\nFDA decision: Approved. Decision date on record: August 27\,
+  2026. The PDUFA goal date was August 27\, 2026.\nSource for the decision:
+  https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221443Orig1
+ s000ltr.pdf\nSource for the date: https://www.sec.gov/Archives/edgar/data/
+ 882095/000088209526000022/exhibit991earningspressrel.htm\npdufa.bio: https
+ ://www.pdufa.bio/fda-decision/GILD-2026-08-27\nAll-day\, on the US Eastern
+  date. Facts only\, not investment advice.
+LAST-MODIFIED:20260829T053700Z
+URL:https://www.pdufa.bio/fda-decision/GILD-2026-08-27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-4f9526dbeec7b6125c01@pdufa.bio
+DTSTAMP:20261102T012219Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:REGN FDA decision (Approved): Garetosmab - (OPTIMA)
+DESCRIPTION:Garetosmab - (OPTIMA)\, Regeneron Pharmaceuticals Inc. (REGN).\
+ nFDA decision: Approved. Decision date on record: August 19\, 2026. The PD
+ UFA goal date was August 2026.\nSource for the decision: https://www.acces
+ sdata.fda.gov/drugsatfda_docs/appletter/2026/761508Orig1s000ltr.pdf\nFurth
+ er source: https://investor.regeneron.com/news-releases/news-release-detai
+ ls/garetosmab-biologics-license-application-accepted-fda-priority\npdufa.b
+ io: https://www.pdufa.bio/fda-decision/REGN-2026-08-19\nAll-day\, on the U
+ S Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261102T012219Z
+URL:https://www.pdufa.bio/fda-decision/REGN-2026-08-19
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-b718f8a767c17cf6c6ce@pdufa.bio
+DTSTAMP:20260920T210009Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:TLX FDA decision (Approved): Pixclara (floretyrosine F 18\; TLX101-
+ Px)
+DESCRIPTION:Pixclara (floretyrosine F 18\; TLX101-Px)\, Telix Pharmaceutica
+ ls Limited (TLX).\nFDA decision: Approved. Decision date on record: Septem
+ ber 14\, 2026. The PDUFA goal date was September 11\, 2026.\nSource for th
+ e decision: https://www.sec.gov/Archives/edgar/data/2007191/00016282802606
+ 1892/pixclaraapprovalvfinal.htm\nFurther source: https://telixpharma.com/n
+ ews-views/fda-accepts-nda-for-tlx101-px-pixclara/\npdufa.bio: https://www.
+ pdufa.bio/fda-decision/TLX-2026-09-14\nAll-day\, on the US Eastern date. F
+ acts only\, not investment advice.
+LAST-MODIFIED:20260920T210009Z
+URL:https://www.pdufa.bio/fda-decision/TLX-2026-09-14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-528a5f714e885ce0ccfd@pdufa.bio
+DTSTAMP:20260919T011829Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:LLY FDA decision (Approved): Inluriyo (imlunestrant) + Verzenio (ab
+ emaciclib) - (EMBER-3)
+DESCRIPTION:Inluriyo (imlunestrant) + Verzenio (abemaciclib) - (EMBER-3)\, 
+ ELI LILLY & Co (LLY).\nFDA decision: Approved. Decision date on record: Se
+ ptember 18\, 2026. The PDUFA goal date was September 18\, 2026.\nSource fo
+ r the decision: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2
+ 026/218881Orig1s001ltr.pdf\nFurther source: https://www.fda.gov/drugs/reso
+ urces-information-approved-drugs/fda-approves-imlunestrant-combination-abe
+ maciclib-er-positive-her2-negative-esr1-mutated-advanced-or\npdufa.bio: ht
+ tps://www.pdufa.bio/fda-decision/LLY-2026-09-18\nAll-day\, on the US Easte
+ rn date. Facts only\, not investment advice.
+LAST-MODIFIED:20260919T011829Z
+URL:https://www.pdufa.bio/fda-decision/LLY-2026-09-18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-857bf00673e13373dd96@pdufa.bio
+DTSTAMP:20260919T205310Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:RARE FDA decision (Approved): FAYUVI (rebisufligene etisparvovec-ho
+ pf\; UX111 / ABO-102)
+DESCRIPTION:FAYUVI (rebisufligene etisparvovec-hopf\; UX111 / ABO-102)\, Ul
+ tragenyx Pharmaceutical Inc. (RARE).\nFDA decision: Approved. Decision dat
+ e on record: September 17\, 2026. The PDUFA goal date was September 19\, 2
+ 026.\nSource for the decision: https://www.sec.gov/Archives/edgar/data/151
+ 5673/000151567326000006/rare-20260917.htm\nFurther source: https://www.sec
+ .gov/Archives/edgar/data/1515673/000119312526139084/rare-20260402.htm\npdu
+ fa.bio: https://www.pdufa.bio/fda-decision/RARE-2026-09-17\nAll-day\, on t
+ he US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20260919T205310Z
+URL:https://www.pdufa.bio/fda-decision/RARE-2026-09-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-477cc93467ddd2c841b1@pdufa.bio
+DTSTAMP:20260924T003034Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:MRK FDA decision (Approved): WINREVAIR (sotatercept-csrk) - (HYPERI
+ ON)
+DESCRIPTION:WINREVAIR (sotatercept-csrk) - (HYPERION)\, Merck & Co.\, Inc. 
+ (MRK).\nFDA decision: Approved. Decision date on record: September 22\, 20
+ 26. The PDUFA goal date was September 21\, 2026.\nSource for the decision:
+  https://www.merck.com/news/u-s-fda-approves-update-to-the-label-for-winre
+ vair-sotatercept-csrk-to-include-data-from-the-phase-3-hyperion-trial-eval
+ uating-adults-recently-diagnosed-with-pulmonary-arterial-hypertensio/\nFur
+ ther source: https://www.sec.gov/Archives/edgar/data/310158/00003101582600
+ 0212/mrk-20260630.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/MRK-2
+ 026-09-22\nAll-day\, on the US Eastern date. Facts only\, not investment a
+ dvice.
+LAST-MODIFIED:20260924T003034Z
+URL:https://www.pdufa.bio/fda-decision/MRK-2026-09-22
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-a7e7952c5aef0be31e80@pdufa.bio
+DTSTAMP:20260905T203906Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:IONS FDA decision (Approved): Zilganersen (ION373)
+DESCRIPTION:Zilganersen (ION373)\, Ionis Pharmaceuticals Inc. (IONS).\nFDA 
+ decision: Approved. Decision date on record: September 3\, 2026. The PDUFA
+  goal date was September 22\, 2026.\nSource for the decision: https://www.
+ accessdata.fda.gov/drugsatfda_docs/appletter/2026/220210Orig1s000ltr.pdf\n
+ Further source: https://www.sec.gov/Archives/edgar/data/874015/00011403612
+ 6029960/ef20078953_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/fda-decisi
+ on/IONS-2026-09-03\nAll-day\, on the US Eastern date. Facts only\, not inv
+ estment advice.
+LAST-MODIFIED:20260905T203906Z
+URL:https://www.pdufa.bio/fda-decision/IONS-2026-09-03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-459ef736aae9cd5680e2@pdufa.bio
+DTSTAMP:20261003T215711Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:RHHBY FDA decision (Approved): Gazyva (obinutuzumab) - idiopathic n
+ ephrotic syndrome
+DESCRIPTION:Gazyva (obinutuzumab) - idiopathic nephrotic syndrome\, Roche H
+ olding AG (RHHBY).\nFDA decision: Approved. Decision date on record: Septe
+ mber 25\, 2026. The PDUFA goal date was September 25\, 2026.\nSource for t
+ he decision: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026
+ /125486Orig1s043ltr.pdf\nFurther source: https://www.fda.gov/drugs/news-ev
+ ents-human-drugs/fda-approves-drug-treat-idiopathic-nephrotic-syndrome-pat
+ ients-2-years-and-older\npdufa.bio: https://www.pdufa.bio/fda-decision/RHH
+ BY-2026-09-25\nAll-day\, on the US Eastern date. Facts only\, not investme
+ nt advice.
+LAST-MODIFIED:20261003T215711Z
+URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-09-25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-ddccb84616365506d349@pdufa.bio
+DTSTAMP:20260927T040110Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:INCY/MIRM FDA decision (Approved): Atebrioz (zilurgisertib)
+DESCRIPTION:Atebrioz (zilurgisertib)\, Incyte Corp (INCY) and Mirum Pharmac
+ euticals\, Inc. (MIRM).\nFDA decision: Approved. Decision date on record: 
+ September 25\, 2026. The PDUFA goal date was September 26\, 2026.\nSource 
+ for the decision: https://www.fda.gov/drugs/news-events-human-drugs/fda-ap
+ proves-third-treatment-fibrodysplasia-ossificans-progressiva\nFurther sour
+ ce: https://www.sec.gov/Archives/edgar/data/1759425/000175942526000036/mir
+ m-20260506xexx991.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/INCY-
+ 2026-09-25\nAll-day\, on the US Eastern date. Facts only\, not investment 
+ advice.
+LAST-MODIFIED:20260927T040110Z
+URL:https://www.pdufa.bio/fda-decision/INCY-2026-09-25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-e8785807c3e9365d5769@pdufa.bio
+DTSTAMP:20260911T155854Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:BFRI FDA decision (Approved): Ameluz (aminolevulinic acid hydrochlo
+ ride) with RhodoLED red light - sBCC
+DESCRIPTION:Ameluz (aminolevulinic acid hydrochloride) with RhodoLED red li
+ ght - sBCC\, Biofrontera Inc. (BFRI).\nFDA decision: Approved. Decision da
+ te on record: September 9\, 2026. The PDUFA goal date was September 28\, 2
+ 026.\nSource for the decision: https://www.accessdata.fda.gov/drugsatfda_d
+ ocs/appletter/2026/208081Orig1s040ltr.pdf\nSource for the date: https://ww
+ w.sec.gov/Archives/edgar/data/1858685/000149315226022875/ex99-1.htm\nFurth
+ er source: https://www.sec.gov/Archives/edgar/data/1858685/000149315226042
+ 508/ex99-1.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/BFRI-2026-09
+ -09\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20260911T155854Z
+URL:https://www.pdufa.bio/fda-decision/BFRI-2026-09-09
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-b709f37ac43d0b4c1d49@pdufa.bio
+DTSTAMP:20260905T203906Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:PFE/ROIV FDA decision (Approved): Brepocitinib (VALOR)
+DESCRIPTION:Brepocitinib (VALOR)\, Pfizer Inc. (PFE) and Roivant Sciences L
+ td. (ROIV).\nFDA decision: Approved. Decision date on record: August 27\, 
+ 2026. The PDUFA goal date was Q3 2026.\nSource for the decision: https://w
+ ww.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220106Orig1s000ltr.pd
+ f\nFurther source: https://www.sec.gov/Archives/edgar/data/1635088/0001140
+ 36126007447/ef20066998_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/fda-de
+ cision/PFE-2026-08-27\nAll-day\, on the US Eastern date. Facts only\, not 
+ investment advice.
+LAST-MODIFIED:20260905T203906Z
+URL:https://www.pdufa.bio/fda-decision/PFE-2026-08-27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-b632d00797fb8bdd9076@pdufa.bio
+DTSTAMP:20260903T010624Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:PTGX FDA decision (Approved): Rusfertide - (REVIVE)
+DESCRIPTION:Rusfertide - (REVIVE)\, Protagonist Therapeutics Inc. (PTGX).\n
+ FDA decision: Approved. Decision date on record: August 28\, 2026. The PDU
+ FA goal date was Q3 2026.\nSource for the decision: https://www.accessdata
+ .fda.gov/drugsatfda_docs/appletter/2026/220605Orig1s000ltr.pdf\nFurther so
+ urce: https://www.sec.gov/Archives/edgar/data/1395064/000139506426000007/f
+ orm6k_030226.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/PTGX-2026-
+ 08-28\nAll-day\, on the US Eastern date. Facts only\, not investment advic
+ e.
+LAST-MODIFIED:20260903T010624Z
+URL:https://www.pdufa.bio/fda-decision/PTGX-2026-08-28
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-7b3b80c12cf169f55b3a@pdufa.bio
+DTSTAMP:20260911T155854Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:SRRK FDA decision (Approved): ISEMBYLD (apitegromab-mstn) - (SAPPHI
+ RE)
+DESCRIPTION:ISEMBYLD (apitegromab-mstn) - (SAPPHIRE)\, Scholar Rock Holding
+  Corporation (SRRK).\nFDA decision: Approved. Decision date on record: Sep
+ tember 11\, 2026. The PDUFA goal date was September 30\, 2026.\nSource for
+  the decision: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/20
+ 26/761463Orig1s000ltr.pdf\nFurther source: https://www.sec.gov/Archives/ed
+ gar/data/1727196/000110465926107273/tm2625362d1_ex99-1.htm\npdufa.bio: htt
+ ps://www.pdufa.bio/fda-decision/SRRK-2026-09-11\nAll-day\, on the US Easte
+ rn date. Facts only\, not investment advice.
+LAST-MODIFIED:20260911T155854Z
+URL:https://www.pdufa.bio/fda-decision/SRRK-2026-09-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-2e75ede0773afc340c28@pdufa.bio
+DTSTAMP:20261004T163920Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:LLY FDA decision (Approved): Jaypirca (pirtobrutinib) - previously 
+ untreated CLL/SLL
+DESCRIPTION:Jaypirca (pirtobrutinib) - previously untreated CLL/SLL\, ELI L
+ ILLY & Co (LLY).\nFDA decision: Approved. Decision date on record: October
+  2\, 2026. The PDUFA goal date was October 2\, 2026.\nSource for the decis
+ ion: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-ap
+ proves-pirtobrutinib-previously-untreated-chronic-lymphocytic-leukemia-or-
+ small-lymphocytic\nSource for the date: https://lilly.mediaroom.com/2026-0
+ 6-26-Lillys-Jaypirca-pirtobrutinib-recommended-by-CHMP-for-approval-in-the
+ -European-Union-for-adults-with-chronic-lymphocytic-leukemia-CLL-across-al
+ l-lines-of-therapy\npdufa.bio: https://www.pdufa.bio/fda-decision/LLY-2026
+ -10-02\nAll-day\, on the US Eastern date. Facts only\, not investment advi
+ ce.
+LAST-MODIFIED:20261004T163920Z
+URL:https://www.pdufa.bio/fda-decision/LLY-2026-10-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-c79283fc7a58339aaf21@pdufa.bio
+DTSTAMP:20261010T161322Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:NVS FDA decision (Approved): Rhapsido (remibrutinib) - symptomatic 
+ dermographism
+DESCRIPTION:Rhapsido (remibrutinib) - symptomatic dermographism\, Novartis 
+ Ag (NVS).\nFDA decision: Approved. Decision date on record: October 6\, 20
+ 26. The PDUFA goal date was October 6\, 2026.\nSource for the decision: ht
+ tps://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.pro
+ cess&ApplNo=218436\npdufa.bio: https://www.pdufa.bio/fda-decision/NVS-2026
+ -10-06\nAll-day\, on the US Eastern date. Facts only\, not investment advi
+ ce.
+LAST-MODIFIED:20261010T161322Z
+URL:https://www.pdufa.bio/fda-decision/NVS-2026-10-06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-e7ad82b0bece2b4e6eab@pdufa.bio
+DTSTAMP:20261009T013048Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:RHHBY FDA decision (Approved): Tecentriq (atezolizumab) - adjuvant 
+ Stage III dMMR colon cancer
+DESCRIPTION:Tecentriq (atezolizumab) - adjuvant Stage III dMMR colon cancer
+ \, Roche Holding AG (RHHBY).\nFDA decision: Approved. Decision date on rec
+ ord: October 8\, 2026. The PDUFA goal date was October 9\, 2026.\nSource f
+ or the decision: https://www.fda.gov/drugs/resources-information-approved-
+ drugs/fda-approves-atezolizumab-combination-chemotherapy-stage-iii-mismatc
+ h-repair-deficient-colon-cancer\nFurther source: https://www.gene.com/medi
+ a/press-releases/15116/2026-06-10/fda-grants-priority-review-for-genentech
+ \npdufa.bio: https://www.pdufa.bio/fda-decision/RHHBY-2026-10-08\nAll-day\
+ , on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261009T013048Z
+URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-10-08
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-63cc1f523bdec8d3de54@pdufa.bio
+DTSTAMP:20261009T043000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:MRK PDUFA WITHDRAWN 2026-09-25 (no FDA decision): Ifinatamab deruxt
+ ecan (I-DXd)
+DESCRIPTION:Ifinatamab deruxtecan (I-DXd)\, Merck & Co.\, Inc. (MRK).\nThe 
+ application was withdrawn on September 25\, 2026\; the FDA will not act on
+  the October 10\, 2026 goal date.\nSource for the withdrawal: https://www.
+ merck.com/news/ifinatamab-deruxtecan-biologics-license-application-for-cer
+ tain-patients-with-previously-treated-extensive-stage-small-cell-lung-canc
+ er-voluntarily-withdrawn/\nSource for the date: https://www.sec.gov/Archiv
+ es/edgar/data/310158/000162828026029802/mrk-20260331.htm\npdufa.bio: https
+ ://www.pdufa.bio/pdufa/MRK-ifinatamab-deruxtecan\nAll-day\, on the US East
+ ern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261009T043000Z
+URL:https://www.pdufa.bio/pdufa/MRK-ifinatamab-deruxtecan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-1787fe457c8b8495af94@pdufa.bio
+DTSTAMP:20261016T072224Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:RHHBY FDA decision (Approved): Enspryng (satralizumab) - thyroid ey
+ e disease
+DESCRIPTION:Enspryng (satralizumab) - thyroid eye disease\, Roche Holding A
+ G (RHHBY).\nFDA decision: Approved. Decision date on record: October 15\, 
+ 2026. The PDUFA goal date was October 15\, 2026.\nSource for the decision:
+  https://www.gene.com/media/press-releases/15137/2026-10-15/fda-approves-g
+ enentechs-enspryng-a-first\nFurther source: https://www.gene.com/media/pre
+ ss-releases/15118/2026-06-29/fda-grants-priority-review-to-genentechs\npdu
+ fa.bio: https://www.pdufa.bio/fda-decision/RHHBY-2026-10-15\nAll-day\, on 
+ the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261016T072224Z
+URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-10-15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-7e161f2b6fdf94f3da8c@pdufa.bio
+DTSTAMP:20261017T042951Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:IRD/VTRS FDA decision (Approved): Phentolamine ophthalmic solution 
+ 0.75%
+DESCRIPTION:Phentolamine ophthalmic solution 0.75%\, Opus Genetics\, Inc. (
+ IRD) and Viatris Inc. (VTRS).\nFDA decision: Approved. Decision date on re
+ cord: October 16\, 2026. The PDUFA goal date was October 17\, 2026.\nSourc
+ e for the decision: https://ir.opusgtx.com/press-releases/detail/546/opus-
+ genetics-announces-fda-approval-of-phentolamine-ophthalmic-solution-0-75-f
+ or-the-treatment-of-presbyopia\nFurther source: https://ir.opusgtx.com/pre
+ ss-releases/detail/519/opus-genetics-announces-fda-acceptance-of-supplemen
+ tal-new-drug-application-for-phentolamine-ophthalmic-solution-0-75-for-the
+ -treatment-of-presbyopia\npdufa.bio: https://www.pdufa.bio/fda-decision/IR
+ D-2026-10-16\nAll-day\, on the US Eastern date. Facts only\, not investmen
+ t advice.
+LAST-MODIFIED:20261017T042951Z
+URL:https://www.pdufa.bio/fda-decision/IRD-2026-10-16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-2722ddd4769fbf857503@pdufa.bio
+DTSTAMP:20260911T155854Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:PHAR FDA decision (Approved): Joenja (leniolisib) - paediatric APDS
+DESCRIPTION:Joenja (leniolisib) - paediatric APDS\, Pharming Group N.V. (PH
+ AR).\nFDA decision: Approved. Decision date on record: September 11\, 2026
+ . The PDUFA goal date was October 24\, 2026.\nSource for the decision: htt
+ ps://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217759Orig1s006
+ ltr.pdf\nSource for the date: https://www.sec.gov/Archives/edgar/data/1828
+ 316/000182831626000031/pharmingannouncesusfdaacce.htm\nFurther source: htt
+ ps://www.sec.gov/Archives/edgar/data/1828316/000182831626000037/fdaapprove
+ spharmingsjoenja.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/PHAR-2
+ 026-09-11\nAll-day\, on the US Eastern date. Facts only\, not investment a
+ dvice.
+LAST-MODIFIED:20260911T155854Z
+URL:https://www.pdufa.bio/fda-decision/PHAR-2026-09-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-f84924d78fb8359c75ec@pdufa.bio
+DTSTAMP:20261021T123310Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:GSK FDA decision (Approved): Hibsago (bepirovirsen) - chronic hepat
+ itis B
+DESCRIPTION:Hibsago (bepirovirsen) - chronic hepatitis B\, GSK plc (GSK).\n
+ FDA decision: Approved. Decision date on record: October 20\, 2026. The PD
+ UFA goal date was October 26\, 2026.\nSource for the decision: https://www
+ .fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chron
+ ic-hepatitis-b-treatment\nFurther source: https://www.sec.gov/Archives/edg
+ ar/data/874015/000114036126029960/ef20078953_ex99-1.htm\npdufa.bio: https:
+ //www.pdufa.bio/fda-decision/GSK-2026-10-20\nAll-day\, on the US Eastern d
+ ate. Facts only\, not investment advice.
+LAST-MODIFIED:20261021T123310Z
+URL:https://www.pdufa.bio/fda-decision/GSK-2026-10-20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-3a161d5698b68cc7a893@pdufa.bio
+DTSTAMP:20261102T015454Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:INO FDA decision (Approved): VOCERYQ (INO-3107) - recurrent respira
+ tory papillomatosis
+DESCRIPTION:VOCERYQ (INO-3107) - recurrent respiratory papillomatosis\, Ino
+ vio Pharmaceuticals (INO).\nFDA decision: Approved. Decision date on recor
+ d: October 30\, 2026. The PDUFA goal date was October 30\, 2026.\nSource f
+ or the decision: https://www.fda.gov/news-events/press-announcements/fda-a
+ pproves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory
+ -papillomatosis\nFurther source: https://www.sec.gov/Archives/edgar/data/1
+ 055726/000105572626000019/ino-33126x8kex991.htm\npdufa.bio: https://www.pd
+ ufa.bio/fda-decision/INO-2026-10-30\nAll-day\, on the US Eastern date. Fac
+ ts only\, not investment advice.
+LAST-MODIFIED:20261102T015454Z
+URL:https://www.pdufa.bio/fda-decision/INO-2026-10-30
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-b2ac2fdd3458c954895e@pdufa.bio
+DTSTAMP:20261112T051035Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:BAYRY FDA decision (Approved): Sunharbo (asundexian) - secondary st
+ roke prevention
+DESCRIPTION:Sunharbo (asundexian) - secondary stroke prevention\, Bayer (BA
+ YRY).\nFDA decision: Approved. Decision date on record: November 9\, 2026.
+  The PDUFA goal date was November 9\, 2026.\nSource for the decision: http
+ s://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-
+ xla-inhibitor-help-prevent-stroke-certain-adults-high-risk\npdufa.bio: htt
+ ps://www.pdufa.bio/fda-decision/BAYRY-2026-11-09\nAll-day\, on the US East
+ ern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261112T051035Z
+URL:https://www.pdufa.bio/fda-decision/BAYRY-2026-11-09
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-eebcf9f955d006153801@pdufa.bio
+DTSTAMP:20261112T051035Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:MKKGY FDA decision (Approved): Pimjetmi (pimicotinib) - tenosynovia
+ l giant cell tumor
+DESCRIPTION:Pimjetmi (pimicotinib) - tenosynovial giant cell tumor\, Merck 
+ KGaA (EMD Serono) (MKKGY).\nFDA decision: Approved. Decision date on recor
+ d: November 10\, 2026. The PDUFA goal date was November 10\, 2026.\nSource
+  for the decision: https://www.fda.gov/drugs/cancer-approvals/fda-approves
+ -pimicotinib-symptomatic-tenosynovial-giant-cell-tumor\npdufa.bio: https:/
+ /www.pdufa.bio/fda-decision/MKKGY-2026-11-10\nAll-day\, on the US Eastern 
+ date. Facts only\, not investment advice.
+LAST-MODIFIED:20261112T051035Z
+URL:https://www.pdufa.bio/fda-decision/MKKGY-2026-11-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-6a7962da679b781456ee@pdufa.bio
+DTSTAMP:20261117T055006Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:CYTK FDA decision (Approved): Aficamten - (MAPLE-HCM)
+DESCRIPTION:Aficamten - (MAPLE-HCM)\, Cytokinetics Inc (CYTK).\nFDA decisio
+ n: Approved. Decision date on record: November 16\, 2026. The PDUFA goal d
+ ate was November 14\, 2026.\nSource for the decision: https://www.globenew
+ swire.com/news-release/2026/11/16/3403219/35409/en/cytokinetics-announces-
+ prescribing-information-for-myqorzo-aficamten-expanded-to-include-data-fro
+ m-phase-3-maple-hcm.html\nFurther source: https://www.sec.gov/Archives/edg
+ ar/data/1061983/000119312526206360/cytk-ex99_1.htm\npdufa.bio: https://www
+ .pdufa.bio/fda-decision/CYTK-2026-11-16\nAll-day\, on the US Eastern date.
+  Facts only\, not investment advice.
+LAST-MODIFIED:20261117T055006Z
+URL:https://www.pdufa.bio/fda-decision/CYTK-2026-11-16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-e4cf862e5b443ef51156@pdufa.bio
+DTSTAMP:20261117T192735Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:SMMT FDA decision (CRL): Ivonescimab
+DESCRIPTION:Ivonescimab\, Summit Therapeutics Inc. (SMMT).\nFDA decision: C
+ RL. Decision date on record: November 15\, 2026. The PDUFA goal date was N
+ ovember 14\, 2026.\nSource for the decision: https://download.open.fda.gov
+ /crl/CRL_BLA761524_20261113.pdf\nFurther source: https://www.sec.gov/Archi
+ ves/edgar/data/1599298/000159929826000006/a2026_prx0129xfdablaacce.htm\npd
+ ufa.bio: https://www.pdufa.bio/fda-decision/SMMT-2026-11-15\nAll-day\, on 
+ the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261117T192735Z
+URL:https://www.pdufa.bio/fda-decision/SMMT-2026-11-15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-80dfb113c6ec9f91aefa@pdufa.bio
+DTSTAMP:20261117T055006Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:TEVA FDA decision (Approved): IGALMI (dexmedetomidine sublingual fi
+ lm) - (SERENITY At-Home)
+DESCRIPTION:IGALMI (dexmedetomidine sublingual film) - (SERENITY At-Home)\,
+  Teva Pharmaceutical Industries (TEVA).\nFDA decision: Approved. Decision 
+ date on record: November 16\, 2026. The PDUFA goal date was November 14\, 
+ 2026.\nSource for the decision: https://ir.tevapharm.com/news-and-events/p
+ ress-releases/press-release-details/2026/U-S--FDA-Approves-IGALMI-as-First
+ -At-Home-Acute-Treatment-for-Agitation-Associated-with-Schizophrenia-Schiz
+ oaffective-Disorder-or-Bipolar-I-or-II-Disorder-in-Adults/default.aspx\nFu
+ rther source: https://www.sec.gov/Archives/edgar/data/1720893/000110465926
+ 061773/tm2614679d1_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/fda-decisi
+ on/TEVA-2026-11-16\nAll-day\, on the US Eastern date. Facts only\, not inv
+ estment advice.
+LAST-MODIFIED:20261117T055006Z
+URL:https://www.pdufa.bio/fda-decision/TEVA-2026-11-16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-2935fc7b6cfbd6bcd8a5@pdufa.bio
+DTSTAMP:20261112T051035Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:NVCR FDA decision (Not approvable letter): TTFields therapy (Optune
+ ) - brain metastases from NSCLC
+DESCRIPTION:TTFields therapy (Optune) - brain metastases from NSCLC\, NovoC
+ ure Limited (NVCR).\nFDA decision: Not approvable letter. Decision date on
+  record: November 9\, 2026. The PDUFA goal date was Q4 2026.\nSource for t
+ he decision: https://www.sec.gov/Archives/edgar/data/1645113/0001645113260
+ 00085/myadecisionpr.htm\nFurther source: https://www.sec.gov/Archives/edga
+ r/data/0001645113/000164511326000043/nvcr-20260331xpr.htm\npdufa.bio: http
+ s://www.pdufa.bio/fda-decision/NVCR-2026-11-09\nAll-day\, on the US Easter
+ n date. Facts only\, not investment advice.
+LAST-MODIFIED:20261112T051035Z
+URL:https://www.pdufa.bio/fda-decision/NVCR-2026-11-09
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-4dc23e107e133686ad82@pdufa.bio
+DTSTAMP:20261125T215134Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:CAPR FDA decision (CRL): Deramiocel (CAP-1002) - (HOPE-3)
+DESCRIPTION:Deramiocel (CAP-1002) - (HOPE-3)\, Capricor Therapeutics Inc. (
+ CAPR).\nFDA decision: CRL. Decision date on record: November 20\, 2026. Th
+ e PDUFA goal date was November 22\, 2026.\nSource for the decision: https:
+ //download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf\nFurther source: ht
+ tps://www.globenewswire.com/news-release/2026/11/09/3398455/0/en/capricor-
+ s-hope-3-phase-3-cardiac-results-for-deramiocel-win-american-heart-associa
+ tion-outstanding-research-award-in-pediatric-cardiology.html\npdufa.bio: h
+ ttps://www.pdufa.bio/fda-decision/CAPR-2026-11-20\nAll-day\, on the US Eas
+ tern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261125T215134Z
+URL:https://www.pdufa.bio/fda-decision/CAPR-2026-11-20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-53a3f14cd35a752339ca@pdufa.bio
+DTSTAMP:20261123T015740Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:SVRA PDUFA: MOLBREEVI (molgramostim inhalation) - (IMPALA-2)
+DESCRIPTION:MOLBREEVI (molgramostim inhalation) - (IMPALA-2)\, Savara (SVRA
+ ).\nFDA PDUFA goal date: November 22\, 2026.\nStatus: awaiting the FDA dec
+ ision (goal date passed).\nApplication: BLA. Filed for: Autoimmune pulmona
+ ry alveolar proteinosis (autoimmune PAP).\nSource for the date: https://ww
+ w.sec.gov/Archives/edgar/data/1160308/000119312526219371/svra-20260331.htm
+ \npdufa.bio: https://www.pdufa.bio/pdufa/SVRA-molbreevi\nAll-day\, on the 
+ US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261123T015740Z
+URL:https://www.pdufa.bio/pdufa/SVRA-molbreevi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-0fb4b12920d073af7ba6@pdufa.bio
+DTSTAMP:20261124T011702Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:BBIO FDA decision (Approved): BBP-418 (ribitol) - (FORTIFY)
+DESCRIPTION:BBP-418 (ribitol) - (FORTIFY)\, BridgeBio Pharma\, Inc. (BBIO).
+ \nFDA decision: Approved. Decision date on record: November 23\, 2026. The
+  PDUFA goal date was November 27\, 2026.\nSource for the decision: https:/
+ /www.sec.gov/Archives/edgar/data/1743881/000174388126000050/bbiowelgemdapd
+ ufa-ex991.htm\nFurther source: https://www.sec.gov/Archives/edgar/data/174
+ 3881/000174388126000026/bbio-20260630xex991.htm\npdufa.bio: https://www.pd
+ ufa.bio/fda-decision/BBIO-2026-11-23\nAll-day\, on the US Eastern date. Fa
+ cts only\, not investment advice.
+LAST-MODIFIED:20261124T011702Z
+URL:https://www.pdufa.bio/fda-decision/BBIO-2026-11-23
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-e15ece4d02bd1adbfec1@pdufa.bio
+DTSTAMP:20261117T210237Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:GSK FDA decision (Approved): Neladalkib (NVL-655) - (ALKOVE-1)
+DESCRIPTION:Neladalkib (NVL-655) - (ALKOVE-1)\, GSK plc (GSK).\nFDA decisio
+ n: Approved. Decision date on record: November 17\, 2026. The PDUFA goal d
+ ate was November 27\, 2026.\nSource for the decision: https://www.fda.gov/
+ drugs/cancer-approvals/fda-grants-accelerated-approval-neladalkib-previous
+ ly-treated-locally-advanced-or-metastatic-alk\nFurther source: https://inv
+ estors.nuvalent.com/2026-05-27-Nuvalent-Announces-Key-Program-and-Business
+ -Updates\,-Strengthening-Foundation-for-Global-Leadership-in-ROS1-and-ALK-
+ positive-NSCLC\npdufa.bio: https://www.pdufa.bio/fda-decision/GSK-2026-11-
+ 17\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261117T210237Z
+URL:https://www.pdufa.bio/fda-decision/GSK-2026-11-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-a8fd81b566b27e46ec57@pdufa.bio
+DTSTAMP:20261125T041025Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:PYPD FDA decision (Approved): D-PLEX100 - prevention of surgical si
+ te infections
+DESCRIPTION:D-PLEX100 - prevention of surgical site infections\, PolyPid Lt
+ d. (PYPD).\nFDA decision: Approved. Decision date on record: November 24\,
+  2026. The PDUFA goal date was November 28\, 2026.\nSource for the decisio
+ n: https://www.sec.gov/Archives/edgar/data/1611842/000121390026123719/ea03
+ 1349501ex99-1.htm\nFurther source: https://www.sec.gov/Archives/edgar/data
+ /1611842/000121390026082564/ea029964201ex99-1.htm\npdufa.bio: https://www.
+ pdufa.bio/fda-decision/PYPD-2026-11-24\nAll-day\, on the US Eastern date. 
+ Facts only\, not investment advice.
+LAST-MODIFIED:20261125T041025Z
+URL:https://www.pdufa.bio/fda-decision/PYPD-2026-11-24
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-213a22397c567f07c16f@pdufa.bio
+DTSTAMP:20260911T155854Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:BAYRY FDA decision (Approved): HYRNUO (sevabertinib) - HER2-mutant 
+ NSCLC
+DESCRIPTION:HYRNUO (sevabertinib) - HER2-mutant NSCLC\, Bayer (BAYRY).\nFDA
+  decision: Approved. Decision date on record: September 9\, 2026. The PDUF
+ A goal date was November 2026.\nSource for the decision: https://www.acces
+ sdata.fda.gov/drugsatfda_docs/appletter/2026/219972Orig1s001ltr.pdf\npdufa
+ .bio: https://www.pdufa.bio/fda-decision/BAYRY-2026-09-09\nAll-day\, on th
+ e US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20260911T155854Z
+URL:https://www.pdufa.bio/fda-decision/BAYRY-2026-09-09
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-a557c374f4e8883d26c3@pdufa.bio
+DTSTAMP:20261125T041025Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:COGT FDA decision (Approved): Bezuclastinib + sunitinib - (PEAK)
+DESCRIPTION:Bezuclastinib + sunitinib - (PEAK)\, Cogent Biosciences (COGT).
+ \nFDA decision: Approved. Decision date on record: November 24\, 2026. The
+  PDUFA goal date was November 30\, 2026.\nSource for the decision: https:/
+ /www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination
+ -sunitinib-advanced-gastrointestinal-stromal-tumors\nFurther source: https
+ ://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.
+ htm\npdufa.bio: https://www.pdufa.bio/fda-decision/COGT-2026-11-24\nAll-da
+ y\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261125T041025Z
+URL:https://www.pdufa.bio/fda-decision/COGT-2026-11-24
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-48ebfe5ab61151f7ea6a@pdufa.bio
+DTSTAMP:20261119T011114Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:REGN FDA decision (Approved): Cemdisiran (C5 RNAi) - (NIMBLE)
+DESCRIPTION:Cemdisiran (C5 RNAi) - (NIMBLE)\, Regeneron Pharmaceuticals Inc
+ . (REGN).\nFDA decision: Approved. Decision date on record: November 18\, 
+ 2026. The PDUFA goal date was November 2026.\nSource for the decision: htt
+ ps://www.globenewswire.com/news-release/2026/11/18/3406224/0/en/livsayis-c
+ emdisiran-approved-by-the-fda-as-first-and-only-sirna-therapy-in-generaliz
+ ed-myasthenia-gravis-and-only-treatment-with-four-times-a-year-subcutaneou
+ s-dosing.html\nFurther source: https://www.sec.gov/Archives/edgar/data/872
+ 589/000087258926000023/exhibit991q22026.htm\npdufa.bio: https://www.pdufa.
+ bio/fda-decision/REGN-2026-11-18\nAll-day\, on the US Eastern date. Facts 
+ only\, not investment advice.
+LAST-MODIFIED:20261119T011114Z
+URL:https://www.pdufa.bio/fda-decision/REGN-2026-11-18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-2f004a80eb8db42af88c@pdufa.bio
+DTSTAMP:20261114T034105Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:RHHBY FDA decision (Approved): Gazyva (obinutuzumab) - primary memb
+ ranous nephropathy (MAJESTY)
+DESCRIPTION:Gazyva (obinutuzumab) - primary membranous nephropathy (MAJESTY
+ )\, Roche Holding AG (RHHBY).\nFDA decision: Approved. Decision date on re
+ cord: November 13\, 2026. The PDUFA goal date was November 2026.\nSource f
+ or the decision: https://www.fda.gov/drugs/news-events-human-drugs/fda-app
+ roves-first-drug-treat-adults-primary-membranous-nephropathy\nFurther sour
+ ce: https://www.gene.com/media/press-releases/15121/2026-07-14/fda-grants-
+ priority-review-to-genentechs\npdufa.bio: https://www.pdufa.bio/fda-decisi
+ on/RHHBY-2026-11-13\nAll-day\, on the US Eastern date. Facts only\, not in
+ vestment advice.
+LAST-MODIFIED:20261114T034105Z
+URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-11-13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-24adf861f717816a6039@pdufa.bio
+DTSTAMP:20261125T041025Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:RHHBY FDA decision (Approved): Giredestrant (lidERA)
+DESCRIPTION:Giredestrant (lidERA)\, Roche Holding AG (RHHBY).\nFDA decision
+ : Approved. Decision date on record: November 23\, 2026. The PDUFA goal da
+ te was November 30\, 2026.\nSource for the decision: https://www.fda.gov/d
+ rugs/cancer-approvals/fda-approves-giredestrant-adjuvant-treatment-er-posi
+ tive-her2-negative-stage-i-ii-and-iii-breast\nFurther source: https://www.
+ gene.com/media/press-releases/15115/2026-06-01/fda-accepts-new-drug-applic
+ ation-for-gen\npdufa.bio: https://www.pdufa.bio/fda-decision/RHHBY-2026-11
+ -23\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261125T041025Z
+URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-11-23
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-06af54a17e9486f17c6a@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:VNDA PDUFA: Quimilza (imsidolimab)
+DESCRIPTION:Quimilza (imsidolimab)\, Vanda Pharmaceuticals Inc. (VNDA).\nFD
+ A PDUFA goal date: December 12\, 2026.\nStatus: Upcoming.\nApplication: BL
+ A. Filed for: Generalized pustular psoriasis (GPP).\nSource for the date: 
+ https://www.sec.gov/Archives/edgar/data/1347178/000162828026053308/vnda8-k
+ 852026exhibit991.htm\npdufa.bio: https://www.pdufa.bio/pdufa/VNDA-imsidoli
+ mab\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/VNDA-imsidolimab
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-5142e3ef386b424921f7@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:CORT PDUFA: Relacorilant - (GRACE resubmission)
+DESCRIPTION:Relacorilant - (GRACE resubmission)\, Corcept Therapeutics Inc 
+ (CORT).\nFDA PDUFA goal date: December 17\, 2026.\nStatus: Upcoming.\nAppl
+ ication: NDA. Filed for: Cushing's syndrome.\nSource for the date: https:/
+ /www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort072926ex99
+ 1pressrelease.htm\npdufa.bio: https://www.pdufa.bio/pdufa/CORT-relacorilan
+ t\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/CORT-relacorilant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-7121b51494c7b0182dfd@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:CAMRF PDUFA: CAM2029 (octreotide) - acromegaly (NDA resubmission)
+DESCRIPTION:CAM2029 (octreotide) - acromegaly (NDA resubmission)\, Camurus 
+ AB (CAMRF).\nFDA PDUFA goal date: December 18\, 2026.\nStatus: Upcoming.\n
+ Application: NDA. Filed for: Acromegaly.\nSource for the date: https://www
+ .camurus.com/media/press-releases/2026/camurus-nda-resubmission-for-cam202
+ 9-in-acromegaly-accepted-for-review-by-the-us-fda/\npdufa.bio: https://www
+ .pdufa.bio/pdufa/CAMRF-cam2029-acromegaly\nAll-day\, on the US Eastern dat
+ e. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/CAMRF-cam2029-acromegaly
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-70884491d8551e4f798b@pdufa.bio
+DTSTAMP:20261117T055006Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:RHHBY FDA decision (Approved): Giredestrant (+ everolimus)
+DESCRIPTION:Giredestrant (+ everolimus)\, Roche Holding AG (RHHBY).\nFDA de
+ cision: Approved. Decision date on record: November 16\, 2026. The PDUFA g
+ oal date was December 18\, 2026.\nSource for the decision: https://www.fda
+ .gov/drugs/cancer-approvals/fda-approves-giredestrant-combination-everolim
+ us-er-positive-her2-negative-esr1-mutated-locally\nFurther source: https:/
+ /www.gene.com/media/press-releases/15100/2026-02-19/fda-accepts-new-drug-a
+ pplication-for-gen\npdufa.bio: https://www.pdufa.bio/fda-decision/RHHBY-20
+ 26-11-16\nAll-day\, on the US Eastern date. Facts only\, not investment ad
+ vice.
+LAST-MODIFIED:20261117T055006Z
+URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-11-16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-4afd1c67d6c5afe4bbd6@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:HNSBF PDUFA: Imlifidase - kidney transplant desensitization (BLA)
+DESCRIPTION:Imlifidase - kidney transplant desensitization (BLA)\, Hansa Bi
+ opharma AB (HNSBF).\nFDA PDUFA goal date: December 19\, 2026.\nStatus: Upc
+ oming.\nApplication: BLA. Filed for: Kidney transplantation in highly sens
+ itized patients.\nSource for the date: https://www.hansabiopharma.com/file
+ s/Main/1219/4317024/2026-03-04-bla-fda-pdufa-dec-imlifidase-pr-eng-final.p
+ df\npdufa.bio: https://www.pdufa.bio/pdufa/HNSBF-imlifidase\nAll-day\, on 
+ the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/HNSBF-imlifidase
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-548a2f23299867dbd386@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:MLYS PDUFA: Lorundrostat
+DESCRIPTION:Lorundrostat\, Mineralys Therapeutics\, Inc. (MLYS).\nFDA PDUFA
+  goal date: December 22\, 2026.\nStatus: Upcoming.\nApplication: NDA. File
+ d for: Hypertension\, in combination with other antihypertensive drugs.\nS
+ ource for the date: https://www.globenewswire.com/news-release/2026/11/04/
+ 3395833/0/en/mineralys-therapeutics-reports-third-quarter-2026-financial-r
+ esults-and-provides-corporate-update.html\npdufa.bio: https://www.pdufa.bi
+ o/pdufa/MLYS-lorundrostat\nAll-day\, on the US Eastern date. Facts only\, 
+ not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/MLYS-lorundrostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-882aadd5e85e9cb78c75@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:GILD PDUFA: Anito-cel (anitocabtagene autoleucel)
+DESCRIPTION:Anito-cel (anitocabtagene autoleucel)\, Gilead Sciences\, Inc. 
+ (GILD).\nFDA PDUFA goal date: December 23\, 2026.\nStatus: Upcoming.\nAppl
+ ication: BLA. Filed for: Relapsed or refractory multiple myeloma after thr
+ ee or more prior lines of therapy.\nSource for the date: https://www.busin
+ esswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership
+ -With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/\npdufa.bio: http
+ s://www.pdufa.bio/pdufa/GILD-anito-cel\nAll-day\, on the US Eastern date. 
+ Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/GILD-anito-cel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-3b9f025b940f27cfec3b@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:PRAX PDUFA: Relutrigine (PRAX-562) - (EMBOLD)
+DESCRIPTION:Relutrigine (PRAX-562) - (EMBOLD)\, Praxis Precision Medicines 
+ Inc. (PRAX).\nFDA PDUFA goal date: December 27\, 2026.\nStatus: Upcoming.\
+ nApplication: NDA. Filed for: SCN2A and SCN8A developmental and epileptic 
+ encephalopathies (DEEs).\nSource for the date: https://www.sec.gov/Archive
+ s/edgar/data/1689548/000168954826000069/prax-20260629.htm\npdufa.bio: http
+ s://www.pdufa.bio/pdufa/PRAX-relutrigine\nAll-day\, on the US Eastern date
+ . Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/PRAX-relutrigine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-f35f3adcdf44184f79d5@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:VTRS PDUFA: MR-107A-02 (fast-acting meloxicam)
+DESCRIPTION:MR-107A-02 (fast-acting meloxicam)\, Viatris Inc. (VTRS).\nFDA 
+ PDUFA goal date: December 27\, 2026.\nStatus: Upcoming.\nApplication: NDA.
+  Filed for: Moderate-to-severe acute pain.\nSource for the date: https://w
+ ww.sec.gov/Archives/edgar/data/1792044/000179204426000037/exhibit991-2q26e
+ arningsrel.htm\npdufa.bio: https://www.pdufa.bio/pdufa/VTRS-mr-107a-02\nAl
+ l-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/VTRS-mr-107a-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-0715f8fa9b9795553c8a@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:COGT PDUFA: Bezuclastinib (CGT9486) - (SUMMIT)
+DESCRIPTION:Bezuclastinib (CGT9486) - (SUMMIT)\, Cogent Biosciences (COGT).
+ \nFDA PDUFA goal date: December 30\, 2026.\nStatus: Upcoming.\nSponsor not
+ e: FDA told Cogent any approval would require a REMS with ETASU\; Cogent e
+ xpects this PDUFA date to be extended (release 2026-12-07).\nApplication: 
+ NDA. Filed for: Nonadvanced systemic mastocytosis (NonAdvSM).\nSource for 
+ the date: https://www.sec.gov/Archives/edgar/data/1622229/0001193125263413
+ 15/cogt-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/COGT-bezuclasti
+ nib-summit\nAll-day\, on the US Eastern date. Facts only\, not investment 
+ advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-81c1ccc4568c933790ad@pdufa.bio
+DTSTAMP:20261003T190404Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:ABBV FDA decision (Approved): JUVMO (tavapadon)
+DESCRIPTION:JUVMO (tavapadon)\, AbbVie (ABBV).\nFDA decision: Approved. Dec
+ ision date on record: September 28\, 2026. The PDUFA goal date was Decembe
+ r 2026.\nSource for the decision: https://www.accessdata.fda.gov/drugsatfd
+ a_docs/appletter/2026/220415Orig1s000ltr.pdf\npdufa.bio: https://www.pdufa
+ .bio/fda-decision/ABBV-2026-09-28\nAll-day\, on the US Eastern date. Facts
+  only\, not investment advice.
+LAST-MODIFIED:20261003T190404Z
+URL:https://www.pdufa.bio/fda-decision/ABBV-2026-09-28
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-9cec143f8c66fb6b6fff@pdufa.bio
+DTSTAMP:20261102T012219Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:AZN FDA decision (Approved): Ultomiris (ravulizumab) - IgA nephropa
+ thy
+DESCRIPTION:Ultomiris (ravulizumab) - IgA nephropathy\, AstraZeneca/Alexion
+  (AZN).\nFDA decision: Approved. Decision date on record: October 21\, 202
+ 6. The PDUFA goal date was December 2026.\nSource for the decision: https:
+ //www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process
+ &ApplNo=761108\npdufa.bio: https://www.pdufa.bio/fda-decision/AZN-2026-10-
+ 21\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261102T012219Z
+URL:https://www.pdufa.bio/fda-decision/AZN-2026-10-21
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-645cb07888093caba88c@pdufa.bio
+DTSTAMP:20260924T011541Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:BAYRY FDA decision (Approved): KERENDIA (finerenone)\, T1D-CKD
+DESCRIPTION:KERENDIA (finerenone)\, T1D-CKD\, Bayer (BAYRY).\nFDA decision:
+  Approved. Decision date on record: September 16\, 2026. The PDUFA goal da
+ te was December 2026.\nSource for the decision: https://www.accessdata.fda
+ .gov/drugsatfda_docs/appletter/2026/215341Orig1s011ltr.pdf\npdufa.bio: htt
+ ps://www.pdufa.bio/fda-decision/BAYRY-2026-09-16\nAll-day\, on the US East
+ ern date. Facts only\, not investment advice.
+LAST-MODIFIED:20260924T011541Z
+URL:https://www.pdufa.bio/fda-decision/BAYRY-2026-09-16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-ab44e8fb0de1a0806576@pdufa.bio
+DTSTAMP:20261120T091336Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:PFE FDA decision (Approved): Talzenna (talazoparib) with Xtandi (en
+ zalutamide) - HRR-mutated metastatic castration-sensitive prostate cancer
+DESCRIPTION:Talzenna (talazoparib) with Xtandi (enzalutamide) - HRR-mutated
+  metastatic castration-sensitive prostate cancer\, Pfizer Inc. (PFE).\nFDA
+  decision: Approved. Decision date on record: October 26\, 2026. The PDUFA
+  goal date was Q4 2026.\nSource for the decision: https://www.fda.gov/drug
+ s/resources-information-approved-drugs/fda-approves-talazoparib-enzalutami
+ de-metastatic-androgen-pathway-modulation-naive-or-sensitive\nFurther sour
+ ce: https://www.pfizer.com/news/press-release/press-release-detail/fda-gra
+ nts-priority-review-pfizers-talzenna-plus-xtandi\npdufa.bio: https://www.p
+ dufa.bio/fda-decision/PFE-2026-10-26\nAll-day\, on the US Eastern date. Fa
+ cts only\, not investment advice.
+LAST-MODIFIED:20261120T091336Z
+URL:https://www.pdufa.bio/fda-decision/PFE-2026-10-26
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-5c4e2434821a346575dd@pdufa.bio
+DTSTAMP:20261208T172843Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:RHHBY FDA decision (Approved): Gazyva (obinutuzumab) - systemic lup
+ us erythematosus (ALLEGORY)
+DESCRIPTION:Gazyva (obinutuzumab) - systemic lupus erythematosus (ALLEGORY)
+ \, Roche Holding AG (RHHBY).\nFDA decision: Approved. Decision date on rec
+ ord: December 4\, 2026. The PDUFA goal date was December 2026.\nSource for
+  the decision: https://www.roche.com/media/releases/med-cor-2026-12-04\nAp
+ plication: sBLA. Filed for: Systemic lupus erythematosus (SLE).\nFurther s
+ ource: https://www.gene.com/media/press-releases/15107/2026-04-20/fda-acce
+ pts-application-for-genentechs-g\npdufa.bio: https://www.pdufa.bio/fda-dec
+ ision/RHHBY-2026-12-04\nAll-day\, on the US Eastern date. Facts only\, not
+  investment advice.
+LAST-MODIFIED:20261208T172843Z
+URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-12-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-8db4f77a6494497983eb@pdufa.bio
+DTSTAMP:20260924T010740Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:NUVB FDA decision (Approved): IBTROZI (taletrectinib) sNDA
+DESCRIPTION:IBTROZI (taletrectinib) sNDA\, Nuvation Bio Inc. (NUVB).\nFDA d
+ ecision: Approved. Decision date on record: September 16\, 2026. The PDUFA
+  goal date was January 4\, 2027.\nSource for the decision: https://www.acc
+ essdata.fda.gov/drugsatfda_docs/appletter/2026/219713Orig1s004ltr.pdf\nFur
+ ther source: https://www.sec.gov/Archives/edgar/data/1811063/0001193125263
+ 36751/d261840dex991.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/NUV
+ B-2026-09-16\nAll-day\, on the US Eastern date. Facts only\, not investmen
+ t advice.
+LAST-MODIFIED:20260924T010740Z
+URL:https://www.pdufa.bio/fda-decision/NUVB-2026-09-16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-9e043c5e0474347faf20@pdufa.bio
+DTSTAMP:20261016T011456Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:IBRX FDA decision (Approved): ANKTIVA (N-803) + BCG - papillary-onl
+ y BCG-unresponsive NMIBC
+DESCRIPTION:ANKTIVA (N-803) + BCG - papillary-only BCG-unresponsive NMIBC\,
+  ImmunityBio\, Inc. (IBRX).\nFDA decision: Approved. Decision date on reco
+ rd: October 14\, 2026. The PDUFA goal date was January 6\, 2027.\nSource f
+ or the decision: https://www.fda.gov/drugs/resources-information-approved-
+ drugs/fda-approves-expanded-indication-nogapendekin-alfa-inbakicept-pmln-b
+ cg-unresponsive-non-muscle\nFurther source: https://www.sec.gov/Archives/e
+ dgar/data/1326110/000132611026000077/ibrx-202684x8kexhibit991.htm\npdufa.b
+ io: https://www.pdufa.bio/fda-decision/IBRX-2026-10-14\nAll-day\, on the U
+ S Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261016T011456Z
+URL:https://www.pdufa.bio/fda-decision/IBRX-2026-10-14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-da224981d4cf58771582@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:RHHBY PDUFA: Enspryng (satralizumab) - MOGAD (METEOROID)
+DESCRIPTION:Enspryng (satralizumab) - MOGAD (METEOROID)\, Roche Holding AG 
+ (RHHBY).\nFDA PDUFA goal date: January 10\, 2027.\nStatus: Upcoming.\nAppl
+ ication: sBLA. Filed for: Myelin oligodendrocyte glycoprotein antibody-ass
+ ociated disease (MOGAD).\nSource for the date: https://www.gene.com/media/
+ press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent\n
+ pdufa.bio: https://www.pdufa.bio/pdufa/RHHBY-enspryng-mogad\nAll-day\, on 
+ the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/RHHBY-enspryng-mogad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-971a249f13fb32a28af3@pdufa.bio
+DTSTAMP:20261209T161154Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:DYN PDUFA: Z-rostudirsen - Duchenne muscular dystrophy\, exon 51
+DESCRIPTION:Z-rostudirsen - Duchenne muscular dystrophy\, exon 51\, Dyne Th
+ erapeutics\, Inc. (DYN).\nFDA PDUFA goal date: January 21\, 2027.\nStatus:
+  Upcoming.\nApplication: BLA. Filed for: Duchenne muscular dystrophy amena
+ ble to exon 51 skipping.\nSource for the date: https://www.sec.gov/Archive
+ s/edgar/data/1818794/000119312526323940/dyn-ex99_1.htm\npdufa.bio: https:/
+ /www.pdufa.bio/pdufa/DYN-z-rostudirsen\nAll-day\, on the US Eastern date. 
+ Facts only\, not investment advice.
+LAST-MODIFIED:20261209T161154Z
+URL:https://www.pdufa.bio/pdufa/DYN-z-rostudirsen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-9ddb6ff940058cd3af49@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:INSM PDUFA: ARIKAYCE (amikacin liposome inhalation suspension) - MA
+ C lung disease (sNDA)
+DESCRIPTION:ARIKAYCE (amikacin liposome inhalation suspension) - MAC lung d
+ isease (sNDA)\, INSMED Inc (INSM).\nFDA PDUFA goal date: January 28\, 2027
+ .\nStatus: Upcoming.\nApplication: sNDA. Filed for: Mycobacterium avium co
+ mplex (MAC) lung disease\, as part of a combination antibacterial regimen.
+ \nSource for the date: https://www.prnewswire.com/news-releases/insmed-rep
+ orts-third-quarter-2026-financial-results-and-provides-business-update-302
+ 922707.html\npdufa.bio: https://www.pdufa.bio/pdufa/INSM-arikayce\nAll-day
+ \, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/INSM-arikayce
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-239b0a98f447a34daf4b@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:PRAX PDUFA: ulixacaltamide
+DESCRIPTION:ulixacaltamide\, Praxis Precision Medicines Inc. (PRAX).\nFDA P
+ DUFA goal date: January 29\, 2027.\nStatus: Upcoming.\nApplication: NDA. F
+ iled for: Essential tremor.\nSource for the date: https://www.sec.gov/Arch
+ ives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm\npdufa.bio: 
+ https://www.pdufa.bio/pdufa/PRAX-ulixacaltamide\nAll-day\, on the US Easte
+ rn date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/PRAX-ulixacaltamide
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-70b0e74c688fc46db0e6@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:PHAR PDUFA: Joenja (leniolisib) lower doses - APDS\, ages 4+ from 1
+ 3 kg (sNDA)
+DESCRIPTION:Joenja (leniolisib) lower doses - APDS\, ages 4+ from 13 kg (sN
+ DA)\, Pharming Group N.V. (PHAR).\nFDA PDUFA goal date: January 30\, 2027.
+ \nStatus: Upcoming.\nApplication: sNDA. Filed for: Activated PI3K-delta sy
+ ndrome (APDS)\, lower doses for children aged 4 and older weighing 13 to 2
+ 7 kg.\nSource for the date: https://www.sec.gov/Archives/edgar/data/182831
+ 6/000182831626000041/pharmingannouncesusfdaacce.htm\npdufa.bio: https://ww
+ w.pdufa.bio/pdufa/PHAR-joenja\nAll-day\, on the US Eastern date. Facts onl
+ y\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/PHAR-joenja
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-cda015021d485840a958@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:AGIO PDUFA: Mitapivat (PYRUKYND) - (RISE UP)
+DESCRIPTION:Mitapivat (PYRUKYND) - (RISE UP)\, Agios Pharmaceuticals (AGIO)
+ .\nFDA PDUFA goal date: February 1\, 2027.\nStatus: Upcoming.\nApplication
+ : sNDA. Filed for: Sickle cell disease\, accelerated approval.\nSource for
+  the date: https://www.globenewswire.com/news-release/2026/10/30/3392151/3
+ 1990/en/agios-announces-new-pdufa-goal-date-of-february-1-2027-for-mitapiv
+ at-sickle-cell-disease-snda-company-is-launch-ready-and-in-labeling-discus
+ sions-with-fda.html\npdufa.bio: https://www.pdufa.bio/pdufa/AGIO-mitapivat
+ \nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/AGIO-mitapivat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-13c3d72ead094a0d08af@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:GILD PDUFA: Yeztugo (lenacapavir) once-weekly oral
+DESCRIPTION:Yeztugo (lenacapavir) once-weekly oral\, Gilead Sciences\, Inc.
+  (GILD).\nFDA PDUFA goal date: February 2\, 2027.\nStatus: Upcoming.\nAppl
+ ication: sNDA. Filed for: HIV pre-exposure prophylaxis (PrEP)\, once-weekl
+ y oral tablets.\nSource for the date: https://www.sec.gov/Archives/edgar/d
+ ata/882095/000088209526000031/gild-20260630.htm\npdufa.bio: https://www.pd
+ ufa.bio/pdufa/GILD-yeztugo\nAll-day\, on the US Eastern date. Facts only\,
+  not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/GILD-yeztugo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-c6f9a3e6f4d0250df4bc@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:BBIO PDUFA: Oral infigratinib - achondroplasia in children (PROPEL 
+ 3)
+DESCRIPTION:Oral infigratinib - achondroplasia in children (PROPEL 3)\, Bri
+ dgeBio Pharma\, Inc. (BBIO).\nFDA PDUFA goal date: February 4\, 2027.\nSta
+ tus: Upcoming.\nApplication: NDA. Filed for: Achondroplasia in children.\n
+ Source for the date: https://www.sec.gov/Archives/edgar/data/1743881/00011
+ 4036126039334/ef20083591_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pduf
+ a/BBIO-infigratinib\nAll-day\, on the US Eastern date. Facts only\, not in
+ vestment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/BBIO-infigratinib
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-e29d1b4425f534b44801@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:VSTM PDUFA: AVMAPKI FAKZYNJA CO-PACK blister pack (NDA)
+DESCRIPTION:AVMAPKI FAKZYNJA CO-PACK blister pack (NDA)\, Verastem\, Inc. (
+ VSTM).\nFDA PDUFA goal date: February 7\, 2027.\nStatus: Upcoming.\nApplic
+ ation: NDA. Filed for: New blister pack of the AVMAPKI FAKZYNJA co-pack\, 
+ marketed for KRAS-mutated recurrent LGSOC\; NDA indication not stated.\nSo
+ urce for the date: https://www.sec.gov/Archives/edgar/data/1526119/0001104
+ 65926123386/tm2628982d2_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa
+ /VSTM-avmapki-fakzynja-blister-pack\nAll-day\, on the US Eastern date. Fac
+ ts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/VSTM-avmapki-fakzynja-blister-pack
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-ab935668957a1fdc42aa@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:RHHBY PDUFA: Lunsumio VELO (mosunetuzumab) + Polivy - relapsed/refr
+ actory LBCL (SUNMO)
+DESCRIPTION:Lunsumio VELO (mosunetuzumab) + Polivy - relapsed/refractory LB
+ CL (SUNMO)\, Roche Holding AG (RHHBY).\nFDA PDUFA goal date: February 9\, 
+ 2027.\nStatus: Upcoming.\nApplication: sBLA. Filed for: Relapsed or refrac
+ tory large B-cell lymphoma (LBCL)\, with Polivy.\nSource for the date: htt
+ ps://www.roche.com/media/releases/med-cor-2026-06-18\npdufa.bio: https://w
+ ww.pdufa.bio/pdufa/RHHBY-lunsumio-polivy\nAll-day\, on the US Eastern date
+ . Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/RHHBY-lunsumio-polivy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-78857711a71eba958136@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:ARQT PDUFA: ZORYVE (roflumilast) cream 0.05%
+DESCRIPTION:ZORYVE (roflumilast) cream 0.05%\, Arcutis Biotherapeutics Inc.
+  (ARQT).\nFDA PDUFA goal date: February 23\, 2027.\nStatus: Upcoming.\nApp
+ lication: sNDA. Filed for: Atopic dermatitis in infants.\nSource for the d
+ ate: https://www.sec.gov/Archives/edgar/data/1787306/000178730626000049/pr
+ essreleaseex991q22026.htm\npdufa.bio: https://www.pdufa.bio/pdufa/ARQT-zor
+ yve\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/ARQT-zoryve
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-0dad3f836a0ad589e452@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:CGEM PDUFA: Zipalertinib (CLN-081) - relapsed EGFR exon 20 insertio
+ n NSCLC
+DESCRIPTION:Zipalertinib (CLN-081) - relapsed EGFR exon 20 insertion NSCLC\
+ , Cullinan Therapeutics\, Inc. (CGEM).\nFDA PDUFA goal date: February 27\,
+  2027.\nStatus: Upcoming.\nApplication: NDA. Filed for: Locally advanced o
+ r metastatic EGFR exon 20 insertion NSCLC after platinum-based chemotherap
+ y.\nSource for the date: https://www.sec.gov/Archives/edgar/data/1789972/0
+ 00119312526210290/cgem-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/
+ CGEM-zipalertinib\nAll-day\, on the US Eastern date. Facts only\, not inve
+ stment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/CGEM-zipalertinib
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-7eb6de9b696de7080b38@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:APMD PDUFA: AD109 (Oxnimbi) - obstructive sleep apnea
+DESCRIPTION:AD109 (Oxnimbi) - obstructive sleep apnea\, Apnimed\, Inc. (APM
+ D).\nFDA PDUFA goal date: February 28\, 2027.\nStatus: Upcoming.\nApplicat
+ ion: NDA. Filed for: Obstructive sleep apnea (OSA) in adults.\nSource for 
+ the date: https://www.sec.gov/Archives/edgar/data/1745648/0001193125263853
+ 55/apmd-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/APMD-ad109\nAll
+ -day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/APMD-ad109
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-693032d685409edcb575@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:BMRN PDUFA: VOXZOGO (vosoritide) - full approval\, children with ac
+ hondroplasia
+DESCRIPTION:VOXZOGO (vosoritide) - full approval\, children with achondropl
+ asia\, Biomarin Pharmaceutical Inc (BMRN).\nFDA PDUFA goal date: February 
+ 28\, 2027.\nStatus: Upcoming.\nApplication: sNDA. Filed for: Achondroplasi
+ a in children\, full approval.\nSource for the date: https://www.sec.gov/A
+ rchives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.
+ htm\npdufa.bio: https://www.pdufa.bio/pdufa/BMRN-voxzogo-achondroplasia\nA
+ ll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/BMRN-voxzogo-achondroplasia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-9786c8842f00678bffc9@pdufa.bio
+DTSTAMP:20261020T053845Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:GSK FDA decision (Approved): Jemperli (dostarlimab-gxly) - locally 
+ advanced rectal cancer
+DESCRIPTION:Jemperli (dostarlimab-gxly) - locally advanced rectal cancer\, 
+ GSK plc (GSK).\nFDA decision: Approved. Decision date on record: October 1
+ 9\, 2026. The PDUFA goal date was February 2027.\nSource for the decision:
+  https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants
+ -accelerated-approval-dostarlimab-locally-advanced-rectal-cancer\nFurther 
+ source: https://us.gsk.com/en-us/media/press-releases/jemperli-dostarlimab
+ -gxly-accepted-for-priority-review-by-the-us-fda/\npdufa.bio: https://www.
+ pdufa.bio/fda-decision/GSK-2026-10-19\nAll-day\, on the US Eastern date. F
+ acts only\, not investment advice.
+LAST-MODIFIED:20261020T053845Z
+URL:https://www.pdufa.bio/fda-decision/GSK-2026-10-19
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-4c31d0f7812ec6a1b0bf@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:PVLA PDUFA: QTORIN rapamycin - microcystic lymphatic malformations 
+ (SELVA)
+DESCRIPTION:QTORIN rapamycin - microcystic lymphatic malformations (SELVA)\
+ , Palvella Therapeutics\, Inc. (PVLA).\nFDA PDUFA goal date: February 28\,
+  2027.\nStatus: Upcoming.\nApplication: NDA. Filed for: Microcystic lympha
+ tic malformations.\nSource for the date: https://www.sec.gov/Archives/edga
+ r/data/1583648/000119312526435113/pvla-ex99_1.htm\npdufa.bio: https://www.
+ pdufa.bio/pdufa/PVLA-qtorin-rapamycin\nAll-day\, on the US Eastern date. F
+ acts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/PVLA-qtorin-rapamycin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-2847eda6fc1df4301a4c@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:VRTX PDUFA: Povetacicept (ALPN-303)
+DESCRIPTION:Povetacicept (ALPN-303)\, Vertex (VRTX).\nFDA PDUFA goal date: 
+ February 28\, 2027.\nStatus: Upcoming.\nApplication: BLA. Filed for: IgA n
+ ephropathy (IgAN) in adults\, accelerated approval.\nSource for the date: 
+ https://investors.vrtx.com/news-releases/news-release-details/vertex-annou
+ nces-extension-pdufa-target-action-date-three-months\npdufa.bio: https://w
+ ww.pdufa.bio/pdufa/VRTX-povetacicept\nAll-day\, on the US Eastern date. Fa
+ cts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/VRTX-povetacicept
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-5adb4c2c93c977a2f8a1@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:EXEL PDUFA: Zanzalintinib (XL092) + atezolizumab - (STELLAR-303)
+DESCRIPTION:Zanzalintinib (XL092) + atezolizumab - (STELLAR-303)\, Exelixis
+  (EXEL).\nFDA PDUFA goal date: March 3\, 2027.\nStatus: Upcoming.\nApplica
+ tion: NDA. Filed for: Previously treated metastatic colorectal cancer\, wi
+ th atezolizumab.\nSource for the date: https://www.sec.gov/Archives/edgar/
+ data/939767/000093976726000114/exel20260930exhibit991.htm\npdufa.bio: http
+ s://www.pdufa.bio/pdufa/EXEL-zanzalintinib\nAll-day\, on the US Eastern da
+ te. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/EXEL-zanzalintinib
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-2b0aca3ac7a82076ece2@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:NTLA PDUFA: Lonvoguran ziclumeran (lonvo-z) - hereditary angioedema
+DESCRIPTION:Lonvoguran ziclumeran (lonvo-z) - hereditary angioedema\, Intel
+ lia Therapeutics\, Inc. (NTLA).\nFDA PDUFA goal date: March 10\, 2027.\nSt
+ atus: Upcoming.\nApplication: BLA. Filed for: Hereditary angioedema (HAE).
+ \nSource for the date: https://www.sec.gov/Archives/edgar/data/1652130/000
+ 119312526385194/ntla-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/NT
+ LA-lonvo-z\nAll-day\, on the US Eastern date. Facts only\, not investment 
+ advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/NTLA-lonvo-z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-88b80b133ffd17f48a46@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:BMY PDUFA: Reblozyl (luspatercept) with a JAK inhibitor - myelofibr
+ osis-associated anemia (INDEPENDENCE)
+DESCRIPTION:Reblozyl (luspatercept) with a JAK inhibitor - myelofibrosis-as
+ sociated anemia (INDEPENDENCE)\, Bristol-Myers Squibb Company (BMY).\nFDA 
+ PDUFA goal date: March 11\, 2027.\nStatus: Upcoming.\nApplication: sBLA. F
+ iled for: Myelofibrosis-associated anemia in adults receiving transfusions
+ \, with a JAK inhibitor.\nSource for the date: https://www.sec.gov/Archive
+ s/edgar/data/14272/000001427226000018/a2026q2ex991-filing.htm\npdufa.bio: 
+ https://www.pdufa.bio/pdufa/BMY-reblozyl-mf\nAll-day\, on the US Eastern d
+ ate. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/BMY-reblozyl-mf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-abc7e9585cab0c17906f@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:AQST PDUFA: Anaphylm (dibutepinephrine) sublingual film - NDA resub
+ mission
+DESCRIPTION:Anaphylm (dibutepinephrine) sublingual film - NDA resubmission\
+ , Aquestive Therapeutics\, Inc. (AQST).\nFDA PDUFA goal date: March 16\, 2
+ 027.\nStatus: Upcoming.\nApplication: NDA. Filed for: Type I allergic reac
+ tions\, including anaphylaxis.\nSource for the date: https://www.sec.gov/A
+ rchives/edgar/data/1398733/000139873326000058/a2026-10x19aquestivepduf.htm
+ \npdufa.bio: https://www.pdufa.bio/pdufa/AQST-anaphylm\nAll-day\, on the U
+ S Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/AQST-anaphylm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-3df9a992b2d077f1525e@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:MRK PDUFA: ENFLONSIA (clesrovimab) - second RSV season (SMART)
+DESCRIPTION:ENFLONSIA (clesrovimab) - second RSV season (SMART)\, Merck & C
+ o.\, Inc. (MRK).\nFDA PDUFA goal date: March 22\, 2027.\nStatus: Upcoming.
+ \nApplication: sBLA. Filed for: Prevention of RSV lower respiratory tract 
+ disease in children under 2 at increased risk\, second RSV season.\nSource
+  for the date: https://www.sec.gov/Archives/edgar/data/310158/000110465926
+ 119825/tm2628203d1_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-
+ enflonsia\nAll-day\, on the US Eastern date. Facts only\, not investment a
+ dvice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/MRK-enflonsia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-3afafd59d8649332bed9@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:UNCY PDUFA: Oxylanthanum Carbonate (OLC)
+DESCRIPTION:Oxylanthanum Carbonate (OLC)\, Unicycive Therapeutics Inc. (UNC
+ Y).\nFDA PDUFA goal date: March 25\, 2027.\nStatus: Upcoming.\nApplication
+ : NDA. Filed for: Hyperphosphatemia in patients with chronic kidney diseas
+ e on dialysis.\nSource for the date: https://ir.unicycive.com/news/detail/
+ 128/unicycive-therapeutics-announces-fda-acceptance-of\npdufa.bio: https:/
+ /www.pdufa.bio/pdufa/UNCY-olc\nAll-day\, on the US Eastern date. Facts onl
+ y\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/UNCY-olc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-ed9131a7b1c1874f3cde@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:ETON PDUFA: LIBERVANT (diazepam) buccal film - ages 6 to 11 (Type 9
+  NDA)
+DESCRIPTION:LIBERVANT (diazepam) buccal film - ages 6 to 11 (Type 9 NDA)\, 
+ Eton Pharmaceuticals\, Inc. (ETON).\nFDA PDUFA goal date: March 29\, 2027.
+ \nStatus: Upcoming.\nApplication: NDA. Filed for: Seizure clusters in pati
+ ents with epilepsy\, adding ages 6 to 11.\nSource for the date: https://ww
+ w.sec.gov/Archives/edgar/data/1710340/000143774926032600/ex_1025429.htm\np
+ dufa.bio: https://www.pdufa.bio/pdufa/ETON-libervant\nAll-day\, on the US 
+ Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/ETON-libervant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-ffb508e71f0485500a0c@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:HRMY PDUFA: Pitolisant GR (gastro-resistant formulation) - NDA
+DESCRIPTION:Pitolisant GR (gastro-resistant formulation) - NDA\, Harmony Bi
+ osciences Holdings\, Inc. (HRMY).\nFDA PDUFA goal date: April 1\, 2027.\nS
+ tatus: Upcoming.\nApplication: NDA. Filed for: Gastro-resistant pitolisant
+  tablet designed for patients with narcolepsy (indication sought not state
+ d).\nSource for the date: https://www.sec.gov/Archives/edgar/data/1802665/
+ 000110465926090086/hrmy-20260804xex99d1.htm\npdufa.bio: https://www.pdufa.
+ bio/pdufa/HRMY-pitolisant-gr\nAll-day\, on the US Eastern date. Facts only
+ \, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/HRMY-pitolisant-gr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-04766004257dd874cde2@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:INBX PDUFA: Ozekibart (INBRX-109) - conventional chondrosarcoma
+DESCRIPTION:Ozekibart (INBRX-109) - conventional chondrosarcoma\, Inhibrx B
+ iosciences\, Inc. (INBX).\nFDA PDUFA goal date: April 14\, 2027.\nStatus: 
+ Upcoming.\nApplication: BLA. Filed for: Unresectable or metastatic convent
+ ional chondrosarcoma.\nSource for the date: https://www.sec.gov/Archives/e
+ dgar/data/2007919/000200791926000033/inhibrx-20260615.htm\npdufa.bio: http
+ s://www.pdufa.bio/pdufa/INBX-ozekibart\nAll-day\, on the US Eastern date. 
+ Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/INBX-ozekibart
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-d23736aee95ae6851c3b@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:JAZZ PDUFA: Cannabidiol oral capsule formulation (NDA)
+DESCRIPTION:Cannabidiol oral capsule formulation (NDA)\, Jazz Pharmaceutica
+ ls plc (JAZZ).\nFDA PDUFA goal date: April 16\, 2027.\nStatus: Upcoming.\n
+ Application: NDA. Filed for: Oral cannabidiol capsule for potential use in
+  existing Epidiolex formulations (indication not stated).\nSource for the 
+ date: https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a
+ 3q26earningsrelease.htm\npdufa.bio: https://www.pdufa.bio/pdufa/JAZZ-canna
+ bidiol-capsule\nAll-day\, on the US Eastern date. Facts only\, not investm
+ ent advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/JAZZ-cannabidiol-capsule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-0048a396935d36664ec9@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:MRK PDUFA: IDVYNSO - treatment-naive HIV-1 (P053) and 96-week data 
+ (sNDAs)
+DESCRIPTION:IDVYNSO - treatment-naive HIV-1 (P053) and 96-week data (sNDAs)
+ \, Merck & Co.\, Inc. (MRK).\nFDA PDUFA goal date: April 22\, 2027.\nStatu
+ s: Upcoming.\nApplication: sNDA. Filed for: HIV-1 in certain treatment-nai
+ ve adults\; also 96-week data label update in certain virologically suppre
+ ssed adults.\nSource for the date: https://www.sec.gov/Archives/edgar/data
+ /310158/000110465926119825/tm2628203d1_ex99-1.htm\npdufa.bio: https://www.
+ pdufa.bio/pdufa/MRK-idvynso\nAll-day\, on the US Eastern date. Facts only\
+ , not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/MRK-idvynso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-c695bc42d15541956f3e@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:PHVS PDUFA: Deucrictibant IR - (RAPIDe-3)
+DESCRIPTION:Deucrictibant IR - (RAPIDe-3)\, Pharvaris N.V. (PHVS).\nFDA PDU
+ FA goal date: April 23\, 2027.\nStatus: Upcoming.\nApplication: NDA. Filed
+  for: On-demand treatment of acute attacks of hereditary angioedema (HAE).
+ \nSource for the date: https://www.sec.gov/Archives/edgar/data/1830487/000
+ 119312526384472/phvs-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/PH
+ VS-deucrictibant-ir\nAll-day\, on the US Eastern date. Facts only\, not in
+ vestment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/PHVS-deucrictibant-ir
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-c459e829f83958d7661e@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:IMNM PDUFA: Varegacestat - desmoid tumors (RINGSIDE)
+DESCRIPTION:Varegacestat - desmoid tumors (RINGSIDE)\, Immunome\, Inc. (IMN
+ M).\nFDA PDUFA goal date: April 28\, 2027.\nStatus: Upcoming.\nApplication
+ : NDA. Filed for: Desmoid tumors in adults.\nSource for the date: https://
+ www.sec.gov/Archives/edgar/data/1472012/000119312526344577/imnm-ex99_1.htm
+ \npdufa.bio: https://www.pdufa.bio/pdufa/IMNM-varegacestat\nAll-day\, on t
+ he US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/IMNM-varegacestat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-6c665a4c589d7fa47947@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:AXSM PDUFA: AXS-12
+DESCRIPTION:AXS-12\, Axsome Therapeutics\, Inc. (AXSM).\nFDA PDUFA goal dat
+ e: May 1\, 2027.\nStatus: Upcoming.\nApplication: NDA. Filed for: Cataplex
+ y in narcolepsy.\nSource for the date: https://www.sec.gov/Archives/edgar/
+ data/1579428/000119312526442628/axsm-ex99_1.htm\npdufa.bio: https://www.pd
+ ufa.bio/pdufa/AXSM-axs-12\nAll-day\, on the US Eastern date. Facts only\, 
+ not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/AXSM-axs-12
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-b94957c2f7df86ce2949@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:QURE PDUFA: Ifezuntirgene inilparvovec (AMT-130) - Huntington's dis
+ ease
+DESCRIPTION:Ifezuntirgene inilparvovec (AMT-130) - Huntington's disease\, u
+ niQure N.V. (QURE).\nFDA PDUFA goal date: May 1\, 2027.\nStatus: Upcoming.
+ \nApplication: BLA. Filed for: Huntington's disease\, accelerated approval
+ .\nSource for the date: https://www.sec.gov/Archives/edgar/data/1590560/00
+ 0110465926120915/tm2628699d1_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/
+ pdufa/QURE-amt-130\nAll-day\, on the US Eastern date. Facts only\, not inv
+ estment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/QURE-amt-130
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-88b6b6b7674df8c5cd9e@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:BBIO PDUFA: Encaleret
+DESCRIPTION:Encaleret\, BridgeBio Pharma\, Inc. (BBIO).\nFDA PDUFA goal dat
+ e: May 8\, 2027.\nStatus: Upcoming.\nApplication: NDA. Filed for: Autosoma
+ l dominant hypocalcemia type 1 (ADH1).\nSource for the date: https://www.s
+ ec.gov/Archives/edgar/data/1743881/000114036126029291/ef20078442_ex99-1.ht
+ m\npdufa.bio: https://www.pdufa.bio/pdufa/BBIO-encaleret\nAll-day\, on the
+  US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/BBIO-encaleret
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-e081339bc061ba152408@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:BLTE PDUFA: Tinlarebant - Stargardt disease type 1
+DESCRIPTION:Tinlarebant - Stargardt disease type 1\, Belite Bio\, Inc (BLTE
+ ).\nFDA PDUFA goal date: May 12\, 2027.\nStatus: Upcoming.\nApplication: N
+ DA. Filed for: Stargardt disease type 1 (STGD1).\nSource for the date: htt
+ ps://www.globenewswire.com/news-release/2026/11/20/3407395/0/en/belite-bio
+ -announces-extension-of-fda-review-timeline-for-tinlarebant-nda.html\npduf
+ a.bio: https://www.pdufa.bio/pdufa/BLTE-tinlarebant\nAll-day\, on the US E
+ astern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/BLTE-tinlarebant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-f66cf457bcaebc972fa9@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:BMY PDUFA: Mezigdomide + carfilzomib + dexamethasone - RRMM (SUCCES
+ SOR-2)
+DESCRIPTION:Mezigdomide + carfilzomib + dexamethasone - RRMM (SUCCESSOR-2)\
+ , Bristol-Myers Squibb Company (BMY).\nFDA PDUFA goal date: May 13\, 2027.
+ \nStatus: Upcoming.\nApplication: NDA. Filed for: Relapsed or refractory m
+ ultiple myeloma\, with carfilzomib and dexamethasone.\nSource for the date
+ : https://www.sec.gov/Archives/edgar/data/14272/000001427226000018/a2026q2
+ ex991-filing.htm\npdufa.bio: https://www.pdufa.bio/pdufa/BMY-mezigdomide\n
+ All-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/BMY-mezigdomide
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-b47ff8307f587837975b@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:ZBIO PDUFA: Obexelimab - IgG4-related disease
+DESCRIPTION:Obexelimab - IgG4-related disease\, Zenas BioPharma\, Inc. (ZBI
+ O).\nFDA PDUFA goal date: May 27\, 2027.\nStatus: Upcoming.\nApplication: 
+ BLA. Filed for: Immunoglobulin G4-related disease (IgG4-RD).\nSource for t
+ he date: https://www.sec.gov/Archives/edgar/data/1953926/00011046592609543
+ 7/tm2622871d1_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/ZBIO-obex
+ elimab\nAll-day\, on the US Eastern date. Facts only\, not investment advi
+ ce.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/ZBIO-obexelimab
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-47bed356684657e33514@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:BMRN PDUFA: VOXZOGO (vosoritide) - hypochondroplasia (sNDA)
+DESCRIPTION:VOXZOGO (vosoritide) - hypochondroplasia (sNDA)\, Biomarin Phar
+ maceutical Inc (BMRN).\nFDA PDUFA goal date: May 30\, 2027.\nStatus: Upcom
+ ing.\nApplication: sNDA. Filed for: Hypochondroplasia (HCH).\nSource for t
+ he date: https://www.sec.gov/Archives/edgar/data/1048477/00010484772600002
+ 1/earningsrelease-2nov26ex991.htm\npdufa.bio: https://www.pdufa.bio/pdufa/
+ BMRN-voxzogo-hypochondroplasia\nAll-day\, on the US Eastern date. Facts on
+ ly\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/BMRN-voxzogo-hypochondroplasia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-a9c58e8ec2fdaa99ae51@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:URGN PDUFA: UGN-103 (mitomycin) - low-grade intermediate-risk NMIBC
+DESCRIPTION:UGN-103 (mitomycin) - low-grade intermediate-risk NMIBC\, UroGe
+ n Pharma Ltd. (URGN).\nFDA PDUFA goal date: June 14\, 2027.\nStatus: Upcom
+ ing.\nApplication: NDA. Filed for: Low-grade intermediate-risk non-muscle 
+ invasive bladder cancer (LG-IR-NMIBC).\nSource for the date: https://www.s
+ ec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm\npduf
+ a.bio: https://www.pdufa.bio/pdufa/URGN-ugn-103\nAll-day\, on the US Easte
+ rn date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/URGN-ugn-103
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-6a9ba97f357b9582a028@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:MRK PDUFA: Sacituzumab tirumotecan (sac-TMT) - endometrial cancer (
+ TroFuse-005)
+DESCRIPTION:Sacituzumab tirumotecan (sac-TMT) - endometrial cancer (TroFuse
+ -005)\, Merck & Co.\, Inc. (MRK).\nFDA PDUFA goal date: June 15\, 2027.\nS
+ tatus: Upcoming.\nApplication: BLA. Filed for: Endometrial cancer after pl
+ atinum chemotherapy and a PD-1/PD-L1 inhibitor.\nSource for the date: http
+ s://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_
+ ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-sac-tmt\nAll-day\, 
+ on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/MRK-sac-tmt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-a4b382650e40ed3d7937@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:KPTI PDUFA: XPOVIO (selinexor) + ruxolitinib - myelofibrosis (sNDA)
+DESCRIPTION:XPOVIO (selinexor) + ruxolitinib - myelofibrosis (sNDA)\, Karyo
+ pharm Therapeutics Inc. (KPTI).\nFDA PDUFA goal date: June 28\, 2027.\nSta
+ tus: Upcoming.\nApplication: sNDA. Filed for: Myelofibrosis\, with ruxolit
+ inib.\nSource for the date: https://www.prnewswire.com/news-releases/karyo
+ pharm-announces-fda-acceptance-of-supplemental-new-drug-application-for-xp
+ ovio-selinexor-plus-ruxolitinib-for-the-treatment-of-patients-with-myelofi
+ brosis-302941279.html\npdufa.bio: https://www.pdufa.bio/pdufa/KPTI-xpovio-
+ myelofibrosis\nAll-day\, on the US Eastern date. Facts only\, not investme
+ nt advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/KPTI-xpovio-myelofibrosis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-0eddb389f35d296593ce@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:COGT PDUFA: Bezuclastinib - advanced systemic mastocytosis (AdvSM)
+DESCRIPTION:Bezuclastinib - advanced systemic mastocytosis (AdvSM)\, Cogent
+  Biosciences (COGT).\nFDA PDUFA goal date: June 29\, 2027.\nStatus: Upcomi
+ ng.\nApplication: NDA. Filed for: Advanced systemic mastocytosis (AdvSM).\
+ nSource for the date: https://www.sec.gov/Archives/edgar/data/1622229/0001
+ 19312526449926/cogt-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/COG
+ T-bezuclastinib-advsm\nAll-day\, on the US Eastern date. Facts only\, not 
+ investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/COGT-bezuclastinib-advsm
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-a4b382650e40ed3d7937@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:KPTI PDUFA: XPOVIO (selinexor) + ruxolitinib - myelofibrosis (sNDA)
+DESCRIPTION:XPOVIO (selinexor) + ruxolitinib - myelofibrosis (sNDA)\, Karyo
+ pharm Therapeutics Inc. (KPTI).\nFDA PDUFA goal date: June 28\, 2027.\nSta
+ tus: Upcoming.\nApplication: sNDA. Filed for: Myelofibrosis\, with ruxolit
+ inib.\nSource for the date: https://www.prnewswire.com/news-releases/karyo
+ pharm-announces-fda-acceptance-of-supplemental-new-drug-application-for-xp
+ ovio-selinexor-plus-ruxolitinib-for-the-treatment-of-patients-with-myelofi
+ brosis-302941279.html\npdufa.bio: https://www.pdufa.bio/pdufa/KPTI-xpovio-
+ myelofibrosis\nAll-day\, on the US Eastern date. Facts only\, not investme
+ nt advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/KPTI-xpovio-myelofibrosis
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

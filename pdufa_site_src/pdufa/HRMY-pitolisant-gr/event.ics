@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-ffb508e71f0485500a0c@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:HRMY PDUFA: Pitolisant GR (gastro-resistant formulation) - NDA
+DESCRIPTION:Pitolisant GR (gastro-resistant formulation) - NDA\, Harmony Bi
+ osciences Holdings\, Inc. (HRMY).\nFDA PDUFA goal date: April 1\, 2027.\nS
+ tatus: Upcoming.\nApplication: NDA. Filed for: Gastro-resistant pitolisant
+  tablet designed for patients with narcolepsy (indication sought not state
+ d).\nSource for the date: https://www.sec.gov/Archives/edgar/data/1802665/
+ 000110465926090086/hrmy-20260804xex99d1.htm\npdufa.bio: https://www.pdufa.
+ bio/pdufa/HRMY-pitolisant-gr\nAll-day\, on the US Eastern date. Facts only
+ \, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/HRMY-pitolisant-gr
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

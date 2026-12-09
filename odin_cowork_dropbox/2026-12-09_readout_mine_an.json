@@ -1,0 +1,32 @@
+{
+ "_comment": "2026-12-09 afternoon sweep (FMP press releases 06:07-15:33 ET Dec 9; primary releases read in the browser). Jazz/Novartis SABCS, ABCL, PRAX, RAPP still no company release. Lyell Dec 9 release is a webcast notice (Dec 15 8:00 AM ET), not data. PDS (protocol submission), Dogwood (EOP2 request), Pharvaris (publication of already-reported data) skipped. Cardiff onvansertib CMML ASH row (Dec 13) left as is (a refresh would rename its drug page); its date is confirmed against the Dec 9 release in _date_checks.json.",
+ "rows": [
+  {
+   "rid": "an-01",
+   "status": "new_reported",
+   "existing_row_id": null,
+   "supersedes_id": null,
+   "nct_id": "NCT06310291",
+   "ticker": "CLYD",
+   "company": "Clywedog Therapeutics Holdings, Inc.",
+   "drug": "VTP-1000",
+   "indication": "Celiac disease",
+   "trial": "AVALON Phase 1",
+   "readout": "Phase 1 results",
+   "reported_date": "2026-12-09",
+   "reported_headline": "Clywedog Reports Symptom Benefit Following Gluten Challenge in a Phase 1 Study of VTP-1000 in Celiac Disease Patients",
+   "timing_stated": "GERMANTOWN, Md., Dec. 09, 2026",
+   "precision": "day",
+   "window_start": "2026-12-09",
+   "window_end": "2026-12-09",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418168/0/en/clywedog-reports-symptom-benefit-following-gluten-challenge-in-a-phase-1-study-of-vtp-1000-in-celiac-disease-patients.html",
+   "source_type": "press release",
+   "source_date": "2026-12-09",
+   "quote": "today announced positive results from the Phase 1 AVALON clinical trial of VTP-1000 for the treatment of celiac disease",
+   "date_quote": "Dec. 09, 2026",
+   "notes": "GlobeNewswire, December 09, 2026 08:00 ET. Verbatim fragment of the first sentence (full sentence over the quote cap). NCT06310291 printed in the release. Company says it plans to present the results in more detail at a scientific conference in 2027 (no date given, no row). Clywedog combined with Barinthus Biotherapeutics per the release; no VTP-1000 or CLYD row existed.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Read the release in the browser 2026-12-09 ~20:58 UTC: headline, dateline, NASDAQ: CLYD, NCT06310291 and the quoted fragment verbatim."
+  }
+ ]
+}

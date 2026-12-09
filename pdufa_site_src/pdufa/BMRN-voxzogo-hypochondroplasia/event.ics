@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-47bed356684657e33514@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:BMRN PDUFA: VOXZOGO (vosoritide) - hypochondroplasia (sNDA)
+DESCRIPTION:VOXZOGO (vosoritide) - hypochondroplasia (sNDA)\, Biomarin Phar
+ maceutical Inc (BMRN).\nFDA PDUFA goal date: May 30\, 2027.\nStatus: Upcom
+ ing.\nApplication: sNDA. Filed for: Hypochondroplasia (HCH).\nSource for t
+ he date: https://www.sec.gov/Archives/edgar/data/1048477/00010484772600002
+ 1/earningsrelease-2nov26ex991.htm\npdufa.bio: https://www.pdufa.bio/pdufa/
+ BMRN-voxzogo-hypochondroplasia\nAll-day\, on the US Eastern date. Facts on
+ ly\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/BMRN-voxzogo-hypochondroplasia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-ed9131a7b1c1874f3cde@pdufa.bio
+DTSTAMP:20261209T210021Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:ETON PDUFA: LIBERVANT (diazepam) buccal film - ages 6 to 11 (Type 9
+  NDA)
+DESCRIPTION:LIBERVANT (diazepam) buccal film - ages 6 to 11 (Type 9 NDA)\, 
+ Eton Pharmaceuticals\, Inc. (ETON).\nFDA PDUFA goal date: March 29\, 2027.
+ \nStatus: Upcoming.\nApplication: NDA. Filed for: Seizure clusters in pati
+ ents with epilepsy\, adding ages 6 to 11.\nSource for the date: https://ww
+ w.sec.gov/Archives/edgar/data/1710340/000143774926032600/ex_1025429.htm\np
+ dufa.bio: https://www.pdufa.bio/pdufa/ETON-libervant\nAll-day\, on the US 
+ Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261209T210021Z
+URL:https://www.pdufa.bio/pdufa/ETON-libervant
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -4754,6 +4754,40 @@
    ]
   },
   {
+   "source": "/calendar/pdufa.ics",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "text/calendar; charset=utf-8"
+    },
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=3600"
+    },
+    {
+     "key": "Access-Control-Allow-Origin",
+     "value": "*"
+    }
+   ]
+  },
+  {
+   "source": "/pdufa/:slug/event.ics",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "text/calendar; charset=utf-8"
+    },
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=3600"
+    },
+    {
+     "key": "Access-Control-Allow-Origin",
+     "value": "*"
+    }
+   ]
+  },
+  {
    "source": "/build-info.json",
    "headers": [
     {
