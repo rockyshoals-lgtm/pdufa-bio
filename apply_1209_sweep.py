@@ -67,10 +67,12 @@ POSTERS = {
                  "Arrowhead's WCIRDC 2026 event page as the Part 1 poster; Arrowhead's Dec 3 press release covers the "
                  "Part 2 tirzepatide combination, not this poster."),
         "corr_was": ("Arrowhead's ARO-ALK7 Part 1 poster at WCIRDC 2026 (Dec 3) showed as “Scheduled date passed” "
-                     "with no results found."),
+                     "with no company results release found."),
         "corr_now": ("Shown as a company-posted presentation of Dec 3, 2026, linking the Part 1 poster Arrowhead posted "
                      "on its WCIRDC 2026 event page, with the poster's own conclusion."),
-        "corr_src": "Arrowhead WCIRDC 2026 event page and Part 1 poster PDF (ir.arrowheadpharma.com)",
+        "corr_src": ("Arrowhead WCIRDC 2026 event page, which lists Abstract #0062 in the Dec 3 poster session and links "
+                     "the Part 1 poster (https://ir.arrowheadpharma.com/events/event-details/"
+                     "world-congress-insulin-resistance-diabetes-cardiovascular-disease-wcirdc-2026)"),
     },
     "readout_prax_2026-12-06": {
         "t": "PRAX",
@@ -85,12 +87,13 @@ POSTERS = {
         "quote": "77% Placebo-adjusted seizure reduction, p=0.015",
         "note": ("Poster 2.156, Dec 6, 2026, 12:00-2:00 PM MST (2:00-4:00 PM ET), AES 2026, Denver. Posted on Praxis's "
                  "Scientific Publications page; EMBRAVE Part A, 7 on elsunersen and 2 on sham. The poster also covers "
-                 "the expanded access program. Praxis issued no press release on it."),
+                 "the expanded access program. Praxis had issued no press release on it as of Dec 9, 2026."),
         "corr_was": ("Praxis's elsunersen EMBRAVE Part A poster at AES 2026 (Dec 6) showed as “Scheduled date "
-                     "passed” with no results found."),
+                     "passed” with no company results release found."),
         "corr_now": ("Shown as a company-posted presentation of Dec 6, 2026, linking the poster Praxis posted on its "
                      "publications page, with the poster's primary-endpoint line."),
-        "corr_src": "Praxis Scientific Publications page and AES 2026 poster PDF (praxismedicines.com)",
+        "corr_src": ("Praxis Scientific Publications page, AES 2026 poster "
+                     "(https://praxismedicines.com/wp-content/uploads/2026/12/AES2026_EMBRAVE-Part-A-Elsu-EAP-1.pdf)"),
     },
 }
 

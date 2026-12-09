@@ -45140,7 +45140,7 @@ export default [
     "url": "https://praxismedicines.com/wp-content/uploads/2026/12/AES2026_EMBRAVE-Part-A-Elsu-EAP-1.pdf",
     "page": "https://praxismedicines.com/publication/elsunersen-a-novel-antisense-oligonucleotide-demonstrates-seizure-reduction-and-broad-functional-improvements-in-pediatric-participants-with-early-onset-scn2a-developmental-and-epileptic-encephalopa/",
     "quote": "77% Placebo-adjusted seizure reduction, p=0.015",
-    "note": "Poster 2.156, Dec 6, 2026, 12:00-2:00 PM MST (2:00-4:00 PM ET), AES 2026, Denver. Posted on Praxis's Scientific Publications page; EMBRAVE Part A, 7 on elsunersen and 2 on sham. The poster also covers the expanded access program. Praxis issued no press release on it.",
+    "note": "Poster 2.156, Dec 6, 2026, 12:00-2:00 PM MST (2:00-4:00 PM ET), AES 2026, Denver. Posted on Praxis's Scientific Publications page; EMBRAVE Part A, 7 on elsunersen and 2 on sham. The poster also covers the expanded access program. Praxis had issued no press release on it as of Dec 9, 2026.",
     "checked": "2026-12-09",
     "reviewed": "2026-12-09",
     "basis": "company's own posting of the presentation, read by hand and by an independent red team"
