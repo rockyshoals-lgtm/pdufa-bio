@@ -1,8 +1,8 @@
 {
- "built": "2026-12-09T08:20:09+00:00",
- "data_built_at": "2026-12-09T08:20:09+00:00",
- "commit": "ceb23a759",
- "commit_at_build": "ceb23a759",
+ "built": "2026-12-09T11:18:15+00:00",
+ "data_built_at": "2026-12-09T11:18:15+00:00",
+ "commit": "0595e1f52",
+ "commit_at_build": "0595e1f52",
  "as_of_eastern": "2026-12-09",
  "next_date": "2026-11-22",
  "next_ticker": "SVRA",
@@ -52,7 +52,7 @@
   ],
   [
    "2027-01-21",
-   "2026-12-08"
+   "2026-12-09"
   ],
   [
    "2027-01-28",
@@ -209,56 +209,6 @@
  ],
  "held_since": "2026-11-27T06:08:08Z",
  "held_leads": [
-  {
-   "row_id": "pdufa_dyn_2027-01-21",
-   "source": "fda_press",
-   "first_seen": "2026-12-08T19:05:18Z"
-  },
-  {
-   "row_id": "drug:abs-201-headline",
-   "source": "drug_pages",
-   "first_seen": "2026-12-08T19:05:18Z"
-  },
-  {
-   "row_id": "drug:licaminlimab-predict-1",
-   "source": "drug_pages",
-   "first_seen": "2026-12-08T19:05:18Z"
-  },
-  {
-   "row_id": "drug:ziftomenib-clinical",
-   "source": "drug_pages",
-   "first_seen": "2026-12-08T19:05:18Z"
-  },
-  {
-   "row_id": "drug:abs-201-headline",
-   "source": "drug_pages",
-   "first_seen": "2026-12-08T19:05:18Z"
-  },
-  {
-   "row_id": "drug:abs-201-headline",
-   "source": "drug_pages",
-   "first_seen": "2026-12-08T19:05:18Z"
-  },
-  {
-   "row_id": "drug:alpha-lactalbumin-breast",
-   "source": "drug_pages",
-   "first_seen": "2026-12-08T21:52:25Z"
-  },
-  {
-   "row_id": "drug:abs-201-headline",
-   "source": "drug_pages",
-   "first_seen": "2026-12-08T19:05:18Z"
-  },
-  {
-   "row_id": "drug:abs-201-headline",
-   "source": "drug_pages",
-   "first_seen": "2026-12-08T19:05:18Z"
-  },
-  {
-   "row_id": "drug:alpha-lactalbumin-breast",
-   "source": "drug_pages",
-   "first_seen": "2026-12-08T21:52:25Z"
-  },
   {
    "row_id": "drug:alpha-lactalbumin-breast",
    "source": "drug_pages",

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-b47ff8307f587837975b@pdufa.bio
-DTSTAMP:20261209T080452Z
+DTSTAMP:20261209T105426Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:ZBIO PDUFA: Obexelimab - IgG4-related disease
@@ -16,7 +16,7 @@ DESCRIPTION:Obexelimab - IgG4-related disease\, Zenas BioPharma\, Inc. (ZBI
  7/tm2622871d1_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/ZBIO-obex
  elimab\nAll-day\, on the US Eastern date. Facts only\, not investment advi
  ce.
-LAST-MODIFIED:20261209T080452Z
+LAST-MODIFIED:20261209T105426Z
 URL:https://www.pdufa.bio/pdufa/ZBIO-obexelimab
 TRANSP:TRANSPARENT
 END:VEVENT

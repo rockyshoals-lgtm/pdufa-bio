@@ -8681,12 +8681,6 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
-"/drug/lanifibranor-nativ3": {
-"checked": "2026-12-08",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
-},
 "/drug/laroprovstat": {
 "checked": "2026-12-05",
 "crawled": null,
@@ -19752,12 +19746,6 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/IRWD": {
-"checked": "2026-12-07",
-"crawled": null,
-"state": "URL is unknown to Google",
-"verdict": "NEUTRAL"
-},
-"/ticker/IVA": {
 "checked": "2026-12-07",
 "crawled": null,
 "state": "URL is unknown to Google",
