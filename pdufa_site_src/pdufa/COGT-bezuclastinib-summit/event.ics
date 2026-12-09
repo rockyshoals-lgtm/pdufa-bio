@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-0715f8fa9b9795553c8a@pdufa.bio
-DTSTAMP:20261209T210021Z
+DTSTAMP:20261209T215548Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:COGT PDUFA: Bezuclastinib (CGT9486) - (SUMMIT)
@@ -18,7 +18,7 @@ DESCRIPTION:Bezuclastinib (CGT9486) - (SUMMIT)\, Cogent Biosciences (COGT).
  15/cogt-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/COGT-bezuclasti
  nib-summit\nAll-day\, on the US Eastern date. Facts only\, not investment 
  advice.
-LAST-MODIFIED:20261209T210021Z
+LAST-MODIFIED:20261209T215548Z
 URL:https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-09T21:08:27Z",
+"fetched": "2026-12-09T22:04:55Z",
 "from": "2024-01-01",
 "parser_version": 9,
 "tickers": {
@@ -16318,6 +16318,13 @@
 "url": "https://www.globenewswire.com/news-release/2026/11/10/3399351/29076/en/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates.html"
 }
 ],
+"tracked": true
+},
+"CLYD": {
+"backfilled": "2026-12-09",
+"name": "Clywedog Therapeutics Holdings",
+"read": "2026-12-09",
+"releases": [],
 "tracked": true
 },
 "CLYM": {

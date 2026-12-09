@@ -127,9 +127,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-09",
-"hash": "bb5c1afc6873312e",
+"hash": "0d7b138751fb7e5a",
 "hv": 3,
-"ts": "2026-12-09T16:26:07-05:00"
+"ts": "2026-12-09T17:22:29-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -18104,9 +18104,9 @@
 },
 "pdufa_site_src/index.html": {
 "date": "2026-12-09",
-"hash": "182f5f4706ef346d",
+"hash": "6dfd3a0680fac9c4",
 "hv": 3,
-"ts": "2026-12-09T16:26:07-05:00"
+"ts": "2026-12-09T17:22:29-05:00"
 },
 "pdufa_site_src/learn/accelerated-approval-explained/index.html": {
 "date": "2026-11-27",
@@ -19719,9 +19719,9 @@
 },
 "pdufa_site_src/readouts/index.html": {
 "date": "2026-12-09",
-"hash": "1b3d56690ab1fe9e",
+"hash": "8ee029fd68446329",
 "hv": 3,
-"ts": "2026-12-09T16:26:11-05:00"
+"ts": "2026-12-09T17:22:34-05:00"
 },
 "pdufa_site_src/readouts/oncology/index.html": {
 "date": "2026-12-09",
@@ -19814,9 +19814,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-09",
-"hash": "ebc064ddd82f1077",
+"hash": "8c798bd7e8d5ba9b",
 "hv": 3,
-"ts": "2026-12-09T16:26:11-05:00"
+"ts": "2026-12-09T17:22:33-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-06",
@@ -20580,8 +20580,9 @@
 },
 "pdufa_site_src/ticker/CLYD/index.html": {
 "date": "2026-12-09",
-"hash": "64e83e61e7da0195",
-"hv": 3
+"hash": "ab826cb91e6b7002",
+"hv": 3,
+"ts": "2026-12-09T17:22:29-05:00"
 },
 "pdufa_site_src/ticker/CLYM/index.html": {
 "date": "2026-12-06",

@@ -1,11 +1,11 @@
 {
 "check": {
-"dated": 9871,
+"dated": 9873,
 "dated_bad": 14,
 "median_min": 5.0,
 "n": 3049
 },
-"fetched": "2026-12-09T19:03:43Z",
+"fetched": "2026-12-09T22:08:28Z",
 "rules_6k": 7,
 "rules_8k": 3,
 "rules_version": 4,
@@ -20727,6 +20727,10 @@
 "url": "https://www.sec.gov/Archives/edgar/data/1279704/000141057825000329/0001410578-25-000329-index.htm"
 }
 }
+},
+"CLYD": {
+"cik": 2094256,
+"filings": {}
 },
 "CLYM": {
 "cik": 1768446,
@@ -52916,6 +52920,13 @@
 "items": "",
 "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326007856/0001171843-26-007856-index.htm"
 },
+"0001171843-26-007975": {
+"accepted_et": "2026-12-09 16:15",
+"filing_date": "2026-12-09",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326007975/0001171843-26-007975-index.htm"
+},
 "0001628280-25-017235": {
 "accepted_et": "2025-04-10 06:18",
 "filing_date": "2025-04-10",
@@ -61306,6 +61317,13 @@
 "form": "6-K",
 "items": "",
 "url": "https://www.sec.gov/Archives/edgar/data/1614744/000121390026106852/0001213900-26-106852-index.htm"
+},
+"0001213900-26-128042": {
+"accepted_et": "2026-12-09 16:15",
+"filing_date": "2026-12-09",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1614744/000121390026128042/0001213900-26-128042-index.htm"
 },
 "0001614744-26-000009": {
 "accepted_et": "2026-11-17 08:00",
