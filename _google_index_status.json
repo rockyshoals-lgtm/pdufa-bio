@@ -19211,6 +19211,12 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/ticker/CLYD": {
+"checked": "2026-12-09",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/ticker/CLYM": {
 "checked": "2026-12-04",
 "crawled": null,
