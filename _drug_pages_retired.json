@@ -64,6 +64,8 @@
   "wve-210201": "/ticker/WVE",
   "mk-7240": "/ticker/MRK",
   "18f-mfbg": "/readouts",
-  "nuv-1511": "/ticker/NUVB"
+  "nuv-1511": "/ticker/NUVB",
+  "lanifibranor-nativ3": "/ticker/IVA",
+  "iva337": "/ticker/IVA"
  }
 }

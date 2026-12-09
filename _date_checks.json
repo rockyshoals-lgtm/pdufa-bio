@@ -3012,18 +3012,11 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_iva_2026-12-31": {
-   "checked": "2026-12-04",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/23/3408877/0/en/inventiva-reports-unaudited-2026-third-quarter-financial-results.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-27",
-    "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/11/23/3408877/0/en/inventiva-reports-unaudited-2026-third-quarter-financial-results.html",
-    "by": "manual",
-    "note": "Inventiva Q3 release Nov 23: NATiV3 topline expected Q4 2026; the one record after IVEVF and IVA337 duplicates retired"
-   }
+   "checked": "2026-12-09",
+   "verdict": "FIXED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417763/0/en/inventiva-provides-update-on-phase-3-nativ3-clinical-trial-of-lanifibranor-in-mash.html",
+   "by": "manual",
+   "note": "Row removed: Inventiva Dec 8 says no Q4 2026 topline; timeline update in Q1 2027, no new date"
   },
   "readout_janx_2027-06-30": {
    "checked": "2026-11-25",
@@ -6448,11 +6441,11 @@
    "note": "red team CONFIRMED before apply"
   },
   "readout_prax_2026-12-06": {
-   "checked": "2026-12-01",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/30/3412442/0/en/praxis-precision-medicines-to-present-clinical-and-preclinical-data-from-epilepsy-portfolio-at-2026-american-epilepsy-society-aes-annual-meeting.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "checked": "2026-12-09",
+   "verdict": "RESOLVED",
+   "source": "https://praxismedicines.com/wp-content/uploads/2026/12/AES2026_EMBRAVE-Part-A-Elsu-EAP-1.pdf",
+   "by": "manual",
+   "note": "AES 2026 poster given Dec 6 and posted on Praxis's publications page"
   },
   "readout_bctx_2026-12-11-briaimt-2": {
    "checked": "2026-12-08",
@@ -6574,11 +6567,11 @@
    "note": "red team CONFIRMED before apply"
   },
   "readout_arwr_2026-12-03": {
-   "checked": "2026-12-01",
-   "verdict": "CONFIRMED",
-   "source": "https://www.businesswire.com/news/home/20261201666559/en/Arrowhead-Pharmaceuticals-to-Present-New-Data-at-the-Upcoming-World-Congress-of-Insulin-Resistance-Diabetes-and-Cardiovascular-Disease/",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "checked": "2026-12-09",
+   "verdict": "RESOLVED",
+   "source": "https://ir.arrowheadpharma.com/static-files/09a40ffe-2dea-4405-be73-a5e71107779a",
+   "by": "manual",
+   "note": "Part 1 poster given Dec 3 and posted on Arrowhead's WCIRDC 2026 event page"
   },
   "readout_blte_2026-12-03": {
    "checked": "2026-12-01",
