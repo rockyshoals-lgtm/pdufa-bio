@@ -49744,5 +49744,43 @@ export default [
    "review": "Clywedog Therapeutics Holdings, Inc. reported this readout on 2026-12-09: “Clywedog Reports Symptom Benefit Following Gluten Challenge in a Phase 1 Study of VTP-1000 in Celiac Disease Patients” (press release).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418168/0/en/clywedog-reports-symptom-benefit-following-gluten-challenge-in-a-phase-1-study-of-vtp-1000-in-celiac-disease-patients.html"
   }
+ },
+ {
+  "id": "readout_rzlt_2026-12-16",
+  "t": "RZLT",
+  "company": "Rezolute, Inc.",
+  "d": "2026-12-16",
+  "dp": "day",
+  "name": "ersodetug Phase 3 upLIFT Topline results of the completed study, incl. primary endpoint…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/09/3418132/0/en/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism.html",
+  "ua": "2026-12-10T02:18:55Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Tumor hyperinsulinism (insulinoma or non-islet cell tumors)",
+   "market_cap_usd": null,
+   "program": "ersodetug",
+   "trial": "Phase 3 upLIFT",
+   "guided_precision": "day",
+   "guided_window": "2026-12-16",
+   "guided_label": "Wednesday, December 16, 2026, from 5:30-6:30 pm EST (=…",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-09",
+   "guidance_text": "Rezolute to Host Conference Call to Review Topline Results from the Phase 3 upLIFT Study in Tumor Hyperinsulinism",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418132/0/en/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Topline results of the completed study, incl. primary endpoint (conference call)",
+   "date_quote": "Wednesday, December 16, 2026, from 5:30-6:30 pm EST",
+   "red_team": "2026-12-09: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent fetch 2026-12-10: headline exact (h1 and og:title), substring 'Wednesday, December 16, 2026, from 5:30-6:30 pm EST' present, issuer Rezolute, Inc. (Nasdaq: RZLT), dateline December 09, 2026 07:30 ET, call to present completed-study findings incl. primary endpoint results; Nov 13…",
+   "date_history": [
+    {
+     "date": "2026-12-16",
+     "note": "created 2026-12-09 from the company's own statement (press release 2026-12-09)"
+    }
+   ]
+  }
  }
 ];
