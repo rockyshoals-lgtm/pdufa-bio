@@ -42,6 +42,9 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import os as _os_m, sys as _sys_m
+_sys_m.path.insert(0, _os_m.path.dirname(_os_m.path.abspath(__file__)))
+import fmp_meter  # noqa: E402  (2026-12-09: logs the FMP data each step reads)
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -52,6 +55,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, "pdufa_site_src")
 CACHE = os.path.join(HERE, "_earnings_dates.json")
 FMP_PR = "https://financialmodelingprep.com/stable/news/press-releases"
+RECENT_DAYS = 3        # lookback for a ticker already read earlier the same day (2026-12-09, FMP data cap)
 UA = {"User-Agent": "pdufa.bio-research-script/1.0"}
 FROM = "2024-01-01"
 # Bump when the parse rules change: every ticker is then re-read from FROM (90 a run); its old rows stay until its
@@ -813,7 +817,9 @@ def fetch(tk, frm, to, key):
         for attempt in range(3):
             try:
                 with urllib.request.urlopen(urllib.request.Request(f"{FMP_PR}?{q}", headers=UA), timeout=25) as r:
-                    data = json.loads(r.read().decode("utf-8", "replace"))
+                    raw = r.read()
+                fmp_meter.add(len(raw))
+                data = json.loads(raw.decode("utf-8", "replace"))
                 break
             except urllib.error.HTTPError as e:
                 if (400 <= e.code < 500 and e.code != 429) or attempt == 2:
@@ -912,7 +918,11 @@ def main():
             ent["skipped"] = "no company name to match headlines against"
             continue
         backfills += full
-        frm = FROM if full else (today - dt.timedelta(days=a.days)).isoformat()
+        # 2026-12-09: a ticker already read today needs only the last few days again (a later build the same day
+        # catches a release published since). The 21-day read once a day still catches items FMP indexes late.
+        # Rebuilding ~15 times a day with 21 days for ~476 tickers spent FMP's 30-day data cap (prices stopped Dec 9).
+        days = a.days if (ent.get("read") != today.isoformat() or a.days < RECENT_DAYS) else RECENT_DAYS
+        frm = FROM if full else (today - dt.timedelta(days=days)).isoformat()
         items = fetch(tk, frm, to, key)
         if items is None:
             failed += 1

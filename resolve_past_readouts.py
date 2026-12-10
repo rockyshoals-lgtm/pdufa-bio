@@ -33,6 +33,9 @@ import time
 import urllib.parse
 import unicodedata
 import urllib.request
+import os as _os_m, sys as _sys_m
+_sys_m.path.insert(0, _os_m.path.dirname(_os_m.path.abspath(__file__)))
+import fmp_meter  # noqa: E402  (2026-12-09: logs the FMP data each step reads)
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -102,7 +105,9 @@ def fetch_prs(tk, key, since=None, limit=100, pages=6):
             q["from"] = since
         req = urllib.request.Request(FMP_PR + "?" + urllib.parse.urlencode(q), headers={"User-Agent": "pdufa.bio builder"})
         try:
-            rows = json.loads(urllib.request.urlopen(req, timeout=25).read().decode("utf-8"))
+            raw = urllib.request.urlopen(req, timeout=25).read()
+            fmp_meter.add(len(raw))
+            rows = json.loads(raw.decode("utf-8"))
         except Exception:  # noqa: BLE001
             return out or None
         got = [x for x in (rows if isinstance(rows, list) else []) if isinstance(x, dict)]
@@ -325,11 +330,26 @@ def early_leads(rows, key, cache, fetch=None, today=None):
     return leads
 
 
+def early_leads_ran_today(today=None):
+    """2026-12-09: the lead pass reads ~13 months of releases for every sponsor with a future-window row (~300
+    sponsors, up to 3 pages each). Run in all ~15 daily builds, it was the largest reader of FMP data when the plan's
+    150 GB / 30-day cap was hit on Dec 9 and prices stopped updating. It writes leads for a person to check, never a
+    row, and the 15-minute news watch still hears every armed sponsor's releases, so once per Eastern day is enough.
+    A failed build never commits the file, so the next build runs the pass. Guard: tests/test_fmp_meter.py."""
+    today = today or TODAY
+    try:
+        prev = json.load(io.open(EARLY_LEADS, encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return False
+    return str(prev.get("checked") or "") == today.isoformat() and isinstance(prev.get("leads"), list)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--limit", type=int, default=400)
     ap.add_argument("--no-early", action="store_true", help="skip the early-release lead pass")
+    ap.add_argument("--force-early", action="store_true", help="run the lead pass even if it already ran today")
     a = ap.parse_args()
     key = os.environ.get("FMP_API_KEY", "").strip()
     src = io.open(DATASET, encoding="utf-8", errors="replace").read().replace("\x00", "")
@@ -399,7 +419,10 @@ def main():
     # 2026-11-27: the lead pass now covers ~300 sponsors (guided rows too), so it runs AFTER the dataset is written:
     # a slow FMP day that hits the step's time limit loses only the leads, never the passed-window findings.
     if key and not a.no_early:
-        early_leads(rows, key, cache)
+        if not a.force_early and early_leads_ran_today():
+            print(f"early-release leads: already checked {TODAY.isoformat()} (Eastern); next pass tomorrow's first build")
+        else:
+            early_leads(rows, key, cache)
     if a.dry_run:
         print("--dry-run: nothing written")
     return 0

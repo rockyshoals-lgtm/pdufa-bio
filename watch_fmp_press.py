@@ -41,6 +41,9 @@ import time
 import urllib.parse
 import unicodedata
 import urllib.request
+import os as _os_m, sys as _sys_m
+_sys_m.path.insert(0, _os_m.path.dirname(_os_m.path.abspath(__file__)))
+import fmp_meter  # noqa: E402  (2026-12-09: logs the FMP data each step reads)
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -164,7 +167,9 @@ def fetch_items(tickers, days, key):
         for attempt in range(2):
             try:
                 with urllib.request.urlopen(urllib.request.Request(f"{FMP_PR}?{q}", headers=W.UA), timeout=30) as r:
-                    data = json.loads(r.read().decode("utf-8", "replace"))
+                    raw = r.read()
+                fmp_meter.add(len(raw))
+                data = json.loads(raw.decode("utf-8", "replace"))
                 if isinstance(data, list):
                     items += data
                     read += 1

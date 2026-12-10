@@ -31,6 +31,9 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import os as _os_m, sys as _sys_m
+_sys_m.path.insert(0, _os_m.path.dirname(_os_m.path.abspath(__file__)))
+import fmp_meter  # noqa: E402  (2026-12-09: logs the FMP data each step reads)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UA = {"User-Agent": "pdufa.bio-research-script/1.0"}
@@ -59,7 +62,10 @@ def _get(url, headers=None, tries=4, timeout=30):
         STATS["calls"] += 1
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout) as r:
-                return json.loads(r.read().decode("utf-8", "replace"))
+                raw = r.read()
+            if "financialmodelingprep" in url:
+                fmp_meter.add(len(raw))
+            return json.loads(raw.decode("utf-8", "replace"))
         except urllib.error.HTTPError as e:
             if e.code == 429 or e.code >= 500:
                 time.sleep(min(20, 2 ** i)); continue
