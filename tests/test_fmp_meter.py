@@ -53,36 +53,84 @@ def test_earnings_recent_lookback_only_for_same_day_reread():
     assert "frm = FROM if full else (today - dt.timedelta(days=days)).isoformat()" in src
 
 
-def test_fmp_breaker_trips_after_repeated_429(monkeypatch):
-    """A capped FMP (429 on every retry) stops being called after FMP_TRIP calls; a success resets it."""
-    import urllib.error
+
+def _breaker(monkeypatch):
     import price_source as ps
-    monkeypatch.setattr(ps.time, "sleep", lambda s: None)
-    monkeypatch.setattr(ps, "_fmp_down", {"streak": 0, "tripped": False})
-    hits = {"n": 0}
+    clock = {"t": 1000.0}
+    monkeypatch.setattr(ps.time, "sleep", lambda s: clock.__setitem__("t", clock["t"] + s))
+    monkeypatch.setattr(ps.time, "monotonic", lambda: clock["t"])
+    monkeypatch.setattr(ps, "_fmp_down", {"streak": 0, "since": 0.0, "tripped": False})
+    return ps, clock
 
-    def boom(req, timeout=30):
+
+class _Resp:
+    def __enter__(self): return self
+    def __exit__(self, *a): return False
+    def read(self): return b"[]"
+
+
+def _seq_urlopen(ps, monkeypatch, outcomes, hits):
+    """outcomes: iterator of 429 / 500 / 'timeout' / 'ok' per network call."""
+    import urllib.error
+
+    def fake(req, timeout=30):
         hits["n"] += 1
-        raise urllib.error.HTTPError(req.full_url, 429, "Too Many Requests", {}, None)
-    monkeypatch.setattr(ps.urllib.request, "urlopen", boom)
-    url = "https://financialmodelingprep.com/stable/quote?symbol=X&apikey=k"
-    for _ in range(ps.FMP_TRIP):
-        assert ps._get(url) is None
-    assert ps._fmp_down["tripped"] is True
+        o = next(outcomes)
+        if o == "ok":
+            return _Resp()
+        if o == "timeout":
+            raise TimeoutError("t")
+        raise urllib.error.HTTPError(req.full_url, o, "x", {}, None)
+    monkeypatch.setattr(ps.urllib.request, "urlopen", fake)
+
+
+URL = "https://financialmodelingprep.com/stable/quote?symbol=X&apikey=k"
+
+
+def test_fmp_breaker_trips_on_a_refusal_that_outlasts_a_minute(monkeypatch):
+    import itertools
+    ps, clock = _breaker(monkeypatch)
+    hits = {"n": 0}
+    _seq_urlopen(ps, monkeypatch, itertools.repeat(429), hits)
+    for _ in range(ps.FMP_TRIP - 1):
+        assert ps._get(URL) is None
+    assert not ps.fmp_tripped()                       # FMP_TRIP-1 calls: not yet
+    while not ps.fmp_tripped():                       # each call ~7s of backoff; trips after >= 65s
+        assert ps._get(URL) is None
+    assert clock["t"] - 1000.0 >= ps.FMP_TRIP_SECS
     before = hits["n"]
-    assert ps._get(url) is None and hits["n"] == before          # no further network calls
-    # a 429 that clears on retry never trips it
-    monkeypatch.setattr(ps, "_fmp_down", {"streak": 0, "tripped": False})
-    seq = iter([429, None])
+    assert ps._get(URL) is None and hits["n"] == before   # no more network calls
 
-    class R:
-        def __enter__(self): return self
-        def __exit__(self, *a): return False
-        def read(self): return b"[]"
 
-    def flaky(req, timeout=30):
-        if next(seq) == 429:
-            raise urllib.error.HTTPError(req.full_url, 429, "x", {}, None)
-        return R()
-    monkeypatch.setattr(ps.urllib.request, "urlopen", flaky)
-    assert ps._get(url) == [] and ps._fmp_down == {"streak": 0, "tripped": False}
+def test_fmp_breaker_ignores_a_per_minute_burst(monkeypatch):
+    import itertools
+    ps, clock = _breaker(monkeypatch)
+    hits = {"n": 0}
+    _seq_urlopen(ps, monkeypatch, itertools.repeat(429), hits)
+    for _ in range(5):                                # five refused calls inside one burst (no time passes)
+        monkeypatch.setattr(ps.time, "sleep", lambda s: None)
+        assert ps._get(URL) is None
+    assert not ps.fmp_tripped()
+
+
+def test_fmp_breaker_resets_and_only_counts_final_429(monkeypatch):
+    ps, clock = _breaker(monkeypatch)
+    hits = {"n": 0}
+    out = iter([429, 429, 429, 429,          # call 1: final 429 -> streak 1
+                "ok",                        # call 2: success -> reset
+                429, 429, 429, 500,          # call 3: final 500 -> not counted
+                429, 429, 429, "timeout",    # call 4: final timeout -> not counted
+                429, "ok"])                  # call 5: 429 clears on retry -> reset
+    _seq_urlopen(ps, monkeypatch, out, hits)
+    assert ps._get(URL) is None and ps._fmp_down["streak"] == 1
+    assert ps._get(URL) == [] and ps._fmp_down["streak"] == 0
+    assert ps._get(URL) is None and ps._fmp_down["streak"] == 0
+    assert ps._get(URL) is None and ps._fmp_down["streak"] == 0
+    assert ps._get(URL) == [] and ps._fmp_down["streak"] == 0
+    assert not ps.fmp_tripped()
+
+
+def test_t120_never_marks_short_from_a_failed_fetch():
+    src = open(os.path.join(HERE, "add_t120_baseline.py"), encoding="utf-8").read()
+    assert "if b:\n                cache[k] = b" in src
+    assert "if cache.get(k):\n                short.add(k)" in src
