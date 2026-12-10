@@ -1,8 +1,8 @@
 {
- "built": "2026-12-10T13:20:37+00:00",
- "data_built_at": "2026-12-10T13:20:37+00:00",
- "commit": "379f840e9",
- "commit_at_build": "379f840e9",
+ "built": "2026-12-10T22:22:16+00:00",
+ "data_built_at": "2026-12-10T22:22:16+00:00",
+ "commit": "084851b9e",
+ "commit_at_build": "084851b9e",
  "as_of_eastern": "2026-12-10",
  "next_date": "2026-11-22",
  "next_ticker": "SVRA",
@@ -248,6 +248,11 @@
    "row_id": "drug:abs-201-headline",
    "source": "drug_pages",
    "first_seen": "2026-12-09T19:05:28Z"
+  },
+  {
+   "row_id": "drug:tl1a-p40-bispecific",
+   "source": "drug_pages",
+   "first_seen": "2026-12-10T22:14:08Z"
   },
   {
    "row_id": "drug:alpha-lactalbumin-breast",

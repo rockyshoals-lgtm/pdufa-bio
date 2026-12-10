@@ -1,6 +1,6 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 133,
+ "consecutive_held_runs": 134,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
   {
@@ -58,6 +58,13 @@
    "key": "abs-201-headline|fda-oncology-notifications",
    "text": "/drug/abs-201-headline fda-oncology-notifications 'headline' appears with approval language",
    "first_seen": "2026-12-09T19:05:28Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:tl1a-p40-bispecific",
+   "key": "tl1a-p40-bispecific|fda-oncology-notifications",
+   "text": "/drug/tl1a-p40-bispecific fda-oncology-notifications 'bispecific' appears with approval language",
+   "first_seen": "2026-12-10T22:14:08Z"
   },
   {
    "source": "drug_pages",
@@ -122,6 +129,7 @@
   "drug_pages|remibrutinib|openfda:20261006",
   "drug_pages|sonesitatug-vedotin|fda-oncology-notifications",
   "drug_pages|tecentriq|fda-oncology-notifications",
+  "drug_pages|tl1a-p40-bispecific|fda-oncology-notifications",
   "drug_pages|ultomiris|openfda:20261021",
   "drug_pages|venglustat|fda-press:fda-approves-first-drug-treat-neurological-symptoms-type-3-g",
   "drug_pages|vidofludimus-calcium|openfda:20261019",
