@@ -7510,6 +7510,13 @@
    "source": "https://www.globenewswire.com/news-release/2026/12/09/3418168/0/en/clywedog-reports-symptom-benefit-following-gluten-challenge-in-a-phase-1-study-of-vtp-1000-in-celiac-disease-patients.html",
    "by": "red_team_at_apply",
    "note": "red team CONFIRMED before apply"
+  },
+  "readout_rzlt_2026-12-16": {
+   "checked": "2026-12-09",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418132/0/en/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
   }
  }
 }

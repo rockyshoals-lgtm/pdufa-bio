@@ -1,0 +1,30 @@
+{
+ "_comment": "Batch ap, mined 2026-12-10 (UTC; evening Dec 9 PT). Rezolute upLIFT Phase 3 topline call Dec 16. Every row re-read from the company's own release; rt_verdict set only after an independent red-team fetch. Facts only, not investment advice.",
+ "rows": [
+  {
+   "rid": "ap-01",
+   "status": "new",
+   "existing_row_id": null,
+   "supersedes_id": null,
+   "nct_id": null,
+   "ticker": "RZLT",
+   "company": "Rezolute, Inc.",
+   "drug": "ersodetug",
+   "indication": "Tumor hyperinsulinism (insulinoma or non-islet cell tumors)",
+   "trial": "Phase 3 upLIFT",
+   "readout": "Topline results of the completed study, incl. primary endpoint (conference call)",
+   "timing_stated": "Wednesday, December 16, 2026, from 5:30-6:30 pm EST (= 2:30-3:30 PM PT)",
+   "precision": "day",
+   "window_start": "2026-12-16",
+   "window_end": "2026-12-16",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418132/0/en/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism.html",
+   "source_type": "press release",
+   "source_date": "2026-12-09",
+   "quote": "Rezolute to Host Conference Call to Review Topline Results from the Phase 3 upLIFT Study in Tumor Hyperinsulinism",
+   "date_quote": "Wednesday, December 16, 2026, from 5:30-6:30 pm EST",
+   "notes": "Release time Dec 9, 2026 07:30 ET (GlobeNewswire). Says the pivotal treatment period of the fully enrolled study has concluded and the call will present primary endpoint results. Earlier: Nov 13, 2026 release reported the primary efficacy endpoint achieved on preliminary results from a Nov 5 data evaluation. No RZLT row existed on the site.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Independent fetch 2026-12-10: headline exact (h1 and og:title), substring 'Wednesday, December 16, 2026, from 5:30-6:30 pm EST' present, issuer Rezolute, Inc. (Nasdaq: RZLT), dateline December 09, 2026 07:30 ET, call to present completed-study findings incl. primary endpoint results; Nov 13 release confirms preliminary primary endpoint achieved and topline 'expected by mid-December 2026'."
+  }
+ ]
+}
