@@ -25,7 +25,7 @@ Every series is [(iso_date, close, volume)] ascending; the date is the Eastern t
     source_of(ticker)            -> "FMP" | "Alpaca" | None   (which feed served the last daily() call)
 """
 import datetime as dt
-import json
+import json, threading
 import os
 import time
 import urllib.error
@@ -56,18 +56,55 @@ def _env():
 _env()
 
 
+# 2026-12-10: when FMP's plan data cap is reached it answers every call with 429. Each call then spent ~15s in
+# backoff, which stretched one build step (build_readout_results.py) to 46 minutes and the build to two hours
+# while the fix for the blocked deploys waited in the queue. This process stops calling FMP once at least
+# FMP_TRIP calls in a row have each used every retry on a 429 AND that unbroken streak has lasted longer than
+# FMP_TRIP_SECS. FMP's per-minute limit resets inside that span, so a burst of per-minute 429s (threads
+# included) cannot trip it: only a refusal that outlasts a full minute does. Callers then get None (no
+# data), what they got after the retries anyway, only without the wait. Any success resets the streak.
+FMP_TRIP = 3
+FMP_TRIP_SECS = 65
+_fmp_lock = threading.Lock()
+_fmp_down = {"streak": 0, "since": 0.0, "tripped": False}
+
+
+def fmp_tripped():
+    """True once this process has stopped calling FMP (see FMP_TRIP)."""
+    return _fmp_down["tripped"]
+
+
 def _get(url, headers=None, tries=4, timeout=30):
     h = dict(UA); h.update(headers or {})
+    is_fmp = "financialmodelingprep" in url
+    if is_fmp and _fmp_down["tripped"]:
+        return None
     for i in range(tries):
         STATS["calls"] += 1
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout) as r:
                 raw = r.read()
-            if "financialmodelingprep" in url:
+            if is_fmp:
                 fmp_meter.add(len(raw))
+                with _fmp_lock:
+                    _fmp_down["streak"] = 0
             return json.loads(raw.decode("utf-8", "replace"))
         except urllib.error.HTTPError as e:
             if e.code == 429 or e.code >= 500:
+                if is_fmp and e.code == 429 and i == tries - 1:
+                    now = time.monotonic()
+                    with _fmp_lock:
+                        if _fmp_down["streak"] == 0:
+                            _fmp_down["since"] = now
+                        _fmp_down["streak"] += 1
+                        trip = (not _fmp_down["tripped"] and _fmp_down["streak"] >= FMP_TRIP
+                                and now - _fmp_down["since"] >= FMP_TRIP_SECS)
+                        if trip:
+                            _fmp_down["tripped"] = True
+                    if trip:
+                        print(f"price_source: FMP refused {_fmp_down['streak']} calls in a row with 429 for over "
+                              f"{FMP_TRIP_SECS}s (plan cap?); no more FMP calls in this process")
+                    return None
                 time.sleep(min(20, 2 ** i)); continue
             return None
         except Exception:  # noqa: BLE001

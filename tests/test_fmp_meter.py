@@ -51,3 +51,86 @@ def test_earnings_recent_lookback_only_for_same_day_reread():
     assert "RECENT_DAYS = 3" in src
     assert 'days = a.days if (ent.get("read") != today.isoformat() or a.days < RECENT_DAYS) else RECENT_DAYS' in src
     assert "frm = FROM if full else (today - dt.timedelta(days=days)).isoformat()" in src
+
+
+
+def _breaker(monkeypatch):
+    import price_source as ps
+    clock = {"t": 1000.0}
+    monkeypatch.setattr(ps.time, "sleep", lambda s: clock.__setitem__("t", clock["t"] + s))
+    monkeypatch.setattr(ps.time, "monotonic", lambda: clock["t"])
+    monkeypatch.setattr(ps, "_fmp_down", {"streak": 0, "since": 0.0, "tripped": False})
+    return ps, clock
+
+
+class _Resp:
+    def __enter__(self): return self
+    def __exit__(self, *a): return False
+    def read(self): return b"[]"
+
+
+def _seq_urlopen(ps, monkeypatch, outcomes, hits):
+    """outcomes: iterator of 429 / 500 / 'timeout' / 'ok' per network call."""
+    import urllib.error
+
+    def fake(req, timeout=30):
+        hits["n"] += 1
+        o = next(outcomes)
+        if o == "ok":
+            return _Resp()
+        if o == "timeout":
+            raise TimeoutError("t")
+        raise urllib.error.HTTPError(req.full_url, o, "x", {}, None)
+    monkeypatch.setattr(ps.urllib.request, "urlopen", fake)
+
+
+URL = "https://financialmodelingprep.com/stable/quote?symbol=X&apikey=k"
+
+
+def test_fmp_breaker_trips_on_a_refusal_that_outlasts_a_minute(monkeypatch):
+    import itertools
+    ps, clock = _breaker(monkeypatch)
+    hits = {"n": 0}
+    _seq_urlopen(ps, monkeypatch, itertools.repeat(429), hits)
+    for _ in range(ps.FMP_TRIP - 1):
+        assert ps._get(URL) is None
+    assert not ps.fmp_tripped()                       # FMP_TRIP-1 calls: not yet
+    while not ps.fmp_tripped():                       # each call ~7s of backoff; trips after >= 65s
+        assert ps._get(URL) is None
+    assert clock["t"] - 1000.0 >= ps.FMP_TRIP_SECS
+    before = hits["n"]
+    assert ps._get(URL) is None and hits["n"] == before   # no more network calls
+
+
+def test_fmp_breaker_ignores_a_per_minute_burst(monkeypatch):
+    import itertools
+    ps, clock = _breaker(monkeypatch)
+    hits = {"n": 0}
+    _seq_urlopen(ps, monkeypatch, itertools.repeat(429), hits)
+    for _ in range(5):                                # five refused calls inside one burst (no time passes)
+        monkeypatch.setattr(ps.time, "sleep", lambda s: None)
+        assert ps._get(URL) is None
+    assert not ps.fmp_tripped()
+
+
+def test_fmp_breaker_resets_and_only_counts_final_429(monkeypatch):
+    ps, clock = _breaker(monkeypatch)
+    hits = {"n": 0}
+    out = iter([429, 429, 429, 429,          # call 1: final 429 -> streak 1
+                "ok",                        # call 2: success -> reset
+                429, 429, 429, 500,          # call 3: final 500 -> not counted
+                429, 429, 429, "timeout",    # call 4: final timeout -> not counted
+                429, "ok"])                  # call 5: 429 clears on retry -> reset
+    _seq_urlopen(ps, monkeypatch, out, hits)
+    assert ps._get(URL) is None and ps._fmp_down["streak"] == 1
+    assert ps._get(URL) == [] and ps._fmp_down["streak"] == 0
+    assert ps._get(URL) is None and ps._fmp_down["streak"] == 0
+    assert ps._get(URL) is None and ps._fmp_down["streak"] == 0
+    assert ps._get(URL) == [] and ps._fmp_down["streak"] == 0
+    assert not ps.fmp_tripped()
+
+
+def test_t120_never_marks_short_from_a_failed_fetch():
+    src = open(os.path.join(HERE, "add_t120_baseline.py"), encoding="utf-8").read()
+    assert "if b:\n                cache[k] = b" in src
+    assert "if cache.get(k):\n                short.add(k)" in src
