@@ -750,6 +750,14 @@ jobs:
       - name: "SLS: apply recorded REGAL announcements to the tracker pages"
         run: python sls_resolution.py
 
+      # 2026-12-10: when the price vendor is down the SLS pages above are kept as built, and the rebuild
+      # step may not have run at all. Either way, a close older than six days is labeled as paused, never
+      # shown as the current one. No network; changes only that label and its note.
+      - name: "SLS: label a stale close as paused"
+        run: |
+          python build_sls_hub.py --mark-stale
+          python build_sls_deepdive.py --mark-stale
+
       - name: "SLS: flag for manual review (material filing found)"
         if: steps.sls.outcome != 'success'
         run: echo "::warning::SELLAS filed something material. /sls dates were NOT advanced. Review the filing and update _sls_verified_through.json."
