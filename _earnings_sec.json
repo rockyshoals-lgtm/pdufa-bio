@@ -1,11 +1,11 @@
 {
 "check": {
-"dated": 9875,
+"dated": 9887,
 "dated_bad": 14,
 "median_min": 5.0,
-"n": 3049
+"n": 3060
 },
-"fetched": "2026-12-09T23:23:11Z",
+"fetched": "2026-12-10T09:19:04Z",
 "rules_6k": 7,
 "rules_8k": 3,
 "rules_version": 4,
@@ -68518,6 +68518,110 @@
 "items": "2.02,9.01",
 "status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/0001628280-26-069106-index.htm"
+}
+}
+},
+"RZLT": {
+"cik": 1509261,
+"filings": {
+"0001104659-24-019884": {
+"accepted_et": "2024-02-13 16:10",
+"filing_date": "2024-02-13",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465924019884/0001104659-24-019884-index.htm"
+},
+"0001104659-24-061933": {
+"accepted_et": "2024-05-15 16:13",
+"filing_date": "2024-05-15",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465924061933/0001104659-24-061933-index.htm"
+},
+"0001104659-24-101342": {
+"accepted_et": "2024-09-19 16:09",
+"filing_date": "2024-09-19",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465924101342/0001104659-24-101342-index.htm"
+},
+"0001104659-24-115351": {
+"accepted_et": "2024-11-07 16:38",
+"filing_date": "2024-11-07",
+"form": "8-K",
+"items": "2.02,9.01",
+"period": "first quarter ended September 30, 2024",
+"period_key": null,
+"status": "no_period",
+"url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465924115351/0001104659-24-115351-index.htm",
+"where": "8-K"
+},
+"0001104659-25-012173": {
+"accepted_et": "2025-02-12 16:13",
+"filing_date": "2025-02-12",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465925012173/0001104659-25-012173-index.htm"
+},
+"0001104659-25-047832": {
+"accepted_et": "2025-05-13 16:12",
+"filing_date": "2025-05-13",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465925047832/0001104659-25-047832-index.htm"
+},
+"0001104659-25-090834": {
+"accepted_et": "2025-09-17 16:12",
+"filing_date": "2025-09-17",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465925090834/0001104659-25-090834-index.htm"
+},
+"0001104659-25-107743": {
+"accepted_et": "2025-11-06 16:16",
+"filing_date": "2025-11-06",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465925107743/0001104659-25-107743-index.htm"
+},
+"0001104659-26-014287": {
+"accepted_et": "2026-02-12 16:13",
+"filing_date": "2026-02-12",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926014287/0001104659-26-014287-index.htm"
+},
+"0001104659-26-059392": {
+"accepted_et": "2026-05-12 16:10",
+"filing_date": "2026-05-12",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926059392/0001104659-26-059392-index.htm"
+},
+"0001104659-26-110412": {
+"accepted_et": "2026-09-24 16:16",
+"filing_date": "2026-09-24",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926110412/0001104659-26-110412-index.htm"
+},
+"0001104659-26-123336": {
+"accepted_et": "2026-11-05 16:14",
+"filing_date": "2026-11-05",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926123336/0001104659-26-123336-index.htm"
 }
 }
 },

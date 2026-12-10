@@ -666,9 +666,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2024/august": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/2024/august/16": {
@@ -7739,6 +7739,12 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/drug/ersodetug": {
+"checked": "2026-12-10",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/drug/escmid-global": {
 "checked": "2026-12-05",
 "crawled": null,
@@ -13835,6 +13841,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/earnings/RZLT": {
+"checked": "2026-12-10",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/earnings/SABS": {
 "checked": "2026-12-05",
 "crawled": null,
@@ -17064,7 +17076,7 @@
 "verdict": "PASS"
 },
 "/learn/what-is-a-crl": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "crawled": "2026-12-03",
 "state": "Crawled - currently not indexed",
 "verdict": "NEUTRAL"
