@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-78857711a71eba958136@pdufa.bio
-DTSTAMP:20261210T090901Z
+DTSTAMP:20261210T105744Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:ARQT PDUFA: ZORYVE (roflumilast) cream 0.05%
@@ -15,7 +15,7 @@ DESCRIPTION:ZORYVE (roflumilast) cream 0.05%\, Arcutis Biotherapeutics Inc.
  ate: https://www.sec.gov/Archives/edgar/data/1787306/000178730626000049/pr
  essreleaseex991q22026.htm\npdufa.bio: https://www.pdufa.bio/pdufa/ARQT-zor
  yve\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261210T090901Z
+LAST-MODIFIED:20261210T105744Z
 URL:https://www.pdufa.bio/pdufa/ARQT-zoryve
 TRANSP:TRANSPARENT
 END:VEVENT

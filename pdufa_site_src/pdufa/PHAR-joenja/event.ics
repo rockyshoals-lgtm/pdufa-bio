@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-70b0e74c688fc46db0e6@pdufa.bio
-DTSTAMP:20261210T090901Z
+DTSTAMP:20261210T105744Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:PHAR PDUFA: Joenja (leniolisib) lower doses - APDS\, ages 4+ from 1
@@ -18,7 +18,7 @@ DESCRIPTION:Joenja (leniolisib) lower doses - APDS\, ages 4+ from 13 kg (sN
  6/000182831626000041/pharmingannouncesusfdaacce.htm\npdufa.bio: https://ww
  w.pdufa.bio/pdufa/PHAR-joenja\nAll-day\, on the US Eastern date. Facts onl
  y\, not investment advice.
-LAST-MODIFIED:20261210T090901Z
+LAST-MODIFIED:20261210T105744Z
 URL:https://www.pdufa.bio/pdufa/PHAR-joenja
 TRANSP:TRANSPARENT
 END:VEVENT

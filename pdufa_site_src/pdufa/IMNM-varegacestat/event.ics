@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-c459e829f83958d7661e@pdufa.bio
-DTSTAMP:20261210T090901Z
+DTSTAMP:20261210T105744Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:IMNM PDUFA: Varegacestat - desmoid tumors (RINGSIDE)
@@ -15,7 +15,7 @@ DESCRIPTION:Varegacestat - desmoid tumors (RINGSIDE)\, Immunome\, Inc. (IMN
  www.sec.gov/Archives/edgar/data/1472012/000119312526344577/imnm-ex99_1.htm
  \npdufa.bio: https://www.pdufa.bio/pdufa/IMNM-varegacestat\nAll-day\, on t
  he US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261210T090901Z
+LAST-MODIFIED:20261210T105744Z
 URL:https://www.pdufa.bio/pdufa/IMNM-varegacestat
 TRANSP:TRANSPARENT
 END:VEVENT
