@@ -1,7 +1,13 @@
 {
 "about": "Conference run-up rows after the published study, from companies' own releases. Not in the published study; folded in only after a red team. See extend_conference_runup.py.",
-"built": "2026-12-09",
-"fails": {},
+"built": "2026-12-10",
+"fails": {
+"AAPG": 1,
+"AARD": 1,
+"ABBV": 1,
+"ABCL": 1,
+"ABEO": 1
+},
 "held": {},
 "meetings": [
 "AACR-PANC 2026",
@@ -15,6 +21,7 @@
 "AES 2026",
 "AHA 2026",
 "ASBMR 2026",
+"ASCO GI 2027",
 "ASH 2026",
 "ASN 2026",
 "ASTRO 2026",
@@ -23339,11 +23346,11 @@
 },
 "since": "2026-06-05",
 "tried": {
-"AAPG": "2026-12-09",
-"AARD": "2026-12-09",
-"ABBV": "2026-12-09",
-"ABCL": "2026-12-09",
-"ABEO": "2026-12-09",
+"AAPG": "2026-12-10",
+"AARD": "2026-12-10",
+"ABBV": "2026-12-10",
+"ABCL": "2026-12-10",
+"ABEO": "2026-12-10",
 "ABOS": "2026-12-09",
 "ABSI": "2026-12-09",
 "ABVX": "2026-12-09",

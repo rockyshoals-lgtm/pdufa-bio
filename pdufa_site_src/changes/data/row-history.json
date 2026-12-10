@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "6af07532e7494f41fd399d76f2b5a09d466f62aa",
- "last_time_et": "2026-12-09 18:15 ET",
- "versions": 675,
+ "last_commit": "a706eeefce7104224642360b395fcb33559a620a",
+ "last_time_et": "2026-12-09 21:22 ET",
+ "versions": 677,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -42825,6 +42825,18 @@
    "name": "AX-0810 (NTCP-targeting RNA editing oligonucleotide) Phase 1 AX-0810 Cohort 3 data and…",
    "st_was": "Guided",
    "st_now": "Reported"
+  },
+  {
+   "sha": "a706eeefce7104224642360b395fcb33559a620a",
+   "ts": "2026-12-09 21:22 ET",
+   "id": "readout_rzlt_2026-12-16",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "RZLT",
+   "name": "ersodetug Phase 3 upLIFT Topline results of the completed study, incl. primary endpoint…",
+   "st_was": "",
+   "st_now": "Guided"
   }
  ]
 }

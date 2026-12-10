@@ -7095,5 +7095,17 @@
  "vtp-1000": {
   "name": "VTP-1000",
   "synonyms": []
+ },
+ "ersodetug": {
+  "name": "ersodetug",
+  "synonyms": [
+   "Rz-358",
+   "RZ358",
+   "XMetD",
+   "XOMA 247",
+   "XOMA-247",
+   "XOMA 358",
+   "XOMA-358"
+  ]
  }
 }

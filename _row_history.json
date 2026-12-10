@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 675,
-"last_sha": "6af07532e7494f41fd399d76f2b5a09d466f62aa",
-"last_ts": "2026-12-09 18:15 ET",
+"versions": 677,
+"last_sha": "a706eeefce7104224642360b395fcb33559a620a",
+"last_ts": "2026-12-09 21:22 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -42810,6 +42810,18 @@
 "name": "AX-0810 (NTCP-targeting RNA editing oligonucleotide) Phase 1 AX-0810 Cohort 3 data and…",
 "st_was": "Guided",
 "st_now": "Reported"
+},
+{
+"sha": "a706eeefce7104224642360b395fcb33559a620a",
+"ts": "2026-12-09 21:22 ET",
+"id": "readout_rzlt_2026-12-16",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "RZLT",
+"name": "ersodetug Phase 3 upLIFT Topline results of the completed study, incl. primary endpoint…",
+"st_was": "",
+"st_now": "Guided"
 }
 ]
 }

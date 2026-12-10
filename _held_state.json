@@ -1,6 +1,6 @@
 {
  "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 129,
+ "consecutive_held_runs": 130,
  "emailed_at": "2026-11-27T08:26:54Z",
  "leads": [
   {
@@ -50,13 +50,6 @@
    "row_id": "drug:alpha-lactalbumin-breast",
    "key": "alpha-lactalbumin-breast|fda-press:fda-approves-first-new-hormone-therapy-early-stage-breast-ca",
    "text": "/drug/alpha-lactalbumin-breast fda-press:fda-approves-first-new-hormone-therapy-early-stage-breast-ca 'breast' appears with approval language",
-   "first_seen": "2026-12-09T19:05:28Z"
-  },
-  {
-   "source": "drug_pages",
-   "row_id": "drug:abs-201-headline",
-   "key": "abs-201-headline|fda-press:fda-approves-first-drug-treat-neurological-symptoms-type-3-g",
-   "text": "/drug/abs-201-headline fda-press:fda-approves-first-drug-treat-neurological-symptoms-type-3-g 'headline' appears with approval language",
    "first_seen": "2026-12-09T19:05:28Z"
   },
   {

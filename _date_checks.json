@@ -492,7 +492,7 @@
    }
   },
   "readout_atos_2026-12-31-x": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/atossa-therapeutics-reports-third-quarter-2026-financial-results-and-provides-a-corporate-update-302933991.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -2431,7 +2431,7 @@
    "note": "Independent red-team pass re-opened this company release on 2026-11-26 and confirmed the presentation day."
   },
   "readout_lly_2026-12-11": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -2788,7 +2788,7 @@
    }
   },
   "readout_clrb_2026-12-15": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "verdict": "CONFIRMED",
    "source": "https://www.cellectar.com/investors/news-events/press-releases/detail/401",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -4236,7 +4236,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_rigl_2026-12-12": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/rigel-announces-oral-presentation-of-phase-1b-data-for-r289-in-patients-with-lower-risk-mds-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition-302929341.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -4586,7 +4586,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_cty_2026-12-12": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130823/tm2630160d1_ex99-1.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -4985,7 +4985,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_clrb_2026-12-12": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "verdict": "CONFIRMED",
    "source": "https://www.cellectar.com/investors/news-events/press-releases/detail/401",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -5020,7 +5020,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_dtil_2026-12-31": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069115/q32026earningsrelease_final.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -5090,7 +5090,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_moln_2026-12-31": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1745114/000174511426000033/pr_molecularpartnersxq3202.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",
