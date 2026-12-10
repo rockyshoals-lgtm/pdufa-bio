@@ -666,9 +666,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2024/august": {
-"checked": "2026-12-05",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/2024/august/16": {
@@ -702,7 +702,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2024/december": {
-"checked": "2026-12-05",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -750,7 +750,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2024/february": {
-"checked": "2026-12-05",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -780,7 +780,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2024/january": {
-"checked": "2026-12-05",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -840,9 +840,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2024/july": {
-"checked": "2026-12-05",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/2024/july/1": {
@@ -888,7 +888,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2024/june": {
-"checked": "2026-12-05",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -948,7 +948,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2024/march": {
-"checked": "2026-12-05",
+"checked": "2026-12-09",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -1014,9 +1014,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2024/may": {
-"checked": "2026-12-05",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/crl/2024/may/10": {
@@ -1044,9 +1044,9 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2024/november": {
-"checked": "2026-12-05",
+"checked": "2026-12-09",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/crl/2024/november/12": {

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-239b0a98f447a34daf4b@pdufa.bio
-DTSTAMP:20261209T215548Z
+DTSTAMP:20261209T231636Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:PRAX PDUFA: ulixacaltamide
@@ -15,7 +15,7 @@ DESCRIPTION:ulixacaltamide\, Praxis Precision Medicines Inc. (PRAX).\nFDA P
  ives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm\npdufa.bio: 
  https://www.pdufa.bio/pdufa/PRAX-ulixacaltamide\nAll-day\, on the US Easte
  rn date. Facts only\, not investment advice.
-LAST-MODIFIED:20261209T215548Z
+LAST-MODIFIED:20261209T231636Z
 URL:https://www.pdufa.bio/pdufa/PRAX-ulixacaltamide
 TRANSP:TRANSPARENT
 END:VEVENT

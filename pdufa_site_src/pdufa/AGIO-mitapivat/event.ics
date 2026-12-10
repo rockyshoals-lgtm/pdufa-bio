@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-cda015021d485840a958@pdufa.bio
-DTSTAMP:20261209T215548Z
+DTSTAMP:20261209T231636Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:AGIO PDUFA: Mitapivat (PYRUKYND) - (RISE UP)
@@ -17,7 +17,7 @@ DESCRIPTION:Mitapivat (PYRUKYND) - (RISE UP)\, Agios Pharmaceuticals (AGIO)
  at-sickle-cell-disease-snda-company-is-launch-ready-and-in-labeling-discus
  sions-with-fda.html\npdufa.bio: https://www.pdufa.bio/pdufa/AGIO-mitapivat
  \nAll-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261209T215548Z
+LAST-MODIFIED:20261209T231636Z
 URL:https://www.pdufa.bio/pdufa/AGIO-mitapivat
 TRANSP:TRANSPARENT
 END:VEVENT
