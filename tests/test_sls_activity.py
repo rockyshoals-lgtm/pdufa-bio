@@ -26,23 +26,28 @@ MAX_PRICE_AGE = 6    # days; trading days only, so a long weekend plus a holiday
 OK_HOST = re.compile(r"^https://(www\.sec\.gov|ir\.sellaslifesciences\.com|data\.sec\.gov)/")
 
 
-def _page_html():
+DEEP = os.path.join(HERE, "pdufa_site_src", "research", "sls-deep-dive", "index.html")
+HUB_STAT = re.compile(r'<div class="note">Last close[^<]*</div><div class="big">\$[0-9.,]+.*?</div>'
+                      r'<div class="note">.*?</div></div>', re.S)
+DEEP_STAT = re.compile(r'<div class="note">Last close[^<]*</div><div class="big">\$[0-9.,]+</div>'
+                       r'<div class="note">.*?</div></div>', re.S)
+
+
+def _stat(path, rx):
+    """The 'Last close' stat block of a page (label, close and its note), or None."""
     try:
-        return open(PAGE, encoding="utf-8").read()
+        m = rx.search(open(path, encoding="utf-8").read())
     except Exception:
-        return ""
-
-
-def _page_close_date():
-    """The ISO date printed in the /sls 'Last close' stat, or None when the page shows no dated close."""
-    m = re.search(r'<div class="note">Last close[^<]*</div><div class="big">\$[0-9.,]+.*?</div>'
-                  r'<div class="note">[^<]*?(\d{4}-\d{2}-\d{2})', _page_html(), re.S)
-    if not m:
         return None
+    return m.group(0) if m else None
+
+
+def _eastern_today():
     try:
-        return dt.date.fromisoformat(m.group(1))
-    except ValueError:
-        return None
+        from zoneinfo import ZoneInfo
+        return dt.datetime.now(ZoneInfo("America/New_York")).date()   # Rule 1: market dates are Eastern
+    except Exception:
+        return dt.date.today()
 
 
 def main():
@@ -52,7 +57,7 @@ def main():
         sys.exit(1)
     d = json.load(open(LOG, encoding="utf-8"))
     events = d.get("events", [])
-    today = dt.date.today()
+    today = _eastern_today()
 
     print(f"activity log: {len(events)} events, cursor {d.get('cursor')}, "
           f"last run {d.get('last_run')}")
@@ -77,25 +82,26 @@ def main():
         page = 999
     if page > MAX_PRICE_AGE:
         # 2026-12-10: a price vendor outage (FMP's data cap refused every call) failed this check on every
-        # build and blocked every deploy for hours, Rezolute's new row included, over one cosmetic number.
-        # What must never happen is a stale close presented as current. So a stale log price passes only
-        # when the served page labels its close with an ISO date (build_sls_hub.py keeps the previous page
-        # when it has no closes, and marks a close older than the limit as paused), and the page's close
-        # date is no newer than the log could support. Anything else still fails.
-        dated = _page_close_date()
-        if dated is None:
-            ok = False
-            print(f"\nFAIL: price as_of is {page} days old (limit {MAX_PRICE_AGE}) and /sls does not "
-                  f"show a dated close.")
-        else:
-            pg_age = (today - dated).days
-            if pg_age > MAX_PRICE_AGE and "px-stale" not in _page_html():
-                print(f"  WARN: price as_of {px.get('as_of')} is {page} days old (price source down?). "
-                      f"/sls shows its close dated {dated} ({pg_age} days old); the page dates it, so "
-                      f"no reader takes it for today's. It will refresh on the next build that has closes.")
+        # build and blocked every deploy for hours, Rezolute's new row included, over one number. What must
+        # never happen is a stale close presented as current. So a stale log price passes only when each SLS
+        # page's close stat is either fresh by its own date or labeled as paused (px-stale), which the
+        # unconditional "label a stale close as paused" CI step guarantees. Anything else still fails.
+        print(f"  WARN: price as_of {px.get('as_of')} is {page} days old (price source down?)")
+        for name, stat in (("/sls", _stat(PAGE, HUB_STAT)), ("SLS deep dive", _stat(DEEP, DEEP_STAT))):
+            if stat is None:
+                ok = False
+                print(f"\nFAIL: {name} has no 'Last close' stat to check")
+                continue
+            d = re.search(r"\d{4}-\d{2}-\d{2}", stat)
+            age_d = (today - dt.date.fromisoformat(d.group(0))).days if d else None
+            if "px-stale" in stat and "Last close we have" in stat:
+                print(f"  PASS: {name} labels its close as paused" + (f" (dated {d.group(0)})" if d else ""))
+            elif age_d is not None and age_d <= MAX_PRICE_AGE:
+                print(f"  PASS: {name} shows a close dated {d.group(0)} ({age_d} day(s) old)")
             else:
-                print(f"  WARN: price as_of {px.get('as_of')} is {page} days old; /sls shows its close "
-                      f"dated {dated}.")
+                ok = False
+                print(f"\nFAIL: {name} shows an old or undated close as 'Last close' with no paused label. "
+                      f"Fix: python build_sls_hub.py --mark-stale; python build_sls_deepdive.py --mark-stale")
     else:
         print(f"  PASS: price as_of {px.get('as_of')} ({page} day(s) old, ${px.get('close')})")
 

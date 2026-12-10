@@ -37,7 +37,15 @@ DAYS_SINCE = (TODAY - BASE78).days
 PXDATE = ''
 STALE_PRICE_DAYS = 6   # same limit as tests/test_sls_activity.py MAX_PRICE_AGE
 # Price age is measured against the calendar, not TODAY (TODAY is the EDGAR verified-through date).
-PRICE_TODAY = dt.date.today()
+def _eastern_today():
+    try:
+        from zoneinfo import ZoneInfo
+        return dt.datetime.now(ZoneInfo("America/New_York")).date()   # Rule 1: market dates are Eastern
+    except Exception:
+        return dt.date.today()
+
+
+PRICE_TODAY = _eastern_today()
 VERIFIED_TXT = TODAY.strftime("%b ") + str(TODAY.day) + TODAY.strftime(", %Y")
 
 
@@ -156,32 +164,35 @@ _CLOSE_STAT = re.compile(r'(<div class="note">)Last close(</div><div class="big"
 
 def mark_existing_page_stale():
     """When no closes came back, the page already built stays, but a close in it older than the freshness
-    limit gets the same 'paused' label a fresh build would give it. Only the label and one note change;
-    every number stays exactly as it was built."""
+    limit gets the same 'paused' label a fresh build would give it, and the market value line names the
+    close it uses. Only labels and notes change; every number stays exactly as it was built. Idempotent."""
     f = os.path.join(OUTDIR, "index.html")
     try:
         html = open(f, encoding="utf-8").read()
     except Exception:
         return
+    orig = html
     m = _CLOSE_STAT.search(html)
-    if not m or "px-stale" in html:
-        return
-    try:
-        age = (PRICE_TODAY - dt.date.fromisoformat(m.group(3))).days
-    except ValueError:
-        return
-    if age <= STALE_PRICE_DAYS:
-        return
-    d = m.group(3)
-    i = m.end()
-    j = html.find("</div>", i)
-    if j < 0:
-        return
-    html = (html[:m.start()] + m.group(1) + f"Last close we have ({d})" + m.group(2) + html[i:j]
-            + f" &middot; <span class=\"px-stale\">price updates paused; this close is from {d}</span>"
-            + html[j:])
-    open(f, "w", encoding="utf-8").write(html)
-    print(f"  SLS hub: close dated {d} ({age} days old) marked as paused on the kept page")
+    if m and "px-stale" not in html:
+        try:
+            age = (PRICE_TODAY - dt.date.fromisoformat(m.group(3))).days
+        except ValueError:
+            age = 0
+        if age > STALE_PRICE_DAYS:
+            d, i, j = m.group(3), m.end(), html.find("</div>", m.end())
+            if j > 0:
+                html = (html[:m.start()] + m.group(1) + f"Last close we have ({d})" + m.group(2) + html[i:j]
+                        + f" &middot; <span class=\"px-stale\">price updates paused; this close is from {d}</span>"
+                        + html[j:])
+                print(f"  SLS hub: close dated {d} ({age} days old) marked as paused on the kept page")
+    k = re.search(r"Last close we have \((\d{4}-\d{2}-\d{2})\)", html)
+    if k:
+        d = k.group(1)
+        html = re.sub(r'(<div class="note">Market value at last close</div><div class="big">[^<]*</div>'
+                      r'<div class="note">[^<]*?&times; \$[0-9.,]+)(</div>)',
+                      lambda x: x.group(1) + f" close of {d}" + x.group(2), html, count=1)
+    if html != orig:
+        open(f, "w", encoding="utf-8").write(html)
 
 
 def main():
@@ -231,6 +242,7 @@ def main():
     px_label = f"Last close we have ({lastd})" if stale else "Last close"
     px_note = (f" &middot; <span class=\"px-stale\">price updates paused; this close is from {lastd}</span>"
                if stale else "")
+    mv_date = f" close of {lastd}" if stale else ""
     chg = px.get("change_pct")
     px_chg = (f" <span style=\"font-size:15px;color:{'#46d17f' if chg >= 0 else '#ff8f6b'}\">"
               f"{chg:+.1f}%</span>") if chg is not None else ""
@@ -343,7 +355,7 @@ forecasts, price targets, or recommendations anywhere on this page.</p>
   <div class="stat"><div class="note">{px_label}</div><div class="big">${last:.2f}{px_chg}</div><div class="note">52w closes ${lo52:.2f} to ${hi52:.2f} &middot; {lastd}{px_vol}{px_note}</div></div>
 </div>
 <div class="grid4">
-  <div class="stat"><div class="note">Market value at last close</div><div class="big">${mcap/1e9:.2f}B</div><div class="note">{SHARES_OUT:,} shares (10-Q cover, {SHARES_ASOF}) &times; ${last:.2f}</div></div>
+  <div class="stat"><div class="note">Market value at last close</div><div class="big">${mcap/1e9:.2f}B</div><div class="note">{SHARES_OUT:,} shares (10-Q cover, {SHARES_ASOF}) &times; ${last:.2f}{mv_date}</div></div>
   <div class="stat"><div class="note">Q2 2026 net loss</div><div class="big">$9.6M</div><div class="note">vs $6.6M in Q2 2025 &middot; R&amp;D $6.3M (BLA prep)</div></div>
   <div class="stat"><div class="note">Next dated catalyst</div><div class="big" style="font-size:20px">SLS009 Ph2 topline</div><div class="note">Q4 2026 guidance (28 enrolled, Aug 11 8-K)</div></div>
   <div class="stat"><div class="note">Arbitration vs 3D Medicines</div><div class="big" style="font-size:20px;color:#ff8f6b">Claims dismissed</div><div class="note">Jul 24, 2026 &middot; ~$1.0M costs to SELLAS &middot; licence continues</div></div>
@@ -578,4 +590,10 @@ Verify every figure against primary FDA, SEC and company filings before acting. 
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--mark-stale" in sys.argv:
+        # Runs in CI with no condition and no network: whatever produced the page, a close older than
+        # the limit never reaches the site labeled as the current one.
+        mark_existing_page_stale()
+    else:
+        main()
