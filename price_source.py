@@ -56,18 +56,38 @@ def _env():
 _env()
 
 
+# 2026-12-10: when FMP's plan data cap is reached it answers every call with 429. Each call then spent ~15s in
+# backoff, which stretched one build step (build_readout_results.py) to 46 minutes and the build to two hours
+# while the fix for the blocked deploys waited in the queue. After FMP_TRIP calls in a row that each used every
+# retry on a 429, this process stops calling FMP: callers get None (no data), exactly what they got after the
+# retries, only without the wait. A per-minute 429 clears inside the backoff, so it never trips this.
+FMP_TRIP = 3
+_fmp_down = {"streak": 0, "tripped": False}
+
+
 def _get(url, headers=None, tries=4, timeout=30):
     h = dict(UA); h.update(headers or {})
+    is_fmp = "financialmodelingprep" in url
+    if is_fmp and _fmp_down["tripped"]:
+        return None
     for i in range(tries):
         STATS["calls"] += 1
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout) as r:
                 raw = r.read()
-            if "financialmodelingprep" in url:
+            if is_fmp:
                 fmp_meter.add(len(raw))
+                _fmp_down["streak"] = 0
             return json.loads(raw.decode("utf-8", "replace"))
         except urllib.error.HTTPError as e:
             if e.code == 429 or e.code >= 500:
+                if is_fmp and e.code == 429 and i == tries - 1:
+                    _fmp_down["streak"] += 1
+                    if _fmp_down["streak"] >= FMP_TRIP and not _fmp_down["tripped"]:
+                        _fmp_down["tripped"] = True
+                        print(f"price_source: FMP answered 429 to {FMP_TRIP} calls in a row after every retry "
+                              f"(plan cap?); no more FMP calls in this process")
+                    return None
                 time.sleep(min(20, 2 ** i)); continue
             return None
         except Exception:  # noqa: BLE001

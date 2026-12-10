@@ -51,3 +51,38 @@ def test_earnings_recent_lookback_only_for_same_day_reread():
     assert "RECENT_DAYS = 3" in src
     assert 'days = a.days if (ent.get("read") != today.isoformat() or a.days < RECENT_DAYS) else RECENT_DAYS' in src
     assert "frm = FROM if full else (today - dt.timedelta(days=days)).isoformat()" in src
+
+
+def test_fmp_breaker_trips_after_repeated_429(monkeypatch):
+    """A capped FMP (429 on every retry) stops being called after FMP_TRIP calls; a success resets it."""
+    import urllib.error
+    import price_source as ps
+    monkeypatch.setattr(ps.time, "sleep", lambda s: None)
+    monkeypatch.setattr(ps, "_fmp_down", {"streak": 0, "tripped": False})
+    hits = {"n": 0}
+
+    def boom(req, timeout=30):
+        hits["n"] += 1
+        raise urllib.error.HTTPError(req.full_url, 429, "Too Many Requests", {}, None)
+    monkeypatch.setattr(ps.urllib.request, "urlopen", boom)
+    url = "https://financialmodelingprep.com/stable/quote?symbol=X&apikey=k"
+    for _ in range(ps.FMP_TRIP):
+        assert ps._get(url) is None
+    assert ps._fmp_down["tripped"] is True
+    before = hits["n"]
+    assert ps._get(url) is None and hits["n"] == before          # no further network calls
+    # a 429 that clears on retry never trips it
+    monkeypatch.setattr(ps, "_fmp_down", {"streak": 0, "tripped": False})
+    seq = iter([429, None])
+
+    class R:
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def read(self): return b"[]"
+
+    def flaky(req, timeout=30):
+        if next(seq) == 429:
+            raise urllib.error.HTTPError(req.full_url, 429, "x", {}, None)
+        return R()
+    monkeypatch.setattr(ps.urllib.request, "urlopen", flaky)
+    assert ps._get(url) == [] and ps._fmp_down == {"streak": 0, "tripped": False}
