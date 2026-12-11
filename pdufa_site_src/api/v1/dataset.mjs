@@ -50659,5 +50659,122 @@ export default [
    "runup_summary": null,
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
+ },
+ {
+  "id": "readout_lly_2026-12-13",
+  "t": "LLY",
+  "company": "ELI LILLY & Co",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "Jaypirca (pirtobrutinib) Phase 3 BRUIN CLL-313 Final overall survival results (ASH 2026…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html",
+  "ua": "2026-12-11T13:09:01Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Untreated chronic lymphocytic leukemia/small lymphocytic lymphoma",
+   "market_cap_usd": null,
+   "program": "Jaypirca (pirtobrutinib)",
+   "trial": "BRUIN CLL-313 (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Sunday, Dec. 13, 6-8 p.m. CST (ASH poster #3874)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-02",
+   "guidance_text": "Final overall survival results of BRUIN CLL-313: Pirtobrutinib versus bendamustine–rituximab in untreated patients with chronic lymphocytic leukemia/small lymphocytic lymphoma",
+   "source_url": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Final overall survival results (ASH 2026 poster #3874)",
+   "date_quote": "Sunday, Dec. 13 | 6-8 p.m.",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. WebFetch of the PRNewswire release (dateline INDIANAPOLIS, Dec. 2, 2026): Poster #3874, Session 642 Poster II, cell 'Sunday, Dec. 13<br>6-8 p.m.' under header 'Session Date/Time (CST)'; title matched word for word (dashes ignored). No other session time zone and no date change in the release (ET…",
+   "nct_stated": "NCT05023980",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-02)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_lly_2026-12-13-jaypirca",
+  "t": "LLY",
+  "company": "ELI LILLY & Co",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "Jaypirca (pirtobrutinib) Phase 3 BRUIN CLL-322 Efficacy and safety in patients with one…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html",
+  "ua": "2026-12-11T13:09:01Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Previously treated chronic lymphocytic leukemia/small lymphocytic lymphoma",
+   "market_cap_usd": null,
+   "program": "Jaypirca (pirtobrutinib)",
+   "trial": "BRUIN CLL-322 (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Sunday, Dec. 13, 6-8 p.m. CST (ASH poster #3873)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-02",
+   "guidance_text": "BRUIN CLL‑322: pirtobrutinib plus venetoclax–rituximab versus venetoclax–rituximab in CLL/SLL: Efficacy and safety outcomes in patients with one prior line of therapy",
+   "source_url": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Efficacy and safety in patients with one prior line of therapy (ASH 2026 poster #3873)",
+   "date_quote": "Sunday, Dec. 13 | 6-8 p.m.",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. The release confirms everything else: Poster #3873, Session 642, 'Sunday, Dec. 13<br>6-8 p.m.', header 'Session Date/Time (CST)', dated Dec. 2, 2026, title matched word for word, and CT.gov NCT04965493 is BRUIN CLL-322 (PVR vs VR, previously treated CLL/SLL, Phase 3). FIX notes: the release uses…",
+   "nct_stated": "NCT04965493",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-02)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_lly_2026-12-12",
+  "t": "LLY",
+  "company": "ELI LILLY & Co",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "LY5830966 (formerly AJ1-11095) Phase 1 dose escalation and expansion Updated Phase 1…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html",
+  "ua": "2026-12-11T13:09:01Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Myelofibrosis after a type I JAK2 inhibitor",
+   "market_cap_usd": null,
+   "program": "LY5830966 (formerly AJ1-11095)",
+   "trial": "Phase 1 dose escalation and expansion",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Saturday, Dec. 12, 2:00-2:15 p.m. CST (ASH oral #241)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-02",
+   "guidance_text": "Updated results from the dose escalation and expansion parts of a phase 1 study of the type II JAK2 inhibitor, LY5830966 (AJ1-11095), in patients with myelofibrosis who have been failed by a type I JAK2 inhibitor",
+   "source_url": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated Phase 1 results (ASH 2026 oral #241)",
+   "date_quote": "Saturday, Dec. 12 | 2:00-2:15 p.m.",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. WebFetch of the release: Oral #241, Session 634, cell 'Saturday, Dec. 12<br>2:00-2:15 p.m.' under header 'Session Date/Time (CST)', dated Dec. 2, 2026; title matched word for word. The release does contain 'Lilly will share updated results from the Phase 1 study of LY5830966 (formerly AJ1-11095)'.…",
+   "nct_stated": "NCT06343805",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-02)"
+    }
+   ]
+  }
  }
 ];

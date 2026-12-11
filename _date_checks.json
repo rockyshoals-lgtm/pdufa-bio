@@ -7615,6 +7615,27 @@
    "source": "https://www.globenewswire.com/news-release/2026/12/10/3419029/0/en/theriva-biologics-inc-provides-operational-update.html",
    "by": "red_team_at_apply",
    "note": "red team CONFIRMED before apply"
+  },
+  "readout_lly_2026-12-13": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_lly_2026-12-13-jaypirca": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_lly_2026-12-12": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
   }
  }
 }
