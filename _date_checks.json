@@ -7727,6 +7727,48 @@
    "source": "https://autolus.gcs-web.com/news-releases/news-release-details/autolus-therapeutics-present-clinical-data-updates-american-3",
    "by": "red_team_at_apply",
    "note": "red team CONFIRMED before apply"
+  },
+  "readout_jnj_2026-12-12-teclistama": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_jnj_2026-12-12-daratumuma": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_jnj_2026-12-13-daratumuma": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
+  },
+  "readout_jnj_2026-12-13-nipocalima": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_gild_2026-12-13-gamgertami": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_jnj_2026-12-12-daratumuma-2": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
   }
  }
 }

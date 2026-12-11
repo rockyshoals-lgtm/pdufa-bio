@@ -51483,5 +51483,234 @@ export default [
     }
    ]
   }
+ },
+ {
+  "id": "readout_jnj_2026-12-12-teclistama",
+  "t": "JNJ",
+  "company": "Johnson & Johnson",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "teclistamab + talquetamab Phase 3 MonumenTAL-6 Primary analysis (ASH 2026 oral #0426)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+  "ua": "2026-12-11T15:46:10Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory multiple myeloma (1–4 prior lines)",
+   "market_cap_usd": null,
+   "program": "teclistamab + talquetamab",
+   "trial": "MonumenTAL-6 (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Dec. 12, 2026 | 5:15 – 5:30 PM (CST)",
+   "guided_form": "company abstract chart",
+   "guided_filed": "2026-11-10",
+   "guidance_text": "Primary Analysis of the phase 3 randomized MonumenTAL-6 study of teclistamab (Tec) plus talquetamab (Tal) or Tal plus pomalidomide (Pom) vs investigator's choice of elotuzumab, Pom and dexamethasone (EPd) or Pom, bortezomib, and dexamethasone (PVd) in patients (pts) with relapsed/refractory multiple myeloma (RRMM) and 1–4 prior lines of therapy (LOT)",
+   "source_url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+   "source": "company guidance (company release)",
+   "readout_described": "Primary analysis (ASH 2026 oral #0426)",
+   "date_quote": "Dec. 12, 2026",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent check: full title verbatim, Dec 12 5:15 PM CST.",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-11 from the company's own statement (company abstract chart 2026-11-10)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_jnj_2026-12-12-daratumuma",
+  "t": "JNJ",
+  "company": "Johnson & Johnson",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "daratumumab + VRd Phase 3 PERSEUS MRD-guided maintenance discontinuation (ASH oral #0111)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+  "ua": "2026-12-11T15:46:10Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Newly diagnosed transplant-eligible multiple myeloma",
+   "market_cap_usd": null,
+   "program": "daratumumab + VRd (D-VRd)",
+   "trial": "PERSEUS (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Dec. 12, 2026 | 10:00 – 10:15 AM (CST)",
+   "guided_form": "company abstract chart",
+   "guided_filed": "2026-11-10",
+   "guidance_text": "Minimal residual disease (MRD) negativity and MRD-guided daratumumab maintenance discontinuation with daratumumab, bortezomib, lenalidomide, and dexamethasone versus bortezomib, lenalidomide, and dexamethasone in transplant-eligible newly diagnosed multiple myeloma (TE-NDMM): Longterm analysis of the phase 3 PERSEUS study",
+   "source_url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+   "source": "company guidance (company release)",
+   "readout_described": "MRD negativity and MRD-guided maintenance discontinuation (ASH 2026 oral #0111)",
+   "date_quote": "Dec. 12, 2026",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent check: full title verbatim, Dec 12 10:00 AM CST.",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-11 from the company's own statement (company abstract chart 2026-11-10)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_jnj_2026-12-13-daratumuma",
+  "t": "JNJ",
+  "company": "Johnson & Johnson",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "daratumumab SC + lenalidomide AURIGA Final efficacy and safety (ASH 2026 poster #4028)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+  "ua": "2026-12-11T15:46:10Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Newly diagnosed multiple myeloma (post-transplant maintenance)",
+   "market_cap_usd": null,
+   "program": "daratumumab SC + lenalidomide",
+   "trial": "AURIGA",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Dec. 13, 2026 | 6:00 – 8:00 PM (CST)",
+   "guided_form": "company abstract chart",
+   "guided_filed": "2026-11-10",
+   "guidance_text": "Final efficacy and safety outcomes of subcutaneous daratumumab plus lenalidomide versus lenalidomide alone as maintenance therapy in newly diagnosed multiple myeloma (NDMM) after transplant: AURIGA study",
+   "source_url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+   "source": "company guidance (company release)",
+   "readout_described": "Final efficacy and safety (ASH 2026 poster #4028)",
+   "date_quote": "Dec. 13, 2026",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Title gives NDMM post-transplant maintenance; phase not stated in source.",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-11 from the company's own statement (company abstract chart 2026-11-10)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_jnj_2026-12-13-nipocalima",
+  "t": "JNJ",
+  "company": "Johnson & Johnson",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "nipocalimab Phase 2/3 ENERGY Open-label period results (ASH 2026 poster #2866)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+  "ua": "2026-12-11T15:46:10Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Warm autoimmune hemolytic anemia",
+   "market_cap_usd": null,
+   "program": "nipocalimab",
+   "trial": "ENERGY (Phase 2/3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Dec. 13, 2026 | 6:00 – 8:00 PM (CST)",
+   "guided_form": "company abstract chart",
+   "guided_filed": "2026-11-10",
+   "guidance_text": "Nipocalimab for warm autoimmune hemolytic anemia: Results from the open-label period of Phase 2/3 randomized, double-blind ENERGY study",
+   "source_url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+   "source": "company guidance (company release)",
+   "readout_described": "Open-label period results (ASH 2026 poster #2866)",
+   "date_quote": "Dec. 13, 2026",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent check: title verbatim, Dec 13 6:00 PM CST.",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-11 from the company's own statement (company abstract chart 2026-11-10)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_gild_2026-12-13-gamgertami",
+  "t": "GILD",
+  "company": "Gilead Sciences, Inc.",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "gamgertamig (CM336/OM336) Phase 1b initial clinical experience (ASH 2026 poster #3008)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+  "ua": "2026-12-11T15:46:10Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory autoimmune cytopenias",
+   "market_cap_usd": null,
+   "program": "gamgertamig (CM336/OM336)",
+   "trial": "Two Phase 1b studies",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Sunday, December 13 | 6:00 – 8:00 PM (CT)",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Initial global clinical experience with gamgertamig (CM336/OM336), a BCMAxCD3 T‑cell engager, in relapsed/refractory autoimmune cytopenias (AICs) in two parallel ongoing studies (NCT07083960, NCT07175493)",
+   "source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
+   "source": "company guidance (company release)",
+   "readout_described": "Initial clinical experience (ASH 2026 poster #3008)",
+   "date_quote": "Sunday, December 13",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent check: title verbatim, Sunday Dec 13 6-8 PM CT, poster.",
+   "nct_stated": "NCT07083960",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_jnj_2026-12-12-daratumuma-2",
+  "t": "JNJ",
+  "company": "Johnson & Johnson",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "daratumumab Phase 3 AQUILA Final analyses of survival outcomes (ASH 2026 oral #0112)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+  "ua": "2026-12-11T15:46:39Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "High-risk smoldering multiple myeloma",
+   "market_cap_usd": null,
+   "program": "daratumumab",
+   "trial": "AQUILA (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Dec. 12, 2026 | 10:15 – 10:30 AM (CST)",
+   "guided_form": "company abstract chart",
+   "guided_filed": "2026-11-10",
+   "guidance_text": "Daratumumab monotherapy improves overall survival in patients with high-risk smoldering multiple myeloma: Final analyses of survival outcomes from the phase 3 AQUILA study",
+   "source_url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+   "source": "company guidance (company release)",
+   "readout_described": "Final analyses of survival outcomes (ASH 2026 oral #0112)",
+   "date_quote": "Dec. 12, 2026",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Title says final analyses of survival outcomes.",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-11 from the company's own statement (company abstract chart 2026-11-10)"
+    }
+   ]
+  }
  }
 ];
