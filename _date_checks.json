@@ -7517,6 +7517,104 @@
    "source": "https://www.globenewswire.com/news-release/2026/12/09/3418132/0/en/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism.html",
    "by": "red_team_at_apply",
    "note": "red team CONFIRMED before apply"
+  },
+  "readout_veru_2027-03-31": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417757/11676/en/veru-reports-fiscal-year-2026-financial-results-and-clinical-program-progress.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_veru_2027-12-31": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417757/11676/en/veru-reports-fiscal-year-2026-financial-results-and-clinical-program-progress.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_hrow_2027-06-30": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/07/3416185/0/en/harrow-announces-completion-of-enrollment-in-clinical-study-of-triesence-in-cataract-surgery.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_vrca_2027-03-31": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/03/3414678/0/en/verrica-pharmaceuticals-announces-completion-of-enrollment-in-cove-3-the-second-of-two-pivotal-phase-3-trials-of-ycanth-for-the-treatment-of-common-warts.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_vrca_2027-12-31": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/03/3414678/0/en/verrica-pharmaceuticals-announces-completion-of-enrollment-in-cove-3-the-second-of-two-pivotal-phase-3-trials-of-ycanth-for-the-treatment-of-common-warts.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_nmra_2027-03-31": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://globenewswire.com/news-release/2026/12/10/3419049/0/en/neumora-therapeutics-announces-30-million-private-placement-financing-and-prioritization-of-nmra-215.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_bbtx_2027-06-30": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418120/0/en/bambusa-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates.html",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
+  },
+  "readout_bbtx_2027-06-30-bbt001": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418120/0/en/bambusa-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates.html",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
+  },
+  "readout_bbtx_2027-06-30-bbt002": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418120/0/en/bambusa-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates.html",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
+  },
+  "readout_bbtx_2027-06-30-bbt002-2": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418120/0/en/bambusa-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates.html",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
+  },
+  "readout_algs_2027-06-30": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418712/0/en/aligos-therapeutics-announces-strategic-prioritization-of-its-clinical-hbv-portfolio-including-pevifoscorvir-sodium-and-alg-170675.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_crvo_2027-06-30": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418718/0/en/cervomed-announces-2027-strategic-priorities-and-anticipated-milestones.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_crvo_2027-12-31": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418718/0/en/cervomed-announces-2027-strategic-priorities-and-anticipated-milestones.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_tovx_2027-09-30": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/10/3419029/0/en/theriva-biologics-inc-provides-operational-update.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
   }
  }
 }

@@ -1563,6 +1563,17 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1401667/000143774926039301/ex_1056381.htm",
    "guided_window": "2026-12-08..2026-12-11",
    "note": "readout mine 2026-12-10, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_celc_2026-12-10",
+   "t": "CELC",
+   "drug": "gedatolisib",
+   "reported_date": "2026-12-10",
+   "outcome": "reported",
+   "summary": "Celcuity Inc. reported this readout on 2026-12-10: “Celcuity Presents Additional Safety Analysis from the Phase 3 VIKTORIA-1 Study at the 2026 San Antonio Breast Cancer Symposium” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/10/3419698/0/en/celcuity-presents-additional-safety-analysis-from-the-phase-3-viktoria-1-study-at-the-2026-san-antonio-breast-cancer-symposium.html",
+   "guided_window": "2026-12-10",
+   "note": "readout mine 2026-12-11, red-teamed against the company's release"
   }
  ]
 }

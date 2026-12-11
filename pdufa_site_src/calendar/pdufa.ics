@@ -1306,6 +1306,25 @@ URL:https://www.pdufa.bio/pdufa/ARQT-zoryve
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-597b40b4c13f4a80714d@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:SGIOY PDUFA: Fetroja (cefiderocol) - pediatric HABP/VABP and compli
+ cated UTI (sNDA)
+DESCRIPTION:Fetroja (cefiderocol) - pediatric HABP/VABP and complicated UTI
+  (sNDA)\, Shionogi & Co.\, Ltd. (SGIOY).\nFDA PDUFA goal date: February 23
+ \, 2027.\nStatus: Upcoming.\nApplication: sNDA. Filed for: Pediatric hospi
+ tal-acquired and ventilator-associated bacterial pneumonia (HABP/VABP) and
+  cUTI.\nSource for the date: https://www.shionogi.com/global/en/news/2026/
+ 07/20260717.html\npdufa.bio: https://www.pdufa.bio/pdufa/SGIOY-fetroja-ped
+ iatric\nAll-day\, on the US Eastern date. Facts only\, not investment advi
+ ce.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/SGIOY-fetroja-pediatric
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-0dad3f836a0ad589e452@pdufa.bio
 DTSTAMP:20261210T105744Z
 DTSTART;VALUE=DATE:20270227
@@ -1394,6 +1413,26 @@ DESCRIPTION:QTORIN rapamycin - microcystic lymphatic malformations (SELVA)\
  acts only\, not investment advice.
 LAST-MODIFIED:20261210T105744Z
 URL:https://www.pdufa.bio/pdufa/PVLA-qtorin-rapamycin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-04d3f8e9584c178e9304@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:SRPT PDUFA: AMONDYS 45 and VYONDYS 53 - Duchenne muscular dystrophy
+ \, traditional approval (sNDAs)
+DESCRIPTION:AMONDYS 45 and VYONDYS 53 - Duchenne muscular dystrophy\, tradi
+ tional approval (sNDAs)\, Sarepta Therapeutics\, Inc. (SRPT).\nFDA PDUFA g
+ oal date: February 28\, 2027.\nStatus: Upcoming.\nApplication: sNDA. Filed
+  for: Duchenne muscular dystrophy: conversion of accelerated approvals to 
+ traditional approvals.\nSource for the date: https://www.businesswire.com/
+ news/home/20260630779541/en/Sarepta-Announces-FDA-Acceptance-of-sNDAs-for-
+ AMONDYS-45-and-VYONDYS-53\npdufa.bio: https://www.pdufa.bio/pdufa/SRPT-amo
+ ndys-vyondys-traditional\nAll-day\, on the US Eastern date. Facts only\, n
+ ot investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/SRPT-amondys-vyondys-traditional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1503,6 +1542,46 @@ URL:https://www.pdufa.bio/pdufa/MRK-enflonsia
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-487d3a4f6c660ac40b83@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:AQST PDUFA: LIBERVANT (diazepam) buccal film - final approval\, age
+ s 12 and older
+DESCRIPTION:LIBERVANT (diazepam) buccal film - final approval\, ages 12 and
+  older\, Aquestive Therapeutics\, Inc. (AQST).\nFDA PDUFA goal date: March
+  23\, 2027.\nStatus: Upcoming.\nApplication: NDA. Filed for: Final approva
+ l for patients twelve years of age and older.\nSource for the date: https:
+ //www.globenewswire.com/news-release/2026/11/03/3394752/0/en/aquestive-the
+ rapeutics-reports-third-quarter-2026-financial-results-and-provides-busine
+ ss-update.html\npdufa.bio: https://www.pdufa.bio/pdufa/AQST-libervant\nAll
+ -day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/AQST-libervant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-567634ede6f3554b59da@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:GILD PDUFA: Biktarvy - HIV-1 in infants and children from 4 weeks (
+ sNDA + tablet-for-oral-suspension NDA\, priority review)
+DESCRIPTION:Biktarvy - HIV-1 in infants and children from 4 weeks (sNDA + t
+ ablet-for-oral-suspension NDA\, priority review)\, Gilead Sciences\, Inc. 
+ (GILD).\nFDA PDUFA goal date: March 25\, 2027.\nStatus: Upcoming.\nApplica
+ tion: sNDA. Filed for: HIV-1 in infants and children as young as 4 weeks o
+ f age who weigh at least 3 kg.\nSource for the date: https://www.gilead.co
+ m/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktar
+ vy-applications-for-infants-and-children-living-with-hiv-including-a-new-t
+ ablet-for-oral-suspension-formulation\npdufa.bio: https://www.pdufa.bio/pd
+ ufa/GILD-biktarvy-pediatric\nAll-day\, on the US Eastern date. Facts only\
+ , not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/GILD-biktarvy-pediatric
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-3afafd59d8649332bed9@pdufa.bio
 DTSTAMP:20261210T105744Z
 DTSTART;VALUE=DATE:20270325
@@ -1538,6 +1617,25 @@ URL:https://www.pdufa.bio/pdufa/ETON-libervant
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-f2e93439eb58dbba1ef2@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:ATRA PDUFA: Tabelecleucel (tab-cel) - EBV+ post-transplant lymphopr
+ oliferative disease (BLA resubmission)
+DESCRIPTION:Tabelecleucel (tab-cel) - EBV+ post-transplant lymphoproliferat
+ ive disease (BLA resubmission)\, Atara Biotherapeutics\, Inc. (ATRA).\nFDA
+  PDUFA goal date: March 31\, 2027.\nStatus: Upcoming.\nApplication: BLA. F
+ iled for: Epstein-Barr virus positive post-transplant lymphoproliferative 
+ disease (EBV+ PTLD)\, ages 2 and older.\nSource for the date: https://www.
+ sec.gov/Archives/edgar/data/0001604464/000110465926125171/tmb-ex99d1.htm\n
+ pdufa.bio: https://www.pdufa.bio/pdufa/ATRA-tabelecleucel\nAll-day\, on th
+ e US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/ATRA-tabelecleucel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-ffb508e71f0485500a0c@pdufa.bio
 DTSTAMP:20261210T105744Z
 DTSTART;VALUE=DATE:20270401
@@ -1553,6 +1651,25 @@ DESCRIPTION:Pitolisant GR (gastro-resistant formulation) - NDA\, Harmony Bi
  \, not investment advice.
 LAST-MODIFIED:20261210T105744Z
 URL:https://www.pdufa.bio/pdufa/HRMY-pitolisant-gr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-449118cfad971f35b32b@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:OTSKY PDUFA: VOYXACT (sibeprenlimab-szsi) - IgA nephropathy\, tradi
+ tional approval (sBLA\, priority review)
+DESCRIPTION:VOYXACT (sibeprenlimab-szsi) - IgA nephropathy\, traditional ap
+ proval (sBLA\, priority review)\, Otsuka Pharmaceutical (OTSKY).\nFDA PDUF
+ A goal date: April 6\, 2027.\nStatus: Upcoming.\nApplication: sBLA. Filed 
+ for: Primary immunoglobulin A nephropathy (IgAN) at risk for disease progr
+ ession\, traditional approval.\nSource for the date: https://otsuka-us.com
+ /voyxact-sBLA-filing-acceptance-update\npdufa.bio: https://www.pdufa.bio/p
+ dufa/OTSKY-voyxact\nAll-day\, on the US Eastern date. Facts only\, not inv
+ estment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/OTSKY-voyxact
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1627,6 +1744,22 @@ URL:https://www.pdufa.bio/pdufa/PHVS-deucrictibant-ir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-df3574e3a5b9254ec3ef@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:ORGO PDUFA: ReNu - knee osteoarthritis pain (BLA)
+DESCRIPTION:ReNu - knee osteoarthritis pain (BLA)\, Organogenesis Holdings 
+ Inc. (ORGO).\nFDA PDUFA goal date: April 24\, 2027.\nStatus: Upcoming.\nAp
+ plication: BLA. Filed for: Pain in symptomatic knee osteoarthritis (OA).\n
+ Source for the date: https://investors.organogenesis.com/node/11356/pdf\np
+ dufa.bio: https://www.pdufa.bio/pdufa/ORGO-renu\nAll-day\, on the US Easte
+ rn date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/ORGO-renu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-c459e829f83958d7661e@pdufa.bio
 DTSTAMP:20261210T105744Z
 DTSTART;VALUE=DATE:20270428
@@ -1640,6 +1773,25 @@ DESCRIPTION:Varegacestat - desmoid tumors (RINGSIDE)\, Immunome\, Inc. (IMN
  he US Eastern date. Facts only\, not investment advice.
 LAST-MODIFIED:20261210T105744Z
 URL:https://www.pdufa.bio/pdufa/IMNM-varegacestat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-78693380a221f0e21dff@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:NICXF PDUFA: NCX 470 (bimatoprost grenod) - open-angle glaucoma or 
+ ocular hypertension (NDA)
+DESCRIPTION:NCX 470 (bimatoprost grenod) - open-angle glaucoma or ocular hy
+ pertension (NDA)\, Nicox S.A. (NICXF).\nFDA PDUFA goal date: April 30\, 20
+ 27.\nStatus: Upcoming.\nApplication: NDA. Filed for: Lowering intraocular 
+ pressure in open-angle glaucoma or ocular hypertension.\nSource for the da
+ te: https://www.globenewswire.com/news-release/2026/08/27/3351772/0/en/nic
+ ox-announces-april-2027-pdufa-date-for-ncx-470-in-glaucoma.html\npdufa.bio
+ : https://www.pdufa.bio/pdufa/NICXF-ncx-470\nAll-day\, on the US Eastern d
+ ate. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/NICXF-ncx-470
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1762,6 +1914,26 @@ URL:https://www.pdufa.bio/pdufa/BMRN-voxzogo-hypochondroplasia
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-ce9ceae00297e19f5882@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:IDYA PDUFA: Darovasertib + crizotinib - metastatic uveal melanoma (
+ NDA\, priority review)
+DESCRIPTION:Darovasertib + crizotinib - metastatic uveal melanoma (NDA\, pr
+ iority review)\, IDEAYA Biosciences\, Inc. (IDYA).\nFDA PDUFA goal date: M
+ ay 30\, 2027.\nStatus: Upcoming.\nApplication: NDA. Filed for: Metastatic 
+ uveal melanoma\, with crizotinib.\nSource for the date: https://www.prnews
+ wire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-
+ drug-application-for-darovasertib-in-combination-with-crizotinib-for-patie
+ nts-with-metastatic-uveal-melanoma-302952133.html\npdufa.bio: https://www.
+ pdufa.bio/pdufa/IDYA-darovasertib\nAll-day\, on the US Eastern date. Facts
+  only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/IDYA-darovasertib
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-a9c58e8ec2fdaa99ae51@pdufa.bio
 DTSTAMP:20261210T105744Z
 DTSTART;VALUE=DATE:20270614
@@ -1794,6 +1966,43 @@ DESCRIPTION:Sacituzumab tirumotecan (sac-TMT) - endometrial cancer (TroFuse
  on the US Eastern date. Facts only\, not investment advice.
 LAST-MODIFIED:20261210T105744Z
 URL:https://www.pdufa.bio/pdufa/MRK-sac-tmt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-788872d0a731cfecda62@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:UTHR PDUFA: Ralinepag - pulmonary arterial hypertension (NDA)
+DESCRIPTION:Ralinepag - pulmonary arterial hypertension (NDA)\, United Ther
+ apeutics Corporation (UTHR).\nFDA PDUFA goal date: June 24\, 2027.\nStatus
+ : Upcoming.\nApplication: NDA. Filed for: Pulmonary arterial hypertension 
+ (PAH).\nSource for the date: https://ir.unither.com/~/media/Files/U/United
+ -Therapeutics-IR/documents/press-releases/2026/ral-nda-acceptance-press-re
+ lease.pdf\npdufa.bio: https://www.pdufa.bio/pdufa/UTHR-ralinepag\nAll-day\
+ , on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/UTHR-ralinepag
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-54f800c831de31cdb857@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:CELC PDUFA: REVTORPYK (gedatolisib) - HR+/HER2- PIK3CA-mutant advan
+ ced breast cancer (sNDA)
+DESCRIPTION:REVTORPYK (gedatolisib) - HR+/HER2- PIK3CA-mutant advanced brea
+ st cancer (sNDA)\, Celcuity Inc. (CELC).\nFDA PDUFA goal date: June 25\, 2
+ 027.\nStatus: Upcoming.\nApplication: sNDA. Filed for: HR+/HER2- advanced 
+ breast cancer with a PIK3CA mutation\, after endocrine therapy.\nSource fo
+ r the date: https://www.globenewswire.com/news-release/2026/11/09/3398409/
+ 0/en/celcuity-announces-fda-acceptance-of-snda-for-revtorpyk-gedatolisib-f
+ or-hr-her2-pik3ca-mutant-locally-advanced-or-metastatic-breast-cancer.html
+ \npdufa.bio: https://www.pdufa.bio/pdufa/CELC-revtorpyk-pik3ca\nAll-day\, 
+ on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/CELC-revtorpyk-pik3ca
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1830,6 +2039,119 @@ DESCRIPTION:Bezuclastinib - advanced systemic mastocytosis (AdvSM)\, Cogent
  investment advice.
 LAST-MODIFIED:20261210T105744Z
 URL:https://www.pdufa.bio/pdufa/COGT-bezuclastinib-advsm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-9562e92483cb0e538c2a@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:TGTX PDUFA: BRIUMVI (ublituximab-xiiy) - single-dose initiation\, r
+ elapsing MS (sBLA)
+DESCRIPTION:BRIUMVI (ublituximab-xiiy) - single-dose initiation\, relapsing
+  MS (sBLA)\, TG Therapeutics\, Inc. (TGTX).\nFDA PDUFA goal date: July 10\
+ , 2027.\nStatus: Upcoming.\nApplication: sBLA. Filed for: Relapsing forms 
+ of multiple sclerosis (RMS)\, single-dose initiation.\nSource for the date
+ : https://ir.tgtherapeutics.com/news-releases/news-release-details/tg-ther
+ apeutics-announces-fda-acceptance-supplemental-biologics\npdufa.bio: https
+ ://www.pdufa.bio/pdufa/TGTX-briumvi-single-dose\nAll-day\, on the US Easte
+ rn date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/TGTX-briumvi-single-dose
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-2c3f73693afaf3db6511@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:MRK PDUFA: KEYTRUDA and KEYTRUDA QLEX monotherapy - dMMR advanced o
+ r recurrent endometrial cancer (two sBLAs)
+DESCRIPTION:KEYTRUDA and KEYTRUDA QLEX monotherapy - dMMR advanced or recur
+ rent endometrial cancer (two sBLAs)\, Merck & Co.\, Inc. (MRK).\nFDA PDUFA
+  goal date: July 18\, 2027.\nStatus: Upcoming.\nApplication: sBLA. Filed f
+ or: Mismatch repair deficient (dMMR) advanced or recurrent endometrial can
+ cer\, monotherapy.\nSource for the date: https://www.merck.com/news/u-s-fd
+ a-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-
+ qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for
+ -certain-patien/\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-keytruda-dmmr
+ -endometrial\nAll-day\, on the US Eastern date. Facts only\, not investmen
+ t advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/MRK-keytruda-dmmr-endometrial
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-5bf59c00141cff55203f@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:GSK PDUFA: Jideytro (zidesamtinib) - ROS1-positive NSCLC\, all adul
+ ts (sNDA)
+DESCRIPTION:Jideytro (zidesamtinib) - ROS1-positive NSCLC\, all adults (sND
+ A)\, GSK plc (GSK).\nFDA PDUFA goal date: July 23\, 2027.\nStatus: Upcomin
+ g.\nApplication: sNDA. Filed for: Locally advanced or metastatic ROS1-posi
+ tive non-small cell lung cancer (NSCLC)\, all adults.\nSource for the date
+ : https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0
+ 741f.htm\npdufa.bio: https://www.pdufa.bio/pdufa/GSK-jideytro\nAll-day\, o
+ n the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/GSK-jideytro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-6fcb7f5619d47ebf6110@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:GOSS PDUFA: Seralutinib - pulmonary arterial hypertension (NDA)
+DESCRIPTION:Seralutinib - pulmonary arterial hypertension (NDA)\, Gossamer 
+ Bio\, Inc. (GOSS).\nFDA PDUFA goal date: September 17\, 2027.\nStatus: Upc
+ oming.\nApplication: NDA. Filed for: Pulmonary arterial hypertension (PAH)
+ .\nSource for the date: https://ir.gossamerbio.com/news-releases/news-rele
+ ase-details/gossamer-bio-announces-fda-filing-acceptance-new-drug\npdufa.b
+ io: https://www.pdufa.bio/pdufa/GOSS-seralutinib\nAll-day\, on the US East
+ ern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/GOSS-seralutinib
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-42fa70e2f9d2ffb36f4e@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:XENE PDUFA: Azetukalner - focal seizures (NDA)
+DESCRIPTION:Azetukalner - focal seizures (NDA)\, Xenon Pharmaceuticals Inc.
+  (XENE).\nFDA PDUFA goal date: September 17\, 2027.\nStatus: Upcoming.\nAp
+ plication: NDA. Filed for: Focal seizures.\nSource for the date: https://w
+ ww.globenewswire.com/news-release/2026/12/01/3413416/33485/en/xenon-announ
+ ces-fda-acceptance-of-new-drug-application-for-azetukalner-as-a-treatment-
+ for-focal-seizures.html\npdufa.bio: https://www.pdufa.bio/pdufa/XENE-azetu
+ kalner\nAll-day\, on the US Eastern date. Facts only\, not investment advi
+ ce.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/XENE-azetukalner
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-e4d41df7c42c5e80b8ad@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:DBVT PDUFA: VIASKIN Peanut Patch - peanut allergy\, ages 4 to 7 (BL
+ A)
+DESCRIPTION:VIASKIN Peanut Patch - peanut allergy\, ages 4 to 7 (BLA)\, DBV
+  Technologies S.A. (DBVT).\nFDA PDUFA goal date: September 29\, 2027.\nSta
+ tus: Upcoming.\nApplication: BLA. Filed for: Peanut allergy in children ag
+ ed 4 through 7 years.\nSource for the date: https://www.globenewswire.com/
+ news-release/2026/11/30/3411660/0/en/dbv-technologies-announces-fda-accept
+ ance-of-biologics-license-application-for-the-viaskin-peanut-patch-in-chil
+ dren-aged-4-through-7-years.html\npdufa.bio: https://www.pdufa.bio/pdufa/D
+ BVT-viaskin-peanut\nAll-day\, on the US Eastern date. Facts only\, not inv
+ estment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/DBVT-viaskin-peanut
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
