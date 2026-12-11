@@ -224,7 +224,8 @@ def main():
                 if key in acks or (tk, "press") in acks:
                     known += 1
                     continue
-                _emit_lead("fda_press", r["id"], "press:" + link, f"{pdate} '{title}' {link}")
+                _emit_lead("fda_press", r["id"], f"{tk}|press:{link}",  # same "{ticker}|{ap_date}" form the ack file stores (2026-12-11)
+                           f"{pdate} '{title}' {link}")
                 new_hits.append(f"{tk} {str(name)[:40]} (goal {goal}): FDA press release {pdate} "
                                 f"'{title}' matches {'sponsor ' + ','.join(hit_c) if hit_c else 'indication ' + ','.join(hit_i)} "
                                 f"-- {link} -- VERIFY, then publish")
@@ -291,7 +292,8 @@ def main():
                              body, re.I)
             if not said:
                 continue
-            _emit_lead("edgar", r["id"], "edgar:" + url, f"{form} filed {fdate} states an approval of '{term}' {url}")
+            _emit_lead("edgar", r["id"], f"{tk}|edgar:{url}",  # ticker-scoped: an ack for one row never closes another's issue
+                        f"{form} filed {fdate} states an approval of '{term}' {url}")
             new_hits.append(f"{tk} {str(name)[:40]} (goal {goal}): sponsor {form} filed {fdate} "
                             f"states an FDA approval of '{term}' -- {url} -- VERIFY, then publish")
         time.sleep(0.4)

@@ -224,7 +224,7 @@ def acked_keys(here=HERE):
     """Every ack key on file, in the form the HELD issue prints ("ack key: `...`"). drug_pages keys are
     "{slug}|{source}", fda_drugs_feed and sponsor_feed keys are the strings in "acked", drugs_at_fda keys are
     "{ticker}|{ap_date}". A key that is in none of these stays open: the safe direction."""
-    keys = set()
+    keys, bare = set(), {}
     for f in ACK_FILES:
         p = os.path.join(here, f)
         if not os.path.exists(p):
@@ -243,9 +243,12 @@ def acked_keys(here=HERE):
                 keys.add(f"{x['slug']}|{x['source']}")
             if x.get("ticker") and x.get("ap_date"):
                 keys.add(f"{x['ticker']}|{x['ap_date']}")
-                # fda_press leads print the bare "press:<link>" as their ack key (2026-12-11: #555 stayed open)
-                if str(x["ap_date"]).startswith("press:"):
-                    keys.add(str(x["ap_date"]))
+                # 2026-12-11: fda_press and edgar leads now print "{ticker}|press:<link>" / "{ticker}|edgar:<url>",
+                # so an ack closes only its own row's issue. Issues opened before then print the bare link: keep
+                # closing those, but only where every ack on file for that link agrees (one ticker).
+                if str(x["ap_date"]).startswith(("press:", "edgar:")):
+                    bare.setdefault(str(x["ap_date"]), set()).add(str(x["ticker"]))
+    keys.update(k for k, tks in bare.items() if len(tks) == 1)
     return keys
 
 
