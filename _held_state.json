@@ -1,8 +1,16 @@
 {
- "held_since": null,
- "consecutive_held_runs": 0,
+ "held_since": "2026-12-11T14:23:24Z",
+ "consecutive_held_runs": 1,
  "emailed_at": null,
- "leads": [],
+ "leads": [
+  {
+   "source": "sponsor_feed",
+   "row_id": "pdufa_cort_2026-12-17",
+   "key": "pdufa_cort_2026-12-17|https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug",
+   "text": "[extension] 2026-12-11 \"Corcept Receives Extension of FDA Review Period for Its New Drug Application for Relacorilant to Treat Patients with Hypercortisolism\" [Relacorilant] https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug",
+   "first_seen": "2026-12-11T14:23:24Z"
+  }
+ ],
  "issued_keys": [
   "drug_pages|abs-201-headline|fda-oncology-notifications",
   "drug_pages|abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
@@ -69,6 +77,7 @@
   "fda_press|press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
   "fmp_press|pdufa_rhhby_2026-12-31_sle|https://www.businesswire.com/news/home/20261204794822/en/FDA-Approves-Genentech%E2%80%99s-Gazyva-for-Systemic-Lupus-Erythematosus-the-Most-Common-Form-of-Lupus/",
   "fmp_press|pdufa_rhhby_2026-12-31_sle|https://www.globenewswire.com/news-release/2026/12/04/3415768/0/en/fda-approves-roche-s-gazyva-gazyvaro-for-systemic-lupus-erythematosus-the-most-common-form-of-lupus.html",
+  "sponsor_feed|pdufa_cort_2026-12-17|https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug",
   "sponsor_feed|pdufa_ino_2026-10-30|https://ir.inovio.com/news/news-details/2026/INOVIO-Announces-FDA-Accelerated-Approval-of-VOCERYQ-an-Immunotherapy-to-Reduce-the-Frequency-of-Surgery-in-Adults-with-Recurrent-Respiratory-Papillomatosis-RRP/default.aspx",
   "sponsor_feed|pdufa_ird_2026-10-17|https://ir.opusgtx.com/press-releases/detail/546/opus-genetics-announces-fda-approval-of-phentolamine-ophthalmic-solution-0-75-for-the-treatment-of-presbyopia",
   "sponsor_feed|pdufa_regn_2026-11-30|https://investor.regeneron.com/news-releases/news-release-details/livsayistm-cemdisiran-approved-fda-first-and-only-sirna-therapy",

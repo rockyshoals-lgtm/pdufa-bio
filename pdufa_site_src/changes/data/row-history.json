@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "a920c094fa10ddac233c1c1182ab66673b3841c7",
- "last_time_et": "2026-12-11 08:28 ET",
- "versions": 702,
+ "last_commit": "6b5ab9db9bef21e28ed4e16147efe9a88942ac26",
+ "last_time_et": "2026-12-11 09:04 ET",
+ "versions": 704,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -43903,6 +43903,54 @@
    "new": "entered",
    "t": "AZN",
    "name": "AZD0120 Phase 1 DURGA-2 First results, safety and preliminary efficacy (ASH 2026 oral…",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "9e34c2a706af3032e8a0177242d8c7097afdddf6",
+   "ts": "2026-12-11 08:41 ET",
+   "id": "readout_azn_2026-12-12-surovatami-2",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "AZN",
+   "name": "surovatamig Phase 1/2 SOUNDTRACK-E Safety and efficacy in R/R CLL/SLL (ASH 2026 oral #253)",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "9e34c2a706af3032e8a0177242d8c7097afdddf6",
+   "ts": "2026-12-11 08:41 ET",
+   "id": "readout_azn_2026-12-14-acalabruti",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "AZN",
+   "name": "acalabrutinib (Calquence) + rituximab Phase 2 CARAMEL Primary analysis (ASH 2026 oral…",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "9e34c2a706af3032e8a0177242d8c7097afdddf6",
+   "ts": "2026-12-11 08:41 ET",
+   "id": "readout_azn_2026-12-14-acalabruti-2",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "AZN",
+   "name": "acalabrutinib (Calquence) + venetoclax + rituximab Phase 2 TrAVeRse Updated results,…",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "9e34c2a706af3032e8a0177242d8c7097afdddf6",
+   "ts": "2026-12-11 08:41 ET",
+   "id": "readout_azn_2026-12-14-surovatami",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "AZN",
+   "name": "surovatamig Phase 1 First-in-human study Phase I data supporting the recommended Phase…",
    "st_was": "",
    "st_now": "Guided"
   }

@@ -1,8 +1,8 @@
 {
- "built": "2026-12-11T13:57:39+00:00",
- "data_built_at": "2026-12-11T13:57:39+00:00",
- "commit": "375d13c7a",
- "commit_at_build": "375d13c7a",
+ "built": "2026-12-11T14:31:49+00:00",
+ "data_built_at": "2026-12-11T14:31:49+00:00",
+ "commit": "6b5ab9db9",
+ "commit_at_build": "6b5ab9db9",
  "as_of_eastern": "2026-12-11",
  "next_date": "2026-11-22",
  "next_ticker": "SVRA",
@@ -275,6 +275,12 @@
    "2026-12-11"
   ]
  ],
- "held_since": null,
- "held_leads": []
+ "held_since": "2026-12-11T14:23:24Z",
+ "held_leads": [
+  {
+   "row_id": "pdufa_cort_2026-12-17",
+   "source": "sponsor_feed",
+   "first_seen": "2026-12-11T14:23:24Z"
+  }
+ ]
 }

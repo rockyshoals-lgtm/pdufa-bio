@@ -3656,3 +3656,7 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-11 08:28 ET,a920c094fa10ddac233c1c1182ab66673b3841c7,readout_azn_2026-12-13,AZN,acalabrutinib (Calquence) + venetoclax Phase 3 MAJIC Interim results vs venetoclax +…,row,,entered,,Guided
 2026-12-11 08:28 ET,a920c094fa10ddac233c1c1182ab66673b3841c7,readout_azn_2026-12-13-acalabruti,AZN,acalabrutinib (Calquence) + venetoclax ± obinutuzumab Phase 3 AMPLIFY 5-year follow-up…,row,,entered,,Guided
 2026-12-11 08:28 ET,a920c094fa10ddac233c1c1182ab66673b3841c7,readout_azn_2026-12-14,AZN,"AZD0120 Phase 1 DURGA-2 First results, safety and preliminary efficacy (ASH 2026 oral…",row,,entered,,Guided
+2026-12-11 08:41 ET,9e34c2a706af3032e8a0177242d8c7097afdddf6,readout_azn_2026-12-12-surovatami-2,AZN,surovatamig Phase 1/2 SOUNDTRACK-E Safety and efficacy in R/R CLL/SLL (ASH 2026 oral #253),row,,entered,,Guided
+2026-12-11 08:41 ET,9e34c2a706af3032e8a0177242d8c7097afdddf6,readout_azn_2026-12-14-acalabruti,AZN,acalabrutinib (Calquence) + rituximab Phase 2 CARAMEL Primary analysis (ASH 2026 oral…,row,,entered,,Guided
+2026-12-11 08:41 ET,9e34c2a706af3032e8a0177242d8c7097afdddf6,readout_azn_2026-12-14-acalabruti-2,AZN,"acalabrutinib (Calquence) + venetoclax + rituximab Phase 2 TrAVeRse Updated results,…",row,,entered,,Guided
+2026-12-11 08:41 ET,9e34c2a706af3032e8a0177242d8c7097afdddf6,readout_azn_2026-12-14-surovatami,AZN,surovatamig Phase 1 First-in-human study Phase I data supporting the recommended Phase…,row,,entered,,Guided

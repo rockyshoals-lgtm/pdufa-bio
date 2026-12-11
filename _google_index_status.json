@@ -5729,6 +5729,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/abbv-2001": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/abcl635": {
 "checked": "2026-12-07",
 "crawled": null,
@@ -6397,6 +6403,12 @@
 },
 "/drug/axs-12": {
 "checked": "2026-12-07",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/azd0120": {
+"checked": "2026-12-11",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -7811,6 +7823,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/etentamig": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/eteplirsen": {
 "checked": "2026-12-08",
 "crawled": null,
@@ -8991,6 +9009,12 @@
 "checked": "2026-12-08",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/ly5830966": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/lyl273": {
@@ -10589,6 +10613,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/sim0500": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/sion-719": {
 "checked": "2026-12-08",
 "crawled": null,
@@ -11369,8 +11399,20 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/drug/vemzatatug-vedotin": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/drug/venclexta": {
 "checked": "2026-12-08",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/venetoclax": {
+"checked": "2026-12-11",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"

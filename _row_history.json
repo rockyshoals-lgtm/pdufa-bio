@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 702,
-"last_sha": "a920c094fa10ddac233c1c1182ab66673b3841c7",
-"last_ts": "2026-12-11 08:28 ET",
+"versions": 704,
+"last_sha": "6b5ab9db9bef21e28ed4e16147efe9a88942ac26",
+"last_ts": "2026-12-11 09:04 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -43888,6 +43888,54 @@
 "new": "entered",
 "t": "AZN",
 "name": "AZD0120 Phase 1 DURGA-2 First results, safety and preliminary efficacy (ASH 2026 oral…",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "9e34c2a706af3032e8a0177242d8c7097afdddf6",
+"ts": "2026-12-11 08:41 ET",
+"id": "readout_azn_2026-12-12-surovatami-2",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "AZN",
+"name": "surovatamig Phase 1/2 SOUNDTRACK-E Safety and efficacy in R/R CLL/SLL (ASH 2026 oral #253)",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "9e34c2a706af3032e8a0177242d8c7097afdddf6",
+"ts": "2026-12-11 08:41 ET",
+"id": "readout_azn_2026-12-14-acalabruti",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "AZN",
+"name": "acalabrutinib (Calquence) + rituximab Phase 2 CARAMEL Primary analysis (ASH 2026 oral…",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "9e34c2a706af3032e8a0177242d8c7097afdddf6",
+"ts": "2026-12-11 08:41 ET",
+"id": "readout_azn_2026-12-14-acalabruti-2",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "AZN",
+"name": "acalabrutinib (Calquence) + venetoclax + rituximab Phase 2 TrAVeRse Updated results,…",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "9e34c2a706af3032e8a0177242d8c7097afdddf6",
+"ts": "2026-12-11 08:41 ET",
+"id": "readout_azn_2026-12-14-surovatami",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "AZN",
+"name": "surovatamig Phase 1 First-in-human study Phase I data supporting the recommended Phase…",
 "st_was": "",
 "st_now": "Guided"
 }
