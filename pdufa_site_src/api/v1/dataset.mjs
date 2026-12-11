@@ -761,7 +761,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESC",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-08-31",
    "location": "Munich, DE",
@@ -797,7 +797,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ERS",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-09-09",
    "location": "Barcelona, ES",
@@ -882,7 +882,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WCLC",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-09-15",
    "location": "Seoul, KR",
@@ -2782,7 +2782,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AACR-PANC",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-09-28",
    "location": "San Diego, US",
@@ -2811,7 +2811,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASTRO",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-09-30",
    "location": "Boston, US",
@@ -2847,7 +2847,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/EASD",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-10-02",
    "location": "Milan, IT",
@@ -2897,7 +2897,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WMS",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-10-03",
    "location": "Hiroshima, JP",
@@ -2918,7 +2918,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AAO",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-10-12",
    "location": "New Orleans, US",
@@ -2939,7 +2939,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACG",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-10-14",
    "location": "Nashville, US",
@@ -2960,7 +2960,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASBMR",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-10-12",
    "location": "Boston, US",
@@ -2989,7 +2989,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASN",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-10-25",
    "location": "Denver, US",
@@ -3025,7 +3025,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-10-23",
    "location": "Toronto, CA",
@@ -3082,7 +3082,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/IDWeek",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-10-24",
    "location": "Washington DC, US",
@@ -3103,7 +3103,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-10-27",
    "location": "Madrid, ES",
@@ -3251,7 +3251,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SITC",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-11-08",
    "location": "Phoenix, US",
@@ -3505,7 +3505,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AASLD",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-11-09",
    "location": "Denver, US",
@@ -3541,7 +3541,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACR",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-11-11",
    "location": "Orlando, US",
@@ -3577,7 +3577,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AHA",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-11-09",
    "location": "Chicago, US",
@@ -3598,7 +3598,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACAAI",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-11-16",
    "location": "Phoenix, US",
@@ -3619,7 +3619,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SNO",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-11-15",
    "location": "Philadelphia, US",
@@ -3640,7 +3640,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-11-17",
    "location": "National Harbor, US",
@@ -3669,7 +3669,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/CTAD",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-11-19",
    "location": "Boston, US",
@@ -3698,7 +3698,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ENA",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-11-20",
    "location": "Barcelona, ES",
@@ -4811,7 +4811,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AES",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-12-08",
    "location": "Denver, US",
@@ -4868,7 +4868,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-12-06",
    "location": "Singapore, SG",
@@ -4897,7 +4897,7 @@ export default [
   "cap": "",
   "st": "In progress",
   "url": "/conference/SABCS",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-12-11",
    "location": "San Antonio, US",
@@ -5080,7 +5080,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASH",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-12-15",
    "location": "New Orleans, US",
@@ -5501,7 +5501,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-IO",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2026-12-16",
    "location": "London, UK",
@@ -5544,7 +5544,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/JPM",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-01-14",
    "location": "San Francisco, US",
@@ -5636,7 +5636,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GI",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-01-23",
    "location": "San Francisco, US",
@@ -5657,7 +5657,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WORLD",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-02-04",
    "location": "San Diego, US",
@@ -5678,7 +5678,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISC",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-02-12",
    "location": "Houston, US",
@@ -5699,7 +5699,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GU",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-02-13",
    "location": "San Francisco, US",
@@ -5720,7 +5720,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAAAI",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-02-22",
    "location": "New Orleans, US",
@@ -5741,7 +5741,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATTD",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-03-06",
    "location": "Paris, FR",
@@ -5762,7 +5762,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECCO",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-03-06",
    "location": "Copenhagen, DK",
@@ -5783,7 +5783,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADPD",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-03-20",
    "location": "Barcelona, ES",
@@ -5804,7 +5804,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAD",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-03-23",
    "location": "San Francisco, US",
@@ -5825,7 +5825,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAU",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-03-22",
    "location": "Amsterdam, NL",
@@ -5846,7 +5846,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/CROI",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-03-24",
    "location": "San Diego, US",
@@ -7420,7 +7420,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-04-07",
    "location": "Orlando, US",
@@ -7441,7 +7441,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESCMID",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-04-13",
    "location": "Stockholm, SE",
@@ -7462,7 +7462,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACC",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-04-12",
    "location": "Houston, US",
@@ -7483,7 +7483,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAN",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-05-05",
    "location": "Washington DC, US",
@@ -7504,7 +7504,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/APA",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-05-05",
    "location": "New York, US",
@@ -7525,7 +7525,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASGCT",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-05-07",
    "location": "Philadelphia, US",
@@ -7546,7 +7546,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Breast",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-05-14",
    "location": "Milan, IT",
@@ -7567,7 +7567,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/HRS",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-05-16",
    "location": "San Francisco, US",
@@ -7588,7 +7588,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATS",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-05-19",
    "location": "New Orleans, US",
@@ -7609,7 +7609,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/DDW",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-05-18",
    "location": "Washington DC, US",
@@ -7630,7 +7630,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AUA",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-05-24",
    "location": "San Diego, US",
@@ -7651,7 +7651,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERA",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-06-06",
    "location": "Rotterdam, NL",
@@ -7672,7 +7672,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-06-08",
    "location": "Chicago, US",
@@ -7693,7 +7693,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENDO",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-06-07",
    "location": "Toronto, CA",
@@ -7714,7 +7714,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EULAR",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-06-12",
    "location": "Berlin, DE",
@@ -7735,7 +7735,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EHA",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-06-13",
    "location": "Barcelona, ES",
@@ -7756,7 +7756,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAN",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-06-15",
    "location": "Gothenburg, SE",
@@ -7777,7 +7777,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASL",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-06-19",
    "location": "London, UK",
@@ -7798,7 +7798,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADA",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-06-21",
    "location": "Washington DC, US",
@@ -7819,7 +7819,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISTH",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-06-30",
    "location": "Vancouver, CA",
@@ -7840,7 +7840,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAIC",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-07-21",
    "location": "Chicago, US",
@@ -7861,7 +7861,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESC",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-08-30",
    "location": "Milan, IT",
@@ -7882,7 +7882,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR-PANC",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-09-11",
    "location": "Boston, US",
@@ -7903,7 +7903,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERS",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-09-14",
    "location": "Milan, IT",
@@ -7924,7 +7924,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WCLC",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-09-14",
    "location": "Denver, US",
@@ -7945,7 +7945,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-09-21",
    "location": "Barcelona, ES",
@@ -7966,7 +7966,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASTRO",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-09-22",
    "location": "Chicago, US",
@@ -7987,7 +7987,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASD",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-09-24",
    "location": "Budapest, HU",
@@ -8008,7 +8008,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WMS",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-10-02",
    "location": "Helsinki, FI",
@@ -8029,7 +8029,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-10-08",
    "location": "Vienna, AT",
@@ -8050,7 +8050,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/IDWeek",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-10-09",
    "location": "Boston, US",
@@ -8071,7 +8071,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASBMR",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-10-18",
    "location": "Toronto, CA",
@@ -8092,7 +8092,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENA",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-10-30",
    "location": "Chicago, US",
@@ -8113,7 +8113,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASN",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-10-31",
    "location": "San Diego, US",
@@ -8134,7 +8134,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACR",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-11-03",
    "location": "San Francisco, US",
@@ -8155,7 +8155,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SITC",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-11-07",
    "location": "National Harbor, US",
@@ -8176,7 +8176,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AHA",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-11-08",
    "location": "Boston, US",
@@ -8197,7 +8197,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-11-10",
    "location": "Orlando, US",
@@ -8218,7 +8218,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACAAI",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-11-15",
    "location": "Nashville, US",
@@ -8239,7 +8239,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAO",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-11-15",
    "location": "Las Vegas, US",
@@ -8260,7 +8260,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AASLD",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-11-16",
    "location": "Philadelphia, US",
@@ -8281,7 +8281,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SNO",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-11-21",
    "location": "Phoenix, US",
@@ -8302,7 +8302,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AES",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-12-07",
    "location": "Baltimore, US",
@@ -8323,7 +8323,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-12-05",
    "location": "Singapore, SG",
@@ -8344,7 +8344,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/CTAD",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-12-10",
    "location": "Barcelona, ES",
@@ -8365,7 +8365,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SABCS",
-  "ua": "2026-12-11T12:38:21Z",
+  "ua": "2026-12-11T13:54:21Z",
   "_d": {
    "end": "2027-12-10",
    "location": "San Antonio, US",
@@ -50666,7 +50666,7 @@ export default [
   "company": "ELI LILLY & Co",
   "d": "2026-12-13",
   "dp": "day",
-  "name": "Jaypirca (pirtobrutinib) Phase 3 BRUIN CLL-313 Final overall survival results (ASH 2026…",
+  "name": "Jaypirca (pirtobrutinib) Phase 3 BRUIN CLL-313 Final overall survival results (ASH 2026\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -50684,12 +50684,12 @@ export default [
    "guided_label": "Sunday, Dec. 13, 6-8 p.m. CST (ASH poster #3874)",
    "guided_form": "press release",
    "guided_filed": "2026-12-02",
-   "guidance_text": "Final overall survival results of BRUIN CLL-313: Pirtobrutinib versus bendamustine–rituximab in untreated patients with chronic lymphocytic leukemia/small lymphocytic lymphoma",
+   "guidance_text": "Final overall survival results of BRUIN CLL-313: Pirtobrutinib versus bendamustine\u2013rituximab in untreated patients with chronic lymphocytic leukemia/small lymphocytic lymphoma",
    "source_url": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html",
    "source": "company guidance (company release)",
    "readout_described": "Final overall survival results (ASH 2026 poster #3874)",
    "date_quote": "Sunday, Dec. 13 | 6-8 p.m.",
-   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. WebFetch of the PRNewswire release (dateline INDIANAPOLIS, Dec. 2, 2026): Poster #3874, Session 642 Poster II, cell 'Sunday, Dec. 13<br>6-8 p.m.' under header 'Session Date/Time (CST)'; title matched word for word (dashes ignored). No other session time zone and no date change in the release (ET…",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. WebFetch of the PRNewswire release (dateline INDIANAPOLIS, Dec. 2, 2026): Poster #3874, Session 642 Poster II, cell 'Sunday, Dec. 13<br>6-8 p.m.' under header 'Session Date/Time (CST)'; title matched word for word (dashes ignored). No other session time zone and no date change in the release (ET\u2026",
    "nct_stated": "NCT05023980",
    "date_history": [
     {
@@ -50705,7 +50705,7 @@ export default [
   "company": "ELI LILLY & Co",
   "d": "2026-12-13",
   "dp": "day",
-  "name": "Jaypirca (pirtobrutinib) Phase 3 BRUIN CLL-322 Efficacy and safety in patients with one…",
+  "name": "Jaypirca (pirtobrutinib) Phase 3 BRUIN CLL-322 Efficacy and safety in patients with one\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -50723,12 +50723,12 @@ export default [
    "guided_label": "Sunday, Dec. 13, 6-8 p.m. CST (ASH poster #3873)",
    "guided_form": "press release",
    "guided_filed": "2026-12-02",
-   "guidance_text": "BRUIN CLL‑322: pirtobrutinib plus venetoclax–rituximab versus venetoclax–rituximab in CLL/SLL: Efficacy and safety outcomes in patients with one prior line of therapy",
+   "guidance_text": "BRUIN CLL\u2011322: pirtobrutinib plus venetoclax\u2013rituximab versus venetoclax\u2013rituximab in CLL/SLL: Efficacy and safety outcomes in patients with one prior line of therapy",
    "source_url": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html",
    "source": "company guidance (company release)",
    "readout_described": "Efficacy and safety in patients with one prior line of therapy (ASH 2026 poster #3873)",
    "date_quote": "Sunday, Dec. 13 | 6-8 p.m.",
-   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. The release confirms everything else: Poster #3873, Session 642, 'Sunday, Dec. 13<br>6-8 p.m.', header 'Session Date/Time (CST)', dated Dec. 2, 2026, title matched word for word, and CT.gov NCT04965493 is BRUIN CLL-322 (PVR vs VR, previously treated CLL/SLL, Phase 3). FIX notes: the release uses…",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. The release confirms everything else: Poster #3873, Session 642, 'Sunday, Dec. 13<br>6-8 p.m.', header 'Session Date/Time (CST)', dated Dec. 2, 2026, title matched word for word, and CT.gov NCT04965493 is BRUIN CLL-322 (PVR vs VR, previously treated CLL/SLL, Phase 3). FIX notes: the release uses\u2026",
    "nct_stated": "NCT04965493",
    "date_history": [
     {
@@ -50744,7 +50744,7 @@ export default [
   "company": "ELI LILLY & Co",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "LY5830966 (formerly AJ1-11095) Phase 1 dose escalation and expansion Updated Phase 1…",
+  "name": "LY5830966 (formerly AJ1-11095) Phase 1 dose escalation and expansion Updated Phase 1\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -50767,7 +50767,7 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Updated Phase 1 results (ASH 2026 oral #241)",
    "date_quote": "Saturday, Dec. 12 | 2:00-2:15 p.m.",
-   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. WebFetch of the release: Oral #241, Session 634, cell 'Saturday, Dec. 12<br>2:00-2:15 p.m.' under header 'Session Date/Time (CST)', dated Dec. 2, 2026; title matched word for word. The release does contain 'Lilly will share updated results from the Phase 1 study of LY5830966 (formerly AJ1-11095)'.…",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. WebFetch of the release: Oral #241, Session 634, cell 'Saturday, Dec. 12<br>2:00-2:15 p.m.' under header 'Session Date/Time (CST)', dated Dec. 2, 2026; title matched word for word. The release does contain 'Lilly will share updated results from the Phase 1 study of LY5830966 (formerly AJ1-11095)'.\u2026",
    "nct_stated": "NCT06343805",
    "date_history": [
     {
@@ -50783,7 +50783,7 @@ export default [
   "company": "AbbVie",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "ABBV-2001 (ISB 2001) Phase 1 TRIgnite-1 Updated dose escalation and dose expansion data…",
+  "name": "ABBV-2001 (ISB 2001) Phase 1 TRIgnite-1 Updated dose escalation and dose expansion data\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -50806,7 +50806,7 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Updated dose escalation and dose expansion data (ASH 2026 oral; abstract number not given)",
    "date_quote": "December 12 | 4:00-4:15 PM",
-   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Title, Dec 12 4:00-4:15 PM, 'Oral presentation', no abstract no., no zone in table (only the 08:00 ET release stamp), source_date Dec 7, 2026 all match the release; NCT05862012 is ISB 2001 TRIgnite-1 Phase 1 (Ichnos sponsor), correct. One unsupported note claim: the release says 'Etentamig and…",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Title, Dec 12 4:00-4:15 PM, 'Oral presentation', no abstract no., no zone in table (only the 08:00 ET release stamp), source_date Dec 7, 2026 all match the release; NCT05862012 is ISB 2001 TRIgnite-1 Phase 1 (Ichnos sponsor), correct. One unsupported note claim: the release says 'Etentamig and\u2026",
    "nct_stated": "NCT05862012",
    "date_history": [
     {
@@ -50822,7 +50822,7 @@ export default [
   "company": "AbbVie",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "SIM0500 Phase 1 First-in-human global (dose-escalation phase) Initial results from the…",
+  "name": "SIM0500 Phase 1 First-in-human global (dose-escalation phase) Initial results from the\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -50843,9 +50843,9 @@ export default [
    "guidance_text": "Initial Results From The Dose-Escalation Phase of A First-In-Human Global Phase I Study Of SIM0500, a Novel GPRC5D/BCMA/CD3 Trispecific T-Cell Engager, In Relapsed/Refractory Multiple Myeloma",
    "source_url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
    "source": "company guidance (company release)",
-   "readout_described": "Initial results from the dose-escalation phase, first clinical data (ASH 2026; presentation type and abstract number…",
+   "readout_described": "Initial results from the dose-escalation phase, first clinical data (ASH 2026; presentation type and abstract number\u2026",
    "date_quote": "December 12 | 2:00-2:15 PM",
-   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Title matches word for word; table cell 'December 12 / 2:00-2:15 PM', no zone, no abstract no., no oral/poster label; SIM0500 appears only in the table and the release says nothing about AbbVie's rights or Simcere. NCT06375044 is the only SIM0500 trial on CT.gov: Phase 1 FIH, Part 1 escalation /…",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Title matches word for word; table cell 'December 12 / 2:00-2:15 PM', no zone, no abstract no., no oral/poster label; SIM0500 appears only in the table and the release says nothing about AbbVie's rights or Simcere. NCT06375044 is the only SIM0500 trial on CT.gov: Phase 1 FIH, Part 1 escalation /\u2026",
    "nct_stated": "NCT06375044",
    "date_history": [
     {
@@ -50861,7 +50861,7 @@ export default [
   "company": "AbbVie",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "etentamig + daratumumab Phase 2/3 ENTRUST-IFM/PETHEMA Preliminary results of the Phase 2…",
+  "name": "etentamig + daratumumab Phase 2/3 ENTRUST-IFM/PETHEMA Preliminary results of the Phase 2\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -50884,7 +50884,7 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Preliminary results of the Phase 2 portion (ASH 2026 oral; abstract number not given)",
    "date_quote": "December 12 | 4:30-4:45 PM",
-   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Title matches word for word; 'December 12 / 4:30-4:45 PM', no zone; body says 'Oral presentation' of 'the Phase 2 portion of a phase 2/3 study'. NCT07095452: AbbVie Phase 2/3 randomized open-label etentamig+daratumumab vs DRd, NDMM not transplant-eligible, collaborators IFM and PETHEMA; correct…",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Title matches word for word; 'December 12 / 4:30-4:45 PM', no zone; body says 'Oral presentation' of 'the Phase 2 portion of a phase 2/3 study'. NCT07095452: AbbVie Phase 2/3 randomized open-label etentamig+daratumumab vs DRd, NDMM not transplant-eligible, collaborators IFM and PETHEMA; correct\u2026",
    "nct_stated": "NCT07095452",
    "date_history": [
     {
@@ -50900,7 +50900,7 @@ export default [
   "company": "AbbVie",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "venetoclax Phase 2 VENETIAN Primary analysis of debulking and/or ramp-up strategies for…",
+  "name": "venetoclax Phase 2 VENETIAN Primary analysis of debulking and/or ramp-up strategies for\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -50921,9 +50921,9 @@ export default [
    "guidance_text": "VENETIAN Primary Analysis: Evaluation of Different Debulking and/or Ramp-Up Strategies to Assess the Risk of Tumor Lysis Syndrome (TLS) and Support Optimization of Venetoclax Initiation Without Compromising Safety",
    "source_url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
    "source": "company guidance (company release)",
-   "readout_described": "Primary analysis of debulking and/or ramp-up strategies for tumor lysis syndrome risk at venetoclax initiation (ASH…",
+   "readout_described": "Primary analysis of debulking and/or ramp-up strategies for tumor lysis syndrome risk at venetoclax initiation (ASH\u2026",
    "date_quote": "December 14 | 11:30-11:45 AM",
-   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Title matches word for word; 'December 14 / 11:30-11:45 AM' (Mon), no zone; body 'Oral presentation of the Phase 2 VENETIAN study', no disease named in the bullet (Leukemia heading only). nct_id null is acceptable: NCT06428019 is AbbVie's venetoclax ramp-up/TLS study but registered Phase IIb/III…",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Title matches word for word; 'December 14 / 11:30-11:45 AM' (Mon), no zone; body 'Oral presentation of the Phase 2 VENETIAN study', no disease named in the bullet (Leukemia heading only). nct_id null is acceptable: NCT06428019 is AbbVie's venetoclax ramp-up/TLS study but registered Phase IIb/III\u2026",
    "date_history": [
     {
      "date": "2026-12-14",
@@ -50938,7 +50938,7 @@ export default [
   "company": "AstraZeneca/Alexion",
   "d": "2026-12-13",
   "dp": "day",
-  "name": "acalabrutinib (Calquence) + venetoclax Phase 3 MAJIC Interim results vs venetoclax +…",
+  "name": "acalabrutinib (Calquence) + venetoclax Phase 3 MAJIC Interim results vs venetoclax +\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -50977,7 +50977,7 @@ export default [
   "company": "AstraZeneca/Alexion",
   "d": "2026-12-13",
   "dp": "day",
-  "name": "acalabrutinib (Calquence) + venetoclax ± obinutuzumab Phase 3 AMPLIFY 5-year follow-up…",
+  "name": "acalabrutinib (Calquence) + venetoclax \u00b1 obinutuzumab Phase 3 AMPLIFY 5-year follow-up\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -50988,7 +50988,7 @@ export default [
    "nct_id": null,
    "indication": "Treatment-naive chronic lymphocytic leukemia",
    "market_cap_usd": null,
-   "program": "acalabrutinib (Calquence) + venetoclax ± obinutuzumab",
+   "program": "acalabrutinib (Calquence) + venetoclax \u00b1 obinutuzumab",
    "trial": "AMPLIFY (Phase 3)",
    "guided_precision": "day",
    "guided_window": "2026-12-13",
@@ -51000,7 +51000,7 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "5-year follow-up vs chemoimmunotherapy (ASH 2026 oral #536)",
    "date_quote": "Oral Session 642 | 13 December 2026 | 9:45 AM",
-   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. #536 Brown, J, Oral Session 642, 13 December 2026, 9:45 AM CT; title matches word for word; 9:45 CT = 10:45 ET correct. NCT03836261 title ends '(AMPLIFY)', correct trial. The registry lists sponsor Acerta Pharma BV with AstraZeneca as collaborator; neither the registry nor the release says…",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. #536 Brown, J, Oral Session 642, 13 December 2026, 9:45 AM CT; title matches word for word; 9:45 CT = 10:45 ET correct. NCT03836261 title ends '(AMPLIFY)', correct trial. The registry lists sponsor Acerta Pharma BV with AstraZeneca as collaborator; neither the registry nor the release says\u2026",
    "nct_stated": "NCT03836261",
    "date_history": [
     {
@@ -51016,7 +51016,7 @@ export default [
   "company": "AstraZeneca/Alexion",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "acalabrutinib (Calquence) + R-miniCHOP Phase 3 ARCHED Formal interim safety analysis…",
+  "name": "acalabrutinib (Calquence) + R-miniCHOP Phase 3 ARCHED Formal interim safety analysis\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -51039,7 +51039,7 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Formal interim safety analysis (ASH 2026 oral #75)",
    "date_quote": "Oral Session 627 | 12 December 2026 | 10:00 AM",
-   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. #75 Christofyllakis, K, Oral Session 627, 12 December 2026, 10:00 AM CT; title matches word for word; 10:00 CT = 11:00 ET correct. NCT05820841 acronym ARCHED, Phase 3 acalabrutinib + R-miniCHOP vs R-miniCHOP in older adults with untreated DLBCL, sponsor Universitat des Saarlandes, AstraZeneca a…",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. #75 Christofyllakis, K, Oral Session 627, 12 December 2026, 10:00 AM CT; title matches word for word; 10:00 CT = 11:00 ET correct. NCT05820841 acronym ARCHED, Phase 3 acalabrutinib + R-miniCHOP vs R-miniCHOP in older adults with untreated DLBCL, sponsor Universitat des Saarlandes, AstraZeneca a\u2026",
    "nct_stated": "NCT05820841",
    "date_history": [
     {
@@ -51055,7 +51055,7 @@ export default [
   "company": "AstraZeneca/Alexion",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "surovatamig (AZD0486) ± rituximab Phase 3 SOUNDTRACK-F1 safety run-in + Phase I…",
+  "name": "surovatamig (AZD0486) \u00b1 rituximab Phase 3 SOUNDTRACK-F1 safety run-in + Phase I\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -51066,7 +51066,7 @@ export default [
    "nct_id": null,
    "indication": "Previously untreated follicular lymphoma",
    "market_cap_usd": null,
-   "program": "surovatamig (AZD0486) ± rituximab",
+   "program": "surovatamig (AZD0486) \u00b1 rituximab",
    "trial": "SOUNDTRACK-F1 safety run-in (Phase 3) + Phase I monotherapy",
    "guided_precision": "day",
    "guided_window": "2026-12-12",
@@ -51078,7 +51078,7 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Safety and clinical activity from Phase I monotherapy and the Phase III SOUNDTRACK-F1 safety run-in (ASH 2026 oral #163)",
    "date_quote": "Oral Session 623 | 12 December 2026 | 12:00 PM",
-   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. #163 Kim, TM, Oral Session 623, 12 December 2026, 12:00 PM CT; title matches word for word; 12:00 CT = 1:00 PM ET correct. NCT06549595 title ends '(SOUNDTRACK-F1)', AZ Phase III surovatamig (AZD0486) + rituximab vs chemo + rituximab in untreated FL, with a safety run-in part, correct. The existing…",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. #163 Kim, TM, Oral Session 623, 12 December 2026, 12:00 PM CT; title matches word for word; 12:00 CT = 1:00 PM ET correct. NCT06549595 title ends '(SOUNDTRACK-F1)', AZ Phase III surovatamig (AZD0486) + rituximab vs chemo + rituximab in untreated FL, with a safety run-in part, correct. The existing\u2026",
    "nct_stated": "NCT06549595",
    "date_history": [
     {
@@ -51094,7 +51094,7 @@ export default [
   "company": "AstraZeneca/Alexion",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "AZD0120 Phase 1 DURGA-2 First results, safety and preliminary efficacy (ASH 2026 oral…",
+  "name": "AZD0120 Phase 1 DURGA-2 First results, safety and preliminary efficacy (ASH 2026 oral\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -51133,7 +51133,7 @@ export default [
   "company": "AstraZeneca/Alexion",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "vemzatatug vedotin (AZD0305) Phase I/II study Safety and preliminary efficacy,…",
+  "name": "vemzatatug vedotin (AZD0305) Phase I/II study Safety and preliminary efficacy,\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -51156,7 +51156,7 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Safety and preliminary efficacy, first-in-class ADC (ASH 2026 oral #268)",
    "date_quote": "Oral Session 654 | 12 December 2026 | 2:45 PM",
-   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. #268 Krishnan, A., Oral Session 654, 12 December 2026, 2:45 PM CT; title matches word for word; 2:45 CT = 3:45 PM ET correct. The release's highlights read 'Vemzatatug vedotin (AZD0305) FIH: Results from the Phase I/II trial', tying the drug to AZD0305; CT.gov NCT06106945 is the only AZD0305 trial…",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. #268 Krishnan, A., Oral Session 654, 12 December 2026, 2:45 PM CT; title matches word for word; 2:45 CT = 3:45 PM ET correct. The release's highlights read 'Vemzatatug vedotin (AZD0305) FIH: Results from the Phase I/II trial', tying the drug to AZD0305; CT.gov NCT06106945 is the only AZD0305 trial\u2026",
    "nct_stated": "NCT06106945",
    "date_history": [
     {

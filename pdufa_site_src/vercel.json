@@ -4189,11 +4189,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/venetoclax",
-   "destination": "/drug/venclexta",
-   "permanent": true
-  },
-  {
    "source": "/drug/vk2735-vk2735",
    "destination": "/drug/vk2735",
    "permanent": true

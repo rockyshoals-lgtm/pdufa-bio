@@ -1,11 +1,11 @@
 {
 "check": {
-"dated": 9899,
+"dated": 9900,
 "dated_bad": 14,
 "median_min": 5.0,
 "n": 3060
 },
-"fetched": "2026-12-11T12:29:44Z",
+"fetched": "2026-12-11T13:45:35Z",
 "rules_6k": 7,
 "rules_8k": 3,
 "rules_version": 4,
@@ -16653,6 +16653,13 @@
 "form": "6-K",
 "items": "",
 "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000085/0001776985-26-000085-index.htm"
+},
+"0001776985-26-000087": {
+"accepted_et": "2026-12-11 07:29",
+"filing_date": "2026-12-11",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000087/0001776985-26-000087-index.htm"
 }
 }
 },

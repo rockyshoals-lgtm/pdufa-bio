@@ -7232,5 +7232,46 @@
    "Cantharidinum",
    "NSC-61805"
   ]
+ },
+ "abbv-2001": {
+  "name": "ABBV-2001",
+  "synonyms": []
+ },
+ "azd0120": {
+  "name": "AZD0120",
+  "synonyms": []
+ },
+ "etentamig": {
+  "name": "etentamig",
+  "synonyms": [
+   "ABBV-383",
+   "Anti-bcma x acd3 t-bsab tnb-383b",
+   "Tnb-383b"
+  ]
+ },
+ "ly5830966": {
+  "name": "LY5830966",
+  "synonyms": []
+ },
+ "sim0500": {
+  "name": "SIM0500",
+  "synonyms": []
+ },
+ "vemzatatug-vedotin": {
+  "name": "vemzatatug vedotin",
+  "synonyms": []
+ },
+ "venetoclax": {
+  "name": "venetoclax",
+  "synonyms": [
+   "ABBVIE",
+   "ABT 199",
+   "ABT-199",
+   "ABT199",
+   "C45H50CLN7O7S",
+   "CHRONIC LYMPHOCYTIC LEUKAEMIA THERAPY",
+   "GDC-0199",
+   "RG-7601"
+  ]
  }
 }

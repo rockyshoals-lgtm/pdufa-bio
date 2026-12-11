@@ -17630,7 +17630,7 @@
 {
 "app": "NDA215390",
 "brand": "Igalmi",
-"generic": "dexmedetomidine",
+"generic": "dexmedetomidine hydrochloride",
 "sponsor": "Teva",
 "kind": "efficacy supplement",
 "sub": "SUPPL-3",
@@ -18147,7 +18147,7 @@
 "class": "Efficacy",
 "date": "2026-11-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211675s032lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18197,7 +18197,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-11-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221325Orig1s000ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221325Orig1s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -18409,7 +18409,7 @@
 "class": "",
 "date": "2026-12-03",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435Orig1s000ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761435Orig1s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18460,7 +18460,7 @@
 ]
 }
 ],
-"openfda_total": 27,
+"openfda_total": 43,
 "complete": true
 }
 }

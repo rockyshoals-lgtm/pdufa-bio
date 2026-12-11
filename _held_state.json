@@ -1,23 +1,8 @@
 {
- "held_since": "2026-11-27T06:08:08Z",
- "consecutive_held_runs": 142,
- "emailed_at": "2026-11-27T08:26:54Z",
- "leads": [
-  {
-   "source": "drug_pages",
-   "row_id": "drug:cabotegravir",
-   "key": "cabotegravir|openfda:20261116",
-   "text": "/drug/cabotegravir openfda:20261116 AP 20261116 (SUPPL-12, class EFFICACY)",
-   "first_seen": "2026-11-27T08:26:54Z"
-  },
-  {
-   "source": "drug_pages",
-   "row_id": "drug:phenylephrine-hydrochloride",
-   "key": "phenylephrine-hydrochloride|openfda:20261116",
-   "text": "/drug/phenylephrine-hydrochloride openfda:20261116 AP 20261116 (ORIG-1, class TYPE 5)",
-   "first_seen": "2026-11-27T06:08:08Z"
-  }
- ],
+ "held_since": null,
+ "consecutive_held_runs": 0,
+ "emailed_at": null,
+ "leads": [],
  "issued_keys": [
   "drug_pages|abs-201-headline|fda-oncology-notifications",
   "drug_pages|abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
@@ -90,6 +75,6 @@
   "sponsor_feed|pdufa_rhhby_2026-11-30|https://www.gene.com/media/press-releases/15145/2026-11-23/fda-approves-genentechs-wilserdly-girede",
   "sponsor_feed|pdufa_rhhby_2026-12-31_sle|https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste"
  ],
- "last_clear_run": "2026-11-25T05:47:00Z",
+ "last_clear_run": "2026-12-11T13:48:46Z",
  "email_status": "mention-issue (already open)"
 }
