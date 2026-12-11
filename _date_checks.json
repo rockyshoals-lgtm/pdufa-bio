@@ -373,18 +373,11 @@
    "note": "Exact filing for the cited exhibit: Axsome Form 8-K filed 2026-07-15 (Item 8.01, accession 0001193125-26-304039), EX-99.1 press release dated July 15, 2026: 'The FDA has set a Prescription Drug User F"
   },
   "pdufa_cort_2026-12-17": {
-   "checked": "2026-12-08",
-   "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort072926ex991pressrelease.htm",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-17",
-    "verdict": "CONFIRMED",
-    "source": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm",
-    "by": "red team 2026-11-17",
-    "note": "Cited 2026-07-29 release contains 'We expect a decision on our NDA by December 17, 2026.' Corcept Q3 release (8-K EX-99.1, 2026-11-03) restates 'Prescription Drug User Fee Act (PDUFA) date of December"
-   }
+   "checked": "2026-12-11",
+   "verdict": "FIXED",
+   "source": "https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug",
+   "by": "manual",
+   "note": "Goal date moved 2026-12-17 -> 2027-03-17: Corcept release 2026-12-11 states the FDA extended the PDUFA target action date by 90 days, to March 17, 2027."
   },
   "pdufa_hrmy_2027-04-01": {
    "checked": "2026-11-26",

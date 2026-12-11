@@ -11611,7 +11611,7 @@ export default [
   "id": "pdufa_cort_2026-12-17",
   "t": "CORT",
   "company": "Corcept Therapeutics Inc",
-  "d": "2026-12-17",
+  "d": "2027-03-17",
   "dp": "day",
   "name": "Relacorilant - (GRACE resubmission)",
   "type": "PDUFA",
@@ -11619,26 +11619,43 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/CORT-relacorilant",
-  "ua": "2026-12-10T10:57:44Z",
+  "ua": "2026-12-11T17:44:51Z",
   "_d": {
    "nct_id": {
     "nct": "NCT06108219"
    },
    "indication": "Cushing's syndrome (hypercortisolism)",
    "market_cap_usd": 8130520470.0,
-   "source": "Corcept 8-K 2026-07-29 (EX-99.1)",
-   "review": "Corcept resubmitted the NDA for relacorilant in Cushing's syndrome in June 2026, after a December 2025 CRL, and states a PDUFA date of December 17, 2026 in its second-quarter release.",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort072926ex991pressrelease.htm",
-   "source_quote": "We expect a decision on our NDA by December 17, 2026.",
+   "source": "Corcept release, December 11, 2026 (Corcept investor site)",
+   "review": "Corcept resubmitted the NDA for relacorilant in hypercortisolism (Cushing's syndrome) in June 2026, after a December 2025 CRL. On December 11, 2026 Corcept said the FDA extended the PDUFA target action date by 90 days, from December 17, 2026 to March 17, 2027, saying it needed additional time to complete its review while negotiations on the product label were under way.",
+   "source_url": "https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug",
+   "source_quote": "extended the Prescription Drug User Fee Act (PDUFA) target action date for Corcept\u2019s New Drug Application (NDA) for relacorilant to treat patients with hypercortisolism by 90 days, to March 17, 2027",
    "runup_summary": null,
    "app_type": "NDA",
    "app_type_quote": "New Drug Application for relacorilant resubmitted",
    "filed_indication": "Cushing's syndrome",
    "indication_quote": "We resubmitted our New Drug Application (NDA) for relacorilant in Cushing\u2019s syndrome in June",
    "verified_at": "2026-12-06",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "prior_pdufa_date": "2026-12-17",
+   "date_provenance": "https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug",
+   "date_history": [
+    {
+     "date": "2026-12-17",
+     "changed": "2026-07-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort072926ex991pressrelease.htm",
+     "note": "original PDUFA target action date (resubmission)"
+    },
+    {
+     "date": "2027-03-17",
+     "changed": "2026-12-11",
+     "url": "https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug",
+     "why": "The FDA told Corcept it needed additional time to complete its review, while the two were in detailed negotiations on relacorilant's product label, and extended the target action date by 90 days; Corcept's release of December 11, 2026 states the new date is March 17, 2027."
+    }
+   ],
+   "source_note": "Extension found 2026-12-11 by the sponsor-feed watch; the date is the sponsor's own statement."
   },
-  "dm": "2026-12"
+  "dm": "2027-03"
  },
  {
   "id": "pdufa_rhhby_2026-12-18",
@@ -51745,7 +51762,7 @@ export default [
     }
    ],
    "nct_stated": "NCT03705234",
-   "review": "Novartis Ag reported this readout on 2026-11-23: “Twice-yearly Leqvio (inclisiran) reduced cardiovascular event risk in first outcomes study of an siRNA therapy in ASCVD” (press release).",
+   "review": "Novartis Ag reported this readout on 2026-11-23: \u201cTwice-yearly Leqvio (inclisiran) reduced cardiovascular event risk in first outcomes study of an siRNA therapy in ASCVD\u201d (press release).",
    "reported_source_url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd"
   }
  }
