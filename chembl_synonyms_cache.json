@@ -7273,5 +7273,44 @@
    "GDC-0199",
    "RG-7601"
   ]
+ },
+ "daratumumab": {
+  "name": "daratumumab",
+  "synonyms": [
+   "3003-005",
+   "Daratumumab component of darzalex faspro",
+   "Daratumumab-fihj",
+   "Darzalex",
+   "HuMax-CD38",
+   "HUMAX-CD 38",
+   "HUMAXCD38"
+  ]
+ },
+ "daratumumab-sc": {
+  "name": "daratumumab SC",
+  "synonyms": []
+ },
+ "gamgertamig": {
+  "name": "gamgertamig",
+  "synonyms": []
+ },
+ "nipocalimab": {
+  "name": "nipocalimab",
+  "synonyms": [
+   "JNJ-80202135",
+   "M-281",
+   "M281"
+  ]
+ },
+ "teclistamab": {
+  "name": "teclistamab",
+  "synonyms": [
+   "BCMAxCD3",
+   "Jnj 64007957",
+   "JNJ-64007957",
+   "Teclistamab cqyv",
+   "Teclistamab-cqyv",
+   "Tecvayli"
+  ]
  }
 }
