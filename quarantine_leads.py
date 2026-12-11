@@ -243,6 +243,9 @@ def acked_keys(here=HERE):
                 keys.add(f"{x['slug']}|{x['source']}")
             if x.get("ticker") and x.get("ap_date"):
                 keys.add(f"{x['ticker']}|{x['ap_date']}")
+                # fda_press leads print the bare "press:<link>" as their ack key (2026-12-11: #555 stayed open)
+                if str(x["ap_date"]).startswith("press:"):
+                    keys.add(str(x["ap_date"]))
     return keys
 
 

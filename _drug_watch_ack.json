@@ -166,13 +166,13 @@
    "slug": "abs-201-headline",
    "source": "fda-press:fda-approves-first-new-hormone-therapy-early-stage-breast-ca",
    "acked": "2026-12-11",
-   "reason": "Not this drug: FDA press release Nov 23, 2026 is the approval of Wilserdly (giredestrant, Roche) for early-stage ER+/HER2- breast cancer (FDA press RSS read 2026-12-11). ABS-201 is not named; matched only on 'headline', now in STOP."
+   "reason": "Not this drug: FDA press release Nov 23, 2026 is the approval of Wilserdly (giredestrant) for early-stage ER+/HER2- breast cancer (FDA press RSS read 2026-12-11; the FDA page names Genentech, a member of the Roche Group). ABS-201 is not named; matched only on 'headline', now in STOP."
   },
   {
    "slug": "alpha-lactalbumin-breast",
    "source": "fda-press:fda-approves-first-new-hormone-therapy-early-stage-breast-ca",
    "acked": "2026-12-11",
-   "reason": "Not this drug: FDA press release Nov 23, 2026 is the approval of Wilserdly (giredestrant, Roche) for early-stage ER+/HER2- breast cancer (FDA press RSS read 2026-12-11). Anixa's alpha-lactalbumin vaccine is not named; matched only on 'breast', now in STOP."
+   "reason": "Not this drug: FDA press release Nov 23, 2026 is the approval of Wilserdly (giredestrant) for early-stage ER+/HER2- breast cancer (FDA press RSS read 2026-12-11; the FDA page names Genentech, a member of the Roche Group). Anixa's alpha-lactalbumin vaccine is not named; matched only on 'breast', now in STOP."
   },
   {
    "slug": "abs-201-headline",
@@ -196,7 +196,7 @@
    "slug": "alpha-lactalbumin-breast",
    "source": "sponsor:RHHBY:2026-11-23",
    "acked": "2026-12-11",
-   "reason": "Not this drug: the Roche Nov 23, 2026 item is Wilserdly (giredestrant). FDA press release Nov 23, 2026 is the approval of Wilserdly (giredestrant, Roche) for early-stage ER+/HER2- breast cancer (FDA press RSS read 2026-12-11). Alpha-lactalbumin vaccine is Anixa's, not Roche's; matched only on 'breast', now in STOP."
+   "reason": "Not this drug: the Roche Nov 23, 2026 item is Wilserdly (giredestrant). FDA press release Nov 23, 2026 is the approval of Wilserdly (giredestrant) for early-stage ER+/HER2- breast cancer (FDA press RSS read 2026-12-11; the FDA page names Genentech, a member of the Roche Group). Alpha-lactalbumin vaccine is Anixa's, not Roche's; matched only on 'breast', now in STOP."
   }
  ]
 }
