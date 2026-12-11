@@ -50495,33 +50495,5 @@ export default [
    "review_type": "unstated",
    "verified_at": "2026-12-11"
   }
- },
- {
-  "id": "pdufa_aqst_2027-03-29",
-  "t": "AQST",
-  "company": "Aquestive Therapeutics, Inc.",
-  "d": "2027-03-29",
-  "dp": "day",
-  "name": "LIBERVANT (diazepam) buccal film - ages 6 to 11 label expansion (Type 9 NDA)",
-  "type": "PDUFA",
-  "ta": "Neurology",
-  "cap": "Small",
-  "st": "Upcoming",
-  "ua": "2026-12-11T05:49:48Z",
-  "url": "/pdufa/AQST-libervant-ages-6-11",
-  "_d": {
-   "indication": "acute treatment of seizure clusters, patients six to eleven years of age (label expansion)",
-   "event_slug": "AQST-libervant-ages-6-11",
-   "source": "Aquestive Q3 2026 results press release 2026-11-03",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/03/3394752/0/en/aquestive-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "source_quote": "The Company has also submitted a Type 9 NDA seeking to add patients six to eleven years of age to the label ... with a PDUFA goal date of March 29, 2027",
-   "source_note": "Found 2026-12-11 by an OMW sweep of sponsor releases (Nov 3 - Dec 11, 2026) and re-opened by an independent red-team pass; the date is the sponsor's own statement.",
-   "app_type": "NDA",
-   "app_type_quote": "The Company has also submitted a Type 9 NDA seeking to add patients six to eleven years of age to the label",
-   "filed_indication": "Acute treatment of seizure clusters, adding patients six to eleven years of age to the label",
-   "indication_quote": "seeking to add patients six to eleven years of age to the label",
-   "review_type": "unstated",
-   "verified_at": "2026-12-11"
-  }
  }
 ];
