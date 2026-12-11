@@ -7312,5 +7312,264 @@
    "Teclistamab-cqyv",
    "Tecvayli"
   ]
+ },
+ "4d-150": {
+  "name": "4D-150",
+  "synonyms": []
+ },
+ "abs-201": {
+  "name": "ABS-201",
+  "synonyms": []
+ },
+ "ateganosine": {
+  "name": "ateganosine",
+  "synonyms": [
+   "2'-deoxy-6-thioguanosine",
+   "2'-deoxythioguanosine",
+   "2'-desoxy-6-thioguanosine",
+   "6-thio-2'-deoxyguanosine",
+   "Ateganosina",
+   "Beta-2'-deoxythioguanosine",
+   "NSC-71261",
+   "Thio"
+  ]
+ },
+ "axs-05": {
+  "name": "AXS-05",
+  "synonyms": []
+ },
+ "azenosertib": {
+  "name": "azenosertib",
+  "synonyms": [
+   "ZN-C3"
+  ]
+ },
+ "bempikibart": {
+  "name": "bempikibart",
+  "synonyms": [
+   "ADX-914",
+   "BMS-986265"
+  ]
+ },
+ "buntanetap": {
+  "name": "buntanetap",
+  "synonyms": [
+   "ANVS-401",
+   "ANVS401",
+   "Phenserine, (+)-",
+   "Posiphen",
+   "R-phenserine"
+  ]
+ },
+ "claseprubart": {
+  "name": "claseprubart",
+  "synonyms": []
+ },
+ "clym116": {
+  "name": "CLYM116",
+  "synonyms": []
+ },
+ "denifanstat": {
+  "name": "denifanstat",
+  "synonyms": [
+   "ASC-40",
+   "Tvb 2640",
+   "TVB-2640"
+  ]
+ },
+ "dt-216p2": {
+  "name": "DT-216P2",
+  "synonyms": []
+ },
+ "ima402": {
+  "name": "IMA402",
+  "synonyms": []
+ },
+ "imlunestrant": {
+  "name": "imlunestrant",
+  "synonyms": [
+   "Ly 3484356",
+   "LY-3484356",
+   "LY3484356"
+  ]
+ },
+ "jade101": {
+  "name": "JADE101",
+  "synonyms": []
+ },
+ "kb111": {
+  "name": "KB111",
+  "synonyms": []
+ },
+ "kb408": {
+  "name": "KB408",
+  "synonyms": []
+ },
+ "kb801": {
+  "name": "KB801",
+  "synonyms": []
+ },
+ "kb803": {
+  "name": "KB803",
+  "synonyms": []
+ },
+ "ksi-101": {
+  "name": "KSI-101",
+  "synonyms": []
+ },
+ "licaminlimab": {
+  "name": "licaminlimab",
+  "synonyms": [
+   "ESBA-1622",
+   "ESBA1622",
+   "LME-636",
+   "LME636",
+   "OCS-02",
+   "SS2X3Y9DGM"
+  ]
+ },
+ "lorigerlimab": {
+  "name": "Lorigerlimab",
+  "synonyms": [
+   "AEX-1344",
+   "AEX1344",
+   "Mgd 019",
+   "MGD-019",
+   "MGD019"
+  ]
+ },
+ "mavorixafor": {
+  "name": "mavorixafor",
+  "synonyms": [
+   "Amd 070",
+   "AMD-070",
+   "AMD070",
+   "AMD-11070",
+   "AMD11070",
+   "Cxcr4 inhibitor x4p-001",
+   "X 4P-001",
+   "X4P-001"
+  ]
+ },
+ "mrm-3379": {
+  "name": "MRM-3379",
+  "synonyms": []
+ },
+ "mze782": {
+  "name": "MZE782",
+  "synonyms": []
+ },
+ "mze829": {
+  "name": "MZE829",
+  "synonyms": []
+ },
+ "navenibart": {
+  "name": "Navenibart",
+  "synonyms": [
+   "Star-0215"
+  ]
+ },
+ "neridronate": {
+  "name": "neridronate",
+  "synonyms": [
+   "Acide neridronique",
+   "Acido neridronico",
+   "Ahhexbp",
+   "Neridronic acid"
+  ]
+ },
+ "obicetrapib": {
+  "name": "obicetrapib",
+  "synonyms": [
+   "AMG-899",
+   "CASA",
+   "DEZ-001",
+   "TA-8995"
+  ]
+ },
+ "obudanersen": {
+  "name": "obudanersen",
+  "synonyms": [
+   "ION582 free acid",
+   "ION-582 FREE ACID"
+  ]
+ },
+ "orka-002": {
+  "name": "ORKA-002",
+  "synonyms": []
+ },
+ "ov329": {
+  "name": "OV329",
+  "synonyms": []
+ },
+ "pm577a": {
+  "name": "PM577a",
+  "synonyms": []
+ },
+ "rezpegaldesleukin": {
+  "name": "rezpegaldesleukin",
+  "synonyms": [
+   "Il-2 peg conjugate (nktr-358)",
+   "LY-3471851",
+   "LY3471851",
+   "NKTR-358",
+   "Rezpegaldesleukina",
+   "Rezpegaldesleukine"
+  ]
+ },
+ "rilparencel": {
+  "name": "rilparencel",
+  "synonyms": [
+   "Neo kidney augment (nka)"
+  ]
+ },
+ "sgt-212": {
+  "name": "SGT-212",
+  "synonyms": []
+ },
+ "sgt-501": {
+  "name": "SGT-501",
+  "synonyms": []
+ },
+ "solriamfetol": {
+  "name": "solriamfetol",
+  "synonyms": [
+   "ADX-N-05",
+   "JZP-110",
+   "R-228060",
+   "SKL-N-05",
+   "YKP-10A"
+  ]
+ },
+ "telitacicept": {
+  "name": "telitacicept",
+  "synonyms": []
+ },
+ "tsha-102": {
+  "name": "TSHA-102",
+  "synonyms": [
+   "Lonimecgene renparvovec",
+   "Lonimecgen renparvovec"
+  ]
+ },
+ "volixibat": {
+  "name": "volixibat",
+  "synonyms": [
+   "SAR-548304 FREE ACID"
+  ]
+ },
+ "zelicapavir": {
+  "name": "zelicapavir",
+  "synonyms": [
+   "Edp-938"
+  ]
+ },
+ "zovegalisib": {
+  "name": "zovegalisib",
+  "synonyms": [
+   "RLY 2608",
+   "RLY-2608",
+   "RLY2608"
+  ]
  }
 }

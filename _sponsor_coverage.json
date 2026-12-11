@@ -47,17 +47,6 @@
    ],
    "cik": 1622229
   },
-  "CORT": {
-   "company": "Corcept Therapeutics Inc",
-   "goals": [
-    "2026-12-17"
-   ],
-   "channels": [
-    "edgar_8k",
-    "fda_feeds"
-   ],
-   "cik": 1088856
-  },
   "DYN": {
    "company": "Dyne Therapeutics, Inc.",
    "goals": [

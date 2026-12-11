@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 712,
-"last_sha": "ab04d0c3eea25b4855cc3826def8be8376c88963",
-"last_ts": "2026-12-11 12:34 ET",
+"versions": 714,
+"last_sha": "3b44b52b9ebd24fb8a17328f503ca8ef1a7e8f77",
+"last_ts": "2026-12-11 13:07 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -44298,6 +44298,30 @@
 "name": "inclisiran (Leqvio) Phase 3 ORION-4 Topline results",
 "st_was": "",
 "st_now": "Reported"
+},
+{
+"sha": "5f8dc6e66453d29bbb80e9b96e1d0e6201873334",
+"ts": "2026-12-11 12:49 ET",
+"id": "pdufa_cort_2026-12-17",
+"field": "d",
+"old": "2026-12-17",
+"new": "2027-03-17",
+"t": "CORT",
+"name": "Relacorilant - (GRACE resubmission)",
+"st_was": "Upcoming",
+"st_now": "Upcoming"
+},
+{
+"sha": "5f8dc6e66453d29bbb80e9b96e1d0e6201873334",
+"ts": "2026-12-11 12:49 ET",
+"id": "pdufa_cort_2026-12-17",
+"field": "source_url",
+"old": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort072926ex991pressrelease.htm",
+"new": "https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug",
+"t": "CORT",
+"name": "Relacorilant - (GRACE resubmission)",
+"st_was": "Upcoming",
+"st_now": "Upcoming"
 }
 ]
 }

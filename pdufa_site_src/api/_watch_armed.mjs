@@ -376,7 +376,7 @@ export default {
    "cik": 1088856,
    "cls": [],
    "company": "Corcept Therapeutics Inc",
-   "d": "2026-12-17",
+   "d": "2027-03-17",
    "feeds": [],
    "forms": [],
    "id": "pdufa_cort_2026-12-17",
