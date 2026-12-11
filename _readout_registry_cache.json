@@ -1090,7 +1090,7 @@
   },
   "NCT06500702": {
    "status": "RECRUITING",
-   "pcd": "2026-12-23",
+   "pcd": "2027-06-22",
    "conditions": [
     "Focal Segmental Glomerulosclerosis",
     "Glomerulonephritis Minimal Lesion"
@@ -1541,6 +1541,19 @@
    "interventions": [
     "ABP 938 8 mg",
     "Aflibercept (US) 8 mg"
+   ],
+   "checked": "2026-12-11"
+  },
+  "NCT04756726": {
+   "status": "ACTIVE_NOT_RECRUITING",
+   "pcd": "2027-01-31",
+   "conditions": [
+    "Multiple Myeloma",
+    "Lymphoma, Non-Hodgkin's"
+   ],
+   "interventions": [
+    "cemsidomide",
+    "Dexamethasone Oral"
    ],
    "checked": "2026-12-11"
   }

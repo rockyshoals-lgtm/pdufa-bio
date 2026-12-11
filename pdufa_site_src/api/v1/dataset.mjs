@@ -761,7 +761,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESC",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-08-31",
    "location": "Munich, DE",
@@ -797,7 +797,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ERS",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-09-09",
    "location": "Barcelona, ES",
@@ -882,7 +882,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WCLC",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-09-15",
    "location": "Seoul, KR",
@@ -2782,7 +2782,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AACR-PANC",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-09-28",
    "location": "San Diego, US",
@@ -2811,7 +2811,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASTRO",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-09-30",
    "location": "Boston, US",
@@ -2847,7 +2847,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/EASD",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-10-02",
    "location": "Milan, IT",
@@ -2897,7 +2897,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WMS",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-10-03",
    "location": "Hiroshima, JP",
@@ -2918,7 +2918,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AAO",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-10-12",
    "location": "New Orleans, US",
@@ -2939,7 +2939,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACG",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-10-14",
    "location": "Nashville, US",
@@ -2960,7 +2960,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASBMR",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-10-12",
    "location": "Boston, US",
@@ -2989,7 +2989,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASN",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-10-25",
    "location": "Denver, US",
@@ -3025,7 +3025,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-10-23",
    "location": "Toronto, CA",
@@ -3082,7 +3082,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/IDWeek",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-10-24",
    "location": "Washington DC, US",
@@ -3103,7 +3103,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-10-27",
    "location": "Madrid, ES",
@@ -3251,7 +3251,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SITC",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-11-08",
    "location": "Phoenix, US",
@@ -3505,7 +3505,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AASLD",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-11-09",
    "location": "Denver, US",
@@ -3541,7 +3541,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACR",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-11-11",
    "location": "Orlando, US",
@@ -3577,7 +3577,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AHA",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-11-09",
    "location": "Chicago, US",
@@ -3598,7 +3598,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACAAI",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-11-16",
    "location": "Phoenix, US",
@@ -3619,7 +3619,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SNO",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-11-15",
    "location": "Philadelphia, US",
@@ -3640,7 +3640,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-11-17",
    "location": "National Harbor, US",
@@ -3669,7 +3669,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/CTAD",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-11-19",
    "location": "Boston, US",
@@ -3698,7 +3698,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ENA",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-11-20",
    "location": "Barcelona, ES",
@@ -4586,220 +4586,6 @@ export default [
   "dm": "2026-09"
  },
  {
-  "id": "readout_cccc_2026-09-15",
-  "t": "CCCC",
-  "company": "C4 Therapeutics, Inc.",
-  "d": "2026-09-15",
-  "dp": "month",
-  "name": "Cemsidomide",
-  "type": "Readout",
-  "ta": "Hematology",
-  "cap": "",
-  "st": "Estimated",
-  "url": "https://clinicaltrials.gov/study/NCT04756726",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": {
-    "nct": "NCT04756726",
-    "status": "active_not_recruiting",
-    "pcd": "2026-09-30",
-    "pcd_type": "estimated",
-    "updated": "2026-03-24",
-    "ongoing": true,
-    "title": "A Phase 1/2 Open-Label Multi-Center Study to Characterize the Safety and Tolerability of CFT7455 in Subjects With Relapsed/Refractory Non-Hodgkin's Lymphoma or Multiple Myeloma",
-    "brief_title": "Study to Assess the Safety and Tolerability of CFT7455 in Relapsed/Refractory Non-Hodgkin's Lymphoma or Multiple Myeloma"
-   },
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "source_url": "https://clinicaltrials.gov/study/NCT04756726",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "8 sponsor press releases (FMP) through 2026-12-10"
-   }
-  },
-  "dm": "2026-09"
- },
- {
-  "id": "readout_cslly_2026-10-15",
-  "t": "CSLLY",
-  "company": "Csl Ltd",
-  "d": "2026-09-15",
-  "dp": "month",
-  "name": "Recombinant Single-Chain Factor Viii",
-  "type": "Readout",
-  "ta": "Hematology",
-  "cap": "",
-  "st": "Estimated",
-  "url": "https://clinicaltrials.gov/study/NCT06738485",
-  "ua": "2026-10-23T14:53:31Z",
-  "_d": {
-   "nct_id": {
-    "nct": "NCT06738485",
-    "status": "completed",
-    "pcd": "2026-09-23",
-    "pcd_type": "actual",
-    "updated": "2026-10-22",
-    "ongoing": false,
-    "title": "A Phase 3, Open-label, Multicenter, Pharmacokinetics, Efficacy, and Safety Study of a Recombinant Single-chain Factor VIII (rVIII-SingleChain) in Chinese Previously Treated Patients (PTPs) With Hemophilia A",
-    "brief_title": "Recombinant Single-chain Factor VIII (rVIII-SingleChain) in Chinese Participants With Hemophilia A Previously Treated With FVIII Products"
-   },
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "source_url": "https://clinicaltrials.gov/study/NCT06738485",
-   "ta_basis": "ClinicalTrials.gov conditions: Congenital Hemophilia A",
-   "date_history": [
-    {
-     "date": "2026-10-15",
-     "note": "date the row was keyed on when created"
-    },
-    {
-     "date": "2026-09-15",
-     "changed": "2026-10-23",
-     "why": "ClinicalTrials.gov's primary-completion date for NCT06738485 is now 2026-09-23 (actual; registry status completed, record updated 2026-10-22); the row's window moved from 2026-10 to 2026-09 on 2026-10-23. /readouts defines an estimated date as that registry window, so the row follows it."
-    }
-   ],
-   "registry": {
-    "overall_status": "COMPLETED",
-    "primary_completion": "2026-09-23",
-    "primary_completion_type": "ACTUAL",
-    "results_first_submitted": null,
-    "checked": "2026-12-11",
-    "source_url": "https://clinicaltrials.gov/study/NCT06738485"
-   },
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "5 sponsor press releases (FMP) through 2026-12-10; ClinicalTrials.gov 2026-12-10"
-   }
-  },
-  "dm": "2026-09"
- },
- {
-  "id": "readout_ibrx_2026-09-15",
-  "t": "IBRX",
-  "company": "ImmunityBio, Inc.",
-  "d": "2026-09-15",
-  "dp": "month",
-  "name": "ALT-803",
-  "type": "Readout",
-  "ta": "Oncology",
-  "cap": "",
-  "st": "Estimated",
-  "url": "https://clinicaltrials.gov/study/NCT02138734",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": {
-    "nct": "NCT02138734",
-    "status": "active_not_recruiting",
-    "pcd": "2026-09-30",
-    "pcd_type": "estimated",
-    "updated": "2026-03-26",
-    "ongoing": true,
-    "title": "A Study of Intravesical Bacillus Calmette-Guerin (BCG) in Combination With ALT-803 (N-803) in Patients With Non-Muscle Invasive Bladder Cancer",
-    "brief_title": "A Study of Intravesical BCG in Combination With ALT-803 in Patients With Non-Muscle Invasive Bladder Cancer"
-   },
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "source_url": "https://clinicaltrials.gov/study/NCT02138734",
-   "resolution": {
-    "state": "sponsor_release",
-    "date": "2026-11-09",
-    "headline": "ImmunityBio Announces ANKTIVA Plus BCG Meets Primary Endpoint in BCG-Na\u00efve Non-Muscle Invasive Bladder Cancer Randomized QUILT-2.005 Trial",
-    "url": "https://www.businesswire.com/news/home/20261109448906/en/",
-    "checked": "2026-12-11",
-    "reviewed": "2026-12-11",
-    "basis": "read by hand 2026-12-11: the release says \u201cThe chemotherapy-free combination demonstrated a statistically significant improvement in efficacy compared with BCG alone\u201d; the release names QUILT-2.005 (NCT02138734); the result is the final primary-endpoint analysis of Cohort A, patients with carcinoma in situ; the daily headline matcher had not tied it to this row"
-   }
-  },
-  "dm": "2026-09"
- },
- {
-  "id": "readout_immp_2026-09-15",
-  "t": "IMMP",
-  "company": "IMMUTEP Ltd",
-  "d": "2026-09-15",
-  "dp": "month",
-  "name": "eftilagimod alfa",
-  "type": "Readout",
-  "ta": "Oncology",
-  "cap": "",
-  "st": "Estimated",
-  "url": "https://clinicaltrials.gov/study/NCT03252938",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": {
-    "nct": "NCT03252938",
-    "status": "active_not_recruiting",
-    "pcd": "2026-09-30",
-    "pcd_type": "estimated",
-    "updated": "2026-02-18",
-    "ongoing": true,
-    "title": "An Explorative, Open-labeled, Phase I Study to Evaluate the Feasibility and the Safety of IMP321 in Combination With Immunotherapeutic/Targeted/Chemotherapeutic Agents or Via New Routes of Application in Advanced Stage Solid Tumors",
-    "brief_title": "Feasibility and Safety of IMP321 (Eftilagimod Alpha) for Advanced Stage Solid Tumors"
-   },
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "source_url": "https://clinicaltrials.gov/study/NCT03252938",
-   "ta_basis": "ClinicalTrials.gov conditions: Solid Tumors, Peritoneal Carcinomatosis, NSCLC Adenocarcinoma, Urothelial Carcinoma",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "251 sponsor press releases (FMP) through 2026-12-10"
-   }
-  },
-  "dm": "2026-09"
- },
- {
-  "id": "readout_kpti_2026-09-15",
-  "t": "KPTI",
-  "company": "Karyopharm Therapeutics Inc.",
-  "d": "2026-09-15",
-  "dp": "month",
-  "name": "Selinexor",
-  "type": "Readout",
-  "ta": "Hematology",
-  "cap": "",
-  "st": "Estimated",
-  "url": "https://clinicaltrials.gov/study/NCT04562870",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": {
-    "nct": "NCT04562870",
-    "status": "terminated",
-    "pcd": "2026-09-15",
-    "pcd_type": "actual",
-    "updated": "2026-11-30",
-    "ongoing": false,
-    "title": "A Phase 2, Randomized, Open-Label, Multicenter Study to Evaluate Safety and Efficacy of Single Agent Selinexor Versus Treatment of Physician's Choice in Patients With Previously Treated Myelofibrosis",
-    "brief_title": "A Study to Evaluate Single Agent Selinexor Versus Physician's Choice in Participants With Previously Treated Myelofibrosis"
-   },
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "source_url": "https://clinicaltrials.gov/study/NCT04562870",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-04",
-    "searched": "33 sponsor press releases (FMP) through 2026-12-04"
-   },
-   "registry_note": "ClinicalTrials.gov records NCT04562870 as terminated as of 2026-12-11, with primary completion 2026-09-15 (actual). A terminated or withdrawn trial may never produce the readout this row anticipated. We have not seen a sponsor statement and record no outcome.",
-   "registry": {
-    "overall_status": "TERMINATED",
-    "primary_completion": "2026-09-15",
-    "primary_completion_type": "ACTUAL",
-    "results_first_submitted": null,
-    "checked": "2026-12-11",
-    "source_url": "https://clinicaltrials.gov/study/NCT04562870"
-   }
-  },
-  "dm": "2026-09"
- },
- {
   "id": "conf_aes_2026-12-04",
   "t": "AES",
   "company": "American Epilepsy Society Annual Meeting",
@@ -4811,7 +4597,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AES",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-12-08",
    "location": "Denver, US",
@@ -4868,7 +4654,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-12-06",
    "location": "Singapore, SG",
@@ -4897,7 +4683,7 @@ export default [
   "cap": "",
   "st": "In progress",
   "url": "/conference/SABCS",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-12-11",
    "location": "San Antonio, US",
@@ -5080,7 +4866,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASH",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-12-15",
    "location": "New Orleans, US",
@@ -5501,7 +5287,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-IO",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2026-12-16",
    "location": "London, UK",
@@ -5544,7 +5330,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/JPM",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-01-14",
    "location": "San Francisco, US",
@@ -5625,6 +5411,231 @@ export default [
   }
  },
  {
+  "id": "readout_cccc_2026-09-15",
+  "t": "CCCC",
+  "company": "C4 Therapeutics, Inc.",
+  "d": "2027-01-15",
+  "dp": "month",
+  "name": "Cemsidomide",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Estimated",
+  "url": "https://clinicaltrials.gov/study/NCT04756726",
+  "ua": "2026-12-11T14:59:56Z",
+  "_d": {
+   "nct_id": {
+    "nct": "NCT04756726",
+    "status": "active_not_recruiting",
+    "pcd": "2027-01-31",
+    "pcd_type": "estimated",
+    "updated": "2026-12-10",
+    "ongoing": true,
+    "title": "A Phase 1/2 Open-Label Multi-Center Study to Characterize the Safety and Tolerability of CFT7455 in Subjects With Relapsed/Refractory Non-Hodgkin's Lymphoma or Multiple Myeloma",
+    "brief_title": "Study to Assess the Safety and Tolerability of CFT7455 in Relapsed/Refractory Non-Hodgkin's Lymphoma or Multiple Myeloma"
+   },
+   "indication": null,
+   "market_cap_usd": null,
+   "source": "trial-estimate (not company-confirmed)",
+   "source_url": "https://clinicaltrials.gov/study/NCT04756726",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-10",
+    "searched": "8 sponsor press releases (FMP) through 2026-12-10"
+   },
+   "date_history": [
+    {
+     "date": "2026-09-15",
+     "note": "date the row was keyed on when created"
+    },
+    {
+     "date": "2027-01-15",
+     "changed": "2026-12-11",
+     "why": "ClinicalTrials.gov's primary-completion date for NCT04756726 is now 2027-01-31 (estimated; registry status active_not_recruiting, record updated 2026-12-10); the row's window moved from 2026-09 to 2027-01 on 2026-12-11. /readouts defines an estimated date as that registry window, so the row follows it."
+    }
+   ]
+  },
+  "dm": "2027-01"
+ },
+ {
+  "id": "readout_cslly_2026-10-15",
+  "t": "CSLLY",
+  "company": "Csl Ltd",
+  "d": "2026-09-15",
+  "dp": "month",
+  "name": "Recombinant Single-Chain Factor Viii",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Estimated",
+  "url": "https://clinicaltrials.gov/study/NCT06738485",
+  "ua": "2026-10-23T14:53:31Z",
+  "_d": {
+   "nct_id": {
+    "nct": "NCT06738485",
+    "status": "completed",
+    "pcd": "2026-09-23",
+    "pcd_type": "actual",
+    "updated": "2026-10-22",
+    "ongoing": false,
+    "title": "A Phase 3, Open-label, Multicenter, Pharmacokinetics, Efficacy, and Safety Study of a Recombinant Single-chain Factor VIII (rVIII-SingleChain) in Chinese Previously Treated Patients (PTPs) With Hemophilia A",
+    "brief_title": "Recombinant Single-chain Factor VIII (rVIII-SingleChain) in Chinese Participants With Hemophilia A Previously Treated With FVIII Products"
+   },
+   "indication": null,
+   "market_cap_usd": null,
+   "source": "trial-estimate (not company-confirmed)",
+   "source_url": "https://clinicaltrials.gov/study/NCT06738485",
+   "ta_basis": "ClinicalTrials.gov conditions: Congenital Hemophilia A",
+   "date_history": [
+    {
+     "date": "2026-10-15",
+     "note": "date the row was keyed on when created"
+    },
+    {
+     "date": "2026-09-15",
+     "changed": "2026-10-23",
+     "why": "ClinicalTrials.gov's primary-completion date for NCT06738485 is now 2026-09-23 (actual; registry status completed, record updated 2026-10-22); the row's window moved from 2026-10 to 2026-09 on 2026-10-23. /readouts defines an estimated date as that registry window, so the row follows it."
+    }
+   ],
+   "registry": {
+    "overall_status": "COMPLETED",
+    "primary_completion": "2026-09-23",
+    "primary_completion_type": "ACTUAL",
+    "results_first_submitted": null,
+    "checked": "2026-12-11",
+    "source_url": "https://clinicaltrials.gov/study/NCT06738485"
+   },
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-10",
+    "searched": "5 sponsor press releases (FMP) through 2026-12-10; ClinicalTrials.gov 2026-12-10"
+   }
+  },
+  "dm": "2026-09"
+ },
+ {
+  "id": "readout_ibrx_2026-09-15",
+  "t": "IBRX",
+  "company": "ImmunityBio, Inc.",
+  "d": "2026-09-15",
+  "dp": "month",
+  "name": "ALT-803",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Estimated",
+  "url": "https://clinicaltrials.gov/study/NCT02138734",
+  "ua": "2026-07-11T15:23:27Z",
+  "_d": {
+   "nct_id": {
+    "nct": "NCT02138734",
+    "status": "active_not_recruiting",
+    "pcd": "2026-09-30",
+    "pcd_type": "estimated",
+    "updated": "2026-03-26",
+    "ongoing": true,
+    "title": "A Study of Intravesical Bacillus Calmette-Guerin (BCG) in Combination With ALT-803 (N-803) in Patients With Non-Muscle Invasive Bladder Cancer",
+    "brief_title": "A Study of Intravesical BCG in Combination With ALT-803 in Patients With Non-Muscle Invasive Bladder Cancer"
+   },
+   "indication": null,
+   "market_cap_usd": null,
+   "source": "trial-estimate (not company-confirmed)",
+   "source_url": "https://clinicaltrials.gov/study/NCT02138734",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-11-09",
+    "headline": "ImmunityBio Announces ANKTIVA Plus BCG Meets Primary Endpoint in BCG-Na\u00efve Non-Muscle Invasive Bladder Cancer Randomized QUILT-2.005 Trial",
+    "url": "https://www.businesswire.com/news/home/20261109448906/en/",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "read by hand 2026-12-11: the release says \u201cThe chemotherapy-free combination demonstrated a statistically significant improvement in efficacy compared with BCG alone\u201d; the release names QUILT-2.005 (NCT02138734); the result is the final primary-endpoint analysis of Cohort A, patients with carcinoma in situ; the daily headline matcher had not tied it to this row"
+   }
+  },
+  "dm": "2026-09"
+ },
+ {
+  "id": "readout_immp_2026-09-15",
+  "t": "IMMP",
+  "company": "IMMUTEP Ltd",
+  "d": "2026-09-15",
+  "dp": "month",
+  "name": "eftilagimod alfa",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Estimated",
+  "url": "https://clinicaltrials.gov/study/NCT03252938",
+  "ua": "2026-07-11T15:23:27Z",
+  "_d": {
+   "nct_id": {
+    "nct": "NCT03252938",
+    "status": "active_not_recruiting",
+    "pcd": "2026-09-30",
+    "pcd_type": "estimated",
+    "updated": "2026-02-18",
+    "ongoing": true,
+    "title": "An Explorative, Open-labeled, Phase I Study to Evaluate the Feasibility and the Safety of IMP321 in Combination With Immunotherapeutic/Targeted/Chemotherapeutic Agents or Via New Routes of Application in Advanced Stage Solid Tumors",
+    "brief_title": "Feasibility and Safety of IMP321 (Eftilagimod Alpha) for Advanced Stage Solid Tumors"
+   },
+   "indication": null,
+   "market_cap_usd": null,
+   "source": "trial-estimate (not company-confirmed)",
+   "source_url": "https://clinicaltrials.gov/study/NCT03252938",
+   "ta_basis": "ClinicalTrials.gov conditions: Solid Tumors, Peritoneal Carcinomatosis, NSCLC Adenocarcinoma, Urothelial Carcinoma",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-10",
+    "searched": "251 sponsor press releases (FMP) through 2026-12-10"
+   }
+  },
+  "dm": "2026-09"
+ },
+ {
+  "id": "readout_kpti_2026-09-15",
+  "t": "KPTI",
+  "company": "Karyopharm Therapeutics Inc.",
+  "d": "2026-09-15",
+  "dp": "month",
+  "name": "Selinexor",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Estimated",
+  "url": "https://clinicaltrials.gov/study/NCT04562870",
+  "ua": "2026-07-11T15:23:27Z",
+  "_d": {
+   "nct_id": {
+    "nct": "NCT04562870",
+    "status": "terminated",
+    "pcd": "2026-09-15",
+    "pcd_type": "actual",
+    "updated": "2026-11-30",
+    "ongoing": false,
+    "title": "A Phase 2, Randomized, Open-Label, Multicenter Study to Evaluate Safety and Efficacy of Single Agent Selinexor Versus Treatment of Physician's Choice in Patients With Previously Treated Myelofibrosis",
+    "brief_title": "A Study to Evaluate Single Agent Selinexor Versus Physician's Choice in Participants With Previously Treated Myelofibrosis"
+   },
+   "indication": null,
+   "market_cap_usd": null,
+   "source": "trial-estimate (not company-confirmed)",
+   "source_url": "https://clinicaltrials.gov/study/NCT04562870",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-04",
+    "searched": "33 sponsor press releases (FMP) through 2026-12-04"
+   },
+   "registry_note": "ClinicalTrials.gov records NCT04562870 as terminated as of 2026-12-11, with primary completion 2026-09-15 (actual). A terminated or withdrawn trial may never produce the readout this row anticipated. We have not seen a sponsor statement and record no outcome.",
+   "registry": {
+    "overall_status": "TERMINATED",
+    "primary_completion": "2026-09-15",
+    "primary_completion_type": "ACTUAL",
+    "results_first_submitted": null,
+    "checked": "2026-12-11",
+    "source_url": "https://clinicaltrials.gov/study/NCT04562870"
+   }
+  },
+  "dm": "2026-09"
+ },
+ {
   "id": "conf_asco gi_2027-01-21",
   "t": "ASCO GI",
   "company": "ASCO Gastrointestinal Cancers Symposium",
@@ -5636,7 +5647,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GI",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-01-23",
    "location": "San Francisco, US",
@@ -5657,7 +5668,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WORLD",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-02-04",
    "location": "San Diego, US",
@@ -5678,7 +5689,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISC",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-02-12",
    "location": "Houston, US",
@@ -5699,7 +5710,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GU",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-02-13",
    "location": "San Francisco, US",
@@ -5720,7 +5731,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAAAI",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-02-22",
    "location": "New Orleans, US",
@@ -5741,7 +5752,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATTD",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-03-06",
    "location": "Paris, FR",
@@ -5762,7 +5773,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECCO",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-03-06",
    "location": "Copenhagen, DK",
@@ -5783,7 +5794,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADPD",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-03-20",
    "location": "Barcelona, ES",
@@ -5804,7 +5815,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAD",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-03-23",
    "location": "San Francisco, US",
@@ -5825,7 +5836,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAU",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-03-22",
    "location": "Amsterdam, NL",
@@ -5846,7 +5857,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/CROI",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-03-24",
    "location": "San Diego, US",
@@ -7420,7 +7431,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-04-07",
    "location": "Orlando, US",
@@ -7441,7 +7452,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESCMID",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-04-13",
    "location": "Stockholm, SE",
@@ -7462,7 +7473,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACC",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-04-12",
    "location": "Houston, US",
@@ -7483,7 +7494,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAN",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-05-05",
    "location": "Washington DC, US",
@@ -7504,7 +7515,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/APA",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-05-05",
    "location": "New York, US",
@@ -7525,7 +7536,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASGCT",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-05-07",
    "location": "Philadelphia, US",
@@ -7546,7 +7557,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Breast",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-05-14",
    "location": "Milan, IT",
@@ -7567,7 +7578,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/HRS",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-05-16",
    "location": "San Francisco, US",
@@ -7588,7 +7599,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATS",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-05-19",
    "location": "New Orleans, US",
@@ -7609,7 +7620,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/DDW",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-05-18",
    "location": "Washington DC, US",
@@ -7630,7 +7641,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AUA",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-05-24",
    "location": "San Diego, US",
@@ -7651,7 +7662,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERA",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-06-06",
    "location": "Rotterdam, NL",
@@ -7672,7 +7683,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-06-08",
    "location": "Chicago, US",
@@ -7693,7 +7704,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENDO",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-06-07",
    "location": "Toronto, CA",
@@ -7714,7 +7725,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EULAR",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-06-12",
    "location": "Berlin, DE",
@@ -7735,7 +7746,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EHA",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-06-13",
    "location": "Barcelona, ES",
@@ -7756,7 +7767,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAN",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-06-15",
    "location": "Gothenburg, SE",
@@ -7777,7 +7788,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASL",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-06-19",
    "location": "London, UK",
@@ -7798,7 +7809,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADA",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-06-21",
    "location": "Washington DC, US",
@@ -7819,7 +7830,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISTH",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-06-30",
    "location": "Vancouver, CA",
@@ -7840,7 +7851,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAIC",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-07-21",
    "location": "Chicago, US",
@@ -7861,7 +7872,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESC",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-08-30",
    "location": "Milan, IT",
@@ -7882,7 +7893,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR-PANC",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-09-11",
    "location": "Boston, US",
@@ -7903,7 +7914,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERS",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-09-14",
    "location": "Milan, IT",
@@ -7924,7 +7935,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WCLC",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-09-14",
    "location": "Denver, US",
@@ -7945,7 +7956,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-09-21",
    "location": "Barcelona, ES",
@@ -7966,7 +7977,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASTRO",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-09-22",
    "location": "Chicago, US",
@@ -7987,7 +7998,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASD",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-09-24",
    "location": "Budapest, HU",
@@ -8008,7 +8019,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WMS",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-10-02",
    "location": "Helsinki, FI",
@@ -8029,7 +8040,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-10-08",
    "location": "Vienna, AT",
@@ -8050,7 +8061,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/IDWeek",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-10-09",
    "location": "Boston, US",
@@ -8071,7 +8082,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASBMR",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-10-18",
    "location": "Toronto, CA",
@@ -8092,7 +8103,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENA",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-10-30",
    "location": "Chicago, US",
@@ -8113,7 +8124,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASN",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-10-31",
    "location": "San Diego, US",
@@ -8134,7 +8145,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACR",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-11-03",
    "location": "San Francisco, US",
@@ -8155,7 +8166,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SITC",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-11-07",
    "location": "National Harbor, US",
@@ -8176,7 +8187,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AHA",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-11-08",
    "location": "Boston, US",
@@ -8197,7 +8208,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-11-10",
    "location": "Orlando, US",
@@ -8218,7 +8229,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACAAI",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-11-15",
    "location": "Nashville, US",
@@ -8239,7 +8250,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAO",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-11-15",
    "location": "Las Vegas, US",
@@ -8260,7 +8271,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AASLD",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-11-16",
    "location": "Philadelphia, US",
@@ -8281,7 +8292,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SNO",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-11-21",
    "location": "Phoenix, US",
@@ -8302,7 +8313,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AES",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-12-07",
    "location": "Baltimore, US",
@@ -8323,7 +8334,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-12-05",
    "location": "Singapore, SG",
@@ -8344,7 +8355,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/CTAD",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-12-10",
    "location": "Barcelona, ES",
@@ -8365,7 +8376,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SABCS",
-  "ua": "2026-12-11T14:29:41Z",
+  "ua": "2026-12-11T15:04:45Z",
   "_d": {
    "end": "2027-12-10",
    "location": "San Antonio, US",
@@ -9705,9 +9716,9 @@ export default [
    "guided_label": "tau PET imaging data expected Q4 2026",
    "guided_form": "8-K",
    "guided_filed": "2026-11-05",
-   "guidance_text": "The last patient visit is complete, and Voyager continues to expect tau positron emission tomography (PET) imaging efficacy data in Q4 2026 from the multiple ascending dose (MAD) clinical trial in participants with Alzheimer’s disease (AD).",
+   "guidance_text": "The last patient visit is complete, and Voyager continues to expect tau positron emission tomography (PET) imaging efficacy data in Q4 2026 from the multiple ascending dose (MAD) clinical trial in participants with Alzheimer\u2019s disease (AD).",
    "red_team": "2026-11-18: stale-window check; source re-opened by an independent red-team pass. ",
-   "review": "Voyager Therapeutics, Inc. reported this readout on 2026-12-10: “today announced topline results from the multiple ascending dose (MAD) trial evaluating VY7523” (press release).",
+   "review": "Voyager Therapeutics, Inc. reported this readout on 2026-12-10: \u201ctoday announced topline results from the multiple ascending dose (MAD) trial evaluating VY7523\u201d (press release).",
    "reported_source_url": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose",
    "program": "VY7523"
   }
@@ -11425,7 +11436,7 @@ export default [
   "id": "readout_sny_2026-12-15",
   "t": "SNY",
   "company": "Sanofi",
-  "d": "2026-12-15",
+  "d": "2027-06-15",
   "dp": "month",
   "name": "Rilzabrutinib",
   "type": "Readout",
@@ -11433,14 +11444,14 @@ export default [
   "cap": "",
   "st": "Estimated",
   "url": "https://clinicaltrials.gov/study/NCT06500702",
-  "ua": "2026-07-11T15:23:27Z",
+  "ua": "2026-12-11T15:00:04Z",
   "_d": {
    "nct_id": {
     "nct": "NCT06500702",
     "status": "recruiting",
-    "pcd": "2026-12-23",
+    "pcd": "2027-06-22",
     "pcd_type": "estimated",
-    "updated": "2026-11-09",
+    "updated": "2026-12-10",
     "ongoing": true,
     "title": "A Parallel-group Treatment, Phase 2a, Multicenter, Randomized, Double-blind, Placebo-controlled Umbrella Study to Evaluate the Efficacy and Safety of Frexalimab, Brivekimig, and Rilzabrutinib in Participants Aged 16 to 75 Years With Primary Focal Segmental Glomerulosclerosis (FSGS) or Minimal Change Disease (MCD)",
     "brief_title": "A Study to Evaluate the Efficacy and Safety of Frexalimab, Brivekimig, or Rilzabrutinib in Participants Aged 16 to 75 Years With Primary Focal Segmental Glomerulosclerosis or Minimal Change Disease"
@@ -11449,9 +11460,20 @@ export default [
    "market_cap_usd": null,
    "source": "trial-estimate (not company-confirmed)",
    "source_url": "https://clinicaltrials.gov/study/NCT06500702",
-   "ta_basis": "ClinicalTrials.gov conditions: Focal Segmental Glomerulosclerosis, Glomerulonephritis Minimal Lesion"
+   "ta_basis": "ClinicalTrials.gov conditions: Focal Segmental Glomerulosclerosis, Glomerulonephritis Minimal Lesion",
+   "date_history": [
+    {
+     "date": "2026-12-15",
+     "note": "date the row was keyed on when created"
+    },
+    {
+     "date": "2027-06-15",
+     "changed": "2026-12-11",
+     "why": "ClinicalTrials.gov's primary-completion date for NCT06500702 is now 2027-06-22 (estimated; registry status recruiting, record updated 2026-12-10); the row's window moved from 2026-12 to 2027-06 on 2026-12-11. /readouts defines an estimated date as that registry window, so the row follows it."
+    }
+   ]
   },
-  "dm": "2026-12"
+  "dm": "2027-06"
  },
  {
   "id": "readout_supn_2026-12-15",
@@ -23319,7 +23341,7 @@ export default [
     {
      "date": "2027-01-31",
      "changed": "2026-12-11",
-     "why": "Re-sourced to the company's newest statement (press release 2026-12-10): “January 2027”. Was 2026-12-31 (year)."
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-10): \u201cJanuary 2027\u201d. Was 2026-12-31 (year)."
     }
    ],
    "ta_basis": "Company release: indication stated as Second-line RAS-mutant, microsatellite-stable metastatic colorectal cancer",
@@ -26391,7 +26413,7 @@ export default [
   "company": "BioNTech SE",
   "d": "2027-12-31",
   "dp": "year",
-  "name": "Gotistobart (BNT316/ONC-392) Phase 3 PRESERVE-003 (stage 2) Second interim analysis of…",
+  "name": "Gotistobart (BNT316/ONC-392) Phase 3 PRESERVE-003 (stage 2) Second interim analysis of\u2026",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -38531,7 +38553,7 @@ export default [
     {
      "date": "2026-12-14",
      "changed": "2026-12-11",
-     "why": "Re-sourced to the company's newest statement (press release 2026-12-10): “December 14, 2026 (ASH 2026)”. Was 2026-12-31 (month)."
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-10): \u201cDecember 14, 2026 (ASH 2026)\u201d. Was 2026-12-31 (month)."
     }
    ],
    "ta_basis": "Company release: indication stated as AML (relapsed/refractory)",
@@ -51407,14 +51429,14 @@ export default [
    "trial": "APOLLO (Phase 3)",
    "guided_precision": "day",
    "guided_window": "2026-12-15",
-   "guided_label": "Tuesday, December 15, 8:00 – 8:15am CT",
+   "guided_label": "Tuesday, December 15, 8:00 \u2013 8:15am CT",
    "guided_form": "press release",
    "guided_filed": "2026-12-07",
    "guidance_text": "Topline Results of APOLLO: A phase 3, randomized, double-blind, placebo-controlled study of bitopertin in adults and adolescents with erythropoietic protoporphyria or x-linked protoporphyria",
    "source_url": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-announces-late-breaking-oral-presentation",
    "source": "company guidance (company release)",
    "readout_described": "Topline results and additional analyses (ASH 2026 LBA-3)",
-   "date_quote": "Tuesday, December 15, 8:00 – 8:15am CT",
+   "date_quote": "Tuesday, December 15, 8:00 \u2013 8:15am CT",
    "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent check: Dec 7 release verbatim, Tue Dec 15 8:00 CT; topline was released Oct 19, so readout reworded as a presentation.",
    "date_history": [
     {
