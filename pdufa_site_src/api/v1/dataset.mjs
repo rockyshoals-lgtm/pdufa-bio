@@ -51765,5 +51765,42 @@ export default [
    "review": "Novartis Ag reported this readout on 2026-11-23: \u201cTwice-yearly Leqvio (inclisiran) reduced cardiovascular event risk in first outcomes study of an siRNA therapy in ASCVD\u201d (press release).",
    "reported_source_url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd"
   }
+ },
+ {
+  "id": "pdufa_lly_2026-12-11_foundayo_t2d",
+  "t": "LLY",
+  "company": "Eli Lilly and Company",
+  "d": "2026-12-11",
+  "dp": "day",
+  "name": "Foundayo (orforglipron) - type 2 diabetes",
+  "type": "PDUFA",
+  "ta": "Metabolic",
+  "cap": "Large",
+  "st": "Decided",
+  "oc": "Approved",
+  "dcd": "2026-12-11",
+  "url": "/fda-decision/LLY-2026-12-11",
+  "ua": "2026-12-11T22:31:41Z",
+  "_d": {
+   "indication": "Adults with type 2 diabetes, to improve glycemic control alongside diet and exercise",
+   "brand": "Foundayo",
+   "inn": "orforglipron",
+   "trial": "ACHIEVE",
+   "indication_short": "type 2 diabetes",
+   "title_indication": "Type 2 Diabetes",
+   "goal_unsourced": true,
+   "decision_date_unsourced": true,
+   "date_note": "Lilly stated no PDUFA goal date for this application. The row's date is the day Lilly announced the approval, not a goal date and not an FDA-recorded action day; no early or late margin is computed.",
+   "census_note": "Not in the decision-timing census: no sponsor-stated goal date.",
+   "source": "Eli Lilly and Company release, December 11, 2026",
+   "source_url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html",
+   "decision_source": "Eli Lilly and Company release, December 11, 2026",
+   "decision_source_url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html",
+   "announcement": "Eli Lilly and Company release, December 11, 2026",
+   "announcement_url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html",
+   "decision_quote": "Eli Lilly and Company (NYSE: LLY), the maker of Mounjaro (tirzepatide) and Zepbound (tirzepatide), today announced the U.S. Food and Drug Administration (FDA) approved Foundayo (orforglipron)",
+   "decision_note": "Lilly announced the approval on December 11, 2026. The FDA's own record of the action day was not posted when this row was added, so the date shown is Lilly's announcement.",
+   "seo_desc": "Lilly announced on December 11, 2026 that the FDA approved Foundayo (orforglipron) for adults with type 2 diabetes. Source: Lilly's release."
+  }
  }
 ];

@@ -391,6 +391,13 @@ def main():
     _ann = {}
     _ANN_RX = re.compile(r"FDA action day (?:not yet posted|not found in a public FDA record)")
 
+    def _px_tail(key):
+        """2026-12-11: a decision page built with no_prices (price feed down) has no share-price reaction yet."""
+        pp = os.path.join(SITE, "fda-decision", "-".join(key), "index.html")
+        doc = open(pp, encoding="utf-8", errors="replace").read() if os.path.exists(pp) else ""
+        return ("; its share-price chart is added once daily closes load." if "closes through the decision day are not "
+                "loaded yet" in doc else " and the measured share-price reaction.")
+
     def ann_only(tk, day):
         k = f"{tk}-{day}"
         if k not in _ann:
@@ -987,14 +994,12 @@ def main():
                 a2 = (("The FDA's approval of the application" if oc == "Approved"
                        else "A Complete Response Letter") +
                       f" was announced on {pretty(_dday(last))}; the FDA's action day is not yet on a public "
-                      f"FDA record. The decision page carries the announcement and the measured share-price "
-                      f"reaction.")
+                      f"FDA record. The decision page carries the announcement" + _px_tail(_dkey(last)))
             else:
                 a2 = (f"On {pretty(FAD.get(_dkey(last), _dday(last)))} the FDA "
                       + ("approved the application" if oc == "Approved"
                          else "issued a Complete Response Letter") +
-                      f". The decision page carries the source document and the measured share-price "
-                      f"reaction.")
+                      f". The decision page carries the source document" + _px_tail(_dkey(last)))
         else:
             a2 = (f"No FDA decision for {name} is in pdufa.bio's decision archive, which begins in "
                   f"{ARCH_START}. Earlier approvals are not listed here; the FDA's Drugs@FDA database "

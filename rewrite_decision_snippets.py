@@ -381,8 +381,11 @@ def main():
             core = None
         else:
             core = f"{who}: {drug} {verb} {when}."
-        for tail in (" Decision source document and the 120-trading-day run-up "
-                     "into the date.", " Source and run-up included.", ""):
+        # 2026-12-11: a page built with no_prices has no run-up, so its snippet promises only the source.
+        _tails = ((" Decision source document linked.", "") if "closes through the decision day are not loaded yet" in doc
+                  else (" Decision source document and the 120-trading-day run-up into the date.",
+                        " Source and run-up included.", ""))
+        for tail in _tails:
             if core is None:
                 break
             desc = core + tail

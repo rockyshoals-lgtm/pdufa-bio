@@ -40,6 +40,14 @@ SITE = os.path.join(HERE, "pdufa_site_src")
 BASE = "https://www.pdufa.bio"
 
 
+
+def _px_clause(tk, day):
+    """2026-12-11: a decision page built with no_prices (price feed down) has no share-price reaction yet."""
+    p = os.path.join(SITE, "fda-decision", f"{tk}-{day}", "index.html")
+    doc = open(p, encoding="utf-8", errors="replace").read() if os.path.exists(p) else ""
+    return ("; its share-price chart is added once daily closes load." if "closes through the decision day are not "
+            "loaded yet" in doc else " and the measured share-price reaction.")
+
 def study_n(slug, pat):
     """A study's sample size as its own page's <title> states it (the study builders keep that title current), so
     /research never quotes a frozen count. 2026-12-06 (audit of Dec 2): /research said "763 decisions" for the
@@ -211,7 +219,7 @@ def main():
     if first:
         qa.append(("What was the most recent FDA decision?",
                    f"{first.group(1)} on {pretty(first.group(2))}; its decision page carries "
-                   f"the source document and the measured share-price reaction.", ""))
+                   f"the source document" + _px_clause(first.group(1), first.group(2)), ""))
     if nxt:
         qa.append(("When is the next FDA decision?", nxt, ""))
     ok &= inject("decisions", qa, a.dry_run)

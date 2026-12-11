@@ -373,7 +373,8 @@ def main():
         clause = clean_clause(drug, 62)
         return fit([head,
                     f" {clause}." if clause else "",
-                    " With the 120-trading-day run-up into the date and the source document."])
+                    (" With the source document." if "closes through the decision day are not loaded yet" in (doc or "")
+                     else " With the 120-trading-day run-up into the date and the source document.")])
 
     def decision_title(tk, date):
         """Rebuilt so the outcome survives.
