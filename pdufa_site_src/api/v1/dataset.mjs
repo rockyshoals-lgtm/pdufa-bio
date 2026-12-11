@@ -956,9 +956,13 @@ export default [
    "source": "trial-estimate (not company-confirmed)",
    "source_url": "https://clinicaltrials.gov/study/NCT04150497",
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "28 sponsor press releases (FMP) through 2026-12-10; ClinicalTrials.gov 2026-12-10"
+    "state": "company_stopped",
+    "date": "2026-09-14",
+    "url": "https://www.cellectis.com/en/press/cellectis-announces-strategic-transformation-to-in-vivo-gene-editing-company/",
+    "quote": "Cellectis will therefore exit the development of lasme-cel and eti-cel",
+    "note": "Final Phase 1 BALLI-01 results were presented June 11, 2026 (company release, EHA 2026). Cellectis said it is seeking strategic partners for lasme-cel.",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11"
    },
    "date_history": [
     {
