@@ -280,9 +280,13 @@ export default [
     }
    ],
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "18 sponsor press releases (FMP) through 2026-12-10; ClinicalTrials.gov 2026-12-10"
+    "state": "sponsor_release",
+    "date": "2026-11-02",
+    "headline": "Cerus Corporation Announces Positive Topline Results from Phase 3 RedeS Trial of the INTERCEPT Blood System for Red Blood Cells",
+    "url": "https://www.businesswire.com/news/home/20261102143597/en/",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "read by hand 2026-12-11: the release says \u201cThe primary efficacy endpoint was met, demonstrating non-inferiority for INTERCEPT RBCs compared to conventional RBCs\u201d; the release names the Phase 3 RedeS (NCT03037164) trial; the daily headline matcher had not tied it to this row"
    }
   },
   "dm": "2026-04"
@@ -4698,9 +4702,13 @@ export default [
    "source": "trial-estimate (not company-confirmed)",
    "source_url": "https://clinicaltrials.gov/study/NCT02138734",
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "21 sponsor press releases (FMP) through 2026-12-10"
+    "state": "sponsor_release",
+    "date": "2026-11-09",
+    "headline": "ImmunityBio Announces ANKTIVA Plus BCG Meets Primary Endpoint in BCG-Na\u00efve Non-Muscle Invasive Bladder Cancer Randomized QUILT-2.005 Trial",
+    "url": "https://www.businesswire.com/news/home/20261109448906/en/",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "read by hand 2026-12-11: the release says \u201cThe chemotherapy-free combination demonstrated a statistically significant improvement in efficacy compared with BCG alone\u201d; the release names QUILT-2.005 (NCT02138734); the result is the final primary-endpoint analysis of Cohort A, patients with carcinoma in situ; the daily headline matcher had not tied it to this row"
    }
   },
   "dm": "2026-09"
@@ -6023,9 +6031,13 @@ export default [
    "source_url": "https://clinicaltrials.gov/study/NCT05499013",
    "ta_basis": "ClinicalTrials.gov conditions: Polycythemia Vera",
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "17 sponsor press releases (FMP) through 2026-12-10; ClinicalTrials.gov 2026-12-10"
+    "state": "sponsor_release",
+    "date": "2026-08-10",
+    "headline": "Silence Therapeutics Announces Positive Topline Results from Phase 2 SANRECO Trial of Divesiran in Polycythemia Vera, Supporting its Potential Best-in-Class Profile",
+    "url": "https://www.businesswire.com/news/home/20260810915756/en/",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "read by hand 2026-12-11: the release says \u201cThe primary endpoint was met, with a significantly higher proportion of clinical responders\u201d; SANRECO is the randomized, placebo-controlled, double-blind Phase 2 part of NCT05499013 (SLN124 in polycythemia vera, same sponsor); the daily headline matcher had not tied it to this row"
    },
    "date_history": [
     {
