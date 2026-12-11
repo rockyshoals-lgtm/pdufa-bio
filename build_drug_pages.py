@@ -133,7 +133,7 @@ def paren_rescue(raw):
 # Red team 2026-12-11: known all-capitals product suffixes after a mixed-case brand ("Opdivo QVANTIG",
 # "Invega HAFYERA") are separate FDA products, never trials, so they are exempt by name.
 TRIAL_TAIL = re.compile(
-    r"^(?!(?:FASPRO|QVANTIG|HAFYERA|TRINZA|ASIMTUFII|HYBREZA|HYTRULO|QLEX|IQLIK|AEROSPHERE|VELO|VialDx)$)(?:"
+    r"^(?!(?:FASPRO|QVANTIG|HAFYERA|TRINZA|ASIMTUFII|HYBREZA|HYTRULO|QLEX|IQLIK|AEROSPHERE|VELO|VialDx|ARIA|ZUNOVO|HYLECTA|HYCELA)$)(?![IVXL]+$)(?:"
     r"global|subcutaneous|photo"
     # 2026-12-11 second pass: study vocabulary that CORE kept as a "second word" ("suzetrigine Two Phase 3 studies",
     # "revumenib Publication of ...", "epcoritamab alone or with ...").
@@ -141,7 +141,7 @@ TRIAL_TAIL = re.compile(
     r"|therapy)"
     r"|(?!COVID-)[A-Z]{4,}-(?:[A-Z]{2,}|\d{1,3})|[A-Z]{3}-\d{1,2}|[A-Z]-[A-Z]{3,}\d?|[A-Z][a-z]+-[A-Z]{3,}"
     r"|\d[A-Z]{3,}(?:-\d+)?|[A-Z]{5,}\d{0,2}|[A-Z]{4}"
-    r"|(?=[A-Za-z]*[a-z][A-Z])[A-Za-z]{5,}|[A-Z]{3,}[a-z]{3,})$")
+    r"|(?![A-Za-z]*(?:Pen|Star|Click|Ject|Cite|Touch|Pro)$)(?=[A-Za-z]*[a-z][A-Z])[A-Za-z]{5,}|[A-Z]{3,}[a-z]{3,})$")
 
 REGIMEN_WORDS = {"monotherapy", "combination", "combo", "adjuvant", "neoadjuvant", "maintenance",
                  "intravesical", "and", "therapy"}
@@ -230,10 +230,16 @@ def clean_name(raw, rescue=True):
     if (m2 and not re.fullmatch(r"[A-Z]+", m2.group(1)) and m2.group(1).lower() not in {"oral", "novel", "topical", "inhaled"}
             and (TRIAL_TAIL.match(m2.group(2)) or m2.group(2).lower().startswith(m2.group(1).lower() + "-"))):
         keep = m2.group(3) or ""
-        s = m2.group(1) + (keep if re.fullmatch(r"\s*\([a-z][a-z0-9-]{4,40}\)", keep)
-                           and keep.strip(" ()") not in TRIAL_WORDS else "")
-    # The FDA's four-letter suffix is not part of the drug: "luspatercept-aamt (Reblozyl)" is luspatercept.
-    s = re.sub(r"^([a-z]{5,}(?:mab|cept))-[a-z]{4}\b", r"\1", s)
+        # Kept only when it reads as a generic name (an INN stem) or a brand ("TTFields therapy (Optune)"), never a
+        # population or design word ("(adolescents)", "(registrational)").
+        inner2 = keep.strip(" ()")
+        if not (re.fullmatch(r"[a-z]+(?:mab|cept|nib|tide|ase|sen|gene|cel|stat|vir|lisib|gliflozin|parin|mycin)"
+                             r"(?:-[a-z]{4})?", inner2) or re.fullmatch(r"[A-Z][a-z]{3,}", inner2)):
+            keep = ""
+        s = m2.group(1) + keep
+    # The FDA's four-letter suffix is not part of the drug: "luspatercept-aamt (Reblozyl)" is luspatercept. Named
+    # exactly, because a biosimilar's suffix (denosumab-bbdz, Wyost) marks a different product (red team).
+    s = re.sub(r"^(luspatercept)-aamt\b", r"\1", s)
     words ={w.lower() for w in re.findall(r"[A-Za-z][A-Za-z-]*", s)}
     first = re.split(r"[\s(-]", s, maxsplit=1)[0].lower()
     if first in TRIAL_WORDS or s.lower() in TRIAL_WORDS:
