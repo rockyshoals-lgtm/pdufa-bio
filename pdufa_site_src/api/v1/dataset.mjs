@@ -9649,15 +9649,15 @@ export default [
   "id": "readout_vygr_2027-05-15",
   "t": "VYGR",
   "company": "Voyager Therapeutics, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-10",
+  "dp": "day",
   "name": "VY7523 (tau PET data)",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/0001640266/000119312526449728/vygr-ex99_1.htm",
-  "ua": "2026-10-23T14:53:55Z",
+  "st": "Reported",
+  "url": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose",
+  "ua": "2026-12-11T14:20:30Z",
   "_d": {
    "nct_id": {
     "nct": "NCT06874621",
@@ -9685,6 +9685,11 @@ export default [
      "date": "2026-12-31",
      "changed": "2026-11-18",
      "why": "Last patient visit complete; no efficacy data yet. Voyager's Q3 release (8-K, Nov 5, 2026) still guides tau PET data to Q4 2026."
+    },
+    {
+     "date": "2026-12-10",
+     "changed": "2026-12-11",
+     "why": "The company's release of 2026-12-10 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (quarter)."
     }
    ],
    "registry": {
@@ -9700,10 +9705,12 @@ export default [
    "guided_label": "tau PET imaging data expected Q4 2026",
    "guided_form": "8-K",
    "guided_filed": "2026-11-05",
-   "guidance_text": "The last patient visit is complete, and Voyager continues to expect tau positron emission tomography (PET) imaging efficacy data in Q4 2026 from the multiple ascending dose (MAD) clinical trial in participants with Alzheimer\u2019s disease (AD).",
-   "red_team": "2026-11-18: stale-window check; source re-opened by an independent red-team pass. "
-  },
-  "dm": "2026-12"
+   "guidance_text": "The last patient visit is complete, and Voyager continues to expect tau positron emission tomography (PET) imaging efficacy data in Q4 2026 from the multiple ascending dose (MAD) clinical trial in participants with Alzheimer’s disease (AD).",
+   "red_team": "2026-11-18: stale-window check; source re-opened by an independent red-team pass. ",
+   "review": "Voyager Therapeutics, Inc. reported this readout on 2026-12-10: “today announced topline results from the multiple ascending dose (MAD) trial evaluating VY7523” (press release).",
+   "reported_source_url": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose",
+   "program": "VY7523"
+  }
  },
  {
   "id": "readout_wve_2026-06-15",
@@ -23279,43 +23286,50 @@ export default [
   "id": "readout_oncy_2026-12-31-pelareorep",
   "t": "ONCY",
   "company": "Oncolytics Biotech Inc",
-  "d": "2026-12-31",
-  "dp": "year",
-  "name": "Pelareorep + FOLFIRI + bevacizumab REO 033 (randomized) Part A interim clinical\u2026",
+  "d": "2027-01-31",
+  "dp": "month",
+  "name": "Pelareorep + FOLFIRI + bevacizumab, REO 033 (randomized) Initial randomized clinical…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/09/28/3369944/0/en/oncolytics-biotech-reports-accelerating-enrollment-in-randomized-reo-033-ras-mutant-mss-colorectal-cancer-study.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "url": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
+  "ua": "2026-12-11T14:20:30Z",
   "_d": {
    "nct_id": null,
    "indication": "Second-line RAS-mutant, microsatellite-stable metastatic colorectal cancer",
    "market_cap_usd": null,
    "program": "Pelareorep + FOLFIRI + bevacizumab",
    "trial": "REO 033 (randomized) Part A",
-   "guided_precision": "year",
-   "guided_window": "2026",
-   "guided_label": "by year-end 2026",
+   "guided_precision": "month",
+   "guided_window": "2027-01",
+   "guided_label": "January 2027",
    "guided_form": "press release",
-   "guided_filed": "2026-09-28",
-   "guidance_text": "Company expects to have sufficient Part A data to provide an interim clinical update by year-end 2026",
-   "source_url": "https://www.globenewswire.com/news-release/2026/09/28/3369944/0/en/oncolytics-biotech-reports-accelerating-enrollment-in-randomized-reo-033-ras-mutant-mss-colorectal-cancer-study.html",
+   "guided_filed": "2026-12-10",
+   "guidance_text": "Report initial randomized clinical observations from REO 033 in January 2027.",
+   "source_url": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
    "source": "company guidance (company release)",
-   "readout_described": "Part A interim clinical update",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Verbatim on Oncolytics 2026-09-28; REO 033 randomized, pelareorep+FOLFIRI+bev, 2L RAS-mut MSS mCRC. Later ONCY releases (10-20 TiP, 11-11) give no timing change.",
+   "readout_described": "Initial randomized clinical observations",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. January 2027 bullet does not tie the data to Part A.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-09-28)"
+    },
+    {
+     "date": "2027-01-31",
+     "changed": "2026-12-11",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-10): “January 2027”. Was 2026-12-31 (year)."
     }
    ],
    "ta_basis": "Company release: indication stated as Second-line RAS-mutant, microsatellite-stable metastatic colorectal cancer",
    "guidance_checked": {
     "date": "2026-11-17",
     "note": "Newest statement still 2026-09-28: interim clinical update by year-end 2026."
-   }
-  }
+   },
+   "date_quote": "Report initial randomized clinical observations from REO 033 in January 2027."
+  },
+  "dm": "2027-01"
  },
  {
   "id": "readout_tlsi_2027-03-31",
@@ -26375,15 +26389,15 @@ export default [
   "id": "readout_bntx_2026-12-31",
   "t": "BNTX",
   "company": "BioNTech SE",
-  "d": "2026-12-31",
+  "d": "2027-12-31",
   "dp": "year",
-  "name": "Gotistobart (BNT316/ONC-392) Phase 3 PRESERVE-003 (stage 2) First interim analysis of\u2026",
+  "name": "Gotistobart (BNT316/ONC-392) Phase 3 PRESERVE-003 (stage 2) Second interim analysis of…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/03/3394017/0/en/biontech-announces-third-quarter-2026-financial-results-and-corporate-update.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "url": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html",
+  "ua": "2026-12-11T14:20:30Z",
   "_d": {
    "nct_id": null,
    "indication": "Metastatic squamous NSCLC after platinum chemotherapy and PD-(L)1 inhibitor",
@@ -26391,23 +26405,29 @@ export default [
    "program": "Gotistobart (BNT316/ONC-392)",
    "trial": "Phase 3 PRESERVE-003 (stage 2)",
    "guided_precision": "year",
-   "guided_window": "2026",
-   "guided_label": "2026",
+   "guided_window": "2027",
+   "guided_label": "2027",
    "guided_form": "press release",
-   "guided_filed": "2026-11-03",
-   "guidance_text": "the first interim analysis from stage 2 of the Phase 3 clinical trial is expected in 2026",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/03/3394017/0/en/biontech-announces-third-quarter-2026-financial-results-and-corporate-update.html",
+   "guided_filed": "2026-12-03",
+   "guidance_text": "The second pre-specified interim analysis of the OS primary endpoint is on track for 2027.",
+   "source_url": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html",
    "source": "company guidance (company release)",
-   "readout_described": "First interim analysis of stage 2",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GNW Q3 release (Nov 3 2026): 'Based on current event accrual projections, the first interim analysis from stage 2 of the Phase 3 clinical trial is expected in 2026.' No later BNTX release on gotistobart in FMP feed.",
+   "readout_described": "Second interim analysis of overall survival",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent check: quotes verbatim, dates match, status supported by source.",
    "nct_stated": "NCT05671510",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-03)"
+    },
+    {
+     "date": "2027-12-31",
+     "changed": "2026-12-11",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-03): “2027”. Was 2026-12-31 (year)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Metastatic squamous NSCLC after platinum chemotherapy and PD-(L)1 inhibitor"
+   "ta_basis": "Company release: indication stated as Metastatic squamous NSCLC after platinum chemotherapy and PD-(L)1 inhibitor",
+   "date_quote": "The second pre-specified interim analysis of the OS primary endpoint is on track for 2027."
   }
  },
  {
@@ -38478,40 +38498,46 @@ export default [
   "id": "readout_moln_2026-12-31",
   "t": "MOLN",
   "company": "Molecular Partners AG",
-  "d": "2026-12-31",
-  "dp": "month",
-  "name": "MP0533 (tetra-specific T cell engager) Phase 1/2a dose escalation (completed)\u2026",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "MP0533 Phase 1/2a dose escalation (completed) Dose escalation results (ASH 2026 poster)",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1745114/000174511426000033/pr_molecularpartnersxq3202.htm",
-  "ua": "2026-11-27T00:25:55Z",
+  "url": "https://investors.molecularpartners.com/news-releases/news-release-details/molecular-partners-launches-pentrix-bio-advance-mp0533-acute",
+  "ua": "2026-12-11T14:20:30Z",
   "_d": {
    "nct_id": null,
    "indication": "AML",
    "market_cap_usd": null,
-   "program": "MP0533 (tetra-specific T cell engager)",
+   "program": "MP0533",
    "trial": "Phase 1/2a dose escalation (completed)",
-   "guided_precision": "month",
-   "guided_window": "2026-12",
-   "guided_label": "in December 2026",
-   "guided_form": "6-K",
-   "guided_filed": "2026-10-29",
-   "guidance_text": "Presentation of results from the completed Phase 1/2a dose escalation of MP0533, a novel tetra-specific T cell engager designed for selective mutation-agnostic killing of AML cells, at the American Society of Hematology (ASH) Annual Meeting in December 2026.",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1745114/000174511426000033/pr_molecularpartnersxq3202.htm",
-   "source": "company guidance (SEC filing)",
-   "readout_described": "Presentation of results from completed Phase 1/2a dose escalation at ASH Annual Meeting",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read sec.gov exhibit (Oct 29, 2026) and the same release on investors.molecularpartners.com. The quote is one continuous bullet under 'Immune Cell Engagers' (confirmed no words between fragments): 'Presentation of results from the completed Phase 1/2a dose escalation of MP0533, a novel\u2026",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "December 14, 2026 (ASH 2026)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-10",
+   "guidance_text": "Phase 1/2a dose escalation data, to be presented at ASH 2026 on December 14",
+   "source_url": "https://investors.molecularpartners.com/news-releases/news-release-details/molecular-partners-launches-pentrix-bio-advance-mp0533-acute",
+   "source": "company guidance (company release)",
+   "readout_described": "Dose escalation results (ASH 2026 poster)",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Release gives NCT05673057; poster 14 Dec 2026 6-8 pm CST.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (6-K 2026-10-29)"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-11",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-10): “December 14, 2026 (ASH 2026)”. Was 2026-12-31 (month)."
     }
    ],
-   "ta_basis": "Sponsor SEC filing: indication stated as AML"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Sponsor SEC filing: indication stated as AML",
+   "date_quote": "Phase 1/2a dose escalation data, to be presented at ASH 2026 on December 14",
+   "nct_stated": "NCT05673057"
+  }
  },
  {
   "id": "readout_tcrx_2026-12-13",

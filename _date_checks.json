@@ -2067,25 +2067,18 @@
    "note": "Re-opened Biomea Nov 10 Q3 release: 'Topline data is anticipated at the end of 2027. (OPAL)' verbatim. Only later Biomea release is Nov 12 investor-conference notice; no timing change."
   },
   "readout_oncy_2026-12-31": {
-   "checked": "2026-12-08",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/10/14/3380838/0/en/oncolytics-biotech-provides-update-on-goblet-study-clinical-data-and-final-pancan-grant-payment.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-17",
-    "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/10/14/3380838/0/en/oncolytics-biotech-provides-update-on-goblet-study-clinical-data-and-final-pancan-grant-payment.html",
-    "by": "red team 2026-11-17",
-    "note": "Oct 14 release: 'Oncolytics expects to report final results from Cohort 4 in the fourth quarter of 2026.' verbatim. Newer: 10-Q filed Nov 13 (no GOBLET timing in text read), 8-Ks Nov 4/9/11 and Nov 13"
-   }
+   "checked": "2026-12-11",
+   "verdict": "HELD",
+   "source": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
+   "by": "manual",
+   "note": "Dec 10 2026 release read by independent check: no mention of GOBLET Cohort 4; date neither changed nor reaffirmed, row held as is"
   },
   "readout_oncy_2027-06-30": {
-   "checked": "2026-11-17",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/10/14/3380838/0/en/oncolytics-biotech-provides-update-on-goblet-study-clinical-data-and-final-pancan-grant-payment.html",
-   "by": "red team 2026-11-17",
-   "note": "Oct 14 release: 'Initial results from Cohort 5 are expected in the first half of 2027' (continues: could be extended as patients continue treatment). No newer change (10-Q Nov 13, Nov releases)."
+   "checked": "2026-12-11",
+   "verdict": "HELD",
+   "source": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
+   "by": "manual",
+   "note": "Dec 10 2026 release read by independent check: no mention of GOBLET Cohort 5; row held as is"
   },
   "readout_oncy_2026-12-31-pelareorep": {
    "checked": "2026-12-08",
@@ -5083,11 +5076,11 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_moln_2027-12-31": {
-   "checked": "2026-11-26",
-   "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1745114/000174511426000033/pr_molecularpartnersxq3202.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "checked": "2026-12-11",
+   "verdict": "HELD",
+   "source": "https://investors.molecularpartners.com/news-releases/news-release-details/molecular-partners-launches-pentrix-bio-advance-mp0533-acute",
+   "by": "manual",
+   "note": "Dec 10 2026 release read by independent check: MP0712 mentioned in passing with no timing; row held as is"
   },
   "readout_moln_2026-12-31": {
    "checked": "2026-12-10",

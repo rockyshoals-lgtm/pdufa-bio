@@ -1618,6 +1618,17 @@
    "source_url": "https://www.businesswire.com/news/home/20260810915756/en/",
    "guided_window": "",
    "note": "passed-window recheck 2026-12-11: the row said no topline; red-teamed against the release"
+  },
+  {
+   "id": "readout_vygr_2027-05-15",
+   "t": "VYGR",
+   "drug": "VY7523",
+   "reported_date": "2026-12-10",
+   "outcome": "reported",
+   "summary": "Voyager Therapeutics, Inc. reported this readout on 2026-12-10: “today announced topline results from the multiple ascending dose (MAD) trial evaluating VY7523” (press release).",
+   "source_url": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose",
+   "guided_window": "2026-Q4",
+   "note": "readout mine 2026-12-11, red-teamed against the company's release"
   }
  ]
 }
