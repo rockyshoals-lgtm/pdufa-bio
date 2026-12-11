@@ -1541,6 +1541,28 @@
    "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418748/0/en/acr-368-interim-analysis-of-phase-2-without-patient-selection-did-not-meet-clinical-bar-company-refocusing-resources-towards-wholly-owned-clinical-programs.html",
    "guided_window": "2026-Q4",
    "note": "readout mine 2026-12-09, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_ints_2026-12-10",
+   "t": "INTS",
+   "drug": "INT230-6",
+   "reported_date": "2026-12-10",
+   "outcome": "reported",
+   "summary": "Intensity Therapeutics, Inc. reported this readout on 2026-12-10: “Intensity Therapeutics, Inc. Presents INVINCIBLE-4 Study Preliminary Safety and Efficacy Data at the San Antonio Breast Cancer Symposium (\"SABCS\")” (company press release (PRNewswire)).",
+   "source_url": "https://ir.intensitytherapeutics.com/news-events/press-releases/detail/136/intensity-therapeutics-inc-presents-invincible-4-study",
+   "guided_window": "2026-12-10",
+   "note": "readout mine 2026-12-10, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_pbyi_2026-12-31",
+   "t": "PBYI",
+   "drug": "alisertib (+ endocrine treatment)",
+   "reported_date": "2026-12-10",
+   "outcome": "reported",
+   "summary": "Puma Biotechnology, Inc. reported this readout on 2026-12-10: “Puma Biotechnology Presents Clinical Data on Alisertib at the San Antonio Breast Cancer Symposium 2026” (SEC 8-K exhibit 99.1 (company press release)).",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1401667/000143774926039301/ex_1056381.htm",
+   "guided_window": "2026-12-08..2026-12-11",
+   "note": "readout mine 2026-12-10, red-teamed against the company's release"
   }
  ]
 }

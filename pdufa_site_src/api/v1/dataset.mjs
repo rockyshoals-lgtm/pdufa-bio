@@ -28698,15 +28698,15 @@ export default [
   "id": "readout_pbyi_2026-12-31",
   "t": "PBYI",
   "company": "Puma Biotechnology, Inc.",
-  "d": "2026-12-11",
-  "dp": "month",
+  "d": "2026-12-10",
+  "dp": "day",
   "name": "alisertib (+ endocrine treatment) ALISCA-Breast1 (Phase II) Updated Phase II data…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1401667/000143774926035279/ex_1011140.htm",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1401667/000143774926039301/ex_1056381.htm",
+  "ua": "2026-12-11T04:08:13Z",
   "_d": {
    "nct_id": null,
    "indication": "Chemotherapy-naive HER2-negative, HR-positive metastatic breast cancer",
@@ -28732,14 +28732,20 @@ export default [
      "date": "2026-12-11",
      "changed": "2026-11-29",
      "why": "Tightened to the meeting the sponsor named (sabcs.org states SABCS is December 8-11, 2026, San Antonio). Was 2026-12-31 (month, San Antonio Breast Cancer Symposium, December 2026)."
+    },
+    {
+     "date": "2026-12-10",
+     "changed": "2026-12-10",
+     "why": "The company's release of 2026-12-10 reports this readout; a reported row carries the day it was reported. Was 2026-12-11 (month)."
     }
    ],
    "ta_basis": "Company release: indication stated as Chemotherapy-naive HER2-negative, HR-positive metastatic breast cancer",
    "date_quote": "(San Antonio Breast Cancer Symposium, December 2026)",
    "meeting_dates": "sabcs.org states SABCS is December 8-11, 2026, San Antonio",
-   "meeting_dates_url": "https://sabcs.org/"
-  },
-  "dm": "2026-12"
+   "meeting_dates_url": "https://sabcs.org/",
+   "review": "Puma Biotechnology, Inc. reported this readout on 2026-12-10: “Puma Biotechnology Presents Clinical Data on Alisertib at the San Antonio Breast Cancer Symposium 2026” (SEC 8-K exhibit 99.1 (company press release)).",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1401667/000143774926039301/ex_1056381.htm"
+  }
  },
  {
   "id": "readout_pbyi_2027-12-31",
@@ -49060,9 +49066,9 @@ export default [
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.prnewswire.com/news-releases/intensity-therapeutics-invincible-4-study-data-accepted-for-a-reception-session-poster-presentation-at-the-san-antonio-breast-cancer-symposium-sabcs-302956219.html",
-  "ua": "2026-12-04T09:47:58Z",
+  "st": "Reported",
+  "url": "https://ir.intensitytherapeutics.com/news-events/press-releases/detail/136/intensity-therapeutics-inc-presents-invincible-4-study",
+  "ua": "2026-12-11T04:08:13Z",
   "_d": {
    "nct_id": null,
    "indication": "Early-stage triple negative breast cancer",
@@ -49085,8 +49091,15 @@ export default [
     {
      "date": "2026-12-10",
      "note": "created 2026-12-04 from the company's own statement (press release 2026-12-03)"
+    },
+    {
+     "date": "2026-12-10",
+     "changed": "2026-12-10",
+     "why": "The company's release of 2026-12-10 reports this readout; a reported row carries the day it was reported. Was 2026-12-10 (day)."
     }
-   ]
+   ],
+   "review": "Intensity Therapeutics, Inc. reported this readout on 2026-12-10: “Intensity Therapeutics, Inc. Presents INVINCIBLE-4 Study Preliminary Safety and Efficacy Data at the San Antonio Breast Cancer Symposium (\"SABCS\")” (company press release (PRNewswire)).",
+   "reported_source_url": "https://ir.intensitytherapeutics.com/news-events/press-releases/detail/136/intensity-therapeutics-inc-presents-invincible-4-study"
   }
  },
  {
