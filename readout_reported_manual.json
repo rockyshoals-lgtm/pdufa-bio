@@ -1596,6 +1596,28 @@
    "source_url": "https://www.agomab.com/wp-content/uploads/2026/10/20261001_Ontunisertib-OLE-topline_FINAL.pdf",
    "guided_window": "",
    "note": "passed-window recheck 2026-12-11: the row said no topline; red-teamed against the release"
+  },
+  {
+   "id": "readout_ibrx_2026-09-15",
+   "t": "IBRX",
+   "drug": "ANKTIVA (N-803) plus BCG",
+   "reported_date": "2026-11-09",
+   "outcome": "positive",
+   "summary": "ImmunityBio, Inc. reported on 2026-11-09: “The chemotherapy-free combination demonstrated a statistically significant improvement in efficacy compared with BCG alone” (NCT02138734; company press release).",
+   "source_url": "https://www.businesswire.com/news/home/20261109448906/en/",
+   "guided_window": "",
+   "note": "passed-window recheck 2026-12-11: the row said no topline; red-teamed against the release"
+  },
+  {
+   "id": "readout_sln_2026-09-15",
+   "t": "SLN",
+   "drug": "divesiran (SLN124)",
+   "reported_date": "2026-08-10",
+   "outcome": "positive",
+   "summary": "Silence Therapeutics plc reported on 2026-08-10: “The primary endpoint was met, with a significantly higher proportion of clinical responders” (NCT05499013; company press release).",
+   "source_url": "https://www.businesswire.com/news/home/20260810915756/en/",
+   "guided_window": "",
+   "note": "passed-window recheck 2026-12-11: the row said no topline; red-teamed against the release"
   }
  ]
 }
