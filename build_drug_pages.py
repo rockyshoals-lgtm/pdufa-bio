@@ -998,10 +998,15 @@ def main():
                       f"cite a source.")
             else:
                 cd = max(dec_rows, key=_dday)
-                a5 = (f"Not in our records. The FDA issued a Complete Response Letter on "
+                # 2026-12-11 red team (/drug/phenylephrine-hydrochloride): "Not in our records" read as a
+                # statement about the molecule, which other sponsors' applications have approved. Scope the
+                # answer to the application tracked here and point to Drugs@FDA for the rest.
+                a5 = (f"Not the application tracked here: the FDA issued it a Complete Response Letter on "
                       f"{pretty(FAD.get(_dkey(cd), _dday(cd)))}"
                       + (f"; the next tracked catalyst is "
-                         f"{pretty(up[0]['d'], up[0].get('dp') or 'day')}." if up else "."))
+                         f"{pretty(up[0]['d'], up[0].get('dp') or 'day')}." if up else ".")
+                      + " Other sponsors' applications for the same ingredient are not tracked here; Drugs@FDA "
+                        "is the full record.")
             qa.append((f"Has {name} been approved by the FDA?", a5))
         qa.append(("Where does this data come from?",
                    "FDA announcements, sponsor press releases and SEC filings. Each FDA decision links its "
