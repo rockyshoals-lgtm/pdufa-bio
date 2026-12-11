@@ -142,6 +142,43 @@
    "sti_concept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
    "sti_label": "Available-for-sale debt securities, current"
   },
+  "ATRA": {
+   "cash": 4055000,
+   "cik": "1604464",
+   "end": "2026-09-30",
+   "entity": "Atara Biotherapeutics, Inc.",
+   "fetched": "2026-12-11",
+   "filing": {
+    "accn": "0001104659-26-125192",
+    "filed": "2026-11-10",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001193125-26-346885",
+     "end": "2026-06-30",
+     "filed": "2026-08-12",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -6411000
+    },
+    "start": "2026-06-30",
+    "val": -879000,
+    "ytd": {
+     "accn": "0001104659-26-125192",
+     "end": "2026-09-30",
+     "filed": "2026-11-10",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -7290000
+    }
+   },
+   "sti": 5862000,
+   "sti_concept": "ShortTermInvestments",
+   "sti_label": "Short-term investments"
+  },
   "AXSM": {
    "cash": 313859000,
    "cik": "1579428",
@@ -287,6 +324,43 @@
    "sti_concept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
    "sti_label": "Available-for-sale debt securities, current"
   },
+  "CELC": {
+   "cash": 178165000,
+   "cik": "1603454",
+   "end": "2026-09-30",
+   "entity": "CELCUITY INC.",
+   "fetched": "2026-12-11",
+   "filing": {
+    "accn": "0001193125-26-450161",
+    "filed": "2026-11-05",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001193125-26-349608",
+     "end": "2026-06-30",
+     "filed": "2026-08-13",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -110491000
+    },
+    "start": "2026-06-30",
+    "val": -66226000,
+    "ytd": {
+     "accn": "0001193125-26-450161",
+     "end": "2026-09-30",
+     "filed": "2026-11-05",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -176717000
+    }
+   },
+   "sti": 464538000,
+   "sti_concept": "ShortTermInvestments",
+   "sti_label": "Short-term investments"
+  },
   "CGEM": {
    "cash": 88260000,
    "cik": "1789972",
@@ -398,6 +472,40 @@
    "sti_concept": "MarketableSecuritiesCurrent",
    "sti_label": "Marketable securities, current"
   },
+  "DBVT": {
+   "cash": 165700000,
+   "cik": "1613780",
+   "end": "2026-09-30",
+   "entity": "DBV Technologies S.A.",
+   "fetched": "2026-12-11",
+   "filing": {
+    "accn": "0001628280-26-067930",
+    "filed": "2026-10-28",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001628280-26-048453",
+     "end": "2026-06-30",
+     "filed": "2026-07-16",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -101700000
+    },
+    "start": "2026-06-30",
+    "val": -51500000,
+    "ytd": {
+     "accn": "0001628280-26-067930",
+     "end": "2026-09-30",
+     "filed": "2026-10-28",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -153200000
+    }
+   }
+  },
   "DYN": {
    "cash": 913203000,
    "cik": "1818794",
@@ -506,6 +614,43 @@
    "sti_concept": "MarketableSecuritiesCurrent",
    "sti_label": "Marketable securities, current"
   },
+  "GOSS": {
+   "cash": 51189000,
+   "cik": "1728117",
+   "end": "2026-09-30",
+   "entity": "Gossamer Bio, Inc.",
+   "fetched": "2026-12-11",
+   "filing": {
+    "accn": "0001728117-26-000114",
+    "filed": "2026-11-10",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001728117-26-000072",
+     "end": "2026-06-30",
+     "filed": "2026-08-13",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -78145000
+    },
+    "start": "2026-06-30",
+    "val": -29579000,
+    "ytd": {
+     "accn": "0001728117-26-000114",
+     "end": "2026-09-30",
+     "filed": "2026-11-10",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -107724000
+    }
+   },
+   "sti": 0,
+   "sti_concept": "MarketableSecuritiesCurrent",
+   "sti_label": "Marketable securities, current"
+  },
   "HRMY": {
    "cash": 647099000,
    "cik": "1802665",
@@ -542,6 +687,43 @@
    "sti": 124039000,
    "sti_concept": "ShortTermInvestments",
    "sti_label": "Short-term investments"
+  },
+  "IDYA": {
+   "cash": 261452000,
+   "cik": "1676725",
+   "end": "2026-09-30",
+   "entity": "IDEAYA Biosciences, Inc.",
+   "fetched": "2026-12-11",
+   "filing": {
+    "accn": "0001193125-26-445294",
+    "filed": "2026-11-03",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001193125-26-332774",
+     "end": "2026-06-30",
+     "filed": "2026-08-04",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -163381000
+    },
+    "start": "2026-06-30",
+    "val": -93481000,
+    "ytd": {
+     "accn": "0001193125-26-445294",
+     "end": "2026-09-30",
+     "filed": "2026-11-03",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -256862000
+    }
+   },
+   "sti": 577089000,
+   "sti_concept": "MarketableSecuritiesCurrent",
+   "sti_label": "Marketable securities, current"
   },
   "IMNM": {
    "cash": 212842000,
@@ -796,6 +978,40 @@
    "sti_concept": "MarketableSecuritiesCurrent",
    "sti_label": "Marketable securities, current"
   },
+  "ORGO": {
+   "cash": 21326000,
+   "cik": "1661181",
+   "end": "2026-09-30",
+   "entity": "ORGANOGENESIS HOLDINGS INC.",
+   "fetched": "2026-12-11",
+   "filing": {
+    "accn": "0001193125-26-449888",
+    "filed": "2026-11-05",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001193125-26-338049",
+     "end": "2026-06-30",
+     "filed": "2026-08-06",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -10526000
+    },
+    "start": "2026-06-30",
+    "val": -18594000,
+    "ytd": {
+     "accn": "0001193125-26-449888",
+     "end": "2026-09-30",
+     "filed": "2026-11-05",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -29120000
+    }
+   }
+  },
   "PRAX": {
    "cash": 361851000,
    "cik": "1689548",
@@ -904,6 +1120,43 @@
     }
    }
   },
+  "SRPT": {
+   "cash": 472760000,
+   "cik": "873303",
+   "end": "2026-09-30",
+   "entity": "SAREPTA THERAPEUTICS, INC.",
+   "fetched": "2026-12-11",
+   "filing": {
+    "accn": "0001193125-26-449721",
+    "filed": "2026-11-05",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001193125-26-335003",
+     "end": "2026-06-30",
+     "filed": "2026-08-05",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -5613000
+    },
+    "start": "2026-06-30",
+    "val": 59966000,
+    "ytd": {
+     "accn": "0001193125-26-449721",
+     "end": "2026-09-30",
+     "filed": "2026-11-05",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": 54353000
+    }
+   },
+   "sti": 406016000,
+   "sti_concept": "ShortTermInvestments",
+   "sti_label": "Short-term investments"
+  },
   "SVRA": {
    "cash": 29812000,
    "cik": "1160308",
@@ -938,6 +1191,43 @@
     }
    },
    "sti": 99837000,
+   "sti_concept": "ShortTermInvestments",
+   "sti_label": "Short-term investments"
+  },
+  "TGTX": {
+   "cash": 429376000,
+   "cik": "1001316",
+   "end": "2026-09-30",
+   "entity": "TG THERAPEUTICS, INC.",
+   "fetched": "2026-12-11",
+   "filing": {
+    "accn": "0001628280-26-072257",
+    "filed": "2026-11-09",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001437749-26-025955",
+     "end": "2026-06-30",
+     "filed": "2026-08-05",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": 21369000
+    },
+    "start": "2026-06-30",
+    "val": 45227000,
+    "ytd": {
+     "accn": "0001628280-26-072257",
+     "end": "2026-09-30",
+     "filed": "2026-11-09",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": 66596000
+    }
+   },
+   "sti": 75295000,
    "sti_concept": "ShortTermInvestments",
    "sti_label": "Short-term investments"
   },
@@ -1014,6 +1304,43 @@
    "sti": 6353000,
    "sti_concept": "ShortTermInvestments",
    "sti_label": "Short-term investments"
+  },
+  "UTHR": {
+   "cash": 1188900000,
+   "cik": "1082554",
+   "end": "2026-09-30",
+   "entity": "United Therapeutics Corporation",
+   "fetched": "2026-12-11",
+   "filing": {
+    "accn": "0001082554-26-000035",
+    "filed": "2026-11-04",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001082554-26-000027",
+     "end": "2026-06-30",
+     "filed": "2026-08-05",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": 776900000
+    },
+    "start": "2026-06-30",
+    "val": 306500000,
+    "ytd": {
+     "accn": "0001082554-26-000035",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": 1083400000
+    }
+   },
+   "sti": 879000000,
+   "sti_concept": "MarketableSecuritiesCurrent",
+   "sti_label": "Marketable securities, current"
   },
   "VNDA": {
    "cash": 61933000,
@@ -1156,6 +1483,43 @@
      "val": 1669500000
     }
    }
+  },
+  "XENE": {
+   "cash": 82560000,
+   "cik": "1582313",
+   "end": "2026-09-30",
+   "entity": "Xenon Pharmaceuticals Inc.",
+   "fetched": "2026-12-11",
+   "filing": {
+    "accn": "0001193125-26-453701",
+    "filed": "2026-11-09",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001193125-26-338244",
+     "end": "2026-06-30",
+     "filed": "2026-08-06",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -184287000
+    },
+    "start": "2026-06-30",
+    "val": -90330000,
+    "ytd": {
+     "accn": "0001193125-26-453701",
+     "end": "2026-09-30",
+     "filed": "2026-11-09",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -274617000
+    }
+   },
+   "sti": 868238000,
+   "sti_concept": "MarketableSecuritiesCurrent",
+   "sti_label": "Marketable securities, current"
   },
   "ZBIO": {
    "cash": 177778000,

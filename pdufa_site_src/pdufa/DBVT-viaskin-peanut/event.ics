@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-e4d41df7c42c5e80b8ad@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:DBVT PDUFA: VIASKIN Peanut Patch - peanut allergy\, ages 4 to 7 (BL
+ A)
+DESCRIPTION:VIASKIN Peanut Patch - peanut allergy\, ages 4 to 7 (BLA)\, DBV
+  Technologies S.A. (DBVT).\nFDA PDUFA goal date: September 29\, 2027.\nSta
+ tus: Upcoming.\nApplication: BLA. Filed for: Peanut allergy in children ag
+ ed 4 through 7 years.\nSource for the date: https://www.globenewswire.com/
+ news-release/2026/11/30/3411660/0/en/dbv-technologies-announces-fda-accept
+ ance-of-biologics-license-application-for-the-viaskin-peanut-patch-in-chil
+ dren-aged-4-through-7-years.html\npdufa.bio: https://www.pdufa.bio/pdufa/D
+ BVT-viaskin-peanut\nAll-day\, on the US Eastern date. Facts only\, not inv
+ estment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/DBVT-viaskin-peanut
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

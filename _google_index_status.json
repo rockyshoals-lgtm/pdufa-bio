@@ -113,6 +113,12 @@
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
+"/calendar/2027/july": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/calendar/2027/june": {
 "checked": "2026-12-10",
 "crawled": "2026-12-08",
@@ -130,6 +136,12 @@
 "crawled": "2026-12-08",
 "state": "Submitted and indexed",
 "verdict": "PASS"
+},
+"/calendar/2027/september": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
 },
 "/changes": {
 "checked": "2026-12-08",
@@ -18162,9 +18174,9 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/RHHBY-lunsumio-polivy": {
-"checked": "2026-12-07",
+"checked": "2026-12-11",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/pdufa/RHHBY-tecentriq": {
@@ -18270,7 +18282,7 @@
 "verdict": "PASS"
 },
 "/pdufa/VNDA-imsidolimab": {
-"checked": "2026-12-10",
+"checked": "2026-12-11",
 "crawled": "2026-12-05",
 "state": "Crawled - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18552,7 +18564,7 @@
 "verdict": "PASS"
 },
 "/sls": {
-"checked": "2026-12-10",
+"checked": "2026-12-11",
 "crawled": "2026-12-05",
 "state": "Crawled - currently not indexed",
 "verdict": "NEUTRAL"
@@ -18989,6 +19001,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/ticker/BBTX": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/ticker/BCAX": {
 "checked": "2026-12-04",
 "crawled": null,
@@ -19355,6 +19373,12 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/ticker/DBVT": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/ticker/DFTX": {
 "checked": "2026-12-07",
 "crawled": null,
@@ -19529,6 +19553,12 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/ticker/GOSS": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/ticker/GPCR": {
 "checked": "2026-12-07",
 "crawled": null,
@@ -19591,6 +19621,12 @@
 },
 "/ticker/HRMY": {
 "checked": "2026-12-07",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
+"/ticker/HROW": {
+"checked": "2026-12-11",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -20147,10 +20183,22 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/ticker/NICXF": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/ticker/NKTR": {
 "checked": "2026-12-04",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/ticker/NMRA": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/NRIX": {
@@ -20269,6 +20317,12 @@
 },
 "/ticker/ONCY": {
 "checked": "2026-12-08",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
+"/ticker/ORGO": {
+"checked": "2026-12-11",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -20627,6 +20681,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/ticker/SGIOY": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/ticker/SGMT": {
 "checked": "2026-12-04",
 "crawled": null,
@@ -20819,6 +20879,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/ticker/TGTX": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/ticker/TLSI": {
 "checked": "2026-12-08",
 "crawled": null,
@@ -20951,6 +21017,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/ticker/VERU": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/ticker/VIR": {
 "checked": "2026-12-08",
 "crawled": null,
@@ -20977,6 +21049,12 @@
 },
 "/ticker/VOR": {
 "checked": "2026-12-04",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
+"/ticker/VRCA": {
+"checked": "2026-12-11",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-f2e93439eb58dbba1ef2@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:ATRA PDUFA: Tabelecleucel (tab-cel) - EBV+ post-transplant lymphopr
+ oliferative disease (BLA resubmission)
+DESCRIPTION:Tabelecleucel (tab-cel) - EBV+ post-transplant lymphoproliferat
+ ive disease (BLA resubmission)\, Atara Biotherapeutics\, Inc. (ATRA).\nFDA
+  PDUFA goal date: March 31\, 2027.\nStatus: Upcoming.\nApplication: BLA. F
+ iled for: Epstein-Barr virus positive post-transplant lymphoproliferative 
+ disease (EBV+ PTLD)\, ages 2 and older.\nSource for the date: https://www.
+ sec.gov/Archives/edgar/data/0001604464/000110465926125171/tmb-ex99d1.htm\n
+ pdufa.bio: https://www.pdufa.bio/pdufa/ATRA-tabelecleucel\nAll-day\, on th
+ e US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/ATRA-tabelecleucel
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

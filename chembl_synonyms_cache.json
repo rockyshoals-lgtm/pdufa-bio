@@ -7107,5 +7107,130 @@
    "XOMA 358",
    "XOMA-358"
   ]
+ },
+ "alg-170675": {
+  "name": "ALG-170675",
+  "synonyms": []
+ },
+ "amondys-45": {
+  "name": "AMONDYS 45",
+  "synonyms": [
+   "Casimersen",
+   "EXON-45: NG-12-0064",
+   "SRP-4045"
+  ]
+ },
+ "bbt001": {
+  "name": "BBT001",
+  "synonyms": []
+ },
+ "bbt002": {
+  "name": "BBT002",
+  "synonyms": []
+ },
+ "biktarvy": {
+  "name": "Biktarvy",
+  "synonyms": []
+ },
+ "briumvi": {
+  "name": "BRIUMVI",
+  "synonyms": [
+   "EMAB-6",
+   "EMAB6",
+   "LFB-R 603",
+   "LFBR-603",
+   "LFBR603",
+   "R-603",
+   "R603",
+   "TG-1101"
+  ]
+ },
+ "enobosarm": {
+  "name": "enobosarm",
+  "synonyms": [
+   "GTX-024",
+   "MK-2866",
+   "Ostarine"
+  ]
+ },
+ "fetroja": {
+  "name": "Fetroja",
+  "synonyms": [
+   "Cefiderocol sulfate tosilate",
+   "Cefiderocol sulfate tosylate",
+   "Cefiderocol tosilate sulfate hydrate",
+   "Fetcroja",
+   "GSK-2696266D",
+   "GSK2696266D",
+   "S-649266D"
+  ]
+ },
+ "mrt-8102": {
+  "name": "MRT-8102",
+  "synonyms": []
+ },
+ "ncx-470": {
+  "name": "NCX 470",
+  "synonyms": []
+ },
+ "nmra-215": {
+  "name": "NMRA-215",
+  "synonyms": []
+ },
+ "ralinepag": {
+  "name": "Ralinepag",
+  "synonyms": [
+   "APD-811",
+   "APD811"
+  ]
+ },
+ "renu": {
+  "name": "ReNu",
+  "synonyms": []
+ },
+ "tabelecleucel": {
+  "name": "Tabelecleucel",
+  "synonyms": [
+   "ATA-129",
+   "ATA129",
+   "Ebvallo",
+   "EBV-CTL"
+  ]
+ },
+ "triesence": {
+  "name": "TRIESENCE",
+  "synonyms": [
+   "Adcortyl",
+   "Adcortyl in orabase",
+   "Allernaze",
+   "Aristocort",
+   "Aristocort a",
+   "Aristogel",
+   "Audicort",
+   "Aureocort"
+  ]
+ },
+ "vcn-01": {
+  "name": "VCN-01",
+  "synonyms": []
+ },
+ "viaskin-peanut": {
+  "name": "VIASKIN Peanut",
+  "synonyms": []
+ },
+ "voyxact": {
+  "name": "VOYXACT",
+  "synonyms": []
+ },
+ "ycanth": {
+  "name": "YCANTH",
+  "synonyms": [
+   "Cantaridina",
+   "Cantharides camphor",
+   "Cantharidin",
+   "Cantharidine",
+   "Cantharidinum",
+   "NSC-61805"
+  ]
  }
 }

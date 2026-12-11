@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-449118cfad971f35b32b@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:OTSKY PDUFA: VOYXACT (sibeprenlimab-szsi) - IgA nephropathy\, tradi
+ tional approval (sBLA\, priority review)
+DESCRIPTION:VOYXACT (sibeprenlimab-szsi) - IgA nephropathy\, traditional ap
+ proval (sBLA\, priority review)\, Otsuka Pharmaceutical (OTSKY).\nFDA PDUF
+ A goal date: April 6\, 2027.\nStatus: Upcoming.\nApplication: sBLA. Filed 
+ for: Primary immunoglobulin A nephropathy (IgAN) at risk for disease progr
+ ession\, traditional approval.\nSource for the date: https://otsuka-us.com
+ /voyxact-sBLA-filing-acceptance-update\npdufa.bio: https://www.pdufa.bio/p
+ dufa/OTSKY-voyxact\nAll-day\, on the US Eastern date. Facts only\, not inv
+ estment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/OTSKY-voyxact
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

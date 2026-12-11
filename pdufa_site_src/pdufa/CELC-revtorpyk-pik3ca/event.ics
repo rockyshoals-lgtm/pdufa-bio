@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-54f800c831de31cdb857@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:CELC PDUFA: REVTORPYK (gedatolisib) - HR+/HER2- PIK3CA-mutant advan
+ ced breast cancer (sNDA)
+DESCRIPTION:REVTORPYK (gedatolisib) - HR+/HER2- PIK3CA-mutant advanced brea
+ st cancer (sNDA)\, Celcuity Inc. (CELC).\nFDA PDUFA goal date: June 25\, 2
+ 027.\nStatus: Upcoming.\nApplication: sNDA. Filed for: HR+/HER2- advanced 
+ breast cancer with a PIK3CA mutation\, after endocrine therapy.\nSource fo
+ r the date: https://www.globenewswire.com/news-release/2026/11/09/3398409/
+ 0/en/celcuity-announces-fda-acceptance-of-snda-for-revtorpyk-gedatolisib-f
+ or-hr-her2-pik3ca-mutant-locally-advanced-or-metastatic-breast-cancer.html
+ \npdufa.bio: https://www.pdufa.bio/pdufa/CELC-revtorpyk-pik3ca\nAll-day\, 
+ on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/CELC-revtorpyk-pik3ca
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

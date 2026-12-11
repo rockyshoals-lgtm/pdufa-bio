@@ -284,11 +284,6 @@
    "permanent": true
   },
   {
-   "source": "/pdufa/CELC",
-   "destination": "/fda-decision/CELC-2026-07-14",
-   "permanent": true
-  },
-  {
    "source": "/pdufa/ANAB",
    "destination": "/pdufa/VNDA-imsidolimab",
    "permanent": true
@@ -3174,6 +3169,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/bimatoprost-grenod",
+   "destination": "/drug/ncx-470",
+   "permanent": true
+  },
+  {
    "source": "/drug/brentuximab-vedotin",
    "destination": "/drug/adcetris",
    "permanent": true
@@ -3201,6 +3201,11 @@
   {
    "source": "/drug/cannabidiol",
    "destination": "/drug/epidiolex",
+   "permanent": true
+  },
+  {
+   "source": "/drug/cefiderocol",
+   "destination": "/drug/fetroja",
    "permanent": true
   },
   {
@@ -3689,6 +3694,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/mrt-8102-gemini-1",
+   "destination": "/drug/mrt-8102",
+   "permanent": true
+  },
+  {
    "source": "/drug/myosin-activator",
    "destination": "/drug/danicamtiv",
    "permanent": true
@@ -3999,6 +4009,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/sibeprenlimab-szsi",
+   "destination": "/drug/voyxact",
+   "permanent": true
+  },
+  {
    "source": "/drug/somapacitan",
    "destination": "/drug/sogroya",
    "permanent": true
@@ -4029,8 +4044,8 @@
    "permanent": true
   },
   {
-   "source": "/drug/tabelecleucel",
-   "destination": "/drug/ebvallo",
+   "source": "/drug/tab-cel",
+   "destination": "/drug/tabelecleucel",
    "permanent": true
   },
   {
@@ -4104,6 +4119,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/ublituximab-xiiy",
+   "destination": "/drug/briumvi",
+   "permanent": true
+  },
+  {
    "source": "/drug/ustekinumab-aekn",
    "destination": "/drug/selarsdi",
    "permanent": true
@@ -4141,6 +4161,11 @@
   {
    "source": "/drug/vutrisiran",
    "destination": "/drug/amvuttra",
+   "permanent": true
+  },
+  {
+   "source": "/drug/zabilugene-almadenorepvec",
+   "destination": "/drug/vcn-01",
    "permanent": true
   },
   {
@@ -4404,11 +4429,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/seralutinib",
-   "destination": "/ticker/GOSS",
-   "permanent": true
-  },
-  {
    "source": "/drug/sgt-003",
    "destination": "/ticker/SLDB",
    "permanent": true
@@ -4496,6 +4516,56 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/DBVT",
+   "destination": "/pdufa/DBVT-viaskin-peanut",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/GOSS",
+   "destination": "/pdufa/GOSS-seralutinib",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/IDYA",
+   "destination": "/pdufa/IDYA-darovasertib",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/NICXF",
+   "destination": "/pdufa/NICXF-ncx-470",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/ORGO",
+   "destination": "/pdufa/ORGO-renu",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/SGIOY",
+   "destination": "/pdufa/SGIOY-fetroja-pediatric",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/SRPT",
+   "destination": "/pdufa/BMRN-voxzogo-achondroplasia",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/TGTX",
+   "destination": "/pdufa/TGTX-briumvi-single-dose",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/UTHR",
+   "destination": "/pdufa/UTHR-ralinepag",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/XENE",
+   "destination": "/pdufa/XENE-azetukalner",
    "permanent": true
   }
  ],

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-2c3f73693afaf3db6511@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:MRK PDUFA: KEYTRUDA and KEYTRUDA QLEX monotherapy - dMMR advanced o
+ r recurrent endometrial cancer (two sBLAs)
+DESCRIPTION:KEYTRUDA and KEYTRUDA QLEX monotherapy - dMMR advanced or recur
+ rent endometrial cancer (two sBLAs)\, Merck & Co.\, Inc. (MRK).\nFDA PDUFA
+  goal date: July 18\, 2027.\nStatus: Upcoming.\nApplication: sBLA. Filed f
+ or: Mismatch repair deficient (dMMR) advanced or recurrent endometrial can
+ cer\, monotherapy.\nSource for the date: https://www.merck.com/news/u-s-fd
+ a-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-
+ qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for
+ -certain-patien/\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-keytruda-dmmr
+ -endometrial\nAll-day\, on the US Eastern date. Facts only\, not investmen
+ t advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/MRK-keytruda-dmmr-endometrial
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

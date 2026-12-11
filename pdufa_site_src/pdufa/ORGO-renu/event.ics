@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-df3574e3a5b9254ec3ef@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:ORGO PDUFA: ReNu - knee osteoarthritis pain (BLA)
+DESCRIPTION:ReNu - knee osteoarthritis pain (BLA)\, Organogenesis Holdings 
+ Inc. (ORGO).\nFDA PDUFA goal date: April 24\, 2027.\nStatus: Upcoming.\nAp
+ plication: BLA. Filed for: Pain in symptomatic knee osteoarthritis (OA).\n
+ Source for the date: https://investors.organogenesis.com/node/11356/pdf\np
+ dufa.bio: https://www.pdufa.bio/pdufa/ORGO-renu\nAll-day\, on the US Easte
+ rn date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/ORGO-renu
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

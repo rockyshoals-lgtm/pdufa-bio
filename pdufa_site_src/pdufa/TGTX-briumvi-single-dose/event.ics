@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-9562e92483cb0e538c2a@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:TGTX PDUFA: BRIUMVI (ublituximab-xiiy) - single-dose initiation\, r
+ elapsing MS (sBLA)
+DESCRIPTION:BRIUMVI (ublituximab-xiiy) - single-dose initiation\, relapsing
+  MS (sBLA)\, TG Therapeutics\, Inc. (TGTX).\nFDA PDUFA goal date: July 10\
+ , 2027.\nStatus: Upcoming.\nApplication: sBLA. Filed for: Relapsing forms 
+ of multiple sclerosis (RMS)\, single-dose initiation.\nSource for the date
+ : https://ir.tgtherapeutics.com/news-releases/news-release-details/tg-ther
+ apeutics-announces-fda-acceptance-supplemental-biologics\npdufa.bio: https
+ ://www.pdufa.bio/pdufa/TGTX-briumvi-single-dose\nAll-day\, on the US Easte
+ rn date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/TGTX-briumvi-single-dose
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

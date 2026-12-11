@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-ce9ceae00297e19f5882@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:IDYA PDUFA: Darovasertib + crizotinib - metastatic uveal melanoma (
+ NDA\, priority review)
+DESCRIPTION:Darovasertib + crizotinib - metastatic uveal melanoma (NDA\, pr
+ iority review)\, IDEAYA Biosciences\, Inc. (IDYA).\nFDA PDUFA goal date: M
+ ay 30\, 2027.\nStatus: Upcoming.\nApplication: NDA. Filed for: Metastatic 
+ uveal melanoma\, with crizotinib.\nSource for the date: https://www.prnews
+ wire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-
+ drug-application-for-darovasertib-in-combination-with-crizotinib-for-patie
+ nts-with-metastatic-uveal-melanoma-302952133.html\npdufa.bio: https://www.
+ pdufa.bio/pdufa/IDYA-darovasertib\nAll-day\, on the US Eastern date. Facts
+  only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/IDYA-darovasertib
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-567634ede6f3554b59da@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:GILD PDUFA: Biktarvy - HIV-1 in infants and children from 4 weeks (
+ sNDA + tablet-for-oral-suspension NDA\, priority review)
+DESCRIPTION:Biktarvy - HIV-1 in infants and children from 4 weeks (sNDA + t
+ ablet-for-oral-suspension NDA\, priority review)\, Gilead Sciences\, Inc. 
+ (GILD).\nFDA PDUFA goal date: March 25\, 2027.\nStatus: Upcoming.\nApplica
+ tion: sNDA. Filed for: HIV-1 in infants and children as young as 4 weeks o
+ f age who weigh at least 3 kg.\nSource for the date: https://www.gilead.co
+ m/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktar
+ vy-applications-for-infants-and-children-living-with-hiv-including-a-new-t
+ ablet-for-oral-suspension-formulation\npdufa.bio: https://www.pdufa.bio/pd
+ ufa/GILD-biktarvy-pediatric\nAll-day\, on the US Eastern date. Facts only\
+ , not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/GILD-biktarvy-pediatric
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

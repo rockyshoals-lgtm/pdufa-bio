@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-42fa70e2f9d2ffb36f4e@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:XENE PDUFA: Azetukalner - focal seizures (NDA)
+DESCRIPTION:Azetukalner - focal seizures (NDA)\, Xenon Pharmaceuticals Inc.
+  (XENE).\nFDA PDUFA goal date: September 17\, 2027.\nStatus: Upcoming.\nAp
+ plication: NDA. Filed for: Focal seizures.\nSource for the date: https://w
+ ww.globenewswire.com/news-release/2026/12/01/3413416/33485/en/xenon-announ
+ ces-fda-acceptance-of-new-drug-application-for-azetukalner-as-a-treatment-
+ for-focal-seizures.html\npdufa.bio: https://www.pdufa.bio/pdufa/XENE-azetu
+ kalner\nAll-day\, on the US Eastern date. Facts only\, not investment advi
+ ce.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/XENE-azetukalner
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-78693380a221f0e21dff@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:NICXF PDUFA: NCX 470 (bimatoprost grenod) - open-angle glaucoma or 
+ ocular hypertension (NDA)
+DESCRIPTION:NCX 470 (bimatoprost grenod) - open-angle glaucoma or ocular hy
+ pertension (NDA)\, Nicox S.A. (NICXF).\nFDA PDUFA goal date: April 30\, 20
+ 27.\nStatus: Upcoming.\nApplication: NDA. Filed for: Lowering intraocular 
+ pressure in open-angle glaucoma or ocular hypertension.\nSource for the da
+ te: https://www.globenewswire.com/news-release/2026/08/27/3351772/0/en/nic
+ ox-announces-april-2027-pdufa-date-for-ncx-470-in-glaucoma.html\npdufa.bio
+ : https://www.pdufa.bio/pdufa/NICXF-ncx-470\nAll-day\, on the US Eastern d
+ ate. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/NICXF-ncx-470
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

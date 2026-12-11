@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-788872d0a731cfecda62@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:UTHR PDUFA: Ralinepag - pulmonary arterial hypertension (NDA)
+DESCRIPTION:Ralinepag - pulmonary arterial hypertension (NDA)\, United Ther
+ apeutics Corporation (UTHR).\nFDA PDUFA goal date: June 24\, 2027.\nStatus
+ : Upcoming.\nApplication: NDA. Filed for: Pulmonary arterial hypertension 
+ (PAH).\nSource for the date: https://ir.unither.com/~/media/Files/U/United
+ -Therapeutics-IR/documents/press-releases/2026/ral-nda-acceptance-press-re
+ lease.pdf\npdufa.bio: https://www.pdufa.bio/pdufa/UTHR-ralinepag\nAll-day\
+ , on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/UTHR-ralinepag
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

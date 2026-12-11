@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-6fcb7f5619d47ebf6110@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:GOSS PDUFA: Seralutinib - pulmonary arterial hypertension (NDA)
+DESCRIPTION:Seralutinib - pulmonary arterial hypertension (NDA)\, Gossamer 
+ Bio\, Inc. (GOSS).\nFDA PDUFA goal date: September 17\, 2027.\nStatus: Upc
+ oming.\nApplication: NDA. Filed for: Pulmonary arterial hypertension (PAH)
+ .\nSource for the date: https://ir.gossamerbio.com/news-releases/news-rele
+ ase-details/gossamer-bio-announces-fda-filing-acceptance-new-drug\npdufa.b
+ io: https://www.pdufa.bio/pdufa/GOSS-seralutinib\nAll-day\, on the US East
+ ern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/GOSS-seralutinib
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-5bf59c00141cff55203f@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:GSK PDUFA: Jideytro (zidesamtinib) - ROS1-positive NSCLC\, all adul
+ ts (sNDA)
+DESCRIPTION:Jideytro (zidesamtinib) - ROS1-positive NSCLC\, all adults (sND
+ A)\, GSK plc (GSK).\nFDA PDUFA goal date: July 23\, 2027.\nStatus: Upcomin
+ g.\nApplication: sNDA. Filed for: Locally advanced or metastatic ROS1-posi
+ tive non-small cell lung cancer (NSCLC)\, all adults.\nSource for the date
+ : https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0
+ 741f.htm\npdufa.bio: https://www.pdufa.bio/pdufa/GSK-jideytro\nAll-day\, o
+ n the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/GSK-jideytro
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

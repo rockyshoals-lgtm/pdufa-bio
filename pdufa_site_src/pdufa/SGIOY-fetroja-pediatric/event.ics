@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-597b40b4c13f4a80714d@pdufa.bio
+DTSTAMP:20261211T054524Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:SGIOY PDUFA: Fetroja (cefiderocol) - pediatric HABP/VABP and compli
+ cated UTI (sNDA)
+DESCRIPTION:Fetroja (cefiderocol) - pediatric HABP/VABP and complicated UTI
+  (sNDA)\, Shionogi & Co.\, Ltd. (SGIOY).\nFDA PDUFA goal date: February 23
+ \, 2027.\nStatus: Upcoming.\nApplication: sNDA. Filed for: Pediatric hospi
+ tal-acquired and ventilator-associated bacterial pneumonia (HABP/VABP) and
+  cUTI.\nSource for the date: https://www.shionogi.com/global/en/news/2026/
+ 07/20260717.html\npdufa.bio: https://www.pdufa.bio/pdufa/SGIOY-fetroja-ped
+ iatric\nAll-day\, on the US Eastern date. Facts only\, not investment advi
+ ce.
+LAST-MODIFIED:20261211T054524Z
+URL:https://www.pdufa.bio/pdufa/SGIOY-fetroja-pediatric
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

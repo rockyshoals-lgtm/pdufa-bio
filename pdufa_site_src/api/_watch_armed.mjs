@@ -1286,6 +1286,12 @@ export default {
    "st": "Upcoming",
    "url": "/pdufa/AQST-anaphylm"
   },
+  "pdufa_aqst_2027-03-23": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/AQST-libervant"
+  },
   "pdufa_arqt_2026-06-29": {
    "dcd": "2026-06-29",
    "oc": "Approved",
@@ -1297,6 +1303,12 @@ export default {
    "oc": "",
    "st": "Upcoming",
    "url": "/pdufa/ARQT-zoryve"
+  },
+  "pdufa_atra_2027-03-31": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/ATRA-tabelecleucel"
   },
   "pdufa_axsm_2027-05-01": {
    "dcd": "",
@@ -1418,6 +1430,12 @@ export default {
    "st": "Decided",
    "url": "/ticker/CELC"
   },
+  "pdufa_celc_2027-06-25": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/CELC-revtorpyk-pik3ca"
+  },
   "pdufa_cgem_2027-02-27": {
    "dcd": "",
    "oc": "",
@@ -1460,6 +1478,12 @@ export default {
    "st": "Decided",
    "url": "/fda-decision/CYTK-2026-11-16"
   },
+  "pdufa_dbvt_2027-09-29": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/DBVT-viaskin-peanut"
+  },
   "pdufa_dyn_2027-01-21": {
    "dcd": "",
    "oc": "",
@@ -1496,6 +1520,18 @@ export default {
    "st": "Upcoming",
    "url": "/pdufa/GILD-yeztugo"
   },
+  "pdufa_gild_2027-03-25": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/GILD-biktarvy-pediatric"
+  },
+  "pdufa_goss_2027-09-17": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/GOSS-seralutinib"
+  },
   "pdufa_gsk_2026-06-18": {
    "dcd": "2026-06-17",
    "oc": "Approved",
@@ -1514,6 +1550,12 @@ export default {
    "st": "Decided",
    "url": "/fda-decision/GSK-2026-10-19"
   },
+  "pdufa_gsk_2027-07-23": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/GSK-jideytro"
+  },
   "pdufa_hnsbf_2026-12-19": {
    "dcd": "",
    "oc": "",
@@ -1531,6 +1573,12 @@ export default {
    "oc": "Approved",
    "st": "Decided",
    "url": "/fda-decision/IBRX-2026-10-14"
+  },
+  "pdufa_idya_2027-05-30": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/IDYA-darovasertib"
   },
   "pdufa_imnm_2027-04-28": {
    "dcd": "",
@@ -1682,11 +1730,23 @@ export default {
    "st": "Upcoming",
    "url": "/pdufa/MRK-sac-tmt"
   },
+  "pdufa_mrk_2027-07-18": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/MRK-keytruda-dmmr-endometrial"
+  },
   "pdufa_mrna_2026-08-05": {
    "dcd": "2026-08-05",
    "oc": "Approved",
    "st": "Decided",
    "url": "/ticker/MRNA"
+  },
+  "pdufa_nicxf_2027-04-30": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/NICXF-ncx-470"
   },
   "pdufa_ntla_2027-03-10": {
    "dcd": "",
@@ -1736,6 +1796,12 @@ export default {
    "st": "Decided",
    "url": "/fda-decision/NVS-2026-10-06"
   },
+  "pdufa_orgo_2027-04-24": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/ORGO-renu"
+  },
   "pdufa_otlk_2026-07-29": {
    "dcd": "2026-07-24",
    "oc": "Approved",
@@ -1747,6 +1813,12 @@ export default {
    "oc": "Approved",
    "st": "Decided",
    "url": "/ticker/OTSKY"
+  },
+  "pdufa_otsky_2027-04-06": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/OTSKY-voyxact"
   },
   "pdufa_pfe_2026-09-30": {
    "dcd": "2026-08-27",
@@ -1904,6 +1976,12 @@ export default {
    "st": "Decided",
    "url": "/pdufa/ROIV"
   },
+  "pdufa_sgioy_2027-02-23": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/SGIOY-fetroja-pediatric"
+  },
   "pdufa_smmt_2026-11-14": {
    "dcd": "2026-11-15",
    "oc": "CRL",
@@ -1915,6 +1993,12 @@ export default {
    "oc": "Approved",
    "st": "Decided",
    "url": "/ticker/SPRO"
+  },
+  "pdufa_srpt_2027-02-28": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/BMRN-voxzogo-achondroplasia"
   },
   "pdufa_srrk_2026-09-30": {
    "dcd": "2026-09-11",
@@ -1933,6 +2017,12 @@ export default {
    "oc": "Approved",
    "st": "Decided",
    "url": "/pdufa/TAK"
+  },
+  "pdufa_tgtx_2027-07-10": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/TGTX-briumvi-single-dose"
   },
   "pdufa_tlx_2026-09-11": {
    "dcd": "2026-09-14",
@@ -1957,6 +2047,12 @@ export default {
    "oc": "",
    "st": "Upcoming",
    "url": "/pdufa/URGN-ugn-103"
+  },
+  "pdufa_uthr_2027-06-24": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/UTHR-ralinepag"
   },
   "pdufa_vera_2026-07-07": {
    "dcd": "2026-07-07",
@@ -2005,6 +2101,12 @@ export default {
    "oc": "",
    "st": "Upcoming",
    "url": "/pdufa/VTRS-mr-107a-02"
+  },
+  "pdufa_xene_2027-09-17": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/XENE-azetukalner"
   },
   "pdufa_zbio_2027-05-27": {
    "dcd": "",
