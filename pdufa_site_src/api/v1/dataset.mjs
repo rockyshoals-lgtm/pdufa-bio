@@ -51165,5 +51165,160 @@ export default [
     }
    ]
   }
+ },
+ {
+  "id": "readout_azn_2026-12-14-acalabruti",
+  "t": "AZN",
+  "company": "AstraZeneca/Alexion",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "acalabrutinib (Calquence) + rituximab Phase 2 CARAMEL Primary analysis (ASH 2026 oral…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+  "ua": "2026-12-11T13:35:42Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Mantle cell lymphoma in older patients unfit for full-dose chemoimmunotherapy",
+   "market_cap_usd": null,
+   "program": "acalabrutinib (Calquence) + rituximab",
+   "trial": "CARAMEL (Phase 2)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, Dec. 14, 2026, 5:00 p.m. CT (ASH oral #1017)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "Acalabrutinib and rituximab in older mantle cell lymphoma patients unfit for full dose chemoimmunotherapy: Primary analysis of the Phase II CARAMEL trial",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Primary analysis (ASH 2026 oral #1017)",
+   "date_quote": "Oral Session 623 | 14 December 2026 | 5:00 PM",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Release (fetched 2026-12-11) title verified by overlapping start/end fragments: 'Acalabrutinib and rituximab in older mantle cell lymphoma patients unfit for full' + 'for full dose chemoimmunotherapy: Primary analysis of the Phase II CARAMEL trial' (unhyphenated 'full dose' confirmed). Eyre, TA;…",
+   "nct_stated": "NCT05004064",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_azn_2026-12-14-acalabruti-2",
+  "t": "AZN",
+  "company": "AstraZeneca/Alexion",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "acalabrutinib (Calquence) + venetoclax + rituximab Phase 2 TrAVeRse Updated results,…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+  "ua": "2026-12-11T13:35:42Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Treatment-naive mantle cell lymphoma",
+   "market_cap_usd": null,
+   "program": "acalabrutinib (Calquence) + venetoclax + rituximab",
+   "trial": "TrAVeRse (Phase 2)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, Dec. 14, 2026, 5:15 p.m. CT (ASH oral #1018)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "Fixed-duration, chemotherapy-free acalabrutinib, venetoclax, and rituximab in treatment-naive mantle cell lymphoma: Updated Phase II TrAVeRse results",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated results, fixed-duration chemotherapy-free regimen (ASH 2026 oral #1018)",
+   "date_quote": "Oral Session 623 | 14 December 2026 | 5:15 PM",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Release title verified start/end: 'Fixed-duration, chemotherapy-free acalabrutinib, venetoclax, and rituximab in treatment-naive mantle cell lymphoma: Updated' + '...: Updated Phase II TrAVeRse results' - exact match. Wang, M; #1018; Oral Session 623 | 14 December 2026 | 5:15 PM; Calquence…",
+   "nct_stated": "NCT05951959",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_azn_2026-12-12-surovatami-2",
+  "t": "AZN",
+  "company": "AstraZeneca/Alexion",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "surovatamig Phase 1/2 SOUNDTRACK-E Safety and efficacy in R/R CLL/SLL (ASH 2026 oral #253)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+  "ua": "2026-12-11T13:35:42Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory chronic lymphocytic leukemia/small lymphocytic lymphoma",
+   "market_cap_usd": null,
+   "program": "surovatamig",
+   "trial": "SOUNDTRACK-E (Phase 1/2)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Saturday, Dec. 12, 2026, 2:00 p.m. CT (ASH oral #253)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "Safety and efficacy of surovatamig in patients with relapsed/refractory chronic lymphocytic leukemia/small lymphocytic lymphoma (CLL/SLL)",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Safety and efficacy in R/R CLL/SLL (ASH 2026 oral #253)",
+   "date_quote": "Oral Session 642 | 12 December 2026 | 2:00 PM",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Release title verified start/end: 'Safety and efficacy of surovatamig in patients with relapsed/refractory chronic lymphocytic leukemia/small' + '...leukemia/small lymphocytic lymphoma (CLL/SLL)' - exact match (US 'leukemia'). Davids, MS; #253; Oral Session 642 | 12 December 2026 | 2:00 PM;…",
+   "nct_stated": "NCT06564038",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_azn_2026-12-14-surovatami",
+  "t": "AZN",
+  "company": "AstraZeneca/Alexion",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "surovatamig Phase 1 First-in-human study Phase I data supporting the recommended Phase…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+  "ua": "2026-12-11T13:35:42Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory diffuse large B-cell lymphoma",
+   "market_cap_usd": null,
+   "program": "surovatamig",
+   "trial": "First-in-human study (Phase 1)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, Dec. 14, 2026, 3:15 p.m. CT (ASH oral #921)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "Surovatamig demonstrates durable complete responses in patients with relapsed/refractory diffuse large B-cell lymphoma (DLBCL): Phase I data supporting the recommended Phase II dose (RP2D)",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Phase I data supporting the recommended Phase II dose (ASH 2026 oral #921)",
+   "date_quote": "Oral Session 629 | 14 December 2026 | 3:15 PM",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Release title verified start/middle/end: 'Surovatamig demonstrates durable complete responses in patients with relapsed/refractory diffuse large B-cell' + 'diffuse large B-cell lymphoma (DLBCL): Phase I data' + 'lymphoma (DLBCL): Phase I data supporting the recommended Phase II dose (RP2D)' -…",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
+    }
+   ]
+  }
  }
 ];
