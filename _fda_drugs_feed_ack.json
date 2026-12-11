@@ -18,7 +18,8 @@
   "pdufa_nuvl_2026-11-27|http://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-neladalkib-previously-treated-locally-advanced-or-metastatic-alk",
   "pdufa_cogt_2026-11-30|http://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
   "pdufa_cogt_2026-12-30|http://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
-  "pdufa_cogt_2027-06-29|http://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors"
+  "pdufa_cogt_2027-06-29|http://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
+  "pdufa_mrk_2027-07-18|http://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma"
  ],
  "reasons": {
   "pdufa_rhhby_2026-10-15|http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-mct8-deficiency": "FDA notice 'FDA Approves First Treatment for MCT8 Deficiency' matched Enspryng (thyroid eye disease) on the lone word 'thyroid'. Not a satralizumab decision. Audit 10-03 Tier 0; matcher rule 1.3(d) now forbids lone organ-word matches.",
@@ -38,6 +39,7 @@
   "pdufa_nuvl_2026-11-27|http://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-neladalkib-previously-treated-locally-advanced-or-metastatic-alk": "Published 2026-11-17: Nelkarmi (neladalkib) accelerated approval Nov 17, 2026 (FDA day), /fda-decision/GSK-2026-11-17; goal Nov 27, 10 days early.",
   "pdufa_cogt_2026-11-30|http://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors": "Published 2026-11-25: Ekitna (bezuclastinib) + sunitinib, GIST, approved Nov 24, 2026 (FDA day), /fda-decision/COGT-2026-11-24; goal Nov 30, 6 days early.",
   "pdufa_cogt_2026-12-30|http://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors": "Not this row: the Nov 24, 2026 FDA notice approves bezuclastinib with sunitinib for GIST (PEAK) only. This row is the NonAdvSM application (SUMMIT), goal Dec 30, 2026, still open.",
-  "pdufa_cogt_2027-06-29|http://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors": "Not this row: the Nov 24, 2026 FDA notice approves bezuclastinib with sunitinib for GIST (PEAK) only. This row is the AdvSM application, goal Jun 29, 2027, still open."
+  "pdufa_cogt_2027-06-29|http://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors": "Not this row: the Nov 24, 2026 FDA notice approves bezuclastinib with sunitinib for GIST (PEAK) only. This row is the AdvSM application, goal Jun 29, 2027, still open.",
+  "pdufa_mrk_2027-07-18|http://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma": "Not this row: the FDA's Dec 10, 2026 notice approves Tecvayli (teclistamab), Janssen Biotech, as monotherapy for relapsed or refractory multiple myeloma (FDA page read 2026-12-11). It does not name pembrolizumab, Keytruda, Merck or endometrial cancer; it matched only on 'monotherapy', now a stop word. The Keytruda dMMR endometrial sBLAs (goal Jul 18, 2027) stay pending."
  }
 }
