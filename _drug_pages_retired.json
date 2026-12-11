@@ -66,6 +66,16 @@
   "18f-mfbg": "/readouts",
   "nuv-1511": "/ticker/NUVB",
   "lanifibranor-nativ3": "/ticker/IVA",
-  "iva337": "/ticker/IVA"
+  "iva337": "/ticker/IVA",
+  "acaai-2027": "/conference/ACAAI",
+  "ad-pd-international": "/conference/ADPD",
+  "advanced-technologies": "/conference/ATTD",
+  "asbmr-2027": "/conference/ASBMR",
+  "endo": "/conference/ENDO",
+  "escmid-global": "/conference/ESCMID",
+  "eular-european": "/conference/EULAR",
+  "heart-rhythm": "/conference/HRS",
+  "j-p-morgan": "/conference/JPM",
+  "wms-32": "/conference/WMS"
  }
 }

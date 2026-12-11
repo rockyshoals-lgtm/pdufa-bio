@@ -35,7 +35,21 @@ CASES = {
     "Zanidatamab": "Zanidatamab",
     "IDOSE TR": "IDOSE TR",
     "zoldonrasib Earlier-phase CRC studies Clinical data update": "zoldonrasib",
+    # 2026-12-11 (OMW): the trial's name is not the drug's ("/drug/abs-201-headline" beside the drug), but an FDA
+    # brand written in capitals keeps its second word ("DARZALEX FASPRO" is its own product).
+    "ABS-201 HEADLINE Phase 1/2a 13-week interim proof-of-concept data": "ABS-201",
+    "mavorixafor 4WARD global Phase 3 topline data": "mavorixafor",
+    "budoprutug PrisMN Phase 2 additional data from all cohorts": "budoprutug",
+    "OV329 global Phase 2 readout": "OV329",
+    "4D-150 4FRONT-2 (Phase 3, global) Phase 3 topline data": "4D-150",
+    "sotagliflozin SONATA-HCM (Phase 3) topline": "sotagliflozin",
+    "DARZALEX FASPRO": "DARZALEX FASPRO",
+    "LEQEMBI IQLIK (lecanemab-irmb)": "LEQEMBI IQLIK (lecanemab-irmb)",
+    "sonesitatug vedotin Phase 2 CLARITY-PanTumour01 data readout": "sonesitatug vedotin",
 }
+# 2026-12-11 (OMW): meetings that once had drug pages (CORE cut the organisation word before it was seen).
+CONFERENCE_SLUGS = {"heart-rhythm", "escmid-global", "j-p-morgan", "endo", "eular-european", "wms-32", "asbmr-2027",
+                    "acaai-2027", "advanced-technologies", "ad-pd-international"}
 BAD_SLUG = re.compile(r"-(?:phase|study|trial)$|^\d+-(?:week|day|month)s?\b")
 
 
@@ -49,6 +63,9 @@ def main():
     bad = sorted(s for s in (os.listdir(d) if os.path.isdir(d) else []) if BAD_SLUG.search(s))
     if bad:
         fails.append(f"{len(bad)} drug page(s) named for a trial stage or study: {bad[:8]}")
+    conf = sorted(s for s in CONFERENCE_SLUGS if os.path.isdir(os.path.join(d, s)))
+    if conf:
+        fails.append(f"{len(conf)} conference(s) published as drug pages: {conf}")
     # 3. every folded page still 301s to its drug (build_drug_pages.py rewrites all /drug/ redirects each run, which
     #    dropped them once, 2026-11-20).
     fp = os.path.join(HERE, "_drug_slug_folds.json")
