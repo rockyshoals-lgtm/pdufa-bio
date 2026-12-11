@@ -18328,7 +18328,7 @@
 ]
 }
 ],
-"openfda_total": 288,
+"openfda_total": 289,
 "complete": true
 },
 "2026-12": {
@@ -18389,7 +18389,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2026-12-03",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761377Orig2s000ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761377Orig2s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18429,13 +18429,33 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-12-03",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219758Orig1s000ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219758Orig1s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
 "form": "TABLET",
 "route": "ORAL",
 "strength": "80MG"
+}
+]
+},
+{
+"app": "NDA221259",
+"brand": "Arayhu",
+"generic": "atomoxetine",
+"sponsor": "Rosemont Pharms",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 3 - New Dosage Form",
+"date": "2026-12-04",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221259Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221259Orig1s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "SOLUTION",
+"route": "ORAL",
+"strength": "4MG/ML"
 }
 ]
 },
@@ -18448,8 +18468,8 @@
 "sub": "SUPPL-42",
 "class": "Efficacy",
 "date": "2026-12-04",
-"letter": "",
-"label": "",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125486Orig1s042ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/125486s042lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18458,9 +18478,69 @@
 "strength": "1000MG/40ML"
 }
 ]
+},
+{
+"app": "BLA761462",
+"brand": "Gomosdi",
+"generic": "golimumab-akft",
+"sponsor": "Alvotech Usa Inc",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "",
+"date": "2026-12-04",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761462Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761462Orig1s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "SUBCUTANEOUS",
+"strength": "200MG"
+}
+]
+},
+{
+"app": "BLA761461",
+"brand": "Gomosdi Vici",
+"generic": "golimumab-akft",
+"sponsor": "Alvotech Usa Inc",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 2 - New Active Ingredient",
+"date": "2026-12-04",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761461Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761461Orig1s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INTRAVENOUS",
+"strength": "50MG/4ML (12.5MG/ML)"
+}
+]
+},
+{
+"app": "BLA761471",
+"brand": "Sybdensi",
+"generic": "denosumab-bcfi",
+"sponsor": "Dr Reddys Labs Sa",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "",
+"date": "2026-12-04",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761471Orig1s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "SUBCUTANEOUS",
+"strength": "60MG/ML"
+}
+]
 }
 ],
-"openfda_total": 43,
+"openfda_total": 60,
 "complete": true
 }
 }
