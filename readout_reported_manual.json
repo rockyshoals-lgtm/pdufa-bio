@@ -1574,6 +1574,50 @@
    "source_url": "https://www.globenewswire.com/news-release/2026/12/10/3419698/0/en/celcuity-presents-additional-safety-analysis-from-the-phase-3-viktoria-1-study-at-the-2026-san-antonio-breast-cancer-symposium.html",
    "guided_window": "2026-12-10",
    "note": "readout mine 2026-12-11, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_vnda_2026-12-15",
+   "t": "VNDA",
+   "drug": "VQW-765",
+   "reported_date": "2026-10-14",
+   "outcome": "negative",
+   "summary": "Vanda Pharmaceuticals Inc. reported on 2026-10-14: “Phase III clinical study of VQW-765 in adults with social anxiety disorder did not meet its primary endpoint” (NCT07221578; company press release).",
+   "source_url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-provides-update-on-vqw-765-clinical-development-program-302909083.html",
+   "guided_window": "",
+   "note": "passed-window recheck 2026-12-11: the row said no topline; red-teamed against the release"
+  },
+  {
+   "id": "readout_bivi_2026-08-15",
+   "t": "BIVI",
+   "drug": "bezisterim (NE3107)",
+   "reported_date": "2026-09-15",
+   "outcome": "negative",
+   "summary": "BioVie Inc. reported on 2026-09-15: “no individual endpoint reached statistical significance (p<0.05)” (NCT06847191; company press release).",
+   "source_url": "https://bioviepharma.com/wp-content/uploads/2026/09/2026-09-15-Topline-Ph2-ADDRESS-LC-Results.pdf",
+   "guided_window": "",
+   "note": "passed-window recheck 2026-12-11: the row said no topline; red-teamed against the release"
+  },
+  {
+   "id": "readout_zura_2026-11-15",
+   "t": "ZURA",
+   "drug": "tibulizumab (ZB-106)",
+   "reported_date": "2026-11-09",
+   "outcome": "negative",
+   "summary": "Zura Bio Ltd reported on 2026-11-09: “did not meet its primary endpoint of percentage change from baseline in total abscess and inflammatory nodule (AN) count” (NCT06993610; company press release).",
+   "source_url": "https://investors.zurabio.com/news-releases/news-release-details/zura-bio-provides-clinical-update-phase-2-tibushield-study",
+   "guided_window": "",
+   "note": "passed-window recheck 2026-12-11: the row said no topline; red-teamed against the release"
+  },
+  {
+   "id": "readout_agmb_2026-09-15",
+   "t": "AGMB",
+   "drug": "ontunisertib (AGMB-129)",
+   "reported_date": "2026-10-01",
+   "outcome": "reported",
+   "summary": "Agomab Therapeutics NV reported on 2026-10-01: “announced positive results of the 48-week OLE portion of the Phase 2a STENOVA trial” (NCT05843578; company press release).",
+   "source_url": "https://www.agomab.com/wp-content/uploads/2026/10/20261001_Ontunisertib-OLE-topline_FINAL.pdf",
+   "guided_window": "",
+   "note": "passed-window recheck 2026-12-11: the row said no topline; red-teamed against the release"
   }
  ]
 }

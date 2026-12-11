@@ -1484,6 +1484,62 @@
    "was": "From about 3 AM Eastern on December 11 until this fix went live, a site step treated BioMarin's VOXZOGO (vosoritide) full-approval application and Sarepta's AMONDYS 45 and VYONDYS 53 traditional-approval applications, both with a February 28, 2027 goal date, as one application filed by two partners, because both names contain the word “approval”. The BioMarin page was titled “BMRN / SRPT”, said the two companies shared one application, and cited Sarepta's June 30, 2026 release; the Sarepta page was marked as a duplicate of it.",
    "now": "They are two separate applications with the same goal date. Each page names only its own sponsor and cites its own source: BioMarin's 8-K of November 2, 2026 for VOXZOGO, Sarepta's June 30, 2026 release for AMONDYS 45 and VYONDYS 53. The step no longer pairs applications on generic words.",
    "source": "BioMarin 8-K EX-99.1, Nov 2, 2026 (VOXZOGO full approval, PDUFA Feb 28, 2027); Sarepta release, Jun 30, 2026 (sNDAs accepted, PDUFA Feb 28, 2027), as cited on each page."
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/VNDA",
+   "was": "Vanda's Phase III study of VQW-765 in social anxiety disorder (NCT07221578) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Vanda reported on October 14, 2026 that the study did not meet its primary endpoint. The row now shows it.",
+   "source": "Vanda Pharmaceuticals press release, Oct 14, 2026 (PR Newswire)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/BIVI",
+   "was": "BioVie's Phase 2 ADDRESS-LC study of bezisterim in long COVID (NCT06847191) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "BioVie reported topline results on September 15, 2026: in the intent-to-treat population no individual endpoint reached statistical significance. The row now shows it.",
+   "source": "BioVie press release, Sep 15, 2026"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/ZURA",
+   "was": "Zura Bio's Phase 2 TibuSHIELD study of tibulizumab in hidradenitis suppurativa (NCT06993610) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Zura Bio reported on November 9, 2026 that the study did not meet its primary endpoint at either dose. The row now shows it.",
+   "source": "Zura Bio press release, Nov 9, 2026 (Business Wire)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/AGMB",
+   "was": "Agomab's Phase 2a STENOVA study of ontunisertib in fibrostenosing Crohn's disease (NCT05843578) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Agomab reported the study's randomized part on November 17, 2025 and its 48-week open-label part on October 1, 2026. The row now shows it.",
+   "source": "Agomab press releases, Nov 17, 2025 and Oct 1, 2026"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/SION",
+   "was": "Sionna's Phase 2a PreciSION CF study of SION-719 added to Trikafta (NCT07108153) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Sionna's September 14, 2026 release says the trial did not achieve its key activity endpoint. The row now shows it.",
+   "source": "Sionna Therapeutics press release, Sep 14, 2026 (GlobeNewswire)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/EYPT",
+   "was": "EyePoint's Phase 3 LUGANO study of DURAVYU in wet AMD (NCT06668064) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "EyePoint's October 19, 2026 release says LUGANO did not meet the primary endpoint in its full dataset. The row now shows it.",
+   "source": "EyePoint press release, Oct 19, 2026 (GlobeNewswire)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/ELTX",
+   "was": "Elicio's Phase 2 AMPLIFY-7P study of ELI-002 7P in pancreatic cancer (NCT05726864) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Elicio reported on October 23, 2026 that the study did not meet its primary disease-free survival endpoint in the intent-to-treat population. The row now shows it.",
+   "source": "Elicio Therapeutics press release, Oct 23, 2026 (GlobeNewswire)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/AVIR",
+   "was": "Atea's Phase 3 C-BEYOND study of bemnifosbuvir-ruzasvir in hepatitis C (NCT06868264) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Atea announced positive topline results in July 2026 (the study met its primary endpoint); the row now links Atea's November 9, 2026 report of those results. The row now shows it.",
+   "source": "Atea Pharmaceuticals third-quarter 2026 release, Nov 9, 2026 (GlobeNewswire)"
   }
  ],
  "legacy": [
