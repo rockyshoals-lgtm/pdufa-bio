@@ -137,6 +137,66 @@
    "source": "openfda:20261124",
    "acked": "2026-11-30",
    "reason": "Not this drug page's application: openFDA's AP 2026-11-24 ORIG-1 is NDA221283 EKITNA (Cogent), the GIST approval with sunitinib (PEAK), the only bezuclastinib application openFDA lists (read 2026-11-30). Cogent's own Q3 2026 release (8-K EX-99.1, Nov 5, 2026) lists GIST (Nov 30), NonAdvSM (Dec 30, 2026) and AdvSM (Jun 29, 2027) as three separate PDUFA dates, and its Nov 24 release names GIST only. The SUMMIT NonAdvSM application has no FDA action."
+  },
+  {
+   "slug": "abs-201-headline",
+   "source": "fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
+   "acked": "2026-12-11",
+   "reason": "Not this drug: FDA press release Dec 3, 2026 ('FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer') is the accelerated approval of Velexbru (tirabrutinib) for primary CNS lymphoma (FDA press RSS read 2026-12-11). ABS-201 (Absci) is not named; matched only on the slug word 'headline', now in STOP."
+  },
+  {
+   "slug": "licaminlimab-predict-1",
+   "source": "fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
+   "acked": "2026-12-11",
+   "reason": "Not this drug: FDA press release Dec 3, 2026 ('FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer') is the accelerated approval of Velexbru (tirabrutinib) for primary CNS lymphoma (FDA press RSS read 2026-12-11). Licaminlimab (Oculis) is not named; matched only on 'predict', now in STOP."
+  },
+  {
+   "slug": "ziftomenib-clinical",
+   "source": "fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
+   "acked": "2026-12-11",
+   "reason": "Not this drug: FDA press release Nov 23, 2026 is the approval of Welgemda (ribitol), distributed by BridgeBio, for limb-girdle muscular dystrophy type 2I/R9 (FDA page read 2026-12-11). Ziftomenib (Kura) is not named; matched only on 'clinical', now in STOP."
+  },
+  {
+   "slug": "abs-201-headline",
+   "source": "fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
+   "acked": "2026-12-11",
+   "reason": "Not this drug: FDA press release Nov 23, 2026 is the approval of Welgemda (ribitol), distributed by BridgeBio, for limb-girdle muscular dystrophy type 2I/R9 (FDA page read 2026-12-11). ABS-201 is not named; matched only on 'headline', now in STOP."
+  },
+  {
+   "slug": "abs-201-headline",
+   "source": "fda-press:fda-approves-first-new-hormone-therapy-early-stage-breast-ca",
+   "acked": "2026-12-11",
+   "reason": "Not this drug: FDA press release Nov 23, 2026 is the approval of Wilserdly (giredestrant, Roche) for early-stage ER+/HER2- breast cancer (FDA press RSS read 2026-12-11). ABS-201 is not named; matched only on 'headline', now in STOP."
+  },
+  {
+   "slug": "alpha-lactalbumin-breast",
+   "source": "fda-press:fda-approves-first-new-hormone-therapy-early-stage-breast-ca",
+   "acked": "2026-12-11",
+   "reason": "Not this drug: FDA press release Nov 23, 2026 is the approval of Wilserdly (giredestrant, Roche) for early-stage ER+/HER2- breast cancer (FDA press RSS read 2026-12-11). Anixa's alpha-lactalbumin vaccine is not named; matched only on 'breast', now in STOP."
+  },
+  {
+   "slug": "abs-201-headline",
+   "source": "fda-oncology-notifications",
+   "acked": "2026-12-11",
+   "reason": "Not this drug: ABS-201 (Absci) is an early-stage program with no FDA application; matched an FDA oncology notification only on the slug word 'headline', now in STOP. Acked 2026-12-11."
+  },
+  {
+   "slug": "tl1a-p40-bispecific",
+   "source": "fda-oncology-notifications",
+   "acked": "2026-12-11",
+   "reason": "Not this drug: Roche's TL1A/p40 bispecific is in clinical trials with a readout tracked for Q4 2027 and no FDA application; matched an FDA oncology notification only on 'bispecific', now in STOP."
+  },
+  {
+   "slug": "alpha-lactalbumin-breast",
+   "source": "fda-oncology-notifications",
+   "acked": "2026-12-11",
+   "reason": "Not this drug: Anixa's alpha-lactalbumin breast cancer vaccine is in early trials with no FDA application; matched an FDA oncology notification only on 'breast', now in STOP."
+  },
+  {
+   "slug": "alpha-lactalbumin-breast",
+   "source": "sponsor:RHHBY:2026-11-23",
+   "acked": "2026-12-11",
+   "reason": "Not this drug: the Roche Nov 23, 2026 item is Wilserdly (giredestrant). FDA press release Nov 23, 2026 is the approval of Wilserdly (giredestrant, Roche) for early-stage ER+/HER2- breast cancer (FDA press RSS read 2026-12-11). Alpha-lactalbumin vaccine is Anixa's, not Roche's; matched only on 'breast', now in STOP."
   }
  ]
 }
