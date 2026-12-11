@@ -317,25 +317,25 @@
    "note": "Aug 13 2026 8-K EX-99.1 supports the date. Q3 2026 release (8-K, Nov 5 2026) states the BLA 'is under active review by the FDA' and 'has been assigned a Prescription Drug User Fee Act (PDUFA) target a"
   },
   "pdufa_mrk_2027-03-22": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
-   "by": "red team 2026-11-17",
-   "note": "Opened Merck Q3 2026 release (8-K EX-99.1, 2026-10-29): 'U.S. FDA set PDUFA date of March 22, 2027.' is present for ENFLONSIA. EDGAR full-text search shows the date restated in Merck's 10-Q filed 2026"
+   "source": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/",
+   "by": "manual",
+   "note": "Merck Dec 3, 2026 KEYTRUDA sBLA release re-read in full: no new date for this program (sac-TMT only 'under review'), so the row stands."
   },
   "pdufa_mrk_2027-04-22": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
-   "by": "red team 2026-11-17",
-   "note": "Merck Q3 2026 release (2026-10-29) contains 'U.S. FDA set a PDUFA date for both sNDAs of April 22, 2027.' for IDVYNSO. 10-Q of 2026-11-04 is an EDGAR full-text hit for the date set; Merck newsroom thr"
+   "source": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/",
+   "by": "manual",
+   "note": "Merck Dec 3, 2026 KEYTRUDA sBLA release re-read in full: no new date for this program (sac-TMT only 'under review'), so the row stands."
   },
   "pdufa_mrk_2027-06-15": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
-   "by": "red team 2026-11-17",
-   "note": "Merck Q3 2026 release (2026-10-29) contains 'U.S. FDA set Prescription Drug User Fee Act (PDUFA) date of June 15, 2027.' for sac-TMT (TroFuse-005). Newer items: Oct 26 TroFuse-005 data release and Nov"
+   "source": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/",
+   "by": "manual",
+   "note": "Merck Dec 3, 2026 KEYTRUDA sBLA release re-read in full: no new date for this program (sac-TMT only 'under review'), so the row stands."
   },
   "pdufa_gild_2026-12-23": {
    "checked": "2026-12-01",
@@ -352,11 +352,11 @@
    }
   },
   "pdufa_gild_2027-02-02": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/gild-20260930.htm",
-   "by": "red team 2026-11-17",
-   "note": "WebFetch truncates the 10-Q before MD&A, but EDGAR full-text search for the exact phrase 'PDUFA ) target action date of February 2, 2027' hits gild-20260630.htm (10-Q filed 2026-08-06) and gild-202609"
+   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation",
+   "by": "manual",
+   "note": "Gilead Dec 1, 2026 Biktarvy pediatric release re-read in full: it does not mention this program, so the row stands."
   },
   "pdufa_apmd_2027-02-28": {
    "checked": "2026-11-17",
@@ -611,18 +611,18 @@
    }
   },
   "readout_mbrx_2026-09-30": {
-   "checked": "2026-11-27",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/23/3408368/0/en/moleculin-reports-32-blinded-remission-rate-in-post-venetoclax-aml-subjects-in-pivotal-miracle-trial-randomized-results-on-track-for-first-quarter-of-2027.html",
+   "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=682749",
    "by": "manual",
-   "note": "Moleculin release Nov 23, 2026: preliminary blinded Part A results (all 90 subjects) reported; unblinding of subject-level Part A results 'on track for the first quarter of 2027'. Q1 2027 row stands."
+   "note": "ASH 2026 abstract #1631 re-read: 'Data from the second interim analysis are expected in early 2027', consistent with the Q1 2027 Part A row."
   },
   "readout_mbrx_2028-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/16/3403393/0/en/moleculin-biotech-reports-third-quarter-2026-financial-results-as-pivotal-miracle-trial-advances-toward-key-q1-2027-data-readout.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Moleculin 2026-11-16: milestone list '2H 2028: Primary efficacy data for MIRACLE 2nd line subjects' verbatim. dp 'year' vs precision 'half'."
+   "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=682749",
+   "by": "manual",
+   "note": "ASH 2026 abstract #1631 re-read: gives no timing for primary efficacy data; 2H 2028 guidance stands."
   },
   "readout_prok_2027-06-30": {
    "checked": "2026-11-17",
@@ -779,18 +779,18 @@
    "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
   },
   "readout_alny_2027-02-28": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.businesswire.com/news/home/20261029142833/en/Alnylam-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Period-Progress/",
-   "by": "red team 2026-11-17",
-   "note": "Opened Alnylam Q3 release (2026-10-29): 'The Company now expects to announce clinical data from the Phase 2 trial of ALN-6400 in patients with hereditary hemorrhagic telangiectasia (HHT) ... in conjun"
+   "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=685020",
+   "by": "manual",
+   "note": "ASH 2026 abstract #882 re-read: notes ALN-6400 is in Phase 2 HHT (InsigHHT) with no new timing; February 2027 guidance stands."
   },
   "readout_alny_2027-02-28-aln2232": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.businesswire.com/news/home/20261029142833/en/Alnylam-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Period-Progress/",
-   "by": "red team 2026-11-17",
-   "note": "Same Q3 release: '... as well as from the Phase 1 trial of ALN-2232 in obesity and weight management, in conjunction with its fourth quarter and full year 2026 earnings call in February 2027.' No newe"
+   "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=685020",
+   "by": "manual",
+   "note": "ASH 2026 abstract #882 re-read: no mention of ALN-2232; February 2027 guidance stands."
   },
   "readout_alny_2026-12-15": {
    "checked": "2026-11-17",
@@ -1906,11 +1906,11 @@
    }
   },
   "readout_xene_2027-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398912/33485/en/xenon-reports-q3-2026-financial-results-and-provides-business-update.html",
+   "source": "https://www.globenewswire.com/news-release/2026/12/01/3413416/33485/en/xenon-announces-fda-acceptance-of-new-drug-application-for-azetukalner-as-a-treatment-for-focal-seizures.html",
    "by": "manual",
-   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
+   "note": "Xenon Dec 1, 2026 azetukalner NDA release re-read: no mention of NBI-921355 or its timing, so the row stands."
   },
   "readout_canf_2027-03-31": {
    "checked": "2026-11-27",
@@ -2235,11 +2235,11 @@
    }
   },
   "readout_idya_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.prnewswire.com/news-releases/ideaya-biosciences-reports-financial-results-for-the-third-quarter-2026-and-provides-a-business-update-302926978.html",
-   "by": "red team 2026-11-17",
-   "note": "IDEAYA Nov 3 Q3 release: 'IDEAYA plans to provide initial clinical data from its ongoing Phase 1 dose escalation trial in 2027' (IDE034) verbatim. Newer Nov 15 (IDE101) and Nov 16 (IDE849 Type C) rele"
+   "source": "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma-302952133.html",
+   "by": "manual",
+   "note": "IDEAYA Nov 30, 2026 darovasertib NDA release re-read: no mention of IDE034 or its timing, so the row stands."
   },
   "readout_ird_2027-06-30": {
    "checked": "2026-11-17",
@@ -3795,11 +3795,11 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_glue_2027-12-31-mrt2359": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/05/3396213/0/en/monte-rosa-therapeutics-announces-third-quarter-2026-financial-results-and-business-updates.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://globenewswire.com/news-release/2026/12/07/3416181/0/en/monte-rosa-therapeutics-announces-first-patients-enrolled-in-gemini-1-a-phase-2-study-of-mrt-8102-in-patients-with-gout.html",
+   "by": "manual",
+   "note": "Monte Rosa Dec 7, 2026 GEMINI-1 release re-read: no mention of MRT-2359 timing, so the row stands."
   },
   "readout_glue_2026-12-31": {
    "checked": "2026-11-26",
@@ -4495,11 +4495,11 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_algs_2027-09-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1799448/000117184326007214/exh_991.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418712/0/en/aligos-therapeutics-announces-strategic-prioritization-of-its-clinical-hbv-portfolio-including-pevifoscorvir-sodium-and-alg-170675.html",
+   "by": "manual",
+   "note": "Aligos Dec 9, 2026 release: capital directed to B-SUPREME, 'topline data expected in Q3 2027'. Matches the row."
   },
   "readout_hcwb_2027-03-31": {
    "checked": "2026-11-26",
@@ -4810,11 +4810,11 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_crvo_2027-03-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1053691/000143774926037172/ex_1046609.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418718/0/en/cervomed-announces-2027-strategic-priorities-and-anticipated-milestones.html",
+   "by": "manual",
+   "note": "CervoMed Dec 9, 2026 release: initial 24-week nfvPPA Phase 2a data in an oral presentation at AD/PD in Barcelona in March 2027. Matches the row's March 2027 AD/PD timing."
   },
   "readout_bmy_2026-12-12": {
    "checked": "2026-11-26",
@@ -4838,18 +4838,18 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_gild_2026-12-12": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation",
+   "by": "manual",
+   "note": "Gilead Dec 1, 2026 Biktarvy pediatric release re-read in full: it does not mention this program, so the row stands."
   },
   "readout_gild_2026-12-12-anitocabta": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation",
+   "by": "manual",
+   "note": "Gilead Dec 1, 2026 Biktarvy pediatric release re-read in full: it does not mention this program, so the row stands."
   },
   "readout_jazz_2026-12-31": {
    "checked": "2026-12-01",
@@ -5279,11 +5279,11 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_gild_2027-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://s29.q4cdn.com/585078350/files/doc_financials/2026/q3/GILD-Q326-Prepared-Remarks-29-October-2026.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation",
+   "by": "manual",
+   "note": "Gilead Dec 1, 2026 Biktarvy pediatric release re-read in full: it does not mention this program, so the row stands."
   },
   "readout_incy_2027-03-31": {
    "checked": "2026-11-26",
@@ -5615,39 +5615,39 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_gsk_2027-06-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0741f.htm",
+   "by": "manual",
+   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands."
   },
   "readout_gsk_2027-06-30-gsk116": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0741f.htm",
+   "by": "manual",
+   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands."
   },
   "readout_gsk_2027-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0741f.htm",
+   "by": "manual",
+   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands."
   },
   "readout_gsk_2027-12-31-velzatinib": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0741f.htm",
+   "by": "manual",
+   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands."
   },
   "readout_gsk_2027-12-31-cabotegrav": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0741f.htm",
+   "by": "manual",
+   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands."
   },
   "readout_ucbjy_2027-06-30": {
    "checked": "2026-11-26",

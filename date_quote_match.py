@@ -39,7 +39,11 @@ def norm(s):
     s = s.replace("’", "'").replace("…", " ")
     s = re.sub(r"\s+", " ", s).strip().lower()
     # 2026-11-25: "CY2027" (calendar year 2027, Immutep's wording) states the year 2027.
-    return re.sub(r"\bcy\s?(20\d\d)\b", r"calendar year \1", s)
+    s = re.sub(r"\bcy\s?(20\d\d)\b", r"calendar year \1", s)
+    # 2026-12-11: "expected in Q1 calendar year 2027" (Veru, Dec 8 release) states Q1 2027. Drop
+    # "calendar year" only where it qualifies a quarter or half, so it reads as the usual "Q1 2027".
+    return re.sub(r"(\b(?:q[1-4]|h[12]|[12]h|quarter|half)\s+(?:of\s+)?)(?:the\s+)?calendar\s+year\s+(20\d\d)\b",
+                  r"\1\2", s)
 
 
 def _month_pat(m):

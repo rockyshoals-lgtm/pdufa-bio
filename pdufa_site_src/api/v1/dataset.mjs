@@ -17426,7 +17426,7 @@ export default [
    ],
    "meeting_dates": "hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans",
    "meeting_dates_url": "https://www.hematology.org/meetings/annual-meeting",
-   "date_quote": "Safety and efficacy of aln-6400, an investigational RNA interference therapeutic targeting hepatic plasminogen for bleeding disorders: Results from a phase 1 study in healthy adult volunteers ...…"
+   "date_quote": "Abstract 882 ... Oral Abstract Session ... Monday, December 14, 2026 ... 02:45 p.m. - 04:15 p.m."
   }
  },
  {
@@ -21312,7 +21312,7 @@ export default [
    "ta_basis": "Company release: indication stated as stiff person syndrome",
    "meeting_dates": "hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans",
    "meeting_dates_url": "https://www.hematology.org/meetings/annual-meeting",
-   "date_quote": "2342 Miv-cel (mivocabtagene autoleucel) CD19 chimeric antigen receptor (CAR) T-cell therapy demonstrates evidence of broad immune reset in stiff person syndrome: Data from the pivotal, Phase 2…"
+   "date_quote": "Poster Abstract Session ... 702. CAR-T Cell Therapies: Basic and Translational: Poster I ... Saturday, December 12, 2026 ... 05:30 p.m. - 07:30 p.m."
   }
  },
  {
@@ -34532,7 +34532,7 @@ export default [
    "source_url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=682749",
    "source": "company guidance (company release)",
    "readout_described": "first interim analysis, ASH 2026 poster #1631",
-   "date_quote": "1631 A pivotal Phase 2/3 study of naxtarubicin as second line therapy in patients with AML ... 616. Acute Myeloid Leukemias: Investigational Drug and Cellular Therapies: Poster I ... Saturday,…",
+   "date_quote": "1631 ... 616. Acute Myeloid Leukemias: Investigational Drug and Cellular Therapies: Poster I ... Saturday, December 12, 2026 ... 05:30 p.m. - 07:30 p.m.",
    "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Fetched ASH program paper-details pid=682749 and session sid=119026 (stored 2026-12-10); fetched Moleculin 11/04 GlobeNewswire release, Q3 SEC exhibit ex_1046129, and 11/23 finviz copy of the remission release, 2026-12-11.",
    "date_history": [
     {
@@ -44767,7 +44767,7 @@ export default [
      "why": "Re-sourced to the company's newest statement (ASH abstract page (onlineprogram.hematology.org, 2026 ASH online program) 2026-12-10): “Monday, December 14, 2026 / 10:30 a.m. - 12:00 p.m.…”. Was 2026-12-15 (month)."
     }
    ],
-   "date_quote": "Elritercept achieves high and durable response rates in lower-risk myelodysplastic syndrome (MDS), including patients with non-ring sideroblast (RS) disease and high transfusion burden (HTB), with…",
+   "date_quote": "809 ... Oral Abstract Session ... 637. Myelodysplastic Syndromes: Clinical and Epidemiological ... Monday, December 14, 2026 ... 10:30 a.m. - 12:00 p.m.",
    "meeting_dates": "hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans",
    "meeting_dates_url": "https://www.hematology.org/meetings/annual-meeting",
    "session_note": "ASH's online program lists the elritercept oral (abstract 809) on Monday, December 14, 2026; Takeda's release gives no session date, so the row keeps the meeting window."

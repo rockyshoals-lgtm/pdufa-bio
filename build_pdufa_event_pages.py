@@ -85,6 +85,51 @@ def when_text(d, dp):
     return f"{MONTHS[m - 1]} {y}", d[:7]        # month/quarter: never print an invented day
 
 
+_DESC_DANGLE = {"the", "a", "an", "and", "or", "of", "to", "for", "in", "on", "with", "its", "their", "by",
+                "at", "from", "as", "per", "via", "including", "after", "before", "than", "into", "such"}
+
+
+def ind_phrase(ind, room):
+    """The indication cut to fit `room` characters on a word boundary, never leaving an open bracket,
+    a cut word ("pyeloneph"), an abbreviation full stop ("incl.") or a dangling last word."""
+    t = re.sub(r"\s+", " ", str(ind or "")).strip()
+    t = re.sub(r"\bincl\.", "including", t)
+    t = re.sub(r"\be\.g\.,?", "such as", t)
+    t = re.sub(r"\bi\.e\.,?", "that is", t)
+    t = t.replace(".", "").strip(" ,;:")
+    if len(t) > room:
+        t = t[:room + 1].rsplit(" ", 1)[0] if " " in t[:room + 1] else ""
+    for _ in range(40):
+        t = t.strip(" ,;:-")
+        if t.count("(") > t.count(")"):
+            t = t[:t.rfind("(")]
+            continue
+        if t.count(")") > t.count("("):
+            t = t[:t.rfind(")")]
+            continue
+        w = t.split()
+        if w and w[-1].lower().strip("()") in _DESC_DANGLE:
+            t = " ".join(w[:-1])
+            continue
+        break
+    return t if len(t) >= 6 else ""
+
+
+def event_desc(tk, human, dname, ind, limit=158):
+    """Meta description for an event page (2026-12-11, rebuild 48723478638 blocked on five new pages:
+    the old ind[:70] cut left "(... ages 2+,)" and "incl. pyeloneph)", and the [:158] cut left
+    "... each linked to." Now the closing sentence shortens first, then the indication."""
+    base = f"{tk}'s FDA PDUFA target is {human} for {dname}"
+    tails = (". Date, company and indication, each linked to its source.", ". Each fact is linked to its source.", ".")
+    for room in (70, 60, 48, 36, 24, 0):
+        ip = ind_phrase(ind, room) if room else ""
+        for tail in tails:
+            d = base + (f" ({ip})" if ip else "") + tail
+            if len(d) <= limit:
+                return d
+    return base[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:(") + "."
+
+
 def page(r, slug):
     tk = str(r.get("t", "")).upper()
     drug = clean_name(r.get("name")) or str(r.get("name", "")).strip()
@@ -97,13 +142,7 @@ def page(r, slug):
                       "is the window, at the precision the source gave.")
     url = f"https://www.pdufa.bio/pdufa/{slug}"
     title = f"{tk} PDUFA date: {drug.split('(')[0].strip()}, {human} | pdufa.bio"
-    desc = (f"{tk}'s FDA PDUFA target is {human} for {drug.split('(')[0].strip()}"
-            + (f" ({ind[:70]})" if ind else "")
-            + ". Date, company and indication, each linked to its source.")
-    if len(desc) > 158:
-        # word-boundary truncation only -- a description ending mid-word fails the meta guard
-        # (the ZYME-ziihera lesson: [:158] cut 'linked' to 'linke')
-        desc = desc[:158].rsplit(" ", 1)[0].rstrip(",;:") + "."
+    desc = event_desc(tk, human, drug.split('(')[0].strip(), ind)
 
     q1 = f"When is the {tk} PDUFA date?"
     a1 = (f"The FDA PDUFA target date for {tk} ({comp}) is "

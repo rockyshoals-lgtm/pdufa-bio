@@ -63,6 +63,16 @@ def _page_target(slug):
         return ''
 
 
+def _page_decided(slug):
+    """True when /pdufa/{slug} is a decided page (its title carries ' FDA decision: ')."""
+    try:
+        with open(os.path.join(SITE, 'pdufa', slug, 'index.html'), encoding='utf-8', errors='replace') as f:
+            m = re.search(r'<title>([^<]*)', f.read())
+        return bool(m) and ' FDA decision: ' in m.group(1)
+    except OSError:
+        return False
+
+
 def pick_event_slug(tk, drug, date, slugs):
     """The /pdufa/ page for one slate row (OMW round 2, 2026-11-27).
 
@@ -71,13 +81,27 @@ def pick_event_slug(tk, drug, date, slugs):
     (approved Nov 24 as Ekitna). Among the pages that share a drug token, take the one that states
     this row's goal date; else the first that still states a goal date; else the old first match."""
     dtoks = {w.lower() for w in re.findall(r'[A-Za-z]{4,}', drug or '')}
+    day = str(date or '')[:10]
+    # 2026-12-11: a page whose slug shares no 4+ letter word with the drug (MRK-sac-tmt for "Sacituzumab
+    # tirumotecan (sac-TMT) - endometrial cancer") was never a candidate, so the Jun 15, 2027 row took the new
+    # MRK-keytruda-dmmr-endometrial page on the word "endometrial". The one page of this ticker that states the
+    # row's own goal date is the row's page, whatever its slug.
+    if day:
+        same_day = [s for s in slugs.get(tk, []) if _page_target(s) == day]
+        if len(same_day) == 1:
+            return same_day[0]
     cands = [s for s in slugs.get(tk, []) if dtoks & set(s.lower().replace('-', ' ').split())]
     if not cands:
         return ''
     tg = {s: _page_target(s) for s in cands}
-    day = str(date or '')[:10]
+    # 2026-12-11 (rebuild 48723478638 blocked): the hubs build before build_pdufa_event_pages.py, so a new
+    # application's own page (MRK-keytruda-dmmr-endometrial, goal 2027-07-18) did not exist yet and the old
+    # last resort, cands[0], linked the decided MRK-keytruda page. Never fall back to a decided page: with no
+    # candidate stating a goal date, take an undecided one, else '' (the row links /calendar until the next
+    # build, when the new page exists and states the date).
     return next((s for s in cands if day and tg[s] == day), None) \
-        or next((s for s in cands if tg[s]), None) or cands[0]
+        or next((s for s in cands if tg[s]), None) \
+        or next((s for s in cands if not _page_decided(s)), None) or ''
 
 def _past_due_by_ticker():
     out = {}
