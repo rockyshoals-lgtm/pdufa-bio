@@ -50776,5 +50776,394 @@ export default [
     }
    ]
   }
+ },
+ {
+  "id": "readout_abbv_2026-12-12",
+  "t": "ABBV",
+  "company": "AbbVie",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "ABBV-2001 (ISB 2001) Phase 1 TRIgnite-1 Updated dose escalation and dose expansion data…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+  "ua": "2026-12-11T13:28:27Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory multiple myeloma",
+   "market_cap_usd": null,
+   "program": "ABBV-2001 (ISB 2001)",
+   "trial": "TRIgnite-1 (Phase 1)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Saturday, Dec. 12, 2026, 4:00-4:15 PM (zone not stated)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-07",
+   "guidance_text": "First- And Only-In-Class CD38xBCMAxCD3 Trispecific T-Cell Engager ISB-2001 (ABBV-2001): Updated Phase 1 (Trignite-1) Study Data Demonstrate Robust Efficacy and Tolerability In Relapsed/Refractory Multiple Myeloma",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated dose escalation and dose expansion data (ASH 2026 oral; abstract number not given)",
+   "date_quote": "December 12 | 4:00-4:15 PM",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Title, Dec 12 4:00-4:15 PM, 'Oral presentation', no abstract no., no zone in table (only the 08:00 ET release stamp), source_date Dec 7, 2026 all match the release; NCT05862012 is ISB 2001 TRIgnite-1 Phase 1 (Ichnos sponsor), correct. One unsupported note claim: the release says 'Etentamig and…",
+   "nct_stated": "NCT05862012",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-07)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_abbv_2026-12-12-sim0500",
+  "t": "ABBV",
+  "company": "AbbVie",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "SIM0500 Phase 1 First-in-human global (dose-escalation phase) Initial results from the…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+  "ua": "2026-12-11T13:28:27Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory multiple myeloma",
+   "market_cap_usd": null,
+   "program": "SIM0500",
+   "trial": "First-in-human global Phase 1 (dose-escalation phase)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Saturday, Dec. 12, 2026, 2:00-2:15 PM (zone not stated)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-07",
+   "guidance_text": "Initial Results From The Dose-Escalation Phase of A First-In-Human Global Phase I Study Of SIM0500, a Novel GPRC5D/BCMA/CD3 Trispecific T-Cell Engager, In Relapsed/Refractory Multiple Myeloma",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Initial results from the dose-escalation phase, first clinical data (ASH 2026; presentation type and abstract number…",
+   "date_quote": "December 12 | 2:00-2:15 PM",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Title matches word for word; table cell 'December 12 / 2:00-2:15 PM', no zone, no abstract no., no oral/poster label; SIM0500 appears only in the table and the release says nothing about AbbVie's rights or Simcere. NCT06375044 is the only SIM0500 trial on CT.gov: Phase 1 FIH, Part 1 escalation /…",
+   "nct_stated": "NCT06375044",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-07)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_abbv_2026-12-12-etentamig",
+  "t": "ABBV",
+  "company": "AbbVie",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "etentamig + daratumumab Phase 2/3 ENTRUST-IFM/PETHEMA Preliminary results of the Phase 2…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+  "ua": "2026-12-11T13:28:27Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Transplant-ineligible newly diagnosed multiple myeloma",
+   "market_cap_usd": null,
+   "program": "etentamig + daratumumab",
+   "trial": "ENTRUST-IFM/PETHEMA (Phase 2/3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Saturday, Dec. 12, 2026, 4:30-4:45 PM (zone not stated)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-07",
+   "guidance_text": "ENTRUST-IFM/PETHEMA: Preliminary Results of the Phase 2 Portion of a Phase 2/3, Multicenter, Randomized, Open-Label Study Evaluating the Efficacy and Safety of Etentamig and Daratumumab in Transplant-Ineligible (TI) Patients With Newly Diagnosed Multiple Myeloma",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Preliminary results of the Phase 2 portion (ASH 2026 oral; abstract number not given)",
+   "date_quote": "December 12 | 4:30-4:45 PM",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Title matches word for word; 'December 12 / 4:30-4:45 PM', no zone; body says 'Oral presentation' of 'the Phase 2 portion of a phase 2/3 study'. NCT07095452: AbbVie Phase 2/3 randomized open-label etentamig+daratumumab vs DRd, NDMM not transplant-eligible, collaborators IFM and PETHEMA; correct…",
+   "nct_stated": "NCT07095452",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-07)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_abbv_2026-12-14",
+  "t": "ABBV",
+  "company": "AbbVie",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "venetoclax Phase 2 VENETIAN Primary analysis of debulking and/or ramp-up strategies for…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+  "ua": "2026-12-11T13:28:27Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Leukemia (the release lists it under its Leukemia heading; disease not named)",
+   "market_cap_usd": null,
+   "program": "venetoclax",
+   "trial": "VENETIAN (Phase 2)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, Dec. 14, 2026, 11:30-11:45 AM (zone not stated)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-07",
+   "guidance_text": "VENETIAN Primary Analysis: Evaluation of Different Debulking and/or Ramp-Up Strategies to Assess the Risk of Tumor Lysis Syndrome (TLS) and Support Optimization of Venetoclax Initiation Without Compromising Safety",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Primary analysis of debulking and/or ramp-up strategies for tumor lysis syndrome risk at venetoclax initiation (ASH…",
+   "date_quote": "December 14 | 11:30-11:45 AM",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Title matches word for word; 'December 14 / 11:30-11:45 AM' (Mon), no zone; body 'Oral presentation of the Phase 2 VENETIAN study', no disease named in the bullet (Leukemia heading only). nct_id null is acceptable: NCT06428019 is AbbVie's venetoclax ramp-up/TLS study but registered Phase IIb/III…",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-07)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_azn_2026-12-13",
+  "t": "AZN",
+  "company": "AstraZeneca/Alexion",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "acalabrutinib (Calquence) + venetoclax Phase 3 MAJIC Interim results vs venetoclax +…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+  "ua": "2026-12-11T13:28:27Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Previously untreated chronic lymphocytic leukemia",
+   "market_cap_usd": null,
+   "program": "acalabrutinib (Calquence) + venetoclax",
+   "trial": "MAJIC (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Sunday, Dec. 13, 2026, 10:45 a.m. CT (ASH oral #540)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "Acalabrutinib plus venetoclax vs venetoclax plus obinutuzumab in patients with previously untreated chronic lymphocytic leukemia: Interim results from the randomized, global, Phase III MAJIC study",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Interim results vs venetoclax + obinutuzumab (ASH 2026 oral #540)",
+   "date_quote": "Oral Session 642 | 13 December 2026 | 10:45 AM",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Release dated 8 Dec 2026; header 'Presentation details (CT)'; #540 Davids, M, Oral Session 642, 13 December 2026, 10:45 AM; title matches word for word. 10:45 CT = 11:45 ET correct. NCT05057494 acronym MAJIC, AZ Phase III AV vs VO, primary completion 2027-07-15. No duplicate row.",
+   "nct_stated": "NCT05057494",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_azn_2026-12-13-acalabruti",
+  "t": "AZN",
+  "company": "AstraZeneca/Alexion",
+  "d": "2026-12-13",
+  "dp": "day",
+  "name": "acalabrutinib (Calquence) + venetoclax ± obinutuzumab Phase 3 AMPLIFY 5-year follow-up…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+  "ua": "2026-12-11T13:28:27Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Treatment-naive chronic lymphocytic leukemia",
+   "market_cap_usd": null,
+   "program": "acalabrutinib (Calquence) + venetoclax ± obinutuzumab",
+   "trial": "AMPLIFY (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-13",
+   "guided_label": "Sunday, Dec. 13, 2026, 9:45 a.m. CT (ASH oral #536)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "Fixed-duration acalabrutinib-venetoclax +/- obinutuzumab sustains survival and delays retreatment versus chemoimmunotherapy at 5 years in treatment-naive chronic lymphocytic leukemia (AMPLIFY)",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "5-year follow-up vs chemoimmunotherapy (ASH 2026 oral #536)",
+   "date_quote": "Oral Session 642 | 13 December 2026 | 9:45 AM",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. #536 Brown, J, Oral Session 642, 13 December 2026, 9:45 AM CT; title matches word for word; 9:45 CT = 10:45 ET correct. NCT03836261 title ends '(AMPLIFY)', correct trial. The registry lists sponsor Acerta Pharma BV with AstraZeneca as collaborator; neither the registry nor the release says…",
+   "nct_stated": "NCT03836261",
+   "date_history": [
+    {
+     "date": "2026-12-13",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_azn_2026-12-12",
+  "t": "AZN",
+  "company": "AstraZeneca/Alexion",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "acalabrutinib (Calquence) + R-miniCHOP Phase 3 ARCHED Formal interim safety analysis…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+  "ua": "2026-12-11T13:28:27Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Untreated large B-cell lymphoma in older or frail patients",
+   "market_cap_usd": null,
+   "program": "acalabrutinib (Calquence) + R-miniCHOP",
+   "trial": "ARCHED (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Saturday, Dec. 12, 2026, 10:00 a.m. CT (ASH oral #75)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "Adding acalabrutinib to R-miniCHOP does not compromise safety or treatment adherence in older or frail patients with untreated large B-cell lymphoma: Formal interim safety analysis of the Phase III ARCHED trial",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Formal interim safety analysis (ASH 2026 oral #75)",
+   "date_quote": "Oral Session 627 | 12 December 2026 | 10:00 AM",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. #75 Christofyllakis, K, Oral Session 627, 12 December 2026, 10:00 AM CT; title matches word for word; 10:00 CT = 11:00 ET correct. NCT05820841 acronym ARCHED, Phase 3 acalabrutinib + R-miniCHOP vs R-miniCHOP in older adults with untreated DLBCL, sponsor Universitat des Saarlandes, AstraZeneca a…",
+   "nct_stated": "NCT05820841",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_azn_2026-12-12-surovatami",
+  "t": "AZN",
+  "company": "AstraZeneca/Alexion",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "surovatamig (AZD0486) ± rituximab Phase 3 SOUNDTRACK-F1 safety run-in + Phase I…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+  "ua": "2026-12-11T13:28:27Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Previously untreated follicular lymphoma",
+   "market_cap_usd": null,
+   "program": "surovatamig (AZD0486) ± rituximab",
+   "trial": "SOUNDTRACK-F1 safety run-in (Phase 3) + Phase I monotherapy",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Saturday, Dec. 12, 2026, 12:00 p.m. CT (ASH oral #163)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "Safety and clinical activity of surovatamig with or without rituximab in previously untreated follicular lymphoma (FL): Results from the Phase I monotherapy and Phase III SOUNDTRACK-F1 safety run-in (SRI)",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Safety and clinical activity from Phase I monotherapy and the Phase III SOUNDTRACK-F1 safety run-in (ASH 2026 oral #163)",
+   "date_quote": "Oral Session 623 | 12 December 2026 | 12:00 PM",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. #163 Kim, TM, Oral Session 623, 12 December 2026, 12:00 PM CT; title matches word for word; 12:00 CT = 1:00 PM ET correct. NCT06549595 title ends '(SOUNDTRACK-F1)', AZ Phase III surovatamig (AZD0486) + rituximab vs chemo + rituximab in untreated FL, with a safety run-in part, correct. The existing…",
+   "nct_stated": "NCT06549595",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_azn_2026-12-14",
+  "t": "AZN",
+  "company": "AstraZeneca/Alexion",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "AZD0120 Phase 1 DURGA-2 First results, safety and preliminary efficacy (ASH 2026 oral…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+  "ua": "2026-12-11T13:28:27Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Newly diagnosed multiple myeloma",
+   "market_cap_usd": null,
+   "program": "AZD0120",
+   "trial": "DURGA-2 (Phase 1)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, Dec. 14, 2026, 5:15 p.m. CT (ASH oral #1054)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "Safety and preliminary efficacy of AZD0120, a BCMA/CD19 dual-targeting CAR T-cell therapy, in newly diagnosed multiple myeloma: First results from the Phase I DURGA-2 trial",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "First results, safety and preliminary efficacy (ASH 2026 oral #1054)",
+   "date_quote": "Oral Session 704 | 14 December 2026 | 5:15 PM",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. #1054 Goldsmith, SR, Oral Session 704, 14 December 2026, 5:15 PM CT; title matches word for word; 5:15 CT = 6:15 PM ET, same day, correct. NCT07073547 title ends '(DURGA-2)', AZ modular Phase I of AZD0120 in MM, including NDMM modules. No duplicate row.",
+   "nct_stated": "NCT07073547",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_azn_2026-12-12-vemzatatug",
+  "t": "AZN",
+  "company": "AstraZeneca/Alexion",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "vemzatatug vedotin (AZD0305) Phase I/II study Safety and preliminary efficacy,…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+  "ua": "2026-12-11T13:28:27Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed/refractory multiple myeloma",
+   "market_cap_usd": null,
+   "program": "vemzatatug vedotin (AZD0305)",
+   "trial": "Phase I/II study",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "Saturday, Dec. 12, 2026, 2:45 p.m. CT (ASH oral #268)",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-08",
+   "guidance_text": "Safety and preliminary efficacy of vemzatatug vedotin, a first-in-class novel antibody drug conjugate targeting GPRC5D, in patients with relapsed/refractory multiple myeloma: Results from a Phase I/II study",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Safety and preliminary efficacy, first-in-class ADC (ASH 2026 oral #268)",
+   "date_quote": "Oral Session 654 | 12 December 2026 | 2:45 PM",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. #268 Krishnan, A., Oral Session 654, 12 December 2026, 2:45 PM CT; title matches word for word; 2:45 CT = 3:45 PM ET correct. The release's highlights read 'Vemzatatug vedotin (AZD0305) FIH: Results from the Phase I/II trial', tying the drug to AZD0305; CT.gov NCT06106945 is the only AZD0305 trial…",
+   "nct_stated": "NCT06106945",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
+    }
+   ]
+  }
  }
 ];
