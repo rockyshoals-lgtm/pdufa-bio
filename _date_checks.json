@@ -7769,6 +7769,13 @@
    "source": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
    "by": "red_team_at_apply",
    "note": "red team FIX before apply"
+  },
+  "readout_nvs_2026-11-23": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
   }
  }
 }
