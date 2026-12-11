@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "40b235ba93a12d36c442748698962e62f22c5229",
- "last_time_et": "2026-12-11 02:30 ET",
- "versions": 690,
+ "last_commit": "0d2861a54e4cb2ca0ff88096633bf4ccb2a1c9f8",
+ "last_time_et": "2026-12-11 04:05 ET",
+ "versions": 692,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -43605,6 +43605,42 @@
    "name": "LIBERVANT (diazepam) buccal film - ages 6 to 11 label expansion (Type 9 NDA)",
    "st_was": "Upcoming",
    "st_now": ""
+  },
+  {
+   "sha": "3319d9dd7287051ad0617fb17da1d34c197a6f05",
+   "ts": "2026-12-11 03:04 ET",
+   "id": "pdufa_srpt_2027-02-28",
+   "field": "url",
+   "old": "/pdufa/SRPT-amondys-vyondys-traditional",
+   "new": "/pdufa/BMRN-voxzogo-achondroplasia",
+   "t": "SRPT",
+   "name": "AMONDYS 45 and VYONDYS 53 - Duchenne muscular dystrophy, traditional approval (sNDAs)",
+   "st_was": "Upcoming",
+   "st_now": "Upcoming"
+  },
+  {
+   "sha": "3319d9dd7287051ad0617fb17da1d34c197a6f05",
+   "ts": "2026-12-11 03:04 ET",
+   "id": "readout_nmra_2027-03-31",
+   "field": "ta",
+   "old": "",
+   "new": "CNS",
+   "t": "NMRA",
+   "name": "NMRA-215 (NLRP3 inhibitor) Phase 1 single-ascending dose (SAD), overweight/obese…",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "0d2861a54e4cb2ca0ff88096633bf4ccb2a1c9f8",
+   "ts": "2026-12-11 04:05 ET",
+   "id": "pdufa_srpt_2027-02-28",
+   "field": "url",
+   "old": "/pdufa/BMRN-voxzogo-achondroplasia",
+   "new": "/pdufa/SRPT-amondys-vyondys-traditional",
+   "t": "SRPT",
+   "name": "AMONDYS 45 and VYONDYS 53 - Duchenne muscular dystrophy, traditional approval (sNDAs)",
+   "st_was": "Upcoming",
+   "st_now": "Upcoming"
   }
  ]
 }

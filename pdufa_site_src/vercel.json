@@ -2964,6 +2964,56 @@
    "permanent": true
   },
   {
+   "source": "/pdufa/DBVT",
+   "destination": "/pdufa/DBVT-viaskin-peanut",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/GOSS",
+   "destination": "/pdufa/GOSS-seralutinib",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/IDYA",
+   "destination": "/pdufa/IDYA-darovasertib",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/NICXF",
+   "destination": "/pdufa/NICXF-ncx-470",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/ORGO",
+   "destination": "/pdufa/ORGO-renu",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/SGIOY",
+   "destination": "/pdufa/SGIOY-fetroja-pediatric",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/SRPT",
+   "destination": "/pdufa/SRPT-amondys-vyondys-traditional",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/TGTX",
+   "destination": "/pdufa/TGTX-briumvi-single-dose",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/UTHR",
+   "destination": "/pdufa/UTHR-ralinepag",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/XENE",
+   "destination": "/pdufa/XENE-azetukalner",
+   "permanent": true
+  },
+  {
    "source": "/drug/aceclidine-ophthalmic-solution",
    "destination": "/drug/vizz",
    "permanent": true
@@ -4516,56 +4566,6 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/DBVT",
-   "destination": "/pdufa/DBVT-viaskin-peanut",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/GOSS",
-   "destination": "/pdufa/GOSS-seralutinib",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/IDYA",
-   "destination": "/pdufa/IDYA-darovasertib",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/NICXF",
-   "destination": "/pdufa/NICXF-ncx-470",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/ORGO",
-   "destination": "/pdufa/ORGO-renu",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/SGIOY",
-   "destination": "/pdufa/SGIOY-fetroja-pediatric",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/SRPT",
-   "destination": "/pdufa/SRPT-amondys-vyondys-traditional",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/TGTX",
-   "destination": "/pdufa/TGTX-briumvi-single-dose",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/UTHR",
-   "destination": "/pdufa/UTHR-ralinepag",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/XENE",
-   "destination": "/pdufa/XENE-azetukalner",
    "permanent": true
   }
  ],

@@ -2459,7 +2459,7 @@
    }
   },
   "readout_bctx_2026-12-11-briaimt": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -6266,7 +6266,7 @@
    "note": "Retired 2026-11-27: registry row for NCT04849728 duplicated readout_iva_2026-12-31"
   },
   "readout_annx_2026-10-15": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398918/0/en/annexon-reports-third-quarter-2026-financial-results-business-updates-and-key-anticipated-milestones.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
