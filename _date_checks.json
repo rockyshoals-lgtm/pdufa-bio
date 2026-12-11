@@ -2963,11 +2963,11 @@
    }
   },
   "readout_iron_2027-12-31": {
-   "checked": "2026-11-25",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/05/3396436/0/en/disc-medicine-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "checked": "2026-12-11",
+   "verdict": "HELD",
+   "source": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-announces-late-breaking-oral-presentation",
+   "by": "manual",
+   "note": "Dec 7 2026 release (bitopertin APOLLO ASH LBA) read: no mention of selcodebart or any 2027 timing; row held as is"
   },
   "readout_iva_2026-12-31": {
    "checked": "2026-12-09",
@@ -7711,6 +7711,20 @@
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_iron_2026-12-15-bitopertin": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-announces-late-breaking-oral-presentation",
+   "by": "red_team_at_apply",
+   "note": "red team FIX before apply"
+  },
+  "readout_autl_2026-12-12": {
+   "checked": "2026-12-11",
+   "verdict": "CONFIRMED",
+   "source": "https://autolus.gcs-web.com/news-releases/news-release-details/autolus-therapeutics-present-clinical-data-updates-american-3",
    "by": "red_team_at_apply",
    "note": "red team CONFIRMED before apply"
   }

@@ -1,0 +1,62 @@
+{
+ "_comment": "2026-12-11 (ET) OMW: two more ASH 2026 clinical presentations with stated session days (Disc bitopertin APOLLO LBA, Autolus obe-cel oral).",
+ "rows": [
+  {
+   "rid": "ay-01",
+   "status": "new",
+   "existing_row_id": null,
+   "supersedes_id": null,
+   "nct_id": null,
+   "ticker": "IRON",
+   "company": "Disc Medicine, Inc.",
+   "drug": "bitopertin",
+   "indication": "Erythropoietic protoporphyria or X-linked protoporphyria (adults and adolescents)",
+   "trial": "APOLLO (Phase 3)",
+   "readout": "Topline results (ASH 2026 late-breaking oral LBA-3)",
+   "timing_stated": "Tuesday, December 15, 8:00 – 8:15am CT",
+   "precision": "day",
+   "window_start": "2026-12-15",
+   "window_end": "2026-12-15",
+   "source_url": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-announces-late-breaking-oral-presentation",
+   "source_type": "press release",
+   "source_date": "2026-12-07",
+   "quote": "Topline Results of APOLLO: A phase 3, randomized, double-blind, placebo-controlled study of bitopertin in adults and adolescents with erythropoietic protoporphyria or x-linked protoporphyria",
+   "date_quote": "Tuesday, December 15, 8:00 – 8:15am CT",
+   "notes": "Late-Breaking Abstracts Session, publication LBA-3, presenter Amy Yeung, M.D., MPH, MSc. 8:00 CT = 9:00 ET, same date. Check whether Disc released APOLLO topline before Dec 7; if so this is the first meeting presentation of already-released data.",
+   "origin": "mine 2026-12-11 ay",
+   "rt_verdict": "FIX",
+   "rt_reason": "Independent check: Dec 7 release verbatim, Tue Dec 15 8:00 CT; topline was released Oct 19, so readout reworded as a presentation.",
+   "rt_fix": {
+    "readout": "Topline results and additional analyses (ASH 2026 LBA-3)",
+    "notes": "Late-Breaking Abstracts Session, publication LBA-3, presenter Amy Yeung, M.D., MPH, MSc. 8:00 CT = 9:00 ET, same date. APOLLO topline (all primary and secondary endpoints met) was already press-released 2026-10-19 (https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-announces-success-all-primary-and-secondary), so this is the first meeting presentation; the Dec 7 release calls it 'additional analyses'. No NCT number in the release."
+   }
+  },
+  {
+   "rid": "ay-02",
+   "status": "new",
+   "existing_row_id": null,
+   "supersedes_id": null,
+   "nct_id": null,
+   "ticker": "AUTL",
+   "company": "Autolus Therapeutics plc",
+   "drug": "Obecabtagene autoleucel (obe-cel)",
+   "indication": "Adult relapsed/refractory B-cell acute lymphoblastic leukemia",
+   "trial": "Clinical data (trial not named in release)",
+   "readout": "MRD response and cytopenia recovery in first 3 months (ASH 2026 oral, abstract 4498)",
+   "timing_stated": "December 12, 2026; 5:00 - 5:15 PM ET",
+   "precision": "day",
+   "window_start": "2026-12-12",
+   "window_end": "2026-12-12",
+   "source_url": "https://autolus.gcs-web.com/news-releases/news-release-details/autolus-therapeutics-present-clinical-data-updates-american-3",
+   "source_type": "press release",
+   "source_date": "2026-11-04",
+   "quote": "What to expect during the first 3 months post obecabtagene autoleucel (obe-cel) infusion in adult relapsed/refractory (R/R) B-cell acute lymphoblastic leukemia (B-ALL): A deepening of measurable residual disease (MRD) response and recovery from cytopenias",
+   "date_quote": "December 12, 2026; 5:00 - 5:15 PM ET",
+   "notes": "Oral presentation, abstract number 4498, presenter Elias Jabbour, MD. The release does not name the trial; not labelled FELIX here on purpose. Publication number 377.",
+   "origin": "mine 2026-12-11 ay",
+   "distinct_from": "readout_autl_2026-12-31",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Independent check: Abstract 4498 oral, Dec 12 5:00 PM ET verbatim; trial not named in release."
+  }
+ ]
+}
