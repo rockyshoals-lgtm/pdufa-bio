@@ -72,6 +72,8 @@ SPONSOR_HOSTS = {
     "UTHR": ("unither.com",),
     "ORGO": ("organogenesis.com",),
     "SGIOY": ("shionogi.com",),
+    # 2026-12-11: relacorilant goal-date extension cited to Corcept's own investor site
+    "CORT": ("corcept.com",),
 }
 
 SUPP = re.compile(r"\bs(?:nda|bla)s?\b|\bsupplemental\s+(?:nda|bla|new drug application|biologics? license application)", re.I)
