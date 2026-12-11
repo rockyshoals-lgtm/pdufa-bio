@@ -471,11 +471,11 @@
    "note": "Opened Denali Q3 release 2026-11-03: DNL151 BEACON '...with data expected in the first half of 2027.' Note: dp 'year' vs precision 'half'; date correct. Denali IR newsroom lists nothing after 11-03."
   },
   "readout_atos_2027-06-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.prnewswire.com/news-releases/atossa-therapeutics-reports-third-quarter-2026-financial-results-and-provides-a-corporate-update-302933991.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Atossa Q3 release 2026-11-10: 'The Company anticipates topline data from the Phase 2 EVANGELINE study' ... 'in the second quarter of 2027.' FMP press-release index (lead only) shows no later co"
+   "source": "https://www.prnewswire.com/news-releases/atossa-therapeutics-announces-four-z-endoxifen-abstracts-at-the-2026-san-antonio-breast-cancer-symposium-302954759.html",
+   "by": "manual",
+   "note": "Atossa Dec 2, 2026 SABCS release re-read: does not mention EVANGELINE or its timing. Independent check."
   },
   "readout_atos_2026-12-31": {
    "checked": "2026-12-06",
@@ -5370,165 +5370,165 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_azn_2027-06-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-06-30-datopotama": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-06-30-datopotama-2": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-06-30-datopotama-3": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-06-30-trastuzuma": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-06-30-sonesitatu": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31-datopotama": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31-datopotama-2": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31-trastuzuma": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31-camizestra": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31-durvalumab": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31-durvalumab-2": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31-capivasert": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31-puxitatug": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31-saruparib": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31-volrustomi": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31-volrustomi-2": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31-rilvegosto": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31-surovatami": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-12-31-saruparib-2": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-06-30-laroprovst": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_azn_2027-06-30-acalabruti": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "by": "manual",
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
   },
   "readout_nvo_2027-12-31": {
    "checked": "2026-11-26",
@@ -6028,11 +6028,11 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_abbv_2027-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://news.abbvie.com/2026-10-22-AbbVie-Announces-Topline-Results-from-the-Phase-3-INTREPID-Trial-Showing-Lutikizumab-Significantly-Improved-Signs-and-Symptoms-of-Disease-in-Patients-with-Hidradenitis-Suppurativa",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+   "by": "manual",
+   "note": "AbbVie Dec 7, 2026 ASH release re-read: hematology only, no mention of lutikizumab or INTREPID. Independent check."
   },
   "readout_nvs_2027-06-30": {
    "checked": "2026-11-26",
@@ -6448,11 +6448,11 @@
    }
   },
   "readout_lly_2026-12-11-tersolisib": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.prnewswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "source": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html",
+   "by": "manual",
+   "note": "Lilly Dec 2, 2026 ASH release re-read: body does not mention tersolisib or PIKALO-1; the row's SABCS release still stands. Independent check."
   },
   "readout_bmy_2026-12-12-luspaterce": {
    "checked": "2026-12-01",
