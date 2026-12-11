@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "horizon_days": 60,
  "sponsors": {
   "AGIO": {
@@ -141,7 +141,8 @@
   "RHHBY": {
    "company": "Roche Holding AG",
    "goals": [
-    "2027-01-10"
+    "2027-01-10",
+    "2027-02-09"
    ],
    "channels": [
     "sponsor_feed",
