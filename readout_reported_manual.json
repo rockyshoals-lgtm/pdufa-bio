@@ -1574,6 +1574,28 @@
    "source_url": "https://www.globenewswire.com/news-release/2026/12/10/3419698/0/en/celcuity-presents-additional-safety-analysis-from-the-phase-3-viktoria-1-study-at-the-2026-san-antonio-breast-cancer-symposium.html",
    "guided_window": "2026-12-10",
    "note": "readout mine 2026-12-11, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_bivi_2026-08-15",
+   "t": "BIVI",
+   "drug": "bezisterim (NE3107)",
+   "reported_date": "2026-09-15",
+   "outcome": "reported",
+   "summary": "BioVie Inc. reported on 2026-09-15: “In this heterogenous ITT population, no individual endpoint reached statistical significance (p<0.05)” (NCT06847191; company press release).",
+   "source_url": "https://bioviepharma.com/wp-content/uploads/2026/09/2026-09-15-Topline-Ph2-ADDRESS-LC-Results.pdf",
+   "guided_window": "",
+   "note": "passed-window recheck 2026-12-11: the row said no topline; red-teamed against the release"
+  },
+  {
+   "id": "readout_agmb_2026-09-15",
+   "t": "AGMB",
+   "drug": "ontunisertib (AGMB-129)",
+   "reported_date": "2026-10-01",
+   "outcome": "reported",
+   "summary": "Agomab Therapeutics NV reported on 2026-10-01: “announced positive results of the 48-week OLE portion of the Phase 2a STENOVA trial” (NCT05843578; company press release).",
+   "source_url": "https://www.agomab.com/wp-content/uploads/2026/10/20261001_Ontunisertib-OLE-topline_FINAL.pdf",
+   "guided_window": "",
+   "note": "passed-window recheck 2026-12-11: the row said no topline; red-teamed against the release"
   }
  ]
 }

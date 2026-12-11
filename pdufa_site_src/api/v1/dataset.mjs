@@ -336,9 +336,13 @@ export default [
     "source_url": "https://clinicaltrials.gov/study/NCT05726864"
    },
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "31 sponsor press releases (FMP) through 2026-12-10; ClinicalTrials.gov 2026-12-10"
+    "state": "sponsor_release",
+    "date": "2026-10-23",
+    "headline": "Elicio Therapeutics Presents Late-Breaking Phase 2 AMPLIFY-7P Results at ESMO Congress 2026 and Announces Simultaneous Publication in Nature Medicine",
+    "url": "https://elicio.com/press_releases/elicio-therapeutics-presents-late-breaking-phase-2-amplify-7p-results-at-esmo-congress-2026-and-announces-simultaneous-publication-in-nature-medicine/",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "read by hand 2026-12-11: the release says \u201cdid not meet its pre-specified primary disease-free survival\u201d; AMPLIFY-7P is the registry acronym of NCT05726864, whose Phase 2 part has the disease-free survival primary endpoint; the daily headline matcher had not tied it to this row; an earlier sponsor release on this result may exist, this is the release read"
    }
   },
   "dm": "2026-04"
@@ -626,9 +630,13 @@ export default [
     "source_url": "https://clinicaltrials.gov/study/NCT05843578"
    },
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "14 sponsor press releases (FMP) through 2026-12-10; ClinicalTrials.gov 2026-12-10"
+    "state": "sponsor_release",
+    "date": "2026-10-01",
+    "headline": "Agomab Reports Positive Topline Data from STENOVA Open-Label Extension Study of Ontunisertib in Fibrostenosing Crohn's Disease",
+    "url": "https://www.agomab.com/wp-content/uploads/2026/10/20261001_Ontunisertib-OLE-topline_FINAL.pdf",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "read by hand 2026-12-11: the release says \u201cannounced positive results of the 48-week OLE portion of the Phase 2a STENOVA trial\u201d; STENOVA is the registry title of NCT05843578; its Part A (randomized, placebo-controlled) topline came Nov 17, 2025 and the open-label Part B, which ran to the registry's June 2026 primary completion, reported Oct 1, 2026; the daily headline matcher had not tied it to this row"
    }
   },
   "dm": "2026-06"
@@ -707,9 +715,13 @@ export default [
    "source": "trial-estimate (not company-confirmed)",
    "source_url": "https://clinicaltrials.gov/study/NCT06868264",
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "14 sponsor press releases (FMP) through 2026-12-10; ClinicalTrials.gov 2026-12-10"
+    "state": "sponsor_release",
+    "date": "2026-11-09",
+    "headline": "Atea Pharmaceuticals Reports Third Quarter 2026 Financial Results and Provides Business Update",
+    "url": "https://ir.ateapharma.com/news-releases/news-release-details/atea-pharmaceuticals-reports-third-quarter-2026-financial",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "read by hand 2026-12-11: the release says \u201cBEM/RZR demonstrated statistical non-inferiority compared to SOF/VEL in the modified intent-to-treat (mITT) population\u201d; the release names C-BEYOND (NCT06868264) and says its positive topline was announced in July 2026; the daily headline matcher had not tied it to this row; an earlier sponsor release on this result may exist, this is the release read"
    },
    "date_history": [
     {
@@ -1071,9 +1083,13 @@ export default [
     "source_url": "https://clinicaltrials.gov/study/NCT07108153"
    },
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "46 sponsor press releases (FMP) through 2026-12-10; ClinicalTrials.gov 2026-12-10"
+    "state": "sponsor_release",
+    "date": "2026-09-14",
+    "headline": "Sionna Therapeutics Announces Plans to Advance SION-451 + SION-2222 Dual Combination into Phase 2a Proof-of-Concept Trial",
+    "url": "https://investors.sionnatx.com/news-releases/news-release-details/sionna-therapeutics-announces-plans-advance-sion-451-sion-2222",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "read by hand 2026-12-11: the release says \u201cthe trial did not achieve its key activity endpoint, and Sionna is not advancing SION-719 as an add-on to SOC\u201d; the release names PreciSION CF Phase 2a (NCT07108153); the daily headline matcher had not tied it to this row; an earlier sponsor release on this result may exist, this is the release read"
    }
   },
   "dm": "2026-06"
@@ -1951,9 +1967,13 @@ export default [
     "source_url": "https://clinicaltrials.gov/study/NCT06668064"
    },
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "130 sponsor press releases (FMP) through 2026-12-10; ClinicalTrials.gov 2026-12-10"
+    "state": "sponsor_release",
+    "date": "2026-10-19",
+    "headline": "EyePoint Announces Topline Results from LUCIA, the Second Pivotal Phase 3 Clinical Trial of DURAVYU in Wet AMD",
+    "url": "https://investors.eyepoint.bio/news-releases/news-release-details/eyepoint-announces-topline-results-lucia-second-pivotal-phase-3",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "read by hand 2026-12-11: the release says \u201cLUGANO also did not meet the primary endpoint in its full dataset, despite demonstrating visual improvement\u201d; the release names LUGANO: NCT06668064; the daily headline matcher had not tied it to this row; an earlier sponsor release on this result may exist, this is the release read"
    }
   },
   "dm": "2026-07"
@@ -3394,9 +3414,13 @@ export default [
     "source_url": "https://clinicaltrials.gov/study/NCT06847191"
    },
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "14 sponsor press releases (FMP) through 2026-12-10; ClinicalTrials.gov 2026-12-10"
+    "state": "sponsor_release",
+    "date": "2026-09-15",
+    "headline": "BioVie Announces Topline Results from Phase 2 ADDRESS-LC Trial Evaluating Bezisterim for the Treatment of Neurological Symptoms Associated with Long COVID",
+    "url": "https://bioviepharma.com/wp-content/uploads/2026/09/2026-09-15-Topline-Ph2-ADDRESS-LC-Results.pdf",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "read by hand 2026-12-11: the release says \u201cIn this heterogenous ITT population, no individual endpoint reached statistical significance (p<0.05)\u201d; the release names NCT06847191 (ADDRESS-LC); the daily headline matcher had not tied it to this row"
    }
   },
   "dm": "2026-08"
@@ -6137,9 +6161,13 @@ export default [
     "source_url": "https://clinicaltrials.gov/study/NCT06993610"
    },
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "16 sponsor press releases (FMP) through 2026-12-10; ClinicalTrials.gov 2026-12-10"
+    "state": "sponsor_release",
+    "date": "2026-11-09",
+    "headline": "Zura Bio Provides Clinical Update on Phase 2 TibuSHIELD Study of Tibulizumab (ZB-106) in Hidradenitis Suppurativa",
+    "url": "https://investors.zurabio.com/news-releases/news-release-details/zura-bio-provides-clinical-update-phase-2-tibushield-study",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "read by hand 2026-12-11: the release says \u201cdid not meet its primary endpoint of percentage change from baseline in total abscess and inflammatory nodule (AN) count\u201d; TibuSHIELD is the registry acronym of NCT06993610 (Tibulizumab Skin Healing and Inflammation Evaluation for Lasting Defense), a randomized placebo-controlled Phase 2 in hidradenitis suppurativa; the daily headline matcher had not tied it to this row"
    }
   },
   "dm": "2026-09"
@@ -11523,9 +11551,13 @@ export default [
     "source_url": "https://clinicaltrials.gov/study/NCT07221578"
    },
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-10",
-    "searched": "17 sponsor press releases (FMP) through 2026-12-10; ClinicalTrials.gov 2026-12-10"
+    "state": "sponsor_release",
+    "date": "2026-10-14",
+    "headline": "Vanda Pharmaceuticals Provides Update on VQW-765 Clinical Development Program",
+    "url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-provides-update-on-vqw-765-clinical-development-program-302909083.html",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "read by hand 2026-12-11: the release says \u201cPhase III clinical study of VQW-765 in adults with social anxiety disorder did not meet its primary endpoint\u201d; the release text names Study 3201 (NCT07221578); the daily headline matcher had not tied it to this row"
    }
   },
   "dm": "2026-08"
