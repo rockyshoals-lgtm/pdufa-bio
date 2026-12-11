@@ -27,7 +27,7 @@ URL = "https://www.cellectis.com/en/press/cellectis-announces-strategic-transfor
 WAS = ("Cellectis's BALLI-01 study of lasme-cel (UCART22) in B-cell acute lymphoblastic leukemia (NCT04150497) was listed "
        "as a passed readout window with no topline found as of December 10, 2026.")
 NOW = ("Cellectis presented final Phase 1 BALLI-01 results on June 11, 2026 and said on September 14, 2026 that it will "
-       "exit lasme-cel development. The row now shows that.")
+       "exit lasme-cel development while seeking a partner. The row now shows that.")
 SRC = "Cellectis press releases, Jun 11, 2026 and Sep 14, 2026"
 
 
@@ -52,7 +52,8 @@ def main():
         return 0
     d["resolution"] = {"state": "company_stopped", "date": "2026-09-14", "url": URL,
                        "quote": "Cellectis will therefore exit the development of lasme-cel and eti-cel",
-                       "note": "Final Phase 1 BALLI-01 results were presented June 11, 2026 (company release, EHA 2026).",
+                       "note": "Final Phase 1 BALLI-01 results were presented June 11, 2026 (company release, EHA 2026). Cellectis said "
+                               "it is seeking strategic partners for lasme-cel.",
                        "checked": DAY, "reviewed": DAY}
     corr = json.load(io.open(CORR, encoding="utf-8"))
     if (DAY, "/ticker/CLLS", WAS) not in {(e.get("date"), e.get("page"), e.get("was")) for e in corr["entries"]}:

@@ -960,7 +960,7 @@ export default [
     "date": "2026-09-14",
     "url": "https://www.cellectis.com/en/press/cellectis-announces-strategic-transformation-to-in-vivo-gene-editing-company/",
     "quote": "Cellectis will therefore exit the development of lasme-cel and eti-cel",
-    "note": "Final Phase 1 BALLI-01 results were presented June 11, 2026 (company release, EHA 2026).",
+    "note": "Final Phase 1 BALLI-01 results were presented June 11, 2026 (company release, EHA 2026). Cellectis said it is seeking strategic partners for lasme-cel.",
     "checked": "2026-12-11",
     "reviewed": "2026-12-11"
    },
