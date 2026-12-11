@@ -17426,7 +17426,7 @@ export default [
    ],
    "meeting_dates": "hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans",
    "meeting_dates_url": "https://www.hematology.org/meetings/annual-meeting",
-   "date_quote": "Abstract 882 ... Oral Abstract Session ... Monday, December 14, 2026 ... 02:45 p.m. - 04:15 p.m."
+   "date_quote": "882 ... Oral Abstract Session ... Monday, December 14, 2026 ... 02:45 p.m. - 04:15 p.m."
   }
  },
  {

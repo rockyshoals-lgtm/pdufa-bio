@@ -89,45 +89,71 @@ _DESC_DANGLE = {"the", "a", "an", "and", "or", "of", "to", "for", "in", "on", "w
                 "at", "from", "as", "per", "via", "including", "after", "before", "than", "into", "such"}
 
 
-def ind_phrase(ind, room):
-    """The indication cut to fit `room` characters on a word boundary, never leaving an open bracket,
-    a cut word ("pyeloneph"), an abbreviation full stop ("incl.") or a dangling last word."""
+def _ind_clean(ind):
     t = re.sub(r"\s+", " ", str(ind or "")).strip()
     t = re.sub(r"\bincl\.", "including", t)
     t = re.sub(r"\be\.g\.,?", "such as", t)
     t = re.sub(r"\bi\.e\.,?", "that is", t)
-    t = t.replace(".", "").strip(" ,;:")
-    if len(t) > room:
-        t = t[:room + 1].rsplit(" ", 1)[0] if " " in t[:room + 1] else ""
-    for _ in range(40):
-        t = t.strip(" ,;:-")
-        if t.count("(") > t.count(")"):
-            t = t[:t.rfind("(")]
-            continue
-        if t.count(")") > t.count("("):
-            t = t[:t.rfind(")")]
-            continue
-        w = t.split()
-        if w and w[-1].lower().strip("()") in _DESC_DANGLE:
-            t = " ".join(w[:-1])
-            continue
-        break
-    return t if len(t) >= 6 else ""
+    return t.replace(".", "").strip(" ,;:")
+
+
+def _ind_ok(t):
+    w = t.split()
+    return (len(t) >= 6 and t.count("(") == t.count(")")
+            and not (w and w[-1].lower().strip("()") in _DESC_DANGLE))
+
+
+def _ind_forms(ind):
+    """Whole-meaning forms of the indication, longest first: as filed; without bracketed abbreviations
+    ("(EBV+ PTLD)"), which drops no qualifier."""
+    full = _ind_clean(ind)
+    out = [full] if full and _ind_ok(full) else []
+    bare = re.sub(r"\s*\([^()]*\)", "", full).strip(" ,;:")
+    if bare and bare != full and _ind_ok(bare):
+        out.append(bare)
+    return out
+
+
+def _ind_clauses(ind, room):
+    """Last resort: the longest run of whole clauses (cut only at ", " "; " " - ") that fits and keeps at
+    least half the text. A word-boundary cut left noun phrases with no head word ("metastatic
+    ROS1-positive", "primary immunoglobulin"); a first clause alone ("With Polivy") dropped the disease."""
+    best = ""
+    for src in _ind_forms(ind):
+        for m in re.finditer(r",\s|;\s|\s-\s", src):
+            t = src[:m.start()].strip(" ,;:-")
+            if len(t) <= room and len(t) > len(best) and len(t) * 2 >= len(src) and _ind_ok(t):
+                best = t
+    return best
 
 
 def event_desc(tk, human, dname, ind, limit=158):
     """Meta description for an event page (2026-12-11, rebuild 48723478638 blocked on five new pages:
     the old ind[:70] cut left "(... ages 2+,)" and "incl. pyeloneph)", and the [:158] cut left
-    "... each linked to." Now the closing sentence shortens first, then the indication."""
-    base = f"{tk}'s FDA PDUFA target is {human} for {dname}"
+    "... each linked to."). The indication goes in whole where it can; the closing sentence and then the
+    wording around it give way first; a cut indication is the last choice before none at all."""
+    long_ = f"{tk}'s FDA PDUFA target is {human} for {dname}"
+    short = f"{tk} PDUFA date {human}: {dname}"
     tails = (". Date, company and indication, each linked to its source.", ". Each fact is linked to its source.", ".")
-    for room in (70, 60, 48, 36, 24, 0):
-        ip = ind_phrase(ind, room) if room else ""
+    forms = _ind_forms(ind)
+    for f in forms:
         for tail in tails:
-            d = base + (f" ({ip})" if ip else "") + tail
+            d = f"{long_} ({f}){tail}"
             if len(d) <= limit:
                 return d
-    return base[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:(") + "."
+    for f in forms:
+        d = f"{short} ({f})."
+        if len(d) <= limit:
+            return d
+    for base, ts in ((long_, tails), (short, (".",))):
+        for tail in ts:
+            c = _ind_clauses(ind, limit - len(base) - len(tail) - 3)
+            if c:
+                return f"{base} ({c}){tail}"
+    for tail in tails:
+        if len(long_) + len(tail) <= limit:
+            return long_ + tail
+    return long_[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:(") + "."
 
 
 def page(r, slug):

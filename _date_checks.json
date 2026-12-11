@@ -321,14 +321,14 @@
    "verdict": "CONFIRMED",
    "source": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/",
    "by": "manual",
-   "note": "Merck Dec 3, 2026 KEYTRUDA sBLA release re-read in full: no new date for this program (sac-TMT only 'under review'), so the row stands."
+   "note": "Merck Dec 3, 2026 KEYTRUDA sBLA release re-read in full: ENFLONSIA is not mentioned, so the row and its earlier dated source stand."
   },
   "pdufa_mrk_2027-04-22": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/",
    "by": "manual",
-   "note": "Merck Dec 3, 2026 KEYTRUDA sBLA release re-read in full: no new date for this program (sac-TMT only 'under review'), so the row stands."
+   "note": "Merck Dec 3, 2026 KEYTRUDA sBLA release re-read in full: IDVYNSO is not mentioned, so the row and its earlier dated source stand."
   },
   "pdufa_mrk_2027-06-15": {
    "checked": "2026-12-11",
