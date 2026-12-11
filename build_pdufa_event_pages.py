@@ -85,6 +85,77 @@ def when_text(d, dp):
     return f"{MONTHS[m - 1]} {y}", d[:7]        # month/quarter: never print an invented day
 
 
+_DESC_DANGLE = {"the", "a", "an", "and", "or", "of", "to", "for", "in", "on", "with", "its", "their", "by",
+                "at", "from", "as", "per", "via", "including", "after", "before", "than", "into", "such"}
+
+
+def _ind_clean(ind):
+    t = re.sub(r"\s+", " ", str(ind or "")).strip()
+    t = re.sub(r"\bincl\.", "including", t)
+    t = re.sub(r"\be\.g\.,?", "such as", t)
+    t = re.sub(r"\bi\.e\.,?", "that is", t)
+    return t.replace(".", "").strip(" ,;:")
+
+
+def _ind_ok(t):
+    w = t.split()
+    return (len(t) >= 6 and t.count("(") == t.count(")")
+            and not (w and w[-1].lower().strip("()") in _DESC_DANGLE))
+
+
+def _ind_forms(ind):
+    """Whole-meaning forms of the indication, longest first: as filed; without bracketed abbreviations
+    ("(EBV+ PTLD)"), which drops no qualifier."""
+    full = _ind_clean(ind)
+    out = [full] if full and _ind_ok(full) else []
+    bare = re.sub(r"\s*\([^()]*\)", "", full).strip(" ,;:")
+    if bare and bare != full and _ind_ok(bare):
+        out.append(bare)
+    return out
+
+
+def _ind_clauses(ind, room):
+    """Last resort: the longest run of whole clauses (cut only at ", " "; " " - ") that fits and keeps at
+    least half the text. A word-boundary cut left noun phrases with no head word ("metastatic
+    ROS1-positive", "primary immunoglobulin"); a first clause alone ("With Polivy") dropped the disease."""
+    best = ""
+    for src in _ind_forms(ind):
+        for m in re.finditer(r",\s|;\s|\s-\s", src):
+            t = src[:m.start()].strip(" ,;:-")
+            if len(t) <= room and len(t) > len(best) and len(t) * 2 >= len(src) and _ind_ok(t):
+                best = t
+    return best
+
+
+def event_desc(tk, human, dname, ind, limit=158):
+    """Meta description for an event page (2026-12-11, rebuild 48723478638 blocked on five new pages:
+    the old ind[:70] cut left "(... ages 2+,)" and "incl. pyeloneph)", and the [:158] cut left
+    "... each linked to."). The indication goes in whole where it can; the closing sentence and then the
+    wording around it give way first; a cut indication is the last choice before none at all."""
+    long_ = f"{tk}'s FDA PDUFA target is {human} for {dname}"
+    short = f"{tk} PDUFA date {human}: {dname}"
+    tails = (". Date, company and indication, each linked to its source.", ". Each fact is linked to its source.", ".")
+    forms = _ind_forms(ind)
+    for f in forms:
+        for tail in tails:
+            d = f"{long_} ({f}){tail}"
+            if len(d) <= limit:
+                return d
+    for f in forms:
+        d = f"{short} ({f})."
+        if len(d) <= limit:
+            return d
+    for base, ts in ((long_, tails), (short, (".",))):
+        for tail in ts:
+            c = _ind_clauses(ind, limit - len(base) - len(tail) - 3)
+            if c:
+                return f"{base} ({c}){tail}"
+    for tail in tails:
+        if len(long_) + len(tail) <= limit:
+            return long_ + tail
+    return long_[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:(") + "."
+
+
 def page(r, slug):
     tk = str(r.get("t", "")).upper()
     drug = clean_name(r.get("name")) or str(r.get("name", "")).strip()
@@ -97,13 +168,7 @@ def page(r, slug):
                       "is the window, at the precision the source gave.")
     url = f"https://www.pdufa.bio/pdufa/{slug}"
     title = f"{tk} PDUFA date: {drug.split('(')[0].strip()}, {human} | pdufa.bio"
-    desc = (f"{tk}'s FDA PDUFA target is {human} for {drug.split('(')[0].strip()}"
-            + (f" ({ind[:70]})" if ind else "")
-            + ". Date, company and indication, each linked to its source.")
-    if len(desc) > 158:
-        # word-boundary truncation only -- a description ending mid-word fails the meta guard
-        # (the ZYME-ziihera lesson: [:158] cut 'linked' to 'linke')
-        desc = desc[:158].rsplit(" ", 1)[0].rstrip(",;:") + "."
+    desc = event_desc(tk, human, drug.split('(')[0].strip(), ind)
 
     q1 = f"When is the {tk} PDUFA date?"
     a1 = (f"The FDA PDUFA target date for {tk} ({comp}) is "
