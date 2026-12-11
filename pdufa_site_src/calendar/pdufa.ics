@@ -1599,6 +1599,26 @@ URL:https://www.pdufa.bio/pdufa/UNCY-olc
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-89a804bc45fcdf5adb6d@pdufa.bio
+DTSTAMP:20261211T054948Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:AQST PDUFA: LIBERVANT (diazepam) buccal film - ages 6 to 11 label e
+ xpansion (Type 9 NDA)
+DESCRIPTION:LIBERVANT (diazepam) buccal film - ages 6 to 11 label expansion
+  (Type 9 NDA)\, Aquestive Therapeutics\, Inc. (AQST).\nFDA PDUFA goal date
+ : March 29\, 2027.\nStatus: Upcoming.\nApplication: NDA. Filed for: Acute 
+ treatment of seizure clusters\, adding patients six to eleven years of age
+  to the label.\nSource for the date: https://www.globenewswire.com/news-re
+ lease/2026/11/03/3394752/0/en/aquestive-therapeutics-reports-third-quarter
+ -2026-financial-results-and-provides-business-update.html\npdufa.bio: http
+ s://www.pdufa.bio/pdufa/AQST-libervant-ages-6-11\nAll-day\, on the US East
+ ern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T054948Z
+URL:https://www.pdufa.bio/pdufa/AQST-libervant-ages-6-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-ed9131a7b1c1874f3cde@pdufa.bio
 DTSTAMP:20261210T105744Z
 DTSTART;VALUE=DATE:20270329
