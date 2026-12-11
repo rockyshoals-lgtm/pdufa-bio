@@ -169,6 +169,12 @@
    "date": "2026-11-24",
    "brand": "Bacfenssi",
    "source": "https://www.sec.gov/Archives/edgar/data/1611842/000121390026123719/ea031349501ex99-1.htm"
+  },
+  {
+   "slug": "foundayo",
+   "date": "2026-12-11",
+   "brand": "Foundayo",
+   "source": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html"
   }
  ]
 }

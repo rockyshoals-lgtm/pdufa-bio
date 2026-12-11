@@ -289,8 +289,13 @@ def faqs(tk, company, rows, decisions, runup, cohort):
             last_t, last_d, last_o = good[0]
             ans += (f" The most recent with a cited source was on {pretty(last_d, 'day')} and was "
                     f"{'an approval' if last_o == 'ap' else 'a Complete Response Letter'}.")
+        _nopx = any("closes through the decision day are not loaded yet" in
+                    (open(os.path.join(SITE, "fda-decision", f"{d[0]}-{d[1]}", "index.html"), encoding="utf-8").read()
+                     if os.path.exists(os.path.join(SITE, "fda-decision", f"{d[0]}-{d[1]}", "index.html")) else "")
+                    for d in decisions)
         ans += (" Each one has its own page, which names its source document or says plainly that it has none, "
-                "and gives the share-price reaction we measured.")
+                + ("and gives the share-price reaction we measured where daily closes are loaded."
+                   if _nopx else "and gives the share-price reaction we measured."))
         out.append((f"Has {company} ({tk}) had an FDA decision before?", ans))
 
     # 3. The run-up question, answered with measurement rather than opinion.
