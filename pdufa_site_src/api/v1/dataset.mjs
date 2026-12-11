@@ -51769,7 +51769,7 @@ export default [
  {
   "id": "pdufa_lly_2026-12-11_foundayo_t2d",
   "t": "LLY",
-  "company": "Eli Lilly and Company",
+  "company": "ELI LILLY & Co",
   "d": "2026-12-11",
   "dp": "day",
   "name": "Foundayo (orforglipron) - type 2 diabetes",

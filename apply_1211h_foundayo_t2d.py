@@ -38,7 +38,8 @@ NOW = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replac
 QUOTE = ("Eli Lilly and Company (NYSE: LLY), the maker of Mounjaro (tirzepatide) and Zepbound (tirzepatide), today "
          "announced the U.S. Food and Drug Administration (FDA) approved Foundayo (orforglipron)")
 ROW = {
-    "id": RID, "t": "LLY", "company": "Eli Lilly and Company", "d": DAY, "dp": "day",
+    "id": RID, "t": "LLY", "company": "ELI LILLY & Co",  # the dataset's one LLY spelling (test_company_names_canonical)
+    "d": DAY, "dp": "day",
     "name": "Foundayo (orforglipron) - type 2 diabetes", "type": "PDUFA", "ta": "Metabolic", "cap": "Large",
     "st": "Decided", "oc": "Approved", "dcd": DAY, "url": f"/fda-decision/{SLUG}", "ua": NOW,
     "_d": {"indication": "Adults with type 2 diabetes, to improve glycemic control alongside diet and exercise",
