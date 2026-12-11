@@ -197,6 +197,18 @@
    "source": "sponsor:RHHBY:2026-11-23",
    "acked": "2026-12-11",
    "reason": "Not this drug: the Roche Nov 23, 2026 item is Wilserdly (giredestrant). FDA press release Nov 23, 2026 is the approval of Wilserdly (giredestrant) for early-stage ER+/HER2- breast cancer (FDA press RSS read 2026-12-11; the FDA page names Genentech, a member of the Roche Group). Alpha-lactalbumin vaccine is Anixa's, not Roche's; matched only on 'breast', now in STOP."
+  },
+  {
+   "slug": "cabotegravir",
+   "source": "openfda:20261116",
+   "acked": "2026-12-11",
+   "reason": "Efficacy supplements approved 2026-11-16 on ViiV's marketed cabotegravir products: VOCABRIA NDA212887 SUPPL-12, CABENUVA NDA212888 SUPPL-18 and APRETUDE NDA215499 SUPPL-10 (openFDA read 2026-12-11). Our page tracks GSK's CUATRO Phase 3 readout (end of 2027), not these supplements. Verified non-event for our tracked catalysts."
+  },
+  {
+   "slug": "phenylephrine-hydrochloride",
+   "source": "openfda:20261116",
+   "acked": "2026-12-11",
+   "reason": "Not this page's application: openFDA's AP 2026-11-16 ORIG-1 (Type 5, new formulation or new manufacturer) is NDA215783, INFORLIFE's phenylephrine hydrochloride in 0.9% sodium chloride for intravenous use (openFDA read 2026-12-11). Our page records Amneal's NDA 218345 (Complete Response Letter April 2, 2025); openFDA returns no record for NDA218345."
   }
  ]
 }
