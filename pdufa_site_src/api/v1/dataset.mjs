@@ -51346,5 +51346,44 @@ export default [
     }
    ]
   }
+ },
+ {
+  "id": "readout_oncy_2027-02-28",
+  "t": "ONCY",
+  "company": "Oncolytics Biotech Inc",
+  "d": "2027-02-28",
+  "dp": "month",
+  "name": "Pelareorep + FOLFIRI + bevacizumab REO 033 (randomized) Expanded clinical dataset",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
+  "ua": "2026-12-11T14:28:46Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Second-line RAS-mutant, microsatellite-stable metastatic colorectal cancer",
+   "market_cap_usd": null,
+   "program": "Pelareorep + FOLFIRI + bevacizumab",
+   "trial": "REO 033 (randomized)",
+   "guided_precision": "month",
+   "guided_window": "2027-02",
+   "guided_label": "mid-February 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-10",
+   "guidance_text": "Report an expanded randomized clinical dataset in mid-February 2027, accompanied by an investor webinar.",
+   "source_url": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
+   "source": "company guidance (company release)",
+   "readout_described": "Expanded randomized clinical dataset",
+   "date_quote": "Report an expanded randomized clinical dataset in mid-February 2027, accompanied by an investor webinar.",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent check 2026-12-11: quote verbatim, Dec 10 dateline, milestone table lists February 2027 separately from January; month precision correct.",
+   "date_history": [
+    {
+     "date": "2027-02-28",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-10)"
+    }
+   ]
+  },
+  "dm": "2027-02"
  }
 ];
