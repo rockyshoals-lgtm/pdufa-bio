@@ -372,7 +372,13 @@ def sourced_wording(doc, dcd, acted):
             f" on {A}: Complete Response Letter."),
            (f"FDA decision <b>Complete Response Letter (announced {P})</b>", f"FDA decision <b>Complete Response Letter {A}</b>"),
            (f"FDA decision</span><b>Complete Response Letter (announced {P})</b>",
-            f"FDA decision</span><b>Complete Response Letter {A}</b>")]
+            f"FDA decision</span><b>Complete Response Letter {A}</b>"),
+           # 2026-12-11: reverses of the three CRL phrases announcement_wording() gained the same day
+           (f", CRL announced {P}", f", Complete Response Letter {A}"),
+           (f"was issued a Complete Response Letter by the FDA, announced on {P}",
+            f"was issued a Complete Response Letter by the FDA on {A}"),
+           (f"FDA decision: Complete Response Letter announced on {P}. Facts only",
+            f"FDA decision: Complete Response Letter on {A}. Facts only")]
     for a, b in rep:
         doc = doc.replace(a, b)
         # the same sentences sit in JSON-LD with the apostrophe escaped

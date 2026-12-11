@@ -191,8 +191,11 @@ def event(r, kind, today, uid_, partners=()):
         if os.path.exists(dpage):
             page = f"{BASE}/fda-decision/{tk}-{when}"
         summary = f"{tk_all} FDA decision ({r.get('oc')}{caveat}): {drug}"
+        # 2026-12-11 (red team, LLY Foundayo T2D): a row whose sponsor stated no goal date (goal_unsourced) was
+        # given "The PDUFA goal date was December 11" -- its announcement day. Say no goal date is on record.
         notes.append(f"FDA decision: {r.get('oc')}{caveat}. Decision date on record: {human_day(when)}. "
-                     f"The PDUFA goal date was {goal}.")
+                     + ("No PDUFA goal date is on record." if dd.get("goal_unsourced")
+                        else f"The PDUFA goal date was {goal}."))
         if dsrc:
             notes.append(f"Source for the decision: {dsrc}")
     elif kind == "withdrawn":
