@@ -130,7 +130,9 @@ def paren_rescue(raw):
     return None
 
 
-TRIAL_TAIL = re.compile(r"^(?:global|subcutaneous|photo|(?!COVID-)[A-Z]{4,}-(?:[A-Z]{2,}|\d{1,2})|\d[A-Z]{3,}(?:-\d+)?|[A-Z][a-z]+[A-Z]{2,}|[A-Z]{5,})$")
+# Red team 2026-12-11: known all-capitals product suffixes after a mixed-case brand ("Opdivo QVANTIG",
+# "Invega HAFYERA") are separate FDA products, never trials, so they are exempt by name.
+TRIAL_TAIL = re.compile(r"^(?!(?:FASPRO|QVANTIG|HAFYERA|TRINZA|ASIMTUFII|HYBREZA|HYTRULO|QLEX|IQLIK|AEROSPHERE)$)(?:global|subcutaneous|photo|(?!COVID-)[A-Z]{4,}-(?:[A-Z]{2,}|\d{1,2})|\d[A-Z]{3,}(?:-\d+)?|[A-Z][a-z]+[A-Z]{2,}|[A-Z]{5,})$")
 
 REGIMEN_WORDS = {"monotherapy", "combination", "combo", "adjuvant", "neoadjuvant", "maintenance",
                  "intravesical", "and", "therapy"}

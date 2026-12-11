@@ -44,6 +44,8 @@ CASES = {
     "4D-150 4FRONT-2 (Phase 3, global) Phase 3 topline data": "4D-150",
     "sotagliflozin SONATA-HCM (Phase 3) topline": "sotagliflozin",
     "DARZALEX FASPRO": "DARZALEX FASPRO",
+    "Opdivo QVANTIG": "Opdivo QVANTIG",
+    "Invega HAFYERA": "Invega HAFYERA",
     "LEQEMBI IQLIK (lecanemab-irmb)": "LEQEMBI IQLIK (lecanemab-irmb)",
     "sonesitatug vedotin Phase 2 CLARITY-PanTumour01 data readout": "sonesitatug vedotin",
 }
