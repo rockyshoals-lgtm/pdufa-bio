@@ -22,7 +22,12 @@ SITE = os.path.join(HERE, "pdufa_site_src")
 # ("approval was announced by the sponsor on", TLX) and a CRL dated by the FDA's own released
 # letter ("received a Complete Response Letter dated", ACHV/UNCY). Both answer; neither labels.
 ANSWER = re.compile(r"was approved on|was approved by the FDA on|received a Complete Response Letter (?:on|dated)|"
-                    r"was withdrawn on|approval was announced by the sponsor on|FDA announced its approval of")
+                    r"was withdrawn on|approval was announced by the sponsor on|FDA announced its approval of|"
+                    # 2026-12-11 (VNDA Quimilza): a CRL known only from the sponsor's release answers too, as does a
+                    # row's hand-written seo_desc that states who announced what ("Vanda announced Dec 11, 2026 that
+                    # the FDA issued a complete response letter for ...").
+                    r"Complete Response Letter was announced by the sponsor on|CRL announced by the sponsor|"
+                    r"announced (?:on )?[A-Z][a-z]{2,8}\.? \d{1,2}, \d{4} that the FDA (?:approved|issued a complete response letter)")
 
 
 def test_decision_descriptions_answer():

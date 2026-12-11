@@ -81,7 +81,7 @@ rows = json.loads(src[i:j])
 asc = src[i:j] == json.dumps(rows, indent=1, ensure_ascii=True)
 r = next(x for x in rows if x["id"] == RID)
 assert r.get("dp") == "day" and r.get("d") == GOAL_DAY, "goal date changed; re-verify before publishing"
-r.update({"st": "Decided", "oc": a.outcome, "dcd": DAY, "url": PAGE_URL, "ua": NOW, "ta": r.get("ta") or "Immunology"})
+r.update({"st": "Decided", "oc": a.outcome, "dcd": DAY, "url": PAGE_URL, "ua": NOW})
 d = r.setdefault("_d", {})
 d.update({
     "brand": "Quimilza", "inn": "imsidolimab",
@@ -91,7 +91,10 @@ d.update({
                       f"{when}. The FDA's own record of the action day was not read when this row was updated, so no "
                       f"early or late margin is published yet."),
     "announcement": a.label, "announcement_url": a.src,
-    "seo_desc": (f"{lead}. Source: Vanda's announcement."),
+    "seo_desc": (f"Vanda announced {dt.date.fromisoformat(DAY).strftime('%b')} {dt.date.fromisoformat(DAY).day}, "
+                 f"{DAY[:4]} that the FDA " + ("approved Quimilza (imsidolimab) for generalized pustular psoriasis "
+                 "(GPP). Source: Vanda's release." if appr else "issued a complete response letter for Quimilza "
+                 "(imsidolimab) in GPP. Source: Vanda's release.")),
 })
 io.open(P, "w", encoding="utf-8").write(src[:i] + json.dumps(rows, indent=1, ensure_ascii=asc) + src[j:])
 print(f"  {RID}: Decided / {a.outcome}, announced {DAY} -> {PAGE_URL} (FDA day not read; no margin yet)")

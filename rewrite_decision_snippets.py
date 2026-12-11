@@ -272,6 +272,11 @@ def main():
         elif oc == "CRL" and (tk, dcd) in fda_dates:
             word_t, verb = (f"CRL {pretty(fda_dates[(tk, dcd)], short=True)}",
                             "received a Complete Response Letter dated")
+        elif oc == "CRL" and (tk, dcd) in announced:
+            # 2026-12-11 (VNDA Quimilza): the sponsor's release dates its announcement, not the letter. "CRL Dec 11" /
+            # "received a Complete Response Letter on" asserted a letter day no source gives; say "announced".
+            word_t, verb = (f"CRL Announced {pretty(dcd, short=True)}",
+                            "Complete Response Letter was announced by the sponsor on")
         elif oc == "CRL":
             word_t, verb = (f"CRL {pretty(dcd, short=True)}",
                             "received a Complete Response Letter on")
@@ -400,10 +405,12 @@ def main():
             # 2026-10-17: "Phentolamine ophthalmic solution 0.75%" (38 chars) still came to 173 and CI blocked the
             # deploy. Same facts, shorter words: the caveat survives, the run-on does not.
             if len(desc) > 160:
-                desc = (f"{tk}: {drug.split(' (')[0]} approval announced by the sponsor {pretty(dcd)}; "
+                _w = "CRL" if oc == "CRL" else "approval"   # 2026-12-11: a CRL page said "approval announced"
+                desc = (f"{tk}: {drug.split(' (')[0]} {_w} announced by the sponsor {pretty(dcd)}; "
                         f"FDA action day not stated, so no goal-date margin.")
             if len(desc) > 160:
-                desc = f"{tk}: approval announced by the sponsor {pretty(dcd)}; FDA action day not stated, so no margin."
+                desc = (f"{tk}: {'CRL' if oc == 'CRL' else 'approval'} announced by the sponsor {pretty(dcd)}; "
+                        f"FDA action day not stated, so no margin.")
 
         if _seo.get("seo_desc") and len(_seo["seo_desc"]) <= 158:
             desc = _seo["seo_desc"]
