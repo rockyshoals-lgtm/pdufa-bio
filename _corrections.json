@@ -1568,6 +1568,34 @@
    "was": "Cellectis's BALLI-01 study of lasme-cel (UCART22) in B-cell acute lymphoblastic leukemia (NCT04150497) was listed as a passed readout window with no topline found as of December 10, 2026.",
    "now": "Cellectis presented final Phase 1 BALLI-01 results on June 11, 2026 and said on September 14, 2026 that it will exit lasme-cel development while seeking a partner. The row now shows that.",
    "source": "Cellectis press releases, Jun 11, 2026 and Sep 14, 2026"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/VYGR",
+   "was": "Voyager's VY7523 tau PET readout from the multiple ascending dose trial in Alzheimer's disease was still listed as guided for the fourth quarter of 2026 after Voyager released the results on December 10, 2026.",
+   "now": "Shown as reported on December 10, 2026. Voyager said the study “did not meet a key secondary endpoint to slow the accumulation of pathological tau” and that it “has decided to discontinue further development of VY7523.”",
+   "source": "Voyager Therapeutics press release, December 10, 2026 (https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/BNTX",
+   "was": "BioNTech's Phase 3 PRESERVE-003 trial of gotistobart (NCT05671510) was listed with its first interim analysis guided for 2026 after BioNTech's December 3, 2026 statement.",
+   "now": "The first interim analysis took place with no results released: the data monitoring committee recommended the trial continue without modification and both companies remain blinded. The row now tracks the second interim analysis of overall survival, which BioNTech says is “on track for 2027.”",
+   "source": "BioNTech statement, December 3, 2026 (https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/ONCY",
+   "was": "Oncolytics' randomized REO 033 study of pelareorep in colorectal cancer was listed with a Part A interim update guided by year-end 2026, from its September 28, 2026 release.",
+   "now": "Dated January 2027 (month precision): Oncolytics' December 10, 2026 release says it will “Report initial randomized clinical observations from REO 033 in January 2027.” A second row covers the expanded dataset it plans for mid-February 2027.",
+   "source": "Oncolytics Biotech press release, December 10, 2026 (https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/MOLN",
+   "was": "Molecular Partners' MP0533 Phase 1/2a dose escalation results in AML were listed as December 2026 (month precision).",
+   "now": "Dated December 14, 2026: the company's December 10, 2026 release says the data are “to be presented at ASH 2026 on December 14” (poster, 6:00 to 8:00 pm CST).",
+   "source": "Molecular Partners press release, December 10, 2026 (https://investors.molecularpartners.com/news-releases/news-release-details/molecular-partners-launches-pentrix-bio-advance-mp0533-acute)"
   }
  ],
  "legacy": [
