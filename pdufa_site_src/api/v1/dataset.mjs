@@ -23288,7 +23288,7 @@ export default [
   "company": "Oncolytics Biotech Inc",
   "d": "2027-01-31",
   "dp": "month",
-  "name": "Pelareorep + FOLFIRI + bevacizumab, REO 033 (randomized) Initial randomized clinical…",
+  "name": "Pelareorep + FOLFIRI + bevacizumab REO 033 (randomized) Initial clinical observations",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -23300,7 +23300,7 @@ export default [
    "indication": "Second-line RAS-mutant, microsatellite-stable metastatic colorectal cancer",
    "market_cap_usd": null,
    "program": "Pelareorep + FOLFIRI + bevacizumab",
-   "trial": "REO 033 (randomized) Part A",
+   "trial": "REO 033 (randomized)",
    "guided_precision": "month",
    "guided_window": "2027-01",
    "guided_label": "January 2027",
@@ -23324,8 +23324,8 @@ export default [
    ],
    "ta_basis": "Company release: indication stated as Second-line RAS-mutant, microsatellite-stable metastatic colorectal cancer",
    "guidance_checked": {
-    "date": "2026-11-17",
-    "note": "Newest statement still 2026-09-28: interim clinical update by year-end 2026."
+    "date": "2026-12-11",
+    "note": "Newest statement 2026-12-10: initial randomized REO 033 observations in January 2027; expanded dataset mid-February 2027."
    },
    "date_quote": "Report initial randomized clinical observations from REO 033 in January 2027."
   },
@@ -26423,7 +26423,7 @@ export default [
     {
      "date": "2027-12-31",
      "changed": "2026-12-11",
-     "why": "Re-sourced to the company's newest statement (press release 2026-12-03): “2027”. Was 2026-12-31 (year)."
+     "why": "BioNTech statement of 2026-12-03: the first pre-specified interim OS analysis took place; the IDMC recommended the trial continue without modification and both companies remain blinded (no results released). Row now tracks the second interim analysis, guided for 2027. Was 2026-12-31 (year)."
     }
    ],
    "ta_basis": "Company release: indication stated as Metastatic squamous NSCLC after platinum chemotherapy and PD-(L)1 inhibitor",
@@ -38500,7 +38500,7 @@ export default [
   "company": "Molecular Partners AG",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "MP0533 Phase 1/2a dose escalation (completed) Dose escalation results (ASH 2026 poster)",
+  "name": "MP0533 Phase 1/2a dose escalation (completed) results (ASH 2026 poster)",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -38534,7 +38534,7 @@ export default [
      "why": "Re-sourced to the company's newest statement (press release 2026-12-10): “December 14, 2026 (ASH 2026)”. Was 2026-12-31 (month)."
     }
    ],
-   "ta_basis": "Sponsor SEC filing: indication stated as AML",
+   "ta_basis": "Company release: indication stated as AML (relapsed/refractory)",
    "date_quote": "Phase 1/2a dose escalation data, to be presented at ASH 2026 on December 14",
    "nct_stated": "NCT05673057"
   }

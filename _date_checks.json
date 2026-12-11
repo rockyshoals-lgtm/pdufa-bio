@@ -2081,18 +2081,11 @@
    "note": "Dec 10 2026 release read by independent check: no mention of GOBLET Cohort 5; row held as is"
   },
   "readout_oncy_2026-12-31-pelareorep": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/09/28/3369944/0/en/oncolytics-biotech-reports-accelerating-enrollment-in-randomized-reo-033-ras-mutant-mss-colorectal-cancer-study.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-17",
-    "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/09/28/3369944/0/en/oncolytics-biotech-reports-accelerating-enrollment-in-randomized-reo-033-ras-mutant-mss-colorectal-cancer-study.html",
-    "by": "red team 2026-11-17",
-    "note": "Sep 28 release: 'Company expects to have sufficient Part A data to provide an interim clinical update by year-end 2026' verbatim. No interim REO 033 update reported through Nov 18; 10-Q and Nov releas"
-   }
+   "source": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
+   "by": "manual",
+   "note": "Re-sourced 2026-12-11 to Dec 10 release: initial randomized REO 033 observations in January 2027"
   },
   "readout_whwk_2026-09-30": {
    "checked": "2026-11-17",
@@ -2718,18 +2711,11 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_bntx_2026-12-31": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/03/3394017/0/en/biontech-announces-third-quarter-2026-financial-results-and-corporate-update.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-25",
-    "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394017/0/en/biontech-announces-third-quarter-2026-financial-results-and-corporate-update.html",
-    "by": "red team 2026-11-25",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   }
+   "source": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html",
+   "by": "manual",
+   "note": "Re-sourced 2026-12-11 to Dec 3 statement: second interim OS analysis on track for 2027"
   },
   "readout_calc_2027-12-31": {
    "checked": "2026-11-25",
@@ -5083,18 +5069,11 @@
    "note": "Dec 10 2026 release read by independent check: MP0712 mentioned in passing with no timing; row held as is"
   },
   "readout_moln_2026-12-31": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1745114/000174511426000033/pr_molecularpartnersxq3202.htm",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-26",
-    "verdict": "CONFIRMED",
-    "source": "https://www.sec.gov/Archives/edgar/data/1745114/000174511426000033/pr_molecularpartnersxq3202.htm",
-    "by": "red team 2026-11-26",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   }
+   "source": "https://investors.molecularpartners.com/news-releases/news-release-details/molecular-partners-launches-pentrix-bio-advance-mp0533-acute",
+   "by": "manual",
+   "note": "Re-sourced 2026-12-11 to Dec 10 release: dose escalation data at ASH 2026 on December 14"
   },
   "readout_tcrx_2026-12-13": {
    "checked": "2026-11-26",
