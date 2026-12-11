@@ -51385,5 +51385,81 @@ export default [
    ]
   },
   "dm": "2027-02"
+ },
+ {
+  "id": "readout_iron_2026-12-15-bitopertin",
+  "t": "IRON",
+  "company": "Disc Medicine, Inc.",
+  "d": "2026-12-15",
+  "dp": "day",
+  "name": "bitopertin Phase 3 APOLLO Topline results and additional analyses (ASH 2026 LBA-3)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-announces-late-breaking-oral-presentation",
+  "ua": "2026-12-11T14:37:07Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Erythropoietic protoporphyria or X-linked protoporphyria (adults and adolescents)",
+   "market_cap_usd": null,
+   "program": "bitopertin",
+   "trial": "APOLLO (Phase 3)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-15",
+   "guided_label": "Tuesday, December 15, 8:00 – 8:15am CT",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-07",
+   "guidance_text": "Topline Results of APOLLO: A phase 3, randomized, double-blind, placebo-controlled study of bitopertin in adults and adolescents with erythropoietic protoporphyria or x-linked protoporphyria",
+   "source_url": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-announces-late-breaking-oral-presentation",
+   "source": "company guidance (company release)",
+   "readout_described": "Topline results and additional analyses (ASH 2026 LBA-3)",
+   "date_quote": "Tuesday, December 15, 8:00 – 8:15am CT",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent check: Dec 7 release verbatim, Tue Dec 15 8:00 CT; topline was released Oct 19, so readout reworded as a presentation.",
+   "date_history": [
+    {
+     "date": "2026-12-15",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-12-07)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_autl_2026-12-12",
+  "t": "AUTL",
+  "company": "Autolus Therapeutics plc",
+  "d": "2026-12-12",
+  "dp": "day",
+  "name": "Obecabtagene autoleucel (obe-cel) MRD response and cytopenia recovery (ASH 2026 oral)",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://autolus.gcs-web.com/news-releases/news-release-details/autolus-therapeutics-present-clinical-data-updates-american-3",
+  "ua": "2026-12-11T14:37:07Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Adult relapsed/refractory B-cell acute lymphoblastic leukemia",
+   "market_cap_usd": null,
+   "program": "Obecabtagene autoleucel (obe-cel)",
+   "trial": "Clinical data (trial not named in release)",
+   "guided_precision": "day",
+   "guided_window": "2026-12-12",
+   "guided_label": "December 12, 2026; 5:00 - 5:15 PM ET",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "What to expect during the first 3 months post obecabtagene autoleucel (obe-cel) infusion in adult relapsed/refractory (R/R) B-cell acute lymphoblastic leukemia (B-ALL): A deepening of measurable residual disease (MRD) response and recovery from cytopenias",
+   "source_url": "https://autolus.gcs-web.com/news-releases/news-release-details/autolus-therapeutics-present-clinical-data-updates-american-3",
+   "source": "company guidance (company release)",
+   "readout_described": "MRD response and cytopenia recovery in first 3 months (ASH 2026 oral, abstract 4498)",
+   "date_quote": "December 12, 2026; 5:00 - 5:15 PM ET",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent check: Abstract 4498 oral, Dec 12 5:00 PM ET verbatim; trial not named in release.",
+   "date_history": [
+    {
+     "date": "2026-12-12",
+     "note": "created 2026-12-11 from the company's own statement (press release 2026-11-04)"
+    }
+   ]
+  }
  }
 ];
