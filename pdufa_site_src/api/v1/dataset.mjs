@@ -3420,7 +3420,7 @@ export default [
     "url": "https://bioviepharma.com/wp-content/uploads/2026/09/2026-09-15-Topline-Ph2-ADDRESS-LC-Results.pdf",
     "checked": "2026-12-11",
     "reviewed": "2026-12-11",
-    "basis": "read by hand 2026-12-11: the release says \u201cno individual endpoint reached statistical significance (p<0.05)\u201d; the release names NCT06847191 (ADDRESS-LC); the daily headline matcher had not tied it to this row"
+    "basis": "read by hand 2026-12-11: the release says \u201cIn this heterogenous ITT population, no individual endpoint reached statistical significance (p<0.05)\u201d; the release names NCT06847191 (ADDRESS-LC); the daily headline matcher had not tied it to this row"
    }
   },
   "dm": "2026-08"

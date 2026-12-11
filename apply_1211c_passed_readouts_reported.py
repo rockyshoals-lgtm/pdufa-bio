@@ -11,7 +11,8 @@ acronym for that NCT id).
 Where the release read is not the sponsor's first results release (an earlier one may exist), the row shows the
 release read, which does report the result; "Sponsor release <date>" is that release's date, never claimed as the
 first. Those rows get no readout_reported_manual.json entry, because that file drives a release-day price
-reaction and the day would be wrong.
+reaction and the day would be wrong. Vanda's release came at 17:00 ET (after the close) and Zura's time of day was
+not confirmed, so they get none either. A row already hand-reviewed on another day is left as it is.
 
 The resolution is set by hand (reviewed=<date>), so the daily resolver keeps it. Idempotent. Facts only, not
 investment advice.
@@ -32,7 +33,7 @@ DAY = "2026-12-11"
 
 FIXES = [
     dict(id="readout_vnda_2026-12-15", t="VNDA", nct="NCT07221578", co="Vanda Pharmaceuticals Inc.", drug="VQW-765",
-         date="2026-10-14", first=True, outcome="negative",
+         date="2026-10-14", first=True, manual=False, outcome="negative",
          head="Vanda Pharmaceuticals Provides Update on VQW-765 Clinical Development Program",
          url="https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-provides-update-on-vqw-765-clinical-"
              "development-program-302909083.html",
@@ -42,18 +43,18 @@ FIXES = [
          now="Vanda reported on October 14, 2026 that the study did not meet its primary endpoint.",
          src="Vanda Pharmaceuticals press release, Oct 14, 2026 (PR Newswire)"),
     dict(id="readout_bivi_2026-08-15", t="BIVI", nct="NCT06847191", co="BioVie Inc.", drug="bezisterim (NE3107)",
-         date="2026-09-15", first=True, outcome="negative",
+         date="2026-09-15", first=True, outcome="reported",
          head="BioVie Announces Topline Results from Phase 2 ADDRESS-LC Trial Evaluating Bezisterim for the Treatment "
               "of Neurological Symptoms Associated with Long COVID",
          url="https://bioviepharma.com/wp-content/uploads/2026/09/2026-09-15-Topline-Ph2-ADDRESS-LC-Results.pdf",
-         quote="no individual endpoint reached statistical significance (p<0.05)",
+         quote="In this heterogenous ITT population, no individual endpoint reached statistical significance (p<0.05)",
          match="the release names NCT06847191 (ADDRESS-LC)",
          trial="BioVie's Phase 2 ADDRESS-LC study of bezisterim in long COVID (NCT06847191)",
          now="BioVie reported topline results on September 15, 2026: in the intent-to-treat population no individual "
              "endpoint reached statistical significance.",
          src="BioVie press release, Sep 15, 2026"),
     dict(id="readout_zura_2026-11-15", t="ZURA", nct="NCT06993610", co="Zura Bio Ltd", drug="tibulizumab (ZB-106)",
-         date="2026-11-09", first=True, outcome="negative",
+         date="2026-11-09", first=True, manual=False, outcome="negative",
          head="Zura Bio Provides Clinical Update on Phase 2 TibuSHIELD Study of Tibulizumab (ZB-106) in Hidradenitis "
               "Suppurativa",
          url="https://investors.zurabio.com/news-releases/news-release-details/zura-bio-provides-clinical-update-phase-2-"
@@ -110,7 +111,7 @@ FIXES = [
          match="AMPLIFY-7P is the registry acronym of NCT05726864, whose Phase 2 part has the disease-free survival "
                "primary endpoint",
          trial="Elicio's Phase 2 AMPLIFY-7P study of ELI-002 7P in pancreatic cancer (NCT05726864)",
-         now="Elicio reported on October 23, 2026 that the study did not meet its primary disease-free survival "
+         now="Elicio's October 23, 2026 release says the study did not meet its primary disease-free survival "
              "endpoint in the intent-to-treat population.",
          src="Elicio Therapeutics press release, Oct 23, 2026 (GlobeNewswire)"),
     dict(id="readout_avir_2026-09-15", t="AVIR", nct="NCT06868264", co="Atea Pharmaceuticals, Inc.",
@@ -122,8 +123,8 @@ FIXES = [
                "(mITT) population",
          match="the release names C-BEYOND (NCT06868264) and says its positive topline was announced in July 2026",
          trial="Atea's Phase 3 C-BEYOND study of bemnifosbuvir-ruzasvir in hepatitis C (NCT06868264)",
-         now="Atea announced positive topline results in July 2026 (the study met its primary endpoint); the row now "
-             "links Atea's November 9, 2026 report of those results.",
+         now="Atea announced positive topline results in July 2026; the study met its primary endpoint. The row now "
+             "links Atea's November 9, 2026 third-quarter report of those results.",
          src="Atea Pharmaceuticals third-quarter 2026 release, Nov 9, 2026 (GlobeNewswire)"),
 ]
 
@@ -147,6 +148,10 @@ def main():
             print(f"{f['id']}: not in dataset, skipped")
             continue
         d = row.setdefault("_d", {})
+        prev = d.get("resolution") or {}
+        if prev.get("reviewed") and prev.get("reviewed") != DAY:
+            print(f"{f['id']}: already hand-reviewed {prev['reviewed']}, left as is")
+            continue
         got = str((d.get("nct_id") or {}).get("nct") or "").upper()
         if got != f["nct"]:
             print(f"{f['id']}: row trial {got!r} is not {f['nct']}, skipped")
@@ -157,7 +162,7 @@ def main():
             basis += "; an earlier sponsor release on this result may exist, this is the release read"
         d["resolution"] = {"state": "sponsor_release", "date": f["date"], "headline": f["head"], "url": f["url"],
                            "checked": DAY, "reviewed": DAY, "basis": basis}
-        if f["first"] and f["id"] not in have_man:
+        if f["first"] and f.get("manual", True) and f["id"] not in have_man:
             man["reported"].append({"id": f["id"], "t": f["t"], "drug": f["drug"], "reported_date": f["date"],
                                     "outcome": f["outcome"],
                                     "summary": f"{f['co']} reported on {f['date']}: “{f['quote']}” "
@@ -168,7 +173,7 @@ def main():
         was = f"{f['trial']} was listed as a passed readout window with no topline found as of December 10, 2026."
         page = f"/ticker/{f['t']}"
         if (DAY, page, was) not in have_corr:
-            corr["entries"].append({"date": DAY, "page": page, "was": was, "now": f["now"] + " The row now shows it.",
+            corr["entries"].append({"date": DAY, "page": page, "was": was, "now": f["now"] if "The row now" in f["now"] else f["now"] + " The row now shows it.",
                                     "source": f["src"]})
         n += 1
         print(f"{f['id']}: sponsor_release {f['date']}")
