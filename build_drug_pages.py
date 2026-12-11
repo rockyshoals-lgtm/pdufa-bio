@@ -130,6 +130,10 @@ def paren_rescue(raw):
     return None
 
 
+# Red team 2026-12-11: known all-capitals product suffixes after a mixed-case brand ("Opdivo QVANTIG",
+# "Invega HAFYERA") are separate FDA products, never trials, so they are exempt by name.
+TRIAL_TAIL = re.compile(r"^(?!(?:FASPRO|QVANTIG|HAFYERA|TRINZA|ASIMTUFII|HYBREZA|HYTRULO|QLEX|IQLIK|AEROSPHERE)$)(?:global|subcutaneous|photo|(?!COVID-)[A-Z]{4,}-(?:[A-Z]{2,}|\d{1,2})|\d[A-Z]{3,}(?:-\d+)?|[A-Z][a-z]+[A-Z]{2,}|[A-Z]{5,})$")
+
 REGIMEN_WORDS = {"monotherapy", "combination", "combo", "adjuvant", "neoadjuvant", "maintenance",
                  "intravesical", "and", "therapy"}
 
@@ -196,11 +200,23 @@ def clean_name(raw, rescue=True):
     # selinexor plus ruxolitinib. A fixed word list, never a free token.
     if inner and set(re.findall(r"[a-z-]+", inner.lower())) <= REGIMEN_WORDS:
         paren = ""
+    # 2026-12-11 (OMW): "(Phase 3)" and "(Phase 3, global)" are the event's stage, never a generic name.
+    if inner and re.search(r"\bphase\b", inner, re.I):
+        paren = ""
     s = (m.group(1) + paren).strip()
     # "CALQUENCE plus venetoclax", "Keytruda and ...", "Opdivo in ...": CORE's two words end on the
     # connector, which published /drug/calquence-plus and /drug/keytruda-and (red team 2026-11-01).
     # The drug is the first word; the connector and everything after it is regimen description.
     s = re.sub(r"^(\S+)\s+(?:plus|and|with|in|or|for|vs\.?)$", r"\1", s, flags=re.I)
+    # 2026-12-11 (OMW): CORE's second word is often the TRIAL, not the drug: "ABS-201 HEADLINE", "mavorixafor
+    # 4WARD", "budoprutug PrisMN", "OV329 global". 66 such pages sat beside the drug's own page (/drug/abs-201-headline,
+    # /drug/budoprutug-global next to /drug/budoprutug), splitting one drug's catalysts across URLs. The second word is
+    # dropped when it is a study scope word or has a trial name's shape (capitals of five or more, a digit before
+    # capitals, or capitals after lower case). A first word written all in capitals is an FDA brand ("DARZALEX
+    # FASPRO", "LEQEMBI IQLIK", "BREZTRI AEROSPHERE"), whose second word is part of the product name, so it is kept.
+    m2 = re.match(r"^(\S+)\s+(\S+)$", s)
+    if m2 and TRIAL_TAIL.match(m2.group(2)) and not re.fullmatch(r"[A-Z]+", m2.group(1)):
+        s = m2.group(1)
     words ={w.lower() for w in re.findall(r"[A-Za-z][A-Za-z-]*", s)}
     first = re.split(r"[\s(-]", s, maxsplit=1)[0].lower()
     if first in TRIAL_WORDS or s.lower() in TRIAL_WORDS:
@@ -495,6 +511,11 @@ def main():
     drugs = {}
     rejected = []
     for r in rows + arch_rows + manual_rows:
+        # 2026-12-11 (OMW): a conference row names a meeting, never a drug. CORE cut "Heart Rhythm Society Annual
+        # Meeting" to "Heart Rhythm" before ORG_WORDS could see "Society", and ten meetings had drug pages
+        # (/drug/heart-rhythm, /drug/escmid-global, /drug/j-p-morgan ...); they 301 to their conference pages.
+        if str(r.get("type") or "") == "Conference":
+            continue
         name = clean_name(r.get("name"))
         if not name:
             if str(r.get("name") or "").strip():
