@@ -64,6 +64,14 @@ SPONSOR_HOSTS = {
     "HNSBF": ("hansabiopharma.com",),
     "CAMRF": ("camurus.com",),
     "NVO": ("novonordisk.com",),
+    # 2026-12-11 (OMW sweep): rows cited to these sponsors' own release pages
+    "GOSS": ("gossamerbio.com",),
+    "TGTX": ("tgtherapeutics.com",),
+    "MRK": ("merck.com",),
+    "OTSKY": ("otsuka-us.com",),
+    "UTHR": ("unither.com",),
+    "ORGO": ("organogenesis.com",),
+    "SGIOY": ("shionogi.com",),
 }
 
 SUPP = re.compile(r"\bs(?:nda|bla)s?\b|\bsupplemental\s+(?:nda|bla|new drug application|biologics? license application)", re.I)
