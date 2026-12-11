@@ -36,7 +36,7 @@ from site_dates import eastern_today  # noqa: E402
 
 
 def toks(r):
-    return set(re.findall(r"[a-z]{5,}", str(r.get("name") or "").lower()))
+    return EP.partner_tokens(r)
 
 
 def main():

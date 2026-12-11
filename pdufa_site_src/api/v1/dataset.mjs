@@ -50462,10 +50462,10 @@ export default [
   "cap": "",
   "st": "Upcoming",
   "ua": "2026-12-11T05:45:24Z",
-  "url": "/pdufa/BMRN-voxzogo-achondroplasia",
+  "url": "/pdufa/SRPT-amondys-vyondys-traditional",
   "_d": {
    "indication": "Duchenne muscular dystrophy (DMD) - conversion of accelerated approvals to traditional approvals",
-   "event_slug": "BMRN-voxzogo-achondroplasia",
+   "event_slug": "SRPT-amondys-vyondys-traditional",
    "source": "Sarepta press release 2026-06-30 (sNDAs accepted)",
    "source_url": "https://www.businesswire.com/news/home/20260630779541/en/Sarepta-Announces-FDA-Acceptance-of-sNDAs-for-AMONDYS-45-and-VYONDYS-53",
    "source_quote": "The FDA has assigned a Prescription Drug User Fee Act (PDUFA) target action data of February 28, 2027.",

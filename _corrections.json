@@ -1477,6 +1477,13 @@
    "was": "Every “days left” countdown on the site (homepage, /calendar, event and ticker pages) counted from the reader’s own date. Between midnight in New York and midnight where the reader was, a reader west of New York saw one day too many (after 9 PM Pacific on December 8, Vanda’s December 12 date showed 4 days instead of 3), and a reader east of New York saw one day too few between their own midnight and New York’s. The data API’s t_minus counted from the UTC date and ran one day short each evening.",
    "now": "Every countdown and the API count from today’s date in New York, the same day the page’s Updated stamp names. The dates themselves were never wrong.",
    "source": "Review of the site's countdown code, December 9, 2026, prompted by an outside audit. The page's Updated stamp and every goal date are kept in Eastern time."
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/pdufa/BMRN-voxzogo-achondroplasia",
+   "was": "From about 3 AM Eastern on December 11 until this fix went live, a site step treated BioMarin's VOXZOGO (vosoritide) full-approval application and Sarepta's AMONDYS 45 and VYONDYS 53 traditional-approval applications, both with a February 28, 2027 goal date, as one application filed by two partners, because both names contain the word “approval”. The BioMarin page was titled “BMRN / SRPT”, said the two companies shared one application, and cited Sarepta's June 30, 2026 release; the Sarepta page was marked as a duplicate of it.",
+   "now": "They are two separate applications with the same goal date. Each page names only its own sponsor and cites its own source: BioMarin's 8-K of November 2, 2026 for VOXZOGO, Sarepta's June 30, 2026 release for AMONDYS 45 and VYONDYS 53. The step no longer pairs applications on generic words.",
+   "source": "BioMarin 8-K EX-99.1, Nov 2, 2026 (VOXZOGO full approval, PDUFA Feb 28, 2027); Sarepta release, Jun 30, 2026 (sNDAs accepted, PDUFA Feb 28, 2027), as cited on each page."
   }
  ],
  "legacy": [
