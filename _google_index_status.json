@@ -7223,6 +7223,18 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/drug/daratumumab": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/daratumumab-sc": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/drug/daraxonrasib": {
 "checked": "2026-12-07",
 "crawled": null,
@@ -7993,6 +8005,12 @@
 },
 "/drug/galvokimig": {
 "checked": "2026-12-05",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/gamgertamig": {
+"checked": "2026-12-11",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -9432,6 +9450,12 @@
 "verdict": "NEUTRAL"
 },
 "/drug/ngn-401-embolden": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/nipocalimab": {
 "checked": "2026-12-11",
 "crawled": null,
 "state": "Discovered - currently not indexed",
@@ -10957,6 +10981,12 @@
 },
 "/drug/tecentriq": {
 "checked": "2026-12-08",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/teclistamab": {
+"checked": "2026-12-11",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"

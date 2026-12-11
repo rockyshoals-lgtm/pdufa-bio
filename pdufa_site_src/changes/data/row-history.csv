@@ -3689,3 +3689,4 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-11 10:47 ET,74327ee8c809931bcfc13be8cb34d0d230b77d7d,readout_jnj_2026-12-12-teclistama,JNJ,teclistamab + talquetamab Phase 3 MonumenTAL-6 Primary analysis (ASH 2026 oral #0426),row,,entered,,Guided
 2026-12-11 10:47 ET,74327ee8c809931bcfc13be8cb34d0d230b77d7d,readout_jnj_2026-12-13-daratumuma,JNJ,daratumumab SC + lenalidomide AURIGA Final efficacy and safety (ASH 2026 poster #4028),row,,entered,,Guided
 2026-12-11 10:47 ET,74327ee8c809931bcfc13be8cb34d0d230b77d7d,readout_jnj_2026-12-13-nipocalima,JNJ,nipocalimab Phase 2/3 ENERGY Open-label period results (ASH 2026 poster #2866),row,,entered,,Guided
+2026-12-11 12:34 ET,ab04d0c3eea25b4855cc3826def8be8376c88963,readout_nvs_2026-11-23,NVS,inclisiran (Leqvio) Phase 3 ORION-4 Topline results,row,,entered,,Reported

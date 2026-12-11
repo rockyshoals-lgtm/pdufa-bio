@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 710,
-"last_sha": "74327ee8c809931bcfc13be8cb34d0d230b77d7d",
-"last_ts": "2026-12-11 10:47 ET",
+"versions": 712,
+"last_sha": "ab04d0c3eea25b4855cc3826def8be8376c88963",
+"last_ts": "2026-12-11 12:34 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -44286,6 +44286,18 @@
 "name": "nipocalimab Phase 2/3 ENERGY Open-label period results (ASH 2026 poster #2866)",
 "st_was": "",
 "st_now": "Guided"
+},
+{
+"sha": "ab04d0c3eea25b4855cc3826def8be8376c88963",
+"ts": "2026-12-11 12:34 ET",
+"id": "readout_nvs_2026-11-23",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "NVS",
+"name": "inclisiran (Leqvio) Phase 3 ORION-4 Topline results",
+"st_was": "",
+"st_now": "Reported"
 }
 ]
 }
