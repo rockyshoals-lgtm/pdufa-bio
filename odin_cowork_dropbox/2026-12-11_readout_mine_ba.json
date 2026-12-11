@@ -1,0 +1,37 @@
+{
+ "_comment": "OMW 2026-12-11: Novartis ORION-4 topline (Nov 23, 2026) was announced but the site listed only the 2027 full-results row. Read at the Novartis media release 2026-12-11 ~17:35Z.",
+ "rows": [
+  {
+   "rid": "ba-01",
+   "status": "new_reported",
+   "existing_row_id": null,
+   "supersedes_id": null,
+   "nct_id": "NCT03705234",
+   "ticker": "NVS",
+   "company": "Novartis Ag",
+   "drug": "inclisiran (Leqvio)",
+   "indication": "ASCVD secondary prevention (CV outcomes)",
+   "trial": "Phase 3 ORION-4",
+   "readout": "Topline results",
+   "reported_date": "2026-11-23",
+   "reported_headline": "Twice-yearly Leqvio (inclisiran) reduced cardiovascular event risk in first outcomes study of an siRNA therapy in ASCVD",
+   "timing_stated": "Basel, November 23, 2026",
+   "precision": "day",
+   "window_start": "2026-11-23",
+   "window_end": "2026-11-23",
+   "source_url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd",
+   "source_type": "press release",
+   "source_date": "2026-11-23",
+   "quote": "Novartis today announced positive topline results from the Phase III ORION-4 trial",
+   "date_quote": "Basel, November 23, 2026",
+   "distinct_from": [
+    "readout_nvs_2027-06-30",
+    "readout_nvs_2027-12-31",
+    "readout_nvs_2029-12-31-inclisiran"
+   ],
+   "notes": "The release says ORION-4 met its primary endpoint (a statistically significant reduction in major adverse cardiovascular events) and gives no percentage or hazard ratio. Full results are planned for publication in the first half of 2027 (existing row readout_nvs_2027-06-30, unchanged).",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Independent red team read the Novartis release 2026-12-11 ~17:40Z: headline (minus asterisk and trademark sign), Basel November 23 2026 dateline, quote verbatim, NCT03705234 = ORION-4, topline not full results; full results planned H1 2027; no ORION-4 Reported row existed."
+  }
+ ]
+}

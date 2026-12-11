@@ -51712,5 +51712,41 @@ export default [
     }
    ]
   }
+ },
+ {
+  "id": "readout_nvs_2026-11-23",
+  "t": "NVS",
+  "company": "Novartis Ag",
+  "d": "2026-11-23",
+  "dp": "day",
+  "name": "inclisiran (Leqvio) Phase 3 ORION-4 Topline results",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd",
+  "ua": "2026-12-11T17:33:31Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "ASCVD secondary prevention (CV outcomes)",
+   "market_cap_usd": null,
+   "program": "inclisiran (Leqvio)",
+   "trial": "Phase 3 ORION-4",
+   "source": "company release (results reported before the site listed this readout)",
+   "source_url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd",
+   "readout_described": "Topline results",
+   "reported_quote": "Novartis today announced positive topline results from the Phase III ORION-4 trial",
+   "date_quote": "Basel, November 23, 2026",
+   "red_team": "2026-12-11: release re-opened by an independent red-team pass; headline, result quote and date checked. Independent red team read the Novartis release 2026-12-11 ~17:40Z: headline (minus asterisk and trademark sign), Basel November 23 2026 dateline, quote verbatim, NCT03705234 = ORION-4, topline not full results; full results planned H1 2027; no ORION-4 Reported row existed.",
+   "date_history": [
+    {
+     "date": "2026-11-23",
+     "note": "created 2026-12-11 from the company's release of 2026-11-23, which reports this readout"
+    }
+   ],
+   "nct_stated": "NCT03705234",
+   "review": "Novartis Ag reported this readout on 2026-11-23: “Twice-yearly Leqvio (inclisiran) reduced cardiovascular event risk in first outcomes study of an siRNA therapy in ASCVD” (press release).",
+   "reported_source_url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd"
+  }
  }
 ];
