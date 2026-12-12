@@ -430,7 +430,10 @@ def main():
                              # 2026-10-17: a row's hand-written seo_desc ("Opus Genetics announced Oct 16, 2026 that the
                              # FDA approved RYZUMVI ...") was regenerated to a label format by CI; it is answer format.
                              r"announced [A-Z][a-z]{2,8} \d{1,2}, \d{4} that the FDA approved|"
-                             r"announced on [A-Z][a-z]+ \d{1,2}, \d{4} that the FDA approved", cur):
+                             r"announced on [A-Z][a-z]+ \d{1,2}, \d{4} that the FDA approved|"
+                             # 2026-12-11 (Vanda Quimilza): the CRL forms of the same answer format
+                             r"announced (on )?[A-Z][a-z]{2,8} \d{1,2}, \d{4} that the FDA issued a complete response letter|"
+                             r"Complete Response Letter was announced by the sponsor on", cur):
                     new = cur
                 else:
                     new = decision_desc(md.group(1), md.group(2), doc)

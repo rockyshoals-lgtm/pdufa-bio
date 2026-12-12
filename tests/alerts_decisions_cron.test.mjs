@@ -7,6 +7,7 @@ import crypto from 'node:crypto';
 
 Object.assign(process.env, { KV_REST_API_URL: 'https://kv.test', KV_REST_API_TOKEN: 't', RESEND_API_KEY: 're_test',
   ALERTS_SECRET: 'x'.repeat(40), ALERTS_LIVE: '1', CRON_SECRET: 'cs' });
+await import('./_armed_vnda_fixture.mjs');   // the Vanda row stays armed for these tests after its Dec 11 CRL
 const { READ_LUA } = await import('../pdufa_site_src/api/_live_read.mjs');
 const handler = (await import('../pdufa_site_src/api/cron/alerts-decisions.mjs')).default;
 
