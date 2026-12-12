@@ -3692,3 +3692,4 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-11 12:34 ET,ab04d0c3eea25b4855cc3826def8be8376c88963,readout_nvs_2026-11-23,NVS,inclisiran (Leqvio) Phase 3 ORION-4 Topline results,row,,entered,,Reported
 2026-12-11 12:49 ET,5f8dc6e66453d29bbb80e9b96e1d0e6201873334,pdufa_cort_2026-12-17,CORT,Relacorilant - (GRACE resubmission),d,2026-12-17,2027-03-17,Upcoming,Upcoming
 2026-12-11 12:49 ET,5f8dc6e66453d29bbb80e9b96e1d0e6201873334,pdufa_cort_2026-12-17,CORT,Relacorilant - (GRACE resubmission),source_url,https://www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort072926ex991pressrelease.htm,https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug,Upcoming,Upcoming
+2026-12-11 18:41 ET,440bd36c8472f451215f33ee7ba94562bda6a3d5,pdufa_lly_2026-12-11_foundayo_t2d,LLY,Foundayo (orforglipron) - type 2 diabetes,row,,entered,,Decided

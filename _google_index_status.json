@@ -15767,6 +15767,12 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/fda-decision/LLY-2026-12-11": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/fda-decision/LNTH-2026-03-06": {
 "checked": "2026-12-08",
 "crawled": null,

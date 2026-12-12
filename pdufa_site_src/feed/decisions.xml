@@ -5,9 +5,19 @@
 <id>https://www.pdufa.bio/feed/decisions.xml</id>
 <link rel="self" type="application/atom+xml" href="https://www.pdufa.bio/feed/decisions.xml"/>
 <link rel="alternate" type="text/html" href="https://www.pdufa.bio/feed"/>
-<updated>2026-12-11T17:00:00Z</updated>
+<updated>2026-12-11T22:31:48Z</updated>
 <author><name>pdufa.bio</name><uri>https://www.pdufa.bio</uri></author>
 <rights>Facts from FDA and sponsor documents, each linked. Not investment advice.</rights>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/LLY-2026-12-11</id>
+<title>Foundayo Approval Announced Dec 11, 2026 for Type 2 Diabetes | LLY FDA</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/LLY-2026-12-11"/>
+<published>2026-12-11T17:00:00Z</published>
+<updated>2026-12-11T22:31:48Z</updated>
+<category term="Approved"/>
+<summary>Foundayo (orforglipron), Eli Lilly and Company: Approved. FDA action date: not on record. Announced: December 11, 2026.</summary>
+<content type="html">&lt;p&gt;Foundayo (orforglipron), Eli Lilly and Company: Approved. FDA action date: not on record. Announced: December 11, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html"&gt;Eli Lilly and Company release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records by Dec 11, 2026, 5:31 PM ET.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>tag:pdufa.bio,2026:pdufa-date-change/CORT/2026-12-17/2027-03-17</id>
 <title>CORT Relacorilant: PDUFA goal date moved from December 17, 2026 to March 17, 2027</title>
@@ -627,16 +637,6 @@
 <category term="Approved"/>
 <summary>Optune Pax (Tumor Treating Fields) - locally advanced pancreatic cancer, Novocure: Approved. FDA action date: February 11, 2026.</summary>
 <content type="html">&lt;p&gt;Optune Pax (Tumor Treating Fields) - locally advanced pancreatic cancer, Novocure: Approved. FDA action date: February 11, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250034"&gt;FDA PMA record P250034&lt;/a&gt; &amp;middot; &lt;a href="https://www.sec.gov/Archives/edgar/data/1645113/000164511326000010/paxfdadecisionpr.htm"&gt;Novocure 8-K exhibit&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Oct 15, 2026, 9:39 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/NVS-2026-10-06</id>
-<title>Rhapsido Approved Oct 6, 2026 for Dermographism | NVS FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/NVS-2026-10-06"/>
-<published>2026-10-06T16:00:00Z</published>
-<updated>2026-10-10T16:20:09Z</updated>
-<category term="Approved"/>
-<summary>Rhapsido (remibrutinib), Novartis: Approved. FDA action date: October 6, 2026.</summary>
-<content type="html">&lt;p&gt;Rhapsido (remibrutinib), Novartis: Approved. FDA action date: October 6, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&amp;amp;ApplNo=218436"&gt;NDA 218436 S-001&lt;/a&gt; &amp;middot; &lt;a href="https://www.novartis.com/us-en/news/media-releases/novartis-rhapsido-remibrutinib-receives-fda-approval-first-treatment-symptomatic-dermographism-sd-expanding-its-use-beyond-chronic-spontaneous-urticaria-csu"&gt;Novartis media release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Oct 10, 2026, 12:20 PM ET.&lt;/p&gt;</content>
 </entry>
 <entry>
 <id>tag:pdufa.bio,2026:pdufa-date-change/CAPR/2026-08-22/2026-11-22</id>

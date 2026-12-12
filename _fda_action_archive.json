@@ -1391,6 +1391,15 @@
    "baricitinib"
   ]
  },
+ "LLY-2026-12-11": {
+  "checked": "2026-12-11",
+  "name": "Foundayo (orforglipron)",
+  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
+  "terms": [
+   "Foundayo",
+   "orforglipron"
+  ]
+ },
  "LNTH-2026-03-06": {
   "checked": "2026-10-03",
   "class": "TYPE 5",

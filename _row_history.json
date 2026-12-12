@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 715,
-"last_sha": "700f0aa18276c6ed83d6fef19d6977fe731c7f6d",
-"last_ts": "2026-12-11 14:58 ET",
+"versions": 717,
+"last_sha": "440bd36c8472f451215f33ee7ba94562bda6a3d5",
+"last_ts": "2026-12-11 18:41 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -44322,6 +44322,18 @@
 "name": "Relacorilant - (GRACE resubmission)",
 "st_was": "Upcoming",
 "st_now": "Upcoming"
+},
+{
+"sha": "440bd36c8472f451215f33ee7ba94562bda6a3d5",
+"ts": "2026-12-11 18:41 ET",
+"id": "pdufa_lly_2026-12-11_foundayo_t2d",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "LLY",
+"name": "Foundayo (orforglipron) - type 2 diabetes",
+"st_was": "",
+"st_now": "Decided"
 }
 ]
 }
