@@ -131,15 +131,15 @@
 },
 "pdufa_site_src/calendar/index.html": {
 "date": "2026-12-11",
-"hash": "d7c7c13fa1994f9f",
+"hash": "e93a678d3c97e24c",
 "hv": 3,
-"ts": "2026-12-11T22:17:17-05:00"
+"ts": "2026-12-11T22:53:35-05:00"
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-11",
-"hash": "84cc989eed2bbebe",
+"hash": "ea1b05c70155c9ac",
 "hv": 3,
-"ts": "2026-12-11T22:17:12-05:00"
+"ts": "2026-12-11T22:53:31-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -5514,9 +5514,9 @@
 },
 "pdufa_site_src/decisions/index.html": {
 "date": "2026-12-11",
-"hash": "997eee4ae9e91f0f",
+"hash": "ee6a93c47bce350a",
 "hv": 3,
-"ts": "2026-12-11T22:17:15-05:00"
+"ts": "2026-12-11T22:53:33-05:00"
 },
 "pdufa_site_src/developers/index.html": {
 "date": "2026-12-08",
@@ -17277,8 +17277,9 @@
 },
 "pdufa_site_src/fda-decision/JNJ-2026-12-10/index.html": {
 "date": "2026-12-11",
-"hash": "bf11b5d0417dacd8",
-"hv": 3
+"hash": "d342c1ef6bcc0f74",
+"hv": 3,
+"ts": "2026-12-11T22:53:34-05:00"
 },
 "pdufa_site_src/fda-decision/KALV-2025-07-07/index.html": {
 "date": "2026-12-06",
@@ -18518,9 +18519,9 @@
 },
 "pdufa_site_src/index.html": {
 "date": "2026-12-11",
-"hash": "b7e7c84c054972d1",
+"hash": "d9744b0f0e3c0c1c",
 "hv": 3,
-"ts": "2026-12-11T22:17:12-05:00"
+"ts": "2026-12-11T22:53:31-05:00"
 },
 "pdufa_site_src/learn/accelerated-approval-explained/index.html": {
 "date": "2026-11-27",
@@ -20329,9 +20330,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-11",
-"hash": "60362fdfc973ca11",
+"hash": "8b90660e195b43b7",
 "hv": 3,
-"ts": "2026-12-11T22:17:17-05:00"
+"ts": "2026-12-11T22:53:35-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-10",
