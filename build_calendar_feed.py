@@ -118,8 +118,6 @@ def _past_readout_label(e, end, today):
         lab = "Results presented" if res.get("kind") == "presentation" else "Results released"
         if re.match(r"^\d{4}-\d{2}-\d{2}$", rd):
             lab += f" {_human(rd)}"
-    elif state == "company_stopped" and re.match(r"^\d{4}-\d{2}-\d{2}$", rd):
-        lab += f" on {_human(rd)}"
     return lab
 
 
@@ -215,7 +213,10 @@ def main():
             # after Cellectis stopped it. The feed now says what the hub says, and the title says it too,
             # because most calendar apps show only the title.
             desc.append(f"Status: {past_lab}.")
-            summary = f"{summary} ({past_lab[0].lower() + past_lab[1:]})"
+            if ((e.get("_d") or {}).get("resolution") or {}).get("state"):
+                # red team: only a recorded outcome goes in the title; "no result yet" on a conference row the
+                # pipeline has not checked yet would say more than is known where most apps show only the title.
+                summary = f"{summary} ({past_lab[0].lower() + past_lab[1:]})"
             ru = str(((e.get("_d") or {}).get("resolution") or {}).get("url") or "")
             if ru.startswith("https://"):
                 desc.append(f"Results source: {ru}")
