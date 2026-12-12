@@ -1640,6 +1640,28 @@
    "source_url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd",
    "guided_window": "",
    "note": "readout mine 2026-12-11, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_bctx_2026-12-11-briaimt",
+   "t": "BCTX",
+   "drug": "Bria-IMT",
+   "reported_date": "2026-12-11",
+   "outcome": "reported",
+   "summary": "BriaCell Therapeutics reported the prior checkpoint inhibitor exposure analysis (SABCS 2026 poster P5-13-20) on 2026-12-11: “Median progression-free survival was 2.3 versus 3.1 months” (pooled, blinded Phase 3 Bria-ABC data; company press release “BriaCell Highlights 24-Month Phase 2 Response and New Phase 3 Clinical Analyses at SABCS® 2026”).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/11/3419853/0/en/briacell-highlights-24-month-phase-2-response-and-new-phase-3-clinical-analyses-at-sabcs-2026.html",
+   "guided_window": "2026-12-11",
+   "note": "OMW 2026-12-11: red-teamed against the release and the poster"
+  },
+  {
+   "id": "readout_bctx_2026-12-11-briaimt-2",
+   "t": "BCTX",
+   "drug": "Bria-IMT",
+   "reported_date": "2026-12-11",
+   "outcome": "reported",
+   "summary": "BriaCell Therapeutics reported the lesion responses by metastatic site (SABCS 2026 poster P5-10-11) on 2026-12-11: “lesion shrinkage of any magnitude occurred in 42.4% of lung lesions and 41.3% of lymph node lesions” (pooled, blinded Phase 3 Bria-ABC data; company press release “BriaCell Highlights 24-Month Phase 2 Response and New Phase 3 Clinical Analyses at SABCS® 2026”).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/11/3419853/0/en/briacell-highlights-24-month-phase-2-response-and-new-phase-3-clinical-analyses-at-sabcs-2026.html",
+   "guided_window": "2026-12-11",
+   "note": "OMW 2026-12-11: red-teamed against the release and the poster"
   }
  ]
 }

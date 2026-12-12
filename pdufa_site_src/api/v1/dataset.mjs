@@ -26686,7 +26686,20 @@ export default [
      "why": "Re-sourced to the company's newest statement (press release 2026-11-25): \u201cDecember 4, 2026, from 1:15-2:15 p.m. PT (SUO poster)\u201d. Was 2026-12-04 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as BCG-unresponsive high-grade Ta/T1 papillary-only NMIBC"
+   "ta_basis": "Company release: indication stated as BCG-unresponsive high-grade Ta/T1 papillary-only NMIBC",
+   "resolution": {
+    "state": "sponsor_release",
+    "kind": "presentation",
+    "date": "2026-12-04",
+    "headline": "Updated Results From BOND-003 Cohort P: A Multi-National, Single-Arm Study of Intravesical Cretostimogene Grenadenorepvec for Treatment of High-Risk BCG-Unresponsive NMIBC With High-Grade Ta/T1 Without CIS (SUO 2026 poster)",
+    "url": "https://cgoncology.com/wp-content/uploads/2026/12/SUO_2026_BOND-003_Cohort_P_12-Month_Poster.pdf",
+    "page": "https://cgoncology.com/abstracts-and-presentations/",
+    "quote": "Encouraging HG-EFS was observed in both HG Ta and higher-risk HG T1 disease",
+    "note": "Poster 323, Dec 4, 2026, 1:15-2:15 p.m. PT (4:15-5:15 p.m. ET), SUO 2026, San Diego. Posted on CG Oncology's Congress Hub. The poster gives 12-month high-grade event-free survival of 65.8% (95% CI 51.3%-77.0%) with 55 patients in the efficacy population. CG Oncology's Dec 4 press release covers PIVOT-006 and CORE-008 Cohort CX, not this poster.",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "company's own posting of the presentation, read by hand and by an independent red team"
+   }
   }
  },
  {
@@ -34405,7 +34418,16 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-24)"
     }
    ],
-   "ta_basis": "Company release: indication stated as metastatic breast cancer"
+   "ta_basis": "Company release: indication stated as metastatic breast cancer",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-11",
+    "headline": "BriaCell Highlights 24-Month Phase 2 Response and New Phase 3 Clinical Analyses at SABCS\u00ae 2026",
+    "url": "https://www.globenewswire.com/news-release/2026/12/11/3419853/0/en/briacell-highlights-24-month-phase-2-response-and-new-phase-3-clinical-analyses-at-sabcs-2026.html",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "read by hand 2026-12-11 and by an independent red team: the release reports the prior checkpoint inhibitor exposure analysis (SABCS 2026 poster P5-13-20) and says \u201cMedian progression-free survival was 2.3 versus 3.1 months\u201d; pooled, blinded Phase 3 data, no verdict given"
+   }
   }
  },
  {
@@ -45148,7 +45170,16 @@ export default [
      "date": "2026-12-11",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-24)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-11",
+    "headline": "BriaCell Highlights 24-Month Phase 2 Response and New Phase 3 Clinical Analyses at SABCS\u00ae 2026",
+    "url": "https://www.globenewswire.com/news-release/2026/12/11/3419853/0/en/briacell-highlights-24-month-phase-2-response-and-new-phase-3-clinical-analyses-at-sabcs-2026.html",
+    "checked": "2026-12-11",
+    "reviewed": "2026-12-11",
+    "basis": "read by hand 2026-12-11 and by an independent red team: the release reports the lesion responses by metastatic site (SABCS 2026 poster P5-10-11) and says \u201clesion shrinkage of any magnitude occurred in 42.4% of lung lesions and 41.3% of lymph node lesions\u201d; pooled, blinded Phase 3 data, no verdict given"
+   }
   }
  },
  {
