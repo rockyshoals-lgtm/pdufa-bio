@@ -2494,5 +2494,20 @@
    "RYZUMVI",
    "phentolamine"
   ]
+ },
+ "JNJ-2026-12-10": {
+  "checked": "2026-12-12",
+  "class": "EFFICACY",
+  "date": "2026-12-10",
+  "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761342Orig1s022ltr.pdf",
+  "name": "TECVAYLI (teclistamab-cqyv) and TALVEY (talquetamab-tgvs)",
+  "record": "BLA 761342 SUPPL-22; BLA 761291 SUPPL-19",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761342Orig1s022ltr.pdf",
+  "terms": [
+   "TALVEY",
+   "talquetamab",
+   "TECVAYLI",
+   "teclistamab"
+  ]
  }
 }
