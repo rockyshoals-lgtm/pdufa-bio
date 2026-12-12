@@ -1395,6 +1395,11 @@ jobs:
       - name: "NewsArticle schema on decision pages (datePublished, isBasedOn)"
         run: python inject_decision_article_schema.py
 
+      # 2026-12-12: a page recording two same-day approvals (JNJ-2026-12-10, TECVAYLI and TALVEY) gets plural verbs.
+      # Last of the decision-page writers, so the singular templates above cannot put "was approved" back.
+      - name: "Plural verbs on two-drug decision pages"
+        run: python fix_plural_decision_subjects.py
+
       - name: "Quarantine: hold each lead's own row and pages at the last commit; held_since into build-info"
         run: python quarantine_leads.py apply
 
