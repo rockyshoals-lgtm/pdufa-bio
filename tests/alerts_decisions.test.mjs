@@ -5,6 +5,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { check } from '../pdufa_site_src/api/_live_check.mjs';
 import REAL from '../pdufa_site_src/api/_watch_armed.mjs';
+import './_armed_vnda_fixture.mjs';   // the Vanda row stays armed for these tests after its Dec 11 CRL
 import { postsToSend, composeDecision, BANNED, MAX_AGE_MS } from '../pdufa_site_src/api/_alerts_decisions.mjs';
 
 const NOW = Date.parse('2026-12-11T21:40:00Z');           // Fri Dec 11, 2026, 4:40 PM ET

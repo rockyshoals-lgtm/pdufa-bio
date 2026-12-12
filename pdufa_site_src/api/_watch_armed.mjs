@@ -1134,48 +1134,6 @@ export default {
    "url": "/pdufa/UNCY-olc"
   },
   {
-   "aliases": [],
-   "avoid": [],
-   "cik": 1347178,
-   "cls": [],
-   "company": "Vanda Pharmaceuticals Inc.",
-   "d": "2026-12-12",
-   "feeds": [
-    "https://vandapharmaceuticalsinc.gcs-web.com/rss/news-releases.xml"
-   ],
-   "forms": [],
-   "id": "pdufa_vnda_2026-12-12",
-   "ind": [
-    "Generalized",
-    "GPP",
-    "psoriasis",
-    "pustular"
-   ],
-   "name": "Imsidolimab",
-   "need": [
-    "pustular psoriasis",
-    "GPP"
-   ],
-   "paren": [],
-   "partners": [],
-   "phrases": [
-    "generalized pustular psoriasis",
-    "GPP"
-   ],
-   "shared": [],
-   "siblings": [],
-   "t": "VNDA",
-   "terms": [
-    "imsidolimab",
-    "Quimilza"
-   ],
-   "tok": [
-    "flares",
-    "flare"
-   ],
-   "url": "/pdufa/VNDA-imsidolimab"
-  },
-  {
    "aliases": [
     "Vertex Pharmaceuticals",
     "Vertex"
@@ -2067,10 +2025,10 @@ export default {
    "url": "/ticker/VERA"
   },
   "pdufa_vnda_2026-12-12": {
-   "dcd": "",
-   "oc": "",
-   "st": "Upcoming",
-   "url": "/pdufa/VNDA-imsidolimab"
+   "dcd": "2026-12-11",
+   "oc": "CRL",
+   "st": "Decided",
+   "url": "/fda-decision/VNDA-2026-12-11"
   },
   "pdufa_vrdn_2026-06-30": {
    "dcd": "2026-06-26",

@@ -6,6 +6,7 @@ import assert from 'node:assert/strict';
 import { headlineKind, check, bound, reconcile, etWallToMs, etIso, parseFeed, sentence, timeOk, clean, norm,
          exhibitHeadline, exhibitDate, pickRow, readControl, readState, isRetracted, pageDay, corrections, correctionHeadline, itemText, compareSource, sourcePrint, RECHECK_AT, sameNewsDay, newsDay, etDayStart, taglineSplit, taglineWhy, decisionKind } from '../pdufa_site_src/api/_live_check.mjs';
 import REAL from '../pdufa_site_src/api/_watch_armed.mjs';
+import './_armed_vnda_fixture.mjs';   // the Vanda row stays armed for these tests after its Dec 11 CRL
 
 const NOW = Date.parse('2026-12-01T21:10:00Z');           // Dec 1, 2026, 4:10 PM ET
 const ago = min => NOW - min * 60000;
