@@ -139,9 +139,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-12",
-"hash": "7be8a9bbbbedda5c",
+"hash": "8c31613a00ed77dc",
 "hv": 3,
-"ts": "2026-12-12T14:55:24-05:00"
+"ts": "2026-12-12T15:35:30-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -151,9 +151,9 @@
 },
 "pdufa_site_src/condition/cancer/index.html": {
 "date": "2026-12-12",
-"hash": "87129d7c372c3a2d",
+"hash": "a55225a3aa805552",
 "hv": 3,
-"ts": "2026-12-12T14:55:28-05:00"
+"ts": "2026-12-12T15:35:34-05:00"
 },
 "pdufa_site_src/condition/cardiovascular/index.html": {
 "date": "2026-12-11",
@@ -181,9 +181,9 @@
 },
 "pdufa_site_src/condition/index.html": {
 "date": "2026-12-12",
-"hash": "3bb4056205f63cd4",
+"hash": "762a3c4ab6c384b8",
 "hv": 3,
-"ts": "2026-12-12T14:55:28-05:00"
+"ts": "2026-12-12T15:35:34-05:00"
 },
 "pdufa_site_src/condition/infectious-disease/index.html": {
 "date": "2026-12-11",
@@ -8084,10 +8084,10 @@
 "ts": "2026-12-09T03:20:07-05:00"
 },
 "pdufa_site_src/drug/epcoritamab/index.html": {
-"date": "2026-12-11",
-"hash": "3b2d93f9fba56b05",
+"date": "2026-12-12",
+"hash": "783c803eb0f2cada",
 "hv": 3,
-"ts": "2026-12-11T14:49:49-05:00"
+"ts": "2026-12-12T15:35:32-05:00"
 },
 "pdufa_site_src/drug/epetraborole/index.html": {
 "date": "2026-12-09",
@@ -18522,9 +18522,9 @@
 },
 "pdufa_site_src/index.html": {
 "date": "2026-12-12",
-"hash": "587dceb8f65f6316",
+"hash": "1228c96ea08572a0",
 "hv": 3,
-"ts": "2026-12-12T14:55:24-05:00"
+"ts": "2026-12-12T15:35:30-05:00"
 },
 "pdufa_site_src/learn/accelerated-approval-explained/index.html": {
 "date": "2026-11-27",
@@ -20130,9 +20130,9 @@
 },
 "pdufa_site_src/readouts/2026/december/index.html": {
 "date": "2026-12-12",
-"hash": "65e4e50fcc9b4640",
+"hash": "a7a9ff08858315f3",
 "hv": 3,
-"ts": "2026-12-12T14:55:29-05:00"
+"ts": "2026-12-12T15:35:35-05:00"
 },
 "pdufa_site_src/readouts/2026/july/index.html": {
 "date": "2026-12-11",
@@ -20238,21 +20238,21 @@
 },
 "pdufa_site_src/readouts/index.html": {
 "date": "2026-12-12",
-"hash": "7fc34f64da8c59cd",
+"hash": "4504610b7496c9a6",
 "hv": 3,
-"ts": "2026-12-12T14:55:29-05:00"
+"ts": "2026-12-12T15:35:34-05:00"
 },
 "pdufa_site_src/readouts/oncology/index.html": {
 "date": "2026-12-12",
-"hash": "4cfef641eb369124",
+"hash": "72daecff48801adb",
 "hv": 3,
-"ts": "2026-12-12T14:55:29-05:00"
+"ts": "2026-12-12T15:35:34-05:00"
 },
 "pdufa_site_src/readouts/rare-disease/index.html": {
 "date": "2026-12-12",
-"hash": "ff2670916b654c10",
+"hash": "92d08f5b1fc0cfd7",
 "hv": 3,
-"ts": "2026-12-12T14:55:29-05:00"
+"ts": "2026-12-12T15:35:34-05:00"
 },
 "pdufa_site_src/research/conference-runup/index.html": {
 "date": "2026-12-10",
@@ -20327,15 +20327,15 @@
 },
 "pdufa_site_src/screener/index.html": {
 "date": "2026-12-12",
-"hash": "045b862bab7cfb4e",
+"hash": "aab3541ab8890d7b",
 "hv": 3,
-"ts": "2026-12-12T14:55:28-05:00"
+"ts": "2026-12-12T15:35:34-05:00"
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-12",
-"hash": "0b7ccfea70cdbe67",
+"hash": "cc955b11e9a2b682",
 "hv": 3,
-"ts": "2026-12-12T14:55:28-05:00"
+"ts": "2026-12-12T15:35:34-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-10",
@@ -21464,10 +21464,10 @@
 "ts": "2026-12-11T04:29:52-05:00"
 },
 "pdufa_site_src/ticker/GMAB/index.html": {
-"date": "2026-12-06",
-"hash": "5740a09f5f6dbce3",
+"date": "2026-12-12",
+"hash": "9ce523487d020c86",
 "hv": 3,
-"ts": "2026-12-06T22:16:26-05:00"
+"ts": "2026-12-12T15:35:30-05:00"
 },
 "pdufa_site_src/ticker/GOSS/index.html": {
 "date": "2026-12-11",
