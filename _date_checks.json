@@ -2284,18 +2284,11 @@
    }
   },
   "readout_cgon_2026-12-04-cretostimo": {
-   "checked": "2026-12-02",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/25/3410154/0/en/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-25",
-    "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/11/25/3410154/0/en/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting.html",
-    "by": "manual",
-    "note": "2026-11-25 readout mine: source re-opened by an independent red-team pass"
-   }
+   "checked": "2026-12-11",
+   "verdict": "RESOLVED",
+   "source": "https://cgoncology.com/wp-content/uploads/2026/12/SUO_2026_BOND-003_Cohort_P_12-Month_Poster.pdf",
+   "by": "manual",
+   "note": "SUO 2026 poster given Dec 4 and posted on CG Oncology's Congress Hub"
   },
   "readout_rapp_2026-12-07": {
    "checked": "2026-11-25",
@@ -2439,17 +2432,10 @@
   },
   "readout_bctx_2026-12-11-briaimt": {
    "checked": "2026-12-11",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-11-27",
-    "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
-    "by": "manual",
-    "note": "Re-opened BriaCell's Nov 24, 2026 release: poster P5-13-20, Friday Dec 11, 2026, 12:30-2:00 PM CST."
-   }
+   "verdict": "RESOLVED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/11/3419853/0/en/briacell-highlights-24-month-phase-2-response-and-new-phase-3-clinical-analyses-at-sabcs-2026.html",
+   "by": "manual",
+   "note": "P5-13-20 analysis reported in BriaCell's Dec 11, 2026 release"
   },
   "readout_aapg_2026-12-13": {
    "checked": "2026-12-02",
@@ -6385,18 +6371,11 @@
    "note": "AES 2026 poster given Dec 6 and posted on Praxis's publications page"
   },
   "readout_bctx_2026-12-11-briaimt-2": {
-   "checked": "2026-12-08",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "prior": {
-    "checked": "2026-12-01",
-    "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
-    "by": "red_team_at_apply",
-    "note": "red team CONFIRMED before apply"
-   }
+   "checked": "2026-12-11",
+   "verdict": "RESOLVED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/11/3419853/0/en/briacell-highlights-24-month-phase-2-response-and-new-phase-3-clinical-analyses-at-sabcs-2026.html",
+   "by": "manual",
+   "note": "P5-10-11 analysis reported in BriaCell's Dec 11, 2026 release"
   },
   "readout_lly_2026-12-11-abemacicli": {
    "checked": "2026-12-08",
