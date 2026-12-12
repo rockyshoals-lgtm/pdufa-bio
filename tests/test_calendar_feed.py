@@ -131,6 +131,26 @@ def main():
     else:
         print(f"  PASS: all {checked:,} matched events span exactly their stated precision")
 
+    # 2b. 2026-12-11 (OMW accuracy sweep): a readout whose window has closed and whose row records what came of it
+    # (a release, a company stop) must not read as a live estimate. VNDA's VQW-765 row said "Status: Estimated"
+    # across August although Vanda released the failed Phase 3 on Oct 14.
+    by_uid = {e.get("UID", "").split("@")[0]: e for e in events}
+    today = dt.date.today()
+    stale = []
+    for r in rows:
+        res = ((r.get("_d") or {}).get("resolution") or {}).get("state")
+        e = by_uid.get(str(r.get("id")))
+        if r.get("type") != "Readout" or not res or not e or not e.get("DTEND"):
+            continue
+        if d(e["DTEND"]) <= today and re.search(r"Status: (Estimated|Guided|Upcoming)\\?\.", e.get("DESCRIPTION", "")):
+            stale.append(r["id"])
+    if stale:
+        ok = False
+        print(f"\nFAIL: {len(stale)} closed readout window(s) with a recorded outcome still read as a live estimate, "
+              f"e.g. {stale[:3]}")
+    else:
+        print("  PASS: no closed readout window with a recorded outcome reads as a live estimate")
+
     # 3. the feed should send readers to us, not to our sources
     urls = re.findall(r"^URL:(\S+)", raw.replace("\r\n ", ""), re.M)
     offsite = [u for u in urls if "pdufa.bio" not in u]
