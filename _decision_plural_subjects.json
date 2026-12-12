@@ -1,0 +1,4 @@
+{
+ "_comment": "Decision pages that record two same-day approvals for one ticker: slug -> the subject the builders write. fix_plural_decision_subjects.py makes the verbs agree.",
+ "JNJ-2026-12-10": "TECVAYLI (teclistamab-cqyv) and TALVEY (talquetamab-tgvs)"
+}

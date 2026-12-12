@@ -15,7 +15,10 @@ Primary sources read 2026-12-12 ~02:30 UTC (9:30 PM ET Dec 11, 6:30 PM PT; RULE 
     or two or more prior lines including a proteasome inhibitor, an immunomodulatory agent and an anti-CD38 antibody.
   Drugs@FDA lists both supplements with action date 12/10/2026.
   Johnson & Johnson release dated December 10, 2026 (jnj.com press releases list) announcing both.
-Not used: the audit's "traditional approval conversion" wording (neither letter says it) and trial names (not read).
+Not stated on the page: the audit's "traditional approval conversion" wording. The TALVEY letter cites the original
+  accelerated approval (21 CFR 601 Subpart E), records postmarketing requirement 4473-1 as fulfilled and says approval of
+  this supplement "fulfills your commitments made under 21 CFR 601.41", but does not use the words "traditional approval";
+  the TECVAYLI letter says nothing on it. Trial names were not read at source, so none are given.
 BLA 761291/S-022 (Dec 11, corrected letter) is a REMS modification, not an indication.
 No goal date was disclosed, so no early or late margin. JNJ closes are not loaded (price feed over its allowance), so
 the page is built with no_prices. Facts only; not investment advice. Idempotent.
@@ -56,8 +59,8 @@ SPEC = {
         f'therapy including an immunomodulatory agent and an anti-CD38 monoclonal antibody, or two or more prior lines '
         f'including a proteasome inhibitor, an immunomodulatory agent and an anti-CD38 monoclonal antibody; that '
         f'supplement was received on March 10, 2026. Johnson &amp; Johnson announced both approvals on December 10, '
-        f'2026 (<a href="{REL}" {A}>Johnson &amp; Johnson, December 10, 2026</a>). TECVAYLI\'s previous decision was '
-        f'on March 5, 2026 (<a href="{PREV}">March 5, 2026 decision</a>). We hold no publicly disclosed PDUFA goal '
+        f'2026 (<a href="{REL}" {A}>Johnson &amp; Johnson, December 10, 2026</a>). TECVAYLI\'s previous indication approval '
+        f'was on March 5, 2026 (<a href="{PREV}">March 5, 2026 decision</a>). We hold no publicly disclosed PDUFA goal '
         f'date for either supplement, so no early or late margin is given.'),
     "source": TAL_L, "source_label": "FDA approval letters, BLA 761342 S-022 and BLA 761291 S-019",
 }
@@ -76,7 +79,7 @@ FAQ = [
      "was received on March 30, 2026 and the TECVAYLI supplement on March 10, 2026."]]
 ARCH = {"checked": "2026-12-12", "class": "EFFICACY", "date": DAY, "letter": TAL_L,
         "name": "TECVAYLI (teclistamab-cqyv) and TALVEY (talquetamab-tgvs)",
-        "record": "BLA 761342 SUPPL-22; BLA 761291 SUPPL-19", "source_url": TAL_L,
+        "record": "BLA 761291 SUPPL-19; BLA 761342 SUPPL-22", "source_url": TAL_L,
         "terms": ["TALVEY", "talquetamab", "TECVAYLI", "teclistamab"]}
 
 

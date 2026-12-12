@@ -21,7 +21,8 @@ SITE = os.path.join(HERE, "pdufa_site_src")
 # 2026-09-20: two more answer shapes -- an approval known only from the sponsor's announcement
 # ("approval was announced by the sponsor on", TLX) and a CRL dated by the FDA's own released
 # letter ("received a Complete Response Letter dated", ACHV/UNCY). Both answer; neither labels.
-ANSWER = re.compile(r"was approved on|was approved by the FDA on|received a Complete Response Letter (?:on|dated)|"
+# 2026-12-12 (JNJ-2026-12-10): a page recording two same-day approvals says "were approved on".
+ANSWER = re.compile(r"(?:was|were) approved on|was approved by the FDA on|received a Complete Response Letter (?:on|dated)|"
                     r"was withdrawn on|approval was announced by the sponsor on|FDA announced its approval of|"
                     # 2026-12-11 (VNDA Quimilza): a CRL known only from the sponsor's release answers too, as does a
                     # row's hand-written seo_desc that states who announced what ("Vanda announced Dec 11, 2026 that
