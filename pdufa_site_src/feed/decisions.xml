@@ -5,9 +5,19 @@
 <id>https://www.pdufa.bio/feed/decisions.xml</id>
 <link rel="self" type="application/atom+xml" href="https://www.pdufa.bio/feed/decisions.xml"/>
 <link rel="alternate" type="text/html" href="https://www.pdufa.bio/feed"/>
-<updated>2026-12-11T22:31:48Z</updated>
+<updated>2026-12-11T23:47:06Z</updated>
 <author><name>pdufa.bio</name><uri>https://www.pdufa.bio</uri></author>
 <rights>Facts from FDA and sponsor documents, each linked. Not investment advice.</rights>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/VNDA-2026-12-11</id>
+<title>Imsidolimab CRL Announced Dec 11, 2026 | VNDA FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/VNDA-2026-12-11"/>
+<published>2026-12-11T17:00:00Z</published>
+<updated>2026-12-11T23:47:06Z</updated>
+<category term="Complete Response Letter"/>
+<summary>Quimilza (imsidolimab), Vanda Pharmaceuticals: Complete Response Letter. FDA action date: not on record. Announced: December 11, 2026.</summary>
+<content type="html">&lt;p&gt;Quimilza (imsidolimab), Vanda Pharmaceuticals: Complete Response Letter. FDA action date: not on record. Announced: December 11, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-quimilza-citing-third-party-manufacturing-issues-302964913.html"&gt;Vanda Pharmaceuticals release&lt;/a&gt; &amp;middot; &lt;a href="https://www.sec.gov/Archives/edgar/data/1347178/000162828026053308/vnda8-k852026exhibit991.htm"&gt;Vanda Pharmaceuticals Inc. 8-K&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records by Dec 11, 2026, 6:47 PM ET.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://www.pdufa.bio/fda-decision/LLY-2026-12-11</id>
 <title>Foundayo Approval Announced Dec 11, 2026 for Type 2 Diabetes | LLY FDA</title>
@@ -627,16 +637,6 @@
 <category term="Approved"/>
 <summary>OTC NARCAN Nasal Spray - 6-count and 24-count multipacks, Emergent BioSolutions: Approved. FDA action date: February 11, 2026. Announced: February 12, 2026.</summary>
 <content type="html">&lt;p&gt;OTC NARCAN Nasal Spray - 6-count and 24-count multipacks, Emergent BioSolutions: Approved. FDA action date: February 11, 2026. Announced: February 12, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208411Orig1s011ltr.pdf"&gt;FDA approval letter, NDA 208411 supplement 11&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Oct 15, 2026, 9:39 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/NVCR-2026-02-11</id>
-<title>Optune Pax Approved Feb 11, 2026 | NVCR FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/NVCR-2026-02-11"/>
-<published>2026-02-11T17:00:00Z</published>
-<updated>2026-10-16T01:39:55Z</updated>
-<category term="Approved"/>
-<summary>Optune Pax (Tumor Treating Fields) - locally advanced pancreatic cancer, Novocure: Approved. FDA action date: February 11, 2026.</summary>
-<content type="html">&lt;p&gt;Optune Pax (Tumor Treating Fields) - locally advanced pancreatic cancer, Novocure: Approved. FDA action date: February 11, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250034"&gt;FDA PMA record P250034&lt;/a&gt; &amp;middot; &lt;a href="https://www.sec.gov/Archives/edgar/data/1645113/000164511326000010/paxfdadecisionpr.htm"&gt;Novocure 8-K exhibit&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Oct 15, 2026, 9:39 PM ET.&lt;/p&gt;</content>
 </entry>
 <entry>
 <id>tag:pdufa.bio,2026:pdufa-date-change/CAPR/2026-08-22/2026-11-22</id>

@@ -16787,6 +16787,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/fda-decision/VNDA-2026-12-11": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/fda-decision/VRDN-2026-06-26": {
 "checked": "2026-12-07",
 "crawled": null,

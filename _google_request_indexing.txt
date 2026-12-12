@@ -1,8 +1,8 @@
 # Google Search Console: request indexing for these, in order (2026-12-11 Eastern).
 # About 10 requests a day per property. Then run: python build_google_request_list.py --requested <paths>
 # Skipped: 203 known indexed (_google_indexed.json), 40 requested in the last 7 days.
+https://www.pdufa.bio/fda-decision/VNDA-2026-12-11	# decision 2026-12-11: VNDA Imsidolimab
 https://www.pdufa.bio/fda-decision/LLY-2026-12-11	# decision 2026-12-11: LLY Foundayo (orforglipron) - type 2 diabetes
-https://www.pdufa.bio/pdufa/VNDA-imsidolimab	# goal date 2026-12-12: VNDA Imsidolimab
 https://www.pdufa.bio/pdufa/RHHBY-lunsumio-polivy	# goal date 2027-02-09: RHHBY Lunsumio VELO (mosunetuzumab) + Polivy - relapsed/
 https://www.pdufa.bio/learn/what-is-a-crl	# hub (explainer)
 https://www.pdufa.bio/sls	# hub (page)

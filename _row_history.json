@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 717,
-"last_sha": "440bd36c8472f451215f33ee7ba94562bda6a3d5",
-"last_ts": "2026-12-11 18:41 ET",
+"versions": 719,
+"last_sha": "8646ac05afc29cb4fb6a42e4df7cbac2463109db",
+"last_ts": "2026-12-11 19:13 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -44333,6 +44333,54 @@
 "t": "LLY",
 "name": "Foundayo (orforglipron) - type 2 diabetes",
 "st_was": "",
+"st_now": "Decided"
+},
+{
+"sha": "7ff7b24f5611770a2c67fe950020e8e789db0bcf",
+"ts": "2026-12-11 19:01 ET",
+"id": "pdufa_vnda_2026-12-12",
+"field": "st",
+"old": "Upcoming",
+"new": "Decided",
+"t": "VNDA",
+"name": "Imsidolimab",
+"st_was": "Upcoming",
+"st_now": "Decided"
+},
+{
+"sha": "7ff7b24f5611770a2c67fe950020e8e789db0bcf",
+"ts": "2026-12-11 19:01 ET",
+"id": "pdufa_vnda_2026-12-12",
+"field": "oc",
+"old": "",
+"new": "CRL",
+"t": "VNDA",
+"name": "Imsidolimab",
+"st_was": "Upcoming",
+"st_now": "Decided"
+},
+{
+"sha": "7ff7b24f5611770a2c67fe950020e8e789db0bcf",
+"ts": "2026-12-11 19:01 ET",
+"id": "pdufa_vnda_2026-12-12",
+"field": "dcd",
+"old": "",
+"new": "2026-12-11",
+"t": "VNDA",
+"name": "Imsidolimab",
+"st_was": "Upcoming",
+"st_now": "Decided"
+},
+{
+"sha": "7ff7b24f5611770a2c67fe950020e8e789db0bcf",
+"ts": "2026-12-11 19:01 ET",
+"id": "pdufa_vnda_2026-12-12",
+"field": "url",
+"old": "/pdufa/VNDA-imsidolimab",
+"new": "/fda-decision/VNDA-2026-12-11",
+"t": "VNDA",
+"name": "Imsidolimab",
+"st_was": "Upcoming",
 "st_now": "Decided"
 }
 ]

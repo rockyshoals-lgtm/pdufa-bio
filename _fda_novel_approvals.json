@@ -2,7 +2,7 @@
  "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
  "year": 2026,
  "read_at": "2026-12-11",
- "fda_content_current_as_of": "2026-12-07",
+ "fda_content_current_as_of": "2026-12-11",
  "note": "CDER's Novel Drug Approvals list. CBER-regulated products are not on it.",
  "rows": [
   {
@@ -410,6 +410,13 @@
    "ingredient": "tirabrutinib",
    "date": "2026-12-03",
    "use": "To treat adults with primary central nervous system lymphoma"
+  },
+  {
+   "n": 59,
+   "brand": "Kindosys",
+   "ingredient": "sodium dichloroacetate",
+   "date": "2026-12-11",
+   "use": "To treat primary pyruvate dehydrogenase complex deficiency (PDCD)"
   }
  ]
 }

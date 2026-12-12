@@ -139,18 +139,6 @@
    ],
    "cik": null
   },
-  "VNDA": {
-   "company": "Vanda Pharmaceuticals Inc.",
-   "goals": [
-    "2026-12-12"
-   ],
-   "channels": [
-    "sponsor_feed",
-    "edgar_8k",
-    "fda_feeds"
-   ],
-   "cik": 1347178
-  },
   "VSTM": {
    "company": "Verastem, Inc.",
    "goals": [

@@ -1342,43 +1342,6 @@
    "sti_concept": "MarketableSecuritiesCurrent",
    "sti_label": "Marketable securities, current"
   },
-  "VNDA": {
-   "cash": 61933000,
-   "cik": "1347178",
-   "end": "2026-09-30",
-   "entity": "VANDA PHARMACEUTICALS INC.",
-   "fetched": "2026-12-11",
-   "filing": {
-    "accn": "0001347178-26-000002",
-    "filed": "2026-10-29",
-    "form": "10-Q"
-   },
-   "ocf": {
-    "end": "2026-09-30",
-    "how": "derived",
-    "prior": {
-     "accn": "0001628280-26-053855",
-     "end": "2026-06-30",
-     "filed": "2026-08-06",
-     "form": "10-Q",
-     "start": "2026-01-01",
-     "val": -81288000
-    },
-    "start": "2026-06-30",
-    "val": -28435000,
-    "ytd": {
-     "accn": "0001347178-26-000002",
-     "end": "2026-09-30",
-     "filed": "2026-10-29",
-     "form": "10-Q",
-     "start": "2026-01-01",
-     "val": -109723000
-    }
-   },
-   "sti": 78561000,
-   "sti_concept": "DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent",
-   "sti_label": "Available-for-sale debt securities, current"
-  },
   "VRTX": {
    "cash": 4979300000,
    "cik": "875320",
