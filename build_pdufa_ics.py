@@ -185,15 +185,27 @@ def event(r, kind, today, uid_, partners=()):
         # is shown as a further source unless it is the decision source
         su = U.https(dd.get("source_url"))
         src = U.https(dd.get("goal_source_url"))
+        # 2026-12-11 (red team, VNDA): a row with no goal_source_url keeps its own source (Vanda's 8-K names the
+        # Dec 12 goal date) as the date's source, unless it is the decision source or the row has no goal date
+        if not src and su and su != dsrc and not dd.get("goal_unsourced"):
+            src = su
         if su and su not in (src, dsrc):
             further = su
+        # a row whose sponsor stated no goal date: its goal_source_url sources no date, so it is a further source
+        if dd.get("goal_unsourced") and src:
+            further = " ".join(dict.fromkeys(x for x in (src, further) if x and x != dsrc))
+            src = ""
         dpage = os.path.join(SITE, "fda-decision", f"{tk}-{when}", "index.html")
         if os.path.exists(dpage):
             page = f"{BASE}/fda-decision/{tk}-{when}"
         summary = f"{tk_all} FDA decision ({r.get('oc')}{caveat}): {drug}"
         # 2026-12-11 (red team, LLY Foundayo T2D): a row whose sponsor stated no goal date (goal_unsourced) was
         # given "The PDUFA goal date was December 11" -- its announcement day. Say no goal date is on record.
-        notes.append(f"FDA decision: {r.get('oc')}{caveat}. Decision date on record: {human_day(when)}. "
+        # 2026-12-11 (red team): a decision known only from the sponsor's announcement (decision_date_unsourced)
+        # must not read as the FDA's action day
+        day_txt = (f"Announced on {human_day(when)}; the FDA's action day is not in a public FDA record."
+                   if dd.get("decision_date_unsourced") else f"Decision date on record: {human_day(when)}.")
+        notes.append(f"FDA decision: {r.get('oc')}{caveat}. {day_txt} "
                      + ("No PDUFA goal date is on record." if dd.get("goal_unsourced")
                         else f"The PDUFA goal date was {goal}."))
         if dsrc:
