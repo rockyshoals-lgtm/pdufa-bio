@@ -5,9 +5,19 @@
 <id>https://www.pdufa.bio/feed/decisions.xml</id>
 <link rel="self" type="application/atom+xml" href="https://www.pdufa.bio/feed/decisions.xml"/>
 <link rel="alternate" type="text/html" href="https://www.pdufa.bio/feed"/>
-<updated>2026-12-11T23:47:06Z</updated>
+<updated>2026-12-12T02:07:29Z</updated>
 <author><name>pdufa.bio</name><uri>https://www.pdufa.bio</uri></author>
 <rights>Facts from FDA and sponsor documents, each linked. Not investment advice.</rights>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/JNJ-2026-12-10</id>
+<title>TECVAYLI and TALVEY Approved Dec 10, 2026 | JNJ FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/JNJ-2026-12-10"/>
+<published>2026-12-10T17:00:00Z</published>
+<updated>2026-12-12T02:07:29Z</updated>
+<category term="Approved"/>
+<summary>TECVAYLI (teclistamab-cqyv) and TALVEY (talquetamab-tgvs), Johnson &amp; Johnson: Approved. FDA action date: December 10, 2026.</summary>
+<content type="html">&lt;p&gt;TECVAYLI (teclistamab-cqyv) and TALVEY (talquetamab-tgvs), Johnson &amp;amp; Johnson: Approved. FDA action date: December 10, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761342Orig1s022ltr.pdf"&gt;BLA 761291 SUPPL-19; BLA 761342 SUPPL-22 (FDA letter)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 11, 2026, 9:07 PM ET.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://www.pdufa.bio/fda-decision/VNDA-2026-12-11</id>
 <title>Imsidolimab CRL Announced Dec 11, 2026 | VNDA FDA Decision</title>
@@ -627,16 +637,6 @@
 <category term="Approved"/>
 <summary>neffy (epinephrine nasal spray) - age limit removed, patients 15 kg and over, ARS Pharmaceuticals: Approved. FDA action date: March 26, 2026. Announced: March 27, 2026.</summary>
 <content type="html">&lt;p&gt;neffy (epinephrine nasal spray) - age limit removed, patients 15 kg and over, ARS Pharmaceuticals: Approved. FDA action date: March 26, 2026. Announced: March 27, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/214697Orig1s002ltr.pdf"&gt;NDA 214697 SUPPL-2 (FDA letter)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Oct 15, 2026, 9:39 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/EBS-2026-02-12</id>
-<title>OTC NARCAN Nasal Spray Approved Feb 11, 2026 | EBS FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/EBS-2026-02-12"/>
-<published>2026-02-12T17:00:00Z</published>
-<updated>2026-10-16T01:39:55Z</updated>
-<category term="Approved"/>
-<summary>OTC NARCAN Nasal Spray - 6-count and 24-count multipacks, Emergent BioSolutions: Approved. FDA action date: February 11, 2026. Announced: February 12, 2026.</summary>
-<content type="html">&lt;p&gt;OTC NARCAN Nasal Spray - 6-count and 24-count multipacks, Emergent BioSolutions: Approved. FDA action date: February 11, 2026. Announced: February 12, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208411Orig1s011ltr.pdf"&gt;FDA approval letter, NDA 208411 supplement 11&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Oct 15, 2026, 9:39 PM ET.&lt;/p&gt;</content>
 </entry>
 <entry>
 <id>tag:pdufa.bio,2026:pdufa-date-change/CAPR/2026-08-22/2026-11-22</id>

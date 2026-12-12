@@ -1775,6 +1775,12 @@
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
+"/crl/2026/december/11": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/crl/2026/february": {
 "checked": "2026-12-07",
 "crawled": null,
@@ -15663,6 +15669,12 @@
 "checked": "2026-12-08",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/fda-decision/JNJ-2026-12-10": {
+"checked": "2026-12-11",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/KALV-2025-07-07": {
