@@ -321,7 +321,13 @@ def announcement_wording(doc, dcd):
             f" (announced {P}; the letter's own date is not public): Complete Response Letter."),
            (f"FDA decision <b>Complete Response Letter {P}</b>", f"FDA decision <b>Complete Response Letter (announced {P})</b>"),
            (f"FDA decision</span><b>Complete Response Letter {P}</b>",
-            f"FDA decision</span><b>Complete Response Letter (announced {P})</b>")]
+            f"FDA decision</span><b>Complete Response Letter (announced {P})</b>"),
+           # 2026-12-11 (VNDA Quimilza): the title, schema description and lede still dated the letter itself
+           (f", Complete Response Letter {P}", f", CRL announced {P}"),
+           (f"was issued a Complete Response Letter by the FDA on {P}",
+            f"was issued a Complete Response Letter by the FDA, announced on {P}"),
+           (f"FDA decision: Complete Response Letter on {P}. Facts only",
+            f"FDA decision: Complete Response Letter announced on {P}. Facts only")]
     for a, b in rep:
         doc = doc.replace(a, b)
     # the meta description must stay under the 158-char budget or fix_meta_lengths trims it
@@ -366,7 +372,13 @@ def sourced_wording(doc, dcd, acted):
             f" on {A}: Complete Response Letter."),
            (f"FDA decision <b>Complete Response Letter (announced {P})</b>", f"FDA decision <b>Complete Response Letter {A}</b>"),
            (f"FDA decision</span><b>Complete Response Letter (announced {P})</b>",
-            f"FDA decision</span><b>Complete Response Letter {A}</b>")]
+            f"FDA decision</span><b>Complete Response Letter {A}</b>"),
+           # 2026-12-11: reverses of the three CRL phrases announcement_wording() gained the same day
+           (f", CRL announced {P}", f", Complete Response Letter {A}"),
+           (f"was issued a Complete Response Letter by the FDA, announced on {P}",
+            f"was issued a Complete Response Letter by the FDA on {A}"),
+           (f"FDA decision: Complete Response Letter announced on {P}. Facts only",
+            f"FDA decision: Complete Response Letter on {A}. Facts only")]
     for a, b in rep:
         doc = doc.replace(a, b)
         # the same sentences sit in JSON-LD with the apostrophe escaped
@@ -634,8 +646,11 @@ def main():
         dec_url = f"/fda-decision/{dtk}-{dcd}"
         has_dec_page = os.path.exists(os.path.join(SITE, "fda-decision", f"{dtk}-{dcd}",
                                                    "index.html"))
+        # 2026-12-11: a page built with no_prices (closes not loaded) carries no measured reaction yet
+        _nopx = has_dec_page and "closes through the decision day are not loaded yet" in open(
+            os.path.join(SITE, "fda-decision", f"{dtk}-{dcd}", "index.html"), encoding="utf-8").read()
         link = (f' <a href="{dec_url}" style="color:#9ec5ff">Decision page with the '
-                f'source and measured reaction</a>.' if has_dec_page else "")
+                f'source{"" if _nopx else " and measured reaction"}</a>.' if has_dec_page else "")
         # 2026-10-17: "the FDA decided this application on October 16" stated an FDA action day for RYZUMVI
         # and Enspryng, whose only record is the sponsor's announcement. Say what is held.
         _unsrc = bool((r.get("_d") or {}).get("decision_date_unsourced")) and acted == dcd

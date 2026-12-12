@@ -11051,9 +11051,9 @@ export default [
   "type": "PDUFA",
   "ta": "",
   "cap": "Micro",
-  "st": "Upcoming",
-  "url": "/pdufa/VNDA-imsidolimab",
-  "ua": "2026-12-10T10:57:44Z",
+  "st": "Decided",
+  "url": "/fda-decision/VNDA-2026-12-11",
+  "ua": "2026-12-11T23:47:04Z",
   "_d": {
    "nct_id": null,
    "indication": "Generalized pustular psoriasis (GPP)",
@@ -11083,8 +11083,18 @@ export default [
    "licensor_quote": "Vanda will receive an exclusive global license to develop, manufacture and commercialize imsidolimab",
    "licensor_source_url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-and-anaptys-announce-exclusive-global-license-agreement-for-vanda-to-develop-and-commercialize-imsidolimab-an-il-36r-antagonist-302366027.html",
    "title_indication": "Generalized Pustular Psoriasis",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
-  }
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "decision_source": "Vanda Pharmaceuticals release, December 11, 2026",
+   "decision_source_url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-quimilza-citing-third-party-manufacturing-issues-302964913.html",
+   "decision_date_unsourced": true,
+   "decision_quote": "Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) today announced that the U.S. Food and Drug Administration (FDA), citing third-party manufacturing issues, has issued a Complete Response Letter (CRL) regarding the Biologics License Application (BLA) for QUIMILZA\u2122 (imsidolimab)",
+   "decision_note": "Vanda announced the complete response letter on December 11, 2026, 1 day before the December 12, 2026 goal date Vanda disclosed. The FDA's own record of the action day was not read when this row was updated, so no early or late margin is published yet.",
+   "announcement": "Vanda Pharmaceuticals release, December 11, 2026",
+   "announcement_url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-quimilza-citing-third-party-manufacturing-issues-302964913.html",
+   "seo_desc": "Vanda announced Dec 11, 2026 that the FDA issued a complete response letter for Quimilza (imsidolimab) in GPP. Source: Vanda's release."
+  },
+  "oc": "CRL",
+  "dcd": "2026-12-11"
  },
  {
   "id": "readout_actu_2026-12-15",
