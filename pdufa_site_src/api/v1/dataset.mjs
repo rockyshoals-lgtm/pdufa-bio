@@ -27348,15 +27348,15 @@ export default [
   "id": "readout_gmab_2026-12-14",
   "t": "GMAB",
   "company": "Genmab A/S",
-  "d": "2026-12-14",
+  "d": "2026-12-12",
   "dp": "day",
-  "name": "Epcoritamab + lenalidomide EPCORE DLBCL-4 (Phase 3) First Phase 3 data disclosure, oral\u2026",
+  "name": "Epcoritamab + lenalidomide EPCORE DLBCL-4 (Phase 3) First Phase 3 data disclosure, oral…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395343/0/en/genmab-to-present-results-from-comprehensive-epcoritamab-development-program-highlighting-potential-across-b-cell-malignancies-at-the-2026-american-society-of-hematology-ash-annual.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
+  "ua": "2026-12-12T20:09:08Z",
   "_d": {
    "nct_id": null,
    "indication": "Relapsed/refractory diffuse large B-cell lymphoma",
@@ -27365,22 +27365,29 @@ export default [
    "trial": "EPCORE DLBCL-4 (Phase 3)",
    "guided_precision": "day",
    "guided_window": "2026-12-14",
-   "guided_label": "oral presentation, Abstract 919, December 14, 2:45-4:15\u2026",
+   "guided_label": "oral presentation, Abstract 919, December 14, 2:45-4:15…",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Six oral presentations include first data disclosure from the Phase 3 EPCORE\u00ae DLBCL-4 study evaluating epcoritamab in combination with lenalidomide in patients with relapsed or refractory (R/R) diffuse large B-cell lymphoma (DLBCL)",
+   "guidance_text": "Six oral presentations include first data disclosure from the Phase 3 EPCORE® DLBCL-4 study evaluating epcoritamab in combination with lenalidomide in patients with relapsed or refractory (R/R) diffuse large B-cell lymphoma (DLBCL)",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395343/0/en/genmab-to-present-results-from-comprehensive-epcoritamab-development-program-highlighting-potential-across-b-cell-malignancies-at-the-2026-american-society-of-hematology-ash-annual.html",
    "source": "company guidance (company release)",
    "readout_described": "First Phase 3 data disclosure, oral presentation at ASH 2026",
    "date_quote": "December 14",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. GlobeNewswire URL too long to fetch; read same Nov 4, 2026 release via Via Ritzau and FMP feed: exact quote present; EPCORE DLBCL-4 primary results are oral Abstract 919 on December 14 (2:45-4:15 PM session), so the stated date is Dec 14, not the whole Dec 12-15 meeting. Topline was already\u2026",
+   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. GlobeNewswire URL too long to fetch; read same Nov 4, 2026 release via Via Ritzau and FMP feed: exact quote present; EPCORE DLBCL-4 primary results are oral Abstract 919 on December 14 (2:45-4:15 PM session), so the stated date is Dec 14, not the whole Dec 12-15 meeting. Topline was already…",
    "date_history": [
     {
      "date": "2026-12-14",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Relapsed/refractory diffuse large B-cell lymphoma"
+   "ta_basis": "Company release: indication stated as Relapsed/refractory diffuse large B-cell lymphoma",
+   "review": "Genmab A/S reported this readout on 2026-12-12: “Epcoritamab Plus Lenalidomide Reduced the Risk of Disease Progression or Death Compared to Standard Chemoimmunotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial” (company press release (AbbVie and Genmab joint release, PR Newswire)).",
+   "reported_source_url": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial"
   }
  },
  {

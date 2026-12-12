@@ -1739,6 +1739,17 @@
    "source_url": "https://ir.beonemedicines.com/news/beone-brukinsa-phase-3-mangrove-data-at-ash-show-unprecedented-progression-free-survival-in-treatment-naive-mantle/5717ef6b-6208-40d9-9287-0434a9f119b2",
    "guided_window": "2026-12-13",
    "note": "readout mine 2026-12-12, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_gmab_2026-12-14",
+   "t": "GMAB",
+   "drug": "Epcoritamab + lenalidomide",
+   "reported_date": "2026-12-12",
+   "outcome": "reported",
+   "summary": "Genmab A/S reported this readout on 2026-12-12: “Epcoritamab Plus Lenalidomide Reduced the Risk of Disease Progression or Death Compared to Standard Chemoimmunotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial” (company press release (AbbVie and Genmab joint release, PR Newswire)).",
+   "source_url": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
+   "guided_window": "2026-12-14",
+   "note": "readout mine 2026-12-12, red-teamed against the company's release"
   }
  ]
 }

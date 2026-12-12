@@ -1,0 +1,32 @@
+{
+ "_comment": "OMW Dec 12 ASH day 1 batch bc: sponsor releases dated Dec 12 ET, reported path (st=Reported) so test_hub_release_day does not block same-day rows.",
+ "rows": [
+  {
+   "rid": "bc-1",
+   "status": "reported",
+   "existing_row_id": "readout_gmab_2026-12-14",
+   "supersedes_id": null,
+   "nct_id": null,
+   "ticker": "GMAB",
+   "company": "Genmab A/S",
+   "drug": "epcoritamab + lenalidomide",
+   "indication": "relapsed/refractory diffuse large B-cell lymphoma",
+   "trial": "EPCORE DLBCL-4 Phase 3",
+   "readout": "Phase 3 primary analysis, oral presentation (abstract 919) at ASH 2026",
+   "reported_date": "2026-12-12",
+   "reported_headline": "Epcoritamab Plus Lenalidomide Reduced the Risk of Disease Progression or Death Compared to Standard Chemoimmunotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial",
+   "timing_stated": "Dec. 12, 2026 /PRNewswire/",
+   "precision": "day",
+   "window_start": "2026-12-12",
+   "window_end": "2026-12-12",
+   "source_url": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
+   "source_type": "company press release (AbbVie and Genmab joint release, PR Newswire)",
+   "source_date": "2026-12-12",
+   "quote": "The risk of disease progression or death was reduced by 60% (HR 0.40 [95% CI 0.30, 0.55]; p value < 0.0001)",
+   "date_quote": "NORTH CHICAGO, Ill. and COPENHAGEN, Denmark, Dec. 12, 2026 /PRNewswire/",
+   "notes": "Joint AbbVie and Genmab release dated Dec 12, 2026, on AbbVie's newsroom; describes results from the primary analysis of EPCORE DLBCL-4 vs R-GemOx, abstract 919 oral. The 60% figure uses the US censoring rule; the release gives a 56% reduction (HR 0.44) outside the US. Genmab's Nov 4 curtain raiser lists the oral on Dec 14, 2026. Topline was first announced June 29, 2026.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Release found on AbbVie's own newsroom list (Dec 12, 2026) and opened by URL; dateline, trial, abstract number and quoted result checked verbatim. A second copy on a newswire mirror carried the same dateline and HR sentence."
+  }
+ ]
+}
