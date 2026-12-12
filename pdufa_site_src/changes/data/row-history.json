@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "d519f41ca5d43a83604b6df8e0a07c2f80e38323",
- "last_time_et": "2026-12-11 23:02 ET",
- "versions": 723,
+ "last_commit": "fd596127d7dfc085d6cb81be2a6abdf497d1357e",
+ "last_time_et": "2026-12-12 00:38 ET",
+ "versions": 724,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -44397,6 +44397,30 @@
    "name": "Imsidolimab",
    "st_was": "Upcoming",
    "st_now": "Decided"
+  },
+  {
+   "sha": "fd596127d7dfc085d6cb81be2a6abdf497d1357e",
+   "ts": "2026-12-12 00:38 ET",
+   "id": "conf_ash_2026-12-12",
+   "field": "st",
+   "old": "Scheduled",
+   "new": "In progress",
+   "t": "ASH",
+   "name": "American Society of Hematology Annual Meeting",
+   "st_was": "Scheduled",
+   "st_now": "In progress"
+  },
+  {
+   "sha": "fd596127d7dfc085d6cb81be2a6abdf497d1357e",
+   "ts": "2026-12-12 00:38 ET",
+   "id": "conf_sabcs_2026-12-08",
+   "field": "st",
+   "old": "In progress",
+   "new": "Ended",
+   "t": "SABCS",
+   "name": "San Antonio Breast Cancer Symposium",
+   "st_was": "In progress",
+   "st_now": "Ended"
   }
  ]
 }
