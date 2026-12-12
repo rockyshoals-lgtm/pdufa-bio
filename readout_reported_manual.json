@@ -1662,6 +1662,83 @@
    "source_url": "https://www.globenewswire.com/news-release/2026/12/11/3419853/0/en/briacell-highlights-24-month-phase-2-response-and-new-phase-3-clinical-analyses-at-sabcs-2026.html",
    "guided_window": "2026-12-11",
    "note": "OMW 2026-12-11: red-teamed against the release and the poster"
+  },
+  {
+   "id": "readout_bmy_2026-12-12-iberdomide",
+   "t": "BMY",
+   "drug": "iberdomide (ZENBEXUS) + daratumumab + dexamethasone",
+   "reported_date": "2026-12-12",
+   "outcome": "reported",
+   "summary": "Bristol-Myers Squibb Company reported this readout on 2026-12-12: “ZENBEXUS™ (iberdomide) in Combination with Daratumumab and Dexamethasone (ZDd) More than Doubled Progression-Free Survival in Relapsed and Refractory Multiple Myeloma in Phase 3 EXCALIBER-RRMM Trial” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261211802184/en/ZENBEXUS-iberdomide-in-Combination-with-Daratumumab-and-Dexamethasone-ZDd-More-than-Doubled-Progression-Free-Survival-in-Relapsed-and-Refractory-Multiple-Myeloma-in-Phase-3-EXCALIBER-RRMM-Trial",
+   "guided_window": "2026-12-12",
+   "note": "readout mine 2026-12-12, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_jnj_2026-12-12",
+   "t": "JNJ",
+   "drug": "ramantamig (trispecific antibody) + daratumumab + lenalidomide",
+   "reported_date": "2026-12-12",
+   "outcome": "reported",
+   "summary": "Johnson & Johnson reported this readout on 2026-12-12: “Johnson & Johnson reports 100% overall response rate with investigational trispecific antibody ramantamig in combination with daratumumab and lenalidomide in newly diagnosed multiple myeloma” (company press release (jnj.com)).",
+   "source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-100-overall-response-rate-with-investigational-trispecific-antibody-ramantamig-in-combination-with-daratumumab-and-lenalidomide-in-newly-diagnosed-multiple-myeloma",
+   "guided_window": "2026-12-12",
+   "note": "readout mine 2026-12-12, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_jnj_2026-12-12-teclistama",
+   "t": "JNJ",
+   "drug": "teclistamab + talquetamab",
+   "reported_date": "2026-12-12",
+   "outcome": "reported",
+   "summary": "Johnson & Johnson reported this readout on 2026-12-12: “Johnson & Johnson reports unprecedented 89% progression free survival and 91% overall survival benefit at one year with TECVAYLI (teclistamab-cqyv) plus TALVEY (talquetamab-tgvs) versus standard of care” (company press release (jnj.com)).",
+   "source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-tecvayli-teclistamab-cqyv-plus-talvey-talquetamab-tgvs-versus-standard-of-care",
+   "guided_window": "2026-12-12",
+   "note": "readout mine 2026-12-12, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_jnj_2026-12-12-daratumuma",
+   "t": "JNJ",
+   "drug": "daratumumab + VRd (D-VRd)",
+   "reported_date": "2026-12-12",
+   "outcome": "reported",
+   "summary": "Johnson & Johnson reported this readout on 2026-12-12: “Johnson & Johnson reports deep, durable responses with DARZALEX FASPRO (daratumumab and hyaluronidase-fihj)-based quadruplet regimen in newly diagnosed multiple myeloma after nearly seven years of follow up” (company press release (jnj.com)).",
+   "source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-deep-durable-responses-with-darzalex-faspro-daratumumab-and-hyaluronidase-fihj-based-quadruplet-regimen-in-newly-diagnosed-multiple-myeloma-after-nearly-seven-years-of-follow-up",
+   "guided_window": "2026-12-12",
+   "note": "readout mine 2026-12-12, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_beam_2026-12-15-ristogloge",
+   "t": "BEAM",
+   "drug": "risto-cel (ristoglogene autogetemcel; formerly BEAM-101)",
+   "reported_date": "2026-12-12",
+   "outcome": "reported",
+   "summary": "Beam Therapeutics Inc. reported this readout on 2026-12-12: “Beam Therapeutics Reports Updated Data from BEACON Phase 1/2 Trial of Risto-cel in Sickle Cell Disease in an Oral Presentation and Press Program at American Society of Hematology (ASH) Annual Meeting” (company press release (investors.beamtx.com)).",
+   "source_url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-updated-data-beacon-phase-12-trial-0",
+   "guided_window": "2026-12-12",
+   "note": "readout mine 2026-12-12, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_kura_2026-12-12",
+   "t": "KURA",
+   "drug": "ziftomenib + gilteritinib",
+   "reported_date": "2026-12-12",
+   "outcome": "reported",
+   "summary": "Kura Oncology, Inc. reported this readout on 2026-12-12: “Kura Oncology and Kyowa Kirin Advance Ziftomenib as a Potential Cornerstone of Combination Therapy in AML at ASH 2026” (company press release (ir.kuraoncology.com)).",
+   "source_url": "https://ir.kuraoncology.com/news-releases/news-release-details/kura-oncology-and-kyowa-kirin-advance-ziftomenib-potential",
+   "guided_window": "2026-12-12",
+   "note": "readout mine 2026-12-12, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_onc_2026-12-15-brukinsa",
+   "t": "ONC",
+   "drug": "BRUKINSA (zanubrutinib)",
+   "reported_date": "2026-12-12",
+   "outcome": "reported",
+   "summary": "BeOne Medicines Ltd. reported this readout on 2026-12-12: “BeOne BRUKINSA Phase 3 MANGROVE Data at ASH Show Unprecedented Progression-Free Survival in Treatment-Naïve Mantle Cell Lymphoma” (company press release (ir.beonemedicines.com)).",
+   "source_url": "https://ir.beonemedicines.com/news/beone-brukinsa-phase-3-mangrove-data-at-ash-show-unprecedented-progression-free-survival-in-treatment-naive-mantle/5717ef6b-6208-40d9-9287-0434a9f119b2",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-12, red-teamed against the company's release"
   }
  ]
 }

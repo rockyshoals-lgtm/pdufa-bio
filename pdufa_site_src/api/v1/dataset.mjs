@@ -21580,15 +21580,15 @@ export default [
   "id": "readout_onc_2026-12-15-brukinsa",
   "t": "ONC",
   "company": "BeOne Medicines Ltd.",
-  "d": "2026-12-13",
+  "d": "2026-12-12",
   "dp": "day",
-  "name": "BRUKINSA (zanubrutinib) MANGROVE Phase 3 Interim analysis results (ASH 2026 Plenary\u2026",
+  "name": "BRUKINSA (zanubrutinib) MANGROVE Phase 3 Interim analysis results (ASH 2026 Plenary…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261103605806/en/U.S.-FDA-Grants-Priority-Review-to-BeOne-Medicines%E2%80%99-BRUKINSA-Combination-in-First-Line-Mantle-Cell-Lymphoma",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://ir.beonemedicines.com/news/beone-brukinsa-phase-3-mangrove-data-at-ash-show-unprecedented-progression-free-survival-in-treatment-naive-mantle/5717ef6b-6208-40d9-9287-0434a9f119b2",
+  "ua": "2026-12-12T19:26:10Z",
   "_d": {
    "nct_id": null,
    "indication": "first-line mantle cell lymphoma (MCL)",
@@ -21604,7 +21604,7 @@ export default [
    "source_url": "https://www.businesswire.com/news/home/20261103605806/en/U.S.-FDA-Grants-Priority-Review-to-BeOne-Medicines%E2%80%99-BRUKINSA-Combination-in-First-Line-Mantle-Cell-Lymphoma",
    "source": "company guidance (company release)",
    "readout_described": "Interim analysis results (ASH 2026 Plenary Scientific Session)",
-   "red_team": "2026-11-17: date red team; source re-opened and checked against the company's newest disclosure. Opened BeOne Q3 release 2026-11-05: MANGROVE interim results to be presented at the ASH 2026 Plenary Scientific Session, no day given (quote fragment present). BeOne's FDA Priority Review release (BW id 20261103, FMP-dated 2026-11-04) gives the exact day: 'Full results from the MANGROVE study will\u2026",
+   "red_team": "2026-11-17: date red team; source re-opened and checked against the company's newest disclosure. Opened BeOne Q3 release 2026-11-05: MANGROVE interim results to be presented at the ASH 2026 Plenary Scientific Session, no day given (quote fragment present). BeOne's FDA Priority Review release (BW id 20261103, FMP-dated 2026-11-04) gives the exact day: 'Full results from the MANGROVE study will…",
    "date_history": [
     {
      "date": "2026-12-15",
@@ -21613,10 +21613,17 @@ export default [
     {
      "date": "2026-12-13",
      "changed": "2026-11-17",
-     "why": "Opened BeOne Q3 release 2026-11-05: MANGROVE interim results to be presented at the ASH 2026 Plenary Scientific Session, no day given (quote fragment present). BeOne's FDA Priority Review release (BW id 20261103, FMP-dated 2026-11-04) gives the exact day: 'Full results from the MANGROVE study will\u2026"
+     "why": "Opened BeOne Q3 release 2026-11-05: MANGROVE interim results to be presented at the ASH 2026 Plenary Scientific Session, no day given (quote fragment present). BeOne's FDA Priority Review release (BW id 20261103, FMP-dated 2026-11-04) gives the exact day: 'Full results from the MANGROVE study will…"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-13 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as first-line mantle cell lymphoma (MCL)"
+   "ta_basis": "Company release: indication stated as first-line mantle cell lymphoma (MCL)",
+   "review": "BeOne Medicines Ltd. reported this readout on 2026-12-12: “BeOne BRUKINSA Phase 3 MANGROVE Data at ASH Show Unprecedented Progression-Free Survival in Treatment-Naïve Mantle Cell Lymphoma” (company press release (ir.beonemedicines.com)).",
+   "reported_source_url": "https://ir.beonemedicines.com/news/beone-brukinsa-phase-3-mangrove-data-at-ash-show-unprecedented-progression-free-survival-in-treatment-naive-mantle/5717ef6b-6208-40d9-9287-0434a9f119b2"
   }
  },
  {
@@ -26197,13 +26204,13 @@ export default [
   "company": "Beam Therapeutics Inc.",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "risto-cel (ristoglogene autogetemcel; formerly BEAM-101) BEACON Phase 1/2 Oral\u2026",
+  "name": "risto-cel (ristoglogene autogetemcel; formerly BEAM-101) BEACON Phase 1/2 Oral…",
   "type": "Readout",
   "ta": "Hematology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-present-updated-clinical-data-beacon-phase-12",
-  "ua": "2026-11-26T23:43:23Z",
+  "st": "Reported",
+  "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-updated-data-beacon-phase-12-trial-0",
+  "ua": "2026-12-12T19:26:10Z",
   "_d": {
    "nct_id": null,
    "indication": "sickle cell disease",
@@ -26215,11 +26222,11 @@ export default [
    "guided_label": "Saturday, December 12, 2026, 5:00-5:15 p.m. CT",
    "guided_form": "company IR (GlobeNewswire release)",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Saturday, December 12, 2026, 5:00\u20135:15 p.m. CT",
+   "guidance_text": "Saturday, December 12, 2026, 5:00–5:15 p.m. CT",
    "source_url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-present-updated-clinical-data-beacon-phase-12",
    "source": "company guidance (company release)",
-   "readout_described": "Oral presentation (Abstract 335): Efficacy, Safety, and Patient-Reported Outcomes of Risto-cel in Adolescents and\u2026",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read the Beam IR page (release 2026-11-04, 'Beam Therapeutics to Present Updated Clinical Data from BEACON Phase 1/2 Trial of Risto-cel...'). Abstract 335, oral session 114. Title matches. The line reads verbatim 'Saturday, December 12, 2026, 5:00\u20135:15 p.m. CT'; the time zone is stated (CT =\u2026",
+   "readout_described": "Oral presentation (Abstract 335): Efficacy, Safety, and Patient-Reported Outcomes of Risto-cel in Adolescents and…",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read the Beam IR page (release 2026-11-04, 'Beam Therapeutics to Present Updated Clinical Data from BEACON Phase 1/2 Trial of Risto-cel...'). Abstract 335, oral session 114. Title matches. The line reads verbatim 'Saturday, December 12, 2026, 5:00–5:15 p.m. CT'; the time zone is stated (CT =…",
    "date_history": [
     {
      "date": "2026-12-15",
@@ -26228,10 +26235,17 @@ export default [
     {
      "date": "2026-12-12",
      "changed": "2026-11-26",
-     "why": "Re-sourced to the company's newest statement (company IR (GlobeNewswire release) 2026-11-04): \u201cSaturday, December 12, 2026, 5:00-5:15 p.m. CT\u201d. Was 2026-12-15 (month)."
+     "why": "Re-sourced to the company's newest statement (company IR (GlobeNewswire release) 2026-11-04): “Saturday, December 12, 2026, 5:00-5:15 p.m. CT”. Was 2026-12-15 (month)."
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Sickle cell disease"
+   "ta_basis": "Company release: indication stated as Sickle cell disease",
+   "review": "Beam Therapeutics Inc. reported this readout on 2026-12-12: “Beam Therapeutics Reports Updated Data from BEACON Phase 1/2 Trial of Risto-cel in Sickle Cell Disease in an Oral Presentation and Press Program at American Society of Hematology (ASH) Annual Meeting” (company press release (investors.beamtx.com)).",
+   "reported_source_url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-updated-data-beacon-phase-12-trial-0"
   }
  },
  {
@@ -33708,9 +33722,9 @@ export default [
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395401/35186/en/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-inhibitor-clinical-data-at-ash-2026.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://ir.kuraoncology.com/news-releases/news-release-details/kura-oncology-and-kyowa-kirin-advance-ziftomenib-potential",
+  "ua": "2026-12-12T19:26:10Z",
   "_d": {
    "nct_id": null,
    "indication": "relapsed/refractory NPM1 and FLT3 co-mutated AML",
@@ -33732,9 +33746,16 @@ export default [
     {
      "date": "2026-12-12",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as relapsed/refractory NPM1 and FLT3 co-mutated AML"
+   "ta_basis": "Company release: indication stated as relapsed/refractory NPM1 and FLT3 co-mutated AML",
+   "review": "Kura Oncology, Inc. reported this readout on 2026-12-12: “Kura Oncology and Kyowa Kirin Advance Ziftomenib as a Potential Cornerstone of Combination Therapy in AML at ASH 2026” (company press release (ir.kuraoncology.com)).",
+   "reported_source_url": "https://ir.kuraoncology.com/news-releases/news-release-details/kura-oncology-and-kyowa-kirin-advance-ziftomenib-potential"
   }
  },
  {
@@ -35983,13 +36004,13 @@ export default [
   "company": "Johnson & Johnson",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "ramantamig (trispecific antibody) + daratumumab + lenalidomide MajesTEC-5 Phase 2\u2026",
+  "name": "ramantamig (trispecific antibody) + daratumumab + lenalidomide MajesTEC-5 Phase 2…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
-  "ua": "2026-11-26T23:19:37Z",
+  "st": "Reported",
+  "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-100-overall-response-rate-with-investigational-trispecific-antibody-ramantamig-in-combination-with-daratumumab-and-lenalidomide-in-newly-diagnosed-multiple-myeloma",
+  "ua": "2026-12-12T19:26:10Z",
   "_d": {
    "nct_id": null,
    "indication": "transplant-eligible newly diagnosed multiple myeloma",
@@ -36001,18 +36022,25 @@ export default [
    "guided_label": "Dec. 12, 2026, 9:45 - 10:00 AM CST (ASH oral)",
    "guided_form": "presentation",
    "guided_filed": "2026-11-10",
-   "guidance_text": "Dec. 12, 2026 9:45 \u2013 10:00 AM",
+   "guidance_text": "Dec. 12, 2026 9:45 – 10:00 AM",
    "source_url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
    "source": "company guidance (company release)",
    "readout_described": "first clinical results, ASH 2026 oral presentation",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened J&J ASH 2026 abstract chart: the cell reads 'Dec. 12, 2026' / '9:45 \u2013 10:00 AM' (en dash, no comma after 2026, line break) and '(CST)' appears only in the column header 'Presentation time (CST)', so the row's quote is not verbatim. Title is the Phase 2 MajesTEC-5 trial ('First results of a\u2026",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened J&J ASH 2026 abstract chart: the cell reads 'Dec. 12, 2026' / '9:45 – 10:00 AM' (en dash, no comma after 2026, line break) and '(CST)' appears only in the column header 'Presentation time (CST)', so the row's quote is not verbatim. Title is the Phase 2 MajesTEC-5 trial ('First results of a…",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-11-26 from the company's own statement (presentation 2026-11-10)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as transplant-eligible newly diagnosed multiple myeloma"
+   "ta_basis": "Company release: indication stated as transplant-eligible newly diagnosed multiple myeloma",
+   "review": "Johnson & Johnson reported this readout on 2026-12-12: “Johnson & Johnson reports 100% overall response rate with investigational trispecific antibody ramantamig in combination with daratumumab and lenalidomide in newly diagnosed multiple myeloma” (company press release (jnj.com)).",
+   "reported_source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-100-overall-response-rate-with-investigational-trispecific-antibody-ramantamig-in-combination-with-daratumumab-and-lenalidomide-in-newly-diagnosed-multiple-myeloma"
   }
  },
  {
@@ -37139,13 +37167,13 @@ export default [
   "company": "Bristol-Myers Squibb Company",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "iberdomide (ZENBEXUS) + daratumumab + dexamethasone EXCALIBER-RRMM Phase 3 PFS and MRD\u2026",
+  "name": "iberdomide (ZENBEXUS) + daratumumab + dexamethasone EXCALIBER-RRMM Phase 3 PFS and MRD…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
-  "ua": "2026-11-26T23:19:37Z",
+  "st": "Reported",
+  "url": "https://www.businesswire.com/news/home/20261211802184/en/ZENBEXUS-iberdomide-in-Combination-with-Daratumumab-and-Dexamethasone-ZDd-More-than-Doubled-Progression-Free-Survival-in-Relapsed-and-Refractory-Multiple-Myeloma-in-Phase-3-EXCALIBER-RRMM-Trial",
+  "ua": "2026-12-12T19:26:10Z",
   "_d": {
    "nct_id": null,
    "indication": "relapsed/refractory multiple myeloma",
@@ -37161,14 +37189,21 @@ export default [
    "source_url": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
    "source": "company guidance (company release)",
    "readout_described": "Phase 3 PFS and MRD results, oral presentation (#114) at ASH 2026",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same BMS release: 'Oral #114', title begins 'Progression-free survival (PFS) and minimal residual disease (MRD) outcomes with iberdomide' (Phase 3 EXCALIBER-RRMM), 'Saturday, December 12', '10:45-11 AM', header 'Date/Time (CST)'. Fragments verbatim. Page does not say topline was previously\u2026",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same BMS release: 'Oral #114', title begins 'Progression-free survival (PFS) and minimal residual disease (MRD) outcomes with iberdomide' (Phase 3 EXCALIBER-RRMM), 'Saturday, December 12', '10:45-11 AM', header 'Date/Time (CST)'. Fragments verbatim. Page does not say topline was previously…",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-18)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as relapsed/refractory multiple myeloma"
+   "ta_basis": "Company release: indication stated as relapsed/refractory multiple myeloma",
+   "review": "Bristol-Myers Squibb Company reported this readout on 2026-12-12: “ZENBEXUS™ (iberdomide) in Combination with Daratumumab and Dexamethasone (ZDd) More than Doubled Progression-Free Survival in Relapsed and Refractory Multiple Myeloma in Phase 3 EXCALIBER-RRMM Trial” (company press release (Business Wire)).",
+   "reported_source_url": "https://www.businesswire.com/news/home/20261211802184/en/ZENBEXUS-iberdomide-in-Combination-with-Daratumumab-and-Dexamethasone-ZDd-More-than-Doubled-Progression-Free-Survival-in-Relapsed-and-Refractory-Multiple-Myeloma-in-Phase-3-EXCALIBER-RRMM-Trial"
   }
  },
  {
@@ -51552,21 +51587,21 @@ export default [
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
-  "ua": "2026-12-11T15:46:10Z",
+  "st": "Reported",
+  "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-tecvayli-teclistamab-cqyv-plus-talvey-talquetamab-tgvs-versus-standard-of-care",
+  "ua": "2026-12-12T19:26:10Z",
   "_d": {
    "nct_id": null,
-   "indication": "Relapsed/refractory multiple myeloma (1\u20134 prior lines)",
+   "indication": "Relapsed/refractory multiple myeloma (1–4 prior lines)",
    "market_cap_usd": null,
    "program": "teclistamab + talquetamab",
    "trial": "MonumenTAL-6 (Phase 3)",
    "guided_precision": "day",
    "guided_window": "2026-12-12",
-   "guided_label": "Dec. 12, 2026 | 5:15 \u2013 5:30 PM (CST)",
+   "guided_label": "Dec. 12, 2026 | 5:15 – 5:30 PM (CST)",
    "guided_form": "company abstract chart",
    "guided_filed": "2026-11-10",
-   "guidance_text": "Primary Analysis of the phase 3 randomized MonumenTAL-6 study of teclistamab (Tec) plus talquetamab (Tal) or Tal plus pomalidomide (Pom) vs investigator's choice of elotuzumab, Pom and dexamethasone (EPd) or Pom, bortezomib, and dexamethasone (PVd) in patients (pts) with relapsed/refractory multiple myeloma (RRMM) and 1\u20134 prior lines of therapy (LOT)",
+   "guidance_text": "Primary Analysis of the phase 3 randomized MonumenTAL-6 study of teclistamab (Tec) plus talquetamab (Tal) or Tal plus pomalidomide (Pom) vs investigator's choice of elotuzumab, Pom and dexamethasone (EPd) or Pom, bortezomib, and dexamethasone (PVd) in patients (pts) with relapsed/refractory multiple myeloma (RRMM) and 1–4 prior lines of therapy (LOT)",
    "source_url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
    "source": "company guidance (company release)",
    "readout_described": "Primary analysis (ASH 2026 oral #0426)",
@@ -51576,8 +51611,15 @@ export default [
     {
      "date": "2026-12-12",
      "note": "created 2026-12-11 from the company's own statement (company abstract chart 2026-11-10)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
-   ]
+   ],
+   "review": "Johnson & Johnson reported this readout on 2026-12-12: “Johnson & Johnson reports unprecedented 89% progression free survival and 91% overall survival benefit at one year with TECVAYLI (teclistamab-cqyv) plus TALVEY (talquetamab-tgvs) versus standard of care” (company press release (jnj.com)).",
+   "reported_source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-tecvayli-teclistamab-cqyv-plus-talvey-talquetamab-tgvs-versus-standard-of-care"
   }
  },
  {
@@ -51590,9 +51632,9 @@ export default [
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
-  "ua": "2026-12-11T15:46:10Z",
+  "st": "Reported",
+  "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-deep-durable-responses-with-darzalex-faspro-daratumumab-and-hyaluronidase-fihj-based-quadruplet-regimen-in-newly-diagnosed-multiple-myeloma-after-nearly-seven-years-of-follow-up",
+  "ua": "2026-12-12T19:26:10Z",
   "_d": {
    "nct_id": null,
    "indication": "Newly diagnosed transplant-eligible multiple myeloma",
@@ -51601,7 +51643,7 @@ export default [
    "trial": "PERSEUS (Phase 3)",
    "guided_precision": "day",
    "guided_window": "2026-12-12",
-   "guided_label": "Dec. 12, 2026 | 10:00 \u2013 10:15 AM (CST)",
+   "guided_label": "Dec. 12, 2026 | 10:00 – 10:15 AM (CST)",
    "guided_form": "company abstract chart",
    "guided_filed": "2026-11-10",
    "guidance_text": "Minimal residual disease (MRD) negativity and MRD-guided daratumumab maintenance discontinuation with daratumumab, bortezomib, lenalidomide, and dexamethasone versus bortezomib, lenalidomide, and dexamethasone in transplant-eligible newly diagnosed multiple myeloma (TE-NDMM): Longterm analysis of the phase 3 PERSEUS study",
@@ -51614,8 +51656,15 @@ export default [
     {
      "date": "2026-12-12",
      "note": "created 2026-12-11 from the company's own statement (company abstract chart 2026-11-10)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
-   ]
+   ],
+   "review": "Johnson & Johnson reported this readout on 2026-12-12: “Johnson & Johnson reports deep, durable responses with DARZALEX FASPRO (daratumumab and hyaluronidase-fihj)-based quadruplet regimen in newly diagnosed multiple myeloma after nearly seven years of follow up” (company press release (jnj.com)).",
+   "reported_source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-deep-durable-responses-with-darzalex-faspro-daratumumab-and-hyaluronidase-fihj-based-quadruplet-regimen-in-newly-diagnosed-multiple-myeloma-after-nearly-seven-years-of-follow-up"
   }
  },
  {
