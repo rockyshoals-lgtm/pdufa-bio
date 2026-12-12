@@ -18,16 +18,16 @@
 "ts": "2026-12-06T22:16:28-05:00"
 },
 "pdufa_site_src/adcomm/index.html": {
-"date": "2026-12-11",
-"hash": "1cde0bc73e03eebf",
+"date": "2026-12-12",
+"hash": "fc94d5149598fa50",
 "hv": 3,
-"ts": "2026-12-11T00:54:07-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/adcomm/votes/index.html": {
-"date": "2026-12-11",
-"hash": "cc1c7e36451fb145",
+"date": "2026-12-12",
+"hash": "67e697676e78dcea",
 "hv": 3,
-"ts": "2026-12-11T02:55:05-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/calendar/2025/index.html": {
 "date": "2026-11-26",
@@ -36,58 +36,58 @@
 "ts": "2026-11-26T18:10:23-05:00"
 },
 "pdufa_site_src/calendar/2026/august/index.html": {
-"date": "2026-12-11",
-"hash": "13fa14f723558997",
+"date": "2026-12-12",
+"hash": "68ed91c5dedf08f4",
 "hv": 3,
-"ts": "2026-12-11T00:54:07-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/2026/december/index.html": {
-"date": "2026-12-11",
-"hash": "94b1f1606fe5d737",
+"date": "2026-12-12",
+"hash": "5ae08bcce72b6404",
 "hv": 3,
-"ts": "2026-12-11T20:17:05-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/2026/july/index.html": {
-"date": "2026-12-11",
-"hash": "5382928e373cbf74",
+"date": "2026-12-12",
+"hash": "0e9a9be252cd2783",
 "hv": 3,
-"ts": "2026-12-11T00:54:07-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/2026/june/index.html": {
-"date": "2026-12-11",
-"hash": "a834e305fa2324c6",
+"date": "2026-12-12",
+"hash": "aff991423649cf31",
 "hv": 3,
-"ts": "2026-12-11T00:54:07-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/2026/november/index.html": {
-"date": "2026-12-11",
-"hash": "d453886567a2b57f",
+"date": "2026-12-12",
+"hash": "71b1acc63e34c1d6",
 "hv": 3,
-"ts": "2026-12-11T00:54:07-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/2026/october/index.html": {
-"date": "2026-12-11",
-"hash": "5e2bd601e66974e6",
+"date": "2026-12-12",
+"hash": "02ab6241778dc01c",
 "hv": 3,
-"ts": "2026-12-11T00:54:07-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/2026/september/index.html": {
-"date": "2026-12-11",
-"hash": "0ca224a4d1d54e36",
+"date": "2026-12-12",
+"hash": "30f3b7bb3c09ff04",
 "hv": 3,
-"ts": "2026-12-11T00:54:07-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/2027/april/index.html": {
-"date": "2026-12-11",
-"hash": "287c3c8a093f425a",
+"date": "2026-12-12",
+"hash": "fde3b4de38dad69f",
 "hv": 3,
-"ts": "2026-12-11T02:55:05-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/2027/february/index.html": {
-"date": "2026-12-11",
-"hash": "b16a43b28c148a35",
+"date": "2026-12-12",
+"hash": "a166a1fcad6e26a5",
 "hv": 3,
-"ts": "2026-12-11T04:29:57-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/2027/index.html": {
 "date": "2026-12-11",
@@ -96,50 +96,52 @@
 "ts": "2026-12-11T17:30:19-05:00"
 },
 "pdufa_site_src/calendar/2027/january/index.html": {
-"date": "2026-12-11",
-"hash": "fdc0ebdec545d316",
+"date": "2026-12-12",
+"hash": "06d02ce9b895eeed",
 "hv": 3,
-"ts": "2026-12-11T00:54:07-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/2027/july/index.html": {
-"date": "2026-12-11",
-"hash": "8bb64bc088e3db05",
-"hv": 3
+"date": "2026-12-12",
+"hash": "501e41db52c36fae",
+"hv": 3,
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/2027/june/index.html": {
-"date": "2026-12-11",
-"hash": "21b62530d8105d93",
+"date": "2026-12-12",
+"hash": "a0b11468971adcfb",
 "hv": 3,
-"ts": "2026-12-11T02:55:05-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/2027/march/index.html": {
-"date": "2026-12-11",
-"hash": "32df178c7bae060e",
+"date": "2026-12-12",
+"hash": "58932ec5d45aff11",
 "hv": 3,
-"ts": "2026-12-11T17:30:19-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/2027/may/index.html": {
-"date": "2026-12-11",
-"hash": "ef2d5b0d079a7321",
+"date": "2026-12-12",
+"hash": "b30016008c74def1",
 "hv": 3,
-"ts": "2026-12-11T02:55:05-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/2027/september/index.html": {
-"date": "2026-12-11",
-"hash": "535f3cfe3b6e6faa",
-"hv": 3
+"date": "2026-12-12",
+"hash": "dc9cf248a8ee67e7",
+"hv": 3,
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/calendar/index.html": {
-"date": "2026-12-11",
-"hash": "e93a678d3c97e24c",
+"date": "2026-12-12",
+"hash": "9cc37efb8dd75c79",
 "hv": 3,
-"ts": "2026-12-11T22:53:35-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/changes/index.html": {
-"date": "2026-12-11",
-"hash": "ea1b05c70155c9ac",
+"date": "2026-12-12",
+"hash": "9ad91c4c608cd802",
 "hv": 3,
-"ts": "2026-12-11T22:53:31-05:00"
+"ts": "2026-12-12T00:29:49-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -148,10 +150,10 @@
 "ts": "2026-11-18T20:07:33-05:00"
 },
 "pdufa_site_src/condition/cancer/index.html": {
-"date": "2026-12-11",
-"hash": "b53a51918cfb40dc",
+"date": "2026-12-12",
+"hash": "8b84002745d59cfd",
 "hv": 3,
-"ts": "2026-12-11T11:11:22-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/condition/cardiovascular/index.html": {
 "date": "2026-12-11",
@@ -178,10 +180,10 @@
 "ts": "2026-12-11T20:17:05-05:00"
 },
 "pdufa_site_src/condition/index.html": {
-"date": "2026-12-11",
-"hash": "4c8ee4bc67ce1f5b",
+"date": "2026-12-12",
+"hash": "6395eebac3363ecb",
 "hv": 3,
-"ts": "2026-12-11T20:17:05-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/condition/infectious-disease/index.html": {
 "date": "2026-12-11",
@@ -340,10 +342,10 @@
 "ts": "2026-12-06T22:16:34-05:00"
 },
 "pdufa_site_src/conference/ASH/index.html": {
-"date": "2026-12-09",
-"hash": "34c8846e8d788f24",
+"date": "2026-12-12",
+"hash": "d2f76829fa96b2ba",
 "hv": 3,
-"ts": "2026-12-09T02:50:31-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/conference/ASN/index.html": {
 "date": "2026-12-06",
@@ -532,10 +534,10 @@
 "ts": "2026-12-06T22:16:34-05:00"
 },
 "pdufa_site_src/conference/SABCS/index.html": {
-"date": "2026-12-09",
-"hash": "d5c317dcc6596b1f",
+"date": "2026-12-12",
+"hash": "cde694dc1cdc172b",
 "hv": 3,
-"ts": "2026-12-09T02:50:31-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/conference/SITC/index.html": {
 "date": "2026-12-06",
@@ -562,28 +564,28 @@
 "ts": "2026-12-06T22:16:34-05:00"
 },
 "pdufa_site_src/conference/WORLD/index.html": {
-"date": "2026-12-06",
-"hash": "f347aa539a87fc1e",
+"date": "2026-12-12",
+"hash": "aad740a1383764d2",
 "hv": 3,
-"ts": "2026-12-06T22:16:34-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/conferences/abstract-dates/index.html": {
-"date": "2026-12-11",
-"hash": "27b1ec3978e0549c",
+"date": "2026-12-12",
+"hash": "f39235d499f865a9",
 "hv": 3,
-"ts": "2026-12-11T00:54:06-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/conferences/index.html": {
-"date": "2026-12-11",
-"hash": "5cc6a1cd6d9ef202",
+"date": "2026-12-12",
+"hash": "8c39b7903e239afc",
 "hv": 3,
-"ts": "2026-12-11T02:55:04-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/corrections/index.html": {
-"date": "2026-12-11",
-"hash": "52536bd99553598e",
+"date": "2026-12-12",
+"hash": "599fa9c9885f88fc",
 "hv": 3,
-"ts": "2026-12-11T11:11:22-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/coverage/index.html": {
 "date": "2026-12-06",
@@ -2573,16 +2575,16 @@
 "ts": "2026-12-06T20:36:05-05:00"
 },
 "pdufa_site_src/crl/facts/index.html": {
-"date": "2026-12-11",
-"hash": "2f48bdbd6107349b",
+"date": "2026-12-12",
+"hash": "6bd3402b5f0a6f00",
 "hv": 3,
-"ts": "2026-12-11T17:30:20-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/crl/index.html": {
-"date": "2026-12-11",
-"hash": "e96801c65e395e64",
+"date": "2026-12-12",
+"hash": "97b20b15de69fa3d",
 "hv": 3,
-"ts": "2026-12-11T20:17:06-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/crl/letter/bl-125706-2023-08-01/index.html": {
 "date": "2026-12-06",
@@ -3167,16 +3169,16 @@
 "ts": "2026-12-06T20:36:04-05:00"
 },
 "pdufa_site_src/crl/letter/bla-761377-2024-06-27/index.html": {
-"date": "2026-12-11",
-"hash": "f3fa920a2de1f7ff",
+"date": "2026-12-12",
+"hash": "117dd99290f29865",
 "hv": 3,
-"ts": "2026-12-11T00:54:08-05:00"
+"ts": "2026-12-12T00:29:55-05:00"
 },
 "pdufa_site_src/crl/letter/bla-761377-2025-03-26/index.html": {
-"date": "2026-12-11",
-"hash": "031538916c349323",
+"date": "2026-12-12",
+"hash": "1bbc894d7daaf84e",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:55-05:00"
 },
 "pdufa_site_src/crl/letter/bla-761385-2025-07-30/index.html": {
 "date": "2026-12-06",
@@ -3227,16 +3229,16 @@
 "ts": "2026-12-06T20:36:04-05:00"
 },
 "pdufa_site_src/crl/letter/bla-761433-2024-12-13/index.html": {
-"date": "2026-12-11",
-"hash": "b208351b66982857",
+"date": "2026-12-12",
+"hash": "8bb48120eef3bcf1",
 "hv": 3,
-"ts": "2026-12-11T00:54:08-05:00"
+"ts": "2026-12-12T00:29:55-05:00"
 },
 "pdufa_site_src/crl/letter/bla-761435-2025-11-24/index.html": {
-"date": "2026-12-11",
-"hash": "b543fc0583881fa3",
+"date": "2026-12-12",
+"hash": "292571d4d32be219",
 "hv": 3,
-"ts": "2026-12-11T00:54:08-05:00"
+"ts": "2026-12-12T00:29:55-05:00"
 },
 "pdufa_site_src/crl/letter/bla-761438-2026-06-26/index.html": {
 "date": "2026-12-06",
@@ -3269,16 +3271,16 @@
 "ts": "2026-12-06T20:36:04-05:00"
 },
 "pdufa_site_src/crl/letter/bla-761461-2025-11-26/index.html": {
-"date": "2026-12-11",
-"hash": "ca9a4fe4ebb855d0",
+"date": "2026-12-12",
+"hash": "046f060a30bb94a4",
 "hv": 3,
-"ts": "2026-12-11T17:30:21-05:00"
+"ts": "2026-12-12T00:29:55-05:00"
 },
 "pdufa_site_src/crl/letter/bla-761462-2025-10-31/index.html": {
-"date": "2026-12-11",
-"hash": "bc402cd313b01ca8",
+"date": "2026-12-12",
+"hash": "3ccd1c7e2cdea2e6",
 "hv": 3,
-"ts": "2026-12-11T17:30:21-05:00"
+"ts": "2026-12-12T00:29:55-05:00"
 },
 "pdufa_site_src/crl/letter/bla-761463-2025-09-22/index.html": {
 "date": "2026-12-06",
@@ -3287,10 +3289,10 @@
 "ts": "2026-12-06T20:36:03-05:00"
 },
 "pdufa_site_src/crl/letter/bla-761471-2025-12-30/index.html": {
-"date": "2026-12-11",
-"hash": "d05638e89c08fe3b",
+"date": "2026-12-12",
+"hash": "24c2ad95d9d99717",
 "hv": 3,
-"ts": "2026-12-11T17:30:21-05:00"
+"ts": "2026-12-12T00:29:55-05:00"
 },
 "pdufa_site_src/crl/letter/bla-761494-2026-08-18/index.html": {
 "date": "2026-12-06",
@@ -4355,16 +4357,16 @@
 "ts": "2026-12-06T20:36:03-05:00"
 },
 "pdufa_site_src/crl/letter/nda-212887-2019-12-19/index.html": {
-"date": "2026-12-11",
-"hash": "167fb36a0103ab24",
+"date": "2026-12-12",
+"hash": "e75df71ff064a904",
 "hv": 3,
-"ts": "2026-12-11T00:54:08-05:00"
+"ts": "2026-12-12T00:29:55-05:00"
 },
 "pdufa_site_src/crl/letter/nda-212888-2019-12-19/index.html": {
-"date": "2026-12-11",
-"hash": "6e86c6e126361d6d",
+"date": "2026-12-12",
+"hash": "b0b2cf50b3f2dc8f",
 "hv": 3,
-"ts": "2026-12-11T00:54:08-05:00"
+"ts": "2026-12-12T00:29:55-05:00"
 },
 "pdufa_site_src/crl/letter/nda-212905-2020-07-13/index.html": {
 "date": "2026-12-06",
@@ -4751,10 +4753,10 @@
 "ts": "2026-12-06T20:36:03-05:00"
 },
 "pdufa_site_src/crl/letter/nda-215783-2025-12-17/index.html": {
-"date": "2026-12-11",
-"hash": "5ca5dd2ef48ff568",
+"date": "2026-12-12",
+"hash": "3b18f5e1f8d05adf",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:55-05:00"
 },
 "pdufa_site_src/crl/letter/nda-215818-2025-04-25/index.html": {
 "date": "2026-12-06",
@@ -5513,10 +5515,10 @@
 "ts": "2026-12-11T20:17:03-05:00"
 },
 "pdufa_site_src/decisions/index.html": {
-"date": "2026-12-11",
-"hash": "ee6a93c47bce350a",
+"date": "2026-12-12",
+"hash": "a8074a8896756ba0",
 "hv": 3,
-"ts": "2026-12-11T22:53:33-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/developers/index.html": {
 "date": "2026-12-08",
@@ -5525,112 +5527,112 @@
 "ts": "2026-12-08T14:38:37-05:00"
 },
 "pdufa_site_src/devices/decisions/2010/index.html": {
-"date": "2026-12-11",
-"hash": "58c8e4cfd56c5c3b",
+"date": "2026-12-12",
+"hash": "009df3ae8a8b01ba",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2011/index.html": {
-"date": "2026-12-11",
-"hash": "d41f8dce2141e95e",
+"date": "2026-12-12",
+"hash": "2c67fb62911528e6",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2012/index.html": {
-"date": "2026-12-11",
-"hash": "fded5ee17b3f4545",
+"date": "2026-12-12",
+"hash": "987ce50131652012",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2013/index.html": {
-"date": "2026-12-11",
-"hash": "19c787aca9683d4b",
+"date": "2026-12-12",
+"hash": "f57b46ac4a5785a2",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2014/index.html": {
-"date": "2026-12-11",
-"hash": "70d727e9c96db4ad",
+"date": "2026-12-12",
+"hash": "a83e0c5fa86644ae",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2015/index.html": {
-"date": "2026-12-11",
-"hash": "808e436027c4091c",
+"date": "2026-12-12",
+"hash": "6a7aa8a4879e09eb",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2016/index.html": {
-"date": "2026-12-11",
-"hash": "d26c4afa85d062be",
+"date": "2026-12-12",
+"hash": "e0c702c2927280d4",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2017/index.html": {
-"date": "2026-12-11",
-"hash": "7bb5ce95a6aad355",
+"date": "2026-12-12",
+"hash": "aa456469c10caa4f",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2018/index.html": {
-"date": "2026-12-11",
-"hash": "3c2405da95314cd8",
+"date": "2026-12-12",
+"hash": "edb6c8e7264bdbfa",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2019/index.html": {
-"date": "2026-12-11",
-"hash": "fc6be94da114582b",
+"date": "2026-12-12",
+"hash": "91b13fe34a560497",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2020/index.html": {
-"date": "2026-12-11",
-"hash": "4cd833b74643be7e",
+"date": "2026-12-12",
+"hash": "005d3c7d2e672073",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2021/index.html": {
-"date": "2026-12-11",
-"hash": "30a2522de1bf00df",
+"date": "2026-12-12",
+"hash": "dd4fd4691cf2427a",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2022/index.html": {
-"date": "2026-12-11",
-"hash": "9880b29b0ad31c79",
+"date": "2026-12-12",
+"hash": "6876d7e64eb73b35",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2023/index.html": {
-"date": "2026-12-11",
-"hash": "ea941232a63c5cac",
+"date": "2026-12-12",
+"hash": "2dabaa77ac0d3f3b",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2024/index.html": {
-"date": "2026-12-11",
-"hash": "868fb7f2c7c67434",
+"date": "2026-12-12",
+"hash": "4dd47a7bdf67918f",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2025/index.html": {
-"date": "2026-12-11",
-"hash": "b51ca115838c0c0c",
+"date": "2026-12-12",
+"hash": "5ad2336b7499e2db",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/2026/index.html": {
-"date": "2026-12-11",
-"hash": "086f880c64dde87e",
+"date": "2026-12-12",
+"hash": "db39e053b1ede17a",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/decisions/index.html": {
-"date": "2026-12-11",
-"hash": "ed1ae42377f748a9",
+"date": "2026-12-12",
+"hash": "a7f21992ef284d90",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/devices/index.html": {
 "date": "2026-11-05",
@@ -5733,10 +5735,10 @@
 "ts": "2026-12-09T03:20:07-05:00"
 },
 "pdufa_site_src/drug/abemaciclib/index.html": {
-"date": "2026-12-11",
-"hash": "fe6ef248f4f90416",
+"date": "2026-12-12",
+"hash": "49347ab6076b1eaa",
 "hv": 3,
-"ts": "2026-12-11T19:03:29-05:00"
+"ts": "2026-12-12T00:29:51-05:00"
 },
 "pdufa_site_src/drug/abp-938/index.html": {
 "date": "2026-12-09",
@@ -6960,10 +6962,10 @@
 "hv": 3
 },
 "pdufa_site_src/drug/bria-imt/index.html": {
-"date": "2026-12-11",
-"hash": "a441155c8f9612fd",
+"date": "2026-12-12",
+"hash": "c777ccf73f549e9e",
 "hv": 3,
-"ts": "2026-12-11T14:49:48-05:00"
+"ts": "2026-12-12T00:29:51-05:00"
 },
 "pdufa_site_src/drug/brinsupri/index.html": {
 "date": "2026-11-18",
@@ -8787,10 +8789,10 @@
 "ts": "2026-12-09T03:20:08-05:00"
 },
 "pdufa_site_src/drug/imlunestrant/index.html": {
-"date": "2026-12-11",
-"hash": "4b8e3d2bdd98b98c",
+"date": "2026-12-12",
+"hash": "0937c8ffba1bd730",
 "hv": 3,
-"ts": "2026-12-11T19:03:29-05:00"
+"ts": "2026-12-12T00:29:51-05:00"
 },
 "pdufa_site_src/drug/imsidolimab/index.html": {
 "date": "2026-12-11",
@@ -8859,10 +8861,10 @@
 "ts": "2026-12-11T12:57:56-05:00"
 },
 "pdufa_site_src/drug/index.html": {
-"date": "2026-12-11",
-"hash": "7a3773b3aa39c5c3",
+"date": "2026-12-12",
+"hash": "3d1ca170341d203d",
 "hv": 3,
-"ts": "2026-12-11T22:17:13-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/drug/inlexzo/index.html": {
 "date": "2026-12-09",
@@ -12048,10 +12050,10 @@
 "ts": "2026-11-18T19:21:57-05:00"
 },
 "pdufa_site_src/drug/tersolisib/index.html": {
-"date": "2026-12-11",
-"hash": "d6b793fecefe41c2",
+"date": "2026-12-12",
+"hash": "c0276594ef3c95bb",
 "hv": 3,
-"ts": "2026-12-11T19:03:30-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/drug/tezepelumab/index.html": {
 "date": "2026-11-27",
@@ -12574,10 +12576,10 @@
 "ts": "2026-12-09T11:36:53-05:00"
 },
 "pdufa_site_src/drug/vepdegestrant/index.html": {
-"date": "2026-12-11",
-"hash": "f3c0a6435d70f68f",
+"date": "2026-12-12",
+"hash": "07432f3c16d28077",
 "hv": 3,
-"ts": "2026-12-11T14:49:49-05:00"
+"ts": "2026-12-12T00:29:51-05:00"
 },
 "pdufa_site_src/drug/veppanu/index.html": {
 "date": "2026-11-18",
@@ -15773,10 +15775,10 @@
 "ts": "2026-12-10T04:31:31-05:00"
 },
 "pdufa_site_src/earnings/index.html": {
-"date": "2026-12-11",
-"hash": "5615556b347089cb",
+"date": "2026-12-12",
+"hash": "a070c0d428aeb16f",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-application/index.html": {
 "date": "2026-11-18",
@@ -15785,106 +15787,106 @@
 "ts": "2026-11-18T18:31:39-05:00"
 },
 "pdufa_site_src/fda-application/nda-215390/index.html": {
-"date": "2026-12-11",
-"hash": "cb0839a2b929fa59",
+"date": "2026-12-12",
+"hash": "26edd0da8caf3b70",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-215960/index.html": {
-"date": "2026-12-11",
-"hash": "929de9590c8c0473",
+"date": "2026-12-12",
+"hash": "cd98c3ef0569eb90",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-216964/index.html": {
-"date": "2026-12-11",
-"hash": "091135b9b49e4c19",
+"date": "2026-12-12",
+"hash": "d836d39b45a8a5c2",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-218592/index.html": {
-"date": "2026-12-11",
-"hash": "1e5606f0455cb86d",
+"date": "2026-12-12",
+"hash": "9a03951ea382317e",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-218614/index.html": {
-"date": "2026-12-11",
-"hash": "7d049d655f8cec73",
+"date": "2026-12-12",
+"hash": "4fe3c800d6ca2826",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-219083/index.html": {
-"date": "2026-12-11",
-"hash": "180d0444e6c54577",
+"date": "2026-12-12",
+"hash": "0d9f556b274e52f0",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-219908/index.html": {
-"date": "2026-12-11",
-"hash": "c1688cab3266a51e",
+"date": "2026-12-12",
+"hash": "93257568d0a7e6ef",
 "hv": 3,
-"ts": "2026-12-11T04:29:54-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-220106/index.html": {
-"date": "2026-12-11",
-"hash": "621f3574766baad1",
+"date": "2026-12-12",
+"hash": "477ca591c0277ce4",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-220185/index.html": {
-"date": "2026-12-11",
-"hash": "7cf85d9d92ed8de5",
+"date": "2026-12-12",
+"hash": "9803b4216e404440",
 "hv": 3,
-"ts": "2026-12-11T04:29:54-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-220210/index.html": {
-"date": "2026-12-11",
-"hash": "9760d1f333c902f3",
+"date": "2026-12-12",
+"hash": "db673e1b49514da1",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-220415/index.html": {
-"date": "2026-12-11",
-"hash": "5b6418e17a8e217e",
+"date": "2026-12-12",
+"hash": "ccf2bbb4860ad57e",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-220605/index.html": {
-"date": "2026-12-11",
-"hash": "9c3a0f9075f5b826",
+"date": "2026-12-12",
+"hash": "9618e39fe0da87f4",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-220641/index.html": {
-"date": "2026-12-11",
-"hash": "0b5739b6a680fff7",
+"date": "2026-12-12",
+"hash": "8a5c81c66c243f27",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-220848/index.html": {
-"date": "2026-12-11",
-"hash": "8146217a5526260c",
+"date": "2026-12-12",
+"hash": "8ad5e09eee6b344c",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-221198/index.html": {
-"date": "2026-12-11",
-"hash": "3fa8b8e88a7e1215",
+"date": "2026-12-12",
+"hash": "a86c16363d643c61",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-application/nda-221276/index.html": {
-"date": "2026-12-11",
-"hash": "71ae15eb58331a7b",
+"date": "2026-12-12",
+"hash": "98db62cc18c99a3e",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/fda-approval-decisions-this-week/index.html": {
-"date": "2026-12-11",
-"hash": "ecd0df16702c8956",
+"date": "2026-12-12",
+"hash": "4902296feefbaa3a",
 "hv": 3,
-"ts": "2026-12-11T20:17:05-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/fda-approval-letters/index.html": {
 "date": "2026-12-11",
@@ -15983,10 +15985,10 @@
 "ts": "2026-12-06T22:16:27-05:00"
 },
 "pdufa_site_src/fda-approvals/2026/december/index.html": {
-"date": "2026-12-11",
-"hash": "127f32c26c6990c6",
+"date": "2026-12-12",
+"hash": "c65e72d553117c53",
 "hv": 3,
-"ts": "2026-12-11T17:30:20-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/fda-approvals/2026/february/index.html": {
 "date": "2026-12-06",
@@ -16025,10 +16027,10 @@
 "ts": "2026-11-27T18:52:07-05:00"
 },
 "pdufa_site_src/fda-approvals/2026/november/index.html": {
-"date": "2026-12-11",
-"hash": "8d9cd61179e2af0d",
+"date": "2026-12-12",
+"hash": "ebf618c8e68e6c53",
 "hv": 3,
-"ts": "2026-12-11T08:57:31-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/fda-approvals/2026/october/index.html": {
 "date": "2026-12-06",
@@ -16043,16 +16045,16 @@
 "ts": "2026-12-06T22:16:27-05:00"
 },
 "pdufa_site_src/fda-approvals/companies/index.html": {
-"date": "2026-12-11",
-"hash": "f438307f74939bf8",
+"date": "2026-12-12",
+"hash": "d7f61b68f3226361",
 "hv": 3,
-"ts": "2026-12-11T17:30:20-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/fda-approvals/drugs/index.html": {
-"date": "2026-12-11",
-"hash": "48ef0f5f6b0b6fa6",
+"date": "2026-12-12",
+"hash": "082b713a787c448c",
 "hv": 3,
-"ts": "2026-12-11T17:30:20-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/fda-approvals/index.html": {
 "date": "2026-12-11",
@@ -16061,52 +16063,52 @@
 "ts": "2026-12-11T17:30:20-05:00"
 },
 "pdufa_site_src/fda-approvals/types/index.html": {
-"date": "2026-12-11",
-"hash": "a30caf6e90efff60",
+"date": "2026-12-12",
+"hash": "bf1b7fc9e6ad7ec9",
 "hv": 3,
-"ts": "2026-12-11T17:30:20-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/fda-decision/ABBV-2025-02-07/index.html": {
-"date": "2026-12-11",
-"hash": "09a12d72f03c872d",
+"date": "2026-12-12",
+"hash": "58c0254bbdad8e7d",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ABBV-2025-04-29/index.html": {
-"date": "2026-12-11",
-"hash": "55da06c8512cae17",
+"date": "2026-12-12",
+"hash": "e4bcacb44b1070bf",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/ABBV-2025-05-14/index.html": {
-"date": "2026-12-11",
-"hash": "62173e947c852673",
+"date": "2026-12-12",
+"hash": "d682b13a3166c319",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ABBV-2025-06-11/index.html": {
-"date": "2026-12-11",
-"hash": "164a7b4099eae146",
+"date": "2026-12-12",
+"hash": "f57113c2174f8c56",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ABBV-2025-10-13/index.html": {
-"date": "2026-12-11",
-"hash": "d5006542fae46212",
+"date": "2026-12-12",
+"hash": "f1deb06a82217cfc",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ABBV-2025-11-18/index.html": {
-"date": "2026-12-11",
-"hash": "81e5224eeca21dab",
+"date": "2026-12-12",
+"hash": "8423e0ce02638e00",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/ABBV-2026-02-20/index.html": {
-"date": "2026-12-11",
-"hash": "85a0a0a80ce35861",
+"date": "2026-12-12",
+"hash": "e0a1e7b116ed3a0d",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ABBV-2026-04-23/index.html": {
 "date": "2026-12-06",
@@ -16133,10 +16135,10 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/ABBV-2026-09-28/index.html": {
-"date": "2026-12-11",
-"hash": "411d82324a49d77c",
+"date": "2026-12-12",
+"hash": "5dc0f189ed85b082",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ABBV-2026-11-23/index.html": {
 "date": "2026-12-08",
@@ -16151,10 +16153,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/ACAD-2025-12-12/index.html": {
-"date": "2026-12-11",
-"hash": "3ab0e7fe863c9d7d",
+"date": "2026-12-12",
+"hash": "9f68ae7a8854676b",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/ACHV-2026-06-22/index.html": {
 "date": "2026-12-06",
@@ -16169,16 +16171,16 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/AGIO-2025-12-23/index.html": {
-"date": "2026-12-11",
-"hash": "af781b118c383b77",
+"date": "2026-12-12",
+"hash": "0b3d55c71a4a2ae5",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ALC-2025-05-28/index.html": {
-"date": "2026-12-11",
-"hash": "04511e285707f8cf",
+"date": "2026-12-12",
+"hash": "028904feac8d337a",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/ALDX-2025-04-03/index.html": {
 "date": "2026-12-06",
@@ -16193,28 +16195,28 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/ALNY-2025-03-20/index.html": {
-"date": "2026-12-11",
-"hash": "a369e84c2ea67c05",
+"date": "2026-12-12",
+"hash": "2bc2f3baaf4fbcee",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ALNY-2025-03-28/index.html": {
-"date": "2026-12-11",
-"hash": "aa893b7f8cf10b27",
+"date": "2026-12-12",
+"hash": "b0530ecee0cac0a8",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ALPMY-2025-02-13/index.html": {
-"date": "2026-12-11",
-"hash": "ed53c73e7939c8f6",
+"date": "2026-12-12",
+"hash": "19071a6eb5e3f533",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ALPMY-2025-11-21/index.html": {
-"date": "2026-12-11",
-"hash": "02f73b083d13b1d4",
+"date": "2026-12-12",
+"hash": "d9309642a41e7d04",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ALVO-2025-05-05/index.html": {
 "date": "2026-12-06",
@@ -16235,34 +16237,34 @@
 "ts": "2026-12-11T17:30:19-05:00"
 },
 "pdufa_site_src/fda-decision/AMGN-2025-01-17/index.html": {
-"date": "2026-12-11",
-"hash": "e6ac34548ff556da",
+"date": "2026-12-12",
+"hash": "d95e64f63b013b53",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AMGN-2025-04-03/index.html": {
-"date": "2026-12-11",
-"hash": "2a477212607fefb1",
+"date": "2026-12-12",
+"hash": "f10fb71568bc3192",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AMGN-2025-10-17/index.html": {
-"date": "2026-12-11",
-"hash": "0af2490c826a4597",
+"date": "2026-12-12",
+"hash": "37e9a28e112fd429",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AMGN-2025-11-19/index.html": {
-"date": "2026-12-11",
-"hash": "0632a2d19bdaed74",
+"date": "2026-12-12",
+"hash": "4168530e1613c6f6",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AMGN-2025-12-11/index.html": {
-"date": "2026-12-11",
-"hash": "429b2527f6d008e2",
+"date": "2026-12-12",
+"hash": "30c484db64bafdd4",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AMGN-2026-10-09/index.html": {
 "date": "2026-12-06",
@@ -16307,10 +16309,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/AMRX-2025-05-15/index.html": {
-"date": "2026-12-11",
-"hash": "9aa28e6a4d1aa660",
+"date": "2026-12-12",
+"hash": "b51bcd8ce5e59009",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AMRX-2025-06-12/index.html": {
 "date": "2026-12-06",
@@ -16349,10 +16351,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/AMRX-2025-12-22/index.html": {
-"date": "2026-12-11",
-"hash": "aa168b0b2d0a25cc",
+"date": "2026-12-12",
+"hash": "ccd705d7cd805fce",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AMRX-2026-06-04/index.html": {
 "date": "2026-12-06",
@@ -16379,16 +16381,16 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/APLS-2025-07-28/index.html": {
-"date": "2026-12-11",
-"hash": "9fc376ef18066948",
+"date": "2026-12-12",
+"hash": "d2fca57cf9ed5874",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ARGX-2025-04-10/index.html": {
-"date": "2026-12-11",
-"hash": "ec9ce966e982b4fe",
+"date": "2026-12-12",
+"hash": "d1a86ca05acdf7bb",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ARGX-2026-05-08/index.html": {
 "date": "2026-12-06",
@@ -16397,22 +16399,22 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/ARQT-2025-05-22/index.html": {
-"date": "2026-12-11",
-"hash": "3d5f6458cd76b0c3",
+"date": "2026-12-12",
+"hash": "dc8479fd492700e3",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ARQT-2025-10-06/index.html": {
-"date": "2026-12-11",
-"hash": "ee2fde904d846b8e",
+"date": "2026-12-12",
+"hash": "2ad5ff7d3d429ebb",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ARQT-2026-06-29/index.html": {
-"date": "2026-12-11",
-"hash": "fbaa2bbdf4d64fc2",
+"date": "2026-12-12",
+"hash": "07b5e9af7289d0cc",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ARVN-2026-05-01/index.html": {
 "date": "2026-12-06",
@@ -16421,16 +16423,16 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/ARWR-2025-11-18/index.html": {
-"date": "2026-12-11",
-"hash": "cc93a0f80de16fa7",
+"date": "2026-12-12",
+"hash": "c75de66e6d6f8990",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/ASND-2025-07-28/index.html": {
-"date": "2026-12-11",
-"hash": "6a27b07e9db06512",
+"date": "2026-12-12",
+"hash": "12368922dad9e8e9",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/ASND-2026-02-27/index.html": {
 "date": "2026-12-06",
@@ -16439,10 +16441,10 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/ASND-2026-02-28/index.html": {
-"date": "2026-12-11",
-"hash": "3924eae315a6dec3",
+"date": "2026-12-12",
+"hash": "88f2128a0c768a7b",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ATRA-2025-01-16/index.html": {
 "date": "2026-12-06",
@@ -16457,10 +16459,10 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/AXSM-2025-01-30/index.html": {
-"date": "2026-12-11",
-"hash": "906c5a5ec1a4a231",
+"date": "2026-12-12",
+"hash": "83e6cfc2a609bab9",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AXSM-2026-04-30/index.html": {
 "date": "2026-12-06",
@@ -16469,52 +16471,52 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2025-01-17/index.html": {
-"date": "2026-12-11",
-"hash": "19dee5c3b0f07a1d",
+"date": "2026-12-12",
+"hash": "1d90019a3ac75153",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2025-01-27/index.html": {
-"date": "2026-12-11",
-"hash": "5379ad97f9d7ab77",
+"date": "2026-12-12",
+"hash": "b21566d7645a216a",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2025-03-31/index.html": {
-"date": "2026-12-11",
-"hash": "7beec79a6d69986b",
+"date": "2026-12-12",
+"hash": "f7f1c03f32c1a5d2",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2025-06-23/index.html": {
-"date": "2026-12-11",
-"hash": "0f0892b59b0613c4",
+"date": "2026-12-12",
+"hash": "63e82f6883bc5c55",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2025-10-17/index.html": {
-"date": "2026-12-11",
-"hash": "f9b37f8ec19eaf7d",
+"date": "2026-12-12",
+"hash": "6b6354252fe0575f",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2025-11-20/index.html": {
-"date": "2026-12-11",
-"hash": "3148adf1e5832117",
+"date": "2026-12-12",
+"hash": "334103e0aeaa6912",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2025-11-25/index.html": {
-"date": "2026-12-11",
-"hash": "83fc4f1b1d5a4ca1",
+"date": "2026-12-12",
+"hash": "484fae22013b39a7",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2025-12-15/index.html": {
-"date": "2026-12-11",
-"hash": "4cc21c67c35bd1a5",
+"date": "2026-12-12",
+"hash": "3bb9da6f509e1651",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2026-02-03/index.html": {
 "date": "2026-12-06",
@@ -16523,10 +16525,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2026-02-20/index.html": {
-"date": "2026-12-11",
-"hash": "2cb7178613977b65",
+"date": "2026-12-12",
+"hash": "b8ca9e90d26c4cf7",
 "hv": 3,
-"ts": "2026-12-11T00:54:11-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2026-04-27/index.html": {
 "date": "2026-12-06",
@@ -16565,10 +16567,10 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2026-06-12/index.html": {
-"date": "2026-12-11",
-"hash": "4ca69c7e12ea4fa0",
+"date": "2026-12-12",
+"hash": "bc59dd61bb5824ee",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2026-09-04/index.html": {
 "date": "2026-12-08",
@@ -16577,10 +16579,10 @@
 "ts": "2026-12-08T02:10:05-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2026-10-21/index.html": {
-"date": "2026-12-11",
-"hash": "89b8ee74a1606e32",
+"date": "2026-12-12",
+"hash": "d2131fa30989e82c",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2026-11-13/index.html": {
 "date": "2026-12-06",
@@ -16595,16 +16597,16 @@
 "ts": "2026-12-08T02:10:05-05:00"
 },
 "pdufa_site_src/fda-decision/BAYRY-2025-10-24/index.html": {
-"date": "2026-12-11",
-"hash": "4aec28a3352fea91",
+"date": "2026-12-12",
+"hash": "99f51276e5902815",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/BAYRY-2025-11-20/index.html": {
-"date": "2026-12-11",
-"hash": "f4797de1b4391e34",
+"date": "2026-12-12",
+"hash": "f209785224e0cbc8",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/BAYRY-2026-06-15/index.html": {
 "date": "2026-12-06",
@@ -16613,40 +16615,40 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/BAYRY-2026-09-09/index.html": {
-"date": "2026-12-11",
-"hash": "c14a3afb5486a083",
+"date": "2026-12-12",
+"hash": "aa936d9ac30b1a33",
 "hv": 3,
-"ts": "2026-12-11T00:54:11-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/BAYRY-2026-09-16/index.html": {
-"date": "2026-12-11",
-"hash": "50b71d5204d5aa12",
+"date": "2026-12-12",
+"hash": "df79290b9757df8b",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/BAYRY-2026-11-09/index.html": {
-"date": "2026-12-11",
-"hash": "7a3eb90044569691",
+"date": "2026-12-12",
+"hash": "996c4935a2d3b40c",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/BBIO-2026-11-23/index.html": {
-"date": "2026-12-11",
-"hash": "b7851145e37cd4d1",
+"date": "2026-12-12",
+"hash": "8d167e60fdf7547a",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/BCRX-2025-12-12/index.html": {
-"date": "2026-12-11",
-"hash": "9155dd7d20fb885b",
+"date": "2026-12-12",
+"hash": "431ba73a865140ac",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/BFRI-2026-09-09/index.html": {
-"date": "2026-12-11",
-"hash": "67f8b3d1d7cc0a28",
+"date": "2026-12-12",
+"hash": "c800af4c7a80caf7",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/BHVN-2025-11-04/index.html": {
 "date": "2026-12-06",
@@ -16655,16 +16657,16 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/BIIB-2025-01-26/index.html": {
-"date": "2026-12-11",
-"hash": "f26488991d49daa2",
+"date": "2026-12-12",
+"hash": "b7240f613220402d",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/BIIB-2025-08-29/index.html": {
-"date": "2026-12-11",
-"hash": "681746946f039597",
+"date": "2026-12-12",
+"hash": "67a38c664a109727",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/BIIB-2025-09-23/index.html": {
 "date": "2026-12-06",
@@ -16691,16 +16693,16 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/BMY-2025-04-08/index.html": {
-"date": "2026-12-11",
-"hash": "3b625e471d55ed34",
+"date": "2026-12-12",
+"hash": "8f0a1540eff879a9",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/BMY-2025-04-11/index.html": {
-"date": "2026-12-11",
-"hash": "9c7fe3d04645d7ce",
+"date": "2026-12-12",
+"hash": "8967d29a9ee8b4ad",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/BMY-2025-12-04/index.html": {
 "date": "2026-12-06",
@@ -16726,10 +16728,10 @@
 "ts": "2026-10-14T19:39:45-04:00"
 },
 "pdufa_site_src/fda-decision/BMY-2026-08-13/index.html": {
-"date": "2026-12-11",
-"hash": "b0b51ea6a2506792",
+"date": "2026-12-12",
+"hash": "3244e126e0016fa8",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/BMY-2026-09-30/index.html": {
 "date": "2026-12-06",
@@ -16756,10 +16758,10 @@
 "ts": "2026-12-08T02:10:05-05:00"
 },
 "pdufa_site_src/fda-decision/CELC-2026-07-14/index.html": {
-"date": "2026-12-11",
-"hash": "3eee9577f9162209",
+"date": "2026-12-12",
+"hash": "e7daa9c2a9f4292e",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/CING-2026-06-02/index.html": {
 "date": "2026-12-06",
@@ -16768,22 +16770,22 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/COGT-2026-11-24/index.html": {
-"date": "2026-12-11",
-"hash": "72778f7cb05dc182",
+"date": "2026-12-12",
+"hash": "88a8106b3de39d5f",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/CORT-2026-03-25/index.html": {
-"date": "2026-12-11",
-"hash": "e113a757d91d7e60",
+"date": "2026-12-12",
+"hash": "ce11617fd3b4b118",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/CRNX-2025-09-25/index.html": {
-"date": "2026-12-11",
-"hash": "5e0671f9e57b393e",
+"date": "2026-12-12",
+"hash": "9f79b4849b2ce5ef",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/CRSP-2026-07-01/index.html": {
 "date": "2026-12-06",
@@ -16792,22 +16794,22 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/CSLLY-2025-06-17/index.html": {
-"date": "2026-12-11",
-"hash": "a1e58921b3a9a80b",
+"date": "2026-12-12",
+"hash": "242ea4e4233bab0f",
 "hv": 3,
-"ts": "2026-12-11T00:54:11-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/CYTK-2025-12-19/index.html": {
-"date": "2026-12-11",
-"hash": "ace867f6371bcfa2",
+"date": "2026-12-12",
+"hash": "3ba3e5304e430a80",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/CYTK-2026-11-16/index.html": {
-"date": "2026-12-11",
-"hash": "7efd5c0d548e7b30",
+"date": "2026-12-12",
+"hash": "79fc83b907ab1c58",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/DNLI-2026-03-25/index.html": {
 "date": "2026-12-06",
@@ -16816,22 +16818,22 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/DSNKY-2025-01-27/index.html": {
-"date": "2026-12-11",
-"hash": "9b5e23852829a3cf",
+"date": "2026-12-12",
+"hash": "3819897c0596b1a3",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/DSNKY-2025-06-23/index.html": {
-"date": "2026-12-11",
-"hash": "10230a741463aa5b",
+"date": "2026-12-12",
+"hash": "98e5470bdd9c13df",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/DSNKY-2025-12-15/index.html": {
-"date": "2026-12-11",
-"hash": "b57b6d81b2fdc079",
+"date": "2026-12-12",
+"hash": "7e4215d2a777ec10",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/EBS-2026-01-14/index.html": {
 "date": "2026-12-06",
@@ -16851,40 +16853,40 @@
 "ts": "2026-10-04T13:19:50-04:00"
 },
 "pdufa_site_src/fda-decision/ENTA-2025-06-11/index.html": {
-"date": "2026-12-11",
-"hash": "e1ef5ec6b0c03310",
+"date": "2026-12-12",
+"hash": "dd3582070e22f1b4",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ETON-2025-05-29/index.html": {
-"date": "2026-12-11",
-"hash": "dc0a0aafafe46970",
+"date": "2026-12-12",
+"hash": "8fc45246df34f88e",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/ETON-2026-02-25/index.html": {
-"date": "2026-12-11",
-"hash": "b79f246919b5fa25",
+"date": "2026-12-12",
+"hash": "2cdc2641d636b569",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/EXEL-2025-03-26/index.html": {
-"date": "2026-12-11",
-"hash": "68fb42bc5081726f",
+"date": "2026-12-12",
+"hash": "f396d235cfccc329",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/FBIO-2026-01-13/index.html": {
-"date": "2026-12-11",
-"hash": "e1f99b26b9e60b0a",
+"date": "2026-12-12",
+"hash": "b9fbafc01d491bd8",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/GILD-2025-06-18/index.html": {
-"date": "2026-12-11",
-"hash": "d4c948eb255c7664",
+"date": "2026-12-12",
+"hash": "70cfcbb9c60bc8a7",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/GILD-2026-02-06/index.html": {
 "date": "2026-12-06",
@@ -16905,28 +16907,28 @@
 "ts": "2026-12-08T02:10:05-05:00"
 },
 "pdufa_site_src/fda-decision/GILD-2026-08-27/index.html": {
-"date": "2026-12-11",
-"hash": "58766f6b90127104",
+"date": "2026-12-12",
+"hash": "c96dc32b2f656ed5",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/GKOS-2025-10-20/index.html": {
-"date": "2026-12-11",
-"hash": "ddd155d2cc3cfca3",
+"date": "2026-12-12",
+"hash": "16531d7b828cd6ae",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/GKOS-2026-01-28/index.html": {
-"date": "2026-12-11",
-"hash": "9de60a8c52ed8b25",
+"date": "2026-12-12",
+"hash": "3cfac1201156b4c3",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/GMAB-2025-11-18/index.html": {
-"date": "2026-12-11",
-"hash": "2d4fe6e44642d826",
+"date": "2026-12-12",
+"hash": "d342d88167c8f3a4",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/GRCE-2026-04-23/index.html": {
 "date": "2026-12-06",
@@ -16941,16 +16943,16 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/GSK-2025-03-25/index.html": {
-"date": "2026-12-11",
-"hash": "d13b1f8030fa6caf",
+"date": "2026-12-12",
+"hash": "62e4a3f740f4aa6c",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/GSK-2025-05-22/index.html": {
-"date": "2026-12-11",
-"hash": "75434150bb1c5a89",
+"date": "2026-12-12",
+"hash": "e0930632b5527815",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/GSK-2025-06-24/index.html": {
 "date": "2026-12-06",
@@ -16965,16 +16967,16 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/GSK-2025-10-23/index.html": {
-"date": "2026-12-11",
-"hash": "d7ceea873f6788ed",
+"date": "2026-12-12",
+"hash": "18f81204ac5c3522",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/GSK-2025-12-11/index.html": {
-"date": "2026-12-11",
-"hash": "a57df76abfea685e",
+"date": "2026-12-12",
+"hash": "827c9ea36ed3855c",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/GSK-2025-12-16/index.html": {
 "date": "2026-12-06",
@@ -16995,34 +16997,34 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/GSK-2026-06-17/index.html": {
-"date": "2026-12-11",
-"hash": "b7609f4e2a0dbffb",
+"date": "2026-12-12",
+"hash": "26d8d9f0d6f1b577",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/GSK-2026-10-19/index.html": {
-"date": "2026-12-11",
-"hash": "1e4399349de4507e",
+"date": "2026-12-12",
+"hash": "d7fd035d812f69bf",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/GSK-2026-10-20/index.html": {
-"date": "2026-12-11",
-"hash": "57c38fded27f0152",
+"date": "2026-12-12",
+"hash": "e6d443bd9fd76b88",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/GSK-2026-11-17/index.html": {
-"date": "2026-12-11",
-"hash": "dfe3f475c59d74cd",
+"date": "2026-12-12",
+"hash": "def02383a3c3c1dc",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/HALO-2025-04-10/index.html": {
-"date": "2026-12-11",
-"hash": "dfd82b133bbd0bae",
+"date": "2026-12-12",
+"hash": "8a17f5eb81ab9c20",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/HALO-2026-03-05/index.html": {
 "date": "2026-12-06",
@@ -17037,10 +17039,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/IBRX-2026-10-14/index.html": {
-"date": "2026-12-11",
-"hash": "a19be188b9e6c833",
+"date": "2026-12-12",
+"hash": "24e9dc6ad5bbed9d",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/INCY-2025-01-16/index.html": {
 "date": "2026-12-06",
@@ -17049,22 +17051,22 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/INCY-2025-05-15/index.html": {
-"date": "2026-12-11",
-"hash": "48b234fb95d37d05",
+"date": "2026-12-12",
+"hash": "64958e8cb9d88b72",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/INCY-2025-06-18/index.html": {
-"date": "2026-12-11",
-"hash": "1067c743ade16927",
+"date": "2026-12-12",
+"hash": "3d9a045e52de1992",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/INCY-2025-09-19/index.html": {
-"date": "2026-12-11",
-"hash": "7d9a097683f6e732",
+"date": "2026-12-12",
+"hash": "8cee806c8335292a",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/INCY-2026-03-06/index.html": {
 "date": "2026-12-06",
@@ -17079,16 +17081,16 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/INCY-2026-09-25/index.html": {
-"date": "2026-12-11",
-"hash": "3f8485674f1af28a",
+"date": "2026-12-12",
+"hash": "d30a9311f184ca88",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/INDV-2025-02-24/index.html": {
-"date": "2026-12-11",
-"hash": "ff8402f96e1635c2",
+"date": "2026-12-12",
+"hash": "450e63f7963b6911",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/INO-2026-10-30/index.html": {
 "date": "2026-12-08",
@@ -17097,22 +17099,22 @@
 "ts": "2026-12-08T02:10:05-05:00"
 },
 "pdufa_site_src/fda-decision/INSM-2025-08-12/index.html": {
-"date": "2026-12-11",
-"hash": "0d7da121606eb768",
+"date": "2026-12-12",
+"hash": "919f1c36b0e794f7",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/INVA-2025-12-15/index.html": {
-"date": "2026-12-11",
-"hash": "cdadf475fed33f83",
+"date": "2026-12-12",
+"hash": "a63cba35c41cafea",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/IONS-2025-08-21/index.html": {
-"date": "2026-12-11",
-"hash": "bf584a1ab090335f",
+"date": "2026-12-12",
+"hash": "39c9a1108e634a96",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/IONS-2026-03-30/index.html": {
 "date": "2026-12-06",
@@ -17121,28 +17123,28 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/IONS-2026-06-24/index.html": {
-"date": "2026-12-11",
-"hash": "06d2a5fecb135180",
+"date": "2026-12-12",
+"hash": "6ca6b72e9fbc9f48",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/IONS-2026-09-03/index.html": {
-"date": "2026-12-11",
-"hash": "9bb70486e0fda000",
+"date": "2026-12-12",
+"hash": "c958b7344d3b2c48",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/IPSEY-2025-03-26/index.html": {
-"date": "2026-12-11",
-"hash": "791a1ad80531300d",
+"date": "2026-12-12",
+"hash": "f348e05b6e49aeb4",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/IRD-2026-10-16/index.html": {
-"date": "2026-12-11",
-"hash": "55f0f48e4823ab02",
+"date": "2026-12-12",
+"hash": "6d078bd461e7ab09",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/IRON-2026-02-13/index.html": {
 "date": "2026-12-06",
@@ -17162,22 +17164,22 @@
 "ts": "2026-10-04T13:19:50-04:00"
 },
 "pdufa_site_src/fda-decision/JAZZ-2025-08-06/index.html": {
-"date": "2026-12-11",
-"hash": "2c9e3c9383f5ca77",
+"date": "2026-12-12",
+"hash": "e395ca4b205c7439",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/JAZZ-2025-10-02/index.html": {
-"date": "2026-12-11",
-"hash": "aaa6e6109a7670cc",
+"date": "2026-12-12",
+"hash": "a7635c0952e4f55e",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/JAZZ-2026-08-25/index.html": {
-"date": "2026-12-11",
-"hash": "31fd30cff77867c1",
+"date": "2026-12-12",
+"hash": "73d3a3436a349ad2",
 "hv": 3,
-"ts": "2026-12-11T00:54:11-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2025-01-21/index.html": {
 "date": "2026-12-06",
@@ -17186,64 +17188,64 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2025-03-20/index.html": {
-"date": "2026-12-11",
-"hash": "c6f8b96848e2bfbe",
+"date": "2026-12-12",
+"hash": "f7e39ee7bbe27804",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2025-04-30/index.html": {
-"date": "2026-12-11",
-"hash": "74c24019b20fe5cf",
+"date": "2026-12-12",
+"hash": "d3bb207810bc7663",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2025-09-09/index.html": {
-"date": "2026-12-11",
-"hash": "cb175599caddedec",
+"date": "2026-12-12",
+"hash": "6a02377f0d567a2b",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2025-09-19/index.html": {
-"date": "2026-12-11",
-"hash": "7388d28d7b0625e3",
+"date": "2026-12-12",
+"hash": "e11f135cc7ec8c7f",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2025-09-29/index.html": {
-"date": "2026-12-11",
-"hash": "71a03456eff5bbf6",
+"date": "2026-12-12",
+"hash": "5dad1583d1f1f16e",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2025-11-06/index.html": {
-"date": "2026-12-11",
-"hash": "de3d7976dd56af2b",
+"date": "2026-12-12",
+"hash": "ba5cd0729f78e575",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2025-11-07/index.html": {
-"date": "2026-12-11",
-"hash": "58470f30413934bc",
+"date": "2026-12-12",
+"hash": "c9ffbc10f769cb9e",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2025-12-15/index.html": {
-"date": "2026-12-11",
-"hash": "7f847947dbecd2f0",
+"date": "2026-12-12",
+"hash": "3c0b2de0e2c5831e",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2025-12-18/index.html": {
-"date": "2026-12-11",
-"hash": "368761f69d3dae1b",
+"date": "2026-12-12",
+"hash": "977f2b72ba9573b2",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2026-01-27/index.html": {
-"date": "2026-12-11",
-"hash": "b910840199fd443c",
+"date": "2026-12-12",
+"hash": "5ea1a39f8802e779",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2026-02-17/index.html": {
 "date": "2026-12-06",
@@ -17294,22 +17296,22 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/KURA-2025-11-13/index.html": {
-"date": "2026-12-11",
-"hash": "c2924be59ecc9507",
+"date": "2026-12-12",
+"hash": "4a7753c6ccef07cb",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/LENZ-2025-07-31/index.html": {
-"date": "2026-12-11",
-"hash": "9ebadcc3f2799fca",
+"date": "2026-12-12",
+"hash": "a334bb2caa578664",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/LGND-2025-08-27/index.html": {
-"date": "2026-12-11",
-"hash": "6d8a3bccf377324e",
+"date": "2026-12-12",
+"hash": "4a75aa8a70175606",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/LGND-2026-04-13/index.html": {
 "date": "2026-12-06",
@@ -17323,16 +17325,16 @@
 "ts": "2026-10-04T13:19:50-04:00"
 },
 "pdufa_site_src/fda-decision/LLY-2025-01-15/index.html": {
-"date": "2026-12-11",
-"hash": "befc9252f06c4078",
+"date": "2026-12-12",
+"hash": "ddb3796927ab388c",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/LLY-2025-09-25/index.html": {
-"date": "2026-12-11",
-"hash": "6014e86e7ad78a71",
+"date": "2026-12-12",
+"hash": "2a185c3fdd5b929e",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/LLY-2025-10-27/index.html": {
 "date": "2026-12-06",
@@ -17341,10 +17343,10 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/LLY-2025-12-03/index.html": {
-"date": "2026-12-11",
-"hash": "bf49a4b74ad492c2",
+"date": "2026-12-12",
+"hash": "ceeb441ade37cf8c",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/LLY-2026-04-01/index.html": {
 "date": "2026-12-06",
@@ -17365,10 +17367,10 @@
 "ts": "2026-12-08T02:10:05-05:00"
 },
 "pdufa_site_src/fda-decision/LLY-2026-09-18/index.html": {
-"date": "2026-12-11",
-"hash": "c694f3ea11fc4374",
+"date": "2026-12-12",
+"hash": "cd09ef36d400cfb8",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/LLY-2026-09-23/index.html": {
 "date": "2026-12-06",
@@ -17383,10 +17385,10 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/LLY-2026-10-02/index.html": {
-"date": "2026-12-11",
-"hash": "5ce2b8ef4ea0fb81",
+"date": "2026-12-12",
+"hash": "024ce798cdbd416c",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/LLY-2026-12-11/index.html": {
 "date": "2026-12-11",
@@ -17413,16 +17415,16 @@
 "ts": "2026-12-08T02:10:05-05:00"
 },
 "pdufa_site_src/fda-decision/LQDA-2025-05-23/index.html": {
-"date": "2026-12-11",
-"hash": "e7d8114cffad1af3",
+"date": "2026-12-12",
+"hash": "58cd8563beb35473",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/MIRM-2025-02-24/index.html": {
-"date": "2026-12-11",
-"hash": "b5fab3a6ccb7d306",
+"date": "2026-12-12",
+"hash": "5657bf75d3316323",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/MIRM-2025-04-14/index.html": {
 "date": "2026-12-06",
@@ -17431,10 +17433,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/MIRM-2026-09-25/index.html": {
-"date": "2026-12-11",
-"hash": "5c853000ddbd9b98",
+"date": "2026-12-12",
+"hash": "68adf3a25b05ca16",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/MIST-2025-03-28/index.html": {
 "date": "2026-12-02",
@@ -17443,16 +17445,16 @@
 "ts": "2026-12-02T01:23:56-05:00"
 },
 "pdufa_site_src/fda-decision/MIST-2025-12-15/index.html": {
-"date": "2026-12-11",
-"hash": "922421ad66308121",
+"date": "2026-12-12",
+"hash": "bdd9493bacc9f76e",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/MKKGY-2026-11-10/index.html": {
-"date": "2026-12-11",
-"hash": "5769ed5b6de7352c",
+"date": "2026-12-12",
+"hash": "748b61221edefb49",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/MNKD-2026-05-29/index.html": {
 "date": "2026-12-06",
@@ -17461,46 +17463,46 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/MNKD-2026-07-24/index.html": {
-"date": "2026-12-11",
-"hash": "3b36eaf729b0ed36",
+"date": "2026-12-12",
+"hash": "5484641ac1ca58d0",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/MRK-2025-05-14/index.html": {
-"date": "2026-12-11",
-"hash": "beca8c07a489ff0a",
+"date": "2026-12-12",
+"hash": "07d70b12afc4006e",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/MRK-2025-06-09/index.html": {
-"date": "2026-12-11",
-"hash": "1c9f3ecd147d1ef8",
+"date": "2026-12-12",
+"hash": "badcdd06ede2bf8d",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/MRK-2025-06-13/index.html": {
-"date": "2026-12-11",
-"hash": "ea13a7f138e7293b",
+"date": "2026-12-12",
+"hash": "f8ef41d5a80f2b77",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/MRK-2025-09-19/index.html": {
-"date": "2026-12-11",
-"hash": "25d4c194c69ded31",
+"date": "2026-12-12",
+"hash": "324e00fb875ef604",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/MRK-2025-10-27/index.html": {
-"date": "2026-12-11",
-"hash": "363a41acbabf1793",
+"date": "2026-12-12",
+"hash": "9e76c2275a6c0801",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/MRK-2025-11-21/index.html": {
-"date": "2026-12-11",
-"hash": "88a74cdcb209e3c7",
+"date": "2026-12-12",
+"hash": "54c24eacf945b70d",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/MRK-2026-02-11/index.html": {
 "date": "2026-12-06",
@@ -17539,16 +17541,16 @@
 "ts": "2026-12-08T02:10:05-05:00"
 },
 "pdufa_site_src/fda-decision/MRK-2026-07-16/index.html": {
-"date": "2026-12-11",
-"hash": "7e8b6dcb2abe2978",
+"date": "2026-12-12",
+"hash": "fdc3b0699e882a39",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/MRK-2026-09-22/index.html": {
-"date": "2026-12-11",
-"hash": "e4497dcc1cc62b57",
+"date": "2026-12-12",
+"hash": "67a9a5d91fd5b187",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/MRK-2026-09-24/index.html": {
 "date": "2026-12-06",
@@ -17581,22 +17583,22 @@
 "ts": "2026-12-08T02:10:05-05:00"
 },
 "pdufa_site_src/fda-decision/NUVB-2025-06-11/index.html": {
-"date": "2026-12-11",
-"hash": "1606e36f015b25bb",
+"date": "2026-12-12",
+"hash": "f45df25a58ff4e43",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/NUVB-2026-09-16/index.html": {
-"date": "2026-12-11",
-"hash": "dd71d760dfa45a93",
+"date": "2026-12-12",
+"hash": "84c018b7951b836f",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/NUVL-2026-07-22/index.html": {
-"date": "2026-12-11",
-"hash": "df2a19355340fbcb",
+"date": "2026-12-12",
+"hash": "407f0a866a1858c8",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/NVAX-2025-05-19/index.html": {
 "date": "2026-12-06",
@@ -17628,28 +17630,28 @@
 "ts": "2026-12-08T02:10:05-05:00"
 },
 "pdufa_site_src/fda-decision/NVO-2025-01-28/index.html": {
-"date": "2026-12-11",
-"hash": "ae836fa7ed7cc69d",
+"date": "2026-12-12",
+"hash": "cdcf9b2ac6a26afe",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/NVO-2025-08-15/index.html": {
-"date": "2026-12-11",
-"hash": "11bd9181fa8bb752",
+"date": "2026-12-12",
+"hash": "42618a3324a48e2d",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/NVO-2025-10-15/index.html": {
-"date": "2026-12-11",
-"hash": "da427ab924b579a8",
+"date": "2026-12-12",
+"hash": "8c76aab177362e2d",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/NVO-2025-12-22/index.html": {
-"date": "2026-12-11",
-"hash": "d0d5397bebd8d897",
+"date": "2026-12-12",
+"hash": "6facc79231e0a00f",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/NVO-2026-03-03/index.html": {
 "date": "2026-12-06",
@@ -17670,34 +17672,34 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/NVS-2025-03-20/index.html": {
-"date": "2026-12-11",
-"hash": "8bee8c65b74a9a71",
+"date": "2026-12-12",
+"hash": "ea164634b64a028a",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/NVS-2025-03-28/index.html": {
-"date": "2026-12-11",
-"hash": "6748002f4f3e862b",
+"date": "2026-12-12",
+"hash": "a1352e31cd905f15",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/NVS-2025-04-03/index.html": {
-"date": "2026-12-11",
-"hash": "6deae0a573ac1ad1",
+"date": "2026-12-12",
+"hash": "068508b5eba2d61e",
 "hv": 3,
-"ts": "2026-12-11T00:54:11-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/NVS-2025-06-18/index.html": {
-"date": "2026-12-11",
-"hash": "a0f6389e11a7983b",
+"date": "2026-12-12",
+"hash": "40b163ac7838b426",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/NVS-2025-09-30/index.html": {
-"date": "2026-12-11",
-"hash": "b349bf74a9df68e0",
+"date": "2026-12-12",
+"hash": "3d337ce231cf6ffd",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/NVS-2025-11-24/index.html": {
 "date": "2026-12-06",
@@ -17718,10 +17720,10 @@
 "ts": "2026-12-08T02:10:05-05:00"
 },
 "pdufa_site_src/fda-decision/NVS-2026-10-06/index.html": {
-"date": "2026-12-11",
-"hash": "8f01b5c644928e13",
+"date": "2026-12-12",
+"hash": "d0757994e41c53f5",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/NVS-2026-11-16/index.html": {
 "date": "2026-12-06",
@@ -17736,10 +17738,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/OMER-2025-12-24/index.html": {
-"date": "2026-12-11",
-"hash": "20898c1eb94591dc",
+"date": "2026-12-12",
+"hash": "b46414efe1b875dc",
 "hv": 3,
-"ts": "2026-12-11T00:54:11-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ONC-2026-05-13/index.html": {
 "date": "2026-12-06",
@@ -17760,16 +17762,16 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/OTLK-2026-07-24/index.html": {
-"date": "2026-12-11",
-"hash": "6d1643f6c4979b94",
+"date": "2026-12-12",
+"hash": "1c5d69d0172c3e6d",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/OTSKY-2026-07-24/index.html": {
-"date": "2026-12-11",
-"hash": "6679cffe93c6c596",
+"date": "2026-12-12",
+"hash": "a340234f04bbb34c",
 "hv": 3,
-"ts": "2026-12-11T00:54:11-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/PFE-2025-01-17/index.html": {
 "date": "2026-12-06",
@@ -17778,10 +17780,10 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/PFE-2025-02-12/index.html": {
-"date": "2026-12-11",
-"hash": "067533396e74ba94",
+"date": "2026-12-12",
+"hash": "cfdf76ee3d444fce",
 "hv": 3,
-"ts": "2026-12-11T00:54:11-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/PFE-2025-08-27/index.html": {
 "date": "2026-12-06",
@@ -17790,10 +17792,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/PFE-2025-11-21/index.html": {
-"date": "2026-12-11",
-"hash": "301c17b529e32fd9",
+"date": "2026-12-12",
+"hash": "97e8377865a44d00",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/PFE-2026-02-24/index.html": {
 "date": "2026-12-06",
@@ -17826,10 +17828,10 @@
 "ts": "2026-12-08T02:10:05-05:00"
 },
 "pdufa_site_src/fda-decision/PFE-2026-08-27/index.html": {
-"date": "2026-12-11",
-"hash": "e3d4dfe49a063315",
+"date": "2026-12-12",
+"hash": "0a08b3db1d40d69b",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/PFE-2026-10-07/index.html": {
 "date": "2026-12-08",
@@ -17838,10 +17840,10 @@
 "ts": "2026-12-08T02:10:04-05:00"
 },
 "pdufa_site_src/fda-decision/PFE-2026-10-26/index.html": {
-"date": "2026-12-11",
-"hash": "de93bed833749548",
+"date": "2026-12-12",
+"hash": "4ca38e0054fcde14",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/PGEN-2025-08-15/index.html": {
 "date": "2026-12-06",
@@ -17861,10 +17863,10 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/PHAR-2026-09-11/index.html": {
-"date": "2026-12-11",
-"hash": "1d652558a9fe120c",
+"date": "2026-12-12",
+"hash": "8756d2958018091b",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/PHRRF-2025-08-11/index.html": {
 "date": "2026-12-06",
@@ -17873,10 +17875,10 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/PTCT-2025-07-28/index.html": {
-"date": "2026-12-11",
-"hash": "9371aed782a8af2e",
+"date": "2026-12-12",
+"hash": "adc9aa0c7ce7ba5c",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/PTCT-2025-08-19/index.html": {
 "date": "2026-12-06",
@@ -17891,16 +17893,16 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/PTGX-2026-08-28/index.html": {
-"date": "2026-12-11",
-"hash": "4bc4250a4016c211",
+"date": "2026-12-12",
+"hash": "6aef2bce4034fef0",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/PYPD-2026-11-24/index.html": {
-"date": "2026-12-11",
-"hash": "0d623ad03b6eb290",
+"date": "2026-12-12",
+"hash": "0ffc2eee3958da35",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/RARE-2025-07-11/index.html": {
 "date": "2026-12-06",
@@ -17939,10 +17941,10 @@
 "ts": "2026-12-11T17:30:19-05:00"
 },
 "pdufa_site_src/fda-decision/REGN-2025-04-18/index.html": {
-"date": "2026-12-11",
-"hash": "087e633405098854",
+"date": "2026-12-12",
+"hash": "0caeaf8f54bc6081",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/REGN-2025-04-20/index.html": {
 "date": "2026-12-06",
@@ -17957,10 +17959,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/REGN-2025-07-02/index.html": {
-"date": "2026-12-11",
-"hash": "d4058e4432e5e7c6",
+"date": "2026-12-12",
+"hash": "24979093d79eafd7",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/REGN-2025-07-30/index.html": {
 "date": "2026-12-06",
@@ -17969,22 +17971,22 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/REGN-2025-10-08/index.html": {
-"date": "2026-12-11",
-"hash": "61613209a01c5d3c",
+"date": "2026-12-12",
+"hash": "02a2c722ca67fe85",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/REGN-2025-11-19/index.html": {
-"date": "2026-12-11",
-"hash": "63158e9476a91e84",
+"date": "2026-12-12",
+"hash": "a1845724fbf281e1",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/REGN-2026-02-24/index.html": {
-"date": "2026-12-11",
-"hash": "91b0f02698e90ae2",
+"date": "2026-12-12",
+"hash": "502ab621337b61e1",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/REGN-2026-04-02/index.html": {
 "date": "2026-12-06",
@@ -18005,16 +18007,16 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/REGN-2026-08-19/index.html": {
-"date": "2026-12-11",
-"hash": "4726e4b8f8c39228",
+"date": "2026-12-12",
+"hash": "3a82857d15e953ee",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/REGN-2026-11-18/index.html": {
-"date": "2026-12-11",
-"hash": "b77e24d01a262228",
+"date": "2026-12-12",
+"hash": "7a58ee52240e8820",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/REPL-2025-07-22/index.html": {
 "date": "2026-12-06",
@@ -18041,28 +18043,28 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2025-02-04/index.html": {
-"date": "2026-12-11",
-"hash": "94560042a90788a4",
+"date": "2026-12-12",
+"hash": "87e608564c37df02",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2025-02-12/index.html": {
-"date": "2026-12-11",
-"hash": "495cc3e8924b4aff",
+"date": "2026-12-12",
+"hash": "168be653856b13f2",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2025-03-03/index.html": {
-"date": "2026-12-11",
-"hash": "8482f10ad06a2107",
+"date": "2026-12-12",
+"hash": "45a326cb6ee780ea",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2025-05-22/index.html": {
-"date": "2026-12-11",
-"hash": "f29d76ef3e248b3d",
+"date": "2026-12-12",
+"hash": "10b39740e38b5a40",
 "hv": 3,
-"ts": "2026-12-11T00:54:11-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2025-07-18/index.html": {
 "date": "2026-12-06",
@@ -18071,22 +18073,22 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2025-10-02/index.html": {
-"date": "2026-12-11",
-"hash": "9a47f91a7ff2a324",
+"date": "2026-12-12",
+"hash": "573876c0a33a0b3a",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2025-10-20/index.html": {
-"date": "2026-12-11",
-"hash": "a901cf3cea67682e",
+"date": "2026-12-12",
+"hash": "184e40b1443404d1",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2025-12-22/index.html": {
-"date": "2026-12-11",
-"hash": "1f142b089a46c6be",
+"date": "2026-12-12",
+"hash": "deb1ec0a25e10fac",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2026-02-20/index.html": {
 "date": "2026-12-06",
@@ -18095,52 +18097,52 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2026-09-25/index.html": {
-"date": "2026-12-11",
-"hash": "a877be7297d05077",
+"date": "2026-12-12",
+"hash": "c86c9654bd105173",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2026-10-08/index.html": {
-"date": "2026-12-11",
-"hash": "c87204d598ba6d4b",
+"date": "2026-12-12",
+"hash": "faaff776038dc450",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2026-10-15/index.html": {
-"date": "2026-12-11",
-"hash": "fe7e4c62c21c9d08",
+"date": "2026-12-12",
+"hash": "487d4b9b132592b7",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2026-11-13/index.html": {
-"date": "2026-12-11",
-"hash": "964939a50ef789a8",
+"date": "2026-12-12",
+"hash": "27a1edf36af490e3",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2026-11-16/index.html": {
-"date": "2026-12-11",
-"hash": "b7c60aa1444094dd",
+"date": "2026-12-12",
+"hash": "a8e19b1909312a59",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2026-11-23/index.html": {
-"date": "2026-12-11",
-"hash": "2d698bc3e1fadd3b",
+"date": "2026-12-12",
+"hash": "9110caac75d1227b",
 "hv": 3,
-"ts": "2026-12-11T08:57:35-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2026-12-04/index.html": {
-"date": "2026-12-11",
-"hash": "43bb955a247fce4c",
+"date": "2026-12-12",
+"hash": "9e1d054b0918c3ee",
 "hv": 3,
-"ts": "2026-12-11T17:30:19-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/ROIV-2026-08-27/index.html": {
-"date": "2026-12-11",
-"hash": "18b39de9f44ed02e",
+"date": "2026-12-12",
+"hash": "e26794b55f9a4ef4",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/RVMD-2026-08-26/index.html": {
 "date": "2026-12-06",
@@ -18155,10 +18157,10 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/SLNO-2025-03-26/index.html": {
-"date": "2026-12-11",
-"hash": "dcd652634ecce73b",
+"date": "2026-12-12",
+"hash": "5a69c45024c60233",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/SMMT-2026-11-15/index.html": {
 "date": "2026-12-08",
@@ -18173,22 +18175,22 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/SNDX-2025-10-24/index.html": {
-"date": "2026-12-11",
-"hash": "58887df1bbd0eede",
+"date": "2026-12-12",
+"hash": "8933f900b0d222b4",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/SNY-2025-03-28/index.html": {
-"date": "2026-12-11",
-"hash": "a5a4ec20c35bb679",
+"date": "2026-12-12",
+"hash": "02650019d532c39c",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/SNY-2025-04-18/index.html": {
-"date": "2026-12-11",
-"hash": "86e844b089c529d9",
+"date": "2026-12-12",
+"hash": "1aa75a62fc7fe4ad",
 "hv": 3,
-"ts": "2026-12-11T00:54:11-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/SNY-2025-06-20/index.html": {
 "date": "2026-12-06",
@@ -18197,10 +18199,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/SNY-2025-08-29/index.html": {
-"date": "2026-12-11",
-"hash": "76835431c6f81bdc",
+"date": "2026-12-12",
+"hash": "41c9f970187673ef",
 "hv": 3,
-"ts": "2026-12-11T00:54:11-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/SNY-2025-12-24/index.html": {
 "date": "2026-12-06",
@@ -18209,10 +18211,10 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/SNY-2026-02-24/index.html": {
-"date": "2026-12-11",
-"hash": "ad6b70301240bce5",
+"date": "2026-12-12",
+"hash": "98c99efeece7a59e",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/SNY-2026-04-22/index.html": {
 "date": "2026-12-06",
@@ -18227,16 +18229,16 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/SPRO-2026-06-17/index.html": {
-"date": "2026-12-11",
-"hash": "3d73a6d6e19b881c",
+"date": "2026-12-12",
+"hash": "aa86b4c4a645e756",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/SPRY-2025-03-05/index.html": {
-"date": "2026-12-11",
-"hash": "a28fe0821648e95d",
+"date": "2026-12-12",
+"hash": "91f4c7d10ff2efd8",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/SPRY-2026-03-27/index.html": {
 "date": "2026-12-06",
@@ -18256,22 +18258,22 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/SRRK-2026-09-11/index.html": {
-"date": "2026-12-11",
-"hash": "3309e7a018f7141e",
+"date": "2026-12-12",
+"hash": "4f440286ed203d5e",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/SUPN-2025-02-04/index.html": {
-"date": "2026-12-11",
-"hash": "7733438213db3725",
+"date": "2026-12-12",
+"hash": "2af481b7d99d87e8",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/SWTX-2025-02-11/index.html": {
-"date": "2026-12-11",
-"hash": "b10e2fbe15739499",
+"date": "2026-12-12",
+"hash": "55d472c60c9b8ca5",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/TAK-2025-06-30/index.html": {
 "date": "2026-12-06",
@@ -18286,10 +18288,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/TAK-2026-08-05/index.html": {
-"date": "2026-12-11",
-"hash": "c9d2b057d189d081",
+"date": "2026-12-12",
+"hash": "6ae552edb2d508af",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/TEVA-2025-05-05/index.html": {
 "date": "2026-12-06",
@@ -18298,10 +18300,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/TEVA-2025-08-06/index.html": {
-"date": "2026-12-11",
-"hash": "c4f50a96dd590b67",
+"date": "2026-12-12",
+"hash": "419ef6467497618e",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/TEVA-2025-08-28/index.html": {
 "date": "2026-12-06",
@@ -18310,10 +18312,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/TEVA-2025-10-10/index.html": {
-"date": "2026-12-11",
-"hash": "4861d08365c4e773",
+"date": "2026-12-12",
+"hash": "72ae903cfb02fd5f",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/TEVA-2026-03-30/index.html": {
 "date": "2026-12-06",
@@ -18334,16 +18336,16 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/TEVA-2026-11-16/index.html": {
-"date": "2026-12-11",
-"hash": "4edd3e15b8335070",
+"date": "2026-12-12",
+"hash": "deaacdf86dc7ede2",
 "hv": 3,
-"ts": "2026-12-11T08:57:35-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/TLX-2025-03-21/index.html": {
-"date": "2026-12-11",
-"hash": "495a723460595b8b",
+"date": "2026-12-12",
+"hash": "4a739a6087286494",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/TLX-2025-04-28/index.html": {
 "date": "2026-12-06",
@@ -18358,22 +18360,22 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/TLX-2026-09-14/index.html": {
-"date": "2026-12-11",
-"hash": "00ad94a8b358f3a9",
+"date": "2026-12-12",
+"hash": "f44449c35dbffb1c",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/TNXP-2025-08-15/index.html": {
-"date": "2026-12-11",
-"hash": "de034784298c3307",
+"date": "2026-12-12",
+"hash": "ba0a1287f79954d5",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/TVTX-2025-08-27/index.html": {
-"date": "2026-12-11",
-"hash": "55bc734b5b3a24e1",
+"date": "2026-12-12",
+"hash": "bd34c102b8d7eb40",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/TVTX-2026-04-13/index.html": {
 "date": "2026-12-06",
@@ -18394,22 +18396,22 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/URGN-2025-06-12/index.html": {
-"date": "2026-12-11",
-"hash": "b101b2a0ff405f97",
+"date": "2026-12-12",
+"hash": "b6f638c363345969",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/VERA-2026-07-07/index.html": {
-"date": "2026-12-11",
-"hash": "745ad03b6aeb282d",
+"date": "2026-12-12",
+"hash": "07ecf40225b7be9f",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/VNDA-2025-12-30/index.html": {
-"date": "2026-12-11",
-"hash": "19feee4351462a18",
+"date": "2026-12-12",
+"hash": "199193c4a326b7d0",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/VNDA-2026-02-20/index.html": {
 "date": "2026-12-06",
@@ -18418,10 +18420,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/VNDA-2026-02-21/index.html": {
-"date": "2026-12-11",
-"hash": "f08e1f0e36bde36c",
+"date": "2026-12-12",
+"hash": "ad3c1bccfa12b37c",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/VNDA-2026-12-11/index.html": {
 "date": "2026-12-11",
@@ -18430,16 +18432,16 @@
 "ts": "2026-12-11T22:17:16-05:00"
 },
 "pdufa_site_src/fda-decision/VRDN-2026-06-26/index.html": {
-"date": "2026-12-11",
-"hash": "9eafc9f1d996a414",
+"date": "2026-12-12",
+"hash": "54125d3448ae6339",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/VRTX-2025-01-30/index.html": {
-"date": "2026-12-11",
-"hash": "f661c9cbcfc8e43a",
+"date": "2026-12-12",
+"hash": "545f9d0afbb16aa4",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/VRTX-2026-07-01/index.html": {
 "date": "2026-12-06",
@@ -18448,34 +18450,34 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/VSTM-2025-05-08/index.html": {
-"date": "2026-12-11",
-"hash": "87f31c772cc1d1f9",
+"date": "2026-12-12",
+"hash": "1632e5778ea5b067",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/VTRS-2026-07-29/index.html": {
-"date": "2026-12-11",
-"hash": "33148a1f51a03e04",
+"date": "2026-12-12",
+"hash": "e31ddf05ca944e1a",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/VTRS-2026-10-16/index.html": {
-"date": "2026-12-11",
-"hash": "70349aef7c04fa3e",
+"date": "2026-12-12",
+"hash": "4ebf3c737bbda679",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/XERS-2025-03-17/index.html": {
-"date": "2026-12-11",
-"hash": "79eb493df18480ed",
+"date": "2026-12-12",
+"hash": "5be3daf80cd42fd8",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decision/XNCR-2025-06-18/index.html": {
-"date": "2026-12-11",
-"hash": "f6ca33fabeaaa95a",
+"date": "2026-12-12",
+"hash": "9602e2f12cac73a4",
 "hv": 3,
-"ts": "2026-12-11T00:54:10-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-decision/XOMA-2026-06-08/index.html": {
 "date": "2026-10-04",
@@ -18488,22 +18490,22 @@
 "ts": "2026-10-04T13:19:50-04:00"
 },
 "pdufa_site_src/fda-decision/ZYME-2026-08-25/index.html": {
-"date": "2026-12-11",
-"hash": "c9ae256fc5d021f2",
+"date": "2026-12-12",
+"hash": "e58bfb6e0f639905",
 "hv": 3,
-"ts": "2026-12-11T00:54:09-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/fda-decisions-today/index.html": {
-"date": "2026-12-11",
-"hash": "891093c8ed4306f9",
+"date": "2026-12-12",
+"hash": "62267f0ddc240861",
 "hv": 3,
-"ts": "2026-12-11T20:17:04-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/fda-this-month/index.html": {
-"date": "2026-12-11",
-"hash": "5f630e24fb321884",
+"date": "2026-12-12",
+"hash": "c285be6cd8483426",
 "hv": 3,
-"ts": "2026-12-11T22:17:12-05:00"
+"ts": "2026-12-12T00:29:49-05:00"
 },
 "pdufa_site_src/feed/index.html": {
 "date": "2026-12-11",
@@ -18518,10 +18520,10 @@
 "ts": "2026-12-06T22:16:24-05:00"
 },
 "pdufa_site_src/index.html": {
-"date": "2026-12-11",
-"hash": "d9744b0f0e3c0c1c",
+"date": "2026-12-12",
+"hash": "c9fd8fceefabc7cc",
 "hv": 3,
-"ts": "2026-12-11T22:53:31-05:00"
+"ts": "2026-12-12T00:29:49-05:00"
 },
 "pdufa_site_src/learn/accelerated-approval-explained/index.html": {
 "date": "2026-11-27",
@@ -18764,10 +18766,10 @@
 "ts": "2026-11-20T07:35:04-05:00"
 },
 "pdufa_site_src/patent-cliff/exclusivity/index.html": {
-"date": "2026-12-11",
-"hash": "a4a497e74b05d84e",
+"date": "2026-12-12",
+"hash": "1f6c268b429602da",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/patent-cliff/eye-ear/index.html": {
 "date": "2026-11-20",
@@ -18836,10 +18838,10 @@
 "ts": "2026-11-20T07:35:04-05:00"
 },
 "pdufa_site_src/pdufa-date-changes/index.html": {
-"date": "2026-12-11",
-"hash": "430c89b3b89051a3",
+"date": "2026-12-12",
+"hash": "9d853ba3920eadc7",
 "hv": 3,
-"ts": "2026-12-11T14:49:48-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/pdufa/ABBV-rinvoq/index.html": {
 "date": "2026-12-08",
@@ -19562,10 +19564,10 @@
 "hv": 3
 },
 "pdufa_site_src/pdufa/NRXP/index.html": {
-"date": "2026-12-11",
-"hash": "255a541b61e15777",
+"date": "2026-12-12",
+"hash": "4f66862d8094ee48",
 "hv": 3,
-"ts": "2026-12-11T00:54:07-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/pdufa/NTLA-lonvo-z/index.html": {
 "date": "2026-12-09",
@@ -19941,10 +19943,10 @@
 "ts": "2026-12-03T16:45:32-05:00"
 },
 "pdufa_site_src/pdufa/SVRA-molbreevi/index.html": {
-"date": "2026-12-11",
-"hash": "44e0bc48aa8d7c1e",
+"date": "2026-12-12",
+"hash": "2028923e4dae7979",
 "hv": 3,
-"ts": "2026-12-11T00:54:07-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/pdufa/SVRA/index.html": {
 "date": "2026-12-03",
@@ -20126,10 +20128,10 @@
 "ts": "2026-12-11T07:03:37-05:00"
 },
 "pdufa_site_src/readouts/2026/december/index.html": {
-"date": "2026-12-11",
-"hash": "8193c46e7326871e",
+"date": "2026-12-12",
+"hash": "ce6f71fca0c41b4a",
 "hv": 3,
-"ts": "2026-12-11T14:49:52-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/2026/july/index.html": {
 "date": "2026-12-11",
@@ -20162,94 +20164,94 @@
 "ts": "2026-12-11T10:06:54-05:00"
 },
 "pdufa_site_src/readouts/2027/april/index.html": {
-"date": "2026-12-11",
-"hash": "99a5676faf34df0d",
+"date": "2026-12-12",
+"hash": "b6d9a0a764ea2d76",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/2027/august/index.html": {
-"date": "2026-12-11",
-"hash": "33ff020dcfb156e2",
+"date": "2026-12-12",
+"hash": "e069cc4d488ebc7d",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/2027/december/index.html": {
-"date": "2026-12-11",
-"hash": "daf8bb68a193f0fa",
+"date": "2026-12-12",
+"hash": "04b6d979abeb99f2",
 "hv": 3,
-"ts": "2026-12-11T14:49:52-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/2027/february/index.html": {
-"date": "2026-12-11",
-"hash": "1779150c5c7ce61b",
+"date": "2026-12-12",
+"hash": "71369cd1013cc9b9",
 "hv": 3,
-"ts": "2026-12-11T10:06:54-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/2027/january/index.html": {
-"date": "2026-12-11",
-"hash": "06139e12da775b11",
+"date": "2026-12-12",
+"hash": "748abd3542177229",
 "hv": 3,
-"ts": "2026-12-11T14:49:52-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/2027/july/index.html": {
-"date": "2026-12-11",
-"hash": "5cf2797facd013bf",
+"date": "2026-12-12",
+"hash": "899d1a7787ed37f3",
 "hv": 3,
-"ts": "2026-12-11T02:55:02-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/2027/june/index.html": {
-"date": "2026-12-11",
-"hash": "26cc31d59742c7c1",
+"date": "2026-12-12",
+"hash": "87c9d09751c69f1f",
 "hv": 3,
-"ts": "2026-12-11T10:06:54-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/2027/march/index.html": {
-"date": "2026-12-11",
-"hash": "c30e805cabdbfc8b",
+"date": "2026-12-12",
+"hash": "8f37cf1ea74111ec",
 "hv": 3,
-"ts": "2026-12-11T14:49:52-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/2027/may/index.html": {
-"date": "2026-12-11",
-"hash": "9a255514f8cfdfe7",
+"date": "2026-12-12",
+"hash": "a789b9da314ea631",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/2027/november/index.html": {
-"date": "2026-12-11",
-"hash": "03de310efedff45e",
+"date": "2026-12-12",
+"hash": "d730df1f2c9f7133",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/2027/october/index.html": {
-"date": "2026-12-11",
-"hash": "e9f0b10c30bce1d6",
+"date": "2026-12-12",
+"hash": "e97d7ef2dd851781",
 "hv": 3,
-"ts": "2026-12-11T00:54:05-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/2027/september/index.html": {
-"date": "2026-12-11",
-"hash": "8818f97585e1b583",
+"date": "2026-12-12",
+"hash": "d4cb652b77b94fc1",
 "hv": 3,
-"ts": "2026-12-11T02:55:02-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/index.html": {
-"date": "2026-12-11",
-"hash": "bca15df96e68f40d",
+"date": "2026-12-12",
+"hash": "55e83a4cf96394ca",
 "hv": 3,
-"ts": "2026-12-11T14:49:52-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/oncology/index.html": {
-"date": "2026-12-11",
-"hash": "e5458e718c0fe674",
+"date": "2026-12-12",
+"hash": "a2bfc89f510e07b6",
 "hv": 3,
-"ts": "2026-12-11T11:11:21-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/readouts/rare-disease/index.html": {
-"date": "2026-12-11",
-"hash": "88c2f61edb2d5a19",
+"date": "2026-12-12",
+"hash": "bbd973dd8c536b57",
 "hv": 3,
-"ts": "2026-12-11T11:11:21-05:00"
+"ts": "2026-12-12T00:29:54-05:00"
 },
 "pdufa_site_src/research/conference-runup/index.html": {
 "date": "2026-12-10",
@@ -20258,10 +20260,10 @@
 "ts": "2026-12-10T04:31:34-05:00"
 },
 "pdufa_site_src/research/fda-approval-weekdays/index.html": {
-"date": "2026-12-11",
-"hash": "bf6c24951993c1cd",
+"date": "2026-12-12",
+"hash": "8c9127026789a63b",
 "hv": 3,
-"ts": "2026-12-11T17:30:22-05:00"
+"ts": "2026-12-12T00:29:55-05:00"
 },
 "pdufa_site_src/research/fda-decision-timing/index.html": {
 "date": "2026-12-11",
@@ -20317,22 +20319,22 @@
 "ts": "2026-12-10T01:04:28-05:00"
 },
 "pdufa_site_src/runup-by-year/index.html": {
-"date": "2026-12-11",
-"hash": "c9910d7fe252291e",
+"date": "2026-12-12",
+"hash": "40fe6991dcffe300",
 "hv": 3,
-"ts": "2026-12-11T00:54:04-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/screener/index.html": {
-"date": "2026-12-11",
-"hash": "15636438da9931b4",
+"date": "2026-12-12",
+"hash": "222b3f02d7092697",
 "hv": 3,
-"ts": "2026-12-11T20:17:05-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/sitemap/index.html": {
-"date": "2026-12-11",
-"hash": "8b90660e195b43b7",
+"date": "2026-12-12",
+"hash": "1752eba67e2944c3",
 "hv": 3,
-"ts": "2026-12-11T22:53:35-05:00"
+"ts": "2026-12-12T00:29:53-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-10",
@@ -20751,10 +20753,10 @@
 "ts": "2026-12-06T22:16:27-05:00"
 },
 "pdufa_site_src/ticker/ATOS/index.html": {
-"date": "2026-12-11",
-"hash": "b5ed430c19675838",
+"date": "2026-12-12",
+"hash": "0c73ff2fa13f7add",
 "hv": 3,
-"ts": "2026-12-11T08:57:29-05:00"
+"ts": "2026-12-12T00:29:49-05:00"
 },
 "pdufa_site_src/ticker/ATRA/index.html": {
 "date": "2026-12-11",
@@ -20864,10 +20866,10 @@
 "ts": "2026-12-11T17:30:16-05:00"
 },
 "pdufa_site_src/ticker/BCTX/index.html": {
-"date": "2026-12-09",
-"hash": "c06df625604d4bc0",
+"date": "2026-12-12",
+"hash": "57fcbe11671652df",
 "hv": 3,
-"ts": "2026-12-09T08:48:15-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/ticker/BDTX/index.html": {
 "date": "2026-12-06",
@@ -21054,10 +21056,10 @@
 "ts": "2026-12-06T22:16:27-05:00"
 },
 "pdufa_site_src/ticker/CGON/index.html": {
-"date": "2026-12-06",
-"hash": "3e64ae8765a7abe5",
+"date": "2026-12-12",
+"hash": "2cb4d4e8b5f585eb",
 "hv": 3,
-"ts": "2026-12-06T22:16:26-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/ticker/CGTX/index.html": {
 "date": "2026-12-06",
@@ -21927,10 +21929,10 @@
 "ts": "2026-12-06T22:16:26-05:00"
 },
 "pdufa_site_src/ticker/LLY/index.html": {
-"date": "2026-12-11",
-"hash": "5c6578a879fe9ac3",
+"date": "2026-12-12",
+"hash": "2e067f18e68398ab",
 "hv": 3,
-"ts": "2026-12-11T19:03:28-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/ticker/LNTH/index.html": {
 "date": "2026-12-06",
@@ -22588,10 +22590,10 @@
 "ts": "2026-12-08T14:38:38-05:00"
 },
 "pdufa_site_src/ticker/RIGL/index.html": {
-"date": "2026-12-09",
-"hash": "c09f4f446f902b50",
+"date": "2026-12-12",
+"hash": "18f7e72f1fc983db",
 "hv": 3,
-"ts": "2026-12-09T11:36:51-05:00"
+"ts": "2026-12-12T00:29:49-05:00"
 },
 "pdufa_site_src/ticker/RLAY/index.html": {
 "date": "2026-12-11",
@@ -22847,10 +22849,10 @@
 "ts": "2026-12-06T22:16:27-05:00"
 },
 "pdufa_site_src/ticker/SVRA/index.html": {
-"date": "2026-12-11",
-"hash": "32de29ada1e7e8ba",
+"date": "2026-12-12",
+"hash": "9c786a05f4538593",
 "hv": 3,
-"ts": "2026-12-11T00:54:06-05:00"
+"ts": "2026-12-12T00:29:50-05:00"
 },
 "pdufa_site_src/ticker/SWTX/index.html": {
 "date": "2026-11-30",
@@ -23243,10 +23245,10 @@
 "ts": "2026-12-06T22:16:26-05:00"
 },
 "pdufa_site_src/tickers/index.html": {
-"date": "2026-12-11",
-"hash": "35112b84ce7c2baf",
+"date": "2026-12-12",
+"hash": "72771a7eb1e14e37",
 "hv": 3,
-"ts": "2026-12-11T22:17:15-05:00"
+"ts": "2026-12-12T00:29:52-05:00"
 },
 "pdufa_site_src/vktx/index.html": {
 "date": "2026-12-09",

@@ -12,43 +12,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:pdufa-dc38f5aa0869cf33dab8@pdufa.bio
-DTSTAMP:20260814T193712Z
-DTSTART;VALUE=DATE:20260813
-DTEND;VALUE=DATE:20260814
-SUMMARY:LNTH FDA decision (Approved): MK-6240
-DESCRIPTION:MK-6240\, Lantheus Holdings Inc. (LNTH).\nFDA decision: Approve
- d. Decision date on record: August 13\, 2026. The PDUFA goal date was Augu
- st 13\, 2026.\nSource for the decision: https://www.accessdata.fda.gov/dru
- gsatfda_docs/appletter/2026/220496Orig1s000ltr.pdf\nSource for the date: h
- ttps://www.sec.gov/Archives/edgar/data/1521036/000119312525268103/lnth-ex9
- 9_1.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/LNTH-2026-08-13\nAl
- l-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20260814T193712Z
-URL:https://www.pdufa.bio/fda-decision/LNTH-2026-08-13
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:pdufa-f0ee45736d4c828610de@pdufa.bio
-DTSTAMP:20260817T211814Z
-DTSTART;VALUE=DATE:20260813
-DTEND;VALUE=DATE:20260814
-SUMMARY:BMY FDA decision (Approved): iberdomide\, daratumumab\, and dexamet
- hasone vs. daratumumab\, bortezomib\, and dexamethasone - (EXCALIBER RRMM)
-DESCRIPTION:iberdomide\, daratumumab\, and dexamethasone vs. daratumumab\, 
- bortezomib\, and dexamethasone - (EXCALIBER RRMM)\, Bristol-Myers Squibb C
- ompany (BMY).\nFDA decision: Approved. Decision date on record: August 13\
- , 2026. The PDUFA goal date was August 17\, 2026.\nSource for the decision
- : https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221075Orig
- 1s000ltr.pdf\nSource for the date: https://www.sec.gov/Archives/edgar/data
- /14272/000001427226000020/bmy-20260630.htm\npdufa.bio: https://www.pdufa.b
- io/fda-decision/BMY-2026-08-13\nAll-day\, on the US Eastern date. Facts on
- ly\, not investment advice.
-LAST-MODIFIED:20260817T211814Z
-URL:https://www.pdufa.bio/fda-decision/BMY-2026-08-13
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:pdufa-6958fd774e638d7475c7@pdufa.bio
 DTSTAMP:20260818T181459Z
 DTSTART;VALUE=DATE:20260819
