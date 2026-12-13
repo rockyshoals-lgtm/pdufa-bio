@@ -1292,6 +1292,12 @@ export default {
    "st": "Upcoming",
    "url": "/pdufa/AZN-orpathys-tagrisso-saffron"
   },
+  "pdufa_azn_2027-06-30_sone-ve": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/AZN-sonesitatug-vedotin-clarity-gastric01"
+  },
   "pdufa_bayry_2026-11-09_asundexian": {
    "dcd": "2026-11-09",
    "oc": "Approved",

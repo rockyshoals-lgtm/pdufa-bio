@@ -133,15 +133,15 @@
 },
 "pdufa_site_src/calendar/index.html": {
 "date": "2026-12-13",
-"hash": "710aad2bcb6a267f",
+"hash": "0f6936a0c3f4b8cc",
 "hv": 3,
-"ts": "2026-12-13T16:57:40-05:00"
+"ts": "2026-12-13T18:15:24-05:00"
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-13",
-"hash": "3397e0c4a79d0948",
+"hash": "d4b7517f0f7098de",
 "hv": 3,
-"ts": "2026-12-13T16:57:38-05:00"
+"ts": "2026-12-13T18:15:22-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -151,9 +151,9 @@
 },
 "pdufa_site_src/condition/cancer/index.html": {
 "date": "2026-12-13",
-"hash": "a3f5622694c829a6",
+"hash": "796eba41d3fe724a",
 "hv": 3,
-"ts": "2026-12-13T16:57:40-05:00"
+"ts": "2026-12-13T18:15:24-05:00"
 },
 "pdufa_site_src/condition/cardiovascular/index.html": {
 "date": "2026-12-13",
@@ -181,9 +181,9 @@
 },
 "pdufa_site_src/condition/index.html": {
 "date": "2026-12-13",
-"hash": "b223bfc22f233cf1",
+"hash": "d4cb5d51d52d3c56",
 "hv": 3,
-"ts": "2026-12-13T16:57:40-05:00"
+"ts": "2026-12-13T18:15:24-05:00"
 },
 "pdufa_site_src/condition/infectious-disease/index.html": {
 "date": "2026-12-11",
@@ -8866,9 +8866,9 @@
 },
 "pdufa_site_src/drug/index.html": {
 "date": "2026-12-13",
-"hash": "33f75579f9479b3b",
+"hash": "3eb381ab08d35f7e",
 "hv": 3,
-"ts": "2026-12-13T16:57:45-05:00"
+"ts": "2026-12-13T18:15:28-05:00"
 },
 "pdufa_site_src/drug/inlexzo/index.html": {
 "date": "2026-12-09",
@@ -11706,10 +11706,10 @@
 "ts": "2026-12-11T14:49:49-05:00"
 },
 "pdufa_site_src/drug/sonesitatug-vedotin/index.html": {
-"date": "2026-12-09",
-"hash": "50a04f4d53d48ecc",
+"date": "2026-12-13",
+"hash": "47d723acafde7acf",
 "hv": 3,
-"ts": "2026-12-09T03:20:08-05:00"
+"ts": "2026-12-13T18:15:30-05:00"
 },
 "pdufa_site_src/drug/sonrotoclax/index.html": {
 "date": "2026-12-13",
@@ -18534,9 +18534,9 @@
 },
 "pdufa_site_src/index.html": {
 "date": "2026-12-13",
-"hash": "59dbb546d37a1fc3",
+"hash": "a1de4d072376489f",
 "hv": 3,
-"ts": "2026-12-13T16:57:38-05:00"
+"ts": "2026-12-13T18:15:21-05:00"
 },
 "pdufa_site_src/learn/accelerated-approval-explained/index.html": {
 "date": "2026-11-27",
@@ -18989,6 +18989,11 @@
 "hash": "003030f377332e53",
 "hv": 3
 },
+"pdufa_site_src/pdufa/AZN-sonesitatug-vedotin-clarity-gastric01/index.html": {
+"date": "2026-12-13",
+"hash": "e6fd6820633264c8",
+"hv": 3
+},
 "pdufa_site_src/pdufa/AZN-ultomiris/index.html": {
 "date": "2026-12-08",
 "hash": "bc975f7cf50ccc59",
@@ -18997,9 +19002,9 @@
 },
 "pdufa_site_src/pdufa/AZN/index.html": {
 "date": "2026-12-13",
-"hash": "8db230a8f16bbdd9",
+"hash": "161d3d68d448d906",
 "hv": 3,
-"ts": "2026-12-13T16:57:41-05:00"
+"ts": "2026-12-13T18:15:24-05:00"
 },
 "pdufa_site_src/pdufa/BAYRY-hyrnuo/index.html": {
 "date": "2026-12-08",
@@ -20344,15 +20349,15 @@
 },
 "pdufa_site_src/screener/index.html": {
 "date": "2026-12-13",
-"hash": "9d2d25aed5fdf605",
+"hash": "a9d72ce8ecb5bced",
 "hv": 3,
-"ts": "2026-12-13T16:57:43-05:00"
+"ts": "2026-12-13T18:15:27-05:00"
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-13",
-"hash": "1cc3084a50e1d979",
+"hash": "46833af404930dcc",
 "hv": 3,
-"ts": "2026-12-13T16:57:46-05:00"
+"ts": "2026-12-13T18:15:30-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-10",
@@ -20832,9 +20837,9 @@
 },
 "pdufa_site_src/ticker/AZN/index.html": {
 "date": "2026-12-13",
-"hash": "34a20bbd8bad935a",
+"hash": "5eb06b2397b0947c",
 "hv": 3,
-"ts": "2026-12-13T16:57:39-05:00"
+"ts": "2026-12-13T18:15:23-05:00"
 },
 "pdufa_site_src/ticker/BAYRY/index.html": {
 "date": "2026-12-10",

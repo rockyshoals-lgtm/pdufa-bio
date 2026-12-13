@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 742,
-"last_sha": "d9effe84fac9a791d42c99ed9275eb7af6754ebe",
-"last_ts": "2026-12-13 16:29 ET",
+"versions": 744,
+"last_sha": "068454fea779f7f30bad2f34455aa5caccd0bea9",
+"last_ts": "2026-12-13 17:06 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -45378,6 +45378,18 @@
 "name": "ORKA-001 EVERLAST-A Phase 2a 52-week data",
 "st_was": "Guided",
 "st_now": "Guided"
+},
+{
+"sha": "16c14b35f2b4eb33ea6201ebc7318c87bc6195d2",
+"ts": "2026-12-13 16:50 ET",
+"id": "pdufa_azn_2027-06-30_sone-ve",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "AZN",
+"name": "Sonesitatug vedotin (Sone-Ve) - (CLARITY-Gastric01)",
+"st_was": "",
+"st_now": "Upcoming"
 }
 ]
 }
