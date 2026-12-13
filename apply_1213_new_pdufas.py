@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
-"""apply_1213_new_pdufas.py -- AstraZeneca Orpathys + Tagrisso NDA, PDUFA in Q2 2027 (2026-12-13).
+"""apply_1213_new_pdufas.py -- AstraZeneca Orpathys + Tagrisso NDA and Sone-Ve BLA, PDUFAs in Q2 2027 (2026-12-13).
+
+Second row (Sone-Ve, AstraZeneca release 2026-11-19) added the same day from a sweep lead the thread confirmed.
 
 OMW sweep, 2026-12-13: sponsor releases Nov 20 - Dec 13, 2026 searched for newly announced PDUFA dates and
 diffed against api/v1/dataset.mjs. One new row. AstraZeneca states the date to the QUARTER only ("anticipated
@@ -31,10 +33,16 @@ NOTE = ("Found 2026-12-13 by an OMW sweep of sponsor releases (Nov 20 - Dec 13, 
 
 # id suffix, name, ta, slug, filed indication (<=120), date note
 META = {
-    "AZN": ("azn_2027-06-30_orpathys",
+    "AZN-orpathys": ("azn_2027-06-30_orpathys",
             "Orpathys (savolitinib) + Tagrisso (osimertinib) - (SAFFRON)",
             "Oncology", "AZN-orpathys-tagrisso-saffron",
             "EGFR-mutated NSCLC with MET overexpression or amplification, after progression on Tagrisso",
+            "AstraZeneca stated the PDUFA date to the quarter only (Q2 2027). The row is keyed to the quarter's "
+            "last day as a sort key only; it is not a stated goal day."),
+    "AZN-sone-ve": ("azn_2027-06-30_sone-ve",
+            "Sonesitatug vedotin (Sone-Ve) - (CLARITY-Gastric01)",
+            "Oncology", "AZN-sonesitatug-vedotin-clarity-gastric01",
+            "2L+ CLDN18.2-positive advanced gastric, GEJ or oesophageal adenocarcinoma",
             "AstraZeneca stated the PDUFA date to the quarter only (Q2 2027). The row is keyed to the quarter's "
             "last day as a sort key only; it is not a stated goal day."),
 }
@@ -56,7 +64,7 @@ for rec in recs:
     if rec.get("rt_verdict") not in ("CONFIRMED", "FIX"):
         continue
     tk = rec["ticker"]
-    sfx, name, ta, slug, filed, dnote = META[tk]
+    sfx, name, ta, slug, filed, dnote = META[rec["meta_key"]]
     assert len(filed) <= 120, tk
     assert rec.get("goal_precision") == "quarter" and rec["goal_date"] == sfx.split("_")[1], (tk, rec["goal_date"])
     rid = "pdufa_" + sfx

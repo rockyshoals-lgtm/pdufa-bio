@@ -52133,5 +52133,43 @@ export default [
     }
    ]
   }
+ },
+ {
+  "id": "pdufa_azn_2027-06-30_sone-ve",
+  "t": "AZN",
+  "company": "AstraZeneca/Alexion",
+  "d": "2027-06-30",
+  "dp": "quarter",
+  "dm": "2027-06",
+  "name": "Sonesitatug vedotin (Sone-Ve) - (CLARITY-Gastric01)",
+  "type": "PDUFA",
+  "ta": "Oncology",
+  "cap": "Large",
+  "st": "Upcoming",
+  "ua": "2026-12-13T21:28:44Z",
+  "url": "/pdufa/AZN-sonesitatug-vedotin-clarity-gastric01",
+  "_d": {
+   "indication": "2nd and later line CLDN18.2-positive (at least 25% of tumour cells) locally advanced or metastatic gastric, GEJ or oesophageal adenocarcinoma (CLARITY-Gastric01 Phase III)",
+   "event_slug": "AZN-sonesitatug-vedotin-clarity-gastric01",
+   "source": "AstraZeneca press release 2026-11-19 (BLA accepted, Priority Review)",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/sonesitatug-vedotin-granted-priority-review-us-for-2nd-later-line-treatment-patients-with-cldn182-positive-advanced-gastric-gej-cancers.html",
+   "source_quote": "The Prescription Drug User Fee Act date, the FDA action date for their regulatory decision, … is anticipated during the second quarter of 2027.",
+   "source_note": "Found 2026-12-13 by an OMW sweep of sponsor releases (Nov 20 - Dec 13, 2026) and re-opened on the sponsor's own site; the quarter is the sponsor's own statement.",
+   "date_note": "AstraZeneca stated the PDUFA date to the quarter only (Q2 2027). The row is keyed to the quarter's last day as a sort key only; it is not a stated goal day.",
+   "goal_date": "Q2 2027 (quarter stated by the sponsor)",
+   "app_type": "BLA",
+   "app_type_quote": "AstraZeneca's Biologics License Application (BLA) for sonesitatug vedotin (Sone-Ve) has been accepted",
+   "filed_indication": "2L+ CLDN18.2-positive advanced gastric, GEJ or oesophageal adenocarcinoma",
+   "indication_quote": "locally advanced or metastatic gastric cancer, gastroesophageal junction (GEJ) cancer or oesophageal adenocarcinoma (EAC) … Claudin 18.2 (CLDN18.2) expression on at least 25% of tumour cells",
+   "review_type": "priority",
+   "verified_at": "2026-12-13",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "note": "created 2026-12-13 from the sponsor's own statement (press release 2026-11-19): quarter only"
+    }
+   ]
+  }
  }
 ];
