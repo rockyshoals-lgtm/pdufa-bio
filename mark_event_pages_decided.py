@@ -150,7 +150,11 @@ def archive_candidates(archive, tk, drug_part, doc0):
     if not drug_part:
         return []
     dtoks = toks(drug_part)
-    tm = re.search(r"<title[^>]*>[A-Z]{1,6} PDUFA date:\s*(.+?),\s*[A-Z][a-z]{2}", doc0)
+    # 2026-12-13 (AZN Orpathys, Q2 2027): a quarter window ("..., Q2 2027 | pdufa.bio") did not end this
+    # pattern, so (.+?) ran through the whole <head> and its words ("with") matched an unrelated archive
+    # approval (CALQUENCE "with venetoclax", Feb 20, 2026), stamped on a pending page. The title is one line
+    # with no tag in it, and a quarter label ends it like a month does.
+    tm = re.search(r"<title[^>]*>[A-Z]{1,6} PDUFA date:\s*([^<]+?),\s*(?:[A-Z][a-z]{2}|Q[1-4]\b)", doc0)
     ttoks = toks(tm.group(1)) if tm else set()
     gm = re.search(r'<div class="kv"><span>FDA PDUFA target date</span><b>(\d{4}-\d{2}-\d{2})</b>',
                    doc0)
@@ -166,6 +170,13 @@ def archive_candidates(archive, tk, drug_part, doc0):
         y, mo = int(mm.group(2)), _MONTHS.index(mm.group(1)) + 1
         goal_lo = dt.date(y, mo, 1)
         goal = (dt.date(y + (mo == 12), mo % 12 + 1, 1) - dt.timedelta(days=1))
+    # A QUARTER TARGET IS STILL A TARGET (2026-12-13, AZN Orpathys "Q2 2027"): bound the window by the quarter.
+    qm = None if (gm or mm) else re.search(r'<div class="kv"><span>FDA PDUFA target date</span><b>Q([1-4]) (\d{4})',
+                                           doc0)
+    if qm:
+        y, q = int(qm.group(2)), int(qm.group(1))
+        goal_lo = dt.date(y, 3 * q - 2, 1)
+        goal = (dt.date(y + (q == 4), (3 * q) % 12 + 1, 1) - dt.timedelta(days=1))
     today = dt.date.today()
     out = []
     for date, outcome, drug in archive.get(tk, []):
@@ -522,7 +533,7 @@ def main():
                 # Alias gap: slug carries the generic (florquinitau), the dataset the
                 # code name (MK-6240). The page TITLE is machine-written from the
                 # dataset name at creation, so match event-name tokens against it.
-                tm = re.search(r"<title[^>]*>[A-Z]{1,6} PDUFA date:\s*(.+?),"
+                tm = re.search(r"<title[^>]*>[A-Z]{1,6} PDUFA date:\s*([^<]+?),"
                                r"\s*[A-Z][a-z]{2}", doc0)
                 ttoks = dtoks_of(tm.group(1)) if tm else set()
                 cands = [r for r in tk_cands if ttoks & dtoks_of(r.get("name"))]
