@@ -1992,6 +1992,61 @@
    "source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-imaavy-nipocalimab-aahu-achieved-and-maintained-hemoglobin-improvements-with-a-60-steroid-reduction-through-nearly-one-year-in-warm-autoimmune-hemolytic-anemia-302964928.html",
    "guided_window": "2026-12-13",
    "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_onc_2026-12-12-zanubrutin-2",
+   "t": "ONC",
+   "drug": "zanubrutinib (BRUKINSA)",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "BeOne Medicines reported this readout on 2026-12-13: “BeOne Presents Unprecedented Data at ASH 2026 Demonstrating Durable Disease Control and Deep Responses Across the CLL Treatment Continuum” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-Data-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-Across-the-CLL-Treatment-Continuum",
+   "guided_window": "2026-12-12",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_onc_2026-12-12-zanubrutin-3",
+   "t": "ONC",
+   "drug": "zanubrutinib (BRUKINSA)",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "BeOne Medicines reported this readout on 2026-12-13: “BeOne Presents Unprecedented Data at ASH 2026 Demonstrating Durable Disease Control and Deep Responses Across the CLL Treatment Continuum” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-Data-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-Across-the-CLL-Treatment-Continuum",
+   "guided_window": "2026-12-12",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_onc_2026-12-12-zanubrutin-4",
+   "t": "ONC",
+   "drug": "zanubrutinib + venetoclax",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "BeOne Medicines reported this readout on 2026-12-13: “BeOne Presents Unprecedented Data at ASH 2026 Demonstrating Durable Disease Control and Deep Responses Across the CLL Treatment Continuum” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-Data-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-Across-the-CLL-Treatment-Continuum",
+   "guided_window": "2026-12-12",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_gern_2026-12-12",
+   "t": "GERN",
+   "drug": "imetelstat (RYTELO) + ruxolitinib",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "Geron Corporation reported this readout on 2026-12-13: “Geron Corporation Announces Six Presentations at ASH 2026 that Highlight Telomerase Inhibition Across Hematologic Malignancies” (company press release (GlobeNewswire, read on StockTitan copy)).",
+   "source_url": "https://www.stocktitan.net/news/GERN/geron-corporation-announces-six-presentations-at-ash-2026-that-b00nrjr3c0r4.html",
+   "guided_window": "2026-12-12",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_gild_2026-12-13-gamgertami",
+   "t": "GILD",
+   "drug": "gamgertamig (CM336/OM336)",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "Lakefront Biotherapeutics reported this readout on 2026-12-13: “Lakefront Biotherapeutics Presents Updated Gamgertamig Data at the 2026 American Society of Hematology Meeting” (developer press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/13/3420363/0/en/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting.html",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
   }
  ]
 }
