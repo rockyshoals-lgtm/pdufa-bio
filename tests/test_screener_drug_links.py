@@ -7,7 +7,9 @@ name as plain text. This fails if:
   1. a server-rendered row with no page of its own leaves its drug unlinked although readout_links.drug_page
      finds a page for it (the link is the fix);
   2. a /drug link in the rows points at a page that is not on disk, or at a drug page that never names the
-     row's company (a shared first word landing on another company's drug);
+     row's company (a shared first word landing on another company's drug). The company link counts as
+     /ticker/<TK> or the page vercel.json redirects it to (/ticker/SLS -> /sls), since unredirect_internal_links.py
+     rewrites redirected links to the page that serves;
   3. the workflow stops running build_screener_rows.py after build_drug_pages.py (a link to a page the build
      removed would ship for a day).
 PLANT=nolink strips the drug links from the page under test; PLANT=noworkflow drops the second pass. Both FAIL.
@@ -29,6 +31,7 @@ sys.path.insert(0, HERE)
 SITE = os.path.join(HERE, "pdufa_site_src")
 from readout_links import drug_page  # noqa: E402
 from build_screener_rows import esc  # noqa: E402
+from unredirect_internal_links import final, redirect_map  # noqa: E402
 
 
 def main():
@@ -51,6 +54,15 @@ def main():
     for r in rows:
         by_key.setdefault((str(r.get("t") or ""), esc(r.get("name") or "")[:52]), r)
 
+    # unredirect_internal_links.py rewrites a company link that vercel.json redirects (/ticker/SLS -> /sls) to the
+    # page that serves, so a drug page names its company by either href (Dec 13: /drug/sls009 links /sls).
+    red = redirect_map(json.load(open(os.path.join(SITE, "vercel.json"), encoding="utf-8")))
+
+    def company_hrefs(tk):
+        own = f"/ticker/{tk}"
+        end = final(own, red)
+        return {own} | ({end} if end else set())
+
     bad, linked = [], 0
     for tr in re.findall(r"<tr>(.*?)</tr>", block, re.S):
         cells = re.findall(r"<td>(.*?)</td>", tr, re.S)
@@ -65,8 +77,10 @@ def main():
             p = os.path.join(SITE, *u.strip("/").split("/"), "index.html")
             if not os.path.isfile(p):
                 bad.append(f"{tk}: {u} is not a built page")
-            elif f'href="/ticker/{tk}"' not in open(p, encoding="utf-8", errors="replace").read():
-                bad.append(f"{tk}: {u} never names {tk}")
+            else:
+                page = open(p, encoding="utf-8", errors="replace").read()
+                if not any(f'href="{h}"' in page for h in company_hrefs(tk)):
+                    bad.append(f"{tk}: {u} never names {tk}")
         elif not a:
             r = by_key.get((tk, cell))
             if r is not None and drug_page(r):
