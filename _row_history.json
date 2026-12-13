@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 740,
-"last_sha": "c3e930ad8de3074084abeca744f06b6773ae9551",
-"last_ts": "2026-12-13 13:13 ET",
+"versions": 742,
+"last_sha": "d9effe84fac9a791d42c99ed9275eb7af6754ebe",
+"last_ts": "2026-12-13 16:29 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -45318,6 +45318,66 @@
 "name": "zanubrutinib + venetoclax, SEQUOIA arm D 4-year follow-up across TP53 aberration and…",
 "st_was": "Guided",
 "st_now": "Reported"
+},
+{
+"sha": "d9effe84fac9a791d42c99ed9275eb7af6754ebe",
+"ts": "2026-12-13 16:29 ET",
+"id": "pdufa_azn_2027-06-30_orpathys",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "AZN",
+"name": "Orpathys (savolitinib) + Tagrisso (osimertinib) - (SAFFRON)",
+"st_was": "",
+"st_now": "Upcoming"
+},
+{
+"sha": "d9effe84fac9a791d42c99ed9275eb7af6754ebe",
+"ts": "2026-12-13 16:29 ET",
+"id": "readout_orka_2026-12-31",
+"field": "d",
+"old": "2026-12-31",
+"new": "2026-12-14",
+"t": "ORKA",
+"name": "ORKA-001 EVERLAST-A Phase 2a 52-week data",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "d9effe84fac9a791d42c99ed9275eb7af6754ebe",
+"ts": "2026-12-13 16:29 ET",
+"id": "readout_orka_2026-12-31",
+"field": "dp",
+"old": "month",
+"new": "day",
+"t": "ORKA",
+"name": "ORKA-001 EVERLAST-A Phase 2a 52-week data",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "d9effe84fac9a791d42c99ed9275eb7af6754ebe",
+"ts": "2026-12-13 16:29 ET",
+"id": "readout_orka_2026-12-31",
+"field": "url",
+"old": "https://www.globenewswire.com/news-release/2026/11/09/3398930/0/en/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+"new": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-host-conference-call-report-week-52-data-orka",
+"t": "ORKA",
+"name": "ORKA-001 EVERLAST-A Phase 2a 52-week data",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "d9effe84fac9a791d42c99ed9275eb7af6754ebe",
+"ts": "2026-12-13 16:29 ET",
+"id": "readout_orka_2026-12-31",
+"field": "source_url",
+"old": "https://www.globenewswire.com/news-release/2026/11/09/3398930/0/en/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+"new": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-host-conference-call-report-week-52-data-orka",
+"t": "ORKA",
+"name": "ORKA-001 EVERLAST-A Phase 2a 52-week data",
+"st_was": "Guided",
+"st_now": "Guided"
 }
 ]
 }

@@ -4399,6 +4399,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/savolitinib",
+   "destination": "/drug/orpathys",
+   "permanent": true
+  },
+  {
    "source": "/drug/scy-770-phase",
    "destination": "/drug/scy-770",
    "permanent": true
