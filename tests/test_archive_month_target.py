@@ -7,7 +7,10 @@ lupus nephritis approval. The page states no day, so archive_candidates() skippe
 /decisions named that approval "Gazyva" (it read "price-only" before) the brand token matched. This fails if:
   1. a "Mon YYYY" target lets through an archive approval far older than ARCHIVE_EARLY_WINDOW before that month;
   2. a "Mon YYYY" target blocks a recent approval inside the window (the fix must not hide real decisions);
-  3. a day-dated target or a "Not announced" page changes behaviour.
+  3. a day-dated target or a "Not announced" page changes behaviour;
+  4. (2026-12-13) a "Qn YYYY" target lets an old approval through, or a title that names no month lets the
+     drug-name match run past </title> into the description (AZN Orpathys, "Q2 2027", took the Feb 2026
+     "CALQUENCE ... with venetoclax" approval through the description's word "with").
 PLANT=nomonth removes the month parse; it must FAIL.
 
     python tests/test_archive_month_target.py
@@ -45,6 +48,17 @@ def main():
 
     def got(target):
         return sorted(c["dcd"] for c in K.archive_candidates(arch, "ZZQ", "widgetmab", page(target)))
+
+    q = (tgt.month - 1) // 3 + 1
+    quarter = f"Q{q} {tgt.year}"
+    qpage = ('<title>ZZQ PDUFA date: Widgetmab, ' + quarter + ' | pdufa.bio</title>'
+             '<meta name="description" content="treated with care">'
+             f'<div class="kv"><span>FDA PDUFA target date</span><b>{quarter}</b></div>')
+    arch2 = dict(arch, ZZQ=arch["ZZQ"] + [(old, "ap", "Othermab with care")])
+    gq = sorted(c["dcd"] for c in K.archive_candidates(arch2, "ZZQ", "widgetmab", qpage))
+    if gq != [recent]:
+        print(f"FAIL\n  quarter target {quarter}: candidates {gq}, want {[recent]}")
+        return 1
 
     cases = [
         (f"month target {month}", month, [recent]),

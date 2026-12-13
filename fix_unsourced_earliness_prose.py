@@ -144,7 +144,9 @@ def main():
         if mon:
             # the link wraps its text in <b>: <a class="cta" href="..."><b>All November 2026
             # PDUFA dates &rarr;</b></a>
-            doc = re.sub(r'<a[^>]*href="/calendar/\d{4}/' + mon.lower()
+            # 2026-12-13: the withdrawn goal's own YEAR. Any year took /pdufa/AZN-orpathys-tagrisso-saffron's
+            # "All June 2027 PDUFA dates" link for another AZN row's withdrawn June goal.
+            doc = re.sub(r'<a[^>]*href="/calendar/' + goal[:4] + '/' + mon.lower()
                          + r'"[^>]*>.*?</a>', "", doc, flags=re.S)
         if doc != orig:
             n += 1

@@ -150,7 +150,9 @@ def archive_candidates(archive, tk, drug_part, doc0):
     if not drug_part:
         return []
     dtoks = toks(drug_part)
-    tm = re.search(r"<title[^>]*>[A-Z]{1,6} PDUFA date:\s*(.+?),\s*[A-Z][a-z]{2}", doc0)
+    # 2026-12-13: the drug part stays inside <title>. "AZN PDUFA date: Orpathys, Q2 2027" has no ", Mon" so
+    # (.+?) ran on into the meta description, and its word "with" matched "CALQUENCE ... with venetoclax".
+    tm = re.search(r"<title[^>]*>[A-Z]{1,6} PDUFA date:\s*([^<]+?),\s*(?:[A-Z][a-z]{2}|Q[1-4] \d{4})", doc0)
     ttoks = toks(tm.group(1)) if tm else set()
     gm = re.search(r'<div class="kv"><span>FDA PDUFA target date</span><b>(\d{4}-\d{2}-\d{2})</b>',
                    doc0)
@@ -166,6 +168,13 @@ def archive_candidates(archive, tk, drug_part, doc0):
         y, mo = int(mm.group(2)), _MONTHS.index(mm.group(1)) + 1
         goal_lo = dt.date(y, mo, 1)
         goal = (dt.date(y + (mo == 12), mo % 12 + 1, 1) - dt.timedelta(days=1))
+    # A QUARTER TARGET IS A TARGET TOO (2026-12-13): /pdufa/AZN-orpathys-tagrisso-saffron states "Q2 2027" and,
+    # unbounded, took the Feb 20, 2026 Calquence approval as its own.
+    qm = None if (gm or mm) else re.search(r'<div class="kv"><span>FDA PDUFA target date</span><b>Q([1-4]) (\d{4})</b>', doc0)
+    if qm:
+        y, q = int(qm.group(2)), int(qm.group(1))
+        goal_lo = dt.date(y, 3 * q - 2, 1)
+        goal = (dt.date(y + (q == 4), (3 * q) % 12 + 1, 1) - dt.timedelta(days=1))
     today = dt.date.today()
     out = []
     for date, outcome, drug in archive.get(tk, []):
@@ -415,6 +424,8 @@ def main():
                and str(r.get("st", "")).lower() == "decided" and r.get("dcd")]
     archive = load_archive()
     hand = load_hand_links()
+    pending_urls = {str(r.get("url") or "") for r in rows if r.get("type") == "PDUFA"
+                    and str(r.get("st", "")).lower() not in ("decided", "withdrawn")}
     # 2026-12-08 red team (RHHBY-gazyva-pmn): enrich_event_pages.py writes the sibling note
     # ("Also under FDA review from ...: Gazyva, Dec 2026") on PENDING pages only and never
     # revisits a decided one, so the note outlived the sibling's own decision. A decided page's
@@ -522,7 +533,7 @@ def main():
                 # Alias gap: slug carries the generic (florquinitau), the dataset the
                 # code name (MK-6240). The page TITLE is machine-written from the
                 # dataset name at creation, so match event-name tokens against it.
-                tm = re.search(r"<title[^>]*>[A-Z]{1,6} PDUFA date:\s*(.+?),"
+                tm = re.search(r"<title[^>]*>[A-Z]{1,6} PDUFA date:\s*([^<]+?),"
                                r"\s*[A-Z][a-z]{2}", doc0)
                 ttoks = dtoks_of(tm.group(1)) if tm else set()
                 cands = [r for r in tk_cands if ttoks & dtoks_of(r.get("name"))]
@@ -553,6 +564,10 @@ def main():
                         continue
                     kept.append(r)
                 cands = kept
+            if not cands and f"/pdufa/{slug}" in pending_urls:
+                # 2026-12-13: a page a PENDING dataset row links is that row's event; the dataset says it is
+                # undecided, so no archive decision may be stamped on it (Orpathys Q2 2027 took Calquence's).
+                continue
             if not cands:
                 # Archive fallback (2026-09-06): the dataset never held this event.
                 cands = archive_candidates(archive, tk, drug_part, doc0)
