@@ -2047,6 +2047,39 @@
    "source_url": "https://www.globenewswire.com/news-release/2026/12/13/3420363/0/en/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting.html",
    "guided_window": "2026-12-13",
    "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_crsp_2026-12-31-zugocabtag",
+   "t": "CRSP",
+   "drug": "Zugocabtagene geleucel (zugo-cel)",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "CRISPR Therapeutics AG reported this readout on 2026-12-13: “CRISPR Therapeutics Presents Clinical Data for Zugocabtagene Geleucel (Zugo-cel) in Relapsed or Refractory Large B-Cell Lymphoma at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/13/3420387/0/en/crispr-therapeutics-presents-clinical-data-for-zugocabtagene-geleucel-zugo-cel-in-relapsed-or-refractory-large-b-cell-lymphoma-at-the-68th-american-society-of-hematology-ash-annual.html",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_kura_2026-12-13",
+   "t": "KURA",
+   "drug": "ziftomenib + fludarabine and cytarabine",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "Kura Oncology, Inc. reported this readout on 2026-12-13: “Kura Oncology and Kyowa Kirin Announce Presentation of First Results From Phase 1 Trial of Ziftomenib Plus Intensive Chemotherapy in R/R Pediatric Acute Leukemia at ASH 2026” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/13/3420384/35186/en/kura-oncology-and-kyowa-kirin-announce-presentation-of-first-results-from-phase-1-trial-of-ziftomenib-plus-intensive-chemotherapy-in-r-r-pediatric-acute-leukemia-at-ash-2026.html",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_jnj_2026-12-13",
+   "t": "JNJ",
+   "drug": "bleximenib (menin inhibitor)",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "Johnson & Johnson reported this readout on 2026-12-13: “Johnson & Johnson reports strong remission rates in relapsed or refractory acute myeloid leukemia with bleximenib, an investigational menin inhibitor” (company press release (PR Newswire)).",
+   "source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor-302966165.html",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
   }
  ]
 }

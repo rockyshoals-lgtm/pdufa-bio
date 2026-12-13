@@ -26991,13 +26991,13 @@ export default [
   "company": "CRISPR Therapeutics AG",
   "d": "2026-12-13",
   "dp": "day",
-  "name": "Zugocabtagene geleucel (zugo-cel) Phase 1/2 clinical data presented (ASH 2026 oral\u2026",
+  "name": "Zugocabtagene geleucel (zugo-cel) Phase 1/2 clinical data presented (ASH 2026 oral…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395391/0/en/crispr-therapeutics-to-present-clinical-data-from-zugo-cel-in-large-b-cell-lymphoma-at-the-68th-american-society-of-hematology-ash-annual-meeting-and-exposition.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/13/3420387/0/en/crispr-therapeutics-presents-clinical-data-for-zugocabtagene-geleucel-zugo-cel-in-relapsed-or-refractory-large-b-cell-lymphoma-at-the-68th-american-society-of-hematology-ash-annual.html",
+  "ua": "2026-12-13T23:48:11Z",
   "_d": {
    "nct_id": null,
    "indication": "highly refractory large B-cell lymphoma",
@@ -27022,10 +27022,17 @@ export default [
     {
      "date": "2026-12-13",
      "changed": "2026-11-26",
-     "why": "Re-sourced to the company's newest statement (press release 2026-11-04): \u201cDecember 13, 2026, 5:15 p.m. CST (ASH oral)\u201d. Was 2026-12-31 (year)."
+     "why": "Re-sourced to the company's newest statement (press release 2026-11-04): “December 13, 2026, 5:15 p.m. CST (ASH oral)”. Was 2026-12-31 (year)."
+    },
+    {
+     "date": "2026-12-13",
+     "changed": "2026-12-13",
+     "why": "The company's release of 2026-12-13 reports this readout; a reported row carries the day it was reported. Was 2026-12-13 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as B-cell malignancies"
+   "ta_basis": "Company release: indication stated as B-cell malignancies",
+   "review": "CRISPR Therapeutics AG reported this readout on 2026-12-13: “CRISPR Therapeutics Presents Clinical Data for Zugocabtagene Geleucel (Zugo-cel) in Relapsed or Refractory Large B-Cell Lymphoma at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/13/3420387/0/en/crispr-therapeutics-presents-clinical-data-for-zugocabtagene-geleucel-zugo-cel-in-relapsed-or-refractory-large-b-cell-lymphoma-at-the-68th-american-society-of-hematology-ash-annual.html"
   }
  },
  {
@@ -33818,13 +33825,13 @@ export default [
   "company": "Kura Oncology, Inc.",
   "d": "2026-12-13",
   "dp": "day",
-  "name": "ziftomenib + fludarabine and cytarabine ITCC-101/APAL2020K, Phase 1 first results, ASH\u2026",
+  "name": "ziftomenib + fludarabine and cytarabine ITCC-101/APAL2020K, Phase 1 first results, ASH…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395401/35186/en/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-inhibitor-clinical-data-at-ash-2026.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/13/3420384/35186/en/kura-oncology-and-kyowa-kirin-announce-presentation-of-first-results-from-phase-1-trial-of-ziftomenib-plus-intensive-chemotherapy-in-r-r-pediatric-acute-leukemia-at-ash-2026.html",
+  "ua": "2026-12-13T23:48:11Z",
   "_d": {
    "nct_id": null,
    "indication": "pediatric relapsed/refractory acute leukemia (KMT2A-r, NUP98-r or NPM1-m)",
@@ -33846,9 +33853,16 @@ export default [
     {
      "date": "2026-12-13",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-13",
+     "changed": "2026-12-13",
+     "why": "The company's release of 2026-12-13 reports this readout; a reported row carries the day it was reported. Was 2026-12-13 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as pediatric relapsed/refractory acute leukemia (KMT2A-r, NUP98-r or NPM1-m)"
+   "ta_basis": "Company release: indication stated as pediatric relapsed/refractory acute leukemia (KMT2A-r, NUP98-r or NPM1-m)",
+   "review": "Kura Oncology, Inc. reported this readout on 2026-12-13: “Kura Oncology and Kyowa Kirin Announce Presentation of First Results From Phase 1 Trial of Ziftomenib Plus Intensive Chemotherapy in R/R Pediatric Acute Leukemia at ASH 2026” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/13/3420384/35186/en/kura-oncology-and-kyowa-kirin-announce-presentation-of-first-results-from-phase-1-trial-of-ziftomenib-plus-intensive-chemotherapy-in-r-r-pediatric-acute-leukemia-at-ash-2026.html"
   }
  },
  {
@@ -36131,13 +36145,13 @@ export default [
   "company": "Johnson & Johnson",
   "d": "2026-12-13",
   "dp": "day",
-  "name": "bleximenib (menin inhibitor) cAMeLot-1 Phase 2 (abstract #0661) topline Phase 2 interim\u2026",
+  "name": "bleximenib (menin inhibitor) cAMeLot-1 Phase 2 (abstract #0661) topline Phase 2 interim…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
-  "ua": "2026-11-26T23:19:37Z",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor-302966165.html",
+  "ua": "2026-12-13T23:48:11Z",
   "_d": {
    "nct_id": null,
    "indication": "relapsed/refractory acute myeloid leukemia",
@@ -36149,18 +36163,25 @@ export default [
    "guided_label": "Dec. 13, 2026, 4:30 - 4:45 PM CST (ASH oral)",
    "guided_form": "presentation",
    "guided_filed": "2026-11-10",
-   "guidance_text": "Dec. 13, 2026 4:30 \u2013 4:45 PM",
+   "guidance_text": "Dec. 13, 2026 4:30 – 4:45 PM",
    "source_url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
    "source": "company guidance (company release)",
    "readout_described": "topline Phase 2 interim analysis, ASH 2026 oral presentation",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same chart: abstract #0661 oral, 'Topline results from the Phase 2 cAMeLot-1 study'; cell reads 'Dec. 13, 2026' / '4:30 \u2013 4:45 PM' with CST only in the column header, so quote needs correcting. J&J's 2026-11-10 release calls it the 'First presentation of topline Phase 2 interim analysis from the\u2026",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same chart: abstract #0661 oral, 'Topline results from the Phase 2 cAMeLot-1 study'; cell reads 'Dec. 13, 2026' / '4:30 – 4:45 PM' with CST only in the column header, so quote needs correcting. J&J's 2026-11-10 release calls it the 'First presentation of topline Phase 2 interim analysis from the…",
    "date_history": [
     {
      "date": "2026-12-13",
      "note": "created 2026-11-26 from the company's own statement (presentation 2026-11-10)"
+    },
+    {
+     "date": "2026-12-13",
+     "changed": "2026-12-13",
+     "why": "The company's release of 2026-12-13 reports this readout; a reported row carries the day it was reported. Was 2026-12-13 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as relapsed/refractory acute myeloid leukemia"
+   "ta_basis": "Company release: indication stated as relapsed/refractory acute myeloid leukemia",
+   "review": "Johnson & Johnson reported this readout on 2026-12-13: “Johnson & Johnson reports strong remission rates in relapsed or refractory acute myeloid leukemia with bleximenib, an investigational menin inhibitor” (company press release (PR Newswire)).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor-302966165.html"
   }
  },
  {
