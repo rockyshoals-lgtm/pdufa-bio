@@ -34020,7 +34020,7 @@ export default [
   "ta": "Hematology",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.stocktitan.net/news/GERN/geron-corporation-announces-six-presentations-at-ash-2026-that-b00nrjr3c0r4.html",
+  "url": "https://ir.geron.com/news-releases/news-release-details/geron-corporation-announces-six-presentations-ash-2026-highlight",
   "ua": "2026-12-13T17:37:20Z",
   "_d": {
    "nct_id": null,
@@ -34051,8 +34051,8 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as intermediate-1/2 or high-risk myelofibrosis",
-   "review": "Geron Corporation reported this readout on 2026-12-13: “Geron Corporation Announces Six Presentations at ASH 2026 that Highlight Telomerase Inhibition Across Hematologic Malignancies” (company press release (GlobeNewswire, read on StockTitan copy)).",
-   "reported_source_url": "https://www.stocktitan.net/news/GERN/geron-corporation-announces-six-presentations-at-ash-2026-that-b00nrjr3c0r4.html"
+   "review": "Geron Corporation reported this readout on 2026-12-13: “Geron Corporation Announces Six Presentations at ASH 2026 that Highlight Telomerase Inhibition Across Hematologic Malignancies” (company press release (investor site, GlobeNewswire)).",
+   "reported_source_url": "https://ir.geron.com/news-releases/news-release-details/geron-corporation-announces-six-presentations-ash-2026-highlight"
   }
  },
  {
