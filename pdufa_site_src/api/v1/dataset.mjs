@@ -22221,9 +22221,9 @@ export default [
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/exhibit9912026q3pressrelea.htm",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/moderna-presents-updated-phase-1%2f2-data-for-investigational-multipl-1552554",
+  "ua": "2026-12-13T01:22:00Z",
   "_d": {
    "nct_id": null,
    "indication": null,
@@ -22244,8 +22244,15 @@ export default [
     {
      "date": "2026-12-12",
      "note": "created 2026-11-17 from the company's own statement (8-K EX-99.1 2026-11-06)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
-   ]
+   ],
+   "review": "Moderna, Inc. reported this readout on 2026-12-12: “Moderna Presents Updated Phase 1/2 Data for Investigational Multiplexed T-Cell Engager Therapy, mRNA-2808, at 2026 American Society of Hematology Annual Meeting” (company press release (ACCESS Newswire)).",
+   "reported_source_url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/moderna-presents-updated-phase-1%2f2-data-for-investigational-multipl-1552554"
   }
  },
  {
@@ -23110,13 +23117,13 @@ export default [
   "company": "Legend Biotech Corp",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "Ciltacabtagene autoleucel (CARVYKTI) CARTITUDE-4 subgroup analyses Durable survival\u2026",
+  "name": "Ciltacabtagene autoleucel (CARVYKTI) CARTITUDE-4 subgroup analyses Durable survival…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395361/0/en/legend-biotech-to-showcase-carvykti-leadership-and-next-generation-cell-therapy-innovation-at-ash-2026.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://investors.legendbiotech.com/news-releases/news-release-details/legend-biotech-announces-new-carvyktir-data-reinforcing-durable",
+  "ua": "2026-12-13T01:22:00Z",
   "_d": {
    "nct_id": null,
    "indication": "Relapsed/refractory multiple myeloma (daratumumab-refractory subgroup)",
@@ -23125,10 +23132,10 @@ export default [
    "trial": "CARTITUDE-4 subgroup analyses",
    "guided_precision": "day",
    "guided_window": "2026-12-12",
-   "guided_label": "Dec 12, 2026, 3:15\u20133:30 PM",
+   "guided_label": "Dec 12, 2026, 3:15–3:30 PM",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "First report of durable survival outcomes with ciltacabtagene autoleucel (cilta-cel) in patients with daratumumab-refractory\u2026",
+   "guidance_text": "First report of durable survival outcomes with ciltacabtagene autoleucel (cilta-cel) in patients with daratumumab-refractory…",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395361/0/en/legend-biotech-to-showcase-carvykti-leadership-and-next-generation-cell-therapy-innovation-at-ash-2026.html",
    "source": "company guidance (company release)",
    "readout_described": "Durable survival outcomes, ASH 2026 oral #276",
@@ -23137,10 +23144,17 @@ export default [
     {
      "date": "2026-12-12",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
    ],
    "ta_basis": "Company release: indication stated as Relapsed/refractory multiple myeloma (daratumumab-refractory subgroup)",
-   "date_quote": "Date: Dec 12, 2026 ... Time: 3:15\u20133:30 PM"
+   "date_quote": "Date: Dec 12, 2026 ... Time: 3:15–3:30 PM",
+   "review": "Legend Biotech Corporation reported this readout on 2026-12-12: “Legend Biotech Announces New CARVYKTI® Data Reinforcing Durable Outcomes in Earlier-Line Multiple Myeloma…” (company press release (investor site, GlobeNewswire)).",
+   "reported_source_url": "https://investors.legendbiotech.com/news-releases/news-release-details/legend-biotech-announces-new-carvyktir-data-reinforcing-durable"
   }
  },
  {
@@ -27477,9 +27491,9 @@ export default [
   "type": "Readout",
   "ta": "Hematology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395409/0/en/disc-medicine-announces-multiple-presentations-across-portfolio-at-the-68th-american-society-of-hematology-ash-annual-meeting.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-presents-updated-positive-phase-2-rally-mf-data",
+  "ua": "2026-12-13T01:22:00Z",
   "_d": {
    "nct_id": null,
    "indication": "anemia of myelofibrosis",
@@ -27491,7 +27505,7 @@ export default [
    "guided_label": "Saturday, December 12, 2:15-2:30pm EST (ASH oral)",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Saturday, December 12, 2:15 \u2013 2:30pm EST",
+   "guidance_text": "Saturday, December 12, 2:15 – 2:30pm EST",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395409/0/en/disc-medicine-announces-multiple-presentations-across-portfolio-at-the-68th-american-society-of-hematology-ash-annual-meeting.html",
    "source": "company guidance (company release)",
    "readout_described": "efficacy results, ASH oral",
@@ -27504,11 +27518,18 @@ export default [
     {
      "date": "2026-12-12",
      "changed": "2026-11-26",
-     "why": "Re-sourced to the company's newest statement (press release 2026-11-04): \u201cSaturday, December 12, 2:15-2:30pm EST (ASH oral)\u201d. Was 2026-12-31 (month)."
+     "why": "Re-sourced to the company's newest statement (press release 2026-11-04): “Saturday, December 12, 2:15-2:30pm EST (ASH oral)”. Was 2026-12-31 (month)."
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
    ],
    "ta_basis": "Company release: indication stated as Anemia of myelofibrosis",
-   "date_quote": "Saturday, December 12, 2:15 \u2013 2:30pm EST"
+   "date_quote": "Saturday, December 12, 2:15 – 2:30pm EST",
+   "review": "Disc Medicine, Inc. reported this readout on 2026-12-12: “Disc Medicine Presents Updated Positive Phase 2 RALLY-MF Data of Selcodebart in Anemia of Myelofibrosis…” (company press release (investor site, GlobeNewswire)).",
+   "reported_source_url": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-presents-updated-positive-phase-2-rally-mf-data"
   }
  },
  {
@@ -33927,13 +33948,13 @@ export default [
   "company": "Rigel Pharmaceuticals, Inc.",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "R289 (dual IRAK 1/4 inhibitor) Phase 1b dose escalation/dose expansion study Phase 1b\u2026",
+  "name": "R289 (dual IRAK 1/4 inhibitor) Phase 1b dose escalation/dose expansion study Phase 1b…",
   "type": "Readout",
   "ta": "Hematology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.prnewswire.com/news-releases/rigel-announces-oral-presentation-of-phase-1b-data-for-r289-in-patients-with-lower-risk-mds-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition-302929341.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.rigel.com/investors/news-events/press-releases/detail/456/rigel-presents-updated-data-from-the-ongoing-phase-1b-study",
+  "ua": "2026-12-13T01:22:00Z",
   "_d": {
    "nct_id": null,
    "indication": "relapsed/refractory lower-risk MDS",
@@ -33945,19 +33966,26 @@ export default [
    "guided_label": "Saturday, December 12, 2026 3:00pm-3:15pm CT (ASH oral)",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Saturday, December 12, 2026 3:00pm \u2013 3:15pm",
+   "guidance_text": "Saturday, December 12, 2026 3:00pm – 3:15pm",
    "source_url": "https://www.prnewswire.com/news-releases/rigel-announces-oral-presentation-of-phase-1b-data-for-r289-in-patients-with-lower-risk-mds-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition-302929341.html",
    "source": "company guidance (company release)",
    "readout_described": "Phase 1b data, ASH oral, Publication #251",
-   "date_quote": "Saturday, December 12, 2026 3:00pm \u2013 3:15pm (Time (CT))",
+   "date_quote": "Saturday, December 12, 2026 3:00pm – 3:15pm (Time (CT))",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Rigel 11/04/2026 PR Newswire release: R289 Phase 1b dose escalation/expansion in R/R LR-MDS, Publication #251 oral, Saturday, December 12, 2026, 3:00-3:15pm CT.",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as relapsed/refractory lower-risk MDS"
+   "ta_basis": "Company release: indication stated as relapsed/refractory lower-risk MDS",
+   "review": "Rigel Pharmaceuticals, Inc. reported this readout on 2026-12-12: “Rigel Presents Updated Data from the Ongoing Phase 1b Study Evaluating R289 in Patients with Lower-Risk MDS…” (company press release (investor site, PR Newswire)).",
+   "reported_source_url": "https://www.rigel.com/investors/news-events/press-releases/detail/456/rigel-presents-updated-data-from-the-ongoing-phase-1b-study"
   }
  },
  {
@@ -35938,9 +35966,9 @@ export default [
   "type": "Readout",
   "ta": "Hematology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130823/tm2630160d1_ex99-1.htm",
-  "ua": "2026-11-26T23:19:37Z",
+  "st": "Reported",
+  "url": "https://investors.citytx.com/news-releases/news-release-details/city-therapeutics-presents-phase-1-data-city-fxi-and-nonclinical",
+  "ua": "2026-12-13T01:22:00Z",
   "_d": {
    "nct_id": null,
    "indication": "thromboembolic diseases",
@@ -35956,14 +35984,21 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130823/tm2630160d1_ex99-1.htm",
    "source": "company guidance (SEC filing)",
    "readout_described": "Phase 1 data, oral presentation at 68th ASH Annual Meeting",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened City EX-99.1 (2026-11-23): '...in an oral presentation at the 68th American Society of Hematology (ASH) Annual Meeting on December 12, 2026.' verbatim, CITY-FXI Phase 1 SAD data. City's 2026-11-04 release gives Abstract 189, presentation 2:30-2:45 p.m. CT (= 3:30-3:45 p.m. ET) on Dec 12 and\u2026",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened City EX-99.1 (2026-11-23): '...in an oral presentation at the 68th American Society of Hematology (ASH) Annual Meeting on December 12, 2026.' verbatim, CITY-FXI Phase 1 SAD data. City's 2026-11-04 release gives Abstract 189, presentation 2:30-2:45 p.m. CT (= 3:30-3:45 p.m. ET) on Dec 12 and…",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-11-26 from the company's own statement (8-K 2026-11-23)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
    ],
-   "ta_basis": "Sponsor SEC filing: indication stated as thromboembolic diseases"
+   "ta_basis": "Sponsor SEC filing: indication stated as thromboembolic diseases",
+   "review": "City Therapeutics reported this readout on 2026-12-12: “City Therapeutics Presents Phase 1 Data for CITY-FXI and Nonclinical Data for CITY-TFR2 at ASH” (company press release (investor site, GlobeNewswire)).",
+   "reported_source_url": "https://investors.citytx.com/news-releases/news-release-details/city-therapeutics-presents-phase-1-data-city-fxi-and-nonclinical"
   }
  },
  {
@@ -37257,13 +37292,13 @@ export default [
   "company": "Gilead Sciences, Inc.",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "anitocabtagene autoleucel (anito-cel) iMMagine-1 Phase 2 (registrational) iMMagine-1\u2026",
+  "name": "anitocabtagene autoleucel (anito-cel) iMMagine-1 Phase 2 (registrational) iMMagine-1…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
-  "ua": "2026-11-26T23:19:37Z",
+  "st": "Reported",
+  "url": "https://www.businesswire.com/news/home/20261211145322/en/Anito-cel-Shows-Durable-Disease-Control-as-Multiple-Myeloma-Data-Matures",
+  "ua": "2026-12-13T01:22:00Z",
   "_d": {
    "nct_id": null,
    "indication": "relapsed and/or refractory multiple myeloma",
@@ -37275,18 +37310,25 @@ export default [
    "guided_label": "Saturday, December 12, 2:30 - 2:45 PM CT (ASH oral)",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Saturday, December 12 ... 2:30 \u2013 2:45 PM",
+   "guidance_text": "Saturday, December 12 ... 2:30 – 2:45 PM",
    "source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
    "source": "company guidance (company release)",
    "readout_described": "iMMagine-1 data, oral presentation (#273) at ASH 2026",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the BusinessWire Gilead/Kite ASH release: under 'Oral Presentations', 'Abstract #273', title begins 'Updated Analysis of iMMagine-1, a Phase 2 Registrational Study', 'Saturday, December 12', '2:30 \u2013 2:45 PM'; page says 'Dates and times are listed in CT'. Fragments verbatim (en dash with\u2026",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the BusinessWire Gilead/Kite ASH release: under 'Oral Presentations', 'Abstract #273', title begins 'Updated Analysis of iMMagine-1, a Phase 2 Registrational Study', 'Saturday, December 12', '2:30 – 2:45 PM'; page says 'Dates and times are listed in CT'. Fragments verbatim (en dash with…",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as relapsed and/or refractory multiple myeloma"
+   "ta_basis": "Company release: indication stated as relapsed and/or refractory multiple myeloma",
+   "review": "Gilead Sciences, Inc. reported this readout on 2026-12-12: “Anito-cel Shows Durable Disease Control as Multiple Myeloma Data Matures” (company press release (Kite, a Gilead Company, Business Wire)).",
+   "reported_source_url": "https://www.businesswire.com/news/home/20261211145322/en/Anito-cel-Shows-Durable-Disease-Control-as-Multiple-Myeloma-Data-Matures"
   }
  },
  {
@@ -37295,13 +37337,13 @@ export default [
   "company": "Gilead Sciences, Inc.",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "anitocabtagene autoleucel (anito-cel) GEM-AnitoFIRST Phase 2 (PETHEMA Foundation)\u2026",
+  "name": "anitocabtagene autoleucel (anito-cel) GEM-AnitoFIRST Phase 2 (PETHEMA Foundation)…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
-  "ua": "2026-11-26T23:19:37Z",
+  "st": "Reported",
+  "url": "https://www.businesswire.com/news/home/20261211145322/en/Anito-cel-Shows-Durable-Disease-Control-as-Multiple-Myeloma-Data-Matures",
+  "ua": "2026-12-13T01:22:00Z",
   "_d": {
    "nct_id": null,
    "indication": "newly diagnosed multiple myeloma",
@@ -37313,18 +37355,25 @@ export default [
    "guided_label": "Saturday, December 12, 9:30 - 9:45 AM CT (ASH oral)",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Saturday, December 12 ... 9:30 \u2013 9:45 AM",
+   "guidance_text": "Saturday, December 12 ... 9:30 – 9:45 AM",
    "source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
    "source": "company guidance (company release)",
    "readout_described": "GEM-AnitoFIRST data, oral presentation (#6579) at ASH 2026",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Gilead release: under 'Oral Presentations', 'Abstract #6579', title begins 'Anitocabtagene Autoleucel Following Induction Therapy in Newly Diagnosed Multiple Myeloma', 'Saturday, December 12', '9:30 \u2013 9:45 AM', times in CT. Fragments verbatim. Abstract number 6579 is as printed on the page\u2026",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Gilead release: under 'Oral Presentations', 'Abstract #6579', title begins 'Anitocabtagene Autoleucel Following Induction Therapy in Newly Diagnosed Multiple Myeloma', 'Saturday, December 12', '9:30 – 9:45 AM', times in CT. Fragments verbatim. Abstract number 6579 is as printed on the page…",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as newly diagnosed multiple myeloma"
+   "ta_basis": "Company release: indication stated as newly diagnosed multiple myeloma",
+   "review": "Gilead Sciences, Inc. reported this readout on 2026-12-12: “Anito-cel Shows Durable Disease Control as Multiple Myeloma Data Matures” (company press release (Kite, a Gilead Company, Business Wire)).",
+   "reported_source_url": "https://www.businesswire.com/news/home/20261211145322/en/Anito-cel-Shows-Durable-Disease-Control-as-Multiple-Myeloma-Data-Matures"
   }
  },
  {
@@ -37497,9 +37546,9 @@ export default [
   "type": "Readout",
   "ta": "Hematology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
-  "ua": "2026-11-26T23:19:37Z",
+  "st": "Reported",
+  "url": "https://www.businesswire.com/news/home/20261212408794/en/Incyte-Announces-New-Data-Demonstrating-Robust-and-Sustained-Clinical-and-Molecular-Activity-of-INCA033989-in-Patients-with-Myelofibrosis-in-the-First-Line-Setting",
+  "ua": "2026-12-13T01:22:00Z",
   "_d": {
    "nct_id": null,
    "indication": "myelofibrosis (JAK-inhibitor naive)",
@@ -37511,18 +37560,25 @@ export default [
    "guided_label": "December 12, 2026; 4:00 - 4:15 p.m. CT",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "In JAK-Inhibitor Naive Patients with Myelofibrosis, Mutant CALR-Specific Monoclonal Antibody INCA033989 ... December 12, 2026; 4:00 \u2013 4:15 p.m. CT, 5:00 \u2013 5:15 p.m. ET",
+   "guidance_text": "In JAK-Inhibitor Naive Patients with Myelofibrosis, Mutant CALR-Specific Monoclonal Antibody INCA033989 ... December 12, 2026; 4:00 – 4:15 p.m. CT, 5:00 – 5:15 p.m. ET",
    "source_url": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
    "source": "company guidance (company release)",
    "readout_described": "ASH 2026 oral presentation, Publication 409",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Incyte investor ASH release (Nov 4, 2026): Publication 409 title 'In JAK-Inhibitor Naive Patients with Myelofibrosis, Mutant CALR-Specific Monoclonal Antibody INCA033989 Was Well Tolerated and Achieved Robust Spleen, Symptom, and Anemia Responses in Phase 1 Studies', date line 'December\u2026",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Incyte investor ASH release (Nov 4, 2026): Publication 409 title 'In JAK-Inhibitor Naive Patients with Myelofibrosis, Mutant CALR-Specific Monoclonal Antibody INCA033989 Was Well Tolerated and Achieved Robust Spleen, Symptom, and Anemia Responses in Phase 1 Studies', date line 'December…",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as myelofibrosis (JAK-inhibitor naive)"
+   "ta_basis": "Company release: indication stated as myelofibrosis (JAK-inhibitor naive)",
+   "review": "Incyte Corporation reported this readout on 2026-12-12: “Incyte Announces New Data Demonstrating Robust and Sustained Clinical and Molecular Activity of INCA033989…” (company press release (Business Wire)).",
+   "reported_source_url": "https://www.businesswire.com/news/home/20261212408794/en/Incyte-Announces-New-Data-Demonstrating-Robust-and-Sustained-Clinical-and-Molecular-Activity-of-INCA033989-in-Patients-with-Myelofibrosis-in-the-First-Line-Setting"
   }
  },
  {
@@ -38931,13 +38987,13 @@ export default [
   "company": "Lyell Immunopharma, Inc.",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "ronde-cel (rondecabtagene autoleucel) Phase 1/2 2L cohort Updated 2L cohort results, ASH\u2026",
+  "name": "ronde-cel (rondecabtagene autoleucel) Phase 1/2 2L cohort Updated 2L cohort results, ASH…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-present-positive-updated-ronde-cel-data-more",
-  "ua": "2026-11-27T00:25:55Z",
+  "st": "Reported",
+  "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-presents-updated-second-line-ronde-cel",
+  "ua": "2026-12-13T01:22:00Z",
   "_d": {
    "nct_id": null,
    "indication": "2L relapsed/refractory large B-cell lymphoma",
@@ -38953,14 +39009,21 @@ export default [
    "source_url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-present-positive-updated-ronde-cel-data-more",
    "source": "company guidance (company release)",
    "readout_described": "Updated 2L cohort results, ASH 2026 poster (Poster Abstract 2402)",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read same Lyell page. Block: 'Poster Abstract 2402'; 'Session: Saturday, December 12, 2026, 5:30 CST'; title covers 'predominantly primary refractory, second-line relapsed/refractory large B-cell lymphoma'. Body: 'Updated results, including longer follow-up, are expected to be presented at ASH\u2026",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read same Lyell page. Block: 'Poster Abstract 2402'; 'Session: Saturday, December 12, 2026, 5:30 CST'; title covers 'predominantly primary refractory, second-line relapsed/refractory large B-cell lymphoma'. Body: 'Updated results, including longer follow-up, are expected to be presented at ASH…",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as 2L relapsed/refractory large B-cell lymphoma"
+   "ta_basis": "Company release: indication stated as 2L relapsed/refractory large B-cell lymphoma",
+   "review": "Lyell Immunopharma, Inc. reported this readout on 2026-12-12: “Lyell Immunopharma Presents Updated Second-Line Ronde-Cel Clinical Data at ASH 2026 Demonstrating High Rates of Durable…” (company press release (investor site, GlobeNewswire)).",
+   "reported_source_url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-presents-updated-second-line-ronde-cel"
   }
  },
  {
@@ -46892,13 +46955,13 @@ export default [
   "company": "Legend Biotech Corp",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "ciltacabtagene autoleucel (CARVYKTI) Phase 3 CARTITUDE-4 Tumor burden at infusion vs\u2026",
+  "name": "ciltacabtagene autoleucel (CARVYKTI) Phase 3 CARTITUDE-4 Tumor burden at infusion vs…",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395361/0/en/legend-biotech-to-showcase-carvykti-leadership-and-next-generation-cell-therapy-innovation-at-ash-2026.html",
-  "ua": "2026-12-02T06:47:52Z",
+  "st": "Reported",
+  "url": "https://investors.legendbiotech.com/news-releases/news-release-details/legend-biotech-announces-new-carvyktir-data-reinforcing-durable",
+  "ua": "2026-12-13T01:22:00Z",
   "_d": {
    "nct_id": null,
    "indication": "Relapsed/refractory multiple myeloma",
@@ -46914,14 +46977,21 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395361/0/en/legend-biotech-to-showcase-carvykti-leadership-and-next-generation-cell-therapy-innovation-at-ash-2026.html",
    "source": "company guidance (company release)",
    "readout_described": "Tumor burden at infusion vs outcomes, ASH 2026 poster #2272",
-   "date_quote": "Dec 12, 2026 5:30\u20137:30 PM",
-   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Legend release (GlobeNewswire, Nov 4 2026) read: title verbatim, Poster #2272, session '655. Multiple Myeloma: Cellular Therapies: Poster I', 'Dec 12, 2026', '5:30\u20137:30 PM', MCCNO Hall F; day Dec 12 confirmed. No time zone printed anywhere for sessions. Release does not call it post hoc; only the\u2026",
+   "date_quote": "Dec 12, 2026 5:30–7:30 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Legend release (GlobeNewswire, Nov 4 2026) read: title verbatim, Poster #2272, session '655. Multiple Myeloma: Cellular Therapies: Poster I', 'Dec 12, 2026', '5:30–7:30 PM', MCCNO Hall F; day Dec 12 confirmed. No time zone printed anywhere for sessions. Release does not call it post hoc; only the…",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
-   ]
+   ],
+   "review": "Legend Biotech Corporation reported this readout on 2026-12-12: “Legend Biotech Announces New CARVYKTI® Data Reinforcing Durable Outcomes in Earlier-Line Multiple Myeloma…” (company press release (investor site, GlobeNewswire)).",
+   "reported_source_url": "https://investors.legendbiotech.com/news-releases/news-release-details/legend-biotech-announces-new-carvyktir-data-reinforcing-durable"
   }
  },
  {
@@ -50892,13 +50962,13 @@ export default [
   "company": "ELI LILLY & Co",
   "d": "2026-12-12",
   "dp": "day",
-  "name": "LY5830966 (formerly AJ1-11095) Phase 1 dose escalation and expansion Updated Phase 1\u2026",
+  "name": "LY5830966 (formerly AJ1-11095) Phase 1 dose escalation and expansion Updated Phase 1…",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html",
-  "ua": "2026-12-11T13:09:01Z",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/lilly-to-present-phase-1-findings-for-its-investigational-first-in-class-type-ii-jak2-inhibitor-in-patients-with-previously-treated-myelofibrosis-at-the-2026-ash-annual-meeting-302964966.html",
+  "ua": "2026-12-13T01:22:00Z",
   "_d": {
    "nct_id": null,
    "indication": "Myelofibrosis after a type I JAK2 inhibitor",
@@ -50915,14 +50985,21 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Updated Phase 1 results (ASH 2026 oral #241)",
    "date_quote": "Saturday, Dec. 12 | 2:00-2:15 p.m.",
-   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. WebFetch of the release: Oral #241, Session 634, cell 'Saturday, Dec. 12<br>2:00-2:15 p.m.' under header 'Session Date/Time (CST)', dated Dec. 2, 2026; title matched word for word. The release does contain 'Lilly will share updated results from the Phase 1 study of LY5830966 (formerly AJ1-11095)'.\u2026",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. WebFetch of the release: Oral #241, Session 634, cell 'Saturday, Dec. 12<br>2:00-2:15 p.m.' under header 'Session Date/Time (CST)', dated Dec. 2, 2026; title matched word for word. The release does contain 'Lilly will share updated results from the Phase 1 study of LY5830966 (formerly AJ1-11095)'.…",
    "nct_stated": "NCT06343805",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-02)"
+    },
+    {
+     "date": "2026-12-12",
+     "changed": "2026-12-12",
+     "why": "The company's release of 2026-12-12 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
-   ]
+   ],
+   "review": "Eli Lilly and Company reported this readout on 2026-12-12: “Lilly to present Phase 1 findings…” (company press release (PR Newswire)).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/lilly-to-present-phase-1-findings-for-its-investigational-first-in-class-type-ii-jak2-inhibitor-in-patients-with-previously-treated-myelofibrosis-at-the-2026-ash-annual-meeting-302964966.html"
   }
  },
  {
