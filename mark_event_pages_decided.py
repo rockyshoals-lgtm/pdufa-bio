@@ -426,6 +426,8 @@ def main():
                and str(r.get("st", "")).lower() == "decided" and r.get("dcd")]
     archive = load_archive()
     hand = load_hand_links()
+    pending_urls = {str(r.get("url") or "") for r in rows if r.get("type") == "PDUFA"
+                    and str(r.get("st", "")).lower() not in ("decided", "withdrawn")}
     # 2026-12-08 red team (RHHBY-gazyva-pmn): enrich_event_pages.py writes the sibling note
     # ("Also under FDA review from ...: Gazyva, Dec 2026") on PENDING pages only and never
     # revisits a decided one, so the note outlived the sibling's own decision. A decided page's
@@ -564,6 +566,11 @@ def main():
                         continue
                     kept.append(r)
                 cands = kept
+            if not cands and f"/pdufa/{slug}" in pending_urls:
+                # 2026-12-13: a page that a PENDING dataset row links is that row's event, and the dataset says it is
+                # undecided, so no archive decision is stamped on it (AZN Orpathys, Q2 2027, took Calquence's Feb 20
+                # approval through this fallback). The row's own decision reaches the page through the dataset.
+                continue
             if not cands:
                 # Archive fallback (2026-09-06): the dataset never held this event.
                 cands = archive_candidates(archive, tk, drug_part, doc0)
