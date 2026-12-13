@@ -34013,15 +34013,15 @@ export default [
   "id": "readout_gern_2026-12-12",
   "t": "GERN",
   "company": "Geron Corporation",
-  "d": "2026-12-12",
+  "d": "2026-12-13",
   "dp": "day",
   "name": "imetelstat (RYTELO) + ruxolitinib IMproveMF updated results, ASH poster",
   "type": "Readout",
   "ta": "Hematology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://ir.geron.com/news-releases/news-release-details/geron-corporation-present-data-highlighting-clinical-and",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://ir.geron.com/news-releases/news-release-details/geron-corporation-announces-six-presentations-ash-2026-highlight",
+  "ua": "2026-12-13T17:37:20Z",
   "_d": {
    "nct_id": null,
    "indication": "intermediate-1/2 or high-risk myelofibrosis",
@@ -34033,19 +34033,26 @@ export default [
    "guided_label": "Dec. 12, 2026; 5:30pm-7:30pm (ASH poster)",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Dec. 12, 2026; 5:30pm \u2013 7:30pm ET",
+   "guidance_text": "Dec. 12, 2026; 5:30pm – 7:30pm ET",
    "source_url": "https://ir.geron.com/news-releases/news-release-details/geron-corporation-present-data-highlighting-clinical-and",
    "source": "company guidance (company release)",
    "readout_described": "updated results, ASH poster",
-   "date_quote": "Dec. 12, 2026; 5:30pm \u2013 7:30pm ET",
+   "date_quote": "Dec. 12, 2026; 5:30pm – 7:30pm ET",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Geron IR 11/04/2026 release: poster #2013 'updated results from the IMproveMF trial' (imetelstat + ruxolitinib), Dec. 12, 2026 5:30-7:30pm (release labels ET).",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-13",
+     "changed": "2026-12-13",
+     "why": "The company's release of 2026-12-13 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as intermediate-1/2 or high-risk myelofibrosis"
+   "ta_basis": "Company release: indication stated as intermediate-1/2 or high-risk myelofibrosis",
+   "review": "Geron Corporation reported this readout on 2026-12-13: “Geron Corporation Announces Six Presentations at ASH 2026 that Highlight Telomerase Inhibition Across Hematologic Malignancies” (company press release (investor site, GlobeNewswire)).",
+   "reported_source_url": "https://ir.geron.com/news-releases/news-release-details/geron-corporation-announces-six-presentations-ash-2026-highlight"
   }
  },
  {
@@ -48377,15 +48384,15 @@ export default [
   "id": "readout_onc_2026-12-12-zanubrutin-2",
   "t": "ONC",
   "company": "BeOne Medicines Ltd.",
-  "d": "2026-12-12",
+  "d": "2026-12-13",
   "dp": "day",
-  "name": "zanubrutinib (BRUKINSA), MAGNOLIA + LTE1 Sustained benefit (long-term follow-up), ASH\u2026",
+  "name": "zanubrutinib (BRUKINSA), MAGNOLIA + LTE1 Sustained benefit (long-term follow-up), ASH…",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
-  "ua": "2026-12-02T07:10:20Z",
+  "st": "Reported",
+  "url": "https://www.businesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-Data-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-Across-the-CLL-Treatment-Continuum",
+  "ua": "2026-12-13T17:37:20Z",
   "_d": {
    "nct_id": null,
    "indication": "Relapsed/refractory marginal zone lymphoma",
@@ -48394,36 +48401,43 @@ export default [
    "trial": "MAGNOLIA + LTE1",
    "guided_precision": "day",
    "guided_window": "2026-12-12",
-   "guided_label": "December 12, 2026, 5:30\u20137:30 PM (ASH poster; table header\u2026",
+   "guided_label": "December 12, 2026, 5:30–7:30 PM (ASH poster; table header…",
    "guided_form": "press release",
    "guided_filed": "2026-11-30",
    "guidance_text": "Sustained benefit of zanubrutinib in relapsed/refractory marginal zone lymphoma: MAGNOLIA + LTE1",
    "source_url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
    "source": "company guidance (company release)",
    "readout_described": "Sustained benefit (long-term follow-up), ASH 2026 poster #1810",
-   "date_quote": "December 12, 2026, 5:30\u20137:30 PM",
-   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Re-opened BeOne's Business Wire release (id 20261130517964; page prints no date, Nov 30, 2026 taken from the release id; no IR copy found). Poster 1810: title matches quote verbatim (full title, not truncated), lead author, date and 'Presentation Details (CT)' header confirmed; CT to ET conversion\u2026",
+   "date_quote": "December 12, 2026, 5:30–7:30 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Re-opened BeOne's Business Wire release (id 20261130517964; page prints no date, Nov 30, 2026 taken from the release id; no IR copy found). Poster 1810: title matches quote verbatim (full title, not truncated), lead author, date and 'Presentation Details (CT)' header confirmed; CT to ET conversion…",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-30)"
+    },
+    {
+     "date": "2026-12-13",
+     "changed": "2026-12-13",
+     "why": "The company's release of 2026-12-13 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
-   ]
+   ],
+   "review": "BeOne Medicines reported this readout on 2026-12-13: “BeOne Presents Unprecedented Data at ASH 2026 Demonstrating Durable Disease Control and Deep Responses Across the CLL Treatment Continuum” (company press release (Business Wire)).",
+   "reported_source_url": "https://www.businesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-Data-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-Across-the-CLL-Treatment-Continuum"
   }
  },
  {
   "id": "readout_onc_2026-12-12-zanubrutin-3",
   "t": "ONC",
   "company": "BeOne Medicines Ltd.",
-  "d": "2026-12-12",
+  "d": "2026-12-13",
   "dp": "day",
-  "name": "zanubrutinib (BRUKINSA), SEQUOIA Survival outcomes vs matched general population, ASH\u2026",
+  "name": "zanubrutinib (BRUKINSA), SEQUOIA Survival outcomes vs matched general population, ASH…",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
-  "ua": "2026-12-02T07:10:20Z",
+  "st": "Reported",
+  "url": "https://www.businesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-Data-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-Across-the-CLL-Treatment-Continuum",
+  "ua": "2026-12-13T17:37:20Z",
   "_d": {
    "nct_id": null,
    "indication": "Treatment-naive chronic lymphocytic leukemia",
@@ -48432,36 +48446,43 @@ export default [
    "trial": "SEQUOIA",
    "guided_precision": "day",
    "guided_window": "2026-12-12",
-   "guided_label": "December 12, 2026, 5:30\u20137:30 PM (ASH poster; table header\u2026",
+   "guided_label": "December 12, 2026, 5:30–7:30 PM (ASH poster; table header…",
    "guided_form": "press release",
    "guided_filed": "2026-11-30",
    "guidance_text": "Survival outcomes of first-line treatment with zanubrutinib in chronic lymphocytic leukemia from SEQUOIA: Comparison with a matched general population",
    "source_url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
    "source": "company guidance (company release)",
    "readout_described": "Survival outcomes vs matched general population, ASH 2026 poster #2113",
-   "date_quote": "December 12, 2026, 5:30\u20137:30 PM",
+   "date_quote": "December 12, 2026, 5:30–7:30 PM",
    "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Re-opened BeOne's Business Wire release (id 20261130517964; page prints no date, Nov 30, 2026 taken from the release id; no IR copy found). Poster 2113 title, author, Dec 12 5:30-7:30 PM CT confirmed verbatim. Release never prints 'Phase 3' next to SEQUOIA, so trial label set to the name as printed.",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-30)"
+    },
+    {
+     "date": "2026-12-13",
+     "changed": "2026-12-13",
+     "why": "The company's release of 2026-12-13 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
-   ]
+   ],
+   "review": "BeOne Medicines reported this readout on 2026-12-13: “BeOne Presents Unprecedented Data at ASH 2026 Demonstrating Durable Disease Control and Deep Responses Across the CLL Treatment Continuum” (company press release (Business Wire)).",
+   "reported_source_url": "https://www.businesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-Data-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-Across-the-CLL-Treatment-Continuum"
   }
  },
  {
   "id": "readout_onc_2026-12-12-zanubrutin-4",
   "t": "ONC",
   "company": "BeOne Medicines Ltd.",
-  "d": "2026-12-12",
+  "d": "2026-12-13",
   "dp": "day",
-  "name": "zanubrutinib + venetoclax, SEQUOIA arm D 4-year follow-up across TP53 aberration and\u2026",
+  "name": "zanubrutinib + venetoclax, SEQUOIA arm D 4-year follow-up across TP53 aberration and…",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
-  "ua": "2026-12-02T07:10:20Z",
+  "st": "Reported",
+  "url": "https://www.businesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-Data-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-Across-the-CLL-Treatment-Continuum",
+  "ua": "2026-12-13T17:37:20Z",
   "_d": {
    "nct_id": null,
    "indication": "Treatment-naive CLL/SLL",
@@ -48470,21 +48491,28 @@ export default [
    "trial": "SEQUOIA arm D",
    "guided_precision": "day",
    "guided_window": "2026-12-12",
-   "guided_label": "December 12, 2026, 5:30\u20137:30 PM (ASH poster; table header\u2026",
+   "guided_label": "December 12, 2026, 5:30–7:30 PM (ASH poster; table header…",
    "guided_form": "press release",
    "guided_filed": "2026-11-30",
    "guidance_text": "Zanubrutinib plus venetoclax demonstrates durable efficacy across TP53 aberration and IGHV subgroups in treatment-naive chronic lymphocytic leukemia/small lymphocytic lymphoma: 4-year follow-up of SEQUOIA arm D",
    "source_url": "https://www.businesswire.com/news/home/20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hematology-Leadership-at-ASH-2026/",
    "source": "company guidance (company release)",
    "readout_described": "4-year follow-up across TP53 aberration and IGHV subgroups, ASH 2026 poster #2110",
-   "date_quote": "December 12, 2026, 5:30\u20137:30 PM",
-   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Re-opened BeOne's Business Wire release (id 20261130517964; page prints no date, Nov 30, 2026 taken from the release id; no IR copy found). Poster 2110: title matches quote verbatim (full title, not truncated), lead author, date and 'Presentation Details (CT)' header confirmed; CT to ET conversion\u2026",
+   "date_quote": "December 12, 2026, 5:30–7:30 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Re-opened BeOne's Business Wire release (id 20261130517964; page prints no date, Nov 30, 2026 taken from the release id; no IR copy found). Poster 2110: title matches quote verbatim (full title, not truncated), lead author, date and 'Presentation Details (CT)' header confirmed; CT to ET conversion…",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-30)"
+    },
+    {
+     "date": "2026-12-13",
+     "changed": "2026-12-13",
+     "why": "The company's release of 2026-12-13 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
-   ]
+   ],
+   "review": "BeOne Medicines reported this readout on 2026-12-13: “BeOne Presents Unprecedented Data at ASH 2026 Demonstrating Durable Disease Control and Deep Responses Across the CLL Treatment Continuum” (company press release (Business Wire)).",
+   "reported_source_url": "https://www.businesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-Data-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-Across-the-CLL-Treatment-Continuum"
   }
  },
  {
@@ -51914,9 +51942,9 @@ export default [
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
-  "ua": "2026-12-11T15:46:10Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/13/3420363/0/en/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting.html",
+  "ua": "2026-12-13T17:37:20Z",
   "_d": {
    "nct_id": null,
    "indication": "Relapsed/refractory autoimmune cytopenias",
@@ -51925,10 +51953,10 @@ export default [
    "trial": "Two Phase 1b studies",
    "guided_precision": "day",
    "guided_window": "2026-12-13",
-   "guided_label": "Sunday, December 13 | 6:00 \u2013 8:00 PM (CT)",
+   "guided_label": "Sunday, December 13 | 6:00 – 8:00 PM (CT)",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Initial global clinical experience with gamgertamig (CM336/OM336), a BCMAxCD3 T\u2011cell engager, in relapsed/refractory autoimmune cytopenias (AICs) in two parallel ongoing studies (NCT07083960, NCT07175493)",
+   "guidance_text": "Initial global clinical experience with gamgertamig (CM336/OM336), a BCMAxCD3 T‑cell engager, in relapsed/refractory autoimmune cytopenias (AICs) in two parallel ongoing studies (NCT07083960, NCT07175493)",
    "source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
    "source": "company guidance (company release)",
    "readout_described": "Initial clinical experience (ASH 2026 poster #3008)",
@@ -51939,8 +51967,15 @@ export default [
     {
      "date": "2026-12-13",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-13",
+     "changed": "2026-12-13",
+     "why": "The company's release of 2026-12-13 reports this readout; a reported row carries the day it was reported. Was 2026-12-13 (day)."
     }
-   ]
+   ],
+   "review": "Lakefront Biotherapeutics reported this readout on 2026-12-13: “Lakefront Biotherapeutics Presents Updated Gamgertamig Data at the 2026 American Society of Hematology Meeting” (developer press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/13/3420363/0/en/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting.html"
   }
  },
  {
