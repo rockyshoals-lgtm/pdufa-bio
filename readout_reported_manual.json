@@ -1871,6 +1871,127 @@
    "source_url": "https://www.rigel.com/investors/news-events/press-releases/detail/456/rigel-presents-updated-data-from-the-ongoing-phase-1b-study",
    "guided_window": "2026-12-12",
    "note": "readout mine 2026-12-12, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_cgem_2026-12-13",
+   "t": "CGEM",
+   "drug": "CLN-049 (FLT3xCD3 T cell engager)",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "Cullinan Therapeutics reported this readout on 2026-12-13: “Cullinan Therapeutics Announces Positive Updated Data from Phase 1 Dose Escalation Study of CLN-049 in Patients with R/R AML…” (company press release (investor site, GlobeNewswire)).",
+   "source_url": "https://investors.cullinantherapeutics.com/news-releases/news-release-details/cullinan-therapeutics-announces-positive-updated-data-phase-1",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_legn_2026-12-13",
+   "t": "LEGN",
+   "drug": "LB2501 (in vivo CD19/CD20 dual-targeting CAR-T)",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "Legend Biotech reported this readout on 2026-12-13: “Legend Biotech Presents Expanded LB2501 Data at ASH 2026 Showing Early Clinical Activity of CD19/CD20…” (company press release (investor site, GlobeNewswire)).",
+   "source_url": "https://investors.legendbiotech.com/news-releases/news-release-details/legend-biotech-presents-expanded-lb2501-data-ash-2026-showing",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_nrix_2026-12-15",
+   "t": "NRIX",
+   "drug": "bexobrutideg (NX-5948), BTK degrader",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "Nurix Therapeutics reported this readout on 2026-12-13: “Nurix Therapeutics Presents Updated Phase 1 Data at ASH 2026 Demonstrating Durable Responses to Bexobrutideg…” (company press release (investor site, GlobeNewswire)).",
+   "source_url": "https://ir.nurixtx.com/news-releases/news-release-details/nurix-therapeutics-presents-updated-phase-1-data-ash-2026",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_nvs_2026-12-13",
+   "t": "NVS",
+   "drug": "pelabresib + ruxolitinib",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "Novartis reported this readout on 2026-12-13: “Novartis pelabresib shows sustained clinical benefit at nearly 3 years in Phase III MANIFEST-2 study of first-line myelofibrosis” (company press release (novartis.com)).",
+   "source_url": "https://www.novartis.com/news/media-releases/novartis-pelabresib-shows-sustained-clinical-benefit-nearly-3-years-phase-iii-manifest-2-study-first-line-myelofibrosis",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_onc_2026-12-13",
+   "t": "ONC",
+   "drug": "tacabrutideg (BGB-16673)",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "BeOne Medicines reported this readout on 2026-12-13: “BeOne Presents Unprecedented Data at ASH 2026 Demonstrating Durable Disease Control and Deep Responses Across the CLL Treatment Continuum” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-Data-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-Across-the-CLL-Treatment-Continuum",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_onc_2026-12-13-sonrotocla",
+   "t": "ONC",
+   "drug": "sonrotoclax + zanubrutinib",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "BeOne Medicines reported this readout on 2026-12-13: “BeOne Presents Unprecedented Data at ASH 2026 Demonstrating Durable Disease Control and Deep Responses Across the CLL Treatment Continuum” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-Data-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-Across-the-CLL-Treatment-Continuum",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_onc_2026-12-13-zanubrutin-2",
+   "t": "ONC",
+   "drug": "zanubrutinib (BRUKINSA)",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "BeOne Medicines reported this readout on 2026-12-13: “BeOne Presents Unprecedented Data at ASH 2026 Demonstrating Durable Disease Control and Deep Responses Across the CLL Treatment Continuum” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-Data-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-Across-the-CLL-Treatment-Continuum",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_onc_2026-12-13-sonrotocla-2",
+   "t": "ONC",
+   "drug": "sonrotoclax + zanubrutinib",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "BeOne Medicines reported this readout on 2026-12-13: “BeOne Presents Unprecedented Data at ASH 2026 Demonstrating Durable Disease Control and Deep Responses Across the CLL Treatment Continuum” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-Data-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-Across-the-CLL-Treatment-Continuum",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_azn_2026-12-13",
+   "t": "AZN",
+   "drug": "acalabrutinib (Calquence) + venetoclax",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "AstraZeneca reported this readout on 2026-12-13: “New data reinforce CALQUENCE® as the leading backbone therapy for 1st-line chronic lymphocytic leukemia, offering durable outcomes and treatment flexibility” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261213189175/en/",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_azn_2026-12-13-acalabruti",
+   "t": "AZN",
+   "drug": "acalabrutinib (Calquence) + venetoclax ± obinutuzumab",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "AstraZeneca reported this readout on 2026-12-13: “New data reinforce CALQUENCE® as the leading backbone therapy for 1st-line chronic lymphocytic leukemia, offering durable outcomes and treatment flexibility” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261213189175/en/",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_jnj_2026-12-13-nipocalima",
+   "t": "JNJ",
+   "drug": "nipocalimab",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "Johnson & Johnson reported this readout on 2026-12-13: “Johnson & Johnson announces IMAAVY (nipocalimab-aahu) achieved and maintained hemoglobin improvements…” (company press release (PR Newswire)).",
+   "source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-imaavy-nipocalimab-aahu-achieved-and-maintained-hemoglobin-improvements-with-a-60-steroid-reduction-through-nearly-one-year-in-warm-autoimmune-hemolytic-anemia-302964928.html",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
   }
  ]
 }
