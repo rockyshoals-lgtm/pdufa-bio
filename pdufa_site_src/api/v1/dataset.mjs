@@ -31519,40 +31519,45 @@ export default [
   "id": "readout_orka_2026-12-31",
   "t": "ORKA",
   "company": "Oruka Therapeutics, Inc.",
-  "d": "2026-12-31",
-  "dp": "month",
+  "d": "2026-12-14",
+  "dp": "day",
   "name": "ORKA-001 EVERLAST-A Phase 2a 52-week data",
   "type": "Readout",
   "ta": "Dermatology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/09/3398930/0/en/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "url": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-host-conference-call-report-week-52-data-orka",
+  "ua": "2026-12-13T21:20:29Z",
   "_d": {
    "nct_id": null,
    "indication": "plaque psoriasis",
    "market_cap_usd": null,
    "program": "ORKA-001",
    "trial": "EVERLAST-A Phase 2a",
-   "guided_precision": "month",
-   "guided_window": "2026-12",
-   "guided_label": "December 2026",
+   "guided_precision": "day",
+   "guided_window": "2026-12-14",
+   "guided_label": "Monday, December 14, 2026 (webcast 8:00 a.m. ET)",
    "guided_form": "press release",
-   "guided_filed": "2026-11-09",
-   "guidance_text": "The Company expects to report 52-week data from EVERLAST-A in December 2026",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398930/0/en/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+   "guided_filed": "2026-12-11",
+   "guidance_text": "today announced it will report Week 52 data for ORKA-001 from the EVERLAST-A Phase 2a trial in moderate-to-severe plaque psoriasis",
+   "source_url": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-host-conference-call-report-week-52-data-orka",
    "source": "company guidance (company release)",
    "readout_described": "52-week data",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Oruka 11/9/2026 release: 'The Company expects to report 52-week data from EVERLAST-A in December 2026'; EVERLAST-A is Phase 2a. ORKA on Nasdaq; no data release yet through 11/26.",
+   "red_team": "2026-12-13: source re-opened by an independent red-team pass; quote, program, timing and date checked. Thread opened ir.orukatx.com release 2026-12-13: headline, dateline 'MENLO PARK, Calif., Dec. 11, 2026 (GLOBE NEWSWIRE)', Phase 2a, indication and the 8:00 a.m. ET webcast sentence read on the page; a subagent found the same release on stocktitan independently.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-09)"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-13",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-11): “Monday, December 14, 2026 (webcast 8:00 a.m. ET)”. Was 2026-12-31 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as plaque psoriasis"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as plaque psoriasis",
+   "date_quote": "Oruka Therapeutics' live webcast of the EVERLAST-A results will begin on Monday, December 14, at 8:00 a.m. ET."
+  }
  },
  {
   "id": "readout_orka_2027-12-31",
@@ -52089,6 +52094,44 @@ export default [
    "seo_desc": "Lilly announced on December 11, 2026 that the FDA approved Foundayo (orforglipron) for adults with type 2 diabetes. Source: Lilly's release.",
    "runup_summary": null,
    "runup_note": "No run-up record: no usable daily closes around the decision"
+  }
+ },
+ {
+  "id": "pdufa_azn_2027-06-30_orpathys",
+  "t": "AZN",
+  "company": "AstraZeneca/Alexion",
+  "d": "2027-06-30",
+  "dp": "quarter",
+  "dm": "2027-06",
+  "name": "Orpathys (savolitinib) + Tagrisso (osimertinib) - (SAFFRON)",
+  "type": "PDUFA",
+  "ta": "Oncology",
+  "cap": "Large",
+  "st": "Upcoming",
+  "ua": "2026-12-13T21:20:10Z",
+  "url": "/pdufa/AZN-orpathys-tagrisso-saffron",
+  "_d": {
+   "indication": "EGFR-mutated non-small cell lung cancer with MET overexpression or amplification, after progression on Tagrisso (SAFFRON Phase III)",
+   "event_slug": "AZN-orpathys-tagrisso-saffron",
+   "source": "AstraZeneca press release 2026-11-30 (NDA accepted, Priority Review)",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/orpathys-plus-tagrisso-granted-priority-review-in-the-us-for-patients-with-met-driven-egfr-mutated-lung-cancer-after-progression-on-tagrisso.html",
+   "source_quote": "The Prescription Drug User Fee Act (PDUFA) date, the FDA action date for their regulatory decision, is anticipated during the second quarter of 2027.",
+   "source_note": "Found 2026-12-13 by an OMW sweep of sponsor releases (Nov 20 - Dec 13, 2026) and re-opened on the sponsor's own site; the quarter is the sponsor's own statement.",
+   "date_note": "AstraZeneca stated the PDUFA date to the quarter only (Q2 2027). The row is keyed to the quarter's last day as a sort key only; it is not a stated goal day.",
+   "goal_date": "Q2 2027 (quarter stated by the sponsor)",
+   "app_type": "NDA",
+   "app_type_quote": "AstraZeneca's New Drug Application (NDA) for Orpathys (savolitinib) plus Tagrisso (osimertinib) has been accepted",
+   "filed_indication": "EGFR-mutated NSCLC with MET overexpression or amplification, after progression on Tagrisso",
+   "indication_quote": "for the treatment of adult patients with locally advanced or metastatic epidermal growth factor receptor-mutated (EGFRm) non-small cell lung cancer (NSCLC) whose tumours have MET overexpression or amplification",
+   "review_type": "priority",
+   "verified_at": "2026-12-13",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "note": "created 2026-12-13 from the sponsor's own statement (press release 2026-11-30): quarter only"
+    }
+   ]
   }
  }
 ];

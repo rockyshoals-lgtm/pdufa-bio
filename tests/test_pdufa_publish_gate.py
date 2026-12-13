@@ -74,6 +74,8 @@ SPONSOR_HOSTS = {
     "SGIOY": ("shionogi.com",),
     # 2026-12-11: relacorilant goal-date extension cited to Corcept's own investor site
     "CORT": ("corcept.com",),
+    # 2026-12-13 (OMW sweep): Orpathys + Tagrisso NDA cited to AstraZeneca's own release
+    "AZN": ("astrazeneca.com",),
 }
 
 SUPP = re.compile(r"\bs(?:nda|bla)s?\b|\bsupplemental\s+(?:nda|bla|new drug application|biologics? license application)", re.I)
