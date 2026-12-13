@@ -3704,18 +3704,18 @@
    }
   },
   "readout_orka_2027-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-13",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398930/0/en/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-host-conference-call-report-week-52-data-orka",
+   "by": "manual",
+   "note": "Oruka's Dec 11, 2026 release (read on ir.orukatx.com 2026-12-13) is only the EVERLAST-A week 52 call notice for Dec 14; it says nothing new on this readout, so the Nov 9, 2026 guidance stands."
   },
   "readout_orka_2027-03-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-13",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398930/0/en/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-host-conference-call-report-week-52-data-orka",
+   "by": "manual",
+   "note": "Oruka's Dec 11, 2026 release (read on ir.orukatx.com 2026-12-13) is only the EVERLAST-A week 52 call notice for Dec 14; it says nothing new on this readout, so the Nov 9, 2026 guidance stands."
   },
   "readout_rlay_2026-12-14": {
    "checked": "2026-12-03",

@@ -1,0 +1,28 @@
+{
+ "_comment": "OMW 2026-12-13 bg: year-end readout sweep (48 Guided rows Dec 16 - Jan 31 checked against company releases Nov 15 - Dec 13). One row narrowed: Oruka set the EVERLAST-A week 52 report for Dec 14. Re-read on Oruka's own IR site by the thread.",
+ "rows": [
+  {
+   "rid": "bg-1",
+   "status": "tighten",
+   "existing_row_id": "readout_orka_2026-12-31",
+   "ticker": "ORKA",
+   "company": "Oruka Therapeutics, Inc.",
+   "drug": "ORKA-001 EVERLAST-A",
+   "indication": "plaque psoriasis",
+   "trial": "Phase 2a",
+   "readout": "52-week data",
+   "timing_stated": "Monday, December 14, 2026 (webcast 8:00 a.m. ET)",
+   "precision": "day",
+   "window_start": "2026-12-14",
+   "window_end": "2026-12-14",
+   "source_url": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-host-conference-call-report-week-52-data-orka",
+   "source_type": "press release",
+   "source_date": "2026-12-11",
+   "quote": "today announced it will report Week 52 data for ORKA-001 from the EVERLAST-A Phase 2a trial in moderate-to-severe plaque psoriasis",
+   "date_quote": "Oruka Therapeutics' live webcast of the EVERLAST-A results will begin on Monday, December 14, at 8:00 a.m. ET.",
+   "notes": "Dec 11, 2026 release (GLOBE NEWSWIRE, Menlo Park) sets the report day inside the existing December 2026 guidance; not a delay. Results not yet reported as of Dec 13. Drug and trial fields are written so the row keeps its name and its /drug/orka-001-everlast-a page.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Thread opened ir.orukatx.com release 2026-12-13: headline, dateline 'MENLO PARK, Calif., Dec. 11, 2026 (GLOBE NEWSWIRE)', Phase 2a, indication and the 8:00 a.m. ET webcast sentence read on the page; a subagent found the same release on stocktitan independently."
+  }
+ ]
+}
