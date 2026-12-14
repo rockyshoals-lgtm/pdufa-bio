@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 759,
-"last_sha": "d3e115f526926da276bbb46265a017a51a93617a",
-"last_ts": "2026-12-14 00:14 ET",
+"versions": 760,
+"last_sha": "f9e9de6f9306f8c41f39b6b0c01e33481496c864",
+"last_ts": "2026-12-14 00:51 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -45570,6 +45570,18 @@
 "name": "budoprutug (anti-CD19 monoclonal antibody) Phase 1b new data, ASH poster (3003)",
 "st_was": "Guided",
 "st_now": "Reported"
+},
+{
+"sha": "f9e9de6f9306f8c41f39b6b0c01e33481496c864",
+"ts": "2026-12-14 00:51 ET",
+"id": "conf_esmo io_2026-12-14",
+"field": "st",
+"old": "Scheduled",
+"new": "In progress",
+"t": "ESMO IO",
+"name": "ESMO Immuno-Oncology and Advanced Therapies Congress",
+"st_was": "Scheduled",
+"st_now": "In progress"
 }
 ]
 }

@@ -1,7 +1,7 @@
 {
  "held_since": "2026-12-14T05:32:24Z",
- "consecutive_held_runs": 1,
- "emailed_at": null,
+ "consecutive_held_runs": 2,
+ "emailed_at": "2026-12-14T09:31:13Z",
  "leads": [
   {
    "source": "fda_press",
@@ -94,5 +94,5 @@
   "sponsor_feed|pdufa_rhhby_2026-12-31_sle|https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste"
  ],
  "last_clear_run": "2026-12-11T14:59:06Z",
- "email_status": "mention-issue (already open)"
+ "email_status": "mention-issue"
 }
