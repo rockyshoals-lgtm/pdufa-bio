@@ -12228,9 +12228,9 @@ export default [
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.prnewswire.com/news-releases/curis-to-present-initial-data-from-the-takeaim-cll-study-on-december-14-2026-302958824.html",
-  "ua": "2026-12-07T16:52:55Z",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/curis-provides-initial-emavusertib-data-from-its-cll-study-302966228.html",
+  "ua": "2026-12-14T19:51:08Z",
   "_d": {
    "nct_id": {
     "nct": "NCT07271667",
@@ -12264,10 +12264,17 @@ export default [
     {
      "date": "2026-12-14",
      "changed": "2026-12-07",
-     "why": "Re-sourced to the company's newest statement (press release 2026-12-07): \u201cMonday, December 14, 2026, at 8:00 a.m. ET\u201d. Was 2026-12-31 (month)."
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-07): “Monday, December 14, 2026, at 8:00 a.m. ET”. Was 2026-12-31 (month)."
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-14",
+     "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
    ],
-   "date_quote": "December 14, 2026"
+   "date_quote": "December 14, 2026",
+   "review": "Curis, Inc. reported this readout on 2026-12-14: “Curis Provides Initial Emavusertib Data from its CLL Study” (company press release (PR Newswire)).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/curis-provides-initial-emavusertib-data-from-its-cll-study-302966228.html"
   }
  },
  {
@@ -20777,15 +20784,15 @@ export default [
   "id": "readout_cogt_2026-12-15",
   "t": "COGT",
   "company": "Cogent Biosciences",
-  "d": "2026-12-15",
-  "dp": "month",
+  "d": "2026-12-14",
+  "dp": "day",
   "name": "bezuclastinib SUMMIT sub-study First clinical results (poster) at ASH 2026",
   "type": "Readout",
   "ta": "Hematology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420739/0/en/cogent-biosciences-announces-new-clinical-results-from-summit-switch-study-at-2026-ash-annual-meeting.html",
+  "ua": "2026-12-14T19:51:08Z",
   "_d": {
    "nct_id": null,
    "indication": "nonadvanced systemic mastocytosis (switch from avapritinib)",
@@ -20806,11 +20813,17 @@ export default [
     {
      "date": "2026-12-15",
      "note": "created 2026-11-17 from the company's own statement (8-K EX-99.1 2026-11-05)"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-14",
+     "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-15 (month)."
     }
    ],
-   "ta_basis": "Sponsor SEC filing: indication stated as nonadvanced systemic mastocytosis (switch from avapritinib)"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Sponsor SEC filing: indication stated as nonadvanced systemic mastocytosis (switch from avapritinib)",
+   "review": "Cogent Biosciences, Inc. reported this readout on 2026-12-14: “Cogent Biosciences Announces New Clinical Results from SUMMIT Switch Study at 2026 ASH Annual Meeting” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420739/0/en/cogent-biosciences-announces-new-clinical-results-from-summit-switch-study-at-2026-ash-annual-meeting.html"
+  }
  },
  {
   "id": "readout_phvs_2027-03-31",
@@ -23592,9 +23605,9 @@ export default [
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261109298014/en/Immunome-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Update/",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://www.businesswire.com/news/home/20261214360007/en/",
+  "ua": "2026-12-14T19:51:08Z",
   "_d": {
    "nct_id": null,
    "indication": "oncology (hematologic; ASH dataset)",
@@ -23603,7 +23616,7 @@ export default [
    "trial": "Phase 1 trial of IM-1021",
    "guided_precision": "day",
    "guided_window": "2026-12-14",
-   "guided_label": "at the 2026 American Society of Hematology (ASH) Annual\u2026",
+   "guided_label": "at the 2026 American Society of Hematology (ASH) Annual…",
    "guided_form": "press release",
    "guided_filed": "2026-11-09",
    "guidance_text": "expects to present an updated dataset at the 2026 American Society of Hematology (ASH) Annual Meeting on December 14, 2026.",
@@ -23615,9 +23628,16 @@ export default [
     {
      "date": "2026-12-14",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-09)"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-14",
+     "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as oncology (hematologic; ASH dataset)"
+   "ta_basis": "Company release: indication stated as oncology (hematologic; ASH dataset)",
+   "review": "Immunome, Inc. reported this readout on 2026-12-14: “Immunome Presents Initial First-in-Human Clinical Data for IM-1021 in Advanced B-Cell Lymphomas at ASH 2026” (company press release (Business Wire)).",
+   "reported_source_url": "https://www.businesswire.com/news/home/20261214360007/en/"
   }
  },
  {
@@ -24176,13 +24196,13 @@ export default [
   "company": "Arvinas, Inc.",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "ARV-393 (zaloblideg, PROTAC BCL6 degrader) Phase 1 (early monotherapy dose-escalation\u2026",
+  "name": "ARV-393 (zaloblideg, PROTAC BCL6 degrader) Phase 1 (early monotherapy dose-escalation…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-present-preliminary-clinical-data-early-monotherapy-dose",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html",
+  "ua": "2026-12-14T19:51:08Z",
   "_d": {
    "nct_id": null,
    "indication": "relapsed/refractory non-Hodgkin lymphoma",
@@ -24198,7 +24218,7 @@ export default [
    "source_url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-present-preliminary-clinical-data-early-monotherapy-dose",
    "source": "company guidance (company release)",
    "readout_described": "Preliminary Phase 1 data at ASH 2026",
-   "red_team": "2026-11-17: date red team; source re-opened and checked against the company's newest disclosure. Q3 release (2026-11-03) verbatim: 'Submitted initial Phase 1 monotherapy dose escalation data for presentation at the 68th American Society of Hematology Annual Meeting (Dec. 12-15, 2026).' Newer Arvinas release 2026-11-04 gives the exact session: Poster, 'Session Date: Monday, December 14',\u2026",
+   "red_team": "2026-11-17: date red team; source re-opened and checked against the company's newest disclosure. Q3 release (2026-11-03) verbatim: 'Submitted initial Phase 1 monotherapy dose escalation data for presentation at the 68th American Society of Hematology Annual Meeting (Dec. 12-15, 2026).' Newer Arvinas release 2026-11-04 gives the exact session: Poster, 'Session Date: Monday, December 14',…",
    "date_history": [
     {
      "date": "2026-12-15",
@@ -24207,10 +24227,17 @@ export default [
     {
      "date": "2026-12-14",
      "changed": "2026-11-17",
-     "why": "Q3 release (2026-11-03) verbatim: 'Submitted initial Phase 1 monotherapy dose escalation data for presentation at the 68th American Society of Hematology Annual Meeting (Dec. 12-15, 2026).' Newer Arvinas release 2026-11-04 gives the exact session: Poster, 'Session Date: Monday, December 14',\u2026"
+     "why": "Q3 release (2026-11-03) verbatim: 'Submitted initial Phase 1 monotherapy dose escalation data for presentation at the 68th American Society of Hematology Annual Meeting (Dec. 12-15, 2026).' Newer Arvinas release 2026-11-04 gives the exact session: Poster, 'Session Date: Monday, December 14',…"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-14",
+     "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as relapsed/refractory non-Hodgkin lymphoma"
+   "ta_basis": "Company release: indication stated as relapsed/refractory non-Hodgkin lymphoma",
+   "review": "Arvinas, Inc. reported this readout on 2026-12-14: “Arvinas Announces Initial Data from Phase 1 Trial of ARV-393 (zaloblideg) Showing 53% ORR and 33% CR Rate in Patients with Nodal T-follicular Helper Cell Lymphoma of Angioimmunoblastic Type (nTFHL-AI)” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html"
   }
  },
  {
@@ -27493,9 +27520,9 @@ export default [
   "type": "Readout",
   "ta": "Hematology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402248/0/en/immix-biopharma-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3421085/0/en/at-ash-2026-oral-presentation-immix-biopharma-reports-positive-interim-phase-2-nxc-201-results-in-relapsed-refractory-al-amyloidosis.html",
+  "ua": "2026-12-14T19:51:08Z",
   "_d": {
    "nct_id": null,
    "indication": "Relapsed/refractory AL amyloidosis",
@@ -27517,9 +27544,16 @@ export default [
     {
      "date": "2026-12-14",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-12)"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-14",
+     "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Relapsed/refractory AL amyloidosis"
+   "ta_basis": "Company release: indication stated as Relapsed/refractory AL amyloidosis",
+   "review": "Immix Biopharma, Inc. reported this readout on 2026-12-14: “At ASH 2026 Oral Presentation, Immix Biopharma Reports Positive Interim Phase 2 NXC-201 Results in Relapsed/Refractory AL Amyloidosis” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421085/0/en/at-ash-2026-oral-presentation-immix-biopharma-reports-positive-interim-phase-2-nxc-201-results-in-relapsed-refractory-al-amyloidosis.html"
   }
  },
  {
@@ -32496,13 +32530,13 @@ export default [
   "company": "Corvus Pharmaceuticals, Inc.",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "soquelitinib Phase 2 (NIAID collaboration) ASH 2026 poster: Clinical assessment of\u2026",
+  "name": "soquelitinib Phase 2 (NIAID collaboration) ASH 2026 poster: Clinical assessment of…",
   "type": "Readout",
   "ta": "Immunology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://investor.corvuspharma.com/news-releases/news-release-details/corvus-pharmaceuticals-announces-initial-data-soquelitinib",
-  "ua": "2026-11-26T23:43:23Z",
+  "st": "Reported",
+  "url": "https://www.biospace.com/press-releases/corvus-pharmaceuticals-presents-initial-data-from-soquelitinib-clinical-trial-in-patients-with-autoimmune-lymphoproliferative-syndrome-alps",
+  "ua": "2026-12-14T19:51:08Z",
   "_d": {
    "nct_id": null,
    "indication": "autoimmune lymphoproliferative syndrome (ALPS)-FAS",
@@ -32511,14 +32545,14 @@ export default [
    "trial": "ALPS Phase 2 (NIAID collaboration)",
    "guided_precision": "day",
    "guided_window": "2026-12-14",
-   "guided_label": "Session Date: December 14, 2026; Session & Presentation\u2026",
+   "guided_label": "Session Date: December 14, 2026; Session & Presentation…",
    "guided_form": "company IR (GlobeNewswire release)",
    "guided_filed": "2026-11-04",
    "guidance_text": "Session Date: December 14, 2026",
    "source_url": "https://investor.corvuspharma.com/news-releases/news-release-details/corvus-pharmaceuticals-announces-initial-data-soquelitinib",
    "source": "company guidance (company release)",
-   "readout_described": "ASH 2026 poster: Clinical assessment of soquelitinib, an interleukin-2-inducible T cell kinase (ITK) inhibitor, for\u2026",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read the Corvus IR page (2026-11-04). Poster: 'Clinical assessment of soquelitinib, an interleukin-2-inducible T cell kinase (ITK) inhibitor, for treatment of autoimmune lymphoproliferative syndrome (ALPS)-FAS'. Session 203, Poster III, publication 4743. 'Session Date: December 14, 2026' (the\u2026",
+   "readout_described": "ASH 2026 poster: Clinical assessment of soquelitinib, an interleukin-2-inducible T cell kinase (ITK) inhibitor, for…",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read the Corvus IR page (2026-11-04). Poster: 'Clinical assessment of soquelitinib, an interleukin-2-inducible T cell kinase (ITK) inhibitor, for treatment of autoimmune lymphoproliferative syndrome (ALPS)-FAS'. Session 203, Poster III, publication 4743. 'Session Date: December 14, 2026' (the…",
    "date_history": [
     {
      "date": "2026-12-31",
@@ -32527,11 +32561,18 @@ export default [
     {
      "date": "2026-12-14",
      "changed": "2026-11-26",
-     "why": "Re-sourced to the company's newest statement (company IR (GlobeNewswire release) 2026-11-04): \u201cSession Date: December 14, 2026; Session & Presentation\u2026\u201d. Was 2026-12-31 (month)."
+     "why": "Re-sourced to the company's newest statement (company IR (GlobeNewswire release) 2026-11-04): “Session Date: December 14, 2026; Session & Presentation…”. Was 2026-12-31 (month)."
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-14",
+     "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
    ],
    "date_quote": "Annual Meeting & Exposition in December 2026",
-   "ta_basis": "Company release: indication stated as autoimmune lymphoproliferative syndrome"
+   "ta_basis": "Company release: indication stated as autoimmune lymphoproliferative syndrome",
+   "review": "Corvus Pharmaceuticals, Inc. reported this readout on 2026-12-14: “Corvus Pharmaceuticals Presents Initial Data from Soquelitinib Clinical Trial in Patients with Autoimmune Lymphoproliferative Syndrome (ALPS)” (company press release (GlobeNewswire, reprinted by BioSpace)).",
+   "reported_source_url": "https://www.biospace.com/press-releases/corvus-pharmaceuticals-presents-initial-data-from-soquelitinib-clinical-trial-in-patients-with-autoimmune-lymphoproliferative-syndrome-alps"
   }
  },
  {
@@ -40170,9 +40211,9 @@ export default [
   "type": "Readout",
   "ta": "Hematology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/10/3399342/0/en/hemab-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-  "ua": "2026-11-27T02:53:05Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420737/0/en/hemab-therapeutics-presents-clinical-data-for-sutacimig-in-factor-vii-deficiency-and-preclinical-data-for-hmb-003-in-menstrual-bleeding-at-the-68th-ash-annual-meeting.html",
+  "ua": "2026-12-14T19:51:08Z",
   "_d": {
    "nct_id": null,
    "indication": "Factor VII deficiency",
@@ -40188,7 +40229,7 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/11/10/3399342/0/en/hemab-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
    "source": "company guidance (company release)",
    "readout_described": "updated data (ASH 2026 poster)",
-   "red_team": "2026-11-29: sponsor release re-opened and the meeting dates read on the organizer's site by an independent pass. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Hemab Q3 2026 release: highlights bullet reads verbatim '...after a single dose; updated Phase 2b data to be presented at ASH in December 2026' for sutacimig in FVIID (NCT07347249). The company (this release and its 2026-11-04 ASH release: poster, Dec 14, 2026, 6-8 PM CT, abs26-10755)\u2026",
+   "red_team": "2026-11-29: sponsor release re-opened and the meeting dates read on the organizer's site by an independent pass. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Hemab Q3 2026 release: highlights bullet reads verbatim '...after a single dose; updated Phase 2b data to be presented at ASH in December 2026' for sutacimig in FVIID (NCT07347249). The company (this release and its 2026-11-04 ASH release: poster, Dec 14, 2026, 6-8 PM CT, abs26-10755)…",
    "nct_stated": "NCT07347249",
    "date_history": [
     {
@@ -40199,14 +40240,20 @@ export default [
      "date": "2026-12-14",
      "changed": "2026-11-29",
      "why": "Tightened to the meeting the sponsor named (hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans). Was 2026-12-31 (month, December 2026)."
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-14",
+     "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
    ],
    "ta_basis": "company-stated indication: Factor VII deficiency",
    "date_quote": "Updated data for all dosed participants will be presented as a poster at the 68th ASH Annual Meeting and Exposition on December 14, 2026.",
    "meeting_dates": "hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans",
-   "meeting_dates_url": "https://www.hematology.org/meetings/annual-meeting"
-  },
-  "dm": "2026-12"
+   "meeting_dates_url": "https://www.hematology.org/meetings/annual-meeting",
+   "review": "Hemab Therapeutics reported this readout on 2026-12-14: “Hemab Therapeutics Presents Clinical Data for Sutacimig in Factor VII Deficiency and Preclinical Data for HMB-003 in Menstrual Bleeding at the 68th ASH Annual Meeting” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420737/0/en/hemab-therapeutics-presents-clinical-data-for-sutacimig-in-factor-vii-deficiency-and-preclinical-data-for-hmb-003-in-menstrual-bleeding-at-the-68th-ash-annual-meeting.html"
+  }
  },
  {
   "id": "readout_coag_2027-02-28",
