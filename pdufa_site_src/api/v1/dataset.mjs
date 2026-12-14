@@ -14419,7 +14419,7 @@ export default [
   "ua": "2026-12-10T10:57:44Z",
   "url": "/pdufa/MRK-enflonsia",
   "_d": {
-   "indication": "RSV lower respiratory tract disease in children under 2 at increased risk, through their second RSV season",
+   "indication": "Prevention of RSV lower respiratory tract disease in children under 2 at increased risk, through their second RSV season",
    "event_slug": "MRK-enflonsia",
    "source": "Merck 8-K 2026-10-29 (EX-99.1, Q3 2026 results)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",

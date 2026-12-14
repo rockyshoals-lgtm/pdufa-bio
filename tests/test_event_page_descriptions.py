@@ -28,7 +28,7 @@ def test_upcoming_event_descriptions_whole():
     bad = []
     for r in _rows():
         u = str(r.get("url") or "")
-        if r.get("type") != "PDUFA" or not u.startswith("/pdufa/") or r.get("st") not in ("Upcoming", "Guided"):
+        if r.get("type") != "PDUFA" or not u.startswith("/pdufa/") or r.get("st") not in ("Upcoming", "Guided") or (r.get("dp") or "day") != "day":
             continue
         p = os.path.join(SITE, u.strip("/"), "index.html")
         if not os.path.exists(p):
@@ -38,7 +38,7 @@ def test_upcoming_event_descriptions_whole():
             continue
         cur = html.unescape(m.group(1))
         tk, want = want_desc(r)
-        if cur.startswith(f"{tk}'s FDA PDUFA target is ") and cur != want:
+        if cur.startswith((f"{tk}'s FDA PDUFA target is ", f"{tk} PDUFA date ")) and cur != want:
             bad.append(f"{u}: {cur!r}")
     assert not bad, "clipped event descriptions:\n" + "\n".join(bad)
 
@@ -47,7 +47,7 @@ def test_no_fragment_tails():
     bad = []
     for r in _rows():
         u = str(r.get("url") or "")
-        if r.get("type") != "PDUFA" or not u.startswith("/pdufa/") or r.get("st") not in ("Upcoming", "Guided"):
+        if r.get("type") != "PDUFA" or not u.startswith("/pdufa/") or r.get("st") not in ("Upcoming", "Guided") or (r.get("dp") or "day") != "day":
             continue
         p = os.path.join(SITE, u.strip("/"), "index.html")
         if not os.path.exists(p):

@@ -7,10 +7,11 @@ Older upcoming pages still carry the old cut, which shows in Bing and Google res
 sentence, e.g. /pdufa/HNSBF-imlifidase "... (Highly sensitized patients awaiting kidney transplantation). Date,
 company and indication, each." and /pdufa/BMY-reblozyl-mf "(... receiving red blood cell t)".
 
-For every upcoming PDUFA row whose page still has the builder's own description shape ("TK's FDA PDUFA target is
-..."), this rewrites the description (and the og: and twitter: copies that carry the same text) with the builder's
+For every upcoming PDUFA row whose page still has one of the builder's own description shapes ("TK's FDA PDUFA target is
+..." or "TK PDUFA date ..."), this rewrites the description (and the og: and twitter: copies that carry the same text) with the builder's
 current event_desc() from the same row fields. A hand-written or decided-page description has another shape and is
-never touched. Nothing new is asserted: ticker, date, drug and indication come from the row, as before.
+never touched. Day-precision rows only: when_text() prints a quarter as its last month
+("June 2027" for Q2), which would claim more than the source. Nothing new is asserted: ticker, date, drug and indication come from the row, as before.
 Idempotent.
 
     python fix_event_descriptions.py [--dry-run]
@@ -56,7 +57,7 @@ def main():
     n = 0
     for r in rows:
         u = str(r.get("url") or "")
-        if r.get("type") != "PDUFA" or not u.startswith("/pdufa/") or r.get("st") not in ("Upcoming", "Guided"):
+        if r.get("type") != "PDUFA" or not u.startswith("/pdufa/") or r.get("st") not in ("Upcoming", "Guided") or (r.get("dp") or "day") != "day":
             continue
         slug = u.strip("/").split("/", 1)[1]
         p = os.path.join(SITE, "pdufa", slug, "index.html")
@@ -69,7 +70,7 @@ def main():
             continue
         old = html.unescape(m.group(1))
         # only the builder's own shape; anything else was written by hand or by a later pass
-        if not old.startswith(f"{tk}'s FDA PDUFA target is ") or old == new_d:
+        if not old.startswith((f"{tk}'s FDA PDUFA target is ", f"{tk} PDUFA date ")) or old == new_d:
             continue
         old_e, new_e = m.group(1), html.escape(new_d, quote=True)
         out = body
