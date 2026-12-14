@@ -2201,6 +2201,39 @@
    "source_url": "https://www.businesswire.com/news/home/20261214360007/en/",
    "guided_window": "2026-12-14",
    "note": "readout mine 2026-12-14, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_orka_2026-12-31",
+   "t": "ORKA",
+   "drug": "ORKA-001",
+   "reported_date": "2026-12-14",
+   "outcome": "reported",
+   "summary": "Oruka Therapeutics, Inc. reported this readout on 2026-12-14: “Oruka Therapeutics Announces Positive Week 52 Results from EVERLAST-A Supporting Yearly Dosing of ORKA-001 in Psoriasis and Phase 3 Acceleration” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420570/0/en/oruka-therapeutics-announces-positive-week-52-results-from-everlast-a-supporting-yearly-dosing-of-orka-001-in-psoriasis-and-phase-3-acceleration.html",
+   "guided_window": "2026-12-14",
+   "note": "readout mine 2026-12-14, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_sndx_2026-12-14",
+   "t": "SNDX",
+   "drug": "revumenib + decitabine/cedazuridine + venetoclax",
+   "reported_date": "2026-12-14",
+   "outcome": "reported",
+   "summary": "Syndax Pharmaceuticals, Inc. reported this readout on 2026-12-14: “Syndax Showcases Breadth and Depth of Revuforj® (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html",
+   "guided_window": "2026-12-14",
+   "note": "readout mine 2026-12-14, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_sndx_2026-12-14-revumenib",
+   "t": "SNDX",
+   "drug": "revumenib (Revuforj) monotherapy",
+   "reported_date": "2026-12-14",
+   "outcome": "reported",
+   "summary": "Syndax Pharmaceuticals, Inc. reported this readout on 2026-12-14: “Syndax Showcases Breadth and Depth of Revuforj® (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html",
+   "guided_window": "2026-12-14",
+   "note": "readout mine 2026-12-14, red-teamed against the company's release"
   }
  ]
 }
