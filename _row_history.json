@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 745,
-"last_sha": "ac0d69d9ca8e9ce34cd84e2f6e487bd7b4aa3253",
-"last_ts": "2026-12-13 18:23 ET",
+"versions": 747,
+"last_sha": "70ccd39cdaf42431af0ef7dd5719f2659caedb9c",
+"last_ts": "2026-12-13 19:03 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -45390,6 +45390,78 @@
 "name": "Sonesitatug vedotin (Sone-Ve) - (CLARITY-Gastric01)",
 "st_was": "",
 "st_now": "Upcoming"
+},
+{
+"sha": "1d1f253327d1e337893dd22d3d8c9281b98e437d",
+"ts": "2026-12-13 19:01 ET",
+"id": "readout_crsp_2026-12-31-zugocabtag",
+"field": "st",
+"old": "Guided",
+"new": "Reported",
+"t": "CRSP",
+"name": "Zugocabtagene geleucel (zugo-cel) Phase 1/2 clinical data presented (ASH 2026 oral…",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "1d1f253327d1e337893dd22d3d8c9281b98e437d",
+"ts": "2026-12-13 19:01 ET",
+"id": "readout_crsp_2026-12-31-zugocabtag",
+"field": "url",
+"old": "https://www.globenewswire.com/news-release/2026/11/04/3395391/0/en/crispr-therapeutics-to-present-clinical-data-from-zugo-cel-in-large-b-cell-lymphoma-at-the-68th-american-society-of-hematology-ash-annual-meeting-and-exposition.html",
+"new": "https://www.globenewswire.com/news-release/2026/12/13/3420387/0/en/crispr-therapeutics-presents-clinical-data-for-zugocabtagene-geleucel-zugo-cel-in-relapsed-or-refractory-large-b-cell-lymphoma-at-the-68th-american-society-of-hematology-ash-annual.html",
+"t": "CRSP",
+"name": "Zugocabtagene geleucel (zugo-cel) Phase 1/2 clinical data presented (ASH 2026 oral…",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "1d1f253327d1e337893dd22d3d8c9281b98e437d",
+"ts": "2026-12-13 19:01 ET",
+"id": "readout_jnj_2026-12-13",
+"field": "st",
+"old": "Guided",
+"new": "Reported",
+"t": "JNJ",
+"name": "bleximenib (menin inhibitor) cAMeLot-1 Phase 2 (abstract #0661) topline Phase 2 interim…",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "1d1f253327d1e337893dd22d3d8c9281b98e437d",
+"ts": "2026-12-13 19:01 ET",
+"id": "readout_jnj_2026-12-13",
+"field": "url",
+"old": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+"new": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor-302966165.html",
+"t": "JNJ",
+"name": "bleximenib (menin inhibitor) cAMeLot-1 Phase 2 (abstract #0661) topline Phase 2 interim…",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "1d1f253327d1e337893dd22d3d8c9281b98e437d",
+"ts": "2026-12-13 19:01 ET",
+"id": "readout_kura_2026-12-13",
+"field": "st",
+"old": "Guided",
+"new": "Reported",
+"t": "KURA",
+"name": "ziftomenib + fludarabine and cytarabine ITCC-101/APAL2020K, Phase 1 first results, ASH…",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "1d1f253327d1e337893dd22d3d8c9281b98e437d",
+"ts": "2026-12-13 19:01 ET",
+"id": "readout_kura_2026-12-13",
+"field": "url",
+"old": "https://www.globenewswire.com/news-release/2026/11/04/3395401/35186/en/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-inhibitor-clinical-data-at-ash-2026.html",
+"new": "https://www.globenewswire.com/news-release/2026/12/13/3420384/35186/en/kura-oncology-and-kyowa-kirin-announce-presentation-of-first-results-from-phase-1-trial-of-ziftomenib-plus-intensive-chemotherapy-in-r-r-pediatric-acute-leukemia-at-ash-2026.html",
+"t": "KURA",
+"name": "ziftomenib + fludarabine and cytarabine ITCC-101/APAL2020K, Phase 1 first results, ASH…",
+"st_was": "Guided",
+"st_now": "Reported"
 }
 ]
 }
