@@ -45867,8 +45867,8 @@ export default [
     "headline": "Results from the Phase 3 DRAGON Study of Tinlarebant for Adolescent and Adult Stargardt Disease (FLORetina ICOOR 2026 presentation)",
     "url": "https://belitebio.gcs-web.com/static-files/771a0dad-3a13-4858-b573-f08dbe622d45",
     "page": "https://belitebio.gcs-web.com/events/event-details/floretina-icoor-meeting-2026",
-    "quote": "By Month 25, tinlarebant demonstrated a statistically significant 35.7% annualized reduction in DDAF lesion growth",
-    "note": "Free paper, Dec 3, 2026, 12:27-12:30 p.m. CET (6:27-6:30 a.m. ET), FLORetina ICOOR 2026, Florence, presented by Dr. Bart P Leroy. Posted on Belite Bio's FLORetina ICOOR Meeting 2026 event page. Belite first released DRAGON topline (adolescents) on Dec 1, 2025, and gave the 35.7% figure in its Jul 20, 2026 release; no press release on this presentation was found. The deck's title names adolescent and adult Stargardt disease.",
+    "quote": "By Month 25, tinlarebant demonstrated a statistically significant 35.7% annualized reduction in DDAF lesion growth compared to placebo",
+    "note": "Free paper, Dec 3, 2026, 12:27-12:30 p.m. CET (6:27-6:30 a.m. ET), FLORetina ICOOR 2026, Florence, presented by Dr. Bart P Leroy. Posted on Belite Bio's FLORetina ICOOR Meeting 2026 event page. Belite first released DRAGON topline (adolescents), including the 35.7% figure, on Dec 1, 2025, and repeated it in its Jul 20, 2026 release; no press release on this presentation was found. The deck's title names adolescent and adult Stargardt disease.",
     "checked": "2026-12-13",
     "reviewed": "2026-12-13",
     "basis": "company's own posting of the presentation, read by hand and by an independent red team"

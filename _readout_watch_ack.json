@@ -363,6 +363,14 @@
   {
    "id": "readout_kpti_2026-09-15",
    "reason": "Ruling 2026-10-03: recorded as the registry states it (TERMINATED, primary completion ACTUAL 2026-09-15); served as '... per registry'; no outcome inferred."
+  },
+  {
+   "id": "readout_arwr_2026-12-03",
+   "reason": "2026-12-13: presentation given and posted by the company (Poster Abstract #0062, Dec 3, 2026, 6:00 PM PT (9:00 PM ET) at WCIRDC 2026, Los Angeles); served as 'Company-posted presentation 2026-12-03' (resolution reviewed by hand 2026-12-09)."
+  },
+  {
+   "id": "readout_blte_2026-12-03",
+   "reason": "2026-12-13: presentation given and posted by the company (Free paper, Dec 3, 2026, 12:27-12:30 p.m. CET (6:27-6:30 a.m. ET) at FLORetina ICOOR 2026, Florence); served as 'Company-posted presentation 2026-12-03' (resolution reviewed by hand 2026-12-13)."
   }
  ],
  "note": "Reviewed readout-watcher signals. Shrink this list; never grow it silently."
