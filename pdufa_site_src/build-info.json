@@ -1,14 +1,14 @@
 {
- "built": "2026-12-14T03:45:13+00:00",
- "data_built_at": "2026-12-14T03:45:13+00:00",
- "commit": "48219a70d",
- "commit_at_build": "48219a70d",
- "as_of_eastern": "2026-12-13",
+ "built": "2026-12-14T05:43:28+00:00",
+ "data_built_at": "2026-12-14T05:43:28+00:00",
+ "commit": "d3e115f52",
+ "commit_at_build": "d3e115f52",
+ "as_of_eastern": "2026-12-14",
  "next_date": "2026-11-22",
  "next_ticker": "SVRA",
  "next_days": null,
  "next_status": "awaiting",
- "days_since_goal": 21,
+ "days_since_goal": 22,
  "calendar_updates": [
   [
    "2026-12-18",
@@ -271,6 +271,17 @@
    "2026-12-11"
   ]
  ],
- "held_since": null,
- "held_leads": []
+ "held_since": "2026-12-14T05:32:24Z",
+ "held_leads": [
+  {
+   "row_id": "pdufa_insm_2027-01-28",
+   "source": "fda_press",
+   "first_seen": "2026-12-14T05:32:24Z"
+  },
+  {
+   "row_id": "pdufa_insm_2027-01-28",
+   "source": "fda_press",
+   "first_seen": "2026-12-14T05:32:24Z"
+  }
+ ]
 }
