@@ -31552,9 +31552,9 @@ export default [
   "type": "Readout",
   "ta": "Dermatology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-host-conference-call-report-week-52-data-orka",
-  "ua": "2026-12-13T21:20:29Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420570/0/en/oruka-therapeutics-announces-positive-week-52-results-from-everlast-a-supporting-yearly-dosing-of-orka-001-in-psoriasis-and-phase-3-acceleration.html",
+  "ua": "2026-12-14T12:57:03Z",
   "_d": {
    "nct_id": null,
    "indication": "plaque psoriasis",
@@ -31579,11 +31579,18 @@ export default [
     {
      "date": "2026-12-14",
      "changed": "2026-12-13",
-     "why": "Re-sourced to the company's newest statement (press release 2026-12-11): \u201cMonday, December 14, 2026 (webcast 8:00 a.m. ET)\u201d. Was 2026-12-31 (month)."
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-11): “Monday, December 14, 2026 (webcast 8:00 a.m. ET)”. Was 2026-12-31 (month)."
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-14",
+     "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
    ],
    "ta_basis": "Company release: indication stated as plaque psoriasis",
-   "date_quote": "Oruka Therapeutics' live webcast of the EVERLAST-A results will begin on Monday, December 14, at 8:00 a.m. ET."
+   "date_quote": "Oruka Therapeutics' live webcast of the EVERLAST-A results will begin on Monday, December 14, at 8:00 a.m. ET.",
+   "review": "Oruka Therapeutics, Inc. reported this readout on 2026-12-14: “Oruka Therapeutics Announces Positive Week 52 Results from EVERLAST-A Supporting Yearly Dosing of ORKA-001 in Psoriasis and Phase 3 Acceleration” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420570/0/en/oruka-therapeutics-announces-positive-week-52-results-from-everlast-a-supporting-yearly-dosing-of-orka-001-in-psoriasis-and-phase-3-acceleration.html"
   }
  },
  {
@@ -33930,13 +33937,13 @@ export default [
   "company": "Syndax Pharmaceuticals Inc",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "revumenib + decitabine/cedazuridine + venetoclax SAVE, Phase 1/2 updated results, ASH\u2026",
+  "name": "revumenib + decitabine/cedazuridine + venetoclax SAVE, Phase 1/2 updated results, ASH…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html",
+  "ua": "2026-12-14T12:57:03Z",
   "_d": {
    "nct_id": null,
    "indication": "newly diagnosed NPM1m, KMT2Ar or NUP98r AML",
@@ -33948,19 +33955,26 @@ export default [
    "guided_label": "Monday, December 14th, 2:45-4:15 PM (ASH 2026 oral)",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Oral Presentation / Publication Number: 904 / Monday, December 14th / Session Time: 2:45\u20134:15 PM",
+   "guidance_text": "Oral Presentation / Publication Number: 904 / Monday, December 14th / Session Time: 2:45–4:15 PM",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
    "source": "company guidance (company release)",
    "readout_described": "updated results, ASH oral, Publication 904",
-   "date_quote": "Monday, December 14th / Session Time: 2:45\u20134:15 PM",
+   "date_quote": "Monday, December 14th / Session Time: 2:45–4:15 PM",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Syndax release: Publication 904, oral, update on phase II SAVE study (revumenib + decitabine/cedazuridine + venetoclax), Monday, December 14th, 2:45-4:15 PM. Title says phase II (record says Phase 1/2; acceptable).",
    "date_history": [
     {
      "date": "2026-12-14",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-14",
+     "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as newly diagnosed NPM1m, KMT2Ar or NUP98r AML"
+   "ta_basis": "Company release: indication stated as newly diagnosed NPM1m, KMT2Ar or NUP98r AML",
+   "review": "Syndax Pharmaceuticals, Inc. reported this readout on 2026-12-14: “Syndax Showcases Breadth and Depth of Revuforj® (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html"
   }
  },
  {
@@ -46956,13 +46970,13 @@ export default [
   "company": "Syndax Pharmaceuticals Inc",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "revumenib (Revuforj) monotherapy Phase 1/2 pivotal Transplant outcomes after revumenib\u2026",
+  "name": "revumenib (Revuforj) monotherapy Phase 1/2 pivotal Transplant outcomes after revumenib…",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
-  "ua": "2026-12-02T06:47:52Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html",
+  "ua": "2026-12-14T12:57:03Z",
   "_d": {
    "nct_id": null,
    "indication": "R/R acute leukemia (KMT2Ar, NPM1m, NUP98r) proceeding to HSCT",
@@ -46971,21 +46985,28 @@ export default [
    "trial": "pivotal Phase 1/2",
    "guided_precision": "day",
    "guided_window": "2026-12-14",
-   "guided_label": "Monday, December 14th, Session Time 2:45-4:15 PM (all\u2026",
+   "guided_label": "Monday, December 14th, Session Time 2:45-4:15 PM (all…",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
    "guidance_text": "Revumenib monotherapy enables patients with relapsed/refractory acute leukemia to proceed to hematopoietic stem cell transplant",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
    "source": "company guidance (company release)",
    "readout_described": "Transplant outcomes after revumenib monotherapy, ASH 2026 oral, Publication 905",
-   "date_quote": "Monday, December 14th / Session Time: 2:45\u20134:15 PM",
-   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Syndax release read: title verbatim, Oral, Publication 905, 'Monday, December 14th', 'Session Time: 2:45\u20134:15 PM' (CT). Release names no trial for 905; its 'Pre- and post-transplant data' bullet says the data are 'in the pivotal Phase 1/2 trial of revumenib'. Trial set to that wording; unsourced\u2026",
+   "date_quote": "Monday, December 14th / Session Time: 2:45–4:15 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Syndax release read: title verbatim, Oral, Publication 905, 'Monday, December 14th', 'Session Time: 2:45–4:15 PM' (CT). Release names no trial for 905; its 'Pre- and post-transplant data' bullet says the data are 'in the pivotal Phase 1/2 trial of revumenib'. Trial set to that wording; unsourced…",
    "date_history": [
     {
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-14",
+     "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
-   ]
+   ],
+   "review": "Syndax Pharmaceuticals, Inc. reported this readout on 2026-12-14: “Syndax Showcases Breadth and Depth of Revuforj® (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html"
   }
  },
  {
