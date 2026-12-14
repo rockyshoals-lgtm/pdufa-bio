@@ -2080,6 +2080,50 @@
    "source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor-302966165.html",
    "guided_window": "2026-12-13",
    "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_aapg_2026-12-13",
+   "t": "AAPG",
+   "drug": "APG-5918",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "Ascentage Pharma Group International reported this readout on 2026-12-13: “ASH2026 | Ascentage Pharma Presents Encouraging Antitumor Activity of PRC2/EED Inhibitor APG-5918 in R/R TCL in Its Oral Presentation” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420399/0/en/ash2026-ascentage-pharma-presents-encouraging-antitumor-activity-of-prc2-eed-inhibitor-apg-5918-in-r-r-tcl-in-its-oral-presentation.html",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_aapg_2026-12-12",
+   "t": "AAPG",
+   "drug": "olverembatinib + lisaftoclax",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "Ascentage Pharma Group International reported this readout on 2026-12-13: “ASH 2026 | Ascentage Pharma Presents Early Potential for Deep Remissions with Olverembatinib and Lisaftoclax Combination in Pediatric R/R Ph+ ALL” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420398/0/en/ash-2026-ascentage-pharma-presents-early-potential-for-deep-remissions-with-olverembatinib-and-lisaftoclax-combination-in-pediatric-r-r-ph-all.html",
+   "guided_window": "2026-12-12",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_clym_2026-12-13",
+   "t": "CLYM",
+   "drug": "budoprutug (anti-CD19 monoclonal antibody)",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "Climb Bio, Inc. reported this readout on 2026-12-13: “Climb Bio Presents Phase 1b Data for Budoprutug in Primary Immune Thrombocytopenia at the 68th ASH Annual Meeting” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420390/0/en/climb-bio-presents-phase-1b-data-for-budoprutug-in-primary-immune-thrombocytopenia-at-the-68th-ash-annual-meeting.html",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_bmy_2026-12-13-lisocabtag",
+   "t": "BMY",
+   "drug": "lisocabtagene maraleucel (Breyanzi)",
+   "reported_date": "2026-12-13",
+   "outcome": "reported",
+   "summary": "Bristol Myers Squibb reported this readout on 2026-12-13: “Bristol Myers Squibb Presents Five-Year Landmark Survival Data for Breyanzi in Second-Line Large B-Cell Lymphoma and Highlights Progress Across Its Next-Generation CAR T Cell Therapy Pipeline at the 2026 ASH Annual Meeting” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261211249781/en/",
+   "guided_window": "2026-12-13",
+   "note": "readout mine 2026-12-13, red-teamed against the company's release"
   }
  ]
 }

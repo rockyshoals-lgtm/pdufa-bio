@@ -25229,13 +25229,13 @@ export default [
   "company": "Ascentage Pharma Group International",
   "d": "2026-12-13",
   "dp": "day",
-  "name": "APG-5918 Phase 1 first-in-human study (ASH abstract #513) First clinical data, oral\u2026",
+  "name": "APG-5918 Phase 1 first-in-human study (ASH abstract #513) First clinical data, oral…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395961/0/en/ascentage-pharma-to-present-data-from-multiple-trials-including-an-oral-presentation-of-apg-5918-at-ash-2026.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420399/0/en/ash2026-ascentage-pharma-presents-encouraging-antitumor-activity-of-prc2-eed-inhibitor-apg-5918-in-r-r-tcl-in-its-oral-presentation.html",
+  "ua": "2026-12-14T01:54:42Z",
   "_d": {
    "nct_id": null,
    "indication": "Relapsed/refractory T-cell lymphoma",
@@ -25244,7 +25244,7 @@ export default [
    "trial": "Phase 1 first-in-human study (ASH abstract #513)",
    "guided_precision": "day",
    "guided_window": "2026-12-13",
-   "guided_label": "12/13/2026 10:00:00 AM CT - 12/13/2026 10:15:00 AM CT\u2026",
+   "guided_label": "12/13/2026 10:00:00 AM CT - 12/13/2026 10:15:00 AM CT…",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
    "guidance_text": "The 68th ASH Annual Meeting will take place on December 12-15, 2026, local time",
@@ -25257,9 +25257,16 @@ export default [
     {
      "date": "2026-12-13",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-13",
+     "changed": "2026-12-13",
+     "why": "The company's release of 2026-12-13 reports this readout; a reported row carries the day it was reported. Was 2026-12-13 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Relapsed/refractory T-cell lymphoma"
+   "ta_basis": "Company release: indication stated as Relapsed/refractory T-cell lymphoma",
+   "review": "Ascentage Pharma Group International reported this readout on 2026-12-13: “ASH2026 | Ascentage Pharma Presents Encouraging Antitumor Activity of PRC2/EED Inhibitor APG-5918 in R/R TCL in Its Oral Presentation” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420399/0/en/ash2026-ascentage-pharma-presents-encouraging-antitumor-activity-of-prc2-eed-inhibitor-apg-5918-in-r-r-tcl-in-its-oral-presentation.html"
   }
  },
  {
@@ -34674,9 +34681,9 @@ export default [
   "type": "Readout",
   "ta": "Hematology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395354/0/en/climb-bio-to-present-new-data-for-budoprutug-in-immune-thrombocytopenia-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420390/0/en/climb-bio-presents-phase-1b-data-for-budoprutug-in-primary-immune-thrombocytopenia-at-the-68th-ash-annual-meeting.html",
+  "ua": "2026-12-14T01:54:42Z",
   "_d": {
    "nct_id": null,
    "indication": "previously treated primary immune thrombocytopenia",
@@ -34688,19 +34695,26 @@ export default [
    "guided_label": "December 13, 2026, 6:00-8:00 pm CT (ASH poster)",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "December 13, 2026, from 6:00 \u2013 8:00 pm CT",
+   "guidance_text": "December 13, 2026, from 6:00 – 8:00 pm CT",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395354/0/en/climb-bio-to-present-new-data-for-budoprutug-in-immune-thrombocytopenia-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition.html",
    "source": "company guidance (company release)",
    "readout_described": "new data, ASH poster (3003)",
-   "date_quote": "December 13, 2026, from 6:00 \u2013 8:00 pm CT",
+   "date_quote": "December 13, 2026, from 6:00 – 8:00 pm CT",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Climb Bio 11/04/2026 release: poster 3003, budoprutug in primary ITP, preliminary phase 1b study results, December 13, 2026 6:00-8:00 pm CT.",
    "date_history": [
     {
      "date": "2026-12-13",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-13",
+     "changed": "2026-12-13",
+     "why": "The company's release of 2026-12-13 reports this readout; a reported row carries the day it was reported. Was 2026-12-13 (day)."
     }
    ],
-   "ta_basis": "Company release: indication stated as previously treated primary immune thrombocytopenia"
+   "ta_basis": "Company release: indication stated as previously treated primary immune thrombocytopenia",
+   "review": "Climb Bio, Inc. reported this readout on 2026-12-13: “Climb Bio Presents Phase 1b Data for Budoprutug in Primary Immune Thrombocytopenia at the 68th ASH Annual Meeting” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420390/0/en/climb-bio-presents-phase-1b-data-for-budoprutug-in-primary-immune-thrombocytopenia-at-the-68th-ash-annual-meeting.html"
   }
  },
  {
@@ -47549,15 +47563,15 @@ export default [
   "id": "readout_aapg_2026-12-12",
   "t": "AAPG",
   "company": "Ascentage Pharma Group International",
-  "d": "2026-12-12",
+  "d": "2026-12-13",
   "dp": "day",
-  "name": "olverembatinib + lisaftoclax Phase Ib (multicenter, open-label) Clinical data, ASH 2026\u2026",
+  "name": "olverembatinib + lisaftoclax Phase Ib (multicenter, open-label) Clinical data, ASH 2026…",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395961/0/en/ascentage-pharma-to-present-data-from-multiple-trials-including-an-oral-presentation-of-apg-5918-at-ash-2026.html",
-  "ua": "2026-12-02T07:10:20Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420398/0/en/ash-2026-ascentage-pharma-presents-early-potential-for-deep-remissions-with-olverembatinib-and-lisaftoclax-combination-in-pediatric-r-r-ph-all.html",
+  "ua": "2026-12-14T01:54:42Z",
   "_d": {
    "nct_id": null,
    "indication": "Pediatric relapsed/refractory Ph+ ALL",
@@ -47569,18 +47583,25 @@ export default [
    "guided_label": "December 12, 2026, 5:30-7:30 PM CT (ASH poster)",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Olverembatinib combined with lisaftoclax demonstrates deep remissions and central nervous system (CNS) penetration in pediatric relapsed/refractory Philadelphia chromosome\u2013positive acute lymphoblastic leukemia (R/R Ph+ ALL)",
+   "guidance_text": "Olverembatinib combined with lisaftoclax demonstrates deep remissions and central nervous system (CNS) penetration in pediatric relapsed/refractory Philadelphia chromosome–positive acute lymphoblastic leukemia (R/R Ph+ ALL)",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395961/0/en/ascentage-pharma-to-present-data-from-multiple-trials-including-an-oral-presentation-of-apg-5918-at-ash-2026.html",
    "source": "company guidance (company release)",
    "readout_described": "Clinical data, ASH 2026 poster #1547",
    "date_quote": "12/12/2026 5:30:00 PM CT - 12/12/2026 7:30:00 PM CT",
-   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. GlobeNewswire release (Nov 4, 2026, Ascentage) re-opened: #1547 Poster I, 613 session, first author Zhang, 'multicenter, open-label Phase Ib study'; page prints date/time as '12/12/2026 5:30:00 PM CT - 12/12/2026 7:30:00 PM CT' (CT; 6:30-8:30 PM ET same day). Quote prefix confirmed and completed;\u2026",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. GlobeNewswire release (Nov 4, 2026, Ascentage) re-opened: #1547 Poster I, 613 session, first author Zhang, 'multicenter, open-label Phase Ib study'; page prints date/time as '12/12/2026 5:30:00 PM CT - 12/12/2026 7:30:00 PM CT' (CT; 6:30-8:30 PM ET same day). Quote prefix confirmed and completed;…",
    "date_history": [
     {
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-13",
+     "changed": "2026-12-13",
+     "why": "The company's release of 2026-12-13 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
-   ]
+   ],
+   "review": "Ascentage Pharma Group International reported this readout on 2026-12-13: “ASH 2026 | Ascentage Pharma Presents Early Potential for Deep Remissions with Olverembatinib and Lisaftoclax Combination in Pediatric R/R Ph+ ALL” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420398/0/en/ash-2026-ascentage-pharma-presents-early-potential-for-deep-remissions-with-olverembatinib-and-lisaftoclax-combination-in-pediatric-r-r-ph-all.html"
   }
  },
  {
@@ -47931,13 +47952,13 @@ export default [
   "company": "Bristol-Myers Squibb Company",
   "d": "2026-12-13",
   "dp": "day",
-  "name": "lisocabtagene maraleucel (Breyanzi) Phase 3 TRANSFORM 5-year follow-up vs standard of\u2026",
+  "name": "lisocabtagene maraleucel (Breyanzi) Phase 3 TRANSFORM 5-year follow-up vs standard of…",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
-  "ua": "2026-12-02T07:10:20Z",
+  "st": "Reported",
+  "url": "https://www.businesswire.com/news/home/20261211249781/en/",
+  "ua": "2026-12-14T01:54:42Z",
   "_d": {
    "nct_id": null,
    "indication": "Second-line relapsed/refractory large B-cell lymphoma",
@@ -47954,13 +47975,20 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "5-year follow-up vs standard of care, ASH 2026 poster #3682",
    "date_quote": "Sunday, December 13 6-8 PM",
-   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS release: #3682 Poster, Abramson, 'Sunday, December 13' '6-8 PM' CST; title ends 'lymphoma: 5-y follow-up results from TRANSFORM'; body calls it the 'pivotal Phase 3 TRANSFORM study'; not labeled encore. Quote completed, readout relabeled. RT: page prints no date; FMP press-release feed\u2026",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS release: #3682 Poster, Abramson, 'Sunday, December 13' '6-8 PM' CST; title ends 'lymphoma: 5-y follow-up results from TRANSFORM'; body calls it the 'pivotal Phase 3 TRANSFORM study'; not labeled encore. Quote completed, readout relabeled. RT: page prints no date; FMP press-release feed…",
    "date_history": [
     {
      "date": "2026-12-13",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-19)"
+    },
+    {
+     "date": "2026-12-13",
+     "changed": "2026-12-13",
+     "why": "The company's release of 2026-12-13 reports this readout; a reported row carries the day it was reported. Was 2026-12-13 (day)."
     }
-   ]
+   ],
+   "review": "Bristol Myers Squibb reported this readout on 2026-12-13: “Bristol Myers Squibb Presents Five-Year Landmark Survival Data for Breyanzi in Second-Line Large B-Cell Lymphoma and Highlights Progress Across Its Next-Generation CAR T Cell Therapy Pipeline at the 2026 ASH Annual Meeting” (company press release (Business Wire)).",
+   "reported_source_url": "https://www.businesswire.com/news/home/20261211249781/en/"
   }
  },
  {
