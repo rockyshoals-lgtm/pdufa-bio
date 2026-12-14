@@ -2126,6 +2126,83 @@
    "note": "readout mine 2026-12-13, red-teamed against the company's release"
   },
   {
+   "id": "readout_cris_2026-12-31",
+   "t": "CRIS",
+   "drug": "emavusertib (CA-4948) + zanubrutinib",
+   "reported_date": "2026-12-14",
+   "outcome": "reported",
+   "summary": "Curis, Inc. reported this readout on 2026-12-14: “Curis Provides Initial Emavusertib Data from its CLL Study” (company press release (PR Newswire)).",
+   "source_url": "https://www.prnewswire.com/news-releases/curis-provides-initial-emavusertib-data-from-its-cll-study-302966228.html",
+   "guided_window": "2026-12-14",
+   "note": "readout mine 2026-12-14, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_immx_2026-12-14",
+   "t": "IMMX",
+   "drug": "NXC-201 (BCMA CAR-T)",
+   "reported_date": "2026-12-14",
+   "outcome": "reported",
+   "summary": "Immix Biopharma, Inc. reported this readout on 2026-12-14: “At ASH 2026 Oral Presentation, Immix Biopharma Reports Positive Interim Phase 2 NXC-201 Results in Relapsed/Refractory AL Amyloidosis” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421085/0/en/at-ash-2026-oral-presentation-immix-biopharma-reports-positive-interim-phase-2-nxc-201-results-in-relapsed-refractory-al-amyloidosis.html",
+   "guided_window": "2026-12-14",
+   "note": "readout mine 2026-12-14, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_cogt_2026-12-15",
+   "t": "COGT",
+   "drug": "bezuclastinib",
+   "reported_date": "2026-12-14",
+   "outcome": "reported",
+   "summary": "Cogent Biosciences, Inc. reported this readout on 2026-12-14: “Cogent Biosciences Announces New Clinical Results from SUMMIT Switch Study at 2026 ASH Annual Meeting” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420739/0/en/cogent-biosciences-announces-new-clinical-results-from-summit-switch-study-at-2026-ash-annual-meeting.html",
+   "guided_window": "2026-12-12..2026-12-15",
+   "note": "readout mine 2026-12-14, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_coag_2026-12-31",
+   "t": "COAG",
+   "drug": "sutacimig (HMB-001)",
+   "reported_date": "2026-12-14",
+   "outcome": "reported",
+   "summary": "Hemab Therapeutics reported this readout on 2026-12-14: “Hemab Therapeutics Presents Clinical Data for Sutacimig in Factor VII Deficiency and Preclinical Data for HMB-003 in Menstrual Bleeding at the 68th ASH Annual Meeting” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420737/0/en/hemab-therapeutics-presents-clinical-data-for-sutacimig-in-factor-vii-deficiency-and-preclinical-data-for-hmb-003-in-menstrual-bleeding-at-the-68th-ash-annual-meeting.html",
+   "guided_window": "2026-12-14",
+   "note": "readout mine 2026-12-14, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_arvn_2026-12-15-arv393",
+   "t": "ARVN",
+   "drug": "ARV-393 (zaloblideg, PROTAC BCL6 degrader)",
+   "reported_date": "2026-12-14",
+   "outcome": "reported",
+   "summary": "Arvinas, Inc. reported this readout on 2026-12-14: “Arvinas Announces Initial Data from Phase 1 Trial of ARV-393 (zaloblideg) Showing 53% ORR and 33% CR Rate in Patients with Nodal T-follicular Helper Cell Lymphoma of Angioimmunoblastic Type (nTFHL-AI)” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html",
+   "guided_window": "2026-12-14",
+   "note": "readout mine 2026-12-14, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_crvs_2026-12-31",
+   "t": "CRVS",
+   "drug": "soquelitinib",
+   "reported_date": "2026-12-14",
+   "outcome": "reported",
+   "summary": "Corvus Pharmaceuticals, Inc. reported this readout on 2026-12-14: “Corvus Pharmaceuticals Presents Initial Data from Soquelitinib Clinical Trial in Patients with Autoimmune Lymphoproliferative Syndrome (ALPS)” (company press release (GlobeNewswire, reprinted by BioSpace)).",
+   "source_url": "https://www.biospace.com/press-releases/corvus-pharmaceuticals-presents-initial-data-from-soquelitinib-clinical-trial-in-patients-with-autoimmune-lymphoproliferative-syndrome-alps",
+   "guided_window": "2026-12-14",
+   "note": "readout mine 2026-12-14, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_imnm_2026-12-14",
+   "t": "IMNM",
+   "drug": "IM-1021",
+   "reported_date": "2026-12-14",
+   "outcome": "reported",
+   "summary": "Immunome, Inc. reported this readout on 2026-12-14: “Immunome Presents Initial First-in-Human Clinical Data for IM-1021 in Advanced B-Cell Lymphomas at ASH 2026” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261214360007/en/",
+   "guided_window": "2026-12-14",
+   "note": "readout mine 2026-12-14, red-teamed against the company's release"
+  },
+  {
    "id": "readout_orka_2026-12-31",
    "t": "ORKA",
    "drug": "ORKA-001",
