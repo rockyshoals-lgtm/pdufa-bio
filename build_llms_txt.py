@@ -74,6 +74,7 @@ def facts():
     last = crl["rows"][-1]
     f["crl_total"], f["crl_approved"] = last["total"], last["approved"]
     f["next_rows"], f["recent_rows"] = dated_rows()
+    f["result_rows"] = result_rows()
     return f
 
 
@@ -116,6 +117,48 @@ def dated_rows(n_next=10, n_recent=8):
         when = f"FDA action {fad}" if fad else f"announced {r['dcd']} (no public FDA record of the day yet)"
         rec.append(f"- {r['t']}, {r['name'].strip()}: {r['oc']}, {when}. {base}{r['url']}")
     return "\n".join(up), "\n".join(rec)
+
+
+def result_rows(n=10):
+    """2026-12-14 (OMW, AI citation): during ASH the most asked-for facts were trial results, and this file named none.
+    Lists the newest readouts from the hand-verified reported-readout ledger (readout_reported_manual.json), each with
+    the company's own words as the ledger quotes them, the company's source and the company page on pdufa.bio. Only
+    entries whose /ticker page is on disk are printed. No verdict is added: the ledger's own summary is used as is."""
+    try:
+        led = json.load(io.open(os.path.join(HERE, "readout_reported_manual.json"), encoding="utf-8")).get("reported", [])
+    except Exception:
+        return "- (none)"
+    keep = [e for e in led if e.get("reported_date") and e.get("summary") and str(e.get("source_url", "")).startswith("https://")
+            and os.path.isfile(os.path.join(SITE, "ticker", str(e.get("t", "")).upper(), "index.html"))]
+    keep.sort(key=lambda e: (e["reported_date"], e.get("t", ""), e.get("id", "")), reverse=True)
+    # One line per company release: BeOne's one ASH release covers six rows, and six identical lines read as noise.
+    grp, order = {}, []
+    for e in keep:
+        k = (str(e["t"]).upper(), e["source_url"])
+        if k not in grp:
+            grp[k] = {"e": e, "drugs": []}
+            order.append(k)
+        dr = str(e.get("drug", "")).strip()
+        if dr and dr not in grp[k]["drugs"]:
+            grp[k]["drugs"].append(dr)
+    # Red team 2026-12-14: a release from a partner (Lakefront Biotherapeutics on gamgertamig, filed under GILD) must not
+    # read as the listed company's own announcement, so a line says who announced it when that is another company.
+    try:
+        src = io.open(os.path.join(SITE, "api", "v1", "dataset.mjs"), encoding="utf-8").read()
+        comp = {r.get("id"): str(r.get("company") or "").strip() for r in json.loads(src[src.index("["):src.rindex("]") + 1])}
+    except Exception:
+        comp = {}
+    out = []
+    for k in order[:n]:
+        e, drugs = grp[k]["e"], grp[k]["drugs"]
+        summ = re.sub(r"\s+", " ", str(e["summary"])).strip()
+        who = summ.split(" reported this readout", 1)[0].strip() if " reported this readout" in summ else ""
+        co = comp.get(e.get("id"), "")
+        if who and co and who.split()[0].lower() != co.split()[0].lower():
+            summ += f" Announced by {who}, not by {co}; pdufa.bio files it under {k[0]}."
+        out.append(f"- {e['reported_date']}: {k[0]}, {'; '.join(drugs)}. {summ} "
+                   f"Source: {e['source_url']} Page: https://www.pdufa.bio/ticker/{k[0]}")
+    return "\n".join(out) or "- (none)"
 
 
 # 2026-11-26 (search push): pages added after this file's list was written. Each line is printed only when its
@@ -227,6 +270,15 @@ Full list: https://www.pdufa.bio/calendar
 {f['recent_rows']}
 
 Full archive: https://www.pdufa.bio/decisions
+
+## Latest clinical trial results in our archive
+
+Each line quotes the announcing company's own release as our reviewed ledger records it, with its source. We add no
+verdict on whether a result is good or bad.
+
+{f['result_rows']}
+
+All readouts by month: https://www.pdufa.bio/readouts
 
 ## Free API (no key required)
 

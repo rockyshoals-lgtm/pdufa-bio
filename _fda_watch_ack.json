@@ -92,6 +92,18 @@
    "ap_date": "press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
    "acked": "2026-12-11",
    "reason": "Not this row: FDA press release Nov 23, 2026 is the approval of Welgemda (ribitol), distributed by BridgeBio, for limb-girdle muscular dystrophy type 2I/R9 (FDA page read 2026-12-11). It does not name Dyne, z-rostudirsen, Duchenne or exon 51. The z-rostudirsen BLA (goal Jan 21, 2027) stays pending."
+  },
+  {
+   "ticker": "INSM",
+   "ap_date": "press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk",
+   "acked": "2026-12-14",
+   "reason": "Not this row: FDA press release Nov 9, 2026 is the approval of Sunharbo (asundexian), Bayer HealthCare, to reduce stroke risk after a recent non-cardioembolic ischemic stroke. It does not name Insmed, ARIKAYCE, amikacin or MAC lung disease. The ARIKAYCE sNDA (goal Jan 28, 2027) stays pending."
+  },
+  {
+   "ticker": "INSM",
+   "ap_date": "press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
+   "acked": "2026-12-14",
+   "reason": "Not this row: FDA press release Oct 20, 2026 is GSK's Hibsago (bepirovirsen) approval for chronic hepatitis B, already published as /fda-decision/GSK-2026-10-20. It does not name Insmed, ARIKAYCE or MAC lung disease. The ARIKAYCE sNDA (goal Jan 28, 2027) stays pending; FDA's 2026 ARIKAYCE letter (S-025, Jun 2026) is a safety labeling update, not this indication."
   }
  ]
 }
