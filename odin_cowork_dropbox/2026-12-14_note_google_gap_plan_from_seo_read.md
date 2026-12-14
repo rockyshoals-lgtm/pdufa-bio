@@ -41,11 +41,11 @@ Source: OpenSEO project "pdufa.bio" (created today), read 2026-12-14 about 1:35 
    - A "Cite this page" line with the plain URL and the as-of date on each of those pages, and a small copy-and-paste table embed that links back.
    - A short list of 15 sites that already explain PDUFA dates or list catalysts and link out (patient groups such as the one ranking on page 1, pharmacy and trade press, biotech newsletters), with the one page each would want. David sends or approves each message; nothing is sent by an agent without his yes.
    - No paid links, no link exchanges, no comment or forum drops: those are what the spam score measures.
-6. **Track 10 searches weekly** (the ten in section 1). A weekly read costs about 40 credits in OpenSEO; 428 remain.
+6. **Track 10 searches weekly** (the ten in section 1). A weekly read costs about 40 credits in OpenSEO; 363 remain.
 
 ## 4. What was done today
 
-- OpenSEO project created for pdufa.bio (US, English). Credits used: about 72 of 500.
+- OpenSEO project created for pdufa.bio (US, English). Credits used: 137 of 500 (363 remain).
 - This note. No site, pipeline or data file was changed, and nothing was pushed to `main`.
 
 ## 5. Not known
