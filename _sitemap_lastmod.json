@@ -139,9 +139,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-13",
-"hash": "d4b7517f0f7098de",
+"hash": "a50f16f327f2e348",
 "hv": 3,
-"ts": "2026-12-13T18:15:22-05:00"
+"ts": "2026-12-13T18:55:57-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -151,9 +151,9 @@
 },
 "pdufa_site_src/condition/cancer/index.html": {
 "date": "2026-12-13",
-"hash": "796eba41d3fe724a",
+"hash": "a6c8490cd9165c2d",
 "hv": 3,
-"ts": "2026-12-13T18:15:24-05:00"
+"ts": "2026-12-13T18:56:01-05:00"
 },
 "pdufa_site_src/condition/cardiovascular/index.html": {
 "date": "2026-12-13",
@@ -2582,9 +2582,9 @@
 },
 "pdufa_site_src/crl/index.html": {
 "date": "2026-12-13",
-"hash": "888b7439ef469dca",
+"hash": "a76a2402bbcfe500",
 "hv": 3,
-"ts": "2026-12-13T16:57:41-05:00"
+"ts": "2026-12-13T18:56:02-05:00"
 },
 "pdufa_site_src/crl/letter/bl-125706-2023-08-01/index.html": {
 "date": "2026-12-06",
@@ -20355,9 +20355,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-13",
-"hash": "46833af404930dcc",
+"hash": "425269da4aba3a2a",
 "hv": 3,
-"ts": "2026-12-13T18:15:30-05:00"
+"ts": "2026-12-13T18:56:01-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-10",
@@ -20837,9 +20837,9 @@
 },
 "pdufa_site_src/ticker/AZN/index.html": {
 "date": "2026-12-13",
-"hash": "5eb06b2397b0947c",
+"hash": "35d949ae58e3bb8d",
 "hv": 3,
-"ts": "2026-12-13T18:15:23-05:00"
+"ts": "2026-12-13T18:55:57-05:00"
 },
 "pdufa_site_src/ticker/BAYRY/index.html": {
 "date": "2026-12-10",
