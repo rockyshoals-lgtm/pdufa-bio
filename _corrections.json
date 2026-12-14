@@ -1624,6 +1624,13 @@
    "was": "Belite Bio's DRAGON results talk at FLORetina ICOOR 2026 (Dec 3) showed as “Scheduled date passed” with no company results release found.",
    "now": "Shown as a company-posted presentation of Dec 3, 2026, linking the deck Belite Bio posted on its investor site, with the deck's own primary endpoint sentence.",
    "source": "Belite Bio investor site, event “FLORetina ICOOR Meeting 2026” (https://belitebio.gcs-web.com/events/event-details/floretina-icoor-meeting-2026)"
+  },
+  {
+   "date": "2026-12-13",
+   "page": "/pdufa/MRK-enflonsia",
+   "was": "The indication read “RSV lower respiratory tract disease in children under 2 at increased risk, through their second RSV season”, which could be read as treatment.",
+   "now": "It reads “Prevention of RSV lower respiratory tract disease …”, as Merck’s filing states; the application is for prevention, not treatment.",
+   "source": "Merck 8-K 2026-10-29 (EX-99.1, Q3 2026 results) (https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm)"
   }
  ],
  "legacy": [
