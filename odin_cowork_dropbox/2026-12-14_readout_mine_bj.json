@@ -1,0 +1,65 @@
+{
+ "_comment": "OMW Dec 13 evening ASH second pass (after the 6-8 PM CT posters): company results releases dated Dec 13, 2026 ET, each opened by the thread.",
+ "rows": [
+  {
+   "rid": "bj-1", "status": "reported", "existing_row_id": "readout_aapg_2026-12-13", "supersedes_id": null, "nct_id": null,
+   "ticker": "AAPG", "company": "Ascentage Pharma Group International", "drug": "APG-5918 (PRC2/EED inhibitor)",
+   "indication": "relapsed/refractory T-cell lymphoma", "trial": "Phase 1 first-in-human", "readout": "First clinical data, ASH 2026 oral #513",
+   "reported_date": "2026-12-13",
+   "reported_headline": "ASH2026 | Ascentage Pharma Presents Encouraging Antitumor Activity of PRC2/EED Inhibitor APG-5918 in R/R TCL in Its Oral Presentation",
+   "timing_stated": "Dec. 13, 2026 (GLOBE NEWSWIRE), 20:40 ET", "precision": "day", "window_start": "2026-12-13", "window_end": "2026-12-13",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420399/0/en/ash2026-ascentage-pharma-presents-encouraging-antitumor-activity-of-prc2-eed-inhibitor-apg-5918-in-r-r-tcl-in-its-oral-presentation.html",
+   "source_type": "company press release (GlobeNewswire)", "source_date": "2026-12-13",
+   "quote": "the objective response rate (ORR) reached 62.5%",
+   "date_quote": "ROCKVILLE, Md., Dec. 13, 2026 (GLOBE NEWSWIRE)",
+   "notes": "Release names Oral #513. The 62.5% ORR is for the 600 mg once-daily cohort (n=32). The URL path says 12/14 because GlobeNewswire files it in UTC.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Thread opened GlobeNewswire release 3420399 on 2026-12-14 ~02:10Z: dateline Dec 13, 2026 20:40 ET, Oral #513, the ORR fragment and the headline (two verbatim pieces) read on the page; a subagent read it independently."
+  },
+  {
+   "rid": "bj-2", "status": "reported", "existing_row_id": "readout_aapg_2026-12-12", "supersedes_id": null, "nct_id": null,
+   "ticker": "AAPG", "company": "Ascentage Pharma Group International", "drug": "olverembatinib + lisaftoclax",
+   "indication": "pediatric relapsed/refractory Ph+ ALL", "trial": "Phase Ib", "readout": "Clinical data, ASH 2026 poster #1547",
+   "reported_date": "2026-12-13",
+   "reported_headline": "ASH 2026 | Ascentage Pharma Presents Early Potential for Deep Remissions with Olverembatinib and Lisaftoclax Combination in Pediatric R/R Ph+ ALL",
+   "timing_stated": "Dec. 13, 2026 (GLOBE NEWSWIRE), 20:40 ET", "precision": "day", "window_start": "2026-12-13", "window_end": "2026-12-13",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420398/0/en/ash-2026-ascentage-pharma-presents-early-potential-for-deep-remissions-with-olverembatinib-and-lisaftoclax-combination-in-pediatric-r-r-ph-all.html",
+   "source_type": "company press release (GlobeNewswire)", "source_date": "2026-12-13",
+   "quote": "Following combination therapy, the CR/CRi rate increased from 60.0% with olverembatinib monotherapy to 90.0%",
+   "date_quote": "Dec. 13, 2026 (GLOBE NEWSWIRE)",
+   "notes": "Release names Poster #1547 (Dec 12 poster session); the release came Dec 13, 20:40 ET.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Thread opened GlobeNewswire release 3420398 on 2026-12-14 ~02:10Z: release time Dec 13, 2026 20:40 ET, Poster #1547, the CR/CRi sentence and the headline (two verbatim pieces) read on the page; a subagent read it independently."
+  },
+  {
+   "rid": "bj-3", "status": "reported", "existing_row_id": "readout_clym_2026-12-13", "supersedes_id": null, "nct_id": null,
+   "ticker": "CLYM", "company": "Climb Bio, Inc.", "drug": "budoprutug (anti-CD19 monoclonal antibody)",
+   "indication": "primary immune thrombocytopenia", "trial": "Phase 1b", "readout": "New data, ASH 2026 poster",
+   "reported_date": "2026-12-13",
+   "reported_headline": "Climb Bio Presents Phase 1b Data for Budoprutug in Primary Immune Thrombocytopenia at the 68th ASH Annual Meeting",
+   "timing_stated": "Dec. 13, 2026 (GLOBE NEWSWIRE), 19:00 ET", "precision": "day", "window_start": "2026-12-13", "window_end": "2026-12-13",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420390/0/en/climb-bio-presents-phase-1b-data-for-budoprutug-in-primary-immune-thrombocytopenia-at-the-68th-ash-annual-meeting.html",
+   "source_type": "company press release (GlobeNewswire)", "source_date": "2026-12-13",
+   "quote": "53% of participants with at least 20 weeks of follow-up achieved a platelet response",
+   "date_quote": "Dec. 13, 2026 (GLOBE NEWSWIRE)",
+   "notes": "Release published Dec 13, 2026 19:00 ET (Dec 14 00:00 UTC), at the start of the Dec 13 poster session.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Thread opened GlobeNewswire release 3420390 on 2026-12-14 ~02:10Z: headline, release time and the 53% highlight read verbatim; a subagent read it independently."
+  },
+  {
+   "rid": "bj-4", "status": "reported", "existing_row_id": "readout_bmy_2026-12-13-lisocabtag", "supersedes_id": null, "nct_id": null,
+   "ticker": "BMY", "company": "Bristol Myers Squibb", "drug": "lisocabtagene maraleucel (Breyanzi)",
+   "indication": "second-line large B-cell lymphoma", "trial": "Phase 3 TRANSFORM", "readout": "5-year follow-up, ASH 2026 abstract #3682",
+   "reported_date": "2026-12-13",
+   "reported_headline": "Bristol Myers Squibb Presents Five-Year Landmark Survival Data for Breyanzi in Second-Line Large B-Cell Lymphoma and Highlights Progress Across Its Next-Generation CAR T Cell Therapy Pipeline at the 2026 ASH Annual Meeting",
+   "timing_stated": "Business Wire, Dec 13, 2026 7:00 PM EST (dateline PRINCETON, N.J., December 14, 2026)", "precision": "day", "window_start": "2026-12-13", "window_end": "2026-12-13",
+   "source_url": "https://www.businesswire.com/news/home/20261211249781/en/",
+   "source_type": "company press release (Business Wire)", "source_date": "2026-12-13",
+   "quote": "showing that at 60 months, 61.5% of the 92 patients randomized to Breyanzi were still alive",
+   "date_quote": "PRINCETON, N.J., December 14, 2026",
+   "notes": "Five-year TRANSFORM data, Abstract #3682. Business Wire's page does not render to the fetch tool, so the text was read on wire copies of the same release (Yahoo Finance, StockTitan, which links this Business Wire URL as its source).",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Thread read the release on Yahoo Finance's Business Wire copy on 2026-12-14 ~02:15Z: headline, TRANSFORM, Abstract #3682 and the 61.5% sentence verbatim; StockTitan gives this Business Wire URL and 12/13/2026 7:00 PM EST; a subagent read it independently."
+  }
+ ]
+}
