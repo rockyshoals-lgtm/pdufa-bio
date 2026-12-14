@@ -139,9 +139,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-13",
-"hash": "4cead2603f53a1ad",
+"hash": "d192a28b22caf1f5",
 "hv": 3,
-"ts": "2026-12-13T22:09:33-05:00"
+"ts": "2026-12-13T22:45:06-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -2582,9 +2582,9 @@
 },
 "pdufa_site_src/crl/index.html": {
 "date": "2026-12-13",
-"hash": "888b7439ef469dca",
+"hash": "a76a2402bbcfe500",
 "hv": 3,
-"ts": "2026-12-13T22:09:35-05:00"
+"ts": "2026-12-13T22:45:11-05:00"
 },
 "pdufa_site_src/crl/letter/bl-125706-2023-08-01/index.html": {
 "date": "2026-12-06",
@@ -19130,10 +19130,10 @@
 "ts": "2026-12-06T22:16:28-05:00"
 },
 "pdufa_site_src/pdufa/CAMRF-cam2029-acromegaly/index.html": {
-"date": "2026-12-09",
-"hash": "6e780e066e8084c1",
+"date": "2026-12-13",
+"hash": "fbea9ffca8710ec6",
 "hv": 3,
-"ts": "2026-12-09T06:18:10-05:00"
+"ts": "2026-12-13T22:45:07-05:00"
 },
 "pdufa_site_src/pdufa/CAPR-deramiocel/index.html": {
 "date": "2026-12-10",
@@ -19267,10 +19267,10 @@
 "ts": "2026-12-06T22:16:28-05:00"
 },
 "pdufa_site_src/pdufa/GILD-anito-cel/index.html": {
-"date": "2026-12-09",
-"hash": "e6e1df6554bfd611",
+"date": "2026-12-13",
+"hash": "6481ef14abb5aad1",
 "hv": 3,
-"ts": "2026-12-09T06:18:10-05:00"
+"ts": "2026-12-13T22:45:07-05:00"
 },
 "pdufa_site_src/pdufa/GILD-bictegravir-and-lenacapavi/index.html": {
 "date": "2026-12-08",
