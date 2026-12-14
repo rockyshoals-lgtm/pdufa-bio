@@ -1631,6 +1631,13 @@
    "was": "The indication read “RSV lower respiratory tract disease in children under 2 at increased risk, through their second RSV season”, which could be read as treatment.",
    "now": "It reads “Prevention of RSV lower respiratory tract disease …”, as Merck’s filing states; the application is for prevention, not treatment.",
    "source": "Merck 8-K 2026-10-29 (EX-99.1, Q3 2026 results) (https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm)"
+  },
+  {
+   "date": "2026-12-13",
+   "page": "/ticker/JNJ",
+   "was": "J&J's AURIGA final efficacy and safety poster at ASH 2026 (abstract #4028, Dec 13) still showed as guided, with no result.",
+   "now": "Shown as a company-posted presentation of Dec 13, 2026, linking the poster J&J posted on J&J Medical Connect, with the poster's own conclusion sentence.",
+   "source": "J&J Medical Connect, ASH 2026 congress page (https://www.jnjmedicalconnect.com/therapeutic-areas/oncology/congress/ash-2026), and J&J's ASH 2026 abstract chart (https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart)"
   }
  ],
  "legacy": [
