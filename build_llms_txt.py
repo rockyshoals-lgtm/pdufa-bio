@@ -141,10 +141,21 @@ def result_rows(n=10):
         dr = str(e.get("drug", "")).strip()
         if dr and dr not in grp[k]["drugs"]:
             grp[k]["drugs"].append(dr)
+    # Red team 2026-12-14: a release from a partner (Lakefront Biotherapeutics on gamgertamig, filed under GILD) must not
+    # read as the listed company's own announcement, so a line says who announced it when that is another company.
+    try:
+        src = io.open(os.path.join(SITE, "api", "v1", "dataset.mjs"), encoding="utf-8").read()
+        comp = {r.get("id"): str(r.get("company") or "").strip() for r in json.loads(src[src.index("["):src.rindex("]") + 1])}
+    except Exception:
+        comp = {}
     out = []
     for k in order[:n]:
         e, drugs = grp[k]["e"], grp[k]["drugs"]
         summ = re.sub(r"\s+", " ", str(e["summary"])).strip()
+        who = summ.split(" reported this readout", 1)[0].strip() if " reported this readout" in summ else ""
+        co = comp.get(e.get("id"), "")
+        if who and co and who.split()[0].lower() != co.split()[0].lower():
+            summ += f" Announced by {who}, not by {co}; pdufa.bio files it under {k[0]}."
         out.append(f"- {e['reported_date']}: {k[0]}, {'; '.join(drugs)}. {summ} "
                    f"Source: {e['source_url']} Page: https://www.pdufa.bio/ticker/{k[0]}")
     return "\n".join(out) or "- (none)"
@@ -262,7 +273,7 @@ Full archive: https://www.pdufa.bio/decisions
 
 ## Latest clinical trial results in our archive
 
-Each line is the company's own announcement as our reviewed ledger records it, with the company's source. We add no
+Each line quotes the announcing company's own release as our reviewed ledger records it, with its source. We add no
 verdict on whether a result is good or bad.
 
 {f['result_rows']}
