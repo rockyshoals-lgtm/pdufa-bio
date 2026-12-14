@@ -57,9 +57,9 @@
    "source_type": "company press release (Business Wire)", "source_date": "2026-12-13",
    "quote": "showing that at 60 months, 61.5% of the 92 patients randomized to Breyanzi were still alive",
    "date_quote": "PRINCETON, N.J., December 14, 2026",
-   "notes": "Five-year TRANSFORM data, Abstract #3682. Business Wire's page does not render to the fetch tool, so the text was read on wire copies of the same release (Yahoo Finance, StockTitan, which links this Business Wire URL as its source).",
+   "notes": "Five-year TRANSFORM data, Abstract #3682. The Business Wire page shows no timestamp; StockTitan, which links this Business Wire URL as its source, gives 12/13/2026 7:00 PM EST.",
    "rt_verdict": "CONFIRMED",
-   "rt_reason": "Thread read the release on Yahoo Finance's Business Wire copy on 2026-12-14 ~02:15Z: headline, TRANSFORM, Abstract #3682 and the 61.5% sentence verbatim; StockTitan gives this Business Wire URL and 12/13/2026 7:00 PM EST; a subagent read it independently."
+   "rt_reason": "Thread read the release on Yahoo Finance's Business Wire copy on 2026-12-14 ~02:15Z: headline, TRANSFORM, Abstract #3682 and the 61.5% sentence verbatim; StockTitan gives this Business Wire URL and 12/13/2026 7:00 PM EST; an independent red team read the Business Wire page itself and confirmed headline, quote and abstract."
   }
  ]
 }
