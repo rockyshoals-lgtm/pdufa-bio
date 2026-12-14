@@ -17375,11 +17375,13 @@ export default [
    "indication_quote": "octreotide extended-release injection, for the treatment of patients with acromegaly",
    "verified_at": "2026-12-06",
    "runup_note": "No run-up yet: no daily price history for this ticker",
-   "other_names": "Oclaiz (name Camurus used for the US NDA, Jan 9, 2026); Oczyesa (EU and UK name)",
+   "other_names": "Oclaiz (name Camurus used for the US NDA in its Jan 9 and Jun 10, 2026 releases; its Jul 17, 2026 release for this review uses only CAM2029); Oczyesa (EU and UK name)",
    "other_names_source": [
     "https://news.cision.com/camurus-ab/r/camurus-announces-fda-acceptance-of-nda-resubmission-for-oclaiz--for-the-treatment-of-acromegaly,c4290495",
     "https://www.camurus.com/media/press-releases/2025/camurus-oczyesa-receives-marketing-authorization-for-treatment-of-acromegaly-in-the-eu/",
-    "https://www.camurus.com/media/press-releases/2025/camurus-announces-approval-of-oczyesa-for-the-treatment-of-acromegaly-in-the-uk/"
+    "https://www.camurus.com/media/press-releases/2025/camurus-announces-approval-of-oczyesa-for-the-treatment-of-acromegaly-in-the-uk/",
+    "https://news.cision.com/camurus-ab/r/camurus-provides-regulatory-update-on-the-us-nda-for-cam2029--oclaiz--in-acromegaly,c4361507",
+    "https://www.camurus.com/media/press-releases/2026/camurus-nda-resubmission-for-cam2029-in-acromegaly-accepted-for-review-by-the-us-fda/"
    ],
    "other_names_quote": "Oclaiz\u2122 (CAM2029), octreotide extended-release injection"
   }

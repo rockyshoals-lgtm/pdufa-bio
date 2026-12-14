@@ -6,7 +6,8 @@ to a row after its page was written never reached the page. Two sourced, optiona
                   release, Oczyesa in the EU and UK), so a search on a trade name finds the page
   _d.latest_data  one sourced line on the newest company-released data (Kite anito-cel at ASH 2026)
 
-Both render as Key facts rows inside <!--names-v1--> markers, rewritten every run, removed when the field is gone.
+Both render as Key facts rows inside <!--names-v1--> markers, rewritten every run, removed when the field is gone
+(while the row still points at its /pdufa/ page; after a decision the dated text stays as written).
 Pages are found from the row's own url (/pdufa/<slug>). Facts only, not investment advice.
 
     python inject_event_names.py [--dry-run]
