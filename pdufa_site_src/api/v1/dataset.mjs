@@ -11787,7 +11787,11 @@ export default [
    "indication_quote": "study of anito-cel in people who received three or more prior lines of therapy",
    "verified_at": "2026-12-08",
    "evidence_source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "latest_data": "ASH 2026, Dec 12: iMMagine-1 results with a minimum follow-up of 18 months; anito-cel was successfully manufactured for 98% of patients (Kite release, Dec 12, 2026)",
+   "latest_data_source": "https://www.businesswire.com/news/home/20261211145322/en/",
+   "latest_data_quote": "Anito-cel was successfully manufactured for 98% of patients.",
+   "latest_data_checked": "2026-12-13"
   }
  },
  {
@@ -17370,7 +17374,16 @@ export default [
    "filed_indication": "Acromegaly",
    "indication_quote": "octreotide extended-release injection, for the treatment of patients with acromegaly",
    "verified_at": "2026-12-06",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "other_names": "Oclaiz (name Camurus used for the US NDA in its Jan 9 and Jun 10, 2026 releases; its Jul 17, 2026 release for this review uses only CAM2029); Oczyesa (EU and UK name)",
+   "other_names_source": [
+    "https://news.cision.com/camurus-ab/r/camurus-announces-fda-acceptance-of-nda-resubmission-for-oclaiz--for-the-treatment-of-acromegaly,c4290495",
+    "https://www.camurus.com/media/press-releases/2025/camurus-oczyesa-receives-marketing-authorization-for-treatment-of-acromegaly-in-the-eu/",
+    "https://www.camurus.com/media/press-releases/2025/camurus-announces-approval-of-oczyesa-for-the-treatment-of-acromegaly-in-the-uk/",
+    "https://news.cision.com/camurus-ab/r/camurus-provides-regulatory-update-on-the-us-nda-for-cam2029--oclaiz--in-acromegaly,c4361507",
+    "https://www.camurus.com/media/press-releases/2026/camurus-nda-resubmission-for-cam2029-in-acromegaly-accepted-for-review-by-the-us-fda/"
+   ],
+   "other_names_quote": "Oclaiz\u2122 (CAM2029), octreotide extended-release injection"
   }
  },
  {
