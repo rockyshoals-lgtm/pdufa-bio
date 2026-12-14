@@ -51964,7 +51964,20 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-11 from the company's own statement (company abstract chart 2026-11-10)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "kind": "presentation",
+    "date": "2026-12-13",
+    "headline": "Final Efficacy and Safety Outcomes of Subcutaneous Daratumumab Plus Lenalidomide Versus Lenalidomide Alone as Maintenance Therapy in Newly Diagnosed Multiple Myeloma After Transplant: AURIGA Study",
+    "url": "https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2026/ash/final-efficacy-and-safety-outcomes-of-subcutaneous-daratumumab-plus-lenalidomide.pdf",
+    "page": "https://www.jnjmedicalconnect.com/therapeutic-areas/oncology/congress/ash-2026",
+    "quote": "The addition of DARA to R maintenance led to significantly improved PFS",
+    "note": "ASH 2026 poster, abstract #4028, Dec 13, 2026, 6:00-8:00 PM CST (7:00-9:00 PM ET), New Orleans. Posted on J&J Medical Connect; J&J's ASH 2026 abstract chart lists #4028 under this title. No J&J press release on AURIGA was found.",
+    "checked": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "basis": "company's own posting of the presentation, read by hand and by an independent red team"
+   }
   }
  },
  {
