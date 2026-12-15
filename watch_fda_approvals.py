@@ -92,6 +92,47 @@ def search_terms(name):
 # approved 2026-09-28) walked straight through and blocked CI. Matched by substring now.
 NON_DECISION_CLASS = ("LABEL", "MANUF", "CMC", "REMS", "PACKAG", "BIOEQUIV")
 
+# FDA press-feed matching (second pass), at module level so it can be tested.
+# 2026-12-15: the FDA's release on Khondaya (ianalumab, Novartis) for severe Sjogren's disease
+# called it "a chronic autoimmune condition", and "autoimmune" (10 letters) passed the
+# "one long word is distinctive" rule against Savara's aPAP row ("Autoimmune pulmonary
+# alveolar proteinosis"), freezing an unrelated row. Words that name a CLASS of disease or a
+# kind of regimen say nothing about which event a release is about, whatever their length:
+# they may back up a specific word in the two-word match ("idiopathic" + "fibrosis"), but
+# never make a lead on their own or with each other.
+PRESS_GENERIC = {"autoimmune", "inflammatory", "inflammation", "condition", "conditions",
+                 "disorder", "disorders", "infection", "infections", "combination", "regimen",
+                 "severe", "moderate", "moderately", "progressive", "refractory", "relapsed",
+                 "recurrent", "symptomatic", "hereditary", "genetic", "inherited", "idiopathic",
+                 "primary", "secondary", "acquired", "associated", "treated", "previously",
+                 "including", "related", "antibacterial", "infectious"}
+PRESS_STOPW = {"with", "type", "syndrome", "disease", "patients", "adult", "adults", "pediatric",
+               "advanced", "metastatic", "cancer", "treatment", "therapy", "chronic", "first",
+               "approved", "approval", "approves"} | ORGAN_WORDS
+PRESS_COMPANY_STOP = {"pharmaceuticals", "pharmaceutical", "therapeutics", "holdings",
+                      "biosciences", "sciences", "medicines", "limited", "company"}
+
+
+def press_itoks(s):
+    return {w for w in re.findall(r"[a-z][a-z0-9]{4,}", str(s or "").lower()) if w not in PRESS_STOPW}
+
+
+def press_ctoks(company):
+    return {w for w in re.findall(r"[a-z]{5,}", str(company or "").lower()) if w not in PRESS_COMPANY_STOP}
+
+
+def press_match(company, indication, body):
+    """(sponsor tokens hit, indication tokens hit) if an FDA press item is a lead for this row, else None.
+    A lead needs the sponsor's name, two indication words of which at least one is specific, or
+    one long specific disease word ("sanfilippo" alone identifies the event)."""
+    body = str(body or "").lower()
+    hit_c = [w for w in press_ctoks(company) if w in body]
+    hit_i = [w for w in press_itoks(indication) if w in body]
+    specific = [w for w in hit_i if w not in PRESS_GENERIC]
+    if hit_c or (len(hit_i) >= 2 and specific) or any(len(w) >= 9 for w in specific):
+        return hit_c, hit_i
+    return None
+
 
 def is_decision_submission(app_number, sub):
     """True when an openFDA submission can be the decision on an armed (NDA/BLA, efficacy) event.
@@ -180,17 +221,6 @@ def main():
     # carry was the disease ("Sanfilippo syndrome type A") and, in the body, the sponsor. For
     # each armed event the press feed is scanned for the company's name or two indication
     # tokens; a hit is a lead with the same verify-then-publish rule as the first pass.
-    STOPW = {"with", "type", "syndrome", "disease", "patients", "adult", "adults", "pediatric",
-             "advanced", "metastatic", "cancer", "treatment", "therapy", "chronic", "first"} | ORGAN_WORDS
-
-    def itoks(s):
-        return {w for w in re.findall(r"[a-z][a-z0-9]{4,}", str(s or "").lower()) if w not in STOPW}
-
-    def ctoks(company):
-        return {w for w in re.findall(r"[a-z]{5,}", str(company or "").lower())
-                if w not in {"pharmaceuticals", "pharmaceutical", "therapeutics", "holdings",
-                             "biosciences", "sciences", "medicines", "limited", "company"}}
-
     press = []
     try:
         feed = urllib.request.urlopen(urllib.request.Request(
@@ -212,14 +242,10 @@ def main():
         gdate = dt.date.fromisoformat(goal)
         if abs((gdate - today).days) > 45:
             continue
-        ind = itoks((r.get("_d") or {}).get("indication"))
-        comp = ctoks(r.get("company"))
         for pdate, title, link, body in press:
-            hit_c = [w for w in comp if w in body]
-            hit_i = [w for w in ind if w in body]
-            # one long, distinctive disease word is enough for a LEAD ("sanfilippo" alone
-            # identifies the event; the sponsor sat in the release body, not the summary)
-            if hit_c or len(hit_i) >= 2 or any(len(w) >= 9 for w in hit_i):
+            m = press_match(r.get("company"), (r.get("_d") or {}).get("indication"), body)
+            if m:
+                hit_c, hit_i = m
                 key = (tk, "press:" + link)
                 if key in acks or (tk, "press") in acks:
                     known += 1

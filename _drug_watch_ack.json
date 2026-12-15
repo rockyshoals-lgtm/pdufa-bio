@@ -209,6 +209,18 @@
    "source": "openfda:20261116",
    "acked": "2026-12-11",
    "reason": "Not this page's application: openFDA's AP 2026-11-16 ORIG-1 (Type 5, new formulation or new manufacturer) is NDA215783, INFORLIFE's phenylephrine hydrochloride in 0.9% sodium chloride for intravenous use (openFDA read 2026-12-11). Our page records Amneal's NDA 218345 (Complete Response Letter April 2, 2025); openFDA returns no record for NDA218345."
+  },
+  {
+   "slug": "ianalumab",
+   "source": "fda-press:fda-approves-first-treatment-severe-sjogrens-disease-chronic",
+   "acked": "2026-12-15",
+   "reason": "REAL: Khondaya (ianalumab-bdux) approved for adults with severe Sjögren's disease per the FDA news release and Novartis 6-K, both dated Dec 15, 2026 (read 2026-12-15); published as /fda-decision/NVS-2026-12-15 and recorded in _drug_approvals_confirmed.json."
+  },
+  {
+   "slug": "ianalumab",
+   "source": "sponsor:NVS:2026-12-15",
+   "acked": "2026-12-15",
+   "reason": "REAL: Khondaya (ianalumab-bdux) approved for adults with severe Sjögren's disease per the FDA news release and Novartis 6-K, both dated Dec 15, 2026 (read 2026-12-15); published as /fda-decision/NVS-2026-12-15 and recorded in _drug_approvals_confirmed.json."
   }
  ]
 }
