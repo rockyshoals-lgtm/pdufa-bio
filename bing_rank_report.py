@@ -61,7 +61,7 @@ def wcf_date(v):
     m = re.search(r"/Date\((-?\d+)", str(v or ""))
     if not m:
         return str(v or "")
-    return dt.datetime.utcfromtimestamp(int(m.group(1)) / 1000).strftime("%Y-%m-%d")
+    return dt.datetime.fromtimestamp(int(m.group(1)) / 1000, dt.timezone.utc).strftime("%Y-%m-%d")
 
 
 def load_history():
@@ -69,6 +69,83 @@ def load_history():
         return json.load(open(HISTORY, encoding="utf-8"))
     except Exception:
         return {"snapshots": []}
+
+
+def agg(rows):
+    """Sum rows per query: impressions and clicks add up, position is impression-weighted."""
+    out = {}
+    for r in rows:
+        o = out.setdefault(r["query"], {"query": r["query"], "impressions": 0, "clicks": 0, "_pw": 0.0})
+        o["impressions"] += r["impressions"]
+        o["clicks"] += r["clicks"]
+        o["_pw"] += r["position"] * r["impressions"]
+    for o in out.values():
+        o["position"] = round(o["_pw"] / o["impressions"], 1) if o["impressions"] else 0.0
+        del o["_pw"]
+    return out
+
+
+TRACKED = ["pdufa calendar", "pdufa calendar 2026", "pdufa", "pdufa date", "pdufa dates", "what is a pdufa date",
+           "fda calendar 2026", "fda calendar", "fda approval decision biotech", "upcoming pdufa dates"]
+
+
+def report(rows, out=print):
+    dates = sorted({r["date"] for r in rows if r["date"]})
+    last = dates[-1] if dates else None
+    prev = dates[-2] if len(dates) > 1 else None
+    allq = agg(rows)
+    lastq = agg([r for r in rows if r["date"] == last])
+    prevq = agg([r for r in rows if r["date"] == prev])
+
+    tot_i = sum(r["impressions"] for r in rows)
+    tot_c = sum(r["clicks"] for r in rows)
+    span = f"{dates[0]} to {last}" if dates else "no dates"
+    out(f"Bing: {len(allq)} distinct queries, {tot_i:,} impressions, {tot_c:,} clicks, weeks {span} "
+        f"({len(dates)} date buckets as Bing returns them)")
+
+    out("\nTOTALS BY DATE BUCKET (most recent last)")
+    for d in dates[-8:]:
+        wk = [r for r in rows if r["date"] == d]
+        out(f"  {d}  {sum(r['impressions'] for r in wk):>7,} impr  {sum(r['clicks'] for r in wk):>6,} clicks  "
+            f"{len({r['query'] for r in wk}):>5} queries")
+
+    def move(q):
+        if q not in prevq or q not in lastq:
+            return "  new" if q in lastq else "    -"
+        d = prevq[q]["position"] - lastq[q]["position"]          # positive = moved up the page
+        return "   ==" if abs(d) < 0.1 else f"{d:+5.1f}"
+
+    out(f"\nTRACKED QUERIES (latest bucket {last} vs {prev}; all buckets summed on the right)")
+    out(f"  {'query':<32} {'pos':>5} {'move':>5} {'impr':>6} {'clk':>4} | {'pos':>5} {'impr':>7} {'clk':>5}")
+    for q in TRACKED:
+        l, t = lastq.get(q), allq.get(q)
+        if not t:
+            out(f"  {q:<32} {'-':>5} {'':>5} {'':>6} {'':>4} |   (no impressions in the pull)")
+            continue
+        lp = f"{l['position']:>5}" if l else f"{'-':>5}"
+        li = f"{l['impressions']:>6,}" if l else f"{0:>6}"
+        lc = f"{l['clicks']:>4,}" if l else f"{0:>4}"
+        out(f"  {q:<32} {lp} {move(q):>5} {li} {lc} | {t['position']:>5} {t['impressions']:>7,} {t['clicks']:>5,}")
+
+    ranked = sorted(allq.values(), key=lambda o: -o["impressions"])
+    strike = [o for o in ranked if 1.5 <= o["position"] <= 10][:20]
+    if strike:
+        out("\nSTRIKING DISTANCE (all weeks, positions 2-10; a page edit can win these)")
+        out(f"  {'pos':>5} {'move':>5} {'impr':>7} {'clicks':>7}  query")
+        for o in strike:
+            out(f"  {o['position']:>5} {move(o['query']):>5} {o['impressions']:>7,} {o['clicks']:>7,}  {o['query']}")
+
+    top = [o for o in ranked if o["position"] < 1.5][:10]
+    if top:
+        out("\nALREADY #1 (all weeks)")
+        for o in top:
+            out(f"  {o['position']:>5} {o['impressions']:>7,} impr  {o['query']}")
+
+    dead = [o for o in ranked if o["impressions"] >= 25 and o["clicks"] == 0][:12]
+    if dead:
+        out("\nIMPRESSIONS BUT NO CLICKS (all weeks; we rank, the snippet is not answering)")
+        for o in dead:
+            out(f"  pos {o['position']:>5} {o['impressions']:>7,} impr  {o['query']}")
 
 
 def main():
@@ -139,52 +216,25 @@ def main():
         })
     rows.sort(key=lambda r: -r["impressions"])
 
+    # 2026-12-15 (search plan C): GetQueryStats returns one row per query PER WEEK, so the old report listed
+    # "pdufa" sixteen times and ranked weeks, not queries. And the history file is written after the rebuild's
+    # commit step, so it never reached the repo and every CI run said "(first snapshot)". Both fixed here without
+    # needing saved state: queries are summed across weeks, and movement is the latest week against the week before,
+    # both read from the same pull.
     hist = load_history()
-    prev = hist["snapshots"][-1] if hist["snapshots"] else None
-    prev_pos = {r["query"]: r["position"] for r in (prev or {}).get("rows", [])}
-
     today = dt.date.today().isoformat()
     hist["snapshots"] = [s for s in hist["snapshots"] if s.get("date") != today]
     hist["snapshots"].append({"date": today, "site": a.site, "rows": rows})
-    hist["snapshots"] = hist["snapshots"][-180:]
-    json.dump(hist, open(HISTORY, "w", encoding="utf-8"), indent=1)
+    hist["snapshots"] = hist["snapshots"][-30:]
+    try:
+        json.dump(hist, open(HISTORY, "w", encoding="utf-8"), indent=1)
+    except Exception:
+        pass
 
     if a.json:
         print(json.dumps(rows, indent=1)); return 0
 
-    tot_i = sum(r["impressions"] for r in rows)
-    tot_c = sum(r["clicks"] for r in rows)
-    print(f"Bing: {len(rows)} queries, {tot_i:,} impressions, {tot_c:,} clicks"
-          + (f" (vs {sum(r['impressions'] for r in prev['rows']):,} impressions on {prev['date']})"
-             if prev else " (first snapshot)"))
-
-    def delta(r):
-        p = prev_pos.get(r["query"])
-        if p is None:
-            return "  new"
-        d = p - r["position"]                      # positive = moved up the page
-        return "   ==" if abs(d) < 0.1 else f"{d:+5.1f}"
-
-    strike = [r for r in rows if 1.5 <= r["position"] <= 10][:20]
-    if strike:
-        print("\nSTRIKING DISTANCE (positions 2-10; a page edit can win these)")
-        print(f"  {'pos':>5} {'move':>5} {'impr':>7} {'clicks':>7}  query")
-        for r in strike:
-            print(f"  {r['position']:>5} {delta(r):>5} {r['impressions']:>7,} "
-                  f"{r['clicks']:>7,}  {r['query']}")
-
-    top = [r for r in rows if r["position"] < 1.5][:10]
-    if top:
-        print("\nALREADY #1")
-        for r in top:
-            print(f"  {r['position']:>5} {r['impressions']:>7,} impr  {r['query']}")
-
-    dead = [r for r in rows if r["impressions"] >= 25 and r["clicks"] == 0][:12]
-    if dead:
-        print("\nIMPRESSIONS BUT NO CLICKS (we rank; the snippet is not answering)")
-        for r in dead:
-            print(f"  pos {r['position']:>5} {r['impressions']:>7,} impr  {r['query']}")
-
+    report(rows)
     return 0
 
 
