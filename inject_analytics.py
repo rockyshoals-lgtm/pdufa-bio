@@ -9,8 +9,10 @@ property?"). The measurement ID lives in analytics_config.json. With an ID there
 With the ID empty, every GA4 block and footer link is taken back out, and /privacy says the site runs no
 analytics. Either way the page states only what the code does.
 
-Pages that never get the tag: /account (shows a signed-in reader's email and API key) and app.html, plus the
-backup and retired folders the sitemap also skips. Guard: tests/test_analytics_tag.py.
+Pages that never get the tag: /account (shows a signed-in reader's email and API key), /pricing/success (its
+address carries the Stripe checkout session and it shows the new API key) and app.html, plus the backup and
+retired folders the sitemap also skips. build_sitemap.py strips both marker blocks before hashing, so switching
+the tag on or off never re-dates a page. Guard: tests/test_analytics_tag.py.
 """
 import json, os, re, sys
 
@@ -22,10 +24,11 @@ ID_RE = re.compile(r'^G-[A-Z0-9]{4,16}$')
 SKIP_DIRS = ('account', 'api', 'node_modules')
 SKIP_PREFIX = ('_pdufa_bak', '_pdufa_xbak', '_retired', '.')
 SKIP_FILES = {'app.html'}
+SKIP_SUBDIRS = {os.path.join('pricing', 'success')}
 
 GA_RX = re.compile(r'<!--GA4:BEGIN-->.*?<!--GA4:END-->\n?', re.S)
 LINK_RX = re.compile(r'<!--PRIV:BEGIN-->.*?<!--PRIV:END-->', re.S)
-LEGAL_MARK = '&copy; 2026 pdufa.bio'
+LEGAL_RX = re.compile(r'&copy; \d{4} pdufa\.bio')
 
 
 def measurement_id():
@@ -34,7 +37,9 @@ def measurement_id():
     except FileNotFoundError:
         return ''
     if mid and not ID_RE.match(mid):
-        sys.exit(f'analytics_config.json: {mid!r} is not a GA4 measurement ID (G-XXXXXXX)')
+        # Warn, do not stop the nightly data build: a bad ID leaves the site untagged until it is fixed.
+        print(f'inject_analytics: WARNING {mid!r} is not a GA4 measurement ID (G-XXXXXXX); tag left off')
+        return ''
     return mid
 
 
@@ -57,8 +62,9 @@ def apply(html, mid):
     if not m:
         return out
     out = out[:m.end()] + ga_block(mid) + out[m.end():]
-    i = out.rfind(LEGAL_MARK)
-    if i != -1:
+    marks = list(LEGAL_RX.finditer(out))
+    if marks:
+        i = marks[-1].start()
         out = out[:i] + PRIV_LINK + out[i:]
     return out
 
@@ -67,7 +73,7 @@ def public_pages():
     for root, dirs, files in os.walk(SITE):
         rel = os.path.relpath(root, SITE)
         top = rel.split(os.sep)[0]
-        if rel != '.' and (top in SKIP_DIRS or top.startswith(SKIP_PREFIX)):
+        if rel != '.' and (top in SKIP_DIRS or top.startswith(SKIP_PREFIX) or rel in SKIP_SUBDIRS):
             dirs[:] = []
             continue
         for f in files:
@@ -77,10 +83,10 @@ def public_pages():
 
 # ---------- /privacy ----------
 TITLE = 'Privacy and analytics | pdufa.bio'
-DESC_ON = ('What pdufa.bio collects: Google Analytics page-view statistics on public pages and, for PRO and '
-           'API customers only, the email used to sign in. Payments go through Stripe.')
-DESC_OFF = ('What pdufa.bio collects: no analytics run on the site. For PRO and API customers only, the email '
-            'used to sign in. Payments go through Stripe.')
+DESC_ON = ('What pdufa.bio collects: Google Analytics usage statistics on public pages, and for PRO and API '
+           'customers the email used to sign in. Payments go through Stripe.')
+DESC_OFF = ('What pdufa.bio collects: no analytics run on the site. For PRO and API customers, the email used '
+            'to sign in. Payments go through Stripe.')
 
 
 def body_html(mid):
@@ -90,13 +96,18 @@ def body_html(mid):
             '<p>Public pages on pdufa.bio load Google Analytics 4, so I can see which pages are read and how readers '
             'find them. It records the pages you view, the page that sent you here, your browser, device type and '
             'screen size, and an approximate location (country and city) that Google works out from your IP address. '
-            'Google Analytics 4 does not log or store IP addresses.</p>\n'
+            'Its enhanced measurement also records when you scroll to the bottom of a page, click a link to another '
+            'site, download a file such as a CSV, search the site, play an embedded video, or use a form (not what you type into it). '
+            'Your IP address is sent to Google with each hit; Google says Google Analytics 4 does not log or store '
+            'IP addresses.</p>\n'
             '<p>It sets first-party cookies whose names start with <code>_ga</code> so that repeat visits can be '
             'counted. The data goes to Google under '
             '<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites '
-            'that use its services</a>. The <a href="/account">account page</a> does not load it.</p>\n'
-            '<p>To opt out, block cookies for pdufa.bio in your browser, or install Google\'s '
-            '<a href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt-out browser add-on</a>. '
+            'that use its services</a>. The <a href="/account">account page</a> and the purchase confirmation page '
+            'do not load it.</p>\n'
+            '<p>To opt out, install Google\'s '
+            '<a href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt-out browser add-on</a>, or use a '
+            'content blocker that blocks googletagmanager.com and google-analytics.com. '
             'Every page still works without it.</p>\n</div>\n')
     else:
         analytics = ('<h2>Analytics</h2>\n<div class="card">\n<p>pdufa.bio runs no analytics or tracking scripts. '
@@ -105,16 +116,22 @@ def body_html(mid):
         '<div class="sub">What this site collects, and what it does not.</div>\n\n' + analytics +
         '<h2>If you buy PRO or API credits</h2>\n<div class="card">\n'
         '<p>Payments go through <a href="https://stripe.com/privacy">Stripe</a>. Your card details go to Stripe and '
-        'never reach pdufa.bio. Stripe sends pdufa.bio your customer ID and email address, and the site keeps those '
-        'with your API key, your plan and your usage count so the API knows what your plan allows.</p>\n'
-        '<p>To sign in, you enter your email address. If it matches a pdufa.bio customer at Stripe, a one-time '
-        'sign-in link is emailed through <a href="https://resend.com/legal/privacy-policy">Resend</a>. The link works '
-        'once and expires after 15 minutes. Signing in sets one cookie, <code>pd_session</code>, which keeps you '
-        'signed in for 30 days and cannot be read by scripts on the page.</p>\n</div>\n\n'
+        'never reach pdufa.bio. Stripe sends pdufa.bio your customer ID, subscription ID and email address. The site '
+        'keeps those, with your API key, your plan, its status, the date of your last payment, your credits and your '
+        'usage count, in its database at Upstash, connected '
+        'through Vercel, so the API knows what your plan allows. Those records stay after a plan ends; the site does '
+        'not yet have a way to delete them yourself.</p>\n'
+        '<p>To sign in, you enter your email address. The site asks Stripe whether a customer has that address; if '
+        'none does, nothing is sent and the site does not keep it. If one does, a one-time sign-in link is emailed '
+        'through <a href="https://resend.com/legal/privacy-policy">Resend</a>. The link works once and expires after '
+        '15 minutes. Signing in sets one cookie, <code>pd_session</code>, which keeps you signed in for 30 days and '
+        'cannot be read by scripts on the page.</p>\n</div>\n\n'
         '<h2>The API and hosting</h2>\n<div class="card">\n'
-        '<p>Calls to the <a href="/developers">API</a> without a key are counted toward its usage limit under a '
-        'one-way hash of your IP address and browser name, so the address itself is not stored. The site is hosted '
-        'on Vercel, which, like any web host, receives your IP address with each request.</p>\n</div>\n\n'
+        '<p>Calls to the <a href="/developers">API</a> without a key are counted toward its daily usage limit under '
+        'a SHA-256 hash of your IP address and browser identification string, kept for one day, so the address '
+        'itself is not stored. The site is hosted on Vercel, which, like any web host, receives your IP address with '
+        'each request. A few older pages load a script library from Cloudflare\'s cdnjs, which also receives your IP '
+        'address when they do.</p>\n</div>\n\n'
         '<h2>What the site does not do</h2>\n<div class="card">\n'
         '<p>There is no advertising on pdufa.bio. Reading the calendar, the decisions and the research needs no '
         'account.</p>\n</div>\n')
@@ -127,7 +144,9 @@ def build_privacy(mid):
     h1 = about.find('<h1')
     tail = about.find('<!--SITELINKS:BEGIN-->')
     if min(head_end, h1, tail) == -1:
-        sys.exit('inject_analytics.py: /about no longer has the markers /privacy is built from')
+        # Warn and keep the last good /privacy rather than stop the nightly data build.
+        print('inject_analytics: WARNING /about no longer has the markers /privacy is built from; page kept')
+        return None
     desc = DESC_ON if mid else DESC_OFF
     top = about[:h1]
     top = re.sub(r'<title>.*?</title>', '<title>%s</title>' % TITLE, top, count=1, flags=re.S)
@@ -138,6 +157,8 @@ def build_privacy(mid):
     top = re.sub(r'<meta name="twitter:title" content="[^"]*">', '<meta name="twitter:title" content="%s">' % TITLE, top)
     top = re.sub(r'<meta name="twitter:description" content="[^"]*">', '<meta name="twitter:description" content="%s">' % desc, top)
     top = top.replace('https://www.pdufa.bio/about"', 'https://www.pdufa.bio/privacy"')
+    top = re.sub(r'<meta property="og:image" content="[^"]*">',
+                 '<meta property="og:image" content="https://www.pdufa.bio/og.png">', top)
     ld = json.dumps({"@context": "https://schema.org", "@graph": [{
         "@type": "WebPage", "url": "https://www.pdufa.bio/privacy", "name": "Privacy and analytics",
         "description": desc,
@@ -193,7 +214,7 @@ def main():
     pp = os.path.join(SITE, 'privacy', 'index.html')
     new = build_privacy(mid)
     old = open(pp, encoding='utf-8').read() if os.path.exists(pp) else None
-    if new != old:
+    if new is not None and new != old:
         open(pp, 'w', encoding='utf-8').write(new)
         changed += 1
     print(f'inject_analytics: id={"set" if mid else "empty"}, {changed} file(s) changed')

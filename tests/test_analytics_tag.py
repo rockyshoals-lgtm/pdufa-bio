@@ -23,9 +23,17 @@ def test_analytics_tag():
             bad.append(f'{rel}: {n} GA4 block(s), {tag} tag(s)')
         if not mid and (n or tag):
             bad.append(f'{rel}: GA4 tag present while analytics_config.json has no ID')
-    acc = open(os.path.join(ia.SITE, 'account', 'index.html'), encoding='utf-8').read()
-    if 'googletagmanager.com' in acc:
-        bad.append('account/index.html: carries the GA4 tag (it shows a signed-in email and API key)')
+        if mid and ia.LEGAL_RX.search(s) and s.count('<!--PRIV:BEGIN-->') != 1:
+            bad.append(f'{rel}: legal footer without exactly one Privacy link')
+    for rel in ('account/index.html', 'pricing/success/index.html'):
+        fp = os.path.join(ia.SITE, rel)
+        if os.path.exists(fp) and 'googletagmanager.com' in open(fp, encoding='utf-8').read():
+            bad.append(f'{rel}: carries the GA4 tag (it shows a signed-in email, a checkout session or an API key)')
+    # Switching the tag must not re-date pages: build_sitemap's content hash ignores both marker blocks.
+    import build_sitemap as bs
+    sample = open(os.path.join(ia.SITE, 'index.html'), encoding='utf-8').read()
+    if bs.content_hash(ia.apply(sample, 'G-TEST12345')) != bs.content_hash(ia.apply(sample, '')):
+        bad.append('build_sitemap.content_hash changes when the GA4 tag is switched; every page would be re-dated')
     pp = os.path.join(ia.SITE, 'privacy', 'index.html')
     if not os.path.exists(pp):
         bad.append('privacy/index.html missing')

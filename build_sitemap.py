@@ -149,6 +149,10 @@ BOILER = [
     # 2026-10-24: the decision pages' NewsArticle block (inject_decision_article_schema.py) restates the title,
     # description and dates already on the page; a change to how it is derived is not a change to the page.
     re.compile(r'<script type="application/ld\+json" id="ld-article">.*?</script>', re.S),
+    # 2026-12-15: inject_analytics.py's Google Analytics tag and its footer link go on or off on ~3,600 pages in one
+    # sweep. Site chrome, not content: without this every page would claim a change the day the tag was switched on.
+    # No page carried either block when this line landed, so the hash definition is unchanged.
+    re.compile(r"<!--(GA4|PRIV):BEGIN-->.*?<!--\1:END-->\n?", re.S),
 ]
 
 
