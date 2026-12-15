@@ -1,0 +1,203 @@
+# -*- coding: utf-8 -*-
+"""inject_analytics.py -- Google Analytics 4 tag on every public page, plus /privacy. Idempotent. No network.
+
+2026-12-15 (David: "Yes, add it", answering "Should I add Google Analytics to pdufa.bio once you make a
+property?"). The measurement ID lives in analytics_config.json. With an ID there:
+  * every public page gets one GA4 tag block (<!--GA4:BEGIN-->...<!--GA4:END-->) at the top of <head>;
+  * the site-wide legal footer gets a "Privacy and analytics" link;
+  * /privacy says, in plain words, what Google Analytics and the PRO sign-in collect.
+With the ID empty, every GA4 block and footer link is taken back out, and /privacy says the site runs no
+analytics. Either way the page states only what the code does.
+
+Pages that never get the tag: /account (shows a signed-in reader's email and API key) and app.html, plus the
+backup and retired folders the sitemap also skips. Guard: tests/test_analytics_tag.py.
+"""
+import json, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SITE = os.path.join(HERE, 'pdufa_site_src')
+CONFIG = os.path.join(HERE, 'analytics_config.json')
+ID_RE = re.compile(r'^G-[A-Z0-9]{4,16}$')
+
+SKIP_DIRS = ('account', 'api', 'node_modules')
+SKIP_PREFIX = ('_pdufa_bak', '_pdufa_xbak', '_retired', '.')
+SKIP_FILES = {'app.html'}
+
+GA_RX = re.compile(r'<!--GA4:BEGIN-->.*?<!--GA4:END-->\n?', re.S)
+LINK_RX = re.compile(r'<!--PRIV:BEGIN-->.*?<!--PRIV:END-->', re.S)
+LEGAL_MARK = '&copy; 2026 pdufa.bio'
+
+
+def measurement_id():
+    try:
+        mid = (json.load(open(CONFIG, encoding='utf-8')).get('ga4_measurement_id') or '').strip()
+    except FileNotFoundError:
+        return ''
+    if mid and not ID_RE.match(mid):
+        sys.exit(f'analytics_config.json: {mid!r} is not a GA4 measurement ID (G-XXXXXXX)')
+    return mid
+
+
+def ga_block(mid):
+    return ('<!--GA4:BEGIN--><script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>'
+            '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
+            "gtag('js',new Date());gtag('config','%s');</script><!--GA4:END-->\n" % (mid, mid))
+
+
+PRIV_LINK = '<!--PRIV:BEGIN--><a href="/privacy">Privacy and analytics</a>. <!--PRIV:END-->'
+
+
+def apply(html, mid):
+    """Return html with exactly one GA4 block and one footer link when mid is set, none when it is empty."""
+    out = GA_RX.sub('', html)
+    out = LINK_RX.sub('', out)
+    if not mid:
+        return out
+    m = re.search(r'<head[^>]*>\s*(<meta charset[^>]*>\s*)?', out, re.I)
+    if not m:
+        return out
+    out = out[:m.end()] + ga_block(mid) + out[m.end():]
+    i = out.rfind(LEGAL_MARK)
+    if i != -1:
+        out = out[:i] + PRIV_LINK + out[i:]
+    return out
+
+
+def public_pages():
+    for root, dirs, files in os.walk(SITE):
+        rel = os.path.relpath(root, SITE)
+        top = rel.split(os.sep)[0]
+        if rel != '.' and (top in SKIP_DIRS or top.startswith(SKIP_PREFIX)):
+            dirs[:] = []
+            continue
+        for f in files:
+            if f.endswith('.html') and not (rel == '.' and f in SKIP_FILES):
+                yield os.path.join(root, f)
+
+
+# ---------- /privacy ----------
+TITLE = 'Privacy and analytics | pdufa.bio'
+DESC_ON = ('What pdufa.bio collects: Google Analytics page-view statistics on public pages and, for PRO and '
+           'API customers only, the email used to sign in. Payments go through Stripe.')
+DESC_OFF = ('What pdufa.bio collects: no analytics run on the site. For PRO and API customers only, the email '
+            'used to sign in. Payments go through Stripe.')
+
+
+def body_html(mid):
+    if mid:
+        analytics = (
+            '<h2>Analytics</h2>\n<div class="card">\n'
+            '<p>Public pages on pdufa.bio load Google Analytics 4, so I can see which pages are read and how readers '
+            'find them. It records the pages you view, the page that sent you here, your browser, device type and '
+            'screen size, and an approximate location (country and city) that Google works out from your IP address. '
+            'Google Analytics 4 does not log or store IP addresses.</p>\n'
+            '<p>It sets first-party cookies whose names start with <code>_ga</code> so that repeat visits can be '
+            'counted. The data goes to Google under '
+            '<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites '
+            'that use its services</a>. The <a href="/account">account page</a> does not load it.</p>\n'
+            '<p>To opt out, block cookies for pdufa.bio in your browser, or install Google\'s '
+            '<a href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt-out browser add-on</a>. '
+            'Every page still works without it.</p>\n</div>\n')
+    else:
+        analytics = ('<h2>Analytics</h2>\n<div class="card">\n<p>pdufa.bio runs no analytics or tracking scripts. '
+                     'Reading the site sets no cookies.</p>\n</div>\n')
+    return (
+        '<div class="sub">What this site collects, and what it does not.</div>\n\n' + analytics +
+        '<h2>If you buy PRO or API credits</h2>\n<div class="card">\n'
+        '<p>Payments go through <a href="https://stripe.com/privacy">Stripe</a>. Your card details go to Stripe and '
+        'never reach pdufa.bio. Stripe sends pdufa.bio your customer ID and email address, and the site keeps those '
+        'with your API key, your plan and your usage count so the API knows what your plan allows.</p>\n'
+        '<p>To sign in, you enter your email address. If it matches a pdufa.bio customer at Stripe, a one-time '
+        'sign-in link is emailed through <a href="https://resend.com/legal/privacy-policy">Resend</a>. The link works '
+        'once and expires after 15 minutes. Signing in sets one cookie, <code>pd_session</code>, which keeps you '
+        'signed in for 30 days and cannot be read by scripts on the page.</p>\n</div>\n\n'
+        '<h2>The API and hosting</h2>\n<div class="card">\n'
+        '<p>Calls to the <a href="/developers">API</a> without a key are counted toward its usage limit under a '
+        'one-way hash of your IP address and browser name, so the address itself is not stored. The site is hosted '
+        'on Vercel, which, like any web host, receives your IP address with each request.</p>\n</div>\n\n'
+        '<h2>What the site does not do</h2>\n<div class="card">\n'
+        '<p>There is no advertising on pdufa.bio. Reading the calendar, the decisions and the research needs no '
+        'account.</p>\n</div>\n')
+
+
+def build_privacy(mid):
+    about = open(os.path.join(SITE, 'about', 'index.html'), encoding='utf-8').read()
+    about = apply(about, '')
+    head_end = about.find('<!--FRESH:END-->')
+    h1 = about.find('<h1')
+    tail = about.find('<!--SITELINKS:BEGIN-->')
+    if min(head_end, h1, tail) == -1:
+        sys.exit('inject_analytics.py: /about no longer has the markers /privacy is built from')
+    desc = DESC_ON if mid else DESC_OFF
+    top = about[:h1]
+    top = re.sub(r'<title>.*?</title>', '<title>%s</title>' % TITLE, top, count=1, flags=re.S)
+    for name in ('description',):
+        top = re.sub(r'<meta name="%s" content="[^"]*">' % name, '<meta name="%s" content="%s">' % (name, desc), top)
+    top = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="%s">' % TITLE, top)
+    top = re.sub(r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="%s">' % desc, top)
+    top = re.sub(r'<meta name="twitter:title" content="[^"]*">', '<meta name="twitter:title" content="%s">' % TITLE, top)
+    top = re.sub(r'<meta name="twitter:description" content="[^"]*">', '<meta name="twitter:description" content="%s">' % desc, top)
+    top = top.replace('https://www.pdufa.bio/about"', 'https://www.pdufa.bio/privacy"')
+    ld = json.dumps({"@context": "https://schema.org", "@graph": [{
+        "@type": "WebPage", "url": "https://www.pdufa.bio/privacy", "name": "Privacy and analytics",
+        "description": desc,
+        "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.pdufa.bio/"},
+            {"@type": "ListItem", "position": 2, "name": "Privacy and analytics", "item": "https://www.pdufa.bio/privacy"}]}}]})
+    top = re.sub(r'<script type="application/ld\+json">.*?</script>',
+                 '<script type="application/ld+json">%s</script>' % ld, top, count=1, flags=re.S)
+    top = re.sub(r'<div class="bc">.*?</div>', '<div class="bc"><a href="/">Home</a> &rsaquo; Privacy</div>', top, count=1, flags=re.S)
+    fresh = about[h1:head_end + len('<!--FRESH:END-->')]
+    fresh = fresh[fresh.find('<!--FRESH:BEGIN-->'):]
+    # The "Page updated" stamp and modified-time tags are the freshness builders' to set from content changes.
+    # Keep whatever they last wrote on /privacy; on the page's first build, use today (Eastern), never /about's date.
+    pp = os.path.join(SITE, 'privacy', 'index.html')
+    prev = open(pp, encoding='utf-8').read() if os.path.exists(pp) else ''
+    if body_html(mid) not in prev:      # what the page says changed (or first build): it is updated today
+        prev = ''
+    mf = re.search(r'<!--FRESH:BEGIN-->.*?<!--FRESH:END-->', prev, re.S)
+    if mf:
+        fresh = mf.group(0)
+    else:
+        import datetime, site_dates
+        d = datetime.date.fromisoformat(str(site_dates.eastern_today()))
+        fresh = re.sub(r'<time datetime="[^"]*"([^>]*)>[^<]*</time>',
+                       lambda m: '<time datetime="%s"%s>%s %d, %d</time>' % (d.isoformat(), m.group(1), d.strftime('%B'), d.day, d.year),
+                       fresh, count=1)
+    for prop in ('og:updated_time', 'article:modified_time'):
+        rx = r'<meta property="%s" content="[^"]*">' % prop
+        m = re.search(rx, prev)
+        if m and prev:
+            val = m.group(0)
+        else:
+            import site_dates
+            val = '<meta property="%s" content="%sT00:00:00-05:00">' % (prop, site_dates.eastern_today())
+        top = re.sub(rx, lambda _m: val, top)
+    page = (top + '<h1>Privacy and <span class="g">analytics</span></h1>' + fresh + '\n' + body_html(mid)
+            + about[tail:])
+    return apply(page, mid)
+
+
+def main():
+    mid = measurement_id()
+    changed = 0
+    for p in public_pages():
+        if os.path.relpath(p, SITE) == os.path.join('privacy', 'index.html'):
+            continue
+        s = open(p, encoding='utf-8').read()
+        t = apply(s, mid)
+        if t != s:
+            open(p, 'w', encoding='utf-8').write(t)
+            changed += 1
+    os.makedirs(os.path.join(SITE, 'privacy'), exist_ok=True)
+    pp = os.path.join(SITE, 'privacy', 'index.html')
+    new = build_privacy(mid)
+    old = open(pp, encoding='utf-8').read() if os.path.exists(pp) else None
+    if new != old:
+        open(pp, 'w', encoding='utf-8').write(new)
+        changed += 1
+    print(f'inject_analytics: id={"set" if mid else "empty"}, {changed} file(s) changed')
+
+
+if __name__ == '__main__':
+    main()
