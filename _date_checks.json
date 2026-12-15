@@ -695,11 +695,11 @@
    "note": "Opened Lexicon 2026-11-05: 'Lexicon continues to expect topline results in the first quarter of 2027.' Lexicon 11-09 AHA release (FMP summary) says 'ahead of SONATA-HCM topline results in Q1 2027'."
   },
   "readout_mltx_2026-09-15": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-15",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395142/0/en/moonlake-reports-third-quarter-2026-financial-results-and-provides-a-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened MoonLake 2026-11-04: 'The Company expects to complete the VELA-TEEN clinical trial in the fourth quarter of 2026' / '...and plans to submit final results for presentation at a scientific confer"
+   "source": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm",
+   "by": "manual",
+   "note": "MoonLake 8-K Ex 99.1, Dec 15, 2026: 'Expected presentation of VELA-TEEN final topline results at a scientific meeting in Q1 2027' (window unchanged)"
   },
   "readout_onc_2026-12-15-brukinsa": {
    "checked": "2026-12-01",
