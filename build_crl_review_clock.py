@@ -42,6 +42,7 @@ from build_crl_companies import BASE, page  # noqa: E402
 from build_crl_letters import name_of, slugs  # noqa: E402
 from build_feeds import crl_letters  # noqa: E402
 from crl_review_clock import read  # noqa: E402
+from cite_box import cite_box, long_date  # noqa: E402  (Dec 15 2026: search plan E, a citation line)
 
 OUT = os.path.join(SITE, "crl", "review-clock", "index.html")
 CSV = os.path.join(SITE, "crl", "data", "crl-review-clock.csv")
@@ -315,6 +316,11 @@ def main():
              '<a href="/crl/offices">which FDA office signed each CRL</a> &middot; '
              '<a href="/crl/phrases">what the letters say, term by term</a> &middot; '
              '<a href="/crl">every released letter, by year</a></p>')
+    B.append(cite_box("Days from receipt to a CRL, by the letters' own dates", "/crl/review-clock",
+                                f"{long_date(last_updated)} (openFDA release)" if last_updated else "the latest openFDA release",
+                                '<a href="https://open.fda.gov/apis/transparency/completeresponseletters/" rel="noopener">'
+                                'openFDA Complete Response Letters (transparency/crl)</a>, the dates as each letter prints them',
+                                csv_path="/crl/data/crl-review-clock.csv"))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     io.open(OUT, "w", encoding="utf-8").write(page(title, desc, "/crl/review-clock", B))
     print(f"/crl/review-clock: {f['n']} letters; {n} receipt to letter (median {g(med)} days); {rn[0]} after a response "
