@@ -608,7 +608,7 @@ def _ua_eastern_date(ua):
 
 def freshness_label():
     """Server-side twin of the homepage freshness JS: MODE of updated_at over FORWARD PDUFA rows.
-    Bakes 'Data through {date}' into the HTML so a non-JS crawler sees the real currency, not the
+    Bakes 'Market data through {date}' into the HTML so a non-JS crawler sees the real currency, not the
     'free, no login' fallback. Returns (label, age_days) or (None, None)."""
     try:
         src = open(DATASET, encoding="utf-8", errors="replace").read().replace("\x00", "")
@@ -632,7 +632,11 @@ def freshness_label():
     # eyebrow names the rows' own date once they are older than yesterday's refresh (the daily rebuild runs overnight
     # Eastern), which is when a reader needs it. Red team: a week of silent staleness was too long.
     if age > 1:
-        return f"Data through {MON3[m - 1]} {dd} · free, no login", age
+        # 2026-12-15 (David's daily audit): the eyebrow read "Data through Dec 10" under a stamp that said "Updated
+        # December 14". The date here is when polygon_enrich.py last refreshed market data on the forward rows (it is
+        # the only bulk writer of their updated_at), not when the catalyst facts were last checked, so it is named for
+        # what it measures. The stamp under the h1 stays the page's content date.
+        return f"Market data through {MON3[m - 1]} {dd} · free, no login", age
     return "Free, no login", age
 
 

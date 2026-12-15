@@ -20,7 +20,7 @@ print "-0%". This fails if:
   6. cmdk.js does not step aside for a page's own search box;
   7. inject_site_links.py (SITELINKS, RELATED, /sitemap) does not run;
   8. the H1 does not say PDUFA.
-A second stamp is allowed only when the eyebrow says the rows are stale ("Data through ...").
+A second stamp is allowed only when the eyebrow says the rows are stale ("Market data through ...").
 
 PLANT=stamp adds a second stamp, PLANT=card drops a card, PLANT=chips adds 1 to the tile; each must FAIL.
 
@@ -70,7 +70,7 @@ def main():
     text = visible(hero)
     stamps = DAY.findall(text)
     # one stamp; a second only when the eyebrow says the rows are stale ("Data through Nov 9 · free, no login")
-    allowed = 2 if "Data through" in text else 1
+    allowed = 2 if re.search(r"[Dd]ata through", text) else 1
     if not 1 <= len(stamps) <= allowed:
         bad.append(f"home: the hero shows {len(stamps)} date stamp(s) ({', '.join(stamps)}); it should show one")
     for phrase in ("Page updated", "Data as of"):
