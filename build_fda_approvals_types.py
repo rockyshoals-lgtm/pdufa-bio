@@ -40,6 +40,7 @@ SITE = os.path.join(HERE, "pdufa_site_src")
 sys.path.insert(0, HERE)
 from build_fda_approvals_companies import (BASE, CACHE, MON, NEW, esc, foot, head, load, pl, pretty,  # noqa: E402
                                            short_day, who)
+from cite_box import cite_box, long_date  # noqa: E402  (Dec 15 2026: search plan E, a citation line)
 
 OUT = os.path.join(SITE, "fda-approvals", "types", "index.html")
 CSV_OUT = os.path.join(SITE, "fda-approvals", "data", "approvals-by-type.csv")
@@ -224,6 +225,11 @@ def main():
         xs = groups[k]
         B.append(f'<h2 id="{anchor(k)}" data-group="{esc(k)}">{esc(label(k))} ({len(xs)})</h2>'
                  f'<ul style="line-height:1.75">{"".join(line(x, k) for x in reversed(xs))}</ul>')
+    B.append(cite_box("FDA approvals by NDA classification code, since January 2025", CANON,
+                      f"{long_date(reads[-1])} (read from openFDA drugsfda)",
+                      '<a href="https://open.fda.gov/apis/drug/drugsfda/" rel="noopener">openFDA drugsfda (the Drugs@FDA '
+                      f'data)</a>, codes as defined in the FDA\'s <a href="{MAPP}" rel="noopener">MAPP 5018.2</a>',
+                      csv_path="/fda-approvals/data/approvals-by-type.csv"))
     B.append('<p class="sub">Facts only: codes, counts and dates as Drugs@FDA prints them, with no view on any drug, '
              'company or outcome. <a href="/fda-approvals">FDA approvals by month</a> &middot; '
              '<a href="/fda-approvals/drugs">by drug</a> &middot; <a href="/fda-approvals/companies">by company</a> '

@@ -34,6 +34,7 @@ sys.path.insert(0, HERE)
 from capture_crl_corpus import newest_corpus  # noqa: E402  (the newest dated snapshot on disk)
 from build_crl_letters import by_repeat_key, repeat_key  # noqa: E402  (2026-11-23: each letter's own page)
 from build_feeds import crl_letters as _crl_letters  # noqa: E402
+from cite_box import cite_box, long_date  # noqa: E402  (Dec 15 2026: search plan E, a citation line)
 
 TEXT = by_repeat_key(_crl_letters(include_rescinded=True)[0])
 CORPUS = newest_corpus() or os.path.join(HERE, "CRL_corpus_openFDA_2026-08-29.json")
@@ -316,6 +317,11 @@ def main():
     for q, ans in qa:
         body.append(f'<p><b style="color:#f2f6fc">{esc(q)}</b><br>'
                     f'<span style="color:#a7bcd9">{esc(ans)}</span></p>')
+    body.append(cite_box("FDA Complete Response Letter database", "/crl",
+                         f"{long_date(last_updated)} (openFDA release)" if last_updated else "the latest openFDA release",
+                         '<a href="https://open.fda.gov/apis/transparency/completeresponseletters/" rel="noopener">'
+                         'openFDA Complete Response Letters (transparency/crl)</a>, with each letter\'s PDF from the FDA',
+                         csv_path="/crl/data/crl-letters.csv"))
     body.append('<p><a href="/crl/facts">Facts from the released letters</a> (sections cited, repeat CRLs, days to '
                 'approval) &middot; <a href="/crl/companies">every CRL, by company</a> &middot; '
                 '<a href="/crl/offices">which FDA office signed each CRL</a> &middot; '
