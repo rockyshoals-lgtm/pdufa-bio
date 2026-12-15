@@ -791,6 +791,12 @@ jobs:
       - name: "/learn/what-is-a-pdufa-date: five-section structure"
         run: python build_learn_pdufa_structure.py
 
+      # 2026-12-15 (search plan B3): Google's four "People also ask" questions answered on the explainer, each
+      # under its own H2 with the primary source linked (PDUFA VII letter, 21 CFR 314.110, 21 CFR 314.430).
+      # Marker-bounded (PAA), right after the LEARN5 block; also mirrors the four into the page's FAQPage.
+      - name: "/learn/what-is-a-pdufa-date: People also ask answers"
+        run: python build_learn_pdufa_paa.py
+
       # Audit 09-05 (0800 slot) P2-8: API `outcome` null on every Reported readout while the
       # pages stated the result. Derived from the row's own verified review sentence, house
       # vocabulary only ("met" / "did not meet its primary endpoint").

@@ -52,6 +52,9 @@ A = 'style="color:#9ec5ff;text-decoration:none"'
 
 SITE_LINKS = [
     ("FDA calendar 2026", "/calendar"), ("2027 PDUFA dates", "/calendar/2027"), ("FDA decisions today", "/fda-decisions-today"),
+    # 2026-12-15 (search plan B2): the explainer had no site-wide link with the words searchers use. Google read Dec 14:
+    # "what is a pdufa date" ranks the explainer; exact-phrase link text from every page tells crawlers what it answers
+    ("What is a PDUFA date", "/learn/what-is-a-pdufa-date"),
     # 2026-12-08 (SEO thread): /calendar/2025 (208 decisions, demand "pdufa dates 2025") had no inbound link but /sitemap;
     # Google URL Inspection Dec 7: "URL is unknown to Google", referring page "None detected"
     ("2025 PDUFA calendar", "/calendar/2025"),
@@ -92,7 +95,7 @@ SITE_LINKS = [
 # tests/test_browse_footer.py fails if one does not.
 SITE_GROUPS = [
     ("Calendar", ["/calendar", "/calendar/2027", "/calendar/2025", "/fda-decisions-today", "/fda-approval-decisions-this-week",
-                  "/fda-this-month", "/earnings"]),
+                  "/fda-this-month", "/earnings", "/learn/what-is-a-pdufa-date"]),
     ("Decisions", ["/decisions/2026", "/decisions/2025", "/pdufa-date-changes", "/fda-approval-letters",
                    "/fda-approval-rate"]),
     ("Approvals", ["/fda-approvals", "/fda-approvals/companies", "/fda-approvals/drugs", "/fda-approvals/types",
