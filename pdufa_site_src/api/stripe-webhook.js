@@ -21,7 +21,8 @@ async function setProStatus(email, active) {
   // Example with @vercel/kv (uncomment after adding the KV integration):
   //   const { kv } = require('@vercel/kv');
   //   await kv.set('pro:' + email.toLowerCase(), active ? '1' : '0');
-  console.log('[stripe-webhook] pro status', email.toLowerCase(), active);
+  // 2026-12-15: no longer logs the address (privacy red team); a status line only.
+  console.log('[stripe-webhook] pro status', active);
 }
 
 module.exports = async (req, res) => {

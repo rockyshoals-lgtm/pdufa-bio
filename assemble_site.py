@@ -46,10 +46,14 @@ else:
     print("  [skip] seo_pages/ not found — run the crawler/build_seo_pages first")
 
 # 3) pricing page
-put("pricing_pro.html", "pricing.html")
+# 2026-12-15: no longer copied. pricing_pro.html calls the removed /api/create-checkout-session; the live
+# /pricing is maintained in pdufa_site_src and checks out through /api/stripe/checkout.
+# put("pricing_pro.html", "pricing.html")
 
 # 4) confirm the Stripe API functions are present
-for fn in ("create-checkout-session.js", "stripe-webhook.js", "verify-access.js"):
+# 2026-12-15: legacy create-checkout-session.js removed and verify-access.js cut to the beta key only (its email
+# path minted a PRO cookie for anyone who typed a paying customer's email). Checkout and keys live under api/stripe/.
+for fn in ("stripe/checkout.mjs", "stripe/webhook.mjs", "stripe/key.mjs", "stripe-webhook.js", "verify-access.js"):
     p = os.path.join(SRC, "api", fn)
     print(("  [ok]  " if os.path.exists(p) else "  [MISSING] ") + f"api/{fn}")
 
