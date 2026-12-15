@@ -399,7 +399,14 @@ def hub_snippets(rel, rows, counts):
         d += f", and a database of {db} CRLs the FDA has released." if db else "."
         return f"FDA Decisions Archive: {ap} Approvals and {crl} CRLs by Date | pdufa.bio", d
     # homepage: without both counts the sentence is too thin to beat the description already on the page, so keep that
-    title = f"PDUFA Dates {home_years()}: FDA Decision Calendar and CRLs | pdufa.bio"   # <= 70: Bing flags longer (Dec 6)
+    # 2026-12-15 (search plan B1, a measured TEST): the title now starts with the exact phrase "PDUFA Calendar"
+    # (Google, OpenSEO read Dec 14: "pdufa calendar" #56, "pdufa calendar 2026" #55, home page the ranking URL;
+    # three page-1 rivals put those words first). "PDUFA ... Dates" stays in the title for "pdufa date" searches.
+    # REVERT RULE: read both searches again on or after Dec 29, 2026; if either is lower than #56 / #55, or the
+    # homepage's Bing CTR for "pdufa" falls below the 0.62% read on Dec 4, restore the old line:
+    #   title = f"PDUFA Dates {home_years()}: FDA Decision Calendar and CRLs | pdufa.bio"
+    # Log: /mnt/project-files/handoff/search-plan.md and the OpenSEO project context. /calendar is untouched.
+    title = f"PDUFA Calendar {home_years()}: FDA Decision Dates and CRLs | pdufa.bio"   # <= 70: Bing flags longer (Dec 6)
     if not (src and db):
         return title, None
     # 2026-12-04 (Bing 3 months to Dec 2: "pdufa" 3.1K impressions at 0.62% CTR, the homepage 8.5K at 1.04%, both

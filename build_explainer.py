@@ -71,8 +71,23 @@ QA = [
 ]
 
 
+# 2026-12-15 (search plan B2): an answer can end with a link to the page that covers it in full. The link text uses
+# the words people search for ("What is a PDUFA date"), so crawlers learn what the target page answers. The
+# FAQPage JSON-LD keeps the plain answer text; only the visible answer carries the link.
+MORE = {
+    "What is a PDUFA date?": ("Read the full guide: What is a PDUFA date?", "/learn/what-is-a-pdufa-date"),
+}
+
+
 def esc(s):
     return html.escape(str(s), quote=True)
+
+
+def more_link(q):
+    if q not in MORE:
+        return ""
+    text, href = MORE[q]
+    return f' <a href="{esc(href)}" style="color:#9ec5ff;text-decoration:none">{esc(text)}</a>'
 
 
 def build(stats):
@@ -87,7 +102,7 @@ def build(stats):
         f'<summary style="cursor:pointer;font-weight:600;color:#eef4fc;font-size:14.5px"'
         f'>{esc(q)}</summary>'
         f'<p style="margin:8px 0 0;font-size:14px;line-height:1.75;color:var(--mut2)">'
-        f'{esc(a)}</p></details>' for q, a in qa)
+        f'{esc(a)}{more_link(q)}</p></details>' for q, a in qa)
 
     ld = {"@context": "https://schema.org", "@type": "FAQPage",
           "mainEntity": [{"@type": "Question", "name": q,
