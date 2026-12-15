@@ -1471,6 +1471,12 @@ jobs:
           python pdufa_evidence.py --verify > evidence.txt 2>&1 || echo "*** PDUFA EVIDENCE NEEDS A HUMAN - the re-read exited with an error (above) ***" >> evidence.txt
           cat evidence.txt
 
+      # 2026-12-15 (David: "Yes, add it" to Google Analytics). Puts the GA4 tag on every public page when
+      # analytics_config.json has a measurement ID (none on /account), takes it off when the ID is empty, and
+      # rebuilds /privacy to say which. Last, so pages rebuilt above get it too. Guard: tests/test_analytics_tag.py.
+      - name: "Google Analytics tag and /privacy, from analytics_config.json"
+        run: python inject_analytics.py
+
       - name: CI guards — BLOCK the run (no commit, no deploy) if any hard-fails
         env:
           # tests/test_readouts_passed_windows_resolved.py is strict about unchecked passed windows only
