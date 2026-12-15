@@ -1,0 +1,42 @@
+[
+ {
+  "ticker": "KYTX",
+  "company": "Kyverna Therapeutics, Inc.",
+  "drug": "miv-cel (mivocabtagene autoleucel, KYV-101)",
+  "indication": "stiff person syndrome (SPS)",
+  "app_type": "BLA",
+  "review": "priority",
+  "goal_date": "2027-06-15",
+  "goal_quote": "The FDA has granted the application Priority Review and assigned a Prescription Drug User Fee Act (PDUFA) target action date of June 15, 2027.",
+  "app_type_quote": "Kyverna Therapeutics Announces FDA Acceptance and Priority Review of BLA for Miv-cel in Stiff Person Syndrome",
+  "indication_quote": "for the treatment of stiff person syndrome (SPS)",
+  "source_url": "https://www.globenewswire.com/news-release/2026/12/15/3421575/0/en/kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome.html",
+  "source_label": "Kyverna press release 2026-12-15 (GlobeNewswire)",
+  "source_date": "2026-12-15",
+  "therapeutic_area": "Neurology",
+  "existing_row_id": null,
+  "notes": "Same facts in Kyverna's 8-K of 2026-12-15 (accession 0001193125-26-496751). No advisory committee is mentioned in the release.",
+  "rt_verdict": "CONFIRMED",
+  "rt_reason": "Re-read 2026-12-15 from the GlobeNewswire release and from a second copy of the same release (6ix.com); date, Priority Review, BLA and SPS wording verbatim in both."
+ },
+ {
+  "ticker": "MLTX",
+  "company": "MoonLake Immunotherapeutics",
+  "drug": "sonelokimab",
+  "indication": "moderate-to-severe hidradenitis suppurativa (HS) in adult and adolescent patients",
+  "app_type": "BLA",
+  "review": "standard",
+  "goal_date": "2027-09-30",
+  "goal_quote": "with a Prescription Drug User Fee Act (PDUFA) goal date of September 30, 2027.",
+  "app_type_quote": "MoonLake Announces the PDUFA Goal Date for its Biologics License Application for Sonelokimab in Hidradenitis Suppurativa",
+  "indication_quote": "for the treatment of moderate-to-severe hidradenitis suppurativa (HS) in adult and adolescent patients",
+  "source_url": "https://www.globenewswire.com/news-release/2026/12/15/3421481/0/en/moonlake-announces-the-pdufa-goal-date-for-its-biologics-license-application-for-sonelokimab-in-hidradenitis-suppurativa-and-advances-its-u-s-commercial-build-and-a-new-phase-3-tri.html",
+  "source_label": "MoonLake press release 2026-12-15 (GlobeNewswire)",
+  "source_date": "2026-12-15",
+  "therapeutic_area": "Immunology",
+  "existing_row_id": null,
+  "notes": "Release also says: 'The assignment of a PDUFA goal date in a Standard Review process represents a major step' and 'with no advisory committee planned.' Same facts in MoonLake's 8-K of 2026-12-15 (accession 0001213900-26-129482).",
+  "rt_verdict": "CONFIRMED",
+  "rt_reason": "Re-read 2026-12-15 from two copies of the same release (StockTitan, GlobeNewswire listing); date, Standard Review, BLA, indication and no-AdCom wording verbatim."
+ }
+]
