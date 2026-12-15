@@ -25947,7 +25947,7 @@ export default [
   "ta": "Hematology",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420726/0/en/x.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420726/0/en/autolus-therapeutics-announces-clinical-data-presentations-at-american-society-of-hematology-ash-annual-meeting-2026.html",
   "ua": "2026-12-15T01:33:09Z",
   "_d": {
    "nct_id": null,
@@ -25984,7 +25984,7 @@ export default [
    "ta_basis": "Company release: indication stated as Light-chain (AL) amyloidosis",
    "date_quote": "December 12, 2026, 5:30-7:30 PM",
    "review": "Autolus Therapeutics plc reported this readout on 2026-12-14: \u201cAutolus Therapeutics Announces Clinical Data Presentations at American Society of Hematology (ASH) Annual Meeting 2026\u201d (company press release (GlobeNewswire)).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420726/0/en/x.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420726/0/en/autolus-therapeutics-announces-clinical-data-presentations-at-american-society-of-hematology-ash-annual-meeting-2026.html"
   }
  },
  {
@@ -28270,7 +28270,7 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/0/en/x.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/35186/en/kura-oncology-and-kyowa-kirin-present-ash-2026-data-underscoring-ziftomenib-s-potential-best-in-class-profile-across-multiple-aml-settings-genotypes-and-combination-regimens.html",
   "ua": "2026-12-15T01:33:09Z",
   "_d": {
    "nct_id": null,
@@ -28307,7 +28307,7 @@ export default [
    ],
    "ta_basis": "Company release: indication stated as NPM1-m/FLT3-ITD+ newly diagnosed AML; R/R NPM1/FLT3 co-mutated AML",
    "review": "Kura Oncology, Inc. reported this readout on 2026-12-14: \u201cKura Oncology and Kyowa Kirin Present ASH 2026 Data Underscoring Ziftomenib\u2019s Potential Best-In-Class Profile Across Multiple AML Settings, Genotypes and Combination Regimens\u201d (company press release (GlobeNewswire)).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/0/en/x.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/35186/en/kura-oncology-and-kyowa-kirin-present-ash-2026-data-underscoring-ziftomenib-s-potential-best-in-class-profile-across-multiple-aml-settings-genotypes-and-combination-regimens.html"
   }
  },
  {
@@ -28321,7 +28321,7 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/0/en/x.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/35186/en/kura-oncology-and-kyowa-kirin-present-ash-2026-data-underscoring-ziftomenib-s-potential-best-in-class-profile-across-multiple-aml-settings-genotypes-and-combination-regimens.html",
   "ua": "2026-12-15T01:33:09Z",
   "_d": {
    "nct_id": null,
@@ -28358,7 +28358,7 @@ export default [
    ],
    "ta_basis": "Company release: indication stated as Newly diagnosed NPM1-m AML",
    "review": "Kura Oncology, Inc. reported this readout on 2026-12-14: \u201cKura Oncology and Kyowa Kirin Present ASH 2026 Data Underscoring Ziftomenib\u2019s Potential Best-In-Class Profile Across Multiple AML Settings, Genotypes and Combination Regimens\u201d (company press release (GlobeNewswire)).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/0/en/x.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/35186/en/kura-oncology-and-kyowa-kirin-present-ash-2026-data-underscoring-ziftomenib-s-potential-best-in-class-profile-across-multiple-aml-settings-genotypes-and-combination-regimens.html"
   }
  },
  {
@@ -31778,7 +31778,7 @@ export default [
   "ta": "",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3421166/0/en/x.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3421166/0/en/relay-therapeutics-announces-updated-interim-clinical-data-for-zovegalisib-in-patients-with-pik3ca-driven-vascular-anomalies-at-the-68th-ash-annual-meeting.html",
   "ua": "2026-12-15T01:33:09Z",
   "_d": {
    "nct_id": null,
@@ -31808,7 +31808,7 @@ export default [
     }
    ],
    "review": "Relay Therapeutics, Inc. reported this readout on 2026-12-14: \u201cRelay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting\u201d (company press release (GlobeNewswire)).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421166/0/en/x.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421166/0/en/relay-therapeutics-announces-updated-interim-clinical-data-for-zovegalisib-in-patients-with-pik3ca-driven-vascular-anomalies-at-the-68th-ash-annual-meeting.html"
   }
  },
  {
@@ -34014,7 +34014,7 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/x.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html",
   "ua": "2026-12-15T01:33:09Z",
   "_d": {
    "nct_id": null,
@@ -34046,7 +34046,7 @@ export default [
    ],
    "ta_basis": "Company release: indication stated as newly diagnosed NPM1m or KMT2Ar AML",
    "review": "Syndax Pharmaceuticals Inc reported this readout on 2026-12-14: \u201cSyndax Showcases Breadth and Depth of Revuforj\u00ae (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026\u201d (company press release (GlobeNewswire)).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/x.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html"
   }
  },
  {
@@ -34106,7 +34106,7 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/x.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html",
   "ua": "2026-12-15T01:33:09Z",
   "_d": {
    "nct_id": null,
@@ -34138,7 +34138,7 @@ export default [
    ],
    "ta_basis": "Company release: indication stated as NPM1m or KMT2Ar AML with MRD or early relapse",
    "review": "Syndax Pharmaceuticals Inc reported this readout on 2026-12-14: \u201cSyndax Showcases Breadth and Depth of Revuforj\u00ae (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026\u201d (company press release (GlobeNewswire)).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/x.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html"
   }
  },
  {
@@ -35025,7 +35025,7 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420612/0/en/x.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420612/0/en/moleculin-presents-encouraging-interim-data-from-pivotal-miracle-trial-at-the-68th-american-society-of-hematology-ash-annual-meeting.html",
   "ua": "2026-12-15T01:33:09Z",
   "_d": {
    "nct_id": null,
@@ -35062,7 +35062,7 @@ export default [
    ],
    "ta_basis": "Company release: indication stated as relapsed or refractory AML (second line)",
    "review": "Moleculin Biotech, Inc. reported this readout on 2026-12-14: \u201cMoleculin Presents Encouraging Interim Data From Pivotal MIRACLE Trial at the 68th American Society of Hematology (ASH) Annual Meeting\u201d (company press release (GlobeNewswire)).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420612/0/en/x.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420612/0/en/moleculin-presents-encouraging-interim-data-from-pivotal-miracle-trial-at-the-68th-american-society-of-hematology-ash-annual-meeting.html"
   }
  },
  {
@@ -38988,7 +38988,7 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420554/0/en/x.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420554/0/en/tscan-therapeutics-announces-updated-data-from-cohort-c-of-the-alloha-phase-1-heme-trial-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition.html",
   "ua": "2026-12-15T01:33:09Z",
   "_d": {
    "nct_id": null,
@@ -39019,7 +39019,7 @@ export default [
    ],
    "ta_basis": "Sponsor SEC filing: indication stated as AML, ALL, or MDS post-allogeneic RIC HCT",
    "review": "TScan Therapeutics, Inc. reported this readout on 2026-12-14: \u201cTScan Therapeutics Announces Updated Data from Cohort C of the ALLOHA\u2122 Phase 1 Heme Trial at the 68th American Society of Hematology Annual Meeting and Exposition\u201d (company press release (GlobeNewswire)).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420554/0/en/x.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420554/0/en/tscan-therapeutics-announces-updated-data-from-cohort-c-of-the-alloha-phase-1-heme-trial-at-the-68th-american-society-of-hematology-annual-meeting-and-exposition.html"
   }
  },
  {
@@ -47093,7 +47093,7 @@ export default [
   "ta": "",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/0/en/x.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/35186/en/kura-oncology-and-kyowa-kirin-present-ash-2026-data-underscoring-ziftomenib-s-potential-best-in-class-profile-across-multiple-aml-settings-genotypes-and-combination-regimens.html",
   "ua": "2026-12-15T01:33:09Z",
   "_d": {
    "nct_id": null,
@@ -47124,7 +47124,7 @@ export default [
     }
    ],
    "review": "Kura Oncology, Inc. reported this readout on 2026-12-14: \u201cKura Oncology and Kyowa Kirin Present ASH 2026 Data Underscoring Ziftomenib\u2019s Potential Best-In-Class Profile Across Multiple AML Settings, Genotypes and Combination Regimens\u201d (company press release (GlobeNewswire)).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/0/en/x.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/35186/en/kura-oncology-and-kyowa-kirin-present-ash-2026-data-underscoring-ziftomenib-s-potential-best-in-class-profile-across-multiple-aml-settings-genotypes-and-combination-regimens.html"
   }
  },
  {
@@ -47138,7 +47138,7 @@ export default [
   "ta": "",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/x.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html",
   "ua": "2026-12-15T01:33:09Z",
   "_d": {
    "nct_id": null,
@@ -47169,7 +47169,7 @@ export default [
     }
    ],
    "review": "Syndax Pharmaceuticals Inc reported this readout on 2026-12-14: \u201cSyndax Showcases Breadth and Depth of Revuforj\u00ae (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026\u201d (company press release (GlobeNewswire)).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/x.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html"
   }
  },
  {
@@ -47228,7 +47228,7 @@ export default [
   "ta": "",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/x.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html",
   "ua": "2026-12-15T01:33:09Z",
   "_d": {
    "nct_id": null,
@@ -47259,7 +47259,7 @@ export default [
     }
    ],
    "review": "Syndax Pharmaceuticals Inc reported this readout on 2026-12-14: \u201cSyndax Showcases Breadth and Depth of Revuforj\u00ae (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026\u201d (company press release (GlobeNewswire)).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/x.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html"
   }
  },
  {
@@ -47864,7 +47864,7 @@ export default [
   "ta": "",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3421243/0/en/x.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3421243/0/en/ash2026-ascentage-pharma-s-olverembatinib-based-regimen-shows-promising-efficacy-in-pediatric-patients-with-newly-diagnosed-ph-all.html",
   "ua": "2026-12-15T01:33:09Z",
   "_d": {
    "nct_id": null,
@@ -47895,7 +47895,7 @@ export default [
     }
    ],
    "review": "Ascentage Pharma Group International reported this readout on 2026-12-14: \u201cASH2026 | Ascentage Pharma\u2019s Olverembatinib-Based Regimen Shows Promising Efficacy in Pediatric Patients with Newly Diagnosed Ph+ ALL\u201d (company press release (GlobeNewswire)).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421243/0/en/x.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421243/0/en/ash2026-ascentage-pharma-s-olverembatinib-based-regimen-shows-promising-efficacy-in-pediatric-patients-with-newly-diagnosed-ph-all.html"
   }
  },
  {
@@ -50118,7 +50118,7 @@ export default [
   "ta": "",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420648/0/en/x.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420648/0/en/in8bio-presents-positive-phase-1-data-demonstrating-durable-long-term-remissions-in-high-risk-aml-patients-following-gamma-delta-t-cell-therapy-at-ash-2026-annual-meeting.html",
   "ua": "2026-12-15T01:33:09Z",
   "_d": {
    "nct_id": null,
@@ -50149,7 +50149,7 @@ export default [
     }
    ],
    "review": "IN8bio, Inc. reported this readout on 2026-12-14: \u201cIN8bio Presents Positive Phase 1 Data Demonstrating Durable Long-term Remissions in High-Risk AML Patients Following Gamma-Delta T Cell Therapy at ASH 2026 Annual Meeting\u201d (company press release (GlobeNewswire)).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420648/0/en/x.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420648/0/en/in8bio-presents-positive-phase-1-data-demonstrating-durable-long-term-remissions-in-high-risk-aml-patients-following-gamma-delta-t-cell-therapy-at-ash-2026-annual-meeting.html"
   }
  },
  {
@@ -52083,7 +52083,7 @@ export default [
   "ta": "",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420726/0/en/x.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420726/0/en/autolus-therapeutics-announces-clinical-data-presentations-at-american-society-of-hematology-ash-annual-meeting-2026.html",
   "ua": "2026-12-15T01:33:09Z",
   "_d": {
    "nct_id": null,
@@ -52114,7 +52114,7 @@ export default [
     }
    ],
    "review": "Autolus Therapeutics plc reported this readout on 2026-12-14: \u201cAutolus Therapeutics Announces Clinical Data Presentations at American Society of Hematology (ASH) Annual Meeting 2026\u201d (company press release (GlobeNewswire)).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420726/0/en/x.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420726/0/en/autolus-therapeutics-announces-clinical-data-presentations-at-american-society-of-hematology-ash-annual-meeting-2026.html"
   }
  },
  {
