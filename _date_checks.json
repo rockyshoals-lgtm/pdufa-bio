@@ -79,7 +79,7 @@
    "note": "Q2 8-K EX-99.1 (2026-08-11) contains the quote. Q3 release (2026-11-09, company IR site): 'The U.S. FDA accepted the varegacestat NDA in July 2026 and assigned a PDUFA target action date of April 28,"
   },
   "pdufa_mlys_2026-12-22": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-15",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395833/0/en/mineralys-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -513,7 +513,7 @@
    "note": "Opened Structure 2026-11-09: 'Topline data are expected in the second half of 2028.' for ACCOMPLISH-1/2. Note dp 'year' vs precision 'half'."
   },
   "readout_gpcr_2026-12-31": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-15",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398932/0/en/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -569,7 +569,7 @@
    "note": "Opened BioAge 2026-11-05: 'Phase 2 diabetic macular edema data from QUELL-DME are anticipated in the second half of 2027'. Only later BioAge release (11-11) is an investor-conference notice. dp 'year'"
   },
   "readout_bioa_2026-12-31": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-15",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3397158/0/en/bioage-labs-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -982,7 +982,7 @@
    "note": "Opened MAIA release (GlobeNewswire, 2026-11-17, THIO-101 expansion data): contains 'advancing toward regulatory milestones including 2027 interim survival analysis', referring to the pivotal THIO-104"
   },
   "readout_mnov_2026-12-31": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-15",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/09/24/3368112/7767/en/medicinova-announces-completion-of-last-patient-last-visit-in-the-double-blind-portion-of-the-phase-2b-3-combat-als-trial-of-mn-166-ibudilast.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -1087,7 +1087,7 @@
    "note": "Q3 release 2026-11-02 verbatim: 'The Company expects topline data from the Phase 3 trial of axatilimab in combination with corticosteroids in early 2028.' Nothing newer."
   },
   "readout_sndx_2026-12-31-revumenib": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-15",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3393699/0/en/syndax-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -1171,7 +1171,7 @@
    "note": "Aktis Q3 release (GNW 2026-11-12) verbatim: 'Expect preliminary data from the ongoing Phase 1b BActinium-1 trial in 2027.' Nothing newer found."
   },
   "readout_cgem_2026-12-31": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-15",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399334/0/en/cullinan-therapeutics-provides-corporate-update-and-reports-third-quarter-2026-financial-results.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -1500,7 +1500,7 @@
    "note": "Alzamend 08-20 release: poster in Neuropsychiatric Disorders session (PSTR337) 'Wednesday, November 18, 2026, from 8:00 a.m. to 12:00 p.m.' at Neuroscience 2026 (Nov 14-18). The date is TODAY (2026-11"
   },
   "readout_cmpx_2026-12-31": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-15",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398382/0/en/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -2144,7 +2144,7 @@
    "note": "Sep 1 release: 'Clinical updates are anticipated throughout 2027, with a full readout anticipated in 2028.' verbatim; Aug 28 release narrower ('HR+/HER2- data readout, expected in the first half of 20"
   },
   "readout_prax_2026-12-31": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-15",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398230/0/en/praxis-precision-medicines-provides-corporate-update-and-reports-third-quarter-2026-financial-results.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",

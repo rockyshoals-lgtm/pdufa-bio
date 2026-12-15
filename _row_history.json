@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 768,
-"last_sha": "caae4a92bff8b3986c11b81ad8b6f21e6e0d45d4",
-"last_ts": "2026-12-14 23:04 ET",
+"versions": 770,
+"last_sha": "7d32980f85280d9c5ff36ae41a95063066cd1167",
+"last_ts": "2026-12-15 13:18 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -46770,6 +46770,54 @@
 "name": "TSC-101 Phase 1 ALLOHA, Cohort C Poster presentation at 68th ASH Annual Meeting…",
 "st_was": "Guided",
 "st_now": "Reported"
+},
+{
+"sha": "0e8332aef52f441324275a97260a1b19689eca81",
+"ts": "2026-12-15 13:12 ET",
+"id": "readout_ions_2027-06-15",
+"field": "d",
+"old": "2027-06-15",
+"new": "2026-11-15",
+"t": "IONS",
+"name": "Olezarsen",
+"st_was": "Estimated",
+"st_now": "Estimated"
+},
+{
+"sha": "7d32980f85280d9c5ff36ae41a95063066cd1167",
+"ts": "2026-12-15 13:18 ET",
+"id": "pdufa_bmrn_2026-12-11_pombiliti_adolescents",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "BMRN",
+"name": "POMBILITI (cipaglucosidase alfa-atga) + OPFOLDA (miglustat) - adolescents with late-onset Pompe disease",
+"st_was": "",
+"st_now": "Decided"
+},
+{
+"sha": "7d32980f85280d9c5ff36ae41a95063066cd1167",
+"ts": "2026-12-15 13:18 ET",
+"id": "pdufa_kytx_2027-06-15",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "KYTX",
+"name": "miv-cel (mivocabtagene autoleucel) - stiff person syndrome (BLA)",
+"st_was": "",
+"st_now": "Upcoming"
+},
+{
+"sha": "7d32980f85280d9c5ff36ae41a95063066cd1167",
+"ts": "2026-12-15 13:18 ET",
+"id": "pdufa_mltx_2027-09-30",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "MLTX",
+"name": "Sonelokimab - hidradenitis suppurativa (BLA)",
+"st_was": "",
+"st_now": "Upcoming"
 }
 ]
 }

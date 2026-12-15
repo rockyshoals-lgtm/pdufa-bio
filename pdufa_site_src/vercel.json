@@ -3364,6 +3364,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/cipaglucosidase-alfa-atga",
+   "destination": "/drug/pombiliti",
+   "permanent": true
+  },
+  {
    "source": "/drug/claseprubart-captivate",
    "destination": "/drug/claseprubart",
    "permanent": true
@@ -5076,6 +5081,16 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/KYTX",
+   "destination": "/pdufa/KYTX-miv-cel-stiff-person-syndrome",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/MLTX",
+   "destination": "/pdufa/MLTX-sonelokimab-hidradenitis-suppurativa",
    "permanent": true
   }
  ],

@@ -12,7 +12,9 @@ export default {
    "cls": [],
    "company": "Apnimed, Inc.",
    "d": "2027-02-28",
-   "feeds": [],
+   "feeds": [
+    "https://ir.apnimed.com/rss/news-releases.xml"
+   ],
    "forms": [],
    "id": "pdufa_apmd_2027-02-28",
    "ind": [
@@ -52,7 +54,9 @@ export default {
    "cls": [],
    "company": "Aquestive Therapeutics, Inc.",
    "d": "2027-03-16",
-   "feeds": [],
+   "feeds": [
+    "https://investors.aquestive.com/rss/news-releases.xml"
+   ],
    "forms": [
     "sublingual",
     "film"
@@ -377,7 +381,9 @@ export default {
    "cls": [],
    "company": "Corcept Therapeutics Inc",
    "d": "2027-03-17",
-   "feeds": [],
+   "feeds": [
+    "https://ir.corcept.com/rss/news-releases.xml"
+   ],
    "forms": [],
    "id": "pdufa_cort_2026-12-17",
    "ind": [
@@ -491,7 +497,9 @@ export default {
    "cls": [],
    "company": "Exelixis",
    "d": "2027-03-03",
-   "feeds": [],
+   "feeds": [
+    "https://ir.exelixis.com/rss/news-releases.xml"
+   ],
    "forms": [],
    "id": "pdufa_exel_2026-12-03",
    "ind": [
@@ -828,7 +836,9 @@ export default {
    "cls": [],
    "company": "Pharvaris N.V.",
    "d": "2027-04-23",
-   "feeds": [],
+   "feeds": [
+    "https://ir.pharvaris.com/rss/news-releases.xml"
+   ],
    "forms": [],
    "id": "pdufa_phvs_2027-04-23",
    "ind": [
@@ -1145,7 +1155,9 @@ export default {
    "cls": [],
    "company": "Vertex",
    "d": "2027-02-28",
-   "feeds": [],
+   "feeds": [
+    "https://investors.vrtx.com/rss/news-releases.xml"
+   ],
    "forms": [],
    "id": "pdufa_vrtx_2026-11-30",
    "ind": [
@@ -1345,6 +1357,12 @@ export default {
    "oc": "",
    "st": "Upcoming",
    "url": "/pdufa/BLTE-tinlarebant"
+  },
+  "pdufa_bmrn_2026-12-11_pombiliti_adolescents": {
+   "dcd": "2026-12-11",
+   "oc": "Approved",
+   "st": "Decided",
+   "url": "/fda-decision/BMRN-2026-12-11"
   },
   "pdufa_bmrn_2027-02-28": {
    "dcd": "",
@@ -1616,6 +1634,12 @@ export default {
    "st": "Upcoming",
    "url": "/pdufa/KPTI-xpovio-myelofibrosis"
   },
+  "pdufa_kytx_2027-06-15": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/KYTX-miv-cel-stiff-person-syndrome"
+  },
   "pdufa_lly_2026-09-18": {
    "dcd": "2026-09-18",
    "oc": "Approved",
@@ -1657,6 +1681,12 @@ export default {
    "oc": "Approved",
    "st": "Decided",
    "url": "/fda-decision/MKKGY-2026-11-10"
+  },
+  "pdufa_mltx_2027-09-30": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/MLTX-sonelokimab-hidradenitis-suppurativa"
   },
   "pdufa_mlys_2026-12-22": {
    "dcd": "",

@@ -17843,6 +17843,31 @@
 ]
 },
 {
+"app": "NDA213246",
+"brand": "Retevmo",
+"generic": "selpercatinib",
+"sponsor": "Eli Lilly And Co",
+"kind": "efficacy supplement",
+"sub": "SUPPL-18",
+"class": "Efficacy",
+"date": "2026-11-16",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018,218160Orig1s009ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "40MG"
+},
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "80MG"
+}
+]
+},
+{
 "app": "NDA218160",
 "brand": "Retevmo",
 "generic": "selpercatinib",
@@ -17882,31 +17907,6 @@
 },
 {
 "form": "TABLET",
-"route": "ORAL",
-"strength": "80MG"
-}
-]
-},
-{
-"app": "NDA213246",
-"brand": "Retevmo",
-"generic": "selpercatinib",
-"sponsor": "Eli Lilly And Co",
-"kind": "efficacy supplement",
-"sub": "SUPPL-18",
-"class": "Efficacy",
-"date": "2026-11-16",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018,218160Orig1s009ltr.pdf",
-"label": "",
-"priority": "STANDARD",
-"products": [
-{
-"form": "CAPSULE",
-"route": "ORAL",
-"strength": "40MG"
-},
-{
-"form": "CAPSULE",
 "route": "ORAL",
 "strength": "80MG"
 }
@@ -18171,7 +18171,7 @@
 "app": "NDA220905",
 "brand": "Welgemda",
 "generic": "ribitol",
-"sponsor": "Ml Bio Solutions Inc",
+"sponsor": "Ml Bio",
 "kind": "new application",
 "sub": "ORIG-1",
 "class": "Type 1 - New Molecular Entity",
@@ -18181,9 +18181,14 @@
 "priority": "PRIORITY",
 "products": [
 {
-"form": "SOLUTION",
+"form": "FOR SOLUTION",
 "route": "ORAL",
-"strength": "9G"
+"strength": "12GM/PACKET"
+},
+{
+"form": "FOR SOLUTION",
+"route": "ORAL",
+"strength": "9GM/PACKET"
 }
 ]
 },
@@ -18211,7 +18216,7 @@
 "app": "NDA220740",
 "brand": "Bacfenssi",
 "generic": "doxycycline hyclate",
-"sponsor": "Polypid Ltd",
+"sponsor": "Polypid",
 "kind": "new application",
 "sub": "ORIG-1",
 "class": "Type 3 - New Dosage Form",
@@ -18221,9 +18226,9 @@
 "priority": "PRIORITY",
 "products": [
 {
-"form": "EXTENEDED RELEASE PASTE",
-"route": "",
-"strength": "63MG"
+"form": "FOR PASTE, EXTENDED RELEASE",
+"route": "TOPICAL",
+"strength": "63MG/VIAL"
 }
 ]
 },
@@ -18231,7 +18236,7 @@
 "app": "NDA221283",
 "brand": "Ekitna",
 "generic": "bezuclastinib",
-"sponsor": "Cogent Biosciences Inc",
+"sponsor": "Cogent",
 "kind": "new application",
 "sub": "ORIG-1",
 "class": "Type 1 - New Molecular Entity",
@@ -18299,9 +18304,9 @@
 },
 {
 "app": "NDA208297",
-"brand": "Pemetrexed For Injection",
-"generic": "pemetrexed",
-"sponsor": "Dr Reddys Labs Inc",
+"brand": "Pemetrexed",
+"generic": "pemetrexed ditromethamine",
+"sponsor": "Dr Reddys",
 "kind": "new application",
 "sub": "ORIG-1",
 "class": "Type 5 - New Formulation or New Manufacturer",
@@ -18311,19 +18316,19 @@
 "priority": "STANDARD",
 "products": [
 {
-"form": "INJECTABLE",
-"route": "INJECTION",
-"strength": "1G"
+"form": "POWDER",
+"route": "INTRAVENOUS",
+"strength": "EQ 1GM BASE/VIAL"
 },
 {
-"form": "INJECTABLE",
-"route": "INJECTION",
-"strength": "100MG"
+"form": "POWDER",
+"route": "INTRAVENOUS",
+"strength": "EQ 100MG BASE/VIAL"
 },
 {
-"form": "INJECTABLE",
-"route": "INJECTION",
-"strength": "500MG"
+"form": "POWDER",
+"route": "INTRAVENOUS",
+"strength": "EQ 500MG BASE/VIAL"
 }
 ]
 }

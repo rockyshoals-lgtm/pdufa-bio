@@ -5,9 +5,19 @@
 <id>https://www.pdufa.bio/feed/decisions.xml</id>
 <link rel="self" type="application/atom+xml" href="https://www.pdufa.bio/feed/decisions.xml"/>
 <link rel="alternate" type="text/html" href="https://www.pdufa.bio/feed"/>
-<updated>2026-12-12T02:07:29Z</updated>
+<updated>2026-12-15T18:18:05Z</updated>
 <author><name>pdufa.bio</name><uri>https://www.pdufa.bio</uri></author>
 <rights>Facts from FDA and sponsor documents, each linked. Not investment advice.</rights>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/BMRN-2026-12-11</id>
+<title>POMBILITI + OPFOLDA Approval Announced Dec 11, 2026 | BMRN FDA</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/BMRN-2026-12-11"/>
+<published>2026-12-11T17:00:00Z</published>
+<updated>2026-12-15T18:18:05Z</updated>
+<category term="Approved"/>
+<summary>POMBILITI (cipaglucosidase alfa-atga) + OPFOLDA (miglustat), BioMarin Pharmaceutical Inc.: Approved. FDA action date: not on record. Announced: December 11, 2026.</summary>
+<content type="html">&lt;p&gt;POMBILITI (cipaglucosidase alfa-atga) + OPFOLDA (miglustat), BioMarin Pharmaceutical Inc.: Approved. FDA action date: not on record. Announced: December 11, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.prnewswire.com/news-releases/biomarins-pombiliti-cipaglucosidase-alfa-atga--opfolda-miglustat-receive-us-food-and-drug-administration-approval-to-expand-treatment-to-adolescents-12-years-of-age-and-older-with-late-onset-pompe-disease-302964904.html"&gt;BioMarin Pharmaceutical Inc. release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 15, 2026, 1:18 PM ET.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://www.pdufa.bio/fda-decision/JNJ-2026-12-10</id>
 <title>TECVAYLI and TALVEY Approved Dec 10, 2026 | JNJ FDA Decision</title>
@@ -627,16 +637,6 @@
 <category term="Approved"/>
 <summary>Camzyos (mavacamten) - pediatric oHCM (SCOUT-HCM), Bristol Myers Squibb: Approved. FDA action date: September 30, 2026.</summary>
 <content type="html">&lt;p&gt;Camzyos (mavacamten) - pediatric oHCM (SCOUT-HCM), Bristol Myers Squibb: Approved. FDA action date: September 30, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/214998Orig1s013ltr.pdf"&gt;NDA 214998 SUPPL-13 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.businesswire.com/news/home/20260529154810/en/"&gt;sponsor document, June 1, 2026&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Oct 15, 2026, 9:39 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/SPRY-2026-03-27</id>
-<title>neffy Approved Mar 26, 2026 | SPRY FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/SPRY-2026-03-27"/>
-<published>2026-03-27T16:00:00Z</published>
-<updated>2026-10-16T01:39:55Z</updated>
-<category term="Approved"/>
-<summary>neffy (epinephrine nasal spray) - age limit removed, patients 15 kg and over, ARS Pharmaceuticals: Approved. FDA action date: March 26, 2026. Announced: March 27, 2026.</summary>
-<content type="html">&lt;p&gt;neffy (epinephrine nasal spray) - age limit removed, patients 15 kg and over, ARS Pharmaceuticals: Approved. FDA action date: March 26, 2026. Announced: March 27, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/214697Orig1s002ltr.pdf"&gt;NDA 214697 SUPPL-2 (FDA letter)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Oct 15, 2026, 9:39 PM ET.&lt;/p&gt;</content>
 </entry>
 <entry>
 <id>tag:pdufa.bio,2026:pdufa-date-change/CAPR/2026-08-22/2026-11-22</id>

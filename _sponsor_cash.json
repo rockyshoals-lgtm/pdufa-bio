@@ -867,6 +867,80 @@
     }
    }
   },
+  "KYTX": {
+   "cash": 31818000,
+   "cik": "0001994702",
+   "end": "2026-09-30",
+   "entity": "Kyverna Therapeutics, Inc.",
+   "fetched": "2026-12-15",
+   "filing": {
+    "accn": "0001193125-26-457043",
+    "filed": "2026-11-12",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001193125-26-344607",
+     "end": "2026-06-30",
+     "filed": "2026-08-11",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -81903000
+    },
+    "start": "2026-06-30",
+    "val": -35367000,
+    "ytd": {
+     "accn": "0001193125-26-457043",
+     "end": "2026-09-30",
+     "filed": "2026-11-12",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -117270000
+    }
+   },
+   "sti": 138754000,
+   "sti_concept": "MarketableSecuritiesCurrent",
+   "sti_label": "Marketable securities, current"
+  },
+  "MLTX": {
+   "cash": 379704000,
+   "cik": "1821586",
+   "end": "2026-09-30",
+   "entity": "MOONLAKE IMMUNOTHERAPEUTICS",
+   "fetched": "2026-12-15",
+   "filing": {
+    "accn": "0001821586-26-000015",
+    "filed": "2026-11-04",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001821586-26-000010",
+     "end": "2026-06-30",
+     "filed": "2026-08-10",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -121844000
+    },
+    "start": "2026-06-30",
+    "val": -63403000,
+    "ytd": {
+     "accn": "0001821586-26-000015",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -185247000
+    }
+   },
+   "sti": 118758000,
+   "sti_concept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+   "sti_label": "Available-for-sale debt securities, current"
+  },
   "MLYS": {
    "cash": 101273000,
    "cik": "0001933414",

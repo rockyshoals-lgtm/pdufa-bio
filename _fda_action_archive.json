@@ -725,6 +725,15 @@
    "pegvaliase-pqpz"
   ]
  },
+ "BMRN-2026-12-11": {
+  "checked": "2026-12-15",
+  "name": "POMBILITI (cipaglucosidase alfa-atga) + OPFOLDA (miglustat)",
+  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
+  "terms": [
+   "POMBILITI",
+   "cipaglucosidase"
+  ]
+ },
  "BMY-2025-12-04": {
   "basis": "held-page audit 2026-11-26: FDA record read directly",
   "checked": "2026-11-26",

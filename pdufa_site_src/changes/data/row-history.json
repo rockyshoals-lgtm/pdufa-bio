@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "caae4a92bff8b3986c11b81ad8b6f21e6e0d45d4",
- "last_time_et": "2026-12-14 23:04 ET",
- "versions": 768,
+ "last_commit": "7d32980f85280d9c5ff36ae41a95063066cd1167",
+ "last_time_et": "2026-12-15 13:18 ET",
+ "versions": 770,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -46785,6 +46785,54 @@
    "name": "TSC-101 Phase 1 ALLOHA, Cohort C Poster presentation at 68th ASH Annual Meeting…",
    "st_was": "Guided",
    "st_now": "Reported"
+  },
+  {
+   "sha": "0e8332aef52f441324275a97260a1b19689eca81",
+   "ts": "2026-12-15 13:12 ET",
+   "id": "readout_ions_2027-06-15",
+   "field": "d",
+   "old": "2027-06-15",
+   "new": "2026-11-15",
+   "t": "IONS",
+   "name": "Olezarsen",
+   "st_was": "Estimated",
+   "st_now": "Estimated"
+  },
+  {
+   "sha": "7d32980f85280d9c5ff36ae41a95063066cd1167",
+   "ts": "2026-12-15 13:18 ET",
+   "id": "pdufa_bmrn_2026-12-11_pombiliti_adolescents",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "BMRN",
+   "name": "POMBILITI (cipaglucosidase alfa-atga) + OPFOLDA (miglustat) - adolescents with late-onset Pompe disease",
+   "st_was": "",
+   "st_now": "Decided"
+  },
+  {
+   "sha": "7d32980f85280d9c5ff36ae41a95063066cd1167",
+   "ts": "2026-12-15 13:18 ET",
+   "id": "pdufa_kytx_2027-06-15",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "KYTX",
+   "name": "miv-cel (mivocabtagene autoleucel) - stiff person syndrome (BLA)",
+   "st_was": "",
+   "st_now": "Upcoming"
+  },
+  {
+   "sha": "7d32980f85280d9c5ff36ae41a95063066cd1167",
+   "ts": "2026-12-15 13:18 ET",
+   "id": "pdufa_mltx_2027-09-30",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "MLTX",
+   "name": "Sonelokimab - hidradenitis suppurativa (BLA)",
+   "st_was": "",
+   "st_now": "Upcoming"
   }
  ]
 }

@@ -7575,5 +7575,15 @@
  "orpathys": {
   "name": "Orpathys",
   "synonyms": []
+ },
+ "pombiliti": {
+  "name": "POMBILITI",
+  "synonyms": [
+   "ATB-200",
+   "ATB200",
+   "AT GAA",
+   "Cipaglucosidase alfa",
+   "Cipaglucosidase alfa-atga"
+  ]
  }
 }

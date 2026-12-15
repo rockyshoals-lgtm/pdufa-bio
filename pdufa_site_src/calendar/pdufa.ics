@@ -776,6 +776,27 @@ URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-11-23
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-d4512a767fdf76effbf2@pdufa.bio
+DTSTAMP:20261215T181653Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:BMRN FDA decision (Approved): POMBILITI (cipaglucosidase alfa-atga)
+  + OPFOLDA (miglustat) - adolescents with late-onset Pompe disease
+DESCRIPTION:POMBILITI (cipaglucosidase alfa-atga) + OPFOLDA (miglustat) - a
+ dolescents with late-onset Pompe disease\, Biomarin Pharmaceutical Inc (BM
+ RN).\nFDA decision: Approved. Announced on December 11\, 2026\; the FDA's 
+ action day is not in a public FDA record. No PDUFA goal date is on record.
+ \nSource for the decision: https://www.prnewswire.com/news-releases/biomar
+ ins-pombiliti-cipaglucosidase-alfa-atga--opfolda-miglustat-receive-us-food
+ -and-drug-administration-approval-to-expand-treatment-to-adolescents-12-ye
+ ars-of-age-and-older-with-late-onset-pompe-disease-302964904.html\npdufa.b
+ io: https://www.pdufa.bio/fda-decision/BMRN-2026-12-11\nAll-day\, on the U
+ S Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261215T181653Z
+URL:https://www.pdufa.bio/fda-decision/BMRN-2026-12-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-4e0780221657fe672e4c@pdufa.bio
 DTSTAMP:20261211T223141Z
 DTSTART;VALUE=DATE:20261211
@@ -1939,6 +1960,25 @@ URL:https://www.pdufa.bio/pdufa/URGN-ugn-103
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-e728107736f6e718edd4@pdufa.bio
+DTSTAMP:20261215T181653Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:KYTX PDUFA: miv-cel (mivocabtagene autoleucel) - stiff person syndr
+ ome (BLA)
+DESCRIPTION:miv-cel (mivocabtagene autoleucel) - stiff person syndrome (BLA
+ )\, Kyverna Therapeutics\, Inc. (KYTX).\nFDA PDUFA goal date: June 15\, 20
+ 27.\nStatus: Upcoming.\nApplication: BLA. Filed for: Stiff person syndrome
+ .\nSource for the date: https://www.globenewswire.com/news-release/2026/12
+ /15/3421575/0/en/kyverna-therapeutics-announces-fda-acceptance-and-priorit
+ y-review-of-bla-for-miv-cel-in-stiff-person-syndrome.html\npdufa.bio: http
+ s://www.pdufa.bio/pdufa/KYTX-miv-cel-stiff-person-syndrome\nAll-day\, on t
+ he US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261215T181653Z
+URL:https://www.pdufa.bio/pdufa/KYTX-miv-cel-stiff-person-syndrome
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-6a9ba97f357b9582a028@pdufa.bio
 DTSTAMP:20261210T105744Z
 DTSTART;VALUE=DATE:20270615
@@ -2182,6 +2222,26 @@ DESCRIPTION:VIASKIN Peanut Patch - peanut allergy\, ages 4 to 7 (BLA)\, DBV
  estment advice.
 LAST-MODIFIED:20261211T054524Z
 URL:https://www.pdufa.bio/pdufa/DBVT-viaskin-peanut
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-6008e36ebd5fea7797ca@pdufa.bio
+DTSTAMP:20261215T181653Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:MLTX PDUFA: Sonelokimab - hidradenitis suppurativa (BLA)
+DESCRIPTION:Sonelokimab - hidradenitis suppurativa (BLA)\, MoonLake Immunot
+ herapeutics (MLTX).\nFDA PDUFA goal date: September 30\, 2027.\nStatus: Up
+ coming.\nApplication: BLA. Filed for: Moderate-to-severe hidradenitis supp
+ urativa in adult and adolescent patients.\nSource for the date: https://ww
+ w.globenewswire.com/news-release/2026/12/15/3421481/0/en/moonlake-announce
+ s-the-pdufa-goal-date-for-its-biologics-license-application-for-sonelokima
+ b-in-hidradenitis-suppurativa-and-advances-its-u-s-commercial-build-and-a-
+ new-phase-3-tri.html\npdufa.bio: https://www.pdufa.bio/pdufa/MLTX-soneloki
+ mab-hidradenitis-suppurativa\nAll-day\, on the US Eastern date. Facts only
+ \, not investment advice.
+LAST-MODIFIED:20261215T181653Z
+URL:https://www.pdufa.bio/pdufa/MLTX-sonelokimab-hidradenitis-suppurativa
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

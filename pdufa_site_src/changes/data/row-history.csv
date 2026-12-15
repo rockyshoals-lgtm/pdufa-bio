@@ -3896,3 +3896,7 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-14 20:38 ET,8eefc082ff84cb66a0c7fdfbbeec9e1d0476d3cb,readout_tcrx_2026-12-13,TCRX,"TSC-101 Phase 1 ALLOHA, Cohort C Poster presentation at 68th ASH Annual Meeting…",d,2026-12-13,2026-12-14,Guided,Reported
 2026-12-14 20:38 ET,8eefc082ff84cb66a0c7fdfbbeec9e1d0476d3cb,readout_tcrx_2026-12-13,TCRX,"TSC-101 Phase 1 ALLOHA, Cohort C Poster presentation at 68th ASH Annual Meeting…",st,Guided,Reported,Guided,Reported
 2026-12-14 20:38 ET,8eefc082ff84cb66a0c7fdfbbeec9e1d0476d3cb,readout_tcrx_2026-12-13,TCRX,"TSC-101 Phase 1 ALLOHA, Cohort C Poster presentation at 68th ASH Annual Meeting…",url,https://www.sec.gov/Archives/edgar/data/0001783328/000119312526456865/tcrx-ex99_1.htm,https://www.globenewswire.com/news-release/2026/12/14/3420554/0/en/x.html,Guided,Reported
+2026-12-15 13:12 ET,0e8332aef52f441324275a97260a1b19689eca81,readout_ions_2027-06-15,IONS,Olezarsen,d,2027-06-15,2026-11-15,Estimated,Estimated
+2026-12-15 13:18 ET,7d32980f85280d9c5ff36ae41a95063066cd1167,pdufa_bmrn_2026-12-11_pombiliti_adolescents,BMRN,POMBILITI (cipaglucosidase alfa-atga) + OPFOLDA (miglustat) - adolescents with late-onset Pompe disease,row,,entered,,Decided
+2026-12-15 13:18 ET,7d32980f85280d9c5ff36ae41a95063066cd1167,pdufa_kytx_2027-06-15,KYTX,miv-cel (mivocabtagene autoleucel) - stiff person syndrome (BLA),row,,entered,,Upcoming
+2026-12-15 13:18 ET,7d32980f85280d9c5ff36ae41a95063066cd1167,pdufa_mltx_2027-09-30,MLTX,Sonelokimab - hidradenitis suppurativa (BLA),row,,entered,,Upcoming
