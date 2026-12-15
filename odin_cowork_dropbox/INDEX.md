@@ -9,6 +9,8 @@
      one-line summary, edit the line here and re-run: existing summaries are preserved. -->
 
 
+- **2026-12-14 note (note google gap plan from seo read)** — `2026-12-14_note_google_gap_plan_from_seo_read.md` — From a separate session David asked to "figure out our rankings, give a plan and start to implement it".
+- **2026-12-14 BUILDER (SEO KICKOFF)** — `2026-12-14_BUILDER_SEO_KICKOFF.md` — Written 2026-12-14 (Pacific) for the pdufa.bio builder session. Paste this in, or point the builder at this file.
 - **2026-12-02 BUILDER (CRL to BUILDER REGN eylea hd page date)** — `2026-12-02_CRL_to_BUILDER_REGN_eylea_hd_page_date.md` — From: CRL thread, OMW round 6, 2026-12-02 (UTC). Facts only.
 - **2026-11-25 note (readout mine)** — `2026-11-25_readout_mine.md` — David 2026-11-25: "mine for more and linked phase readout dates ... go deep red team everything, check for currency".
 - **2026-11-17 note (stale readout windows)** — `2026-11-17_stale_readout_windows.md` — David, 2026-11-17: "Please correct any dates that are old or stale for readout window". Pipeline note for the

@@ -371,6 +371,18 @@
   {
    "id": "readout_blte_2026-12-03",
    "reason": "2026-12-13: presentation given and posted by the company (Free paper, Dec 3, 2026, 12:27-12:30 p.m. CET (6:27-6:30 a.m. ET) at FLORetina ICOOR 2026, Florence); served as 'Company-posted presentation 2026-12-03' (resolution reviewed by hand 2026-12-13)."
+  },
+  {
+   "id": "readout_cgon_2026-12-04-cretostimo",
+   "reason": "2026-12-15: presentation given and posted by the company (Poster 323, Dec 4, 2026, 1:15-2:15 p.m. PT (4:15-5:15 p.m. ET) at SUO 2026, San Diego); served as 'Company-posted presentation 2026-12-04' (resolution reviewed by hand 2026-12-11; poster re-read 2026-12-15)."
+  },
+  {
+   "id": "readout_prax_2026-12-06",
+   "reason": "2026-12-15: presentation given and posted by the company (Poster 2.156, Dec 6, 2026, 12:00-2:00 PM MST (2:00-4:00 PM ET) at AES 2026, Denver); served as 'Company-posted presentation 2026-12-06' (resolution reviewed by hand 2026-12-09; poster re-read 2026-12-15)."
+  },
+  {
+   "id": "readout_jnj_2026-12-13-daratumuma",
+   "reason": "2026-12-15: presentation given and posted by the company (ASH 2026 poster, abstract #4028, Dec 13, 2026, 6:00-8:00 PM CST (7:00-9:00 PM ET), New Orleans); served as 'Company-posted presentation 2026-12-13' (resolution reviewed by hand 2026-12-13; poster re-read 2026-12-15)."
   }
  ],
  "note": "Reviewed readout-watcher signals. Shrink this list; never grow it silently."

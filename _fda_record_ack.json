@@ -24,6 +24,18 @@
    "appl_no": "novel:Ekitna",
    "checked": "2026-11-25",
    "why": "Ekitna (bezuclastinib) was approved on November 24, 2026 in combination with sunitinib for advanced GIST after imatinib (PEAK; FDA notice). This row is the advanced systemic mastocytosis application, goal date June 29, 2027; the FDA notice names no mastocytosis use."
+  },
+  {
+   "id": "pdufa_cogt_2026-12-30",
+   "appl_no": "221283",
+   "checked": "2026-12-15",
+   "why": "Orange Book NDA 221283 EKITNA (bezuclastinib), approved Nov 24, 2026, is the GIST approval in combination with sunitinib (PEAK): the FDA approval letter 221283Orig1s000ltr.pdf, already published at /fda-decision/COGT-2026-11-24. The same approval is acked above under its FDA Novel Drug Approvals key (novel:Ekitna); the Orange Book refresh now lists it by application number too. This row is the nonadvanced systemic mastocytosis application (SUMMIT), goal date December 30, 2026, which Cogent said on December 7, 2026 it expects the FDA to extend; Orange Book shows original approval dates only and names no mastocytosis use."
+  },
+  {
+   "id": "pdufa_cogt_2027-06-29",
+   "appl_no": "221283",
+   "checked": "2026-12-15",
+   "why": "Orange Book NDA 221283 EKITNA (bezuclastinib), approved Nov 24, 2026, is the GIST approval in combination with sunitinib (PEAK): the FDA approval letter 221283Orig1s000ltr.pdf, already published at /fda-decision/COGT-2026-11-24. The same approval is acked above under its FDA Novel Drug Approvals key (novel:Ekitna); the Orange Book refresh now lists it by application number too. This row is the advanced systemic mastocytosis application, goal date June 29, 2027; Orange Book shows original approval dates only and names no mastocytosis use."
   }
  ]
 }
