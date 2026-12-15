@@ -1,0 +1,17 @@
+[
+ {
+  "ticker": "NVS",
+  "date": "2026-12-15",
+  "outcome": "Approved",
+  "no_prices": true,
+  "drug": "Khondaya (ianalumab-bdux)",
+  "indication": "Adults with severe Sjögren's disease",
+  "company": "Novartis",
+  "cap": "Large",
+  "headline": "The FDA approved Khondaya (ianalumab-bdux) injection from Novartis for adults with severe Sjögren's disease, announced December 15, 2026. The FDA calls it the first treatment of its kind in the U.S.",
+  "h1": "Khondaya (ianalumab) <span class=\"g\">FDA approval for severe Sjögren's disease</span>: announced Dec 15, 2026",
+  "pdufa_note": "The FDA's news release of December 15, 2026 states that it approved Khondaya (ianalumab-bdux) injection as the first treatment of its kind in the U.S. for adults with severe Sjögren's disease, a chronic autoimmune condition, and that approval was granted to Novartis Pharmaceuticals Corporation (<a href=\"https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition\" rel=\"noopener\" style=\"color:#e3ba5e\">FDA, December 15, 2026</a>). Per the FDA, two trials (NCT05350072 and NCT05349214) enrolled adults with moderate to severe Sjögren's disease, who received Khondaya or placebo by injection under the skin once every 4 weeks, with outcomes assessed at 48 weeks. The FDA lists systemic injection-related reactions, local injection site reactions, and lower-than-normal levels of certain white blood cells with increased risk of infection among the adverse reactions. The application had Fast Track and Breakthrough Therapy designations. Novartis's 6-K names the trials NEPTUNUS-1 and NEPTUNUS-2 and reports that in the pooled subgroup with baseline ESSDAI above 13, the change from baseline in ESSDAI score at Week 48 was -2.8 points (95% CI -4.8 to -0.8) compared with placebo (<a href=\"https://www.sec.gov/Archives/edgar/data/0001114448/000117184326008043/f6k_121526.htm\" rel=\"noopener\" style=\"color:#e3ba5e\">Novartis, December 15, 2026</a>). Novartis stated no PDUFA goal date, and neither source names the FDA's action day, so this page is dated by the announcement and no early or late margin is given.",
+  "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+  "source_label": "FDA News Release, December 15, 2026"
+ }
+]

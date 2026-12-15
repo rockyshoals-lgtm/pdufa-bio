@@ -104,6 +104,12 @@
    "ap_date": "press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
    "acked": "2026-12-14",
    "reason": "Not this row: FDA press release Oct 20, 2026 is GSK's Hibsago (bepirovirsen) approval for chronic hepatitis B, already published as /fda-decision/GSK-2026-10-20. It does not name Insmed, ARIKAYCE or MAC lung disease. The ARIKAYCE sNDA (goal Jan 28, 2027) stays pending; FDA's 2026 ARIKAYCE letter (S-025, Jun 2026) is a safety labeling update, not this indication."
+  },
+  {
+   "ticker": "SVRA",
+   "ap_date": "press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+   "acked": "2026-12-15",
+   "reason": "Not this row: FDA press release Dec 15, 2026 is the approval of Khondaya (ianalumab-bdux), Novartis, for adults with severe Sjögren's disease. It does not name Savara, MOLBREEVI, molgramostim or autoimmune pulmonary alveolar proteinosis; it matched only on the generic word 'autoimmune', which can no longer make a lead on its own. Savara's MOLBREEVI row is unchanged."
   }
  ]
 }

@@ -52656,5 +52656,41 @@ export default [
    "runup_summary": null,
    "runup_note": "No run-up record: no usable daily closes around the decision"
   }
+ },
+ {
+  "id": "pdufa_nvs_2026-12-15_khondaya_sjogrens",
+  "t": "NVS",
+  "company": "Novartis Ag",
+  "d": "2026-12-15",
+  "dp": "day",
+  "name": "Khondaya (ianalumab-bdux) - severe Sjögren's disease",
+  "type": "PDUFA",
+  "ta": "Immunology",
+  "cap": "Large",
+  "st": "Decided",
+  "oc": "Approved",
+  "dcd": "2026-12-15",
+  "url": "/fda-decision/NVS-2026-12-15",
+  "ua": "2026-12-15T22:20:47Z",
+  "_d": {
+   "indication": "Adults with severe Sjögren's disease",
+   "brand": "Khondaya",
+   "inn": "ianalumab-bdux",
+   "indication_short": "severe Sjögren's disease, adults",
+   "title_indication": "Severe Sjögren's Disease",
+   "goal_unsourced": true,
+   "decision_date_unsourced": true,
+   "date_note": "Novartis stated no PDUFA goal date for this application. The row's date is the day the FDA and Novartis announced the approval; neither names the FDA's action day, so no early or late margin is computed.",
+   "census_note": "Not in the decision-timing census: no sponsor-stated goal date.",
+   "source": "FDA News Release, December 15, 2026",
+   "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+   "decision_source": "FDA News Release, December 15, 2026",
+   "decision_source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+   "announcement": "Novartis AG Form 6-K, December 15, 2026",
+   "announcement_url": "https://www.sec.gov/Archives/edgar/data/0001114448/000117184326008043/f6k_121526.htm",
+   "decision_quote": "The U.S. Food and Drug Administration approved Khondaya (ianalumab-bdux) injection as the first treatment of its kind in the U.S. for adults with severe Sjögren's disease, a chronic autoimmune condition.",
+   "decision_note": "The FDA's news release and Novartis's 6-K are both dated December 15, 2026. Neither says on which day the FDA acted, so the date shown is the announcement day.",
+   "seo_desc": "The FDA approved Khondaya (ianalumab-bdux), from Novartis, for adults with severe Sjögren's disease, announced December 15, 2026. Sources: FDA news release and Novartis 6-K."
+  }
  }
 ];
