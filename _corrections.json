@@ -1638,6 +1638,20 @@
    "was": "J&J's AURIGA final efficacy and safety poster at ASH 2026 (abstract #4028, Dec 13) still showed as guided, with no result.",
    "now": "Shown as a company-posted presentation of Dec 13, 2026, linking the poster J&J posted on J&J Medical Connect, with the poster's own conclusion sentence.",
    "source": "J&J Medical Connect, ASH 2026 congress page (https://www.jnjmedicalconnect.com/therapeutic-areas/oncology/congress/ash-2026), and J&J's ASH 2026 abstract chart (https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart)"
+  },
+  {
+   "date": "2026-12-15",
+   "page": "/devices",
+   "was": "Listed 11 upcoming device milestones (DRTS Jul 21, 2026; NPCE and GRAL H2 2026; VRAX, BWAY and NPCE Q2 2026; PROF, ICU and NUWE 2026; OBIO Q2 2027; BJDX 2027) and said each row linked its source. None linked a source, and several windows had already passed.",
+   "now": "A milestone is listed only with a link to its source and a window that has not passed. None on file qualifies, so the page says so and links the FDA's own device approval and De Novo records.",
+   "source": "pdufa.bio review of the published /devices page, December 15, 2026: every row linked to \"#\" (no source)"
+  },
+  {
+   "date": "2026-12-15",
+   "page": "/readouts",
+   "was": "An \"Upcoming readouts per month\" chart ran from June 2026 to December 2027, so months already past were shown as upcoming; the intro said every date was a ClinicalTrials.gov primary-completion estimate.",
+   "now": "Chart removed. The intro says company-guided dates link the SEC filing or company release where the company stated them, and ClinicalTrials.gov dates are estimated primary-completion windows linked to the trial record.",
+   "source": "pdufa.bio review of the published /readouts page, December 15, 2026; the readout tables below the intro, which link each row's filing, release or ClinicalTrials.gov record"
   }
  ],
  "legacy": [

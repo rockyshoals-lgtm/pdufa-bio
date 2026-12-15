@@ -1,0 +1,153 @@
+# -*- coding: utf-8 -*-
+"""fix_readouts_devices_stale.py -- keep /readouts and /devices from showing stale or unsourced items.
+
+2026-12-15 (search plan, library-outreach red team): two pages that libraries would be pointed at showed things
+that were not true any more.
+
+  * /readouts carried a static "Upcoming readouts per month" bar chart, written once by build_category_calendars.py
+    and never rebuilt by the cloud builders. On Dec 15 it still charted June 2026 to December 2027, so past months
+    read as upcoming. Its intro line also said every date is a ClinicalTrials.gov primary-completion estimate, while
+    the page leads with company-guided dates that link the filing or release where the company stated them.
+    The chart and its caption are removed, and the intro line says where each kind of date comes from.
+  * /devices listed 11 device milestones, none with a linked source (every row was href="#"), several with windows
+    that had already passed (DRTS July 21, 2026; Q2 2026; H2 2026). A row is now listed only when it links an
+    http(s) source and its window has not passed (Eastern date, RULE 1). With none left, the page says so and links
+    the FDA's own device records at /devices/decisions.
+
+Idempotent: a second run changes nothing. Nothing is fetched. Guard: tests/test_readouts_devices_not_stale.py.
+
+    python fix_readouts_devices_stale.py [--dry-run]
+"""
+import argparse
+import html
+import os
+import re
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from site_dates import eastern_today  # noqa: E402
+
+SITE = os.path.join(HERE, "pdufa_site_src")
+READOUTS = os.path.join(SITE, "readouts", "index.html")
+DEVICES = os.path.join(SITE, "devices", "index.html")
+
+READOUTS_SUB = ('<div class="sub">Upcoming Phase 1/2/3 data readouts: company, drug, indication and the trial. '
+                'Company-guided dates link the SEC filing or company release where the company stated them. '
+                'ClinicalTrials.gov dates are <b>estimated primary-completion windows</b> that link the trial record; '
+                'they are not announcements, and they shift.</div>')
+DEVICES_SUB = ('<div class="sub">Upcoming medical-device FDA milestones: PMA, 510(k) and De Novo submissions and '
+               'decisions, and pivotal device readouts. A milestone is listed only with a link to its source. '
+               'Past FDA decisions: <a href="/devices/decisions">PMA approvals and De Novo grants since 2010</a>, '
+               'each linked to its FDA record.</div>')
+DEVICES_DESC = ("FDA medical-device milestones listed only with a linked source, and the FDA's own PMA approval "
+                "and De Novo grant records since 2010. Facts, not advice.")
+DB, DE = "<!--DEVROWS:BEGIN-->", "<!--DEVROWS:END-->"
+ENDM = {"Q1": 3, "Q2": 6, "Q3": 9, "Q4": 12, "H1": 6, "H2": 12}
+MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+       "November", "December"]
+
+
+def fix_readouts(s):
+    # Only the "Upcoming readouts per month" chart, wrapped (inject_mobile_polish.py's CX markers) or bare.
+    s = re.sub(r'<!--CX:B-->(?:(?!<!--CX:E-->).)*?aria-label="Upcoming readouts per month".*?<!--CX:E-->', "", s,
+               flags=re.S)
+    s = re.sub(r'<svg\b[^>]*aria-label="Upcoming readouts per month".*?</svg>', "", s, flags=re.S)
+    s = re.sub(r'<div class="note"[^>]*>Upcoming readouts per month[^<]*</div>', "", s)
+    # The intro line right under the H1 (the first .sub on the page); the month pages keep theirs.
+    s = re.sub(r'<div class="sub">Upcoming Phase 1/2/3 data readouts.*?</div>', lambda m: READOUTS_SUB, s,
+               count=1, flags=re.S)
+    return s
+
+
+def window_passed(label, today):
+    """True when a device row's date window ends before today (Eastern). Unknown shapes count as not passed."""
+    t = html.unescape(label).replace("(est.)", "").strip()
+    m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", t)
+    if m:
+        return t < today.isoformat()
+    m = re.fullmatch(r"([QH][1-4])\s+(\d{4})", t, re.I)
+    if m and m.group(1).upper() in ENDM:
+        return (int(m.group(2)), ENDM[m.group(1).upper()]) < (today.year, today.month)
+    m = re.fullmatch(r"([A-Za-z]+)\s+(\d{4})", t)
+    if m and m.group(1).capitalize() in MON:
+        return (int(m.group(2)), MON.index(m.group(1).capitalize()) + 1) < (today.year, today.month)
+    m = re.fullmatch(r"(\d{4})", t)
+    if m:
+        return int(t) < today.year
+    return False
+
+
+def device_rows(block):
+    """[(group label, row html, href, date label)] from a block of mhead/grid groups."""
+    out = []
+    for g in re.finditer(r'<div class="mhead">(.*?)</div><div class="grid">(.*?</a>)</div>'
+                         r'(?=<div class="mhead">|<div class="note"|<p class="note"|$)', block, re.S):
+        for r in re.finditer(r'<a class="row" href="([^"]*)"[^>]*><div class="t">[^<]*?&middot;\s*([^<]*)</div>.*?</a>',
+                             g.group(2), re.S):
+            out.append((g.group(1), r.group(0), r.group(1), r.group(2)))
+    return out
+
+
+def fix_devices(s, today):
+    s = re.sub(r'<div class="sub">Upcoming medical-device FDA milestones.*?</div>(?=<div class="toggle">)',
+               lambda m: DEVICES_SUB, s, count=1, flags=re.S)
+    for attr in ('name="description"', 'property="og:description"'):
+        s = re.sub(r'(<meta %s content=")[^"]*(")' % re.escape(attr), lambda m: m.group(1) + html.escape(DEVICES_DESC) + m.group(2), s)
+    if DB in s:
+        i, j = s.index(DB), s.index(DE) + len(DE)
+        block = s[i + len(DB):s.index(DE)]
+    else:
+        tog = re.search(r'<div class="toggle">.*?</div>', s, re.S)
+        note = re.search(r'<div class="note" style="margin-top:18px">.*?</div>', s, re.S)
+        if not tog or not note or note.start() < tog.end():
+            raise SystemExit("devices page: toggle or note not found; nothing changed")
+        i, j = tog.end(), note.end()
+        block = s[i:note.start()]
+    kept, groups = 0, {}
+    order = []
+    for label, row, href, when in device_rows(block):
+        if not re.match(r"https?://", href) or window_passed(when, today):
+            continue
+        if label not in groups:
+            groups[label] = []
+            order.append(label)
+        groups[label].append(row)
+        kept += 1
+    if kept:
+        body = "".join(f'<div class="mhead">{lb}</div><div class="grid">{"".join(groups[lb])}</div>' for lb in order)
+        body += (f'<div class="note" style="margin-top:18px">{kept} upcoming device milestone'
+                 f'{"" if kept == 1 else "s"}, each linked to its source. Many device dates are quarter or '
+                 f'half-year windows.</div>')
+    else:
+        body = ('<p class="note" style="margin:18px 0 0;font-size:14px;line-height:1.6;color:#dce6f5">No upcoming device '
+                'milestone is listed right now, because none of the ones on file links a primary source. The FDA&rsquo;s '
+                'own device decisions are listed at <a href="/devices/decisions">FDA device approvals and De Novo '
+                'grants</a>, each linked to its FDA record.</p>')
+    return s[:i] + DB + body + DE + s[j:], kept
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args()
+    today = eastern_today()
+    for path, fn in ((READOUTS, lambda s: (fix_readouts(s), None)), (DEVICES, lambda s: fix_devices(s, today))):
+        if not os.path.exists(path):
+            print(f"skip (missing): {path}")
+            continue
+        s = open(path, encoding="utf-8").read()
+        new, kept = fn(s)
+        rel = os.path.relpath(path, HERE)
+        extra = "" if kept is None else f" ({kept} device rows kept)"
+        if new == s:
+            print(f"unchanged: {rel}{extra}")
+            continue
+        if not a.dry_run:
+            open(path, "w", encoding="utf-8", newline="").write(new)
+        print(f"{'would fix' if a.dry_run else 'fixed'}: {rel}{extra}")
+
+
+if __name__ == "__main__":
+    main()
