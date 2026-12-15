@@ -712,6 +712,13 @@ jobs:
       - name: "Readouts: rebuild the estimated table from the dataset"
         run: python build_readout_forward.py
 
+      # 2026-12-15 (search plan red team): /readouts kept a static "Upcoming readouts per month" chart that charted
+      # past months as upcoming, and /devices listed 11 milestones with no source (href="#"), several already past.
+      # Drops that chart, states where each readout date comes from, and lists a device milestone only with an
+      # http(s) source and a window that has not passed (Eastern). No network. Guard: tests/test_readouts_devices_not_stale.py.
+      - name: "/readouts and /devices: no stale chart, no unsourced or past device rows"
+        run: python fix_readouts_devices_stale.py
+
       # /sls asserts that the 80th REGAL event has not been announced. That is a claim of absence,
       # so its date is advanced by EDGAR evidence, never by the clock. If SELLAS files anything
       # material this step exits non-zero, the date stays frozen, and the page keeps saying what it
