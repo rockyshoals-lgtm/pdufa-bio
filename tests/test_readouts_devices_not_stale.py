@@ -40,7 +40,9 @@ if fx.fix_devices(d, today)[0] != d:
 import datetime as dt  # noqa: E402
 t = dt.date(2026, 12, 15)
 for lab, want in (("2026-07-21", True), ("H2 2026", False), ("Q2 2026", True), ("Q4 2026", False),
-                  ("2026", False), ("2025", True), ("Q2 2027", False), ("November 2026", True)):
+                  ("2026", False), ("2025", True), ("Q2 2027", False), ("November 2026", True),
+                  ("2026-11", True), ("2026-12", False), ("Dec 2026 (est.)", False), ("Jun 2026", True),
+                  ("1H 2026", True), ("2H 2026", False), ("Mid-2025", True), ("Mid-2027", False)):
     if fx.window_passed(lab, t) != want:
         bad.append(f"window_passed({lab!r}) should be {want}")
 

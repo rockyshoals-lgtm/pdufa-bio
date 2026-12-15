@@ -34,7 +34,8 @@ READOUTS = os.path.join(SITE, "readouts", "index.html")
 DEVICES = os.path.join(SITE, "devices", "index.html")
 
 READOUTS_SUB = ('<div class="sub">Upcoming Phase 1/2/3 data readouts: company, drug, indication and the trial. '
-                'Company-guided dates link the SEC filing or company release where the company stated them. '
+                'Company-guided dates link where the timing was stated: an SEC filing, a company release or '
+                'presentation, or a conference abstract. '
                 'ClinicalTrials.gov dates are <b>estimated primary-completion windows</b> that link the trial record; '
                 'they are not announcements, and they shift.</div>')
 DEVICES_SUB = ('<div class="sub">Upcoming medical-device FDA milestones: PMA, 510(k) and De Novo submissions and '
@@ -62,21 +63,28 @@ def fix_readouts(s):
 
 
 def window_passed(label, today):
-    """True when a device row's date window ends before today (Eastern). Unknown shapes count as not passed."""
-    t = html.unescape(label).replace("(est.)", "").strip()
+    """True when a device row's date window ends before today (Eastern). A shape not recognised below still counts
+    as passed once its last four-digit year is before this year, so no row can stay up for good."""
+    t = re.sub(r"\s+", " ", html.unescape(label).replace("(est.)", "")).strip()
     m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", t)
     if m:
         return t < today.isoformat()
-    m = re.fullmatch(r"([QH][1-4])\s+(\d{4})", t, re.I)
-    if m and m.group(1).upper() in ENDM:
-        return (int(m.group(2)), ENDM[m.group(1).upper()]) < (today.year, today.month)
-    m = re.fullmatch(r"([A-Za-z]+)\s+(\d{4})", t)
-    if m and m.group(1).capitalize() in MON:
-        return (int(m.group(2)), MON.index(m.group(1).capitalize()) + 1) < (today.year, today.month)
-    m = re.fullmatch(r"(\d{4})", t)
+    m = re.fullmatch(r"(\d{4})-(\d{2})", t)
+    if m and 1 <= int(m.group(2)) <= 12:
+        return (int(m.group(1)), int(m.group(2))) < (today.year, today.month)
+    m = re.fullmatch(r"([QH][1-4])\s+(\d{4})", t, re.I) or re.fullmatch(r"([1-4][QH])\s+(\d{4})", t, re.I)
     if m:
-        return int(t) < today.year
-    return False
+        k = m.group(1).upper()
+        k = k if k[0] in "QH" else k[1] + k[0]
+        if k in ENDM:
+            return (int(m.group(2)), ENDM[k]) < (today.year, today.month)
+    m = re.fullmatch(r"([A-Za-z]+)\.?\s+(\d{4})", t)
+    if m:
+        mo = [i for i, n in enumerate(MON, 1) if n.lower().startswith(m.group(1).lower()) and len(m.group(1)) >= 3]
+        if mo:
+            return (int(m.group(2)), mo[0]) < (today.year, today.month)
+    years = re.findall(r"(?<!\d)(\d{4})(?!\d)", t)
+    return bool(years) and int(years[-1]) < today.year
 
 
 def device_rows(block):
@@ -122,9 +130,9 @@ def fix_devices(s, today):
                  f'half-year windows.</div>')
     else:
         body = ('<p class="note" style="margin:18px 0 0;font-size:14px;line-height:1.6;color:#dce6f5">No upcoming device '
-                'milestone is listed right now, because none of the ones on file links a primary source. The FDA&rsquo;s '
-                'own device decisions are listed at <a href="/devices/decisions">FDA device approvals and De Novo '
-                'grants</a>, each linked to its FDA record.</p>')
+                'milestone with a linked source is on file right now, so none is listed. Past FDA device decisions are '
+                'listed at <a href="/devices/decisions">FDA device approvals and De Novo grants</a>, each linked to its '
+                'FDA record.</p>')
     return s[:i] + DB + body + DE + s[j:], kept
 
 

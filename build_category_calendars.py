@@ -160,9 +160,7 @@ open(os.path.join(OUT, "readouts.html"), "w", encoding="utf-8").write(page(
     "https://www.pdufa.bio/readouts",
     '2026 <span class="g">Clinical Trial Readout Calendar</span>',
     "Upcoming Phase 1/2/3 data readouts: company, drug, indication and the trial. "
-    "Company-guided dates link the SEC filing or company release where the company stated them. "
-    "ClinicalTrials.gov dates are <b>estimated primary-completion windows</b> that link the trial record; "
-    "they are not announcements, and they shift.",
+    "Dates are <b>estimated primary-completion windows</b> from ClinicalTrials.gov; they are not announcements, and they shift.",
     readouts,
     f"{nR} upcoming readouts. Source: ClinicalTrials.gov primary-completion estimates (month precision). Readout timing is not a guaranteed announcement date."))
 # 2026-12-15: no month_chart() on /readouts. It was written once and never rebuilt, so past months read as upcoming.
