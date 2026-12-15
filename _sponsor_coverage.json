@@ -8,7 +8,6 @@
     "2027-02-01"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -146,7 +145,6 @@
     "2027-02-07"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],

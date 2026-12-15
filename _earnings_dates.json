@@ -1,12 +1,12 @@
 {
-"fetched": "2026-12-10T11:04:17Z",
+"fetched": "2026-12-15T22:44:08Z",
 "from": "2024-01-01",
 "parser_version": 9,
 "tickers": {
 "AAPG": {
 "backfilled": "2026-11-30",
 "name": "Ascentage Pharma Group International",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -52,7 +52,7 @@
 "AARD": {
 "backfilled": "2026-11-30",
 "name": "Aardvark Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -140,7 +140,7 @@
 "ABBV": {
 "backfilled": "2026-11-30",
 "name": "AbbVie",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -436,7 +436,7 @@
 "ABCL": {
 "backfilled": "2026-11-30",
 "name": "AbCellera Biologics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "5:00 p.m. ET",
@@ -682,7 +682,7 @@
 "ABEO": {
 "backfilled": "2026-11-30",
 "name": "Abeona Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -810,7 +810,7 @@
 "ABOS": {
 "backfilled": "2026-11-30",
 "name": "Acumen Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -986,7 +986,7 @@
 "ABSI": {
 "backfilled": "2026-11-30",
 "name": "Absci",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -1254,7 +1254,7 @@
 "ABVX": {
 "backfilled": "2026-11-30",
 "name": "Abivax",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -1272,7 +1272,7 @@
 "ACAD": {
 "backfilled": "2026-11-30",
 "name": "Acadia Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -1454,7 +1454,7 @@
 "ACET": {
 "backfilled": "2026-11-30",
 "name": "Adicet Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -1552,7 +1552,7 @@
 "ACHV": {
 "backfilled": "2026-11-30",
 "name": "Achieve Life Sciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -1772,7 +1772,7 @@
 "ACIU": {
 "backfilled": "2026-11-30",
 "name": "AC Immune",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -1850,7 +1850,7 @@
 "ACRS": {
 "backfilled": "2026-11-30",
 "name": "Aclaris Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -1948,7 +1948,7 @@
 "ACRV": {
 "backfilled": "2026-11-30",
 "name": "Acrivon Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -2056,14 +2056,14 @@
 "ACTU": {
 "backfilled": "2026-11-30",
 "name": "Actuate Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "ADAG": {
 "backfilled": "2026-11-30",
 "name": "Adagene",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -2101,7 +2101,7 @@
 "ADCT": {
 "backfilled": "2026-11-30",
 "name": "ADC Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -2233,7 +2233,7 @@
 "ADMA": {
 "backfilled": "2026-11-30",
 "name": "ADMA BIOLOGICS, INC.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -2509,7 +2509,7 @@
 "AGEN": {
 "backfilled": "2026-11-30",
 "name": "Agenus",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -2607,7 +2607,7 @@
 "AGIO": {
 "backfilled": "2026-11-30",
 "name": "Agios Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -2735,7 +2735,7 @@
 "AGMB": {
 "backfilled": "2026-11-30",
 "name": "Agomab Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -2753,7 +2753,7 @@
 "AIM": {
 "backfilled": "2026-11-30",
 "name": "AIM ImmunoTech Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -2877,7 +2877,7 @@
 "AKBA": {
 "backfilled": "2026-11-30",
 "name": "Akebia Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -3117,7 +3117,7 @@
 "AKTS": {
 "backfilled": "2026-11-30",
 "name": "Aktis Oncology",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -3155,7 +3155,7 @@
 "ALC": {
 "backfilled": "2026-11-30",
 "name": "Alcon INC",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -3293,14 +3293,14 @@
 "ALDX": {
 "backfilled": "2026-11-30",
 "name": "Aldeyra Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "ALEC": {
 "backfilled": "2026-11-30",
 "name": "Alector",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -3418,7 +3418,7 @@
 "ALGS": {
 "backfilled": "2026-11-30",
 "name": "Aligos Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -3642,7 +3642,7 @@
 "ALLO": {
 "backfilled": "2026-11-30",
 "name": "Allogene Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -3868,7 +3868,7 @@
 "ALMS": {
 "backfilled": "2026-11-30",
 "name": "Alumis",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -3956,7 +3956,7 @@
 "ALNY": {
 "backfilled": "2026-11-30",
 "name": "Alnylam Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -4044,14 +4044,14 @@
 "ALPMY": {
 "backfilled": "2026-11-30",
 "name": "Astellas Pharma Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "ALT": {
 "backfilled": "2026-11-30",
 "name": "Altimmune",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -4337,7 +4337,7 @@
 "ALVO": {
 "backfilled": "2026-11-30",
 "name": "Alvotech",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -4603,7 +4603,7 @@
 "ALXO": {
 "backfilled": "2026-11-30",
 "name": "ALX Oncology Holdings",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -4777,14 +4777,14 @@
 "ALZN": {
 "backfilled": "2026-11-30",
 "name": "Alzamend Neuro",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "AMGN": {
 "backfilled": "2026-11-30",
 "name": "Amgen",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -4912,7 +4912,7 @@
 "AMLX": {
 "backfilled": "2026-11-30",
 "name": "Amylyx Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -5108,7 +5108,7 @@
 "AMPH": {
 "backfilled": "2026-11-30",
 "name": "Amphastar Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -5404,7 +5404,7 @@
 "AMRN": {
 "backfilled": "2026-11-30",
 "name": "Amarin Corp Plc\\uk",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -5556,7 +5556,7 @@
 "AMRX": {
 "backfilled": "2026-11-30",
 "name": "Amneal Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -5814,14 +5814,14 @@
 "ANAB": {
 "backfilled": "2026-11-30",
 "name": "AnaptysBio, Inc. (Anaptys)",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "ANIK": {
 "backfilled": "2026-11-30",
 "name": "Anika Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "5:00 p.m. ET",
@@ -6107,7 +6107,7 @@
 "ANIP": {
 "backfilled": "2026-11-30",
 "name": "ANI Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -6389,14 +6389,14 @@
 "ANIX": {
 "backfilled": "2026-12-08",
 "name": "Anixa Biosciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "ANL": {
 "backfilled": "2026-11-30",
 "name": "Adlai Nortye Group",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -6414,7 +6414,7 @@
 "ANNX": {
 "backfilled": "2026-11-30",
 "name": "Annexon",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -6532,7 +6532,7 @@
 "ANRO": {
 "backfilled": "2026-11-30",
 "name": "Alto Neuroscience",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -6630,14 +6630,14 @@
 "ANTE": {
 "backfilled": "2026-11-30",
 "name": "AirNet Technology Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "ANTX": {
 "backfilled": "2026-11-30",
 "name": "AN2 Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -6745,7 +6745,7 @@
 "ANVS": {
 "backfilled": "2026-11-30",
 "name": "Annovis Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -6853,7 +6853,7 @@
 "APGE": {
 "backfilled": "2026-11-30",
 "name": "Apogee Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -6961,7 +6961,7 @@
 "APLM": {
 "backfilled": "2026-11-30",
 "name": "Apollomics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -7019,7 +7019,7 @@
 "APLS": {
 "backfilled": "2026-11-30",
 "name": "Apellis Pharmaceuticals, Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -7229,7 +7229,7 @@
 "APMD": {
 "backfilled": "2026-11-30",
 "name": "Apnimed",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -7257,7 +7257,7 @@
 "APTO": {
 "backfilled": "2026-11-30",
 "name": "Aptose Biosciences Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "5:00 p.m. ET",
@@ -7329,7 +7329,7 @@
 "AQST": {
 "backfilled": "2026-11-30",
 "name": "Aquestive Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -7559,7 +7559,7 @@
 "ARCT": {
 "backfilled": "2026-11-30",
 "name": "Arcturus Therapeutics Holdings",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -7635,7 +7635,7 @@
 "ARDX": {
 "backfilled": "2026-11-30",
 "name": "Ardelyx",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -7893,7 +7893,7 @@
 "ARGX": {
 "backfilled": "2026-11-30",
 "name": "argenx SE",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -8011,7 +8011,7 @@
 "ARQT": {
 "backfilled": "2026-11-30",
 "name": "Arcutis Biotherapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -8265,7 +8265,7 @@
 "ARTV": {
 "backfilled": "2026-11-30",
 "name": "Artiva Biotherapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -8363,7 +8363,7 @@
 "ARVN": {
 "backfilled": "2026-11-30",
 "name": "Arvinas",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -8593,7 +8593,7 @@
 "ARWR": {
 "backfilled": "2026-11-30",
 "name": "Arrowhead Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -8661,7 +8661,7 @@
 "ASND": {
 "backfilled": "2026-11-30",
 "name": "Ascendis Pharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -8929,7 +8929,7 @@
 "ATAI": {
 "backfilled": "2026-11-30",
 "name": "AtaiBeckley",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -8957,7 +8957,7 @@
 "ATNM": {
 "backfilled": "2026-11-30",
 "name": "Actinium Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -8975,7 +8975,7 @@
 "ATOS": {
 "backfilled": "2026-11-30",
 "name": "Atossa Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -9093,7 +9093,7 @@
 "ATRA": {
 "backfilled": "2026-11-30",
 "name": "Atara Biotherapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -9221,7 +9221,7 @@
 "ATTO": {
 "backfilled": "2026-11-30",
 "name": "Attovia Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -9249,7 +9249,7 @@
 "AURA": {
 "backfilled": "2026-11-30",
 "name": "Aura Biosciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -9357,7 +9357,7 @@
 "AUTL": {
 "backfilled": "2026-11-30",
 "name": "Autolus Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -9623,7 +9623,7 @@
 "AVBP": {
 "backfilled": "2026-11-30",
 "name": "ArriVent BioPharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -9741,7 +9741,7 @@
 "AVIR": {
 "backfilled": "2026-11-30",
 "name": "Atea Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -9849,7 +9849,7 @@
 "AVLN": {
 "backfilled": "2026-11-30",
 "name": "Avalyn Pharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -9877,7 +9877,7 @@
 "AXGN": {
 "backfilled": "2026-11-30",
 "name": "Axogen",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8 a.m. ET",
@@ -10029,7 +10029,7 @@
 "AXSM": {
 "backfilled": "2026-11-30",
 "name": "Axsome Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -10267,21 +10267,21 @@
 "AZN": {
 "backfilled": "2026-11-30",
 "name": "AstraZeneca/Alexion",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "BAYRY": {
 "backfilled": "2026-11-30",
 "name": "Bayer",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "BBIO": {
 "backfilled": "2026-11-30",
 "name": "BridgeBio Pharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -10457,14 +10457,32 @@
 "BBOT": {
 "backfilled": "2026-11-30",
 "name": "BridgeBio Oncology Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
+"tracked": true
+},
+"BBTX": {
+"backfilled": "2026-12-15",
+"name": "Bambusa Therapeutics",
+"read": "2026-12-15",
+"releases": [
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-12-09 07:30",
+"site": "globenewswire.com",
+"stem": "Bambusa",
+"title": "Bambusa Therapeutics Reports Third Quarter 2026 Financial Results and Business Updates",
+"url": "https://www.globenewswire.com/news-release/2026/12/09/3418120/0/en/bambusa-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates.html"
+}
+],
 "tracked": true
 },
 "BCAB": {
 "backfilled": "2026-11-30",
 "name": "BioAtla",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -10554,7 +10572,7 @@
 "BCAX": {
 "backfilled": "2026-11-30",
 "name": "Bicara Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -10698,7 +10716,7 @@
 "BCDA": {
 "backfilled": "2026-11-30",
 "name": "BioCardia",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -10800,7 +10818,7 @@
 "BCRX": {
 "backfilled": "2026-11-30",
 "name": "BioCryst Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -11086,14 +11104,14 @@
 "BCTX": {
 "backfilled": "2026-11-30",
 "name": "BriaCell Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "BDTX": {
 "backfilled": "2026-11-30",
 "name": "Black Diamond Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -11211,7 +11229,7 @@
 "BEAM": {
 "backfilled": "2026-11-30",
 "name": "Beam Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -11339,7 +11357,7 @@
 "BFRI": {
 "backfilled": "2026-11-30",
 "name": "Biofrontera",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "10:00 a.m. ET",
@@ -11635,7 +11653,7 @@
 "BHVN": {
 "backfilled": "2026-11-30",
 "name": "Biohaven",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -11763,14 +11781,14 @@
 "BIIB": {
 "backfilled": "2026-11-30",
 "name": "Biogen",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "BIOA": {
 "backfilled": "2026-11-30",
 "name": "BioAge Labs",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -11848,14 +11866,14 @@
 "BIVI": {
 "backfilled": "2026-11-30",
 "name": "Biovie",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "BLSM": {
 "backfilled": "2026-11-30",
 "name": "BlossomHill Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -11883,7 +11901,7 @@
 "BLTE": {
 "backfilled": "2026-11-30",
 "name": "Belite Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -11981,7 +11999,7 @@
 "BMEA": {
 "backfilled": "2026-11-30",
 "name": "Biomea Fusion",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -12099,7 +12117,7 @@
 "BMRN": {
 "backfilled": "2026-11-30",
 "name": "Biomarin Pharmaceutical",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -12197,7 +12215,7 @@
 "BMY": {
 "backfilled": "2026-11-30",
 "name": "Bristol-Myers Squibb Company",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -12407,7 +12425,7 @@
 "BNTX": {
 "backfilled": "2026-11-30",
 "name": "BioNTech SE",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -12703,7 +12721,7 @@
 "BOLT": {
 "backfilled": "2026-11-30",
 "name": "Bolt Biotherapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -12811,7 +12829,7 @@
 "BRVE": {
 "backfilled": "2026-11-30",
 "name": "Braveheart Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -12839,7 +12857,7 @@
 "BSEM": {
 "backfilled": "2026-11-30",
 "name": "BioStem Technologies",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -13149,7 +13167,7 @@
 "BTAI": {
 "backfilled": "2026-11-30",
 "name": "BioXcel Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -13279,7 +13297,7 @@
 "BYSI": {
 "backfilled": "2026-11-30",
 "name": "BeyondSpring",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -13317,7 +13335,7 @@
 "CABA": {
 "backfilled": "2026-11-30",
 "name": "Cabaletta Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -13425,7 +13443,7 @@
 "CADL": {
 "backfilled": "2026-11-30",
 "name": "Candel Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -13533,7 +13551,7 @@
 "CALC": {
 "backfilled": "2026-11-30",
 "name": "CalciMedica",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -13621,14 +13639,14 @@
 "CAMRF": {
 "backfilled": "2026-12-07",
 "name": "Camurus",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "CANF": {
 "backfilled": "2026-11-30",
 "name": "Can-Fite BioPharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -13656,7 +13674,7 @@
 "CAPR": {
 "backfilled": "2026-11-30",
 "name": "Capricor Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -13871,7 +13889,7 @@
 "CASI": {
 "backfilled": "2026-11-30",
 "name": "CASI Pharmaceuticals, Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -13969,7 +13987,7 @@
 "CBIO": {
 "backfilled": "2026-11-30",
 "name": "Crescent Biopharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -14037,7 +14055,7 @@
 "CCCC": {
 "backfilled": "2026-11-30",
 "name": "C4 Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -14145,7 +14163,7 @@
 "CELC": {
 "backfilled": "2026-11-30",
 "name": "Celcuity",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -14431,7 +14449,7 @@
 "CERS": {
 "backfilled": "2026-11-30",
 "name": "Cerus",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -14697,7 +14715,7 @@
 "CGEM": {
 "backfilled": "2026-11-30",
 "name": "Cullinan Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -14795,7 +14813,7 @@
 "CGEN": {
 "backfilled": "2026-11-30",
 "name": "Compugen",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -15077,7 +15095,7 @@
 "CGON": {
 "backfilled": "2026-11-30",
 "name": "CG Oncology",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -15165,7 +15183,7 @@
 "CGTX": {
 "backfilled": "2026-11-30",
 "name": "Cognition Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -15287,7 +15305,7 @@
 "CHRS": {
 "backfilled": "2026-11-30",
 "name": "Coherus Oncology",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -15523,7 +15541,7 @@
 "CING": {
 "backfilled": "2026-11-30",
 "name": "Cingulate",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -15621,7 +15639,7 @@
 "CLDI": {
 "backfilled": "2026-11-30",
 "name": "Calidi Biotherapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -15729,7 +15747,7 @@
 "CLDX": {
 "backfilled": "2026-11-30",
 "name": "Celldex Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -15827,7 +15845,7 @@
 "CLLS": {
 "backfilled": "2026-11-30",
 "name": "Cellectis",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -16085,7 +16103,7 @@
 "CLRB": {
 "backfilled": "2026-11-30",
 "name": "Cellectar Biosciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -16323,14 +16341,14 @@
 "CLYD": {
 "backfilled": "2026-12-09",
 "name": "Clywedog Therapeutics Holdings",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "CLYM": {
 "backfilled": "2026-11-30",
 "name": "Climb Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -16418,14 +16436,14 @@
 "CMND": {
 "backfilled": "2026-11-30",
 "name": "Clearmind Medicine",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "CMPS": {
 "backfilled": "2026-11-30",
 "name": "COMPASS Pathways",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -16683,7 +16701,7 @@
 "CMPX": {
 "backfilled": "2026-11-30",
 "name": "Compass Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -16741,7 +16759,7 @@
 "CNTA": {
 "backfilled": "2026-11-30",
 "name": "Centessa Pharmaceuticals plc",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -16829,7 +16847,7 @@
 "CNTX": {
 "backfilled": "2026-11-30",
 "name": "Context Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -16947,7 +16965,7 @@
 "COAG": {
 "backfilled": "2026-11-30",
 "name": "Hemab Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -16979,7 +16997,7 @@
 "COCP": {
 "backfilled": "2026-11-30",
 "name": "Cocrystal Pharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -17047,7 +17065,7 @@
 "COGT": {
 "backfilled": "2026-11-30",
 "name": "Cogent Biosciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -17145,7 +17163,7 @@
 "CORT": {
 "backfilled": "2026-11-30",
 "name": "Corcept Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "5:00 p.m. ET",
@@ -17235,7 +17253,7 @@
 "COYA": {
 "backfilled": "2026-11-30",
 "name": "Coya Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -17323,7 +17341,7 @@
 "CRBP": {
 "backfilled": "2026-11-30",
 "name": "Corbus Pharmaceuticals Holdings",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -17381,7 +17399,7 @@
 "CRBU": {
 "backfilled": "2026-11-30",
 "name": "Caribou Biosciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -17479,7 +17497,7 @@
 "CRDF": {
 "backfilled": "2026-11-30",
 "name": "Cardiff Oncology",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -17577,7 +17595,7 @@
 "CRIS": {
 "backfilled": "2026-11-30",
 "name": "Curis",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -17860,7 +17878,7 @@
 "CRNX": {
 "backfilled": "2026-11-30",
 "name": "Crinetics Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -18108,7 +18126,7 @@
 "CRSP": {
 "backfilled": "2026-11-30",
 "name": "CRISPR Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -18226,7 +18244,7 @@
 "CRVO": {
 "backfilled": "2026-11-30",
 "name": "CervoMed",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -18314,7 +18332,7 @@
 "CRVS": {
 "backfilled": "2026-11-30",
 "name": "Corvus Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -18522,14 +18540,14 @@
 "CSLLY": {
 "backfilled": "2026-11-30",
 "name": "Csl",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "CSTL": {
 "backfilled": "2026-11-30",
 "name": "Castle Biosciences INC",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -18753,7 +18771,7 @@
 "CTMX": {
 "backfilled": "2026-11-30",
 "name": "CytomX Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "5:00 p.m. ET",
@@ -19010,7 +19028,7 @@
 "CTY": {
 "backfilled": "2026-11-30",
 "name": "City Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -19028,7 +19046,7 @@
 "CUE": {
 "backfilled": "2026-11-30",
 "name": "Cue Biopharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -19146,7 +19164,7 @@
 "CYTK": {
 "backfilled": "2026-11-30",
 "name": "Cytokinetics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -19261,10 +19279,166 @@
 ],
 "tracked": true
 },
+"DBVT": {
+"backfilled": "2026-12-15",
+"name": "DBV Technologies",
+"read": "2026-12-15",
+"releases": [
+{
+"call_time": "5:00 p.m. ET",
+"kind": "schedule",
+"period": "Full Year 2023",
+"period_key": "2023FY",
+"published_et": "2024-03-04 16:30",
+"report_date": "2024-03-07",
+"site": "globenewswire.com",
+"stem": "DBV",
+"timing": null,
+"timing_words": null,
+"title": "DBV Technologies to Report Full Year 2023 Financial Results and Business Update on March 7, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/03/04/2840000/0/en/DBV-Technologies-to-Report-Full-Year-2023-Financial-Results-and-Business-Update-on-March-7-2024.html"
+},
+{
+"kind": "results",
+"period": "Full Year 2023",
+"period_key": "2023FY",
+"published_et": "2024-03-07 16:30",
+"site": "globenewswire.com",
+"stem": "DBV",
+"title": "DBV Technologies Reports Full Year 2023 Financial Results and Business Update",
+"url": "https://www.globenewswire.com/news-release/2024/03/07/2842787/0/en/DBV-Technologies-Reports-Full-Year-2023-Financial-Results-and-Business-Update.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-07 16:30",
+"site": "globenewswire.com",
+"stem": "DBV",
+"title": "DBV Technologies Reports First Quarter 2024 Financial Results and Business Update",
+"url": "https://www.globenewswire.com/news-release/2024/05/07/2877278/0/en/DBV-Technologies-Reports-First-Quarter-2024-Financial-Results-and-Business-Update.html"
+},
+{
+"call_time": "5:30 p.m. ET",
+"kind": "schedule",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-07-29 01:30",
+"report_date": "2024-07-30",
+"site": "globenewswire.com",
+"stem": "DBV",
+"timing": null,
+"timing_words": null,
+"title": "DBV Technologies to Report Second Quarter 2024 Financial Results and Business Update on July 30, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/07/29/2920008/0/en/DBV-Technologies-to-Report-Second-Quarter-2024-Financial-Results-and-Business-Update-on-July-30-2024.html"
+},
+{
+"day_of": "https://www.globenewswire.com/news-release/2024/07/29/2920008/0/en/DBV-Technologies-to-Report-Second-Quarter-2024-Financial-Results-and-Business-Update-on-July-30-2024.html",
+"kind": "results",
+"period": "Second Quarter",
+"period_key": "2024Q2",
+"published_et": "2024-07-30 16:30",
+"site": "globenewswire.com",
+"stem": "DBV",
+"title": "DBV Technologies Provides Updates on the Viaskin Peanut Program in Children and Toddlers and Reports Second Quarter and Half-Year 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/07/30/2921422/0/en/DBV-Technologies-Provides-Updates-on-the-Viaskin-Peanut-Program-in-Children-and-Toddlers-and-Reports-Second-Quarter-and-Half-Year-2024-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-06 16:30",
+"site": "globenewswire.com",
+"stem": "DBV",
+"title": "DBV Technologies Reports Third Quarter 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/11/06/2976126/0/en/DBV-Technologies-Reports-Third-Quarter-2024-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-04-30 16:00",
+"site": "globenewswire.com",
+"stem": "DBV",
+"title": "DBV Technologies Reports First Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/04/30/3071803/0/en/DBV-Technologies-Reports-First-Quarter-2025-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Full Year 2025",
+"period_key": "2025FY",
+"published_et": "2026-03-26 17:06",
+"site": "globenewswire.com",
+"stem": "DBV",
+"title": "DBV Technologies Reports Full Year 2025 Financial Results and Business Update",
+"url": "https://www.globenewswire.com/news-release/2026/03/26/3263464/0/en/DBV-Technologies-Reports-Full-Year-2025-Financial-Results-and-Business-Update.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-04-30 16:30",
+"site": "globenewswire.com",
+"stem": "DBV",
+"title": "DBV Technologies Reports First Quarter 2026 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/04/30/3285516/0/en/DBV-Technologies-Reports-First-Quarter-2026-Financial-Results.html"
+},
+{
+"call_time": "5:00 p.m. ET",
+"kind": "schedule",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-07-14 16:30",
+"report_date": "2026-07-16",
+"site": "globenewswire.com",
+"stem": "DBV",
+"timing": null,
+"timing_words": null,
+"title": "DBV Technologies to Report Second Quarter 2026 Financial Results and Business Update on July 16, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/07/14/3327300/0/en/DBV-Technologies-to-Report-Second-Quarter-2026-Financial-Results-and-Business-Update-on-July-16-2026.html"
+},
+{
+"day_of": "https://www.globenewswire.com/news-release/2026/07/14/3327300/0/en/DBV-Technologies-to-Report-Second-Quarter-2026-Financial-Results-and-Business-Update-on-July-16-2026.html",
+"kind": "results",
+"period": "Second Quarter",
+"period_key": "2026Q2",
+"published_et": "2026-07-16 16:01",
+"site": "globenewswire.com",
+"stem": "DBV",
+"title": "DBV Technologies Reports Second Quarter and Half-Year 2026 Financial Results and Business Update",
+"url": "https://www.globenewswire.com/news-release/2026/07/16/3328779/0/en/DBV-Technologies-Reports-Second-Quarter-and-Half-Year-2026-Financial-Results-and-Business-Update.html"
+},
+{
+"call_time": "5:00 p.m. ET",
+"kind": "schedule",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-10-27 16:30",
+"report_date": "2026-10-28",
+"site": "globenewswire.com",
+"stem": "DBV",
+"timing": null,
+"timing_words": null,
+"title": "DBV Technologies to Report Third Quarter 2026 Financial Results and Business Update on October 28, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/10/27/3389661/0/en/dbv-technologies-to-report-third-quarter-2026-financial-results-and-business-update-on-october-28-2026.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-10-28 16:47",
+"site": "globenewswire.com",
+"stem": "DBV",
+"title": "DBV Technologies Reports Third Quarter 2026 Financial Results and Business Update",
+"url": "https://www.globenewswire.com/news-release/2026/10/28/3390796/0/en/dbv-technologies-reports-third-quarter-2026-financial-results-and-business-update.html"
+}
+],
+"tracked": true
+},
 "DFTX": {
 "backfilled": "2026-11-30",
 "name": "Definium Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -19340,7 +19514,7 @@
 "DNLI": {
 "backfilled": "2026-11-30",
 "name": "Denali Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -19496,7 +19670,7 @@
 "DNTH": {
 "backfilled": "2026-11-30",
 "name": "Dianthus Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -19534,7 +19708,7 @@
 "DSGN": {
 "backfilled": "2026-11-30",
 "name": "Design Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -19662,7 +19836,7 @@
 "DSNKY": {
 "backfilled": "2026-11-30",
 "name": "Daiichi Sankyo Company, Limited",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -19690,7 +19864,7 @@
 "DTIL": {
 "backfilled": "2026-11-30",
 "name": "Precision BioSciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -19976,7 +20150,7 @@
 "DWTX": {
 "backfilled": "2026-11-30",
 "name": "Dogwood Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -20120,7 +20294,7 @@
 "DYN": {
 "backfilled": "2026-11-30",
 "name": "Dyne Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -20238,7 +20412,7 @@
 "EBS": {
 "backfilled": "2026-11-30",
 "name": "Emergent BioSolutions",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -20454,7 +20628,7 @@
 "EDIT": {
 "backfilled": "2026-11-30",
 "name": "Editas Medicine",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -20610,7 +20784,7 @@
 "EIKN": {
 "backfilled": "2026-11-30",
 "name": "Eikon Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -20658,7 +20832,7 @@
 "ELTX": {
 "backfilled": "2026-11-30",
 "name": "Elicio Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -20766,7 +20940,7 @@
 "ELVN": {
 "backfilled": "2026-11-30",
 "name": "Enliven Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -20804,7 +20978,7 @@
 "ENGN": {
 "backfilled": "2026-11-30",
 "name": "enGene Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -20822,7 +20996,7 @@
 "ENTA": {
 "backfilled": "2026-11-30",
 "name": "Enanta Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -20860,7 +21034,7 @@
 "EPRX": {
 "backfilled": "2026-12-07",
 "name": "Eupraxia Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -20978,7 +21152,7 @@
 "EQ": {
 "backfilled": "2026-11-30",
 "name": "Equillium",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -21066,7 +21240,7 @@
 "ERAS": {
 "backfilled": "2026-11-30",
 "name": "Erasca",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -21194,14 +21368,14 @@
 "ESLA": {
 "backfilled": "2026-11-30",
 "name": "Estrella Immunopharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "ETON": {
 "backfilled": "2026-11-30",
 "name": "Eton Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -21497,7 +21671,7 @@
 "EVMN": {
 "backfilled": "2026-11-30",
 "name": "Evommune",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -21555,7 +21729,7 @@
 "EWTX": {
 "backfilled": "2026-11-30",
 "name": "Edgewise Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -21643,7 +21817,7 @@
 "EXEL": {
 "backfilled": "2026-11-30",
 "name": "Exelixis",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -21891,7 +22065,7 @@
 "EYPT": {
 "backfilled": "2026-11-30",
 "name": "EyePoint",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -22111,7 +22285,7 @@
 "FBIO": {
 "backfilled": "2026-11-30",
 "name": "Fortress Biotech",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -22209,14 +22383,14 @@
 "FDMT": {
 "backfilled": "2026-11-30",
 "name": "4D Molecular Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "FTH": {
 "backfilled": "2026-11-30",
 "name": "Faeth Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -22244,7 +22418,7 @@
 "GERN": {
 "backfilled": "2026-11-30",
 "name": "Geron",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -22506,7 +22680,7 @@
 "GHRS": {
 "backfilled": "2026-11-30",
 "name": "GH Research",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -22634,7 +22808,7 @@
 "GILD": {
 "backfilled": "2026-11-30",
 "name": "Gilead Sciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -22854,7 +23028,7 @@
 "GKOS": {
 "backfilled": "2026-11-30",
 "name": "GLAUKOS",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -23106,7 +23280,7 @@
 "GLPG": {
 "backfilled": "2026-11-30",
 "name": "Galapagos N.V.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -23174,14 +23348,14 @@
 "GLSI": {
 "backfilled": "2026-11-30",
 "name": "Greenwich LifeSciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "GLUE": {
 "backfilled": "2026-11-30",
 "name": "Monte Rosa Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -23313,7 +23487,7 @@
 "GMAB": {
 "backfilled": "2026-11-30",
 "name": "Genmab",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -23381,7 +23555,7 @@
 "GOSS": {
 "backfilled": "2026-11-30",
 "name": "Gossamer Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -23493,7 +23667,7 @@
 "GPCR": {
 "backfilled": "2026-11-30",
 "name": "Structure Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -23561,28 +23735,28 @@
 "GRCE": {
 "backfilled": "2026-11-30",
 "name": "Grace Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "GRFS": {
 "backfilled": "2026-11-30",
 "name": "Grifols",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "GSK": {
 "backfilled": "2026-11-30",
 "name": "GSK plc",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "GUTS": {
 "backfilled": "2026-11-30",
 "name": "Fractyl Health",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -23844,7 +24018,7 @@
 "HALO": {
 "backfilled": "2026-11-30",
 "name": "Halozyme Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -24142,7 +24316,7 @@
 "HCWB": {
 "backfilled": "2026-11-30",
 "name": "HCW Biologics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -24260,7 +24434,7 @@
 "HELP": {
 "backfilled": "2026-11-30",
 "name": "Helus Pharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -24308,7 +24482,7 @@
 "HNSBF": {
 "backfilled": "2026-12-07",
 "name": "Hansa Biopharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -24336,14 +24510,14 @@
 "HOTH": {
 "backfilled": "2026-11-30",
 "name": "Hoth Therapeutics, Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "HOWL": {
 "backfilled": "2026-11-30",
 "name": "Werewolf Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -24451,7 +24625,7 @@
 "HRMY": {
 "backfilled": "2026-11-30",
 "name": "Harmony Biosciences Holdings",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -24637,10 +24811,234 @@
 ],
 "tracked": true
 },
+"HROW": {
+"backfilled": "2026-12-15",
+"name": "Harrow",
+"read": "2026-12-15",
+"releases": [
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Fourth Quarter and Year-End 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-03-05 07:00",
+"report_date": "2024-03-19",
+"site": "businesswire.com",
+"stem": "Harrow",
+"timing": "after_close",
+"timing_words": "after the market close",
+"title": "Harrow Will Release Fourth Quarter and Year-End 2023 Financial Results After Market Close on March 19, 2024",
+"url": "https://www.businesswire.com/news/home/20240305397352/en/Harrow-Will-Release-Fourth-Quarter-and-Year-End-2023-Financial-Results-After-Market-Close-on-March-19-2024/"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Year-End 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-03-19 17:45",
+"site": "businesswire.com",
+"stem": "Harrow",
+"title": "Harrow Announces Fourth Quarter and Year-End 2023 Financial Results",
+"url": "https://www.businesswire.com/news/home/20240319708486/en/Harrow-Announces-Fourth-Quarter-and-Year-End-2023-Financial-Results/"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-04-25 07:00",
+"report_date": "2024-05-13",
+"site": "businesswire.com",
+"stem": "Harrow",
+"timing": "after_close",
+"timing_words": "after the market close",
+"title": "Harrow Will Release First Quarter 2024 Financial Results After Market Close on May 13, 2024",
+"url": "https://www.businesswire.com/news/home/20240425737701/en/Harrow-Will-Release-First-Quarter-2024-Financial-Results-After-Market-Close-on-May-13-2024/"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-13 16:01",
+"site": "businesswire.com",
+"stem": "Harrow",
+"title": "Harrow Announces First Quarter 2024 Financial Results",
+"url": "https://www.businesswire.com/news/home/20240513953027/en/Harrow-Announces-First-Quarter-2024-Financial-Results/"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-13 16:34",
+"site": "businesswire.com",
+"stem": "Harrow",
+"title": "Harrow Announces Third Quarter 2024 Financial Results",
+"url": "https://www.businesswire.com/news/home/20241113897614/en/Harrow-Announces-Third-Quarter-2024-Financial-Results/"
+},
+{
+"kind": "results",
+"period": "Fourth-Quarter and Year-End 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-03-27 16:01",
+"site": "businesswire.com",
+"stem": "Harrow",
+"title": "Harrow Announces Fourth-Quarter and Year-End 2024 Audited Financial Results",
+"url": "https://www.businesswire.com/news/home/20250327714911/en/Harrow-Announces-Fourth-Quarter-and-Year-End-2024-Audited-Financial-Results/"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-05 07:00",
+"report_date": "2025-05-08",
+"site": "businesswire.com",
+"stem": "Harrow",
+"timing": "after_close",
+"timing_words": "after the market close",
+"title": "Harrow to Report First Quarter 2025 Financial Results After Market Close on May 8, 2025",
+"url": "https://www.businesswire.com/news/home/20250505394043/en/Harrow-to-Report-First-Quarter-2025-Financial-Results-After-Market-Close-on-May-8-2025/"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-07-29 07:00",
+"report_date": "2025-08-11",
+"site": "globenewswire.com",
+"stem": "Harrow",
+"timing": "after_close",
+"timing_words": "after the market close",
+"title": "Harrow To Report Second Quarter 2025 Financial Results After Market Close on August 11, 2025",
+"url": "https://www.globenewswire.com/news-release/2025/07/29/3123103/0/en/Harrow-To-Report-Second-Quarter-2025-Financial-Results-After-Market-Close-on-August-11-2025.html"
+},
+{
+"kind": "results",
+"period": "Second-Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-11 16:01",
+"site": "globenewswire.com",
+"stem": "Harrow",
+"title": "Harrow Announces Second-Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/08/11/3131214/0/en/Harrow-Announces-Second-Quarter-2025-Financial-Results.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-10-27 07:00",
+"report_date": "2025-11-10",
+"site": "globenewswire.com",
+"stem": "Harrow",
+"timing": "after_close",
+"timing_words": "After Market Close",
+"title": "Harrow To Report Third Quarter 2025 Financial Results After Market Close on November 10, 2025",
+"url": "https://www.globenewswire.com/news-release/2025/10/27/3174429/0/en/Harrow-To-Report-Third-Quarter-2025-Financial-Results-After-Market-Close-on-November-10-2025.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-10 16:05",
+"site": "globenewswire.com",
+"stem": "Harrow",
+"title": "Harrow Announces Third Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/11/10/3185049/0/en/Harrow-Announces-Third-Quarter-2025-Financial-Results.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Fourth Quarter and Year-End 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-02-18 07:00",
+"report_date": "2026-03-02",
+"site": "globenewswire.com",
+"stem": "Harrow",
+"timing": "after_close",
+"timing_words": "after the market close",
+"title": "Harrow To Report Fourth Quarter and Year-End 2025 Financial Results After Market Close on March 2, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/02/18/3240050/0/en/Harrow-To-Report-Fourth-Quarter-and-Year-End-2025-Financial-Results-After-Market-Close-on-March-2-2026.html"
+},
+{
+"kind": "results",
+"period": "Q4 and Full-Year 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-03-02 16:05",
+"site": "globenewswire.com",
+"stem": "Harrow",
+"title": "Harrow Announces Q4 and Full-Year 2025 Financial Results and 2026 Financial Guidance",
+"url": "https://www.globenewswire.com/news-release/2026/03/02/3247864/0/en/Harrow-Announces-Q4-and-Full-Year-2025-Financial-Results-and-2026-Financial-Guidance.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-04-27 07:00",
+"report_date": "2026-05-11",
+"site": "globenewswire.com",
+"stem": "Harrow",
+"timing": "after_close",
+"timing_words": "after the market close",
+"title": "Harrow To Report First Quarter 2026 Financial Results After Market Close on May 11, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/04/27/3281477/0/en/harrow-to-report-first-quarter-2026-financial-results-after-market-close-on-may-11-2026.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-11 16:05",
+"site": "globenewswire.com",
+"stem": "Harrow",
+"title": "Harrow Announces First Quarter 2026 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/05/11/3292306/0/en/Harrow-Announces-First-Quarter-2026-Financial-Results.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-07-27 07:00",
+"report_date": "2026-08-10",
+"site": "globenewswire.com",
+"stem": "Harrow",
+"timing": "after_close",
+"timing_words": "After Market Close",
+"title": "Harrow To Report Second Quarter 2026 Financial Results After Market Close on August 10, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/07/27/3333365/0/en/Harrow-To-Report-Second-Quarter-2026-Financial-Results-After-Market-Close-on-August-10-2026.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-10-26 07:00",
+"report_date": "2026-11-09",
+"site": "globenewswire.com",
+"stem": "Harrow",
+"timing": "after_close",
+"timing_words": "after the market close",
+"title": "Harrow To Report Third Quarter 2026 Financial Results After Market Close on November 9, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/10/26/3387968/0/en/harrow-to-report-third-quarter-2026-financial-results-after-market-close-on-november-9-2026.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-09 16:02",
+"site": "globenewswire.com",
+"stem": "Harrow",
+"title": "Harrow Announces Third Quarter 2026 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/11/09/3398928/0/en/harrow-announces-third-quarter-2026-financial-results.html"
+}
+],
+"tracked": true
+},
 "HUMA": {
 "backfilled": "2026-11-30",
 "name": "Humacyte",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -24831,7 +25229,7 @@
 "IBIO": {
 "backfilled": "2026-11-30",
 "name": "iBio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -24909,7 +25307,7 @@
 "IBRX": {
 "backfilled": "2026-11-30",
 "name": "ImmunityBio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -24937,7 +25335,7 @@
 "IDYA": {
 "backfilled": "2026-11-30",
 "name": "IDEAYA Biosciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -25065,7 +25463,7 @@
 "IKT": {
 "backfilled": "2026-11-30",
 "name": "Inhibikase Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -25177,7 +25575,7 @@
 "ILMN": {
 "backfilled": "2026-11-30",
 "name": "Illumina",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -25463,7 +25861,7 @@
 "IMA": {
 "backfilled": "2026-11-30",
 "name": "ImageneBio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -25521,14 +25919,14 @@
 "IMMP": {
 "backfilled": "2026-11-30",
 "name": "IMMUTEP",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "IMMX": {
 "backfilled": "2026-11-30",
 "name": "Immix Biopharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -25546,7 +25944,7 @@
 "IMNM": {
 "backfilled": "2026-11-30",
 "name": "Immunome",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -25634,7 +26032,7 @@
 "IMRX": {
 "backfilled": "2026-11-30",
 "name": "Immuneering",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -25762,7 +26160,7 @@
 "IMTX": {
 "backfilled": "2026-11-30",
 "name": "Immatics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -25880,7 +26278,7 @@
 "IMUX": {
 "backfilled": "2026-11-30",
 "name": "Immunic",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -26035,7 +26433,7 @@
 "IMVT": {
 "backfilled": "2026-11-30",
 "name": "Immunovant",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -26087,7 +26485,7 @@
 "INAB": {
 "backfilled": "2026-12-08",
 "name": "IN8bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -26185,7 +26583,7 @@
 "INBX": {
 "backfilled": "2026-11-30",
 "name": "Inhibrx Biosciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -26303,7 +26701,7 @@
 "INCY": {
 "backfilled": "2026-11-30",
 "name": "Incyte",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -26375,7 +26773,7 @@
 "INDP": {
 "backfilled": "2026-11-30",
 "name": "Indaptus Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -26473,7 +26871,7 @@
 "INDV": {
 "backfilled": "2026-11-30",
 "name": "Indivior Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -26635,7 +27033,7 @@
 "INO": {
 "backfilled": "2026-11-30",
 "name": "Inovio Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -26931,7 +27329,7 @@
 "INSM": {
 "backfilled": "2026-11-30",
 "name": "INSMED",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -27213,14 +27611,14 @@
 "INTE": {
 "backfilled": "2026-11-30",
 "name": "Integral Acquisition Corporation 1",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "INTS": {
 "backfilled": "2026-11-30",
 "name": "Intensity Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -27356,7 +27754,7 @@
 "INVA": {
 "backfilled": "2026-11-30",
 "name": "Innoviva",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -27444,7 +27842,7 @@
 "IONI": {
 "backfilled": "2026-11-30",
 "name": "I-ON Digital",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -27472,7 +27870,7 @@
 "IONS": {
 "backfilled": "2026-11-30",
 "name": "Ionis Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -27604,7 +28002,7 @@
 "IOVA": {
 "backfilled": "2026-11-30",
 "name": "Iovance Biotherapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -27826,7 +28224,7 @@
 "IPHA": {
 "backfilled": "2026-11-30",
 "name": "Innate Pharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -27944,7 +28342,7 @@
 "IPSC": {
 "backfilled": "2026-11-30",
 "name": "Century Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -28062,14 +28460,14 @@
 "IPSEY": {
 "backfilled": "2026-11-30",
 "name": "Ipsen S.A.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "IRD": {
 "backfilled": "2026-11-30",
 "name": "Opus Genetics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -28147,7 +28545,7 @@
 "IRLA": {
 "backfilled": "2026-11-30",
 "name": "IRulya Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -28165,7 +28563,7 @@
 "IRON": {
 "backfilled": "2026-11-30",
 "name": "Disc Medicine",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -28253,7 +28651,7 @@
 "IRWD": {
 "backfilled": "2026-11-30",
 "name": "Ironwood Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -28321,7 +28719,7 @@
 "IVA": {
 "backfilled": "2026-11-30",
 "name": "Inventiva",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -28399,14 +28797,14 @@
 "IVEVF": {
 "backfilled": "2026-11-30",
 "name": "Inventiva",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "IVVD": {
 "backfilled": "2026-11-30",
 "name": "Invivyd",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -28534,14 +28932,14 @@
 "IXHL": {
 "backfilled": "2026-11-30",
 "name": "Incannex Healthcare",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "JAGX": {
 "backfilled": "2026-11-30",
 "name": "Jaguar Health",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -28579,7 +28977,7 @@
 "JANX": {
 "backfilled": "2026-11-30",
 "name": "Janux Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -28667,7 +29065,7 @@
 "JAZZ": {
 "backfilled": "2026-11-30",
 "name": "Jazz Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -28809,7 +29207,7 @@
 "JBIO": {
 "backfilled": "2026-11-30",
 "name": "Jade Biosciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -28887,7 +29285,7 @@
 "JNJ": {
 "backfilled": "2026-11-30",
 "name": "Johnson & Johnson",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -29005,7 +29403,7 @@
 "JSPR": {
 "backfilled": "2026-11-30",
 "name": "Jasper Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -29133,7 +29531,7 @@
 "KALV": {
 "backfilled": "2026-11-30",
 "name": "KalVista Pharmaceuticals, Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -29185,7 +29583,7 @@
 "KARD": {
 "backfilled": "2026-11-30",
 "name": "Kardigan",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -29213,7 +29611,7 @@
 "KLRA": {
 "backfilled": "2026-11-30",
 "name": "Kailera Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -29251,7 +29649,7 @@
 "KLRS": {
 "backfilled": "2026-11-30",
 "name": "Kalaris Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -29329,7 +29727,7 @@
 "KOD": {
 "backfilled": "2026-11-30",
 "name": "Kodiak Sciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -29471,7 +29869,7 @@
 "KPTI": {
 "backfilled": "2026-11-30",
 "name": "Karyopharm Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -29743,7 +30141,7 @@
 "KROS": {
 "backfilled": "2026-11-30",
 "name": "Keros Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -29861,7 +30259,7 @@
 "KRRO": {
 "backfilled": "2026-11-30",
 "name": "Korro Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -29969,7 +30367,7 @@
 "KRYS": {
 "backfilled": "2026-11-30",
 "name": "Krystal Biotech",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -30159,7 +30557,7 @@
 "KURA": {
 "backfilled": "2026-11-30",
 "name": "Kura Oncology",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -30435,7 +30833,7 @@
 "KYMR": {
 "backfilled": "2026-11-30",
 "name": "Kymera Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -30635,7 +31033,7 @@
 "KYNB": {
 "backfilled": "2026-11-30",
 "name": "Kyntra Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "5:00 p.m. ET",
@@ -30725,7 +31123,7 @@
 "KYTX": {
 "backfilled": "2026-11-30",
 "name": "Kyverna Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -30853,14 +31251,14 @@
 "KZIA": {
 "backfilled": "2026-11-30",
 "name": "Kazia Therapeutics LTD",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "LBRX": {
 "backfilled": "2026-11-30",
 "name": "LB Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -30918,7 +31316,7 @@
 "LEGN": {
 "backfilled": "2026-11-30",
 "name": "Legend Biotech",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -31016,7 +31414,7 @@
 "LENZ": {
 "backfilled": "2026-11-30",
 "name": "LENZ Therapeutics, Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -31226,14 +31624,14 @@
 "LEXX": {
 "backfilled": "2026-11-30",
 "name": "Lexaria Bioscience",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "LGND": {
 "backfilled": "2026-11-30",
 "name": "Ligand Pharmaceuticals INC",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -31475,7 +31873,7 @@
 "LLY": {
 "backfilled": "2026-11-30",
 "name": "ELI Lilly & Co",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -31593,7 +31991,7 @@
 "LNTH": {
 "backfilled": "2026-11-30",
 "name": "Lantheus Holdings",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -31681,7 +32079,7 @@
 "LONA": {
 "backfilled": "2026-11-30",
 "name": "LeonaBio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -31729,7 +32127,7 @@
 "LPCN": {
 "backfilled": "2026-11-30",
 "name": "Lipocine",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -31857,7 +32255,7 @@
 "LQDA": {
 "backfilled": "2026-11-30",
 "name": "Liquidia",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -32077,7 +32475,7 @@
 "LSTA": {
 "backfilled": "2026-11-30",
 "name": "Lisata Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -32239,7 +32637,7 @@
 "LTGO": {
 "backfilled": "2026-11-30",
 "name": "Latigo Biotherapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -32267,7 +32665,7 @@
 "LTRN": {
 "backfilled": "2026-11-30",
 "name": "Lantern Pharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -32511,7 +32909,7 @@
 "LXEO": {
 "backfilled": "2026-11-30",
 "name": "Lexeo Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -32653,7 +33051,7 @@
 "LXRX": {
 "backfilled": "2026-11-30",
 "name": "Lexicon Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -32897,7 +33295,7 @@
 "LYEL": {
 "backfilled": "2026-11-30",
 "name": "Lyell Immunopharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -33005,14 +33403,14 @@
 "MAIA": {
 "backfilled": "2026-11-30",
 "name": "MAIA Biotechnology, Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "MANE": {
 "backfilled": "2026-11-30",
 "name": "Veradermics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -33060,7 +33458,7 @@
 "MAZE": {
 "backfilled": "2026-11-30",
 "name": "Maze Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -33148,7 +33546,7 @@
 "MBRX": {
 "backfilled": "2026-11-30",
 "name": "Moleculin Biotech",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -33346,7 +33744,7 @@
 "MBX": {
 "backfilled": "2026-11-30",
 "name": "MBX Biosciences, Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -33424,7 +33822,7 @@
 "MDGL": {
 "backfilled": "2026-11-30",
 "name": "Madrigal Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -33668,7 +34066,7 @@
 "MESO": {
 "backfilled": "2026-11-30",
 "name": "Mesoblast",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -33696,7 +34094,7 @@
 "MGNX": {
 "backfilled": "2026-11-30",
 "name": "MacroGenics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -33865,7 +34263,7 @@
 "MGTX": {
 "backfilled": "2026-11-30",
 "name": "MeiraGTx Holdings",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -33983,7 +34381,7 @@
 "MIRM": {
 "backfilled": "2026-11-30",
 "name": "Mirum Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -34095,7 +34493,7 @@
 "MIST": {
 "backfilled": "2026-11-30",
 "name": "Milestone Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -34279,14 +34677,14 @@
 "MKKGY": {
 "backfilled": "2026-11-30",
 "name": "Merck KGaA (EMD Serono)",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "MLTX": {
 "backfilled": "2026-11-30",
 "name": "MoonLake Immunotherapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -34364,7 +34762,7 @@
 "MLYS": {
 "backfilled": "2026-11-30",
 "name": "Mineralys Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -34608,7 +35006,7 @@
 "MNKD": {
 "backfilled": "2026-11-30",
 "name": "MannKind",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -34796,14 +35194,14 @@
 "MNOV": {
 "backfilled": "2026-11-30",
 "name": "Medicinova",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "MOLN": {
 "backfilled": "2026-11-30",
 "name": "Molecular Partners",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -34866,7 +35264,7 @@
 "MPLT": {
 "backfilled": "2026-11-30",
 "name": "MapLight Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -34914,7 +35312,7 @@
 "MRK": {
 "backfilled": "2026-11-30",
 "name": "Merck & Co.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -34962,7 +35360,7 @@
 "MRKR": {
 "backfilled": "2026-11-30",
 "name": "Marker Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -35010,7 +35408,7 @@
 "MRNA": {
 "backfilled": "2026-11-30",
 "name": "Moderna",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -35286,14 +35684,14 @@
 "MSLE": {
 "backfilled": "2026-11-30",
 "name": "Satellos Bioscience",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "MTVA": {
 "backfilled": "2026-11-30",
 "name": "MetaVia",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -35361,7 +35759,7 @@
 "MYGN": {
 "backfilled": "2026-11-30",
 "name": "Myriad Genetics INC",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -35581,7 +35979,7 @@
 "NAMS": {
 "backfilled": "2026-11-30",
 "name": "NewAmsterdam Pharma Company",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -35619,7 +36017,7 @@
 "NBTX": {
 "backfilled": "2026-11-30",
 "name": "Nanobiotix",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -35657,7 +36055,7 @@
 "NERV": {
 "backfilled": "2026-11-30",
 "name": "Minerva Neurosciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -35765,7 +36163,7 @@
 "NGNE": {
 "backfilled": "2026-11-30",
 "name": "Neurogene",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -35890,10 +36288,17 @@
 ],
 "tracked": true
 },
+"NICXF": {
+"backfilled": "2026-12-15",
+"name": "Nicox",
+"read": "2026-12-15",
+"releases": [],
+"tracked": true
+},
 "NKTR": {
 "backfilled": "2026-11-30",
 "name": "Nektar Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -36133,7 +36538,7 @@
 "NMRA": {
 "backfilled": "2026-11-30",
 "name": "Neumora Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -36293,7 +36698,7 @@
 "NRIX": {
 "backfilled": "2026-11-30",
 "name": "Nurix Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -36421,7 +36826,7 @@
 "NSRX": {
 "backfilled": "2026-11-30",
 "name": "Nasus Pharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -36439,7 +36844,7 @@
 "NTLA": {
 "backfilled": "2026-11-30",
 "name": "Intellia Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -36537,7 +36942,7 @@
 "NUVB": {
 "backfilled": "2026-11-30",
 "name": "Nuvation Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -36733,7 +37138,7 @@
 "NUVL": {
 "backfilled": "2026-11-30",
 "name": "Nuvalent",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -36841,7 +37246,7 @@
 "NVAX": {
 "backfilled": "2026-11-30",
 "name": "Novavax INC",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -37067,7 +37472,7 @@
 "NVCR": {
 "backfilled": "2026-11-30",
 "name": "NovoCure",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -37245,7 +37650,7 @@
 "NVCT": {
 "backfilled": "2026-11-30",
 "name": "Nuvectis Pharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -37357,21 +37762,21 @@
 "NVO": {
 "backfilled": "2026-11-30",
 "name": "Novo Nordisk",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "NVS": {
 "backfilled": "2026-11-30",
 "name": "Novartis Ag",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "OBX": {
 "backfilled": "2026-11-30",
 "name": "Obsidian Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -37389,7 +37794,7 @@
 "OCGN": {
 "backfilled": "2026-11-30",
 "name": "Ocugen",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -37643,7 +38048,7 @@
 "OCS": {
 "backfilled": "2026-11-30",
 "name": "Oculis Holding",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -37831,7 +38236,7 @@
 "OCUL": {
 "backfilled": "2026-11-30",
 "name": "Ocular Therapeutix",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -37979,7 +38384,7 @@
 "ODTX": {
 "backfilled": "2026-11-30",
 "name": "Odyssey Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -38017,14 +38422,14 @@
 "OGEN": {
 "backfilled": "2026-11-30",
 "name": "Oragenics INC",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "OGN": {
 "backfilled": "2026-11-30",
 "name": "Organon & Co.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -38164,7 +38569,7 @@
 "OLMA": {
 "backfilled": "2026-11-30",
 "name": "Olema Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -38272,7 +38677,7 @@
 "OMER": {
 "backfilled": "2026-11-30",
 "name": "Omeros",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -38436,7 +38841,7 @@
 "ONC": {
 "backfilled": "2026-11-30",
 "name": "BeOne Medicines",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -38588,7 +38993,7 @@
 "ONCY": {
 "backfilled": "2026-11-30",
 "name": "Oncolytics Biotech",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -38643,10 +39048,276 @@
 ],
 "tracked": true
 },
+"ORGO": {
+"backfilled": "2026-12-15",
+"name": "Organogenesis Holdings",
+"read": "2026-12-15",
+"releases": [
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Fourth Quarter and Fiscal Year 2023",
+"period_key": "FY2023Q4",
+"published_et": "2024-02-08 16:05",
+"report_date": "2024-02-29",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"timing": "after_close",
+"timing_words": "after the market closes",
+"title": "Organogenesis Holdings Inc. to Report Fourth Quarter and Fiscal Year 2023 Financial Results on February 29, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/02/08/2826435/0/en/Organogenesis-Holdings-Inc-to-Report-Fourth-Quarter-and-Fiscal-Year-2023-Financial-Results-on-February-29-2024.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter 2023",
+"period_key": "2023Q4",
+"published_et": "2024-02-29 16:05",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"title": "Organogenesis Holdings Inc. Reports Fourth Quarter 2023 and Fiscal Year 2023 Financial Results; Introduces Fiscal Year 2024 Guidance",
+"url": "https://www.globenewswire.com/news-release/2024/02/29/2838395/0/en/Organogenesis-Holdings-Inc-Reports-Fourth-Quarter-2023-and-Fiscal-Year-2023-Financial-Results-Introduces-Fiscal-Year-2024-Guidance.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "First Quarter of Fiscal Year 2024",
+"period_key": "FY2024Q1",
+"published_et": "2024-04-16 07:30",
+"report_date": "2024-05-09",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"timing": "after_close",
+"timing_words": "after the market closes",
+"title": "Organogenesis Holdings Inc. to Report First Quarter of Fiscal Year 2024 Financial Results on May 9, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/04/16/2863491/0/en/Organogenesis-Holdings-Inc-to-Report-First-Quarter-of-Fiscal-Year-2024-Financial-Results-on-May-9-2024.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Second Quarter of Fiscal Year 2024",
+"period_key": "FY2024Q2",
+"published_et": "2024-07-15 16:05",
+"report_date": "2024-08-08",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"timing": "after_close",
+"timing_words": "after the market closes",
+"title": "Organogenesis Holdings Inc. to Report Second Quarter of Fiscal Year 2024 Financial Results on August 8, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/07/15/2913378/0/en/Organogenesis-Holdings-Inc-to-Report-Second-Quarter-of-Fiscal-Year-2024-Financial-Results-on-August-8-2024.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Third Quarter of Fiscal Year 2024",
+"period_key": "FY2024Q3",
+"published_et": "2024-10-16 07:30",
+"report_date": "2024-11-12",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"timing": "after_close",
+"timing_words": "after the market closes",
+"title": "Organogenesis Holdings Inc. to Report Third Quarter of Fiscal Year 2024 Financial Results on November 12, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/10/16/2963932/0/en/Organogenesis-Holdings-Inc-to-Report-Third-Quarter-of-Fiscal-Year-2024-Financial-Results-on-November-12-2024.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Fourth Quarter of Fiscal Year 2024",
+"period_key": "FY2024Q4",
+"published_et": "2025-01-27 07:30",
+"report_date": "2025-02-27",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"timing": "after_close",
+"timing_words": "after the market closes",
+"title": "Organogenesis Holdings Inc. to Report Fourth Quarter of Fiscal Year 2024 Financial Results on February 27, 2025",
+"url": "https://www.globenewswire.com/news-release/2025/01/27/3015500/0/en/Organogenesis-Holdings-Inc-to-Report-Fourth-Quarter-of-Fiscal-Year-2024-Financial-Results-on-February-27-2025.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter 2024",
+"period_key": "2024Q4",
+"published_et": "2025-02-27 16:05",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"title": "Organogenesis Holdings Inc. Reports Fourth Quarter 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/02/27/3034302/0/en/Organogenesis-Holdings-Inc-Reports-Fourth-Quarter-2024-Financial-Results.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "First Quarter of Fiscal Year 2025",
+"period_key": "FY2025Q1",
+"published_et": "2025-04-07 16:05",
+"report_date": "2025-05-08",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"timing": "after_close",
+"timing_words": "after the market closes",
+"title": "Organogenesis Holdings Inc. to Report First Quarter of Fiscal Year 2025 Financial Results on May 8, 2025",
+"url": "https://www.globenewswire.com/news-release/2025/04/07/3057201/0/en/Organogenesis-Holdings-Inc-to-Report-First-Quarter-of-Fiscal-Year-2025-Financial-Results-on-May-8-2025.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-08 16:05",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"title": "Organogenesis Holdings Inc. Reports First Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/05/08/3077701/0/en/Organogenesis-Holdings-Inc-Reports-First-Quarter-2025-Financial-Results.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Second Quarter of Fiscal Year 2025",
+"period_key": "FY2025Q2",
+"published_et": "2025-07-22 16:05",
+"report_date": "2025-08-07",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"timing": "after_close",
+"timing_words": "after the market closes",
+"title": "Organogenesis Holdings Inc. to Report Second Quarter of Fiscal Year 2025 Financial Results on August 7, 2025",
+"url": "https://www.globenewswire.com/news-release/2025/07/22/3119844/0/en/Organogenesis-Holdings-Inc-to-Report-Second-Quarter-of-Fiscal-Year-2025-Financial-Results-on-August-7-2025.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-07 16:05",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"title": "Organogenesis Holdings Inc. Reports Second Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/08/07/3129676/0/en/Organogenesis-Holdings-Inc-Reports-Second-Quarter-2025-Financial-Results.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Third Quarter of Fiscal Year 2025",
+"period_key": "FY2025Q3",
+"published_et": "2025-10-01 16:05",
+"report_date": "2025-11-06",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"timing": "after_close",
+"timing_words": "after the market closes",
+"title": "Organogenesis Holdings Inc. to Report Third Quarter of Fiscal Year 2025 Financial Results on November 6, 2025",
+"url": "https://www.globenewswire.com/news-release/2025/10/01/3159921/0/en/Organogenesis-Holdings-Inc-to-Report-Third-Quarter-of-Fiscal-Year-2025-Financial-Results-on-November-6-2025.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-06 16:05",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"title": "Organogenesis Holdings Inc. Reports Third Quarter 2025 Financial Results, Posts Record Revenue and Raises 2025 Guidance",
+"url": "https://www.globenewswire.com/news-release/2025/11/06/3183147/0/en/Organogenesis-Holdings-Inc-Reports-Third-Quarter-2025-Financial-Results-Posts-Record-Revenue-and-Raises-2025-Guidance.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Fourth Quarter and Fiscal Year 2025",
+"period_key": "FY2025Q4",
+"published_et": "2026-02-19 16:05",
+"report_date": "2026-02-26",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"timing": "after_close",
+"timing_words": "after the market closes",
+"title": "Organogenesis Holdings Inc. to Report Fourth Quarter and Fiscal Year 2025 Financial Results on February 26, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/02/19/3241525/0/en/Organogenesis-Holdings-Inc-to-Report-Fourth-Quarter-and-Fiscal-Year-2025-Financial-Results-on-February-26-2026.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter 2025",
+"period_key": "2025Q4",
+"published_et": "2026-02-26 16:05",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"title": "Organogenesis Holdings Inc. Reports Fourth Quarter 2025 Financial Results, Posts Record Revenue",
+"url": "https://www.globenewswire.com/news-release/2026/02/26/3246098/0/en/Organogenesis-Holdings-Inc-Reports-Fourth-Quarter-2025-Financial-Results-Posts-Record-Revenue.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "First Quarter of Fiscal Year 2026",
+"period_key": "FY2026Q1",
+"published_et": "2026-04-06 07:30",
+"report_date": "2026-05-07",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"timing": "after_close",
+"timing_words": "after the market closes",
+"title": "Organogenesis Holdings Inc. to Report First Quarter of Fiscal Year 2026 Financial Results on May 7, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/04/06/3268357/0/en/Organogenesis-Holdings-Inc-to-Report-First-Quarter-of-Fiscal-Year-2026-Financial-Results-on-May-7-2026.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-07 16:05",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"title": "Organogenesis Holdings Inc. Reports First Quarter 2026 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/05/07/3290555/0/en/organogenesis-holdings-inc-reports-first-quarter-2026-financial-results.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Second Quarter of Fiscal Year 2026",
+"period_key": "FY2026Q2",
+"published_et": "2026-07-09 07:30",
+"report_date": "2026-08-06",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"timing": "after_close",
+"timing_words": "after the market closes",
+"title": "Organogenesis Holdings Inc. to Report Second Quarter of Fiscal Year 2026 Financial Results on August 6, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/07/09/3324706/0/en/Organogenesis-Holdings-Inc-to-Report-Second-Quarter-of-Fiscal-Year-2026-Financial-Results-on-August-6-2026.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-06 16:05",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"title": "Organogenesis Holdings Inc. Reports Second Quarter 2026 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/08/06/3340718/0/en/Organogenesis-Holdings-Inc-Reports-Second-Quarter-2026-Financial-Results.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Third Quarter of Fiscal Year 2026",
+"period_key": "FY2026Q3",
+"published_et": "2026-10-12 16:05",
+"report_date": "2026-11-05",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"timing": "after_close",
+"timing_words": "after the market closes",
+"title": "Organogenesis Holdings Inc. to Report Third Quarter of Fiscal Year 2026 Financial Results on November 5, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/10/12/3379230/0/en/organogenesis-holdings-inc-to-report-third-quarter-of-fiscal-year-2026-financial-results-on-november-5-2026.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-05 16:05",
+"site": "globenewswire.com",
+"stem": "Organogenesis",
+"title": "Organogenesis Holdings Inc. Reports Third Quarter 2026 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/11/05/3397031/0/en/organogenesis-holdings-inc-reports-third-quarter-2026-financial-results.html"
+}
+],
+"tracked": true
+},
 "ORIC": {
 "backfilled": "2026-11-30",
 "name": "Oric Pharmaceuticals, Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -38764,7 +39435,7 @@
 "ORKA": {
 "backfilled": "2026-11-30",
 "name": "Oruka Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -38862,7 +39533,7 @@
 "OTLK": {
 "backfilled": "2026-11-30",
 "name": "Outlook Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -39008,14 +39679,14 @@
 "OTSKY": {
 "backfilled": "2026-11-30",
 "name": "Otsuka Pharmaceutical",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "OVID": {
 "backfilled": "2026-11-30",
 "name": "Ovid Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -39133,7 +39804,7 @@
 "PALI": {
 "backfilled": "2026-11-30",
 "name": "Palisade Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -39211,7 +39882,7 @@
 "PBLS": {
 "backfilled": "2026-11-30",
 "name": "Parabilis Medicines",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -39239,14 +39910,14 @@
 "PBM": {
 "backfilled": "2026-11-30",
 "name": "Psyence Biomedical",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "PBYI": {
 "backfilled": "2026-11-30",
 "name": "Puma Biotechnology",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -39435,7 +40106,7 @@
 "PCVX": {
 "backfilled": "2026-11-30",
 "name": "Vaxcyte",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -39595,7 +40266,7 @@
 "PEPG": {
 "backfilled": "2026-11-30",
 "name": "PepGen",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -39683,7 +40354,7 @@
 "PFE": {
 "backfilled": "2026-11-30",
 "name": "Pfizer",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -39811,7 +40482,7 @@
 "PGEN": {
 "backfilled": "2026-11-30",
 "name": "Precigen",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -40017,7 +40688,7 @@
 "PHAR": {
 "backfilled": "2026-11-30",
 "name": "Pharming Group",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -40069,7 +40740,7 @@
 "PHAT": {
 "backfilled": "2026-11-30",
 "name": "Phathom Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -40327,7 +40998,7 @@
 "PHIO": {
 "backfilled": "2026-11-30",
 "name": "Phio Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -40425,14 +41096,14 @@
 "PHRRF": {
 "backfilled": "2026-11-30",
 "name": "PharmaTher Holdings Ltd.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "PHVS": {
 "backfilled": "2026-11-30",
 "name": "Pharvaris",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -40560,7 +41231,7 @@
 "PLRX": {
 "backfilled": "2026-11-30",
 "name": "Pliant Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -40668,7 +41339,7 @@
 "PLX": {
 "backfilled": "2026-11-30",
 "name": "Protalix BioTherapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -40842,7 +41513,7 @@
 "PMN": {
 "backfilled": "2026-11-30",
 "name": "ProMIS Neurosciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -41012,7 +41683,7 @@
 "PPBT": {
 "backfilled": "2026-11-30",
 "name": "Purple Biotech",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -41110,7 +41781,7 @@
 "PRAX": {
 "backfilled": "2026-11-30",
 "name": "Praxis Precision Medicines",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -41282,7 +41953,7 @@
 "PRLD": {
 "backfilled": "2026-11-30",
 "name": "Prelude Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -41390,7 +42061,7 @@
 "PRME": {
 "backfilled": "2026-11-30",
 "name": "Prime Medicine",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -41488,7 +42159,7 @@
 "PROK": {
 "backfilled": "2026-11-30",
 "name": "Prokidney",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -41596,7 +42267,7 @@
 "PRQR": {
 "backfilled": "2026-11-30",
 "name": "ProQR Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -41674,7 +42345,7 @@
 "PRTA": {
 "backfilled": "2026-11-30",
 "name": "Prothena",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -41846,14 +42517,14 @@
 "PRTC": {
 "backfilled": "2026-11-30",
 "name": "PureTech Health plc",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "PTCT": {
 "backfilled": "2026-11-30",
 "name": "PTC Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -42149,7 +42820,7 @@
 "PTGX": {
 "backfilled": "2026-11-30",
 "name": "Protagonist Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -42267,7 +42938,7 @@
 "PTIX": {
 "backfilled": "2026-11-30",
 "name": "Protagenic Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -42285,7 +42956,7 @@
 "PVLA": {
 "backfilled": "2026-11-30",
 "name": "Palvella Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -42485,7 +43156,7 @@
 "PYPD": {
 "backfilled": "2026-11-30",
 "name": "PolyPid",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -42761,7 +43432,7 @@
 "PYXS": {
 "backfilled": "2026-11-30",
 "name": "Pyxis Oncology",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -42879,7 +43550,7 @@
 "QNCX": {
 "backfilled": "2026-11-30",
 "name": "Quince Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -42957,7 +43628,7 @@
 "QTTB": {
 "backfilled": "2026-11-30",
 "name": "Q32 Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -43065,7 +43736,7 @@
 "QURE": {
 "backfilled": "2026-11-30",
 "name": "uniQure",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -43163,7 +43834,7 @@
 "RAPP": {
 "backfilled": "2026-11-30",
 "name": "Rapport Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -43191,7 +43862,7 @@
 "RARE": {
 "backfilled": "2026-11-30",
 "name": "Ultragenyx Pharmaceutical",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -43309,7 +43980,7 @@
 "RCKT": {
 "backfilled": "2026-11-30",
 "name": "Rocket Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -43397,7 +44068,7 @@
 "RCUS": {
 "backfilled": "2026-11-30",
 "name": "Arcus Biosciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -43475,14 +44146,14 @@
 "RDY": {
 "backfilled": "2026-11-30",
 "name": "Dr. Reddy's Laboratories",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "REGN": {
 "backfilled": "2026-11-30",
 "name": "Regeneron Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -43750,14 +44421,14 @@
 "REPL": {
 "backfilled": "2026-11-30",
 "name": "Replimune Group",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "RGNX": {
 "backfilled": "2026-11-30",
 "name": "REGENXBIO",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -43885,14 +44556,14 @@
 "RHHBY": {
 "backfilled": "2026-11-30",
 "name": "Roche Holding",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "RIGL": {
 "backfilled": "2026-11-30",
 "name": "Rigel Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -44188,7 +44859,7 @@
 "RLAY": {
 "backfilled": "2026-11-30",
 "name": "Relay Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -44470,7 +45141,7 @@
 "RNAC": {
 "backfilled": "2026-11-30",
 "name": "Cartesian Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -44538,14 +45209,14 @@
 "RNAZ": {
 "backfilled": "2026-11-30",
 "name": "Transcode Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "RNXT": {
 "backfilled": "2026-11-30",
 "name": "RenovoRx",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -44628,7 +45299,7 @@
 "ROIV": {
 "backfilled": "2026-11-30",
 "name": "Roivant Sciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -44708,7 +45379,7 @@
 "RPRX": {
 "backfilled": "2026-11-30",
 "name": "Royalty Pharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -44984,7 +45655,7 @@
 "RTSN": {
 "backfilled": "2026-11-30",
 "name": "Retension Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -45002,7 +45673,7 @@
 "RVMD": {
 "backfilled": "2026-11-30",
 "name": "Revolution Medicines",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -45298,7 +45969,7 @@
 "RXRX": {
 "backfilled": "2026-11-30",
 "name": "Recursion Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -45561,7 +46232,7 @@
 "RYTM": {
 "backfilled": "2026-11-30",
 "name": "Rhythm Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -45829,7 +46500,7 @@
 "RZLT": {
 "backfilled": "2026-12-10",
 "name": "Rezolute",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -45947,7 +46618,7 @@
 "SABS": {
 "backfilled": "2026-11-30",
 "name": "SAB Biotherapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -46083,7 +46754,7 @@
 "SANA": {
 "backfilled": "2026-11-30",
 "name": "Sana Biotechnology",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -46151,14 +46822,14 @@
 "SCNLF": {
 "backfilled": "2026-11-30",
 "name": "Scancell Holdings",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "SCTX": {
 "backfilled": "2026-11-30",
 "name": "Scribe Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -46186,7 +46857,7 @@
 "SCYX": {
 "backfilled": "2026-11-30",
 "name": "Scynexis",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -46294,7 +46965,7 @@
 "SEPN": {
 "backfilled": "2026-11-30",
 "name": "Septerna",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -46382,7 +47053,7 @@
 "SER": {
 "backfilled": "2026-11-30",
 "name": "Serina Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -46497,10 +47168,17 @@
 ],
 "tracked": true
 },
+"SGIOY": {
+"backfilled": "2026-12-15",
+"name": "Shionogi & Co.",
+"read": "2026-12-15",
+"releases": [],
+"tracked": true
+},
 "SGMT": {
 "backfilled": "2026-11-30",
 "name": "Sagimet Biosciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -46588,7 +47266,7 @@
 "SIGA": {
 "backfilled": "2026-11-30",
 "name": "Siga Technologies",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -46830,7 +47508,7 @@
 "SION": {
 "backfilled": "2026-11-30",
 "name": "Sionna Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -46918,7 +47596,7 @@
 "SKYE": {
 "backfilled": "2026-11-30",
 "name": "Skye Bioscience",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -47038,7 +47716,7 @@
 "SLDB": {
 "backfilled": "2026-11-30",
 "name": "Solid Biosciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -47156,7 +47834,7 @@
 "SLGL": {
 "backfilled": "2026-11-30",
 "name": "Sol-Gel Technologies",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -47264,7 +47942,7 @@
 "SLN": {
 "backfilled": "2026-11-30",
 "name": "Silence Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -47386,7 +48064,7 @@
 "SLNO": {
 "backfilled": "2026-11-30",
 "name": "Soleno Therapeutics, Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -47468,7 +48146,7 @@
 "SLS": {
 "backfilled": "2026-11-30",
 "name": "SELLAS Life Sciences Group",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -47576,7 +48254,7 @@
 "SMMT": {
 "backfilled": "2026-11-30",
 "name": "Summit Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "9:00 a.m. ET",
@@ -47792,7 +48470,7 @@
 "SNDX": {
 "backfilled": "2026-11-30",
 "name": "Syndax Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -48088,7 +48766,7 @@
 "SNGX": {
 "backfilled": "2026-11-30",
 "name": "Soligenix",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -48186,7 +48864,7 @@
 "SNSE": {
 "backfilled": "2026-11-30",
 "name": "Sensei Biotherapeutics, Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -48294,14 +48972,14 @@
 "SNY": {
 "backfilled": "2026-11-30",
 "name": "Sanofi",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "SPRO": {
 "backfilled": "2026-11-30",
 "name": "Spero Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -48565,7 +49243,7 @@
 "SPRY": {
 "backfilled": "2026-11-30",
 "name": "ARS Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -48683,7 +49361,7 @@
 "SPTX": {
 "backfilled": "2026-11-30",
 "name": "Seaport Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -48721,7 +49399,7 @@
 "SRPT": {
 "backfilled": "2026-11-30",
 "name": "Sarepta Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -48973,7 +49651,7 @@
 "SRRK": {
 "backfilled": "2026-11-30",
 "name": "Scholar Rock Holding",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -49169,7 +49847,7 @@
 "SRZN": {
 "backfilled": "2026-11-30",
 "name": "Surrozen",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -49287,7 +49965,7 @@
 "STOK": {
 "backfilled": "2026-11-30",
 "name": "Stoke Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -49375,7 +50053,7 @@
 "STRO": {
 "backfilled": "2026-11-30",
 "name": "Sutro Biopharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -49503,7 +50181,7 @@
 "STTK": {
 "backfilled": "2026-11-30",
 "name": "Shattuck Labs",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -49601,7 +50279,7 @@
 "SUPN": {
 "backfilled": "2026-11-30",
 "name": "Supernus Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -49619,7 +50297,7 @@
 "SVRA": {
 "backfilled": "2026-11-30",
 "name": "Savara",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -49697,7 +50375,7 @@
 "SWTX": {
 "backfilled": "2026-11-30",
 "name": "SpringWorks Therapeutics, Inc.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -49811,7 +50489,7 @@
 "SYRE": {
 "backfilled": "2026-11-30",
 "name": "Spyre Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -49939,7 +50617,7 @@
 "TAK": {
 "backfilled": "2026-11-30",
 "name": "Takeda Pharmaceutical Co",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -50007,7 +50685,7 @@
 "TARA": {
 "backfilled": "2026-11-30",
 "name": "Protara Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -50105,7 +50783,7 @@
 "TARS": {
 "backfilled": "2026-11-30",
 "name": "Tarsus Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8 a.m. ET",
@@ -50361,7 +51039,7 @@
 "TCRX": {
 "backfilled": "2026-11-30",
 "name": "TScan Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -50479,7 +51157,7 @@
 "TECX": {
 "backfilled": "2026-11-30",
 "name": "Tectonic Therapeutic",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -50557,7 +51235,7 @@
 "TENX": {
 "backfilled": "2026-11-30",
 "name": "Tenax Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -50665,7 +51343,7 @@
 "TEVA": {
 "backfilled": "2026-11-30",
 "name": "Teva Pharmaceutical Industries",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -50879,10 +51557,98 @@
 ],
 "tracked": true
 },
+"TGTX": {
+"backfilled": "2026-12-15",
+"name": "TG Therapeutics",
+"read": "2026-12-15",
+"releases": [
+{
+"kind": "results",
+"period": "Fourth Quarter and Year-End 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-02-28 07:00",
+"site": "globenewswire.com",
+"stem": "TG",
+"title": "TG Therapeutics Provides Business Update and Reports Fourth Quarter and Year-End 2023 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/02/28/2836785/8790/en/TG-Therapeutics-Provides-Business-Update-and-Reports-Fourth-Quarter-and-Year-End-2023-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-01 07:00",
+"site": "globenewswire.com",
+"stem": "TG",
+"title": "TG Therapeutics Provides Business Update and Reports First Quarter 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/05/01/2873097/8790/en/TG-Therapeutics-Provides-Business-Update-and-Reports-First-Quarter-2024-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-05 07:00",
+"site": "globenewswire.com",
+"stem": "TG",
+"title": "TG Therapeutics Reports First Quarter 2025 Financial Results and Raises BRIUMVI Full Year Revenue Guidance",
+"url": "https://www.globenewswire.com/news-release/2025/05/05/3073915/8790/en/TG-Therapeutics-Reports-First-Quarter-2025-Financial-Results-and-Raises-BRIUMVI-Full-Year-Revenue-Guidance.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-04 07:00",
+"site": "globenewswire.com",
+"stem": "TG",
+"title": "TG Therapeutics Reports Second Quarter 2025 Financial Results and Raises BRIUMVI Revenue Guidance",
+"url": "https://www.globenewswire.com/news-release/2025/08/04/3126427/8790/en/TG-Therapeutics-Reports-Second-Quarter-2025-Financial-Results-and-Raises-BRIUMVI-Revenue-Guidance.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-02-26 07:00",
+"site": "globenewswire.com",
+"stem": "TG",
+"title": "TG Therapeutics Reports Fourth Quarter and Full Year 2025 Financial Results and Raises BRIUMVI Revenue Guidance",
+"url": "https://www.globenewswire.com/news-release/2026/02/26/3245415/8790/en/TG-Therapeutics-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results-and-Raises-BRIUMVI-Revenue-Guidance.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-06 07:00",
+"site": "globenewswire.com",
+"stem": "TG",
+"title": "TG Therapeutics Reports First Quarter 2026 Financial Results and Raises BRIUMVI Revenue Guidance",
+"url": "https://www.globenewswire.com/news-release/2026/05/06/3288663/8790/en/tg-therapeutics-reports-first-quarter-2026-financial-results-and-raises-briumvi-revenue-guidance.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-03 07:00",
+"site": "globenewswire.com",
+"stem": "TG",
+"title": "TG Therapeutics Reports Second Quarter 2026 Financial Results and Raises BRIUMVI® Revenue Guidance",
+"url": "https://www.globenewswire.com/news-release/2026/08/03/3337372/8790/en/tg-therapeutics-reports-second-quarter-2026-financial-results-and-raises-briumvi-revenue-guidance.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-09 07:00",
+"site": "businesswire.com",
+"stem": "TG",
+"title": "TG Therapeutics Reports Third Quarter 2026 Financial Results and Raises Full-Year Revenue Guidance",
+"url": "https://www.businesswire.com/news/home/20261109560314/en/TG-Therapeutics-Reports-Third-Quarter-2026-Financial-Results-and-Raises-Full-Year-Revenue-Guidance/"
+}
+],
+"tracked": true
+},
 "TLSI": {
 "backfilled": "2026-11-30",
 "name": "TriSalus Life Sciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -50960,14 +51726,14 @@
 "TLX": {
 "backfilled": "2026-11-30",
 "name": "Telix Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "TMO": {
 "backfilled": "2026-11-30",
 "name": "Thermo Fisher Scientific",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -51225,7 +51991,7 @@
 "TNGX": {
 "backfilled": "2026-11-30",
 "name": "Tango Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -51317,7 +52083,7 @@
 "TNXP": {
 "backfilled": "2026-11-30",
 "name": "Tonix Pharmaceuticals Holding",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -51470,10 +52236,98 @@
 ],
 "tracked": true
 },
+"TOVX": {
+"backfilled": "2026-12-15",
+"name": "Theriva Biologics",
+"read": "2026-12-15",
+"releases": [
+{
+"kind": "results",
+"period": "Full-Year 2023",
+"period_key": "2023FY",
+"published_et": "2024-03-25 07:30",
+"site": "globenewswire.com",
+"stem": "Theriva",
+"title": "Theriva™ Biologics Reports Full-Year 2023 Operational Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/03/25/2851523/0/en/Theriva-Biologics-Reports-Full-Year-2023-Operational-Highlights-and-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-07 07:00",
+"site": "globenewswire.com",
+"stem": "Theriva",
+"title": "Theriva™ Biologics Reports First Quarter 2024 Operational Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/05/07/2876519/0/en/Theriva-Biologics-Reports-First-Quarter-2024-Operational-Highlights-and-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Full-Year 2024",
+"period_key": "2024FY",
+"published_et": "2025-03-06 16:10",
+"site": "globenewswire.com",
+"stem": "Theriva",
+"title": "Theriva™ Biologics Reports Full-Year 2024 Operational Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/03/06/3038631/0/en/Theriva-Biologics-Reports-Full-Year-2024-Operational-Highlights-and-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-14 08:40",
+"site": "globenewswire.com",
+"stem": "Theriva",
+"title": "Theriva™ Biologics Reports First Quarter 2025 Operational Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/05/14/3081154/0/en/Theriva-Biologics-Reports-First-Quarter-2025-Operational-Highlights-and-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-11 08:00",
+"site": "globenewswire.com",
+"stem": "Theriva",
+"title": "Theriva™ Biologics Reports Second Quarter 2025 Operational Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/08/11/3130826/0/en/Theriva-Biologics-Reports-Second-Quarter-2025-Operational-Highlights-and-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-05 16:30",
+"site": "globenewswire.com",
+"stem": "Theriva",
+"title": "Theriva™ Biologics Reports First Quarter 2026 Operational Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/05/05/3288315/0/en/Theriva-Biologics-Reports-First-Quarter-2026-Operational-Highlights-and-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-11 08:00",
+"site": "globenewswire.com",
+"stem": "Theriva",
+"title": "Theriva™ Biologics Reports Second Quarter 2026 Operational Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/08/11/3342623/0/en/theriva-biologics-reports-second-quarter-2026-operational-highlights-and-financial-results.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-12 08:00",
+"site": "globenewswire.com",
+"stem": "Theriva",
+"title": "Theriva™ Biologics Reports Third Quarter 2026 Operational Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/11/12/3401493/0/en/theriva-biologics-reports-third-quarter-2026-operational-highlights-and-financial-results.html"
+}
+],
+"tracked": true
+},
 "TPST": {
 "backfilled": "2026-12-02",
 "name": "Tempest Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -51571,7 +52425,7 @@
 "TRAW": {
 "backfilled": "2026-11-30",
 "name": "Traws Pharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -51673,7 +52527,7 @@
 "TRAX": {
 "backfilled": "2026-11-30",
 "name": "First Tracks Biotherapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -51711,7 +52565,7 @@
 "TRDA": {
 "backfilled": "2026-11-30",
 "name": "Entrada Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -51819,7 +52673,7 @@
 "TRVI": {
 "backfilled": "2026-11-30",
 "name": "Trevi Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -52115,14 +52969,14 @@
 "TRXB": {
 "backfilled": "2026-11-30",
 "name": "TRex Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "TSHA": {
 "backfilled": "2026-11-30",
 "name": "Taysha Gene Therapies",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -52250,7 +53104,7 @@
 "TTRX": {
 "backfilled": "2026-11-30",
 "name": "Turn Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -52308,7 +53162,7 @@
 "TURN": {
 "backfilled": "2026-11-30",
 "name": "180 Degree Capital Corp.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "9 a.m. ET",
@@ -52366,7 +53220,7 @@
 "TVRD": {
 "backfilled": "2026-11-30",
 "name": "Tvardi Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -52444,7 +53298,7 @@
 "TVTX": {
 "backfilled": "2026-11-30",
 "name": "Travere Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -52716,7 +53570,7 @@
 "TYRA": {
 "backfilled": "2026-11-30",
 "name": "Tyra Biosciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -52844,14 +53698,14 @@
 "UCBJY": {
 "backfilled": "2026-11-30",
 "name": "UCB",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "UNCY": {
 "backfilled": "2026-11-30",
 "name": "Unicycive Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -52979,7 +53833,7 @@
 "UPB": {
 "backfilled": "2026-11-30",
 "name": "Upstream Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -53057,7 +53911,7 @@
 "URGN": {
 "backfilled": "2026-11-30",
 "name": "UroGen Pharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -53267,7 +54121,7 @@
 "UTHR": {
 "backfilled": "2026-11-30",
 "name": "United Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "9:00 a.m. ET",
@@ -53511,7 +54365,7 @@
 "VALN": {
 "backfilled": "2026-11-30",
 "name": "Valneva SE",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -53632,14 +54486,14 @@
 "VCRE": {
 "backfilled": "2026-11-30",
 "name": "Vicore Pharma Holding",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "VERA": {
 "backfilled": "2026-11-30",
 "name": "Vera Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -53744,10 +54598,235 @@
 ],
 "tracked": true
 },
+"VERU": {
+"backfilled": "2026-12-15",
+"name": "Veru",
+"read": "2026-12-15",
+"releases": [
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Fiscal 2024 First Quarter",
+"period_key": "FY2024Q1",
+"published_et": "2024-01-25 08:30",
+"report_date": "2024-02-08",
+"site": "globenewswire.com",
+"stem": "Veru",
+"timing": null,
+"timing_words": null,
+"title": "Veru to Report Fiscal 2024 First Quarter Financial Results on February 8, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/01/25/2816780/11676/en/Veru-to-Report-Fiscal-2024-First-Quarter-Financial-Results-on-February-8-2024.html"
+},
+{
+"day_of": "https://www.globenewswire.com/news-release/2024/01/25/2816780/11676/en/Veru-to-Report-Fiscal-2024-First-Quarter-Financial-Results-on-February-8-2024.html",
+"kind": "results",
+"period": "Fiscal 2024 First Quarter",
+"period_key": "FY2024Q1",
+"published_et": "2024-02-08 06:30",
+"site": "globenewswire.com",
+"stem": "Veru",
+"title": "Veru Reports Fiscal 2024 First Quarter Financial Highlights",
+"url": "https://www.globenewswire.com/news-release/2024/02/08/2825838/11676/en/Veru-Reports-Fiscal-2024-First-Quarter-Financial-Highlights.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Fiscal 2024 Second Quarter",
+"period_key": "FY2024Q2",
+"published_et": "2024-05-01 08:30",
+"report_date": "2024-05-08",
+"site": "globenewswire.com",
+"stem": "Veru",
+"timing": null,
+"timing_words": null,
+"title": "Veru to Report Fiscal 2024 Second Quarter Financial Results on May 8, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/05/01/2873249/11676/en/Veru-to-Report-Fiscal-2024-Second-Quarter-Financial-Results-on-May-8-2024.html"
+},
+{
+"kind": "results",
+"period": "Fiscal 2024 Second Quarter",
+"period_key": "FY2024Q2",
+"published_et": "2024-05-08 06:30",
+"site": "globenewswire.com",
+"stem": "Veru",
+"title": "Veru Reports Fiscal 2024 Second Quarter Financial Results and Progress of its Enobosarm High Quality Weight Loss Clinical Program",
+"url": "https://www.globenewswire.com/news-release/2024/05/08/2877612/11676/en/Veru-Reports-Fiscal-2024-Second-Quarter-Financial-Results-and-Progress-of-its-Enobosarm-High-Quality-Weight-Loss-Clinical-Program.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Fiscal 2024 Third Quarter",
+"period_key": "FY2024Q3",
+"published_et": "2024-08-01 08:30",
+"report_date": "2024-08-08",
+"site": "globenewswire.com",
+"stem": "Veru",
+"timing": null,
+"timing_words": null,
+"title": "Veru to Report Fiscal 2024 Third Quarter Financial Results on August 8, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/08/01/2922761/11676/en/Veru-to-Report-Fiscal-2024-Third-Quarter-Financial-Results-on-August-8-2024.html"
+},
+{
+"kind": "results",
+"period": "Fiscal 2025 First Quarter",
+"period_key": "FY2025Q1",
+"published_et": "2025-02-13 06:30",
+"site": "globenewswire.com",
+"stem": "Veru",
+"title": "Veru Reports Fiscal 2025 First Quarter Financial Results and Clinical Program Progress",
+"url": "https://www.globenewswire.com/news-release/2025/02/13/3025719/11676/en/Veru-Reports-Fiscal-2025-First-Quarter-Financial-Results-and-Clinical-Program-Progress.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Fiscal 2025 Second Quarter",
+"period_key": "FY2025Q2",
+"published_et": "2025-05-01 08:30",
+"report_date": "2025-05-08",
+"site": "globenewswire.com",
+"stem": "Veru",
+"timing": null,
+"timing_words": null,
+"title": "Veru to Report Fiscal 2025 Second Quarter Financial Results on May 8",
+"url": "https://www.globenewswire.com/news-release/2025/05/01/3072362/11676/en/Veru-to-Report-Fiscal-2025-Second-Quarter-Financial-Results-on-May-8.html"
+},
+{
+"kind": "results",
+"period": "Fiscal 2025 Second Quarter",
+"period_key": "FY2025Q2",
+"published_et": "2025-05-08 06:30",
+"site": "globenewswire.com",
+"stem": "Veru",
+"title": "Veru Reports Fiscal 2025 Second Quarter Financial Results and Clinical Program Progress",
+"url": "https://www.globenewswire.com/news-release/2025/05/08/3076998/11676/en/Veru-Reports-Fiscal-2025-Second-Quarter-Financial-Results-and-Clinical-Program-Progress.html"
+},
+{
+"kind": "results",
+"period": "Fiscal 2025 Third Quarter",
+"period_key": "FY2025Q3",
+"published_et": "2025-08-12 06:30",
+"site": "globenewswire.com",
+"stem": "Veru",
+"title": "Veru Reports Fiscal 2025 Third Quarter Financial Results and Clinical Program Progress",
+"url": "https://www.globenewswire.com/news-release/2025/08/12/3131513/11676/en/Veru-Reports-Fiscal-2025-Third-Quarter-Financial-Results-and-Clinical-Program-Progress.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Fiscal Year 2025",
+"period_key": "FY2025",
+"published_et": "2025-12-10 08:30",
+"report_date": "2025-12-17",
+"site": "globenewswire.com",
+"stem": "Veru",
+"timing": null,
+"timing_words": null,
+"title": "Veru to Report Fiscal Year 2025 Financial Results on December 17th",
+"url": "https://www.globenewswire.com/news-release/2025/12/10/3203161/11676/en/Veru-to-Report-Fiscal-Year-2025-Financial-Results-on-December-17th.html"
+},
+{
+"kind": "results",
+"period": "Fiscal Year 2025",
+"period_key": "FY2025",
+"published_et": "2025-12-17 06:30",
+"site": "globenewswire.com",
+"stem": "Veru",
+"title": "Veru Reports Fiscal Year 2025 Financial Results and Clinical Program Progress",
+"url": "https://www.globenewswire.com/news-release/2025/12/17/3206825/11676/en/Veru-Reports-Fiscal-Year-2025-Financial-Results-and-Clinical-Program-Progress.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Fiscal 2026 First Quarter",
+"period_key": "FY2026Q1",
+"published_et": "2026-02-04 08:30",
+"report_date": "2026-02-11",
+"site": "globenewswire.com",
+"stem": "Veru",
+"timing": null,
+"timing_words": null,
+"title": "Veru to Report Fiscal 2026 First Quarter Financial Results on February 11th",
+"url": "https://www.globenewswire.com/news-release/2026/02/04/3232036/11676/en/Veru-to-Report-Fiscal-2026-First-Quarter-Financial-Results-on-February-11th.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Fiscal 2026 Second Quarter",
+"period_key": "FY2026Q2",
+"published_et": "2026-05-06 08:30",
+"report_date": "2026-05-13",
+"site": "globenewswire.com",
+"stem": "Veru",
+"timing": null,
+"timing_words": null,
+"title": "Veru to Report Fiscal 2026 Second Quarter Financial Results on May 13th",
+"url": "https://www.globenewswire.com/news-release/2026/05/06/3288824/11676/en/veru-to-report-fiscal-2026-second-quarter-financial-results-on-may-13th.html"
+},
+{
+"kind": "results",
+"period": "Fiscal 2026 Second Quarter",
+"period_key": "FY2026Q2",
+"published_et": "2026-05-13 06:30",
+"site": "globenewswire.com",
+"stem": "Veru",
+"title": "Veru Reports Fiscal 2026 Second Quarter Financial Results and Phase 2b PLATEAU Clinical Trial Progress",
+"url": "https://www.globenewswire.com/news-release/2026/05/13/3293805/11676/en/Veru-Reports-Fiscal-2026-Second-Quarter-Financial-Results-and-Phase-2b-PLATEAU-Clinical-Trial-Progress.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Fiscal 2026 Third Quarter",
+"period_key": "FY2026Q3",
+"published_et": "2026-08-03 08:30",
+"report_date": "2026-08-10",
+"site": "globenewswire.com",
+"stem": "Veru",
+"timing": null,
+"timing_words": null,
+"title": "Veru to Report Fiscal 2026 Third Quarter Financial Results on August 10th",
+"url": "https://www.globenewswire.com/news-release/2026/08/03/3337496/11676/en/Veru-to-Report-Fiscal-2026-Third-Quarter-Financial-Results-on-August-10th.html"
+},
+{
+"kind": "results",
+"period": "Fiscal 2026 Third Quarter",
+"period_key": "FY2026Q3",
+"published_et": "2026-08-10 06:30",
+"site": "globenewswire.com",
+"stem": "Veru",
+"title": "Veru Reports Fiscal 2026 Third Quarter Financial Results and Phase 2b PLATEAU Clinical Trial Progress",
+"url": "https://www.globenewswire.com/news-release/2026/08/10/3341649/11676/en/veru-reports-fiscal-2026-third-quarter-financial-results-and-phase-2b-plateau-clinical-trial-progress.html"
+},
+{
+"call_time": "5:00 p.m. ET",
+"kind": "schedule",
+"period": "Fiscal 2026",
+"period_key": "FY2026",
+"published_et": "2026-12-01 08:30",
+"report_date": "2026-12-08",
+"site": "globenewswire.com",
+"stem": "Veru",
+"timing": null,
+"timing_words": null,
+"title": "Veru to Report Fiscal 2026 Full Year Financial Results on December 8th",
+"url": "https://www.globenewswire.com/news-release/2026/12/01/3412892/11676/en/veru-to-report-fiscal-2026-full-year-financial-results-on-december-8th.html"
+},
+{
+"kind": "results",
+"period": "Fiscal Year 2026",
+"period_key": "FY2026",
+"published_et": "2026-12-08 16:01",
+"site": "globenewswire.com",
+"stem": "Veru",
+"title": "Veru Reports Fiscal Year 2026 Financial Results and Clinical Program Progress",
+"url": "https://www.globenewswire.com/news-release/2026/12/08/3417757/11676/en/veru-reports-fiscal-year-2026-financial-results-and-clinical-program-progress.html"
+}
+],
+"tracked": true
+},
 "VIR": {
 "backfilled": "2026-11-30",
 "name": "Vir Biotechnology",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -53929,7 +55008,7 @@
 "VKTX": {
 "backfilled": "2026-11-30",
 "name": "Viking Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -54211,7 +55290,7 @@
 "VNDA": {
 "backfilled": "2026-11-30",
 "name": "Vanda Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -54507,14 +55586,14 @@
 "VOGX": {
 "backfilled": "2026-11-30",
 "name": "Vogenx",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "VOR": {
 "backfilled": "2026-11-30",
 "name": "Vor Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -54609,10 +55688,226 @@
 ],
 "tracked": true
 },
+"VRCA": {
+"backfilled": "2026-12-15",
+"name": "Verrica Pharmaceuticals",
+"read": "2026-12-15",
+"releases": [
+{
+"kind": "results",
+"period": "Fourth Quarter and Full-Year 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-02-22 07:30",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"title": "Verrica Pharmaceuticals to Provide a Corporate Update and Report Fourth Quarter and Full-Year 2023 Financial Results on February 29, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/02/22/2833579/0/en/Verrica-Pharmaceuticals-to-Provide-a-Corporate-Update-and-Report-Fourth-Quarter-and-Full-Year-2023-Financial-Results-on-February-29-2024.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full-Year 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-02-29 07:30",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"title": "Verrica Pharmaceuticals Reports Fourth Quarter and Full-Year 2023 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/02/29/2837864/0/en/Verrica-Pharmaceuticals-Reports-Fourth-Quarter-and-Full-Year-2023-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-08 07:30",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"title": "Verrica Pharmaceuticals to Provide a Corporate Update and Report First Quarter 2024 Financial Results on May 13, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/05/08/2877718/0/en/Verrica-Pharmaceuticals-to-Provide-a-Corporate-Update-and-Report-First-Quarter-2024-Financial-Results-on-May-13-2024.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-13 07:30",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"title": "Verrica Pharmaceuticals Reports First Quarter 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/05/13/2880321/0/en/Verrica-Pharmaceuticals-Reports-First-Quarter-2024-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-14 07:45",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"title": "Verrica Pharmaceuticals Reports Second Quarter 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/08/14/2929988/0/en/Verrica-Pharmaceuticals-Reports-Second-Quarter-2024-Financial-Results.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Fourth Quarter and Full Year 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-03-03 07:00",
+"report_date": "2025-03-11",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"timing": null,
+"timing_words": null,
+"title": "Verrica Pharmaceuticals to Report Fourth Quarter and Full Year 2024 Financial Results and Provide a Corporate Update on March 11, 2025",
+"url": "https://www.globenewswire.com/news-release/2025/03/03/3035458/0/en/Verrica-Pharmaceuticals-to-Report-Fourth-Quarter-and-Full-Year-2024-Financial-Results-and-Provide-a-Corporate-Update-on-March-11-2025.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-03-11 16:05",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"title": "Verrica Pharmaceuticals Reports Fourth Quarter and Full Year 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/03/11/3040993/0/en/Verrica-Pharmaceuticals-Reports-Fourth-Quarter-and-Full-Year-2024-Financial-Results.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-07 08:00",
+"report_date": "2025-05-13",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"timing": null,
+"timing_words": null,
+"title": "Verrica Pharmaceuticals to Report First Quarter 2025 Financial Results and Provide a Corporate Update on May 13, 2025",
+"url": "https://www.globenewswire.com/news-release/2025/05/07/3076053/0/en/Verrica-Pharmaceuticals-to-Report-First-Quarter-2025-Financial-Results-and-Provide-a-Corporate-Update-on-May-13-2025.html"
+},
+{
+"call_time": "4:30 p.m. ET",
+"kind": "schedule",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-06 07:00",
+"report_date": "2025-08-12",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"timing": null,
+"timing_words": null,
+"title": "Verrica Pharmaceuticals to Report Second Quarter 2025 Financial Results and Provide a Corporate Update on August 12, 2025",
+"url": "https://www.globenewswire.com/news-release/2025/08/06/3128178/0/en/Verrica-Pharmaceuticals-to-Report-Second-Quarter-2025-Financial-Results-and-Provide-a-Corporate-Update-on-August-12-2025.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-12 16:01",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"title": "Verrica Pharmaceuticals Reports Second Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/08/12/3132093/0/en/Verrica-Pharmaceuticals-Reports-Second-Quarter-2025-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-14 16:05",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"title": "Verrica Pharmaceuticals Reports Third Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/11/14/3188609/0/en/Verrica-Pharmaceuticals-Reports-Third-Quarter-2025-Financial-Results.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Fourth Quarter and Full Year 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-03-05 08:00",
+"report_date": "2026-03-11",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"timing": null,
+"timing_words": null,
+"title": "Verrica Pharmaceuticals to Report Fourth Quarter and Full Year 2025 Financial Results and Provide a Corporate Update on March 11, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/03/05/3250099/0/en/Verrica-Pharmaceuticals-to-Report-Fourth-Quarter-and-Full-Year-2025-Financial-Results-and-Provide-a-Corporate-Update-on-March-11-2026.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-03-11 08:00",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"title": "Verrica Pharmaceuticals Reports Fourth Quarter and Full Year 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/03/11/3253711/0/en/Verrica-Pharmaceuticals-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-05 08:00",
+"report_date": "2026-05-12",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"timing": null,
+"timing_words": null,
+"title": "Verrica Pharmaceuticals to Report First Quarter 2026 Financial Results and Provide a Corporate Update on May 12, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/05/05/3287591/0/en/verrica-pharmaceuticals-to-report-first-quarter-2026-financial-results-and-provide-a-corporate-update-on-may-12-2026.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-12 16:01",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"title": "Verrica Pharmaceuticals Reports First Quarter 2026 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/05/12/3293348/0/en/verrica-pharmaceuticals-reports-first-quarter-2026-financial-results.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-07-30 08:00",
+"report_date": "2026-08-06",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"timing": null,
+"timing_words": null,
+"title": "Verrica Pharmaceuticals to Report Second Quarter 2026 Financial Results and Provide a Corporate Update on August 6, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/07/30/3335994/0/en/verrica-pharmaceuticals-to-report-second-quarter-2026-financial-results-and-provide-a-corporate-update-on-august-6-2026.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-05 08:00",
+"report_date": "2026-11-12",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"timing": null,
+"timing_words": null,
+"title": "Verrica Pharmaceuticals to Report Third Quarter 2026 Financial Results and Provide a Corporate Update on November 12, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/11/05/3396383/0/en/verrica-pharmaceuticals-to-report-third-quarter-2026-financial-results-and-provide-a-corporate-update-on-november-12-2026.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-12 16:16",
+"site": "globenewswire.com",
+"stem": "Verrica",
+"title": "Verrica Pharmaceuticals Reports Third Quarter 2026 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/11/12/3402258/0/en/verrica-pharmaceuticals-reports-third-quarter-2026-financial-results.html"
+}
+],
+"tracked": true
+},
 "VRDN": {
 "backfilled": "2026-11-30",
 "name": "Viridian Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -54724,7 +56019,7 @@
 "VRTX": {
 "backfilled": "2026-11-30",
 "name": "Vertex",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -54986,7 +56281,7 @@
 "VSTM": {
 "backfilled": "2026-11-30",
 "name": "Verastem",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -55158,7 +56453,7 @@
 "VTGN": {
 "backfilled": "2026-11-30",
 "name": "Vistagen Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -55276,7 +56571,7 @@
 "VTRS": {
 "backfilled": "2026-11-30",
 "name": "Viatris",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -55562,7 +56857,7 @@
 "VTVT": {
 "backfilled": "2026-11-30",
 "name": "vTv Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -55640,7 +56935,7 @@
 "VXRT": {
 "backfilled": "2026-11-30",
 "name": "Vaxart",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -55732,7 +57027,7 @@
 "VYGR": {
 "backfilled": "2026-11-30",
 "name": "Voyager Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -55800,7 +57095,7 @@
 "WHWK": {
 "backfilled": "2026-11-30",
 "name": "Whitehawk Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -55878,7 +57173,7 @@
 "WVE": {
 "backfilled": "2026-11-30",
 "name": "Wave Life Sciences",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -55996,7 +57291,7 @@
 "XENE": {
 "backfilled": "2026-11-30",
 "name": "Xenon Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -56278,7 +57573,7 @@
 "XERS": {
 "backfilled": "2026-11-30",
 "name": "Xeris Biopharma Holdings",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:30 a.m. ET",
@@ -56503,7 +57798,7 @@
 "XFOR": {
 "backfilled": "2026-11-30",
 "name": "X4 Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": null,
@@ -56677,7 +57972,7 @@
 "XNCR": {
 "backfilled": "2026-11-30",
 "name": "Xencor",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -56795,7 +58090,7 @@
 "XOMA": {
 "backfilled": "2026-11-30",
 "name": "XOMA Royalty Corp.",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -56858,14 +58153,14 @@
 "XRTX": {
 "backfilled": "2026-11-30",
 "name": "XORTX Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [],
 "tracked": true
 },
 "YARW": {
 "backfilled": "2026-11-30",
 "name": "Yarrow Bioscience",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -56893,7 +58188,7 @@
 "ZBIO": {
 "backfilled": "2026-11-30",
 "name": "Zenas BioPharma",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -56981,7 +58276,7 @@
 "ZLAB": {
 "backfilled": "2026-11-30",
 "name": "Zai Lab",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "8:00 a.m. ET",
@@ -57233,7 +58528,7 @@
 "ZNTL": {
 "backfilled": "2026-11-30",
 "name": "Zentalis Pharmaceuticals",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -57351,7 +58646,7 @@
 "ZURA": {
 "backfilled": "2026-11-30",
 "name": "Zura Bio",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "kind": "results",
@@ -57459,7 +58754,7 @@
 "ZVRA": {
 "backfilled": "2026-11-30",
 "name": "Zevra Therapeutics",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",
@@ -57631,7 +58926,7 @@
 "ZYME": {
 "backfilled": "2026-11-30",
 "name": "Zymeworks",
-"read": "2026-12-10",
+"read": "2026-12-15",
 "releases": [
 {
 "call_time": "4:30 p.m. ET",

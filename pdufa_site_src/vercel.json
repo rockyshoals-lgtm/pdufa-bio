@@ -3014,6 +3014,16 @@
    "permanent": true
   },
   {
+   "source": "/pdufa/KYTX",
+   "destination": "/pdufa/KYTX-miv-cel-stiff-person-syndrome",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/MLTX",
+   "destination": "/pdufa/MLTX-sonelokimab-hidradenitis-suppurativa",
+   "permanent": true
+  },
+  {
    "source": "/drug/4d-150-4front-1",
    "destination": "/drug/4d-150",
    "permanent": true
@@ -3691,6 +3701,11 @@
   {
    "source": "/drug/hwk-206-phase",
    "destination": "/drug/hwk-206",
+   "permanent": true
+  },
+  {
+   "source": "/drug/ianalumab-bdux",
+   "destination": "/drug/ianalumab",
    "permanent": true
   },
   {
@@ -5081,16 +5096,6 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/KYTX",
-   "destination": "/pdufa/KYTX-miv-cel-stiff-person-syndrome",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/MLTX",
-   "destination": "/pdufa/MLTX-sonelokimab-hidradenitis-suppurativa",
    "permanent": true
   }
  ],

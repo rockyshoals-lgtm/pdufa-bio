@@ -3900,3 +3900,4 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-15 13:18 ET,7d32980f85280d9c5ff36ae41a95063066cd1167,pdufa_bmrn_2026-12-11_pombiliti_adolescents,BMRN,POMBILITI (cipaglucosidase alfa-atga) + OPFOLDA (miglustat) - adolescents with late-onset Pompe disease,row,,entered,,Decided
 2026-12-15 13:18 ET,7d32980f85280d9c5ff36ae41a95063066cd1167,pdufa_kytx_2027-06-15,KYTX,miv-cel (mivocabtagene autoleucel) - stiff person syndrome (BLA),row,,entered,,Upcoming
 2026-12-15 13:18 ET,7d32980f85280d9c5ff36ae41a95063066cd1167,pdufa_mltx_2027-09-30,MLTX,Sonelokimab - hidradenitis suppurativa (BLA),row,,entered,,Upcoming
+2026-12-15 17:38 ET,d8f1b9c1a0ca61fd9d191b9059c5e49934ac3224,pdufa_nvs_2026-12-15_khondaya_sjogrens,NVS,Khondaya (ianalumab-bdux) - severe Sjögren's disease,row,,entered,,Decided

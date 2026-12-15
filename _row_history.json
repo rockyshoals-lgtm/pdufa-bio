@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 770,
-"last_sha": "7d32980f85280d9c5ff36ae41a95063066cd1167",
-"last_ts": "2026-12-15 13:18 ET",
+"versions": 772,
+"last_sha": "d8f1b9c1a0ca61fd9d191b9059c5e49934ac3224",
+"last_ts": "2026-12-15 17:38 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -46818,6 +46818,18 @@
 "name": "Sonelokimab - hidradenitis suppurativa (BLA)",
 "st_was": "",
 "st_now": "Upcoming"
+},
+{
+"sha": "d8f1b9c1a0ca61fd9d191b9059c5e49934ac3224",
+"ts": "2026-12-15 17:38 ET",
+"id": "pdufa_nvs_2026-12-15_khondaya_sjogrens",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "NVS",
+"name": "Khondaya (ianalumab-bdux) - severe Sjögren's disease",
+"st_was": "",
+"st_now": "Decided"
 }
 ]
 }

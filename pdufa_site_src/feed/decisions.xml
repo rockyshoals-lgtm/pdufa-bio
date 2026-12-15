@@ -5,9 +5,19 @@
 <id>https://www.pdufa.bio/feed/decisions.xml</id>
 <link rel="self" type="application/atom+xml" href="https://www.pdufa.bio/feed/decisions.xml"/>
 <link rel="alternate" type="text/html" href="https://www.pdufa.bio/feed"/>
-<updated>2026-12-15T18:18:05Z</updated>
+<updated>2026-12-15T22:38:08Z</updated>
 <author><name>pdufa.bio</name><uri>https://www.pdufa.bio</uri></author>
 <rights>Facts from FDA and sponsor documents, each linked. Not investment advice.</rights>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/NVS-2026-12-15</id>
+<title>Khondaya FDA Approval Announced Dec 15, 2026 | NVS FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/NVS-2026-12-15"/>
+<published>2026-12-15T17:00:00Z</published>
+<updated>2026-12-15T22:38:08Z</updated>
+<category term="Approved"/>
+<summary>Khondaya (ianalumab-bdux), Novartis: Approved. FDA action date: not on record. Announced: December 15, 2026.</summary>
+<content type="html">&lt;p&gt;Khondaya (ianalumab-bdux), Novartis: Approved. FDA action date: not on record. Announced: December 15, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.sec.gov/Archives/edgar/data/0001114448/000117184326008043/f6k_121526.htm"&gt;Novartis AG Form 6-K&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 15, 2026, 5:38 PM ET.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://www.pdufa.bio/fda-decision/BMRN-2026-12-11</id>
 <title>POMBILITI + OPFOLDA Approval Announced Dec 11, 2026 | BMRN FDA</title>
@@ -627,16 +637,6 @@
 <category term="Approved"/>
 <summary>Tukysa (tucatinib) + trastuzumab + pertuzumab - HER2+ metastatic breast cancer maintenance (HER2CLIMB-05), Pfizer (Seagen): Approved. FDA action date: October 7, 2026.</summary>
 <content type="html">&lt;p&gt;Tukysa (tucatinib) + trastuzumab + pertuzumab - HER2+ metastatic breast cancer maintenance (HER2CLIMB-05), Pfizer (Seagen): Approved. FDA action date: October 7, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213411Orig1s010ltr.pdf"&gt;NDA 213411 SUPPL-10 (FDA letter)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Oct 15, 2026, 9:39 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/BMY-2026-09-30</id>
-<title>Camzyos - pediatric oHCM Approved Sep 30, 2026 | BMY FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/BMY-2026-09-30"/>
-<published>2026-09-30T16:00:00Z</published>
-<updated>2026-10-16T01:39:55Z</updated>
-<category term="Approved"/>
-<summary>Camzyos (mavacamten) - pediatric oHCM (SCOUT-HCM), Bristol Myers Squibb: Approved. FDA action date: September 30, 2026.</summary>
-<content type="html">&lt;p&gt;Camzyos (mavacamten) - pediatric oHCM (SCOUT-HCM), Bristol Myers Squibb: Approved. FDA action date: September 30, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/214998Orig1s013ltr.pdf"&gt;NDA 214998 SUPPL-13 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.businesswire.com/news/home/20260529154810/en/"&gt;sponsor document, June 1, 2026&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Oct 15, 2026, 9:39 PM ET.&lt;/p&gt;</content>
 </entry>
 <entry>
 <id>tag:pdufa.bio,2026:pdufa-date-change/CAPR/2026-08-22/2026-11-22</id>

@@ -364,10 +364,10 @@
   {
    "checked": "2026-12-15",
    "last_updated": "2026-11-27",
-   "total": 467,
+   "total": 470,
    "approved": 312,
-   "unapproved": 155,
-   "snapshot": null
+   "unapproved": 158,
+   "snapshot": "CRL_corpus_openFDA_2026-12-15.json"
   }
  ]
 }
