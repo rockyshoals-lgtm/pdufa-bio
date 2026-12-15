@@ -1,8 +1,30 @@
 {
- "held_since": null,
- "consecutive_held_runs": 0,
+ "held_since": "2026-12-15T17:54:44Z",
+ "consecutive_held_runs": 1,
  "emailed_at": null,
- "leads": [],
+ "leads": [
+  {
+   "source": "fda_press",
+   "row_id": "pdufa_svra_2026-11-22",
+   "key": "SVRA|press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+   "text": "Tue, 15 Dec 2026 'FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition' http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+   "first_seen": "2026-12-15T17:54:44Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:ianalumab",
+   "key": "ianalumab|fda-press:fda-approves-first-treatment-severe-sjogrens-disease-chronic",
+   "text": "/drug/ianalumab fda-press:fda-approves-first-treatment-severe-sjogrens-disease-chronic 'ianalumab' appears with approval language",
+   "first_seen": "2026-12-15T17:54:44Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:ianalumab",
+   "key": "ianalumab|sponsor:NVS:2026-12-15",
+   "text": "/drug/ianalumab sponsor:NVS:2026-12-15 'ianalumab' appears with approval language",
+   "first_seen": "2026-12-15T17:54:44Z"
+  }
+ ],
  "issued_keys": [
   "drug_pages|abs-201-headline|fda-oncology-notifications",
   "drug_pages|abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
@@ -25,6 +47,8 @@
   "drug_pages|escmid-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
   "drug_pages|european-respiratory|fda-press:fda-approves-first-plasmid-dna-based-immunotherapy-adults-re",
   "drug_pages|european-respiratory|sponsor:INO:2026-10-30",
+  "drug_pages|ianalumab|fda-press:fda-approves-first-treatment-severe-sjogrens-disease-chronic",
+  "drug_pages|ianalumab|sponsor:NVS:2026-12-15",
   "drug_pages|licaminlimab-predict-1|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
   "drug_pages|neladalkib|fda-oncology-notifications",
   "drug_pages|neladalkib|sponsor:GSK:2026-11-17",
@@ -67,6 +91,7 @@
   "fda_drugs_feed|pdufa_rhhby_2026-12-31_sle|http://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-treat-adults-primary-membranous-nephropathy",
   "fda_press|INSM|press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk",
   "fda_press|INSM|press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
+  "fda_press|SVRA|press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
   "fda_press|press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis",
   "fda_press|press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
   "fmp_press|pdufa_rhhby_2026-12-31_sle|https://www.businesswire.com/news/home/20261204794822/en/FDA-Approves-Genentech%E2%80%99s-Gazyva-for-Systemic-Lupus-Erythematosus-the-Most-Common-Form-of-Lupus/",

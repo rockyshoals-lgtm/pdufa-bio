@@ -17451,7 +17451,7 @@
 "complete": true
 },
 "2026-11": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "items": [
 {
 "app": "BLA761433",
@@ -18332,12 +18332,12 @@
 "complete": true
 },
 "2026-12": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "items": [
 {
 "app": "NDA213051",
 "brand": "Ozempic",
-"generic": "oral semaglutide",
+"generic": "semaglutide",
 "sponsor": "Novo",
 "kind": "efficacy supplement",
 "sub": "SUPPL-32",
