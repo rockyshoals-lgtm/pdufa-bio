@@ -761,7 +761,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESC",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-08-31",
    "location": "Munich, DE",
@@ -797,7 +797,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ERS",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-09-09",
    "location": "Barcelona, ES",
@@ -882,7 +882,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WCLC",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-09-15",
    "location": "Seoul, KR",
@@ -2782,7 +2782,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AACR-PANC",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-09-28",
    "location": "San Diego, US",
@@ -2811,7 +2811,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASTRO",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-09-30",
    "location": "Boston, US",
@@ -2847,7 +2847,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/EASD",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-10-02",
    "location": "Milan, IT",
@@ -2897,7 +2897,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WMS",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-10-03",
    "location": "Hiroshima, JP",
@@ -2918,7 +2918,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AAO",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-10-12",
    "location": "New Orleans, US",
@@ -2939,7 +2939,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACG",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-10-14",
    "location": "Nashville, US",
@@ -2960,7 +2960,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASBMR",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-10-12",
    "location": "Boston, US",
@@ -2989,7 +2989,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASN",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-10-25",
    "location": "Denver, US",
@@ -3025,7 +3025,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-10-23",
    "location": "Toronto, CA",
@@ -3082,7 +3082,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/IDWeek",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-10-24",
    "location": "Washington DC, US",
@@ -3103,7 +3103,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-10-27",
    "location": "Madrid, ES",
@@ -3251,7 +3251,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SITC",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-11-08",
    "location": "Phoenix, US",
@@ -3505,7 +3505,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AASLD",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-11-09",
    "location": "Denver, US",
@@ -3541,7 +3541,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACR",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-11-11",
    "location": "Orlando, US",
@@ -3577,7 +3577,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AHA",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-11-09",
    "location": "Chicago, US",
@@ -3598,7 +3598,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACAAI",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-11-16",
    "location": "Phoenix, US",
@@ -3619,7 +3619,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SNO",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-11-15",
    "location": "Philadelphia, US",
@@ -3640,7 +3640,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-11-17",
    "location": "National Harbor, US",
@@ -3669,7 +3669,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/CTAD",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-11-19",
    "location": "Boston, US",
@@ -3698,7 +3698,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ENA",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-11-20",
    "location": "Barcelona, ES",
@@ -4597,7 +4597,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AES",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-12-08",
    "location": "Denver, US",
@@ -4654,7 +4654,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-12-06",
    "location": "Singapore, SG",
@@ -4683,7 +4683,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SABCS",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-12-11",
    "location": "San Antonio, US",
@@ -4866,7 +4866,7 @@ export default [
   "cap": "",
   "st": "In progress",
   "url": "/conference/ASH",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-12-15",
    "location": "New Orleans, US",
@@ -5287,7 +5287,7 @@ export default [
   "cap": "",
   "st": "In progress",
   "url": "/conference/ESMO-IO",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2026-12-16",
    "location": "London, UK",
@@ -5330,7 +5330,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/JPM",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-01-14",
    "location": "San Francisco, US",
@@ -5647,7 +5647,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GI",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-01-23",
    "location": "San Francisco, US",
@@ -5668,7 +5668,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WORLD",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-02-04",
    "location": "San Diego, US",
@@ -5689,7 +5689,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISC",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-02-12",
    "location": "Houston, US",
@@ -5710,7 +5710,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GU",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-02-13",
    "location": "San Francisco, US",
@@ -5731,7 +5731,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAAAI",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-02-22",
    "location": "New Orleans, US",
@@ -5752,7 +5752,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATTD",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-03-06",
    "location": "Paris, FR",
@@ -5773,7 +5773,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECCO",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-03-06",
    "location": "Copenhagen, DK",
@@ -5794,7 +5794,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADPD",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-03-20",
    "location": "Barcelona, ES",
@@ -5815,7 +5815,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAD",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-03-23",
    "location": "San Francisco, US",
@@ -5836,7 +5836,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAU",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-03-22",
    "location": "Amsterdam, NL",
@@ -5857,7 +5857,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/CROI",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-03-24",
    "location": "San Diego, US",
@@ -7431,7 +7431,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-04-07",
    "location": "Orlando, US",
@@ -7452,7 +7452,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESCMID",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-04-13",
    "location": "Stockholm, SE",
@@ -7473,7 +7473,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACC",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-04-12",
    "location": "Houston, US",
@@ -7494,7 +7494,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAN",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-05-05",
    "location": "Washington DC, US",
@@ -7515,7 +7515,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/APA",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-05-05",
    "location": "New York, US",
@@ -7536,7 +7536,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASGCT",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-05-07",
    "location": "Philadelphia, US",
@@ -7557,7 +7557,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Breast",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-05-14",
    "location": "Milan, IT",
@@ -7578,7 +7578,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/HRS",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-05-16",
    "location": "San Francisco, US",
@@ -7599,7 +7599,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATS",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-05-19",
    "location": "New Orleans, US",
@@ -7620,7 +7620,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/DDW",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-05-18",
    "location": "Washington DC, US",
@@ -7641,7 +7641,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AUA",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-05-24",
    "location": "San Diego, US",
@@ -7662,7 +7662,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERA",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-06-06",
    "location": "Rotterdam, NL",
@@ -7683,7 +7683,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-06-08",
    "location": "Chicago, US",
@@ -7704,7 +7704,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENDO",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-06-07",
    "location": "Toronto, CA",
@@ -7725,7 +7725,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EULAR",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-06-12",
    "location": "Berlin, DE",
@@ -7746,7 +7746,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EHA",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-06-13",
    "location": "Barcelona, ES",
@@ -7767,7 +7767,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAN",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-06-15",
    "location": "Gothenburg, SE",
@@ -7788,7 +7788,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASL",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-06-19",
    "location": "London, UK",
@@ -7809,7 +7809,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADA",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-06-21",
    "location": "Washington DC, US",
@@ -7830,7 +7830,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISTH",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-06-30",
    "location": "Vancouver, CA",
@@ -7851,7 +7851,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAIC",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-07-21",
    "location": "Chicago, US",
@@ -7872,7 +7872,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESC",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-08-30",
    "location": "Milan, IT",
@@ -7893,7 +7893,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR-PANC",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-09-11",
    "location": "Boston, US",
@@ -7914,7 +7914,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERS",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-09-14",
    "location": "Milan, IT",
@@ -7935,7 +7935,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WCLC",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-09-14",
    "location": "Denver, US",
@@ -7956,7 +7956,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-09-21",
    "location": "Barcelona, ES",
@@ -7977,7 +7977,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASTRO",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-09-22",
    "location": "Chicago, US",
@@ -7998,7 +7998,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASD",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-09-24",
    "location": "Budapest, HU",
@@ -8019,7 +8019,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WMS",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-10-02",
    "location": "Helsinki, FI",
@@ -8040,7 +8040,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-10-08",
    "location": "Vienna, AT",
@@ -8061,7 +8061,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/IDWeek",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-10-09",
    "location": "Boston, US",
@@ -8082,7 +8082,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASBMR",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-10-18",
    "location": "Toronto, CA",
@@ -8103,7 +8103,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENA",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-10-30",
    "location": "Chicago, US",
@@ -8124,7 +8124,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASN",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-10-31",
    "location": "San Diego, US",
@@ -8145,7 +8145,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACR",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-11-03",
    "location": "San Francisco, US",
@@ -8166,7 +8166,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SITC",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-11-07",
    "location": "National Harbor, US",
@@ -8187,7 +8187,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AHA",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-11-08",
    "location": "Boston, US",
@@ -8208,7 +8208,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-11-10",
    "location": "Orlando, US",
@@ -8229,7 +8229,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACAAI",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-11-15",
    "location": "Nashville, US",
@@ -8250,7 +8250,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAO",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-11-15",
    "location": "Las Vegas, US",
@@ -8271,7 +8271,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AASLD",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-11-16",
    "location": "Philadelphia, US",
@@ -8292,7 +8292,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SNO",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-11-21",
    "location": "Phoenix, US",
@@ -8313,7 +8313,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AES",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-12-07",
    "location": "Baltimore, US",
@@ -8334,7 +8334,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-12-05",
    "location": "Singapore, SG",
@@ -8355,7 +8355,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/CTAD",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-12-10",
    "location": "Barcelona, ES",
@@ -8376,7 +8376,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SABCS",
-  "ua": "2026-12-14T20:44:41Z",
+  "ua": "2026-12-15T03:56:22Z",
   "_d": {
    "end": "2027-12-10",
    "location": "San Antonio, US",
@@ -17600,7 +17600,7 @@ export default [
    "trial": "Phase 1",
    "guided_precision": "day",
    "guided_window": "2026-12-14",
-   "guided_label": "Monday, December 14, 2026 / 02:45 p.m. - 04:15 p.m.…",
+   "guided_label": "Monday, December 14, 2026 / 02:45 p.m. - 04:15 p.m.\u2026",
    "guided_form": "ASH abstract page (onlineprogram.hematology.org, 2026 ASH online program)",
    "guided_filed": "2026-12-09",
    "guidance_text": "Alnylam also announced today that it will share Phase 1 healthy volunteer data for ALN-6400, an investigational RNAi therapeutic in development for bleeding disorders, at the 2026 American Society of Hematology (ASH) Annual Meeting and Exposition, being held December 12-15 in New Orleans.",
@@ -17616,7 +17616,7 @@ export default [
     {
      "date": "2026-12-14",
      "changed": "2026-12-11",
-     "why": "Re-sourced to the company's newest statement (ASH abstract page (onlineprogram.hematology.org, 2026 ASH online program) 2026-12-09): “Monday, December 14, 2026 / 02:45 p.m. - 04:15 p.m.…”. Was 2026-12-15 (month)."
+     "why": "Re-sourced to the company's newest statement (ASH abstract page (onlineprogram.hematology.org, 2026 ASH online program) 2026-12-09): \u201cMonday, December 14, 2026 / 02:45 p.m. - 04:15 p.m.\u2026\u201d. Was 2026-12-15 (month)."
     },
     {
      "date": "2026-12-14",
@@ -17627,7 +17627,7 @@ export default [
    "meeting_dates": "hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans",
    "meeting_dates_url": "https://www.hematology.org/meetings/annual-meeting",
    "date_quote": "882 ... Oral Abstract Session ... Monday, December 14, 2026 ... 02:45 p.m. - 04:15 p.m.",
-   "review": "Alnylam Pharmaceuticals, Inc. reported this readout on 2026-12-14: “Alnylam Reports Positive Phase 1 Results for Pexamsiran (ALN-6400) Supporting Development in Bleeding Disorders” (company press release (Business Wire)).",
+   "review": "Alnylam Pharmaceuticals, Inc. reported this readout on 2026-12-14: \u201cAlnylam Reports Positive Phase 1 Results for Pexamsiran (ALN-6400) Supporting Development in Bleeding Disorders\u201d (company press release (Business Wire)).",
    "reported_source_url": "https://www.businesswire.com/news/home/20261214227286/en/"
   }
  },
@@ -24087,7 +24087,7 @@ export default [
   "company": "ADC Therapeutics SA",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "ZYNLONTA + glofitamab LOTIS-7 (Phase 1b) Updated Phase 1b results, oral presentation at…",
+  "name": "ZYNLONTA + glofitamab LOTIS-7 (Phase 1b) Updated Phase 1b results, oral presentation at\u2026",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -24102,7 +24102,7 @@ export default [
    "trial": "LOTIS-7 (Phase 1b)",
    "guided_precision": "day",
    "guided_window": "2026-12-13",
-   "guided_label": "Sunday, December 13, 2026, 12:00 - 12:15 p.m. CT (68th ASH…",
+   "guided_label": "Sunday, December 13, 2026, 12:00 - 12:15 p.m. CT (68th ASH\u2026",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
    "guidance_text": "expanded LOTIS-7 data evaluating ZYNLONTA in combination with glofitamab ... Sunday, December 13, 2026",
@@ -24123,7 +24123,7 @@ export default [
    ],
    "ta_basis": "Company release: indication stated as relapsed/refractory large B-cell lymphoma",
    "dedupe_note": "2026-11-27: a second copy of this readout (readout_adct_2026-12-13-loncastuxi), added Nov 26 from the same company release with the drug named the other way round, was removed; this row is the one listing.",
-   "review": "ADC Therapeutics SA reported this readout on 2026-12-14: “ADC Therapeutics Highlights Updated LOTIS-7 Results in Relapsed or Refractory Large B-Cell Lymphoma and ZYNLONTA® Monotherapy Data in Marginal Zone Lymphoma at ASH” (company press release (PR Newswire)).",
+   "review": "ADC Therapeutics SA reported this readout on 2026-12-14: \u201cADC Therapeutics Highlights Updated LOTIS-7 Results in Relapsed or Refractory Large B-Cell Lymphoma and ZYNLONTA\u00ae Monotherapy Data in Marginal Zone Lymphoma at ASH\u201d (company press release (PR Newswire)).",
    "reported_source_url": "https://www.prnewswire.com/news-releases/adc-therapeutics-highlights-updated-lotis-7-results-in-relapsed-or-refractory-large-b-cell-lymphoma-and-zynlonta-monotherapy-data-in-marginal-zone-lymphoma-at-ash-302966161.html"
   }
  },
@@ -24133,7 +24133,7 @@ export default [
   "company": "ADC Therapeutics SA",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "ZYNLONTA (fixed-duration monotherapy) Multicenter Phase 2 investigator-initiated trial…",
+  "name": "ZYNLONTA (fixed-duration monotherapy) Multicenter Phase 2 investigator-initiated trial\u2026",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -24148,14 +24148,14 @@ export default [
    "trial": "Multicenter Phase 2 investigator-initiated trial",
    "guided_precision": "day",
    "guided_window": "2026-12-14",
-   "guided_label": "Monday, December 14, 2026, 11:15 - 11:30 a.m. CT (68th ASH…",
+   "guided_label": "Monday, December 14, 2026, 11:15 - 11:30 a.m. CT (68th ASH\u2026",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
    "guidance_text": "Report of a Multicenter Phase II Study ... Monday, December 14, 2026",
    "source_url": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-breadth-of-zynlonta-clinical-program-302928676.html",
    "source": "company guidance (company release)",
    "readout_described": "Phase 2 IIT data, oral presentation at ASH 2026 (Abstract #784)",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. First quote span \"Multicenter Phase II study of fixed-duration ZYNLONTA in r/r MZL\" is NOT on the page; page has abstract #784 title fragment \"Report of a Multicenter Phase II Study\" and body \"An investigator-led, multicenter Phase 2 study demonstrated high response rates and encouraging…",
+   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. First quote span \"Multicenter Phase II study of fixed-duration ZYNLONTA in r/r MZL\" is NOT on the page; page has abstract #784 title fragment \"Report of a Multicenter Phase II Study\" and body \"An investigator-led, multicenter Phase 2 study demonstrated high response rates and encouraging\u2026",
    "date_history": [
     {
      "date": "2026-12-14",
@@ -24168,7 +24168,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as relapsed/refractory marginal zone lymphoma (MZL)",
-   "review": "ADC Therapeutics SA reported this readout on 2026-12-14: “ADC Therapeutics Highlights Updated LOTIS-7 Results in Relapsed or Refractory Large B-Cell Lymphoma and ZYNLONTA® Monotherapy Data in Marginal Zone Lymphoma at ASH” (company press release (PR Newswire)).",
+   "review": "ADC Therapeutics SA reported this readout on 2026-12-14: \u201cADC Therapeutics Highlights Updated LOTIS-7 Results in Relapsed or Refractory Large B-Cell Lymphoma and ZYNLONTA\u00ae Monotherapy Data in Marginal Zone Lymphoma at ASH\u201d (company press release (PR Newswire)).",
    "reported_source_url": "https://www.prnewswire.com/news-releases/adc-therapeutics-highlights-updated-lotis-7-results-in-relapsed-or-refractory-large-b-cell-lymphoma-and-zynlonta-monotherapy-data-in-marginal-zone-lymphoma-at-ash-302966161.html"
   }
  },
@@ -25336,7 +25336,7 @@ export default [
   "company": "Ascentage Pharma Group International",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "Olverembatinib + lisaftoclax + azacitidine Phase Ib study (ASH abstract #3388) Phase Ib…",
+  "name": "Olverembatinib + lisaftoclax + azacitidine Phase Ib study (ASH abstract #3388) Phase Ib\u2026",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -25372,7 +25372,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as Venetoclax relapsed/refractory AML",
-   "review": "Ascentage Pharma Group International reported this readout on 2026-12-14: “ASH2026 | Ascentage Pharma Reports Positive Results of Lisaftoclax plus Olverembatinib in Patients with Venetoclax-Resistant R/R AML” (company press release (GlobeNewswire)).",
+   "review": "Ascentage Pharma Group International reported this readout on 2026-12-14: \u201cASH2026 | Ascentage Pharma Reports Positive Results of Lisaftoclax plus Olverembatinib in Patients with Venetoclax-Resistant R/R AML\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421242/0/en/ash2026-ascentage-pharma-reports-positive-results-of-lisaftoclax-plus-olverembatinib-in-patients-with-venetoclax-resistant-r-r-aml.html"
   }
  },
@@ -25973,7 +25973,7 @@ export default [
     {
      "date": "2026-12-12",
      "changed": "2026-11-26",
-     "why": "Re-sourced to the company's newest statement (press release 2026-11-04): “December 12, 2026, 5:30-7:30 PM (ASH poster)”. Was 2026-12-31 (month)."
+     "why": "Re-sourced to the company's newest statement (press release 2026-11-04): \u201cDecember 12, 2026, 5:30-7:30 PM (ASH poster)\u201d. Was 2026-12-31 (month)."
     },
     {
      "date": "2026-12-14",
@@ -25983,7 +25983,7 @@ export default [
    ],
    "ta_basis": "Company release: indication stated as Light-chain (AL) amyloidosis",
    "date_quote": "December 12, 2026, 5:30-7:30 PM",
-   "review": "Autolus Therapeutics plc reported this readout on 2026-12-14: “Autolus Therapeutics Announces Clinical Data Presentations at American Society of Hematology (ASH) Annual Meeting 2026” (company press release (GlobeNewswire)).",
+   "review": "Autolus Therapeutics plc reported this readout on 2026-12-14: \u201cAutolus Therapeutics Announces Clinical Data Presentations at American Society of Hematology (ASH) Annual Meeting 2026\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420726/0/en/x.html"
   }
  },
@@ -27666,7 +27666,7 @@ export default [
    "guided_label": "Monday, December 14, 3:45-4:00pm EST (ASH oral)",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Monday, December 14, 3:45 – 4:00pm EST",
+   "guidance_text": "Monday, December 14, 3:45 \u2013 4:00pm EST",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395409/0/en/disc-medicine-announces-multiple-presentations-across-portfolio-at-the-68th-american-society-of-hematology-ash-annual-meeting.html",
    "source": "company guidance (company release)",
    "readout_described": "results, ASH oral",
@@ -27679,7 +27679,7 @@ export default [
     {
      "date": "2026-12-14",
      "changed": "2026-11-26",
-     "why": "Re-sourced to the company's newest statement (press release 2026-11-04): “Monday, December 14, 3:45-4:00pm EST (ASH oral)”. Was 2026-12-31 (month)."
+     "why": "Re-sourced to the company's newest statement (press release 2026-11-04): \u201cMonday, December 14, 3:45-4:00pm EST (ASH oral)\u201d. Was 2026-12-31 (month)."
     },
     {
      "date": "2026-12-14",
@@ -27688,8 +27688,8 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as Polycythemia vera",
-   "date_quote": "Monday, December 14, 3:45 – 4:00pm EST",
-   "review": "Disc Medicine, Inc. reported this readout on 2026-12-14: “Disc Medicine Shares Update from Phase 2 RESTORE-PV Trial of DISC-3405 at 68th American Society of Hematology (ASH) Annual Meeting, Highlighting Consistent Clinical Activity and Differentiated Profile in Polycythemia Vera” (company press release (GlobeNewswire)).",
+   "date_quote": "Monday, December 14, 3:45 \u2013 4:00pm EST",
+   "review": "Disc Medicine, Inc. reported this readout on 2026-12-14: \u201cDisc Medicine Shares Update from Phase 2 RESTORE-PV Trial of DISC-3405 at 68th American Society of Hematology (ASH) Annual Meeting, Highlighting Consistent Clinical Activity and Differentiated Profile in Polycythemia Vera\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-shares-update-phase-2-restore-pv-trial-disc-3405"
   }
  },
@@ -27699,7 +27699,7 @@ export default [
   "company": "Disc Medicine, Inc.",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "DISC-3405 DISC-3405-102 Phase 1b Preliminary results from DISC-3405-102 Phase 1b…",
+  "name": "DISC-3405 DISC-3405-102 Phase 1b Preliminary results from DISC-3405-102 Phase 1b\u2026",
   "type": "Readout",
   "ta": "Hematology",
   "cap": "",
@@ -27717,11 +27717,11 @@ export default [
    "guided_label": "Saturday, December 12, 5:30 - 7:30pm EST (ASH poster)",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Preliminary results from DISC-3405-102: A phase 1b study ... Saturday, December 12, 5:30 – 7:30pm EST",
+   "guidance_text": "Preliminary results from DISC-3405-102: A phase 1b study ... Saturday, December 12, 5:30 \u2013 7:30pm EST",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395409/0/en/disc-medicine-announces-multiple-presentations-across-portfolio-at-the-68th-american-society-of-hematology-ash-annual-meeting.html",
    "source": "company guidance (company release)",
    "readout_described": "Preliminary results from DISC-3405-102 Phase 1b (poster, Publication 1180) at ASH 2026",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the GlobeNewswire Disc ASH release: Publication No. 1180 poster, title begins 'Preliminary results from DISC-3405-102: A phase 1b study of', date line 'Date / Time: Saturday, December 12, 5:30 – 7:30pm EST' (en dash with spaces, as in the quote). Fragments verbatim. Existing row…",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the GlobeNewswire Disc ASH release: Publication No. 1180 poster, title begins 'Preliminary results from DISC-3405-102: A phase 1b study of', date line 'Date / Time: Saturday, December 12, 5:30 \u2013 7:30pm EST' (en dash with spaces, as in the quote). Fragments verbatim. Existing row\u2026",
    "date_history": [
     {
      "date": "2026-12-15",
@@ -27730,7 +27730,7 @@ export default [
     {
      "date": "2026-12-12",
      "changed": "2026-11-26",
-     "why": "Re-sourced to the company's newest statement (press release 2026-11-04): “Saturday, December 12, 5:30 - 7:30pm EST (ASH poster)”. Was 2026-12-15 (month)."
+     "why": "Re-sourced to the company's newest statement (press release 2026-11-04): \u201cSaturday, December 12, 5:30 - 7:30pm EST (ASH poster)\u201d. Was 2026-12-15 (month)."
     },
     {
      "date": "2026-12-14",
@@ -27739,7 +27739,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as Sickle cell disease",
-   "review": "Disc Medicine, Inc. reported this readout on 2026-12-14: “Disc Medicine Shares Update from Phase 2 RESTORE-PV Trial of DISC-3405 at 68th American Society of Hematology (ASH) Annual Meeting, Highlighting Consistent Clinical Activity and Differentiated Profile in Polycythemia Vera” (company press release (GlobeNewswire)).",
+   "review": "Disc Medicine, Inc. reported this readout on 2026-12-14: \u201cDisc Medicine Shares Update from Phase 2 RESTORE-PV Trial of DISC-3405 at 68th American Society of Hematology (ASH) Annual Meeting, Highlighting Consistent Clinical Activity and Differentiated Profile in Polycythemia Vera\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-shares-update-phase-2-restore-pv-trial-disc-3405"
   }
  },
@@ -28297,7 +28297,7 @@ export default [
     {
      "date": "2026-12-14",
      "changed": "2026-11-26",
-     "why": "Re-sourced to the company's newest statement (press release 2026-11-04): “December 14, 3:00 p.m. CST (ASH 2026 oral)”. Was 2026-12-15 (month)."
+     "why": "Re-sourced to the company's newest statement (press release 2026-11-04): \u201cDecember 14, 3:00 p.m. CST (ASH 2026 oral)\u201d. Was 2026-12-15 (month)."
     },
     {
      "date": "2026-12-14",
@@ -28306,7 +28306,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as NPM1-m/FLT3-ITD+ newly diagnosed AML; R/R NPM1/FLT3 co-mutated AML",
-   "review": "Kura Oncology, Inc. reported this readout on 2026-12-14: “Kura Oncology and Kyowa Kirin Present ASH 2026 Data Underscoring Ziftomenib’s Potential Best-In-Class Profile Across Multiple AML Settings, Genotypes and Combination Regimens” (company press release (GlobeNewswire)).",
+   "review": "Kura Oncology, Inc. reported this readout on 2026-12-14: \u201cKura Oncology and Kyowa Kirin Present ASH 2026 Data Underscoring Ziftomenib\u2019s Potential Best-In-Class Profile Across Multiple AML Settings, Genotypes and Combination Regimens\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/0/en/x.html"
   }
  },
@@ -28316,7 +28316,7 @@ export default [
   "company": "Kura Oncology, Inc.",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "ziftomenib + venetoclax/azacitidine KOMET-007 Long-term results from KOMET-007 (poster,…",
+  "name": "ziftomenib + venetoclax/azacitidine KOMET-007 Long-term results from KOMET-007 (poster,\u2026",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -28339,7 +28339,7 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Long-term results from KOMET-007 (poster, Abstract #5192) at ASH 2026",
    "date_quote": "2026 American Society of Hematology (ASH) Annual Meeting",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the GlobeNewswire Kura/Kyowa Kirin ASH release: table row reads 'Poster Presentation #5192' with cell 'Session 617 / December 14 / 6:00-8:00 p.m. CST / Hall F' (plain hyphen, no spaces); title ends 'Long-term results from KOMET-007' (ziftomenib + venetoclax/azacitidine, newly diagnosed…",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the GlobeNewswire Kura/Kyowa Kirin ASH release: table row reads 'Poster Presentation #5192' with cell 'Session 617 / December 14 / 6:00-8:00 p.m. CST / Hall F' (plain hyphen, no spaces); title ends 'Long-term results from KOMET-007' (ziftomenib + venetoclax/azacitidine, newly diagnosed\u2026",
    "date_history": [
     {
      "date": "2026-12-15",
@@ -28348,7 +28348,7 @@ export default [
     {
      "date": "2026-12-14",
      "changed": "2026-11-26",
-     "why": "Re-sourced to the company's newest statement (press release 2026-11-04): “December 14, 6:00-8:00 p.m. CST (ASH poster)”. Was 2026-12-15 (month)."
+     "why": "Re-sourced to the company's newest statement (press release 2026-11-04): \u201cDecember 14, 6:00-8:00 p.m. CST (ASH poster)\u201d. Was 2026-12-15 (month)."
     },
     {
      "date": "2026-12-14",
@@ -28357,7 +28357,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as Newly diagnosed NPM1-m AML",
-   "review": "Kura Oncology, Inc. reported this readout on 2026-12-14: “Kura Oncology and Kyowa Kirin Present ASH 2026 Data Underscoring Ziftomenib’s Potential Best-In-Class Profile Across Multiple AML Settings, Genotypes and Combination Regimens” (company press release (GlobeNewswire)).",
+   "review": "Kura Oncology, Inc. reported this readout on 2026-12-14: \u201cKura Oncology and Kyowa Kirin Present ASH 2026 Data Underscoring Ziftomenib\u2019s Potential Best-In-Class Profile Across Multiple AML Settings, Genotypes and Combination Regimens\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/0/en/x.html"
   }
  },
@@ -31807,7 +31807,7 @@ export default [
      "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
    ],
-   "review": "Relay Therapeutics, Inc. reported this readout on 2026-12-14: “Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting” (company press release (GlobeNewswire)).",
+   "review": "Relay Therapeutics, Inc. reported this readout on 2026-12-14: \u201cRelay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421166/0/en/x.html"
   }
  },
@@ -34027,11 +34027,11 @@ export default [
    "guided_label": "Sunday, December 13th, 4:30-6:00 PM (ASH 2026 oral)",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Oral Presentation / Publication Number: 662 / Sunday, December 13th / Session Time: 4:30–6:00 PM",
+   "guidance_text": "Oral Presentation / Publication Number: 662 / Sunday, December 13th / Session Time: 4:30\u20136:00 PM",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
    "source": "company guidance (company release)",
    "readout_described": "ASH oral, Publication 662",
-   "date_quote": "Sunday, December 13th / Session Time: 4:30–6:00 PM",
+   "date_quote": "Sunday, December 13th / Session Time: 4:30\u20136:00 PM",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Syndax 11/04/2026 release table: Publication 662, oral, final analysis of Beat AML phase 1b (aza/ven/revumenib), Sunday, December 13th, 4:30-6:00 PM.",
    "date_history": [
     {
@@ -34045,7 +34045,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as newly diagnosed NPM1m or KMT2Ar AML",
-   "review": "Syndax Pharmaceuticals Inc reported this readout on 2026-12-14: “Syndax Showcases Breadth and Depth of Revuforj® (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026” (company press release (GlobeNewswire)).",
+   "review": "Syndax Pharmaceuticals Inc reported this readout on 2026-12-14: \u201cSyndax Showcases Breadth and Depth of Revuforj\u00ae (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/x.html"
   }
  },
@@ -34119,11 +34119,11 @@ export default [
    "guided_label": "Saturday, December 12th, 4:00-5:30 PM (ASH 2026 oral)",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Oral Presentation / Publication Number: 388 / Saturday, December 12th / Session Time: 4:00–5:30 PM",
+   "guidance_text": "Oral Presentation / Publication Number: 388 / Saturday, December 12th / Session Time: 4:00\u20135:30 PM",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
    "source": "company guidance (company release)",
    "readout_described": "ASH oral, Publication 388",
-   "date_quote": "Saturday, December 12th / Session Time: 4:00–5:30 PM",
+   "date_quote": "Saturday, December 12th / Session Time: 4:00\u20135:30 PM",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Syndax release: Publication 388, oral, revumenib pre-emptive therapy, ALLG AMLM26 INTERCEPT platform trial, Saturday, December 12th, 4:00-5:30 PM.",
    "date_history": [
     {
@@ -34137,7 +34137,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as NPM1m or KMT2Ar AML with MRD or early relapse",
-   "review": "Syndax Pharmaceuticals Inc reported this readout on 2026-12-14: “Syndax Showcases Breadth and Depth of Revuforj® (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026” (company press release (GlobeNewswire)).",
+   "review": "Syndax Pharmaceuticals Inc reported this readout on 2026-12-14: \u201cSyndax Showcases Breadth and Depth of Revuforj\u00ae (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/x.html"
   }
  },
@@ -34455,7 +34455,7 @@ export default [
   "company": "Actinium Pharmaceuticals, Inc.",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "Iomab-ACT (131I apamistamab) nonmyeloablative conditioning not stated first preliminary…",
+  "name": "Iomab-ACT (131I apamistamab) nonmyeloablative conditioning not stated first preliminary\u2026",
   "type": "Readout",
   "ta": "Hematology",
   "cap": "",
@@ -34473,11 +34473,11 @@ export default [
    "guided_label": "Sunday, December 13, 2026, 6:00 PM-8:00 PM (ASH poster)",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Date: Sunday, December 13, 2026 / Time: 6:00 PM – 8:00 PM",
+   "guidance_text": "Date: Sunday, December 13, 2026 / Time: 6:00 PM \u2013 8:00 PM",
    "source_url": "https://www.prnewswire.com/news-releases/actinium-pharmaceuticals-announces-three-ash-2026-abstracts-highlighting-iomab-act-clinical-results-in-car-t-cell-therapy-and-sickle-cell-disease-302929345.html",
    "source": "company guidance (company release)",
    "readout_described": "first preliminary results, ASH poster",
-   "date_quote": "Date: Sunday, December 13, 2026 / Time: 6:00 PM – 8:00 PM",
+   "date_quote": "Date: Sunday, December 13, 2026 / Time: 6:00 PM \u2013 8:00 PM",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Actinium 11/04/2026 release: poster 'First Preliminary Results of ... Iomab-ACT as Nonmyeloablative Conditioning for HLA-Matched Sibling Allogeneic SCT in Severe Sickle Cell Disease', Sunday Dec 13, 2026 6:00-8:00 PM; no trial name/NCT given.",
    "date_history": [
     {
@@ -34491,7 +34491,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as severe sickle cell disease",
-   "review": "Actinium Pharmaceuticals, Inc. reported this readout on 2026-12-14: “Actinium Pharmaceuticals Highlights Results Demonstrating That Iomab-ACT Enabled Successful Transplant in Severe Sickle Cell Disease at ASH 2026” (company press release (PR Newswire)).",
+   "review": "Actinium Pharmaceuticals, Inc. reported this readout on 2026-12-14: \u201cActinium Pharmaceuticals Highlights Results Demonstrating That Iomab-ACT Enabled Successful Transplant in Severe Sickle Cell Disease at ASH 2026\u201d (company press release (PR Newswire)).",
    "reported_source_url": "https://www.prnewswire.com/news-releases/actinium-pharmaceuticals-highlights-results-demonstrating-that-iomab-act-enabled-successful-transplant-in-severe-sickle-cell-disease-at-ash-2026-302966313.html"
   }
  },
@@ -34597,11 +34597,11 @@ export default [
    "guided_label": "Monday, December 14, 10:30 AM-12:00 PM CT session (ASH oral)",
    "guided_form": "press release",
    "guided_filed": "2026-11-19",
-   "guidance_text": "Oral Presentation ... Session Date/Time (CT): Monday, December 14 / 10:30 AM – 12:00 PM",
+   "guidance_text": "Oral Presentation ... Session Date/Time (CT): Monday, December 14 / 10:30 AM \u2013 12:00 PM",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant-and-classical-hematology-programs-at-american-society-of-hematology-ash.html",
    "source": "company guidance (company release)",
    "readout_described": "primary analysis, ASH oral #785",
-   "date_quote": "Session Date/Time (CT): Monday, December 14 / 10:30 AM – 12:00 PM",
+   "date_quote": "Session Date/Time (CT): Monday, December 14 / 10:30 AM \u2013 12:00 PM",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Regeneron 11/19/2026 release table: abstract #785 oral, odronextamab in R/R MZL, primary analysis from ELM-2, Monday December 14, 10:30 AM-12:00 PM CT session.",
    "date_history": [
     {
@@ -34615,7 +34615,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as relapsed/refractory marginal zone lymphoma",
-   "review": "Regeneron Pharmaceuticals Inc. reported this readout on 2026-12-14: “Ordspono® (odronextamab) Demonstrates High Rates of Deep and Durable Responses in Patients with Relapsed/Refractory Marginal Zone Lymphoma (R/R MZL) in Potentially Pivotal Clinical Trial” (company press release (GlobeNewswire, read on Regeneron's investor site)).",
+   "review": "Regeneron Pharmaceuticals Inc. reported this readout on 2026-12-14: \u201cOrdspono\u00ae (odronextamab) Demonstrates High Rates of Deep and Durable Responses in Patients with Relapsed/Refractory Marginal Zone Lymphoma (R/R MZL) in Potentially Pivotal Clinical Trial\u201d (company press release (GlobeNewswire, read on Regeneron's investor site)).",
    "reported_source_url": "https://investor.regeneron.com/news-releases/news-release-details/ordsponor-odronextamab-demonstrates-high-rates-deep-and-durable"
   }
  },
@@ -35020,7 +35020,7 @@ export default [
   "company": "Moleculin Biotech, Inc.",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "naxtarubicin (annamycin) Phase 2/3 MIRACLE (MB-108) first interim analysis, ASH 2026…",
+  "name": "naxtarubicin (annamycin) Phase 2/3 MIRACLE (MB-108) first interim analysis, ASH 2026\u2026",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -35052,7 +35052,7 @@ export default [
     {
      "date": "2026-12-12",
      "changed": "2026-12-11",
-     "why": "Re-sourced to the company's newest statement (ASH abstract page (onlineprogram.hematology.org, 2026 ASH online program) 2026-12-10): “Saturday, December 12, 2026 / 05:30 p.m. - 07:30 p.m.”. Was 2026-12-15 (month)."
+     "why": "Re-sourced to the company's newest statement (ASH abstract page (onlineprogram.hematology.org, 2026 ASH online program) 2026-12-10): \u201cSaturday, December 12, 2026 / 05:30 p.m. - 07:30 p.m.\u201d. Was 2026-12-15 (month)."
     },
     {
      "date": "2026-12-14",
@@ -35061,7 +35061,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as relapsed or refractory AML (second line)",
-   "review": "Moleculin Biotech, Inc. reported this readout on 2026-12-14: “Moleculin Presents Encouraging Interim Data From Pivotal MIRACLE Trial at the 68th American Society of Hematology (ASH) Annual Meeting” (company press release (GlobeNewswire)).",
+   "review": "Moleculin Biotech, Inc. reported this readout on 2026-12-14: \u201cMoleculin Presents Encouraging Interim Data From Pivotal MIRACLE Trial at the 68th American Society of Hematology (ASH) Annual Meeting\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420612/0/en/x.html"
   }
  },
@@ -36377,7 +36377,7 @@ export default [
   "company": "Johnson & Johnson",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "JNJ-88549968 (CALRmut x CD3 T-cell engager) first-in-human Phase 1 (abstract #1033)…",
+  "name": "JNJ-88549968 (CALRmut x CD3 T-cell engager) first-in-human Phase 1 (abstract #1033)\u2026",
   "type": "Readout",
   "ta": "Hematology",
   "cap": "",
@@ -36395,11 +36395,11 @@ export default [
    "guided_label": "Dec. 14, 2026, 4:30 - 4:45 PM CST (ASH oral)",
    "guided_form": "presentation",
    "guided_filed": "2026-11-10",
-   "guidance_text": "Dec. 14, 2026 4:30 – 4:45 PM",
+   "guidance_text": "Dec. 14, 2026 4:30 \u2013 4:45 PM",
    "source_url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
    "source": "company guidance (company release)",
    "readout_described": "first Phase 1 data, ASH 2026 oral presentation",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same chart: abstract #1033 oral, 'First data from Phase 1 study ... JNJ-88549968 ... essential thrombocythemia (ET)'; cell reads 'Dec. 14, 2026' / '4:30 – 4:45 PM' with CST only in the header. Quote correction only; 4:30 CST = 5:30 ET correct.",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same chart: abstract #1033 oral, 'First data from Phase 1 study ... JNJ-88549968 ... essential thrombocythemia (ET)'; cell reads 'Dec. 14, 2026' / '4:30 \u2013 4:45 PM' with CST only in the header. Quote correction only; 4:30 CST = 5:30 ET correct.",
    "date_history": [
     {
      "date": "2026-12-14",
@@ -36412,7 +36412,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as essential thrombocythemia",
-   "review": "Johnson & Johnson reported this readout on 2026-12-14: “Johnson & Johnson reports promising first data for novel investigational CALRmut×CD3 T-cell engaging antibody in essential thrombocythemia” (company press release (PR Newswire)).",
+   "review": "Johnson & Johnson reported this readout on 2026-12-14: \u201cJohnson & Johnson reports promising first data for novel investigational CALRmut\u00d7CD3 T-cell engaging antibody in essential thrombocythemia\u201d (company press release (PR Newswire)).",
    "reported_source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-promising-first-data-for-novel-investigational-calrmutOcd3-t-cell-engaging-antibody-in-essential-thrombocythemia-302966988.html"
   }
  },
@@ -37426,7 +37426,7 @@ export default [
   "company": "Bristol-Myers Squibb Company",
   "d": "2026-12-13",
   "dp": "day",
-  "name": "tunlucabtagene autoleucel (tunlu-cel; BMS-986453), BCMAxGPRC5D dual-targeting CAR T…",
+  "name": "tunlucabtagene autoleucel (tunlu-cel; BMS-986453), BCMAxGPRC5D dual-targeting CAR T\u2026",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -37448,7 +37448,7 @@ export default [
    "source_url": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
    "source": "company guidance (company release)",
    "readout_described": "Phase 1 clinical data, oral presentation (#116) at ASH 2026",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the BusinessWire BMS ASH release (URL dated 20261118; page shows no explicit date, so source_date 2026-11-19 may be 2026-11-18): row 'Oral #116', title begins 'BMS-986453, a dual-targeting BCMA×GPRC5D autologous CAR T cell therapy', 'Saturday, December 12', '9:45-10 AM'; table header…",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the BusinessWire BMS ASH release (URL dated 20261118; page shows no explicit date, so source_date 2026-11-19 may be 2026-11-18): row 'Oral #116', title begins 'BMS-986453, a dual-targeting BCMA\u00d7GPRC5D autologous CAR T cell therapy', 'Saturday, December 12', '9:45-10 AM'; table header\u2026",
    "date_history": [
     {
      "date": "2026-12-12",
@@ -37461,7 +37461,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as relapsed/refractory multiple myeloma",
-   "review": "Bristol-Myers Squibb Company reported this readout on 2026-12-13: “Bristol Myers Squibb Presents Five-Year Landmark Survival Data for Breyanzi in Second-Line Large B-Cell Lymphoma and Highlights Progress Across Its Next-Generation CAR T Cell Therapy Pipeline at the 2026 ASH Annual Meeting” (company press release (Business Wire)).",
+   "review": "Bristol-Myers Squibb Company reported this readout on 2026-12-13: \u201cBristol Myers Squibb Presents Five-Year Landmark Survival Data for Breyanzi in Second-Line Large B-Cell Lymphoma and Highlights Progress Across Its Next-Generation CAR T Cell Therapy Pipeline at the 2026 ASH Annual Meeting\u201d (company press release (Business Wire)).",
    "reported_source_url": "https://www.businesswire.com/news/home/20261211249781/en/"
   }
  },
@@ -37849,7 +37849,7 @@ export default [
   "company": "Incyte Corp",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "latarcibart (anti-protein S antibody) Phase 1/2 open-label extension study (latarcibart,…",
+  "name": "latarcibart (anti-protein S antibody) Phase 1/2 open-label extension study (latarcibart,\u2026",
   "type": "Readout",
   "ta": "Hematology",
   "cap": "",
@@ -37867,11 +37867,11 @@ export default [
    "guided_label": "December 14, 2026; 3:30 - 3:45 p.m. CT",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
-   "guidance_text": "Long-Term Efficacy and Safety of a Novel Protein S Antibody for Prophylaxis in Adolescents and Adults ... December 14, 2026; 3:30 – 3:45 p.m. CT, 4:30 – 4:45 p.m. ET",
+   "guidance_text": "Long-Term Efficacy and Safety of a Novel Protein S Antibody for Prophylaxis in Adolescents and Adults ... December 14, 2026; 3:30 \u2013 3:45 p.m. CT, 4:30 \u2013 4:45 p.m. ET",
    "source_url": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
    "source": "company guidance (company release)",
    "readout_described": "ASH 2026 oral presentation, Publication 880",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Incyte ASH release: Publication 880 title 'Long-Term Efficacy and Safety of a Novel Protein S Antibody for Prophylaxis in Adolescents and Adults with Von Willebrand Disease: Results from a Phase 1/2 Open-Label Extension Study of Latarcibart (VGA039)', date line 'December 14, 2026; 3:30 – 3:45…",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Incyte ASH release: Publication 880 title 'Long-Term Efficacy and Safety of a Novel Protein S Antibody for Prophylaxis in Adolescents and Adults with Von Willebrand Disease: Results from a Phase 1/2 Open-Label Extension Study of Latarcibart (VGA039)', date line 'December 14, 2026; 3:30 \u2013 3:45\u2026",
    "date_history": [
     {
      "date": "2026-12-14",
@@ -37884,7 +37884,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as von Willebrand disease (prophylaxis)",
-   "review": "Incyte Corp reported this readout on 2026-12-14: “Incyte Presents Compelling New INCA033989 Data Demonstrating Deep and Durable Responses in ET and MF; and Latarcibart Data Showing Durable Bleed Reduction at ASH 2026” (company press release (Business Wire)).",
+   "review": "Incyte Corp reported this readout on 2026-12-14: \u201cIncyte Presents Compelling New INCA033989 Data Demonstrating Deep and Durable Responses in ET and MF; and Latarcibart Data Showing Durable Bleed Reduction at ASH 2026\u201d (company press release (Business Wire)).",
    "reported_source_url": "https://investor.incyte.com/news-releases/news-release-details/incyte-presents-compelling-new-inca033989-data-demonstrating"
   }
  },
@@ -38983,7 +38983,7 @@ export default [
   "company": "TScan Therapeutics, Inc.",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "TSC-101 Phase 1 ALLOHA, Cohort C Poster presentation at 68th ASH Annual Meeting…",
+  "name": "TSC-101 Phase 1 ALLOHA, Cohort C Poster presentation at 68th ASH Annual Meeting\u2026",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -39005,7 +39005,7 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/0001783328/000119312526456865/tcrx-ex99_1.htm",
    "source": "company guidance (SEC filing)",
    "readout_described": "Poster presentation at 68th ASH Annual Meeting (Publication Number 4178)",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read sec.gov 8-K Ex.99.1 'TScan Therapeutics Reports Third Quarter 2026 Financial Results and Provides Corporate Update' (Nov 12, 2026). Block verbatim: title 'Phase 1 (ALLOHA) trial cohort C: TSC-101 eliminates recipient hematopoietic cells and demonstrates potential for improved outcomes in…",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read sec.gov 8-K Ex.99.1 'TScan Therapeutics Reports Third Quarter 2026 Financial Results and Provides Corporate Update' (Nov 12, 2026). Block verbatim: title 'Phase 1 (ALLOHA) trial cohort C: TSC-101 eliminates recipient hematopoietic cells and demonstrates potential for improved outcomes in\u2026",
    "date_history": [
     {
      "date": "2026-12-13",
@@ -39018,7 +39018,7 @@ export default [
     }
    ],
    "ta_basis": "Sponsor SEC filing: indication stated as AML, ALL, or MDS post-allogeneic RIC HCT",
-   "review": "TScan Therapeutics, Inc. reported this readout on 2026-12-14: “TScan Therapeutics Announces Updated Data from Cohort C of the ALLOHA™ Phase 1 Heme Trial at the 68th American Society of Hematology Annual Meeting and Exposition” (company press release (GlobeNewswire)).",
+   "review": "TScan Therapeutics, Inc. reported this readout on 2026-12-14: \u201cTScan Therapeutics Announces Updated Data from Cohort C of the ALLOHA\u2122 Phase 1 Heme Trial at the 68th American Society of Hematology Annual Meeting and Exposition\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420554/0/en/x.html"
   }
  },
@@ -39225,7 +39225,7 @@ export default [
   "company": "Lyell Immunopharma, Inc.",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "ronde-cel (rondecabtagene autoleucel) PiNACLE (single-arm pivotal) Updated PiNACLE…",
+  "name": "ronde-cel (rondecabtagene autoleucel) PiNACLE (single-arm pivotal) Updated PiNACLE\u2026",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -39247,7 +39247,7 @@ export default [
    "source_url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-present-positive-updated-ronde-cel-data-more",
    "source": "company guidance (company release)",
    "readout_described": "Updated PiNACLE results, ASH 2026 oral presentation (Oral Abstract 1028)",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read company IR page (Nov 4, 2026) 'Lyell Immunopharma to Present Positive Updated Ronde-Cel Data ... from PiNACLE Pivotal Trial in 3L+ ...'. Block: 'Oral Abstract 1028'; 'Session: Monday, December 14, 2026, 4:45 CST'. Body: 'Updated results, including additional patients and longer follow-up, are…",
+   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read company IR page (Nov 4, 2026) 'Lyell Immunopharma to Present Positive Updated Ronde-Cel Data ... from PiNACLE Pivotal Trial in 3L+ ...'. Block: 'Oral Abstract 1028'; 'Session: Monday, December 14, 2026, 4:45 CST'. Body: 'Updated results, including additional patients and longer follow-up, are\u2026",
    "date_history": [
     {
      "date": "2026-12-14",
@@ -39260,7 +39260,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as 3L+ relapsed/refractory large B-cell lymphoma",
-   "review": "Lyell Immunopharma, Inc. reported this readout on 2026-12-14: “Lyell Immunopharma Presents Ronde-Cel Clinical Data at ASH 2026 Demonstrating a High Complete Response Rate and Durable Progression-Free Survival in Over 80 Patients with Large B-Cell Lymphoma from the Ongoing 3L+ Pivotal PiNACLE Trial” (company press release (GlobeNewswire, read as syndicated on Yahoo Finance)).",
+   "review": "Lyell Immunopharma, Inc. reported this readout on 2026-12-14: \u201cLyell Immunopharma Presents Ronde-Cel Clinical Data at ASH 2026 Demonstrating a High Complete Response Rate and Durable Progression-Free Survival in Over 80 Patients with Large B-Cell Lymphoma from the Ongoing 3L+ Pivotal PiNACLE Trial\u201d (company press release (GlobeNewswire, read as syndicated on Yahoo Finance)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421231/0/en/lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-c.html"
   }
  },
@@ -46586,7 +46586,7 @@ export default [
   "company": "Actinium Pharmaceuticals, Inc.",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "Actimab-A (lintuzumab-Ac225) + CLAG-M Phase 1 Long-term safety/tolerability follow-up,…",
+  "name": "Actimab-A (lintuzumab-Ac225) + CLAG-M Phase 1 Long-term safety/tolerability follow-up,\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -46601,15 +46601,15 @@ export default [
    "trial": "Phase 1",
    "guided_precision": "day",
    "guided_window": "2026-12-13",
-   "guided_label": "Sunday, December 13, 2026, 6:00-8:00 PM (ASH poster; time…",
+   "guided_label": "Sunday, December 13, 2026, 6:00-8:00 PM (ASH poster; time\u2026",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
    "guidance_text": "Long-Term Safety and Tolerability after Intensive Salvage therapy with CLAG-M for Relapsed/Refractory AML",
    "source_url": "https://www.prnewswire.com/news-releases/actinium-pharmaceuticals-announces-ash-2026-abstract-highlighting-long-term-results-of-actimab-a-in-combination-with-clag-m-in-relapsed-or-refractory-aml-302928605.html",
    "source": "company guidance (company release)",
    "readout_described": "Long-term safety/tolerability follow-up, ASH 2026 poster (Poster I session 616)",
-   "date_quote": "Sunday, December 13, 2026 ... 6:00 PM – 8:00 PM",
-   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Actinium's own PRNewswire release (Nov. 4, 2026) prints Sunday, December 13, 2026, 6:00 PM - 8:00 PM with no time zone, poster session 616, no abstract number; it says the abstract presents follow-up from a Phase 1 study of Actimab-A plus CLAG-M (clinical trial data). The day holds under CT or ET;…",
+   "date_quote": "Sunday, December 13, 2026 ... 6:00 PM \u2013 8:00 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Actinium's own PRNewswire release (Nov. 4, 2026) prints Sunday, December 13, 2026, 6:00 PM - 8:00 PM with no time zone, poster session 616, no abstract number; it says the abstract presents follow-up from a Phase 1 study of Actimab-A plus CLAG-M (clinical trial data). The day holds under CT or ET;\u2026",
    "date_history": [
     {
      "date": "2026-12-13",
@@ -46621,7 +46621,7 @@ export default [
      "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-13 (day)."
     }
    ],
-   "review": "Actinium Pharmaceuticals, Inc. reported this readout on 2026-12-14: “Actinium Pharmaceuticals Reports Long-Term Safety Results for Actimab-A Plus CLAG-M in Relapsed or Refractory AML at ASH 2026” (company press release (PR Newswire)).",
+   "review": "Actinium Pharmaceuticals, Inc. reported this readout on 2026-12-14: \u201cActinium Pharmaceuticals Reports Long-Term Safety Results for Actimab-A Plus CLAG-M in Relapsed or Refractory AML at ASH 2026\u201d (company press release (PR Newswire)).",
    "reported_source_url": "https://www.prnewswire.com/news-releases/actinium-pharmaceuticals-reports-long-term-safety-results-for-actimab-a-plus-clag-m-in-relapsed-or-refractory-aml-at-ash-2026-302966317.html"
   }
  },
@@ -47088,7 +47088,7 @@ export default [
   "company": "Kura Oncology, Inc.",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "ziftomenib (KOMZIFTI) Clinical activity in MEIS1-associated subtypes, ASH 2026 poster…",
+  "name": "ziftomenib (KOMZIFTI) Clinical activity in MEIS1-associated subtypes, ASH 2026 poster\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -47103,7 +47103,7 @@ export default [
    "trial": "",
    "guided_precision": "day",
    "guided_window": "2026-12-14",
-   "guided_label": "December 14, 6:00-8:00 p.m. CST (ASH poster, Session 617,…",
+   "guided_label": "December 14, 6:00-8:00 p.m. CST (ASH poster, Session 617,\u2026",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
    "guidance_text": "Clinical activity of ziftomenib extends beyond NPM1-mutated and KMT2A-rearranged acute myeloid leukemia (AML) into MEIS1-associated genomic subtypes",
@@ -47111,7 +47111,7 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Clinical activity in MEIS1-associated subtypes, ASH 2026 poster #5190",
    "date_quote": "December 14 6:00-8:00 p.m. CST",
-   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Kura/Kyowa Kirin release (GlobeNewswire, Nov 4 2026) read: title and 'December 14 / 6:00-8:00 p.m. CST' (Poster #5190, Session 617, Hall F) verbatim. The #5190 table row names no trial, and the KOMET-001 body paragraph cites no poster number, so the link to KOMET-001 is topic-only; trial set to…",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Kura/Kyowa Kirin release (GlobeNewswire, Nov 4 2026) read: title and 'December 14 / 6:00-8:00 p.m. CST' (Poster #5190, Session 617, Hall F) verbatim. The #5190 table row names no trial, and the KOMET-001 body paragraph cites no poster number, so the link to KOMET-001 is topic-only; trial set to\u2026",
    "date_history": [
     {
      "date": "2026-12-14",
@@ -47123,7 +47123,7 @@ export default [
      "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
    ],
-   "review": "Kura Oncology, Inc. reported this readout on 2026-12-14: “Kura Oncology and Kyowa Kirin Present ASH 2026 Data Underscoring Ziftomenib’s Potential Best-In-Class Profile Across Multiple AML Settings, Genotypes and Combination Regimens” (company press release (GlobeNewswire)).",
+   "review": "Kura Oncology, Inc. reported this readout on 2026-12-14: \u201cKura Oncology and Kyowa Kirin Present ASH 2026 Data Underscoring Ziftomenib\u2019s Potential Best-In-Class Profile Across Multiple AML Settings, Genotypes and Combination Regimens\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421159/0/en/x.html"
   }
  },
@@ -47133,7 +47133,7 @@ export default [
   "company": "Syndax Pharmaceuticals Inc",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "revumenib (Revuforj) + intensive chemotherapy Phase 1/2 SNDX-5613-0708 Updated phase 1/2…",
+  "name": "revumenib (Revuforj) + intensive chemotherapy Phase 1/2 SNDX-5613-0708 Updated phase 1/2\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -47148,15 +47148,15 @@ export default [
    "trial": "SNDX-5613-0708 (Phase 1/2)",
    "guided_precision": "day",
    "guided_window": "2026-12-13",
-   "guided_label": "Sunday, December 13th, Session Time 6:00-8:00 PM (all…",
+   "guided_label": "Sunday, December 13th, Session Time 6:00-8:00 PM (all\u2026",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
    "guidance_text": "Revumenib + intensive chemotherapy for newly diagnosed acute myeloid leukemia harboring genetic alterations in NPM1, KMT2A, or NUP98: updated phase 1/2 and pharmacokinetic results from SNDX-5613-0708",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
    "source": "company guidance (company release)",
    "readout_described": "Updated phase 1/2 and PK results, ASH 2026 poster, Publication 3406",
-   "date_quote": "Sunday, December 13th / Session Time: 6:00–8:00 PM",
-   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Syndax release (GlobeNewswire, Nov 4 2026) read: title verbatim (names SNDX-5613-0708, 'updated phase 1/2'), Poster, Publication 3406, 'Sunday, December 13th', 'Session Time: 6:00–8:00 PM', list header '(all times in CT):'. Listed under Frontline combinations, not real-world or trial-in-progress;…",
+   "date_quote": "Sunday, December 13th / Session Time: 6:00\u20138:00 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Syndax release (GlobeNewswire, Nov 4 2026) read: title verbatim (names SNDX-5613-0708, 'updated phase 1/2'), Poster, Publication 3406, 'Sunday, December 13th', 'Session Time: 6:00\u20138:00 PM', list header '(all times in CT):'. Listed under Frontline combinations, not real-world or trial-in-progress;\u2026",
    "date_history": [
     {
      "date": "2026-12-13",
@@ -47168,7 +47168,7 @@ export default [
      "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-13 (day)."
     }
    ],
-   "review": "Syndax Pharmaceuticals Inc reported this readout on 2026-12-14: “Syndax Showcases Breadth and Depth of Revuforj® (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026” (company press release (GlobeNewswire)).",
+   "review": "Syndax Pharmaceuticals Inc reported this readout on 2026-12-14: \u201cSyndax Showcases Breadth and Depth of Revuforj\u00ae (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/x.html"
   }
  },
@@ -47223,7 +47223,7 @@ export default [
   "company": "Syndax Pharmaceuticals Inc",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "revumenib (Revuforj) post-transplant maintenance Phase 1 multicenter First results, ASH…",
+  "name": "revumenib (Revuforj) post-transplant maintenance Phase 1 multicenter First results, ASH\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -47238,15 +47238,15 @@ export default [
    "trial": "multicenter Phase 1",
    "guided_precision": "day",
    "guided_window": "2026-12-13",
-   "guided_label": "Sunday, December 13th, Session Time 4:30-6:00 PM (all…",
+   "guided_label": "Sunday, December 13th, Session Time 4:30-6:00 PM (all\u2026",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
    "guidance_text": "A multicenter phase 1 trial of revumenib as post-transplant maintenance after allogeneic stem cell transplant in patients with KMT2A-rearranged or NPM1-mutated acute leukemia",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presentation-at-ash-2026.html",
    "source": "company guidance (company release)",
    "readout_described": "First results, ASH 2026 oral, Publication 715",
-   "date_quote": "Sunday, December 13th / Session Time: 4:30–6:00 PM",
-   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Syndax release read: title verbatim ('A multicenter phase 1 trial of revumenib as post-transplant maintenance...'), Oral, Publication 715, 'Sunday, December 13th', 'Session Time: 4:30–6:00 PM' (CT), under 'Pre- and post-transplant data'; 'First results'. 5:30-7:00 PM ET, same day. Not real-world…",
+   "date_quote": "Sunday, December 13th / Session Time: 4:30\u20136:00 PM",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Syndax release read: title verbatim ('A multicenter phase 1 trial of revumenib as post-transplant maintenance...'), Oral, Publication 715, 'Sunday, December 13th', 'Session Time: 4:30\u20136:00 PM' (CT), under 'Pre- and post-transplant data'; 'First results'. 5:30-7:00 PM ET, same day. Not real-world\u2026",
    "date_history": [
     {
      "date": "2026-12-13",
@@ -47258,7 +47258,7 @@ export default [
      "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-13 (day)."
     }
    ],
-   "review": "Syndax Pharmaceuticals Inc reported this readout on 2026-12-14: “Syndax Showcases Breadth and Depth of Revuforj® (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026” (company press release (GlobeNewswire)).",
+   "review": "Syndax Pharmaceuticals Inc reported this readout on 2026-12-14: \u201cSyndax Showcases Breadth and Depth of Revuforj\u00ae (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/x.html"
   }
  },
@@ -47859,7 +47859,7 @@ export default [
   "company": "Ascentage Pharma Group International",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "olverembatinib + blinatumomab + de-intensified chemotherapy, Clinical study (pediatric)…",
+  "name": "olverembatinib + blinatumomab + de-intensified chemotherapy, Clinical study (pediatric)\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -47894,7 +47894,7 @@ export default [
      "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-13 (day)."
     }
    ],
-   "review": "Ascentage Pharma Group International reported this readout on 2026-12-14: “ASH2026 | Ascentage Pharma’s Olverembatinib-Based Regimen Shows Promising Efficacy in Pediatric Patients with Newly Diagnosed Ph+ ALL” (company press release (GlobeNewswire)).",
+   "review": "Ascentage Pharma Group International reported this readout on 2026-12-14: \u201cASH2026 | Ascentage Pharma\u2019s Olverembatinib-Based Regimen Shows Promising Efficacy in Pediatric Patients with Newly Diagnosed Ph+ ALL\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421243/0/en/x.html"
   }
  },
@@ -48367,7 +48367,7 @@ export default [
   "company": "Bristol-Myers Squibb Company",
   "d": "2026-12-13",
   "dp": "day",
-  "name": "arlocabtagene autoleucel (arlo-cel), Clinical safety analysis On-target, off-tumor…",
+  "name": "arlocabtagene autoleucel (arlo-cel), Clinical safety analysis On-target, off-tumor\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -48390,7 +48390,7 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "On-target, off-tumor safety analysis, ASH 2026 poster #5938",
    "date_quote": "Monday, December 14 6-8 PM",
-   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS release: #5938 Poster, Berdeja, 'Monday, December 14' '6-8 PM' CST; full title ends 'myeloma: Analysis of on-target, off-tumor safety' (miner's 'An' was the start of 'Analysis'). No trial is printed for this poster (the 'first-in-human phase 1 trial' wording belongs to oral #120). Quote…",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS release: #5938 Poster, Berdeja, 'Monday, December 14' '6-8 PM' CST; full title ends 'myeloma: Analysis of on-target, off-tumor safety' (miner's 'An' was the start of 'Analysis'). No trial is printed for this poster (the 'first-in-human phase 1 trial' wording belongs to oral #120). Quote\u2026",
    "date_history": [
     {
      "date": "2026-12-14",
@@ -48402,7 +48402,7 @@ export default [
      "why": "The company's release of 2026-12-13 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
    ],
-   "review": "Bristol-Myers Squibb Company reported this readout on 2026-12-13: “Bristol Myers Squibb Presents Five-Year Landmark Survival Data for Breyanzi in Second-Line Large B-Cell Lymphoma and Highlights Progress Across Its Next-Generation CAR T Cell Therapy Pipeline at the 2026 ASH Annual Meeting” (company press release (Business Wire)).",
+   "review": "Bristol-Myers Squibb Company reported this readout on 2026-12-13: \u201cBristol Myers Squibb Presents Five-Year Landmark Survival Data for Breyanzi in Second-Line Large B-Cell Lymphoma and Highlights Progress Across Its Next-Generation CAR T Cell Therapy Pipeline at the 2026 ASH Annual Meeting\u201d (company press release (Business Wire)).",
    "reported_source_url": "https://www.businesswire.com/news/home/20261211249781/en/"
   }
  },
@@ -48564,7 +48564,7 @@ export default [
   "company": "Incyte Corp",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "INCA033989 (mutant CALR-specific antibody) Phase 1 studies Molecular responses, ASH 2026…",
+  "name": "INCA033989 (mutant CALR-specific antibody) Phase 1 studies Molecular responses, ASH 2026\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -48579,15 +48579,15 @@ export default [
    "trial": "Phase 1 studies",
    "guided_precision": "day",
    "guided_window": "2026-12-14",
-   "guided_label": "December 14, 2026; 4:45 – 5:00 p.m. CT, 5:45 – 6:00 p.m.…",
+   "guided_label": "December 14, 2026; 4:45 \u2013 5:00 p.m. CT, 5:45 \u2013 6:00 p.m.\u2026",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
    "guidance_text": "Mutant CALR-Specific Monoclonal Antibody INCA033989 Produced Molecular Responses and Restored Normal Hematopoiesis in Patients with Essential Thrombocythemia in Phase 1 Studies",
    "source_url": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
    "source": "company guidance (company release)",
    "readout_described": "Molecular responses, ASH 2026 oral #1034",
-   "date_quote": "December 14, 2026; 4:45 – 5:00 p.m. CT, 5:45 – 6:00 p.m. ET",
-   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Incyte release: #1034 Oral, 'December 14, 2026; 4:45 – 5:00 p.m. CT, 5:45 – 6:00 p.m. ET'; title ends 'Normal Hematopoiesis in Patients with Essential Thrombocythemia in Phase 1 Studies'. Quote completed. Source replaced with Incyte's own IR copy (dateline 'WILMINGTON, Del.--(BUSINESS WIRE)--Nov.…",
+   "date_quote": "December 14, 2026; 4:45 \u2013 5:00 p.m. CT, 5:45 \u2013 6:00 p.m. ET",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Incyte release: #1034 Oral, 'December 14, 2026; 4:45 \u2013 5:00 p.m. CT, 5:45 \u2013 6:00 p.m. ET'; title ends 'Normal Hematopoiesis in Patients with Essential Thrombocythemia in Phase 1 Studies'. Quote completed. Source replaced with Incyte's own IR copy (dateline 'WILMINGTON, Del.--(BUSINESS WIRE)--Nov.\u2026",
    "date_history": [
     {
      "date": "2026-12-14",
@@ -48599,7 +48599,7 @@ export default [
      "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
    ],
-   "review": "Incyte Corp reported this readout on 2026-12-14: “Incyte Presents Compelling New INCA033989 Data Demonstrating Deep and Durable Responses in ET and MF; and Latarcibart Data Showing Durable Bleed Reduction at ASH 2026” (company press release (Business Wire)).",
+   "review": "Incyte Corp reported this readout on 2026-12-14: \u201cIncyte Presents Compelling New INCA033989 Data Demonstrating Deep and Durable Responses in ET and MF; and Latarcibart Data Showing Durable Bleed Reduction at ASH 2026\u201d (company press release (Business Wire)).",
    "reported_source_url": "https://investor.incyte.com/news-releases/news-release-details/incyte-presents-compelling-new-inca033989-data-demonstrating"
   }
  },
@@ -48609,7 +48609,7 @@ export default [
   "company": "Incyte Corp",
   "d": "2026-12-14",
   "dp": "day",
-  "name": "INCA033989 (mutant CALR-specific antibody) Phase 1 Disease-burden improvements, ASH 2026…",
+  "name": "INCA033989 (mutant CALR-specific antibody) Phase 1 Disease-burden improvements, ASH 2026\u2026",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -48624,15 +48624,15 @@ export default [
    "trial": "Phase 1",
    "guided_precision": "day",
    "guided_window": "2026-12-14",
-   "guided_label": "December 14, 2026; 6:00 – 8:00 p.m. CT, 7:00 – 9:00 p.m.…",
+   "guided_label": "December 14, 2026; 6:00 \u2013 8:00 p.m. CT, 7:00 \u2013 9:00 p.m.\u2026",
    "guided_form": "press release",
    "guided_filed": "2026-11-04",
    "guidance_text": "Mutant CALR-Specific Monoclonal Antibody INCA033989 Improved Disease Burden, Including Splenomegaly, Symptoms, and Anemia, as Monotherapy or in Combination with Ruxolitinib in Patients with Myelofibrosis and Relapsed, Refractory, or Suboptimal Response to Prior Therapy in a Phase 1 Study",
    "source_url": "https://investor.incyte.com/news-releases/news-release-details/incyte-present-new-data-highlighting-progress-across-its-0",
    "source": "company guidance (company release)",
    "readout_described": "Disease-burden improvements, ASH 2026 poster #5576",
-   "date_quote": "December 14, 2026; 6:00 – 8:00 p.m. CT, 7:00 – 9:00 p.m. ET",
-   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Incyte release: #5576 Poster III, 'December 14, 2026; 6:00 – 8:00 p.m. CT, 7:00 – 9:00 p.m. ET'; title specifies monotherapy or with ruxolitinib in myelofibrosis with relapsed, refractory or suboptimal response to prior therapy, Phase 1. Distinct from existing #409 (JAK-inhibitor-naive MF, Dec…",
+   "date_quote": "December 14, 2026; 6:00 \u2013 8:00 p.m. CT, 7:00 \u2013 9:00 p.m. ET",
+   "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Incyte release: #5576 Poster III, 'December 14, 2026; 6:00 \u2013 8:00 p.m. CT, 7:00 \u2013 9:00 p.m. ET'; title specifies monotherapy or with ruxolitinib in myelofibrosis with relapsed, refractory or suboptimal response to prior therapy, Phase 1. Distinct from existing #409 (JAK-inhibitor-naive MF, Dec\u2026",
    "date_history": [
     {
      "date": "2026-12-14",
@@ -48644,7 +48644,7 @@ export default [
      "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-14 (day)."
     }
    ],
-   "review": "Incyte Corp reported this readout on 2026-12-14: “Incyte Presents Compelling New INCA033989 Data Demonstrating Deep and Durable Responses in ET and MF; and Latarcibart Data Showing Durable Bleed Reduction at ASH 2026” (company press release (Business Wire)).",
+   "review": "Incyte Corp reported this readout on 2026-12-14: \u201cIncyte Presents Compelling New INCA033989 Data Demonstrating Deep and Durable Responses in ET and MF; and Latarcibart Data Showing Durable Bleed Reduction at ASH 2026\u201d (company press release (Business Wire)).",
    "reported_source_url": "https://investor.incyte.com/news-releases/news-release-details/incyte-presents-compelling-new-inca033989-data-demonstrating"
   }
  },
@@ -50128,7 +50128,7 @@ export default [
    "trial": "Phase 1 (expansion)",
    "guided_precision": "day",
    "guided_window": "2026-12-13",
-   "guided_label": "Sunday, December 13, 2026, 6:00–8:00 p.m. CT (= 7:00–9:00…",
+   "guided_label": "Sunday, December 13, 2026, 6:00\u20138:00 p.m. CT (= 7:00\u20139:00\u2026",
    "guided_form": "press release",
    "guided_filed": "2026-12-08",
    "guidance_text": "IN8bio to Present Updated Phase 1 Clinical Data from INB-100 at the 2026 ASH Annual Meeting",
@@ -50136,7 +50136,7 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Updated Phase 1 clinical data (ASH 2026 poster, Abstract 4173)",
    "date_quote": "Sunday, December 13, 2026",
-   "red_team": "2026-12-08: source re-opened by an independent red-team pass; quote, program, timing and date checked. Release fully read: headline (exact og:title match), dateline Dec. 08, 2026, Abstract 4173, Date/Time 'Sunday, December 13, 2026, 6:00–8:00 p.m. CT', INB-100 updated Phase 1 data. dataset.mjs has no INAB row, so new.",
+   "red_team": "2026-12-08: source re-opened by an independent red-team pass; quote, program, timing and date checked. Release fully read: headline (exact og:title match), dateline Dec. 08, 2026, Abstract 4173, Date/Time 'Sunday, December 13, 2026, 6:00\u20138:00 p.m. CT', INB-100 updated Phase 1 data. dataset.mjs has no INAB row, so new.",
    "date_history": [
     {
      "date": "2026-12-13",
@@ -50148,7 +50148,7 @@ export default [
      "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-13 (day)."
     }
    ],
-   "review": "IN8bio, Inc. reported this readout on 2026-12-14: “IN8bio Presents Positive Phase 1 Data Demonstrating Durable Long-term Remissions in High-Risk AML Patients Following Gamma-Delta T Cell Therapy at ASH 2026 Annual Meeting” (company press release (GlobeNewswire)).",
+   "review": "IN8bio, Inc. reported this readout on 2026-12-14: \u201cIN8bio Presents Positive Phase 1 Data Demonstrating Durable Long-term Remissions in High-Risk AML Patients Following Gamma-Delta T Cell Therapy at ASH 2026 Annual Meeting\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420648/0/en/x.html"
   }
  },
@@ -52113,7 +52113,7 @@ export default [
      "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-12 (day)."
     }
    ],
-   "review": "Autolus Therapeutics plc reported this readout on 2026-12-14: “Autolus Therapeutics Announces Clinical Data Presentations at American Society of Hematology (ASH) Annual Meeting 2026” (company press release (GlobeNewswire)).",
+   "review": "Autolus Therapeutics plc reported this readout on 2026-12-14: \u201cAutolus Therapeutics Announces Clinical Data Presentations at American Society of Hematology (ASH) Annual Meeting 2026\u201d (company press release (GlobeNewswire)).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420726/0/en/x.html"
   }
  },

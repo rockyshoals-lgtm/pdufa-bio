@@ -17630,7 +17630,7 @@
 {
 "app": "NDA215390",
 "brand": "Igalmi",
-"generic": "dexmedetomidine hydrochloride",
+"generic": "dexmedetomidine",
 "sponsor": "Teva",
 "kind": "efficacy supplement",
 "sub": "SUPPL-3",
@@ -17675,7 +17675,7 @@
 {
 "app": "BLA761488",
 "brand": "Klygefa",
-"generic": "gefurulimab-gaks",
+"generic": "gefurulimab",
 "sponsor": "Alexion Pharm",
 "kind": "new application",
 "sub": "ORIG-1",
@@ -18055,7 +18055,7 @@
 {
 "app": "NDA221144",
 "brand": "Infilbray",
-"generic": "venglustat malate",
+"generic": "venglustat",
 "sponsor": "Genzyme Sanofi",
 "kind": "new application",
 "sub": "ORIG-1",
@@ -18080,7 +18080,7 @@
 {
 "app": "NDA221251",
 "brand": "Livsayis",
-"generic": "cemdisiran sodium",
+"generic": "cemdisiran",
 "sponsor": "Regeneron",
 "kind": "new application",
 "sub": "ORIG-1",
@@ -18538,9 +18538,84 @@
 "strength": "60MG/ML"
 }
 ]
+},
+{
+"app": "NDA219155",
+"brand": "Anzupgo",
+"generic": "delgocitinib",
+"sponsor": "Leo Pharma As",
+"kind": "efficacy supplement",
+"sub": "SUPPL-3",
+"class": "Efficacy",
+"date": "2026-12-10",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219155Orig1s003;219155Orig1s005ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "CREAM",
+"route": "TOPICAL",
+"strength": "2%"
+}
+]
+},
+{
+"app": "BLA761291",
+"brand": "Tecvayli",
+"generic": "teclistamab-cqyv",
+"sponsor": "Janssen Biotech",
+"kind": "efficacy supplement",
+"sub": "SUPPL-19",
+"class": "Efficacy",
+"date": "2026-12-10",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761291Orig1s019ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "30MG/3ML(10MG/ML)"
+},
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "153MG/1.7ML(90MG/ML)"
+}
+]
+},
+{
+"app": "NDA208573",
+"brand": "Venclexta",
+"generic": "venetoclax",
+"sponsor": "Abbvie",
+"kind": "efficacy supplement",
+"sub": "SUPPL-33",
+"class": "Efficacy",
+"date": "2026-12-11",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208573Orig1s033ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "100MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "10MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "50MG"
+}
+]
 }
 ],
-"openfda_total": 60,
+"openfda_total": 71,
 "complete": true
 }
 }
