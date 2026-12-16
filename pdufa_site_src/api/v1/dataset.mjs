@@ -18652,7 +18652,19 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as Relapsed/refractory AML after venetoclax-based therapy",
-   "dedupe_note": "2026-11-27: a second copy of this readout (readout_sls_2026-12-14-tambicicli), added Nov 26 from the same company release with the drug named the other way round, was removed; this row is the one listing."
+   "dedupe_note": "2026-11-27: a second copy of this readout (readout_sls_2026-12-14-tambicicli), added Nov 26 from the same company release with the drug named the other way round, was removed; this row is the one listing.",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-14",
+    "headline": "Phase 2 Study of SLS009 In Combination with Azacitidine and Venetoclax for Relapsed/Refractory AML After Prior Venetoclax Based Treatment",
+    "url": "https://s203.q4cdn.com/139585304/files/content_files/ASH-Poster-P2_2026.pdf",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "Across all dose levels, ORR was 34% (20/59 pts).",
+    "session": "Poster, Monday, December 14, 2026, 6:00-8:00 p.m. CST (SELLAS IR event page); Abstract 5155 per SELLAS releases (not printed on poster)"
+   }
   }
  },
  {
@@ -19568,7 +19580,20 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as 1L R/M HNSCC, PD-L1 CPS <1",
-   "date_quote": "14 December 2026, 17:30 GMT (15 December 2026, 4:30am AEDT)"
+   "date_quote": "14 December 2026, 17:30 GMT (15 December 2026, 4:30am AEDT)",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-14",
+    "headline": "Eftilagimod Alfa and Pembrolizumab in First-Line Recurrent or Metastatic Head and Neck Squamous Cell Carcinoma with PD-L1 CPS <1: Final Results from the TACTI-003 Study",
+    "url": "https://www.immutep.com/dw/uploads/2026/12/2026-12-14_IMM_T-003_Cohort-B_ESMO-IO_2026_Poster.pdf",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "Median OS in the FAS was 17.5 months (Figure 4) and the 12-month survival rate was 64.9%.",
+    "session": "Poster 269P, Poster Display session, ESMO Immuno-Oncology & Advanced Therapies Congress 2026, London, 14 December 2026, 17:30 GMT (Nov 5 release)",
+    "note": "The poster gives median OS of 17.5 months in the full analysis set (N=33) and 17.6 months in the evaluable population (N=31)."
+   }
   }
  },
  {
@@ -20838,7 +20863,19 @@ export default [
      "why": "Agios Q3 release (2026-11-05) confirms RISE UP data at ASH 2026 (Dec 12-15). Agios ASH release 2026-11-04 gives exact slot: Abstract 336 'Long-term hemoglobin response from the Phase 3 RISE UP trial of mitapivat in patients with sickle cell disease', Oral, Saturday, December 12, 2026, 5:15-5:30\u2026"
     }
    ],
-   "ta_basis": "Company release: indication stated as sickle cell disease"
+   "ta_basis": "Company release: indication stated as sickle cell disease",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-12",
+    "headline": "Long-term hemoglobin response from the phase 3 RISE UP trial of mitapivat in patients with sickle cell disease (ASH 2026 oral #336, slides)",
+    "url": "https://www.agios.com/wp-content/uploads/2026/12/336_Long-term_hemoglobin_response_SCD_Oral.pdf",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "Long-term mitapivat treatment resulted in sustained and clinically meaningful Hb improvements in patients with SCD",
+    "session": "Oral, abstract #336, Saturday Dec 12, 2026, 5:15-5:30 p.m. CST, 68th ASH, New Orleans"
+   }
   }
  },
  {
@@ -20881,7 +20918,19 @@ export default [
      "why": "Q3 release 2026-11-05 quote verified. Agios ASH release 2026-11-04: Abstract 3772 'Safety and tolerability of AG-236, an investigational TMPRSS6-targeting small interfering RNA for polycythemia vera in healthy participants', Poster, Sunday, December 13, 2026, 6:00-8:00 p.m. CST. Tighten to\u2026"
     }
    ],
-   "ta_basis": "Company release: indication stated as polycythemia vera"
+   "ta_basis": "Company release: indication stated as polycythemia vera",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-13",
+    "headline": "Safety and tolerability of AG-236, an investigational TMPRSS6-targeting small interfering RNA for polycythemia vera, in healthy participants (ASH 2026 poster 3772)",
+    "url": "https://www.agios.com/wp-content/uploads/2026/12/3772_Safety_and_tolerability_of_AG-236_PV_Poster.pdf",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "AG-236 was generally well tolerated in healthy subjects across all dose levels, with no serious or grade \u22653 TEAEs and no discontinuations due to TEAEs",
+    "session": "Poster, abstract #3772, Sunday Dec 13, 2026, 6:00-8:00 p.m. CST, 68th ASH, New Orleans"
+   }
   }
  },
  {
@@ -21475,7 +21524,12 @@ export default [
    ],
    "date_quote": "Friday, December 11, 1:00\u20132:00 p.m. CT | Stars at Night 1\u20132",
    "meeting_dates": "sabcs.org states SABCS is December 8-11, 2026, San Antonio",
-   "meeting_dates_url": "https://sabcs.org/"
+   "meeting_dates_url": "https://sabcs.org/",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   },
   "dm": "2026-12"
  },
@@ -21526,7 +21580,12 @@ export default [
    ],
    "date_quote": "Thursday, December 10, 12:30\u20132:00 p.m. CT | Exhibit Hall",
    "meeting_dates": "sabcs.org states SABCS is December 8-11, 2026, San Antonio",
-   "meeting_dates_url": "https://sabcs.org/"
+   "meeting_dates_url": "https://sabcs.org/",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   },
   "dm": "2026-12"
  },
@@ -21901,7 +21960,19 @@ export default [
    "ta_basis": "Company release: indication stated as stiff person syndrome",
    "meeting_dates": "hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans",
    "meeting_dates_url": "https://www.hematology.org/meetings/annual-meeting",
-   "date_quote": "Poster Abstract Session ... 702. CAR-T Cell Therapies: Basic and Translational: Poster I ... Saturday, December 12, 2026 ... 05:30 p.m. - 07:30 p.m."
+   "date_quote": "Poster Abstract Session ... 702. CAR-T Cell Therapies: Basic and Translational: Poster I ... Saturday, December 12, 2026 ... 05:30 p.m. - 07:30 p.m.",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-12",
+    "headline": "Miv-cel (mivocabtagene autoleucel) CD19 chimeric antigen receptor (CAR) T-cell therapy demonstrates evidence of [broad immune reset in stiff person syndrome ... KYSA-8] - Dalakas MC, et al. - 2026 American Society for Hematology Annual Meeting, Poster 2342",
+    "url": "https://kyvernatx.com/wp-content/uploads/2026/12/KYSA_8_Immune_Reset_ASH_2026_Poster_Final.pdf",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "At 1 year, 20/21 patients with \u226520 nM GAD65-IgG at baseline had reduced GAD65-IgG, resulting in a median 80% reduction from baseline (Figure 4 left)",
+    "session": "Poster 2342, 2026 ASH Annual Meeting, December 12, 2026 (poster gives no time; row/ASH program: 5:30-7:30 p.m. CST)"
+   }
   }
  },
  {
@@ -23603,7 +23674,12 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-04)"
     }
    ],
-   "date_quote": "Date: Dec 13, 2026 ... Time: 6:00\u20138:00 PM"
+   "date_quote": "Date: Dec 13, 2026 ... Time: 6:00\u20138:00 PM",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -24442,7 +24518,18 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as relapsed/refractory diffuse large B-cell lymphoma (r/r DLBCL)",
-   "dedupe_note": "2026-11-27: a second copy of this readout (readout_adct_2026-12-14-loncastuxi), added Nov 26 from the same company release with the drug named the other way round, was removed; this row is the one listing."
+   "dedupe_note": "2026-11-27: a second copy of this readout (readout_adct_2026-12-14-loncastuxi), added Nov 26 from the same company release with the drug named the other way round, was removed; this row is the one listing.",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-14",
+    "headline": "ADC Therapeutics Highlights Updated LOTIS-7 Results in Relapsed or Refractory Large B-Cell Lymphoma and ZYNLONTA\u00ae Monotherapy Data in Marginal Zone Lymphoma at ASH",
+    "url": "https://ir.adctherapeutics.com/2026-12-14-ADC-Therapeutics-Highlights-Updated-LOTIS-7-Results-in-Relapsed-or-Refractory-Large-B-Cell-Lymphoma-and-ZYNLONTA-R-Monotherapy-Data-in-Marginal-Zone-Lymphoma-at-ASH",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own results release for this presentation, read by hand and re-read by an independent red team",
+    "quote": "As previously shared, the LOTIS-5 study met the primary PFS endpoint with statistical significance (HR=0.73, two-sided p-value 0.008) and resulted in a higher CR rate with ZYNLONTA plus rituximab compared to R-GemOx (~40% vs ~27%); however, a grade 5 safety imbalance was observed between arms.",
+    "session": "Oral abstract #920 (Mehdi Hamadani), Monday, December 14, 2026 (3:00-3:15 p.m. CT per row; release itself gives no number/time)"
+   }
   }
  },
  {
@@ -24962,7 +25049,18 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-12)"
     }
    ],
-   "ta_basis": "Company release: indication stated as chronic myelomonocytic leukemia (CMML)"
+   "ta_basis": "Company release: indication stated as chronic myelomonocytic leukemia (CMML)",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-15",
+    "headline": "Cardiff Oncology Highlights 2026 Clinical and Regulatory Progress with Onvansertib",
+    "url": "https://www.globenewswire.com/news-release/2026/12/15/3421418/0/en/cardiff-oncology-highlights-2026-clinical-and-regulatory-progress-with-onvansertib.html",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own results release for this presentation, read by hand and re-read by an independent red team",
+    "quote": "Of the 15 patients treated, 5 (33%) achieved an overall response, including 2 optimal bone marrow responses.",
+    "session": "Poster, '604. Molecular Pharmacology and Drug Resistance: Myeloid Neoplasms: Poster II', Sunday, December 13, 2026, 6:00-8:00 PM CST (Dec 9 release; presenter Nickolas Steinauer, Mayo Clinic); no poster number"
+   }
   }
  },
  {
@@ -25160,7 +25258,12 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-04)"
     }
    ],
-   "ta_basis": "Company release: indication stated as myelofibrosis"
+   "ta_basis": "Company release: indication stated as myelofibrosis",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -25198,7 +25301,12 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-04)"
     }
    ],
-   "ta_basis": "Company release: indication stated as myelofibrosis"
+   "ta_basis": "Company release: indication stated as myelofibrosis",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -25236,7 +25344,12 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-04)"
     }
    ],
-   "ta_basis": "Company release: indication stated as multiple myeloma"
+   "ta_basis": "Company release: indication stated as multiple myeloma",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -27358,7 +27471,18 @@ export default [
      "why": "Re-sourced to the company's newest statement (company IR (GlobeNewswire release) 2026-11-04): \u201cDecember 14, 2026, 6:00:00 PM - 8:00:00 PM\u201d. Was 2026-12-15 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Relapsed/refractory Waldenstrom macroglobulinemia"
+   "ta_basis": "Company release: indication stated as Relapsed/refractory Waldenstrom macroglobulinemia",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-15",
+    "headline": "Cellectar Biosciences Presents Updated Results from Pivotal Phase 2b CLOVER WaM Clinical Trial of Iopofosine I 131 in Waldenstr\u00f6m's Macroglobulinemia (WM) at American Society of Hematology Annual Meeting and Exposition",
+    "url": "https://www.cellectar.com/investors/news-events/press-releases/detail/405",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own results release for this presentation, read by hand and re-read by an independent red team",
+    "quote": "Achieved the primary endpoint with a MRR of 61.8% in efficacy-evaluable patients.",
+    "session": "Publication 5325, Session 623 ... Poster III, December 14, 2026, 6:00-8:00 PM (company states no time zone), MCCNO Hall F"
+   }
   }
  },
  {
@@ -29283,7 +29407,19 @@ export default [
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-24)"
     }
    ],
-   "ta_basis": "Company release: indication stated as drug-resistant focal seizures"
+   "ta_basis": "Company release: indication stated as drug-resistant focal seizures",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-07",
+    "headline": "Effect of RAP-219 on Seizure Severity in Adults With Drug-Resistant Focal Onset Seizures and an Implanted Responsive Neurostimulator (RNS) System in a Phase 2a Study",
+    "url": "https://www.rapportrx.com/wp-content/uploads/2026/12/AES-2026-FOS-201-SSRQ-Poster_uploaded.pdf",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "All mean SSRQ domain scores decreased from baseline following treatment with RAP-219, both in all mITT-CS participants and in those who reported at least moderate severity at baseline and did not achieve seizure freedom",
+    "session": "Posters 3.298 (seizure severity) and 3.297 (time-to-event seizure burden), AES Annual Meeting 2026, Monday, December 7, 2026, Denver (no time stated by company)"
+   }
   }
  },
  {
@@ -29327,7 +29463,12 @@ export default [
      "why": "Re-sourced to the company's newest statement (press release 2026-11-04): \u201cMonday, December 14th, 6:00-8:00 PM (ASH poster)\u201d. Was 2026-12-15 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as R/R chronic GVHD"
+   "ta_basis": "Company release: indication stated as R/R chronic GVHD",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -30026,7 +30167,12 @@ export default [
      "why": "Re-sourced to the company's newest statement (press release 2026-11-04): \u201cDecember 14, 2026, 3:30 PM-3:45 PM CT (ASH oral)\u201d. Was 2026-12-15 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Polycythemia vera"
+   "ta_basis": "Company release: indication stated as Polycythemia vera",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -34778,7 +34924,19 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
     }
    ],
-   "ta_basis": "Company release: indication stated as relapsed/refractory B-cell non-Hodgkin lymphoma"
+   "ta_basis": "Company release: indication stated as relapsed/refractory B-cell non-Hodgkin lymphoma",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-14",
+    "headline": "Multi-year complete remissions achieved with vispa-cel, an off-the-shelf CAR-T cell therapy, in patients with relapsed/refractory B cell non-Hodgkin lymphoma",
+    "url": "https://investor.cariboubio.com/static-files/48ee0978-f5a6-484c-8e60-41886cc6fb13",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "Of these 24 patients, only 1 patient had disease progression after month 12",
+    "session": "Oral, Publication 1029, Monday, December 14, 2026, 5:00 pm CST (Caribou Nov 4 release)"
+   }
   }
  },
  {
@@ -34817,7 +34975,19 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
     }
    ],
-   "ta_basis": "Company release: indication stated as relapsed/refractory multiple myeloma"
+   "ta_basis": "Company release: indication stated as relapsed/refractory multiple myeloma",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-12",
+    "headline": "Deep and durable responses achieved with imvu-cel (CB-011), an off-the-shelf CAR-T cell therapy, for heavily pretreated patients with relapsed/refractory multiple myeloma",
+    "url": "https://investor.cariboubio.com/static-files/98fcb903-2c9e-42d9-8803-8e0691adf3f2",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "In BCMA-na\u00efve patients (N=21): 90% ORR, 67% \u2265VGPR, 62% \u2265CR, mPFS of 15.3 mo",
+    "session": "Oral, Publication 118, Saturday, December 12, 2026, 10:15 am CST (Caribou Nov 4 release)"
+   }
   }
  },
  {
@@ -34902,7 +35072,12 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
     }
    ],
-   "ta_basis": "Company release: indication stated as relapsed or refractory chronic lymphocytic leukemia"
+   "ta_basis": "Company release: indication stated as relapsed or refractory chronic lymphocytic leukemia",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -34941,7 +35116,12 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
     }
    ],
-   "ta_basis": "Company release: indication stated as first-line diffuse large B-cell lymphoma"
+   "ta_basis": "Company release: indication stated as first-line diffuse large B-cell lymphoma",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -35026,7 +35206,12 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-19)"
     }
    ],
-   "ta_basis": "Company release: indication stated as relapsed or refractory systemic light chain (AL) amyloidosis"
+   "ta_basis": "Company release: indication stated as relapsed or refractory systemic light chain (AL) amyloidosis",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -35159,7 +35344,19 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-23)"
     }
    ],
-   "ta_basis": "Company release: indication stated as ESR1-mutated advanced breast cancer"
+   "ta_basis": "Company release: indication stated as ESR1-mutated advanced breast cancer",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-11",
+    "headline": "Final overall survival of imlunestrant versus standard of care in ESR1-mutated advanced breast cancer: Updated efficacy from the phase 3 EMBER-3 trial",
+    "url": "https://www.lilly.com/hcp/congresses/sabcs-2026/imlunestrant-ember3-trial-os-efficacy",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "Median OS was 34.4 months (95% CI: 25.4-38.9) with imlunestrant vs 23.2 months (95% CI: 18.4-29.1) with SOC ET",
+    "session": "General Session 3 (GS3-1 per pre-meeting release), Friday, December 11, 2026, 9:15 AM CT (Lilly listing; its ET column is inconsistent)"
+   }
   }
  },
  {
@@ -35336,7 +35533,12 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-18)"
     }
    ],
-   "ta_basis": "Company release: indication stated as breast cancer (per SABCS late-breaking poster)"
+   "ta_basis": "Company release: indication stated as breast cancer (per SABCS late-breaking poster)",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -37916,7 +38118,12 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-18)"
     }
    ],
-   "ta_basis": "Company release: indication stated as newly diagnosed advanced-stage follicular lymphoma"
+   "ta_basis": "Company release: indication stated as newly diagnosed advanced-stage follicular lymphoma",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -38793,7 +39000,18 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company IR (GlobeNewswire release) 2026-11-04)"
     }
    ],
-   "ta_basis": "Company release: indication stated as relapsed/refractory Waldenstr\u00f6m macroglobulinemia"
+   "ta_basis": "Company release: indication stated as relapsed/refractory Waldenstr\u00f6m macroglobulinemia",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-15",
+    "headline": "Cellectar Biosciences Presents Updated Results from Pivotal Phase 2b CLOVER WaM Clinical Trial of Iopofosine I 131 in Waldenstr\u00f6m's Macroglobulinemia (WM) at American Society of Hematology Annual Meeting and Exposition",
+    "url": "https://www.cellectar.com/investors/news-events/press-releases/detail/405",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own results release for this presentation, read by hand and re-read by an independent red team",
+    "quote": "Median duration of response (DoR) of 20.9 months in responders who received two prior lines of therapy.",
+    "session": "Publication 1790, Session 623 ... Poster I, December 12, 2026, 5:30-7:30 PM (company states no time zone), MCCNO Hall F"
+   }
   }
  },
  {
@@ -39345,7 +39563,20 @@ export default [
    ],
    "ta_basis": "Company release: indication stated as AML (relapsed/refractory)",
    "date_quote": "Phase 1/2a dose escalation data, to be presented at ASH 2026 on December 14",
-   "nct_stated": "NCT05673057"
+   "nct_stated": "NCT05673057",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-14",
+    "headline": "Updated results from an ongoing Phase 1/2a study of the novel DARPin MP0533 in relapsed/refractory AML (ASH 2026 poster)",
+    "url": "https://www.molecularpartners.com/wp-content/uploads/MP0533_phase_1_ASH_2026_poster_final.pdf",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "Among 55 response-evaluable patients, 9 (16.4%) achieved CR, CRh, CRi, or MLFS: 6 CR/CRh/CRi, including 3 MRD-negative CRs, and 3 MLFS.",
+    "session": "Poster #5154, Monday Dec 14, 2026, 6:00-8:00 p.m. CST, Morial Convention Center New Orleans (MCCNO), Hall F, 68th ASH",
+    "note": "The poster's title calls the Phase 1/2a study ongoing; Molecular Partners' Dec 10 release calls the dose-escalation study completed."
+   }
   }
  },
  {
@@ -45761,7 +45992,12 @@ export default [
    "date_quote": "809 ... Oral Abstract Session ... 637. Myelodysplastic Syndromes: Clinical and Epidemiological ... Monday, December 14, 2026 ... 10:30 a.m. - 12:00 p.m.",
    "meeting_dates": "hematology.org: 68th ASH Annual Meeting December 12-15, 2026, New Orleans",
    "meeting_dates_url": "https://www.hematology.org/meetings/annual-meeting",
-   "session_note": "ASH's online program lists the elritercept oral (abstract 809) on Monday, December 14, 2026; Takeda's release gives no session date, so the row keeps the meeting window."
+   "session_note": "ASH's online program lists the elritercept oral (abstract 809) on Monday, December 14, 2026; Takeda's release gives no session date, so the row keeps the meeting window.",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -45845,7 +46081,19 @@ export default [
      "date": "2026-12-09",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-25)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-09",
+    "headline": "Safety and Efficacy of ABCL635, an NK3R Monoclonal Antibody Antagonist for the Treatment of Vasomotor Symptoms: A Randomized, Double-Blind, Placebo-Controlled Phase 1/2 Study",
+    "url": "https://cdn.prod.website-files.com/67e406136fae74782c76079b/6b0738d4125bd0a34db29855_AbCellera-ABCL635-SABCS-2026.pdf",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "Significant reduction in VMSM-S frequency and severity after a single dose of 600 mg SC, as early as week 1",
+    "session": "Poster P1-4-30 (Abstract 3252), Wednesday, December 9, 2026, 12:30-2:00 p.m. CT, Exhibit Hall, Henry B. Gonzalez Convention Center"
+   }
   }
  },
  {
@@ -45982,7 +46230,19 @@ export default [
      "date": "2026-12-11",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-23)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-11",
+    "headline": "Characterization of Clinical Outcomes in monarchE by Histologic, Molecular, and Genomic Subtypes: Updated Baseline Tumor Analysis of Patients with HR+, HER2\u2212, Node-positive, High-risk Early Breast Cancer",
+    "url": "https://www.lilly.com/hcp/congresses/sabcs-2026/monarche-baseline-tumor-analysis-ebc",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "The IDFS benefit of abemaciclib was consistent across the ITT population and both biomarker cohorts:",
+    "session": "General Session 3 (GS3-4 per pre-meeting release), Friday, December 11, 2026, 9:15 AM CT (Lilly listing)"
+   }
   }
  },
  {
@@ -46020,7 +46280,19 @@ export default [
      "date": "2026-12-11",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-23)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-11",
+    "headline": "Tersolisib (LY4064809/STX-478), a Pan-Mutant-Selective PI3K\u03b1 Inhibitor (PI3K\u03b1i) in PIK3CA-Mutant HR+, HER2- Advanced Breast Cancer: Updated Triplet Cohort Results from PIKALO-1 and PIKALO-2 Part 1",
+    "url": "https://www.lilly.com/hcp/congresses/sabcs-2026/pikalo1-pikalo2-tersolisib-advanced-breast-cancer-results",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "Encouraging antitumor activity and consistent PIK3CAm ctDNA declines observed with all three CDK4/6i partners, with responses still accruing in cohorts early in follow-up",
+    "session": "Poster (P5-10-15 per pre-meeting release, Poster Session 5), Friday, December 11, 2026, 12:30 PM CT (Lilly listing; its ET column is inconsistent)"
+   }
   }
  },
  {
@@ -46058,7 +46330,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46096,7 +46373,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46134,7 +46416,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46172,7 +46459,12 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46210,7 +46502,12 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46248,7 +46545,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46286,7 +46588,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46324,7 +46631,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46554,7 +46866,12 @@ export default [
      "date": "2026-12-08",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-12-01)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46592,7 +46909,12 @@ export default [
      "date": "2026-12-09",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-12-01)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46630,7 +46952,12 @@ export default [
      "date": "2026-12-09",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-12-01)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46668,7 +46995,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46706,7 +47038,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46789,7 +47126,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46827,7 +47169,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-01 from the company's own statement (press release 2026-11-30)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46910,7 +47257,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -46948,7 +47300,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47031,7 +47388,19 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-13",
+    "headline": "Vispa-cel, an off-the-shelf CAR-T cell therapy, in patients with large B cell lymphoma who relapsed after prior CD19-directed therapy (ANTLER phase 1 trial)",
+    "url": "https://investor.cariboubio.com/static-files/12ee6045-7c4c-499e-aaae-037045650829",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "A single infusion of vispa-cel demonstrated clinical activity in 3L+ LBCL patients who relapsed after prior CD19-directed therapy (N=6)",
+    "session": "Poster, Publication 3681, Aggressive Lymphomas Cellular Therapies: Poster II, Sunday, December 13, 2026, 6:00-8:00 pm CST"
+   }
   }
  },
  {
@@ -47069,7 +47438,13 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found",
+    "note": "Geron's Dec 13, 2026 release lists poster #3402 (Sunday, Dec 13, 6:00-8:00 PM CT) as a trial-in-progress poster describing the IMAGINE study design, with no efficacy or safety results"
+   }
   }
  },
  {
@@ -47107,7 +47482,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47145,7 +47525,12 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47183,7 +47568,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47221,7 +47611,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47259,7 +47654,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47297,7 +47697,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   },
   "_needs_review": "asset name looks like a comparator and no trial id is recorded"
  },
@@ -47336,7 +47741,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47374,7 +47784,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47412,7 +47827,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47450,7 +47870,12 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47668,7 +48093,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47751,7 +48181,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47834,7 +48269,12 @@ export default [
      "date": "2026-12-11",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-24)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47872,7 +48312,12 @@ export default [
      "date": "2026-12-09",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47910,7 +48355,12 @@ export default [
      "date": "2026-12-08",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47948,7 +48398,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -47986,7 +48441,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48024,7 +48484,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48062,7 +48527,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48100,7 +48570,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48138,7 +48613,12 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48176,7 +48656,12 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-18)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48304,7 +48789,18 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-15",
+    "headline": "ASH2026 | Ascentage Pharma Reports Rapid, Deep, and Durable Responses with Olverembatinib Combination Regimen in Advanced Ph+ BCP ALL and CML-LBP",
+    "url": "https://www.globenewswire.com/news-release/2026/12/15/3422259/0/en/ash2026-ascentage-pharma-reports-rapid-deep-and-durable-responses-with-olverembatinib-combination-regimen-in-advanced-ph-bcp-all-and-cml-lbp.html",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own results release for this presentation, read by hand and re-read by an independent red team",
+    "quote": "Among evaluable patients, the CR rate reached 84.6%, with 76.9% achieving CR during the first treatment cycle.",
+    "session": "Poster #5069 (Elias Jabbour), '613. Acute Lymphoblastic Leukemias: Therapies Excluding Allogeneic Transplantation: Poster III', December 14, 2026, 6:00-8:00 PM CT (Nov 4 release)"
+   }
   }
  },
  {
@@ -48342,7 +48838,19 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-12",
+    "headline": "Long-term changes in iron overload and markers of iron regulation and erythropoiesis with mitapivat in patients with alpha- or beta-non-transfusion-dependent thalassemia: Results from the phase 3 ENERGIZE open-label extension (ASH 2026 oral #9, slides)",
+    "url": "https://www.agios.com/wp-content/uploads/2026/12/9_Long-term_changes_in_iron_Thal_Oral.pdf",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "Reductions in LIC and serum ferritin were observed through Week 144 in patients with baseline LIC \u22655 mg/g or on-study chelation use",
+    "session": "Oral, abstract #9, Saturday Dec 12, 2026, 10:00-10:15 a.m. CST, 68th ASH, New Orleans"
+   }
   }
  },
  {
@@ -48380,7 +48888,19 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-12",
+    "headline": "Mitapivat is associated with favorable cardiac remodeling in hemoglobin responders with sickle cell disease: a post hoc analysis of the phase 3 RISE UP trial (ASH 2026 poster 1158)",
+    "url": "https://www.agios.com/wp-content/uploads/2026/12/1158_Mitapivat_is_associated_SCD_Poster.pdf",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "Hb responders treated with mitapivat had reductions in LVMI and LAVI at Week 52",
+    "session": "Poster, abstract #1158, Saturday Dec 12, 2026, 5:30-7:30 p.m. CST, 68th ASH, New Orleans"
+   }
   }
  },
  {
@@ -48418,7 +48938,20 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-14",
+    "headline": "Mitapivat is associated with early and sustained improvements in eGFR among patients with sickle cell disease: a post hoc analysis of the phase 3 RISE UP trial (ASH 2026 oral #741, slides)",
+    "url": "https://www.agios.com/wp-content/uploads/2026/12/741_Mitapivat_is_associated_eGFR_SCD_Oral.pdf",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "In this post hoc analysis of RISE UP, mitapivat was associated with early and sustained reductions in eGFR in patients with SCD, who had elevated or normal eGFR at baseline",
+    "session": "Oral, abstract #741, Monday Dec 14, 2026, 11:00-11:15 a.m. CST, 68th ASH, New Orleans",
+    "note": "The title says eGFR 'improvements'; the conclusion slide, quoted here, says 'reductions'."
+   }
   }
  },
  {
@@ -48456,7 +48989,19 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-14",
+    "headline": "Clinical and patient-centered implications of reduced transfusion burden with mitapivat in transfusion-dependent thalassemia: A post hoc analysis of ENERGIZE-T (ASH 2026 poster 4655)",
+    "url": "https://www.agios.com/wp-content/uploads/2026/12/4655_Clinical_and_patient-centered_Thal_Poster.pdf",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "TRR responders experienced reductions in transfusion burden that were generally rapid and sustained",
+    "session": "Poster, abstract #4655, Monday Dec 14, 2026, 6:00-8:00 p.m. CST, 68th ASH, New Orleans"
+   }
   }
  },
  {
@@ -48494,7 +49039,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48532,7 +49082,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48570,7 +49125,12 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48653,7 +49213,12 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48691,7 +49256,12 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48729,7 +49299,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48812,7 +49387,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48850,7 +49430,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48888,7 +49473,12 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -48926,7 +49516,12 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -49054,7 +49649,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-04)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -49092,7 +49692,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-30)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -49265,7 +49870,12 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-30)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -49348,7 +49958,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-30)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -49386,7 +50001,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-30)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -49469,7 +50089,12 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-30)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -49507,7 +50132,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-30)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -49545,7 +50175,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -49583,7 +50218,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-02 from the company's own statement (press release 2026-11-19)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -51856,7 +52496,19 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-02)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-13",
+    "headline": "Final Overall Survival Results of BRUIN CLL-313: Pirtobrutinib Versus Bendamustine-Rituximab in Untreated Patients With Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
+    "url": "https://www.lilly.com/hcp/congresses/ash-2026",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "session": "Poster #3874 (number only in Lilly Dec 2 release; the HCP page shows no poster numbers), Sunday, December 13, 2026, 6:00-8:00 p.m. CST",
+    "note": "Lilly's ASH 2026 page lists this poster (Sunday, Dec 13, 2026, 6:00 PM CST, 7:00 PM ET) with a PDF link; the PDF could not be read by our tools, so no figure from it is quoted."
+   }
   }
  },
  {
@@ -51895,7 +52547,19 @@ export default [
      "date": "2026-12-13",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-02)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-13",
+    "headline": "BRUIN CLL-322: Pirtobrutinib Plus Venetoclax\u2013Rituximab Versus Venetoclax\u2013Rituximab in CLL/SLL: Efficacy and Safety Outcomes in Patients With One Prior Line of Therapy",
+    "url": "https://www.lilly.com/hcp/congresses/ash-2026",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "session": "Poster #3873 (number only in Lilly Dec 2 release; HCP page shows no poster numbers), Sunday, December 13, 2026, 6:00-8:00 p.m. CST",
+    "note": "Lilly's ASH 2026 page lists this poster (Sunday, Dec 13, 2026, 6:00 PM CST, 7:00 PM ET) with a PDF link; the PDF could not be read by our tools, so no figure from it is quoted."
+   }
   }
  },
  {
@@ -51980,7 +52644,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-07)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -52019,7 +52688,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-07)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -52058,7 +52732,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-07)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -52096,7 +52775,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-07)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -52227,7 +52911,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -52266,7 +52955,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -52305,7 +52999,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -52344,7 +53043,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -52383,7 +53087,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -52422,7 +53131,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -52461,7 +53175,12 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -52499,7 +53218,12 @@ export default [
      "date": "2026-12-14",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-08)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-15",
+    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+   }
   }
  },
  {
@@ -52576,7 +53300,18 @@ export default [
      "date": "2026-12-15",
      "note": "created 2026-12-11 from the company's own statement (press release 2026-12-07)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-15",
+    "headline": "Disc Medicine Presents Positive Data from Bitopertin Phase 3 APOLLO Trial at 68th American Society of Hematology (ASH) Annual Meeting",
+    "url": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-presents-positive-data-bitopertin-phase-3-apollo",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own results release for this presentation, read by hand and re-read by an independent red team",
+    "quote": "The APOLLO data demonstrated statistically significant and clinically meaningful benefits across all study endpoints.",
+    "session": "LBA-3, Late-Breaking Abstracts Session oral, Tuesday, December 15, 2026, 8:00-8:15 a.m. CT (Disc Dec 7 release)"
+   }
   }
  },
  {
@@ -52891,7 +53626,19 @@ export default [
      "date": "2026-12-12",
      "note": "created 2026-12-11 from the company's own statement (company abstract chart 2026-11-10)"
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-12",
+    "headline": "Daratumumab Monotherapy Improves Overall Survival in Patients With High-Risk Smoldering Multiple Myeloma: Final Analyses of Survival Outcomes From the Phase 3 AQUILA Study",
+    "url": "https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2026/ash/daratumumab-monotherapy-improves-overall-survival-in-patients-with-high-risk-smo.pdf",
+    "checked": "2026-12-15",
+    "reviewed": "2026-12-15",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team",
+    "kind": "presentation",
+    "quote": "In this largest phase 3 study in high-risk SMM, daratumumab monotherapy significantly improved OS vs active monitoring",
+    "session": "Oral #0112, December 12, 2026, 10:15-10:30 AM CST (J&J abstract chart); presenter S Rajkumar per deck"
+   }
   }
  },
  {
