@@ -394,10 +394,32 @@ def hub_snippets(rel, rows, counts):
                 f"{label} PDUFA dates by month, from company filings, press releases and FDA notices, with drug, "
                 "company and indication. Decided dates show the approval or CRL.")
     if rel == "decisions":
+        # 2026-12-16 (OMW 7, Bing 3 months to Dec 14): /decisions drew 1.6K impressions at 1.23% CTR, position 5.6;
+        # its top query "fda approval decision biotech" had 204 impressions and 0 clicks. The old title said
+        # "Archive" and the snippet was counts only, so nothing told a searcher the page has this week's decision.
+        # The title now carries the query's words; the description opens with the newest decision row on this page.
+        # REVERT RULE: read /decisions in Bing Webmaster (Pages, 3 M) on or after Jan 13, 2027; if its CTR is below
+        # the 1.23% read on Dec 16, 2026, restore the "FDA Decisions Archive" title and counts-only description.
+        yrs = sorted({r["iso"][:4] for r in rows if r.get("iso")})
+        span = (yrs[0] if len(yrs) == 1 else f"{yrs[0]}-{yrs[-1]}") if yrs else ""
+        title = f"FDA Approval Decisions {span}: {ap} Approvals, {crl} CRLs | pdufa.bio".replace("  ", " ")
+        if len(title) > 70:
+            title = f"FDA Approval Decisions: {ap} Approvals, {crl} CRLs | pdufa.bio"
+        # counts only: the archive holds the decisions we track, not every FDA approval (/fda-approvals has those)
+        tail = [f" {ap} approvals and {crl} CRLs by date, {src} source-linked, plus {db} FDA-released CRLs."
+                if (src and db) else "",
+                f" {ap} approvals and {crl} CRLs by date, {src} linked to a primary source." if src else "",
+                f" {ap} approvals and {crl} CRLs by date.",
+                ""]
+        lead = latest_decision_clause(rows)
+        if lead:
+            for t in tail:
+                if len(lead + t) <= HOME_DESC_MAX:
+                    return title, lead + t
         d = f"FDA decisions by date: {ap} approvals and {crl} Complete Response Letters"
         d += f", {src} linked to a primary source" if src else ""
         d += f", and a database of {db} CRLs the FDA has released." if db else "."
-        return f"FDA Decisions Archive: {ap} Approvals and {crl} CRLs by Date | pdufa.bio", d
+        return title, d
     # homepage: without both counts the sentence is too thin to beat the description already on the page, so keep that
     # 2026-12-15 (search plan B1, a measured TEST): the title now starts with the exact phrase "PDUFA Calendar"
     # (Google, OpenSEO read Dec 14: "pdufa calendar" #56, "pdufa calendar 2026" #55, home page the ranking URL;
@@ -424,6 +446,36 @@ def hub_snippets(rel, rows, counts):
     d = f"Upcoming PDUFA dates and {ap + crl} dated FDA decisions"
     d += f", {src} linked to a primary source, plus a database of {db} CRLs the FDA has released."
     return title, d
+
+
+DEC_ROW = re.compile(r"^(?P<tk>[A-Z0-9.]+(?:\s*/\s*[A-Z0-9.]+)*) \u00b7 (?P<iso>\d{4}-\d{2}-\d{2}) [^:]*?:\s*(?P<drug>.+)$")
+
+
+def latest_decision_clause(rows, today=None):
+    """'Latest tracked decision: NVS Khondaya (ianalumab-bdux) approved Dec 15, 2026.' from the newest approval or CRL row that /decisions
+    itself lists (never a later date than today, Eastern). Several on that day: the first row as listed, '+ N more'.
+    A row whose text cannot be read cleanly gives None, and the caller falls back to the counts-only sentence."""
+    today = today or _eastern_today().isoformat()
+    dec = [r for r in rows if r.get("iso") and r["iso"] <= today and (r["approved"] != r["crl"])]
+    if not dec:
+        return None
+    day = max(r["iso"] for r in dec)
+    same = [r for r in dec if r["iso"] == day]
+    m = DEC_ROW.match(same[0]["text"].strip())
+    if not m or m.group("iso") != day:
+        return None
+    # the product only: the indication after ": " or " - " is the decision page's to state, not the snippet's
+    drug = re.split(r":\s| - ", re.sub(r"\s+", " ", m.group("drug")).strip())[0].strip()
+    if len(drug) > 40:
+        # drop the generic names in brackets, never a second product: "TECVAYLI and TALVEY" is one approval of two
+        drug = re.sub(r"\s*\([^)]*\)", "", drug).strip()
+    if not drug or len(drug) > 40:
+        return None
+    verb = "approved" if same[0]["approved"] else "received a CRL"
+    y, mo, dd = (int(x) for x in day.split("-"))
+    when = f"{dt.date(y, mo, dd):%b} {dd}, {y}"
+    more = f" (+{len(same) - 1} more that day)" if len(same) > 1 else ""
+    return f"Latest tracked decision: {m.group('tk')} {drug} {verb} {when}{more}."
 
 
 HOME_DESC_MAX = 158   # fix_meta_lengths.DESC_MAX: a longer description is cut there, later in the rebuild
