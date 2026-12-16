@@ -945,19 +945,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-3b9f025b940f27cfec3b@pdufa.bio
-DTSTAMP:20261216T053813Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:PRAX PDUFA: Relutrigine (PRAX-562) - (EMBOLD)
+DTSTAMP:20261216T053741Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:PRAX FDA decision (CRL): Relutrigine (PRAX-562) - (EMBOLD)
 DESCRIPTION:Relutrigine (PRAX-562) - (EMBOLD)\, Praxis Precision Medicines 
- Inc. (PRAX).\nFDA PDUFA goal date: December 27\, 2026.\nStatus: Upcoming.\
- nApplication: NDA. Filed for: SCN2A and SCN8A developmental and epileptic 
- encephalopathies (DEEs).\nSource for the date: https://www.sec.gov/Archive
- s/edgar/data/1689548/000168954826000069/prax-20260629.htm\npdufa.bio: http
- s://www.pdufa.bio/pdufa/PRAX-relutrigine\nAll-day\, on the US Eastern date
- . Facts only\, not investment advice.
-LAST-MODIFIED:20261216T053813Z
-URL:https://www.pdufa.bio/pdufa/PRAX-relutrigine
+ Inc. (PRAX).\nFDA decision: CRL. Announced on December 15\, 2026\; the FDA
+ 's action day is not in a public FDA record. The PDUFA goal date was Decem
+ ber 27\, 2026.\nSource for the decision: https://www.globenewswire.com/new
+ s-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regu
+ latory-and-clinical-update.html\nApplication: NDA. Filed for: SCN2A and SC
+ N8A developmental and epileptic encephalopathies (DEEs).\nSource for the d
+ ate: https://www.sec.gov/Archives/edgar/data/1689548/000168954826000069/pr
+ ax-20260629.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/PRAX-2026-1
+ 2-15\nAll-day\, on the US Eastern date. Facts only\, not investment advice
+ .
+LAST-MODIFIED:20261216T053741Z
+URL:https://www.pdufa.bio/fda-decision/PRAX-2026-12-15
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

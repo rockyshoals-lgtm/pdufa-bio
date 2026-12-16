@@ -7585,5 +7585,33 @@
    "Cipaglucosidase alfa",
    "Cipaglucosidase alfa-atga"
   ]
+ },
+ "direclidine": {
+  "name": "direclidine",
+  "synonyms": [
+   "Direclidina"
+  ]
+ },
+ "eb06": {
+  "name": "EB06",
+  "synonyms": []
+ },
+ "nbi-890": {
+  "name": "NBI-'890",
+  "synonyms": []
+ },
+ "nbib-223": {
+  "name": "NBIB-'223",
+  "synonyms": []
+ },
+ "nbip-1435": {
+  "name": "NBIP-'1435",
+  "synonyms": []
+ },
+ "osavampator": {
+  "name": "osavampator",
+  "synonyms": [
+   "Tak-653"
+  ]
  }
 }

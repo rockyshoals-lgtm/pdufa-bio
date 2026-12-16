@@ -871,59 +871,6 @@ export default {
    "cik": 1689548,
    "cls": [],
    "company": "Praxis Precision Medicines Inc.",
-   "d": "2026-12-27",
-   "feeds": [],
-   "forms": [],
-   "id": "pdufa_prax_2026-12-27",
-   "ind": [
-    "DEEs",
-    "Developmental",
-    "encephalopathies",
-    "epileptic"
-   ],
-   "name": "Relutrigine (PRAX-562) - (EMBOLD)",
-   "need": [
-    "DEE",
-    "DEEs",
-    "epileptic",
-    "encephalopathy",
-    "encephalopathies",
-    "seizures",
-    "SCN2A",
-    "SCN8A"
-   ],
-   "paren": [],
-   "partners": [],
-   "phrases": [
-    "developmental and epileptic encephalopathy",
-    "developmental and epileptic encephalopathies",
-    "DEE",
-    "DEEs"
-   ],
-   "shared": [],
-   "siblings": [],
-   "t": "PRAX",
-   "terms": [
-    "relutrigine",
-    "PRAX-562"
-   ],
-   "tok": [
-    "seizures",
-    "associated",
-    "SCN2A",
-    "SCN8A",
-    "or",
-    "mutations",
-    "variants"
-   ],
-   "url": "/pdufa/PRAX-relutrigine"
-  },
-  {
-   "aliases": [],
-   "avoid": [],
-   "cik": 1689548,
-   "cls": [],
-   "company": "Praxis Precision Medicines Inc.",
    "d": "2027-01-29",
    "feeds": [],
    "forms": [],
@@ -1851,10 +1798,10 @@ export default {
    "url": "/pdufa/PHVS-deucrictibant-ir"
   },
   "pdufa_prax_2026-12-27": {
-   "dcd": "",
-   "oc": "",
-   "st": "Upcoming",
-   "url": "/pdufa/PRAX-relutrigine"
+   "dcd": "2026-12-15",
+   "oc": "CRL",
+   "st": "Decided",
+   "url": "/fda-decision/PRAX-2026-12-15"
   },
   "pdufa_prax_2027-01-29": {
    "dcd": "",
