@@ -51,6 +51,14 @@ def conf_slug(code):
     return re.sub(r"\s+", "-", str(code or "").strip())
 
 
+def name_year(c):
+    """'ESMO Congress' + 2027 -> 'ESMO Congress 2027'; a name that already carries its year stays as it is.
+    2026-12-16 (SEO thread): ESMO, ESMO Asia and ECTRIMS read 'ESMO Congress 2027 2027' in the title snippet,
+    h1, breadcrumb, FAQ and this hub, because conferences.json names them with the year."""
+    name, year = str(c.get("name") or c.get("code") or ""), str(c.get("start") or "")[:4]
+    return name if (not year or re.search(r"\b" + re.escape(year) + r"\b", name)) else f"{name} {year}"
+
+
 def _hub_exists(tk):
     return bool(tk) and os.path.exists(os.path.join(SITE, "ticker", str(tk),
                                                     "index.html"))
@@ -320,7 +328,7 @@ def render(data, by_code, today):
             # this hub. Link the card to its page when the page exists.
             + (f'<div><a href="/conference/{esc(conf_slug(c["code"]))}" style="text-decoration:none">'
                f'<b class="lit" style="color:#eef4fc;font-size:15px">{esc(c["code"])}</b> '
-               f'<span style="color:#dce7f7;font-size:14px">{esc(c["name"])} {esc(str(c["start"])[:4])}</span></a></div>'
+               f'<span style="color:#dce7f7;font-size:14px">{esc(name_year(c))}</span></a></div>'
                if os.path.exists(os.path.join(SITE, "conference", conf_slug(c["code"]), "index.html")) else
                f'<div><b class="lit" style="color:#eef4fc;font-size:15px">{esc(c["code"])}</b> '
                f'<span style="color:#dce7f7;font-size:14px">{esc(c["name"])}</span></div>')

@@ -177,7 +177,49 @@ def core_html(c, pres, mined):
     return "".join(out)
 
 
-def head_bits(c, pres):
+# 2026-12-16: short labels for the organiser's dated steps, by the kind conferences.json gives each row and the
+# organiser's own words in it. Rows the organiser gives only as part of a month ("Late May 2027") carry no iso and
+# are left to the page, as are notify rows (they go to authors) and every late-breaking row.
+def step_label(k):
+    kind, what = k.get("kind"), str(k.get("what") or "").lower()
+    if kind == "submission_deadline":   # ESMO Breast's names the intent-to-submit for late-breakers too; still regular
+        return "abstracts due"
+    if kind == "submission_open":
+        return "" if ("late" in what or "developing" in what) else "abstract submission opens"
+    if kind == "titles":
+        return "abstract titles posted"
+    if kind in ("release", "embargo") and "except" in what:   # EASL's lifts for most sessions, not all
+        return ""
+    if kind == "embargo" or (kind == "release" and "embargo lifts" in what):
+        return "abstract embargo lifts"
+    if kind == "release":
+        return "abstracts released"
+    # late-breaking rows stay on the page only: organisers lay them out as ranges and "week of" lines that read two
+    # ways (EULAR 2027, red team 2026-12-16), and a snippet has no room to show which
+    return ""
+
+
+def upcoming_steps(c, today=None, n=2):
+    """The next n dated steps from the organiser's own key-dates list, as (label, 'Jan 26') pairs; [] when the list
+    was never read from the organiser (no key_dates_source)."""
+    if not c.get("key_dates_source"):
+        return []
+    today = today or eastern_today().isoformat()
+    out = []
+    for k in sorted((k for k in c.get("key_dates") or [] if k.get("iso")), key=lambda k: k["iso"]):
+        lab = step_label(k)
+        if lab == "abstract submission opens" and out:   # an opening after a deadline is a second track (ERS RCTs)
+            continue
+        if not lab or k["iso"] < today or k["iso"] >= c["start"] or any(l == lab for l, _ in out):
+            continue
+        y, m, d = (int(x) for x in k["iso"].split("-"))
+        out.append((lab, f"{MON[m - 1]} {d}" + ("" if str(y) == c["start"][:4] else f", {y}")))
+        if len(out) == n:
+            break
+    return out
+
+
+def head_bits(c, pres, today=None):
     code, name, year = c["code"], c["name"], c["start"][:4]
     city = city_short(c)
     # 2026-12-07 (SEO thread): Bing cuts a title at 70. A name that already carries the year ("ESMO Congress 2027",
@@ -198,15 +240,34 @@ def head_bits(c, pres):
     if rel and c.get("key_dates_source"):
         tail += f" Abstracts released {', '.join(rel['when'].split(', ')[:2])}."
     where = f" in {c.get('city')}" if c.get("city") else ""
-    desc = f"{name} ({code}) {year}: {short_span(c)}{where}. {c.get('focus') or 'Medical'} meeting, dates from the organiser. {tail}"
+    ny = BC.name_year(c)
+    # 2026-12-16 (SEO thread, Bing 30 days to Dec 11): "asco 2027" 489 impressions at position 7.2 with 1 click,
+    # "asco gu 2027" 109/1, "eular 2027" 88/0, "world symposium 2027" 64/0. The snippet said the dates the title
+    # already gives and "presenters listed as companies announce them"; someone searching a meeting months ahead
+    # wants its next deadlines. The snippet now names the next two dated steps from the organiser's own list (the
+    # same rows the page prints under "Key dates"), then the presenter count when presenters are sourced.
+    # the code people search ("aad 2027", "asco gu 2027") leads when the meeting's name does not carry it; the title
+    # already gives the full name
+    who = ny if code.lower() in ny.lower() else f"{code} {year}"
+    nxt = upcoming_steps(c, today)
+    return_desc = ""
+    for k in (len(nxt), 1):
+        if not nxt or return_desc:
+            break
+        lead = f"{who}: {short_span(c)}{where}. Next: {'; '.join(f'{lab} {d}' for lab, d in nxt[:k])}."
+        extras = ((f" {tail}",) if pres else ()) + (" Dates from the organiser.", "")
+        return_desc = next((lead + x for x in extras if len(lead + x) <= 158), "")
+    desc = return_desc or f"{name} ({code}) {year}: {short_span(c)}{where}. {c.get('focus') or 'Medical'} meeting, dates from the organiser. {tail}"
+    if not return_desc and ny != f"{name} {year}":
+        desc = f"{ny} ({code}): {short_span(c)}{where}. {c.get('focus') or 'Medical'} meeting, dates from the organiser. {tail}"
     if len(desc) > 158:
-        desc = f"{name} {year}: {short_span(c)}{where}. {tail}"
+        desc = f"{ny}: {short_span(c)}{where}. {tail}"
     if len(desc) > 158:
         desc = f"{code} {year}: {short_span(c)}{where}. {tail}"
     if len(desc) > 158 and rel and c.get("key_dates_source"):
         desc = (f"{code} {year}: {short_span(c)}{where}. Abstracts released {', '.join(rel['when'].split(', ')[:2])}. "
                 "Biotech presenters from company filings and releases.")
-    ev = {"@context": "https://schema.org", "@type": "Event", "name": f"{name} ({code}) {year}",
+    ev = {"@context": "https://schema.org", "@type": "Event", "name": f"{ny} ({code})",
           "startDate": c["start"], "endDate": c["end"],
           "eventStatus": "https://schema.org/EventScheduled",
           "url": f"https://www.pdufa.bio/conference/{BC.conf_slug(code)}"}
@@ -217,7 +278,7 @@ def head_bits(c, pres):
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.pdufa.bio/"},
         {"@type": "ListItem", "position": 2, "name": "Conferences", "item": "https://www.pdufa.bio/conferences"},
-        {"@type": "ListItem", "position": 3, "name": f"{name} {year}", "item": f"https://www.pdufa.bio/conference/{BC.conf_slug(code)}"}]}
+        {"@type": "ListItem", "position": 3, "name": ny, "item": f"https://www.pdufa.bio/conference/{BC.conf_slug(code)}"}]}
     return title, desc, json.dumps(ev, ensure_ascii=False), json.dumps(bc, ensure_ascii=False)
 
 
@@ -242,7 +303,10 @@ def apply(doc, c, pres, mined, is_new):
     doc = re.sub(r'<div class="bc">.*?</div>',
                  f'<div class="bc"><a href="/">Home</a> &rsaquo; <a href="/conferences">Conferences</a> &rsaquo; {esc(code)}</div>',
                  doc, count=1, flags=re.S)
-    doc = re.sub(r"<h1>.*?</h1>", f'<h1>{esc(name)} <span class="g">{esc(year)}</span></h1>', doc, count=1, flags=re.S)
+    ny = BC.name_year(c)
+    h1 = (esc(ny[:-len(year)]) + f'<span class="g">{esc(year)}</span>') if ny.endswith(year) else \
+        (f'{esc(name)} <span class="g">{esc(year)}</span>' if ny != name else esc(name))
+    doc = re.sub(r"<h1>.*?</h1>", lambda m: f'<h1>{h1}</h1>', doc, count=1, flags=re.S)
     core = CB + core_html(c, pres, mined) + CE
     if CB in doc and CE in doc:
         doc = doc.split(CB, 1)[0] + core + doc.split(CE, 1)[1]
@@ -258,7 +322,7 @@ def apply(doc, c, pres, mined, is_new):
         for b in ("CRUN", "CRUNALL", "CFAQ", "CFAQS", "DMOD"):
             doc = re.sub(rf"<!--{b}:BEGIN-->.*?<!--{b}:END-->", f"<!--{b}:BEGIN--><!--{b}:END-->", doc, flags=re.S)
         doc = re.sub(r"<!--CONFFACT:BEGIN-->.*?<!--CONFFACT:END-->",
-                     f'<!--CONFFACT:BEGIN--><p class="sub fact" style="font-size:17px;color:#eef4fc">{esc(name)} {esc(year)} '
+                     f'<!--CONFFACT:BEGIN--><p class="sub fact" style="font-size:17px;color:#eef4fc">{esc(ny)} '
                      f'takes place {esc(long_span(c))}' + (f' in {esc(c["city"])}' if c.get("city") else "") + '.</p><!--CONFFACT:END-->',
                      doc, flags=re.S)
     return doc
