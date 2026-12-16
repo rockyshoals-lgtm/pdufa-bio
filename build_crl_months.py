@@ -426,6 +426,63 @@ def names_line(y_m_name, letters, ours, room, ann=()):
     return fit_names(items, room)
 
 
+def _md(iso):
+    d = _D(iso)
+    return f"{MON[d.month - 1][:3].capitalize()} {d.day}"
+
+
+def _co_key(c):
+    """First word of a company's short name, lower case: 'Summit Therapeutics Inc.' and 'Summit' match."""
+    w = short_company(c).split()
+    return w[0].lower().strip(",.") if w else ""
+
+
+def desc_items(letters, ours, ann, ym=""):
+    """2026-12-16 (SEO thread): Bing ranked /crl/2026/december 2.8 for 'fda complete response letter december 2026'
+    with 0 clicks on 211 impressions; the description gave only counts ('1 released by the FDA, 1 among PDUFA
+    decisions pdufa.bio tracked'). It now names each CRL on the page with its day, as the page itself states it:
+    tracked decisions (the day act_label prints, only when it falls in this month: a row filed here by its announcement
+    day with the FDA's action in an earlier month is named without a day, so the snippet never reads
+    'in October: ... FDA action Sep 30'), then
+    company announcements, then letters in the FDA's release from a company not already named (CR letters only).
+    Named drugs first, then FDA-release companies, each by day. No blended count."""
+    items, cos, apps = [], set(), set()
+    for iso, t, _, href in sorted(ours):
+        lab = act_label(iso, href, True)
+        day = lab[:10]
+        if not day[:4].isdigit() or (ym and day[:7] != ym):
+            when, day = "", iso                         # the page prints a day outside this month (or none): no day
+        elif "(announced)" in lab:
+            when = f"announced {_md(day)}"
+        elif "(letter" in lab:
+            when = f"letter dated {_md(day)}"
+        elif "(" in lab:
+            when = ""                                   # no FDA action day on record: name it, no day
+        else:
+            when = f"FDA action {_md(day)}"
+        d = short_drug(page_drug(href))
+        text = f"{d} ({t}{', ' + when if when else ''})" if d else (f"{t} ({when})" if when else t)
+        items.append((0, day, text))
+        cos.add(_co_key(page_company(href)))
+        rec = COMPANY.get(href)
+        if rec:
+            cos.add(_co_key(rec["company_short"]))
+            apps.add(str(rec.get("app_number") or "").replace(" ", ""))
+    for r in sorted(ann, key=lambda r: r["announce_date"]):
+        c = short_company(r["company_short"])
+        items.append((0, r["announce_date"], f"{short_drug(r['drug_short'])} ({r['ticker'] or c}, announced {_md(r['announce_date'])})"))
+        cos.add(_co_key(c))
+        apps.add(str(r.get("app_number") or "").replace(" ", ""))
+    for l in sorted(letters, key=lambda x: x["iso"]):
+        k = _co_key(l["company"])
+        num = "".join(ch for ch in l["app"] if ch.isdigit())
+        if not l.get("cr") or not k or k in cos or (num and any(num in a for a in apps if a)):
+            continue
+        cos.add(k)
+        items.append((1, l["iso"], f"{short_company(l['company'])} ({l['app']}, letter dated {_md(l['iso'])})"))
+    return [t for _, _, t in sorted(items)]
+
+
 def page(y, m, letters, ours, n_dec, upd, prev_, next_, ann=(), days=(), tracking=True):
     name = f"{MON[m - 1].capitalize()} {y}"
     n = len(letters)
@@ -449,7 +506,12 @@ def page(y, m, letters, ours, n_dec, upd, prev_, next_, ann=(), days=(), trackin
                   f"Letter{'s' if nlet(ann) != 1 else ''} in {name} in their own press releases or filings"
                   + (", not among the tracked decisions" if ours else "") + "; each is listed below with its source.")
     k_ann = nlet(ann)
-    if tracking:
+    items = desc_items(letters, ours, ann, f"{y}-{m:02d}")
+    d0, d1 = f"FDA complete response letters in {name}: ", ". Sources linked."
+    line = fit_names(items, 158 - len(d0) - len(d1), "more") if items else ""
+    if line and "\u2026" not in line:                # never a cut name in the snippet; else the counts, as before
+        desc = d0 + line + d1
+    elif tracking:
         desc = (f"FDA complete response letters {name}: {n} released by the FDA, {len(ours)} among PDUFA decisions "
                 f"pdufa.bio tracked" + (f", {k_ann} more announced by companies" if k_ann else "") + ". Sources linked.")
     else:
