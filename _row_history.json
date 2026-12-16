@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 775,
-"last_sha": "9a0edd1db38b545ecbbb78e45ea8339633247eac",
-"last_ts": "2026-12-15 22:33 ET",
+"versions": 776,
+"last_sha": "b9933713ffdf144ade30d129c7724c41c9fa3f39",
+"last_ts": "2026-12-16 00:22 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -46830,6 +46830,18 @@
 "name": "Khondaya (ianalumab-bdux) - severe Sjögren's disease",
 "st_was": "",
 "st_now": "Decided"
+},
+{
+"sha": "b9933713ffdf144ade30d129c7724c41c9fa3f39",
+"ts": "2026-12-16 00:22 ET",
+"id": "conf_ash_2026-12-12",
+"field": "st",
+"old": "In progress",
+"new": "Ended",
+"t": "ASH",
+"name": "American Society of Hematology Annual Meeting",
+"st_was": "In progress",
+"st_now": "Ended"
 }
 ]
 }

@@ -3901,3 +3901,4 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-15 13:18 ET,7d32980f85280d9c5ff36ae41a95063066cd1167,pdufa_kytx_2027-06-15,KYTX,miv-cel (mivocabtagene autoleucel) - stiff person syndrome (BLA),row,,entered,,Upcoming
 2026-12-15 13:18 ET,7d32980f85280d9c5ff36ae41a95063066cd1167,pdufa_mltx_2027-09-30,MLTX,Sonelokimab - hidradenitis suppurativa (BLA),row,,entered,,Upcoming
 2026-12-15 17:38 ET,d8f1b9c1a0ca61fd9d191b9059c5e49934ac3224,pdufa_nvs_2026-12-15_khondaya_sjogrens,NVS,Khondaya (ianalumab-bdux) - severe Sjögren's disease,row,,entered,,Decided
+2026-12-16 00:22 ET,b9933713ffdf144ade30d129c7724c41c9fa3f39,conf_ash_2026-12-12,ASH,American Society of Hematology Annual Meeting,st,In progress,Ended,In progress,Ended
