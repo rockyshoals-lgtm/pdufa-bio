@@ -3312,7 +3312,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_srpt_2026-12-31": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-16",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -3326,7 +3326,7 @@
    }
   },
   "readout_srpt_2026-12-31-srp1001": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-16",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -3438,7 +3438,7 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_vrtx_2026-12-31": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-16",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",

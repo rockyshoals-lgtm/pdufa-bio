@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-6fcb7f5619d47ebf6110@pdufa.bio
-DTSTAMP:20261216T031219Z
+DTSTAMP:20261216T050111Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:GOSS PDUFA: Seralutinib - pulmonary arterial hypertension (NDA)
@@ -16,7 +16,7 @@ DESCRIPTION:Seralutinib - pulmonary arterial hypertension (NDA)\, Gossamer
  ase-details/gossamer-bio-announces-fda-filing-acceptance-new-drug\npdufa.b
  io: https://www.pdufa.bio/pdufa/GOSS-seralutinib\nAll-day\, on the US East
  ern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261216T031219Z
+LAST-MODIFIED:20261216T050111Z
 URL:https://www.pdufa.bio/pdufa/GOSS-seralutinib
 TRANSP:TRANSPARENT
 END:VEVENT

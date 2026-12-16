@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-54f800c831de31cdb857@pdufa.bio
-DTSTAMP:20261216T031219Z
+DTSTAMP:20261216T050111Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:CELC PDUFA: REVTORPYK (gedatolisib) - HR+/HER2- PIK3CA-mutant advan
@@ -19,7 +19,7 @@ DESCRIPTION:REVTORPYK (gedatolisib) - HR+/HER2- PIK3CA-mutant advanced brea
  or-hr-her2-pik3ca-mutant-locally-advanced-or-metastatic-breast-cancer.html
  \npdufa.bio: https://www.pdufa.bio/pdufa/CELC-revtorpyk-pik3ca\nAll-day\, 
  on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261216T031219Z
+LAST-MODIFIED:20261216T050111Z
 URL:https://www.pdufa.bio/pdufa/CELC-revtorpyk-pik3ca
 TRANSP:TRANSPARENT
 END:VEVENT
