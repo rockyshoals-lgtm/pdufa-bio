@@ -3004,7 +3004,7 @@
    }
   },
   "readout_kod_2026-12-31": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-16",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results-302938390.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
