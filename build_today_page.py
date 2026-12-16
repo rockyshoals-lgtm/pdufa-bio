@@ -151,6 +151,58 @@ def announced_miss_note(row):
             return f" {who} said on {pretty(e['announced_miss_date'])} that the FDA will not act by that date."
     return ""
 
+def _short_product(n):
+    """The product alone for a 158-character snippet: no indication, no generic names if it is long."""
+    d = re.split(r":\s| - ", _cdn(n))[0].strip()
+    if len(d) > 40:
+        d = re.sub(r"\s*\([^)]*\)", "", d).strip()
+    return d if 0 < len(d) <= 40 else ""
+
+
+def _short_date(iso):
+    d = dt.date.fromisoformat(str(iso)[:10])
+    return f"{MON[d.month][:3]} {d.day}"
+
+
+def snippet_desc(dec_today, newest, nxt, tiso, limit=158):
+    """Search snippet that answers the query itself (2026-12-16, OMW 7).
+
+    Bing 3 months to Dec 14: this page sat at position 1.1 for "fda approves pdufa today" (51 impressions) and 1.0 for
+    "fda approves today pdufa", with 0 clicks, under a description that named no decision. The snippet now says what
+    the FDA last decided and the next scheduled date, from the same rows the page lists. Anything unreadable drops out.
+    """
+    def verb(r):
+        oc = str(r.get("oc") or "")
+        return {"Approved": "approved", "CRL": "received a CRL"}.get(oc, "")
+
+    lead = ""
+    if dec_today:
+        r = dec_today[0]
+        prod, v = _short_product(r.get("name")), verb(r)
+        if prod and v:
+            more = f" (+{len(dec_today) - 1} more)" if len(dec_today) > 1 else ""
+            lead = f"Decided today, {pretty(tiso)}: {r.get('t')} {prod} {v}{more}."
+    elif newest:
+        prod, v = _short_product(newest.get("name")), verb(newest)
+        if prod and v:
+            lead = f"Latest: {newest.get('t')} {prod} {v} {pretty(newest.get('dcd'))}."
+    nx = ""
+    if nxt:
+        prod = _short_product(nxt.get("name"))
+        if prod:
+            nx = f" Next PDUFA date: {nxt.get('t')} {prod}, {_short_date(nxt.get('d'))}."
+    tails = [" FDA decisions today and this week, with sources. Updated daily.",
+             " Updated daily, with sources.", ""]
+    for body in (lead + nx, lead):
+        if not body:
+            continue
+        for t in tails:
+            if len((body + t).strip()) <= limit:
+                return (body + t).strip()
+    return (f"What the FDA decided today and this week, with primary sources, plus the "
+            f"next scheduled PDUFA dates. Updated daily; as of {pretty(tiso)}.")
+
+
 def main():
     src = io.open(os.path.join(SITE, "api", "v1", "dataset.mjs"), encoding="utf-8",
                   errors="replace").read().replace("\x00", "")
@@ -234,8 +286,8 @@ def main():
                         for q, a in qa]}, separators=(",", ":")) + "</script>")
 
     title = "FDA Decisions Today: PDUFA Approvals & CRLs, Updated Daily | pdufa.bio"
-    desc = (f"What the FDA decided today and this week, with primary sources, plus the "
-            f"next scheduled PDUFA dates. Updated daily; as of {pretty(tiso)}.")
+    desc = snippet_desc(dec_today, dec[0] if dec else None,
+                        next((r for r in up_next if not announced_miss_note(r)), None), tiso)
 
     body = [f'<div class="bc" style="font-size:12px;color:#94a9c9;margin:16px 0 4px">'
             f'<a href="/" style="color:#94a9c9">Home</a> &rsaquo; FDA decisions today</div>'
