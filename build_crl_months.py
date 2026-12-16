@@ -507,7 +507,10 @@ def page(y, m, letters, ours, n_dec, upd, prev_, next_, ann=(), days=(), trackin
                   + (", not among the tracked decisions" if ours else "") + "; each is listed below with its source.")
     k_ann = nlet(ann)
     items = desc_items(letters, ours, ann, f"{y}-{m:02d}")
-    d0, d1 = f"FDA complete response letters in {name}: ", ". Sources linked."
+    # 2026-12-16: the named snippet still says how many letters the companies announced themselves (not yet in the
+    # FDA's release). tests/test_crl_company_announced.py holds every month page to that count.
+    d0 = f"FDA complete response letters in {name}: "
+    d1 = (f"; {k_ann} announced by companies" if k_ann else "") + ". Sources linked."
     line = fit_names(items, 158 - len(d0) - len(d1), "more") if items else ""
     if line and "\u2026" not in line:                # never a cut name in the snippet; else the counts, as before
         desc = d0 + line + d1

@@ -1199,7 +1199,10 @@ def main():
             # No fallback to the drug's other rows: red team, /drug/encaleret -- its May 8, 2027 PDUFA row
             # has no indication and the only one on record (chronic hypoparathyroidism) is a Phase 3
             # readout's. Borrowing it would have paired the PDUFA date with the wrong use.
-            if len(_ii) == 1 and next(iter(_ii)):
+            # 2026-12-16: an indication with an abbreviation ("M. abscessus", "incl. biliary atresia") reads to a
+            # search engine as a sentence that starts in lower case (tests/test_meta_lengths.py), so it keeps the
+            # old filler rather than a reworded indication.
+            if len(_ii) == 1 and next(iter(_ii)) and not re.search(r"\.\s+[a-z]", next(iter(_ii))):
                 ind_extra = f" Indication: {next(iter(_ii))}."
         # lengths are measured as written to the page (escaped), the way test_meta_lengths reads them
         if ind_extra and len(esc(desc + ind_extra)) <= 158:
