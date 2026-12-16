@@ -18590,6 +18590,136 @@
 ]
 },
 {
+"app": "NDA216352",
+"brand": "Erzofri Extended-Release",
+"generic": "paliperidone palmitate",
+"sponsor": "Luye Innomind Pharma",
+"kind": "efficacy supplement",
+"sub": "SUPPL-2",
+"class": "Efficacy",
+"date": "2026-12-11",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/216352Orig1s002ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "SUSPENSION, EXTENDED RELEASE",
+"route": "INTRAMUSCULAR",
+"strength": "117MG/0.75ML (117MG/0.75ML)"
+},
+{
+"form": "SUSPENSION, EXTENDED RELEASE",
+"route": "INTRAMUSCULAR",
+"strength": "39MG/0.25ML (39MG/0.25ML)"
+},
+{
+"form": "SUSPENSION, EXTENDED RELEASE",
+"route": "INTRAMUSCULAR",
+"strength": "351MG/2.25ML (156MG/ML)"
+},
+{
+"form": "SUSPENSION, EXTENDED RELEASE",
+"route": "INTRAMUSCULAR",
+"strength": "156MG/ML (156MG/ML)"
+},
+{
+"form": "SUSPENSION, EXTENDED RELEASE",
+"route": "INTRAMUSCULAR",
+"strength": "78MG/0.5ML (78MG/0.5ML)"
+},
+{
+"form": "SUSPENSION, EXTENDED RELEASE",
+"route": "INTRAMUSCULAR",
+"strength": "234MG/1.5ML (156MG/ML)"
+}
+]
+},
+{
+"app": "NDA220934",
+"brand": "Foundayo",
+"generic": "orforglipron",
+"sponsor": "Eli Lilly And Co",
+"kind": "efficacy supplement",
+"sub": "SUPPL-2",
+"class": "Efficacy",
+"date": "2026-12-11",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220934Orig1s002, s008ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "EQ 2.5MG BASE"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "EQ 14.5MG BASE"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "EQ 5.5MG BASE"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "EQ 0.8MG BASE"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "EQ 17.2MG BASE"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "EQ 9MG BASE"
+}
+]
+},
+{
+"app": "NDA215211",
+"brand": "Opfolda",
+"generic": "miglustat",
+"sponsor": "Amicus Therap Us",
+"kind": "efficacy supplement",
+"sub": "SUPPL-6",
+"class": "Efficacy",
+"date": "2026-12-11",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215211Orig1s006ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "65MG"
+}
+]
+},
+{
+"app": "BLA761204",
+"brand": "Pombiliti Atga",
+"generic": "cipaglucosidase alfa-atga",
+"sponsor": "Amicus Therap Us",
+"kind": "efficacy supplement",
+"sub": "SUPPL-15",
+"class": "Efficacy",
+"date": "2026-12-11",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761204Orig1s015ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "105MG"
+}
+]
+},
+{
 "app": "NDA208573",
 "brand": "Venclexta",
 "generic": "venetoclax",
@@ -18618,9 +18748,23 @@
 "strength": "50MG"
 }
 ]
+},
+{
+"app": "BLA761479",
+"brand": "",
+"generic": "",
+"sponsor": "Novartis Pharms Corp",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 1 - New Molecular Entity",
+"date": "2026-12-14",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761479Orig1s000ltr.pdf",
+"label": "",
+"priority": "PRIORITY",
+"products": []
 }
 ],
-"openfda_total": 71,
+"openfda_total": 78,
 "complete": true
 }
 }

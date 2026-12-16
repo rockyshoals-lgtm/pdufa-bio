@@ -75,8 +75,8 @@ Full list: https://www.pdufa.bio/calendar
 - PRAX, Relutrigine (PRAX-562) - (EMBOLD): CRL, announced 2026-12-15 (no public FDA record of the day yet). https://www.pdufa.bio/fda-decision/PRAX-2026-12-15
 - NVS, Khondaya (ianalumab-bdux) - severe Sjögren's disease: Approved, announced 2026-12-15 (no public FDA record of the day yet). https://www.pdufa.bio/fda-decision/NVS-2026-12-15
 - VNDA, Imsidolimab: CRL, announced 2026-12-11 (no public FDA record of the day yet). https://www.pdufa.bio/fda-decision/VNDA-2026-12-11
-- LLY, Foundayo (orforglipron) - type 2 diabetes: Approved, announced 2026-12-11 (no public FDA record of the day yet). https://www.pdufa.bio/fda-decision/LLY-2026-12-11
-- BMRN, POMBILITI (cipaglucosidase alfa-atga) + OPFOLDA (miglustat) - adolescents with late-onset Pompe disease: Approved, announced 2026-12-11 (no public FDA record of the day yet). https://www.pdufa.bio/fda-decision/BMRN-2026-12-11
+- LLY, Foundayo (orforglipron) - type 2 diabetes: Approved, FDA action 2026-12-11. https://www.pdufa.bio/fda-decision/LLY-2026-12-11
+- BMRN, POMBILITI (cipaglucosidase alfa-atga) + OPFOLDA (miglustat) - adolescents with late-onset Pompe disease: Approved, FDA action 2026-12-11. https://www.pdufa.bio/fda-decision/BMRN-2026-12-11
 - RHHBY, Gazyva (obinutuzumab) - systemic lupus erythematosus (ALLEGORY): Approved, FDA action 2026-12-04. https://www.pdufa.bio/fda-decision/RHHBY-2026-12-04
 - PYPD, D-PLEX100 - prevention of surgical site infections: Approved, FDA action 2026-11-24. https://www.pdufa.bio/fda-decision/PYPD-2026-11-24
 - COGT, Bezuclastinib + sunitinib - (PEAK): Approved, FDA action 2026-11-24. https://www.pdufa.bio/fda-decision/COGT-2026-11-24

@@ -2,11 +2,13 @@
 "about": "Conference run-up rows after the published study, from companies' own releases. Not in the published study; folded in only after a red team. See extend_conference_runup.py.",
 "built": "2026-12-16",
 "fails": {
-"AAPG": 1,
-"AARD": 1,
-"ABBV": 1,
+"AAPG": 2,
+"AARD": 2,
+"ABBV": 2,
 "ABCL": 1,
-"ABEO": 1
+"ABEO": 1,
+"EDSA": 1,
+"NBIX": 1
 },
 "held": {},
 "meetings": [
@@ -25047,6 +25049,7 @@
 "DYN": "2026-12-16",
 "EBS": "2026-12-16",
 "EDIT": "2026-12-16",
+"EDSA": "2026-12-16",
 "EIKN": "2026-12-16",
 "ELTX": "2026-12-16",
 "ELVN": "2026-12-16",
@@ -25186,6 +25189,7 @@
 "MTVA": "2026-12-16",
 "MYGN": "2026-12-16",
 "NAMS": "2026-12-16",
+"NBIX": "2026-12-16",
 "NBP": "2026-12-16",
 "NBTX": "2026-12-16",
 "NCNA": "2026-12-16",

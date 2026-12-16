@@ -2760,7 +2760,7 @@
    }
   },
   "readout_cocp_2026-12-31": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-16",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/15/3403093/0/en/cocrystal-pharma-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -2774,7 +2774,7 @@
    }
   },
   "readout_crsp_2026-12-31": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-16",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
@@ -7456,11 +7456,18 @@
    "note": "red team CONFIRMED before apply"
   },
   "readout_rzlt_2026-12-16": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-16",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/09/3418132/0/en/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism.html",
-   "by": "red_team_at_apply",
-   "note": "red team CONFIRMED before apply"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "prior": {
+    "checked": "2026-12-09",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/12/09/3418132/0/en/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism.html",
+    "by": "red_team_at_apply",
+    "note": "red team CONFIRMED before apply"
+   }
   },
   "readout_veru_2027-03-31": {
    "checked": "2026-12-11",
