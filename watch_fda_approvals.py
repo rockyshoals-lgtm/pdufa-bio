@@ -295,7 +295,7 @@ def main():
         if not terms:
             continue
         term = terms[0]               # the INN / lead code, never a parenthetical disease word
-        comp = ctoks(r.get("company"))
+        comp = press_ctoks(r.get("company"))
         for fdate, form, url in edgar_recent(term, comp):
             key = (tk, "edgar:" + url)
             if key in acks or (tk, "edgar") in acks:
