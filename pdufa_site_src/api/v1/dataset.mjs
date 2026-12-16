@@ -26737,9 +26737,9 @@ export default [
   "type": "Readout",
   "ta": "Rare disease",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3421189/29446/en/biocryst-to-host-conference-call-to-report-early-clinical-data-from-the-ongoing-study-of-bcx17725-in-netherton-syndrome-on-december-16.html",
-  "ua": "2026-12-16T05:43:11Z",
+  "st": "Reported",
+  "url": "https://ir.biocryst.com/news-releases/news-release-details/biocryst-reports-positive-early-clinical-data-ongoing-study",
+  "ua": "2026-12-16T13:37:19Z",
   "_d": {
    "nct_id": null,
    "indication": "Netherton syndrome",
@@ -26765,10 +26765,17 @@ export default [
      "date": "2026-12-16",
      "changed": "2026-12-16",
      "why": "Re-sourced to the company's newest statement (company press release (GlobeNewswire) 2026-12-14): “Wednesday, December 16, 2026, at 8:30 a.m. ET”. Was 2026-12-31 (year)."
+    },
+    {
+     "date": "2026-12-16",
+     "changed": "2026-12-16",
+     "why": "The company's release of 2026-12-16 reports this readout; a reported row carries the day it was reported. Was 2026-12-16 (day)."
     }
    ],
    "ta_basis": "Company release: indication stated as Netherton syndrome",
-   "date_quote": "Conference call to be held Wednesday, December 16, 2026, at 8:30 a.m. ET"
+   "date_quote": "Conference call to be held Wednesday, December 16, 2026, at 8:30 a.m. ET",
+   "review": "BioCryst Pharmaceuticals, Inc. reported this readout on 2026-12-16: “BioCryst Reports Positive Early Clinical Data from Ongoing Study of BCX17725 in People Living with Netherton Syndrome” (company press release (GlobeNewswire, read on company IR site)).",
+   "reported_source_url": "https://ir.biocryst.com/news-releases/news-release-details/biocryst-reports-positive-early-clinical-data-ongoing-study"
   }
  },
  {
@@ -28561,15 +28568,15 @@ export default [
   "id": "readout_krys_2026-12-31",
   "t": "KRYS",
   "company": "Krystal Biotech, Inc.",
-  "d": "2026-12-31",
-  "dp": "year",
+  "d": "2026-12-16",
+  "dp": "day",
   "name": "KB111 HALITE-1 Interim results",
   "type": "Readout",
   "ta": "Dermatology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/02/3392990/0/en/krystal-biotech-announces-third-quarter-2026-financial-and-operating-results.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-positive-clinical-results",
+  "ua": "2026-12-16T13:37:19Z",
   "_d": {
    "nct_id": null,
    "indication": "Hailey-Hailey disease",
@@ -28591,9 +28598,16 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-02)"
+    },
+    {
+     "date": "2026-12-16",
+     "changed": "2026-12-16",
+     "why": "The company's release of 2026-12-16 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (year)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Hailey-Hailey disease"
+   "ta_basis": "Company release: indication stated as Hailey-Hailey disease",
+   "review": "Krystal Biotech, Inc. reported this readout on 2026-12-16: “Krystal Biotech Announces Positive Clinical Results Demonstrating Clinical and Molecular Proof of Concept for KB111 in Patients with Hailey-Hailey Disease” (company press release (GlobeNewswire, read on company IR site)).",
+   "reported_source_url": "https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-positive-clinical-results"
   }
  },
  {

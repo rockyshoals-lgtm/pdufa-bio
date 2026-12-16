@@ -2641,6 +2641,28 @@
    "source_url": "https://ir.annexonbio.com/news-releases/news-release-details/annexon-announces-vonaprument-phase-3-archer-ii-trial-geographic",
    "guided_window": "2026-Q4",
    "note": "readout mine 2026-12-16, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_krys_2026-12-31",
+   "t": "KRYS",
+   "drug": "KB111",
+   "reported_date": "2026-12-16",
+   "outcome": "reported",
+   "summary": "Krystal Biotech, Inc. reported this readout on 2026-12-16: “Krystal Biotech Announces Positive Clinical Results Demonstrating Clinical and Molecular Proof of Concept for KB111 in Patients with Hailey-Hailey Disease” (company press release (GlobeNewswire, read on company IR site)).",
+   "source_url": "https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-positive-clinical-results",
+   "guided_window": "2026",
+   "note": "readout mine 2026-12-16, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_bcrx_2026-12-31",
+   "t": "BCRX",
+   "drug": "BCX17725",
+   "reported_date": "2026-12-16",
+   "outcome": "reported",
+   "summary": "BioCryst Pharmaceuticals, Inc. reported this readout on 2026-12-16: “BioCryst Reports Positive Early Clinical Data from Ongoing Study of BCX17725 in People Living with Netherton Syndrome” (company press release (GlobeNewswire, read on company IR site)).",
+   "source_url": "https://ir.biocryst.com/news-releases/news-release-details/biocryst-reports-positive-early-clinical-data-ongoing-study",
+   "guided_window": "2026-12-16",
+   "note": "readout mine 2026-12-16, red-teamed against the company's release"
   }
  ]
 }
