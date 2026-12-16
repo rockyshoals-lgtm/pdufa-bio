@@ -1,7 +1,7 @@
 {
  "held_since": "2026-12-16T21:05:37Z",
- "consecutive_held_runs": 1,
- "emailed_at": null,
+ "consecutive_held_runs": 2,
+ "emailed_at": "2026-12-16T22:18:01Z",
  "leads": [
   {
    "source": "fda_press",
