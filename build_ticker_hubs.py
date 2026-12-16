@@ -516,7 +516,13 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
                 badge = ('<span class="badge past">' + esc(oc) + '</span>'
                          if re.search(r'terminat|no readout|withdrawn|discontinu', oc, re.I) else
                          '<span class="badge past">Reported' + (f' · {esc(oc)}' if oc else '') + '</span>')
-            if not badge and r.get('status') != 'Reported' and _window_end(r['date'], r.get('precision')) < _ET_TODAY:
+            # 2026-12-15: Disc's bitopertin APOLLO row is dated Dec 15 and Disc posted the ASH results that day. The
+            # row said nothing on its own day, because the label waited for the date to pass. Once a company has
+            # released or posted the results, the hub says so on the day itself.
+            _released = (r.get('resolution') == 'sponsor_release' and len(r.get('res_date') or '') == 10
+                         and r['res_date'] <= _ET_TODAY)
+            if not badge and r.get('status') != 'Reported' and (
+                    _window_end(r['date'], r.get('precision')) < _ET_TODAY or _released):
                 # red team 2026-11-17: SRPT's Sep 2026 registry window was listed with no status, two
                 # months after it closed, reading like a catalyst still to come.
                 lab = _PAST_LABEL.get(r.get('resolution'), 'Date passed, no result yet')
