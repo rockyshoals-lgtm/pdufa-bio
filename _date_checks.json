@@ -107,11 +107,11 @@
    "note": "Savara Nov 20: FDA will not act by the Nov 22 goal date; review ongoing; no revised date. Ticker hub, FAQs and search now say past goal date."
   },
   "pdufa_vstm_2027-02-07": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-16",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926123386/tm2628982d2_ex99-1.htm",
+   "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
    "by": "manual",
-   "note": "2026-11-25: Verastem's only newer release (2026-11-18, Business Wire) is a VS-7375 conference notice; it does not touch this goal date"
+   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date."
   },
   "pdufa_bbio_2026-11-27": {
    "checked": "2026-11-17",
@@ -730,46 +730,46 @@
    "note": "Opened Vanda Q3 release 2026-10-28: 'The Phase III study of BYSANTI(TM) as a once-daily adjunctive treatment for major depressive disorder (MDD) is ongoing,' with results expected in the first half of"
   },
   "readout_vstm_2027-06-30": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-16",
    "verdict": "CONFIRMED",
-   "source": "https://www.businesswire.com/news/home/20261105389426/en/Verastem-Oncology-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Business-Updates/",
+   "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
    "by": "manual",
-   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
+   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date."
   },
   "readout_vstm_2027-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-16",
    "verdict": "CONFIRMED",
-   "source": "https://www.businesswire.com/news/home/20261105389426/en/Verastem-Oncology-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Business-Updates/",
+   "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
    "by": "manual",
-   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
+   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date."
   },
   "readout_vstm_2027-06-30-vs7375": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-16",
    "verdict": "CONFIRMED",
-   "source": "https://www.businesswire.com/news/home/20261105389426/en/Verastem-Oncology-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Business-Updates/",
+   "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
    "by": "manual",
-   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
+   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date."
   },
   "readout_vstm_2027-12-31-vs7375": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-16",
    "verdict": "CONFIRMED",
-   "source": "https://www.businesswire.com/news/home/20261105389426/en/Verastem-Oncology-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Business-Updates/",
+   "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
    "by": "manual",
-   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
+   "note": "Dec 15, 2026 release re-read: Jan 22, 2027 LBA537 presents preliminary TARGET-D 101 data in previously treated KRAS G12D mPDAC (own row readout_vstm_2027-01-22). The release states no change to this guidance; re-check after Jan 22."
   },
   "readout_vstm_2027-03-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-16",
    "verdict": "CONFIRMED",
-   "source": "https://www.businesswire.com/news/home/20261105389426/en/Verastem-Oncology-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Business-Updates/",
+   "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
    "by": "manual",
-   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
+   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date."
   },
   "readout_vstm_2027-12-31-avutometin": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-16",
    "verdict": "CONFIRMED",
-   "source": "https://www.businesswire.com/news/home/20261105389426/en/Verastem-Oncology-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Business-Updates/",
+   "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
    "by": "manual",
-   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
+   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date."
   },
   "readout_alny_2027-02-28": {
    "checked": "2026-12-11",
@@ -7755,6 +7755,62 @@
    "source": "https://ir.unicycive.com/news/detail/130/unicycive-therapeutics-announces-third-quarter-2026",
    "by": "manual",
    "note": "Q1 2027 recheck 2026-12-13: company release dated November 16, 2026 restates the date; nothing newer found."
+  },
+  "readout_nbix_2027-12-31": {
+   "checked": "2026-12-16",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_nbix_2027-12-31-direclidin": {
+   "checked": "2026-12-16",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_nbix_2027-12-31-nbi890": {
+   "checked": "2026-12-16",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_nbix_2027-12-31-nbip1435": {
+   "checked": "2026-12-16",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_nbix_2027-12-31-nbib223": {
+   "checked": "2026-12-16",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_edsa_2027-12-31": {
+   "checked": "2026-12-16",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/15/3422170/0/en/edesa-biotech-reports-fiscal-year-2026-results.html",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_vstm_2027-01-22": {
+   "checked": "2026-12-16",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
+  },
+  "readout_vstm_2027-01-22-avutometin": {
+   "checked": "2026-12-16",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
+   "by": "red_team_at_apply",
+   "note": "red team CONFIRMED before apply"
   }
  }
 }

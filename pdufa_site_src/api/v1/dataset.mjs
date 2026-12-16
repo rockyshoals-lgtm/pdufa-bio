@@ -53978,5 +53978,310 @@ export default [
     "source": "pdufa.bio run-up study (split-adjusted daily closes)"
    }
   }
+ },
+ {
+  "id": "readout_nbix_2027-12-31",
+  "t": "NBIX",
+  "company": "Neurocrine Biosciences, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "osavampator Phase 3 three studies Topline data",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+  "ua": "2026-12-16T07:05:28Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "major depressive disorder",
+   "market_cap_usd": null,
+   "program": "osavampator",
+   "trial": "three Phase 3 studies",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "in the second half of 2027",
+   "guided_form": "company press release (PR Newswire)",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Topline data from three Phase 3 studies expected in the second half of 2027.",
+   "source_url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Topline data",
+   "date_quote": "Topline data from three Phase 3 studies expected in the second half of 2027.",
+   "red_team": "2026-12-16: source re-opened by an independent red-team pass; quote, program, timing and date checked. Red team 2026-12-16 (ET): release re-opened by this session; dateline, program, indication and timing sentence copied from the page.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-16 from the company's own statement (company press release (PR Newswire) 2026-12-15)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_nbix_2027-12-31-direclidin",
+  "t": "NBIX",
+  "company": "Neurocrine Biosciences, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "direclidine Phase 3 first study Topline data",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+  "ua": "2026-12-16T07:05:28Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "schizophrenia",
+   "market_cap_usd": null,
+   "program": "direclidine",
+   "trial": "first Phase 3 study",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "in the second half of 2027",
+   "guided_form": "company press release (PR Newswire)",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Topline data from the first Phase 3 study expected in the second half of 2027.",
+   "source_url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Topline data",
+   "date_quote": "Topline data from the first Phase 3 study expected in the second half of 2027.",
+   "red_team": "2026-12-16: source re-opened by an independent red-team pass; quote, program, timing and date checked. Red team 2026-12-16 (ET): release re-opened by this session; dateline, program, indication and timing sentence copied from the page.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-16 from the company's own statement (company press release (PR Newswire) 2026-12-15)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_nbix_2027-12-31-nbi890",
+  "t": "NBIX",
+  "company": "Neurocrine Biosciences, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "NBI-'890 Phase 2 Topline data",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+  "ua": "2026-12-16T07:05:28Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "tardive dyskinesia",
+   "market_cap_usd": null,
+   "program": "NBI-'890",
+   "trial": "Phase 2",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "mid-2027",
+   "guided_form": "company press release (PR Newswire)",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Topline Phase 2 data expected in mid-2027.",
+   "source_url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Topline data",
+   "date_quote": "Topline Phase 2 data expected in mid-2027.",
+   "red_team": "2026-12-16: source re-opened by an independent red-team pass; quote, program, timing and date checked. Red team 2026-12-16 (ET): release re-opened by this session; dateline, program, indication and timing sentence copied from the page.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-16 from the company's own statement (company press release (PR Newswire) 2026-12-15)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_nbix_2027-12-31-nbip1435",
+  "t": "NBIX",
+  "company": "Neurocrine Biosciences, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "NBIP-'1435, proof-of-concept study Topline proof-of-concept data",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+  "ua": "2026-12-16T07:05:28Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "classic congenital adrenal hyperplasia",
+   "market_cap_usd": null,
+   "program": "NBIP-'1435",
+   "trial": "proof-of-concept study",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "in the second half of 2027",
+   "guided_form": "company press release (PR Newswire)",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Topline proof-of-concept data expected in the second half of 2027",
+   "source_url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Topline proof-of-concept data",
+   "date_quote": "Topline proof-of-concept data expected in the second half of 2027",
+   "red_team": "2026-12-16: source re-opened by an independent red-team pass; quote, program, timing and date checked. Red team 2026-12-16 (ET): release re-opened by this session; dateline, program, indication and timing sentence copied from the page.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-16 from the company's own statement (company press release (PR Newswire) 2026-12-15)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_nbix_2027-12-31-nbib223",
+  "t": "NBIX",
+  "company": "Neurocrine Biosciences, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "NBIB-'223, first-in-human study Initial human data",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+  "ua": "2026-12-16T07:05:28Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Friedreich's ataxia",
+   "market_cap_usd": null,
+   "program": "NBIB-'223",
+   "trial": "first-in-human study",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in 2027",
+   "guided_form": "company press release (PR Newswire)",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "NBIB-'223 recently entered first-in-human development with initial human data anticipated in 2027.",
+   "source_url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Initial human data",
+   "date_quote": "NBIB-'223 recently entered first-in-human development with initial human data anticipated in 2027.",
+   "red_team": "2026-12-16: source re-opened by an independent red-team pass; quote, program, timing and date checked. Red team 2026-12-16 (ET): release re-opened by this session; dateline, program, indication and timing sentence copied from the page.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-16 from the company's own statement (company press release (PR Newswire) 2026-12-15)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_edsa_2027-12-31",
+  "t": "EDSA",
+  "company": "Edesa Biotech, Inc.",
+  "d": "2027-12-31",
+  "dp": "quarter",
+  "name": "EB06 (anti-CXCL10 monoclonal antibody) Phase 2 Topline data",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/15/3422170/0/en/edesa-biotech-reports-fiscal-year-2026-results.html",
+  "ua": "2026-12-16T07:05:28Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "moderate-to-severe nonsegmental vitiligo",
+   "market_cap_usd": null,
+   "program": "EB06 (anti-CXCL10 monoclonal antibody)",
+   "trial": "Phase 2",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q4",
+   "guided_label": "in the fourth quarter of 2027",
+   "guided_form": "company press release (GlobeNewswire)",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Enrollment is currently underway in Canada and the company anticipates topline data in the fourth quarter of 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/15/3422170/0/en/edesa-biotech-reports-fiscal-year-2026-results.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Topline data",
+   "date_quote": "Enrollment is currently underway in Canada and the company anticipates topline data in the fourth quarter of 2027.",
+   "red_team": "2026-12-16: source re-opened by an independent red-team pass; quote, program, timing and date checked. Red team 2026-12-16 (ET): release re-opened by this session; dateline, program, indication and timing sentence copied from the page.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-16 from the company's own statement (company press release (GlobeNewswire) 2026-12-15)"
+    }
+   ]
+  },
+  "dm": "2027-12"
+ },
+ {
+  "id": "readout_vstm_2027-01-22",
+  "t": "VSTM",
+  "company": "Verastem, Inc.",
+  "d": "2027-01-22",
+  "dp": "day",
+  "name": "VS-7375 Phase 1/2 TARGET-D 101 Updated data, 2027 ASCO GI late-breaking rapid oral…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
+  "ua": "2026-12-16T07:05:28Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "previously treated KRAS G12D-mutated metastatic pancreatic ductal adenocarcinoma",
+   "market_cap_usd": null,
+   "program": "VS-7375",
+   "trial": "TARGET-D 101 (Phase 1/2)",
+   "guided_precision": "day",
+   "guided_window": "2027-01-22",
+   "guided_label": "January 22, 2027, 4:45–5:30 p.m. PT",
+   "guided_form": "company press release (Business Wire, read on company IR site)",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "January 22, 2027, 4:45–5:30 p.m. PT",
+   "source_url": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
+   "source": "company guidance (company release)",
+   "readout_described": "Updated data, 2027 ASCO GI late-breaking rapid oral (LBA537)",
+   "date_quote": "January 22, 2027, 4:45–5:30 p.m. PT",
+   "red_team": "2026-12-16: source re-opened by an independent red-team pass; quote, program, timing and date checked. Red team 2026-12-16 (ET): release re-opened by this session; dateline, program, indication and timing sentence copied from the page.",
+   "date_history": [
+    {
+     "date": "2027-01-22",
+     "note": "created 2026-12-16 from the company's own statement (company press release (Business Wire, read on company IR site) 2026-12-15)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_vstm_2027-01-22-avutometin",
+  "t": "VSTM",
+  "company": "Verastem, Inc.",
+  "d": "2027-01-22",
+  "dp": "day",
+  "name": "avutometinib + defactinib + gemcitabine/nab-paclitaxel, RAMP 205 Data, 2027 ASCO GI…",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
+  "ua": "2026-12-16T07:05:28Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "first-line metastatic pancreatic ductal adenocarcinoma",
+   "market_cap_usd": null,
+   "program": "avutometinib + defactinib + gemcitabine/nab-paclitaxel",
+   "trial": "RAMP 205",
+   "guided_precision": "day",
+   "guided_window": "2027-01-22",
+   "guided_label": "January 22, 2027, 12:00–1:30 p.m. and 5:30–6:30 p.m. PT",
+   "guided_form": "company press release (Business Wire, read on company IR site)",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "January 22, 2027, 12:00–1:30 p.m. and 5:30–6:30 p.m. PT",
+   "source_url": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
+   "source": "company guidance (company release)",
+   "readout_described": "Data, 2027 ASCO GI poster (Abstract 818)",
+   "date_quote": "January 22, 2027, 12:00–1:30 p.m. and 5:30–6:30 p.m. PT",
+   "red_team": "2026-12-16: source re-opened by an independent red-team pass; quote, program, timing and date checked. Red team 2026-12-16 (ET): release re-opened by this session; dateline, program, indication and timing sentence copied from the page.",
+   "date_history": [
+    {
+     "date": "2027-01-22",
+     "note": "created 2026-12-16 from the company's own statement (company press release (Business Wire, read on company IR site) 2026-12-15)"
+    }
+   ]
+  }
  }
 ];
