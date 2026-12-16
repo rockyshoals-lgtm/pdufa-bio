@@ -2564,6 +2564,83 @@
    "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420612/0/en/x.html",
    "guided_window": "2026-12-12",
    "note": "readout mine 2026-12-14, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_kod_2026-12-31",
+   "t": "KOD",
+   "drug": "KSI-101",
+   "reported_date": "2026-12-15",
+   "outcome": "reported",
+   "summary": "Kodiak Sciences Inc. reported this readout on 2026-12-15: “Keyzelody™ (KSI-101) Meets Primary and Key Secondary Endpoints in Phase 3 PEAK Study in Patients with Macular Edema Secondary to Inflammation (MESI), Demonstrating a Potential New Intravitreal Biologic Therapy with a Fast and Powerful Efficacy Profile” (company press release (PR Newswire)).",
+   "source_url": "https://www.prnewswire.com/news-releases/keyzelody-ksi-101-meets-primary-and-key-secondary-endpoints-in-phase-3-peak-study-in-patients-with-macular-edema-secondary-to-inflammation-mesi-demonstrating-a-potential-new-intravitreal-biologic-therapy-with-a-fast-and-powe-302967743.html",
+   "guided_window": "2026-12",
+   "note": "readout mine 2026-12-16, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_absi_2026-12-31",
+   "t": "ABSI",
+   "drug": "ABS-201",
+   "reported_date": "2026-12-15",
+   "outcome": "reported",
+   "summary": "Absci Corporation reported this readout on 2026-12-15: “Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE™ Trial of ABS-201 in Pattern Hair Loss” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/15/3421412/0/en/absci-announces-positive-interim-proof-of-concept-phase-1-2a-data-from-the-headline-trial-of-abs-201-in-pattern-hair-loss.html",
+   "guided_window": "2026-12",
+   "note": "readout mine 2026-12-16, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_pyxs_2026-12-31",
+   "t": "PYXS",
+   "drug": "micvotabart pelidotin (MICVO) + KEYTRUDA (pembrolizumab)",
+   "reported_date": "2026-12-15",
+   "outcome": "reported",
+   "summary": "Pyxis Oncology, Inc. reported this readout on 2026-12-15: “Pyxis Oncology Announces Preliminary Data for MICVO in Combination with KEYTRUDA (pembrolizumab) in 1L R/M HNSCC” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/15/3421458/0/en/pyxis-oncology-announces-preliminary-data-for-micvo-in-combination-with-keytruda-pembrolizumab-in-1l-r-m-hnscc.html",
+   "guided_window": "2026-12",
+   "note": "readout mine 2026-12-16, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_srpt_2026-12-31",
+   "t": "SRPT",
+   "drug": "SRP-1003 (siRNA)",
+   "reported_date": "2026-12-14",
+   "outcome": "reported",
+   "summary": "Sarepta Therapeutics, Inc. reported this readout on 2026-12-14: “Sarepta Announces New Clinical Data from Multiple Ascending Dose Studies of Investigational Treatments for FSHD1 and DM1” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261214437624/en/Sarepta-Announces-New-Clinical-Data-from-Multiple-Ascending-Dose-Studies-of-Investigational-Treatments-for-FSHD1-and-DM1",
+   "guided_window": "2026-Q4",
+   "note": "readout mine 2026-12-16, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_srpt_2026-12-31-srp1001",
+   "t": "SRPT",
+   "drug": "SRP-1001 (siRNA)",
+   "reported_date": "2026-12-14",
+   "outcome": "reported",
+   "summary": "Sarepta Therapeutics, Inc. reported this readout on 2026-12-14: “Sarepta Announces New Clinical Data from Multiple Ascending Dose Studies of Investigational Treatments for FSHD1 and DM1” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261214437624/en/Sarepta-Announces-New-Clinical-Data-from-Multiple-Ascending-Dose-Studies-of-Investigational-Treatments-for-FSHD1-and-DM1",
+   "guided_window": "2026-Q4",
+   "note": "readout mine 2026-12-16, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_bmy_2026-12-31",
+   "t": "BMY",
+   "drug": "milvexian",
+   "reported_date": "2026-12-14",
+   "outcome": "reported",
+   "summary": "Bristol-Myers Squibb Company reported this readout on 2026-12-14: “Update on Phase 3 LIBREXIA Stroke Trial” (company press release (Business Wire)).",
+   "source_url": "https://www.businesswire.com/news/home/20261213297901/en/Update-on-Phase-3-LIBREXIA-Stroke-Trial",
+   "guided_window": "2026",
+   "note": "readout mine 2026-12-16, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_annx_2026-10-15",
+   "t": "ANNX",
+   "drug": "Vonaprument",
+   "reported_date": "2026-12-15",
+   "outcome": "reported",
+   "summary": "Annexon, Inc. reported this readout on 2026-12-15: “Annexon Announces Vonaprument Phase 3 ARCHER II Trial in Geographic Atrophy Continues to Month 24 Primary Endpoint” (company press release (GlobeNewswire, read on company IR site)).",
+   "source_url": "https://ir.annexonbio.com/news-releases/news-release-details/annexon-announces-vonaprument-phase-3-archer-ii-trial-geographic",
+   "guided_window": "2026-Q4",
+   "note": "readout mine 2026-12-16, red-teamed against the company's release"
   }
  ]
 }
