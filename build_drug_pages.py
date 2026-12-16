@@ -1179,10 +1179,38 @@ def main():
                               f"{str(n0.get('type') or 'catalyst')} "
                               f"{pretty(n0['d'], n0.get('dp') or 'day')}.")
         desc = brand_desc or f"{name}: FDA catalyst dates and outcomes."
+        # 2026-12-16 (OMW item 7, Bing): 844 of 1,001 drug descriptions spent their spare room on
+        # the filler "Catalyst history we track." The indication of the very row the first sentence
+        # dates (the pending PDUFA, the decision on record, or the next catalyst) says what the drug
+        # is for, which is what a searcher checks before clicking. Only that row's indication, and
+        # only when every matching row agrees on it, so the clause never pairs a date with the
+        # wrong use.
+        ind_extra = ""
+        if brand_desc:
+            if up_pdufa is not None:
+                _src = [up_pdufa]
+            elif dec0 is not None:
+                _src = [r for r in rs if arch.get(_dkey(r)) == dec0[1]
+                        and FAD.get(_dkey(r), _dday(r)) == dec0[0]]
+            else:
+                _src = up[:1]
+            _ii = {re.sub(r"\s+", " ", str((r.get("_d") or {}).get("indication") or "")).strip().rstrip(".")
+                   for r in _src}
+            # No fallback to the drug's other rows: red team, /drug/encaleret -- its May 8, 2027 PDUFA row
+            # has no indication and the only one on record (chronic hypoparathyroidism) is a Phase 3
+            # readout's. Borrowing it would have paired the PDUFA date with the wrong use.
+            if len(_ii) == 1 and next(iter(_ii)):
+                ind_extra = f" Indication: {next(iter(_ii))}."
+        # lengths are measured as written to the page (escaped), the way test_meta_lengths reads them
+        if ind_extra and len(esc(desc + ind_extra)) <= 158:
+            desc += ind_extra
+        else:
+            ind_extra = ""
         for extra in ((f" For {', '.join(comps[:1]).rstrip('.')}." if comps else ""),
-                      (" Catalyst history we track." if brand_desc else " FDA decision history."),
+                      ("" if ind_extra else
+                       " Catalyst history we track." if brand_desc else " FDA decision history."),
                       " Facts only."):
-            if extra and len(desc) + len(extra) <= 158:
+            if extra and len(esc(desc + extra) if ind_extra else desc + extra) <= 158:
                 desc += extra
 
         page = SHELL.format(title=esc(html.unescape(title)), desc=esc(desc),
