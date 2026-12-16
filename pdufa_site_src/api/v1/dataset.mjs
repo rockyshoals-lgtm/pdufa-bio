@@ -8898,15 +8898,15 @@ export default [
   "id": "readout_annx_2026-10-15",
   "t": "ANNX",
   "company": "Annexon, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-15",
+  "dp": "day",
   "name": "Vonaprument (ARCHER II, geographic atrophy)",
   "type": "Readout",
   "ta": "Other",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/09/3398918/0/en/annexon-reports-third-quarter-2026-financial-results-business-updates-and-key-anticipated-milestones.html",
-  "ua": "2026-07-11T15:23:27Z",
+  "st": "Reported",
+  "url": "https://ir.annexonbio.com/news-releases/news-release-details/annexon-announces-vonaprument-phase-3-archer-ii-trial-geographic",
+  "ua": "2026-12-16T05:43:11Z",
   "_d": {
    "nct_id": {
     "nct": "NCT06510816",
@@ -8929,6 +8929,11 @@ export default [
      "date": "2026-12-31",
      "changed": "2026-11-18",
      "why": "Row named tanruprubart, but NCT06510816 is ARCHER II, Annexon's Phase 3 of vonaprument (formerly ANX007) in geographic atrophy. No results yet; Annexon guides the Month 15 primary endpoint assessment to Q4 2026."
+    },
+    {
+     "date": "2026-12-15",
+     "changed": "2026-12-16",
+     "why": "The company's release of 2026-12-15 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (quarter)."
     }
    ],
    "guided_precision": "quarter",
@@ -8937,9 +8942,11 @@ export default [
    "guided_form": "press release",
    "guided_filed": "2026-11-09",
    "guidance_text": "ARCHER II Phase 3 Month 15 single study primary endpoint assessment expected in the fourth quarter of 2026",
-   "red_team": "2026-11-18: stale-window check; source re-opened by an independent red-team pass. "
-  },
-  "dm": "2026-12"
+   "red_team": "2026-11-18: stale-window check; source re-opened by an independent red-team pass. ",
+   "review": "Annexon, Inc. reported this readout on 2026-12-15: “Annexon Announces Vonaprument Phase 3 ARCHER II Trial in Geographic Atrophy Continues to Month 24 Primary Endpoint” (company press release (GlobeNewswire, read on company IR site)).",
+   "reported_source_url": "https://ir.annexonbio.com/news-releases/news-release-details/annexon-announces-vonaprument-phase-3-archer-ii-trial-geographic",
+   "program": "Vonaprument"
+  }
  },
  {
   "id": "readout_biib_2026-10-15",
@@ -22745,15 +22752,15 @@ export default [
   "id": "readout_prax_2026-12-31",
   "t": "PRAX",
   "company": "Praxis Precision Medicines Inc.",
-  "d": "2026-12-31",
+  "d": "2027-03-31",
   "dp": "quarter",
-  "name": "Relutrigine EMERALD Topline results",
+  "name": "Relutrigine, EMERALD Topline results",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/09/3398230/0/en/praxis-precision-medicines-provides-corporate-update-and-reports-third-quarter-2026-financial-results.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "url": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
+  "ua": "2026-12-16T05:43:11Z",
   "_d": {
    "nct_id": null,
    "indication": "Broad developmental and epileptic encephalopathies (DEEs)",
@@ -22761,24 +22768,30 @@ export default [
    "program": "Relutrigine",
    "trial": "EMERALD",
    "guided_precision": "quarter",
-   "guided_window": "2026-Q4",
-   "guided_label": "fourth quarter of 2026",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-09",
-   "guidance_text": "Topline results from the EMERALD study of relutrigine in broad developmental and epileptic encephalopathies (DEEs) expected in the fourth quarter of 2026",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398230/0/en/praxis-precision-medicines-provides-corporate-update-and-reports-third-quarter-2026-financial-results.html",
+   "guided_window": "2027-Q1",
+   "guided_label": "Q1 2027",
+   "guided_form": "company press release (GlobeNewswire)",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "The EMERALD study with relutrigine in broad DEEs, including SCN2A and 8A DEEs, is now expected to be unblinded for readout in Q1 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
    "source": "company guidance (company release)",
    "readout_described": "Topline results",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Verbatim on Praxis 2026-11-09 release. Newer Investor Day release (2026-11-12) calls EMERALD ongoing, no topline reported, no timing change.",
+   "red_team": "2026-12-16: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent red team re-opened the release on 2026-12-15/16 and checked headline, dateline, quote and date; quotes copied from the page.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-09)"
+    },
+    {
+     "date": "2027-03-31",
+     "changed": "2026-12-16",
+     "why": "Re-sourced to the company's newest statement (company press release (GlobeNewswire) 2026-12-15): “Q1 2027”. Was 2026-12-31 (quarter)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Broad developmental and epileptic encephalopathies (DEEs)"
+   "ta_basis": "Company release: indication stated as Broad developmental and epileptic encephalopathies (DEEs)",
+   "date_quote": "The EMERALD study with relutrigine in broad DEEs, including SCN2A and 8A DEEs, is now expected to be unblinded for readout in Q1 2027."
   },
-  "dm": "2026-12"
+  "dm": "2027-03"
  },
  {
   "id": "readout_prax_2027-12-31",
@@ -26718,38 +26731,44 @@ export default [
   "id": "readout_bcrx_2026-12-31",
   "t": "BCRX",
   "company": "BioCryst Pharmaceuticals, Inc.",
-  "d": "2026-12-31",
-  "dp": "year",
+  "d": "2026-12-16",
+  "dp": "day",
   "name": "BCX17725 Phase 1 (Part 4, patients) Initial patient data",
   "type": "Readout",
   "ta": "Rare disease",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/04/3395167/29446/en/biocryst-reports-third-quarter-2026-financial-results.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3421189/29446/en/biocryst-to-host-conference-call-to-report-early-clinical-data-from-the-ongoing-study-of-bcx17725-in-netherton-syndrome-on-december-16.html",
+  "ua": "2026-12-16T05:43:11Z",
   "_d": {
    "nct_id": null,
    "indication": "Netherton syndrome",
    "market_cap_usd": null,
    "program": "BCX17725",
    "trial": "Phase 1 (Part 4, patients)",
-   "guided_precision": "year",
-   "guided_window": "2026",
-   "guided_label": "by the end of 2026",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-04",
-   "guidance_text": "expects to report initial data in patients with NS by the end of 2026.",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395167/29446/en/biocryst-reports-third-quarter-2026-financial-results.html",
+   "guided_precision": "day",
+   "guided_window": "2026-12-16",
+   "guided_label": "Wednesday, December 16, 2026, at 8:30 a.m. ET",
+   "guided_form": "company press release (GlobeNewswire)",
+   "guided_filed": "2026-12-14",
+   "guidance_text": "Conference call to be held Wednesday, December 16, 2026, at 8:30 a.m. ET",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3421189/29446/en/biocryst-to-host-conference-call-to-report-early-clinical-data-from-the-ongoing-study-of-bcx17725-in-netherton-syndrome-on-december-16.html",
    "source": "company guidance (company release)",
    "readout_described": "Initial patient data",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same 2026-11-04 BioCryst release: BCX17725 'expects to report initial data in patients with NS by the end of 2026.' Later BCRX release (11-13, ORLADEYO RWE) does not report it.",
+   "red_team": "2026-12-16: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent red team re-opened the release on 2026-12-15/16 and checked headline, dateline, quote and date; quotes copied from the page.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2026-12-16",
+     "changed": "2026-12-16",
+     "why": "Re-sourced to the company's newest statement (company press release (GlobeNewswire) 2026-12-14): “Wednesday, December 16, 2026, at 8:30 a.m. ET”. Was 2026-12-31 (year)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Netherton syndrome"
+   "ta_basis": "Company release: indication stated as Netherton syndrome",
+   "date_quote": "Conference call to be held Wednesday, December 16, 2026, at 8:30 a.m. ET"
   }
  },
  {
@@ -28458,15 +28477,15 @@ export default [
   "id": "readout_kod_2026-12-31",
   "t": "KOD",
   "company": "Kodiak Sciences Inc.",
-  "d": "2026-12-31",
-  "dp": "month",
+  "d": "2026-12-15",
+  "dp": "day",
   "name": "KSI-101 PEAK (Phase 3), Pivotal Analysis 1 Phase 3 topline (24-week primary endpoint)",
   "type": "Readout",
   "ta": "Ophthalmology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.prnewswire.com/news-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results-302938390.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/keyzelody-ksi-101-meets-primary-and-key-secondary-endpoints-in-phase-3-peak-study-in-patients-with-macular-edema-secondary-to-inflammation-mesi-demonstrating-a-potential-new-intravitreal-biologic-therapy-with-a-fast-and-powe-302967743.html",
+  "ua": "2026-12-16T05:43:11Z",
   "_d": {
    "nct_id": null,
    "indication": "Macular edema secondary to inflammation (MESI)",
@@ -28487,11 +28506,17 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-12)"
+    },
+    {
+     "date": "2026-12-15",
+     "changed": "2026-12-16",
+     "why": "The company's release of 2026-12-15 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Macular edema secondary to inflammation (MESI)"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as Macular edema secondary to inflammation (MESI)",
+   "review": "Kodiak Sciences Inc. reported this readout on 2026-12-15: “Keyzelody™ (KSI-101) Meets Primary and Key Secondary Endpoints in Phase 3 PEAK Study in Patients with Macular Edema Secondary to Inflammation (MESI), Demonstrating a Potential New Intravitreal Biologic Therapy with a Fast and Powerful Efficacy Profile” (company press release (PR Newswire)).",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/keyzelody-ksi-101-meets-primary-and-key-secondary-endpoints-in-phase-3-peak-study-in-patients-with-macular-edema-secondary-to-inflammation-mesi-demonstrating-a-potential-new-intravitreal-biologic-therapy-with-a-fast-and-powe-302967743.html"
+  }
  },
  {
   "id": "readout_kod_2027-06-30",
@@ -30267,15 +30292,15 @@ export default [
   "id": "readout_srpt_2026-12-31",
   "t": "SRPT",
   "company": "Sarepta Therapeutics, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-14",
+  "dp": "day",
   "name": "SRP-1003 (siRNA) Phase 1/2 multiple ascending dose (MAD) data",
   "type": "Readout",
   "ta": "Rare disease",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.businesswire.com/news/home/20261214437624/en/Sarepta-Announces-New-Clinical-Data-from-Multiple-Ascending-Dose-Studies-of-Investigational-Treatments-for-FSHD1-and-DM1",
+  "ua": "2026-12-16T05:43:11Z",
   "_d": {
    "nct_id": null,
    "indication": "Myotonic dystrophy type 1 (DM1)",
@@ -30296,25 +30321,31 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (8-K 2026-11-05)"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-16",
+     "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (quarter)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Myotonic dystrophy type 1 (DM1)"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as Myotonic dystrophy type 1 (DM1)",
+   "review": "Sarepta Therapeutics, Inc. reported this readout on 2026-12-14: “Sarepta Announces New Clinical Data from Multiple Ascending Dose Studies of Investigational Treatments for FSHD1 and DM1” (company press release (Business Wire)).",
+   "reported_source_url": "https://www.businesswire.com/news/home/20261214437624/en/Sarepta-Announces-New-Clinical-Data-from-Multiple-Ascending-Dose-Studies-of-Investigational-Treatments-for-FSHD1-and-DM1"
+  }
  },
  {
   "id": "readout_srpt_2026-12-31-srp1001",
   "t": "SRPT",
   "company": "Sarepta Therapeutics, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-14",
+  "dp": "day",
   "name": "SRP-1001 (siRNA) Phase 1/2 multiple ascending dose (MAD) data",
   "type": "Readout",
   "ta": "Rare disease",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm",
-  "ua": "2026-11-25T20:40:23Z",
+  "st": "Reported",
+  "url": "https://www.businesswire.com/news/home/20261214437624/en/Sarepta-Announces-New-Clinical-Data-from-Multiple-Ascending-Dose-Studies-of-Investigational-Treatments-for-FSHD1-and-DM1",
+  "ua": "2026-12-16T05:43:11Z",
   "_d": {
    "nct_id": null,
    "indication": "Facioscapulohumeral muscular dystrophy type 1 (FSHD1)",
@@ -30335,11 +30366,17 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (8-K 2026-11-05)"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-16",
+     "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (quarter)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Facioscapulohumeral muscular dystrophy type 1 (FSHD1)"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as Facioscapulohumeral muscular dystrophy type 1 (FSHD1)",
+   "review": "Sarepta Therapeutics, Inc. reported this readout on 2026-12-14: “Sarepta Announces New Clinical Data from Multiple Ascending Dose Studies of Investigational Treatments for FSHD1 and DM1” (company press release (Business Wire)).",
+   "reported_source_url": "https://www.businesswire.com/news/home/20261214437624/en/Sarepta-Announces-New-Clinical-Data-from-Multiple-Ascending-Dose-Studies-of-Investigational-Treatments-for-FSHD1-and-DM1"
+  }
  },
  {
   "id": "readout_tara_2026-12-31",
@@ -33184,40 +33221,45 @@ export default [
   "id": "readout_ctmx_2027-01-31",
   "t": "CTMX",
   "company": "CytomX Therapeutics, Inc.",
-  "d": "2027-01-31",
-  "dp": "month",
-  "name": "Varseta-M (CX-2051) monotherapy Phase 1 monotherapy data update",
+  "d": "2027-01-23",
+  "dp": "day",
+  "name": "Varseta-M (CX-2051) Phase 1 Interim data, 2027 ASCO GI rapid oral abstract session",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/05/3397134/37704/en/cytomx-therapeutics-announces-q3-2026-financial-results-and-provides-business-update.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "url": "https://www.globenewswire.com/news-release/2026/12/15/3421937/37704/en/cytomx-therapeutics-to-present-interim-phase-1-data-for-varsetatug-masetecan-varseta-m-in-metastatic-colorectal-cancer-at-the-2027-asco-gastrointestinal-cancers-symposium.html",
+  "ua": "2026-12-16T05:43:11Z",
   "_d": {
    "nct_id": null,
    "indication": "metastatic colorectal cancer",
    "market_cap_usd": null,
-   "program": "Varseta-M (CX-2051) monotherapy",
+   "program": "Varseta-M (CX-2051)",
    "trial": "Phase 1",
-   "guided_precision": "month",
-   "guided_window": "2027-01",
-   "guided_label": "January 2027",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-05",
-   "guidance_text": "Phase 1 monotherapy data update in metastatic colorectal cancer (mCRC) expected in January 2027",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/05/3397134/37704/en/cytomx-therapeutics-announces-q3-2026-financial-results-and-provides-business-update.html",
+   "guided_precision": "day",
+   "guided_window": "2027-01-23",
+   "guided_label": "Saturday, January 23, 2027, 9:30 – 10:15 a.m. PT",
+   "guided_form": "company press release (GlobeNewswire)",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "CytomX Therapeutics to Present Interim Phase 1 Data for Varsetatug Masetecan (Varseta-M) in Metastatic Colorectal Cancer at the 2027 ASCO Gastrointestinal Cancers Symposium",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/15/3421937/37704/en/cytomx-therapeutics-to-present-interim-phase-1-data-for-varsetatug-masetecan-varseta-m-in-metastatic-colorectal-cancer-at-the-2027-asco-gastrointestinal-cancers-symposium.html",
    "source": "company guidance (company release)",
-   "readout_described": "Phase 1 monotherapy data update",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the CytomX 11/5/2026 release: highlight verbatim (Varseta-M Phase 1 monotherapy mCRC update January 2027). CTMX on Nasdaq; newer 11/17 release is a Regeneron milestone.",
+   "readout_described": "Interim data, 2027 ASCO GI rapid oral abstract session",
+   "red_team": "2026-12-16: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent red team re-opened the release on 2026-12-15/16 and checked headline, dateline, quote and date; quotes copied from the page.",
    "date_history": [
     {
      "date": "2027-01-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-05)"
+    },
+    {
+     "date": "2027-01-23",
+     "changed": "2026-12-16",
+     "why": "Re-sourced to the company's newest statement (company press release (GlobeNewswire) 2026-12-15): “Saturday, January 23, 2027, 9:30 – 10:15 a.m. PT”. Was 2027-01-31 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as metastatic colorectal cancer"
-  },
-  "dm": "2027-01"
+   "ta_basis": "Company release: indication stated as metastatic colorectal cancer",
+   "date_quote": "Saturday, January 23, 2027, 9:30 – 10:15 a.m. PT"
+  }
  },
  {
   "id": "readout_ctmx_2027-06-30",
@@ -34212,15 +34254,15 @@ export default [
   "id": "readout_absi_2026-12-31",
   "t": "ABSI",
   "company": "Absci Corporation",
-  "d": "2026-12-31",
-  "dp": "month",
-  "name": "ABS-201 HEADLINE Phase 1/2a 13-week interim proof-of-concept data",
+  "d": "2026-12-15",
+  "dp": "day",
+  "name": "ABS-201 HEADLINE Phase 1/2a interim (26-week) proof-of-concept data",
   "type": "Readout",
   "ta": "Dermatology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/12/3401436/0/en/absci-reports-business-updates-and-third-quarter-2026-financial-and-operating-results.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/15/3421412/0/en/absci-announces-positive-interim-proof-of-concept-phase-1-2a-data-from-the-headline-trial-of-abs-201-in-pattern-hair-loss.html",
+  "ua": "2026-12-16T05:43:11Z",
   "_d": {
    "nct_id": null,
    "indication": "pattern hair loss",
@@ -34235,17 +34277,23 @@ export default [
    "guidance_text": "Absci anticipates reporting 13-week interim proof-of-concept data from this study in December 2026",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3401436/0/en/absci-reports-business-updates-and-third-quarter-2026-financial-and-operating-results.html",
    "source": "company guidance (company release)",
-   "readout_described": "13-week interim proof-of-concept data",
+   "readout_described": "interim proof-of-concept data (26-week; guidance had named 13-week)",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Absci 11/12/2026 release: 'Absci anticipates reporting 13-week interim proof-of-concept data from this study in December 2026'. ABSI on Nasdaq; no data release through 11/26.",
    "date_history": [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-12)"
+    },
+    {
+     "date": "2026-12-15",
+     "changed": "2026-12-16",
+     "why": "The company's release of 2026-12-15 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as pattern hair loss"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Company release: indication stated as pattern hair loss",
+   "review": "Absci Corporation reported this readout on 2026-12-15: “Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE™ Trial of ABS-201 in Pattern Hair Loss” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/15/3421412/0/en/absci-announces-positive-interim-proof-of-concept-phase-1-2a-data-from-the-headline-trial-of-abs-201-in-pattern-hair-loss.html"
+  }
  },
  {
   "id": "readout_absi_2027-12-31",
@@ -38865,15 +38913,15 @@ export default [
   "id": "readout_pyxs_2026-12-31",
   "t": "PYXS",
   "company": "Pyxis Oncology, Inc.",
-  "d": "2026-12-31",
-  "dp": "month",
+  "d": "2026-12-15",
+  "dp": "day",
   "name": "micvotabart pelidotin (MICVO) + KEYTRUDA (pembrolizumab) Phase 1/2 combination…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/0001782223/000119312526448604/pyxs-ex99_1.htm",
-  "ua": "2026-11-26T23:43:23Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/15/3421458/0/en/pyxis-oncology-announces-preliminary-data-for-micvo-in-combination-with-keytruda-pembrolizumab-in-1l-r-m-hnscc.html",
+  "ua": "2026-12-16T05:43:11Z",
   "_d": {
    "nct_id": null,
    "indication": "1L R/M HNSCC",
@@ -38894,11 +38942,17 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (8-K 2026-11-05)"
+    },
+    {
+     "date": "2026-12-15",
+     "changed": "2026-12-16",
+     "why": "The company's release of 2026-12-15 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (month)."
     }
    ],
-   "ta_basis": "Sponsor SEC filing: indication stated as 1L R/M HNSCC"
-  },
-  "dm": "2026-12"
+   "ta_basis": "Sponsor SEC filing: indication stated as 1L R/M HNSCC",
+   "review": "Pyxis Oncology, Inc. reported this readout on 2026-12-15: “Pyxis Oncology Announces Preliminary Data for MICVO in Combination with KEYTRUDA (pembrolizumab) in 1L R/M HNSCC” (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/15/3421458/0/en/pyxis-oncology-announces-preliminary-data-for-micvo-in-combination-with-keytruda-pembrolizumab-in-1l-r-m-hnscc.html"
+  }
  },
  {
   "id": "readout_pyxs_2027-06-30",
@@ -43757,15 +43811,15 @@ export default [
   "id": "readout_bmy_2026-12-31",
   "t": "BMY",
   "company": "Bristol-Myers Squibb Company",
-  "d": "2026-12-31",
-  "dp": "year",
+  "d": "2026-12-14",
+  "dp": "day",
   "name": "milvexian Phase 3 LIBREXIA-STROKE data",
   "type": "Readout",
   "ta": "Cardiovascular",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-  "ua": "2026-11-27T03:01:06Z",
+  "st": "Reported",
+  "url": "https://www.businesswire.com/news/home/20261213297901/en/Update-on-Phase-3-LIBREXIA-Stroke-Trial",
+  "ua": "2026-12-16T05:43:11Z",
   "_d": {
    "nct_id": null,
    "indication": "Secondary stroke prevention",
@@ -43786,9 +43840,16 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-16",
+     "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (year)."
     }
    ],
-   "ta_basis": "indication named in company source: Secondary stroke prevention"
+   "ta_basis": "indication named in company source: Secondary stroke prevention",
+   "review": "Bristol-Myers Squibb Company reported this readout on 2026-12-14: “Update on Phase 3 LIBREXIA Stroke Trial” (company press release (Business Wire)).",
+   "reported_source_url": "https://www.businesswire.com/news/home/20261213297901/en/Update-on-Phase-3-LIBREXIA-Stroke-Trial"
   }
  },
  {
@@ -53989,5 +54050,44 @@ export default [
     "source": "pdufa.bio run-up study (split-adjusted daily closes)"
    }
   }
+ },
+ {
+  "id": "readout_annx_2027-09-30",
+  "t": "ANNX",
+  "company": "Annexon, Inc.",
+  "d": "2027-09-30",
+  "dp": "quarter",
+  "name": "Vonaprument Phase 3 ARCHER II Month 24 topline efficacy and safety data",
+  "type": "Readout",
+  "ta": "",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.annexonbio.com/news-releases/news-release-details/annexon-announces-vonaprument-phase-3-archer-ii-trial-geographic",
+  "ua": "2026-12-16T05:43:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Geographic atrophy",
+   "market_cap_usd": null,
+   "program": "Vonaprument",
+   "trial": "ARCHER II Phase 3",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q3",
+   "guided_label": "in the third quarter of 2027",
+   "guided_form": "company press release (GlobeNewswire, read on company IR site)",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Annexon expects to report topline efficacy and safety data for the Month 24 primary analyses of the overall study and two substudies in the third quarter of 2027.",
+   "source_url": "https://ir.annexonbio.com/news-releases/news-release-details/annexon-announces-vonaprument-phase-3-archer-ii-trial-geographic",
+   "source": "company guidance (company release)",
+   "readout_described": "Month 24 topline efficacy and safety data",
+   "date_quote": "Annexon expects to report topline efficacy and safety data for the Month 24 primary analyses of the overall study and two substudies in the third quarter of 2027.",
+   "red_team": "2026-12-16: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent red team re-opened the release on 2026-12-15/16 and checked headline, dateline, quote and date; quotes copied from the page.",
+   "date_history": [
+    {
+     "date": "2027-09-30",
+     "note": "created 2026-12-16 from the company's own statement (company press release (GlobeNewswire, read on company IR site) 2026-12-15)"
+    }
+   ]
+  },
+  "dm": "2027-09"
  }
 ];
