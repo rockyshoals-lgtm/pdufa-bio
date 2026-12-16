@@ -87,7 +87,7 @@ def main():
         qa = []
         when = span(nxt)
         if when:
-            a1 = (f"{name} {year} runs {when}"
+            a1 = (f"{BC.name_year(nxt)} runs {when}"
                   + (f" in {nxt['city']}" if nxt.get("city") else "")
                   + ". The date comes from the organiser's own announcement; check the "
                     "organiser's site for the final programme.")
