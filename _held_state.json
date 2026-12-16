@@ -1,8 +1,16 @@
 {
- "held_since": null,
- "consecutive_held_runs": 0,
+ "held_since": "2026-12-16T21:05:37Z",
+ "consecutive_held_runs": 1,
  "emailed_at": null,
- "leads": [],
+ "leads": [
+  {
+   "source": "fda_press",
+   "row_id": "pdufa_phar_2027-01-30",
+   "key": "PHAR|press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+   "text": "Tue, 15 Dec 2026 'First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older' http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+   "first_seen": "2026-12-16T21:05:37Z"
+  }
+ ],
  "issued_keys": [
   "drug_pages|abs-201-headline|fda-oncology-notifications",
   "drug_pages|abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
