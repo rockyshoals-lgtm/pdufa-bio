@@ -150,6 +150,28 @@ def _unlisted_decision_pages(rows):
     return out
 
 
+_LEDE_ROW = re.compile(r"^(?P<tk>[A-Z0-9.]+(?:\s*/\s*[A-Z0-9.]+)*) \u00b7 (?P<iso>\d{4}-\d{2}-\d{2}) (?P<drug>.+)$")
+
+
+def _next_who(rows, day):
+    """' (CAMRF's CAM2029)' for the lede's next date, read from that day's first pending row; ' and N more' when
+    several rows share the day. 2026-12-16 (OMW item 7): Bing AI Performance, 3 M to Dec 14, cites /calendar 15.8K
+    times and pdufa.bio holds 26.5% of citations for "pdufa date"; an answer that names the drug is the one quoted.
+    Empty when the row does not parse or the name is long, so the date alone stays (tests/test_lede_matches_table.py)."""
+    same = [r for r in rows if r.get("iso") == day]
+    m = _LEDE_ROW.match(same[0]["text"]) if same else None
+    if not m or m.group("iso") != day:
+        return ""
+    drug = re.sub(r"\s*\([^)]*\)", "", re.split(r":|\s-\s", m.group("drug"))[0]).strip()
+    tk = re.sub(r"\s*/\s*", "/", m.group("tk"))
+    # a status word in front ("Awaiting", "withdrawn ...") means the row is not a plain pending date: say nothing
+    if (not drug or len(drug) > 40 or drug[0].islower()
+            or re.match(r"(?i)(awaiting|withdrawn|moved|delayed|extended|stopped|pending|approved|crl)\b", drug)):
+        return ""
+    more = f" and {len(same) - 1} more" if len(same) > 1 else ""
+    return f" ({tk}'s {drug}{more})"
+
+
 def sentence(path, rows):
     n = len(rows)
     dates = [r["date"] for r in rows if r["date"]]
@@ -181,7 +203,7 @@ def sentence(path, rows):
             s = f"{upcoming} FDA PDUFA goal date{'s are' if upcoming != 1 else ' is'} still ahead in {cal_year}"
             if nxt:
                 y_, m_, d_ = (int(x) for x in nxt.split("-"))
-                s += f", the next on {MONTHS[m_ - 1]} {d_}, {y_}"
+                s += f", the next on {MONTHS[m_ - 1]} {d_}, {y_}{_next_who(rest, nxt)}"
             if later:
                 s += f", and {later} more {'are' if later != 1 else 'is'} already set for {later_year} and later"
             s += "; each links the filing it came from, and the calendar is updated daily. "
