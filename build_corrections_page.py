@@ -12,6 +12,7 @@ import html
 import io
 import json
 import os
+import re
 import sys
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -29,6 +30,39 @@ def esc(s):
 def pretty(iso):
     d = dt.date.fromisoformat(iso)
     return f"{MON[d.month]} {d.day}, {d.year}"
+
+
+def _redirects():
+    """Exact-source permanent redirects from vercel.json, so links skip the hop."""
+    try:
+        v = json.load(io.open(os.path.join(SITE, "vercel.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return {r["source"]: r["destination"] for r in v.get("redirects", [])
+            if ":" not in r.get("source", "") and "(" not in r.get("source", "")
+            and r.get("destination", "").startswith("/")}
+
+
+def _resolve(pg, red):
+    """Final on-site URL for a page path, following up to 5 redirects."""
+    seen = set()
+    while pg in red and pg not in seen and len(seen) < 5:
+        seen.add(pg)
+        pg = red[pg]
+    return pg
+
+
+def _name(pg):
+    """The target page's own H1 (tags stripped), for descriptive link text; None when the page is not in the build."""
+    base = os.path.join(SITE, pg.strip("/"))
+    for f in (os.path.join(base, "index.html"), base + ".html"):
+        if pg.strip("/") and os.path.isfile(f):
+            m = re.search(r"<h1[^>]*>(.*?)</h1>", io.open(f, encoding="utf-8", errors="replace").read(), re.S)
+            if m:
+                t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(1)))).strip()
+                if 3 <= len(t) <= 140:
+                    return t
+    return None
 
 
 def main():
@@ -53,7 +87,8 @@ def main():
            ".sub{color:#a7bcd9;font-size:15px;margin:6px 0 14px;max-width:80ch}.c{border:1px solid #1a3358;border-radius:10px;"
            "padding:12px 14px;margin:10px 0;background:#0c1d38}.c .d{color:#e3ba5e;font-size:12.5px;font-weight:700;"
            "text-transform:uppercase;letter-spacing:.4px}.c p{margin:5px 0;font-size:14px;color:#cfe0f5}.c .k{color:#a7bcd9}"
-           ".c .s{font-size:12.5px;color:#94a9c9}")
+           ".c .s{font-size:12.5px;color:#94a9c9}.c .d a{text-transform:none}.c .o{color:#94a9c9;font-weight:400;"
+           "text-transform:none}")
     NAV = ('<div class="top"><a class="brand" href="/">pdufa<b>.bio</b></a>'
            '<div class="nav"><!--NAVC:BEGIN--><!--NAVC:END--></div></div>')
     body = [f'<div style="font-size:12px;color:#94a9c9;margin:16px 0 4px"><a href="/" style="color:#94a9c9">Home</a> '
@@ -64,9 +99,15 @@ def main():
             f'said, what it says now, and the record it was corrected from. {n} entries from {pretty(first)} to '
             f'{pretty(last)}, newest first, updated {stamp}. The <a href="/changelog">changelog</a> lists feature '
             f'changes; this page lists only corrections to facts.</div>']
+    red = _redirects()
     for e in ents:
         pg = e["page"]
-        body.append(f'<div class="c"><div class="d">{pretty(e["date"])} &middot; <a href="{esc(pg)}">{esc(pg)}</a></div>'
+        dest = _resolve(pg, red)
+        nm = _name(dest)
+        link = f'<a href="{esc(dest)}">{esc(nm or dest)}</a>'
+        if dest != pg:
+            link += f' <span class="o">(formerly {esc(pg)})</span>'
+        body.append(f'<div class="c"><div class="d">{pretty(e["date"])} &middot; {link}</div>'
                     f'<p><span class="k">Was:</span> {esc(e["was"])}</p>'
                     f'<p><span class="k">Now:</span> {esc(e["now"])}</p>'
                     f'<p class="s">Source: {esc(e["source"])}</p></div>')

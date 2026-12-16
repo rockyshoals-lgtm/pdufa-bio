@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """CI guard: /corrections renders every entry of _corrections.json (audit 2026-10-18, order 2).
 
-Fails when the page is missing, when any entry's date and "was" text are absent from it, when it is noindex, or
+Fails when the page is missing, when an entry links through a redirect or uses a bare path as link text, when any entry's date and "was" text are absent from it, when it is noindex, or
 when the stated count disagrees with the file. Plant: PLANT_CORR=1 adds an entry in memory and must FAIL.
 
     python tests/test_corrections_page.py
@@ -34,6 +34,16 @@ def main():
         key = re.sub(r"\s+", " ", e["was"])[:60]
         if key not in txt:
             fails.append(f"entry {e['date']} missing from the page: '{key}'")
+    try:
+        red = {r["source"] for r in json.load(io.open(os.path.join(SITE, "vercel.json"), encoding="utf-8"))["redirects"]}
+    except (OSError, ValueError, KeyError):
+        red = set()
+    for h in re.findall(r'<div class="d">[^<]*<a href="([^"]+)"', doc):
+        if h in red:
+            fails.append(f"entry link {h} goes through a redirect; link the final page")
+    for h, a in re.findall(r'<div class="d">[^<]*<a href="([^"]+)">([^<]*)</a>', doc):
+        if a == h and h != "/" and os.path.isfile(os.path.join(SITE, h.strip("/"), "index.html")):
+            fails.append(f"entry link {h} uses its bare path as link text")
     m = re.search(r"Corrections: (\d+) published facts", txt)
     if not m or int(m.group(1)) != len(ents):
         fails.append(f"stated count {m.group(1) if m else '?'} != {len(ents)} entries in _corrections.json")
