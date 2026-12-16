@@ -119,7 +119,7 @@ SPEC = {
     "ticker": "PRAX", "date": DAY, "outcome": a.outcome, "no_prices": True,
     "drug": DRUG, "indication": IND, "company": "Praxis Precision Medicines", "cap": "Large",
     "headline": f"{lead}.",
-    "h1": (f'Relutrigine <span class="g">{"FDA approval" if appr else "complete response letter"} for SCN2A and SCN8A DEEs'
+    "h1": (f'Relutrigine (PRAX-562) <span class="g">{"FDA approval" if appr else "complete response letter"} for SCN2A and SCN8A DEEs'
            f'</span>: announced {dt.date.fromisoformat(DAY).strftime("%b")} {dt.date.fromisoformat(DAY).day}, '
            f'{DAY[:4]}'),
     "pdufa_note": (f'{lead} (<a href="{a.src}" {A}>{html.escape(a.label)}</a>). Praxis had disclosed a PDUFA target '
