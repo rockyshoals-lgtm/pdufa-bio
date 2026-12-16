@@ -11850,9 +11850,9 @@ export default [
   "type": "PDUFA",
   "ta": "",
   "cap": "Large",
-  "st": "Upcoming",
-  "url": "/pdufa/PRAX-relutrigine",
-  "ua": "2026-12-16T05:01:11Z",
+  "st": "Decided",
+  "url": "/fda-decision/PRAX-2026-12-15",
+  "ua": "2026-12-16T05:37:41Z",
   "_d": {
    "nct_id": {
     "nct": "NCT05818553",
@@ -11907,8 +11907,19 @@ export default [
    "app_type_quote": "New Drug Application (“NDA”) for relutrigine for the treatment of SCN2A and SCN8A developmental and epileptic encephalopathies",
    "filed_indication": "SCN2A and SCN8A developmental and epileptic encephalopathies (DEEs)",
    "indication_quote": "for relutrigine for the treatment of SCN2A and SCN8A developmental and epileptic encephalopathies",
-   "verified_at": "2026-12-06"
-  }
+   "verified_at": "2026-12-06",
+   "inn": "relutrigine",
+   "decision_source": "Praxis release, December 15, 2026",
+   "decision_source_url": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
+   "decision_date_unsourced": true,
+   "decision_quote": "FDA has issued a complete response letter for the relutrigine New Drug Application for SCN2A and SCN8A DEEs indicating that EMBOLD could not serve as an adequate and well-controlled study, particularly in relation to its design and analysis, and that EMERALD might be able to serve as such evidence upon resubmission.",
+   "decision_note": "Praxis announced the complete response letter on December 15, 2026, before the December 27, 2026 goal date Praxis disclosed. The FDA's own record of the action day was not read when this row was updated, so no early or late margin is published yet.",
+   "announcement": "Praxis release, December 15, 2026",
+   "announcement_url": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
+   "seo_desc": "Praxis announced Dec 15, 2026 that the FDA issued a complete response letter for relutrigine in SCN2A and SCN8A DEEs. Source: Praxis's release."
+  },
+  "oc": "CRL",
+  "dcd": "2026-12-15"
  },
  {
   "id": "pdufa_vtrs_2026-12-27",
