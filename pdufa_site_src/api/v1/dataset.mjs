@@ -47170,7 +47170,7 @@ export default [
   "company": "Geron Corporation",
   "d": "2026-12-13",
   "dp": "day",
-  "name": "imetelstat (RYTELO) + azacitidine with or without venetoclax Phase 1/1b IMAGINE data,\u2026",
+  "name": "imetelstat (RYTELO) + azacitidine with or without venetoclax Phase 1/1b IMAGINE trial-in-progress poster (study design, no results)",
   "type": "Readout",
   "ta": "",
   "cap": "",
@@ -47191,7 +47191,7 @@ export default [
    "guidance_text": "Phase 1/1b trial of imetelstat and azacitidine with or without venetoclax in relapsed acute myeloid leukemia (IMAGINE trial)",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/04/3395386/35501/en/geron-corporation-to-present-data-highlighting-clinical-and-biological-activity-of-rytelo-imetelstat-at-ash-2026.html",
    "source": "company guidance (company release)",
-   "readout_described": "Phase 1/1b data, ASH 2026 poster, Abstract #3402",
+   "readout_described": "Trial-in-progress poster (study design, no results), ASH 2026 poster #3402",
    "date_quote": "Dec. 13, 2026; 6:00pm \u2013 8:00pm ET",
    "red_team": "2026-12-02: source re-opened by an independent red-team pass; quote, program, timing and date checked. Geron's own GlobeNewswire release (Nov. 4, 2026) prints #3402 as 'Dec. 13, 2026; 6:00pm - 8:00pm ET' (zone printed as ET; ASH posters run in local CT, so the label may be a mislabel, but the day is Dec 13 under either zone); title verbatim. The existing GERN row is IMproveMF on Dec 12.",
    "date_history": [
@@ -47201,10 +47201,17 @@ export default [
     }
    ],
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-15",
-    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found",
-    "note": "Geron's Dec 13, 2026 release lists poster #3402 (Sunday, Dec 13, 6:00-8:00 PM CT) as a trial-in-progress poster describing the IMAGINE study design, with no efficacy or safety results"
+    "state": "sponsor_release",
+    "kind": "presentation",
+    "date": "2026-12-13",
+    "headline": "Geron Corporation Announces Six Presentations at ASH 2026 that Highlight Telomerase Inhibition Across Hematologic Malignancies",
+    "url": "https://ir.geron.com/news-releases/news-release-details/geron-corporation-announces-six-presentations-ash-2026-highlight",
+    "page": "https://ir.geron.com/news-releases/news-release-details/geron-corporation-announces-six-presentations-ash-2026-highlight",
+    "quote": "This trial-in-progress poster described IMAGINE, a two-part, open-label, single-institution Phase 1/1b study",
+    "note": "Trial-in-progress poster #3402, ASH 2026, Sun Dec 13, 2026, 6:00-8:00 PM CT (7:00-9:00 PM ET), New Orleans; presenting author Douglas Tremblay, M.D. Geron's Dec 13 release describes the study's design (Part A imetelstat plus azacitidine; Part B imetelstat with azacitidine and venetoclax) and reports no efficacy or safety results. Geron's Nov 4 release listed the poster by title only.",
+    "checked": "2026-12-14",
+    "reviewed": "2026-12-14",
+    "basis": "Geron's own Dec 13, 2026 release, read by hand and by an independent red team"
    }
   }
  },

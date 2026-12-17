@@ -1652,6 +1652,13 @@
    "was": "An \"Upcoming readouts per month\" chart ran from June 2026 to December 2027, so months already past were shown as upcoming; the intro said every date was a ClinicalTrials.gov primary-completion estimate.",
    "now": "Chart removed. The intro says company-guided dates link where the timing was stated (an SEC filing, a company release or presentation, or a conference abstract), and ClinicalTrials.gov dates are estimated primary-completion windows linked to the trial record.",
    "source": "pdufa.bio review of the published /readouts page, December 15, 2026; the readout tables below the intro, which link each row's filing, release or ClinicalTrials.gov record"
+  },
+  {
+   "date": "2026-12-14",
+   "page": "/ticker/GERN",
+   "was": "Geron's IMAGINE poster at ASH 2026 (Dec 13) was listed as “Phase 1/1b IMAGINE data” and still showed as guided.",
+   "now": "Renamed a trial-in-progress poster and shown as a company-posted presentation of Dec 13, 2026: Geron's own release says the poster described the study's design, and it reports no results.",
+   "source": "Geron Corporation release, Dec 13, 2026, “Geron Corporation Announces Six Presentations at ASH 2026 that Highlight Telomerase Inhibition Across Hematologic Malignancies” (https://ir.geron.com/news-releases/news-release-details/geron-corporation-announces-six-presentations-ash-2026-highlight)"
   }
  ],
  "legacy": [
