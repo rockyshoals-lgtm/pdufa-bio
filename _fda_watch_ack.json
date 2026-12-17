@@ -110,6 +110,12 @@
    "ap_date": "press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
    "acked": "2026-12-15",
    "reason": "Not this row: FDA press release Dec 15, 2026 is the approval of Khondaya (ianalumab-bdux), Novartis, for adults with severe Sjögren's disease. It does not name Savara, MOLBREEVI, molgramostim or autoimmune pulmonary alveolar proteinosis; it matched only on the generic word 'autoimmune', which can no longer make a lead on its own. Savara's MOLBREEVI row is unchanged."
+  },
+  {
+   "ticker": "PHAR",
+   "ap_date": "press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+   "acked": "2026-12-16",
+   "reason": "Not this row: FDA press release Dec 15, 2026 is the approval of Galleri, GRAIL's multi-cancer detection blood test for adults aged 50 and older. It does not name Pharming, Joenja, leniolisib or APDS; it matched only on age words ('years', 'older'), which no longer count. Pharming's lower-dose Joenja sNDA (goal Jan 30, 2027) stays pending; the only 2026 Joenja letter on Drugs@FDA (S-006, Sep 11, 2026) is the earlier approval for children 4+ weighing 27 kg or more, already published as /fda-decision/PHAR-2026-09-11."
   }
  ]
 }

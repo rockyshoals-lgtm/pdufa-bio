@@ -108,7 +108,13 @@ PRESS_GENERIC = {"autoimmune", "inflammatory", "inflammation", "condition", "con
                  "including", "related", "antibacterial", "infectious"}
 PRESS_STOPW = {"with", "type", "syndrome", "disease", "patients", "adult", "adults", "pediatric",
                "advanced", "metastatic", "cancer", "treatment", "therapy", "chronic", "first",
-               "approved", "approval", "approves"} | ORGAN_WORDS
+               "approved", "approval", "approves",
+               # 2026-12-16: age, weight and dose words describe WHO gets a drug, not WHICH event a
+               # release is about. GRAIL's Galleri release ("adults aged 50 and older") tied to
+               # Pharming's Joenja row ("children aged 4 years and older ... lower-dose formulation")
+               # on "years" + "older" and froze it.
+               "years", "older", "younger", "children", "aged", "weighing", "weight", "lower",
+               "higher", "doses", "formulation", "infants", "adolescents"} | ORGAN_WORDS
 PRESS_COMPANY_STOP = {"pharmaceuticals", "pharmaceutical", "therapeutics", "holdings",
                       "biosciences", "sciences", "medicines", "limited", "company"}
 
