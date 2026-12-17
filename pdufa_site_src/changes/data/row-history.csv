@@ -3963,3 +3963,4 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-16 08:43 ET,3e5642e0d09fd36dc98171ff34129542bfa4524a,readout_krys_2026-12-31,KRYS,KB111 HALITE-1 Interim results,dp,year,day,Guided,Reported
 2026-12-16 08:43 ET,3e5642e0d09fd36dc98171ff34129542bfa4524a,readout_krys_2026-12-31,KRYS,KB111 HALITE-1 Interim results,st,Guided,Reported,Guided,Reported
 2026-12-16 08:43 ET,3e5642e0d09fd36dc98171ff34129542bfa4524a,readout_krys_2026-12-31,KRYS,KB111 HALITE-1 Interim results,url,https://www.globenewswire.com/news-release/2026/11/02/3392990/0/en/krystal-biotech-announces-third-quarter-2026-financial-and-operating-results.html,https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-positive-clinical-results,Guided,Reported
+2026-12-17 06:37 ET,e70dedf4dc723d68819e95d7a0f0577dc08e43ae,conf_esmo io_2026-12-14,ESMO IO,ESMO Immuno-Oncology and Advanced Therapies Congress,st,In progress,Ended,In progress,Ended
