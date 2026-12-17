@@ -2663,6 +2663,17 @@
    "source_url": "https://ir.biocryst.com/news-releases/news-release-details/biocryst-reports-positive-early-clinical-data-ongoing-study",
    "guided_window": "2026-12-16",
    "note": "readout mine 2026-12-16, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_rzlt_2026-12-16",
+   "t": "RZLT",
+   "drug": "ersodetug",
+   "reported_date": "2026-12-16",
+   "outcome": "reported",
+   "summary": "Rezolute, Inc. reported this readout on 2026-12-16: “Rezolute Announces Positive Results for the Fully Analyzed Primary Efficacy Endpoint from its Completed Phase 3 upLIFT Study of Ersodetug in Tumor Hyperinsulinism” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/16/3423123/0/en/rezolute-announces-positive-results-for-the-fully-analyzed-primary-efficacy-endpoint-from-its-completed-phase-3-uplift-study-of-ersodetug-in-tumor-hyperinsulinism.html",
+   "guided_window": "2026-12-16",
+   "note": "readout mine 2026-12-16, red-teamed against the company's release"
   }
  ]
 }

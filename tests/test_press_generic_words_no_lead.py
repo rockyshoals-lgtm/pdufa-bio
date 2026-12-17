@@ -25,3 +25,15 @@ assert W.press_match("Acme", "idiopathic pulmonary fibrosis (IPF)",
 assert W.press_match("Acme", "Duchenne muscular dystrophy",
                      "fda approves treatment for limb-girdle muscular dystrophy") is not None
 print("OK: generic disease-class words make no FDA press leads on their own")
+
+
+# 2026-12-16: age and dose words must not tie a release to a row (GRAIL Galleri vs Pharming Joenja).
+GALLERI = ("first fda approval for multi-cancer detection blood test for adults aged 50 and older "
+           "the fda approved galleri, a prescription blood test for adults 50 years and older")
+assert W.press_match("Pharming Group N.V.",
+                     "Activated PI3K-delta syndrome (APDS), children aged 4 years and older weighing 13 kg or more (lower-dose formulation)",
+                     GALLERI) is None, "age and dose words alone must not make a lead"
+assert W.press_match("Pharming Group N.V.", "Activated PI3K-delta syndrome (APDS)",
+                     "fda approves joenja lower doses for children with apds, pharming said") is not None, \
+    "the sponsor's name still makes a lead"
+print("OK -- age and dose words make no lead on their own")

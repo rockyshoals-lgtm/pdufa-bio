@@ -1,0 +1,33 @@
+{
+ "_comment": "2026-12-16 (ET) OMW: Rezolute upLIFT topline reported Dec 16.",
+ "rows": [
+  {
+   "rid": "bq-01",
+   "status": "reported",
+   "existing_row_id": "readout_rzlt_2026-12-16",
+   "supersedes_id": null,
+   "nct_id": null,
+   "ticker": "RZLT",
+   "company": "Rezolute, Inc.",
+   "drug": "ersodetug",
+   "indication": "Tumor hyperinsulinism (insulinoma or non-islet cell tumors)",
+   "trial": "Phase 3 upLIFT",
+   "readout": "Topline results of the completed study, incl. primary endpoint",
+   "reported_headline": "Rezolute Announces Positive Results for the Fully Analyzed Primary Efficacy Endpoint from its Completed Phase 3 upLIFT Study of Ersodetug in Tumor Hyperinsulinism",
+   "timing_stated": "REDWOOD CITY, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE), 16:05 ET",
+   "date_quote": "REDWOOD CITY, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE)",
+   "precision": "day",
+   "window_start": "2026-12-16",
+   "window_end": "2026-12-16",
+   "reported_date": "2026-12-16",
+   "source_date": "2026-12-16",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/16/3423123/0/en/rezolute-announces-positive-results-for-the-fully-analyzed-primary-efficacy-endpoint-from-its-completed-phase-3-uplift-study-of-ersodetug-in-tumor-hyperinsulinism.html",
+   "source_type": "company press release (GlobeNewswire)",
+   "quote": "14 of the 16 enrolled participants (88% [95% CI 62-98%]) met the responder criterion, which is highly statistically significant with a p-value of <0.0001.",
+   "notes": "Release time 4:05 PM ET Dec 16, 2026. Company plans a pre-BLA meeting in Q2 2027 for tumor HI and a BLA submission in the second half of 2027.",
+   "origin": "OMW mine 2026-12-16 bq",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Red team 2026-12-16 11:55 PM ET: release re-opened on GlobeNewswire by this session; dateline, headline and primary endpoint sentence copied from the page."
+  }
+ ]
+}
