@@ -1,8 +1,8 @@
 {
- "built": "2026-12-17T22:18:58+00:00",
- "data_built_at": "2026-12-17T22:18:58+00:00",
- "commit": "fc7c1332a",
- "commit_at_build": "fc7c1332a",
+ "built": "2026-12-17T23:24:07+00:00",
+ "data_built_at": "2026-12-17T23:24:07+00:00",
+ "commit": "e9c1a766c",
+ "commit_at_build": "e9c1a766c",
  "as_of_eastern": "2026-12-17",
  "next_date": "2026-11-22",
  "next_ticker": "SVRA",
@@ -275,12 +275,6 @@
    "2026-12-17"
   ]
  ],
- "held_since": "2026-12-16T21:05:37Z",
- "held_leads": [
-  {
-   "row_id": "pdufa_phar_2027-01-30",
-   "source": "fda_press",
-   "first_seen": "2026-12-16T21:05:37Z"
-  }
- ]
+ "held_since": null,
+ "held_leads": []
 }
