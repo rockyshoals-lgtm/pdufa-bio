@@ -6831,7 +6831,7 @@ export default [
   "company": "Alzamend Neuro, Inc.",
   "d": "2026-12-31",
   "dp": "month",
-  "name": "AL001 Phase 1/2A lithium brain imaging trial in healthy adults Full pharmacokinetic and\u2026",
+  "name": "AL001 Phase 1 lithium brain imaging trial in healthy adults Full pharmacokinetic and\u2026",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
@@ -6847,9 +6847,9 @@ export default [
    "guided_form": "S-3",
    "guided_filed": "2026-11-17",
    "program": "AL001",
-   "accession": "0001214659-26-008832",
+   "accession": "0001214659-26-014516",
    "guidance_text": "Full pharmacokinetics and pharmacodynamic results are expected in December 2026.",
-   "review": "Company guidance: Phase II bipolar disorder topline in Q3 2026. (A separate AL001 study, the 'Lithium in Brain' bioequivalence trial, already reported in March 2026.)",
+   "review": "Company guidance: full pharmacokinetic and pharmacodynamic results from the AL001 Phase 1 lithium brain imaging trial in healthy adults are expected in December 2026 (S-3 filed 2026-11-17; restated in the company's 8-K letter to stockholders of 2026-12-10).",
    "date_history": [
     {
      "date": "2026-08-31",
@@ -6872,10 +6872,10 @@ export default [
     }
    ],
    "source_url": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926014516/an1116261s3.htm",
-   "ta_basis": "Sponsor SEC filing: Phase II bipolar disorder topline",
+   "ta_basis": "Sponsor SEC filing: AL001 lithium brain imaging trial (S-3 filed 2026-11-17)",
    "guided_window": "2026-12",
    "guided_label": "December 2026",
-   "readout_described": "AL001 Phase 1/2A lithium brain imaging trial in healthy adults Full pharmacokinetic and\u2026",
+   "readout_described": "AL001 Phase 1 lithium brain imaging trial in healthy adults Full pharmacokinetic and\u2026",
    "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the S-3 filed 2026-11-17: 'Full pharmacokinetics and pharmacodynamic results are expected in December 2026.' Corroborated by the company's 8-K of 2026-11-17 ('to announce the final results in December 2026'). No later filing changes it.",
    "nct_stated": "NCT06921590"
   },
