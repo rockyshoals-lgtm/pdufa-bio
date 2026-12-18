@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""sync_live_log.py -- keep pdufa.bio's own record of what the every-minute news watch posted.
+"""sync_live_log.py -- keep pdufa.bio's own record of what the news watch posted.
 
 The watch (pdufa_site_src/api/cron/news-watch.mjs) posts to the live store, not to git. This reads its public
 feed (https://www.pdufa.bio/api/v1/live) in the rebuild and merges it into _live_published.json, so the record
@@ -62,7 +62,7 @@ def merge(log, feed_posts):
         if f.get("status") == "retracted":
             newly.append(old)
     out = dict(log)
-    out["_note"] = ("Every post the every-minute news watch made (api/cron/news-watch.mjs), synced from "
+    out["_note"] = ("Every post the news watch made (api/cron/news-watch.mjs), synced from "
                     "/api/v1/live by sync_live_log.py. Append-only; times are US Eastern with their offset.")
     out["posts"] = sorted(posts.values(), key=lambda p: (p.get("posted_at") or "", p["id"]))
     return out, newly
@@ -90,7 +90,7 @@ def main():
         posts = feed["data"]
     except Exception as e:  # noqa: BLE001
         print(f"live log: the feed could not be read ({type(e).__name__}); nothing changed")
-        print("::warning::the every-minute news watch's feed could not be read; check live:state and live:control")
+        print("::warning::the news watch's feed could not be read; check live:state and live:control")
         return 0
     beat = (((feed.get("meta") or {}).get("watch") or {}).get("last_heartbeat")) or ""
     try:
@@ -98,9 +98,9 @@ def main():
     except (ValueError, TypeError):           # no time, or a time with no offset: unknown (red team 8)
         age = None
     if (((feed.get("meta") or {}).get("watch") or {}).get("posts_hidden")):
-        print("::warning::the every-minute news watch's posts are hidden by live:control (hide, a bad value, or an unknown retract key)")
-    if age is None or age > 15:
-        print(f"::warning::the every-minute news watch has no heartbeat in the last 15 minutes (last: {beat or 'none'})")
+        print("::warning::the news watch's posts are hidden by live:control (hide, a bad value, or an unknown retract key)")
+    if age is None or age > 200:          # the watch runs every 3 hours (David, 2026-12-18)
+        print(f"::warning::the news watch has no heartbeat in the last 200 minutes (last: {beat or 'none'})")
     log = json.load(io.open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {"posts": []}
     new, newly = merge(log, posts)
     if new != log:

@@ -53,7 +53,7 @@ SITE = os.path.join(HERE, "pdufa_site_src")
 DATASET = os.path.join(SITE, "api", "v1", "dataset.mjs")
 SOURCES = os.path.join(HERE, "_source_times.json")
 CACHE = os.path.join(HERE, "_post_speed.json")
-# Posts the every-minute news watch made (api/cron/news-watch.mjs), synced by sync_live_log.py. A CONFIRMED post
+# Posts the news watch made (api/cron/news-watch.mjs), synced by sync_live_log.py. A CONFIRMED post
 # (the reviewed record shows the same outcome) is when the fact first went live on pdufa.bio, so it is the site time
 # when it came before the commit that carried the reviewed page.
 LIVE = os.path.join(HERE, "_live_published.json")
@@ -192,7 +192,7 @@ def compute(rows, src_led, cache, changes, now_iso, live=None):
             if lt and (not hit or lt < parse_iso(hit["site_at"])):
                 rec.update({"site_at": lt, "commit": None, "via": "news_watch"})
                 gap = floor_minutes(rec["source_at"], lt)
-                if lt < rec["source_at"]:              # the watch posts within the minute: 0 is a real gap
+                if lt < rec["source_at"]:              # the watch posts on the run that reads it: 0 is a real gap
                     rec["skip"] = "pdufa.bio's record came before this source's time"
                 else:
                     rec["gap_min"] = gap
@@ -217,7 +217,7 @@ def stamp_html(rec):
             f'Source: <a href="{esc(s["url"])}" rel="noopener" style="color:#e3ba5e">{esc(s["label"])}</a>, '
             f'{esc(fmt_et(sa))} ({esc(fmt_utc(sa, sa))}). '
             f'Published on pdufa.bio: {esc(fmt_et(st))} ({esc(fmt_utc(st, st))}), '
-            + ('when the every-minute news watch posted it from the source. ' if rec.get("via") == "news_watch" else
+            + ('when the news watch posted it from the source. ' if rec.get("via") == "news_watch" else
                'when the change reached the version of the site that goes live. ') +
             f'<a href="/{PAGE_REL}" style="color:#94a9c9">How we time this</a>.</p>{E}')
 

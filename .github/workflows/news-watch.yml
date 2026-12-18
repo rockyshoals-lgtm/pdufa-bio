@@ -1,10 +1,14 @@
-name: pdufa.bio news watch (every 15 minutes)
+name: pdufa.bio news watch (every 3 hours; keeper every 15 minutes)
 
 # Audit 2026-11-26 (news speed). On the last ten decisions the site published 3 to 35 hours after the sponsor's own
 # release, and Capricor's Nov 20 CRL (7:55 PM ET) raised no lead at all: the watchers ran only inside the daily
 # rebuild, whose crons GitHub starts 1.5 to 5 h late, so an after-close release waited for the next morning.
 #
-# This job runs the fast watchers on their own, every 15 minutes (GitHub may start it later under load), and opens
+# 2026-12-18, David: "Whole watch" to "just scan every 3 hours". The watchers now run once in each 3-hour UTC block
+# (00, 03, ... 21 UTC, the same blocks as the Vercel watch's cron "0 */3 * * *"); the loop still wakes every 15
+# minutes for news_watch_keeper.py (a skipped rebuild slot, the hourly watchdog), which is not a scan.
+#
+# This job ran the fast watchers on their own, every 15 minutes (GitHub may start it later under load), and opens
 # ONE "HELD: <row> (<source>) lead to verify" issue per new lead through quarantine_leads.py, the same issue the
 # rebuild opens (deduplicated against every issue ever opened for that lead). It builds nothing, commits nothing and
 # publishes nothing: a lead is verified against the release and the FDA before any page changes (house rule).
@@ -28,7 +32,12 @@ name: pdufa.bio news watch (every 15 minutes)
 on:
   schedule:
     - cron: "7,22,37,52 * * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      last_block:
+        description: "The 3-hour block (epoch seconds / 10800) the previous loop last scanned; empty scans at once"
+        required: false
+        default: ""
 
 concurrency:
   group: news-watch
@@ -48,22 +57,31 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: "Watch loop: a pass every 15 minutes for ~5.5 h (leads only, never published), then chain"
+      - name: "Watch loop: a keeper pass every 15 minutes, a scan once per 3-hour block (leads only, never published), then chain"
         env:
           FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
           GH_TOKEN: ${{ github.token }}
           WATCH_LEADS_JSONL: ${{ runner.temp }}/news_leads.jsonl
           REPO_PRIVATE: ${{ github.event.repository.private }}
           LOOP_SECONDS: "19800"     # 330 minutes
-          PASS_EVERY: "900"         # 15 minutes
+          PASS_EVERY: "900"         # 15 minutes (the keeper)
+          SCAN_BLOCK: "10800"       # 3 hours: the watchers run once per block
+          LAST_BLOCK: ${{ github.event.inputs.last_block }}
         run: |
           set +e
           start=$(date +%s)
           cp _held_state.json "$RUNNER_TEMP/held_state.json" 2>/dev/null || true   # missing file: a fresh state
           pass=0
+          last="$LAST_BLOCK"; scans=0
           while :; do
             pass=$((pass + 1)); t0=$(date +%s)
+            block=$((t0 / SCAN_BLOCK))
             echo "::group::pass $pass at $(date -u +%H:%M)Z"
+            if [ "$REPO_PRIVATE" = "true" ] && [ -z "$last" ] && [ $((t0 % SCAN_BLOCK)) -ge 1800 ]; then
+              last="$block"           # private repo, one pass per start: scan only in a block's first 30 minutes
+            fi
+            if [ "$block" != "$last" ]; then
+            last="$block"; scans=$((scans + 1))
             # pick up rows the rebuild armed since the loop started (a watcher only hears armed sponsors)
             git fetch -q --depth=1 origin main && git reset -q --hard FETCH_HEAD
             rm -f "$WATCH_LEADS_JSONL"
@@ -83,6 +101,9 @@ jobs:
             else
               echo "news watch: no leads this pass"
             fi
+            else
+              echo "news watch: this 3-hour block was already scanned; keeper only"
+            fi
             python news_watch_keeper.py
             echo "::endgroup::"
             now=$(date +%s)
@@ -93,8 +114,8 @@ jobs:
           done
           if [ "$REPO_PRIVATE" != "true" ]; then
             # the successor queues behind this run (same concurrency group) and starts when this one ends
-            gh workflow run news-watch.yml --ref main -R "$GITHUB_REPOSITORY" \
-              && echo "news watch: successor dispatched after $pass passes" \
+            gh workflow run news-watch.yml --ref main -R "$GITHUB_REPOSITORY" -f last_block="$last" \
+              && echo "news watch: successor dispatched after $pass passes, $scans scans" \
               || echo "::warning::news watch: could not dispatch the successor; the cron will restart the loop"
           fi
           exit 0

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""The every-minute news watch (api/cron/news-watch.mjs) posts only what its primary source says.
+"""The news watch (api/cron/news-watch.mjs) posts only what its primary source says.
 
 Covers: the JS auto-check suite (tests/live_watch.test.mjs, needs node), the armed list it listens for,
 the kill switch, the public feed's cache bound, the Just in banner tag, the record sync with its
@@ -109,10 +109,11 @@ def test_live_feed_never_exposes_held_or_shadow_items():
     assert "held" not in code and "shadow" not in code
 
 
-def test_cron_is_scheduled_every_minute():
+def test_cron_is_scheduled_every_3_hours():
     vj = json.load(io.open(os.path.join(SITE, "vercel.json"), encoding="utf-8"))
-    crons = {c["path"]: c["schedule"] for c in vj.get("crons") or []}
-    assert crons.get("/api/cron/news-watch") == "* * * * *"
+    runs = sorted(c["schedule"] for c in vj.get("crons") or [] if c["path"] == "/api/cron/news-watch")
+    # David, 2026-12-18: "Whole watch", every 3 hours; the :30 slot runs only when the block's run left no heartbeat
+    assert runs == ["0 */3 * * *", "30 */3 * * *"]
     assert os.path.exists(os.path.join(SITE, "api", "cron", "news-watch.mjs"))
 
 
@@ -164,7 +165,7 @@ def test_sync_warns_on_a_heartbeat_with_no_offset(tmp_path, capsys, monkeypatch)
     monkeypatch.setattr("sys.argv", ["sync_live_log.py", "--fixture", str(f)])
     assert s.main() in (0, None)
     out = capsys.readouterr().out
-    assert "no heartbeat in the last 15 minutes" in out and "posts are hidden" in out, "red team 8"
+    assert "no heartbeat in the last 200 minutes" in out and "posts are hidden" in out, "red team 8"
 
 
 def test_post_speed_takes_an_earlier_confirmed_live_time():

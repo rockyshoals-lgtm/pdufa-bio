@@ -71,6 +71,9 @@ def main():
         "actions: write": re.search(r"actions:\s*write", wf),
         "no loop on a private repo": "REPO_PRIVATE" in wf and "github.event.repository.private" in wf,
         "news_watch_keeper.py each pass": "python news_watch_keeper.py" in wf,
+        # David, 2026-12-18, "Whole watch": the watchers scan once per 3-hour block; the keeper still wakes every 15 min
+        "a scan once per 3-hour block": re.search(r'SCAN_BLOCK:\s*"10800"', wf) and 'if [ "$block" != "$last" ]; then' in wf
+                                         and '-f last_block="$last"' in wf,
         "quarantine_leads.py collect each pass": "quarantine_leads.py collect" in wf,
     }
     for what, ok in need.items():
@@ -85,7 +88,7 @@ def main():
         for b in bad:
             print("  " + b)
         return 1
-    print("  PASS: the watch loops every 15 minutes and chains itself, and a skipped rebuild slot is dispatched")
+    print("  PASS: the keeper loops every 15 minutes and chains itself, the watchers scan once per 3-hour block, and a skipped rebuild slot is dispatched")
     return 0
 
 
