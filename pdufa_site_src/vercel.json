@@ -25,6 +25,10 @@
    "schedule": "0 */3 * * *"
   },
   {
+   "path": "/api/cron/news-watch",
+   "schedule": "30 */3 * * *"
+  },
+  {
    "path": "/api/cron/alerts-decisions",
    "schedule": "* * * * *"
   }

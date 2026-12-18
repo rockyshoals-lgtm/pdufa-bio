@@ -111,8 +111,9 @@ def test_live_feed_never_exposes_held_or_shadow_items():
 
 def test_cron_is_scheduled_every_3_hours():
     vj = json.load(io.open(os.path.join(SITE, "vercel.json"), encoding="utf-8"))
-    crons = {c["path"]: c["schedule"] for c in vj.get("crons") or []}
-    assert crons.get("/api/cron/news-watch") == "0 */3 * * *"   # David, 2026-12-18: "Whole watch", every 3 hours
+    runs = sorted(c["schedule"] for c in vj.get("crons") or [] if c["path"] == "/api/cron/news-watch")
+    # David, 2026-12-18: "Whole watch", every 3 hours; the :30 slot runs only when the block's run left no heartbeat
+    assert runs == ["0 */3 * * *", "30 */3 * * *"]
     assert os.path.exists(os.path.join(SITE, "api", "cron", "news-watch.mjs"))
 
 
