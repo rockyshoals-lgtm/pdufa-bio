@@ -140,6 +140,74 @@ def press_match(company, indication, body):
     return None
 
 
+# 2026-12-18 (piece 4 of the upkeep move): a Drugs@FDA approval that a published decision row of the SAME ticker
+# already carries as its own FDA action, read from that submission's own approval letter, is not a lead for a
+# sibling row (COGT 11-24: NDA 221283 ORIG-1 is the GIST row's approval, not the SUMMIT row's). The red team of
+# 2026-12-18 rejected a second rule (dropping FDA press releases that name another drug on the Novel Drug
+# Approvals list): matched on names, it could hide a row's own approval under a new brand or a code name. Only
+# this narrow, structured rule is kept; anything less certain stays a lead.
+GOAL_GAP_DAYS = 14
+
+
+def rec_key(*parts):
+    return re.sub(r"[^A-Z0-9]", "", " ".join(str(p or "") for p in parts).upper())
+
+
+def recorded_actions(rows):
+    """{normalised FDA record: row} for Decided Approved rows whose FDA action is sourced to that exact
+    submission's own approval letter ({appno}Orig1s000 for ORIG-1, {appno}Orig1s{nnn} for SUPPL-n)."""
+    out = {}
+    for x in rows:
+        try:
+            d = x.get("_d") or {}
+            if str(x.get("st")) != "Decided" or str(x.get("oc")) != "Approved":
+                continue
+            m = re.match(r"\s*(NDA|BLA)\s*0*(\d+)\s+(ORIG|SUPPL)-(\d+)\s*$", str(d.get("fda_action_record") or ""), re.I)
+            if not m or not d.get("fda_action_date"):
+                continue
+            app, typ, num = m.group(2), m.group(3).upper(), int(m.group(4))
+            want = f"/{app}orig1s{0 if typ == 'ORIG' else num:03d}ltr.pdf"
+            if not str(d.get("fda_action_source_url") or "").lower().endswith(want):
+                continue
+            out.setdefault(rec_key(m.group(1), app, typ, num), x)
+        except Exception:  # noqa: BLE001  a malformed row is simply not trusted
+            continue
+    return out
+
+
+def recorded_elsewhere(r, app_number, sub, ad, recorded):
+    """The published row of the same ticker that already carries this submission, approved on day `ad`, as its
+    FDA action, when that row is not r and has another goal date (a co-listed partner keeps its lead)."""
+    m = re.match(r"\s*(NDA|BLA)\s*0*(\d+)", str(app_number or ""), re.I)
+    try:
+        num = int(str(sub.get("submission_number") or ""))
+    except ValueError:
+        return None
+    if not m:
+        return None
+    other = recorded.get(rec_key(m.group(1), m.group(2), sub.get("submission_type"), num))
+    if not other or other.get("id") == r.get("id"):
+        return None
+    if str(other.get("t") or "").upper() != str(r.get("t") or "").upper():
+        return None
+    if str(other.get("d"))[:10] == str(r.get("d"))[:10]:
+        return None
+    if str((other.get("_d") or {}).get("fda_action_date"))[:10] != str(ad):
+        return None
+    # The record may have been stamped by sync_fda_action_dates.py, which matches on drug name. So the approval
+    # must also sit clearly nearer the recorded row's goal than this row's: by at least GOAL_GAP_DAYS. Two rows of
+    # one sponsor with goals close together (a Type 9 NDA beside the original) always keep their leads.
+    try:
+        a_day = dt.date.fromisoformat(str(ad)[:10])
+        mine = abs((dt.date.fromisoformat(str(r.get("d"))[:10]) - a_day).days)
+        theirs = abs((dt.date.fromisoformat(str(other.get("d"))[:10]) - a_day).days)
+    except ValueError:
+        return None
+    if mine - theirs < GOAL_GAP_DAYS:
+        return None
+    return other
+
+
 def is_decision_submission(app_number, sub):
     """True when an openFDA submission can be the decision on an armed (NDA/BLA, efficacy) event.
     Rule 1.3(a): an ANDA (a generic) never matches an NDA/BLA event. Rule 1.3(b): administrative
@@ -184,6 +252,10 @@ def main():
 
     today = dt.date.today()
     floor = (today - dt.timedelta(days=LOOKBACK_DAYS)).strftime("%Y%m%d")
+    try:
+        recorded = recorded_actions(rows)
+    except Exception:  # noqa: BLE001
+        recorded = {}
     new_hits, known = [], 0
     for r in up:
         tk, goal, name = str(r.get("t", "")).upper(), str(r.get("d"))[:10], r.get("name")
@@ -207,6 +279,16 @@ def main():
                         continue
                     key = (tk, ad.isoformat())
                     if key in acks:
+                        known += 1
+                        continue
+                    try:
+                        other = recorded_elsewhere(r, res.get("application_number"), s, ad.isoformat(), recorded)
+                    except Exception:  # noqa: BLE001  never let this check cost a lead
+                        other = None
+                    if other:
+                        print(f"  not a lead: {res.get('application_number')} {s.get('submission_type')}-"
+                              f"{s.get('submission_number')} AP {ad.isoformat()} is already published as the FDA action "
+                              f"on {other.get('id')} (goal {str(other.get('d'))[:10]}), not {r['id']} (goal {goal})")
                         known += 1
                         continue
                     _emit_lead("drugs_at_fda", r["id"], f"{tk}|{ad.isoformat()}",
