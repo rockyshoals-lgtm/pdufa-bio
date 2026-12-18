@@ -180,6 +180,13 @@ def main():
               "lists them under DATE RECHECK NEEDS A HUMAN in the review issue:")
         for f in held[:60]:
             print("   " + f)
+        # belt and braces (red team 2026-12-18): the review issue reads recheck.txt; name every held row there too,
+        # so a re-check that died before listing it cannot leave a held row unseen
+        rc = os.path.join(HERE, "recheck.txt")
+        if os.path.exists(rc):
+            with io.open(rc, "a", encoding="utf-8") as fh:
+                fh.write(f"\n*** DATE RECHECK NEEDS A HUMAN: {len(held)} imminent date(s) held, not re-read in "
+                         f"{MAX_AGE_DAYS} days (date guard) ***\n" + "".join(f"  {f}\n" for f in held))
     if fails:
         print(f"FAIL: {len(fails)} open date(s) need re-checking against their sources "
               f"(re-open the source, then record_date_check.py):")

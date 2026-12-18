@@ -1456,8 +1456,12 @@ jobs:
       - name: "Re-check open dates due in the next 30 days against their sources (ledger for the date guard)"
         continue-on-error: true
         timeout-minutes: 25
+        # 2026-12-18 (red team): `timeout 22m` ends the script BEFORE the step's own limit, so the marker line
+        # still runs; -u keeps every line already printed; a log without the final tally (killed, crashed)
+        # also raises the review issue, so a held row (tests/test_date_checks_current.py) always reaches a person.
         run: |
-          python recheck_upcoming_dates.py > recheck.txt 2>&1 || echo "*** DATE RECHECK NEEDS A HUMAN - the re-check exited with an error (above) ***" >> recheck.txt
+          timeout 22m python -u recheck_upcoming_dates.py > recheck.txt 2>&1 || echo "*** DATE RECHECK NEEDS A HUMAN - the re-check exited with an error or ran out of time (above) ***" >> recheck.txt
+          grep -q "confirmed automatically" recheck.txt || echo "*** DATE RECHECK NEEDS A HUMAN - the re-check did not finish its report ***" >> recheck.txt
           cat recheck.txt
 
       # 2026-12-06: the publish gate (tests/test_pdufa_publish_gate.py) requires each open PDUFA row's
