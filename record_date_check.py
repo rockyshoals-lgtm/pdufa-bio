@@ -65,7 +65,9 @@ def record(j, rid, verdict, url, note="", checked=None, by="manual"):
     e = {"checked": (checked or eastern_today().isoformat()), "verdict": verdict, "source": url, "by": by}
     if note:
         e["note"] = note
-    sig = current_sig(rid)
+    # a back-dated check read an older version of the row than the dataset holds now: no sig, so the row can
+    # never be held on it (red team 2026-12-18)
+    sig = current_sig(rid) if (checked is None or checked == eastern_today().isoformat()) else None
     if sig:
         e["sig"] = sig
     j.setdefault("checks", {})[rid] = e

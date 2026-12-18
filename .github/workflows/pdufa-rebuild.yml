@@ -1455,6 +1455,7 @@ jobs:
       # and never blocks the deploy by itself; a crash still prints the review-issue marker.
       - name: "Re-check open dates due in the next 30 days against their sources (ledger for the date guard)"
         continue-on-error: true
+        timeout-minutes: 25
         run: |
           python recheck_upcoming_dates.py > recheck.txt 2>&1 || echo "*** DATE RECHECK NEEDS A HUMAN - the re-check exited with an error (above) ***" >> recheck.txt
           cat recheck.txt

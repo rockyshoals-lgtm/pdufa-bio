@@ -375,12 +375,18 @@ def self_test():
 # ---------------------------------------------------------------- network
 
 RETRY_WAITS = (2, 6, 15)  # seconds before each retry of a server error or a dropped connection
+RETRY_BUDGET_S = 600      # after this many seconds of the whole run, failures are no longer retried
+_T0 = time.monotonic()
 
 
 def get(url, throttle=0.15, binary=False, waits=RETRY_WAITS):
     """GET with retries. 2026-12-18: EDGAR full-text search answered HTTP 500 on several rows of the review
     issue; one failed call sent each to a person. A 5xx, 429 or dropped connection is retried three times;
-    a 4xx (page gone, not allowed) is not. A call that still fails raises, so nothing is judged on it."""
+    a 4xx (page gone, not allowed) is not. A call that still fails raises, so nothing is judged on it.
+    Once the run has used RETRY_BUDGET_S seconds, nothing more is retried, so an SEC outage cannot hold
+    the rebuild for an hour (red team 2026-12-18)."""
+    if time.monotonic() - _T0 > RETRY_BUDGET_S:
+        waits = ()
     time.sleep(throttle)
     req = urllib.request.Request(url, headers=dict(UA, **{"Accept-Encoding": "identity"}))
     for i in range(len(waits) + 1):
@@ -400,9 +406,20 @@ def get(url, throttle=0.15, binary=False, waits=RETRY_WAITS):
 _CIK = {}
 
 
+_CIK_FAILED = []
+
+
 def cik_for(ticker):
+    """The SEC's ticker map, fetched once. If it cannot be read, every later row fails fast with the same
+    error instead of retrying it again (red team 2026-12-18)."""
+    if _CIK_FAILED:
+        raise RuntimeError(f"SEC ticker map unreadable earlier in this run: {_CIK_FAILED[0]}")
     if not _CIK:
-        j = json.loads(get("https://www.sec.gov/files/company_tickers.json"))
+        try:
+            j = json.loads(get("https://www.sec.gov/files/company_tickers.json"))
+        except Exception as e:
+            _CIK_FAILED.append(str(e)[:120])
+            raise
         for v in j.values():
             _CIK[str(v.get("ticker", "")).upper()] = int(v.get("cik_str", 0))
     return _CIK.get((ticker or "").upper())

@@ -18,16 +18,20 @@ and still blocks, exactly as before.
 import hashlib
 import json
 
-FIELDS = ("type", "st", "d", "dp", "name")
-D_FIELDS = ("source", "source_url", "source_quote", "guidance_url", "guidance_text", "guided_filed")
+# Everything a row says is fingerprinted EXCEPT these, which change with prices, the run-up study, the
+# clock or our own red-team bookkeeping, never with what the sponsor or the FDA said about the date. A
+# blocklist on purpose (red team 2026-12-18): a field added later is covered by default, and printed date
+# labels (guided_label, guided_window, guided_precision, date_quote, meeting_dates, dm) are all in.
+SKIP_TOP = {"ua", "cap"}
+SKIP_D = {"runup_summary", "runup_note", "market_cap_usd", "cash_runway_months", "days_to_decision",
+          "cohort_n", "cohort_move_median_pct", "cohort_move_p25_pct", "cohort_move_p75_pct",
+          "red_team", "registry", "verified_at"}
 
 
 def row_sig(row):
-    """sha256 (16 hex) of the fields a date check verifies: the row's date, precision, status, type and
-    name, and its source, quote and guidance. Prices, run-up figures and timestamps are left out."""
-    d = row.get("_d") or {}
-    core = {k: row.get(k) for k in FIELDS}
-    core.update({"_d." + k: d.get(k) for k in D_FIELDS})
+    """sha256 (16 hex) of the row minus the SKIP_TOP / SKIP_D fields."""
+    core = {k: v for k, v in row.items() if k not in SKIP_TOP and k != "_d"}
+    core["_d"] = {k: v for k, v in (row.get("_d") or {}).items() if k not in SKIP_D}
     return hashlib.sha256(json.dumps(core, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
 
 
@@ -42,7 +46,11 @@ def self_test():
     c["d"] = "2027-03-30"
     e = json.loads(json.dumps(a))
     e["_d"]["source_quote"] = "PDUFA date of March 30, 2027"
-    return row_sig(a) == row_sig(b) and row_sig(a) != row_sig(c) and row_sig(a) != row_sig(e)
+    f = json.loads(json.dumps(a))
+    f["_d"]["guided_label"] = "first half of 2031"       # a printed label the row never had before
+    g = json.loads(json.dumps(a))
+    g["dm"] = "2027-03"
+    return (row_sig(a) == row_sig(b) and len({row_sig(x) for x in (a, c, e, f, g)}) == 5)
 
 
 if __name__ == "__main__":

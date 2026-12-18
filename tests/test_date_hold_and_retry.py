@@ -84,6 +84,15 @@ def main():
     j = {"checks": {}}
     e = record_date_check.record(j, "no_such_row_id", "CONFIRMED", "https://example.invalid/s")
     cases.append(("sig" not in e, "a row not in the dataset gets no sig (it can never be held)"))
+    real = record_date_check.current_sig
+    try:
+        record_date_check.current_sig = lambda rid, dataset=None: "abc"
+        e = record_date_check.record(j, "r", "CONFIRMED", "https://example.invalid/s", checked="2020-01-01")
+        cases.append(("sig" not in e, "a back-dated check gets no sig (it read an older version of the row)"))
+        e = record_date_check.record(j, "r", "CONFIRMED", "https://example.invalid/s")
+        cases.append((e.get("sig") == "abc", "a check dated today gets the row's sig"))
+    finally:
+        record_date_check.current_sig = real
     cases += retry_checks()
     bad = [why for ok, why in cases if not ok]
     for why in bad:
