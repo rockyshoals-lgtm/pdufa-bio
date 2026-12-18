@@ -5539,6 +5539,23 @@
   "letter_date": "06/17/2026",
   "text_layer": true
  },
+ "CRL_NDA221226_20261214.pdf": {
+  "application_number": [
+   "NDA 221226"
+  ],
+  "headings": [
+   "Clinical/Statistical",
+   "Prescribing Information",
+   "Carton and Container Labeling",
+   "Proprietary Name",
+   "Safety Update",
+   "Additional Comments",
+   "Other"
+  ],
+  "letter_date": "12/14/2026",
+  "text_layer": true,
+  "v": 2
+ },
  "Pages from 214835Orig1s000_ORIGINAL_APPROVAL_PACKAGE.pdf": {
   "application_number": [
    "NDA 214835"

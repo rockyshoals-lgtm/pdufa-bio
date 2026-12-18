@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 795,
-"last_sha": "6ba20e4344434ecdb628ac60b02c5aef3f6675f7",
-"last_ts": "2026-12-17 18:31 ET",
+"versions": 797,
+"last_sha": "140d44109cb57e509e09c6f44797339dfa063c91",
+"last_ts": "2026-12-18 11:02 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -47789,6 +47789,54 @@
 "t": "TCRX",
 "name": "TSC-101 Phase 1 ALLOHA, Cohort C Poster presentation at 68th ASH Annual Meeting…",
 "st_was": "Reported",
+"st_now": "Reported"
+},
+{
+"sha": "140d44109cb57e509e09c6f44797339dfa063c91",
+"ts": "2026-12-18 11:02 ET",
+"id": "readout_sls_2026-12-31",
+"field": "d",
+"old": "2026-12-31",
+"new": "2026-12-14",
+"t": "SLS",
+"name": "SLS009 (tambiciclib) Phase 2 preliminary topline",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "140d44109cb57e509e09c6f44797339dfa063c91",
+"ts": "2026-12-18 11:02 ET",
+"id": "readout_sls_2026-12-31",
+"field": "dp",
+"old": "quarter",
+"new": "day",
+"t": "SLS",
+"name": "SLS009 (tambiciclib) Phase 2 preliminary topline",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "140d44109cb57e509e09c6f44797339dfa063c91",
+"ts": "2026-12-18 11:02 ET",
+"id": "readout_sls_2026-12-31",
+"field": "st",
+"old": "Guided",
+"new": "Reported",
+"t": "SLS",
+"name": "SLS009 (tambiciclib) Phase 2 preliminary topline",
+"st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "140d44109cb57e509e09c6f44797339dfa063c91",
+"ts": "2026-12-18 11:02 ET",
+"id": "readout_sls_2026-12-31",
+"field": "url",
+"old": "https://www.globenewswire.com/news-release/2026/11/12/3402212/0/en/sellas-life-sciences-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+"new": "https://www.globenewswire.com/news-release/2026/12/14/3420712/0/en/sellas-life-sciences-announces-positive-preliminary-phase-2-data-showing-sls009-in-combination-with-azacitidine-venetoclax-more-than-doubled-response-rate-in-newly-diagnosed-tp53-m.html",
+"t": "SLS",
+"name": "SLS009 (tambiciclib) Phase 2 preliminary topline",
+"st_was": "Guided",
 "st_now": "Reported"
 }
 ]

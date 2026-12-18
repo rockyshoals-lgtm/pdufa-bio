@@ -12,25 +12,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:pdufa-6958fd774e638d7475c7@pdufa.bio
-DTSTAMP:20260818T181459Z
-DTSTART;VALUE=DATE:20260819
-DTEND;VALUE=DATE:20260820
-SUMMARY:RARE FDA decision (Approved): DTX401 AAV gene therapy (pariglasgene
-  brecaparvovec)
-DESCRIPTION:DTX401 AAV gene therapy (pariglasgene brecaparvovec)\, Ultragen
- yx Pharmaceutical Inc. (RARE).\nFDA decision: Approved. Decision date on r
- ecord: August 19\, 2026. The PDUFA goal date was August 23\, 2026.\nSource
-  for the decision: https://www.fda.gov/media/194371/download\nSource for t
- he date: https://www.sec.gov/Archives/edgar/data/1515673/00011931252633280
- 2/rare-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/RARE-2026
- -08-19\nAll-day\, on the US Eastern date. Facts only\, not investment advi
- ce.
-LAST-MODIFIED:20260818T181459Z
-URL:https://www.pdufa.bio/fda-decision/RARE-2026-08-19
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:pdufa-c3e09c8d24172736d71e@pdufa.bio
 DTSTAMP:20260825T211931Z
 DTSTART;VALUE=DATE:20260825
@@ -66,24 +47,6 @@ DESCRIPTION:Bictegravir and Lenacapavir - (ARTISTRY-2)\, Gilead Sciences\,
   date. Facts only\, not investment advice.
 LAST-MODIFIED:20260829T053700Z
 URL:https://www.pdufa.bio/fda-decision/GILD-2026-08-27
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:pdufa-4f9526dbeec7b6125c01@pdufa.bio
-DTSTAMP:20261102T012219Z
-DTSTART;VALUE=DATE:20260819
-DTEND;VALUE=DATE:20260820
-SUMMARY:REGN FDA decision (Approved): Garetosmab - (OPTIMA)
-DESCRIPTION:Garetosmab - (OPTIMA)\, Regeneron Pharmaceuticals Inc. (REGN).\
- nFDA decision: Approved. Decision date on record: August 19\, 2026. The PD
- UFA goal date was August 2026.\nSource for the decision: https://www.acces
- sdata.fda.gov/drugsatfda_docs/appletter/2026/761508Orig1s000ltr.pdf\nSourc
- e for the date: https://investor.regeneron.com/news-releases/news-release-
- details/garetosmab-biologics-license-application-accepted-fda-priority\npd
- ufa.bio: https://www.pdufa.bio/fda-decision/REGN-2026-08-19\nAll-day\, on 
- the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261102T012219Z
-URL:https://www.pdufa.bio/fda-decision/REGN-2026-08-19
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -842,13 +805,12 @@ DTEND;VALUE=DATE:20261216
 SUMMARY:NVS FDA decision (Approved): Khondaya (ianalumab-bdux) - severe Sj
  ögren's disease
 DESCRIPTION:Khondaya (ianalumab-bdux) - severe Sjögren's disease\, Novarti
- s Ag (NVS).\nFDA decision: Approved. Announced on December 15\, 2026\; the
-  FDA's action day is not in a public FDA record. No PDUFA goal date is on 
- record.\nSource for the decision: https://www.fda.gov/news-events/press-an
- nouncements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-a
- utoimmune-condition\npdufa.bio: https://www.pdufa.bio/fda-decision/NVS-202
- 6-12-15\nAll-day\, on the US Eastern date. Facts only\, not investment adv
- ice.
+ s Ag (NVS).\nFDA decision: Approved. Decision date on record: December 15\
+ , 2026. No PDUFA goal date is on record.\nSource for the decision: https:/
+ /www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-
+ severe-sjogrens-disease-chronic-autoimmune-condition\npdufa.bio: https://w
+ ww.pdufa.bio/fda-decision/NVS-2026-12-15\nAll-day\, on the US Eastern date
+ . Facts only\, not investment advice.
 LAST-MODIFIED:20261215T222047Z
 URL:https://www.pdufa.bio/fda-decision/NVS-2026-12-15
 TRANSP:TRANSPARENT
@@ -944,22 +906,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-3b9f025b940f27cfec3b@pdufa.bio
-DTSTAMP:20261216T053741Z
+DTSTAMP:20261218T161854Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:PRAX FDA decision (CRL): Relutrigine (PRAX-562) - (EMBOLD)
 DESCRIPTION:Relutrigine (PRAX-562) - (EMBOLD)\, Praxis Precision Medicines 
- Inc. (PRAX).\nFDA decision: CRL. Announced on December 15\, 2026\; the FDA
- 's action day is not in a public FDA record. The PDUFA goal date was Decem
- ber 27\, 2026.\nSource for the decision: https://www.globenewswire.com/new
- s-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regu
- latory-and-clinical-update.html\nApplication: NDA. Filed for: SCN2A and SC
- N8A developmental and epileptic encephalopathies (DEEs).\nSource for the d
- ate: https://www.sec.gov/Archives/edgar/data/1689548/000168954826000069/pr
- ax-20260629.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/PRAX-2026-1
- 2-15\nAll-day\, on the US Eastern date. Facts only\, not investment advice
- .
-LAST-MODIFIED:20261216T053741Z
+ Inc. (PRAX).\nFDA decision: CRL. Decision date on record: December 15\, 20
+ 26. The PDUFA goal date was December 27\, 2026.\nSource for the decision: 
+ https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf\nApplication:
+  NDA. Filed for: SCN2A and SCN8A developmental and epileptic encephalopath
+ ies (DEEs).\nSource for the date: https://www.sec.gov/Archives/edgar/data/
+ 1689548/000168954826000069/prax-20260629.htm\npdufa.bio: https://www.pdufa
+ .bio/fda-decision/PRAX-2026-12-15\nAll-day\, on the US Eastern date. Facts
+  only\, not investment advice.
+LAST-MODIFIED:20261218T161854Z
 URL:https://www.pdufa.bio/fda-decision/PRAX-2026-12-15
 TRANSP:TRANSPARENT
 END:VEVENT
