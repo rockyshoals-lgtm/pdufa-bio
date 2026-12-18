@@ -169,6 +169,12 @@ def main():
 
     universe = drug_universe()
     resolved = {s for s in universe if page_records_approval(s)}
+    # 2026-12-18: an approval auto_fda_outcomes.py posted earlier in THIS run is in the verified ledger before the
+    # drug pages are rebuilt (later in the run), so the committed page still reads "under review". Without this,
+    # the watcher would hold that drug page as an unreviewed lead and restore the stale page from HEAD.
+    led = os.path.join(HERE, "_drug_approvals_confirmed.json")
+    if os.path.exists(led):
+        resolved |= {e.get("slug") for e in json.load(io.open(led, encoding="utf-8")).get("approvals", [])} & set(universe)
     acks = {}
     if os.path.exists(ACK):
         acks = {(f["slug"], f["source"]): f.get("reason", "")
