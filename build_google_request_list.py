@@ -9,6 +9,7 @@ day three times out of three (Nov 10-11). This writes `_google_request_indexing.
   3. the month pages people search for now: this month and the next two (PDUFA calendar, readouts), and last month
      and this month (FDA approvals, CRLs), this month first;
   4. the studies and hubs (calendar, decisions/2026, CRL, timing study, run-up study);
+  0. pinned recrawls (PINNED below): an indexed page whose facts changed, asked for once until the pin's end date;
   5. every other hub (sitemap-hubs.xml, plus the /crl and /fda-approvals hubs), by kind of page (studies and
      explainers first, per-company earnings pages last), then shallowest first.
 
@@ -42,6 +43,11 @@ REQ = os.path.join(HERE, "_google_requested.json")
 HUBS = ["/calendar", "/decisions/2026", "/fda-decisions-today", "/crl", "/research/fda-decision-timing", "/runup-by-year",
         "/fda-approval-decisions-this-week", "/calendar/2027", "/readouts/oncology", "/sitemap", "/fda-approval-letters"]
 N = 10
+# Tier 0 (2026-12-17, David "Add it"): pages Google has indexed but whose facts changed, so the indexed copy is stale.
+# A pin skips the indexed check but not the 7-day requested check, and drops off after its end date (Eastern).
+PINNED = [
+    ("/pdufa/CORT-relacorilant", "recrawl: goal date moved to 2027-03-17 (Corcept release 2026-12-11)", "2026-12-24"),
+]
 
 
 def load(p, d):
@@ -98,7 +104,8 @@ def main():
     exists = lambda u: os.path.exists(os.path.join(SITE, *u.strip("/").split("/"), "index.html"))
     week = (today - dt.timedelta(days=7)).isoformat()
     soon = (today + dt.timedelta(days=60)).isoformat()
-    cand = []
+    cand = [(u, why) for u, why, until in PINNED if today.isoformat() <= until]
+    pinned = {u for u, _ in cand}
     for r in sorted(rows, key=lambda r: str(r.get("dcd") or ""), reverse=True):
         u = str(r.get("url") or "")
         if r.get("st") == "Decided" and u.startswith("/fda-decision/") and str(r.get("dcd") or "") >= week:
@@ -121,7 +128,7 @@ def main():
     cand += [(u, f"hub ({kind(u)[1]})") for u in sorted(set(paths), key=lambda u: (kind(u)[0], u.count("/"), u))]
     out, seen = [], set()
     for u, why in cand:
-        if u in seen or u in indexed or u in recent or not exists(u):
+        if u in seen or (u in indexed and u not in pinned) or u in recent or not exists(u):
             continue
         seen.add(u)
         out.append((u, why))
