@@ -17,6 +17,17 @@ THE INVARIANTS (open PDUFA rows and company-Guided readouts whose window has not
      That is the "Q3 release moved one program but we only updated the other" failure.
   3. A ledger entry may not be dated in the future, and its verdict must be one of the known ones.
 
+HOLD, NOT FREEZE (2026-12-18, David: "automate as much as possible ... so we can use less Claude credits")
+Only invariant 1 (an IMMINENT check that aged out) can hold instead of block, and only when the row is
+UNCHANGED since that check (its ledger entry's `sig` equals date_check_sig.row_sig of the row now, which
+fingerprints every field but prices, run-up figures and timestamps) and the check is at most
+HOLD_MAX_AGE_DAYS old. Freezing the site never took that row down (the live site is the last green
+build, which already shows it exactly so); it only froze every other page. Such a row is due within 14
+days, so recheck_upcoming_dates.py (30-day window) raises it under "DATE RECHECK NEEDS A HUMAN" in the
+daily review issue. Everything else still blocks: a row changed after its check, a check older than
+HOLD_MAX_AGE_DAYS, every NEWER-DISCLOSURE failure (that rule is about an unchanged row by design: "we
+only updated the other program"), and ledger-integrity failures.
+
 Clearing a failure means opening the sources again and recording the result in the ledger
 (`record_date_check.py <row id> <verdict> <source url> [note]`), never editing dates in the ledger by
 hand to make the guard pass.
@@ -32,10 +43,12 @@ import sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, HERE)
+from date_check_sig import row_sig  # noqa: E402
 DATASET = os.path.join(HERE, "pdufa_site_src", "api", "v1", "dataset.mjs")
 LEDGER = os.path.join(HERE, "_date_checks.json")
 IMMINENT_DAYS = 14
 MAX_AGE_DAYS = 30
+HOLD_MAX_AGE_DAYS = 45   # an aged check holds its row (not the site) for at most 15 days past the 30
 VERDICTS = {"CONFIRMED", "FIXED", "RESOLVED", "STOPPED", "HELD"}
 
 
@@ -65,7 +78,13 @@ def open_rows(rows, today):
 
 
 def check(rows, ledger, today):
-    fails = []
+    """Hard failures only; see check_held for the full split."""
+    return check_held(rows, ledger, today)[0]
+
+
+def check_held(rows, ledger, today):
+    """(fails, held): held are a row's failures when the row is unchanged since its last check."""
+    fails, held = [], []
     rows = list(open_rows(rows, today))
     newest = {}
     for r in rows:
@@ -87,6 +106,7 @@ def check(rows, ledger, today):
     for r in rows:
         rid = r["id"]
         e = ledger.get(rid)
+        unchanged = bool(e and e.get("sig") and e.get("sig") == row_sig(r))
         cd = None
         if e:
             try:
@@ -98,14 +118,15 @@ def check(rows, ledger, today):
         except Exception:
             continue
         if 0 <= (due - today).days <= IMMINENT_DAYS and (cd is None or (today - cd).days > MAX_AGE_DAYS):
-            fails.append(f"{rid} [{r['t']}] due {r['d']}: not checked against its source in the last "
+            out = held if (unchanged and cd and (today - cd).days <= HOLD_MAX_AGE_DAYS) else fails
+            out.append(f"{rid} [{r['t']}] due {r['d']}: not checked against its source in the last "
                          f"{MAX_AGE_DAYS} days (last: {cd or 'never'})")
         own = source_date(r.get("_d") or {})
         nd = newest.get(r.get("t"))
         if cd and nd and nd[1] != rid and nd[0] > cd and (own is None or nd[0] > own):
             fails.append(f"{rid} [{r['t']}]: {r['t']} published something newer ({nd[0]}, cited by {nd[1]}) "
                          f"after this row was last checked ({cd}); re-check this row against it")
-    return fails
+    return fails, held
 
 
 def load_ledger():
@@ -126,9 +147,24 @@ def self_test():
     fresh = {"a": {"checked": "2026-11-18", "verdict": "CONFIRMED"}, "b": {"checked": "2026-11-18", "verdict": "CONFIRMED"},
              "c": {"checked": "2026-11-18", "verdict": "CONFIRMED"}}
     f1, f2 = check(rows, stale, t), check(rows, fresh, t)
-    ok = len(f1) == 2 and not f2
+    # the same stale checks, but rows a and b unchanged since they were checked: held, not failed
+    held_led = {k: dict(v) for k, v in stale.items()}
+    held_led["a"]["sig"], held_led["b"]["sig"] = row_sig(rows[0]), row_sig(rows[1])
+    held_led["a"]["checked"] = "2026-10-10"                    # 39 days: aged out, still young enough to hold
+    f3, h3 = check_held(rows, held_led, t)
+    # row a's date moved after its check: its old sig no longer matches, so it blocks again
+    moved = [dict(rows[0], d="2026-11-28")] + rows[1:]
+    f4, h4 = check_held(moved, held_led, t)
+    bad_led = dict(held_led, z={"checked": "2099-01-01", "verdict": "CONFIRMED", "sig": "x"})
+    f5, _ = check_held(rows, bad_led, t)
+    old_led = {k: dict(v) for k, v in held_led.items()}
+    old_led["a"]["checked"] = "2026-10-01"                     # 48 days: too old to hold
+    f6, h6 = check_held(rows, old_led, t)
+    ok = (len(f1) == 2 and not f2
+          and len(f3) == 1 and f3[0].startswith("b ") and len(h3) == 1 and h3[0].startswith("a ")
+          and len(f4) == 2 and not h4 and len(f5) == 2 and len(f6) == 2 and not h6)
     if not ok:
-        print("SELF-TEST FAILED:", f1, f2)
+        print("SELF-TEST FAILED:", f1, f2, f3, h3, f4, h4, f5, f6, h6)
     return ok
 
 
@@ -137,7 +173,20 @@ def main():
         return 1
     src = io.open(DATASET, encoding="utf-8").read()
     rows = json.loads(src[src.index("["):src.rindex("]") + 1])
-    fails = check(rows, load_ledger(), eastern_today())
+    fails, held = check_held(rows, load_ledger(), eastern_today())
+    if held:
+        print(f"ROW HOLD (not failing the run): {len(held)} imminent date(s) whose check aged out, on rows UNCHANGED "
+              f"since that check (at most {HOLD_MAX_AGE_DAYS} days ago). Live already shows them so; the re-check "
+              "lists them under DATE RECHECK NEEDS A HUMAN in the review issue:")
+        for f in held[:60]:
+            print("   " + f)
+        # belt and braces (red team 2026-12-18): the review issue reads recheck.txt; name every held row there too,
+        # so a re-check that died before listing it cannot leave a held row unseen
+        rc = os.path.join(HERE, "recheck.txt")
+        if os.path.exists(rc):
+            with io.open(rc, "a", encoding="utf-8") as fh:
+                fh.write(f"\n*** DATE RECHECK NEEDS A HUMAN: {len(held)} imminent date(s) held, not re-read in "
+                         f"{MAX_AGE_DAYS} days (date guard) ***\n" + "".join(f"  {f}\n" for f in held))
     if fails:
         print(f"FAIL: {len(fails)} open date(s) need re-checking against their sources "
               f"(re-open the source, then record_date_check.py):")

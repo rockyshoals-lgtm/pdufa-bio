@@ -45,11 +45,13 @@ import re
 import sys
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from date_quote_match import norm  # noqa: E402
+from date_check_sig import row_sig  # noqa: E402
 
 DATASET = os.path.join(HERE, "pdufa_site_src", "api", "v1", "dataset.mjs")
 LEDGER = os.path.join(HERE, "_date_checks.json")
@@ -282,10 +284,13 @@ def due_rows(rows, ledger, today):
     return out
 
 
-def ledger_entry(prev, today, source, note):
+def ledger_entry(prev, today, source, note, row=None):
     """A CONFIRMED re-read. A person's earlier entry is kept whole (its own history included) under
-    "prior", never overwritten; an earlier automatic entry is replaced, its "prior" carried forward."""
+    "prior", never overwritten; an earlier automatic entry is replaced, its "prior" carried forward.
+    `sig` fingerprints the row that was re-read (date_check_sig.py), so the guard can hold, not freeze."""
     e = {"checked": today, "verdict": "CONFIRMED", "source": source, "by": BY, "note": note[:300]}
+    if row is not None:
+        e["sig"] = row_sig(row)
     if prev:
         p = prev.get("prior") if prev.get("by") == BY else dict(prev)
         if p:
@@ -369,20 +374,52 @@ def self_test():
 
 # ---------------------------------------------------------------- network
 
-def get(url, throttle=0.15, binary=False):
+RETRY_WAITS = (2, 6, 15)  # seconds before each retry of a server error or a dropped connection
+RETRY_BUDGET_S = 600      # after this many seconds of the whole run, failures are no longer retried
+_T0 = time.monotonic()
+
+
+def get(url, throttle=0.15, binary=False, waits=RETRY_WAITS):
+    """GET with retries. 2026-12-18: EDGAR full-text search answered HTTP 500 on several rows of the review
+    issue; one failed call sent each to a person. A 5xx, 429 or dropped connection is retried three times;
+    a 4xx (page gone, not allowed) is not. A call that still fails raises, so nothing is judged on it.
+    Once the run has used RETRY_BUDGET_S seconds, nothing more is retried, so an SEC outage cannot hold
+    the rebuild for an hour (red team 2026-12-18)."""
+    if time.monotonic() - _T0 > RETRY_BUDGET_S:
+        waits = ()
     time.sleep(throttle)
     req = urllib.request.Request(url, headers=dict(UA, **{"Accept-Encoding": "identity"}))
-    with urllib.request.urlopen(req, timeout=30) as r:
-        b = r.read()
-    return b if binary else b.decode("utf-8", "replace")
+    for i in range(len(waits) + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                b = r.read()
+            return b if binary else b.decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if i == len(waits) or not (e.code >= 500 or e.code == 429):
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if i == len(waits):
+                raise
+        time.sleep(waits[i])
 
 
 _CIK = {}
 
 
+_CIK_FAILED = []
+
+
 def cik_for(ticker):
+    """The SEC's ticker map, fetched once. If it cannot be read, every later row fails fast with the same
+    error instead of retrying it again (red team 2026-12-18)."""
+    if _CIK_FAILED:
+        raise RuntimeError(f"SEC ticker map unreadable earlier in this run: {_CIK_FAILED[0]}")
     if not _CIK:
-        j = json.loads(get("https://www.sec.gov/files/company_tickers.json"))
+        try:
+            j = json.loads(get("https://www.sec.gov/files/company_tickers.json"))
+        except Exception as e:
+            _CIK_FAILED.append(str(e)[:120])
+            raise
         for v in j.values():
             _CIK[str(v.get("ticker", "")).upper()] = int(v.get("cik_str", 0))
     return _CIK.get((ticker or "").upper())
@@ -514,7 +551,7 @@ def main():
             note, _, source = detail.partition("|")
             confirmed.append(r["id"])
             if not a.dry_run:
-                checks[r["id"]] = ledger_entry(prev, today.isoformat(), source or url or "", note)
+                checks[r["id"]] = ledger_entry(prev, today.isoformat(), source or url or "", note, r)
             print(f"  CONFIRMED {r['id']} [{r['t']}] due {r['d']}: {note[:160]}")
         else:
             block = today if newer_rule else guard_deadline(r, prev)

@@ -1,5 +1,5 @@
 {
- "_comment": "Re-checks of open dates against their sources (tests/test_date_checks_current.py). One entry per row: date checked, verdict, newest source looked at. Write with record_date_check.py.",
+ "_comment": "Re-checks of open dates against their sources (tests/test_date_checks_current.py). One entry per row: date checked, verdict, newest source looked at. Write with record_date_check.py. 'sig' (2026-12-18): date_check_sig.row_sig of the row as checked; a row unchanged since its check is HELD by the guard, not blocking. Backfilled only for rows identical at the start and end of their check day (Eastern) and today.",
  "checks": {
   "pdufa_rhhby_2026-11-30": {
    "checked": "2026-11-17",
@@ -41,7 +41,8 @@
     "source": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
     "by": "red team 2026-11-17",
     "note": "The quoted launch sentence is in the 2026-11-04 6-K but does not support a December (month) date. The same 6-K's 'Anticipated key R&D milestones' table puts the CagriSema 'US decision' in the Q4 2026"
-   }
+   },
+   "sig": "03ac512d189f225e"
   },
   "pdufa_nvo_mim8_2026-09-30": {
    "checked": "2026-11-17",
@@ -55,7 +56,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394752/0/en/aquestive-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
    "by": "manual",
-   "note": "Q1 2027 recheck 2026-12-13: company release dated Nov. 03, 2026 restates the date; nothing newer found."
+   "note": "Q1 2027 recheck 2026-12-13: company release dated Nov. 03, 2026 restates the date; nothing newer found.",
+   "sig": "ae7ef0c849ec0870"
   },
   "pdufa_blte_2027-02-12": {
    "checked": "2026-12-01",
@@ -69,7 +71,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0001818794/000181879426000013/dyn-ex99_1.htm",
    "by": "manual",
-   "note": "Q1 2027 recheck 2026-12-13: company release dated November 5, 2026 restates the date; nothing newer found."
+   "note": "Q1 2027 recheck 2026-12-13: company release dated November 5, 2026 restates the date; nothing newer found.",
+   "sig": "1aca9253bdae5f83"
   },
   "pdufa_imnm_2027-04-28": {
    "checked": "2026-11-17",
@@ -90,14 +93,16 @@
     "source": "https://www.globenewswire.com/news-release/2026/11/04/3395833/0/en/mineralys-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
     "by": "red team 2026-11-17",
     "note": "Date is right, but the stored source_quote is raw EDGAR wrapper text ('EX-99.1 3 mlys2026q28kex991.htm EX-99.1 Document Exhibit 99.1 ...'), not a clean quote. The Q2 8-K does say 'with a Prescription"
-   }
+   },
+   "sig": "988329e95ede9208"
   },
   "pdufa_pvla_2027-02-28": {
    "checked": "2026-12-13",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0001583648/000119312526448594/pvla-ex99_1.htm",
    "by": "manual",
-   "note": "Q1 2027 recheck 2026-12-13: company release dated November 5, 2026 restates the date; nothing newer found."
+   "note": "Q1 2027 recheck 2026-12-13: company release dated November 5, 2026 restates the date; nothing newer found.",
+   "sig": "10aca31357ad99c0"
   },
   "pdufa_svra_2026-11-22": {
    "checked": "2026-11-27",
@@ -111,7 +116,8 @@
    "verdict": "CONFIRMED",
    "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
    "by": "manual",
-   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date."
+   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date.",
+   "sig": "40b32875319c81e9"
   },
   "pdufa_bbio_2026-11-27": {
    "checked": "2026-11-17",
@@ -167,7 +173,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
    "by": "manual",
-   "note": "Dec 15 release: 'Ulixacaltamide HCl NDA continues to progress as expected with a January 29, 2027 action date.'"
+   "note": "Dec 15 release: 'Ulixacaltamide HCl NDA continues to progress as expected with a January 29, 2027 action date.'",
+   "sig": "b12ae020fd3f178f"
   },
   "pdufa_capr_2026-08-22": {
    "checked": "2026-11-17",
@@ -181,7 +188,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000006/eton-2026q332026xexx991.htm",
    "by": "manual",
-   "note": "Q1 2027 recheck 2026-12-13: company release dated November 5, 2026 restates the date; nothing newer found."
+   "note": "Q1 2027 recheck 2026-12-13: company release dated November 5, 2026 restates the date; nothing newer found.",
+   "sig": "c8a48205b526cba0"
   },
   "pdufa_inbx_2027-04-14": {
    "checked": "2026-11-17",
@@ -328,14 +336,16 @@
    "verdict": "CONFIRMED",
    "source": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/",
    "by": "manual",
-   "note": "Merck Dec 3, 2026 KEYTRUDA sBLA release re-read in full: IDVYNSO is not mentioned, so the row and its earlier dated source stand."
+   "note": "Merck Dec 3, 2026 KEYTRUDA sBLA release re-read in full: IDVYNSO is not mentioned, so the row and its earlier dated source stand.",
+   "sig": "eb7f1849ee277145"
   },
   "pdufa_mrk_2027-06-15": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/",
    "by": "manual",
-   "note": "Merck Dec 3, 2026 KEYTRUDA sBLA release re-read in full: no new date for this program (sac-TMT only 'under review'), so the row stands."
+   "note": "Merck Dec 3, 2026 KEYTRUDA sBLA release re-read in full: no new date for this program (sac-TMT only 'under review'), so the row stands.",
+   "sig": "d60c18b1cd7d9bf9"
   },
   "pdufa_gild_2026-12-23": {
    "checked": "2026-12-01",
@@ -356,7 +366,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation",
    "by": "manual",
-   "note": "Gilead Dec 1, 2026 Biktarvy pediatric release re-read in full: it does not mention this program, so the row stands."
+   "note": "Gilead Dec 1, 2026 Biktarvy pediatric release re-read in full: it does not mention this program, so the row stands.",
+   "sig": "15626b8fb0b8317e"
   },
   "pdufa_apmd_2027-02-28": {
    "checked": "2026-11-17",
@@ -468,7 +479,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/atossa-therapeutics-announces-four-z-endoxifen-abstracts-at-the-2026-san-antonio-breast-cancer-symposium-302954759.html",
    "by": "manual",
-   "note": "Atossa Dec 2, 2026 SABCS release re-read: does not mention EVANGELINE or its timing. Independent check."
+   "note": "Atossa Dec 2, 2026 SABCS release re-read: does not mention EVANGELINE or its timing. Independent check.",
+   "sig": "94bdc3e9cd06128f"
   },
   "readout_atos_2026-12-31": {
    "checked": "2026-12-06",
@@ -524,7 +536,8 @@
     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398932/0/en/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights.html",
     "by": "red team 2026-11-17",
     "note": "Opened Structure 2026-11-09: 'Additional aleniglipron data expected in Q4 2026 from supplementary body composition, type 2 diabetes and SWITCH studies' (highlights). Searched for a later Structure rel"
-   }
+   },
+   "sig": "b376af1282af8391"
   },
   "readout_roiv_2027-12-31": {
    "checked": "2026-12-09",
@@ -538,14 +551,16 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
    "by": "manual",
-   "note": "Investor Day Dec 9 2026: CIDP potentially registrational trial timeline 'remain on track'; no new date, row stays 2028"
+   "note": "Investor Day Dec 9 2026: CIDP potentially registrational trial timeline 'remain on track'; no new date, row stays 2028",
+   "sig": "ef6b85b8752b6bdf"
   },
   "readout_roiv_2028-12-31-brepocitin": {
    "checked": "2026-12-09",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
    "by": "manual",
-   "note": "Investor Day Dec 9 2026: CS and LPP studies 'on track to meet or improve upon previously disclosed timelines'; no new date, row stays 2028"
+   "note": "Investor Day Dec 9 2026: CS and LPP studies 'on track to meet or improve upon previously disclosed timelines'; no new date, row stays 2028",
+   "sig": "ff55c1bceec50ab1"
   },
   "readout_aim_2027-03-31": {
    "checked": "2026-11-17",
@@ -580,7 +595,8 @@
     "source": "https://www.globenewswire.com/news-release/2026/11/05/3397158/0/en/bioage-labs-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
     "by": "red team 2026-11-17",
     "note": "Opened BioAge 2026-11-05: 'Phase 2 cardiovascular proof-of-concept data from QUELL-CV are anticipated in the fourth quarter of 2026'; CEO 'we expect the results later this year'. No BioAge data releas"
-   }
+   },
+   "sig": "8f5c693d762e502e"
   },
   "readout_immp_2026-11-19": {
    "checked": "2026-11-17",
@@ -608,14 +624,16 @@
    "verdict": "CONFIRMED",
    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=682749",
    "by": "manual",
-   "note": "ASH 2026 abstract #1631 re-read: 'Data from the second interim analysis are expected in early 2027', consistent with the Q1 2027 Part A row."
+   "note": "ASH 2026 abstract #1631 re-read: 'Data from the second interim analysis are expected in early 2027', consistent with the Q1 2027 Part A row.",
+   "sig": "1ef0b2e7b2eaeceb"
   },
   "readout_mbrx_2028-12-31": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=682749",
    "by": "manual",
-   "note": "ASH 2026 abstract #1631 re-read: gives no timing for primary efficacy data; 2H 2028 guidance stands."
+   "note": "ASH 2026 abstract #1631 re-read: gives no timing for primary efficacy data; 2H 2028 guidance stands.",
+   "sig": "a7286fb5ca7f3f4e"
   },
   "readout_prok_2027-06-30": {
    "checked": "2026-11-17",
@@ -650,7 +668,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.businesswire.com/news/home/20261129405521/en/Agenus-to-Present-Expanded-Outcomes-Analysis-of-BOTBAL-Across-Historically-Immunotherapy-Resistant-Solid-Tumors-at-ESMO-Asia-Congress-2026/",
    "by": "manual",
-   "note": "Newer release is a conference-presentation announcement and states nothing on this row's date (read 2026-12-02)."
+   "note": "Newer release is a conference-presentation announcement and states nothing on this row's date (read 2026-12-02).",
+   "sig": "3ff1ea71fa97e14a"
   },
   "readout_anvs_2027-03-31": {
    "checked": "2026-11-17",
@@ -699,7 +718,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm",
    "by": "manual",
-   "note": "MoonLake 8-K Ex 99.1, Dec 15, 2026: 'Expected presentation of VELA-TEEN final topline results at a scientific meeting in Q1 2027' (window unchanged)"
+   "note": "MoonLake 8-K Ex 99.1, Dec 15, 2026: 'Expected presentation of VELA-TEEN final topline results at a scientific meeting in Q1 2027' (window unchanged)",
+   "sig": "54277362937679ee"
   },
   "readout_onc_2026-12-15-brukinsa": {
    "checked": "2026-12-01",
@@ -734,56 +754,64 @@
    "verdict": "CONFIRMED",
    "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
    "by": "manual",
-   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date."
+   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date.",
+   "sig": "d3ef7f53583350ad"
   },
   "readout_vstm_2027-12-31": {
    "checked": "2026-12-16",
    "verdict": "CONFIRMED",
    "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
    "by": "manual",
-   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date."
+   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date.",
+   "sig": "148c5ab2d73f82e6"
   },
   "readout_vstm_2027-06-30-vs7375": {
    "checked": "2026-12-16",
    "verdict": "CONFIRMED",
    "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
    "by": "manual",
-   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date."
+   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date.",
+   "sig": "427e4cffde5b29bf"
   },
   "readout_vstm_2027-12-31-vs7375": {
    "checked": "2026-12-16",
    "verdict": "CONFIRMED",
    "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
    "by": "manual",
-   "note": "Dec 15, 2026 release re-read: Jan 22, 2027 LBA537 presents preliminary TARGET-D 101 data in previously treated KRAS G12D mPDAC (own row readout_vstm_2027-01-22). The release states no change to this guidance; re-check after Jan 22."
+   "note": "Dec 15, 2026 release re-read: Jan 22, 2027 LBA537 presents preliminary TARGET-D 101 data in previously treated KRAS G12D mPDAC (own row readout_vstm_2027-01-22). The release states no change to this guidance; re-check after Jan 22.",
+   "sig": "e6d67f970babe9de"
   },
   "readout_vstm_2027-03-31": {
    "checked": "2026-12-16",
    "verdict": "CONFIRMED",
    "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
    "by": "manual",
-   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date."
+   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date.",
+   "sig": "cadd84d13352cdda"
   },
   "readout_vstm_2027-12-31-avutometin": {
    "checked": "2026-12-16",
    "verdict": "CONFIRMED",
    "source": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
    "by": "manual",
-   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date."
+   "note": "Dec 15, 2026 ASCO GI release re-read: covers only the Jan 22, 2027 TARGET-D 101 LBA537 and RAMP 205 poster; no change to this row's date.",
+   "sig": "c56b6b87d2873e05"
   },
   "readout_alny_2027-02-28": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=685020",
    "by": "manual",
-   "note": "ASH 2026 abstract #882 re-read: notes ALN-6400 is in Phase 2 HHT (InsigHHT) with no new timing; February 2027 guidance stands."
+   "note": "ASH 2026 abstract #882 re-read: notes ALN-6400 is in Phase 2 HHT (InsigHHT) with no new timing; February 2027 guidance stands.",
+   "sig": "8759b0b268ab9be1"
   },
   "readout_alny_2027-02-28-aln2232": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=685020",
    "by": "manual",
-   "note": "ASH 2026 abstract #882 re-read: no mention of ALN-2232; February 2027 guidance stands."
+   "note": "ASH 2026 abstract #882 re-read: no mention of ALN-2232; February 2027 guidance stands.",
+   "sig": "f70196d1b7c45efc"
   },
   "readout_alny_2026-12-15": {
    "checked": "2026-11-17",
@@ -825,14 +853,16 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395175/0/en/rapport-therapeutics-reports-third-quarter-2026-financials-and-provides-business-update.html",
    "by": "manual",
-   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
+   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged",
+   "sig": "219e1ff54d5bbee0"
   },
   "readout_rapp_2027-12-31": {
    "checked": "2026-11-25",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395175/0/en/rapport-therapeutics-reports-third-quarter-2026-financials-and-provides-business-update.html",
    "by": "manual",
-   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
+   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged",
+   "sig": "aad28c4368165897"
   },
   "readout_zbio_2026-12-31": {
    "checked": "2026-11-17",
@@ -881,7 +911,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/09/3418093/34323/en/roivant-provides-key-updates-at-2026-investor-day-including-early-positive-data-from-phactor-study-completed-enrollment-of-graves-disease-program-for-imvt-1402-and-path-to-6-new-la.html",
    "by": "manual",
-   "note": "Roivant Investor Day Dec 9 2026: CIDP potentially registrational trial timeline 'remain on track'; no new date, row stays 2028"
+   "note": "Roivant Investor Day Dec 9 2026: CIDP potentially registrational trial timeline 'remain on track'; no new date, row stays 2028",
+   "sig": "e1fb261b7f35cf4d"
   },
   "readout_mirm_2027-03-31": {
    "checked": "2026-11-17",
@@ -993,7 +1024,8 @@
     "source": "https://www.globenewswire.com/news-release/2026/09/24/3368112/7767/en/medicinova-announces-completion-of-last-patient-last-visit-in-the-double-blind-portion-of-the-phase-2b-3-combat-als-trial-of-mn-166-ibudilast.html",
     "by": "red team 2026-11-17",
     "note": "Cited 2026-09-24 release contains 'MediciNova expects to report topline results from the double-blind portion of the study by the end of 2026.' verbatim. Newer: CEO shareholder update 2026-10-12 says"
-   }
+   },
+   "sig": "5f416b4848c91f31"
   },
   "readout_phar_2026-11-30": {
    "checked": "2026-11-24",
@@ -1098,7 +1130,8 @@
     "source": "https://www.globenewswire.com/news-release/2026/11/02/3393699/0/en/syndax-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
     "by": "red team 2026-11-17",
     "note": "Q3 release 2026-11-02: 'The Company expects to publish safety and efficacy data from R/R NUP98r acute leukemia patients treated with revumenib in the fourth quarter of 2026.' Newsroom feed through 11-"
-   }
+   },
+   "sig": "014636c72c5cec4e"
   },
   "readout_enta_2026-12-31": {
    "checked": "2026-11-17",
@@ -1182,7 +1215,8 @@
     "source": "https://www.globenewswire.com/news-release/2026/11/10/3399334/0/en/cullinan-therapeutics-provides-corporate-update-and-reports-third-quarter-2026-financial-results.html",
     "by": "red team 2026-11-17",
     "note": "Cullinan Q3 release 2026-11-10 verbatim: 'CLN-978 (CD19 TCE) multi-dose regimen data in SLE, RA, and Sjögren's disease will be shared in December' and 'In a December webcast, the Company will share da"
-   }
+   },
+   "sig": "a85bd22f59fd562e"
   },
   "readout_cgem_2026-12-13": {
    "checked": "2026-12-08",
@@ -1224,7 +1258,8 @@
     "source": "https://www.newswire.com/news/moderna-outlines-next-phase-of-growth-at-analyst-day-22888276",
     "by": "red team 2026-11-17",
     "note": "Moderna Analyst Day release (Newswire.com, Moderna's own, 2026-11-12) verbatim: 'Moderna expects a registrational study readout in late 2026.' Q3 8-K exhibit (11-06) says 'pivotal data expected in 202"
-   }
+   },
+   "sig": "1bf63e6c85ccb0d5"
   },
   "readout_mrna_2026-12-12": {
    "checked": "2026-12-08",
@@ -1343,7 +1378,8 @@
     "source": "https://www.prnewswire.com/news-releases/regenxbio-reports-third-quarter-2026-financial-results-and-operational-highlights-302930190.html",
     "by": "red team 2026-11-17",
     "note": "REGENXBIO Q3 release (PRN 2026-11-05) bullet: 'Topline data from pivotal subretinal wet AMD studies, ATMOSPHERE® and ASCENT®, expected in Q4 2026'. REGENXBIO IR newsroom newest item is that 11-05 rele"
-   }
+   },
+   "sig": "1f859916f171bd53"
   },
   "readout_trxb_2027-12-31": {
    "checked": "2026-11-17",
@@ -1511,7 +1547,8 @@
     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398382/0/en/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update.html",
     "by": "red team 2026-11-17",
     "note": "'An update on the study is expected later this year.' verbatim in Compass Q3 release (11-09), CTX-10726 dose-escalation; CEO: 'Updates from the dose-escalation study of CTX-10726 are also expected on"
-   }
+   },
+   "sig": "390c2c13ef9e8ac5"
   },
   "readout_cmpx_2027-12-31": {
    "checked": "2026-11-17",
@@ -1686,21 +1723,24 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/24/3409238/0/en/harmony-biosciences-to-present-new-18-month-open-label-extension-data-from-the-epx-100-phase-3-dravet-syndrome-trial-at-the-2026-american-epilepsy-society-annual-meeting.html",
    "by": "manual",
-   "note": "Re-read the HRMY 2026-11-24 release (AES OLE poster): it gives no timing for this item, so the row's 2026-11-04 source stands."
+   "note": "Re-read the HRMY 2026-11-24 release (AES OLE poster): it gives no timing for this item, so the row's 2026-11-04 source stands.",
+   "sig": "a3f5b95edf2bd151"
   },
   "readout_hrmy_2027-12-31": {
    "checked": "2026-11-26",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/24/3409238/0/en/harmony-biosciences-to-present-new-18-month-open-label-extension-data-from-the-epx-100-phase-3-dravet-syndrome-trial-at-the-2026-american-epilepsy-society-annual-meeting.html",
    "by": "manual",
-   "note": "Re-read the HRMY 2026-11-24 release (AES OLE poster): it gives no timing for this item, so the row's 2026-11-04 source stands."
+   "note": "Re-read the HRMY 2026-11-24 release (AES OLE poster): it gives no timing for this item, so the row's 2026-11-04 source stands.",
+   "sig": "7519a35df4b5504d"
   },
   "readout_hrmy_2027-12-31-epx100": {
    "checked": "2026-11-26",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/24/3409238/0/en/harmony-biosciences-to-present-new-18-month-open-label-extension-data-from-the-epx-100-phase-3-dravet-syndrome-trial-at-the-2026-american-epilepsy-society-annual-meeting.html",
    "by": "manual",
-   "note": "Re-read the HRMY 2026-11-24 release (AES OLE poster): it gives no timing for this item, so the row's 2026-11-04 source stands."
+   "note": "Re-read the HRMY 2026-11-24 release (AES OLE poster): it gives no timing for this item, so the row's 2026-11-04 source stands.",
+   "sig": "290343ff6f4ebfca"
   },
   "readout_hrmy_2026-12-31": {
    "checked": "2026-11-27",
@@ -1728,7 +1768,8 @@
     "source": "https://ir.biohaven.com/news-releases/news-release-details/biohaven-reports-recent-business-developments-and-third-quarter",
     "by": "red team 2026-11-17",
     "note": "Biohaven Q3 release 2026-10-29 (IR copy) contains 'RISE 3 topline data for our Kv7 activator opakalim remain on track for the second half of 2026' verbatim. Biohaven press list shows newest item 2026-"
-   }
+   },
+   "sig": "808b9877318f6167"
   },
   "readout_bhvn_2027-12-31": {
    "checked": "2026-11-17",
@@ -1896,21 +1937,24 @@
     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398912/33485/en/xenon-reports-q3-2026-financial-results-and-provides-business-update.html",
     "by": "manual",
     "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
-   }
+   },
+   "sig": "deec19e5411a720b"
   },
   "readout_xene_2027-12-31": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/01/3413416/33485/en/xenon-announces-fda-acceptance-of-new-drug-application-for-azetukalner-as-a-treatment-for-focal-seizures.html",
    "by": "manual",
-   "note": "Xenon Dec 1, 2026 azetukalner NDA release re-read: no mention of NBI-921355 or its timing, so the row stands."
+   "note": "Xenon Dec 1, 2026 azetukalner NDA release re-read: no mention of NBI-921355 or its timing, so the row stands.",
+   "sig": "4c218260baf2516f"
   },
   "readout_canf_2027-03-31": {
    "checked": "2026-11-27",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/18/3405528/0/en/can-fite-pivotal-phase-iii-psoriasis-study-under-an-fda-and-ema-agreed-protocol-all-patients-completed-dosing-and-interim-analysis-expected-q1-2027.html",
    "by": "manual",
-   "note": "Can-Fite release Nov 18, 2026: first 247 patients completed treatment; interim analysis expected Q1 2027. Row stands."
+   "note": "Can-Fite release Nov 18, 2026: first 247 patients completed treatment; interim analysis expected Q1 2027. Row stands.",
+   "sig": "3c4b1f997835ede4"
   },
   "readout_crdf_2026-12-13": {
    "checked": "2026-12-09",
@@ -1994,7 +2038,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402156/0/en/erasca-reports-third-quarter-2026-business-updates-and-financial-results.html",
    "by": "manual",
-   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged"
+   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged",
+   "sig": "7eebbdc06d391103"
   },
   "readout_eras_2027-06-30-eras0015": {
    "checked": "2026-11-17",
@@ -2064,14 +2109,16 @@
    "verdict": "HELD",
    "source": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
    "by": "manual",
-   "note": "Dec 10 2026 release read by independent check: no mention of GOBLET Cohort 4; date neither changed nor reaffirmed, row held as is"
+   "note": "Dec 10 2026 release read by independent check: no mention of GOBLET Cohort 4; date neither changed nor reaffirmed, row held as is",
+   "sig": "ec246a99a6bac0da"
   },
   "readout_oncy_2027-06-30": {
    "checked": "2026-12-11",
    "verdict": "HELD",
    "source": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
    "by": "manual",
-   "note": "Dec 10 2026 release read by independent check: no mention of GOBLET Cohort 5; row held as is"
+   "note": "Dec 10 2026 release read by independent check: no mention of GOBLET Cohort 5; row held as is",
+   "sig": "a26049e23baf9532"
   },
   "readout_oncy_2026-12-31-pelareorep": {
    "checked": "2026-12-11",
@@ -2162,7 +2209,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
    "by": "manual",
-   "note": "Dec 15 release read: elsunersen/EMBRAVE3 not mentioned; 2027 guidance unchanged."
+   "note": "Dec 15 release read: elsunersen/EMBRAVE3 not mentioned; 2027 guidance unchanged.",
+   "sig": "dfbc3d4c506b7194"
   },
   "readout_tngx_2027-01-31": {
    "checked": "2026-11-17",
@@ -2218,7 +2266,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma-302952133.html",
    "by": "manual",
-   "note": "IDEAYA Nov 30, 2026 darovasertib NDA release re-read: no mention of IDE034 or its timing, so the row stands."
+   "note": "IDEAYA Nov 30, 2026 darovasertib NDA release re-read: no mention of IDE034 or its timing, so the row stands.",
+   "sig": "9f5d8b410241e746"
   },
   "readout_ird_2027-06-30": {
    "checked": "2026-11-17",
@@ -2498,14 +2547,16 @@
     "source": "https://www.globenewswire.com/news-release/2026/11/12/3402170/0/en/alumis-reports-third-quarter-2026-financial-results-and-highlights-recent-business-updates.html",
     "by": "red team 2026-11-25",
     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   }
+   },
+   "sig": "2c5a62bad5a3a60b"
   },
   "readout_alxo_2027-12-31": {
    "checked": "2026-12-08",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/07/3416840/0/en/alx-oncology-to-host-kol-webinar-highlighting-initial-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors-on-december-8-2026.html",
    "by": "manual",
-   "note": "ALXO's Dec 7, 2026 release (read in full) is about the ALX2004 Phase 1 webinar on Dec 8 only; it says nothing on ASPEN-09-Breast timing, so the 2027 window from the Nov 16 Q3 release stands."
+   "note": "ALXO's Dec 7, 2026 release (read in full) is about the ALX2004 Phase 1 webinar on Dec 8 only; it says nothing on ASPEN-09-Breast timing, so the 2027 window from the Nov 16 Q3 release stands.",
+   "sig": "b0eeef43a73da31c"
   },
   "readout_alxo_2026-12-31": {
    "checked": "2026-12-02",
@@ -2631,7 +2682,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/14/3421189/29446/en/biocryst-to-host-conference-call-to-report-early-clinical-data-from-the-ongoing-study-of-bcx17725-in-netherton-syndrome-on-december-16.html",
    "by": "manual",
-   "note": "Dec 14 release (BCX17725 call) read: navenibart/ALPHA-ORBIT not mentioned; Q3 2027 unchanged."
+   "note": "Dec 14 release (BCX17725 call) read: navenibart/ALPHA-ORBIT not mentioned; Q3 2027 unchanged.",
+   "sig": "a6fbc99b372f2666"
   },
   "readout_bcrx_2026-12-31": {
    "checked": "2026-12-09",
@@ -2771,7 +2823,8 @@
     "source": "https://www.globenewswire.com/news-release/2026/11/15/3403093/0/en/cocrystal-pharma-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
     "by": "red team 2026-11-25",
     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   }
+   },
+   "sig": "dffeda5aade4c275"
   },
   "readout_crsp_2026-12-31": {
    "checked": "2026-12-16",
@@ -2785,7 +2838,8 @@
     "source": "https://www.globenewswire.com/news-release/2026/11/2/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
     "by": "red team 2026-11-25",
     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   }
+   },
+   "sig": "fa6ac8fc4e5d0a23"
   },
   "readout_crsp_2026-12-31-zugocabtag": {
    "checked": "2026-12-10",
@@ -2946,7 +3000,8 @@
    "verdict": "HELD",
    "source": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-announces-late-breaking-oral-presentation",
    "by": "manual",
-   "note": "Dec 7 2026 release (bitopertin APOLLO ASH LBA) read: no mention of selcodebart or any 2027 timing; row held as is"
+   "note": "Dec 7 2026 release (bitopertin APOLLO ASH LBA) read: no mention of selcodebart or any 2027 timing; row held as is",
+   "sig": "54d5bbf08df1bb8b"
   },
   "readout_iva_2026-12-31": {
    "checked": "2026-12-09",
@@ -2987,7 +3042,8 @@
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
     "by": "red team 2026-11-25"
-   }
+   },
+   "sig": "fb95528c38e6860b"
   },
   "readout_jspr_2026-12-31-briquilima": {
    "checked": "2026-12-02",
@@ -3183,7 +3239,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
    "by": "manual",
-   "note": "Dec 15 release read: PRAX-215 not mentioned; 2027 guidance unchanged."
+   "note": "Dec 15 release read: PRAX-215 not mentioned; 2027 guidance unchanged.",
+   "sig": "8eb7739a9bceb63e"
   },
   "readout_vygr_2027-03-31": {
    "checked": "2026-11-25",
@@ -3449,7 +3506,8 @@
     "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
     "by": "red team 2026-11-25",
     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   }
+   },
+   "sig": "1946a7efe92bf6c0"
   },
   "readout_wve_2027-12-31": {
    "checked": "2026-11-25",
@@ -3470,7 +3528,8 @@
     "source": "https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-reports-third-quarter-2026-financial-results",
     "by": "red team 2026-11-25",
     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   }
+   },
+   "sig": "07e74c7f04a9007d"
   },
   "readout_xers_2028-12-31": {
    "checked": "2026-11-25",
@@ -3554,49 +3613,56 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398958/0/en/zentalis-pharmaceuticals-reports-third-quarter-2026-financial-results-and-business-updates.html",
    "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked.",
+   "sig": "4f7929507ca76e42"
   },
   "readout_sabs_2027-12-31": {
    "checked": "2026-11-26",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396298/0/en/sab-bio-reports-q3-2026-financial-results-and-provides-business-highlights.html",
    "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked.",
+   "sig": "0fb8b738172b6476"
   },
   "readout_anro_2027-06-30": {
    "checked": "2026-11-26",
    "verdict": "CONFIRMED",
    "source": "https://www.businesswire.com/news/home/20261110590023/en/Alto-Neuroscience-Reports-Third-Quarter-2026-Financial-Results-and-Recent-Business-Highlights/",
    "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked.",
+   "sig": "2ccda54a161c8b50"
   },
   "readout_anro_2027-12-31": {
    "checked": "2026-11-26",
    "verdict": "CONFIRMED",
    "source": "https://www.businesswire.com/news/home/20261110590023/en/Alto-Neuroscience-Reports-Third-Quarter-2026-Financial-Results-and-Recent-Business-Highlights/",
    "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked.",
+   "sig": "01cd39771b14c560"
   },
   "readout_anro_2027-12-31-alto207": {
    "checked": "2026-11-26",
    "verdict": "CONFIRMED",
    "source": "https://www.businesswire.com/news/home/20261110590023/en/Alto-Neuroscience-Reports-Third-Quarter-2026-Financial-Results-and-Recent-Business-Highlights/",
    "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked.",
+   "sig": "8220de831f0ecd1f"
   },
   "readout_ngne_2027-12-31": {
    "checked": "2026-11-26",
    "verdict": "CONFIRMED",
    "source": "https://www.businesswire.com/news/home/20261109901272/en/Neurogene-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Updates/",
    "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked.",
+   "sig": "106b32c33d4fa0a2"
   },
   "readout_help_2027-12-31": {
    "checked": "2026-11-26",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/16/3403358/0/en/helus-pharma-announces-positive-topline-results-from-phase-3-approach-study-evaluating-hlp003-as-adjunctive-treatment-in-major-depressive-disorder.html",
    "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked.",
+   "sig": "298ec3b827ac483d"
   },
   "readout_imtx_2027-06-30": {
    "checked": "2026-11-26",
@@ -3708,14 +3774,16 @@
    "verdict": "CONFIRMED",
    "source": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-host-conference-call-report-week-52-data-orka",
    "by": "manual",
-   "note": "Oruka's Dec 11, 2026 release (read on ir.orukatx.com 2026-12-13) is only the EVERLAST-A week 52 call notice for Dec 14; it says nothing new on this readout, so the Nov 9, 2026 guidance stands."
+   "note": "Oruka's Dec 11, 2026 release (read on ir.orukatx.com 2026-12-13) is only the EVERLAST-A week 52 call notice for Dec 14; it says nothing new on this readout, so the Nov 9, 2026 guidance stands.",
+   "sig": "2367687598e3dee1"
   },
   "readout_orka_2027-03-31": {
    "checked": "2026-12-13",
    "verdict": "CONFIRMED",
    "source": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-host-conference-call-report-week-52-data-orka",
    "by": "manual",
-   "note": "Oruka's Dec 11, 2026 release (read on ir.orukatx.com 2026-12-13) is only the EVERLAST-A week 52 call notice for Dec 14; it says nothing new on this readout, so the Nov 9, 2026 guidance stands."
+   "note": "Oruka's Dec 11, 2026 release (read on ir.orukatx.com 2026-12-13) is only the EVERLAST-A week 52 call notice for Dec 14; it says nothing new on this readout, so the Nov 9, 2026 guidance stands.",
+   "sig": "94cce46932680f89"
   },
   "readout_rlay_2026-12-14": {
    "checked": "2026-12-03",
@@ -3757,7 +3825,8 @@
    "verdict": "CONFIRMED",
    "source": "https://globenewswire.com/news-release/2026/12/07/3416181/0/en/monte-rosa-therapeutics-announces-first-patients-enrolled-in-gemini-1-a-phase-2-study-of-mrt-8102-in-patients-with-gout.html",
    "by": "manual",
-   "note": "Monte Rosa Dec 7, 2026 GEMINI-1 release re-read: no mention of MRT-2359 timing, so the row stands."
+   "note": "Monte Rosa Dec 7, 2026 GEMINI-1 release re-read: no mention of MRT-2359 timing, so the row stands.",
+   "sig": "ecee06f6a1354c47"
   },
   "readout_glue_2026-12-31": {
    "checked": "2026-11-26",
@@ -3834,35 +3903,40 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
    "by": "manual",
-   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline"
+   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
+   "sig": "a751acc51863adab"
   },
   "readout_dnth_2027-12-31": {
    "checked": "2026-12-08",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
    "by": "manual",
-   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline"
+   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
+   "sig": "39663ce099fe4416"
   },
   "readout_dnth_2028-12-31-clasepruba": {
    "checked": "2026-12-08",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
    "by": "manual",
-   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline"
+   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
+   "sig": "5261a576079d533e"
   },
   "readout_dnth_2027-03-31": {
    "checked": "2026-12-08",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
    "by": "manual",
-   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline"
+   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
+   "sig": "f32be736fb1a554e"
   },
   "readout_dnth_2027-12-31-dnth212": {
    "checked": "2026-12-08",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
    "by": "manual",
-   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline"
+   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
+   "sig": "78d180640c21e3f0"
   },
   "readout_crvs_2027-03-31": {
    "checked": "2026-11-26",
@@ -3904,14 +3978,16 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/15/3421937/37704/en/cytomx-therapeutics-to-present-interim-phase-1-data-for-varsetatug-masetecan-varseta-m-in-metastatic-colorectal-cancer-at-the-2027-asco-gastrointestinal-cancers-symposium.html",
    "by": "manual",
-   "note": "Dec 15 release (ASCO GI) read: bevacizumab combination not mentioned; 1H 2027 unchanged."
+   "note": "Dec 15 release (ASCO GI) read: bevacizumab combination not mentioned; 1H 2027 unchanged.",
+   "sig": "20d91437bca9f21e"
   },
   "readout_ctmx_2027-06-30-cx801": {
    "checked": "2026-12-16",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/15/3421937/37704/en/cytomx-therapeutics-to-present-interim-phase-1-data-for-varsetatug-masetecan-varseta-m-in-metastatic-colorectal-cancer-at-the-2027-asco-gastrointestinal-cancers-symposium.html",
    "by": "manual",
-   "note": "Dec 15 release read: CX-801 described, no new timing; first half of 2027 unchanged."
+   "note": "Dec 15 release read: CX-801 described, no new timing; first half of 2027 unchanged.",
+   "sig": "3264f2b15ef186ef"
   },
   "readout_sgmt_2027-12-31": {
    "checked": "2026-11-26",
@@ -3939,7 +4015,8 @@
     "source": "https://www.globenewswire.com/news-release/2026/11/04/3395208/0/en/newamsterdam-pharma-provides-corporate-update-and-reports-third-quarter-financial-results.html",
     "by": "red team 2026-11-26",
     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   }
+   },
+   "sig": "572ac1563aad03d6"
   },
   "readout_sana_2027-12-31": {
    "checked": "2026-11-26",
@@ -4457,7 +4534,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/09/3418712/0/en/aligos-therapeutics-announces-strategic-prioritization-of-its-clinical-hbv-portfolio-including-pevifoscorvir-sodium-and-alg-170675.html",
    "by": "manual",
-   "note": "Aligos Dec 9, 2026 release: capital directed to B-SUPREME, 'topline data expected in Q3 2027'. Matches the row."
+   "note": "Aligos Dec 9, 2026 release: capital directed to B-SUPREME, 'topline data expected in Q3 2027'. Matches the row.",
+   "sig": "b57b4d3648d0cdbd"
   },
   "readout_hcwb_2027-03-31": {
    "checked": "2026-11-26",
@@ -4772,7 +4850,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/09/3418718/0/en/cervomed-announces-2027-strategic-priorities-and-anticipated-milestones.html",
    "by": "manual",
-   "note": "CervoMed Dec 9, 2026 release: initial 24-week nfvPPA Phase 2a data in an oral presentation at AD/PD in Barcelona in March 2027. Matches the row's March 2027 AD/PD timing."
+   "note": "CervoMed Dec 9, 2026 release: initial 24-week nfvPPA Phase 2a data in an oral presentation at AD/PD in Barcelona in March 2027. Matches the row's March 2027 AD/PD timing.",
+   "sig": "68c1a573d2630186"
   },
   "readout_bmy_2026-12-12": {
    "checked": "2026-11-26",
@@ -4989,7 +5068,8 @@
     "source": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069115/q32026earningsrelease_final.htm",
     "by": "red team 2026-11-26",
     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   }
+   },
+   "sig": "f973faf15ed8cc47"
   },
   "readout_dtil_2027-06-30": {
    "checked": "2026-11-26",
@@ -5045,7 +5125,8 @@
    "verdict": "HELD",
    "source": "https://investors.molecularpartners.com/news-releases/news-release-details/molecular-partners-launches-pentrix-bio-advance-mp0533-acute",
    "by": "manual",
-   "note": "Dec 10 2026 release read by independent check: MP0712 mentioned in passing with no timing; row held as is"
+   "note": "Dec 10 2026 release read by independent check: MP0712 mentioned in passing with no timing; row held as is",
+   "sig": "4d6f2847ba58e51c"
   },
   "readout_moln_2026-12-31": {
    "checked": "2026-12-11",
@@ -5234,7 +5315,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation",
    "by": "manual",
-   "note": "Gilead Dec 1, 2026 Biktarvy pediatric release re-read in full: it does not mention this program, so the row stands."
+   "note": "Gilead Dec 1, 2026 Biktarvy pediatric release re-read in full: it does not mention this program, so the row stands.",
+   "sig": "3e1badb9041b0e3b"
   },
   "readout_incy_2027-03-31": {
    "checked": "2026-11-26",
@@ -5325,161 +5407,184 @@
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "c8b9bc751ed9e777"
   },
   "readout_azn_2027-06-30-datopotama": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "1b25bfb63b6888d4"
   },
   "readout_azn_2027-06-30-datopotama-2": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "49ef287b83c62590"
   },
   "readout_azn_2027-06-30-datopotama-3": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "79d5b622bcb71272"
   },
   "readout_azn_2027-06-30-trastuzuma": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "749c86328dd5d5b0"
   },
   "readout_azn_2027-06-30-sonesitatu": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "840900102dd81da6"
   },
   "readout_azn_2027-12-31": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "61a43d8fd4494dc2"
   },
   "readout_azn_2027-12-31-datopotama": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "ebef281ecacd0182"
   },
   "readout_azn_2027-12-31-datopotama-2": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "94541b3a9abf30b4"
   },
   "readout_azn_2027-12-31-trastuzuma": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "de2ee4054e510d9c"
   },
   "readout_azn_2027-12-31-camizestra": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "cc3cd8dff25f9c5b"
   },
   "readout_azn_2027-12-31-durvalumab": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "5cf5764fb7eb4d15"
   },
   "readout_azn_2027-12-31-durvalumab-2": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "0230678b28d6befd"
   },
   "readout_azn_2027-12-31-capivasert": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "bc15b04561170006"
   },
   "readout_azn_2027-12-31-puxitatug": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "b7363e18639c5928"
   },
   "readout_azn_2027-12-31-saruparib": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "0cc354e32a95965b"
   },
   "readout_azn_2027-12-31-volrustomi": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "160cf32d9efeee31"
   },
   "readout_azn_2027-12-31-volrustomi-2": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "94924d080de7962c"
   },
   "readout_azn_2027-12-31-rilvegosto": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "1f28f4fd30fbb282"
   },
   "readout_azn_2027-12-31-surovatami": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "c7cef03349d027e0"
   },
   "readout_azn_2027-12-31-saruparib-2": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "5a4561971aad3e4e"
   },
   "readout_azn_2027-06-30-laroprovst": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "957a7293f3fd7161"
   },
   "readout_azn_2027-06-30-acalabruti": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check."
+   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "sig": "e28abb9949fc41d5"
   },
   "readout_nvo_2027-12-31": {
    "checked": "2026-11-26",
@@ -5570,35 +5675,40 @@
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0741f.htm",
    "by": "manual",
-   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands."
+   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands.",
+   "sig": "5a6584b98f888d47"
   },
   "readout_gsk_2027-06-30-gsk116": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0741f.htm",
    "by": "manual",
-   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands."
+   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands.",
+   "sig": "c3e603ba5be18003"
   },
   "readout_gsk_2027-12-31": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0741f.htm",
    "by": "manual",
-   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands."
+   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands.",
+   "sig": "bc1a916307ccd1f5"
   },
   "readout_gsk_2027-12-31-velzatinib": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0741f.htm",
    "by": "manual",
-   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands."
+   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands.",
+   "sig": "3e2f5f1280ed478b"
   },
   "readout_gsk_2027-12-31-cabotegrav": {
    "checked": "2026-12-11",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0741f.htm",
    "by": "manual",
-   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands."
+   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands.",
+   "sig": "01dcb144012968a7"
   },
   "readout_ucbjy_2027-06-30": {
    "checked": "2026-11-26",
@@ -5717,7 +5827,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html",
    "by": "manual",
-   "note": "Newer release is a conference-presentation announcement and states nothing on this row's date (read 2026-12-02)."
+   "note": "Newer release is a conference-presentation announcement and states nothing on this row's date (read 2026-12-02).",
+   "sig": "01bfd5306cd243f0"
   },
   "readout_vtrs_2027-06-30": {
    "checked": "2026-11-26",
@@ -5857,7 +5968,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.businesswire.com/news/home/20261117573732/en/Bristol-Myers-Squibb-Presents-First-Clinical-Data-from-Two-Phase-3-Studies-in-the-ADEPT-Program-Evaluating-KarXT-for-Psychosis-Associated-with-Alzheimer%E2%80%99s-Disease/",
    "by": "manual",
-   "note": "BMS CTAD release (Nov 17-18): only ADEPT-1 open-label lead-in and ADEPT-3 extension data; double-blind periods remain blinded, so the 2027 pivotal-data row stands"
+   "note": "BMS CTAD release (Nov 17-18): only ADEPT-1 open-label lead-in and ADEPT-3 extension data; double-blind periods remain blinded, so the 2027 pivotal-data row stands",
+   "sig": "1b3e4b4b1ae68ccb"
   },
   "readout_bmy_2027-12-31-xanomeline-2": {
    "checked": "2026-11-26",
@@ -5983,7 +6095,8 @@
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
    "by": "manual",
-   "note": "AbbVie Dec 7, 2026 ASH release re-read: hematology only, no mention of lutikizumab or INTREPID. Independent check."
+   "note": "AbbVie Dec 7, 2026 ASH release re-read: hematology only, no mention of lutikizumab or INTREPID. Independent check.",
+   "sig": "98cac18d8328adc3"
   },
   "readout_nvs_2027-06-30": {
    "checked": "2026-11-26",
@@ -7761,7 +7874,8 @@
    "verdict": "CONFIRMED",
    "source": "https://ir.unicycive.com/news/detail/130/unicycive-therapeutics-announces-third-quarter-2026",
    "by": "manual",
-   "note": "Q1 2027 recheck 2026-12-13: company release dated November 16, 2026 restates the date; nothing newer found."
+   "note": "Q1 2027 recheck 2026-12-13: company release dated November 16, 2026 restates the date; nothing newer found.",
+   "sig": "8c7d6a6bc011f4ec"
   },
   "readout_annx_2027-09-30": {
    "checked": "2026-12-16",
