@@ -93,8 +93,8 @@ gated = {"checks": dict(LEDGER), "sweep": {"last": "2026-12-15", "held": held}}
 rc, out, after = run(["--sweep", "--today", TODAY.isoformat()], gated)
 check(rc == 0, f"gated sweep exit {rc}")
 check("confirmed automatically" in out, "gated sweep lacks the tally line the workflow greps for")
-check(R.SWEEP_MARK in out and "  mid [AAA]" in out, "gated sweep did not list the still-open held row with its marker")
-check("readout [AAA]" in out and "decided [AAA]" not in out and "gone [AAA]" not in out,
+check(R.SWEEP_MARK in out and "  HELD mid [AAA]" in out, "gated sweep did not list the still-open held row with its marker")
+check("HELD readout [AAA]" in out and "decided [AAA]" not in out and "gone [AAA]" not in out,
       "gated sweep listed a settled row or dropped an open one")
 check(after == gated, "a gated sweep changed the ledger")
 
@@ -109,7 +109,7 @@ check("last run 2026-12-15" not in out and "weekly sweep: 6 open date(s)" in out
 
 # --list-only (the late-evening build) reads nothing and still lists held rows, even with no sweep yet run
 rc, out, after = run(["--sweep", "--list-only", "--today", TODAY.isoformat()], {"checks": dict(LEDGER), "sweep": {"held": held, "held_since": "2026-12-15"}})
-check(rc == 0 and "  mid [AAA]" in out and "confirmed automatically" in out and after.get("sweep", {}).get("held") == held,
+check(rc == 0 and "  HELD mid [AAA]" in out and "confirmed automatically" in out and after.get("sweep", {}).get("held") == held,
       "--list-only did not list the held rows, or changed the ledger")
 rc, out, _ = run(["--sweep", "--list-only", "--today", TODAY.isoformat()], {"checks": {}})
 check(rc == 0 and R.SWEEP_MARK not in out and "confirmed automatically" in out, "--list-only with nothing held misbehaved")
@@ -127,7 +127,7 @@ def prow(i, days, name):
 
 
 E2E = [prow("ok_row", 60, "Zorvatinib"), prow("sig_row", 70, "Quelmastat"), prow("gone_row", 80, "Pravelinostat"),
-       prow("dark_row", 90, "Tomuvarsen")]
+       prow("dark_row", 90, "Tomuvarsen"), prow("blocked_row", 100, "Velostide")]
 
 
 def stub_run(args, ledger, rows=E2E, edgar=None, page=None):
@@ -154,19 +154,29 @@ def edgar_mix(r):
     return []
 
 
+def page_blocked(u):
+    return "<p>Checking your browser before accessing this site.</p>" if u.endswith("blocked_row") else page_mix(u)
+
+
 def page_mix(u):
-    return "<p>a page with no date on it at all, nothing quoted, nothing at all to see</p>" if u.endswith("gone_row") else PAGE
+    if u.endswith("gone_row"):
+        return "<p>Pravelinostat: an updated page that no longer gives the March date, nothing quoted.</p>"
+    if u.endswith("dark_row"):
+        return "<p>Checking your browser before accessing this site.</p>"      # a block page, not the company's
+    return PAGE
 
 
-rc, out, led = stub_run(["--sweep", "--today", TODAY.isoformat()], {"checks": {}}, edgar=edgar_mix, page=page_mix)
+rc, out, led = stub_run(["--sweep", "--today", TODAY.isoformat()], {"checks": {}}, edgar=edgar_mix, page=page_blocked)
 c = led["checks"]
 check(set(c) == {"ok_row"}, f"the sweep wrote ledger entries for {sorted(c)} (want only the confirmed row)")
 e = c.get("ok_row") or {}
 check(e.get("verdict") == "CONFIRMED" and e.get("by") == R.BY and e.get("sig") and e.get("checked") == TODAY.isoformat(),
       f"confirmed entry is incomplete: {e}")
 held_ids = sorted(h["id"] for h in led["sweep"]["held"])
-check(held_ids == ["gone_row", "sig_row"], f"held for a person: {held_ids} (want the signal and the missing quote)")
-check(R.SWEEP_MARK in out and "sig_row [BBB]" in out and "gone_row [BBB]" in out, "the marker or a held row is missing")
+check(held_ids == ["gone_row", "sig_row"], f"held for a person: {held_ids} (want the signal and the missing quote; "
+      "a block page is not a missing quote)")
+check(R.SWEEP_MARK in out and "HELD sig_row [BBB]" in out and "HELD gone_row [BBB]" in out, "the marker or a held row is missing")
+check("CONFIRMED ok_row" not in out and "1 confirmed automatically" in out, "the sweep printed per-row CONFIRMED lines")
 check(led["sweep"].get("last") == TODAY.isoformat(), "one unsearchable row of four stopped the sweep from completing")
 
 # a person's earlier entry is kept under "prior"
@@ -196,10 +206,27 @@ check(led["sweep"].get("last") == "2026-12-01" and R.SWEEP_MARK in out and not l
       "an EDGAR outage advanced the sweep, confirmed a row or raised nothing")
 rc, out, led = stub_run(["--sweep", "--today", TODAY.isoformat()], {"checks": {}}, edgar=down)
 check("last" not in led["sweep"], "a first sweep during an EDGAR outage was marked done")
+check(led["sweep"]["read"] == 4 and led["sweep"]["left"] == len(E2E) - 4, f"an EDGAR outage did not stop the sweep: {led['sweep']}")
 pl = {"checks": {"sig_row": {"checked": "2026-11-01"}}, "sweep": {"held": prior["sweep"]["held"], "held_since": "2026-12-01"}}
 rc, out, led = stub_run(["--sweep", "--today", TODAY.isoformat()], pl, edgar=down)
 check("sig_row [BBB]" in out and [h["id"] for h in led["sweep"]["held"]] == ["sig_row"],
       "a held row checked before it was held vanished after a sweep with no completed run")
+
+# 6. EDGAR: an answer that is not a search result is a failure, never "nothing found"; foreign annual reports count
+seen_urls = []
+for answer, ok in (('{"hits": {"total": {"value": 0}, "hits": []}}', True), ("{}", False), ('{"error": "busy"}', False),
+                   ('{"hits": null}', False)):
+    saved = R.get
+    R.get = lambda url, *a, **k: (seen_urls.append(url), answer)[1]
+    try:
+        R.newer_filings(E2E[0], 1234, "2026-12-01", "2026-12-18")
+        got = True
+    except Exception:
+        got = False
+    finally:
+        R.get = saved
+    check(got == ok, f"EDGAR answer {answer} was {'accepted' if got else 'refused'}")
+check(seen_urls and all("20-F" in u and "40-F" in u for u in seen_urls), "the EDGAR search leaves out 20-F or 40-F")
 
 if FAILS:
     print("FAIL -- weekly sweep:")

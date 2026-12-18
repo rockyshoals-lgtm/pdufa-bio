@@ -1606,12 +1606,20 @@ jobs:
               echo; echo "## Date re-check — open dates due in 30 days that could not be confirmed automatically"
               echo "(re-open the source, then record_date_check.py; the date guard blocks once a row is 14 days out)"
               echo '```'; cat recheck.txt 2>/dev/null || echo "(not run)"; echo '```'
-              echo; echo "## Weekly accuracy sweep -- open dates due in 31-400 days that a newer SEC filing names"
-              echo "(re-open the source, then record_date_check.py; a row stays listed here until it is re-read)"
-              echo '```'; cat sweep.txt 2>/dev/null || echo "(not run)"; echo '```'
+              echo; echo "## Weekly accuracy sweep -- open dates due in 31-400 days that need a person"
+              echo "(a newer document names the drug, or the source no longer carries its quote; re-open the source,"
+              echo " then record_date_check.py; a row stays listed until it is re-read. Confirmed rows are only counted.)"
+              echo '```'; { grep -E "WEEKLY SWEEP NEEDS A HUMAN|^  HELD |^weekly sweep:|confirmed automatically" sweep.txt 2>/dev/null || echo "(not run)"; } | head -c 20000; echo '```'
               echo; echo "## PDUFA evidence re-read -- an application-type or filed-indication quote is no longer on its page"
               echo '```'; cat evidence.txt 2>/dev/null || echo "(not run)"; echo '```'
             } > issue.md
+            # 2026-12-18 (red team): GitHub refuses an issue body over 65,536 characters, and a refused body
+            # means the whole review issue goes stale. Cut it short with a note rather than lose it.
+            if [ "$(wc -c < issue.md)" -gt 60000 ]; then
+              head -c 60000 issue.md > issue_cut.md
+              printf '\n```\n\n(cut at 60,000 characters; the full logs are in this run of the workflow)\n' >> issue_cut.md
+              mv issue_cut.md issue.md
+            fi
             # 2026-11-18: the "reconciliation" label never existed in this repo, so every create failed
             # ("could not add label") and no review issue was ever opened. No label now, and one open
             # review issue is kept up to date instead of a new one every run.
