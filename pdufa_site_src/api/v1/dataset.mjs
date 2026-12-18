@@ -12955,15 +12955,15 @@ export default [
   "id": "readout_sls_2026-12-31",
   "t": "SLS",
   "company": "SELLAS Life Sciences Group, Inc.",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-14",
+  "dp": "day",
   "name": "SLS009 (tambiciclib) Phase 2 preliminary topline",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402212/0/en/sellas-life-sciences-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420712/0/en/sellas-life-sciences-announces-positive-preliminary-phase-2-data-showing-sls009-in-combination-with-azacitidine-venetoclax-more-than-doubled-response-rate-in-newly-diagnosed-tp53-m.html",
+  "ua": "2026-12-18T17:00:00Z",
   "_d": {
    "nct_id": {
     "nct": "NCT04588922",
@@ -12988,7 +12988,20 @@ export default [
    "guided_window": "2026-Q4",
    "guided_label": "Q4 2026",
    "readout_described": "Phase 2 preliminary topline",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. SELLAS Q3 release 2026-11-12 headline contains both spans verbatim (SLS009 1L AML preliminary topline Q4 2026). Newer SLS release 2026-11-17 is REGAL/GPS Phase 3 topline, not SLS009; no change to SLS009 timing."
+   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. SELLAS Q3 release 2026-11-12 headline contains both spans verbatim (SLS009 1L AML preliminary topline Q4 2026). Newer SLS release 2026-11-17 is REGAL/GPS Phase 3 topline, not SLS009; no change to SLS009 timing.",
+   "date_history": [
+    {
+     "date": "2026-12-31",
+     "note": "created from the company's own statement (press release 2026-11-12, Q4 2026)"
+    },
+    {
+     "date": "2026-12-14",
+     "changed": "2026-12-18",
+     "why": "The company's release of 2026-12-14 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (quarter)."
+    }
+   ],
+   "review": "SELLAS Life Sciences Group, Inc. reported this readout on 2026-12-14: \u201cSELLAS Life Sciences Announces Positive Preliminary Phase 2 Data Showing SLS009 In Combination with Azacitidine/Venetoclax More Than Doubled Response Rate in Newly Diagnosed TP53-Mutated AML\u201d (company press release (GlobeNewswire)).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420712/0/en/sellas-life-sciences-announces-positive-preliminary-phase-2-data-showing-sls009-in-combination-with-azacitidine-venetoclax-more-than-doubled-response-rate-in-newly-diagnosed-tp53-m.html"
   },
   "dm": "2026-12"
  },
