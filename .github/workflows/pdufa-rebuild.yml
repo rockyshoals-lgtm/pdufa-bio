@@ -1477,15 +1477,19 @@ jobs:
 
       # 2026-12-18 (upkeep moved off Claude routines, piece 5): the weekly accuracy sweep. The same re-read and the
       # same rules as the step above, over the open dates due in 31-400 days, least recently checked first, for up
-      # to 20 minutes, at most once every 6 days (the ledger's "sweep" entry; a missed build just runs it next
+      # to 15 minutes, at most once every 6 days (the ledger's "sweep" entry; a missed build just runs it next
       # time). A CONFIRMED re-read is written to _date_checks.json; a row a newer SEC filing names goes to the
       # review issue and stays listed on later builds until it is re-read. Nothing on the site changes here.
       # Advisory, like the daily re-check: a network failure confirms nothing and never blocks the deploy.
       - name: "Weekly sweep: re-check open dates due in 31-400 days against their sources"
         continue-on-error: true
         timeout-minutes: 26
+        # It never starts in the last two hours of the Eastern day, so it cannot push a build across midnight
+        # (the midnight guard above allows 45 minutes): --list-only only lists the rows earlier sweeps left for a person.
         run: |
-          timeout 23m python -u recheck_upcoming_dates.py --sweep > sweep.txt 2>&1 || echo "*** WEEKLY SWEEP NEEDS A HUMAN - the sweep exited with an error or ran out of time (above) ***" >> sweep.txt
+          LATE=""
+          [ "$(TZ=America/New_York date +%-H)" -ge 22 ] && LATE="--list-only"
+          timeout 23m python -u recheck_upcoming_dates.py --sweep $LATE > sweep.txt 2>&1 || echo "*** WEEKLY SWEEP NEEDS A HUMAN - the sweep exited with an error or ran out of time (above) ***" >> sweep.txt
           grep -q "confirmed automatically" sweep.txt || echo "*** WEEKLY SWEEP NEEDS A HUMAN - the sweep did not finish its report ***" >> sweep.txt
           cat sweep.txt
 

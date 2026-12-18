@@ -235,7 +235,7 @@ def assess(row, source_text, filings, edgar_ran):
     if source_text is None:
         return "HUMAN", "source page could not be read", "unverified"
     if not quote_still_there(quote, source_text):
-        return "HUMAN", "source page no longer carries the quoted sentence", "unverified"
+        return "HUMAN", "source page no longer carries the quoted sentence", "quote_gone"
     return "CONFIRMED", ("source still carries the quoted date, and no SEC filing since names this drug, its "
                          "code or its trial|" + (d.get("source_url") or d.get("guidance_url") or "")), "ok"
 
@@ -260,6 +260,13 @@ def is_urgent(kind, row, entry, today, newer_rule=False):
     due = dt.date.fromisoformat(row["d"])
     return (kind == "signal" or newer_rule or (guard_deadline(row, entry) - today).days <= 7
             or (due - today).days <= 7)
+
+
+def save_ledger(led):
+    """Write the ledger whole, through a temporary file, so a killed run never leaves half a file."""
+    tmp = LEDGER + ".tmp"
+    io.open(tmp, "w", encoding="utf-8").write(json.dumps(led, indent=1, ensure_ascii=False) + "\n")
+    os.replace(tmp, LEDGER)
 
 
 def held_still_open(held, rows, ledger, since):
@@ -457,13 +464,13 @@ def source_date(d):
 
 def newer_filings(row, cik, since, today):
     """Every EDGAR document since `since` that names the row's drug, its code (every spelling) or its
-    trial (8-K, 6-K, 10-Q, 10-K, exhibits included). A document filed on `since` itself is included. Raises when a search fails or more than MAX_FILINGS documents match, so
+    trial (8-K, 6-K, 10-Q, 10-K, 20-F, 40-F, exhibits included). A document filed on `since` itself is included. Raises when a search fails or more than MAX_FILINGS documents match, so
     the row goes to a human rather than being judged on a partial read."""
     seen = {}
     for tok in search_terms(row):
         q = urllib.parse.quote(f'"{tok}"')
         url = (f"https://efts.sec.gov/LATEST/search-index?q={q}&dateRange=custom&startdt={since}"
-               f"&enddt={today}&forms=8-K,6-K,10-Q,10-K&ciks={cik:010d}")
+               f"&enddt={today}&forms=8-K,6-K,10-Q,10-K,20-F,40-F&ciks={cik:010d}")
         j = json.loads(get(url, 0.2))
         for h in (j.get("hits", {}) or {}).get("hits", []) or []:
             src = h.get("_source") or {}
@@ -507,7 +514,8 @@ def main():
     # the open dates beyond the daily 30-day window, least recently checked first, within a time budget, so
     # every open date is re-read on a rotation. It runs at most once every SWEEP_EVERY_DAYS days.
     ap.add_argument("--sweep", action="store_true", help="weekly sweep of open dates due in 31-400 days")
-    ap.add_argument("--budget", type=int, default=1200, help="--sweep: seconds before no new row is started")
+    ap.add_argument("--budget", type=int, default=900, help="--sweep: seconds before no new row is started")
+    ap.add_argument("--list-only", action="store_true", help="--sweep: read nothing; list the rows earlier sweeps held")
     a = ap.parse_args()
     if not self_test():
         print("*** DATE RECHECK NEEDS A HUMAN: the re-check's own self-test failed; nothing was re-checked ***")
@@ -536,17 +544,22 @@ def main():
     if a.sweep:
         mark = SWEEP_MARK
         last = (led.get("sweep") or {}).get("last")
-        if last and (today - dt.date.fromisoformat(last)).days < SWEEP_EVERY_DAYS:
+        future = bool(last and last > today.isoformat())
+        if future and not a.list_only:
+            print(f"weekly sweep: the ledger says the last sweep ran {last}, after today; running it now.")
+        elif a.list_only or (last and (today - dt.date.fromisoformat(last)).days < SWEEP_EVERY_DAYS):
             # The review issue is rebuilt on every build, so rows the last sweep left for a person are listed again
             # until each is re-read (a newer ledger entry) or its row is no longer open.
-            still = held_still_open((led.get("sweep") or {}).get("held") or [], rows, checks, last)
-            print(f"weekly sweep: last run {last}; next due {dt.date.fromisoformat(last) + dt.timedelta(days=SWEEP_EVERY_DAYS)}.")
+            sw0 = led.get("sweep") or {}
+            still = held_still_open(sw0.get("held") or [], rows, checks, sw0.get("held_since") or last or "0000")
+            print("weekly sweep: listing only (not started this late in the Eastern day)." if a.list_only else
+                  f"weekly sweep: last run {last}; next due {dt.date.fromisoformat(last) + dt.timedelta(days=SWEEP_EVERY_DAYS)}.")
             if still:
-                print(f"\n*** {SWEEP_MARK}: {len(still)} open date(s) from the {last} sweep are still not re-read ***")
+                print(f"\n*** {SWEEP_MARK}: {len(still)} open date(s) an earlier sweep left for a person are still not re-read ***")
                 print("Re-open the source, then record_date_check.py <row id> <verdict> <url> [note].\n")
                 for h in still:
                     print(f"  {h['id']} [{h['t']}] due {h['d']}: {h['why'][:200]}")
-            print(f"\n0 confirmed automatically, {len(still)} for a human now (from the {last} sweep), 0 not yet urgent.")
+            print(f"\n0 confirmed automatically, {len(still)} for a human now (from earlier sweeps), 0 not yet urgent.")
             return 0
         todo = due_rows(rows, checks, today, window=SWEEP_WINDOW, min_days=WINDOW_DAYS + 1)
         todo.sort(key=lambda r: ((checks.get(r["id"]) or {}).get("checked") or "", r["d"], r["id"]))
@@ -556,7 +569,7 @@ def main():
         todo = due_rows(rows, checks, today)
         print(f"re-checking {len(todo)} open date(s) due by {today + dt.timedelta(days=WINDOW_DAYS)} "
               f"(checked more than {FRESH_DAYS} days ago or never)\n")
-    t_start, left = time.monotonic(), 0
+    t_start, left, edgar_err = time.monotonic(), 0, 0
     confirmed, urgent, waiting = [], [], []
     for k, r in enumerate(todo):
         if a.sweep and time.monotonic() - t_start > a.budget:
@@ -582,20 +595,27 @@ def main():
                 filings = newer_filings(r, cik, since, today.isoformat())
                 edgar_ran = True
         except Exception as e:
+            edgar_err += 1
             print(f"  [{r['id']}] EDGAR search failed: {str(e)[:160]}")
         # the guard's newer-disclosure rule: a newer document this company published (cited by another of
         # its rows) after this row's last check. It is read; if it names this drug it goes to a person.
         nd = newest.get(r.get("t"))
         newer_rule = bool(prev.get("checked") and nd and nd[1]["id"] != r["id"] and
                           (own is None or nd[0] > own) and nd[0] > prev["checked"])
-        if newer_rule:
+        # A row never checked has no check to be newer than, but a newer document of its company is still read
+        # before it can be confirmed (red team 2026-12-18): if it names this drug the row goes to a person.
+        read_newer = newer_rule or bool(not prev.get("checked") and nd and nd[1]["id"] != r["id"] and
+                                        (own is None or nd[0] > own))
+        if read_newer:
             nu = (nd[1].get("_d") or {}).get("source_url") or (nd[1].get("_d") or {}).get("guidance_url")
             try:
                 nt = page_text(get(nu, 0.3))
                 if mentions(nt, search_terms(r)):
                     filings.append((nd[0], nu, nt))
             except Exception:
-                extra_fail = True
+                # A failed read holds a row the guard's rule covers, and in the sweep any row; a never-checked row
+                # in the daily run keeps its old behavior (the read is extra there, not required by the guard).
+                extra_fail = newer_rule or a.sweep
         verdict, detail, kind = assess(r, stext, filings, edgar_ran and not extra_fail)
         if extra_fail and verdict == "HUMAN" and kind != "signal":
             detail = f"a newer document cited by {nd[1]['id']} could not be read; " + detail
@@ -604,12 +624,16 @@ def main():
             confirmed.append(r["id"])
             if not a.dry_run:
                 checks[r["id"]] = ledger_entry(prev, today.isoformat(), source or url or "", note, r)
+                if a.sweep:       # a sweep killed by its step's timeout keeps every re-read already done
+                    save_ledger(led)
             print(f"  CONFIRMED {r['id']} [{r['t']}] due {r['d']}: {note[:160]}")
         else:
             block = today if newer_rule else guard_deadline(r, prev)
-            # In the sweep a row is a person's only when a newer document names its drug (kind "signal"); an
-            # unreadable source months out waits for the daily window, which raises it in time.
-            hot = (kind == "signal" or newer_rule) if a.sweep else is_urgent(kind, r, prev, today, newer_rule)
+            # In the sweep a row is a person's when a newer document names its drug (kind "signal") or its source
+            # no longer carries the quoted sentence; an unreadable source months out waits for the daily window,
+            # which raises it in time.
+            hot = (kind in ("signal", "quote_gone") or newer_rule) if a.sweep \
+                else is_urgent(kind, r, prev, today, newer_rule)
             (urgent if hot else waiting).append((r, detail, block))
     if urgent:
         print(f"\n*** {mark}: {len(urgent)} open date(s) could not be confirmed automatically ***")
@@ -624,18 +648,41 @@ def main():
             print(f"  {r['id']} [{r['t']}] due {r['d']}, guard blocks from {block}: {why[:200]}")
     if left:
         print(f"\nweekly sweep: time budget used; {left} row(s) left for the next sweep (least recently checked first).")
+    carried = []
+    outage = False
+    if a.sweep:
+        prev_sw = led.get("sweep") or {}
+        now_ids = {r["id"] for r, _, _ in urgent}
+        carried = [h for h in held_still_open(prev_sw.get("held") or [], rows, checks,
+                                              prev_sw.get("held_since") or prev_sw.get("last") or "0000")
+                   if h["id"] not in now_ids]
+        if carried:
+            print(f"\n*** {mark}: {len(carried)} open date(s) an earlier sweep left for a person are still not re-read ***")
+            for h in carried:
+                print(f"  {h['id']} [{h['t']}] due {h['d']}: {h['why'][:200]}")
+        read = len(todo) - left
+        outage = bool(_CIK_FAILED) or (read >= 4 and edgar_err * 2 > read)
+        if outage:
+            print(f"\n*** {mark}: SEC EDGAR could not be searched for {edgar_err} of {read} row(s); nothing was confirmed "
+                  "for those, and the sweep runs again on the next build ***")
     if not todo:
-        print("Nothing to re-check: every open date due in the next 30 days was checked in the last "
-              f"{FRESH_DAYS} days.")
+        print("Nothing to re-check: every open date due in the "
+              + (f"{WINDOW_DAYS + 1}-{SWEEP_WINDOW} day window" if a.sweep else f"next {WINDOW_DAYS} days")
+              + f" was checked in the last {FRESH_DAYS} days.")
     elif not (urgent or waiting):
         print("\nEvery open date re-checked today was re-read and agrees with its sources.")
+    held = [{"id": r["id"], "t": r["t"], "d": r["d"], "why": why[:200]} for r, why, _ in urgent] + carried
     if a.sweep and not a.dry_run:
-        led["sweep"] = {"last": today.isoformat(), "read": len(todo) - left, "left": left,
-                        "confirmed": len(confirmed), "for_a_person": len(urgent),
-                        "held": [{"id": r["id"], "t": r["t"], "d": r["d"], "why": why[:200]} for r, why, _ in urgent]}
+        sw = led.get("sweep") or {}
+        led["sweep"] = {"last": sw.get("last") if outage else today.isoformat(),
+                        "read": len(todo) - left, "left": left, "confirmed": len(confirmed),
+                        "for_a_person": len(held), "held": held, "held_since": today.isoformat()}
+        if outage and not sw.get("last"):
+            led["sweep"].pop("last")
     if (confirmed or a.sweep) and not a.dry_run:
-        io.open(LEDGER, "w", encoding="utf-8").write(json.dumps(led, indent=1, ensure_ascii=False) + "\n")
-    print(f"\n{len(confirmed)} confirmed automatically, {len(urgent)} for a human now, {len(waiting)} not yet urgent.")
+        save_ledger(led)
+    print(f"\n{len(confirmed)} confirmed automatically, {len(held) if a.sweep else len(urgent)} for a human now, "
+          f"{len(waiting)} not yet urgent.")
     return 0
 
 
