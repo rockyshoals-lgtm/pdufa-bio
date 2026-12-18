@@ -1,0 +1,76 @@
+name: Weekly search report (Google + Bing)
+
+# 2026-12-18: one issue a week with Google and Bing search figures against the goal of 100k impressions and
+# 4k clicks a month by 2027-03-31, so nobody has to pull them by hand. Read-only: both APIs are only read, and
+# this workflow commits nothing, so it never triggers a Vercel deploy. It opens a new issue and closes last
+# week's. The repository is public, so the issue is public until the repository is made private.
+# Monday 13:15 UTC = 05:15 Pacific (PST) / 08:15 Eastern.
+
+on:
+  schedule:
+    - cron: "15 13 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: search-weekly
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: "Install the Search Console client"
+        run: pip install --quiet google-api-python-client google-auth
+      - name: "Read Google Search Console and Bing Webmaster"
+        id: read
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+        run: |
+          rc=0
+          python -u search_weekly_report.py --out search_report.md || rc=$?
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          if [ ! -s search_report.md ]; then
+            echo "The report script wrote nothing (exit $rc); see the run log." > search_report.md
+            echo "placeholder=1" >> "$GITHUB_OUTPUT"
+          fi
+      - name: "Post this week's issue and close last week's"
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TITLE="pdufa.bio weekly search report ($(date -u +%Y-%m-%d))"
+          python - <<'PY'
+          s = open("search_report.md", encoding="utf-8", errors="replace").read()
+          if len(s) > 60000:
+              s = s[:60000] + "\n\n_Cut at 60,000 characters; the full report is in the run log._\n"
+          open("issue.md", "w", encoding="utf-8").write(s)
+          PY
+          OLD=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --author app/github-actions \
+                --search 'in:title "pdufa.bio weekly search report"' \
+                --json number,title --jq '.[] | select(.title | startswith("pdufa.bio weekly search report")) | .number')
+          NEW=$(gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file issue.md)
+          echo "Opened $NEW"
+          if [ "${{ steps.read.outputs.placeholder }}" = "1" ]; then
+            echo "This week's report is empty, so last week's issue stays open."
+            exit 0
+          fi
+          for n in $OLD; do
+            gh issue close "$n" --repo "$GITHUB_REPOSITORY" --comment "Replaced by $NEW" || true
+          done
+      - name: "Fail the run if neither source could be read"
+        if: ${{ steps.read.outputs.rc != '0' }}
+        run: |
+          echo "search_weekly_report.py exited ${{ steps.read.outputs.rc }}; see the issue's notes."
+          exit 1
