@@ -220,11 +220,12 @@
    "note": "UroGen Q3 2026 release (8-K EX-99.1, Nov 4, 2026) highlight bullet contains 'The FDA accepted UroGen's NDA for UGN-103 (next-generation novel mitomycin-based formulation) for review; PDUFA goal date s"
   },
   "pdufa_vtrs_2026-12-27": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-18",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1792044/000179204426000037/exhibit991-2q26earningsrel.htm",
-   "by": "red team 2026-11-17",
-   "note": "Aug 6, 2026 Q2 release states 'The FDA has assigned a PDUFA goal date of December 27, 2026.' NDA-acceptance release (May 18, 2026) says the same. Viatris Q3 2026 release (Nov 5, 2026) refers only to '"
+   "by": "manual",
+   "note": "Aug 6 2026 8-K Ex 99.1 re-read 2026-12-18: PDUFA goal date December 27, 2026 for MR-107A-02; the Nov 5 2026 Q3 release mentions the potential upcoming approval of fast-acting meloxicam with no date; no approval, CRL or extension found through Dec 18",
+   "sig": "29e22b96b04d0729"
   },
   "pdufa_cogt_2026-11-30": {
    "checked": "2026-11-17",
@@ -234,11 +235,12 @@
    "note": "Aug 10 2026 8-K EX-99.1 shows 'Potential FDA approval of bezuclastinib in GIST - PDUFA date of November 30, 2026'. Newer Q3 release (Nov 5 2026) restates 'GIST; PDUFA action date November 30, 2026'. C"
   },
   "pdufa_cogt_2026-12-30": {
-   "checked": "2026-11-17",
-   "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
-   "by": "red team 2026-11-17",
-   "note": "Aug 10 2026 8-K EX-99.1 shows 'Potential FDA approval of bezuclastinib in NonAdvSM - PDUFA date of December 30, 2026'. Q3 release (Nov 5 2026) restates 'NonAdvSM PDUFA target action date December 30,"
+   "checked": "2026-12-18",
+   "verdict": "HELD",
+   "source": "https://www.globenewswire.com/news-release/2026/12/07/3416860/0/en/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients.html",
+   "by": "manual",
+   "note": "Cogent Dec 7 2026 release re-read 2026-12-18: company expects the Dec 30 2026 PDUFA date for bezuclastinib in NonAdvSM to be extended (REMS with ETASU required); no new date announced through Dec 18; row already carries that caveat, held as is",
+   "sig": "2d207bda0adbdac6"
   },
   "pdufa_cogt_2027-06-29": {
    "checked": "2026-11-17",
@@ -1508,11 +1510,12 @@
    "note": "Karyopharm 2026-11-04 release: STOMP SMd poster (Pub #2242) 'December 12, 2026 from 5:30 p.m. CT to 7:30 p.m. CT'. Nothing newer changes it."
   },
   "readout_sls_2026-12-31": {
-   "checked": "2026-11-17",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/12/3402212/0/en/sellas-life-sciences-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-17",
-   "note": "SELLAS Q3 release (11-12): 'Preliminary topline data is expected in Q4 2026' for SLS009 1L AML (headline line matches quote). 11-17 releases are REGAL (GPS) topline and a stock offering; no SLS009 1L"
+   "checked": "2026-12-18",
+   "verdict": "RESOLVED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/14/3420712/0/en/sellas-life-sciences-announces-positive-preliminary-phase-2-data-showing-sls009-in-combination-with-azacitidine-venetoclax-more-than-doubled-response-rate-in-newly-diagnosed-tp53-m.html",
+   "by": "manual",
+   "note": "SELLAS Dec 14 2026 release reports the SLS009 Phase 2 preliminary data in newly diagnosed AML; row marked Reported 2026-12-14",
+   "sig": "eeb145e67cdec8a7"
   },
   "readout_sls_2026-12-14": {
    "checked": "2026-11-17",
@@ -1522,11 +1525,12 @@
    "note": "SELLAS 11-04 release: session '616. Acute Myeloid Leukemias: Investigational Drug and Cellular Therapies (Poster III)', 'Monday, December 14, 2026, 6:00 – 8:00 PM CST' verbatim. Q3 release 11-12 reaff"
   },
   "readout_alzn_2026-08-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-18",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926011572/alz9226210q.htm",
-   "by": "red team 2026-11-17",
-   "note": "Alzamend 10-Q (quarter ended 2026-07-31) contains both spans verbatim; 'Full pharmacokinetic and pharmacodynamic results are expected in the fourth quarter of 2026.' Alzamend IR press-release list sho"
+   "source": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926015339/ex99_1.htm",
+   "by": "manual",
+   "note": "Dec 10 2026 8-K Ex 99.1 letter to stockholders re-read 2026-12-18: full data set from the AL001 healthy-subject imaging trial expected later in December 2026; no full-data release found through Dec 18; December 2026 unchanged",
+   "sig": "f19717354e44abe2"
   },
   "readout_alzn_2026-11-18": {
    "checked": "2026-11-17",

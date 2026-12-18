@@ -2674,6 +2674,17 @@
    "source_url": "https://www.globenewswire.com/news-release/2026/12/16/3423123/0/en/rezolute-announces-positive-results-for-the-fully-analyzed-primary-efficacy-endpoint-from-its-completed-phase-3-uplift-study-of-ersodetug-in-tumor-hyperinsulinism.html",
    "guided_window": "2026-12-16",
    "note": "readout mine 2026-12-16, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_sls_2026-12-31",
+   "t": "SLS",
+   "drug": "SLS009 (tambiciclib)",
+   "reported_date": "2026-12-14",
+   "outcome": "reported",
+   "summary": "SELLAS Life Sciences Group, Inc. reported this readout on 2026-12-14: “SELLAS Life Sciences Announces Positive Preliminary Phase 2 Data Showing SLS009 In Combination with Azacitidine/Venetoclax More Than Doubled Response Rate in Newly Diagnosed TP53-Mutated AML” (company press release (GlobeNewswire)).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420712/0/en/sellas-life-sciences-announces-positive-preliminary-phase-2-data-showing-sls009-in-combination-with-azacitidine-venetoclax-more-than-doubled-response-rate-in-newly-diagnosed-tp53-m.html",
+   "guided_window": "2026-Q4",
+   "note": "date check 2026-12-18, red-teamed against the company's release"
   }
  ]
 }
