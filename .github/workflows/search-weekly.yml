@@ -62,8 +62,8 @@ jobs:
                 --json number,title --jq '.[] | select(.title | startswith("pdufa.bio weekly search report")) | .number')
           NEW=$(gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file issue.md)
           echo "Opened $NEW"
-          if [ "${{ steps.read.outputs.placeholder }}" = "1" ]; then
-            echo "This week's report is empty, so last week's issue stays open."
+          if [ "${{ steps.read.outputs.placeholder }}" = "1" ] || [ "${{ steps.read.outputs.rc }}" != "0" ]; then
+            echo "This week's report could not read its sources, so last week's issue stays open."
             exit 0
           fi
           for n in $OLD; do

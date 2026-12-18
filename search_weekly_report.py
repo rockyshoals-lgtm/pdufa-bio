@@ -166,6 +166,8 @@ def build_report(today, g_daily=None, g_q_now=None, g_q_prev=None, g_pages=None,
         w(f"- **Bing, {n_of(len(last4), 'weekly bucket')} {last4[0]} to {last4[-1]}:** {fmt(bc)} clicks{chc}, "
           f"{fmt(bi)} impressions{chi}{tail}. Summed over the queries Bing lists, so Bing's own site totals can be "
           "higher")
+    elif b_dates:
+        w(f"- **Bing:** no weekly bucket at least 7 days old yet (newest is {b_dates[-1]})")
     else:
         w("- **Bing:** could not be read this week (see notes)")
     if have:
@@ -192,7 +194,7 @@ def build_report(today, g_daily=None, g_q_now=None, g_q_prev=None, g_pages=None,
             up, down = query_moves(g_q_now, g_q_prev)
             if getattr(g_q_now, "cut", False) or getattr(g_q_prev, "cut", False):
                 # a query past the row limit would read as lost; only list losses when both weeks are whole
-                down = []
+                up, down = [], []
             if up:
                 w("")
                 w("**Queries gaining most** (clicks, then impressions, this week vs last)")
@@ -219,7 +221,7 @@ def build_report(today, g_daily=None, g_q_now=None, g_q_prev=None, g_pages=None,
                 w("")
                 w("**Top pages by clicks this week**")
                 for r in top:
-                    w(f"- {r['page'].replace(SITE, '') or '/'}: {r['clicks']} clicks, {fmt(r['impressions'])} "
+                    w(f"- {q_md(r['page'].replace(SITE, '') or '/')}: {r['clicks']} clicks, {fmt(r['impressions'])} "
                       f"impressions, position {r['position']}")
             seen = sorted((r for r in pages if not r["clicks"] and r["impressions"] >= 50),
                           key=lambda r: -r["impressions"])[:10]
@@ -227,22 +229,21 @@ def build_report(today, g_daily=None, g_q_now=None, g_q_prev=None, g_pages=None,
                 w("")
                 w("**Seen but not clicked** (50+ impressions this week, no clicks; the title or snippet is the lever)")
                 for r in seen:
-                    w(f"- {r['page'].replace(SITE, '') or '/'}: {fmt(r['impressions'])} impressions, "
+                    w(f"- {q_md(r['page'].replace(SITE, '') or '/')}: {fmt(r['impressions'])} impressions, "
                       f"position {r['position']}")
         w("")
 
     # 4. Bing
-    if b_dates:
-        last, prev = b_dates[-1], (b_dates[-2] if len(b_dates) > 1 else None)
+    if b_full:
+        last, prev = b_full[-1], (b_full[-2] if len(b_full) > 1 else None)
         c, i, p = wsum(list(b_by[last].values()))
-        filling = " (may still be filling)" if last > (today - dt.timedelta(days=7)).isoformat() else ""
-        w(f"## Bing, weekly bucket {last}{filling}")
+        w(f"## Bing, weekly bucket {last} (newest bucket at least 7 days old)")
         if prev:
             cp, ip, pp = wsum(list(b_by[prev].values()))
-            w(f"- {fmt(c)} clicks ({pct(c, cp)}), {fmt(i)} impressions ({pct(i, ip)}), average position {p} "
-              f"(was {pp} in the bucket {prev})")
+            w(f"- {n_of(int(c), 'click')} ({pct(c, cp)}), {fmt(i)} impressions ({pct(i, ip)}), average position {p} "
+              f"(was {pp if pp else 'n/a'} in the bucket {prev})")
         else:
-            w(f"- {fmt(c)} clicks, {fmt(i)} impressions, average position {p}")
+            w(f"- {n_of(int(c), 'click')}, {fmt(i)} impressions, average position {p}")
         st = striking(b_by[last], lo=2.0, hi=10.0, min_impr=10, n=12)
         if st:
             w("")
@@ -315,7 +316,8 @@ def read_google(today, notes):
 
         end = today - dt.timedelta(days=1)
         rows, _ = q(end - dt.timedelta(days=69), end, ["date"], 100)
-        daily = {r["keys"][0]: {"clicks": r["clicks"], "impressions": r["impressions"], "position": r["position"]}
+        daily = {r["keys"][0]: {"clicks": int(r["clicks"]), "impressions": int(r["impressions"]),
+                                "position": r["position"]}
                  for r in rows}
         if not daily:
             notes.append("Google: Search Analytics returned no days.")
@@ -327,7 +329,7 @@ def read_google(today, notes):
 
         def by_key(res):
             rows, cut = res
-            d = Rows({r["keys"][0]: {"clicks": r["clicks"], "impressions": r["impressions"],
+            d = Rows({r["keys"][0]: {"clicks": int(r["clicks"]), "impressions": int(r["impressions"]),
                                      "position": round(r["position"], 1)} for r in rows})
             d.cut = cut
             return d
@@ -388,7 +390,7 @@ def self_test():
         ("`pdufa calendar`: 10 clicks (+6)" in md, "query gain"),
         ("`old query`: 0 clicks (-3)" in md, "query loss"),
         ("`crl list`: position 11.0" in md, "striking distance"),
-        ("- /calendar: 9 clicks" in md and "- /crl: 120 impressions" in md, "pages"),
+        ("- `/calendar`: 9 clicks" in md and "- `/crl`: 120 impressions" in md, "pages"),
         ("## Bing, weekly bucket 2026-11-27" in md and "`pdufa`: position 3.0" in md, "Bing week and striking"),
     ]
     checks += [("SECRETKEY123" not in scrub("HTTP 400 for https://x/y?apikey=SECRETKEY123&siteUrl=z", "SECRETKEY123"),
@@ -407,6 +409,15 @@ def self_test():
                 "PEM block scrubbed"),
                ("svc@x.iam" not in scrub("denied for svc@x.iam", '{"client_email": "svc@x.iam", "private_key": "k"}'),
                 "service-account email scrubbed")]
+    md4 = build_report(today, daily, now, prev, {SITE + "/x?ref=@someone&u=[a](http://evil)": {
+        "clicks": 0, "impressions": 90, "position": 8.0}},
+        bing + [{"query": "pdufa", "impressions": 1, "clicks": 1, "position": 3.0, "date": "2026-12-18"}])
+    checks += [("@someone" not in md4 and "](http" not in md4, "page path escaped"),
+               ("## Bing, weekly bucket 2026-11-27" in md4 and "2026-12-18" not in md4.split("## Bing")[1],
+                "filling Bing bucket left out"),
+               ("no weekly bucket at least 7 days old" in build_report(today, None, None, None, None, [
+                   {"query": "q", "impressions": 5, "clicks": 0, "position": 2.0, "date": "2026-12-18"}]),
+                "only a filling Bing bucket")]
     md2 = build_report(today, None, None, None, None, None, notes=["Google: down", "Bing: down"])
     checks += [("could not be read" in md2 and "## Notes" in md2 and "of the goal" not in md2, "both sources down")]
     bad = [name for ok, name in checks if not ok]
