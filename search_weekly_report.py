@@ -59,6 +59,10 @@ def n_of(k, word):
     return f"{k} {word}" if k == 1 else f"{k} {word}s"
 
 
+def n_of_f(k, word):
+    return f"{fmt(k)} {word}" if k == 1 else f"{fmt(k)} {word}s"
+
+
 
 
 def wsum(rows):
@@ -182,7 +186,7 @@ def build_report(today, g_daily=None, g_q_now=None, g_q_prev=None, g_pages=None,
     if g7:
         c, i, p = wsum(g7)
         cp, ip, pp = wsum(g7p)
-        mv = "" if not pp else (" (better)" if p < pp else " (worse)" if p > pp else "")
+        mv = "" if not pp else (", better" if p < pp else ", worse" if p > pp else "")
         w(f"## Google, week ending {g_end}")
         if len(g7) >= 7 and len(g7p) >= 7:
             w(f"- {fmt(c)} clicks ({pct(c, cp)}), {fmt(i)} impressions ({pct(i, ip)}), average position {p} "
@@ -199,13 +203,13 @@ def build_report(today, g_daily=None, g_q_now=None, g_q_prev=None, g_pages=None,
                 w("")
                 w("**Queries gaining most** (clicks, then impressions, this week vs last)")
                 for dc, di, q, a, b in up:
-                    w(f"- {q_md(q)}: {n_of(a['clicks'], 'click')} ({dc:+}), {fmt(a['impressions'])} impressions ({di:+,}), "
+                    w(f"- {q_md(q)}: {n_of(a['clicks'], 'click')} ({dc:+}), {n_of_f(a['impressions'], 'impression')} ({di:+,}), "
                       f"position {a['position'] or '-'}")
             if down:
                 w("")
                 w("**Queries losing most**")
                 for dc, di, q, a, b in down:
-                    w(f"- {q_md(q)}: {n_of(a['clicks'], 'click')} ({dc:+}), {fmt(a['impressions'])} impressions ({di:+,}), "
+                    w(f"- {q_md(q)}: {n_of(a['clicks'], 'click')} ({dc:+}), {n_of_f(a['impressions'], 'impression')} ({di:+,}), "
                       f"position {a['position'] or '-'} (was {b['position'] or '-'})")
             st = striking(g_q_now)
             if st:
@@ -221,7 +225,7 @@ def build_report(today, g_daily=None, g_q_now=None, g_q_prev=None, g_pages=None,
                 w("")
                 w("**Top pages by clicks this week**")
                 for r in top:
-                    w(f"- {q_md(r['page'].replace(SITE, '') or '/')}: {r['clicks']} clicks, {fmt(r['impressions'])} "
+                    w(f"- {q_md(r['page'].replace(SITE, '') or '/')}: {n_of(r['clicks'], 'click')}, {n_of_f(r['impressions'], 'impression')}, "
                       f"impressions, position {r['position']}")
             seen = sorted((r for r in pages if not r["clicks"] and r["impressions"] >= 50),
                           key=lambda r: -r["impressions"])[:10]
