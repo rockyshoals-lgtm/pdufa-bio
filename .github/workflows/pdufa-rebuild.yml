@@ -1475,6 +1475,24 @@ jobs:
           grep -q "confirmed automatically" recheck.txt || echo "*** DATE RECHECK NEEDS A HUMAN - the re-check did not finish its report ***" >> recheck.txt
           cat recheck.txt
 
+      # 2026-12-18 (upkeep moved off Claude routines, piece 5): the weekly accuracy sweep. The same re-read and the
+      # same rules as the step above, over the open dates due in 31-400 days, least recently checked first, for up
+      # to 15 minutes, at most once every 6 days (the ledger's "sweep" entry; a missed build just runs it next
+      # time). A CONFIRMED re-read is written to _date_checks.json; a row a newer SEC filing names goes to the
+      # review issue and stays listed on later builds until it is re-read. Nothing on the site changes here.
+      # Advisory, like the daily re-check: a network failure confirms nothing and never blocks the deploy.
+      - name: "Weekly sweep: re-check open dates due in 31-400 days against their sources"
+        continue-on-error: true
+        timeout-minutes: 26
+        # It never starts in the last two hours of the Eastern day, so it cannot push a build across midnight
+        # (the midnight guard above allows 45 minutes): --list-only only lists the rows earlier sweeps left for a person.
+        run: |
+          LATE=""
+          [ "$(TZ=America/New_York date +%-H)" -ge 22 ] && LATE="--list-only"
+          timeout 23m python -u recheck_upcoming_dates.py --sweep $LATE > sweep.txt 2>&1 || echo "*** WEEKLY SWEEP NEEDS A HUMAN - the sweep exited with an error or ran out of time (above) ***" >> sweep.txt
+          grep -q "confirmed automatically" sweep.txt || echo "*** WEEKLY SWEEP NEEDS A HUMAN - the sweep did not finish its report ***" >> sweep.txt
+          cat sweep.txt
+
       # 2026-12-06: the publish gate (tests/test_pdufa_publish_gate.py) requires each open PDUFA row's
       # application-type and filed-indication quotes; this re-reads their pages and says if a quote is gone.
       # Advisory: a sponsor site that blocks the build server confirms nothing and is listed, not failed.
@@ -1562,6 +1580,7 @@ jobs:
           grep -q "READOUT NEEDS VERIFICATION" readouts.txt 2>/dev/null && NEED=1
           grep -q "READOUT WATCH:" readouts_watch.txt 2>/dev/null && NEED=1
           grep -q "DATE RECHECK NEEDS A HUMAN" recheck.txt 2>/dev/null && NEED=1
+          grep -q "WEEKLY SWEEP NEEDS A HUMAN" sweep.txt 2>/dev/null && NEED=1
           grep -q "PDUFA EVIDENCE NEEDS A HUMAN" evidence.txt 2>/dev/null && NEED=1
           grep -q "FDA OUTCOME NEEDS A HUMAN" fda_outcomes.txt 2>/dev/null && NEED=1
           grep -q "FDA OUTCOME AUTO-POSTED" fda_outcomes.txt 2>/dev/null && NEED=1
@@ -1587,9 +1606,20 @@ jobs:
               echo; echo "## Date re-check — open dates due in 30 days that could not be confirmed automatically"
               echo "(re-open the source, then record_date_check.py; the date guard blocks once a row is 14 days out)"
               echo '```'; cat recheck.txt 2>/dev/null || echo "(not run)"; echo '```'
+              echo; echo "## Weekly accuracy sweep -- open dates due in 31-400 days that need a person"
+              echo "(a newer document names the drug, or the source no longer carries its quote; re-open the source,"
+              echo " then record_date_check.py; a row stays listed until it is re-read. Confirmed rows are only counted.)"
+              echo '```'; { grep -E "WEEKLY SWEEP NEEDS A HUMAN|^  HELD |^weekly sweep:|confirmed automatically" sweep.txt 2>/dev/null || echo "(not run)"; } | head -c 20000; echo '```'
               echo; echo "## PDUFA evidence re-read -- an application-type or filed-indication quote is no longer on its page"
               echo '```'; cat evidence.txt 2>/dev/null || echo "(not run)"; echo '```'
             } > issue.md
+            # 2026-12-18 (red team): GitHub refuses an issue body over 65,536 characters, and a refused body
+            # means the whole review issue goes stale. Cut it short with a note rather than lose it.
+            if [ "$(wc -c < issue.md)" -gt 60000 ]; then
+              head -c 60000 issue.md > issue_cut.md
+              printf '\n```\n\n(cut at 60,000 characters; the full logs are in this run of the workflow)\n' >> issue_cut.md
+              mv issue_cut.md issue.md
+            fi
             # 2026-11-18: the "reconciliation" label never existed in this repo, so every create failed
             # ("could not add label") and no review issue was ever opened. No label now, and one open
             # review issue is kept up to date instead of a new one every run.
