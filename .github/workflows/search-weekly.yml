@@ -24,9 +24,9 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
+      # No persist-credentials: false here. With it, checkout walks submodules on cleanup and fails on the stale
+      # odin-mobile/odin-mobile gitlink (no URL in .gitmodules). pdufa-rebuild.yml checks out the same way.
       - uses: actions/checkout@v5
-        with:
-          persist-credentials: false
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -46,7 +46,7 @@ jobs:
             echo "placeholder=1" >> "$GITHUB_OUTPUT"
           fi
       - name: "Post this week's issue and close last week's"
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.read.outcome != 'skipped' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
