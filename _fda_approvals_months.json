@@ -17843,6 +17843,31 @@
 ]
 },
 {
+"app": "NDA213246",
+"brand": "Retevmo",
+"generic": "selpercatinib",
+"sponsor": "Eli Lilly And Co",
+"kind": "efficacy supplement",
+"sub": "SUPPL-18",
+"class": "Efficacy",
+"date": "2026-11-16",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018,218160Orig1s009ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "40MG"
+},
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "80MG"
+}
+]
+},
+{
 "app": "NDA218160",
 "brand": "Retevmo",
 "generic": "selpercatinib",
@@ -17882,31 +17907,6 @@
 },
 {
 "form": "TABLET",
-"route": "ORAL",
-"strength": "80MG"
-}
-]
-},
-{
-"app": "NDA213246",
-"brand": "Retevmo",
-"generic": "selpercatinib",
-"sponsor": "Eli Lilly And Co",
-"kind": "efficacy supplement",
-"sub": "SUPPL-18",
-"class": "Efficacy",
-"date": "2026-11-16",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018,218160Orig1s009ltr.pdf",
-"label": "",
-"priority": "STANDARD",
-"products": [
-{
-"form": "CAPSULE",
-"route": "ORAL",
-"strength": "40MG"
-},
-{
-"form": "CAPSULE",
 "route": "ORAL",
 "strength": "80MG"
 }
@@ -18177,7 +18177,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-11-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220905Orig1s000ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220905Orig1s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -18554,13 +18554,38 @@
 "class": "Efficacy",
 "date": "2026-12-10",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219155Orig1s003;219155Orig1s005ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219155s003lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
 "form": "CREAM",
 "route": "TOPICAL",
 "strength": "2%"
+}
+]
+},
+{
+"app": "BLA761342",
+"brand": "Talvey",
+"generic": "talquetamab-tgvs",
+"sponsor": "Janssen Biotech",
+"kind": "efficacy supplement",
+"sub": "SUPPL-22",
+"class": "Efficacy",
+"date": "2026-12-10",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761342Orig1s022ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761342s022lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "40MG/ML"
+},
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "3MG/1.5ML(2MG/ML)"
 }
 ]
 },
@@ -18574,7 +18599,7 @@
 "class": "Efficacy",
 "date": "2026-12-10",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761291Orig1s019ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761291s019lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18590,6 +18615,36 @@
 ]
 },
 {
+"app": "NDA208573",
+"brand": "Venclexta",
+"generic": "venetoclax",
+"sponsor": "Abbvie",
+"kind": "efficacy supplement",
+"sub": "SUPPL-33",
+"class": "Efficacy",
+"date": "2026-12-10",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208573Orig1s033ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208573s033lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "100MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "10MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "50MG"
+}
+]
+},
+{
 "app": "NDA216352",
 "brand": "Erzofri Extended-Release",
 "generic": "paliperidone palmitate",
@@ -18599,7 +18654,7 @@
 "class": "Efficacy",
 "date": "2026-12-11",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/216352Orig1s002ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/216352s002lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18644,7 +18699,7 @@
 "class": "Efficacy",
 "date": "2026-12-11",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220934Orig1s002, s008ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s002lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18680,6 +18735,26 @@
 ]
 },
 {
+"app": "NDA218679",
+"brand": "Kindosys",
+"generic": "sodium dichloroacetate",
+"sponsor": "Saol International Development Limited",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 5 - New Formulation or New Manufacturer",
+"date": "2026-12-11",
+"letter": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218679Orig1s000lbl.pdf",
+"priority": "PRIORITY",
+"products": [
+{
+"form": "SOLUTION",
+"route": "",
+"strength": "50MG/1ML"
+}
+]
+},
+{
 "app": "NDA215211",
 "brand": "Opfolda",
 "generic": "miglustat",
@@ -18689,7 +18764,7 @@
 "class": "Efficacy",
 "date": "2026-12-11",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215211Orig1s006ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215211s006lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18709,43 +18784,13 @@
 "class": "Efficacy",
 "date": "2026-12-11",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761204Orig1s015ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761204s015lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
 "form": "INJECTABLE",
 "route": "INJECTION",
 "strength": "105MG"
-}
-]
-},
-{
-"app": "NDA208573",
-"brand": "Venclexta",
-"generic": "venetoclax",
-"sponsor": "Abbvie",
-"kind": "efficacy supplement",
-"sub": "SUPPL-33",
-"class": "Efficacy",
-"date": "2026-12-11",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208573Orig1s033ltr.pdf",
-"label": "",
-"priority": "STANDARD",
-"products": [
-{
-"form": "TABLET",
-"route": "ORAL",
-"strength": "100MG"
-},
-{
-"form": "TABLET",
-"route": "ORAL",
-"strength": "10MG"
-},
-{
-"form": "TABLET",
-"route": "ORAL",
-"strength": "50MG"
 }
 ]
 },
@@ -18759,12 +18804,32 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-12-14",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761479Orig1s000ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761479Orig1s000lbl.pdf",
 "priority": "PRIORITY",
 "products": []
+},
+{
+"app": "BLA761518",
+"brand": "Nylaspeg",
+"generic": "pegfilgrastim",
+"sponsor": "Qilu Pharmaceutical Co., Ltd.",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "",
+"date": "2026-12-15",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761518Orig1s000ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTION",
+"route": "SOLUTION",
+"strength": "6MG/0.6ML"
+}
+]
 }
 ],
-"openfda_total": 78,
+"openfda_total": 106,
 "complete": true
 }
 }
