@@ -151,6 +151,19 @@ jobs:
               subprocess.run(['gh', 'issue', 'create', '--title', t, '--body', body])
           EOF
 
+      # 2026-12-18 (David: automate the upkeep so it costs fewer Claude credits): the FDA's Novel Drug Approvals
+      # list is read first, then an approval on it that names exactly one pending application (same ingredient,
+      # original NDA/BLA, same review cycle, one goal date) is posted from the FDA's own table: row, decision
+      # page and the verified-approvals ledger. Everything else (two goal dates, supplements, a different day
+      # already on record) is listed in the review issue and NOT posted. Runs before the run-up study and the
+      # board so every page below picks the decision up this run. Guard: tests/test_auto_fda_outcomes.py.
+      - name: "FDA approvals from the FDA's Novel Drug Approvals list (exact matches only; the rest to review)"
+        continue-on-error: true
+        run: |
+          python sync_novel_approvals.py || echo "::warning::FDA novel approvals list not read; the cached copy is used"
+          python auto_fda_outcomes.py > fda_outcomes.txt 2>&1 || echo "*** FDA OUTCOME NEEDS A HUMAN - the auto-post step exited with an error (above) ***" >> fda_outcomes.txt
+          cat fda_outcomes.txt
+
       # ---------------------------------------------------------------------------------------
       # RUN-UP STUDY. The study is the site's proprietary asset, and every decision published and
       # never folded back into it is data the moat does not compound. This block makes that
@@ -364,9 +377,7 @@ jobs:
       # Audit 2026-10-03 items 2.1 / 2.2 / 4.7: the FDA's Novel Drug Approvals list and Drugs@FDA dates
       # for archive decision pages (both advisory reads: a failed read keeps the cache), then the FDA
       # record block, then one fact-first sentence under every APPROVED banner.
-      - name: "FDA Novel Drug Approvals 2026 list (cached; never counted by us)"
-        continue-on-error: true
-        run: python sync_novel_approvals.py
+      # (The FDA Novel Drug Approvals list itself is now read once, early, by the auto-post step above.)
 
       - name: "Drugs@FDA action dates for archive decision pages (unambiguous matches only)"
         continue-on-error: true
@@ -1552,10 +1563,15 @@ jobs:
           grep -q "READOUT WATCH:" readouts_watch.txt 2>/dev/null && NEED=1
           grep -q "DATE RECHECK NEEDS A HUMAN" recheck.txt 2>/dev/null && NEED=1
           grep -q "PDUFA EVIDENCE NEEDS A HUMAN" evidence.txt 2>/dev/null && NEED=1
+          grep -q "FDA OUTCOME NEEDS A HUMAN" fda_outcomes.txt 2>/dev/null && NEED=1
+          grep -q "FDA OUTCOME AUTO-POSTED" fda_outcomes.txt 2>/dev/null && NEED=1
           if [ "$NEED" = "1" ]; then
             {
               echo "The server-side rebuild found item(s) needing primary-source verification before publishing."
-              echo "(The pipeline never auto-publishes an outcome — that step needs judgment.)"
+              echo "(The pipeline publishes an outcome on its own only when the FDA's Novel Drug Approvals list names"
+              echo " exactly one pending application; those posts are listed first for a glance. Everything else needs judgment.)"
+              echo; echo "## FDA outcomes from the FDA's Novel Drug Approvals list (AUTO-POSTED = live, glance at it; NEEDS A HUMAN = not posted)"
+              echo '```'; cat fda_outcomes.txt 2>/dev/null || echo "(not run)"; echo '```'
               echo; echo "## FDA reconciliation — approvals possibly not in our archive"
               echo '```'; cat reconcile.txt; echo '```'
               echo; echo "## BPC vendor cross-check — imminent catalysts"
@@ -1637,6 +1653,7 @@ jobs:
           git add _decision_verification.json _decision_verification_cache.json 2>/dev/null || true
           git add _live_published.json _corrections.json 2>/dev/null || true   # sync_live_log.py: the watch's posts, retractions
           git add _date_checks.json 2>/dev/null || true   # recheck_upcoming_dates.py's CONFIRMED re-reads
+          git add _drug_approvals_confirmed.json 2>/dev/null || true   # auto_fda_outcomes.py's posted approvals (render guard ledger)
           # moat caches (2026-11-26), one file per git add: a pathspec that does not exist aborts the whole add
           # chembl_synonyms_cache.json (2026-11-27): never staged, so every run re-asked ChEMBL for 568 names and spent
           # 15 of its 55 minutes in one step (run 578, 06:13-06:28 ET)
