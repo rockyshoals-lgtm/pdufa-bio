@@ -1530,7 +1530,7 @@ jobs:
         if: ${{ always() }}
         run: python check_adcom_results.py > adcom.txt 2>&1 || true; cat adcom.txt
 
-      - name: Detect readouts needing exact date + outcome (advisory)
+      - name: Detect passed readouts that still need a person (advisory)
         if: ${{ always() }}
         run: python check_readouts_reported.py > readouts.txt 2>&1 || true; cat readouts.txt
 
@@ -1580,7 +1580,7 @@ jobs:
               echo '```'; cat decided.txt; echo '```'
               echo; echo "## AdComm meetings past-date with no published vote result"
               echo '```'; cat adcom.txt; echo '```'
-              echo; echo "## Readouts whose window closed last month (confirm exact date + outcome to upgrade)"
+              echo; echo "## Passed readouts that need a person (every past window; rows already settled are only counted)"
               echo '```'; cat readouts.txt; echo '```'
               echo; echo "## Registry watch — ClinicalTrials.gov contradicts a pending readout (TERMINATED / COMPLETED / results posted)"
               echo '```'; cat readouts_watch.txt 2>/dev/null || echo "(not run)"; echo '```'
