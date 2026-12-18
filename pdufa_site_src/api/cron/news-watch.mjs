@@ -5,7 +5,8 @@ import { check, etDayStart, etIso, sentence, sourceLabel, reconcile, corrections
   readState, readControl, compareSource, sourcePrint, RECHECK_AT }
   from '../_live_check.mjs';
 
-/** The every-minute news watch (vercel.json cron "* * * * *"). David, 2026-11-27: "Ensure its down to minutes".
+/** The news watch (vercel.json cron "0 */3 * * *": every 3 hours, on the hour, UTC). David, 2026-11-27: "Ensure its down
+ *  to minutes"; then, 2026-12-18, "Whole watch" to "just scan every 3 hours" (it ran every minute until then).
  *
  *  Each run reads, in parallel, with an overall deadline well inside the function's limit:
  *    * SEC EDGAR's live list of 8-K and 6-K filings (only when SEC_USER_AGENT is set: the SEC requires a contact in
@@ -15,7 +16,7 @@ import { check, etDayStart, etIso, sentence, sourceLabel, reconcile, corrections
       posts; a later item's own page is read for its dateline.
  *  A newswire release alone is never posted (red team 3): a forged release passes every check of the page itself.
  *  Each item goes through _live_check.mjs. An item that passes is posted at once: it is written to the store and
- *  shows on the drug's page and at /api/v1/live within the minute, with the source's time and the time it was
+ *  shows on the drug's page and at /api/v1/live at once, with the source's time and the time it was
  *  posted (RULE 1: Eastern, with the zone). An item that fails is not posted; the GitHub news watch still raises its
  *  HELD lead for review, as before.
  *
@@ -31,7 +32,11 @@ import { check, etDayStart, etIso, sentence, sourceLabel, reconcile, corrections
  *  runs. One run at a time (live:lock, SET NX EX 50). Store: live:state and live:control, read once per run and written only when a
  *  post or the filing cache changes, or every 10 minutes (the heartbeat). Guard: tests/test_live_watch.py. */
 
-const EDGAR_CURRENT = t => `https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=${t}&company=&dateb=&owner=include&start=0&count=100&output=atom`;
+const EDGAR_CURRENT = (t, start = 0) => `https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=${t}&company=&dateb=&owner=include&start=${start}&count=100&output=atom`;
+// Every 3 hours, more than 100 8-Ks can be filed between runs, so the SEC's list is read page by page (100 a page) back
+// to EDGAR_LOOKBACK_MS before this run: two runs and a half, so a missed run never leaves a gap. At most EDGAR_PAGES.
+const EDGAR_LOOKBACK_MS = 7.5 * 3600000;
+const EDGAR_PAGES = 8;
 const UA_SITE = 'Mozilla/5.0 (compatible; pdufa.bio news watch; +https://www.pdufa.bio/about)';
 const DEADLINE_MS = 35000;          // stop reading sources here; maxDuration is 55 s
 const SEEN_MAX = 300;
@@ -77,7 +82,8 @@ function printOf(html, channel, title, cos, rows, finalUrl = '', key = 'print') 
  *  sponsor's page that refuses, now sits at another address of the site, or no longer reads as the release is paused
  *  after ten minutes of tries; timeouts and server errors after thirty. An SEC file never changes once filed, so its
  *  being unreadable (the SEC's rate limit, a slow minute) never pauses a post: after ten tries that re-read is
- *  skipped. At most two SEC files and six posts in all are read per run. */
+ *  skipped. At most two SEC files and six posts in all are read per run. Since the watch runs every 3 hours (2026-12-18),
+ *  the re-reads fall on its next three runs, and a sponsor page that fails twice in a row is paused. */
 async function recheckPosts(pub, ua, until, nowMs) {
   const out = {};                                               // id -> fields to set, applied only to a post still up
   const pause = (id, why) => { out[id] = { status: 'paused', paused_at: etIso(nowMs), source_print: undefined,
@@ -118,7 +124,7 @@ async function recheckPosts(pub, ua, until, nowMs) {
       // the print is kept only while a re-read is still to come, so the state stays small
       out[id] = { checks: n + 1, tries: 0, first_try: 0, hard: false, rechecked_at: etIso(nowMs),
         ...(n + 1 >= RECHECK_AT.length ? { source_print: undefined } : r.print ? { source_print: r.print } : {}) };
-    } catch { /* one post's re-read never stops the run; it is tried again next minute */ }
+    } catch { /* one post's re-read never stops the run; it is tried again next run */ }
   }));
   return out;
 }
@@ -128,15 +134,30 @@ async function edgarItems(ua, beat, seen, until, listed, nowMs) {
   const ciks = new Set(ARMED.rows.filter(r => r.cik).map(r => Number(r.cik)));
   const fresh = [];
   let read = 0;
-  const lists = await Promise.all(['8-K', '6-K'].map(async form => ({ form, xml: await get(EDGAR_CURRENT(form), { ua, until }) })));
-  for (const { xml } of lists) {
-    if (!xml) continue;
+  // Each form's list, newest first: the next page is read only while the oldest filing on this one is still inside the
+  // lookback (a page with no dated filing, or fewer than 100, ends it). Pages are read one after another, gently.
+  const lists = await Promise.all(['8-K', '6-K'].map(async form => {
+    const pages = [];
+    for (let i = 0; i < EDGAR_PAGES; i++) {
+      const xml = await get(EDGAR_CURRENT(form, i * 100), { ua, until });
+      if (!xml) break;
+      const es = parseFeed(xml);
+      pages.push(es);
+      const times = es.map(e => e.atMs).filter(Number.isFinite);
+      if (es.length < 100 || !times.length || Math.min(...times) < nowMs - EDGAR_LOOKBACK_MS) break;
+    }
+    return { form, entries: pages.flat(), ok: pages.length > 0 };
+  }));
+  const accs = new Set();
+  for (const { entries, ok } of lists) {
+    if (!ok) continue;
     read++;
-    for (const e of parseFeed(xml)) {
+    for (const e of entries) {
       const m = e.title.match(/^(\S+) - .*\((\d{10})\)/);
       if (!m || !ciks.has(Number(m[2]))) continue;
       const acc = (e.url.match(/(\d{10}-\d{2}-\d{6})/) || [])[1];
-      if (acc) listed.push(`edgar|${acc}`);
+      if (acc && accs.has(acc)) continue;                      // a filing can show on two pages as the list moves
+      if (acc) { accs.add(acc); listed.push(`edgar|${acc}`); }
       // a filing is read until it reads (5 tries at most, so unreadable ones never crowd out new ones, red team 11)
       const was = seen[`edgar|${acc}`];
       if (!acc || (was && (!plain(was) || typeof was.title === 'string' || Number(was.tries) >= 5))) continue;
@@ -148,7 +169,7 @@ async function edgarItems(ua, beat, seen, until, listed, nowMs) {
     const base = `https://www.sec.gov/Archives/edgar/data/${f.cik}/${f.acc.replace(/-/g, '')}`;
     const miss = () => { seen[`edgar|${f.acc}`] = { form: f.form, cik: f.cik, atMs: f.atMs, first: f.first, tries: f.tries + 1 }; };
     const idx = await get(base + '/index.json', { ua, until });
-    if (!idx) return miss();                                 // unread: try again next minute
+    if (!idx) return miss();                                 // unread: try again next run
     let names = [];
     try { names = JSON.parse(idx).directory.item.map(x => x.name).filter(n => /\.html?$/i.test(n)); } catch {}
     const exs = names.filter(n => /ex(?:hibit)?[-_]?99|press/i.test(n)).sort(), ex = exs[0];

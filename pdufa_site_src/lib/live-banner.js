@@ -1,4 +1,4 @@
-/* pdufa.bio "Just in": shows what the every-minute news watch posted (/api/v1/live) on the drug's PDUFA page and on
+/* pdufa.bio "Just in": shows what the news watch posted (/api/v1/live) on the drug's PDUFA page and on
    the home page, within a minute of the source. Every word from the API is set as text, never as HTML. Times are
    US Eastern with the zone (RULE 1). Built by inject_live_banner.py; guard: tests/test_live_watch.py. */
 (function () {

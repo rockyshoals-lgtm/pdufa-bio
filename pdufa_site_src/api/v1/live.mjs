@@ -3,8 +3,8 @@ import { readState, readControl, isRetracted } from '../_live_check.mjs';
 import ARMED from '../_watch_armed.mjs';
 import { READ_LUA } from '../_live_read.mjs';
 
-/** Free, keyless. What the every-minute news watch (api/cron/news-watch.mjs) has posted: each FDA decision it read
- *  from a primary source and posted within the minute, with the source's time, the time it was posted (Eastern, with
+/** Free, keyless. What the news watch (api/cron/news-watch.mjs, every 3 hours) has posted: each FDA decision it read
+ *  from a primary source and posted on the run that read it, with the source's time, the time it was posted (Eastern, with
  *  the offset; RULE 1), and its status:
  *    posted     read from the source by the automatic check; the source is read again about a minute later, then 30
  *               minutes and 3 hours later (rechecked_at), and the full review of the page follows
@@ -28,7 +28,7 @@ export default async (req, res) => {
       state = readState(v) || {};                 // a damaged store shows nothing
       // Shown unless live:control is absent, or a well-formed control whose "hide" is absent or false; anything else
       // (a typo, bad JSON, a malformed retract list) hides every post. A retract applies here at once, before the
-      // watch's next minute; a retract key that names no post and no armed row (a typo) hides every post, so a
+      // watch's next run; a retract key that names no post and no armed row (a typo) hides every post, so a
       // retraction that missed never leaves the post up (red team 6).
       const control = readControl(c);
       const pub = state.pub && typeof state.pub === 'object' && !Array.isArray(state.pub) ? state.pub : {};
@@ -60,10 +60,10 @@ export default async (req, res) => {
   return res.status(200).json({
     meta: {
       source: 'pdufa.bio', returned: posts.length,
-      watch: { every: '1 minute', last_heartbeat: b.at || null, heartbeat_note: 'The watch runs every minute and records this heartbeat at least every 10 minutes.',
+      watch: { every: '3 hours', last_heartbeat: b.at || null, heartbeat_note: 'The watch runs every 3 hours and records this heartbeat on each run.',
         posting: b.publish === true && !state.hidden, ...(state.hidden ? { posts_hidden: true } : {}), sources: { sec_edgar: b.edgar || null, sponsor_feeds: b.rss || null } },
       method: 'https://www.pdufa.bio/research/posting-speed',
-      note: 'Each post states what its primary source says, attributed to the source. A post is made only when an automatic check of the source headline passes; everything else waits for a full review. The source of each post is read again about a minute after it posts, then 30 minutes and 3 hours later (rechecked_at is the last time it still said the same), and a post whose source no longer says it is taken down until the full review. Times are US Eastern with their UTC offset.',
+      note: 'Each post states what its primary source says, attributed to the source. A post is made only when an automatic check of the source headline passes; everything else waits for a full review. The source of each post is read again on each of the watch's next three runs (rechecked_at is the last time it still said the same), and a post whose source no longer says it is taken down until the full review. Times are US Eastern with their UTC offset.',
     },
     data: posts.map(p => ({ id: p.id, ticker: p.ticker, kind: p.kind, text: p.text, status: p.status,
       source: p.source, posted_at: p.posted_at, minutes_after_source: p.minutes_after_source, page: p.page,

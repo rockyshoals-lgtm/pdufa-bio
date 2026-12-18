@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """inject_live_banner.py -- load the "Just in" banner (lib/live-banner.js) on the home page and on every armed
-drug's PDUFA page, so a decision the every-minute news watch posts shows there within the minute.
+drug's PDUFA page, so a decision the news watch posts shows there once the watch reads it.
 
 The pages are static and rebuilt by the rebuild; the banner fetches /api/v1/live (CDN, 30 s) in the browser and
 adds nothing when there is nothing to show. One marker-delimited script tag per page (LIVE:B ... LIVE:E), placed

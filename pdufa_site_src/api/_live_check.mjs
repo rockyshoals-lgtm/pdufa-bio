@@ -1,4 +1,4 @@
-/** The fast lane's automatic check: may a news item be posted on pdufa.bio within the minute?
+/** The fast lane's automatic check: may a news item be posted on pdufa.bio as soon as the watch reads it?
  *
  *  David, 2026-11-27: "Ensure its down to minutes" and "Fake news is worst than no news at all". So the check is
  *  built to say NO. An item is posted only when EVERY rule below holds; anything else waits for the existing

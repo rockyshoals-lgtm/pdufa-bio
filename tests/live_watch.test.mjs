@@ -1,5 +1,5 @@
 // node --test tests/live_watch.test.mjs   (run by tests/test_live_watch.py)
-// The every-minute news watch must post only what its primary source says, and say nothing it cannot check.
+// The news watch must post only what its primary source says, and say nothing it cannot check.
 // Headlines under a "red team" line are ones a red team (2026-11-27) got through an earlier version.
 import test from 'node:test';
 import assert from 'node:assert/strict';
