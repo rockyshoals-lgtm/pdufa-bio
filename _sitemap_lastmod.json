@@ -43,9 +43,9 @@
 },
 "pdufa_site_src/calendar/2026/december/index.html": {
 "date": "2026-12-18",
-"hash": "56ca585114e38038",
+"hash": "f8b86f1a9a138bcc",
 "hv": 3,
-"ts": "2026-12-18T11:45:21-05:00"
+"ts": "2026-12-18T12:41:30-05:00"
 },
 "pdufa_site_src/calendar/2026/july/index.html": {
 "date": "2026-12-18",
@@ -133,15 +133,15 @@
 },
 "pdufa_site_src/calendar/index.html": {
 "date": "2026-12-18",
-"hash": "04722743664aa576",
+"hash": "0c09d58ec3fcb783",
 "hv": 3,
-"ts": "2026-12-18T11:45:21-05:00"
+"ts": "2026-12-18T12:41:30-05:00"
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-18",
-"hash": "2f2e13ad190db2b1",
+"hash": "f7da523afbddde8b",
 "hv": 3,
-"ts": "2026-12-18T11:45:19-05:00"
+"ts": "2026-12-18T12:41:26-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -162,10 +162,10 @@
 "ts": "2026-12-16T09:23:06-05:00"
 },
 "pdufa_site_src/condition/cns-neurology/index.html": {
-"date": "2026-12-16",
-"hash": "3033297c9b8c4ed2",
+"date": "2026-12-18",
+"hash": "57dedefddee7aa70",
 "hv": 3,
-"ts": "2026-12-16T09:23:06-05:00"
+"ts": "2026-12-18T12:41:30-05:00"
 },
 "pdufa_site_src/condition/hematology/index.html": {
 "date": "2026-12-15",
@@ -589,9 +589,9 @@
 },
 "pdufa_site_src/corrections/index.html": {
 "date": "2026-12-18",
-"hash": "48cefc3b68eaa78b",
+"hash": "8d0835e42ffe1542",
 "hv": 3,
-"ts": "2026-12-18T11:45:21-05:00"
+"ts": "2026-12-18T12:41:30-05:00"
 },
 "pdufa_site_src/coverage/index.html": {
 "date": "2026-12-06",
@@ -2649,9 +2649,9 @@
 },
 "pdufa_site_src/crl/index.html": {
 "date": "2026-12-18",
-"hash": "ee71851baa317e19",
+"hash": "872f7b11c374914c",
 "hv": 3,
-"ts": "2026-12-18T11:45:22-05:00"
+"ts": "2026-12-18T12:41:30-05:00"
 },
 "pdufa_site_src/crl/letter/bl-125706-2023-08-01/index.html": {
 "date": "2026-12-18",
@@ -6016,10 +6016,10 @@
 "ts": "2026-11-19T00:24:14-05:00"
 },
 "pdufa_site_src/drug/al001/index.html": {
-"date": "2026-12-16",
-"hash": "59b1ef6da22f394b",
+"date": "2026-12-18",
+"hash": "1c5ff00639109726",
 "hv": 3,
-"ts": "2026-12-16T09:23:11-05:00"
+"ts": "2026-12-18T12:41:28-05:00"
 },
 "pdufa_site_src/drug/albuterol-sulfate/index.html": {
 "date": "2026-11-18",
@@ -18146,9 +18146,9 @@
 },
 "pdufa_site_src/fda-decision/PRAX-2026-12-15/index.html": {
 "date": "2026-12-18",
-"hash": "ad8ec2ee5dceb5ce",
+"hash": "0e6dd37081bb6ee5",
 "hv": 3,
-"ts": "2026-12-18T11:45:24-05:00"
+"ts": "2026-12-18T12:41:29-05:00"
 },
 "pdufa_site_src/fda-decision/PTCT-2025-07-28/index.html": {
 "date": "2026-12-18",
@@ -18779,9 +18779,9 @@
 },
 "pdufa_site_src/fda-this-month/index.html": {
 "date": "2026-12-18",
-"hash": "80c874be4ac66589",
+"hash": "f8e186e6e4352d44",
 "hv": 3,
-"ts": "2026-12-18T11:45:27-05:00"
+"ts": "2026-12-18T12:41:25-05:00"
 },
 "pdufa_site_src/feed/index.html": {
 "date": "2026-12-18",
@@ -20627,15 +20627,15 @@
 },
 "pdufa_site_src/screener/index.html": {
 "date": "2026-12-18",
-"hash": "f896b460fb09d00c",
+"hash": "f8be773cdad870a7",
 "hv": 3,
-"ts": "2026-12-18T11:45:24-05:00"
+"ts": "2026-12-18T12:41:30-05:00"
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-18",
-"hash": "9cedbd627e6329a2",
+"hash": "78e40bb435fa0aff",
 "hv": 3,
-"ts": "2026-12-18T11:45:27-05:00"
+"ts": "2026-12-18T12:41:30-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-18",
@@ -20865,10 +20865,10 @@
 "ts": "2026-12-08T07:44:03-05:00"
 },
 "pdufa_site_src/ticker/ALZN/index.html": {
-"date": "2026-12-06",
-"hash": "545cc28c7f1abdaf",
+"date": "2026-12-18",
+"hash": "9ab2511f5116ecca",
 "hv": 3,
-"ts": "2026-12-06T22:16:26-05:00"
+"ts": "2026-12-18T12:41:26-05:00"
 },
 "pdufa_site_src/ticker/AMGN/index.html": {
 "date": "2026-12-06",
@@ -23559,9 +23559,9 @@
 },
 "pdufa_site_src/tickers/index.html": {
 "date": "2026-12-18",
-"hash": "2d3f52ae228f7136",
+"hash": "e79f9c582532376d",
 "hv": 3,
-"ts": "2026-12-18T11:45:22-05:00"
+"ts": "2026-12-18T12:41:28-05:00"
 },
 "pdufa_site_src/vktx/index.html": {
 "date": "2026-12-17",

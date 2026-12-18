@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "140d44109cb57e509e09c6f44797339dfa063c91",
- "last_time_et": "2026-12-18 11:02 ET",
- "versions": 797,
+ "last_commit": "8e1fc6a33267f141ca08045457cebe06c7a73d5f",
+ "last_time_et": "2026-12-18 12:15 ET",
+ "versions": 799,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -47853,6 +47853,30 @@
    "name": "SLS009 (tambiciclib) Phase 2 preliminary topline",
    "st_was": "Guided",
    "st_now": "Reported"
+  },
+  {
+   "sha": "16c248ef1af7b5ea0940dc28fdf0035163fa2a02",
+   "ts": "2026-12-18 12:07 ET",
+   "id": "readout_lly_2027-12-15",
+   "field": "d",
+   "old": "2027-12-15",
+   "new": "2028-02-15",
+   "t": "LLY",
+   "name": "Mirikizumab",
+   "st_was": "Estimated",
+   "st_now": "Estimated"
+  },
+  {
+   "sha": "8e1fc6a33267f141ca08045457cebe06c7a73d5f",
+   "ts": "2026-12-18 12:15 ET",
+   "id": "readout_alzn_2026-08-31",
+   "field": "name",
+   "old": "AL001 Phase 1/2A lithium brain imaging trial in healthy adults Full pharmacokinetic and…",
+   "new": "AL001 Phase 1 lithium brain imaging trial in healthy adults Full pharmacokinetic and…",
+   "t": "ALZN",
+   "name": "AL001 Phase 1 lithium brain imaging trial in healthy adults Full pharmacokinetic and…",
+   "st_was": "Guided",
+   "st_now": "Guided"
   }
  ]
 }

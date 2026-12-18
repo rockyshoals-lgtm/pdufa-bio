@@ -2253,12 +2253,20 @@
    "note": "Re-opened Biomea Nov 10 Q3 release: 'Topline data is anticipated at the end of 2027. (OPAL)' verbatim. Only later Biomea release is Nov 12 investor-conference notice; no timing change."
   },
   "readout_oncy_2026-12-31": {
-   "checked": "2026-12-11",
-   "verdict": "HELD",
-   "source": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
-   "by": "manual",
-   "note": "Dec 10 2026 release read by independent check: no mention of GOBLET Cohort 4; date neither changed nor reaffirmed, row held as is",
-   "sig": "ec246a99a6bac0da"
+   "checked": "2026-12-18",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/10/14/3380838/0/en/oncolytics-biotech-provides-update-on-goblet-study-clinical-data-and-final-pancan-grant-payment.html",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "ec246a99a6bac0da",
+   "prior": {
+    "checked": "2026-12-11",
+    "verdict": "HELD",
+    "source": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
+    "by": "manual",
+    "note": "Dec 10 2026 release read by independent check: no mention of GOBLET Cohort 4; date neither changed nor reaffirmed, row held as is",
+    "sig": "ec246a99a6bac0da"
+   }
   },
   "readout_oncy_2027-06-30": {
    "checked": "2026-12-11",

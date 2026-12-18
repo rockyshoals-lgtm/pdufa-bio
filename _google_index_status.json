@@ -1781,6 +1781,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/crl/2026/december/14": {
+"checked": "2026-12-18",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/crl/2026/december/15": {
 "checked": "2026-12-16",
 "crawled": null,
