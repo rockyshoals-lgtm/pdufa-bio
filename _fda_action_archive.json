@@ -63,7 +63,7 @@
   ]
  },
  "ABBV-2026-06-16": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "JUVÉDERM - (SKINVIVE) (injectable HA)",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [
@@ -71,7 +71,7 @@
   ]
  },
  "ABBV-2026-06-26": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "SKYRIZI (risankizumab-rzaa)",
   "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
   "terms": [
@@ -79,8 +79,22 @@
    "risankizumab-rzaa"
   ]
  },
+ "ABBV-2026-11-23": {
+  "checked": "2026-12-06",
+  "class": "SUPPL",
+  "date": "2026-11-23",
+  "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf",
+  "name": "RINVOQ (upadacitinib)",
+  "record": "NDA 211675/S-032",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf",
+  "terms": [
+   "RINVOQ",
+   "upadacitinib",
+   "vitiligo"
+  ]
+ },
  "ADMA-2026-05-04": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "ASCENIV (RI-002)",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [
@@ -246,7 +260,7 @@
   ]
  },
  "AMPH-2026-02-24": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "Ipratropium Bromide HFA Inhalation Aerosol",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [
@@ -281,7 +295,7 @@
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218256"
  },
  "AMRX-2026-06-04": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "Romidepsin injection solution, 27.5 mg/5.5 m",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [
@@ -289,7 +303,7 @@
   ]
  },
  "ANIP-2026-04-08": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "Isosorbide Mononitrate Tablet USP (generic o",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [
@@ -317,7 +331,7 @@
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761304"
  },
  "ARGX-2026-05-08": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "VYVGART - (ADAPT SERON)",
   "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
   "terms": [
@@ -505,7 +519,7 @@
   ]
  },
  "AZN-2026-05-15": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "ENHERTU (fam-trastuzumab deruxtecan-nxki)",
   "reason": "3 decision-class approvals within -20..+3 days: ambiguous, not assigned",
   "terms": [
@@ -711,6 +725,15 @@
    "pegvaliase-pqpz"
   ]
  },
+ "BMRN-2026-12-11": {
+  "checked": "2026-12-15",
+  "name": "POMBILITI (cipaglucosidase alfa-atga) + OPFOLDA (miglustat)",
+  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
+  "terms": [
+   "POMBILITI",
+   "cipaglucosidase"
+  ]
+ },
  "BMY-2025-12-04": {
   "basis": "held-page audit 2026-11-26: FDA record read directly",
   "checked": "2026-11-26",
@@ -787,7 +810,7 @@
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219070"
  },
  "CRSP-2026-07-01": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "Casgevy (exagamglogene autotemcel)",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [
@@ -846,13 +869,13 @@
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761464"
  },
  "EBS-2026-01-14": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-17",
   "name": "OTC NARCAN Nasal Spray - carrying case",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": []
  },
  "EBS-2026-02-12": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-17",
   "name": "OTC NARCAN Nasal Spray - 6-count and 24-count multipacks",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": []
@@ -906,7 +929,7 @@
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220018"
  },
  "GILD-2026-02-06": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "Yescarta (axicabtagene ciloleucel) - label update, primary CNS lymphoma",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [
@@ -928,13 +951,13 @@
   ]
  },
  "GILD-2026-06-24": {
-  "checked": "2026-12-01",
-  "name": "Trodelvy (sacituzumab govitecan-hziy) plus K",
-  "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "Trodelvy",
-   "sacituzumab"
-  ]
+  "basis": "quote audit 2026-12-06: FDA approval letters (S-063, S-064) and FDA notice read directly",
+  "checked": "2026-12-06",
+  "date": "2026-06-24",
+  "name": "Trodelvy (sacituzumab govitecan-hziy), alone or with Keytruda (pembrolizumab)",
+  "oc": "Approved",
+  "record": "BLA 761115 S-063/S-064",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761115Orig1s064ltr.pdf"
  },
  "GKOS-2025-10-20": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
@@ -1244,6 +1267,21 @@
    "amivantamab"
   ]
  },
+ "JNJ-2026-12-10": {
+  "checked": "2026-12-12",
+  "class": "EFFICACY",
+  "date": "2026-12-10",
+  "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761342Orig1s022ltr.pdf",
+  "name": "TECVAYLI (teclistamab-cqyv) and TALVEY (talquetamab-tgvs)",
+  "record": "BLA 761291 SUPPL-19; BLA 761342 SUPPL-22",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761342Orig1s022ltr.pdf",
+  "terms": [
+   "TALVEY",
+   "talquetamab",
+   "TECVAYLI",
+   "teclistamab"
+  ]
+ },
  "KALV-2025-07-07": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -1343,7 +1381,7 @@
   ]
  },
  "LLY-2026-08-27": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "Mounjaro (tirzepatide)",
   "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
   "terms": [
@@ -1375,6 +1413,15 @@
   "terms": [
    "Olumiant",
    "baricitinib"
+  ]
+ },
+ "LLY-2026-12-11": {
+  "checked": "2026-12-11",
+  "name": "Foundayo (orforglipron)",
+  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
+  "terms": [
+   "Foundayo",
+   "orforglipron"
   ]
  },
  "LNTH-2026-03-06": {
@@ -1504,7 +1551,7 @@
   ]
  },
  "MRK-2026-06-12": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "KEYTRUDA (pembrolizumab) and KEYTRUDA QLEX (",
   "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
   "terms": [
@@ -1513,7 +1560,7 @@
   ]
  },
  "MRK-2026-06-18": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "CAPVAXIVE (Pneumococcal 21-valent Conjugate ",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [
@@ -1521,16 +1568,16 @@
   ]
  },
  "MRK-2026-06-24": {
-  "checked": "2026-12-01",
-  "name": "Trodelvy (sacituzumab govitecan-hziy) plus K",
-  "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "Trodelvy",
-   "sacituzumab"
-  ]
+  "basis": "quote audit 2026-12-06: Merck's FDA approval letters (Keytruda S-187, Keytruda Qlex S-004) read directly",
+  "checked": "2026-12-06",
+  "date": "2026-06-24",
+  "name": "Keytruda (pembrolizumab) with Trodelvy (sacituzumab govitecan-hziy)",
+  "oc": "Approved",
+  "record": "BLA 125514 S-187; BLA 761467 S-004",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s187ltr.pdf"
  },
  "MRK-2026-07-10": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "KEYTRUDA (pembrolizumab) plus Padcev (enfortumab vedotin-ejfv) - (KEYNOTE-B15/EV-304)",
   "reason": "4 decision-class approvals within -20..+3 days: ambiguous, not assigned",
   "terms": [
@@ -1599,7 +1646,7 @@
   "source_url": "https://www.fda.gov/vaccines-blood-biologics/vaccines/nuvaxovid"
  },
  "NVCR-2026-02-11": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-17",
   "name": "Optune Pax (Tumor Treating Fields) - locally advanced pancreatic cancer",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [
@@ -1627,7 +1674,7 @@
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218316"
  },
  "NVO-2026-03-03": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "Sogroya (somapacitan) - (REAL8)",
   "reason": "3 decision-class approvals within -20..+3 days: ambiguous, not assigned",
   "terms": [
@@ -1728,6 +1775,15 @@
    "secukinumab"
   ]
  },
+ "NVS-2026-12-15": {
+  "checked": "2026-12-15",
+  "name": "Khondaya (ianalumab-bdux)",
+  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
+  "terms": [
+   "Khondaya",
+   "ianalumab-bdux"
+  ]
+ },
  "OMER-2025-12-24": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -1789,7 +1845,7 @@
   "source_url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-supplement-noteworthy-approvals"
  },
  "PFE-2026-02-24": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "BRAFTOVI (encorafenib) in combination with c",
   "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
   "terms": [
@@ -1824,7 +1880,7 @@
   ]
  },
  "PFE-2026-06-24": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "IBRANCE (palbociclib) in combination with tr",
   "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
   "terms": [
@@ -1833,7 +1889,7 @@
   ]
  },
  "PFE-2026-07-10": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "KEYTRUDA (pembrolizumab) plus Padcev (enfortumab vedotin-ejfv) - (KEYNOTE-B15/EV-304)",
   "reason": "4 decision-class approvals within -20..+3 days: ambiguous, not assigned",
   "terms": [
@@ -1928,7 +1984,7 @@
   "source_url": "https://download.open.fda.gov/crl/CRL_BLA125845_20250707.pdf"
  },
  "RCKT-2026-03-27": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "KRESLADI (marnetegragene autotemcel)",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [
@@ -2020,7 +2076,7 @@
   ]
  },
  "REGN-2026-04-23": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "OTARMENI (lunsotogene parvec-cwha)",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [
@@ -2066,7 +2122,7 @@
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219285"
  },
  "RHHBY-2026-02-20": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "CALQUENCE plus venetoclax",
   "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
   "terms": [
@@ -2445,7 +2501,7 @@
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219209"
  },
  "VRTX-2026-07-01": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-15",
   "name": "Casgevy (exagamglogene autotemcel)",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [

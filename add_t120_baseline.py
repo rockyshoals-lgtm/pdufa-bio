@@ -160,7 +160,11 @@ def main():
         b = bars(tk, (pd - dt.timedelta(days=330)).isoformat(),
                  (pd + dt.timedelta(days=10)).isoformat())
         with _lock:
-            cache[k] = b
+            # 2026-12-10: an empty answer is a failed fetch (FMP capped, outage), not proof of short history.
+            # Caching it made the key look "asked and not there", and it went into the committed short list,
+            # skipped forever. Only a real series is cached; an empty one is retried on the next run.
+            if b:
+                cache[k] = b
             done[0] += 1
             if done[0] % 100 == 0:
                 print(f"  {done[0]:,}/{len(todo):,}", flush=True)
@@ -190,8 +194,8 @@ def main():
                 r[c] = f"{v:.6f}" if v is not None else ""
         else:
             missing += 1
-            if k in cache:
-                short.add(k)              # asked Polygon, window genuinely not there
+            if cache.get(k):
+                short.add(k)              # a real series came back and the window is genuinely not in it
             for c in NEW_COLS:
                 r.setdefault(c, "")
 

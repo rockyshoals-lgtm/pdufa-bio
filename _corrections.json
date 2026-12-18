@@ -1218,6 +1218,447 @@
    "was": "17 readout rows estimated from an early registry import, each giving only a drug and a month (June to September 2026) and none naming a trial, an NCT number or a source, were listed as 'No topline found' on /readouts and 'Window passed, no topline announced' on their ticker pages: BMY Nivolumab (2026-06); CELC Gedatolisib (2026-06); JAZZ Zanidatamab (2026-06); TLX 177Lu-TLX591 (2026-06); EXEL Cabozantinib (2026-07); JAZZ Lurbinectedin (2026-07); RARE GTX-102 (2026-07); SMMT Ivonescimab (2026-07); MRK Ensifentrine (2026-08); NVO Semaglutide (2026-08); ARQT Topical Roflumilast (2026-09); BIIB Litifilimab (2026-09); EXEL Cabozantinib (2026-09); GILD Sacituzumab Govitecan (2026-09); MRK Pembrolizumab (2026-09); VERA Atacicept (2026-09); VNDA VSJ-110 (2026-09).",
    "now": "They are removed. Without a named trial the window could not be checked, and 'no topline announced' cannot be said of a drug with several trials running (Summit reported HARMONi-3 results for ivonescimab on November 30, 2026). A check now keeps any estimated readout row without a trial, NCT number, program or source off the site.",
    "source": "pdufa.bio data review, December 2, 2026: the rows' own records (no trial, NCT or source); the readout listing standard at https://www.pdufa.bio/methodology"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/drug/povetacicept",
+   "was": "Drug pages listed every pending indication as \"under review\", including indications seen only on clinical-trial readout or conference rows. /drug/povetacicept read \"Indications under review: Generalized myasthenia gravis; IgA nephropathy\", though the FDA application covers IgA nephropathy only; about 585 drug pages carried the same mix-up.",
+   "now": "Drug pages now separate the two: an indication on a pending FDA decision date is \"under FDA review\", and one seen only in trials is \"in clinical trials\". /drug/povetacicept reads \"Indication under FDA review: IgA nephropathy. Also in clinical trials for: Generalized myasthenia gravis.\"",
+   "source": "Vertex release, November 25, 2026 (the povetacicept BLA in IgA nephropathy, review extended to no later than February 28, 2027); Vertex Q3 2026 release, November 2, 2026 (myasthenia gravis Phase 2 results expected first half of 2027); pdufa.bio data review, December 6, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/ABBV-rinvoq",
+   "was": "RINVOQ (upadacitinib) in nonsegmental vitiligo was described as \"under FDA review\" with \"Date not sourced\", and the calendar listed it as \"Q4 2026 (est.)\", until December 6, 2026.",
+   "now": "The FDA approved RINVOQ for adults and children 12 years and older with nonsegmental vitiligo on November 23, 2026. The page says so and links /fda-decision/ABBV-2026-11-23; the estimated calendar row is removed.",
+   "source": "FDA approval letter, NDA 211675/S-032, November 23, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf); AbbVie release, November 23, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/TEVA-igalmi",
+   "was": "IGALMI's at-home sNDA FAQ and key facts gave November 16, 2026 (Teva's announcement day) and said the FDA's action day was not stated, until December 6, 2026.",
+   "now": "The FDA approved NDA 215390 S-003 on November 13, 2026, one day before its November 14 goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 215390 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215390)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/CYTK-aficamten",
+   "was": "MYQORZO's MAPLE-HCM sNDA FAQ, key facts and description gave November 16, 2026 (Cytokinetics' announcement day) and said the FDA's action day was not on record, until December 6, 2026.",
+   "now": "The FDA approved NDA 219083 S-002 on November 13, 2026, one day before its November 14 goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 219083 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219083)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/CAPR-deramiocel",
+   "was": "The deramiocel FAQ, key facts and description said the Complete Response Letter's own date was not public, until December 6, 2026.",
+   "now": "The FDA's Complete Response Letter on BLA 125842 is dated November 20, 2026; the page states it.",
+   "source": "FDA Complete Response Letter, BLA 125842, November 20, 2026 (https://download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/TLX-tlx101-px",
+   "was": "The Pixclara page's FAQ and key facts gave September 14, 2026 (Telix's announcement day) as the approval day, until December 6, 2026.",
+   "now": "The FDA approved NDA 218592 on September 11, 2026, its goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 218592 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218592)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/BTAI",
+   "was": "The IGALMI at-home sNDA page (BTAI) gave November 16, 2026 (Teva's announcement day) as the approval day and said the FDA's action day was not stated, until December 6, 2026.",
+   "now": "The FDA approved NDA 215390 S-003 on November 13, 2026, one day before its November 14 goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 215390 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215390)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/TLX",
+   "was": "The TLX page gave September 14, 2026 (Telix's announcement day) as Pixclara's approval day and said the FDA's action day was not stated, until December 6, 2026.",
+   "now": "The FDA approved NDA 218592 on September 11, 2026, its goal date; the page states the FDA's day.",
+   "source": "Drugs@FDA, NDA 218592 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218592)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/fda-decision/INO-2026-10-30",
+   "was": "The VOCERYQ decision page gave INO's -21.9% October 30, 2026 close-to-close move as the stock's reaction to the FDA decision, until December 6, 2026.",
+   "now": "The FDA's press announcement posted at 4:32 PM ET and INOVIO's release at 6:01 PM ET on October 30, both after the 4:00 PM close, so that day's move came before the news. The page says so and no longer calls it the reaction.",
+   "source": "INOVIO press release, PR Newswire, October 30, 2026, 18:01 ET (https://www.prnewswire.com/news-releases/inovio-announces-fda-accelerated-approval-of-voceryq-an-immunotherapy-to-reduce-the-frequency-of-surgery-in-adults-with-recurrent-respiratory-papillomatosis-rrp-302925406.html); FDA press announcement, October 30, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/COGT-bezuclastinib-summit",
+   "was": "The bezuclastinib NonAdvSM page said the GIST (PEAK) application's PDUFA date \"is November 30, 2026\", until December 6, 2026.",
+   "now": "The FDA approved the GIST application, as Ekitna, on November 24, 2026; the page says the November 30 date was the goal and that the GIST application is approved. The NonAdvSM date stays December 30, 2026.",
+   "source": "FDA oncology approval notification, November 24, 2026 (NDA 221283); Cogent 8-K, August 10, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/PRAX-relutrigine",
+   "was": "The relutrigine page's source quote stopped at \"from September 27, 2026\", before the new goal date, until December 6, 2026.",
+   "now": "The quote now runs on to the date it is cited for: the PDUFA target action date moved from September 27, 2026 to December 27, 2026.",
+   "source": "Praxis 8-K, June 29, 2026 (extension); 8-K exhibit 99.1, August 6, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/VTRS-mr-107a-02",
+   "was": "The MR-107A-02 page gave the indication as \"Pain\" and linked a duplicate imsidolimab page under AnaptysBio, until December 6, 2026.",
+   "now": "The indication is moderate-to-severe acute pain, as Viatris states it; the related link goes to Vanda's imsidolimab page.",
+   "source": "Viatris 8-K exhibit 99.1, August 6, 2026 (https://www.sec.gov/Archives/edgar/data/1792044/000179204426000037/exhibit991-2q26earningsrel.htm)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/VTRS-mr-141",
+   "was": "The MR-141 page said the drug \"was approved by the FDA (announced October 16, 2026)\", until December 6, 2026.",
+   "now": "October 16, 2026 is the FDA's own approval day, not only the announcement day; the page says so.",
+   "source": "FDA action day for NDA 217064 S-005, October 16, 2026, as recorded on /fda-decision/VTRS-2026-10-16"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/VNDA-imsidolimab",
+   "was": "The imsidolimab page named no indication, until December 6, 2026.",
+   "now": "The BLA is for generalized pustular psoriasis (GPP); the page and the dataset row now say so.",
+   "source": "Vanda 8-K exhibit 99.1, August 5, 2026 (https://www.sec.gov/Archives/edgar/data/1347178/000162828026053308/vnda8-k852026exhibit991.htm)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/ANAB",
+   "was": "A second imsidolimab page at /pdufa/ANAB repeated Vanda's December 12, 2026 PDUFA date under AnaptysBio, until December 6, 2026.",
+   "now": "Vanda holds the BLA; /pdufa/ANAB now redirects to the Vanda imsidolimab page.",
+   "source": "Vanda 8-K exhibit 99.1, August 5, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/GILD-anito-cel",
+   "was": "The anito-cel page cited Gilead's Arcellx acquisition release, which gave an \"anticipated\" December 23, 2026 PDUFA date, until December 6, 2026.",
+   "now": "The page cites Gilead and Kite's November 4, 2026 release, which says the BLA is under review with a PDUFA target date of December 23, 2026. The date is unchanged.",
+   "source": "Gilead and Kite release, Business Wire, November 4, 2026 (https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pdufa/SVRA-molbreevi",
+   "was": "The MOLBREEVI page's search description said the PDUFA target \"is\" November 22, 2026, and its indication ended in \"BLA\", until December 6, 2026.",
+   "now": "The description says the November 22 goal date passed and that Savara said the FDA will not act by it; the indication is autoimmune pulmonary alveolar proteinosis (aPAP).",
+   "source": "Savara release, November 20, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/fda-decision/GILD-2026-06-24",
+   "was": "The June 24, 2026 Trodelvy decision page cited no source and named the drug \"Trodelvy (sacituzumab govitecan-hziy) plus K\", until December 6, 2026.",
+   "now": "The page cites the FDA's approval notice and letters (BLA 761115 S-063, Trodelvy alone; S-064, with pembrolizumab), both June 24, 2026, and names the drug in full.",
+   "source": "FDA approval letters, BLA 761115 S-063 and S-064, June 24, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761115Orig1s064ltr.pdf)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/fda-decision/MRK-2026-06-24",
+   "was": "The June 24, 2026 Trodelvy with Keytruda decision page cited no source and named the drug \"Trodelvy (sacituzumab govitecan-hziy) plus K\", until December 6, 2026.",
+   "now": "The page cites the FDA's approval notice and letters (BLA 761115 S-063 and S-064, June 24, 2026) and names the drug in full.",
+   "source": "FDA approval letter, BLA 761115 S-064, June 24, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761115Orig1s064ltr.pdf)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/developers",
+   "was": "The API's cohort fields (cohort_move_median_pct, p25, p75, cohort_n) came from a July cut of the run-up study; INOVIO's row read -0.9% (n=302) while its decision page gave the current 4.1% (n=137), until December 6, 2026.",
+   "now": "The fields are recomputed from the current study for each row's market-cap tier, every rebuild; for micro-caps the signed median is -1.27% (n=137). The page's 4.1% is the median size of the move, either direction.",
+   "source": "pdufa.bio run-up study (runup_study_stats.json, pdufa_runup_bifrost_v2.csv)"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/fda-decision/MRK-2026-06-24",
+   "was": "For part of December 6, 2026, Merck's June 24, 2026 decision page named the drug as Gilead's Trodelvy, alone or with Keytruda, and cited Gilead's Trodelvy letters (BLA 761115 S-063 and S-064).",
+   "now": "The page names Merck's own approval: Keytruda (pembrolizumab) with Trodelvy (sacituzumab govitecan-hziy), and Keytruda Qlex with it, first-line PD-L1-positive (CPS 10 or higher) triple-negative breast cancer, and cites Merck's letters BLA 125514 S-187 and BLA 761467 S-004.",
+   "source": "FDA approval letter, BLA 125514 S-187, June 24, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s187ltr.pdf)"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/readouts",
+   "was": "For part of December 8, 2026, /readouts and /ticker/JSPR listed Jasper's Dec 8 release on briquilimab as a transplant conditioning agent in severe combined immunodeficiency (SCID) as the sponsor release for its separate briquilimab chronic spontaneous urticaria trial (NCT06162728).",
+   "now": "The urticaria trial's row now reads no topline found as of December 8, 2026. Its share move over the July 2026 window is still shown, as on every passed window, and is not tied to any release. The Dec 8 release is listed only on the SCID conditioning study's row, as Reported.",
+   "source": "Jasper Therapeutics Form 8-K, December 8, 2026 (https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea0314736-8k_jasper.htm); ClinicalTrials.gov NCT06162728 (https://clinicaltrials.gov/study/NCT06162728)"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/pdufa/RHHBY-gazyva",
+   "was": "The Gazyva systemic lupus erythematosus row still showed the FDA decision as upcoming (expected by December 2026) after the approval, from December 4 to December 8, 2026.",
+   "now": "The row is marked Approved, dated to the December 4, 2026 announcement, with its own decision page.",
+   "source": "Roche media release, December 4, 2026 (https://www.roche.com/media/releases/med-cor-2026-12-04); Genentech release, Business Wire, December 4, 2026"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/ticker/OCS",
+   "was": "The Oculis licaminlimab PREDICT-1 topline row still said “around year-end 2026” after Oculis's December 8, 2026 R&D Day release moved it to early January 2027.",
+   "now": "Dated early January 2027 (month precision), quoting the December 8 release.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417199/0/en/r-d-day-highlights-advances-in-precision-dry-eye-treatment-and-eye-to-brain-neuroprotection.html"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/ticker/JSPR",
+   "was": "The Jasper vensobafusp alfa (KP104) interim IgAN row still said the fourth quarter of 2026 after Jasper's December 8, 2026 release moved it to early January 2027.",
+   "now": "Dated early January 2027 (month precision), quoting the December 8 release (SEC Form 8-K, Exhibit 99.1).",
+   "source": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea031473601ex99-1.htm"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/ticker/AGEN",
+   "was": "The Agenus BOT+BAL ESMO Asia row still showed the December 5, 2026 presentation as passed with no results release, although Agenus released the results that evening (9:50 PM ET).",
+   "now": "Marked Reported December 5, 2026, linking Agenus's release.",
+   "source": "https://www.businesswire.com/news/home/20261205960571/en/"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/ticker/OLMA",
+   "was": "The Olema OP-3136 Phase 1 row still showed the poster P1-4-16, Wednesday, December 9, 2026, 11:30 AM to 1:00 PM ET as upcoming after Olema released the data on December 8, 2026.",
+   "now": "Marked Reported December 8, 2026, linking Olema's release; the poster day stays in the row's history.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/ticker/OLMA",
+   "was": "The Olema palazestrant plus everolimus row still showed the poster P4-13-28, Thursday, December 10, 2026, 6:00 to 7:30 PM ET as upcoming after Olema released the data on December 8, 2026.",
+   "now": "Marked Reported December 8, 2026, linking Olema's release; the poster day stays in the row's history.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/ticker/OLMA",
+   "was": "The Olema palazestrant plus atirmociclib row still showed the presentation PS10-11, Friday, December 11, 2026, 8:00 to 9:30 AM ET as upcoming after Olema released the data on December 8, 2026.",
+   "now": "Marked Reported December 8, 2026, linking Olema's release; the poster day stays in the row's history.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/ticker/CLRB",
+   "was": "The Cellectar CLR 125 Phase 1b row still showed initial data as due in the fourth quarter of 2026 after Cellectar announced initial dosimetry data on December 2, 2026.",
+   "now": "Marked Reported December 2, 2026, linking Cellectar's release, which puts further safety and activity results in the first half of 2027.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/02/3413860/29076/en/cellectar-biosciences-to-present-two-posters-highlighting-initial-clinical-data-from-phase-1b-trial-of-clr-125-in-triple-negative-breast-cancer-tnbc-patients-at-the-san-antonio-bre.html"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/pdufa/GILD-yeztugo",
+   "was": "The FAQ on 15 open PDUFA date pages called an already-approved product a “candidate under FDA review” (for example Yeztugo, IDVYNSO and Joenja), although each pending application is a supplement or a new presentation of a drug the FDA has already approved.",
+   "now": "Each FAQ now says the company's supplemental application (sNDA or sBLA), or its NDA, is under FDA review, and explains what a supplement is.",
+   "source": "Each row's own application type, from the sponsor's filing or release cited on the page"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/pdufa/GILD-anito-cel",
+   "was": "The anito-cel (anitocabtagene autoleucel) PDUFA row gave the indication as “Relapsed or refractory multiple myeloma (fourth-line)”, while Gilead's release says the study enrolled people who received three or more prior lines of therapy (4L+).",
+   "now": "The indication reads “after three or more prior lines of therapy (4L+)”, in the release's own words.",
+   "source": "Gilead and Kite release, Business Wire, November 4, 2026 (https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/)"
+  },
+  {
+   "date": "2026-12-08",
+   "page": "/drug/anito-cel",
+   "was": "The anito-cel and annamycin drug pages called a generic name (anitocabtagene autoleucel, naxtarubicin) “the brand name” and said it was the name carried “since FDA approval”. Neither drug is approved.",
+   "now": "Each of those pages now says the name is another name for the same drug. Five pages for approved drugs (Rezdiffra, XPOVIO, VOQUEZNA, VOXZOGO, BRUKINSA) still say brand name, without the approval clause.",
+   "source": "Gilead and Kite release, Business Wire, November 4, 2026: the BLA for anitocabtagene autoleucel is under FDA review (https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/)"
+  },
+  {
+   "date": "2026-12-09",
+   "page": "/ticker/IVA",
+   "was": "Inventiva's Phase 3 NATiV3 trial of lanifibranor in MASH was listed with topline results guided for the fourth quarter of 2026.",
+   "now": "Removed. On Dec 8, 2026 Inventiva said it “is not in a position to report topline results in Q4 2026 as previously communicated” and plans to give an update in Q1 2027 on the timeline for reporting them. It gave no new date, so none is listed until it does.",
+   "source": "Inventiva press release, GlobeNewswire, December 8, 2026 (https://www.globenewswire.com/news-release/2026/12/08/3417763/0/en/inventiva-provides-update-on-phase-3-nativ3-clinical-trial-of-lanifibranor-in-mash.html)"
+  },
+  {
+   "date": "2026-12-09",
+   "page": "/ticker/ARWR",
+   "was": "Arrowhead's ARO-ALK7 Part 1 poster at WCIRDC 2026 (Dec 3) showed as “Scheduled date passed” with no company results release found.",
+   "now": "Shown as a company-posted presentation of Dec 3, 2026, linking the Part 1 poster Arrowhead posted on its WCIRDC 2026 event page, with the poster's own conclusion.",
+   "source": "Arrowhead WCIRDC 2026 event page, which lists Abstract #0062 in the Dec 3 poster session and links the Part 1 poster (https://ir.arrowheadpharma.com/events/event-details/world-congress-insulin-resistance-diabetes-cardiovascular-disease-wcirdc-2026)"
+  },
+  {
+   "date": "2026-12-09",
+   "page": "/ticker/PRAX",
+   "was": "Praxis's elsunersen EMBRAVE Part A poster at AES 2026 (Dec 6) showed as “Scheduled date passed” with no company results release found.",
+   "now": "Shown as a company-posted presentation of Dec 6, 2026, linking the poster Praxis posted on its publications page, with the poster's primary-endpoint line.",
+   "source": "Praxis Scientific Publications page, AES 2026 poster (https://praxismedicines.com/wp-content/uploads/2026/12/AES2026_EMBRAVE-Part-A-Elsu-EAP-1.pdf)"
+  },
+  {
+   "date": "2026-12-09",
+   "page": "/calendar",
+   "was": "Every “days left” countdown on the site (homepage, /calendar, event and ticker pages) counted from the reader’s own date. Between midnight in New York and midnight where the reader was, a reader west of New York saw one day too many (after 9 PM Pacific on December 8, Vanda’s December 12 date showed 4 days instead of 3), and a reader east of New York saw one day too few between their own midnight and New York’s. The data API’s t_minus counted from the UTC date and ran one day short each evening.",
+   "now": "Every countdown and the API count from today’s date in New York, the same day the page’s Updated stamp names. The dates themselves were never wrong.",
+   "source": "Review of the site's countdown code, December 9, 2026, prompted by an outside audit. The page's Updated stamp and every goal date are kept in Eastern time."
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/pdufa/BMRN-voxzogo-achondroplasia",
+   "was": "From about 3 AM Eastern on December 11 until this fix went live, a site step treated BioMarin's VOXZOGO (vosoritide) full-approval application and Sarepta's AMONDYS 45 and VYONDYS 53 traditional-approval applications, both with a February 28, 2027 goal date, as one application filed by two partners, because both names contain the word “approval”. The BioMarin page was titled “BMRN / SRPT”, said the two companies shared one application, and cited Sarepta's June 30, 2026 release; the Sarepta page was marked as a duplicate of it.",
+   "now": "They are two separate applications with the same goal date. Each page names only its own sponsor and cites its own source: BioMarin's 8-K of November 2, 2026 for VOXZOGO, Sarepta's June 30, 2026 release for AMONDYS 45 and VYONDYS 53. The step no longer pairs applications on generic words.",
+   "source": "BioMarin 8-K EX-99.1, Nov 2, 2026 (VOXZOGO full approval, PDUFA Feb 28, 2027); Sarepta release, Jun 30, 2026 (sNDAs accepted, PDUFA Feb 28, 2027), as cited on each page."
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/VNDA",
+   "was": "Vanda's Phase III study of VQW-765 in social anxiety disorder (NCT07221578) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Vanda reported on October 14, 2026 that the study did not meet its primary endpoint. The row now shows it.",
+   "source": "Vanda Pharmaceuticals press release, Oct 14, 2026 (PR Newswire)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/BIVI",
+   "was": "BioVie's Phase 2 ADDRESS-LC study of bezisterim in long COVID (NCT06847191) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "BioVie reported topline results on September 15, 2026: in the intent-to-treat population no individual endpoint reached statistical significance. The row now shows it.",
+   "source": "BioVie press release, Sep 15, 2026"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/ZURA",
+   "was": "Zura Bio's Phase 2 TibuSHIELD study of tibulizumab in hidradenitis suppurativa (NCT06993610) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Zura Bio reported on November 9, 2026 that the study did not meet its primary endpoint at either dose. The row now shows it.",
+   "source": "Zura Bio press release, Nov 9, 2026 (Business Wire)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/AGMB",
+   "was": "Agomab's Phase 2a STENOVA study of ontunisertib in fibrostenosing Crohn's disease (NCT05843578) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Agomab reported the study's randomized part on November 17, 2025 and its 48-week open-label part on October 1, 2026. The row now shows it.",
+   "source": "Agomab press releases, Nov 17, 2025 and Oct 1, 2026"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/SION",
+   "was": "Sionna's Phase 2a PreciSION CF study of SION-719 added to Trikafta (NCT07108153) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Sionna's September 14, 2026 release says the trial did not achieve its key activity endpoint. The row now shows it.",
+   "source": "Sionna Therapeutics press release, Sep 14, 2026 (GlobeNewswire)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/EYPT",
+   "was": "EyePoint's Phase 3 LUGANO study of DURAVYU in wet AMD (NCT06668064) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "EyePoint's October 19, 2026 release says LUGANO did not meet the primary endpoint in its full dataset. The row now shows it.",
+   "source": "EyePoint press release, Oct 19, 2026 (GlobeNewswire)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/ELTX",
+   "was": "Elicio's Phase 2 AMPLIFY-7P study of ELI-002 7P in pancreatic cancer (NCT05726864) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Elicio's October 23, 2026 release says the study did not meet its primary disease-free survival endpoint in the intent-to-treat population. The row now shows it.",
+   "source": "Elicio Therapeutics press release, Oct 23, 2026 (GlobeNewswire)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/AVIR",
+   "was": "Atea's Phase 3 C-BEYOND study of bemnifosbuvir-ruzasvir in hepatitis C (NCT06868264) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Atea announced positive topline results in July 2026; the study met its primary endpoint. The row now links Atea's November 9, 2026 third-quarter report of those results.",
+   "source": "Atea Pharmaceuticals third-quarter 2026 release, Nov 9, 2026 (GlobeNewswire)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/CERS",
+   "was": "Cerus's Phase 3 RedeS study of INTERCEPT-treated red blood cells (NCT03037164) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Cerus reported positive topline results on November 2, 2026: the primary efficacy endpoint was met. The row now shows it.",
+   "source": "Cerus Corporation press release, Nov 2, 2026 (Business Wire)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/IBRX",
+   "was": "ImmunityBio's randomized QUILT-2.005 study of ANKTIVA plus BCG in BCG-naive bladder cancer (NCT02138734) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "ImmunityBio reported on November 9, 2026 that Cohort A (carcinoma in situ) met the primary endpoint against BCG alone. The row now shows it.",
+   "source": "ImmunityBio press release, Nov 9, 2026 (Business Wire)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/SLN",
+   "was": "Silence's Phase 2 SANRECO study of divesiran (SLN124) in polycythemia vera (NCT05499013) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Silence reported positive topline results on August 10, 2026: the primary endpoint was met (88% responders on divesiran vs 19% on placebo). The row now shows it.",
+   "source": "Silence Therapeutics press release, Aug 10, 2026 (Business Wire)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/CLLS",
+   "was": "Cellectis's BALLI-01 study of lasme-cel (UCART22) in B-cell acute lymphoblastic leukemia (NCT04150497) was listed as a passed readout window with no topline found as of December 10, 2026.",
+   "now": "Cellectis presented final Phase 1 BALLI-01 results on June 11, 2026 and said on September 14, 2026 that it will exit lasme-cel development while seeking a partner. The row now shows that.",
+   "source": "Cellectis press releases, Jun 11, 2026 and Sep 14, 2026"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/VYGR",
+   "was": "Voyager's VY7523 tau PET readout from the multiple ascending dose trial in Alzheimer's disease was still listed as guided for the fourth quarter of 2026 after Voyager released the results on December 10, 2026.",
+   "now": "Shown as reported on December 10, 2026. Voyager said the study “did not meet a key secondary endpoint to slow the accumulation of pathological tau” and that it “has decided to discontinue further development of VY7523.”",
+   "source": "Voyager Therapeutics press release, December 10, 2026 (https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/BNTX",
+   "was": "BioNTech's Phase 3 PRESERVE-003 trial of gotistobart (NCT05671510) was listed with its first interim analysis guided for 2026 after BioNTech's December 3, 2026 statement.",
+   "now": "The first interim analysis took place with no results released: the data monitoring committee recommended the trial continue without modification and both companies remain blinded. The row now tracks the second interim analysis of overall survival, which BioNTech says is “on track for 2027.”",
+   "source": "BioNTech statement, December 3, 2026 (https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/ONCY",
+   "was": "Oncolytics' randomized REO 033 study of pelareorep in colorectal cancer was listed with a Part A interim update guided by year-end 2026, from its September 28, 2026 release.",
+   "now": "Dated January 2027 (month precision): Oncolytics' December 10, 2026 release says it will “Report initial randomized clinical observations from REO 033 in January 2027.” A second row covers the expanded dataset it plans for mid-February 2027.",
+   "source": "Oncolytics Biotech press release, December 10, 2026 (https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/MOLN",
+   "was": "Molecular Partners' MP0533 Phase 1/2a dose escalation results in AML were listed as December 2026 (month precision).",
+   "now": "Dated December 14, 2026: the company's December 10, 2026 release says the data are “to be presented at ASH 2026 on December 14” (poster, 6:00 to 8:00 pm CST).",
+   "source": "Molecular Partners press release, December 10, 2026 (https://investors.molecularpartners.com/news-releases/news-release-details/molecular-partners-launches-pentrix-bio-advance-mp0533-acute)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/CGON",
+   "was": "CG Oncology's BOND-003 Cohort P poster at SUO 2026 (Dec 4) showed as “Scheduled date passed” with no company results release found.",
+   "now": "Shown as a company-posted presentation of Dec 4, 2026, linking the poster CG Oncology posted on its Congress Hub, with the poster's own conclusion.",
+   "source": "CG Oncology Congress Hub, “SUO 2026 – BOND-003 Cohort P 12-Month Poster” (https://cgoncology.com/abstracts-and-presentations/)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/BCTX",
+   "was": "BriaCell's Bria-ABC poster P5-13-20 at SABCS 2026 (Dec 11) showed as “Scheduled date passed” with no company results release found.",
+   "now": "Reported Dec 11, 2026: BriaCell's release gives median overall survival of 8.2 months in patients with prior checkpoint inhibitor therapy versus 14.1 months without, in a pooled, blinded Phase 3 analysis that does not compare Bria-IMT with control.",
+   "source": "BriaCell press release, GlobeNewswire, December 11, 2026, 07:30 ET (https://www.globenewswire.com/news-release/2026/12/11/3419853/0/en/briacell-highlights-24-month-phase-2-response-and-new-phase-3-clinical-analyses-at-sabcs-2026.html)"
+  },
+  {
+   "date": "2026-12-11",
+   "page": "/ticker/BCTX",
+   "was": "BriaCell's Bria-ABC poster P5-10-11 at SABCS 2026 (Dec 11) showed as “Scheduled date passed” with no company results release found.",
+   "now": "Reported Dec 11, 2026: BriaCell's release says lesion shrinkage of any size occurred in 42.4% of lung and 41.3% of lymph node lesions versus 35.2% of liver lesions, and that because treatment groups were pooled the findings cannot be attributed to Bria-IMT.",
+   "source": "BriaCell press release, GlobeNewswire, December 11, 2026, 07:30 ET (https://www.globenewswire.com/news-release/2026/12/11/3419853/0/en/briacell-highlights-24-month-phase-2-response-and-new-phase-3-clinical-analyses-at-sabcs-2026.html)"
+  },
+  {
+   "date": "2026-12-13",
+   "page": "/ticker/BLTE",
+   "was": "Belite Bio's DRAGON results talk at FLORetina ICOOR 2026 (Dec 3) showed as “Scheduled date passed” with no company results release found.",
+   "now": "Shown as a company-posted presentation of Dec 3, 2026, linking the deck Belite Bio posted on its investor site, with the deck's own primary endpoint sentence.",
+   "source": "Belite Bio investor site, event “FLORetina ICOOR Meeting 2026” (https://belitebio.gcs-web.com/events/event-details/floretina-icoor-meeting-2026)"
+  },
+  {
+   "date": "2026-12-13",
+   "page": "/pdufa/MRK-enflonsia",
+   "was": "The indication read “RSV lower respiratory tract disease in children under 2 at increased risk, through their second RSV season”, which could be read as treatment.",
+   "now": "It reads “Prevention of RSV lower respiratory tract disease …”, as Merck’s filing states; the application is for prevention, not treatment.",
+   "source": "Merck 8-K 2026-10-29 (EX-99.1, Q3 2026 results) (https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm)"
+  },
+  {
+   "date": "2026-12-13",
+   "page": "/ticker/JNJ",
+   "was": "J&J's AURIGA final efficacy and safety poster at ASH 2026 (abstract #4028, Dec 13) still showed as guided, with no result.",
+   "now": "Shown as a company-posted presentation of Dec 13, 2026, linking the poster J&J posted on J&J Medical Connect, with the poster's own conclusion sentence.",
+   "source": "J&J Medical Connect, ASH 2026 congress page (https://www.jnjmedicalconnect.com/therapeutic-areas/oncology/congress/ash-2026), and J&J's ASH 2026 abstract chart (https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart)"
+  },
+  {
+   "date": "2026-12-15",
+   "page": "/devices",
+   "was": "Listed 11 upcoming device milestones (DRTS Jul 21, 2026; NPCE and GRAL H2 2026; VRAX, BWAY and NPCE Q2 2026; PROF, ICU and NUWE 2026; OBIO Q2 2027; BJDX 2027) and said each row linked its source. None linked a source, and several windows had already passed.",
+   "now": "A milestone is listed only with a link to its source and a window that has not passed. None on file qualifies, so the page says so and links pdufa.bio's list of FDA device approvals and De Novo grants, each linked to its FDA record.",
+   "source": "pdufa.bio review of the published /devices page, December 15, 2026: every row linked to \"#\" (no source)"
+  },
+  {
+   "date": "2026-12-15",
+   "page": "/readouts",
+   "was": "An \"Upcoming readouts per month\" chart ran from June 2026 to December 2027, so months already past were shown as upcoming; the intro said every date was a ClinicalTrials.gov primary-completion estimate.",
+   "now": "Chart removed. The intro says company-guided dates link where the timing was stated (an SEC filing, a company release or presentation, or a conference abstract), and ClinicalTrials.gov dates are estimated primary-completion windows linked to the trial record.",
+   "source": "pdufa.bio review of the published /readouts page, December 15, 2026; the readout tables below the intro, which link each row's filing, release or ClinicalTrials.gov record"
+  },
+  {
+   "date": "2026-12-14",
+   "page": "/ticker/GERN",
+   "was": "Geron's IMAGINE poster at ASH 2026 (Dec 13) was listed as “Phase 1/1b IMAGINE data” and still showed as guided.",
+   "now": "Renamed a trial-in-progress poster and shown as a company-posted presentation of Dec 13, 2026: Geron's own release says the poster described the study's design, and it reports no results.",
+   "source": "Geron Corporation release, Dec 13, 2026, “Geron Corporation Announces Six Presentations at ASH 2026 that Highlight Telomerase Inhibition Across Hematologic Malignancies” (https://ir.geron.com/news-releases/news-release-details/geron-corporation-announces-six-presentations-ash-2026-highlight)"
   }
  ],
  "legacy": [

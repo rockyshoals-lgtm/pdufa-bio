@@ -9,7 +9,7 @@ The hub answers the three questions the biotech community is actually asking:
   2. What did the June 24 2026 executive-agreement amendment ACTUALLY say (vs. what it was read as)?
   3. Has "company amends change-of-control terms" historically preceded a buyout?
 """
-import json, os, time
+import json, os, re, time
 import datetime as dt
 import urllib.request, urllib.error
 
@@ -35,6 +35,17 @@ TODAY = _verified_through()
 BASE78 = dt.date(2026, 5, 11)          # as-of date of the 78-event disclosure
 DAYS_SINCE = (TODAY - BASE78).days
 PXDATE = ''
+STALE_PRICE_DAYS = 6   # same limit as tests/test_sls_activity.py MAX_PRICE_AGE
+# Price age is measured against the calendar, not TODAY (TODAY is the EDGAR verified-through date).
+def _eastern_today():
+    try:
+        from zoneinfo import ZoneInfo
+        return dt.datetime.now(ZoneInfo("America/New_York")).date()   # Rule 1: market dates are Eastern
+    except Exception:
+        return dt.date.today()
+
+
+PRICE_TODAY = _eastern_today()
 VERIFIED_TXT = TODAY.strftime("%b ") + str(TODAY.day) + TODAY.strftime(", %Y")
 
 
@@ -147,12 +158,56 @@ def activity_html(events, limit=12):
     return "".join(out)
 
 
+_CLOSE_STAT = re.compile(r'(<div class="note">)Last close(</div><div class="big">\$[0-9.,]+.*?</div>'
+                         r'<div class="note">[^<]*?(\d{4}-\d{2}-\d{2}))', re.S)
+
+
+def mark_existing_page_stale():
+    """When no closes came back, the page already built stays, but a close in it older than the freshness
+    limit gets the same 'paused' label a fresh build would give it, and the market value line names the
+    close it uses. Only labels and notes change; every number stays exactly as it was built. Idempotent."""
+    f = os.path.join(OUTDIR, "index.html")
+    try:
+        html = open(f, encoding="utf-8").read()
+    except Exception:
+        return
+    orig = html
+    m = _CLOSE_STAT.search(html)
+    if m and "px-stale" not in html:
+        try:
+            age = (PRICE_TODAY - dt.date.fromisoformat(m.group(3))).days
+        except ValueError:
+            age = 0
+        if age > STALE_PRICE_DAYS:
+            d, i, j = m.group(3), m.end(), html.find("</div>", m.end())
+            if j > 0:
+                html = (html[:m.start()] + m.group(1) + f"Last close we have ({d})" + m.group(2) + html[i:j]
+                        + f" &middot; <span class=\"px-stale\">price updates paused; this close is from {d}</span>"
+                        + html[j:])
+                print(f"  SLS hub: close dated {d} ({age} days old) marked as paused on the kept page")
+    k = re.search(r"Last close we have \((\d{4}-\d{2}-\d{2})\)", html)
+    if k:
+        d = k.group(1)
+        html = re.sub(r'(<div class="note">Market value at last close</div><div class="big">[^<]*</div>'
+                      r'<div class="note">[^<]*?&times; \$[0-9.,]+)(</div>)',
+                      lambda x: x.group(1) + f" close of {d}" + x.group(2), html, count=1)
+    if html != orig:
+        open(f, "w", encoding="utf-8").write(html)
+
+
 def main():
     key = load_key()
     events, px = activity_log()
     globals()['PXDATE'] = px.get('as_of') or TODAY.isoformat()
     act = activity_html(events)
     rows = daily("SLS", "2024-10-01", TODAY.isoformat(), key)
+    if not rows:
+        # 2026-12-10: FMP refused every call (plan data cap). Without closes the chart, the trailing-year
+        # move and the market value can't be computed, and the only price left is an older one in the
+        # activity log. Keep the page already built (it dates its own close), as build_sls_deepdive does.
+        print("::warning::SLS hub: no closes this run (price source refused or down); page left unchanged")
+        mark_existing_page_stale()
+        return
     last = rows[-1][1] if rows else 0
     lastd = rows[-1][0] if rows else ""
     w52 = [c for d, c in rows if d >= (TODAY - dt.timedelta(days=365)).isoformat()]
@@ -167,10 +222,27 @@ def main():
 
     # Price detail comes from the daily collector when it has run; the page must not invent a
     # day-move it did not measure, so every piece is conditional on the value existing.
-    if px.get("close"):
+    # 2026-12-10: only when it is at least as new as the chart's own last close; an older log price must not
+    # replace a newer close the chart just drew.
+    use_px = bool(px.get("close")) and str(px.get("as_of", "")) >= str(lastd)
+    if not use_px:
+        px = {}   # its day-move and volume belong to its own older day, not to the chart's last close
+    if use_px:
         last, lastd = px["close"], px.get("as_of", lastd)
         if px.get("low_52w"):
             lo52, hi52 = px["low_52w"], px["high_52w"]
+    # A close older than the test's freshness limit is shown with its date and said to be paused, never as
+    # today's: the page says "Updated daily" about the filings feed, and a reader must not take a weeks-old
+    # close for the current one.
+    try:
+        px_age = (PRICE_TODAY - dt.date.fromisoformat(str(lastd)[:10])).days
+    except Exception:
+        px_age = 0
+    stale = px_age > STALE_PRICE_DAYS
+    px_label = f"Last close we have ({lastd})" if stale else "Last close"
+    px_note = (f" &middot; <span class=\"px-stale\">price updates paused; this close is from {lastd}</span>"
+               if stale else "")
+    mv_date = f" close of {lastd}" if stale else ""
     chg = px.get("change_pct")
     px_chg = (f" <span style=\"font-size:15px;color:{'#46d17f' if chg >= 0 else '#ff8f6b'}\">"
               f"{chg:+.1f}%</span>") if chg is not None else ""
@@ -280,10 +352,10 @@ forecasts, price targets, or recommendations anywhere on this page.</p>
   <div class="stat"><div class="note">REGAL events (deaths)</div><div class="big">78 / 80</div><div class="note">as of May 11, 2026 &middot; {DAYS_SINCE}d ago</div></div>
   <div class="stat"><div class="note">80th event announced?</div><div class="big" style="color:var(--gold)">Not yet</div><div class="note">company says it will announce it</div></div>
   <div class="stat"><div class="note">Cash &amp; equivalents</div><div class="big">$138.3M</div><div class="note">Jun 30, 2026 (Q2 10-Q; was $71.8M at YE2025) &middot; $150M ATM unused</div></div>
-  <div class="stat"><div class="note">Last close</div><div class="big">${last:.2f}{px_chg}</div><div class="note">52w closes ${lo52:.2f} to ${hi52:.2f} &middot; {lastd}{px_vol}</div></div>
+  <div class="stat"><div class="note">{px_label}</div><div class="big">${last:.2f}{px_chg}</div><div class="note">52w closes ${lo52:.2f} to ${hi52:.2f} &middot; {lastd}{px_vol}{px_note}</div></div>
 </div>
 <div class="grid4">
-  <div class="stat"><div class="note">Market value at last close</div><div class="big">${mcap/1e9:.2f}B</div><div class="note">{SHARES_OUT:,} shares (10-Q cover, {SHARES_ASOF}) &times; ${last:.2f}</div></div>
+  <div class="stat"><div class="note">Market value at last close</div><div class="big">${mcap/1e9:.2f}B</div><div class="note">{SHARES_OUT:,} shares (10-Q cover, {SHARES_ASOF}) &times; ${last:.2f}{mv_date}</div></div>
   <div class="stat"><div class="note">Q2 2026 net loss</div><div class="big">$9.6M</div><div class="note">vs $6.6M in Q2 2025 &middot; R&amp;D $6.3M (BLA prep)</div></div>
   <div class="stat"><div class="note">Next dated catalyst</div><div class="big" style="font-size:20px">SLS009 Ph2 topline</div><div class="note">Q4 2026 guidance (28 enrolled, Aug 11 8-K)</div></div>
   <div class="stat"><div class="note">Arbitration vs 3D Medicines</div><div class="big" style="font-size:20px;color:#ff8f6b">Claims dismissed</div><div class="note">Jul 24, 2026 &middot; ~$1.0M costs to SELLAS &middot; licence continues</div></div>
@@ -518,4 +590,10 @@ Verify every figure against primary FDA, SEC and company filings before acting. 
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--mark-stale" in sys.argv:
+        # Runs in CI with no condition and no network: whatever produced the page, a close older than
+        # the limit never reaches the site labeled as the current one.
+        mark_existing_page_stale()
+    else:
+        main()

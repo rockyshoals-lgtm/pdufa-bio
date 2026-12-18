@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-6008e36ebd5fea7797ca@pdufa.bio
+DTSTAMP:20261217T110411Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:MLTX PDUFA: Sonelokimab - hidradenitis suppurativa (BLA)
+DESCRIPTION:Sonelokimab - hidradenitis suppurativa (BLA)\, MoonLake Immunot
+ herapeutics (MLTX).\nFDA PDUFA goal date: September 30\, 2027.\nStatus: Up
+ coming.\nApplication: BLA. Filed for: Moderate-to-severe hidradenitis supp
+ urativa in adult and adolescent patients.\nSource for the date: https://ww
+ w.globenewswire.com/news-release/2026/12/15/3421481/0/en/moonlake-announce
+ s-the-pdufa-goal-date-for-its-biologics-license-application-for-sonelokima
+ b-in-hidradenitis-suppurativa-and-advances-its-u-s-commercial-build-and-a-
+ new-phase-3-tri.html\npdufa.bio: https://www.pdufa.bio/pdufa/MLTX-soneloki
+ mab-hidradenitis-suppurativa\nAll-day\, on the US Eastern date. Facts only
+ \, not investment advice.
+LAST-MODIFIED:20261217T110411Z
+URL:https://www.pdufa.bio/pdufa/MLTX-sonelokimab-hidradenitis-suppurativa
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

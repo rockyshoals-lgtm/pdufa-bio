@@ -27,6 +27,7 @@ Nothing here is estimated: a conference whose dates the organiser has not publis
     python build_conferences.py [--dry-run]
 """
 import argparse, csv, datetime as dt, html, json, os, re, sys
+import title_fit  # noqa: E402  (2026-12-07: titles fit Bing's 70 characters)
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -48,6 +49,14 @@ LOOKBACK_DAYS = 150
 def conf_slug(code):
     """URL path for a meeting code: 'ESMO Asia' -> 'ESMO-Asia' (build_conference_pages.py uses the same)."""
     return re.sub(r"\s+", "-", str(code or "").strip())
+
+
+def name_year(c):
+    """'ESMO Congress' + 2027 -> 'ESMO Congress 2027'; a name that already carries its year stays as it is.
+    2026-12-16 (SEO thread): ESMO, ESMO Asia and ECTRIMS read 'ESMO Congress 2027 2027' in the title snippet,
+    h1, breadcrumb, FAQ and this hub, because conferences.json names them with the year."""
+    name, year = str(c.get("name") or c.get("code") or ""), str(c.get("start") or "")[:4]
+    return name if (not year or re.search(r"\b" + re.escape(year) + r"\b", name)) else f"{name} {year}"
 
 
 def _hub_exists(tk):
@@ -232,7 +241,9 @@ def hub_title(confs):
         if len(named) == 3:
             break
     lead = f"Biotech Conference Calendar {calendar_span(confs)}"
-    return (f'{lead}: {", ".join(named)} &amp; more | pdufa.bio' if named else f"{lead} | pdufa.bio")
+    # 2026-12-07: Bing cuts a title at 70; name fewer flagships before dropping the span.
+    forms = [f'{lead}: {", ".join(named[:k])} & more{b}' for k in range(len(named), 0, -1) for b in (" | pdufa.bio", "")]
+    return html.escape(title_fit.fit(forms + [f"{lead} | pdufa.bio", lead]), quote=False)
 
 
 LEGACY_LD = re.compile(r'<script type="application/ld\+json">\{"@context":"https://schema.org","@type":"ItemList"'
@@ -317,7 +328,7 @@ def render(data, by_code, today):
             # this hub. Link the card to its page when the page exists.
             + (f'<div><a href="/conference/{esc(conf_slug(c["code"]))}" style="text-decoration:none">'
                f'<b class="lit" style="color:#eef4fc;font-size:15px">{esc(c["code"])}</b> '
-               f'<span style="color:#dce7f7;font-size:14px">{esc(c["name"])} {esc(str(c["start"])[:4])}</span></a></div>'
+               f'<span style="color:#dce7f7;font-size:14px">{esc(name_year(c))}</span></a></div>'
                if os.path.exists(os.path.join(SITE, "conference", conf_slug(c["code"]), "index.html")) else
                f'<div><b class="lit" style="color:#eef4fc;font-size:15px">{esc(c["code"])}</b> '
                f'<span style="color:#dce7f7;font-size:14px">{esc(c["name"])}</span></div>')

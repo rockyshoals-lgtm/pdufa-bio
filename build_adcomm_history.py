@@ -26,6 +26,7 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+import title_fit  # noqa: E402  (2026-12-07: titles fit Bing's 70 characters)
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -187,7 +188,10 @@ def main():
         i = mq.start() if mq else new.find('<div class="legal"')
     new = new[:i] + sec + new[i:]
     # the page is a historical record now: title and description say what it holds (one owner for the counts)
-    title = f"FDA Advisory Committee Meetings 2020-2026: {n_all} Federal Register Notices, {n_voted} Votes | pdufa.bio"
+    title = title_fit.fit([f"FDA Advisory Committee Meetings 2020-2026: {n_all} Federal Register Notices, {n_voted} Votes | pdufa.bio",
+                           f"FDA Advisory Committee Meetings 2020-2026: {n_all} Federal Register Notices, {n_voted} Votes",
+                           f"FDA Advisory Committee Meetings: {n_all} Federal Register Notices, {n_voted} Votes",
+                           f"FDA AdComm Meetings 2020-2026: {n_all} Federal Register Notices, {n_voted} Votes"])
     desc = (f"All {n_all} FDA drug and biologic advisory committee meetings announced in the Federal Register since "
             f"2020, each notice linked; {n_voted} with a hand-sourced vote.")
     new = re.sub(r"<title>.*?</title>", f"<title>{html.escape(title)}</title>", new, count=1, flags=re.S)

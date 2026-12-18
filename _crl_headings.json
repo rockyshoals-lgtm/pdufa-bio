@@ -4200,6 +4200,19 @@
   "text_layer": true,
   "v": 2
  },
+ "CRL_NDA210168_20261123.pdf": {
+  "application_number": [
+   "NDA 210168"
+  ],
+  "headings": [
+   "Prescribing Information",
+   "Carton and Container Labeling",
+   "Other"
+  ],
+  "letter_date": "11/23/2026",
+  "text_layer": true,
+  "v": 2
+ },
  "CRL_NDA210862_20251104.pdf": {
   "application_number": [
    "NDA 210862"
@@ -5326,6 +5339,22 @@
   "letter_date": "04/13/2026",
   "text_layer": true
  },
+ "CRL_NDA220045_20261207.pdf": {
+  "application_number": [
+   "NDA 220045"
+  ],
+  "headings": [
+   "Facility Inspections",
+   "Prescribing Information",
+   "Carton and Container Labeling",
+   "Proprietary Name",
+   "Safety Update",
+   "Other"
+  ],
+  "letter_date": "12/07/2026",
+  "text_layer": true,
+  "v": 2
+ },
  "CRL_NDA220049_20250818.pdf": {
   "application_number": [
    "NDA 220049"
@@ -5465,6 +5494,20 @@
   ],
   "letter_date": "07/02/2026",
   "text_layer": true
+ },
+ "CRL_NDA220668_20261125.pdf": {
+  "application_number": [
+   "NDA 220668"
+  ],
+  "headings": [
+   "Carton and Container Labeling",
+   "Proprietary Name",
+   "Safety Update",
+   "Other"
+  ],
+  "letter_date": "11/25/2026",
+  "text_layer": true,
+  "v": 2
  },
  "CRL_NDA220707_20260213.pdf": {
   "application_number": [

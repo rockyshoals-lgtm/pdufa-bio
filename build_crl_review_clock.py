@@ -42,6 +42,7 @@ from build_crl_companies import BASE, page  # noqa: E402
 from build_crl_letters import name_of, slugs  # noqa: E402
 from build_feeds import crl_letters  # noqa: E402
 from crl_review_clock import read  # noqa: E402
+from cite_box import cite_box, long_date  # noqa: E402  (Dec 15 2026: search plan E, a citation line)
 
 OUT = os.path.join(SITE, "crl", "review-clock", "index.html")
 CSV = os.path.join(SITE, "crl", "data", "crl-review-clock.csv")
@@ -208,7 +209,7 @@ def main():
         print("crl review clock: no receipt-to-letter or response letters read; nothing written")
         return 1
     n, med, q1, q3, lo, hi = f["s_first"]
-    title = f"Days From Receipt to a CRL, as {f['n']} FDA Letters Print the Dates | pdufa.bio"
+    title = f"Days From Receipt to a CRL in {f['n']} FDA Letters' Own Dates | pdufa.bio"   # 2026-12-07: <=70
     desc = (f"Days from the received date {n} released FDA CRLs print to each letter's date (median {g(med)}), and "
             f"from a resubmission to the next CRL. Not FDA review time.")
     B = ['<h1>Days from receipt to a CRL, <span class="g">by the letters\' own dates</span></h1>',
@@ -315,6 +316,11 @@ def main():
              '<a href="/crl/offices">which FDA office signed each CRL</a> &middot; '
              '<a href="/crl/phrases">what the letters say, term by term</a> &middot; '
              '<a href="/crl">every released letter, by year</a></p>')
+    B.append(cite_box("Days from receipt to a CRL, by the letters' own dates", "/crl/review-clock",
+                                f"{long_date(last_updated)} (openFDA release)" if last_updated else "the latest openFDA release",
+                                '<a href="https://open.fda.gov/apis/transparency/completeresponseletters/" rel="noopener">'
+                                'openFDA Complete Response Letters (transparency/crl)</a>, the dates as each letter prints them',
+                                csv_path="/crl/data/crl-review-clock.csv"))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     io.open(OUT, "w", encoding="utf-8").write(page(title, desc, "/crl/review-clock", B))
     print(f"/crl/review-clock: {f['n']} letters; {n} receipt to letter (median {g(med)} days); {rn[0]} after a response "

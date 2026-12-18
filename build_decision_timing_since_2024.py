@@ -433,7 +433,7 @@ def main():
                f"decisions ended in a complete response letter ({pct(ob[2][3], ob[2][1])}), against {ob[0][3]} of "
                f"{ob[0][1]} early ({pct(ob[0][3], ob[0][1])}) and {ob[1][3]} of {ob[1][1]} on the goal date "
                f"({pct(ob[1][3], ob[1][1])}).")
-    title = f"Are FDA decisions early, on time or late? {n} sourced PDUFA decisions since 2024 | pdufa.bio"
+    title = f"Are FDA decisions early, on time or late? {n} decisions since 2024"   # 2026-12-07: within 70
     desc = (f"{n} FDA decisions since Jan 2024, each with a sourced goal date and action date: {E} early, {O} on the "
             f"goal date, {L} late. CRL counts by timing, extensions, CSV.")
     if len(desc) > 158:

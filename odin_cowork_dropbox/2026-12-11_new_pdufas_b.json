@@ -1,0 +1,22 @@
+[
+ {
+  "ticker": "AQST",
+  "company": "Aquestive Therapeutics, Inc.",
+  "drug": "LIBERVANT (diazepam) buccal film",
+  "indication": "acute treatment of seizure clusters, patients six to eleven years of age (label expansion)",
+  "app_type": "NDA",
+  "review": "unstated",
+  "goal_date": "2027-03-29",
+  "goal_quote": "The Company has also submitted a Type 9 NDA seeking to add patients six to eleven years of age to the label ... with a PDUFA goal date of March 29, 2027",
+  "app_type_quote": "The Company has also submitted a Type 9 NDA seeking to add patients six to eleven years of age to the label",
+  "indication_quote": "seeking to add patients six to eleven years of age to the label",
+  "source_url": "https://www.globenewswire.com/news-release/2026/11/03/3394752/0/en/aquestive-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+  "source_label": "Aquestive Q3 2026 results press release 2026-11-03",
+  "source_date": "2026-11-03",
+  "therapeutic_area": "Neurology",
+  "existing_row_id": null,
+  "notes": "Same release as pdufa_aqst_2027-03-23 (ages 12+ final approval). The March 29, 2027 date is the separate Type 9 NDA for ages 6 to 11. Re-read 2026-12-11 by WebFetch (stored copy 2026-11-22); the release also lists Anaphylm Mar 16, 2027, already on site.",
+  "rt_verdict": "CONFIRMED",
+  "rt_reason": "Thread re-opened the GlobeNewswire release twice on 2026-12-11; both fragments verbatim; date is a PDUFA goal date, not an exclusivity date."
+ }
+]

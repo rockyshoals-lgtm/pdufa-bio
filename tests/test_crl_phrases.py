@@ -250,7 +250,9 @@ def main():
         n0 = sum(1 for x in w if x[1].year < P.SPLIT)
         title, desc = P.title_desc(term, len(w), N)
         if f"<title>{html.escape(title, quote=False)}</title>" not in doc.replace("&#x27;", "'") \
-                or not title.startswith(f"CRLs Containing {term}: {len(w)} of {N} FDA Letters"):
+                or not any(title.startswith(f"{p}CRLs Containing {t}: {len(w)} of {N}") for p in ("", "FDA ")
+                           for t in (term, re.sub(r"\s*\([^)]*\)", "", term))) or len(title) > 70:
+            # 2026-12-07: Bing cuts titles at 70, so a long term drops " | pdufa.bio" and "FDA Letters" first
             fails.append(f"/crl/phrase/{s}: the title is not the term and the recount {len(w)}")
         if not re.search(r'name="description" content="' + re.escape(html.escape(desc)) + '"', doc) \
                 or not desc.startswith(f"{len(w)} of {N} "):

@@ -86,6 +86,36 @@
    "ap_date": "2026-11-24",
    "acked": "2026-11-27",
    "reason": "Not the SUMMIT (NonAdvSM, Dec 30, 2026 goal) application: NDA 221283 ORIG-1, approved Nov 24, 2026, is Ekitna (bezuclastinib) with sunitinib for adults with advanced GIST after imatinib, per the FDA approval letter 221283Orig1s000ltr.pdf (Drugs@FDA). Already published as /fda-decision/COGT-2026-11-24. SUMMIT (Dec 30, 2026) and AdvSM (Jun 29, 2027) stay pending."
+  },
+  {
+   "ticker": "DYN",
+   "ap_date": "press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+   "acked": "2026-12-11",
+   "reason": "Not this row: FDA press release Nov 23, 2026 is the approval of Welgemda (ribitol), distributed by BridgeBio, for limb-girdle muscular dystrophy type 2I/R9 (FDA page read 2026-12-11). It does not name Dyne, z-rostudirsen, Duchenne or exon 51. The z-rostudirsen BLA (goal Jan 21, 2027) stays pending."
+  },
+  {
+   "ticker": "INSM",
+   "ap_date": "press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk",
+   "acked": "2026-12-14",
+   "reason": "Not this row: FDA press release Nov 9, 2026 is the approval of Sunharbo (asundexian), Bayer HealthCare, to reduce stroke risk after a recent non-cardioembolic ischemic stroke. It does not name Insmed, ARIKAYCE, amikacin or MAC lung disease. The ARIKAYCE sNDA (goal Jan 28, 2027) stays pending."
+  },
+  {
+   "ticker": "INSM",
+   "ap_date": "press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
+   "acked": "2026-12-14",
+   "reason": "Not this row: FDA press release Oct 20, 2026 is GSK's Hibsago (bepirovirsen) approval for chronic hepatitis B, already published as /fda-decision/GSK-2026-10-20. It does not name Insmed, ARIKAYCE or MAC lung disease. The ARIKAYCE sNDA (goal Jan 28, 2027) stays pending; FDA's 2026 ARIKAYCE letter (S-025, Jun 2026) is a safety labeling update, not this indication."
+  },
+  {
+   "ticker": "SVRA",
+   "ap_date": "press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+   "acked": "2026-12-15",
+   "reason": "Not this row: FDA press release Dec 15, 2026 is the approval of Khondaya (ianalumab-bdux), Novartis, for adults with severe Sjögren's disease. It does not name Savara, MOLBREEVI, molgramostim or autoimmune pulmonary alveolar proteinosis; it matched only on the generic word 'autoimmune', which can no longer make a lead on its own. Savara's MOLBREEVI row is unchanged."
+  },
+  {
+   "ticker": "PHAR",
+   "ap_date": "press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+   "acked": "2026-12-16",
+   "reason": "Not this row: FDA press release Dec 15, 2026 is the approval of Galleri, GRAIL's multi-cancer detection blood test for adults aged 50 and older. It does not name Pharming, Joenja, leniolisib or APDS; it matched only on age words ('years', 'older'), which no longer count. Pharming's lower-dose Joenja sNDA (goal Jan 30, 2027) stays pending; the only 2026 Joenja letter on Drugs@FDA (S-006, Sep 11, 2026) is the earlier approval for children 4+ weighing 27 kg or more, already published as /fda-decision/PHAR-2026-09-11."
   }
  ]
 }

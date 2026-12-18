@@ -1,12 +1,9 @@
-// Vercel serverless function — GET /api/verify-access?email=<addr>  (or ?key=<beta unlock>)
-// Issues a signed, HttpOnly `pb_pro` session cookie when the caller is a paying Pro
-// subscriber (Stripe) OR presents the temporary beta-unlock key. /api/data reads that
-// cookie to decide free-vs-pro payload (only when PRO_GATING_ENABLED=1).
+// Vercel serverless function — GET /api/verify-access?key=<beta unlock>
+// Issues a signed, HttpOnly `pb_pro` session cookie only to a caller who presents the private beta-unlock key
+// (the password-gated /app and /today send it). /api/data reads that cookie to decide free-vs-pro payload (only
+// when PRO_GATING_ENABLED=1). The old email-lookup path was removed 2026-12-15.
 //
-// Env: PRO_SESSION_SECRET (required to mint cookies), STRIPE_SECRET_KEY (Stripe path),
-//      PRO_BETA_UNLOCK (optional temporary pre-Stripe bridge — a shared secret).
-// SECURITY: email alone is a weak credential; gate behind a magic-link / one-time code
-// before scaling (see STRIPE_SETUP.md "Hardening"). The beta bridge is pre-launch only.
+// Env: PRO_SESSION_SECRET (required to mint cookies), PRO_BETA_UNLOCK (the shared beta key).
 const crypto = require('crypto');
 
 function _sign(payload, sec){
@@ -34,21 +31,8 @@ module.exports = async (req, res) => {
     return;
   }
 
-  // Stripe path (active once STRIPE_SECRET_KEY is set).
-  if (!process.env.STRIPE_SECRET_KEY) { res.status(200).json({ pro: false, reason: 'stripe-not-configured' }); return; }
-  if (!email) { res.status(400).json({ error: 'email required' }); return; }
-  try {
-    const Stripe = require('stripe');
-    const stripe = Stripe(process.env.STRIPE_SECRET_KEY);
-    const customers = await stripe.customers.list({ email, limit: 10 });
-    let pro = false;
-    for (const c of customers.data) {
-      const subs = await stripe.subscriptions.list({ customer: c.id, status: 'all', limit: 25 });
-      if (subs.data.some(s => ['active', 'trialing', 'past_due'].includes(s.status))) { pro = true; break; }
-    }
-    const ok = pro ? _setPro(res, email) : false;
-    res.status(200).json({ pro, cookie_set: ok });
-  } catch (e) {
-    res.status(500).json({ error: e.message });
-  }
+  // 2026-12-15 (David: "yes, remove that"): the email path is gone. It minted a PRO cookie for anyone who typed
+  // a paying customer's email, with no sign-in. Paying customers use API keys (api/stripe/*) and the magic-link
+  // sign-in (api/auth/*). Only the private beta key above still works, for the password-gated /app and /today.
+  res.status(200).json({ pro: false });
 };

@@ -24,6 +24,7 @@ Non-negotiables, from the pack and the plain-language spec:
     python build_patent_cliff.py [--dry-run]
 """
 import argparse, collections, csv, datetime as dt, html, json, os, re, sys
+import title_fit  # noqa: E402  (2026-12-07: titles fit Bing's 70 characters)
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -266,7 +267,12 @@ def main():
                   "All companies &rarr;</a></p>")
         write(os.path.join(SITE, "patent-cliff", "company", slugify(co), "index.html"),
               SHELL.format(
-                  title=f"{co[:52]} Patent Expirations 2026-2031: {n} Drugs | pdufa.bio",
+                  title=title_fit.fit([f"{co[:52]} Patent Expirations 2026-2031: {n} Drugs | pdufa.bio",
+                                       f"{co[:52]} Patent Expirations 2026-2031: {n} Drugs",
+                                       f"{title_fit.short_company(co)[:52]} Patent Expirations 2026-2031: {n} Drugs",
+                                       f"{title_fit.short_company(co)[:52]} Patent Expirations 2026-2031",
+                                       f"{title_fit.short_company(co)[:52]} Patent Expirations: {n} Drugs",
+                                       f"{title_fit.short_company(co)[:52]} Patent Expirations"]),
                   desc=_fit_desc(f"{co} has {n} drugs losing patent protection between 2026 "
                                  f"and 2031, per the FDA Orange Book. Every brand, ingredient "
                                  f"and date."),

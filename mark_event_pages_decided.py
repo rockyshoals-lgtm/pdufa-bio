@@ -150,7 +150,11 @@ def archive_candidates(archive, tk, drug_part, doc0):
     if not drug_part:
         return []
     dtoks = toks(drug_part)
-    tm = re.search(r"<title[^>]*>[A-Z]{1,6} PDUFA date:\s*(.+?),\s*[A-Z][a-z]{2}", doc0)
+    # 2026-12-13 (AZN Orpathys, Q2 2027): a quarter window ("..., Q2 2027 | pdufa.bio") did not end this
+    # pattern, so (.+?) ran through the whole <head> and its words ("with") matched an unrelated archive
+    # approval (CALQUENCE "with venetoclax", Feb 20, 2026), stamped on a pending page. The title is one line
+    # with no tag in it, and a quarter label ends it like a month does.
+    tm = re.search(r"<title[^>]*>[A-Z]{1,6} PDUFA date:\s*([^<]+?),\s*(?:[A-Z][a-z]{2}|Q[1-4]\b)", doc0)
     ttoks = toks(tm.group(1)) if tm else set()
     gm = re.search(r'<div class="kv"><span>FDA PDUFA target date</span><b>(\d{4}-\d{2}-\d{2})</b>',
                    doc0)
@@ -166,6 +170,13 @@ def archive_candidates(archive, tk, drug_part, doc0):
         y, mo = int(mm.group(2)), _MONTHS.index(mm.group(1)) + 1
         goal_lo = dt.date(y, mo, 1)
         goal = (dt.date(y + (mo == 12), mo % 12 + 1, 1) - dt.timedelta(days=1))
+    # A QUARTER TARGET IS STILL A TARGET (2026-12-13, AZN Orpathys "Q2 2027"): bound the window by the quarter.
+    qm = None if (gm or mm) else re.search(r'<div class="kv"><span>FDA PDUFA target date</span><b>Q([1-4]) (\d{4})',
+                                           doc0)
+    if qm:
+        y, q = int(qm.group(2)), int(qm.group(1))
+        goal_lo = dt.date(y, 3 * q - 2, 1)
+        goal = (dt.date(y + (q == 4), (3 * q) % 12 + 1, 1) - dt.timedelta(days=1))
     today = dt.date.today()
     out = []
     for date, outcome, drug in archive.get(tk, []):
@@ -183,7 +194,12 @@ def archive_candidates(archive, tk, drug_part, doc0):
     return out
 
 
-def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=True):
+def decided_heading(doc):
+    """'<h1>{TK} PDUFA Date: <span class="g">' -> '<h1>{TK} FDA decision: <span class="g">' (idempotent)."""
+    return re.sub(r'(<h1>[^<]{1,40}?) PDUFA Date:( <span class="g">)', r'\1 FDA decision:\2', doc, count=1)
+
+
+def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=True, goal_window=""):
     """Rewrite the machine-written PENDING phrasing on an event page whose event has decided.
 
     The banner alone left every decided page still saying "is under FDA review", "FDA PDUFA
@@ -211,12 +227,20 @@ def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=
                if show_goal else "")
     if show_goal:
         goal_sent = f" The FDA goal date for this application was {goal}."
+    elif goal and not archive_only and goal_window:
+        # 2026-12-08 red team (RHHBY-gazyva): a sponsor-guided WINDOW ("a decision by December
+        # 2026", Genentech) is sourced; "never sourced" was false. Say what was guided.
+        goal_sent = (f" The sponsor had guided an FDA decision by {goal_window}; "
+                     "it did not disclose an exact goal date.")
     elif goal and not archive_only:
         goal_sent = (" We do not state a goal date for this application: the date we had "
                      "carried was never sourced to a filing or company release.")
     else:
         goal_sent = " pdufa.bio does not hold a sponsor-disclosed goal date for this application."
 
+    if goal_window:   # idempotent repair of a page decided before goal_window existed
+        doc = doc.replace(" We do not state a goal date for this application: the date we had "
+                          "carried was never sourced to a filing or company release.", goal_sent)
     # 1. story line
     doc = doc.replace(" is under FDA review to treat", f" {verb_story}")
     doc = doc.replace(" is under FDA review for", f" {verb_story.replace(' to treat', ' for')}")
@@ -241,8 +265,10 @@ def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=
                  doc)
     # the windowed / unsourced FAQ shapes fix_event_page_windows.py writes
     # 2026-11-11: the quarter-window shape ("is Q4 2026 for", NVCR) was not matched and stayed pending
+    # 2026-12-08: the short-month shape ("is Dec 2026 for", RHHBY-gazyva) blocked the rebuild guard
     doc = re.sub(r"The FDA PDUFA target date for " + re.escape(tk) + r" \((.*?)\) (?:is expected in [^.]{4,24} for|is not sourced for|"
-                 r"is (?:Q[1-4]|H[12]|January|February|March|April|May|June|July|August|September|October|November|December) \d{4} for|"
+                 r"is (?:Q[1-4]|H[12]|January|February|March|April|May|June|July|August|September|October|November|December"
+                 r"|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\.? \d{4} for|"
                  r"has not been sourced\. We hold no filing or release stating a date for) (.*?)\. (?:[^<\"]*?)Verify against primary filings\.",
                  lambda m: (f"The FDA decided {tk}'s ({m.group(1)}) application for {m.group(2)} "
                             f"{faq_on}: {word}.{goal_sent} Verify against the linked primary source."),
@@ -254,6 +280,17 @@ def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=
                       '"description":"' + _html.escape(drug) + f' FDA decision: {word} on {P}. Facts only, not advice."')
     doc = re.sub(r'"startDate":"\d{4}-\d{2}-\d{2}","endDate":"\d{4}-\d{2}-\d{2}"',
                  f'"startDate":"{dcd}","endDate":"{dcd}"', doc)
+    # 2026-12-08 red team (RHHBY-gazyva): pages written with json.dumps spacing and a month
+    # window ("startDate": "2026-12") kept the pending Event; match that shape too.
+    doc = re.sub(r'("description": ")' + re.escape(_html.escape(drug)) + r' FDA decision: FDA PDUFA target decision date\. Facts only, not advice\."',
+                 lambda m: m.group(1) + _html.escape(drug) + f' FDA decision: {word} on {P}. Facts only, not advice."', doc)
+    doc = re.sub(r'"startDate": "\d{4}-\d{2}(?:-\d{2})?", "endDate": "\d{4}-\d{2}(?:-\d{2})?"',
+                 f'"startDate": "{dcd}", "endDate": "{dcd}"', doc)
+    # the window shape of the meta/og description ("RHHBY's FDA PDUFA target is Dec 2026 for
+    # Gazyva (...)"): independent of the title, which an earlier run may already have rewritten
+    doc = re.sub(r"(" + re.escape(tk) + r"(?:&#x27;|')s) FDA PDUFA target is (?:Q[1-4] \d{4}|H[12] \d{4}|[A-Z][a-z]{2,8}\.? \d{4}) for (.+?)(?=\. )",
+                 lambda m: f"{m.group(1)} {m.group(2)} was "
+                           f"{'approved by the FDA' if ok else 'issued a Complete Response Letter by the FDA'} on {P}", doc)
     # 6. title / og:title / WebPage name / descriptions (one string, several carriers)
     # Audit 2026-09-07 C4: the " | pdufa.bio" suffix is optional. fix_meta_lengths.py strips it
     # on the same run, so a page decided on a later day than its title was fitted (GILD
@@ -295,7 +332,13 @@ def announcement_wording(doc, dcd):
             f" (announced {P}; the letter's own date is not public): Complete Response Letter."),
            (f"FDA decision <b>Complete Response Letter {P}</b>", f"FDA decision <b>Complete Response Letter (announced {P})</b>"),
            (f"FDA decision</span><b>Complete Response Letter {P}</b>",
-            f"FDA decision</span><b>Complete Response Letter (announced {P})</b>")]
+            f"FDA decision</span><b>Complete Response Letter (announced {P})</b>"),
+           # 2026-12-11 (VNDA Quimilza): the title, schema description and lede still dated the letter itself
+           (f", Complete Response Letter {P}", f", CRL announced {P}"),
+           (f"was issued a Complete Response Letter by the FDA on {P}",
+            f"was issued a Complete Response Letter by the FDA, announced on {P}"),
+           (f"FDA decision: Complete Response Letter on {P}. Facts only",
+            f"FDA decision: Complete Response Letter announced on {P}. Facts only")]
     for a, b in rep:
         doc = doc.replace(a, b)
     # the meta description must stay under the 158-char budget or fix_meta_lengths trims it
@@ -311,6 +354,46 @@ def announcement_wording(doc, dcd):
         return m.group(1) + _html.escape(new, quote=True) + m.group(3)
     doc = re.sub(r'(<meta name="description" content=")([^"]*)(")', _desc, doc, count=1)
     doc = re.sub(r'(<meta property="og:description" content=")([^"]*)(")', _desc, doc, count=1)
+    return doc
+
+
+def sourced_wording(doc, dcd, acted):
+    """2026-12-07 (quote audit): the reverse of announcement_wording(). A row first held as announcement-only
+    (decision_date_unsourced) got those phrases; when the FDA's own record later dates the action
+    (sync_fda_action_dates: Drugs@FDA, the letter), nothing took them back out, so TEVA IGALMI and CYTK MYQORZO
+    kept "on November 16, 2026: Approved (the sponsor's announcement date; the filing does not state the day the
+    FDA acted)" under a banner giving the FDA's November 13, and CAPR said its letter's date "is not public" beside
+    the November 20 letter. Idempotent: each replacement matches only the announcement form."""
+    P, A = pretty(dcd), pretty(acted)
+    rep = [(f"had its FDA approval announced by the sponsor on {P} (the filing does not state the day the FDA acted)",
+            f"was approved by the FDA on {A}"),
+           (f"drug whose FDA approval the sponsor announced on {P} (FDA action day not stated), for",
+            f"drug, approved by the FDA on {A} for"),
+           (f"whose FDA approval the sponsor announced on {P} (FDA action day not stated), for",
+            f"approved by the FDA on {A} for"),
+           (f"FDA decision <b>Approved (announced {P})</b>", f"FDA decision <b>Approved {A}</b>"),
+           (f"FDA decision</span><b>Approved (announced {P})</b>", f"FDA decision</span><b>Approved {A}</b>"),
+           (f"on {P}: Approved (the sponsor's announcement date; the filing does not state the day the FDA acted).",
+            f"on {A}: Approved."),
+           (f", Approval announced {P}", f", Approved {A}"),
+           (f"FDA decision: Approval announced by the sponsor on {P}. Facts only", f"FDA decision: Approved on {A}. Facts only"),
+           (f"received a Complete Response Letter from the FDA, announced on {P}",
+            f"received a Complete Response Letter from the FDA on {A}"),
+           (f" (announced {P}; the letter's own date is not public): Complete Response Letter.",
+            f" on {A}: Complete Response Letter."),
+           (f"FDA decision <b>Complete Response Letter (announced {P})</b>", f"FDA decision <b>Complete Response Letter {A}</b>"),
+           (f"FDA decision</span><b>Complete Response Letter (announced {P})</b>",
+            f"FDA decision</span><b>Complete Response Letter {A}</b>"),
+           # 2026-12-11: reverses of the three CRL phrases announcement_wording() gained the same day
+           (f", CRL announced {P}", f", Complete Response Letter {A}"),
+           (f"was issued a Complete Response Letter by the FDA, announced on {P}",
+            f"was issued a Complete Response Letter by the FDA on {A}"),
+           (f"FDA decision: Complete Response Letter announced on {P}. Facts only",
+            f"FDA decision: Complete Response Letter on {A}. Facts only")]
+    for a, b in rep:
+        doc = doc.replace(a, b)
+        # the same sentences sit in JSON-LD with the apostrophe escaped
+        doc = doc.replace(a.replace("'", "&#x27;"), b.replace("'", "&#x27;"))
     return doc
 
 
@@ -343,6 +426,35 @@ def main():
                and str(r.get("st", "")).lower() == "decided" and r.get("dcd")]
     archive = load_archive()
     hand = load_hand_links()
+    pending_urls = {str(r.get("url") or "") for r in rows if r.get("type") == "PDUFA"
+                    and str(r.get("st", "")).lower() not in ("decided", "withdrawn")}
+    # 2026-12-08 red team (RHHBY-gazyva-pmn): enrich_event_pages.py writes the sibling note
+    # ("Also under FDA review from ...: Gazyva, Dec 2026") on PENDING pages only and never
+    # revisits a decided one, so the note outlived the sibling's own decision. A decided page's
+    # note is rebuilt from the siblings still pending, and removed when none is.
+    import event_pages as EP            # noqa: E402
+    import enrich_event_pages as EN     # noqa: E402
+    sib_groups = {}
+    for x in EP.pending_rows(rows):
+        sib_groups.setdefault((str(x.get("t") or "").upper(), EP.drug_token(x)), []).append(x)
+
+    def sib_note(r, doc):
+        if "<!--SIB:BEGIN-->" not in doc:
+            return doc
+        sibs = [x for x in sib_groups.get((str(r.get("t") or "").upper(), EP.drug_token(r)), [])
+                if x.get("id") != r.get("id")]
+        html_ = ""
+        if sibs:
+            parts = []
+            for x in sorted(sibs, key=lambda x: x.get("d") or ""):
+                xu = EP.resolve(x)
+                tr = (x.get("_d") or {}).get("trial")
+                lab = f"{EN.esc(EP.drug_of(x))}" + (f" ({EN.esc(tr)})" if tr else "") + f", {EN.esc(EN.pretty(x))}"
+                parts.append(f'<a href="{EN.esc(xu)}">{lab}</a>' if xu else lab)
+            html_ = ('<!--SIB:BEGIN--><p class="note" style="margin:8px 0">Also under FDA review from '
+                     f'{EN.esc(r.get("company") or str(r.get("t") or "").upper())}, as a separate application: '
+                     + "; ".join(parts) + ".</p><!--SIB:END-->")
+        return re.sub(r"<!--SIB:BEGIN-->.*?<!--SIB:END-->", lambda m: html_, doc, flags=re.S)
 
     changed = skipped = 0
     for p in sorted(glob.glob(os.path.join(SITE, "pdufa", "*", "index.html"))):
@@ -423,7 +535,7 @@ def main():
                 # Alias gap: slug carries the generic (florquinitau), the dataset the
                 # code name (MK-6240). The page TITLE is machine-written from the
                 # dataset name at creation, so match event-name tokens against it.
-                tm = re.search(r"<title[^>]*>[A-Z]{1,6} PDUFA date:\s*(.+?),"
+                tm = re.search(r"<title[^>]*>[A-Z]{1,6} PDUFA date:\s*([^<]+?),"
                                r"\s*[A-Z][a-z]{2}", doc0)
                 ttoks = dtoks_of(tm.group(1)) if tm else set()
                 cands = [r for r in tk_cands if ttoks & dtoks_of(r.get("name"))]
@@ -454,6 +566,11 @@ def main():
                         continue
                     kept.append(r)
                 cands = kept
+            if not cands and f"/pdufa/{slug}" in pending_urls:
+                # 2026-12-13: a page that a PENDING dataset row links is that row's event, and the dataset says it is
+                # undecided, so no archive decision is stamped on it (AZN Orpathys, Q2 2027, took Calquence's Feb 20
+                # approval through this fallback). The row's own decision reaches the page through the dataset.
+                continue
             if not cands:
                 # Archive fallback (2026-09-06): the dataset never held this event.
                 cands = archive_candidates(archive, tk, drug_part, doc0)
@@ -547,8 +664,11 @@ def main():
         dec_url = f"/fda-decision/{dtk}-{dcd}"
         has_dec_page = os.path.exists(os.path.join(SITE, "fda-decision", f"{dtk}-{dcd}",
                                                    "index.html"))
+        # 2026-12-11: a page built with no_prices (closes not loaded) carries no measured reaction yet
+        _nopx = has_dec_page and "closes through the decision day are not loaded yet" in open(
+            os.path.join(SITE, "fda-decision", f"{dtk}-{dcd}", "index.html"), encoding="utf-8").read()
         link = (f' <a href="{dec_url}" style="color:#9ec5ff">Decision page with the '
-                f'source and measured reaction</a>.' if has_dec_page else "")
+                f'source{"" if _nopx else " and measured reaction"}</a>.' if has_dec_page else "")
         # 2026-10-17: "the FDA decided this application on October 16" stated an FDA action day for RYZUMVI
         # and Enspryng, whose only record is the sponsor's announcement. Say what is held.
         _unsrc = bool((r.get("_d") or {}).get("decision_date_unsourced")) and acted == dcd
@@ -576,7 +696,7 @@ def main():
         # The pending template phrasing must go with the banner, every run (idempotent:
         # each rewrite matches only the pending form). Drug name for the FAQ question comes
         # from the h1's highlighted span, which is what the page itself calls the drug.
-        hm = re.search(r'<h1>[A-Z]{1,6} PDUFA Date: <span class="g">(.+?)</span></h1>', new)
+        hm = re.search(r'<h1>[A-Z]{1,6} (?:PDUFA Date|FDA decision): <span class="g">(.+?)</span></h1>', new)
         page_drug = _html.unescape(hm.group(1)) if hm else str(r.get("name") or "")
         # 2026-09-20: goal_sourced is about the GOAL's provenance only. earliness_allowed now
         # also refuses a row whose ACTION date is an announcement day (TLX), and that row's goal
@@ -584,8 +704,20 @@ def main():
         # tense change. announcement_wording() rewrites those phrases, idempotently, every run.
         _d = (r.get("_d") or {})
         goal_ok = str(r.get("dp") or "day") == "day" and not _d.get("goal_unsourced")
+        _gw = ""
+        if str(r.get("dp") or "day") == "month" and not _d.get("goal_unsourced"):
+            _gm = re.match(r"^(\d{4})-(\d{2})", str(r.get("dm") or goal))
+            if _gm:
+                _gw = dt.date(int(_gm.group(1)), int(_gm.group(2)), 1).strftime("%B %Y")
+            # say "by" only where the page's own quoted source says "by {Month YYYY}"; a window
+            # we cannot read on the page keeps the older sentence
+            _src = re.search(r"<!--SRC:BEGIN-->(.*?)<!--SRC:END-->", new, re.S)
+            if not (_gw and _src and f"by {_gw}" in _html.unescape(_src.group(1))):
+                _gw = ""
         new = decided_language(new, tk, page_drug, word, dcd, goal, archive_only,
-                               goal_sourced=goal_ok)
+                               goal_sourced=goal_ok, goal_window=_gw)
+        if not archive_only:
+            new = sib_note(r, new)
         if acted != dcd:
             new = new.replace(f"approved by the FDA on {pretty(dcd)}", f"approved by the FDA on {pretty(acted)}")
             # Audit 2026-10-03 (Tier 0 acceptance, 2.3, 3.1): the title, sub line and key fact said
@@ -603,13 +735,33 @@ def main():
         if brand and word == "Approved" and brand.lower() not in page_drug.lower():
             for pre in (f"{tk} FDA decision: {page_drug},", f'<span class="g">{page_drug}</span></h1>'):
                 new = new.replace(pre, pre.replace(page_drug, f"{brand} ({page_drug})", 1))
+        # 2026-12-07: the heading says what the page now is. A decided page kept the template's
+        # "{TK} PDUFA Date:" h1 under a title and banner that already read as the decision, which a
+        # reader (and a site quoting us) takes as a date still to come. Any ticker label ("IRD / VTRS")
+        # keeps its place; the drug span is untouched, so the brand step and the readers of the
+        # highlighted drug name see the same text.
+        new = decided_heading(new)
         if _d.get("decision_date_unsourced"):
             new = announcement_wording(new, dcd)
+        elif _d.get("fda_action_date") and re.match(r"^\d{4}-\d{2}-\d{2}$", str(_d.get("fda_action_date"))):
+            new = sourced_wording(new, dcd, acted)
         if new != doc:
             io.open(p, "w", encoding="utf-8").write(new)
             changed += 1
             print(f"  /pdufa/{slug}: {word} {dcd}{timing}")
-    print(f"decided banners: {changed} page(s) updated, {skipped} skipped")
+    # The heading rewrite above runs only on pages this run matched. A bare-ticker page bannered on an earlier run
+    # (ROIV, TAK) no longer matches once fix_decided_event_meta has made its title decided, so every page that
+    # carries a banner gets the same heading here.
+    heads = 0
+    for p in glob.glob(os.path.join(SITE, "pdufa", "*", "index.html")):
+        doc = io.open(p, encoding="utf-8", errors="replace").read()
+        if B not in doc:
+            continue
+        new = decided_heading(doc)
+        if new != doc:
+            io.open(p, "w", encoding="utf-8").write(new)
+            heads += 1
+    print(f"decided banners: {changed} page(s) updated, {skipped} skipped; {heads} more heading(s) made decided")
     return 0
 
 

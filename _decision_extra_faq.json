@@ -279,5 +279,99 @@
    "Was the Bacfenssi decision early?",
    "PolyPid announced the approval on November 24, 2026, four days before the November 28, 2026 goal date it had disclosed. pdufa.bio publishes a margin only from the FDA's own record of the action day, which had not been read when this page was published."
   ]
+ ],
+ "ABBV-2026-11-23": [
+  [
+   "Is RINVOQ approved for vitiligo?",
+   "Yes. The FDA approved RINVOQ (upadacitinib) on November 23, 2026 for adults and children 12 years and older with nonsegmental vitiligo (NDA 211675/S-032). AbbVie announced it the same day."
+  ],
+  [
+   "What dose of RINVOQ is approved for nonsegmental vitiligo?",
+   "Per AbbVie, RINVOQ 15 mg taken once daily. The FDA letter waives pediatric studies under age 6 and defers studies in children 6 to 11."
+  ],
+  [
+   "Was the RINVOQ vitiligo decision early or late?",
+   "AbbVie published no PDUFA goal date for this supplement, so pdufa.bio gives no margin. The FDA letter states that the supplement was received on January 23, 2026."
+  ]
+ ],
+ "LLY-2026-12-11": [
+  [
+   "Is Foundayo (orforglipron) approved for type 2 diabetes?",
+   "Yes. Eli Lilly and Company announced on December 11, 2026 that the FDA approved Foundayo (orforglipron) to improve glycemic control in adults with type 2 diabetes, alongside diet and exercise."
+  ],
+  [
+   "When was Foundayo first approved?",
+   "The FDA first approved Foundayo (orforglipron) on April 1, 2026, for chronic weight management. The type 2 diabetes approval was announced on December 11, 2026."
+  ],
+  [
+   "What did the ACHIEVE-1 trial show?",
+   "Per Lilly, Foundayo lowered A1C by an average of 1.3% at 2.5 mg, 1.5% at 9 mg and 1.5% at 17.2 mg, against 0.3% with placebo."
+  ]
+ ],
+ "VNDA-2026-12-11": [
+  [
+   "When was the imsidolimab PDUFA date?",
+   "Vanda disclosed a PDUFA target action date of December 12, 2026 (8-K, August 5, 2026). Vanda announced the decision on December 11, 2026, 1 day before the December 12, 2026 goal date."
+  ],
+  [
+   "Who developed imsidolimab?",
+   "Imsidolimab (formerly ANB019) is an IL-36 receptor antagonist first developed by AnaptysBio; Vanda holds an exclusive global license to develop and commercialize it."
+  ]
+ ],
+ "JNJ-2026-12-10": [
+  [
+   "Was TALVEY approved with DARZALEX FASPRO?",
+   "Yes. The FDA's letter signed December 10, 2026 approves TALVEY (talquetamab-tgvs) with daratumumab and hyaluronidase-fihj, with or without pomalidomide, for adults with relapsed or refractory multiple myeloma who have received at least one prior line of therapy including a proteasome inhibitor and an immunomodulatory agent."
+  ],
+  [
+   "Is TECVAYLI approved as early as first relapse?",
+   "Yes. The FDA's letter signed December 10, 2026 approves TECVAYLI (teclistamab-cqyv) as monotherapy for adults with relapsed or refractory multiple myeloma after one prior line of therapy that included an immunomodulatory agent and an anti-CD38 monoclonal antibody, or after two or more prior lines including a proteasome inhibitor, an immunomodulatory agent and an anti-CD38 monoclonal antibody."
+  ],
+  [
+   "Was there a PDUFA date for these approvals?",
+   "Johnson & Johnson did not disclose goal dates for either supplement. Per the FDA's letters, the TALVEY supplement was received on March 30, 2026 and the TECVAYLI supplement on March 10, 2026."
+  ]
+ ],
+ "BMRN-2026-12-11": [
+  [
+   "Is POMBILITI + OPFOLDA approved for adolescents?",
+   "Yes. BioMarin announced on December 11, 2026 that the FDA approved POMBILITI (cipaglucosidase alfa-atga) + OPFOLDA (miglustat) for adolescents 12 years of age and older with late-onset Pompe disease who are not improving on their current enzyme replacement therapy."
+  ],
+  [
+   "When was POMBILITI + OPFOLDA first approved?",
+   "Per BioMarin, the FDA first approved POMBILITI + OPFOLDA in 2023 for adults with late-onset Pompe disease who are not improving on their current enzyme replacement therapy, based on the Phase 3 PROPEL study."
+  ],
+  [
+   "Was there a PDUFA date for the adolescent approval?",
+   "BioMarin did not disclose a PDUFA goal date for these supplemental applications, so no early or late margin is given."
+  ]
+ ],
+ "NVS-2026-12-15": [
+  [
+   "Is ianalumab approved by the FDA?",
+   "Yes. The FDA announced on December 15, 2026 that it approved Khondaya (ianalumab-bdux) injection for adults with severe Sjögren's disease. The FDA calls it the first treatment of its kind in the U.S. The approval was granted to Novartis Pharmaceuticals Corporation."
+  ],
+  [
+   "How is Khondaya given?",
+   "Per the FDA, Khondaya is given as an injection under the skin once every 4 weeks."
+  ],
+  [
+   "What studies supported the Khondaya approval?",
+   "Per the FDA, two trials (NCT05350072 and NCT05349214) in adults with moderate to severe Sjögren's disease, with outcomes assessed at 48 weeks. Novartis names them NEPTUNUS-1 and NEPTUNUS-2."
+  ],
+  [
+   "Did Khondaya have a PDUFA date?",
+   "Novartis did not disclose a PDUFA goal date, so no early or late margin is given. The FDA says the application had Fast Track and Breakthrough Therapy designations."
+  ]
+ ],
+ "PRAX-2026-12-15": [
+  [
+   "When was the relutrigine PDUFA date?",
+   "Praxis disclosed a PDUFA target action date of December 27, 2026, after the FDA extended the review from September 27, 2026 (8-K, June 29, 2026). Praxis announced the decision on December 15, 2026, before the December 27, 2026 goal date."
+  ],
+  [
+   "What did Praxis say the FDA cited?",
+   "Per Praxis, the letter indicated that the EMBOLD study could not serve as an adequate and well-controlled study, particularly in relation to its design and analysis, and that the EMERALD study might be able to serve as such evidence upon resubmission. Praxis said no safety or CMC issues were identified and that it considers the issues raised to be inaccurate."
+  ]
  ]
 }

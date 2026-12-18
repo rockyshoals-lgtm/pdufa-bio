@@ -17,7 +17,7 @@ published (from October). Checks:
      cannot keep a literal 2026 once the grid shows 2027 months; the built /calendar title names its rows' year(s).
 
 Plants (must FAIL): PLANT=wrong (a clause naming a drug no calendar row carries); PLANT=long (a 190-character
-description).
+description); PLANT=longtitle (a 73-character title; Bing flags titles over 70).
 
     python tests/test_home_next_date.py
 """
@@ -90,6 +90,11 @@ def test_built_homepage():
     if plant == "long":
         desc = "Next PDUFA date: Imsidolimab (ANAB/VNDA), Dec 12, 2026. " + "x" * 140
     bad = []
+    title = _html.unescape((re.search(r"<title>([^<]*)</title>", doc) or [None, ""])[1])
+    if plant == "longtitle":
+        title = "PDUFA Dates 2026-2027: FDA Decision Calendar and CRL Database | pdufa.bio"
+    if len(title) > 70:   # 2026-12-06: Bing URL Inspection flags "Title too long" over 70 characters
+        bad.append(f"homepage title is {len(title)} characters, over Bing's 70: {title!r}")
     if len(desc) > fm.DESC_MAX:
         bad.append(f"homepage description is {len(desc)} characters, over fix_meta_lengths.DESC_MAX {fm.DESC_MAX}")
     m = re.match(r"Next PDUFA date: (.+?) \(([^)]+)\)(?: and \d+ more)?, ([A-Z][a-z]{2}) (\d{1,2}), (\d{4})\.", desc)

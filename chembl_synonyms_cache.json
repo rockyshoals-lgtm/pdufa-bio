@@ -7028,5 +7028,590 @@
  "erdafitinib-intravesical": {
   "name": "erdafitinib intravesical",
   "synonyms": []
+ },
+ "epidiolex": {
+  "name": "Epidiolex",
+  "synonyms": [
+   "BTX-1204",
+   "BTX-1503",
+   "(-)-cannabidiol",
+   "Cannabidiol",
+   "Cannabidiol solution",
+   "Cardiolrx",
+   "(-)-cbd",
+   ".delta.1(2)-trans-cannabidiol"
+  ]
+ },
+ "cam2029": {
+  "name": "CAM2029",
+  "synonyms": [
+   "CAM-2029",
+   "Octreotide dihydrochloride",
+   "Octreotide hydrochloride",
+   "Octreotide hydrochloride, (-)-",
+   "SMS-995-AAA",
+   "SMS995-AAA"
+  ]
+ },
+ "imlifidase": {
+  "name": "Imlifidase",
+  "synonyms": [
+   "HMED-IdeS",
+   "HMEDIDES",
+   "Idefirix",
+   "IdeS",
+   "Ides recombinant",
+   "Imlifidasa"
+  ]
+ },
+ "ep-104gi": {
+  "name": "EP-104GI",
+  "synonyms": []
+ },
+ "retatrutide": {
+  "name": "retatrutide",
+  "synonyms": [
+   "LY-3437943",
+   "LY3437943"
+  ]
+ },
+ "atogepant": {
+  "name": "atogepant",
+  "synonyms": [
+   "AGN-241689",
+   "Aquipta",
+   "MK-8031",
+   "Qulipta"
+  ]
+ },
+ "inb-100": {
+  "name": "INB-100",
+  "synonyms": []
+ },
+ "alpha-lactalbumin-breast": {
+  "name": "alpha-lactalbumin breast",
+  "synonyms": []
+ },
+ "vtp-1000": {
+  "name": "VTP-1000",
+  "synonyms": []
+ },
+ "ersodetug": {
+  "name": "ersodetug",
+  "synonyms": [
+   "Rz-358",
+   "RZ358",
+   "XMetD",
+   "XOMA 247",
+   "XOMA-247",
+   "XOMA 358",
+   "XOMA-358"
+  ]
+ },
+ "alg-170675": {
+  "name": "ALG-170675",
+  "synonyms": []
+ },
+ "amondys-45": {
+  "name": "AMONDYS 45",
+  "synonyms": [
+   "Casimersen",
+   "EXON-45: NG-12-0064",
+   "SRP-4045"
+  ]
+ },
+ "bbt001": {
+  "name": "BBT001",
+  "synonyms": []
+ },
+ "bbt002": {
+  "name": "BBT002",
+  "synonyms": []
+ },
+ "biktarvy": {
+  "name": "Biktarvy",
+  "synonyms": []
+ },
+ "briumvi": {
+  "name": "BRIUMVI",
+  "synonyms": [
+   "EMAB-6",
+   "EMAB6",
+   "LFB-R 603",
+   "LFBR-603",
+   "LFBR603",
+   "R-603",
+   "R603",
+   "TG-1101"
+  ]
+ },
+ "enobosarm": {
+  "name": "enobosarm",
+  "synonyms": [
+   "GTX-024",
+   "MK-2866",
+   "Ostarine"
+  ]
+ },
+ "fetroja": {
+  "name": "Fetroja",
+  "synonyms": [
+   "Cefiderocol sulfate tosilate",
+   "Cefiderocol sulfate tosylate",
+   "Cefiderocol tosilate sulfate hydrate",
+   "Fetcroja",
+   "GSK-2696266D",
+   "GSK2696266D",
+   "S-649266D"
+  ]
+ },
+ "mrt-8102": {
+  "name": "MRT-8102",
+  "synonyms": []
+ },
+ "ncx-470": {
+  "name": "NCX 470",
+  "synonyms": []
+ },
+ "nmra-215": {
+  "name": "NMRA-215",
+  "synonyms": []
+ },
+ "ralinepag": {
+  "name": "Ralinepag",
+  "synonyms": [
+   "APD-811",
+   "APD811"
+  ]
+ },
+ "renu": {
+  "name": "ReNu",
+  "synonyms": []
+ },
+ "tabelecleucel": {
+  "name": "Tabelecleucel",
+  "synonyms": [
+   "ATA-129",
+   "ATA129",
+   "Ebvallo",
+   "EBV-CTL"
+  ]
+ },
+ "triesence": {
+  "name": "TRIESENCE",
+  "synonyms": [
+   "Adcortyl",
+   "Adcortyl in orabase",
+   "Allernaze",
+   "Aristocort",
+   "Aristocort a",
+   "Aristogel",
+   "Audicort",
+   "Aureocort"
+  ]
+ },
+ "vcn-01": {
+  "name": "VCN-01",
+  "synonyms": []
+ },
+ "viaskin-peanut": {
+  "name": "VIASKIN Peanut",
+  "synonyms": []
+ },
+ "voyxact": {
+  "name": "VOYXACT",
+  "synonyms": []
+ },
+ "ycanth": {
+  "name": "YCANTH",
+  "synonyms": [
+   "Cantaridina",
+   "Cantharides camphor",
+   "Cantharidin",
+   "Cantharidine",
+   "Cantharidinum",
+   "NSC-61805"
+  ]
+ },
+ "abbv-2001": {
+  "name": "ABBV-2001",
+  "synonyms": []
+ },
+ "azd0120": {
+  "name": "AZD0120",
+  "synonyms": []
+ },
+ "etentamig": {
+  "name": "etentamig",
+  "synonyms": [
+   "ABBV-383",
+   "Anti-bcma x acd3 t-bsab tnb-383b",
+   "Tnb-383b"
+  ]
+ },
+ "ly5830966": {
+  "name": "LY5830966",
+  "synonyms": []
+ },
+ "sim0500": {
+  "name": "SIM0500",
+  "synonyms": []
+ },
+ "vemzatatug-vedotin": {
+  "name": "vemzatatug vedotin",
+  "synonyms": []
+ },
+ "venetoclax": {
+  "name": "venetoclax",
+  "synonyms": [
+   "ABBVIE",
+   "ABT 199",
+   "ABT-199",
+   "ABT199",
+   "C45H50CLN7O7S",
+   "CHRONIC LYMPHOCYTIC LEUKAEMIA THERAPY",
+   "GDC-0199",
+   "RG-7601"
+  ]
+ },
+ "daratumumab": {
+  "name": "daratumumab",
+  "synonyms": [
+   "3003-005",
+   "Daratumumab component of darzalex faspro",
+   "Daratumumab-fihj",
+   "Darzalex",
+   "HuMax-CD38",
+   "HUMAX-CD 38",
+   "HUMAXCD38"
+  ]
+ },
+ "daratumumab-sc": {
+  "name": "daratumumab SC",
+  "synonyms": []
+ },
+ "gamgertamig": {
+  "name": "gamgertamig",
+  "synonyms": []
+ },
+ "nipocalimab": {
+  "name": "nipocalimab",
+  "synonyms": [
+   "JNJ-80202135",
+   "M-281",
+   "M281"
+  ]
+ },
+ "teclistamab": {
+  "name": "teclistamab",
+  "synonyms": [
+   "BCMAxCD3",
+   "Jnj 64007957",
+   "JNJ-64007957",
+   "Teclistamab cqyv",
+   "Teclistamab-cqyv",
+   "Tecvayli"
+  ]
+ },
+ "4d-150": {
+  "name": "4D-150",
+  "synonyms": []
+ },
+ "abs-201": {
+  "name": "ABS-201",
+  "synonyms": []
+ },
+ "ateganosine": {
+  "name": "ateganosine",
+  "synonyms": [
+   "2'-deoxy-6-thioguanosine",
+   "2'-deoxythioguanosine",
+   "2'-desoxy-6-thioguanosine",
+   "6-thio-2'-deoxyguanosine",
+   "Ateganosina",
+   "Beta-2'-deoxythioguanosine",
+   "NSC-71261",
+   "Thio"
+  ]
+ },
+ "axs-05": {
+  "name": "AXS-05",
+  "synonyms": []
+ },
+ "azenosertib": {
+  "name": "azenosertib",
+  "synonyms": [
+   "ZN-C3"
+  ]
+ },
+ "bempikibart": {
+  "name": "bempikibart",
+  "synonyms": [
+   "ADX-914",
+   "BMS-986265"
+  ]
+ },
+ "buntanetap": {
+  "name": "buntanetap",
+  "synonyms": [
+   "ANVS-401",
+   "ANVS401",
+   "Phenserine, (+)-",
+   "Posiphen",
+   "R-phenserine"
+  ]
+ },
+ "claseprubart": {
+  "name": "claseprubart",
+  "synonyms": []
+ },
+ "clym116": {
+  "name": "CLYM116",
+  "synonyms": []
+ },
+ "denifanstat": {
+  "name": "denifanstat",
+  "synonyms": [
+   "ASC-40",
+   "Tvb 2640",
+   "TVB-2640"
+  ]
+ },
+ "dt-216p2": {
+  "name": "DT-216P2",
+  "synonyms": []
+ },
+ "ima402": {
+  "name": "IMA402",
+  "synonyms": []
+ },
+ "imlunestrant": {
+  "name": "imlunestrant",
+  "synonyms": [
+   "Ly 3484356",
+   "LY-3484356",
+   "LY3484356"
+  ]
+ },
+ "jade101": {
+  "name": "JADE101",
+  "synonyms": []
+ },
+ "kb111": {
+  "name": "KB111",
+  "synonyms": []
+ },
+ "kb408": {
+  "name": "KB408",
+  "synonyms": []
+ },
+ "kb801": {
+  "name": "KB801",
+  "synonyms": []
+ },
+ "kb803": {
+  "name": "KB803",
+  "synonyms": []
+ },
+ "ksi-101": {
+  "name": "KSI-101",
+  "synonyms": []
+ },
+ "licaminlimab": {
+  "name": "licaminlimab",
+  "synonyms": [
+   "ESBA-1622",
+   "ESBA1622",
+   "LME-636",
+   "LME636",
+   "OCS-02",
+   "SS2X3Y9DGM"
+  ]
+ },
+ "lorigerlimab": {
+  "name": "Lorigerlimab",
+  "synonyms": [
+   "AEX-1344",
+   "AEX1344",
+   "Mgd 019",
+   "MGD-019",
+   "MGD019"
+  ]
+ },
+ "mavorixafor": {
+  "name": "mavorixafor",
+  "synonyms": [
+   "Amd 070",
+   "AMD-070",
+   "AMD070",
+   "AMD-11070",
+   "AMD11070",
+   "Cxcr4 inhibitor x4p-001",
+   "X 4P-001",
+   "X4P-001"
+  ]
+ },
+ "mrm-3379": {
+  "name": "MRM-3379",
+  "synonyms": []
+ },
+ "mze782": {
+  "name": "MZE782",
+  "synonyms": []
+ },
+ "mze829": {
+  "name": "MZE829",
+  "synonyms": []
+ },
+ "navenibart": {
+  "name": "Navenibart",
+  "synonyms": [
+   "Star-0215"
+  ]
+ },
+ "neridronate": {
+  "name": "neridronate",
+  "synonyms": [
+   "Acide neridronique",
+   "Acido neridronico",
+   "Ahhexbp",
+   "Neridronic acid"
+  ]
+ },
+ "obicetrapib": {
+  "name": "obicetrapib",
+  "synonyms": [
+   "AMG-899",
+   "CASA",
+   "DEZ-001",
+   "TA-8995"
+  ]
+ },
+ "obudanersen": {
+  "name": "obudanersen",
+  "synonyms": [
+   "ION582 free acid",
+   "ION-582 FREE ACID"
+  ]
+ },
+ "orka-002": {
+  "name": "ORKA-002",
+  "synonyms": []
+ },
+ "ov329": {
+  "name": "OV329",
+  "synonyms": []
+ },
+ "pm577a": {
+  "name": "PM577a",
+  "synonyms": []
+ },
+ "rezpegaldesleukin": {
+  "name": "rezpegaldesleukin",
+  "synonyms": [
+   "Il-2 peg conjugate (nktr-358)",
+   "LY-3471851",
+   "LY3471851",
+   "NKTR-358",
+   "Rezpegaldesleukina",
+   "Rezpegaldesleukine"
+  ]
+ },
+ "rilparencel": {
+  "name": "rilparencel",
+  "synonyms": [
+   "Neo kidney augment (nka)"
+  ]
+ },
+ "sgt-212": {
+  "name": "SGT-212",
+  "synonyms": []
+ },
+ "sgt-501": {
+  "name": "SGT-501",
+  "synonyms": []
+ },
+ "solriamfetol": {
+  "name": "solriamfetol",
+  "synonyms": [
+   "ADX-N-05",
+   "JZP-110",
+   "R-228060",
+   "SKL-N-05",
+   "YKP-10A"
+  ]
+ },
+ "telitacicept": {
+  "name": "telitacicept",
+  "synonyms": []
+ },
+ "tsha-102": {
+  "name": "TSHA-102",
+  "synonyms": [
+   "Lonimecgene renparvovec",
+   "Lonimecgen renparvovec"
+  ]
+ },
+ "volixibat": {
+  "name": "volixibat",
+  "synonyms": [
+   "SAR-548304 FREE ACID"
+  ]
+ },
+ "zelicapavir": {
+  "name": "zelicapavir",
+  "synonyms": [
+   "Edp-938"
+  ]
+ },
+ "zovegalisib": {
+  "name": "zovegalisib",
+  "synonyms": [
+   "RLY 2608",
+   "RLY-2608",
+   "RLY2608"
+  ]
+ },
+ "orpathys": {
+  "name": "Orpathys",
+  "synonyms": []
+ },
+ "pombiliti": {
+  "name": "POMBILITI",
+  "synonyms": [
+   "ATB-200",
+   "ATB200",
+   "AT GAA",
+   "Cipaglucosidase alfa",
+   "Cipaglucosidase alfa-atga"
+  ]
+ },
+ "direclidine": {
+  "name": "direclidine",
+  "synonyms": [
+   "Direclidina"
+  ]
+ },
+ "eb06": {
+  "name": "EB06",
+  "synonyms": []
+ },
+ "nbi-890": {
+  "name": "NBI-'890",
+  "synonyms": []
+ },
+ "nbib-223": {
+  "name": "NBIB-'223",
+  "synonyms": []
+ },
+ "nbip-1435": {
+  "name": "NBIP-'1435",
+  "synonyms": []
+ },
+ "osavampator": {
+  "name": "osavampator",
+  "synonyms": [
+   "Tak-653"
+  ]
  }
 }

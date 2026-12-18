@@ -25,6 +25,9 @@ sweep then removes the phantom on the next build.
 import os, re, sys, json, argparse
 import concurrent.futures as cf
 import datetime as dt
+import os as _os_m, sys as _sys_m
+_sys_m.path.insert(0, _os_m.path.dirname(_os_m.path.abspath(__file__)))
+import fmp_meter  # noqa: E402  (2026-12-09: logs the FMP data each step reads)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -242,6 +245,7 @@ def main():
     def fetch(tk):
         try:
             r = requests.get(FMP_PR, params={'symbols': tk, 'limit': 40, 'apikey': key}, timeout=20)
+            fmp_meter.add(len(r.content or b''))
             rows = r.json() if r.status_code == 200 else []
         except Exception:
             return tk, []

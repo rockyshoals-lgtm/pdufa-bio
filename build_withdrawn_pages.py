@@ -6,7 +6,8 @@ read "MRK PDUFA Date ... is under FDA review" thirteen days later, with an Event
 day that would never come; Bing's answer box quoted it under our name. For every dataset row with
 st "Withdrawn" and a sourced withdrawn_date, this rewrites /pdufa/{slug} (the row's url):
 
-  * title / description / og / twitter: "{TK} {drug} {APP} withdrawn {date}, before {goal} PDUFA date";
+  * title / description / og / twitter: "{TK} {drug} {APP} withdrawn {date}, before {goal} PDUFA date",
+    shortened to fit 70 characters (goal date drops first);
   * h1 and a fact-first lede: who withdrew, when, how many days before the goal date, and why in
     the sponsor's own words (quoted, linked);
   * a key-facts card (status, withdrawal date + source, the goal date + its source, trial);
@@ -27,6 +28,9 @@ import json
 import os
 import re
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from title_fit import fit  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -77,7 +81,11 @@ def page_for(r, shell):
     url = str(r.get("url"))
     canon = f"https://www.pdufa.bio{url}"
 
-    title = f"{tk} {drug_l} {app} withdrawn {short_d(wd)}, before {short_d(gd)} PDUFA date | pdufa.bio"
+    # Audit 2026-12-07: the full form ran 84 characters for MRK; search engines cut titles near 70.
+    # The withdrawal date stays; the goal date drops first (the lede, FAQ and key facts still give it).
+    base = f"{tk} {drug_l} {app} withdrawn {short_d(wd)}"
+    title = fit([f"{base}, before {short_d(gd)} PDUFA date | pdufa.bio", f"{base}, before {short_d(gd)} PDUFA date",
+                 f"{base}, before its PDUFA date", f"{base}, before its PDUFA", base])
     desc = (f"{who} withdrew the {app} for {drug_l} ({ind.lower() if ind else 'its proposed use'}) on {long_d(wd)}, "
             f"{days_words(gap)} days before its {long_d(gd)} goal date. No FDA decision was issued.")
     lede = (f"{esc(who)} withdrew the {esc(app)} for {esc(drug_l)} on {esc(long_d(wd))}, {esc(days_words(gap))} days "

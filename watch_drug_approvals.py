@@ -89,7 +89,22 @@ STOP = {"combination", "subcutaneous", "extension", "sublingual", "injection",
         "calcium", "sodium", "potassium", "magnesium", "chloride", "hydrochloride", "acetate",
         "sulfate", "phosphate", "citrate", "mesylate", "maleate", "tartrate", "fumarate",
         "succinate", "bromide", "besylate", "tosylate", "hydrobromide", "dihydrochloride",
-        "monohydrate", "trihydrate"}
+        "monohydrate", "trihydrate", "carbonate", "mononitrate",
+        # Trial names, formulation and plain English words (2026-12-11): /drug/abs-201-headline,
+        # /drug/licaminlimab-predict-1, /drug/ziftomenib-clinical, /drug/alpha-lactalbumin-breast and
+        # /drug/tl1a-p40-bispecific were held from 2026-11-27 on, because FDA press items about other
+        # drugs (Velexbru, Welgemda, Wilserdly) used "headline", "predict", "clinical", "breast" or
+        # "bispecific". A slug whose drug word is kept still matches on that word.
+        "acting", "arterial", "artemis", "aurora", "auroras", "bispecific", "breast", "calliope",
+        "captivate", "cipher", "clinical", "combinations", "covalent", "denali", "embolden",
+        "emerald", "emerge", "emperor", "engage", "everlast", "extended", "falcon", "fortify",
+        "global", "halite", "headline", "horizon", "illuminate", "international", "intravesical",
+        "investigator", "juniper", "linnet", "liquid", "momentum", "monotherapy", "morgan",
+        "navigate", "ophthalmic", "pivotal", "potentially", "precise", "predict", "prevail",
+        "proact", "protect", "publication", "readyflow", "reclaim", "registrational", "registry",
+        "reinspire", "resolve", "restore", "reveal", "rhythm", "rubens", "second", "serpentine",
+        "signal", "sonata", "sponsored", "summit", "sustain", "technologies", "translational",
+        "triplet", "upstream", "valour", "vantage", "venture", "wholly", "zenith", "zephyr"}
 
 
 def fetch(url, timeout=25):

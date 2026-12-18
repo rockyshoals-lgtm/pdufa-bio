@@ -34,7 +34,7 @@ FOOTER = ('<footer><b>Not affiliated with or endorsed by the FDA.</b> pdufa.bio 
           '"FDA", "PDUFA", and all company, drug, and ticker names are used descriptively and remain the property '
           'of their owners. <b>Informational and educational only ' + DASH + ' not investment advice.</b> Data and historical '
           'statistics only; no trade recommendations and no individual-drug approval probabilities. Verify every date '
-          'and outcome against primary FDA / SEC / company filings. &copy; 2026 Odin Catalyst LLC &middot; pdufa.bio</footer>')
+          'and outcome against primary FDA / SEC / company filings. &copy; 2026 pdufa.bio</footer>')
 
 def esc(s): return html.escape(str(s or "").strip())
 def _plain(s): return re.sub(r"<[^>]+>","",str(s))
@@ -136,6 +136,8 @@ def bucket(cat):
         if cat == "readout" and re.match(r"^\s*healthy\b", str(r.get(c_ind, "") or ""), re.I): continue  # drop Ph1 healthy-volunteer noise
         d = str(r.get(c_dt, "")).strip()
         if not keep(d): continue
+        # 2026-12-15: a device milestone is listed only with an http(s) source (all 11 on /devices were href="#").
+        if cat == "device" and not re.match(r"https?://", str(r.get(c_url, "") or "").strip()): continue
         g = date_group(d)
         if not g: continue
         sk, label, disp = g
@@ -157,11 +159,11 @@ open(os.path.join(OUT, "readouts.html"), "w", encoding="utf-8").write(page(
     "Upcoming clinical-trial data readouts by month: drug, company, indication and the trial source. Estimated primary-completion windows from ClinicalTrials.gov. Facts, not advice.",
     "https://www.pdufa.bio/readouts",
     '2026 <span class="g">Clinical Trial Readout Calendar</span>',
-    "Upcoming Phase 1/2/3 data readouts " + DASH + " company, drug, indication, and the registered trial. "
-    "Dates are <b>estimated primary-completion windows</b> from ClinicalTrials.gov, not fixed announcements " + DASH + " they shift. Tap any row for the trial record.",
+    "Upcoming Phase 1/2/3 data readouts: company, drug, indication and the trial. "
+    "Dates are <b>estimated primary-completion windows</b> from ClinicalTrials.gov; they are not announcements, and they shift.",
     readouts,
-    f"{nR} upcoming readouts. Source: ClinicalTrials.gov primary-completion estimates (month precision). Readout timing is not a guaranteed announcement date.",
-    chart=month_chart(readouts)))
+    f"{nR} upcoming readouts. Source: ClinicalTrials.gov primary-completion estimates (month precision). Readout timing is not a guaranteed announcement date."))
+# 2026-12-15: no month_chart() on /readouts. It was written once and never rebuilt, so past months read as upcoming.
 
 open(os.path.join(OUT, "devices.html"), "w", encoding="utf-8").write(page(
     "devices",
@@ -169,11 +171,11 @@ open(os.path.join(OUT, "devices.html"), "w", encoding="utf-8").write(page(
     "Upcoming FDA medical-device milestones by month: PMA, 510(k), De Novo and device data readouts, with company, product and source. Facts, not advice.",
     "https://www.pdufa.bio/devices",
     '2026 <span class="g">FDA Medical Device Calendar</span>',
-    "Upcoming medical-device FDA milestones " + DASH + " PMA, 510(k), De Novo submissions/decisions and pivotal device readouts. "
-    "Company, product, indication and the source filing. Tap any row for the source."
-    ' Past FDA decisions: <a href="/devices/decisions">PMA approvals and De Novo grants since 2010</a>.',
+    "Upcoming medical-device FDA milestones: PMA, 510(k) and De Novo submissions and decisions, and pivotal device readouts. "
+    "A milestone is listed only with a link to its source."
+    ' Past FDA decisions: <a href="/devices/decisions">PMA approvals and De Novo grants since 2010</a>, each linked to its FDA record.',
     devices,
-    f"{nD} upcoming device milestones. Sources: company filings / curated device seed. Many device dates are quarter/half-year windows."))
+    f"{nD} upcoming device milestones, each linked to its source. Many device dates are quarter or half-year windows."))
 
 print(f"readouts: {nR} rows across {len(readouts)} groups -> {OUT}/readouts.html")
 print(f"devices:  {nD} rows across {len(devices)} groups -> {OUT}/devices.html")

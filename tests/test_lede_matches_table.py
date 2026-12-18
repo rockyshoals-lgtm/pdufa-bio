@@ -190,6 +190,20 @@ def main():
                 want = f"the next on {bhl.MONTHS[m_ - 1]} {d_}, {y_}"
                 if want not in lede:
                     bad.append((rel, f"first sentence does not name the next date ({want})")); continue
+                # 2026-12-16: the next date may carry "(TK's Drug)" or "(TK's Drug and N more)"; the ticker, the
+                # drug and the count must be that day's pending rows.
+                who = re.search(re.escape(want) + r" \(([A-Z0-9./]+)'s ([^()]+?)(?: and (\d+) more)?\)", lede)
+                if who:
+                    day_rows = [r for r in ahead if r["iso"] == nxt]
+                    first_t = day_rows[0]["text"] if day_rows else ""
+                    if not (first_t.startswith(who.group(1).replace("/", " / ")) or first_t.startswith(who.group(1))):
+                        bad.append((rel, f"next date names {who.group(1)}, that day's first row is {first_t[:40]!r}"))
+                        continue
+                    if who.group(2) not in first_t:
+                        bad.append((rel, f"next date names {who.group(2)!r}, not in that day's first row")); continue
+                    if int(who.group(3) or 0) != len(day_rows) - 1:
+                        bad.append((rel, f"next date says {who.group(3) or 0} more, that day has {len(day_rows)} rows"))
+                        continue
             lat = re.search(r"and ([\d,]+) more (?:are|is) already set for (\d{4}) and later", lede)
             n_later, _ = bhl.later_rows(today_)
             if (int(lat.group(1).replace(",", "")) if lat else 0) != n_later:

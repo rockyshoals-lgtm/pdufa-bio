@@ -1,0 +1,15 @@
+[
+ {
+  "ticker": "ABBV",
+  "date": "2026-11-23",
+  "outcome": "Approved",
+  "drug": "RINVOQ (upadacitinib)",
+  "indication": "Nonsegmental vitiligo in adults and children 12 years and older",
+  "company": "AbbVie Inc.",
+  "cap": "Large",
+  "headline": "The FDA approved RINVOQ (upadacitinib) on November 23, 2026 for adults and children 12 years and older with nonsegmental vitiligo; AbbVie announced the approval the same day.",
+  "pdufa_note": "The FDA's approval letter for NDA 211675/S-032 (Rinvoq extended-release tablets, with the companion label supplement NDA 218347/S-006 for Rinvoq LQ), signed November 23, 2026 (<a href=\"https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf\" rel=\"noopener\" style=\"color:#e3ba5e\">FDA letter</a>), approves the new indication of treatment of adult and pediatric patients 12 years of age and older with nonsegmental vitiligo. The letter states that the supplements were received on January 23, 2026. It waives pediatric studies under age 6 and defers them for ages 6 to 11. AbbVie announced the approval on November 23, 2026, for RINVOQ 15 mg once daily (<a href=\"https://news.abbvie.com/2026-11-23-AbbVies-RINVOQ-R-upadacitinib-Approved-as-the-First-Systemic-Therapy-in-the-U-S-to-Treat-Adult-and-Pediatric-Patients-With-Nonsegmental-Vitiligo\" rel=\"noopener\" style=\"color:#e3ba5e\">AbbVie, November 23, 2026</a>). Per AbbVie, in the two Phase 3 Viti-Up studies 25% and 23% of patients on RINVOQ reached F-VASI 75 (facial repigmentation) at week 48, against 6% and 7% on placebo. AbbVie's release was carried by PR Newswire at 3:55 PM ET, five minutes before the November 23 close, so that day's close includes almost no trading after the news; November 24 was the first full session after it. AbbVie published no PDUFA goal date for this supplement, so no early or late margin is given.",
+  "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf",
+  "source_label": "FDA approval letter, NDA 211675/S-032, November 23, 2026"
+ }
+]

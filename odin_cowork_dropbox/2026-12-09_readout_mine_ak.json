@@ -1,0 +1,69 @@
+{
+ "_comment": "Round ak, Dec 9 2026 (ET): four Guided rows reported by the companies' own Dec 9 releases: Dianthus claseprubart MoMeNtum Phase 2 (source: Form 8-K Exhibit 99.1, the wire URL being too long to fetch), MBX 4291 Phase 1 MAD Part C 12-week topline, BioStem BR-AC-VLU-101 VLU top-line, BriaCell Bria-ABC late-breaking SABCS biomarker poster. Primary sources only; red-teamed.",
+ "rows": [
+  {
+   "rid": "ak-01", "status": "reported", "existing_row_id": "readout_dnth_2026-12-31", "supersedes_id": null, "nct_id": null,
+   "ticker": "DNTH", "company": "Dianthus Therapeutics, Inc.", "drug": "claseprubart", "indication": "multifocal motor neuropathy",
+   "trial": "MoMeNtum Phase 2", "readout": "Top-line results",
+   "reported_date": "2026-12-09",
+   "reported_headline": "today announced positive top-line data from the Phase 2 MoMeNtum trial",
+   "timing_stated": "WALTHAM, Mass. and NEW YORK, December 9, 2026",
+   "precision": "day", "window_start": "2026-12-09", "window_end": "2026-12-09",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm",
+   "source_type": "SEC filing (Form 8-K Exhibit 99.1, press release)", "source_date": "2026-12-09",
+   "quote": "today announced positive top-line data from the Phase 2 MoMeNtum trial",
+   "date_quote": "December 9, 2026",
+   "notes": "Form 8-K accepted 2026-12-09 07:00:22 (Items 7.01, 8.01, 9.01); Exhibit 99.1 is the Dec 9 press release, dateline WALTHAM, Mass. and NEW YORK, December 9, 2026. Same release on GlobeNewswire Dec 9 (FMP publishedDate 07:00 ET); its URL exceeds the fetcher's length limit, so the exhibit is the read source.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "8-K index and Exhibit 99.1 read in full: exhibit is the company's Dec 9, 2026 release announcing positive top-line data from the Phase 2 MoMeNtum trial of claseprubart in MMN, matching row readout_dnth_2026-12-31 (call guided for Dec 9, 8:00 a.m. ET). Quote is a verbatim exhibit fragment."
+  },
+  {
+   "rid": "ak-02", "status": "reported", "existing_row_id": "readout_mbx_2026-12-31", "supersedes_id": null, "nct_id": null,
+   "ticker": "MBX", "company": "MBX Biosciences, Inc.", "drug": "MBX 4291 (GLP-1/GIP co-agonist prodrug)", "indication": "obesity",
+   "trial": "Phase 1 MAD (Part C)", "readout": "Topline 12-week results",
+   "reported_date": "2026-12-09",
+   "reported_headline": "today announced preliminary 12-week results from two multiple ascending dose (MAD) cohorts (C1 and C2)",
+   "timing_stated": "CARMEL, Ind., and BURLINGTON, Mass., Dec. 09, 2026 (GLOBE NEWSWIRE)",
+   "precision": "day", "window_start": "2026-12-09", "window_end": "2026-12-09",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html",
+   "source_type": "company release", "source_date": "2026-12-09",
+   "quote": "today announced preliminary 12-week results from two multiple ascending dose (MAD) cohorts (C1 and C2)",
+   "date_quote": "Dec. 09, 2026",
+   "notes": "Release body heading 'MBX 4291 Phase 1 Trial: 12-Week MAD Part C Results'; 'Part C includes cohorts C1 and C2'. Headline exceeds the quote cap; og:title matches the H1.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Company release (Nasdaq: MBX) read in full: Dec 9, 2026 dateline; 12-week results from MAD Part C of the ongoing Phase 1 trial of MBX 4291 in adults with obesity, matching row readout_mbx_2026-12-31. Quote verbatim."
+  },
+  {
+   "rid": "ak-03", "status": "reported", "existing_row_id": "readout_bsem_2026-09-30", "supersedes_id": null, "nct_id": null,
+   "ticker": "BSEM", "company": "BioStem Technologies, Inc.", "drug": "BioRetain BR-AC placental allograft", "indication": "venous leg ulcers",
+   "trial": "BR-AC-VLU-101", "readout": "Top-line results",
+   "reported_date": "2026-12-09",
+   "reported_headline": "today announced positive top-line results from BR-AC-VLU-101",
+   "timing_stated": "POMPANO BEACH, Fla., Dec. 09, 2026 (GLOBE NEWSWIRE)",
+   "precision": "day", "window_start": "2026-12-09", "window_end": "2026-12-09",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418081/0/en/biostem-technologies-announces-positive-top-line-results-from-multicenter-randomized-controlled-trial-of-bioretain-placental-allograft-in-venous-leg-ulcers.html",
+   "source_type": "company release", "source_date": "2026-12-09",
+   "quote": "today announced positive top-line results from BR-AC-VLU-101",
+   "date_quote": "Dec. 09, 2026",
+   "notes": "Release says 'The results will be presented at the 2026 Innovations in Wound Healing Conference.' The top-line results themselves are public in this Dec 9 release, which is the reported day.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Company release (Nasdaq: BSEM) read in full: Dec 9, 2026 dateline; top-line results of the VLU study BR-AC-VLU-101, the study row readout_bsem_2026-09-30 tracks (Q3 release: VLU study top-line at the Innovations in Wound Healing meeting). Quote verbatim."
+  },
+  {
+   "rid": "ak-04", "status": "reported", "existing_row_id": "readout_bctx_2026-12-11", "supersedes_id": null, "nct_id": null,
+   "ticker": "BCTX", "company": "BriaCell Therapeutics Corp.", "drug": "Bria-IMT", "indication": "metastatic breast cancer",
+   "trial": "Phase 3 Bria-ABC", "readout": "PD-L1 CPS and TMB exploratory correlates of overall survival (SABCS late-breaking poster)",
+   "reported_date": "2026-12-09",
+   "reported_headline": "BriaCell Highlights SABCS® 2026 Posters, Including Late-Breaking Phase 3 Biomarker Analysis",
+   "timing_stated": "PHILADELPHIA and VANCOUVER, British Columbia, Dec. 09, 2026 (GLOBE NEWSWIRE)",
+   "precision": "day", "window_start": "2026-12-09", "window_end": "2026-12-09",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418125/0/en/briacell-highlights-sabcs-2026-posters-including-late-breaking-phase-3-biomarker-analysis.html",
+   "source_type": "company release", "source_date": "2026-12-09",
+   "quote": "BriaCell Highlights SABCS® 2026 Posters, Including Late-Breaking Phase 3 Biomarker Analysis",
+   "date_quote": "Dec. 09, 2026",
+   "notes": "Release reports the late-breaking poster (Abstract 3390, Presentation Number P2-9-30; the Nov 24 release listed it as P2-10-01) 'PD-L1 CPS and TMB as Exploratory Correlates of Overall Survival in the Phase 3 Bria-ABC Trial in Metastatic Breast Cancer'. Headline matches og:title (yes/no check).",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Company release (Nasdaq: BCTX) read in full: Dec 9, 2026 dateline; reports findings of the late-breaking Bria-ABC PD-L1 CPS/TMB OS-correlates poster (same Abstract 3390 and title as row readout_bctx_2026-12-11). Poster number changed from P2-10-01 (Nov 24 release) to P2-9-30 (Dec 9 release); row text updated."
+  }
+ ]
+}

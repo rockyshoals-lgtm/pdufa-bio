@@ -26,10 +26,13 @@ import io
 import json
 import os
 import re
+import sys
 from urllib.parse import urlparse
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(HERE, "pdufa_site_src")
+sys.path.insert(0, HERE)
+from site_dates import eastern_today  # noqa: E402
 MONF = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
         "November", "December"]
 KINDS = {"submission_open", "submission_deadline", "lba_deadline", "notify", "titles", "embargo", "release",
@@ -45,6 +48,18 @@ def host(u):
     return h[4:] if h.startswith("www.") else h
 
 
+def shown_edition(confs, today):
+    """{code: the edition /conference/{CODE} shows}: build_conference_pages.py's rule, the first edition whose end is
+    today or later. A code with no such edition is absent, and its past editions are held to the page as before.
+    2026-12-07: ESMO Asia 2026 ended Dec 6 (ET); the page rolled to the 2027 edition, which has no key dates yet,
+    and this guard still held the page to the 2026 calendar, blocking the 11:04 UTC rebuild."""
+    out = {}
+    for c in sorted(confs, key=lambda x: x["start"]):
+        if c["end"] >= today and c["code"] not in out:
+            out[c["code"]] = c
+    return out
+
+
 def test_conference_key_dates():
     plant = os.environ.get("PLANT", "")
     confs = json.load(io.open(os.path.join(HERE, "conferences.json"), encoding="utf-8"))["conferences"]
@@ -53,6 +68,7 @@ def test_conference_key_dates():
     if plant == "iso":
         k = next(k for k in with_kd[0]["key_dates"] if k.get("iso") and k["kind"] != "meeting")
         k["iso"] = (dt.date.fromisoformat(k["iso"]) + dt.timedelta(days=1)).isoformat()
+    shown = shown_edition(confs, eastern_today().isoformat())
     bad = []
     for c in with_kd:
         tag = f'{c["code"]} {c["start"][:4]}'
@@ -102,8 +118,10 @@ def test_conference_key_dates():
         page = os.path.join(SITE, "conference", slug(c["code"]), "index.html")
         if not os.path.exists(page):
             continue                                     # a past edition with no page of its own
+        if shown.get(c["code"], c) is not c:
+            continue                                     # a past edition: its code's page now shows the next one
         doc = html.unescape(io.open(page, encoding="utf-8", errors="replace").read())
-        if plant == "render" and c is with_kd[0]:
+        if plant == "render" and c is next(x for x in with_kd if shown.get(x["code"], x) is x):
             doc = doc.replace(f"Key dates for {tag}", "")
         if f"Key dates for {tag}" not in doc:
             bad.append(f"/conference/{slug(c['code'])}: no Key dates section")

@@ -162,28 +162,23 @@ def main():
         # ---- 1. name the company everywhere the search engine looks -------------------------
         if company:
             named += 1
-            # Keep the visible part under ~62 chars so Google does not truncate the company name,
-            # which is the whole point of the rewrite. Drop assets before dropping the entity.
-            base = f"{company} ({tk}) FDA Catalysts"
-            title = base
-            for n in (2, 1):
-                # Audit 09-09 item 2: the mid-word title came from THIS truncation, not the
-                # 62-char cap below -- d[:28] cut "BRAFTOVI (encorafenib) in combination..."
-                # to "...in co". Drug names are cut on a word boundary, brackets balanced.
-                cand = base + ": " + ", ".join(word_trim(d, 28) for d in drugs[:n]) \
-                    if drugs[:n] else base
-                if len(cand) <= 62:
-                    title = cand
-                    break
-            # Audit 09-09 item 2: a hard [:62] cut ships mid-word titles -- /ticker/PFE read
-            # "...BRAFTOVI (encorafenib) in co | pdufa.bio". The cut is a length rule, so it
-            # takes whole words: drop back to the last space, then strip the punctuation and
-            # any orphaned opening bracket the drop leaves behind.
-            if len(title) > 62:
-                title = title[:62].rsplit(" ", 1)[0]
-                if title.count("(") > title.count(")"):
-                    title = title[:title.rfind("(")]
-            title = title.rstrip(" ,:-(") + " | pdufa.bio"
+            # 2026-12-07 (audit thread): Bing cuts a title past 70 characters, and the 62-character body plus
+            # " | pdufa.bio" left 69 hubs at 71-74. The forms run richest first and the first within 70 wins:
+            # the legal-form words ("Inc.", "N.V.") go before anything else, then " | pdufa.bio", then the second
+            # drug, then the first. The company name and the ticker always stay. Drug names are cut only on a word
+            # boundary with brackets balanced (audit 09-09 item 2: "BRAFTOVI (encorafenib) in co").
+            import title_fit as _tf
+            co_t = _tf.short_company(company) or company
+            forms = []
+            for n in (2, 1, 0):
+                if n and len(drugs) < n:
+                    continue
+                body = f"{co_t} ({tk}) FDA Catalysts" + (
+                    ": " + ", ".join(word_trim(d, 28) for d in drugs[:n]) if n else "")
+                forms += [body + " | pdufa.bio", body]
+            title = _tf.fit(forms)
+            if len(title) > _tf.TITLE_LIMIT:      # a company name alone past the limit: keep it whole, drop the rest
+                title = f"{co_t} ({tk}) FDA Catalysts"
             # lambda, not a template string: a company name containing a backslash would
             # otherwise be parsed as a regex escape and blow up the run.
             _title = "<title>" + title.replace("&", "&amp;") + "</title>"

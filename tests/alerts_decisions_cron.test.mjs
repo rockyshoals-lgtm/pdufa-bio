@@ -7,6 +7,7 @@ import crypto from 'node:crypto';
 
 Object.assign(process.env, { KV_REST_API_URL: 'https://kv.test', KV_REST_API_TOKEN: 't', RESEND_API_KEY: 're_test',
   ALERTS_SECRET: 'x'.repeat(40), ALERTS_LIVE: '1', CRON_SECRET: 'cs' });
+await import('./_armed_vnda_fixture.mjs');   // the Vanda row stays armed for these tests after its Dec 11 CRL
 const { READ_LUA } = await import('../pdufa_site_src/api/_live_read.mjs');
 const handler = (await import('../pdufa_site_src/api/cron/alerts-decisions.mjs')).default;
 
@@ -44,10 +45,13 @@ const run = async (auth = 'Bearer cs') => {
 };
 const id = e => crypto.createHash('sha256').update(e).digest('hex').slice(0, 24);
 const NOWISH = Date.now();
-const vnda = { id: 'pdufa_vnda_2026-12-12', ticker: 'VNDA', kind: 'approval', status: 'posted', checks: 1, rechecked_at: '2026-12-11T16:32:00-05:00',
+// The post's times follow the clock: reconcile() withdraws a post still unconfirmed three days after its source, so
+// fixed dates (Dec 11) made these tests fail from Dec 14, 21:30 UTC on, with no change to the sender.
+const isoAgo = ms => new Date(NOWISH - ms).toISOString();
+const vnda = { id: 'pdufa_vnda_2026-12-12', ticker: 'VNDA', kind: 'approval', status: 'posted', checks: 1, rechecked_at: isoAgo(60000),
   text: 'Vanda\'s SEC filing (8-K) says: "Vanda Pharmaceuticals Announces FDA Approval of Quimilza"', page: '/pdufa/VNDA-imsidolimab',
-  source: { label: 'SEC EDGAR, 8-K accepted', url: 'https://www.sec.gov/x', published_at: '2026-12-11T16:30:00-05:00', channel: 'edgar' },
-  posted_at: '2026-12-11T16:31:00-05:00', run_ms: NOWISH - 120000 };
+  source: { label: 'SEC EDGAR, 8-K accepted', url: 'https://www.sec.gov/x', published_at: isoAgo(180000), channel: 'edgar' },
+  posted_at: isoAgo(150000), run_ms: NOWISH - 120000 };
 const reset = () => { db.clear(); calls = []; resendFails = 0; failStatus = 500; db.set('live:state', JSON.stringify({ pub: { [vnda.id]: vnda } }));
   db.set('alerts:dsince:owner', '1'); db.set('alerts:dsince:list', '1'); };
 

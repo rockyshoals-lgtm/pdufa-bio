@@ -166,13 +166,14 @@ def check(pages, study, plant=""):
         fda_day = fda_day if re.fullmatch(r"\d{4}-\d{2}-\d{2}", fda_day) else None
         crl_page = is_crl_page(doc)
         arc = archive.get(slug) or {}
-        rec = re.search(r"\d{6}", arc.get("record") or "")
-        rec = rec.group(0) if rec else None
+        # 2026-12-07: one FDA action can cover two applications (Merck's June 24, 2026 approval: Keytruda BLA 125514
+        # S-187 and Keytruda Qlex BLA 761467 S-004); a letter for any application the record names is this action's.
+        rec = set(re.findall(r"(?<!\d)\d{6}(?!\d)", arc.get("record") or "")) or None
         text = re.sub(r'href="[^"]*"', "", doc)
 
         def same_app(num, f):
             if rec:
-                if num != rec:
+                if num not in rec:
                     bad.append(f"{slug}: cites {f} (application {num}) but this action is {arc['record']}")
             elif not re.search(r"(?<!\d)" + num[:3] + ",?" + num[3:] + r"(?!\d)", text):
                 bad.append(f"{slug}: cites {f} (application {num}), a number the page never names")

@@ -1,0 +1,50 @@
+{
+ "_comment": "OMW Dec 13 evening ASH pass: company results releases dated Dec 13, 2026, each opened by the thread on the newswire page.",
+ "rows": [
+  {
+   "rid": "bh-1", "status": "reported", "existing_row_id": "readout_crsp_2026-12-31-zugocabtag", "supersedes_id": null, "nct_id": null,
+   "ticker": "CRSP", "company": "CRISPR Therapeutics AG", "drug": "zugocabtagene geleucel (zugo-cel)",
+   "indication": "relapsed or refractory large B-cell lymphoma", "trial": "Phase 1/2", "readout": "Clinical data, ASH 2026",
+   "reported_date": "2026-12-13",
+   "reported_headline": "CRISPR Therapeutics Presents Clinical Data for Zugocabtagene Geleucel (Zugo-cel) in Relapsed or Refractory Large B-Cell Lymphoma at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition",
+   "timing_stated": "Dec. 13, 2026 (GLOBE NEWSWIRE)", "precision": "day", "window_start": "2026-12-13", "window_end": "2026-12-13",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/13/3420387/0/en/crispr-therapeutics-presents-clinical-data-for-zugocabtagene-geleucel-zugo-cel-in-relapsed-or-refractory-large-b-cell-lymphoma-at-the-68th-american-society-of-hematology-ash-annual.html",
+   "source_type": "company press release (GlobeNewswire)", "source_date": "2026-12-13",
+   "quote": "Among 23 efficacy-evaluable patients across all dose levels, the ORR was 78% and the CR rate was 52%.",
+   "date_quote": "ZUG, Switzerland and BOSTON, Dec. 13, 2026 (GLOBE NEWSWIRE)",
+   "notes": "Results release for the ongoing Phase 1/2 zugo-cel trial at ASH 2026.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Thread opened the GlobeNewswire release 3420387 on 2026-12-14 ~00:00Z: dateline, Phase 1/2 and the ORR/CR sentence read verbatim; headline checked in pieces by a subagent and matches the URL slug."
+  },
+  {
+   "rid": "bh-2", "status": "reported", "existing_row_id": "readout_kura_2026-12-13", "supersedes_id": null, "nct_id": null,
+   "ticker": "KURA", "company": "Kura Oncology, Inc.", "drug": "ziftomenib + fludarabine and cytarabine",
+   "indication": "relapsed/refractory pediatric acute leukemia", "trial": "ITCC-101/APAL2020K Phase 1", "readout": "First results, ASH 2026",
+   "reported_date": "2026-12-13",
+   "reported_headline": "Kura Oncology and Kyowa Kirin Announce Presentation of First Results From Phase 1 Trial of Ziftomenib Plus Intensive Chemotherapy in R/R Pediatric Acute Leukemia at ASH 2026",
+   "timing_stated": "Dec. 13, 2026 (GLOBE NEWSWIRE)", "precision": "day", "window_start": "2026-12-13", "window_end": "2026-12-13",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/13/3420384/35186/en/kura-oncology-and-kyowa-kirin-announce-presentation-of-first-results-from-phase-1-trial-of-ziftomenib-plus-intensive-chemotherapy-in-r-r-pediatric-acute-leukemia-at-ash-2026.html",
+   "source_type": "company press release (GlobeNewswire)", "source_date": "2026-12-13",
+   "quote": "first results from ITCC-101/APAL2020K, a Phase 1 trial evaluating ziftomenib",
+   "date_quote": "SAN DIEGO and TOKYO, Dec. 13, 2026 (GLOBE NEWSWIRE)",
+   "notes": "First results of ziftomenib with intensive chemotherapy in pediatric R/R acute leukemia.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Thread opened the GlobeNewswire release 3420384 on 2026-12-14 ~00:00Z: headline (two verbatim pieces), dateline and trial name read on the page."
+  },
+  {
+   "rid": "bh-3", "status": "reported", "existing_row_id": "readout_jnj_2026-12-13", "supersedes_id": null, "nct_id": null,
+   "ticker": "JNJ", "company": "Johnson & Johnson", "drug": "bleximenib",
+   "indication": "relapsed or refractory acute myeloid leukemia", "trial": "cAMeLot-1 Phase 2", "readout": "Interim results, ASH 2026 oral #0661",
+   "reported_date": "2026-12-13",
+   "reported_headline": "Johnson & Johnson reports strong remission rates in relapsed or refractory acute myeloid leukemia with bleximenib, an investigational menin inhibitor",
+   "timing_stated": "Dec. 13, 2026 /PRNewswire/", "precision": "day", "window_start": "2026-12-13", "window_end": "2026-12-13",
+   "source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor-302966165.html",
+   "source_type": "company press release (PR Newswire)", "source_date": "2026-12-13",
+   "quote": "announced results from the Phase 2 cAMeLot-1 study evaluating bleximenib",
+   "date_quote": "NEW BRUNSWICK, N.J., Dec. 13, 2026 /PRNewswire/",
+   "notes": "Release names Oral #0661, matching the row's abstract.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Thread opened the PR Newswire release 302966165 on 2026-12-14 ~00:00Z: dateline, cAMeLot-1 Phase 2 sentence and Oral #0661 read verbatim."
+  }
+ ]
+}

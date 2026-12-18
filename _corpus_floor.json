@@ -1,11 +1,11 @@
 {
  "note": "high-water page counts per type; a build below 95% of a floor fails. Lower a floor BY HAND with a reason when a shrink is deliberate.",
  "floors": {
-  "drug": 998,
-  "pdufa": 174,
-  "fda-decision": 400,
+  "drug": 1000,
+  "pdufa": 197,
+  "fda-decision": 402,
   "conference": 61,
-  "ticker": 469,
+  "ticker": 487,
   "condition": 9,
   "learn": 9
  }

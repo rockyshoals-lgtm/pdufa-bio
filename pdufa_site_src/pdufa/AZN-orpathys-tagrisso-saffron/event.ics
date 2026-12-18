@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-33338e9379013df5f6df@pdufa.bio
+DTSTAMP:20261213T212010Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~AZN PDUFA: Orpathys (savolitinib) + Tagrisso (osimertinib) - (SAFF
+ RON)
+DESCRIPTION:Orpathys (savolitinib) + Tagrisso (osimertinib) - (SAFFRON)\, A
+ straZeneca/Alexion (AZN).\nFDA PDUFA goal date: Q2 2027. The FDA goal date
+  is known only to the quarter\, so this entry spans the whole quarter rath
+ er than claiming a day.\nStatus: Upcoming.\nApplication: NDA. Filed for: E
+ GFR-mutated NSCLC with MET overexpression or amplification\, after progres
+ sion on Tagrisso.\nSource for the date: https://www.astrazeneca.com/media-
+ centre/press-releases/2026/orpathys-plus-tagrisso-granted-priority-review-
+ in-the-us-for-patients-with-met-driven-egfr-mutated-lung-cancer-after-prog
+ ression-on-tagrisso.html\npdufa.bio: https://www.pdufa.bio/pdufa/AZN-orpat
+ hys-tagrisso-saffron\nAll-day\, on the US Eastern date. Facts only\, not i
+ nvestment advice.
+LAST-MODIFIED:20261213T212010Z
+URL:https://www.pdufa.bio/pdufa/AZN-orpathys-tagrisso-saffron
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

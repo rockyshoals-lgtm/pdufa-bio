@@ -143,6 +143,9 @@ const CORE_EXTRA = ['nct_id','indication','market_cap_usd','cash_runway_months',
   /* 2026-10-09 (audit P0, MRK I-DXd): status "Withdrawn" -- the sponsor withdrew the application
      before the FDA acted. No decision, no outcome; dated and sourced like one. */
   'withdrawn_date','withdrawn_source','withdrawn_source_url','withdrawn_quote','resolution',
+  /* 2026-12-06: the publish gate's evidence for an open PDUFA row (tests/test_pdufa_publish_gate.py): the
+     application type and filed indication shown on the site, each with the source sentence it rests on. */
+  'app_type','app_type_quote','filed_indication','indication_quote','evidence_source_url','verified_at',
   /* 09-20b: the FDA's own action date where its released letter states it (CRLs). */
   'fda_action_date',
   /* 2026-10-03: the registry's own status on a readout row (ruling for leads #52) and the basis of a

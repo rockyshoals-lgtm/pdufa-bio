@@ -37,8 +37,12 @@ def decided():
                 out.add((str(r.get("t") or "").upper(), str(dt_)))
     # 2026-11-13: two applications can share a (ticker, date) key (RHHBY 2026-11-30: Gazyva pMN decided, giredestrant
     # pending). A key that a still-pending PDUFA row also holds is not proof the listed event decided.
+    # 2026-12-11: the same holds across types. LLY 2026-12-11 is both a decided PDUFA (Foundayo, type 2 diabetes) and
+    # three SABCS readouts still ahead on /condition/cancer; a key any row still holds open is not proof either.
     pend = {(str(r.get("t") or "").upper(), str(r.get("d"))) for r in rows
-            if r.get("type") == "PDUFA" and str(r.get("st", "")).lower() in ("upcoming", "awaiting")}
+            if (r.get("type") == "PDUFA" and str(r.get("st", "")).lower() in ("upcoming", "awaiting"))
+            or (r.get("type") != "PDUFA" and str(r.get("st", "")).lower() in
+                ("guided", "estimated", "scheduled", "upcoming", "in progress", "under review"))}
     return out - pend
 
 

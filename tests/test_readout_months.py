@@ -28,8 +28,20 @@ def expected(pages):
     import datetime as dt
     today = M.eastern_today()
     rows = M.load_rows(M.DATASET)
-    return {ym: (M.render(rows, ym, today, SITE), M.render(rows, ym, today - dt.timedelta(days=1), SITE)[0])
-            for ym in pages}
+    # 2026-12-06: the rebuild's later step unredirect_internal_links.py sends a link to a redirected URL
+    # (/ticker/SLS -> /sls) straight to the page that serves; compare against the block after that step.
+    import json as _j
+    import unredirect_internal_links as U
+    red = U.redirect_map(_j.load(io.open(os.path.join(SITE, "vercel.json"), encoding="utf-8")))
+
+    def fin(blk):
+        return U.fix_html(blk, red)[0]
+
+    out = {}
+    for ym in pages:
+        blk, n = M.render(rows, ym, today, SITE)
+        out[ym] = ((fin(blk), n), fin(M.render(rows, ym, today - dt.timedelta(days=1), SITE)[0]))
+    return out
 
 
 def check(docs, exp):

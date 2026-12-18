@@ -1,0 +1,62 @@
+{
+ "_comment": "Round af, Dec 8 2026 early morning (ET): AbbVie atogepant LUNA Phase 3 in menstrual migraine. Topline Sept 10 2026 was never on the site; full results released Dec 8. Primary source only (PR Newswire releases).",
+ "rows": [
+  {
+   "rid": "af-01",
+   "status": "new_reported",
+   "existing_row_id": null,
+   "supersedes_id": null,
+   "nct_id": null,
+   "ticker": "ABBV",
+   "company": "AbbVie Inc.",
+   "drug": "atogepant (QULIPTA / AQUIPTA)",
+   "indication": "Menstrual migraine (prevention)",
+   "trial": "LUNA Phase 3",
+   "readout": "Topline results",
+   "reported_date": "2026-09-10",
+   "reported_headline": "AbbVie Extends Migraine Leadership with Positive Phase 3 Atogepant Results in Menstrual Migraine",
+   "timing_stated": "NORTH CHICAGO, Ill., Sept. 10, 2026",
+   "precision": "day",
+   "window_start": "2026-09-10",
+   "window_end": "2026-09-10",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-extends-migraine-leadership-with-positive-phase-3-atogepant-results-in-menstrual-migraine-302874436.html",
+   "source_type": "press release",
+   "source_date": "2026-09-10",
+   "quote": "AbbVie Extends Migraine Leadership with Positive Phase 3 Atogepant Results in Menstrual Migraine",
+   "date_quote": "Sept. 10, 2026",
+   "notes": "PR Newswire meta-date 2026-09-10T08:55:00-04:00 (08:55 ET). Quote is the release headline (page title and og:title, read verbatim); the endpoint sentence runs past the fetch tool's quote cap. Release teaser (FMP copy): atogepant met the primary and all eight ranked secondary endpoints versus placebo in the Phase 3 LUNA study. Trial id NCT06806293 / M24-859 seen only in the fetch summary, so nct_id left empty. No ABBV site row was atogepant/LUNA; missed at the time. Full results followed Dec 8 2026 (af-02).",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Opened the Sept 10 2026 PR Newswire release (WebFetch): headline, dateline Sept. 10, 2026, and 08:55 ET timestamp read verbatim; drug atogepant, Phase 3 LUNA, menstrual migraine match. Existing ABBV rows are ubrogepant (UBRELVY) and bretisilocin, so this is new."
+  },
+  {
+   "rid": "af-02",
+   "status": "new_reported",
+   "existing_row_id": null,
+   "supersedes_id": null,
+   "nct_id": null,
+   "ticker": "ABBV",
+   "company": "AbbVie Inc.",
+   "drug": "atogepant (QULIPTA / AQUIPTA)",
+   "indication": "Menstrual migraine (prevention)",
+   "trial": "LUNA Phase 3",
+   "readout": "Full results (European Headache Congress late-breaker)",
+   "reported_date": "2026-12-08",
+   "reported_headline": "AbbVie Presents Full Phase 3 LUNA Results Showing 3 in 4 Women on AQUIPTA® (atogepant) Had at Least 50% Fewer Menstrual Migraine Days",
+   "timing_stated": "NORTH CHICAGO, Ill., Dec. 8, 2026",
+   "precision": "day",
+   "window_start": "2026-12-08",
+   "window_end": "2026-12-08",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-showing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migraine-days-302959564.html",
+   "source_type": "press release",
+   "source_date": "2026-12-08",
+   "quote": "AbbVie Presents Full Phase 3 LUNA Results Showing 3 in 4 Women on AQUIPTA® (atogepant) Had at Least 50% Fewer Menstrual Migraine Days",
+   "date_quote": "Dec. 8, 2026",
+   "notes": "PR Newswire meta-date 2026-12-08T07:30:00Z (02:30 ET). Quote is the release headline; page title and og:title confirmed an exact match. Release description: accepted as a late-breaking oral presentation at the European Headache Congress (EHC). Presentation day (Dec 12, Berlin) seen only in the fetch summary, so not used as a date. Distinct from af-01 (Sept 10 topline).",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Opened the Dec 8 2026 PR Newswire release (WebFetch): title/og:title exactly match the quote, dateline Dec. 8, 2026 and 07:30Z publish time read verbatim; late-breaking oral at EHC in the verbatim description. Full results of the same LUNA study as af-01, a separate reported event.",
+   "distinct_from": [
+    "readout_abbv_2026-09-10"
+   ]
+  }
+ ]
+}

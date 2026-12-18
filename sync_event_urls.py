@@ -60,7 +60,7 @@ def main():
             xt, xd = str(x.get("t") or "").upper(), str(x.get("d") or "")[:10]
             if xd != d or xt == tk or target[x["id"]] == target[r["id"]]:
                 continue
-            toks = lambda y: set(re.findall(r"[a-z]{5,}", str(y.get("name") or "").lower()))  # noqa: E731
+            toks = EP.partner_tokens
             if EP.drug_token(x) == EP.drug_token(r) or (toks(x) & toks(r)):
                 # Audit 2026-10-13 order 5: ONE page, named for BOTH tickers (partner_event_pages.py puts
                 # "IRD / VTRS" in the shared page's title and h1 and canonicalises the twin to it), so the

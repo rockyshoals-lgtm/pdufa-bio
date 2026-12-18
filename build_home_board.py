@@ -31,6 +31,7 @@ MON3 = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "N
 # RULE 1 (audit 2026-10-13): the build runs after midnight UTC; countdowns and 'today' are Eastern.
 import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__)))
 from site_dates import eastern_today as _eastern_today
+import app_type_labels as APL  # noqa: E402
 TODAY = _eastern_today()
 GRACE_DAYS = 10   # keep a just-passed, unresolved PDUFA visible this long ("awaiting decision")
 COH = {"Nano": "8.0%", "Micro": "4.6%", "Small": "3.6%", "Mid": "2.2%", "Large": "1.0%", "": "3.6%"}  # 1,827-event vintage
@@ -363,6 +364,21 @@ def event_link(tk, date, drug, ds):
                 and u.startswith("/pdufa/") and (not gtok or gtok & _drug_tokens(r.get("name")))
                 and os.path.exists(os.path.join(SITE, *u.strip("/").split("/"), "index.html"))):
             return u
+    # 2026-12-06 (BLOCKED run 47712552944): this board runs before build_pdufa_event_pages.py, so a newly added goal
+    # whose page this same run writes (Hansa HNSBF, Camurus CAMRF) had no page yet and its card fell back to /calendar;
+    # test_home_first_screen and test_one_event_one_page then blocked every run, and a blocked run never commits the
+    # page. Trust the row's URL only when that builder is bound to write exactly it: an open, day-dated, not-yet-past
+    # PDUFA whose hand-assigned _d.event_slug names the URL (build_pdufa_event_pages uses event_slug as the slug).
+    today = dt.date.today().isoformat()
+    for r in ds:
+        u = str(r.get("url") or "")
+        d = str(r.get("d") or "")[:10]
+        es = str((r.get("_d") or {}).get("event_slug") or "")
+        if (r.get("t") == tk and r.get("type") == "PDUFA" and d == date and d >= today
+                and str(r.get("st") or "").lower() not in ("decided", "withdrawn")
+                and re.match(r"^\d{4}-\d{2}-\d{2}$", str(r.get("d") or ""))
+                and es and u == f"/pdufa/{es}" and (not gtok or gtok & _drug_tokens(r.get("name")))):
+            return u
     return link_for(tk)
 
 
@@ -439,7 +455,7 @@ def render_upcoming(cats, key, decided_tickers=()):
                 f'<a class="row" href="{href}"><span class="cd"><b>{esc(big)}</b>'
                 f'<i>{esc(small)}</i></span>'
                 f'<span class="mid"><span class="tk">{esc(tk)} <em class="cap">{esc(cap)}</em></span>'
-                f'<span class="dg"><bdi class="dn">{drug}</bdi> · {esc(label)}</span></span>{sparkline(poly_closes(key, tk))}'
+                f'<span class="dg"><bdi class="dn">{drug}</bdi> · {esc(label)}</span>{_ap(c, tk, date, ds)}</span>{sparkline(poly_closes(key, tk))}'
                 f'{coh_chip(cap)}</a>')   # 2026-11-18: window rows get the same labeled chip (change 6 missed them)
             continue
         d = (TODAY - dt.date.fromisoformat(date)).days * -1
@@ -454,9 +470,15 @@ def render_upcoming(cats, key, decided_tickers=()):
             f'<a class="row" href="{href}"><span class="cd"><b>{cd_n}</b>'
             f'<i>{cd_u}</i></span>'
             f'<span class="mid"><span class="tk">{esc(tk)} <em class="cap">{esc(cap)}</em></span>'
-            f'<span class="dg"><bdi class="dn">{drug}</bdi> · PDUFA {date}</span></span>{spk}'
+            f'<span class="dg"><bdi class="dn">{drug}</bdi> · PDUFA {date}</span>{_ap(c, tk, date, ds)}</span>{spk}'
             f'{coh_chip(cap)}</a>')
     return "".join(rows)
+
+
+def _ap(c, tk, date, ds):
+    """2026-12-06: the application-type pill and "filed for" line, from the gate-checked fields only (app_type_labels)."""
+    r = APL.open_row(ds, tk=tk, date=date, drug=c.get("drug") or c.get("drug_name") or "")
+    return APL.line((r or {}).get("_d")) if r else ""
 
 
 def _page_kv(tk, page_date):
@@ -586,7 +608,7 @@ def _ua_eastern_date(ua):
 
 def freshness_label():
     """Server-side twin of the homepage freshness JS: MODE of updated_at over FORWARD PDUFA rows.
-    Bakes 'Data through {date}' into the HTML so a non-JS crawler sees the real currency, not the
+    Bakes 'Market data through {date}' into the HTML so a non-JS crawler sees the real currency, not the
     'free, no login' fallback. Returns (label, age_days) or (None, None)."""
     try:
         src = open(DATASET, encoding="utf-8", errors="replace").read().replace("\x00", "")
@@ -610,7 +632,11 @@ def freshness_label():
     # eyebrow names the rows' own date once they are older than yesterday's refresh (the daily rebuild runs overnight
     # Eastern), which is when a reader needs it. Red team: a week of silent staleness was too long.
     if age > 1:
-        return f"Data through {MON3[m - 1]} {dd} · free, no login", age
+        # 2026-12-15 (David's daily audit): the eyebrow read "Data through Dec 10" under a stamp that said "Updated
+        # December 14". The date here is when polygon_enrich.py last refreshed market data on the forward rows (it is
+        # the only bulk writer of their updated_at), not when the catalyst facts were last checked, so it is named for
+        # what it measures. The stamp under the h1 stays the page's content date.
+        return f"Market data through {MON3[m - 1]} {dd} · free, no login", age
     return "Free, no login", age
 
 
@@ -659,6 +685,17 @@ def stamp_study_size(html):
     return new
 
 
+def place_legend(html):
+    """One legend line under the Next FDA decisions list, and the pill CSS in <head>, between markers (idempotent)."""
+    html = re.sub(r"<!--APL(?:G|CSS):B-->.*?<!--APL(?:G|CSS):E-->", "", html, flags=re.S)
+    html = html.replace("</head>", "<!--APLCSS:B-->" + APL.CSS + "<!--APLCSS:E--></head>", 1)
+    i = html.find('<div class="list">')
+    if i < 0:
+        return html
+    j = html.find("</div>", i) + len("</div>")
+    return html[:j] + "<!--APLG:B-->" + APL.legend(cohort=bool(COHN)) + "<!--APLG:E-->" + html[j:]
+
+
 def replace_block(html, open_tag, inner):
     i = html.find(open_tag)
     if i < 0:
@@ -705,6 +742,7 @@ def main():
     html = open(HOME, encoding="utf-8").read()
     html = replace_block(html, '<div class="list">', render_upcoming(cats, key, {r[0] for r in decs}))
     html = replace_block(html, '<div class="decs">', render_decided(decs, key))
+    html = place_legend(html)      # 2026-12-06: one shared line for the pills and the cohort chip
     html = stamp_study_size(html)  # keep the headline study count from drifting
     html = stamp_freshness(html)   # server-render the "Data through {date}" badge for non-JS crawlers
     html = trim_hero(html)         # one sentence and one stamp above the first date (design change 8)

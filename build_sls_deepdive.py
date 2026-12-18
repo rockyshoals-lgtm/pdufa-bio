@@ -5,7 +5,7 @@ Facts only. Every number is either (a) taken from a primary source (SEC 8-K exhi
 release) and cited, or (b) computed here from Polygon daily closes with the method stated inline.
 No opinions, no price targets, no recommendation.
 """
-import json, os, time
+import json, os, re, time
 import datetime as dt
 import urllib.request, urllib.error
 import statistics as st
@@ -29,6 +29,61 @@ def _verified_through():
 SITE = os.path.join(HERE, "pdufa_site_src")
 OUTDIR = os.path.join(SITE, "research", "sls-deep-dive")
 TODAY = _verified_through()
+STALE_PRICE_DAYS = 6   # same limit as tests/test_sls_activity.py MAX_PRICE_AGE
+
+
+def _eastern_today():
+    try:
+        from zoneinfo import ZoneInfo
+        return dt.datetime.now(ZoneInfo("America/New_York")).date()   # Rule 1: market dates are Eastern
+    except Exception:
+        return dt.date.today()
+
+
+PRICE_TODAY = _eastern_today()   # price age is measured against the calendar, not the EDGAR verified-through date
+
+
+def _log_price_stale():
+    """True when the activity log's close is older than the limit: the sign that closes are not coming in."""
+    try:
+        px = json.load(open(os.path.join(HERE, "_sls_activity.json"), encoding="utf-8")).get("price") or {}
+        return (PRICE_TODAY - dt.date.fromisoformat(px.get("as_of", ""))).days > STALE_PRICE_DAYS
+    except Exception:
+        return True
+
+
+_STAT = re.compile(r'(<div class="stat"><div class="note">)Last close(</div><div class="big">\$[0-9.,]+</div>'
+                   r'<div class="note">)([^<]*)(</div>)')
+
+
+def mark_existing_page_stale():
+    """Kept page, no closes this run: label its close as paused. A close the page dates is judged by its own
+    date; an undated one (built before 2026-12-10) by the activity log's price age. Numbers are not changed,
+    and no date is added that the page did not already carry."""
+    f = os.path.join(OUTDIR, "index.html")
+    try:
+        html = open(f, encoding="utf-8").read()
+    except Exception:
+        return
+    m = _STAT.search(html)
+    if not m or "px-stale" in html:
+        return
+    d = re.search(r"\d{4}-\d{2}-\d{2}", m.group(3))
+    if d:
+        try:
+            stale = (PRICE_TODAY - dt.date.fromisoformat(d.group(0))).days > STALE_PRICE_DAYS
+        except ValueError:
+            stale = True
+    else:
+        stale = _log_price_stale()
+    if not stale:
+        return
+    label = f"Last close we have ({d.group(0)})" if d else "Last close we have"
+    note = m.group(3) + " &middot; <span class=\"px-stale\">price updates paused" + (
+        f"; this close is from {d.group(0)}" if d else "; see the SELLAS tracker for its date") + "</span>"
+    html = html[:m.start()] + m.group(1) + label + m.group(2) + note + m.group(4) + html[m.end():]
+    open(f, "w", encoding="utf-8").write(html)
+    print(f"  SLS deep dive: close marked as paused on the kept page")
 BASE78 = dt.date(2026, 5, 11)          # as-of date of the 78-event disclosure
 DAYS_SINCE = (TODAY - BASE78).days
 VERIFIED_TXT = TODAY.strftime("%b ") + str(TODAY.day) + TODAY.strftime(", %Y")
@@ -99,8 +154,17 @@ def main():
         # 2026-10-22: Polygon returned nothing (429 right after build_sls_hub.py's own calls) and min([]) crashed the
         # run. No price data is no reason to rewrite the page: keep the one already built.
         print("::warning::SLS deep dive: no Polygon closes this run (rate limit or outage); page left unchanged")
+        mark_existing_page_stale()
         return
     last = closes[-1] if closes else 0
+    lastd = rows[-1][0]
+    try:
+        stale = (PRICE_TODAY - dt.date.fromisoformat(lastd[:10])).days > STALE_PRICE_DAYS
+    except ValueError:
+        stale = True
+    px_label = f"Last close we have ({lastd})" if stale else "Last close"
+    px_note = (f" &middot; <span class=\"px-stale\">price updates paused; this close is from {lastd}</span>"
+               if stale else "")
     lo52 = min(closes[-252:]) if len(closes) > 252 else min(closes)
     hi52 = max(closes[-252:]) if len(closes) > 252 else max(closes)
 
@@ -171,7 +235,7 @@ opinions, estimates of success, or price targets on this page.</p>
   <div class="stat"><div class="note">REGAL events (deaths)</div><div class="big">78 / 80</div><div class="note">as of May 11, 2026</div></div>
   <div class="stat"><div class="note">Cash &amp; equivalents</div><div class="big">$107.1M</div><div class="note">at Mar 31, 2026 (+$7.5M warrants)</div></div>
   <div class="stat"><div class="note">Mean absolute day-of move</div><div class="big">{mean_abs:.1f}%</div><div class="note">{len(EV)} dated events since Nov 2024</div></div>
-  <div class="stat"><div class="note">Last close</div><div class="big">${last:.2f}</div><div class="note">52w ${lo52:.2f} to ${hi52:.2f}</div></div>
+  <div class="stat"><div class="note">{px_label}</div><div class="big">${last:.2f}</div><div class="note">52w ${lo52:.2f} to ${hi52:.2f} &middot; {lastd}{px_note}</div></div>
 </div>
 
 <div class="card">{chart}
@@ -355,4 +419,8 @@ and company filings before acting. Page compiled {TODAY.isoformat()}. &copy; 202
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--mark-stale" in sys.argv:
+        mark_existing_page_stale()   # CI, no condition, no network: see build_sls_hub.py
+    else:
+        main()

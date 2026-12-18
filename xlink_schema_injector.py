@@ -73,9 +73,10 @@ def extract(h):
     # H1: "<TICKER> PDUFA Date: <DRUG>"
     mh=re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
     h1=html.unescape(re.sub(r'<[^>]+>','',mh.group(1))).strip() if mh else ''
-    tk=h1.split(' PDUFA')[0].strip()
+    tk=re.split(r' PDUFA| FDA decision', h1)[0].strip()
     drug=''
-    if 'PDUFA Date:' in h1: drug=h1.split('PDUFA Date:',1)[1].strip()
+    for _lab in ('PDUFA Date:', 'FDA decision:'):
+        if _lab in h1: drug=h1.split(_lab,1)[1].strip(); break
     # indication: .sub line after h1 + the story-card 'to treat' clause
     m2=re.search(r'</h1><div class="sub">(.*?)</div>', h, re.S)
     sub=html.unescape(re.sub(r'<[^>]+>','',m2.group(1))) if m2 else ''

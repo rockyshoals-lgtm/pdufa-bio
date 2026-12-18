@@ -40,7 +40,10 @@ def test_sponsor_caveat_rendered():
         tk = str(r.get("t") or "").upper()
         nm = slugify(re.split(r"\s*[-(]", str(r.get("name") or ""))[0])
         pages = [os.path.join(SITE, "pdufa", tk, "index.html")]
-        if nm:
+        own = str(r.get("url") or "")
+        if own.startswith("/pdufa/"):           # the row's own event page (2026-12-08, COGT)
+            pages.append(os.path.join(SITE, own.strip("/"), "index.html"))
+        elif nm:
             pages.append(os.path.join(SITE, "pdufa", f"{tk}-{nm}", "index.html"))
         head = re.sub(r"\s+", " ", caveat)[:40]
         for p in pages:
@@ -57,6 +60,45 @@ def test_sponsor_caveat_rendered():
     assert not bad, "sponsor caveat missing from event page(s):\n  " + "\n  ".join(bad)
 
 
+def test_sponsor_caveat_calendar_tag():
+    """2026-12-08 (COGT): a row with `_d.sponsor_caveat_cal` shows that tag on its /calendar row (and on its month page
+    when that page lists the row), and no row without the field carries one."""
+    src = io.open(DATASET, encoding="utf-8", errors="replace").read().replace("\x00", "")
+    rows = json.loads(src[src.index("["):src.rindex("]") + 1])
+    want = {str(r.get("url")): str(r["_d"]["sponsor_caveat_cal"]) for r in rows
+            if r.get("type") == "PDUFA" and (r.get("_d") or {}).get("sponsor_caveat_cal")
+            and str(r.get("url") or "").startswith("/pdufa/")}
+    pages = [os.path.join(SITE, "calendar", "index.html")] + sorted(
+        glob.glob(os.path.join(SITE, "calendar", "20[0-9][0-9]", "**", "index.html"), recursive=True))
+    bad, seen = [], set()
+    for p in pages:
+        doc = io.open(p, encoding="utf-8", errors="replace").read()
+        for m in re.finditer(r'<a class="row" href="([^"]+)"[^>]*>(.*?)</a>', doc, re.S):
+            url, body = m.group(1), m.group(2)
+            k = body.count('<span class="scav">')
+            has = k > 0
+            if url in want:
+                seen.add((url, p.endswith(os.path.join("calendar", "index.html"))))
+                if not has or want[url].replace("(", "").split(" ")[0] not in body:
+                    bad.append(f"{os.path.relpath(p, SITE)}: {url} has no sponsor-caveat tag")
+                elif k > 1:   # 2026-12-08: the first CI run doubled the tag (remover missed a tag with no leading space)
+                    bad.append(f"{os.path.relpath(p, SITE)}: {url} carries the sponsor-caveat tag {k} times")
+            elif has:
+                bad.append(f"{os.path.relpath(p, SITE)}: {url} carries a sponsor-caveat tag with no dataset field")
+    # the tag is page text, never part of an Event name in the calendar ItemList or month FAQ
+    for p in pages:
+        doc = io.open(p, encoding="utf-8", errors="replace").read()
+        for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', doc, re.S):
+            for txt in want.values():
+                if txt[:30] in m.group(1):
+                    bad.append(f"{os.path.relpath(p, SITE)}: sponsor-caveat tag text inside JSON-LD")
+    for url in want:
+        if (url, True) not in seen:
+            bad.append(f"calendar/index.html: no row for {url} (tagged row expected on /calendar)")
+    assert not bad, "sponsor-caveat calendar tags wrong:\n  " + "\n  ".join(bad)
+
+
 if __name__ == "__main__":
     test_sponsor_caveat_rendered()
+    test_sponsor_caveat_calendar_tag()
     print("OK")

@@ -62,6 +62,15 @@
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761488Orig1s000ltr.pdf",
    "fda_action_date": "2026-11-13",
    "brand": "Klygefa"
+  },
+  {
+   "slug": "ABBV-rinvoq",
+   "decision": "ABBV-2026-11-23",
+   "fda_action_date": "2026-11-23",
+   "brand": "RINVOQ",
+   "reviewer": "builder 2026-12-06",
+   "why": "This page is RINVOQ in nonsegmental vitiligo, which has no dataset row (AbbVie never stated a goal date). The FDA approved it on November 23, 2026 (NDA 211675/S-032 letter) and AbbVie announced it the same day.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf"
   }
  ]
 }

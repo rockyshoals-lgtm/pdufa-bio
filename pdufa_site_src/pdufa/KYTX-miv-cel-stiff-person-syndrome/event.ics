@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-e728107736f6e718edd4@pdufa.bio
+DTSTAMP:20261217T110411Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:KYTX PDUFA: miv-cel (mivocabtagene autoleucel) - stiff person syndr
+ ome (BLA)
+DESCRIPTION:miv-cel (mivocabtagene autoleucel) - stiff person syndrome (BLA
+ )\, Kyverna Therapeutics\, Inc. (KYTX).\nFDA PDUFA goal date: June 15\, 20
+ 27.\nStatus: Upcoming.\nApplication: BLA. Filed for: Stiff person syndrome
+ .\nSource for the date: https://www.globenewswire.com/news-release/2026/12
+ /15/3421575/0/en/kyverna-therapeutics-announces-fda-acceptance-and-priorit
+ y-review-of-bla-for-miv-cel-in-stiff-person-syndrome.html\npdufa.bio: http
+ s://www.pdufa.bio/pdufa/KYTX-miv-cel-stiff-person-syndrome\nAll-day\, on t
+ he US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261217T110411Z
+URL:https://www.pdufa.bio/pdufa/KYTX-miv-cel-stiff-person-syndrome
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

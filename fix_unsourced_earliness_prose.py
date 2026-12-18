@@ -141,10 +141,13 @@ def main():
             " We do not state a goal date for this application: the date we had carried was "
             "never sourced to a filing or company release.")
         mon = MONTHS[int(goal[5:7]) - 1] if len(goal) >= 7 else ""
-        if mon:
+        if mon and re.match(r"^\d{4}", goal):
+            # 2026-12-13: the month link is the withdrawn goal's own month AND year. Matching any year removed
+            # "All June 2027 PDUFA dates" from /pdufa/AZN-orpathys-tagrisso-saffron (a sourced Q2 2027 goal)
+            # because another AZN row's unsourced goal fell in a June.
             # the link wraps its text in <b>: <a class="cta" href="..."><b>All November 2026
             # PDUFA dates &rarr;</b></a>
-            doc = re.sub(r'<a[^>]*href="/calendar/\d{4}/' + mon.lower()
+            doc = re.sub(r'<a[^>]*href="/calendar/' + goal[:4] + '/' + mon.lower()
                          + r'"[^>]*>.*?</a>', "", doc, flags=re.S)
         if doc != orig:
             n += 1

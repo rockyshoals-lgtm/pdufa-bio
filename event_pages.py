@@ -45,6 +45,27 @@ def drug_token(row):
     return re.sub(r"[^a-z0-9]", "", drug_of(row).lower())[:10]
 
 
+# Words two unrelated applications share (2026-12-11: BMRN VOXZOGO "full approval" and SRPT AMONDYS 45
+# "traditional approval", both Feb 28, 2027, were merged into one "BMRN / SRPT" page on the word "approval").
+PARTNER_GENERIC = {
+    "approval", "approvals", "accelerated", "traditional", "conversion", "full", "supplemental", "label",
+    "expansion", "indication", "children", "adults", "adult", "patients", "pediatric", "infants", "years",
+    "older", "younger", "aged", "treatment", "therapy", "disease", "disorder", "syndrome", "cancer", "tumor",
+    "tumors", "advanced", "metastatic", "relapsed", "refractory", "chronic", "severe", "moderate", "acute",
+    "first", "second", "third", "line", "combination", "monotherapy", "plus", "maintenance", "adjuvant",
+    "neoadjuvant", "injection", "tablets", "capsules", "subcutaneous", "intravenous", "formulation",
+    "dosing", "dose", "weekly", "monthly", "review", "priority", "standard", "resubmission", "application",
+    "applications", "sbla", "snda", "sblas", "sndas", "phase", "study", "trial", "based", "results", "data",
+    "label", "update", "prevention", "previously", "untreated", "treated", "positive", "negative", "type",
+}
+
+
+def partner_tokens(row):
+    """Name words that can tie two tickers' same-day rows to ONE application (partner_event_pages.py,
+    sync_event_urls.py). Generic regulatory and population words never do."""
+    return {w for w in re.findall(r"[a-z]{5,}", str(row.get("name") or "").lower()) if w not in PARTNER_GENERIC}
+
+
 def date_forms(row):
     """Strings a page title may use for this row's date, at the row's precision."""
     d, dp = str(row.get("d") or "")[:10], str(row.get("dp") or "day")

@@ -88,7 +88,10 @@ RSS_PATHS = ("/rss/news-releases.xml", "/news-releases/rss", "/rss/news-releases
              "/news-releases/feed", "/feed/PressRelease.svc/GetPressReleaseList?format=rss")
 STOP = {"TABLETS", "TABLET", "INJECTION", "CAPSULES", "ORAL", "SNDA", "SBLA", "NDA", "BLA", "WITH", "AND",
         "FOR", "THE", "PLUS", "LOWER", "DOSES", "DOSE", "PHASE", "TRIAL", "STUDY", "THERAPY", "LABEL",
-        "UPDATE", "RESUBMISSION", "PEDIATRIC", "PAEDIATRIC", "ADULTS", "CHILDREN", "COMBINATION"}
+        "UPDATE", "RESUBMISSION", "PEDIATRIC", "PAEDIATRIC", "ADULTS", "CHILDREN", "COMBINATION",
+        # 2026-12-11: the FDA's Dec 10 teclistamab notice ("monotherapy") held the Keytruda dMMR row.
+        "MONOTHERAPY", "MONOTHERAPIES", "COMBINATIONS", "REGIMEN", "ADJUVANT", "NEOADJUVANT",
+        "MAINTENANCE", "FIRST-LINE", "SECOND-LINE", "TREATMENT", "PATIENTS"}
 
 # Rule 1.3(d): a lone organ/tissue word is never a match term.
 ORGAN_WORDS = {"thyroid", "liver", "hepatic", "kidney", "renal", "heart", "cardiac", "lung", "lungs",

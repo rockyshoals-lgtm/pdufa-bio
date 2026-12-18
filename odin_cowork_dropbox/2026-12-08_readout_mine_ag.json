@@ -1,0 +1,69 @@
+{
+ "_comment": "Round ag, Dec 8 2026 (ET): ALX Oncology ALX2004 Ph1 dose-escalation data, Immunic ENSURE-1/ENSURE-2 Ph3 topline, Marker neldaleucel APOLLO Ph1, Arcutis ZORYVE foam 0.3% vitiligo PoC. All four mark existing Guided rows Reported. Quotes are release headlines, each confirmed verbatim (exact og:title match for the over-cap ones). Red-teamed; primary sources only.",
+ "rows": [
+  {
+   "rid": "ag-01", "status": "reported", "existing_row_id": "readout_alxo_2026-12-31", "supersedes_id": null, "nct_id": null,
+   "ticker": "ALXO", "company": "ALX Oncology", "drug": "ALX2004 (EGFR-targeted antibody-drug conjugate)",
+   "indication": "EGFR-expressing solid tumors", "trial": "Phase 1 dose-escalation", "readout": "Initial Phase 1 dose-escalation data",
+   "reported_date": "2026-12-08",
+   "reported_headline": "ALX Oncology Announces Promising Data from Phase 1 Dose Escalation Study of ALX2004 in EGFR-Expressing Solid Tumors",
+   "timing_stated": "SOUTH SAN FRANCISCO, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE)", "precision": "day",
+   "window_start": "2026-12-08", "window_end": "2026-12-08",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417076/0/en/alx-oncology-announces-promising-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors.html",
+   "source_type": "press release", "source_date": "2026-12-08",
+   "quote": "ALX Oncology Announces Promising Data from Phase 1 Dose Escalation Study of ALX2004 in EGFR-Expressing Solid Tumors",
+   "date_quote": "Dec. 08, 2026",
+   "notes": "FMP publishedDate 2026-12-08 07:00 ET. Release fully read. Webinar was set for 8:00 a.m. ET the same day (row's guidance). Result bullet (clause): 42% (8/19) confirmed ORR among response-evaluable patients at 4-6 mg/kg.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Release opened and fully read: headline, dateline Dec. 08, 2026, ALX2004, Phase 1 dose-escalation, EGFR-expressing solid tumors all match row readout_alxo_2026-12-31 (guided Dec 8 webinar)."
+  },
+  {
+   "rid": "ag-02", "status": "reported", "existing_row_id": "readout_imux_2026-12-31", "supersedes_id": null, "nct_id": null,
+   "ticker": "IMUX", "company": "Immunic", "drug": "vidofludimus calcium (IMU-838)",
+   "indication": "Relapsing multiple sclerosis", "trial": "ENSURE-1 and ENSURE-2 Phase 3", "readout": "Phase 3 topline results",
+   "reported_date": "2026-12-08",
+   "reported_headline": "Immunic Announces Topline Results for Phase 3 ENSURE-1 and ENSURE-2 Trials of Vidofludimus Calcium in Relapsing Multiple Sclerosis",
+   "timing_stated": "NEW YORK, Dec. 8, 2026", "precision": "day",
+   "window_start": "2026-12-08", "window_end": "2026-12-08",
+   "source_url": "https://www.prnewswire.com/news-releases/immunic-announces-topline-results-for-phase-3-ensure-1-and-ensure-2-trials-of-vidofludimus-calcium-in-relapsing-multiple-sclerosis-302960434.html",
+   "source_type": "press release", "source_date": "2026-12-08",
+   "quote": "Immunic Announces Topline Results for Phase 3 ENSURE-1 and ENSURE-2 Trials of Vidofludimus Calcium in Relapsing Multiple Sclerosis",
+   "date_quote": "Dec. 8, 2026",
+   "notes": "FMP publishedDate 2026-12-08 07:00 ET. Headline confirmed as exact og:title match. Release subhead (FMP text) says primary endpoint not met in either trial; not read verbatim on the page (fetch cut before results), so no outcome wording is put on the site beyond the headline.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Headline exact-match to og:title; dateline Dec. 8, 2026; ENSURE-1/ENSURE-2, vidofludimus calcium, relapsing MS match row readout_imux_2026-12-31 (guided Dec 2026 topline)."
+  },
+  {
+   "rid": "ag-03", "status": "reported", "existing_row_id": "readout_mrkr_2026-12-31", "supersedes_id": null, "nct_id": null,
+   "ticker": "MRKR", "company": "Marker Therapeutics", "drug": "MT-601 (neldaleucel)",
+   "indication": "Relapsed/refractory lymphoma", "trial": "APOLLO Phase 1", "readout": "Additional patient data and updated response",
+   "reported_date": "2026-12-08",
+   "reported_headline": "Marker Therapeutics Reports Positive Clinical Activity and Durability of Response in Phase 1 APOLLO Study of Neldaleucel (MT-601) in Lymphoma",
+   "timing_stated": "HOUSTON, Dec. 08, 2026 (GLOBE NEWSWIRE)", "precision": "day",
+   "window_start": "2026-12-08", "window_end": "2026-12-08",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417044/0/en/marker-therapeutics-reports-positive-clinical-activity-and-durability-of-response-in-phase-1-apollo-study-of-neldaleucel-mt-601-in-lymphoma.html",
+   "source_type": "press release", "source_date": "2026-12-08",
+   "quote": "Marker Therapeutics Reports Positive Clinical Activity and Durability of Response in Phase 1 APOLLO Study of Neldaleucel (MT-601) in Lymphoma",
+   "date_quote": "Dec. 08, 2026",
+   "notes": "FMP publishedDate 2026-12-08 07:00 ET. Release fully read; headline exact og:title match. Result bullet (clause): 67% ORR and 43% complete remission rate.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Release fully read: dateline Dec. 08, 2026, APOLLO Phase 1, neldaleucel (MT-601), lymphoma match row readout_mrkr_2026-12-31 (additional patient data guided 2026)."
+  },
+  {
+   "rid": "ag-04", "status": "reported", "existing_row_id": "readout_arqt_2026-12-31", "supersedes_id": null, "nct_id": null,
+   "ticker": "ARQT", "company": "Arcutis Biotherapeutics", "drug": "ZORYVE (roflumilast) foam 0.3%",
+   "indication": "Vitiligo", "trial": "Phase 2 proof-of-concept study", "readout": "Phase 2 topline results",
+   "reported_date": "2026-12-08",
+   "reported_headline": "Arcutis Announces Positive Results from Proof-of-Concept Study of ZORYVE® (roflumilast) Foam 0.3% in Vitiligo and Decision to Advance into Registrational Program",
+   "timing_stated": "WESTLAKE VILLAGE, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE)", "precision": "day",
+   "window_start": "2026-12-08", "window_end": "2026-12-08",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417048/0/en/arcutis-announces-positive-results-from-proof-of-concept-study-of-zoryve-roflumilast-foam-0-3-in-vitiligo-and-decision-to-advance-into-registrational-program.html",
+   "source_type": "press release", "source_date": "2026-12-08",
+   "quote": "Arcutis Announces Positive Results from Proof-of-Concept Study of ZORYVE® (roflumilast) Foam 0.3% in Vitiligo and Decision to Advance into Registrational Program",
+   "date_quote": "Dec. 08, 2026",
+   "notes": "FMP publishedDate 2026-12-08 07:00 ET. Release fully read; headline exact og:title match. Vitiligo row only; the hidradenitis suppurativa row (readout_arqt_2027-03-31) is untouched. Result clause: 42.9% achieved F-VASI50 at Week 24.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Release fully read: dateline Dec. 08, 2026, Phase 2 open-label proof-of-concept, ZORYVE foam 0.3%, vitiligo match row readout_arqt_2026-12-31 (guided Q4 2026 topline)."
+  }
+ ]
+}

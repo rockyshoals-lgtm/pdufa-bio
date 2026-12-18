@@ -131,8 +131,18 @@ def svg(prices, dates, piv, ddate, outcome, fda_date=None):
 
 def build(e, px, write=True):
     tk, d = e['ticker'], e['date']
-    prices, dates, piv = window(px, tk, d)
-    chart, note, runup = svg(prices, dates, piv, d, e['outcome'], e.get('fda_action_date'))
+    # 2026-12-11: no_prices -- the decision is published on the day it happens even when the price feed is down
+    # (FMP over its data allowance since Dec 9). Opt-in only, never a silent fallback: the page says plainly that
+    # the run-up is not loaded yet and carries no figure; a later run with closes rebuilds it the normal way.
+    nop = bool(e.get('no_prices'))
+    if nop:
+        prices, dates, piv = [], [], 0
+        chart = ('<p class="sub" style="font-size:13px">Daily closes through the decision day are not loaded yet, '
+                 'so no run-up chart or figure is shown. This page is rebuilt with them once they are.</p>')
+        note, runup = 'Run-up not loaded yet.', None
+    else:
+        prices, dates, piv = window(px, tk, d)
+        chart, note, runup = svg(prices, dates, piv, d, e['outcome'], e.get('fda_action_date'))
     appr = e['outcome'] == 'Approved'
     nal = e['outcome'] == 'Not approvable letter'   # 2026-11-11: device PMA letter (NVCR); never labelled a CRL
     ban = ('<div class="ban ap">✓ APPROVED</div>' if appr
@@ -165,8 +175,9 @@ def build(e, px, write=True):
                   head, count=1, flags=re.S)
     head = re.sub(r'<meta name="description" content="[^"]*"',
                   f'<meta name="description" content="{tk} ({e["company"]}) FDA decision on {pretty(d)} '
-                  f'for {e["drug"]}: {otxt}. See the 120-trading-day run-up into the decision, '
-                  f'high/low with dates, and the primary source."', head)
+                  f'for {e["drug"]}: {otxt}. ' + ('See the primary source."' if nop else
+                  'See the 120-trading-day run-up into the decision, high/low with dates, and the primary source."'),
+                  head)
     head = head.replace('https://www.pdufa.bio/fda-decision/VERA-2026-07-07',
                         f'https://www.pdufa.bio/fda-decision/{tk}-{d}')
     head = re.sub(r'(<meta property="og:title" content=")[^"]*(")',
@@ -183,7 +194,10 @@ def build(e, px, write=True):
     body.append(ban)
     body.append(f'<p class="sub">{e["headline"]}</p>')
     _post = max(0, len(prices) - 1 - piv)
-    body.append(f'<h2>Run-up into the decision (T-120 → T+{min(_post, POST)})</h2>{chart}<div class="note">{note}</div>')
+    if nop:
+        body.append(f'<h2>Run-up into the decision</h2>{chart}')
+    else:
+        body.append(f'<h2>Run-up into the decision (T-120 → T+{min(_post, POST)})</h2>{chart}<div class="note">{note}</div>')
     body.append('<h2>Key facts</h2><div class="card">')
     fad = e.get('fda_action_date')
     if fad and fad != d:
@@ -199,15 +213,17 @@ def build(e, px, write=True):
     body.append(f'<div class="kv"><span>Indication</span><b>{e["indication"]}</b></div>')
     body.append(f'<div class="kv"><span>Company</span><b>{e["company"]}</b></div>')
     body.append(f'<div class="kv"><span>Market-cap tier</span><b>{e["cap"]}</b></div>')
-    body.append(f'<div class="kv"><span>120-day run-up (T-120→T-1)</span><b>{runup:+.1f}%</b></div>')
+    if not nop:
+        body.append(f'<div class="kv"><span>120-day run-up (T-120→T-1)</span><b>{runup:+.1f}%</b></div>')
     body.append(f'<div class="kv"><span>Cohort decision-day move (history)</span><b>{COHORT[e["cap"]]}</b></div>')
     body.append('</div>')
     if e.get('pdufa_note'):
         body.append(f'<p class="sub" style="font-size:13px">{e["pdufa_note"]}</p>')
-    body.append('<p class="sub" style="font-size:13px">Run-up figures are the stock\'s own daily closing '
-                'path over the 120 trading days before the decision, from our price history. Cohort move is '
-                'the historical median absolute decision-day move for this market-cap tier — history, not a '
-                'prediction.</p>')
+    if not nop:
+        body.append('<p class="sub" style="font-size:13px">Run-up figures are the stock\'s own daily closing '
+                    'path over the 120 trading days before the decision, from our price history. Cohort move is '
+                    'the historical median absolute decision-day move for this market-cap tier — history, not a '
+                    'prediction.</p>')
     if e.get('source'):
         body.append(f'<p class="sub" style="font-size:13px">Primary source: '
                     f'<a href="{e["source"]}" style="color:#e3ba5e">{e["source_label"]}</a></p>')
@@ -218,8 +234,8 @@ def build(e, px, write=True):
     if write:
         os.makedirs(out, exist_ok=True)
         open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(html)
-        print(f'  built /fda-decision/{tk}-{d}  runup={runup:+.1f}%  '
-              f'hi/lo from {len(prices)} closes, pivot={piv}')
+        print(f'  built /fda-decision/{tk}-{d}  ' + ('NO PRICES (run-up not loaded)' if nop else
+              f'runup={runup:+.1f}%  hi/lo from {len(prices)} closes, pivot={piv}'))
     return html, runup, note
 
 

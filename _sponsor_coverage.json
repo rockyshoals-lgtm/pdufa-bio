@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-17",
  "horizon_days": 60,
  "sponsors": {
   "AGIO": {
@@ -8,11 +8,33 @@
     "2027-02-01"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
    "cik": 1439222
+  },
+  "BBIO": {
+   "company": "BridgeBio Pharma, Inc.",
+   "goals": [
+    "2027-02-04"
+   ],
+   "channels": [
+    "sponsor_feed",
+    "edgar_8k",
+    "fda_feeds"
+   ],
+   "cik": 1743881
+  },
+  "CAMRF": {
+   "company": "Camurus AB",
+   "goals": [
+    "2026-12-18"
+   ],
+   "channels": [
+    "fda_feeds"
+   ],
+   "cik": null,
+   "reason_no_own_channel": "no SEC CIK found for this ticker in sec_company_tickers.json"
   },
   "COGT": {
    "company": "Cogent Biosciences",
@@ -24,18 +46,6 @@
     "fda_feeds"
    ],
    "cik": 1622229
-  },
-  "CORT": {
-   "company": "Corcept Therapeutics Inc",
-   "goals": [
-    "2026-12-17"
-   ],
-   "channels": [
-    "sponsor_feed",
-    "edgar_8k",
-    "fda_feeds"
-   ],
-   "cik": 1088856
   },
   "DYN": {
    "company": "Dyne Therapeutics, Inc.",
@@ -60,6 +70,17 @@
     "fda_feeds"
    ],
    "cik": 882095
+  },
+  "HNSBF": {
+   "company": "Hansa Biopharma AB",
+   "goals": [
+    "2026-12-19"
+   ],
+   "channels": [
+    "fda_feeds"
+   ],
+   "cik": null,
+   "reason_no_own_channel": "no SEC CIK found for this ticker in sec_company_tickers.json"
   },
   "INSM": {
    "company": "INSMED Inc",
@@ -97,7 +118,6 @@
   "PRAX": {
    "company": "Praxis Precision Medicines Inc.",
    "goals": [
-    "2026-12-27",
     "2027-01-29"
    ],
    "channels": [
@@ -109,8 +129,8 @@
   "RHHBY": {
    "company": "Roche Holding AG",
    "goals": [
-    "2026-12-31",
-    "2027-01-10"
+    "2027-01-10",
+    "2027-02-09"
    ],
    "channels": [
     "sponsor_feed",
@@ -118,17 +138,16 @@
    ],
    "cik": null
   },
-  "VNDA": {
-   "company": "Vanda Pharmaceuticals Inc.",
+  "VSTM": {
+   "company": "Verastem, Inc.",
    "goals": [
-    "2026-12-12"
+    "2027-02-07"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
-   "cik": 1347178
+   "cik": 1526119
   },
   "VTRS": {
    "company": "Viatris Inc.",

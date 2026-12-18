@@ -88,6 +88,39 @@ def fold(line):
     return ("\r\n ".join(out))
 
 
+_PAST_LABEL = {"no_topline": "Window passed, no topline announced", "company_stopped": "Stopped by company",
+               "sponsor_release": "Results released", "results_posted_registry": "Results posted to registry"}
+_REG_STOP = {"TERMINATED": "Trial terminated per ClinicalTrials.gov", "WITHDRAWN": "Trial withdrawn per ClinicalTrials.gov",
+             "SUSPENDED": "Trial suspended per ClinicalTrials.gov"}
+
+
+def _human(d):
+    d = dt.date.fromisoformat(str(d)[:10])
+    return f"{d.strftime('%b')} {d.day}, {d.year}"
+
+
+def _past_readout_label(e, end, today):
+    """What came of a readout whose window has closed, worded as /ticker's hub words it
+    (build_ticker_hubs._PAST_LABEL). Empty while the window is open or the row already carries
+    its own outcome (st Reported, a dated sponsor row)."""
+    if end > today or str(e.get("st") or "") not in ("Estimated", "Guided", "Upcoming"):
+        return ""
+    d_ = e.get("_d") or {}
+    res = d_.get("resolution") or {}
+    state = res.get("state")
+    lab = _PAST_LABEL.get(state, "Date passed, no result yet")
+    if not state and str((d_.get("registry") or {}).get("overall_status") or "") in _REG_STOP:
+        lab = _REG_STOP[d_["registry"]["overall_status"]]
+    if e.get("dp") == "day" and state == "no_topline":
+        lab = "Scheduled date passed, no company results release found"
+    rd = str(res.get("date") or "")
+    if state == "sponsor_release":
+        lab = "Results presented" if res.get("kind") == "presentation" else "Results released"
+        if re.match(r"^\d{4}-\d{2}-\d{2}$", rd):
+            lab += f" {_human(rd)}"
+    return lab
+
+
 def load_rows():
     src = open(DATASET, encoding="utf-8", errors="replace").read()
     m = re.search(r"export default (\[.*\])", src, re.S)
@@ -172,7 +205,22 @@ def main():
         desc = [PRECISION_NOTE.get(dp, "")]
         if e.get("ta"):
             desc.append(f"Area: {e['ta']}.")
-        if e.get("st"):
+        past_lab = _past_readout_label(e, end, today) if typ == "Readout" else ""
+        if past_lab:
+            # 2026-12-11 (OMW accuracy sweep): a readout whose window has closed kept "Status: Estimated" here
+            # while /ticker and /readouts said what came of it. VNDA's VQW-765 row read as a live August
+            # estimate although Vanda released the failed Phase 3 on Oct 14; CLLS's UCART22 row read the same
+            # after Cellectis stopped it. The feed now says what the hub says, and the title says it too,
+            # because most calendar apps show only the title.
+            desc.append(f"Status: {past_lab}.")
+            if ((e.get("_d") or {}).get("resolution") or {}).get("state"):
+                # red team: only a recorded outcome goes in the title; "no result yet" on a conference row the
+                # pipeline has not checked yet would say more than is known where most apps show only the title.
+                summary = f"{summary} ({past_lab[0].lower() + past_lab[1:]})"
+            ru = str(((e.get("_d") or {}).get("resolution") or {}).get("url") or "")
+            if ru.startswith("https://"):
+                desc.append(f"Results source: {ru}")
+        elif e.get("st"):
             desc.append(f"Status: {e['st']}.")
         if e.get("oc"):
             # 2026-11-18 (design red team, change 5): an outcome the decision page infers from the price move, or
@@ -232,6 +280,9 @@ def main():
         f.write(ics)
     print(f"wrote {os.path.relpath(OUT, HERE)} ({len(ics):,} bytes)")
 
+    # 2026-12-06: the open goal dates as a spreadsheet, linked from the same box
+    import build_upcoming_csv
+    build_upcoming_csv.main()
     inject_subscribe(kept, by_prec, stats)
 
 
@@ -294,7 +345,11 @@ def inject_subscribe(kept, by_prec, stats):
         f'<a href="/calendar.ics" download '
         f'style="display:inline-flex;align-items:center;min-height:40px;padding:9px 15px;'
         f'border-radius:10px;border:1px solid var(--line);color:#eef4fc;font-size:13.5px;'
-        f'text-decoration:none">Download .ics</a></div></div>'
+        f'text-decoration:none">Download .ics</a>'
+        f'<a href="/calendar/upcoming-pdufa.csv" download '
+        f'style="display:inline-flex;align-items:center;min-height:40px;padding:9px 15px;'
+        f'border-radius:10px;border:1px solid var(--line);color:#eef4fc;font-size:13.5px;'
+        f'text-decoration:none">Upcoming PDUFAs (.csv)</a></div></div>'
         f'<div style="font-size:12px;color:var(--mut2);margin-top:11px;line-height:1.6">'
         f'Subscribing keeps it current: new dates and changes arrive automatically. '
         f'<b style="color:#eef4fc">{exact:,}</b> entries have a confirmed date and appear on that '
@@ -302,6 +357,16 @@ def inject_subscribe(kept, by_prec, stats):
         f'quarter, so they span that whole window and are prefixed with '
         f'<span class="lit">~</span>. We do not place an estimate on a specific day, because in a '
         f'calendar app a guess looks exactly like a confirmed FDA date.</div>'
+        # 2026-12-09 (David: "Build calendar downloads"): a feed of PDUFA goal dates alone, from build_pdufa_ics.py.
+        # One event per application, so a moved date updates in place and a decision shows its outcome.
+        f'<div style="font-size:12.5px;color:var(--mut2);margin-top:10px;line-height:1.7">'
+        f'<b style="color:#eef4fc">PDUFA dates only:</b> '
+        f'<a href="webcal://www.pdufa.bio/calendar/pdufa.ics">Subscribe</a>, '
+        f'<a href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fwww.pdufa.bio%2Fcalendar%2Fpdufa.ics" '
+        f'rel="noopener">add to Google Calendar</a> or '
+        f'<a href="/calendar/pdufa.ics" type="text/calendar">download the .ics</a>. '
+        f'A moved or extended goal date updates the same entry, a decision shows its outcome, and each entry '
+        f'links its primary source.</div>'
         f'{runup_line}</div>{SUB_END}')
 
     if SUB_BEGIN in html:

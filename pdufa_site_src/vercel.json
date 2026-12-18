@@ -284,8 +284,8 @@
    "permanent": true
   },
   {
-   "source": "/pdufa/CELC",
-   "destination": "/fda-decision/CELC-2026-07-14",
+   "source": "/pdufa/ANAB",
+   "destination": "/pdufa/VNDA-imsidolimab",
    "permanent": true
   },
   {
@@ -1820,7 +1820,7 @@
   },
   {
    "source": "/company/sellas-life",
-   "destination": "/ticker/SLS",
+   "destination": "/sls",
    "permanent": true
   },
   {
@@ -2045,7 +2045,7 @@
   },
   {
    "source": "/company/viking",
-   "destination": "/ticker/VKTX",
+   "destination": "/vktx",
    "permanent": true
   },
   {
@@ -2954,6 +2954,91 @@
    "permanent": true
   },
   {
+   "source": "/pdufa/CAMRF",
+   "destination": "/pdufa/CAMRF-cam2029-acromegaly",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/HNSBF",
+   "destination": "/pdufa/HNSBF-imlifidase",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/DBVT",
+   "destination": "/pdufa/DBVT-viaskin-peanut",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/GOSS",
+   "destination": "/pdufa/GOSS-seralutinib",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/IDYA",
+   "destination": "/pdufa/IDYA-darovasertib",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/NICXF",
+   "destination": "/pdufa/NICXF-ncx-470",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/ORGO",
+   "destination": "/pdufa/ORGO-renu",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/SGIOY",
+   "destination": "/pdufa/SGIOY-fetroja-pediatric",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/SRPT",
+   "destination": "/pdufa/SRPT-amondys-vyondys-traditional",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/TGTX",
+   "destination": "/pdufa/TGTX-briumvi-single-dose",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/UTHR",
+   "destination": "/pdufa/UTHR-ralinepag",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/XENE",
+   "destination": "/pdufa/XENE-azetukalner",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/KYTX",
+   "destination": "/pdufa/KYTX-miv-cel-stiff-person-syndrome",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/MLTX",
+   "destination": "/pdufa/MLTX-sonelokimab-hidradenitis-suppurativa",
+   "permanent": true
+  },
+  {
+   "source": "/drug/4d-150-4front-1",
+   "destination": "/drug/4d-150",
+   "permanent": true
+  },
+  {
+   "source": "/drug/4d-150-4front-2",
+   "destination": "/drug/4d-150",
+   "permanent": true
+  },
+  {
+   "source": "/drug/abs-201-headline",
+   "destination": "/drug/abs-201",
+   "permanent": true
+  },
+  {
    "source": "/drug/aceclidine-ophthalmic-solution",
    "destination": "/drug/vizz",
    "permanent": true
@@ -2961,11 +3046,6 @@
   {
    "source": "/drug/acoltremon-ophthalmic-solution",
    "destination": "/drug/tryptyr",
-   "permanent": true
-  },
-  {
-   "source": "/drug/adjuvant-intravesical",
-   "destination": "/drug/cretostimogene-grenadenorepvec",
    "permanent": true
   },
   {
@@ -2981,6 +3061,11 @@
   {
    "source": "/drug/al001-phase",
    "destination": "/drug/al001",
+   "permanent": true
+  },
+  {
+   "source": "/drug/alisertib-monotherapy",
+   "destination": "/drug/alisertib",
    "permanent": true
   },
   {
@@ -3064,6 +3149,16 @@
    "permanent": true
   },
   {
+   "source": "/drug/atebimetinib-mapkeeper",
+   "destination": "/drug/atebimetinib",
+   "permanent": true
+  },
+  {
+   "source": "/drug/ateganosine-thio-104",
+   "destination": "/drug/ateganosine",
+   "permanent": true
+  },
+  {
    "source": "/drug/atezolizumab",
    "destination": "/drug/tecentriq",
    "permanent": true
@@ -3099,7 +3194,22 @@
    "permanent": true
   },
   {
+   "source": "/drug/axs-05-summit",
+   "destination": "/drug/axs-05",
+   "permanent": true
+  },
+  {
+   "source": "/drug/azenosertib-denali",
+   "destination": "/drug/azenosertib",
+   "permanent": true
+  },
+  {
    "source": "/drug/azetukalner-integrated",
+   "destination": "/drug/azetukalner",
+   "permanent": true
+  },
+  {
+   "source": "/drug/azetukalner-x-nova2",
    "destination": "/drug/azetukalner",
    "permanent": true
   },
@@ -3124,6 +3234,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/bbp-418-fortify",
+   "destination": "/drug/bbp-418",
+   "permanent": true
+  },
+  {
    "source": "/drug/bel-sar",
    "destination": "/drug/belzupacap-sarotalocan",
    "permanent": true
@@ -3144,6 +3259,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/bempikibart-signal-aa",
+   "destination": "/drug/bempikibart",
+   "permanent": true
+  },
+  {
    "source": "/drug/beremagene-geperpavec-svdt",
    "destination": "/drug/vyjuvek",
    "permanent": true
@@ -3159,8 +3279,18 @@
    "permanent": true
   },
   {
+   "source": "/drug/bezuclastinib-summit",
+   "destination": "/drug/bezuclastinib",
+   "permanent": true
+  },
+  {
    "source": "/drug/bictegravir-and",
    "destination": "/drug/bictegravir",
+   "permanent": true
+  },
+  {
+   "source": "/drug/bimatoprost-grenod",
+   "destination": "/drug/ncx-470",
    "permanent": true
   },
   {
@@ -3171,6 +3301,31 @@
   {
    "source": "/drug/brepocitinib-phase",
    "destination": "/drug/brepocitinib",
+   "permanent": true
+  },
+  {
+   "source": "/drug/bria-imt-bria-abc",
+   "destination": "/drug/bria-imt",
+   "permanent": true
+  },
+  {
+   "source": "/drug/budoprutug-global",
+   "destination": "/drug/budoprutug",
+   "permanent": true
+  },
+  {
+   "source": "/drug/budoprutug-prismn",
+   "destination": "/drug/budoprutug",
+   "permanent": true
+  },
+  {
+   "source": "/drug/budoprutug-subcutaneous",
+   "destination": "/drug/budoprutug",
+   "permanent": true
+  },
+  {
+   "source": "/drug/buntanetap-duet-ad",
+   "destination": "/drug/buntanetap",
    "permanent": true
   },
   {
@@ -3189,6 +3344,21 @@
    "permanent": true
   },
   {
+   "source": "/drug/cannabidiol",
+   "destination": "/drug/epidiolex",
+   "permanent": true
+  },
+  {
+   "source": "/drug/casdatifan-arc-20",
+   "destination": "/drug/casdatifan",
+   "permanent": true
+  },
+  {
+   "source": "/drug/cefiderocol",
+   "destination": "/drug/fetroja",
+   "permanent": true
+  },
+  {
    "source": "/drug/cema-cel",
    "destination": "/drug/cemacabtagene-ansegedleucel",
    "permanent": true
@@ -3204,6 +3374,26 @@
    "permanent": true
   },
   {
+   "source": "/drug/cipaglucosidase-alfa-atga",
+   "destination": "/drug/pombiliti",
+   "permanent": true
+  },
+  {
+   "source": "/drug/claseprubart-captivate",
+   "destination": "/drug/claseprubart",
+   "permanent": true
+  },
+  {
+   "source": "/drug/claseprubart-emerge",
+   "destination": "/drug/claseprubart",
+   "permanent": true
+  },
+  {
+   "source": "/drug/claseprubart-momentum",
+   "destination": "/drug/claseprubart",
+   "permanent": true
+  },
+  {
    "source": "/drug/clemizole-hydrochloride",
    "destination": "/drug/epx-100",
    "permanent": true
@@ -3211,6 +3401,11 @@
   {
    "source": "/drug/clesrovimab-cfor",
    "destination": "/drug/enflonsia",
+   "permanent": true
+  },
+  {
+   "source": "/drug/clym116-navigate-2",
+   "destination": "/drug/clym116",
    "permanent": true
   },
   {
@@ -3236,6 +3431,11 @@
   {
    "source": "/drug/del-zota",
    "destination": "/drug/delpacibart-zotadirsen",
+   "permanent": true
+  },
+  {
+   "source": "/drug/denifanstat-aurora",
+   "destination": "/drug/denifanstat",
    "permanent": true
   },
   {
@@ -3289,6 +3489,16 @@
    "permanent": true
   },
   {
+   "source": "/drug/disc-3405-disc-3405-102",
+   "destination": "/drug/disc-3405",
+   "permanent": true
+  },
+  {
+   "source": "/drug/disc-3405-restore-pv",
+   "destination": "/drug/disc-3405",
+   "permanent": true
+  },
+  {
    "source": "/drug/dnl151",
    "destination": "/drug/biib122",
    "permanent": true
@@ -3314,6 +3524,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/dt-216p2-restore-fa",
+   "destination": "/drug/dt-216p2",
+   "permanent": true
+  },
+  {
    "source": "/drug/dupilumab",
    "destination": "/drug/dupixent",
    "permanent": true
@@ -3321,6 +3536,16 @@
   {
    "source": "/drug/elinzanetant",
    "destination": "/drug/lynkuet",
+   "permanent": true
+  },
+  {
+   "source": "/drug/elsunersen-embrave3",
+   "destination": "/drug/elsunersen",
+   "permanent": true
+  },
+  {
+   "source": "/drug/encaleret-reclaim-hp",
+   "destination": "/drug/encaleret",
    "permanent": true
   },
   {
@@ -3339,6 +3564,16 @@
    "permanent": true
   },
   {
+   "source": "/drug/envudeucitinib-lumus",
+   "destination": "/drug/envudeucitinib",
+   "permanent": true
+  },
+  {
+   "source": "/drug/epcoritamab-alone",
+   "destination": "/drug/epcoritamab",
+   "permanent": true
+  },
+  {
    "source": "/drug/epcoritamab-bysp",
    "destination": "/drug/epkinly",
    "permanent": true
@@ -3346,6 +3581,16 @@
   {
    "source": "/drug/epinephrine-nasal-spray",
    "destination": "/drug/neffy",
+   "permanent": true
+  },
+  {
+   "source": "/drug/eras-0015-auroras-1",
+   "destination": "/drug/eras-0015",
+   "permanent": true
+  },
+  {
+   "source": "/drug/eras-0015-combinations",
+   "destination": "/drug/eras-0015",
    "permanent": true
   },
   {
@@ -3459,8 +3704,23 @@
    "permanent": true
   },
   {
+   "source": "/drug/ianalumab-bdux",
+   "destination": "/drug/ianalumab",
+   "permanent": true
+  },
+  {
    "source": "/drug/ibudilast",
    "destination": "/drug/mn-166",
+   "permanent": true
+  },
+  {
+   "source": "/drug/icovamenib-covalent-211",
+   "destination": "/drug/icovamenib",
+   "permanent": true
+  },
+  {
+   "source": "/drug/icovamenib-covalent-212",
+   "destination": "/drug/icovamenib",
    "permanent": true
   },
   {
@@ -3469,13 +3729,23 @@
    "permanent": true
   },
   {
+   "source": "/drug/ima402-prame",
+   "destination": "/drug/ima402",
+   "permanent": true
+  },
+  {
    "source": "/drug/imeroprubart",
    "destination": "/drug/imvt-1402",
    "permanent": true
   },
   {
-   "source": "/drug/imlunestrant",
-   "destination": "/drug/inluriyo",
+   "source": "/drug/imlunestrant-ember-3",
+   "destination": "/drug/imlunestrant",
+   "permanent": true
+  },
+  {
+   "source": "/drug/imvt-1402-potentially",
+   "destination": "/drug/imvt-1402",
    "permanent": true
   },
   {
@@ -3524,13 +3794,33 @@
    "permanent": true
   },
   {
-   "source": "/drug/iva337",
-   "destination": "/drug/lanifibranor-nativ3",
+   "source": "/drug/iza-bren",
+   "destination": "/drug/izalontamab-brengitecan",
    "permanent": true
   },
   {
-   "source": "/drug/iza-bren",
-   "destination": "/drug/izalontamab-brengitecan",
+   "source": "/drug/jade101-juniper",
+   "destination": "/drug/jade101",
+   "permanent": true
+  },
+  {
+   "source": "/drug/kb111-halite-1",
+   "destination": "/drug/kb111",
+   "permanent": true
+  },
+  {
+   "source": "/drug/kb408-serpentine-1",
+   "destination": "/drug/kb408",
+   "permanent": true
+  },
+  {
+   "source": "/drug/kb801-emerald-1",
+   "destination": "/drug/kb801",
+   "permanent": true
+  },
+  {
+   "source": "/drug/kb803-iolite",
+   "destination": "/drug/kb803",
    "permanent": true
   },
   {
@@ -3544,8 +3834,28 @@
    "permanent": true
   },
   {
+   "source": "/drug/ksi-101-peak",
+   "destination": "/drug/ksi-101",
+   "permanent": true
+  },
+  {
+   "source": "/drug/kyv-101-kysa-1",
+   "destination": "/drug/kyv-101",
+   "permanent": true
+  },
+  {
    "source": "/drug/lasofoxifene-phase",
    "destination": "/drug/lasofoxifene",
+   "permanent": true
+  },
+  {
+   "source": "/drug/lb-102-illuminate-1",
+   "destination": "/drug/lb-102",
+   "permanent": true
+  },
+  {
+   "source": "/drug/lb-102-nova-2",
+   "destination": "/drug/lb-102",
    "permanent": true
   },
   {
@@ -3564,6 +3874,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/licaminlimab-predict-1",
+   "destination": "/drug/licaminlimab",
+   "permanent": true
+  },
+  {
    "source": "/drug/lifileucel-plus",
    "destination": "/drug/lifileucel",
    "permanent": true
@@ -3579,6 +3894,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/litifilimab-topaz-1",
+   "destination": "/drug/litifilimab",
+   "permanent": true
+  },
+  {
    "source": "/drug/long-acting-anti-myostatin-antibody",
    "destination": "/drug/ibio-600",
    "permanent": true
@@ -3586,6 +3906,11 @@
   {
    "source": "/drug/lonvo-z",
    "destination": "/drug/lonvoguran-ziclumeran",
+   "permanent": true
+  },
+  {
+   "source": "/drug/lorigerlimab-linnet",
+   "destination": "/drug/lorigerlimab",
    "permanent": true
   },
   {
@@ -3601,6 +3926,11 @@
   {
    "source": "/drug/lurbinectedin",
    "destination": "/drug/zepzelca",
+   "permanent": true
+  },
+  {
+   "source": "/drug/luspatercept-aamt",
+   "destination": "/drug/luspatercept",
    "permanent": true
   },
   {
@@ -3626,6 +3956,16 @@
   {
    "source": "/drug/mavacamten",
    "destination": "/drug/camzyos",
+   "permanent": true
+  },
+  {
+   "source": "/drug/mavorixafor-4steps",
+   "destination": "/drug/mavorixafor",
+   "permanent": true
+  },
+  {
+   "source": "/drug/mavorixafor-4ward",
+   "destination": "/drug/mavorixafor",
    "permanent": true
   },
   {
@@ -3659,6 +3999,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/mitapivat-rise",
+   "destination": "/drug/mitapivat",
+   "permanent": true
+  },
+  {
    "source": "/drug/mitomycin",
    "destination": "/drug/ugn-103",
    "permanent": true
@@ -3669,13 +4014,18 @@
    "permanent": true
   },
   {
-   "source": "/drug/molgramostim-inhalation",
-   "destination": "/drug/molbreevi",
+   "source": "/drug/ml-007c-ma-vista",
+   "destination": "/drug/ml-007c-ma",
    "permanent": true
   },
   {
-   "source": "/drug/monotherapy",
-   "destination": "/drug/selinexor",
+   "source": "/drug/ml-007c-ma-zephyr-2",
+   "destination": "/drug/ml-007c-ma",
+   "permanent": true
+  },
+  {
+   "source": "/drug/molgramostim-inhalation",
+   "destination": "/drug/molbreevi",
    "permanent": true
   },
   {
@@ -3684,8 +4034,33 @@
    "permanent": true
   },
   {
+   "source": "/drug/mrm-3379-bloom",
+   "destination": "/drug/mrm-3379",
+   "permanent": true
+  },
+  {
+   "source": "/drug/mrt-8102-gemini-1",
+   "destination": "/drug/mrt-8102",
+   "permanent": true
+  },
+  {
    "source": "/drug/myosin-activator",
    "destination": "/drug/danicamtiv",
+   "permanent": true
+  },
+  {
+   "source": "/drug/mze782-cipher",
+   "destination": "/drug/mze782",
+   "permanent": true
+  },
+  {
+   "source": "/drug/mze829-horizon",
+   "destination": "/drug/mze829",
+   "permanent": true
+  },
+  {
+   "source": "/drug/navenibart-alpha-orbit",
+   "destination": "/drug/navenibart",
    "permanent": true
   },
   {
@@ -3696,6 +4071,11 @@
   {
    "source": "/drug/neldaleucel",
    "destination": "/drug/mt-601",
+   "permanent": true
+  },
+  {
+   "source": "/drug/neridronate-crps-rise",
+   "destination": "/drug/neridronate",
    "permanent": true
   },
   {
@@ -3714,6 +4094,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/nxc-201-nexicart-2",
+   "destination": "/drug/nxc-201",
+   "permanent": true
+  },
+  {
    "source": "/drug/obe-cel",
    "destination": "/drug/obecabtagene-autoleucel",
    "permanent": true
@@ -3724,8 +4109,28 @@
    "permanent": true
   },
   {
+   "source": "/drug/obicetrapib-prevail",
+   "destination": "/drug/obicetrapib",
+   "permanent": true
+  },
+  {
+   "source": "/drug/obicetrapib-rubens",
+   "destination": "/drug/obicetrapib",
+   "permanent": true
+  },
+  {
    "source": "/drug/obinutuzumab",
    "destination": "/drug/gazyva",
+   "permanent": true
+  },
+  {
+   "source": "/drug/obudanersen-reveal",
+   "destination": "/drug/obudanersen",
+   "permanent": true
+  },
+  {
+   "source": "/drug/octreotide",
+   "destination": "/drug/cam2029",
    "permanent": true
   },
   {
@@ -3736,6 +4141,11 @@
   {
    "source": "/drug/ocu410st-phase",
    "destination": "/drug/ocu410st",
+   "permanent": true
+  },
+  {
+   "source": "/drug/odronextamab-elm-2",
+   "destination": "/drug/odronextamab",
    "permanent": true
   },
   {
@@ -3751,6 +4161,11 @@
   {
    "source": "/drug/once-yearly-intramuscular",
    "destination": "/drug/lenacapavir",
+   "permanent": true
+  },
+  {
+   "source": "/drug/onvansertib-investigator-sponsored",
+   "destination": "/drug/onvansertib",
    "permanent": true
   },
   {
@@ -3786,6 +4201,26 @@
   {
    "source": "/drug/orforglipron",
    "destination": "/drug/foundayo",
+   "permanent": true
+  },
+  {
+   "source": "/drug/orka-002-orca-surge",
+   "destination": "/drug/orka-002",
+   "permanent": true
+  },
+  {
+   "source": "/drug/ov329-global",
+   "destination": "/drug/ov329",
+   "permanent": true
+  },
+  {
+   "source": "/drug/ov329-photo",
+   "destination": "/drug/ov329",
+   "permanent": true
+  },
+  {
+   "source": "/drug/ov4071-translational",
+   "destination": "/drug/ov4071",
    "permanent": true
   },
   {
@@ -3854,13 +4289,18 @@
    "permanent": true
   },
   {
-   "source": "/drug/pivotal",
-   "destination": "/drug/navenibart-alpha-orbit",
+   "source": "/drug/plozasiran",
+   "destination": "/drug/redemplo",
    "permanent": true
   },
   {
-   "source": "/drug/plozasiran",
-   "destination": "/drug/redemplo",
+   "source": "/drug/pm577a-global",
+   "destination": "/drug/pm577a",
+   "permanent": true
+  },
+  {
+   "source": "/drug/pmn310-precise-ad",
+   "destination": "/drug/pmn310",
    "permanent": true
   },
   {
@@ -3914,8 +4354,8 @@
    "permanent": true
   },
   {
-   "source": "/drug/registrational",
-   "destination": "/drug/elsunersen-embrave3",
+   "source": "/drug/relutrigine-emerald",
+   "destination": "/drug/relutrigine",
    "permanent": true
   },
   {
@@ -3924,8 +4364,23 @@
    "permanent": true
   },
   {
+   "source": "/drug/revumenib-publication",
+   "destination": "/drug/revumenib",
+   "permanent": true
+  },
+  {
+   "source": "/drug/rezpegaldesleukin-zenith",
+   "destination": "/drug/rezpegaldesleukin",
+   "permanent": true
+  },
+  {
    "source": "/drug/ribitol",
    "destination": "/drug/bbp-418",
+   "permanent": true
+  },
+  {
+   "source": "/drug/rilparencel-proact",
+   "destination": "/drug/rilparencel",
    "permanent": true
   },
   {
@@ -3964,6 +4419,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/savolitinib",
+   "destination": "/drug/orpathys",
+   "permanent": true
+  },
+  {
    "source": "/drug/scy-770-phase",
    "destination": "/drug/scy-770",
    "permanent": true
@@ -3989,13 +4449,53 @@
    "permanent": true
   },
   {
+   "source": "/drug/sgt-212-falcon",
+   "destination": "/drug/sgt-212",
+   "permanent": true
+  },
+  {
+   "source": "/drug/sgt-501-artemis",
+   "destination": "/drug/sgt-501",
+   "permanent": true
+  },
+  {
+   "source": "/drug/sibeprenlimab-szsi",
+   "destination": "/drug/voyxact",
+   "permanent": true
+  },
+  {
+   "source": "/drug/solriamfetol-engage",
+   "destination": "/drug/solriamfetol",
+   "permanent": true
+  },
+  {
+   "source": "/drug/solriamfetol-focus-2",
+   "destination": "/drug/solriamfetol",
+   "permanent": true
+  },
+  {
+   "source": "/drug/solriamfetol-sustain",
+   "destination": "/drug/solriamfetol",
+   "permanent": true
+  },
+  {
    "source": "/drug/somapacitan",
    "destination": "/drug/sogroya",
    "permanent": true
   },
   {
+   "source": "/drug/sonelokimab-vela-teen",
+   "destination": "/drug/sonelokimab",
+   "permanent": true
+  },
+  {
    "source": "/drug/soquelitinib-alps",
    "destination": "/drug/soquelitinib",
+   "permanent": true
+  },
+  {
+   "source": "/drug/sotagliflozin-sonata-hcm",
+   "destination": "/drug/sotagliflozin",
    "permanent": true
   },
   {
@@ -4019,8 +4519,13 @@
    "permanent": true
   },
   {
-   "source": "/drug/tabelecleucel",
-   "destination": "/drug/ebvallo",
+   "source": "/drug/suzetrigine-two",
+   "destination": "/drug/suzetrigine",
+   "permanent": true
+  },
+  {
+   "source": "/drug/tab-cel",
+   "destination": "/drug/tabelecleucel",
    "permanent": true
   },
   {
@@ -4046,6 +4551,11 @@
   {
    "source": "/drug/teclistamab-cqyv",
    "destination": "/drug/tecvayli",
+   "permanent": true
+  },
+  {
+   "source": "/drug/telitacicept-upstream",
+   "destination": "/drug/telitacicept",
    "permanent": true
   },
   {
@@ -4089,8 +4599,23 @@
    "permanent": true
   },
   {
+   "source": "/drug/tsha-102-reveal",
+   "destination": "/drug/tsha-102",
+   "permanent": true
+  },
+  {
+   "source": "/drug/ttfields-therapy",
+   "destination": "/drug/ttfields",
+   "permanent": true
+  },
+  {
    "source": "/drug/tucatinib",
    "destination": "/drug/tukysa",
+   "permanent": true
+  },
+  {
+   "source": "/drug/ublituximab-xiiy",
+   "destination": "/drug/briumvi",
    "permanent": true
   },
   {
@@ -4109,13 +4634,28 @@
    "permanent": true
   },
   {
-   "source": "/drug/venetoclax",
-   "destination": "/drug/venclexta",
+   "source": "/drug/vepdegestrant-veritac",
+   "destination": "/drug/vepdegestrant",
+   "permanent": true
+  },
+  {
+   "source": "/drug/verekitug-valour",
+   "destination": "/drug/verekitug",
+   "permanent": true
+  },
+  {
+   "source": "/drug/verekitug-venture",
+   "destination": "/drug/verekitug",
    "permanent": true
   },
   {
    "source": "/drug/vk2735-vk2735",
    "destination": "/drug/vk2735",
+   "permanent": true
+  },
+  {
+   "source": "/drug/volixibat-vantage",
+   "destination": "/drug/volixibat",
    "permanent": true
   },
   {
@@ -4134,8 +4674,33 @@
    "permanent": true
   },
   {
+   "source": "/drug/zabilugene-almadenorepvec",
+   "destination": "/drug/vcn-01",
+   "permanent": true
+  },
+  {
    "source": "/drug/zanidatamab-hrii",
    "destination": "/drug/ziihera",
+   "permanent": true
+  },
+  {
+   "source": "/drug/zelicapavir-lotus",
+   "destination": "/drug/zelicapavir",
+   "permanent": true
+  },
+  {
+   "source": "/drug/zelicapavir-resolve",
+   "destination": "/drug/zelicapavir",
+   "permanent": true
+  },
+  {
+   "source": "/drug/ziftomenib-clinical",
+   "destination": "/drug/ziftomenib",
+   "permanent": true
+  },
+  {
+   "source": "/drug/ziftomenib-komet-017",
+   "destination": "/drug/ziftomenib",
    "permanent": true
   },
   {
@@ -4159,6 +4724,16 @@
    "permanent": true
   },
   {
+   "source": "/drug/zorevunersen-emperor",
+   "destination": "/drug/zorevunersen",
+   "permanent": true
+  },
+  {
+   "source": "/drug/zovegalisib-reinspire",
+   "destination": "/drug/zovegalisib",
+   "permanent": true
+  },
+  {
    "source": "/drug/zugo-cel",
    "destination": "/drug/zugocabtagene-geleucel",
    "permanent": true
@@ -4179,6 +4754,21 @@
    "permanent": true
   },
   {
+   "source": "/drug/acaai-2027",
+   "destination": "/conference/ACAAI",
+   "permanent": true
+  },
+  {
+   "source": "/drug/ad-pd-international",
+   "destination": "/conference/ADPD",
+   "permanent": true
+  },
+  {
+   "source": "/drug/advanced-technologies",
+   "destination": "/conference/ATTD",
+   "permanent": true
+  },
+  {
    "source": "/drug/aglatimagene-besadenovec",
    "destination": "/ticker/CADL",
    "permanent": true
@@ -4191,6 +4781,11 @@
   {
    "source": "/drug/apraglutide",
    "destination": "/ticker/IRWD",
+   "permanent": true
+  },
+  {
+   "source": "/drug/asbmr-2027",
+   "destination": "/conference/ASBMR",
    "permanent": true
   },
   {
@@ -4284,8 +4879,43 @@
    "permanent": true
   },
   {
+   "source": "/drug/endo",
+   "destination": "/conference/ENDO",
+   "permanent": true
+  },
+  {
+   "source": "/drug/escmid-global",
+   "destination": "/conference/ESCMID",
+   "permanent": true
+  },
+  {
+   "source": "/drug/eular-european",
+   "destination": "/conference/EULAR",
+   "permanent": true
+  },
+  {
    "source": "/drug/fcx-007",
    "destination": "/drug",
+   "permanent": true
+  },
+  {
+   "source": "/drug/heart-rhythm",
+   "destination": "/conference/HRS",
+   "permanent": true
+  },
+  {
+   "source": "/drug/iva337",
+   "destination": "/ticker/IVA",
+   "permanent": true
+  },
+  {
+   "source": "/drug/j-p-morgan",
+   "destination": "/conference/JPM",
+   "permanent": true
+  },
+  {
+   "source": "/drug/lanifibranor-nativ3",
+   "destination": "/ticker/IVA",
    "permanent": true
   },
   {
@@ -4384,11 +5014,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/seralutinib",
-   "destination": "/ticker/GOSS",
-   "permanent": true
-  },
-  {
    "source": "/drug/sgt-003",
    "destination": "/ticker/SLDB",
    "permanent": true
@@ -4396,11 +5021,6 @@
   {
    "source": "/drug/solnerstotug",
    "destination": "/ticker/REGN",
-   "permanent": true
-  },
-  {
-   "source": "/drug/sotagliflozin",
-   "destination": "/ticker/LXRX",
    "permanent": true
   },
   {
@@ -4449,13 +5069,13 @@
    "permanent": true
   },
   {
-   "source": "/drug/verekitug",
-   "destination": "/ticker/UPB",
+   "source": "/drug/vgx-3100",
+   "destination": "/ticker/INO",
    "permanent": true
   },
   {
-   "source": "/drug/vgx-3100",
-   "destination": "/ticker/INO",
+   "source": "/drug/wms-32",
+   "destination": "/conference/WMS",
    "permanent": true
   },
   {
@@ -4501,7 +5121,7 @@
     },
     {
      "key": "Content-Security-Policy-Report-Only",
-     "value": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+     "value": "default-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
     }
    ]
   },
@@ -4547,6 +5167,10 @@
     {
      "key": "Cache-Control",
      "value": "public, max-age=0, s-maxage=300, stale-while-revalidate=600"
+    },
+    {
+     "key": "Link",
+     "value": "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
     }
    ]
   },
@@ -4714,6 +5338,40 @@
   },
   {
    "source": "/calendar.ics",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "text/calendar; charset=utf-8"
+    },
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=3600"
+    },
+    {
+     "key": "Access-Control-Allow-Origin",
+     "value": "*"
+    }
+   ]
+  },
+  {
+   "source": "/calendar/pdufa.ics",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "text/calendar; charset=utf-8"
+    },
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=3600"
+    },
+    {
+     "key": "Access-Control-Allow-Origin",
+     "value": "*"
+    }
+   ]
+  },
+  {
+   "source": "/pdufa/:slug/event.ics",
    "headers": [
     {
      "key": "Content-Type",

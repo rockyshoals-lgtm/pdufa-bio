@@ -34,6 +34,7 @@ sys.path.insert(0, HERE)
 from capture_crl_corpus import newest_corpus  # noqa: E402  (the newest dated snapshot on disk)
 from build_crl_letters import by_repeat_key, repeat_key  # noqa: E402  (2026-11-23: each letter's own page)
 from build_feeds import crl_letters as _crl_letters  # noqa: E402
+from cite_box import cite_box, long_date  # noqa: E402  (Dec 15 2026: search plan E, a citation line)
 
 TEXT = by_repeat_key(_crl_letters(include_rescinded=True)[0])
 CORPUS = newest_corpus() or os.path.join(HERE, "CRL_corpus_openFDA_2026-08-29.json")
@@ -44,6 +45,35 @@ MON = ["", "January", "February", "March", "April", "May", "June", "July", "Augu
 
 def esc(s):
     return _html.escape(str(s or "").strip())
+
+
+_CO_SUFFIX = re.compile(r"[,\s]+(?:Inc|Incorporated|LLC|L\.L\.C|Ltd|Limited|Corp|Corporation|Co|GmbH|AG|S\.?A|"
+                        r"PLC|plc|B\.?V|N\.?V|A/S|AB|SE|S\.?p\.?A|KK|K\.K|Pty)\.?$")
+
+
+def newest_crl_desc(rows, n_cr, limit=158):
+    """The /crl meta description: the count, by month and year, and the newest released Complete Response Letter."""
+    # Month pages run from January 2024 (build_crl_months.START); older letters are filed by year only, so the
+    # snippet says "since 2024" rather than "by month" for the whole corpus.
+    base = (f"FDA complete response letter database: {n_cr} FDA-released CRLs (openFDA) with PDFs, "
+            f"by year and since 2024 by month.")
+    new = next((r for r in rows if r.get("cr")), None)     # rows are sorted newest letter first
+    tails = []
+    if new:
+        y, mo, d = (int(x) for x in new["iso"].split("-"))
+        when = f"{MON[mo][:3]} {d}, {y}"
+        co = new.get("company") or ""
+        for _ in range(3):
+            co = _CO_SUFFIX.sub("", co).strip(" ,")
+        if co and "," not in co and len(co) <= 40:
+            tails.append(f" Newest: {co}, letter dated {when}.")
+            tails.append(f" Newest: {co}, {when}.")
+        tails.append(f" Newest letter dated {when}.")
+    for t in tails + [""]:
+        if len(base + t) <= limit:
+            return base + t
+    return (f"FDA complete response letter database: {n_cr} CRLs the FDA has released "
+            f"(openFDA), by year, each linking the FDA's PDF.")
 
 
 def main():
@@ -115,11 +145,15 @@ def main():
     # Audit 2026-10-11 section 4b item 6: the grounding query is "fda complete response letter
     # database" (36 citations, 15.79% share); the phrase now sits in the title, the h1 and the first
     # sentence, with the count and the FDA release-policy caveat.
-    title = (f"FDA Complete Response Letter Database: {n_cr} Released CRLs by Year "
-             f"| pdufa.bio")
-    desc = (f"FDA complete response letter database: {n_cr} CRLs the FDA has released "
-            f"(openFDA), by year, each linking the FDA's PDF. {n_approved} went to applications "
-            f"since approved; why that is not an approval rate.")
+    from title_fit import fit   # 2026-12-07: Bing cuts titles at 70
+    title = fit([f"FDA Complete Response Letter Database: {n_cr} Released CRLs | pdufa.bio",
+                 f"FDA Complete Response Letter Database: {n_cr} Released CRLs"])
+    # 2026-12-16 (OMW item 7, Bing Webmaster, Pages, 3 M to Dec 14): /crl ranked about 7 for month queries such as
+    # "fda complete response letter october 2026" (91 impressions, 0 clicks) and drew 12 clicks from 1.4K
+    # impressions (0.88%). The snippet now says the letters are filed by month and names the newest released CRL,
+    # read from the corpus itself (letter date, company as openFDA spells it, legal suffix dropped).
+    # tests/test_crl_hub_snippet.py checks it against the corpus. The fallbacks keep the old first sentence.
+    desc = newest_crl_desc(rows, n_cr)
     # by-year split of openFDA's approval_status -- the shape that shows the release policy
     split = collections.OrderedDict()
     for r in sorted(rows, key=lambda x: x["year"], reverse=True):
@@ -315,6 +349,11 @@ def main():
     for q, ans in qa:
         body.append(f'<p><b style="color:#f2f6fc">{esc(q)}</b><br>'
                     f'<span style="color:#a7bcd9">{esc(ans)}</span></p>')
+    body.append(cite_box("FDA Complete Response Letter database", "/crl",
+                         f"{long_date(last_updated)} (openFDA release)" if last_updated else "the latest openFDA release",
+                         '<a href="https://open.fda.gov/apis/transparency/completeresponseletters/" rel="noopener">'
+                         'openFDA Complete Response Letters (transparency/crl)</a>, with each letter\'s PDF from the FDA',
+                         csv_path="/crl/data/crl-letters.csv"))
     body.append('<p><a href="/crl/facts">Facts from the released letters</a> (sections cited, repeat CRLs, days to '
                 'approval) &middot; <a href="/crl/companies">every CRL, by company</a> &middot; '
                 '<a href="/crl/offices">which FDA office signed each CRL</a> &middot; '

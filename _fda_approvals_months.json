@@ -17451,7 +17451,7 @@
 "complete": true
 },
 "2026-11": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-17",
 "items": [
 {
 "app": "BLA761433",
@@ -17630,7 +17630,7 @@
 {
 "app": "NDA215390",
 "brand": "Igalmi",
-"generic": "dexmedetomidine hydrochloride",
+"generic": "dexmedetomidine",
 "sponsor": "Teva",
 "kind": "efficacy supplement",
 "sub": "SUPPL-3",
@@ -17675,7 +17675,7 @@
 {
 "app": "BLA761488",
 "brand": "Klygefa",
-"generic": "gefurulimab-gaks",
+"generic": "gefurulimab",
 "sponsor": "Alexion Pharm",
 "kind": "new application",
 "sub": "ORIG-1",
@@ -17935,7 +17935,7 @@
 {
 "app": "NDA220791",
 "brand": "Wilserdly",
-"generic": "giredestrant tartrate",
+"generic": "giredestrant",
 "sponsor": "Genentech Inc",
 "kind": "new application",
 "sub": "ORIG-1",
@@ -18055,7 +18055,7 @@
 {
 "app": "NDA221144",
 "brand": "Infilbray",
-"generic": "venglustat malate",
+"generic": "venglustat",
 "sponsor": "Genzyme Sanofi",
 "kind": "new application",
 "sub": "ORIG-1",
@@ -18080,7 +18080,7 @@
 {
 "app": "NDA221251",
 "brand": "Livsayis",
-"generic": "cemdisiran sodium",
+"generic": "cemdisiran",
 "sponsor": "Regeneron",
 "kind": "new application",
 "sub": "ORIG-1",
@@ -18147,7 +18147,7 @@
 "class": "Efficacy",
 "date": "2026-11-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211675s032lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18171,7 +18171,7 @@
 "app": "NDA220905",
 "brand": "Welgemda",
 "generic": "ribitol",
-"sponsor": "Ml Bio Solutions Inc",
+"sponsor": "Ml Bio",
 "kind": "new application",
 "sub": "ORIG-1",
 "class": "Type 1 - New Molecular Entity",
@@ -18181,9 +18181,14 @@
 "priority": "PRIORITY",
 "products": [
 {
-"form": "SOLUTION",
+"form": "FOR SOLUTION",
 "route": "ORAL",
-"strength": "9G"
+"strength": "12GM/PACKET"
+},
+{
+"form": "FOR SOLUTION",
+"route": "ORAL",
+"strength": "9GM/PACKET"
 }
 ]
 },
@@ -18197,7 +18202,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-11-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221325Orig1s000ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221325Orig1s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -18211,7 +18216,7 @@
 "app": "NDA220740",
 "brand": "Bacfenssi",
 "generic": "doxycycline hyclate",
-"sponsor": "Polypid Ltd",
+"sponsor": "Polypid",
 "kind": "new application",
 "sub": "ORIG-1",
 "class": "Type 3 - New Dosage Form",
@@ -18221,9 +18226,9 @@
 "priority": "PRIORITY",
 "products": [
 {
-"form": "EXTENEDED RELEASE PASTE",
-"route": "",
-"strength": "63MG"
+"form": "FOR PASTE, EXTENDED RELEASE",
+"route": "TOPICAL",
+"strength": "63MG/VIAL"
 }
 ]
 },
@@ -18231,7 +18236,7 @@
 "app": "NDA221283",
 "brand": "Ekitna",
 "generic": "bezuclastinib",
-"sponsor": "Cogent Biosciences Inc",
+"sponsor": "Cogent",
 "kind": "new application",
 "sub": "ORIG-1",
 "class": "Type 1 - New Molecular Entity",
@@ -18281,7 +18286,7 @@
 "sub": "SUPPL-68",
 "class": "Efficacy",
 "date": "2026-11-27",
-"letter": "",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/021588Orig1s068ltr_rev1rev2LNF.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021588s68lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -18299,9 +18304,9 @@
 },
 {
 "app": "NDA208297",
-"brand": "Pemetrexed For Injection",
-"generic": "pemetrexed",
-"sponsor": "Dr Reddys Labs Inc",
+"brand": "Pemetrexed",
+"generic": "pemetrexed ditromethamine",
+"sponsor": "Dr Reddys",
 "kind": "new application",
 "sub": "ORIG-1",
 "class": "Type 5 - New Formulation or New Manufacturer",
@@ -18311,30 +18316,455 @@
 "priority": "STANDARD",
 "products": [
 {
-"form": "INJECTABLE",
-"route": "INJECTION",
-"strength": "1G"
+"form": "POWDER",
+"route": "INTRAVENOUS",
+"strength": "EQ 1GM BASE/VIAL"
 },
 {
-"form": "INJECTABLE",
-"route": "INJECTION",
-"strength": "100MG"
+"form": "POWDER",
+"route": "INTRAVENOUS",
+"strength": "EQ 100MG BASE/VIAL"
 },
 {
-"form": "INJECTABLE",
-"route": "INJECTION",
-"strength": "500MG"
+"form": "POWDER",
+"route": "INTRAVENOUS",
+"strength": "EQ 500MG BASE/VIAL"
 }
 ]
 }
 ],
-"openfda_total": 287,
+"openfda_total": 289,
 "complete": true
 },
 "2026-12": {
-"fetched": "2026-12-04",
-"items": [],
-"openfda_total": 5,
+"fetched": "2026-12-17",
+"items": [
+{
+"app": "NDA213051",
+"brand": "Ozempic",
+"generic": "semaglutide",
+"sponsor": "Novo",
+"kind": "efficacy supplement",
+"sub": "SUPPL-32",
+"class": "Efficacy",
+"date": "2026-12-02",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032, 213051Orig1s035ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "9MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "1.5MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "7MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "4MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "14MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "3MG"
+}
+]
+},
+{
+"app": "BLA761377",
+"brand": "Eydenzelt",
+"generic": "aflibercept-boav",
+"sponsor": "Celltrion Inc",
+"kind": "new application",
+"sub": "ORIG-2",
+"class": "Type 3 - New Dosage Form",
+"date": "2026-12-03",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761377Orig2s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761377Orig2s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "2MG(0.05ML"
+}
+]
+},
+{
+"app": "BLA761435",
+"brand": "Jyelei",
+"generic": "aflibercept-cyyn",
+"sponsor": "Alvotech Usa Inc",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "",
+"date": "2026-12-03",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761435Orig1s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INTRAVITREAL",
+"strength": "2MG(0.05ML/ of 40MG/ML)"
+}
+]
+},
+{
+"app": "NDA219758",
+"brand": "Velexbru",
+"generic": "tirabrutinib",
+"sponsor": "Deciphera Pharms",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 1 - New Molecular Entity",
+"date": "2026-12-03",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219758Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219758Orig1s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "80MG"
+}
+]
+},
+{
+"app": "NDA221259",
+"brand": "Arayhu",
+"generic": "atomoxetine",
+"sponsor": "Rosemont Pharms",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 3 - New Dosage Form",
+"date": "2026-12-04",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221259Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221259Orig1s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "SOLUTION",
+"route": "ORAL",
+"strength": "4MG/ML"
+}
+]
+},
+{
+"app": "BLA125486",
+"brand": "Gazyva",
+"generic": "obinutuzumab",
+"sponsor": "Genentech",
+"kind": "efficacy supplement",
+"sub": "SUPPL-42",
+"class": "Efficacy",
+"date": "2026-12-04",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125486Orig1s042ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/125486s042lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "1000MG/40ML"
+}
+]
+},
+{
+"app": "BLA761462",
+"brand": "Gomosdi",
+"generic": "golimumab-akft",
+"sponsor": "Alvotech Usa Inc",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "",
+"date": "2026-12-04",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761462Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761462Orig1s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "SUBCUTANEOUS",
+"strength": "200MG"
+}
+]
+},
+{
+"app": "BLA761461",
+"brand": "Gomosdi Vici",
+"generic": "golimumab-akft",
+"sponsor": "Alvotech Usa Inc",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 2 - New Active Ingredient",
+"date": "2026-12-04",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761461Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761461Orig1s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INTRAVENOUS",
+"strength": "50MG/4ML (12.5MG/ML)"
+}
+]
+},
+{
+"app": "BLA761471",
+"brand": "Sybdensi",
+"generic": "denosumab-bcfi",
+"sponsor": "Dr Reddys Labs Sa",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "",
+"date": "2026-12-04",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761471Orig1s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "SUBCUTANEOUS",
+"strength": "60MG/ML"
+}
+]
+},
+{
+"app": "NDA219155",
+"brand": "Anzupgo",
+"generic": "delgocitinib",
+"sponsor": "Leo Pharma As",
+"kind": "efficacy supplement",
+"sub": "SUPPL-3",
+"class": "Efficacy",
+"date": "2026-12-10",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219155Orig1s003;219155Orig1s005ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "CREAM",
+"route": "TOPICAL",
+"strength": "2%"
+}
+]
+},
+{
+"app": "BLA761291",
+"brand": "Tecvayli",
+"generic": "teclistamab-cqyv",
+"sponsor": "Janssen Biotech",
+"kind": "efficacy supplement",
+"sub": "SUPPL-19",
+"class": "Efficacy",
+"date": "2026-12-10",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761291Orig1s019ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "30MG/3ML(10MG/ML)"
+},
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "153MG/1.7ML(90MG/ML)"
+}
+]
+},
+{
+"app": "NDA216352",
+"brand": "Erzofri Extended-Release",
+"generic": "paliperidone palmitate",
+"sponsor": "Luye Innomind Pharma",
+"kind": "efficacy supplement",
+"sub": "SUPPL-2",
+"class": "Efficacy",
+"date": "2026-12-11",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/216352Orig1s002ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "SUSPENSION, EXTENDED RELEASE",
+"route": "INTRAMUSCULAR",
+"strength": "117MG/0.75ML (117MG/0.75ML)"
+},
+{
+"form": "SUSPENSION, EXTENDED RELEASE",
+"route": "INTRAMUSCULAR",
+"strength": "39MG/0.25ML (39MG/0.25ML)"
+},
+{
+"form": "SUSPENSION, EXTENDED RELEASE",
+"route": "INTRAMUSCULAR",
+"strength": "351MG/2.25ML (156MG/ML)"
+},
+{
+"form": "SUSPENSION, EXTENDED RELEASE",
+"route": "INTRAMUSCULAR",
+"strength": "156MG/ML (156MG/ML)"
+},
+{
+"form": "SUSPENSION, EXTENDED RELEASE",
+"route": "INTRAMUSCULAR",
+"strength": "78MG/0.5ML (78MG/0.5ML)"
+},
+{
+"form": "SUSPENSION, EXTENDED RELEASE",
+"route": "INTRAMUSCULAR",
+"strength": "234MG/1.5ML (156MG/ML)"
+}
+]
+},
+{
+"app": "NDA220934",
+"brand": "Foundayo",
+"generic": "orforglipron",
+"sponsor": "Eli Lilly And Co",
+"kind": "efficacy supplement",
+"sub": "SUPPL-2",
+"class": "Efficacy",
+"date": "2026-12-11",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220934Orig1s002, s008ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "EQ 2.5MG BASE"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "EQ 14.5MG BASE"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "EQ 5.5MG BASE"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "EQ 0.8MG BASE"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "EQ 17.2MG BASE"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "EQ 9MG BASE"
+}
+]
+},
+{
+"app": "NDA215211",
+"brand": "Opfolda",
+"generic": "miglustat",
+"sponsor": "Amicus Therap Us",
+"kind": "efficacy supplement",
+"sub": "SUPPL-6",
+"class": "Efficacy",
+"date": "2026-12-11",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215211Orig1s006ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "CAPSULE",
+"route": "ORAL",
+"strength": "65MG"
+}
+]
+},
+{
+"app": "BLA761204",
+"brand": "Pombiliti Atga",
+"generic": "cipaglucosidase alfa-atga",
+"sponsor": "Amicus Therap Us",
+"kind": "efficacy supplement",
+"sub": "SUPPL-15",
+"class": "Efficacy",
+"date": "2026-12-11",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761204Orig1s015ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "105MG"
+}
+]
+},
+{
+"app": "NDA208573",
+"brand": "Venclexta",
+"generic": "venetoclax",
+"sponsor": "Abbvie",
+"kind": "efficacy supplement",
+"sub": "SUPPL-33",
+"class": "Efficacy",
+"date": "2026-12-11",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208573Orig1s033ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "100MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "10MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "50MG"
+}
+]
+},
+{
+"app": "BLA761479",
+"brand": "",
+"generic": "",
+"sponsor": "Novartis Pharms Corp",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 1 - New Molecular Entity",
+"date": "2026-12-14",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761479Orig1s000ltr.pdf",
+"label": "",
+"priority": "PRIORITY",
+"products": []
+}
+],
+"openfda_total": 78,
 "complete": true
 }
 }

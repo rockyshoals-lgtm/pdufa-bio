@@ -50,7 +50,10 @@ def clean_quote(q, d):
         return ""
     s = min(best, key=len)
     # a headline run glued together without punctuation: cut at the clause that carries the date
-    m = re.search(r"[^.;]{0,160}(?:PDUFA|action date|goal date)[^.;]{0,80}?" + r"\b\d{4}\b", s)
+    # (prefer the clause that runs on to the goal date, so "from September 27, 2026 to December 27, 2026" keeps its
+    # second date)
+    m = (re.search(r"[^.;]{0,160}(?:PDUFA|action date|goal date)[^.;]{0,80}?" + month + r"(?: \d{1,2},)? \d{4}", s)
+         or re.search(r"[^.;]{0,160}(?:PDUFA|action date|goal date)[^.;]{0,80}?" + r"\b\d{4}\b", s))
     if m and len(s) > 200:
         cut = m.group(0)
         if m.start() > 0 and not s[m.start() - 1].isspace():
@@ -58,8 +61,11 @@ def clean_quote(q, d):
         s = "…" + cut.strip(" ,;:(") if m.start() > 0 else cut.strip()
     # end the quotation at the date it is quoted for; anything after it (", following U.S.", a cash balance) is
     # another headline that happened to sit on the same line
-    dm = re.search(r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
-                   r"(?: \d{1,2},)? \d{4}", s)
+    # a quote can name two dates ("from September 27, 2026 to December 27, 2026"): end at the one that is the goal
+    # date, never at the earlier date, which would cut the quote before the fact it is quoted for
+    dms = list(re.finditer(r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
+                           r"(?: \d{1,2},)? \d{4}", s))
+    dm = next((x for x in dms if x.group(0).startswith(month)), dms[-1] if dms else None)
     if dm and len(s) - dm.end() > 1:
         s = s[:dm.end()] + "…"   # cut, not ended: never add punctuation the sponsor did not write
     hd = re.search(r"(Financial Results|Corporate Update|Business Update)[^.]*?(?=PDUFA)", s)

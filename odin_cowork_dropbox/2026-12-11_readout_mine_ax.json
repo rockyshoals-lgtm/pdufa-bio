@@ -1,0 +1,32 @@
+{
+ "_comment": "2026-12-11 (ET) OMW: new ONCY REO 033 February 2027 readout from the Dec 10 corporate update.",
+ "rows": [
+  {
+   "rid": "ax-01",
+   "status": "new",
+   "existing_row_id": null,
+   "supersedes_id": null,
+   "nct_id": null,
+   "ticker": "ONCY",
+   "company": "Oncolytics Biotech Inc.",
+   "drug": "Pelareorep + FOLFIRI + bevacizumab",
+   "indication": "Second-line RAS-mutant, microsatellite-stable metastatic colorectal cancer",
+   "trial": "REO 033 (randomized)",
+   "readout": "Expanded randomized clinical dataset",
+   "timing_stated": "mid-February 2027",
+   "precision": "month",
+   "window_start": "2027-02-01",
+   "window_end": "2027-02-28",
+   "source_url": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
+   "source_type": "press release",
+   "source_date": "2026-12-10",
+   "quote": "Report an expanded randomized clinical dataset in mid-February 2027, accompanied by an investor webinar.",
+   "date_quote": "Report an expanded randomized clinical dataset in mid-February 2027, accompanied by an investor webinar.",
+   "notes": "Dec 10, 2026 corporate update. Milestone table: February 2027 'Expanded randomized REO 033 clinical data and investor webinar'. Follows the January 2027 initial randomized observations (row readout_oncy_2026-12-31-pelareorep). Part A enrollment is still advancing per the same release; the release does not say which part the February data come from. Shown at month precision; 'mid-February' gives no day. Drug and indication carried from the January row (Sep 28, 2026 release); the Dec 10 release says only 'added to standard-of-care therapy' and 'KRAS-mutant, microsatellite stable metastatic colorectal cancer'.",
+   "origin": "mine 2026-12-11 ax",
+   "distinct_from": "readout_oncy_2026-12-31-pelareorep",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Independent check 2026-12-11: quote verbatim, Dec 10 dateline, milestone table lists February 2027 separately from January; month precision correct."
+  }
+ ]
+}

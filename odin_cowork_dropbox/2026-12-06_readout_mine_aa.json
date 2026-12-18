@@ -1,0 +1,32 @@
+{
+ "_comment": "Dec 5-6 2026 sweep: results reported by tracked companies; red-teamed against the company release (Agenus dropped: full release unreadable).",
+ "rows": [
+  {
+   "rid": "aa-01",
+   "status": "reported",
+   "existing_row_id": "readout_vstm_2026-12-05",
+   "supersedes_id": null,
+   "nct_id": "NCT07020221",
+   "ticker": "VSTM",
+   "company": "Verastem Oncology",
+   "drug": "VS-7375",
+   "indication": "Previously treated KRAS G12D-mutated metastatic NSCLC",
+   "trial": "TARGET-D-101 Phase 1/2",
+   "readout": "Updated NSCLC data (NACLC 2026)",
+   "reported_date": "2026-12-05",
+   "reported_headline": "VS-7375, a Potential Best-in-Class Oral KRAS G12D Inhibitor, Demonstrates Consistent Overall Response Rates in Patients with Previously Treated KRAS G12D-Mutated NSCLC in Data Presented at the IASLC/ASCO 2026 North America Conference on Lung Cancer",
+   "timing_stated": "BOSTON--(BUSINESS WIRE)--Dec. 5, 2026--",
+   "precision": "day",
+   "window_start": "2026-12-05",
+   "window_end": "2026-12-05",
+   "source_url": "https://investor.verastem.com/news-releases/news-release-details/vs-7375-potential-best-class-oral-kras-g12d-inhibitor",
+   "source_type": "press release",
+   "source_date": "2026-12-05",
+   "quote": "In the updated analysis, the confirmed overall response rate (cORR) was 46% (12/26), including two patients with 100% reduction in target lesions.",
+   "date_quote": "Dec. 5, 2026",
+   "notes": "FMP timestamp 2026-12-05 16:45 ET (Business Wire). Read from Verastem IR copy via fetch tool (returned in line fragments; spot-check wording). 600 mg QD monotherapy, data cutoff Nov 13, 2026; DCR 88% (23/26); late-breaking oral at NACLC26.",
+   "rt_verdict": "CONFIRMED",
+   "rt_reason": "Opened Verastem IR copy: headline, dateline \"BOSTON--(BUSINESS WIRE)--Dec. 5, 2026--\", quote (46% cORR 12/26) verbatim, TARGET-D-101 Phase 1/2, NCT07020221 printed, metastatic previously treated KRAS G12D NSCLC all match; delivers readout_vstm_2026-12-05."
+  }
+ ]
+}

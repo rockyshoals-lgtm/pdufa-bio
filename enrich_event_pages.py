@@ -200,9 +200,15 @@ def main():
             sent = str(f.get("sentence") or "").strip()
             tb = ""
             if sent:
+                # 2026-12-09: a sentence that joins facts from more than one release lists every source it quotes
+                # (`sources`: [{label, url}], in the order the sentence uses them); one source keeps source_url.
+                srcs = [x for x in (f.get("sources") or []) if isinstance(x, dict) and x.get("url")]
+                if not srcs and f.get("source_url"):
+                    srcs = [{"url": f["source_url"], "label": f.get("source_label") or "source"}]
+                links = "; ".join(f'<a href="{esc(x["url"])}" rel="noopener">{esc(x.get("label") or "source")}</a>'
+                                  for x in srcs)
                 tb = ('<!--TRIAL:BEGIN--><p class="sub" style="margin:10px 0 0">' + esc(sent)
-                      + (f' (<a href="{esc(f["source_url"])}" rel="noopener">{esc(f.get("source_label") or "source")}</a>)'
-                         if f.get("source_url") else "") + "</p><!--TRIAL:END-->")
+                      + (f" ({links})" if links else "") + "</p><!--TRIAL:END-->")
             if "<!--TRIAL:BEGIN-->" in doc:
                 doc2 = re.sub(r"<!--TRIAL:BEGIN-->.*?<!--TRIAL:END-->", lambda m: tb, doc, flags=re.S)
                 if doc2 != doc:

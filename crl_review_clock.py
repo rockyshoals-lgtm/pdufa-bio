@@ -51,8 +51,9 @@ EARLIER = re.compile(r"responses?\s+to\s+our\s+[^.]{0,80}?" + KIND + r"\s+letter
 # an amendment (or resubmission, or submission) and the earlier FDA letter it answered, as the letter pairs them
 NOUN = r"(?:amendments?|resubmissions?|submissions?)"
 ANSWERS = [
-    # "your amendment dated D[, received D], which constituted a complete response to our D action letter"
-    re.compile(NOUN + r"\s*,?\s+dated\s*:?\s+(" + DLIST + r")\s*,?\s*(?:received\s+" + D + r"\s*,?\s*)?which\s+constitut\w+"
+    # "your amendment dated D[, received D], which constituted a complete response to our D action letter", and
+    # (NDA 210168, Nov 23, 2026) "your amendment dated and received on June 3, 2026, which constituted ..."
+    re.compile(NOUN + r"\s*,?\s+dated\s*(?:and\s+received\s*)?(?:on\s*)?:?\s+(" + DLIST + r")\s*,?\s*(?:received\s+" + D + r"\s*,?\s*)?which\s+constitut\w+"
                r"\s+(?:a\s+|your\s+)?(?:complete\s+)?responses?\s+to\s+our\s+(" + DLIST + r")\s*,?\s*(" + KIND + r")\s+letters?",
                re.I),
     # "The April 9, 2015, submission constituted a complete response to our November 24, 2014, action letter", and

@@ -196,7 +196,13 @@ def main():
         y0, y1 = min(L["date"].year for L in ls), max(L["date"].year for L in ls)
         yrs = f"{y0}" if y0 == y1 else f"{y0} to {y1}"
         printed = collections.Counter(L["name"] for L in ls)
-        title = f"{short(shown, 52)} FDA Complete Response Letters ({len(ls)}) | pdufa.bio"
+        from title_fit import fit, short_company   # 2026-12-07: Bing cuts titles at 70
+        sc = short_company(shown)
+        title = fit([f"{shown} FDA Complete Response Letters ({len(ls)}) | pdufa.bio",
+                     f"{sc} FDA Complete Response Letters ({len(ls)}) | pdufa.bio",
+                     f"{sc} FDA Complete Response Letters ({len(ls)})",
+                     f"{sc} FDA CRLs ({len(ls)}) | pdufa.bio",
+                     f"{short(sc, 40)} FDA CRLs ({len(ls)}) | pdufa.bio"])
         desc = f"{len(ls)} FDA Complete Response Letters to {shown}, {yrs}, from the FDA's release: each letter, its application and the FDA's PDF."
         if len(desc) > 160:
             desc = (f"{len(ls)} FDA Complete Response Letters to {short(shown, 60)}, {yrs}, from the FDA's release, "

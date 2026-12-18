@@ -20,6 +20,7 @@ import json
 import os
 import re
 import sys
+import title_fit  # noqa: E402  (2026-12-07: titles fit Bing's 70 characters)
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -123,7 +124,10 @@ def main():
     n_crl = sum(1 for e in acts if e["kind"] == "Complete Response Letter")
     n_rec = sum(1 for e in acts if e["kind"] == "Drugs@FDA record")
     n_later = sum(1 for e in acts if e["announced"])
-    title = f"FDA Approval Letters: {n} FDA Decisions, Each Linked to the FDA's Own Record | pdufa.bio"
+    title = title_fit.fit([f"FDA Approval Letters: {n} FDA Decisions, Each Linked to the FDA's Own Record | pdufa.bio",
+                           f"FDA Approval Letters: {n} FDA Decisions, Each Linked to the FDA's Own Record",
+                           f"FDA Approval Letters: {n} FDA Decisions, Each Linked to the FDA Record",
+                           f"FDA Approval Letters: {n} Decisions, Each Linked to the FDA Record"])
     desc = (f"{n} FDA decisions tracked by pdufa.bio, each dated by the FDA's own record: {n_ap} approval "
             f"letter{'s' if n_ap != 1 else ''}, {n_no} FDA notice{'s' if n_no != 1 else ''}, {n_crl} released CRL{'s' if n_crl != 1 else ''}. Newest first, every letter linked.")
     if len(desc) > 158:

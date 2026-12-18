@@ -91,6 +91,11 @@ jobs:
             echo "::warning::newest main $(git rev-parse --short=9 FETCH_HEAD) changes this workflow; building $before, the tree these steps belong to (the next run builds the newest)"
           fi
 
+      # 2026-12-06 (red team): one Eastern "today" for the whole run. build_upcoming_csv.py, inject_copy_markdown.py and
+      # their tests read PDUFA_ET_DATE, so a run that crosses midnight Eastern cannot write one day and test another.
+      - name: "Pin today's Eastern date for the run"
+        run: echo "PDUFA_ET_DATE=$(TZ=America/New_York date +%F)" >> "$GITHUB_ENV"
+
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -648,6 +653,16 @@ jobs:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
         run: python readout_miner.py --source edgar --edgar-days 30 --edgar-docs 200
 
+      # 2026-12-06: each open PDUFA sponsor's cash, investments and single-quarter operating cash flow from its latest
+      # 10-Q/10-K, read from SEC XBRL company facts into _sponsor_cash.json. Advisory: if SEC cannot be read the last
+      # cache stays, every figure dated by its own filing. build_sponsor_cash.py (no flag) writes the pages below.
+      - name: "Sponsor cash from SEC XBRL company facts (advisory)"
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python build_sponsor_cash.py --fetch
+
       # 2026-11-20: 60 readout names read "TP-04 Kore Phase 2 Phase 2 topline" (program + trial + readout joined
       # with the shared phrase written twice), and every page built from the dataset showed it. Drop the second copy
       # of any phrase repeated back to back in a row name, after the writers above and before the first page that
@@ -697,6 +712,13 @@ jobs:
       - name: "Readouts: rebuild the estimated table from the dataset"
         run: python build_readout_forward.py
 
+      # 2026-12-15 (search plan red team): /readouts kept a static "Upcoming readouts per month" chart that charted
+      # past months as upcoming, and /devices listed 11 milestones with no source (href="#"), several already past.
+      # Drops that chart, states where each readout date comes from, and lists a device milestone only with an
+      # http(s) source and a window that has not passed (Eastern). No network. Guard: tests/test_readouts_devices_not_stale.py.
+      - name: "/readouts and /devices: no stale chart, no unsourced or past device rows"
+        run: python fix_readouts_devices_stale.py
+
       # /sls asserts that the 80th REGAL event has not been announced. That is a claim of absence,
       # so its date is advanced by EDGAR evidence, never by the clock. If SELLAS files anything
       # material this step exits non-zero, the date stays frozen, and the page keeps saying what it
@@ -735,6 +757,14 @@ jobs:
       - name: "SLS: apply recorded REGAL announcements to the tracker pages"
         run: python sls_resolution.py
 
+      # 2026-12-10: when the price vendor is down the SLS pages above are kept as built, and the rebuild
+      # step may not have run at all. Either way, a close older than six days is labeled as paused, never
+      # shown as the current one. No network; changes only that label and its note.
+      - name: "SLS: label a stale close as paused"
+        run: |
+          python build_sls_hub.py --mark-stale
+          python build_sls_deepdive.py --mark-stale
+
       - name: "SLS: flag for manual review (material filing found)"
         if: steps.sls.outcome != 'success'
         run: echo "::warning::SELLAS filed something material. /sls dates were NOT advanced. Review the filing and update _sls_verified_through.json."
@@ -767,6 +797,12 @@ jobs:
       # job is the definition. Marker-bounded; leaves the citable timing sentence alone.
       - name: "/learn/what-is-a-pdufa-date: five-section structure"
         run: python build_learn_pdufa_structure.py
+
+      # 2026-12-15 (search plan B3): Google's four "People also ask" questions answered on the explainer, each
+      # under its own H2 with the primary source linked (PDUFA VII letter, 21 CFR 314.110, 21 CFR 314.430).
+      # Marker-bounded (PAA), right after the LEARN5 block; also mirrors the four into the page's FAQPage.
+      - name: "/learn/what-is-a-pdufa-date: People also ask answers"
+        run: python build_learn_pdufa_paa.py
 
       # Audit 09-05 (0800 slot) P2-8: API `outcome` null on every Reported readout while the
       # pages stated the result. Derived from the row's own verified review sentence, house
@@ -1046,7 +1082,7 @@ jobs:
       # hand-sourced trial sentence/description from _event_trial_facts.json. Then the row's url and
       # its calendar row follow event_pages.resolve() (the page that states the row's date).
       - name: "Pending event pages: Event schema, sibling links, trial facts; urls follow the page"
-        run: python enrich_event_pages.py && python partner_event_pages.py && python sync_event_urls.py && python inject_event_page_source.py
+        run: python enrich_event_pages.py && python partner_event_pages.py && python sync_event_urls.py && python inject_event_page_source.py && python inject_event_names.py
 
       # PDUFA dates move. build_pdufa_event_pages never overwrites an existing page (the
       # hand-grown ones carry story cards worth keeping), so a moved date used to leave the page
@@ -1196,8 +1232,11 @@ jobs:
 
       # Bing flagged both of these on /sls. Runs before the final sitemap because titles and
       # descriptions are real page content, so a change to them should advance lastmod.
+      # 2026-12-14 (OMW search pass): upcoming /pdufa/ pages written before the Dec 11 event_desc fix still showed a
+      # clipped description ("... each." / "red blood cell t)"). Rewritten from the row with the builder's own
+      # event_desc. Guard: tests/test_event_page_descriptions.py.
       - name: "Fit titles and meta descriptions to what a search result shows"
-        run: python fix_meta_lengths.py
+        run: python fix_event_descriptions.py && python fix_meta_lengths.py
 
       - name: Normalise navigation (one nav, site-wide)
         run: python rebuild_nav.py && python inject_mobile_nav.py
@@ -1285,6 +1324,12 @@ jobs:
       - name: "Event links go to the event's own page (one page per event)"
         run: python retarget_event_links.py
 
+      # 2026-12-08 (SEO thread): a decided /pdufa/ page drops off every date list and was left with no inbound link
+      # but /sitemap (16 such orphans). Each decision page links back to the event page its decided banner names.
+      # After retarget_event_links.py (event pages' own URLs), before the sitemap. tests/test_decision_links_event_page.py.
+      - name: "Decision pages link back to their PDUFA date page"
+        run: python link_decision_event_page.py
+
       # 2026-11-18 (design red team, change 5): every link to a decision page whose outcome was inferred from the price
       # move, or whose page cites no source, carries an "Inferred" or "Unsourced" badge wherever it is listed. After
       # every writer of those lists (archive, calendar, hubs, drug pages, /sitemap). tests/test_provenance_badges.py.
@@ -1322,11 +1367,27 @@ jobs:
       - name: "Event and drug pages: how long after the source pdufa.bio posted it"
         run: python build_post_speed.py --only pages
 
+      # 2026-12-06: a "Copy as Markdown" note on each open PDUFA event page (drug, goal day or window, status, sourced
+      # application type and filed indication, primary source, canonical URL, "Source: pdufa.bio"), from the same
+      # records as /calendar/upcoming-pdufa.csv. After every event-page writer. tests/test_copy_markdown.py.
+      # 2026-12-09 (David: "Build calendar downloads"): /calendar/pdufa.ics, a free feed of PDUFA goal dates (one event
+      # per application, so a moved date updates in place and a decision shows its outcome), plus an event.ics and an
+      # "Add to calendar" block on each open /pdufa page. Runs after Copy as Markdown and sponsor cash (its block sits after the Markdown one).
+      # tests/test_pdufa_ics.py.
+      - name: "Event pages: Copy as Markdown, Add to calendar and sponsor cash from SEC filings"
+        run: python inject_copy_markdown.py && python build_sponsor_cash.py && python build_pdufa_ics.py
+
       # 2026-11-27: the every-minute news watch (Vercel cron, api/cron/news-watch.mjs) listens for the rows armed in
       # this run's dataset (api/_watch_armed.mjs), and its "Just in" banner loads on the home page and every armed
       # PDUFA page. After the last dataset and page writers. tests/test_live_watch.py.
       - name: "Every-minute news watch: what to listen for, and the Just in banner"
         run: python build_watch_armed.py && python inject_live_banner.py
+
+      # 2026-12-06 (SEO): a link to a URL vercel.json redirects (/ticker/SLS -> /sls, /ticker/VKTX -> /vktx, a
+      # retired /drug alias) goes straight to the page that serves, and a redirect never points at another redirect.
+      # After the last link writer, before the sitemap. tests/test_no_links_through_redirects.py.
+      - name: "Internal links skip redirects (one hop at most)"
+        run: python unredirect_internal_links.py
 
       - name: Regenerate sitemap after normalisers (picks up newly indexable pages)
         run: python build_sitemap.py
@@ -1350,6 +1411,11 @@ jobs:
       - name: "NewsArticle schema on decision pages (datePublished, isBasedOn)"
         run: python inject_decision_article_schema.py
 
+      # 2026-12-12: a page recording two same-day approvals (JNJ-2026-12-10, TECVAYLI and TALVEY) gets plural verbs.
+      # Last of the decision-page writers, so the singular templates above cannot put "was approved" back.
+      - name: "Plural verbs on two-drug decision pages"
+        run: python fix_plural_decision_subjects.py
+
       - name: "Quarantine: hold each lead's own row and pages at the last commit; held_since into build-info"
         run: python quarantine_leads.py apply
 
@@ -1366,6 +1432,13 @@ jobs:
       # Build it once more from the final dataset so the two always agree.
       - name: "/llms.txt again, from the final dataset (after held rows are restored)"
         run: python build_llms_txt.py
+
+      # 2026-12-06 (red team): /calendar/upcoming-pdufa.csv and the event pages' Copy as Markdown notes again, from the
+      # final dataset. fix_dead_internal_links.py rewrites dataset URLs after the first write, and the quarantine puts
+      # each held row and page back as last published; tests/test_upcoming_csv.py and test_copy_markdown.py recompute
+      # both. Idempotent.
+      - name: "Upcoming-PDUFA CSV and Copy as Markdown again, from the final dataset"
+        run: python build_upcoming_csv.py && python inject_copy_markdown.py && python build_sponsor_cash.py && python build_pdufa_ics.py
 
       # 2026-11-27: the FDA label record on each approval page matches its page to the dataset, which later steps
       # (fix_dead_internal_links.py, the held-row quarantine) can still change. Write it once more from the final
@@ -1385,6 +1458,24 @@ jobs:
         run: |
           python recheck_upcoming_dates.py > recheck.txt 2>&1 || echo "*** DATE RECHECK NEEDS A HUMAN - the re-check exited with an error (above) ***" >> recheck.txt
           cat recheck.txt
+
+      # 2026-12-06: the publish gate (tests/test_pdufa_publish_gate.py) requires each open PDUFA row's
+      # application-type and filed-indication quotes; this re-reads their pages and says if a quote is gone.
+      # Advisory: a sponsor site that blocks the build server confirms nothing and is listed, not failed.
+      - name: "Re-read open PDUFA rows' application-type and indication quotes (advisory)"
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: |
+          python pdufa_evidence.py --verify > evidence.txt 2>&1 || echo "*** PDUFA EVIDENCE NEEDS A HUMAN - the re-read exited with an error (above) ***" >> evidence.txt
+          cat evidence.txt
+
+      # 2026-12-15 (David: "Yes, add it" to Google Analytics). Puts the GA4 tag on every public page when
+      # analytics_config.json has a measurement ID (none on /account), takes it off when the ID is empty, and
+      # rebuilds /privacy to say which. Last, so pages rebuilt above get it too. Guard: tests/test_analytics_tag.py.
+      - name: "Google Analytics tag and /privacy, from analytics_config.json"
+        run: python inject_analytics.py
 
       - name: CI guards — BLOCK the run (no commit, no deploy) if any hard-fails
         env:
@@ -1455,6 +1546,7 @@ jobs:
           grep -q "READOUT NEEDS VERIFICATION" readouts.txt 2>/dev/null && NEED=1
           grep -q "READOUT WATCH:" readouts_watch.txt 2>/dev/null && NEED=1
           grep -q "DATE RECHECK NEEDS A HUMAN" recheck.txt 2>/dev/null && NEED=1
+          grep -q "PDUFA EVIDENCE NEEDS A HUMAN" evidence.txt 2>/dev/null && NEED=1
           if [ "$NEED" = "1" ]; then
             {
               echo "The server-side rebuild found item(s) needing primary-source verification before publishing."
@@ -1474,6 +1566,8 @@ jobs:
               echo; echo "## Date re-check — open dates due in 30 days that could not be confirmed automatically"
               echo "(re-open the source, then record_date_check.py; the date guard blocks once a row is 14 days out)"
               echo '```'; cat recheck.txt 2>/dev/null || echo "(not run)"; echo '```'
+              echo; echo "## PDUFA evidence re-read -- an application-type or filed-indication quote is no longer on its page"
+              echo '```'; cat evidence.txt 2>/dev/null || echo "(not run)"; echo '```'
             } > issue.md
             # 2026-11-18: the "reconciliation" label never existed in this repo, so every create failed
             # ("could not add label") and no review issue was ever opened. No label now, and one open
@@ -1517,6 +1611,7 @@ jobs:
           git add pdufa_site_src
           git reset -q -- 'pdufa_site_src/*.bak*' 'pdufa_site_src/**/*.bak*' 2>/dev/null || true
           git add runup_study_stats.json pdufa_runup_bifrost_v2.csv runup_study_exclusions.json runup_t120_short.json _sitemap_lastmod.json _decision_published.json _decision_first_recorded.json _crl_first_seen.json _crl_letter_slugs.json _row_history.json
+          git add _sponsor_cash.json 2>/dev/null || true   # 2026-12-06: SEC cash cache, so a day SEC is unreadable still shows the last read
           git add -f _readout_early_leads.json 2>/dev/null || true   # 2026-11-27: early sponsor results releases for future registry windows (leads to verify, never published)
           git add -f runup_study_excluded.csv   # .gitignore has *.csv; this one is the study's audit trail of removed rows
           git add -f pdufa_site_src/crl/data/crl-letters.csv 2>/dev/null || true   # *.csv is ignored; the CRL dataset download

@@ -102,7 +102,7 @@ def main():
     second_released = later[-1] if later else None
 
     pdf = "https://download.open.fda.gov/crl/" + case["letter_file"]
-    title = "Capricor Deramiocel CRLs: FDA Letter vs. Company Statements | pdufa.bio"
+    title = "Capricor Deramiocel CRLs: FDA Letter vs. Company Words | pdufa.bio"   # 2026-12-07: <=70
     desc = ("Capricor's two CRLs for deramiocel (BLA 125842): the FDA's words beside the company's, a dated "
             "timeline in ET, and closes around each step.")
     B = []

@@ -1,0 +1,17 @@
+[
+ {
+  "ticker": "VNDA",
+  "date": "2026-12-11",
+  "outcome": "CRL",
+  "no_prices": true,
+  "drug": "Quimilza (imsidolimab)",
+  "indication": "Generalized pustular psoriasis (GPP)",
+  "company": "Vanda Pharmaceuticals",
+  "cap": "Micro",
+  "headline": "Vanda Pharmaceuticals announced on December 11, 2026 that the FDA issued a complete response letter for its imsidolimab (Quimilza) BLA in generalized pustular psoriasis.",
+  "h1": "Quimilza (imsidolimab) <span class=\"g\">complete response letter for GPP</span>: announced Dec 11, 2026",
+  "pdufa_note": "Vanda Pharmaceuticals announced on December 11, 2026 that the FDA issued a complete response letter for its imsidolimab (Quimilza) BLA in generalized pustular psoriasis (<a href=\"https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-quimilza-citing-third-party-manufacturing-issues-302964913.html\" rel=\"noopener\" style=\"color:#e3ba5e\">Vanda Pharmaceuticals release, December 11, 2026</a>). Vanda had disclosed a PDUFA target action date of December 12, 2026 (<a href=\"https://www.sec.gov/Archives/edgar/data/1347178/000162828026053308/vnda8-k852026exhibit991.htm\" rel=\"noopener\" style=\"color:#e3ba5e\">Vanda 8-K, August 5, 2026</a>), so the announcement came 1 day before the December 12, 2026 goal date. The FDA's own record of the action day had not been read when this page was published, so no early or late margin is given yet. Per Vanda, the letter cites two manufacturing-related issues at a third-party manufacturing facility: deficiencies identified during an FDA inspection of the facility, and additional validation of the vial capping and crimping process to demonstrate container closure integrity. Vanda states the letter identifies no deficiencies relating to clinical efficacy or safety, and that it intends to address the issues and pursue approval.",
+  "source": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-quimilza-citing-third-party-manufacturing-issues-302964913.html",
+  "source_label": "Vanda Pharmaceuticals release, December 11, 2026"
+ }
+]

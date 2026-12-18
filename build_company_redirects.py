@@ -79,6 +79,14 @@ def main():
                           "permanent": True})
     cfg = json.load(io.open(VJ, encoding="utf-8"))
     kept = [r for r in cfg.get("redirects", []) if not str(r.get("source", "")).startswith("/company/")]
+    # 2026-12-06: a ticker hub can itself be redirected (/ticker/VKTX -> /vktx); point straight at the page that
+    # serves so /company/viking is one hop, not a chain (unredirect_internal_links.py guards the same rule).
+    from unredirect_internal_links import final, redirect_map
+    red = redirect_map({"redirects": kept})
+    for r in redirects:
+        fin = final(r["destination"], red)
+        if fin:
+            r["destination"] = fin
     cfg["redirects"] = kept + redirects
     io.open(VJ, "w", encoding="utf-8").write(json.dumps(cfg, indent=1, ensure_ascii=False) + "\n")
     print(f"company redirects: {len(redirects)} written, {len(skipped)} ambiguous skipped")

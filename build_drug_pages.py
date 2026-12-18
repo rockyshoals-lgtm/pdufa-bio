@@ -130,6 +130,23 @@ def paren_rescue(raw):
     return None
 
 
+# Red team 2026-12-11: known all-capitals product suffixes after a mixed-case brand ("Opdivo QVANTIG",
+# "Invega HAFYERA") are separate FDA products, never trials, so they are exempt by name.
+TRIAL_TAIL = re.compile(
+    r"^(?!(?:FASPRO|QVANTIG|HAFYERA|TRINZA|ASIMTUFII|HYBREZA|HYTRULO|QLEX|IQLIK|AEROSPHERE|VELO|VialDx|ARIA|ZUNOVO|HYLECTA|HYCELA)$)(?![IVXL]+$)(?:"
+    r"global|subcutaneous|photo"
+    # 2026-12-11 second pass: study vocabulary that CORE kept as a "second word" ("suzetrigine Two Phase 3 studies",
+    # "revumenib Publication of ...", "epcoritamab alone or with ...").
+    r"|(?i:monotherapy|alone|combinations?|potentially|investigator-sponsored|translational|publication|two|clinical"
+    r"|therapy)"
+    r"|(?!COVID-)[A-Z]{4,}-(?:[A-Z]{2,}|\d{1,3})|[A-Z]{3}-\d{1,2}|[A-Z]-[A-Z]{3,}\d?|[A-Z][a-z]+-[A-Z]{3,}"
+    r"|\d[A-Z]{3,}(?:-\d+)?|[A-Z]{5,}\d{0,2}|[A-Z]{4}"
+    r"|(?![A-Za-z]*(?:Pen|Star|Click|Ject|Cite|Touch|Pro)$)(?=[A-Za-z]*[a-z][A-Z])[A-Za-z]{5,}|[A-Z]{3,}[a-z]{3,})$")
+
+REGIMEN_WORDS = {"monotherapy", "combination", "combo", "adjuvant", "neoadjuvant", "maintenance",
+                 "intravesical", "and", "therapy"}
+
+
 def clean_name(raw, rescue=True):
     """The drug's CORE name, or None if this string does not confidently name a drug.
 
@@ -186,11 +203,43 @@ def clean_name(raw, rescue=True):
     inner = paren.strip(" ()")
     if inner and inner.isupper() and len(inner) >= 4 and "-" not in inner:
         paren = ""
+    # 2026-12-09 red team: a parenthetical made only of regimen or setting words is not a generic
+    # name. "selinexor (monotherapy)" won the display-name contest (lower-case parenthetical) and
+    # titled the page "selinexor (monotherapy) PDUFA Date: Jun 28, 2027" while that PDUFA is for
+    # selinexor plus ruxolitinib. A fixed word list, never a free token.
+    if inner and set(re.findall(r"[a-z-]+", inner.lower())) <= REGIMEN_WORDS:
+        paren = ""
+    # 2026-12-11 (OMW): "(Phase 3)" and "(Phase 3, global)" are the event's stage, never a generic name.
+    if inner and re.search(r"\bphase\b", inner, re.I):
+        paren = ""
     s = (m.group(1) + paren).strip()
     # "CALQUENCE plus venetoclax", "Keytruda and ...", "Opdivo in ...": CORE's two words end on the
     # connector, which published /drug/calquence-plus and /drug/keytruda-and (red team 2026-11-01).
     # The drug is the first word; the connector and everything after it is regimen description.
     s = re.sub(r"^(\S+)\s+(?:plus|and|with|in|or|for|vs\.?)$", r"\1", s, flags=re.I)
+    # 2026-12-11 (OMW): CORE's second word is often the TRIAL, not the drug: "ABS-201 HEADLINE", "mavorixafor
+    # 4WARD", "budoprutug PrisMN", "OV329 global". 97 such pages sat beside the drug's own page (/drug/abs-201-headline,
+    # /drug/budoprutug-global next to /drug/budoprutug), splitting one drug's catalysts across URLs. The second word is
+    # dropped when it is a study scope word or has a trial name's shape (capitals of five or more, a digit before
+    # capitals, or capitals after lower case). A first word written all in capitals is an FDA brand ("DARZALEX
+    # FASPRO", "LEQEMBI IQLIK", "BREZTRI AEROSPHERE"), whose second word is part of the product name, so it is kept.
+    # A trailing parenthetical then describes the trial ("VELA-TEEN (adolescent HS)") and goes with it, unless it is a
+    # single lower-case generic name. A second word that repeats the first as its prefix ("DISC-3405 DISC-3405-102")
+    # is a study number.
+    m2 = re.match(r"^(\S+)\s+(\S+)(\s*\([^()]*\))?$", s)
+    if (m2 and not re.fullmatch(r"[A-Z]+", m2.group(1)) and m2.group(1).lower() not in {"oral", "novel", "topical", "inhaled"}
+            and (TRIAL_TAIL.match(m2.group(2)) or m2.group(2).lower().startswith(m2.group(1).lower() + "-"))):
+        keep = m2.group(3) or ""
+        # Kept only when it reads as a generic name (an INN stem) or a brand ("TTFields therapy (Optune)"), never a
+        # population or design word ("(adolescents)", "(registrational)").
+        inner2 = keep.strip(" ()")
+        if not (re.fullmatch(r"[a-z]+(?:mab|cept|nib|tide|ase|sen|gene|cel|stat|vir|lisib|gliflozin|parin|mycin)"
+                             r"(?:-[a-z]{4})?", inner2) or re.fullmatch(r"[A-Z][a-z]{3,}", inner2)):
+            keep = ""
+        s = m2.group(1) + keep
+    # The FDA's four-letter suffix is not part of the drug: "luspatercept-aamt (Reblozyl)" is luspatercept. Named
+    # exactly, because a biosimilar's suffix (denosumab-bbdz, Wyost) marks a different product (red team).
+    s = re.sub(r"^(luspatercept)-aamt\b", r"\1", s)
     words ={w.lower() for w in re.findall(r"[A-Za-z][A-Za-z-]*", s)}
     first = re.split(r"[\s(-]", s, maxsplit=1)[0].lower()
     if first in TRIAL_WORDS or s.lower() in TRIAL_WORDS:
@@ -342,6 +391,13 @@ def main():
     _ann = {}
     _ANN_RX = re.compile(r"FDA action day (?:not yet posted|not found in a public FDA record)")
 
+    def _px_tail(key):
+        """2026-12-11: a decision page built with no_prices (price feed down) has no share-price reaction yet."""
+        pp = os.path.join(SITE, "fda-decision", "-".join(key), "index.html")
+        doc = open(pp, encoding="utf-8", errors="replace").read() if os.path.exists(pp) else ""
+        return ("; its share-price chart is added once daily closes load." if "closes through the decision day are not "
+                "loaded yet" in doc else " and the measured share-price reaction.")
+
     def ann_only(tk, day):
         k = f"{tk}-{day}"
         if k not in _ann:
@@ -395,6 +451,11 @@ def main():
         ttl_ = html.unescape(re.sub(r"\s+", " ", tm_.group(1))).strip()
         m1, m2 = T1.match(ttl_), T2.match(ttl_)
         drug_ = m1.group(4) if m1 else (m2.group(3) if m2 else "")
+        # 2026-12-07: the decision title is fitted to 70 characters and may carry a shorter name; the name this source
+        # keys drug pages on is kept beside it (rewrite_decision_snippets.py), so a fitted title renames nothing
+        _kn = re.search(r"<!--TITLEDRUG:(.*?)-->", doc_)
+        if not drug_ and _kn and re.match(r"^.+?\s+(?:Approved|CRL|Withdrawn)\b", ttl_):   # where the title form read one
+            drug_ = html.unescape(_kn.group(1)).strip()
         if not drug_:
             # ANSWER-FORMAT titles (rewrite_decision_snippets.py, 2026-09-02):
             # "{drug} Approved Aug 19, 2026, 4 Days Early | RARE FDA Decision | pdufa.bio".
@@ -403,8 +464,9 @@ def main():
             # because a drug that vanishes from the data loses its page BY DESIGN. The
             # prune was correct; the parser was blind. Never let a title-format change
             # starve this source again without test_corpus_floor.py catching it.
+            # 2026-12-07: a title fitted to 70 characters may end at "| TK FDA Decision" or "| TK FDA"
             m3 = re.match(r"^(.+?)\s+(?:Approved|CRL|Withdrawn)\b.*\|\s*[A-Z]{1,6} "
-                          r"FDA Decision\s*\|", ttl_)
+                          r"FDA(?: Decision)?\s*(?:\||$)", ttl_)
             drug_ = m3.group(1).strip() if m3 else ""
             if drug_.lower() in ("price-only", "source-verified", "primary-sourced",
                                  "the application under review"):
@@ -429,6 +491,11 @@ def main():
             _ar["_d"] = {"fda_action_date": _fd}
         arch_rows.append(_ar)
     print(f"archive source: {len(arch_rows)} decided rows with a parseable drug name")
+    # 2026-12-09 red team: "No FDA decision for XPOVIO (selinexor) is in our archive yet" read as
+    # "never approved" for drugs approved before the archive begins (XPOVIO 2019, Reblozyl 2019).
+    # The answers now say where the archive starts and name the FDA's own record.
+    _ad = sorted(str(r.get("d") or "") for r in arch_rows if re.match(r"\d{4}-\d{2}-\d{2}$", str(r.get("d") or "")))
+    ARCH_START = pretty(_ad[0], "month") if _ad else ""
 
     # THIRD SOURCE (audit 2026-08-18c): curated under-review rows. AI grounding queries cite us
     # for drugs with a live FDA application but NO public action date ("pdufa date for
@@ -474,6 +541,11 @@ def main():
     drugs = {}
     rejected = []
     for r in rows + arch_rows + manual_rows:
+        # 2026-12-11 (OMW): a conference row names a meeting, never a drug. CORE cut "Heart Rhythm Society Annual
+        # Meeting" to "Heart Rhythm" before ORG_WORDS could see "Society", and ten meetings had drug pages
+        # (/drug/heart-rhythm, /drug/escmid-global, /drug/j-p-morgan ...); they 301 to their conference pages.
+        if str(r.get("type") or "") == "Conference":
+            continue
         name = clean_name(r.get("name"))
         if not name:
             if str(r.get("name") or "").strip():
@@ -510,6 +582,12 @@ def main():
         d = drugs.setdefault(slug, {"name": name, "rows": []})
         if brand_alias:
             d["brand_alias"] = brand_alias
+            # Red team 2026-12-08: the same merge also catches a generic name or INN on rows still
+            # in trials ("anitocabtagene autoleucel (anito-cel)", "naxtarubicin (annamycin)"), and
+            # the page called each "the brand name ... since FDA approval". A lower-case name is
+            # never called a brand; the About block also needs a decided row (see below).
+            if not brand_alias[:1].islower() and not re.search(r"\d", brand_alias):
+                d["alias_is_brand"] = True
         cur_has = "(" in d["name"] and re.search(r"\([^)]*[a-z]", d["name"])
         new_has = "(" in name and re.search(r"\([^)]*[a-z]", name)
         if (new_has and not cur_has) or (bool(new_has) == bool(cur_has) and len(name) > len(d["name"])):
@@ -595,6 +673,16 @@ def main():
         pend_inds = [i for i in inds if i not in ap_inds and not any(
             (r.get("_d") or {}).get("indication") == i and str(r.get("st")) in ("Decided", "Withdrawn")
             for r in rs)]
+        # 2026-12-06 red team (/drug/povetacicept): "Indications under review: Generalized myasthenia
+        # gravis; IgA nephropathy" -- the BLA is IgA nephropathy only; gMG came from a Phase 2 readout
+        # row. Only an indication on a pending PDUFA (or AdComm / manual under-review) row is under FDA
+        # review; an indication seen only on readout or conference rows is in clinical trials.
+        def _rev_row(r):
+            return (str(r.get("type") or "").upper() in ("PDUFA", "ADCOMM")
+                    or str(r.get("st") or "").lower() == "under review")
+        rev_inds = [i for i in pend_inds if any(
+            (r.get("_d") or {}).get("indication") == i and _rev_row(r) for r in rs)]
+        dev_inds = [i for i in pend_inds if i not in rev_inds]
         _art = lambda w: "an" if str(w)[:1].lower() in "aeiou" else "a"  # noqa: E731
 
         events = []
@@ -792,7 +880,16 @@ def main():
         # ABOUT: only fields we actually hold. The audit's ask was 400-600 words; the ceiling on
         # honest length is the data, so every sentence below is a held fact and none is filler.
         about = []
-        if d.get("brand_alias") and not d.get("marketed_as"):
+        _alias_decided = any(str(x.get("st") or "") == "Decided" for x in d.get("rows", []))
+        if os.environ.get("ALIAS_DEBUG") and d.get("brand_alias"):
+            print("ALIAS", slug, "|", d["brand_alias"], "|", d.get("alias_is_brand"), _alias_decided)
+        if d.get("brand_alias") and not d.get("marketed_as") and not d.get("alias_is_brand"):
+            about.append(f"{esc(d['brand_alias'])} is another name for {esc(slug)}; "
+                         f"this page tracks both names.")
+        elif d.get("brand_alias") and not d.get("marketed_as") and not _alias_decided:
+            about.append(f"{esc(d['brand_alias'])} is the brand name of {esc(slug)}; "
+                         f"this page tracks both names.")
+        elif d.get("brand_alias") and not d.get("marketed_as"):
             about.append(f"{esc(d['brand_alias'])} is the brand name of {esc(slug)} "
                          f"(the name it carries since FDA approval); this page tracks both names.")
         if d.get("marketed_as"):
@@ -804,9 +901,12 @@ def main():
             about.append(f"FDA approval{'s' if len(ap_inds) > 1 else ''} tracked on pdufa.bio: "
                          + "; ".join(esc(_ap_txt(i)) for i in ap_inds[:3])
                          + ". Earlier approvals may not be listed here; the FDA label is the full record.")
-        if pend_inds:
-            about.append(f"Indication{'s' if len(pend_inds) > 1 else ''} under review: "
-                         + "; ".join(esc(i) for i in pend_inds[:3]) + ".")
+        if rev_inds:
+            about.append(f"Indication{'s' if len(rev_inds) > 1 else ''} under FDA review: "
+                         + "; ".join(esc(i) for i in rev_inds[:3]) + ".")
+        if dev_inds:
+            about.append(("Also in clinical trials for: " if rev_inds or ap_inds else "In clinical trials for: ")
+                         + "; ".join(esc(i) for i in dev_inds[:3]) + ".")
         if comps:
             about.append(f"Sponsor: {esc(', '.join(comps[:2]))}"
                          + (f" ({esc(', '.join(tks))})" if tks else "") + ".")
@@ -816,7 +916,7 @@ def main():
             _rv, _rr = revs[-1]
             _lab = ("Approval record" if str(_rr.get("st")) == "Decided" and str(_rr.get("oc")) == "Approved"
                     else "Decision record" if str(_rr.get("st")) == "Decided" else "Review status")
-            about.append(f"{_lab}: {esc(_rv)}")
+            about.append(f"{_lab}: {esc(_rv)}" + ("" if _rv.rstrip().endswith((".", "!", "?")) else "."))
         # COMMON MISSPELLING (2026-08-24). "daraonrasib" -- the x dropped -- drives 47 Bing
         # impressions at position 7.26 with zero clicks and 14 AI citations at 8.43% share, and
         # the string appeared NOWHERE on the page that should own it, so neither an engine nor a
@@ -861,6 +961,18 @@ def main():
                 a1 = (f"The next tracked catalyst for {name} is a {n0.get('type', 'catalyst')} "
                       f"{'on' if (n0.get('dp') or 'day') == 'day' else 'in'} "
                       f"{pretty(n0['d'], n0.get('dp') or 'day')}.")
+                # 2026-12-09 (Bing AI citations: "anitocel fda approval" 17.6% share): when a
+                # readout comes first, the question still asks about the FDA decision, so name the
+                # PDUFA date too. Only a dated PDUFA row qualifies; an undated "under review" row
+                # has no date to state.
+                pd_up = next((r for r in up[1:]
+                              if str(r.get("type") or "").upper() == "PDUFA" and r.get("d")
+                              and str(r.get("st") or "").lower() != "under review"), None)
+                if pd_up:
+                    a1 += (f" Its PDUFA date, the FDA's goal date to decide on the application, "
+                           f"{'is' if (pd_up.get('dp') or 'day') == 'day' else 'falls in'} "
+                           f"{pretty(pd_up['d'], pd_up.get('dp') or 'day')}; the agency can act "
+                           f"earlier or extend it.")
         else:
             just = [confirmed[r["id"]] for r in rs if r.get("id") in confirmed]
             if just:
@@ -882,16 +994,17 @@ def main():
                 a2 = (("The FDA's approval of the application" if oc == "Approved"
                        else "A Complete Response Letter") +
                       f" was announced on {pretty(_dday(last))}; the FDA's action day is not yet on a public "
-                      f"FDA record. The decision page carries the announcement and the measured share-price "
-                      f"reaction.")
+                      f"FDA record. The decision page carries the announcement" + _px_tail(_dkey(last)))
             else:
                 a2 = (f"On {pretty(FAD.get(_dkey(last), _dday(last)))} the FDA "
                       + ("approved the application" if oc == "Approved"
                          else "issued a Complete Response Letter") +
-                      f". The decision page carries the source document and the measured share-price "
-                      f"reaction.")
+                      f". The decision page carries the source document" + _px_tail(_dkey(last)))
         else:
-            a2 = f"No FDA decision for {name} is in our archive yet."
+            a2 = (f"No FDA decision for {name} is in pdufa.bio's decision archive, which begins in "
+                  f"{ARCH_START}. Earlier approvals are not listed here; the FDA's Drugs@FDA database "
+                  f"is the full record." if ARCH_START else
+                  f"No FDA decision for {name} is in our archive yet.")
         # 2026-08-12 audit: 2 Q&A per page = ~620 answerable queries across the index; 5-6 makes
         # it 1,800+ with zero new pages. Each extra question exists ONLY when we hold the fact --
         # a skipped question is honest, an empty answer is not.
@@ -901,12 +1014,16 @@ def main():
             if ap_inds:
                 _ap0 = "; ".join(_ap_txt(i) for i in ap_inds[:2])
                 _parts.append("FDA-approved " + ("" if _ap0.startswith("to ") else "for ") + _ap0)
-            if pend_inds:
-                _parts.append(f"under review or in development for " + "; ".join(pend_inds[:2]))
+            if rev_inds:
+                _parts.append("under FDA review for " + "; ".join(rev_inds[:2]))
+            if dev_inds:
+                _parts.append("in clinical trials for " + "; ".join(dev_inds[:2]))
             qa.append((f"What is {name} used for?",
                        f"In our records {name} is " + ", and ".join(_parts) + "."
                        + (" Other approved uses may not be tracked here; the FDA label is the full record."
-                          if ap_inds else "")))
+                          if ap_inds else
+                          f" FDA approvals before {ARCH_START} are not tracked here; Drugs@FDA is the full "
+                          f"record." if ARCH_START else "")))
         if comps:
             qa.append((f"Who makes {name}?",
                        f"{', '.join(comps[:2])}"
@@ -930,10 +1047,16 @@ def main():
                       f"cite a source.")
             else:
                 cd = max(dec_rows, key=_dday)
-                a5 = (f"Not in our records. The FDA issued a Complete Response Letter on "
-                      f"{pretty(FAD.get(_dkey(cd), _dday(cd)))}"
+                # 2026-12-11 red team (/drug/phenylephrine-hydrochloride): "Not in our records" read as a
+                # statement about the molecule, which other sponsors' applications have approved. Scope the
+                # answer to the application tracked here and point to Drugs@FDA for the rest.
+                a5 = (f"The application tracked here was not approved: the FDA issued a Complete Response "
+                      f"Letter on {pretty(FAD.get(_dkey(cd), _dday(cd)))}"
                       + (f"; the next tracked catalyst is "
-                         f"{pretty(up[0]['d'], up[0].get('dp') or 'day')}." if up else "."))
+                         f"{pretty(up[0]['d'], up[0].get('dp') or 'day')}." if up else ".")
+                      + " Approvals of other applications for this ingredient, by this sponsor or others"
+                      + (f", including approvals before {ARCH_START}," if ARCH_START else ",")
+                      + " are not tracked here; Drugs@FDA is the full record.")
             qa.append((f"Has {name} been approved by the FDA?", a5))
         qa.append(("Where does this data come from?",
                    "FDA announcements, sponsor press releases and SEC filings. Each FDA decision links its "
@@ -964,13 +1087,35 @@ def main():
                 + "<h2>Catalyst history</h2>" + "".join(events)
                 + faq_html + faq_ld)
 
-        title = f"{name}: FDA Decision Dates &amp; Catalyst History | pdufa.bio"
+        # 2026-12-07 (SEO thread): Bing cuts titles at 70 characters and 465 drug titles ran past it. Each title lists
+        # its forms richest first and keeps the first that fits: " | pdufa.bio" goes first, then the trailing words,
+        # then the parenthetical second name; the drug's own name, the outcome and the date stay.
+        from title_fit import TITLE_LIMIT as _TL
+
+        def _fit(forms):
+            forms = [f for f in forms if f]
+            for f in forms:
+                if len(html.unescape(f)) <= _TL:
+                    return f
+            return min(forms, key=lambda f: len(html.unescape(f)))
+
+        _bare = re.sub(r"\s*\([^)]*\)", "", name).strip() or name   # "xanomeline-trospium (Cobenfy)" -> first name
+        _names = [name] + ([_bare] if _bare != name else [])
+        title = _fit([f"{n}{t}" for n in _names for t in (
+            ": FDA Decision Dates &amp; Catalyst History | pdufa.bio", ": FDA Decision Dates &amp; Catalyst History",
+            ": FDA Decision Dates | pdufa.bio", ": FDA Decision Dates", " FDA Catalysts")])
         if not up and dec0 is not None and dec0[2] == "sourced":
             # decided and nothing pending: the title answers "{drug} pdufa date / fda approval" with the outcome
-            title = (f"{name} FDA {'Approval' if dec0[1] == 'Approved' else 'Decision'}: "
-                     + (("Announced" if dec0[1] == "Approved" else "Complete Response Letter announced")
-                        if dec0[3] else ("Approved" if dec0[1] == "Approved" else "Complete Response Letter"))
-                     + f" {pretty(dec0[0])} | pdufa.bio")
+            _ok = dec0[1] == "Approved"
+            _word = (("Announced" if _ok else "Complete Response Letter announced") if dec0[3]
+                     else ("Approved" if _ok else "Complete Response Letter"))
+            _short = ("FDA Approval Announced" if _ok else "FDA CRL Announced") if dec0[3] else \
+                     ("FDA Approved" if _ok else "FDA CRL")
+            _d = pretty(dec0[0])
+            title = _fit([f"{n}{t}" for n in _names for t in (
+                f" FDA {'Approval' if _ok else 'Decision'}: {_word} {_d} | pdufa.bio",
+                f" FDA {'Approval' if _ok else 'Decision'}: {_word} {_d}",
+                f" {_short} {_d} | pdufa.bio", f" {_short} {_d}")])
         # 2026-11-27 (Bing AI citations): "<drug> pdufa date" is the query shape we win most often
         # (asundexian 78%, cemdisiran 59%), and the drug page answered it only in the description.
         # A drug with a live day-precision PDUFA date now states that date in its title, from the
@@ -982,11 +1127,9 @@ def main():
                      and (r.get("dp") or "day") == "day"
                      and re.match(r"^\d{4}-\d{2}-\d{2}$", str(r.get("d") or ""))), None)
         if _upd is not None:
-            title = f"{name} PDUFA Date: {pretty(_upd['d'])} and Catalyst History | pdufa.bio"
-            if len(html.unescape(title)) > 100:
-                title = f"{name} PDUFA Date: {pretty(_upd['d'])} | pdufa.bio"
-        if len(html.unescape(title)) > 100:
-            title = f"{name} FDA Catalysts | pdufa.bio"
+            _d = pretty(_upd["d"])
+            title = _fit([f"{n} PDUFA Date: {_d}{t}" for n in _names for t in (
+                " and Catalyst History | pdufa.bio", " | pdufa.bio", "")])
         # Clause-fitting, not slicing: desc[:158] cut two long drug names mid-word on the first
         # run ("...links its primary sourc"), which is the exact defect test_meta_lengths exists
         # to block. Clauses are dropped whole, never cut.
@@ -1036,10 +1179,41 @@ def main():
                               f"{str(n0.get('type') or 'catalyst')} "
                               f"{pretty(n0['d'], n0.get('dp') or 'day')}.")
         desc = brand_desc or f"{name}: FDA catalyst dates and outcomes."
+        # 2026-12-16 (OMW item 7, Bing): 844 of 1,001 drug descriptions spent their spare room on
+        # the filler "Catalyst history we track." The indication of the very row the first sentence
+        # dates (the pending PDUFA, the decision on record, or the next catalyst) says what the drug
+        # is for, which is what a searcher checks before clicking. Only that row's indication, and
+        # only when every matching row agrees on it, so the clause never pairs a date with the
+        # wrong use.
+        ind_extra = ""
+        if brand_desc:
+            if up_pdufa is not None:
+                _src = [up_pdufa]
+            elif dec0 is not None:
+                _src = [r for r in rs if arch.get(_dkey(r)) == dec0[1]
+                        and FAD.get(_dkey(r), _dday(r)) == dec0[0]]
+            else:
+                _src = up[:1]
+            _ii = {re.sub(r"\s+", " ", str((r.get("_d") or {}).get("indication") or "")).strip().rstrip(".")
+                   for r in _src}
+            # No fallback to the drug's other rows: red team, /drug/encaleret -- its May 8, 2027 PDUFA row
+            # has no indication and the only one on record (chronic hypoparathyroidism) is a Phase 3
+            # readout's. Borrowing it would have paired the PDUFA date with the wrong use.
+            # 2026-12-16: an indication with an abbreviation ("M. abscessus", "incl. biliary atresia") reads to a
+            # search engine as a sentence that starts in lower case (tests/test_meta_lengths.py), so it keeps the
+            # old filler rather than a reworded indication.
+            if len(_ii) == 1 and next(iter(_ii)) and not re.search(r"\.\s+[a-z]", next(iter(_ii))):
+                ind_extra = f" Indication: {next(iter(_ii))}."
+        # lengths are measured as written to the page (escaped), the way test_meta_lengths reads them
+        if ind_extra and len(esc(desc + ind_extra)) <= 158:
+            desc += ind_extra
+        else:
+            ind_extra = ""
         for extra in ((f" For {', '.join(comps[:1]).rstrip('.')}." if comps else ""),
-                      (" Catalyst history we track." if brand_desc else " FDA decision history."),
+                      ("" if ind_extra else
+                       " Catalyst history we track." if brand_desc else " FDA decision history."),
                       " Facts only."):
-            if extra and len(desc) + len(extra) <= 158:
+            if extra and len(esc(desc + extra) if ind_extra else desc + extra) <= 158:
                 desc += extra
 
         page = SHELL.format(title=esc(html.unescape(title)), desc=esc(desc),

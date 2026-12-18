@@ -52,6 +52,12 @@ A = 'style="color:#9ec5ff;text-decoration:none"'
 
 SITE_LINKS = [
     ("FDA calendar 2026", "/calendar"), ("2027 PDUFA dates", "/calendar/2027"), ("FDA decisions today", "/fda-decisions-today"),
+    # 2026-12-15 (search plan B2): the explainer had no site-wide link with the words searchers use. Google read Dec 14:
+    # "what is a pdufa date" ranks the explainer; exact-phrase link text from every page tells crawlers what it answers
+    ("What is a PDUFA date", "/learn/what-is-a-pdufa-date"),
+    # 2026-12-08 (SEO thread): /calendar/2025 (208 decisions, demand "pdufa dates 2025") had no inbound link but /sitemap;
+    # Google URL Inspection Dec 7: "URL is unknown to Google", referring page "None detected"
+    ("2025 PDUFA calendar", "/calendar/2025"),
     ("This week", "/fda-approval-decisions-this-week"), ("This month", "/fda-this-month"),
     # 2026-11-21 (round 4, internal links): each of these had ONE inbound link site-wide
     ("PDUFA date changes", "/pdufa-date-changes"), ("Trial success rates", "/clinical-trial-success-rates"),
@@ -74,7 +80,12 @@ SITE_LINKS = [
     ("Earnings dates", "/earnings"),
     # 2026-11-26 (moat: device decisions): FDA device approvals and De Novo grants since 2010, from FDA records
     ("Device approvals", "/devices/decisions"),
-    ("Readouts", "/readouts"), ("Conferences", "/conferences"), ("Corrections", "/corrections"), ("All pages", "/sitemap"),
+    ("Readouts", "/readouts"), ("Conferences", "/conferences"), ("Corrections", "/corrections"),
+    # 2026-12-06 (David's Dec 2 search audit, A9): /llms.txt, the site's guide for AI assistants, was linked only from
+    # /developers; a site-wide link lets crawlers and assistants find it from any page (the homepage also sends a
+    # Link header to it, pdufa_site_src/vercel.json)
+    ("llms.txt for AI assistants", "/llms.txt"),
+    ("All pages", "/sitemap"),
 ]
 
 # 2026-11-26 (David: the "Browse pdufa.bio" row at the bottom "is not even"): the 30 links ran together as one
@@ -83,15 +94,16 @@ SITE_LINKS = [
 # layout lives in inject_mobile_polish.py's stylesheet (.pd-browse). Every SITE_LINKS href belongs to one group;
 # tests/test_browse_footer.py fails if one does not.
 SITE_GROUPS = [
-    ("Calendar", ["/calendar", "/calendar/2027", "/fda-decisions-today", "/fda-approval-decisions-this-week",
-                  "/fda-this-month", "/earnings"]),
+    ("Calendar", ["/calendar", "/calendar/2027", "/calendar/2025", "/fda-decisions-today", "/fda-approval-decisions-this-week",
+                  "/fda-this-month", "/earnings", "/learn/what-is-a-pdufa-date"]),
     ("Decisions", ["/decisions/2026", "/decisions/2025", "/pdufa-date-changes", "/fda-approval-letters",
                    "/fda-approval-rate"]),
     ("Approvals", ["/fda-approvals", "/fda-approvals/companies", "/fda-approvals/drugs", "/fda-approvals/types",
                    "/research/fda-approval-weekdays", "/devices/decisions"]),
     ("CRLs", ["/crl", "/crl/facts", "/crl/companies", "/crl/review-clock", "/learn/what-is-a-crl"]),
     ("Trials", ["/readouts", "/readouts/oncology", "/conferences", "/clinical-trial-success-rates"]),
-    ("Studies and data", ["/research/fda-decision-timing", "/research/fda-decision-timing/since-2024", "/runup-by-year", "/coverage", "/changes", "/corrections"]),
+    ("Studies and data", ["/research/fda-decision-timing", "/research/fda-decision-timing/since-2024", "/runup-by-year", "/coverage", "/changes", "/corrections",
+                          "/llms.txt"]),
 ]
 SITE_LAST = "/sitemap"   # "All pages" closes the block on a line of its own
 
@@ -112,6 +124,8 @@ def shown_date(r):
 def page_exists(href):
     if href in ("/", "/sitemap"):   # /sitemap is written by this script
         return True
+    if href.endswith(".txt"):       # a file served as itself, like /llms.txt
+        return os.path.isfile(os.path.join(SITE, *href.strip("/").split("/")))
     return os.path.exists(os.path.join(SITE, *href.strip("/").split("/"), "index.html"))
 
 

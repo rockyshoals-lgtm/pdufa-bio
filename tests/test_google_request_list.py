@@ -33,7 +33,7 @@ sys.path.insert(0, HERE)
 import build_google_request_list as g  # noqa: E402
 import gsc_index_status as s  # noqa: E402
 
-TIER = {"decision": 1, "goal date": 2, "PDUFA dates in": 3, "readouts in": 3, "FDA approvals in": 3, "CRLs in": 3,
+TIER = {"recrawl": 0, "decision": 1, "goal date": 2, "PDUFA dates in": 3, "readouts in": 3, "FDA approvals in": 3, "CRLs in": 3,
         "hub / study": 4, "hub (": 5}
 
 
@@ -76,7 +76,7 @@ def test_google_request_list():
         p = url[len("https://www.pdufa.bio"):] or "/"
         if not os.path.exists(os.path.join(g.SITE, *p.strip("/").split("/"), "index.html")):
             bad.append(f"list offers {p}, which has no page")
-        if p in indexed:
+        if p in indexed and not why.startswith("recrawl"):   # a tier 0 pin re-asks for an indexed page on purpose
             bad.append(f"list offers {p}, already indexed")
         if p in req and (today - dt.date.fromisoformat(req[p])).days < 7:
             bad.append(f"list offers {p}, requested {req[p]}")
