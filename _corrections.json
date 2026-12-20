@@ -1680,6 +1680,13 @@
    "was": "Titled \"Gazyva, lupus nephritis Approved Oct 20, 2025\", and its key facts said no public FDA record gives the action day.",
    "now": "The FDA approved it on October 17, 2025, per its approval letter for BLA 125486 S-037 and S-038; Genentech announced it on Sunday, October 19. The title, key facts and FAQ now give October 17.",
    "source": "FDA approval letter, BLA 125486 S-037/S-038, signed October 17, 2025 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125486Orig1s037,s038ltr.pdf)"
+  },
+  {
+   "date": "2026-12-20",
+   "page": "/fda-decision/AZN-2026-02-20",
+   "was": "This AstraZeneca page cited AbbVie's Venclexta application (NDA 208573 S-031) as its FDA record and said no public FDA record gives the day Calquence was approved.",
+   "now": "It cites Calquence's own application: Drugs@FDA lists NDA 216387 Supplement 6, a new indication, approved February 19, 2026 (and NDA 210259 Supplement 12 the same day). AstraZeneca announced it on February 20. Title, key facts and FAQ now give February 19.",
+   "source": "Drugs@FDA, NDA 216387 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216387)"
   }
  ],
  "legacy": [
