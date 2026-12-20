@@ -139,9 +139,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-20",
-"hash": "0f3abdd4c52ea536",
+"hash": "13bc8afb6dc15b37",
 "hv": 3,
-"ts": "2026-12-20T03:51:53-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -589,9 +589,9 @@
 },
 "pdufa_site_src/corrections/index.html": {
 "date": "2026-12-20",
-"hash": "070ac821b7b23e1d",
+"hash": "591db4f1c6101b77",
 "hv": 3,
-"ts": "2026-12-20T03:23:36-05:00"
+"ts": "2026-12-20T04:40:09-05:00"
 },
 "pdufa_site_src/coverage/index.html": {
 "date": "2026-12-06",
@@ -5628,111 +5628,111 @@
 },
 "pdufa_site_src/devices/decisions/2010/index.html": {
 "date": "2026-12-20",
-"hash": "26441cf38db61440",
+"hash": "2fb5238dfd8f0ae5",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2011/index.html": {
 "date": "2026-12-20",
-"hash": "52a74fe3b13b496b",
+"hash": "dca1b8a37d4547a7",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2012/index.html": {
 "date": "2026-12-20",
-"hash": "4e7c8a6383cad2a1",
+"hash": "4bdbaf1320b60ba1",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2013/index.html": {
 "date": "2026-12-20",
-"hash": "58b62cac7716f5fa",
+"hash": "49604a4bbcc42c4e",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2014/index.html": {
 "date": "2026-12-20",
-"hash": "907dff34abf26f8f",
+"hash": "cb0dd3511c693586",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2015/index.html": {
 "date": "2026-12-20",
-"hash": "394887293c14abb3",
+"hash": "3caaf0ad2b02e4ba",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2016/index.html": {
 "date": "2026-12-20",
-"hash": "98053619dab97db8",
+"hash": "358eb05789a12c0e",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2017/index.html": {
 "date": "2026-12-20",
-"hash": "a1a0758aebb243a3",
+"hash": "6442adb90560833b",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2018/index.html": {
 "date": "2026-12-20",
-"hash": "276279d4efd6f9ab",
+"hash": "a7d0746bca333f87",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2019/index.html": {
 "date": "2026-12-20",
-"hash": "cece18fbc20355c4",
+"hash": "63aa401628aa52b8",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2020/index.html": {
 "date": "2026-12-20",
-"hash": "92e0325826f0b25c",
+"hash": "9ed9d688b83db0fd",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2021/index.html": {
 "date": "2026-12-20",
-"hash": "e76a67fec668d218",
+"hash": "93688a11d4be712f",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2022/index.html": {
 "date": "2026-12-20",
-"hash": "9df6889eb4b2762c",
+"hash": "bf0e0042ec2ebd3d",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2023/index.html": {
 "date": "2026-12-20",
-"hash": "6dc19676e252bf35",
+"hash": "20c07829a1962135",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2024/index.html": {
 "date": "2026-12-20",
-"hash": "9d4acde9a2a1ed7a",
+"hash": "c70fdb880563b1e7",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2025/index.html": {
 "date": "2026-12-20",
-"hash": "406b7031fd6a94e4",
+"hash": "103cf2d593eab88d",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/2026/index.html": {
 "date": "2026-12-20",
-"hash": "e8db1080a1b0077f",
+"hash": "19e3ef7c4cd645fb",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/decisions/index.html": {
 "date": "2026-12-20",
-"hash": "10d317742b8fc0c4",
+"hash": "283dcda684bfb48f",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T04:40:06-05:00"
 },
 "pdufa_site_src/devices/index.html": {
 "date": "2026-12-15",
@@ -6423,10 +6423,10 @@
 "ts": "2026-12-09T03:20:08-05:00"
 },
 "pdufa_site_src/drug/asceniv/index.html": {
-"date": "2026-11-18",
-"hash": "77398ba69ef7152f",
+"date": "2026-12-20",
+"hash": "9ce9df99b4d8ca56",
 "hv": 3,
-"ts": "2026-11-18T19:21:57-05:00"
+"ts": "2026-12-20T04:40:16-05:00"
 },
 "pdufa_site_src/drug/asciminib/index.html": {
 "date": "2026-12-15",
@@ -6534,10 +6534,10 @@
 "ts": "2026-12-16T09:23:11-05:00"
 },
 "pdufa_site_src/drug/avance-nerve/index.html": {
-"date": "2026-11-26",
-"hash": "be846c07c982d63a",
+"date": "2026-12-20",
+"hash": "5f33ca064d4bd5d3",
 "hv": 3,
-"ts": "2026-11-26T01:22:05-05:00"
+"ts": "2026-12-20T04:40:16-05:00"
 },
 "pdufa_site_src/drug/avexitide/index.html": {
 "date": "2026-12-09",
@@ -6606,10 +6606,10 @@
 "ts": "2026-12-09T03:20:08-05:00"
 },
 "pdufa_site_src/drug/axatilimab/index.html": {
-"date": "2026-12-15",
-"hash": "4062de088bbe6fa9",
+"date": "2026-12-20",
+"hash": "b2d83014a1cf4a2e",
 "hv": 3,
-"ts": "2026-12-15T13:06:02-05:00"
+"ts": "2026-12-20T04:40:16-05:00"
 },
 "pdufa_site_src/drug/axi-cel-2/index.html": {
 "date": "2026-12-14",
@@ -7452,16 +7452,16 @@
 "ts": "2026-12-16T09:23:11-05:00"
 },
 "pdufa_site_src/drug/columvi/index.html": {
-"date": "2026-12-11",
-"hash": "58256f74747c68f7",
+"date": "2026-12-20",
+"hash": "b16e47c62b8c976c",
 "hv": 3,
-"ts": "2026-12-11T08:57:38-05:00"
+"ts": "2026-12-20T04:40:16-05:00"
 },
 "pdufa_site_src/drug/comirnaty-lp-8-1/index.html": {
-"date": "2026-11-18",
-"hash": "63a16e9f1481f2bf",
+"date": "2026-12-20",
+"hash": "d908839f772f0126",
 "hv": 3,
-"ts": "2026-11-18T19:21:57-05:00"
+"ts": "2026-12-20T04:40:16-05:00"
 },
 "pdufa_site_src/drug/comirnaty/index.html": {
 "date": "2026-11-26",
@@ -7580,9 +7580,10 @@
 "ts": "2026-12-16T09:23:12-05:00"
 },
 "pdufa_site_src/drug/cyclosporine-ophthalmic/index.html": {
-"date": "2026-11-26",
-"hash": "4b0189dce832ed25",
-"hv": 3
+"date": "2026-12-20",
+"hash": "fa61d2708477cb82",
+"hv": 3,
+"ts": "2026-12-20T04:40:15-05:00"
 },
 "pdufa_site_src/drug/cytisinicline/index.html": {
 "date": "2026-12-11",
@@ -8148,10 +8149,10 @@
 "ts": "2026-12-14T00:43:26-05:00"
 },
 "pdufa_site_src/drug/enhertu/index.html": {
-"date": "2026-12-06",
-"hash": "53b85ececdffcaae",
+"date": "2026-12-20",
+"hash": "40e26a136f897600",
 "hv": 3,
-"ts": "2026-12-06T22:16:32-05:00"
+"ts": "2026-12-20T04:40:15-05:00"
 },
 "pdufa_site_src/drug/enobosarm/index.html": {
 "date": "2026-12-16",
@@ -8518,10 +8519,10 @@
 "ts": "2026-11-27T18:52:12-05:00"
 },
 "pdufa_site_src/drug/gazyva/index.html": {
-"date": "2026-12-08",
-"hash": "ebf05cddfb700627",
+"date": "2026-12-20",
+"hash": "224a536b866010b2",
 "hv": 3,
-"ts": "2026-12-08T14:11:15-05:00"
+"ts": "2026-12-20T04:40:15-05:00"
 },
 "pdufa_site_src/drug/gedatolisib-with/index.html": {
 "date": "2026-10-13",
@@ -8557,10 +8558,10 @@
 "hv": 3
 },
 "pdufa_site_src/drug/glofitamab/index.html": {
-"date": "2026-12-11",
-"hash": "e421baa268719b28",
+"date": "2026-12-20",
+"hash": "6a88bd8c95ce09c1",
 "hv": 3,
-"ts": "2026-12-11T08:57:38-05:00"
+"ts": "2026-12-20T04:40:16-05:00"
 },
 "pdufa_site_src/drug/glyphago/index.html": {
 "date": "2026-12-16",
@@ -8900,10 +8901,10 @@
 "ts": "2026-11-26T15:09:16-05:00"
 },
 "pdufa_site_src/drug/imcivree/index.html": {
-"date": "2026-12-06",
-"hash": "5d4d1e0b022974df",
+"date": "2026-12-20",
+"hash": "997ed3929cb8d303",
 "hv": 3,
-"ts": "2026-12-06T22:16:32-05:00"
+"ts": "2026-12-20T04:40:14-05:00"
 },
 "pdufa_site_src/drug/imetelstat/index.html": {
 "date": "2026-12-14",
@@ -9079,10 +9080,10 @@
 "ts": "2026-12-09T03:20:07-05:00"
 },
 "pdufa_site_src/drug/ipratropium-bromide/index.html": {
-"date": "2026-11-18",
-"hash": "4c6ed0665808d23e",
+"date": "2026-12-20",
+"hash": "8174b6bb53476bc6",
 "hv": 3,
-"ts": "2026-11-18T19:21:56-05:00"
+"ts": "2026-12-20T04:40:15-05:00"
 },
 "pdufa_site_src/drug/iptacopan/index.html": {
 "date": "2026-12-14",
@@ -9338,10 +9339,10 @@
 "ts": "2026-11-18T19:21:57-05:00"
 },
 "pdufa_site_src/drug/keytruda/index.html": {
-"date": "2026-12-11",
-"hash": "1b45f953c65b4e09",
+"date": "2026-12-20",
+"hash": "65b79a1deb0b126e",
 "hv": 3,
-"ts": "2026-12-11T02:55:09-05:00"
+"ts": "2026-12-20T04:40:15-05:00"
 },
 "pdufa_site_src/drug/khindivi/index.html": {
 "date": "2026-11-26",
@@ -9374,10 +9375,10 @@
 "ts": "2026-11-18T19:21:57-05:00"
 },
 "pdufa_site_src/drug/kresladi/index.html": {
-"date": "2026-12-06",
-"hash": "20c2297981ebaee5",
+"date": "2026-12-20",
+"hash": "ee57e206a1391b33",
 "hv": 3,
-"ts": "2026-12-06T22:16:34-05:00"
+"ts": "2026-12-20T04:40:16-05:00"
 },
 "pdufa_site_src/drug/krro-121-anchor/index.html": {
 "date": "2026-11-17",
@@ -10370,10 +10371,10 @@
 "ts": "2026-11-27T01:44:52-05:00"
 },
 "pdufa_site_src/drug/nuvaxovid/index.html": {
-"date": "2026-11-26",
-"hash": "862050b724d428c6",
+"date": "2026-12-20",
+"hash": "8101c3150535f905",
 "hv": 3,
-"ts": "2026-11-26T15:09:16-05:00"
+"ts": "2026-12-20T04:40:15-05:00"
 },
 "pdufa_site_src/drug/nuzolvence/index.html": {
 "date": "2026-12-06",
@@ -10711,10 +10712,10 @@
 "hv": 3
 },
 "pdufa_site_src/drug/otarmeni/index.html": {
-"date": "2026-12-06",
-"hash": "76711df128189caa",
+"date": "2026-12-20",
+"hash": "23606e28a12490ea",
 "hv": 3,
-"ts": "2026-12-06T22:16:33-05:00"
+"ts": "2026-12-20T04:40:15-05:00"
 },
 "pdufa_site_src/drug/otc-narcan/index.html": {
 "date": "2026-11-18",
@@ -10865,10 +10866,10 @@
 "ts": "2026-12-16T09:23:11-05:00"
 },
 "pdufa_site_src/drug/pembrolizumab/index.html": {
-"date": "2026-12-11",
-"hash": "9fccdf7de2b589bc",
+"date": "2026-12-20",
+"hash": "20e20e8211b8eea9",
 "hv": 3,
-"ts": "2026-12-11T02:55:09-05:00"
+"ts": "2026-12-20T04:40:14-05:00"
 },
 "pdufa_site_src/drug/pemvidutide/index.html": {
 "date": "2026-12-16",
@@ -10877,9 +10878,10 @@
 "ts": "2026-12-16T09:23:11-05:00"
 },
 "pdufa_site_src/drug/penmenvy/index.html": {
-"date": "2026-11-26",
-"hash": "36c9934ba97d7384",
-"hv": 3
+"date": "2026-12-20",
+"hash": "3ee545c8d71b59d3",
+"hv": 3,
+"ts": "2026-12-20T04:40:15-05:00"
 },
 "pdufa_site_src/drug/penpulimab/index.html": {
 "date": "2026-11-18",
@@ -11704,10 +11706,10 @@
 "ts": "2026-12-16T09:23:11-05:00"
 },
 "pdufa_site_src/drug/setmelanotide/index.html": {
-"date": "2026-11-27",
-"hash": "faf1e80883a33a8d",
+"date": "2026-12-20",
+"hash": "0ae248cd6d93b9d1",
 "hv": 3,
-"ts": "2026-11-27T01:44:52-05:00"
+"ts": "2026-12-20T04:40:15-05:00"
 },
 "pdufa_site_src/drug/setrusumab/index.html": {
 "date": "2026-12-09",
@@ -11763,10 +11765,10 @@
 "ts": "2026-12-09T03:20:08-05:00"
 },
 "pdufa_site_src/drug/shingrix/index.html": {
-"date": "2026-12-06",
-"hash": "02e9c74d2d54109a",
+"date": "2026-12-20",
+"hash": "d048f06a665eb7da",
 "hv": 3,
-"ts": "2026-12-06T22:16:33-05:00"
+"ts": "2026-12-20T04:40:15-05:00"
 },
 "pdufa_site_src/drug/silevertinib/index.html": {
 "date": "2026-12-16",
@@ -12998,10 +13000,10 @@
 "ts": "2026-12-06T22:16:33-05:00"
 },
 "pdufa_site_src/drug/vyvgart/index.html": {
-"date": "2026-11-18",
-"hash": "bb0c57fe97b65545",
+"date": "2026-12-20",
+"hash": "75390624ce3ca5cc",
 "hv": 3,
-"ts": "2026-11-18T19:21:57-05:00"
+"ts": "2026-12-20T04:40:15-05:00"
 },
 "pdufa_site_src/drug/wakix/index.html": {
 "date": "2026-11-20",
@@ -13310,10 +13312,10 @@
 "ts": "2026-12-16T09:23:11-05:00"
 },
 "pdufa_site_src/drug/zevaskyn/index.html": {
-"date": "2026-12-06",
-"hash": "92d92d81738573db",
+"date": "2026-12-20",
+"hash": "f0fed690a4531c39",
 "hv": 3,
-"ts": "2026-12-06T22:16:33-05:00"
+"ts": "2026-12-20T04:40:16-05:00"
 },
 "pdufa_site_src/drug/zidesamtinib/index.html": {
 "date": "2026-12-11",
@@ -13483,10 +13485,10 @@
 "ts": "2026-12-15T13:06:02-05:00"
 },
 "pdufa_site_src/drug/zynyz/index.html": {
-"date": "2026-12-06",
-"hash": "81969ac5a174a40a",
+"date": "2026-12-20",
+"hash": "9e593d0dd46bbb93",
 "hv": 3,
-"ts": "2026-12-06T22:16:33-05:00"
+"ts": "2026-12-20T04:40:15-05:00"
 },
 "pdufa_site_src/earnings/AAPG/index.html": {
 "date": "2026-12-20",
@@ -16160,9 +16162,9 @@
 },
 "pdufa_site_src/fda-approval-letters/index.html": {
 "date": "2026-12-20",
-"hash": "2bda1272ba7b3e25",
+"hash": "e96efddb648156ed",
 "hv": 3,
-"ts": "2026-12-20T03:23:39-05:00"
+"ts": "2026-12-20T04:40:13-05:00"
 },
 "pdufa_site_src/fda-approval-rate/index.html": {
 "date": "2026-12-20",
@@ -16555,10 +16557,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/AMPH-2026-02-24/index.html": {
-"date": "2026-12-06",
-"hash": "4a41565bb8921321",
+"date": "2026-12-20",
+"hash": "b3ed5817dbfc752c",
 "hv": 3,
-"ts": "2026-12-06T22:16:32-05:00"
+"ts": "2026-12-20T04:40:14-05:00"
 },
 "pdufa_site_src/fda-decision/AMPH-2026-02-26/index.html": {
 "date": "2026-12-06",
@@ -16615,10 +16617,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/AMRX-2025-12-01/index.html": {
-"date": "2026-12-06",
-"hash": "38f7019d0570c77b",
+"date": "2026-12-20",
+"hash": "4ca017df67ff58fd",
 "hv": 3,
-"ts": "2026-12-06T22:16:31-05:00"
+"ts": "2026-12-20T04:40:14-05:00"
 },
 "pdufa_site_src/fda-decision/AMRX-2025-12-22/index.html": {
 "date": "2026-12-20",
@@ -16796,9 +16798,9 @@
 },
 "pdufa_site_src/fda-decision/AZN-2026-02-20/index.html": {
 "date": "2026-12-20",
-"hash": "a4e3968e388a7eb4",
+"hash": "8ecea3896fdb1d22",
 "hv": 3,
-"ts": "2026-12-20T03:23:41-05:00"
+"ts": "2026-12-20T04:40:14-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2026-04-27/index.html": {
 "date": "2026-12-06",
@@ -16813,10 +16815,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2026-05-15/index.html": {
-"date": "2026-12-08",
-"hash": "4b1e59876cd218cd",
+"date": "2026-12-20",
+"hash": "eaadc0c2afafb8cc",
 "hv": 3,
-"ts": "2026-12-08T02:10:05-05:00"
+"ts": "2026-12-20T04:40:14-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2026-05-18/index.html": {
 "date": "2026-12-06",
@@ -17333,10 +17335,10 @@
 "ts": "2026-12-20T03:23:40-05:00"
 },
 "pdufa_site_src/fda-decision/INCY-2025-01-16/index.html": {
-"date": "2026-12-06",
-"hash": "abb4cef797e9b8d8",
+"date": "2026-12-20",
+"hash": "ce2789b64fffb7bf",
 "hv": 3,
-"ts": "2026-12-06T22:16:31-05:00"
+"ts": "2026-12-20T04:40:13-05:00"
 },
 "pdufa_site_src/fda-decision/INCY-2025-05-15/index.html": {
 "date": "2026-12-20",
@@ -17536,10 +17538,10 @@
 "ts": "2026-12-20T03:23:40-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2026-02-17/index.html": {
-"date": "2026-12-06",
-"hash": "a78fdb71de297cb5",
+"date": "2026-12-20",
+"hash": "28fa33a7b8e87717",
 "hv": 3,
-"ts": "2026-12-06T22:16:31-05:00"
+"ts": "2026-12-20T04:40:13-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2026-03-05/index.html": {
 "date": "2026-12-06",
@@ -18307,10 +18309,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/REGN-2026-04-23/index.html": {
-"date": "2026-12-06",
-"hash": "d1d130ec6aa51874",
+"date": "2026-12-20",
+"hash": "67c065c9165e34e8",
 "hv": 3,
-"ts": "2026-12-06T22:16:31-05:00"
+"ts": "2026-12-20T04:40:13-05:00"
 },
 "pdufa_site_src/fda-decision/REGN-2026-08-19/index.html": {
 "date": "2026-12-20",
@@ -18373,10 +18375,10 @@
 "ts": "2026-12-20T03:23:41-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2025-07-18/index.html": {
-"date": "2026-12-06",
-"hash": "750862b441b5a56b",
+"date": "2026-12-20",
+"hash": "d3f77eff0796b53a",
 "hv": 3,
-"ts": "2026-12-06T22:16:31-05:00"
+"ts": "2026-12-20T04:40:13-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2025-10-02/index.html": {
 "date": "2026-12-20",
@@ -18386,9 +18388,9 @@
 },
 "pdufa_site_src/fda-decision/RHHBY-2025-10-20/index.html": {
 "date": "2026-12-20",
-"hash": "41107f6c14583273",
+"hash": "ecf9baf9279e0e90",
 "hv": 3,
-"ts": "2026-12-20T03:23:40-05:00"
+"ts": "2026-12-20T04:40:13-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2025-12-22/index.html": {
 "date": "2026-12-20",
@@ -18475,10 +18477,10 @@
 "ts": "2026-12-08T02:10:05-05:00"
 },
 "pdufa_site_src/fda-decision/SNDX-2025-01-16/index.html": {
-"date": "2026-12-06",
-"hash": "5922b0a5764ecf45",
+"date": "2026-12-20",
+"hash": "971caec7c0fac66f",
 "hv": 3,
-"ts": "2026-12-06T22:16:31-05:00"
+"ts": "2026-12-20T04:40:14-05:00"
 },
 "pdufa_site_src/fda-decision/SNDX-2025-10-24/index.html": {
 "date": "2026-12-20",
@@ -18814,10 +18816,10 @@
 "ts": "2026-12-20T03:23:43-05:00"
 },
 "pdufa_site_src/feed/index.html": {
-"date": "2026-12-19",
-"hash": "34345cf3e4ac3de9",
+"date": "2026-12-20",
+"hash": "bb84478832a96e8e",
 "hv": 3,
-"ts": "2026-12-19T21:08:06-05:00"
+"ts": "2026-12-20T04:40:10-05:00"
 },
 "pdufa_site_src/glossary/index.html": {
 "date": "2026-12-06",
@@ -20663,9 +20665,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-20",
-"hash": "198a8d673cdffade",
+"hash": "20404df6dba941b0",
 "hv": 3,
-"ts": "2026-12-20T03:23:43-05:00"
+"ts": "2026-12-20T04:40:17-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-18",
@@ -22927,10 +22929,10 @@
 "ts": "2026-12-06T22:16:27-05:00"
 },
 "pdufa_site_src/ticker/RHHBY/index.html": {
-"date": "2026-12-08",
-"hash": "f7cfdaa0d859ceb2",
+"date": "2026-12-20",
+"hash": "5af1be2b10b641d7",
 "hv": 3,
-"ts": "2026-12-08T14:38:38-05:00"
+"ts": "2026-12-20T04:40:09-05:00"
 },
 "pdufa_site_src/ticker/RIGL/index.html": {
 "date": "2026-12-15",
