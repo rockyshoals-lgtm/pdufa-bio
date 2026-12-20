@@ -17761,9 +17761,9 @@ export default [
   "type": "PDUFA",
   "ta": "Endocrinology / Metabolic",
   "cap": "Mid",
-  "st": "Upcoming",
-  "ua": "2026-12-17T11:04:11Z",
-  "url": "/pdufa/CAMRF-cam2029-acromegaly",
+  "st": "Decided",
+  "ua": "2026-12-20T00:12:54Z",
+  "url": "/fda-decision/CAMRF-2026-12-18",
   "_d": {
    "indication": "Acromegaly",
    "event_slug": "CAMRF-cam2029-acromegaly",
@@ -17789,8 +17789,18 @@ export default [
     "https://www.camurus.com/media/press-releases/2026/camurus-nda-resubmission-for-cam2029-in-acromegaly-accepted-for-review-by-the-us-fda/"
    ],
    "other_names_quote": "Oclaiz\u2122 (CAM2029), octreotide extended-release injection",
-   "runup_note": "Run-up is measured for day-dated goals and decided events only"
-  }
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "decision_source": "Camurus release, December 18, 2026 (6:20 PM ET; dated December 19 CET)",
+   "decision_source_url": "https://www.camurus.com/media/press-releases/2026/camurus-provides-new-regulatory-update-on-cam2029-in-acromegaly-in-the-us/",
+   "decision_date_unsourced": true,
+   "decision_quote": "The CRL does not raise any concerns regarding the clinical efficacy, safety or quality of CAM2029.",
+   "decision_note": "Camurus announced the complete response letter on December 18, 2026, on the December 18, 2026 goal date Camurus disclosed. The FDA's own record of the action day was not read when this row was updated, so no early or late margin is published yet.",
+   "announcement": "Camurus release, December 18, 2026 (6:20 PM ET; dated December 19 CET)",
+   "announcement_url": "https://www.camurus.com/media/press-releases/2026/camurus-provides-new-regulatory-update-on-cam2029-in-acromegaly-in-the-us/",
+   "seo_desc": "Camurus announced Dec 18, 2026 that the FDA issued a complete response letter for CAM2029 (acromegaly), citing a third-party manufacturer. Source: Camurus's release."
+  },
+  "oc": "CRL",
+  "dcd": "2026-12-18"
  },
  {
   "id": "pdufa_hnsbf_2026-12-19",
@@ -17802,9 +17812,9 @@ export default [
   "type": "PDUFA",
   "ta": "Nephrology",
   "cap": "Small",
-  "st": "Upcoming",
-  "ua": "2026-12-19T21:55:30Z",
-  "url": "/pdufa/HNSBF-imlifidase",
+  "st": "Decided",
+  "ua": "2026-12-20T00:12:54Z",
+  "url": "/fda-decision/HNSBF-2026-12-18",
   "_d": {
    "indication": "Highly sensitized patients awaiting kidney transplantation",
    "event_slug": "HNSBF-imlifidase",
@@ -17828,8 +17838,18 @@ export default [
     "t30": -4.26,
     "t7": -4.26,
     "source": "FMP split-adjusted daily closes"
-   }
-  }
+   },
+   "decision_source": "Hansa Biopharma release, December 18, 2026 (5:40 PM ET)",
+   "decision_source_url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/",
+   "decision_date_unsourced": true,
+   "decision_quote": "The CRL does not identify any deficiencies concerning the clinical safety or efficacy data submitted in support of the BLA and did not request any additional clinical studies.",
+   "decision_note": "Hansa Biopharma announced the complete response letter on December 18, 2026, before the December 19, 2026 goal date Hansa Biopharma disclosed. The FDA's own record of the action day was not read when this row was updated, so no early or late margin is published yet.",
+   "announcement": "Hansa Biopharma release, December 18, 2026 (5:40 PM ET)",
+   "announcement_url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/",
+   "seo_desc": "Hansa Biopharma announced Dec 18, 2026 that the FDA issued a complete response letter for imlifidase (desensitization of highly sensitized adult kidney transplant), citing a third-party manufacturer. Source: Hansa Biopharma's release."
+  },
+  "oc": "CRL",
+  "dcd": "2026-12-18"
  },
  {
   "id": "readout_sttk_2028-06-30",
