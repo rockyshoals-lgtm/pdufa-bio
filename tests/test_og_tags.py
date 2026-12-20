@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""CI guard: every indexable page carries og:title, og:description and an og:url equal to its
+"""CI guard: every indexable page carries og:title, og:description, og:image and an og:url equal to its
 canonical (SEO audit 2026-09-23: 168 pages had no og:title; add_og_tags.py owns the fill).
 
     python tests/test_og_tags.py
@@ -33,6 +33,9 @@ def main():
         if re.search(r'<meta name="description"', head) and not re.search(
                 r'<meta property="og:description" content="[^"]+"', head):
             fails.append(f"{rel}: no og:description")
+        # 2026-12-20 (Bing News readiness): news and link previews need an image; add_og_tags.py adds the site card
+        if not re.search(r'<meta property="og:image" content="https://[^"]+"', head):
+            fails.append(f"{rel}: no og:image")
         if canon and (not ogu or ogu.group(1) != canon.group(1)):
             fails.append(f"{rel}: og:url {ogu.group(1) if ogu else None} != canonical {canon.group(1)}")
     if fails:
@@ -40,7 +43,7 @@ def main():
         for x in fails[:20]:
             print("   " + x)
         return 1
-    print(f"OK -- og:title / og:description / og:url==canonical on {n} indexable page(s).")
+    print(f"OK -- og:title / og:description / og:image / og:url==canonical on {n} indexable page(s).")
     return 0
 
 

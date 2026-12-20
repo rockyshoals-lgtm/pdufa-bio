@@ -1219,7 +1219,7 @@ jobs:
       - name: "Answer-first lede above every hub table"
         # build_readout_forward.py --offline first: any step since the first build that changed a readout row is
         # reflected in the estimated table before the lede counts it (no registry re-read the second time).
-        run: python build_readout_forward.py --offline && python fix_not_announced_pages.py && python build_decision_subhubs.py && python build_crl_months.py && python build_hub_lede.py && python sync_home_event_schema.py
+        run: python build_readout_forward.py --offline && python fix_not_announced_pages.py && python build_decision_subhubs.py && python build_crl_months.py && python add_og_tags.py && python build_hub_lede.py && python sync_home_event_schema.py
 
       # Audit 2026-09-06 (0840) NEW-1: the /calendar ItemList was pre-rendered and owned by no
       # step -- 54 Events vs 48 ahead rows, 16 decided drugs still EventScheduled to Google/Bing.
@@ -1421,6 +1421,11 @@ jobs:
       # hash (build_sitemap BOILER), so this cannot move lastmod.
       - name: "NewsArticle schema on decision pages (datePublished, isBasedOn)"
         run: python inject_decision_article_schema.py
+
+      # 2026-12-20 (David: "Can you do Bing pubhub"; PubHub is retired, Bing News finds publishers on its own): a news
+      # sitemap of decision pages first published in the last two days (Eastern), from the NewsArticle blocks above.
+      - name: "News sitemap of new decision pages (sitemap-news.xml)"
+        run: python build_news_sitemap.py
 
       # 2026-12-12: a page recording two same-day approvals (JNJ-2026-12-10, TECVAYLI and TALVEY) gets plural verbs.
       # Last of the decision-page writers, so the singular templates above cannot put "was approved" back.

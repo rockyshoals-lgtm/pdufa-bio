@@ -72,15 +72,22 @@ def process(path, dry):
         add.append(f'<meta property="og:title" content="{title.group(1)}">')
     if desc and not have("og:description"):
         add.append(f'<meta property="og:description" content="{desc.group(1)}">')
-    if not have("twitter:card"):
-        add.append('<meta name="twitter:card" content="summary">')
     # 2026-10-22 (SEO/AI audit): decision, event, drug and research pages carried no og:image, so Bing's link cards,
     # LinkedIn, Slack and X unfurled them as bare text while the home page and /calendar showed the site card. The
     # site card (/og.png, the image those two pages already use) is added where a page has none of its own.
+    # 2026-12-20 (Bing News readiness, PubHub retired): the default image now goes in a marked block, which
+    # build_sitemap.py strips from the content hash, so adding it to a page (the 255 /crl month and day pages, built
+    # after the first pass) never claims a content change. twitter:card, also chrome, rides in the same block. Pages that already carry an unmarked og:image keep it.
+    img = []
+    if not have("twitter:card"):
+        img.append('<meta name="twitter:card" content="summary">')
     if not have("og:image"):
-        add.append('<meta property="og:image" content="https://www.pdufa.bio/og.png">')
+        img.append('<meta property="og:image" content="https://www.pdufa.bio/og.png">'
+                   '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">')
     if not have("twitter:image"):
-        add.append('<meta name="twitter:image" content="https://www.pdufa.bio/og.png">')
+        img.append('<meta name="twitter:image" content="https://www.pdufa.bio/og.png">')
+    if img:
+        add.append("<!--OGI:B-->" + "".join(img) + "<!--OGI:E-->")
     if not add:
         return 0
     block = "".join(add)
