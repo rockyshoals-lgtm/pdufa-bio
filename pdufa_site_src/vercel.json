@@ -3873,11 +3873,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/lenacapavir-sodium",
-   "destination": "/drug/yeztugo",
-   "permanent": true
-  },
-  {
    "source": "/drug/licaminlimab-predict-1",
    "destination": "/drug/licaminlimab",
    "permanent": true
