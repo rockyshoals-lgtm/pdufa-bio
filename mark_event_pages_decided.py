@@ -269,7 +269,10 @@ def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=
     doc = re.sub(r"The FDA PDUFA target date for " + re.escape(tk) + r" \((.*?)\) (?:is expected in [^.]{4,24} for|is not sourced for|"
                  r"is (?:Q[1-4]|H[12]|January|February|March|April|May|June|July|August|September|October|November|December"
                  r"|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\.? \d{4} for|"
-                 r"has not been sourced\. We hold no filing or release stating a date for) (.*?)\. (?:[^<\"]*?)Verify against primary filings\.",
+                 r"has not been sourced\. We hold no filing or release stating a date for|"
+                 # 2026-12-19 (NVO CagriSema/Glemway): the quarter-guided row's page said "has not been announced
+                 # for", which no shape matched, and the rebuild froze on the decided page's pending tense
+                 r"has not been announced for) (.*?)\. (?:[^<\"]*?)Verify against primary filings\.",
                  lambda m: (f"The FDA decided {tk}'s ({m.group(1)}) application for {m.group(2)} "
                             f"{faq_on}: {word}.{goal_sent} Verify against the linked primary source."),
                  doc)
