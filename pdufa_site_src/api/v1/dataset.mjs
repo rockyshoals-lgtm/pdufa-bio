@@ -21697,9 +21697,15 @@ export default [
    "meeting_dates": "sabcs.org states SABCS is December 8-11, 2026, San Antonio",
    "meeting_dates_url": "https://sabcs.org/",
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-15",
-    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+    "state": "sponsor_release",
+    "date": "2026-12-17",
+    "headline": "Atossa Therapeutics Presents Final 24-Month KARISMA Durability Results at SABCS 2026",
+    "url": "https://www.prnewswire.com/news-releases/atossa-therapeutics-presents-final-24-month-karisma-durability-results-at-sabcs-2026-302970619.html",
+    "checked": "2026-12-20",
+    "reviewed": "2026-12-20",
+    "basis": "company's own results release for this presentation, read by hand and re-read",
+    "quote": "At Month 24, the difference remained statistically significant for the 2 mg arm",
+    "session": "poster P3-4-08 (abstract 1676), December 10, 2026, SABCS (per the Dec 17 release; no time given)"
    }
   },
   "dm": "2026-12"

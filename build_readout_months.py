@@ -114,6 +114,11 @@ def found(r):
     res, reg = d.get("resolution") or {}, d.get("registry") or {}
     ros = str(reg.get("overall_status") or "").upper()
     if res.get("state") == "sponsor_release" and res.get("date"):
+        # 2026-12-20 (red team, PR 765): a trial-in-progress poster carries the study design only. The month page
+        # shortens the program name, which drops that note, so say it here rather than imply results were posted.
+        if "trial-in-progress" in " ".join(str(res.get(k) or "") for k in ("quote", "note", "headline")).lower():
+            return f"trial-in-progress poster, study design only, no results (company release {day(res['date'])})", \
+                res.get("url")
         if res.get("kind") == "presentation":  # 2026-12-01: posted on the company's site, no press release
             return f"company-posted presentation {day(res['date'])}", res.get("url")
         return f"sponsor release {day(res['date'])}", res.get("url")
@@ -250,7 +255,15 @@ def render(rows, ym, today, site):
             when = day(r["d"]) if r.get("dp") == "day" else mon(r["d"])
             src = " ".join(x for x in (str(d.get("guided_form") or "company filing"), str(d.get("guided_filed") or ""))
                            if x).strip()
-            out.append(row(r["t"], f"{when} (company-guided)", [prog_link(r), ext(r.get("url"), src)], site))
+            bits = [prog_link(r), ext(r.get("url"), src)]
+            # 2026-12-20 (OMW): a guided day that has passed says what came of it, as the estimates below do. The
+            # December page listed 119 ASH/SABCS presentations as "(company-guided)" after their dates, beside the
+            # announcement release, though each row already held its Dec 15 hand check (35 with a company result
+            # after the Dec 20 recheck, one trial-in-progress poster, 83 with none found).
+            if r.get("dp") == "day" and str(r["d"]) < today.isoformat():
+                words, url = found(r)
+                bits.append(ext(url, words) if url else esc(words))
+            out.append(row(r["t"], f"{when} (company-guided)", bits, site))
         out.append("</div>")
     if est:
         out.append(f'<div class="mhead">ClinicalTrials.gov estimates ({len(est)})</div>'
