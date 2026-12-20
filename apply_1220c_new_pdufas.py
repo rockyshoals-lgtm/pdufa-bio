@@ -32,7 +32,7 @@ META = {
 }
 
 FILED = {
-    "ARWR": "Severe hypertriglyceridemia (sHTG); already approved for familial chylomicronemia syndrome (FCS)",
+    "ARWR": "Severe hypertriglyceridemia (sHTG); the drug's current label covers familial chylomicronemia syndrome (FCS)",
 }
 
 

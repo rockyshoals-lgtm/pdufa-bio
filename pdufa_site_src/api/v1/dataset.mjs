@@ -54558,7 +54558,7 @@ export default [
    "source_note": "Announced by the sponsor 2026-12-18 and re-read from two copies of the release on 2026-12-20; the date is the sponsor's own statement.",
    "app_type": "sNDA",
    "app_type_quote": "the U.S. Food and Drug Administration (FDA) has accepted its supplemental New Drug Application (sNDA)",
-   "filed_indication": "Severe hypertriglyceridemia (sHTG); already approved for familial chylomicronemia syndrome (FCS)",
+   "filed_indication": "Severe hypertriglyceridemia (sHTG); the drug's current label covers familial chylomicronemia syndrome (FCS)",
    "indication_quote": "for plozasiran in the treatment of severe hypertriglyceridemia (sHTG)",
    "review_type": "priority",
    "verified_at": "2026-12-20"
