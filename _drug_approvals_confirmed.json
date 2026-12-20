@@ -187,6 +187,13 @@
    "date": "2026-12-15",
    "brand": "Khondaya",
    "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition"
+  },
+  {
+   "slug": "cagrisema",
+   "date": "2026-12-17",
+   "brand": "Glemway",
+   "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+   "by": "apply_1217_glemway_approval.py"
   }
  ]
 }
