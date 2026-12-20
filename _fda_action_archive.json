@@ -493,6 +493,15 @@
   "record": "BLA 761451 CRL",
   "source_url": "https://download.open.fda.gov/crl/CRL_BLA761451_20251010.pdf"
  },
+ "AZN-2026-02-20": {
+  "basis": "OMW 2026-12-20: Drugs@FDA read (NDA 216387 SUPPL-6, Efficacy-New Indication, action 02/19/2026; NDA 210259 SUPPL-12 same day)",
+  "checked": "2026-12-20",
+  "date": "2026-02-19",
+  "name": "CALQUENCE (acalabrutinib) with venetoclax",
+  "oc": "Approved",
+  "record": "NDA 216387 S-006 and NDA 210259 S-012",
+  "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216387"
+ },
  "AZN-2026-04-27": {
   "checked": "2026-10-03",
   "class": "TYPE 5",
