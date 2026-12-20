@@ -87,6 +87,8 @@ def main():
         seen, parts = [], re.findall(r"<loc>https://www\.pdufa\.bio/(sitemap-[a-z]+\.xml)</loc>",
                                      open(idx, encoding="utf-8").read())
         for part in parts:
+            if part == "sitemap-news.xml":  # 2026-12-20: the last two days' new decision pages, a subset, not a section
+                continue
             f = os.path.join(SITE, part)
             if not os.path.exists(f):
                 fails.append(f"sitemap_index.xml names {part}, which was not built")

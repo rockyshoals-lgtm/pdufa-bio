@@ -50,7 +50,8 @@ def entries(today):
         except ValueError:
             continue
         pub = str(art.get("datePublished") or "")[:10]
-        if not (lo <= pub <= today.isoformat()) or not art.get("headline"):
+        # a held page's committed copy (quarantine_leads.py) can predate the article image; news surfaces want one
+        if not (lo <= pub <= today.isoformat()) or not art.get("headline") or not art.get("image"):
             continue
         loc = art.get("mainEntityOfPage") or f"{BASE}/fda-decision/{os.path.basename(os.path.dirname(p))}"
         out.append((pub, loc, art["headline"]))

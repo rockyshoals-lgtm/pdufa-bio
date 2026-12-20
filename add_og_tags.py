@@ -20,7 +20,7 @@ Existing og:title/og:description are left exactly as their owners wrote them (re
 snippets, mark_event_pages_decided, fix_meta_lengths all own those strings on their pages).
 Noindex pages are skipped. Run before build_date_modified (og:updated_time is its).
 
-    python add_og_tags.py [--dry-run]
+    python add_og_tags.py [--dry-run] [--marked]
 """
 import argparse
 import glob
@@ -45,7 +45,7 @@ def og_type(rel):
     return "article" if any(rel.startswith(p) for p in ARTICLE) else "website"
 
 
-def process(path, dry):
+def process(path, dry, marked=False):
     doc = io.open(path, encoding="utf-8", errors="replace").read()
     head_end = doc.find("</head>")
     if head_end < 0:
@@ -75,19 +75,24 @@ def process(path, dry):
     # 2026-10-22 (SEO/AI audit): decision, event, drug and research pages carried no og:image, so Bing's link cards,
     # LinkedIn, Slack and X unfurled them as bare text while the home page and /calendar showed the site card. The
     # site card (/og.png, the image those two pages already use) is added where a page has none of its own.
-    # 2026-12-20 (Bing News readiness, PubHub retired): the default image now goes in a marked block, which
-    # build_sitemap.py strips from the content hash, so adding it to a page (the 255 /crl month and day pages, built
-    # after the first pass) never claims a content change. twitter:card, also chrome, rides in the same block. Pages that already carry an unmarked og:image keep it.
+    # 2026-12-20 (Bing News readiness, PubHub retired): the late pass (--marked, run after build_crl_months.py so the
+    # 255 /crl month and day pages get an image too) puts the default image and twitter:card in a marked block, which
+    # build_sitemap.py strips from the content hash, so adding them never claims a content change. The first pass
+    # writes exactly what it always has: a page rebuilt every run gets the same unmarked tags, so its hash is the one
+    # already recorded (marking them there would move ~2,900 pages' lastmod once).
     img = []
     if not have("twitter:card"):
         img.append('<meta name="twitter:card" content="summary">')
     if not have("og:image"):
         img.append('<meta property="og:image" content="https://www.pdufa.bio/og.png">'
-                   '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">')
+                   + ('<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+                      if marked else ""))
     if not have("twitter:image"):
         img.append('<meta name="twitter:image" content="https://www.pdufa.bio/og.png">')
-    if img:
+    if img and marked:
         add.append("<!--OGI:B-->" + "".join(img) + "<!--OGI:E-->")
+    else:
+        add += img
     if not add:
         return 0
     block = "".join(add)
@@ -107,12 +112,13 @@ def process(path, dry):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--marked", action="store_true", help="the late pass: image tags in a block the content hash ignores")
     a = ap.parse_args()
     pages = tags = 0
     for p in sorted(glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True)):
         if SKIP.search(p):
             continue
-        n = process(p, a.dry_run)
+        n = process(p, a.dry_run, a.marked)
         if n:
             pages += 1
             tags += n
