@@ -19813,7 +19813,7 @@ export default [
   "ta": "CNS",
   "cap": "",
   "st": "Reported",
-  "url": "https://www.financialcontent.com/article/gnwcq-2026-12-16-xenon-announces-positive-topline-data-from-phase-3-x-nova2-trial-of-azetukalner-in-major-depressive-disorder",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001582313/000119312526498652/d155590dex991.htm",
   "ua": "2026-12-20T00:53:34Z",
   "_d": {
    "nct_id": null,
@@ -19844,8 +19844,8 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as Major depressive disorder",
-   "review": "Xenon Pharmaceuticals Inc. reported this readout on 2026-12-16: \u201cXenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder\u201d (company press release (GlobeNewswire, Dec 16, 2026, 7:00 AM ET); NCT06775379). \u201cThe study met its primary endpoint of change from baseline in the Hamilton Depression Rating Scale, or HAMD-17, score at week six compared with placebo (-3.94-point difference from placebo, p=0.00000052).\u201d",
-   "reported_source_url": "https://www.financialcontent.com/article/gnwcq-2026-12-16-xenon-announces-positive-topline-data-from-phase-3-x-nova2-trial-of-azetukalner-in-major-depressive-disorder"
+   "review": "Xenon Pharmaceuticals Inc. reported this readout on 2026-12-16: \u201cXenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder\u201d (company press release, Dec 16, 2026, 7:00 AM ET (Xenon 8-K Exhibit 99.1); NCT06775379). \u201cThe study met its primary endpoint of change from baseline in the Hamilton Depression Rating Scale, or HAMD-17, score at week six compared with placebo (-3.94-point difference from placebo, p=0.00000052).\u201d",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/0001582313/000119312526498652/d155590dex991.htm"
   },
   "dm": "2026-12"
  },
@@ -38970,15 +38970,15 @@ export default [
   "id": "readout_dtil_2026-12-31",
   "t": "DTIL",
   "company": "Precision BioSciences",
-  "d": "2026-11-05",
-  "dp": "day",
+  "d": "2026-12-31",
+  "dp": "year",
   "name": "PBGENE-DMD Phase 1/2 FUNCTION-DMD Initial safety data",
   "type": "Readout",
   "ta": "Rare disease",
   "cap": "",
-  "st": "Reported",
-  "url": "https://biospace.com/press-releases/precision-biosciences-announces-positive-dsmb-safety-review-supporting-additional-pbgene-dmd-dosing-in-phase-1-2-function-dmd-study",
-  "ua": "2026-12-20T00:53:34Z",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069115/q32026earningsrelease_final.htm",
+  "ua": "2026-11-26T23:43:23Z",
   "_d": {
    "nct_id": null,
    "indication": "Duchenne muscular dystrophy (DMD)",
@@ -39000,16 +39000,9 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (SEC 8-K EX-99.1 (Q3 2026 results) 2026-11-03)"
-    },
-    {
-     "date": "2026-11-05",
-     "changed": "2026-12-19",
-     "why": "The company's release of 2026-11-05 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (year)."
     }
    ],
-   "ta_basis": "Sponsor SEC filing: indication stated as Duchenne muscular dystrophy (DMD)",
-   "review": "Precision BioSciences, Inc. reported this readout on 2026-11-05: \u201cPrecision BioSciences Announces Positive DSMB Safety Review Supporting Additional PBGENE-DMD Dosing in Phase 1/2 FUNCTION-DMD Study\u201d (company press release (Business Wire, Nov 5, 2026); NCT07429240). \u201cNo serious adverse events or adverse events of special interest were reported in the first patient through week eight.\u201d",
-   "reported_source_url": "https://biospace.com/press-releases/precision-biosciences-announces-positive-dsmb-safety-review-supporting-additional-pbgene-dmd-dosing-in-phase-1-2-function-dmd-study"
+   "ta_basis": "Sponsor SEC filing: indication stated as Duchenne muscular dystrophy (DMD)"
   }
  },
  {
