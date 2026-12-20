@@ -49,10 +49,13 @@ export default [
     "source_url": "https://clinicaltrials.gov/study/NCT03005418"
    },
    "resolution": {
-    "state": "results_posted_registry",
-    "date": "2025-03-12",
-    "checked": "2026-10-11",
-    "searched": "ClinicalTrials.gov results section"
+    "state": "sponsor_release",
+    "date": "2023-09-12",
+    "headline": "Humacyte Announces Positive Top Line Results from Phase 2/3 Trial of Human Acellular Vessel (HAV) in Treatment of Patients with Vascular Trauma",
+    "url": "https://investors.humacyte.com/news-releases/news-release-details/humacyte-announces-positive-top-line-results-phase-23-trial-0",
+    "checked": "2026-12-19",
+    "reviewed": "2026-12-19",
+    "basis": "read by hand 2026-12-19: the release (Sep 12, 2023) reports V005 topline: \u201cThe principal means of evaluation was comparability of secondary patency (blood flow) at 30 days\u201d, 90.2% in extremity patients; V005 is NCT03005418, this row's trial, whose registry results were posted 2025-03-12"
    }
   },
   "dm": "2023-09"
@@ -6910,10 +6913,10 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/0001641281/000119312526104102/bolt-ex99_1.htm",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-11-17",
-    "reviewed": "2026-11-17",
-    "searched": "Bolt releases through the Q3 2026 release of 2026-11-12 and the Q3 10-Q",
-    "basis": "Company guided BDC-4182 initial data with its Q3 2026 results; the Q3 release (2026-11-12) has none."
+    "checked": "2026-12-19",
+    "reviewed": "2026-12-19",
+    "searched": "Bolt releases through the Q3 2026 release of 2026-11-12 and later news, re-read 2026-12-19",
+    "basis": "re-checked by hand 2026-12-19: Bolt guided BDC-4182 initial data with its Q3 2026 results (Q2 release, Aug 11, 2026); the Nov 12 Q3 release gave no BDC-4182 data and Bolt has said nothing since"
    }
   },
   "dm": "2026-09"
@@ -9246,10 +9249,10 @@ export default [
    "source_url": "https://clinicaltrials.gov/study/NCT05172726",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-11-18",
-    "reviewed": "2026-11-18",
-    "searched": "Organon releases since Sep 1, 2026 (FMP); ClinicalTrials.gov NCT05172726 (completed, no results posted) and NCT06134479; web search",
-    "basis": "Row label was another sponsor's trial (Elonva, NCT06134479). NCT05172726 is Organon's open-label Phase 3 of tapinarof cream in children with plaque psoriasis (safety endpoints), completed Oct 14, 2026; no results released or posted."
+    "checked": "2026-12-19",
+    "reviewed": "2026-12-19",
+    "searched": "Organon releases and ClinicalTrials.gov NCT05172726, re-read 2026-12-19",
+    "basis": "re-checked by hand 2026-12-19: NCT05172726 is an open-label Phase 3 in ages 2 to 17 with safety and tolerability primary endpoints, completed 2026-10-14 with no results posted; Organon has announced no results and given no timing"
    },
    "registry": {
     "overall_status": "COMPLETED",
@@ -9363,10 +9366,10 @@ export default [
    },
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-11-18",
-    "reviewed": "2026-11-18",
-    "searched": "Puma releases since Sep 1, 2026 incl. the Q3 2026 release of Nov 5 (alisertib only); ClinicalTrials.gov NCT03377387 (completed, no results posted); web search",
-    "basis": "NCT03377387 is a Memorial Sloan Kettering Phase Ib/II (n=34, primary endpoint MTD) with Puma only as collaborator; completed Oct 14, 2026 with no results released or posted."
+    "checked": "2026-12-19",
+    "reviewed": "2026-12-19",
+    "searched": "Puma releases through the Q3 2026 release (Nov 5) and ClinicalTrials.gov NCT03377387, re-read 2026-12-19",
+    "basis": "re-checked by hand 2026-12-19: Puma's Q3 2026 release lists only alisertib milestones (ALISCA-Breast1 at SABCS December 2026, ALISCA-Lung1 in 2027) and no neratinib readout; NCT03377387 shows no results posted"
    }
   },
   "dm": "2026-10"
@@ -9508,7 +9511,9 @@ export default [
    "resolution": {
     "state": "no_topline",
     "checked": "2026-12-19",
-    "searched": "15 sponsor press releases (FMP) through 2026-12-19; ClinicalTrials.gov 2026-12-19"
+    "reviewed": "2026-12-19",
+    "searched": "Rhythm releases through the Q3 2026 release (Nov 3) and ClinicalTrials.gov NCT06772597, read 2026-12-19",
+    "basis": "read by hand 2026-12-19: Rhythm reported interim six-month data from its Phase 2 Prader-Willi trial on Jun 13, 2026, saying the 52-week trial remains ongoing; no 52-week results and no timing given since"
    },
    "date_history": [
     {
@@ -9563,10 +9568,10 @@ export default [
    "ta_basis": "ClinicalTrials.gov conditions: Gaucher Disease Type 1, Gaucher Disease Type 3",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-11-18",
-    "reviewed": "2026-11-18",
-    "searched": "Sanofi releases since Sep 1, 2026 (FMP); ClinicalTrials.gov NCT02843035 (no results posted); web search",
-    "basis": "NCT02843035 is LEAP, a 12-patient Phase 2 of venglustat with Cerezyme in Gaucher disease type 3 (safety and CSF biomarker endpoints); no results released or posted. Sanofi's Feb 2026 LEAP2MONO Phase 3 result is a different trial."
+    "checked": "2026-12-19",
+    "reviewed": "2026-12-19",
+    "searched": "Sanofi releases and ClinicalTrials.gov NCT02843035, re-read 2026-12-19",
+    "basis": "re-checked by hand 2026-12-19: no results for LEAP (NCT02843035, venglustat with Cerezyme). Sanofi's Feb 2, 2026 topline is for the separate Phase 3 LEAP2MONO (NCT05222906), not this trial"
    }
   },
   "dm": "2026-10"
@@ -9762,10 +9767,10 @@ export default [
    "source_url": "https://clinicaltrials.gov/study/NCT04906460",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-11-18",
-    "reviewed": "2026-11-18",
-    "searched": "Wave releases from Jan 2026 incl. Q2 (Jul 30) and Q3 (Oct 27) 2026 releases; ClinicalTrials.gov NCT04906460 (no results posted)",
-    "basis": "Row named WVE-210201 (suvodirsen, discontinued); NCT04906460 is FORWARD-53, WVE-N531 in exon 53 Duchenne. No Part C results; Wave gives no new timing (Q2 2026 release: exploring partnerships before an NDA)."
+    "checked": "2026-12-19",
+    "reviewed": "2026-12-19",
+    "searched": "Wave releases through Q3 2026 and its Apr 28, 2026 corporate deck, re-read 2026-12-19",
+    "basis": "re-checked by hand 2026-12-19: Wave last reported 48-week FORWARD-53 data on Mar 26, 2025; its Apr 28, 2026 deck guides an NDA submission for WVE-N531 in 2026; no new FORWARD-53 results since"
    },
    "date_history": [
     {
@@ -15737,7 +15742,9 @@ export default [
    "resolution": {
     "state": "no_topline",
     "checked": "2026-12-19",
-    "searched": "29 sponsor press releases (FMP) through 2026-12-19; ClinicalTrials.gov 2026-12-19"
+    "reviewed": "2026-12-19",
+    "searched": "Ionis olezarsen releases and ClinicalTrials.gov NCT05185843, read 2026-12-19",
+    "basis": "read by hand 2026-12-19: NCT05185843 is a 24-patient open-label safety study in FCS patients previously on volanesorsen (safety primary endpoints, completed 2026-11-10, no results posted); Ionis's olezarsen toplines (ESSENCE, May 2025; CORE/CORE2, Sep 2025) are other trials"
    }
   },
   "dm": "2026-11"
