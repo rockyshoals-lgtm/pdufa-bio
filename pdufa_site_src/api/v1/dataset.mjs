@@ -110,8 +110,9 @@ export default [
     "date": "2025-07-30",
     "headline": "Incannex Reports Positive Topline Results from RePOSA Phase 2 Trial of IHL-42X",
     "url": "https://www.globenewswire.com/news-release/2025/07/30/3124000/0/en/Incannex-Reports-Positive-Topline-Results-from-RePOSA-Phase-2-Trial-of-IHL-42X.html",
-    "checked": "2026-11-27",
-    "basis": "sponsor press-release headline with results language that names the drug, or names this trial's disease while its text names the drug; outcome not summarised here"
+    "checked": "2026-12-19",
+    "basis": "read by hand 2026-12-19: the release (Jul 30, 2025, 08:00 ET) reports Phase 2 RePOSA results for the high-dose, low-dose and placebo arms, including that IHL-42X \u201cachieved a statistically significant reduction in percent change in AHI from baseline compared to placebo (p<0.05)\u201d; RePOSA is the registry acronym of NCT06146101, whose Phase 2 part tests the low and high doses",
+    "reviewed": "2026-12-19"
    }
   },
   "dm": "2025-05"
@@ -6010,8 +6011,9 @@ export default [
     "date": "2026-11-30",
     "headline": "Phathom Pharmaceuticals Announces Positive Phase 2 Topline Results Showing VOQUEZNA\u00ae (vonoprazan) Met Both Primary and Key Secondary Endpoints in Adults with Eosinophilic Esophagitis (EoE)",
     "url": "https://www.globenewswire.com/news-release/2026/11/30/3411811/0/en/phathom-pharmaceuticals-announces-positive-phase-2-topline-results-showing-voquezna-vonoprazan-met-both-primary-and-key-secondary-endpoints-in-adults-with-eosinophilic-esophagitis-.html",
-    "checked": "2026-11-30",
-    "basis": "sponsor press-release headline with results language that names the drug, or names this trial's disease while its text names the drug; outcome not summarised here"
+    "checked": "2026-12-19",
+    "basis": "read by hand 2026-12-19: the release (Nov 30, 2026, 07:00 ET) says \u201cVOQUEZNA (vonoprazan) 20 mg once daily met the primary endpoint\u201d and names the pHalcon-EoE-201 trial, NCT06851559, this row's registry trial; the same readout is listed as Reported on readout_phat_2026-12-31",
+    "reviewed": "2026-12-19"
    }
   },
   "dm": "2026-09"
