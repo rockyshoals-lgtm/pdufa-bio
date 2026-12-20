@@ -53,6 +53,12 @@ WHAT_APPROVED = {
     "SNDX-2025-01-16": ("Niktimvo 9 mg and 22 mg vials",
                         "Incyte and Syndax announced on January 15, 2025 that the FDA approved 9 mg and 22 mg vial sizes "
                         "of Niktimvo (axatilimab-csfr), first approved August 14, 2024."),
+    # the approval was a presentation, schedule or formula of a drug approved earlier; each is what the page's own
+    # drug fact or primary-source quote names (decision verification ledger)
+    "GSK-2025-07-17": ("Shingrix prefilled syringe", None),
+    "JNJ-2026-02-17": ("RYBREVANT FASPRO once-monthly dosing", None),
+    "AZN-2026-04-27": ("SAPHNELO pre-filled syringe and autoinjector", None),
+    "MRNA-2025-08-27": ("Spikevax and mNEXSPIKE 2025-2026 Formula", None),
 }
 
 
@@ -379,8 +385,9 @@ def main():
             # full name (or the same name without its parenthesised generic) always stays: the first such form within
             # 70 characters wins, else the shortest within 100 (only /crl pages are held to 70).
             _full_forms = []
-            if relabeled and word_t.startswith(("Approval Announced", "CRL Announced")):
-                _full = [n for n in dict.fromkeys([drug, _unparen(drug)]) if n and n.count("(") == n.count(")")]
+            if _what or (relabeled and word_t.startswith(("Approval Announced", "CRL Announced"))):
+                _full = [n for n in dict.fromkeys([drug] if _what else [drug, _unparen(drug)])
+                         if n and n.count("(") == n.count(")")]
                 _full_forms = [f"{n} {w}{ind} | {tk} {tail}"
                                for ind in _inds for n in _full for w in dict.fromkeys((word_t, word_s))
                                for tail in ("FDA Decision | pdufa.bio", "FDA Decision", "FDA")]
@@ -461,7 +468,7 @@ def main():
 
         if _seo.get("seo_desc") and len(_seo["seo_desc"]) <= 158:
             desc = _seo["seo_desc"]
-        if _what and len(_what[1]) <= 158:
+        if _what and _what[1] and len(_what[1]) <= 158:
             desc = _what[1]
         # 2026-11-18 (design red team, change 5): a page that cites no source must not promise a "decision source
         # document" in its snippet, and says the outcome has none yet
