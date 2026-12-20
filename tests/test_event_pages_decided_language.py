@@ -22,7 +22,10 @@ SITE = os.path.join(HERE, "pdufa_site_src")
 BANNER = "<!--DECBAN:BEGIN-->"
 PENDING = ("is under FDA review", "candidate under FDA review",
            "<span>FDA PDUFA target date</span>", "FDA decision (PDUFA) target <b>",
-           "The FDA PDUFA target date for")
+           "The FDA PDUFA target date for",
+           # 2026-12-20: the structured-data FAQ answer on the CagriSema/Glemway pages kept this pending sentence
+           # under "What did the FDA decide" after the Dec 17 approval (the visible answer was already decided)
+           "No FDA goal date has been announced for")
 
 
 def test_event_pages_decided_language():

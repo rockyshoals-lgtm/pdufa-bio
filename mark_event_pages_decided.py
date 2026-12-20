@@ -276,6 +276,18 @@ def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=
                  lambda m: (f"The FDA decided {tk}'s ({m.group(1)}) application for {m.group(2)} "
                             f"{faq_on}: {word}.{goal_sent} Verify against the linked primary source."),
                  doc)
+    # 2026-12-20 (NVO CagriSema/Glemway): fix_not_announced_pages.py had restated the JSON-LD answer as "No FDA goal date
+    # has been announced for CagriSema (NVO); ..." before the approval. The visible answer was rewritten above, but this
+    # shape matched nothing, so the structured-data copy kept the pending answer under "What did the FDA decide". Give it
+    # the visible decided answer (the same string, so the two carriers agree), or build one when no visible copy exists.
+    def _no_goal_answer(m):
+        vis = re.search(r"The FDA decided " + re.escape(tk) + r"(?:'|&#x27;)s [^<\"]*? Verify against the linked primary source\.", doc)
+        if vis:
+            return _html.unescape(vis.group(0)).replace('"', "'")
+        return (f"The FDA decided {tk}'s application for {m.group(1)} {faq_on}: {word}.{goal_sent} "
+                "Verify against the linked primary source.").replace('"', "'")
+    doc = re.sub(r"No FDA goal date has been announced for ([^\"<]*?) \(" + re.escape(tk) + r"\); the sponsor's latest filing "
+                 r"states none\. Dates are company/FDA-sourced; verify against the filing\.", _no_goal_answer, doc)
     doc = doc.replace("candidate under FDA review for", verb_faq)
     doc = doc.replace("candidate under FDA review", verb_faq[: -len(" for")])
     # 5. Event schema: the decision, not the target
