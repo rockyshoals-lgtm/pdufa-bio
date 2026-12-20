@@ -2696,6 +2696,17 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/0001582313/000119312526498652/d155590dex991.htm",
    "guided_window": "2026-12-31",
    "note": "OMW 2026-12-19, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_nvs_2026-12-31-remibrutin-2",
+   "t": "NVS",
+   "drug": "remibrutinib",
+   "reported_date": "2026-12-17",
+   "outcome": "reported",
+   "summary": "Novartis AG reported this readout on 2026-12-17: “Novartis Rhapsido® (remibrutinib) Phase III trial shows clinically meaningful symptom improvement in adolescents with chronic spontaneous urticaria (CSU)” (Novartis media release, 07:15 CET = 1:15 AM ET, before the US open). Per Novartis, the study was not powered to establish statistical significance compared with placebo.",
+   "source_url": "https://www.novartis.com/news/media-releases/novartis-rhapsido-remibrutinib-phase-iii-trial-shows-clinically-meaningful-symptom-improvement-adolescents-chronic-spontaneous-urticaria-csu",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-19; release time 07:15 CET from the Ritzau copy of the release, so Dec 17 is the US trading day; red-teamed against Novartis's release"
   }
  ]
 }
