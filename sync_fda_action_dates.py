@@ -143,7 +143,7 @@ def candidates(results, lo, hi):
             letter = next((x.get("url") for x in s.get("application_docs", [])
                            if (x.get("type") or "").lower() == "letter" and x.get("url")), None)
             out.append((d, appl, s.get("submission_type", ""), s.get("submission_number", ""), letter,
-                        res.get("sponsor_name", "")))
+                        res.get("sponsor_name", ""), str(s.get("submission_class_code") or "")))
     return out
 
 
@@ -276,6 +276,16 @@ def main():
             pick = [f for f in same_day if f[1] in own]
             if len(pick) == 1:
                 found = pick + [f for f in found if f != pick[0]]
+        # One letter can approve several supplements of the same application (Foundayo 2026-12-11: S-002, the type 2
+        # diabetes indication, with S-008, a labeling change; Winrevair 2026-09-21: S-012, HYPERION, with S-016 and
+        # S-017). The tuple sort put the highest number first ("8" > "2"), so the record named the labeling change.
+        # Name the efficacy supplement; failing a class code, the lowest-numbered one.
+        if found:
+            same = [f for f in found if f[0] == found[0][0] and f[1] == found[0][1]]
+            if len(same) > 1:
+                eff = [f for f in same if f[6].upper().startswith("EFFIC")]
+                pick = min(eff or same, key=lambda f: int(f[3]) if str(f[3]).isdigit() else 10 ** 6)
+                found = [pick] + [f for f in found if f != pick]
         if waiting and found and not found[0][4]:
             print(f"  {rid}: Drugs@FDA lists the approval but not its letter yet; the record still says so")
             found = []
@@ -286,7 +296,7 @@ def main():
             if d.get("decision_date_unsourced"):
                 print(f"  {rid}: still no Drugs@FDA record (terms {terms_for(r)}); stays excluded")
             continue
-        date_, appl, stype, sno, letter, sponsor = found[0]
+        date_, appl, stype, sno, letter, sponsor = found[0][:6]
         iso = date_.isoformat()
         label = record_label(appl, stype, sno)
         url = letter or overview_url(appl)

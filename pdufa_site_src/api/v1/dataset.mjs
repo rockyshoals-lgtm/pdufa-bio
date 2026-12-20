@@ -6389,11 +6389,11 @@ export default [
    "decision_source": "Merck news release 2026-09-22 (6:45 am EDT)",
    "decision_source_url": "https://www.merck.com/news/u-s-fda-approves-update-to-the-label-for-winrevair-sotatercept-csrk-to-include-data-from-the-phase-3-hyperion-trial-evaluating-adults-recently-diagnosed-with-pulmonary-arterial-hypertensio/",
    "decision_quote": "Merck ... today announced the U.S. Food and Drug Administration (FDA) has approved an update to the U.S. product label for WINREVAIR (sotatercept-csrk) for injection, 45mg, 60mg, based on the Phase 3 HYPERION trial.",
-   "decision_date_note": "The FDA's action date, September 21, 2026, is from Drugs@FDA (BLA 761363 S-017). 2026-09-22 is the day the sponsor announced it.",
+   "decision_date_note": "The FDA's action date, September 21, 2026, is from Drugs@FDA (BLA 761363 S-012). 2026-09-22 is the day the sponsor announced it.",
    "review": "Label update (supplemental application) approved September 22, 2026, one day after the September 21 PDUFA goal date, adding HYPERION efficacy and safety data in adults newly diagnosed with PAH (WHO Group 1) at intermediate to high risk. Not a new indication: the approved indication is unchanged; the label gains HYPERION data and additional hypersensitivity safety language.",
    "fda_action_date": "2026-09-21",
    "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761363Orig1s012,s016,s017ltr.pdf",
-   "fda_action_record": "BLA 761363 S-017",
+   "fda_action_record": "BLA 761363 S-012",
    "runup_summary": {
     "basis": "decided",
     "unit": "pct",
@@ -53930,8 +53930,8 @@ export default [
    },
    "fda_action_date": "2026-12-11",
    "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220934Orig1s002,%20s008ltr.pdf",
-   "fda_action_record": "NDA 220934 S-008",
-   "decision_date_note": "The FDA's action date, December 11, 2026, is from Drugs@FDA (NDA 220934 S-008). 2026-12-11 is the day the sponsor announced it."
+   "fda_action_record": "NDA 220934 S-002",
+   "decision_date_note": "The FDA's action date, December 11, 2026, is from Drugs@FDA (NDA 220934 S-002). 2026-12-11 is the day the sponsor announced it."
   }
  },
  {
