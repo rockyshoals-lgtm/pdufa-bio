@@ -139,9 +139,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-20",
-"hash": "4969acbe237328b1",
+"hash": "0f3abdd4c52ea536",
 "hv": 3,
-"ts": "2026-12-20T03:23:34-05:00"
+"ts": "2026-12-20T03:51:53-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -9205,10 +9205,10 @@
 "ts": "2026-12-14T00:43:26-05:00"
 },
 "pdufa_site_src/drug/jemperli/index.html": {
-"date": "2026-12-06",
-"hash": "4419f48f3c34ac59",
+"date": "2026-12-20",
+"hash": "992edd8757d47871",
 "hv": 3,
-"ts": "2026-12-06T22:16:34-05:00"
+"ts": "2026-12-20T03:52:01-05:00"
 },
 "pdufa_site_src/drug/jideytro/index.html": {
 "date": "2026-10-03",
