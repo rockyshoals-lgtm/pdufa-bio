@@ -12620,15 +12620,14 @@ export default [
   "type": "PDUFA",
   "ta": "",
   "cap": "Large",
-  "st": "Under review",
-  "url": "/pdufa/NVO-am833",
-  "ua": "2026-11-10T03:04:49Z",
+  "st": "Decided",
+  "url": "/fda-decision/NVO-2026-12-17",
+  "ua": "2026-12-20T00:34:07Z",
   "_d": {
    "nct_id": null,
    "indication": "Obesity / weight management",
    "market_cap_usd": 177736670948.44,
    "cash_runway_months": null,
-   "days_to_decision": 174,
    "cohort_move_median_pct": 0.02,
    "cohort_move_p25_pct": -0.94,
    "cohort_move_p75_pct": 1.03,
@@ -12652,8 +12651,28 @@ export default [
    "filed_indication": "Weight reduction and maintenance in adults with obesity, or overweight with a weight-related comorbidity",
    "indication_quote": "to reduce excess body weight and maintain weight reduction long term in adults with obesity or overweight in the presence of at least one weight-related comorbid condition",
    "evidence_source_url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916470",
-   "verified_at": "2026-12-06"
-  }
+   "verified_at": "2026-12-06",
+   "brand": "Glemway",
+   "inn": "semaglutide and cagrilintide",
+   "approved_use": "To use in weight reduction and long-term maintenance in adults with obesity or adults with overweight with at least one weight-related comorbid condition, in conjunction with a reduced-calorie diet and increased physical activity",
+   "decision_source": "FDA, Novel Drug Approvals for 2026 (no. 60, Glemway)",
+   "decision_source_url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+   "decision_quote": "60. Glemway | semaglutide and cagrilintide | 12/17/2026 | To use in weight reduction and long-term maintenance in adults with obesity or adults with overweight with at least one weight-related comorbid condition, in conjunction with a reduced-calorie diet and increased physical activity",
+   "decision_note": "The FDA's Novel Drug Approvals for 2026 list records Glemway (semaglutide and cagrilintide) as approved on December 17, 2026, within the fourth quarter of 2026, the period pdufa.bio tracked for this decision from Novo Nordisk's Q3 2026 report; no exact PDUFA goal date was disclosed, so no early or late margin is published. Novo Nordisk announced the approval the same day (5:15 PM ET).",
+   "fda_action_date": "2026-12-17",
+   "fda_action_source_url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+   "fda_action_record": "FDA, Novel Drug Approvals for 2026 (no. 60, Glemway)",
+   "seo_desc": "The FDA approved Glemway (semaglutide and cagrilintide) on Dec 17, 2026, per the FDA's Novel Drug Approvals list. FDA-approved use: to use in weight reduction and long-term maintenance in adults with obesity or adults with overweight with at least one weight-related comorbid condition, in conjunction with a reduced-calorie diet and increased physical activity.",
+   "auto_posted": {
+    "by": "apply_1217_glemway_approval.py (read by hand)",
+    "at": "2026-12-20T00:34:07Z",
+    "from": "FDA Novel Drug Approvals list"
+   },
+   "announcement": "Novo Nordisk release, December 17, 2026 (5:15 PM ET)",
+   "announcement_url": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643"
+  },
+  "oc": "Approved",
+  "dcd": "2026-12-17"
  },
  {
   "id": "pdufa_nvo_mim8_2026-09-30",
