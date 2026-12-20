@@ -9,6 +9,7 @@ sys.path.insert(0, ROOT)
 
 def main():
     from build_ticker_hubs import pretty
+    from readout_tip import is_tip, LABEL as TIP_LABEL
     s = open(os.path.join(SITE, 'api', 'v1', 'dataset.mjs'), encoding='utf-8').read()
     rows = json.loads(s[s.index('['):s.rindex(']') + 1])
     bad, n = [], 0
@@ -22,8 +23,10 @@ def main():
         if not os.path.exists(p):
             continue
         n += 1
-        lab = 'Results presented ' if res.get('kind') == 'presentation' else 'Results released '
-        if lab + pretty(res['date']) not in open(p, encoding='utf-8').read():
+        want = ('Results presented ' if res.get('kind') == 'presentation' else 'Results released ') + pretty(res['date'])
+        if is_tip(res):  # 2026-12-20: a trial-in-progress poster names its day under its own label (tip_poster_labels)
+            want = f"{TIP_LABEL}, {pretty(res['date'])}"
+        if want not in open(p, encoding='utf-8').read():
             bad.append(r['id'])
     if bad:
         print('FAIL -- hub shows the registry month, not the release day, for:', ', '.join(bad)); sys.exit(1)
