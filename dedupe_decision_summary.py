@@ -68,6 +68,8 @@ def content(doc, span):
     k = doc.find("<!--DFAQ:END-->")
     body = doc[i:st] + doc[en:(k if k > en else len(doc))]
     body = re.sub(r"<!--(RELATED|SITELINKS|LETTERSLINK|F13|VERIFIED|FIRSTREC):BEGIN-->.*?<!--\1:END-->", " ", body, flags=re.S)
+    # 2026-12-20: build_follow.py's What's next block (the ticker's next dates, the site's next goal dates) is navigation
+    body = re.sub(r"<!--FOLLOW:B-->.*?<!--FOLLOW:E-->", " ", body, flags=re.S)
     return plain(body)
 
 

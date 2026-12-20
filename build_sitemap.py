@@ -110,6 +110,9 @@ BOILER = [
     # 2026-11-11: inject_site_links.py's site-wide Browse row and peer links are navigation, not page content.
     re.compile(r"<!--(SITELINKS|RELATED|LINKHUB):BEGIN-->.*?<!--\1:END-->", re.S),
     re.compile(r"<!--TICKERIDX:BEGIN-->.*?<!--TICKERIDX:END-->", re.S),
+    # 2026-12-20: build_follow.py's Follow strip and What's next block are navigation (the ticker's next dates and the
+    # site's next goal dates), rebuilt every run; counting them would move lastmod on ~1,000 pages with no new content.
+    re.compile(r"<!--FOLLOW:B-->.*?<!--FOLLOW:E-->", re.S),
     # The modification date itself, in both the meta block and the JSON-LD. This one is not
     # optional: the date is DERIVED from this hash, so if it also fed back into it, every build
     # would see a new hash, advance the date, rewrite it, and the date would climb every night
