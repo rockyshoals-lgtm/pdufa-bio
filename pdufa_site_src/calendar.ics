@@ -5329,13 +5329,14 @@ DTSTAMP:20261220T212244Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:ATOS Readout: (Z)-endoxifen Karisma 24-month follow-up results\, SA
- BCS poster P3-4-08 (scheduled date passed\, no company results release fou
- nd)
-DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
- lts release found. Primary source: https://www.prnewswire.com/news-release
- s/atossa-therapeutics-announces-four-z-endoxifen-abstracts-at-the-2026-san
- -antonio-breast-cancer-symposium-302954759.html Source: pdufa.bio. Informa
- tional only\, not investment advice.
+ BCS poster P3-4-08 (results released Dec 17\, 2026)
+DESCRIPTION:Confirmed date. Status: Results released Dec 17\, 2026. Results
+  source: https://www.prnewswire.com/news-releases/atossa-therapeutics-pres
+ ents-final-24-month-karisma-durability-results-at-sabcs-2026-302970619.htm
+ l Primary source: https://www.prnewswire.com/news-releases/atossa-therapeu
+ tics-announces-four-z-endoxifen-abstracts-at-the-2026-san-antonio-breast-c
+ ancer-symposium-302954759.html Source: pdufa.bio. Informational only\, not
+  investment advice.
 URL:https://www.pdufa.bio/ticker/ATOS
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -8889,14 +8890,15 @@ DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:GERN Readout: imetelstat (RYTELO) + azacitidine with or without ven
  etoclax Phase 1/1b IMAGINE trial-in-progress poster (study design\, no res
- ults) (results presented Dec 13\, 2026)
-DESCRIPTION:Confirmed date. Status: Results presented Dec 13\, 2026. Result
- s source: https://ir.geron.com/news-releases/news-release-details/geron-co
- rporation-announces-six-presentations-ash-2026-highlight Primary source: h
- ttps://www.globenewswire.com/news-release/2026/11/04/3395386/35501/en/gero
- n-corporation-to-present-data-highlighting-clinical-and-biological-activit
- y-of-rytelo-imetelstat-at-ash-2026.html Source: pdufa.bio. Informational o
- nly\, not investment advice.
+ ults) (trial-in-progress poster\, study design only\, no results\, Dec 13\
+ , 2026)
+DESCRIPTION:Confirmed date. Status: Trial-in-progress poster\, study design
+  only\, no results\, Dec 13\, 2026. Company source: https://ir.geron.com/n
+ ews-releases/news-release-details/geron-corporation-announces-six-presenta
+ tions-ash-2026-highlight Primary source: https://www.globenewswire.com/new
+ s-release/2026/11/04/3395386/35501/en/geron-corporation-to-present-data-hi
+ ghlighting-clinical-and-biological-activity-of-rytelo-imetelstat-at-ash-20
+ 26.html Source: pdufa.bio. Informational only\, not investment advice.
 URL:https://www.pdufa.bio/ticker/GERN
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -20,6 +20,9 @@ Idempotent: the results block is delimited by <!--/readout-results--> and replac
 import argparse, json, os, re, time
 import datetime as dt
 import urllib.request, urllib.error
+import sys as _tsys
+_tsys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from readout_tip import is_tip, LABEL as TIP_LABEL  # noqa: E402
 
 SITE = "pdufa_site_src"
 PAGE = os.path.join(SITE, "readouts", "index.html")
@@ -286,6 +289,8 @@ def build_section(readouts, key, limit):
         ros = str(reg.get("overall_status") or "").upper()
         if res.get("state") == "sponsor_release" and res.get("date"):
             kind = "Company-posted presentation" if res.get("kind") == "presentation" else "Sponsor release"
+            if is_tip(res):  # 2026-12-20: a trial-in-progress poster gives the study design only
+                kind = TIP_LABEL + ", company release"
             found = (f'<span style="color:#46d17f">{kind} {esc(str(res["date"])[:10])}</span>')
             href = esc(res.get("url") or r["url"] or "#")
         elif res.get("state") == "company_stopped" and res.get("date"):
