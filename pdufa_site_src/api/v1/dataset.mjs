@@ -19806,15 +19806,15 @@ export default [
   "id": "readout_xene_2026-12-31",
   "t": "XENE",
   "company": "Xenon Pharmaceuticals Inc.",
-  "d": "2026-12-31",
-  "dp": "month",
+  "d": "2026-12-16",
+  "dp": "day",
   "name": "azetukalner X-NOVA2 Phase 3 topline",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/09/3398912/33485/en/xenon-reports-q3-2026-financial-results-and-provides-business-update.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://www.financialcontent.com/article/gnwcq-2026-12-16-xenon-announces-positive-topline-data-from-phase-3-x-nova2-trial-of-azetukalner-in-major-depressive-disorder",
+  "ua": "2026-12-20T00:53:34Z",
   "_d": {
    "nct_id": null,
    "indication": "Major depressive disorder",
@@ -19836,9 +19836,16 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-09)"
+    },
+    {
+     "date": "2026-12-16",
+     "changed": "2026-12-19",
+     "why": "The company's release of 2026-12-16 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Major depressive disorder"
+   "ta_basis": "Company release: indication stated as Major depressive disorder",
+   "review": "Xenon Pharmaceuticals Inc. reported this readout on 2026-12-16: \u201cXenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder\u201d (company press release (GlobeNewswire, Dec 16, 2026, 7:00 AM ET); NCT06775379). \u201cThe study met its primary endpoint of change from baseline in the Hamilton Depression Rating Scale, or HAMD-17, score at week six compared with placebo (-3.94-point difference from placebo, p=0.00000052).\u201d",
+   "reported_source_url": "https://www.financialcontent.com/article/gnwcq-2026-12-16-xenon-announces-positive-topline-data-from-phase-3-x-nova2-trial-of-azetukalner-in-major-depressive-disorder"
   },
   "dm": "2026-12"
  },
@@ -38963,15 +38970,15 @@ export default [
   "id": "readout_dtil_2026-12-31",
   "t": "DTIL",
   "company": "Precision BioSciences",
-  "d": "2026-12-31",
-  "dp": "year",
+  "d": "2026-11-05",
+  "dp": "day",
   "name": "PBGENE-DMD Phase 1/2 FUNCTION-DMD Initial safety data",
   "type": "Readout",
   "ta": "Rare disease",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069115/q32026earningsrelease_final.htm",
-  "ua": "2026-11-26T23:43:23Z",
+  "st": "Reported",
+  "url": "https://biospace.com/press-releases/precision-biosciences-announces-positive-dsmb-safety-review-supporting-additional-pbgene-dmd-dosing-in-phase-1-2-function-dmd-study",
+  "ua": "2026-12-20T00:53:34Z",
   "_d": {
    "nct_id": null,
    "indication": "Duchenne muscular dystrophy (DMD)",
@@ -38993,9 +39000,16 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (SEC 8-K EX-99.1 (Q3 2026 results) 2026-11-03)"
+    },
+    {
+     "date": "2026-11-05",
+     "changed": "2026-12-19",
+     "why": "The company's release of 2026-11-05 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (year)."
     }
    ],
-   "ta_basis": "Sponsor SEC filing: indication stated as Duchenne muscular dystrophy (DMD)"
+   "ta_basis": "Sponsor SEC filing: indication stated as Duchenne muscular dystrophy (DMD)",
+   "review": "Precision BioSciences, Inc. reported this readout on 2026-11-05: \u201cPrecision BioSciences Announces Positive DSMB Safety Review Supporting Additional PBGENE-DMD Dosing in Phase 1/2 FUNCTION-DMD Study\u201d (company press release (Business Wire, Nov 5, 2026); NCT07429240). \u201cNo serious adverse events or adverse events of special interest were reported in the first patient through week eight.\u201d",
+   "reported_source_url": "https://biospace.com/press-releases/precision-biosciences-announces-positive-dsmb-safety-review-supporting-additional-pbgene-dmd-dosing-in-phase-1-2-function-dmd-study"
   }
  },
  {
@@ -44701,15 +44715,15 @@ export default [
   "id": "readout_nvs_2026-12-31-remibrutin-2",
   "t": "NVS",
   "company": "Novartis Ag",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-17",
+  "dp": "day",
   "name": "remibrutinib (Rhapsido) Phase 3 (CSU adolescents) readout",
   "type": "Readout",
   "ta": "Immunology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-  "ua": "2026-11-27T03:05:10Z",
+  "st": "Reported",
+  "url": "https://www.novartis.com/news/media-releases/novartis-rhapsido-remibrutinib-phase-iii-trial-shows-clinically-meaningful-symptom-improvement-adolescents-chronic-spontaneous-urticaria-csu",
+  "ua": "2026-12-20T00:53:34Z",
   "_d": {
    "nct_id": null,
    "indication": "Chronic spontaneous urticaria, adolescents",
@@ -44731,9 +44745,16 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-11-19)"
+    },
+    {
+     "date": "2026-12-17",
+     "changed": "2026-12-19",
+     "why": "The company's release of 2026-12-17 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (quarter)."
     }
    ],
-   "ta_basis": "indication named in company source: Chronic spontaneous urticaria, adolescents"
+   "ta_basis": "indication named in company source: Chronic spontaneous urticaria, adolescents",
+   "review": "Novartis AG reported this readout on 2026-12-17: \u201cNovartis Rhapsido\u00ae (remibrutinib) Phase III trial shows clinically meaningful symptom improvement in adolescents with chronic spontaneous urticaria (CSU)\u201d (Novartis media release (Basel, Dec 17, 2026); NCT05677451). \u201cClinically meaningful improvements in itch and hives observed in adolescents aged 12 to 17; per Novartis, the study was not powered to establish statistical significance compared with placebo.\u201d",
+   "reported_source_url": "https://www.novartis.com/news/media-releases/novartis-rhapsido-remibrutinib-phase-iii-trial-shows-clinically-meaningful-symptom-improvement-adolescents-chronic-spontaneous-urticaria-csu"
   },
   "dm": "2026-12"
  },

@@ -2685,6 +2685,17 @@
    "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420712/0/en/sellas-life-sciences-announces-positive-preliminary-phase-2-data-showing-sls009-in-combination-with-azacitidine-venetoclax-more-than-doubled-response-rate-in-newly-diagnosed-tp53-m.html",
    "guided_window": "2026-Q4",
    "note": "date check 2026-12-18, red-teamed against the company's release"
+  },
+  {
+   "id": "readout_xene_2026-12-31",
+   "t": "XENE",
+   "drug": "azetukalner",
+   "reported_date": "2026-12-16",
+   "outcome": "reported",
+   "summary": "Xenon Pharmaceuticals Inc. reported this readout on 2026-12-16: “Xenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder” (company press release (GlobeNewswire, Dec 16, 2026, 7:00 AM ET)).",
+   "source_url": "https://www.financialcontent.com/article/gnwcq-2026-12-16-xenon-announces-positive-topline-data-from-phase-3-x-nova2-trial-of-azetukalner-in-major-depressive-disorder",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-19, red-teamed against the company's release"
   }
  ]
 }
