@@ -215,6 +215,13 @@ def main():
             cache[k] = {"fetched": td.isoformat(), "items": items, "openfda_total": total, "complete": complete}
             time.sleep(0.3)
     if not a.dry_run:
+        # 2026-12-20: letter and label addresses are written so they open (a space becomes %20, see fda_url.py)
+        from fda_url import clean as _clean_url
+        for _v in cache.values():
+            for _x in (_v.get("items") or []) if isinstance(_v, dict) else []:
+                for _k in ("letter", "label"):
+                    if _x.get(_k):
+                        _x[_k] = _clean_url(_x[_k])
         io.open(CACHE, "w", encoding="utf-8").write(json.dumps(cache, indent=0, ensure_ascii=False))
     tpl = io.open(os.path.join(SITE, "methodology", "index.html"), encoding="utf-8").read()
     rows = []

@@ -12,7 +12,7 @@
 "class": "Efficacy",
 "date": "2025-01-15",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761279Orig1s002ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761279s002lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761279s002lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -37,7 +37,7 @@
 "class": "Efficacy",
 "date": "2025-01-15",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761279Orig1s003ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761279s003lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761279s003lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -62,7 +62,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-01-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219122Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219122s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219122s000lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },
@@ -76,7 +76,7 @@
 "class": "Efficacy",
 "date": "2025-01-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210259Orig1s011;216387Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210259s011lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210259s011lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -96,7 +96,7 @@
 "class": "Efficacy",
 "date": "2025-01-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210259Orig1s011;216387Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216387s005lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216387s005lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -146,7 +146,7 @@
 "class": "Efficacy",
 "date": "2025-01-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125147Orig1s213ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125147s213lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125147s213lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -176,7 +176,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-01-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761394Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761394s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761394s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -196,7 +196,7 @@
 "class": "Efficacy",
 "date": "2025-01-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211243Orig1s016ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s016lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s016lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -216,7 +216,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-01-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214759Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214759s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214759s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -241,7 +241,7 @@
 "class": "Efficacy",
 "date": "2025-01-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761036Orig1s051ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761036s051lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761036s051lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -265,8 +265,8 @@
 "sub": "ORIG-1",
 "class": "",
 "date": "2025-01-24",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761420Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761420s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761420Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761420s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -301,7 +301,7 @@
 "class": "Efficacy",
 "date": "2025-01-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761269Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761269s005lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761269s005lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -325,7 +325,7 @@
 "sub": "SUPPL-48",
 "class": "Efficacy",
 "date": "2025-01-27",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125477Orig1s048ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125477Orig1s048ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125477s048lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -350,7 +350,7 @@
 "sub": "SUPPL-32",
 "class": "Efficacy",
 "date": "2025-01-27",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761139Orig1s032s035ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761139Orig1s032s035ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761139s032s035lbl.pdf",
 "priority": "PRIORITY",
 "products": [
@@ -371,7 +371,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-01-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219141Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219141s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219141s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -390,8 +390,8 @@
 "sub": "SUPPL-172",
 "class": "Efficacy",
 "date": "2025-01-28",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125514Orig1s172ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s172lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125514Orig1s172ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s172lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -411,7 +411,7 @@
 "class": "Efficacy",
 "date": "2025-01-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209637Orig1s025ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209637s025lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209637s025lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -455,8 +455,8 @@
 "sub": "SUPPL-132",
 "class": "Efficacy",
 "date": "2025-01-28",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125377Orig1s132ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125377s132lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125377Orig1s132ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125377s132lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -475,8 +475,8 @@
 "sub": "SUPPL-33",
 "class": "Efficacy",
 "date": "2025-01-29",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/206947Orig1s033ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/206947s033lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/206947Orig1s033ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/206947s033lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -521,7 +521,7 @@
 "class": "Type 4 - New Combination",
 "date": "2025-01-30",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215431Orig1s000correctedltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215431Orig1s000correctedlbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215431Orig1s000correctedlbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -541,7 +541,7 @@
 "class": "Efficacy",
 "date": "2025-01-31",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217188Orig1s008ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217188s008lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217188s008lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -593,7 +593,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-02-03",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214056Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214056s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214056s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -612,8 +612,8 @@
 "sub": "SUPPL-6",
 "class": "Efficacy",
 "date": "2025-02-03",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761197Orig1s006ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761197s006lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761197Orig1s006ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761197s006lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -653,7 +653,7 @@
 "class": "Efficacy",
 "date": "2025-02-07",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210867Orig1s006ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210867s006lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210867s006lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -693,7 +693,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-02-11",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219285Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219285s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219285s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -743,7 +743,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-02-11",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219389Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219389s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219389s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -768,7 +768,7 @@
 "class": "Efficacy",
 "date": "2025-02-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217225Orig1s001ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217225s001lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217225s001lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -788,7 +788,7 @@
 "class": "",
 "date": "2025-02-13",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761392Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761392Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761392Orig1s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -813,7 +813,7 @@
 "class": "",
 "date": "2025-02-14",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761325Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761325Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761325Orig1s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -838,7 +838,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-02-14",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219304Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219304s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219304s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -868,7 +868,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-02-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218922Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218922s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218922s000lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },
@@ -881,8 +881,8 @@
 "sub": "SUPPL-15",
 "class": "Efficacy",
 "date": "2025-02-19",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/208351Orig1s014, s015ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208351s014s015lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/208351Orig1s014,%20s015ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208351s014s015lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -901,8 +901,8 @@
 "sub": "SUPPL-14",
 "class": "Efficacy",
 "date": "2025-02-19",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/208351Orig1s014, s015ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208351s014s015lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/208351Orig1s014,%20s015ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208351s014s015lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -922,7 +922,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-02-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219488Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219488s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219488s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -942,7 +942,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-02-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218038Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218038s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218038s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -991,7 +991,7 @@
 "sub": "SUPPL-10",
 "class": "Efficacy",
 "date": "2025-02-21",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203214Orig1s038, 208246Orig1s025, 213082Orig1s010ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203214Orig1s038,%20208246Orig1s025,%20213082Orig1s010ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203214s038,208246s025,213082s010lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -1011,7 +1011,7 @@
 "sub": "SUPPL-38",
 "class": "Efficacy",
 "date": "2025-02-21",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203214Orig1s038, 208246Orig1s025, 213082Orig1s010ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203214Orig1s038,%20208246Orig1s025,%20213082Orig1s010ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203214s038,208246s025,213082s010lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -1036,7 +1036,7 @@
 "sub": "SUPPL-25",
 "class": "Efficacy",
 "date": "2025-02-21",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203214Orig1s038, 208246Orig1s025, 213082Orig1s010ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203214Orig1s038,%20208246Orig1s025,%20213082Orig1s010ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203214s038,208246s025,213082s010lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -1082,7 +1082,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-02-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218475Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218475s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218475s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1107,7 +1107,7 @@
 "class": "Efficacy",
 "date": "2025-02-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761069Orig1s051ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761069s051lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761069s051lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1127,7 +1127,7 @@
 "class": "Efficacy",
 "date": "2025-02-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/204410Orig1s029ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204410s029lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204410s029lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -1146,8 +1146,8 @@
 "sub": "SUPPL-448",
 "class": "Efficacy",
 "date": "2025-02-28",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125166Orig1s448, 761108Orig1s038ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125166s448,761108s038lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125166Orig1s448,%20761108Orig1s038ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125166s448,761108s038lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -1167,7 +1167,7 @@
 "class": "",
 "date": "2025-02-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761404Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761404s000lbledt.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761404s000lbledt.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1192,7 +1192,7 @@
 "class": "Efficacy",
 "date": "2025-02-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/103909Orig1s5197ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/103909s5197lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/103909s5197lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1219,7 +1219,7 @@
 "class": "Type 9 - New indication submitted as distinct BLA, consolidated",
 "date": "2025-03-03",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761380Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761380s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761380s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1264,7 +1264,7 @@
 "class": "Efficacy",
 "date": "2025-03-06",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209988Orig1s003ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209988s003lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209988s003lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1344,7 +1344,7 @@
 "class": "",
 "date": "2025-03-07",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761399Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761399s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761399s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1474,7 +1474,7 @@
 "class": "Efficacy",
 "date": "2025-03-07",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202806Orig1s033,217514Orig1s006ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/202806s033,217514s006lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/202806s033,217514s006lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1499,7 +1499,7 @@
 "class": "Efficacy",
 "date": "2025-03-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210496Orig1s018ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210496s018lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210496s018lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1519,7 +1519,7 @@
 "class": "Efficacy",
 "date": "2025-03-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210498Orig1s011ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210498s011lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210498s011lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1538,8 +1538,8 @@
 "sub": "ORIG-1",
 "class": "Type 3 - New Dosage Form",
 "date": "2025-03-13",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218772Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218772s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218772Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218772s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1558,7 +1558,7 @@
 "sub": "ORIG-1",
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-03-13",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215425Orig1s000ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215425Orig1s000ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215425s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -1578,8 +1578,8 @@
 "sub": "SUPPL-2",
 "class": "Efficacy",
 "date": "2025-03-13",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215559Orig1s002ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215559s002lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215559Orig1s002ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215559s002lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1639,7 +1639,7 @@
 "class": "",
 "date": "2025-03-14",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761449Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761449s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761449s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1659,7 +1659,7 @@
 "class": "Efficacy",
 "date": "2025-03-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210134Orig1s004ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210134s004lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210134s004lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -1679,7 +1679,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-03-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218647Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218647s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218647s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1719,7 +1719,7 @@
 "class": "Efficacy",
 "date": "2025-03-20",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215515Orig1s006ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215515s006lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215515s006lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -1739,7 +1739,7 @@
 "class": "Efficacy",
 "date": "2025-03-20",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218276Orig1d004ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218276s004lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218276s004lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -1759,7 +1759,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-03-20",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219592Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219592s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219592s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1779,7 +1779,7 @@
 "class": "Efficacy",
 "date": "2025-03-20",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761061Orig1s024ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761061s024lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761061s024lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -1799,7 +1799,7 @@
 "class": "Efficacy",
 "date": "2025-03-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/205395Orig1s028ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/205395s028lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/205395s028lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1824,7 +1824,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-03-25",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218230Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218230s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218230s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -1844,7 +1844,7 @@
 "class": "",
 "date": "2025-03-25",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761398Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761398Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761398Orig1s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1899,7 +1899,7 @@
 "class": "Type 2 - New Active Ingredient",
 "date": "2025-03-26",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/216665Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216665s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216665s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -1929,7 +1929,7 @@
 "class": "Efficacy",
 "date": "2025-03-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215842Orig1s002ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215842s002lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215842s002lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -1958,7 +1958,7 @@
 "sub": "SUPPL-1",
 "class": "Efficacy",
 "date": "2025-03-28",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202971Orig1s018, 217006Orig1s001ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202971Orig1s018,%20217006Orig1s001ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/202971s018,217006s001lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -1983,7 +1983,7 @@
 "sub": "SUPPL-18",
 "class": "Efficacy",
 "date": "2025-03-28",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202971Orig1s018, 217006Orig1s001ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202971Orig1s018,%20217006Orig1s001ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/202971s018,217006s001lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -2018,7 +2018,7 @@
 "sub": "SUPPL-50",
 "class": "Efficacy",
 "date": "2025-03-28",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761069Orig1s050ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761069Orig1s050ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761069s050lbl.pdf",
 "priority": "PRIORITY",
 "products": [
@@ -2038,7 +2038,7 @@
 "sub": "SUPPL-21",
 "class": "Efficacy",
 "date": "2025-03-28",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021,%20s024ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -2058,7 +2058,7 @@
 "sub": "ORIG-1",
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-03-28",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219019Orig1s000ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219019Orig1s000ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219019s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -2110,8 +2110,8 @@
 "sub": "ORIG-1",
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-04-03",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/206056Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/206056s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/206056Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/206056s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2140,8 +2140,8 @@
 "sub": "SUPPL-3",
 "class": "Efficacy",
 "date": "2025-04-03",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761142Orig1s003ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761142s003lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761142Orig1s003ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761142s003lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -2160,8 +2160,8 @@
 "sub": "SUPPL-16",
 "class": "Efficacy",
 "date": "2025-04-04",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/205435Orig1s016, 205436Orig1s013ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/205435s016,205436s013lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/205435Orig1s016,%20205436Orig1s013ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/205435s016,205436s013lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2180,8 +2180,8 @@
 "sub": "SUPPL-13",
 "class": "Efficacy",
 "date": "2025-04-04",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/205435Orig1s016, 205436Orig1s013ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/205435s016,205436s013lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/205435Orig1s016,%20205436Orig1s013ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/205435s016,205436s013lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2200,8 +2200,8 @@
 "sub": "SUPPL-23",
 "class": "Efficacy",
 "date": "2025-04-07",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761024Orig1s023ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761024s023lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761024Orig1s023ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761024s023lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2225,8 +2225,8 @@
 "sub": "SUPPL-49",
 "class": "Efficacy",
 "date": "2025-04-07",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125477Orig1s049ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125477s049lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125477Orig1s049ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125477s049lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -2250,8 +2250,8 @@
 "sub": "SUPPL-13",
 "class": "Efficacy",
 "date": "2025-04-07",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/208742Orig1s013ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208742s013lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/208742Orig1s013ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208742s013lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2270,8 +2270,8 @@
 "sub": "SUPPL-132",
 "class": "Efficacy",
 "date": "2025-04-08",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125554Orig1s132ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125554s132lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125554Orig1s132ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125554s132lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -2290,8 +2290,8 @@
 "sub": "SUPPL-135",
 "class": "Efficacy",
 "date": "2025-04-08",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125377Orig1s135ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125377s135lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125377Orig1s135ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125377s135lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -2310,8 +2310,8 @@
 "sub": "ORIG-1",
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-04-09",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761175Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761175s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761175Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761175s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2335,8 +2335,8 @@
 "sub": "SUPPL-10",
 "class": "Efficacy",
 "date": "2025-04-09",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211710Orig1s010ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211710s010lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211710Orig1s010ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211710s010lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2355,8 +2355,8 @@
 "sub": "SUPPL-12",
 "class": "Efficacy",
 "date": "2025-04-09",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210861Orig1s012ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210861s012lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210861Orig1s012ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210861s012lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2380,8 +2380,8 @@
 "sub": "SUPPL-54",
 "class": "Efficacy",
 "date": "2025-04-10",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761036Orig1s054ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761036s054lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761036Orig1s054ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761036s054lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2405,8 +2405,8 @@
 "sub": "ORIG-1",
 "class": "Type 3 - New Dosage Form",
 "date": "2025-04-10",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219485Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219485s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219485Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219485s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2440,8 +2440,8 @@
 "sub": "ORIG-1",
 "class": "Type 3 - New Dosage Form",
 "date": "2025-04-10",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219373Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219373s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219373Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219373s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2460,7 +2460,7 @@
 "sub": "SUPPL-8",
 "class": "Efficacy",
 "date": "2025-04-10",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761304Orig1s008ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761304Orig1s008ltr.pdf",
 "label": "",
 "priority": "STANDARD",
 "products": [
@@ -2481,7 +2481,7 @@
 "class": "Efficacy",
 "date": "2025-04-11",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125554Orig1s129ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125554s129lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125554s129lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2500,8 +2500,8 @@
 "sub": "SUPPL-133",
 "class": "Efficacy",
 "date": "2025-04-11",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125377Orig1s133ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125377s133lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125377Orig1s133ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125377s133lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2520,8 +2520,8 @@
 "sub": "SUPPL-3",
 "class": "Efficacy",
 "date": "2025-04-15",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212801Orig1s003ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212801s003lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212801Orig1s003ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212801s003lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2545,8 +2545,8 @@
 "sub": "ORIG-1",
 "class": "Type 3 - New Dosage Form",
 "date": "2025-04-15",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211448Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211448s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211448Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211448s000lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },
@@ -2559,8 +2559,8 @@
 "sub": "SUPPL-10",
 "class": "Efficacy",
 "date": "2025-04-15",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211635Orig1s010ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211635s010lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211635Orig1s010ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211635s010lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2589,7 +2589,7 @@
 "sub": "SUPPL-10",
 "class": "Efficacy",
 "date": "2025-04-15",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215383Orig1s010; s011ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215383Orig1s010;%20s011ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215383s010s011lbl..pdf",
 "priority": "STANDARD",
 "products": [
@@ -2609,8 +2609,8 @@
 "sub": "SUPPL-11",
 "class": "Efficacy",
 "date": "2025-04-15",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215383Orig1s010; s011ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215383s010s011lbl..pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215383Orig1s010;%20s011ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215383s010s011lbl..pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2629,8 +2629,8 @@
 "sub": "SUPPL-3",
 "class": "Efficacy",
 "date": "2025-04-16",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203050Orig1s003ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203050s003lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203050Orig1s003ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203050s003lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2649,8 +2649,8 @@
 "sub": "SUPPL-10",
 "class": "Efficacy",
 "date": "2025-04-17",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214998Orig1s010ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214998s010lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214998Orig1s010ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214998s010lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2689,8 +2689,8 @@
 "sub": "SUPPL-51",
 "class": "Efficacy",
 "date": "2025-04-17",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761055Orig1s051correctedltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761055s051lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761055Orig1s051correctedltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761055s051lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2709,7 +2709,7 @@
 "sub": "SUPPL-39",
 "class": "Efficacy",
 "date": "2025-04-17",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202155Orig1s039, s040ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202155Orig1s039,%20s040ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/202155Orig1s039,s040lbl.pdf",
 "priority": "PRIORITY",
 "products": [
@@ -2739,7 +2739,7 @@
 "sub": "SUPPL-40",
 "class": "Efficacy",
 "date": "2025-04-17",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202155Orig1s039, s040ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202155Orig1s039,%20s040ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/202155Orig1s039,s040lbl.pdf",
 "priority": "PRIORITY",
 "products": [
@@ -2769,8 +2769,8 @@
 "sub": "ORIG-1",
 "class": "Type 3 - New Dosage Form",
 "date": "2025-04-17",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220073Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220073s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220073Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220073s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -2804,7 +2804,7 @@
 "sub": "ORIG-1",
 "class": "",
 "date": "2025-04-21",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220461Orig1s000MGLtr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220461Orig1s000MGLtr.pdf",
 "label": "",
 "priority": "UNKNOWN",
 "products": [
@@ -2824,8 +2824,8 @@
 "sub": "SUPPL-174",
 "class": "Efficacy",
 "date": "2025-04-21",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125514Orig1s174ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s174lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125514Orig1s174ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s174lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2844,8 +2844,8 @@
 "sub": "ORIG-1",
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-04-22",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217593Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217593s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217593Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217593s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2864,8 +2864,8 @@
 "sub": "SUPPL-2",
 "class": "Efficacy",
 "date": "2025-04-22",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761232Orig1s002ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s002lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761232Orig1s002ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s002lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2884,8 +2884,8 @@
 "sub": "SUPPL-12",
 "class": "Efficacy",
 "date": "2025-04-22",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761232Orig1s012ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s012lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761232Orig1s012ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s012lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2904,8 +2904,8 @@
 "sub": "SUPPL-5",
 "class": "Efficacy",
 "date": "2025-04-22",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761232Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s005lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761232Orig1s005ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s005lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2924,8 +2924,8 @@
 "sub": "SUPPL-3",
 "class": "Efficacy",
 "date": "2025-04-22",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761232Orig1s003ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s003lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761232Orig1s003ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s003lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2944,8 +2944,8 @@
 "sub": "SUPPL-11",
 "class": "Efficacy",
 "date": "2025-04-22",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761232Orig1s011ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s011lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761232Orig1s011ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s011lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2964,8 +2964,8 @@
 "sub": "SUPPL-6",
 "class": "Efficacy",
 "date": "2025-04-22",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761232Orig1s006ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s006lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761232Orig1s006ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s006lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -2984,8 +2984,8 @@
 "sub": "SUPPL-20",
 "class": "Efficacy",
 "date": "2025-04-23",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/207103Orig1s020; 212436Orig1s008ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/207103s020lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/207103Orig1s020;%20212436Orig1s008ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/207103s020lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -3014,8 +3014,8 @@
 "sub": "SUPPL-8",
 "class": "Efficacy",
 "date": "2025-04-23",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/207103Orig1s020; 212436Orig1s008ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212436s008lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/207103Orig1s020;%20212436Orig1s008ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212436s008lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -3044,7 +3044,7 @@
 "sub": "ORIG-1",
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-04-23",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761258Orig1s000correctedltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761258Orig1s000correctedltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761258Orig1s000correctedlbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -3064,8 +3064,8 @@
 "sub": "SUPPL-25",
 "class": "Efficacy",
 "date": "2025-04-28",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s025ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211675s025lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s025ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211675s025lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -3094,8 +3094,8 @@
 "sub": "ORIG-1",
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-04-29",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761430Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761430s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761430Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761430s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -3119,7 +3119,7 @@
 "sub": "ORIG-1",
 "class": "Type 3 - New Dosage Form",
 "date": "2025-04-30",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217901Orig1s000ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217901Orig1s000ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217901s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -3139,7 +3139,7 @@
 "sub": "ORIG-2",
 "class": "Efficacy",
 "date": "2025-04-30",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761379Orig2s000ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761379Orig2s000ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761379Orig2s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -3169,7 +3169,7 @@
 "sub": "ORIG-2",
 "class": "Type 2 - New Active Ingredient",
 "date": "2025-04-30",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761338Orig2s000ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761338Orig2s000ltr.pdf",
 "label": "",
 "priority": "STANDARD",
 "products": [
@@ -3199,7 +3199,7 @@
 "sub": "ORIG-2",
 "class": "Type 2 - New Active Ingredient",
 "date": "2025-04-30",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761373Orig2s000; 761425Orig2s000ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761373Orig2s000;%20761425Orig2s000ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761373Orig2s000,761425Orig2s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -3224,7 +3224,7 @@
 "sub": "ORIG-2",
 "class": "Type 3 - New Dosage Form",
 "date": "2025-04-30",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761373Orig2s000; 761425Orig2s000ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761373Orig2s000;%20761425Orig2s000ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761373Orig2s000,761425Orig2s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -3244,7 +3244,7 @@
 "sub": "ORIG-2",
 "class": "",
 "date": "2025-04-30",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761406Orig2s000ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761406Orig2s000ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761406Orig2s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -3276,7 +3276,7 @@
 "sub": "ORIG-1",
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-05-08",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219616Orig1s000ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219616Orig1s000ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219616s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
@@ -3296,7 +3296,7 @@
 "sub": "SUPPL-25",
 "class": "Efficacy",
 "date": "2025-05-09",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/020899Orig1s025ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/020899Orig1s025ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020899s025lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -3316,8 +3316,8 @@
 "sub": "SUPPL-14",
 "class": "Efficacy",
 "date": "2025-05-09",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/205422Orig1s014ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/205422s014lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/205422Orig1s014ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/205422s014lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -3491,7 +3491,7 @@
 "sub": "SUPPL-21",
 "class": "Efficacy",
 "date": "2025-05-20",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761024Orig1s021ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761024Orig1s021ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761024s021lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -3517,7 +3517,7 @@
 "class": "Efficacy",
 "date": "2025-05-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761197Orig1s007ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761197s007lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761197s007lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -3537,7 +3537,7 @@
 "class": "Efficacy",
 "date": "2025-05-22",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203188Orig1s041,207925Orig1s019ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203188s041,207925s019lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203188s041,207925s019lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -3557,7 +3557,7 @@
 "class": "Efficacy",
 "date": "2025-05-22",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203188Orig1s041,207925Orig1s019ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203188s041,207925s019lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203188s041,207925s019lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -3597,7 +3597,7 @@
 "class": "Efficacy",
 "date": "2025-05-22",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125514Orig1s182ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s182lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s182lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -3617,7 +3617,7 @@
 "class": "Efficacy",
 "date": "2025-05-22",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202714Orig1s036ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/202714s036lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/202714s036lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -3647,7 +3647,7 @@
 "class": "Efficacy",
 "date": "2025-05-22",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/020263Orig1s056ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020263s056lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020263s056lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -3687,7 +3687,7 @@
 "class": "Efficacy",
 "date": "2025-05-22",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125526Orig1s007ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125526s007lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125526s007lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -3707,7 +3707,7 @@
 "class": "Efficacy",
 "date": "2025-05-22",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125320Orig1s219ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125320s219lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125320s219lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -3732,7 +3732,7 @@
 "class": "Type 2 - New Active Ingredient",
 "date": "2025-05-22",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761419Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761419s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761419s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -3762,7 +3762,7 @@
 "class": "Efficacy",
 "date": "2025-05-22",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217242Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217242s005lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217242s005lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -3782,7 +3782,7 @@
 "class": "Efficacy",
 "date": "2025-05-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125554Orig1s133ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125554s133lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125554s133lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -3802,7 +3802,7 @@
 "class": "Efficacy",
 "date": "2025-05-23",
 "letter": "",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125377s136lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125377s136lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -3822,7 +3822,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-05-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213005Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/213005s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/213005s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -3857,7 +3857,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-05-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218980Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218980s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218980s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -3897,7 +3897,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-05-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217370Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217370s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217370s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -3917,7 +3917,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-05-30",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/216830Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216830s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216830s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -3937,7 +3937,7 @@
 "class": "Efficacy",
 "date": "2025-05-30",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214375Orig1s001ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214375s001lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214375s001lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4019,7 +4019,7 @@
 "class": "Efficacy",
 "date": "2025-06-03",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125514Orig1s173ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s173lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s173lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4039,7 +4039,7 @@
 "class": "Efficacy",
 "date": "2025-06-03",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212099Orig1s008ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212099s008lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212099s008lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4059,7 +4059,7 @@
 "class": "Type 4 - New Combination",
 "date": "2025-06-05",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219423Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219423s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219423s000lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },
@@ -4073,7 +4073,7 @@
 "class": "",
 "date": "2025-06-05",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218395Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218395s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218395s000lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },
@@ -4087,7 +4087,7 @@
 "class": "Efficacy",
 "date": "2025-06-06",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125514Orig1s183ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s183lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s183lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4107,7 +4107,7 @@
 "class": "Efficacy",
 "date": "2025-06-06",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761365Orig1s003ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761365s003lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761365s003lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4127,7 +4127,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-06-09",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761432Orig1s000Correctedltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761432s000lbledt.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761432s000lbledt.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4147,7 +4147,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-06-09",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217472Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217472s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217472s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4172,7 +4172,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-06-10",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218785Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218785Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218785Orig1s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4197,7 +4197,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-06-10",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218785Orig2s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218785Original2s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218785Original2s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4222,7 +4222,7 @@
 "class": "Efficacy",
 "date": "2025-06-10",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209394Orig1s019;215110Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209394s019,215110s005lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209394s019,215110s005lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4242,7 +4242,7 @@
 "class": "Efficacy",
 "date": "2025-06-10",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209394Orig1s019;215110Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209394s019,215110s005lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209394s019,215110s005lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4262,7 +4262,7 @@
 "class": "Efficacy",
 "date": "2025-06-10",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209449Orig1s018ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209449s018lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209449s018lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4292,7 +4292,7 @@
 "class": "Efficacy",
 "date": "2025-06-11",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/020862Orig1s033ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020862s033lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020862s033lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },
@@ -4306,7 +4306,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-06-11",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219713Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219713s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219713s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4325,8 +4325,8 @@
 "sub": "SUPPL-180",
 "class": "Efficacy",
 "date": "2025-06-12",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125514Orig1s180ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s180lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125514Orig1s180ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s180lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4346,7 +4346,7 @@
 "class": "Efficacy",
 "date": "2025-06-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211651Orig1s013,217439Orig1s003ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211651s013lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211651s013lbl.pdf",
 "priority": "PRIORITY",
 "products": []
 },
@@ -4360,7 +4360,7 @@
 "class": "Efficacy",
 "date": "2025-06-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211651Orig1s013,217439Orig1s003ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217439s003lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217439s003lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4405,7 +4405,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-06-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215793Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215793s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215793s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4425,7 +4425,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-06-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761367Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761367s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761367s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4445,7 +4445,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-06-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219847Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219847s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219847s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4464,7 +4464,7 @@
 "sub": "ORIG-1",
 "class": "",
 "date": "2025-06-16",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220634Orig1s000MGLtr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220634Orig1s000MGLtr.pdf",
 "label": "",
 "priority": "UNKNOWN",
 "products": [
@@ -4485,7 +4485,7 @@
 "class": "Efficacy",
 "date": "2025-06-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761055Orig1s070ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761055s070lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761055s070lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4505,7 +4505,7 @@
 "class": "Efficacy",
 "date": "2025-06-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761163Orig1s013ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761163s013lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761163s013lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4525,7 +4525,7 @@
 "class": "Type 10 - New Indication Submitted as Distinct NDA - Not Consolidated",
 "date": "2025-06-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220018Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220018s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220018s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4550,7 +4550,7 @@
 "class": "Type 10 - New Indication Submitted as Distinct NDA - Not Consolidated",
 "date": "2025-06-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220020Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220020s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220020s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4570,7 +4570,7 @@
 "class": "Efficacy",
 "date": "2025-06-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214876Orig1s003,s004ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214876s003s004lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214876s003s004lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4600,7 +4600,7 @@
 "class": "Efficacy",
 "date": "2025-06-20",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761043Orig1s034ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761043s034lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761043s034lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4620,7 +4620,7 @@
 "class": "Efficacy",
 "date": "2025-06-20",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/208215Orig1s23s25ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208215s023s025lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208215s023s025lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4645,7 +4645,7 @@
 "class": "Efficacy",
 "date": "2025-06-20",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/208215Orig1s23s25ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208215s023s025lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208215s023s025lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4698,7 +4698,7 @@
 "class": "Efficacy",
 "date": "2025-06-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202008Orig1s046ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/202008s046lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/202008s046lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4723,7 +4723,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-06-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761464Orig1s000correctedltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761464s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761464s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4743,7 +4743,7 @@
 "class": "Efficacy",
 "date": "2025-06-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/204677Orig1s024,s034ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204677s024s034lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204677s024s034lbl.pdf",
 "priority": "UNKNOWN",
 "products": [
 {
@@ -4763,7 +4763,7 @@
 "class": "Efficacy",
 "date": "2025-06-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203137Orig1s024ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203137s024lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203137s024lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4808,7 +4808,7 @@
 "class": "Efficacy",
 "date": "2025-06-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761107Orig1s018ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761107s018lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761107s018lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4838,7 +4838,7 @@
 "class": "Efficacy",
 "date": "2025-06-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/207958Orig1s027ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/207958s027lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/207958s027lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4863,7 +4863,7 @@
 "class": "Efficacy",
 "date": "2025-06-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211962Orig1s017ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211962s017lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211962s017lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -4920,7 +4920,7 @@
 "class": "Efficacy",
 "date": "2025-07-01",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761248Orig1s004ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761248s004lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761248s004lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4940,7 +4940,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-07-02",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761400Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761400s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761400s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4960,7 +4960,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-07-02",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219839Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219839s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219839s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -4985,7 +4985,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-07-03",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219014Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219014s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219014s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5005,7 +5005,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-07-03",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219301Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219301s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219301s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5025,7 +5025,7 @@
 "class": "Efficacy",
 "date": "2025-07-03",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212801Orig1s004ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212801s004lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212801s004lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5050,7 +5050,7 @@
 "class": "Efficacy",
 "date": "2025-07-10",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761345Orig1s003ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761345s003lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761345s003lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5070,7 +5070,7 @@
 "class": "Efficacy",
 "date": "2025-07-10",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210166Orig1s004ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210166s004lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210166s004lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5125,7 +5125,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-07-15",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761188Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761188s001lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761188s001lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5145,7 +5145,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-07-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219935Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219935s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219935s000lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },
@@ -5159,7 +5159,7 @@
 "class": "Efficacy",
 "date": "2025-07-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/017558Orig1s068ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/017558s068lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/017558s068lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5179,7 +5179,7 @@
 "class": "Efficacy",
 "date": "2025-07-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214919Orig1s002ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214919s002lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214919s002lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5199,7 +5199,7 @@
 "class": "Efficacy",
 "date": "2025-07-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210997Orig1s008ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210997s008lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210997s008lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5224,7 +5224,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-07-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219155Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219155s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219155s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5244,7 +5244,7 @@
 "class": "Efficacy",
 "date": "2025-07-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/205437Orig1s014ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/205437s014lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/205437s014lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5274,7 +5274,7 @@
 "class": "Efficacy",
 "date": "2025-07-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/022306Orig1s008ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022306s008lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022306s008lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5294,7 +5294,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-07-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219757Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219757s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219757s000lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },
@@ -5328,7 +5328,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-07-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219696Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219696s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219696s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5348,7 +5348,7 @@
 "class": "Efficacy",
 "date": "2025-07-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125514Orig1s178ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s178lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s178lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5368,7 +5368,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-07-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219531Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219531s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219531s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5398,7 +5398,7 @@
 "class": "Efficacy",
 "date": "2025-07-25",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761177Orig1s008ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761177s008lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761177s008lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5453,7 +5453,7 @@
 "class": "Efficacy",
 "date": "2025-07-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215014Orig1s011ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215014s011lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215014s011lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -5473,7 +5473,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-07-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219666Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219666s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219666s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5498,7 +5498,7 @@
 "class": "Efficacy",
 "date": "2025-07-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/204384Orig1s020ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204384s020lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204384s020lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -5523,7 +5523,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-07-29",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211759Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211759s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211759s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5543,7 +5543,7 @@
 "class": "",
 "date": "2025-07-30",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219843Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219843s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219843s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5568,7 +5568,7 @@
 "class": "Efficacy",
 "date": "2025-07-30",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210251Orig1s023ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210251s023lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210251s023lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5593,7 +5593,7 @@
 "class": "Type 9 - New indication submitted as distinct BLA, consolidated",
 "date": "2025-07-31",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761428Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761428s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761428s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5623,7 +5623,7 @@
 "class": "Efficacy",
 "date": "2025-07-31",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214012Orig1s016ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214012s016lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214012s016lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5643,7 +5643,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-07-31",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218585Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218585s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218585s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5690,7 +5690,7 @@
 "class": "Efficacy",
 "date": "2025-08-01",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/216099Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216099s005lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216099s005lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5735,7 +5735,7 @@
 "class": "Efficacy",
 "date": "2025-08-05",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761089Orig1s031ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761089s031lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761089s031lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -5755,7 +5755,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-08-06",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219876Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219876s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219876s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -5775,7 +5775,7 @@
 "class": "Efficacy",
 "date": "2025-08-08",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125276Orig1s149ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125276s149lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125276s149lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5805,7 +5805,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-08-08",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219042Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219042s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219042s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -5825,7 +5825,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-08-08",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219921Ori1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219921s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219921s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5850,7 +5850,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-08-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217673Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217673s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217673s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -5900,7 +5900,7 @@
 "class": "Efficacy",
 "date": "2025-08-14",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761210Orig1s009ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761210s009lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761210s009lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -5920,7 +5920,7 @@
 "class": "Type 3 - New Dosage Form and Type 4 - New Combination",
 "date": "2025-08-15",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218643Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218643s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218643s000lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },
@@ -5954,7 +5954,7 @@
 "class": "Efficacy",
 "date": "2025-08-15",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215256Orig1s024ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215256s024lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215256s024lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -6024,7 +6024,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-08-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219407Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219407s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219407s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6044,7 +6044,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-08-25",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219745Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219745s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219745s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6064,7 +6064,7 @@
 "class": "Efficacy",
 "date": "2025-08-25",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212045Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212045s005lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212045s005lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6084,7 +6084,7 @@
 "class": "Efficacy",
 "date": "2025-08-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/216403Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216403s005lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216403s005lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6108,8 +6108,8 @@
 "sub": "SUPPL-2",
 "class": "Efficacy",
 "date": "2025-08-27",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218033Orig1s002, s003ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218033s002s003lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218033Orig1s002,%20s003ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218033s002s003lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6128,8 +6128,8 @@
 "sub": "SUPPL-2",
 "class": "Efficacy",
 "date": "2025-08-27",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217700Orig1s002, s003, s004ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217700s002s003s004lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217700Orig1s002,%20s003,%20s004ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217700s002s003s004lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6149,7 +6149,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-08-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218698Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218698s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218698s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6194,7 +6194,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-08-29",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219130Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219130s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219130s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6214,7 +6214,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-08-29",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761375Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761375s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761375s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6234,7 +6234,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-08-29",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210745Orig1s000Orig2s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210745s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210745s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6269,7 +6269,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-08-29",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210745Orig1s000Orig2s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210745s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210745s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6304,7 +6304,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-08-29",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219685Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219685s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219685s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6330,7 +6330,7 @@
 "sub": "SUPPL-11",
 "class": "Efficacy",
 "date": "2025-09-03",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761105Orig1s039, 761262Orig1s011ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761105Orig1s039,%20761262Orig1s011ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761105s039,761262s011lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -6350,8 +6350,8 @@
 "sub": "SUPPL-39",
 "class": "Efficacy",
 "date": "2025-09-03",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761105Orig1s039, 761262Orig1s011ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761105s039,761262s011lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761105Orig1s039,%20761262Orig1s011ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761105s039,761262s011lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6375,8 +6375,8 @@
 "sub": "SUPPL-2",
 "class": "Efficacy",
 "date": "2025-09-03",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217684Orig1s002, s004ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217684s002s004lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217684Orig1s002,%20s004ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217684s002s004lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6396,7 +6396,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-09-09",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219683Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219683s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219683s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -6436,7 +6436,7 @@
 "class": "Efficacy",
 "date": "2025-09-10",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/208692Orig1s018ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208692s018lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208692s018lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6546,7 +6546,7 @@
 "class": "Efficacy",
 "date": "2025-09-15",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214070Orig1s001correctedltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214070s001lblCorrected.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214070s001lblCorrected.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6566,7 +6566,7 @@
 "class": "",
 "date": "2025-09-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761436Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761436s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761436s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6591,7 +6591,7 @@
 "class": "Efficacy",
 "date": "2025-09-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/207103Orig1s023;212436Orig1s011ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/207103s023lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/207103s023lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6621,7 +6621,7 @@
 "class": "Efficacy",
 "date": "2025-09-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/207103Orig1s023;212436Orig1s011ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212436s011lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212436s011lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6651,7 +6651,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-09-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218879Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218879s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218879s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6671,7 +6671,7 @@
 "class": "Efficacy",
 "date": "2025-09-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215309Orig1s007ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215309s007lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215309s007lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6711,7 +6711,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-09-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761467Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761467s000lblOrig1.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761467s000lblOrig1.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -6761,7 +6761,7 @@
 "class": "Efficacy",
 "date": "2025-09-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761061Orig1s026ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761061s026lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761061s026lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6781,7 +6781,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-09-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215029Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215029s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215029s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6801,7 +6801,7 @@
 "class": "Efficacy",
 "date": "2025-09-25",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761181Orig1s002ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761181s002lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761181s002lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -6826,7 +6826,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-09-25",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218881Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218881s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218881s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6871,7 +6871,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-09-26",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217628Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217628s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217628s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -6891,7 +6891,7 @@
 "class": "",
 "date": "2025-09-26",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761439Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761439s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761439s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -6955,8 +6955,8 @@
 "sub": "ORIG-1",
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-09-30",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218436Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218436s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218436Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218436s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -6983,7 +6983,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-10-02",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761377Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761377s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761377s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7003,7 +7003,7 @@
 "class": "Efficacy",
 "date": "2025-10-02",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215358Orig1s010ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215358s010lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215358s010lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7033,7 +7033,7 @@
 "class": "Efficacy",
 "date": "2025-10-02",
 "letter": "",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761034s058lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761034s058lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -7053,7 +7053,7 @@
 "class": "Efficacy",
 "date": "2025-10-02",
 "letter": "",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761347s003lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761347s003lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -7073,7 +7073,7 @@
 "class": "Efficacy",
 "date": "2025-10-02",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213702Orig1s011ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/213702s011lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/213702s011lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -7093,7 +7093,7 @@
 "class": "Efficacy",
 "date": "2025-10-03",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210661Orig1s004ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210661s004lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210661s004lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7118,7 +7118,7 @@
 "class": "Efficacy",
 "date": "2025-10-04",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215985Orig1s012ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215985Orig1s012lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215985Orig1s012lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7148,7 +7148,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-10-07",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218764Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218764s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218764s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -7213,7 +7213,7 @@
 "class": "Efficacy",
 "date": "2025-10-08",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761097Orig1s030ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761097s030lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761097s030lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -7233,7 +7233,7 @@
 "class": "Efficacy",
 "date": "2025-10-09",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125559Orig1s047Correctedltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125559s047lblcorrection.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125559s047lblcorrection.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7258,7 +7258,7 @@
 "class": "Efficacy",
 "date": "2025-10-10",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203469Orig1s038ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203469s038lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203469s038lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7328,7 +7328,7 @@
 "class": "Efficacy",
 "date": "2025-10-10",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214860Orig1s007ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214860s007lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214860s007lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7413,7 +7413,7 @@
 "class": "Efficacy",
 "date": "2025-10-10",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213586Orig1s008,s009ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/213586s008s009lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/213586s008s009lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7462,7 +7462,7 @@
 "sub": "ORIG-1",
 "class": "Type 9 - New indication submitted as distinct BLA, consolidated",
 "date": "2025-10-15",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761495Orig1s000ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761495Orig1s000ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761495s000lbl.pdf",
 "priority": "PRIORITY",
 "products": []
@@ -7477,7 +7477,7 @@
 "class": "Type 10 - New Indication Submitted as Distinct NDA - Not Consolidated",
 "date": "2025-10-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219868Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219868s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219868s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7501,7 +7501,7 @@
 "sub": "SUPPL-11",
 "class": "Efficacy",
 "date": "2025-10-16",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203214Orig1s039, 213082Orig1s011ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203214Orig1s039,%20213082Orig1s011ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203214s039,213082s011lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -7521,8 +7521,8 @@
 "sub": "SUPPL-39",
 "class": "Efficacy",
 "date": "2025-10-16",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203214Orig1s039, 213082Orig1s011ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203214s039,213082s011lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203214Orig1s039,%20213082Orig1s011ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203214s039,213082s011lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7547,7 +7547,7 @@
 "class": "Efficacy",
 "date": "2025-10-16",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215904Orig1s011s013ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215904s011s013lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215904s011s013lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7567,7 +7567,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-10-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219910Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219910s000Correctedlbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219910s000Correctedlbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7587,7 +7587,7 @@
 "class": "Efficacy",
 "date": "2025-10-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125486Orig1s037,s038ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125486s037s038lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125486s037s038lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7607,7 +7607,7 @@
 "class": "Efficacy",
 "date": "2025-10-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125486Orig1s037,s038ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125486s037s038lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125486s037s038lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7627,7 +7627,7 @@
 "class": "Efficacy",
 "date": "2025-10-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213051Orig1s024,s028,s029ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/213051s024,s028s029lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/213051s024,s028s029lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7672,7 +7672,7 @@
 "class": "Efficacy",
 "date": "2025-10-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761224Orig1s006ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761224s006lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761224s006lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7692,7 +7692,7 @@
 "class": "Efficacy",
 "date": "2025-10-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761195Orig1s012,761304Orig1s010ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761195s012lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761195s012lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7712,7 +7712,7 @@
 "class": "Efficacy",
 "date": "2025-10-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761195Orig1s012,761304Orig1s010ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761304s010lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761304s010lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7732,7 +7732,7 @@
 "class": "Efficacy",
 "date": "2025-10-20",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761328Orig1s012ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761328s012lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761328s012lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7757,7 +7757,7 @@
 "class": "Type 2 - New Active Ingredient",
 "date": "2025-10-22",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212271Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212271s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212271s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -7777,7 +7777,7 @@
 "class": "Efficacy",
 "date": "2025-10-22",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761119Orig1s011ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761119s011lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761119s011lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7797,7 +7797,7 @@
 "class": "Type 2 - New Active Ingredient",
 "date": "2025-10-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761440Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761440s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761440s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7817,7 +7817,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-10-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214988Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214988s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214988s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7837,7 +7837,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-10-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220256Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220256s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220256s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7857,7 +7857,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-10-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219469Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219469s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219469s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7877,7 +7877,7 @@
 "class": "Efficacy",
 "date": "2025-10-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218944Orig1s003ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218944s003lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218944s003lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -7907,7 +7907,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-10-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219108Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219108s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219108s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7972,7 +7972,7 @@
 "class": "Efficacy",
 "date": "2025-10-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761381Orig1s002ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761381s002lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761381s002lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -7992,7 +7992,7 @@
 "class": "Efficacy",
 "date": "2025-10-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761381Orig1s001ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761381s001lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761381s001lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8012,7 +8012,7 @@
 "class": "Efficacy",
 "date": "2025-10-29",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761444Orig2s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761444s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761444s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8036,8 +8036,8 @@
 "sub": "ORIG-2",
 "class": "Efficacy",
 "date": "2025-10-29",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761436Orig2s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761436s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761436Orig2s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761436s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8061,7 +8061,7 @@
 "sub": "ORIG-2",
 "class": "Efficacy",
 "date": "2025-10-29",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761398Orig2s000ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761398Orig2s000ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761398Orig2s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -8086,8 +8086,8 @@
 "sub": "ORIG-2",
 "class": "Efficacy",
 "date": "2025-10-29",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761439Orig2s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761439s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761439Orig2s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761439s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8111,8 +8111,8 @@
 "sub": "ORIG-1",
 "class": "",
 "date": "2025-10-29",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761424Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761424s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761424Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761424s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8136,8 +8136,8 @@
 "sub": "SUPPL-32",
 "class": "Efficacy",
 "date": "2025-10-29",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761097Orig1s032ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761097s032lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761097Orig1s032ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761097s032lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8156,8 +8156,8 @@
 "sub": "ORIG-2",
 "class": "Efficacy",
 "date": "2025-10-29",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761392Orig2s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761392s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761392Orig2s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761392s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8181,7 +8181,7 @@
 "sub": "ORIG-2",
 "class": "Efficacy",
 "date": "2025-10-29",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761404Orig2s000ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761404Orig2s000ltr.pdf",
 "label": "",
 "priority": "STANDARD",
 "products": [
@@ -8214,7 +8214,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-11-03",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219792s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219792s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8234,7 +8234,7 @@
 "class": "Efficacy",
 "date": "2025-11-04",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202811Orig1s022ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/202811s022lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/202811s022lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8264,7 +8264,7 @@
 "class": "Efficacy",
 "date": "2025-11-05",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209500Orig1s016ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209500s016lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209500s016lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8294,7 +8294,7 @@
 "class": "Efficacy",
 "date": "2025-11-06",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761145Orig1s029ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761145s029lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761145s029lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8314,7 +8314,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-11-13",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220305Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220305s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220305s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8334,7 +8334,7 @@
 "class": "",
 "date": "2025-11-13",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761450Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761450s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761450s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8354,7 +8354,7 @@
 "class": "Efficacy",
 "date": "2025-11-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761324Orig1s009ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761324s009lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761324s009lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8379,7 +8379,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-11-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219947Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219947s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219947s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8399,7 +8399,7 @@
 "class": "Efficacy",
 "date": "2025-11-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761145Orig1s032ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761145s032lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761145s032lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8419,7 +8419,7 @@
 "class": "Efficacy",
 "date": "2025-11-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761355Orig1s010ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761355s010lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761355s010lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8439,7 +8439,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-11-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219972Orig1s000correctedltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219972s000lblCorrected.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219972s000lblCorrected.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8459,7 +8459,7 @@
 "class": "Efficacy",
 "date": "2025-11-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215390Orig1s002ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215390s002lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215390s002lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8484,7 +8484,7 @@
 "class": "Efficacy",
 "date": "2025-11-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761344Orig1s001ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761344s001lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761344s001lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8509,7 +8509,7 @@
 "class": "Efficacy",
 "date": "2025-11-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213756Orig1s006ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/213756s006lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/213756s006lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8534,7 +8534,7 @@
 "class": "Efficacy",
 "date": "2025-11-20",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213246Orig1s015,%20s016,%20218160Orig1s005,%20s006ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/213246s015s016,218160s005s006lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/213246s015s016,218160s005s006lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8579,7 +8579,7 @@
 "class": "Efficacy",
 "date": "2025-11-20",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213246Orig1s015,%20s016,%20218160Orig1s005,%20s006ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/213246s015s016,218160s005s006lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/213246s015s016,218160s005s006lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8604,7 +8604,7 @@
 "class": "Efficacy",
 "date": "2025-11-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125514Orig1s188ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s188lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s188lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8624,7 +8624,7 @@
 "class": "Efficacy",
 "date": "2025-11-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761467Orig1s001ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761467s001lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761467s001lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8669,7 +8669,7 @@
 "class": "Efficacy",
 "date": "2025-11-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211616Orig1s024ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211616s024lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211616s024lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8689,7 +8689,7 @@
 "class": "Efficacy",
 "date": "2025-11-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211617Orig1s029ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211617s029lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211617s029lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8709,7 +8709,7 @@
 "class": "Efficacy",
 "date": "2025-11-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761137Orig1s032ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761137s032lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761137s032lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8734,7 +8734,7 @@
 "class": "Efficacy",
 "date": "2025-11-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761297Orig1s001ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761297s001lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761297s001lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8754,7 +8754,7 @@
 "class": "Efficacy",
 "date": "2025-11-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215256Orig1s023ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215256s023lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215256s023lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8804,7 +8804,7 @@
 "class": "Efficacy",
 "date": "2025-11-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761381Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761381s005lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761381s005lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8824,7 +8824,7 @@
 "class": "Efficacy",
 "date": "2025-11-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761347Orig1s004ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761347s004lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761347s004lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8844,7 +8844,7 @@
 "class": "Efficacy",
 "date": "2025-11-25",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761069Orig1s052ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761069s052lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761069s052lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8864,7 +8864,7 @@
 "class": "Efficacy",
 "date": "2025-11-25",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215358Orig1s012ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215358s012lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215358s012lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8894,7 +8894,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-11-25",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761434Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761434s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761434s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -8934,7 +8934,7 @@
 "class": "Efficacy",
 "date": "2025-11-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761340Orig2s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761340s000_Orig2lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761340s000_Orig2lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8961,7 +8961,7 @@
 "class": "Efficacy",
 "date": "2025-12-02",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/216059Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216059s005lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216059s005lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -8986,7 +8986,7 @@
 "class": "Efficacy",
 "date": "2025-12-09",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212819Orig1s008ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212819s008lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212819s008lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },
@@ -9000,7 +9000,7 @@
 "class": "Efficacy",
 "date": "2025-12-09",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761232Orig1s010ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s010lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s010lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -9040,7 +9040,7 @@
 "class": "Efficacy",
 "date": "2025-12-09",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761232Orig1s013ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s013lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761232s013lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -9060,7 +9060,7 @@
 "class": "Efficacy",
 "date": "2025-12-11",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218230Orig1s001ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218230s001lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218230s001lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -9120,7 +9120,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-12-11",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219776Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219776Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219776Orig1s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -9160,7 +9160,7 @@
 "class": "Efficacy",
 "date": "2025-12-11",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761142Orig1s004ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761142s004lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761142s004lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -9180,7 +9180,7 @@
 "class": "Efficacy",
 "date": "2025-12-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/216793Orig1s001ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216793s001lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216793s001lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -9205,7 +9205,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-12-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218571Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218571s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218571s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -9225,7 +9225,7 @@
 "class": "Efficacy",
 "date": "2025-12-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761067Orig1s024ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761067s024lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761067s024lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -9265,7 +9265,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-12-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219491Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219491Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219491Orig1s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -9285,7 +9285,7 @@
 "class": "Efficacy",
 "date": "2025-12-13",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/022526Orig1s013ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022526s013lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022526s013lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -9304,8 +9304,8 @@
 "sub": "SUPPL-38",
 "class": "Efficacy",
 "date": "2025-12-15",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761139Orig1s038; s042ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761139s038s042lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761139Orig1s038;%20s042ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761139s038s042lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -9345,7 +9345,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2025-12-16",
 "letter": "httpS://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210858Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210858s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210858s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -9380,7 +9380,7 @@
 "class": "Efficacy",
 "date": "2025-12-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209115Orig1s014,s015ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209115s014s015lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209115s014s015lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -9410,7 +9410,7 @@
 "class": "Efficacy",
 "date": "2025-12-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209115Orig1s014,s015ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209115s014s015lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209115s014s015lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -9440,7 +9440,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2025-12-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761433Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761433s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761433s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -9465,7 +9465,7 @@
 "class": "Efficacy",
 "date": "2025-12-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761334Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761334s005lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761334s005lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -9510,7 +9510,7 @@
 "class": "Efficacy",
 "date": "2025-12-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/204370Orig1s014,s015,s016,s017ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204370s014s015s016s017lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204370s014s015s016s017lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -9555,7 +9555,7 @@
 "class": "Efficacy",
 "date": "2025-12-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/204370Orig1s014,s015,s016,s017ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204370s014s015s016s017lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204370s014s015s016s017lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -9600,7 +9600,7 @@
 "class": "Efficacy",
 "date": "2025-12-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/204370Orig1s014,s015,s016,s017ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204370s014s015s016s017lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204370s014s015s016s017lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -9645,7 +9645,7 @@
 "class": "Efficacy",
 "date": "2025-12-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/204370Orig1s014,s015,s016,s017ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204370s014s015s016s017lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204370s014s015s016s017lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -9710,7 +9710,7 @@
 "class": "",
 "date": "2025-12-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761456Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761456s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761456s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -9730,7 +9730,7 @@
 "class": "Efficacy",
 "date": "2025-12-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215498Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215498s005lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215498s005lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -9790,7 +9790,7 @@
 "class": "Efficacy",
 "date": "2025-12-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761263Orig1s006ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761263s006lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761263s006lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -9825,7 +9825,7 @@
 "class": "Efficacy",
 "date": "2025-12-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215866Orig1s039ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215866s039lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215866s039lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -9915,7 +9915,7 @@
 "class": "",
 "date": "2025-12-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761457Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761457s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761457s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -9935,7 +9935,7 @@
 "class": "Efficacy",
 "date": "2025-12-22",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209988Orig1s004ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209988s004lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209988s004lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10050,7 +10050,7 @@
 "class": "Efficacy",
 "date": "2025-12-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761112Orig1s018ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761112s018lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761112s018lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -10070,7 +10070,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-12-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761152Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761152Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761152Orig1s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -10090,7 +10090,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2025-12-30",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220152Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220152Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220152Orig1s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10117,7 +10117,7 @@
 "class": "Efficacy",
 "date": "2026-01-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/020367Orig1s123ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020367s123lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020367s123lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10142,7 +10142,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-01-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211241Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211241s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211241s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -10162,7 +10162,7 @@
 "class": "",
 "date": "2026-01-15",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761027Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761027s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761027s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10207,7 +10207,7 @@
 "class": "",
 "date": "2026-01-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761498Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761498s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761498s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10242,7 +10242,7 @@
 "class": "Efficacy",
 "date": "2026-01-21",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/214377Orig1s005ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214377s005lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214377s005lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10272,7 +10272,7 @@
 "class": "Efficacy",
 "date": "2026-01-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/022472Orig1s027ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022472s027lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022472s027lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10302,7 +10302,7 @@
 "class": "Efficacy",
 "date": "2026-01-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/022348Orig1s028ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022348s028lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022348s028lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10327,7 +10327,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2026-01-26",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/216395Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/216395Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/216395Orig1s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10347,7 +10347,7 @@
 "class": "Efficacy",
 "date": "2026-01-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761145Orig1s028ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761145s028lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761145s028lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10367,7 +10367,7 @@
 "class": "Efficacy",
 "date": "2026-01-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218010Orig1s004ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218010s004lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218010s004lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10387,7 +10387,7 @@
 "class": "Efficacy",
 "date": "2026-01-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/022003Orig1s034;205053Orig1s018;205596Orig1s021;214770Orig1s009ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022003s034,205053s018,205596s021,214770s009lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022003s034,205053s018,205596s021,214770s009lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },
@@ -10401,7 +10401,7 @@
 "class": "Efficacy",
 "date": "2026-01-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/022003Orig1s034;205053Orig1s018;205596Orig1s021;214770Orig1s009ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022003s034,205053s018,205596s021,214770s009lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022003s034,205053s018,205596s021,214770s009lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10421,7 +10421,7 @@
 "class": "Efficacy",
 "date": "2026-01-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/022003Orig1s034;205053Orig1s018;205596Orig1s021;214770Orig1s009ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022003s034,205053s018,205596s021,214770s009lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022003s034,205053s018,205596s021,214770s009lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },
@@ -10435,7 +10435,7 @@
 "class": "Efficacy",
 "date": "2026-01-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/022003Orig1s034;205053Orig1s018;205596Orig1s021;214770Orig1s009ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022003s034,205053s018,205596s021,214770s009lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022003s034,205053s018,205596s021,214770s009lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10455,7 +10455,7 @@
 "class": "Efficacy",
 "date": "2026-01-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/209401Orig1s018ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209401s018lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209401s018lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -10475,7 +10475,7 @@
 "class": "Type 3 - New Dosage Form and Type 4 - New Combination",
 "date": "2026-01-28",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220142Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220142s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220142s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10597,7 +10597,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-02-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219474Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219474Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219474Orig1s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10617,7 +10617,7 @@
 "class": "Efficacy",
 "date": "2026-02-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/214012Orig1s017,s018ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214012s018lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214012s018lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -10637,7 +10637,7 @@
 "class": "Efficacy",
 "date": "2026-02-12",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/214012Orig1s017,s018ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214012s017lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214012s017lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -10657,7 +10657,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2026-02-13",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220200Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220200Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220200Orig1s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10682,7 +10682,7 @@
 "class": "Efficacy",
 "date": "2026-02-13",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211413Orig1s003ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211413s003lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211413s003lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10707,7 +10707,7 @@
 "class": "Efficacy",
 "date": "2026-02-13",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217202Orig1s001ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217202s001lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217202s001lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10762,7 +10762,7 @@
 "class": "Efficacy",
 "date": "2026-02-13",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211150Orig1s006ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211150s006lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211150s006lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -10806,8 +10806,8 @@
 "sub": "SUPPL-12",
 "class": "Efficacy",
 "date": "2026-02-19",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210259Orig1s012, 216387Orig1s006ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210259s012lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210259Orig1s012,%20216387Orig1s006ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210259s012lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10826,8 +10826,8 @@
 "sub": "SUPPL-6",
 "class": "Efficacy",
 "date": "2026-02-19",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210259Orig1s012, 216387Orig1s006ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/216387s006lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210259Orig1s012,%20216387Orig1s006ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/216387s006lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10847,7 +10847,7 @@
 "class": "Efficacy",
 "date": "2026-02-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208573Orig1s031ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208573s031lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208573s031lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -10952,7 +10952,7 @@
 "class": "Efficacy",
 "date": "2026-02-20",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/216986Orig1s009ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/216986s009lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/216986s009lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -11002,7 +11002,7 @@
 "class": "Efficacy",
 "date": "2026-02-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761055Orig1s075ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761055s075lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761055s075lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -11022,7 +11022,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-02-23",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761211Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761211Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761211Orig1s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -11042,7 +11042,7 @@
 "class": "Efficacy",
 "date": "2026-02-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210496Orig1s019ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210496s019lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210496s019lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -11062,7 +11062,7 @@
 "class": "Efficacy",
 "date": "2026-02-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210496Orig1s021ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210496s021lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210496s021lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -11301,7 +11301,7 @@
 "sub": "SUPPL-15",
 "class": "Efficacy",
 "date": "2026-02-27",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761156Orig1s012, 761156Orig1s014, 761156Orig1s015ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761156Orig1s012,%20761156Orig1s014,%20761156Orig1s015ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761156s015lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -11321,7 +11321,7 @@
 "sub": "SUPPL-14",
 "class": "Efficacy",
 "date": "2026-02-27",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761156Orig1s012, 761156Orig1s014, 761156Orig1s015ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761156Orig1s012,%20761156Orig1s014,%20761156Orig1s015ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761156s014lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -11341,7 +11341,7 @@
 "sub": "SUPPL-12",
 "class": "Efficacy",
 "date": "2026-02-27",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761156Orig1s012, 761156Orig1s014, 761156Orig1s015ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761156Orig1s012,%20761156Orig1s014,%20761156Orig1s015ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761156s012lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -11593,7 +11593,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-03-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220149Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220149Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220149Orig1s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -11613,7 +11613,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-03-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220295Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220295Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220295Orig1s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -11653,7 +11653,7 @@
 "class": "Efficacy",
 "date": "2026-03-19",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213793Orig1s009ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213793s009lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213793s009lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -11723,7 +11723,7 @@
 "class": "Type 3 - New Dosage Form",
 "date": "2026-03-20",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220320Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220320orig1s000correctedlbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220320orig1s000correctedlbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -11743,7 +11743,7 @@
 "class": "Efficacy",
 "date": "2026-03-20",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125554Orig1s135ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/125554s135lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/125554s135lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -11763,7 +11763,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-03-24",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761485Orig1s000correctedltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761485s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761485s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -11848,7 +11848,7 @@
 "class": "Efficacy",
 "date": "2026-03-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218730Orig1s001ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218730s001lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218730s001lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -11873,7 +11873,7 @@
 "class": "Efficacy",
 "date": "2026-03-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217026Orig1s008ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217026s008lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217026s008lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -11893,7 +11893,7 @@
 "class": "Efficacy",
 "date": "2026-03-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761324Orig1s010ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761324s010lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761324s010lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -11918,7 +11918,7 @@
 "class": "Efficacy",
 "date": "2026-03-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/206976Orig1s018ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/206976s018lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/206976s018lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -11938,7 +11938,7 @@
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2026-03-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761385Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761385s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761385s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -11958,7 +11958,7 @@
 "class": "Efficacy",
 "date": "2026-03-27",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/209531Orig1s016ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209531s016lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209531s016lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -11987,7 +11987,7 @@
 "sub": "SUPPL-8",
 "class": "Efficacy",
 "date": "2026-03-27",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/212273Orig1s014, 217660Orig1s008correctedltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/212273Orig1s014,%20217660Orig1s008correctedltr.pdf",
 "label": "",
 "priority": "PRIORITY",
 "products": [
@@ -12012,7 +12012,7 @@
 "sub": "SUPPL-14",
 "class": "Efficacy",
 "date": "2026-03-27",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/212273Orig1s014, 217660Orig1s008correctedltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/212273Orig1s014,%20217660Orig1s008correctedltr.pdf",
 "label": "",
 "priority": "PRIORITY",
 "products": [
@@ -12249,7 +12249,7 @@
 "sub": "SUPPL-20",
 "class": "Efficacy",
 "date": "2026-04-15",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761044Orig1s020, 125261Orig1s172ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761044Orig1s020,%20125261Orig1s172ltr.pdf",
 "label": "",
 "priority": "STANDARD",
 "products": [
@@ -12269,7 +12269,7 @@
 "sub": "SUPPL-5",
 "class": "Efficacy",
 "date": "2026-04-15",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217388Orig1s005ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217388Orig1s005ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217388s005lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -12684,7 +12684,7 @@
 "sub": "SUPPL-18",
 "class": "Efficacy",
 "date": "2026-04-30",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215430Orig1s009, s018correctedltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215430Orig1s009,%20s018correctedltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215430s009s018lbl.pdf",
 "priority": "PRIORITY",
 "products": [
@@ -12861,7 +12861,7 @@
 "sub": "SUPPL-16",
 "class": "Efficacy",
 "date": "2026-05-08",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761195Orig1s016; 761304Orig1s018ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761195Orig1s016;%20761304Orig1s018ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761195s016lbl.pdf",
 "priority": "PRIORITY",
 "products": [
@@ -12881,7 +12881,7 @@
 "sub": "SUPPL-18",
 "class": "Efficacy",
 "date": "2026-05-08",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761195Orig1s016; 761304Orig1s018ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761195Orig1s016;%20761304Orig1s018ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761304s018lbl.pdf",
 "priority": "PRIORITY",
 "products": [
@@ -13321,7 +13321,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-05-22",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761468Orig1s000ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761468Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761468Orig1s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -13340,7 +13340,7 @@
 "sub": "SUPPL-14",
 "class": "Efficacy",
 "date": "2026-05-23",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/207947Orig1s014; s015; 214275Orig1s002ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/207947Orig1s014;%20s015;%20214275Orig1s002ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/207947Orig1s014,s015;214275Orig1s002lbl.pdf",
 "priority": "PRIORITY",
 "products": [
@@ -13887,8 +13887,8 @@
 "sub": "SUPPL-2",
 "class": "Efficacy",
 "date": "2026-06-16",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208969s002ltr.pdf",
-"label": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208969s002lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208969s002ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208969s002lbl.pdf",
 "priority": "STANDARD",
 "products": []
 },
@@ -14881,7 +14881,7 @@
 "sub": "ORIG-1",
 "class": "Type 4 - New Combination",
 "date": "2026-07-24",
-"letter": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219962Orig1s000ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219962Orig1s000ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219962s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -17191,7 +17191,7 @@
 "sub": "SUPPL-46",
 "class": "Efficacy",
 "date": "2026-10-21",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125166Orig1s455, 761108Orig1s046ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125166Orig1s455,%20761108Orig1s046ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761108s046lbl.pdf",
 "priority": "PRIORITY",
 "products": [
@@ -17311,7 +17311,7 @@
 "sub": "SUPPL-53",
 "class": "Efficacy",
 "date": "2026-10-23",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761105Orig1s053; 761262Orig1s019ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761105Orig1s053;%20761262Orig1s019ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761105s053lbl.pdf",
 "priority": "PRIORITY",
 "products": [
@@ -18348,7 +18348,7 @@
 "sub": "SUPPL-32",
 "class": "Efficacy",
 "date": "2026-12-02",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032, 213051Orig1s035ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032,%20213051Orig1s035ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -18698,7 +18698,7 @@
 "sub": "SUPPL-2",
 "class": "Efficacy",
 "date": "2026-12-11",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220934Orig1s002, s008ltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220934Orig1s002,%20s008ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s002lbl.pdf",
 "priority": "STANDARD",
 "products": [
