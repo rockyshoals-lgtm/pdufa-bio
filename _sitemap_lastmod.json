@@ -139,9 +139,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-20",
-"hash": "13bc8afb6dc15b37",
+"hash": "61b1fd13e2938af7",
 "hv": 3,
-"ts": "2026-12-20T04:40:06-05:00"
+"ts": "2026-12-20T05:07:00-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -16803,10 +16803,10 @@
 "ts": "2026-12-20T04:40:14-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2026-04-27/index.html": {
-"date": "2026-12-06",
-"hash": "8ace519179eb7482",
+"date": "2026-12-20",
+"hash": "2b03772b604c2823",
 "hv": 3,
-"ts": "2026-12-06T22:16:31-05:00"
+"ts": "2026-12-20T05:07:07-05:00"
 },
 "pdufa_site_src/fda-decision/AZN-2026-04-28/index.html": {
 "date": "2026-12-06",
@@ -17245,10 +17245,10 @@
 "ts": "2026-12-06T22:16:32-05:00"
 },
 "pdufa_site_src/fda-decision/GSK-2025-07-17/index.html": {
-"date": "2026-12-06",
-"hash": "ff7c8d54e5b5e4f7",
+"date": "2026-12-20",
+"hash": "5e2e11b6ec430c91",
 "hv": 3,
-"ts": "2026-12-06T22:16:31-05:00"
+"ts": "2026-12-20T05:07:07-05:00"
 },
 "pdufa_site_src/fda-decision/GSK-2025-10-23/index.html": {
 "date": "2026-12-20",
@@ -17539,9 +17539,9 @@
 },
 "pdufa_site_src/fda-decision/JNJ-2026-02-17/index.html": {
 "date": "2026-12-20",
-"hash": "28fa33a7b8e87717",
+"hash": "7a0726747ffeaba3",
 "hv": 3,
-"ts": "2026-12-20T04:40:13-05:00"
+"ts": "2026-12-20T05:07:07-05:00"
 },
 "pdufa_site_src/fda-decision/JNJ-2026-03-05/index.html": {
 "date": "2026-12-06",
@@ -17861,10 +17861,10 @@
 "ts": "2026-12-06T22:16:31-05:00"
 },
 "pdufa_site_src/fda-decision/MRNA-2025-08-27/index.html": {
-"date": "2026-12-06",
-"hash": "47c04983de10e334",
+"date": "2026-12-20",
+"hash": "eb6600d617996d80",
 "hv": 3,
-"ts": "2026-12-06T22:16:31-05:00"
+"ts": "2026-12-20T05:07:07-05:00"
 },
 "pdufa_site_src/fda-decision/MRNA-2026-08-05/index.html": {
 "date": "2026-12-08",
@@ -20665,9 +20665,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-20",
-"hash": "20404df6dba941b0",
+"hash": "b5a1fe931d65d969",
 "hv": 3,
-"ts": "2026-12-20T04:40:17-05:00"
+"ts": "2026-12-20T05:07:11-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-18",
