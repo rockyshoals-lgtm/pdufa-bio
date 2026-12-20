@@ -38,8 +38,9 @@ POSTS = [
         "quote": ("The CRL does not raise any concerns regarding the clinical efficacy, safety or quality of CAM2029."),
         "detail": ("Per Camurus, the letter relates to the application as resubmitted in June 2026 and refers to the "
                    "outstanding inspection observations at the European contract manufacturer, which according to the "
-                   "FDA may not be specific to the CAM2029 application. It is the second complete response letter for "
-                   "CAM2029; the first was issued on June 10, 2026. Amendments Camurus submitted on November 30 and December 2, 2026, which replaced that manufacturer with a US-based "
+                   "FDA may not be specific to the CAM2029 application. It is the third complete response letter for "
+                   "CAM2029: the FDA's published letters on NDA 218600 show earlier ones dated "
+                   "October 21, 2024 and June 10, 2026. Amendments Camurus submitted on November 30 and December 2, 2026, which replaced that manufacturer with a US-based "
                    "manufacturer, were not reviewed in this cycle; Camurus said the US manufacturer was recently inspected by the FDA "
                    "with a satisfactory outcome. Camurus said it will submit an updated application "
                    "and that the FDA will assign a new PDUFA target action date once it accepts the resubmission, with "
