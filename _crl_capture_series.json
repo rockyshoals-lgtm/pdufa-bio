@@ -400,6 +400,14 @@
    "approved": 312,
    "unapproved": 159,
    "snapshot": null
+  },
+  {
+   "checked": "2026-12-20",
+   "last_updated": "2026-12-18",
+   "total": 471,
+   "approved": 312,
+   "unapproved": 159,
+   "snapshot": null
   }
  ]
 }
