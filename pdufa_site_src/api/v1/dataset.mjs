@@ -9769,8 +9769,8 @@ export default [
     "state": "no_topline",
     "checked": "2026-12-19",
     "reviewed": "2026-12-19",
-    "searched": "Wave releases through Q3 2026 and its Apr 28, 2026 corporate deck, re-read 2026-12-19",
-    "basis": "re-checked by hand 2026-12-19: Wave last reported 48-week FORWARD-53 data on Mar 26, 2025; its Apr 28, 2026 deck guides an NDA submission for WVE-N531 in 2026; no new FORWARD-53 results since"
+    "searched": "Wave releases through Q2 (Jul 30) and Q3 (Oct 27) 2026, re-read 2026-12-19",
+    "basis": "re-checked by hand 2026-12-19: Wave last reported 48-week FORWARD-53 data on Mar 26, 2025; its Q2 2026 release (Jul 30) says Wave is exploring potential partnerships in advance of filing an NDA for WVE-N531 and gives no filing date; the Q3 2026 release (Oct 27) does not mention WVE-N531; no new FORWARD-53 results since"
    },
    "date_history": [
     {
