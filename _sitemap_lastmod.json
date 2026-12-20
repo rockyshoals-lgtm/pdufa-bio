@@ -133,15 +133,15 @@
 },
 "pdufa_site_src/calendar/index.html": {
 "date": "2026-12-19",
-"hash": "549426152a0ee829",
+"hash": "7316ad11c298110b",
 "hv": 3,
-"ts": "2026-12-19T21:08:06-05:00"
+"ts": "2026-12-19T21:48:12-05:00"
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-19",
-"hash": "616b157028c0209f",
+"hash": "a0e57208e4b59ffd",
 "hv": 3,
-"ts": "2026-12-19T21:08:04-05:00"
+"ts": "2026-12-19T21:48:08-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -2654,9 +2654,9 @@
 },
 "pdufa_site_src/crl/index.html": {
 "date": "2026-12-19",
-"hash": "16a6353b4968ad1a",
+"hash": "a6cf4d19fc2c049f",
 "hv": 3,
-"ts": "2026-12-19T21:08:07-05:00"
+"ts": "2026-12-19T21:48:12-05:00"
 },
 "pdufa_site_src/crl/letter/bl-125706-2023-08-01/index.html": {
 "date": "2026-12-18",
@@ -5616,9 +5616,9 @@
 },
 "pdufa_site_src/decisions/index.html": {
 "date": "2026-12-19",
-"hash": "430534da40898163",
+"hash": "6ed8f86ac3ac13a1",
 "hv": 3,
-"ts": "2026-12-19T21:08:07-05:00"
+"ts": "2026-12-19T21:48:10-05:00"
 },
 "pdufa_site_src/developers/index.html": {
 "date": "2026-12-17",
@@ -11243,9 +11243,9 @@
 },
 "pdufa_site_src/drug/remibrutinib/index.html": {
 "date": "2026-12-19",
-"hash": "50a17fcf3a10752c",
+"hash": "b1ba136b6b8d4eaf",
 "hv": 3,
-"ts": "2026-12-19T21:08:11-05:00"
+"ts": "2026-12-19T21:48:09-05:00"
 },
 "pdufa_site_src/drug/remlifanserin/index.html": {
 "date": "2026-12-16",
@@ -17023,8 +17023,9 @@
 },
 "pdufa_site_src/fda-decision/CAMRF-2026-12-18/index.html": {
 "date": "2026-12-19",
-"hash": "f9f9715fd1664fb1",
-"hv": 3
+"hash": "17b2e7a53fb25824",
+"hv": 3,
+"ts": "2026-12-19T21:48:11-05:00"
 },
 "pdufa_site_src/fda-decision/CAPR-2025-07-11/index.html": {
 "date": "2026-12-06",
@@ -17315,8 +17316,9 @@
 },
 "pdufa_site_src/fda-decision/HNSBF-2026-12-18/index.html": {
 "date": "2026-12-19",
-"hash": "001bdaa398a50254",
-"hv": 3
+"hash": "2e8cf0fe0075875c",
+"hv": 3,
+"ts": "2026-12-19T21:48:11-05:00"
 },
 "pdufa_site_src/fda-decision/HRMY-2026-02-17/index.html": {
 "date": "2026-12-06",
@@ -17959,8 +17961,9 @@
 },
 "pdufa_site_src/fda-decision/NVO-2026-12-17/index.html": {
 "date": "2026-12-19",
-"hash": "67283dddb72cc002",
-"hv": 3
+"hash": "511b5ef763a15116",
+"hv": 3,
+"ts": "2026-12-19T21:48:11-05:00"
 },
 "pdufa_site_src/fda-decision/NVS-2025-03-20/index.html": {
 "date": "2026-12-19",
@@ -18824,9 +18827,9 @@
 },
 "pdufa_site_src/index.html": {
 "date": "2026-12-19",
-"hash": "18607989dae5ce80",
+"hash": "347467b45e07257b",
 "hv": 3,
-"ts": "2026-12-19T21:08:03-05:00"
+"ts": "2026-12-19T21:48:08-05:00"
 },
 "pdufa_site_src/learn/accelerated-approval-explained/index.html": {
 "date": "2026-11-27",
@@ -19947,9 +19950,9 @@
 },
 "pdufa_site_src/pdufa/NVO-am833/index.html": {
 "date": "2026-12-19",
-"hash": "736b3cdc8e3147bf",
+"hash": "6a21e56508acae10",
 "hv": 3,
-"ts": "2026-12-19T21:08:06-05:00"
+"ts": "2026-12-19T21:48:08-05:00"
 },
 "pdufa_site_src/pdufa/NVO-cagrisema/index.html": {
 "date": "2026-09-14",
@@ -20565,9 +20568,9 @@
 },
 "pdufa_site_src/readouts/index.html": {
 "date": "2026-12-19",
-"hash": "902d73718dfaea89",
+"hash": "9f48fea5aabdc80a",
 "hv": 3,
-"ts": "2026-12-19T21:08:05-05:00"
+"ts": "2026-12-19T21:48:12-05:00"
 },
 "pdufa_site_src/readouts/oncology/index.html": {
 "date": "2026-12-19",
@@ -20660,9 +20663,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-19",
-"hash": "9d83b26e7fa8d689",
+"hash": "e8f488a0a6d033be",
 "hv": 3,
-"ts": "2026-12-19T21:08:12-05:00"
+"ts": "2026-12-19T21:48:12-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-18",

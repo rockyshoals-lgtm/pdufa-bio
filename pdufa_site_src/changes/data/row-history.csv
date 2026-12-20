@@ -4007,3 +4007,4 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-19 19:58 ET,5e7883ec2ca96d6ed16889489a81db01a27d5cd7,readout_xene_2026-12-31,XENE,azetukalner X-NOVA2 Phase 3 topline,dp,month,day,Guided,Reported
 2026-12-19 19:58 ET,5e7883ec2ca96d6ed16889489a81db01a27d5cd7,readout_xene_2026-12-31,XENE,azetukalner X-NOVA2 Phase 3 topline,st,Guided,Reported,Guided,Reported
 2026-12-19 19:58 ET,5e7883ec2ca96d6ed16889489a81db01a27d5cd7,readout_xene_2026-12-31,XENE,azetukalner X-NOVA2 Phase 3 topline,url,https://www.globenewswire.com/news-release/2026/11/09/3398912/33485/en/xenon-reports-q3-2026-financial-results-and-provides-business-update.html,https://www.sec.gov/Archives/edgar/data/0001582313/000119312526498652/d155590dex991.htm,Guided,Reported
+2026-12-19 21:15 ET,3aebf631f95cabdaf84ad390043f3e9049cd0669,readout_xene_2026-12-31,XENE,azetukalner X-NOVA2 Phase 3 topline,oc,,Met primary endpoint,Reported,Reported

@@ -1793,6 +1793,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/crl/2026/december/18": {
+"checked": "2026-12-19",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/crl/2026/december/7": {
 "checked": "2026-12-15",
 "crawled": null,
@@ -7965,6 +7971,12 @@
 "checked": "2026-12-17",
 "crawled": "2026-11-26",
 "state": "Crawled - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/glemway": {
+"checked": "2026-12-19",
+"crawled": null,
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/glofitamab": {

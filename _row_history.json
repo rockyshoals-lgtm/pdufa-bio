@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 815,
-"last_sha": "da52a9b0d3e04b59c540de64916cd506a42e6e19",
-"last_ts": "2026-12-19 20:44 ET",
+"versions": 816,
+"last_sha": "3aebf631f95cabdaf84ad390043f3e9049cd0669",
+"last_ts": "2026-12-19 21:15 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -48101,6 +48101,18 @@
 "t": "XENE",
 "name": "azetukalner X-NOVA2 Phase 3 topline",
 "st_was": "Guided",
+"st_now": "Reported"
+},
+{
+"sha": "3aebf631f95cabdaf84ad390043f3e9049cd0669",
+"ts": "2026-12-19 21:15 ET",
+"id": "readout_xene_2026-12-31",
+"field": "oc",
+"old": "",
+"new": "Met primary endpoint",
+"t": "XENE",
+"name": "azetukalner X-NOVA2 Phase 3 topline",
+"st_was": "Reported",
 "st_now": "Reported"
 }
 ]
