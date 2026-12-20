@@ -379,6 +379,11 @@ def fill_row(r, e):
 
 
 def drug_slug(r, e):
+    # 2026-12-19 (Glemway = semaglutide and cagrilintide): a combination's single ingredient has its own drug page
+    # (/drug/cagrilintide is the monotherapy), so a combination never confirms a one-ingredient page; it returns None
+    # and the approval is confirmed by hand on the combination's own page.
+    if len(norm_ing(e.get("ingredient"))) > 1:
+        return None
     for s in [e.get("ingredient"), (r.get("_d") or {}).get("inn")]:
         for part in norm_ing(s):
             slug = re.sub(r"[^a-z0-9]+", "-", part).strip("-")

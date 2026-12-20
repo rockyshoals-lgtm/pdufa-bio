@@ -205,6 +205,10 @@ def test_post_row_text_is_the_fda_table():
     assert "use: HER2-positive" in r2["_d"]["seo_desc"], r2["_d"]["seo_desc"]
 
 
+def test_combination_confirms_no_single_ingredient_page():
+    assert M.drug_slug(row("a", inn="cagrilintide"), entry(ing="semaglutide and cagrilintide")) is None
+
+
 if __name__ == "__main__":
     n = 0
     for name, fn in sorted(globals().items()):
