@@ -1,0 +1,22 @@
+[
+ {
+  "ticker": "ARWR",
+  "company": "Arrowhead Pharmaceuticals, Inc.",
+  "drug": "REDEMPLO (plozasiran)",
+  "indication": "severe hypertriglyceridemia (sHTG)",
+  "app_type": "sNDA",
+  "review": "priority",
+  "goal_date": "2027-05-02",
+  "goal_quote": "The FDA has set a target action date under the Prescription Drug User Fee Act (PDUFA) of May 2, 2027.",
+  "app_type_quote": "the U.S. Food and Drug Administration (FDA) has accepted its supplemental New Drug Application (sNDA)",
+  "indication_quote": "for plozasiran in the treatment of severe hypertriglyceridemia (sHTG)",
+  "source_url": "https://www.businesswire.com/news/home/20261218734737/en/",
+  "source_label": "Arrowhead press release 2026-12-18 (Business Wire)",
+  "source_date": "2026-12-18",
+  "therapeutic_area": "Cardiovascular",
+  "existing_row_id": null,
+  "notes": "Headline: 'Arrowhead Pharmaceuticals Announces U.S. FDA Acceptance of Plozasiran Supplemental New Drug Application with Priority Review and PDUFA Goal Date of May 2, 2027'. REDEMPLO is already approved as an adjunct to diet to reduce triglycerides in adults with familial chylomicronemia syndrome (FCS); this sNDA adds sHTG, supported by the Phase 3 SHASTA-3 and SHASTA-4 studies. The release mentions no advisory committee.",
+  "rt_verdict": "CONFIRMED",
+  "rt_reason": "Re-read 2026-12-20 from the Business Wire release and from a second copy of the same release (Investing News Network, credited 'Business Wire via QuoteMedia'); date, sNDA, Priority Review and sHTG wording verbatim in both. Found by an OMW sweep of Dec 10-20 announcements; the other three dates found (Corcept Mar 17, Kyverna Jun 15, MoonLake Sep 30, 2027) were already on the site."
+ }
+]
