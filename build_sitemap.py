@@ -156,6 +156,9 @@ BOILER = [
     # sweep. Site chrome, not content: without this every page would claim a change the day the tag was switched on.
     # No page carried either block when this line landed, so the hash definition is unchanged.
     re.compile(r"<!--(GA4|PRIV):BEGIN-->.*?<!--\1:END-->\n?", re.S),
+    # 2026-12-20 (Bing News readiness): add_og_tags.py's default site image, marked. Chrome, not content; no page
+    # carried the marker when this line landed, so the hash definition is unchanged.
+    re.compile(r"<!--OGI:B-->.*?<!--OGI:E-->", re.S),
 ]
 
 

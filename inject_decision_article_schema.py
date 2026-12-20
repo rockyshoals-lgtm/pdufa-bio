@@ -106,6 +106,10 @@ def main():
                "author": ORG, "publisher": ORG,
                "mainEntityOfPage": canon.group(1) if canon else f"https://www.pdufa.bio/fda-decision/{slug}",
                "isAccessibleForFree": True}
+        # 2026-12-20 (Bing News readiness): news surfaces want an image on the article; the page's own og:image
+        # (the 1200x630 site card unless the page has its own).
+        ogi = re.search(r'<meta property="og:image" content="(https://[^"]+)"', doc)
+        art["image"] = [ogi.group(1) if ogi else "https://www.pdufa.bio/og.png"]
         srcu = d.get("fda_action_source_url") or d.get("decision_source_url") or (r.get("url") if str(r.get("url") or "").startswith("http") else "")
         if not srcu:
             # 2026-11-20: a decision with no dataset row (an approval never on our calendar, built from a spec: SNY,
