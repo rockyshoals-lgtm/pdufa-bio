@@ -6,6 +6,8 @@ day three times out of three (Nov 10-11). This writes `_google_request_indexing.
 
   1. decision pages for FDA actions in the last 7 days (Eastern);
   2. event pages for goal dates in the next 60 days, soonest first;
+  2b. search-demand pages (`_google_demand.json`): drug pages whose names already draw Google impressions on a hub
+     page because the drug page itself is not indexed, most impressions first, until the file is 45 days old;
   3. the month pages people search for now: this month and the next two (PDUFA calendar, readouts), and last month
      and this month (FDA approvals, CRLs), this month first;
   4. the studies and hubs (calendar, decisions/2026, CRL, timing study, run-up study);
@@ -40,6 +42,8 @@ from site_dates import eastern_today  # noqa: E402
 OUT = os.path.join(HERE, "_google_request_indexing.txt")
 IDX = os.path.join(HERE, "_google_indexed.json")
 REQ = os.path.join(HERE, "_google_requested.json")
+DEMAND = os.path.join(HERE, "_google_demand.json")
+DEMAND_DAYS = 45
 HUBS = ["/calendar", "/decisions/2026", "/fda-decisions-today", "/crl", "/research/fda-decision-timing", "/runup-by-year",
         "/fda-approval-decisions-this-week", "/calendar/2027", "/readouts/oncology", "/sitemap", "/fda-approval-letters"]
 N = 10
@@ -73,6 +77,25 @@ def kind(u):
 def name_ok(u):
     """Tier 5 takes hubs only: decision, event and ticker leaves come through tiers 1-2 or not at all."""
     return not u.startswith(("/fda-decision/", "/pdufa/", "/adcomm/", "/ticker/", "/drug/", "/fda-application/"))
+
+
+def demand_pages(today, doc=None):
+    """Tier 2b (2026-12-20, OMW): (path, why) for pages with proven search demand, most impressions first.
+
+    Search Console showed Google answering drug-name queries (vanrafia, ibudilast, tolebrutinib...) with /sitemap at
+    positions 1-8 while the drug pages sat 'Discovered - currently not indexed'; only 8 of 1,008 drug pages were known
+    indexed and the list's tiers never reached a drug page. A file older than DEMAND_DAYS is ignored, so stale demand
+    never crowds out the tiers below."""
+    doc = load(DEMAND, {}) if doc is None else doc
+    try:
+        as_of = dt.date.fromisoformat(str(doc.get("as_of") or ""))
+    except ValueError:
+        return []
+    if (today - as_of).days > DEMAND_DAYS:
+        return []
+    rows = sorted(doc.get("pages") or [], key=lambda r: (-int(r.get("impressions") or 0), str(r.get("path"))))
+    return [(r["path"], f"search demand: '{r.get('query')}' {int(r.get('impressions') or 0)} impressions on other pdufa.bio pages "
+                        f"({as_of.isoformat()} read)") for r in rows if str(r.get("path") or "").startswith("/")]
 
 
 def month_pages(today):
@@ -115,6 +138,7 @@ def main():
         if (r.get("type") == "PDUFA" and r.get("st") in ("Upcoming", "Awaiting") and u.startswith("/pdufa/")
                 and today.isoformat() <= str(r.get("d") or "") <= soon):
             cand.append((u, f"goal date {r['d']}: {r['t']} {str(r.get('name') or '')[:50]}"))
+    cand += demand_pages(today)
     cand += month_pages(today)
     cand += [(u, "hub / study") for u in HUBS]
     # 5. (2026-11-27) any other hub, so the list never runs dry while hubs Google has not indexed remain (on 11-27
