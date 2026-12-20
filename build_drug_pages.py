@@ -389,7 +389,10 @@ def main():
     # action day (label_announcement_only_dates.py) is dated by the sponsor's announcement. The lede and the FAQ
     # said "The FDA approved X on <announcement day>", asserting a day the decision page itself says we lack.
     _ann = {}
-    _ANN_RX = re.compile(r"FDA action day (?:not yet posted|not found in a public FDA record)")
+    # 2026-12-20 (Niktimvo red team): the Verified line also reads "No FDA record of the action day on this page"
+    # (20 pages). /drug/axatilimab said "FDA approved on January 16, 2025" for a Jan 15 after-close announcement.
+    _ANN_RX = re.compile(r"FDA action day (?:not yet posted|not found in a public FDA record)"
+                         r"|No FDA record of the action day")
 
     def _px_tail(key):
         """2026-12-11: a decision page built with no_prices (price feed down) has no share-price reaction yet."""
@@ -397,6 +400,11 @@ def main():
         doc = open(pp, encoding="utf-8", errors="replace").read() if os.path.exists(pp) else ""
         return ("; its share-price chart is added once daily closes load." if "closes through the decision day are not "
                 "loaded yet" in doc else " and the measured share-price reaction.")
+
+    def ann_day(tk, day):
+        pp = os.path.join(SITE, "fda-decision", f"{tk}-{day}", "index.html")
+        from announced_day import announced_iso
+        return announced_iso(open(pp, encoding="utf-8", errors="replace").read() if os.path.exists(pp) else "", day)
 
     def ann_only(tk, day):
         k = f"{tk}-{day}"
@@ -454,7 +462,9 @@ def main():
         # 2026-12-07: the decision title is fitted to 70 characters and may carry a shorter name; the name this source
         # keys drug pages on is kept beside it (rewrite_decision_snippets.py), so a fitted title renames nothing
         _kn = re.search(r"<!--TITLEDRUG:(.*?)-->", doc_)
-        if not drug_ and _kn and re.match(r"^.+?\s+(?:Approved|CRL|Withdrawn)\b", ttl_):   # where the title form read one
+        # 2026-12-20: "Approval Announced" titles (an archive page with no FDA record of the action day) key the same way
+        if not drug_ and _kn and re.match(r"^.+?\s+(?:FDA Approval Announced|Approval Announced|Approved|CRL|Withdrawn)\b",
+                                          ttl_):   # where the title form read one
             drug_ = html.unescape(_kn.group(1)).strip()
         if not drug_:
             # ANSWER-FORMAT titles (rewrite_decision_snippets.py, 2026-09-02):
@@ -465,7 +475,7 @@ def main():
             # prune was correct; the parser was blind. Never let a title-format change
             # starve this source again without test_corpus_floor.py catching it.
             # 2026-12-07: a title fitted to 70 characters may end at "| TK FDA Decision" or "| TK FDA"
-            m3 = re.match(r"^(.+?)\s+(?:Approved|CRL|Withdrawn)\b.*\|\s*[A-Z]{1,6} "
+            m3 = re.match(r"^(.+?)\s+(?:FDA Approval Announced|Approval Announced|Approved|CRL|Withdrawn)\b.*\|\s*[A-Z]{1,6} "
                           r"FDA(?: Decision)?\s*(?:\||$)", ttl_)
             drug_ = m3.group(1).strip() if m3 else ""
             if drug_.lower() in ("price-only", "source-verified", "primary-sourced",
@@ -764,7 +774,11 @@ def main():
             # already were); the public day follows in brackets when it differs.
             _fd = FAD.get((tk, day))
             if outcome in ("Approved", "CRL") and _fd and _fd != day and not r.get("when_text"):
-                when = f"{pretty(_fd, 'day')} (announced {pretty(day, 'day')})"
+                # the page's own Announced day (an after-close or weekend announcement keys the page to the next trading
+                # day: RHHBY-2025-10-20, Gazyva, announced Sunday Oct 19)
+                _an = ann_day(tk, day)
+                when = (f"{pretty(_fd, 'day')} (announced {pretty(_an, 'day')})" if _an != _fd
+                        else pretty(_fd, 'day'))
             badge = (f' <span class="ok">&#10003; Approved</span>' if outcome == "Approved"
                      else f' <span class="bad">CRL</span>' if outcome == "CRL" else "")
             href = (f"/fda-decision/{tk}-{day}" if outcome in ("Approved", "CRL")
@@ -809,7 +823,10 @@ def main():
         def _dkey(r):
             return (str(r.get("t") or "").upper(), _dday(r))
 
-        _dec = sorted(((FAD.get(_dkey(r), _dday(r)), arch.get(_dkey(r)), kind_of(*_dkey(r)),
+        # an announced-only decision is dated by the day its page says it was announced, not by its slug (the first
+        # trading day after an after-close or weekend announcement)
+        _dec = sorted(((FAD.get(_dkey(r)) or (ann_day(*_dkey(r)) if ann_only(*_dkey(r)) else _dday(r)),
+                        arch.get(_dkey(r)), kind_of(*_dkey(r)),
                         ann_only(*_dkey(r)) and _dkey(r) not in FAD)
                        for r in rs
                        if arch.get(_dkey(r)) in ("Approved", "CRL")), key=lambda x: x[0] or "")
@@ -1002,7 +1019,7 @@ def main():
             if ann_only(*_dkey(last)) and _dkey(last) not in FAD:
                 a2 = (("The FDA's approval of the application" if oc == "Approved"
                        else "A Complete Response Letter") +
-                      f" was announced on {pretty(_dday(last))}; the FDA's action day is not yet on a public "
+                      f" was announced on {pretty(ann_day(*_dkey(last)))}; the FDA's action day is not yet on a public "
                       f"FDA record. The decision page carries the announcement" + _px_tail(_dkey(last)))
             else:
                 a2 = (f"On {pretty(FAD.get(_dkey(last), _dday(last)))} the FDA "
@@ -1042,7 +1059,7 @@ def main():
             if appr:
                 ad = max(appr, key=_dday)
                 kd = kind_of(*_dkey(ad))
-                _ad = pretty(FAD.get(_dkey(ad), _dday(ad)))
+                _ad = pretty(FAD.get(_dkey(ad)) or (ann_day(*_dkey(ad)) if ann_only(*_dkey(ad)) else _dday(ad)))
                 a5 = ((f"Yes. The FDA's approval of an application for {name} was announced on {_ad}; the "
                        f"decision page linked above carries the announcement. The FDA's action day is not yet "
                        f"on a public FDA record."

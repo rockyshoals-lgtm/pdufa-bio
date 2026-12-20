@@ -2121,6 +2121,15 @@
   "record": "NDA 219285 ORIG-1",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219285"
  },
+ "RHHBY-2025-10-20": {
+  "basis": "OMW 2026-12-20: FDA approval letter read (electronic signature 10/17/2025 11:54 AM)",
+  "checked": "2026-12-20",
+  "date": "2025-10-17",
+  "name": "Gazyva (obinutuzumab)",
+  "oc": "Approved",
+  "record": "BLA 125486 S-037, S-038",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125486Orig1s037,s038ltr.pdf"
+ },
  "RHHBY-2026-02-20": {
   "checked": "2026-12-15",
   "name": "CALQUENCE plus venetoclax",

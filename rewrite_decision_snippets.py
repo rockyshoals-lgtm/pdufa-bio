@@ -38,6 +38,24 @@ from refresh_provenance_counts import page_kind  # noqa: E402
 SOURCE_TAILS = (" Decision source document and the 120-trading-day run-up into the date.", " Source and run-up included.")
 
 
+# 2026-12-20 (OMW red team, Niktimvo): an archive page whose own facts say the FDA's action day is not in a public FDA
+# record is titled as announced, on the day the page says it was announced (announced_day.py), never "Approved" on its
+# slug day, which is the first trading day after the news. /fda-decision/INCY-2025-01-16 read "Niktimvo (axatilimab-csfr)
+# Approved Jan 16, 2025": Incyte and Syndax announced on Jan 15, after the close, that the FDA approved two new vial
+# sizes; Niktimvo itself was approved on Aug 14, 2024 (same release).
+NO_FDA_DAY = "<span>FDA decision date</span><b>not found in a public FDA record</b>"
+# Pages whose drug fact names what was approved more narrowly than the drug: the title and snippet say what it was.
+# TITLEDRUG (the drug-page key) keeps the drug's own name.
+WHAT_APPROVED = {
+    "INCY-2025-01-16": ("Niktimvo 9 mg and 22 mg vials",
+                        "Incyte and Syndax announced on January 15, 2025 that the FDA approved 9 mg and 22 mg vial sizes "
+                        "of Niktimvo (axatilimab-csfr), first approved August 14, 2024."),
+    "SNDX-2025-01-16": ("Niktimvo 9 mg and 22 mg vials",
+                        "Incyte and Syndax announced on January 15, 2025 that the FDA approved 9 mg and 22 mg vial sizes "
+                        "of Niktimvo (axatilimab-csfr), first approved August 14, 2024."),
+}
+
+
 def hedge_unsourced(desc, tk, dcd):
     """The snippet of a decision page that cites no source: no promise of a source document, and a plain note that
     none is cited yet, inside 160 characters."""
@@ -233,6 +251,13 @@ def main():
         if not drug:
             drug = "the application under review"   # answers without inventing a name
         company = company_of(doc, tk)
+        if NO_FDA_DAY in doc and (tk, dcd) not in fda_dates and (tk, dcd) not in fda_notice:
+            announced.add((tk, dcd))
+        ann_day = announced_iso(doc, dcd)
+        _what = WHAT_APPROVED.get(slug)
+        _key_drug = None
+        if _what:
+            _key_drug, drug = drug, _what[0]
 
         goal = goals.get((tk, dcd))
         delta = None
@@ -254,7 +279,7 @@ def main():
             word_t, verb = (f"FDA Approval Announced {pretty(dcd, short=True)}",
                             "FDA announced its approval of")
         elif oc == "Approved" and (tk, dcd) in announced:
-            word_t, verb = (f"Approval Announced {pretty(dcd, short=True)}",
+            word_t, verb = (f"Approval Announced {pretty(ann_day, short=True)}",
                             "approval was announced by the sponsor on")
         elif oc == "Approved" and (tk, dcd) in fda_dates:
             # 2026-09-26: the FDA's own record dates the approval (Drugs@FDA / letter); the page
@@ -275,7 +300,7 @@ def main():
         elif oc == "CRL" and (tk, dcd) in announced:
             # 2026-12-11 (VNDA Quimilza): the sponsor's release dates its announcement, not the letter. "CRL Dec 11" /
             # "received a Complete Response Letter on" asserted a letter day no source gives; say "announced".
-            word_t, verb = (f"CRL Announced {pretty(dcd, short=True)}",
+            word_t, verb = (f"CRL Announced {pretty(ann_day, short=True)}",
                             "Complete Response Letter was announced by the sponsor on")
         elif oc == "CRL":
             word_t, verb = (f"CRL {pretty(dcd, short=True)}",
@@ -310,7 +335,7 @@ def main():
         # The name the 100-character title carried before 2026-12-07. build_drug_pages.py keys drug pages on the name
         # it reads back from this page, so a fitted title must not rename them ("ZORYVE Cream 0.3%" opened a second
         # /drug/zoryve-cream). It is kept in a comment beside the title and read before the title.
-        key_name = dshort
+        key_name = _key_drug or dshort
         if _seo.get("title_indication") and drug != "the application under review":
             _b = re.sub(r"\s*\([^)]*\)", "", dshort).strip()
             if len(f"{dshort} {word_t} for {_seo['title_indication']} | {tk} FDA Decision | pdufa.bio") > 100 and \
@@ -406,14 +431,16 @@ def main():
             # deploy. Same facts, shorter words: the caveat survives, the run-on does not.
             if len(desc) > 160:
                 _w = "CRL" if oc == "CRL" else "approval"   # 2026-12-11: a CRL page said "approval announced"
-                desc = (f"{tk}: {drug.split(' (')[0]} {_w} announced by the sponsor {pretty(dcd)}; "
+                desc = (f"{tk}: {drug.split(' (')[0]} {_w} announced by the sponsor {pretty(ann_day)}; "
                         f"FDA action day not stated, so no goal-date margin.")
             if len(desc) > 160:
-                desc = (f"{tk}: {'CRL' if oc == 'CRL' else 'approval'} announced by the sponsor {pretty(dcd)}; "
+                desc = (f"{tk}: {'CRL' if oc == 'CRL' else 'approval'} announced by the sponsor {pretty(ann_day)}; "
                         f"FDA action day not stated, so no margin.")
 
         if _seo.get("seo_desc") and len(_seo["seo_desc"]) <= 158:
             desc = _seo["seo_desc"]
+        if _what and len(_what[1]) <= 158:
+            desc = _what[1]
         # 2026-11-18 (design red team, change 5): a page that cites no source must not promise a "decision source
         # document" in its snippet, and says the outcome has none yet
         if page_kind(doc) == "unsourced":
