@@ -54535,5 +54535,33 @@ export default [
     }
    ]
   }
+ },
+ {
+  "id": "pdufa_arwr_2027-05-02",
+  "t": "ARWR",
+  "company": "Arrowhead Pharmaceuticals, Inc.",
+  "d": "2027-05-02",
+  "dp": "day",
+  "name": "REDEMPLO (plozasiran) - severe hypertriglyceridemia (sNDA, priority review)",
+  "type": "PDUFA",
+  "ta": "Cardiovascular",
+  "cap": "",
+  "st": "Upcoming",
+  "ua": "2026-12-20T17:39:07Z",
+  "url": "/pdufa/ARWR-redemplo-shtg",
+  "_d": {
+   "indication": "severe hypertriglyceridemia (sHTG)",
+   "event_slug": "ARWR-redemplo-shtg",
+   "source": "Arrowhead press release 2026-12-18 (Business Wire)",
+   "source_url": "https://www.businesswire.com/news/home/20261218734737/en/",
+   "source_quote": "The FDA has set a target action date under the Prescription Drug User Fee Act (PDUFA) of May 2, 2027.",
+   "source_note": "Announced by the sponsor 2026-12-18 and re-read from two copies of the release on 2026-12-20; the date is the sponsor's own statement.",
+   "app_type": "sNDA",
+   "app_type_quote": "the U.S. Food and Drug Administration (FDA) has accepted its supplemental New Drug Application (sNDA)",
+   "filed_indication": "Severe hypertriglyceridemia (sHTG); already approved for familial chylomicronemia syndrome (FCS)",
+   "indication_quote": "for plozasiran in the treatment of severe hypertriglyceridemia (sHTG)",
+   "review_type": "priority",
+   "verified_at": "2026-12-20"
+  }
  }
 ];
