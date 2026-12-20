@@ -31,6 +31,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 import sys as _sys
 _sys.path.insert(0, HERE)
 from readout_links import drug_page as _drug_page, drug_title as _drug_title  # noqa: E402
+from readout_tip import is_tip, LABEL as TIP_LABEL  # noqa: E402
 from whole_decision_names import page_names as _page_names, whole as _whole  # noqa: E402
 SITE = os.path.join(HERE, 'pdufa_site_src')
 TODAY = dt.date.today().isoformat()
@@ -291,6 +292,7 @@ def load_data():
                                       res_date=str(((r.get('_d') or {}).get('resolution') or {}).get('date') or ''),
                                       res_url=((r.get('_d') or {}).get('resolution') or {}).get('url'),
                                       res_kind=((r.get('_d') or {}).get('resolution') or {}).get('kind'),
+                                      res_tip=is_tip((r.get('_d') or {}).get('resolution')),
                                       reg_status=str(((r.get('_d') or {}).get('registry') or {}).get('overall_status') or ''),
                                       drug_page=_drug_page(r)))
             nm = r.get('company')
@@ -542,6 +544,11 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
                     # The hub now names the release day and links the release.
                     lab = ('Results presented ' if r.get('res_kind') == 'presentation' else 'Results released ') \
                         + pretty(r['res_date'])
+                    if r.get('res_tip'):
+                        # 2026-12-20: a trial-in-progress poster gives the study design only (Geron IMAGINE, ASH #3402)
+                        lab = f"{TIP_LABEL}, {pretty(r['res_date'])}"
+                elif r.get('res_tip'):
+                    lab = TIP_LABEL
                 badge = '<span class="badge past">' + lab + '</span>'
             when = (pretty(r['date']) if r.get('precision') == 'day' else esc(r['label']) if (r.get('precision') == 'year' and r.get('label')) else r['date'][:4] if r.get('precision') == 'year' else r['date'][:7])  # 2026-11-17: a year-precision window is not its December
             href = r.get('url') or '/readouts'
