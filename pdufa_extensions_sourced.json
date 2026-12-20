@@ -63,9 +63,9 @@
    "goal_extended_url": "https://ir.praxismedicines.com/news-releases/news-release-details/praxis-precision-medicines-announces-extension-period",
    "goal_extended_doc_date": "2026-06-29",
    "goal_extended_quote": "setting an updated PDUFA target action date from September 27, 2026 to December 27, 2026",
-   "action_date": null,
-   "action_outcome": "pending",
-   "action_url": null
+   "action_date": "2026-12-14",
+   "action_outcome": "crl",
+   "action_url": "https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf"
   },
   {
    "ticker": "BLTE",
