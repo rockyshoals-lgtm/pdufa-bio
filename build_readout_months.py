@@ -250,7 +250,15 @@ def render(rows, ym, today, site):
             when = day(r["d"]) if r.get("dp") == "day" else mon(r["d"])
             src = " ".join(x for x in (str(d.get("guided_form") or "company filing"), str(d.get("guided_filed") or ""))
                            if x).strip()
-            out.append(row(r["t"], f"{when} (company-guided)", [prog_link(r), ext(r.get("url"), src)], site))
+            bits = [prog_link(r), ext(r.get("url"), src)]
+            # 2026-12-20 (OMW): a guided day that has passed says what came of it, as the estimates below do. The
+            # December page listed 119 ASH/SABCS presentations as "(company-guided)" after their dates, beside the
+            # announcement release, though each row already held its Dec 15 hand check (35 with the company's results
+            # release, 84 with none found).
+            if r.get("dp") == "day" and str(r["d"]) < today.isoformat():
+                words, url = found(r)
+                bits.append(ext(url, words) if url else esc(words))
+            out.append(row(r["t"], f"{when} (company-guided)", bits, site))
         out.append("</div>")
     if est:
         out.append(f'<div class="mhead">ClinicalTrials.gov estimates ({len(est)})</div>'
