@@ -257,6 +257,7 @@ def main():
     # /pdufa page carrying the PASSED block that is neither a kept ledger entry nor a current automatic one.
     import glob as _glob
     active = {e["slug"] for e in keep}
+    retired = []
     for p in _glob.glob(os.path.join(SITE, "pdufa", "*", "index.html")):
         slug = os.path.basename(os.path.dirname(p))
         if slug in active:
@@ -273,6 +274,15 @@ def main():
         io.open(p, "w", encoding="utf-8").write(new)
         n += 1
         print(f"  /pdufa/{slug}: passed-banner retired (row no longer pending past its goal)")
+        retired.append(slug)
+    # 2026-12-19 (CAMRF CAM2029): retiring the block restores the PENDING phrases, but on a page that already carries
+    # a decision banner mark_event_pages_decided.py ran earlier this build, so the page went back to "candidate under
+    # FDA review" under a CRL banner and the rebuild froze (test_event_pages_decided_language). Re-run the decided
+    # rewrite on those pages now; it is idempotent and rewrites only the pending forms.
+    if any("<!--DECBAN:BEGIN-->" in io.open(os.path.join(SITE, "pdufa", s_, "index.html"), encoding="utf-8",
+                                            errors="replace").read() for s_ in retired):
+        import mark_event_pages_decided as _MED   # noqa: E402
+        _MED.main()
     keep_hand = [e for e in keep if not e.get("auto")]
     if len(keep_hand) != len(entries):
         led = json.load(io.open(LEDGER, encoding="utf-8"))

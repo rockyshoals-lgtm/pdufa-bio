@@ -17519,7 +17519,7 @@ export default [
    "decision_note": "Camurus announced the complete response letter on December 18, 2026, on the December 18, 2026 goal date Camurus disclosed. The FDA's own record of the action day was not read when this row was updated, so no early or late margin is published yet.",
    "announcement": "Camurus release, December 18, 2026 (6:20 PM ET; dated December 19 CET)",
    "announcement_url": "https://www.camurus.com/media/press-releases/2026/camurus-provides-new-regulatory-update-on-cam2029-in-acromegaly-in-the-us/",
-   "seo_desc": "Camurus announced Dec 18, 2026 that the FDA issued a complete response letter for CAM2029 (acromegaly), citing a third-party manufacturer. Source: Camurus's release."
+   "seo_desc": "Camurus announced Dec 18, 2026 that the FDA issued a complete response letter for CAM2029 in acromegaly. Source: Camurus's release."
   },
   "oc": "CRL",
   "dcd": "2026-12-18"
@@ -17561,7 +17561,7 @@ export default [
    "decision_note": "Hansa Biopharma announced the complete response letter on December 18, 2026, before the December 19, 2026 goal date Hansa Biopharma disclosed. The FDA's own record of the action day was not read when this row was updated, so no early or late margin is published yet.",
    "announcement": "Hansa Biopharma release, December 18, 2026 (5:40 PM ET)",
    "announcement_url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/",
-   "seo_desc": "Hansa Biopharma announced Dec 18, 2026 that the FDA issued a complete response letter for imlifidase (desensitization of highly sensitized adult kidney transplant), citing a third-party manufacturer. Source: Hansa Biopharma's release."
+   "seo_desc": "Hansa announced Dec 18, 2026 that the FDA issued a complete response letter for imlifidase in kidney transplant desensitization. Source: Hansa's release."
   },
   "oc": "CRL",
   "dcd": "2026-12-18"
