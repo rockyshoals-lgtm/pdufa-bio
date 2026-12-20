@@ -15317,6 +15317,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/fda-decision/CAMRF-2026-12-18": {
+"checked": "2026-12-19",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/fda-decision/CAPR-2025-07-11": {
 "checked": "2026-12-15",
 "crawled": null,
@@ -15597,6 +15603,12 @@
 "checked": "2026-12-15",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/fda-decision/HNSBF-2026-12-18": {
+"checked": "2026-12-19",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/HRMY-2026-02-17": {
@@ -16221,6 +16233,12 @@
 "checked": "2026-12-16",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/fda-decision/NVO-2026-12-17": {
+"checked": "2026-12-19",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/NVS-2025-03-20": {

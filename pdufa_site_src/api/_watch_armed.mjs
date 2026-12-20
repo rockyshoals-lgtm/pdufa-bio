@@ -12,9 +12,7 @@ export default {
    "cls": [],
    "company": "Apnimed, Inc.",
    "d": "2027-02-28",
-   "feeds": [
-    "https://ir.apnimed.com/rss/news-releases.xml"
-   ],
+   "feeds": [],
    "forms": [],
    "id": "pdufa_apmd_2027-02-28",
    "ind": [
@@ -54,9 +52,7 @@ export default {
    "cls": [],
    "company": "Aquestive Therapeutics, Inc.",
    "d": "2027-03-16",
-   "feeds": [
-    "https://investors.aquestive.com/rss/news-releases.xml"
-   ],
+   "feeds": [],
    "forms": [
     "sublingual",
     "film"
@@ -381,9 +377,7 @@ export default {
    "cls": [],
    "company": "Corcept Therapeutics Inc",
    "d": "2027-03-17",
-   "feeds": [
-    "https://ir.corcept.com/rss/news-releases.xml"
-   ],
+   "feeds": [],
    "forms": [],
    "id": "pdufa_cort_2026-12-17",
    "ind": [
@@ -497,9 +491,7 @@ export default {
    "cls": [],
    "company": "Exelixis",
    "d": "2027-03-03",
-   "feeds": [
-    "https://ir.exelixis.com/rss/news-releases.xml"
-   ],
+   "feeds": [],
    "forms": [],
    "id": "pdufa_exel_2026-12-03",
    "ind": [
@@ -836,9 +828,7 @@ export default {
    "cls": [],
    "company": "Pharvaris N.V.",
    "d": "2027-04-23",
-   "feeds": [
-    "https://ir.pharvaris.com/rss/news-releases.xml"
-   ],
+   "feeds": [],
    "forms": [],
    "id": "pdufa_phvs_2027-04-23",
    "ind": [
@@ -1102,9 +1092,7 @@ export default {
    "cls": [],
    "company": "Vertex",
    "d": "2027-02-28",
-   "feeds": [
-    "https://investors.vrtx.com/rss/news-releases.xml"
-   ],
+   "feeds": [],
    "forms": [],
    "id": "pdufa_vrtx_2026-11-30",
    "ind": [
@@ -1348,10 +1336,10 @@ export default {
    "url": "/fda-decision/TEVA-2026-11-16"
   },
   "pdufa_camrf_2026-12-18": {
-   "dcd": "",
-   "oc": "",
-   "st": "Upcoming",
-   "url": "/pdufa/CAMRF-cam2029-acromegaly"
+   "dcd": "2026-12-18",
+   "oc": "CRL",
+   "st": "Decided",
+   "url": "/fda-decision/CAMRF-2026-12-18"
   },
   "pdufa_capr_2026-08-22": {
    "dcd": "2026-11-20",
@@ -1492,10 +1480,10 @@ export default {
    "url": "/pdufa/GSK-jideytro"
   },
   "pdufa_hnsbf_2026-12-19": {
-   "dcd": "",
-   "oc": "",
-   "st": "Upcoming",
-   "url": "/pdufa/HNSBF-imlifidase"
+   "dcd": "2026-12-18",
+   "oc": "CRL",
+   "st": "Decided",
+   "url": "/fda-decision/HNSBF-2026-12-18"
   },
   "pdufa_hrmy_2027-04-01": {
    "dcd": "",
@@ -1732,10 +1720,10 @@ export default {
    "url": "/fda-decision/NVCR-2026-11-09"
   },
   "pdufa_nvo_2026-12-31": {
-   "dcd": "",
-   "oc": "",
-   "st": "Under review",
-   "url": "/pdufa/NVO-am833"
+   "dcd": "2026-12-17",
+   "oc": "Approved",
+   "st": "Decided",
+   "url": "/fda-decision/NVO-2026-12-17"
   },
   "pdufa_nvo_mim8_2026-09-30": {
    "dcd": "",

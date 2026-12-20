@@ -1,8 +1,8 @@
 {
- "built": "2026-12-20T00:03:31+00:00",
- "data_built_at": "2026-12-20T00:03:31+00:00",
- "commit": "f20ef46c3",
- "commit_at_build": "f20ef46c3",
+ "built": "2026-12-20T02:08:12+00:00",
+ "data_built_at": "2026-12-20T02:08:12+00:00",
+ "commit": "da52a9b0d",
+ "commit_at_build": "da52a9b0d",
  "as_of_eastern": "2026-12-19",
  "next_date": "2026-11-22",
  "next_ticker": "SVRA",
@@ -10,14 +10,6 @@
  "next_status": "awaiting",
  "days_since_goal": 27,
  "calendar_updates": [
-  [
-   "2026-12-18",
-   "2026-12-17"
-  ],
-  [
-   "2026-12-19",
-   "2026-12-19"
-  ],
   [
    "2026-12-22",
    "2026-12-19"

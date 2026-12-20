@@ -2,12 +2,12 @@
 # About 10 requests a day per property. Then run: python build_google_request_list.py --requested <paths>
 # Skipped: 209 known indexed (_google_indexed.json), 10 requested in the last 7 days.
 https://www.pdufa.bio/pdufa/CORT-relacorilant	# recrawl: goal date moved to 2027-03-17 (Corcept release 2026-12-11)
+https://www.pdufa.bio/fda-decision/CAMRF-2026-12-18	# decision 2026-12-18: CAMRF CAM2029 (octreotide) - acromegaly (NDA resubmissio
+https://www.pdufa.bio/fda-decision/HNSBF-2026-12-18	# decision 2026-12-18: HNSBF Imlifidase - kidney transplant desensitization (BL
+https://www.pdufa.bio/fda-decision/NVO-2026-12-17	# decision 2026-12-17: NVO CagriSema (AM833)
 https://www.pdufa.bio/fda-decision/PRAX-2026-12-15	# decision 2026-12-15: PRAX Relutrigine (PRAX-562) - (EMBOLD)
 https://www.pdufa.bio/calendar/2027/september	# hub (calendar)
 https://www.pdufa.bio/crl/2024	# hub (CRLs)
 https://www.pdufa.bio/crl/2024/april	# hub (CRLs)
 https://www.pdufa.bio/crl/2024/august	# hub (CRLs)
 https://www.pdufa.bio/crl/2024/december	# hub (CRLs)
-https://www.pdufa.bio/crl/2024/february	# hub (CRLs)
-https://www.pdufa.bio/crl/2024/january	# hub (CRLs)
-https://www.pdufa.bio/crl/2024/july	# hub (CRLs)

@@ -4448,6 +4448,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/semaglutide-and-cagrilintide",
+   "destination": "/drug/glemway",
+   "permanent": true
+  },
+  {
    "source": "/drug/sevabertinib",
    "destination": "/drug/hyrnuo",
    "permanent": true

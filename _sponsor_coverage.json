@@ -8,7 +8,6 @@
     "2027-02-01"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -25,17 +24,6 @@
     "fda_feeds"
    ],
    "cik": 1743881
-  },
-  "CAMRF": {
-   "company": "Camurus AB",
-   "goals": [
-    "2026-12-18"
-   ],
-   "channels": [
-    "fda_feeds"
-   ],
-   "cik": null,
-   "reason_no_own_channel": "no SEC CIK found for this ticker in sec_company_tickers.json"
   },
   "COGT": {
    "company": "Cogent Biosciences",
@@ -71,17 +59,6 @@
     "fda_feeds"
    ],
    "cik": 882095
-  },
-  "HNSBF": {
-   "company": "Hansa Biopharma AB",
-   "goals": [
-    "2026-12-19"
-   ],
-   "channels": [
-    "fda_feeds"
-   ],
-   "cik": null,
-   "reason_no_own_channel": "no SEC CIK found for this ticker in sec_company_tickers.json"
   },
   "INSM": {
    "company": "INSMED Inc",
@@ -145,7 +122,6 @@
     "2027-02-07"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
