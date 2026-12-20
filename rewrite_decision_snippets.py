@@ -251,7 +251,9 @@ def main():
         if not drug:
             drug = "the application under review"   # answers without inventing a name
         company = company_of(doc, tk)
-        if NO_FDA_DAY in doc and (tk, dcd) not in fda_dates and (tk, dcd) not in fda_notice:
+        relabeled = (NO_FDA_DAY in doc and (tk, dcd) not in fda_dates and (tk, dcd) not in fda_notice
+                     and (tk, dcd) not in announced)
+        if relabeled:
             announced.add((tk, dcd))
         ann_day = announced_iso(doc, dcd)
         _what = WHAT_APPROVED.get(slug)
@@ -312,7 +314,10 @@ def main():
         # dshort stays the 100-character cut: the description's last fallback below still uses it.
         _seo = seo.get((tk, dcd)) or {}
         suffix = f" {word_t} | {tk} FDA Decision | pdufa.bio"
-        room = 100 - len(suffix)
+        # on a page relabeled "Approval/CRL Announced" (NO_FDA_DAY), the drug-page key (TITLEDRUG) is cut to the room the
+        # "Approved/CRL <date>" title left, so the relabel never renames its drug page (red team, PR 753)
+        room = 100 - len(f" {re.sub(r'^Approval Announced', 'Approved', re.sub(r'^CRL Announced', 'CRL', word_t))} | {tk} FDA Decision | pdufa.bio"
+                         if relabeled else suffix)
         dshort = drug
         if drug != "the application under review" and len(dshort) > room:
             dshort = dshort[:room].rsplit(" ", 1)[0].rstrip(" ,(-/")
@@ -368,8 +373,23 @@ def main():
             _forms = [f"{n} {w}{ind} | {tk} {tail}"
                       for ind in _inds for grp in (("FDA Decision | pdufa.bio", "FDA Decision"), ("FDA",))
                       for n in _names for w in dict.fromkeys((word_t, word_s)) for tail in grp]
+            # 2026-12-20 (red team, PR 753): "Approval Announced" / "CRL Announced" is longer than "Approved", and on the
+            # pages relabeled to it the fitted title dropped what was decided ("CALQUENCE with venetoclax" became
+            # "CALQUENCE", "Gazyva, lupus nephritis" became "Gazyva"), reading as a first approval. On those pages the
+            # full name (or the same name without its parenthesised generic) always stays: the first such form within
+            # 70 characters wins, else the shortest within 100 (only /crl pages are held to 70).
+            _full_forms = []
+            if relabeled and word_t.startswith(("Approval Announced", "CRL Announced")):
+                _full = [n for n in dict.fromkeys([drug, _unparen(drug)]) if n and n.count("(") == n.count(")")]
+                _full_forms = [f"{n} {w}{ind} | {tk} {tail}"
+                               for ind in _inds for n in _full for w in dict.fromkeys((word_t, word_s))
+                               for tail in ("FDA Decision | pdufa.bio", "FDA Decision", "FDA")]
+                _full_forms = [f for f in _full_forms if len(f) <= 100]
             _forms = [f for f in _forms if len(f) <= 100]
             title = title_fit.fit(_forms) if _forms else f"{dshort}{suffix}"
+            if _full_forms:
+                _ok = [f for f in _full_forms if len(f) <= title_fit.TITLE_LIMIT]
+                title = _ok[0] if _ok else min(_full_forms, key=len)
         if (tk, dcd) in fda_dates:
             fd = fda_dates[(tk, dcd)]
             fdelta = (dt.date.fromisoformat(fd) - dt.date.fromisoformat(goal)).days if goal else None
@@ -426,12 +446,14 @@ def main():
             desc = core if len(core) <= 160 else \
                 f"{tk}: {dshort} {verb} {when}."           # then the long drug name
         if core is not None and len(desc) > 158 and (tk, dcd) in announced and (tk, dcd) not in fda_notice:
-            desc = f"{tk}: {drug.split(' (')[0]} {verb} {when}."
+            # a relabeled page keeps its qualifier ("CALQUENCE with venetoclax"); only the parenthesised generic goes
+            _dn = re.sub(r"\s*\([^)]*\)", "", drug).strip() if relabeled else drug.split(' (')[0]
+            desc = f"{tk}: {_dn} {verb} {when}."
             # 2026-10-17: "Phentolamine ophthalmic solution 0.75%" (38 chars) still came to 173 and CI blocked the
             # deploy. Same facts, shorter words: the caveat survives, the run-on does not.
             if len(desc) > 160:
                 _w = "CRL" if oc == "CRL" else "approval"   # 2026-12-11: a CRL page said "approval announced"
-                desc = (f"{tk}: {drug.split(' (')[0]} {_w} announced by the sponsor {pretty(ann_day)}; "
+                desc = (f"{tk}: {_dn} {_w} announced by the sponsor {pretty(ann_day)}; "
                         f"FDA action day not stated, so no goal-date margin.")
             if len(desc) > 160:
                 desc = (f"{tk}: {'CRL' if oc == 'CRL' else 'approval'} announced by the sponsor {pretty(ann_day)}; "
