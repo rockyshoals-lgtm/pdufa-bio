@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "b51aefce04573860b3e805ac4afec3757fc79a9e",
- "last_time_et": "2026-12-20 10:47 ET",
- "versions": 828,
+ "last_commit": "c44e224b78a8175626a10531cad8215f6f3c0dc2",
+ "last_time_et": "2026-12-20 13:08 ET",
+ "versions": 831,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -48129,6 +48129,18 @@
    "name": "azetukalner X-NOVA2 Phase 3 topline",
    "st_was": "Reported",
    "st_now": "Reported"
+  },
+  {
+   "sha": "8cc73152b315d9d50301d962c9cac9aaaa52d6f4",
+   "ts": "2026-12-20 12:42 ET",
+   "id": "pdufa_arwr_2027-05-02",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "ARWR",
+   "name": "REDEMPLO (plozasiran) - severe hypertriglyceridemia (sNDA, priority review)",
+   "st_was": "",
+   "st_now": "Upcoming"
   }
  ]
 }

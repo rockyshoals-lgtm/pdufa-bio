@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-5476e83260469e46439b@pdufa.bio
+DTSTAMP:20261220T180855Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:ARWR PDUFA: REDEMPLO (plozasiran) - severe hypertriglyceridemia (sN
+ DA\, priority review)
+DESCRIPTION:REDEMPLO (plozasiran) - severe hypertriglyceridemia (sNDA\, pri
+ ority review)\, Arrowhead Pharmaceuticals\, Inc. (ARWR).\nFDA PDUFA goal d
+ ate: May 2\, 2027.\nStatus: Upcoming.\nApplication: sNDA. Filed for: Sever
+ e hypertriglyceridemia (sHTG)\; the drug's current label covers familial c
+ hylomicronemia syndrome (FCS).\nSource for the date: https://www.businessw
+ ire.com/news/home/20261218734737/en/\npdufa.bio: https://www.pdufa.bio/pdu
+ fa/ARWR-redemplo-shtg\nAll-day\, on the US Eastern date. Facts only\, not 
+ investment advice.
+LAST-MODIFIED:20261220T180855Z
+URL:https://www.pdufa.bio/pdufa/ARWR-redemplo-shtg
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

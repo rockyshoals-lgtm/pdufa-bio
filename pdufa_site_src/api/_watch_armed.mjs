@@ -1209,6 +1209,12 @@ export default {
    "st": "Upcoming",
    "url": "/pdufa/ARQT-zoryve"
   },
+  "pdufa_arwr_2027-05-02": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/ARWR-redemplo-shtg"
+  },
   "pdufa_atra_2027-03-31": {
    "dcd": "",
    "oc": "",
