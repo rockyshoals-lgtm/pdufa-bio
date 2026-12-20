@@ -19806,15 +19806,15 @@ export default [
   "id": "readout_xene_2026-12-31",
   "t": "XENE",
   "company": "Xenon Pharmaceuticals Inc.",
-  "d": "2026-12-31",
-  "dp": "month",
+  "d": "2026-12-16",
+  "dp": "day",
   "name": "azetukalner X-NOVA2 Phase 3 topline",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/09/3398912/33485/en/xenon-reports-q3-2026-financial-results-and-provides-business-update.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001582313/000119312526498652/d155590dex991.htm",
+  "ua": "2026-12-20T00:53:34Z",
   "_d": {
    "nct_id": null,
    "indication": "Major depressive disorder",
@@ -19836,9 +19836,16 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-09)"
+    },
+    {
+     "date": "2026-12-16",
+     "changed": "2026-12-19",
+     "why": "The company's release of 2026-12-16 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (month)."
     }
    ],
-   "ta_basis": "Company release: indication stated as Major depressive disorder"
+   "ta_basis": "Company release: indication stated as Major depressive disorder",
+   "review": "Xenon Pharmaceuticals Inc. reported this readout on 2026-12-16: \u201cXenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder\u201d (company press release, Dec 16, 2026, 7:00 AM ET (Xenon 8-K Exhibit 99.1); NCT06775379). \u201cThe study met its primary endpoint of change from baseline in the Hamilton Depression Rating Scale, or HAMD-17, score at week six compared with placebo (-3.94-point difference from placebo, p=0.00000052).\u201d",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/0001582313/000119312526498652/d155590dex991.htm"
   },
   "dm": "2026-12"
  },
@@ -44701,15 +44708,15 @@ export default [
   "id": "readout_nvs_2026-12-31-remibrutin-2",
   "t": "NVS",
   "company": "Novartis Ag",
-  "d": "2026-12-31",
-  "dp": "quarter",
+  "d": "2026-12-17",
+  "dp": "day",
   "name": "remibrutinib (Rhapsido) Phase 3 (CSU adolescents) readout",
   "type": "Readout",
   "ta": "Immunology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-  "ua": "2026-11-27T03:05:10Z",
+  "st": "Reported",
+  "url": "https://www.novartis.com/news/media-releases/novartis-rhapsido-remibrutinib-phase-iii-trial-shows-clinically-meaningful-symptom-improvement-adolescents-chronic-spontaneous-urticaria-csu",
+  "ua": "2026-12-20T00:53:34Z",
   "_d": {
    "nct_id": null,
    "indication": "Chronic spontaneous urticaria, adolescents",
@@ -44731,9 +44738,16 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-11-19)"
+    },
+    {
+     "date": "2026-12-17",
+     "changed": "2026-12-19",
+     "why": "The company's release of 2026-12-17 reports this readout; a reported row carries the day it was reported. Was 2026-12-31 (quarter)."
     }
    ],
-   "ta_basis": "indication named in company source: Chronic spontaneous urticaria, adolescents"
+   "ta_basis": "indication named in company source: Chronic spontaneous urticaria, adolescents",
+   "review": "Novartis AG reported this readout on 2026-12-17: \u201cNovartis Rhapsido\u00ae (remibrutinib) Phase III trial shows clinically meaningful symptom improvement in adolescents with chronic spontaneous urticaria (CSU)\u201d (Novartis media release (Basel, Dec 17, 2026); NCT05677451). \u201cClinically meaningful improvements in itch and hives observed in adolescents aged 12 to 17; per Novartis, the study was not powered to establish statistical significance compared with placebo.\u201d",
+   "reported_source_url": "https://www.novartis.com/news/media-releases/novartis-rhapsido-remibrutinib-phase-iii-trial-shows-clinically-meaningful-symptom-improvement-adolescents-chronic-spontaneous-urticaria-csu"
   },
   "dm": "2026-12"
  },
