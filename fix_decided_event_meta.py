@@ -36,7 +36,8 @@ B, E = "<!--DECBAN:BEGIN-->", "<!--DECBAN:END-->"
 MON = ["", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
        "November", "December"]
 STALE = re.compile(r"PDUFA target is|PDUFA date is|PDUFA date:|goal date [A-Z][a-z]+ \d{1,2}, \d{4} under|"
-                   r"due to decide|decision is expected|is expected to make|target decision date|under FDA review",
+                   r"due to decide|decision is expected|is expected to make|target decision date|under FDA review|"
+                   r"no FDA goal date announced",
                    re.I)
 
 
@@ -203,7 +204,9 @@ def main():
         code_led = code_led or (dbrand.lower() not in title_drug.lower()
                                 and title_drug.split(" (")[0].lower() in drug.lower())
         stale_announced = "Approval announced" in title and rd.get("fda_action_date") and not unsrc
-        if tm and (re.search(r"PDUFA date:", title) or code_led or stale_announced):
+        # 2026-12-19 (NVO CagriSema/Glemway): fix_not_announced_pages.py titled the quarter-guided row "CagriSema FDA goal
+        # date: not announced (NVO)", which no pattern here read as pending, so it survived the approval
+        if tm and (re.search(r"PDUFA date:|FDA goal date: not announced", title) or code_led or stale_announced):
             verb = ("Approval announced " + pretty(dcd)) if (word == "Approved" and unsrc) else f"{word} {pretty(fday)}"
             new_title = f"{label} FDA decision: {drug}, {verb}"
             if len(new_title) > 90:

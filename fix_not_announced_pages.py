@@ -20,8 +20,11 @@ esc = lambda s: html.escape(str(s or ""), quote=True)
 
 def rows():
     s = io.open(os.path.join(SITE, "api", "v1", "dataset.mjs"), encoding="utf-8").read()
+    # 2026-12-19 (NVO CagriSema, approved as Glemway Dec 17): a decided or withdrawn row's pages say the decision;
+    # this ran after fix_decided_event_meta.py and wrote "goal date: not announced" back over the decided title.
     return [r for r in json.loads(s[s.index("["):s.rindex("]") + 1])
-            if str((r.get("_d") or {}).get("goal_date") or "").lower() == "not announced"]
+            if str((r.get("_d") or {}).get("goal_date") or "").lower() == "not announced"
+            and str(r.get("st") or "").lower() not in ("decided", "withdrawn")]
 
 
 def expected(d):
