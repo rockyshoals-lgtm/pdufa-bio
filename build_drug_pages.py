@@ -650,14 +650,16 @@ def main():
         name = d["name"]
         rs = sorted(d["rows"], key=lambda r: r.get("d") or "")
         tks = sorted({str(r.get("t") or "").upper() for r in rs if r.get("t")})
-        # 2026-12-20 (OMW): sponsor of the FDA application first, then the company with the most rows. Alphabetical order
-        # put a partner ahead of the sponsor: /drug/jemperli read "For AnaptysBio" over GSK's Oct 19, 2026 approval.
+        # 2026-12-20 (OMW): sponsor of the FDA application (the company with PDUFA rows) first, then alphabetical as before.
+        # Alphabetical order put a partner ahead of the sponsor: /drug/jemperli read "For AnaptysBio" over GSK's Oct 19,
+        # 2026 approval. Row counts are no tie-breaker: red team, /drug/axatilimab -- Syndax has more readout rows, but
+        # FDA lists Incyte as Niktimvo's sponsor.
         _cn = {}
         for r in rs:
             c = r.get("company")
             if c:
                 _cn[c] = (_cn.get(c, (0, 0))[0] + (str(r.get("type")) == "PDUFA"), _cn.get(c, (0, 0))[1] + 1)
-        comps = sorted(_cn, key=lambda c: (-_cn[c][0], -_cn[c][1], c))
+        comps = sorted(_cn, key=lambda c: (-_cn[c][0], c))
         inds = sorted({(r.get("_d") or {}).get("indication") for r in rs
                        if (r.get("_d") or {}).get("indication")})
         # 2026-10-04 red team (/drug/jaypirca): an indication the FDA has APPROVED was listed as
