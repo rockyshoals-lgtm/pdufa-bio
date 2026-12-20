@@ -1,0 +1,167 @@
+{
+ "_note": "Pages with proven Google search demand that Google has not indexed. Each query below drew Google impressions in the window, shown on another pdufa.bio page (usually /sitemap) because the page itself was not indexed (URL Inspection, 2026-12-20: 17 of 17 sampled read 'Discovered - currently not indexed' or 'unknown to Google'). build_google_request_list.py offers these after decision and goal-date pages, most impressions first, until as_of is 45 days old. Refresh from Search Console (query report) on an OMW run.",
+ "as_of": "2026-12-20",
+ "window": "2026-11-20 to 2026-12-17 (Pacific), Google Search Console query report, web",
+ "pages": [
+  {
+   "path": "/drug/vanrafia",
+   "query": "vanrafia",
+   "impressions": 25
+  },
+  {
+   "path": "/drug/satralizumab",
+   "query": "satralizumab",
+   "impressions": 24
+  },
+  {
+   "path": "/drug/mn-166",
+   "query": "ibudilast",
+   "impressions": 23
+  },
+  {
+   "path": "/drug/tolebrutinib",
+   "query": "tolebrutinib pdufa date",
+   "impressions": 21
+  },
+  {
+   "path": "/drug/abelacimab",
+   "query": "abelacimab",
+   "impressions": 19
+  },
+  {
+   "path": "/drug/tenapanor",
+   "query": "tenapanor",
+   "impressions": 13
+  },
+  {
+   "path": "/drug/zepzelca",
+   "query": "lurbinectedin / zepzelca",
+   "impressions": 13
+  },
+  {
+   "path": "/drug/molbreevi",
+   "query": "molbreevi",
+   "impressions": 12
+  },
+  {
+   "path": "/drug/wve-n531",
+   "query": "wve-n531",
+   "impressions": 12
+  },
+  {
+   "path": "/drug/blenrep",
+   "query": "belantamab / blenrep",
+   "impressions": 11
+  },
+  {
+   "path": "/drug/od-002",
+   "query": "slc15a4 inhibitor",
+   "impressions": 11
+  },
+  {
+   "path": "/drug/entr-601-44",
+   "query": "entr-601-44",
+   "impressions": 10
+  },
+  {
+   "path": "/drug/iptacopan",
+   "query": "iptacopan pdufa",
+   "impressions": 10
+  },
+  {
+   "path": "/drug/imcivree",
+   "query": "imcivree",
+   "impressions": 9
+  },
+  {
+   "path": "/drug/voceryq",
+   "query": "ino-3107 / voceryq",
+   "impressions": 9
+  },
+  {
+   "path": "/drug/eyp-1901",
+   "query": "eyp-1901",
+   "impressions": 8
+  },
+  {
+   "path": "/drug/inlexzo",
+   "query": "inlexzo",
+   "impressions": 8
+  },
+  {
+   "path": "/drug/surabgene-lomparvovec",
+   "query": "rgx314",
+   "impressions": 8
+  },
+  {
+   "path": "/drug/centanafadine",
+   "query": "centanafadine",
+   "impressions": 7
+  },
+  {
+   "path": "/drug/descartes-08",
+   "query": "descartes-08",
+   "impressions": 6
+  },
+  {
+   "path": "/drug/entr-601-45",
+   "query": "entr-601-45",
+   "impressions": 6
+  },
+  {
+   "path": "/drug/jnj-88549968",
+   "query": "jnj-88549968",
+   "impressions": 6
+  },
+  {
+   "path": "/drug/lytenava",
+   "query": "lytenava",
+   "impressions": 6
+  },
+  {
+   "path": "/drug/rilvegostomig",
+   "query": "rilvegostomig",
+   "impressions": 6
+  },
+  {
+   "path": "/drug/rusfertide",
+   "query": "rusfertide",
+   "impressions": 6
+  },
+  {
+   "path": "/drug/tarlatamab",
+   "query": "tarlatamab",
+   "impressions": 6
+  },
+  {
+   "path": "/drug/zigakibart",
+   "query": "zigakibart",
+   "impressions": 6
+  },
+  {
+   "path": "/drug/bcx17725",
+   "query": "bcx17725",
+   "impressions": 5
+  },
+  {
+   "path": "/drug/ebribafusp-alfa",
+   "query": "ebribafusp",
+   "impressions": 5
+  },
+  {
+   "path": "/drug/jemperli",
+   "query": "dostarlimab",
+   "impressions": 5
+  },
+  {
+   "path": "/drug/orladeyo",
+   "query": "orladeyo",
+   "impressions": 5
+  },
+  {
+   "path": "/drug/zircaix",
+   "query": "zircaix",
+   "impressions": 5
+  }
+ ]
+}

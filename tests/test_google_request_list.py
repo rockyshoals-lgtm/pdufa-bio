@@ -18,7 +18,11 @@ soon after the request, so /research/fda-decision-timing/since-2024 (requested N
   4. gsc_index_status.pick puts a page requested 5 days ago and not yet found indexed ahead of never-inspected pages,
      and skips one already indexed.
 
-Plant (must FAIL): PLANT=flat (every page the same kind, the old near-alphabetical order).
+  5. (2026-12-20) search-demand pages (_google_demand.json) come most impressions first, right after goal-date pages,
+     and a demand file older than DEMAND_DAYS offers nothing.
+
+Plants (must FAIL): PLANT=flat (every page the same kind, the old near-alphabetical order); PLANT=stale (the demand
+file never expires).
 
     python tests/test_google_request_list.py
 """
@@ -33,7 +37,7 @@ sys.path.insert(0, HERE)
 import build_google_request_list as g  # noqa: E402
 import gsc_index_status as s  # noqa: E402
 
-TIER = {"recrawl": 0, "decision": 1, "goal date": 2, "PDUFA dates in": 3, "readouts in": 3, "FDA approvals in": 3, "CRLs in": 3,
+TIER = {"recrawl": 0, "decision": 1, "goal date": 2, "search demand": 2.5, "PDUFA dates in": 3, "readouts in": 3, "FDA approvals in": 3, "CRLs in": 3,
         "hub / study": 4, "hub (": 5}
 
 
@@ -45,6 +49,8 @@ def test_google_request_list():
     plant = os.environ.get("PLANT", "")
     if plant == "flat":
         g.kind = lambda u: (0, "page")
+    if plant == "stale":
+        g.DEMAND_DAYS = 10 ** 6
     bad = []
     d1 = [u for u, _ in g.month_pages(dt.date(2026, 12, 1))]
     for u in ("/calendar/2026/december", "/readouts/2026/december", "/calendar/2027/february", "/readouts/2027/january",
@@ -60,6 +66,16 @@ def test_google_request_list():
                     "/patent-cliff/2027"], key=lambda u: (g.kind(u)[0], u.count("/"), u))
     if order.index("/research/conference-runup") > order.index("/conference/AAN") or order[-1] != "/earnings/AMGN":
         bad.append(f"last-tier order by kind is wrong: {order}")
+
+    doc = {"as_of": "2026-12-20", "pages": [{"path": "/drug/b", "query": "b", "impressions": 5},
+                                             {"path": "/drug/a", "query": "a", "impressions": 25}]}
+    got = [u for u, _ in g.demand_pages(dt.date(2026, 12, 21), doc)]
+    if got != ["/drug/a", "/drug/b"]:
+        bad.append(f"demand pages not most-impressions first: {got}")
+    if g.demand_pages(dt.date(2027, 3, 1), doc):
+        bad.append("a demand file 71 days old still offers pages")
+    if g.demand_pages(dt.date(2026, 12, 21), {"pages": doc["pages"]}):
+        bad.append("a demand file with no as_of date still offers pages")
 
     out = os.path.join(tempfile.mkdtemp(), "list.txt")
     g.OUT, argv = out, sys.argv
