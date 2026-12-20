@@ -184,6 +184,12 @@ def test_conflict_listed_not_changed():
               _d={"fda_action_date": "2026-12-13", "fda_action_source_url": "https://x",
                   "fda_action_record": "NDA 123456/S-004"})
     assert run([sup], [entry()]) == ([], [], [])                          # a supplement's day is not this one
+    seen = row("p", st="Decided", oc="Approved", dcd="2026-12-13",
+               _d={"fda_action_date": "2026-12-13", "fda_action_source_url": "https://x",
+                   "fda_list_date_reviewed": "2026-12-16"})
+    assert run([seen], [entry()]) == ([], [], [])                         # a person kept the row's day
+    seen["_d"]["fda_list_date_reviewed"] = "2026-12-15"
+    assert len(run([seen], [entry()])[2]) == 1                            # a different list date is listed again
 
 
 def test_post_row_text_is_the_fda_table():

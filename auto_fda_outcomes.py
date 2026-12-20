@@ -28,6 +28,7 @@ WHAT THIS DOES (no network; reads the cache and the dataset):
      decided row of the ingredient already holds that date.
   C. CONFLICT. A decided row whose FDA action day differs from the table's date by 45 days or less, for an original
      application, when no other row of the ingredient holds the table's date: listed for a person, nothing changed.
+     A row whose _d.fda_list_date_reviewed equals the table's date was already re-read by a person and is not listed.
 
 Every post and every listed item is printed with a marker the review-issue step greps for:
 "FDA OUTCOME AUTO-POSTED" (posted; a person glances at it, per the Nov 27 red-team SOP) and
@@ -223,7 +224,10 @@ def plan(rows, novel_rows, today, page_exists=lambda slug: False):
                     and dcd - dt.timedelta(days=MAX_LAG) <= ad <= dcd and not same_day and original:
                 fills.append((e, r))
             elif (not same_day and original and (held or dcd)
-                  and abs(((held or dcd) - ad).days) <= CONFLICT_DAYS):
+                  and abs(((held or dcd) - ad).days) <= CONFLICT_DAYS
+                  and str(d.get("fda_list_date_reviewed") or "") != ad.isoformat()):
+                # fda_list_date_reviewed (2026-12-19): a person re-read both and kept the row's day; the row's
+                # decision_note says why. Only that exact list date is quieted; a new list date is listed again.
                 review.append(f"*** {MARK_HUMAN}: {r['id']} records the FDA action on {(held or dcd).isoformat()} "
                               f"({d.get('fda_action_record') or d.get('decision_source') or 'its source'}), but the "
                               f"FDA's Novel Drug Approvals list dates {tag}. Re-read both; nothing was changed.")
