@@ -17440,7 +17440,9 @@ export default [
     "post_1d": -0.15,
     "post_5d": -2.96,
     "source": "pdufa.bio run-up study (split-adjusted daily closes)"
-   }
+   },
+   "fda_list_date_reviewed": "2026-11-13",
+   "decision_note": "The FDA's Novel Drug Approvals for 2026 table lists Pimjetmi with an approval date of 11/13/2026. The FDA's own oncology approval notification states the FDA approved pimicotinib on November 10, 2026, and EMD Group announced the approval the same day, so this page keeps November 10, 2026."
   }
  },
  {
