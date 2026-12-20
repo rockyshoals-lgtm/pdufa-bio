@@ -145,6 +145,97 @@ def window(d, dp):
     return start, start + dt.timedelta(days=1)
 
 
+def row_event(e, today, cutoff, runup_note, stamp):
+    """The VEVENT lines for one dataset row, or None when it is undated or older than the backfill.
+    Shared with build_follow.py (2026-12-20), whose per-ticker feeds carry these same entries."""
+    d, dp = e.get("d"), e.get("dp")
+    if not d or not re.match(r"^\d{4}-\d{2}-\d{2}$", str(d)):
+        return None
+    # 2026-12-20 (red team, follow feeds): a catalyst guided only to a year ("2027") was written as a one-day entry on
+    # its stored mid- or end-of-year placeholder (June 30 / Dec 31), a day nobody announced. Left out, the way
+    # /calendar/pdufa.ics leaves out a year-only goal; the hubs and /readouts still list it under its year.
+    if dp not in ("day", "month", "quarter"):
+        return None
+    try:
+        s, end = window(d, dp)
+    except Exception:
+        return None
+    if end <= cutoff:
+        return None
+
+    typ = e.get("type") or "Catalyst"
+    tick = e.get("t") or ""
+    name = e.get("name") or ""
+    # Say the uncertainty in the title, because most calendar apps show only the title.
+    prefix = "" if dp == "day" else "~"
+    summary = f"{prefix}{tick} {typ}: {name}".strip()
+    # 2026-10-09 (audit P0): a withdrawn application keeps its goal-date entry, but the title
+    # says it will not be decided -- most calendar apps show only the title.
+    if str(e.get("st") or "").lower() == "withdrawn":
+        wd = str((e.get("_d") or {}).get("withdrawn_date") or "")[:10]
+        summary = f"{tick} {typ} WITHDRAWN{(' ' + wd) if wd else ''} (no FDA decision): {name}".strip()
+
+    desc = [PRECISION_NOTE.get(dp, "")]
+    if e.get("ta"):
+        desc.append(f"Area: {e['ta']}.")
+    past_lab = _past_readout_label(e, end, today) if typ == "Readout" else ""
+    if past_lab:
+        # 2026-12-11 (OMW accuracy sweep): a readout whose window has closed kept "Status: Estimated" here
+        # while /ticker and /readouts said what came of it. VNDA's VQW-765 row read as a live August
+        # estimate although Vanda released the failed Phase 3 on Oct 14; CLLS's UCART22 row read the same
+        # after Cellectis stopped it. The feed now says what the hub says, and the title says it too,
+        # because most calendar apps show only the title.
+        desc.append(f"Status: {past_lab}.")
+        if ((e.get("_d") or {}).get("resolution") or {}).get("state"):
+            # red team: only a recorded outcome goes in the title; "no result yet" on a conference row the
+            # pipeline has not checked yet would say more than is known where most apps show only the title.
+            summary = f"{summary} ({past_lab[0].lower() + past_lab[1:]})"
+        ru = str(((e.get("_d") or {}).get("resolution") or {}).get("url") or "")
+        if ru.startswith("https://"):
+            desc.append(f"Results source: {ru}")
+    elif e.get("st"):
+        desc.append(f"Status: {e['st']}.")
+    if e.get("oc"):
+        # 2026-11-18 (design red team, change 5): an outcome the decision page infers from the price move, or
+        # gives with no source, is said so here too
+        k = _decision_kind(e)
+        note = {"inferred": " (inferred from the stock's move, not read from a document)",
+                "unsourced": " (no source cited yet)"}.get(k, "")
+        desc.append(f"Outcome: {e['oc']}{note}.")
+    if typ == "PDUFA" and runup_note:
+        desc.append(runup_note)
+    desc.append("Source: pdufa.bio. Informational only, not investment advice.")
+
+    # A calendar entry's URL is the one thing a subscriber clicks. Many rows carry a
+    # ClinicalTrials.gov or SEC link as their canonical source, and using that directly would
+    # mean our own free calendar sends 242 of 418 readers straight off the site. So the click
+    # goes to our page for the event, and the primary source is preserved in the description
+    # where it still does its job of showing the claim is traceable.
+    raw_url = str(e.get("url") or "")
+    if raw_url.startswith("/"):
+        url = BASE + raw_url
+    else:
+        if tick and os.path.isdir(os.path.join(SITE, "ticker", tick)):
+            url = f"{BASE}/ticker/{tick}"
+        elif typ == "Readout":
+            url = f"{BASE}/readouts"
+        else:
+            url = f"{BASE}/calendar"
+        if raw_url.startswith("http"):
+            desc.insert(-1, f"Primary source: {raw_url}")
+
+    return ["BEGIN:VEVENT",
+          f"UID:{esc(e.get('id') or (tick + d))}@pdufa.bio",
+          f"DTSTAMP:{stamp}",
+          f"DTSTART;VALUE=DATE:{s.strftime('%Y%m%d')}",
+          f"DTEND;VALUE=DATE:{end.strftime('%Y%m%d')}",
+          f"SUMMARY:{esc(summary)}",
+          f"DESCRIPTION:{esc(' '.join(x for x in desc if x))}",
+          f"URL:{esc(url)}",
+          "TRANSP:TRANSPARENT",          # do not make subscribers look busy all month
+          "END:VEVENT"]
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
@@ -180,87 +271,11 @@ def main():
     kept = skipped = 0
     by_prec = {}
     for e in rows:
-        d, dp = e.get("d"), e.get("dp")
-        if not d or not re.match(r"^\d{4}-\d{2}-\d{2}$", str(d)):
+        ev = row_event(e, today, cutoff, runup_note, stamp)
+        if ev is None:
             skipped += 1; continue
-        try:
-            s, end = window(d, dp)
-        except Exception:
-            skipped += 1; continue
-        if end <= cutoff:
-            skipped += 1; continue
-
-        typ = e.get("type") or "Catalyst"
-        tick = e.get("t") or ""
-        name = e.get("name") or ""
-        # Say the uncertainty in the title, because most calendar apps show only the title.
-        prefix = "" if dp == "day" else "~"
-        summary = f"{prefix}{tick} {typ}: {name}".strip()
-        # 2026-10-09 (audit P0): a withdrawn application keeps its goal-date entry, but the title
-        # says it will not be decided -- most calendar apps show only the title.
-        if str(e.get("st") or "").lower() == "withdrawn":
-            wd = str((e.get("_d") or {}).get("withdrawn_date") or "")[:10]
-            summary = f"{tick} {typ} WITHDRAWN{(' ' + wd) if wd else ''} (no FDA decision): {name}".strip()
-
-        desc = [PRECISION_NOTE.get(dp, "")]
-        if e.get("ta"):
-            desc.append(f"Area: {e['ta']}.")
-        past_lab = _past_readout_label(e, end, today) if typ == "Readout" else ""
-        if past_lab:
-            # 2026-12-11 (OMW accuracy sweep): a readout whose window has closed kept "Status: Estimated" here
-            # while /ticker and /readouts said what came of it. VNDA's VQW-765 row read as a live August
-            # estimate although Vanda released the failed Phase 3 on Oct 14; CLLS's UCART22 row read the same
-            # after Cellectis stopped it. The feed now says what the hub says, and the title says it too,
-            # because most calendar apps show only the title.
-            desc.append(f"Status: {past_lab}.")
-            if ((e.get("_d") or {}).get("resolution") or {}).get("state"):
-                # red team: only a recorded outcome goes in the title; "no result yet" on a conference row the
-                # pipeline has not checked yet would say more than is known where most apps show only the title.
-                summary = f"{summary} ({past_lab[0].lower() + past_lab[1:]})"
-            ru = str(((e.get("_d") or {}).get("resolution") or {}).get("url") or "")
-            if ru.startswith("https://"):
-                desc.append(f"Results source: {ru}")
-        elif e.get("st"):
-            desc.append(f"Status: {e['st']}.")
-        if e.get("oc"):
-            # 2026-11-18 (design red team, change 5): an outcome the decision page infers from the price move, or
-            # gives with no source, is said so here too
-            k = _decision_kind(e)
-            note = {"inferred": " (inferred from the stock's move, not read from a document)",
-                    "unsourced": " (no source cited yet)"}.get(k, "")
-            desc.append(f"Outcome: {e['oc']}{note}.")
-        if typ == "PDUFA" and runup_note:
-            desc.append(runup_note)
-        desc.append("Source: pdufa.bio. Informational only, not investment advice.")
-
-        # A calendar entry's URL is the one thing a subscriber clicks. Many rows carry a
-        # ClinicalTrials.gov or SEC link as their canonical source, and using that directly would
-        # mean our own free calendar sends 242 of 418 readers straight off the site. So the click
-        # goes to our page for the event, and the primary source is preserved in the description
-        # where it still does its job of showing the claim is traceable.
-        raw_url = str(e.get("url") or "")
-        if raw_url.startswith("/"):
-            url = BASE + raw_url
-        else:
-            if tick and os.path.isdir(os.path.join(SITE, "ticker", tick)):
-                url = f"{BASE}/ticker/{tick}"
-            elif typ == "Readout":
-                url = f"{BASE}/readouts"
-            else:
-                url = f"{BASE}/calendar"
-            if raw_url.startswith("http"):
-                desc.insert(-1, f"Primary source: {raw_url}")
-
-        L += ["BEGIN:VEVENT",
-              f"UID:{esc(e.get('id') or (tick + d))}@pdufa.bio",
-              f"DTSTAMP:{stamp}",
-              f"DTSTART;VALUE=DATE:{s.strftime('%Y%m%d')}",
-              f"DTEND;VALUE=DATE:{end.strftime('%Y%m%d')}",
-              f"SUMMARY:{esc(summary)}",
-              f"DESCRIPTION:{esc(' '.join(x for x in desc if x))}",
-              f"URL:{esc(url)}",
-              "TRANSP:TRANSPARENT",          # do not make subscribers look busy all month
-              "END:VEVENT"]
+        L += ev
+        dp = e.get("dp")
         kept += 1
         by_prec[dp] = by_prec.get(dp, 0) + 1
 

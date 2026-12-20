@@ -1451,6 +1451,14 @@ jobs:
       - name: "Upcoming-PDUFA CSV and Copy as Markdown again, from the final dataset"
         run: python build_upcoming_csv.py && python inject_copy_markdown.py && python build_sponsor_cash.py && python build_pdufa_ics.py
 
+      # 2026-12-20 (David: "Red team the conversion and return hooks ... Find the best way and implement"): a free,
+      # no-sign-up "Follow {ticker}" calendar feed per ticker at /calendar/ticker/{T}.ics (the same entries as
+      # /calendar/pdufa.ics and /calendar.ics, so a moved date or an FDA outcome updates in the subscriber's calendar),
+      # a Follow strip on each /ticker hub and /pdufa page, and a "What's next" block on each /fda-decision page.
+      # From the final dataset, after the Add to calendar block it sits beside. tests/test_follow.py.
+      - name: "Follow a ticker: per-ticker calendar feeds, Follow strip and What's next on decision pages"
+        run: python build_follow.py
+
       # 2026-11-27: the FDA label record on each approval page matches its page to the dataset, which later steps
       # (fix_dead_internal_links.py, the held-row quarantine) can still change. Write it once more from the final
       # dataset so tests/test_fda_label_record.py, which recomputes it, sees the same files. Idempotent.
