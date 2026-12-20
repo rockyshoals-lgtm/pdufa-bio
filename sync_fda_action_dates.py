@@ -159,6 +159,8 @@ def record_label(appl, st, sn):
 
 
 def apply_found(r, date, url, label, how):
+    from fda_url import clean   # 2026-12-20: a space in a Drugs@FDA letter address is written %20
+    url = clean(url)
     d = r.setdefault("_d", {})
     changed = []
     if d.get("fda_action_date") != date:

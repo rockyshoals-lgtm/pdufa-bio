@@ -1511,6 +1511,12 @@ jobs:
       - name: "Google Analytics tag and /privacy, from analytics_config.json"
         run: python inject_analytics.py
 
+      # 2026-12-20 (red team on PR 755): a Drugs@FDA letter address with ", " in it was linked with the raw space on 26
+      # pages. Sources are cleaned (fda_url.py); this last pass writes any space left in an href as %20, after every
+      # builder. Guard: tests/test_no_space_in_href.py.
+      - name: "Links carry no raw spaces (FDA letter addresses)"
+        run: python fix_href_spaces.py
+
       - name: CI guards — BLOCK the run (no commit, no deploy) if any hard-fails
         env:
           # tests/test_readouts_passed_windows_resolved.py is strict about unchecked passed windows only

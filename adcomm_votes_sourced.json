@@ -2476,7 +2476,7 @@
    "vote_source_quote": "Vote Result: Yes: 4 No: 7 Abstain: 0",
    "fda_action": "crl",
    "fda_action_date": "2024-07-10",
-   "action_source_url": "https://api.fda.gov/transparency/crl.json?search=application_number:%22BLA 761326%22",
+   "action_source_url": "https://api.fda.gov/transparency/crl.json?search=application_number:%22BLA%20761326%22",
    "action_source_type": "fda",
    "action_quote": "BLA 761326, Novo Nordisk Inc., letter date 07/10/2024, COMPLETE RESPONSE: 'we cannot approve these applications in their present form'",
    "public_note": "The only voting question concerned type 1 diabetes; questions on type 2 diabetes were for discussion only."
@@ -2515,7 +2515,7 @@
    "vote_source_quote": "Q5 Vote Result: Yes: 2 No: 9 Abstain: 0; Q6 Vote Result: Yes: 1 No: 10 Abstain: 0",
    "fda_action": "crl",
    "fda_action_date": "2024-08-08",
-   "action_source_url": "https://api.fda.gov/transparency/crl.json?search=application_number:%22NDA 215455%22",
+   "action_source_url": "https://api.fda.gov/transparency/crl.json?search=application_number:%22NDA%20215455%22",
    "action_source_type": "fda",
    "action_quote": "NDA 215455, Lykos Therapeutics, letter date 08/08/2024, COMPLETE RESPONSE: 'we cannot approve this application in its present form'"
   },
@@ -2614,7 +2614,7 @@
    "vote_source_quote": "Vote Result: Yes: 10 No: 6 Abstain: 0",
    "fda_action": "crl",
    "fda_action_date": "2025-05-15",
-   "action_source_url": "https://api.fda.gov/transparency/crl.json?search=application_number:%22NDA 215244%22",
+   "action_source_url": "https://api.fda.gov/transparency/crl.json?search=application_number:%22NDA%20215244%22",
    "action_source_type": "fda",
    "action_quote": "NDA 215244, Stealth BioTherapeutics Inc., letter date 05/15/2025, COMPLETE RESPONSE: 'we cannot approve this application in its present form'",
    "public_note": "The only vote was on effectiveness. The FDA approved the drug, as Forzinity, on September 19, 2025."
@@ -2645,7 +2645,7 @@
    "vote_source_quote": "Vote Result: Yes: 3 No: 11 Abstain: 0",
    "fda_action": "crl",
    "fda_action_date": "2024-12-20",
-   "action_source_url": "https://api.fda.gov/transparency/crl.json?search=application_number:%22NDA 210934%22",
+   "action_source_url": "https://api.fda.gov/transparency/crl.json?search=application_number:%22NDA%20210934%22",
    "action_source_type": "fda",
    "action_quote": "NDA 210934, Lexicon Pharmaceuticals, Inc., letter date 12/20/2024, COMPLETE RESPONSE: 'we cannot approve this application in its present form'",
    "public_note": "The same application had received an earlier Complete Response Letter in 2019. Sotagliflozin is separately approved, as Inpefa, for heart failure."
@@ -2676,7 +2676,7 @@
    "vote_source_quote": "Vote Result: Yes: 8 No: 4 Abstain: 0",
    "fda_action": "crl",
    "fda_action_date": "2025-03-11",
-   "action_source_url": "https://api.fda.gov/transparency/crl.json?search=application_number:%22BLA 761393%22",
+   "action_source_url": "https://api.fda.gov/transparency/crl.json?search=application_number:%22BLA%20761393%22",
    "action_source_type": "fda",
    "action_quote": "BLA 761393, Seikagaku Corporation, letter date 03/11/2025, COMPLETE RESPONSE: 'we cannot approve this application in its present form.'",
    "public_note": "The FDA issued a second Complete Response Letter on the same application on September 9, 2026."

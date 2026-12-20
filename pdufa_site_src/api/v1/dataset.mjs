@@ -53929,7 +53929,7 @@ export default [
     "source": "pdufa.bio run-up study (split-adjusted daily closes)"
    },
    "fda_action_date": "2026-12-11",
-   "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220934Orig1s002, s008ltr.pdf",
+   "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220934Orig1s002,%20s008ltr.pdf",
    "fda_action_record": "NDA 220934 S-008",
    "decision_date_note": "The FDA's action date, December 11, 2026, is from Drugs@FDA (NDA 220934 S-008). 2026-12-11 is the day the sponsor announced it."
   }

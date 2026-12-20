@@ -70,7 +70,8 @@ def pretty(d):
 
 
 def https(u):
-    return re.sub(r"^http://", "https://", str(u or ""))
+    from fda_url import clean   # 2026-12-20: a space in a Drugs@FDA letter address is written %20, so the link opens
+    return clean(re.sub(r"^http://", "https://", str(u or "")))
 
 
 LABEL_URL = re.compile(r"^https://www\.accessdata\.fda\.gov/drugsatfda_docs/label/\d{4}/[^\s\"<>]+\.pdf$", re.I)
