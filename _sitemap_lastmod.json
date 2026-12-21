@@ -139,9 +139,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-20",
-"hash": "6f56879ba9e2a5c4",
+"hash": "0461ad99d13aeafe",
 "hv": 3,
-"ts": "2026-12-20T16:27:32-05:00"
+"ts": "2026-12-20T19:15:33-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -2654,9 +2654,9 @@
 },
 "pdufa_site_src/crl/index.html": {
 "date": "2026-12-20",
-"hash": "de8cd0a11a4fedf2",
+"hash": "a33cf1f7fdfdd5f3",
 "hv": 3,
-"ts": "2026-12-20T12:09:26-05:00"
+"ts": "2026-12-20T19:15:38-05:00"
 },
 "pdufa_site_src/crl/letter/bl-125706-2023-08-01/index.html": {
 "date": "2026-12-18",
@@ -20473,9 +20473,9 @@
 },
 "pdufa_site_src/readouts/2026/december/index.html": {
 "date": "2026-12-20",
-"hash": "1c1ef69b2242c709",
+"hash": "49c3e6e02b3f1543",
 "hv": 3,
-"ts": "2026-12-20T03:23:35-05:00"
+"ts": "2026-12-20T19:15:38-05:00"
 },
 "pdufa_site_src/readouts/2026/july/index.html": {
 "date": "2026-12-20",
@@ -20490,10 +20490,10 @@
 "ts": "2026-12-20T03:23:35-05:00"
 },
 "pdufa_site_src/readouts/2026/november/index.html": {
-"date": "2026-12-19",
-"hash": "d4776d2c2cac1edb",
+"date": "2026-12-20",
+"hash": "b2ae3d955b9a3ffc",
 "hv": 3,
-"ts": "2026-12-19T06:12:41-05:00"
+"ts": "2026-12-20T19:15:38-05:00"
 },
 "pdufa_site_src/readouts/2026/october/index.html": {
 "date": "2026-12-19",
@@ -20676,9 +20676,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-20",
-"hash": "cfe42d4843a589a7",
+"hash": "9f0e3406cf1714dd",
 "hv": 3,
-"ts": "2026-12-20T16:27:40-05:00"
+"ts": "2026-12-20T19:15:37-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-18",
@@ -21097,10 +21097,10 @@
 "ts": "2026-12-14T22:58:04-05:00"
 },
 "pdufa_site_src/ticker/ATOS/index.html": {
-"date": "2026-12-15",
-"hash": "46d139585025c0e1",
+"date": "2026-12-20",
+"hash": "15c61470b508bfda",
 "hv": 3,
-"ts": "2026-12-15T22:27:08-05:00"
+"ts": "2026-12-20T19:15:33-05:00"
 },
 "pdufa_site_src/ticker/ATRA/index.html": {
 "date": "2026-12-20",
@@ -21773,10 +21773,10 @@
 "ts": "2026-12-06T22:16:26-05:00"
 },
 "pdufa_site_src/ticker/GERN/index.html": {
-"date": "2026-12-17",
-"hash": "3386f923f8146428",
+"date": "2026-12-20",
+"hash": "9dd680b55dd2d6d5",
 "hv": 3,
-"ts": "2026-12-17T18:23:59-05:00"
+"ts": "2026-12-20T19:15:33-05:00"
 },
 "pdufa_site_src/ticker/GHRS/index.html": {
 "date": "2026-11-12",

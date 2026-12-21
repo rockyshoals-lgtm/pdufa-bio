@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-9562e92483cb0e538c2a@pdufa.bio
-DTSTAMP:20261220T210907Z
+DTSTAMP:20261221T000403Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:TGTX PDUFA: BRIUMVI (ublituximab-xiiy) - single-dose initiation\, r
@@ -18,7 +18,7 @@ DESCRIPTION:BRIUMVI (ublituximab-xiiy) - single-dose initiation\, relapsing
  apeutics-announces-fda-acceptance-supplemental-biologics\npdufa.bio: https
  ://www.pdufa.bio/pdufa/TGTX-briumvi-single-dose\nAll-day\, on the US Easte
  rn date. Facts only\, not investment advice.
-LAST-MODIFIED:20261220T210907Z
+LAST-MODIFIED:20261221T000403Z
 URL:https://www.pdufa.bio/pdufa/TGTX-briumvi-single-dose
 TRANSP:TRANSPARENT
 END:VEVENT
