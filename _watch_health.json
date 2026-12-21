@@ -17,7 +17,7 @@
  },
  "edgar_8k": {
   "blind": [],
-  "filings_read": 1,
+  "filings_read": 2,
   "last_attempt": "2026-12-21",
   "last_ok": "2026-12-21",
   "sponsors_read": 11

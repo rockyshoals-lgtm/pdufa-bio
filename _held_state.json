@@ -1,8 +1,30 @@
 {
- "held_since": null,
- "consecutive_held_runs": 0,
+ "held_since": "2026-12-21T13:12:53Z",
+ "consecutive_held_runs": 1,
  "emailed_at": null,
- "leads": [],
+ "leads": [
+  {
+   "source": "edgar",
+   "row_id": "pdufa_mlys_2026-12-22",
+   "key": "MLYS|edgar:https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys202612178kex991.htm",
+   "text": "8-K filed 2026-12-21 states an approval of 'Lorundrostat' https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys202612178kex991.htm",
+   "first_seen": "2026-12-21T13:12:53Z"
+  },
+  {
+   "source": "edgar",
+   "row_id": "pdufa_mlys_2026-12-22",
+   "key": "MLYS|edgar:https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys-20261217.htm",
+   "text": "8-K filed 2026-12-21 states an approval of 'Lorundrostat' https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys-20261217.htm",
+   "first_seen": "2026-12-21T13:12:53Z"
+  },
+  {
+   "source": "edgar_8k",
+   "row_id": "pdufa_mlys_2026-12-22",
+   "key": "pdufa_mlys_2026-12-22|0001933414-26-000146",
+   "text": "8-K 2026-12-21 [Lorundrostat] Food and Drug Administration (FDA) has approved Lohypto™ (lorundrostat) 25 mg and 50 mg tablets for the treatment of hypertension in combination with other antihypertensive medications to lower blood  https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys202612178kex991.htm",
+   "first_seen": "2026-12-21T13:12:53Z"
+  }
+ ],
  "issued_keys": [
   "drug_pages|abs-201-headline|fda-oncology-notifications",
   "drug_pages|abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
@@ -46,10 +68,13 @@
   "drug_pages|ziftomenib-clinical|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
   "drugs_at_fda|MRK|2026-10-14",
   "edgar_8k|pdufa_insm_2027-01-28|0001140361-26-045364",
+  "edgar_8k|pdufa_mlys_2026-12-22|0001933414-26-000146",
   "edgar_8k|pdufa_nuvl_2026-11-27|0001654954-26-009181",
   "edgar_8k|pdufa_nvcr_2026-11-15|0001645113-26-000081",
   "edgar_8k|pdufa_nvcr_2026-11-15|0001645113-26-000085",
   "edgar_8k|pdufa_pypd_2026-11-28|0001213900-26-123719",
+  "edgar|MLYS|edgar:https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys-20261217.htm",
+  "edgar|MLYS|edgar:https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys202612178kex991.htm",
   "edgar|edgar:https://www.sec.gov/Archives/edgar/data/1133869/000110465926125150/capr-ex99d1.htm",
   "edgar|edgar:https://www.sec.gov/Archives/edgar/data/1611842/000121390026123719/ea031349501ex99-1.htm",
   "edgar|edgar:https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
