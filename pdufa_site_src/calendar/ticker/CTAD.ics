@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CTAD catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Clinical Trials on Alzheim
+ er's Disease (CTAD): FDA PDUFA goal dates and their outcomes\, readouts\, 
+ conference presentations and advisory committees. Refreshed daily. All-day
+  on the US Eastern date\; an entry spanning a month or quarter is known on
+ ly to that window. Each entry links its source. Facts only\, not investmen
+ t advice. https://www.pdufa.bio/ticker/CTAD
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:conf_ctad_2026-11-16@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:CTAD Conference: Clinical Trials on Alzheimer's Disease
+DESCRIPTION:Confirmed date. Area: Alzheimer's disease. Status: Ended. Sourc
+ e: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/CTAD
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:conf_ctad_2027-12-07@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:CTAD Conference: Clinical Trials on Alzheimer's Disease
+DESCRIPTION:Confirmed date. Area: Alzheimer's disease. Status: Scheduled. S
+ ource: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/CTAD
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

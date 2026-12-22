@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PHAT catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Phathom Pharmaceuticals\, 
+ Inc. (PHAT): FDA PDUFA goal dates and their outcomes\, readouts\, conferen
+ ce presentations and advisory committees. Refreshed daily. All-day on the 
+ US Eastern date\; an entry spanning a month or quarter is known only to th
+ at window. Each entry links its source. Facts only\, not investment advice
+ . https://www.pdufa.bio/ticker/PHAT
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_phat_2026-12-15@pdufa.bio
+DTSTAMP:20261013T172027Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20261001
+SUMMARY:~PHAT Readout: Vonoprazan (results released Nov 30\, 2026)
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Gas
+ troenterology. Status: Results released Nov 30\, 2026. Results source: htt
+ ps://www.globenewswire.com/news-release/2026/11/30/3411811/0/en/phathom-ph
+ armaceuticals-announces-positive-phase-2-topline-results-showing-voquezna-
+ vonoprazan-met-both-primary-and-key-secondary-endpoints-in-adults-with-eos
+ inophilic-esophagitis-.html Primary source: https://clinicaltrials.gov/stu
+ dy/NCT06851559 Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/PHAT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_phat_2026-12-31@pdufa.bio
+DTSTAMP:20261201T044435Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:PHAT Readout: VOQUEZNA (vonoprazan) Phase 2 pHalcon-EoE-201 Phase 2
+  topline
+DESCRIPTION:Confirmed date. Area: Gastroenterology. Status: Reported. Outco
+ me: Met primary endpoint. Primary source: https://www.sec.gov/Archives/edg
+ ar/data/1783183/000119312526480842/d195830d8k.htm Source: pdufa.bio. Infor
+ mational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/PHAT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_phat_2028-03-31@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280401
+SUMMARY:~PHAT Readout: VOQUEZNA (vonoprazan)\, as-needed Phase 3 pHalcon-NE
+ RD-302 Phase 3 topline
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Gastroenterology. Status: Guided. Primar
+ y source: https://www.globenewswire.com/news-release/2026/10/29/3391109/0/
+ en/phathom-pharmaceuticals-reports-third-quarter-2026-financial-results-an
+ d-provides-business-update.html Source: pdufa.bio. Informational only\, no
+ t investment advice.
+URL:https://www.pdufa.bio/ticker/PHAT
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

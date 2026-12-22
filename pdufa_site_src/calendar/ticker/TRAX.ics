@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TRAX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for First Tracks Biotherapeuti
+ cs\, Inc. (TRAX): FDA PDUFA goal dates and their outcomes\, readouts\, con
+ ference presentations and advisory committees. Refreshed daily. All-day on
+  the US Eastern date\; an entry spanning a month or quarter is known only 
+ to that window. Each entry links its source. Facts only\, not investment a
+ dvice. https://www.pdufa.bio/ticker/TRAX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_trax_2026-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:TRAX Readout: ANB033 readout
+DESCRIPTION:Confirmed date. Area: Gastroenterology. Status: Reported. Prima
+ ry source: https://firsttracksbio.gcs-web.com/news-releases/news-release-d
+ etails/first-tracks-biotherapeutics-announces-positive-top-line-results So
+ urce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/TRAX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_trax_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~TRAX Readout: ANB033 (CD122 antagonist) Phase 1b Cohort 2 (mucosal
+  healing) Phase 1b Cohort 2 top-line
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Immunology. Status: Guided. Primary sour
+ ce: https://www.globenewswire.com/news-release/2026/11/03/3394821/0/en/fir
+ st-tracks-biotherapeutics-reports-third-quarter-2026-financial-results-and
+ -provides-business-update.html Source: pdufa.bio. Informational only\, not
+  investment advice.
+URL:https://www.pdufa.bio/ticker/TRAX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_trax_2027-09-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20271001
+SUMMARY:~TRAX Readout: ANB033 (CD122 antagonist) Phase 1b top-line
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Immunology. Status: Guided. Primary sour
+ ce: https://www.globenewswire.com/news-release/2026/11/03/3394821/0/en/fir
+ st-tracks-biotherapeutics-reports-third-quarter-2026-financial-results-and
+ -provides-business-update.html Source: pdufa.bio. Informational only\, not
+  investment advice.
+URL:https://www.pdufa.bio/ticker/TRAX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

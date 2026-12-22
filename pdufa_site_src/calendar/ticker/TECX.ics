@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TECX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Tectonic Therapeutic\, Inc
+ . (TECX): FDA PDUFA goal dates and their outcomes\, readouts\, conference 
+ presentations and advisory committees. Refreshed daily. All-day on the US 
+ Eastern date\; an entry spanning a month or quarter is known only to that 
+ window. Each entry links its source. Facts only\, not investment advice. h
+ ttps://www.pdufa.bio/ticker/TECX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_tecx_2026-09-30@pdufa.bio
+DTSTAMP:20261012T005834Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:TECX Readout: TX2100 readout
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.s
+ ec.gov/Archives/edgar/data/1681087/000119312526407823/d20857dex991.htm Sou
+ rce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/TECX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IMUX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Immunic\, Inc. (IMUX): FDA
+  PDUFA goal dates and their outcomes\, readouts\, conference presentations
+  and advisory committees. Refreshed daily. All-day on the US Eastern date\
+ ; an entry spanning a month or quarter is known only to that window. Each 
+ entry links its source. Facts only\, not investment advice. https://www.pd
+ ufa.bio/ticker/IMUX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_imux_2026-12-31@pdufa.bio
+DTSTAMP:20261208T121312Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:IMUX Readout: vidofludimus calcium (IMU-838) ENSURE-1 and ENSURE-2 
+ Phase 3 top-line data
+DESCRIPTION:Confirmed date. Area: CNS. Status: Reported. Primary source: ht
+ tps://www.prnewswire.com/news-releases/immunic-announces-topline-results-f
+ or-phase-3-ensure-1-and-ensure-2-trials-of-vidofludimus-calcium-in-relapsi
+ ng-multiple-sclerosis-302960434.html Source: pdufa.bio. Informational only
+ \, not investment advice.
+URL:https://www.pdufa.bio/ticker/IMUX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

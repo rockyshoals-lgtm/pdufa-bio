@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ADA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for American Diabetes Associat
+ ion Scientific Sessions (ADA): FDA PDUFA goal dates and their outcomes\, r
+ eadouts\, conference presentations and advisory committees. Refreshed dail
+ y. All-day on the US Eastern date\; an entry spanning a month or quarter i
+ s known only to that window. Each entry links its source. Facts only\, not
+  investment advice. https://www.pdufa.bio/ticker/ADA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:conf_ada_2027-06-18@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:ADA Conference: American Diabetes Association Scientific Sessions
+DESCRIPTION:Confirmed date. Area: Diabetes. Status: Scheduled. Source: pduf
+ a.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/ADA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

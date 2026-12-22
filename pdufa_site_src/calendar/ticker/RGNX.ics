@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RGNX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for REGENXBIO Inc. (RGNX): FDA
+  PDUFA goal dates and their outcomes\, readouts\, conference presentations
+  and advisory committees. Refreshed daily. All-day on the US Eastern date\
+ ; an entry spanning a month or quarter is known only to that window. Each 
+ entry links its source. Facts only\, not investment advice. https://www.pd
+ ufa.bio/ticker/RGNX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_rgnx_2026-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270101
+SUMMARY:~RGNX Readout: surabgene lomparvovec (sura-vec\, ABBV-RGX-314)\, su
+ bretinal ATMOSPHERE and ASCENT pivotal…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Ophthalmology. Status: Guided. Primary s
+ ource: https://www.prnewswire.com/news-releases/regenxbio-reports-third-qu
+ arter-2026-financial-results-and-operational-highlights-302930190.html Sou
+ rce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/RGNX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

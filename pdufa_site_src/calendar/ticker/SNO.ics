@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SNO catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Society for Neuro-Oncology
+  Annual Meeting (SNO): FDA PDUFA goal dates and their outcomes\, readouts\
+ , conference presentations and advisory committees. Refreshed daily. All-d
+ ay on the US Eastern date\; an entry spanning a month or quarter is known 
+ only to that window. Each entry links its source. Facts only\, not investm
+ ent advice. https://www.pdufa.bio/ticker/SNO
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:conf_sno_2026-11-12@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:SNO Conference: Society for Neuro-Oncology Annual Meeting
+DESCRIPTION:Confirmed date. Area: Neuro-oncology. Status: Ended. Source: pd
+ ufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/SNO
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:conf_sno_2027-11-18@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:SNO Conference: 32nd Society for Neuro-Oncology Annual Meeting & Ed
+ ucation Day
+DESCRIPTION:Confirmed date. Area: Neuro-oncology. Status: Scheduled. Source
+ : pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/SNO
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

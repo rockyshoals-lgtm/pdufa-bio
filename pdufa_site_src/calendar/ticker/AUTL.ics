@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AUTL catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Autolus Therapeutics plc (
+ AUTL): FDA PDUFA goal dates and their outcomes\, readouts\, conference pre
+ sentations and advisory committees. Refreshed daily. All-day on the US Eas
+ tern date\; an entry spanning a month or quarter is known only to that win
+ dow. Each entry links its source. Facts only\, not investment advice. http
+ s://www.pdufa.bio/ticker/AUTL
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_autl_2026-12-12@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:AUTL Readout: Obecabtagene autoleucel (obe-cel) MRD response and cy
+ topenia recovery (ASH 2026 oral)
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/12/14/3420726/0/en/autolus-therapeutics
+ -announces-clinical-data-presentations-at-american-society-of-hematology-a
+ sh-annual-meeting-2026.html Source: pdufa.bio. Informational only\, not in
+ vestment advice.
+URL:https://www.pdufa.bio/ticker/AUTL
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_autl_2026-12-31@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:AUTL Readout: BCMA and BCMA/CD19 CAR-T UKMRA ALARIC\, Phase 1 initi
+ al results\, ASH poster
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/12/14/3420726/0/en/au
+ tolus-therapeutics-announces-clinical-data-presentations-at-american-socie
+ ty-of-hematology-ash-annual-meeting-2026.html Source: pdufa.bio. Informati
+ onal only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AUTL
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_autl_2027-10-31@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271101
+SUMMARY:~AUTL Readout: Obecabtagene autoleucel (obe-cel) Phase 1 BOBCAT Fir
+ st data presentation at ECTRIMS
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: CNS
+ . Status: Guided. Primary source: https://www.globenewswire.com/news-relea
+ se/2026/11/10/3399322/0/en/autolus-therapeutics-reports-third-quarter-2026
+ -financial-results-and-business-updates.html Source: pdufa.bio. Informatio
+ nal only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AUTL
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SYRE catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Spyre Therapeutics\, Inc. 
+ (SYRE): FDA PDUFA goal dates and their outcomes\, readouts\, conference pr
+ esentations and advisory committees. Refreshed daily. All-day on the US Ea
+ stern date\; an entry spanning a month or quarter is known only to that wi
+ ndow. Each entry links its source. Facts only\, not investment advice. htt
+ ps://www.pdufa.bio/ticker/SYRE
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_syre_2026-09-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:SYRE Readout: SPY001 readout
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/08/25/3350866/0/en/spyre-therapeutics-a
+ nnounces-topline-results-from-the-rheumatoid-arthritis-sub-study-of-the-sk
+ yway-phase-2-trial-of-spy072.html Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/SYRE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_syre_2027-09-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20271001
+SUMMARY:~SYRE Readout: SPY120\, SPY130\, SPY230 (combinations of SPY001/SPY
+ 002/SPY003) Phase 2 SKYLINE Part B…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Immunology. Status: Guided. Primary sour
+ ce: https://www.globenewswire.com/news-release/2026/11/03/3394730/0/en/spy
+ re-therapeutics-reports-third-quarter-2026-financial-results-and-provides-
+ corporate-update.html Source: pdufa.bio. Informational only\, not investme
+ nt advice.
+URL:https://www.pdufa.bio/ticker/SYRE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

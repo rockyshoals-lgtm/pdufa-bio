@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ZBIO catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Zenas BioPharma\, Inc. (ZB
+ IO): FDA PDUFA goal dates and their outcomes\, readouts\, conference prese
+ ntations and advisory committees. Refreshed daily. All-day on the US Easte
+ rn date\; an entry spanning a month or quarter is known only to that windo
+ w. Each entry links its source. Facts only\, not investment advice. https:
+ //www.pdufa.bio/ticker/ZBIO
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_zbio_2026-12-31@pdufa.bio
+DTSTAMP:20261201T044435Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:ZBIO Readout: obexelimab Phase 2 SunStone Phase 2 topline (incl. bi
+ omarker data)
+DESCRIPTION:Confirmed date. Status: Reported. Outcome: Did not meet primary
+  endpoint. Primary source: https://www.globenewswire.com/news-release/2026
+ /11/30/3411799/0/en/zenas-biopharma-announces-topline-results-from-phase-2
+ -sunstone-trial-of-obexelimab-in-systemic-lupus-erythematosus.html Source:
+  pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ZBIO
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_zbio_2026-12-31-zb021@pdufa.bio
+DTSTAMP:20261201T044435Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:ZBIO Readout: ZB021 (oral IL-17AA/AF inhibitor) Phase 1 data
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/11/30/3412461/0/en/zenas-biopharma-anno
+ unces-initial-phase-1-data-of-zb021-a-novel-oral-il-17aa-af-inhibitor.html
+  Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ZBIO
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-b47ff8307f587837975b@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:ZBIO PDUFA: Obexelimab - IgG4-related disease
+DESCRIPTION:Obexelimab - IgG4-related disease\, Zenas BioPharma\, Inc. (ZBI
+ O).\nFDA PDUFA goal date: May 27\, 2027.\nStatus: Upcoming.\nApplication: 
+ BLA. Filed for: Immunoglobulin G4-related disease (IgG4-RD).\nSource for t
+ he date: https://www.sec.gov/Archives/edgar/data/1953926/00011046592609543
+ 7/tm2622871d1_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/ZBIO-obex
+ elimab\nAll-day\, on the US Eastern date. Facts only\, not investment advi
+ ce.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/ZBIO-obexelimab
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

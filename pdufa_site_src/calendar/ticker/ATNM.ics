@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ATNM catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Actinium Pharmaceuticals\,
+  Inc. (ATNM): FDA PDUFA goal dates and their outcomes\, readouts\, confere
+ nce presentations and advisory committees. Refreshed daily. All-day on the
+  US Eastern date\; an entry spanning a month or quarter is known only to t
+ hat window. Each entry links its source. Facts only\, not investment advic
+ e. https://www.pdufa.bio/ticker/ATNM
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_atnm_2026-12-13@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ATNM Readout: Iomab-ACT (131I apamistamab) nonmyeloablative conditi
+ oning not stated first preliminary…
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://www.prnewswire.com/news-releases/actinium-pharmaceuticals-hig
+ hlights-results-demonstrating-that-iomab-act-enabled-successful-transplant
+ -in-severe-sickle-cell-disease-at-ash-2026-302966313.html Source: pdufa.bi
+ o. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ATNM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_atnm_2026-12-13-actimaba@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ATNM Readout: Actimab-A (lintuzumab-Ac225) + CLAG-M Phase 1 Long-te
+ rm safety/tolerability follow-up\,…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.p
+ rnewswire.com/news-releases/actinium-pharmaceuticals-reports-long-term-saf
+ ety-results-for-actimab-a-plus-clag-m-in-relapsed-or-refractory-aml-at-ash
+ -2026-302966317.html Source: pdufa.bio. Informational only\, not investmen
+ t advice.
+URL:https://www.pdufa.bio/ticker/ATNM
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

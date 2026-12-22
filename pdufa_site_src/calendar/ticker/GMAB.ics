@@ -1,0 +1,170 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GMAB catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Genmab A/S (GMAB): FDA PDU
+ FA goal dates and their outcomes\, readouts\, conference presentations and
+  advisory committees. Refreshed daily. All-day on the US Eastern date\; an
+  entry spanning a month or quarter is known only to that window. Each entr
+ y links its source. Facts only\, not investment advice. https://www.pdufa.
+ bio/ticker/GMAB
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_gmab_2026-12-12@pdufa.bio
+DTSTAMP:20261126T210306Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:GMAB Readout: epcoritamab + venetoclax EPCORE CLL-1 first results D
+ ose Cohorts 1 and 2\, ASH oral… (scheduled date passed\, no company resu
+ lts release found)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Scheduled date passed\,
+  no company results release found. Primary source: https://ir.genmab.com/n
+ ews-releases/news-release-details/genmab-present-results-comprehensive-epc
+ oritamab-development/ Source: pdufa.bio. Informational only\, not investme
+ nt advice.
+URL:https://www.pdufa.bio/ticker/GMAB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gmab_2026-12-12-epcoritama@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:GMAB Readout: epcoritamab alone or with lenalidomide and rituximab\
+ , EpLCART (investigator-led) Interim… (scheduled date passed\, no compan
+ y results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://ir.genmab.com/news-releases/new
+ s-release-details/genmab-present-results-comprehensive-epcoritamab-develop
+ ment/ Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/GMAB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gmab_2026-12-12-epcoritama-2@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:GMAB Readout: epcoritamab + lenalidomide Phase 2 investigator-initi
+ ated results\, ASH 2026 oral\,… (scheduled date passed\, no company resu
+ lts release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://ir.genmab.com/news-releases/new
+ s-release-details/genmab-present-results-comprehensive-epcoritamab-develop
+ ment/ Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/GMAB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gmab_2026-12-12-epcoritama-3@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:GMAB Readout: epcoritamab + R-ICE\, EPCORE NHL-2 Updated results\, 
+ ASH 2026 poster\, Abstract 1932 (scheduled date passed\, no company result
+ s release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://ir.genmab.com/news-releases/new
+ s-release-details/genmab-present-results-comprehensive-epcoritamab-develop
+ ment/ Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/GMAB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gmab_2026-12-12-epcoritama-4@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:GMAB Readout: epcoritamab + gemcitabine\, dexamethasone and cisplat
+ in (Epco-GDP) Phase 2 multicenter… (scheduled date passed\, no company r
+ esults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://ir.genmab.com/news-releases/new
+ s-release-details/genmab-present-results-comprehensive-epcoritamab-develop
+ ment/ Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/GMAB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gmab_2026-12-12-rituximab@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:GMAB Readout: rituximab + epcoritamab Phase 2 investigator-led resu
+ lts\, ASH 2026 oral\, Abstract 166 (scheduled date passed\, no company res
+ ults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://ir.genmab.com/news-releases/new
+ s-release-details/genmab-present-results-comprehensive-epcoritamab-develop
+ ment/ Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/GMAB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gmab_2026-12-14@pdufa.bio
+DTSTAMP:20261212T200908Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:GMAB Readout: Epcoritamab + lenalidomide EPCORE DLBCL-4 (Phase 3) F
+ irst Phase 3 data disclosure\, oral…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduce
+ d-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmun
+ otherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-
+ Trial Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/GMAB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gmab_2026-12-13@pdufa.bio
+DTSTAMP:20261126T210306Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:GMAB Readout: epcoritamab + pola-R-CHP EPCORE NHL-5 33-month follow
+ -up\, ASH oral (Abstract 622) (scheduled date passed\, no company results 
+ release found)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Scheduled date passed\,
+  no company results release found. Primary source: https://ir.genmab.com/n
+ ews-releases/news-release-details/genmab-present-results-comprehensive-epc
+ oritamab-development/ Source: pdufa.bio. Informational only\, not investme
+ nt advice.
+URL:https://www.pdufa.bio/ticker/GMAB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gmab_2026-12-13-epcoritama@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:GMAB Readout: epcoritamab + lenalidomide and rituximab (E+R2) Phase
+  3 EPCORE FL-1 Updated subgroup… (scheduled date passed\, no company res
+ ults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://ir.genmab.com/news-releases/new
+ s-release-details/genmab-present-results-comprehensive-epcoritamab-develop
+ ment/ Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/GMAB
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

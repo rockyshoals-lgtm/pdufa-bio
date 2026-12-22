@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LXEO catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Lexeo Therapeutics\, Inc. 
+ (LXEO): FDA PDUFA goal dates and their outcomes\, readouts\, conference pr
+ esentations and advisory committees. Refreshed daily. All-day on the US Ea
+ stern date\; an entry spanning a month or quarter is known only to that wi
+ ndow. Each entry links its source. Facts only\, not investment advice. htt
+ ps://www.pdufa.bio/ticker/LXEO
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_lxeo_2026-12-15@pdufa.bio
+DTSTAMP:20261126T234323Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:LXEO Readout: LX2020
+DESCRIPTION:Confirmed date. Area: Cardiovascular. Status: Reported. Primary
+  source: https://www.globenewswire.com/news-release/2026/11/16/3403343/0/e
+ n/lexeo-therapeutics-announces-positive-interim-phase-i-ii-data-and-regula
+ tory-update-for-lx2020-in-pkp2-arrhythmogenic-cardiomyopathy-and-reports-t
+ hird-quarter-2026-financial-result.html Source: pdufa.bio. Informational o
+ nly\, not investment advice.
+URL:https://www.pdufa.bio/ticker/LXEO
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

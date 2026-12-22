@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KURA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Kura Oncology\, Inc. (KURA
+ ): FDA PDUFA goal dates and their outcomes\, readouts\, conference present
+ ations and advisory committees. Refreshed daily. All-day on the US Eastern
+  date\; an entry spanning a month or quarter is known only to that window.
+  Each entry links its source. Facts only\, not investment advice. https://
+ www.pdufa.bio/ticker/KURA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_kura_2026-12-12@pdufa.bio
+DTSTAMP:20261212T192610Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:KURA Readout: ziftomenib + gilteritinib KOMET-008\, Phase 1 first r
+ esults\, ASH oral #66
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://ir.kuraoncology.com/news-releases/news-release-details/kura-onc
+ ology-and-kyowa-kirin-advance-ziftomenib-potential Source: pdufa.bio. Info
+ rmational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/KURA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kura_2026-12-13@pdufa.bio
+DTSTAMP:20261213T234811Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:KURA Readout: ziftomenib + fludarabine and cytarabine ITCC-101/APAL
+ 2020K\, Phase 1 first results\, ASH…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/13/3420384/35186/en/
+ kura-oncology-and-kyowa-kirin-announce-presentation-of-first-results-from-
+ phase-1-trial-of-ziftomenib-plus-intensive-chemotherapy-in-r-r-pediatric-a
+ cute-leukemia-at-ash-2026.html Source: pdufa.bio. Informational only\, not
+  investment advice.
+URL:https://www.pdufa.bio/ticker/KURA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kura_2026-12-14@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:KURA Readout: ziftomenib (KOMZIFTI) Clinical activity in MEIS1-asso
+ ciated subtypes\, ASH 2026 poster…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/12/14/3421159/35186/en/kura-oncology-an
+ d-kyowa-kirin-present-ash-2026-data-underscoring-ziftomenib-s-potential-be
+ st-in-class-profile-across-multiple-aml-settings-genotypes-and-combination
+ -regimens.html Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/KURA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kura_2026-12-15@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:KURA Readout: ziftomenib + quizartinib + 7+3 KOMET-007 preliminary 
+ results\, ASH oral #902
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/14/3421159/35186/en/
+ kura-oncology-and-kyowa-kirin-present-ash-2026-data-underscoring-ziftomeni
+ b-s-potential-best-in-class-profile-across-multiple-aml-settings-genotypes
+ -and-combination-regimens.html Source: pdufa.bio. Informational only\, not
+  investment advice.
+URL:https://www.pdufa.bio/ticker/KURA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kura_2026-12-15-ziftomenib@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:KURA Readout: ziftomenib + venetoclax/azacitidine KOMET-007 Long-te
+ rm results from KOMET-007 (poster\,…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/14/3421159/35186/en/
+ kura-oncology-and-kyowa-kirin-present-ash-2026-data-underscoring-ziftomeni
+ b-s-potential-best-in-class-profile-across-multiple-aml-settings-genotypes
+ -and-combination-regimens.html Source: pdufa.bio. Informational only\, not
+  investment advice.
+URL:https://www.pdufa.bio/ticker/KURA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

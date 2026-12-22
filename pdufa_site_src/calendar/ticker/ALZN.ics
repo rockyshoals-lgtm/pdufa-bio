@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ALZN catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Alzamend Neuro\, Inc. (ALZ
+ N): FDA PDUFA goal dates and their outcomes\, readouts\, conference presen
+ tations and advisory committees. Refreshed daily. All-day on the US Easter
+ n date\; an entry spanning a month or quarter is known only to that window
+ . Each entry links its source. Facts only\, not investment advice. https:/
+ /www.pdufa.bio/ticker/ALZN
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_alzn_2026-11-18@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:ALZN Readout: AL001 Phase 1/2A clinical trial (7T resting-state fMR
+ I) Poster presentation of fMRI…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.s
+ ec.gov/Archives/edgar/data/1677077/000121465926014554/o11182628k.htm Sourc
+ e: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ALZN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_alzn_2026-08-31@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+SUMMARY:~ALZN Readout: AL001 Phase 1 lithium brain imaging trial in healthy
+  adults Full pharmacokinetic and…
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: CNS
+ . Status: Guided. Primary source: https://www.sec.gov/Archives/edgar/data/
+ 1677077/000121465926014516/an1116261s3.htm Source: pdufa.bio. Informationa
+ l only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ALZN
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

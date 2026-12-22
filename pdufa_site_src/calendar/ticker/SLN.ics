@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SLN catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Silence Therapeutics plc (
+ SLN): FDA PDUFA goal dates and their outcomes\, readouts\, conference pres
+ entations and advisory committees. Refreshed daily. All-day on the US East
+ ern date\; an entry spanning a month or quarter is known only to that wind
+ ow. Each entry links its source. Facts only\, not investment advice. https
+ ://www.pdufa.bio/ticker/SLN
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_sln_2026-12-15@pdufa.bio
+DTSTAMP:20261126T231937Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:SLN Readout: divesiran Phase 2 SANRECO results\, oral presentation 
+ at ASH 2026 (Publication Number 928) (scheduled date passed\, no company r
+ esults release found)
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Scheduled date passed
+ \, no company results release found. Primary source: https://www.businessw
+ ire.com/news/home/20261104792260/en/Silence-Therapeutics-Announces-Oral-Pr
+ esentation-on-SANRECO-Phase-2-Study-of-Divesiran-in-Polycythemia-Vera-at-A
+ SH-2026/ Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SLN
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

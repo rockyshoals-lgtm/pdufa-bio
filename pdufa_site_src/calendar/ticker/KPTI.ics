@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KPTI catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Karyopharm Therapeutics In
+ c. (KPTI): FDA PDUFA goal dates and their outcomes\, readouts\, conference
+  presentations and advisory committees. Refreshed daily. All-day on the US
+  Eastern date\; an entry spanning a month or quarter is known only to that
+  window. Each entry links its source. Facts only\, not investment advice. 
+ https://www.pdufa.bio/ticker/KPTI
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_kpti_2026-09-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20261001
+SUMMARY:~KPTI Readout: Selinexor (window passed\, no topline announced)
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Hem
+ atology. Status: Window passed\, no topline announced. Primary source: htt
+ ps://clinicaltrials.gov/study/NCT04562870 Source: pdufa.bio. Informational
+  only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/KPTI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kpti_2026-12-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+SUMMARY:~KPTI Readout: Selinexor
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Hem
+ atology. Status: Estimated. Primary source: https://clinicaltrials.gov/stu
+ dy/NCT04442022 Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/KPTI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kpti_2026-12-12@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:KPTI Readout: selinexor (monotherapy) SENTRY-2 (Phase 2) Phase 2 da
+ ta\, oral presentation at ASH 2026 (scheduled date passed\, no company res
+ ults release found)
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Scheduled date passed
+ \, no company results release found. Primary source: https://www.prnewswir
+ e.com/news-releases/karyopharm-to-present-selinexor-data-in-patients-with-
+ myelofibrosis-and-multiple-myeloma-at-the-68th-american-society-of-hematol
+ ogy-annual-meeting-and-exposition-ash-302928745.html Source: pdufa.bio. In
+ formational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/KPTI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kpti_2026-12-12-selinexor@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:KPTI Readout: selinexor + mezigdomide + dexamethasone STOMP (Arm 12
+ ) Poster presentation at ASH 2026 (scheduled date passed\, no company resu
+ lts release found)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Scheduled date passed\,
+  no company results release found. Primary source: https://www.prnewswire.
+ com/news-releases/karyopharm-to-present-selinexor-data-in-patients-with-my
+ elofibrosis-and-multiple-myeloma-at-the-68th-american-society-of-hematolog
+ y-annual-meeting-and-exposition-ash-302928745.html Source: pdufa.bio. Info
+ rmational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/KPTI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kpti_2026-12-13@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:KPTI Readout: selinexor + ruxolitinib SENTRY (Phase 3) Week 48 data
+ \, oral presentation at ASH 2026 (scheduled date passed\, no company resul
+ ts release found)
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Scheduled date passed
+ \, no company results release found. Primary source: https://www.prnewswir
+ e.com/news-releases/karyopharm-to-present-selinexor-data-in-patients-with-
+ myelofibrosis-and-multiple-myeloma-at-the-68th-american-society-of-hematol
+ ogy-annual-meeting-and-exposition-ash-302928745.html Source: pdufa.bio. In
+ formational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/KPTI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-a4b382650e40ed3d7937@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:KPTI PDUFA: XPOVIO (selinexor) + ruxolitinib - myelofibrosis (sNDA)
+DESCRIPTION:XPOVIO (selinexor) + ruxolitinib - myelofibrosis (sNDA)\, Karyo
+ pharm Therapeutics Inc. (KPTI).\nFDA PDUFA goal date: June 28\, 2027.\nSta
+ tus: Upcoming.\nApplication: sNDA. Filed for: Myelofibrosis\, with ruxolit
+ inib.\nSource for the date: https://www.prnewswire.com/news-releases/karyo
+ pharm-announces-fda-acceptance-of-supplemental-new-drug-application-for-xp
+ ovio-selinexor-plus-ruxolitinib-for-the-treatment-of-patients-with-myelofi
+ brosis-302941279.html\npdufa.bio: https://www.pdufa.bio/pdufa/KPTI-xpovio-
+ myelofibrosis\nAll-day\, on the US Eastern date. Facts only\, not investme
+ nt advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/KPTI-xpovio-myelofibrosis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kpti_2027-04-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270501
+SUMMARY:~KPTI Readout: Selinexor
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Hem
+ atology. Status: Estimated. Primary source: https://clinicaltrials.gov/stu
+ dy/NCT02343042 Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/KPTI
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

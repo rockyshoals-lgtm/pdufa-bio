@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IMMP catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for IMMUTEP Ltd (IMMP): FDA PD
+ UFA goal dates and their outcomes\, readouts\, conference presentations an
+ d advisory committees. Refreshed daily. All-day on the US Eastern date\; a
+ n entry spanning a month or quarter is known only to that window. Each ent
+ ry links its source. Facts only\, not investment advice. https://www.pdufa
+ .bio/ticker/IMMP
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_immp_2026-09-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20261001
+SUMMARY:~IMMP Readout: eftilagimod alfa (window passed\, no topline announc
+ ed)
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Window passed\, no topline announced. Primary source: https
+ ://clinicaltrials.gov/study/NCT03252938 Source: pdufa.bio. Informational o
+ nly\, not investment advice.
+URL:https://www.pdufa.bio/ticker/IMMP
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_immp_2026-11-19@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:IMMP Readout: eftilagimod alfa (efti) + pembrolizumab + radiotherap
+ y EFTISARC-NEO…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/11/19/3406250/0/en/immu
+ tep-reports-encouraging-disease-free-survival-from-eftisarc-neo-phase-ii-t
+ rial-in-soft-tissue-sarcoma.html Source: pdufa.bio. Informational only\, n
+ ot investment advice.
+URL:https://www.pdufa.bio/ticker/IMMP
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_immp_2026-12-14@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:IMMP Readout: eftilagimod alfa (efti) + pembrolizumab TACTI-003 Par
+ t B (Phase IIb) Final median… (results presented Dec 14\, 2026)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Results presented Dec 1
+ 4\, 2026. Results source: https://www.immutep.com/dw/uploads/2026/12/2026-
+ 12-14_IMM_T-003_Cohort-B_ESMO-IO_2026_Poster.pdf Primary source: https://w
+ ww.globenewswire.com/news-release/2026/11/05/3396391/0/en/immutep-announce
+ s-upcoming-poster-presentations-at-ctos-2026-and-esmo-immuno-oncology-adva
+ nced-therapies-congress-2026.html Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/IMMP
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

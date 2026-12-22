@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:COAG catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Hemab Therapeutics (COAG):
+  FDA PDUFA goal dates and their outcomes\, readouts\, conference presentat
+ ions and advisory committees. Refreshed daily. All-day on the US Eastern d
+ ate\; an entry spanning a month or quarter is known only to that window. E
+ ach entry links its source. Facts only\, not investment advice. https://ww
+ w.pdufa.bio/ticker/COAG
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_coag_2026-12-31@pdufa.bio
+DTSTAMP:20261214T195108Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:COAG Readout: sutacimig (HMB-001) Phase 2b updated data (ASH 2026 p
+ oster)
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/12/14/3420737/0/en/he
+ mab-therapeutics-presents-clinical-data-for-sutacimig-in-factor-vii-defici
+ ency-and-preclinical-data-for-hmb-003-in-menstrual-bleeding-at-the-68th-as
+ h-annual-meeting.html Source: pdufa.bio. Informational only\, not investme
+ nt advice.
+URL:https://www.pdufa.bio/ticker/COAG
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_coag_2027-02-28@pdufa.bio
+DTSTAMP:20261127T025305Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:~COAG Readout: HMB-002 Phase 1/2 VELORA Pioneer additional data at 
+ EAHAD
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Hem
+ atology. Status: Guided. Primary source: https://www.globenewswire.com/new
+ s-release/2026/11/10/3399342/0/en/hemab-therapeutics-reports-third-quarter
+ -2026-financial-results-and-provides-corporate-update.html Source: pdufa.b
+ io. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/COAG
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

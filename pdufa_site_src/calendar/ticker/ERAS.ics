@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ERAS catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Erasca\, Inc. (ERAS): FDA 
+ PDUFA goal dates and their outcomes\, readouts\, conference presentations 
+ and advisory committees. Refreshed daily. All-day on the US Eastern date\;
+  an entry spanning a month or quarter is known only to that window. Each e
+ ntry links its source. Facts only\, not investment advice. https://www.pdu
+ fa.bio/ticker/ERAS
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_eras_2026-11-20@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:ERAS Readout: ERAS-0015 (pan-RAS molecular glue) AURORAS-1 Phase 1 
+ Updated monotherapy data (oral…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/11/20/3407349/0/en/erasca-reports-broad
+ -and-robust-phase-1-clinical-efficacy-and-favorable-safety-data-for-pan-ra
+ s-molecular-glue-eras-0015.html Source: pdufa.bio. Informational only\, no
+ t investment advice.
+URL:https://www.pdufa.bio/ticker/ERAS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_eras_2026-12-31@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:ERAS Readout: ERAS-4001 (pan-KRAS inhibitor) BOREALIS-1 Phase 1 Pre
+ liminary Phase 1 monotherapy data
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/11/20/3407349/0/en/erasca-reports-broad
+ -and-robust-phase-1-clinical-efficacy-and-favorable-safety-data-for-pan-ra
+ s-molecular-glue-eras-0015.html Source: pdufa.bio. Informational only\, no
+ t investment advice.
+URL:https://www.pdufa.bio/ticker/ERAS
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

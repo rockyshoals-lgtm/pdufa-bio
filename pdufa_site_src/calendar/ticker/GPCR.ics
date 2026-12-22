@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GPCR catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Structure Therapeutics Inc
+ . (GPCR): FDA PDUFA goal dates and their outcomes\, readouts\, conference 
+ presentations and advisory committees. Refreshed daily. All-day on the US 
+ Eastern date\; an entry spanning a month or quarter is known only to that 
+ window. Each entry links its source. Facts only\, not investment advice. h
+ ttps://www.pdufa.bio/ticker/GPCR
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_gpcr_2026-09-30@pdufa.bio
+DTSTAMP:20261012T005834Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:GPCR Readout: ACCG-2671 readout
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.s
+ ec.gov/Archives/edgar/data/1888886/000110465926105688/tm2624945d1_ex99-1.h
+ tm Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/GPCR
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gpcr_2026-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270101
+SUMMARY:~GPCR Readout: aleniglipron (oral small molecule GLP-1 RA) Suppleme
+ ntary body composition\, type 2…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Metabolic. Status: Guided. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/11/09/3398932/0/en/stru
+ cture-therapeutics-reports-third-quarter-2026-financial-results-and-recent
+ -highlights.html Source: pdufa.bio. Informational only\, not investment ad
+ vice.
+URL:https://www.pdufa.bio/ticker/GPCR
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

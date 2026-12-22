@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CGEM catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Cullinan Therapeutics\, In
+ c. (CGEM): FDA PDUFA goal dates and their outcomes\, readouts\, conference
+  presentations and advisory committees. Refreshed daily. All-day on the US
+  Eastern date\; an entry spanning a month or quarter is known only to that
+  window. Each entry links its source. Facts only\, not investment advice. 
+ https://www.pdufa.bio/ticker/CGEM
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_cgem_2026-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+SUMMARY:~CGEM Readout: CLN-978 (CD19xCD3 T cell engager) ongoing clinical t
+ rials (multi-dose regimen)…
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Imm
+ unology. Status: Guided. Primary source: https://www.globenewswire.com/new
+ s-release/2026/11/10/3399334/0/en/cullinan-therapeutics-provides-corporate
+ -update-and-reports-third-quarter-2026-financial-results.html Source: pduf
+ a.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CGEM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_cgem_2026-12-13@pdufa.bio
+DTSTAMP:20261213T165612Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:CGEM Readout: CLN-049 (FLT3xCD3 T cell engager) Phase 1 dose escala
+ tion study Updated Phase 1 dose…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://investors.cullinantherapeutics.com/news-releases/news-release-d
+ etails/cullinan-therapeutics-announces-positive-updated-data-phase-1 Sourc
+ e: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CGEM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-0dad3f836a0ad589e452@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:CGEM PDUFA: Zipalertinib (CLN-081) - relapsed EGFR exon 20 insertio
+ n NSCLC
+DESCRIPTION:Zipalertinib (CLN-081) - relapsed EGFR exon 20 insertion NSCLC\
+ , Cullinan Therapeutics\, Inc. (CGEM).\nFDA PDUFA goal date: February 27\,
+  2027.\nStatus: Upcoming.\nApplication: NDA. Filed for: Locally advanced o
+ r metastatic EGFR exon 20 insertion NSCLC after platinum-based chemotherap
+ y.\nSource for the date: https://www.sec.gov/Archives/edgar/data/1789972/0
+ 00119312526210290/cgem-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/
+ CGEM-zipalertinib\nAll-day\, on the US Eastern date. Facts only\, not inve
+ stment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/CGEM-zipalertinib
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

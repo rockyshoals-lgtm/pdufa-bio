@@ -1,0 +1,235 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LLY catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for ELI LILLY & Co (LLY): FDA 
+ PDUFA goal dates and their outcomes\, readouts\, conference presentations 
+ and advisory committees. Refreshed daily. All-day on the US Eastern date\;
+  an entry spanning a month or quarter is known only to that window. Each e
+ ntry links its source. Facts only\, not investment advice. https://www.pdu
+ fa.bio/ticker/LLY
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-528a5f714e885ce0ccfd@pdufa.bio
+DTSTAMP:20260919T011829Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:LLY FDA decision (Approved): Inluriyo (imlunestrant) + Verzenio (ab
+ emaciclib) - (EMBER-3)
+DESCRIPTION:Inluriyo (imlunestrant) + Verzenio (abemaciclib) - (EMBER-3)\, 
+ ELI LILLY & Co (LLY).\nFDA decision: Approved. Decision date on record: Se
+ ptember 18\, 2026. No PDUFA goal date is on record.\nSource for the decisi
+ on: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218881Or
+ ig1s001ltr.pdf\nFurther source: https://www.fda.gov/drugs/resources-inform
+ ation-approved-drugs/fda-approves-imlunestrant-combination-abemaciclib-er-
+ positive-her2-negative-esr1-mutated-advanced-or\npdufa.bio: https://www.pd
+ ufa.bio/fda-decision/LLY-2026-09-18\nAll-day\, on the US Eastern date. Fac
+ ts only\, not investment advice.
+LAST-MODIFIED:20260919T011829Z
+URL:https://www.pdufa.bio/fda-decision/LLY-2026-09-18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-2e75ede0773afc340c28@pdufa.bio
+DTSTAMP:20261004T163920Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:LLY FDA decision (Approved): Jaypirca (pirtobrutinib) - previously 
+ untreated CLL/SLL
+DESCRIPTION:Jaypirca (pirtobrutinib) - previously untreated CLL/SLL\, ELI L
+ ILLY & Co (LLY).\nFDA decision: Approved. Decision date on record: October
+  2\, 2026. No PDUFA goal date is on record.\nSource for the decision: http
+ s://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-pi
+ rtobrutinib-previously-untreated-chronic-lymphocytic-leukemia-or-small-lym
+ phocytic\nFurther source: https://lilly.mediaroom.com/2026-06-26-Lillys-Ja
+ ypirca-pirtobrutinib-recommended-by-CHMP-for-approval-in-the-European-Unio
+ n-for-adults-with-chronic-lymphocytic-leukemia-CLL-across-all-lines-of-the
+ rapy\npdufa.bio: https://www.pdufa.bio/fda-decision/LLY-2026-10-02\nAll-da
+ y\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261004T163920Z
+URL:https://www.pdufa.bio/fda-decision/LLY-2026-10-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-4e0780221657fe672e4c@pdufa.bio
+DTSTAMP:20261211T223141Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:LLY FDA decision (Approved): Foundayo (orforglipron) - type 2 diabe
+ tes
+DESCRIPTION:Foundayo (orforglipron) - type 2 diabetes\, ELI LILLY & Co (LLY
+ ).\nFDA decision: Approved. Decision date on record: December 11\, 2026. N
+ o PDUFA goal date is on record.\nSource for the decision: https://www.prne
+ wswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-
+ daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html\npdufa.bio
+ : https://www.pdufa.bio/fda-decision/LLY-2026-12-11\nAll-day\, on the US E
+ astern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T223141Z
+URL:https://www.pdufa.bio/fda-decision/LLY-2026-12-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_lly_2026-12-07@pdufa.bio
+DTSTAMP:20261207T131449Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:LLY Readout: retatrutide Phase 3 TRIUMPH-5 Topline vs. Zepbound (he
+ ad-to-head)
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.p
+ rnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-del
+ iver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-
+ trial-302958333.html Source: pdufa.bio. Informational only\, not investmen
+ t advice.
+URL:https://www.pdufa.bio/ticker/LLY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_lly_2026-12-11@pdufa.bio
+DTSTAMP:20261126T210306Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:LLY Readout: imlunestrant EMBER-3\, Phase 3 final overall survival\
+ , SABCS general session GS3-1 (results presented Dec 11\, 2026)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Results presented Dec 1
+ 1\, 2026. Results source: https://www.lilly.com/hcp/congresses/sabcs-2026/
+ imlunestrant-ember3-trial-os-efficacy Primary source: https://www.prnewswi
+ re.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-
+ with-new-data-across-validated-drivers-of-hormone-receptor-positive-diseas
+ e-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html Source: p
+ dufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/LLY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_lly_2026-12-11-abemacicli@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:LLY Readout: abemaciclib (Verzenio) Phase 3 monarchE Clinical outco
+ mes by histologic\, molecular and… (results presented Dec 11\, 2026)
+DESCRIPTION:Confirmed date. Status: Results presented Dec 11\, 2026. Result
+ s source: https://www.lilly.com/hcp/congresses/sabcs-2026/monarche-baselin
+ e-tumor-analysis-ebc Primary source: https://www.prnewswire.com/news-relea
+ ses/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-acr
+ oss-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san
+ -antonio-breast-cancer-symposium-302948353.html Source: pdufa.bio. Informa
+ tional only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/LLY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_lly_2026-12-11-tersolisib@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:LLY Readout: tersolisib (LY4064809/STX-478) Phase 1/2 PIKALO-1 Upda
+ ted triplet cohort results (SABCS… (results presented Dec 11\, 2026)
+DESCRIPTION:Confirmed date. Status: Results presented Dec 11\, 2026. Result
+ s source: https://www.lilly.com/hcp/congresses/sabcs-2026/pikalo1-pikalo2-
+ tersolisib-advanced-breast-cancer-results Primary source: https://www.prne
+ wswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfo
+ lio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-di
+ sease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html Sourc
+ e: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/LLY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_lly_2026-12-12@pdufa.bio
+DTSTAMP:20261213T012200Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:LLY Readout: LY5830966 (formerly AJ1-11095) Phase 1 dose escalation
+  and expansion Updated Phase 1…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.p
+ rnewswire.com/news-releases/lilly-to-present-phase-1-findings-for-its-inve
+ stigational-first-in-class-type-ii-jak2-inhibitor-in-patients-with-previou
+ sly-treated-myelofibrosis-at-the-2026-ash-annual-meeting-302964966.html So
+ urce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/LLY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_lly_2026-12-13@pdufa.bio
+DTSTAMP:20261211T130901Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:LLY Readout: Jaypirca (pirtobrutinib) Phase 3 BRUIN CLL-313 Final o
+ verall survival results (ASH 2026… (results presented Dec 13\, 2026)
+DESCRIPTION:Confirmed date. Status: Results presented Dec 13\, 2026. Result
+ s source: https://www.lilly.com/hcp/congresses/ash-2026 Primary source: ht
+ tps://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-
+ portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-
+ and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-ann
+ ual-meeting-302954598.html Source: pdufa.bio. Informational only\, not inv
+ estment advice.
+URL:https://www.pdufa.bio/ticker/LLY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_lly_2026-12-13-jaypirca@pdufa.bio
+DTSTAMP:20261211T130901Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:LLY Readout: Jaypirca (pirtobrutinib) Phase 3 BRUIN CLL-322 Efficac
+ y and safety in patients with one… (results presented Dec 13\, 2026)
+DESCRIPTION:Confirmed date. Status: Results presented Dec 13\, 2026. Result
+ s source: https://www.lilly.com/hcp/congresses/ash-2026 Primary source: ht
+ tps://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-
+ portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-
+ and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-ann
+ ual-meeting-302954598.html Source: pdufa.bio. Informational only\, not inv
+ estment advice.
+URL:https://www.pdufa.bio/ticker/LLY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_lly_2027-10-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271101
+SUMMARY:~LLY Readout: Tirzepatide (SURMOUNT-MMO)
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Met
+ abolic. Status: Estimated. Primary source: https://clinicaltrials.gov/stud
+ y/NCT05556512 Source: pdufa.bio. Informational only\, not investment advic
+ e.
+URL:https://www.pdufa.bio/ticker/LLY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_lly_2027-12-15@pdufa.bio
+DTSTAMP:20261218T163409Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280301
+SUMMARY:~LLY Readout: Mirikizumab
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Imm
+ unology. Status: Estimated. Primary source: https://clinicaltrials.gov/stu
+ dy/NCT05509777 Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/LLY
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

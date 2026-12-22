@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CRBU catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Caribou Biosciences\, Inc.
+  (CRBU): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/CRBU
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_crbu_2026-12-12@pdufa.bio
+DTSTAMP:20261126T210306Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:CRBU Readout: CB-011 (allogeneic BCMA CAR-T) CaMMouflage\, Phase 1 
+ clinical data\, ASH oral (results presented Dec 12\, 2026)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Results presented Dec 1
+ 2\, 2026. Results source: https://investor.cariboubio.com/static-files/98f
+ cb903-2c9e-42d9-8803-8e0691adf3f2 Primary source: https://www.globenewswir
+ e.com/news-release/2026/11/04/3395356/0/en/caribou-biosciences-announces-p
+ resentations-at-the-2026-american-society-of-hematology-ash-annual-meeting
+ .html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CRBU
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_crbu_2026-12-13@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:CRBU Readout: vispa-cel (CB-010\, allogeneic anti-CD19 CAR-T)\, ANT
+ LER Clinical data in… (results presented Dec 13\, 2026)
+DESCRIPTION:Confirmed date. Status: Results presented Dec 13\, 2026. Result
+ s source: https://investor.cariboubio.com/static-files/12ee6045-7c4c-499e-
+ aaae-037045650829 Primary source: https://www.globenewswire.com/news-relea
+ se/2026/11/04/3395356/0/en/caribou-biosciences-announces-presentations-at-
+ the-2026-american-society-of-hematology-ash-annual-meeting.html Source: pd
+ ufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CRBU
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_crbu_2026-12-14@pdufa.bio
+DTSTAMP:20261126T210306Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:CRBU Readout: vispa-cel (CB-010\, allogeneic CAR-T) ANTLER multi-ye
+ ar complete remission data\, ASH oral (results presented Dec 14\, 2026)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Results presented Dec 1
+ 4\, 2026. Results source: https://investor.cariboubio.com/static-files/48e
+ e0978-f5a6-484c-8e60-41886cc6fb13 Primary source: https://www.globenewswir
+ e.com/news-release/2026/11/04/3395356/0/en/caribou-biosciences-announces-p
+ resentations-at-the-2026-american-society-of-hematology-ash-annual-meeting
+ .html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CRBU
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

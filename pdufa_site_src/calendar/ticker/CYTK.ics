@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CYTK catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Cytokinetics Inc (CYTK): F
+ DA PDUFA goal dates and their outcomes\, readouts\, conference presentatio
+ ns and advisory committees. Refreshed daily. All-day on the US Eastern dat
+ e\; an entry spanning a month or quarter is known only to that window. Eac
+ h entry links its source. Facts only\, not investment advice. https://www.
+ pdufa.bio/ticker/CYTK
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-6a7962da679b781456ee@pdufa.bio
+DTSTAMP:20261117T055006Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:CYTK FDA decision (Approved): Aficamten - (MAPLE-HCM)
+DESCRIPTION:Aficamten - (MAPLE-HCM)\, Cytokinetics Inc (CYTK).\nFDA decisio
+ n: Approved. Decision date on record: November 16\, 2026. The PDUFA goal d
+ ate was November 14\, 2026.\nSource for the decision: https://www.globenew
+ swire.com/news-release/2026/11/16/3403219/35409/en/cytokinetics-announces-
+ prescribing-information-for-myqorzo-aficamten-expanded-to-include-data-fro
+ m-phase-3-maple-hcm.html\nSource for the date: https://www.sec.gov/Archive
+ s/edgar/data/1061983/000119312526206360/cytk-ex99_1.htm\npdufa.bio: https:
+ //www.pdufa.bio/fda-decision/CYTK-2026-11-16\nAll-day\, on the US Eastern 
+ date. Facts only\, not investment advice.
+LAST-MODIFIED:20261117T055006Z
+URL:https://www.pdufa.bio/fda-decision/CYTK-2026-11-16
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

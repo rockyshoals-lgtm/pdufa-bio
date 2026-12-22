@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EVMN catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Evommune\, Inc. (EVMN): FD
+ A PDUFA goal dates and their outcomes\, readouts\, conference presentation
+ s and advisory committees. Refreshed daily. All-day on the US Eastern date
+ \; an entry spanning a month or quarter is known only to that window. Each
+  entry links its source. Facts only\, not investment advice. https://www.p
+ dufa.bio/ticker/EVMN
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_evmn_2026-09-30@pdufa.bio
+DTSTAMP:20261012T005834Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:EVMN Readout: EVO756 readout
+DESCRIPTION:Confirmed date. Status: Reported. Outcome: Did not meet primary
+  endpoint. Primary source: https://www.sec.gov/Archives/edgar/data/2044725
+ /000119312526385430/evmn-ex99_1.htm Source: pdufa.bio. Informational only\
+ , not investment advice.
+URL:https://www.pdufa.bio/ticker/EVMN
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

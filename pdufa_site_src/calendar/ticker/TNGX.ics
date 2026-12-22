@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TNGX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Tango Therapeutics\, Inc. 
+ (TNGX): FDA PDUFA goal dates and their outcomes\, readouts\, conference pr
+ esentations and advisory committees. Refreshed daily. All-day on the US Ea
+ stern date\; an entry spanning a month or quarter is known only to that wi
+ ndow. Each entry links its source. Facts only\, not investment advice. htt
+ ps://www.pdufa.bio/ticker/TNGX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_tngx_2027-01-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:~TNGX Readout: vopimetostat (TNG462) monotherapy Phase 1/2 (trial n
+ ot named in sentence) Monotherapy…
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Guided. Primary source: https://www.globenewswire.com/news-
+ release/2026/11/09/3398261/0/en/tango-therapeutics-reports-third-quarter-2
+ 026-financial-results-and-provides-business-highlights.html Source: pdufa.
+ bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/TNGX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_tngx_2027-01-31-tng456@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:~TNGX Readout: TNG456 (brain-penetrant PRMT5 inhibitor) Phase 1/2 (
+ trial not named in sentence)…
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Guided. Primary source: https://www.globenewswire.com/news-
+ release/2026/11/09/3398261/0/en/tango-therapeutics-reports-third-quarter-2
+ 026-financial-results-and-provides-business-highlights.html Source: pdufa.
+ bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/TNGX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_tngx_2027-05-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270601
+SUMMARY:~TNGX Readout: S095035
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT06188702 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/TNGX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

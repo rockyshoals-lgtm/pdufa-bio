@@ -1,0 +1,330 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BMY catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Bristol-Myers Squibb Compa
+ ny (BMY): FDA PDUFA goal dates and their outcomes\, readouts\, conference 
+ presentations and advisory committees. Refreshed daily. All-day on the US 
+ Eastern date\; an entry spanning a month or quarter is known only to that 
+ window. Each entry links its source. Facts only\, not investment advice. h
+ ttps://www.pdufa.bio/ticker/BMY
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-12-golcadomid@pdufa.bio
+DTSTAMP:20261126T231937Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:BMY Readout: golcadomide + rituximab GOLSEEK-2 Phase 2 safety and 1
+ 2-month efficacy\, oral… (scheduled date passed\, no company results rel
+ ease found)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Scheduled date passed\,
+  no company results release found. Primary source: https://www.businesswir
+ e.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadt
+ h-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorder
+ s-at-ASH-2026/ Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-12-golcadomid-2@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:BMY Readout: golcadomide + obinutuzumab Phase 2 results (ASH 2026 o
+ ral #164) (scheduled date passed\, no company results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-M
+ omentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/ S
+ ource: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-12-golcadomid-3@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:BMY Readout: golcadomide + Pola-R-CHP Phase 1b Safety and 24-month 
+ efficacy\, ASH 2026 poster #1885 (scheduled date passed\, no company resul
+ ts release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-M
+ omentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/ S
+ ource: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-12-iberdomide@pdufa.bio
+DTSTAMP:20261212T192610Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:BMY Readout: iberdomide (ZENBEXUS) + daratumumab + dexamethasone EX
+ CALIBER-RRMM Phase 3 PFS and MRD…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.businesswire.com/news/home/20261211802184/en/ZENBEXUS-iberd
+ omide-in-Combination-with-Daratumumab-and-Dexamethasone-ZDd-More-than-Doub
+ led-Progression-Free-Survival-in-Relapsed-and-Refractory-Multiple-Myeloma-
+ in-Phase-3-EXCALIBER-RRMM-Trial Source: pdufa.bio. Informational only\, no
+ t investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-12-luspaterce@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:BMY Readout: luspatercept-aamt (Reblozyl) Phase 2 (double-blind\, r
+ andomized\, placebo-controlled)… (scheduled date passed\, no company res
+ ults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-M
+ omentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/ S
+ ource: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-12-luspaterce-2@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:BMY Readout: luspatercept-aamt (Reblozyl) Phase 2a Efficacy and saf
+ ety results in adolescents (ASH… (scheduled date passed\, no company res
+ ults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-M
+ omentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/ S
+ ource: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-12-luspaterce-3@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:BMY Readout: luspatercept (Reblozyl) Phase 3 INDEPENDENCE \, subgro
+ up analyses Efficacy by baseline… (scheduled date passed\, no company re
+ sults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-M
+ omentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/ S
+ ource: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-12@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:BMY Readout: tunlucabtagene autoleucel (tunlu-cel\; BMS-986453)\, B
+ CMAxGPRC5D dual-targeting CAR T…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.businesswire.com/news/home/20261211249781/en/ Source: pdufa
+ .bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-13@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:BMY Readout: BMS-986458 (BCL6 degrader) Phase 1/2 Updated safety an
+ d efficacy of monotherapy (ASH… (scheduled date passed\, no company resu
+ lts release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-M
+ omentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/ S
+ ource: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-13-lisocabtag@pdufa.bio
+DTSTAMP:20261214T015442Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:BMY Readout: lisocabtagene maraleucel (Breyanzi) Phase 3 TRANSFORM 
+ 5-year follow-up vs standard of…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.b
+ usinesswire.com/news/home/20261211249781/en/ Source: pdufa.bio. Informatio
+ nal only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-13-lisocabtag-2@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:BMY Readout: lisocabtagene maraleucel (Breyanzi) Phase 2 TRANSCEND 
+ FL 4-year efficacy and safety… (scheduled date passed\, no company resul
+ ts release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-M
+ omentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/ S
+ ource: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-13-luspaterce@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:BMY Readout: luspatercept (Reblozyl) Phase 2 (double-blind\, random
+ ized\, placebo-controlled) Primary… (scheduled date passed\, no company 
+ results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-M
+ omentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/ S
+ ource: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-13-mezigdomid@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:BMY Readout: mezigdomide + carfilzomib + dexamethasone\, SUCCESSOR-
+ 2 PFS update and outcomes by prior… (scheduled date passed\, no company 
+ results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-M
+ omentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/ S
+ ource: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-13-mezigdomid-2@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:BMY Readout: mezigdomide + elranatamab Phase 1b/2a Initial phase 1 
+ results\, ASH 2026 poster #4009 (scheduled date passed\, no company result
+ s release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-M
+ omentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/ S
+ ource: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-14-arlocabtag@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:BMY Readout: arlocabtagene autoleucel (arlo-cel)\, Clinical safety 
+ analysis On-target\, off-tumor…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.b
+ usinesswire.com/news/home/20261211249781/en/ Source: pdufa.bio. Informatio
+ nal only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-14@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:BMY Readout: mezigdomide + carfilzomib + dexamethasone\, SUCCESSOR-
+ 2\, Stage 1 dose optimization… (scheduled date passed\, no company resul
+ ts release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-M
+ omentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/ S
+ ource: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2026-12-31@pdufa.bio
+DTSTAMP:20261216T054311Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:BMY Readout: milvexian Phase 3 LIBREXIA-STROKE data
+DESCRIPTION:Confirmed date. Area: Cardiovascular. Status: Reported. Primary
+  source: https://www.businesswire.com/news/home/20261213297901/en/Update-o
+ n-Phase-3-LIBREXIA-Stroke-Trial Source: pdufa.bio. Informational only\, no
+ t investment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-88b80b133ffd17f48a46@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:BMY PDUFA: Reblozyl (luspatercept) with a JAK inhibitor - myelofibr
+ osis-associated anemia (INDEPENDENCE)
+DESCRIPTION:Reblozyl (luspatercept) with a JAK inhibitor - myelofibrosis-as
+ sociated anemia (INDEPENDENCE)\, Bristol-Myers Squibb Company (BMY).\nFDA 
+ PDUFA goal date: March 11\, 2027.\nStatus: Upcoming.\nApplication: sBLA. F
+ iled for: Myelofibrosis-associated anemia in adults receiving transfusions
+ \, with a JAK inhibitor.\nSource for the date: https://www.sec.gov/Archive
+ s/edgar/data/14272/000001427226000018/a2026q2ex991-filing.htm\npdufa.bio: 
+ https://www.pdufa.bio/pdufa/BMY-reblozyl-mf\nAll-day\, on the US Eastern d
+ ate. Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/BMY-reblozyl-mf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-f66cf457bcaebc972fa9@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:BMY PDUFA: Mezigdomide + carfilzomib + dexamethasone - RRMM (SUCCES
+ SOR-2)
+DESCRIPTION:Mezigdomide + carfilzomib + dexamethasone - RRMM (SUCCESSOR-2)\
+ , Bristol-Myers Squibb Company (BMY).\nFDA PDUFA goal date: May 13\, 2027.
+ \nStatus: Upcoming.\nApplication: NDA. Filed for: Relapsed or refractory m
+ ultiple myeloma\, with carfilzomib and dexamethasone.\nSource for the date
+ : https://www.sec.gov/Archives/edgar/data/14272/000001427226000018/a2026q2
+ ex991-filing.htm\npdufa.bio: https://www.pdufa.bio/pdufa/BMY-mezigdomide\n
+ All-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/BMY-mezigdomide
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

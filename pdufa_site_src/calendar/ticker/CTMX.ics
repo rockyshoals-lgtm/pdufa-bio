@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CTMX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for CytomX Therapeutics\, Inc.
+  (CTMX): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/CTMX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_ctmx_2027-01-31@pdufa.bio
+DTSTAMP:20261216T054311Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:CTMX Readout: Varseta-M (CX-2051) Phase 1 Interim data\, 2027 ASCO 
+ GI rapid oral abstract session
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Guided. Primary source:
+  https://www.globenewswire.com/news-release/2026/12/15/3421937/37704/en/cy
+ tomx-therapeutics-to-present-interim-phase-1-data-for-varsetatug-masetecan
+ -varseta-m-in-metastatic-colorectal-cancer-at-the-2027-asco-gastrointestin
+ al-cancers-symposium.html Source: pdufa.bio. Informational only\, not inve
+ stment advice.
+URL:https://www.pdufa.bio/ticker/CTMX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

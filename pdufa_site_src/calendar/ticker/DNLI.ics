@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DNLI catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Denali Therapeutics Inc. (
+ DNLI): FDA PDUFA goal dates and their outcomes\, readouts\, conference pre
+ sentations and advisory committees. Refreshed daily. All-day on the US Eas
+ tern date\; an entry spanning a month or quarter is known only to that win
+ dow. Each entry links its source. Facts only\, not investment advice. http
+ s://www.pdufa.bio/ticker/DNLI
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_dnli_2026-12-07@pdufa.bio
+DTSTAMP:20261207T131449Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:DNLI Readout: zafinofusp alfa (DNL126) Phase 1/2 (pivotal) Topline 
+ results
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/12/07/3416243/0/en/denali-therapeutics-
+ announces-positive-topline-results-from-pivotal-phase-1-2-study-of-zafinof
+ usp-alfa-dnl126-in-sanfilippo-syndrome-type-a-mps-iiia.html Source: pdufa.
+ bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/DNLI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_dnli_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~DNLI Readout: Zafinofusp alfa (ETV:SGSH) Phase 1/2 additional data
+  at a medical congress
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Rare disease. Status: Guided. Primary so
+ urce: https://www.globenewswire.com/news-release/2026/11/03/3394747/0/en/d
+ enali-therapeutics-reports-third-quarter-2026-financial-results-and-busine
+ ss-highlights.html Source: pdufa.bio. Informational only\, not investment 
+ advice.
+URL:https://www.pdufa.bio/ticker/DNLI
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

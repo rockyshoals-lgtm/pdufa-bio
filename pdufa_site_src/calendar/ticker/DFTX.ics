@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DFTX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Definium Therapeutics\, In
+ c. (DFTX): FDA PDUFA goal dates and their outcomes\, readouts\, conference
+  presentations and advisory committees. Refreshed daily. All-day on the US
+  Eastern date\; an entry spanning a month or quarter is known only to that
+  window. Each entry links its source. Facts only\, not investment advice. 
+ https://www.pdufa.bio/ticker/DFTX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_dftx_2026-09-30@pdufa.bio
+DTSTAMP:20261012T005834Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:DFTX Readout: DT120 readout
+DESCRIPTION:Confirmed date. Area: CNS. Status: Reported. Primary source: ht
+ tps://www.sec.gov/Archives/edgar/data/1813814/000110465926107275/tm2625365
+ d1_ex99-1.htm Source: pdufa.bio. Informational only\, not investment advic
+ e.
+URL:https://www.pdufa.bio/ticker/DFTX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

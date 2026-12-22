@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ERA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for European Renal Association
+  Congress (ERA): FDA PDUFA goal dates and their outcomes\, readouts\, conf
+ erence presentations and advisory committees. Refreshed daily. All-day on 
+ the US Eastern date\; an entry spanning a month or quarter is known only t
+ o that window. Each entry links its source. Facts only\, not investment ad
+ vice. https://www.pdufa.bio/ticker/ERA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:conf_era_2027-06-03@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:ERA Conference: European Renal Association Congress
+DESCRIPTION:Confirmed date. Area: Nephrology. Status: Scheduled. Source: pd
+ ufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/ERA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

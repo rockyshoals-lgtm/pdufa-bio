@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:XENE catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Xenon Pharmaceuticals Inc.
+  (XENE): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/XENE
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_xene_2026-09-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:XENE Readout: XEN1701 readout
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/10/29/3391282/33485/en/xenon-announces-
+ positive-phase-1-and-new-preclinical-data-at-iasp-2026-supporting-advancem
+ ent-of-xen1701-and-xen1120-to-phase-2-proof-of-concept-studies-in-acute-pa
+ in.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/XENE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_xene_2026-12-05@pdufa.bio
+DTSTAMP:20261205T020909Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:XENE Readout: azetukalner\, X-TOLE open-label extension Interim lon
+ g-term tolerability and seizure…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/12/04/3415514/33485/en/xenon-announces-
+ new-data-at-aes-2026-highlighting-efficacy-and-safety-profile-for-azetukal
+ ner-in-focal-seizures.html Source: pdufa.bio. Informational only\, not inv
+ estment advice.
+URL:https://www.pdufa.bio/ticker/XENE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_xene_2026-12-05-azetukalne@pdufa.bio
+DTSTAMP:20261205T020909Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:XENE Readout: azetukalner\, pooled clinical program (post hoc) Post
+  hoc short- and long-term efficacy…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/12/04/3415514/33485/en/xenon-announces-
+ new-data-at-aes-2026-highlighting-efficacy-and-safety-profile-for-azetukal
+ ner-in-focal-seizures.html Source: pdufa.bio. Informational only\, not inv
+ estment advice.
+URL:https://www.pdufa.bio/ticker/XENE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_xene_2026-12-07@pdufa.bio
+DTSTAMP:20261205T020909Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:XENE Readout: azetukalner Phase 3/ integrated long-term analyses (A
+ ES 2026) Integrated safety and…
+DESCRIPTION:Confirmed date. Area: CNS. Status: Reported. Primary source: ht
+ tps://www.globenewswire.com/news-release/2026/12/04/3415514/33485/en/xenon
+ -announces-new-data-at-aes-2026-highlighting-efficacy-and-safety-profile-f
+ or-azetukalner-in-focal-seizures.html Source: pdufa.bio. Informational onl
+ y\, not investment advice.
+URL:https://www.pdufa.bio/ticker/XENE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_xene_2026-12-31@pdufa.bio
+DTSTAMP:20261220T005334Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:XENE Readout: azetukalner X-NOVA2 Phase 3 topline
+DESCRIPTION:Confirmed date. Area: CNS. Status: Reported. Outcome: Met prima
+ ry endpoint. Primary source: https://www.sec.gov/Archives/edgar/data/00015
+ 82313/000119312526498652/d155590dex991.htm Source: pdufa.bio. Informationa
+ l only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/XENE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-42fa70e2f9d2ffb36f4e@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:XENE PDUFA: Azetukalner - focal seizures (NDA)
+DESCRIPTION:Azetukalner - focal seizures (NDA)\, Xenon Pharmaceuticals Inc.
+  (XENE).\nFDA PDUFA goal date: September 17\, 2027.\nStatus: Upcoming.\nAp
+ plication: NDA. Filed for: Focal seizures.\nSource for the date: https://w
+ ww.globenewswire.com/news-release/2026/12/01/3413416/33485/en/xenon-announ
+ ces-fda-acceptance-of-new-drug-application-for-azetukalner-as-a-treatment-
+ for-focal-seizures.html\npdufa.bio: https://www.pdufa.bio/pdufa/XENE-azetu
+ kalner\nAll-day\, on the US Eastern date. Facts only\, not investment advi
+ ce.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/XENE-azetukalner
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

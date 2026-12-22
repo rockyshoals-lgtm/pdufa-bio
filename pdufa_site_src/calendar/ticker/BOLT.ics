@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BOLT catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Bolt Biotherapeutics\, Inc
+ . (BOLT): FDA PDUFA goal dates and their outcomes\, readouts\, conference 
+ presentations and advisory committees. Refreshed daily. All-day on the US 
+ Eastern date\; an entry spanning a month or quarter is known only to that 
+ window. Each entry links its source. Facts only\, not investment advice. h
+ ttps://www.pdufa.bio/ticker/BOLT
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_bolt_2026-09-30@pdufa.bio
+DTSTAMP:20260803T202353Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20261001
+SUMMARY:~BOLT Readout: BDC-4182 readout (window passed\, no topline announc
+ ed)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Status: Window passed\, no topline announced. 
+ Primary source: https://www.sec.gov/Archives/edgar/data/0001641281/0001193
+ 12526104102/bolt-ex99_1.htm Source: pdufa.bio. Informational only\, not in
+ vestment advice.
+URL:https://www.pdufa.bio/ticker/BOLT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bolt_2027-06-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~BOLT Readout: PRA-216 (IL-4Rα/TSLP bispecific) Phase 2 studies Ph
+ ase 2 initial data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Immunology. Status: Guided. Primary sour
+ ce: https://www.globenewswire.com/news-release/2026/11/12/3402184/0/en/bol
+ t-biotherapeutics-reports-third-quarter-2026-financial-results-and-provide
+ s-business-update.html Source: pdufa.bio. Informational only\, not investm
+ ent advice.
+URL:https://www.pdufa.bio/ticker/BOLT
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

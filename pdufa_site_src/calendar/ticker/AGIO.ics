@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AGIO catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Agios Pharmaceuticals (AGI
+ O): FDA PDUFA goal dates and their outcomes\, readouts\, conference presen
+ tations and advisory committees. Refreshed daily. All-day on the US Easter
+ n date\; an entry spanning a month or quarter is known only to that window
+ . Each entry links its source. Facts only\, not investment advice. https:/
+ /www.pdufa.bio/ticker/AGIO
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_agio_2026-12-12@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:AGIO Readout: mitapivat Phase 3 ENERGIZE open-label extension Long-
+ term iron overload / erythropoiesis… (results presented Dec 12\, 2026)
+DESCRIPTION:Confirmed date. Status: Results presented Dec 12\, 2026. Result
+ s source: https://www.agios.com/wp-content/uploads/2026/12/9_Long-term_cha
+ nges_in_iron_Thal_Oral.pdf Primary source: https://investor.agios.com/news
+ -releases/news-release-details/agios-highlight-strength-and-differentiatio
+ n-rare-hematology Source: pdufa.bio. Informational only\, not investment a
+ dvice.
+URL:https://www.pdufa.bio/ticker/AGIO
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_agio_2026-12-12-mitapivat@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:AGIO Readout: mitapivat Phase 3 RISE UP \, post hoc Cardiac remodel
+ ing in hemoglobin responders\, ASH… (results presented Dec 12\, 2026)
+DESCRIPTION:Confirmed date. Status: Results presented Dec 12\, 2026. Result
+ s source: https://www.agios.com/wp-content/uploads/2026/12/1158_Mitapivat_
+ is_associated_SCD_Poster.pdf Primary source: https://investor.agios.com/ne
+ ws-releases/news-release-details/agios-highlight-strength-and-differentiat
+ ion-rare-hematology Source: pdufa.bio. Informational only\, not investment
+  advice.
+URL:https://www.pdufa.bio/ticker/AGIO
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_agio_2026-12-15@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:AGIO Readout: mitapivat RISE UP Phase 3 New clinical data at ASH 20
+ 26 (results presented Dec 12\, 2026)
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Results presented Dec
+  12\, 2026. Results source: https://www.agios.com/wp-content/uploads/2026/
+ 12/336_Long-term_hemoglobin_response_SCD_Oral.pdf Primary source: https://
+ investor.agios.com/news-releases/news-release-details/agios-highlight-stre
+ ngth-and-differentiation-rare-hematology Source: pdufa.bio. Informational 
+ only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AGIO
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_agio_2026-12-15-ag236@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:AGIO Readout: AG-236 Phase 1 (healthy volunteers) First clinical da
+ ta presentation at ASH 2026 (results presented Dec 13\, 2026)
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Results presented Dec
+  13\, 2026. Results source: https://www.agios.com/wp-content/uploads/2026/
+ 12/3772_Safety_and_tolerability_of_AG-236_PV_Poster.pdf Primary source: ht
+ tps://investor.agios.com/news-releases/news-release-details/agios-highligh
+ t-strength-and-differentiation-rare-hematology Source: pdufa.bio. Informat
+ ional only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AGIO
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_agio_2026-12-14@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:AGIO Readout: mitapivat Phase 3 RISE UP \, post hoc Early and susta
+ ined eGFR changes\, ASH 2026 oral #741 (results presented Dec 14\, 2026)
+DESCRIPTION:Confirmed date. Status: Results presented Dec 14\, 2026. Result
+ s source: https://www.agios.com/wp-content/uploads/2026/12/741_Mitapivat_i
+ s_associated_eGFR_SCD_Oral.pdf Primary source: https://investor.agios.com/
+ news-releases/news-release-details/agios-highlight-strength-and-differenti
+ ation-rare-hematology Source: pdufa.bio. Informational only\, not investme
+ nt advice.
+URL:https://www.pdufa.bio/ticker/AGIO
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_agio_2026-12-14-mitapivat@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:AGIO Readout: mitapivat\, ENERGIZE-T\, post hoc analysis Transfusio
+ n-burden reduction implications\, ASH… (results presented Dec 14\, 2026)
+DESCRIPTION:Confirmed date. Status: Results presented Dec 14\, 2026. Result
+ s source: https://www.agios.com/wp-content/uploads/2026/12/4655_Clinical_a
+ nd_patient-centered_Thal_Poster.pdf Primary source: https://investor.agios
+ .com/news-releases/news-release-details/agios-highlight-strength-and-diffe
+ rentiation-rare-hematology Source: pdufa.bio. Informational only\, not inv
+ estment advice.
+URL:https://www.pdufa.bio/ticker/AGIO
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-cda015021d485840a958@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:AGIO PDUFA: Mitapivat (PYRUKYND) - (RISE UP)
+DESCRIPTION:Mitapivat (PYRUKYND) - (RISE UP)\, Agios Pharmaceuticals (AGIO)
+ .\nFDA PDUFA goal date: February 1\, 2027.\nStatus: Upcoming.\nApplication
+ : sNDA. Filed for: Sickle cell disease\, accelerated approval.\nSource for
+  the date: https://www.globenewswire.com/news-release/2026/10/30/3392151/3
+ 1990/en/agios-announces-new-pdufa-goal-date-of-february-1-2027-for-mitapiv
+ at-sickle-cell-disease-snda-company-is-launch-ready-and-in-labeling-discus
+ sions-with-fda.html\npdufa.bio: https://www.pdufa.bio/pdufa/AGIO-mitapivat
+ \nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/AGIO-mitapivat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_agio_2026-06-15@pdufa.bio
+DTSTAMP:20261016T011741Z
+DTSTART;VALUE=DATE:20291001
+DTEND;VALUE=DATE:20291101
+SUMMARY:~AGIO Readout: Mitapivat
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Hem
+ atology. Status: Estimated. Primary source: https://clinicaltrials.gov/stu
+ dy/NCT07055243 Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/AGIO
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

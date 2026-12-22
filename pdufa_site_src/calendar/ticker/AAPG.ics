@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AAPG catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Ascentage Pharma Group Int
+ ernational (AAPG): FDA PDUFA goal dates and their outcomes\, readouts\, co
+ nference presentations and advisory committees. Refreshed daily. All-day o
+ n the US Eastern date\; an entry spanning a month or quarter is known only
+  to that window. Each entry links its source. Facts only\, not investment 
+ advice. https://www.pdufa.bio/ticker/AAPG
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_aapg_2026-12-12@pdufa.bio
+DTSTAMP:20261214T015442Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:AAPG Readout: olverembatinib + lisaftoclax Phase Ib (multicenter\, 
+ open-label) Clinical data\, ASH 2026…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/12/14/3420398/0/en/ash-2026-ascentage-p
+ harma-presents-early-potential-for-deep-remissions-with-olverembatinib-and
+ -lisaftoclax-combination-in-pediatric-r-r-ph-all.html Source: pdufa.bio. I
+ nformational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AAPG
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_aapg_2026-12-13@pdufa.bio
+DTSTAMP:20261214T015442Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:AAPG Readout: APG-5918 Phase 1 first-in-human study (ASH abstract #
+ 513) First clinical data\, oral…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/14/3420399/0/en/ash2
+ 026-ascentage-pharma-presents-encouraging-antitumor-activity-of-prc2-eed-i
+ nhibitor-apg-5918-in-r-r-tcl-in-its-oral-presentation.html Source: pdufa.b
+ io. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AAPG
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_aapg_2026-12-13-olverembat@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:AAPG Readout: Olverembatinib + lisaftoclax + azacitidine Phase Ib s
+ tudy (ASH abstract #3388) Phase Ib…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/14/3421242/0/en/ash2
+ 026-ascentage-pharma-reports-positive-results-of-lisaftoclax-plus-olveremb
+ atinib-in-patients-with-venetoclax-resistant-r-r-aml.html Source: pdufa.bi
+ o. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AAPG
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_aapg_2026-12-13-olverembat-2@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:AAPG Readout: olverembatinib + blinatumomab + de-intensified chemot
+ herapy\, Clinical study (pediatric)…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/12/14/3421243/0/en/ash2026-ascentage-ph
+ arma-s-olverembatinib-based-regimen-shows-promising-efficacy-in-pediatric-
+ patients-with-newly-diagnosed-ph-all.html Source: pdufa.bio. Informational
+  only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AAPG
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_aapg_2026-12-14@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:AAPG Readout: olverembatinib + blinatumomab\, Clinical study Clinic
+ al results\, ASH 2026 poster #5069 (results released Dec 15\, 2026)
+DESCRIPTION:Confirmed date. Status: Results released Dec 15\, 2026. Results
+  source: https://www.globenewswire.com/news-release/2026/12/15/3422259/0/e
+ n/ash2026-ascentage-pharma-reports-rapid-deep-and-durable-responses-with-o
+ lverembatinib-combination-regimen-in-advanced-ph-bcp-all-and-cml-lbp.html 
+ Primary source: https://www.globenewswire.com/news-release/2026/11/04/3395
+ 961/0/en/ascentage-pharma-to-present-data-from-multiple-trials-including-a
+ n-oral-presentation-of-apg-5918-at-ash-2026.html Source: pdufa.bio. Inform
+ ational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AAPG
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

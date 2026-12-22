@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TRAW catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Traws Pharma\, Inc. (TRAW)
+ : FDA PDUFA goal dates and their outcomes\, readouts\, conference presenta
+ tions and advisory committees. Refreshed daily. All-day on the US Eastern 
+ date\; an entry spanning a month or quarter is known only to that window. 
+ Each entry links its source. Facts only\, not investment advice. https://w
+ ww.pdufa.bio/ticker/TRAW
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_traw_2026-12-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+SUMMARY:~TRAW Readout: TRX-100
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Inf
+ ectious. Status: Estimated. Primary source: https://clinicaltrials.gov/stu
+ dy/NCT07371650 Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/TRAW
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

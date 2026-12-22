@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MKKGY catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Merck KGaA (EMD Serono) (M
+ KKGY): FDA PDUFA goal dates and their outcomes\, readouts\, conference pre
+ sentations and advisory committees. Refreshed daily. All-day on the US Eas
+ tern date\; an entry spanning a month or quarter is known only to that win
+ dow. Each entry links its source. Facts only\, not investment advice. http
+ s://www.pdufa.bio/ticker/MKKGY
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-eebcf9f955d006153801@pdufa.bio
+DTSTAMP:20261112T051035Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:MKKGY FDA decision (Approved): Pimjetmi (pimicotinib) - tenosynovia
+ l giant cell tumor
+DESCRIPTION:Pimjetmi (pimicotinib) - tenosynovial giant cell tumor\, Merck 
+ KGaA (EMD Serono) (MKKGY).\nFDA decision: Approved. Decision date on recor
+ d: November 10\, 2026. No PDUFA goal date is on record.\nSource for the de
+ cision: https://www.fda.gov/drugs/cancer-approvals/fda-approves-pimicotini
+ b-symptomatic-tenosynovial-giant-cell-tumor\npdufa.bio: https://www.pdufa.
+ bio/fda-decision/MKKGY-2026-11-10\nAll-day\, on the US Eastern date. Facts
+  only\, not investment advice.
+LAST-MODIFIED:20261112T051035Z
+URL:https://www.pdufa.bio/fda-decision/MKKGY-2026-11-10
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

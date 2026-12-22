@@ -1,0 +1,326 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ONC catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for BeOne Medicines Ltd. (ONC)
+ : FDA PDUFA goal dates and their outcomes\, readouts\, conference presenta
+ tions and advisory committees. Refreshed daily. All-day on the US Eastern 
+ date\; an entry spanning a month or quarter is known only to that window. 
+ Each entry links its source. Facts only\, not investment advice. https://w
+ ww.pdufa.bio/ticker/ONC
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_onc_2026-12-12@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ONC Readout: sonrotoclax (BEQALZI) + azacitidine ASH 2026 oral pres
+ entation #60 (scheduled date passed\, no company results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hemato
+ logy-Leadership-at-ASH-2026/ Source: pdufa.bio. Informational only\, not i
+ nvestment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-12-sonrotocla@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ONC Readout: sonrotoclax + dexamethasone + daratumumab Phase 1b/2 B
+ GB-11417-105 Preliminary safety… (scheduled date passed\, no company res
+ ults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hemato
+ logy-Leadership-at-ASH-2026/ Source: pdufa.bio. Informational only\, not i
+ nvestment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-12-sonrotocla-2@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ONC Readout: sonrotoclax (BEQALZI) Phase 1/1b study 31.5-month foll
+ ow-up\, ASH 2026 poster #1804 (scheduled date passed\, no company results 
+ release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hemato
+ logy-Leadership-at-ASH-2026/ Source: pdufa.bio. Informational only\, not i
+ nvestment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-12-sonrotocla-3@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ONC Readout: sonrotoclax (BEQALZI) Phase 2 Multicenter\, open-label
+ \, study 2-year follow-up efficacy… (scheduled date passed\, no company 
+ results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hemato
+ logy-Leadership-at-ASH-2026/ Source: pdufa.bio. Informational only\, not i
+ nvestment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-12-zanubrutin@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ONC Readout: zanubrutinib (BRUKINSA)\, BGB-3111-206 and AU-003 Long
+ -term efficacy and safety\, up to 9… (scheduled date passed\, no company
+  results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hemato
+ logy-Leadership-at-ASH-2026/ Source: pdufa.bio. Informational only\, not i
+ nvestment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-15-brukinsa@pdufa.bio
+DTSTAMP:20261212T192610Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ONC Readout: BRUKINSA (zanubrutinib) MANGROVE Phase 3 Interim analy
+ sis results (ASH 2026 Plenary…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://ir.beonemedicines.com/news/beone-brukinsa-phase-3-mangrove-data
+ -at-ash-show-unprecedented-progression-free-survival-in-treatment-naive-ma
+ ntle/5717ef6b-6208-40d9-9287-0434a9f119b2 Source: pdufa.bio. Informational
+  only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-12-zanubrutin-2@pdufa.bio
+DTSTAMP:20261213T173720Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:ONC Readout: zanubrutinib (BRUKINSA)\, MAGNOLIA + LTE1 Sustained be
+ nefit (long-term follow-up)\, ASH…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.b
+ usinesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-D
+ ata-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-A
+ cross-the-CLL-Treatment-Continuum Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-12-zanubrutin-3@pdufa.bio
+DTSTAMP:20261213T173720Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:ONC Readout: zanubrutinib (BRUKINSA)\, SEQUOIA Survival outcomes vs
+  matched general population\, ASH…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.b
+ usinesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-D
+ ata-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-A
+ cross-the-CLL-Treatment-Continuum Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-12-zanubrutin-4@pdufa.bio
+DTSTAMP:20261213T173720Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:ONC Readout: zanubrutinib + venetoclax\, SEQUOIA arm D 4-year follo
+ w-up across TP53 aberration and…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.b
+ usinesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-D
+ ata-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-A
+ cross-the-CLL-Treatment-Continuum Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-13@pdufa.bio
+DTSTAMP:20261213T165612Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:ONC Readout: tacabrutideg (BGB-16673) Phase 1 CaDAnCe-101 Updated s
+ afety and efficacy\, ASH 2026…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.b
+ usinesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-D
+ ata-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-A
+ cross-the-CLL-Treatment-Continuum Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-13-sonrotocla@pdufa.bio
+DTSTAMP:20261213T165612Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:ONC Readout: sonrotoclax + zanubrutinib Phase 1/1b (BGB-11417-101) 
+ ~40-month follow-up\, ASH 2026 oral…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.b
+ usinesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-D
+ ata-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-A
+ cross-the-CLL-Treatment-Continuum Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-13-sonrotocla-2@pdufa.bio
+DTSTAMP:20261213T165612Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:ONC Readout: sonrotoclax + zanubrutinib Phase 1 global study Initia
+ l results\, simplified ramp-up…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.b
+ usinesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-D
+ ata-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-A
+ cross-the-CLL-Treatment-Continuum Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-13-sonrotocla-3@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:ONC Readout: sonrotoclax (BEQALZI) Phase 1/1b study (ongoing) 30-mo
+ nth follow-up\, ASH 2026 poster #3568 (scheduled date passed\, no company 
+ results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hemato
+ logy-Leadership-at-ASH-2026/ Source: pdufa.bio. Informational only\, not i
+ nvestment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-13-zanubrutin@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:ONC Readout: zanubrutinib (BRUKINSA) Phase 2\, open-label\, single-
+ arm study Final results\, ASH 2026… (scheduled date passed\, no company 
+ results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hemato
+ logy-Leadership-at-ASH-2026/ Source: pdufa.bio. Informational only\, not i
+ nvestment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-13-zanubrutin-2@pdufa.bio
+DTSTAMP:20261213T165612Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:ONC Readout: zanubrutinib (BRUKINSA)\, SEQUOIA arm C Extended media
+ n follow-up\, ASH 2026 poster #3909
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.b
+ usinesswire.com/news/home/20261213657312/en/BeOne-Presents-Unprecedented-D
+ ata-at-ASH-2026-Demonstrating-Durable-Disease-Control-and-Deep-Responses-A
+ cross-the-CLL-Treatment-Continuum Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-14@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ONC Readout: tacabrutideg (BGB-16673) Phase 1 CaDAnCe-101 Updated s
+ afety and efficacy\, ASH 2026… (scheduled date passed\, no company resul
+ ts release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hemato
+ logy-Leadership-at-ASH-2026/ Source: pdufa.bio. Informational only\, not i
+ nvestment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-14-sonrotocla@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ONC Readout: sonrotoclax + obinutuzumab Phase 1/1b study Updated re
+ sults\, MRD-guided treatment\, ASH… (scheduled date passed\, no company 
+ results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hemato
+ logy-Leadership-at-ASH-2026/ Source: pdufa.bio. Informational only\, not i
+ nvestment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2026-12-14-tacabrutid@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ONC Readout: tacabrutideg (BGB-16673)\, CaDAnCe-101 Updated efficac
+ y and safety\, ASH 2026 poster #5636 (scheduled date passed\, no company r
+ esults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261130517964/en/BeOne-Medicines-Presents-New-Data-Reinforcing-Its-Hemato
+ logy-Leadership-at-ASH-2026/ Source: pdufa.bio. Informational only\, not i
+ nvestment advice.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_onc_2027-10-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271101
+SUMMARY:~ONC Readout: Zanubrutinib
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Nep
+ hrology. Status: Estimated. Primary source: https://clinicaltrials.gov/stu
+ dy/NCT05707377 Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/ONC
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

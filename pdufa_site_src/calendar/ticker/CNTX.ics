@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CNTX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Context Therapeutics Inc. 
+ (CNTX): FDA PDUFA goal dates and their outcomes\, readouts\, conference pr
+ esentations and advisory committees. Refreshed daily. All-day on the US Ea
+ stern date\; an entry spanning a month or quarter is known only to that wi
+ ndow. Each entry links its source. Facts only\, not investment advice. htt
+ ps://www.pdufa.bio/ticker/CNTX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_cntx_2027-06-30@pdufa.bio
+DTSTAMP:20261126T231937Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~CNTX Readout: CTIM-76 (CLDN6 x CD3 T cell engager) Phase 1a dose e
+ scalation (Q3W dosing) initial Q3W…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://www.sec.gov/Archives/edgar/data/1842952/000162828026072768/conte
+ xttherapeuticsq326ear.htm Source: pdufa.bio. Informational only\, not inve
+ stment advice.
+URL:https://www.pdufa.bio/ticker/CNTX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

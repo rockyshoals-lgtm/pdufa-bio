@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:INTS catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Intensity Therapeutics\, I
+ nc. (INTS): FDA PDUFA goal dates and their outcomes\, readouts\, conferenc
+ e presentations and advisory committees. Refreshed daily. All-day on the U
+ S Eastern date\; an entry spanning a month or quarter is known only to tha
+ t window. Each entry links its source. Facts only\, not investment advice.
+  https://www.pdufa.bio/ticker/INTS
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_ints_2026-12-10@pdufa.bio
+DTSTAMP:20261211T040813Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:INTS Readout: INT230-6\, INVINCIBLE-4-SAKK 66/22 Efficacy and safet
+ y\, first 14 patients (SABCS 2026…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://ir.in
+ tensitytherapeutics.com/news-events/press-releases/detail/136/intensity-th
+ erapeutics-inc-presents-invincible-4-study Source: pdufa.bio. Informationa
+ l only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/INTS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_ints_2027-12-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20280101
+SUMMARY:~INTS Readout: INT230-6
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT06263231 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/INTS
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

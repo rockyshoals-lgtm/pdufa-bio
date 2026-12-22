@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AIM catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for AIM ImmunoTech Inc. (AIM):
+  FDA PDUFA goal dates and their outcomes\, readouts\, conference presentat
+ ions and advisory committees. Refreshed daily. All-day on the US Eastern d
+ ate\; an entry spanning a month or quarter is known only to that window. E
+ ach entry links its source. Facts only\, not investment advice. https://ww
+ w.pdufa.bio/ticker/AIM
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_aim_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~AIM Readout: Ampligen (rintatolimod) DURIPANC Phase 2 topline (cli
+ nical benefit endpoint)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://www.globenewswire.com/news-release/2026/11/13/3402575/29489/en/a
+ im-immunotech-approaches-major-clinical-inflection-point-with-phase-2-panc
+ reatic-cancer-data-expected-q1-2027-reports-third-quarter-2026-financial-r
+ esults.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AIM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_aim_2027-04-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270501
+SUMMARY:~AIM Readout: Ampligen
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT03899987 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/AIM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_aim_2027-09-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20271001
+SUMMARY:~AIM Readout: Ampligen (rintatolimod) DURIPANC Phase 2 Survival res
+ ults analyses
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://www.globenewswire.com/news-release/2026/11/13/3402575/29489/en/a
+ im-immunotech-approaches-major-clinical-inflection-point-with-phase-2-panc
+ reatic-cancer-data-expected-q1-2027-reports-third-quarter-2026-financial-r
+ esults.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AIM
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

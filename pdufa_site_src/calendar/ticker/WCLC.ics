@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WCLC catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for IASLC World Conference on 
+ Lung Cancer (WCLC): FDA PDUFA goal dates and their outcomes\, readouts\, c
+ onference presentations and advisory committees. Refreshed daily. All-day 
+ on the US Eastern date\; an entry spanning a month or quarter is known onl
+ y to that window. Each entry links its source. Facts only\, not investment
+  advice. https://www.pdufa.bio/ticker/WCLC
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:conf_wclc_2026-09-12@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:WCLC Conference: IASLC World Conference on Lung Cancer
+DESCRIPTION:Confirmed date. Area: Oncology\, lung. Status: Ended. Source: p
+ dufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/WCLC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:conf_wclc_2027-09-11@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:WCLC Conference: IASLC World Conference on Lung Cancer
+DESCRIPTION:Confirmed date. Area: Oncology\, lung. Status: Scheduled. Sourc
+ e: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/WCLC
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EXEL catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Exelixis (EXEL): FDA PDUFA
+  goal dates and their outcomes\, readouts\, conference presentations and a
+ dvisory committees. Refreshed daily. All-day on the US Eastern date\; an e
+ ntry spanning a month or quarter is known only to that window. Each entry 
+ links its source. Facts only\, not investment advice. https://www.pdufa.bi
+ o/ticker/EXEL
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-5adb4c2c93c977a2f8a1@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:EXEL PDUFA: Zanzalintinib (XL092) + atezolizumab - (STELLAR-303)
+DESCRIPTION:Zanzalintinib (XL092) + atezolizumab - (STELLAR-303)\, Exelixis
+  (EXEL).\nFDA PDUFA goal date: March 3\, 2027.\nStatus: Upcoming.\nApplica
+ tion: NDA. Filed for: Previously treated metastatic colorectal cancer\, wi
+ th atezolizumab.\nSource for the date: https://www.sec.gov/Archives/edgar/
+ data/939767/000093976726000114/exel20260930exhibit991.htm\npdufa.bio: http
+ s://www.pdufa.bio/pdufa/EXEL-zanzalintinib\nAll-day\, on the US Eastern da
+ te. Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/EXEL-zanzalintinib
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_exel_2027-03-31@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~EXEL Readout: Zanzalintinib + nivolumab STELLAR-304 (Phase 3) Phas
+ e 3 topline
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://www.businesswire.com/news/home/20261029052392/en/Exelixis-Announ
+ ces-Third-Quarter-2026-Financial-Results-and-Provides-Corporate-Update/ So
+ urce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/EXEL
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

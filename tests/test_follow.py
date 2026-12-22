@@ -67,7 +67,7 @@ def main():
         if W.TICKER.match(t) and t not in feeds:
             fails.append(f"/calendar/ticker/{t}.ics missing")
     for t in sorted(feeds):
-        check_feed(os.path.join(W.FEED_DIR, t + ".ics"), W.feed_text(t, names.get(t, ""), events.get(t, [])), fails)
+        check_feed(os.path.join(W.FEED_DIR, t + ".ics"), W.feed_text(t, names.get(t, ""), events.get(t, []), redir.get(f"/ticker/{t}", "")), fails)
 
     # year-only rows never become a one-day entry
     year_ids = {str(r.get("id")) for r in rows if (r.get("dp") or "day") not in ("day", "month", "quarter")
@@ -99,7 +99,8 @@ def main():
         doc = io.open(f, encoding="utf-8", errors="replace").read()
         t = W.pdufa_ticker(slug, feeds) if W.TICKER_FEEDS else ""
         got = block_of(doc)
-        want = W.wrap(W.follow_strip(t, names.get(t, ""))) if t else \
+        anchored = any(a in doc for a in ("<!--ICS:E-->", "<!--MDCOPY:E-->", "<h2>Key facts</h2>"))
+        want = (W.wrap(W.follow_strip(t, names.get(t, ""))) if anchored else None) if t else \
             (f"{W.B}{W.JS}{W.E}" if "<!--ICS:E-->" in doc else None)
         if want is None and got:
             fails.append(f"/pdufa/{slug}: Follow block without a ticker feed or Add to calendar block")

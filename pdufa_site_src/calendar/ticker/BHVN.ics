@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BHVN catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Biohaven Ltd. (BHVN): FDA 
+ PDUFA goal dates and their outcomes\, readouts\, conference presentations 
+ and advisory committees. Refreshed daily. All-day on the US Eastern date\;
+  an entry spanning a month or quarter is known only to that window. Each e
+ ntry links its source. Facts only\, not investment advice. https://www.pdu
+ fa.bio/ticker/BHVN
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_bhvn_2026-09-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20261001
+SUMMARY:~BHVN Readout: Taldefgrobep Alfa (window passed\, no topline announ
+ ced)
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Met
+ abolic. Status: Window passed\, no topline announced. Primary source: http
+ s://clinicaltrials.gov/study/NCT07281495 Source: pdufa.bio. Informational 
+ only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BHVN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bhvn_2026-11-19@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:BHVN Readout: BHV-1530 (FGFR3-directed ADC) Phase 1 data\, oral pre
+ sentation at ENA 2026
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.p
+ rnewswire.com/news-releases/biohavens-novel-fgfr3-directed-adc-with-propri
+ etary-topoix-payload-bhv-1530-shows-clinical-activity-and-confirmed-respon
+ ses-in-fgfr3-altered-urothelial-and-head-and-neck-cancers-oral-presentatio
+ n-at-ena-2026-302944663.html Source: pdufa.bio. Informational only\, not i
+ nvestment advice.
+URL:https://www.pdufa.bio/ticker/BHVN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bhvn_2027-09-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20271001
+SUMMARY:~BHVN Readout: BHV-1300
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: End
+ ocrinology. Status: Estimated. Primary source: https://clinicaltrials.gov/
+ study/NCT06980649 Source: pdufa.bio. Informational only\, not investment a
+ dvice.
+URL:https://www.pdufa.bio/ticker/BHVN
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MTVA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for MetaVia Inc. (MTVA): FDA P
+ DUFA goal dates and their outcomes\, readouts\, conference presentations a
+ nd advisory committees. Refreshed daily. All-day on the US Eastern date\; 
+ an entry spanning a month or quarter is known only to that window. Each en
+ try links its source. Facts only\, not investment advice. https://www.pduf
+ a.bio/ticker/MTVA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_mtva_2026-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:MTVA Readout: DA-1726 readout
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.p
+ rnewswire.com/news-releases/metavia-announces-statistically-significant-68
+ -reduction-in-liver-fat-from-da-1726-phase-1-part-3b-interim-data-30293048
+ 7.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/MTVA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_mtva_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~MTVA Readout: DA-1726 (GLP-1/glucagon dual agonist) Phase 1 Parts 
+ 3A and 3B…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Metabolic. Status: Guided. Primary sourc
+ e: https://www.prnewswire.com/news-releases/metavia-announces-completion-o
+ f-last-patient-visit-in-extended-24-week-phase-1-part-3a-study-of-da-1726-
+ 302941712.html Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/MTVA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

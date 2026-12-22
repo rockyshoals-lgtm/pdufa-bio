@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:INBX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Inhibrx Biosciences\, Inc.
+  (INBX): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/INBX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_inbx_2026-11-20@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:INBX Readout: ozekibart (INBRX-109) + irinotecan/temozolomide Phase
+  1/2 study Updated Phase 1/2…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.prnewswire.com/news-releases/inhibrx-announces-updated-clin
+ ical-data-for-ozekibart-inbrx-109-in-ewing-sarcoma-302942893.html Source: 
+ pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/INBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_inbx_2026-11-20-ozekibart@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:INBX Readout: ozekibart (INBRX-109) ChonDRAgon (randomized Phase 2)
+  Subgroup analysis and updated PFS… (results presented Nov 20\, 2026)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Results presented Nov 2
+ 0\, 2026. Results source: https://inhibrxbiosciences.investorroom.com/imag
+ e/CTOS+2026_ChonDRAgon+Data+Update_Oral+Presentation.pdf Primary source: h
+ ttps://www.prnewswire.com/news-releases/inhibrx-announces-participation-in
+ -upcoming-scientific-conferences-302907553.html Source: pdufa.bio. Informa
+ tional only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/INBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-04766004257dd874cde2@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:INBX PDUFA: Ozekibart (INBRX-109) - conventional chondrosarcoma
+DESCRIPTION:Ozekibart (INBRX-109) - conventional chondrosarcoma\, Inhibrx B
+ iosciences\, Inc. (INBX).\nFDA PDUFA goal date: April 14\, 2027.\nStatus: 
+ Upcoming.\nApplication: BLA. Filed for: Unresectable or metastatic convent
+ ional chondrosarcoma.\nSource for the date: https://www.sec.gov/Archives/e
+ dgar/data/2007919/000200791926000033/inhibrx-20260615.htm\npdufa.bio: http
+ s://www.pdufa.bio/pdufa/INBX-ozekibart\nAll-day\, on the US Eastern date. 
+ Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/INBX-ozekibart
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_inbx_2026-10-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20330701
+DTEND;VALUE=DATE:20330801
+SUMMARY:~INBX Readout: INBRX-106
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT04198766 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/INBX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

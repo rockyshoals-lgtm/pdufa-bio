@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ONCY catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Oncolytics Biotech Inc (ON
+ CY): FDA PDUFA goal dates and their outcomes\, readouts\, conference prese
+ ntations and advisory committees. Refreshed daily. All-day on the US Easte
+ rn date\; an entry spanning a month or quarter is known only to that windo
+ w. Each entry links its source. Facts only\, not investment advice. https:
+ //www.pdufa.bio/ticker/ONCY
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_oncy_2026-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270101
+SUMMARY:~ONCY Readout: Pelareorep + atezolizumab GOBLET (Phase 1/2) Cohort 
+ 4 Final Cohort 4 results
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://www.globenewswire.com/news-release/2026/10/14/3380838/0/en/oncol
+ ytics-biotech-provides-update-on-goblet-study-clinical-data-and-final-panc
+ an-grant-payment.html Source: pdufa.bio. Informational only\, not investme
+ nt advice.
+URL:https://www.pdufa.bio/ticker/ONCY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_oncy_2026-12-31-pelareorep@pdufa.bio
+DTSTAMP:20261211T142030Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:~ONCY Readout: Pelareorep + FOLFIRI + bevacizumab REO 033 (randomiz
+ ed) Initial clinical observations
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Guided. Primary source: https://ir.oncolyticsbiotech.com/pr
+ ess_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-20
+ 27-strategic-priorities-and-clinical-milestones/ Source: pdufa.bio. Inform
+ ational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ONCY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_oncy_2027-02-28@pdufa.bio
+DTSTAMP:20261211T142846Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:~ONCY Readout: Pelareorep + FOLFIRI + bevacizumab REO 033 (randomiz
+ ed) Expanded clinical dataset
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Status: G
+ uided. Primary source: https://ir.oncolyticsbiotech.com/press_releases/onc
+ olytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-pri
+ orities-and-clinical-milestones/ Source: pdufa.bio. Informational only\, n
+ ot investment advice.
+URL:https://www.pdufa.bio/ticker/ONCY
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ENTA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Enanta Pharmaceuticals Inc
+  (ENTA): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/ENTA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_enta_2026-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~ENTA Readout: EDP-978 (oral KIT inhibitor) First-in-human Phase 1 
+ topline
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Status: Guided. Primary source: https://www.bu
+ sinesswire.com/news/home/20261116633822/en/Enanta-Pharmaceuticals-Reports-
+ Financial-Results-for-its-Fiscal-Fourth-Quarter-and-Year-Ended-September-3
+ 0-2026/ Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ENTA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_enta_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~ENTA Readout: zelicapavir LOTUS Phase 2b Topline
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Infectious. Status: Guided. Primary sour
+ ce: https://www.businesswire.com/news/home/20261116633822/en/Enanta-Pharma
+ ceuticals-Reports-Financial-Results-for-its-Fiscal-Fourth-Quarter-and-Year
+ -Ended-September-30-2026/ Source: pdufa.bio. Informational only\, not inve
+ stment advice.
+URL:https://www.pdufa.bio/ticker/ENTA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

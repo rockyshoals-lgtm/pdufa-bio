@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BAYRY catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Bayer (BAYRY): FDA PDUFA g
+ oal dates and their outcomes\, readouts\, conference presentations and adv
+ isory committees. Refreshed daily. All-day on the US Eastern date\; an ent
+ ry spanning a month or quarter is known only to that window. Each entry li
+ nks its source. Facts only\, not investment advice. https://www.pdufa.bio/
+ ticker/BAYRY
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-213a22397c567f07c16f@pdufa.bio
+DTSTAMP:20260911T155854Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:BAYRY FDA decision (Approved): HYRNUO (sevabertinib) - HER2-mutant 
+ NSCLC
+DESCRIPTION:HYRNUO (sevabertinib) - HER2-mutant NSCLC\, Bayer (BAYRY).\nFDA
+  decision: Approved. Decision date on record: September 9\, 2026. The PDUF
+ A goal date was November 2026.\nSource for the decision: https://www.acces
+ sdata.fda.gov/drugsatfda_docs/appletter/2026/219972Orig1s001ltr.pdf\npdufa
+ .bio: https://www.pdufa.bio/fda-decision/BAYRY-2026-09-09\nAll-day\, on th
+ e US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20260911T155854Z
+URL:https://www.pdufa.bio/fda-decision/BAYRY-2026-09-09
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-645cb07888093caba88c@pdufa.bio
+DTSTAMP:20260924T011541Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:BAYRY FDA decision (Approved): KERENDIA (finerenone)\, T1D-CKD
+DESCRIPTION:KERENDIA (finerenone)\, T1D-CKD\, Bayer (BAYRY).\nFDA decision:
+  Approved. Decision date on record: September 16\, 2026. No PDUFA goal dat
+ e is on record.\nSource for the decision: https://www.accessdata.fda.gov/d
+ rugsatfda_docs/appletter/2026/215341Orig1s011ltr.pdf\npdufa.bio: https://w
+ ww.pdufa.bio/fda-decision/BAYRY-2026-09-16\nAll-day\, on the US Eastern da
+ te. Facts only\, not investment advice.
+LAST-MODIFIED:20260924T011541Z
+URL:https://www.pdufa.bio/fda-decision/BAYRY-2026-09-16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-b2ac2fdd3458c954895e@pdufa.bio
+DTSTAMP:20261112T051035Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:BAYRY FDA decision (Approved): Sunharbo (asundexian) - secondary st
+ roke prevention
+DESCRIPTION:Sunharbo (asundexian) - secondary stroke prevention\, Bayer (BA
+ YRY).\nFDA decision: Approved. Decision date on record: November 9\, 2026.
+  No PDUFA goal date is on record.\nSource for the decision: https://www.fd
+ a.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibi
+ tor-help-prevent-stroke-certain-adults-high-risk\npdufa.bio: https://www.p
+ dufa.bio/fda-decision/BAYRY-2026-11-09\nAll-day\, on the US Eastern date. 
+ Facts only\, not investment advice.
+LAST-MODIFIED:20261112T051035Z
+URL:https://www.pdufa.bio/fda-decision/BAYRY-2026-11-09
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5392,6 +5392,27 @@
    ]
   },
   {
+   "source": "/calendar/ticker/:file",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "text/calendar; charset=utf-8"
+    },
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=3600"
+    },
+    {
+     "key": "Access-Control-Allow-Origin",
+     "value": "*"
+    },
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex"
+    }
+   ]
+  },
+  {
    "source": "/build-info.json",
    "headers": [
     {

@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ATOS catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Atossa Therapeutics\, Inc.
+  (ATOS): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/ATOS
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_atos_2026-12-31-x@pdufa.bio
+DTSTAMP:20261211T125643Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:ATOS Readout: (Z)-endoxifen Karisma 24-month follow-up results\, SA
+ BCS poster P3-4-08 (results released Dec 17\, 2026)
+DESCRIPTION:Confirmed date. Status: Results released Dec 17\, 2026. Results
+  source: https://www.prnewswire.com/news-releases/atossa-therapeutics-pres
+ ents-final-24-month-karisma-durability-results-at-sabcs-2026-302970619.htm
+ l Primary source: https://www.prnewswire.com/news-releases/atossa-therapeu
+ tics-announces-four-z-endoxifen-abstracts-at-the-2026-san-antonio-breast-c
+ ancer-symposium-302954759.html Source: pdufa.bio. Informational only\, not
+  investment advice.
+URL:https://www.pdufa.bio/ticker/ATOS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_atos_2026-12-31@pdufa.bio
+DTSTAMP:20261211T125643Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:ATOS Readout: (Z)-endoxifen + elagolix / (Z)-endoxifen + abemacicli
+ b I-SPY2 Phase 2 Select data\, SABCS oral RF7-2 (scheduled date passed\, n
+ o company results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.prnewswire.com/news-release
+ s/atossa-therapeutics-announces-four-z-endoxifen-abstracts-at-the-2026-san
+ -antonio-breast-cancer-symposium-302954759.html Source: pdufa.bio. Informa
+ tional only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ATOS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_atos_2027-06-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~ATOS Readout: (Z)-endoxifen + goserelin EVANGELINE Phase 2 topline
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://www.prnewswire.com/news-releases/atossa-therapeutics-reports-thi
+ rd-quarter-2026-financial-results-and-provides-a-corporate-update-30293399
+ 1.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ATOS
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

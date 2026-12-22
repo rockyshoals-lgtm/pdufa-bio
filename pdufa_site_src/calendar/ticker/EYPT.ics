@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EYPT catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for EyePoint\, Inc. (EYPT): FD
+ A PDUFA goal dates and their outcomes\, readouts\, conference presentation
+ s and advisory committees. Refreshed daily. All-day on the US Eastern date
+ \; an entry spanning a month or quarter is known only to that window. Each
+  entry links its source. Facts only\, not investment advice. https://www.p
+ dufa.bio/ticker/EYPT
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_eypt_2026-10-15@pdufa.bio
+DTSTAMP:20261127T025305Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:EYPT Readout: EYP-1901
+DESCRIPTION:Confirmed date. Area: Ophthalmology. Status: Reported. Primary 
+ source: https://www.sec.gov/Archives/edgar/data/1314102/000119312526424644
+ /eypt-ex99_1.htm Source: pdufa.bio. Informational only\, not investment ad
+ vice.
+URL:https://www.pdufa.bio/ticker/EYPT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_eypt_2027-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20280101
+SUMMARY:~EYPT Readout: DURAVYU (vorolanib intravitreal insert\, EYP-1901) C
+ OMO and CAPRI Phase 3 topline…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Ophthalmology. Status: Guided. Primary s
+ ource: https://www.globenewswire.com/news-release/2026/11/12/3401419/0/en/
+ eyepoint-reports-third-quarter-2026-financial-results-and-provides-recent-
+ corporate-developments.html Source: pdufa.bio. Informational only\, not in
+ vestment advice.
+URL:https://www.pdufa.bio/ticker/EYPT
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

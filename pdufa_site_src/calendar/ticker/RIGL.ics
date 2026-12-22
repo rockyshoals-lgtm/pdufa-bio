@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RIGL catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Rigel Pharmaceuticals\, In
+ c. (RIGL): FDA PDUFA goal dates and their outcomes\, readouts\, conference
+  presentations and advisory committees. Refreshed daily. All-day on the US
+  Eastern date\; an entry spanning a month or quarter is known only to that
+  window. Each entry links its source. Facts only\, not investment advice. 
+ https://www.pdufa.bio/ticker/RIGL
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_rigl_2026-12-10@pdufa.bio
+DTSTAMP:20261209T160637Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:RIGL Readout: vepdegestrant (VEPPANU) VERITAC Phase 1/2 (Phase 2 ex
+ pansion cohort) new data\, SABCS…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.prnewswire.com/news-releases/rigel-presents-new-clinical-da
+ ta-highlighting-the-potential-of-veppanu-vepdegestrant-following-prior-ser
+ d-treatment-and-as-combination-therapy-with-palbociclib-at-sabcs-2026-3029
+ 61253.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/RIGL
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_rigl_2026-12-10-vepdegestr@pdufa.bio
+DTSTAMP:20261209T160637Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:RIGL Readout: vepdegestrant (VEPPANU) + palbociclib Phase 1b combin
+ ation cohort Final safety and…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.p
+ rnewswire.com/news-releases/rigel-presents-new-clinical-data-highlighting-
+ the-potential-of-veppanu-vepdegestrant-following-prior-serd-treatment-and-
+ as-combination-therapy-with-palbociclib-at-sabcs-2026-302961253.html Sourc
+ e: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/RIGL
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_rigl_2026-12-11@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:RIGL Readout: vepdegestrant (VEPPANU) Phase 3 VERITAC-2 (explorator
+ y ctDNA analysis) Baseline ctDNA… (scheduled date passed\, no company re
+ sults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.prnewswire.com/news-release
+ s/rigel-to-present-new-data-for-veppanu-vepdegestrant-in-patients-with-erh
+ er2--esr1-mutated-advanced-or-metastatic-breast-cancer-at-sabcs-2026-30294
+ 8831.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/RIGL
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_rigl_2026-12-12@pdufa.bio
+DTSTAMP:20261213T012200Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:RIGL Readout: R289 (dual IRAK 1/4 inhibitor) Phase 1b dose escalati
+ on/dose expansion study Phase 1b…
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://www.rigel.com/investors/news-events/press-releases/detail/456
+ /rigel-presents-updated-data-from-the-ongoing-phase-1b-study Source: pdufa
+ .bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/RIGL
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_rigl_2026-12-14@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:RIGL Readout: fostamatinib (TAVALISSE)\, Long-term extension trial 
+ (open-label) Hemoglobin responses in… (scheduled date passed\, no compan
+ y results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.prnewswire.com/news-release
+ s/rigel-announces-oral-presentation-of-phase-1b-data-for-r289-in-patients-
+ with-lower-risk-mds-at-the-68th-american-society-of-hematology-annual-meet
+ ing-and-exposition-302929341.html Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/RIGL
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

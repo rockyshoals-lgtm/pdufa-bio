@@ -1,0 +1,178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MRK catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Merck & Co.\, Inc. (MRK): 
+ FDA PDUFA goal dates and their outcomes\, readouts\, conference presentati
+ ons and advisory committees. Refreshed daily. All-day on the US Eastern da
+ te\; an entry spanning a month or quarter is known only to that window. Ea
+ ch entry links its source. Facts only\, not investment advice. https://www
+ .pdufa.bio/ticker/MRK
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-477cc93467ddd2c841b1@pdufa.bio
+DTSTAMP:20260924T003034Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:MRK FDA decision (Approved): WINREVAIR (sotatercept-csrk) - (HYPERI
+ ON)
+DESCRIPTION:WINREVAIR (sotatercept-csrk) - (HYPERION)\, Merck & Co.\, Inc. 
+ (MRK).\nFDA decision: Approved. Decision date on record: September 22\, 20
+ 26. The PDUFA goal date was September 21\, 2026.\nSource for the decision:
+  https://www.merck.com/news/u-s-fda-approves-update-to-the-label-for-winre
+ vair-sotatercept-csrk-to-include-data-from-the-phase-3-hyperion-trial-eval
+ uating-adults-recently-diagnosed-with-pulmonary-arterial-hypertensio/\nSou
+ rce for the date: https://www.sec.gov/Archives/edgar/data/310158/000031015
+ 826000212/mrk-20260630.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/
+ MRK-2026-09-22\nAll-day\, on the US Eastern date. Facts only\, not investm
+ ent advice.
+LAST-MODIFIED:20260924T003034Z
+URL:https://www.pdufa.bio/fda-decision/MRK-2026-09-22
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-63cc1f523bdec8d3de54@pdufa.bio
+DTSTAMP:20261009T043000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:MRK PDUFA WITHDRAWN 2026-09-25 (no FDA decision): Ifinatamab deruxt
+ ecan (I-DXd)
+DESCRIPTION:Ifinatamab deruxtecan (I-DXd)\, Merck & Co.\, Inc. (MRK).\nThe 
+ application was withdrawn on September 25\, 2026\; the FDA will not act on
+  the October 10\, 2026 goal date.\nSource for the withdrawal: https://www.
+ merck.com/news/ifinatamab-deruxtecan-biologics-license-application-for-cer
+ tain-patients-with-previously-treated-extensive-stage-small-cell-lung-canc
+ er-voluntarily-withdrawn/\nSource for the date: https://www.sec.gov/Archiv
+ es/edgar/data/310158/000162828026029802/mrk-20260331.htm\npdufa.bio: https
+ ://www.pdufa.bio/pdufa/MRK-ifinatamab-deruxtecan\nAll-day\, on the US East
+ ern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261009T043000Z
+URL:https://www.pdufa.bio/pdufa/MRK-ifinatamab-deruxtecan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-3df9a992b2d077f1525e@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:MRK PDUFA: ENFLONSIA (clesrovimab) - second RSV season (SMART)
+DESCRIPTION:ENFLONSIA (clesrovimab) - second RSV season (SMART)\, Merck & C
+ o.\, Inc. (MRK).\nFDA PDUFA goal date: March 22\, 2027.\nStatus: Upcoming.
+ \nApplication: sBLA. Filed for: Prevention of RSV lower respiratory tract 
+ disease in children under 2 at increased risk\, second RSV season.\nSource
+  for the date: https://www.sec.gov/Archives/edgar/data/310158/000110465926
+ 119825/tm2628203d1_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-
+ enflonsia\nAll-day\, on the US Eastern date. Facts only\, not investment a
+ dvice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/MRK-enflonsia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-0048a396935d36664ec9@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:MRK PDUFA: IDVYNSO - treatment-naive HIV-1 (P053) and 96-week data 
+ (sNDAs)
+DESCRIPTION:IDVYNSO - treatment-naive HIV-1 (P053) and 96-week data (sNDAs)
+ \, Merck & Co.\, Inc. (MRK).\nFDA PDUFA goal date: April 22\, 2027.\nStatu
+ s: Upcoming.\nApplication: sNDA. Filed for: HIV-1 in certain treatment-nai
+ ve adults\; also 96-week data label update in certain virologically suppre
+ ssed adults.\nSource for the date: https://www.sec.gov/Archives/edgar/data
+ /310158/000110465926119825/tm2628203d1_ex99-1.htm\npdufa.bio: https://www.
+ pdufa.bio/pdufa/MRK-idvynso\nAll-day\, on the US Eastern date. Facts only\
+ , not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/MRK-idvynso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-6a9ba97f357b9582a028@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:MRK PDUFA: Sacituzumab tirumotecan (sac-TMT) - endometrial cancer (
+ TroFuse-005)
+DESCRIPTION:Sacituzumab tirumotecan (sac-TMT) - endometrial cancer (TroFuse
+ -005)\, Merck & Co.\, Inc. (MRK).\nFDA PDUFA goal date: June 15\, 2027.\nS
+ tatus: Upcoming.\nApplication: BLA. Filed for: Endometrial cancer after pl
+ atinum chemotherapy and a PD-1/PD-L1 inhibitor.\nSource for the date: http
+ s://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_
+ ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-sac-tmt\nAll-day\, 
+ on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/MRK-sac-tmt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-2c3f73693afaf3db6511@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:MRK PDUFA: KEYTRUDA and KEYTRUDA QLEX monotherapy - dMMR advanced o
+ r recurrent endometrial cancer (two sBLAs)
+DESCRIPTION:KEYTRUDA and KEYTRUDA QLEX monotherapy - dMMR advanced or recur
+ rent endometrial cancer (two sBLAs)\, Merck & Co.\, Inc. (MRK).\nFDA PDUFA
+  goal date: July 18\, 2027.\nStatus: Upcoming.\nApplication: sBLA. Filed f
+ or: Mismatch repair deficient (dMMR) advanced or recurrent endometrial can
+ cer\, monotherapy.\nSource for the date: https://www.merck.com/news/u-s-fd
+ a-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-
+ qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for
+ -certain-patien/\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-keytruda-dmmr
+ -endometrial\nAll-day\, on the US Eastern date. Facts only\, not investmen
+ t advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/MRK-keytruda-dmmr-endometrial
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_mrk_2027-02-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:~MRK Readout: Pembrolizumab
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT03407144 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/MRK
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_mrk_2027-10-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271101
+SUMMARY:~MRK Readout: MK-8527
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Inf
+ ectious. Status: Estimated. Primary source: https://clinicaltrials.gov/stu
+ dy/NCT07071623 Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/MRK
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

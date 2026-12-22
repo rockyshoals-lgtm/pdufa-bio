@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MRKR catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Marker Therapeutics\, Inc.
+  (MRKR): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/MRKR
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_mrkr_2026-12-31@pdufa.bio
+DTSTAMP:20261208T121312Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:MRKR Readout: MT-601 (neldaleucel) APOLLO (Phase 1) Additional pati
+ ent data and updated response…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/08/3417044/0/en/mark
+ er-therapeutics-reports-positive-clinical-activity-and-durability-of-respo
+ nse-in-phase-1-apollo-study-of-neldaleucel-mt-601-in-lymphoma.html Source:
+  pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/MRKR
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PBYI catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Puma Biotechnology\, Inc. 
+ (PBYI): FDA PDUFA goal dates and their outcomes\, readouts\, conference pr
+ esentations and advisory committees. Refreshed daily. All-day on the US Ea
+ stern date\; an entry spanning a month or quarter is known only to that wi
+ ndow. Each entry links its source. Facts only\, not investment advice. htt
+ ps://www.pdufa.bio/ticker/PBYI
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_pbyi_2026-12-15@pdufa.bio
+DTSTAMP:20261016T142957Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261101
+SUMMARY:~PBYI Readout: neratinib (window passed\, no topline announced)
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Window passed\, no topline announced. Primary source: https
+ ://clinicaltrials.gov/study/NCT03377387 Source: pdufa.bio. Informational o
+ nly\, not investment advice.
+URL:https://www.pdufa.bio/ticker/PBYI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_pbyi_2026-12-31@pdufa.bio
+DTSTAMP:20261211T040813Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:PBYI Readout: alisertib (+ endocrine treatment) ALISCA-Breast1 (Pha
+ se II) Updated Phase II data…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.sec.gov/Archives/edgar/data/1401667/000143774926039301/ex_1
+ 056381.htm Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/PBYI
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

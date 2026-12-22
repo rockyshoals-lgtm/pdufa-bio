@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SNY catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Sanofi (SNY): FDA PDUFA go
+ al dates and their outcomes\, readouts\, conference presentations and advi
+ sory committees. Refreshed daily. All-day on the US Eastern date\; an entr
+ y spanning a month or quarter is known only to that window. Each entry lin
+ ks its source. Facts only\, not investment advice. https://www.pdufa.bio/t
+ icker/SNY
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_sny_2026-10-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261101
+SUMMARY:~SNY Readout: Venglustat (LEAP Phase 2\, Gaucher type 3) (window pa
+ ssed\, no topline announced)
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Rar
+ e disease. Status: Window passed\, no topline announced. Primary source: h
+ ttps://clinicaltrials.gov/study/NCT02843035 Source: pdufa.bio. Information
+ al only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SNY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_sny_2026-12-15@pdufa.bio
+DTSTAMP:20261211T150004Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270701
+SUMMARY:~SNY Readout: Rilzabrutinib
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Nep
+ hrology. Status: Estimated. Primary source: https://clinicaltrials.gov/stu
+ dy/NCT06500702 Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/SNY
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

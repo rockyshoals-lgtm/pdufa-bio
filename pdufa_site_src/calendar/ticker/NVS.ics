@@ -1,0 +1,286 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NVS catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Novartis Ag (NVS): FDA PDU
+ FA goal dates and their outcomes\, readouts\, conference presentations and
+  advisory committees. Refreshed daily. All-day on the US Eastern date\; an
+  entry spanning a month or quarter is known only to that window. Each entr
+ y links its source. Facts only\, not investment advice. https://www.pdufa.
+ bio/ticker/NVS
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-c79283fc7a58339aaf21@pdufa.bio
+DTSTAMP:20261010T161322Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:NVS FDA decision (Approved): Rhapsido (remibrutinib) - symptomatic 
+ dermographism
+DESCRIPTION:Rhapsido (remibrutinib) - symptomatic dermographism\, Novartis 
+ Ag (NVS).\nFDA decision: Approved. Decision date on record: October 6\, 20
+ 26. No PDUFA goal date is on record.\nSource for the decision: https://www
+ .accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&Appl
+ No=218436\npdufa.bio: https://www.pdufa.bio/fda-decision/NVS-2026-10-06\nA
+ ll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261010T161322Z
+URL:https://www.pdufa.bio/fda-decision/NVS-2026-10-06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-a9a6b40c50e8ad2f64d7@pdufa.bio
+DTSTAMP:20261215T222047Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:NVS FDA decision (Approved): Khondaya (ianalumab-bdux) - severe Sj
+ ögren's disease
+DESCRIPTION:Khondaya (ianalumab-bdux) - severe Sjögren's disease\, Novarti
+ s Ag (NVS).\nFDA decision: Approved. Decision date on record: December 15\
+ , 2026. No PDUFA goal date is on record.\nSource for the decision: https:/
+ /www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-
+ severe-sjogrens-disease-chronic-autoimmune-condition\npdufa.bio: https://w
+ ww.pdufa.bio/fda-decision/NVS-2026-12-15\nAll-day\, on the US Eastern date
+ . Facts only\, not investment advice.
+LAST-MODIFIED:20261215T222047Z
+URL:https://www.pdufa.bio/fda-decision/NVS-2026-12-15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-11-23@pdufa.bio
+DTSTAMP:20261211T173331Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:NVS Readout: inclisiran (Leqvio) Phase 3 ORION-4 Topline results
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.n
+ ovartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-car
+ diovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd Source: pd
+ ufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-12-31-remibrutin@pdufa.bio
+DTSTAMP:20261201T044435Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:NVS Readout: remibrutinib (Rhapsido) Phase 3 RECHARGE 1 and RECHARG
+ E 2 readout
+DESCRIPTION:Confirmed date. Area: Dermatology. Status: Reported. Outcome: R
+ ECHARGE-2 met primary endpoint\; RECHARGE-1 did not. Primary source: https
+ ://www.novartis.com/news/media-releases/novartis-reports-topline-results-f
+ rom-phase-iii-clinical-trials-rhapsido-remibrutinib-hidradenitis-suppurati
+ va-hs Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-12-08@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:NVS Readout: ribociclib (Kisqali) + NSAI Phase 3 NATALEE (biomarker
+  analysis) IHC biomarker… (scheduled date passed\, no company results re
+ lease found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-con
+ tinued-breast-cancer-leadership-at-ash-and-sabcs.html Source: pdufa.bio. I
+ nformational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-12-09@pdufa.bio
+DTSTAMP:20261126T210306Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:NVS Readout: SNV4818 first-in-human Phase 1/2 study initial clinica
+ l results\, SABCS late-breaking… (scheduled date passed\, no company res
+ ults release found)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Scheduled date passed\,
+  no company results release found. Primary source: https://www.globenewswi
+ re.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-
+ momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html Sour
+ ce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-12-09-ribociclib@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:NVS Readout: ribociclib (Kisqali) + NSAI Phase 3 NATALEE Six-year e
+ fficacy by nodal status\, SABCS… (scheduled date passed\, no company res
+ ults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-con
+ tinued-breast-cancer-leadership-at-ash-and-sabcs.html Source: pdufa.bio. I
+ nformational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-12-12@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:NVS Readout: asciminib (Scemblix) Phase 2 ASC2ESCALATE (Week 96 int
+ erim) Week 96 interim\, post-1… (scheduled date passed\, no company resu
+ lts release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-con
+ tinued-breast-cancer-leadership-at-ash-and-sabcs.html Source: pdufa.bio. I
+ nformational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-12-12-rapcabtage@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:NVS Readout: rapcabtagene autoleucel (YTB323) Phase 2 1-year follow
+ -up\, ASH 2026 poster #1922 (scheduled date passed\, no company results re
+ lease found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-con
+ tinued-breast-cancer-leadership-at-ash-and-sabcs.html Source: pdufa.bio. I
+ nformational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-12-13@pdufa.bio
+DTSTAMP:20261213T165612Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:NVS Readout: pelabresib + ruxolitinib MANIFEST-2\, Phase 3 long-ter
+ m outcomes\, ASH oral (Abstract #525)
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://www.novartis.com/news/media-releases/novartis-pelabresib-show
+ s-sustained-clinical-benefit-nearly-3-years-phase-iii-manifest-2-study-fir
+ st-line-myelofibrosis Source: pdufa.bio. Informational only\, not investme
+ nt advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-12-13-iptacopan@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:NVS Readout: iptacopan (Fabhalta) Phase 3b APPULSE-PNH 18-month fol
+ low-up\, ASH 2026 poster #3167 (scheduled date passed\, no company results
+  release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-con
+ tinued-breast-cancer-leadership-at-ash-and-sabcs.html Source: pdufa.bio. I
+ nformational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-12-13-rapcabtage@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:NVS Readout: rapcabtagene autoleucel (YTB323) Phase 2 clinical upda
+ te\, ASH 2026 poster #3690 (scheduled date passed\, no company results rel
+ ease found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-con
+ tinued-breast-cancer-leadership-at-ash-and-sabcs.html Source: pdufa.bio. I
+ nformational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-12-14@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:NVS Readout: pelabresib (DAK539) monotherapy Phase 2 MANIFEST (Arm 
+ 4) Arm 4 results\, ASH 2026 oral… (scheduled date passed\, no company re
+ sults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-con
+ tinued-breast-cancer-leadership-at-ash-and-sabcs.html Source: pdufa.bio. I
+ nformational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-12-14-asciminib@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:NVS Readout: asciminib (Scemblix)\, ASC4START Tolerability and pati
+ ent-reported outcomes\, ASH 2026… (scheduled date passed\, no company re
+ sults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-con
+ tinued-breast-cancer-leadership-at-ash-and-sabcs.html Source: pdufa.bio. I
+ nformational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-12-14-asciminib-2@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:NVS Readout: asciminib (Scemblix) Phase 2 ASC2ESCALATE (Week 96 int
+ erim) Week 96 interim\, first-line… (scheduled date passed\, no company 
+ results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-con
+ tinued-breast-cancer-leadership-at-ash-and-sabcs.html Source: pdufa.bio. I
+ nformational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-12-31-remibrutin-2@pdufa.bio
+DTSTAMP:20261220T005334Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:NVS Readout: remibrutinib (Rhapsido) Phase 3 (CSU adolescents) read
+ out
+DESCRIPTION:Confirmed date. Area: Immunology. Status: Reported. Primary sou
+ rce: https://www.novartis.com/news/media-releases/novartis-rhapsido-remibr
+ utinib-phase-iii-trial-shows-clinically-meaningful-symptom-improvement-ado
+ lescents-chronic-spontaneous-urticaria-csu Source: pdufa.bio. Informationa
+ l only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

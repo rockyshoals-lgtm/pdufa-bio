@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ECTRIMS catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Joint ACTRIMS-ECTRIMS Meet
+ ing (ECTRIMS): FDA PDUFA goal dates and their outcomes\, readouts\, confer
+ ence presentations and advisory committees. Refreshed daily. All-day on th
+ e US Eastern date\; an entry spanning a month or quarter is known only to 
+ that window. Each entry links its source. Facts only\, not investment advi
+ ce. https://www.pdufa.bio/ticker/ECTRIMS
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:conf_ectrims_2026-10-21@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:ECTRIMS Conference: Joint ACTRIMS-ECTRIMS Meeting
+DESCRIPTION:Confirmed date. Area: Multiple sclerosis. Status: Ended. Source
+ : pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/ECTRIMS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:conf_ectrims_2027-10-05@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:ECTRIMS Conference: ECTRIMS GLOBAL 2027
+DESCRIPTION:Confirmed date. Area: Multiple sclerosis. Status: Scheduled. So
+ urce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/ECTRIMS
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ADCT catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for ADC Therapeutics SA (ADCT)
+ : FDA PDUFA goal dates and their outcomes\, readouts\, conference presenta
+ tions and advisory committees. Refreshed daily. All-day on the US Eastern 
+ date\; an entry spanning a month or quarter is known only to that window. 
+ Each entry links its source. Facts only\, not investment advice. https://w
+ ww.pdufa.bio/ticker/ADCT
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_adct_2026-12-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+SUMMARY:~ADCT Readout: Loncastuximab Tesirine
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT05971251 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/ADCT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_adct_2026-12-12@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ADCT Readout: ZYNLONTA (loncastuximab tesirine) Phase 2 FIL Column 
+ (Fondazione Italiana Linfomi)… (scheduled date passed\, no company resul
+ ts release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.prnewswire.com/news-release
+ s/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-high
+ lighting-breadth-of-zynlonta-clinical-program-302928676.html Source: pdufa
+ .bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ADCT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_adct_2026-12-13@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ADCT Readout: ZYNLONTA + glofitamab LOTIS-7 (Phase 1b) Updated Phas
+ e 1b results\, oral presentation at…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.prnewswire.com/news-releases/adc-therapeutics-highlights-up
+ dated-lotis-7-results-in-relapsed-or-refractory-large-b-cell-lymphoma-and-
+ zynlonta-monotherapy-data-in-marginal-zone-lymphoma-at-ash-302966161.html 
+ Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ADCT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_adct_2026-12-14@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ADCT Readout: ZYNLONTA (loncastuximab tesirine) + rituximab LOTIS-5
+  (Phase 3) Phase 3 full results\,… (results released Dec 14\, 2026)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Results released Dec 14
+ \, 2026. Results source: https://ir.adctherapeutics.com/2026-12-14-ADC-The
+ rapeutics-Highlights-Updated-LOTIS-7-Results-in-Relapsed-or-Refractory-Lar
+ ge-B-Cell-Lymphoma-and-ZYNLONTA-R-Monotherapy-Data-in-Marginal-Zone-Lympho
+ ma-at-ASH Primary source: https://www.prnewswire.com/news-releases/adc-the
+ rapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-highlighting-
+ breadth-of-zynlonta-clinical-program-302928676.html Source: pdufa.bio. Inf
+ ormational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ADCT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_adct_2026-12-14-zynlonta@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ADCT Readout: ZYNLONTA (fixed-duration monotherapy) Multicenter Pha
+ se 2 investigator-initiated trial…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.prnewswire.com/news-releases/adc-therapeutics-highlights-up
+ dated-lotis-7-results-in-relapsed-or-refractory-large-b-cell-lymphoma-and-
+ zynlonta-monotherapy-data-in-marginal-zone-lymphoma-at-ash-302966161.html 
+ Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ADCT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_adct_2026-12-14-zynlonta-2@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ADCT Readout: ZYNLONTA (loncastuximab tesirine) Phase 2 WM-NET1 (in
+ vestigator-initiated) results\, ASH… (scheduled date passed\, no company
+  results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.prnewswire.com/news-release
+ s/adc-therapeutics-announces-abstracts-at-the-68th-ash-annual-meeting-high
+ lighting-breadth-of-zynlonta-clinical-program-302928676.html Source: pdufa
+ .bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ADCT
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IRLA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for IRulya Therapeutics Inc. (
+ formerly Quince Therapeutics\, QNCX) (IRLA): FDA PDUFA goal dates and thei
+ r outcomes\, readouts\, conference presentations and advisory committees. 
+ Refreshed daily. All-day on the US Eastern date\; an entry spanning a mont
+ h or quarter is known only to that window. Each entry links its source. Fa
+ cts only\, not investment advice. https://www.pdufa.bio/ticker/IRLA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_qncx_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~IRLA Readout: LAM-001 (inhaled rapamycin) Phase 2 data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Respiratory. Status: Guided. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/11/13/3402546/0/en/ir
+ ulya-therapeutics-provides-corporate-update-and-reports-third-quarter-2026
+ -financial-results.html Source: pdufa.bio. Informational only\, not invest
+ ment advice.
+URL:https://www.pdufa.bio/ticker/IRLA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_irla_2028-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280401
+SUMMARY:~IRLA Readout: LAM-001 (inhaled rapamycin) Phase 2b data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Respiratory. Status: Guided. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/11/13/3402546/0/en/ir
+ ulya-therapeutics-provides-corporate-update-and-reports-third-quarter-2026
+ -financial-results.html Source: pdufa.bio. Informational only\, not invest
+ ment advice.
+URL:https://www.pdufa.bio/ticker/IRLA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_irla_2028-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20281001
+DTEND;VALUE=DATE:20290101
+SUMMARY:~IRLA Readout: LAM-001 (inhaled rapamycin) Phase 2 data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Respiratory. Status: Guided. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/11/13/3402546/0/en/ir
+ ulya-therapeutics-provides-corporate-update-and-reports-third-quarter-2026
+ -financial-results.html Source: pdufa.bio. Informational only\, not invest
+ ment advice.
+URL:https://www.pdufa.bio/ticker/IRLA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

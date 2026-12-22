@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SVRA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Savara (SVRA): FDA PDUFA g
+ oal dates and their outcomes\, readouts\, conference presentations and adv
+ isory committees. Refreshed daily. All-day on the US Eastern date\; an ent
+ ry spanning a month or quarter is known only to that window. Each entry li
+ nks its source. Facts only\, not investment advice. https://www.pdufa.bio/
+ ticker/SVRA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-53a3f14cd35a752339ca@pdufa.bio
+DTSTAMP:20261123T015740Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:SVRA PDUFA: MOLBREEVI (molgramostim inhalation) - (IMPALA-2)
+DESCRIPTION:MOLBREEVI (molgramostim inhalation) - (IMPALA-2)\, Savara (SVRA
+ ).\nFDA PDUFA goal date: November 22\, 2026.\nStatus: awaiting the FDA dec
+ ision (goal date passed).\nApplication: BLA. Filed for: Autoimmune pulmona
+ ry alveolar proteinosis (autoimmune PAP).\nSource for the date: https://ww
+ w.sec.gov/Archives/edgar/data/1160308/000119312526219371/svra-20260331.htm
+ \npdufa.bio: https://www.pdufa.bio/pdufa/SVRA-molbreevi\nAll-day\, on the 
+ US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261123T015740Z
+URL:https://www.pdufa.bio/pdufa/SVRA-molbreevi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_svra_2027-06-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270701
+SUMMARY:~SVRA Readout: Molgramostim
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Oth
+ er. Status: Estimated. Primary source: https://clinicaltrials.gov/study/NC
+ T06431776 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SVRA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

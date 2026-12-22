@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ALMS catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Alumis Inc. (ALMS): FDA PD
+ UFA goal dates and their outcomes\, readouts\, conference presentations an
+ d advisory committees. Refreshed daily. All-day on the US Eastern date\; a
+ n entry spanning a month or quarter is known only to that window. Each ent
+ ry links its source. Facts only\, not investment advice. https://www.pdufa
+ .bio/ticker/ALMS
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_alms_2026-09-30@pdufa.bio
+DTSTAMP:20261012T005834Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:ALMS Readout: Envudeucitinib LUMUS Phase 2b topline (SLE)
+DESCRIPTION:Confirmed date. Area: Immunology. Status: Reported. Primary sou
+ rce: https://www.sec.gov/Archives/edgar/data/1847367/000110465926104145/tm
+ 2624540d1_ex99-2.htm Source: pdufa.bio. Informational only\, not investmen
+ t advice.
+URL:https://www.pdufa.bio/ticker/ALMS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_alms_2026-12-31@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270101
+SUMMARY:~ALMS Readout: Envudeucitinib Phase 2 (long-term) Phase 2 two-year 
+ safety data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Dermatology. Status: Guided. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/11/12/3402170/0/en/al
+ umis-reports-third-quarter-2026-financial-results-and-highlights-recent-bu
+ siness-updates.html Source: pdufa.bio. Informational only\, not investment
+  advice.
+URL:https://www.pdufa.bio/ticker/ALMS
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

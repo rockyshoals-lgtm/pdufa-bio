@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TEVA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Teva Pharmaceutical Indust
+ ries (TEVA): FDA PDUFA goal dates and their outcomes\, readouts\, conferen
+ ce presentations and advisory committees. Refreshed daily. All-day on the 
+ US Eastern date\; an entry spanning a month or quarter is known only to th
+ at window. Each entry links its source. Facts only\, not investment advice
+ . https://www.pdufa.bio/ticker/TEVA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-80dfb113c6ec9f91aefa@pdufa.bio
+DTSTAMP:20261117T055006Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:TEVA FDA decision (Approved): IGALMI (dexmedetomidine sublingual fi
+ lm) - (SERENITY At-Home)
+DESCRIPTION:IGALMI (dexmedetomidine sublingual film) - (SERENITY At-Home)\,
+  Teva Pharmaceutical Industries (TEVA).\nFDA decision: Approved. Decision 
+ date on record: November 16\, 2026. The PDUFA goal date was November 14\, 
+ 2026.\nSource for the decision: https://ir.tevapharm.com/news-and-events/p
+ ress-releases/press-release-details/2026/U-S--FDA-Approves-IGALMI-as-First
+ -At-Home-Acute-Treatment-for-Agitation-Associated-with-Schizophrenia-Schiz
+ oaffective-Disorder-or-Bipolar-I-or-II-Disorder-in-Adults/default.aspx\nSo
+ urce for the date: https://www.sec.gov/Archives/edgar/data/1720893/0001104
+ 65926061773/tm2614679d1_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/fda-d
+ ecision/TEVA-2026-11-16\nAll-day\, on the US Eastern date. Facts only\, no
+ t investment advice.
+LAST-MODIFIED:20261117T055006Z
+URL:https://www.pdufa.bio/fda-decision/TEVA-2026-11-16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_btai_2027-07-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270801
+SUMMARY:~TEVA Readout: Sublingual film containing dexmedetomidine
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: CNS
+ . Status: Estimated. Primary source: https://clinicaltrials.gov/study/NCT0
+ 5025605 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/TEVA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

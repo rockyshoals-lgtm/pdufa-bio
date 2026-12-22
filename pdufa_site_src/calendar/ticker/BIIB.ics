@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BIIB catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Biogen Inc. (BIIB): FDA PD
+ UFA goal dates and their outcomes\, readouts\, conference presentations an
+ d advisory committees. Refreshed daily. All-day on the US Eastern date\; a
+ n entry spanning a month or quarter is known only to that window. Each ent
+ ry links its source. Facts only\, not investment advice. https://www.pdufa
+ .bio/ticker/BIIB
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_biib_2026-10-15@pdufa.bio
+DTSTAMP:20261203T210030Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:BIIB Readout: Litifilimab (AMETHYST Phase 3\, cutaneous lupus)
+DESCRIPTION:Confirmed date. Area: Immunology. Status: Reported. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/12/03/3414567/0/en/bi
+ ogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-bot
+ h-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus.html Sour
+ ce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BIIB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_biib_2026-12-15-litifilima@pdufa.bio
+DTSTAMP:20261203T210030Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:BIIB Readout: litifilimab TOPAZ-1 and TOPAZ-2 (Phase 3) Phase 3 top
+ line (both studies)
+DESCRIPTION:Confirmed date. Area: Immunology. Status: Reported. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/12/03/3414567/0/en/bi
+ ogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-bot
+ h-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus.html Sour
+ ce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BIIB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_biib_2027-05-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270601
+SUMMARY:~BIIB Readout: Felzartamab
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Nep
+ hrology. Status: Estimated. Primary source: https://clinicaltrials.gov/stu
+ dy/NCT06935357 Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/BIIB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_biib_2027-09-30@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20271001
+SUMMARY:~BIIB Readout: zorevunersen EMPEROR (Phase 3) Phase 3 data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: CNS. Status: Guided. Primary source: htt
+ ps://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit
+ 991-q32026pressrele.htm Source: pdufa.bio. Informational only\, not invest
+ ment advice.
+URL:https://www.pdufa.bio/ticker/BIIB
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

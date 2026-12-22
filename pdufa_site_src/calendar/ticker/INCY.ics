@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:INCY catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Incyte Corp (INCY): FDA PD
+ UFA goal dates and their outcomes\, readouts\, conference presentations an
+ d advisory committees. Refreshed daily. All-day on the US Eastern date\; a
+ n entry spanning a month or quarter is known only to that window. Each ent
+ ry links its source. Facts only\, not investment advice. https://www.pdufa
+ .bio/ticker/INCY
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-ddccb84616365506d349@pdufa.bio
+DTSTAMP:20260927T040110Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:INCY/MIRM FDA decision (Approved): Atebrioz (zilurgisertib)
+DESCRIPTION:Atebrioz (zilurgisertib)\, Incyte Corp (INCY) and Mirum Pharmac
+ euticals\, Inc. (MIRM).\nFDA decision: Approved. Decision date on record: 
+ September 25\, 2026. The PDUFA goal date was September 26\, 2026.\nSource 
+ for the decision: https://www.fda.gov/drugs/news-events-human-drugs/fda-ap
+ proves-third-treatment-fibrodysplasia-ossificans-progressiva\nSource for t
+ he date: https://www.sec.gov/Archives/edgar/data/1759425/00017594252600003
+ 6/mirm-20260506xexx991.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/
+ INCY-2026-09-25\nAll-day\, on the US Eastern date. Facts only\, not invest
+ ment advice.
+LAST-MODIFIED:20260927T040110Z
+URL:https://www.pdufa.bio/fda-decision/INCY-2026-09-25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_incy_2026-12-31-ruxolitini@pdufa.bio
+DTSTAMP:20261126T231937Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270101
+SUMMARY:~INCY Readout: ruxolitinib cream (Opzelura) TRuE-HS1 and TRuE-HS2 P
+ hase 3 topline results
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Dermatology. Status: Guided. Primary sou
+ rce: https://www.businesswire.com/news/home/20261029846124/en/Incyte-Repor
+ ts-Third-Quarter-2026-Financial-Results-and-Provides-Business-Updates/ Sou
+ rce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/INCY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_incy_2026-10-15@pdufa.bio
+DTSTAMP:20261203T210030Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:INCY Readout: Povorcitinib (STOP-PN1/STOP-PN2\, prurigo nodularis)
+DESCRIPTION:Confirmed date. Area: Dermatology. Status: Reported. Primary so
+ urce: https://investor.incyte.com/news-releases/news-release-details/incyt
+ e-announces-positive-topline-results-phase-3-povorcitinib Source: pdufa.bi
+ o. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/INCY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_incy_2026-12-12@pdufa.bio
+DTSTAMP:20261213T012200Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:INCY Readout: INCA033989 (mutCALR antibody) Phase 1 studies ASH 202
+ 6 oral presentation\, Publication 409
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://www.businesswire.com/news/home/20261212408794/en/Incyte-Annou
+ nces-New-Data-Demonstrating-Robust-and-Sustained-Clinical-and-Molecular-Ac
+ tivity-of-INCA033989-in-Patients-with-Myelofibrosis-in-the-First-Line-Sett
+ ing Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/INCY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_incy_2026-12-12-axatilimab@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:INCY Readout: axatilimab (Niktimvo)\, AGAVE-201\, subgroup analysis
+  Clinical benefit without baseline… (scheduled date passed\, no company 
+ results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://investor.incyte.com/news-releas
+ es/news-release-details/incyte-present-new-data-highlighting-progress-acro
+ ss-its-0 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/INCY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_incy_2026-12-12-tafasitama@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:INCY Readout: tafasitamab + lenalidomide + R-CHOP Phase 3 frontMIND
+  Outcomes in partial metabolic… (scheduled date passed\, no company resu
+ lts release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://investor.incyte.com/news-releas
+ es/news-release-details/incyte-present-new-data-highlighting-progress-acro
+ ss-its-0 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/INCY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_incy_2026-12-13@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:INCY Readout: tafasitamab + lenalidomide + R-CHOP Phase 3 frontMIND
+  Clinical characteristics and… (scheduled date passed\, no company resul
+ ts release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://investor.incyte.com/news-releas
+ es/news-release-details/incyte-present-new-data-highlighting-progress-acro
+ ss-its-0 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/INCY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_incy_2026-12-13-tafasitama@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:INCY Readout: tafasitamab + lenalidomide + rituximab Phase 3 inMIND
+  (global\, randomized ) Activity in… (scheduled date passed\, no company
+  results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://investor.incyte.com/news-releas
+ es/news-release-details/incyte-present-new-data-highlighting-progress-acro
+ ss-its-0 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/INCY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_incy_2026-12-14@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:INCY Readout: latarcibart (anti-protein S antibody) Phase 1/2 open-
+ label extension study (latarcibart\,…
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://investor.incyte.com/news-releases/news-release-details/incyte
+ -presents-compelling-new-inca033989-data-demonstrating Source: pdufa.bio. 
+ Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/INCY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_incy_2026-12-14-axatilimab@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:INCY Readout: axatilimab (Niktimvo)\, AGAVE-201\, long-term efficac
+ y and safety\, ASH 2026 poster #5995 (scheduled date passed\, no company r
+ esults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://investor.incyte.com/news-releas
+ es/news-release-details/incyte-present-new-data-highlighting-progress-acro
+ ss-its-0 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/INCY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_incy_2026-12-14-inca033989@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:INCY Readout: INCA033989 (mutant CALR-specific antibody) Phase 1 st
+ udies Molecular responses\, ASH 2026…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://inves
+ tor.incyte.com/news-releases/news-release-details/incyte-presents-compelli
+ ng-new-inca033989-data-demonstrating Source: pdufa.bio. Informational only
+ \, not investment advice.
+URL:https://www.pdufa.bio/ticker/INCY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_incy_2026-12-14-inca033989-2@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:INCY Readout: INCA033989 (mutant CALR-specific antibody) Phase 1 Di
+ sease-burden improvements\, ASH 2026…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://inves
+ tor.incyte.com/news-releases/news-release-details/incyte-presents-compelli
+ ng-new-inca033989-data-demonstrating Source: pdufa.bio. Informational only
+ \, not investment advice.
+URL:https://www.pdufa.bio/ticker/INCY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_incy_2027-03-31@pdufa.bio
+DTSTAMP:20261127T025305Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~INCY Readout: axatilimab (Niktimvo) + ruxolitinib Phase 2 (axatili
+ mab + ruxolitinib) data presentation…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Immunology. Status: Guided. Primary sour
+ ce: https://www.businesswire.com/news/home/20261029846124/en/Incyte-Report
+ s-Third-Quarter-2026-Financial-Results-and-Provides-Business-Updates/ Sour
+ ce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/INCY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_incy_2026-08-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20280601
+DTEND;VALUE=DATE:20280701
+SUMMARY:~INCY Readout: Ruxolitinib
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Der
+ matology. Status: Estimated. Primary source: https://clinicaltrials.gov/st
+ udy/NCT06548360 Source: pdufa.bio. Informational only\, not investment adv
+ ice.
+URL:https://www.pdufa.bio/ticker/INCY
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

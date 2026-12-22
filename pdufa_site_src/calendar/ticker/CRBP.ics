@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CRBP catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Corbus Pharmaceuticals Hol
+ dings\, Inc. (CRBP): FDA PDUFA goal dates and their outcomes\, readouts\, 
+ conference presentations and advisory committees. Refreshed daily. All-day
+  on the US Eastern date\; an entry spanning a month or quarter is known on
+ ly to that window. Each entry links its source. Facts only\, not investmen
+ t advice. https://www.pdufa.bio/ticker/CRBP
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_crbp_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~CRBP Readout: sutantatug envedotin (CRB-701) + Keytruda Combinatio
+ n data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://www.globenewswire.com/news-release/2026/11/10/3399418/0/en/corbu
+ s-pharmaceuticals-reports-q3-2026-financial-results-and-provides-a-corpora
+ te-update.html Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/CRBP
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

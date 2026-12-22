@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KYTX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Kyverna Therapeutics\, Inc
+ . (KYTX): FDA PDUFA goal dates and their outcomes\, readouts\, conference 
+ presentations and advisory committees. Refreshed daily. All-day on the US 
+ Eastern date\; an entry spanning a month or quarter is known only to that 
+ window. Each entry links its source. Facts only\, not investment advice. h
+ ttps://www.pdufa.bio/ticker/KYTX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_kytx_2026-08-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260901
+SUMMARY:~KYTX Readout: KYV-101 KYSA-1 Phase 1 (lupus nephritis) - trial ter
+ minated
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Imm
+ unology. Status: Reported. Outcome: Trial terminated\; no readout. Primary
+  source: https://clinicaltrials.gov/study/NCT05938725 Source: pdufa.bio. I
+ nformational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/KYTX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kytx_2026-12-15@pdufa.bio
+DTSTAMP:20261211T060417Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:KYTX Readout: miv-cel (mivocabtagene autoleucel\, KYV-101)\, KYSA-8
+  registrational one-year biomarker… (results presented Dec 12\, 2026)
+DESCRIPTION:Confirmed date. Area: CNS. Status: Results presented Dec 12\, 2
+ 026. Results source: https://kyvernatx.com/wp-content/uploads/2026/12/KYSA
+ _8_Immune_Reset_ASH_2026_Poster_Final.pdf Primary source: https://onlinepr
+ ogram.hematology.org/paper-details.aspx?pid=690593 Source: pdufa.bio. Info
+ rmational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/KYTX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-e728107736f6e718edd4@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:KYTX PDUFA: miv-cel (mivocabtagene autoleucel) - stiff person syndr
+ ome (BLA)
+DESCRIPTION:miv-cel (mivocabtagene autoleucel) - stiff person syndrome (BLA
+ )\, Kyverna Therapeutics\, Inc. (KYTX).\nFDA PDUFA goal date: June 15\, 20
+ 27.\nStatus: Upcoming.\nApplication: BLA. Filed for: Stiff person syndrome
+ .\nSource for the date: https://www.globenewswire.com/news-release/2026/12
+ /15/3421575/0/en/kyverna-therapeutics-announces-fda-acceptance-and-priorit
+ y-review-of-bla-for-miv-cel-in-stiff-person-syndrome.html\npdufa.bio: http
+ s://www.pdufa.bio/pdufa/KYTX-miv-cel-stiff-person-syndrome\nAll-day\, on t
+ he US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/KYTX-miv-cel-stiff-person-syndrome
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kytx_2027-02-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:~KYTX Readout: KYV-101
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Imm
+ unology. Status: Estimated. Primary source: https://clinicaltrials.gov/stu
+ dy/NCT06152172 Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/KYTX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kytx_2027-04-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270501
+SUMMARY:~KYTX Readout: KYV-101
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: CNS
+ . Status: Estimated. Primary source: https://clinicaltrials.gov/study/NCT0
+ 6384976 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/KYTX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kytx_2027-06-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270701
+SUMMARY:~KYTX Readout: KYV101
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Imm
+ unology. Status: Estimated. Primary source: https://clinicaltrials.gov/stu
+ dy/NCT06475495 Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/KYTX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

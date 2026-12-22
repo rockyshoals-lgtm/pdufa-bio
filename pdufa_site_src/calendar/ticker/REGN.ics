@@ -1,0 +1,178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:REGN catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Regeneron Pharmaceuticals 
+ Inc. (REGN): FDA PDUFA goal dates and their outcomes\, readouts\, conferen
+ ce presentations and advisory committees. Refreshed daily. All-day on the 
+ US Eastern date\; an entry spanning a month or quarter is known only to th
+ at window. Each entry links its source. Facts only\, not investment advice
+ . https://www.pdufa.bio/ticker/REGN
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-48ebfe5ab61151f7ea6a@pdufa.bio
+DTSTAMP:20261119T011114Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:REGN FDA decision (Approved): Cemdisiran (C5 RNAi) - (NIMBLE)
+DESCRIPTION:Cemdisiran (C5 RNAi) - (NIMBLE)\, Regeneron Pharmaceuticals Inc
+ . (REGN).\nFDA decision: Approved. Decision date on record: November 18\, 
+ 2026. The PDUFA goal date was November 2026.\nSource for the decision: htt
+ ps://www.globenewswire.com/news-release/2026/11/18/3406224/0/en/livsayis-c
+ emdisiran-approved-by-the-fda-as-first-and-only-sirna-therapy-in-generaliz
+ ed-myasthenia-gravis-and-only-treatment-with-four-times-a-year-subcutaneou
+ s-dosing.html\nSource for the date: https://www.sec.gov/Archives/edgar/dat
+ a/872589/000087258926000023/exhibit991q22026.htm\npdufa.bio: https://www.p
+ dufa.bio/fda-decision/REGN-2026-11-18\nAll-day\, on the US Eastern date. F
+ acts only\, not investment advice.
+LAST-MODIFIED:20261119T011114Z
+URL:https://www.pdufa.bio/fda-decision/REGN-2026-11-18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_regn_2026-12-12@pdufa.bio
+DTSTAMP:20261126T210306Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:REGN Readout: linvoseltamab (BCMAxCD3) LINKER-AL2\, Phase 1/2 updat
+ ed trial results\, ASH oral #261 (scheduled date passed\, no company resul
+ ts release found)
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Scheduled date passed
+ \, no company results release found. Primary source: https://www.globenews
+ wire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-dat
+ a-across-malignant-and-classical-hematology-programs-at-american-society-o
+ f-hematology-ash.html Source: pdufa.bio. Informational only\, not investme
+ nt advice.
+URL:https://www.pdufa.bio/ticker/REGN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_regn_2026-12-12-linvoselta@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:REGN Readout: linvoseltamab (Lynozyfic) Phase 2 LINKER-MM1 Post-hoc
+  subgroup analysis of… (scheduled date passed\, no company results relea
+ se found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant
+ -and-classical-hematology-programs-at-american-society-of-hematology-ash.h
+ tml Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/REGN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_regn_2026-12-14@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:REGN Readout: odronextamab ELM-2\, Phase 2 primary analysis\, ASH o
+ ral #785
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://investor.regeneron.com/news-releases/news-release-details/ordsp
+ onor-odronextamab-demonstrates-high-rates-deep-and-durable Source: pdufa.b
+ io. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/REGN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_regn_2026-12-14-alncfb@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:REGN Readout: ALN-CFB (siRNA targeting complement factor B)\, First
+ -in-human\, first-in-patient study… (scheduled date passed\, no company 
+ results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant
+ -and-classical-hematology-programs-at-american-society-of-hematology-ash.h
+ tml Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/REGN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_regn_2026-12-14-cemdisiran@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:REGN Readout: cemdisiran + pozelimab Phase 3 trial\, pilot cohort (
+ vs ravulizumab) LDH normalization… (scheduled date passed\, no company r
+ esults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant
+ -and-classical-hematology-programs-at-american-society-of-hematology-ash.h
+ tml Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/REGN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_regn_2026-12-14-odronextam@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:REGN Readout: odronextamab (Ordspono) Phase 3 OLYMPIA-1 (part 1 saf
+ ety lead-in) Long-term follow-up… (scheduled date passed\, no company re
+ sults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant
+ -and-classical-hematology-programs-at-american-society-of-hematology-ash.h
+ tml Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/REGN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_regn_2026-12-14-odronextam-2@pdufa.bio
+DTSTAMP:20261202T071020Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:REGN Readout: odronextamab (Ordspono) Phase 2 ELM-2 4-year follow-u
+ p\, long-term efficacy and safety\,… (scheduled date passed\, no company
+  results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant
+ -and-classical-hematology-programs-at-american-society-of-hematology-ash.h
+ tml Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/REGN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_regn_2027-05-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270601
+SUMMARY:~REGN Readout: Ubamatamab +/- cemiplimab
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT03564340 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/REGN
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

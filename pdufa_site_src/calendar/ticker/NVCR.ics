@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NVCR catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for NovoCure Limited (NVCR): F
+ DA PDUFA goal dates and their outcomes\, readouts\, conference presentatio
+ ns and advisory committees. Refreshed daily. All-day on the US Eastern dat
+ e\; an entry spanning a month or quarter is known only to that window. Eac
+ h entry links its source. Facts only\, not investment advice. https://www.
+ pdufa.bio/ticker/NVCR
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-2935fc7b6cfbd6bcd8a5@pdufa.bio
+DTSTAMP:20261112T051035Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:NVCR FDA decision (Not approvable letter): TTFields therapy (Optune
+ ) - brain metastases from NSCLC
+DESCRIPTION:TTFields therapy (Optune) - brain metastases from NSCLC\, NovoC
+ ure Limited (NVCR).\nFDA decision: Not approvable letter. Announced on Nov
+ ember 9\, 2026\; the FDA's action day is not in a public FDA record. The P
+ DUFA goal date was Q4 2026.\nSource for the decision: https://www.sec.gov/
+ Archives/edgar/data/1645113/000164511326000085/myadecisionpr.htm\nSource f
+ or the date: https://www.sec.gov/Archives/edgar/data/0001645113/0001645113
+ 26000043/nvcr-20260331xpr.htm\npdufa.bio: https://www.pdufa.bio/fda-decisi
+ on/NVCR-2026-11-09\nAll-day\, on the US Eastern date. Facts only\, not inv
+ estment advice.
+LAST-MODIFIED:20261112T051035Z
+URL:https://www.pdufa.bio/fda-decision/NVCR-2026-11-09
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvcr_2027-08-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270901
+SUMMARY:~NVCR Readout: TTFields
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Oth
+ er. Status: Estimated. Primary source: https://clinicaltrials.gov/study/NC
+ T05764954 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVCR
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

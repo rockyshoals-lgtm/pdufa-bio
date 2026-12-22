@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BMEA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Biomea Fusion\, Inc. (BMEA
+ ): FDA PDUFA goal dates and their outcomes\, readouts\, conference present
+ ations and advisory committees. Refreshed daily. All-day on the US Eastern
+  date\; an entry spanning a month or quarter is known only to that window.
+  Each entry links its source. Facts only\, not investment advice. https://
+ www.pdufa.bio/ticker/BMEA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_bmea_2026-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:BMEA Readout: BMF-650 readout
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/10/13/3380154/0/en/biomea-fusion-announ
+ ces-phase-1-results-for-bmf-650-its-investigational-next-generation-oral-s
+ mall-molecule-glp-1-receptor-agonist.html Source: pdufa.bio. Informational
+  only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMEA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmea_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~BMEA Readout: icovamenib COVALENT-211 Phase 2 Week 26 primary endp
+ oint (HbA1c) data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Metabolic. Status: Guided. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/11/10/3400208/0/en/biom
+ ea-fusion-reports-third-quarter-2026-financial-results-and-corporate-highl
+ ights.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMEA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmea_2027-06-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~BMEA Readout: icovamenib COVALENT-212 Phase 2 Week 26 primary endp
+ oint (HbA1c) data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Metabolic. Status: Guided. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/11/10/3400208/0/en/biom
+ ea-fusion-reports-third-quarter-2026-financial-results-and-corporate-highl
+ ights.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BMEA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

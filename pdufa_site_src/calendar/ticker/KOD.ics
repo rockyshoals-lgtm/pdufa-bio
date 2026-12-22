@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KOD catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Kodiak Sciences Inc. (KOD)
+ : FDA PDUFA goal dates and their outcomes\, readouts\, conference presenta
+ tions and advisory committees. Refreshed daily. All-day on the US Eastern 
+ date\; an entry spanning a month or quarter is known only to that window. 
+ Each entry links its source. Facts only\, not investment advice. https://w
+ ww.pdufa.bio/ticker/KOD
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_kod_2026-09-30@pdufa.bio
+DTSTAMP:20261012T005834Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:KOD Readout: KSI-501 readout
+DESCRIPTION:Confirmed date. Area: Ophthalmology. Status: Reported. Outcome:
+  Met primary endpoint. Primary source: https://www.sec.gov/Archives/edgar/
+ data/1468748/000119312526403481/d185059dex991.htm Source: pdufa.bio. Infor
+ mational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/KOD
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kod_2026-12-31@pdufa.bio
+DTSTAMP:20261216T054311Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:KOD Readout: KSI-101 PEAK (Phase 3)\, Pivotal Analysis 1 Phase 3 to
+ pline (24-week primary endpoint)
+DESCRIPTION:Confirmed date. Area: Ophthalmology. Status: Reported. Primary 
+ source: https://www.prnewswire.com/news-releases/keyzelody-ksi-101-meets-p
+ rimary-and-key-secondary-endpoints-in-phase-3-peak-study-in-patients-with-
+ macular-edema-secondary-to-inflammation-mesi-demonstrating-a-potential-new
+ -intravitreal-biologic-therapy-with-a-fast-and-powe-302967743.html Source:
+  pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/KOD
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_kod_2027-06-30@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~KOD Readout: KSI-101 PEAK + PINNACLE (Phase 3)\, Pivotal Analysis 
+ 2 Phase 3 topline
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Ophthalmology. Status: Guided. Primary s
+ ource: https://www.prnewswire.com/news-releases/kodiak-sciences-announces-
+ recent-business-highlights-and-third-quarter-2026-financial-results-302938
+ 390.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/KOD
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

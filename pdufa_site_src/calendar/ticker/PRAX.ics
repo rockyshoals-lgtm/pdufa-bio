@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PRAX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Praxis Precision Medicines
+  Inc. (PRAX): FDA PDUFA goal dates and their outcomes\, readouts\, confere
+ nce presentations and advisory committees. Refreshed daily. All-day on the
+  US Eastern date\; an entry spanning a month or quarter is known only to t
+ hat window. Each entry links its source. Facts only\, not investment advic
+ e. https://www.pdufa.bio/ticker/PRAX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-3b9f025b940f27cfec3b@pdufa.bio
+DTSTAMP:20261218T161854Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:PRAX FDA decision (CRL): Relutrigine (PRAX-562) - (EMBOLD)
+DESCRIPTION:Relutrigine (PRAX-562) - (EMBOLD)\, Praxis Precision Medicines 
+ Inc. (PRAX).\nFDA decision: CRL. Decision date on record: December 15\, 20
+ 26. The PDUFA goal date was December 27\, 2026.\nSource for the decision: 
+ https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf\nApplication:
+  NDA. Filed for: SCN2A and SCN8A developmental and epileptic encephalopath
+ ies (DEEs).\nSource for the date: https://www.sec.gov/Archives/edgar/data/
+ 1689548/000168954826000069/prax-20260629.htm\npdufa.bio: https://www.pdufa
+ .bio/fda-decision/PRAX-2026-12-15\nAll-day\, on the US Eastern date. Facts
+  only\, not investment advice.
+LAST-MODIFIED:20261218T161854Z
+URL:https://www.pdufa.bio/fda-decision/PRAX-2026-12-15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_prax_2026-12-06@pdufa.bio
+DTSTAMP:20261201T063851Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:PRAX Readout: elsunersen\, EMBRAVE Part A results (AES 2026 poster 
+ 2.156) (results presented Dec 6\, 2026)
+DESCRIPTION:Confirmed date. Status: Results presented Dec 6\, 2026. Results
+  source: https://praxismedicines.com/wp-content/uploads/2026/12/AES2026_EM
+ BRAVE-Part-A-Elsu-EAP-1.pdf Primary source: https://www.globenewswire.com/
+ news-release/2026/11/30/3412442/0/en/praxis-precision-medicines-to-present
+ -clinical-and-preclinical-data-from-epilepsy-portfolio-at-2026-american-ep
+ ilepsy-society-aes-annual-meeting.html Source: pdufa.bio. Informational on
+ ly\, not investment advice.
+URL:https://www.pdufa.bio/ticker/PRAX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-239b0a98f447a34daf4b@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:PRAX PDUFA: ulixacaltamide
+DESCRIPTION:ulixacaltamide\, Praxis Precision Medicines Inc. (PRAX).\nFDA P
+ DUFA goal date: January 29\, 2027.\nStatus: Upcoming.\nApplication: NDA. F
+ iled for: Essential tremor.\nSource for the date: https://www.sec.gov/Arch
+ ives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm\npdufa.bio: 
+ https://www.pdufa.bio/pdufa/PRAX-ulixacaltamide\nAll-day\, on the US Easte
+ rn date. Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/PRAX-ulixacaltamide
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_prax_2026-12-31@pdufa.bio
+DTSTAMP:20261216T054311Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~PRAX Readout: Relutrigine\, EMERALD Topline results
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: CNS. Status: Guided. Primary source: htt
+ ps://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-pre
+ cision-medicines-provides-regulatory-and-clinical-update.html Source: pduf
+ a.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/PRAX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

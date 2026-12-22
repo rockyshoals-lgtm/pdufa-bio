@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IBRX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for ImmunityBio\, Inc. (IBRX):
+  FDA PDUFA goal dates and their outcomes\, readouts\, conference presentat
+ ions and advisory committees. Refreshed daily. All-day on the US Eastern d
+ ate\; an entry spanning a month or quarter is known only to that window. E
+ ach entry links its source. Facts only\, not investment advice. https://ww
+ w.pdufa.bio/ticker/IBRX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-9e043c5e0474347faf20@pdufa.bio
+DTSTAMP:20261016T011456Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:IBRX FDA decision (Approved): ANKTIVA (N-803) + BCG - papillary-onl
+ y BCG-unresponsive NMIBC
+DESCRIPTION:ANKTIVA (N-803) + BCG - papillary-only BCG-unresponsive NMIBC\,
+  ImmunityBio\, Inc. (IBRX).\nFDA decision: Approved. Decision date on reco
+ rd: October 14\, 2026. The PDUFA goal date was January 6\, 2027.\nSource f
+ or the decision: https://www.fda.gov/drugs/resources-information-approved-
+ drugs/fda-approves-expanded-indication-nogapendekin-alfa-inbakicept-pmln-b
+ cg-unresponsive-non-muscle\nSource for the date: https://www.sec.gov/Archi
+ ves/edgar/data/1326110/000132611026000077/ibrx-202684x8kexhibit991.htm\npd
+ ufa.bio: https://www.pdufa.bio/fda-decision/IBRX-2026-10-14\nAll-day\, on 
+ the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261016T011456Z
+URL:https://www.pdufa.bio/fda-decision/IBRX-2026-10-14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_ibrx_2026-09-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20261001
+SUMMARY:~IBRX Readout: ALT-803 (results released Nov 9\, 2026)
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Results released Nov 9\, 2026. Results source: https://www.
+ businesswire.com/news/home/20261109448906/en/ Primary source: https://clin
+ icaltrials.gov/study/NCT02138734 Source: pdufa.bio. Informational only\, n
+ ot investment advice.
+URL:https://www.pdufa.bio/ticker/IBRX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AGEN catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Agenus Inc (AGEN): FDA PDU
+ FA goal dates and their outcomes\, readouts\, conference presentations and
+  advisory committees. Refreshed daily. All-day on the US Eastern date\; an
+  entry spanning a month or quarter is known only to that window. Each entr
+ y links its source. Facts only\, not investment advice. https://www.pdufa.
+ bio/ticker/AGEN
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_agen_2026-12-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+SUMMARY:~AGEN Readout: Balstilimab
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT05205330 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/AGEN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_agen_2026-12-05@pdufa.bio
+DTSTAMP:20261208T173804Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:AGEN Readout: botensilimab + balstilimab Phase 1b (>400 patients) E
+ xpanded outcomes analysis\, ESMO…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.b
+ usinesswire.com/news/home/20261205960571/en/ Source: pdufa.bio. Informatio
+ nal only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AGEN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_agen_2027-09-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20271001
+SUMMARY:~AGEN Readout: Botensilimab
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT05608044 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/AGEN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_agen_2027-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20280101
+SUMMARY:~AGEN Readout: botensilimab + balstilimab (BOT+BAL) ROBBIN (Phase 3
+ ) Interim pathologic response…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://www.businesswire.com/news/home/20261105453521/en/Agenus-Reports-
+ Third-Quarter-2026-Results-Highlighted-by-First-Marketing-Authorizations-f
+ or-BOTBAL-and-Global-Investigator-Support-for-Phase-3-ROBBIN-Study/ Source
+ : pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AGEN
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

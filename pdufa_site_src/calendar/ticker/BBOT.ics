@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BBOT catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for BridgeBio Oncology Therape
+ utics (BBOT): FDA PDUFA goal dates and their outcomes\, readouts\, confere
+ nce presentations and advisory committees. Refreshed daily. All-day on the
+  US Eastern date\; an entry spanning a month or quarter is known only to t
+ hat window. Each entry links its source. Facts only\, not investment advic
+ e. https://www.pdufa.bio/ticker/BBOT
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_bbot_2026-12-31@pdufa.bio
+DTSTAMP:20261201T061139Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:BBOT Readout: BBO-11818\, monotherapy cohorts (trial not named in r
+ elease) BBO-11818 monotherapy data…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/11/30/3412466/0/en/brid
+ gebio-oncology-therapeutics-reports-early-clinical-activity-for-bbo-11818-
+ and-bbo-10203-advancing-ras-pathway-combination-development-strategy.html 
+ Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BBOT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bbot_2026-12-31-bbo10203@pdufa.bio
+DTSTAMP:20261201T044435Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:BBOT Readout: BBO-10203 Phase 1 (monotherapy cohorts) data update
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/11/30/3412466/0/en/brid
+ gebio-oncology-therapeutics-reports-early-clinical-activity-for-bbo-11818-
+ and-bbo-10203-advancing-ras-pathway-combination-development-strategy.html 
+ Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BBOT
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

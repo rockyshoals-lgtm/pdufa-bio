@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NTLA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Intellia Therapeutics\, In
+ c. (NTLA): FDA PDUFA goal dates and their outcomes\, readouts\, conference
+  presentations and advisory committees. Refreshed daily. All-day on the US
+  Eastern date\; an entry spanning a month or quarter is known only to that
+  window. Each entry links its source. Facts only\, not investment advice. 
+ https://www.pdufa.bio/ticker/NTLA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_ntla_2026-11-18@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:NTLA Readout: nexiguran ziclumeran (nex-z) Phase 1 clinical trial (
+ long-term follow-up) Phase 1… (results presented Nov 18\, 2026)
+DESCRIPTION:Confirmed date. Area: Rare disease. Status: Results presented N
+ ov 18\, 2026. Results source: https://www.intelliatx.com/wp-content/upload
+ s/ISA-2026-Nex-z-3Y-PN-LTFU_Pos_16Nov26b_Corporate-Site.pdf Primary source
+ : https://www.globenewswire.com/news-release/2026/11/03/3394179/0/en/intel
+ lia-therapeutics-announces-upcoming-nexiguran-ziclumeran-nex-z-medical-con
+ gress-presentations.html Source: pdufa.bio. Informational only\, not inves
+ tment advice.
+URL:https://www.pdufa.bio/ticker/NTLA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-2b0aca3ac7a82076ece2@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:NTLA PDUFA: Lonvoguran ziclumeran (lonvo-z) - hereditary angioedema
+DESCRIPTION:Lonvoguran ziclumeran (lonvo-z) - hereditary angioedema\, Intel
+ lia Therapeutics\, Inc. (NTLA).\nFDA PDUFA goal date: March 10\, 2027.\nSt
+ atus: Upcoming.\nApplication: BLA. Filed for: Hereditary angioedema (HAE).
+ \nSource for the date: https://www.sec.gov/Archives/edgar/data/1652130/000
+ 119312526385194/ntla-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/NT
+ LA-lonvo-z\nAll-day\, on the US Eastern date. Facts only\, not investment 
+ advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/NTLA-lonvo-z
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

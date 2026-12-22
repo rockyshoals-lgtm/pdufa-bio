@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:XFOR catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for X4 Pharmaceuticals\, Inc. 
+ (XFOR): FDA PDUFA goal dates and their outcomes\, readouts\, conference pr
+ esentations and advisory committees. Refreshed daily. All-day on the US Ea
+ stern date\; an entry spanning a month or quarter is known only to that wi
+ ndow. Each entry links its source. Facts only\, not investment advice. htt
+ ps://www.pdufa.bio/ticker/XFOR
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_xfor_2028-03-31@pdufa.bio
+DTSTAMP:20261126T210956Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280401
+SUMMARY:~XFOR Readout: mavorixafor 4WARD global Phase 3 topline data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Hematology. Status: Guided. Primary sour
+ ce: https://www.globenewswire.com/news-release/2026/11/04/3395871/0/en/x4-
+ pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-
+ corporate-update.html Source: pdufa.bio. Informational only\, not investme
+ nt advice.
+URL:https://www.pdufa.bio/ticker/XFOR
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_xfor_2028-03-31-mavorixafo@pdufa.bio
+DTSTAMP:20261126T210956Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280401
+SUMMARY:~XFOR Readout: mavorixafor 4STEPS Phase 2b topline data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Hematology. Status: Guided. Primary sour
+ ce: https://www.globenewswire.com/news-release/2026/11/04/3395871/0/en/x4-
+ pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-
+ corporate-update.html Source: pdufa.bio. Informational only\, not investme
+ nt advice.
+URL:https://www.pdufa.bio/ticker/XFOR
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

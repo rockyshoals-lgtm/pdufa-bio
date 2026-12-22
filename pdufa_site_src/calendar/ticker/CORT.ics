@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORT catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Corcept Therapeutics Inc (
+ CORT): FDA PDUFA goal dates and their outcomes\, readouts\, conference pre
+ sentations and advisory committees. Refreshed daily. All-day on the US Eas
+ tern date\; an entry spanning a month or quarter is known only to that win
+ dow. Each entry links its source. Facts only\, not investment advice. http
+ s://www.pdufa.bio/ticker/CORT
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-5142e3ef386b424921f7@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:CORT PDUFA: Relacorilant - (GRACE resubmission)
+DESCRIPTION:Relacorilant - (GRACE resubmission)\, Corcept Therapeutics Inc 
+ (CORT).\nFDA PDUFA goal date: March 17\, 2027.\nStatus: Upcoming.\nApplica
+ tion: NDA. Filed for: Cushing's syndrome.\nSource for the date: https://ir
+ .corcept.com/news-releases/news-release-details/corcept-receives-extension
+ -fda-review-period-its-new-drug\npdufa.bio: https://www.pdufa.bio/pdufa/CO
+ RT-relacorilant\nAll-day\, on the US Eastern date. Facts only\, not invest
+ ment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/CORT-relacorilant
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

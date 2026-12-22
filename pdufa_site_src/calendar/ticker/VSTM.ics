@@ -1,0 +1,154 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VSTM catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Verastem\, Inc. (VSTM): FD
+ A PDUFA goal dates and their outcomes\, readouts\, conference presentation
+ s and advisory committees. Refreshed daily. All-day on the US Eastern date
+ \; an entry spanning a month or quarter is known only to that window. Each
+  entry links its source. Facts only\, not investment advice. https://www.p
+ dufa.bio/ticker/VSTM
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_vstm_2026-08-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260901
+SUMMARY:~VSTM Readout: avutometinib (window passed\, no topline announced)
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Window passed\, no topline announced. Primary source: https
+ ://clinicaltrials.gov/study/NCT05669482 Source: pdufa.bio. Informational o
+ nly\, not investment advice.
+URL:https://www.pdufa.bio/ticker/VSTM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_vstm_2026-12-05@pdufa.bio
+DTSTAMP:20261206T210721Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:VSTM Readout: VS-7375 (oral KRAS G12D ON/OFF inhibitor) TARGET-D-10
+ 1 (Phase 1/2) Updated Phase 1/2…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://investor.verastem.com/news-releases/news-release-details/vs-737
+ 5-potential-best-class-oral-kras-g12d-inhibitor Source: pdufa.bio. Informa
+ tional only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/VSTM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-e29d1b4425f534b44801@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:VSTM PDUFA: AVMAPKI FAKZYNJA CO-PACK blister pack (NDA)
+DESCRIPTION:AVMAPKI FAKZYNJA CO-PACK blister pack (NDA)\, Verastem\, Inc. (
+ VSTM).\nFDA PDUFA goal date: February 7\, 2027.\nStatus: Upcoming.\nApplic
+ ation: NDA. Filed for: New blister pack of the AVMAPKI FAKZYNJA co-pack\, 
+ marketed for KRAS-mutated recurrent LGSOC\; NDA indication not stated.\nSo
+ urce for the date: https://www.sec.gov/Archives/edgar/data/1526119/0001104
+ 65926123386/tm2628982d2_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa
+ /VSTM-avmapki-fakzynja-blister-pack\nAll-day\, on the US Eastern date. Fac
+ ts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/VSTM-avmapki-fakzynja-blister-pack
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_vstm_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~VSTM Readout: VS-7375 TARGET-D 101 (mCRC cohort) Mature data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://www.businesswire.com/news/home/20261105389426/en/Verastem-Oncolo
+ gy-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Busi
+ ness-Updates/ Source: pdufa.bio. Informational only\, not investment advic
+ e.
+URL:https://www.pdufa.bio/ticker/VSTM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_vstm_2027-01-22@pdufa.bio
+DTSTAMP:20261216T070528Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:VSTM Readout: VS-7375 Phase 1/2 TARGET-D 101 Updated data\, 2027 AS
+ CO GI late-breaking rapid oral…
+DESCRIPTION:Confirmed date. Status: Guided. Primary source: https://investo
+ r.verastem.com/news-releases/news-release-details/verastem-oncology-presen
+ t-updated-data-2027-asco-gi-symposium Source: pdufa.bio. Informational onl
+ y\, not investment advice.
+URL:https://www.pdufa.bio/ticker/VSTM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_vstm_2027-01-22-avutometin@pdufa.bio
+DTSTAMP:20261216T070528Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:VSTM Readout: avutometinib + defactinib + gemcitabine/nab-paclitaxe
+ l\, RAMP 205 Data\, 2027 ASCO GI…
+DESCRIPTION:Confirmed date. Status: Guided. Primary source: https://investo
+ r.verastem.com/news-releases/news-release-details/verastem-oncology-presen
+ t-updated-data-2027-asco-gi-symposium Source: pdufa.bio. Informational onl
+ y\, not investment advice.
+URL:https://www.pdufa.bio/ticker/VSTM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_vstm_2027-06-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~VSTM Readout: VS-7375 (oral KRAS G12D ON/OFF inhibitor) TARGET-D 2
+ 01 (Phase 2) Initial Phase 2 data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://www.businesswire.com/news/home/20261105389426/en/Verastem-Oncolo
+ gy-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Busi
+ ness-Updates/ Source: pdufa.bio. Informational only\, not investment advic
+ e.
+URL:https://www.pdufa.bio/ticker/VSTM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_vstm_2027-06-30-vs7375@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~VSTM Readout: VS-7375 + gemcitabine/nab-paclitaxel 1L mPDAC combin
+ ation cohort (trial not named in…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://www.businesswire.com/news/home/20261105389426/en/Verastem-Oncolo
+ gy-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Busi
+ ness-Updates/ Source: pdufa.bio. Informational only\, not investment advic
+ e.
+URL:https://www.pdufa.bio/ticker/VSTM
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
