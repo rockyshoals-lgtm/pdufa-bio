@@ -201,7 +201,7 @@ JS = ("<script>(function(){if(window.__pdfw)return;window.__pdfw=1;document.addE
       "var a=e.target&&e.target.closest?e.target.closest('a[data-fw],.icsb a'):null;if(!a||typeof gtag!=='function')"
       "return;var k=a.getAttribute('data-fw');var h=a.getAttribute('href')||'';if(!k){k=/event\\.ics$/.test(h)?"
       "'event_ics':/calendar\\/r\\?cid=/.test(h)?'all_google':/^webcal:/.test(h)?'all_webcal':'event_google';}"
-      "var p=location.pathname.split('/')[1]||'home';var n=/^next_/.test(k)?'whats_next_click':'calendar_follow';"
+      "var p=location.pathname.split('/')[1]||'home';var n=/^next_/.test(k)?'whats_next_click':/_email$/.test(k)?'alerts_click':'calendar_follow';"
       "gtag('event',n,{follow_kind:k,ticker:a.getAttribute('data-t')||'',page_type:p});},true);})();</script>")
 
 
@@ -212,7 +212,7 @@ def strip_html(s):
 def follow_strip(t, company):
     nt = '<span class="pdfw-sr"> (opens in a new tab)</span>'
     te = html.escape(t)
-    note = (f"Free, no sign-up. {te}'s catalysts on pdufa.bio with a day, month or quarter (FDA goal dates and "
+    note = (f"Calendar feeds are free, with no sign-up. {te}'s catalysts on pdufa.bio with a day, month or quarter (FDA goal dates and "
             f"outcomes, readouts, conferences) appear in your calendar and stay current when a date moves or a decision "
             f"comes in; one known only to a year is added once a month or day is announced. Calendar apps refresh "
             f"subscriptions on their own schedule, and Google can take a day or longer.")
@@ -224,7 +224,23 @@ def follow_strip(t, company):
             f'data-t="{te}">Follow {te} in Google Calendar{nt}</a>'
             f'<a href="{BASE}{feed_path(t)}" type="text/calendar" data-fw="ticker_https" data-t="{te}">'
             f'Feed link (to paste in any calendar)</a>'
-            f'<span class="pdfw-n">{note}</span></div>')
+            + (f'<a href="/alerts?t={te}" data-fw="ticker_email" data-t="{te}">Email me {te} FDA decisions</a>'
+               if alerts_open() and t in EMAILABLE else '')
+            + f'<span class="pdfw-n">{note}</span></div>')
+
+
+# Tickers with an upcoming FDA goal date: the only ones whose Follow strip offers decision emails, since the sender
+# mails what the news watch posts for the goal dates coming up soonest (2026-12-22 red team). Set in main().
+EMAILABLE = set()
+
+
+def alerts_open():
+    """Public email alerts are open (alerts_launch.json, build_alerts_pages.py): the strip offers them too."""
+    try:
+        import build_alerts_pages as A
+        return A.is_open()
+    except Exception:  # noqa: BLE001
+        return False
 
 
 def pdufa_strip():
@@ -403,6 +419,8 @@ def main(dry=False):
     redir = redirects()
     names = company_of(rows)
     events = feed_events(rows, today)
+    EMAILABLE.clear()
+    EMAILABLE.update(str(r.get("t") or "").upper() for r in rows if r.get("type") == "PDUFA" and is_next(r, today))
 
     # 1. feeds: every hub ticker, every ticker with an entry, and every feed already written (never removed)
     existing = {os.path.basename(f)[:-4] for f in glob.glob(os.path.join(FEED_DIR, "*.ics"))}

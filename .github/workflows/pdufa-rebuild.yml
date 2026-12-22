@@ -1400,6 +1400,13 @@ jobs:
       - name: "Internal links skip redirects (one hop at most)"
         run: python unredirect_internal_links.py
 
+      # 2026-12-22 (David: "Get them ready"): the public email alert pages (/alerts sign-up with optional tickers, /terms)
+      # exist only while alerts_launch.json says open with every sender detail filled in; closed, nothing is written and
+      # any page it wrote before is taken out. Before the sitemap, so it lists them; the analytics step later tags them and adds the
+      # alerts section to /privacy. Guard: tests/test_alerts_pages.py.
+      - name: "Email alert pages, from alerts_launch.json (closed until David says yes)"
+        run: python build_alerts_pages.py
+
       - name: Regenerate sitemap after normalisers (picks up newly indexable pages)
         run: python build_sitemap.py
 

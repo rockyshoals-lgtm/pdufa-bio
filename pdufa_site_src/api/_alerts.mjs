@@ -39,7 +39,31 @@ export function checkUnsub(id, tok) {
 }
 export const unsubUrl = id => `${SITE}/api/alerts/unsubscribe?id=${id}&t=${unsubToken(id)}`;
 
-export const FREQS = ['weekly', 'decisions'];   // weekly digest; or decision-day emails too
+export const FREQS = ['weekly', 'decisions'];   // weekly digest (no sender yet); decision-day emails
+
+// 2026-12-22 (David: single-event decision alerts): a reader may ask for decision-day emails for some tickers only.
+// Empty list = every decision. At most 25 tickers, each as pdufa.bio writes them (MLYS, RHHBY, BRK.B).
+export const MAX_TICKERS = 25;
+/** {tickers, bad}: the tickers asked for, upper-cased and deduplicated, or the first token that is not a ticker
+ *  pdufa.bio tracks (known: a Set of tickers) so the reader is told, never silently moved to "every decision".
+ *  More than MAX_TICKERS gives bad: 'too_many'. */
+export function parseTickers(v, known) {
+  const raw = Array.isArray(v) ? v.map(String) : String(v || '').split(/[\s,;/]+/);
+  const tickers = [];
+  for (const x of raw) {
+    const t = String(x || '').trim().toUpperCase().replace(/^\$/, '').replace(/\.$/, '');
+    if (!t) continue;
+    if (!/^[A-Z0-9][A-Z0-9.]{0,9}$/.test(t) || (known && !known.has(t))) return { tickers: [], bad: t.slice(0, 20) };
+    if (!tickers.includes(t)) tickers.push(t);
+    if (tickers.length > MAX_TICKERS) return { tickers: [], bad: 'too_many' };
+  }
+  return { tickers, bad: null };
+}
+// Does a post about `ticker` (one ticker, or co-sponsors joined by '/') go to a reader who asked for `want`?
+export function wantsTicker(want, ticker) {
+  if (!Array.isArray(want) || !want.length) return true;
+  return String(ticker || '').toUpperCase().split(/[\/,\s]+/).some(t => t && want.includes(t));
+}
 
 export async function sendMail({ to, subject, html, text, headers }) {
   const r = await fetch('https://api.resend.com/emails', {

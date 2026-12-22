@@ -29,7 +29,17 @@ BAD = re.compile(r'mailto:|[A-Za-z0-9._%+-]+@pdufa\.bio|type="email"')
 
 def main():
     hits = []
+    # 2026-12-22: once public email alerts open (alerts_launch.json), the sign-up form, the terms and the privacy page
+    # name the operator's contact address on purpose; everywhere else stays as before.
+    sys.path.insert(0, HERE)
+    try:
+        import build_alerts_pages as A
+        allowed = {os.path.join(SITE, x, "index.html") for x in ("alerts", "terms", "privacy")} if A.is_open() else set()
+    except Exception:  # noqa: BLE001
+        allowed = set()
     for p in glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True):
+        if p in allowed:
+            continue
         doc = open(p, encoding="utf-8", errors="replace").read()
         for m in BAD.finditer(doc):
             rel = "/" + os.path.relpath(p, SITE).replace("\\", "/")

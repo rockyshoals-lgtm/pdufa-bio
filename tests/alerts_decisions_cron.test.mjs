@@ -129,3 +129,28 @@ test('switched off: no store read and no mail', () => {
     assert.equal(r.status, 0, r.stderr); assert.deepEqual(JSON.parse(r.stdout), { ok: true, off: true });
   }
 });
+
+test('single-event alerts: a reader who picked tickers gets only their decisions (2026-12-22)', async () => {
+  reset(); process.env.ALERTS_POSTAL_ADDRESS = 'p';
+  for (const [e, t] of [['all@example.com', undefined], ['vnda@example.com', ['VNDA']], ['mlys@example.com', ['MLYS', 'GILD']], ['empty@example.com', []]]) {
+    db.set('alerts:sub:' + id(e), JSON.stringify({ email: e, freq: 'decisions', ...(t ? { tickers: t } : {}) })); smem('alerts:list:decisions').add(id(e));
+  }
+  await run();
+  assert.equal(calls.length, 1);
+  assert.deepEqual(calls[0].mails.map(m => m.to[0]).sort(), ['all@example.com', 'empty@example.com', 'vnda@example.com']);
+});
+
+test('parseTickers and wantsTicker', async () => {
+  const { parseTickers, wantsTicker, MAX_TICKERS } = await import('../pdufa_site_src/api/_alerts.mjs');
+  assert.deepEqual(parseTickers(' mlys, $gild;MLYS  brk.b '), { tickers: ['MLYS', 'GILD', 'BRK.B'], bad: null });
+  assert.deepEqual(parseTickers('mlys/gild'), { tickers: ['MLYS', 'GILD'], bad: null });
+  assert.deepEqual(parseTickers('$MLYS.'), { tickers: ['MLYS'], bad: null });
+  assert.equal(parseTickers('BRK-B').bad, 'BRK-B', 'an unreadable token is reported, never read as every decision');
+  assert.equal(parseTickers('MLYS Madrigal', new Set(['MLYS'])).bad, 'MADRIGAL', 'an untracked ticker is reported');
+  assert.deepEqual(parseTickers(undefined), { tickers: [], bad: null });
+  assert.equal(parseTickers(Array.from({ length: MAX_TICKERS + 1 }, (_, i) => 'T' + i)).bad, 'too_many');
+  assert.equal(wantsTicker([], 'VNDA'), true);
+  assert.equal(wantsTicker(undefined, 'VNDA'), true);
+  assert.equal(wantsTicker(['IRD'], 'IRD/VTRS'), true);
+  assert.equal(wantsTicker(['MLYS'], 'VNDA'), false);
+});
