@@ -370,6 +370,32 @@ def _listing():
     return {k: v for k, v in d.items() if not k.startswith('_') and isinstance(v, dict) and v.get('current')}
 
 
+_ANN = None
+
+
+def _announced_crls():
+    """{ticker: [company-announced CRL records]} that are NOT already one of the tracked decisions (2026-12-22).
+
+    crl_company_announced.json (red-teamed against each company's own release or filing) feeds /crl and its day pages
+    but no hub, so /ticker/RDY never named Dr. Reddy's DRL_AB letter (Dec 18, disclosed Dec 19). A record that
+    build_crl_months.match_all() pairs with a tracked decision is left out here, because the decision history above
+    already lists that letter; only records with a ticker are shown. Newest first."""
+    global _ANN
+    if _ANN is None:
+        _ANN = collections.defaultdict(list)
+        try:
+            import build_crl_months as C
+            ann = C.announced()
+            ours, _ = C.tracked()
+            thref = C.match_all(ann, [o for v in ours.values() for o in v])
+            for r in ann:
+                if r.get("ticker") and not thref.get(r["id"]):
+                    _ANN[r["ticker"].upper()].append(r)
+        except (OSError, ValueError, KeyError, ImportError, SystemExit) as e:
+            print(f"  announced CRLs: skipped ({e})")
+    return _ANN
+
+
 def render(tk, fwd, past, name, slugs, readouts, confs):
     company = name.get(tk, '')
     lst = _listing().get(tk)
@@ -496,6 +522,27 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
             out.append(f'<a class="row" href="/fda-decision/{tk}-{p["date"]}">'
                        f'<span class="t">{when}{badge}</span>'
                        f'<span class="d">{lab}</span></a>')
+
+    # 2026-12-22: CRLs the company announced itself that are not tracked decisions, each linking its /crl day page
+    # (which carries the company's own source). Never blended into the decision history count above.
+    ac = _announced_crls().get(tk, [])
+    if ac:
+        # one record can stand for more than one letter (Regeneron's odronextamab release: 2), so the count is letters
+        n_let = sum(int(r.get("letters") or 1) for r in ac)
+        out.append(f'<h2 id="announced-crls">Complete Response Letters the company announced ({n_let})</h2>')
+        for r in ac:
+            iso = r["announce_date"]
+            d = dt.date.fromisoformat(iso)
+            href = f"/crl/{d.year}/{d.strftime('%B').lower()}/{d.day}"
+            drug = r.get("drug_short") or r.get("drug") or "application"
+            app = r.get("application") or ""
+            k = int(r.get("letters") or 1)
+            many = f"; {k} letters" if k > 1 else ""
+            letter = (f"; the company says the letter is dated {pretty(r['crl_date'])}"
+                      if r.get("crl_date") and r["crl_date"] != iso else "")
+            out.append(f'<a class="row" href="{href}"><span class="t">{pretty(iso)} '
+                       f'<small style="font-weight:400;color:#a7bcd9">(announced)</small><span class="badge crl">✕ CRL</span>'
+                       f'</span><span class="d">{esc(drug)}{" (" + esc(app) + ")" if app else ""}{many}{esc(letter)}</span></a>')
 
     # Clinical readouts. The hub has always SAID it covers "PDUFA dates, advisory committee
     # meetings and clinical readouts", but it was built only from the PDUFA slate and the
