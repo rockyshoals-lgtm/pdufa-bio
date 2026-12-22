@@ -3033,6 +3033,16 @@
    "permanent": true
   },
   {
+   "source": "/fda-decision/VNDA-2026-02-21",
+   "destination": "/fda-decision/VNDA-2026-02-20",
+   "permanent": true
+  },
+  {
+   "source": "/fda-decision/ASND-2026-02-28",
+   "destination": "/fda-decision/ASND-2026-02-27",
+   "permanent": true
+  },
+  {
    "source": "/drug/4d-150-4front-1",
    "destination": "/drug/4d-150",
    "permanent": true
@@ -5105,16 +5115,6 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
-   "permanent": true
-  },
-  {
-   "source": "/fda-decision/VNDA-2026-02-21",
-   "destination": "/fda-decision/VNDA-2026-02-20",
-   "permanent": true
-  },
-  {
-   "source": "/fda-decision/ASND-2026-02-28",
-   "destination": "/fda-decision/ASND-2026-02-27",
    "permanent": true
   }
  ],

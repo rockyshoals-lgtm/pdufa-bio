@@ -766,6 +766,7 @@ VNDA_20260221,VNDA,2026-02-21,2026-02-20,Bysanti (milsaperidone),APPROVAL,"sourc
 AMPH_20260224,AMPH,2026-02-24,2026-02-23,,APPROVAL,source re-checked: the cited SEC document announces no FDA approval or CRL,
 PFE_20260224,PFE,2026-02-24,2026-02-23,BRAFTOVI (encorafenib) in combination with c,APPROVAL,decision page cites no source for the outcome,
 REGN_20260224,REGN,2026-02-24,2026-02-23,Garetosmab - (OPTIMA),APPROVAL,"decision page says outcome unverified (price-inferred, no primary source)",
+ASND_20260228,ASND,2026-02-28,2026-02-27,TransCon CNP (navepegritide),APPROVAL,no published decision page (page retired or moved to another date),
 NVO_20260303,NVO,2026-03-03,2026-03-02,Sogroya (somapacitan) - (REAL8),APPROVAL,decision page cites no source for the outcome,
 OTLK_20260305,OTLK,2026-03-05,2026-03-04,bevacizumab,CRL,source re-checked: the cited SEC document does not establish an FDA action on this date,
 GSK_20260313,GSK,2026-03-13,2026-03-12,Tebipenem HBr (SPR994) - (PIVOT-PO),APPROVAL,source re-checked: the cited SEC document does not establish an FDA action on this date,
