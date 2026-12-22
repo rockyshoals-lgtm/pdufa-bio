@@ -2021,6 +2021,12 @@ export default {
    "st": "Upcoming",
    "url": "/pdufa/ZBIO-obexelimab"
   },
+  "pdufa_zldpf_2027-06-30": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/ZLDPF-dasiglucagon-chi"
+  },
   "pdufa_zyme_2026-08-25": {
    "dcd": "2026-08-25",
    "oc": "Approved",

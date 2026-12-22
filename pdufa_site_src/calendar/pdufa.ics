@@ -2125,6 +2125,27 @@ URL:https://www.pdufa.bio/pdufa/AZN-sonesitatug-vedotin-clarity-gastric01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-48199c269bf57c579fff@pdufa.bio
+DTSTAMP:20261222T063418Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~ZLDPF PDUFA: Dasiglucagon - congenital hyperinsulinism (NDA resubm
+ ission)
+DESCRIPTION:Dasiglucagon - congenital hyperinsulinism (NDA resubmission)\, 
+ Zealand Pharma A/S (ZLDPF).\nFDA PDUFA goal date: Q2 2027. The FDA goal da
+ te is known only to the quarter\, so this entry spans the whole quarter ra
+ ther than claiming a day.\nStatus: Upcoming.\nApplication: NDA. Filed for:
+  Hypoglycemia in pediatric patients with congenital hyperinsulinism (CHI).
+ \nSource for the date: https://www.globenewswire.com/news-release/2026/12/
+ 21/3425417/0/en/zealand-pharma-announces-us-fda-acceptance-of-new-drug-app
+ lication-resubmission-for-dasiglucagon-in-congenital-hyperinsulinism.html\
+ npdufa.bio: https://www.pdufa.bio/pdufa/ZLDPF-dasiglucagon-chi\nAll-day\, 
+ on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261222T063418Z
+URL:https://www.pdufa.bio/pdufa/ZLDPF-dasiglucagon-chi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-9562e92483cb0e538c2a@pdufa.bio
 DTSTAMP:20261221T000403Z
 DTSTART;VALUE=DATE:20270710

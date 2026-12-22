@@ -7617,5 +7617,13 @@
  "glemway": {
   "name": "Glemway",
   "synonyms": []
+ },
+ "dasiglucagon": {
+  "name": "Dasiglucagon",
+  "synonyms": [
+   "ZP-4207",
+   "ZP4207",
+   "ZP-GA-1"
+  ]
  }
 }

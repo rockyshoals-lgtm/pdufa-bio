@@ -4013,3 +4013,4 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-22 01:11 ET,fccb78958c66f598f7501343ab527ce447cd82e4,pdufa_mlys_2026-12-22,MLYS,Lorundrostat,oc,,Approved,Upcoming,Decided
 2026-12-22 01:11 ET,fccb78958c66f598f7501343ab527ce447cd82e4,pdufa_mlys_2026-12-22,MLYS,Lorundrostat,dcd,,2026-12-18,Upcoming,Decided
 2026-12-22 01:11 ET,fccb78958c66f598f7501343ab527ce447cd82e4,pdufa_mlys_2026-12-22,MLYS,Lorundrostat,url,/pdufa/MLYS-lorundrostat,/fda-decision/MLYS-2026-12-18,Upcoming,Decided
+2026-12-22 01:53 ET,79aeeb6265ec1ce9d760e8930ce412059d9ebc12,pdufa_zldpf_2027-06-30,ZLDPF,Dasiglucagon - congenital hyperinsulinism (NDA resubmission),row,,entered,,Upcoming

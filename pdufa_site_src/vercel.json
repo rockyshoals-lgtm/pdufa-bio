@@ -5101,6 +5101,11 @@
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
    "permanent": true
+  },
+  {
+   "source": "/pdufa/ZLDPF",
+   "destination": "/pdufa/ZLDPF-dasiglucagon-chi",
+   "permanent": true
   }
  ],
  "headers": [

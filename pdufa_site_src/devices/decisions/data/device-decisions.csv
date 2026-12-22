@@ -1,4 +1,6 @@
 decision_date,pathway,fda_number,trade_name,applicant,ticker,decision_code,decision,date_received,review_days,product_code,advisory_committee,supplement_reason,fda_record_url
+2026-12-11,PMA panel-track supplement,P240010S006,MI Cancer Seek,Caris Life Sciences,CAI,APPR,Approved,2025-09-08,459,PQP,Medical Genetics,Labeling Change - Indications/instructions/shelf life/tradename,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240010S006
+2026-12-10,De Novo,DEN260005,Breast Cancer Locator (BCL) System,"Cairn Surgical, Inc.",,DENG,Granted,2026-03-09,276,SKA,Unknown,,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN260005
 2026-12-02,PMA original,P260024,SEISMIQ IVL Coronary System,"Bolt Medical, Inc.",,APPR,Approved,2026-06-05,180,QMG,Cardiovascular,,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P260024
 2026-12-02,PMA original,P260014,Oncomine Dx Express Test,Life Technologies Corporation,TMO,APPR,Approved,2026-03-23,254,PQP,Pathology,,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P260014
 2026-11-17,PMA original,P260018,OPTIMIZER CCM-D System,"Impulse Dynamics USA, Inc.",,APPR,Approved,2026-04-29,202,QFV,Cardiovascular,,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P260018

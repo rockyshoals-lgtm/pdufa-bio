@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "fccb78958c66f598f7501343ab527ce447cd82e4",
- "last_time_et": "2026-12-22 01:11 ET",
- "versions": 839,
+ "last_commit": "79aeeb6265ec1ce9d760e8930ce412059d9ebc12",
+ "last_time_et": "2026-12-22 01:53 ET",
+ "versions": 842,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -48189,6 +48189,18 @@
    "name": "Lorundrostat",
    "st_was": "Upcoming",
    "st_now": "Decided"
+  },
+  {
+   "sha": "79aeeb6265ec1ce9d760e8930ce412059d9ebc12",
+   "ts": "2026-12-22 01:53 ET",
+   "id": "pdufa_zldpf_2027-06-30",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "ZLDPF",
+   "name": "Dasiglucagon - congenital hyperinsulinism (NDA resubmission)",
+   "st_was": "",
+   "st_now": "Upcoming"
   }
  ]
 }

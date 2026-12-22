@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 839,
-"last_sha": "fccb78958c66f598f7501343ab527ce447cd82e4",
-"last_ts": "2026-12-22 01:11 ET",
+"versions": 842,
+"last_sha": "79aeeb6265ec1ce9d760e8930ce412059d9ebc12",
+"last_ts": "2026-12-22 01:53 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -48174,6 +48174,18 @@
 "name": "Lorundrostat",
 "st_was": "Upcoming",
 "st_now": "Decided"
+},
+{
+"sha": "79aeeb6265ec1ce9d760e8930ce412059d9ebc12",
+"ts": "2026-12-22 01:53 ET",
+"id": "pdufa_zldpf_2027-06-30",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "ZLDPF",
+"name": "Dasiglucagon - congenital hyperinsulinism (NDA resubmission)",
+"st_was": "",
+"st_now": "Upcoming"
 }
 ]
 }
