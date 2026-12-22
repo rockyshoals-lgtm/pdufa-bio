@@ -54141,5 +54141,44 @@ export default [
    "runup_summary": null,
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
+ },
+ {
+  "id": "pdufa_zldpf_2027-06-30",
+  "t": "ZLDPF",
+  "company": "Zealand Pharma A/S",
+  "d": "2027-06-30",
+  "dp": "quarter",
+  "dm": "2027-06",
+  "name": "Dasiglucagon - congenital hyperinsulinism (NDA resubmission)",
+  "type": "PDUFA",
+  "ta": "Endocrinology / Metabolic",
+  "cap": "",
+  "st": "Upcoming",
+  "ua": "2026-12-22T06:34:18Z",
+  "url": "/pdufa/ZLDPF-dasiglucagon-chi",
+  "_d": {
+   "indication": "Prevention and treatment of hypoglycemia in pediatric patients with congenital hyperinsulinism (CHI)",
+   "event_slug": "ZLDPF-dasiglucagon-chi",
+   "source": "Zealand Pharma press release 2026-12-21 (NDA resubmission accepted)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/21/3425417/0/en/zealand-pharma-announces-us-fda-acceptance-of-new-drug-application-resubmission-for-dasiglucagon-in-congenital-hyperinsulinism.html",
+   "source_quote": "FDA has set a Prescription Drug User Fee Act (PDUFA) target action date at the end of the second quarter of 2027.",
+   "source_note": "Found 2026-12-22 by an OMW sweep of sponsor releases (Dec 15 - 22, 2026) and re-read on the release itself; the quarter is the sponsor's own statement.",
+   "date_note": "Zealand stated the PDUFA date as the end of the second quarter of 2027, with no day. The row is keyed to the quarter's last day as a sort key only; it is not a stated goal day.",
+   "goal_date": "Q2 2027 (quarter stated by the sponsor)",
+   "app_type": "NDA",
+   "app_type_quote": "the acceptance of its New Drug Application (NDA) resubmission to the US Food and Drug Administration (FDA)",
+   "filed_indication": "Hypoglycemia in pediatric patients with congenital hyperinsulinism (CHI)",
+   "indication_quote": "the prevention and treatment of low blood sugar (hypoglycemia) in pediatric patients with congenital hyperinsulinism (CHI)",
+   "review_type": "unstated",
+   "verified_at": "2026-12-22",
+   "listing": "Nasdaq Copenhagen: ZEAL (primary listing); US over the counter: ZLDPF (SEC company tickers list, Zealand Pharma A/S/ADR)",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "note": "created 2026-12-22 from the sponsor's own statement (press release 2026-12-21): quarter only"
+    }
+   ]
+  }
  }
 ];

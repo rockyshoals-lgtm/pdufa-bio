@@ -1,0 +1,25 @@
+[
+ {
+  "ticker": "ZLDPF",
+  "meta_key": "ZLDPF-dasiglucagon",
+  "company": "Zealand Pharma A/S",
+  "drug": "dasiglucagon",
+  "indication": "Prevention and treatment of hypoglycemia in pediatric patients with congenital hyperinsulinism (CHI)",
+  "app_type": "NDA",
+  "review": "unstated",
+  "goal_date": "2027-06-30",
+  "goal_precision": "quarter",
+  "goal_quote": "FDA has set a Prescription Drug User Fee Act (PDUFA) target action date at the end of the second quarter of 2027.",
+  "app_type_quote": "the acceptance of its New Drug Application (NDA) resubmission to the US Food and Drug Administration (FDA)",
+  "indication_quote": "the prevention and treatment of low blood sugar (hypoglycemia) in pediatric patients with congenital hyperinsulinism (CHI)",
+  "source_url": "https://www.globenewswire.com/news-release/2026/12/21/3425417/0/en/zealand-pharma-announces-us-fda-acceptance-of-new-drug-application-resubmission-for-dasiglucagon-in-congenital-hyperinsulinism.html",
+  "source_label": "Zealand Pharma press release 2026-12-21 (NDA resubmission accepted)",
+  "source_date": "2026-12-21",
+  "listing": "Nasdaq Copenhagen: ZEAL (primary listing); US over the counter: ZLDPF (SEC company tickers list, Zealand Pharma A/S/ADR)",
+  "therapeutic_area": "Endocrinology / Metabolic",
+  "existing_row_id": null,
+  "notes": "Found 2026-12-22 by an OMW sweep of sponsor releases Dec 15 - 22, 2026. Zealand states the goal as 'the end of the second quarter of 2027' (quarter precision, no day). Review class and resubmission class are not stated. pdufa.bio's company-announced CRL record already holds the Oct 2024 dasiglucagon CHI CRL. The release says Zealand is no longer listed in the United States; ZLDPF is the OTC ADR symbol on the SEC's company tickers list, used as the HNSBF and CAMRF rows use theirs.",
+  "rt_verdict": "CONFIRMED",
+  "rt_reason": "Thread opened the GlobeNewswire release 2026-12-22 (header 'December 21, 2026 11:00 ET', body 'Copenhagen, Denmark, December 21, 2026'); PDUFA sentence, NDA resubmission sentence and indication read on the page. A subagent found it independently."
+ }
+]
