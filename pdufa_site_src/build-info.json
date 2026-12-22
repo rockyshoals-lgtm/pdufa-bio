@@ -1,8 +1,8 @@
 {
- "built": "2026-12-22T19:14:44+00:00",
- "data_built_at": "2026-12-22T19:14:44+00:00",
- "commit": "0f973b1f2",
- "commit_at_build": "0f973b1f2",
+ "built": "2026-12-22T22:21:02+00:00",
+ "data_built_at": "2026-12-22T22:21:02+00:00",
+ "commit": "bebed1fd7",
+ "commit_at_build": "bebed1fd7",
  "as_of_eastern": "2026-12-22",
  "next_date": "2026-11-22",
  "next_ticker": "SVRA",
@@ -270,12 +270,12 @@
  "held_since": "2026-12-22T13:13:32Z",
  "held_leads": [
   {
-   "row_id": "drug:arlocabtagene-autoleucel",
+   "row_id": "drug:rapcabtagene-autoleucel",
    "source": "drug_pages",
    "first_seen": "2026-12-22T17:36:10Z"
   },
   {
-   "row_id": "drug:rapcabtagene-autoleucel",
+   "row_id": "drug:arlocabtagene-autoleucel",
    "source": "drug_pages",
    "first_seen": "2026-12-22T17:36:10Z"
   },
@@ -290,12 +290,12 @@
    "first_seen": "2026-12-22T17:36:10Z"
   },
   {
-   "row_id": "drug:arlocabtagene-autoleucel",
+   "row_id": "drug:rapcabtagene-autoleucel",
    "source": "drug_pages",
    "first_seen": "2026-12-22T13:13:32Z"
   },
   {
-   "row_id": "drug:rapcabtagene-autoleucel",
+   "row_id": "drug:arlocabtagene-autoleucel",
    "source": "drug_pages",
    "first_seen": "2026-12-22T13:13:32Z"
   },
