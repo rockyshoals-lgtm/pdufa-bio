@@ -527,18 +527,22 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
     # (which carries the company's own source). Never blended into the decision history count above.
     ac = _announced_crls().get(tk, [])
     if ac:
-        out.append(f'<h2 id="announced-crls">Complete Response Letters the company announced ({len(ac)})</h2>')
+        # one record can stand for more than one letter (Regeneron's odronextamab release: 2), so the count is letters
+        n_let = sum(int(r.get("letters") or 1) for r in ac)
+        out.append(f'<h2 id="announced-crls">Complete Response Letters the company announced ({n_let})</h2>')
         for r in ac:
             iso = r["announce_date"]
             d = dt.date.fromisoformat(iso)
             href = f"/crl/{d.year}/{d.strftime('%B').lower()}/{d.day}"
             drug = r.get("drug_short") or r.get("drug") or "application"
             app = r.get("application") or ""
+            k = int(r.get("letters") or 1)
+            many = f"; {k} letters" if k > 1 else ""
             letter = (f"; the company says the letter is dated {pretty(r['crl_date'])}"
                       if r.get("crl_date") and r["crl_date"] != iso else "")
             out.append(f'<a class="row" href="{href}"><span class="t">{pretty(iso)} '
                        f'<small style="font-weight:400;color:#a7bcd9">(announced)</small><span class="badge crl">✕ CRL</span>'
-                       f'</span><span class="d">{esc(drug)}{" (" + esc(app) + ")" if app else ""}{esc(letter)}</span></a>')
+                       f'</span><span class="d">{esc(drug)}{" (" + esc(app) + ")" if app else ""}{many}{esc(letter)}</span></a>')
 
     # Clinical readouts. The hub has always SAID it covers "PDUFA dates, advisory committee
     # meetings and clinical readouts", but it was built only from the PDUFA slate and the
