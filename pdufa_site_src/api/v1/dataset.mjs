@@ -11787,7 +11787,7 @@ export default [
    "decision_source": "FDA, Novel Drug Approvals for 2026 (no. 61, Lohypto)",
    "decision_source_url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
    "decision_quote": "61. Lohypto | lorundrostat | 12/18/2026 | To treat hypertension in combination with other antihypertensive drugs in adults who are not adequately controlled on other drugs",
-   "decision_note": "The FDA's Novel Drug Approvals for 2026 list records Lohypto (lorundrostat) as approved on December 18, 2026, 4 days before its December 22, 2026 PDUFA goal date. This row was updated from that list; the sponsor's own announcement had not been read when it was.",
+   "decision_note": "The FDA's Novel Drug Approvals for 2026 list records Lohypto (lorundrostat) as approved on December 18, 2026, 4 days before its December 22, 2026 PDUFA goal date. Mineralys announced the approval on December 21, 2026 (7:00 AM ET); its release lists 25 mg and 50 mg tablets and says Lohypto is anticipated to be commercially available in the United States in early January 2027.",
    "fda_action_date": "2026-12-18",
    "fda_action_source_url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
    "fda_action_record": "FDA, Novel Drug Approvals for 2026 (no. 61, Lohypto)",
@@ -11796,6 +11796,11 @@ export default [
     "by": "auto_fda_outcomes.py",
     "at": "2026-12-22T05:36:58Z",
     "from": "FDA Novel Drug Approvals list"
+   },
+   "announcement_2": {
+    "date": "2026-12-21",
+    "who": "Mineralys release (7:00 AM ET)",
+    "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"
    }
   },
   "oc": "Approved",
