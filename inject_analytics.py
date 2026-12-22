@@ -43,16 +43,23 @@ def measurement_id():
     return mid
 
 
-def ga_block(mid):
+def ga_block(mid, bare=False):
+    """bare (2026-12-22, red team): the page sends GA its address without the query or #fragment. /alerts gets confirm
+    and unsubscribe credentials in its fragment, and GA must never receive them."""
+    cfg = "gtag('config','%s',{page_location:location.origin+location.pathname});" % mid if bare \
+        else "gtag('config','%s');" % mid
     return ('<!--GA4:BEGIN--><script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>'
             '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
-            "gtag('js',new Date());gtag('config','%s');</script><!--GA4:END-->\n" % (mid, mid))
+            "gtag('js',new Date());%s</script><!--GA4:END-->\n" % (mid, cfg))
+
+
+BARE = {os.path.join('alerts', 'index.html')}
 
 
 PRIV_LINK = '<!--PRIV:BEGIN--><a href="/privacy">Privacy and analytics</a>. <!--PRIV:END-->'
 
 
-def apply(html, mid):
+def apply(html, mid, bare=False):
     """Return html with exactly one GA4 block and one footer link when mid is set, none when it is empty."""
     out = GA_RX.sub('', html)
     out = LINK_RX.sub('', out)
@@ -61,7 +68,7 @@ def apply(html, mid):
     m = re.search(r'<head[^>]*>\s*(<meta charset[^>]*>\s*)?', out, re.I)
     if not m:
         return out
-    out = out[:m.end()] + ga_block(mid) + out[m.end():]
+    out = out[:m.end()] + ga_block(mid, bare) + out[m.end():]
     marks = list(LEGAL_RX.finditer(out))
     if marks:
         i = marks[-1].start()
@@ -129,6 +136,7 @@ def body_html(mid):
         'through <a href="https://resend.com/legal/privacy-policy">Resend</a>. The link works once and expires after '
         '15 minutes. Signing in sets one cookie, <code>pd_session</code>, which keeps you signed in for 30 days and '
         'cannot be read by scripts on the page.</p>\n</div>\n\n'
+        + alerts_privacy() +
         '<h2>The API and hosting</h2>\n<div class="card">\n'
         '<p>Calls to the <a href="/developers">API</a> without a key are counted toward its daily usage limit under '
         'a SHA-256 hash of your IP address and browser identification string, kept for one day, so the address '
@@ -138,6 +146,32 @@ def body_html(mid):
         '<h2>What the site does not do</h2>\n<div class="card">\n'
         '<p>There is no advertising on pdufa.bio. Reading the calendar, the decisions and the research needs no '
         'account.</p>\n</div>\n')
+
+
+def alerts_privacy():
+    """2026-12-22: the email alerts section, only once alerts_launch.json opens them (build_alerts_pages.py)."""
+    import html as _h
+    try:
+        import build_alerts_pages as A
+        c = A.config()
+        if not A.is_open(c):
+            return ''
+    except Exception:  # noqa: BLE001
+        return ''
+    op, mail = _h.escape(c['operator_legal_name'].strip()), _h.escape(c['contact_email'].strip())
+    return ('<h2>If you sign up for email alerts</h2>\n<div class="card">\n'
+            '<p>The <a href="/alerts">alerts</a> sign-up stores your email address, the tickers you picked (if any), '
+            'and when you signed up and confirmed, in the site\'s database at Upstash, connected through Vercel. A '
+            'sign-up you never confirm is deleted after 48 hours. To limit abuse, the site also keeps, for up to a day, '
+            'a count of sign-up attempts under a hash of your address and, for an hour, under a hash of your IP '
+            'address. For each alert it keeps, for 7 days, which readers it went to (by a hash of the address), so '
+            'nobody gets it twice. Emails go out through '
+            '<a href="https://resend.com/legal/privacy-policy">Resend</a>, which keeps its own log of the emails it '
+            'sends; pdufa.bio adds no tracking pixels and no click tracking. Unsubscribing, with the one-click link in '
+            'every email, deletes your record from the list.</p>\n'
+            '<p>Google Analytics counts visits to the sign-up page, clicks on an "Email me" link and each sign-up '
+            'submitted, without your address. Alerts are sent by %s. Questions about your data: '
+            '<a href="mailto:%s">%s</a>.</p>\n</div>\n\n') % (op, mail, mail)
 
 
 def build_privacy(mid):
@@ -209,7 +243,7 @@ def main():
         if os.path.relpath(p, SITE) == os.path.join('privacy', 'index.html'):
             continue
         s = open(p, encoding='utf-8').read()
-        t = apply(s, mid)
+        t = apply(s, mid, os.path.relpath(p, SITE) in BARE)
         if t != s:
             open(p, 'w', encoding='utf-8').write(t)
             changed += 1

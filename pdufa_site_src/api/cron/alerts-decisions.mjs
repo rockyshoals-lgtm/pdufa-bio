@@ -12,7 +12,7 @@
 // taken back only when Resend plainly refused the whole request (nothing sent), so the next minute tries again; after
 // a timeout, a server error or anything unclear it stays, because a second email is worse than a missed one.
 // Only Vercel's cron may call this ("Authorization: Bearer CRON_SECRET").
-import { SITE, senderReady, LIVE, normEmail, validEmail, emailId, unsubUrl, sendBatch, kv } from '../_alerts.mjs';
+import { SITE, senderReady, LIVE, normEmail, validEmail, emailId, unsubUrl, sendBatch, wantsTicker, kv } from '../_alerts.mjs';
 import { READ_LUA } from '../_live_read.mjs';
 import { readState, readControl } from '../_live_check.mjs';
 import { postsToSend, composeDecision } from '../_alerts_decisions.mjs';
@@ -62,7 +62,7 @@ export default async (req, res) => {
         const chunk = ids.slice(i, i + 100);
         const recs = await kv('MGET', ...chunk.map(x => 'alerts:sub:' + x));
         chunk.forEach((id, j) => {
-          try { const r = JSON.parse(recs[j]); if (r && r.freq === 'decisions' && validEmail(r.email) && emailId(r.email) === id) readers.push({ id, email: r.email }); } catch {}
+          try { const r = JSON.parse(recs[j]); if (r && r.freq === 'decisions' && validEmail(r.email) && emailId(r.email) === id) readers.push({ id, email: r.email, tickers: Array.isArray(r.tickers) ? r.tickers : [] }); } catch {}
         });
       }
     }
@@ -72,7 +72,8 @@ export default async (req, res) => {
       if (Date.now() - started > BUDGET_MS) break;
       const doneKey = `alerts:done:${p.id}:${p.run_ms}`;
       const done = new Set(await kv('SMEMBERS', doneKey) || []);
-      const todo = readers.filter(r => !done.has(r.id)).sort((a, b) => a.id < b.id ? -1 : 1);
+      // a reader who asked for some tickers only gets their posts (2026-12-22, single-event alerts)
+      const todo = readers.filter(r => !done.has(r.id) && wantsTicker(r.tickers, p.ticker)).sort((a, b) => a.id < b.id ? -1 : 1);
       let stop = false;
       for (let i = 0; i < todo.length; i += 100) {
         if (Date.now() - started > BUDGET_MS) { stop = true; break; }

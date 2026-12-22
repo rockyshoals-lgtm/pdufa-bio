@@ -1,0 +1,16 @@
+{
+  "_what": "Launch switch for public FDA decision email alerts (build_alerts_pages.py). open:false keeps the sign-up pages off the site; it does NOT stop sending, which only ALERTS_LIVE in Vercel controls.",
+  "_launch_steps": [
+    "1. David says yes and gives the four details below (legal name, a contact address he is happy to publish, postal address, state).",
+    "2. Resend: verify the sending domain for alerts@pdufa.bio (SPF, DKIM, DMARC records in DNS) and keep open and click tracking off.",
+    "3. Vercel env: ALERTS_SECRET (32+ random characters), ALERTS_POSTAL_ADDRESS = 'Legal name, postal address', ALERTS_LIVE=1; redeploy.",
+    "4. Smoke test: POST {\"website\":\"x\"} to /api/alerts/subscribe answers 200 (live) not 503; then a real sign-up by David and an owner test.",
+    "5. Set open:true and the details here, merge, and let the rebuild write /alerts, /terms, the /privacy section and the Email me links."
+  ],
+  "open": false,
+  "operator_legal_name": "",
+  "contact_email": "",
+  "postal_address": "",
+  "state": "",
+  "launch_date": ""
+}

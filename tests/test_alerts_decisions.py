@@ -22,7 +22,7 @@ def _node():
 
 
 @pytest.mark.skipif(not _node(), reason="node is not installed")
-@pytest.mark.parametrize("suite", ["alerts_decisions.test.mjs", "alerts_decisions_cron.test.mjs"])
+@pytest.mark.parametrize("suite", ["alerts_decisions.test.mjs", "alerts_decisions_cron.test.mjs", "alerts_signup.test.mjs"])
 def test_node_suites(suite):
     r = subprocess.run([_node(), "--test", os.path.join(HERE, "tests", suite)],
                        cwd=HERE, capture_output=True, text=True, timeout=120)

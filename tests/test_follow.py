@@ -61,6 +61,8 @@ def main():
     redir = W.redirects()
     names = W.company_of(rows)
     events = W.feed_events(rows, today)
+    W.EMAILABLE.clear()
+    W.EMAILABLE.update(str(r.get("t") or "").upper() for r in rows if r.get("type") == "PDUFA" and W.is_next(r, today))
 
     feeds = {os.path.basename(f)[:-4] for f in glob.glob(os.path.join(W.FEED_DIR, "*.ics"))}
     for t in sorted((hubs | set(events)) if W.TICKER_FEEDS else set()):
@@ -121,7 +123,7 @@ def main():
         checked += 1
         for blk in got:
             for href in re.findall(r'href="([^"]+)"', blk):
-                if href.startswith("/") and not W.page_exists(href):
+                if href.startswith("/") and not W.page_exists(href.split("?")[0].split("#")[0]):
                     fails.append(f"/fda-decision/{os.path.basename(os.path.dirname(f))}: dead link {href}")
             for tk in re.findall(r"/calendar/ticker/([A-Z0-9.]+)\.ics", blk):
                 if tk not in feeds:
