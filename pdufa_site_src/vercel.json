@@ -3028,6 +3028,11 @@
    "permanent": true
   },
   {
+   "source": "/pdufa/ZLDPF",
+   "destination": "/pdufa/ZLDPF-dasiglucagon-chi",
+   "permanent": true
+  },
+  {
    "source": "/drug/4d-150-4front-1",
    "destination": "/drug/4d-150",
    "permanent": true
@@ -5100,11 +5105,6 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/ZLDPF",
-   "destination": "/pdufa/ZLDPF-dasiglucagon-chi",
    "permanent": true
   }
  ],
