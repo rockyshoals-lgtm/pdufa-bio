@@ -1706,7 +1706,7 @@
    "date": "2026-12-22",
    "page": "/ticker/ZLDPF",
    "was": "The run-up study dated Zealand Pharma's glepaglutide Complete Response Letter December 23, 2024, citing an FDA letter of that date that is Hikma's NDA 219357, not Zealand's. Its figures for that decision (+7.2% from the T-120 baseline to the eve, +51.1% at the peak) used December 20, 2024 as the eve.",
-   "now": "The FDA's letter for glepaglutide, NDA 218828, is dated December 19, 2024, and Zealand announced it that day at 2:58 PM ET, so the measured window ran past the news. The row has left the run-up study, and its figures leave the ZLDPF page and the study's totals with the next rebuild. It returns only when measured on the December 19 action.",
+   "now": "The FDA's letter for glepaglutide, NDA 218828, is dated December 19, 2024, and Zealand announced it that day at 2:58 PM ET, so the measured window ran past the news. The row has left the run-up study, so its figures are off the ZLDPF page and out of the study's totals. It returns only when measured on the December 19 action.",
    "source": "FDA Complete Response Letter, NDA 218828, December 19, 2024 (https://download.open.fda.gov/crl/CRL_NDA218828_20241219.pdf); Zealand Pharma company announcement No. 51/2024, December 19, 2024"
   }
  ],
