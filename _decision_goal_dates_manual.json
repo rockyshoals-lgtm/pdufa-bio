@@ -56,18 +56,6 @@
   "checked": "2026-12-01",
   "note": "Original Nov 30, 2025 goal: Ascendis release of June 2, 2025."
  },
- "ASND-2026-02-28": {
-  "goal": "2026-02-28",
-  "source_url": "https://investors.ascendispharma.com/news-releases/news-release-details/ascendis-announces-extension-fda-review-period-transcon-cnp",
-  "doc_date": "2025-11-25",
-  "source_type": "sponsor",
-  "extended": true,
-  "goal_original": "2025-11-30",
-  "action": "2026-02-28",
-  "quote": "Accordingly, the FDA has extended the PDUFA target action date by three months to February 28, 2026.",
-  "checked": "2026-12-01",
-  "note": "Original Nov 30, 2025 goal: Ascendis release of June 2, 2025."
- },
  "ATRA-2026-01-12": {
   "goal": "2026-01-10",
   "source_url": "https://www.businesswire.com/news/home/20251112949094/en/Atara-Biotherapeutics-Announces-Third-Quarter-Financial-Results-and-Operational-Progress",
@@ -300,17 +288,6 @@
   "extended": false,
   "goal_original": null,
   "action": "2026-02-20",
-  "quote": "The FDA has set February 21, 2026 as the target date for decision on this application.",
-  "checked": "2026-12-01"
- },
- "VNDA-2026-02-21": {
-  "goal": "2026-02-21",
-  "source_url": "https://www.prnewswire.com/news-releases/vanda-announces-bysanti-nda-filing-fda-decision-expected-in-early-2026-302445753.html",
-  "doc_date": "2025-05-05",
-  "source_type": "sponsor",
-  "extended": false,
-  "goal_original": null,
-  "action": "2026-02-21",
   "quote": "The FDA has set February 21, 2026 as the target date for decision on this application.",
   "checked": "2026-12-01"
  },

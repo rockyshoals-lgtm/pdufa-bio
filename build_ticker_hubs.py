@@ -213,6 +213,9 @@ def history_when(tk, page_date):
     return pretty(act) if act == page_date else f'{pretty(act)} {SMALL}(announced {pretty(page_date)})</small>'
 
 
+WIN = collections.defaultdict(list)   # ticker -> period-only PDUFA goals (filled by load_data)
+
+
 def load_data():
     src = open(os.path.join(SITE, 'api', 'data.js'), encoding='utf-8').read()
     i = src.find('const SLATE=')
@@ -295,6 +298,28 @@ def load_data():
                                       res_tip=is_tip((r.get('_d') or {}).get('resolution')),
                                       reg_status=str(((r.get('_d') or {}).get('registry') or {}).get('overall_status') or ''),
                                       drug_page=_drug_page(r)))
+            nm = r.get('company')
+            if nm and str(nm).strip() not in ('', tkr):
+                votes[tkr][str(nm).strip()] += 1
+    # 2026-12-22: PDUFA goals the sponsor stated only as a quarter or the year (Zealand's dasiglucagon, "end of the
+    # second quarter of 2027"; AstraZeneca's two Q2 2027 goals). The slate is day-dated only, so they reached no hub:
+    # /ticker/ZLDPF did not exist and /ticker/AZN did not list them. Listed under the upcoming catalysts with the
+    # period as the label, never a day.
+    WIN.clear()
+    if os.path.exists(dsp):
+        from site_windows import window_label, NOT_ANNOUNCED_LABEL
+        for r in drows:
+            if r.get('type') != 'PDUFA' or str(r.get('dp') or 'day') == 'day':
+                continue
+            if str(r.get('st') or '').lower() in ('decided', 'withdrawn'):
+                continue
+            tkr, url, lab = str(r.get('t') or '').upper(), str(r.get('url') or ''), window_label(r)
+            if not tkr or lab == NOT_ANNOUNCED_LABEL or not url.startswith('/pdufa/') or \
+                    not os.path.exists(os.path.join(SITE, url.strip('/'), 'index.html')) or str(r.get('d') or '') < _ET_TODAY:
+                continue
+            WIN[tkr].append(dict(label=lab, sort=str(r.get('d') or ''), url=url,
+                                 drug=re.sub(r'\s+-\s+.*$', '', str(r.get('name') or '')),
+                                 indication=(r.get('_d') or {}).get('filed_indication') or (r.get('_d') or {}).get('indication') or ''))
             nm = r.get('company')
             if nm and str(nm).strip() not in ('', tkr):
                 votes[tkr][str(nm).strip()] += 1
@@ -402,7 +427,7 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
     disp = f'{tk} — {esc(company)}' if company else tk
     pdue = _pastdue().get(tk, {})
     overdue = [c for c in fwd.get(tk, []) if str(c.get('date') or '') in pdue]
-    n_up, n_past = len(fwd.get(tk, [])) - len(overdue), len(past.get(tk, []))
+    n_up, n_past = len(fwd.get(tk, [])) - len(overdue) + len(WIN.get(tk, [])), len(past.get(tk, []))
     title = f'{tk} FDA Calendar: PDUFA Dates & Decision History | pdufa.bio'
     desc = (f'{tk}{" (" + esc(company) + ")" if company else ""} FDA catalyst hub: '
             f'{n_up} upcoming PDUFA/decision page(s) and {n_past} past FDA decision(s) with dates '
@@ -496,7 +521,8 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
                        f'</span><span class="d">{esc(drug) or "FDA decision"}: {esc(st)}</span></a>')
 
     up = sorted((c for c in fwd.get(tk, []) if c not in overdue), key=lambda x: x.get('date') or '9999')
-    if up:
+    wins = sorted(WIN.get(tk, []), key=lambda x: x['sort'])
+    if up or wins:
         out.append('<h2>Upcoming FDA catalysts</h2>')
         for c in up:
             drug, ind, date = c.get('drug') or '', c.get('indication') or '', c.get('date') or ''
@@ -504,6 +530,11 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
             label = f'{tk} · {pretty(date)}' if date else tk
             d2 = ' — '.join(x for x in (esc(drug) or 'FDA decision', esc(ind)) if x)
             out.append(f'<a class="row" href="{href}"><span class="t">{label}</span>'
+                       f'<span class="d">{d2}</span></a>')
+        for w in wins:   # the period the sponsor gave, never its sort-key day
+            d2 = ' — '.join(x for x in (esc(w['drug']) or 'FDA decision', esc(w['indication'])) if x)
+            out.append(f'<a class="row" href="{esc(w["url"])}"><span class="t">{tk} · {esc(w["label"])} '
+                       f'<small style="font-weight:400;color:#a7bcd9">(no day stated)</small></span>'
                        f'<span class="d">{d2}</span></a>')
 
     # Decision history — link to the existing /fda-decision pages, newest first, verified to exist
@@ -646,7 +677,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--dry-run', action='store_true')
     a = ap.parse_args()
     fwd, past, name, slugs, readouts, confs = load_data()
-    tickers = set(fwd) | set(past) | set(readouts)
+    tickers = set(fwd) | set(past) | set(readouts) | set(WIN)
     # 2026-11-26 (red team): a hub whose last readout row left the dataset (company acquired, readout reported
     # and retired, estimate replaced under another ticker) fell out of this set and was never rebuilt, so it kept
     # listing the removed rows and linking drug pages that no longer exist (12 hubs, CSTL still showed FCX-007,

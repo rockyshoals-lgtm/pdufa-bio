@@ -72,6 +72,12 @@ try:
     RETRACTED.update({s: v[1] for s, v in _R1126C.items()})
 except Exception:  # noqa: BLE001
     pass
+# 2026-12-22: second pages for the Bysanti and YUVIWEL approvals, dated to their goal days (apply_1222d_retire_duplicates.py).
+try:
+    from apply_1222d_retire_duplicates import RETIRE as _R1222D
+    RETRACTED.update({s: v[1] for s, v in _R1222D.items()})
+except Exception:  # noqa: BLE001
+    pass
 # 2026-11-26: eight held pages that were not FDA decisions, and one re-keyed to its first US trading day (apply_1126d_held_real.py).
 try:
     from apply_1126d_held_real import RETIRE as _R1126D

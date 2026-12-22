@@ -1687,6 +1687,20 @@
    "was": "This AstraZeneca page cited AbbVie's Venclexta application (NDA 208573 S-031) as its FDA record and said no public FDA record gives the day Calquence was approved.",
    "now": "It cites Calquence's own application: Drugs@FDA lists NDA 216387 Supplement 6, a new indication, approved February 19, 2026 (and NDA 210259 Supplement 12 the same day). AstraZeneca announced it on February 20. Title, key facts and FAQ now give February 19.",
    "source": "Drugs@FDA, NDA 216387 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216387)"
+  },
+  {
+   "date": "2026-12-22",
+   "page": "/fda-decision/VNDA-2026-02-21",
+   "was": "A second Vanda decision page dated 2026-02-21 listing Bysanti as approved February 21, 2026, with a +41.5% decision-day move.",
+   "now": "A second page for the Bysanti (milsaperidone) approval. The FDA approval letter for NDA 220358 is dated February 20, 2026, the date of the surviving page; February 21 was the PDUFA goal date. The +41.5% move this page showed was not from the run-up study; the surviving page's -5.6% (February 20 close against February 19) is. The page is retired and redirects to /fda-decision/VNDA-2026-02-20.",
+   "source": "FDA approval letter, NDA 220358 ORIG-1, February 20, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "page": "/fda-decision/ASND-2026-02-28",
+   "was": "A second Ascendis decision page dated 2026-02-28 listing TransCon CNP as approved February 28, 2026, with a +3.7% move.",
+   "now": "A second page for the YUVIWEL (navepegritide, formerly TransCon CNP) approval. The FDA approval letter for NDA 219164 is dated February 27, 2026, the date of the surviving page; February 28 was the PDUFA goal date. The page is retired and redirects to /fda-decision/ASND-2026-02-27.",
+   "source": "FDA approval letter, NDA 219164 ORIG-1, February 27, 2026"
   }
  ],
  "legacy": [

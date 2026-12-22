@@ -210,6 +210,10 @@ def main():
                  and live(r["url"])})
     shown = {r["url"]: shown_date(r) for r in rows if str(r.get("url") or "").startswith("/pdufa/")
              and r.get("st") in ("Upcoming", "Awaiting")}
+    # 2026-12-22: a quarter- or year-precision goal is on no month page, so its leaf links the year hub's list of
+    # period-only goals instead of the month its sort-key day falls in ("All June 2027" for a Q2 2027 goal).
+    period_only = {r["url"] for r in rows if str(r.get("url") or "").startswith("/pdufa/")
+                   and r.get("st") in ("Upcoming", "Awaiting") and str(r.get("dp") or "day") != "day"}
     dec_doc = docs.get("/decisions", "")
     decs = sorted({(m.group(2), m.group(1), m.group(3)) for m in re.finditer(
         r'<a class="row" href="(/fda-decision/([A-Z0-9.]+-\d{4}-\d{2}-\d{2}))"><div class="t">(?:[^<]|<span[^>]*>[^<]*</span>)*</div><div class="d">'
@@ -259,9 +263,10 @@ def main():
             near = [x for x in up[max(0, i - 3):i + 4] if x[1] != u][:6]
             items = [(f"{t} {shown.get(h, d)}: {nm}", h) for d, h, t, nm in near]
             d0, t0 = up[i][0], up[i][2]
-            for t_, h_ in ((f"All {MON[int(d0[5:7]) - 1].capitalize()} {d0[:4]} PDUFA dates", f"/calendar/{d0[:4]}/{MON[int(d0[5:7]) - 1]}"),
-                           (f"{t0} catalyst hub", f"/ticker/{t0}")):
-                if page_exists(h_):
+            per = ((f"All {d0[:4]} PDUFA dates", f"/calendar/{d0[:4]}#windows") if u in period_only else
+                   (f"All {MON[int(d0[5:7]) - 1].capitalize()} {d0[:4]} PDUFA dates", f"/calendar/{d0[:4]}/{MON[int(d0[5:7]) - 1]}"))
+            for t_, h_ in (per, (f"{t0} catalyst hub", f"/ticker/{t0}")):
+                if page_exists(h_.split("#")[0]):
                     items.append((t_, h_))
             title = "Other upcoming FDA decisions"
         elif u in dec_idx:
