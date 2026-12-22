@@ -110,7 +110,19 @@ def bars(ticker, key, cache):
     return out
 
 
-def live_runup(series, decision_date):
+def et_today():
+    """Today's date in Eastern time (RULE 1: the market runs Eastern; this machine and CI do not)."""
+    try:
+        from zoneinfo import ZoneInfo
+        return dt.datetime.now(ZoneInfo("America/New_York")).date()
+    except Exception:
+        return (dt.datetime.utcnow() - dt.timedelta(hours=5)).date()
+
+
+MAX_STALE_SESSIONS = 3        # a "so far" figure older than this is not "so far"
+
+
+def live_runup(series, decision_date, today_et=None):
     """Move from this stock's own T-120 anchor to the latest close. None if unmeasurable."""
     if len(series) < 5:
         return None
@@ -121,6 +133,13 @@ def live_runup(series, decision_date):
     today = dt.date.fromisoformat(series[-1][0])
     if dec <= today:
         return None                                  # not upcoming
+    # 2026-12-22: the price feed stopped refreshing and every block went on quoting the 2026-11-09 close with
+    # "N to go" counted from that date, so 32 hubs counted down to decisions already made (CYTK, TEVA, VNDA,
+    # SMMT) or past due (SVRA). A run-up "so far" needs a close from the last few sessions; without one the
+    # block says nothing rather than something old.
+    t_et = today_et or et_today()
+    if dec <= t_et or sessions_between(today, t_et) > MAX_STALE_SESSIONS:
+        return None
     eve = dec - dt.timedelta(days=1)
     remaining = sessions_between(today, eve)          # sessions still to run
     elapsed = WINDOW - remaining
@@ -274,13 +293,19 @@ def main():
     cohort = json.load(open(STATS, encoding="utf-8")) if os.path.exists(STATS) else {}
     rows = list(csv.DictReader(open(STUDY, encoding="utf-8-sig", errors="replace")))
 
-    # upcoming day-precision catalysts, by ticker
+    # upcoming day-precision catalysts, by ticker.
+    # 2026-12-22 (audit relayed by the coordinator): this used to take the EARLIEST PDUFA row of any status, so a
+    # ticker with an old decision never got a live block for its next one (GILD), and a decided row whose date was
+    # still after the last cached close kept its countdown (CYTK, TEVA, VNDA after their decisions; SVRA, whose goal
+    # date passed with no action). Only an undecided row dated today or later (Eastern, RULE 1) is "this catalyst".
     upcoming = {}
+    today_et = et_today()
     if os.path.exists(DATASET):
         m = re.search(r"export default (\[.*\])",
                       open(DATASET, encoding="utf-8", errors="replace").read(), re.S)
         for e in (json.loads(m.group(1)) if m else []):
-            if e.get("dp") == "day" and e.get("d") and e.get("t") and e.get("type") == "PDUFA":
+            if (e.get("dp") == "day" and e.get("d") and e.get("t") and e.get("type") == "PDUFA"
+                    and e.get("st") == "Upcoming" and not e.get("dcd") and e["d"] >= today_et.isoformat()):
                 t = str(e["t"]).upper()
                 if t not in upcoming or e["d"] < upcoming[t]:
                     upcoming[t] = e["d"]
@@ -305,7 +330,7 @@ def main():
         ev = history(rows, t)
         live = None
         if key and t in upcoming:
-            live = live_runup(bars(t, key, cache), upcoming[t])
+            live = live_runup(bars(t, key, cache), upcoming[t], today_et)
         page = os.path.join(SITE, "ticker", t, "index.html")
         block = render(t, live, ev, cohort) if (ev or live) else ""
         if not block:

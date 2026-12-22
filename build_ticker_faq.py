@@ -45,6 +45,12 @@ except Exception:  # noqa: BLE001
 _PD = None
 
 
+
+def _srblk(doc):
+    """The STOCKRUNUP block of a hub, or "" when the hub has none."""
+    b = re.search(r"<!--STOCKRUNUP:BEGIN-->(.*?)<!--STOCKRUNUP:END-->", doc, re.S)
+    return b.group(1) if b else ""
+
 def past_due_for(tk):
     """The ticker's PDUFA rows whose goal date passed with no decision on record (build_home_past_due rule)."""
     global _PD
@@ -404,12 +410,15 @@ def main():
         # second time on the way out rendered "company&#x27;s" as literal punctuation-gibberish in
         # both the visible answer and the JSON-LD an assistant would quote.
         runup = ""
-        m = re.search(r"Median across these (\d+) decisions:.*?</div>", doc, re.S)
+        m = re.search(r"Median across these (\d+) decisions:.*?</div>", _srblk(doc), re.S)
         if m:
             runup = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", m.group(0)))).strip()
             runup = runup.split("A median over")[0].strip()
-        elif "Since its T-120 baseline" in doc:
-            mm = re.search(r"Since its T-120 baseline.*?</div>", doc, re.S)
+        # 2026-12-22: read the live sentence from the STOCKRUNUP block only. Searched across the whole page, it
+        # found this FAQ's own earlier answer, so the 2026-11-09 run-up stayed in the FAQ (and its JSON-LD) on 20
+        # hubs after build_stock_runup stopped drawing the box: the FAQ quoted itself.
+        elif "Since its T-120 baseline" in _srblk(doc):
+            mm = re.search(r"Since its T-120 baseline.*?</div>", _srblk(doc), re.S)
             if mm:
                 runup = html.unescape(
                     re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", mm.group(0)))).strip()[:320]
