@@ -5,6 +5,8 @@ row holds (audit 2026-10-18, order 1).
 Fails when a decided row's /fda-decision/{T}-{dcd} page lacks the VERIFIED block; when the block states an FDA
 action day for a row with none (decision_date_unsourced and no fda_action_date); when it omits the FDA day the
 row holds; when it states a goal date the row cannot source; or when Enspryng's omits either dateline.
+A row whose decision date is the FDA's own record and whose sponsor release sits in announcement_2 must name that
+release as the announcement, under its own date (Lohypto, 2026-12-22).
 Plant: PLANT_VERIFIED=1 pretends RHHBY-2026-10-15 states "FDA action day October 15, 2026" and must FAIL.
        PLANT_VERIFIED=2 pretends GSK-2026-10-19's goal month is credited to the FDA notification and must FAIL.
 
@@ -75,9 +77,17 @@ def main():
                 fails.append(f"/fda-decision/{slug}: goal month {gm.group(1)} is not the row's {MON[mo]} {y}")
             elif d.get("source_url") and d.get("source_url") in (d.get("decision_source_url"), d.get("fda_action_source_url")):
                 fails.append(f"/fda-decision/{slug}: goal month credited to the decision's own source, not a goal source")
-        if f"Announcement {pretty(r['dcd'])}" not in txt:
-            fails.append(f"/fda-decision/{slug}: line omits the announcement date {r['dcd']}")
         a2 = d.get("announcement_2") or {}
+        # 2026-12-22 (Lohypto): when the decision date is the FDA's own record (an FDA-list source, no sponsor
+        # announcement field, dcd == the FDA action day) and the sponsor's release is on the row as announcement_2,
+        # the announcement is that release under its own date, and the FDA list must not be called the announcement.
+        fda_only = (not d.get("announcement") and str(d.get("decision_source") or "").startswith("FDA")
+                    and a2.get("date") and a2.get("who") and d.get("fda_action_date") == r["dcd"])
+        ann_day = a2["date"] if fda_only else r["dcd"]
+        if f"Announcement {pretty(ann_day)}" not in txt:
+            fails.append(f"/fda-decision/{slug}: line omits the announcement date {ann_day}")
+        if fda_only and re.search(r"Announcement [A-Z][a-z]+ \d{1,2}, \d{4} \(\s*FDA", txt):
+            fails.append(f"/fda-decision/{slug}: line calls the FDA's record the announcement; the sponsor's release is on the row")
         if a2.get("date") and pretty(a2["date"]) not in txt:
             fails.append(f"/fda-decision/{slug}: line omits the second dateline {a2['date']} ({a2.get('who')})")
     if fails:
