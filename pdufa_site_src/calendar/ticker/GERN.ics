@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GERN catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Geron Corporation (GERN): 
+ FDA PDUFA goal dates and their outcomes\, readouts\, conference presentati
+ ons and advisory committees. Refreshed daily. All-day on the US Eastern da
+ te\; an entry spanning a month or quarter is known only to that window. Ea
+ ch entry links its source. Facts only\, not investment advice. https://www
+ .pdufa.bio/ticker/GERN
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_gern_2026-12-12@pdufa.bio
+DTSTAMP:20261213T173720Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:GERN Readout: imetelstat (RYTELO) + ruxolitinib IMproveMF updated r
+ esults\, ASH poster
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://ir.geron.com/news-releases/news-release-details/geron-corpora
+ tion-announces-six-presentations-ash-2026-highlight Source: pdufa.bio. Inf
+ ormational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/GERN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gern_2026-12-13@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:GERN Readout: imetelstat (RYTELO) + azacitidine with or without ven
+ etoclax Phase 1/1b IMAGINE trial-in-progress poster (study design\, no res
+ ults) (trial-in-progress poster\, study design only\, no results\, Dec 13\
+ , 2026)
+DESCRIPTION:Confirmed date. Status: Trial-in-progress poster\, study design
+  only\, no results\, Dec 13\, 2026. Company source: https://ir.geron.com/n
+ ews-releases/news-release-details/geron-corporation-announces-six-presenta
+ tions-ash-2026-highlight Primary source: https://www.globenewswire.com/new
+ s-release/2026/11/04/3395386/35501/en/geron-corporation-to-present-data-hi
+ ghlighting-clinical-and-biological-activity-of-rytelo-imetelstat-at-ash-20
+ 26.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/GERN
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

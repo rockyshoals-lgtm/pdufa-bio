@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BIOA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for BioAge Labs\, Inc. (BIOA):
+  FDA PDUFA goal dates and their outcomes\, readouts\, conference presentat
+ ions and advisory committees. Refreshed daily. All-day on the US Eastern d
+ ate\; an entry spanning a month or quarter is known only to that window. E
+ ach entry links its source. Facts only\, not investment advice. https://ww
+ w.pdufa.bio/ticker/BIOA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_bioa_2026-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270101
+SUMMARY:~BIOA Readout: BGE-102 (oral NLRP3 inhibitor) Phase 2 QUELL-CV Phas
+ e 2 topline (cardiovascular…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Metabolic. Status: Guided. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/11/05/3397158/0/en/bioa
+ ge-labs-reports-third-quarter-2026-financial-results-and-provides-business
+ -updates.html Source: pdufa.bio. Informational only\, not investment advic
+ e.
+URL:https://www.pdufa.bio/ticker/BIOA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

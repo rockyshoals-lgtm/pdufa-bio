@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WORLD catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for WORLDSymposium Annual Rese
+ arch Meeting (WORLD): FDA PDUFA goal dates and their outcomes\, readouts\,
+  conference presentations and advisory committees. Refreshed daily. All-da
+ y on the US Eastern date\; an entry spanning a month or quarter is known o
+ nly to that window. Each entry links its source. Facts only\, not investme
+ nt advice. https://www.pdufa.bio/ticker/WORLD
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:conf_world_2027-01-31@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:WORLD Conference: WORLDSymposium Annual Research Meeting
+DESCRIPTION:Confirmed date. Area: Lysosomal and rare metabolic disease. Sta
+ tus: Scheduled. Source: pdufa.bio. Informational only\, not investment adv
+ ice.
+URL:https://www.pdufa.bio/conference/WORLD
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

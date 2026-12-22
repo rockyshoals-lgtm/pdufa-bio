@@ -1,0 +1,229 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GILD catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Gilead Sciences\, Inc. (GI
+ LD): FDA PDUFA goal dates and their outcomes\, readouts\, conference prese
+ ntations and advisory committees. Refreshed daily. All-day on the US Easte
+ rn date\; an entry spanning a month or quarter is known only to that windo
+ w. Each entry links its source. Facts only\, not investment advice. https:
+ //www.pdufa.bio/ticker/GILD
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-e236df6768225c72ed60@pdufa.bio
+DTSTAMP:20260829T053700Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:GILD FDA decision (Approved): Bictegravir and Lenacapavir - (ARTIST
+ RY-2)
+DESCRIPTION:Bictegravir and Lenacapavir - (ARTISTRY-2)\, Gilead Sciences\, 
+ Inc. (GILD).\nFDA decision: Approved. Decision date on record: August 27\,
+  2026. The PDUFA goal date was August 27\, 2026.\nSource for the decision:
+  https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221443Orig1
+ s000ltr.pdf\nSource for the date: https://www.sec.gov/Archives/edgar/data/
+ 882095/000088209526000022/exhibit991earningspressrel.htm\npdufa.bio: https
+ ://www.pdufa.bio/fda-decision/GILD-2026-08-27\nAll-day\, on the US Eastern
+  date. Facts only\, not investment advice.
+LAST-MODIFIED:20260829T053700Z
+URL:https://www.pdufa.bio/fda-decision/GILD-2026-08-27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-882aadd5e85e9cb78c75@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:GILD PDUFA: Anito-cel (anitocabtagene autoleucel)
+DESCRIPTION:Anito-cel (anitocabtagene autoleucel)\, Gilead Sciences\, Inc. 
+ (GILD).\nFDA PDUFA goal date: December 23\, 2026.\nStatus: Upcoming.\nAppl
+ ication: BLA. Filed for: Relapsed or refractory multiple myeloma after thr
+ ee or more prior lines of therapy.\nSource for the date: https://www.busin
+ esswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership
+ -With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/\npdufa.bio: http
+ s://www.pdufa.bio/pdufa/GILD-anito-cel\nAll-day\, on the US Eastern date. 
+ Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/GILD-anito-cel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gild_2026-12-12@pdufa.bio
+DTSTAMP:20261213T012200Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:GILD Readout: anitocabtagene autoleucel (anito-cel) iMMagine-1 Phas
+ e 2 (registrational) iMMagine-1…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.businesswire.com/news/home/20261211145322/en/Anito-cel-Show
+ s-Durable-Disease-Control-as-Multiple-Myeloma-Data-Matures Source: pdufa.b
+ io. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/GILD
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gild_2026-12-12-anitocabta@pdufa.bio
+DTSTAMP:20261213T012200Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:GILD Readout: anitocabtagene autoleucel (anito-cel) GEM-AnitoFIRST 
+ Phase 2 (PETHEMA Foundation)…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.businesswire.com/news/home/20261211145322/en/Anito-cel-Show
+ s-Durable-Disease-Control-as-Multiple-Myeloma-Data-Matures Source: pdufa.b
+ io. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/GILD
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gild_2026-12-12-yescarta@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:GILD Readout: Yescarta (axicabtagene ciloleucel) Phase 2 ZUMA-12 5-
+ year follow-up\, ASH 2026 poster #1912 (scheduled date passed\, no company
+  results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-
+ Pipeline-and-Portfolio-at-ASH-2026/ Source: pdufa.bio. Informational only\
+ , not investment advice.
+URL:https://www.pdufa.bio/ticker/GILD
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gild_2026-12-13@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:GILD Readout: Axi-Cel-2 (double-dose axicabtagene ciloleucel) Phase
+  1b ENCORE-1 results\, ASH 2026 oral… (scheduled date passed\, no compan
+ y results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-
+ Pipeline-and-Portfolio-at-ASH-2026/ Source: pdufa.bio. Informational only\
+ , not investment advice.
+URL:https://www.pdufa.bio/ticker/GILD
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gild_2026-12-13-gamgertami@pdufa.bio
+DTSTAMP:20261213T173720Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:GILD Readout: gamgertamig (CM336/OM336) Phase 1b initial clinical e
+ xperience (ASH 2026 poster #3008)
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/12/13/3420363/0/en/lakefront-biotherape
+ utics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-he
+ matology-meeting.html Source: pdufa.bio. Informational only\, not investme
+ nt advice.
+URL:https://www.pdufa.bio/ticker/GILD
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gild_2026-12-14@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:GILD Readout: Yescarta (axicabtagene ciloleucel) Phase 2 GELTAMO LA
+ TE-R Second interim analysis\, ASH… (scheduled date passed\, no company 
+ results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-
+ Pipeline-and-Portfolio-at-ASH-2026/ Source: pdufa.bio. Informational only\
+ , not investment advice.
+URL:https://www.pdufa.bio/ticker/GILD
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gild_2026-12-14-kite753@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:GILD Readout: KITE-753 Phase 1 PALISADES-1 (multicenter) Updated Ph
+ ase 1 results\, ASH 2026 poster #5944 (scheduled date passed\, no company 
+ results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.businesswire.com/news/home/
+ 20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-
+ Pipeline-and-Portfolio-at-ASH-2026/ Source: pdufa.bio. Informational only\
+ , not investment advice.
+URL:https://www.pdufa.bio/ticker/GILD
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-13c3d72ead094a0d08af@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:GILD PDUFA: Yeztugo (lenacapavir) once-weekly oral
+DESCRIPTION:Yeztugo (lenacapavir) once-weekly oral\, Gilead Sciences\, Inc.
+  (GILD).\nFDA PDUFA goal date: February 2\, 2027.\nStatus: Upcoming.\nAppl
+ ication: sNDA. Filed for: HIV pre-exposure prophylaxis (PrEP)\, once-weekl
+ y oral tablets.\nSource for the date: https://www.sec.gov/Archives/edgar/d
+ ata/882095/000088209526000031/gild-20260630.htm\npdufa.bio: https://www.pd
+ ufa.bio/pdufa/GILD-yeztugo\nAll-day\, on the US Eastern date. Facts only\,
+  not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/GILD-yeztugo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-567634ede6f3554b59da@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:GILD PDUFA: Biktarvy - HIV-1 in infants and children from 4 weeks (
+ sNDA + tablet-for-oral-suspension NDA\, priority review)
+DESCRIPTION:Biktarvy - HIV-1 in infants and children from 4 weeks (sNDA + t
+ ablet-for-oral-suspension NDA\, priority review)\, Gilead Sciences\, Inc. 
+ (GILD).\nFDA PDUFA goal date: March 25\, 2027.\nStatus: Upcoming.\nApplica
+ tion: sNDA. Filed for: HIV-1 in infants and children as young as 4 weeks o
+ f age who weigh at least 3 kg.\nSource for the date: https://www.gilead.co
+ m/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktar
+ vy-applications-for-infants-and-children-living-with-hiv-including-a-new-t
+ ablet-for-oral-suspension-formulation\npdufa.bio: https://www.pdufa.bio/pd
+ ufa/GILD-biktarvy-pediatric\nAll-day\, on the US Eastern date. Facts only\
+ , not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/GILD-biktarvy-pediatric
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_gild_2027-03-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270401
+SUMMARY:~GILD Readout: Sacituzumab Govitecan
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT05186974 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/GILD
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

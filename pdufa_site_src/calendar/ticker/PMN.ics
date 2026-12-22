@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PMN catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for ProMIS Neurosciences Inc. 
+ (PMN): FDA PDUFA goal dates and their outcomes\, readouts\, conference pre
+ sentations and advisory committees. Refreshed daily. All-day on the US Eas
+ tern date\; an entry spanning a month or quarter is known only to that win
+ dow. Each entry links its source. Facts only\, not investment advice. http
+ s://www.pdufa.bio/ticker/PMN
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_pmn_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~PMN Readout: PMN310 PRECISE-AD Phase 1b Unblinded 12-month topline
+  data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: CNS. Status: Guided. Primary source: htt
+ ps://www.globenewswire.com/news-release/2026/11/12/3402215/0/en/promis-neu
+ rosciences-announces-third-quarter-2026-financial-results-and-reaffirms-fi
+ rst-quarter-2027-topline-data-timing.html Source: pdufa.bio. Informational
+  only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/PMN
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

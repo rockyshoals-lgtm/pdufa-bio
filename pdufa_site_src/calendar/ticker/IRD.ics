@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IRD catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Opus Genetics\, Inc. (IRD)
+ : FDA PDUFA goal dates and their outcomes\, readouts\, conference presenta
+ tions and advisory committees. Refreshed daily. All-day on the US Eastern 
+ date\; an entry spanning a month or quarter is known only to that window. 
+ Each entry links its source. Facts only\, not investment advice. https://w
+ ww.pdufa.bio/ticker/IRD
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-7e161f2b6fdf94f3da8c@pdufa.bio
+DTSTAMP:20261017T042951Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:IRD/VTRS FDA decision (Approved): Phentolamine ophthalmic solution 
+ 0.75%
+DESCRIPTION:Phentolamine ophthalmic solution 0.75%\, Opus Genetics\, Inc. (
+ IRD) and Viatris Inc. (VTRS).\nFDA decision: Approved. Decision date on re
+ cord: October 16\, 2026. The PDUFA goal date was October 17\, 2026.\nSourc
+ e for the decision: https://ir.opusgtx.com/press-releases/detail/546/opus-
+ genetics-announces-fda-approval-of-phentolamine-ophthalmic-solution-0-75-f
+ or-the-treatment-of-presbyopia\nSource for the date: https://ir.opusgtx.co
+ m/press-releases/detail/519/opus-genetics-announces-fda-acceptance-of-supp
+ lemental-new-drug-application-for-phentolamine-ophthalmic-solution-0-75-fo
+ r-the-treatment-of-presbyopia\npdufa.bio: https://www.pdufa.bio/fda-decisi
+ on/IRD-2026-10-16\nAll-day\, on the US Eastern date. Facts only\, not inve
+ stment advice.
+LAST-MODIFIED:20261017T042951Z
+URL:https://www.pdufa.bio/fda-decision/IRD-2026-10-16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_ird_2027-06-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~IRD Readout: OPGx-BEST1 Phase 1/2 BIRD-1\, Cohort 2 Topline incl. 
+ 3-month Cohort 2 data and 6-month…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Ophthalmology. Status: Guided. Primary s
+ ource: https://www.globenewswire.com/news-release/2026/11/10/3399299/0/en/
+ opus-genetics-announces-financial-results-for-third-quarter-2026-and-provi
+ des-corporate-update.html Source: pdufa.bio. Informational only\, not inve
+ stment advice.
+URL:https://www.pdufa.bio/ticker/IRD
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

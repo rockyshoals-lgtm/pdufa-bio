@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BLTE catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Belite Bio\, Inc (BLTE): F
+ DA PDUFA goal dates and their outcomes\, readouts\, conference presentatio
+ ns and advisory committees. Refreshed daily. All-day on the US Eastern dat
+ e\; an entry spanning a month or quarter is known only to that window. Eac
+ h entry links its source. Facts only\, not investment advice. https://www.
+ pdufa.bio/ticker/BLTE
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_blte_2026-12-03@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:BLTE Readout: tinlarebant Phase 3 DRAGON Results\, FLORetina ICOOR 
+ 2026 free paper (results presented Dec 3\, 2026)
+DESCRIPTION:Confirmed date. Status: Results presented Dec 3\, 2026. Results
+  source: https://belitebio.gcs-web.com/static-files/771a0dad-3a13-4858-b57
+ 3-f08dbe622d45 Primary source: https://www.globenewswire.com/news-release/
+ 2026/11/30/3411882/0/en/belite-bio-announces-oral-presentations-at-the-flo
+ retina-icoor-meeting-2026-and-the-eyenovate-retina-futura-clinical-trials-
+ conference.html Source: pdufa.bio. Informational only\, not investment adv
+ ice.
+URL:https://www.pdufa.bio/ticker/BLTE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-e081339bc061ba152408@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:BLTE PDUFA: Tinlarebant - Stargardt disease type 1
+DESCRIPTION:Tinlarebant - Stargardt disease type 1\, Belite Bio\, Inc (BLTE
+ ).\nFDA PDUFA goal date: May 12\, 2027.\nStatus: Upcoming.\nApplication: N
+ DA. Filed for: Stargardt disease type 1 (STGD1).\nSource for the date: htt
+ ps://www.globenewswire.com/news-release/2026/11/20/3407395/0/en/belite-bio
+ -announces-extension-of-fda-review-timeline-for-tinlarebant-nda.html\npduf
+ a.bio: https://www.pdufa.bio/pdufa/BLTE-tinlarebant\nAll-day\, on the US E
+ astern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/BLTE-tinlarebant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_blte_2027-06-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270701
+SUMMARY:~BLTE Readout: Tinlarebant
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Oph
+ thalmology. Status: Estimated. Primary source: https://clinicaltrials.gov/
+ study/NCT05949593 Source: pdufa.bio. Informational only\, not investment a
+ dvice.
+URL:https://www.pdufa.bio/ticker/BLTE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

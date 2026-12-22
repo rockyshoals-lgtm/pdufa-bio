@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RARE catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Ultragenyx Pharmaceutical 
+ Inc. (RARE): FDA PDUFA goal dates and their outcomes\, readouts\, conferen
+ ce presentations and advisory committees. Refreshed daily. All-day on the 
+ US Eastern date\; an entry spanning a month or quarter is known only to th
+ at window. Each entry links its source. Facts only\, not investment advice
+ . https://www.pdufa.bio/ticker/RARE
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-857bf00673e13373dd96@pdufa.bio
+DTSTAMP:20260919T205310Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:RARE FDA decision (Approved): FAYUVI (rebisufligene etisparvovec-ho
+ pf\; UX111 / ABO-102)
+DESCRIPTION:FAYUVI (rebisufligene etisparvovec-hopf\; UX111 / ABO-102)\, Ul
+ tragenyx Pharmaceutical Inc. (RARE).\nFDA decision: Approved. Decision dat
+ e on record: September 17\, 2026. The PDUFA goal date was September 19\, 2
+ 026.\nSource for the decision: https://www.sec.gov/Archives/edgar/data/151
+ 5673/000151567326000006/rare-20260917.htm\nSource for the date: https://ww
+ w.sec.gov/Archives/edgar/data/1515673/000119312526139084/rare-20260402.htm
+ \npdufa.bio: https://www.pdufa.bio/fda-decision/RARE-2026-09-17\nAll-day\,
+  on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20260919T205310Z
+URL:https://www.pdufa.bio/fda-decision/RARE-2026-09-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_rare_2027-01-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:~RARE Readout: Setrusumab
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Oth
+ er. Status: Estimated. Primary source: https://clinicaltrials.gov/study/NC
+ T06636071 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/RARE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_rare_2027-08-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270901
+SUMMARY:~RARE Readout: Triheptanoin
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Oth
+ er. Status: Estimated. Primary source: https://clinicaltrials.gov/study/NC
+ T05933200 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/RARE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

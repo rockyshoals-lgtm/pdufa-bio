@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CLYM catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Climb Bio\, Inc. (CLYM): F
+ DA PDUFA goal dates and their outcomes\, readouts\, conference presentatio
+ ns and advisory committees. Refreshed daily. All-day on the US Eastern dat
+ e\; an entry spanning a month or quarter is known only to that window. Eac
+ h entry links its source. Facts only\, not investment advice. https://www.
+ pdufa.bio/ticker/CLYM
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_clym_2026-12-13@pdufa.bio
+DTSTAMP:20261214T015442Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:CLYM Readout: budoprutug (anti-CD19 monoclonal antibody) Phase 1b n
+ ew data\, ASH poster (3003)
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/12/14/3420390/0/en/cl
+ imb-bio-presents-phase-1b-data-for-budoprutug-in-primary-immune-thrombocyt
+ openia-at-the-68th-ash-annual-meeting.html Source: pdufa.bio. Informationa
+ l only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CLYM
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

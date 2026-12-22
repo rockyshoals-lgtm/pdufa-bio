@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ESMO catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for European Society for Medic
+ al Oncology Congress (ESMO): FDA PDUFA goal dates and their outcomes\, rea
+ douts\, conference presentations and advisory committees. Refreshed daily.
+  All-day on the US Eastern date\; an entry spanning a month or quarter is 
+ known only to that window. Each entry links its source. Facts only\, not i
+ nvestment advice. https://www.pdufa.bio/ticker/ESMO
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:conf_esmo_2026-10-23@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:ESMO Conference: European Society for Medical Oncology Congress
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Ended. Source: pdufa.bi
+ o. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/ESMO
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:conf_esmo_2027-09-17@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:ESMO Conference: ESMO Congress 2027
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Scheduled. Source: pduf
+ a.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/ESMO
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

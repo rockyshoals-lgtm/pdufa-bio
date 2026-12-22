@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AKTS catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Aktis Oncology\, Inc. (AKT
+ S): FDA PDUFA goal dates and their outcomes\, readouts\, conference presen
+ tations and advisory committees. Refreshed daily. All-day on the US Easter
+ n date\; an entry spanning a month or quarter is known only to that window
+ . Each entry links its source. Facts only\, not investment advice. https:/
+ /www.pdufa.bio/ticker/AKTS
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_akts_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~AKTS Readout: AKY-1189 ([225Ac]Ac-AKY-1189\, Nectin-4 radioconjuga
+ te) NECTINIUM-2 Phase 1b…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://www.globenewswire.com/news-release/2026/11/12/3401509/0/en/aktis
+ -oncology-reports-third-quarter-financial-results-and-highlights-clinical-
+ trial-progress.html Source: pdufa.bio. Informational only\, not investment
+  advice.
+URL:https://www.pdufa.bio/ticker/AKTS
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

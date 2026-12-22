@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BCRX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for BioCryst Pharmaceuticals\,
+  Inc. (BCRX): FDA PDUFA goal dates and their outcomes\, readouts\, confere
+ nce presentations and advisory committees. Refreshed daily. All-day on the
+  US Eastern date\; an entry spanning a month or quarter is known only to t
+ hat window. Each entry links its source. Facts only\, not investment advic
+ e. https://www.pdufa.bio/ticker/BCRX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_bcrx_2026-12-31@pdufa.bio
+DTSTAMP:20261216T133719Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:BCRX Readout: BCX17725 Phase 1 (Part 4\, patients) Initial patient 
+ data
+DESCRIPTION:Confirmed date. Area: Rare disease. Status: Reported. Primary s
+ ource: https://ir.biocryst.com/news-releases/news-release-details/biocryst
+ -reports-positive-early-clinical-data-ongoing-study Source: pdufa.bio. Inf
+ ormational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BCRX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bcrx_2027-09-30@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20271001
+SUMMARY:~BCRX Readout: Navenibart ALPHA-ORBIT (pivotal) Pivotal topline (si
+ x- and twelve-month endpoints)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Rare disease. Status: Guided. Primary so
+ urce: https://www.globenewswire.com/news-release/2026/11/04/3395167/29446/
+ en/biocryst-reports-third-quarter-2026-financial-results.html Source: pduf
+ a.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BCRX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CGON catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for CG Oncology\, Inc. (CGON):
+  FDA PDUFA goal dates and their outcomes\, readouts\, conference presentat
+ ions and advisory committees. Refreshed daily. All-day on the US Eastern d
+ ate\; an entry spanning a month or quarter is known only to that window. E
+ ach entry links its source. Facts only\, not investment advice. https://ww
+ w.pdufa.bio/ticker/CGON
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_cgon_2026-12-02@pdufa.bio
+DTSTAMP:20261202T042401Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:CGON Readout: cretostimogene grenadenorepvec (adjuvant intravesical
+ ) PIVOT-006\, Phase 3 topline…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/11/16/3403439/0/en/pivo
+ t-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-
+ in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-no
+ n-muscle-invasive-bladder-ca.html Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/CGON
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_cgon_2026-12-04@pdufa.bio
+DTSTAMP:20261205T020909Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:CGON Readout: cretostimogene grenadenorepvec + gemcitabine CORE-008
+  Cohort CX sustained one-year…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://ir.cgoncology.com/news-releases/news-release-details/late-break
+ ing-cretostimogene-grenadenorepvec-data-society Source: pdufa.bio. Informa
+ tional only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CGON
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_cgon_2026-12-04-cretostimo@pdufa.bio
+DTSTAMP:20261126T231937Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:CGON Readout: cretostimogene grenadenorepvec BOND-003 Cohort P (Pha
+ se 3) Updated results from BOND-003… (results presented Dec 4\, 2026)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Results presented Dec 4
+ \, 2026. Results source: https://cgoncology.com/wp-content/uploads/2026/12
+ /SUO_2026_BOND-003_Cohort_P_12-Month_Poster.pdf Primary source: https://ww
+ w.globenewswire.com/news-release/2026/11/25/3410154/0/en/cg-oncology-to-pr
+ esent-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologi
+ c-oncology-27th-annual-meeting.html Source: pdufa.bio. Informational only\
+ , not investment advice.
+URL:https://www.pdufa.bio/ticker/CGON
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

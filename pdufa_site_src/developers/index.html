@@ -99,7 +99,7 @@ var k=e.querySelector('[data-fresh-tk]');if(k&&j.next_ticker){k.textContent=j.ne
 &bull; <b>The per-event run-up series</b>: the daily T-120 &rarr; T+5 price path for <b>1,128 FDA decisions</b> (of the study&rsquo;s 1,162, those with 120 trading days of history before the decision; the days after fill in as they trade), as numbers. We show a picture of it; we&rsquo;ve never published the series. <code class="code">/api/v1/runup</code><br>
 &bull; <b>Bulk export</b> of the whole dataset (CSV / JSONL)<br>
 &bull; <b>100,000 requests/month</b> instead of 1,000/day<br>
-&bull; <b>Subscribable .ics</b> calendar feeds, filtered to your tickers (the all-catalyst <a href="/calendar.ics" style="color:#9ec5ff">/calendar.ics</a> is free)
+&bull; <b>One combined .ics feed</b> across many tickers and catalyst types, keyed to you (<code class="code">/api/v1/calendar.ics</code>). A feed for any single ticker (<code class="code">/calendar/ticker/{TICKER}.ics</code>, linked from each ticker page) and the all-catalyst <a href="/calendar.ics" style="color:#9ec5ff">/calendar.ics</a> are free
 </div>
 </div>
 <p>In other words: <b>you pay for scale and for the series, not for secrets.</b> The catalyst facts are free forever: that&rsquo;s the whole point of the calendar.</p>

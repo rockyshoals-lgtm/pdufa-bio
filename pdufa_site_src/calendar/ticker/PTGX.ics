@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PTGX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Protagonist Therapeutics I
+ nc. (PTGX): FDA PDUFA goal dates and their outcomes\, readouts\, conferenc
+ e presentations and advisory committees. Refreshed daily. All-day on the U
+ S Eastern date\; an entry spanning a month or quarter is known only to tha
+ t window. Each entry links its source. Facts only\, not investment advice.
+  https://www.pdufa.bio/ticker/PTGX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-b632d00797fb8bdd9076@pdufa.bio
+DTSTAMP:20260903T010624Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:PTGX FDA decision (Approved): Rusfertide - (REVIVE)
+DESCRIPTION:Rusfertide - (REVIVE)\, Protagonist Therapeutics Inc. (PTGX).\n
+ FDA decision: Approved. Decision date on record: August 28\, 2026. The PDU
+ FA goal date was Q3 2026.\nSource for the decision: https://www.accessdata
+ .fda.gov/drugsatfda_docs/appletter/2026/220605Orig1s000ltr.pdf\nSource for
+  the date: https://www.sec.gov/Archives/edgar/data/1395064/000139506426000
+ 007/form6k_030226.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/PTGX-
+ 2026-08-28\nAll-day\, on the US Eastern date. Facts only\, not investment 
+ advice.
+LAST-MODIFIED:20260903T010624Z
+URL:https://www.pdufa.bio/fda-decision/PTGX-2026-08-28
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

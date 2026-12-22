@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OTSKY catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Otsuka Pharmaceutical (OTS
+ KY): FDA PDUFA goal dates and their outcomes\, readouts\, conference prese
+ ntations and advisory committees. Refreshed daily. All-day on the US Easte
+ rn date\; an entry spanning a month or quarter is known only to that windo
+ w. Each entry links its source. Facts only\, not investment advice. https:
+ //www.pdufa.bio/ticker/OTSKY
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-449118cfad971f35b32b@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:OTSKY PDUFA: VOYXACT (sibeprenlimab-szsi) - IgA nephropathy\, tradi
+ tional approval (sBLA\, priority review)
+DESCRIPTION:VOYXACT (sibeprenlimab-szsi) - IgA nephropathy\, traditional ap
+ proval (sBLA\, priority review)\, Otsuka Pharmaceutical (OTSKY).\nFDA PDUF
+ A goal date: April 6\, 2027.\nStatus: Upcoming.\nApplication: sBLA. Filed 
+ for: Primary immunoglobulin A nephropathy (IgAN) at risk for disease progr
+ ession\, traditional approval.\nSource for the date: https://otsuka-us.com
+ /voyxact-sBLA-filing-acceptance-update\npdufa.bio: https://www.pdufa.bio/p
+ dufa/OTSKY-voyxact\nAll-day\, on the US Eastern date. Facts only\, not inv
+ estment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/OTSKY-voyxact
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

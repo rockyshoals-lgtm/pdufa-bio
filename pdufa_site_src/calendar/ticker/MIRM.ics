@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MIRM catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Mirum Pharmaceuticals\, In
+ c. (MIRM): FDA PDUFA goal dates and their outcomes\, readouts\, conference
+  presentations and advisory committees. Refreshed daily. All-day on the US
+  Eastern date\; an entry spanning a month or quarter is known only to that
+  window. Each entry links its source. Facts only\, not investment advice. 
+ https://www.pdufa.bio/ticker/MIRM
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-ddccb84616365506d349@pdufa.bio
+DTSTAMP:20260927T040110Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:INCY/MIRM FDA decision (Approved): Atebrioz (zilurgisertib)
+DESCRIPTION:Atebrioz (zilurgisertib)\, Incyte Corp (INCY) and Mirum Pharmac
+ euticals\, Inc. (MIRM).\nFDA decision: Approved. Decision date on record: 
+ September 25\, 2026. The PDUFA goal date was September 26\, 2026.\nSource 
+ for the decision: https://www.fda.gov/drugs/news-events-human-drugs/fda-ap
+ proves-third-treatment-fibrodysplasia-ossificans-progressiva\nSource for t
+ he date: https://www.sec.gov/Archives/edgar/data/1759425/00017594252600003
+ 6/mirm-20260506xexx991.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/
+ INCY-2026-09-25\nAll-day\, on the US Eastern date. Facts only\, not invest
+ ment advice.
+LAST-MODIFIED:20260927T040110Z
+URL:https://www.pdufa.bio/fda-decision/INCY-2026-09-25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_mirm_2026-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:MIRM Readout: AZURE-1 readout
+DESCRIPTION:Confirmed date. Area: Infectious. Status: Reported. Primary sou
+ rce: https://www.businesswire.com/news/home/20260928804552/en/Mirum-Pharma
+ ceuticals-Announces-Primary-Endpoint-Met-in-Phase-3-AZURE-1-Study-of-Brelo
+ vitug-in-Chronic-Hepatitis-Delta-Virus/ Source: pdufa.bio. Informational o
+ nly\, not investment advice.
+URL:https://www.pdufa.bio/ticker/MIRM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_mirm_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~MIRM Readout: volixibat VANTAGE Phase 2b topline
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Hepatology. Status: Guided. Primary sour
+ ce: https://www.businesswire.com/news/home/20261103832135/en/Mirum-Pharmac
+ euticals-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Busines
+ s-Update/ Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/MIRM
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

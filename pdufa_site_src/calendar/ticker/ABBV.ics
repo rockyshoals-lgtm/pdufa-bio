@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ABBV catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for AbbVie (ABBV): FDA PDUFA g
+ oal dates and their outcomes\, readouts\, conference presentations and adv
+ isory committees. Refreshed daily. All-day on the US Eastern date\; an ent
+ ry spanning a month or quarter is known only to that window. Each entry li
+ nks its source. Facts only\, not investment advice. https://www.pdufa.bio/
+ ticker/ABBV
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-81c1ccc4568c933790ad@pdufa.bio
+DTSTAMP:20261003T190404Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:ABBV FDA decision (Approved): JUVMO (tavapadon)
+DESCRIPTION:JUVMO (tavapadon)\, AbbVie (ABBV).\nFDA decision: Approved. Dec
+ ision date on record: September 28\, 2026. No PDUFA goal date is on record
+ .\nSource for the decision: https://www.accessdata.fda.gov/drugsatfda_docs
+ /appletter/2026/220415Orig1s000ltr.pdf\npdufa.bio: https://www.pdufa.bio/f
+ da-decision/ABBV-2026-09-28\nAll-day\, on the US Eastern date. Facts only\
+ , not investment advice.
+LAST-MODIFIED:20261003T190404Z
+URL:https://www.pdufa.bio/fda-decision/ABBV-2026-09-28
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_abbv_2026-09-10@pdufa.bio
+DTSTAMP:20261208T092426Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:ABBV Readout: atogepant (QULIPTA / AQUIPTA) Phase 3 LUNA Topline re
+ sults
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.p
+ rnewswire.com/news-releases/abbvie-extends-migraine-leadership-with-positi
+ ve-phase-3-atogepant-results-in-menstrual-migraine-302874436.html Source: 
+ pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ABBV
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_abbv_2026-12-01@pdufa.bio
+DTSTAMP:20261202T081326Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:ABBV Readout: ubrogepant (UBRELVY) Phase 3 MOSAIC results
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.p
+ rnewswire.com/news-releases/abbvie-announces-positive-phase-3-ubrelvy-ubro
+ gepant-results-addressing-an-important-unmet-need-in-menstrual-migraine-30
+ 2953239.html Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/ABBV
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_abbv_2026-12-01-bretisiloc@pdufa.bio
+DTSTAMP:20261202T081326Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:ABBV Readout: bretisilocin Phase 2 proof-of-concept study topline r
+ esults (monotherapy cohorts)
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.p
+ rnewswire.com/news-releases/abbvie-plans-to-advance-bretisilocin-to-phase-
+ 3-development-in-major-depressive-disorder-following-results-from-phase-2-
+ study-302953408.html Source: pdufa.bio. Informational only\, not investmen
+ t advice.
+URL:https://www.pdufa.bio/ticker/ABBV
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_abbv_2026-12-08@pdufa.bio
+DTSTAMP:20261208T092426Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:ABBV Readout: atogepant (QULIPTA / AQUIPTA) Phase 3 LUNA Full resul
+ ts (European Headache Congress…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.p
+ rnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-show
+ ing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migr
+ aine-days-302959564.html Source: pdufa.bio. Informational only\, not inves
+ tment advice.
+URL:https://www.pdufa.bio/ticker/ABBV
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_abbv_2026-12-12@pdufa.bio
+DTSTAMP:20261211T132827Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ABBV Readout: ABBV-2001 (ISB 2001) Phase 1 TRIgnite-1 Updated dose 
+ escalation and dose expansion data… (scheduled date passed\, no company 
+ results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.prnewswire.com/news-release
+ s/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-acro
+ ss-its-next-generation-blood-cancer-portfolio-302959116.html Source: pdufa
+ .bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ABBV
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_abbv_2026-12-12-etentamig@pdufa.bio
+DTSTAMP:20261211T132827Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ABBV Readout: etentamig + daratumumab Phase 2/3 ENTRUST-IFM/PETHEMA
+  Preliminary results of the Phase 2… (scheduled date passed\, no company
+  results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.prnewswire.com/news-release
+ s/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-acro
+ ss-its-next-generation-blood-cancer-portfolio-302959116.html Source: pdufa
+ .bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ABBV
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_abbv_2026-12-12-sim0500@pdufa.bio
+DTSTAMP:20261211T132827Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ABBV Readout: SIM0500 Phase 1 First-in-human global (dose-escalatio
+ n phase) Initial results from the… (scheduled date passed\, no company r
+ esults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.prnewswire.com/news-release
+ s/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-acro
+ ss-its-next-generation-blood-cancer-portfolio-302959116.html Source: pdufa
+ .bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ABBV
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_abbv_2026-12-14@pdufa.bio
+DTSTAMP:20261211T132827Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ABBV Readout: venetoclax Phase 2 VENETIAN Primary analysis of debul
+ king and/or ramp-up strategies for… (scheduled date passed\, no company 
+ results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.prnewswire.com/news-release
+ s/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-acro
+ ss-its-next-generation-blood-cancer-portfolio-302959116.html Source: pdufa
+ .bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ABBV
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

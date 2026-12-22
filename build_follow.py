@@ -60,9 +60,10 @@ NEXT_TICKER, NEXT_SITE = 4, 3
 
 # 2026-12-20 (red team): /developers lists "Subscribable .ics calendar feeds, filtered to your tickers" as a Pro
 # feature, so free per-ticker feeds wait for David's yes. Off: no /calendar/ticker feed is written or linked; the blocks
-# offer the free all-PDUFA feed (/calendar/pdufa.ics) instead. On: flip to True, update the /developers Pro list, and
-# add a vercel.json header rule for /calendar/ticker/:file (text/calendar; charset=utf-8) like /pdufa/:slug/event.ics.
-TICKER_FEEDS = False
+# offer the free all-PDUFA feed (/calendar/pdufa.ics) instead. 2026-12-21 David: "Make them free" -- on; /developers' Pro
+# list now sells only the keyed multi-ticker /api/v1/calendar.ics, and vercel.json serves /calendar/ticker/:file as
+# text/calendar.
+TICKER_FEEDS = True
 
 # America/New_York, the US rules in force since 2007. Every feed carries it, so a feed with no dated entry left is
 # still a calendar with one component, as RFC 5545 requires.
@@ -161,15 +162,16 @@ def company_of(rows):
     return names
 
 
-def feed_text(t, company, events):
+def feed_text(t, company, events, hub=""):
     who = f"{company} ({t})" if company else t
+    hub = hub or f"/ticker/{t}"
     L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//pdufa.bio//ticker catalysts//EN", "CALSCALE:GREGORIAN",
          "METHOD:PUBLISH", f"X-WR-CALNAME:{F.esc(t + ' catalysts (pdufa.bio)')}",
          "X-WR-CALDESC:" + F.esc(f"Dated catalysts pdufa.bio holds for {who}: FDA PDUFA goal dates and their "
                                  f"outcomes, readouts, conference presentations and advisory committees. Refreshed "
                                  f"daily. All-day on the US Eastern date; an entry spanning a month or quarter is "
                                  f"known only to that window. Each entry links its source. Facts only, not "
-                                 f"investment advice. {BASE}/ticker/{t}"),
+                                 f"investment advice. {BASE}{hub}"),
          "X-WR-TIMEZONE:America/New_York", "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]
     L += VTIMEZONE
     for _k, lines in sorted(events, key=lambda x: x[0]):
@@ -410,7 +412,7 @@ def main(dry=False):
     if not dry and tickers:
         os.makedirs(FEED_DIR, exist_ok=True)
     for t in tickers:
-        txt = feed_text(t, names.get(t, ""), events.get(t, []))
+        txt = feed_text(t, names.get(t, ""), events.get(t, []), redir.get(f"/ticker/{t}", ""))
         f = os.path.join(FEED_DIR, t + ".ics")
         written += 1
         old = io.open(f, encoding="utf-8", newline="").read() if os.path.exists(f) else None

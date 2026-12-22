@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IVVD catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Invivyd\, Inc. (IVVD): FDA
+  PDUFA goal dates and their outcomes\, readouts\, conference presentations
+  and advisory committees. Refreshed daily. All-day on the US Eastern date\
+ ; an entry spanning a month or quarter is known only to that window. Each 
+ entry links its source. Facts only\, not investment advice. https://www.pd
+ ufa.bio/ticker/IVVD
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_ivvd_2026-08-15@pdufa.bio
+DTSTAMP:20261127T025305Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:IVVD Readout: VYD2311
+DESCRIPTION:Confirmed date. Area: Infectious. Status: Reported. Primary sou
+ rce: https://www.sec.gov/Archives/edgar/data/1832038/000119312526471002/iv
+ vd-ex99_1.htm Source: pdufa.bio. Informational only\, not investment advic
+ e.
+URL:https://www.pdufa.bio/ticker/IVVD
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ABCL catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for AbCellera Biologics Inc. (
+ ABCL): FDA PDUFA goal dates and their outcomes\, readouts\, conference pre
+ sentations and advisory committees. Refreshed daily. All-day on the US Eas
+ tern date\; an entry spanning a month or quarter is known only to that win
+ dow. Each entry links its source. Facts only\, not investment advice. http
+ s://www.pdufa.bio/ticker/ABCL
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_abcl_2026-12-09@pdufa.bio
+DTSTAMP:20261201T063851Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:ABCL Readout: ABCL635 Phase 1/2 Efficacy and safety data incl. new 
+ first-week VMS data (SABCS 2026… (results presented Dec 9\, 2026)
+DESCRIPTION:Confirmed date. Status: Results presented Dec 9\, 2026. Results
+  source: https://cdn.prod.website-files.com/67e406136fae74782c76079b/6b073
+ 8d4125bd0a34db29855_AbCellera-ABCL635-SABCS-2026.pdf Primary source: https
+ ://www.businesswire.com/news/home/20261125371816/en/AbCellera-Announces-Pr
+ esentation-of-Phase-12-Data-for-ABCL635-at-SABCS-2026 Source: pdufa.bio. I
+ nformational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ABCL
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

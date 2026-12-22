@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CELC catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Celcuity Inc. (CELC): FDA 
+ PDUFA goal dates and their outcomes\, readouts\, conference presentations 
+ and advisory committees. Refreshed daily. All-day on the US Eastern date\;
+  an entry spanning a month or quarter is known only to that window. Each e
+ ntry links its source. Facts only\, not investment advice. https://www.pdu
+ fa.bio/ticker/CELC
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_celc_2026-12-10@pdufa.bio
+DTSTAMP:20261211T054510Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:CELC Readout: gedatolisib Phase 3 VIKTORIA-1 Extended safety analys
+ is (SABCS 2026 poster P4-13-25)
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/12/10/3419698/0/en/celcuity-presents-ad
+ ditional-safety-analysis-from-the-phase-3-viktoria-1-study-at-the-2026-san
+ -antonio-breast-cancer-symposium.html Source: pdufa.bio. Informational onl
+ y\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CELC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-54f800c831de31cdb857@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:CELC PDUFA: REVTORPYK (gedatolisib) - HR+/HER2- PIK3CA-mutant advan
+ ced breast cancer (sNDA)
+DESCRIPTION:REVTORPYK (gedatolisib) - HR+/HER2- PIK3CA-mutant advanced brea
+ st cancer (sNDA)\, Celcuity Inc. (CELC).\nFDA PDUFA goal date: June 25\, 2
+ 027.\nStatus: Upcoming.\nApplication: sNDA. Filed for: HR+/HER2- advanced 
+ breast cancer with a PIK3CA mutation\, after endocrine therapy.\nSource fo
+ r the date: https://www.globenewswire.com/news-release/2026/11/09/3398409/
+ 0/en/celcuity-announces-fda-acceptance-of-snda-for-revtorpyk-gedatolisib-f
+ or-hr-her2-pik3ca-mutant-locally-advanced-or-metastatic-breast-cancer.html
+ \npdufa.bio: https://www.pdufa.bio/pdufa/CELC-revtorpyk-pik3ca\nAll-day\, 
+ on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/CELC-revtorpyk-pik3ca
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KRYS catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Krystal Biotech\, Inc. (KR
+ YS): FDA PDUFA goal dates and their outcomes\, readouts\, conference prese
+ ntations and advisory committees. Refreshed daily. All-day on the US Easte
+ rn date\; an entry spanning a month or quarter is known only to that windo
+ w. Each entry links its source. Facts only\, not investment advice. https:
+ //www.pdufa.bio/ticker/KRYS
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_krys_2026-12-31@pdufa.bio
+DTSTAMP:20261216T133719Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:KRYS Readout: KB111 HALITE-1 Interim results
+DESCRIPTION:Confirmed date. Area: Dermatology. Status: Reported. Primary so
+ urce: https://ir.krystalbio.com/news-releases/news-release-details/krystal
+ -biotech-announces-positive-clinical-results Source: pdufa.bio. Informatio
+ nal only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/KRYS
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

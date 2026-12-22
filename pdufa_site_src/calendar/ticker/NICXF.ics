@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NICXF catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Nicox S.A. (NICXF): FDA PD
+ UFA goal dates and their outcomes\, readouts\, conference presentations an
+ d advisory committees. Refreshed daily. All-day on the US Eastern date\; a
+ n entry spanning a month or quarter is known only to that window. Each ent
+ ry links its source. Facts only\, not investment advice. https://www.pdufa
+ .bio/ticker/NICXF
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-78693380a221f0e21dff@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:NICXF PDUFA: NCX 470 (bimatoprost grenod) - open-angle glaucoma or 
+ ocular hypertension (NDA)
+DESCRIPTION:NCX 470 (bimatoprost grenod) - open-angle glaucoma or ocular hy
+ pertension (NDA)\, Nicox S.A. (NICXF).\nFDA PDUFA goal date: April 30\, 20
+ 27.\nStatus: Upcoming.\nApplication: NDA. Filed for: Lowering intraocular 
+ pressure in open-angle glaucoma or ocular hypertension.\nSource for the da
+ te: https://www.globenewswire.com/news-release/2026/08/27/3351772/0/en/nic
+ ox-announces-april-2027-pdufa-date-for-ncx-470-in-glaucoma.html\npdufa.bio
+ : https://www.pdufa.bio/pdufa/NICXF-ncx-470\nAll-day\, on the US Eastern d
+ ate. Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/NICXF-ncx-470
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

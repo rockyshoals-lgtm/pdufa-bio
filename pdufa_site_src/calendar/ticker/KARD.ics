@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KARD catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Kardigan\, Inc. (KARD): FD
+ A PDUFA goal dates and their outcomes\, readouts\, conference presentation
+ s and advisory committees. Refreshed daily. All-day on the US Eastern date
+ \; an entry spanning a month or quarter is known only to that window. Each
+  entry links its source. Facts only\, not investment advice. https://www.p
+ dufa.bio/ticker/KARD
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_kard_2027-06-30@pdufa.bio
+DTSTAMP:20261126T231937Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~KARD Readout: danicamtiv (myosin activator) KINSHIP-DCM Phase 2b/3
+  (Phase 2b portion) topline data…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Cardiovascular. Status: Guided. Primary 
+ source: https://www.sec.gov/Archives/edgar/data/2123613/000119312526456885
+ /ck0002123613-ex99_1.htm Source: pdufa.bio. Informational only\, not inves
+ tment advice.
+URL:https://www.pdufa.bio/ticker/KARD
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

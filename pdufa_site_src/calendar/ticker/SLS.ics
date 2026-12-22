@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SLS catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for SELLAS Life Sciences Group
+ \, Inc. (SLS): FDA PDUFA goal dates and their outcomes\, readouts\, confer
+ ence presentations and advisory committees. Refreshed daily. All-day on th
+ e US Eastern date\; an entry spanning a month or quarter is known only to 
+ that window. Each entry links its source. Facts only\, not investment advi
+ ce. https://www.pdufa.bio/sls
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_sls_regal_2026q4@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:SLS Readout: REGAL Phase 3 (galinpepimut-S) topline\, event-driven
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/11/17/3404429/0/en/sell
+ as-life-sciences-announces-positive-pivotal-phase-3-regal-trial-data-showi
+ ng-immunotherapeutic-cancer-vaccine-galinpepimut-s-gps-demonstrated-a-stat
+ istically-significant-and-cl.html Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/SLS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_sls_2026-12-14@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:SLS Readout: SLS009 (tambiciclib) + azacitidine + venetoclax Phase 
+ 2 (r/r AML) Phase 2 data poster at… (results presented Dec 14\, 2026)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Results presented Dec 1
+ 4\, 2026. Results source: https://s203.q4cdn.com/139585304/files/content_f
+ iles/ASH-Poster-P2_2026.pdf Primary source: https://www.globenewswire.com/
+ news-release/2026/11/04/3395382/0/en/sellas-life-sciences-to-present-posit
+ ive-phase-2-data-demonstrating-encouraging-response-and-survival-outcomes-
+ with-sls009-combination-in-high-risk-aml-at-ash-2026.html Source: pdufa.bi
+ o. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SLS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_sls_2026-12-31@pdufa.bio
+DTSTAMP:20261218T170000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:SLS Readout: SLS009 (tambiciclib) Phase 2 preliminary topline
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/14/3420712/0/en/sell
+ as-life-sciences-announces-positive-preliminary-phase-2-data-showing-sls00
+ 9-in-combination-with-azacitidine-venetoclax-more-than-doubled-response-ra
+ te-in-newly-diagnosed-tp53-m.html Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/SLS
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

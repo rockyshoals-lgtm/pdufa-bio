@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EULAR catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for EULAR European Congress of
+  Rheumatology (EULAR): FDA PDUFA goal dates and their outcomes\, readouts\
+ , conference presentations and advisory committees. Refreshed daily. All-d
+ ay on the US Eastern date\; an entry spanning a month or quarter is known 
+ only to that window. Each entry links its source. Facts only\, not investm
+ ent advice. https://www.pdufa.bio/ticker/EULAR
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:conf_eular_2027-06-09@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:EULAR Conference: EULAR European Congress of Rheumatology
+DESCRIPTION:Confirmed date. Area: Rheumatology. Status: Scheduled. Source: 
+ pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/EULAR
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

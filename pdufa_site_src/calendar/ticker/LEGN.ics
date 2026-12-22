@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LEGN catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Legend Biotech Corp (LEGN)
+ : FDA PDUFA goal dates and their outcomes\, readouts\, conference presenta
+ tions and advisory committees. Refreshed daily. All-day on the US Eastern 
+ date\; an entry spanning a month or quarter is known only to that window. 
+ Each entry links its source. Facts only\, not investment advice. https://w
+ ww.pdufa.bio/ticker/LEGN
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_legn_2026-12-12@pdufa.bio
+DTSTAMP:20261213T012200Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:LEGN Readout: Ciltacabtagene autoleucel (CARVYKTI) CARTITUDE-4 subg
+ roup analyses Durable survival…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://investors.legendbiotech.com/news-releases/news-release-details/
+ legend-biotech-announces-new-carvyktir-data-reinforcing-durable Source: pd
+ ufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/LEGN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_legn_2026-12-12-ciltacabta@pdufa.bio
+DTSTAMP:20261213T012200Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:LEGN Readout: ciltacabtagene autoleucel (CARVYKTI) Phase 3 CARTITUD
+ E-4 Tumor burden at infusion vs…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://inves
+ tors.legendbiotech.com/news-releases/news-release-details/legend-biotech-a
+ nnounces-new-carvyktir-data-reinforcing-durable Source: pdufa.bio. Informa
+ tional only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/LEGN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_legn_2026-12-13@pdufa.bio
+DTSTAMP:20261213T165612Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:LEGN Readout: LB2501 (in vivo CD19/CD20 dual-targeting CAR-T) First
+ -in-human Phase 1 (China) Phase 1…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://investors.legendbiotech.com/news-releases/news-release-details/
+ legend-biotech-presents-expanded-lb2501-data-ash-2026-showing Source: pduf
+ a.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/LEGN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_legn_2026-12-13-lucarg39d@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:LEGN Readout: LUCAR-G39D (allogeneic CD20/CD19 dual-targeted CAR ga
+ mma delta T cells) Phase 1… (scheduled date passed\, no company results 
+ release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/04/3395361/0/en/legend-biotech-to-showcase-carvykti-leadership
+ -and-next-generation-cell-therapy-innovation-at-ash-2026.html Source: pduf
+ a.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/LEGN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_legn_2027-12-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20280101
+SUMMARY:~LEGN Readout: LB1908
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT05539430 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/LEGN
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

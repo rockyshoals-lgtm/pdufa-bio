@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SABCS catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for San Antonio Breast Cancer 
+ Symposium (SABCS): FDA PDUFA goal dates and their outcomes\, readouts\, co
+ nference presentations and advisory committees. Refreshed daily. All-day o
+ n the US Eastern date\; an entry spanning a month or quarter is known only
+  to that window. Each entry links its source. Facts only\, not investment 
+ advice. https://www.pdufa.bio/ticker/SABCS
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:conf_sabcs_2026-12-08@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:SABCS Conference: San Antonio Breast Cancer Symposium
+DESCRIPTION:Confirmed date. Area: Breast cancer. Status: Ended. Source: pdu
+ fa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/SABCS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:conf_sabcs_2027-12-07@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:SABCS Conference: San Antonio Breast Cancer Symposium
+DESCRIPTION:Confirmed date. Area: Breast cancer. Status: Scheduled. Source:
+  pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/SABCS
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

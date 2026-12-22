@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TARA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Protara Therapeutics\, Inc
+ . (TARA): FDA PDUFA goal dates and their outcomes\, readouts\, conference 
+ presentations and advisory committees. Refreshed daily. All-day on the US 
+ Eastern date\; an entry spanning a month or quarter is known only to that 
+ window. Each entry links its source. Facts only\, not investment advice. h
+ ttps://www.pdufa.bio/ticker/TARA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_tara_2026-12-31@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270101
+SUMMARY:~TARA Readout: IV Choline Chloride THRIVE-3 (Phase 2b portion\, reg
+ istrational) Phase 2b interim results
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Gastroenterology. Status: Guided. Primar
+ y source: https://www.sec.gov/Archives/edgar/data/1359931/0001213900261166
+ 07/ea030956701ex99-1.htm Source: pdufa.bio. Informational only\, not inves
+ tment advice.
+URL:https://www.pdufa.bio/ticker/TARA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_tara_2026-11-30@pdufa.bio
+DTSTAMP:20261202T081326Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:TARA Readout: TARA-002 Phase 2 ADVANCED-2 updated interim results (
+ 12-month CR)
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/11/30/3411870/0/en/protara-reports-upda
+ ted-interim-advanced-2-results-tara-002-demonstrates-a-landmark-43-complet
+ e-response-rate-at-12-months-in-bcg-unresponsive-nmibc.html Source: pdufa.
+ bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/TARA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_tara_2026-11-30-tara002@pdufa.bio
+DTSTAMP:20261202T081326Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:TARA Readout: TARA-002 Phase 2 STARBORN-1 interim analysis results
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/11/30/3411869/0/en/100-of-evaluable-pat
+ ients-achieved-clinical-success-in-interim-analysis-of-the-starborn-1-tria
+ l-of-tara-002-in-lymphatic-malformations.html Source: pdufa.bio. Informati
+ onal only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/TARA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

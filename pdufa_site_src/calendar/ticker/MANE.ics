@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MANE catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Veradermics\, Inc (MANE): 
+ FDA PDUFA goal dates and their outcomes\, readouts\, conference presentati
+ ons and advisory committees. Refreshed daily. All-day on the US Eastern da
+ te\; an entry spanning a month or quarter is known only to that window. Ea
+ ch entry links its source. Facts only\, not investment advice. https://www
+ .pdufa.bio/ticker/MANE
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_mane_2026-08-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260901
+SUMMARY:~MANE Readout: VDPHL01 (results released Jul 15\, 2026)
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Der
+ matology. Status: Results released Jul 15\, 2026. Results source: https://
+ www.businesswire.com/news/home/20260715636372/en/Veradermics%E2%80%99-Oral
+ -VDPHL01-Delivers-Positive-Study-%E2%80%98207%E2%80%99-Phase-2-Clinical-Tr
+ ial-Results-in-Female-Pattern-Hair-Loss-Ahead-of-Upcoming-Phase-23-Study-%
+ E2%80%98306%E2%80%99-Readout/ Primary source: https://clinicaltrials.gov/s
+ tudy/NCT06527365 Source: pdufa.bio. Informational only\, not investment ad
+ vice.
+URL:https://www.pdufa.bio/ticker/MANE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

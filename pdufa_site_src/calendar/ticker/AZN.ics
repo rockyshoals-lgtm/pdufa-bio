@@ -1,0 +1,246 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AZN catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for AstraZeneca/Alexion (AZN):
+  FDA PDUFA goal dates and their outcomes\, readouts\, conference presentat
+ ions and advisory committees. Refreshed daily. All-day on the US Eastern d
+ ate\; an entry spanning a month or quarter is known only to that window. E
+ ach entry links its source. Facts only\, not investment advice. https://ww
+ w.pdufa.bio/ticker/AZN
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-9cec143f8c66fb6b6fff@pdufa.bio
+DTSTAMP:20261102T012219Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:AZN FDA decision (Approved): Ultomiris (ravulizumab) - IgA nephropa
+ thy
+DESCRIPTION:Ultomiris (ravulizumab) - IgA nephropathy\, AstraZeneca/Alexion
+  (AZN).\nFDA decision: Approved. Decision date on record: October 21\, 202
+ 6. The PDUFA goal date was December 2026.\nSource for the decision: https:
+ //www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process
+ &ApplNo=761108\npdufa.bio: https://www.pdufa.bio/fda-decision/AZN-2026-10-
+ 21\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261102T012219Z
+URL:https://www.pdufa.bio/fda-decision/AZN-2026-10-21
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_azn_2026-12-12@pdufa.bio
+DTSTAMP:20261211T132827Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:AZN Readout: acalabrutinib (Calquence) + R-miniCHOP Phase 3 ARCHED 
+ Formal interim safety analysis… (scheduled date passed\, no company resu
+ lts release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.astrazeneca.com/media-centr
+ e/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-acros
+ s-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html Sou
+ rce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AZN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_azn_2026-12-12-surovatami@pdufa.bio
+DTSTAMP:20261211T132827Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:AZN Readout: surovatamig (AZD0486) ± rituximab Phase 3 SOUNDTRACK-
+ F1 safety run-in + Phase I… (scheduled date passed\, no company results 
+ release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.astrazeneca.com/media-centr
+ e/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-acros
+ s-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html Sou
+ rce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AZN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_azn_2026-12-12-surovatami-2@pdufa.bio
+DTSTAMP:20261211T133542Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:AZN Readout: surovatamig Phase 1/2 SOUNDTRACK-E Safety and efficacy
+  in R/R CLL/SLL (ASH 2026 oral #253) (scheduled date passed\, no company r
+ esults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.astrazeneca.com/media-centr
+ e/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-acros
+ s-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html Sou
+ rce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AZN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_azn_2026-12-12-vemzatatug@pdufa.bio
+DTSTAMP:20261211T132827Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:AZN Readout: vemzatatug vedotin (AZD0305) Phase I/II study Safety a
+ nd preliminary efficacy\,… (scheduled date passed\, no company results r
+ elease found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.astrazeneca.com/media-centr
+ e/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-acros
+ s-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html Sou
+ rce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AZN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_azn_2026-12-13@pdufa.bio
+DTSTAMP:20261213T165612Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:AZN Readout: acalabrutinib (Calquence) + venetoclax Phase 3 MAJIC I
+ nterim results vs venetoclax +…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.b
+ usinesswire.com/news/home/20261213189175/en/ Source: pdufa.bio. Informatio
+ nal only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AZN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_azn_2026-12-13-acalabruti@pdufa.bio
+DTSTAMP:20261213T165612Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:AZN Readout: acalabrutinib (Calquence) + venetoclax ± obinutuzumab
+  Phase 3 AMPLIFY 5-year follow-up…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.b
+ usinesswire.com/news/home/20261213189175/en/ Source: pdufa.bio. Informatio
+ nal only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AZN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_azn_2026-12-14@pdufa.bio
+DTSTAMP:20261211T132827Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:AZN Readout: AZD0120 Phase 1 DURGA-2 First results\, safety and pre
+ liminary efficacy (ASH 2026 oral… (scheduled date passed\, no company re
+ sults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.astrazeneca.com/media-centr
+ e/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-acros
+ s-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html Sou
+ rce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AZN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_azn_2026-12-14-acalabruti@pdufa.bio
+DTSTAMP:20261211T133542Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:AZN Readout: acalabrutinib (Calquence) + rituximab Phase 2 CARAMEL 
+ Primary analysis (ASH 2026 oral… (scheduled date passed\, no company res
+ ults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.astrazeneca.com/media-centr
+ e/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-acros
+ s-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html Sou
+ rce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AZN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_azn_2026-12-14-acalabruti-2@pdufa.bio
+DTSTAMP:20261211T133542Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:AZN Readout: acalabrutinib (Calquence) + venetoclax + rituximab Pha
+ se 2 TrAVeRse Updated results\,… (scheduled date passed\, no company res
+ ults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.astrazeneca.com/media-centr
+ e/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-acros
+ s-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html Sou
+ rce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AZN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_azn_2026-12-14-surovatami@pdufa.bio
+DTSTAMP:20261211T133542Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:AZN Readout: surovatamig Phase 1 First-in-human study Phase I data 
+ supporting the recommended Phase… (scheduled date passed\, no company re
+ sults release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.astrazeneca.com/media-centr
+ e/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-acros
+ s-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html Sou
+ rce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AZN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-33338e9379013df5f6df@pdufa.bio
+DTSTAMP:20261213T212010Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~AZN PDUFA: Orpathys (savolitinib) + Tagrisso (osimertinib) - (SAFF
+ RON)
+DESCRIPTION:Orpathys (savolitinib) + Tagrisso (osimertinib) - (SAFFRON)\, A
+ straZeneca/Alexion (AZN).\nFDA PDUFA goal date: Q2 2027. The FDA goal date
+  is known only to the quarter\, so this entry spans the whole quarter rath
+ er than claiming a day.\nStatus: Upcoming.\nApplication: NDA. Filed for: E
+ GFR-mutated NSCLC with MET overexpression or amplification\, after progres
+ sion on Tagrisso.\nSource for the date: https://www.astrazeneca.com/media-
+ centre/press-releases/2026/orpathys-plus-tagrisso-granted-priority-review-
+ in-the-us-for-patients-with-met-driven-egfr-mutated-lung-cancer-after-prog
+ ression-on-tagrisso.html\npdufa.bio: https://www.pdufa.bio/pdufa/AZN-orpat
+ hys-tagrisso-saffron\nAll-day\, on the US Eastern date. Facts only\, not i
+ nvestment advice.
+LAST-MODIFIED:20261213T212010Z
+URL:https://www.pdufa.bio/pdufa/AZN-orpathys-tagrisso-saffron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-d3f9fd59a98b05b7e058@pdufa.bio
+DTSTAMP:20261213T212844Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~AZN PDUFA: Sonesitatug vedotin (Sone-Ve) - (CLARITY-Gastric01)
+DESCRIPTION:Sonesitatug vedotin (Sone-Ve) - (CLARITY-Gastric01)\, AstraZene
+ ca/Alexion (AZN).\nFDA PDUFA goal date: Q2 2027. The FDA goal date is know
+ n only to the quarter\, so this entry spans the whole quarter rather than 
+ claiming a day.\nStatus: Upcoming.\nApplication: BLA. Filed for: 2L+ CLDN1
+ 8.2-positive advanced gastric\, GEJ or oesophageal adenocarcinoma.\nSource
+  for the date: https://www.astrazeneca.com/media-centre/press-releases/202
+ 6/sonesitatug-vedotin-granted-priority-review-us-for-2nd-later-line-treatm
+ ent-patients-with-cldn182-positive-advanced-gastric-gej-cancers.html\npduf
+ a.bio: https://www.pdufa.bio/pdufa/AZN-sonesitatug-vedotin-clarity-gastric
+ 01\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261213T212844Z
+URL:https://www.pdufa.bio/pdufa/AZN-sonesitatug-vedotin-clarity-gastric01
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

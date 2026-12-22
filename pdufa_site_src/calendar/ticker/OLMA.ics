@@ -1,0 +1,92 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OLMA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Olema Pharmaceuticals\, In
+ c. (OLMA): FDA PDUFA goal dates and their outcomes\, readouts\, conference
+  presentations and advisory committees. Refreshed daily. All-day on the US
+  Eastern date\; an entry spanning a month or quarter is known only to that
+  window. Each entry links its source. Facts only\, not investment advice. 
+ https://www.pdufa.bio/ticker/OLMA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_olma_2026-12-09@pdufa.bio
+DTSTAMP:20261208T173804Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:OLMA Readout: OP-3136 (KAT6A/B inhibitor)\, monotherapy and combina
+ tion Phase 1 data\, SABCS poster…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olem
+ a-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-
+ 3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html Source:
+  pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/OLMA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_olma_2026-12-10@pdufa.bio
+DTSTAMP:20261208T173804Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:OLMA Readout: palazestrant (OP-1250) + everolimus Phase 1b/2 combin
+ ation data\, SABCS poster P4-13-28
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olem
+ a-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-
+ 3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html Source:
+  pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/OLMA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_olma_2026-12-11@pdufa.bio
+DTSTAMP:20261208T173804Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:OLMA Readout: palazestrant (OP-1250) + atirmociclib Phase 1b combin
+ ation data\, SABCS poster spotlight…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olem
+ a-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-
+ 3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html Source:
+  pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/OLMA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_olma_2026-06-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~OLMA Readout: Palazestrant (OPERA-01)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://www.globenewswire.com/news-release/2026/11/10/3399295/0/en/olema
+ -oncology-reports-third-quarter-2026-financial-and-operating-results.html 
+ Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/OLMA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

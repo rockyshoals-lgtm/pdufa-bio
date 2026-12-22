@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CAMRF catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Camurus AB (CAMRF): FDA PD
+ UFA goal dates and their outcomes\, readouts\, conference presentations an
+ d advisory committees. Refreshed daily. All-day on the US Eastern date\; a
+ n entry spanning a month or quarter is known only to that window. Each ent
+ ry links its source. Facts only\, not investment advice. https://www.pdufa
+ .bio/ticker/CAMRF
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-7121b51494c7b0182dfd@pdufa.bio
+DTSTAMP:20261220T001719Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:CAMRF FDA decision (CRL): CAM2029 (octreotide) - acromegaly (NDA re
+ submission)
+DESCRIPTION:CAM2029 (octreotide) - acromegaly (NDA resubmission)\, Camurus 
+ AB (CAMRF).\nFDA decision: CRL. Announced on December 18\, 2026\; the FDA'
+ s action day is not in a public FDA record. The PDUFA goal date was Decemb
+ er 18\, 2026.\nSource for the decision: https://www.camurus.com/media/pres
+ s-releases/2026/camurus-provides-new-regulatory-update-on-cam2029-in-acrom
+ egaly-in-the-us/\nApplication: NDA. Filed for: Acromegaly.\nSource for the
+  date: https://www.camurus.com/media/press-releases/2026/camurus-nda-resub
+ mission-for-cam2029-in-acromegaly-accepted-for-review-by-the-us-fda/\npduf
+ a.bio: https://www.pdufa.bio/fda-decision/CAMRF-2026-12-18\nAll-day\, on t
+ he US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261220T001719Z
+URL:https://www.pdufa.bio/fda-decision/CAMRF-2026-12-18
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,186 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SNDX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Syndax Pharmaceuticals Inc
+  (SNDX): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/SNDX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_sndx_2026-12-31-revumenib@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270101
+SUMMARY:~SNDX Readout: revumenib Publication of safety and efficacy data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://www.globenewswire.com/news-release/2026/11/02/3393699/0/en/synda
+ x-reports-third-quarter-2026-financial-results-and-provides-business-updat
+ e.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SNDX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_sndx_2026-12-12-axatilimab@pdufa.bio
+DTSTAMP:20261202T064752Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:SNDX Readout: axatilimab (Niktimvo)\, AGAVE-201 (subgroup analysis)
+  Subgroup analysis\, ASH 2026 poster\,… (scheduled date passed\, no comp
+ any results release found)
+DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
+ lts release found. Primary source: https://www.globenewswire.com/news-rele
+ ase/2026/11/04/3395377/0/en/syndax-highlights-acceptance-of-19-revuforj-re
+ vumenib-and-niktimvo-axatilimab-csfr-abstracts-including-7-for-oral-presen
+ tation-at-ash-2026.html Source: pdufa.bio. Informational only\, not invest
+ ment advice.
+URL:https://www.pdufa.bio/ticker/SNDX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_sndx_2026-12-12@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:SNDX Readout: revumenib (pre-emptive therapy) ALLG AMLM26 INTERCEPT
+ \, Phase 1 ASH oral\, Publication 388
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/synd
+ ax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-wor
+ ld-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html Sou
+ rce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SNDX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_sndx_2026-12-13@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:SNDX Readout: revumenib + venetoclax + azacitidine Beat AML\, Phase
+  1b ASH oral\, Publication 662
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/synd
+ ax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-wor
+ ld-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html Sou
+ rce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SNDX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_sndx_2026-12-13-revumenib@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:SNDX Readout: revumenib (Revuforj) + intensive chemotherapy Phase 1
+ /2 SNDX-5613-0708 Updated phase 1/2…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-bre
+ adth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-t
+ he-acute-leukemia-treatment-continuum-at-ash-2026.html Source: pdufa.bio. 
+ Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SNDX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_sndx_2026-12-13-revumenib-2@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:SNDX Readout: revumenib (Revuforj) post-transplant maintenance Phas
+ e 1 multicenter First results\, ASH…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-bre
+ adth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-t
+ he-acute-leukemia-treatment-continuum-at-ash-2026.html Source: pdufa.bio. 
+ Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SNDX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_sndx_2026-12-14@pdufa.bio
+DTSTAMP:20261214T125703Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:SNDX Readout: revumenib + decitabine/cedazuridine + venetoclax SAVE
+ \, Phase 1/2 updated results\, ASH…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/14/3420564/0/en/synd
+ ax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-wor
+ ld-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026.html Sou
+ rce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SNDX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_sndx_2026-12-14-revumenib@pdufa.bio
+DTSTAMP:20261214T125703Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:SNDX Readout: revumenib (Revuforj) monotherapy Phase 1/2 pivotal Tr
+ ansplant outcomes after revumenib…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/12/14/3420564/0/en/syndax-showcases-bre
+ adth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-t
+ he-acute-leukemia-treatment-continuum-at-ash-2026.html Source: pdufa.bio. 
+ Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SNDX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_sndx_2026-12-15@pdufa.bio
+DTSTAMP:20261126T231937Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:SNDX Readout: axatilimab (Niktimvo) AGAVE-201 (pivotal Phase 2) Lon
+ g-term efficacy and safety of… (scheduled date passed\, no company resul
+ ts release found)
+DESCRIPTION:Confirmed date. Area: Immunology. Status: Scheduled date passed
+ \, no company results release found. Primary source: https://www.globenews
+ wire.com/news-release/2026/11/04/3395377/0/en/syndax-highlights-acceptance
+ -of-19-revuforj-revumenib-and-niktimvo-axatilimab-csfr-abstracts-including
+ -7-for-oral-presentation-at-ash-2026.html Source: pdufa.bio. Informational
+  only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SNDX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_sndx_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~SNDX Readout: axatilimab + ruxolitinib Phase 2 topline (medical me
+ eting presentation)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Immunology. Status: Guided. Primary sour
+ ce: https://www.globenewswire.com/news-release/2026/11/02/3393699/0/en/syn
+ dax-reports-third-quarter-2026-financial-results-and-provides-business-upd
+ ate.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SNDX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

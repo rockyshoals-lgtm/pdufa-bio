@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CLRB catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Cellectar Biosciences\, In
+ c. (CLRB): FDA PDUFA goal dates and their outcomes\, readouts\, conference
+  presentations and advisory committees. Refreshed daily. All-day on the US
+  Eastern date\; an entry spanning a month or quarter is known only to that
+  window. Each entry links its source. Facts only\, not investment advice. 
+ https://www.pdufa.bio/ticker/CLRB
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_clrb_2026-12-31@pdufa.bio
+DTSTAMP:20261208T173804Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:CLRB Readout: CLR 125 (CLR 121125)\, iodine-125 Auger emitter Phase
+  1b dose-finding Phase 1b data at a…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/02/3413860/29076/en/
+ cellectar-biosciences-to-present-two-posters-highlighting-initial-clinical
+ -data-from-phase-1b-trial-of-clr-125-in-triple-negative-breast-cancer-tnbc
+ -patients-at-the-san-antonio-bre.html Source: pdufa.bio. Informational onl
+ y\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CLRB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_clrb_2026-12-12@pdufa.bio
+DTSTAMP:20261126T234323Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:CLRB Readout: iopofosine I 131 Pivotal Phase 2b CLOVER WaM ASH 2026
+  poster (Publication 1790):… (results released Dec 15\, 2026)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Results released Dec 15
+ \, 2026. Results source: https://www.cellectar.com/investors/news-events/p
+ ress-releases/detail/405 Primary source: https://www.cellectar.com/investo
+ rs/news-events/press-releases/detail/401 Source: pdufa.bio. Informational 
+ only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CLRB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_clrb_2026-12-15@pdufa.bio
+DTSTAMP:20261126T234323Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:CLRB Readout: iopofosine I 131 Phase 2b CLOVER-WaM ASH 2026 poster 
+ (Publication 5325): Iopofosine I… (results released Dec 15\, 2026)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Results released Dec 15
+ \, 2026. Results source: https://www.cellectar.com/investors/news-events/p
+ ress-releases/detail/405 Primary source: https://www.cellectar.com/investo
+ rs/news-events/press-releases/detail/401 Source: pdufa.bio. Informational 
+ only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CLRB
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

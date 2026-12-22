@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CANF catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Can-Fite BioPharma Ltd. (C
+ ANF): FDA PDUFA goal dates and their outcomes\, readouts\, conference pres
+ entations and advisory committees. Refreshed daily. All-day on the US East
+ ern date\; an entry spanning a month or quarter is known only to that wind
+ ow. Each entry links its source. Facts only\, not investment advice. https
+ ://www.pdufa.bio/ticker/CANF
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_canf_2026-10-26@pdufa.bio
+DTSTAMP:20261202T081326Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:CANF Readout: namodenoson Phase IIa study final results (ESMO 2026)
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://ir.ca
+ nfite.com/news-events/press-releases/detail/1128/can-fite-presents-final-p
+ ositive-data-from-phase-iia Source: pdufa.bio. Informational only\, not in
+ vestment advice.
+URL:https://www.pdufa.bio/ticker/CANF
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_canf_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~CANF Readout: piclidenoson pivotal Phase III interim efficacy and 
+ safety data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Immunology. Status: Guided. Primary sour
+ ce: https://www.globenewswire.com/news-release/2026/11/06/3397456/0/en/can
+ -fite-to-pursue-global-licensing-and-strategic-partnerships-at-bio-europe-
+ 2026-following-recent-clinical-and-intellectual-property-milestones.html S
+ ource: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CANF
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

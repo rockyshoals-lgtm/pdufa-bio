@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IPHA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Innate Pharma SA (IPHA): F
+ DA PDUFA goal dates and their outcomes\, readouts\, conference presentatio
+ ns and advisory committees. Refreshed daily. All-day on the US Eastern dat
+ e\; an entry spanning a month or quarter is known only to that window. Eac
+ h entry links its source. Facts only\, not investment advice. https://www.
+ pdufa.bio/ticker/IPHA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_ipha_2026-11-18@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:IPHA Readout: IPH4502 (Nectin-4 exatecan ADC) IPH4502-101 (Phase 1 
+ dose escalation) Phase 1…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.businesswire.com/news/home/20261117479493/en/Innate-Pharma-
+ Presents-Initial-Phase-1-Clinical-Data-for-IPH4502-at-ENA-2026/ Source: pd
+ ufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/IPHA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_ipha_2027-03-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270401
+SUMMARY:~IPHA Readout: IPH5301
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT05143970 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/IPHA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AKBA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Akebia Therapeutics\, Inc.
+  (AKBA): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/AKBA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_akba_2026-08-15@pdufa.bio
+DTSTAMP:20261127T025305Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:AKBA Readout: Vadadustat
+DESCRIPTION:Confirmed date. Area: Nephrology. Status: Reported. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/11/05/3396265/37519/e
+ n/akebia-therapeutics-reports-positive-topline-data-from-vocal-trial-showi
+ ng-vadadustat-dosed-tiw-met-primary-endpoint-of-non-inferiority-to-esa-in-
+ maintaining-hemoglobin.html Source: pdufa.bio. Informational only\, not in
+ vestment advice.
+URL:https://www.pdufa.bio/ticker/AKBA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_akba_2026-07-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20310501
+DTEND;VALUE=DATE:20310601
+SUMMARY:~AKBA Readout: Vadadustat
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Rar
+ e disease. Status: Estimated. Primary source: https://clinicaltrials.gov/s
+ tudy/NCT07086755 Source: pdufa.bio. Informational only\, not investment ad
+ vice.
+URL:https://www.pdufa.bio/ticker/AKBA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

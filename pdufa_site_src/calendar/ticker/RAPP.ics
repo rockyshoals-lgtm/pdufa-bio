@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RAPP catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Rapport Therapeutics\, Inc
+ . (RAPP): FDA PDUFA goal dates and their outcomes\, readouts\, conference 
+ presentations and advisory committees. Refreshed daily. All-day on the US 
+ Eastern date\; an entry spanning a month or quarter is known only to that 
+ window. Each entry links its source. Facts only\, not investment advice. h
+ ttps://www.pdufa.bio/ticker/RAPP
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_rapp_2026-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:RAPP Readout: RAP-219 readout
+DESCRIPTION:Confirmed date. Area: CNS. Status: Reported. Primary source: ht
+ tps://www.globenewswire.com/news-release/2026/10/20/3384169/0/en/rapport-t
+ herapeutics-announces-positive-topline-results-from-its-phase-2-trial-of-r
+ ap-219-for-the-treatment-of-bipolar-mania.html Source: pdufa.bio. Informat
+ ional only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/RAPP
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_rapp_2026-12-31-rap219@pdufa.bio
+DTSTAMP:20261202T042401Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:RAPP Readout: RAP-219 Phase 2 open-label long-term safety trial new
+  long-term open-label safety data…
+DESCRIPTION:Confirmed date. Area: CNS. Status: Reported. Primary source: ht
+ tps://www.globenewswire.com/news-release/2026/12/01/3412707/0/en/rapport-r
+ eports-favorable-tolerability-and-sustained-seizure-reductions-with-rap-21
+ 9-in-long-term-open-label-trial.html Source: pdufa.bio. Informational only
+ \, not investment advice.
+URL:https://www.pdufa.bio/ticker/RAPP
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_rapp_2026-12-07@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:RAPP Readout: RAP-219 Phase 2a (RNS): seizure severity and seizure-
+ burden analyses Two Phase 2a… (results presented Dec 7\, 2026)
+DESCRIPTION:Confirmed date. Area: CNS. Status: Results presented Dec 7\, 20
+ 26. Results source: https://www.rapportrx.com/wp-content/uploads/2026/12/A
+ ES-2026-FOS-201-SSRQ-Poster_uploaded.pdf Primary source: https://www.globe
+ newswire.com/news-release/2026/11/24/3409113/0/en/rapport-to-present-new-l
+ ong-term-open-label-safety-data-in-focal-onset-seizures-and-analyses-of-se
+ izure-severity-and-burden-at-the-2026-aes-annual-meeting.html Source: pduf
+ a.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/RAPP
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_rapp_2027-09-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20271001
+SUMMARY:~RAPP Readout: RAP-219 long-acting injectable Phase 1 LAI Phase 1 p
+ harmacokinetic data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Status: Guided. Primary source: https://www.gl
+ obenewswire.com/news-release/2026/11/04/3395175/0/en/rapport-therapeutics-
+ reports-third-quarter-2026-financials-and-provides-business-update.html So
+ urce: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/RAPP
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

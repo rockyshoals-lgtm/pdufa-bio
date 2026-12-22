@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PRQR catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for ProQR Therapeutics N.V. (P
+ RQR): FDA PDUFA goal dates and their outcomes\, readouts\, conference pres
+ entations and advisory committees. Refreshed daily. All-day on the US East
+ ern date\; an entry spanning a month or quarter is known only to that wind
+ ow. Each entry links its source. Facts only\, not investment advice. https
+ ://www.pdufa.bio/ticker/PRQR
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_prqr_2026-12-31@pdufa.bio
+DTSTAMP:20261209T231154Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:PRQR Readout: AX-0810 (NTCP-targeting RNA editing oligonucleotide) 
+ Phase 1 AX-0810 Cohort 3 data and…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/12/09/3418769/33039/en/proqr-announces-
+ positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof
+ -of-concept-for-ax-0811-in-cholestatic-disease.html Source: pdufa.bio. Inf
+ ormational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/PRQR
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_prqr_2027-01-31@pdufa.bio
+DTSTAMP:20261126T231937Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:~PRQR Readout: AX-0811 (NTCP-targeting RNA editing oligonucleotide)
+  Phase 1 in healthy volunteers…
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Hep
+ atology. Status: Guided. Primary source: https://www.sec.gov/Archives/edga
+ r/data/1612940/000110465926125795/prqr-ex99d2.htm Source: pdufa.bio. Infor
+ mational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/PRQR
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

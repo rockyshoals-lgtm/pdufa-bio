@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CRDF catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Cardiff Oncology\, Inc. (C
+ RDF): FDA PDUFA goal dates and their outcomes\, readouts\, conference pres
+ entations and advisory committees. Refreshed daily. All-day on the US East
+ ern date\; an entry spanning a month or quarter is known only to that wind
+ ow. Each entry links its source. Facts only\, not investment advice. https
+ ://www.pdufa.bio/ticker/CRDF
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_crdf_2026-12-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+SUMMARY:~CRDF Readout: Onvansertib
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT05383196 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/CRDF
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_crdf_2026-12-13@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:CRDF Readout: onvansertib Investigator-sponsored clinical trial in 
+ CMML Updated investigator-sponsored… (results released Dec 15\, 2026)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Results released Dec 15
+ \, 2026. Results source: https://www.globenewswire.com/news-release/2026/1
+ 2/15/3421418/0/en/cardiff-oncology-highlights-2026-clinical-and-regulatory
+ -progress-with-onvansertib.html Primary source: https://www.globenewswire.
+ com/news-release/2026/11/12/3401392/0/en/cardiff-oncology-reports-third-qu
+ arter-2026-results-and-provides-business-update.html Source: pdufa.bio. In
+ formational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CRDF
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_crdf_2026-11-15@pdufa.bio
+DTSTAMP:20261110T172803Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270501
+SUMMARY:~CRDF Readout: Onvansertib
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT06106308 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/CRDF
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

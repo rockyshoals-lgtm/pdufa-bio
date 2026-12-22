@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LYEL catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Lyell Immunopharma\, Inc. 
+ (LYEL): FDA PDUFA goal dates and their outcomes\, readouts\, conference pr
+ esentations and advisory committees. Refreshed daily. All-day on the US Ea
+ stern date\; an entry spanning a month or quarter is known only to that wi
+ ndow. Each entry links its source. Facts only\, not investment advice. htt
+ ps://www.pdufa.bio/ticker/LYEL
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_lyel_2026-12-12@pdufa.bio
+DTSTAMP:20261213T012200Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:LYEL Readout: ronde-cel (rondecabtagene autoleucel) Phase 1/2 2L co
+ hort Updated 2L cohort results\, ASH…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://ir.lyell.com/news-releases/news-release-details/lyell-immunopha
+ rma-presents-updated-second-line-ronde-cel Source: pdufa.bio. Informationa
+ l only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/LYEL
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_lyel_2026-12-14@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:LYEL Readout: ronde-cel (rondecabtagene autoleucel) PiNACLE (single
+ -arm pivotal) Updated PiNACLE…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/14/3421231/0/en/lyel
+ l-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-
+ a-high-complete-response-rate-and-durable-progression-free-survival-in-ove
+ r-80-patients-with-large-b-c.html Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/LYEL
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

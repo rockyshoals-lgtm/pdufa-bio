@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VNDA catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Vanda Pharmaceuticals Inc.
+  (VNDA): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/VNDA
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-06af54a17e9486f17c6a@pdufa.bio
+DTSTAMP:20261211T234704Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:VNDA FDA decision (CRL): Quimilza (imsidolimab)
+DESCRIPTION:Quimilza (imsidolimab)\, Vanda Pharmaceuticals Inc. (VNDA).\nFD
+ A decision: CRL. Announced on December 11\, 2026\; the FDA's action day is
+  not in a public FDA record. The PDUFA goal date was December 12\, 2026.\n
+ Source for the decision: https://www.prnewswire.com/news-releases/vanda-ph
+ armaceuticals-receives-fda-complete-response-letter-for-quimilza-citing-th
+ ird-party-manufacturing-issues-302964913.html\nApplication: BLA. Filed for
+ : Generalized pustular psoriasis (GPP).\nSource for the date: https://www.
+ sec.gov/Archives/edgar/data/1347178/000162828026053308/vnda8-k852026exhibi
+ t991.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/VNDA-2026-12-11\nA
+ ll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261211T234704Z
+URL:https://www.pdufa.bio/fda-decision/VNDA-2026-12-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_vnda_2026-12-15@pdufa.bio
+DTSTAMP:20261125T215427Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260901
+SUMMARY:~VNDA Readout: VQW-765 (results released Oct 14\, 2026)
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Oth
+ er. Status: Results released Oct 14\, 2026. Results source: https://www.pr
+ newswire.com/news-releases/vanda-pharmaceuticals-provides-update-on-vqw-76
+ 5-clinical-development-program-302909083.html Primary source: https://clin
+ icaltrials.gov/study/NCT07221578 Source: pdufa.bio. Informational only\, n
+ ot investment advice.
+URL:https://www.pdufa.bio/ticker/VNDA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_vnda_2027-09-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20271001
+SUMMARY:~VNDA Readout: Tradipitant
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Oth
+ er. Status: Estimated. Primary source: https://clinicaltrials.gov/study/NC
+ T06138613 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/VNDA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

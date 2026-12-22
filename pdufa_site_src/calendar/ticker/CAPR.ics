@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CAPR catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Capricor Therapeutics Inc.
+  (CAPR): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/CAPR
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-4dc23e107e133686ad82@pdufa.bio
+DTSTAMP:20261125T215134Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:CAPR FDA decision (CRL): Deramiocel (CAP-1002) - (HOPE-3)
+DESCRIPTION:Deramiocel (CAP-1002) - (HOPE-3)\, Capricor Therapeutics Inc. (
+ CAPR).\nFDA decision: CRL. Decision date on record: November 20\, 2026. Th
+ e PDUFA goal date was November 22\, 2026.\nSource for the decision: https:
+ //download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf\nSource for the dat
+ e: https://www.globenewswire.com/news-release/2026/11/09/3398455/0/en/capr
+ icor-s-hope-3-phase-3-cardiac-results-for-deramiocel-win-american-heart-as
+ sociation-outstanding-research-award-in-pediatric-cardiology.html\npdufa.b
+ io: https://www.pdufa.bio/fda-decision/CAPR-2026-11-20\nAll-day\, on the U
+ S Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261125T215134Z
+URL:https://www.pdufa.bio/fda-decision/CAPR-2026-11-20
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

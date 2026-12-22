@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BCTX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for BriaCell Therapeutics Corp
+ . (BCTX): FDA PDUFA goal dates and their outcomes\, readouts\, conference 
+ presentations and advisory committees. Refreshed daily. All-day on the US 
+ Eastern date\; an entry spanning a month or quarter is known only to that 
+ window. Each entry links its source. Facts only\, not investment advice. h
+ ttps://www.pdufa.bio/ticker/BCTX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_bctx_2026-12-11@pdufa.bio
+DTSTAMP:20261209T130803Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:BCTX Readout: Bria-IMT Bria-ABC\, Phase 3 PD-L1 CPS and TMB explora
+ tory correlates of overall survival\,…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/09/3418125/0/en/bria
+ cell-highlights-sabcs-2026-posters-including-late-breaking-phase-3-biomark
+ er-analysis.html Source: pdufa.bio. Informational only\, not investment ad
+ vice.
+URL:https://www.pdufa.bio/ticker/BCTX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bctx_2026-12-11-briaimt@pdufa.bio
+DTSTAMP:20261126T210306Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:BCTX Readout: Bria-IMT Bria-ABC\, Phase 3 prior checkpoint inhibito
+ r exposure and clinical outcomes\,… (results released Dec 11\, 2026)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Results released Dec 11
+ \, 2026. Results source: https://www.globenewswire.com/news-release/2026/1
+ 2/11/3419853/0/en/briacell-highlights-24-month-phase-2-response-and-new-ph
+ ase-3-clinical-analyses-at-sabcs-2026.html Primary source: https://www.glo
+ benewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-fi
+ ve-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-f
+ indings-at-sabcs-2026.html Source: pdufa.bio. Informational only\, not inv
+ estment advice.
+URL:https://www.pdufa.bio/ticker/BCTX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_bctx_2026-12-11-briaimt-2@pdufa.bio
+DTSTAMP:20261202T041809Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:BCTX Readout: Bria-IMT Phase 3 Bria-ABC Differential lesion respons
+ es by metastatic location (SABCS… (results released Dec 11\, 2026)
+DESCRIPTION:Confirmed date. Status: Results released Dec 11\, 2026. Results
+  source: https://www.globenewswire.com/news-release/2026/12/11/3419853/0/e
+ n/briacell-highlights-24-month-phase-2-response-and-new-phase-3-clinical-a
+ nalyses-at-sabcs-2026.html Primary source: https://www.globenewswire.com/n
+ ews-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-post
+ ers-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs
+ -2026.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/BCTX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

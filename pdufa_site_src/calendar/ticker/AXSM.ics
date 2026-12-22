@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AXSM catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Axsome Therapeutics\, Inc.
+  (AXSM): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/AXSM
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-6c665a4c589d7fa47947@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:AXSM PDUFA: AXS-12
+DESCRIPTION:AXS-12\, Axsome Therapeutics\, Inc. (AXSM).\nFDA PDUFA goal dat
+ e: May 1\, 2027.\nStatus: Upcoming.\nApplication: NDA. Filed for: Cataplex
+ y in narcolepsy.\nSource for the date: https://www.sec.gov/Archives/edgar/
+ data/1579428/000119312526442628/axsm-ex99_1.htm\npdufa.bio: https://www.pd
+ ufa.bio/pdufa/AXSM-axs-12\nAll-day\, on the US Eastern date. Facts only\, 
+ not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/AXSM-axs-12
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_axsm_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~AXSM Readout: solriamfetol ENGAGE Phase 3 topline
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: CNS. Status: Guided. Primary source: htt
+ ps://www.globenewswire.com/news-release/2026/11/02/3392981/33090/en/axsome
+ -therapeutics-reports-third-quarter-2026-financial-results-and-provides-bu
+ siness-update.html Source: pdufa.bio. Informational only\, not investment 
+ advice.
+URL:https://www.pdufa.bio/ticker/AXSM
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

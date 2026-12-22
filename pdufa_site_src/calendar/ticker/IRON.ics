@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IRON catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Disc Medicine\, Inc. (IRON
+ ): FDA PDUFA goal dates and their outcomes\, readouts\, conference present
+ ations and advisory committees. Refreshed daily. All-day on the US Eastern
+  date\; an entry spanning a month or quarter is known only to that window.
+  Each entry links its source. Facts only\, not investment advice. https://
+ www.pdufa.bio/ticker/IRON
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_iron_2026-09-30@pdufa.bio
+DTSTAMP:20261012T005834Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:IRON Readout: DISC-3405 readout
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://www.sec.gov/Archives/edgar/data/1816736/000119312526387351/ir
+ on-ex99_1.htm Source: pdufa.bio. Informational only\, not investment advic
+ e.
+URL:https://www.pdufa.bio/ticker/IRON
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_iron_2026-12-31@pdufa.bio
+DTSTAMP:20261213T012200Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:IRON Readout: selcodebart (DISC-0974) RALLY-MF\, Phase 2 efficacy r
+ esults\, ASH oral
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://ir.discmedicine.com/news-releases/news-release-details/disc-m
+ edicine-presents-updated-positive-phase-2-rally-mf-data Source: pdufa.bio.
+  Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/IRON
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_iron_2026-12-15@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:IRON Readout: DISC-3405 DISC-3405-102 Phase 1b Preliminary results 
+ from DISC-3405-102 Phase 1b…
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://ir.discmedicine.com/news-releases/news-release-details/disc-m
+ edicine-shares-update-phase-2-restore-pv-trial-disc-3405 Source: pdufa.bio
+ . Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/IRON
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_iron_2026-12-31-disc3405@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:IRON Readout: DISC-3405 RESTORE-PV\, Phase 2 results\, ASH oral
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://ir.discmedicine.com/news-releases/news-release-details/disc-m
+ edicine-shares-update-phase-2-restore-pv-trial-disc-3405 Source: pdufa.bio
+ . Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/IRON
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_iron_2026-12-15-bitopertin@pdufa.bio
+DTSTAMP:20261211T143707Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:IRON Readout: bitopertin Phase 3 APOLLO Topline results and additio
+ nal analyses (ASH 2026 LBA-3) (results released Dec 15\, 2026)
+DESCRIPTION:Confirmed date. Status: Results released Dec 15\, 2026. Results
+  source: https://ir.discmedicine.com/news-releases/news-release-details/di
+ sc-medicine-presents-positive-data-bitopertin-phase-3-apollo Primary sourc
+ e: https://ir.discmedicine.com/news-releases/news-release-details/disc-med
+ icine-announces-late-breaking-oral-presentation Source: pdufa.bio. Informa
+ tional only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/IRON
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

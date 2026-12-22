@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HRMY catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Harmony Biosciences Holdin
+ gs\, Inc. (HRMY): FDA PDUFA goal dates and their outcomes\, readouts\, con
+ ference presentations and advisory committees. Refreshed daily. All-day on
+  the US Eastern date\; an entry spanning a month or quarter is known only 
+ to that window. Each entry links its source. Facts only\, not investment a
+ dvice. https://www.pdufa.bio/ticker/HRMY
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_hrmy_2026-12-31@pdufa.bio
+DTSTAMP:20261207T131449Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:HRMY Readout: EPX-100 (clemizole) ARGUS\, Phase 3 open-label extens
+ ion updated preliminary OLE results…
+DESCRIPTION:Confirmed date. Area: CNS. Status: Reported. Primary source: ht
+ tps://www.globenewswire.com/news-release/2026/12/07/3416280/0/en/harmony-b
+ iosciences-announces-clinically-meaningful-durable-18-month-open-label-ext
+ ension-data-from-epx-100-phase-3-dravet-syndrome-trial.html Source: pdufa.
+ bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/HRMY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-ffb508e71f0485500a0c@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:HRMY PDUFA: Pitolisant GR (gastro-resistant formulation) - NDA
+DESCRIPTION:Pitolisant GR (gastro-resistant formulation) - NDA\, Harmony Bi
+ osciences Holdings\, Inc. (HRMY).\nFDA PDUFA goal date: April 1\, 2027.\nS
+ tatus: Upcoming.\nApplication: NDA. Filed for: Gastro-resistant pitolisant
+  tablet designed for patients with narcolepsy (indication sought not state
+ d).\nSource for the date: https://www.sec.gov/Archives/edgar/data/1802665/
+ 000110465926090086/hrmy-20260804xex99d1.htm\npdufa.bio: https://www.pdufa.
+ bio/pdufa/HRMY-pitolisant-gr\nAll-day\, on the US Eastern date. Facts only
+ \, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/HRMY-pitolisant-gr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_hrmy_2027-03-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~HRMY Readout: BP-205 (orexin-2 agonist) Phase 1b data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Status: Guided. Primary source: https://www.se
+ c.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d2.htm Sourc
+ e: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/HRMY
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

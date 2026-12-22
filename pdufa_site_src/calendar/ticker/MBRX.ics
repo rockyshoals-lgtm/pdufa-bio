@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MBRX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Moleculin Biotech\, Inc. (
+ MBRX): FDA PDUFA goal dates and their outcomes\, readouts\, conference pre
+ sentations and advisory committees. Refreshed daily. All-day on the US Eas
+ tern date\; an entry spanning a month or quarter is known only to that win
+ dow. Each entry links its source. Facts only\, not investment advice. http
+ s://www.pdufa.bio/ticker/MBRX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_mbrx_2026-12-03@pdufa.bio
+DTSTAMP:20261203T210030Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:MBRX Readout: Annamycin (naxtarubicin)\, MIRACLE Part A Preliminary
+  blinded FLT3 subgroup data
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
+ lobenewswire.com/news-release/2026/12/03/3414737/0/en/moleculin-reports-co
+ mplete-remissions-of-38-n-8-flt3-mutated-aml-subjects-after-a-single-cycle
+ -in-pivotal-miracle-trial.html Source: pdufa.bio. Informational only\, not
+  investment advice.
+URL:https://www.pdufa.bio/ticker/MBRX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_mbrx_2026-12-15@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:MBRX Readout: naxtarubicin (annamycin) Phase 2/3 MIRACLE (MB-108) f
+ irst interim analysis\, ASH 2026…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/14/3420612/0/en/mole
+ culin-presents-encouraging-interim-data-from-pivotal-miracle-trial-at-the-
+ 68th-american-society-of-hematology-ash-annual-meeting.html Source: pdufa.
+ bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/MBRX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_mbrx_2026-09-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~MBRX Readout: Annamycin + cytarabine MIRACLE (MB-108) pivotal Phas
+ e 2/3\, Part A Comprehensive Part A…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Status: Guided. Primary source: https://www.gl
+ obenewswire.com/news-release/2026/11/16/3403393/0/en/moleculin-biotech-rep
+ orts-third-quarter-2026-financial-results-as-pivotal-miracle-trial-advance
+ s-toward-key-q1-2027-data-readout.html Source: pdufa.bio. Informational on
+ ly\, not investment advice.
+URL:https://www.pdufa.bio/ticker/MBRX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

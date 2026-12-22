@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IMMX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Immix Biopharma\, Inc. (IM
+ MX): FDA PDUFA goal dates and their outcomes\, readouts\, conference prese
+ ntations and advisory committees. Refreshed daily. All-day on the US Easte
+ rn date\; an entry spanning a month or quarter is known only to that windo
+ w. Each entry links its source. Facts only\, not investment advice. https:
+ //www.pdufa.bio/ticker/IMMX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_immx_2026-09-30@pdufa.bio
+DTSTAMP:20261012T005834Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:IMMX Readout: NXC-201 readout
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.s
+ ec.gov/Archives/edgar/data/1873835/000149315226044761/ex99-1.htm Source: p
+ dufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/IMMX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_immx_2026-12-14@pdufa.bio
+DTSTAMP:20261214T195108Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:IMMX Readout: NXC-201 (BCMA CAR-T) NEXICART-2 (Phase 1/2) Interim d
+ ata\, oral presentation at ASH 2026
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/12/14/3421085/0/en/at
+ -ash-2026-oral-presentation-immix-biopharma-reports-positive-interim-phase
+ -2-nxc-201-results-in-relapsed-refractory-al-amyloidosis.html Source: pduf
+ a.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/IMMX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

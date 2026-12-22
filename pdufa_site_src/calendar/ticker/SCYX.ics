@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SCYX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Scynexis Inc (SCYX): FDA P
+ DUFA goal dates and their outcomes\, readouts\, conference presentations a
+ nd advisory committees. Refreshed daily. All-day on the US Eastern date\; 
+ an entry spanning a month or quarter is known only to that window. Each en
+ try links its source. Facts only\, not investment advice. https://www.pduf
+ a.bio/ticker/SCYX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_scyx_2026-09-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:SCYX Readout: SCY-247 readout
+DESCRIPTION:Confirmed date. Area: Infectious. Status: Reported. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/10/22/3386244/0/en/sc
+ ynexis-completes-phase-1-study-of-intravenous-scy-247-a-novel-triterpenoid
+ -antifungal-in-development-for-treatment-and-prevention-of-invasive-fungal
+ -diseases.html Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/SCYX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_scyx_2027-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20280101
+SUMMARY:~SCYX Readout: SCY-770 Phase 2 proof-of-concept Phase 2 interim ana
+ lysis
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Nephrology. Status: Guided. Primary sour
+ ce: https://www.globenewswire.com/news-release/2026/11/05/3396422/0/en/scy
+ nexis-reports-third-quarter-2026-financial-results-and-provides-corporate-
+ update.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SCYX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

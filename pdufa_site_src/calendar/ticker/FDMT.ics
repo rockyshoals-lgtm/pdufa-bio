@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FDMT catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for 4D Molecular Therapeutics\
+ , Inc. (FDMT): FDA PDUFA goal dates and their outcomes\, readouts\, confer
+ ence presentations and advisory committees. Refreshed daily. All-day on th
+ e US Eastern date\; an entry spanning a month or quarter is known only to 
+ that window. Each entry links its source. Facts only\, not investment advi
+ ce. https://www.pdufa.bio/ticker/FDMT
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_fdmt_2027-06-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~FDMT Readout: 4D-150 4FRONT-1 (Phase 3\, North America) Phase 3 to
+ pline data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Ophthalmology. Status: Guided. Primary s
+ ource: https://www.globenewswire.com/news-release/2026/11/12/3402186/0/en/
+ 4dmt-reports-third-quarter-2026-financial-results-operational-highlights-a
+ nd-expected-upcoming-milestones.html Source: pdufa.bio. Informational only
+ \, not investment advice.
+URL:https://www.pdufa.bio/ticker/FDMT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_fdmt_2027-05-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270601
+SUMMARY:~FDMT Readout: 4D-110
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Oth
+ er. Status: Estimated. Primary source: https://clinicaltrials.gov/study/NC
+ T04483440 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/FDMT
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

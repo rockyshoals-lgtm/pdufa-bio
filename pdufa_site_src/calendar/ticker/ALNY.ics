@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ALNY catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Alnylam Pharmaceuticals\, 
+ Inc. (ALNY): FDA PDUFA goal dates and their outcomes\, readouts\, conferen
+ ce presentations and advisory committees. Refreshed daily. All-day on the 
+ US Eastern date\; an entry spanning a month or quarter is known only to th
+ at window. Each entry links its source. Facts only\, not investment advice
+ . https://www.pdufa.bio/ticker/ALNY
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_alny_2026-12-31@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:ALNY Readout: elebsiran readout
+DESCRIPTION:Confirmed date. Area: Infectious. Status: Reported. Primary sou
+ rce: https://www.businesswire.com/news/home/20261108631000/en/Vir-Biotechn
+ ology-Announces-Primary-Endpoint-Met-in-Pivotal-Phase-3-ECLIPSE-1-Trial-fo
+ r-Elebsiran-and-Tobevibart-in-Chronic-Hepatitis-Delta/ Source: pdufa.bio. 
+ Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ALNY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_alny_2026-12-15@pdufa.bio
+DTSTAMP:20261215T013309Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ALNY Readout: ALN-6400 Phase 1 healthy volunteer data\, ASH 2026 or
+ al #882
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.b
+ usinesswire.com/news/home/20261214227286/en/ Source: pdufa.bio. Informatio
+ nal only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ALNY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_alny_2027-02-28@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:~ALNY Readout: ALN-6400 Phase 2 clinical data
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Rar
+ e disease. Status: Guided. Primary source: https://www.businesswire.com/ne
+ ws/home/20261029142833/en/Alnylam-Pharmaceuticals-Reports-Third-Quarter-20
+ 26-Financial-Results-and-Highlights-Recent-Period-Progress/ Source: pdufa.
+ bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ALNY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_alny_2027-02-28-aln2232@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:~ALNY Readout: ALN-2232 Phase 1 clinical data
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Met
+ abolic. Status: Guided. Primary source: https://www.businesswire.com/news/
+ home/20261029142833/en/Alnylam-Pharmaceuticals-Reports-Third-Quarter-2026-
+ Financial-Results-and-Highlights-Recent-Period-Progress/ Source: pdufa.bio
+ . Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ALNY
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

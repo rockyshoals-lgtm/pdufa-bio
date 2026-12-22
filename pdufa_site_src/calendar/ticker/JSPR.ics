@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JSPR catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Jasper Therapeutics\, Inc.
+  (JSPR): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/JSPR
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_jspr_2026-12-31-briquilima@pdufa.bio
+DTSTAMP:20261208T145940Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:JSPR Readout: Briquilimab Phase 1/2 case control study Initial data
+DESCRIPTION:Confirmed date. Area: Immunology. Status: Reported. Primary sou
+ rce: https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea
+ 0314736-8k_jasper.htm Source: pdufa.bio. Informational only\, not investme
+ nt advice.
+URL:https://www.pdufa.bio/ticker/JSPR
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_jspr_2026-12-31@pdufa.bio
+DTSTAMP:20261208T173804Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:~JSPR Readout: Vensobafusp alfa (KP104) Phase 2 renal basket study\
+ , Stage 1 Interim IgAN data
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Nep
+ hrology. Status: Guided. Primary source: https://www.sec.gov/Archives/edga
+ r/data/1788028/000121390026127455/ea031473601ex99-1.htm Source: pdufa.bio.
+  Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/JSPR
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_jspr_2027-03-31@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~JSPR Readout: Vensobafusp alfa (KP104) Phase 2 renal basket study\
+ , Stage 1 Updated IgAN data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Nephrology. Status: Guided. Primary sour
+ ce: https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jas
+ per-therapeutics-reports-third-quarter-2026-financial-results-and-provides
+ -corporate-update.html Source: pdufa.bio. Informational only\, not investm
+ ent advice.
+URL:https://www.pdufa.bio/ticker/JSPR
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CLDX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Celldex Therapeutics\, Inc
+ . (CLDX): FDA PDUFA goal dates and their outcomes\, readouts\, conference 
+ presentations and advisory committees. Refreshed daily. All-day on the US 
+ Eastern date\; an entry spanning a month or quarter is known only to that 
+ window. Each entry links its source. Facts only\, not investment advice. h
+ ttps://www.pdufa.bio/ticker/CLDX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_cldx_2026-10-15@pdufa.bio
+DTSTAMP:20261112T175336Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260901
+SUMMARY:~CLDX Readout: Barzolvolimab (results released Sep 22\, 2026)
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Imm
+ unology. Status: Results released Sep 22\, 2026. Results source: https://w
+ ww.globenewswire.com/news-release/2026/09/22/3366115/24180/en/celldex-anno
+ unces-positive-results-from-phase-3-embarq-csu1-and-embarq-csu2-studies-of
+ -barzolvolimab-which-met-primary-and-all-key-secondary-endpoints.html Prim
+ ary source: https://clinicaltrials.gov/study/NCT06455202 Source: pdufa.bio
+ . Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CLDX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_cldx_2026-12-31@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:CLDX Readout: barzolvolimab Phase 2 study in atopic dermatitis Phas
+ e 2 topline data
+DESCRIPTION:Confirmed date. Area: Immunology. Status: Reported. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/11/19/3407103/24180/e
+ n/celldex-reports-results-from-phase-2-study-of-barzolvolimab-in-atopic-de
+ rmatitis.html Source: pdufa.bio. Informational only\, not investment advic
+ e.
+URL:https://www.pdufa.bio/ticker/CLDX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_cldx_2027-03-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270401
+SUMMARY:~CLDX Readout: varlilumab + dendritic cell vaccine
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Oth
+ er. Status: Estimated. Primary source: https://clinicaltrials.gov/study/NC
+ T03688178 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CLDX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_cldx_2027-04-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270501
+SUMMARY:~CLDX Readout: CDX-1140 + TCR-T cells + pembrolizumab
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Oth
+ er. Status: Estimated. Primary source: https://clinicaltrials.gov/study/NC
+ T05349890 Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CLDX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

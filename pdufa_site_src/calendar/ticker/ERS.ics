@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ERS catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for European Respiratory Socie
+ ty Congress (ERS): FDA PDUFA goal dates and their outcomes\, readouts\, co
+ nference presentations and advisory committees. Refreshed daily. All-day o
+ n the US Eastern date\; an entry spanning a month or quarter is known only
+  to that window. Each entry links its source. Facts only\, not investment 
+ advice. https://www.pdufa.bio/ticker/ERS
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:conf_ers_2026-09-05@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:ERS Conference: European Respiratory Society Congress
+DESCRIPTION:Confirmed date. Area: Respiratory. Status: Ended. Source: pdufa
+ .bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/ERS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:conf_ers_2027-09-11@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:ERS Conference: European Respiratory Society Congress
+DESCRIPTION:Confirmed date. Area: Respiratory. Status: Scheduled. Source: p
+ dufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/ERS
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

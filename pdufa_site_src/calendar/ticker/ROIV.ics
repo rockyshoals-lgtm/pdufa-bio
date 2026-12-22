@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ROIV catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Roivant Sciences Ltd. (ROI
+ V): FDA PDUFA goal dates and their outcomes\, readouts\, conference presen
+ tations and advisory committees. Refreshed daily. All-day on the US Easter
+ n date\; an entry spanning a month or quarter is known only to that window
+ . Each entry links its source. Facts only\, not investment advice. https:/
+ /www.pdufa.bio/ticker/ROIV
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-b709f37ac43d0b4c1d49@pdufa.bio
+DTSTAMP:20260905T203906Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:PFE/ROIV FDA decision (Approved): Brepocitinib (VALOR)
+DESCRIPTION:Brepocitinib (VALOR)\, Pfizer Inc. (PFE) and Roivant Sciences L
+ td. (ROIV).\nFDA decision: Approved. Decision date on record: August 27\, 
+ 2026. The PDUFA goal date was Q3 2026.\nSource for the decision: https://w
+ ww.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220106Orig1s000ltr.pd
+ f\nSource for the date: https://www.sec.gov/Archives/edgar/data/1635088/00
+ 0114036126007447/ef20066998_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/f
+ da-decision/PFE-2026-08-27\nAll-day\, on the US Eastern date. Facts only\,
+  not investment advice.
+LAST-MODIFIED:20260905T203906Z
+URL:https://www.pdufa.bio/fda-decision/PFE-2026-08-27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_roiv_2026-09-30@pdufa.bio
+DTSTAMP:20261117T195731Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:ROIV Readout: brepocitinib readout
+DESCRIPTION:Confirmed date. Area: Immunology. Status: Reported. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/10/21/3385358/34323/e
+ n/roivant-and-priovant-announce-positive-results-in-clarity-1-and-clarity-
+ 2-phase-3-trials-for-brepocitinib-in-non-infectious-uveitis-niu.html Sourc
+ e: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ROIV
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

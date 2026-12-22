@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MOLN catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Molecular Partners AG (MOL
+ N): FDA PDUFA goal dates and their outcomes\, readouts\, conference presen
+ tations and advisory committees. Refreshed daily. All-day on the US Easter
+ n date\; an entry spanning a month or quarter is known only to that window
+ . Each entry links its source. Facts only\, not investment advice. https:/
+ /www.pdufa.bio/ticker/MOLN
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_moln_2026-12-05@pdufa.bio
+DTSTAMP:20261205T020909Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:MOLN Readout: MP0712 ([212Pb]Pb-MP0712\, DLL3 Radio-DARPin) first-i
+ n-human Phase 1/2a study (initial…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/04/3415369/0/en/mole
+ cular-partners-presents-encouraging-initial-data-from-ongoing-phase-1-2a-t
+ rial-of-dll3-radio-darpin-mp0712-at-naclc-2026-supporting-continued-dose-e
+ scalation.html Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/MOLN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_moln_2026-12-31@pdufa.bio
+DTSTAMP:20261211T142030Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:MOLN Readout: MP0533 Phase 1/2a dose escalation (completed) results
+  (ASH 2026 poster) (results presented Dec 14\, 2026)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Results presented Dec 1
+ 4\, 2026. Results source: https://www.molecularpartners.com/wp-content/upl
+ oads/MP0533_phase_1_ASH_2026_poster_final.pdf Primary source: https://inve
+ stors.molecularpartners.com/news-releases/news-release-details/molecular-p
+ artners-launches-pentrix-bio-advance-mp0533-acute Source: pdufa.bio. Infor
+ mational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/MOLN
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

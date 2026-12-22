@@ -1,0 +1,204 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RHHBY catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Roche Holding AG (RHHBY): 
+ FDA PDUFA goal dates and their outcomes\, readouts\, conference presentati
+ ons and advisory committees. Refreshed daily. All-day on the US Eastern da
+ te\; an entry spanning a month or quarter is known only to that window. Ea
+ ch entry links its source. Facts only\, not investment advice. https://www
+ .pdufa.bio/ticker/RHHBY
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-459ef736aae9cd5680e2@pdufa.bio
+DTSTAMP:20261003T215711Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:RHHBY FDA decision (Approved): Gazyva (obinutuzumab) - idiopathic n
+ ephrotic syndrome
+DESCRIPTION:Gazyva (obinutuzumab) - idiopathic nephrotic syndrome\, Roche H
+ olding AG (RHHBY).\nFDA decision: Approved. Decision date on record: Septe
+ mber 25\, 2026. No PDUFA goal date is on record.\nSource for the decision:
+  https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125486Orig1
+ s043ltr.pdf\nFurther source: https://www.fda.gov/drugs/news-events-human-d
+ rugs/fda-approves-drug-treat-idiopathic-nephrotic-syndrome-patients-2-year
+ s-and-older\npdufa.bio: https://www.pdufa.bio/fda-decision/RHHBY-2026-09-2
+ 5\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261003T215711Z
+URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-09-25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-e7ad82b0bece2b4e6eab@pdufa.bio
+DTSTAMP:20261009T013048Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:RHHBY FDA decision (Approved): Tecentriq (atezolizumab) - adjuvant 
+ Stage III dMMR colon cancer
+DESCRIPTION:Tecentriq (atezolizumab) - adjuvant Stage III dMMR colon cancer
+ \, Roche Holding AG (RHHBY).\nFDA decision: Approved. Decision date on rec
+ ord: October 8\, 2026. The PDUFA goal date was October 9\, 2026.\nSource f
+ or the decision: https://www.fda.gov/drugs/resources-information-approved-
+ drugs/fda-approves-atezolizumab-combination-chemotherapy-stage-iii-mismatc
+ h-repair-deficient-colon-cancer\nSource for the date: https://www.gene.com
+ /media/press-releases/15116/2026-06-10/fda-grants-priority-review-for-gene
+ ntech\npdufa.bio: https://www.pdufa.bio/fda-decision/RHHBY-2026-10-08\nAll
+ -day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261009T013048Z
+URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-10-08
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-1787fe457c8b8495af94@pdufa.bio
+DTSTAMP:20261016T072224Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:RHHBY FDA decision (Approved): Enspryng (satralizumab) - thyroid ey
+ e disease
+DESCRIPTION:Enspryng (satralizumab) - thyroid eye disease\, Roche Holding A
+ G (RHHBY).\nFDA decision: Approved. Decision date on record: October 15\, 
+ 2026. The PDUFA goal date was October 15\, 2026.\nSource for the decision:
+  https://www.gene.com/media/press-releases/15137/2026-10-15/fda-approves-g
+ enentechs-enspryng-a-first\nSource for the date: https://www.gene.com/medi
+ a/press-releases/15118/2026-06-29/fda-grants-priority-review-to-genentechs
+ \npdufa.bio: https://www.pdufa.bio/fda-decision/RHHBY-2026-10-15\nAll-day\
+ , on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261016T072224Z
+URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-10-15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-2f004a80eb8db42af88c@pdufa.bio
+DTSTAMP:20261114T034105Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:RHHBY FDA decision (Approved): Gazyva (obinutuzumab) - primary memb
+ ranous nephropathy (MAJESTY)
+DESCRIPTION:Gazyva (obinutuzumab) - primary membranous nephropathy (MAJESTY
+ )\, Roche Holding AG (RHHBY).\nFDA decision: Approved. Decision date on re
+ cord: November 13\, 2026. The PDUFA goal date was November 2026.\nSource f
+ or the decision: https://www.fda.gov/drugs/news-events-human-drugs/fda-app
+ roves-first-drug-treat-adults-primary-membranous-nephropathy\nSource for t
+ he date: https://www.gene.com/media/press-releases/15121/2026-07-14/fda-gr
+ ants-priority-review-to-genentechs\npdufa.bio: https://www.pdufa.bio/fda-d
+ ecision/RHHBY-2026-11-13\nAll-day\, on the US Eastern date. Facts only\, n
+ ot investment advice.
+LAST-MODIFIED:20261114T034105Z
+URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-11-13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-70884491d8551e4f798b@pdufa.bio
+DTSTAMP:20261117T055006Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:RHHBY FDA decision (Approved): Giredestrant (+ everolimus)
+DESCRIPTION:Giredestrant (+ everolimus)\, Roche Holding AG (RHHBY).\nFDA de
+ cision: Approved. Decision date on record: November 16\, 2026. The PDUFA g
+ oal date was December 18\, 2026.\nSource for the decision: https://www.fda
+ .gov/drugs/cancer-approvals/fda-approves-giredestrant-combination-everolim
+ us-er-positive-her2-negative-esr1-mutated-locally\nSource for the date: ht
+ tps://www.gene.com/media/press-releases/15100/2026-02-19/fda-accepts-new-d
+ rug-application-for-gen\npdufa.bio: https://www.pdufa.bio/fda-decision/RHH
+ BY-2026-11-16\nAll-day\, on the US Eastern date. Facts only\, not investme
+ nt advice.
+LAST-MODIFIED:20261117T055006Z
+URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-11-16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-24adf861f717816a6039@pdufa.bio
+DTSTAMP:20261125T041025Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:RHHBY FDA decision (Approved): Giredestrant (lidERA)
+DESCRIPTION:Giredestrant (lidERA)\, Roche Holding AG (RHHBY).\nFDA decision
+ : Approved. Decision date on record: November 23\, 2026. The PDUFA goal da
+ te was November 30\, 2026.\nSource for the decision: https://www.fda.gov/d
+ rugs/cancer-approvals/fda-approves-giredestrant-adjuvant-treatment-er-posi
+ tive-her2-negative-stage-i-ii-and-iii-breast\nSource for the date: https:/
+ /www.gene.com/media/press-releases/15115/2026-06-01/fda-accepts-new-drug-a
+ pplication-for-gen\npdufa.bio: https://www.pdufa.bio/fda-decision/RHHBY-20
+ 26-11-23\nAll-day\, on the US Eastern date. Facts only\, not investment ad
+ vice.
+LAST-MODIFIED:20261125T041025Z
+URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-11-23
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-5c4e2434821a346575dd@pdufa.bio
+DTSTAMP:20261208T172843Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:RHHBY FDA decision (Approved): Gazyva (obinutuzumab) - systemic lup
+ us erythematosus (ALLEGORY)
+DESCRIPTION:Gazyva (obinutuzumab) - systemic lupus erythematosus (ALLEGORY)
+ \, Roche Holding AG (RHHBY).\nFDA decision: Approved. Decision date on rec
+ ord: December 4\, 2026. The PDUFA goal date was December 2026.\nSource for
+  the decision: https://www.roche.com/media/releases/med-cor-2026-12-04\nAp
+ plication: sBLA. Filed for: Systemic lupus erythematosus (SLE).\nSource fo
+ r the date: https://www.gene.com/media/press-releases/15107/2026-04-20/fda
+ -accepts-application-for-genentechs-g\npdufa.bio: https://www.pdufa.bio/fd
+ a-decision/RHHBY-2026-12-04\nAll-day\, on the US Eastern date. Facts only\
+ , not investment advice.
+LAST-MODIFIED:20261208T172843Z
+URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-12-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-da224981d4cf58771582@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:RHHBY PDUFA: Enspryng (satralizumab) - MOGAD (METEOROID)
+DESCRIPTION:Enspryng (satralizumab) - MOGAD (METEOROID)\, Roche Holding AG 
+ (RHHBY).\nFDA PDUFA goal date: January 10\, 2027.\nStatus: Upcoming.\nAppl
+ ication: sBLA. Filed for: Myelin oligodendrocyte glycoprotein antibody-ass
+ ociated disease (MOGAD).\nSource for the date: https://www.gene.com/media/
+ press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent\n
+ pdufa.bio: https://www.pdufa.bio/pdufa/RHHBY-enspryng-mogad\nAll-day\, on 
+ the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/RHHBY-enspryng-mogad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-ab935668957a1fdc42aa@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:RHHBY PDUFA: Lunsumio VELO (mosunetuzumab) + Polivy - relapsed/refr
+ actory LBCL (SUNMO)
+DESCRIPTION:Lunsumio VELO (mosunetuzumab) + Polivy - relapsed/refractory LB
+ CL (SUNMO)\, Roche Holding AG (RHHBY).\nFDA PDUFA goal date: February 9\, 
+ 2027.\nStatus: Upcoming.\nApplication: sBLA. Filed for: Relapsed or refrac
+ tory large B-cell lymphoma (LBCL)\, with Polivy.\nSource for the date: htt
+ ps://www.roche.com/media/releases/med-cor-2026-06-18\npdufa.bio: https://w
+ ww.pdufa.bio/pdufa/RHHBY-lunsumio-polivy\nAll-day\, on the US Eastern date
+ . Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/RHHBY-lunsumio-polivy
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

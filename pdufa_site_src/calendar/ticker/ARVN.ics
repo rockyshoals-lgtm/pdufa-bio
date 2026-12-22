@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ARVN catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Arvinas\, Inc. (ARVN): FDA
+  PDUFA goal dates and their outcomes\, readouts\, conference presentations
+  and advisory committees. Refreshed daily. All-day on the US Eastern date\
+ ; an entry spanning a month or quarter is known only to that window. Each 
+ entry links its source. Facts only\, not investment advice. https://www.pd
+ ufa.bio/ticker/ARVN
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_arvn_2026-12-15-arv393@pdufa.bio
+DTSTAMP:20261214T195108Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ARVN Readout: ARV-393 (zaloblideg\, PROTAC BCL6 degrader) Phase 1 (
+ early monotherapy dose-escalation…
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvi
+ nas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showin
+ g-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-ly
+ mphoma-of-angioimmunoblastic.html Source: pdufa.bio. Informational only\, 
+ not investment advice.
+URL:https://www.pdufa.bio/ticker/ARVN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_arvn_2026-09-15@pdufa.bio
+DTSTAMP:20260711T152327Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270401
+SUMMARY:~ARVN Readout: ARV-471
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
+ /NCT05548127 Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/ARVN
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

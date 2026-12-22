@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:STOK catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Stoke Therapeutics\, Inc. 
+ (STOK): FDA PDUFA goal dates and their outcomes\, readouts\, conference pr
+ esentations and advisory committees. Refreshed daily. All-day on the US Ea
+ stern date\; an entry spanning a month or quarter is known only to that wi
+ ndow. Each entry links its source. Facts only\, not investment advice. htt
+ ps://www.pdufa.bio/ticker/STOK
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_stok_2026-12-07@pdufa.bio
+DTSTAMP:20261205T020909Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:STOK Readout: zorevunersen Phase 1/2a studies and open-label extens
+ ions long-term results through 4…
+DESCRIPTION:Confirmed date. Area: CNS. Status: Reported. Primary source: ht
+ tps://investors.biogen.com/news-releases/news-release-details/stoke-therap
+ eutics-and-biogen-present-long-term-clinical-data-0 Source: pdufa.bio. Inf
+ ormational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/STOK
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_stok_2026-12-07-zorevuners@pdufa.bio
+DTSTAMP:20261205T020909Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:STOK Readout: zorevunersen Phase 1/2a open-label extension studies 
+ Seizure burden outcomes\, AES 2026…
+DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://inves
+ tors.biogen.com/news-releases/news-release-details/stoke-therapeutics-and-
+ biogen-present-long-term-clinical-data-0 Source: pdufa.bio. Informational 
+ only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/STOK
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

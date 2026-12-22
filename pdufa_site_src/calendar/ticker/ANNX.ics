@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ANNX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Annexon\, Inc. (ANNX): FDA
+  PDUFA goal dates and their outcomes\, readouts\, conference presentations
+  and advisory committees. Refreshed daily. All-day on the US Eastern date\
+ ; an entry spanning a month or quarter is known only to that window. Each 
+ entry links its source. Facts only\, not investment advice. https://www.pd
+ ufa.bio/ticker/ANNX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_annx_2026-10-15@pdufa.bio
+DTSTAMP:20261216T054311Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:ANNX Readout: Vonaprument (ARCHER II\, geographic atrophy)
+DESCRIPTION:Confirmed date. Area: Other. Status: Reported. Primary source: 
+ https://ir.annexonbio.com/news-releases/news-release-details/annexon-annou
+ nces-vonaprument-phase-3-archer-ii-trial-geographic Source: pdufa.bio. Inf
+ ormational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ANNX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_annx_2027-09-30@pdufa.bio
+DTSTAMP:20261216T054311Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20271001
+SUMMARY:~ANNX Readout: Vonaprument Phase 3 ARCHER II Month 24 topline effic
+ acy and safety data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Status: Guided. Primary source: https://ir.ann
+ exonbio.com/news-releases/news-release-details/annexon-announces-vonaprume
+ nt-phase-3-archer-ii-trial-geographic Source: pdufa.bio. Informational onl
+ y\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ANNX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

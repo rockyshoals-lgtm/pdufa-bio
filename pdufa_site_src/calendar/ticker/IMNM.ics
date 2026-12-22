@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IMNM catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Immunome\, Inc. (IMNM): FD
+ A PDUFA goal dates and their outcomes\, readouts\, conference presentation
+ s and advisory committees. Refreshed daily. All-day on the US Eastern date
+ \; an entry spanning a month or quarter is known only to that window. Each
+  entry links its source. Facts only\, not investment advice. https://www.p
+ dufa.bio/ticker/IMNM
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_imnm_2026-12-14@pdufa.bio
+DTSTAMP:20261214T195108Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:IMNM Readout: IM-1021 Phase 1 trial of IM-1021 Updated Phase 1 data
+  at ASH 2026
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.businesswire.com/news/home/20261214360007/en/ Source: pdufa
+ .bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/IMNM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-c459e829f83958d7661e@pdufa.bio
+DTSTAMP:20261221T000403Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:IMNM PDUFA: Varegacestat - desmoid tumors (RINGSIDE)
+DESCRIPTION:Varegacestat - desmoid tumors (RINGSIDE)\, Immunome\, Inc. (IMN
+ M).\nFDA PDUFA goal date: April 28\, 2027.\nStatus: Upcoming.\nApplication
+ : NDA. Filed for: Desmoid tumors in adults.\nSource for the date: https://
+ www.sec.gov/Archives/edgar/data/1472012/000119312526344577/imnm-ex99_1.htm
+ \npdufa.bio: https://www.pdufa.bio/pdufa/IMNM-varegacestat\nAll-day\, on t
+ he US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261221T000403Z
+URL:https://www.pdufa.bio/pdufa/IMNM-varegacestat
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

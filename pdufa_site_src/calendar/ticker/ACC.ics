@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACC catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for American College of Cardio
+ logy Scientific Session (ACC): FDA PDUFA goal dates and their outcomes\, r
+ eadouts\, conference presentations and advisory committees. Refreshed dail
+ y. All-day on the US Eastern date\; an entry spanning a month or quarter i
+ s known only to that window. Each entry links its source. Facts only\, not
+  investment advice. https://www.pdufa.bio/ticker/ACC
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:conf_acc_2027-04-10@pdufa.bio
+DTSTAMP:20261221T131859Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:ACC Conference: American College of Cardiology Scientific Session
+DESCRIPTION:Confirmed date. Area: Cardiovascular. Status: Scheduled. Source
+ : pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/ACC
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
