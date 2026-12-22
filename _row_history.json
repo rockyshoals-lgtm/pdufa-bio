@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 838,
-"last_sha": "40294301793e7d4b4a835ecd09a25b4f45d7df37",
-"last_ts": "2026-12-21 08:29 ET",
+"versions": 839,
+"last_sha": "fccb78958c66f598f7501343ab527ce447cd82e4",
+"last_ts": "2026-12-22 01:11 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -48126,6 +48126,54 @@
 "name": "REDEMPLO (plozasiran) - severe hypertriglyceridemia (sNDA, priority review)",
 "st_was": "",
 "st_now": "Upcoming"
+},
+{
+"sha": "fccb78958c66f598f7501343ab527ce447cd82e4",
+"ts": "2026-12-22 01:11 ET",
+"id": "pdufa_mlys_2026-12-22",
+"field": "st",
+"old": "Upcoming",
+"new": "Decided",
+"t": "MLYS",
+"name": "Lorundrostat",
+"st_was": "Upcoming",
+"st_now": "Decided"
+},
+{
+"sha": "fccb78958c66f598f7501343ab527ce447cd82e4",
+"ts": "2026-12-22 01:11 ET",
+"id": "pdufa_mlys_2026-12-22",
+"field": "oc",
+"old": "",
+"new": "Approved",
+"t": "MLYS",
+"name": "Lorundrostat",
+"st_was": "Upcoming",
+"st_now": "Decided"
+},
+{
+"sha": "fccb78958c66f598f7501343ab527ce447cd82e4",
+"ts": "2026-12-22 01:11 ET",
+"id": "pdufa_mlys_2026-12-22",
+"field": "dcd",
+"old": "",
+"new": "2026-12-18",
+"t": "MLYS",
+"name": "Lorundrostat",
+"st_was": "Upcoming",
+"st_now": "Decided"
+},
+{
+"sha": "fccb78958c66f598f7501343ab527ce447cd82e4",
+"ts": "2026-12-22 01:11 ET",
+"id": "pdufa_mlys_2026-12-22",
+"field": "url",
+"old": "/pdufa/MLYS-lorundrostat",
+"new": "/fda-decision/MLYS-2026-12-18",
+"t": "MLYS",
+"name": "Lorundrostat",
+"st_was": "Upcoming",
+"st_now": "Decided"
 }
 ]
 }

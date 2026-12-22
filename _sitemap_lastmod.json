@@ -139,9 +139,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-22",
-"hash": "1d732f3bc0265704",
+"hash": "ac53bf3d2ed5cf1d",
 "hv": 3,
-"ts": "2026-12-22T01:02:50-05:00"
+"ts": "2026-12-22T01:41:28-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -1762,8 +1762,14 @@
 "ts": "2026-12-19T21:08:07-05:00"
 },
 "pdufa_site_src/crl/2026/december/18/index.html": {
-"date": "2026-12-19",
-"hash": "0208b551efbc2fa3",
+"date": "2026-12-22",
+"hash": "d92bcf0fd93d1ed2",
+"hv": 3,
+"ts": "2026-12-22T01:41:32-05:00"
+},
+"pdufa_site_src/crl/2026/december/19/index.html": {
+"date": "2026-12-22",
+"hash": "ad9ec9d60875935d",
 "hv": 3
 },
 "pdufa_site_src/crl/2026/december/7/index.html": {
@@ -1774,9 +1780,9 @@
 },
 "pdufa_site_src/crl/2026/december/index.html": {
 "date": "2026-12-22",
-"hash": "0d70b1a2493053c1",
+"hash": "a93b4709961bd452",
 "hv": 3,
-"ts": "2026-12-22T01:02:54-05:00"
+"ts": "2026-12-22T01:41:32-05:00"
 },
 "pdufa_site_src/crl/2026/february/1/index.html": {
 "date": "2026-12-06",
@@ -1834,9 +1840,9 @@
 },
 "pdufa_site_src/crl/2026/index.html": {
 "date": "2026-12-22",
-"hash": "ca4fc3a582f99772",
+"hash": "29db91483a6a43b9",
 "hv": 3,
-"ts": "2026-12-22T01:02:54-05:00"
+"ts": "2026-12-22T01:41:32-05:00"
 },
 "pdufa_site_src/crl/2026/january/12/index.html": {
 "date": "2026-12-11",
@@ -5621,10 +5627,10 @@
 "ts": "2026-12-22T01:02:53-05:00"
 },
 "pdufa_site_src/developers/index.html": {
-"date": "2026-12-20",
-"hash": "ef56772bf71cc72c",
+"date": "2026-12-22",
+"hash": "24f121aa0fd11695",
 "hv": 3,
-"ts": "2026-12-20T03:23:35-05:00"
+"ts": "2026-12-22T01:41:29-05:00"
 },
 "pdufa_site_src/devices/decisions/2010/index.html": {
 "date": "2026-12-22",
@@ -17748,8 +17754,9 @@
 },
 "pdufa_site_src/fda-decision/MLYS-2026-12-18/index.html": {
 "date": "2026-12-22",
-"hash": "13238d475455e0fa",
-"hv": 3
+"hash": "112ee0d4f644d56e",
+"hv": 3,
+"ts": "2026-12-22T01:41:35-05:00"
 },
 "pdufa_site_src/fda-decision/MNKD-2026-05-29/index.html": {
 "date": "2026-12-06",
@@ -18834,9 +18841,9 @@
 },
 "pdufa_site_src/index.html": {
 "date": "2026-12-22",
-"hash": "03f14c7d14891dd9",
+"hash": "87e97c0118b275e5",
 "hv": 3,
-"ts": "2026-12-22T01:02:50-05:00"
+"ts": "2026-12-22T01:41:28-05:00"
 },
 "pdufa_site_src/learn/accelerated-approval-explained/index.html": {
 "date": "2026-11-27",
@@ -20681,9 +20688,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-22",
-"hash": "474bcc5f363f9fb6",
+"hash": "744ac69ebae9078c",
 "hv": 3,
-"ts": "2026-12-22T01:02:59-05:00"
+"ts": "2026-12-22T01:41:37-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-18",

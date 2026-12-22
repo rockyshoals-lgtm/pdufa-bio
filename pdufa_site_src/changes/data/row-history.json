@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "40294301793e7d4b4a835ecd09a25b4f45d7df37",
- "last_time_et": "2026-12-21 08:29 ET",
- "versions": 838,
+ "last_commit": "fccb78958c66f598f7501343ab527ce447cd82e4",
+ "last_time_et": "2026-12-22 01:11 ET",
+ "versions": 839,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -48141,6 +48141,54 @@
    "name": "REDEMPLO (plozasiran) - severe hypertriglyceridemia (sNDA, priority review)",
    "st_was": "",
    "st_now": "Upcoming"
+  },
+  {
+   "sha": "fccb78958c66f598f7501343ab527ce447cd82e4",
+   "ts": "2026-12-22 01:11 ET",
+   "id": "pdufa_mlys_2026-12-22",
+   "field": "st",
+   "old": "Upcoming",
+   "new": "Decided",
+   "t": "MLYS",
+   "name": "Lorundrostat",
+   "st_was": "Upcoming",
+   "st_now": "Decided"
+  },
+  {
+   "sha": "fccb78958c66f598f7501343ab527ce447cd82e4",
+   "ts": "2026-12-22 01:11 ET",
+   "id": "pdufa_mlys_2026-12-22",
+   "field": "oc",
+   "old": "",
+   "new": "Approved",
+   "t": "MLYS",
+   "name": "Lorundrostat",
+   "st_was": "Upcoming",
+   "st_now": "Decided"
+  },
+  {
+   "sha": "fccb78958c66f598f7501343ab527ce447cd82e4",
+   "ts": "2026-12-22 01:11 ET",
+   "id": "pdufa_mlys_2026-12-22",
+   "field": "dcd",
+   "old": "",
+   "new": "2026-12-18",
+   "t": "MLYS",
+   "name": "Lorundrostat",
+   "st_was": "Upcoming",
+   "st_now": "Decided"
+  },
+  {
+   "sha": "fccb78958c66f598f7501343ab527ce447cd82e4",
+   "ts": "2026-12-22 01:11 ET",
+   "id": "pdufa_mlys_2026-12-22",
+   "field": "url",
+   "old": "/pdufa/MLYS-lorundrostat",
+   "new": "/fda-decision/MLYS-2026-12-18",
+   "t": "MLYS",
+   "name": "Lorundrostat",
+   "st_was": "Upcoming",
+   "st_now": "Decided"
   }
  ]
 }
