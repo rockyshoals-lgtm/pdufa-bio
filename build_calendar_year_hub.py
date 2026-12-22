@@ -50,6 +50,32 @@ def rows_on(p, today):
     return sorted(out)
 
 
+def window_rows(y, today):
+    """2026-12-22: undecided PDUFA rows of year y whose sponsor gave the goal only as a quarter, half or the year.
+
+    They sit on no month page (a month page lists dated goals), so the year hub was the only place left to list them:
+    Zealand's dasiglucagon ("end of the second quarter of 2027") and AstraZeneca's two Q2 2027 goals linked "every 2027
+    PDUFA date" from their own pages and were not on it. Listed apart from the dated rows and never counted with them.
+    Each links its own event page, which states the period and its source."""
+    from site_windows import window_label, NOT_ANNOUNCED_LABEL  # noqa: E402
+    p = os.path.join(SITE, "api", "v1", "dataset.mjs")
+    src = io.open(p, encoding="utf-8").read()
+    out = []
+    for r in json.loads(src[src.index("["):src.rindex("]") + 1]):
+        if r.get("type") != "PDUFA" or str(r.get("dp") or "day") == "day":
+            continue
+        if str(r.get("st") or "").lower() in ("decided", "withdrawn") or str(r.get("d") or "")[:4] != y:
+            continue
+        url = str(r.get("url") or "")
+        if not url.startswith("/pdufa/") or not os.path.exists(os.path.join(SITE, url.strip("/"), "index.html")):
+            continue
+        if window_label(r) == NOT_ANNOUNCED_LABEL:   # no goal stated at all (Novo's Mim8): not a period goal
+            continue
+        name = re.sub(r"\s+-\s+.*$", "", str(r.get("name") or ""))
+        out.append((str(r.get("d")), window_label(r), str(r.get("t") or ""), name, str(r.get("company") or ""), url))
+    return sorted(out)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -88,6 +114,17 @@ def main():
             body.append(f'<h2 style="font-size:17px;margin:22px 0 6px"><a href="/calendar/{y}/{m}">{m.capitalize()} {y}</a>'
                         f' <span style="color:var(--mut2);font-size:13px;font-weight:400">{len(rr)} date'
                         f'{"s" if len(rr) != 1 else ""}</span></h2><div class="grid">' + "".join(r for _, r in rr) + "</div>")
+        win = window_rows(y, today)
+        if win:
+            body.append(f'<h2 id="windows" style="font-size:17px;margin:22px 0 6px">Stated only to a quarter or the year '
+                        f'<span style="color:var(--mut2);font-size:13px;font-weight:400">{len(win)} goal'
+                        f'{"s" if len(win) != 1 else ""}</span></h2><div style="font-size:12.5px;color:var(--mut2);'
+                        f'line-height:1.6;margin:0 0 8px">These sponsors gave the FDA goal as a period, not a day, so '
+                        f'they are not counted in the {n} dates above and are on no month page.</div>'
+                        '<ul style="margin:0 0 8px;padding-left:18px;line-height:1.8">'
+                        + "".join(f'<li><a href="{html.escape(u)}">{html.escape(t)} &middot; {html.escape(lab)}: '
+                                  f'{html.escape(nm)}</a>{" (" + html.escape(co) + ")" if co else ""}</li>'
+                                  for _, lab, t, nm, co, u in win) + "</ul>")
         doc = shell
         doc = re.sub(r"<title>[^<]*</title>", f"<title>{html.escape(title, quote=False)}</title>", doc, count=1)
         for attr, name, val in (("name", "description", desc), ("property", "og:title", title),

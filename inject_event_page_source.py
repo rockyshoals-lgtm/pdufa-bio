@@ -117,11 +117,19 @@ def main():
         if cap in ("Nano", "Micro", "Small", "Mid", "Large"):
             new = re.sub(r"(<span>Market-cap tier</span><b>)[A-Za-z]+(</b>)", rf"\g<1>{cap}\g<2>", new, count=1)
         y, mo = str(r.get("d") or "")[:4], str(r.get("d") or "")[5:7]
+        day_row = str(r.get("dp") or "day") == "day"
+        if not day_row:
+            # 2026-12-22: a quarter- or year-precision goal (Zealand, AstraZeneca Q2 2027) sits on no month page, and its
+            # d is only a sort key, so a month chip ("All June 2027", which fix_event_page_windows turned into "All Q2
+            # 2027" while still linking June) promised a listing it is not in. The year hub lists it under "Stated
+            # only to a quarter or the year"; the month chip goes.
+            new = re.sub(r'<a class="cta" href="/calendar/\d{4}/[a-z]+"><b>All [^<]*? PDUFA dates &rarr;</b></a>', "", new)
+            new = re.sub(r'<a class="cta" href="/calendar/(\d{4})"><b>See every', r'<a class="cta" href="/calendar/\1#windows"><b>See every', new)
         if y > "2026" and mo.isdigit():
             mname = MONTHS[int(mo) - 1]
-            cta = (f'<a class="cta" href="/calendar/{y}"><b>See every {y} PDUFA date &rarr;</b></a>'
+            cta = (f'<a class="cta" href="/calendar/{y}{"" if day_row else "#windows"}"><b>See every {y} PDUFA date &rarr;</b></a>'
                    + (f'<a class="cta" href="/calendar/{y}/{mname.lower()}"><b>All {mname} {y} PDUFA dates &rarr;</b></a>'
-                      if os.path.exists(os.path.join(SITE, "calendar", y, mname.lower(), "index.html")) else ""))
+                      if day_row and os.path.exists(os.path.join(SITE, "calendar", y, mname.lower(), "index.html")) else ""))
             new2 = new.replace('<a class="cta" href="/calendar"><b>See the full 2026 PDUFA calendar &rarr;</b></a>', cta, 1)
             if new2 != new:
                 ncta += 1
