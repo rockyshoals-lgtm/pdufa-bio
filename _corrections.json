@@ -1708,6 +1708,13 @@
    "was": "The run-up study dated Zealand Pharma's glepaglutide Complete Response Letter December 23, 2024, citing an FDA letter of that date that is Hikma's NDA 219357, not Zealand's. Its figures for that decision (+7.2% from the T-120 baseline to the eve, +51.1% at the peak) used December 20, 2024 as the eve.",
    "now": "The FDA's letter for glepaglutide, NDA 218828, is dated December 19, 2024, and Zealand announced it that day at 2:58 PM ET, so the measured window ran past the news. The row has left the run-up study, so its figures are off the ZLDPF page and out of the study's totals. It returns only when measured on the December 19 action.",
    "source": "FDA Complete Response Letter, NDA 218828, December 19, 2024 (https://download.open.fda.gov/crl/CRL_NDA218828_20241219.pdf); Zealand Pharma company announcement No. 51/2024, December 19, 2024"
+  },
+  {
+   "date": "2026-12-22",
+   "page": "/decisions",
+   "was": "The caption under the run-up chart on 289 decision pages dated the T-120 start, and on 286 of them the run-up high or low, up to 11 days late. Vanda's Bysanti page, for example, dated its $8.82 high January 5, 2026. The Novartis page of June 18, 2025 and the BioNTech page of August 27, 2025 also printed the high as $100.77 and $100.54.",
+   "now": "Each date is the trading session of the close it names. The old dates counted weekdays without skipping market holidays; the closes, the chart lines and the run-up figures were not affected. The two highs read $120.77 and $120.54.",
+   "source": "The daily closes behind each chart, read against the NYSE's published market holidays, December 22, 2026"
   }
  ],
  "legacy": [
