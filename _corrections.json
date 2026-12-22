@@ -1699,8 +1699,15 @@
    "date": "2026-12-22",
    "page": "/fda-decision/ASND-2026-02-28",
    "was": "A second Ascendis decision page dated 2026-02-28 listing TransCon CNP as approved February 28, 2026, with a +3.7% move.",
-   "now": "A second page for the YUVIWEL (navepegritide, formerly TransCon CNP) approval. The FDA approval letter for NDA 219164 is dated February 27, 2026, the date of the surviving page; February 28 was the PDUFA goal date. The page is retired and redirects to /fda-decision/ASND-2026-02-27.",
+   "now": "A second page for the YUVIWEL (navepegritide, formerly TransCon CNP) approval. The FDA approval letter for NDA 219164 is dated February 27, 2026, the date of the surviving page; February 28 was the PDUFA goal date. The page is retired and redirects to /fda-decision/ASND-2026-02-27. Until December 22, 2026 the run-up study also counted this approval twice, once under each date; the February 28 row was removed that day and the study went from 1,162 decisions to 1,161.",
    "source": "FDA approval letter, NDA 219164 ORIG-1, February 27, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "page": "/ticker/ZLDPF",
+   "was": "The run-up study dated Zealand Pharma's glepaglutide Complete Response Letter December 23, 2024, citing an FDA letter of that date that is Hikma's NDA 219357, not Zealand's. Its figures for that decision (+7.2% from the T-120 baseline to the eve, +51.1% at the peak) used December 20, 2024 as the eve.",
+   "now": "The FDA's letter for glepaglutide, NDA 218828, is dated December 19, 2024, and Zealand announced it that day at 2:58 PM ET, so the measured window ran past the news. The row has left the run-up study, so its figures are off the ZLDPF page and out of the study's totals. It returns only when measured on the December 19 action.",
+   "source": "FDA Complete Response Letter, NDA 218828, December 19, 2024 (https://download.open.fda.gov/crl/CRL_NDA218828_20241219.pdf); Zealand Pharma company announcement No. 51/2024, December 19, 2024"
   }
  ],
  "legacy": [

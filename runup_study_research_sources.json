@@ -9694,11 +9694,14 @@
    "checked": "2026-11-20"
   },
   "ZLDPF-2024-12-23": {
-   "in_study": true,
+   "in_study": false,
    "drug": "Glepaglutideb - (EASE 1)",
    "outcome": "CRL",
-   "source": "FDA CRL (openFDA CRL dataset) CRL_NDA219357_20241223.pdf, letter dated 2024-12-23",
-   "checked": "2026-11-20"
+   "reason": "re-checked 2026-12-22: dated off the action. The cited letter (CRL_NDA219357_20241223.pdf) is Hikma's NDA 219357, not Zealand's. Zealand's glepaglutide CRL is NDA 218828, letter dated 2024-12-19 (openFDA CRL_NDA218828_20241219.pdf), and Zealand announced it on 2024-12-19 at 2:58 PM ET (company announcement No. 51/2024), so this row's window (eve 2024-12-20) ran past the news. Out of the study until it is measured on the 2024-12-19 action",
+   "evidence": "https://download.open.fda.gov/crl/CRL_NDA218828_20241219.pdf",
+   "announcement": "https://www.globenewswire.com/news-release/2024/12/19/3000220/0/en/U-S-Food-and-Drug-Administration-issues-Complete-Response-Letter-for-the-glepaglutide-New-Drug-Application-for-the-treatment-of-short-bowel-syndrome.html",
+   "previous_source": "FDA CRL (openFDA CRL dataset) CRL_NDA219357_20241223.pdf, letter dated 2024-12-23",
+   "checked": "2026-12-22"
   },
   "ZVRA-2021-03-02": {
    "in_study": true,
