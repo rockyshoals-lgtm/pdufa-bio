@@ -1,8 +1,36 @@
 {
  "held_since": "2026-12-22T13:13:32Z",
- "consecutive_held_runs": 1,
- "emailed_at": null,
+ "consecutive_held_runs": 2,
+ "emailed_at": "2026-12-22T17:36:10Z",
  "leads": [
+  {
+   "source": "drug_pages",
+   "row_id": "drug:arlocabtagene-autoleucel",
+   "key": "arlocabtagene-autoleucel|fda-oncology-notifications",
+   "text": "/drug/arlocabtagene-autoleucel fda-oncology-notifications 'autoleucel' appears with approval language",
+   "first_seen": "2026-12-22T17:36:10Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:rapcabtagene-autoleucel",
+   "key": "rapcabtagene-autoleucel|fda-oncology-notifications",
+   "text": "/drug/rapcabtagene-autoleucel fda-oncology-notifications 'autoleucel' appears with approval language",
+   "first_seen": "2026-12-22T17:36:10Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:ciltacabtagene-autoleucel",
+   "key": "ciltacabtagene-autoleucel|fda-oncology-notifications",
+   "text": "/drug/ciltacabtagene-autoleucel fda-oncology-notifications 'autoleucel' appears with approval language",
+   "first_seen": "2026-12-22T17:36:10Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:obecabtagene-autoleucel",
+   "key": "obecabtagene-autoleucel|fda-oncology-notifications",
+   "text": "/drug/obecabtagene-autoleucel fda-oncology-notifications 'autoleucel' appears with approval language",
+   "first_seen": "2026-12-22T17:36:10Z"
+  },
   {
    "source": "drug_pages",
    "row_id": "drug:arlocabtagene-autoleucel",
@@ -51,6 +79,7 @@
   "drug_pages|alpha-lactalbumin-breast|fda-oncology-notifications",
   "drug_pages|alpha-lactalbumin-breast|fda-press:fda-approves-first-new-hormone-therapy-early-stage-breast-ca",
   "drug_pages|alpha-lactalbumin-breast|sponsor:RHHBY:2026-11-23",
+  "drug_pages|arlocabtagene-autoleucel|fda-oncology-notifications",
   "drug_pages|arlocabtagene-autoleucel|sponsor:GILD:2026-12-22",
   "drug_pages|asundexian|fda-press:fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-",
   "drug_pages|bezuclastinib-summit|fda-oncology-notifications",
@@ -58,6 +87,7 @@
   "drug_pages|bezuclastinib|fda-oncology-notifications",
   "drug_pages|budoprutug-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
   "drug_pages|cabotegravir|openfda:20261116",
+  "drug_pages|ciltacabtagene-autoleucel|fda-oncology-notifications",
   "drug_pages|ciltacabtagene-autoleucel|sponsor:GILD:2026-12-22",
   "drug_pages|enflonsia|openfda:20261014",
   "drug_pages|escmid-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
@@ -68,6 +98,7 @@
   "drug_pages|licaminlimab-predict-1|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
   "drug_pages|neladalkib|fda-oncology-notifications",
   "drug_pages|neladalkib|sponsor:GSK:2026-11-17",
+  "drug_pages|obecabtagene-autoleucel|fda-oncology-notifications",
   "drug_pages|obecabtagene-autoleucel|sponsor:GILD:2026-12-22",
   "drug_pages|ov329-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
   "drug_pages|phentolamine-ophthalmic|sponsor:IRD:2026-10-16",
@@ -75,6 +106,7 @@
   "drug_pages|pm577a-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
   "drug_pages|rap-219-long-acting|fda-press:fda-approves-first-drug-shown-help-patients-infantile-onset-",
   "drug_pages|rap-219-long-acting|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
+  "drug_pages|rapcabtagene-autoleucel|fda-oncology-notifications",
   "drug_pages|rapcabtagene-autoleucel|sponsor:GILD:2026-12-22",
   "drug_pages|remibrutinib|openfda:20261006",
   "drug_pages|sonesitatug-vedotin|fda-oncology-notifications",
