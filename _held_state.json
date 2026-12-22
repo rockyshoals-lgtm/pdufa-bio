@@ -1,6 +1,6 @@
 {
  "held_since": "2026-12-22T13:13:32Z",
- "consecutive_held_runs": 2,
+ "consecutive_held_runs": 3,
  "emailed_at": "2026-12-22T17:36:10Z",
  "leads": [
   {
@@ -58,6 +58,13 @@
    "key": "obecabtagene-autoleucel|sponsor:GILD:2026-12-22",
    "text": "/drug/obecabtagene-autoleucel sponsor:GILD:2026-12-22 'autoleucel' appears with approval language",
    "first_seen": "2026-12-22T13:13:32Z"
+  },
+  {
+   "source": "fda_drugs_feed",
+   "row_id": "pdufa_gild_2026-12-23",
+   "key": "pdufa_gild_2026-12-23|http://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
+   "text": "2026-12-18 \"FDA grants accelerated approval to anitocabtagene autoleucel for relapsed or refractory multiple myeloma\" [anitocabtagene autoleucel] http://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
+   "first_seen": "2026-12-22T19:05:47Z"
   },
   {
    "source": "sponsor_feed",
@@ -134,6 +141,7 @@
   "fda_drugs_feed|pdufa_cogt_2026-11-30|http://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
   "fda_drugs_feed|pdufa_cogt_2026-12-30|http://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
   "fda_drugs_feed|pdufa_cogt_2027-06-29|http://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
+  "fda_drugs_feed|pdufa_gild_2026-12-23|http://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
   "fda_drugs_feed|pdufa_ibrx_2027-01-06|http://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-expanded-indication-nogapendekin-alfa-inbakicept-pmln-bcg-unresponsive-non-muscle",
   "fda_drugs_feed|pdufa_ino_2026-10-30|http://www.fda.gov/news-events/press-announcements/fda-approves-immunotherapy-may-allow-certain-patients-rectal-cancer-avoid-chemotherapy-radiation-and",
   "fda_drugs_feed|pdufa_jazz_2027-04-16|http://www.fda.gov/drugs/cancer-approvals/fda-expands-pediatric-indication-entrectinib-and-approves-new-pellet-formulation",
