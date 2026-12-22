@@ -631,19 +631,19 @@
    "note": "Opened Structure 2026-11-09: 'Topline data are expected in the second half of 2028.' for ACCOMPLISH-1/2. Note dp 'year' vs precision 'half'."
   },
   "readout_gpcr_2026-12-31": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398932/0/en/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "b376af1282af8391",
    "prior": {
     "checked": "2026-11-17",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398932/0/en/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights.html",
     "by": "red team 2026-11-17",
     "note": "Opened Structure 2026-11-09: 'Additional aleniglipron data expected in Q4 2026 from supplementary body composition, type 2 diabetes and SWITCH studies' (highlights). Searched for a later Structure rel"
-   },
-   "sig": "b376af1282af8391"
+   }
   },
   "readout_roiv_2027-12-31": {
    "checked": "2026-12-09",
@@ -690,19 +690,19 @@
    "note": "Opened BioAge 2026-11-05: 'Phase 2 diabetic macular edema data from QUELL-DME are anticipated in the second half of 2027'. Only later BioAge release (11-11) is an investor-conference notice. dp 'year'"
   },
   "readout_bioa_2026-12-31": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3397158/0/en/bioage-labs-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "8f5c693d762e502e",
    "prior": {
     "checked": "2026-11-17",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/05/3397158/0/en/bioage-labs-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
     "by": "red team 2026-11-17",
     "note": "Opened BioAge 2026-11-05: 'Phase 2 cardiovascular proof-of-concept data from QUELL-CV are anticipated in the fourth quarter of 2026'; CEO 'we expect the results later this year'. No BioAge data releas"
-   },
-   "sig": "8f5c693d762e502e"
+   }
   },
   "readout_immp_2026-11-19": {
    "checked": "2026-11-17",
@@ -1143,19 +1143,19 @@
    "note": "Opened MAIA release (GlobeNewswire, 2026-11-17, THIO-101 expansion data): contains 'advancing toward regulatory milestones including 2027 interim survival analysis', referring to the pivotal THIO-104"
   },
   "readout_mnov_2026-12-31": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/09/24/3368112/7767/en/medicinova-announces-completion-of-last-patient-last-visit-in-the-double-blind-portion-of-the-phase-2b-3-combat-als-trial-of-mn-166-ibudilast.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "5f416b4848c91f31",
    "prior": {
     "checked": "2026-11-17",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/09/24/3368112/7767/en/medicinova-announces-completion-of-last-patient-last-visit-in-the-double-blind-portion-of-the-phase-2b-3-combat-als-trial-of-mn-166-ibudilast.html",
     "by": "red team 2026-11-17",
     "note": "Cited 2026-09-24 release contains 'MediciNova expects to report topline results from the double-blind portion of the study by the end of 2026.' verbatim. Newer: CEO shareholder update 2026-10-12 says"
-   },
-   "sig": "5f416b4848c91f31"
+   }
   },
   "readout_phar_2026-11-30": {
    "checked": "2026-11-24",
@@ -1257,19 +1257,19 @@
    "note": "Q3 release 2026-11-02 verbatim: 'The Company expects topline data from the Phase 3 trial of axatilimab in combination with corticosteroids in early 2028.' Nothing newer."
   },
   "readout_sndx_2026-12-31-revumenib": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3393699/0/en/syndax-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "014636c72c5cec4e",
    "prior": {
     "checked": "2026-11-17",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/02/3393699/0/en/syndax-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
     "by": "red team 2026-11-17",
     "note": "Q3 release 2026-11-02: 'The Company expects to publish safety and efficacy data from R/R NUP98r acute leukemia patients treated with revumenib in the fourth quarter of 2026.' Newsroom feed through 11-"
-   },
-   "sig": "014636c72c5cec4e"
+   }
   },
   "readout_enta_2026-12-31": {
    "checked": "2026-11-17",
@@ -1342,19 +1342,19 @@
    "note": "Aktis Q3 release (GNW 2026-11-12) verbatim: 'Expect preliminary data from the ongoing Phase 1b BActinium-1 trial in 2027.' Nothing newer found."
   },
   "readout_cgem_2026-12-31": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399334/0/en/cullinan-therapeutics-provides-corporate-update-and-reports-third-quarter-2026-financial-results.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "a85bd22f59fd562e",
    "prior": {
     "checked": "2026-11-17",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/10/3399334/0/en/cullinan-therapeutics-provides-corporate-update-and-reports-third-quarter-2026-financial-results.html",
     "by": "red team 2026-11-17",
     "note": "Cullinan Q3 release 2026-11-10 verbatim: 'CLN-978 (CD19 TCE) multi-dose regimen data in SLE, RA, and Sjögren's disease will be shared in December' and 'In a December webcast, the Company will share da"
-   },
-   "sig": "a85bd22f59fd562e"
+   }
   },
   "readout_cgem_2026-12-13": {
    "checked": "2026-12-08",
@@ -1676,19 +1676,19 @@
    "note": "Alzamend 08-20 release: poster in Neuropsychiatric Disorders session (PSTR337) 'Wednesday, November 18, 2026, from 8:00 a.m. to 12:00 p.m.' at Neuroscience 2026 (Nov 14-18). The date is TODAY (2026-11"
   },
   "readout_cmpx_2026-12-31": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398382/0/en/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "390c2c13ef9e8ac5",
    "prior": {
     "checked": "2026-11-17",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398382/0/en/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update.html",
     "by": "red team 2026-11-17",
     "note": "'An update on the study is expected later this year.' verbatim in Compass Q3 release (11-09), CTX-10726 dose-escalation; CEO: 'Updates from the dose-escalation study of CTX-10726 are also expected on"
-   },
-   "sig": "390c2c13ef9e8ac5"
+   }
   },
   "readout_cmpx_2027-12-31": {
    "checked": "2026-11-17",
