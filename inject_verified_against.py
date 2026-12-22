@@ -76,10 +76,18 @@ def line(r):
     if dcd:
         who = d.get("announcement") or d.get("decision_source") or "sponsor announcement"
         url = d.get("announcement_url") or d.get("decision_source_url")
-        a = f"Announcement {pretty(dcd)} ({link(short_source(who), url)})"
         a2 = d.get("announcement_2") or {}
-        if a2.get("date") and a2.get("who"):
-            a += f"; also {link(esc(a2['who']), a2.get('url'))}, dated {pretty(a2['date'])}"
+        if (not d.get("announcement") and str(who).startswith("FDA") and a2.get("date") and a2.get("who")
+                and fad and dcd == fad):
+            # 2026-12-22 (Lohypto red team): an auto-posted approval's decision_source is the FDA's own list, which
+            # is the FDA's record of the action day (already the first part), not anyone's announcement. When the
+            # sponsor's release is on the row, it IS the announcement, under its own date (Mineralys: Dec 21 for an
+            # FDA action of Dec 18), so it is named as such instead of "Announcement Dec 18 (FDA list)".
+            a = f"Announcement {pretty(a2['date'])} ({link(esc(a2['who']), a2.get('url'))})"
+        else:
+            a = f"Announcement {pretty(dcd)} ({link(short_source(who), url)})"
+            if a2.get("date") and a2.get("who"):
+                a += f"; also {link(esc(a2['who']), a2.get('url'))}, dated {pretty(a2['date'])}"
         parts.append(a)
     goal = r.get("d")
     if goal and str(r.get("dp") or "day") == "day" and not d.get("goal_unsourced") and (d.get("source") or d.get("source_url")):
