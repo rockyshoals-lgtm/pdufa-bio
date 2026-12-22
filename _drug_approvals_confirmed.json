@@ -194,6 +194,13 @@
    "brand": "Glemway",
    "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
    "by": "apply_1217_glemway_approval.py"
+  },
+  {
+   "slug": "lorundrostat",
+   "date": "2026-12-18",
+   "brand": "Lohypto",
+   "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+   "by": "auto_fda_outcomes.py"
   }
  ]
 }

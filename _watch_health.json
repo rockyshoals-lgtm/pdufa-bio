@@ -1,29 +1,29 @@
 {
  "drug_watch_fda_oncology_notifications": {
-  "last_attempt": "2026-12-21",
-  "last_ok": "2026-12-21"
+  "last_attempt": "2026-12-22",
+  "last_ok": "2026-12-22"
  },
  "drug_watch_fda_press_rss": {
   "bodies_failed": 0,
   "bodies_read": 7,
   "in_window": 7,
   "items": 20,
-  "last_attempt": "2026-12-21",
-  "last_ok": "2026-12-21"
+  "last_attempt": "2026-12-22",
+  "last_ok": "2026-12-22"
  },
  "drug_watch_openfda_recent_ap": {
-  "last_attempt": "2026-12-21",
-  "last_ok": "2026-12-21"
+  "last_attempt": "2026-12-22",
+  "last_ok": "2026-12-22"
  },
  "edgar_8k": {
   "blind": [],
   "filings_read": 2,
-  "last_attempt": "2026-12-21",
-  "last_ok": "2026-12-21",
-  "sponsors_read": 11
+  "last_attempt": "2026-12-22",
+  "last_ok": "2026-12-22",
+  "sponsors_read": 10
  },
  "fda_drugs_whatsnew": {
-  "last_attempt": "2026-12-21",
-  "last_ok": "2026-12-21"
+  "last_attempt": "2026-12-22",
+  "last_ok": "2026-12-22"
  }
 }

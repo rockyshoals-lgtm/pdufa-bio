@@ -1,11 +1,11 @@
 {
 "check": {
-"dated": 10055,
+"dated": 10059,
 "dated_bad": 15,
 "median_min": 5.0,
 "n": 3136
 },
-"fetched": "2026-12-21T13:09:36Z",
+"fetched": "2026-12-22T05:47:15Z",
 "rules_6k": 7,
 "rules_8k": 3,
 "rules_version": 4,
@@ -3084,6 +3084,13 @@
 "form": "6-K",
 "items": "",
 "url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926136746/0001104659-26-136746-index.htm"
+},
+"0001104659-26-139404": {
+"accepted_et": "2026-12-21 08:30",
+"filing_date": "2026-12-21",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926139404/0001104659-26-139404-index.htm"
 },
 "0001410578-24-001109": {
 "accepted_et": "2024-07-25 16:05",
@@ -10970,6 +10977,17 @@
 "items": "2.02,7.01,9.01",
 "status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000141/0001730463-26-000141-index.htm"
+},
+"0001730463-26-000156": {
+"accepted_et": "2026-12-21 16:09",
+"filing_date": "2026-12-21",
+"form": "8-K",
+"items": "2.02,8.01,9.01",
+"period": null,
+"period_key": null,
+"status": "preliminary",
+"url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000156/0001730463-26-000156-index.htm",
+"where": "8-K"
 }
 }
 },
@@ -36871,6 +36889,13 @@
 "items": "",
 "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010494/0001654954-26-010494-index.htm"
 },
+"0001654954-26-010684": {
+"accepted_et": "2026-12-21 12:04",
+"filing_date": "2026-12-21",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010684/0001654954-26-010684-index.htm"
+},
 "0001999371-24-000463": {
 "accepted_et": "2024-01-17 10:35",
 "filing_date": "2024-01-17",
@@ -37311,6 +37336,13 @@
 "form": "6-K",
 "items": "",
 "url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018759/0000950103-26-018759-index.htm"
+},
+"0000950103-26-019549": {
+"accepted_et": "2026-12-21 08:30",
+"filing_date": "2026-12-21",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326019549/0000950103-26-019549-index.htm"
 },
 "0001062993-24-006949": {
 "accepted_et": "2024-03-22 14:41",
