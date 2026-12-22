@@ -1,8 +1,9 @@
-import json,re,os,glob,datetime
-import numpy as np
+import json,re,os,glob,datetime,sys
+sys.path.insert(0,os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from nyse_sessions import session_date   # 2026-12-22: offsets are sessions; counting weekdays misdated 289 charts
 c=json.load(open(os.path.join(os.path.dirname(__file__),'t120_2020plus.json')))
 def bdate(pdufa, off):
-    d=np.busday_offset(pdufa, int(off), roll='backward'); return datetime.date.fromisoformat(str(d))
+    return session_date(pdufa, int(off))
 def fmt(d): return d.strftime('%-m/%-d/%y')
 def build_svg(path, pdufa_date):
     vals={int(o):v for o,v in path.items() if v is not None}
