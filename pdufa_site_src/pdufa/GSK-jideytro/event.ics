@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-5bf59c00141cff55203f@pdufa.bio
-DTSTAMP:20261223T065213Z
+DTSTAMP:20261223T110027Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:GSK PDUFA: Jideytro (zidesamtinib) - ROS1-positive NSCLC\, all adul
@@ -17,7 +17,7 @@ DESCRIPTION:Jideytro (zidesamtinib) - ROS1-positive NSCLC\, all adults (sND
  : https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0
  741f.htm\npdufa.bio: https://www.pdufa.bio/pdufa/GSK-jideytro\nAll-day\, o
  n the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261223T065213Z
+LAST-MODIFIED:20261223T110027Z
 URL:https://www.pdufa.bio/pdufa/GSK-jideytro
 TRANSP:TRANSPARENT
 END:VEVENT
