@@ -100,9 +100,12 @@ def pick_event_slug(tk, drug, date, slugs):
     # last resort, cands[0], linked the decided MRK-keytruda page. Never fall back to a decided page: with no
     # candidate stating a goal date, take an undecided one, else '' (the row links /calendar until the next
     # build, when the new page exists and states the date).
+    # 2026-12-23 (rebuild 51246825528 blocked): the new MRK intismeran row (goal 2027-06-28) shares "keytruda" with
+    # MRK-keytruda-dmmr-endometrial (goal 2027-07-18), and the old second resort, "any candidate that states a goal
+    # date", linked that other application's page. A page that states a DIFFERENT goal date is never this row's page;
+    # the row links /calendar until its own page exists and states the date.
     return next((s for s in cands if day and tg[s] == day), None) \
-        or next((s for s in cands if tg[s]), None) \
-        or next((s for s in cands if not _page_decided(s)), None) or ''
+        or next((s for s in cands if not tg[s] and not _page_decided(s)), None) or ''
 
 def _past_due_by_ticker():
     out = {}
