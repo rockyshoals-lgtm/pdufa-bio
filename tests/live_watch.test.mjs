@@ -9,6 +9,7 @@ import REAL from '../pdufa_site_src/api/_watch_armed.mjs';
 import './_armed_vnda_fixture.mjs';   // the Vanda row stays armed for these tests after its Dec 11 CRL
 import './_armed_prax_fixture.mjs';   // the Praxis relutrigine row stays armed for these tests after its Dec 15 CRL
 import './_armed_mlys_fixture.mjs';   // the Mineralys lorundrostat row stays armed for these tests after its approval (FDA list, Dec 2026)
+import './_armed_gild_fixture.mjs';   // the Gilead anito-cel row stays armed for these tests after its Dec 21 approval
 
 const NOW = Date.parse('2026-12-01T21:10:00Z');           // Dec 1, 2026, 4:10 PM ET
 const ago = min => NOW - min * 60000;
