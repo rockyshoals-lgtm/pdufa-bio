@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "horizon_days": 60,
  "sponsors": {
   "AGIO": {
@@ -50,7 +50,6 @@
   "GILD": {
    "company": "Gilead Sciences, Inc.",
    "goals": [
-    "2026-12-23",
     "2027-02-02"
    ],
    "channels": [
@@ -115,18 +114,6 @@
     "fda_feeds"
    ],
    "cik": 1526119
-  },
-  "VTRS": {
-   "company": "Viatris Inc.",
-   "goals": [
-    "2026-12-27"
-   ],
-   "channels": [
-    "sponsor_feed",
-    "edgar_8k",
-    "fda_feeds"
-   ],
-   "cik": 1792044
   }
  }
 }

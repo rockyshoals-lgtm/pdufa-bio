@@ -54,18 +54,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-f35f3adcdf44184f79d5@pdufa.bio
-DTSTAMP:20261221T000403Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:VTRS PDUFA: MR-107A-02 (fast-acting meloxicam)
+DTSTAMP:20261223T040630Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:VTRS FDA decision (Approved): MR-107A-02 (fast-acting meloxicam)
 DESCRIPTION:MR-107A-02 (fast-acting meloxicam)\, Viatris Inc. (VTRS).\nFDA 
- PDUFA goal date: December 27\, 2026.\nStatus: Upcoming.\nApplication: NDA.
-  Filed for: Moderate-to-severe acute pain.\nSource for the date: https://w
- ww.sec.gov/Archives/edgar/data/1792044/000179204426000037/exhibit991-2q26e
- arningsrel.htm\npdufa.bio: https://www.pdufa.bio/pdufa/VTRS-mr-107a-02\nAl
- l-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261221T000403Z
-URL:https://www.pdufa.bio/pdufa/VTRS-mr-107a-02
+ decision: Approved. Announced on December 22\, 2026\; the FDA's action day
+  is not in a public FDA record. The PDUFA goal date was December 27\, 2026
+ .\nSource for the decision: https://newsroom.viatris.com/2026-12-22-Viatri
+ s-Receives-FDA-Approval-of-KLADGLO-TM-for-Adults-with-Moderate-to-Severe-A
+ cute-Pain\,-Strengthening-Its-Leadership-Position-in-Non-Opioid-Pain-Manag
+ ement\nApplication: NDA. Filed for: Moderate-to-severe acute pain.\nSource
+  for the date: https://www.sec.gov/Archives/edgar/data/1792044/00017920442
+ 6000037/exhibit991-2q26earningsrel.htm\npdufa.bio: https://www.pdufa.bio/f
+ da-decision/VTRS-2026-12-22\nAll-day\, on the US Eastern date. Facts only\
+ , not investment advice.
+LAST-MODIFIED:20261223T040630Z
+URL:https://www.pdufa.bio/fda-decision/VTRS-2026-12-22
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

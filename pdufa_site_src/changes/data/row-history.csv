@@ -4014,3 +4014,13 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-22 01:11 ET,fccb78958c66f598f7501343ab527ce447cd82e4,pdufa_mlys_2026-12-22,MLYS,Lorundrostat,dcd,,2026-12-18,Upcoming,Decided
 2026-12-22 01:11 ET,fccb78958c66f598f7501343ab527ce447cd82e4,pdufa_mlys_2026-12-22,MLYS,Lorundrostat,url,/pdufa/MLYS-lorundrostat,/fda-decision/MLYS-2026-12-18,Upcoming,Decided
 2026-12-22 01:53 ET,79aeeb6265ec1ce9d760e8930ce412059d9ebc12,pdufa_zldpf_2027-06-30,ZLDPF,Dasiglucagon - congenital hyperinsulinism (NDA resubmission),row,,entered,,Upcoming
+2026-12-22 22:49 ET,bcd35d2d6a3ea4a854b38765fa96224fba605b4b,pdufa_gild_2026-12-23,GILD,Anito-cel (anitocabtagene autoleucel),st,Upcoming,Decided,Upcoming,Decided
+2026-12-22 22:49 ET,bcd35d2d6a3ea4a854b38765fa96224fba605b4b,pdufa_gild_2026-12-23,GILD,Anito-cel (anitocabtagene autoleucel),oc,,Approved,Upcoming,Decided
+2026-12-22 22:49 ET,bcd35d2d6a3ea4a854b38765fa96224fba605b4b,pdufa_gild_2026-12-23,GILD,Anito-cel (anitocabtagene autoleucel),dcd,,2026-12-21,Upcoming,Decided
+2026-12-22 22:49 ET,bcd35d2d6a3ea4a854b38765fa96224fba605b4b,pdufa_gild_2026-12-23,GILD,Anito-cel (anitocabtagene autoleucel),url,/pdufa/GILD-anito-cel,/fda-decision/GILD-2026-12-21,Upcoming,Decided
+2026-12-22 23:25 ET,3af8242c2f62243f4f261a9263fc36f993ec9fd5,pdufa_vtrs_2026-12-27,VTRS,MR-107A-02 (fast-acting meloxicam),st,Upcoming,Decided,Upcoming,Decided
+2026-12-22 23:25 ET,3af8242c2f62243f4f261a9263fc36f993ec9fd5,pdufa_vtrs_2026-12-27,VTRS,MR-107A-02 (fast-acting meloxicam),oc,,Approved,Upcoming,Decided
+2026-12-22 23:25 ET,3af8242c2f62243f4f261a9263fc36f993ec9fd5,pdufa_vtrs_2026-12-27,VTRS,MR-107A-02 (fast-acting meloxicam),dcd,,2026-12-22,Upcoming,Decided
+2026-12-22 23:25 ET,3af8242c2f62243f4f261a9263fc36f993ec9fd5,pdufa_vtrs_2026-12-27,VTRS,MR-107A-02 (fast-acting meloxicam),url,/pdufa/VTRS-mr-107a-02,/fda-decision/VTRS-2026-12-22,Upcoming,Decided
+2026-12-22 23:25 ET,45ae6250364bb38298b1e3b442b3173f45784857,pdufa_clnn_2027-06-09,CLNN,"CNM-Au8 - ALS (NDA, accelerated approval, priority review)",row,,entered,,Upcoming
+2026-12-22 23:25 ET,45ae6250364bb38298b1e3b442b3173f45784857,pdufa_mrk_2027-06-28,MRK,"Intismeran autogene + KEYTRUDA - adjuvant melanoma (BLA, priority review; with Moderna)",row,,entered,,Upcoming

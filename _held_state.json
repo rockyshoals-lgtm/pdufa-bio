@@ -1,79 +1,8 @@
 {
- "held_since": "2026-12-22T13:13:32Z",
- "consecutive_held_runs": 5,
- "emailed_at": "2026-12-22T17:36:10Z",
- "leads": [
-  {
-   "source": "drug_pages",
-   "row_id": "drug:rapcabtagene-autoleucel",
-   "key": "rapcabtagene-autoleucel|fda-oncology-notifications",
-   "text": "/drug/rapcabtagene-autoleucel fda-oncology-notifications 'autoleucel' appears with approval language",
-   "first_seen": "2026-12-22T17:36:10Z"
-  },
-  {
-   "source": "drug_pages",
-   "row_id": "drug:arlocabtagene-autoleucel",
-   "key": "arlocabtagene-autoleucel|fda-oncology-notifications",
-   "text": "/drug/arlocabtagene-autoleucel fda-oncology-notifications 'autoleucel' appears with approval language",
-   "first_seen": "2026-12-22T17:36:10Z"
-  },
-  {
-   "source": "drug_pages",
-   "row_id": "drug:ciltacabtagene-autoleucel",
-   "key": "ciltacabtagene-autoleucel|fda-oncology-notifications",
-   "text": "/drug/ciltacabtagene-autoleucel fda-oncology-notifications 'autoleucel' appears with approval language",
-   "first_seen": "2026-12-22T17:36:10Z"
-  },
-  {
-   "source": "drug_pages",
-   "row_id": "drug:obecabtagene-autoleucel",
-   "key": "obecabtagene-autoleucel|fda-oncology-notifications",
-   "text": "/drug/obecabtagene-autoleucel fda-oncology-notifications 'autoleucel' appears with approval language",
-   "first_seen": "2026-12-22T17:36:10Z"
-  },
-  {
-   "source": "drug_pages",
-   "row_id": "drug:rapcabtagene-autoleucel",
-   "key": "rapcabtagene-autoleucel|sponsor:GILD:2026-12-22",
-   "text": "/drug/rapcabtagene-autoleucel sponsor:GILD:2026-12-22 'autoleucel' appears with approval language",
-   "first_seen": "2026-12-22T13:13:32Z"
-  },
-  {
-   "source": "drug_pages",
-   "row_id": "drug:arlocabtagene-autoleucel",
-   "key": "arlocabtagene-autoleucel|sponsor:GILD:2026-12-22",
-   "text": "/drug/arlocabtagene-autoleucel sponsor:GILD:2026-12-22 'autoleucel' appears with approval language",
-   "first_seen": "2026-12-22T13:13:32Z"
-  },
-  {
-   "source": "drug_pages",
-   "row_id": "drug:ciltacabtagene-autoleucel",
-   "key": "ciltacabtagene-autoleucel|sponsor:GILD:2026-12-22",
-   "text": "/drug/ciltacabtagene-autoleucel sponsor:GILD:2026-12-22 'autoleucel' appears with approval language",
-   "first_seen": "2026-12-22T13:13:32Z"
-  },
-  {
-   "source": "drug_pages",
-   "row_id": "drug:obecabtagene-autoleucel",
-   "key": "obecabtagene-autoleucel|sponsor:GILD:2026-12-22",
-   "text": "/drug/obecabtagene-autoleucel sponsor:GILD:2026-12-22 'autoleucel' appears with approval language",
-   "first_seen": "2026-12-22T13:13:32Z"
-  },
-  {
-   "source": "fda_drugs_feed",
-   "row_id": "pdufa_gild_2026-12-23",
-   "key": "pdufa_gild_2026-12-23|http://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
-   "text": "2026-12-18 \"FDA grants accelerated approval to anitocabtagene autoleucel for relapsed or refractory multiple myeloma\" [anitocabtagene autoleucel] http://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
-   "first_seen": "2026-12-22T19:05:47Z"
-  },
-  {
-   "source": "sponsor_feed",
-   "row_id": "pdufa_gild_2026-12-23",
-   "key": "pdufa_gild_2026-12-23|https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx",
-   "text": "[decision] 2026-12-22 \"FDA Approves ZENDDMYA™ (anitocabtagene autoleucel), or anito-cel, a Single Infusion CAR T-Cell Therapy for Relapsed or Refractory Multiple Myeloma\" [Anito-cel] https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx",
-   "first_seen": "2026-12-22T13:13:32Z"
-  }
- ],
+ "held_since": null,
+ "consecutive_held_runs": 0,
+ "emailed_at": null,
+ "leads": [],
  "issued_keys": [
   "drug_pages|abs-201-headline|fda-oncology-notifications",
   "drug_pages|abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
@@ -166,6 +95,6 @@
   "sponsor_feed|pdufa_rhhby_2026-11-30|https://www.gene.com/media/press-releases/15145/2026-11-23/fda-approves-genentechs-wilserdly-girede",
   "sponsor_feed|pdufa_rhhby_2026-12-31_sle|https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste"
  ],
- "last_clear_run": "2026-12-22T05:50:31Z",
+ "last_clear_run": "2026-12-23T06:00:05Z",
  "email_status": "mention-issue"
 }

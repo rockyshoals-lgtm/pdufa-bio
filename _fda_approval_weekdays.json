@@ -2,7 +2,7 @@
  "daf": {
   "first": "2025-01-01",
   "last": "2026-12-18",
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-23",
   "read_first": "2026-11-27",
   "n_orig": 299,
   "n_supp": 477,
@@ -132,7 +132,7 @@
   ],
   "earlier": 0
  },
- "study_n": 49,
+ "study_n": 50,
  "goal_rows": [
   {
    "slug": "ACHV-2026-06-22",
@@ -226,7 +226,7 @@
   }
  ],
  "lede": "Of the 299 original NDA and BLA approvals in Drugs@FDA (medical gases aside) from January 1, 2025 to December 18, 2026, 95 (32%) carry a Friday action date and none a Saturday or Sunday date. Of the 477 efficacy supplement approvals, 168 (35%) are Fridays and 3 fall on a weekend.",
- "goal_lede": "Of the 49 sourced 2026 decisions in our timing study, 15 had a goal date on a Saturday, Sunday or federal holiday. The FDA record is dated before the goal date in 13 of them (8 within 3 days before, 6 of those on the Friday just before), on the goal date in 1 and after it in 1. None of these goal dates fell on a federal holiday. The record dated after the goal date is an FDA web notice.",
+ "goal_lede": "Of the 50 sourced 2026 decisions in our timing study, 15 had a goal date on a Saturday, Sunday or federal holiday. The FDA record is dated before the goal date in 13 of them (8 within 3 days before, 6 of those on the Friday just before), on the goal date in 1 and after it in 1. None of these goal dates fell on a federal holiday. The record dated after the goal date is an FDA web notice.",
  "ob_lede": "For NDAs since 1982, the Orange Book, the FDA's list of approved drug products, gives a longer record. Of the 3,994 NDAs with an approval date on every product they list, from January 5, 1982 to November 30, 2026, the earliest date listed is a Friday for 1,283 (32%) and a Saturday or Sunday for 12.",
  "title": "FDA Approval Dates by Day of the Week: 776 Actions Counted | pdufa.bio",
  "desc": "95 of 299 original FDA drug approvals since 2025 are dated on a Friday. Weekday counts from Drugs@FDA and the Orange Book, with every record as data."

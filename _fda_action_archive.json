@@ -2545,5 +2545,14 @@
    "RYZUMVI",
    "phentolamine"
   ]
+ },
+ "VTRS-2026-12-22": {
+  "checked": "2026-12-23",
+  "name": "KLADGLO (meloxicam, fast-acting; MR-107A-02)",
+  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
+  "terms": [
+   "KLADGLO",
+   "meloxicam"
+  ]
  }
 }

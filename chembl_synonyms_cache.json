@@ -7625,5 +7625,24 @@
    "ZP4207",
    "ZP-GA-1"
   ]
+ },
+ "cnm-au8": {
+  "name": "CNM-Au8",
+  "synonyms": []
+ },
+ "intismeran-autogene": {
+  "name": "Intismeran autogene",
+  "synonyms": [
+   "Intismeran autogen",
+   "MRNA4157"
+  ]
+ },
+ "kladglo": {
+  "name": "KLADGLO",
+  "synonyms": []
+ },
+ "zenddmya": {
+  "name": "ZENDDMYA",
+  "synonyms": []
  }
 }

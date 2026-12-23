@@ -127,6 +127,26 @@ URL:https://www.pdufa.bio/pdufa/MRK-sac-tmt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-07b8fb8fb1897928d971@pdufa.bio
+DTSTAMP:20261223T035609Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:MRK PDUFA: Intismeran autogene + KEYTRUDA - adjuvant melanoma (BLA\
+ , priority review\; with Moderna)
+DESCRIPTION:Intismeran autogene + KEYTRUDA - adjuvant melanoma (BLA\, prior
+ ity review\; with Moderna)\, Merck & Co.\, Inc. (MRK).\nFDA PDUFA goal dat
+ e: June 28\, 2027.\nStatus: Upcoming.\nApplication: BLA. Filed for: Adjuva
+ nt treatment of completely resected stage IIB-IV melanoma\, with KEYTRUDA 
+ (pembrolizumab).\nSource for the date: https://www.merck.com/news/merck-an
+ d-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-key
+ truda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-
+ iv-melanoma/\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-intismeran-melano
+ ma\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261223T035609Z
+URL:https://www.pdufa.bio/pdufa/MRK-intismeran-melanoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-2c3f73693afaf3db6511@pdufa.bio
 DTSTAMP:20261221T000403Z
 DTSTART;VALUE=DATE:20270718

@@ -3983,6 +3983,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/meloxicam",
+   "destination": "/drug/kladglo",
+   "permanent": true
+  },
+  {
    "source": "/drug/meloxicam-and-rizatriptan",
    "destination": "/drug/symbravo",
    "permanent": true
@@ -5115,6 +5120,11 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/CLNN",
+   "destination": "/pdufa/CLNN-cnm-au8-als",
    "permanent": true
   }
  ],

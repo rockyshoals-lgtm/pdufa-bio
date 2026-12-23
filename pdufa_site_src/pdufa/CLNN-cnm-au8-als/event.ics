@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-e70022f107bdf2692336@pdufa.bio
+DTSTAMP:20261223T035609Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:CLNN PDUFA: CNM-Au8 - ALS (NDA\, accelerated approval\, priority re
+ view)
+DESCRIPTION:CNM-Au8 - ALS (NDA\, accelerated approval\, priority review)\, 
+ Clene Inc. (CLNN).\nFDA PDUFA goal date: June 9\, 2027.\nStatus: Upcoming.
+ \nApplication: NDA. Filed for: Amyotrophic lateral sclerosis (ALS).\nSourc
+ e for the date: https://www.globenewswire.com/news-release/2026/12/22/3425
+ 940/0/en/fda-accepts-clene-s-new-drug-application-for-cnm-au8-in-als-and-g
+ rants-priority-review.html\npdufa.bio: https://www.pdufa.bio/pdufa/CLNN-cn
+ m-au8-als\nAll-day\, on the US Eastern date. Facts only\, not investment a
+ dvice.
+LAST-MODIFIED:20261223T035609Z
+URL:https://www.pdufa.bio/pdufa/CLNN-cnm-au8-als
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
