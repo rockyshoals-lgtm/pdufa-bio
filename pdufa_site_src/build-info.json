@@ -1,8 +1,8 @@
 {
- "built": "2026-12-23T18:16:05+00:00",
- "data_built_at": "2026-12-23T18:16:05+00:00",
- "commit": "e82ee3246",
- "commit_at_build": "e82ee3246",
+ "built": "2026-12-23T19:08:09+00:00",
+ "data_built_at": "2026-12-23T19:08:09+00:00",
+ "commit": "6151a1c80",
+ "commit_at_build": "6151a1c80",
  "as_of_eastern": "2026-12-23",
  "next_date": "2026-11-22",
  "next_ticker": "SVRA",
@@ -271,12 +271,6 @@
    "2026-12-23"
   ]
  ],
- "held_since": "2026-12-23T18:08:56Z",
- "held_leads": [
-  {
-   "row_id": "drug:daratumumab-sc",
-   "source": "drug_pages",
-   "first_seen": "2026-12-23T18:08:56Z"
-  }
- ]
+ "held_since": null,
+ "held_leads": []
 }

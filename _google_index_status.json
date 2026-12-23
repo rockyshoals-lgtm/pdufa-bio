@@ -18527,6 +18527,18 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/pdufa/VERA": {
+"checked": "2026-12-23",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
+"/pdufa/VERA-trutakna-full-approval": {
+"checked": "2026-12-23",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/pdufa/VNDA": {
 "checked": "2026-12-23",
 "crawled": "2026-10-11",
