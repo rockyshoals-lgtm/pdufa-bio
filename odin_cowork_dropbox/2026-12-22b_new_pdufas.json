@@ -15,9 +15,9 @@
   "source_label": "Merck and Moderna press release 2026-12-22, 6:45 AM ET (Business Wire), BLA accepted with priority review",
   "source_date": "2026-12-22",
   "partner": "Moderna, Inc. (NASDAQ: MRNA); jointly developed",
-  "notes": "Found 2026-12-23 (Eastern) by an OMW sweep of sponsor releases Dec 20 - 22, 2026. Joint Merck and Moderna release; it does not say which company submitted the BLA. Row filed under MRK, the first company named, with Moderna recorded as partner.",
+  "notes": "Found 2026-12-22 (Eastern, evening) by an OMW sweep of sponsor releases Dec 20 - 22, 2026. Joint Merck and Moderna release; it does not say which company submitted the BLA. Row filed under MRK, the first company named, with Moderna recorded as partner.",
   "rt_verdict": "CONFIRMED",
-  "rt_reason": "Thread opened merck.com's release 2026-12-23: header 'December 22, 2026 6:45 am EST', dateline 'RAHWAY, N.J. & CAMBRIDGE, Mass.--(BUSINESS WIRE)--'; PDUFA sentence, BLA/priority review sentence and indication read on the page. Several trade outlets (CancerNetwork, OncoDaily) report the same June 28, 2027 date."
+  "rt_reason": "Thread opened merck.com's release 2026-12-22 (Eastern): header 'December 22, 2026 6:45 am EST', dateline 'RAHWAY, N.J. & CAMBRIDGE, Mass.--(BUSINESS WIRE)--'; PDUFA sentence, BLA/priority review sentence and indication read on the page. Several trade outlets (CancerNetwork, OncoDaily) report the same June 28, 2027 date."
  },
  {
   "ticker": "CLNN",
@@ -36,8 +36,8 @@
   "source_label": "Clene press release 2026-12-22, 8:30 AM ET (GlobeNewswire), NDA accepted with priority review",
   "source_date": "2026-12-22",
   "adcom": "The FDA has indicated that it does not currently plan to hold an advisory committee meeting to discuss the application.",
-  "notes": "Found 2026-12-23 (Eastern) by an OMW sweep of sponsor releases Dec 20 - 22, 2026. Accelerated approval pathway; no advisory committee currently planned (sponsor's statement).",
+  "notes": "Found 2026-12-22 (Eastern, evening) by an OMW sweep of sponsor releases Dec 20 - 22, 2026. Accelerated approval pathway; no advisory committee currently planned (sponsor's statement).",
   "rt_verdict": "CONFIRMED",
-  "rt_reason": "Thread opened the GlobeNewswire release 2026-12-23: header 'December 22, 2026 08:30 ET', dateline 'SALT LAKE CITY, Dec. 22, 2026 (GLOBE NEWSWIRE)', 'Clene Inc. (Nasdaq: CLNN)'; PDUFA, NDA/accelerated approval and indication sentences read on the page."
+  "rt_reason": "Thread opened the GlobeNewswire release 2026-12-22 (Eastern): header 'December 22, 2026 08:30 ET', dateline 'SALT LAKE CITY, Dec. 22, 2026 (GLOBE NEWSWIRE)', 'Clene Inc. (Nasdaq: CLNN)'; PDUFA, NDA/accelerated approval and indication sentences read on the page."
  }
 ]

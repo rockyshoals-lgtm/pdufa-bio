@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
-"""apply_1223_new_pdufas.py -- two goal dates announced 2026-12-22: Merck/Moderna intismeran (BLA, Jun 28, 2027) and
+"""apply_1222h_new_pdufas.py -- two goal dates announced 2026-12-22: Merck/Moderna intismeran (BLA, Jun 28, 2027) and
 Clene CNM-Au8 (NDA, accelerated approval, Jun 9, 2027).
 
 Same mechanics as apply_1220c_new_pdufas.py. OMW sweep of sponsor releases Dec 20 - 22, 2026 (Eastern); each
-release was re-read on the sponsor's page or its wire copy on Dec 23. Every row quotes the sponsor's
+release was re-read on the sponsor's page or its wire copy the same evening (Eastern). Every row quotes the sponsor's
 own release, which states a DAY. No market data is read here: a row takes the cap tier the site already holds for its
 ticker, or none. The dataset is edited in place, never re-serialised. Idempotent. Facts only, not investment advice.
 
@@ -21,9 +21,9 @@ DATASET = os.path.join(SITE, "api", "v1", "dataset.mjs")
 DATAJS = os.path.join(SITE, "api", "data.js")
 NOW = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 DRY = "--dry-run" in sys.argv
-NOTE = ("Announced by the sponsor 2026-12-22 and re-read from the release on 2026-12-23; "
+NOTE = ("Announced by the sponsor 2026-12-22 and re-read from the release the same day; "
         "the date is the sponsor's own statement.")
-FILES = [os.path.join(HERE, "odin_cowork_dropbox", n) for n in ("2026-12-23_new_pdufas.json",)]
+FILES = [os.path.join(HERE, "odin_cowork_dropbox", n) for n in ("2026-12-22b_new_pdufas.json",)]
 SKIP = set()
 
 # (id suffix, ticker, company if new, name, ta, slug, review) keyed by ticker in the red-teamed file
@@ -53,7 +53,9 @@ slugs = {str((r.get("_d") or {}).get("event_slug") or "") for r in rows} | {str(
 s_ = io.open(DATAJS, encoding="utf-8").read()
 k = s_.find("const SLATE=") + len("const SLATE=")
 slate, end = json.JSONDecoder().raw_decode(s_[k:])
-today = dt.date.today()
+sys.path.insert(0, HERE)
+from site_dates import eastern_today  # noqa: E402  (RULE 1: the row is checked on the Eastern date)
+today = eastern_today()
 new = []
 for rec in recs:
     if rec.get("rt_verdict") not in ("CONFIRMED", "FIX") or rec["ticker"] in SKIP:
