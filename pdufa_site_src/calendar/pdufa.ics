@@ -1956,6 +1956,25 @@ URL:https://www.pdufa.bio/pdufa/IDYA-darovasertib
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-e70022f107bdf2692336@pdufa.bio
+DTSTAMP:20261223T035609Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:CLNN PDUFA: CNM-Au8 - ALS (NDA\, accelerated approval\, priority re
+ view)
+DESCRIPTION:CNM-Au8 - ALS (NDA\, accelerated approval\, priority review)\, 
+ Clene Inc. (CLNN).\nFDA PDUFA goal date: June 9\, 2027.\nStatus: Upcoming.
+ \nApplication: NDA. Filed for: Amyotrophic lateral sclerosis (ALS).\nSourc
+ e for the date: https://www.globenewswire.com/news-release/2026/12/22/3425
+ 940/0/en/fda-accepts-clene-s-new-drug-application-for-cnm-au8-in-als-and-g
+ rants-priority-review.html\npdufa.bio: https://www.pdufa.bio/pdufa/CLNN-cn
+ m-au8-als\nAll-day\, on the US Eastern date. Facts only\, not investment a
+ dvice.
+LAST-MODIFIED:20261223T035609Z
+URL:https://www.pdufa.bio/pdufa/CLNN-cnm-au8-als
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-a9c58e8ec2fdaa99ae51@pdufa.bio
 DTSTAMP:20261221T000403Z
 DTSTART;VALUE=DATE:20270614
@@ -2063,6 +2082,26 @@ DESCRIPTION:XPOVIO (selinexor) + ruxolitinib - myelofibrosis (sNDA)\, Karyo
  nt advice.
 LAST-MODIFIED:20261221T000403Z
 URL:https://www.pdufa.bio/pdufa/KPTI-xpovio-myelofibrosis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-07b8fb8fb1897928d971@pdufa.bio
+DTSTAMP:20261223T035609Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:MRK PDUFA: Intismeran autogene + KEYTRUDA - adjuvant melanoma (BLA\
+ , priority review\; with Moderna)
+DESCRIPTION:Intismeran autogene + KEYTRUDA - adjuvant melanoma (BLA\, prior
+ ity review\; with Moderna)\, Merck & Co.\, Inc. (MRK).\nFDA PDUFA goal dat
+ e: June 28\, 2027.\nStatus: Upcoming.\nApplication: BLA. Filed for: Adjuva
+ nt treatment of completely resected stage IIB-IV melanoma\, with KEYTRUDA 
+ (pembrolizumab).\nSource for the date: https://www.merck.com/news/merck-an
+ d-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-key
+ truda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-
+ iv-melanoma/\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-intismeran-melano
+ ma\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261223T035609Z
+URL:https://www.pdufa.bio/pdufa/MRK-intismeran-melanoma
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -54214,5 +54214,64 @@ export default [
    ],
    "runup_summary": null
   }
+ },
+ {
+  "id": "pdufa_mrk_2027-06-28",
+  "t": "MRK",
+  "company": "Merck & Co., Inc.",
+  "d": "2027-06-28",
+  "dp": "day",
+  "name": "Intismeran autogene + KEYTRUDA - adjuvant melanoma (BLA, priority review; with Moderna)",
+  "type": "PDUFA",
+  "ta": "Oncology",
+  "cap": "Large",
+  "st": "Upcoming",
+  "ua": "2026-12-23T03:56:09Z",
+  "url": "/pdufa/MRK-intismeran-melanoma",
+  "_d": {
+   "indication": "Adjuvant treatment of completely resected stage IIB-IV melanoma, in combination with KEYTRUDA (pembrolizumab)",
+   "event_slug": "MRK-intismeran-melanoma",
+   "source": "Merck and Moderna press release 2026-12-22, 6:45 AM ET (Business Wire), BLA accepted with priority review",
+   "source_url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+   "source_quote": "The FDA has set a Prescription Drug User Fee Act (PDUFA), or target action, date of June 28, 2027.",
+   "source_note": "Announced by the sponsor 2026-12-22 and re-read from the release the same day; the date is the sponsor's own statement.",
+   "app_type": "BLA",
+   "app_type_quote": "has accepted and granted priority review for a Biologics License Application (BLA) for intismeran autogene (intismeran), a novel investigational mRNA-based individualized neoantigen therapy (INT)",
+   "filed_indication": "Adjuvant treatment of completely resected stage IIB-IV melanoma, with KEYTRUDA (pembrolizumab)",
+   "indication_quote": "for the adjuvant treatment of patients with completely resected stage IIB-IV melanoma in combination with KEYTRUDA (pembrolizumab), Merck's anti-PD-1 therapy",
+   "review_type": "priority",
+   "verified_at": "2026-12-22",
+   "partner": "Moderna, Inc. (NASDAQ: MRNA); jointly developed"
+  }
+ },
+ {
+  "id": "pdufa_clnn_2027-06-09",
+  "t": "CLNN",
+  "company": "Clene Inc.",
+  "d": "2027-06-09",
+  "dp": "day",
+  "name": "CNM-Au8 - ALS (NDA, accelerated approval, priority review)",
+  "type": "PDUFA",
+  "ta": "Neurology",
+  "cap": "",
+  "st": "Upcoming",
+  "ua": "2026-12-23T03:56:09Z",
+  "url": "/pdufa/CLNN-cnm-au8-als",
+  "_d": {
+   "indication": "Amyotrophic lateral sclerosis (ALS)",
+   "event_slug": "CLNN-cnm-au8-als",
+   "source": "Clene press release 2026-12-22, 8:30 AM ET (GlobeNewswire), NDA accepted with priority review",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3425940/0/en/fda-accepts-clene-s-new-drug-application-for-cnm-au8-in-als-and-grants-priority-review.html",
+   "source_quote": "assigned a Prescription Drug User Fee Act (PDUFA) target action date of June 9, 2027.",
+   "source_note": "Announced by the sponsor 2026-12-22 and re-read from the release the same day; the date is the sponsor's own statement.",
+   "app_type": "NDA",
+   "app_type_quote": "has accepted for filing its New Drug Application (NDA) seeking accelerated approval of CNM-Au8",
+   "filed_indication": "Amyotrophic lateral sclerosis (ALS)",
+   "indication_quote": "for the treatment of amyotrophic lateral sclerosis (ALS)",
+   "review_type": "priority",
+   "verified_at": "2026-12-22",
+   "adcom": "The FDA has indicated that it does not currently plan to hold an advisory committee meeting to discuss the application.",
+   "pathway": "accelerated approval (sponsor statement)"
+  }
  }
 ];

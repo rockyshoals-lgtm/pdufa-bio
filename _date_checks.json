@@ -415,26 +415,27 @@
    "note": "Aug 13 2026 8-K EX-99.1 supports the date. Q3 2026 release (8-K, Nov 5 2026) states the BLA 'is under active review by the FDA' and 'has been assigned a Prescription Drug User Fee Act (PDUFA) target a"
   },
   "pdufa_mrk_2027-03-22": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-22",
    "verdict": "CONFIRMED",
-   "source": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/",
+   "source": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
    "by": "manual",
-   "note": "Merck Dec 3, 2026 KEYTRUDA sBLA release re-read in full: ENFLONSIA is not mentioned, so the row and its earlier dated source stand."
+   "note": "Merck's Dec 22, 2026 release (intismeran BLA, PDUFA Jun 28, 2027) read in full: it names no other Merck application or FDA date, so this row's goal date stands as sourced",
+   "sig": "3f197e2957b0a4ad"
   },
   "pdufa_mrk_2027-04-22": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-22",
    "verdict": "CONFIRMED",
-   "source": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/",
+   "source": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
    "by": "manual",
-   "note": "Merck Dec 3, 2026 KEYTRUDA sBLA release re-read in full: IDVYNSO is not mentioned, so the row and its earlier dated source stand.",
+   "note": "Merck's Dec 22, 2026 release (intismeran BLA, PDUFA Jun 28, 2027) read in full: it names no other Merck application or FDA date, so this row's goal date stands as sourced",
    "sig": "eb7f1849ee277145"
   },
   "pdufa_mrk_2027-06-15": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-22",
    "verdict": "CONFIRMED",
-   "source": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/",
+   "source": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
    "by": "manual",
-   "note": "Merck Dec 3, 2026 KEYTRUDA sBLA release re-read in full: no new date for this program (sac-TMT only 'under review'), so the row stands.",
+   "note": "Merck's Dec 22, 2026 release (intismeran BLA, PDUFA Jun 28, 2027) read in full: it names no other Merck application or FDA date, so this row's goal date stands as sourced",
    "sig": "d60c18b1cd7d9bf9"
   },
   "pdufa_gild_2026-12-23": {
@@ -8273,11 +8274,11 @@
    "sig": "d3438f102c157d68"
   },
   "pdufa_mrk_2027-07-18": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-22",
    "verdict": "CONFIRMED",
-   "source": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "source": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+   "by": "manual",
+   "note": "Merck's Dec 22, 2026 release (intismeran BLA, PDUFA Jun 28, 2027) read in full: it names no other Merck application or FDA date, so this row's goal date stands as sourced",
    "sig": "157b175a341929e5"
   }
  },

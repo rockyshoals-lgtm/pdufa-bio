@@ -1,0 +1,43 @@
+[
+ {
+  "ticker": "MRK",
+  "company": "Merck & Co., Inc.",
+  "drug": "intismeran autogene (with KEYTRUDA)",
+  "indication": "Adjuvant treatment of completely resected stage IIB-IV melanoma, in combination with KEYTRUDA (pembrolizumab)",
+  "app_type": "BLA",
+  "review": "priority",
+  "goal_date": "2027-06-28",
+  "goal_precision": "day",
+  "goal_quote": "The FDA has set a Prescription Drug User Fee Act (PDUFA), or target action, date of June 28, 2027.",
+  "app_type_quote": "has accepted and granted priority review for a Biologics License Application (BLA) for intismeran autogene (intismeran), a novel investigational mRNA-based individualized neoantigen therapy (INT)",
+  "indication_quote": "for the adjuvant treatment of patients with completely resected stage IIB-IV melanoma in combination with KEYTRUDA (pembrolizumab), Merck's anti-PD-1 therapy",
+  "source_url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+  "source_label": "Merck and Moderna press release 2026-12-22, 6:45 AM ET (Business Wire), BLA accepted with priority review",
+  "source_date": "2026-12-22",
+  "partner": "Moderna, Inc. (NASDAQ: MRNA); jointly developed",
+  "notes": "Found 2026-12-22 (Eastern, evening) by an OMW sweep of sponsor releases Dec 20 - 22, 2026. Joint Merck and Moderna release; it does not say which company submitted the BLA. Row filed under MRK, the first company named, with Moderna recorded as partner.",
+  "rt_verdict": "CONFIRMED",
+  "rt_reason": "Thread opened merck.com's release 2026-12-22 (Eastern): header 'December 22, 2026 6:45 am EST', dateline 'RAHWAY, N.J. & CAMBRIDGE, Mass.--(BUSINESS WIRE)--'; PDUFA sentence, BLA/priority review sentence and indication read on the page. Several trade outlets (CancerNetwork, OncoDaily) report the same June 28, 2027 date."
+ },
+ {
+  "ticker": "CLNN",
+  "company": "Clene Inc.",
+  "drug": "CNM-Au8",
+  "indication": "Amyotrophic lateral sclerosis (ALS)",
+  "app_type": "NDA",
+  "pathway": "accelerated approval (sponsor statement)",
+  "review": "priority",
+  "goal_date": "2027-06-09",
+  "goal_precision": "day",
+  "goal_quote": "assigned a Prescription Drug User Fee Act (PDUFA) target action date of June 9, 2027.",
+  "app_type_quote": "has accepted for filing its New Drug Application (NDA) seeking accelerated approval of CNM-Au8",
+  "indication_quote": "for the treatment of amyotrophic lateral sclerosis (ALS)",
+  "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3425940/0/en/fda-accepts-clene-s-new-drug-application-for-cnm-au8-in-als-and-grants-priority-review.html",
+  "source_label": "Clene press release 2026-12-22, 8:30 AM ET (GlobeNewswire), NDA accepted with priority review",
+  "source_date": "2026-12-22",
+  "adcom": "The FDA has indicated that it does not currently plan to hold an advisory committee meeting to discuss the application.",
+  "notes": "Found 2026-12-22 (Eastern, evening) by an OMW sweep of sponsor releases Dec 20 - 22, 2026. Accelerated approval pathway; no advisory committee currently planned (sponsor's statement).",
+  "rt_verdict": "CONFIRMED",
+  "rt_reason": "Thread opened the GlobeNewswire release 2026-12-22 (Eastern): header 'December 22, 2026 08:30 ET', dateline 'SALT LAKE CITY, Dec. 22, 2026 (GLOBE NEWSWIRE)', 'Clene Inc. (Nasdaq: CLNN)'; PDUFA, NDA/accelerated approval and indication sentences read on the page."
+ }
+]
