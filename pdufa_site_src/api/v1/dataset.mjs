@@ -11954,11 +11954,11 @@ export default [
   "type": "PDUFA",
   "ta": "",
   "cap": "Large",
-  "st": "Upcoming",
-  "url": "/pdufa/VTRS-mr-107a-02",
-  "ua": "2026-12-21T00:04:03Z",
+  "st": "Decided",
+  "url": "/fda-decision/VTRS-2026-12-22",
+  "ua": "2026-12-23T04:06:30Z",
   "_d": {
-   "indication": "Moderate-to-severe acute pain (non-opioid)",
+   "indication": "Moderate-to-severe acute pain, including postoperative pain, in adults (non-opioid)",
    "source_note": "Re-added 2026-08-13 after dataset loss; NDA accepted 2026-05-18, PDUFA 2026-12-27 per Viatris release.",
    "market_cap_usd": 22631016350.0,
    "source": "Viatris Inc 8-K 2026-08-06",
@@ -11970,8 +11970,21 @@ export default [
    "filed_indication": "Moderate-to-severe acute pain",
    "indication_quote": "a non-opioid, for the treatment of moderate-to-severe acute pain",
    "verified_at": "2026-12-06",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
-  }
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "inn": "meloxicam",
+   "brand": "KLADGLO",
+   "decision_source": "Viatris release, December 22, 2026 (5:00 PM ET)",
+   "decision_source_url": "https://newsroom.viatris.com/2026-12-22-Viatris-Receives-FDA-Approval-of-KLADGLO-TM-for-Adults-with-Moderate-to-Severe-Acute-Pain,-Strengthening-Its-Leadership-Position-in-Non-Opioid-Pain-Management",
+   "decision_date_unsourced": true,
+   "decision_quote": "today announced that the U.S. Food and Drug Administration (FDA) has approved KLADGLO",
+   "decision_note": "Viatris announced the approval on December 22, 2026, before the December 27, 2026 goal date Viatris disclosed. The FDA's own record of the action day was not read when this row was updated, so no early or late margin is published yet.",
+   "announcement": "Viatris release, December 22, 2026 (5:00 PM ET)",
+   "announcement_url": "https://newsroom.viatris.com/2026-12-22-Viatris-Receives-FDA-Approval-of-KLADGLO-TM-for-Adults-with-Moderate-to-Severe-Acute-Pain,-Strengthening-Its-Leadership-Position-in-Non-Opioid-Pain-Management",
+   "app_number": "NDA 220695",
+   "seo_desc": "Viatris announced Dec 22, 2026 that the FDA approved KLADGLO (fast-acting meloxicam) for moderate-to-severe acute pain in adults, before its Dec 27 goal date. Source: Viatris."
+  },
+  "oc": "Approved",
+  "dcd": "2026-12-22"
  },
  {
   "id": "pdufa_cogt_2026-12-30",
