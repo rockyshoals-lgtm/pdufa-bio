@@ -121,3 +121,19 @@ def clean_company(raw):
     s = re.sub(r"\s+(American Depositary Shares?|ADS|Ordinary Shares?|Common Stock)\b.*$", "", s, flags=re.I)
     s = re.sub(r"\s+[A-Z]$", "", s)          # a share-class word cut to one letter ("Limited A")
     return s.strip(" ,")
+
+
+def display_name(row):
+    """The name a reader searches for once a drug is approved: "BRAND: clean name" (2026-12-23, OMW).
+
+    /fda-decisions-today listed Viatris's approval as "MR-107A-02 (fast-acting meloxicam)" and Gilead's as "Anito-cel
+    (anitocabtagene autoleucel)", with neither KLADGLO nor ZENDDMYA, the names people search after an approval. The
+    brand comes only from the row's own _d.brand (written from the FDA notice or the sponsor's release when the decision
+    is posted), and only for an approval: a CRL row's brand is a proposed name, so it is not shown. A name that already
+    contains the brand is left as it is."""
+    name = clean_drug_name((row or {}).get("name"))
+    brand = str(((row or {}).get("_d") or {}).get("brand") or "").replace("™", "").replace("®", "").strip()
+    if (not brand or str((row or {}).get("oc") or "") != "Approved"
+            or brand.lower() in name.lower() or not name):
+        return name or brand
+    return f"{brand}: {name}"

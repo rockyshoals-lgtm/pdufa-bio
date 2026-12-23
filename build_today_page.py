@@ -47,6 +47,19 @@ def _cdn(n):
     return clean_drug_name(str(n or "")) or str(n or "")
 
 
+def _dname(r):
+    """Row name with the approved brand in front (drug_names.display_name)."""
+    import sys as _s
+    _s.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from drug_names import display_name
+    return display_name(r)
+
+
+def _ann(r):
+    """True when the sponsor's announcement is the only dated source (the FDA's action day is not on record)."""
+    return bool((r.get("_d") or {}).get("decision_date_unsourced"))
+
+
 def esc(s):
     return html.escape(str(s or "").strip())
 
@@ -173,17 +186,20 @@ def snippet_desc(dec_today, newest, nxt, tiso, limit=158):
     """
     def verb(r):
         oc = str(r.get("oc") or "")
-        return {"Approved": "approved", "CRL": "received a CRL"}.get(oc, "")
+        v = {"Approved": "approved", "CRL": "received a CRL"}.get(oc, "")
+        if v and _ann(r):
+            v = {"Approved": "approval announced", "CRL": "CRL announced"}[oc]
+        return v
 
     lead = ""
     if dec_today:
         r = dec_today[0]
-        prod, v = _short_product(r.get("name")), verb(r)
+        prod, v = _short_product(_dname(r)), verb(r)
         if prod and v:
             more = f" (+{len(dec_today) - 1} more)" if len(dec_today) > 1 else ""
             lead = f"Decided today, {pretty(tiso)}: {r.get('t')} {prod} {v}{more}."
     elif newest:
-        prod, v = _short_product(newest.get("name")), verb(newest)
+        prod, v = _short_product(_dname(newest)), verb(newest)
         if prod and v:
             lead = f"Latest: {newest.get('t')} {prod} {v} {pretty(newest.get('dcd'))}."
     nx = ""
@@ -235,9 +251,9 @@ def main():
         oc = str(r.get("oc") or "Decided")
         col, icon = ("#7ee2a0", "&#10003;") if oc == "Approved" else ("#ff8a8a", "&#10007;")
         return (f'<a class="row" href="/fda-decision/{tk}-{d}">'
-                f'<div class="t">{tk} &middot; {pretty(d)} '
+                f'<div class="t">{tk} &middot; {"announced " if _ann(r) else ""}{pretty(d)} '
                 f'<span style="color:{col};font-weight:700">{icon} {esc(oc)}</span></div>'
-                f'<div class="d">{esc(_cdn(r.get("name")))}</div></a>')
+                f'<div class="d">{esc(_dname(r))}</div></a>')
 
     def up_row(r):
         tk, d = esc(r.get("t")), str(r.get("d"))
@@ -250,7 +266,7 @@ def main():
         return (f'<a class="row" href="{esc(own)}">'
                 f'<div class="t">{tk} &middot; {pretty(d)} <span style="color:#e3ba5e">'
                 f'{when}</span></div>'
-                f'<div class="d">{esc(_cdn(r.get("name")))}</div></a>')
+                f'<div class="d">{esc(_dname(r))}</div></a>')
 
     if dec_today:
         lede = (f"The FDA decided {len(dec_today)} tracked application"
@@ -261,8 +277,9 @@ def main():
         newest = dec[0] if dec else None
         lede = (f"No FDA decision on a tracked application has been published today, "
                 f"{pretty(tiso)}. The most recent was "
-                + (f"{newest.get('t')}'s {_cdn(newest.get('name'))} "
-                   f"({newest.get('oc')}) on {pretty(newest.get('dcd'))}. " if newest else "")
+                + (f"{newest.get('t')}'s {_dname(newest)} "
+                   f"({newest.get('oc')}{', announced by the sponsor' if _ann(newest) else ''}) on "
+                   f"{pretty(newest.get('dcd'))}. " if newest else "")
                 + "Decisions from the past week and the next scheduled dates are below.")
 
     nxt = up_next[0] if up_next else None

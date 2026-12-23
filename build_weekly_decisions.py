@@ -26,7 +26,7 @@ from site_dates import eastern_today  # noqa: E402
 SITE = T.SITE
 BASE = "https://www.pdufa.bio"
 PATH = "fda-approval-decisions-this-week"
-esc, pretty, _cdn = T.esc, T.pretty, T._cdn
+esc, pretty, _cdn, _dname = T.esc, T.pretty, T._cdn, T._dname
 MON3 = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
@@ -147,20 +147,22 @@ def main():
         col, icon = ("#7ee2a0", "&#10003;") if oc == "Approved" else ("#ff8a8a", "&#10007;")
         fad = act_day(r)
         when = pretty(fad) + (f" (announced {pretty(d)})" if fad and d != fad else "")
+        if T._ann(r):   # 2026-12-23: only the sponsor's announcement is dated (KLADGLO); say so
+            when = f"announced {pretty(d)}"
         return (f'<a class="row" href="/fda-decision/{tk}-{d}"><div class="t">{tk} &middot; {esc(when)} '
                 f'<span style="color:{col};font-weight:700">{icon} {esc(oc)}</span></div>'
-                f'<div class="d">{esc(_cdn(r.get("name")))}</div></a>')
+                f'<div class="d">{esc(_dname(r))}</div></a>')
 
     def up_row(r, label):
         tk, d = esc(r.get("t")), str(r.get("d"))
         return (f'<a class="row" href="{esc(str(r.get("url") or "/pdufa/" + tk))}"><div class="t">{tk} &middot; {pretty(d)} '
-                f'<span style="color:#e3ba5e">{label}</span></div><div class="d">{esc(_cdn(r.get("name")))}</div></a>')
+                f'<span style="color:#e3ba5e">{label}</span></div><div class="d">{esc(_dname(r))}</div></a>')
 
     def wd_row(r):
         tk = esc(r.get("t")); x = r.get("_d") or {}
         return (f'<a class="row" href="{esc(str(r.get("url") or "/calendar"))}"><div class="t">{tk} &middot; {pretty(x.get("withdrawn_date"))} '
                 f'<span style="color:#ffce85;font-weight:700">Withdrawn</span></div>'
-                f'<div class="d">{esc(_cdn(r.get("name")))}, before its {pretty(r.get("d"))} goal date</div></a>')
+                f'<div class="d">{esc(_dname(r))}, before its {pretty(r.get("d"))} goal date</div></a>')
 
     span = f"{short(mon)} to {short(sun)}, {sun.year}"
     n_dec, n_pend = len(decided), len(pending)
@@ -184,7 +186,7 @@ def main():
         base = desc[:-len(" Dated by FDA record.")] if desc.endswith(" Dated by FDA record.") else desc
         # fix_meta_lengths.py trims a description over 158 (DESC_MAX), which would cut the Next sentence; take the
         # longest form that fits, dropping the drug name and then the "Dated by FDA record." tail before the date.
-        for cand in (f"{desc} Next: {a0.get('t')} {_cdn(a0.get('name'))}, {pretty(a0.get('d'))}.",
+        for cand in (f"{desc} Next: {a0.get('t')} {_dname(a0)}, {pretty(a0.get('d'))}.",
                      f"{desc} Next: {a0.get('t')}, {short(a0d)}.",
                      f"{base} Next: {a0.get('t')}, {short(a0d)}."):
             if len(cand) <= 158:
@@ -193,9 +195,9 @@ def main():
     lede = (f"FDA approval decisions for biotech and pharma this week. In the week of {span}, the FDA decided "
             f"{n_dec} tracked application{'s' if n_dec != 1 else ''}"
             + ("" if not decided else ": " + "; ".join(
-                f"{r.get('t')} {_cdn(r.get('name'))} ({r.get('oc')}, {pretty(act_day(r))})" for r in decided))
+                f"{r.get('t')} {_dname(r)} ({r.get('oc')}, {'announced ' if T._ann(r) else ''}{pretty(act_day(r))})" for r in decided))
             + f". {n_pend} goal date{'s' if n_pend != 1 else ''} remain{'s' if n_pend == 1 else ''} this week"
-            + (": " + "; ".join(f"{r.get('t')} {_cdn(r.get('name'))} ({pretty(r.get('d'))})" for r in pending) if pending else "")
+            + (": " + "; ".join(f"{r.get('t')} {_dname(r)} ({pretty(r.get('d'))})" for r in pending) if pending else "")
             + f". As of {pretty(today.isoformat())} (Eastern). Dates come from FDA records and company filings; "
               f"no approval odds, no predictions.")
     body = [f'<div class="bc"><a href="/">Home</a> &rsaquo; <a href="/decisions">FDA Decisions</a> &rsaquo; This week</div>',
@@ -222,13 +224,13 @@ def main():
                 '<a href="/fda-approval-letters">every FDA approval letter</a>. Informational only; not investment advice.</p>')
     faq = [("Which drugs did the FDA approve this week?",
             (f"In the week of {span} the FDA decided {n_dec} tracked application{'s' if n_dec != 1 else ''}"
-             + (": " + "; ".join(f"{r.get('t')} {_cdn(r.get('name'))} ({r.get('oc')}, {pretty(act_day(r))})" for r in decided) if decided else "")
+             + (": " + "; ".join(f"{r.get('t')} {_dname(r)} ({r.get('oc')}, {'announced ' if T._ann(r) else ''}{pretty(act_day(r))})" for r in decided) if decided else "")
              + f", as of {pretty(today.isoformat())}."
              + (f" Drugs@FDA also records {n_rec} decision-class approval{'s' if n_rec != 1 else ''} this week on applications "
                 f"not on our calendar: " + "; ".join(f"{x['brand'] or x['ingredient']} ({x['sponsor'].title()}, {pretty(x['date'])})" for x in rec) + "."
                 if n_rec else ""))),
            ("Which FDA decisions are still due this week?",
-            (f"{n_pend} goal date{'s' if n_pend != 1 else ''}: " + "; ".join(f"{r.get('t')} {_cdn(r.get('name'))} on {pretty(r.get('d'))}" for r in pending)
+            (f"{n_pend} goal date{'s' if n_pend != 1 else ''}: " + "; ".join(f"{r.get('t')} {_dname(r)} on {pretty(r.get('d'))}" for r in pending)
              if pending else "No further goal dates fall in this week.") + " A goal date is the FDA's target, not a promise of a decision that day."),
            ("Where do these dates come from?",
             "From the FDA's approval letters, Drugs@FDA and FDA notices for decisions, and from SEC filings and company releases for goal dates. Each row links its page and source.")]

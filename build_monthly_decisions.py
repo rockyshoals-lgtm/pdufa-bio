@@ -53,7 +53,8 @@ def ev_sentence(r, decided=False):
     # zilurgisertib: Incyte filed the NDA, Mirum in-licensed worldwide rights in May 2026).
     partners = r.get("_partners") or []
     tk_label = " / ".join([tk] + [p for p in partners if p != tk])
-    name = str(r.get("name") or "the application").strip()
+    from drug_names import display_name   # 2026-12-23: the approved brand in front (KLADGLO, ZENDDMYA)
+    name = display_name(r) or str(r.get("name") or "the application").strip()
     company = str(r.get("company") or "").strip()
     who = (f"{esc(name)}"
            + (f" ({esc(company)}, {esc(tk_label)})" if company else f" ({esc(tk_label)})"))
