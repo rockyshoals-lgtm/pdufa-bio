@@ -1,14 +1,14 @@
 {
  "held_since": "2026-12-23T06:33:42Z",
- "consecutive_held_runs": 1,
- "emailed_at": null,
+ "consecutive_held_runs": 2,
+ "emailed_at": "2026-12-23T07:07:54Z",
  "leads": [
   {
    "source": "drug_pages",
-   "row_id": "drug:daratumumab-sc",
-   "key": "daratumumab-sc|openfda:20261217",
-   "text": "/drug/daratumumab-sc openfda:20261217 AP 20261217 (SUPPL-40, class EFFICACY)",
-   "first_seen": "2026-12-23T06:33:42Z"
+   "row_id": "drug:daratumumab",
+   "key": "daratumumab|openfda:20261217",
+   "text": "/drug/daratumumab openfda:20261217 AP 20261217 (SUPPL-40, class EFFICACY)",
+   "first_seen": "2026-12-23T07:07:54Z"
   },
   {
    "source": "drug_pages",
@@ -42,6 +42,7 @@
   "drug_pages|ciltacabtagene-autoleucel|fda-oncology-notifications",
   "drug_pages|ciltacabtagene-autoleucel|sponsor:GILD:2026-12-22",
   "drug_pages|daratumumab-sc|openfda:20261217",
+  "drug_pages|daratumumab|openfda:20261217",
   "drug_pages|enflonsia|openfda:20261014",
   "drug_pages|escmid-global|fda-press:fda-launches-global-reliance-disclosure-program-expand-patie",
   "drug_pages|european-respiratory|fda-press:fda-approves-first-plasmid-dna-based-immunotherapy-adults-re",

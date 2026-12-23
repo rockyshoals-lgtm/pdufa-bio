@@ -32,7 +32,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-abc7e9585cab0c17906f@pdufa.bio
-DTSTAMP:20261223T062509Z
+DTSTAMP:20261223T065213Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:AQST PDUFA: Anaphylm (dibutepinephrine) sublingual film - NDA resub
@@ -44,13 +44,13 @@ DESCRIPTION:Anaphylm (dibutepinephrine) sublingual film - NDA resubmission\
  rchives/edgar/data/1398733/000139873326000058/a2026-10x19aquestivepduf.htm
  \npdufa.bio: https://www.pdufa.bio/pdufa/AQST-anaphylm\nAll-day\, on the U
  S Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261223T062509Z
+LAST-MODIFIED:20261223T065213Z
 URL:https://www.pdufa.bio/pdufa/AQST-anaphylm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-487d3a4f6c660ac40b83@pdufa.bio
-DTSTAMP:20261223T062509Z
+DTSTAMP:20261223T065213Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:AQST PDUFA: LIBERVANT (diazepam) buccal film - final approval\, age
@@ -63,7 +63,7 @@ DESCRIPTION:LIBERVANT (diazepam) buccal film - final approval\, ages 12 and
  rapeutics-reports-third-quarter-2026-financial-results-and-provides-busine
  ss-update.html\npdufa.bio: https://www.pdufa.bio/pdufa/AQST-libervant\nAll
  -day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261223T062509Z
+LAST-MODIFIED:20261223T065213Z
 URL:https://www.pdufa.bio/pdufa/AQST-libervant
 TRANSP:TRANSPARENT
 END:VEVENT
