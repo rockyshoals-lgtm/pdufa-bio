@@ -133,7 +133,10 @@ def display_name(row):
     contains the brand is left as it is."""
     name = clean_drug_name((row or {}).get("name"))
     brand = str(((row or {}).get("_d") or {}).get("brand") or "").replace("™", "").replace("®", "").strip()
+    # 2026-12-23: a combination brand ("POMBILITI + OPFOLDA") counts as present when each of its parts is already in
+    # the name, so "POMBILITI (cipaglucosidase alfa-atga) + OPFOLDA (miglustat)" is not shown twice.
+    parts = [p.strip().lower() for p in re.split(r"\s*\+\s*|\s*/\s*", brand) if p.strip()]
     if (not brand or str((row or {}).get("oc") or "") != "Approved"
-            or brand.lower() in name.lower() or not name):
+            or brand.lower() in name.lower() or (parts and all(p in name.lower() for p in parts)) or not name):
         return name or brand
     return f"{brand}: {name}"
