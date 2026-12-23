@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "d6f3ad43ab948ee25533cd041660bc6a38b4e494",
- "last_time_et": "2026-12-23 12:18 ET",
- "versions": 862,
+ "last_commit": "e82ee32465c2ac86757beb7524a945379365e971",
+ "last_time_et": "2026-12-23 12:50 ET",
+ "versions": 864,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -48319,6 +48319,18 @@
    "new": "entered",
    "t": "MRK",
    "name": "Intismeran autogene + KEYTRUDA - adjuvant melanoma (BLA, priority review; with Moderna)",
+   "st_was": "",
+   "st_now": "Upcoming"
+  },
+  {
+   "sha": "3a481b3697d2456e0477b9c4add704667c7aa28c",
+   "ts": "2026-12-23 12:22 ET",
+   "id": "pdufa_vera_2027-05-03",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "VERA",
+   "name": "TRUTAKNA (atacicept-vymj) - IgA nephropathy full approval (sBLA, priority review)",
    "st_was": "",
    "st_now": "Upcoming"
   }

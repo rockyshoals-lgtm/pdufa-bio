@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 862,
-"last_sha": "d6f3ad43ab948ee25533cd041660bc6a38b4e494",
-"last_ts": "2026-12-23 12:18 ET",
+"versions": 864,
+"last_sha": "e82ee32465c2ac86757beb7524a945379365e971",
+"last_ts": "2026-12-23 12:50 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -48304,6 +48304,18 @@
 "new": "entered",
 "t": "MRK",
 "name": "Intismeran autogene + KEYTRUDA - adjuvant melanoma (BLA, priority review; with Moderna)",
+"st_was": "",
+"st_now": "Upcoming"
+},
+{
+"sha": "3a481b3697d2456e0477b9c4add704667c7aa28c",
+"ts": "2026-12-23 12:22 ET",
+"id": "pdufa_vera_2027-05-03",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "VERA",
+"name": "TRUTAKNA (atacicept-vymj) - IgA nephropathy full approval (sBLA, priority review)",
 "st_was": "",
 "st_now": "Upcoming"
 }

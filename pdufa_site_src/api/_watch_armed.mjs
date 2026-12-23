@@ -1923,6 +1923,12 @@ export default {
    "st": "Decided",
    "url": "/ticker/VERA"
   },
+  "pdufa_vera_2027-05-03": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/VERA-trutakna-full-approval"
+  },
   "pdufa_vnda_2026-12-12": {
    "dcd": "2026-12-11",
    "oc": "CRL",

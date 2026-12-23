@@ -91,9 +91,9 @@
 },
 "pdufa_site_src/calendar/2027/index.html": {
 "date": "2026-12-23",
-"hash": "0f4207e9ec279e7e",
+"hash": "eca28a1fa991fded",
 "hv": 3,
-"ts": "2026-12-23T01:10:23-05:00"
+"ts": "2026-12-23T13:16:03-05:00"
 },
 "pdufa_site_src/calendar/2027/january/index.html": {
 "date": "2026-12-23",
@@ -121,9 +121,9 @@
 },
 "pdufa_site_src/calendar/2027/may/index.html": {
 "date": "2026-12-23",
-"hash": "43f9c19e5271ddd8",
+"hash": "bb861a69f66e0c7b",
 "hv": 3,
-"ts": "2026-12-23T01:10:23-05:00"
+"ts": "2026-12-23T13:16:03-05:00"
 },
 "pdufa_site_src/calendar/2027/september/index.html": {
 "date": "2026-12-23",
@@ -133,15 +133,15 @@
 },
 "pdufa_site_src/calendar/index.html": {
 "date": "2026-12-23",
-"hash": "c1185bf100a8fbd6",
+"hash": "c8ef208242c79289",
 "hv": 3,
-"ts": "2026-12-23T01:39:40-05:00"
+"ts": "2026-12-23T13:16:03-05:00"
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-23",
-"hash": "c83e271863c7e131",
+"hash": "578beeef0bb6bf8e",
 "hv": 3,
-"ts": "2026-12-23T12:43:46-05:00"
+"ts": "2026-12-23T13:15:58-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -2660,9 +2660,9 @@
 },
 "pdufa_site_src/crl/index.html": {
 "date": "2026-12-23",
-"hash": "2c15f37ca4cbebc9",
+"hash": "5ce8b79174b9dde0",
 "hv": 3,
-"ts": "2026-12-23T02:16:32-05:00"
+"ts": "2026-12-23T13:16:04-05:00"
 },
 "pdufa_site_src/crl/letter/bl-125706-2023-08-01/index.html": {
 "date": "2026-12-18",
@@ -6447,10 +6447,10 @@
 "ts": "2026-11-27T01:44:52-05:00"
 },
 "pdufa_site_src/drug/atacicept/index.html": {
-"date": "2026-12-02",
-"hash": "704bb7a51672cbc4",
+"date": "2026-12-23",
+"hash": "bc1e4de6502497e9",
 "hv": 3,
-"ts": "2026-12-02T05:04:08-05:00"
+"ts": "2026-12-23T13:16:00-05:00"
 },
 "pdufa_site_src/drug/ataciguat/index.html": {
 "date": "2026-12-16",
@@ -9022,9 +9022,9 @@
 },
 "pdufa_site_src/drug/index.html": {
 "date": "2026-12-23",
-"hash": "c5cd6e429bc1cb41",
+"hash": "6194f4ddf0e61fe5",
 "hv": 3,
-"ts": "2026-12-23T01:10:25-05:00"
+"ts": "2026-12-23T13:16:00-05:00"
 },
 "pdufa_site_src/drug/inlexzo/index.html": {
 "date": "2026-12-09",
@@ -18873,9 +18873,9 @@
 },
 "pdufa_site_src/index.html": {
 "date": "2026-12-23",
-"hash": "7b6829ff4e5d0174",
+"hash": "a57e1e8a8680e78a",
 "hv": 3,
-"ts": "2026-12-23T08:21:46-05:00"
+"ts": "2026-12-23T13:15:58-05:00"
 },
 "pdufa_site_src/learn/accelerated-approval-explained/index.html": {
 "date": "2026-11-27",
@@ -20416,6 +20416,16 @@
 "hash": "013465aff1cc176f",
 "hv": 3
 },
+"pdufa_site_src/pdufa/VERA-trutakna-full-approval/index.html": {
+"date": "2026-12-23",
+"hash": "202dc7f426c52e6f",
+"hv": 3
+},
+"pdufa_site_src/pdufa/VERA/index.html": {
+"date": "2026-12-23",
+"hash": "b3d98134d195845d",
+"hv": 3
+},
 "pdufa_site_src/pdufa/VNDA-imsidolimab/index.html": {
 "date": "2026-12-11",
 "hash": "03bca2f3a2714716",
@@ -20732,15 +20742,15 @@
 },
 "pdufa_site_src/screener/index.html": {
 "date": "2026-12-23",
-"hash": "d1fbb7aa7f239d88",
+"hash": "78502b71861a8dfa",
 "hv": 3,
-"ts": "2026-12-23T01:39:40-05:00"
+"ts": "2026-12-23T13:16:03-05:00"
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-23",
-"hash": "339490f618e74206",
+"hash": "6965b1bc433cfa55",
 "hv": 3,
-"ts": "2026-12-23T02:16:39-05:00"
+"ts": "2026-12-23T13:16:03-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-18",
@@ -23488,10 +23498,10 @@
 "ts": "2026-12-06T22:16:26-05:00"
 },
 "pdufa_site_src/ticker/VERA/index.html": {
-"date": "2026-12-06",
-"hash": "1474c16f980f7101",
+"date": "2026-12-23",
+"hash": "f634ff1807ec476d",
 "hv": 3,
-"ts": "2026-12-06T22:16:27-05:00"
+"ts": "2026-12-23T13:15:59-05:00"
 },
 "pdufa_site_src/ticker/VERU/index.html": {
 "date": "2026-12-15",
@@ -23676,9 +23686,9 @@
 },
 "pdufa_site_src/tickers/index.html": {
 "date": "2026-12-23",
-"hash": "3b8dce5c65658bfa",
+"hash": "c8f5b9a6467ff9a4",
 "hv": 3,
-"ts": "2026-12-23T01:10:23-05:00"
+"ts": "2026-12-23T13:16:01-05:00"
 },
 "pdufa_site_src/vktx/index.html": {
 "date": "2026-12-23",

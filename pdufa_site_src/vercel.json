@@ -313,11 +313,6 @@
    "permanent": true
   },
   {
-   "source": "/pdufa/VERA",
-   "destination": "/fda-decision/VERA-2026-07-07",
-   "permanent": true
-  },
-  {
    "source": "/pdufa/VRDN",
    "destination": "/fda-decision/VRDN-2026-06-26",
    "permanent": true
@@ -3170,6 +3165,11 @@
   {
    "source": "/drug/arv-393-phase",
    "destination": "/drug/arv-393",
+   "permanent": true
+  },
+  {
+   "source": "/drug/atacicept-vymj",
+   "destination": "/drug/atacicept",
    "permanent": true
   },
   {

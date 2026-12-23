@@ -31,6 +31,27 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:pdufa-2153987f7f689569715c@pdufa.bio
+DTSTAMP:20261223T164922Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:VERA PDUFA: TRUTAKNA (atacicept-vymj) - IgA nephropathy full approv
+ al (sBLA\, priority review)
+DESCRIPTION:TRUTAKNA (atacicept-vymj) - IgA nephropathy full approval (sBLA
+ \, priority review)\, Vera Therapeutics Inc. (VERA).\nFDA PDUFA goal date:
+  May 3\, 2027.\nStatus: Upcoming.\nApplication: sBLA. Filed for: Primary I
+ gA nephropathy at risk of progression: full approval of the accelerated-ap
+ proval indication.\nSource for the date: https://www.globenewswire.com/new
+ s-release/2026/12/23/3426687/0/en/vera-therapeutics-announces-u-s-fda-gran
+ ted-priority-review-for-the-trutakna-atacicept-vymj-supplemental-biologics
+ -license-application-for-full-approval-in-adults-with-iga-nephropa.html\np
+ dufa.bio: https://www.pdufa.bio/pdufa/VERA-trutakna-full-approval\nAll-day
+ \, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261223T164922Z
+URL:https://www.pdufa.bio/pdufa/VERA-trutakna-full-approval
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_vera_2027-11-15@pdufa.bio
 DTSTAMP:20260711T152327Z
 DTSTART;VALUE=DATE:20271101

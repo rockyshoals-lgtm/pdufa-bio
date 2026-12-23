@@ -1413,6 +1413,43 @@
    "sti_concept": "MarketableSecuritiesCurrent",
    "sti_label": "Marketable securities, current"
   },
+  "VERA": {
+   "cash": 55322000,
+   "cik": "1831828",
+   "end": "2026-09-30",
+   "entity": "Vera Therapeutics, Inc.",
+   "fetched": "2026-12-23",
+   "filing": {
+    "accn": "0001193125-26-449826",
+    "filed": "2026-11-05",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001193125-26-342380",
+     "end": "2026-06-30",
+     "filed": "2026-08-10",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -206753000
+    },
+    "start": "2026-06-30",
+    "val": -99176000,
+    "ytd": {
+     "accn": "0001193125-26-449826",
+     "end": "2026-09-30",
+     "filed": "2026-11-05",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -305929000
+    }
+   },
+   "sti": 328720000,
+   "sti_concept": "MarketableSecuritiesCurrent",
+   "sti_label": "Marketable securities, current"
+  },
   "VRTX": {
    "cash": 4979300000,
    "cik": "875320",
