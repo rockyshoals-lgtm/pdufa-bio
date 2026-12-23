@@ -78,11 +78,11 @@ for rec in recs:
     for extra in ("partner", "adcom", "pathway", "basis", "early_action"):
         if rec.get(extra):
             row["_d"][extra] = rec[extra]
-    if rec.get("early_action"):   # shown on the event page the way Cogent's Dec 7 caveat is (sponsor_caveat_*)
+    # Shown on the event page the way Cogent's Dec 7 caveat is. No sponsor_caveat_cal: that tag needs a /calendar row,
+    # and /calendar lists 2026 dates (tests/test_sponsor_caveat_rendered.py).
+    if rec.get("early_action"):
         row["_d"].update({
             "sponsor_caveat": rec["early_action"],   # verbatim fragment of the release (inject_sponsor_caveat rule)
-            "sponsor_caveat_cal": ("Compass says the FDA plans to act early on this NDA under an expedited review "
-                                   "(release 2026-12-23)."),
             "sponsor_caveat_source": "Compass Pathways release, December 23, 2026",
             "sponsor_caveat_url": rec["source_url"], "sponsor_caveat_date": rec["source_date"],
             "sponsor_caveat_checked": today.isoformat()})

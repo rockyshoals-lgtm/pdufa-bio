@@ -2215,22 +2215,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-81dd19d55ecfdb426c0f@pdufa.bio
-DTSTAMP:20261223T235044Z
+DTSTAMP:20261223T235701Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
 SUMMARY:CMPS PDUFA: COMP360 (psilocybin) - treatment-resistant depression (
  NDA\, priority review)
 DESCRIPTION:COMP360 (psilocybin) - treatment-resistant depression (NDA\, pr
  iority review)\, COMPASS Pathways plc (CMPS).\nFDA PDUFA goal date: July 4
- \, 2027.\nStatus: Upcoming.\nSponsor note: Compass says the FDA plans to a
- ct early on this NDA under an expedited review (release 2026-12-23).\nAppl
- ication: NDA. Filed for: Treatment-resistant depression (TRD).\nSource for
-  the date: https://ir.compasspathways.com/News--Events-/news/news-details/
- 2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Applica
- tion-for-Treatment-Resistant-Depression/default.aspx\npdufa.bio: https://w
- ww.pdufa.bio/pdufa/CMPS-comp360-trd\nAll-day\, on the US Eastern date. Fac
- ts only\, not investment advice.
-LAST-MODIFIED:20261223T235044Z
+ \, 2027.\nStatus: Upcoming.\nApplication: NDA. Filed for: Treatment-resist
+ ant depression (TRD).\nSource for the date: https://www.businesswire.com/n
+ ews/home/20261223456848/en/Compass-Pathways-Announces-FDA-Acceptance-of-CO
+ MP360-New-Drug-Application-for-Treatment-Resistant-Depression\npdufa.bio: 
+ https://www.pdufa.bio/pdufa/CMPS-comp360-trd\nAll-day\, on the US Eastern 
+ date. Facts only\, not investment advice.
+LAST-MODIFIED:20261223T235701Z
 URL:https://www.pdufa.bio/pdufa/CMPS-comp360-trd
 TRANSP:TRANSPARENT
 END:VEVENT
