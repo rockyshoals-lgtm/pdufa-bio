@@ -269,6 +269,18 @@
    "source": "fda-oncology-notifications",
    "acked": "2026-12-22",
    "reason": "Not this drug: the FDA's oncology approval notifications entry of 12/21/2026 (anitocabtagene autoleucel) matched /drug/obecabtagene-autoleucel only on the shared CAR-T stem 'autoleucel', now in STOP. It announces no FDA action on obecabtagene autoleucel (Aucatzyl, Autolus). The real lead, anito-cel, is published as /fda-decision/GILD-2026-12-21. Acked 2026-12-23."
+  },
+  {
+   "slug": "cagrilintide",
+   "source": "openfda:20261217",
+   "reason": "Drugs@FDA NDA220573 ORIG-1 (Type 1 NME), approved 2026-12-17: GLEMWAY (semaglutide and cagrilintide), Novo Nordisk. Already published as /fda-decision/NVO-2026-12-17 from the FDA's Novel Drug Approvals 2026 list; same approval, no new event.",
+   "acked": "2026-12-23"
+  },
+  {
+   "slug": "daratumumab",
+   "source": "openfda:20261217",
+   "reason": "Drugs@FDA BLA761145 SUPPL-40 (efficacy) on marketed DARZALEX FASPRO, approved 2026-12-17. No tracked FDA catalyst for this supplement, and no FDA notice or J&J release naming the use it adds was found as of 2026-12-23 (openFDA's label still shows the Jan 2026 indications), so there is nothing sourced to post. It may be the DARZALEX FASPRO side of the TALVEY combination that J&J announced Dec 10, which pdufa.bio already lists under JNJ.",
+   "acked": "2026-12-23"
   }
  ]
 }
