@@ -11816,13 +11816,13 @@ export default [
   "type": "PDUFA",
   "ta": "Oncology",
   "cap": "Large",
-  "st": "Upcoming",
-  "url": "/pdufa/GILD-anito-cel",
-  "ua": "2026-12-21T00:04:03Z",
+  "st": "Decided",
+  "url": "/fda-decision/GILD-2026-12-21",
+  "ua": "2026-12-23T03:47:58Z",
   "_d": {
    "review": "BLA accepted; pivotal Phase 2 iMMagine-1",
    "note": "PDUFA action date stated by the sponsor",
-   "indication": "Relapsed or refractory multiple myeloma after three or more prior lines of therapy (4L+), BCMA CAR-T",
+   "indication": "Adults with relapsed or refractory multiple myeloma after three or more prior lines of therapy, including a proteasome inhibitor, an immunomodulatory agent and an anti-CD38 monoclonal antibody (accelerated approval)",
    "market_cap_usd": 194187413408.0,
    "source_url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/",
    "source": "Gilead and Kite release, Business Wire, November 4, 2026",
@@ -11838,8 +11838,23 @@ export default [
    "latest_data_source": "https://www.businesswire.com/news/home/20261211145322/en/",
    "latest_data_quote": "Anito-cel was successfully manufactured for 98% of patients.",
    "latest_data_checked": "2026-12-13",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
-  }
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "inn": "anitocabtagene autoleucel",
+   "brand": "ZENDDMYA",
+   "decision_source": "FDA accelerated approval notification, December 21, 2026 (Cancer Approvals)",
+   "decision_source_url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
+   "fda_notice_title": "FDA grants accelerated approval to anitocabtagene autoleucel for relapsed or refractory multiple myeloma",
+   "decision_quote": "On December 21, 2026, the Food and Drug Administration granted accelerated approval to anitocabtagene autoleucel",
+   "decision_note": "Accelerated approval on December 21, 2026, 2 days before the December 23, 2026 goal date (Gilead and Kite, November 4, 2026). Gilead and Kite announced it on December 22, 2026.",
+   "fda_action_date": "2026-12-21",
+   "fda_action_source_url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
+   "fda_action_record": "FDA accelerated approval notification, December 21, 2026 (Cancer Approvals)",
+   "announcement": "Gilead release, December 22, 2026",
+   "announcement_url": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx",
+   "seo_desc": "FDA granted accelerated approval Dec 21, 2026 to ZENDDMYA (anito-cel) for relapsed or refractory multiple myeloma after 3+ prior lines, 2 days before its goal date. Source: FDA."
+  },
+  "oc": "Approved",
+  "dcd": "2026-12-21"
  },
  {
   "id": "pdufa_prax_2026-12-27",

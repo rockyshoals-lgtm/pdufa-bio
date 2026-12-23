@@ -104,7 +104,11 @@ STOP = {"combination", "subcutaneous", "extension", "sublingual", "injection",
         "proact", "protect", "publication", "readyflow", "reclaim", "registrational", "registry",
         "reinspire", "resolve", "restore", "reveal", "rhythm", "rubens", "second", "serpentine",
         "signal", "sonata", "sponsored", "summit", "sustain", "technologies", "translational",
-        "triplet", "upstream", "valour", "vantage", "venture", "wholly", "zenith", "zephyr"}
+        "triplet", "upstream", "valour", "vantage", "venture", "wholly", "zenith", "zephyr",
+        # Shared cell-therapy name stems (2026-12-22): Gilead's Dec 22 release on ZENDDMYA (anitocabtagene
+        # autoleucel) held /drug/arlocabtagene-, rapcabtagene-, ciltacabtagene- and obecabtagene-autoleucel,
+        # because "autoleucel" ends every autologous CAR-T name. Each page still matches on its own first word.
+        "autoleucel", "maraleucel", "vicleucel"}
 
 
 def fetch(url, timeout=25):
