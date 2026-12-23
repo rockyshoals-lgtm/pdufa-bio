@@ -11849,9 +11849,12 @@ export default [
    "fda_action_date": "2026-12-21",
    "fda_action_source_url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
    "fda_action_record": "FDA accelerated approval notification, December 21, 2026 (Cancer Approvals)",
-   "announcement": "Gilead release, December 22, 2026",
-   "announcement_url": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx",
-   "seo_desc": "FDA granted accelerated approval Dec 21, 2026 to ZENDDMYA (anito-cel) for relapsed or refractory multiple myeloma after 3+ prior lines, 2 days before its goal date. Source: FDA."
+   "seo_desc": "FDA granted accelerated approval Dec 21, 2026 to ZENDDMYA (anito-cel) for relapsed or refractory multiple myeloma after 3+ prior lines, 2 days before its goal date. Source: FDA.",
+   "announcement_2": {
+    "date": "2026-12-22",
+    "who": "Gilead release",
+    "url": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx"
+   }
   },
   "oc": "Approved",
   "dcd": "2026-12-21"
