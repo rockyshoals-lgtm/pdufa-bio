@@ -1,0 +1,22 @@
+[
+ {
+  "ticker": "VERA",
+  "company": "Vera Therapeutics, Inc.",
+  "drug": "TRUTAKNA (atacicept-vymj)",
+  "indication": "Reduce proteinuria in adults with primary immunoglobulin A nephropathy (IgAN) at risk for disease progression; sBLA seeking full approval of the accelerated-approval indication",
+  "app_type": "sBLA",
+  "review": "priority",
+  "goal_date": "2027-05-03",
+  "goal_precision": "day",
+  "goal_quote": "with a Prescription Drug User Fee Act (PDUFA) target action date of May 3, 2027.",
+  "app_type_quote": "the supplemental Biologics License Application (sBLA) for TRUTAKNA in adults with primary IgA nephropathy ... was accepted for Priority Review by the U.S. Food and Drug Administration (FDA)",
+  "indication_quote": "indicated to reduce proteinuria in adults with primary immunoglobulin A nephropathy (IgAN) at risk for disease progression",
+  "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3426687/0/en/vera-therapeutics-announces-u-s-fda-granted-priority-review-for-the-trutakna-atacicept-vymj-supplemental-biologics-license-application-for-full-approval-in-adults-with-iga-nephropa.html",
+  "source_label": "Vera Therapeutics press release 2026-12-23, 7:30 AM ET (GlobeNewswire), sBLA for full approval accepted with priority review",
+  "source_date": "2026-12-23",
+  "basis": "ORIGIN 3 final efficacy analysis (sponsor statement)",
+  "notes": "Found 2026-12-23 (Eastern) by an OMW sweep of sponsor releases Dec 22 - 23, 2026. The GlobeNewswire URL is over the fetch tool's length limit, so the release was read on its Yahoo Finance wire copy (header 'Wed, December 23, 2026 at 4:30 AM PST', dateline 'BRISBANE, Calif., Dec. 23, 2026 (GLOBE NEWSWIRE)'). The headline names the sBLA as 'for Full Approval'; the drug's current IgAN indication is an accelerated approval (pdufa.bio's VERA Jul 7, 2026 decision).",
+  "rt_verdict": "CONFIRMED",
+  "rt_reason": "Thread read the release's wire copy 2026-12-23 (Eastern): PDUFA sentence, sBLA/priority review sentence, indication and 'ORIGIN 3 final efficacy analysis' read on the page; six other outlets (StockTitan, BioPharmaWatch, 6ix, SignalNews, Morningstar, GlobeNewswire listing) carry the same release."
+ }
+]

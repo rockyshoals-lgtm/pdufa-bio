@@ -54326,5 +54326,34 @@ export default [
    "market_cap_usd": 73008887.0,
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
+ },
+ {
+  "id": "pdufa_vera_2027-05-03",
+  "t": "VERA",
+  "company": "Vera Therapeutics Inc.",
+  "d": "2027-05-03",
+  "dp": "day",
+  "name": "TRUTAKNA (atacicept-vymj) - IgA nephropathy full approval (sBLA, priority review)",
+  "type": "PDUFA",
+  "ta": "Nephrology",
+  "cap": "Mid",
+  "st": "Upcoming",
+  "ua": "2026-12-23T16:49:22Z",
+  "url": "/pdufa/VERA-trutakna-full-approval",
+  "_d": {
+   "indication": "Reduce proteinuria in adults with primary immunoglobulin A nephropathy (IgAN) at risk for disease progression; sBLA seeking full approval of the accelerated-approval indication",
+   "event_slug": "VERA-trutakna-full-approval",
+   "source": "Vera Therapeutics press release 2026-12-23, 7:30 AM ET (GlobeNewswire), sBLA for full approval accepted with priority review",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3426687/0/en/vera-therapeutics-announces-u-s-fda-granted-priority-review-for-the-trutakna-atacicept-vymj-supplemental-biologics-license-application-for-full-approval-in-adults-with-iga-nephropa.html",
+   "source_quote": "with a Prescription Drug User Fee Act (PDUFA) target action date of May 3, 2027.",
+   "source_note": "Announced by the sponsor 2026-12-23 and re-read from the release the same day; the date is the sponsor's own statement.",
+   "app_type": "sBLA",
+   "app_type_quote": "the supplemental Biologics License Application (sBLA) for TRUTAKNA in adults with primary IgA nephropathy ... was accepted for Priority Review by the U.S. Food and Drug Administration (FDA)",
+   "filed_indication": "Primary IgA nephropathy at risk of progression: full approval of the accelerated-approval indication",
+   "indication_quote": "indicated to reduce proteinuria in adults with primary immunoglobulin A nephropathy (IgAN) at risk for disease progression",
+   "review_type": "priority",
+   "verified_at": "2026-12-23",
+   "basis": "ORIGIN 3 final efficacy analysis (sponsor statement)"
+  }
  }
 ];
