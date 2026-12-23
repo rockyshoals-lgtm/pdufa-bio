@@ -1554,7 +1554,7 @@
 "verdict": "NEUTRAL"
 },
 "/crl/2025/november": {
-"checked": "2026-12-15",
+"checked": "2026-12-23",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -15372,7 +15372,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/CAPR-2025-07-11": {
-"checked": "2026-12-15",
+"checked": "2026-12-23",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -16680,7 +16680,7 @@
 "verdict": "NEUTRAL"
 },
 "/fda-decision/RHHBY-2025-02-04": {
-"checked": "2026-12-15",
+"checked": "2026-12-23",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -19458,9 +19458,9 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/CERS": {
-"checked": "2026-12-15",
+"checked": "2026-12-23",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/CGEM": {
@@ -20634,7 +20634,7 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/OTSKY": {
-"checked": "2026-12-15",
+"checked": "2026-12-23",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
