@@ -18748,7 +18748,7 @@
 "sub": "ORIG-1",
 "class": "Type 5 - New Formulation or New Manufacturer",
 "date": "2026-12-11",
-"letter": "",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218679Orig1s001ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218679Orig1s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
@@ -18829,13 +18829,73 @@
 "class": "",
 "date": "2026-12-15",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761518Orig1s000ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761518Orig1s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
 "form": "INJECTION",
 "route": "SOLUTION",
 "strength": "6MG/0.6ML"
+}
+]
+},
+{
+"app": "BLA761145",
+"brand": "Darzalex Faspro",
+"generic": "daratumumab and hyaluronidase-fihj (human recombinant)",
+"sponsor": "Janssen Biotech",
+"kind": "efficacy supplement",
+"sub": "SUPPL-40",
+"class": "Efficacy",
+"date": "2026-12-17",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761145Orig1s040ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761145s040lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "120MG"
+}
+]
+},
+{
+"app": "NDA220573",
+"brand": "Glemway",
+"generic": "semaglutide, cagrilintide",
+"sponsor": "Novo Nordisk Inc",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 1 - New Molecular Entity",
+"date": "2026-12-17",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220573Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTION",
+"route": "SOLUTION",
+"strength": "2.4MG/2.4MG"
+},
+{
+"form": "INJECTION",
+"route": "SOLUTION",
+"strength": "1MG/1MG"
+},
+{
+"form": "INJECTION",
+"route": "SOLUTION",
+"strength": "0.25MG/0.25MG"
+},
+{
+"form": "INJECTION",
+"route": "SOLUTION",
+"strength": "1.7MG/1.7MG"
+},
+{
+"form": "INJECTION",
+"route": "SOLUTION",
+"strength": "0.5MG/0.5MG"
 }
 ]
 },
@@ -18848,7 +18908,7 @@
 "sub": "SUPPL-10",
 "class": "Efficacy",
 "date": "2026-12-17",
-"letter": "",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210854Orig1s027;%20214410Orig1s010ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214410s010lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -18878,7 +18938,7 @@
 "sub": "SUPPL-27",
 "class": "Efficacy",
 "date": "2026-12-17",
-"letter": "",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210854Orig1s027;%20214410Orig1s010ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210854s027lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -18903,7 +18963,7 @@
 "sub": "SUPPL-48",
 "class": "Efficacy",
 "date": "2026-12-17",
-"letter": "",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217806Orig1s048;%20s066ltr.pdf",
 "label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048s066lbl.pdf",
 "priority": "STANDARD",
 "products": [
@@ -18950,47 +19010,21 @@
 ]
 },
 {
-"app": "NDA220573",
-"brand": "Glemway",
-"generic": "semaglutide, cagrilintide",
-"sponsor": "Novo Nordisk Inc",
+"app": "NDA218328",
+"brand": "",
+"generic": "",
+"sponsor": "Seasons Biotechnology (Taizhou) Co Ltd",
 "kind": "new application",
 "sub": "ORIG-1",
-"class": "Labeling",
+"class": "Type 2 - New Active Ingredient and Type 3 - New Dosage Form",
 "date": "2026-12-18",
-"letter": "",
-"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218328Orig1s000TAltr.pdf",
+"label": "",
 "priority": "STANDARD",
-"products": [
-{
-"form": "INJECTION",
-"route": "SOLUTION",
-"strength": "2.4MG/2.4MG"
-},
-{
-"form": "INJECTION",
-"route": "SOLUTION",
-"strength": "1MG/1MG"
-},
-{
-"form": "INJECTION",
-"route": "SOLUTION",
-"strength": "0.25MG/0.25MG"
-},
-{
-"form": "INJECTION",
-"route": "SOLUTION",
-"strength": "1.7MG/1.7MG"
-},
-{
-"form": "INJECTION",
-"route": "SOLUTION",
-"strength": "0.5MG/0.5MG"
-}
-]
+"products": []
 }
 ],
-"openfda_total": 139,
+"openfda_total": 157,
 "complete": true
 }
 }

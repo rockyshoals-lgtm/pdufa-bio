@@ -3794,19 +3794,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_wve_2026-12-31": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-23",
    "verdict": "CONFIRMED",
    "source": "https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-reports-third-quarter-2026-financial-results",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "07e74c7f04a9007d",
    "prior": {
     "checked": "2026-11-25",
     "verdict": "CONFIRMED",
     "source": "https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-reports-third-quarter-2026-financial-results",
     "by": "red team 2026-11-25",
     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   },
-   "sig": "07e74c7f04a9007d"
+   }
   },
   "readout_xers_2028-12-31": {
    "checked": "2026-11-25",
