@@ -62,6 +62,7 @@ class Feed:
         self.ps = ps
         self.q = ps.quotes(tickers)
         self.m = ps.market_caps(tickers)
+        self.pday = {}
 
     def price_adv(self, t):
         start = (TODAY - dt.timedelta(days=45)).isoformat()
@@ -69,8 +70,10 @@ class Feed:
         vols = [v for _, _, v in rows[-20:] if v]
         adv = round(sum(vols) / len(vols)) if vols else None
         price = (self.q.get(t) or {}).get("price")
+        pday = TODAY.isoformat() if price is not None else None
         if price is None and rows:
-            price = rows[-1][1]
+            price, pday = rows[-1][1], str(rows[-1][0])[:10]   # a daily close is dated by its own session
+        self.pday[t] = pday
         return price, adv
 
     def mcap(self, t):
@@ -122,7 +125,7 @@ def main():
             print(f'  {t:6s} no price data from any feed — keeping existing'
                   + (f' (known: {no_feed[t]})' if t in no_feed else '  <-- NOT on _price_no_feed.json'))
             continue
-        fresh[t] = {'price': price, 'adv': adv, 'mcap': mc}
+        fresh[t] = {'price': price, 'adv': adv, 'mcap': mc, 'pday': feed.pday.get(t) or TODAY.isoformat()}
         ok += 1
         tier = cap_tier(mc)
         mcs = f'{round(mc/1e6)}M' if mc else 'kept'
@@ -139,7 +142,7 @@ def main():
         # under a slate as_of of today with nothing saying how old they were. A kept value keeps its old stamp, so
         # its age shows; a value refreshed before this stamp existed has none (null: age unknown).
         if f['price'] is not None:
-            c['price'] = round(float(f['price']), 2); c['price_as_of'] = TODAY.isoformat()
+            c['price'] = round(float(f['price']), 2); c['price_as_of'] = f['pday']
         if f['adv']   is not None: c['adv'] = f['adv']
         if f['mcap']  is not None:
             c['mcap'] = float(f['mcap']); c['cap'] = cap_tier(f['mcap']) or c.get('cap')
