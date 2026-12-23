@@ -54357,5 +54357,40 @@ export default [
    "runup_summary": null,
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
+ },
+ {
+  "id": "pdufa_cmps_2027-07-04",
+  "t": "CMPS",
+  "company": "COMPASS Pathways plc",
+  "d": "2027-07-04",
+  "dp": "day",
+  "name": "COMP360 (psilocybin) - treatment-resistant depression (NDA, priority review)",
+  "type": "PDUFA",
+  "ta": "CNS/Neurology",
+  "cap": "",
+  "st": "Upcoming",
+  "ua": "2026-12-23T23:50:44Z",
+  "url": "/pdufa/CMPS-comp360-trd",
+  "_d": {
+   "indication": "Treatment-resistant depression (TRD)",
+   "event_slug": "CMPS-comp360-trd",
+   "source": "Compass Pathways press release 2026-12-23, 6:30 AM ET (Business Wire), NDA accepted with priority review",
+   "source_url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx",
+   "source_quote": "FDA has granted a Priority Review with a customary 6-month PDUFA action date of July 4, 2027",
+   "source_note": "Announced by the sponsor 2026-12-23 and re-read from the release the same day; the date is the sponsor's own statement.",
+   "app_type": "NDA",
+   "app_type_quote": "accepted its New Drug Application (NDA) for COMP360",
+   "filed_indication": "Treatment-resistant depression (TRD)",
+   "indication_quote": "for treatment-resistant depression (TRD)",
+   "review_type": "priority",
+   "verified_at": "2026-12-23",
+   "early_action": "the FDA stated in its filing acceptance letter that it plans to act early on this NDA under an expedited review",
+   "sponsor_caveat": "the FDA stated in its filing acceptance letter that it plans to act early on this NDA under an expedited review",
+   "sponsor_caveat_cal": "Compass says the FDA plans to act early on this NDA under an expedited review (release 2026-12-23).",
+   "sponsor_caveat_source": "Compass Pathways release, December 23, 2026",
+   "sponsor_caveat_url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx",
+   "sponsor_caveat_date": "2026-12-23",
+   "sponsor_caveat_checked": "2026-12-23"
+  }
  }
 ];

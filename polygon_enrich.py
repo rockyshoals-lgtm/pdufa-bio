@@ -134,10 +134,16 @@ def main():
         f = fresh.get(c.get('ticker'))
         if not f:
             continue
-        if f['price'] is not None: c['price'] = round(float(f['price']), 2)
+        # 2026-12-23: each value carries the Eastern day it was refreshed. A ticker no feed answered keeps its old
+        # price and market cap (issue 813: 54 tickers while FMP was over its allowance), and the API served those
+        # under a slate as_of of today with nothing saying how old they were. A kept value keeps its old stamp, so
+        # its age shows; a value refreshed before this stamp existed has none (null: age unknown).
+        if f['price'] is not None:
+            c['price'] = round(float(f['price']), 2); c['price_as_of'] = TODAY.isoformat()
         if f['adv']   is not None: c['adv'] = f['adv']
         if f['mcap']  is not None:
             c['mcap'] = float(f['mcap']); c['cap'] = cap_tier(f['mcap']) or c.get('cap')
+            c['mcap_as_of'] = TODAY.isoformat()
         changed += 1
     slate['as_of'] = TODAY.isoformat()
     new_djs = djs[:span[0]] + json.dumps(slate, separators=(',', ':')) + djs[span[1]:]
@@ -158,6 +164,7 @@ def main():
             continue
         if f['mcap'] is not None:
             r.setdefault('_d', {})['market_cap_usd'] = float(f['mcap'])
+            r['_d']['market_cap_as_of'] = TODAY.isoformat()   # Eastern day of this refresh (see the slate note above)
             r['cap'] = cap_tier(f['mcap']) or r.get('cap')
         r['ua'] = NOW_ISO          # this record's market data was genuinely refreshed just now
         drecs += 1
