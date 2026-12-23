@@ -66,8 +66,13 @@ def since_last_deploy():
             _ET = dt.timezone(dt.timedelta(hours=-5))
         now = dt.datetime.now(dt.timezone.utc)
         days = (now - t).total_seconds() / 86400
+        # 2026-12-23: the Bing sentence is history from past freezes, not a reading of today's Bing data. Issue 811
+        # (0.0 days since a green deploy) carried it and was read as a live ~80% drop. It now appears only when the
+        # site has actually gone a day without deploying, and says what it is.
+        hist = (" In past freezes of a day or more, Bing AI citations fell about 80% the next day (a past pattern, "
+                "not a reading of current Bing data)." if days >= 1 else "")
         return (f"Days since last green deploy: {days:.1f} (run {last['databaseId']}, finished "
-                f"{t.astimezone(_ET):%Y-%m-%d %H:%M} ET). Bing AI citations fell ~80% within a day of past freezes.")
+                f"{t.astimezone(_ET):%Y-%m-%d %H:%M} ET).{hist}")
     except Exception as e:  # noqa: BLE001
         return f"Days since last green deploy: unavailable ({str(e)[:100]})."
 
