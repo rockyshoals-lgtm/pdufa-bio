@@ -1,0 +1,17 @@
+[
+ {
+  "ticker": "GILD",
+  "date": "2026-12-21",
+  "outcome": "Approved",
+  "no_prices": true,
+  "drug": "ZENDDMYA (anitocabtagene autoleucel, anito-cel)",
+  "indication": "Relapsed or refractory multiple myeloma (4L+)",
+  "company": "Gilead Sciences",
+  "cap": "Large",
+  "headline": "On December 21, 2026, the FDA granted accelerated approval to ZENDDMYA (anitocabtagene autoleucel, anito-cel; Kite Pharma, a Gilead company), a BCMA-directed CAR T-cell therapy, for relapsed or refractory multiple myeloma in adults after three or more prior lines of therapy, including a proteasome inhibitor, an immunomodulatory agent and an anti-CD38 monoclonal antibody.",
+  "h1": "ZENDDMYA (anito-cel) <span class=\"g\">FDA accelerated approval for relapsed or refractory multiple myeloma</span>: Dec 21, 2026",
+  "pdufa_note": "On December 21, 2026, the FDA granted accelerated approval to ZENDDMYA (anitocabtagene autoleucel, anito-cel; Kite Pharma, a Gilead company), a BCMA-directed CAR T-cell therapy, for relapsed or refractory multiple myeloma in adults after three or more prior lines of therapy, including a proteasome inhibitor, an immunomodulatory agent and an anti-CD38 monoclonal antibody (<a href=\"https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma\" rel=\"noopener\" style=\"color:#e3ba5e\">FDA accelerated approval notification, December 21, 2026 (Cancer Approvals)</a>). The goal date was December 23, 2026 (<a href=\"https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/\" rel=\"noopener\" style=\"color:#e3ba5e\">Gilead and Kite release, November 4, 2026</a>), so the FDA acted 2 days early. Gilead and Kite announced the approval on December 22, 2026 (<a href=\"https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx\" rel=\"noopener\" style=\"color:#e3ba5e\">Gilead release, December 22, 2026</a>): &ldquo;This indication is approved under accelerated approval based on overall response rate and durability of response.&rdquo;",
+  "source": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
+  "source_label": "FDA accelerated approval notification, December 21, 2026 (Cancer Approvals)"
+ }
+]
