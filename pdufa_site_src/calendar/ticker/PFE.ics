@@ -31,24 +31,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:pdufa-b709f37ac43d0b4c1d49@pdufa.bio
-DTSTAMP:20260905T203906Z
-DTSTART;VALUE=DATE:20260827
-DTEND;VALUE=DATE:20260828
-SUMMARY:PFE/ROIV FDA decision (Approved): Brepocitinib (VALOR)
-DESCRIPTION:Brepocitinib (VALOR)\, Pfizer Inc. (PFE) and Roivant Sciences L
- td. (ROIV).\nFDA decision: Approved. The FDA acted on August 27\, 2026. Th
- e PDUFA goal date was Q3 2026.\nSource for the decision: https://www.acces
- sdata.fda.gov/drugsatfda_docs/appletter/2026/220106Orig1s000ltr.pdf\nSourc
- e for the date: https://www.sec.gov/Archives/edgar/data/1635088/0001140361
- 26007447/ef20066998_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/fda-decis
- ion/PFE-2026-08-27\nAll-day\, on the US Eastern date. Facts only\, not inv
- estment advice.
-LAST-MODIFIED:20260905T203906Z
-URL:https://www.pdufa.bio/fda-decision/PFE-2026-08-27
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:pdufa-ab44e8fb0de1a0806576@pdufa.bio
 DTSTAMP:20261120T091336Z
 DTSTART;VALUE=DATE:20261026

@@ -32,17 +32,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:readout_aim_2027-03-31@pdufa.bio
-DTSTAMP:20261117T195731Z
+DTSTAMP:20261224T100201Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270401
 SUMMARY:~AIM Readout: Ampligen (rintatolimod) DURIPANC Phase 2 topline (cli
  nical benefit endpoint)
 DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
  rather than claiming a day. Area: Oncology. Status: Guided. Primary source
- : https://www.globenewswire.com/news-release/2026/11/13/3402575/29489/en/a
- im-immunotech-approaches-major-clinical-inflection-point-with-phase-2-panc
- reatic-cancer-data-expected-q1-2027-reports-third-quarter-2026-financial-r
- esults.html Source: pdufa.bio. Informational only\, not investment advice.
+ : https://www.globenewswire.com/news-release/2026/12/22/3426009/0/en/aim-i
+ mmunotech-issues-2026-year-end-letter-to-shareholders.html Source: pdufa.b
+ io. Informational only\, not investment advice.
 URL:https://www.pdufa.bio/ticker/AIM
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -57,22 +56,6 @@ DESCRIPTION:Company guidance or FDA action window is known to the month onl
  ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
  /NCT03899987 Source: pdufa.bio. Informational only\, not investment advice
  .
-URL:https://www.pdufa.bio/ticker/AIM
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:readout_aim_2027-09-30@pdufa.bio
-DTSTAMP:20261117T195731Z
-DTSTART;VALUE=DATE:20270701
-DTEND;VALUE=DATE:20271001
-SUMMARY:~AIM Readout: Ampligen (rintatolimod) DURIPANC Phase 2 Survival res
- ults analyses
-DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
- rather than claiming a day. Area: Oncology. Status: Guided. Primary source
- : https://www.globenewswire.com/news-release/2026/11/13/3402575/29489/en/a
- im-immunotech-approaches-major-clinical-inflection-point-with-phase-2-panc
- reatic-cancer-data-expected-q1-2027-reports-third-quarter-2026-financial-r
- esults.html Source: pdufa.bio. Informational only\, not investment advice.
 URL:https://www.pdufa.bio/ticker/AIM
 TRANSP:TRANSPARENT
 END:VEVENT

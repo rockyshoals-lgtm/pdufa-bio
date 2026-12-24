@@ -327,4 +327,18 @@ LAST-MODIFIED:20261224T104329Z
 URL:https://www.pdufa.bio/pdufa/BMY-mezigdomide
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:readout_bmy_2027-12-31-milvexian@pdufa.bio
+DTSTAMP:20261224T092930Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~BMY Readout: milvexian Phase 3 LIBREXIA-AF data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Cardiovascular. Status: Guided. Primary 
+ source: https://news.bms.com/news/corporate-financial/2026/Update-on-Phase
+ -3-LIBREXIA-Stroke-Trial/ Source: pdufa.bio. Informational only\, not inve
+ stment advice.
+URL:https://www.pdufa.bio/ticker/BMY
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

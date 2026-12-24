@@ -1707,12 +1707,6 @@ export default {
    "st": "Upcoming",
    "url": "/pdufa/OTSKY-voyxact"
   },
-  "pdufa_pfe_2026-09-30": {
-   "dcd": "2026-08-27",
-   "oc": "Approved",
-   "st": "Decided",
-   "url": "/pdufa/PFE"
-  },
   "pdufa_pfe_2026-12-31": {
    "dcd": "2026-10-26",
    "oc": "Approved",
