@@ -30889,11 +30889,11 @@ export default [
     "state": "sponsor_release",
     "date": "2026-12-21",
     "headline": "Vertex Provides Update on Phase 1/2 GALILEO Study of VX-670 in Myotonic Dystrophy Type 1",
-    "url": "https://www.biospace.com/press-releases/vertex-provides-update-on-phase-1-2-galileo-study-of-vx-670-in-myotonic-dystrophy-type-1",
+    "url": "https://www.businesswire.com/news/home/20261221109635/en/Vertex-Provides-Update-on-Phase-12-GALILEO-Study-of-VX-670-in-Myotonic-Dystrophy-Type-1",
     "quote": "treatment with VX-670 at 12 mg/kg resulted in 24.5% mean splicing correction compared to baseline at Day 15",
     "checked": "2026-12-23",
     "reviewed": "2026-12-23",
-    "basis": "read by hand 2026-12-23: Business Wire (BOSTON), December 21, 2026; read on BioSpace's copy, no time printed; the release reports this trial and says \u201ctreatment with VX-670 at 12 mg/kg resulted in 24.5% mean splicing correction compared to baseline at Day 15\u201d"
+    "basis": "read by hand 2026-12-23: Vertex release on Business Wire (BOSTON), December 21, 2026, 4:02 PM EST (time as StockTitan's copy prints it; Business Wire's page prints none), after the 4:00 PM ET close; the release reports this trial and says \u201ctreatment with VX-670 at 12 mg/kg resulted in 24.5% mean splicing correction compared to baseline at Day 15\u201d"
    }
   }
  },
@@ -38388,7 +38388,7 @@ export default [
     "quote": "In TRuE-HS2, statistical significance was not met on the primary endpoint",
     "checked": "2026-12-23",
     "reviewed": "2026-12-23",
-    "basis": "read by hand 2026-12-23: Business Wire, December 21, 2026 (date from the release address; no time printed); the release reports this trial and says \u201cIn TRuE-HS2, statistical significance was not met on the primary endpoint\u201d"
+    "basis": "read by hand 2026-12-23: Business Wire, December 21, 2026, 4:30 PM EST (time as StockTitan's copy prints it; Business Wire's page prints none), after the 4:00 PM ET close; the release reports this trial and says \u201cIn TRuE-HS2, statistical significance was not met on the primary endpoint\u201d"
    }
   },
   "dm": "2026-12"
