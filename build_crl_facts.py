@@ -400,7 +400,7 @@ def main():
     summ = {"as_of": last_updated, "snapshot": snap, "n_crl": n_cr, "year_first": yr0, "year_last": yr1,
             "by_year": {str(y): by_year[y] for y in sorted(by_year)},
             "own_2024": len(own), "read_2024": n_read, "with_heading": n_head,
-            "families": [[name, fam_n[name]] for name, _ in FAMILIES if fam_n[name]],
+            "families": sorted(([name, fam_n[name]] for name, _ in FAMILIES if fam_n[name]), key=lambda nc: -nc[1]),
             "multi_crl_apps": n_multi, "multi_crl_apps_3plus": n_multi3,
             "nda_gap_n": len(gaps), "nda_gap_median_days": med, "nda_gap_q1": q[0], "nda_gap_q3": q[2],
             "nda_gap_buckets": dict(buckets)}

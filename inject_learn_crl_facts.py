@@ -25,13 +25,25 @@ def r(x):
     return int(float(x) + 0.5)
 
 
+WHAT = {  # plain words for each section heading family the CRL facts page counts
+    "Product quality or CMC": "chemistry, manufacturing and controls of the product",
+    "Facility inspections": "inspections of the plants the application names, contract manufacturers included",
+    "Clinical or statistical": "whether the trial data show the drug works and is safe enough",
+    "Clinical pharmacology": "dosing, drug levels in the body and interactions",
+    "Nonclinical": "animal and laboratory studies",
+    "Human factors or device": "the device, or how patients and caregivers use the product",
+    "REMS": "the risk evaluation and mitigation strategy",
+}
+
+
 def main():
     if not (os.path.exists(PAGE) and os.path.exists(SUMM)):
         print("inject_learn_crl_facts: page or summary missing, nothing done")
         return 0
     S = json.load(io.open(SUMM, encoding="utf-8"))
     h = io.open(PAGE, encoding="utf-8").read()
-    fam = S["families"]
+    # 2026-12-24 red team: sections by count, highest first (ties keep the CRL facts page's order)
+    fam = sorted(S["families"], key=lambda nc: -nc[1])
     by = S["by_year"]
     last3 = [y for y in sorted(by)][-3:]
     yrs = ", ".join(f"{by[y]} dated {y}" for y in last3[:-1]) + f" and {by[last3[-1]]} dated {last3[-1]}"
@@ -84,6 +96,20 @@ def main():
 
     n0 = len(h)
     # 1. the data block, in place of the unsourced "most fixable / hardest" line (first run) or of itself
+    # The hand-written "Common CRL reasons" card listed efficacy, safety, then manufacturing; the letters name
+    # manufacturing most. It now lists the sections the letters' own headings name, by count, highest first.
+    rows = "".join(f"<div class='kv'><span>{esc(n)}</span><b>{c} of {S['with_heading']} letters"
+                   + (f": {esc(WHAT[n])}" if n in WHAT else "") + "</b></div>" for n, c in fam)
+    reasons = ("<!--LCRLR:B--><h2>Common CRL reasons</h2><p class='sub'>The sections the FDA's own deficiency headings name "
+               f"in the {S['with_heading']} released letters dated 2024 or later whose headings can be read, most named "
+               "first. A letter can name several.</p><div class='card'>" + rows + "</div><!--LCRLR:E-->")
+    if "<!--LCRLR:B-->" in h:
+        h = re.sub(r"<!--LCRLR:B-->.*?<!--LCRLR:E-->", lambda m: reasons, h, count=1, flags=re.S)
+    else:
+        h, k = re.subn(r"<h2>Common CRL reasons</h2><div class='card'>(?:<div class='kv'>.*?</div>)+</div>",
+                       lambda m: reasons, h, count=1, flags=re.S)
+        if not k:
+            print("inject_learn_crl_facts: Common CRL reasons card not found; left as is")
     if "<!--LCRL:B-->" in h:
         h = re.sub(r"<!--LCRL:B-->.*?<!--LCRL:E-->", lambda m: block, h, count=1, flags=re.S)
     else:
