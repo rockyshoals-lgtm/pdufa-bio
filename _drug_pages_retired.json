@@ -79,6 +79,7 @@
   "wms-32": "/conference/WMS",
   "rese-cel": "/ticker/CABA",
   "lorigerlimab": "/ticker/MGNX",
-  "lorigerlimab-linnet": "/ticker/MGNX"
+  "lorigerlimab-linnet": "/ticker/MGNX",
+  "olevaprubart": "/ticker/IMA"
  }
 }
