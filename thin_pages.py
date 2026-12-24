@@ -14,17 +14,39 @@ MODE picks one of two versions:
                so this is the stronger and riskier choice.
   None      -- off: everything as before.
 """
+import json
+import os
 import re
 
-MODE = "sitemap"
+MODE = "sitemap"   # David, 2026-12-24 12:53 PM PT: "Yes, take them out" (sitemap only; pages stay live and linked)
 
 THIN = re.compile(r"^/earnings/[^/]+$|^/crl/\d{4}/[a-z]+/\d{1,2}$")
 ROBOTS = '<meta name="robots" content="noindex,follow">'
 
 
+_INDEXED = None
+
+
+def _indexed():
+    """Paths Google reports as indexed (URL Inspection, _google_index_status.json). A thin page that Google has indexed
+    is earning its place, so it stays in the sitemap. On 2026-12-24 none of the 647 was indexed."""
+    global _INDEXED
+    if _INDEXED is None:
+        try:
+            st = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "_google_index_status.json"),
+                                encoding="utf-8"))
+        except Exception:
+            st = {}
+        _INDEXED = {p.rstrip("/") for p, v in st.items()
+                    if isinstance(v, dict) and (v.get("verdict") == "PASS" or v.get("state") == "Submitted and indexed")}
+    return _INDEXED
+
+
 def is_thin(path):
-    """True for /earnings/<TICKER> and /crl/<year>/<month>/<day>. The /earnings hub and CRL month and year pages stay."""
-    return bool(MODE) and bool(THIN.match((path or "").rstrip("/")))
+    """True for /earnings/<TICKER> and /crl/<year>/<month>/<day> that Google has not indexed. The /earnings hub and the
+    CRL month and year pages stay, and so does any page in either group that Google has indexed."""
+    p = (path or "").rstrip("/")
+    return bool(MODE) and bool(THIN.match(p)) and p not in _indexed()
 
 
 def mark(doc, path):
