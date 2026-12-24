@@ -71,6 +71,10 @@ PARTNERS = {
     # 2026-11-26 (CRL task): Dr. Reddy's disclosure names the AVT03 maker's Reykjavik facility; Alvotech's 20-F states
     # the FDA's CRLs on AVT03, AVT05 and AVT06
     "RDY": {1898416: "Alvotech: AVT03's maker (Reykjavik facility named in Dr. Reddy's CRL disclosure)"},
+    # 2026-12-24: the Verified line now names a sourced goal QUARTER (inject_verified_against, ENTYVIO pediatric);
+    # these two pages' quarter comes from the partner's filing, as the page body says
+    "PFE": {1635088: "Roivant Sciences: its subsidiary Priovant is brepocitinib's sponsor (Pfizer holds a stake), the goal quarter's source"},
+    "PTGX": {1395064: "Takeda: holds rusfertide's global rights (Protagonist discovered it), the goal quarter's source"},
 }
 # openFDA CRL files whose file date is not the action date (a corrected letter keeps the original action date)
 CORRECTED = {"CRL_NDA219398_20260128.pdf": "2025-12-30",

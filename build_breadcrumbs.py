@@ -60,6 +60,12 @@ def leaf_name(doc, fallback):
         t = re.sub(r"\s+([:,.;])", r"\1", t)        # "...CLL/SLL : Oct 2" left by a removed span
         if 2 <= len(t) <= 110:
             return t
+        # 2026-12-24: a long decision h1 ("ENTYVIO (vedolizumab) FDA approval for pediatric ulcerative colitis and
+        # Crohn's disease: announced Dec 21, 2026", 111 chars) fell back to the slug ("Tak 2026 12 21"). Keep the
+        # part before the date clause when that fits.
+        head = re.split(r":\s+(?:announced|decided|FDA action)\b", t)[0].strip()
+        if head != t and 2 <= len(head) <= 110:
+            return head
     return fallback
 
 
