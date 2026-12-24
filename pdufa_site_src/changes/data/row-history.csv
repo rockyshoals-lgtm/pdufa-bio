@@ -4082,3 +4082,6 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-24 06:08 ET,93674479722e3d6fadf82b9d85e8c10f36d2e553,pdufa_pfe_2026-09-30,PFE,Brepocitinib (VALOR),row,,left,Decided,
 2026-12-24 12:21 ET,742fbac63fcc4445d2b259b43787fd760800da49,pdufa_orgo_2027-04-24,ORGO,Amnuvx (formerly ReNu) - knee osteoarthritis pain (BLA),name,ReNu - knee osteoarthritis pain (BLA),Amnuvx (formerly ReNu) - knee osteoarthritis pain (BLA),Upcoming,Upcoming
 2026-12-24 17:06 ET,8a140d0b6a7e8a813d5048fb9afd554eb66fd2ee,pdufa_iron_bitopertin_resub,IRON,Bitopertin - EPP and XLP (NDA resubmission),row,,entered,,Under review
+2026-12-24 17:45 ET,f5ebcbfc0724909d4b4e037605a25fa330e6032e,pdufa_abbv_trenibote_resub,ABBV,TrenibotulinumtoxinE (trenibotE) - glabellar lines (BLA resubmission),row,,entered,,Under review
+2026-12-24 17:45 ET,f5ebcbfc0724909d4b4e037605a25fa330e6032e,pdufa_regn_2027-02-28,REGN,Ordspono (odronextamab) - relapsed or refractory DLBCL (BLA resubmission),row,,entered,,Upcoming
+2026-12-24 17:45 ET,f5ebcbfc0724909d4b4e037605a25fa330e6032e,pdufa_tlx_zircaix_resub,TLX,TLX250-Px (Zircaix) - ccRCC PET imaging (BLA resubmission),row,,entered,,Under review

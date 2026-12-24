@@ -24,6 +24,7 @@ FX = json.load(open(os.path.join(HERE, "tests", "fixtures", "sec_companyfacts_am
 CO = {k: M.extract(v) for k, v in FX.items() if not k.startswith("_")}
 
 
+M._CH, M._POL, M._HOLD = {}, {}, {}   # the fallback series are fixtures too (set in self_tests)
 M._PX = {}   # fixture closes only: measure() reads the saved FMP close for (ticker, eve), never the CSV's eve_price
 
 
@@ -124,6 +125,18 @@ def self_tests():
         bad.append(f"price source: eve_price={r.get('eve_price')!r} source={r.get('price_source')!r}")
     expect("no saved close", M.measure(row("AMRX", "2024-05-02", 0, name), amrx, ""), "unmeasured",
            "no as-traded close on file")
+    # 12c. 2026-12-24: fallback order px_fmp -> chart cache -> Polygon, source named; a held ticker's FMP closes
+    # before its hold date are skipped (Polygon still counts)
+    M._CH = {"AMRX": {"2024-05-03": 7.5}, "HELD": {"2024-05-03": 9.0}}
+    M._POL = {"AMRX": [["2024-05-06", 7.75]], "HELD": [["2024-05-06", 8.0]]}
+    M._HOLD = {"HELD": {"before": "2025-01-01"}}
+    for (tk, day), want in {("AMRX", "2024-05-03"): (7.5, M.PRICE_SOURCE_CHART),
+                            ("AMRX", "2024-05-06"): (7.75, M.PRICE_SOURCE_POLYGON),
+                            ("HELD", "2024-05-03"): (None, None),
+                            ("HELD", "2024-05-06"): (8.0, M.PRICE_SOURCE_POLYGON)}.items():
+        if M.saved_close_src(tk, day) != want:
+            bad.append(f"fallback {tk} {day}: {M.saved_close_src(tk, day)!r}, want {want!r}")
+    M._CH, M._POL, M._HOLD = {}, {}, {}
     # 12b. a 2-for-1 change in the counts after the eve (below the 3x JUMP) is a possible split with saved closes
     two_for_one = {"name": "Fixture Twofer Bio", "splits": [], "filings": [],
                    "shares": [{"end": "2024-01-31", "val": 10_000_000, "accn": "a1", "form": "10-K", "filed": "2024-02-20"},
