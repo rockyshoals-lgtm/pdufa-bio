@@ -2599,6 +2599,13 @@
    "date": "2026-12-24"
   },
   {
+   "date": "2026-12-24",
+   "page": "/research/pdufa-stock-run-up-by-market-cap",
+   "was": "The study page, every decision page and event page with a \"Cohort decision-day move\" line, the home page cards, /learn/what-happens-to-a-stock-on-a-pdufa-date, /fda-approval-rate, /runup-by-year and the API's cohort fields gave run-up and decision-day medians by market-cap tier. Only 64 of the run-up study's 1,165 tiers rested on a market cap measured at the decision date. 953 were size labels copied from an older file, and some were badly wrong: Amneal was labeled Micro while worth $2-4B, and argenx Mid while worth $18-35B. 148 more carried a tier with no market cap on record.",
+   "now": "The figures by company size are taken down until the company sizes are re-measured at each decision date from SEC filings and checked; they return then. Decision pages show a tier only where the size was measured at the decision date, and read \"Being re-measured\" elsewhere. Figures that do not use company size are unchanged.",
+   "source": "pdufa.bio run-up study file (pdufa_runup_bifrost_v2.csv in the public repository): the mcap column holds a measured market cap for 64 rows, a copied size word for 953 and nothing for 148."
+  },
+  {
    "page": "/drug/anktiva",
    "was": "The About section said \"FDA approval tracked on pdufa.bio: adults with BCG-unresponsive non-muscle invasive bladder cancer, in combination with BCG; now includes high-grade papillary-only tumors as well as CIS with or without papillary tumors (approved Oct 14, 2026)\", under an opening that says the FDA approved a supplemental application that day. ANKTIVA was first approved on April 22, 2024.",
    "now": "The About section says the FDA approved a supplemental application on Oct 14, 2026, with no use, as the opening does; the label's section 1 does not list papillary-only disease separately. On the other drug pages whose latest approval Drugs@FDA lists as a supplement, that use stays where the drug's current FDA label lists it, without the supplement's day or notes tying it to the supplement (Myqorzo's oHCM, first approved Dec 19, 2025; Gazyva's lupus; Jaypirca's untreated CLL; and 22 more), and is left out where the label's section 1 does not say what our record said (Igalmi, Joenja, Tryngolza, Winrevair).",

@@ -110,6 +110,20 @@ def main():
         print(f"  run-up   {lab:16s} {v:+6.1f}%  n={n}")
     doc = io.open(PAGE, encoding="utf-8").read()
     svgs = list(re.finditer(r'<svg viewBox="0 0 640 250".*?</svg>', doc, re.S))
+    # 2026-12-24: while _size_hold.json holds the by-size figures, hold_size_figures.py replaces this page with a
+    # notice and keeps the charted page in _size_hold_stash/. Once un-held, the charts are rebuilt from that copy.
+    stash = os.path.join(HERE, "_size_hold_stash", "research", "pdufa-stock-run-up-by-market-cap", "index.html")
+    if len(svgs) != 2 and os.path.exists(stash):
+        try:
+            from hold_size_figures import is_held
+            held = is_held()
+        except Exception:  # noqa: BLE001
+            held = True
+        if held:
+            print("/research/pdufa-stock-run-up-by-market-cap: by-size figures held (_size_hold.json); not rebuilt")
+            return 0
+        doc = io.open(stash, encoding="utf-8").read()
+        svgs = list(re.finditer(r'<svg viewBox="0 0 640 250".*?</svg>', doc, re.S))
     if len(svgs) != 2:
         print("::warning::chart markup not found; nothing written"); return 0
     new = (doc[:svgs[0].start()] + bars(rv, base_pos=True, name="Median decision reaction (absolute) by market-cap tier")

@@ -1554,6 +1554,16 @@ jobs:
       - name: "Links carry no raw spaces (FDA letter addresses)"
         run: python fix_href_spaces.py
 
+      # 2026-12-24: only 64 of the run-up study's 1,165 market-cap tiers rest on a market cap measured at the decision
+      # date (953 are size labels copied from an older file, e.g. Amneal "Micro" while worth $2-4B). While
+      # _size_hold.json says held, every by-size figure is taken down: cohort chips and lines, the /pdufa cohort cards,
+      # the /learn and /runup-by-year by-size tables, the market-cap study's figures, unmeasured decision-page tiers and
+      # the API's cohort fields. Last of the page writers (refresh_cohort_figures, build_cap_study_page,
+      # build_runup_by_year, both build_home_board runs, build_hub_faq, build_llms_txt all run above), before the
+      # guards. With held false it does nothing. Guard: tests/test_size_figures_held.py.
+      - name: "Hold by-size figures while company sizes are re-measured (_size_hold.json)"
+        run: python hold_size_figures.py
+
       - name: CI guards — BLOCK the run (no commit, no deploy) if any hard-fails
         env:
           # tests/test_readouts_passed_windows_resolved.py is strict about unchecked passed windows only
@@ -1707,6 +1717,7 @@ jobs:
           git add runup_study_stats.json pdufa_runup_bifrost_v2.csv runup_study_exclusions.json runup_t120_short.json _sitemap_lastmod.json _decision_published.json _decision_first_recorded.json _crl_first_seen.json _crl_letter_slugs.json _row_history.json _changes_box_seen.json
           git add _sponsor_cash.json 2>/dev/null || true   # 2026-12-06: SEC cash cache, so a day SEC is unreadable still shows the last read
           git add -f _readout_early_leads.json 2>/dev/null || true   # 2026-11-27: early sponsor results releases for future registry windows (leads to verify, never published)
+          git add _size_hold_stash 2>/dev/null || true   # 2026-12-24: the market-cap study page as charted, kept while its figures are held
           git add -f runup_study_excluded.csv   # .gitignore has *.csv; this one is the study's audit trail of removed rows
           git add -f pdufa_site_src/crl/data/crl-letters.csv 2>/dev/null || true   # *.csv is ignored; the CRL dataset download
           git add -f pdufa_site_src/crl/data/crl-review-clock.csv 2>/dev/null || true   # /crl/review-clock download
