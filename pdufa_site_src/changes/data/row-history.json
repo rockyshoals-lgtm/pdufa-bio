@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "1740b4974d41ad03d4998e79a04397925ecc63f8",
- "last_time_et": "2026-12-23 14:16 ET",
- "versions": 866,
+ "last_commit": "6fb8fe32d868a4aece18e5bf82d0f2eab29f9781",
+ "last_time_et": "2026-12-23 19:43 ET",
+ "versions": 869,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -48331,6 +48331,30 @@
    "new": "entered",
    "t": "VERA",
    "name": "TRUTAKNA (atacicept-vymj) - IgA nephropathy full approval (sBLA, priority review)",
+   "st_was": "",
+   "st_now": "Upcoming"
+  },
+  {
+   "sha": "b35998177663613882880dcfeafec99a2f005832",
+   "ts": "2026-12-23 19:13 ET",
+   "id": "pdufa_bhvn_2027-03-31",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "BHVN",
+   "name": "VYGLXIA (troriluzole) - spinocerebellar ataxia (NDA resubmission)",
+   "st_was": "",
+   "st_now": "Upcoming"
+  },
+  {
+   "sha": "b35998177663613882880dcfeafec99a2f005832",
+   "ts": "2026-12-23 19:13 ET",
+   "id": "pdufa_cmps_2027-07-04",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "CMPS",
+   "name": "COMP360 (psilocybin) - treatment-resistant depression (NDA, priority review)",
    "st_was": "",
    "st_now": "Upcoming"
   }

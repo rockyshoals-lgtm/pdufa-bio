@@ -7644,5 +7644,18 @@
  "zenddmya": {
   "name": "ZENDDMYA",
   "synonyms": []
+ },
+ "comp360": {
+  "name": "COMP360",
+  "synonyms": [
+   "COMP-360",
+   "CY 39",
+   "CY-39",
+   "CY39",
+   "Indocybin",
+   "Psilocibina",
+   "Psilocybin",
+   "Psilocybine"
+  ]
  }
 }
