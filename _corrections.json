@@ -2030,6 +2030,13 @@
    "now": "The FDA's approval letter is addressed to Priovant Therapeutics, which Roivant majority-owns. Pfizer licensed brepocitinib to Priovant and holds a minority interest; it is not the applicant. The Pfizer listing is removed and /pdufa/PFE-brepocitinib now goes to /pdufa/ROIV-brepocitinib.",
    "source": "FDA approval letter, NDA 220106, August 27, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220106Orig1s000ltr.pdf); Roivant 10-K, fiscal year ended March 31, 2025 (https://www.sec.gov/Archives/edgar/data/0001635088/000114036125020715/ef20047582_10k.htm)",
    "date": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/PFE-2026-08-27",
+   "was": "A decision page filed under Pfizer (PFE) for the Lisraya (brepocitinib) approval of August 27, 2026, as Pfizer's application.",
+   "now": "The FDA's approval letter for Lisraya (brepocitinib, NDA 220106, dermatomyositis), signed August 27, 2026, is addressed to Priovant Therapeutics, which Roivant majority-owns; Pfizer licensed brepocitinib to Priovant and is not the applicant. /fda-decision/ROIV-2026-08-27 carries the approval. The page is retired and redirects to /fda-decision/ROIV-2026-08-27.",
+   "source": "FDA approval letter, NDA 220106, August 27, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220106Orig1s000ltr.pdf); Roivant 10-K (https://www.sec.gov/Archives/edgar/data/0001635088/000114036125020715/ef20047582_10k.htm)"
   }
  ],
  "legacy": [

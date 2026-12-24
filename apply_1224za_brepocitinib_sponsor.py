@@ -36,6 +36,18 @@ ROW = "pdufa_pfe_2026-09-30"
 OLD, NEW = "/pdufa/PFE-brepocitinib", "/pdufa/ROIV-brepocitinib"
 LETTER = "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220106Orig1s000ltr.pdf"
 TENK = "https://www.sec.gov/Archives/edgar/data/0001635088/000114036125020715/ef20047582_10k.htm"
+# The Pfizer decision page for the same approval goes too, by the retirement machinery of apply_1222d_retire_duplicates.py
+# (apply_1126b_misfiled_decisions.py retired six pages filed under a company that is not the applicant the same way).
+RETIRE = {
+    "PFE-2026-08-27": ("/fda-decision/ROIV-2026-08-27",
+                       "The FDA's approval letter for Lisraya (brepocitinib, NDA 220106, dermatomyositis), signed August 27, "
+                       "2026, is addressed to Priovant Therapeutics, which Roivant majority-owns; Pfizer licensed "
+                       "brepocitinib to Priovant and is not the applicant. /fda-decision/ROIV-2026-08-27 carries the "
+                       "approval.",
+                       f"FDA approval letter, NDA 220106, August 27, 2026 ({LETTER}); Roivant 10-K ({TENK})",
+                       "A decision page filed under Pfizer (PFE) for the Lisraya (brepocitinib) approval of August 27, "
+                       "2026, as Pfizer's application."),
+}
 CORRS = [{
     "page": "/drug/brepocitinib",
     "was": ("Brepocitinib's FDA application (Lisraya, NDA 220106, dermatomyositis, approved August 27, 2026) was listed "
@@ -80,6 +92,11 @@ def main():
             nc += 1
     if nc:
         io.open(CORR, "w", encoding="utf-8").write(json.dumps(corr, indent=1, ensure_ascii=False) + "\n")
+    import apply_1222d_retire_duplicates as R
+    R.RETIRE = RETIRE
+    R.TODAY = DAY
+    sys.argv = [sys.argv[0]]
+    R.main()
     print(f"done: {n} row(s) removed, {nv} redirect(s), {nd} page dir(s) removed, {nc} correction(s)")
     return 0
 
