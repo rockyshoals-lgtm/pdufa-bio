@@ -61,6 +61,7 @@ NEW = [
          head=("Merck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA® "
                "(pembrolizumab) in Patients With Radically Resected High-Risk Muscle-Invasive Urothelial Cancer Met "
                "Criteria to Support Clinical Program Expansion"),
+         lead="treatment with intismeran in combination with KEYTRUDA ",
          quote=("met the pre-specified interim efficacy threshold for disease-free survival (DFS), the trial’s primary "
                 "endpoint"),
          when="Merck and Moderna release, Business Wire, December 17, 2026, 6:45 am EST"),
@@ -70,11 +71,10 @@ NEW = [
          indication="Cutaneous lupus erythematosus (CLE)", url=AZN_URL, outcome="positive",
          head=("Saphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically "
                "significant and highly clinically meaningful results in cutaneous lupus erythematosus"),
-         quote=("The primary endpoint was the proportion of patients treated with Saphnelo achieving CLASI-70 (a 70% or "
-                "greater reduction from baseline in skin disease activity as measured by the Cutaneous Lupus "
-                "Erythematosus Disease Area and Severity Index–Activity [CLASI-A] score) at Week 24 compared with "
-                "placebo."),
-         when="AstraZeneca release, published 22 December 2026 (no time printed)"),
+         lead="the primary endpoint was ",
+         quote=("the proportion of patients treated with Saphnelo achieving CLASI-70 (a 70% or greater reduction from "
+                "baseline in skin disease activity …) at Week 24 compared with placebo"),
+         when="AstraZeneca release, published 22 December 2026; no time printed"),
 ]
 
 SER = dict(id="readout_ser_2027-06-30", t="SER", d="2027-12-31", label="in the fourth quarter of 2027",
@@ -107,8 +107,10 @@ def main():
     corr = json.load(io.open(CORR, encoding="utf-8"))
     n = 0
     for f in NEW:
-        review = f"{f['company']} reported this readout on {f['d']}: “{f['head']}” ({f['when']}). Per the company, “{f['quote']}”"
-        summ = review if review.endswith(".”") else review + "."
+        # 2026-12-24 red team: the sentence ends after the closing quote mark, so no page adds a second stop (".”.")
+        review = (f"{f['company']} reported this readout on {f['d']}: “{f['head']}” ({f['when']}). Per the company, "
+                  f"{f['lead']}“{f['quote']}”.")
+        summ = review
         if f["id"] in by:
             # 2026-12-24 red team: whole headlines and quote, the cancer named on the INTerpath-005 row
             x = by[f["id"]]
