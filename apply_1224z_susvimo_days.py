@@ -17,7 +17,7 @@ adds /corrections entries. Idempotent. Facts only, not investment advice.
     python apply_1224z_susvimo_days.py
 """
 import datetime as dt
-import io
+import io, re
 import json
 import os
 import sys
@@ -98,6 +98,9 @@ def _h(iso):
     return f"{MON[int(m) - 1]} {int(d)}, {y}"
 
 
+H1S = {}
+
+
 def load_fixes():
     for line in io.open(FIXES, encoding="utf-8"):
         if not line.strip():
@@ -107,6 +110,8 @@ def load_fixes():
         day = slug.split("-", 1)[1]
         ann = f[5] if len(f) > 5 and f[5] else day      # a 6th column: the announcement, when it is not the page's day
         ann_iso = ann[:10]
+        if ann_iso < day and day != fda:
+            H1S[slug] = (fda, ann_iso)
         ARCHIVE[slug] = {"basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)", "checked": DAY,
                          "date": fda, "name": name, "oc": "Approved", "record": record, "source_url": url}
         SWAPS[slug] = [(f'<div class="kv"><span>FDA decision date</span><b>{day}</b></div>',
@@ -142,6 +147,19 @@ def main():
             if b not in new:
                 assert a in new, (slug, a[:60])
                 new = new.replace(a, b)
+        if new != doc:
+            io.open(p, "w", encoding="utf-8").write(new)
+            np_ += 1
+    for slug, (act, ann_iso) in H1S.items():
+        # 2026-12-24 red team: where the page's own day is only the first US trading day after the news, its h1 gave
+        # that day as if it were the decision. The h1 now gives the FDA's day and names the trading day as such.
+        day = slug.split("-", 1)[1]
+        p = os.path.join(SITE, "fda-decision", slug, "index.html")
+        doc = io.open(p, encoding="utf-8").read()
+        want = (f"{act} (first US trading day after the news: {day})" if ann_iso == act
+                else f"{act} (announced {ann_iso}; first US trading day {day})")
+        new = re.sub(r'(<h1>[A-Z][A-Z./ ]{0,12} FDA Decision <span class="g">[^<]{1,40}</span> · )'
+                     + re.escape(day) + r'(</h1>)', lambda m: m.group(1) + want + m.group(2), doc)
         if new != doc:
             io.open(p, "w", encoding="utf-8").write(new)
             np_ += 1
