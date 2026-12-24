@@ -15,5 +15,15 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526495254/d179503d8k.htm"
    }
   ]
+ },
+ "IMA": {
+  "items": [
+   {
+    "date": "2026-12-07",
+    "text": "ImageneBio said the FDA orally notified it of a clinical hold on olevaprubart, which the company believes is primarily related to general safety considerations for the OX40/OX40L product class, and that it has paused enrollment and dosing in the Phase 2b ADAPTIVE trial in atopic dermatitis and its Phase 2 trial in alopecia areata; it expects the FDA's formal letter within 30 days. The filing gives no new data timing.",
+    "label": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835579/000119312526492219/d164756d8k.htm"
+   }
+  ]
  }
 }
