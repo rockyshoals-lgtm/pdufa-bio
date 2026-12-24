@@ -12717,20 +12717,20 @@ export default [
   "ta": "",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/16/3404108/0/en/leonabio-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001620463/000119312526507407/lona-ex99_1.htm",
+  "ua": "2026-12-24T09:29:30Z",
   "_d": {
    "nct_id": null,
    "indication": "ER+/HER2-, ESR1-mutated metastatic breast cancer",
    "market_cap_usd": null,
-   "source": "company guidance (company release)",
+   "source": "company guidance (SEC filing)",
    "guided_precision": "half",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-16",
+   "guided_form": "8-K",
+   "guided_filed": "2026-12-23",
    "program": "lasofoxifene",
-   "accession": "0001193125-26-211867",
-   "guidance_text": "Phase 3 ELAINE-3 Clinical Trial of Lasofoxifene ... in 4Q 2026 with Topline Data Expected in 2H 2027",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/16/3404108/0/en/leonabio-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+   "accession": "0001193125-26-507407",
+   "guidance_text": "the company intends to modify the ELAINE-3 study design to support a topline data readout in the second half of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001620463/000119312526507407/lona-ex99_1.htm",
    "date_history": [
     {
      "date": "2026-12-31",
@@ -12745,7 +12745,7 @@ export default [
    "guided_window": "2027-H2",
    "guided_label": "2H 2027",
    "readout_described": "Phase 3 topline",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. LeonaBio GNW 2026-11-16 headline contains both spans; '4Q 2026' is enrollment completion, topline 2H 2027; no newer release."
+   "red_team": "2026-12-24: re-sourced to LeonaBio's 8-K Ex 99.1 of December 23, 2026; timing unchanged (second half of 2027). Quote verbatim: \u201cthe company intends to modify the ELAINE-3 study design to support a topline data readout in the second half of 2027.\u201d"
   }
  },
  {
@@ -21679,40 +21679,45 @@ export default [
   "id": "readout_aim_2027-09-30",
   "t": "AIM",
   "company": "AIM ImmunoTech Inc.",
-  "d": "2027-09-30",
-  "dp": "quarter",
+  "d": "2027-12-31",
+  "dp": "year",
   "name": "Ampligen (rintatolimod) DURIPANC Phase 2 Survival results analyses",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/13/3402575/29489/en/aim-immunotech-approaches-major-clinical-inflection-point-with-phase-2-pancreatic-cancer-data-expected-q1-2027-reports-third-quarter-2026-financial-results.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "url": "https://www.globenewswire.com/news-release/2026/12/22/3426009/0/en/aim-immunotech-issues-2026-year-end-letter-to-shareholders.html",
+  "ua": "2026-12-24T09:29:30Z",
   "_d": {
    "nct_id": null,
    "indication": "metastatic pancreatic cancer",
    "market_cap_usd": null,
    "program": "Ampligen (rintatolimod)",
    "trial": "DURIPANC Phase 2",
-   "guided_precision": "quarter",
-   "guided_window": "2027-Q3",
-   "guided_label": "Q3 2027",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "later in 2027",
    "guided_form": "press release",
-   "guided_filed": "2026-11-13",
-   "guidance_text": "AIM anticipates topline clinical benefit results in Q1 2027 and survival results analyses in Q3 2027",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/13/3402575/29489/en/aim-immunotech-approaches-major-clinical-inflection-point-with-phase-2-pancreatic-cancer-data-expected-q1-2027-reports-third-quarter-2026-financial-results.html",
+   "guided_filed": "2026-12-22",
+   "guidance_text": "We expect topline results in Q1 2027, followed by additional analyses of overall survival and immune response later in the year.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3426009/0/en/aim-immunotech-issues-2026-year-end-letter-to-shareholders.html",
    "source": "company guidance (company release)",
    "readout_described": "Survival results analyses",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same verbatim sentence gives 'survival results analyses in Q3 2027'. Note: same release also says median OS/immune data 'expected mid-year 2027' (company's own wording differs).",
+   "red_team": "2026-12-24: re-sourced to AIM's year-end shareholder letter of December 22, 2026, which names no quarter for the survival analyses; shown at year precision. Quote verbatim: \u201cWe expect topline results in Q1 2027, followed by additional analyses of overall survival and immune response later in the year.\u201d",
    "date_history": [
     {
      "date": "2027-09-30",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-13)"
+    },
+    {
+     "date": "2027-12-31",
+     "changed": "2026-12-24",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-22): \u201cWe expect topline results in Q1 2027, followed by additional analyses of overall survival and immune response later in the year.\u201d. Was 2027-09-30 (Q3 2027, from the November 13, 2026 release)."
     }
    ],
    "ta_basis": "Company release: indication stated as metastatic pancreatic cancer"
   },
-  "dm": "2027-09"
+  "dm": "2027-12"
  },
  {
   "id": "readout_atos_2027-06-30",
@@ -44005,39 +44010,45 @@ export default [
   "id": "readout_bmy_2027-12-31-milvexian",
   "t": "BMY",
   "company": "Bristol-Myers Squibb Company",
-  "d": "2027-12-31",
-  "dp": "year",
+  "d": "2027-03-31",
+  "dp": "quarter",
   "name": "milvexian Phase 3 LIBREXIA-AF data",
   "type": "Readout",
   "ta": "Cardiovascular",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-  "ua": "2026-11-27T03:01:06Z",
+  "url": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+  "ua": "2026-12-24T09:29:30Z",
   "_d": {
    "nct_id": null,
    "indication": "Atrial fibrillation",
    "market_cap_usd": null,
    "program": "milvexian",
    "trial": "Phase 3 LIBREXIA-AF",
-   "guided_precision": "year",
-   "guided_window": "2027",
-   "guided_label": "2027",
-   "guided_form": "company presentation",
-   "guided_filed": "2026-10-29",
-   "guidance_text": "Significant data expected in 2026\u2026and beyond* \u2026 NME registrational data \u2026 2027 \u2026 Milvexian AF (LIBREXIA-AF1)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q1",
+   "guided_label": "first quarter of 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-14",
+   "guidance_text": "The topline results from the ongoing Phase 3 LIBREXIA AF study are expected in the first quarter of 2027.",
+   "source_url": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
    "source": "company guidance (company release)",
    "readout_described": "data",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Milvexian AF (LIBREXIA-AF1)' under the 2027 column of the 'NME registrational data' row with no reported date in parentheses; no half/quarter, so year precision\u2026",
+   "red_team": "2026-12-24: re-sourced to the BMS release of December 14, 2026 (Update on Phase 3 LIBREXIA Stroke Trial). Quote verbatim: \u201cThe topline results from the ongoing Phase 3 LIBREXIA AF study are expected in the first quarter of 2027.\u201d",
    "date_history": [
     {
      "date": "2027-12-31",
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
+    },
+    {
+     "date": "2027-03-31",
+     "changed": "2026-12-24",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-14): \u201cThe topline results from the ongoing Phase 3 LIBREXIA AF study are expected in the first quarter of 2027.\u201d. Was 2027-12-31 (2027, from the Q3 2026 results deck of 2026-10-29)."
     }
    ],
    "ta_basis": "indication named in company source: Atrial fibrillation"
-  }
+  },
+  "dm": "2027-03"
  },
  {
   "id": "readout_bmy_2027-12-31-admilparan",

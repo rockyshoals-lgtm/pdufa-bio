@@ -60,12 +60,12 @@
    }
   },
   "pdufa_aqst_2027-03-16": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/03/3394752/0/en/aquestive-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+   "source": "https://www.sec.gov/Archives/edgar/data/1398733/000139873326000082/corporatepowerpointprese.htm",
    "by": "manual",
-   "note": "Q1 2027 recheck 2026-12-13: company release dated Nov. 03, 2026 restates the date; nothing newer found.",
-   "sig": "ae7ef0c849ec0870"
+   "note": "Aquestive deck filed with 8-K Dec 23, 2026: March 16, 2027 PDUFA goal date",
+   "sig": "34497f24d9c612bd"
   },
   "pdufa_blte_2027-02-12": {
    "checked": "2026-12-01",
@@ -717,18 +717,20 @@
    "sig": "93a0f93c7794a7e4"
   },
   "readout_aim_2027-09-30": {
-   "checked": "2026-11-17",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/13/3402575/29489/en/aim-immunotech-approaches-major-clinical-inflection-point-with-phase-2-pancreatic-cancer-data-expected-q1-2027-reports-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened AIM 2026-11-13: same sentence gives 'survival results analyses in Q3 2027'. Caution: same release also says 'additional median overall survival and immune-response data expected mid-year 2027'"
+   "checked": "2026-12-24",
+   "verdict": "FIXED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/22/3426009/0/en/aim-immunotech-issues-2026-year-end-letter-to-shareholders.html",
+   "by": "manual",
+   "note": "AIM year-end letter Dec 22, 2026: survival and immune response analyses later in the year (2027), no quarter named",
+   "sig": "cef7c3ccfe2c06fa"
   },
   "readout_bioa_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/05/3397158/0/en/bioage-labs-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened BioAge 2026-11-05: 'Phase 2 diabetic macular edema data from QUELL-DME are anticipated in the second half of 2027'. Only later BioAge release (11-11) is an investor-conference notice. dp 'year'"
+   "source": "https://www.globenewswire.com/news-release/2026/12/22/3425842/0/en/bioage-reports-positive-topline-phase-2-quell-cv-results-for-bge-102-demonstrating-deep-and-sustained-reductions-in-inflammation-and-supporting-best-in-class-potential.html",
+   "by": "manual",
+   "note": "BioAge Dec 22, 2026: QUELL-DME topline expected in 2H 2027",
+   "sig": "fe3938c25cf6074a"
   },
   "readout_bioa_2026-12-31": {
    "checked": "2026-12-22",
@@ -2562,11 +2564,12 @@
    "note": "Century Q3 release GNW 2026-11-12: 'Initial safety and early efficacy data from the first-in-human CNTY-813 study are anticipated in 2H 2027.' verbatim (IND planned Q4 2026). No newer release. Row id"
   },
   "readout_lona_2026-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/16/3404108/0/en/leonabio-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "LeonaBio GNW 2026-11-16 headline: 'On Track to Complete Enrollment of Phase 3 ELAINE-3 Clinical Trial of Lasofoxifene in 4Q 2026 with Topline Data Expected in 2H 2027'. Topline timing appears only in"
+   "source": "https://www.sec.gov/Archives/edgar/data/0001620463/000119312526507407/lona-ex99_1.htm",
+   "by": "manual",
+   "note": "8-K Dec 23, 2026: design to be modified to support topline in 2H 2027",
+   "sig": "e81a9015fd1b221b"
   },
   "readout_mdgl_2027-12-31": {
    "checked": "2026-12-24",
@@ -2827,11 +2830,12 @@
    "sig": "83219d2a8f832dc3"
   },
   "readout_kzia_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.prnewswire.com/news-releases/kazia-therapeutics-limited-announces-pricing-of-up-to-120-million-public-offering-302862579.html",
-   "by": "red team 2026-11-17",
-   "note": "Aug 28 pricing release: 'Stage IV triple-negative breast cancer (TNBC) data readout, expected in the second half of 2027' verbatim. Newest primary: Kazia 20-F filed Nov 17, 2026 refers to 'the timing"
+   "source": "https://www.sec.gov/Archives/edgar/data/0001075880/000119312526467777/d883129dex991.htm",
+   "by": "manual",
+   "note": "Kazia 6-K Nov 19, 2026: Stage IV TNBC readout expected 2H 2027",
+   "sig": "b1165c126907d2c5"
   },
   "readout_kzia_2028-12-31": {
    "checked": "2026-11-17",
@@ -4683,11 +4687,12 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_jbio_2027-12-31-jade301": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/13/3402493/0/en/jade-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.globenewswire.com/news-release/2026/12/23/3427118/0/en/jade-biosciences-announces-first-participants-dosed-in-phase-1-healthy-volunteer-clinical-trial-of-jade301-a-novel-half-life-extended-anti-ifn-%CE%B2-monoclonal-antibody.html",
+   "by": "manual",
+   "note": "Jade Dec 23, 2026: interim Phase 1 data in the second half of 2027",
+   "sig": "254b88d6d0262407"
   },
   "readout_mgtx_2027-12-31": {
    "checked": "2026-11-26",
@@ -4784,11 +4789,12 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_glue_2027-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/05/3396213/0/en/monte-rosa-therapeutics-announces-third-quarter-2026-financial-results-and-business-updates.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://globenewswire.com/news-release/2026/12/07/3416181/0/en/monte-rosa-therapeutics-announces-first-patients-enrolled-in-gemini-1-a-phase-2-study-of-mrt-8102-in-patients-with-gout.html",
+   "by": "manual",
+   "note": "Monte Rosa Dec 7, 2026: initial data expected in 2H 2027",
+   "sig": "0fe3dab105c8f0c1"
   },
   "readout_glue_2027-12-31-mrt2359": {
    "checked": "2026-12-11",
@@ -5983,11 +5989,12 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_ser_2027-06-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/0001708599/000170859926000069/ser-20261112xex991_earning.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.globenewswire.com/news-release/2026/12/17/3424137/0/en/serina-therapeutics-reports-positive-unblinded-results-from-first-two-single-dose-cohorts-of-ser-252-registrational-study-in-advanced-parkinson-s-disease.html",
+   "by": "manual",
+   "note": "Serina Dec 17, 2026: SAD topline in the fourth quarter of 2027",
+   "sig": "803084d6b163eeec"
   },
   "readout_ikt_2027-06-30": {
    "checked": "2026-11-26",
@@ -7038,11 +7045,12 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_bmy_2027-12-31-milvexian": {
-   "checked": "2026-11-26",
-   "verdict": "CONFIRMED",
-   "source": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "checked": "2026-12-24",
+   "verdict": "FIXED",
+   "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+   "by": "manual",
+   "note": "BMS Dec 14, 2026: LIBREXIA AF topline expected in the first quarter of 2027",
+   "sig": "070cb0a7c95d0466"
   },
   "readout_bmy_2027-12-31-admilparan": {
    "checked": "2026-11-26",
@@ -9107,6 +9115,22 @@
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
    "sig": "32a00847975bb509"
+  },
+  "readout_vrtx_2027-12-31-vx670": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261221109635/en/Vertex-Provides-Update-on-Phase-12-GALILEO-Study-of-VX-670-in-Myotonic-Dystrophy-Type-1",
+   "by": "manual",
+   "note": "Vertex Dec 21, 2026: update expected in the second half of 2027",
+   "sig": "f34bcb23b2c7c56a"
+  },
+  "readout_rntx_2027-09-30": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1420565/000119312526506203/d101320dex991.htm",
+   "by": "manual",
+   "note": "8-K Dec 22, 2026: topline in the third quarter of 2027",
+   "sig": "a6a1b6b5fe5d693a"
   }
  },
  "sweep": {
