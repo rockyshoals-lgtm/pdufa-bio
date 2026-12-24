@@ -32,7 +32,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-597b40b4c13f4a80714d@pdufa.bio
-DTSTAMP:20261224T081233Z
+DTSTAMP:20261224T092811Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:SGIOY PDUFA: Fetroja (cefiderocol) - pediatric HABP/VABP and compli
@@ -45,7 +45,7 @@ DESCRIPTION:Fetroja (cefiderocol) - pediatric HABP/VABP and complicated UTI
  07/20260717.html\npdufa.bio: https://www.pdufa.bio/pdufa/SGIOY-fetroja-ped
  iatric\nAll-day\, on the US Eastern date. Facts only\, not investment advi
  ce.
-LAST-MODIFIED:20261224T081233Z
+LAST-MODIFIED:20261224T092811Z
 URL:https://www.pdufa.bio/pdufa/SGIOY-fetroja-pediatric
 TRANSP:TRANSPARENT
 END:VEVENT

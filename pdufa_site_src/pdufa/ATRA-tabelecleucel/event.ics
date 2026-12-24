@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-f2e93439eb58dbba1ef2@pdufa.bio
-DTSTAMP:20261224T081233Z
+DTSTAMP:20261224T092811Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:ATRA PDUFA: Tabelecleucel (tab-cel) - EBV+ post-transplant lymphopr
@@ -18,7 +18,7 @@ DESCRIPTION:Tabelecleucel (tab-cel) - EBV+ post-transplant lymphoproliferat
  sec.gov/Archives/edgar/data/0001604464/000110465926125171/tmb-ex99d1.htm\n
  pdufa.bio: https://www.pdufa.bio/pdufa/ATRA-tabelecleucel\nAll-day\, on th
  e US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261224T081233Z
+LAST-MODIFIED:20261224T092811Z
 URL:https://www.pdufa.bio/pdufa/ATRA-tabelecleucel
 TRANSP:TRANSPARENT
 END:VEVENT

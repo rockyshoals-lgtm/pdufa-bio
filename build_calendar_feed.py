@@ -25,6 +25,7 @@ SUMMARY says which it is.
     python build_calendar_feed.py [--dry-run]
 """
 import argparse, datetime as dt, json, os, re, sys
+from held_rows import held as _held  # 2026-12-24
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -153,6 +154,8 @@ def row_event(e, today, cutoff, runup_note, stamp):
     Shared with build_follow.py (2026-12-20), whose per-ticker feeds carry these same entries."""
     d, dp = e.get("d"), e.get("dp")
     if not d or not re.match(r"^\d{4}-\d{2}-\d{2}$", str(d)):
+        return None
+    if _held(e) and e.get("st") != "Reported":   # 2026-12-24 (held_rows.py): a held row is no date to put in a calendar
         return None
     # 2026-12-20 (red team, follow feeds): a catalyst guided only to a year ("2027") was written as a one-day entry on
     # its stored mid- or end-of-year placeholder (June 30 / Dec 31), a day nobody announced. Left out, the way

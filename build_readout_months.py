@@ -56,6 +56,9 @@ except Exception:  # noqa: BLE001
     pass
 
 
+from held_rows import held as _held, held_label as _held_label  # noqa: E402  2026-12-24
+
+
 def esc(s):
     return html.escape(str(s or ""), quote=True)
 
@@ -101,11 +104,20 @@ def sections(rows, ym):
     """(reported, guided, estimated, n_loose_guided) for month 'YYYY-MM'."""
     inm = [r for r in rows if str(r["d"])[:7] == ym]
     rep = [r for r in inm if r.get("st") == "Reported"]
-    gd = [r for r in inm if r.get("st") == "Guided" and r.get("dp") in ("day", "month")]
-    loose = [r for r in inm if r.get("st") == "Guided" and r.get("dp") not in ("day", "month")]
-    est = [r for r in inm if r.get("st") == "Estimated" and nct(r)]
+    # 2026-12-24 (held_rows.py): a held row's timing is in doubt, so it is not counted as company-guided; the page
+    # lists it under its own heading with the reason and date (held_in)
+    gd = [r for r in inm if r.get("st") == "Guided" and r.get("dp") in ("day", "month") and not _held(r)]
+    loose = [r for r in inm if r.get("st") == "Guided" and r.get("dp") not in ("day", "month") and not _held(r)]
+    est = [r for r in inm if r.get("st") == "Estimated" and nct(r) and not _held(r)]
     key = lambda r: (str(r["d"]), str(r["t"]), str(r.get("id")))  # noqa: E731
     return sorted(rep, key=key), sorted(gd, key=key), sorted(est, key=key), len(loose)
+
+
+def held_in(rows, ym):
+    """Held readout rows dated in month 'YYYY-MM' (held_rows.py), sorted like the other sections."""
+    hs = [r for r in rows if str(r["d"])[:7] == ym and _held(r)
+          and ((r.get("st") == "Guided" and r.get("dp") in ("day", "month")) or (r.get("st") == "Estimated" and nct(r)))]
+    return sorted(hs, key=lambda r: (str(r["d"]), str(r["t"]), str(r.get("id"))))
 
 
 def found(r):
@@ -214,6 +226,10 @@ def summary(rows, ym, today):
     if rep:
         items = [_item(r, day(r["d"]).replace(f", {y}", "") if r.get("dp") == "day" else name) for r in rep]
         parts.append("Reported: " + "; ".join(items[:5]) + (f"; and {len(items) - 5} more" if len(items) > 5 else "") + ".")
+    hs = held_in(rows, ym)
+    if hs:
+        parts.append(f"Held, not counted: " + "; ".join(f"{_prog_short(r) or r.get('t')} ({r.get('t')}), "
+                                                       f"{_held_label(r)[6:]}" for r in hs[:5]) + ".")
     if loose:
         parts.append(f"{loose} more company-guided date{'s give' if loose != 1 else ' gives'} only a quarter or a looser "
                      f"window ending in {name}, and {'are' if loose != 1 else 'is'} not counted here.")
@@ -264,6 +280,14 @@ def render(rows, ym, today, site):
                 words, url = found(r)
                 bits.append(ext(url, words) if url else esc(words))
             out.append(row(r["t"], f"{when} (company-guided)", bits, site))
+        out.append("</div>")
+    hs = held_in(rows, ym)
+    if hs:
+        out.append(f'<div class="mhead">Held ({len(hs)})</div>' + NOTE + 'A newer company disclosure puts these dates '
+                   'in doubt without withdrawing them. They are not counted above.</p><div class="grid">')
+        for r in hs:
+            when = day(r["d"]) if r.get("dp") == "day" else mon(r["d"])
+            out.append(row(r["t"], when, [prog_link(r), ext(_held(r)["url"], _held_label(r))], site))
         out.append("</div>")
     if est:
         out.append(f'<div class="mhead">ClinicalTrials.gov estimates ({len(est)})</div>'
