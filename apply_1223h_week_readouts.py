@@ -161,11 +161,18 @@ def main():
     # company hub (59 such /drug -> /ticker redirects already), never to a 404.
     vp = os.path.join(HERE, "pdufa_site_src", "vercel.json")
     vj = json.load(io.open(vp, encoding="utf-8"))
+    chg = False
+    for x in vj.get("redirects", []):
+        if x.get("destination") == "/drug/lorigerlimab":       # no chains: /drug/lorigerlimab-linnet went there
+            x["destination"] = "/ticker/MGNX"
+            chg = True
     if not any(x.get("source") == "/drug/lorigerlimab" for x in vj.get("redirects", [])):
         vj["redirects"].append({"source": "/drug/lorigerlimab", "destination": "/ticker/MGNX", "permanent": True})
+        chg = True
+    if chg:
         if not dry:
             io.open(vp, "w", encoding="utf-8").write(json.dumps(vj, indent=1, ensure_ascii=False))
-        print("  /drug/lorigerlimab -> /ticker/MGNX redirect")
+        print("  /drug/lorigerlimab (and its old alias) -> /ticker/MGNX")
     have = {(e.get("page"), e.get("was")) for e in corr["entries"]}
     nc = 0
     for c in CORRS:
