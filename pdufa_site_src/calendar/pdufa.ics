@@ -1409,6 +1409,27 @@ URL:https://www.pdufa.bio/pdufa/PVLA-qtorin-rapamycin
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-95c833f0f6871c056e31@pdufa.bio
+DTSTAMP:20261224T220848Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:~REGN PDUFA: Ordspono (odronextamab) - relapsed or refractory DLBCL
+  (BLA resubmission)
+DESCRIPTION:Ordspono (odronextamab) - relapsed or refractory DLBCL (BLA res
+ ubmission)\, Regeneron Pharmaceuticals Inc. (REGN).\nFDA PDUFA goal date: 
+ February 2027. The FDA goal date is known only to the month\, so this entr
+ y spans the whole month rather than claiming a day.\nStatus: Upcoming.\nAp
+ plication: BLA. Filed for: Relapsed or refractory diffuse large B-cell lym
+ phoma (DLBCL).\nSource for the date: https://investor.regeneron.com/news-r
+ eleases/news-release-details/regeneron-reports-third-quarter-2026-financia
+ l-and-operating\npdufa.bio: https://www.pdufa.bio/pdufa/REGN-odronextamab-
+ dlbcl\nAll-day\, on the US Eastern date. Facts only\, not investment advic
+ e.
+LAST-MODIFIED:20261224T220848Z
+URL:https://www.pdufa.bio/pdufa/REGN-odronextamab-dlbcl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-04d3f8e9584c178e9304@pdufa.bio
 DTSTAMP:20261224T104329Z
 DTSTART;VALUE=DATE:20270228
