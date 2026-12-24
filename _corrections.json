@@ -1729,6 +1729,13 @@
    "now": "Shown as reported on Aug 27, 2026, linking Amgen's release, which says TEZSPIRE met both co-primary and all key secondary endpoints.",
    "source": "Amgen press release, August 27, 2026 (https://www.amgen.com/newsroom/press-releases/2026/08/tezspire-demonstrates-positive-phase-3-results-in-eosinophilic-esophagitis-across-both-co-primary-and-all-key-secondary-endpoints)",
    "date": "2026-12-23"
+  },
+  {
+   "page": "/ticker/COCP",
+   "was": "The Cocrystal CDI-988 Phase 1b challenge study row said preliminary efficacy results in late 2026 after Cocrystal's December 14, 2026 prospectus supplement said the study would be completed in the first quarter of 2027 and the report was not likely to be assessed until January 2027.",
+   "now": "Dated the first quarter of 2027 (quarter precision), quoting the December 14 prospectus supplement.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1412486/000149315226056701/form424b5.htm",
+   "date": "2026-12-23"
   }
  ],
  "legacy": [
