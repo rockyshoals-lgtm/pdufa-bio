@@ -2130,13 +2130,6 @@
    "date": "2026-12-24"
   },
   {
-   "page": "/drug/ranibizumab",
-   "was": "The description said the FDA approved ranibizumab (Susvimo Port Delivery) on May 22, 2025.",
-   "now": "States the FDA's own day, May 21, 2025, for the supplemental application, in the opening, title, description and questions.",
-   "source": "Drugs@FDA: BLA 761197 S-007 (Susvimo, efficacy supplement, approved May 21, 2025).",
-   "date": "2026-12-24"
-  },
-  {
    "page": "/drug/mirikizumab",
    "was": "The description and the page's questions said the FDA approved mirikizumab on October 27, 2025.",
    "now": "Removed. The FDA's action behind that date is a labeling supplement for Omvoh (mirikizumab-mrkz), approved October 23, 2025 with letters dated October 27, 2025, not a new approval of the drug. The page's questions now say so and cite the efficacy supplements approved January 15, 2025.",
@@ -2169,13 +2162,6 @@
    "was": "The description said the FDA approved ONS-5010 (bevacizumab-vikg) on July 24, 2026 \"as Zirabev\", which is Pfizer's bevacizumab biosimilar.",
    "now": "Names the brand on that day's FDA approval, Lytenava.",
    "source": "Drugs@FDA approval record of July 24, 2026 for Lytenava (bevacizumab-vikg), Outlook Therapeutics.",
-   "date": "2026-12-24"
-  },
-  {
-   "page": "/drug/revumenib",
-   "was": "The title, opening and description named the drug \"revumenib (pre-emptive therapy)\", the use studied in a trial.",
-   "now": "The title, opening and description name it Revuforj (revumenib), the brand on its FDA approval. The page's heading and record rows keep the name of the tracked program.",
-   "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib).",
    "date": "2026-12-24"
   },
   {
@@ -2597,6 +2583,34 @@
    "was": "A decision page for the Oziltus approval dated December 22, 2025, which gave December 22 as the FDA's decision date, measured the share move on December 22, before the news came out after the close, and gave its indication as osteoporosis-related conditions, which is the Prolia biosimilar's.",
    "now": "The FDA approved Oziltus (denosumab-mobz), Amneal's biosimilar to Xgeva, on December 19, 2025 (its letter for BLA 761457 is signed at 5:06 PM). Amneal announced it at 4:01 PM ET on December 22, 2025, after the US close. The decision now has its page on December 23, the first day Amneal's shares traded on the news, it gives each of the three days, its decision-day move is measured on December 23, and its indication is the one in the FDA's letter. The page is retired and redirects to /fda-decision/AMRX-2025-12-23.",
    "source": "https://www.globenewswire.com/news-release/2025/12/22/3209543/0/en/Amneal-Announces-FDA-Approval-of-Denosumab-Biosimilars-Referencing-Prolia-and-XGEVA.html"
+  },
+  {
+   "page": "/drug/ranibizumab",
+   "was": "The description said the FDA approved ranibizumab (Susvimo Port Delivery) on May 22, 2025.",
+   "now": "States the FDA's own day, May 21, 2025, for the supplemental application, in the opening, title, description, questions and the history row (announced May 22, 2025).",
+   "source": "Drugs@FDA: BLA 761197 S-007 (Susvimo, efficacy supplement, approved May 21, 2025).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/revumenib",
+   "was": "The title, opening, description and questions named the drug \"revumenib (pre-emptive therapy)\", the use studied in a trial.",
+   "now": "The title, opening, description and questions name it Revuforj (revumenib), the brand on its FDA approval. The page's heading and record rows keep the name of the tracked program.",
+   "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/anktiva",
+   "was": "The About section said \"FDA approval tracked on pdufa.bio: adults with BCG-unresponsive non-muscle invasive bladder cancer, in combination with BCG; now includes high-grade papillary-only tumors as well as CIS with or without papillary tumors (approved Oct 14, 2026)\", under an opening that says the FDA approved a supplemental application that day. ANKTIVA was first approved on April 22, 2024.",
+   "now": "The About section says the FDA approved a supplemental application on Oct 14, 2026, with no use, as the opening does; the label's section 1 does not list papillary-only disease separately. On the other drug pages whose latest approval Drugs@FDA lists as a supplement, that use stays where the drug's current FDA label lists it, without the supplement's day or notes tying it to the supplement (Myqorzo's oHCM, first approved Dec 19, 2025; Gazyva's lupus; Jaypirca's untreated CLL; and 22 more), and is left out where the label's section 1 does not say what our record said (Igalmi, Joenja, Tryngolza, Winrevair).",
+   "source": "Drugs@FDA: ANKTIVA (BLA 761336) supplement 2, approved Oct 14, 2026; ANKTIVA prescribing information, revised 10/2026, section 1.",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/yeztugo",
+   "was": "The question \"What is Yeztugo (lenacapavir) used for?\" answered that it is under FDA review for HIV pre-exposure prophylaxis (PrEP), though the FDA approved Yeztugo on Jun 18, 2025; the application under review is a supplement.",
+   "now": "The answer says Yeztugo is FDA-approved (most recently on Jun 18, 2025) and has an application under FDA review for PrEP. 20 other drug pages with an approval and a pending application (Keytruda, Redemplo, Enflonsia among them) now say \"has an application under FDA review for\" in place of \"is under FDA review for\".",
+   "source": "Drugs@FDA, Yeztugo (NDA 220018 and 220020) approval of Jun 18, 2025; Gilead Q3 2026 10-Q (pending PrEP application, goal date Feb 2, 2027).",
+   "date": "2026-12-24"
   }
  ],
  "legacy": [
