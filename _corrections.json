@@ -2601,9 +2601,9 @@
   {
    "date": "2026-12-24",
    "page": "/research/pdufa-stock-run-up-by-market-cap",
-   "was": "The study page, every decision page and event page with a \"Cohort decision-day move\" line, the home page cards, /learn/what-happens-to-a-stock-on-a-pdufa-date, /fda-approval-rate, /runup-by-year and the API's cohort fields gave run-up and decision-day medians by market-cap tier. Only 64 of the run-up study's 1,165 tiers rested on a market cap measured at the decision date. 953 were size labels copied from an older file, and some were badly wrong: Amneal was labeled Micro while worth $2-4B, and argenx Mid while worth $18-35B. 148 more carried a tier with no market cap on record.",
-   "now": "The figures by company size are taken down until the company sizes are re-measured at each decision date from SEC filings and checked; they return then. Decision pages show a tier only where the size was measured at the decision date, and read \"Being re-measured\" elsewhere. Figures that do not use company size are unchanged.",
-   "source": "pdufa.bio run-up study file (pdufa_runup_bifrost_v2.csv in the public repository): the mcap column holds a measured market cap for 64 rows, a copied size word for 953 and nothing for 148."
+   "was": "The run-up study counted 13 Amneal (AMRX) decisions from April 2022 to November 2025 as micro-cap or nano-cap, and the Amneal decision pages from January to December 2025 said \"Market-cap tier: Micro\".",
+   "now": "Measured at each event date from Amneal's SEC share counts and the eve-of-decision close, the 2022 and 2023 decisions are small-cap ($0.8 billion to $1.3 billion, Class A and Class B shares together) and the 2024 and 2025 decisions are mid-cap ($2.1 billion to $3.9 billion). Those decision pages show the measured tier; the study's figures by company size stay held until every row is re-measured.",
+   "source": "Amneal 10-Q cover pages: April 25, 2022 (150,807,252 Class A and 152,116,890 Class B shares), April 30, 2023 (153,337,273 and 152,116,890), and SEC share counts from April 30, 2024 to October 31, 2025 (308,651,373 to 314,362,920): https://www.sec.gov/Archives/edgar/data/1723128/000172312822000016/amrx-20220331.htm"
   },
   {
    "page": "/drug/anktiva",
