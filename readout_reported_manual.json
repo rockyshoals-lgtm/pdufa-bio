@@ -2725,10 +2725,11 @@
    "drug": "ruxolitinib cream (Opzelura)",
    "reported_date": "2026-12-21",
    "outcome": "reported",
-   "summary": "Incyte Corp reported this readout on 2026-12-21: “Incyte Reports Topline Results from Phase 3 TRuE-HS Program Evaluating Ruxolitinib Cream (Opzelura®) in Patients with Hidradenitis Suppurativa” (Business Wire, December 21, 2026 (date from the release address; no time printed)). Per the company, “In TRuE-HS2, statistical significance was not met on the primary endpoint”; Per Incyte, the HiSCR75 primary endpoint was met in TRuE-HS1.",
+   "summary": "Incyte Corp reported this readout on 2026-12-21: “Incyte Reports Topline Results from Phase 3 TRuE-HS Program Evaluating Ruxolitinib Cream (Opzelura®) in Patients with Hidradenitis Suppurativa” (Business Wire, December 21, 2026, 4:30 PM EST (time as StockTitan's copy prints it; Business Wire's page prints none), after the 4:00 PM ET close). Per the company, “In TRuE-HS2, statistical significance was not met on the primary endpoint”; Per Incyte, the HiSCR75 primary endpoint was met in TRuE-HS1.",
    "source_url": "https://www.businesswire.com/news/home/20261221740139/en/Incyte-Reports-Topline-Results-from-Phase-3-TRuE-HS-Program-Evaluating-Ruxolitinib-Cream-Opzelura-in-Patients-with-Hidradenitis-Suppurativa",
    "guided_window": "2026-12-31",
-   "note": "OMW 2026-12-23: Dec 31 guided-window check"
+   "note": "OMW 2026-12-23: Dec 31 guided-window check",
+   "released_after_close": true
   },
   {
    "id": "readout_bioa_2026-12-31",
@@ -2769,10 +2770,11 @@
    "drug": "VX-670",
    "reported_date": "2026-12-21",
    "outcome": "reported",
-   "summary": "Vertex reported this readout on 2026-12-21: “Vertex Provides Update on Phase 1/2 GALILEO Study of VX-670 in Myotonic Dystrophy Type 1” (Business Wire (BOSTON), December 21, 2026; read on BioSpace's copy, no time printed). Per the company, “treatment with VX-670 at 12 mg/kg resulted in 24.5% mean splicing correction compared to baseline at Day 15”; Vertex says it expects to provide an update in the second half of 2027.",
-   "source_url": "https://www.biospace.com/press-releases/vertex-provides-update-on-phase-1-2-galileo-study-of-vx-670-in-myotonic-dystrophy-type-1",
+   "summary": "Vertex reported this readout on 2026-12-21: “Vertex Provides Update on Phase 1/2 GALILEO Study of VX-670 in Myotonic Dystrophy Type 1” (Vertex release on Business Wire (BOSTON), December 21, 2026, 4:02 PM EST (time as StockTitan's copy prints it; Business Wire's page prints none), after the 4:00 PM ET close). Per the company, “treatment with VX-670 at 12 mg/kg resulted in 24.5% mean splicing correction compared to baseline at Day 15”; Vertex says it expects to provide an update in the second half of 2027.",
+   "source_url": "https://www.businesswire.com/news/home/20261221109635/en/Vertex-Provides-Update-on-Phase-12-GALILEO-Study-of-VX-670-in-Myotonic-Dystrophy-Type-1",
    "guided_window": "2026-12-31",
-   "note": "OMW 2026-12-23: Dec 31 guided-window check"
+   "note": "OMW 2026-12-23: Dec 31 guided-window check",
+   "released_after_close": true
   },
   {
    "id": "readout_nvs_2026-12-31",

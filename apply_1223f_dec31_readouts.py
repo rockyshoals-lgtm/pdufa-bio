@@ -5,11 +5,16 @@ OMW 2026-12-23 (Eastern): the 23 readout rows whose guided window ends Dec 31, 2
 releases. Six were read on the company's own release (or the newswire's copy of it) and go Reported here, each with a
 sponsor_release resolution and a readout_reported_manual.json entry in the release's own words:
 
-  INCY  ruxolitinib cream TRuE-HS1 / TRuE-HS2 Phase 3 (HS)   Business Wire, Dec 21, 2026 (URL date; no time printed)
+  INCY  ruxolitinib cream TRuE-HS1 / TRuE-HS2 Phase 3 (HS)   Business Wire, Dec 21, 2026, 4:30 PM EST (after the close)
   BIOA  BGE-102 QUELL-CV Phase 2                              GlobeNewswire, Dec 22, 2026, 07:00 ET
   CGEM  CLN-978 multi-dose autoimmune data                    GlobeNewswire, Dec 22, 2026, 07:00 ET
   ALZN  AL001 MGH brain imaging study                         PR Newswire, Dec 21, 2026, 08:26 ET
-  VRTX  VX-670 GALILEO Phase 1/2 interim                      Business Wire, Dec 21, 2026 (no time on the copy read)
+  VRTX  VX-670 GALILEO Phase 1/2 interim                      Business Wire, Dec 21, 2026, 4:02 PM EST (after the close)
+
+Red team 2026-12-24 (upkeep thread): the Vertex row linked BioSpace's copy; it now links Vertex's own release on Business
+Wire (news.vrtx.com refused the read). Incyte and Vertex released after the 4 PM ET close on Dec 21, so their entries
+carry released_after_close and build_readout_results.py measures the reaction on the next session's close against the
+Dec 21 close, not on Dec 21's own close.
   NVS   ianalumab VAYHIT1 Phase 3 (1L ITP)                    Novartis media release, Dec 21, 2026 (no time printed)
 
 MediciNova (COMBAT-ALS) and Protara (THRIVE-3) also reported, but their newswire pages could not be read from here;
@@ -40,7 +45,9 @@ R = [
          url="https://www.businesswire.com/news/home/20261221740139/en/Incyte-Reports-Topline-Results-from-Phase-3-"
              "TRuE-HS-Program-Evaluating-Ruxolitinib-Cream-Opzelura-in-Patients-with-Hidradenitis-Suppurativa",
          quote="In TRuE-HS2, statistical significance was not met on the primary endpoint",
-         when="Business Wire, December 21, 2026 (date from the release address; no time printed)",
+         when=("Business Wire, December 21, 2026, 4:30 PM EST (time as StockTitan's copy prints it; Business Wire's page "
+               "prints none), after the 4:00 PM ET close"),
+         after_close=True,
          extra="Per Incyte, the HiSCR75 primary endpoint was met in TRuE-HS1"),
     dict(id="readout_bioa_2026-12-31", t="BIOA", drug="BGE-102", date="2026-12-22", outcome="reported",
          head="BioAge Reports Positive Topline Phase 2 QUELL-CV Results for BGE-102, Demonstrating Deep and Sustained "
@@ -67,10 +74,12 @@ R = [
          when="PR Newswire, December 21, 2026, 08:26 ET", extra=""),
     dict(id="readout_vrtx_2026-12-31", t="VRTX", drug="VX-670", date="2026-12-21", outcome="reported",
          head="Vertex Provides Update on Phase 1/2 GALILEO Study of VX-670 in Myotonic Dystrophy Type 1",
-         url="https://www.biospace.com/press-releases/vertex-provides-update-on-phase-1-2-galileo-study-of-vx-670-in-"
-             "myotonic-dystrophy-type-1",
+         url="https://www.businesswire.com/news/home/20261221109635/en/Vertex-Provides-Update-on-Phase-12-GALILEO-"
+             "Study-of-VX-670-in-Myotonic-Dystrophy-Type-1",
          quote="treatment with VX-670 at 12 mg/kg resulted in 24.5% mean splicing correction compared to baseline at Day 15",
-         when="Business Wire (BOSTON), December 21, 2026; read on BioSpace's copy, no time printed",
+         when=("Vertex release on Business Wire (BOSTON), December 21, 2026, 4:02 PM EST (time as StockTitan's copy prints "
+               "it; Business Wire's page prints none), after the 4:00 PM ET close"),
+         after_close=True,
          extra="Vertex says it expects to provide an update in the second half of 2027"),
     dict(id="readout_nvs_2026-12-31", t="NVS", drug="ianalumab (VAY736)", date="2026-12-21",
          outcome="primary endpoint not met",
@@ -98,16 +107,26 @@ def main():
                "checked": DAY, "reviewed": DAY,
                "basis": f"read by hand {DAY}: {f['when']}; the release reports this trial and says “{f['quote']}”"}
         old = (r.get("_d") or {}).get("resolution") or {}
-        if not (old.get("state") == "sponsor_release" and old.get("date") == f["date"] and old.get("reviewed")):
+        if not (old.get("state") == "sponsor_release" and old.get("date") == f["date"] and old.get("reviewed")
+                and old.get("url") == f["url"] and old.get("basis") == res["basis"]):
             r.setdefault("_d", {})["resolution"] = res
             n += 1
             print(f"  {f['id']}: resolution -> sponsor_release {f['date']}")
-        if f["id"] not in have:
-            summ = (f"{r.get('company') or f['t']} reported this readout on {f['date']}: “{f['head']}” ({f['when']}). "
-                    f"Per the company, “{f['quote']}”" + (f"; {f['extra']}." if f["extra"] else "."))
-            man["reported"].append({"id": f["id"], "t": f["t"], "drug": f["drug"], "reported_date": f["date"],
-                                    "outcome": f["outcome"], "summary": summ, "source_url": f["url"],
-                                    "guided_window": r["d"], "note": f"OMW {DAY}: Dec 31 guided-window check"})
+        summ = (f"{r.get('company') or f['t']} reported this readout on {f['date']}: “{f['head']}” ({f['when']}). "
+                f"Per the company, “{f['quote']}”" + (f"; {f['extra']}." if f["extra"] else "."))
+        ent = {"id": f["id"], "t": f["t"], "drug": f["drug"], "reported_date": f["date"],
+               "outcome": f["outcome"], "summary": summ, "source_url": f["url"],
+               "guided_window": r["d"], "note": f"OMW {DAY}: Dec 31 guided-window check"}
+        if f.get("after_close"):
+            ent["released_after_close"] = True
+        cur = next((m for m in man["reported"] if m["id"] == f["id"]), None)
+        if cur is None:
+            man["reported"].append(ent)
+            nm += 1
+        elif "Dec 31 guided-window check" in str(cur.get("note")) and {k: v for k, v in cur.items() if k != "note"} != {
+                k: v for k, v in ent.items() if k != "note"}:
+            cur.clear()
+            cur.update(ent)
             nm += 1
     if dry:
         print(f"--dry-run: {n} resolutions, {nm} reported")
