@@ -37,14 +37,15 @@ DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:SMMT FDA decision (CRL): Ivonescimab
 DESCRIPTION:Ivonescimab\, Summit Therapeutics Inc. (SMMT).\nFDA decision: C
- RL. Decision date on record: November 15\, 2026. The PDUFA goal date was N
- ovember 14\, 2026.\nSource for the decision: https://download.open.fda.gov
- /crl/CRL_BLA761524_20261113.pdf\nSource for the date: https://www.sec.gov/
- Archives/edgar/data/1599298/000159929826000006/a2026_prx0129xfdablaacce.ht
- m\npdufa.bio: https://www.pdufa.bio/fda-decision/SMMT-2026-11-15\nAll-day\
- , on the US Eastern date. Facts only\, not investment advice.
+ RL. The FDA acted on November 13\, 2026\; announced November 15\, 2026. Th
+ e PDUFA goal date was November 14\, 2026.\nSource for the decision: https:
+ //download.open.fda.gov/crl/CRL_BLA761524_20261113.pdf\nSource for the dat
+ e: https://www.sec.gov/Archives/edgar/data/1599298/000159929826000006/a202
+ 6_prx0129xfdablaacce.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/SM
+ MT-2026-11-16\nAll-day\, on the US Eastern date. Facts only\, not investme
+ nt advice.
 LAST-MODIFIED:20261117T192735Z
-URL:https://www.pdufa.bio/fda-decision/SMMT-2026-11-15
+URL:https://www.pdufa.bio/fda-decision/SMMT-2026-11-16
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

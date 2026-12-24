@@ -7672,5 +7672,9 @@
  "ovaprene-pivotal": {
   "name": "Ovaprene pivotal",
   "synonyms": []
+ },
+ "islatravir-lenacapavir": {
+  "name": "Islatravir/lenacapavir",
+  "synonyms": []
  }
 }

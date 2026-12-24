@@ -37,20 +37,20 @@ DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:BBIO FDA decision (Approved): BBP-418 (ribitol) - (FORTIFY)
 DESCRIPTION:BBP-418 (ribitol) - (FORTIFY)\, BridgeBio Pharma\, Inc. (BBIO).
- \nFDA decision: Approved. Decision date on record: November 23\, 2026. The
-  PDUFA goal date was November 27\, 2026.\nSource for the decision: https:/
- /www.sec.gov/Archives/edgar/data/1743881/000174388126000050/bbiowelgemdapd
- ufa-ex991.htm\nSource for the date: https://www.sec.gov/Archives/edgar/dat
- a/1743881/000174388126000026/bbio-20260630xex991.htm\npdufa.bio: https://w
- ww.pdufa.bio/fda-decision/BBIO-2026-11-23\nAll-day\, on the US Eastern dat
- e. Facts only\, not investment advice.
+ \nFDA decision: Approved. The FDA acted on November 23\, 2026. The PDUFA g
+ oal date was November 27\, 2026.\nSource for the decision: https://www.sec
+ .gov/Archives/edgar/data/1743881/000174388126000050/bbiowelgemdapdufa-ex99
+ 1.htm\nSource for the date: https://www.sec.gov/Archives/edgar/data/174388
+ 1/000174388126000026/bbio-20260630xex991.htm\npdufa.bio: https://www.pdufa
+ .bio/fda-decision/BBIO-2026-11-23\nAll-day\, on the US Eastern date. Facts
+  only\, not investment advice.
 LAST-MODIFIED:20261124T011702Z
 URL:https://www.pdufa.bio/fda-decision/BBIO-2026-11-23
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-c6f9a3e6f4d0250df4bc@pdufa.bio
-DTSTAMP:20261223T110027Z
+DTSTAMP:20261224T072643Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:BBIO PDUFA: Oral infigratinib - achondroplasia in children (PROPEL 
@@ -62,13 +62,13 @@ DESCRIPTION:Oral infigratinib - achondroplasia in children (PROPEL 3)\, Bri
  4036126039334/ef20083591_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pduf
  a/BBIO-infigratinib\nAll-day\, on the US Eastern date. Facts only\, not in
  vestment advice.
-LAST-MODIFIED:20261223T110027Z
+LAST-MODIFIED:20261224T072643Z
 URL:https://www.pdufa.bio/pdufa/BBIO-infigratinib
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-88b6b6b7674df8c5cd9e@pdufa.bio
-DTSTAMP:20261223T110027Z
+DTSTAMP:20261224T072643Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:BBIO PDUFA: Encaleret
@@ -78,7 +78,7 @@ DESCRIPTION:Encaleret\, BridgeBio Pharma\, Inc. (BBIO).\nFDA PDUFA goal dat
  ec.gov/Archives/edgar/data/1743881/000114036126029291/ef20078442_ex99-1.ht
  m\npdufa.bio: https://www.pdufa.bio/pdufa/BBIO-encaleret\nAll-day\, on the
   US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261223T110027Z
+LAST-MODIFIED:20261224T072643Z
 URL:https://www.pdufa.bio/pdufa/BBIO-encaleret
 TRANSP:TRANSPARENT
 END:VEVENT

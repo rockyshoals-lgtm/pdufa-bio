@@ -37,20 +37,20 @@ DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:COGT FDA decision (Approved): Bezuclastinib + sunitinib - (PEAK)
 DESCRIPTION:Bezuclastinib + sunitinib - (PEAK)\, Cogent Biosciences (COGT).
- \nFDA decision: Approved. Decision date on record: November 24\, 2026. The
-  PDUFA goal date was November 30\, 2026.\nSource for the decision: https:/
- /www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination
- -sunitinib-advanced-gastrointestinal-stromal-tumors\nSource for the date: 
- https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex
- 99_1.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/COGT-2026-11-24\nA
- ll-day\, on the US Eastern date. Facts only\, not investment advice.
+ \nFDA decision: Approved. The FDA acted on November 24\, 2026. The PDUFA g
+ oal date was November 30\, 2026.\nSource for the decision: https://www.fda
+ .gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitin
+ ib-advanced-gastrointestinal-stromal-tumors\nSource for the date: https://
+ www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm
+ \npdufa.bio: https://www.pdufa.bio/fda-decision/COGT-2026-11-24\nAll-day\,
+  on the US Eastern date. Facts only\, not investment advice.
 LAST-MODIFIED:20261125T041025Z
 URL:https://www.pdufa.bio/fda-decision/COGT-2026-11-24
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-0715f8fa9b9795553c8a@pdufa.bio
-DTSTAMP:20261223T110027Z
+DTSTAMP:20261224T072643Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:COGT PDUFA: Bezuclastinib (CGT9486) - (SUMMIT)
@@ -63,7 +63,7 @@ DESCRIPTION:Bezuclastinib (CGT9486) - (SUMMIT)\, Cogent Biosciences (COGT).
  15/cogt-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/COGT-bezuclasti
  nib-summit\nAll-day\, on the US Eastern date. Facts only\, not investment 
  advice.
-LAST-MODIFIED:20261223T110027Z
+LAST-MODIFIED:20261224T072643Z
 URL:https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -84,7 +84,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-0eddb389f35d296593ce@pdufa.bio
-DTSTAMP:20261223T110027Z
+DTSTAMP:20261224T072643Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:COGT PDUFA: Bezuclastinib - advanced systemic mastocytosis (AdvSM)
@@ -95,7 +95,7 @@ DESCRIPTION:Bezuclastinib - advanced systemic mastocytosis (AdvSM)\, Cogent
  19312526449926/cogt-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/COG
  T-bezuclastinib-advsm\nAll-day\, on the US Eastern date. Facts only\, not 
  investment advice.
-LAST-MODIFIED:20261223T110027Z
+LAST-MODIFIED:20261224T072643Z
 URL:https://www.pdufa.bio/pdufa/COGT-bezuclastinib-advsm
 TRANSP:TRANSPARENT
 END:VEVENT

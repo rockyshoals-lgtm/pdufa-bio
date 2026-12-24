@@ -38,15 +38,15 @@ DTEND;VALUE=DATE:20260923
 SUMMARY:MRK FDA decision (Approved): WINREVAIR (sotatercept-csrk) - (HYPERI
  ON)
 DESCRIPTION:WINREVAIR (sotatercept-csrk) - (HYPERION)\, Merck & Co.\, Inc. 
- (MRK).\nFDA decision: Approved. Decision date on record: September 22\, 20
- 26. The PDUFA goal date was September 21\, 2026.\nSource for the decision:
-  https://www.merck.com/news/u-s-fda-approves-update-to-the-label-for-winre
- vair-sotatercept-csrk-to-include-data-from-the-phase-3-hyperion-trial-eval
- uating-adults-recently-diagnosed-with-pulmonary-arterial-hypertensio/\nSou
- rce for the date: https://www.sec.gov/Archives/edgar/data/310158/000031015
- 826000212/mrk-20260630.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/
- MRK-2026-09-22\nAll-day\, on the US Eastern date. Facts only\, not investm
- ent advice.
+ (MRK).\nFDA decision: Approved. The FDA acted on September 21\, 2026\; ann
+ ounced September 22\, 2026. The PDUFA goal date was September 21\, 2026.\n
+ Source for the decision: https://www.merck.com/news/u-s-fda-approves-updat
+ e-to-the-label-for-winrevair-sotatercept-csrk-to-include-data-from-the-pha
+ se-3-hyperion-trial-evaluating-adults-recently-diagnosed-with-pulmonary-ar
+ terial-hypertensio/\nSource for the date: https://www.sec.gov/Archives/edg
+ ar/data/310158/000031015826000212/mrk-20260630.htm\npdufa.bio: https://www
+ .pdufa.bio/fda-decision/MRK-2026-09-22\nAll-day\, on the US Eastern date. 
+ Facts only\, not investment advice.
 LAST-MODIFIED:20260924T003034Z
 URL:https://www.pdufa.bio/fda-decision/MRK-2026-09-22
 TRANSP:TRANSPARENT
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-3df9a992b2d077f1525e@pdufa.bio
-DTSTAMP:20261223T110027Z
+DTSTAMP:20261224T072643Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:MRK PDUFA: ENFLONSIA (clesrovimab) - second RSV season (SMART)
@@ -100,13 +100,13 @@ DESCRIPTION:ENFLONSIA (clesrovimab) - second RSV season (SMART)\, Merck & C
  119825/tm2628203d1_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-
  enflonsia\nAll-day\, on the US Eastern date. Facts only\, not investment a
  dvice.
-LAST-MODIFIED:20261223T110027Z
+LAST-MODIFIED:20261224T072643Z
 URL:https://www.pdufa.bio/pdufa/MRK-enflonsia
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-0048a396935d36664ec9@pdufa.bio
-DTSTAMP:20261223T110027Z
+DTSTAMP:20261224T072643Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:MRK PDUFA: IDVYNSO - treatment-naive HIV-1 (P053) and 96-week data 
@@ -119,13 +119,13 @@ DESCRIPTION:IDVYNSO - treatment-naive HIV-1 (P053) and 96-week data (sNDAs)
  /310158/000110465926119825/tm2628203d1_ex99-1.htm\npdufa.bio: https://www.
  pdufa.bio/pdufa/MRK-idvynso\nAll-day\, on the US Eastern date. Facts only\
  , not investment advice.
-LAST-MODIFIED:20261223T110027Z
+LAST-MODIFIED:20261224T072643Z
 URL:https://www.pdufa.bio/pdufa/MRK-idvynso
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-6a9ba97f357b9582a028@pdufa.bio
-DTSTAMP:20261223T110027Z
+DTSTAMP:20261224T072643Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:MRK PDUFA: Sacituzumab tirumotecan (sac-TMT) - endometrial cancer (
@@ -137,13 +137,13 @@ DESCRIPTION:Sacituzumab tirumotecan (sac-TMT) - endometrial cancer (TroFuse
  s://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_
  ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-sac-tmt\nAll-day\, 
  on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261223T110027Z
+LAST-MODIFIED:20261224T072643Z
 URL:https://www.pdufa.bio/pdufa/MRK-sac-tmt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-07b8fb8fb1897928d971@pdufa.bio
-DTSTAMP:20261223T110027Z
+DTSTAMP:20261224T072643Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:MRK PDUFA: Intismeran autogene + KEYTRUDA - adjuvant melanoma (BLA\
@@ -157,13 +157,13 @@ DESCRIPTION:Intismeran autogene + KEYTRUDA - adjuvant melanoma (BLA\, prior
  truda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-
  iv-melanoma/\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-intismeran-melano
  ma\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261223T110027Z
+LAST-MODIFIED:20261224T072643Z
 URL:https://www.pdufa.bio/pdufa/MRK-intismeran-melanoma
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-2c3f73693afaf3db6511@pdufa.bio
-DTSTAMP:20261223T110027Z
+DTSTAMP:20261224T072643Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:MRK PDUFA: KEYTRUDA and KEYTRUDA QLEX monotherapy - dMMR advanced o
@@ -178,7 +178,7 @@ DESCRIPTION:KEYTRUDA and KEYTRUDA QLEX monotherapy - dMMR advanced or recur
  -certain-patien/\npdufa.bio: https://www.pdufa.bio/pdufa/MRK-keytruda-dmmr
  -endometrial\nAll-day\, on the US Eastern date. Facts only\, not investmen
  t advice.
-LAST-MODIFIED:20261223T110027Z
+LAST-MODIFIED:20261224T072643Z
 URL:https://www.pdufa.bio/pdufa/MRK-keytruda-dmmr-endometrial
 TRANSP:TRANSPARENT
 END:VEVENT

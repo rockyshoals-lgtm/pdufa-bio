@@ -38,14 +38,14 @@ DTEND;VALUE=DATE:20261020
 SUMMARY:GSK FDA decision (Approved): Jemperli (dostarlimab-gxly) - locally 
  advanced rectal cancer
 DESCRIPTION:Jemperli (dostarlimab-gxly) - locally advanced rectal cancer\, 
- GSK plc (GSK).\nFDA decision: Approved. Decision date on record: October 1
- 9\, 2026. The PDUFA goal date was February 2027.\nSource for the decision:
-  https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants
- -accelerated-approval-dostarlimab-locally-advanced-rectal-cancer\nSource f
- or the date: https://us.gsk.com/en-us/media/press-releases/jemperli-dostar
- limab-gxly-accepted-for-priority-review-by-the-us-fda/\npdufa.bio: https:/
- /www.pdufa.bio/fda-decision/GSK-2026-10-19\nAll-day\, on the US Eastern da
- te. Facts only\, not investment advice.
+ GSK plc (GSK).\nFDA decision: Approved. The FDA acted on October 19\, 2026
+ . The PDUFA goal date was February 2027.\nSource for the decision: https:/
+ /www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-acceler
+ ated-approval-dostarlimab-locally-advanced-rectal-cancer\nSource for the d
+ ate: https://us.gsk.com/en-us/media/press-releases/jemperli-dostarlimab-gx
+ ly-accepted-for-priority-review-by-the-us-fda/\npdufa.bio: https://www.pdu
+ fa.bio/fda-decision/GSK-2026-10-19\nAll-day\, on the US Eastern date. Fact
+ s only\, not investment advice.
 LAST-MODIFIED:20261020T053845Z
 URL:https://www.pdufa.bio/fda-decision/GSK-2026-10-19
 TRANSP:TRANSPARENT
@@ -58,13 +58,13 @@ DTEND;VALUE=DATE:20261021
 SUMMARY:GSK FDA decision (Approved): Hibsago (bepirovirsen) - chronic hepat
  itis B
 DESCRIPTION:Hibsago (bepirovirsen) - chronic hepatitis B\, GSK plc (GSK).\n
- FDA decision: Approved. Decision date on record: October 20\, 2026. The PD
- UFA goal date was October 26\, 2026.\nSource for the decision: https://www
- .fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chron
- ic-hepatitis-b-treatment\nSource for the date: https://www.sec.gov/Archive
- s/edgar/data/874015/000114036126029960/ef20078953_ex99-1.htm\npdufa.bio: h
- ttps://www.pdufa.bio/fda-decision/GSK-2026-10-20\nAll-day\, on the US East
- ern date. Facts only\, not investment advice.
+ FDA decision: Approved. The FDA acted on October 20\, 2026. The PDUFA goal
+  date was October 26\, 2026.\nSource for the decision: https://www.fda.gov
+ /news-events/press-announcements/fda-approves-first-its-kind-chronic-hepat
+ itis-b-treatment\nSource for the date: https://www.sec.gov/Archives/edgar/
+ data/874015/000114036126029960/ef20078953_ex99-1.htm\npdufa.bio: https://w
+ ww.pdufa.bio/fda-decision/GSK-2026-10-20\nAll-day\, on the US Eastern date
+ . Facts only\, not investment advice.
 LAST-MODIFIED:20261021T123310Z
 URL:https://www.pdufa.bio/fda-decision/GSK-2026-10-20
 TRANSP:TRANSPARENT
@@ -76,22 +76,21 @@ DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:GSK FDA decision (Approved): Neladalkib (NVL-655) - (ALKOVE-1)
 DESCRIPTION:Neladalkib (NVL-655) - (ALKOVE-1)\, GSK plc (GSK).\nFDA decisio
- n: Approved. Decision date on record: November 17\, 2026. The PDUFA goal d
- ate was November 27\, 2026.\nSource for the decision: https://www.fda.gov/
- drugs/cancer-approvals/fda-grants-accelerated-approval-neladalkib-previous
- ly-treated-locally-advanced-or-metastatic-alk\nSource for the date: https:
- //investors.nuvalent.com/2026-05-27-Nuvalent-Announces-Key-Program-and-Bus
- iness-Updates\,-Strengthening-Foundation-for-Global-Leadership-in-ROS1-and
- -ALK-positive-NSCLC\npdufa.bio: https://www.pdufa.bio/fda-decision/GSK-202
- 6-11-17\nAll-day\, on the US Eastern date. Facts only\, not investment adv
- ice.
+ n: Approved. The FDA acted on November 17\, 2026. The PDUFA goal date was 
+ November 27\, 2026.\nSource for the decision: https://www.fda.gov/drugs/ca
+ ncer-approvals/fda-grants-accelerated-approval-neladalkib-previously-treat
+ ed-locally-advanced-or-metastatic-alk\nSource for the date: https://invest
+ ors.nuvalent.com/2026-05-27-Nuvalent-Announces-Key-Program-and-Business-Up
+ dates\,-Strengthening-Foundation-for-Global-Leadership-in-ROS1-and-ALK-pos
+ itive-NSCLC\npdufa.bio: https://www.pdufa.bio/fda-decision/GSK-2026-11-17\
+ nAll-day\, on the US Eastern date. Facts only\, not investment advice.
 LAST-MODIFIED:20261117T210237Z
 URL:https://www.pdufa.bio/fda-decision/GSK-2026-11-17
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-5bf59c00141cff55203f@pdufa.bio
-DTSTAMP:20261223T110027Z
+DTSTAMP:20261224T072643Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:GSK PDUFA: Jideytro (zidesamtinib) - ROS1-positive NSCLC\, all adul
@@ -103,7 +102,7 @@ DESCRIPTION:Jideytro (zidesamtinib) - ROS1-positive NSCLC\, all adults (sND
  : https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0
  741f.htm\npdufa.bio: https://www.pdufa.bio/pdufa/GSK-jideytro\nAll-day\, o
  n the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261223T110027Z
+LAST-MODIFIED:20261224T072643Z
 URL:https://www.pdufa.bio/pdufa/GSK-jideytro
 TRANSP:TRANSPARENT
 END:VEVENT

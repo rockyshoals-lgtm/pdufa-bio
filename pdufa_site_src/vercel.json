@@ -3058,6 +3058,36 @@
    "permanent": true
   },
   {
+   "source": "/fda-decision/ALVO-2025-11-02",
+   "destination": "/fda-decision/ALVO-2025-11-03",
+   "permanent": true
+  },
+  {
+   "source": "/fda-decision/BIIB-2025-01-26",
+   "destination": "/fda-decision/BIIB-2025-01-27",
+   "permanent": true
+  },
+  {
+   "source": "/fda-decision/MRNA-2025-05-31",
+   "destination": "/fda-decision/MRNA-2025-06-02",
+   "permanent": true
+  },
+  {
+   "source": "/fda-decision/PHAR-2026-02-01",
+   "destination": "/fda-decision/PHAR-2026-02-02",
+   "permanent": true
+  },
+  {
+   "source": "/fda-decision/AZN-2026-10-21",
+   "destination": "/fda-decision/AZN-2026-10-22",
+   "permanent": true
+  },
+  {
+   "source": "/fda-decision/SMMT-2026-11-15",
+   "destination": "/fda-decision/SMMT-2026-11-16",
+   "permanent": true
+  },
+  {
    "source": "/drug/4d-150-4front-1",
    "destination": "/drug/4d-150",
    "permanent": true
@@ -5160,36 +5190,6 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
-   "permanent": true
-  },
-  {
-   "source": "/fda-decision/ALVO-2025-11-02",
-   "destination": "/fda-decision/ALVO-2025-11-03",
-   "permanent": true
-  },
-  {
-   "source": "/fda-decision/BIIB-2025-01-26",
-   "destination": "/fda-decision/BIIB-2025-01-27",
-   "permanent": true
-  },
-  {
-   "source": "/fda-decision/MRNA-2025-05-31",
-   "destination": "/fda-decision/MRNA-2025-06-02",
-   "permanent": true
-  },
-  {
-   "source": "/fda-decision/PHAR-2026-02-01",
-   "destination": "/fda-decision/PHAR-2026-02-02",
-   "permanent": true
-  },
-  {
-   "source": "/fda-decision/AZN-2026-10-21",
-   "destination": "/fda-decision/AZN-2026-10-22",
-   "permanent": true
-  },
-  {
-   "source": "/fda-decision/SMMT-2026-11-15",
-   "destination": "/fda-decision/SMMT-2026-11-16",
    "permanent": true
   }
  ],

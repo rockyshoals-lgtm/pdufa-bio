@@ -45,4 +45,19 @@ DESCRIPTION:Confirmed date. Area: Dermatology. Status: Reported. Primary so
 URL:https://www.pdufa.bio/ticker/ABSI
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:readout_absi_2027-12-31@pdufa.bio
+DTSTAMP:20261224T070406Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~ABSI Readout: ABS-201 HEADLINE Phase 1/2a full 26-week proof-of-co
+ ncept data
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Dermatology. Status: Guided. Primary sou
+ rce: https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/ex
+ hibit991-26x12x15pr.htm Source: pdufa.bio. Informational only\, not invest
+ ment advice.
+URL:https://www.pdufa.bio/ticker/ABSI
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

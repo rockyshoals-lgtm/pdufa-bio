@@ -38,13 +38,13 @@ DTEND;VALUE=DATE:20260828
 SUMMARY:GILD FDA decision (Approved): Bictegravir and Lenacapavir - (ARTIST
  RY-2)
 DESCRIPTION:Bictegravir and Lenacapavir - (ARTISTRY-2)\, Gilead Sciences\, 
- Inc. (GILD).\nFDA decision: Approved. Decision date on record: August 27\,
-  2026. The PDUFA goal date was August 27\, 2026.\nSource for the decision:
-  https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221443Orig1
- s000ltr.pdf\nSource for the date: https://www.sec.gov/Archives/edgar/data/
- 882095/000088209526000022/exhibit991earningspressrel.htm\npdufa.bio: https
- ://www.pdufa.bio/fda-decision/GILD-2026-08-27\nAll-day\, on the US Eastern
-  date. Facts only\, not investment advice.
+ Inc. (GILD).\nFDA decision: Approved. The FDA acted on August 27\, 2026. T
+ he PDUFA goal date was August 27\, 2026.\nSource for the decision: https:/
+ /www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221443Orig1s000ltr.
+ pdf\nSource for the date: https://www.sec.gov/Archives/edgar/data/882095/0
+ 00088209526000022/exhibit991earningspressrel.htm\npdufa.bio: https://www.p
+ dufa.bio/fda-decision/GILD-2026-08-27\nAll-day\, on the US Eastern date. F
+ acts only\, not investment advice.
 LAST-MODIFIED:20260829T053700Z
 URL:https://www.pdufa.bio/fda-decision/GILD-2026-08-27
 TRANSP:TRANSPARENT
@@ -56,16 +56,16 @@ DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:GILD FDA decision (Approved): Anito-cel (anitocabtagene autoleucel)
 DESCRIPTION:Anito-cel (anitocabtagene autoleucel)\, Gilead Sciences\, Inc. 
- (GILD).\nFDA decision: Approved. Decision date on record: December 21\, 20
- 26. The PDUFA goal date was December 23\, 2026.\nSource for the decision: 
- https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval
- -anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma\nApplic
- ation: BLA. Filed for: Relapsed or refractory multiple myeloma after three
-  or more prior lines of therapy.\nSource for the date: https://www.busines
- swire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-W
- ith-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/\npdufa.bio: https:
- //www.pdufa.bio/fda-decision/GILD-2026-12-21\nAll-day\, on the US Eastern 
- date. Facts only\, not investment advice.
+ (GILD).\nFDA decision: Approved. The FDA acted on December 21\, 2026. The 
+ PDUFA goal date was December 23\, 2026.\nSource for the decision: https://
+ www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitoca
+ btagene-autoleucel-relapsed-or-refractory-multiple-myeloma\nApplication: B
+ LA. Filed for: Relapsed or refractory multiple myeloma after three or more
+  prior lines of therapy.\nSource for the date: https://www.businesswire.co
+ m/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-
+ Data-Across-Pipeline-and-Portfolio-at-ASH-2026/\npdufa.bio: https://www.pd
+ ufa.bio/fda-decision/GILD-2026-12-21\nAll-day\, on the US Eastern date. Fa
+ cts only\, not investment advice.
 LAST-MODIFIED:20261223T034758Z
 URL:https://www.pdufa.bio/fda-decision/GILD-2026-12-21
 TRANSP:TRANSPARENT
@@ -179,7 +179,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-13c3d72ead094a0d08af@pdufa.bio
-DTSTAMP:20261223T110027Z
+DTSTAMP:20261224T072643Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:GILD PDUFA: Yeztugo (lenacapavir) once-weekly oral
@@ -190,13 +190,13 @@ DESCRIPTION:Yeztugo (lenacapavir) once-weekly oral\, Gilead Sciences\, Inc.
  ata/882095/000088209526000031/gild-20260630.htm\npdufa.bio: https://www.pd
  ufa.bio/pdufa/GILD-yeztugo\nAll-day\, on the US Eastern date. Facts only\,
   not investment advice.
-LAST-MODIFIED:20261223T110027Z
+LAST-MODIFIED:20261224T072643Z
 URL:https://www.pdufa.bio/pdufa/GILD-yeztugo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-567634ede6f3554b59da@pdufa.bio
-DTSTAMP:20261223T110027Z
+DTSTAMP:20261224T072643Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:GILD PDUFA: Biktarvy - HIV-1 in infants and children from 4 weeks (
@@ -211,8 +211,28 @@ DESCRIPTION:Biktarvy - HIV-1 in infants and children from 4 weeks (sNDA + t
  ablet-for-oral-suspension-formulation\npdufa.bio: https://www.pdufa.bio/pd
  ufa/GILD-biktarvy-pediatric\nAll-day\, on the US Eastern date. Facts only\
  , not investment advice.
-LAST-MODIFIED:20261223T110027Z
+LAST-MODIFIED:20261224T072643Z
 URL:https://www.pdufa.bio/pdufa/GILD-biktarvy-pediatric
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-782527a9aa2754abc3fe@pdufa.bio
+DTSTAMP:20261224T072643Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:GILD PDUFA: Islatravir/lenacapavir (ISL/LEN) once-weekly tablet - H
+ IV treatment\, virologically suppressed adults (NDA\; with Merck)
+DESCRIPTION:Islatravir/lenacapavir (ISL/LEN) once-weekly tablet - HIV treat
+ ment\, virologically suppressed adults (NDA\; with Merck)\, Gilead Science
+ s\, Inc. (GILD).\nFDA PDUFA goal date: July 25\, 2027.\nStatus: Upcoming.\
+ nApplication: NDA. Filed for: Treatment of HIV in adults who are virologic
+ ally suppressed.\nSource for the date: https://www.gilead.com/news/news-de
+ tails/2026/u-s--fda-accepts-and-ema-validates-applications-for-islatravirl
+ enacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment
+ -regimen\npdufa.bio: https://www.pdufa.bio/pdufa/GILD-islatravir-lenacapav
+ ir\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261224T072643Z
+URL:https://www.pdufa.bio/pdufa/GILD-islatravir-lenacapavir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

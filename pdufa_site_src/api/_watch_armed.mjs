@@ -1095,6 +1095,12 @@ export default {
    "st": "Upcoming",
    "url": "/pdufa/AQST-libervant"
   },
+  "pdufa_argx_2027-02-28": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/ARGX-efgartigimod-pediatric-gmg"
+  },
   "pdufa_arqt_2026-06-29": {
    "dcd": "2026-06-29",
    "oc": "Approved",
@@ -1370,6 +1376,12 @@ export default {
    "oc": "",
    "st": "Upcoming",
    "url": "/pdufa/GILD-biktarvy-pediatric"
+  },
+  "pdufa_gild_2027-07-25": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/GILD-islatravir-lenacapavir"
   },
   "pdufa_goss_2027-09-17": {
    "dcd": "",

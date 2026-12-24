@@ -1,11 +1,11 @@
 {
 "check": {
-"dated": 10082,
+"dated": 10088,
 "dated_bad": 15,
 "median_min": 5.0,
-"n": 3147
+"n": 3148
 },
-"fetched": "2026-12-23T17:33:14Z",
+"fetched": "2026-12-24T07:34:46Z",
 "rules_6k": 7,
 "rules_8k": 3,
 "rules_version": 4,
@@ -68921,6 +68921,74 @@
 "status": "results",
 "url": "https://www.sec.gov/Archives/edgar/data/1829635/000110465924044325/0001104659-24-044325-index.htm",
 "where": "8-K"
+}
+}
+},
+"RNTX": {
+"cik": 1420565,
+"filings": {
+"0001193125-24-096389": {
+"accepted_et": "2024-04-15 17:22",
+"filing_date": "2024-04-15",
+"form": "8-K",
+"items": "2.02,9.01",
+"period": "quarter ended December 31, 2023",
+"period_key": "2023Q4",
+"status": "results",
+"url": "https://www.sec.gov/Archives/edgar/data/1420565/000119312524096389/0001193125-24-096389-index.htm",
+"where": "8-K"
+},
+"0001193125-24-126425": {
+"accepted_et": "2024-05-01 08:40",
+"filing_date": "2024-05-01",
+"form": "8-K",
+"items": "2.02,8.01",
+"period": null,
+"period_key": null,
+"status": "not_results",
+"url": "https://www.sec.gov/Archives/edgar/data/1420565/000119312524126425/0001193125-24-126425-index.htm",
+"where": "8-K"
+},
+"0001193125-24-139510": {
+"accepted_et": "2024-05-15 17:16",
+"filing_date": "2024-05-15",
+"form": "8-K",
+"items": "2.02,9.01",
+"period": "quarter ended March 31, 2024",
+"period_key": "2024Q1",
+"status": "results",
+"url": "https://www.sec.gov/Archives/edgar/data/1420565/000119312524139510/0001193125-24-139510-index.htm",
+"where": "8-K"
+},
+"0001193125-24-200739": {
+"accepted_et": "2024-08-14 17:23",
+"filing_date": "2024-08-14",
+"form": "8-K",
+"items": "2.02,9.01",
+"period": "quarter ended June 30, 2024",
+"period_key": "2024Q2",
+"status": "results",
+"url": "https://www.sec.gov/Archives/edgar/data/1420565/000119312524200739/0001193125-24-200739-index.htm",
+"where": "8-K"
+},
+"0001193125-24-258568": {
+"accepted_et": "2024-11-14 16:08",
+"filing_date": "2024-11-14",
+"form": "8-K",
+"items": "2.02,9.01",
+"period": "quarter ended September 30, 2024",
+"period_key": "2024Q3",
+"status": "results",
+"url": "https://www.sec.gov/Archives/edgar/data/1420565/000119312524258568/0001193125-24-258568-index.htm",
+"where": "8-K"
+},
+"0001193125-25-120824": {
+"accepted_et": "2025-05-15 16:18",
+"filing_date": "2025-05-15",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1420565/000119312525120824/0001193125-25-120824-index.htm"
 }
 }
 },

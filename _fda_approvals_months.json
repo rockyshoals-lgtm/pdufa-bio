@@ -18900,6 +18900,31 @@
 ]
 },
 {
+"app": "NDA210854",
+"brand": "Xofluza",
+"generic": "baloxavir marboxil",
+"sponsor": "Genentech Inc",
+"kind": "efficacy supplement",
+"sub": "SUPPL-27",
+"class": "Efficacy",
+"date": "2026-12-17",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210854Orig1s027;%20214410Orig1s010ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210854s027lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "40MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "80MG"
+}
+]
+},
+{
 "app": "NDA214410",
 "brand": "Xofluza",
 "generic": "baloxavir marboxil",
@@ -18926,31 +18951,6 @@
 "form": "FOR SUSPENSION",
 "route": "ORAL",
 "strength": "2MG/ML"
-}
-]
-},
-{
-"app": "NDA210854",
-"brand": "Xofluza",
-"generic": "baloxavir marboxil",
-"sponsor": "Genentech Inc",
-"kind": "efficacy supplement",
-"sub": "SUPPL-27",
-"class": "Efficacy",
-"date": "2026-12-17",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210854Orig1s027;%20214410Orig1s010ltr.pdf",
-"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210854s027lbl.pdf",
-"priority": "STANDARD",
-"products": [
-{
-"form": "TABLET",
-"route": "ORAL",
-"strength": "40MG"
-},
-{
-"form": "TABLET",
-"route": "ORAL",
-"strength": "80MG"
 }
 ]
 },

@@ -44,4 +44,25 @@ DESCRIPTION:Confirmed date. Area: CNS. Status: Reported. Primary source: ht
 URL:https://www.pdufa.bio/ticker/ARGX
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-cf6c22220d8f683ea7e9@pdufa.bio
+DTSTAMP:20261224T063316Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:~ARGX PDUFA: Efgartigimod (VYVGART and VYVGART Hytrulo) - pediatric
+  generalized myasthenia gravis (sBLA)
+DESCRIPTION:Efgartigimod (VYVGART and VYVGART Hytrulo) - pediatric generali
+ zed myasthenia gravis (sBLA)\, argenx SE (ARGX).\nFDA PDUFA goal date: Feb
+ ruary 2027. The FDA goal date is known only to the month\, so this entry s
+ pans the whole month rather than claiming a day.\nStatus: Upcoming.\nAppli
+ cation: sBLA. Filed for: Pediatric generalized myasthenia gravis (gMG).\nS
+ ource for the date: https://www.globenewswire.com/news-release/2026/10/22/
+ 3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provi
+ des-business-update.html\npdufa.bio: https://www.pdufa.bio/pdufa/ARGX-efga
+ rtigimod-pediatric-gmg\nAll-day\, on the US Eastern date. Facts only\, not
+  investment advice.
+LAST-MODIFIED:20261224T063316Z
+URL:https://www.pdufa.bio/pdufa/ARGX-efgartigimod-pediatric-gmg
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
