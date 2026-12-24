@@ -2691,6 +2691,20 @@
   },
   {
    "date": "2026-12-24",
+   "page": "/research/conference-runup",
+   "was": "The conference run-up study published medians and a tier mix by company size (for example nano-caps at a median of −7.86%, n=108), and every /conference page carried a by-size block, from point-in-time market caps whose share counts mixed shares outstanding with shares issued: Merck's quarter-end issued count of 3,577,103,522, which includes treasury shares, against about 2.5 billion outstanding put Merck at $311.9 billion in place of about $216.7 billion on October 24, 2025. The same share-count file also held a few filing scale errors and ADS counts beside ordinary-share counts.",
+   "now": "Every figure of the study that rests on company size is held: the tier table, the tier mix, the tier answer in the FAQ, the size blocks on the /conference pages and the tier column of both CSV downloads. They return once sizes are re-measured from shares outstanding only and checked. The study's figures that do not use size (overall, by year, by conference) are unchanged.",
+   "source": "SEC XBRL company facts for Merck & Co. (CIK 310158): CommonStockSharesIssued 3,577,103,522 at September 30, 2025; dei EntityCommonStockSharesOutstanding about 2.5 billion on the 10-Q cover: https://data.sec.gov/api/xbrl/companyfacts/CIK0000310158.json"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/research/conference-runup",
+   "was": "The study said it computes market cap \"as of the day of each presentation\".",
+   "now": "It says what the code does: market cap as of the last trading day before each row's anchor day (the share count on or before that day times that close, split-unadjusted).",
+   "source": "rebuild_conference_study.py (raw_price uses the last close before the anchor day)"
+  },
+  {
+   "date": "2026-12-24",
    "page": "/fda-decision (AstraZeneca, 2025-26)",
    "was": "Seventeen AstraZeneca decision pages (January 17, 2025 to June 12, 2026) showed price charts and 120-day run-ups, and eight of them (through December 15, 2025) showed a decision-day move, built from the chart's saved daily closes for days before February 2, 2026, when AstraZeneca's ordinary shares began trading on the NYSE. Those saved closes move up and down on alternating days far more than other large drugmakers' closes and do not match the closes recorded for the same days from a second source (for example 169.12 against 167.66 on October 16, 2025).",
    "now": "Those charts, run-ups and day moves are held until AstraZeneca's saved closes before February 2, 2026 match a second source. The run-up study's own AstraZeneca figures, the AZN ticker page's run-up box and the API run-up summaries come from the second source, match it to the decimal, and are unchanged. Decision pages from September 2026 on, whose windows start after that date, are unchanged.",

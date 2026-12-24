@@ -1577,10 +1577,19 @@ jobs:
       - name: "Hold by-size figures while company sizes are re-measured (_size_hold.json)"
         run: python hold_size_figures.py
 
+      # 2026-12-24 (upkeep red team): the conference run-up study's point-in-time sizes came from a share-count cache
+      # that mixed shares issued with shares outstanding (Merck $311.9B in place of ~$216.7B), with XBRL scale errors and
+      # ADS counts. While _conference_size_hold.json says held, the study's by-size table, tier mix, tier FAQ, the tier
+      # columns of its CSVs and the "By company size" blocks on /conference/* are taken down. After every conference
+      # writer (build_conference_pages, build_conference_runup_module, augment_conference_study,
+      # conference_runup_added). Guard: tests/test_conference_size_held.py.
+      - name: "Hold the conference study's by-size figures (_conference_size_hold.json)"
+        run: python hold_conference_size_figures.py
+
       # 2026-12-24 (OMW): saved closes held before a date (_price_hold.json). AstraZeneca's FMP closes before its NYSE
-      # listing of ordinary shares (Feb 2, 2026) are on the ordinary-share basis and noisy, so its decision-page charts,
-      # run-up and day-move figures built from them, the /ticker/AZN run-up box and the API run-up summary are taken
-      # down. After every page writer. Guard: tests/test_price_figures_held.py.
+      # listing of ordinary shares (Feb 2, 2026) are noisy and do not match the Polygon closes on file, so its
+      # decision-page charts and the run-up and day-move figures built from them are taken down (the run-up study's own
+      # figures match Polygon and stay). After every page writer. Guard: tests/test_price_figures_held.py.
       - name: "Hold chart and move figures built from held closes (_price_hold.json)"
         run: python hold_price_figures.py
 

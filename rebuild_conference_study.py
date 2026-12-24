@@ -14,8 +14,8 @@ WHY NOT JUST APPEND:
   So we throw away every crawler-derived row and re-derive them from the fixed output, keeping
   only the curated v2 base. Slower, but it cannot double-count.
 
-Cap tier is POINT-IN-TIME (SEC shares outstanding at the presentation date x the split-UNADJUSTED
-close). Today's market cap would be a look-ahead error, and split-adjusted prices against
+Cap tier is POINT-IN-TIME (SEC shares outstanding on or before the anchor day x the split-UNADJUSTED
+close of the last trading day before the anchor day). Today's market cap would be a look-ahead error, and split-adjusted prices against
 as-reported share counts overstate historical caps by the split factor (~208 reverse splits here).
 """
 import os, sys, json, time, argparse, datetime as dt
@@ -28,7 +28,7 @@ UA = {'User-Agent': 'pdufa.bio research contact@pdufa.bio'}
 YF = {'User-Agent': 'Mozilla/5.0'}
 BASE = os.path.join(HERE, 'conf_study', 'conference_runup_FULL_v2.csv')   # curated, pre-crawler
 OUT  = os.path.join(HERE, 'conf_study', 'conference_runup_FULL_v5.csv')
-SHCACHE = os.path.join(HERE, 'conf_study', 'sec_shares_outstanding.json')
+SHCACHE = os.path.join(HERE, 'conf_study', 'sec_shares_outstanding_v2.json')   # outstanding tags only
 
 def series(tk):
     p1 = int(dt.datetime(2016,1,1).timestamp()); p2 = int(time.time())
@@ -49,7 +49,12 @@ def series(tk):
             else: break
     return tk, None
 
-TAGS = ['EntityCommonStockSharesOutstanding','CommonStockSharesOutstanding','CommonStockSharesIssued']
+# 2026-12-24 (upkeep red team): CommonStockSharesIssued is NOT shares outstanding (it counts treasury shares): Merck's
+# quarter-end issued count of 3,577,103,522 against ~2.5B outstanding put it at $311.9B in place of ~$216.7B. Only the
+# two outstanding tags are read, and the cache was renamed so the old mixed cache (sec_shares_outstanding.json) is never
+# read again. Do not reuse this share-count code anywhere (the run-up size rebuild included) without this fix; the cache
+# still needs checks for XBRL scale errors and ADS-versus-ordinary counts before any tier is published.
+TAGS = ['EntityCommonStockSharesOutstanding','CommonStockSharesOutstanding']
 def shares(tk, t2c, cache):
     if tk in cache: return tk, cache[tk]
     cik = t2c.get(tk)
