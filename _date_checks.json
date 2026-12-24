@@ -362,11 +362,12 @@
    }
   },
   "pdufa_arqt_2027-02-23": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/0001787306/000178730626000056/pressreleaseex991q32026.htm",
-   "by": "red team 2026-11-17",
-   "note": "Aug 5 2026 Q2 release supports the date ('...with a Prescription Drug User Fee Act (PDUFA) target action date of February 23, 2027.'). Q3 2026 release (dated Nov 4 2026) restates 'The FDA has set a ta"
+   "source": "https://finviz.com/news/422612/arcutis-presents-new-caregiver-reported-outcomes-data-supporting-zoryve-roflumilast-cream-005-for-mild-to-moderate-atopic-dermatitis-in-infants-down-to-3-months-at-the-acaai-annual-scientific-meeting",
+   "by": "manual",
+   "note": "Arcutis release, Nov 13, 2026: infant sNDA under review with PDUFA target action date February 23, 2027.",
+   "sig": "ef4196a2b0249d70"
   },
   "pdufa_cgem_2027-02-27": {
    "checked": "2026-12-18",
@@ -490,11 +491,12 @@
    "sig": "15626b8fb0b8317e"
   },
   "pdufa_apmd_2027-02-28": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526385355/apmd-ex99_1.htm",
-   "by": "red team 2026-11-17",
-   "note": "Cited 2026-09-08 release states 'The FDA has assigned a Prescription Drug User Fee Act (“PDUFA”) target action date of February 28, 2027.' (row quote is the headline wording). Newer Apnimed Q3 release"
+   "source": "https://biospace.com/press-releases/apnimed-reports-third-quarter-2026-financial-results-and-provides-corporate-update",
+   "by": "manual",
+   "note": "Apnimed Q3 release, Nov 16, 2026: PDUFA goal date February 28, 2027; NDA remains under review; no AdCom or extension stated.",
+   "sig": "6d524171c991c2bc"
   },
   "pdufa_axsm_2027-05-01": {
    "checked": "2026-12-18",
