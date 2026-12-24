@@ -504,6 +504,7 @@ jobs:
       - name: "CRL facts (/crl/facts) and the Capricor CRL case (/crl/capricor-deramiocel)"
         run: |
           python build_crl_facts.py
+          python inject_learn_crl_facts.py   # 2026-12-24: /learn/what-is-a-crl quotes /crl/facts' counts (_crl_facts_summary.json)
           python build_crl_capricor.py
           python build_crl_companies.py   # 2026-11-22: /crl/companies and /crl/company/<slug>, every letter by company
           python build_crl_offices.py     # 2026-11-22: /crl/offices, the FDA division and office each letter's signature names

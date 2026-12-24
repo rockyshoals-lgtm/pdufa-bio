@@ -72,6 +72,17 @@ def main():
                      r"(?: \(\d+ (?:still pending|with no decision yet|awaiting a decision), \d+ (?:already )?decided(?:, \d+ withdrawn)?\))?",
                      lambda m: (f"currently tracks {n} FDA PDUFA decision{'s' if n != 1 else ''} with "
                                 f"date{'s' if n != 1 else ''} in {m.group(1)}{split}"), new)
+        # 2026-12-24 (SEO thread): the tracked AI question "upcoming PDUFA dates this month" is answered by the count,
+        # which sat in a chip after the intro; the intro now opens with it. Same numbers as the title and the chip.
+        lead = (f"{n} FDA PDUFA date{'s' if n != 1 else ''} fall{'' if n != 1 else 's'} in {mname} {year}"
+                + (f": {parts}" if parts else "") + ".")
+        if "<!--MCNT:B-->" in new:
+            new = re.sub(r"<!--MCNT:B-->.*?<!--MCNT:E-->", lambda m: f"<!--MCNT:B-->{lead}<!--MCNT:E--> ", new, count=1,
+                         flags=re.S)
+        else:
+            new = re.sub(r'(<div class="sub">)(PDUFA target dates for [A-Z][a-z]+ \d{4}, each row linked to its primary '
+                         r'source\.)', lambda m: f"{m.group(1)}<!--MCNT:B-->{lead}<!--MCNT:E--> {m.group(2)}", new, count=1)
+        new = re.sub(r"<!--MCNT:E-->  ", "<!--MCNT:E--> ", new)
         if new != doc:
             changed += 1
             if not a.dry_run:
