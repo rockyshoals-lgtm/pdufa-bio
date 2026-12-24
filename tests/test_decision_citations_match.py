@@ -27,7 +27,7 @@ THE INVARIANTS, on every /fda-decision/ page:
 
 Plants (each must FAIL): PLANT=cik (MRK page cites Pfizer's CIK), PLANT=letter (FBIO CRL page cites its approval
 letter), PLANT=crl_day (ALDX-2025-04-03 cites the March 2026 CRL),
-PLANT=release (PHAR-2026-02-01 cites a May release), PLANT=drug (a study page loses its drug row),
+PLANT=release (PHAR-2026-02-02 cites a May release), PLANT=drug (a study page loses its drug row),
 PLANT=crl_other (ALDX-2025-04-03 cites Amneal's CRL of the same day), PLANT=letter_other (SNY cites Eton's approval
 letter of the same year), PLANT=styled (a CRL page on the styled template cites an approval letter),
 PLANT=drug_wrong (SNY's Drug row says venglustat).
@@ -255,7 +255,7 @@ def plant(pages, study, which):
         s = "ALDX-2025-04-03"
         pages[s] = pages[s].replace("CRL_NDA216442_20250402.pdf", "CRL_NDA216442_20260316.pdf")
     elif which == "release":
-        s = "PHAR-2026-02-01"
+        s = "PHAR-2026-02-02"
         pages[s] = pages[s].replace("globenewswire.com/news-release/2026/02/01/", "globenewswire.com/news-release/2026/05/05/")
     elif which == "drug":
         s = "MIST-2025-03-28"
