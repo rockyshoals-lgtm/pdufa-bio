@@ -203,8 +203,16 @@ def event(r, kind, today, uid_, partners=()):
         # given "The PDUFA goal date was December 11" -- its announcement day. Say no goal date is on record.
         # 2026-12-11 (red team): a decision known only from the sponsor's announcement (decision_date_unsourced)
         # must not read as the FDA's action day
+        # 2026-12-24 (OMW): where the row holds the FDA's own day, name it; the event's day is the announcement. The
+        # Summit CRL read "Decision date on record: November 15" (Summit's Sunday release) though the FDA's letter is
+        # dated November 13.
+        fad = str(dd.get("fda_action_date") or "")[:10]
         day_txt = (f"Announced on {human_day(when)}; the FDA's action day is not in a public FDA record."
-                   if dd.get("decision_date_unsourced") else f"Decision date on record: {human_day(when)}.")
+                   if dd.get("decision_date_unsourced") else
+                   f"The FDA acted on {human_day(fad)}; announced {human_day(when)}."
+                   if DAY.match(fad) and fad != when else
+                   f"The FDA acted on {human_day(when)}." if DAY.match(fad) else
+                   f"Decision date on record: {human_day(when)}.")
         notes.append(f"FDA decision: {r.get('oc')}{caveat}. {day_txt} "
                      + ("No PDUFA goal date is on record." if dd.get("goal_unsourced")
                         else f"The PDUFA goal date was {goal}."))
