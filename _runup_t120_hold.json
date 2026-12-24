@@ -1,0 +1,8 @@
+{
+ "_note": "Run-up study rows whose T-120 figures are held: add_t120_baseline.py and backfill_runup_blanks.py leave their T-120 cells blank, and their pages show no 120-day run-up, until a re-measure from one series of record matches. Remove a key once re-measured.",
+ "since": "2026-12-24",
+ "rows": {
+  "IPSEY|2025-03-26": "stored T-120 run-up +3.8% (peak +13.1%) is 8.8 points from a recompute on FMP's saved closes (-5.0%); the series behind the stored figure is not on file",
+  "RHHBY|2025-02-04": "stored T-120 run-up -0.4% (peak +7.2%) is 1.7 points from a recompute on FMP's saved closes (-2.1%); the series behind the stored figure is not on file"
+ }
+}

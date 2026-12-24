@@ -68,6 +68,12 @@ def bars(t, start, end):
 def held(tk, d):
     """2026-12-24 (OMW): a T-120 window reaching into a ticker's held closes (_price_hold.json) stays blank."""
     try:
+        rows = json.load(open(os.path.join(HERE, "_runup_t120_hold.json"), encoding="utf-8")).get("rows") or {}
+    except (OSError, ValueError):
+        rows = {}
+    if f"{(tk or '').strip().upper()}|{(d or '')[:10]}" in rows:
+        return True               # a single row held until re-measured (_runup_t120_hold.json)
+    try:
         from hold_price_figures import t120_window_held
     except ImportError:
         return False
