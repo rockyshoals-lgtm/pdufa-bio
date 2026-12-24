@@ -5156,6 +5156,26 @@
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
    "permanent": true
+  },
+  {
+   "source": "/fda-decision/ALVO-2025-11-02",
+   "destination": "/fda-decision/ALVO-2025-11-03",
+   "permanent": true
+  },
+  {
+   "source": "/fda-decision/BIIB-2025-01-26",
+   "destination": "/fda-decision/BIIB-2025-01-27",
+   "permanent": true
+  },
+  {
+   "source": "/fda-decision/MRNA-2025-05-31",
+   "destination": "/fda-decision/MRNA-2025-06-02",
+   "permanent": true
+  },
+  {
+   "source": "/fda-decision/PHAR-2026-02-01",
+   "destination": "/fda-decision/PHAR-2026-02-02",
+   "permanent": true
   }
  ],
  "headers": [
