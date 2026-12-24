@@ -2594,7 +2594,7 @@
   {
    "page": "/drug/revumenib",
    "was": "The title, opening, description and questions named the drug \"revumenib (pre-emptive therapy)\", the use studied in a trial.",
-   "now": "The title, opening, description and questions name it Revuforj (revumenib), the brand on its FDA approval. The page's heading and record rows keep the name of the tracked program.",
+   "now": "The title, opening, description and questions name it with Revuforj, the brand on its FDA approval, as \"revumenib (Revuforj)\". The heading and About section read the same since a later fix the same day; the record rows keep the names of the tracked trials.",
    "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib).",
    "date": "2026-12-24"
   },
@@ -2623,7 +2623,7 @@
    "date": "2026-12-24",
    "page": "/drug/revumenib",
    "was": "The heading and About section still named the drug \"revumenib (pre-emptive therapy)\", a use studied in a trial after transplant.",
-   "now": "They read \"revumenib (Revuforj)\". The FDA approved revumenib as Revuforj.",
+   "now": "They read \"revumenib (Revuforj)\", as the title, opening, description and questions do. The FDA approved revumenib as Revuforj.",
    "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib)."
   },
   {
