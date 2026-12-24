@@ -2599,6 +2599,34 @@
    "date": "2026-12-24"
   },
   {
+   "date": "2026-12-24",
+   "page": "/fda-decision/ACAD-2025-12-12",
+   "was": "The Announced line said \"2025-12-12 (Acadia release; no time printed)\", and the chart called December 12 the \"move day\".",
+   "now": "Acadia's release was published at 8:00 AM ET on December 12, 2025, before the US open, so the December 12 move includes the news. The Announced line gives that time, and the chart marks December 12 as the announcement day. The FDA's action day stays December 11, 2025.",
+   "source": "https://www.financialcontent.com/article/bizwire-2025-12-12-acadia-pharmaceuticals-announces-fda-approval-of-daybue-stix-trofinetide-for-oral-solution-a-new-powder-formulation-of-trofinetide-for-the-treatment-of-rett-syndrome"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/AMRX-2025-12-23",
+   "was": "The market-cap tier read \"Micro\".",
+   "now": "It reads \"Mid\". Amneal had 314,362,920 Class A shares outstanding on October 31, 2025 (10-Q cover page), which at the December 22, 2025 close of $12.82 is about $4.0 billion, in the $2 billion to $10 billion band.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1723128/000172312825000062/amrx-20250930.htm"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/drug/bictegravir",
+   "was": "The questions said \"Bictegravir is FDA-approved for HIV (approved Aug 27, 2026)\" and \"The FDA approved an application for Bictegravir on Aug 27, 2026\", as if that were bictegravir's first approval.",
+   "now": "They name the product the FDA approved that day, Bixlenvo (bictegravir and lenacapavir), and say that other approved products containing bictegravir are not tracked on the page.",
+   "source": "https://gilead.com/news/news-details/2026/u-s--fda-approves-gileads-bixlenvo-a-new-once-daily-single-tablet-option-for-virologically-suppressed-adults-with-hiv-including-those-on-complex-regimens"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/drug/revumenib",
+   "was": "The heading and About section still named the drug \"revumenib (pre-emptive therapy)\", a use studied in a trial after transplant.",
+   "now": "They read \"revumenib (Revuforj)\". The FDA approved revumenib as Revuforj.",
+   "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib)."
+  },
+  {
    "page": "/drug/anktiva",
    "was": "The About section said \"FDA approval tracked on pdufa.bio: adults with BCG-unresponsive non-muscle invasive bladder cancer, in combination with BCG; now includes high-grade papillary-only tumors as well as CIS with or without papillary tumors (approved Oct 14, 2026)\", under an opening that says the FDA approved a supplemental application that day. ANKTIVA was first approved on April 22, 2024.",
    "now": "The About section says the FDA approved a supplemental application on Oct 14, 2026, with no use, as the opening does; the label's section 1 does not list papillary-only disease separately. On the other drug pages whose latest approval Drugs@FDA lists as a supplement, that use stays where the drug's current FDA label lists it, without the supplement's day or notes tying it to the supplement (Myqorzo's oHCM, first approved Dec 19, 2025; Gazyva's lupus; Jaypirca's untreated CLL; and 22 more), and is left out where the label's section 1 does not say what our record said (Igalmi, Joenja, Tryngolza, Winrevair).",
@@ -2609,7 +2637,7 @@
    "page": "/drug/yeztugo",
    "was": "The question \"What is Yeztugo (lenacapavir) used for?\" answered that it is under FDA review for HIV pre-exposure prophylaxis (PrEP), though the FDA approved Yeztugo on Jun 18, 2025; the application under review is a supplement.",
    "now": "The answer says Yeztugo is FDA-approved (most recently on Jun 18, 2025) and has an application under FDA review for PrEP. 20 other drug pages with an approval and a pending application (Keytruda, Redemplo, Enflonsia among them) now say \"has an application under FDA review for\" in place of \"is under FDA review for\".",
-   "source": "Drugs@FDA, Yeztugo (NDA 220018 and 220020) approval of Jun 18, 2025; Gilead Q3 2026 10-Q (pending PrEP application, goal date Feb 2, 2027).",
+   "source": "Drugs@FDA, Yeztugo (NDA 220018 and 220020) approval of Jun 18, 2025; Gilead release, June 15, 2026 (FDA accepted the sNDA for once-weekly oral Yeztugo for PrEP; PDUFA action date February 2, 2027): https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-gileads-application-for-investigational-once-weekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-prevention",
    "date": "2026-12-24"
   }
  ],
