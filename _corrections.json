@@ -1960,6 +1960,20 @@
    "was": "A decision page for the Ultomiris IgA nephropathy approval dated October 21, 2026, the FDA's day, which said AstraZeneca announced it the same day and measured the share move on October 21.",
    "now": "The FDA approved Ultomiris for IgA nephropathy on October 21, 2026 (Drugs@FDA, BLA 761108 S-046). AstraZeneca announced it in a release dated October 22, 2026, filed as a 6-K at 7:10 AM ET that day. The decision now has its page on October 22, the first day AstraZeneca's shares traded on the news, and its decision-day move is measured that day. The page is retired and redirects to /fda-decision/AZN-2026-10-22.",
    "source": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009093/a9580z.htm"
+  },
+  {
+   "page": "/ticker/ACET",
+   "was": "Two Adicet prula-cel readout rows still expected 12-month follow-up data in the first quarter of 2027 and systemic sclerosis data in the second quarter of 2027 after Adicet said on December 16, 2026 that it will suspend clinical development of prula-cel.",
+   "now": "Removed from the upcoming readouts. Adicet's 8-K of December 16, 2026 says it will suspend clinical development of prula-cel and ADI-212 and seek strategic partners for both; it gives no prula-cel data timing.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/ticker/ACIU",
+   "was": "The AC Immune ACI-19764 Phase 1b readout (cohort with elevated cardiovascular risk) was shown for the first half of 2027, from AC Immune's November 4, 2026 update.",
+   "now": "Shown for 2027. AC Immune's December 10, 2026 release, announcing the license of ACI-19764 (now KPL-630) to Kiniksa, says the Phase 1b cohort is ongoing \"with data expected in 2027\".",
+   "source": "https://www.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html",
+   "date": "2026-12-24"
   }
  ],
  "legacy": [

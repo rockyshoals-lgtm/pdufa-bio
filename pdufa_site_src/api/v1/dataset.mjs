@@ -37903,84 +37903,6 @@ export default [
   }
  },
  {
-  "id": "readout_acet_2027-03-31",
-  "t": "ACET",
-  "company": "Adicet Bio, Inc.",
-  "d": "2027-03-31",
-  "dp": "quarter",
-  "name": "prula-cel (ADI-001) Phase 1 12-month follow-up data from ~22 patients (plus regulatory…",
-  "type": "Readout",
-  "ta": "Immunology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
-  "ua": "2026-11-26T23:19:37Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "systemic lupus erythematosus with or without lupus nephritis",
-   "market_cap_usd": null,
-   "program": "prula-cel (ADI-001)",
-   "trial": "Phase 1",
-   "guided_precision": "quarter",
-   "guided_window": "2027-Q1",
-   "guided_label": "first quarter of 2027",
-   "guided_form": "8-K",
-   "guided_filed": "2026-11-05",
-   "guidance_text": "additional 12-month follow-up data from approximately 22 patients in the first quarter of 2027",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
-   "source": "company guidance (SEC filing)",
-   "readout_described": "12-month follow-up data from ~22 patients (plus regulatory update)",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Adicet EX-99.1 (2026-11-05): CEO quote '...we look forward to providing a regulatory update and additional 12-month follow-up data from approximately 22 patients in the first quarter of 2027' - quote verbatim substring; prula-cel in SLE +/- LN.",
-   "date_history": [
-    {
-     "date": "2027-03-31",
-     "note": "created 2026-11-26 from the company's own statement (8-K 2026-11-05)"
-    }
-   ],
-   "ta_basis": "Sponsor SEC filing: indication stated as systemic lupus erythematosus with or without lupus nephritis"
-  },
-  "dm": "2027-03"
- },
- {
-  "id": "readout_acet_2027-06-30",
-  "t": "ACET",
-  "company": "Adicet Bio, Inc.",
-  "d": "2027-06-30",
-  "dp": "quarter",
-  "name": "prula-cel (ADI-001) Phase 1 (SSc cohort) Phase 1 clinical data in SSc",
-  "type": "Readout",
-  "ta": "Immunology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
-  "ua": "2026-11-26T23:19:37Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "systemic sclerosis",
-   "market_cap_usd": null,
-   "program": "prula-cel (ADI-001)",
-   "trial": "Phase 1 (SSc cohort)",
-   "guided_precision": "quarter",
-   "guided_window": "2027-Q2",
-   "guided_label": "second quarter of 2027",
-   "guided_form": "8-K",
-   "guided_filed": "2026-11-05",
-   "guidance_text": "The Company expects to report clinical data evaluating prula-cel in SSc in the second quarter of 2027.",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
-   "source": "company guidance (SEC filing)",
-   "readout_described": "Phase 1 clinical data in SSc",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same EX-99.1: 'The Company expects to report clinical data evaluating prula-cel in SSc in the second quarter of 2027.' verbatim.",
-   "date_history": [
-    {
-     "date": "2027-06-30",
-     "note": "created 2026-11-26 from the company's own statement (8-K 2026-11-05)"
-    }
-   ],
-   "ta_basis": "Sponsor SEC filing: indication stated as systemic sclerosis"
-  },
-  "dm": "2027-06"
- },
- {
   "id": "readout_crvo_2027-03-31",
   "t": "CRVO",
   "company": "CervoMed Inc.",
@@ -39336,35 +39258,40 @@ export default [
   "id": "readout_aciu_2027-06-30",
   "t": "ACIU",
   "company": "AC Immune SA",
-  "d": "2027-06-30",
+  "d": "2027-12-31",
   "dp": "year",
-  "name": "ACI-19764 Phase 1b Initial results from Phase 1b trial in patient cohort with elevated…",
+  "name": "ACI-19764 (KPL-630) Phase 1b Data from Phase 1b cohort with elevated cardiovascular risk",
   "type": "Readout",
   "ta": "Cardiovascular",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000027/aciu-ex99d1.htm",
-  "ua": "2026-11-27T00:25:55Z",
+  "url": "https://www.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html",
+  "ua": "2026-12-24T06:15:31Z",
   "_d": {
    "nct_id": null,
    "indication": "cardiovascular disease risk (elevated hsCRP)",
    "market_cap_usd": null,
-   "program": "ACI-19764",
+   "program": "ACI-19764 (KPL-630)",
    "trial": "Phase 1b",
-   "guided_precision": "half",
-   "guided_window": "2027-H1",
-   "guided_label": "H1 2027",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "2027",
    "guided_form": "press release",
-   "guided_filed": "2026-11-04",
-   "guidance_text": "ACI-19764 NLRP3 inhibitor | Results from Phase 1b trial in patient cohort with elevated hsCRP | H1 2027",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000027/aciu-ex99d1.htm",
-   "source": "company guidance (SEC filing)",
-   "readout_described": "Initial results from Phase 1b trial in patient cohort with elevated hsCRP",
+   "guided_filed": "2026-12-10",
+   "guidance_text": "A Phase 1b cohort in participants with elevated cardiovascular risk is ongoing, with data expected in 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Data from the ongoing Phase 1b cohort in participants with elevated cardiovascular risk",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read sec.gov 6-K Ex.99.1 'AC Immune Third Quarter 2026 Financial and Corporate Update' (Nov 4, 2026). Table row verbatim: 'ACI-19764 NLRP3 inhibitor | Results from Phase 1b trial in patient cohort with elevated hsCRP | H1 2027'. Quote is a table row; the body sentence is less precise: 'The…",
    "date_history": [
     {
      "date": "2027-06-30",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2027-12-31",
+     "changed": "2026-12-24",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-10): “A Phase 1b cohort in participants with elevated cardiovascular risk is ongoing, with data expected in 2027.”. Was 2027-06-30 (H1 2027, from the November 4, 2026 update)."
     }
    ],
    "ta_basis": "Sponsor SEC filing: indication stated as cardiovascular disease risk (elevated hsCRP)"
