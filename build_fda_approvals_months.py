@@ -187,12 +187,56 @@ def page(y, m, items, fetched, prev_, next_, tpl):
     return head + body + foot, len(items), n_new, n_eff
 
 
+def is_type1(x):
+    """Drugs@FDA's Type 1 (new molecular entity) only: "Type 10 - New Indication..." must not count (red team 2026-12-24,
+    three Type 10 records had pushed 2025 from 47 to 50)."""
+    return re.match(r"Type 1\b", str(x.get("class") or "").strip()) is not None
+
+
+# The FDA's own CDER list of novel drug approvals, read by hand from its page (it has no feed). Drugs@FDA's Type 1 code
+# counts applications, so a drug approved under two applications counts twice there and once on the FDA's list.
+FDA_NOVEL = {
+    2025: {"n": 46, "read": "2026-12-22", "through": "2025-12-30",
+           "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"},
+    2026: {"n": 61, "read": "2026-12-24", "through": "2026-12-18",
+           "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"},
+}
+
+
+def novel_note(yr, t1, done, pd_):
+    """One sentence beside the Type 1 count: the FDA's own novel-drug count for the year, and why the two differ."""
+    f = FDA_NOVEL.get(yr)
+    if not f:
+        return "", ""
+    key = lambda x: (x.get("brand") or x.get("generic") or x.get("app") or "").strip().lower()
+    by = collections.Counter(key(x) for x in t1)
+    drugs = len(by)
+    twice = sorted({(x.get("brand") or x.get("generic") or "").strip() for x in t1 if by[key(x)] > 1})
+    thr = pd_(dt.date.fromisoformat(f["through"]))
+    rd = pd_(dt.date.fromisoformat(f["read"]))
+    lead = (f"The FDA's own Novel Drug Approvals for {yr} page lists {f['n']} novel drugs" +
+            ("" if done else f" through {thr}") + f", as read on {rd}")
+    why = []
+    if twice:
+        why.append(f"Drugs@FDA counts applications, and {' and '.join(twice)} "
+                   f"{'was' if len(twice) == 1 else 'were'} approved under two, so its {len(t1)} Type 1 applications are "
+                   f"{drugs} drugs")
+    if f["n"] > drugs:
+        k = f["n"] - drugs
+        why.append(f"{k} drug{'s' if k > 1 else ''} on the FDA's list {'is' if k == 1 else 'are'} not yet in the "
+                   f"openFDA read of Drugs@FDA")
+    elif f["n"] < drugs:
+        why.append("the FDA's list and Drugs@FDA's type code are kept separately")
+    txt = lead + ("; " + "; ".join(why) if why else "") + "."
+    return txt, f["url"]
+
+
 def year_page(yr, month_caches, td, tpl):
     """/fda-approvals/<year>: the year's count in its first sentence, by month and by application type."""
     items = [x for _, v in month_caches for x in (v.get("items") or [])]
     new = [x for x in items if x["kind"] == "new application"]
     n_new, n_eff = len(new), len(items) - len(new)
-    t1 = [x for x in new if str(x.get("class") or "").startswith("Type 1")]
+    t1 = [x for x in new if is_type1(x)]
     n_bla = sum(1 for x in new if str(x.get("app") or "").startswith("BLA"))
     last = max((x["date"] for x in items), default="")
     fetched = max((v.get("fetched") or "" for _, v in month_caches), default="")
@@ -208,6 +252,7 @@ def year_page(yr, month_caches, td, tpl):
              f"including new formulations, dosage forms and biosimilars, so this is not a count of new drugs. "
              f"Drugs@FDA types {len(t1)} of them as Type 1 new molecular entities ({n_bla} of the {n_new} are BLAs), "
              f"and it lists {n_eff} efficacy supplements that added uses to drugs already approved.")
+    novel, novel_url = novel_note(yr, t1, done, pd_)
     title = f"FDA Approvals {yr}: {n_new} Original NDAs and BLAs, {n_eff} New Uses | pdufa.bio"
     desc = (f"FDA approvals in {yr} by month from Drugs@FDA: {n_new} original NDAs and BLAs ({len(t1)} typed new molecular "
             f"entities) and {n_eff} efficacy supplements.")[:160]
@@ -216,7 +261,7 @@ def year_page(yr, month_caches, td, tpl):
     for m, v in month_caches:
         its = v.get("items") or []
         nn = sum(1 for x in its if x["kind"] == "new application")
-        n1 = sum(1 for x in its if x["kind"] == "new application" and str(x.get("class") or "").startswith("Type 1"))
+        n1 = sum(1 for x in its if x["kind"] == "new application" and is_type1(x))
         rows.append(f'<tr><td><a href="/fda-approvals/{yr}/{MON[m - 1]}">{MON[m - 1].capitalize()}</a></td><td>{nn}</td>'
                     f'<td>{n1}</td><td>{len(its) - nn}</td></tr>')
     import collections as _c
@@ -231,9 +276,11 @@ def year_page(yr, month_caches, td, tpl):
          "acceptedAnswer": {"@type": "Answer", "text":
              f"Drugs@FDA types {len(t1)} of the {n_new} original applications approved {span} as Type 1 new molecular "
              f"entities. That is Drugs@FDA's own submission type; it is not the FDA's published list of novel approvals, "
-             f"which is counted separately."}}]}
+             f"which is counted separately." + ((" " + novel) if novel else "")}}]}
     body = (f'<h1>FDA approvals, {yr}</h1><!--APLEDE:BEGIN--><p class="sub" style="color:#cfe0f5">{esc(first)}</p>'
             f'<!--APLEDE:END-->'
+            + (f'<p class="sub">{esc(novel)} <a href="{novel_url}" rel="noopener">FDA: Novel Drug Approvals for {yr}</a></p>'
+               if novel else '') +
             f'<h2>By month</h2><table><tr><th>Month</th><th>New applications</th><th>Type 1 new molecular entity</th>'
             f'<th>Efficacy supplements</th></tr>{"".join(rows)}</table>'
             f'<h2>Original applications by Drugs@FDA type</h2><table><tr><th>Type</th><th>Applications</th></tr>{trows}</table>'
