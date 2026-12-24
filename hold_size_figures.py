@@ -25,7 +25,8 @@ figures will change anyway.
 What is NOT held, because it does not rest on the study's tiers:
   * the "Market-cap tier" on /pdufa event pages, drug pages and home cards: the dataset row's cap, recorded when the
     row was added (a size at tracking, labelled as such), not an event-date tier from the study;
-  * the conference run-up study (its own point-in-time caps, _conference_runup_mcap.json) and the readout study;
+  * the conference run-up study (its own point-in-time caps; held separately since 2026-12-24 by
+    hold_conference_size_figures.py, _conference_size_hold.json) and the readout study;
   * every figure that does not use size (run-up and decision-day medians overall and by year, single-decision moves).
 
     python hold_size_figures.py [--dry-run]

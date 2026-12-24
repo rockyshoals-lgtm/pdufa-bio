@@ -1577,6 +1577,15 @@ jobs:
       - name: "Hold by-size figures while company sizes are re-measured (_size_hold.json)"
         run: python hold_size_figures.py
 
+      # 2026-12-24 (upkeep red team): the conference run-up study's point-in-time sizes came from a share-count cache
+      # that mixed shares issued with shares outstanding (Merck $311.9B in place of ~$216.7B), with XBRL scale errors and
+      # ADS counts. While _conference_size_hold.json says held, the study's by-size table, tier mix, tier FAQ, the tier
+      # columns of its CSVs and the "By company size" blocks on /conference/* are taken down. After every conference
+      # writer (build_conference_pages, build_conference_runup_module, augment_conference_study,
+      # conference_runup_added). Guard: tests/test_conference_size_held.py.
+      - name: "Hold the conference study's by-size figures (_conference_size_hold.json)"
+        run: python hold_conference_size_figures.py
+
       - name: CI guards — BLOCK the run (no commit, no deploy) if any hard-fails
         env:
           # tests/test_readouts_passed_windows_resolved.py is strict about unchecked passed windows only

@@ -29,6 +29,7 @@ CANONICAL SOURCE: conf_study/conference_runup_PUBLISHED.csv
 
     python tests/test_research_figures_match_source.py
 """
+import json
 import os, re, sys
 
 PAGE = os.path.join('pdufa_site_src', 'research', 'conference-runup', 'index.html')
@@ -70,9 +71,15 @@ def main():
             print(f'  FAIL {label}: source says {val}% — not found on the page')
             fail += 1
 
-    # cap tiers must come from the point-in-time column, with counts on the page
+    # cap tiers must come from the point-in-time column, with counts on the page -- unless the by-size figures are
+    # held (2026-12-24, _conference_size_hold.json: the share counts mixed issued with outstanding), when
+    # tests/test_conference_size_held.py checks that none is on the page instead.
+    try:
+        held = bool(json.load(open('_conference_size_hold.json', encoding='utf-8')).get('held'))
+    except (OSError, ValueError):
+        held = False
     g = d[d.cap_tier_pit.notna()].groupby('cap_tier_pit')['runup_30d'].agg(['count', 'median'])
-    for tier in ('nano', 'micro', 'small', 'mid', 'large'):
+    for tier in (() if held else ('nano', 'micro', 'small', 'mid', 'large')):
         if tier not in g.index:
             continue
         n = int(g.loc[tier, 'count'])
@@ -105,7 +112,7 @@ def main():
 
     # the 320 uncovered presentations must be disclosed
     n_null = int(d.cap_tier_pit.isna().sum())
-    if str(n_null) not in html or '1,105' not in html:
+    if not held and (str(n_null) not in html or '1,105' not in html):
         print(f'  FAIL cap-tier coverage not disclosed ({n_null} presentations have no tier)')
         fail += 1
 
