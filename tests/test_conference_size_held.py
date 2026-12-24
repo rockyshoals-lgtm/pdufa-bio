@@ -7,7 +7,9 @@ history), /research and every /conference/{CODE} page, plus both CSV downloads' 
   * a tier with an n or a median next to it ("Nano 108", "nano caps: -7.86% (n=108)", "Small caps: +2.75% before");
   * the "By market-cap tier" / "By company size" headings and the "Point-in-time market-cap mix" table;
   * the FAQ "Which market-cap tier runs up most" (visible or JSON-LD);
-  * a cap_tier_pit column in a CSV download.
+  * a cap_tier_pit column in a CSV download;
+  * the hero image conference_runup.png (also og:image and the Article JSON-LD image) not being the held image whose
+    sha256 _conference_size_hold.json pins, or its alt text naming the tiers.
 The study page must also carry the hold note, and must not say sizes are "as of the day of each presentation" (the code
 uses the last close before each row's anchor day).
 
@@ -76,6 +78,16 @@ def main():
             m = rx.search(t)
             if m:
                 bad.append(f"{rel}: {what}: '{t[max(0, m.start() - 40):m.end() + 40]}'")
+    # the hero image (also og:image and the Article JSON-LD image): no builder writes it, so its hash is pinned
+    img = json.load(io.open(FLAG, encoding="utf-8")).get("image") or {}
+    ip = os.path.join(HERE, img.get("path", "pdufa_site_src/research/conference_runup.png"))
+    import hashlib
+    if not img.get("sha256") or not os.path.isfile(ip) or hashlib.sha256(open(ip, "rb").read()).hexdigest() != img["sha256"]:
+        bad.append("conference_runup.png: not the held image (its by-size panel may be back)")
+    sh = io.open(study, encoding="utf-8", errors="replace").read()
+    for m in re.finditer(r'<img[^>]*conference_runup\.png[^>]*>', sh):
+        if re.search(r"(?i)market-cap tier|by size|nano", m.group(0)):
+            bad.append("/research/conference-runup: hero image alt text still names the size tiers")
     for p in glob.glob(os.path.join(SITE, "research", "conference-runup", "*.csv")):
         head = [ln for ln in io.open(p, encoding="utf-8").read().splitlines()[:5] if not ln.startswith("#")]
         if head and "cap_tier_pit" in head[0].split(","):
