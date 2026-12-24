@@ -79,9 +79,9 @@
 },
 "pdufa_site_src/calendar/2027/april/index.html": {
 "date": "2026-12-24",
-"hash": "81ddff3c43a70301",
+"hash": "008f22b477b83a99",
 "hv": 3,
-"ts": "2026-12-24T07:19:01-05:00"
+"ts": "2026-12-24T12:07:36-05:00"
 },
 "pdufa_site_src/calendar/2027/february/index.html": {
 "date": "2026-12-24",
@@ -91,9 +91,9 @@
 },
 "pdufa_site_src/calendar/2027/index.html": {
 "date": "2026-12-24",
-"hash": "34bd029282c0499e",
+"hash": "d5942b91720b27e2",
 "hv": 3,
-"ts": "2026-12-24T08:52:42-05:00"
+"ts": "2026-12-24T12:07:36-05:00"
 },
 "pdufa_site_src/calendar/2027/january/index.html": {
 "date": "2026-12-24",
@@ -139,9 +139,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-24",
-"hash": "3a12469fa6df30b4",
+"hash": "e3ef85ee0a7206cd",
 "hv": 3,
-"ts": "2026-12-24T11:32:11-05:00"
+"ts": "2026-12-24T12:07:33-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -589,9 +589,9 @@
 },
 "pdufa_site_src/corrections/index.html": {
 "date": "2026-12-24",
-"hash": "e7d627f3fb941db1",
+"hash": "c47adaac24172ef3",
 "hv": 3,
-"ts": "2026-12-24T11:32:13-05:00"
+"ts": "2026-12-24T12:07:36-05:00"
 },
 "pdufa_site_src/coverage/index.html": {
 "date": "2026-12-06",
@@ -16710,8 +16710,9 @@
 },
 "pdufa_site_src/fda-decision/AMRX-2025-09-05/index.html": {
 "date": "2026-12-24",
-"hash": "5a510254f1ddb249",
-"hv": 3
+"hash": "04b980a93d623245",
+"hv": 3,
+"ts": "2026-12-24T12:07:41-05:00"
 },
 "pdufa_site_src/fda-decision/AMRX-2025-09-11/index.html": {
 "date": "2026-12-24",
@@ -20179,10 +20180,10 @@
 "ts": "2026-12-24T11:32:14-05:00"
 },
 "pdufa_site_src/pdufa/ORGO-renu/index.html": {
-"date": "2026-12-23",
-"hash": "2f10ccee313c49f6",
+"date": "2026-12-24",
+"hash": "6a1c0ccf490f4ec6",
 "hv": 3,
-"ts": "2026-12-23T20:18:16-05:00"
+"ts": "2026-12-24T12:07:36-05:00"
 },
 "pdufa_site_src/pdufa/OTLK/index.html": {
 "date": "2026-12-24",
@@ -20885,9 +20886,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-24",
-"hash": "4f9ad0b3f8de2ba8",
+"hash": "cc59a17f00c58418",
 "hv": 3,
-"ts": "2026-12-24T11:32:20-05:00"
+"ts": "2026-12-24T12:07:43-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-18",
