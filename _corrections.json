@@ -1731,8 +1731,15 @@
    "date": "2026-12-23"
   },
   {
+   "date": "2026-12-23",
+   "page": "/fda-decision/REGN-2025-04-20",
+   "was": "A decision page for Regeneron's EYLEA HD extended-dosing CRL dated April 20, 2025, the review's target date (a Sunday), which said the letter was received and announced that day.",
+   "now": "The FDA issued the EYLEA HD extended-dosing Complete Response Letter on April 17, 2025 and Regeneron announced it on April 18, Good Friday, when US markets were closed. April 20 was the review's target date, a Sunday. The decision now has its page on April 21, the first day Regeneron's shares traded on the news. The page is retired and redirects to /fda-decision/REGN-2025-04-21.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf"
+  },
+  {
    "page": "/ticker/COCP",
-   "was": "The Cocrystal CDI-988 Phase 1b challenge study row said preliminary efficacy results in late 2026 after Cocrystal's December 14, 2026 prospectus supplement said the study would be completed in the first quarter of 2027 and the report was not likely to be assessed until January 2027.",
+   "was": "The Cocrystal CDI-988 Phase 1b challenge study row said preliminary efficacy results in late 2026 after Cocrystal's December 14, 2026 prospectus supplement said the study would be completed in the first quarter of 2027 and that it was not likely to receive and assess the report until January 2027.",
    "now": "Dated the first quarter of 2027 (quarter precision), quoting the December 14 prospectus supplement.",
    "source": "https://www.sec.gov/Archives/edgar/data/1412486/000149315226056701/form424b5.htm",
    "date": "2026-12-23"

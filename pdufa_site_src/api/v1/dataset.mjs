@@ -27547,7 +27547,7 @@ export default [
    "trial": "Phase 1b human challenge study",
    "guided_precision": "quarter",
    "guided_window": "2027-Q1",
-   "guided_label": "in the first quarter of 2027 (not before January 2027)",
+   "guided_label": "in the first quarter of 2027 (study completion; Cocrystal says it is not likely to receive the report until January 2027)",
    "guided_form": "424B5",
    "guided_filed": "2026-12-14",
    "guidance_text": "We expect the study to be completed in the first quarter of 2027. \u2026 It is not likely we will receive the report and be able to assess the report until January 2027.",

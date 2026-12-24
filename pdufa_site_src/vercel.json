@@ -3048,6 +3048,16 @@
    "permanent": true
   },
   {
+   "source": "/fda-decision/REGN-2025-04-20",
+   "destination": "/fda-decision/REGN-2025-04-21",
+   "permanent": true
+  },
+  {
+   "source": "/crl/2025/april/20",
+   "destination": "/crl/2025/april/21",
+   "permanent": true
+  },
+  {
    "source": "/drug/4d-150-4front-1",
    "destination": "/drug/4d-150",
    "permanent": true

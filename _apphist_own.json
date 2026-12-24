@@ -1,0 +1,10 @@
+{
+ "_note": "Decision pages whose own FDA letter is not in the FDA's release, dated by a later FDA letter that cites it. link_crl_app_history.py lists the page's own action in its own row and does not mark the citing letter as this page. Facts only.",
+ "REGN-2025-04-21": {
+  "num": "761355",
+  "date": "2025-04-17",
+  "kind": "Complete Response Letter",
+  "label": "BLA 761355, supplement for extended dosing intervals",
+  "note": "letter not released by the FDA; dated by the FDA's April 2, 2026 approval letter, which cites \"our April 17, 2025, action letter\""
+ }
+}

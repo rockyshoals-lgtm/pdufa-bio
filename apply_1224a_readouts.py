@@ -108,7 +108,10 @@ GUIDED = [
          source="company guidance (company release)", described="final results (dose confirmation phase)"),
 ]
 
-COCP = dict(id="readout_cocp_2026-12-31", t="COCP", d="2027-03-31", label="in the first quarter of 2027 (not before January 2027)",
+COCP = dict(id="readout_cocp_2026-12-31", t="COCP", d="2027-03-31",
+            # 2026-12-24 red team: the label keeps to the company's words (it is "not likely" to receive the report
+            # until January 2027), not a firmer "not before January 2027"
+            label="in the first quarter of 2027 (study completion; Cocrystal says it is not likely to receive the report until January 2027)",
             quote=("We expect the study to be completed in the first quarter of 2027. … It is not likely we will receive "
                    "the report and be able to assess the report until January 2027."),
             url=COCP_URL, filed="2026-12-14")
@@ -117,7 +120,7 @@ CORRS = [
     {"page": "/ticker/COCP",
      "was": ("The Cocrystal CDI-988 Phase 1b challenge study row said preliminary efficacy results in late 2026 after "
              "Cocrystal's December 14, 2026 prospectus supplement said the study would be completed in the first quarter "
-             "of 2027 and the report was not likely to be assessed until January 2027."),
+             "of 2027 and that it was not likely to receive and assess the report until January 2027."),
      "now": "Dated the first quarter of 2027 (quarter precision), quoting the December 14 prospectus supplement.",
      "source": COCP_URL},
 ]
@@ -198,6 +201,10 @@ def main():
         print(f"  {g['id']}: added (Guided {g['label']})")
     r = by[COCP["id"]]
     dd = r["_d"]
+    if r["d"] == COCP["d"] and dd.get("guided_label") != COCP["label"]:
+        dd["guided_label"] = COCP["label"]
+        n += 1
+        print(f"  {COCP['id']}: label in the company's words")
     if r["d"] != COCP["d"]:
         assert r["st"] == "Guided"
         dd.setdefault("date_history", []).append(
@@ -210,6 +217,10 @@ def main():
                    "source_url": COCP["url"], "source": "company guidance (SEC filing)"})
         n += 1
         print(f"  {COCP['id']}: moved to Q1 2027")
+    # an earlier wording of this run's own entry is replaced, never kept beside the new one
+    olds = {c["page"]: c["was"] for c in CORRS}
+    corr["entries"] = [e for e in corr["entries"] if not (e.get("page") in olds and e.get("was") != olds[e["page"]]
+                                                          and str(e.get("was") or "").startswith("The Cocrystal CDI-988"))]
     have = {(e.get("page"), e.get("was")) for e in corr["entries"]}
     nc = 0
     for c in CORRS:
