@@ -54685,35 +54685,6 @@ export default [
   }
  },
  {
-<<<<<<< HEAD
-  "id": "pdufa_abbv_trenibote_resub",
-  "t": "ABBV",
-  "company": "AbbVie",
-  "d": "2027-06-30",
-  "dp": "year",
-  "name": "TrenibotulinumtoxinE (trenibotE) - glabellar lines (BLA resubmission)",
-  "type": "PDUFA",
-  "ta": "Other",
-  "cap": "",
-  "st": "Under review",
-  "ua": "2026-12-24T22:03:17Z",
-  "url": "/pdufa/ABBV-trenibote-glabellar-lines",
-  "_d": {
-   "indication": "Moderate to severe glabellar lines",
-   "event_slug": "ABBV-trenibote-glabellar-lines",
-   "application": "BLA resubmission (after the April 22, 2026 complete response letter)",
-   "source": "AbbVie press release, December 22, 2026, 8:00 AM ET (PR Newswire)",
-   "source_url": "https://www.prnewswire.com/news-releases/abbvie-announces-resubmission-of-trenibotulinumtoxine-trenibote-biologics-license-application-to-us-food-and-drug-administration-302972982.html",
-   "source_quote": "The FDA will review the resubmission and determine the appropriate review classification and timeline.",
-   "app_type": "BLA",
-   "app_type_quote": "AbbVie (NYSE: ABBV) today announced that it has resubmitted its Biologics License Application (BLA)",
-   "filed_indication": "Moderate to severe glabellar lines",
-   "indication_quote": "for the treatment of moderate to severe glabellar lines",
-   "verified_at": "2026-12-24",
-   "source_note": "Read from the sponsor's release on 2026-12-24 (Eastern). The release gives no PDUFA date.",
-   "goal_date": "not announced",
-   "date_note": "FDA goal date not announced. AbbVie resubmitted the BLA on December 22, 2026 and says the FDA will determine the review classification and timeline; it gives no date or expected timing. The row's date is a sort key only; it stays off the calendar and out of counts of dated goals.",
-=======
   "id": "pdufa_iron_bitopertin_resub",
   "t": "IRON",
   "company": "Disc Medicine, Inc.",
@@ -54741,7 +54712,6 @@ export default [
    "source_note": "Announced by the sponsor 2026-12-23 at 4:30 PM ET and re-read from the release on 2026-12-24 (Eastern). The release gives no PDUFA date.",
    "goal_date": "not announced",
    "date_note": "FDA goal date not announced. Disc resubmitted the NDA on December 23, 2026 and says that, if the resubmission is accepted, the FDA is expected to communicate a PDUFA action date 30 days after submission; it anticipates a decision by mid-2027, assuming a standard six-month review. The row's date is a sort key at the end of H1 2027 only; it stays off the calendar and out of counts of dated goals.",
->>>>>>> 8a140d0b6a7e8a813d5048fb9afd554eb66fd2ee
    "date_history": [
     {
      "date": "2027-06-30",
@@ -54750,7 +54720,60 @@ export default [
     }
    ],
    "review_update": {
-<<<<<<< HEAD
+    "date": "2026-12-23",
+    "source": "Disc Medicine press release, December 23, 2026",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3427141/0/en/disc-medicine-announces-resubmission-of-new-drug-application-to-fda-for-bitopertin-in-erythropoietic-protoporphyria-and-x-linked-protoporphyria.html",
+    "text": "Disc Medicine said on December 23, 2026 that it has resubmitted the NDA for bitopertin for people aged 12 and older with EPP or XLP, seeking traditional approval, with the Phase 3 APOLLO results. It says the FDA is expected to communicate a PDUFA action date 30 days after submission if the resubmission is accepted, and it anticipates a decision by mid-2027 on a standard six-month review.",
+    "quote": "anticipates an FDA decision by mid-2027, assuming a standard six-month review period"
+   },
+   "prior_crl": {
+    "date": "2026-02-13",
+    "page": "/fda-decision/IRON-2026-02-13",
+    "source_url": "https://www.globenewswire.com/news-release/2026/2/13/3238299/0/en/disc-medicine-receives-complete-response-letter-from-fda-for-bitopertin-for-the-treatment-of-epp.html"
+   },
+   "app_type": "NDA",
+   "review_type": "unstated (Disc assumes a standard six-month review)",
+   "runup_summary": null,
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "verified_at": "2026-12-24"
+  }
+ },
+ {
+  "id": "pdufa_abbv_trenibote_resub",
+  "t": "ABBV",
+  "company": "AbbVie",
+  "d": "2027-06-30",
+  "dp": "year",
+  "name": "TrenibotulinumtoxinE (trenibotE) - glabellar lines (BLA resubmission)",
+  "type": "PDUFA",
+  "ta": "Other",
+  "cap": "",
+  "st": "Under review",
+  "ua": "2026-12-24T22:08:48Z",
+  "url": "/pdufa/ABBV-trenibote-glabellar-lines",
+  "_d": {
+   "indication": "Moderate to severe glabellar lines",
+   "event_slug": "ABBV-trenibote-glabellar-lines",
+   "application": "BLA resubmission (after the April 22, 2026 complete response letter)",
+   "source": "AbbVie press release, December 22, 2026, 8:00 AM ET (PR Newswire)",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvie-announces-resubmission-of-trenibotulinumtoxine-trenibote-biologics-license-application-to-us-food-and-drug-administration-302972982.html",
+   "source_quote": "The FDA will review the resubmission and determine the appropriate review classification and timeline.",
+   "app_type": "BLA",
+   "app_type_quote": "AbbVie (NYSE: ABBV) today announced that it has resubmitted its Biologics License Application (BLA)",
+   "filed_indication": "Moderate to severe glabellar lines",
+   "indication_quote": "for the treatment of moderate to severe glabellar lines",
+   "verified_at": "2026-12-24",
+   "source_note": "Read from the sponsor's release on 2026-12-24 (Eastern). The release gives no PDUFA date.",
+   "goal_date": "not announced",
+   "date_note": "FDA goal date not announced. AbbVie resubmitted the BLA on December 22, 2026 and says the FDA will determine the review classification and timeline; it gives no date or expected timing. The row's date is a sort key only; it stays off the calendar and out of counts of dated goals.",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "changed": "2026-12-24",
+     "why": "row created on the resubmission; sort key only, not a stated goal date"
+    }
+   ],
+   "review_update": {
     "date": "2026-12-22",
     "source": "AbbVie press release, December 22, 2026, 8:00 AM ET (PR Newswire)",
     "source_url": "https://www.prnewswire.com/news-releases/abbvie-announces-resubmission-of-trenibotulinumtoxine-trenibote-biologics-license-application-to-us-food-and-drug-administration-302972982.html",
@@ -54776,7 +54799,7 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Under review",
-  "ua": "2026-12-24T22:03:17Z",
+  "ua": "2026-12-24T22:08:48Z",
   "url": "/pdufa/TLX-zircaix-ccrcc-imaging",
   "_d": {
    "indication": "Diagnosis and characterization of clear cell renal cell carcinoma (ccRCC)",
@@ -54827,7 +54850,7 @@ export default [
   "ta": "Hematology",
   "cap": "",
   "st": "Upcoming",
-  "ua": "2026-12-24T22:03:17Z",
+  "ua": "2026-12-24T22:08:48Z",
   "url": "/pdufa/REGN-odronextamab-dlbcl",
   "_d": {
    "indication": "Relapsed or refractory diffuse large B-cell lymphoma (DLBCL)",
@@ -54852,24 +54875,6 @@ export default [
     }
    ],
    "runup_summary": null
-=======
-    "date": "2026-12-23",
-    "source": "Disc Medicine press release, December 23, 2026",
-    "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3427141/0/en/disc-medicine-announces-resubmission-of-new-drug-application-to-fda-for-bitopertin-in-erythropoietic-protoporphyria-and-x-linked-protoporphyria.html",
-    "text": "Disc Medicine said on December 23, 2026 that it has resubmitted the NDA for bitopertin for people aged 12 and older with EPP or XLP, seeking traditional approval, with the Phase 3 APOLLO results. It says the FDA is expected to communicate a PDUFA action date 30 days after submission if the resubmission is accepted, and it anticipates a decision by mid-2027 on a standard six-month review.",
-    "quote": "anticipates an FDA decision by mid-2027, assuming a standard six-month review period"
-   },
-   "prior_crl": {
-    "date": "2026-02-13",
-    "page": "/fda-decision/IRON-2026-02-13",
-    "source_url": "https://www.globenewswire.com/news-release/2026/2/13/3238299/0/en/disc-medicine-receives-complete-response-letter-from-fda-for-bitopertin-for-the-treatment-of-epp.html"
-   },
-   "app_type": "NDA",
-   "review_type": "unstated (Disc assumes a standard six-month review)",
-   "runup_summary": null,
-   "runup_note": "Run-up is measured for day-dated goals and decided events only",
-   "verified_at": "2026-12-24"
->>>>>>> 8a140d0b6a7e8a813d5048fb9afd554eb66fd2ee
   }
  }
 ];
