@@ -39270,7 +39270,7 @@ export default [
   "ua": "2026-12-24T06:15:31Z",
   "_d": {
    "nct_id": null,
-   "indication": "cardiovascular disease risk (elevated hsCRP)",
+   "indication": "elevated cardiovascular risk",
    "market_cap_usd": null,
    "program": "ACI-19764 (KPL-630)",
    "trial": "Phase 1b",
@@ -39283,7 +39283,7 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html",
    "source": "company guidance (company release)",
    "readout_described": "Data from the ongoing Phase 1b cohort in participants with elevated cardiovascular risk",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read sec.gov 6-K Ex.99.1 'AC Immune Third Quarter 2026 Financial and Corporate Update' (Nov 4, 2026). Table row verbatim: 'ACI-19764 NLRP3 inhibitor | Results from Phase 1b trial in patient cohort with elevated hsCRP | H1 2027'. Quote is a table row; the body sentence is less precise: 'The…",
+   "red_team": "2026-12-24: re-sourced to AC Immune's December 10, 2026 release (GlobeNewswire, 07:30 ET) licensing ACI-19764, now KPL-630, to Kiniksa. Quote verbatim: “A Phase 1b cohort in participants with elevated cardiovascular risk is ongoing, with data expected in 2027.” AC Immune says it will complete the ongoing Phase 1. Replaces the November 4, 2026 6-K table timing (H1 2027).",
    "date_history": [
     {
      "date": "2027-06-30",
@@ -39295,7 +39295,7 @@ export default [
      "why": "Re-sourced to the company's newest statement (press release 2026-12-10): “A Phase 1b cohort in participants with elevated cardiovascular risk is ongoing, with data expected in 2027.”. Was 2027-06-30 (H1 2027, from the November 4, 2026 update)."
     }
    ],
-   "ta_basis": "Sponsor SEC filing: indication stated as cardiovascular disease risk (elevated hsCRP)"
+   "ta_basis": "Company release: Phase 1b cohort in participants with elevated cardiovascular risk"
   }
  },
  {

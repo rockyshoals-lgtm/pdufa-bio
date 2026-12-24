@@ -2202,11 +2202,11 @@
    "note": "Both quote fragments are on Erasca's Nov 12 Q3 release (ENA Nov 18-20, Barcelona). Erasca's Sep 10 ENA release gives the exact slot: the ERAS-0015 AURORAS-1 oral (Plenary Session 6) is Friday Nov 20,"
   },
   "readout_eras_2027-06-30": {
-   "checked": "2026-11-25",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/12/3402156/0/en/erasca-reports-third-quarter-2026-business-updates-and-financial-results.html",
+   "checked": "2026-12-24",
+   "verdict": "HELD",
+   "source": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526469283/eras-20261120.htm",
    "by": "manual",
-   "note": "re-read 2026-11-25 against the company's newest release (readout currency check); timing unchanged",
+   "note": "Erasca 8-K Nov 20, 2026 (data update) lists 'Combination dose escalation and expansion data expected in 2027' and no longer lists the monotherapy expansion data; it neither moves nor reports them. Row held as last stated in the Nov 12, 2026 release; status line on /ticker/ERAS.",
    "sig": "7eebbdc06d391103"
   },
   "readout_eras_2027-06-30-eras0015": {
@@ -5422,7 +5422,7 @@
    "source": "https://www.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html",
    "by": "manual",
    "note": "AC Immune Dec 10, 2026 Kiniksa license release: Phase 1b cohort with elevated cardiovascular risk 'ongoing, with data expected in 2027'. Was H1 2027 (Nov 4 update).",
-   "sig": "1e9ae9805e571306"
+   "sig": "3523772d38e09adb"
   },
   "readout_arct_2027-06-30": {
    "checked": "2026-11-26",

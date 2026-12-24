@@ -15,7 +15,11 @@ Two programs changed, each read at its primary source on 2026-12-24 (ET):
     November 4, 2026), so it is re-sourced to the newer release at year precision. ACI-19764 is now KPL-630, licensed
     worldwide to Kiniksa; AC Immune says it will complete the ongoing Phase 1.
 
-Each change gets a /corrections entry. Idempotent. Facts only, not investment advice.
+Each change gets a /corrections entry. Reviewer follow-ups (2026-12-24): ACET gets a sourced status line on /ticker/ACET
+(ticker_status.json) from the Dec 16 8-K; the ACI-19764 row's notes now describe the Dec 10 release, not the Nov 4 table;
+and ERAS gets a status line for its Nov 20, 2026 release, which no longer lists the monotherapy expansion data the
+Nov 12 release expected in the first half of 2027 (the row is held as last stated Nov 12, 2026; a HELD check is
+recorded separately). Idempotent. Facts only, not investment advice.
 
     python apply_1224o_q2_readouts.py [--dry-run]
 """
@@ -32,6 +36,7 @@ from site_dates import eastern_today  # noqa: E402  (RULE 1)
 DATASET = os.path.join(HERE, "pdufa_site_src", "api", "v1", "dataset.mjs")
 CORR = os.path.join(HERE, "_corrections.json")
 RETIRED = os.path.join(HERE, "_drug_pages_retired.json")
+STATUS = os.path.join(HERE, "ticker_status.json")
 DAY = eastern_today().isoformat()
 NOW = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -43,6 +48,20 @@ ACIU = {
             "licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html"),
     "filed": "2026-12-10",
     "quote": "A Phase 1b cohort in participants with elevated cardiovascular risk is ongoing, with data expected in 2027.",
+}
+ERAS_URL = "https://www.sec.gov/Archives/edgar/data/1761918/000119312526469283/eras-20261120.htm"
+STATUS_LINES = {
+    "ACET": {"date": "2026-12-16",
+             "text": ("Adicet said it will suspend clinical development of prulacabtagene leucel (prula-cel) and ADI-212 to "
+                      "focus on its in vivo CAR-T programs, and intends to seek strategic partners to advance both; it gave "
+                      "no prula-cel data timing."),
+             "label": "8-K", "url": ACET_URL},
+    "ERAS": {"date": "2026-11-20",
+             "text": ("Erasca's ERAS-0015 data update lists \u201cCombination dose escalation and expansion data expected in "
+                      "2027\u201d as its data milestone. It no longer lists the Phase 1 monotherapy expansion data that its "
+                      "November 12, 2026 release expected in the first half of 2027; that row is shown as last stated on "
+                      "November 12, 2026."),
+             "label": "8-K", "url": None},
 }
 CORRS = [
     {"page": "/ticker/ACET",
@@ -91,11 +110,30 @@ def main():
                    "readout_described": "Data from the ongoing Phase 1b cohort in participants with elevated cardiovascular risk"})
         n += 1
         print(f"  {ACIU['id']}: H1 2027 -> 2027 (AC Immune release, Dec 10)")
+    r = next((r for r in rows if r["id"] == ACIU["id"]), None)
+    note = ("2026-12-24: re-sourced to AC Immune's December 10, 2026 release (GlobeNewswire, 07:30 ET) licensing ACI-19764, "
+            "now KPL-630, to Kiniksa. Quote verbatim: \u201c" + ACIU["quote"] + "\u201d AC Immune says it will complete the "
+            "ongoing Phase 1. Replaces the November 4, 2026 6-K table timing (H1 2027).")
+    if r and r["_d"].get("red_team") != note:
+        r["_d"]["red_team"] = note
+        r["_d"]["ta_basis"] = "Company release: Phase 1b cohort in participants with elevated cardiovascular risk"
+        r["_d"]["indication"] = "elevated cardiovascular risk"
+        n += 1
+        print(f"  {ACIU['id']}: notes describe the Dec 10 release")
     rj = json.load(io.open(RETIRED, encoding="utf-8"))
     nr = 0
     if rj["pages"].get("prula-cel") != "/ticker/ACET":
         rj["pages"]["prula-cel"] = "/ticker/ACET"
         nr = 1
+    st = json.load(io.open(STATUS, encoding="utf-8"))
+    ns = 0
+    for tk, it in STATUS_LINES.items():
+        it = dict(it, url=it["url"] or ERAS_URL)
+        items = st.setdefault(tk, {"items": []})["items"]
+        if not any(x.get("date") == it["date"] and x.get("url") == it["url"] for x in items):
+            items.append(it)
+            items.sort(key=lambda x: x["date"], reverse=True)
+            ns += 1
     corr = json.load(io.open(CORR, encoding="utf-8"))
     have = {(e.get("page"), e.get("was")) for e in corr["entries"]}
     nc = 0
@@ -111,9 +149,11 @@ def main():
             src[:i] + json.dumps(rows, indent=1, ensure_ascii=src.isascii()) + src[j:])
     if nr:
         io.open(RETIRED, "w", encoding="utf-8").write(json.dumps(rj, indent=1, ensure_ascii=False) + "\n")
+    if ns:
+        io.open(STATUS, "w", encoding="utf-8").write(json.dumps(st, indent=1, ensure_ascii=False) + "\n")
     if nc:
         io.open(CORR, "w", encoding="utf-8").write(json.dumps(corr, indent=1, ensure_ascii=False) + "\n")
-    print(f"done: {n} row change(s), {nr} retired drug page(s), {nc} correction(s)")
+    print(f"done: {n} row change(s), {nr} retired drug page(s), {ns} status line(s), {nc} correction(s)")
     return 0
 
 

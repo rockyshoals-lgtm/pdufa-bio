@@ -15,5 +15,25 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526495254/d179503d8k.htm"
    }
   ]
+ },
+ "ACET": {
+  "items": [
+   {
+    "date": "2026-12-16",
+    "text": "Adicet said it will suspend clinical development of prulacabtagene leucel (prula-cel) and ADI-212 to focus on its in vivo CAR-T programs, and intends to seek strategic partners to advance both; it gave no prula-cel data timing.",
+    "label": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm"
+   }
+  ]
+ },
+ "ERAS": {
+  "items": [
+   {
+    "date": "2026-11-20",
+    "text": "Erasca's ERAS-0015 data update lists “Combination dose escalation and expansion data expected in 2027” as its data milestone. It no longer lists the Phase 1 monotherapy expansion data that its November 12, 2026 release expected in the first half of 2027; that row is shown as last stated on November 12, 2026.",
+    "label": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526469283/eras-20261120.htm"
+   }
+  ]
  }
 }
