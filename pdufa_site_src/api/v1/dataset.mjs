@@ -54881,5 +54881,40 @@ export default [
     }
    ]
   }
+ },
+ {
+  "id": "pdufa_gild_2027-07-25",
+  "t": "GILD",
+  "company": "Gilead Sciences, Inc.",
+  "d": "2027-07-25",
+  "dp": "day",
+  "name": "Islatravir/lenacapavir (ISL/LEN) once-weekly tablet - HIV treatment, virologically suppressed adults (NDA; with Merck)",
+  "type": "PDUFA",
+  "ta": "Infectious Disease",
+  "cap": "Large",
+  "st": "Upcoming",
+  "ua": "2026-12-24T06:51:13Z",
+  "url": "/pdufa/GILD-islatravir-lenacapavir",
+  "_d": {
+   "indication": "Treatment of HIV in adults who are virologically suppressed",
+   "event_slug": "GILD-islatravir-lenacapavir",
+   "source": "Gilead and Merck press release 2026-12-14 (Business Wire, NDA accepted)",
+   "source_url": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-and-ema-validates-applications-for-islatravirlenacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen",
+   "source_quote": "The FDA has assigned a Prescription Drug User Fee Act (PDUFA) action date of July 25, 2027.",
+   "source_note": "Found 2026-12-24 by comparing other calendars with this one and re-read on the sponsor's own document; the date is the sponsor's own statement.",
+   "app_type": "NDA",
+   "app_type_quote": "the U.S. Food and Drug Administration (FDA) accepted for review the New Drug Application (NDA) for the investigational combination of once-weekly islatravir 2 mg/lenacapavir 300 mg (ISL/LEN)",
+   "filed_indication": "Treatment of HIV in adults who are virologically suppressed",
+   "indication_quote": "for the treatment of HIV in adults who are virologically suppressed",
+   "review_type": "unstated",
+   "verified_at": "2026-12-24",
+   "basis": "ISLEND-1 and ISLEND-2 (sponsor statement)",
+   "date_history": [
+    {
+     "date": "2027-07-25",
+     "note": "created 2026-12-24 from the sponsor's own statement (press release 2026-12-14)"
+    }
+   ]
+  }
  }
 ];
