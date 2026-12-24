@@ -1724,6 +1724,13 @@
    "source": "FDA decision page /fda-decision/LLY-2026-12-11 (Foundayo, orforglipron); Eli Lilly and Company release on its SABCS 2026 data, the readout rows' own source"
   },
   {
+   "page": "/ticker/AMGN",
+   "was": "Amgen's tezepelumab CROSSING Phase 3 in eosinophilic esophagitis (NCT05583227) showed as having no topline found, as of Dec 15, 2026.",
+   "now": "Shown as reported on Aug 27, 2026, linking Amgen's release, which says TEZSPIRE met both co-primary and all key secondary endpoints.",
+   "source": "Amgen press release, August 27, 2026 (https://www.amgen.com/newsroom/press-releases/2026/08/tezspire-demonstrates-positive-phase-3-results-in-eosinophilic-esophagitis-across-both-co-primary-and-all-key-secondary-endpoints)",
+   "date": "2026-12-23"
+  },
+  {
    "date": "2026-12-23",
    "page": "/fda-decision/REGN-2025-04-20",
    "was": "A decision page for Regeneron's EYLEA HD extended-dosing CRL dated April 20, 2025, the review's target date (a Sunday), which said the letter was received and announced that day.",

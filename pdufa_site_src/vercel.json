@@ -4358,6 +4358,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/psilocybin",
+   "destination": "/drug/comp360",
+   "permanent": true
+  },
+  {
    "source": "/drug/puxi-sam",
    "destination": "/drug/puxitatug-samrotecan",
    "permanent": true
@@ -5125,6 +5130,11 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/CMPS",
+   "destination": "/pdufa/CMPS-comp360-trd",
    "permanent": true
   },
   {

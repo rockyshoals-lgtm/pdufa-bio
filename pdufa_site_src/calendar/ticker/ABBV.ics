@@ -142,13 +142,13 @@ DTSTAMP:20261211T132827Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:ABBV Readout: SIM0500 Phase 1 First-in-human global (dose-escalatio
- n phase) Initial results from the… (scheduled date passed\, no company r
- esults release found)
-DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
- lts release found. Primary source: https://www.prnewswire.com/news-release
- s/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-acro
- ss-its-next-generation-blood-cancer-portfolio-302959116.html Source: pdufa
- .bio. Informational only\, not investment advice.
+ n phase) Initial results from the… (results released Dec 16\, 2026)
+DESCRIPTION:Confirmed date. Status: Results released Dec 16\, 2026. Results
+  source: https://en.simcere.com/news/detail.aspx?mtt=1652 Primary source: 
+ https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-he
+ matology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer
+ -portfolio-302959116.html Source: pdufa.bio. Informational only\, not inve
+ stment advice.
 URL:https://www.pdufa.bio/ticker/ABBV
 TRANSP:TRANSPARENT
 END:VEVENT

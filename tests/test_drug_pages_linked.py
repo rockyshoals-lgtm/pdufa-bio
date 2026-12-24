@@ -27,7 +27,7 @@ import link_drug_pages as L  # noqa: E402
 
 SITE = os.path.join(HERE, "pdufa_site_src")
 BLOCK = re.compile(r"<!--DRUGLNK:BEGIN-->(.*?)<!--DRUGLNK:END-->", re.S)
-HIST = re.compile(r"<h2>Catalyst history</h2>(.*?)(?=<h2|<!--F13|<!--DRUGLD|<div class=\"legal\"|$)", re.S)
+HIST = L.HIST
 
 
 def _read(p):
