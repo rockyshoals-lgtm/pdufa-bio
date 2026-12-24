@@ -1,0 +1,5 @@
+{
+  "held": true,
+  "since": "2026-12-24",
+  "reason": "When the hold began, only 64 of the run-up study's 1,165 market-cap tiers rested on a market cap measured at the decision date; 953 were size labels copied from an older file (Amneal labeled Micro while worth $2-4B; argenx labeled Mid while worth $18-35B) and 148 carried a tier with no market cap on record. After Amneal's 16 rows were measured from SEC share counts, 80 are measured, 939 are copied labels and 146 have no market cap. Every published figure or label that rests on an unmeasured tier is held until company sizes are re-measured at each decision date from SEC filings and checked. Set held to false to stop the hold: hold_size_figures.py then does nothing."
+}

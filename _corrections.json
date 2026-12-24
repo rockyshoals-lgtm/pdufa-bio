@@ -2628,10 +2628,31 @@
   },
   {
    "date": "2026-12-24",
-   "page": "/pdufa/ORGO-renu",
-   "was": "The page and the calendar gave April 24, 2027 as the FDA goal date for Organogenesis's knee osteoarthritis BLA (ReNu) without saying that the company expects that date to be extended.",
-   "now": "They quote Organogenesis's 10-Q of November 5, 2026: an FDA pre-license inspection of its Norwood facility found 18 items requiring remediation, and the PDUFA target action date is expected to be extended from April 24, 2027. No new date has been given, so April 24, 2027 stays as the last date stated.",
-   "source": "Organogenesis 10-Q for the quarter ended September 30, 2026, filed November 5, 2026: https://www.sec.gov/Archives/edgar/data/1661181/000119312526449888/orgo-20260930.htm"
+   "page": "/research/pdufa-stock-run-up-by-market-cap",
+   "was": "The site published run-up and decision-day medians by market-cap tier: the market-cap study, the cohort chips on the home page, the cohort move on decision pages and /pdufa pages, and the by-size tables on /learn, /runup-by-year and other pages. Of the study's 1,165 tiers, only 64 rested on a market cap measured at the decision date; 953 were size labels copied from an older file and 148 had no market cap on record.",
+   "now": "Every figure by company size is held while company sizes are re-measured at each decision date from SEC share counts. The study page stays at its address with a note. A decision page shows a market-cap tier only where the market cap was measured at that date (80 rows); the others read \"Being re-measured\".",
+   "source": "pdufa.bio audit of the run-up study's market-cap column (December 24, 2026): 64 numeric market caps, 953 copied size labels and 148 blanks among 1,165 rows."
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/research/pdufa-stock-run-up-by-market-cap",
+   "was": "The run-up study counted 13 Amneal (AMRX) decisions from April 2022 to November 2025 as micro-cap or nano-cap, and the Amneal decision pages from January to December 2025 said \"Market-cap tier: Micro\".",
+   "now": "Measured at each event date from Amneal's SEC share counts and the eve-of-decision close, the 2022 and 2023 decisions are small-cap ($0.8 billion to $1.3 billion, Class A and Class B shares together) and the 2024 and 2025 decisions are mid-cap ($2.1 billion to $4.0 billion). Those decision pages show the measured tier; the study's figures by company size stay held until every row is re-measured.",
+   "source": "Amneal 10-Q cover pages: April 25, 2022 (150,807,252 Class A and 152,116,890 Class B shares), April 30, 2023 (153,337,273 and 152,116,890), and SEC share counts from April 30, 2024 to October 31, 2025 (308,651,373 to 314,362,920): https://www.sec.gov/Archives/edgar/data/1723128/000172312822000016/amrx-20220331.htm"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/JAZZ-2026-08-25",
+   "was": "Market-cap tier: Mid.",
+   "now": "Market-cap tier: Large. Jazz's market cap the evening before the decision was about $16.5 billion (64,914,577 shares at the $254.47 close of August 24, 2026).",
+   "source": "Jazz Pharmaceuticals 10-Q filed August 3, 2026: 64,914,577 ordinary shares outstanding as of July 27, 2026 (SEC filing 0001232524-26-000045)."
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/RARE-2026-09-17",
+   "was": "Market-cap tier: Mid.",
+   "now": "Market-cap tier: Small. Ultragenyx's market cap the evening before the decision was about $1.27 billion (98,588,873 shares at the $12.88 close of September 16, 2026).",
+   "source": "Ultragenyx 10-Q filed August 5, 2026: 98,588,873 shares of common stock outstanding as of July 31, 2026 (SEC filing 0001193125-26-333233)."
   },
   {
    "page": "/drug/anktiva",
@@ -2646,6 +2667,27 @@
    "now": "The answer says Yeztugo is FDA-approved (most recently on Jun 18, 2025) and has an application under FDA review for PrEP. 20 other drug pages with an approval and a pending application (Keytruda, Redemplo, Enflonsia among them) now say \"has an application under FDA review for\" in place of \"is under FDA review for\".",
    "source": "Drugs@FDA, Yeztugo (NDA 220018 and 220020) approval of Jun 18, 2025; Gilead release, June 15, 2026 (FDA accepted the sNDA for once-weekly oral Yeztugo for PrEP; PDUFA action date February 2, 2027): https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-gileads-application-for-investigational-once-weekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-prevention",
    "date": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/pdufa/ORGO-renu",
+   "was": "The page and the calendar gave April 24, 2027 as the FDA goal date for Organogenesis's knee osteoarthritis BLA (ReNu) without saying that the company expects that date to be extended.",
+   "now": "They quote Organogenesis's 10-Q of November 5, 2026: an FDA pre-license inspection of its Norwood facility found 18 items requiring remediation, and the PDUFA target action date is expected to be extended from April 24, 2027. No new date has been given, so April 24, 2027 stays as the last date stated.",
+   "source": "Organogenesis 10-Q for the quarter ended September 30, 2026, filed November 5, 2026: https://www.sec.gov/Archives/edgar/data/1661181/000119312526449888/orgo-20260930.htm"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/research/short-interest-fda",
+   "was": "The study split its 1,753 FDA decisions by market-cap tier: days to cover by tier (small-caps 6.7 days, mid-caps 6.8, large-caps 2.2), the share of each short-interest fifth that was large-cap or small and mid-cap, and the correlation inside each tier, and concluded that the most-shorted names moved more only because of company size. The tiers were labels, not company sizes measured at each decision date. The page also said the most-shorted names moved 3 times more than the least-shorted; the least-shorted fifth's median move was 1.73%, so the 3 times compared the most-shorted fifth with the second fifth (1.05%).",
+   "now": "The figures by company size and the conclusion drawn from them are held while company sizes are re-measured at each decision date from SEC filings. The page keeps the figures that do not use size: each fifth's count, median days to cover and median move (3.05% for the most-shorted fifth, 1.73% for the least-shorted) and the pooled rank correlation of +0.160, read as an association only. The chart by tier is off the site, and the glossary no longer says every tier is computed as of the event date.",
+   "source": "pdufa.bio audit of the market-cap fields behind the FDA decision studies (December 24, 2026): most tiers were copied labels, not market caps measured at the decision date."
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/AMRX-2025-09-04",
+   "was": "A decision page dated September 4, 2025 that gave that day as the FDA's decision date, measured the share move on the September 4 close, before the news came out, and called itself verified against Drugs@FDA ANDA 077953 with an action date of September 11, 2025.",
+   "now": "Amneal announced the FDA's approval of its risperidone extended-release injectable suspension, a generic of Risperdal Consta, at 4:01 PM ET on September 4, 2025, after the US close. The decision now has its page on September 5, the first day Amneal's shares traded on the news, its decision-day move is measured on September 5, and its FDA decision date is September 2, 2025, the action date of Drugs@FDA ANDA 218586 (Amneal, risperidone for injection, 12.5, 25, 37.5 and 50 mg vials). It no longer cites ANDA 077953 (an action on September 11, 2025), which nothing ties to this approval. The page is retired and redirects to /fda-decision/AMRX-2025-09-05.",
+   "source": "Drugs@FDA, ANDA 218586 (Amneal, risperidone for injection), original approval September 2, 2025: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218586 ; Amneal release, September 4, 2025, 4:01 PM EDT: https://www.nasdaq.com/press-release/amneal-receives-us-fda-approval-risperidone-extended-release-injectable-suspension"
   }
  ],
  "legacy": [

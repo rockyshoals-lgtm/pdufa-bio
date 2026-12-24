@@ -15,6 +15,9 @@ on any /pdufa/ page:
      histogram's median is not the study rows' true median at one decimal (3.4464 stored as 3.45 printed 3.5), or its
      aria-label or footnote names another n; or fewer than 20 histograms are found at all.
 
+While _size_hold.json holds the by-size figures (2026-12-24: most study tiers were copied labels, not sizes measured at
+the decision date), it fails instead if ANY /pdufa/ page still carries a cohort histogram, chip, sentence or FAQ.
+
     python tests/test_cohort_one_value.py
 """
 import collections
@@ -44,7 +47,41 @@ def bin_of(x):
     return i
 
 
+def held_check():
+    """2026-12-24: while _size_hold.json holds the by-size figures, a cohort card is a held figure still published.
+    Every /pdufa/ page must then carry no histogram, no cohort chip and no cohort sentence (the check, not a pass)."""
+    bad, pages = [], 0
+    for p in sorted(glob.glob(os.path.join(SITE, "pdufa", "**", "index.html"), recursive=True)):
+        if re.search(r"[\\/]_|bak", os.path.relpath(p, SITE)):
+            continue
+        pages += 1
+        slug = "/" + os.path.relpath(os.path.dirname(p), SITE).replace("\\", "/")
+        doc = open(p, encoding="utf-8", errors="replace").read()
+        for lab, rx in (("cohort histogram", r'class="coh-dist-v1"'),
+                        ("cohort chip", r"Cohort decision-day move \(history\)"),
+                        ("cohort sentence", r"-cap names had a median decision-day move|\w+-cap decisions in our"),
+                        ("cohort FAQ", r"What typically happens to an? \w+-cap stock into a PDUFA date")):
+            if re.search(rx, doc):
+                bad.append(f"{slug}: {lab} published while the size figures are held")
+    print(f"{pages} /pdufa page(s) checked for held cohort figures")
+    if bad:
+        for b in bad[:30]:
+            print("  FAIL " + b)
+        if len(bad) > 30:
+            print(f"  ... and {len(bad) - 30} more")
+        print("  fix: python hold_size_figures.py")
+        sys.exit(1)
+    print("  PASS: no cohort card, chip or sentence while the size figures are held (_size_hold.json)")
+
+
 def main():
+    sys.path.insert(0, HERE)
+    try:
+        from hold_size_figures import is_held
+        if is_held():
+            return held_check()
+    except ImportError:
+        pass
     stats = json.load(open(os.path.join(HERE, "runup_study_stats.json"), encoding="utf-8")).get("cohort_abs_move", {})
     want = collections.defaultdict(lambda: [0] * 9)
     absv = collections.defaultdict(list)

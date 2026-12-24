@@ -21,7 +21,7 @@ homepage fetched every row of the events API (limit 3000) to print one date. Thi
   6. the screener's count line is not a live region;
   7. /readouts carries the Event ItemList again, or more than 4KB of JSON-LD;
   8. /runup-by-year has no chart of the run-up by market-cap tier, or a bar does not print the median this guard
-     recomputes from the study;
+     recomputes from the study (while _size_hold.json holds the by-size figures: the chart is there at all);
   9. the homepage fetches the events API again, or build-info.json's calendar_updates differs from the dataset;
  10. the workflow does not run inject_a11y.py before inject_mobile_polish.py, the local chain does not run it, or
      quarantine_leads.py does not apply it to the pages it restores.
@@ -194,6 +194,13 @@ def main():
     # the medians recomputed here, independently of the builder, must be the numbers the chart prints
     import statistics
     rows8 = list(csv.DictReader(io.open(study, encoding="utf-8-sig", errors="replace")))
+    # 2026-12-24: while _size_hold.json holds the by-size figures (most study tiers were copied labels, not sizes
+    # measured at the decision date), the tier chart must be ABSENT from /runup-by-year: it is a held figure.
+    try:
+        from hold_size_figures import is_held
+        held8 = is_held()
+    except ImportError:
+        held8 = False
     for tier in order:
         v = []
         for r in rows8:
@@ -204,11 +211,15 @@ def main():
                     continue
                 if x == x and abs(x) != float("inf"):
                     v.append(x * 100)
-        if v:
+        if v and not held8:
             txt = f"{statistics.median(v):+.1f}%".replace("-", "&minus;")
             if f'<div class="rc-v">{txt}</div>' not in page:
                 bad.append(f"/runup-by-year: the {tier} bar does not print the study's median {txt} (n={len(v)})")
-    if not want or want.count('class="rc-r"') < 4:
+    if held8:
+        if 'class="rc-r"' in page or "by market-cap tier" in page:
+            bad.append("/runup-by-year: the run-up-by-tier chart is published while the size figures are held "
+                       "(python hold_size_figures.py)")
+    elif not want or want.count('class="rc-r"') < 4:
         bad.append("/runup-by-year: the study yields no run-up-by-tier chart")
     elif want not in page:
         bad.append("/runup-by-year: no chart of the run-up by market-cap tier, or it differs from the study's medians "
