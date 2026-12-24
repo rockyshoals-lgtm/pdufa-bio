@@ -40,6 +40,7 @@ xbi_daily_cache.json
 !catalysts_out/conference_presenters_VERIFIED_2026-08-12.csv
 !catalysts_out/catalysts_public.csv
 !conf_study/conference_runup_PUBLISHED.csv
+!conf_study/conference_size_flagged_rows.csv
 
 # --- model artifacts / research (not part of the site) ---
 gungnir_*.json
