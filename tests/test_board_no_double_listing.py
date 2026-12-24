@@ -83,6 +83,9 @@ def main():
         sys.exit(1)
 
     html = open(HOME, encoding="utf-8", errors="replace").read()
+    # 2026-12-24: the Latest additions box (build_changes_box.py) sits between the two lists in the side column; it is a
+    # log of what was added, not part of the board, so it is read out of both sections.
+    html = re.sub(r"<!--CHG:B-->.*?<!--CHG:E-->", " ", html, flags=re.S)
 
     i_up = html.find('<div class="list">')
     i_dec = html.find('<div class="decs">')

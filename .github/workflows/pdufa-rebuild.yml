@@ -1479,6 +1479,14 @@ jobs:
       - name: "Follow a ticker: per-ticker calendar feeds, Follow strip and What's next on decision pages"
         run: python build_follow.py
 
+      # 2026-12-24 (David: "Can we keep the clicks getting higher? Another hook?"): a "Latest additions" box on the
+      # home page, /calendar and every /ticker hub listing what entered pdufa.bio's records in the last 30 days
+      # (stated FDA decisions, goal-date moves, new goal dates, reported and held readouts), each dated by when it
+      # happened. /lib/changes-box.js marks the lines added since the reader's last visit, from two times kept only
+      # in their browser. After build_follow.py (the hub box sits under the Follow strip). tests/test_changes_box.py.
+      - name: "Latest additions box: home, calendar and ticker hubs"
+        run: python build_changes_box.py
+
       # 2026-11-27: the FDA label record on each approval page matches its page to the dataset, which later steps
       # (fix_dead_internal_links.py, the held-row quarantine) can still change. Write it once more from the final
       # dataset so tests/test_fda_label_record.py, which recomputes it, sees the same files. Idempotent.
@@ -1695,7 +1703,7 @@ jobs:
           # surface is born, and it wasn't. Backups are excluded explicitly instead.
           git add pdufa_site_src
           git reset -q -- 'pdufa_site_src/*.bak*' 'pdufa_site_src/**/*.bak*' 2>/dev/null || true
-          git add runup_study_stats.json pdufa_runup_bifrost_v2.csv runup_study_exclusions.json runup_t120_short.json _sitemap_lastmod.json _decision_published.json _decision_first_recorded.json _crl_first_seen.json _crl_letter_slugs.json _row_history.json
+          git add runup_study_stats.json pdufa_runup_bifrost_v2.csv runup_study_exclusions.json runup_t120_short.json _sitemap_lastmod.json _decision_published.json _decision_first_recorded.json _crl_first_seen.json _crl_letter_slugs.json _row_history.json _changes_box_seen.json
           git add _sponsor_cash.json 2>/dev/null || true   # 2026-12-06: SEC cash cache, so a day SEC is unreadable still shows the last read
           git add -f _readout_early_leads.json 2>/dev/null || true   # 2026-11-27: early sponsor results releases for future registry windows (leads to verify, never published)
           git add -f runup_study_excluded.csv   # .gitignore has *.csv; this one is the study's audit trail of removed rows

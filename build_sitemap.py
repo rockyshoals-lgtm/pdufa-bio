@@ -113,6 +113,7 @@ BOILER = [
     # 2026-12-20: build_follow.py's Follow strip and What's next block are navigation (the ticker's next dates and the
     # site's next goal dates), rebuilt every run; counting them would move lastmod on ~1,000 pages with no new content.
     re.compile(r"<!--FOLLOW:B-->.*?<!--FOLLOW:E-->", re.S),
+    re.compile(r"<!--CHG:B-->.*?<!--CHG:E-->", re.S),   # 2026-12-24 Latest additions box (build_changes_box.py)
     # The modification date itself, in both the meta block and the JSON-LD. This one is not
     # optional: the date is DERIVED from this hash, so if it also fed back into it, every build
     # would see a new hash, advance the date, rewrite it, and the date would climb every night

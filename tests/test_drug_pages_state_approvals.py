@@ -84,10 +84,28 @@ ROW = re.compile(r'<a class="row" href="/fda-decision/[A-Z]{1,6}-(\d{4}-\d{2}-\d
                  r'(.*?)</a>', re.S)
 
 
+# 2026-12-24 (PR 862 red team): a page whose latest "Approved" row has no FDA approval behind it states none in its
+# snippet, by design: build_drug_pages.py's _AP_DATE_NOT_THE_DRUG names each, with its reason (Niktimvo's Jan 15, 2025
+# vial sizes; Omvoh's Oct 27, 2025, which Drugs@FDA does not show). Only those slugs are excused here; the list lives in
+# the builder so the guard and the page cannot drift apart. Every other approved page must still say "approved", and
+# "FDA approved a supplemental application on <day>" does.
+def _not_the_drug():
+    import sys as _s
+    _s.path.insert(0, HERE)
+    try:
+        from build_drug_pages import _AP_DATE_NOT_THE_DRUG
+        return set(_AP_DATE_NOT_THE_DRUG)
+    except Exception:
+        return set()
+
+
 def test_approved_drug_pages_state_approval_in_description():
     import glob
     bad, seen = [], 0
+    skip = _not_the_drug()
     for p in sorted(glob.glob(os.path.join(SITE, "drug", "*", "index.html"))):
+        if os.path.basename(os.path.dirname(p)) in skip:
+            continue
         t = io.open(p, encoding="utf-8", errors="replace").read()
         rows = ROW.findall(t)
         if not rows:
