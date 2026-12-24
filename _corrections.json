@@ -1879,13 +1879,6 @@
   },
   {
    "date": "2026-12-23",
-   "page": "/ticker/GSK",
-   "was": "The decision history listed the Penmenvy approval: \"Feb 14, 2025 (announced Feb 18, 2025)\".",
-   "now": "GSK announced the approval on Saturday, February 15, 2025. February 18 is the first US trading day after it (February 17 was a market holiday).",
-   "source": "https://www.pdufa.bio/fda-decision/GSK-2025-02-18"
-  },
-  {
-   "date": "2026-12-23",
    "page": "/ticker/INCY",
    "was": "The decision history listed the Niktimvo vials approval: \"Jan 16, 2025 (announced; no public FDA record of the day)\".",
    "now": "The approval was announced on January 15, 2025, after the close; the FDA's action day is not on a public FDA record. January 16 is the first trading day after the release.",
@@ -1897,13 +1890,6 @@
    "was": "The decision history listed the Niktimvo vials approval: \"Jan 16, 2025 (announced; no public FDA record of the day)\".",
    "now": "The approval was announced on January 15, 2025, after the close; the FDA's action day is not on a public FDA record. January 16 is the first trading day after the release.",
    "source": "https://www.pdufa.bio/fda-decision/SNDX-2025-01-16"
-  },
-  {
-   "date": "2026-12-23",
-   "page": "/ticker/NVAX",
-   "was": "The decision history listed the NUVAXOVID approval: \"May 16, 2025 (announced May 19, 2025)\".",
-   "now": "Novavax disclosed the approval in an 8-K on May 16, 2025, the FDA's action day; its press release followed on May 19.",
-   "source": "https://www.pdufa.bio/fda-decision/NVAX-2025-05-19"
   },
   {
    "date": "2026-12-23",
@@ -1946,6 +1932,27 @@
    "was": "The pediatric Complete Response Letter was listed as \"FDA decision · Feb 1, 2026\", as if the FDA acted that day.",
    "now": "February 1, 2026 is the day Pharming announced the letter; its release does not give the FDA's action day and the letter is not in the FDA's public file. The row now reads \"announced Feb 1, 2026\".",
    "source": "https://www.pdufa.bio/fda-decision/PHAR-2026-02-02"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/ticker/GSK",
+   "was": "The decision history listed the Penmenvy approval: \"Feb 14, 2025 (announced Feb 18, 2025)\".",
+   "now": "GSK's US release (Business Wire) is dated February 14, 2025, the FDA's day, so the row shows February 14 alone. February 18 is the first US trading day after it (February 17 was a market holiday).",
+   "source": "https://www.pdufa.bio/fda-decision/GSK-2025-02-18"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/GSK-2025-02-18",
+   "was": "Said GSK announced the Penmenvy approval on Saturday, February 15, 2025, from London.",
+   "now": "GSK's US release on Business Wire is dated Friday, February 14, 2025, the FDA's day; the London release is dated February 15. February 17 was a US market holiday, so February 18 stays the first trading day measured.",
+   "source": "https://www.businesswire.com/news/home/20250214551710/en"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/NVAX-2025-05-19",
+   "was": "Said Novavax announced the NUVAXOVID approval on May 16, 2025, per its 8-K.",
+   "now": "Novavax's press release is dated May 19, 2025, and its 8-K was filed that day at 7:34 AM ET; May 16, the FDA's day, is the 8-K's date of report.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1000694/000110465925050226/"
   }
  ],
  "legacy": [
