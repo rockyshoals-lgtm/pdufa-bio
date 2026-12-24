@@ -475,7 +475,13 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
     items = []
     for j, p in enumerate(sorted(past.get(tk, []), key=lambda x: x['date'], reverse=True), 1):
         if os.path.exists(os.path.join(SITE, 'fda-decision', f"{tk}-{p['date']}", 'index.html')):
+            # 2026-12-24 (SEO thread, site audit): each entry carries a name, so structured-data readers (Search
+            # Console's report, OpenSEO) list the decision instead of "Unnamed item" on 142 ticker pages
+            _w = ("FDA approval" if p.get('outcome') == 'Approved' else
+                  "Complete Response Letter" if p.get('outcome') == 'CRL' else "FDA decision")
+            _l = str(p.get('label') or '').strip()
             items.append({"@type": "ListItem", "position": len(items) + 1,
+                          "name": f"{_l}: {_w}" if _l else _w,
                           "url": f"https://www.pdufa.bio/fda-decision/{tk}-{p['date']}"})
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "BreadcrumbList", "itemListElement": [
