@@ -27,6 +27,7 @@ Two rules that matter more than the schema:
     python build_ticker_faq.py [--dry-run] [--limit N]
 """
 import argparse, datetime as dt, glob, html, json, os, re, sys
+from held_rows import held as _held  # 2026-12-24
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -200,7 +201,8 @@ def faqs(tk, company, rows, decisions, runup, cohort):
 
     # 1. The timing question. This is the query.
     upcoming = sorted([r for r in rows if (r.get("d") or "") >= today
-                       and str(r.get("st") or "").lower() not in ("decided", "withdrawn", "reported", "ended")],
+                       and str(r.get("st") or "").lower() not in ("decided", "withdrawn", "reported", "ended")
+                       and not _held(r)],   # 2026-12-24 (held_rows.py): a held row is not the next catalyst
                       key=lambda r: r["d"])
     # 2026-11-30 (live check): a readout reported today keeps today's date, so /ticker/SLGL answered "the next catalyst
     # is SGT-610 ... That date is a confirmed date" hours after Sol-Gel released the results. Reported/ended rows are

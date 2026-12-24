@@ -46,6 +46,7 @@ OUT = os.path.join(SITE, "drug")
 DATASET = os.path.join(SITE, "api", "v1", "dataset.mjs")
 BASE = "https://www.pdufa.bio"
 
+from held_rows import held as _held, held_label as _held_label  # 2026-12-24: shared HELD rows
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 # Trailing descriptors that name an EVENT about the drug, not the drug.
@@ -857,6 +858,13 @@ def main():
             if str((r.get("_d") or {}).get("goal_date") or "").lower() == "not announced":
                 _e = str(((r.get("_d") or {}).get("expected_decision") or {}).get("when") or "")
                 when = "goal date not announced" + (f"; sponsor expects a decision in {_e}" if _e else "")
+            if _held(r) and str(r.get("st") or "").lower() != "reported":
+                # 2026-12-24 (held_rows.py): shown with its reason and date, linking the filing, never as on track
+                events.append(f'<a class="row" href="{esc(_held(r)["url"])}" rel="nofollow">'
+                              f'<span class="t">{esc(typ)} &middot; {esc(when)} '
+                              f'<span class="bad">{esc(_held_label(r))}</span></span>'
+                              f'<span class="d">{esc(tk)}</span></a>')
+                continue
             conf = confirmed.get(r.get("id"))
             if conf:
                 oc = str(conf.get("outcome", "")).lower()
@@ -910,7 +918,8 @@ def main():
         up = [r for r in rs if ((r.get("d") or "") >= today or
                                 str(r.get("st") or "").lower() == "under review")
               and str(r.get("st") or "").lower() not in ("decided", "withdrawn")
-              and r.get("id") not in confirmed]
+              and r.get("id") not in confirmed
+              and not _held(r)]   # 2026-12-24 (held_rows.py): a held row is not a next catalyst
         # Audit 2026-10-03 (Tier 2.1/3.1): an approval is dated by the FDA's action date where the
         # FDA's own record states it (JUVMO: letter 2026-09-25, AbbVie release 09-28). The row is
         # keyed on the first public day; the page states the FDA's date.
