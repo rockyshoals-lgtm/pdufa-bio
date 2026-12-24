@@ -6891,7 +6891,17 @@ export default [
    "guided_label": "December 2026",
    "readout_described": "AL001 Phase 1 lithium brain imaging trial in healthy adults Full pharmacokinetic and\u2026",
    "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the S-3 filed 2026-11-17: 'Full pharmacokinetics and pharmacodynamic results are expected in December 2026.' Corroborated by the company's 8-K of 2026-11-17 ('to announce the final results in December 2026'). No later filing changes it.",
-   "nct_stated": "NCT06921590"
+   "nct_stated": "NCT06921590",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-21",
+    "headline": "Alzamend Neuro Announces Full Data from Massachusetts General Hospital Brain Imaging Study: AL001 Bioequivalent to Lithium Carbonate in the Blood, with Favorable Trends in Brain Lithium Delivery",
+    "url": "https://www.prnewswire.com/news-releases/alzamend-neuro-announces-full-data-from-massachusetts-general-hospital-brain-imaging-study-al001-bioequivalent-to-lithium-carbonate-in-the-blood-with-favorable-trends-in-brain-lithium-delivery-302972775.html",
+    "quote": "Peak lithium concentration was numerically higher with AL001 in the whole brain (by about 11%)",
+    "checked": "2026-12-23",
+    "reviewed": "2026-12-23",
+    "basis": "read by hand 2026-12-23: PR Newswire, December 21, 2026, 08:26 ET; the release reports this trial and says \u201cPeak lithium concentration was numerically higher with AL001 in the whole brain (by about 11%)\u201d"
+   }
   },
   "dm": "2026-12"
  },
@@ -18688,7 +18698,17 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-05)"
     }
    ],
-   "ta_basis": "Company release: indication stated as Obesity with elevated inflammation (cardiovascular risk)"
+   "ta_basis": "Company release: indication stated as Obesity with elevated inflammation (cardiovascular risk)",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-22",
+    "headline": "BioAge Reports Positive Topline Phase 2 QUELL-CV Results for BGE-102, Demonstrating Deep and Sustained Reductions in Inflammation and Supporting Best-in-Class Potential",
+    "url": "https://www.globenewswire.com/news-release/2026/12/22/3425842/0/en/bioage-reports-positive-topline-phase-2-quell-cv-results-for-bge-102-demonstrating-deep-and-sustained-reductions-in-inflammation-and-supporting-best-in-class-potential.html",
+    "quote": "Median hsCRP reductions from baseline at Week 12 were 71% (30 mg), 78% (60 mg), and 71% (90 mg)",
+    "checked": "2026-12-23",
+    "reviewed": "2026-12-23",
+    "basis": "read by hand 2026-12-23: GlobeNewswire, December 22, 2026, 07:00 ET; the release reports this trial and says \u201cMedian hsCRP reductions from baseline at Week 12 were 71% (30 mg), 78% (60 mg), and 71% (90 mg)\u201d"
+   }
   },
   "dm": "2026-12"
  },
@@ -18891,7 +18911,17 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-10)"
     }
    ],
-   "ta_basis": "Company release: indication stated as SLE, RA, Sjogren's disease"
+   "ta_basis": "Company release: indication stated as SLE, RA, Sjogren's disease",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-22",
+    "headline": "Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978",
+    "url": "https://www.globenewswire.com/news-release/2026/12/22/3425857/0/en/cullinan-therapeutics-showcases-deep-and-durable-clinical-responses-across-three-autoimmune-diseases-with-cd19-t-cell-engager-cln-978.html",
+    "quote": "all five patients receiving multiple doses of CLN-978 (20 \u00b5g MAD) experienced clinical benefit",
+    "checked": "2026-12-23",
+    "reviewed": "2026-12-23",
+    "basis": "read by hand 2026-12-23: GlobeNewswire, December 22, 2026, 07:00 ET; the release reports this trial and says \u201call five patients receiving multiple doses of CLN-978 (20 \u00b5g MAD) experienced clinical benefit\u201d"
+   }
   },
   "dm": "2026-12"
  },
@@ -30854,7 +30884,17 @@ export default [
      "note": "created 2026-11-25 from the company's own statement (8-K 2026-11-02)"
     }
    ],
-   "ta_basis": "Company release: indication stated as Myotonic dystrophy type 1"
+   "ta_basis": "Company release: indication stated as Myotonic dystrophy type 1",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-21",
+    "headline": "Vertex Provides Update on Phase 1/2 GALILEO Study of VX-670 in Myotonic Dystrophy Type 1",
+    "url": "https://www.biospace.com/press-releases/vertex-provides-update-on-phase-1-2-galileo-study-of-vx-670-in-myotonic-dystrophy-type-1",
+    "quote": "treatment with VX-670 at 12 mg/kg resulted in 24.5% mean splicing correction compared to baseline at Day 15",
+    "checked": "2026-12-23",
+    "reviewed": "2026-12-23",
+    "basis": "read by hand 2026-12-23: Business Wire (BOSTON), December 21, 2026; read on BioSpace's copy, no time printed; the release reports this trial and says \u201ctreatment with VX-670 at 12 mg/kg resulted in 24.5% mean splicing correction compared to baseline at Day 15\u201d"
+   }
   }
  },
  {
@@ -38339,7 +38379,17 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (press release 2026-10-29)"
     }
    ],
-   "ta_basis": "Company release: indication stated as hidradenitis suppurativa"
+   "ta_basis": "Company release: indication stated as hidradenitis suppurativa",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-21",
+    "headline": "Incyte Reports Topline Results from Phase 3 TRuE-HS Program Evaluating Ruxolitinib Cream (Opzelura\u00ae) in Patients with Hidradenitis Suppurativa",
+    "url": "https://www.businesswire.com/news/home/20261221740139/en/Incyte-Reports-Topline-Results-from-Phase-3-TRuE-HS-Program-Evaluating-Ruxolitinib-Cream-Opzelura-in-Patients-with-Hidradenitis-Suppurativa",
+    "quote": "In TRuE-HS2, statistical significance was not met on the primary endpoint",
+    "checked": "2026-12-23",
+    "reviewed": "2026-12-23",
+    "basis": "read by hand 2026-12-23: Business Wire, December 21, 2026 (date from the release address; no time printed); the release reports this trial and says \u201cIn TRuE-HS2, statistical significance was not met on the primary endpoint\u201d"
+   }
   },
   "dm": "2026-12"
  },
@@ -44788,7 +44838,17 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-11-19)"
     }
    ],
-   "ta_basis": "indication named in company source: Immune thrombocytopenia, first line"
+   "ta_basis": "indication named in company source: Immune thrombocytopenia, first line",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-21",
+    "headline": "Novartis provides update on Phase III VAYHIT1 study of ianalumab in first-line immune thrombocytopenia",
+    "url": "https://www.novartis.com/news/media-releases/novartis-provides-update-phase-iii-vayhit1-study-ianalumab-first-line-immune-thrombocytopenia",
+    "quote": "The results numerically favored ianalumab but did not reach statistical significance.",
+    "checked": "2026-12-23",
+    "reviewed": "2026-12-23",
+    "basis": "read by hand 2026-12-23: Novartis media release, December 21, 2026 (no time printed); the release reports this trial and says \u201cThe results numerically favored ianalumab but did not reach statistical significance.\u201d"
+   }
   }
  },
  {
