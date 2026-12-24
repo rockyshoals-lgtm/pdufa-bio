@@ -126,7 +126,9 @@ const CORE = e => ({
 // rendered on /pdufa/* — charging for them was leaky and dishonest. They are now Core.
 // Pro sells what we do NOT publish as data: the per-event daily run-up series (/api/v1/runup),
 // bulk export, .ics feeds, webhooks, and 100k/mo quota.
-const CORE_EXTRA = ['nct_id','indication','market_cap_usd','cash_runway_months','days_to_decision',
+/* 2026-12-23: market_cap_as_of is the Eastern day market_cap_usd was last refreshed; null when that day is not
+   recorded (values refreshed before the stamp existed). A feed outage keeps the old value and its old day. */
+const CORE_EXTRA = ['nct_id','indication','market_cap_usd','market_cap_as_of','cash_runway_months','days_to_decision',
   'cohort_move_median_pct','cohort_move_p25_pct','cohort_move_p75_pct','cohort_n','runup_summary',
   /* Audit 09-15 ORDER 4: the provenance the site stands on, in the feed. `source` names the
      filing ("Corcept 8-K 2026-07-29 (EX-99.1)"), `source_url` is the primary document, and

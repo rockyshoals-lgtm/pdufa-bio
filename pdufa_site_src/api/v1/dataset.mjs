@@ -54357,5 +54357,86 @@ export default [
    "runup_summary": null,
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
+ },
+ {
+  "id": "pdufa_cmps_2027-07-04",
+  "t": "CMPS",
+  "company": "COMPASS Pathways plc",
+  "d": "2027-07-04",
+  "dp": "day",
+  "name": "COMP360 (psilocybin) - treatment-resistant depression (NDA, priority review)",
+  "type": "PDUFA",
+  "ta": "CNS/Neurology",
+  "cap": "",
+  "st": "Upcoming",
+  "ua": "2026-12-23T23:57:01Z",
+  "url": "/pdufa/CMPS-comp360-trd",
+  "_d": {
+   "indication": "Treatment-resistant depression (TRD)",
+   "event_slug": "CMPS-comp360-trd",
+   "source": "Compass Pathways press release 2026-12-23, 6:30 AM ET (Business Wire), NDA accepted with priority review",
+   "source_url": "https://www.businesswire.com/news/home/20261223456848/en/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression",
+   "source_quote": "FDA has granted a Priority Review with a customary 6-month PDUFA action date of July 4, 2027",
+   "source_note": "Announced by the sponsor 2026-12-23 and re-read from the release the same day; the date is the sponsor's own statement.",
+   "app_type": "NDA",
+   "app_type_quote": "accepted its New Drug Application (NDA) for COMP360",
+   "filed_indication": "Treatment-resistant depression (TRD)",
+   "indication_quote": "for treatment-resistant depression (TRD)",
+   "review_type": "priority",
+   "verified_at": "2026-12-23",
+   "early_action": "the FDA stated in its filing acceptance letter that it plans to act early on this NDA under an expedited review",
+   "sponsor_caveat": "the FDA stated in its filing acceptance letter that it plans to act early on this NDA under an expedited review",
+   "sponsor_caveat_source": "Compass Pathways release, December 23, 2026",
+   "sponsor_caveat_url": "https://www.businesswire.com/news/home/20261223456848/en/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression",
+   "sponsor_caveat_date": "2026-12-23",
+   "sponsor_caveat_checked": "2026-12-23"
+  }
+ },
+ {
+  "id": "pdufa_bhvn_2027-03-31",
+  "t": "BHVN",
+  "company": "Biohaven Ltd.",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "dm": "2027-03",
+  "name": "VYGLXIA (troriluzole) - spinocerebellar ataxia (NDA resubmission)",
+  "type": "PDUFA",
+  "ta": "Neurology",
+  "cap": "",
+  "st": "Upcoming",
+  "ua": "2026-12-24T00:01:48Z",
+  "url": "/pdufa/BHVN-vyglxia-troriluzole-sca",
+  "_d": {
+   "indication": "Spinocerebellar ataxia (SCA)",
+   "event_slug": "BHVN-vyglxia-troriluzole-sca",
+   "source": "Biohaven 8-K 2026-10-22 (NDA resubmission accepted)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000083/bhvn-20261022.htm",
+   "source_quote": "has assigned a user fee goal date in the first quarter of 2027.",
+   "source_note": "Found 2026-12-23 by checking FDA advisory committee notices against the dataset, and read on the sponsor's 8-K itself; the quarter is the sponsor's own statement.",
+   "date_note": "Biohaven stated the user fee goal date as the first quarter of 2027, with no day. The row is keyed to the quarter's last day as a sort key only; it is not a stated goal day.",
+   "goal_date": "Q1 2027 (quarter stated by the sponsor)",
+   "app_type": "NDA",
+   "app_type_quote": "the company's new drug application resubmission for Vyglxia (troriluzole) in SCA has been accepted for review.",
+   "filed_indication": "Spinocerebellar ataxia (SCA)",
+   "indication_quote": "provided an update on the spinocerebeller ataxia (SCA) program",
+   "review_type": "unstated",
+   "verified_at": "2026-12-23",
+   "listing": "NYSE: BHVN",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-23 from the sponsor's own statement (8-K 2026-10-22): quarter only"
+    }
+   ],
+   "sponsor_caveat": "The FDA plans to convene a meeting of the Peripheral and Central Nervous System Advisory Committee to obtain input from external stakeholders.",
+   "sponsor_caveat_source": "Biohaven 8-K, October 22, 2026",
+   "sponsor_caveat_url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000083/bhvn-20261022.htm",
+   "sponsor_caveat_date": "2026-10-22",
+   "sponsor_caveat_checked": "2026-12-23",
+   "adcom_date": "2027-02-08",
+   "adcom_source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
+   "adcom_source_quote": "The meeting will be held on February 8, 2027, from 8:30 a.m. to 4:00 p.m. Eastern Time."
+  }
  }
 ];

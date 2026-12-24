@@ -1,0 +1,23 @@
+[
+ {
+  "ticker": "CMPS",
+  "company": "COMPASS Pathways plc",
+  "drug": "COMP360 (psilocybin)",
+  "indication": "Treatment-resistant depression (TRD)",
+  "app_type": "NDA",
+  "review": "priority",
+  "goal_date": "2027-07-04",
+  "goal_precision": "day",
+  "goal_quote": "FDA has granted a Priority Review with a customary 6-month PDUFA action date of July 4, 2027",
+  "app_type_quote": "accepted its New Drug Application (NDA) for COMP360",
+  "indication_quote": "for treatment-resistant depression (TRD)",
+  "source_url": "https://www.businesswire.com/news/home/20261223456848/en/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression",
+  "company_copy_url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx",
+  "source_label": "Compass Pathways press release 2026-12-23, 6:30 AM ET (Business Wire), NDA accepted with priority review",
+  "source_date": "2026-12-23",
+  "early_action": "the FDA stated in its filing acceptance letter that it plans to act early on this NDA under an expedited review",
+  "notes": "Found 2026-12-23 (Eastern) by an OMW sweep of sponsor releases. The company calls July 4, 2027 the 'customary 6-month PDUFA action date' and says the FDA plans to act early (the program holds a Commissioner's National Priority Voucher, Compass release Apr 24, 2026). July 4, 2027 is a Sunday and a federal holiday; the row keeps the sponsor's stated date.",
+  "rt_verdict": "CONFIRMED",
+  "rt_reason": "Thread read the release on Business Wire and on Compass's investor site 2026-12-23 (dated December 23, 2026) and its StockTitan copy (Business Wire, 'LONDON & JERSEY CITY, N.J.', published 06:30 AM EST): PDUFA sentence, early-action sentence, NDA acceptance and indication read on the page."
+ }
+]
