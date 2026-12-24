@@ -20,6 +20,7 @@ sys.path.insert(0, HERE)
 import held_rows as H  # noqa: E402
 import build_calendar_feed as F  # noqa: E402
 import sync_screener_data as S  # noqa: E402
+import build_readout_months as M  # noqa: E402
 
 SITE = os.path.join(HERE, "pdufa_site_src")
 SAMPLE = {"id": "readout_x_2027-12-31", "t": "XXXX", "type": "Readout", "st": "Guided", "d": "2027-12-31", "dp": "quarter",
@@ -38,6 +39,13 @@ def main():
         fails.append("calendar feed: a held row is written as an event")
     if S.screener_row(SAMPLE).get("st") != "Held":
         fails.append("screener: a held row is not status Held")
+    day_row = dict(SAMPLE, id="readout_x_2027-03-15", d="2027-03-15", dp="day")
+    rep_, gd_, est_, loose_ = M.sections([day_row], "2027-03")
+    if gd_ or M.held_in([day_row], "2027-03") != [day_row]:
+        fails.append("month pages: a held row is counted as company-guided, or missing from the Held section")
+    blk, _n = M.render([day_row], "2027-03", dt.date(2026, 12, 24), SITE)
+    if "Held (1)" not in blk or "December 9, 2026" not in blk:
+        fails.append("month pages: the Held section does not name the reason and date")
     src = io.open(os.path.join(SITE, "api", "v1", "dataset.mjs"), encoding="utf-8", errors="replace").read()
     rows = json.loads(src[src.index("["):src.rindex("]") + 1])
     held = [r for r in rows if r.get("type") == "Readout" and H.held(r) and r.get("st") != "Reported"]
