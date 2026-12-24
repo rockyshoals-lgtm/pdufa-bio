@@ -3943,11 +3943,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/lorigerlimab-linnet",
-   "destination": "/drug/lorigerlimab",
-   "permanent": true
-  },
-  {
    "source": "/drug/lumateperone",
    "destination": "/drug/caplyta",
    "permanent": true
@@ -4975,6 +4970,16 @@
   {
    "source": "/drug/lcar-b38m-car-t",
    "destination": "/ticker/LEGN",
+   "permanent": true
+  },
+  {
+   "source": "/drug/lorigerlimab",
+   "destination": "/ticker/MGNX",
+   "permanent": true
+  },
+  {
+   "source": "/drug/lorigerlimab-linnet",
+   "destination": "/ticker/MGNX",
    "permanent": true
   },
   {
