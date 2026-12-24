@@ -46,6 +46,7 @@ from build_crl_facts import esc, pretty  # noqa: E402
 from fetch_earnings_dates import period_end  # noqa: E402
 from fetch_earnings_sec import fresh  # noqa: E402
 from site_dates import eastern_today  # noqa: E402
+from thin_pages import mark  # noqa: E402
 
 CACHE = os.path.join(HERE, "_earnings_dates.json")
 SEC_CACHE = os.path.join(HERE, "_earnings_sec.json")
@@ -790,7 +791,7 @@ def ticker_page(tk, T, pages, today, fetched, site):
     if near:
         B.append('<p class="sub" data-earn="near">Other earnings pages: ' + " &middot; ".join(
             f'<a href="/earnings/{esc(x)}">{esc(T[x]["name"])} ({esc(x)})</a>' for x in near) + '</p>')
-    return page(title, desc, f"/earnings/{tk}", B)
+    return mark(page(title, desc, f"/earnings/{tk}", B), f"/earnings/{tk}")   # noindex only under thin_pages.MODE "noindex"
 
 
 def main(argv=None):
