@@ -1953,6 +1953,13 @@
    "was": "Said Novavax announced the NUVAXOVID approval on May 16, 2025, per its 8-K.",
    "now": "Novavax's press release is dated May 19, 2025, and its 8-K was filed that day at 7:34 AM ET; May 16, the FDA's day, is the 8-K's date of report.",
    "source": "https://www.sec.gov/Archives/edgar/data/1000694/000110465925050226/"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/SMMT-2026-11-15",
+   "was": "A decision page for Summit's ivonescimab Complete Response Letter dated November 15, 2026, the announcement day, a Sunday.",
+   "now": "The FDA's Complete Response Letter on ivonescimab (BLA 761524) is dated November 13, 2026 and Summit announced it on Sunday, November 15, 2026. The decision now has its page on November 16, the first day Summit's shares traded on the news. The page is retired and redirects to /fda-decision/SMMT-2026-11-16.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm"
   }
  ],
  "legacy": [

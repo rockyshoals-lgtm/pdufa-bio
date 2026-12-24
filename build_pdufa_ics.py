@@ -173,7 +173,8 @@ def event(r, kind, today, uid_, partners=()):
         tk_all = tk
 
     if kind == "decided":
-        when = str(r.get("dcd") or d)[:10]
+        when = str(dd.get("announcement_date") or r.get("dcd") or d)[:10]
+        pkey = str(r.get("dcd") or d)[:10]   # 2026-12-24 (OMW): the page key; the event sits on the release's own day
         s, end = dt.date.fromisoformat(when), dt.date.fromisoformat(when) + dt.timedelta(days=1)
         k = decision_kind(r)
         dsrc = U.https(dd.get("decision_source_url")) or U.https(dd.get("fda_action_source_url"))
@@ -195,9 +196,9 @@ def event(r, kind, today, uid_, partners=()):
         if dd.get("goal_unsourced") and src:
             further = " ".join(dict.fromkeys(x for x in (src, further) if x and x != dsrc))
             src = ""
-        dpage = os.path.join(SITE, "fda-decision", f"{tk}-{when}", "index.html")
+        dpage = os.path.join(SITE, "fda-decision", f"{tk}-{pkey}", "index.html")
         if os.path.exists(dpage):
-            page = f"{BASE}/fda-decision/{tk}-{when}"
+            page = f"{BASE}/fda-decision/{tk}-{pkey}"
         summary = f"{tk_all} FDA decision ({r.get('oc')}{caveat}): {drug}"
         # 2026-12-11 (red team, LLY Foundayo T2D): a row whose sponsor stated no goal date (goal_unsourced) was
         # given "The PDUFA goal date was December 11" -- its announcement day. Say no goal date is on record.

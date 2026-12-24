@@ -5181,6 +5181,11 @@
    "source": "/fda-decision/PHAR-2026-02-01",
    "destination": "/fda-decision/PHAR-2026-02-02",
    "permanent": true
+  },
+  {
+   "source": "/fda-decision/SMMT-2026-11-15",
+   "destination": "/fda-decision/SMMT-2026-11-16",
+   "permanent": true
   }
  ],
  "headers": [
