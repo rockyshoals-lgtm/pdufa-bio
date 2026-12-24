@@ -52,14 +52,24 @@ except Exception:
     REWRITES = set()
 
 
-def leaf_name(doc, fallback):
+def _h1_text(raw):
+    t = html.unescape(re.sub(r"<[^>]+>", " ", raw))
+    t = re.sub(r"\s+", " ", t).strip()
+    return re.sub(r"\s+([:,.;])", r"\1", t)        # "...CLL/SLL : Oct 2" left by a removed span
+
+
+def leaf_name(doc, fallback, decision=False):
     m = re.search(r"<h1[^>]*>(.*?)</h1>", doc, re.S)
     if m:
-        t = html.unescape(re.sub(r"<[^>]+>", " ", m.group(1)))
-        t = re.sub(r"\s+", " ", t).strip()
-        t = re.sub(r"\s+([:,.;])", r"\1", t)        # "...CLL/SLL : Oct 2" left by a removed span
+        t = _h1_text(m.group(1))
         if 2 <= len(t) <= 110:
             return t
+        # 2026-12-24: a decision page whose h1 runs past 110 characters (ENTYVIO's two pediatric uses) fell back to
+        # the slug ("Tak 2026 12 21"). Cut the indication from its span instead ("FDA approval for ..." -> "FDA approval"), keeping drug, outcome and date.
+        if decision:
+            t = _h1_text(re.sub(r'(<span class="g">)(.*?)( for .*?)?(</span>)', r"\1\2\4", m.group(1), count=1, flags=re.S))
+            if 2 <= len(t) <= 110:
+                return t
     return fallback
 
 
@@ -72,7 +82,7 @@ def crumb_for(rel, doc):
         last = i == len(segs) - 1
         pretty = LABELS.get(s.lower(), re.sub(r"[-_]+", " ", s).strip().title())
         if last:
-            pretty = leaf_name(doc, pretty)
+            pretty = leaf_name(doc, pretty, decision=segs[0] == "fda-decision")
         entry = {"@type": "ListItem", "position": pos, "name": pretty}
         target = "/".join(segs[:i + 1])
         if not last and os.path.exists(os.path.join(SITE, target, "index.html")):
