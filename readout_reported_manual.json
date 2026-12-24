@@ -2707,6 +2707,17 @@
    "source_url": "https://www.novartis.com/news/media-releases/novartis-rhapsido-remibrutinib-phase-iii-trial-shows-clinically-meaningful-symptom-improvement-adolescents-chronic-spontaneous-urticaria-csu",
    "guided_window": "2026-12-31",
    "note": "OMW 2026-12-19; release time 07:15 CET from the Ritzau copy of the release, so Dec 17 is the US trading day; red-teamed against Novartis's release"
+  },
+  {
+   "id": "readout_amgn_2026-07-15",
+   "t": "AMGN",
+   "drug": "tezepelumab (TEZSPIRE)",
+   "reported_date": "2026-08-27",
+   "outcome": "reported",
+   "summary": "Amgen reported the Phase 3 CROSSING topline in eosinophilic esophagitis on 2026-08-27: “TEZSPIRE® Demonstrates Positive Phase 3 Results in Eosinophilic Esophagitis Across Both Co-Primary and All Key Secondary Endpoints” (Amgen press release; no time printed). Per Amgen, “TEZSPIRE demonstrated statistically significant and clinically meaningful improvements”.",
+   "source_url": "https://www.amgen.com/newsroom/press-releases/2026/08/tezspire-demonstrates-positive-phase-3-results-in-eosinophilic-esophagitis-across-both-co-primary-and-all-key-secondary-endpoints",
+   "guided_window": "2026-07-15",
+   "note": "OMW 2026-12-23: found on re-check of passed readouts; row had said no topline found"
   }
  ]
 }
