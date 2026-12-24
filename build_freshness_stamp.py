@@ -216,7 +216,7 @@ var w=j.data_built_at||j.built;if(w){var x=new Date(w);if(!isNaN(x)){b.setAttrib
 </script>"""
 
 
-def block(date_iso, home=False, nxt=None):
+def block(date_iso, home=False, nxt=None, caveat=True):
     """Per-page markup. The date is baked because a crawler has to see it.
 
     The earlier version rendered the time client-side, which was fine for humans and useless for
@@ -254,7 +254,7 @@ def block(date_iso, home=False, nxt=None):
            f'style="color:#eef4fc;margin-left:4px">{nxt[1]}</a>'
            f'<b data-fresh-next style="color:#eef4fc;font-weight:400">'
            f'{(", past its goal date of " if nxt[2] < 0 else " on ") + human(nxt[0].isoformat())}</b>'
-           f'{next_caveat(nxt)}</span>'
+           f'{next_caveat(nxt) if caveat else ""}</span>'
            if nxt else
            f'<span>next FDA decision on our calendar:<a data-fresh-tk href="/calendar" style="color:#eef4fc;margin-left:4px">'
            f'none dated</a><b data-fresh-next style="color:#eef4fc;font-weight:400"></b></span>')
@@ -359,7 +359,11 @@ def main():
         if SKIP.search(p):
             continue
         rel = os.path.relpath(p, SITE).replace("\\", "/")
-        blk = block(dates.get("pdufa_site_src/" + rel), home=(rel == "index.html"), nxt=nxt)
+        # 2026-12-24: /changes is the verbatim record of dataset edits; tests/test_row_history.py keeps every forecast
+        # word off its own text, and the sponsor note ("Cogent expects this date to be extended") is one. The record
+        # page gets the stamp without that note; every other page keeps it.
+        blk = block(dates.get("pdufa_site_src/" + rel), home=(rel == "index.html"), nxt=nxt,
+                    caveat=(rel != "changes/index.html"))
         doc = open(p, encoding="utf-8", errors="replace").read()
         if B in doc:
             doc = doc.split(B, 1)[0] + blk + doc.split(E, 1)[1]
