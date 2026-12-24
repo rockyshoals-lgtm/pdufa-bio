@@ -705,6 +705,10 @@ def main():
     a = ap.parse_args()
     fwd, past, name, slugs, readouts, confs = load_data()
     tickers = set(fwd) | set(past) | set(readouts) | set(WIN)
+    # 2026-12-24 (rebuild blocked): a ticker whose only lines are sourced status lines (ticker_status.json: CABA after
+    # its readout rows left on the Dec 22 clinical hold) fell out of this set, so its hub kept the old template and
+    # test_ticker_status_lines failed. Every ticker with a status line gets a hub.
+    tickers |= set(_status())
     # 2026-11-26 (red team): a hub whose last readout row left the dataset (company acquired, readout reported
     # and retired, estimate replaced under another ticker) fell out of this set and was never rebuilt, so it kept
     # listing the removed rows and linking drug pages that no longer exist (12 hubs, CSTL still showed FCX-007,
