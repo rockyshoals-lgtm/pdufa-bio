@@ -131,6 +131,25 @@ def later_rows(today):
     return n, int(cal_year) + 1
 
 
+def later_first(today):
+    """(iso, rows) of the earliest pending goal date on the month pages of years after /calendar's grid, read from those
+    pages like later_rows(); (None, []) when there is none."""
+    cal = os.path.join(SITE, "calendar", "index.html")
+    if not os.path.exists(cal):
+        return None, []
+    heads = re.findall(r'<div class="mhead">[A-Za-z]+ (\d{4})</div>', open(cal, encoding="utf-8", errors="replace").read())
+    cal_year = max(heads) if heads else today[:4]
+    rows = []
+    for p in glob.glob(os.path.join(SITE, "calendar", "20[0-9][0-9]", "*", "index.html")):
+        if p.split(os.sep)[-3] <= cal_year:
+            continue
+        doc = open(p, encoding="utf-8", errors="replace").read()
+        rows += [r for r in parse(re.sub(re.escape(B) + ".*?" + re.escape(E), "", doc, flags=re.S))
+                 if not (r["approved"] or r["crl"]) and r["iso"] and _row_ahead(r["text"], r["iso"], today)]
+    first = min((r["iso"] for r in rows), default=None)
+    return first, rows
+
+
 def _unlisted_decision_pages(rows):
     """Decision pages that exist but are not rows on /decisions (e.g. a device not-approvable letter)."""
     listed = {r.get("slug") for r in rows if r.get("slug")}
@@ -206,6 +225,21 @@ def sentence(path, rows):
                 s += f", the next on {MONTHS[m_ - 1]} {d_}, {y_}{_next_who(rest, nxt)}"
             if later:
                 s += f", and {later} more {'are' if later != 1 else 'is'} already set for {later_year} and later"
+            s += "; each links the filing it came from, and the calendar is updated daily. "
+        elif later:
+            # 2026-12-24 (SEO thread): once the year's last goal date is decided, moved or past (Cogent's bezuclastinib,
+            # Dec 30, 2026), the forward sentence vanished and the most-quoted sentence on the site would have opened on
+            # "This page lists N FDA decision dates covering ...", a backward count, with next year's dates unmentioned.
+            # It now says so and names the next date. Inert while any goal date is still ahead in the grid's year.
+            # Search plan: record Bing's /calendar position and CTR on the day this first renders (revert rule there).
+            nx2, lrows = later_first(today)
+            # the year the grid ends on, not today's: from Jan 1 the grid can still end in the old year (PR 837 review:
+            # "No FDA PDUFA goal date is still ahead in 2027" would have been false on Jan 1, 2027)
+            grid_year = later_year - 1 if later_year else int(cal_year)
+            s = f"No FDA PDUFA goal date is still ahead in {grid_year}; {later} {'are' if later != 1 else 'is'} already set for {later_year} and later"
+            if nx2:
+                y_, m_, d_ = (int(x) for x in nx2.split("-"))
+                s += f", the next on {MONTHS[m_ - 1]} {d_}, {y_}{_next_who(lrows, nx2)}"
             s += "; each links the filing it came from, and the calendar is updated daily. "
         s += (f"This page lists {n} FDA decision dates"
               + (f" covering {when}" if when else "") + ". ")
