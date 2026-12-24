@@ -16,8 +16,10 @@ site rests on those tiers. This script measures them from SEC's free XBRL data i
   * eve_price (2026-12-24, coordinator's choice): the FMP split-adjusted, NOT dividend-adjusted close on the eve date
     already saved in conf_study/px_fmp.json (historical-price-eod/light; no new FMP calls). The study CSV's own
     eve_price is not used: for the 2020-2025 research rows it is also dividend-adjusted (Pfizer 2020-02-25: $24.64
-    against a close of about $33). A row with no saved close is unmeasured ('no as-traded close on file') until FMP's
-    non-split-adjusted closes can be read inside the current plan. Each record names its price source;
+    against a close of about $33). 2026-12-24: when px_fmp.json has no close for the eve, the same-convention closes
+    saved in _chart_pxcache.json (FMP, for the charts) and then stock_runup_cache.json (Polygon) are read; a held
+    ticker's FMP closes (_price_hold.json) are skipped. A row with no saved close is unmeasured ('no as-traded close
+    on file'). Each record names its price source;
   * the count is as reported then, the close is split-adjusted to the day it was saved: a split ratio fact dated
     after the count, a jump of more than 3x / less than 1/3 between consecutive counts after it, or (with the saved
     closes) a change of more than SPLIT_JUMP between consecutive counts after the eve, leaves the row unmeasured
@@ -213,21 +215,72 @@ def foreign_ticker(t):
 
 
 _PX = None
+_CH = None
+_POL = None
+_HOLD = None
+# 2026-12-24 (OMW, coordinator: carry on with the free SEC share counts): when conf_study/px_fmp.json has no close for
+# the eve, two other saved series of the same convention (split-adjusted, NOT dividend-adjusted) are read, in order:
+#   _chart_pxcache.json   FMP historical-price-eod/full closes saved by price_source.py for the decision charts; on the
+#                         61,838 ticker-days both files hold, they agree to the cent on all but one (SNSE 2026-06-15)
+#   stock_runup_cache.json Polygon adjusted=true closes recorded before the 2026-11-10 cutover
+# A ticker's FMP closes before its _price_hold.json date are never used (AstraZeneca, before February 2, 2026).
+CHF = os.path.join(HERE, "_chart_pxcache.json")
+POLF = os.path.join(HERE, "stock_runup_cache.json")
+HOLDF = os.path.join(HERE, "_price_hold.json")
+PRICE_SOURCE_CHART = "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json"
+PRICE_SOURCE_POLYGON = "Polygon split-adjusted close (adjusted=true), saved in stock_runup_cache.json before 2026-11-10"
 
 
-def saved_close(t, day):
-    """The saved FMP split-adjusted close for t on day, or None."""
-    global _PX
-    if _PX is None:
-        try:
-            _PX = json.load(open(PXF, encoding="utf-8"))
-        except (OSError, ValueError):
-            _PX = {}
-    v = (_PX.get(t) or {}).get(day)
+def _load(path):
+    try:
+        return json.load(open(path, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _num(v):
     try:
         return float(v) if v else None
     except (TypeError, ValueError):
         return None
+
+
+def _fmp_held(t, day):
+    global _HOLD
+    if _HOLD is None:
+        h = _load(HOLDF)
+        _HOLD = {k.upper(): v for k, v in h.items() if isinstance(v, dict)} if isinstance(h, dict) else {}
+    spec = _HOLD.get(t.upper())
+    return bool(spec and day < str(spec.get("before") or ""))
+
+
+def saved_close_src(t, day):
+    """(close, source) from the saved split-adjusted series, or (None, None)."""
+    global _PX, _CH, _POL
+    if _PX is None:
+        _PX = _load(PXF)
+    if not _fmp_held(t, day):
+        v = _num((_PX.get(t) or {}).get(day))
+        if v:
+            return v, PRICE_SOURCE
+        if _CH is None:
+            _CH = _load(CHF)
+        v = _num((_CH.get(t) or {}).get(day))
+        if v:
+            return v, PRICE_SOURCE_CHART
+    if _POL is None:
+        _POL = _load(POLF)
+    s = _POL.get(t)
+    if s:
+        v = _num(dict(s).get(day) if isinstance(s, list) else s.get(day))
+        if v:
+            return v, PRICE_SOURCE_POLYGON
+    return None, None
+
+
+def saved_close(t, day):
+    """The saved split-adjusted close for t on day, or None."""
+    return saved_close_src(t, day)[0]
 
 
 def measure(row, co, sec_title=""):
@@ -235,9 +288,10 @@ def measure(row, co, sec_title=""):
     t, eve = row["ticker"].upper(), row["eve_date"]
     rec = {"shares": None, "shares_asof": None, "classes": None, "form": None, "accession": None, "eve_date": eve,
            "eve_price": None, "price_source": None, "mcap": None, "tier": None, "status": "unmeasured", "reason": ""}
-    price = saved_close(t, eve) or 0.0
+    price, src = saved_close_src(t, eve)
+    price = price or 0.0
     rec["eve_price"] = price or None
-    rec["price_source"] = PRICE_SOURCE if price else None
+    rec["price_source"] = src if price else None
 
     def un(reason):
         rec["reason"] = reason
