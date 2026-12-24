@@ -1,0 +1,96 @@
+{
+ "_note": "check_runup_second_source.py -- record which run-up study figures for a held ticker (_price_hold.json) match a",
+ "tolerance_points": 0.1,
+ "rows": {
+  "AZN|2026-02-03": {
+   "checked": true,
+   "base_date": "2025-08-11",
+   "eve_date": "2026-02-02",
+   "runup_study": 27.18,
+   "runup_polygon": 27.18,
+   "peak_study": 30.07,
+   "peak_polygon": 30.07,
+   "match": true
+  },
+  "AZN|2026-02-20": {
+   "checked": true,
+   "base_date": "2025-08-27",
+   "eve_date": "2026-02-19",
+   "runup_study": 30.5,
+   "runup_polygon": 30.5,
+   "peak_study": 31.04,
+   "peak_polygon": 31.04,
+   "match": true
+  },
+  "AZN|2026-04-27": {
+   "checked": true,
+   "base_date": "2025-10-30",
+   "eve_date": "2026-04-24",
+   "runup_study": 15.22,
+   "runup_polygon": 15.22,
+   "peak_study": 27.2,
+   "peak_polygon": 27.2,
+   "match": true
+  },
+  "AZN|2026-04-28": {
+   "checked": true,
+   "base_date": "2025-10-31",
+   "eve_date": "2026-04-27",
+   "runup_study": 13.78,
+   "runup_polygon": 13.78,
+   "peak_study": 27.11,
+   "peak_polygon": 27.11,
+   "match": true
+  },
+  "AZN|2026-05-15": {
+   "checked": true,
+   "base_date": "2025-11-19",
+   "eve_date": "2026-05-14",
+   "runup_study": 3.92,
+   "runup_polygon": 3.92,
+   "peak_study": 17.7,
+   "peak_polygon": 17.7,
+   "match": true
+  },
+  "AZN|2026-05-18": {
+   "checked": true,
+   "base_date": "2025-11-20",
+   "eve_date": "2026-05-15",
+   "runup_study": 2.38,
+   "runup_polygon": 2.38,
+   "peak_study": 18.11,
+   "peak_polygon": 18.11,
+   "match": true
+  },
+  "AZN|2026-05-22": {
+   "checked": true,
+   "base_date": "2025-11-26",
+   "eve_date": "2026-05-21",
+   "runup_study": 1.67,
+   "runup_polygon": 1.67,
+   "peak_study": 12.24,
+   "peak_polygon": 12.24,
+   "match": true
+  },
+  "AZN|2026-05-28": {
+   "checked": true,
+   "base_date": "2025-12-02",
+   "eve_date": "2026-05-27",
+   "runup_study": 2.94,
+   "runup_polygon": 2.94,
+   "peak_study": 16.16,
+   "peak_polygon": 16.16,
+   "match": true
+  },
+  "AZN|2026-06-12": {
+   "checked": true,
+   "base_date": "2025-12-17",
+   "eve_date": "2026-06-11",
+   "runup_study": 1.42,
+   "runup_polygon": 1.42,
+   "peak_study": 16.56,
+   "peak_polygon": 16.56,
+   "match": true
+  }
+ }
+}

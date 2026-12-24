@@ -55,12 +55,30 @@ def t120_window_held(ticker, decision_date):
     start = dt.date.fromisoformat(decision_date[:10]) - dt.timedelta(days=180)
     return start.isoformat() < spec["before"]
 
-def note(t, before, has_runup=True):
+def second_source(t, d):
+    """The row's entry in _runup_t120_second_source.json (check_runup_second_source.py), or {}."""
+    try:
+        rows = json.load(io.open(os.path.join(HERE, "_runup_t120_second_source.json"), encoding="utf-8")).get("rows") or {}
+    except (OSError, ValueError):
+        rows = {}
+    return rows.get(f"{(t or '').upper()}|{d}") or {}
+
+
+def note(t, before, has_runup=True, d=""):
     b = dt.date.fromisoformat(before)
     when = f"{b.strftime('%B')} {b.day}, {b.year}"
-    tail = ("The run-up and decision-day figures come from the run-up study and are not affected." if has_runup else
-            "The decision-day figure comes from the run-up study and is not affected; the study has no 120-day run-up "
-            "for this decision, because its window reaches into the same held closes.")
+    # 2026-12-24 (upkeep red team, PR 913): say only what is on record. A run-up the study added after its research set
+    # (from the same saved closes) is shown only with its second-source match; "not affected" alone was a claim.
+    chk = second_source(t, d) if d else {}
+    if has_runup and chk.get("match"):
+        tail = ("The run-up and decision-day figures come from the run-up study, not from the chart; the study&rsquo;s "
+                "120-day run-up for this decision matches a second price series (Polygon closes recorded before "
+                "November 10, 2026) to within 0.1 point.")
+    elif has_runup:
+        tail = "The run-up and decision-day figures come from the run-up study, not from the chart&rsquo;s saved closes."
+    else:
+        tail = ("The decision-day figure comes from the run-up study, not from the chart&rsquo;s saved closes; the study "
+                "has no 120-day run-up for this decision, because its window reaches into the same held closes.")
     return (f'<p class="note" data-price-held style="color:#9db3d4;font-size:13px">The price chart for this decision '
             f'is held while the chart&rsquo;s saved {t} closes before {when} are re-checked against a second source '
             f'(<a href="/corrections" style="color:#f0c86a">correction</a>). {tail}</p>')
@@ -71,20 +89,20 @@ def mdy(s):
     return dt.date(2000 + int(y), int(m), int(d))
 
 
-def decision_page(h, t, before):
+def decision_page(h, t, before, d=""):
     """Returns (html, chart_held)."""
     m = re.search(r"T-120 \((\d{1,2}/\d{1,2}/\d{2})\)", h)
     has_runup = "<span>120-day run-up (T-120→T-1)</span>" in h
     if "data-price-held" in h:
         # already held: keep the note true to the page (a run-up row can be dropped later by the study)
-        h = re.sub(r'<p class="note" data-price-held[^>]*>.*?</p>', lambda _: note(t, before, has_runup), h, count=1,
+        h = re.sub(r'<p class="note" data-price-held[^>]*>.*?</p>', lambda _: note(t, before, has_runup, d), h, count=1,
                    flags=re.S)
         return h, True
     if not m or mdy(m.group(1)).isoformat() >= before:
         return h, False
     # the chart block and the note under it; the 120-day run-up and decision-day figures stay (they are written by
     # sync_decision_runup_chip.py from the run-up study, not from the chart's saved closes)
-    h = re.sub(r"<!--PH:B-->.*?<!--PH:E-->(?:<div class=\"note\">[^<]*</div>)?", note(t, before, has_runup), h, count=1,
+    h = re.sub(r"<!--PH:B-->.*?<!--PH:E-->(?:<div class=\"note\">[^<]*</div>)?", note(t, before, has_runup, d), h, count=1,
                flags=re.S)
     return h, True
 
@@ -102,7 +120,7 @@ def main():
         charts = 0
         for p in sorted(glob.glob(os.path.join(SITE, "fda-decision", f"{t}-20*", "index.html"))):
             h = io.open(p, encoding="utf-8").read()
-            h2, c = decision_page(h, t, before)
+            h2, c = decision_page(h, t, before, os.path.basename(os.path.dirname(p))[len(t) + 1:])
             charts += c
             if h2 != h and not a.dry_run:
                 io.open(p, "w", encoding="utf-8").write(h2)
