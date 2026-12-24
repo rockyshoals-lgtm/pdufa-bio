@@ -773,7 +773,14 @@ def main():
         # is shown as the bare drug name.
         _sched = lambda s: bool(re.search(r"\((?:[^)]*\b)?(?:once|twice|three times)[- ](?:a[- ])?(?:daily|weekly|monthly|"
                                           r"yearly|annually|day|week|month|year)\b[^)]*\)", s, re.I))
-        if _sched(name):
+        # The same for a bracket that names a way the drug is used in a trial, not the drug: /drug/revumenib was headed
+        # "revumenib (pre-emptive therapy)", the use in a trial after transplant, while the FDA approved it as Revuforj
+        # for relapsed or refractory acute leukemia; its next name in line was "revumenib (informs SNDX-62122)", a
+        # trial note.
+        _use = lambda s: bool(re.search(r"\((?:pre-?emptive|maintenance|adjuvant|neoadjuvant|salvage|consolidation|"
+                                        r"first-line|second-line|frontline)(?: (?:therapy|treatment|setting|use))?\)"
+                                        r"|\(informs [^)]*\)", s, re.I))
+        if _sched(name) or _use(name):
             name = re.split(r"\s*\(", name)[0].strip()
         slug = slugify(re.split(r"\s*\(", name)[0])
         if not slug:
@@ -1483,7 +1490,11 @@ def main():
             # a supplement's use is not stated (above); with nothing else held the question is skipped
             if _parts:
                 qa.append((f"What is {name} used for?",
-                       f"In our records {name} " + ", and ".join(_parts) + "."
+                       # 2026-12-24 (OMW): on a page whose approval holds more molecules than the page names, the
+                       # approved use belongs to that product ("In our records Bictegravir is FDA-approved for HIV
+                       # (approved Aug 27, 2026)" read as bictegravir's first approval; it is Bixlenvo's)
+                       f"In our records {_ap_name if (_ap_combo and _ap_shown) else name} "
+                       + ", and ".join(_parts) + "."
                        + (" Other approved uses may not be tracked here; the FDA label is the full record."
                           if _ap_shown else
                           f" FDA approvals before {ARCH_START} are not tracked here; Drugs@FDA is the full "
@@ -1505,8 +1516,11 @@ def main():
                        f"decision page linked above carries the announcement. The FDA's action day is not yet "
                        f"on a public FDA record."
                        if ann_only(*_dkey(ad)) and _dkey(ad) not in FAD and _dkey(ad) not in _fda_day else
-                       f"Yes. The FDA approved an application for {name} on "
-                       f"{_ad}; the decision page linked above carries the source.")
+                       (f"Yes. The FDA approved {_ap_name} on {_ad}; the decision page linked above carries the "
+                        f"source. Other approved products that contain {name} are not tracked here; Drugs@FDA is the "
+                        f"full record." if _ap_combo else
+                        f"Yes. The FDA approved an application for {name} on "
+                        f"{_ad}; the decision page linked above carries the source."))
                       if kd == "sourced" else
                       f"Our record shows an approval on {_ad}, inferred from the stock's price move; "
                       f"no FDA record or filing confirming it is linked yet." if kd == "inferred" else
