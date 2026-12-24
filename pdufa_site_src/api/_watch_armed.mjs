@@ -1065,6 +1065,12 @@ export default {
    "st": "Decided",
    "url": "/pdufa/ABBV-tavapadon"
   },
+  "pdufa_abbv_trenibote_resub": {
+   "dcd": "",
+   "oc": "",
+   "st": "Under review",
+   "url": "/pdufa/ABBV-trenibote-glabellar-lines"
+  },
   "pdufa_achv_2026-06-20": {
    "dcd": "2026-06-22",
    "oc": "CRL",
@@ -1797,6 +1803,12 @@ export default {
    "st": "Decided",
    "url": "/fda-decision/REGN-2026-11-18"
   },
+  "pdufa_regn_2027-02-28": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/REGN-odronextamab-dlbcl"
+  },
   "pdufa_repl_2026-08-02": {
    "dcd": "2026-08-06",
    "oc": "Approved",
@@ -1922,6 +1934,12 @@ export default {
    "oc": "Approved",
    "st": "Decided",
    "url": "/ticker/TLX"
+  },
+  "pdufa_tlx_zircaix_resub": {
+   "dcd": "",
+   "oc": "",
+   "st": "Under review",
+   "url": "/pdufa/TLX-zircaix-ccrcc-imaging"
   },
   "pdufa_uncy_2026-06-29": {
    "dcd": "2026-06-30",
