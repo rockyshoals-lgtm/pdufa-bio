@@ -344,8 +344,33 @@ and company filings. pdufa.bio is not affiliated with the FDA.</div>
 # an eponym or the start of a title-case name (drug_names.lower_first).
 _IND_LEAD = re.compile(r"^(in combination with|with|as monotherapy or in combination with|as an? (?:add-on|adjunct(?:ive)?)"
                        r"(?: (?:therapy|treatment))? to) ([^,;]+), (.+)$", re.I | re.S)
+_IND_SOLO = re.compile(r"^(?:as )?(?:a )?(?:single[- ]agent|monotherapy),\s*(.+)$", re.I | re.S)
 _IND_VERBS = {"reduce", "prevent", "treat", "lower", "improve", "increase", "delay", "slow", "maintain", "induce",
               "decrease", "relieve", "control", "manage"}
+
+
+_FL = re.compile(r"<!--FACTLEDE:BEGIN-->(.*?)<!--FACTLEDE:END-->", re.S)
+_FL_USE = re.compile(r"\bwas approved by the FDA on ([A-Z][a-z]+ \d{1,2}, \d{4}) for (.+?)\.(?:\s|$)")
+
+
+def factlede_use(tk, day, dec_day):
+    """The approved use from /fda-decision/{tk}-{day}'s FACTLEDE, if that sentence dates the approval dec_day."""
+    pp = os.path.join(SITE, "fda-decision", f"{tk}-{day}", "index.html")
+    if not os.path.exists(pp):
+        return None
+    m = _FL.search(open(pp, encoding="utf-8", errors="replace").read())
+    if not m:
+        return None
+    txt = html.unescape(re.sub(r"<[^>]+>", "", m.group(1)))
+    u = _FL_USE.search(re.sub(r"\s+", " ", txt))
+    if not u:
+        return None
+    try:
+        d = dt.datetime.strptime(u.group(1), "%B %d, %Y").date().isoformat()
+    except ValueError:
+        return None
+    use = re.sub(r",? the \d+(?:st|nd|rd|th) novel drug approval of \d{4}\b.*$", "", u.group(2)).strip()
+    return use if use and d == str(dec_day or "")[:10] else None
 
 
 def indication_clause(i):
@@ -358,6 +383,10 @@ def indication_clause(i):
         rest = m.group(3)
         head, sep, tail = rest.partition(";")
         t = f"{head.rstrip()}, {lead} {m.group(2).strip()}" + (sep + tail if sep else "")
+    m = _IND_SOLO.match(t)
+    if m:  # "Single agent, adjuvant treatment of ..." reads as "adjuvant treatment of ..., as a single agent"
+        head, sep, tail = m.group(1).partition(";")
+        t = f"{head.rstrip()}, as a single agent" + (sep + tail if sep else "")
     t = lower_first(t)
     if t.split(" ", 1)[0] in _IND_VERBS:
         t = "to " + t
@@ -837,14 +866,28 @@ def main():
         # trading day after an after-close or weekend announcement)
         _dec = sorted(((FAD.get(_dkey(r)) or (ann_day(*_dkey(r)) if ann_only(*_dkey(r)) else _dday(r)),
                         arch.get(_dkey(r)), kind_of(*_dkey(r)),
-                        ann_only(*_dkey(r)) and _dkey(r) not in FAD)
+                        ann_only(*_dkey(r)) and _dkey(r) not in FAD, _dkey(r))
                        for r in rs
                        if _isfda(r) and arch.get(_dkey(r)) in ("Approved", "CRL")), key=lambda x: x[0] or "")
         dec0 = _dec[-1] if _dec else None      # (date, outcome, provenance, announced-only) of the latest decision
+        # 2026-12-23 (SEO thread, OMW): an approval-first opening names the use the FDA approved, taken from the
+        # approval row itself (its indication, dated the decision's own day). /drug/anito-cel read "The FDA approved
+        # Anito-cel on Dec 21, 2026. It is a Gilead program in newly diagnosed multiple myeloma": the approval was
+        # for relapsed or refractory disease after three or more prior lines; newly diagnosed is a trial. With no
+        # such row the opening is unchanged.
+        _ap0 = None
+        if dec0 is not None and dec0[1] == "Approved" and dec0[2] == "sourced" and not up:
+            _same = sorted(i for i in ap_inds if str(_ap_day.get(i) or "")[:10] == str(dec0[0] or "")[:10])
+            _ap0 = _same[0] if len(_same) == 1 else None
+            if _ap0 is None:
+                # no approval row holds the use (an archive-only decision, /drug/saphnelo): take it from the decision
+                # page's own quotable first sentence, "X was approved by the FDA on <day> for <use>.", when that
+                # sentence carries the same day.
+                _ap0 = factlede_use(*dec0[4], dec0[0])
         lede = f"{name} "
         if comps:
             lede += f"is {_art(comps[0])} {esc(', '.join(comps[:2]))} program"
-            if inds:
+            if inds and not _ap0:
                 # 2026-11-27 (OMW round 2): name the indication of the catalyst the next sentence dates. Taking the
                 # alphabetically first pending one, /drug/bezuclastinib said "a program in advanced systemic
                 # mastocytosis. Its PDUFA date is Dec 30, 2026": Dec 30 is the NonAdvSM (SUMMIT) goal; AdvSM is 2027.
@@ -890,21 +933,27 @@ def main():
                     + (lede.replace(f"{name} ", "It ", 1) if lede != f"{name} " else ""))
         elif dec0 is not None and dec0[3]:
             # the FDA's action day is not on a public FDA record: state the announcement as an announcement
-            what = (f"The FDA's approval of {name}" if dec0[1] == "Approved"
-                    else f"A Complete Response Letter for {name}")
+            _c = indication_clause(_ap0) if _ap0 else ""
+            _nm = re.sub(r"\s*\(\+[^()]*\)$", "", name) if "as a single agent" in _c else name
+            what = (f"The FDA's approval of {_nm}" + ((f" {esc(_c)}" if _c.startswith("to ") else f" for {esc(_c)}")
+                                                      if _c else "")
+                    if dec0[1] == "Approved" else f"A Complete Response Letter for {name}")
             lede = (what + f" was announced on <b>{esc(pretty(dec0[0]))}</b>; the FDA's action day is not yet "
                     f"on a public FDA record. " + (lede.replace(f"{name} ", "It ", 1) if lede != f"{name} " else ""))
         elif dec0 is not None:
             # No upcoming event: the decision IS the first sentence (audit 2026-11-09 §5 item 7: camizestrant and
             # rusfertide pages still earned 168 Bing AI citations for "{drug} pdufa date" months after the FDA
             # acted, and opened on the program description). Outcome and FDA day first, then the program.
-            lede = ((f"The FDA approved {name}" if dec0[1] == "Approved"
+            _c = indication_clause(_ap0) if _ap0 else ""
+            _for = (f" {esc(_c)}" if _c.startswith("to ") else f" for {esc(_c)}") if _c else ""
+            _nm = re.sub(r"\s*\(\+[^()]*\)$", "", name) if "as a single agent" in _c else name
+            lede = ((f"The FDA approved {_nm}" if dec0[1] == "Approved"
                      else f"The FDA issued a Complete Response Letter for {name}")
-                    + f" on <b>{esc(pretty(dec0[0]))}</b>. " + lede.replace(f"{name} ", "It ", 1)
+                    + f" on <b>{esc(pretty(dec0[0]))}</b>{_for}. " + lede.replace(f"{name} ", "It ", 1)
                     if lede != f"{name} " else
-                    (f"The FDA approved {name}" if dec0[1] == "Approved"
+                    (f"The FDA approved {_nm}" if dec0[1] == "Approved"
                      else f"The FDA issued a Complete Response Letter for {name}")
-                    + f" on <b>{esc(pretty(dec0[0]))}</b>. ")
+                    + f" on <b>{esc(pretty(dec0[0]))}</b>{_for}. ")
         if n_dec:
             lede += f"{n_dec} FDA decision{'s' if n_dec != 1 else ''} on record below. "
         lede = lede.rstrip()
