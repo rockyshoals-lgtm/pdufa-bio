@@ -3108,6 +3108,11 @@
    "permanent": true
   },
   {
+   "source": "/fda-decision/AMRX-2025-09-04",
+   "destination": "/fda-decision/AMRX-2025-09-05",
+   "permanent": true
+  },
+  {
    "source": "/drug/4d-150-4front-1",
    "destination": "/drug/4d-150",
    "permanent": true
@@ -4388,6 +4393,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/pre-emptive-therapy",
+   "destination": "/drug/revumenib",
+   "permanent": true
+  },
+  {
    "source": "/drug/prefilled-syringe",
    "destination": "/drug/shingrix",
    "permanent": true
@@ -4475,6 +4485,11 @@
   {
    "source": "/drug/risdiplam",
    "destination": "/drug/evrysdi",
+   "permanent": true
+  },
+  {
+   "source": "/drug/risperidone-extended",
+   "destination": "/drug/risperidone-extended-release",
    "permanent": true
   },
   {
@@ -5218,23 +5233,8 @@
    "permanent": true
   },
   {
-   "source": "/drug/risperidone-extended",
-   "destination": "/drug/risperidone-extended-release",
-   "permanent": true
-  },
-  {
    "source": "/drug/renu",
    "destination": "/drug/amnuvx",
-   "permanent": true
-  },
-  {
-   "source": "/drug/pre-emptive-therapy",
-   "destination": "/drug/revumenib",
-   "permanent": true
-  },
-  {
-   "source": "/fda-decision/AMRX-2025-09-04",
-   "destination": "/fda-decision/AMRX-2025-09-05",
    "permanent": true
   }
  ],
