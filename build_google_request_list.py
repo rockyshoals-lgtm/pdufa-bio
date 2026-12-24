@@ -51,6 +51,14 @@ N = 10
 # A pin skips the indexed check but not the 7-day requested check, and drops off after its end date (Eastern).
 PINNED = [
     ("/pdufa/CORT-relacorilant", "recrawl: goal date moved to 2027-03-17 (Corcept release 2026-12-11)", "2026-12-24"),
+    # 2026-12-24 (SEO thread, round 4): pages that now answer a tracked AI question in their first sentence and that
+    # Google has not indexed (Search Console: /fda-approvals "Discovered - currently not indexed", /fda-approvals/2026
+    # unknown to Google, /learn/what-is-a-crl crawled Dec 16 and not indexed). These go first until each is requested.
+    ("/fda-approvals", "recrawl: first sentence now answers: approvals by month and year (PR 872)", "2027-01-07"),
+    ("/fda-approvals/2026", "recrawl: new page, 2026 approvals count in its first sentence (PR 872)", "2027-01-07"),
+    ("/learn/what-is-a-crl", "recrawl: CRL explainer now quotes the FDA's released-letter counts (PR 872)", "2027-01-07"),
+    ("/crl/review-clock", "recrawl: opens with the 304-day median, receipt to CRL (PR 872)", "2027-01-07"),
+    ("/research/fda-decision-timing", "recrawl: headline gives the early, on-time and late shares (PR 872)", "2027-01-07"),
 ]
 
 
