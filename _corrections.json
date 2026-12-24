@@ -2009,6 +2009,20 @@
    "now": "Removed from the upcoming readouts. ImageneBio's 8-K filed December 9, 2026 reports the full clinical hold, which the FDA gave orally on December 7, the paused trials, and that it will evaluate its development plans; /ticker/IMA states it.",
    "source": "https://www.sec.gov/Archives/edgar/data/1835579/000119312526492219/d164756d8k.htm",
    "date": "2026-12-24"
+  },
+  {
+   "page": "/ticker/AZN",
+   "was": "The AstraZeneca Phase 2b GEMINI-Hepatobiliary platform row (rilvegostomig and volrustomig combinations) still showed data anticipated in the second half of 2027 after AstraZeneca said on December 22, 2026 that it is discontinuing the volrustomig programme.",
+   "now": "Removed from the upcoming readouts. The December 22, 2026 release discontinues volrustomig, one of the two drugs the platform's combinations test, and gives no timing for its rilvegostomig cohorts.",
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/ticker/AZN",
+   "was": "Two AstraZeneca volrustomig readout rows (Phase III eVOLVE-Cervical, and volrustomig plus chemotherapy in the Phase 2b eVOLVE-01) still showed data anticipated in the second half of 2027 after AstraZeneca said on December 22, 2026 that it is discontinuing the volrustomig programme.",
+   "now": "Removed from the upcoming readouts. AstraZeneca's release of December 22, 2026 says it is discontinuing the clinical development programme for volrustomig.",
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html",
+   "date": "2026-12-24"
   }
  ],
  "legacy": [
