@@ -525,9 +525,9 @@
   "pdufa_hrmy_2027-04-01": {
    "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.biopharmawatch.com/news/HRMY/harmony-biosciences-q3-2026-results-bp-205-data",
+   "source": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm",
    "by": "manual",
-   "note": "Harmony Nov 4, 2026 Q3 release: pitolisant GR NDA accepted with PDUFA date April 1, 2027.",
+   "note": "Harmony Nov 4, 2026 Q3 release (8-K EX-99.1): pitolisant GR NDA accepted with PDUFA date April 1, 2027.",
    "sig": "18752796eeaf1395"
   },
   "pdufa_jazz_2027-04-16": {
