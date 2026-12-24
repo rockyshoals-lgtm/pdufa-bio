@@ -70,11 +70,12 @@
    "sig": "34497f24d9c612bd"
   },
   "pdufa_blte_2027-02-12": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/30/3411882/0/en/belite-bio-announces-oral-presentations-at-the-floretina-icoor-meeting-2026-and-the-eyenovate-retina-futura-clinical-trials-conference.html",
+   "source": "https://finviz.com/news/425729/belite-bio-announces-extension-of-fda-review-timeline-for-tinlarebant-nda",
    "by": "manual",
-   "note": "Newer release is a conference-presentation announcement and states nothing on this row's date (read 2026-12-02)."
+   "note": "Belite Bio Nov 20, 2026 release: extended PDUFA action date May 12, 2027 (row date).",
+   "sig": "554038e9dcce9c1a"
   },
   "pdufa_dyn_2027-01-21": {
    "checked": "2026-12-22",
@@ -9225,6 +9226,14 @@
    "by": "manual",
    "note": "Jul 17, 2026 release: action date February 23, 2027. No newer date found; the 2026 FDA letter on NDA 209445 that turned up (S-012, Jul 1, 2026) is a labeling change.",
    "sig": "5164b0fec4c539e1"
+  },
+  "pdufa_kpti_2027-06-28": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://finviz.com/news/423880/karyopharm-announces-fda-acceptance-of-supplemental-new-drug-application-for-xpovio-selinexor-plus-ruxolitinib-for-the-treatment-of-patients-with-myelofibrosis",
+   "by": "manual",
+   "note": "Karyopharm Nov 17, 2026 release: PDUFA target action date June 28, 2027; no newer disclosure found.",
+   "sig": "71e72b576f1811a0"
   }
  },
  "sweep": {
