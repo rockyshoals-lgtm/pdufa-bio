@@ -83,7 +83,9 @@ def main():
         # the announcement is that release under its own date, and the FDA list must not be called the announcement.
         fda_only = (not d.get("announcement") and str(d.get("decision_source") or "").startswith("FDA")
                     and a2.get("date") and a2.get("who") and d.get("fda_action_date") == r["dcd"])
-        ann_day = a2["date"] if fda_only else r["dcd"]
+        # 2026-12-24: a page keyed to the trading day after a weekend release (SMMT-2026-11-16) keeps the release's own
+        # day in _d.announcement_date.
+        ann_day = a2["date"] if fda_only else (d.get("announcement_date") or r["dcd"])
         if f"Announcement {pretty(ann_day)}" not in txt:
             fails.append(f"/fda-decision/{slug}: line omits the announcement date {ann_day}")
         if fda_only and re.search(r"Announcement [A-Z][a-z]+ \d{1,2}, \d{4} \(\s*FDA", txt):

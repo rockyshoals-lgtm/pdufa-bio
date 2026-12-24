@@ -71,7 +71,10 @@ def main():
                                          "kind": kind_of(url, d.get("fda_action_record")),
                                          "drug": _cdn(str(r.get("name") or "")),
                                          "company": str(r.get("company") or ""), "tickers": [], "pages": [],
-                                         "announced": dcd if dcd and dcd != fd else "", "oc": r.get("oc")})
+                                         # 2026-12-24 (OMW): _d.announcement_date is the release's own day where the
+                                         # page is keyed to the next trading day (SMMT-2026-11-16, Sunday Nov 15)
+                                         "announced": (lambda a: a if a and a != fd else "")(
+                                             str(d.get("announcement_date") or dcd)), "oc": r.get("oc")})
         ent["tickers"].append(tk)
         # 2026-11-20: co-listed partners keep their own names. The LISRAYA action is filed under
         # PFE (partner) and ROIV (sponsor); first row wins used to print one partner's name for both.
