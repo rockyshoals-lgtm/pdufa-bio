@@ -15,5 +15,45 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526495254/d179503d8k.htm"
    }
   ]
+ },
+ "ACET": {
+  "items": [
+   {
+    "date": "2026-12-16",
+    "text": "Adicet said it will suspend clinical development of prulacabtagene leucel (prula-cel) and ADI-212 to focus on its in vivo CAR-T programs, and intends to seek strategic partners to advance both; it gave no prula-cel data timing.",
+    "label": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm"
+   }
+  ]
+ },
+ "ERAS": {
+  "items": [
+   {
+    "date": "2026-11-20",
+    "text": "Erasca's ERAS-0015 data update lists “Combination dose escalation and expansion data expected in 2027” as its data milestone. It no longer lists the Phase 1 monotherapy expansion data that its November 12, 2026 release expected in the first half of 2027.",
+    "label": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526469283/eras-20261120.htm"
+   }
+  ]
+ },
+ "IMA": {
+  "items": [
+   {
+    "date": "2026-12-09",
+    "text": "ImageneBio said the FDA orally notified it on December 7, 2026 that it had placed a full clinical hold on its clinical development program for olevaprubart, which the company believes is primarily related to general safety considerations for the OX40/OX40L product class. It paused enrollment and dosing in the Phase 2b ADAPTIVE trial in atopic dermatitis and its Phase 2 trial in alopecia areata, expects the FDA's formal letter within 30 days, and will evaluate its development plans. It gave no new data timing; its November 9, 2026 release had expected ADAPTIVE topline data in the fourth quarter of 2027.",
+    "label": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835579/000119312526492219/d164756d8k.htm"
+   }
+  ]
+ },
+ "AZN": {
+  "items": [
+   {
+    "date": "2026-12-22",
+    "text": "AstraZeneca said it is discontinuing the clinical development programme for volrustomig, its PD-1 and CTLA-4 bispecific antibody, citing among other data a prespecified futility analysis of the Phase III eVOLVE-HNSCC trial; the programme's Phase III trials included eVOLVE-HNSCC, eVOLVE-Cervical and eVOLVE-Meso. The release does not mention rilvegostomig.",
+    "label": "Release",
+    "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html"
+   }
+  ]
  }
 }

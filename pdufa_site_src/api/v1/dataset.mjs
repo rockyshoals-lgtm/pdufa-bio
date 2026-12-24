@@ -17094,38 +17094,6 @@ export default [
   }
  },
  {
-  "id": "readout_ima_2027-12-31",
-  "t": "IMA",
-  "company": "ImageneBio, Inc.",
-  "d": "2027-12-31",
-  "dp": "quarter",
-  "name": "olevaprubart (IMG-007) Phase 2b ADAPTIVE Phase 2b topline",
-  "type": "Readout",
-  "ta": "Dermatology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/09/3398978/0/en/imagenebio-reports-third-quarter-2026-financial-results.html",
-  "ua": "2026-11-17T19:57:31Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "Atopic dermatitis",
-   "market_cap_usd": null,
-   "source": "company guidance (company release)",
-   "guided_precision": "quarter",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-09",
-   "program": "olevaprubart (IMG-007)",
-   "guided_window": "2027-Q4",
-   "guidance_text": "ADAPTIVE on course for topline data in the fourth quarter of 2027",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398978/0/en/imagenebio-reports-third-quarter-2026-financial-results.html",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. ImageneBio GNW 2026-11-09; quote verbatim (CEO quote); ADAPTIVE = Ph2b olevaprubart in AD.",
-   "ta_basis": "SEC filing sentence (ImageneBio EX-99.1 2026-08-05): olevaprubart ADAPTIVE Phase 2b in moderate-to-severe atopic dermatitis",
-   "guided_label": "fourth quarter of 2027",
-   "readout_described": "Phase 2b topline"
-  },
-  "dm": "2027-12"
- },
- {
   "id": "readout_klrs_2027-12-31",
   "t": "KLRS",
   "company": "Kalaris Therapeutics, Inc.",
@@ -18786,44 +18754,6 @@ export default [
    }
   },
   "dm": "2026-12"
- },
- {
-  "id": "readout_ima_2028-12-31",
-  "t": "IMA",
-  "company": "ImageneBio, Inc.",
-  "d": "2028-12-31",
-  "dp": "year",
-  "name": "olevaprubart (IMG-007) Phase 2 study (to initiate by end of 2026) Initial data",
-  "type": "Readout",
-  "ta": "Dermatology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/09/3398978/0/en/imagenebio-reports-third-quarter-2026-financial-results.html",
-  "ua": "2026-11-17T19:57:31Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "Alopecia areata",
-   "market_cap_usd": null,
-   "program": "olevaprubart (IMG-007)",
-   "trial": "Phase 2 study (to initiate by end of 2026)",
-   "guided_precision": "year",
-   "guided_window": "2028",
-   "guided_label": "2028",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-09",
-   "guidance_text": "Imagene is on track to initiate a Phase 2 study of olevaprubart in alopecia areata by the end of 2026. ... Initial data is expected in 2028",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398978/0/en/imagenebio-reports-third-quarter-2026-financial-results.html",
-   "source": "company guidance (company release)",
-   "readout_described": "Initial data",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. ImageneBio GNW 2026-11-09; both spans verbatim; initial data refers to Ph2 alopecia areata study; 2028 -> year.",
-   "date_history": [
-    {
-     "date": "2028-12-31",
-     "note": "created 2026-11-17 from the company's own statement (press release 2026-11-09)"
-    }
-   ],
-   "ta_basis": "Company release: indication stated as Alopecia areata"
-  }
  },
  {
   "id": "readout_kzia_2028-12-31",
@@ -21694,43 +21624,6 @@ export default [
    ],
    "review": "Erasca, Inc. reported this readout on 2026-11-20: “Erasca Reports Broad and Robust Phase 1 Clinical Efficacy and Favorable Safety Data for Pan-RAS Molecular Glue ERAS-0015” (press release).",
    "reported_source_url": "https://www.globenewswire.com/news-release/2026/11/20/3407349/0/en/erasca-reports-broad-and-robust-phase-1-clinical-efficacy-and-favorable-safety-data-for-pan-ras-molecular-glue-eras-0015.html"
-  }
- },
- {
-  "id": "readout_eras_2027-06-30",
-  "t": "ERAS",
-  "company": "Erasca, Inc.",
-  "d": "2027-06-30",
-  "dp": "year",
-  "name": "ERAS-0015 AURORAS-1 Phase 1 (monotherapy expansion) Phase 1 monotherapy expansion data",
-  "type": "Readout",
-  "ta": "",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402156/0/en/erasca-reports-third-quarter-2026-business-updates-and-financial-results.html",
-  "ua": "2026-11-17T19:57:31Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "program": "ERAS-0015",
-   "trial": "AURORAS-1 Phase 1 (monotherapy expansion)",
-   "guided_precision": "half",
-   "guided_window": "2027-H1",
-   "guided_label": "first half of 2027",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-12",
-   "guidance_text": "Phase 1 monotherapy expansion data expected in the first half of 2027",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3402156/0/en/erasca-reports-third-quarter-2026-business-updates-and-financial-results.html",
-   "source": "company guidance (company release)",
-   "readout_described": "Phase 1 monotherapy expansion data",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Quote verbatim (ERAS-0015 AURORAS section). Page states no indication for the Phase 1 trial; indication nulled.",
-   "date_history": [
-    {
-     "date": "2027-06-30",
-     "note": "created 2026-11-17 from the company's own statement (press release 2026-11-12)"
-    }
-   ]
   }
  },
  {
@@ -37914,84 +37807,6 @@ export default [
   }
  },
  {
-  "id": "readout_acet_2027-03-31",
-  "t": "ACET",
-  "company": "Adicet Bio, Inc.",
-  "d": "2027-03-31",
-  "dp": "quarter",
-  "name": "prula-cel (ADI-001) Phase 1 12-month follow-up data from ~22 patients (plus regulatory…",
-  "type": "Readout",
-  "ta": "Immunology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
-  "ua": "2026-11-26T23:19:37Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "systemic lupus erythematosus with or without lupus nephritis",
-   "market_cap_usd": null,
-   "program": "prula-cel (ADI-001)",
-   "trial": "Phase 1",
-   "guided_precision": "quarter",
-   "guided_window": "2027-Q1",
-   "guided_label": "first quarter of 2027",
-   "guided_form": "8-K",
-   "guided_filed": "2026-11-05",
-   "guidance_text": "additional 12-month follow-up data from approximately 22 patients in the first quarter of 2027",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
-   "source": "company guidance (SEC filing)",
-   "readout_described": "12-month follow-up data from ~22 patients (plus regulatory update)",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Adicet EX-99.1 (2026-11-05): CEO quote '...we look forward to providing a regulatory update and additional 12-month follow-up data from approximately 22 patients in the first quarter of 2027' - quote verbatim substring; prula-cel in SLE +/- LN.",
-   "date_history": [
-    {
-     "date": "2027-03-31",
-     "note": "created 2026-11-26 from the company's own statement (8-K 2026-11-05)"
-    }
-   ],
-   "ta_basis": "Sponsor SEC filing: indication stated as systemic lupus erythematosus with or without lupus nephritis"
-  },
-  "dm": "2027-03"
- },
- {
-  "id": "readout_acet_2027-06-30",
-  "t": "ACET",
-  "company": "Adicet Bio, Inc.",
-  "d": "2027-06-30",
-  "dp": "quarter",
-  "name": "prula-cel (ADI-001) Phase 1 (SSc cohort) Phase 1 clinical data in SSc",
-  "type": "Readout",
-  "ta": "Immunology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
-  "ua": "2026-11-26T23:19:37Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "systemic sclerosis",
-   "market_cap_usd": null,
-   "program": "prula-cel (ADI-001)",
-   "trial": "Phase 1 (SSc cohort)",
-   "guided_precision": "quarter",
-   "guided_window": "2027-Q2",
-   "guided_label": "second quarter of 2027",
-   "guided_form": "8-K",
-   "guided_filed": "2026-11-05",
-   "guidance_text": "The Company expects to report clinical data evaluating prula-cel in SSc in the second quarter of 2027.",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
-   "source": "company guidance (SEC filing)",
-   "readout_described": "Phase 1 clinical data in SSc",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same EX-99.1: 'The Company expects to report clinical data evaluating prula-cel in SSc in the second quarter of 2027.' verbatim.",
-   "date_history": [
-    {
-     "date": "2027-06-30",
-     "note": "created 2026-11-26 from the company's own statement (8-K 2026-11-05)"
-    }
-   ],
-   "ta_basis": "Sponsor SEC filing: indication stated as systemic sclerosis"
-  },
-  "dm": "2027-06"
- },
- {
   "id": "readout_crvo_2027-03-31",
   "t": "CRVO",
   "company": "CervoMed Inc.",
@@ -39347,38 +39162,43 @@ export default [
   "id": "readout_aciu_2027-06-30",
   "t": "ACIU",
   "company": "AC Immune SA",
-  "d": "2027-06-30",
+  "d": "2027-12-31",
   "dp": "year",
-  "name": "ACI-19764 Phase 1b Initial results from Phase 1b trial in patient cohort with elevated…",
+  "name": "ACI-19764 (KPL-630) Phase 1b Data from Phase 1b cohort with elevated cardiovascular risk",
   "type": "Readout",
   "ta": "Cardiovascular",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000027/aciu-ex99d1.htm",
-  "ua": "2026-11-27T00:25:55Z",
+  "url": "https://www.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html",
+  "ua": "2026-12-24T06:15:31Z",
   "_d": {
    "nct_id": null,
-   "indication": "cardiovascular disease risk (elevated hsCRP)",
+   "indication": "elevated cardiovascular risk",
    "market_cap_usd": null,
-   "program": "ACI-19764",
+   "program": "ACI-19764 (KPL-630)",
    "trial": "Phase 1b",
-   "guided_precision": "half",
-   "guided_window": "2027-H1",
-   "guided_label": "H1 2027",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "2027",
    "guided_form": "press release",
-   "guided_filed": "2026-11-04",
-   "guidance_text": "ACI-19764 NLRP3 inhibitor | Results from Phase 1b trial in patient cohort with elevated hsCRP | H1 2027",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000027/aciu-ex99d1.htm",
-   "source": "company guidance (SEC filing)",
-   "readout_described": "Initial results from Phase 1b trial in patient cohort with elevated hsCRP",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read sec.gov 6-K Ex.99.1 'AC Immune Third Quarter 2026 Financial and Corporate Update' (Nov 4, 2026). Table row verbatim: 'ACI-19764 NLRP3 inhibitor | Results from Phase 1b trial in patient cohort with elevated hsCRP | H1 2027'. Quote is a table row; the body sentence is less precise: 'The…",
+   "guided_filed": "2026-12-10",
+   "guidance_text": "A Phase 1b cohort in participants with elevated cardiovascular risk is ongoing, with data expected in 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Data from the ongoing Phase 1b cohort in participants with elevated cardiovascular risk",
+   "red_team": "2026-12-24: re-sourced to AC Immune's December 10, 2026 release (GlobeNewswire, 07:30 ET) licensing ACI-19764, now KPL-630, to Kiniksa. Quote verbatim: “A Phase 1b cohort in participants with elevated cardiovascular risk is ongoing, with data expected in 2027.” AC Immune says it will complete the ongoing Phase 1. Replaces the November 4, 2026 6-K table timing (H1 2027).",
    "date_history": [
     {
      "date": "2027-06-30",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-04)"
+    },
+    {
+     "date": "2027-12-31",
+     "changed": "2026-12-24",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-10): “A Phase 1b cohort in participants with elevated cardiovascular risk is ongoing, with data expected in 2027.”. Was 2027-06-30 (H1 2027, from the November 4, 2026 update)."
     }
    ],
-   "ta_basis": "Sponsor SEC filing: indication stated as cardiovascular disease risk (elevated hsCRP)"
+   "ta_basis": "Company release: Phase 1b cohort in participants with elevated cardiovascular risk"
   }
  },
  {
@@ -41725,123 +41545,6 @@ export default [
    "readout_described": "data readout",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the AstraZeneca 9M and Q3 2026 results clinical trials appendix (as of 30 October 2026) myself; the trial's own block (p. 37, NCT06120491) reads \"Data anticipated: H2 2027\", matching drug, trial and indication; half-year window matches the words. One quick search of AstraZeneca press…",
    "nct_stated": "NCT06120491",
-   "date_history": [
-    {
-     "date": "2027-12-31",
-     "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-30)"
-    }
-   ],
-   "ta_basis": "drug/indication named in company source"
-  }
- },
- {
-  "id": "readout_azn_2027-12-31-volrustomi",
-  "t": "AZN",
-  "company": "AstraZeneca/Alexion",
-  "d": "2027-12-31",
-  "dp": "year",
-  "name": "volrustomig Phase 3 eVOLVE-Cervical data readout",
-  "type": "Readout",
-  "ta": "Oncology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-  "ua": "2026-11-27T02:56:55Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "High-risk locally advanced cervical cancer",
-   "market_cap_usd": null,
-   "program": "volrustomig",
-   "trial": "Phase 3 eVOLVE-Cervical",
-   "guided_precision": "half",
-   "guided_window": "2027-H2",
-   "guided_label": "Data anticipated: H2 2027",
-   "guided_form": "company presentation",
-   "guided_filed": "2026-10-30",
-   "guidance_text": "Data anticipated: H2 2027",
-   "source_url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "source": "company guidance (company release)",
-   "readout_described": "data readout",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the AstraZeneca 9M and Q3 2026 results clinical trials appendix (as of 30 October 2026) myself; the trial's own block (p. 43, NCT06079671) reads \"Data anticipated: H2 2027\", matching drug, trial and indication; half-year window matches the words. One quick search of AstraZeneca press…",
-   "nct_stated": "NCT06079671",
-   "date_history": [
-    {
-     "date": "2027-12-31",
-     "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-30)"
-    }
-   ],
-   "ta_basis": "drug/indication named in company source"
-  }
- },
- {
-  "id": "readout_azn_2027-12-31-volrustomi-2",
-  "t": "AZN",
-  "company": "AstraZeneca/Alexion",
-  "d": "2027-12-31",
-  "dp": "year",
-  "name": "volrustomig + chemotherapy Phase 2b eVOLVE-01 data readout",
-  "type": "Readout",
-  "ta": "Oncology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-  "ua": "2026-11-27T02:56:55Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "Metastatic NSCLC",
-   "market_cap_usd": null,
-   "program": "volrustomig + chemotherapy",
-   "trial": "Phase 2b eVOLVE-01",
-   "guided_precision": "half",
-   "guided_window": "2027-H2",
-   "guided_label": "Data anticipated: H2 2027",
-   "guided_form": "company presentation",
-   "guided_filed": "2026-10-30",
-   "guidance_text": "Data anticipated: H2 2027",
-   "source_url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "source": "company guidance (company release)",
-   "readout_described": "data readout",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the AstraZeneca 9M and Q3 2026 results clinical trials appendix (as of 30 October 2026) myself; the trial's own block (p. 43, NCT06448754) reads \"Data anticipated: H2 2027\", matching drug, trial and indication; half-year window matches the words. One quick search of AstraZeneca press…",
-   "nct_stated": "NCT06448754",
-   "date_history": [
-    {
-     "date": "2027-12-31",
-     "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-30)"
-    }
-   ],
-   "ta_basis": "drug/indication named in company source"
-  }
- },
- {
-  "id": "readout_azn_2027-12-31-rilvegosto",
-  "t": "AZN",
-  "company": "AstraZeneca/Alexion",
-  "d": "2027-12-31",
-  "dp": "year",
-  "name": "rilvegostomig and volrustomig combinations (GEMINI-Hepatobiliary platform) Phase 2b…",
-  "type": "Readout",
-  "ta": "Oncology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-  "ua": "2026-11-27T02:56:55Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "Hepatocellular carcinoma and biliary tract cancer",
-   "market_cap_usd": null,
-   "program": "rilvegostomig and volrustomig combinations (GEMINI-Hepatobiliary platform)",
-   "trial": "Phase 2b GEMINI-Hepatobiliary",
-   "guided_precision": "half",
-   "guided_window": "2027-H2",
-   "guided_label": "Data anticipated: H2 2027",
-   "guided_form": "company presentation",
-   "guided_filed": "2026-10-30",
-   "guidance_text": "Data anticipated: H2 2027",
-   "source_url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
-   "source": "company guidance (company release)",
-   "readout_described": "data readout",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. FIX drug: the appendix block (p. 36, NCT05775159) tests both rilvegostomig and volrustomig cohorts (HCC 1A-1E, BTC 2A/2B), not rilvegostomig alone. Timing line \"Data anticipated: H2 2027\" confirmed in the trial's own block. One quick search of AstraZeneca press releases since 30 Oct 2026 found no…",
-   "nct_stated": "NCT05775159",
    "date_history": [
     {
      "date": "2027-12-31",
