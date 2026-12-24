@@ -16,18 +16,20 @@
    "note": "Genentech 2026-04-20 release states decision 'by December 2026'. Genentech 2026-11-15 release (Gazyva approved in primary membranous nephropathy) restates SLE decision expected by December 2026."
   },
   "pdufa_rhhby_2027-01-10": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent",
-   "by": "red team 2026-11-17",
-   "note": "Genentech 2026-09-09 release contains the quoted Jan 10, 2027 MOGAD decision date. Genentech newsroom through 2026-11-16 shows only the separate Enspryng TED approval (2026-10-15); no MOGAD action or"
+   "by": "manual",
+   "note": "Genentech Sep 9, 2026: decision expected by January 10, 2027; Q3 deck: PDUFA 10th Jan",
+   "sig": "508cf3530d42153b"
   },
   "pdufa_rhhby_2027-02-09_sunmo": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.roche.com/media/releases/med-cor-2026-06-18",
-   "by": "red team 2026-11-17",
-   "note": "Roche 2026-06-18 release has the quoted '9 February 2027' date; Genentech's 2026-06-17 release says 'by February 9, 2027.' No later SUNMO action found in Genentech newsroom through 2026-11-16 or Roche"
+   "source": "https://www.gene.com/media/press-releases/15117/2026-06-17/fda-accepts-supplemental-biologics-licen",
+   "by": "manual",
+   "note": "Genentech Jun 17, 2026: decision expected by February 9, 2027; no newer company statement",
+   "sig": "ed08e23f1ce1951e"
   },
   "pdufa_nvo_2026-12-31": {
    "checked": "2026-12-15",
@@ -3472,34 +3474,20 @@
    }
   },
   "readout_biib_2027-06-30": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "sig": "8f23aef9a3e7d320",
-   "prior": {
-    "checked": "2026-11-25",
-    "verdict": "CONFIRMED",
-    "source": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm",
-    "by": "red team 2026-11-25",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   }
+   "by": "manual",
+   "note": "row source re-read Dec 24, 2026; no newer company timing found",
+   "sig": "8f23aef9a3e7d320"
   },
   "readout_biib_2027-09-30": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "sig": "118800d9a2b0af1e",
-   "prior": {
-    "checked": "2026-11-25",
-    "verdict": "CONFIRMED",
-    "source": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm",
-    "by": "red team 2026-11-25",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   }
+   "by": "manual",
+   "note": "row source re-read Dec 24, 2026; no newer company timing found",
+   "sig": "118800d9a2b0af1e"
   },
   "readout_bivi_2027-03-20": {
    "checked": "2026-11-25",
@@ -6355,39 +6343,44 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_regn_2027-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://investor.regeneron.com/static-files/b9e581a3-65e6-4902-9afa-732fc8c6a92a",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "row source re-read Dec 24, 2026; no newer company timing found",
+   "sig": "82f13432f0efb72b"
   },
   "readout_regn_2027-12-31-linvoselta": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://investor.regeneron.com/static-files/b9e581a3-65e6-4902-9afa-732fc8c6a92a",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "row source re-read Dec 24, 2026; no newer company timing found",
+   "sig": "e411d7e653c974e3"
   },
   "readout_regn_2028-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://investor.regeneron.com/static-files/b9e581a3-65e6-4902-9afa-732fc8c6a92a",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "row source re-read Dec 24, 2026; no newer company timing found",
+   "sig": "b5317ceaa8f80b2a"
   },
   "readout_regn_2028-12-31-linvoselta": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://investor.regeneron.com/static-files/b9e581a3-65e6-4902-9afa-732fc8c6a92a",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "row source re-read Dec 24, 2026; no newer company timing found",
+   "sig": "524b76c442c9c214"
   },
   "readout_regn_2028-12-31-odronextam": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://investor.regeneron.com/static-files/b9e581a3-65e6-4902-9afa-732fc8c6a92a",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "row source re-read Dec 24, 2026; no newer company timing found",
+   "sig": "1bd04261bb82435d"
   },
   "readout_gild_2027-12-31": {
    "checked": "2026-12-24",
@@ -6490,27 +6483,27 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_azn_2027-06-30": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "c8b9bc751ed9e777"
   },
   "readout_azn_2027-06-30-datopotama": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "1b25bfb63b6888d4"
   },
   "readout_azn_2027-06-30-datopotama-2": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "49ef287b83c62590"
   },
   "readout_azn_2027-06-30-datopotama-3": {
@@ -6522,99 +6515,99 @@
    "sig": "79d5b622bcb71272"
   },
   "readout_azn_2027-06-30-trastuzuma": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "749c86328dd5d5b0"
   },
   "readout_azn_2027-06-30-sonesitatu": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "840900102dd81da6"
   },
   "readout_azn_2027-12-31": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "61a43d8fd4494dc2"
   },
   "readout_azn_2027-12-31-datopotama": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "ebef281ecacd0182"
   },
   "readout_azn_2027-12-31-datopotama-2": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "94541b3a9abf30b4"
   },
   "readout_azn_2027-12-31-trastuzuma": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "de2ee4054e510d9c"
   },
   "readout_azn_2027-12-31-camizestra": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "cc3cd8dff25f9c5b"
   },
   "readout_azn_2027-12-31-durvalumab": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "5cf5764fb7eb4d15"
   },
   "readout_azn_2027-12-31-durvalumab-2": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "0230678b28d6befd"
   },
   "readout_azn_2027-12-31-capivasert": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "bc15b04561170006"
   },
   "readout_azn_2027-12-31-puxitatug": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "b7363e18639c5928"
   },
   "readout_azn_2027-12-31-saruparib": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "0cc354e32a95965b"
   },
   "readout_azn_2027-12-31-volrustomi": {
@@ -6642,120 +6635,132 @@
    "sig": "1f28f4fd30fbb282"
   },
   "readout_azn_2027-12-31-surovatami": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "c7cef03349d027e0"
   },
   "readout_azn_2027-12-31-saruparib-2": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "5a4561971aad3e4e"
   },
   "readout_azn_2027-06-30-laroprovst": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-presentation.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 results presentation (Oct 30): 1st Phase III data for laroprovstat H1 2027",
    "sig": "957a7293f3fd7161"
   },
   "readout_azn_2027-06-30-acalabruti": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AZ Q3 2026 clinical trials appendix (Oct 30): same data-anticipated half",
    "sig": "e28abb9949fc41d5"
   },
   "readout_nvo_2027-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novo Nordisk 6-K Q3 2026 company announcement (Nov 4): same timing; Dec 2 and Dec 17 6-Ks give no change",
+   "sig": "1527a59067cdb9f6"
   },
   "readout_nvo_2027-06-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novo Nordisk 6-K Q3 2026 company announcement (Nov 4): same timing; Dec 2 and Dec 17 6-Ks give no change",
+   "sig": "694bd190b0e69fd8"
   },
   "readout_nvo_2027-12-31-cagrilinti": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novo Nordisk 6-K Q3 2026 company announcement (Nov 4): same timing; Dec 2 and Dec 17 6-Ks give no change",
+   "sig": "c17393d84a6f1c8e"
   },
   "readout_nvo_2027-06-30-ziltivekim": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novo Nordisk 6-K Q3 2026 company announcement (Nov 4): same timing; Dec 2 and Dec 17 6-Ks give no change",
+   "sig": "b2ab0fd85b441caa"
   },
   "readout_nvo_2027-12-31-efruxiferm": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novo Nordisk 6-K Q3 2026 company announcement (Nov 4): same timing; Dec 2 and Dec 17 6-Ks give no change",
+   "sig": "96a2165b5d5ffb52"
   },
   "readout_nvo_2027-12-31-amylin": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novo Nordisk 6-K Q3 2026 company announcement (Nov 4): same timing; Dec 2 and Dec 17 6-Ks give no change",
+   "sig": "3ef5d47a6f77b6c5"
   },
   "readout_nvo_2027-12-31-ubt251": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novo Nordisk 6-K Q3 2026 company announcement (Nov 4): same timing; Dec 2 and Dec 17 6-Ks give no change",
+   "sig": "71a880c9d4d7f066"
   },
   "readout_nvo_2027-06-30-ubt251": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novo Nordisk 6-K Q3 2026 company announcement (Nov 4): same timing; Dec 2 and Dec 17 6-Ks give no change",
+   "sig": "11c72f5c4a64ad24"
   },
   "readout_nvo_2027-12-31-cagrilinti-2": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novo Nordisk 6-K Q3 2026 company announcement (Nov 4): same timing; Dec 2 and Dec 17 6-Ks give no change",
+   "sig": "48ccda3874e50c93"
   },
   "readout_nvo_2028-06-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novo Nordisk 6-K Q3 2026 company announcement (Nov 4): same timing; Dec 2 and Dec 17 6-Ks give no change",
+   "sig": "bf8d509524b623a0"
   },
   "readout_nvo_2028-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novo Nordisk 6-K Q3 2026 company announcement (Nov 4): same timing; Dec 2 and Dec 17 6-Ks give no change",
+   "sig": "27225dc8e7da426c"
   },
   "readout_nvo_2028-06-30-denecimig": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novo Nordisk 6-K Q3 2026 company announcement (Nov 4): same timing; Dec 2 and Dec 17 6-Ks give no change",
+   "sig": "c5686c1e70350dd8"
   },
   "readout_gsk_2027-06-30": {
    "checked": "2026-12-24",
@@ -6774,42 +6779,44 @@
    "sig": "c3e603ba5be18003"
   },
   "readout_gsk_2027-12-31": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0741f.htm",
+   "source": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
    "by": "manual",
-   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands.",
+   "note": "row source re-read Dec 24, 2026; no newer company timing found",
    "sig": "bc1a916307ccd1f5"
   },
   "readout_gsk_2027-12-31-velzatinib": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0741f.htm",
+   "source": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
    "by": "manual",
-   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands.",
+   "note": "row source re-read Dec 24, 2026; no newer company timing found",
    "sig": "3e2f5f1280ed478b"
   },
   "readout_gsk_2027-12-31-cabotegrav": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0741f.htm",
+   "source": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
    "by": "manual",
-   "note": "GSK Nov 30, 2026 filing re-read in full: it does not mention this program, so the row stands.",
+   "note": "row source re-read Dec 24, 2026; no newer company timing found",
    "sig": "01dcb144012968a7"
   },
   "readout_ucbjy_2027-06-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.ucb.com/sites/default/files/2026-07/H1%20Pipeline%20Overview.pdf",
+   "by": "manual",
+   "note": "UCB H1 2026 pipeline overview (investors page updated Dec 18, 2026): same timing",
+   "sig": "8524b4e03ee8254f"
   },
   "readout_ucbjy_2027-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.ucb.com/sites/default/files/2026-07/H1%20Pipeline%20Overview.pdf",
+   "by": "manual",
+   "note": "UCB H1 2026 pipeline overview (investors page updated Dec 18, 2026): same timing",
+   "sig": "7ba58b0bb89533eb"
   },
   "readout_ucbjy_2028-12-31": {
    "checked": "2026-11-26",
@@ -6819,39 +6826,44 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_ucbjy_2027-12-31-rozanolixi": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.ucb.com/sites/default/files/2026-07/H1%20Pipeline%20Overview.pdf",
+   "by": "manual",
+   "note": "UCB H1 2026 pipeline overview (investors page updated Dec 18, 2026): same timing",
+   "sig": "86d39d45a4cccd44"
   },
   "readout_ucbjy_2029-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.ucb.com/sites/default/files/2026-07/H1%20Pipeline%20Overview.pdf",
+   "by": "manual",
+   "note": "UCB H1 2026 pipeline overview (investors page updated Dec 18, 2026): same timing",
+   "sig": "445bcf16462f32ca"
   },
   "readout_ucbjy_2028-12-31-galvokimig": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.ucb.com/sites/default/files/2026-07/H1%20Pipeline%20Overview.pdf",
+   "by": "manual",
+   "note": "UCB H1 2026 pipeline overview (investors page updated Dec 18, 2026): same timing",
+   "sig": "395d51ecc0b83b24"
   },
   "readout_ucbjy_2029-12-31-galvokimig": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.ucb.com/sites/default/files/2026-07/H1%20Pipeline%20Overview.pdf",
+   "by": "manual",
+   "note": "UCB H1 2026 pipeline overview (investors page updated Dec 18, 2026): same timing",
+   "sig": "6335bec2cc9d2c72"
   },
   "readout_ucbjy_2029-12-31-fenflurami": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.ucb.com/sites/default/files/2026-07/H1%20Pipeline%20Overview.pdf",
+   "by": "manual",
+   "note": "UCB H1 2026 pipeline overview (investors page updated Dec 18, 2026): same timing",
+   "sig": "1bc42c6f3410a0cf"
   },
   "readout_rcus_2027-12-31-casdatifan": {
    "checked": "2026-11-26",
@@ -6947,74 +6959,84 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_rhhby_2027-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://assets.roche.com/f/176343/x/214d9ddfff/irp261022.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://assets.roche.com/f/176343/x/237494f8ad/roche-s-oncology-investor-event-14-dec-2026.pdf",
+   "by": "manual",
+   "note": "Roche oncology IR event deck Dec 14, 2026: SKYGLO data expected 2027",
+   "sig": "0b58dc678f9d8295"
   },
   "readout_rhhby_2027-12-31-zemocimig": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://assets.roche.com/f/176343/x/214d9ddfff/irp261022.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Roche Q3 2026 deck (Oct 22), 2027 key newsflow: same program listed for 2027",
+   "sig": "0edc4fbc82fc517d"
   },
   "readout_rhhby_2027-12-31-emicizumab": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://assets.roche.com/f/176343/x/214d9ddfff/irp261022.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Roche Q3 2026 deck (Oct 22), 2027 key newsflow: same program listed for 2027",
+   "sig": "35700770ae1851dd"
   },
   "readout_rhhby_2027-12-31-satralizum": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://assets.roche.com/f/176343/x/214d9ddfff/irp261022.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Roche Q3 2026 deck (Oct 22), 2027 key newsflow: same program listed for 2027",
+   "sig": "ad1d680e3feb47a1"
   },
   "readout_rhhby_2027-12-31-afimkibart": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://assets.roche.com/f/176343/x/214d9ddfff/irp261022.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Roche Q3 2026 deck (Oct 22), 2027 key newsflow: same program listed for 2027",
+   "sig": "440d8aa98bebceea"
   },
   "readout_rhhby_2027-12-31-ranibizuma": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://assets.roche.com/f/176343/x/214d9ddfff/irp261022.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Roche Q3 2026 deck (Oct 22), 2027 key newsflow: same program listed for 2027",
+   "sig": "df8cb02c4db9cc32"
   },
   "readout_rhhby_2027-12-31-nivegaceto": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://assets.roche.com/f/176343/x/214d9ddfff/irp261022.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Roche Q3 2026 deck (Oct 22), 2027 key newsflow: same program listed for 2027",
+   "sig": "a1345a4c83e4c50f"
   },
   "readout_rhhby_2027-12-31-afimkibart-2": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://assets.roche.com/f/176343/x/214d9ddfff/irp261022.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Roche Q3 2026 deck (Oct 22), 2027 key newsflow: same program listed for 2027",
+   "sig": "c3427b2cb65312bf"
   },
   "readout_rhhby_2027-12-31-tl1ap40": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://assets.roche.com/f/176343/x/214d9ddfff/irp261022.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Roche Q3 2026 deck (Oct 22), 2027 key newsflow: same program listed for 2027",
+   "sig": "4dfcc4d1040faa88"
   },
   "readout_rhhby_2027-12-31-ocrelizuma": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://assets.roche.com/f/176343/x/214d9ddfff/irp261022.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Roche Q3 2026 deck (Oct 22), 2027 key newsflow: same program listed for 2027",
+   "sig": "02910abf42204d58"
   },
   "readout_bmy_2026-12-31": {
    "checked": "2026-11-26",
@@ -7187,26 +7209,28 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_abbv_2027-12-31": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+   "source": "https://news.abbvie.com/2026-10-22-AbbVie-Announces-Topline-Results-from-the-Phase-3-INTREPID-Trial-Showing-Lutikizumab-Significantly-Improved-Signs-and-Symptoms-of-Disease-in-Patients-with-Hidradenitis-Suppurativa",
    "by": "manual",
-   "note": "AbbVie Dec 7, 2026 ASH release re-read: hematology only, no mention of lutikizumab or INTREPID. Independent check.",
+   "note": "row source re-read Dec 24, 2026; no newer company timing found",
    "sig": "98cac18d8328adc3"
   },
   "readout_nvs_2027-06-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Nov 23, 2026 Leqvio release: same timing",
+   "sig": "bedd6fb763198f8d"
   },
   "readout_nvs_2027-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Nov 23, 2026 Leqvio release: same timing",
+   "sig": "b04c1db4350970e4"
   },
   "readout_nvs_2026-12-31": {
    "checked": "2026-11-26",
@@ -7230,88 +7254,100 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_nvs_2027-12-31-remibrutin": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "0f3892e8be3a50ea"
   },
   "readout_nvs_2029-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "c6fc428d8f0c471f"
   },
   "readout_nvs_2029-12-31-remibrutin": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "dbffb4095fee266c"
   },
   "readout_nvs_2029-12-31-remibrutin-2": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "0ae5ac1282e9348e"
   },
   "readout_nvs_2027-06-30-ianalumab": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "0cd6f1a7daad413a"
   },
   "readout_nvs_2027-12-31-ianalumab": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "2c3cb9e9f90018b4"
   },
   "readout_nvs_2027-12-31-ianalumab-2": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "6dc64152e8e61843"
   },
   "readout_nvs_2029-12-31-ianalumab": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/q3-2026-investor-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Q3 2026 investor presentation (Oct 27) appendix: same timing",
+   "sig": "31a55baaabc8790a"
   },
   "readout_nvs_2027-12-31-abelacimab": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "bc204a0e5e490297"
   },
   "readout_nvs_2027-06-30-zigakibart": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "3ec414e7338a88e3"
   },
   "readout_nvs_2027-12-31-dii235": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "f3ea094427a72548"
   },
   "readout_nvs_2027-12-31-ymi024": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/q3-2026-investor-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Q3 2026 investor presentation (Oct 27) appendix: same timing",
+   "sig": "5f27afff71590996"
   },
   "readout_nvs_2027-12-31-iptacopan": {
    "checked": "2026-11-26",
@@ -7321,25 +7357,28 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_nvs_2028-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "eeb8579a5fe1a6df"
   },
   "readout_nvs_2027-12-31-ofatumumab": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "8ae9ce30967276b4"
   },
   "readout_nvs_2027-06-30-stj331": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "4586f64a92c81aa8"
   },
   "readout_nvs_2027-12-31-gia632": {
    "checked": "2026-11-26",
@@ -7349,74 +7388,84 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_nvs_2028-12-31-gia632": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/q3-2026-investor-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Q3 2026 investor presentation (Oct 27) appendix: same timing",
+   "sig": "c58fd6a25b1cb444"
   },
   "readout_nvs_2028-12-31-ddy391": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/q3-2026-investor-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Q3 2026 investor presentation (Oct 27) appendix: same timing",
+   "sig": "b82b5f38ad0ee1d7"
   },
   "readout_nvs_2029-12-31-ddy391": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/q3-2026-investor-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Q3 2026 investor presentation (Oct 27) appendix: same timing",
+   "sig": "766b4b607cdebac8"
   },
   "readout_nvs_2028-12-31-ltp001": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/q3-2026-investor-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Q3 2026 investor presentation (Oct 27) appendix: same timing",
+   "sig": "9a9da824cae038d4"
   },
   "readout_nvs_2029-12-31-inclisiran": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/q3-2026-investor-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Q3 2026 investor presentation (Oct 27) appendix: same timing",
+   "sig": "f9f84cf46904aa24"
   },
   "readout_nvs_2027-12-31-delpacibar": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/q3-2026-investor-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Q3 2026 investor presentation (Oct 27) appendix: same timing",
+   "sig": "f1fbb23d951b8e7b"
   },
   "readout_nvs_2029-12-31-delpacibar": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/q3-2026-investor-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Q3 2026 investor presentation (Oct 27) appendix: same timing",
+   "sig": "d16786ebf0108519"
   },
   "readout_nvs_2028-12-31-pluvicto": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "726c8c67320c1184"
   },
   "readout_nvs_2028-12-31-aaa817": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "aa2599af661b6108"
   },
   "readout_nvs_2028-12-31-pelabresib": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Novartis Meet Novartis Management deck, Nov 19, 2026: same timing",
+   "sig": "ab1b0e266b4b562a"
   },
   "readout_iva_2027-09-15": {
    "checked": "2026-11-27",
@@ -9037,12 +9086,12 @@
    "note": "red team CONFIRMED before apply"
   },
   "pdufa_gild_2027-03-25": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "sig": "c64221425d7759bf"
+   "by": "manual",
+   "note": "row source re-read Dec 24, 2026; no newer company timing found",
+   "sig": "0cafc14b5d57a5c6"
   },
   "pdufa_idya_2027-05-30": {
    "checked": "2026-12-18",
