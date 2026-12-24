@@ -27,7 +27,11 @@ sys.path.insert(0, HERE)
 import apply_1224b_closed_day_pages as B  # noqa: E402
 
 SITE = os.path.join(HERE, "pdufa_site_src")
-OLD, NEW, DAY = "NVO-2025-10-15", "NVO-2025-10-20", "2025-10-20"
+OLD, NEW, DAY, EVE = "NVO-2025-10-15", "NVO-2025-10-20", "2025-10-20", "2025-10-17"
+FDA, ANN_DAY = "2025-10-17", "2025-10-17"
+ARCH = {"basis": "OMW 2026-12-24: FDA approval letter read directly (signed 10/17/2025 4:32 PM)", "class": "EFFICACY",
+        "name": "Rybelsus (semaglutide) tablets", "record": "NDA 213051 S-024", "terms": ["Rybelsus", "semaglutide"]}
+STUDY_FIX = {}     # other study columns the move corrects (column: value)
 LETTER = "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213051Orig1s024,s028,s029ltr.pdf"
 SRC = ("https://www.prnewswire.com/news-releases/fda-approves-novo-nordisks-oral-semaglutide-for-cardiovascular-cv-risk-"
        "reduction-in-adults-with-type-2-diabetes-who-are-at-high-risk-including-those-who-have-not-had-a-prior-cv-event-"
@@ -47,10 +51,7 @@ B.MOVES = [dict(
 def archive(dry):
     p = os.path.join(HERE, "_fda_action_archive.json")
     a = json.load(io.open(p, encoding="utf-8"))
-    want = {"basis": "OMW 2026-12-24: FDA approval letter read directly (signed 10/17/2025 4:32 PM)",
-            "checked": "2026-12-24", "class": "EFFICACY", "date": "2025-10-17", "letter": LETTER,
-            "name": "Rybelsus (semaglutide) tablets", "oc": "Approved", "record": "NDA 213051 S-024",
-            "source_url": LETTER, "terms": ["Rybelsus", "semaglutide"]}
+    want = dict(ARCH, checked="2026-12-24", date=FDA, letter=LETTER, oc="Approved", source_url=LETTER)
     if a.get(NEW) == want:
         print(f"{NEW}: archive already current")
         return
@@ -58,7 +59,7 @@ def archive(dry):
     a.pop(OLD, None)
     if not dry:
         io.open(p, "w", encoding="utf-8").write(json.dumps(dict(sorted(a.items())), indent=1, ensure_ascii=False) + "\n")
-    print(f"{NEW}: archive entry written (FDA day 2025-10-17)")
+    print(f"{NEW}: archive entry written (FDA day {FDA})")
 
 
 def patch_pages(dry):
@@ -67,11 +68,11 @@ def patch_pages(dry):
     m = B.MOVES[0]
     new = doc
     for a in (f'<div class="kv"><span>Announced</span><b>{DAY}</b></div>',
-              '<div class="kv"><span>Announced</span><b>2025-10-17</b></div>'):
+              f'<div class="kv"><span>Announced</span><b>{ANN_DAY}</b></div>'):
         new = new.replace(a, f'<div class="kv"><span>Announced</span><b>{m["ann"]}</b></div>'
                              f'<div class="kv"><span>First US trading day</span><b>{DAY}</b></div>')
     if "<span>Announced</span>" not in new:
-        k = '<div class="kv"><span>FDA decision date</span><b>2025-10-17</b></div>'
+        k = f'<div class="kv"><span>FDA decision date</span><b>{FDA}</b></div>'
         assert k in new, "FDA decision date key fact not found"
         new = new.replace(k, k + f'<div class="kv"><span>Announced</span><b>{m["ann"]}</b></div>'
                                  f'<div class="kv"><span>First US trading day</span><b>{DAY}</b></div>', 1)
@@ -85,13 +86,13 @@ def study_rows(dry):
     which no local cache holds, so it is left blank rather than carried over from the wrong session."""
     import csv
     p = os.path.join(HERE, "pdufa_runup_bifrost_v2.csv")
-    c = json.load(io.open(os.path.join(HERE, "_chart_pxcache.json"), encoding="utf-8"))["NVO"]
+    c = json.load(io.open(os.path.join(HERE, "_chart_pxcache.json"), encoding="utf-8"))[OLD.split("-")[0]]
     dates = sorted(c)
     closes = [c[d] for d in dates]
     eve_i = max(i for i, x in enumerate(dates) if x < DAY)
-    assert dates[eve_i] == "2025-10-17" and dates[eve_i + 1] == DAY, (dates[eve_i], dates[eve_i + 1])
+    assert dates[eve_i] == EVE and dates[eve_i + 1] == DAY, (dates[eve_i], dates[eve_i + 1])
     eve = closes[eve_i]
-    vals = {"pdufa_date": DAY, "eve_price": eve, "eve_date": dates[eve_i], "cache_key": "NVO_20251020", "vol_ratio": ""}
+    vals = {"pdufa_date": DAY, "eve_price": eve, "eve_date": dates[eve_i], "cache_key": OLD.split("-")[0] + "_" + DAY.replace("-", ""), "vol_ratio": ""}
     for n in (30, 21, 14, 7, 5, 3):
         vals[f"runup_{n}d"] = (eve / closes[eve_i - n] - 1) * 100
     for n in (1, 2, 5):
@@ -108,9 +109,10 @@ def study_rows(dry):
     n = 0
     for k, ln in enumerate(lines[1:], 1):
         f = next(csv.reader([ln]))
-        if f[:1] == ["NVO"] and f[hdr.index("pdufa_date")] == "2025-10-15":
+        if f[:1] == [OLD.split("-")[0]] and f[hdr.index("pdufa_date")] == OLD.split("-", 1)[1]:
             row = dict(zip(hdr, f))
             row.update({key: str(v) for key, v in vals.items()})
+            row.update(STUDY_FIX)
             import io as _io
             buf = _io.StringIO()
             csv.writer(buf, lineterminator=ln[len(ln.rstrip("\r\n")):] or "\n").writerow([row[h] for h in hdr])

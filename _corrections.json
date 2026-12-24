@@ -2184,6 +2184,13 @@
    "was": "A decision page for the Rybelsus cardiovascular approval dated October 15, 2025, two days before the FDA acted, which gave October 15 as the FDA's decision date and measured the share move on October 15.",
    "now": "The FDA approved Rybelsus for cardiovascular risk reduction in type 2 diabetes on October 17, 2025 (its letter for NDA 213051 S-024 is signed at 4:32 PM). Novo Nordisk announced it at 5:15 PM ET that day, after the US close. The decision now has its page on October 20, the first day Novo Nordisk's shares traded on the news, it gives October 17 as both the FDA's day and the announcement day, and its decision-day move is measured on October 20. The page is retired and redirects to /fda-decision/NVO-2025-10-20.",
    "source": "https://www.prnewswire.com/news-releases/fda-approves-novo-nordisks-oral-semaglutide-for-cardiovascular-cv-risk-reduction-in-adults-with-type-2-diabetes-who-are-at-high-risk-including-those-who-have-not-had-a-prior-cv-event-302588005.html"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/AMRX-2025-12-22",
+   "was": "A decision page for the Oziltus approval dated December 22, 2025, which gave December 22 as the FDA's decision date, measured the share move on December 22, before the news came out after the close, and gave its indication as osteoporosis-related conditions, which is the Prolia biosimilar's.",
+   "now": "The FDA approved Oziltus (denosumab-mobz), Amneal's biosimilar to Xgeva, on December 19, 2025 (its letter for BLA 761457 is signed at 5:06 PM). Amneal announced it at 4:01 PM ET on December 22, 2025, after the US close. The decision now has its page on December 23, the first day Amneal's shares traded on the news, it gives each of the three days, its decision-day move is measured on December 23, and its indication is the one in the FDA's letter. The page is retired and redirects to /fda-decision/AMRX-2025-12-23.",
+   "source": "https://www.globenewswire.com/news-release/2025/12/22/3209543/0/en/Amneal-Announces-FDA-Approval-of-Denosumab-Biosimilars-Referencing-Prolia-and-XGEVA.html"
   }
  ],
  "legacy": [

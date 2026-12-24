@@ -663,7 +663,7 @@
    "date": "2025-12-22",
    "asset": "Oziltus (denosumab-mobz)",
    "claimed": "approval",
-   "status": "verified_approved",
+   "status": "retracted",
    "evidence": {
     "kind": "approval",
     "matched_name": "Oziltus",
@@ -671,6 +671,12 @@
     "approval_date": "2025-12-19",
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761457",
     "source_label": "Drugs@FDA, application BLA761457, action date 2025-12-19"
+   },
+   "status_before_retraction": "verified_approved",
+   "retracted": {
+    "date": "2026-12-24",
+    "why": "The FDA approved Oziltus (denosumab-mobz), Amneal's biosimilar to Xgeva, on December 19, 2025 (its letter for BLA 761457 is signed at 5:06 PM). Amneal announced it at 4:01 PM ET on December 22, 2025, after the US close. The decision now has its page on December 23, the first day Amneal's shares traded on the news, it gives each of the three days, its decision-day move is measured on December 23, and its indication is the one in the FDA's letter.",
+    "source": "https://www.globenewswire.com/news-release/2025/12/22/3209543/0/en/Amneal-Announces-FDA-Approval-of-Denosumab-Biosimilars-Referencing-Prolia-and-XGEVA.html"
    }
   },
   "ANIK-2025-07-30": {
@@ -6937,6 +6943,21 @@
     "approval_date": "2025-10-17",
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213051",
     "source_label": "Drugs@FDA, application NDA213051, action date 2025-10-17"
+   }
+  },
+  "AMRX-2025-12-23": {
+   "ticker": "AMRX",
+   "date": "2025-12-23",
+   "asset": "Oziltus (denosumab-mobz)",
+   "claimed": "approval",
+   "status": "verified_approved",
+   "evidence": {
+    "kind": "approval",
+    "matched_name": "Oziltus",
+    "appl_no": "BLA761457",
+    "approval_date": "2025-12-19",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761457",
+    "source_label": "Drugs@FDA, application BLA761457, action date 2025-12-19"
    }
   }
  }
