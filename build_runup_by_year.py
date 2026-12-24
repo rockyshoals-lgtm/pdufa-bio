@@ -43,12 +43,16 @@ def med(vals):
     return st.median(vals) if vals else None
 
 
+def sg(x):
+    """Signed one-decimal percent; a figure that rounds to zero reads 0.0%, never -0.0% or +0.0% (upkeep 2026-12-24)."""
+    return "0.0%" if round(x, 1) == 0 else f"{x:+.1f}%"
+
+
 def pc(v, frac=False):
     if v is None:
         return "n/a"
     x = v * 100 if frac else v
-    s = f"{x:+.1f}%"
-    return s.replace("-", "&minus;")
+    return sg(x).replace("-", "&minus;")
 
 
 # Design red team 2026-11-18 (change 12): the study was all tables. One chart carries the run-up by company size: the
@@ -82,7 +86,7 @@ def tier_runup_chart(rows, order):
         w = 100.0 * abs(v) / span
         left = zero if v >= 0 else zero - w
         rad = "0 4px 4px 0" if v >= 0 else "4px 0 0 4px"
-        txt = f"{v:+.1f}%".replace("-", "&minus;")
+        txt = sg(v).replace("-", "&minus;")
         out.append(f'<div class="rc-r" title="{e(t)}: median run-up {txt.replace("&minus;", "-")}, n={n:,}">'
                    f'<div class="rc-l">{e(t).replace("(", "<span>(").replace(")", ")</span>")}'
                    f'<small>n={n:,}</small></div>'
@@ -202,8 +206,8 @@ All run-up figures use a single <b>T-120 baseline</b> (120 trading days before t
 <div class="stats">
   <div class="stat"><div class="note">PDUFA events</div><div class="big">{len(rows):,}</div><div class="note">{dmin} &rarr; {dmax}</div></div>
   <div class="stat"><div class="note">Approval rate</div><div class="big">{100*appr_all/len(rows):.1f}%</div><div class="note">{appr_all:,} approvals</div></div>
-  <div class="stat"><div class="note">Median run-up T-120 &rarr; T-1</div><div class="big">{(allr120*100 if allr120 is not None else 0):+.1f}%</div><div class="note">the whole pre-decision drift</div></div>
-  <div class="stat"><div class="note">Median decision-day move</div><div class="big">{(allp1 if allp1 is not None else 0):+.1f}%</div><div class="note">signed, all events</div></div>
+  <div class="stat"><div class="note">Median run-up T-120 &rarr; T-1</div><div class="big">{sg(allr120*100 if allr120 is not None else 0)}</div><div class="note">the whole pre-decision drift</div></div>
+  <div class="stat"><div class="note">Median decision-day move</div><div class="big">{sg(allp1 if allp1 is not None else 0)}</div><div class="note">signed, all events</div></div>
 </div>
 
 <h2>By year</h2>
