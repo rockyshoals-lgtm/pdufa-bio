@@ -110,7 +110,7 @@ def load_fixes():
         day = slug.split("-", 1)[1]
         ann = f[5] if len(f) > 5 and f[5] else day      # a 6th column: the announcement, when it is not the page's day
         ann_iso = ann[:10]
-        if ann_iso < day and day != fda:
+        if fda != day and (ann_iso < day or ann[10:]):
             H1S[slug] = (fda, ann_iso)
         ARCHIVE[slug] = {"basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)", "checked": DAY,
                          "date": fda, "name": name, "oc": "Approved", "record": record, "source_url": url}
@@ -156,7 +156,8 @@ def main():
         day = slug.split("-", 1)[1]
         p = os.path.join(SITE, "fda-decision", slug, "index.html")
         doc = io.open(p, encoding="utf-8").read()
-        want = (f"{act} (first US trading day after the news: {day})" if ann_iso == act
+        want = (f"{act} (announced {ann_iso})" if ann_iso == day
+                else f"{act} (first US trading day after the news: {day})" if ann_iso == act
                 else f"{act} (announced {ann_iso}; first US trading day {day})")
         new = re.sub(r'(<h1>[A-Z][A-Z./ ]{0,12} FDA Decision <span class="g">[^<]{1,40}</span> · )'
                      + re.escape(day) + r'(</h1>)', lambda m: m.group(1) + want + m.group(2), doc)
