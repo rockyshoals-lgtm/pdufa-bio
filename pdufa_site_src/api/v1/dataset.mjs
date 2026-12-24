@@ -17094,38 +17094,6 @@ export default [
   }
  },
  {
-  "id": "readout_ima_2027-12-31",
-  "t": "IMA",
-  "company": "ImageneBio, Inc.",
-  "d": "2027-12-31",
-  "dp": "quarter",
-  "name": "olevaprubart (IMG-007) Phase 2b ADAPTIVE Phase 2b topline",
-  "type": "Readout",
-  "ta": "Dermatology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/09/3398978/0/en/imagenebio-reports-third-quarter-2026-financial-results.html",
-  "ua": "2026-11-17T19:57:31Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "Atopic dermatitis",
-   "market_cap_usd": null,
-   "source": "company guidance (company release)",
-   "guided_precision": "quarter",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-09",
-   "program": "olevaprubart (IMG-007)",
-   "guided_window": "2027-Q4",
-   "guidance_text": "ADAPTIVE on course for topline data in the fourth quarter of 2027",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398978/0/en/imagenebio-reports-third-quarter-2026-financial-results.html",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. ImageneBio GNW 2026-11-09; quote verbatim (CEO quote); ADAPTIVE = Ph2b olevaprubart in AD.",
-   "ta_basis": "SEC filing sentence (ImageneBio EX-99.1 2026-08-05): olevaprubart ADAPTIVE Phase 2b in moderate-to-severe atopic dermatitis",
-   "guided_label": "fourth quarter of 2027",
-   "readout_described": "Phase 2b topline"
-  },
-  "dm": "2027-12"
- },
- {
   "id": "readout_klrs_2027-12-31",
   "t": "KLRS",
   "company": "Kalaris Therapeutics, Inc.",
@@ -18786,44 +18754,6 @@ export default [
    }
   },
   "dm": "2026-12"
- },
- {
-  "id": "readout_ima_2028-12-31",
-  "t": "IMA",
-  "company": "ImageneBio, Inc.",
-  "d": "2028-12-31",
-  "dp": "year",
-  "name": "olevaprubart (IMG-007) Phase 2 study (to initiate by end of 2026) Initial data",
-  "type": "Readout",
-  "ta": "Dermatology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/09/3398978/0/en/imagenebio-reports-third-quarter-2026-financial-results.html",
-  "ua": "2026-11-17T19:57:31Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "Alopecia areata",
-   "market_cap_usd": null,
-   "program": "olevaprubart (IMG-007)",
-   "trial": "Phase 2 study (to initiate by end of 2026)",
-   "guided_precision": "year",
-   "guided_window": "2028",
-   "guided_label": "2028",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-09",
-   "guidance_text": "Imagene is on track to initiate a Phase 2 study of olevaprubart in alopecia areata by the end of 2026. ... Initial data is expected in 2028",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398978/0/en/imagenebio-reports-third-quarter-2026-financial-results.html",
-   "source": "company guidance (company release)",
-   "readout_described": "Initial data",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. ImageneBio GNW 2026-11-09; both spans verbatim; initial data refers to Ph2 alopecia areata study; 2028 -> year.",
-   "date_history": [
-    {
-     "date": "2028-12-31",
-     "note": "created 2026-11-17 from the company's own statement (press release 2026-11-09)"
-    }
-   ],
-   "ta_basis": "Company release: indication stated as Alopecia areata"
-  }
  },
  {
   "id": "readout_kzia_2028-12-31",

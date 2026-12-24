@@ -2363,18 +2363,20 @@
    "note": "Oct 29 Q3 release: 'Topline results from the study are anticipated in early 2028.' (RECLAIM-HP). No newer change."
   },
   "readout_ima_2027-12-31": {
-   "checked": "2026-11-17",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398978/0/en/imagenebio-reports-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-17",
-   "note": "ImageneBio Nov 9 Q3 release: body states 'Topline data from the study is anticipated in the fourth quarter of 2027.' (ADAPTIVE); the cited CEO line was confirmed verbatim in the prior pass. No newer I"
+   "checked": "2026-12-24",
+   "verdict": "HELD",
+   "source": "https://www.sec.gov/Archives/edgar/data/1835579/000119312526492219/d164756d8k.htm",
+   "by": "manual",
+   "note": "ImageneBio 8-K (event Dec 7, filed Dec 9, 2026): FDA clinical hold on olevaprubart; enrollment and dosing paused in ADAPTIVE (AD) and the alopecia areata Phase 2; formal letter expected within 30 days; no data timing given and guidance not withdrawn. Row held; status line on /ticker/IMA.",
+   "sig": "76e38ac2407455c2"
   },
   "readout_ima_2028-12-31": {
-   "checked": "2026-11-17",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398978/0/en/imagenebio-reports-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-17",
-   "note": "Nov 9 release: 'Imagene is on track to initiate a Phase 2 study of olevaprubart in alopecia areata by the end of 2026.' and 'Initial data is expected in 2028.' verbatim."
+   "checked": "2026-12-24",
+   "verdict": "HELD",
+   "source": "https://www.sec.gov/Archives/edgar/data/1835579/000119312526492219/d164756d8k.htm",
+   "by": "manual",
+   "note": "ImageneBio 8-K (event Dec 7, filed Dec 9, 2026): FDA clinical hold on olevaprubart; enrollment and dosing paused in ADAPTIVE (AD) and the alopecia areata Phase 2; formal letter expected within 30 days; no data timing given and guidance not withdrawn. Row held; status line on /ticker/IMA.",
+   "sig": "83219d2a8f832dc3"
   },
   "readout_kzia_2027-12-31": {
    "checked": "2026-11-17",
