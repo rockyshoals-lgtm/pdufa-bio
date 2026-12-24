@@ -8282,9 +8282,9 @@
  },
  "sweep": {
   "last": "2026-12-18",
-  "read": 265,
-  "left": 270,
-  "confirmed": 40,
+  "read": 4,
+  "left": 520,
+  "confirmed": 0,
   "for_a_person": 65,
   "held": [
    {
@@ -8678,6 +8678,6 @@
     "why": "3 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"pportunity, business strategy, business development, products, prospective products, product approvals, (5)"
    }
   ],
-  "held_since": "2026-12-18"
+  "held_since": "2026-12-24"
  }
 }

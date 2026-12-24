@@ -5183,6 +5183,11 @@
    "permanent": true
   },
   {
+   "source": "/fda-decision/AZN-2026-10-21",
+   "destination": "/fda-decision/AZN-2026-10-22",
+   "permanent": true
+  },
+  {
    "source": "/fda-decision/SMMT-2026-11-15",
    "destination": "/fda-decision/SMMT-2026-11-16",
    "permanent": true

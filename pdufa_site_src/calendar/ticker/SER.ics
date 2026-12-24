@@ -30,4 +30,20 @@ DTSTART:20071104T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_ser_2027-06-30@pdufa.bio
+DTSTAMP:20261224T040546Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20280101
+SUMMARY:~SER Readout: SER-252 (POZ-apomorphine) SER-252 registrational tria
+ l (single-ascending-dose portion)…
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: CNS. Status: Guided. Primary source: htt
+ ps://www.globenewswire.com/news-release/2026/12/17/3424137/0/en/serina-the
+ rapeutics-reports-positive-unblinded-results-from-first-two-single-dose-co
+ horts-of-ser-252-registrational-study-in-advanced-parkinson-s-disease.html
+  Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SER
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

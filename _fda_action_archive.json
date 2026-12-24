@@ -878,13 +878,13 @@
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761464"
  },
  "EBS-2026-01-14": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-24",
   "name": "OTC NARCAN Nasal Spray - carrying case",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": []
  },
  "EBS-2026-02-12": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-24",
   "name": "OTC NARCAN Nasal Spray - 6-count and 24-count multipacks",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": []
@@ -1655,7 +1655,7 @@
   "source_url": "https://www.fda.gov/vaccines-blood-biologics/vaccines/nuvaxovid"
  },
  "NVCR-2026-02-11": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-24",
   "name": "Optune Pax (Tumor Treating Fields) - locally advanced pancreatic cancer",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [
@@ -2029,13 +2029,13 @@
   "source_url": "https://download.open.fda.gov/crl/CRL_BLA761471_20251230.pdf"
  },
  "REGN-2025-04-21": {
+  "basis": "OMW 2026-12-23: FDA record read directly",
   "checked": "2026-12-23",
   "date": "2025-04-17",
-  "record": "BLA 761355 S-005 approval letter, April 2, 2026",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf",
   "name": "EYLEA HD (aflibercept) 8 mg",
   "oc": "CRL",
-  "basis": "OMW 2026-12-23: FDA record read directly"
+  "record": "BLA 761355 S-005 approval letter, April 2, 2026",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf"
  },
  "REGN-2025-06-20": {
   "basis": "red team 2026-11-18: FDA record read directly",

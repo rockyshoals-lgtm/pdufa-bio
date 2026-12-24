@@ -30,4 +30,18 @@ DTSTART:20071104T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_cocp_2026-12-31@pdufa.bio
+DTSTAMP:20261224T032609Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~COCP Readout: CDI-988 Phase 1b human challenge study Preliminary e
+ fficacy results
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Infectious. Status: Guided. Primary sour
+ ce: https://www.sec.gov/Archives/edgar/data/1412486/000149315226056701/for
+ m424b5.htm Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/COCP
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

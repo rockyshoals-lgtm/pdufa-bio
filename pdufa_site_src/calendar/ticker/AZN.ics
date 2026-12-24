@@ -202,6 +202,19 @@ URL:https://www.pdufa.bio/ticker/AZN
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:readout_azn_2026-12-22-lavender@pdufa.bio
+DTSTAMP:20261224T040546Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:AZN Readout: Saphnelo (anifrolumab) Phase III LAVENDER topline
+DESCRIPTION:Confirmed date. Area: Immunology. Status: Reported. Primary sou
+ rce: https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo
+ -met-primary-endpoint-lavender-phiii-cle-trial.html Source: pdufa.bio. Inf
+ ormational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AZN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-33338e9379013df5f6df@pdufa.bio
 DTSTAMP:20261213T212010Z
 DTSTART;VALUE=DATE:20270401
