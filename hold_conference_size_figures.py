@@ -116,7 +116,7 @@ def study_page(h):
         h = h.replace(IMG_ALT_OLD, IMG_ALT_NEW)
         n += 1
     h2 = re.sub(r"/research/conference_runup\.png\?v=\d+", IMG_V, h)
-    h2 = re.sub(r'(<img src="/research/conference_runup\.png\?v=6"[^>]*?) height="1500"', r'\1 height="750"', h2)
+    h2 = re.sub(r'(<img src="/research/conference_runup\.png\?v=\d+"[^>]*?) height="1500"', r'\1 height="750"', h2)
     h2 = h2.replace('content="https://www.pdufa.bio/research/conference_runup.png"',
                     'content="https://www.pdufa.bio/research/conference_runup.png?v=7"')
     if h2 != h:
