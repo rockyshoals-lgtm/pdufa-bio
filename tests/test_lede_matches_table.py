@@ -92,7 +92,7 @@ def main():
         if rel == "/.":
             ok = True
             for pat, src, pred in (
-                (r"([\d,]+) upcoming FDA decision dates", "calendar", "ahead"),
+                (r"([\d,]+) upcoming FDA decision dates?\b", "calendar", "ahead"),
                 (r"([\d,]+) expected clinical trial readouts", "readouts", "all"),
                 (r"([\d,]+) decisions already made", "decisions", "all"),
             ):
@@ -138,7 +138,7 @@ def main():
             full = open(os.path.join(SITE, "index.html"), encoding="utf-8",
                         errors="replace").read()
             tile = re.search(r'<span class="stat gld"><b>([\d,]+)</b><span>upcoming', full)
-            said = re.search(r"([\d,]+) upcoming FDA decision dates", lede)
+            said = re.search(r"([\d,]+) upcoming FDA decision dates?\b", lede)
             if tile and said and tile.group(1).replace(",", "") != \
                     said.group(1).replace(",", ""):
                 bad.append((rel, f"stat tile says {tile.group(1)} upcoming, the lede on "

@@ -159,22 +159,21 @@ def main():
         rows = [x for x in rows if x["id"] != MGNX["id"]]
         n += 1
         print(f"  {MGNX['id']}: removed (company stopped the program {MGNX['date']})")
-    # The removed row was /drug/lorigerlimab's only row, so that page leaves the build; its address goes to the
-    # company hub (59 such /drug -> /ticker redirects already), never to a 404.
-    vp = os.path.join(HERE, "pdufa_site_src", "vercel.json")
-    vj = json.load(io.open(vp, encoding="utf-8"))
+    # The removed row was /drug/lorigerlimab's only row, so that page leaves the build. build_drug_pages.py rewrites
+    # every /drug/ redirect on each rebuild, so its address (and the old /drug/lorigerlimab-linnet alias that pointed
+    # to it) goes to the company hub through _drug_pages_retired.json, never to a 404. (2026-12-24 red team: a
+    # hand-added vercel.json redirect would be dropped by the next rebuild.)
+    rp = os.path.join(HERE, "_drug_pages_retired.json")
+    rj = json.load(io.open(rp, encoding="utf-8"))
     chg = False
-    for x in vj.get("redirects", []):
-        if x.get("destination") == "/drug/lorigerlimab":       # no chains: /drug/lorigerlimab-linnet went there
-            x["destination"] = "/ticker/MGNX"
+    for g in ("lorigerlimab", "lorigerlimab-linnet"):
+        if rj["pages"].get(g) != "/ticker/MGNX":
+            rj["pages"][g] = "/ticker/MGNX"
             chg = True
-    if not any(x.get("source") == "/drug/lorigerlimab" for x in vj.get("redirects", [])):
-        vj["redirects"].append({"source": "/drug/lorigerlimab", "destination": "/ticker/MGNX", "permanent": True})
-        chg = True
     if chg:
         if not dry:
-            io.open(vp, "w", encoding="utf-8").write(json.dumps(vj, indent=1, ensure_ascii=False))
-        print("  /drug/lorigerlimab (and its old alias) -> /ticker/MGNX")
+            io.open(rp, "w", encoding="utf-8").write(json.dumps(rj, indent=1, ensure_ascii=False) + "\n")
+        print("  /drug/lorigerlimab and /drug/lorigerlimab-linnet -> /ticker/MGNX (_drug_pages_retired.json)")
     have = {(e.get("page"), e.get("was")) for e in corr["entries"]}
     nc = 0
     for c in CORRS:

@@ -3043,6 +3043,11 @@
    "permanent": true
   },
   {
+   "source": "/pdufa/CMPS",
+   "destination": "/pdufa/CMPS-comp360-trd",
+   "permanent": true
+  },
+  {
    "source": "/drug/4d-150-4front-1",
    "destination": "/drug/4d-150",
    "permanent": true
@@ -3928,11 +3933,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/lorigerlimab-linnet",
-   "destination": "/ticker/MGNX",
-   "permanent": true
-  },
-  {
    "source": "/drug/lumateperone",
    "destination": "/drug/caplyta",
    "permanent": true
@@ -4668,6 +4668,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/vedolizumab",
+   "destination": "/drug/entyvio-iv",
+   "permanent": true
+  },
+  {
    "source": "/drug/vepdegestrant-veritac",
    "destination": "/drug/vepdegestrant",
    "permanent": true
@@ -4958,6 +4963,16 @@
    "permanent": true
   },
   {
+   "source": "/drug/lorigerlimab",
+   "destination": "/ticker/MGNX",
+   "permanent": true
+  },
+  {
+   "source": "/drug/lorigerlimab-linnet",
+   "destination": "/ticker/MGNX",
+   "permanent": true
+  },
+  {
    "source": "/drug/losartan",
    "destination": "/ticker/ACTU",
    "permanent": true
@@ -5130,16 +5145,6 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
-   "permanent": true
-  },
-  {
-   "source": "/pdufa/CMPS",
-   "destination": "/pdufa/CMPS-comp360-trd",
-   "permanent": true
-  },
-  {
-   "source": "/drug/lorigerlimab",
-   "destination": "/ticker/MGNX",
    "permanent": true
   }
  ],

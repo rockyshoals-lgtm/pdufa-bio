@@ -2720,6 +2720,74 @@
    "note": "OMW 2026-12-23: found on re-check of passed readouts; row had said no topline found"
   },
   {
+   "id": "readout_incy_2026-12-31-ruxolitini",
+   "t": "INCY",
+   "drug": "ruxolitinib cream (Opzelura)",
+   "reported_date": "2026-12-21",
+   "outcome": "reported",
+   "summary": "Incyte Corp reported this readout on 2026-12-21: “Incyte Reports Topline Results from Phase 3 TRuE-HS Program Evaluating Ruxolitinib Cream (Opzelura®) in Patients with Hidradenitis Suppurativa” (Business Wire, December 21, 2026, 4:30 PM EST (time as StockTitan's copy prints it; Business Wire's page prints none), after the 4:00 PM ET close). Per the company, “In TRuE-HS2, statistical significance was not met on the primary endpoint”; Per Incyte, the HiSCR75 primary endpoint was met in TRuE-HS1.",
+   "source_url": "https://www.businesswire.com/news/home/20261221740139/en/Incyte-Reports-Topline-Results-from-Phase-3-TRuE-HS-Program-Evaluating-Ruxolitinib-Cream-Opzelura-in-Patients-with-Hidradenitis-Suppurativa",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-23: Dec 31 guided-window check",
+   "released_after_close": true
+  },
+  {
+   "id": "readout_bioa_2026-12-31",
+   "t": "BIOA",
+   "drug": "BGE-102",
+   "reported_date": "2026-12-22",
+   "outcome": "reported",
+   "summary": "BioAge Labs, Inc. reported this readout on 2026-12-22: “BioAge Reports Positive Topline Phase 2 QUELL-CV Results for BGE-102, Demonstrating Deep and Sustained Reductions in Inflammation and Supporting Best-in-Class Potential” (GlobeNewswire, December 22, 2026, 07:00 ET). Per the company, “Median hsCRP reductions from baseline at Week 12 were 71% (30 mg), 78% (60 mg), and 71% (90 mg)”.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3425842/0/en/bioage-reports-positive-topline-phase-2-quell-cv-results-for-bge-102-demonstrating-deep-and-sustained-reductions-in-inflammation-and-supporting-best-in-class-potential.html",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-23: Dec 31 guided-window check"
+  },
+  {
+   "id": "readout_cgem_2026-12-31",
+   "t": "CGEM",
+   "drug": "CLN-978",
+   "reported_date": "2026-12-22",
+   "outcome": "reported",
+   "summary": "Cullinan Therapeutics, Inc. reported this readout on 2026-12-22: “Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978” (GlobeNewswire, December 22, 2026, 07:00 ET). Per the company, “all five patients receiving multiple doses of CLN-978 (20 µg MAD) experienced clinical benefit”.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3425857/0/en/cullinan-therapeutics-showcases-deep-and-durable-clinical-responses-across-three-autoimmune-diseases-with-cd19-t-cell-engager-cln-978.html",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-23: Dec 31 guided-window check"
+  },
+  {
+   "id": "readout_alzn_2026-08-31",
+   "t": "ALZN",
+   "drug": "AL001",
+   "reported_date": "2026-12-21",
+   "outcome": "reported",
+   "summary": "Alzamend Neuro, Inc. reported this readout on 2026-12-21: “Alzamend Neuro Announces Full Data from Massachusetts General Hospital Brain Imaging Study: AL001 Bioequivalent to Lithium Carbonate in the Blood, with Favorable Trends in Brain Lithium Delivery” (PR Newswire, December 21, 2026, 08:26 ET). Per the company, “Peak lithium concentration was numerically higher with AL001 in the whole brain (by about 11%)”.",
+   "source_url": "https://www.prnewswire.com/news-releases/alzamend-neuro-announces-full-data-from-massachusetts-general-hospital-brain-imaging-study-al001-bioequivalent-to-lithium-carbonate-in-the-blood-with-favorable-trends-in-brain-lithium-delivery-302972775.html",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-23: Dec 31 guided-window check"
+  },
+  {
+   "id": "readout_vrtx_2026-12-31",
+   "t": "VRTX",
+   "drug": "VX-670",
+   "reported_date": "2026-12-21",
+   "outcome": "reported",
+   "summary": "Vertex reported this readout on 2026-12-21: “Vertex Provides Update on Phase 1/2 GALILEO Study of VX-670 in Myotonic Dystrophy Type 1” (Vertex release on Business Wire (BOSTON), December 21, 2026, 4:02 PM EST (time as StockTitan's copy prints it; Business Wire's page prints none), after the 4:00 PM ET close). Per the company, “treatment with VX-670 at 12 mg/kg resulted in 24.5% mean splicing correction compared to baseline at Day 15”; Vertex says it expects to provide an update in the second half of 2027.",
+   "source_url": "https://www.businesswire.com/news/home/20261221109635/en/Vertex-Provides-Update-on-Phase-12-GALILEO-Study-of-VX-670-in-Myotonic-Dystrophy-Type-1",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-23: Dec 31 guided-window check",
+   "released_after_close": true
+  },
+  {
+   "id": "readout_nvs_2026-12-31",
+   "t": "NVS",
+   "drug": "ianalumab (VAY736)",
+   "reported_date": "2026-12-21",
+   "outcome": "primary endpoint not met",
+   "summary": "Novartis Ag reported this readout on 2026-12-21: “Novartis provides update on Phase III VAYHIT1 study of ianalumab in first-line immune thrombocytopenia” (Novartis media release, December 21, 2026 (no time printed)). Per the company, “The results numerically favored ianalumab but did not reach statistical significance.”.",
+   "source_url": "https://www.novartis.com/news/media-releases/novartis-provides-update-phase-iii-vayhit1-study-ianalumab-first-line-immune-thrombocytopenia",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-23: Dec 31 guided-window check"
+  },
+  {
    "id": "readout_mrk_2026-12-17-interpath005",
    "t": "MRK",
    "drug": "intismeran autogene (V940/mRNA-4157) + KEYTRUDA (pembrolizumab)",
