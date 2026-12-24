@@ -68,7 +68,7 @@ PINNED = {
     "2026-06-22-achieve-life-sciences-cytisinicline": "/fda-decision/ACHV-2026-06-22",
     "2026-06-26-lantheus-holdings-lnth-2501": "/fda-decision/LNTH-2026-06-26",
     "2026-06-30-unicycive-therapeutics-oxylanthanum-carbonate": "/fda-decision/UNCY-2026-06-30",
-    "2026-11-15-summit-therapeutics-ivonescimab": "/fda-decision/SMMT-2026-11-15",
+    "2026-11-15-summit-therapeutics-ivonescimab": "/fda-decision/SMMT-2026-11-16",
     "2026-11-20-capricor-therapeutics-deramiocel": "/fda-decision/CAPR-2026-11-20",
 }
 
