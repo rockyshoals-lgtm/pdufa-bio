@@ -15,5 +15,15 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526495254/d179503d8k.htm"
    }
   ]
+ },
+ "AZN": {
+  "items": [
+   {
+    "date": "2026-12-22",
+    "text": "AstraZeneca said it is discontinuing the clinical development programme for volrustomig, its PD-1 and CTLA-4 bispecific antibody, citing among other data a prespecified futility analysis of the Phase III eVOLVE-HNSCC trial; the programme's Phase III trials included eVOLVE-HNSCC, eVOLVE-Cervical and eVOLVE-Meso. The release does not mention rilvegostomig.",
+    "label": "Release",
+    "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html"
+   }
+  ]
  }
 }

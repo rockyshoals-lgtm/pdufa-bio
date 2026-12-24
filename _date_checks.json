@@ -5874,11 +5874,11 @@
    "sig": "94924d080de7962c"
   },
   "readout_azn_2027-12-31-rilvegosto": {
-   "checked": "2026-12-11",
-   "verdict": "CONFIRMED",
-   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "checked": "2026-12-24",
+   "verdict": "HELD",
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html",
    "by": "manual",
-   "note": "AstraZeneca 8 Dec 2026 ASH release re-read: it does not mention this program or trial; no timing, stop or name change. Independent check.",
+   "note": "AstraZeneca 22 Dec 2026: discontinuing the volrustomig programme. The release does not mention rilvegostomig or GEMINI-Hepatobiliary, so the platform's rilvegostomig arms are not addressed. Row held; status line on /ticker/AZN.",
    "sig": "1f28f4fd30fbb282"
   },
   "readout_azn_2027-12-31-surovatami": {

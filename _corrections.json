@@ -1967,6 +1967,13 @@
    "was": "A decision page for Summit's ivonescimab Complete Response Letter dated November 15, 2026, the announcement day, a Sunday.",
    "now": "The FDA's Complete Response Letter on ivonescimab (BLA 761524) is dated November 13, 2026 and Summit announced it on Sunday, November 15, 2026. The decision now has its page on November 16, the first day Summit's shares traded on the news. The page is retired and redirects to /fda-decision/SMMT-2026-11-16.",
    "source": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm"
+  },
+  {
+   "page": "/ticker/AZN",
+   "was": "Two AstraZeneca volrustomig readout rows (Phase III eVOLVE-Cervical, and volrustomig plus chemotherapy in the Phase 2b eVOLVE-01) still showed data anticipated in the second half of 2027 after AstraZeneca said on December 22, 2026 that it is discontinuing the volrustomig programme.",
+   "now": "Removed from the upcoming readouts. AstraZeneca's release of December 22, 2026 says it is discontinuing the clinical development programme for volrustomig.",
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html",
+   "date": "2026-12-24"
   }
  ],
  "legacy": [
