@@ -289,7 +289,23 @@ def pretty(d, dp="day"):
         return f"{MONTHS[m - 1]} {day}, {y}"
     if dp == "month":
         return f"{MONTHS[m - 1]} {y}"
+    # 2026-12-24 (OMW reviewer): a year-only row is stated as the year and a half-year row as the half. Both used to
+    # fall through to the quarter of their placeholder day, so "in 2027" (dated 2027-12-31) printed as "Q4 2027" on
+    # 254 drug pages. See row_dp() for how a half-year row is told apart.
+    if dp == "year":
+        return str(y)
+    if dp == "half":
+        return f"H{1 if m <= 6 else 2} {y}"
     return f"Q{(m - 1) // 3 + 1} {y}"
+
+
+def row_dp(r):
+    """The precision to state a row at. The dataset stores both year-only and half-year guidance as dp "year" (dated to
+    the window's last day); `_d.guided_precision` says which, so a half-year row reads "H1 2027", not "2027"."""
+    dp = r.get("dp") or "day"
+    if dp == "year" and str((r.get("_d") or {}).get("guided_precision") or "") == "half":
+        return "half"
+    return dp
 
 
 def esc(s):
@@ -400,6 +416,9 @@ def main():
     rows = json.loads(re.search(r"export default (\[.*\])",
                                 open(DATASET, encoding="utf-8", errors="replace").read(),
                                 re.S).group(1))
+    for r in rows:   # state each row at its real precision (row_dp); in memory only, the dataset is not rewritten
+        if row_dp(r) != (r.get("dp") or "day"):
+            r["dp"] = row_dp(r)
 
     # 2026-11-18 (design red team, change 5): how each decision page holds its outcome (sourced, inferred from the
     # price move, or unsourced), read the way /decisions counts it. The lede, the FAQ and the title said "The FDA

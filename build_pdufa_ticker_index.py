@@ -97,6 +97,8 @@ def pretty(d, dp="day"):
         return f"{MONTHS[m-1]} {day}, {y}"
     if dp == "month":
         return f"{MONTHS[m-1]} {y}"
+    if dp == "year":   # 2026-12-24 (OMW reviewer): a year-only date is the year, not the quarter of its placeholder day
+        return str(y)
     return f"Q{(m-1)//3+1} {y}"
 
 
