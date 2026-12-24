@@ -347,15 +347,6 @@
    "Romidepsin"
   ]
  },
- "ANIP-2025-01-02": {
-  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
-  "checked": "2026-12-24",
-  "date": "2024-12-26",
-  "name": "prucalopride tablets (generic of Motegrity)",
-  "oc": "Approved",
-  "record": "ANDA 218492",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218492Orig1s000TAltr.pdf"
- },
  "ANIP-2025-03-14": {
   "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
   "checked": "2026-12-24",
@@ -1860,15 +1851,6 @@
   "oc": "Approved",
   "record": "NDA 209637 S-025",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209637Orig1s025ltr.pdf"
- },
- "NVO-2025-10-15": {
-  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
-  "checked": "2026-12-24",
-  "date": "2025-10-17",
-  "name": "Rybelsus (semaglutide) tablets, cardiovascular risk reduction in type 2 diabetes",
-  "oc": "Approved",
-  "record": "NDA 213051 S-024",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213051Orig1s024,s028,s029ltr.pdf"
  },
  "NVO-2025-12-22": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
