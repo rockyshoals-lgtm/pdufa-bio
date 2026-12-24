@@ -76,6 +76,59 @@ def window_rows(y, today):
     return sorted(out)
 
 
+# 2026-12-24 (SEO thread): "pdufa dates 2027" pages that AI answers cite (BiopharmaWatch, Assyro) answer the year's
+# questions in their own words: how many, which comes first, which month is busiest, whether a date can move. The year
+# hub listed the rows and answered none of them. Every answer is counted from the rows on this page.
+_MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+
+def _pretty(iso, full=False):
+    y_, m_, d_ = iso.split("-")
+    return f"{(MONTHS[int(m_) - 1].capitalize() if full else _MON[int(m_) - 1])} {int(d_)}, {y_}"
+
+
+def _row_parts(r):
+    tk = re.search(r'<div class="t">([^<&]+?)\s*(?:&middot;|·)', r)
+    d = re.search(r'<div class="d">(.*?)(?:<!--|<span|</div>)', r, re.S)
+    nm = html.unescape(re.sub(r"<[^>]+>", "", d.group(1))).strip() if d else ""
+    nm = re.split(r"\s+-\s+|:\s", nm)[0].strip()
+    return (tk.group(1).strip() if tk else ""), nm
+
+
+def year_faq(y, months, n, per, n_win, today):
+    qa = []
+    more = (f" {n_win} more {'is' if n_win == 1 else 'are'} stated only to a quarter or the year." if n_win else "")
+    qa.append((f"How many PDUFA dates are set for {y}?",
+               f"{n} FDA PDUFA goal date{'s are' if n != 1 else ' is'} set for {y} on a stated day, as of "
+               f"{_pretty(today, True)}: {per}.{more}"))
+    rows = sorted(r for _, rr in months for r in rr)
+    if rows:
+        d0 = rows[0][0]
+        same = [_row_parts(r) for d, r in rows if d == d0][:3]
+        names = "; ".join(f"{nm} ({tk})" if tk else nm for tk, nm in same if nm)
+        if names:
+            qa.append((f"What is the first PDUFA date of {y}?", f"{_pretty(d0)}: {names}."))
+    counts = [(len(rr), m) for m, rr in months if rr]
+    if counts:
+        top = max(c for c, _ in counts)
+        best = [m.capitalize() for c, m in counts if c == top]
+        qa.append((f"Which month of {y} has the most PDUFA dates?",
+                   (f"{best[0]} {y}, with {top} dates." if len(best) == 1 else
+                    f"{', '.join(best[:-1])} and {best[-1]} {y}, with {top} dates each.")))
+    qa.append((f"Can a {y} PDUFA date change?",
+               "Yes. The FDA can act before the date, and if the company sends a major amendment late in the review, "
+               "the FDA can extend the goal by three months (PDUFA VII commitment letter). Each row's event page "
+               "records the source of the date and any change."))
+    return qa
+
+
+def faq_html(qa):
+    return ('<!--YFAQ:BEGIN--><h2 id="questions" style="font-size:17px;margin:26px 0 6px">Questions</h2>'
+            + "".join(f'<h3 style="font-size:15px;margin:14px 0 4px">{html.escape(q)}</h3>'
+                      f'<p style="color:var(--mut2);margin:0 0 8px">{html.escape(a)}</p>' for q, a in qa)
+            + "<!--YFAQ:END-->")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -157,7 +210,13 @@ def main():
         doc = re.sub(r"<!--MPF:BEGIN-->.*?<!--MPF:END-->", "", doc, flags=re.S)
         g = doc.index('<div class="grid" style="margin-top:12px">')
         ge = doc.index('</div><div class="callout">', g) + len("</div>")
-        doc = doc[:g] + "".join(body) + doc[ge:]
+        faq = year_faq(y, months, n, per, len(win), today)
+        doc = doc[:g] + "".join(body) + faq_html(faq) + doc[ge:]
+        ld["@graph"].append({"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
+        doc = re.sub(r'<script type="application/ld\+json">.*?</script>',
+                     lambda _m: f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>',
+                     doc, count=1, flags=re.S)
         tks = sorted({re.sub(r"\s.*", "", tk) for _, rr in months for _, r in rr
                       for tk in re.findall(r'<div class="t">([A-Z][A-Z./ ]{0,20}?)\s*(?:&middot;|·)', r)
                       for tk in tk.split(" / ")})
