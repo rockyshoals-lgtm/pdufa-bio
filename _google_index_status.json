@@ -7079,6 +7079,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/comp360": {
+"checked": "2026-12-23",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/cosentyx": {
 "checked": "2026-12-23",
 "crawled": null,
@@ -17663,6 +17669,18 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/pdufa/BHVN": {
+"checked": "2026-12-23",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/pdufa/BHVN-vyglxia-troriluzole-sca": {
+"checked": "2026-12-23",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/pdufa/BIIB": {
 "checked": "2026-12-23",
 "crawled": null,
@@ -17754,6 +17772,12 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/CLNN-cnm-au8-als": {
+"checked": "2026-12-23",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/pdufa/CMPS-comp360-trd": {
 "checked": "2026-12-23",
 "crawled": null,
 "state": "Discovered - currently not indexed",
