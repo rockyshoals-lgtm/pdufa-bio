@@ -204,6 +204,8 @@ def fda_action_day(tk, page_date):
     return page_date, False
 
 
+from announced_day import announced_iso  # noqa: E402
+
 SMALL = '<small style="font-weight:400;color:#a7bcd9">'
 
 
@@ -211,9 +213,14 @@ def history_when(tk, page_date):
     """The history row's date: the FDA's day, naming the announcement where it differs; or, with no public FDA
     record of the day, the announcement, said to be one."""
     act, known = fda_action_day(tk, page_date)
+    # 2026-12-24 (OMW): the announcement is the day the page's own "Announced" fact gives, not its slug. A page keyed to
+    # the first trading day after a weekend or after-close release (ALVO-2025-11-03, Alvotech's release of Sunday Nov 2)
+    # read "(announced Nov 3, 2025)".
+    pth = os.path.join(SITE, 'fda-decision', f'{tk}-{page_date}', 'index.html')
+    ann = announced_iso(open(pth, encoding='utf-8', errors='replace').read() if os.path.exists(pth) else '', page_date)
     if not known:
-        return f'{pretty(page_date)} {SMALL}(announced; no public FDA record of the day)</small>'
-    return pretty(act) if act == page_date else f'{pretty(act)} {SMALL}(announced {pretty(page_date)})</small>'
+        return f'{pretty(ann)} {SMALL}(announced; no public FDA record of the day)</small>'
+    return pretty(act) if act == ann else f'{pretty(act)} {SMALL}(announced {pretty(ann)})</small>'
 
 
 WIN = collections.defaultdict(list)   # ticker -> period-only PDUFA goals (filled by load_data)
