@@ -319,7 +319,7 @@ All readouts by month: https://www.pdufa.bio/readouts
 - /fda-approvals/types - every original NDA/BLA approval in Drugs@FDA since January 2025 under the NDA classification code (chemical type) Drugs@FDA prints for it, Type 1 new molecular entity through Type 10, with the meaning of each code from the FDA's MAPP 5018.2 and counts by year (CSV)
 - /research/readout-reaction - how much clinical readouts actually move stocks
 - /research/conference-runup - the conference run-up study
-- /research/short-interest-fda - why short interest does not predict FDA outcomes
+- /research/short-interest-fda - FINRA days to cover at 1,753 FDA decisions and the decision-day move by short-interest fifth (figures by company size held while sizes are re-measured)
 - /fda-approval-rate - approval share in our archive, by year
 - /learn/what-is-a-pdufa-date - plain-English explainer of PDUFA dates and what they are not
 - /glossary - PDUFA date, CRL, control arm, primary endpoint, ORR, PFS, hazard ratio
