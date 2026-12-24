@@ -4,19 +4,17 @@
 2026-12-24 (OMW, coordinator): AstraZeneca. Its ordinary shares began trading on the NYSE on February 2, 2026; before
 that its US line was ADSs, two per ordinary share (AstraZeneca release, "AstraZeneca to complete direct listing of
 ordinary shares ... on the New York Stock Exchange"). FMP's saved AZN closes before that date (_chart_pxcache.json,
-conf_study/px_fmp.json) are on the ordinary-share basis, about twice the ADS price that traded, and are noisy (median
-daily move 1.4%-1.7% with alternating up and down days, against 0.6%-1.0% for Novartis and GSK). So a decision page's
-"Daily close ... high $155.92" for 2025 was neither the price that traded nor a clean series.
+conf_study/px_fmp.json) are noisy (median daily move 1.4%-1.7% with alternating up and down days, against 0.6%-1.0% for
+Novartis and GSK) and do not match the Polygon closes recorded for the same days before the 2026-11-10 cutover
+(stock_runup_cache.json: 167.66 against FMP's 169.12 on 2025-10-16). The run-up study's own AZN figures match those
+Polygon closes to the decimal (checked 2026-12-24 on 13 of its 17 2025-26 rows; upkeep matched 2025-03-31 against
+trading), so the /ticker/{T} run-up box and the API runup_summary, which come from the study, are not held.
 
 For each held ticker and date (`before`), while it is in _price_hold.json:
   * /fda-decision/{T}-{date} whose chart window starts before `before`: the price chart and its note are replaced by
     one line, and the "120-day run-up" figure reads "Held";
   * of those, a page whose decision-day move uses a close before `before`: the "Decision-day move" figure reads "Held"
     and the FAQ answer on how the stock reacted (visible and JSON-LD) says the move is held;
-  * the API dataset (api/v1/dataset.mjs): a row's runup_summary whose T-120 window starts before `before` is null,
-    with a runup_note saying why;
-  * /ticker/{T}: the "run-up, measured" box (built from the run-up study's rows, whose recent AZN windows use the same
-    closes) and its FAQ question are taken down.
 Runs in CI after hold_size_figures.py (after every page writer). Guard: tests/test_price_figures_held.py.
 
     python hold_price_figures.py [--dry-run]
@@ -34,7 +32,6 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, "pdufa_site_src")
 FLAG = os.path.join(HERE, "_price_hold.json")
 sys.path.insert(0, HERE)
-from hold_size_figures import drop_ld_questions  # noqa: E402
 
 HELD = "Held"
 
@@ -84,48 +81,6 @@ def decision_page(h, t, before):
     return h, True, move_held
 
 
-def ticker_page(h, t):
-    h = re.sub(r"<!--STOCKRUNUP:BEGIN-->.*?<!--STOCKRUNUP:END-->", "<!--STOCKRUNUP:BEGIN--><!--STOCKRUNUP:END-->",
-               h, flags=re.S)
-    h, _ = drop_ld_questions(h, lambda name, ans: name == f"How has {t} stock moved into its FDA decisions?")
-    q = re.escape(f"How has {t} stock moved into its FDA decisions?")
-    h = re.sub(r'<details[^>]*><summary[^>]*>' + q + r'</summary>.*?</details>', "", h, flags=re.S)
-    h = re.sub(r'<h3[^>]*>' + q + r'</h3>\s*<p[^>]*>.*?</p>', "", h, flags=re.S)
-    return h
-
-
-def t120_start(t, eve):
-    """The close 120 sessions before `eve` (ISO) from the saved closes, or eve minus 175 days if they do not reach."""
-    try:
-        s = sorted((json.load(io.open(os.path.join(HERE, "_chart_pxcache.json"), encoding="utf-8")).get(t) or {}))
-    except (OSError, ValueError):
-        s = []
-    past = [d for d in s if d <= eve]
-    if len(past) > 120:
-        return past[-121]
-    return (dt.date.fromisoformat(eve) - dt.timedelta(days=175)).isoformat()
-
-
-def dataset(src, H):
-    """The API's runup_summary on rows of a held ticker whose T-120 window starts before `before`: set to null,
-    with a runup_note saying why."""
-    i, j = src.index("["), src.rindex("]") + 1
-    rows = json.loads(src[i:j])
-    n = 0
-    for r in rows:
-        spec = H.get(str(r.get("t") or "").upper())
-        d = r.get("_d") or {}
-        rs = d.get("runup_summary")
-        if not spec or not isinstance(rs, dict) or not rs.get("eve_date"):
-            continue
-        if t120_start(r["t"].upper(), rs["eve_date"]) < spec["before"]:
-            d["runup_summary"] = None
-            d["runup_note"] = (f"Run-up held while {r['t'].upper()}'s saved closes before {spec['before']} are "
-                               f"re-checked against a second source (see /corrections)")
-            n += 1
-    return (src[:i] + json.dumps(rows, indent=1, ensure_ascii=True) + src[j:]) if n else src, n
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -144,21 +99,8 @@ def main():
             moves += mvh
             if h2 != h and not a.dry_run:
                 io.open(p, "w", encoding="utf-8").write(h2)
-        tp = os.path.join(SITE, "ticker", t, "index.html")
-        if os.path.isfile(tp):
-            h = io.open(tp, encoding="utf-8").read()
-            h2 = ticker_page(h, t)
-            if h2 != h and not a.dry_run:
-                io.open(tp, "w", encoding="utf-8").write(h2)
         print(f"hold_price_figures: {t} before {before}: {charts} decision page chart(s) held, {moves} day move(s) "
-              f"held, /ticker/{t} run-up box held")
-    ds = os.path.join(SITE, "api", "v1", "dataset.mjs")
-    if os.path.isfile(ds):
-        src = io.open(ds, encoding="utf-8").read()
-        src2, k = dataset(src, H)
-        if src2 != src and not a.dry_run:
-            io.open(ds, "w", encoding="utf-8", newline="\n").write(src2)
-        print(f"hold_price_figures: {k} API run-up summary(ies) held")
+              f"held")
     return 0
 
 

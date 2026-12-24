@@ -2691,9 +2691,9 @@
   },
   {
    "date": "2026-12-24",
-   "page": "/ticker/AZN",
-   "was": "Seventeen AstraZeneca decision pages (January 17, 2025 to June 12, 2026) showed price charts and 120-day run-ups, and eight of them (through December 15, 2025) showed a decision-day move, built from saved daily closes for days before February 2, 2026. Those closes are on the basis of AstraZeneca's ordinary shares, about twice the price of the ADSs that traded in the US before that date (\"Run-up high $155.92 on 3/5/25\" was labelled a daily close), and they move up and down on alternating days far more than other large drugmakers' closes. The AZN ticker page's run-up box and one API run-up summary rested on the same closes.",
-   "now": "Those charts, run-ups and day moves, the ticker page's run-up box and the API run-up summary are held until AstraZeneca's closes before February 2, 2026 match a second source. Decision pages from September 2026 on, whose windows start after that date, are unchanged.",
+   "page": "/fda-decision (AstraZeneca, 2025-26)",
+   "was": "Seventeen AstraZeneca decision pages (January 17, 2025 to June 12, 2026) showed price charts and 120-day run-ups, and eight of them (through December 15, 2025) showed a decision-day move, built from the chart's saved daily closes for days before February 2, 2026, when AstraZeneca's ordinary shares began trading on the NYSE. Those saved closes move up and down on alternating days far more than other large drugmakers' closes and do not match the closes recorded for the same days from a second source (for example 169.12 against 167.66 on October 16, 2025).",
+   "now": "Those charts, run-ups and day moves are held until AstraZeneca's saved closes before February 2, 2026 match a second source. The run-up study's own AstraZeneca figures, the AZN ticker page's run-up box and the API run-up summaries come from the second source, match it to the decimal, and are unchanged. Decision pages from September 2026 on, whose windows start after that date, are unchanged.",
    "source": "AstraZeneca release, \"AstraZeneca to complete direct listing of ordinary shares and all US debt securities on the New York Stock Exchange\": ordinary shares to trade on the NYSE from 2 February 2026; the ADSs represented the ordinary shares on a two-for-one basis: https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-complete-direct-listing-on-NYSE.html"
   }
  ],
