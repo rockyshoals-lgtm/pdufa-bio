@@ -2565,6 +2565,13 @@
   },
   {
    "date": "2026-12-24",
+   "page": "/drug/lenacapavir",
+   "was": "The page called the drug \"lenacapavir (once-yearly intramuscular)\" in its title, heading, description and questions, so it said the FDA approved an application for the once-yearly injection on Jun 18, 2025 and that the once-yearly injection was under FDA review with a goal date of Feb 2, 2027.",
+   "now": "It names the drug lenacapavir. The Jun 18, 2025 approval is Yeztugo, and the application with the Feb 2, 2027 goal date is Gilead's supplemental application for once-weekly oral Yeztugo for HIV PrEP. The once-yearly intramuscular injection is tracked as a trial readout only.",
+   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-gileads-application-for-investigational-once-weekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-prevention"
+  },
+  {
+   "date": "2026-12-24",
    "page": "/fda-decision/LLY-2025-01-15",
    "was": "Its indication read \"Inflammatory bowel disease (IBD)\".",
    "now": "It reads \"Moderately to severely active Crohn's disease in adults\". The FDA's letter for BLA 761279 S-002 approves Crohn's disease; ulcerative colitis was approved in 2023.",
