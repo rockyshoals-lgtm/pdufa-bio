@@ -85,6 +85,14 @@ def drug_label(r):
     return None
 
 
+def _caveat(r):
+    try:
+        from inject_sponsor_caveat import date_caveat
+        return date_caveat(r)
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def next_dates_faq(doc, up):
     """A visible FAQ answer naming the next goal dates, mirrored in FAQPage schema (the two must match).
 
@@ -99,7 +107,11 @@ def next_dates_faq(doc, up):
     parts = []
     for d, rs in list(by.items())[:4]:
         dd = f"{MONTHS[int(d[5:7]) - 1].capitalize()} {int(d[8:10])}, {d[:4]}"
-        names = "; ".join(f"{drug_label(r) or str(r.get('name') or '').split(' - ')[0].strip()} ({r['t']})" for r in rs)
+        # 2026-12-24 (OMW): a sponsor's own word about the date itself rides with it (COGT, Dec 30, 2026: "Cogent
+        # expects this date to be extended, per its release of December 7, 2026"), only while the row is on the date
+        # that statement names (inject_sponsor_caveat.date_caveat)
+        names = "; ".join(f"{drug_label(r) or str(r.get('name') or '').split(' - ')[0].strip()} ({r['t']})"
+                          + (f" ({_caveat(r)})" if _caveat(r) else "") for r in rs)
         parts.append(f"{dd}: {names}")
     ans = ("The next FDA PDUFA goal dates on pdufa.bio are " + ". ".join(parts) + ". Each date comes from the "
            "sponsor's own filing or release and links its source on the event page; goal dates can move if the FDA "

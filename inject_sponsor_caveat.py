@@ -145,7 +145,84 @@ def tag_calendar(rows):
         if out != doc:
             io.open(cp, "w", encoding="utf-8").write(out)
             n += 1
+    n += tag_home(rows, tags)
     return n
+
+
+def date_caveat(r):
+    """The few words a list of next dates may carry for a row whose sponsor said something about that DATE
+    (2026-12-24, COGT: "Cogent expects this date to be extended, per its release of December 7, 2026"), or "".
+
+    Tied to the date it is about: only while the row's own date is the one the sponsor's statement names (Cogent's
+    release names December 30, 2026). If the row moves to a new date, the note goes, until a statement about the new
+    date is recorded. Tied to nothing else on the page (no sparkline, no price data)."""
+    d = (r or {}).get("_d") or {}
+    cal = str(d.get("sponsor_caveat_cal") or "").strip()
+    full = str(d.get("sponsor_caveat") or "")
+    day = str((r or {}).get("d") or "")
+    if not cal or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day) or not re.search(r"\bextend", cal, re.I):
+        return ""
+    y, mo, dd = day.split("-")
+    if f"{MONTHS[int(mo) - 1]} {int(dd)}, {y}" not in full:
+        return ""
+    who = str(r.get("company") or r.get("t") or "").split()[0]
+    when = str(d.get("sponsor_caveat_date") or "")
+    rel = ""
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", when):
+        ry, rm, rd = when.split("-")
+        rel = f", per its release of {MONTHS[int(rm) - 1]} {int(rd)}, {ry}"
+    return f"{who} expects this date to be extended{rel}"
+
+
+_HOME_OLD = re.compile(r'<span class="scav"><!--SCAV:[^>]*--><span[^>]*>[^<]*</span></span>')
+
+
+def _mid_end(doc, start):
+    """Index of the </span> that closes the first <span class="mid"> at or after start (the card's middle column)."""
+    i = doc.find('<span class="mid">', start)
+    if i < 0:
+        return -1
+    depth, j = 0, i
+    for m in re.finditer(r"<span\b|</span>", doc[i:]):
+        depth += 1 if m.group(0) == "<span" else -1
+        if depth == 0:
+            return i + m.start()
+    return -1
+
+
+def tag_home(rows, tags):
+    """2026-12-24 (OMW sweep of open rows): the homepage led its "Next FDA decisions" board with COGT, December 30,
+    2026, without Cogent's own word (release of December 7, 2026) that it expects the date to be extended; /calendar
+    and the event page carried it. The board row gets the same tag as the calendar row, as the last line of the card's
+    middle column (after the application-type line, whatever else the card holds, sparkline or not), and only while
+    the row is on the date the statement is about (date_caveat). The "What are the next FDA PDUFA dates?" answer is
+    written by sync_home_event_schema.py, which runs later and carries the same note. The date itself is not changed."""
+    p = os.path.join(SITE, "index.html")
+    if not os.path.exists(p):
+        return 0
+    doc = io.open(p, encoding="utf-8", errors="replace").read()
+    out = _HOME_OLD.sub("", doc)
+    byurl = {str(r.get("url") or ""): r for r in rows}
+    for url, (rid, txt) in tags.items():
+        if not date_caveat(byurl.get(url)):
+            continue
+        k = out.find(f'<a class="row" href="{url}"')
+        if k < 0:
+            continue
+        e = _mid_end(out, k)
+        a_end = out.find("</a>", k)
+        if e < 0 or (a_end >= 0 and e > a_end):
+            continue
+        out = (out[:e] + f'<span class="scav">{CB}{_html.escape(rid)}{CE}<span style="display:block;margin-top:2px;'
+               f'color:#f0c86a;font-size:11.5px">{_html.escape(txt)}</span></span>' + out[e:])
+    if out != doc:
+        io.open(p, "w", encoding="utf-8").write(out)
+        return 1
+    return 0
+
+
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+          "November", "December"]
 
 
 if __name__ == "__main__":

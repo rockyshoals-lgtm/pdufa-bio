@@ -70,11 +70,12 @@
    "sig": "34497f24d9c612bd"
   },
   "pdufa_blte_2027-02-12": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/30/3411882/0/en/belite-bio-announces-oral-presentations-at-the-floretina-icoor-meeting-2026-and-the-eyenovate-retina-futura-clinical-trials-conference.html",
+   "source": "https://finviz.com/news/425729/belite-bio-announces-extension-of-fda-review-timeline-for-tinlarebant-nda",
    "by": "manual",
-   "note": "Newer release is a conference-presentation announcement and states nothing on this row's date (read 2026-12-02)."
+   "note": "Belite Bio Nov 20, 2026 release: extended PDUFA action date May 12, 2027 (row date).",
+   "sig": "554038e9dcce9c1a"
   },
   "pdufa_dyn_2027-01-21": {
    "checked": "2026-12-22",
@@ -250,11 +251,12 @@
    "sig": "c8a48205b526cba0"
   },
   "pdufa_inbx_2027-04-14": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000033/inhibrx-20260615.htm",
-   "by": "red team 2026-11-17",
-   "note": "June 15, 2026 8-K states FDA accepted the ozekibart BLA and 'has assigned a PDUFA goal date of April 14, 2027.' Inhibrx Q3 2026 release (Nov 13, 2026) does not restate the date but says commercial rea"
+   "source": "https://www.biospace.com/press-releases/inhibrx-reports-third-quarter-2026-financial-results",
+   "by": "manual",
+   "note": "Goal date April 14, 2027 (Jun 15, 2026 release). Inhibrx's Nov 13, 2026 Q3 release says commercial readiness is in line with the regulatory review timeline; no new date.",
+   "sig": "732237c7ce3b032d"
   },
   "pdufa_ntla_2027-03-10": {
    "checked": "2026-12-18",
@@ -301,12 +303,12 @@
    "note": "Aug 10 2026 8-K EX-99.1 shows 'Potential FDA approval of bezuclastinib in GIST - PDUFA date of November 30, 2026'. Newer Q3 release (Nov 5 2026) restates 'GIST; PDUFA action date November 30, 2026'. C"
   },
   "pdufa_cogt_2026-12-30": {
-   "checked": "2026-12-18",
-   "verdict": "HELD",
-   "source": "https://www.globenewswire.com/news-release/2026/12/07/3416860/0/en/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients.html",
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
    "by": "manual",
-   "note": "Cogent Dec 7 2026 release re-read 2026-12-18: company expects the Dec 30 2026 PDUFA date for bezuclastinib in NonAdvSM to be extended (REMS with ETASU required); no new date announced through Dec 18; row already carries that caveat, held as is",
-   "sig": "2d207bda0adbdac6"
+   "note": "Nov 5 8-K states Dec 30, 2026; Cogent release Dec 7, 2026 says it expects the date to be extended and gives no new date; Dec 14 release says potential approval in 2027. Row keeps the last stated date with the caveat.",
+   "sig": "cdebe9c95de5c2cf"
   },
   "pdufa_cogt_2027-06-29": {
    "checked": "2026-12-18",
@@ -362,11 +364,12 @@
    }
   },
   "pdufa_arqt_2027-02-23": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/0001787306/000178730626000056/pressreleaseex991q32026.htm",
-   "by": "red team 2026-11-17",
-   "note": "Aug 5 2026 Q2 release supports the date ('...with a Prescription Drug User Fee Act (PDUFA) target action date of February 23, 2027.'). Q3 2026 release (dated Nov 4 2026) restates 'The FDA has set a ta"
+   "source": "https://finviz.com/news/422612/arcutis-presents-new-caregiver-reported-outcomes-data-supporting-zoryve-roflumilast-cream-005-for-mild-to-moderate-atopic-dermatitis-in-infants-down-to-3-months-at-the-acaai-annual-scientific-meeting",
+   "by": "manual",
+   "note": "Arcutis release, Nov 13, 2026: infant sNDA under review with PDUFA target action date February 23, 2027.",
+   "sig": "ef4196a2b0249d70"
   },
   "pdufa_cgem_2027-02-27": {
    "checked": "2026-12-18",
@@ -399,18 +402,20 @@
    }
   },
   "pdufa_insm_2027-01-28": {
-   "checked": "2026-11-17",
-   "verdict": "FIXED",
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/insmed-reports-third-quarter-2026-financial-results-and-provides-business-update-302922707.html",
-   "by": "red team 2026-11-17",
-   "note": "Date is right, but the cited 10-Q quote could not be located: WebFetch returned only the first ~107k characters of the 10-Q (financial statements/notes), not the MD&A section where the sentence would"
+   "by": "manual",
+   "note": "Oct 29 release: target action date January 28, 2027; no newer FDA action on NDA 207356 for this sNDA (S-025 of Jun 25, 2026 is labeling).",
+   "sig": "32b5f970a06238b6"
   },
   "pdufa_phar_2027-01-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm",
-   "by": "red team 2026-11-17",
-   "note": "Sep 25 2026 6-K EX-99.1 contains '...assigned a Prescription Drug User Fee Act (PDUFA) target action date of January 30, 2027.' Q3 2026 release (6-K, Oct 27 2026) restates January 30, 2027. Pharming n"
+   "source": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000041/pharmingannouncesusfdaacce.htm",
+   "by": "manual",
+   "note": "Sep 25 6-K: PDUFA January 30, 2027 for the lower-dose sNDA; the Sep 11, 2026 approval (S-006) was the 27 kg+ supplement, a separate action.",
+   "sig": "28cf61d8622e0cb3"
   },
   "pdufa_qure_2027-05-01": {
    "checked": "2026-12-18",
@@ -435,11 +440,12 @@
    "note": "Aug 5 2026 8-K EX-99.1 contains 'PDUFA target action date of December 12, 2026'. Q3 2026 release (8-K, Oct 28 2026) restates 'is under review by the FDA with a Prescription Drug User Fee Act (PDUFA) t"
   },
   "pdufa_zbio_2027-05-27": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0001953926/000110465926123035/tm2628936d1_ex99-1.htm",
-   "by": "red team 2026-11-17",
-   "note": "Aug 13 2026 8-K EX-99.1 supports the date. Q3 2026 release (8-K, Nov 5 2026) states the BLA 'is under active review by the FDA' and 'has been assigned a Prescription Drug User Fee Act (PDUFA) target a"
+   "by": "manual",
+   "note": "Zenas Nov 5, 2026 Q3 release (8-K): PDUFA target action date May 27, 2027.",
+   "sig": "f5cc5a5e4d28c2ac"
   },
   "pdufa_mrk_2027-03-22": {
    "checked": "2026-12-22",
@@ -488,11 +494,12 @@
    "sig": "15626b8fb0b8317e"
   },
   "pdufa_apmd_2027-02-28": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526385355/apmd-ex99_1.htm",
-   "by": "red team 2026-11-17",
-   "note": "Cited 2026-09-08 release states 'The FDA has assigned a Prescription Drug User Fee Act (“PDUFA”) target action date of February 28, 2027.' (row quote is the headline wording). Newer Apnimed Q3 release"
+   "source": "https://biospace.com/press-releases/apnimed-reports-third-quarter-2026-financial-results-and-provides-corporate-update",
+   "by": "manual",
+   "note": "Apnimed Q3 release, Nov 16, 2026: PDUFA goal date February 28, 2027; NDA remains under review; no AdCom or extension stated.",
+   "sig": "6d524171c991c2bc"
   },
   "pdufa_axsm_2027-05-01": {
    "checked": "2026-12-18",
@@ -517,11 +524,12 @@
    "note": "Goal date moved 2026-12-17 -> 2027-03-17: Corcept release 2026-12-11 states the FDA extended the PDUFA target action date by 90 days, to March 17, 2027."
   },
   "pdufa_hrmy_2027-04-01": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/24/3409238/0/en/harmony-biosciences-to-present-new-18-month-open-label-extension-data-from-the-epx-100-phase-3-dravet-syndrome-trial-at-the-2026-american-epilepsy-society-annual-meeting.html",
+   "source": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm",
    "by": "manual",
-   "note": "Re-read the HRMY 2026-11-24 release (AES OLE poster): it gives no timing for this item, so the row's 2026-11-04 source stands."
+   "note": "Harmony Nov 4, 2026 Q3 release (8-K EX-99.1): pitolisant GR NDA accepted with PDUFA date April 1, 2027.",
+   "sig": "18752796eeaf1395"
   },
   "pdufa_jazz_2027-04-16": {
    "checked": "2026-12-01",
@@ -9202,6 +9210,30 @@
    "by": "manual",
    "note": "8-K Dec 22, 2026: topline in the third quarter of 2027",
    "sig": "a6a1b6b5fe5d693a"
+  },
+  "pdufa_srpt_2027-02-28": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20260630779541/en/Sarepta-Announces-FDA-Acceptance-of-sNDAs-for-AMONDYS-45-and-VYONDYS-53",
+   "by": "manual",
+   "note": "Last stated date: Feb 28, 2027 (Jun 30, 2026 release). Sarepta's Nov 6, 2026 Q3 release, as read on BioSpace, does not mention these sNDAs; no newer date found.",
+   "sig": "e07d7dd36be1a6c9"
+  },
+  "pdufa_sgioy_2027-02-23": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.shionogi.com/global/en/news/2026/07/20260717.html",
+   "by": "manual",
+   "note": "Jul 17, 2026 release: action date February 23, 2027. No newer date found; the 2026 FDA letter on NDA 209445 that turned up (S-012, Jul 1, 2026) is a labeling change.",
+   "sig": "5164b0fec4c539e1"
+  },
+  "pdufa_kpti_2027-06-28": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://finviz.com/news/423880/karyopharm-announces-fda-acceptance-of-supplemental-new-drug-application-for-xpovio-selinexor-plus-ruxolitinib-for-the-treatment-of-patients-with-myelofibrosis",
+   "by": "manual",
+   "note": "Karyopharm Nov 17, 2026 release: PDUFA target action date June 28, 2027; no newer disclosure found.",
+   "sig": "71e72b576f1811a0"
   }
  },
  "sweep": {
