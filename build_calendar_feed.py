@@ -205,6 +205,21 @@ def row_event(e, today, cutoff, runup_note, stamp):
         note = {"inferred": " (inferred from the stock's move, not read from a document)",
                 "unsourced": " (no source cited yet)"}.get(k, "")
         desc.append(f"Outcome: {e['oc']}{note}.")
+        # 2026-12-24 (OMW reviewer, after #849): name the FDA's own action day beside the announcement day, as
+        # /calendar/pdufa.ics does; a decision announced a day or more after the FDA acted read as decided that day.
+        _dd = e.get("_d") or {}
+        _fad = str(_dd.get("fda_action_date") or "")[:10]
+        _ann = str(_dd.get("announcement_date") or e.get("dcd") or "")[:10]
+        _iso = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+        if typ == "PDUFA" and _iso.match(_ann):
+            if _dd.get("decision_date_unsourced"):
+                desc.append(f"Announced on {_human(_ann)}; the FDA's action day is not in a public FDA record.")
+            elif _iso.match(_fad) and _fad != _ann:
+                desc.append(f"The FDA acted on {_human(_fad)}; announced {_human(_ann)}.")
+            elif _iso.match(_fad):
+                desc.append(f"The FDA acted on {_human(_fad)}.")
+            else:
+                desc.append(f"Decision date on record: {_human(_ann)}.")
     if typ == "PDUFA" and runup_note:
         desc.append(runup_note)
     desc.append("Source: pdufa.bio. Informational only, not investment advice.")

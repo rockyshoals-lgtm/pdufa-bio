@@ -832,9 +832,9 @@
   "readout_mltx_2026-09-15": {
    "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/NewsRoom/ReleaseNg/402586946",
+   "source": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm",
    "by": "manual",
-   "note": "MoonLake's Dec 15, 2026 release: VELA-TEEN final topline results at a scientific meeting in Q1 2027.",
+   "note": "MoonLake 8-K Ex 99.1, Dec 15, 2026: 'Expected presentation of VELA-TEEN final topline results at a scientific meeting in Q1 2027.'",
    "sig": "54277362937679ee"
   },
   "readout_onc_2026-12-15-brukinsa": {

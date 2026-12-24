@@ -11902,7 +11902,9 @@ export default [
     "date": "2026-12-21",
     "who": "Mineralys release (7:00 AM ET)",
     "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"
-   }
+   },
+   "announcement_date": "2026-12-21",
+   "announcement_source_url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"
   },
   "oc": "Approved",
   "dcd": "2026-12-18"
@@ -11966,7 +11968,9 @@ export default [
     "date": "2026-12-22",
     "who": "Gilead release",
     "url": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx"
-   }
+   },
+   "announcement_date": "2026-12-22",
+   "announcement_source_url": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx"
   },
   "oc": "Approved",
   "dcd": "2026-12-21"

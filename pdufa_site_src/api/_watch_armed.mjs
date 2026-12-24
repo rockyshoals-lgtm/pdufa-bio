@@ -1132,7 +1132,7 @@ export default {
    "url": "/ticker/AZN"
   },
   "pdufa_azn_2026-12-31": {
-   "dcd": "2026-10-21",
+   "dcd": "2026-10-22",
    "oc": "Approved",
    "st": "Decided",
    "url": "/fda-decision/AZN-2026-10-22"
@@ -1858,7 +1858,7 @@ export default {
    "url": "/pdufa/SGIOY-fetroja-pediatric"
   },
   "pdufa_smmt_2026-11-14": {
-   "dcd": "2026-11-15",
+   "dcd": "2026-11-16",
    "oc": "CRL",
    "st": "Decided",
    "url": "/fda-decision/SMMT-2026-11-16"
