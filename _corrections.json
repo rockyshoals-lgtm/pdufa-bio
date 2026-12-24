@@ -1869,6 +1869,13 @@
    "now": "Dated the first quarter of 2027 (quarter precision), quoting the December 14 prospectus supplement.",
    "source": "https://www.sec.gov/Archives/edgar/data/1412486/000149315226056701/form424b5.htm",
    "date": "2026-12-23"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/AZN-2026-10-21",
+   "was": "A decision page for the Ultomiris IgA nephropathy approval dated October 21, 2026, the FDA's day, which said AstraZeneca announced it the same day and measured the share move on October 21.",
+   "now": "The FDA approved Ultomiris for IgA nephropathy on October 21, 2026 (Drugs@FDA, BLA 761108 S-046). AstraZeneca announced it in a release dated October 22, 2026, filed as a 6-K at 7:10 AM ET that day. The decision now has its page on October 22, the first day AstraZeneca's shares traded on the news, and its decision-day move is measured that day. The page is retired and redirects to /fda-decision/AZN-2026-10-22.",
+   "source": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009093/a9580z.htm"
   }
  ],
  "legacy": [

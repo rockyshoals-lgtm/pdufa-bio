@@ -1135,7 +1135,7 @@ export default {
    "dcd": "2026-10-21",
    "oc": "Approved",
    "st": "Decided",
-   "url": "/fda-decision/AZN-2026-10-21"
+   "url": "/fda-decision/AZN-2026-10-22"
   },
   "pdufa_azn_2027-06-30_orpathys": {
    "dcd": "",
