@@ -7680,5 +7680,9 @@
  "risperidone-extended-release": {
   "name": "Risperidone extended-release",
   "synonyms": []
+ },
+ "amnuvx": {
+  "name": "Amnuvx",
+  "synonyms": []
  }
 }

@@ -4448,6 +4448,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/renu",
+   "destination": "/drug/amnuvx",
+   "permanent": true
+  },
+  {
    "source": "/drug/retifanlimab-dlwr",
    "destination": "/drug/zynyz",
    "permanent": true
@@ -5230,11 +5235,6 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
-   "permanent": true
-  },
-  {
-   "source": "/drug/renu",
-   "destination": "/drug/amnuvx",
    "permanent": true
   }
  ],

@@ -6065,6 +6065,12 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/drug/amnuvx": {
+"checked": "2026-12-24",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/drug/amondys-45": {
 "checked": "2026-12-19",
 "crawled": null,
@@ -10086,12 +10092,6 @@
 "verdict": "NEUTRAL"
 },
 "/drug/remlifanserin": {
-"checked": "2026-12-19",
-"crawled": null,
-"state": "URL is unknown to Google",
-"verdict": "NEUTRAL"
-},
-"/drug/renu": {
 "checked": "2026-12-19",
 "crawled": null,
 "state": "URL is unknown to Google",

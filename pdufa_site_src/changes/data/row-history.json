@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "3a615811ba6a927166579b740d9e2dbeff01dc98",
- "last_time_et": "2026-12-24 12:16 ET",
- "versions": 897,
+ "last_commit": "6ebdc8052776f92feaca0b316441b6915f0f5d9c",
+ "last_time_et": "2026-12-24 12:50 ET",
+ "versions": 899,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -48993,6 +48993,18 @@
    "name": "Brepocitinib (VALOR)",
    "st_was": "Decided",
    "st_now": ""
+  },
+  {
+   "sha": "742fbac63fcc4445d2b259b43787fd760800da49",
+   "ts": "2026-12-24 12:21 ET",
+   "id": "pdufa_orgo_2027-04-24",
+   "field": "name",
+   "old": "ReNu - knee osteoarthritis pain (BLA)",
+   "new": "Amnuvx (formerly ReNu) - knee osteoarthritis pain (BLA)",
+   "t": "ORGO",
+   "name": "Amnuvx (formerly ReNu) - knee osteoarthritis pain (BLA)",
+   "st_was": "Upcoming",
+   "st_now": "Upcoming"
   }
  ]
 }
