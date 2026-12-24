@@ -19,7 +19,8 @@ Each change gets a /corrections entry. Reviewer follow-ups (2026-12-24): ACET ge
 (ticker_status.json) from the Dec 16 8-K; the ACI-19764 row's notes now describe the Dec 10 release, not the Nov 4 table;
 and ERAS gets a status line for its Nov 20, 2026 release, which no longer lists the monotherapy expansion data the
 Nov 12 release expected in the first half of 2027 (the row is held as last stated Nov 12, 2026; a HELD check is
-recorded separately). Idempotent. Facts only, not investment advice.
+recorded separately). On review (same day) the Erasca row is removed rather than held, so no page shows it as current;
+the status line keeps the November 12 timing. Idempotent. Facts only, not investment advice.
 
     python apply_1224o_q2_readouts.py [--dry-run]
 """
@@ -41,6 +42,7 @@ DAY = eastern_today().isoformat()
 NOW = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 ACET_ROWS = ("readout_acet_2027-03-31", "readout_acet_2027-06-30")
+ERAS_ROW = "readout_eras_2027-06-30"
 ACET_URL = "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm"
 ACIU = {
     "id": "readout_aciu_2027-06-30",
@@ -59,8 +61,7 @@ STATUS_LINES = {
     "ERAS": {"date": "2026-11-20",
              "text": ("Erasca's ERAS-0015 data update lists \u201cCombination dose escalation and expansion data expected in "
                       "2027\u201d as its data milestone. It no longer lists the Phase 1 monotherapy expansion data that its "
-                      "November 12, 2026 release expected in the first half of 2027; that row is shown as last stated on "
-                      "November 12, 2026."),
+                      "November 12, 2026 release expected in the first half of 2027."),
              "label": "8-K", "url": None},
 }
 CORRS = [
@@ -71,6 +72,14 @@ CORRS = [
      "now": ("Removed from the upcoming readouts. Adicet's 8-K of December 16, 2026 says it will suspend clinical "
              "development of prula-cel and ADI-212 and seek strategic partners for both; it gives no prula-cel data timing."),
      "source": ACET_URL},
+    {"page": "/ticker/ERAS",
+     "was": ("The Erasca ERAS-0015 AURORAS-1 Phase 1 monotherapy expansion row still showed data in the first half of 2027, "
+             "from Erasca's November 12, 2026 release, after its November 20, 2026 data update (8-K) dropped that "
+             "milestone."),
+     "now": ("Removed from the upcoming readouts. Erasca's November 20, 2026 8-K lists \"Combination dose escalation and "
+             "expansion data expected in 2027\" and no longer lists the monotherapy expansion data; it neither moves nor "
+             "reports them. /ticker/ERAS states this with the November 12 timing."),
+     "source": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526469283/eras-20261120.htm"},
     {"page": "/ticker/ACIU",
      "was": ("The AC Immune ACI-19764 Phase 1b readout (cohort with elevated cardiovascular risk) was shown for the first "
              "half of 2027, from AC Immune's November 4, 2026 update."),
@@ -93,6 +102,12 @@ def main():
             rows = [x for x in rows if x["id"] != rid]
             n += 1
             print(f"  {rid}: removed (Adicet suspended prula-cel clinical development, Dec 16)")
+    r = next((r for r in rows if r["id"] == ERAS_ROW), None)
+    if r:   # 852 review (2026-12-24): a row the company no longer lists is not shown as current; the status line keeps it
+        assert r["t"] == "ERAS" and r["st"] == "Guided" and r["_d"].get("guided_filed") == "2026-11-12", r
+        rows = [x for x in rows if x["id"] != ERAS_ROW]
+        n += 1
+        print(f"  {ERAS_ROW}: removed (Erasca's Nov 20 8-K no longer lists it)")
     r = next((r for r in rows if r["id"] == ACIU["id"]), None)
     if r and r["_d"].get("guided_window") != "2027":
         dd = r["_d"]

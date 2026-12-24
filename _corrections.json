@@ -1969,10 +1969,24 @@
    "source": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm"
   },
   {
+   "page": "/ticker/ABSI",
+   "was": "The Absci ABS-201 HEADLINE Phase 1/2a row showed full 26-week proof-of-concept data in early 2027, from Absci's November 12, 2026 release.",
+   "now": "Shown for the second quarter of 2027. Absci's 8-K of December 15, 2026, which reported interim HEADLINE data, says it \"anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.\"",
+   "source": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+   "date": "2026-12-24"
+  },
+  {
    "page": "/ticker/ACET",
    "was": "Two Adicet prula-cel readout rows still expected 12-month follow-up data in the first quarter of 2027 and systemic sclerosis data in the second quarter of 2027 after Adicet said on December 16, 2026 that it will suspend clinical development of prula-cel.",
    "now": "Removed from the upcoming readouts. Adicet's 8-K of December 16, 2026 says it will suspend clinical development of prula-cel and ADI-212 and seek strategic partners for both; it gives no prula-cel data timing.",
    "source": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/ticker/ERAS",
+   "was": "The Erasca ERAS-0015 AURORAS-1 Phase 1 monotherapy expansion row still showed data in the first half of 2027, from Erasca's November 12, 2026 release, after its November 20, 2026 data update (8-K) dropped that milestone.",
+   "now": "Removed from the upcoming readouts. Erasca's November 20, 2026 8-K lists \"Combination dose escalation and expansion data expected in 2027\" and no longer lists the monotherapy expansion data; it neither moves nor reports them. /ticker/ERAS states this with the November 12 timing.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526469283/eras-20261120.htm",
    "date": "2026-12-24"
   },
   {

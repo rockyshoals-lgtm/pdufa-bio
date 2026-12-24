@@ -21693,43 +21693,6 @@ export default [
   }
  },
  {
-  "id": "readout_eras_2027-06-30",
-  "t": "ERAS",
-  "company": "Erasca, Inc.",
-  "d": "2027-06-30",
-  "dp": "year",
-  "name": "ERAS-0015 AURORAS-1 Phase 1 (monotherapy expansion) Phase 1 monotherapy expansion data",
-  "type": "Readout",
-  "ta": "",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402156/0/en/erasca-reports-third-quarter-2026-business-updates-and-financial-results.html",
-  "ua": "2026-11-17T19:57:31Z",
-  "_d": {
-   "nct_id": null,
-   "indication": null,
-   "market_cap_usd": null,
-   "program": "ERAS-0015",
-   "trial": "AURORAS-1 Phase 1 (monotherapy expansion)",
-   "guided_precision": "half",
-   "guided_window": "2027-H1",
-   "guided_label": "first half of 2027",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-12",
-   "guidance_text": "Phase 1 monotherapy expansion data expected in the first half of 2027",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3402156/0/en/erasca-reports-third-quarter-2026-business-updates-and-financial-results.html",
-   "source": "company guidance (company release)",
-   "readout_described": "Phase 1 monotherapy expansion data",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Quote verbatim (ERAS-0015 AURORAS section). Page states no indication for the Phase 1 trial; indication nulled.",
-   "date_history": [
-    {
-     "date": "2027-06-30",
-     "note": "created 2026-11-17 from the company's own statement (press release 2026-11-12)"
-    }
-   ]
-  }
- },
- {
   "id": "readout_eras_2027-06-30-eras0015",
   "t": "ERAS",
   "company": "Erasca, Inc.",
@@ -34306,39 +34269,45 @@ export default [
   "id": "readout_absi_2027-12-31",
   "t": "ABSI",
   "company": "Absci Corporation",
-  "d": "2027-12-31",
-  "dp": "year",
+  "d": "2027-06-30",
+  "dp": "quarter",
   "name": "ABS-201 HEADLINE Phase 1/2a full 26-week proof-of-concept data",
   "type": "Readout",
   "ta": "Dermatology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/12/3401436/0/en/absci-reports-business-updates-and-third-quarter-2026-financial-and-operating-results.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+  "ua": "2026-12-24T07:04:06Z",
   "_d": {
    "nct_id": null,
    "indication": "pattern hair loss",
    "market_cap_usd": null,
    "program": "ABS-201",
    "trial": "HEADLINE Phase 1/2a",
-   "guided_precision": "year",
-   "guided_window": "2027",
-   "guided_label": "early 2027",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-12",
-   "guidance_text": "full 26-week proof-of-concept data in early 2027",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3401436/0/en/absci-reports-business-updates-and-third-quarter-2026-financial-and-operating-results.html",
-   "source": "company guidance (company release)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q2",
+   "guided_label": "second quarter of 2027",
+   "guided_form": "8-K",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+   "source": "company guidance (SEC filing)",
    "readout_described": "full 26-week proof-of-concept data",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Absci release: 'full 26-week proof-of-concept data in early 2027'. Early 2027 -> year convention.",
+   "red_team": "2026-12-24: re-sourced to Absci's 8-K Ex 99.1 of December 15, 2026 (interim HEADLINE data). Quote verbatim: “Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.” Replaces the November 12, 2026 release's “early 2027”.",
    "date_history": [
     {
      "date": "2027-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-12)"
+    },
+    {
+     "date": "2027-06-30",
+     "changed": "2026-12-24",
+     "why": "Re-sourced to the company's newest statement (8-K 2026-12-15): “Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.”. Was 2027-12-31 (early 2027, from the November 12, 2026 release)."
     }
    ],
    "ta_basis": "Company release: indication stated as pattern hair loss"
-  }
+  },
+  "dm": "2027-06"
  },
  {
   "id": "readout_qttb_2027-12-31",
@@ -54768,6 +54737,80 @@ export default [
     }
    ],
    "ta_basis": "indication named in company source: Intestinal failure in patients dependent on parenteral support (PS) with choline deficiency"
+  }
+ },
+ {
+  "id": "pdufa_argx_2027-02-28",
+  "t": "ARGX",
+  "company": "argenx SE",
+  "d": "2027-02-28",
+  "dp": "month",
+  "dm": "2027-02",
+  "name": "Efgartigimod (VYVGART and VYVGART Hytrulo) - pediatric generalized myasthenia gravis (sBLA)",
+  "type": "PDUFA",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Upcoming",
+  "ua": "2026-12-24T06:33:16Z",
+  "url": "/pdufa/ARGX-efgartigimod-pediatric-gmg",
+  "_d": {
+   "indication": "Pediatric generalized myasthenia gravis (gMG)",
+   "event_slug": "ARGX-efgartigimod-pediatric-gmg",
+   "source": "argenx press release 2026-10-22 (Q3 2026 results; sBLA accepted, priority review)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+   "source_quote": "sBLA for VYVGART and VYVGART Hytrulo in pediatric gMG accepted for priority review by the FDA with a PDUFA target action date in February 2027",
+   "source_note": "Found 2026-12-24 by comparing other calendars with this one and re-read on the release itself; the month is the sponsor's own statement.",
+   "date_note": "argenx stated the PDUFA target action date as February 2027, with no day. The row is keyed to the month's last day as a sort key only; it is not a stated goal day.",
+   "goal_date": "February 2027 (month stated by the sponsor)",
+   "app_type": "sBLA",
+   "app_type_quote": "sBLA for VYVGART and VYVGART Hytrulo in pediatric gMG accepted for priority review by the FDA",
+   "filed_indication": "Pediatric generalized myasthenia gravis (gMG)",
+   "indication_quote": "pediatric gMG",
+   "review_type": "priority",
+   "verified_at": "2026-12-24",
+   "listing": "Nasdaq: ARGX (American Depositary Shares); Euronext Brussels: ARGX",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-02-28",
+     "note": "created 2026-12-24 from the sponsor's own statement (press release 2026-10-22): month only"
+    }
+   ]
+  }
+ },
+ {
+  "id": "pdufa_gild_2027-07-25",
+  "t": "GILD",
+  "company": "Gilead Sciences, Inc.",
+  "d": "2027-07-25",
+  "dp": "day",
+  "name": "Islatravir/lenacapavir (ISL/LEN) once-weekly tablet - HIV treatment, virologically suppressed adults (NDA; with Merck)",
+  "type": "PDUFA",
+  "ta": "Infectious Disease",
+  "cap": "Large",
+  "st": "Upcoming",
+  "ua": "2026-12-24T06:51:13Z",
+  "url": "/pdufa/GILD-islatravir-lenacapavir",
+  "_d": {
+   "indication": "Treatment of HIV in adults who are virologically suppressed",
+   "event_slug": "GILD-islatravir-lenacapavir",
+   "source": "Gilead and Merck press release 2026-12-14 (Business Wire, NDA accepted)",
+   "source_url": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-and-ema-validates-applications-for-islatravirlenacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen",
+   "source_quote": "The FDA has assigned a Prescription Drug User Fee Act (PDUFA) action date of July 25, 2027.",
+   "source_note": "Found 2026-12-24 by comparing other calendars with this one and re-read on the sponsor's own document; the date is the sponsor's own statement.",
+   "app_type": "NDA",
+   "app_type_quote": "the U.S. Food and Drug Administration (FDA) accepted for review the New Drug Application (NDA) for the investigational combination of once-weekly islatravir 2 mg/lenacapavir 300 mg (ISL/LEN)",
+   "filed_indication": "Treatment of HIV in adults who are virologically suppressed",
+   "indication_quote": "for the treatment of HIV in adults who are virologically suppressed",
+   "review_type": "unstated",
+   "verified_at": "2026-12-24",
+   "basis": "ISLEND-1 and ISLEND-2 (sponsor statement)",
+   "date_history": [
+    {
+     "date": "2027-07-25",
+     "note": "created 2026-12-24 from the sponsor's own statement (press release 2026-12-14)"
+    }
+   ]
   }
  }
 ];

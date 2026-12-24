@@ -135,15 +135,24 @@ def _load_owners():
         m_ = re.match(r"^/fda-decision/(.+)-(\d{4}-\d{2}-\d{2})$", str(r.get("url") or ""))
         if r.get("type") == "PDUFA" and m_:
             out[(m_.group(1).upper(), m_.group(2))] = str(r.get("d") or "")[:10]
+            # 2026-12-24 (rebuild blocked): a decision page dated by its announcement day (AZN-2026-10-22, announced
+            # the morning after the FDA acted on Oct 21) keeps its calendar row on the FDA's action day. That day is
+            # the decision's own, not another row's, so record it as a day this decision may sit on.
+            fad = str(((r.get("_d") or {}).get("fda_action_date")) or "")[:10]
+            if re.match(r"^\d{4}-\d{2}-\d{2}$", fad):
+                ACTION_DAYS[(m_.group(1).upper(), m_.group(2))] = fad
     return out
 
 
+ACTION_DAYS = {}
 OWNERS = _load_owners()
 
 
 def _owned_elsewhere(tk, ddate, caldate):
     o = OWNERS.get((str(tk).upper(), ddate))
     if o:
+        if caldate == ACTION_DAYS.get((str(tk).upper(), ddate)):
+            return False                           # the row sits on this decision's own FDA action day
         return o != caldate and caldate != ddate   # a decided row's calendar entry may carry the action day itself
     try:
         dd, cd = dt.date.fromisoformat(ddate), dt.date.fromisoformat(caldate)
