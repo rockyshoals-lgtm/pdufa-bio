@@ -85,7 +85,9 @@ def line(r):
             # FDA action of Dec 18), so it is named as such instead of "Announcement Dec 18 (FDA list)".
             a = f"Announcement {pretty(a2['date'])} ({link(esc(a2['who']), a2.get('url'))})"
         else:
-            a = f"Announcement {pretty(dcd)} ({link(short_source(who), url)})"
+            # 2026-12-24 (OMW): a page keyed to the first trading day after a weekend release (SMMT-2026-11-16, Summit's
+            # release of Sunday, Nov 15) has dcd = the page's day; _d.announcement_date keeps the release's own day.
+            a = f"Announcement {pretty(d.get('announcement_date') or dcd)} ({link(short_source(who), url)})"
             if a2.get("date") and a2.get("who"):
                 a += f"; also {link(esc(a2['who']), a2.get('url'))}, dated {pretty(a2['date'])}"
         parts.append(a)

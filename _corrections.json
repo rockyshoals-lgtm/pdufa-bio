@@ -1962,6 +1962,13 @@
    "source": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009093/a9580z.htm"
   },
   {
+   "date": "2026-12-24",
+   "page": "/fda-decision/SMMT-2026-11-15",
+   "was": "A decision page for Summit's ivonescimab Complete Response Letter dated November 15, 2026, the announcement day, a Sunday.",
+   "now": "The FDA's Complete Response Letter on ivonescimab (BLA 761524) is dated November 13, 2026 and Summit announced it on Sunday, November 15, 2026. The decision now has its page on November 16, the first day Summit's shares traded on the news. The page is retired and redirects to /fda-decision/SMMT-2026-11-16.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm"
+  },
+  {
    "page": "/ticker/ACET",
    "was": "Two Adicet prula-cel readout rows still expected 12-month follow-up data in the first quarter of 2027 and systemic sclerosis data in the second quarter of 2027 after Adicet said on December 16, 2026 that it will suspend clinical development of prula-cel.",
    "now": "Removed from the upcoming readouts. Adicet's 8-K of December 16, 2026 says it will suspend clinical development of prula-cel and ADI-212 and seek strategic partners for both; it gives no prula-cel data timing.",

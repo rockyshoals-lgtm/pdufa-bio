@@ -1,0 +1,17 @@
+[
+ {
+  "ticker": "SMMT",
+  "date": "2026-11-16",
+  "fda_action_date": "2026-11-13",
+  "outcome": "CRL",
+  "drug": "Ivonescimab",
+  "indication": "With platinum chemotherapy, EGFR-mutated locally advanced or metastatic non-squamous NSCLC after an EGFR TKI (HARMONi)",
+  "company": "Summit Therapeutics Inc.",
+  "cap": "Large",
+  "headline": "The FDA issued a Complete Response Letter on Friday, November 13, 2026 on Summit's application for ivonescimab with platinum chemotherapy in EGFR-mutated NSCLC after EGFR TKI therapy. Summit announced it on Sunday, November 15, 2026, when US markets were closed, so November 16 is the first day Summit's shares could trade on the news.",
+  "pdufa_note": "The FDA's Complete Response Letter for BLA 761524 is dated November 13, 2026 (<a href=\"https://download.open.fda.gov/crl/CRL_BLA761524_20261113.pdf\" rel=\"noopener\" style=\"color:#e3ba5e\">FDA CRL file</a>), one day before the PDUFA goal date of November 14, 2026 that Summit had disclosed. Summit's release of November 15, 2026 prints no time and says the FDA &ldquo;has issued a Complete Response Letter (CRL)&rdquo; (<a href=\"https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm\" rel=\"noopener\" style=\"color:#e3ba5e\">Summit 8-K</a>). Per Summit, the FDA found that substantial evidence of effectiveness is not established without a statistically significant overall survival improvement; HARMONi met its progression-free survival endpoint. This page replaces one dated November 15, 2026, the announcement day, a Sunday (see /corrections). A Complete Response Letter means the FDA will not approve the application in its present form; the sponsor can resubmit.",
+  "source": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm",
+  "source_label": "Summit Therapeutics 8-K (EX-99.1), November 15, 2026",
+  "h1": "Ivonescimab (SMMT) <span class=\"g\">FDA Complete Response Letter</span>: Nov 13, 2026"
+ }
+]

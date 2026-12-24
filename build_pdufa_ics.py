@@ -173,7 +173,8 @@ def event(r, kind, today, uid_, partners=()):
         tk_all = tk
 
     if kind == "decided":
-        when = str(r.get("dcd") or d)[:10]
+        when = str(dd.get("announcement_date") or r.get("dcd") or d)[:10]
+        pkey = str(r.get("dcd") or d)[:10]   # 2026-12-24 (OMW): the page key; the event sits on the release's own day
         s, end = dt.date.fromisoformat(when), dt.date.fromisoformat(when) + dt.timedelta(days=1)
         k = decision_kind(r)
         dsrc = U.https(dd.get("decision_source_url")) or U.https(dd.get("fda_action_source_url"))
@@ -195,16 +196,24 @@ def event(r, kind, today, uid_, partners=()):
         if dd.get("goal_unsourced") and src:
             further = " ".join(dict.fromkeys(x for x in (src, further) if x and x != dsrc))
             src = ""
-        dpage = os.path.join(SITE, "fda-decision", f"{tk}-{when}", "index.html")
+        dpage = os.path.join(SITE, "fda-decision", f"{tk}-{pkey}", "index.html")
         if os.path.exists(dpage):
-            page = f"{BASE}/fda-decision/{tk}-{when}"
+            page = f"{BASE}/fda-decision/{tk}-{pkey}"
         summary = f"{tk_all} FDA decision ({r.get('oc')}{caveat}): {drug}"
         # 2026-12-11 (red team, LLY Foundayo T2D): a row whose sponsor stated no goal date (goal_unsourced) was
         # given "The PDUFA goal date was December 11" -- its announcement day. Say no goal date is on record.
         # 2026-12-11 (red team): a decision known only from the sponsor's announcement (decision_date_unsourced)
         # must not read as the FDA's action day
+        # 2026-12-24 (OMW): where the row holds the FDA's own day, name it; the event's day is the announcement. The
+        # Summit CRL read "Decision date on record: November 15" (Summit's Sunday release) though the FDA's letter is
+        # dated November 13.
+        fad = str(dd.get("fda_action_date") or "")[:10]
         day_txt = (f"Announced on {human_day(when)}; the FDA's action day is not in a public FDA record."
-                   if dd.get("decision_date_unsourced") else f"Decision date on record: {human_day(when)}.")
+                   if dd.get("decision_date_unsourced") else
+                   f"The FDA acted on {human_day(fad)}; announced {human_day(when)}."
+                   if DAY.match(fad) and fad != when else
+                   f"The FDA acted on {human_day(when)}." if DAY.match(fad) else
+                   f"Decision date on record: {human_day(when)}.")
         notes.append(f"FDA decision: {r.get('oc')}{caveat}. {day_txt} "
                      + ("No PDUFA goal date is on record." if dd.get("goal_unsourced")
                         else f"The PDUFA goal date was {goal}."))

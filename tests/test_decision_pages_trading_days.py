@@ -34,9 +34,9 @@ ANN = re.compile(r'<span>Announced</span><b>\s*(\d{4}-\d{2}-\d{2})')
 FDA = re.compile(r'<span>FDA decision date</span><b>\s*(\d{4}-\d{2}-\d{2})')
 # Pages keyed to a closed-market day before this guard existed. Review each; never add to this list.
 # 2026-12-24: ALVO, BIIB, MRNA and PHAR moved to their first trading day (apply_1224b_closed_day_pages.py). Regeneron's
-# and Sanofi's Good Friday Dupixent pages stay (REGN-2025-04-21 is the EYLEA HD page); SMMT-2026-11-15 waits for its
-# PDUFA row's dcd (the page key) to be split from the announcement day the builders read it as.
-KNOWN = {"REGN-2025-04-18", "SMMT-2026-11-15", "SNY-2025-04-18"}
+# and Sanofi's Good Friday Dupixent pages stay (REGN-2025-04-21 is the EYLEA HD page); SMMT moved on 2026-12-24
+# (apply_1224l_smmt_day.py), its row keeping the Sunday release day in _d.announcement_date.
+KNOWN = {"REGN-2025-04-18", "SNY-2025-04-18"}
 
 
 def main():
