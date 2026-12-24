@@ -1485,6 +1485,12 @@ export default {
    "st": "Decided",
    "url": "/fda-decision/IRD-2026-10-16"
   },
+  "pdufa_iron_bitopertin_resub": {
+   "dcd": "",
+   "oc": "",
+   "st": "Under review",
+   "url": "/pdufa/IRON-bitopertin-epp-xlp"
+  },
   "pdufa_jazz_2026-08-25": {
    "dcd": "2026-08-25",
    "oc": "Approved",

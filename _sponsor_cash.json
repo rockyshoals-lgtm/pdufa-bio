@@ -938,6 +938,43 @@
    "sti_concept": "MarketableSecuritiesCurrent",
    "sti_label": "Marketable securities, current"
   },
+  "IRON": {
+   "cash": 89983000,
+   "cik": "1816736",
+   "end": "2026-09-30",
+   "entity": "Disc Medicine, Inc.",
+   "fetched": "2026-12-24",
+   "filing": {
+    "accn": "0001193125-26-448729",
+    "filed": "2026-11-05",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001193125-26-325034",
+     "end": "2026-06-30",
+     "filed": "2026-07-30",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -106437000
+    },
+    "start": "2026-06-30",
+    "val": -40202000,
+    "ytd": {
+     "accn": "0001193125-26-448729",
+     "end": "2026-09-30",
+     "filed": "2026-11-05",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -146639000
+    }
+   },
+   "sti": 592833000,
+   "sti_concept": "MarketableSecuritiesCurrent",
+   "sti_label": "Marketable securities, current"
+  },
   "JAZZ": {
    "cash": 2036400000,
    "cik": "1232524",
