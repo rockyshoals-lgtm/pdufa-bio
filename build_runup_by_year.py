@@ -115,8 +115,8 @@ def main():
         r120 = med([fnum(r, "T-120_T-1") for r in g])       # fraction
         rpk = med([fnum(r, "T-120_peak") for r in g])       # fraction
         n120 = sum(1 for r in g if fnum(r, "T-120_T-1") is not None)
-        # 2026-12-24 (OMW): no 30-day column. runup_30d is about 20 sessions (30 calendar days) for the 2020-2025 research
-        # rows and 30 sessions for rows added since (extend_runup_study.py), so a median across them measures neither;
+        # 2026-12-24 (OMW): no 30-day column. runup_30d is about 20 sessions (30 calendar days) for the research rows
+        # (through January 2026) and 30 sessions for rows added since (extend_runup_study.py), so a median across them measures neither;
         # the page said "30 trading days". It returns once every row is measured over one window.
         p1 = med([fnum(r, "post_1d") for r in g])            # percent
         p5 = med([fnum(r, "post_5d") for r in g])            # percent
@@ -257,9 +257,11 @@ generic-drug and device actions), matched neither the action nor its announcemen
 priced under a company with no stake in the drug were removed. These events have no per-decision pages on this site. Prices are
 split-adjusted daily closes (Polygon through 2026-11-09, FMP since; checked close by close at the switch); for the events
 that came from the research set (through January 2026), the closes of some dividend-paying companies, such as Pfizer and
-Merck, were also adjusted for dividends. That moves a T-120 run-up by under 1.7 points for nine in ten of those events,
-and changes a one-day move only when that day is an ex-dividend day (checked against split-adjusted closes on
-2026-12-24). Returns are
+Merck, were also adjusted for dividends. Those closes feed the price on the eve of the decision, the decision-day move and
+the T+5 move; the T-120 baseline and the peak come from split-adjusted closes alone. That moves a T-120 run-up by under
+1.7 points for nine in ten of those events, changes a decision-day move only when that day is an ex-dividend day, and
+changes a T+5 move only when an ex-dividend day falls inside it (checked against split-adjusted closes on 2026-12-24).
+Returns are
 computed in trading days, not calendar days.<br><br>
 <b>T-120 coverage.</b> {n120:,} of {len(rows):,} events ({100*n120/len(rows):.1f}%) have a full 120 sessions of prior trading history; the rest are companies that had not been listed long enough, and they are excluded from the T-120 columns rather than measured over a short window. Coverage is 100% for {years[-1]}.<br><br><b>Limits worth stating.</b> Daily closes understate intraday ranges, so every move here is a floor, not a ceiling.
 Medians hide dispersion, a typical move of a few percent coexists with a long tail of very large ones. A
