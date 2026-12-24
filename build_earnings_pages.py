@@ -404,8 +404,35 @@ def display_name(n):
     return " ".join(one(w) for w in n.split(" "))
 
 
+MANUAL = os.path.join(HERE, "_earnings_manual.json")
+
+
+def add_manual(c, path=MANUAL):
+    """2026-12-23 (OMW): report days read by hand on the company's own pages, for companies whose announcement the
+    newswire feed did not carry (J&J posts its call notice on jnj.com; Takeda lists its results day on its investor
+    events page). Each entry names its source; one that is not a press release carries source_label, which the pages
+    print in place of "release". The feed's own rows win: an entry is added only when its URL is not already there."""
+    if not os.path.exists(path):
+        return c
+    for e in json.load(io.open(path, encoding="utf-8")).get("releases", []):
+        tk = e.get("ticker")
+        ent = (c.setdefault("tickers", {})).get(tk)
+        if not ent or not ok_url(e.get("url")) or (e.get("kind") == "schedule" and not e.get("report_date")):
+            continue
+        rel = ent.setdefault("releases", [])
+        if e["url"] not in {r.get("url") for r in rel if isinstance(r, dict)}:
+            rel.append({k: v for k, v in e.items() if k != "ticker"})
+            rel.sort(key=lambda r: r.get("published_et") or "")
+    return c
+
+
+def ann_text(s):
+    """How an announcement is named: its own label (an investor events page) or the day of the release."""
+    return s.get("source_label") or pretty(d_of(s["published_et"]))
+
+
 def load(path, sec_path=SEC_CACHE):
-    c = json.load(io.open(path, encoding="utf-8"))
+    c = add_manual(json.load(io.open(path, encoding="utf-8")))
     wire = {tk: [d_of(r.get("published_et")) for r in (v.get("releases") or [])
                  if isinstance(r, dict) and r.get("kind") == "results"]
             for tk, v in (c.get("tickers") or {}).items() if isinstance(v, dict)}
@@ -601,7 +628,7 @@ def hub(T, pages, today, fetched, n_csv):
             note += " (today)" if d == today else ""
             B.append(f'<tr data-earn-ahead="{esc(tk)}|{esc(k)}"><td>{esc(pretty(d))}{note}</td><td>{co(tk, T, pages)}</td>'
                      f'<td>{esc(label(k, p))}</td><td>{when(s)}</td>'
-                     f'<td>{rel_link(s, pretty(d_of(s["published_et"])))}</td></tr>')
+                     f'<td>{rel_link(s, ann_text(s))}</td></tr>')
         B.append('</table>')
     else:
         B.append('<p class="sub">No company this site tracks has announced a report day that is still ahead in a '
@@ -645,7 +672,7 @@ def hub(T, pages, today, fetched, n_csv):
               '<table><tr><th>Announced day</th><th>Company</th><th>Period</th><th>Announcement</th></tr>']
         for d, tk, k, s in passed[:60]:
             B.append(f'<tr data-earn-passed="{esc(tk)}|{esc(k)}"><td>{esc(pretty(d))}</td><td>{co(tk, T, pages)}</td>'
-                     f'<td>{esc(label(k, T[tk]["P"][k]))}</td><td>{rel_link(s, pretty(d_of(s["published_et"])))}</td></tr>')
+                     f'<td>{esc(label(k, T[tk]["P"][k]))}</td><td>{rel_link(s, ann_text(s))}</td></tr>')
         B.append('</table>' + (f'<p class="sub">The {len(passed) - 60} older ones show on each company\'s page.</p>'
                                 if len(passed) > 60 else ''))
     lst = sorted(pages)
@@ -689,7 +716,8 @@ def ticker_page(tk, T, pages, today, fetched, site):
         lede = (f'{esc(nm)} has announced that it will report {esc(label(k, p))} results on '
                 f'{esc(pretty(d_of(s["report_date"])))}'
                 + (f', {esc(s["timing_words"])}' if s.get("timing_words") else "")
-                + f' (its release of {esc(pretty(d_of(s["published_et"])))}).')
+                + (f' (per {esc(s["source_label"])}).' if s.get("source_label")
+                   else f' (its release of {esc(pretty(d_of(s["published_et"])))}).'))
     elif any(x[4] == "postponed" and x[3] and (today - d_of(x[3]["report_date"])).days <= 90 for x in rows):
         _, k, p, s, _, _ = max((x for x in rows if x[4] == "postponed" and x[3]), key=lambda x: x[3]["published_et"])
         pp = max(p["postponed"], key=lambda x: x["published_et"])
@@ -740,7 +768,7 @@ def ticker_page(tk, T, pages, today, fetched, site):
         else:
             res = "no results release read for this period"
         n = days_after_end(k, r)
-        links = [rel_link(x, "announcement") for x in ([s] if s else [])]
+        links = [rel_link(x, x.get("source_link_text") or "announcement") for x in ([s] if s else [])]
         links += [rel_link(x, "postponement") for x in p["postponed"]]
         links += [rel_link(r, "results")] if r else []
         B.append(f'<tr data-earn-row="{esc(k)}"><td>{esc(label(k, p))}</td>'
