@@ -441,6 +441,12 @@ _DFA_NEW_BRAND_SUPPL = {"NDA216196": "mitapivat"}
 # Niktimvo (axatilimab) Jan 15, 2025 added vial sizes (first approved Aug 14, 2024); Jakafi XR May 1, 2026 is a new
 # formulation of ruxolitinib. PR 862 red team, Dec 24.
 _AP_FIRST_SKIP = {"axatilimab", "ruxolitinib"}
+# a dated approval on the page that is not an approval of the drug, so its title and description state none:
+# Niktimvo's Jan 15, 2025 action added 9 mg and 22 mg vials (Incyte and Syndax release); its first approval, Aug 14,
+# 2024, predates the Drugs@FDA file. Omvoh (mirikizumab): our record's Oct 27, 2025 approval has no FDA action behind
+# it (PR 862 red team read Drugs@FDA; its 2025 approvals on file are dated Jan 15, 2025).
+_AP_DATE_NOT_THE_DRUG = {"axatilimab", "mirikizumab", "omvoh"}
+
 
 
 def _dfa_toks(s):
@@ -1019,11 +1025,46 @@ def main():
                        if _isfda(r) and arch.get(_dkey(r)) in ("Approved", "CRL")), key=lambda x: x[0] or "")
         dec0 = _dec[-1] if _dec else None      # (date, outcome, provenance, announced-only) of the latest decision
         _dfa_it, _dfa_first, _dfa_later = (None, None, None)
+        _dfa_names = [name, slug.replace("-", " "), str(d.get("brand_alias") or ""),
+                      str((d.get("marketed_as") or ("", ""))[0])]
         if dec0 is not None and dec0[1] == "Approved" and dec0[2] == "sourced":
-            _dfa_it, _dfa_first, _dfa_later = dfa_match(
-                dec0[0], [name, slug.replace("-", " "), str(d.get("brand_alias") or ""),
-                          str((d.get("marketed_as") or ("", ""))[0])])
+            _dfa_it, _dfa_first, _dfa_later = dfa_match(dec0[0], _dfa_names)
+            if _dfa_it is not None and dec0[3]:
+                dec0 = (dec0[0], dec0[1], dec0[2], False, dec0[4])   # the announcement day is the FDA's own day
+            if _dfa_it is None:
+                # 2026-12-24 (PR 862 red team): the FDA's own day, where our record is a day off or holds only the
+                # announcement. Drugs@FDA lists Susvimo on May 21, 2025 (our record: May 22); VYVGART on May 8 and
+                # Enhertu on May 15, 2026, whose pages said the action day was not on a public record. A match on a
+                # nearby day replaces the date: up to 3 days either side, or up to 10 days before an announcement.
+                _d0 = dt.date.fromisoformat(str(dec0[0])[:10])
+                for _k in ([-1, 1, -2, 2, -3, 3] + ([-4, -5, -6, -7, -8, -9, -10] if dec0[3] else [])):
+                    _it = dfa_match((_d0 + dt.timedelta(days=_k)).isoformat(), _dfa_names)
+                    if _it[0] is not None:
+                        _dfa_it, _dfa_first, _dfa_later = _it
+                        dec0 = (_dfa_it["date"], dec0[1], dec0[2], False, dec0[4])
+                        break
+        if dec0 is not None and slug in _AP_DATE_NOT_THE_DRUG:
+            dec0 = None
         _exp = dfa_expanded(_dfa_it, _dfa_first)
+        # the name the approval sentence uses: Drugs@FDA's brand with the page's molecule where the page's bracket is a
+        # trial or use, not a name ("revumenib (pre-emptive therapy)" -> "Revuforj (revumenib)"), and the product the
+        # FDA approved where it holds more molecules than the page names ("Bictegravir" -> "Bixlenvo (bictegravir and
+        # lenacapavir)": bictegravir alone has been approved since 2018, in Biktarvy)
+        _ap_name, _ap_combo = name, False
+        if _dfa_it is not None:
+            _b = str(_dfa_it.get("brand") or "")
+            _b = _b[:1].upper() + _b[1:].lower() if _b.isupper() else _b
+            _b = re.sub(r"\s*\([^)]*\)", "", _b).strip()
+            _g = str(_dfa_it.get("generic") or "").lower()
+            _m = re.match(r"^(.*?)\s*\(([^()]*)\)$", name)
+            _gt = set(re.findall(r"[a-z]{4,}", _g))
+            _nt = set(re.findall(r"[a-z]{4,}", re.sub(r"\([^)]*\)", " ", name.lower())))
+            if "/" in _g and "," not in _g and _nt and _nt < _gt and _b:
+                _ap_name = f"{_b} ({esc(' and '.join(x.strip() for x in _g.split('/')))})"
+                _ap_combo = True
+            elif _m and _b and not (_dfa_toks(_m.group(2)) & (_dfa_toks(_b) | _dfa_toks(_g))) \
+                    and not (_dfa_toks(_m.group(1)) & _dfa_toks(_b)):
+                _ap_name = f"{_b} ({_m.group(1)})"
         # a new strength or presentation the FDA approved as a supplement to an older brand's application, with no
         # first approval of its own on file (Wegovy HD under Wegovy's NDA, FUROSCIX ReadyFlow, neffy 1 mg): the page's
         # product is new, so it is not "expanded"; say whose application it was approved under
@@ -1041,12 +1082,21 @@ def main():
                 _b = _b[:1].upper() + _b[1:].lower() if _b.isupper() else _b
                 _supp_of = f"{_b}'s application ({_appn})"
                 _exp = False
-        # "expanded" wording: "The FDA expanded the approval of X on <day> to include <use>; it was first approved on ..."
+        _supp_kind = bool(_exp and _dfa_it is not None and _dfa_it.get("kind") == "efficacy supplement")
+        # 2026-12-24 (PR 862 red team, second pass): a supplement is worded as what Drugs@FDA records, "the FDA approved a
+        # supplemental application", with no use: the use on our approval row is often one the FDA had approved before
+        # (EYLEA HD's DME, approved Aug 18, 2023; its Apr 2, 2026 supplement changed dosing), and Drugs@FDA's file does
+        # not say what each supplement added. A second original application (Wilserdly's adjuvant NDA, Datroway's second
+        # BLA) is approved for its own use, so that one keeps it.
         def _approval_sentence(nm, use_c):
+            first = (f"; it was first approved on {esc(pretty(_dfa_first))}" if _dfa_first else "")
+            if _supp_kind:
+                return (f"The FDA approved a supplemental application for {nm} on <b>{esc(pretty(dec0[0]))}</b>{first}. "
+                        + _later_s)
             if _exp:
-                tail = ((f" {esc(use_c)}" if use_c.startswith("to ") else f" to include {esc(use_c)}") if use_c else "")
-                first = (f"; it was first approved on {esc(pretty(_dfa_first))}" if _dfa_first else "")
-                return f"The FDA expanded the approval of {nm} on <b>{esc(pretty(dec0[0]))}</b>{tail}{first}. " + _later_s
+                tail = ((f" {esc(use_c)}" if use_c.startswith("to ") else f" for {esc(use_c)}") if use_c else "")
+                return (f"The FDA approved a new application for {nm} on <b>{esc(pretty(dec0[0]))}</b>{tail}{first}. "
+                        + _later_s)
             tail = ((f" {esc(use_c)}" if use_c.startswith("to ") else f" for {esc(use_c)}") if use_c else "")
             supp = f", as a supplement to {esc(_supp_of)}" if _supp_of else ""
             return f"The FDA approved {nm} on <b>{esc(pretty(dec0[0]))}</b>{tail}{supp}. " + _later_s
@@ -1075,13 +1125,6 @@ def main():
                      for r in up)
         _ap_first = (bool(up) and not _upfda and dec0 is not None and dec0[1] == "Approved" and dec0[2] == "sourced"
                      and not dec0[3] and _dfa_it is not None and slug not in _AP_FIRST_SKIP)
-        _ap_name = name
-        if _ap_first:
-            _m = re.match(r"^(.*?)\s*\(([^()]*)\)$", name)
-            if _m and not (_dfa_toks(_m.group(2)) & (_dfa_toks(_dfa_it.get("brand")) | _dfa_toks(_dfa_it.get("generic")))):
-                _b = str(_dfa_it.get("brand") or "")
-                _b = _b[:1].upper() + _b[1:].lower() if _b.isupper() else _b
-                _ap_name = f"{_b} ({_m.group(1)})" if _b else _m.group(1)
         _ap0 = None
         if dec0 is not None and dec0[1] == "Approved" and dec0[2] == "sourced" and (not up or _ap_first):
             _same = sorted(i for i in ap_inds if str(_ap_day.get(i) or "")[:10] == str(dec0[0] or "")[:10])
@@ -1166,7 +1209,7 @@ def main():
             # the FDA's action day is not on a public FDA record: state the announcement as an announcement
             _c = indication_clause(_ap0) if _ap0 else ""
             _nm = re.sub(r"\s*\(\+[^()]*\)$", "", name) if "as a single agent" in _c else name
-            what = (f"The FDA's {'expanded ' if _exp else ''}approval of {_nm}"
+            what = (f"The FDA's approval of {_nm}"
                     + ((f" {esc(_c)}" if _c.startswith("to ") else f" for {esc(_c)}") if _c else "")
                     if dec0[1] == "Approved" else f"A Complete Response Letter for {name}")
             lede = (what + f" was announced on <b>{esc(pretty(dec0[0]))}</b>; the FDA's action day is not yet "
@@ -1177,11 +1220,16 @@ def main():
             # acted, and opened on the program description). Outcome and FDA day first, then the program.
             _c = indication_clause(_ap0) if _ap0 else ""
             _for = (f" {esc(_c)}" if _c.startswith("to ") else f" for {esc(_c)}") if _c else ""
-            _nm = re.sub(r"\s*\(\+[^()]*\)$", "", name) if "as a single agent" in _c else name
+            _nm = re.sub(r"\s*\(\+[^()]*\)$", "", _ap_name) if "as a single agent" in _c else _ap_name
             _first_s = (_approval_sentence(_nm, _c) if dec0[1] == "Approved" else
                         f"The FDA issued a Complete Response Letter for {name} on <b>{esc(pretty(dec0[0]))}</b>. ")
             lede = _first_s + (lede.replace(f"{name} ", "It ", 1) if lede != f"{name} " else "")
-        if n_dec:
+        if lede == f"{name} ":
+            # nothing to say ahead of the record (no program line, no approval we can state: /drug/omvoh)
+            lede = f"{name} has "
+            lede += (f"{n_dec} FDA decision{'s' if n_dec != 1 else ''} on record below. " if n_dec else
+                     "no FDA decision on record yet. ")
+        elif n_dec:
             lede += f"{n_dec} FDA decision{'s' if n_dec != 1 else ''} on record below. "
         lede = lede.rstrip()
 
@@ -1426,15 +1474,16 @@ def main():
         title = _fit([f"{n}{t}" for n in _names for t in (
             ": FDA Decision Dates &amp; Catalyst History | pdufa.bio", ": FDA Decision Dates &amp; Catalyst History",
             ": FDA Decision Dates | pdufa.bio", ": FDA Decision Dates", " FDA Catalysts")])
-        if _ap_first and _ap_name != name:
+        if (_ap_first or not up) and _ap_name != name:
             _names = [_ap_name] + [x for x in _names if x != _ap_name]
         if (not up or _ap_first) and dec0 is not None and dec0[2] == "sourced":
             # decided and nothing pending: the title answers "{drug} pdufa date / fda approval" with the outcome
             _ok = dec0[1] == "Approved"
             _word = (("Announced" if _ok else "Complete Response Letter announced") if dec0[3]
-                     else ("Expanded" if _ok and _exp else "Approved" if _ok else "Complete Response Letter"))
+                     else ("Supplement Approved" if _ok and _supp_kind else "Approved" if _ok
+                           else "Complete Response Letter"))
             _short = ("FDA Approval Announced" if _ok else "FDA CRL Announced") if dec0[3] else \
-                     ("FDA Approval Expanded" if _ok and _exp else "FDA Approved" if _ok else "FDA CRL")
+                     ("FDA Supplement Approved" if _ok and _supp_kind else "FDA Approved" if _ok else "FDA CRL")
             _d = pretty(dec0[0])
             title = _fit([f"{n}{t}" for n in _names for t in (
                 f" FDA {'Approval' if _ok else 'Decision'}: {_word} {_d} | pdufa.bio",
@@ -1493,10 +1542,13 @@ def main():
             bn = " ".join(w.upper() if len(w) == 2 and w.isalpha() else w for w in bn.split())
             if bn and (_dfa_toks(bn.split()[0]) & _dfa_toks(name) or _supp_of):
                 bn = ""
-            brand_desc = ((f"{name}: FDA {'expanded ' if _exp else ''}approval announced {full_date(dec0[0])}"
-                           if dec0[3] else
-                           f"{name}: FDA expanded its approval on {full_date(dec0[0])}" if _exp else
-                           f"{name}: FDA approved on {full_date(dec0[0])}")
+            if _ap_name != name:
+                bn = ""
+            _dn = name if _ap_combo else _ap_name     # "Revuforj (revumenib)", never "(pre-emptive therapy)"
+            brand_desc = ((f"{_dn}: FDA approval announced {full_date(dec0[0])}" if dec0[3] else
+                           f"{_dn}: FDA approved a supplemental application on {full_date(dec0[0])}" if _supp_kind else
+                           f"{_dn}: FDA approved {_ap_name} on {full_date(dec0[0])}" if _ap_combo else
+                           f"{_dn}: FDA approved on {full_date(dec0[0])}")
                           + (f" as {bn}" if bn and bn.lower() not in name.lower() else "") + ".")
         elif dec0 is not None and dec0[1] == "CRL":
             brand_desc = (f"{name}: a Complete Response Letter was announced {full_date(dec0[0])}." if dec0[3] else
