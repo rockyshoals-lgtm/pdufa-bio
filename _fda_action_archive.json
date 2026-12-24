@@ -2019,6 +2019,15 @@
   "record": "BLA 761471 CRL",
   "source_url": "https://download.open.fda.gov/crl/CRL_BLA761471_20251230.pdf"
  },
+ "REGN-2025-04-21": {
+  "checked": "2026-12-23",
+  "date": "2025-04-17",
+  "record": "BLA 761355/S-005 (action letter of April 17, 2025, cited in the FDA's April 2, 2026 approval letter)",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf",
+  "name": "EYLEA HD (aflibercept) 8 mg",
+  "oc": "CRL",
+  "basis": "OMW 2026-12-23: FDA record read directly"
+ },
  "REGN-2025-06-20": {
   "basis": "red team 2026-11-18: FDA record read directly",
   "checked": "2026-11-18",

@@ -33,7 +33,7 @@ PINNED = {
     "2025-01-16-atara-biotherapeutics-ebvallo": "/fda-decision/ATRA-2025-01-16",
     "2025-03-28-milestone-pharmaceutical-cardamyst": "/fda-decision/MIST-2025-03-28",
     "2025-04-03-aldeyra-therapeutics-reproxalap": "/fda-decision/ALDX-2025-04-03",
-    "2025-04-18-regeneron-pharmaceutical-eylea-hd": "/fda-decision/REGN-2025-04-20",
+    "2025-04-18-regeneron-pharmaceutical-eylea-hd": "/fda-decision/REGN-2025-04-21",
     "2025-04-28-telix-pharmaceuticals-tlx101-cdx": "/fda-decision/TLX-2025-04-28",
     "2025-06-30-unicycive-therapeutics-oxylanthanum-carbonate": "/fda-decision/UNCY-2025-06-30",
     "2025-07-11-capricor-therapeutics-deramiocel": "/fda-decision/CAPR-2025-07-11",

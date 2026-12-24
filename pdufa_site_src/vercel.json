@@ -5126,6 +5126,11 @@
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
    "permanent": true
+  },
+  {
+   "source": "/fda-decision/REGN-2025-04-20",
+   "destination": "/fda-decision/REGN-2025-04-21",
+   "permanent": true
   }
  ],
  "headers": [

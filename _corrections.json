@@ -1722,6 +1722,13 @@
    "was": "The drug pages for tersolisib, abemaciclib (Verzenio) and imlunestrant listed Lilly's December 11, 2026 San Antonio Breast Cancer Symposium readouts as \"Readout, Approved\", linking the FDA's December 11, 2026 approval of Foundayo (orforglipron), another Lilly drug. Tersolisib's and abemaciclib's titles said \"FDA Approved Dec 11, 2026\", and imlunestrant's said its latest approval was December 11, 2026.",
    "now": "Those rows are readouts and link Lilly's own release. No FDA decision on December 11, 2026 is recorded for these three drugs; imlunestrant's latest approval in our record is September 18, 2026. The fault was a readout row taking the outcome of a same-day decision by the same company; only FDA rows now take a decision's outcome.",
    "source": "FDA decision page /fda-decision/LLY-2026-12-11 (Foundayo, orforglipron); Eli Lilly and Company release on its SABCS 2026 data, the readout rows' own source"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/fda-decision/REGN-2025-04-20",
+   "was": "A decision page for Regeneron's EYLEA HD extended-dosing CRL dated April 20, 2025, the review's target date (a Sunday), which said the letter was received and announced that day.",
+   "now": "The FDA issued the EYLEA HD extended-dosing Complete Response Letter on April 17, 2025 and Regeneron announced it on April 18, Good Friday, when US markets were closed. April 20 was the review's target date, a Sunday. The decision now has its page on April 21, the first day Regeneron's shares traded on the news. The page is retired and redirects to /fda-decision/REGN-2025-04-21.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf"
   }
  ],
  "legacy": [
