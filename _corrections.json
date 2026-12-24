@@ -2023,6 +2023,20 @@
    "now": "Removed from the upcoming readouts. AstraZeneca's release of December 22, 2026 says it is discontinuing the clinical development programme for volrustomig.",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html",
    "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/RHHBY-2025-05-22",
+   "was": "Titled \"Susvimo Approved May 22, 2025\", and its key facts gave May 22, 2025 as the FDA decision date.",
+   "now": "The FDA approved Susvimo for diabetic retinopathy on May 21, 2025, per its approval letter for BLA 761197 S-007; Genentech announced it on May 22, 2025. The key facts now give both days.",
+   "source": "FDA approval letter, BLA 761197 S-007, signed May 21, 2025 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761197Orig1s007ltr.pdf); Genentech release, May 22, 2025 (https://www.gene.com/media/press-releases/15062/2025-05-22/fda-approves-genentechs-susvimo-for-diab)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/RHHBY-2025-02-04",
+   "was": "Its key facts gave February 4, 2025 as the FDA decision date, and named the indication as diabetic macular edema and diabetic retinopathy.",
+   "now": "The FDA approved Susvimo for diabetic macular edema on February 3, 2025, per its approval letter for BLA 761197 S-006; Genentech announced it on February 4, 2025. That approval covers diabetic macular edema only; diabetic retinopathy followed on May 21, 2025. The key facts now say so.",
+   "source": "FDA approval letter, BLA 761197 S-006, signed February 3, 2025 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761197Orig1s006ltr.pdf); Genentech release, February 4, 2025 (https://www.gene.com/media/press-releases/15050/2025-02-04/fda-approves-genentechs-susvimo-as-the-f)",
+   "date": "2026-12-24"
   }
  ],
  "legacy": [

@@ -1,0 +1,114 @@
+# -*- coding: utf-8 -*-
+"""apply_1224z_susvimo_days.py -- Susvimo's two 2025 approvals carry the FDA's day apart from Genentech's announcement (OMW 2026-12-24).
+
+Review of the upkeep thread, read again at the source on 2026-12-24 (ET):
+- /fda-decision/RHHBY-2025-05-22 (diabetic retinopathy) said "FDA decision date 2025-05-22" and was titled
+  "Approved May 22, 2025". The FDA's approval letter for BLA 761197 S-007 is electronically signed 05/21/2025 3:15 PM;
+  Genentech's release "FDA Approves Genentech's Susvimo for Diabetic Retinopathy" is dated Thursday, May 22, 2025.
+- /fda-decision/RHHBY-2025-02-04 (diabetic macular edema) said "FDA decision date 2025-02-04". The letter for BLA 761197
+  S-006 is electronically signed 02/03/2025 1:20 PM; Genentech's release is dated Tuesday, February 4, 2025. The page also
+  gave the indication as "Diabetic macular edema (DME) and diabetic retinopathy (DR)" and the drug as "... (Pagoda and
+  Pavilion)"; that letter and release approve DME only (diabetic retinopathy came with S-007 on May 21).
+Each page keeps its address (the announcement day, a trading day). _fda_action_archive.json gets the two letters, so
+inject_fda_action_record.py, inject_verified_against.py, rewrite_decision_snippets.py and build_decision_faq.py state the
+FDA day; this puts the same day in the key facts with an "Announced" fact beside it (the form RHHBY-2025-10-20 uses), and
+adds /corrections entries. Idempotent. Facts only, not investment advice.
+
+    python apply_1224z_susvimo_days.py
+"""
+import datetime as dt
+import io
+import json
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from site_dates import eastern_today  # noqa: E402  (RULE 1)
+
+SITE = os.path.join(HERE, "pdufa_site_src")
+ARCH = os.path.join(HERE, "_fda_action_archive.json")
+CORR = os.path.join(HERE, "_corrections.json")
+DAY = eastern_today().isoformat()
+L7 = "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761197Orig1s007ltr.pdf"
+L6 = "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761197Orig1s006ltr.pdf"
+R7 = "https://www.gene.com/media/press-releases/15062/2025-05-22/fda-approves-genentechs-susvimo-for-diab"
+R6 = "https://www.gene.com/media/press-releases/15050/2025-02-04/fda-approves-genentechs-susvimo-as-the-f"
+
+ARCHIVE = {
+    "RHHBY-2025-05-22": {"basis": "OMW 2026-12-24: FDA approval letter read (electronic signature 05/21/2025 3:15 PM)",
+                         "checked": DAY, "date": "2025-05-21", "name": "Susvimo (ranibizumab injection), diabetic retinopathy",
+                         "oc": "Approved", "record": "BLA 761197 S-007", "source_url": L7},
+    "RHHBY-2025-02-04": {"basis": "OMW 2026-12-24: FDA approval letter read (electronic signature 02/03/2025 1:20 PM)",
+                         "checked": DAY, "date": "2025-02-03",
+                         "name": "Susvimo (ranibizumab injection), diabetic macular edema", "oc": "Approved",
+                         "record": "BLA 761197 S-006", "source_url": L6},
+}
+SWAPS = {
+    "RHHBY-2025-05-22": [
+        ('<div class="kv"><span>FDA decision date</span><b>2025-05-22</b></div>',
+         '<div class="kv"><span>FDA decision date</span><b>2025-05-21</b></div>'
+         '<div class="kv"><span>Announced</span><b>2025-05-22</b></div>'),
+    ],
+    "RHHBY-2025-02-04": [
+        ('<div class="kv"><span>FDA decision date</span><b>2025-02-04</b></div>',
+         '<div class="kv"><span>FDA decision date</span><b>2025-02-03</b></div>'
+         '<div class="kv"><span>Announced</span><b>2025-02-04</b></div>'),
+        ('<span>Drug</span><b>Susvimo (ranibizumab injection) 100 mg/mL - (Pagoda and Pavilion)</b>',
+         '<span>Drug</span><b>Susvimo (ranibizumab injection) 100 mg/mL</b>'),
+        ('<span>Indication</span><b>Diabetic macular edema (DME) and diabetic retinopathy (DR)</b>',
+         '<span>Indication</span><b>Diabetic macular edema (DME)</b>'),
+    ],
+}
+CORRS = [
+    {"page": "/fda-decision/RHHBY-2025-05-22",
+     "was": "Titled \"Susvimo Approved May 22, 2025\", and its key facts gave May 22, 2025 as the FDA decision date.",
+     "now": ("The FDA approved Susvimo for diabetic retinopathy on May 21, 2025, per its approval letter for BLA 761197 "
+             "S-007; Genentech announced it on May 22, 2025. The key facts now give both days."),
+     "source": f"FDA approval letter, BLA 761197 S-007, signed May 21, 2025 ({L7}); Genentech release, May 22, 2025 ({R7})"},
+    {"page": "/fda-decision/RHHBY-2025-02-04",
+     "was": ("Its key facts gave February 4, 2025 as the FDA decision date, and named the indication as diabetic macular "
+             "edema and diabetic retinopathy."),
+     "now": ("The FDA approved Susvimo for diabetic macular edema on February 3, 2025, per its approval letter for BLA "
+             "761197 S-006; Genentech announced it on February 4, 2025. That approval covers diabetic macular edema "
+             "only; diabetic retinopathy followed on May 21, 2025. The key facts now say so."),
+     "source": f"FDA approval letter, BLA 761197 S-006, signed February 3, 2025 ({L6}); Genentech release, February 4, 2025 ({R6})"},
+]
+
+
+def main():
+    arch = json.load(io.open(ARCH, encoding="utf-8"))
+    na = 0
+    for k, v in ARCHIVE.items():
+        if (arch.get(k) or {}).get("date") != v["date"]:
+            arch[k] = v
+            na += 1
+    if na:
+        io.open(ARCH, "w", encoding="utf-8").write(json.dumps(arch, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+    np_ = 0
+    for slug, swaps in SWAPS.items():
+        p = os.path.join(SITE, "fda-decision", slug, "index.html")
+        doc = io.open(p, encoding="utf-8").read()
+        new = doc
+        for a, b in swaps:
+            if b not in new:
+                assert a in new, (slug, a[:60])
+                new = new.replace(a, b)
+        if new != doc:
+            io.open(p, "w", encoding="utf-8").write(new)
+            np_ += 1
+    corr = json.load(io.open(CORR, encoding="utf-8"))
+    have = {(e.get("page"), e.get("was")) for e in corr["entries"]}
+    nc = 0
+    for c in CORRS:
+        if (c["page"], c["was"]) not in have:
+            corr["entries"].append(dict(c, date=DAY))
+            nc += 1
+    if nc:
+        io.open(CORR, "w", encoding="utf-8").write(json.dumps(corr, indent=1, ensure_ascii=False) + "\n")
+    print(f"done: {na} archive record(s), {np_} page(s), {nc} correction(s)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
