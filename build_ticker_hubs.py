@@ -26,6 +26,7 @@ Usage:  python build_ticker_hubs.py            # build all, update sitemap
         python build_ticker_hubs.py --dry-run  # report coverage, write nothing
 """
 import os, re, json, html, argparse, datetime as dt, collections
+from held_rows import held as _held, held_label as _held_label  # 2026-12-24: shared HELD rows
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 import sys as _sys
@@ -307,7 +308,8 @@ def load_data():
                                       res_kind=((r.get('_d') or {}).get('resolution') or {}).get('kind'),
                                       res_tip=is_tip((r.get('_d') or {}).get('resolution')),
                                       reg_status=str(((r.get('_d') or {}).get('registry') or {}).get('overall_status') or ''),
-                                      drug_page=_drug_page(r)))
+                                      drug_page=_drug_page(r),
+                                      held=_held_label(r), held_url=(_held(r) or {}).get('url')))
             nm = r.get('company')
             if nm and str(nm).strip() not in ('', tkr):
                 votes[tkr][str(nm).strip()] += 1
@@ -494,7 +496,7 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
     # 2026-11-28 (live check): /ticker/SLGL said "no upcoming catalyst on file" above its own Nov 30 Phase 3 topline
     # row. The count is of FDA decision pages; a hub with readouts still ahead says so.
     n_rd = sum(1 for r in readouts.get(tk, []) if r.get('status') != 'Reported' and not r.get('outcome')
-               and not r.get('resolution') and _window_end(r['date'], r.get('precision')) >= _ET_TODAY)
+               and not r.get('resolution') and not r.get('held') and _window_end(r['date'], r.get('precision')) >= _ET_TODAY)
     if n_up:
         sub.append(f'{n_up} upcoming')
     elif n_rd:
@@ -626,6 +628,10 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
             # 2026-12-15: Disc's bitopertin APOLLO row is dated Dec 15 and Disc posted the ASH results that day. The
             # row said nothing on its own day, because the label waited for the date to pass. Once a company has
             # released or posted the results, the hub says so on the day itself.
+            if not badge and r.get('held') and r.get('status') != 'Reported':
+                # 2026-12-24 (held_rows.py): a held row is never shown as on track; the badge names why, and the row
+                # links the filing.
+                badge = '<span class="badge past">' + esc(r['held']) + '</span>'
             _released = (r.get('resolution') == 'sponsor_release' and len(r.get('res_date') or '') == 10
                          and r['res_date'] <= _ET_TODAY)
             if not badge and r.get('status') != 'Reported' and (
@@ -657,6 +663,8 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
                 badge = '<span class="badge past">' + lab + '</span>'
             when = (pretty(r['date']) if r.get('precision') == 'day' else f"Q{(int(r['date'][5:7]) - 1) // 3 + 1} {r['date'][:4]}" if (r.get('precision') == 'quarter' and len(r['date']) >= 7) else esc(r['label']) if (r.get('precision') == 'year' and r.get('label')) else r['date'][:4] if r.get('precision') == 'year' else r['date'][:7])  # 2026-11-17: a year-precision window is not its December; 2026-12-24: nor a quarter its last month ("2027-03" read as March for Cocrystal's "first quarter of 2027")
             href = r.get('url') or '/readouts'
+            if r.get('held') and str(r.get('held_url') or '').startswith('https://') and r.get('status') != 'Reported':
+                href = r['held_url']
             if r.get('resolution') == 'sponsor_release' and str(r.get('res_url') or '').startswith('https://') \
                     and r.get('status') != 'Reported':
                 href = r['res_url']

@@ -14,6 +14,7 @@ the page is genuinely useful rather than a bare link dump.
     python build_tickers_hub.py [--dry-run]
 """
 import argparse, json, os, re, sys
+from held_rows import held as _held  # 2026-12-24
 import datetime as dt
 
 try:
@@ -77,8 +78,8 @@ def main():
             company.setdefault(t, r["company"])
         d = str(r.get("d") or "")[:10]
         # 2026-11-25: Withdrawn, Reported, Ended and Held rows are over, not upcoming, whatever their date.
-        if r.get("st") in ("Decided", "Withdrawn", "Reported", "Ended", "Held") or not d:
-            continue
+        if r.get("st") in ("Decided", "Withdrawn", "Reported", "Ended", "Held") or not d or _held(r):
+            continue   # 2026-12-24: a row marked _d.held (held_rows.py) is not upcoming either
         if d >= TODAY.isoformat():
             cur = upcoming.get(t)
             if cur is None or d < cur[0]:

@@ -15,6 +15,7 @@ Run after build_readout_results.py.
     python build_guided_readouts.py [--dry-run]
 """
 import argparse, datetime as dt, json, os, re, sys
+from held_rows import held as _held, held_label as _held_label  # 2026-12-24
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -113,7 +114,10 @@ def main():
             r["_reported"] = c
     today = dt.date.today().isoformat()
     rows = [r for r in arr
-            if r.get("type") == "Readout" and r.get("st") == "Guided" and (r.get("d") or "") >= today]
+            if r.get("type") == "Readout" and r.get("st") == "Guided" and (r.get("d") or "") >= today
+            and not _held(r)]   # 2026-12-24 (held_rows.py): a held row is not an upcoming readout
+    held_rows = sorted([r for r in arr if r.get("type") == "Readout" and r.get("st") == "Guided" and _held(r)],
+                       key=lambda r: (r["_d"]["held"]["date"], r["t"]))
     rows.sort(key=lambda r: (r["d"], r["t"]))
     print(f"company-guided readouts: {len(rows)}")
     if not rows:
@@ -155,6 +159,23 @@ def main():
             f'<td class="co">{coc}</td>'
             f'<td class="sr">{srcbit}</td></tr>')
 
+    # 2026-12-24 (held_rows.py): rows whose guided timing a newer company filing put in doubt are listed apart, with the
+    # reason, its date and the filing, never in the table of upcoming dates.
+    held_block = ""
+    if held_rows:
+        held_block = ('<div class="mhead" style="color:#f0c86a;margin-top:18px">Held readouts</div>'
+                      '<p style="color:#9db3d4;font-size:14px;line-height:1.6">A newer company filing put the timing of '
+                      'these readouts in doubt without withdrawing it, so they are not listed as upcoming.</p>'
+                      '<div class="card"><table class="gtbl"><tr><th>Held</th><th>Ticker</th><th>Program</th>'
+                      '<th>Last guided</th></tr>'
+                      + "".join(
+                          f'<tr><td class="dt"><a href="{esc(r["_d"]["held"]["url"])}" rel="nofollow">'
+                          f'{esc(_held_label(r))}</a></td>'
+                          f'<td class="tk"><a href="/ticker/{esc(r["t"])}">{esc(r["t"])}</a></td>'
+                          f'<td>{esc((r["_d"] or {}).get("program") or r.get("name") or "")}</td>'
+                          f'<td>{esc(label(r["d"], r.get("dp"), r["_d"] or {}))}</td></tr>'
+                          for r in held_rows)
+                      + '</table></div>')
     block = (
         BEGIN +
         '<style>.gtbl{width:100%;border-collapse:collapse;font-size:13.5px}'
@@ -177,7 +198,7 @@ def main():
         '<div class="card"><table class="gtbl">'
         '<tr><th>Guided</th><th>Ticker</th><th>Program</th><th>Company</th><th>Source</th></tr>'
         + "".join(trs) +
-        '</table></div>' + END)
+        '</table></div>' + held_block + END)
 
     html = open(PAGE, encoding="utf-8", errors="replace").read()
     if BEGIN in html and END in html:
