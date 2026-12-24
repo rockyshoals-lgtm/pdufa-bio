@@ -5216,6 +5216,16 @@
    "source": "/fda-decision/PFE-2026-08-27",
    "destination": "/fda-decision/ROIV-2026-08-27",
    "permanent": true
+  },
+  {
+   "source": "/fda-decision/NVO-2025-10-15",
+   "destination": "/fda-decision/NVO-2025-10-20",
+   "permanent": true
+  },
+  {
+   "source": "/fda-decision/AMRX-2025-12-22",
+   "destination": "/fda-decision/AMRX-2025-12-23",
+   "permanent": true
   }
  ],
  "headers": [

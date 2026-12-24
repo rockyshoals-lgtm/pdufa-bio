@@ -348,6 +348,20 @@
   "record": "ANDA 218256",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218256"
  },
+ "AMRX-2025-12-23": {
+  "basis": "OMW 2026-12-24: FDA approval letter read directly (signed 12/19/2025 5:06 PM)",
+  "name": "Oziltus (denosumab-mobz)",
+  "record": "BLA 761457",
+  "terms": [
+   "Oziltus",
+   "denosumab-mobz"
+  ],
+  "checked": "2026-12-24",
+  "date": "2025-12-19",
+  "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761457Orig1s000ltr.pdf",
+  "oc": "Approved",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761457Orig1s000ltr.pdf"
+ },
  "AMRX-2026-06-04": {
   "checked": "2026-12-22",
   "name": "Romidepsin injection solution, 27.5 mg/5.5 m",
@@ -1869,6 +1883,21 @@
   "oc": "Approved",
   "record": "NDA 209637 S-025",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209637Orig1s025ltr.pdf"
+ },
+ "NVO-2025-10-20": {
+  "basis": "OMW 2026-12-24: FDA approval letter read directly (signed 10/17/2025 4:32 PM)",
+  "checked": "2026-12-24",
+  "class": "EFFICACY",
+  "date": "2025-10-17",
+  "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213051Orig1s024,s028,s029ltr.pdf",
+  "name": "Rybelsus (semaglutide) tablets",
+  "oc": "Approved",
+  "record": "NDA 213051 S-024",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213051Orig1s024,s028,s029ltr.pdf",
+  "terms": [
+   "Rybelsus",
+   "semaglutide"
+  ]
  },
  "NVO-2025-12-22": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
