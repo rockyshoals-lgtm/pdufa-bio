@@ -250,6 +250,43 @@
    "sti_concept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
    "sti_label": "Available-for-sale debt securities, current"
   },
+  "BHVN": {
+   "cash": 95754000,
+   "cik": "0001935979",
+   "end": "2026-09-30",
+   "entity": "Biohaven Ltd.",
+   "fetched": "2026-12-23",
+   "filing": {
+    "accn": "0001935979-26-000092",
+    "filed": "2026-10-29",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001935979-26-000066",
+     "end": "2026-06-30",
+     "filed": "2026-08-10",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -235017000
+    },
+    "start": "2026-06-30",
+    "val": -106851000,
+    "ytd": {
+     "accn": "0001935979-26-000092",
+     "end": "2026-09-30",
+     "filed": "2026-10-29",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -341868000
+    }
+   },
+   "sti": 65371000,
+   "sti_concept": "MarketableSecuritiesCurrent",
+   "sti_label": "Marketable securities, current"
+  },
   "BMRN": {
    "cash": 736007000,
    "cik": "1048477",
@@ -429,6 +466,40 @@
      "form": "10-Q",
      "start": "2026-01-01",
      "val": -11733000
+    }
+   }
+  },
+  "CMPS": {
+   "cash": 443979000,
+   "cik": "1816590",
+   "end": "2026-09-30",
+   "entity": "COMPASS Pathways plc",
+   "fetched": "2026-12-23",
+   "filing": {
+    "accn": "0001816590-26-000076",
+    "filed": "2026-11-03",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001816590-26-000058",
+     "end": "2026-06-30",
+     "filed": "2026-08-05",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -88242000
+    },
+    "start": "2026-06-30",
+    "val": -50769000,
+    "ytd": {
+     "accn": "0001816590-26-000076",
+     "end": "2026-09-30",
+     "filed": "2026-11-03",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -139011000
     }
    }
   },

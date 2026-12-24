@@ -1,8 +1,16 @@
 {
- "held_since": null,
- "consecutive_held_runs": 0,
+ "held_since": "2026-12-24T01:11:08Z",
+ "consecutive_held_runs": 1,
  "emailed_at": null,
- "leads": [],
+ "leads": [
+  {
+   "source": "drug_pages",
+   "row_id": "drug:daratumumab-sc",
+   "key": "daratumumab-sc|openfda:20261217",
+   "text": "/drug/daratumumab-sc openfda:20261217 AP 20261217 (SUPPL-40, class EFFICACY)",
+   "first_seen": "2026-12-24T01:11:08Z"
+  }
+ ],
  "issued_keys": [
   "drug_pages|abs-201-headline|fda-oncology-notifications",
   "drug_pages|abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
