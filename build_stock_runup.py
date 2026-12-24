@@ -181,7 +181,8 @@ def history(rows, ticker):
 
 def pct(x, colour=True):
     c = "#46d17f" if x >= 0 else "#ff8f8f"
-    return f'<b class="lit" style="color:{c if colour else "inherit"}">{x:+.1f}%</b>'
+    s = "0.0%" if round(x, 1) == 0 else f"{x:+.1f}%"  # no signed zero (2026-12-24)
+    return f'<b class="lit" style="color:{c if colour else "inherit"}">{s}</b>'
 
 
 def render(ticker, live, ev, cohort):

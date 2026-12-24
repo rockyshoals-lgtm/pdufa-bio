@@ -245,7 +245,7 @@ def main():
     mv_date = f" close of {lastd}" if stale else ""
     chg = px.get("change_pct")
     px_chg = (f" <span style=\"font-size:15px;color:{'#46d17f' if chg >= 0 else '#ff8f6b'}\">"
-              f"{chg:+.1f}%</span>") if chg is not None else ""
+              f"{'0.0%' if round(chg, 1) == 0 else format(chg, '+.1f') + '%'}</span>") if chg is not None else ""
     # Trailing-year move, COMPUTED from the same closes the chart draws (the old page carried
     # a hand-typed "503%" that aged a little every day). Year-ago close = the first close on or
     # after today-365d.
