@@ -61,6 +61,8 @@ SPONSOR_HOSTS = {
     "VRTX": ("vrtx.com",),
     "GILD": ("gilead.com",),
     "RHHBY": ("gene.com", "roche.com"),
+    # 2026-12-24 (OMW): Regeneron states target action dates in its own results releases
+    "REGN": ("regeneron.com",),
     "HNSBF": ("hansabiopharma.com",),
     "CAMRF": ("camurus.com",),
     "NVO": ("novonordisk.com",),
