@@ -1372,9 +1372,10 @@ def main():
         # 2026-12-24 (PR 868 red team, leftovers): the questions name the drug as the title and description do,
         # "Revuforj (revumenib)", never the tracked program's "revumenib (pre-emptive therapy)". The page name is put
         # back after the FAQ.
-        # Not where the page's program is itself under FDA review: /drug/lenacapavir tracks the once-yearly injection
-        # (goal date Feb 2, 2027), and "Yeztugo (lenacapavir) is under FDA review for HIV PrEP" was false, Yeztugo having
-        # been approved for PrEP on Jun 18, 2025.
+        # Not where the page has an application under FDA review: /drug/lenacapavir carries the once-weekly oral Yeztugo
+        # application for PrEP (goal date Feb 2, 2027; Gilead release, June 15, 2026), and "Yeztugo (lenacapavir) is
+        # under FDA review for HIV PrEP" read as if Yeztugo were not approved; the FDA approved it for PrEP on Jun 18,
+        # 2025 (the twice-yearly injection).
         _page_name = name
         name = name if (_ap_combo or rev_inds) else _ap_name
         q1 = f"When is {name}'s next FDA decision or readout?"
@@ -1461,7 +1462,8 @@ def main():
                 _ap0 = "; ".join(_ap_txt(i) for i in _ap_shown[:2])
                 _parts.append("is FDA-approved " + ("" if _ap0.startswith("to ") else "for ") + _ap0)
             elif (_apd and rev_inds and not d.get("marketed_as") and re.match(r"^\d{4}-\d{2}-\d{2}$", _apd[-1])):
-                # not on a program page whose approval is its brand's (/drug/lenacapavir tracks a new form of Yeztugo)
+                # not on a program page whose approval is its brand's (/drug/lenacapavir, where the once-weekly oral
+                # form of Yeztugo is under review)
                 _parts.append(f"is FDA-approved (most recently on {pretty(_apd[-1])}; the decision page names the use)")
             if rev_inds:
                 _parts.append(("has an application under FDA review for " if _apd else "is under FDA review for ")
