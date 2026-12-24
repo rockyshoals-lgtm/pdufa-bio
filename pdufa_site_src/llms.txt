@@ -73,13 +73,13 @@ Full list: https://www.pdufa.bio/calendar
 ## Latest FDA decisions in our archive
 
 - VTRS, MR-107A-02 (fast-acting meloxicam): Approved, announced 2026-12-22 (no public FDA record of the day yet). https://www.pdufa.bio/fda-decision/VTRS-2026-12-22
+- TAK, ENTYVIO IV (vedolizumab) - pediatric ulcerative colitis and Crohn's disease: Approved, announced 2026-12-21 (no public FDA record of the day yet). https://www.pdufa.bio/fda-decision/TAK-2026-12-21
 - GILD, Anito-cel (anitocabtagene autoleucel): Approved, FDA action 2026-12-21. https://www.pdufa.bio/fda-decision/GILD-2026-12-21
 - MLYS, Lorundrostat: Approved, FDA action 2026-12-18. https://www.pdufa.bio/fda-decision/MLYS-2026-12-18
 - HNSBF, Imlifidase - kidney transplant desensitization (BLA): CRL, announced 2026-12-18 (no public FDA record of the day yet). https://www.pdufa.bio/fda-decision/HNSBF-2026-12-18
 - CAMRF, CAM2029 (octreotide) - acromegaly (NDA resubmission): CRL, announced 2026-12-18 (no public FDA record of the day yet). https://www.pdufa.bio/fda-decision/CAMRF-2026-12-18
 - NVO, CagriSema (AM833): Approved, FDA action 2026-12-17. https://www.pdufa.bio/fda-decision/NVO-2026-12-17
 - PRAX, Relutrigine (PRAX-562) - (EMBOLD): CRL, FDA action 2026-12-14. https://www.pdufa.bio/fda-decision/PRAX-2026-12-15
-- NVS, Khondaya (ianalumab-bdux) - severe Sjögren's disease: Approved, FDA action 2026-12-14. https://www.pdufa.bio/fda-decision/NVS-2026-12-15
 
 Full archive: https://www.pdufa.bio/decisions
 

@@ -4673,6 +4673,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/vedolizumab",
+   "destination": "/drug/entyvio-iv",
+   "permanent": true
+  },
+  {
    "source": "/drug/vepdegestrant-veritac",
    "destination": "/drug/vepdegestrant",
    "permanent": true
