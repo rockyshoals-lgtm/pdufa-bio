@@ -8,14 +8,14 @@
  "t120_coverage_n": 1131,
  "t120_coverage_pct": 97.1,
  "T-120_T-1_median_pct": 4.29,
- "T-120_T-1_mean_pct": 9.6,
+ "T-120_T-1_mean_pct": 9.59,
  "T-120_T-7_median_pct": 4.47,
  "T-120_T-7_mean_pct": 9.48,
  "T-120_T-3_median_pct": 4.78,
  "T-120_T-3_mean_pct": 9.98,
  "T-120_peak_median_pct": 17.24,
  "T-120_peak_mean_pct": 28.6,
- "runup_30d_median": 0.75,
+ "runup_30d_median": 0.72,
  "runup_21d_median": 0.31,
  "runup_14d_median": 0.16,
  "runup_7d_median": -0.03,
@@ -24,7 +24,7 @@
  "post_1d_median": -0.02,
  "post_1d_median_approval": 0.11,
  "post_1d_median_crl": -1.98,
- "post_2d_median": 0.09,
+ "post_2d_median": 0.1,
  "post_2d_median_approval": 0.46,
  "post_2d_median_crl": -5.95,
  "post_5d_median": -0.08,
@@ -48,7 +48,7 @@
    "n": 163
   },
   "Large (>$10B)": {
-   "median_abs_pct": 0.9865,
+   "median_abs_pct": 0.9871,
    "n": 678
   }
  },

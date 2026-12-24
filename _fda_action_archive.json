@@ -350,17 +350,17 @@
  },
  "AMRX-2025-12-23": {
   "basis": "OMW 2026-12-24: FDA approval letter read directly (signed 12/19/2025 5:06 PM)",
-  "name": "Oziltus (denosumab-mobz)",
-  "record": "BLA 761457",
-  "terms": [
-   "Oziltus",
-   "denosumab-mobz"
-  ],
   "checked": "2026-12-24",
   "date": "2025-12-19",
   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761457Orig1s000ltr.pdf",
+  "name": "Oziltus (denosumab-mobz)",
   "oc": "Approved",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761457Orig1s000ltr.pdf"
+  "record": "BLA 761457",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761457Orig1s000ltr.pdf",
+  "terms": [
+   "Oziltus",
+   "denosumab-mobz"
+  ]
  },
  "AMRX-2026-06-04": {
   "checked": "2026-12-22",

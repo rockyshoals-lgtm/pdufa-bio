@@ -5610,7 +5610,7 @@
 "verdict": "PASS"
 },
 "/crl/review-clock": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "crawled": "2026-11-23",
 "state": "Submitted and indexed",
 "verdict": "PASS"
@@ -14544,7 +14544,13 @@
 "verdict": "PASS"
 },
 "/fda-approvals": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/fda-approvals/2025": {
+"checked": "2026-12-24",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
@@ -14619,6 +14625,12 @@
 "checked": "2026-12-24",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/fda-approvals/2026": {
+"checked": "2026-12-24",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-approvals/2026/april": {
@@ -14999,10 +15011,10 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
-"/fda-decision/AMRX-2025-12-22": {
-"checked": "2026-12-23",
+"/fda-decision/AMRX-2025-12-23": {
+"checked": "2026-12-24",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/AMRX-2026-06-04": {
@@ -16289,10 +16301,10 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
-"/fda-decision/NVO-2025-10-15": {
-"checked": "2026-12-17",
+"/fda-decision/NVO-2025-10-20": {
+"checked": "2026-12-24",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/fda-decision/NVO-2025-12-22": {
@@ -18840,7 +18852,7 @@
 "verdict": "PASS"
 },
 "/research/fda-decision-timing": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "crawled": "2026-11-11",
 "state": "Submitted and indexed",
 "verdict": "PASS"
