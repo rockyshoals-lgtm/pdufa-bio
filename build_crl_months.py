@@ -841,6 +841,9 @@ def day_page(iso, A, A2, T, F, upd, prev_, next_, thref):
     return _reshell(y, m, upd, title, desc, url, (crumbs, faq)) + body
 
 
+from thin_pages import mark  # noqa: E402
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--dry-run", action="store_true"); a = ap.parse_args()
     letters, upd = corpus()
@@ -900,6 +903,7 @@ def main():
         F = sorted((l for l in letters if l["iso"] == d and l.get("cr")), key=lambda l: (l["company"], l["app"]))
         doc = day_page(d, A, A2, T, F, upd, days[i - 1] if i else None, days[i + 1] if i + 1 < len(days) else None,
                        thref)
+        doc = mark(doc, day_href(d))   # 2026-12-24: noindex only under thin_pages.MODE "noindex" (draft)
         if not a.dry_run:
             p = os.path.join(SITE, day_href(d).strip("/"), "index.html")
             os.makedirs(os.path.dirname(p), exist_ok=True)

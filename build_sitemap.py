@@ -57,6 +57,7 @@ SKIP_PAT = re.compile(r'(^|/)_'                       # any backup / retired pat
 # Eastern date, from site_dates like every other stamper; the paired ts is written in Eastern
 # with its offset so ts[:10] == date and the consistency repair below never fires on it.
 from site_dates import eastern_today as _eastern_today, _ET as _EASTERN
+from thin_pages import is_thin  # 2026-12-24: earnings and single-day CRL pages (draft, see thin_pages.py)
 TODAY = _eastern_today().isoformat()
 _GIT_DATES = None
 _STATE = None
@@ -459,6 +460,8 @@ def main():
                 path = "/" + rel[: -len(".html")]
             path = path if path else "/"
             if SKIP_PAT.search(path) or path.rstrip("/") in redirected:
+                continue
+            if is_thin(path):
                 continue
             # A sitemap entry says "crawl this, it matters". Listing a page that then serves
             # noindex is a contradiction that burns crawl budget on pages we have decided not to
