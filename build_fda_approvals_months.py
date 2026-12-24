@@ -154,6 +154,7 @@ def page(y, m, items, fetched, prev_, next_, tpl):
     nav = " &middot; ".join(z for z in (
         f'<a href="/fda-approvals/{prev_[0]}/{MON[prev_[1] - 1]}">&larr; {MON[prev_[1] - 1].capitalize()} {prev_[0]}</a>' if prev_ else "",
         f'<a href="/fda-approvals/{next_[0]}/{MON[next_[1] - 1]}">{MON[next_[1] - 1].capitalize()} {next_[0]} &rarr;</a>' if next_ else "",
+        f'<a href="/fda-approvals/{y}">all of {y} in one page</a>',
         '<a href="/fda-approvals">all months</a>', '<a href="/fda-this-month">PDUFA decisions this month</a>',
         f'<a href="/decisions/{y}">decisions we tracked in {y}</a>' if os.path.exists(os.path.join(SITE, "decisions", str(y))) else "") if z)
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "url": url, "mainEntity": [
@@ -201,12 +202,15 @@ def year_page(yr, month_caches, td, tpl):
     span = (f"in {yr}" if done else
             f"in {yr} through {MON[lastd.month - 1].capitalize()} {lastd.day}, the latest action day in Drugs@FDA as read "
             f"on {pd_(dt.date.fromisoformat(fetched))}" if lastd and fetched else f"so far in {yr}")
-    first = (f"The FDA approved {n_new} new drug and biologic applications (original NDAs and BLAs) and {n_eff} efficacy "
-             f"supplements (new uses for approved drugs) {span}. Drugs@FDA types {len(t1)} of the {n_new} as Type 1 new "
-             f"molecular entities; {n_bla} are original BLAs.")
-    title = f"FDA Approvals {yr}: {n_new} New Drug Applications, {n_eff} New Uses | pdufa.bio"
-    desc = (f"How many drugs the FDA approved in {yr}: {n_new} original NDAs and BLAs, {len(t1)} of them Type 1 new "
-            f"molecular entities, and {n_eff} efficacy supplements, by month. From Drugs@FDA.")[:160]
+    # red team 2026-12-24: "145 new drug applications" reads against the FDA's own novel-approvals list, which counts
+    # something else. The first sentence says what the 145 are; the second gives the Type 1 count beside it.
+    first = (f"Drugs@FDA lists {n_new} original NDA and BLA approvals {span}: every original application except generics, "
+             f"including new formulations, dosage forms and biosimilars, so this is not a count of new drugs. "
+             f"Drugs@FDA types {len(t1)} of them as Type 1 new molecular entities ({n_bla} of the {n_new} are BLAs), "
+             f"and it lists {n_eff} efficacy supplements that added uses to drugs already approved.")
+    title = f"FDA Approvals {yr}: {n_new} Original NDAs and BLAs, {n_eff} New Uses | pdufa.bio"
+    desc = (f"FDA approvals in {yr} by month from Drugs@FDA: {n_new} original NDAs and BLAs ({len(t1)} typed new molecular "
+            f"entities) and {n_eff} efficacy supplements.")[:160]
     url = f"{BASE}/fda-approvals/{yr}"
     rows = []
     for m, v in month_caches:
@@ -221,7 +225,7 @@ def year_page(yr, month_caches, td, tpl):
                        for x in new)
     trows = "".join(f"<tr><td>{esc(k)}</td><td>{v}</td></tr>" for k, v in types.most_common())
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "url": url, "mainEntity": [
-        {"@type": "Question", "name": f"How many drugs did the FDA approve in {yr}?",
+        {"@type": "Question", "name": f"How many FDA approvals were there in {yr}?",
          "acceptedAnswer": {"@type": "Answer", "text": first}},
         {"@type": "Question", "name": f"How many new molecular entities did the FDA approve in {yr}?",
          "acceptedAnswer": {"@type": "Answer", "text":
