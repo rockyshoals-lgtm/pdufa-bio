@@ -262,10 +262,15 @@ def main():
                     f'{esc(r["fda_record"] or "FDA record")}</a>' for r in rec if r.get("fda_url"))
         + '. The full list, with every letter: <a href="/fda-approval-letters">FDA approval letters</a>.</div>')
     if enough:
+        # 2026-12-24 (SEO thread): AI answers to "what percentage of drugs are approved on their PDUFA date" quote a
+        # share; the counts now carry theirs. Shares of these decisions' timing only: approvals and CRLs alike, not a rate
+        # of approval, and nothing about any future decision.
+        _pc = lambda k: f"{100 * k / n:.0f}%"
         headline = (f"Of the <b>{n}</b> {a.year} FDA decisions in this archive whose outcome and "
-                    f"dates we have checked against a primary source, <b>{len(early)}</b> came "
-                    f"<b>before</b> the PDUFA goal date, <b>{len(onday)}</b> landed on it, and "
-                    f"<b>{len(late)}</b> came after.")
+                    f"dates we have checked against a primary source, <b>{len(early)}</b> ({_pc(len(early))}) came "
+                    f"<b>before</b> the PDUFA goal date, <b>{len(onday)}</b> ({_pc(len(onday))}) landed on it, and "
+                    f"<b>{len(late)}</b> ({_pc(len(late))}) came after. The shares are of decision timing, approvals and "
+                    f"Complete Response Letters together, not of approvals.")
     else:
         headline = (f"This archive currently holds <b>{n}</b> {a.year} decision"
                     f"{'s' if n != 1 else ''} whose outcome and dates are both backed by a "
