@@ -157,6 +157,15 @@ def main():
         rows = [x for x in rows if x["id"] != MGNX["id"]]
         n += 1
         print(f"  {MGNX['id']}: removed (company stopped the program {MGNX['date']})")
+    # The removed row was /drug/lorigerlimab's only row, so that page leaves the build; its address goes to the
+    # company hub (59 such /drug -> /ticker redirects already), never to a 404.
+    vp = os.path.join(HERE, "pdufa_site_src", "vercel.json")
+    vj = json.load(io.open(vp, encoding="utf-8"))
+    if not any(x.get("source") == "/drug/lorigerlimab" for x in vj.get("redirects", [])):
+        vj["redirects"].append({"source": "/drug/lorigerlimab", "destination": "/ticker/MGNX", "permanent": True})
+        if not dry:
+            io.open(vp, "w", encoding="utf-8").write(json.dumps(vj, indent=1, ensure_ascii=False))
+        print("  /drug/lorigerlimab -> /ticker/MGNX redirect")
     have = {(e.get("page"), e.get("was")) for e in corr["entries"]}
     nc = 0
     for c in CORRS:

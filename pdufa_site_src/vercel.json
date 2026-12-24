@@ -5136,6 +5136,11 @@
    "source": "/pdufa/CMPS",
    "destination": "/pdufa/CMPS-comp360-trd",
    "permanent": true
+  },
+  {
+   "source": "/drug/lorigerlimab",
+   "destination": "/ticker/MGNX",
+   "permanent": true
   }
  ],
  "headers": [
