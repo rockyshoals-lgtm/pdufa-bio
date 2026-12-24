@@ -151,8 +151,9 @@ def next_caveat(nxt):
             txt = str((r.get("_d") or {}).get("sponsor_caveat_cal") or "")
             if re.search(r"\bextend", txt, re.I):
                 who = str(r.get("company") or nxt[1]).split()[0]
-                return (f'<span data-fresh-caveat style="color:var(--mut2)"> ({html.escape(who)} expects this date to '
-                        f'be extended)</span>')
+                # "flagged an extension", not "expects": several pages ban forecast words in their own text
+                # (tests/test_fda_approval_weekdays.py), and the stamp is on every page
+                return f'<span data-fresh-caveat style="color:var(--mut2)"> ({html.escape(who)} has flagged an extension of this date)</span>'
     return ""
 
 

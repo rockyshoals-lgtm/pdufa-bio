@@ -184,10 +184,12 @@ def tag_home(rows, tags):
     out = _HOME_OLD.sub("", doc)
     byurl = {str(r.get("url") or ""): r for r in rows}
     for url, (rid, txt) in tags.items():
-        rx = re.compile(r'(<a class="row" href="' + re.escape(url) + r'"[^>]*>.*?<span class="dg">.*?</span>)', re.S)
+        # last child of the card's middle column, which closes just before the sparkline: the .dg line must stay followed
+        # by its own </span> or the application-type line (tests/test_open_dates_visible.py)
+        rx = re.compile(r'(<a class="row" href="' + re.escape(url) + r'"[^>]*>(?:(?!</a>).)*?)(</span><svg class="spk")', re.S)
         out = rx.sub(lambda m: m.group(1) + f'<span class="scav">{CB}{_html.escape(rid)}{CE}'
-                     f'<span style="display:block;margin-top:2px;color:#f0c86a;font-size:11.5px">{_html.escape(txt)}</span></span>',
-                     out, count=1)
+                     f'<span style="display:block;margin-top:2px;color:#f0c86a;font-size:11.5px">{_html.escape(txt)}</span></span>'
+                     + m.group(2), out, count=1)
         r = byurl.get(url) or {}
         d, tk = str(r.get("d") or ""), str(r.get("t") or "").upper()
         if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) and tk:
