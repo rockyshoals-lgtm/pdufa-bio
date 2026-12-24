@@ -106,6 +106,16 @@ def when_of(r):
     "Q4 2027 ... That date is ." for rows guided only to a year or a half-year ("expected in 2027", "2H 2027"):
     pretty() had no year case and the precision phrase had no year entry."""
     dp = r.get("dp") or "day"
+    if dp == "day":
+        # 2026-12-24 (upkeep red team, ORGO and COGT): a stated day the sponsor itself expects to be extended is not
+        # "a confirmed date"; say so in the sponsor's terms (inject_sponsor_caveat.date_caveat, tied to this date).
+        try:
+            from inject_sponsor_caveat import date_caveat
+            note = date_caveat(r)
+        except Exception:
+            note = ""
+        if note:
+            return pretty(r["d"], dp), f"the last one stated, and {note}"
     if dp != "year":
         return pretty(r["d"], dp), {"day": "a confirmed date", "month": "known to the month only",
                                     "quarter": "known to the quarter only"}.get(dp, "known to the quarter only")

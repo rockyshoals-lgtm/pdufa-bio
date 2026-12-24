@@ -9314,8 +9314,8 @@
    "verdict": "FIXED",
    "source": "https://www.sec.gov/Archives/edgar/data/1661181/000119312526449888/orgo-20260930.htm",
    "by": "manual",
-   "note": "Organogenesis 10-Q filed Nov 5, 2026 (Amnuvx, formerly ReNu): FDA pre-license inspection of Norwood found 18 items requiring remediation; 'Accordingly, the PDUFA target action date is expected to be extended from April 24, 2027.' No new date given; the row keeps Apr 24, 2027 with the company's words on the page and calendar (read 2026-12-24).",
-   "sig": "0eec626425e7c291"
+   "note": "Organogenesis 10-Q filed Nov 5, 2026 (Amnuvx, formerly ReNu): FDA pre-license inspection of Norwood found 18 items requiring remediation; 'Accordingly, the PDUFA target action date is expected to be extended from April 24, 2027.' No new date given; the row keeps Apr 24, 2027 with the company's words. Row renamed Amnuvx (formerly ReNu) 2026-12-24 (read 2026-12-24).",
+   "sig": "1377d436abad7c14"
   },
   "pdufa_nicxf_2027-04-30": {
    "checked": "2026-12-24",
