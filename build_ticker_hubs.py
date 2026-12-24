@@ -398,6 +398,17 @@ def _listing():
     return {k: v for k, v in d.items() if not k.startswith('_') and isinstance(v, dict) and v.get('current')}
 
 
+def _status():
+    """{ticker: {"items": [...]}}: sourced program status lines (ticker_status.json, 2026-12-24). /ticker/CABA said only
+    "no upcoming catalyst on file" after Cabaletta withdrew its rese-cel guidance and the FDA placed a clinical hold;
+    the hub now states both, each linking the company's filing."""
+    try:
+        d = json.load(open(os.path.join(HERE, 'ticker_status.json'), encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+    return {k: v for k, v in d.items() if not k.startswith('_') and isinstance(v, dict) and v.get('items')}
+
+
 _ANN = None
 
 
@@ -497,6 +508,12 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
             line += ' ' + ctx + (f' (<a href="{esc(cu)}" rel="nofollow noopener">release</a>)'
                                  if cu.startswith('https://') else '') + '.'
         out.append(f'<p class="sub" data-listing="{esc(lst["current"])}">{line}</p>')
+    for it in sorted((_status().get(tk) or {}).get('items', []), key=lambda x: x.get('date') or '', reverse=True):
+        u = str(it.get('url') or '')
+        if not (it.get('date') and it.get('text') and u.startswith('https://')):
+            continue
+        out.append(f'<p class="sub" data-status="{esc(it["date"])}"><b>{pretty(it["date"])}:</b> {esc(it["text"])} '
+                   f'(<a href="{esc(u)}" rel="nofollow noopener">{esc(it.get("label") or "filing")}</a>)</p>')
 
     # Upcoming — driven by the CURRENT SLATE, not the /pdufa slug directories.
     # The slug dirs are stale static pages: a swept/decided catalyst (e.g. MRK-keytruda, approved

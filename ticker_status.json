@@ -1,0 +1,19 @@
+{
+ "_note": "Sourced program status lines for ticker hubs (build_ticker_hubs.py), each from the company's own filing. A line says what the company disclosed, in its words, with the filing's date and link; it never predicts. Remove a line when a newer filing supersedes it.",
+ "CABA": {
+  "items": [
+   {
+    "date": "2026-12-22",
+    "text": "Cabaletta said the FDA verbally informed it that it had placed a clinical hold on its investigational new drug applications for rese-cel (resecabtagene autoleucel), including all ongoing trials in the RESET program, pending further investigation of a patient death and finalization of a risk mitigation plan; the FDA said it will send a formal hold letter within 30 days.",
+    "label": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526507402/d140504d8k.htm"
+   },
+   {
+    "date": "2026-12-14",
+    "text": "After a Grade 5 serious adverse event (a patient death) in RESET-Myositis, Cabaletta paused the RESET program and withdrew its existing guidance for rese-cel.",
+    "label": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526495254/d179503d8k.htm"
+   }
+  ]
+ }
+}
