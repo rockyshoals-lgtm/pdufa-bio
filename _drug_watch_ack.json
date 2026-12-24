@@ -281,6 +281,12 @@
    "source": "openfda:20261217",
    "reason": "Drugs@FDA BLA761145 SUPPL-40 (efficacy) on marketed DARZALEX FASPRO, approved 2026-12-17. No tracked FDA catalyst for this supplement, and no FDA notice or J&J release naming the use it adds was found as of 2026-12-23 (openFDA's label still shows the Jan 2026 indications), so there is nothing sourced to post. It may be the DARZALEX FASPRO side of the TALVEY combination that J&J announced Dec 10, which pdufa.bio already lists under JNJ.",
    "acked": "2026-12-23"
+  },
+  {
+   "slug": "daratumumab-sc",
+   "source": "openfda:20261217",
+   "reason": "Same lead as daratumumab|openfda:20261217 (acked 2026-12-23, PR 812): Drugs@FDA BLA761145 SUPPL-40 (efficacy) on marketed DARZALEX FASPRO, approved 2026-12-17, use not published by the FDA or J&J as of 2026-12-24. The openFDA token DARATUMUMAB maps to either drug page depending on the order the watcher builds them, so the same record surfaced under this slug in issue 831.",
+   "acked": "2026-12-24"
   }
  ]
 }
