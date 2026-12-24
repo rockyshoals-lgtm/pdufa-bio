@@ -2611,6 +2611,13 @@
    "now": "The answer says Yeztugo is FDA-approved (most recently on Jun 18, 2025) and has an application under FDA review for PrEP. 20 other drug pages with an approval and a pending application (Keytruda, Redemplo, Enflonsia among them) now say \"has an application under FDA review for\" in place of \"is under FDA review for\".",
    "source": "Drugs@FDA, Yeztugo (NDA 220018 and 220020) approval of Jun 18, 2025; Gilead Q3 2026 10-Q (pending PrEP application, goal date Feb 2, 2027).",
    "date": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/AMRX-2025-09-04",
+   "was": "A decision page dated September 4, 2025 that gave that day as the FDA's decision date, measured the share move on the September 4 close, before the news came out, and called itself verified against Drugs@FDA ANDA 077953 with an action date of September 11, 2025.",
+   "now": "Amneal announced the FDA's approval of its risperidone extended-release injectable suspension, a generic of Risperdal Consta, at 4:01 PM ET on September 4, 2025, after the US close. The decision now has its page on September 5, the first day Amneal's shares traded on the news, its decision-day move is measured on September 5, and it no longer cites Drugs@FDA ANDA 077953 (an action on September 11, 2025) as its verification, since nothing ties that record to this approval. The release gives no FDA action day, so the page gives none. The page is retired and redirects to /fda-decision/AMRX-2025-09-05.",
+   "source": "https://www.nasdaq.com/press-release/amneal-receives-us-fda-approval-risperidone-extended-release-injectable-suspension"
   }
  ],
  "legacy": [

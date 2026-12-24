@@ -348,6 +348,14 @@
   "record": "ANDA 218256",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218256"
  },
+ "AMRX-2025-09-05": {
+  "checked": "2026-12-24",
+  "name": "Risperidone extended-release injectable suspension (Amneal)",
+  "reason": "the FDA's action day is not stated: Amneal's release of September 4, 2025 does not give it or the application number",
+  "terms": [
+   "risperidone"
+  ]
+ },
  "AMRX-2025-12-23": {
   "basis": "OMW 2026-12-24: FDA approval letter read directly (signed 12/19/2025 5:06 PM)",
   "checked": "2026-12-24",
