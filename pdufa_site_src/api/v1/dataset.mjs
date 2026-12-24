@@ -37296,44 +37296,6 @@ export default [
   }
  },
  {
-  "id": "readout_caba_2027-12-31",
-  "t": "CABA",
-  "company": "Cabaletta Bio, Inc.",
-  "d": "2027-12-31",
-  "dp": "year",
-  "name": "rese-cel (resecabtagene autoleucel, CD19-CAR T) RESET-Myositis registrational cohort\u2026",
-  "type": "Readout",
-  "ta": "Immunology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000046/caba-ex99_1.htm",
-  "ua": "2026-11-26T23:19:37Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "adult dermatomyositis and antisynthetase syndrome",
-   "market_cap_usd": null,
-   "program": "rese-cel (resecabtagene autoleucel, CD19-CAR T)",
-   "trial": "RESET-Myositis registrational cohort",
-   "guided_precision": "half",
-   "guided_window": "2027-H2",
-   "guided_label": "second half of 2027",
-   "guided_form": "8-K",
-   "guided_filed": "2026-11-05",
-   "guidance_text": "is expected to deliver topline results in the second half of 2027",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000046/caba-ex99_1.htm",
-   "source": "company guidance (SEC filing)",
-   "readout_described": "registrational adult topline results",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Cabaletta EX-99.1 (2026-11-05): 'The registrational, 17-patient dermatomyositis (DM) and antisynthetase syndrome (ASyS) cohort, which incorporates an outpatient dosing option, is expected to deliver topline results in the second half of 2027...' Quote verbatim; headline matches.",
-   "date_history": [
-    {
-     "date": "2027-12-31",
-     "note": "created 2026-11-26 from the company's own statement (8-K 2026-11-05)"
-    }
-   ],
-   "ta_basis": "Sponsor SEC filing: indication stated as adult dermatomyositis and antisynthetase syndrome"
-  }
- },
- {
   "id": "readout_edit_2027-03-31",
   "t": "EDIT",
   "company": "Editas Medicine, Inc.",
