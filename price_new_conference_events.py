@@ -49,7 +49,8 @@ def series(tk):
             else: break
     return tk, None
 
-SHARE_TAGS = ['EntityCommonStockSharesOutstanding', 'CommonStockSharesOutstanding', 'CommonStockSharesIssued']
+# 2026-12-24: shares issued is not shares outstanding (treasury shares); see rebuild_conference_study.py
+SHARE_TAGS = ['EntityCommonStockSharesOutstanding', 'CommonStockSharesOutstanding']
 def shares(tk, t2c):
     cik = t2c.get(tk)
     if not cik: return tk, None
