@@ -2347,6 +2347,15 @@
   "record": "STN 125577/691",
   "source_url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-supplement-noteworthy-approvals"
  },
+ "TAK-2026-12-21": {
+  "checked": "2026-12-23",
+  "name": "ENTYVIO (vedolizumab), intravenous, pediatric",
+  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
+  "terms": [
+   "ENTYVIO",
+   "vedolizumab"
+  ]
+ },
  "TEVA-2025-08-06": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",

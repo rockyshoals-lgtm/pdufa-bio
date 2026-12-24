@@ -16,7 +16,12 @@
 "ACIU": 3,
 "ACRS": 3,
 "ACRV": 3,
-"ACTU": 3
+"ACTU": 3,
+"ADAG": 1,
+"ADCT": 1,
+"ADMA": 1,
+"AGEN": 1,
+"AGIO": 1
 },
 "held": {},
 "meetings": [

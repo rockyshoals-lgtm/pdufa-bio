@@ -4027,3 +4027,4 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-23 12:22 ET,3a481b3697d2456e0477b9c4add704667c7aa28c,pdufa_vera_2027-05-03,VERA,"TRUTAKNA (atacicept-vymj) - IgA nephropathy full approval (sBLA, priority review)",row,,entered,,Upcoming
 2026-12-23 19:13 ET,b35998177663613882880dcfeafec99a2f005832,pdufa_bhvn_2027-03-31,BHVN,VYGLXIA (troriluzole) - spinocerebellar ataxia (NDA resubmission),row,,entered,,Upcoming
 2026-12-23 19:13 ET,b35998177663613882880dcfeafec99a2f005832,pdufa_cmps_2027-07-04,CMPS,"COMP360 (psilocybin) - treatment-resistant depression (NDA, priority review)",row,,entered,,Upcoming
+2026-12-23 21:36 ET,18a02e4329aa40e688f3baf88f44b6b3c513475f,pdufa_tak_2027-03-31_entyvio_peds,TAK,ENTYVIO IV (vedolizumab) - pediatric ulcerative colitis and Crohn's disease,row,,entered,,Decided
