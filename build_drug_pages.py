@@ -755,6 +755,16 @@ def main():
         # page. The parenthetical stays in the DISPLAY name -- and the form whose parenthetical
         # looks like a generic (has lowercase) beats a bare name, because "Brand (generic)" is the
         # form both searchers and the FDA use.
+        # 2026-12-24 (OMW): a dosing schedule in brackets names one product of the drug, not the drug.
+        # /drug/lenacapavir was titled "lenacapavir (once-yearly intramuscular)", taken from a trial-readout row, while
+        # the page also carries the Jun 18, 2025 Yeztugo approval (twice-yearly injection) and the once-weekly oral
+        # Yeztugo application with a Feb 2, 2027 goal date (Gilead release, June 15, 2026), so it said the FDA approved
+        # "lenacapavir (once-yearly intramuscular)" and that the once-yearly injection was under review. Such a name
+        # is shown as the bare drug name.
+        _sched = lambda s: bool(re.search(r"\((?:[^)]*\b)?(?:once|twice|three times)[- ](?:a[- ])?(?:daily|weekly|monthly|"
+                                          r"yearly|annually|day|week|month|year)\b[^)]*\)", s, re.I))
+        if _sched(name):
+            name = re.split(r"\s*\(", name)[0].strip()
         slug = slugify(re.split(r"\s*\(", name)[0])
         if not slug:
             continue
