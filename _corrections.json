@@ -2401,6 +2401,34 @@
    "now": "The FDA approved it on December 11, 2025, per its letter for NDA 219884; it was announced on December 12, 2025 (Acadia release; no time printed). The page now gives both days.",
    "source": "FDA letter, NDA 219884 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219884Orig1s000ltr.pdf)",
    "date": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/JNJ-2025-09-29",
+   "was": "Its indication read \"Severe plaque psoriasis (PsO)\".",
+   "now": "It reads \"Children 6 and older weighing at least 40 kg: moderate-to-severe plaque psoriasis and active psoriatic arthritis\". The FDA's letter for BLA 761061 S-028 and S-029 extends Tremfya to pediatric patients 6 years and older who weigh at least 40 kg, for plaque psoriasis and psoriatic arthritis.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761061Orig1s028s029ltr.pdf"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/TEVA-2025-05-05",
+   "was": "Its indication read \"Adults and pediatric psoriatic arthritis and plaque psoriasis\".",
+   "now": "It reads \"Interchangeable with Stelara: plaque psoriasis and psoriatic arthritis (adults and children 6 and older), Crohn's disease and ulcerative colitis (adults)\". The April 30, 2025 action made Selarsdi interchangeable with Stelara for all of Stelara's presentations and indications, as Teva and Alvotech announced on May 5, 2025.",
+   "source": "https://investors.alvotech.com/news-releases/news-release-details/teva-and-alvotech-announce-fda-approval-interchangeability"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/ANIP-2025-01-02",
+   "was": "Its indication read \"(RLD) Motegrity Biosimilar\".",
+   "now": "It reads \"Chronic idiopathic constipation in adults (generic of Motegrity)\". Prucalopride tablets (ANDA 218492) are a generic of Motegrity, which treats chronic idiopathic constipation in adults; a generic drug is not a biosimilar.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218492Orig1s000TAltr.pdf"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/ALVO-2025-05-05",
+   "was": "Its indication read \"Adults and pediatric psoriatic arthritis and plaque psoriasis\".",
+   "now": "It reads \"Interchangeable with Stelara: plaque psoriasis and psoriatic arthritis (adults and children 6 and older), Crohn's disease and ulcerative colitis (adults)\". The April 30, 2025 action made Selarsdi interchangeable with Stelara for all of Stelara's presentations and indications, as Teva and Alvotech announced on May 5, 2025.",
+   "source": "https://investors.alvotech.com/news-releases/news-release-details/teva-and-alvotech-announce-fda-approval-interchangeability"
   }
  ],
  "legacy": [
