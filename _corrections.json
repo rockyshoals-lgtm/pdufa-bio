@@ -1869,6 +1869,83 @@
    "now": "Dated the first quarter of 2027 (quarter precision), quoting the December 14 prospectus supplement.",
    "source": "https://www.sec.gov/Archives/edgar/data/1412486/000149315226056701/form424b5.htm",
    "date": "2026-12-23"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/ticker/AXGN",
+   "was": "The decision history listed the Avance Nerve Graft approval: \"Dec 3, 2025 (announced Dec 4, 2025)\".",
+   "now": "Axogen announced the approval on December 3, 2025, after the close, the same day the FDA acted. December 4 is the first trading day after the release, which keys the decision page.",
+   "source": "https://www.pdufa.bio/fda-decision/AXGN-2025-12-04"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/ticker/GSK",
+   "was": "The decision history listed the Penmenvy approval: \"Feb 14, 2025 (announced Feb 18, 2025)\".",
+   "now": "GSK announced the approval on Saturday, February 15, 2025. February 18 is the first US trading day after it (February 17 was a market holiday).",
+   "source": "https://www.pdufa.bio/fda-decision/GSK-2025-02-18"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/ticker/INCY",
+   "was": "The decision history listed the Niktimvo vials approval: \"Jan 16, 2025 (announced; no public FDA record of the day)\".",
+   "now": "The approval was announced on January 15, 2025, after the close; the FDA's action day is not on a public FDA record. January 16 is the first trading day after the release.",
+   "source": "https://www.pdufa.bio/fda-decision/INCY-2025-01-16"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/ticker/SNDX",
+   "was": "The decision history listed the Niktimvo vials approval: \"Jan 16, 2025 (announced; no public FDA record of the day)\".",
+   "now": "The approval was announced on January 15, 2025, after the close; the FDA's action day is not on a public FDA record. January 16 is the first trading day after the release.",
+   "source": "https://www.pdufa.bio/fda-decision/SNDX-2025-01-16"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/ticker/NVAX",
+   "was": "The decision history listed the NUVAXOVID approval: \"May 16, 2025 (announced May 19, 2025)\".",
+   "now": "Novavax disclosed the approval in an 8-K on May 16, 2025, the FDA's action day; its press release followed on May 19.",
+   "source": "https://www.pdufa.bio/fda-decision/NVAX-2025-05-19"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/ticker/REGN",
+   "was": "The decision history listed the EYLEA HD extended-dosing Complete Response Letter: \"Apr 17, 2025 (announced Apr 21, 2025)\".",
+   "now": "Regeneron announced the letter on April 18, 2025, Good Friday, when US markets were closed. April 21 is the first trading day after it.",
+   "source": "https://www.pdufa.bio/fda-decision/REGN-2025-04-21"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/ticker/RHHBY",
+   "was": "The decision history listed the Gazyva lupus nephritis approval: \"Oct 17, 2025 (announced Oct 20, 2025)\".",
+   "now": "Roche announced the approval on Sunday, October 19, 2025. October 20 is the first trading day after it.",
+   "source": "https://www.pdufa.bio/fda-decision/RHHBY-2025-10-20"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/ticker/RYTM",
+   "was": "The decision history listed the IMCIVREE approval: \"Mar 19, 2026 (announced Mar 20, 2026)\".",
+   "now": "Rhythm announced the approval on March 19, 2026, after the close, the same day the FDA acted. March 20 is the first trading day after the release.",
+   "source": "https://www.pdufa.bio/fda-decision/RYTM-2026-03-20"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/axatilimab",
+   "was": "The Niktimvo vials approval was listed as \"FDA decision · Jan 16, 2025\".",
+   "now": "January 16, 2025 is the first trading day after Incyte and Syndax announced the approval on January 15, after the close; the FDA's action day is not on a public FDA record. The row now reads \"announced Jan 15, 2025\".",
+   "source": "https://www.pdufa.bio/fda-decision/INCY-2025-01-16"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/joenja",
+   "was": "The pediatric Complete Response Letter was listed as \"FDA decision · Feb 1, 2026\", as if the FDA acted that day.",
+   "now": "February 1, 2026 is the day Pharming announced the letter; its release does not give the FDA's action day and the letter is not in the FDA's public file. The row now reads \"announced Feb 1, 2026\".",
+   "source": "https://www.pdufa.bio/fda-decision/PHAR-2026-02-02"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/leniolisib",
+   "was": "The pediatric Complete Response Letter was listed as \"FDA decision · Feb 1, 2026\", as if the FDA acted that day.",
+   "now": "February 1, 2026 is the day Pharming announced the letter; its release does not give the FDA's action day and the letter is not in the FDA's public file. The row now reads \"announced Feb 1, 2026\".",
+   "source": "https://www.pdufa.bio/fda-decision/PHAR-2026-02-02"
   }
  ],
  "legacy": [
