@@ -2110,50 +2110,50 @@
   },
   {
    "page": "/drug",
-   "was": "103 more drug pages titled and opened their latest FDA action as \"Approved\", or stated a use, where Drugs@FDA lists that action as an efficacy supplement to an existing approval (among them afrezza, camzyos, eylea-hd, gazyva, imfinzi and tremfya).",
-   "now": "Those pages say \"The FDA approved a supplemental application for ... on <day>\", with no use, since Drugs@FDA does not say what each supplement added, and their titles say \"Supplement Approved\". 23 pages where Drugs@FDA lists a later approval the page does not yet hold (among them Truqap, Sep 16, 2026, and Fabhalta, Jul 16, 2026) now say so.",
+   "was": "92 more drug pages titled and opened their latest FDA action as \"Approved\", or stated a use, where Drugs@FDA lists that action as an efficacy supplement to an existing approval (among them afrezza, camzyos, eylea-hd, gazyva, imfinzi and tremfya).",
+   "now": "Those pages say \"The FDA approved a supplemental application for ... on <day>\", with no use, since Drugs@FDA does not say what each supplement added, and their titles say \"Supplement Approved\". 21 pages where Drugs@FDA lists a later approval the page does not yet hold (among them Truqap, Sep 16, 2026, and Fabhalta, Jul 16, 2026) now say so.",
    "source": "Drugs@FDA approval records (application, submission type and number) for each page's approval date.",
    "date": "2026-12-24"
   },
   {
    "page": "/drug/vyvgart",
    "was": "Said the FDA's approval of VYVGART was announced on May 8, 2026 and that the FDA's action day was not yet on a public FDA record.",
-   "now": "Says the FDA approved a supplemental application for VYVGART on May 8, 2026.",
+   "now": "Says the FDA approved a supplemental application for VYVGART on May 8, 2026, in the opening, title, description and questions.",
    "source": "Drugs@FDA: BLA 761195 S-016 (efficacy supplement, approved May 8, 2026).",
    "date": "2026-12-24"
   },
   {
    "page": "/drug/enhertu",
    "was": "Said the FDA's approval of Enhertu was announced on May 15, 2026 and that the FDA's action day was not yet on a public FDA record.",
-   "now": "Says the FDA approved a supplemental application for Enhertu on May 15, 2026.",
+   "now": "Says the FDA approved a supplemental application for Enhertu on May 15, 2026, in the opening, title, description and questions.",
    "source": "Drugs@FDA: BLA 761139 S-041 and S-043 (efficacy supplements, approved May 15, 2026).",
    "date": "2026-12-24"
   },
   {
    "page": "/drug/ranibizumab",
    "was": "The description said the FDA approved ranibizumab (Susvimo Port Delivery) on May 22, 2025.",
-   "now": "States the FDA's own day, May 21, 2025, for the supplemental application.",
+   "now": "States the FDA's own day, May 21, 2025, for the supplemental application, in the opening, title, description and questions.",
    "source": "Drugs@FDA: BLA 761197 S-007 (Susvimo, efficacy supplement, approved May 21, 2025).",
    "date": "2026-12-24"
   },
   {
    "page": "/drug/mirikizumab",
-   "was": "The description said the FDA approved mirikizumab on October 27, 2025.",
-   "now": "Removed. Drugs@FDA lists no approval of Omvoh (mirikizumab-mrkz) on or near that day; its 2025 approvals on file are dated January 15, 2025.",
-   "source": "Drugs@FDA: BLA 761279 approval records on file.",
+   "was": "The description and the page's questions said the FDA approved mirikizumab on October 27, 2025.",
+   "now": "Removed. The FDA's action behind that date is a labeling supplement for Omvoh (mirikizumab-mrkz), approved October 23, 2025 with letters dated October 27, 2025, not a new approval of the drug. The page's questions now say so and cite the efficacy supplements approved January 15, 2025.",
+   "source": "Drugs@FDA: BLA 761279, labeling supplement approved October 23, 2025 (letters dated October 27, 2025) and efficacy supplements approved January 15, 2025.",
    "date": "2026-12-24"
   },
   {
    "page": "/drug/omvoh",
-   "was": "The page's title, opening and description stated an FDA approval of Omvoh (mirikizumab-mrkz) on October 27, 2025.",
-   "now": "Removed. Drugs@FDA lists no approval of Omvoh on or near that day; its 2025 approvals on file are dated January 15, 2025.",
-   "source": "Drugs@FDA: BLA 761279 approval records on file.",
+   "was": "The page's title, opening, description and questions stated an FDA approval of Omvoh (mirikizumab-mrkz) on October 27, 2025.",
+   "now": "Removed. The FDA's action behind that date is a labeling supplement for Omvoh (mirikizumab-mrkz), approved October 23, 2025 with letters dated October 27, 2025, not a new approval of the drug. The page's questions now say so and cite the efficacy supplements approved January 15, 2025.",
+   "source": "Drugs@FDA: BLA 761279, labeling supplement approved October 23, 2025 (letters dated October 27, 2025) and efficacy supplements approved January 15, 2025.",
    "date": "2026-12-24"
   },
   {
    "page": "/drug/axatilimab",
-   "was": "The description said \"FDA approval announced January 15, 2025\" for Niktimvo (axatilimab-csfr).",
-   "now": "Removed. The January 15, 2025 action added 9 mg and 22 mg vials; Niktimvo was first approved August 14, 2024.",
+   "was": "The description said \"FDA approval announced January 15, 2025\" for Niktimvo (axatilimab-csfr), and the page's questions said the FDA approved it that day.",
+   "now": "Removed. The January 15, 2025 action added 9 mg and 22 mg vials; Niktimvo was first approved August 14, 2024. The questions now say so.",
    "source": "Incyte and Syndax release of January 15, 2025 (9 mg and 22 mg vials), cited on the decision page; Drugs@FDA lists Niktimvo's original approval on August 14, 2024.",
    "date": "2026-12-24"
   },
@@ -2173,8 +2173,8 @@
   },
   {
    "page": "/drug/revumenib",
-   "was": "The page and its description named the drug \"revumenib (pre-emptive therapy)\", the use studied in a trial.",
-   "now": "Names it Revuforj (revumenib), the brand on its FDA approval.",
+   "was": "The title, opening and description named the drug \"revumenib (pre-emptive therapy)\", the use studied in a trial.",
+   "now": "The title, opening and description name it Revuforj (revumenib), the brand on its FDA approval. The page's heading and record rows keep the name of the tracked program.",
    "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib).",
    "date": "2026-12-24"
   }

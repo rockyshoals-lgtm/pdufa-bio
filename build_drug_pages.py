@@ -446,6 +446,20 @@ _AP_FIRST_SKIP = {"axatilimab", "ruxolitinib"}
 # 2024, predates the Drugs@FDA file. Omvoh (mirikizumab): our record's Oct 27, 2025 approval has no FDA action behind
 # it (PR 862 red team read Drugs@FDA; its 2025 approvals on file are dated Jan 15, 2025).
 _AP_DATE_NOT_THE_DRUG = {"axatilimab", "mirikizumab", "omvoh"}
+# pages whose date moves to the FDA's own day (each with a /corrections entry). Other pages whose record sits a few days
+# off Drugs@FDA keep their date until the decision pages move with them (OMW thread), so the two never disagree.
+_DFA_DATE_ALIGN = {"ranibizumab", "vyvgart", "enhertu"}
+# what the questions on those pages say instead of an approval on the record's date
+_AP_DATE_NOTE = {
+    "axatilimab": ("Niktimvo (axatilimab-csfr) was first approved on August 14, 2024. The January 15, 2025 action on "
+                   "record below added 9 mg and 22 mg vials; it was not a new approval of the drug."),
+    "omvoh": ("Drugs@FDA lists efficacy supplements for Omvoh (mirikizumab-mrkz) approved on January 15, 2025. The "
+              "October 27, 2025 date on record below is the date of the FDA's letters for a labeling supplement "
+              "approved on October 23, 2025, not a new approval of the drug."),
+}
+_AP_DATE_NOTE["mirikizumab"] = _AP_DATE_NOTE["omvoh"]
+# pages left as they are: /drug/brepocitinib's sponsor line comes from a dataset row the OMW thread is fixing
+_DFA_LEAVE = {"brepocitinib"}
 
 
 
@@ -475,8 +489,12 @@ def dfa_match(day, names):
     T = set()
     for n in names:
         T |= _dfa_toks(n)
+    # a match on the molecule alone counts only where the page names no brand of its own: /drug/rybelsus matched
+    # Ozempic's supplement (both semaglutide, one day) and read "as Ozempic" (PR 862 red team, third pass)
+    _out = {t for t in _dfa_toks(re.sub(r"\([^)]*\)", " ", str(names[0] if names else ""))) if not re.search(r"\d", t)}
     same = [it for it in _DFA if it["date"] == str(day)[:10]
-            and (_dfa_toks(it.get("brand")) | _dfa_toks(it.get("generic"))) & T]
+            and ((_dfa_toks(it.get("brand")) & T)
+                 or (_dfa_toks(it.get("generic")) & T and _out <= _dfa_toks(it.get("generic"))))]
     if not same:
         return None, None, None
     same.sort(key=lambda it: (not (_dfa_toks(it.get("brand")) & T), it.get("kind") != "efficacy supplement"))
@@ -1027,11 +1045,11 @@ def main():
         _dfa_it, _dfa_first, _dfa_later = (None, None, None)
         _dfa_names = [name, slug.replace("-", " "), str(d.get("brand_alias") or ""),
                       str((d.get("marketed_as") or ("", ""))[0])]
-        if dec0 is not None and dec0[1] == "Approved" and dec0[2] == "sourced":
+        if dec0 is not None and dec0[1] == "Approved" and dec0[2] == "sourced" and slug not in _DFA_LEAVE:
             _dfa_it, _dfa_first, _dfa_later = dfa_match(dec0[0], _dfa_names)
             if _dfa_it is not None and dec0[3]:
                 dec0 = (dec0[0], dec0[1], dec0[2], False, dec0[4])   # the announcement day is the FDA's own day
-            if _dfa_it is None:
+            if _dfa_it is None and slug in _DFA_DATE_ALIGN:
                 # 2026-12-24 (PR 862 red team): the FDA's own day, where our record is a day off or holds only the
                 # announcement. Drugs@FDA lists Susvimo on May 21, 2025 (our record: May 22); VYVGART on May 8 and
                 # Enhertu on May 15, 2026, whose pages said the action day was not on a public record. A match on a
@@ -1043,6 +1061,9 @@ def main():
                         _dfa_it, _dfa_first, _dfa_later = _it
                         dec0 = (_dfa_it["date"], dec0[1], dec0[2], False, dec0[4])
                         break
+        # the decision whose FDA day Drugs@FDA settled (VYVGART's announcement is the FDA's day; Susvimo's is a day earlier):
+        # the questions below say the same day
+        _fda_day = {dec0[4]: dec0[0]} if (dec0 is not None and _dfa_it is not None and slug in _DFA_DATE_ALIGN) else {}
         if dec0 is not None and slug in _AP_DATE_NOT_THE_DRUG:
             dec0 = None
         _exp = dfa_expanded(_dfa_it, _dfa_first)
@@ -1351,10 +1372,16 @@ def main():
                       f"{'s are' if n_dec != 1 else ' is'} on record below.")
         dec_rows = [r for r in rs if _isfda(r) and arch.get(_dkey(r)) in ("Approved", "CRL")]
         q2 = f"What happened at {name}'s most recent FDA decision?"
-        if dec_rows:
+        if dec_rows and slug in _AP_DATE_NOTE:
+            a2 = _AP_DATE_NOTE[slug]
+        elif dec_rows:
             last = max(dec_rows, key=_dday)
             oc = arch.get(_dkey(last))
-            if ann_only(*_dkey(last)) and _dkey(last) not in FAD:
+            if _dkey(last) in _fda_day:
+                a2 = (f"On {pretty(_fda_day[_dkey(last)])} the FDA "
+                      + ("approved the application" if oc == "Approved" else "issued a Complete Response Letter")
+                      + f", per Drugs@FDA. The decision page carries the source document" + _px_tail(_dkey(last)))
+            elif ann_only(*_dkey(last)) and _dkey(last) not in FAD:
                 a2 = (("The FDA's approval of the application" if oc == "Approved"
                        else "A Complete Response Letter") +
                       f" was announced on {pretty(ann_day(*_dkey(last)))}; the FDA's action day is not yet on a public "
@@ -1394,14 +1421,17 @@ def main():
                        + (f" ({', '.join(tks)})" if tks else "") + "."))
         if dec_rows:
             appr = [r for r in dec_rows if arch.get(_dkey(r)) == "Approved"]
-            if appr:
+            if appr and slug in _AP_DATE_NOTE:
+                a5 = "Yes. " + _AP_DATE_NOTE[slug]
+            elif appr:
                 ad = max(appr, key=_dday)
                 kd = kind_of(*_dkey(ad))
-                _ad = pretty(FAD.get(_dkey(ad)) or (ann_day(*_dkey(ad)) if ann_only(*_dkey(ad)) else _dday(ad)))
+                _ad = pretty(_fda_day.get(_dkey(ad)) or FAD.get(_dkey(ad))
+                             or (ann_day(*_dkey(ad)) if ann_only(*_dkey(ad)) else _dday(ad)))
                 a5 = ((f"Yes. The FDA's approval of an application for {name} was announced on {_ad}; the "
                        f"decision page linked above carries the announcement. The FDA's action day is not yet "
                        f"on a public FDA record."
-                       if ann_only(*_dkey(ad)) and _dkey(ad) not in FAD else
+                       if ann_only(*_dkey(ad)) and _dkey(ad) not in FAD and _dkey(ad) not in _fda_day else
                        f"Yes. The FDA approved an application for {name} on "
                        f"{_ad}; the decision page linked above carries the source.")
                       if kd == "sourced" else
@@ -1546,10 +1576,12 @@ def main():
                 bn = ""
             _dn = name if _ap_combo else _ap_name     # "Revuforj (revumenib)", never "(pre-emptive therapy)"
             brand_desc = ((f"{_dn}: FDA approval announced {full_date(dec0[0])}" if dec0[3] else
-                           f"{_dn}: FDA approved a supplemental application on {full_date(dec0[0])}" if _supp_kind else
+                           (f"{_dn}: FDA approved a supplemental application for {bn} on {full_date(dec0[0])}"
+                            if bn and bn.lower() not in name.lower() else
+                            f"{_dn}: FDA approved a supplemental application on {full_date(dec0[0])}") if _supp_kind else
                            f"{_dn}: FDA approved {_ap_name} on {full_date(dec0[0])}" if _ap_combo else
                            f"{_dn}: FDA approved on {full_date(dec0[0])}")
-                          + (f" as {bn}" if bn and bn.lower() not in name.lower() else "") + ".")
+                          + (f" as {bn}" if bn and bn.lower() not in name.lower() and not _supp_kind else "") + ".")
         elif dec0 is not None and dec0[1] == "CRL":
             brand_desc = (f"{name}: a Complete Response Letter was announced {full_date(dec0[0])}." if dec0[3] else
                           f"{name}: FDA issued a Complete Response Letter on {full_date(dec0[0])}.")
