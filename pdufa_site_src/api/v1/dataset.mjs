@@ -54430,7 +54430,7 @@ export default [
   "company": "Merck & Co., Inc.",
   "d": "2026-12-17",
   "dp": "day",
-  "name": "intismeran autogene + KEYTRUDA Phase 2 INTerpath-005 interim analysis (with Moderna)",
+  "name": "intismeran autogene + KEYTRUDA, muscle-invasive urothelial cancer: Phase 2 INTerpath-005 interim analysis (with Moderna)",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -54446,7 +54446,7 @@ export default [
    "source_url": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/",
    "source": "company release",
    "readout_described": "topline / interim results",
-   "review": "Merck & Co., Inc. reported this readout on 2026-12-17: \u201cMerck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA (pembrolizumab) in Patients with Radically Resected High-Risk Muscle-Invasive Urothelial Cancer\u201d (Merck and Moderna release, Business Wire, December 17, 2026, 6:45 am EST). Per the company, \u201cmet the pre-specified interim efficacy threshold for disease-free survival (DFS)\u201d",
+   "review": "Merck & Co., Inc. reported this readout on 2026-12-17: \u201cMerck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA\u00ae (pembrolizumab) in Patients With Radically Resected High-Risk Muscle-Invasive Urothelial Cancer Met Criteria to Support Clinical Program Expansion\u201d (Merck and Moderna release, Business Wire, December 17, 2026, 6:45 am EST). Per the company, \u201cmet the pre-specified interim efficacy threshold for disease-free survival (DFS), the trial\u2019s primary endpoint\u201d",
    "reported_source_url": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/",
    "date_history": [
     {
@@ -54480,7 +54480,7 @@ export default [
    "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
    "source": "company release",
    "readout_described": "topline / interim results",
-   "review": "AstraZeneca/Alexion reported this readout on 2026-12-22: \u201cSaphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints\u201d (AstraZeneca release, published 22 December 2026 (no time printed)). Per the company, \u201cThe primary endpoint was the proportion of patients treated with Saphnelo achieving CLASI-70.\u201d",
+   "review": "AstraZeneca/Alexion reported this readout on 2026-12-22: \u201cSaphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus\u201d (AstraZeneca release, published 22 December 2026 (no time printed)). Per the company, \u201cThe primary endpoint was the proportion of patients treated with Saphnelo achieving CLASI-70 (a 70% or greater reduction from baseline in skin disease activity as measured by the Cutaneous Lupus Erythematosus Disease Area and Severity Index\u2013Activity [CLASI-A] score) at Week 24 compared with placebo.\u201d",
    "reported_source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
    "date_history": [
     {

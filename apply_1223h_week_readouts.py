@@ -53,20 +53,27 @@ MGNX_URL = ("https://www.globenewswire.com/news-release/2026/12/21/3425655/0/en/
 
 NEW = [
     dict(id="readout_mrk_2026-12-17-interpath005", t="MRK", company="Merck & Co., Inc.", d="2026-12-17",
-         name="intismeran autogene + KEYTRUDA Phase 2 INTerpath-005 interim analysis (with Moderna)", ta="Oncology",
+         name=("intismeran autogene + KEYTRUDA, muscle-invasive urothelial cancer: Phase 2 INTerpath-005 interim analysis "
+               "(with Moderna)"), ta="Oncology",
          program="intismeran autogene (V940/mRNA-4157) + KEYTRUDA (pembrolizumab)", trial="INTerpath-005 (Phase 2)",
          indication="Radically resected high-risk muscle-invasive urothelial carcinoma", url=MRK_URL,
          outcome="reported",
-         head=("Merck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA "
-               "(pembrolizumab) in Patients with Radically Resected High-Risk Muscle-Invasive Urothelial Cancer"),
-         quote="met the pre-specified interim efficacy threshold for disease-free survival (DFS)",
+         head=("Merck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA® "
+               "(pembrolizumab) in Patients With Radically Resected High-Risk Muscle-Invasive Urothelial Cancer Met "
+               "Criteria to Support Clinical Program Expansion"),
+         quote=("met the pre-specified interim efficacy threshold for disease-free survival (DFS), the trial’s primary "
+                "endpoint"),
          when="Merck and Moderna release, Business Wire, December 17, 2026, 6:45 am EST"),
     dict(id="readout_azn_2026-12-22-lavender", t="AZN", company="AstraZeneca/Alexion", d="2026-12-22",
          name="Saphnelo (anifrolumab) Phase III LAVENDER topline", ta="Immunology",
          program="Saphnelo (anifrolumab)", trial="LAVENDER (Phase III)",
          indication="Cutaneous lupus erythematosus (CLE)", url=AZN_URL, outcome="positive",
-         head="Saphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints",
-         quote="The primary endpoint was the proportion of patients treated with Saphnelo achieving CLASI-70.",
+         head=("Saphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically "
+               "significant and highly clinically meaningful results in cutaneous lupus erythematosus"),
+         quote=("The primary endpoint was the proportion of patients treated with Saphnelo achieving CLASI-70 (a 70% or "
+                "greater reduction from baseline in skin disease activity as measured by the Cutaneous Lupus "
+                "Erythematosus Disease Area and Severity Index–Activity [CLASI-A] score) at Week 24 compared with "
+                "placebo."),
          when="AstraZeneca release, published 22 December 2026 (no time printed)"),
 ]
 
@@ -101,8 +108,15 @@ def main():
     n = 0
     for f in NEW:
         review = f"{f['company']} reported this readout on {f['d']}: “{f['head']}” ({f['when']}). Per the company, “{f['quote']}”"
+        summ = review if review.endswith(".”") else review + "."
         if f["id"] in by:
-            print(f"  {f['id']}: already present")
+            # 2026-12-24 red team: whole headlines and quote, the cancer named on the INTerpath-005 row
+            x = by[f["id"]]
+            if x["name"] != f["name"] or x["_d"].get("review") != review:
+                x["name"] = f["name"]
+                x["_d"]["review"] = review
+                n += 1
+                print(f"  {f['id']}: name and review updated")
         else:
             rows.append({"id": f["id"], "t": f["t"], "company": f["company"], "d": f["d"], "dp": "day",
                          "name": f["name"], "type": "Readout", "ta": f["ta"], "cap": "", "st": "Reported",
@@ -117,9 +131,12 @@ def main():
                                 "red_team": f"{DAY}: release read at its primary source; quote, trial and date checked."}})
             n += 1
             print(f"  {f['id']}: added (Reported {f['d']})")
-        if f["id"] not in {m["id"] for m in man["reported"]}:
+        cur = next((m for m in man["reported"] if m["id"] == f["id"]), None)
+        if cur is not None and cur.get("summary") != summ:
+            cur["summary"] = summ
+        if cur is None:
             man["reported"].append({"id": f["id"], "t": f["t"], "drug": f["program"], "reported_date": f["d"],
-                                    "outcome": f["outcome"], "summary": review + ".", "source_url": f["url"],
+                                    "outcome": f["outcome"], "summary": summ, "source_url": f["url"],
                                     "guided_window": "", "trial": f["trial"], "indication": f["indication"],
                                     "note": f"OMW {DAY}: Dec 17-24 readout news check"})
     r = by[SER["id"]]
