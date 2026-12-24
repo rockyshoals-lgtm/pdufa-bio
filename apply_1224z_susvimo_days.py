@@ -97,17 +97,22 @@ def load_fixes():
     for line in io.open(FIXES, encoding="utf-8"):
         if not line.strip():
             continue
-        slug, fda, record, url, name = line.rstrip("\n").split("\t")
-        ann = slug.split("-", 1)[1]
+        f = line.rstrip("\n").split("\t")
+        slug, fda, record, url, name = f[:5]
+        day = slug.split("-", 1)[1]
+        ann = f[5] if len(f) > 5 and f[5] else day      # a 6th column: the announcement, when it is not the page's day
+        ann_iso = ann[:10]
         ARCHIVE[slug] = {"basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)", "checked": DAY,
                          "date": fda, "name": name, "oc": "Approved", "record": record, "source_url": url}
-        SWAPS[slug] = [(f'<div class="kv"><span>FDA decision date</span><b>{ann}</b></div>',
+        SWAPS[slug] = [(f'<div class="kv"><span>FDA decision date</span><b>{day}</b></div>',
                         f'<div class="kv"><span>FDA decision date</span><b>{fda}</b></div>'
                         f'<div class="kv"><span>Announced</span><b>{ann}</b></div>')]
         CORRS.append({"page": f"/fda-decision/{slug}",
-                      "was": f"Its key facts and title gave {_h(ann)}, the day the approval was announced, as the FDA decision date.",
+                      "was": (f"Its key facts and title gave {_h(day)}, the day the approval was announced, as the FDA decision date."
+                              if ann_iso == day else
+                              f"Its key facts and title gave {_h(day)}, the first US trading day after the announcement, as the FDA decision date."),
                       "now": (f"The FDA approved it on {_h(fda)}, per its letter for {record}; it was announced on "
-                              f"{_h(ann)}. The page now gives both days."),
+                              f"{_h(ann_iso)}{ann[10:]}. The page now gives both days."),
                       "source": f"FDA letter, {record} ({url})"})
 
 

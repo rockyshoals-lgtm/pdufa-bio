@@ -1368,6 +1368,15 @@
   "record": "NDA 209500 S-016",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209500Orig1s016ltr.pdf"
  },
+ "JNJ-2025-12-18": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-12-17",
+  "name": "Rybrevant Faspro (amivantamab and hyaluronidase-lpuj)",
+  "oc": "Approved",
+  "record": "BLA 761433",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761433Orig1s000ltr.pdf"
+ },
  "JNJ-2026-03-05": {
   "checked": "2026-10-03",
   "class": "EFFICACY",
@@ -2381,6 +2390,15 @@
   "oc": "Approved",
   "record": "BLA 125486 S-037, S-038",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125486Orig1s037,s038ltr.pdf"
+ },
+ "RHHBY-2025-12-22": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-12-19",
+  "name": "Lunsumio VELO (mosunetuzumab), subcutaneous, relapsed or refractory follicular lymphoma",
+  "oc": "Approved",
+  "record": "BLA 761263 S-006",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761263Orig1s006ltr.pdf"
  },
  "RHHBY-2026-02-20": {
   "checked": "2026-12-22",
