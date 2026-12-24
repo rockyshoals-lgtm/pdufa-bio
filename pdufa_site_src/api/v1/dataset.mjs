@@ -54842,5 +54842,44 @@ export default [
    ],
    "ta_basis": "indication named in company source: Intestinal failure in patients dependent on parenteral support (PS) with choline deficiency"
   }
+ },
+ {
+  "id": "pdufa_argx_2027-02-28",
+  "t": "ARGX",
+  "company": "argenx SE",
+  "d": "2027-02-28",
+  "dp": "month",
+  "dm": "2027-02",
+  "name": "Efgartigimod (VYVGART and VYVGART Hytrulo) - pediatric generalized myasthenia gravis (sBLA)",
+  "type": "PDUFA",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Upcoming",
+  "ua": "2026-12-24T06:33:16Z",
+  "url": "/pdufa/ARGX-efgartigimod-pediatric-gmg",
+  "_d": {
+   "indication": "Pediatric generalized myasthenia gravis (gMG)",
+   "event_slug": "ARGX-efgartigimod-pediatric-gmg",
+   "source": "argenx press release 2026-10-22 (Q3 2026 results; sBLA accepted, priority review)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+   "source_quote": "sBLA for VYVGART and VYVGART Hytrulo in pediatric gMG accepted for priority review by the FDA with a PDUFA target action date in February 2027",
+   "source_note": "Found 2026-12-24 by comparing other calendars with this one and re-read on the release itself; the month is the sponsor's own statement.",
+   "date_note": "argenx stated the PDUFA target action date as February 2027, with no day. The row is keyed to the month's last day as a sort key only; it is not a stated goal day.",
+   "goal_date": "February 2027 (month stated by the sponsor)",
+   "app_type": "sBLA",
+   "app_type_quote": "sBLA for VYVGART and VYVGART Hytrulo in pediatric gMG accepted for priority review by the FDA",
+   "filed_indication": "Pediatric generalized myasthenia gravis (gMG)",
+   "indication_quote": "pediatric gMG",
+   "review_type": "priority",
+   "verified_at": "2026-12-24",
+   "listing": "Nasdaq: ARGX (American Depositary Shares); Euronext Brussels: ARGX",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-02-28",
+     "note": "created 2026-12-24 from the sponsor's own statement (press release 2026-10-22): month only"
+    }
+   ]
+  }
  }
 ];

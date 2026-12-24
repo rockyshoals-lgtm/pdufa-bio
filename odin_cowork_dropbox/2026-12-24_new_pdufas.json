@@ -1,0 +1,25 @@
+[
+ {
+  "ticker": "ARGX",
+  "meta_key": "ARGX-efgartigimod-pediatric-gmg",
+  "company": "argenx SE",
+  "drug": "efgartigimod (VYVGART and VYVGART Hytrulo)",
+  "indication": "Pediatric generalized myasthenia gravis (gMG)",
+  "app_type": "sBLA",
+  "review": "priority",
+  "goal_date": "2027-02-28",
+  "goal_precision": "month",
+  "goal_quote": "sBLA for VYVGART and VYVGART Hytrulo in pediatric gMG accepted for priority review by the FDA with a PDUFA target action date in February 2027",
+  "app_type_quote": "sBLA for VYVGART and VYVGART Hytrulo in pediatric gMG accepted for priority review by the FDA",
+  "indication_quote": "pediatric gMG",
+  "source_url": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+  "source_label": "argenx press release 2026-10-22 (Q3 2026 results; sBLA accepted, priority review)",
+  "source_date": "2026-10-22",
+  "listing": "Nasdaq: ARGX (American Depositary Shares); Euronext Brussels: ARGX",
+  "therapeutic_area": "CNS",
+  "existing_row_id": null,
+  "notes": "Found 2026-12-24 (UTC) by diffing a competitor's January 2027 list against api/v1/dataset.mjs: pdufa.bio had argenx readout rows but no PDUFA row. argenx states the goal as 'February 2027' (month precision, no day) in its Q3 2026 release and on slide 6 of its corporate presentation ('Pediatric gMG, PDUFA date: February 2027'). Two aggregators publish a day (January 3 and February 18, 2027); neither day is in an argenx document that was read, so no day is published here. The release names no trial for the application.",
+  "rt_verdict": "CONFIRMED",
+  "rt_reason": "Opened the GlobeNewswire release 2026-12-24 (header 'October 22, 2026 01:00 ET', author argenx SE): the PDUFA sentence read on the page under 'Realizing the full potential of VYVGART'. The same sentence read on argenx.com/news/2026/press-release-3386023, and 'PDUFA date: February 2027' on slide 6 of the corporate presentation PDF. argenx's later releases listed on the wire page (Dec 2 and Dec 16, 2026) are about other subjects; no decision on this application was found."
+ }
+]
