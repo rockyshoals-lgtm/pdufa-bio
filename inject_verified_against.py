@@ -109,7 +109,7 @@ def line(r):
 
 
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
-FDAREC = re.compile(r'<!--FDAREC:BEGIN-->.*?<b>FDA record of the action:</b> the FDA [a-z ]+? on <b>((?:' + MONTHS +
+FDAREC = re.compile(r'<!--FDAREC:BEGIN-->.*?<b>FDA record of the action:</b> the FDA [A-Za-z ]+? on <b>((?:' + MONTHS +
                     r') \d{1,2}, \d{4})</b>, per <a href="([^"]+)"[^>]*>([^<]+)</a>', re.S)
 CRLSRC = re.compile(r"<!--CRLSRC:BEGIN-->(.*?)<!--CRLSRC:END-->", re.S)
 KV = r'<div class="kv"><span>{}</span><b>(.*?)</b></div>'

@@ -73,9 +73,10 @@ def ledgers(dry):
     e["status"], e["evidence"] = "verified_crl", want
     na = 0
     cur = arch.get(NEW) or {}
-    if cur.get("date") != "2025-04-17":
-        arch[NEW] = {"checked": TODAY, "date": "2025-04-17", "record": "BLA 761355/S-005 (action letter of April 17, 2025, "
-                     "cited in the FDA's April 2, 2026 approval letter)", "source_url": LETTER,
+    # 2026-12-24 red team: the record names the letter that dates the action, without nested brackets on the page
+    REC = "BLA 761355 S-005 approval letter, April 2, 2026"
+    if cur.get("date") != "2025-04-17" or cur.get("record") != REC:
+        arch[NEW] = {"checked": TODAY, "date": "2025-04-17", "record": REC, "source_url": LETTER,
                      "name": "EYLEA HD (aflibercept) 8 mg", "oc": "CRL",
                      "basis": "OMW 2026-12-23: FDA record read directly"}
         na = 1
