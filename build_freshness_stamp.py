@@ -20,7 +20,7 @@ Two things make it honest rather than decorative:
 
     python build_freshness_stamp.py [--dry-run]
 """
-import argparse, datetime as dt, glob, json, os, re, subprocess, sys
+import argparse, datetime as dt, glob, html, json, os, re, subprocess, sys
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -77,7 +77,7 @@ if(d&&n!=null)d.textContent=(j.next_status==='awaiting'||n<0)?', past its goal d
    build-info's data_built_at (the same value the API serves as meta.data_built_at). On 10-03 the
    stamps sat on 09-27 for six days with nothing on the page to say the build had stopped. */
 var b=e.querySelector('[data-fresh-built]');var w=j.data_built_at||j.built;if(b&&w){var x=new Date(w);if(!isNaN(x)){b.textContent='Data as of '+x.toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' ET';b.setAttribute('title',w);}}
-var k=e.querySelector('[data-fresh-tk]');if(k&&j.next_ticker){k.textContent=j.next_ticker;k.setAttribute('href','/ticker/'+j.next_ticker)}
+var k=e.querySelector('[data-fresh-tk]');if(k&&j.next_ticker){var cv=e.querySelector('[data-fresh-caveat]');if(cv&&k.textContent!==j.next_ticker)cv.remove();k.textContent=j.next_ticker;k.setAttribute('href','/ticker/'+j.next_ticker)}
 }).catch(function(){});})();
 </script>"""
 
@@ -133,6 +133,27 @@ def next_decision():
     if not best:
         return None
     return best[0], best[1], (best[0] - today).days
+
+
+def next_caveat(nxt):
+    """2026-12-24 (OMW sweep of open rows): the stamp on every page named COGT, December 30, 2026 as the next FDA
+    decision without Cogent's own word (release of December 7, 2026) that it expects that date to be extended. When the
+    next decision's row carries a sponsor statement about the date itself (`_d.sponsor_caveat_cal`, the same text the
+    calendar row shows, inject_sponsor_caveat.py), the stamp says so in a few words. The date is not changed."""
+    if not nxt or not os.path.exists(DATASET):
+        return ""
+    m = re.search(r"export default (\[.*\])", open(DATASET, encoding="utf-8", errors="replace").read(), re.S)
+    if not m:
+        return ""
+    for r in json.loads(m.group(1)):
+        if (r.get("type") == "PDUFA" and (r.get("t") or "").upper() == nxt[1] and str(r.get("d") or "") == nxt[0].isoformat()
+                and str(r.get("st") or "").lower() not in ("decided", "withdrawn")):
+            txt = str((r.get("_d") or {}).get("sponsor_caveat_cal") or "")
+            if re.search(r"\bextend", txt, re.I):
+                who = str(r.get("company") or nxt[1]).split()[0]
+                return (f'<span data-fresh-caveat style="color:var(--mut2)"> ({html.escape(who)} expects this date to '
+                        f'be extended)</span>')
+    return ""
 
 
 LASTMOD_STATE = os.path.join(HERE, "_sitemap_lastmod.json")
@@ -229,7 +250,8 @@ def block(date_iso, home=False, nxt=None):
         + (f'<span>next FDA decision on our calendar:<a data-fresh-tk href="/ticker/{nxt[1]}" '
            f'style="color:#eef4fc;margin-left:4px">{nxt[1]}</a>'
            f'<b data-fresh-next style="color:#eef4fc;font-weight:400">'
-           f'{(", past its goal date of " if nxt[2] < 0 else " on ") + human(nxt[0].isoformat())}</b></span>'
+           f'{(", past its goal date of " if nxt[2] < 0 else " on ") + human(nxt[0].isoformat())}</b>'
+           f'{next_caveat(nxt)}</span>'
            if nxt else
            f'<span>next FDA decision on our calendar:<a data-fresh-tk href="/calendar" style="color:#eef4fc;margin-left:4px">'
            f'none dated</a><b data-fresh-next style="color:#eef4fc;font-weight:400"></b></span>')

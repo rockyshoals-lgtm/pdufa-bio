@@ -145,7 +145,65 @@ def tag_calendar(rows):
         if out != doc:
             io.open(cp, "w", encoding="utf-8").write(out)
             n += 1
+    n += tag_home(rows, tags)
     return n
+
+
+def short_caveat(txt):
+    """The clause of a calendar tag that is about the date ("Cogent expects this PDUFA date to be extended (release
+    2026-12-07)"), for places with room for one clause."""
+    parts = [x.strip() for x in txt.split(";") if x.strip()]
+    for x in reversed(parts):
+        if re.search(r"\b(?:date|extend|delay|move)", x, re.I):
+            return x
+    return parts[-1] if parts else txt
+
+
+def prose_note(clause):
+    """'Cogent expects this PDUFA date to be extended (release 2026-12-07)' -> '... extended, per its release of
+    December 7, 2026', so the clause can sit in one pair of parentheses after a date in prose."""
+    def human(m):
+        y, mo, dd = m.group(1).split("-")
+        return f", per its release of {MONTHS[int(mo) - 1]} {int(dd)}, {y}"
+    out = re.sub(r"\s*\(release (\d{4}-\d{2}-\d{2})\)", human, clause)
+    return out.replace('"', "'").replace("<", "").replace(">", "").replace("(", "").replace(")", "")
+
+
+_HOME_OLD = re.compile(r'<span class="scav"><!--SCAV:[^>]*--><span[^>]*>[^<]*</span></span>')
+
+
+def tag_home(rows, tags):
+    """2026-12-24 (OMW sweep of open rows): the homepage led its "Next FDA decisions" board and its "What are the next
+    FDA PDUFA dates?" answer with COGT, December 30, 2026, without Cogent's own word (release of December 7, 2026)
+    that it expects the date to be extended; /calendar and the event page carried it. The board row gets the same tag
+    as the calendar row, and the answer names the caveat after the date. The date itself is not changed."""
+    p = os.path.join(SITE, "index.html")
+    if not os.path.exists(p):
+        return 0
+    doc = io.open(p, encoding="utf-8", errors="replace").read()
+    out = _HOME_OLD.sub("", doc)
+    byurl = {str(r.get("url") or ""): r for r in rows}
+    for url, (rid, txt) in tags.items():
+        rx = re.compile(r'(<a class="row" href="' + re.escape(url) + r'"[^>]*>.*?<span class="dg">.*?</span>)', re.S)
+        out = rx.sub(lambda m: m.group(1) + f'<span class="scav">{CB}{_html.escape(rid)}{CE}'
+                     f'<span style="display:block;margin-top:2px;color:#f0c86a;font-size:11.5px">{_html.escape(txt)}</span></span>',
+                     out, count=1)
+        r = byurl.get(url) or {}
+        d, tk = str(r.get("d") or ""), str(r.get("t") or "").upper()
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) and tk:
+            y, mo, dd = d.split("-")
+            when = f"{MONTHS[int(mo) - 1]} {int(dd)}, {y}"
+            note = prose_note(short_caveat(txt))
+            rx = re.compile(r"(" + re.escape(when) + r": [^.<\"]{1,160}? \(" + re.escape(tk) + r"\))((?: \([^()<\"]*\))?)(?=[.,;])")
+            out = rx.sub(lambda m: m.group(1) + f" ({note})", out)
+    if out != doc:
+        io.open(p, "w", encoding="utf-8").write(out)
+        return 1
+    return 0
+
+
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+          "November", "December"]
 
 
 if __name__ == "__main__":
