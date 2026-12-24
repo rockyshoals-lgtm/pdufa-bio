@@ -80,6 +80,9 @@ HUBS = [
 ]
 
 
+from held_rows import held as _held  # noqa: E402  2026-12-24: a held row is not an upcoming readout
+
+
 def esc(s):
     return html.escape(str(s or ""), quote=True)
 
@@ -119,7 +122,7 @@ def main():
     # field and is not one.
     all_fwd = [r for r in rows if r.get("type") == "Readout"
                and str(r.get("st") or "") in ("Guided", "Estimated")
-               and str(r.get("d") or "") >= today]
+               and str(r.get("d") or "") >= today and not _held(r)]
     total_fwd = len(all_fwd)
     untagged = sum(1 for r in all_fwd
                    if str(r.get("ta") or "").strip().lower() in ("", "other"))
@@ -130,6 +133,8 @@ def main():
             if r.get("type") != "Readout":
                 continue
             if str(r.get("st") or "") not in ("Guided", "Estimated"):
+                continue
+            if _held(r):   # 2026-12-24 (held_rows.py): its timing is in doubt, so it is not listed as upcoming
                 continue
             if str(r.get("ta") or "").strip().lower() not in hub["ta"]:
                 continue
