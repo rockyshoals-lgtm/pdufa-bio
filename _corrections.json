@@ -2499,6 +2499,55 @@
    "was": "Its heading gave 2025-01-16, the first US trading day after the news, as the decision date.",
    "now": "The heading gives the January 15 announcement and names January 16 as the first US trading day after the news; no public FDA record gives the FDA's day, the same days as the page's key facts.",
    "source": "The page's own key facts (FDA decision date and Announced)."
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/BAYRY-2026-11-09",
+   "was": "Its decision-day move was the November 9, 2026 close, shown as the move on the news, and it did not say that the news came after that close.",
+   "now": "The page says the news came after the November 9, 2026 close (the FDA's press release on the approval, posted at 5:15 PM ET), and that the move it shows was measured before the news, so it does not include the reaction.",
+   "source": "The FDA's press release on the approval, posted at 5:15 PM ET"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/REGN-2026-11-18",
+   "was": "Its decision-day move was the November 18, 2026 close, shown as the move on the news, and it did not say that the news came after that close.",
+   "now": "The page says the news came after the November 18, 2026 close (Regeneron's release, posted on GlobeNewswire at 6:03 PM ET), and that the move it shows was measured before the news, so it does not include the reaction.",
+   "source": "Regeneron's release, posted on GlobeNewswire at 6:03 PM ET"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/RARE-2026-08-19",
+   "was": "Its decision-day move was the August 19, 2026 close, shown as the move on the news, and it did not say that the news came after that close.",
+   "now": "The page says the news came after the August 19, 2026 close (Ultragenyx's release, posted on GlobeNewswire at 5:21 PM ET), and that the move it shows was measured before the news, so it does not include the reaction.",
+   "source": "Ultragenyx's release, posted on GlobeNewswire at 5:21 PM ET"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/NVO-2026-12-17",
+   "was": "Its decision-day move was the December 17, 2026 close, shown as the move on the news, and it did not say that the news came after that close.",
+   "now": "The page says the news came after the December 17, 2026 close (Novo Nordisk's release, posted at 5:15 PM ET), and that the move it shows was measured before the news, so it does not include the reaction.",
+   "source": "Novo Nordisk's release, posted at 5:15 PM ET"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/CAMRF-2026-12-18",
+   "was": "Its decision-day move was the December 18, 2026 close, shown as the move on the news, and it did not say that the news came after that close.",
+   "now": "The page says the news came after the December 18, 2026 close (Camurus's release, posted at 6:20 PM ET), and that the move it shows was measured before the news, so it does not include the reaction.",
+   "source": "Camurus's release, posted at 6:20 PM ET"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/HNSBF-2026-12-18",
+   "was": "Its decision-day move was the December 18, 2026 close, shown as the move on the news, and it did not say that the news came after that close.",
+   "now": "The page says the news came after the December 18, 2026 close (Hansa Biopharma's release, posted at 5:40 PM ET), and that the move it shows was measured before the news, so it does not include the reaction.",
+   "source": "Hansa Biopharma's release, posted at 5:40 PM ET"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/VTRS-2026-12-22",
+   "was": "Its decision-day move was the December 22, 2026 close, shown as the move on the news, and it did not say that the news came after that close.",
+   "now": "The page says the news came after the December 22, 2026 close (Viatris's release, posted at 5:00 PM ET), and that the move it shows was measured before the news, so it does not include the reaction.",
+   "source": "Viatris's release, posted at 5:00 PM ET"
   }
  ],
  "legacy": [
