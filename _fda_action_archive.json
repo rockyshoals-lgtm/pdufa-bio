@@ -1368,6 +1368,15 @@
   "record": "NDA 209500 S-016",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209500Orig1s016ltr.pdf"
  },
+ "JNJ-2025-12-15": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-12-12",
+  "name": "Akeega (niraparib and abiraterone acetate), BRCA2-mutated metastatic castration-sensitive prostate cancer",
+  "oc": "Approved",
+  "record": "NDA 216793 S-001",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/216793Orig1s001ltr.pdf"
+ },
  "JNJ-2025-12-18": {
   "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
   "checked": "2026-12-24",
@@ -1851,6 +1860,15 @@
   "oc": "Approved",
   "record": "NDA 209637 S-025",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209637Orig1s025ltr.pdf"
+ },
+ "NVO-2025-10-15": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-10-17",
+  "name": "Rybelsus (semaglutide) tablets, cardiovascular risk reduction in type 2 diabetes",
+  "oc": "Approved",
+  "record": "NDA 213051 S-024",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213051Orig1s024,s028,s029ltr.pdf"
  },
  "NVO-2025-12-22": {
   "basis": "decision-timing census 2026-11-26: FDA record read",

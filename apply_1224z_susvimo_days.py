@@ -84,6 +84,11 @@ CORRS = [
 # page's day (JNJ-2025-11-07, JNJ-2025-12-15, JNJ-2025-12-18, RHHBY-2025-12-22, ACAD-2025-12-12, AMRX-2025-12-22),
 # NVO-2025-10-15 (page earlier than the letter), and ANDA pages with no FDA letter on Drugs@FDA.
 FIXES = os.path.join(HERE, "_fda_day_fixes_1224.tsv")
+# pages whose day is the first US trading day after an announcement made when the market was closed: the FDA's letter
+# for Rybrevant Faspro is signed 4:24 PM on Dec 17, 2025, after the close, and Genentech announced Lunsumio VELO on a
+# Sunday. Akeega (JNJ-2025-12-15) and Rybelsus (NVO-2025-10-15) are not: their pages sit on a day that neither the
+# letter nor the release gives, so the key facts are corrected and the page's day itself is left for a move.
+AFTER_CLOSE = {"JNJ-2025-12-18", "RHHBY-2025-12-22"}
 MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November",
        "December"]
 
@@ -110,7 +115,9 @@ def load_fixes():
         CORRS.append({"page": f"/fda-decision/{slug}",
                       "was": (f"Its key facts and title gave {_h(day)}, the day the approval was announced, as the FDA decision date."
                               if ann_iso == day else
-                              f"Its key facts and title gave {_h(day)}, the first US trading day after the announcement, as the FDA decision date."),
+                              f"Its key facts and title gave {_h(day)}, the first US trading day after the announcement, as the FDA decision date."
+                              if ann_iso < day and slug in AFTER_CLOSE else
+                              f"Its key facts and title gave {_h(day)} as the FDA decision date."),
                       "now": (f"The FDA approved it on {_h(fda)}, per its letter for {record}; it was announced on "
                               f"{_h(ann_iso)}{ann[10:]}. The page now gives both days."),
                       "source": f"FDA letter, {record} ({url})"})

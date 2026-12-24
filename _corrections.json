@@ -2387,6 +2387,20 @@
    "now": "The FDA approved it on December 19, 2025, per its letter for BLA 761263 S-006; it was announced on December 21, 2025, a Sunday. The page now gives both days.",
    "source": "FDA letter, BLA 761263 S-006 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761263Orig1s006ltr.pdf)",
    "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/JNJ-2025-12-15",
+   "was": "Its key facts and title gave December 15, 2025 as the FDA decision date.",
+   "now": "The FDA approved it on December 12, 2025, per its letter for NDA 216793 S-001; it was announced on December 12, 2025. The page now gives both days.",
+   "source": "FDA letter, NDA 216793 S-001 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/216793Orig1s001ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/NVO-2025-10-15",
+   "was": "Its key facts and title gave October 15, 2025 as the FDA decision date.",
+   "now": "The FDA approved it on October 17, 2025, per its letter for NDA 213051 S-024; it was announced on October 17, 2025. The page now gives both days.",
+   "source": "FDA letter, NDA 213051 S-024 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213051Orig1s024,s028,s029ltr.pdf)",
+   "date": "2026-12-24"
   }
  ],
  "legacy": [
