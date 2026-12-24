@@ -301,12 +301,12 @@
    "note": "Aug 10 2026 8-K EX-99.1 shows 'Potential FDA approval of bezuclastinib in GIST - PDUFA date of November 30, 2026'. Newer Q3 release (Nov 5 2026) restates 'GIST; PDUFA action date November 30, 2026'. C"
   },
   "pdufa_cogt_2026-12-30": {
-   "checked": "2026-12-18",
-   "verdict": "HELD",
-   "source": "https://www.globenewswire.com/news-release/2026/12/07/3416860/0/en/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients.html",
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
    "by": "manual",
-   "note": "Cogent Dec 7 2026 release re-read 2026-12-18: company expects the Dec 30 2026 PDUFA date for bezuclastinib in NonAdvSM to be extended (REMS with ETASU required); no new date announced through Dec 18; row already carries that caveat, held as is",
-   "sig": "2d207bda0adbdac6"
+   "note": "Nov 5 8-K states Dec 30, 2026; Cogent release Dec 7, 2026 says it expects the date to be extended and gives no new date; Dec 14 release says potential approval in 2027. Row keeps the last stated date with the caveat.",
+   "sig": "cdebe9c95de5c2cf"
   },
   "pdufa_cogt_2027-06-29": {
    "checked": "2026-12-18",
@@ -399,18 +399,20 @@
    }
   },
   "pdufa_insm_2027-01-28": {
-   "checked": "2026-11-17",
-   "verdict": "FIXED",
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/insmed-reports-third-quarter-2026-financial-results-and-provides-business-update-302922707.html",
-   "by": "red team 2026-11-17",
-   "note": "Date is right, but the cited 10-Q quote could not be located: WebFetch returned only the first ~107k characters of the 10-Q (financial statements/notes), not the MD&A section where the sentence would"
+   "by": "manual",
+   "note": "Oct 29 release: target action date January 28, 2027; no newer FDA action on NDA 207356 for this sNDA (S-025 of Jun 25, 2026 is labeling).",
+   "sig": "32b5f970a06238b6"
   },
   "pdufa_phar_2027-01-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm",
-   "by": "red team 2026-11-17",
-   "note": "Sep 25 2026 6-K EX-99.1 contains '...assigned a Prescription Drug User Fee Act (PDUFA) target action date of January 30, 2027.' Q3 2026 release (6-K, Oct 27 2026) restates January 30, 2027. Pharming n"
+   "source": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000041/pharmingannouncesusfdaacce.htm",
+   "by": "manual",
+   "note": "Sep 25 6-K: PDUFA January 30, 2027 for the lower-dose sNDA; the Sep 11, 2026 approval (S-006) was the 27 kg+ supplement, a separate action.",
+   "sig": "28cf61d8622e0cb3"
   },
   "pdufa_qure_2027-05-01": {
    "checked": "2026-12-18",
