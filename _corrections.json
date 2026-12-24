@@ -2177,6 +2177,20 @@
    "now": "The title, opening and description name it Revuforj (revumenib), the brand on its FDA approval. The page's heading and record rows keep the name of the tracked program.",
    "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib).",
    "date": "2026-12-24"
+  },
+  {
+   "page": "/ticker/BMY",
+   "was": "The milvexian Phase 3 LIBREXIA AF row showed data in 2027, from the 2027 column of Bristol Myers Squibb's Q3 2026 results presentation (October 29, 2026).",
+   "now": "Shown for the first quarter of 2027. Bristol Myers Squibb's December 14, 2026 release on LIBREXIA Stroke says: \"The topline results from the ongoing Phase 3 LIBREXIA AF study are expected in the first quarter of 2027.\"",
+   "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/ticker/AIM",
+   "was": "The Ampligen DURIPANC Phase 2 survival analyses row showed the third quarter of 2027, from AIM ImmunoTech's November 13, 2026 release.",
+   "now": "Shown as later in 2027. AIM's year-end shareholder letter of December 22, 2026 says: \"We expect topline results in Q1 2027, followed by additional analyses of overall survival and immune response later in the year.\" The letter names no quarter for the survival analyses.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/22/3426009/0/en/aim-immunotech-issues-2026-year-end-letter-to-shareholders.html",
+   "date": "2026-12-24"
   }
  ],
  "legacy": [
