@@ -1841,6 +1841,13 @@
    "was": "The answer to \"Has CAM2029 (octreotide) been approved by the FDA?\" said the FDA issued a Complete Response Letter on December 18, 2026.",
    "now": "December 18, 2026 is the day the letter was announced; the FDA's action day is not on a public FDA record. The answer and the decision row now say so.",
    "source": "https://www.pdufa.bio/fda-decision/CAMRF-2026-12-18"
+  },
+  {
+   "page": "/ticker/CABA",
+   "was": "The Cabaletta rese-cel RESET-Myositis registrational cohort row still expected topline results in the second half of 2027 after Cabaletta withdrew its rese-cel guidance on December 14, 2026, when it paused the RESET program following a patient death, and after the FDA placed the program on clinical hold on December 22, 2026.",
+   "now": "Removed from the upcoming readouts. Cabaletta's 8-K of December 14, 2026 says it is withdrawing its existing guidance for rese-cel; its 8-K of December 22, 2026 says the FDA verbally placed its IND, including all ongoing RESET trials, on clinical hold pending investigation of the fatal event.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526507402/d140504d8k.htm",
+   "date": "2026-12-23"
   }
  ],
  "legacy": [

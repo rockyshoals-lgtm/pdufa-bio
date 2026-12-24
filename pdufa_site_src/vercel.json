@@ -5043,6 +5043,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/rese-cel",
+   "destination": "/ticker/CABA",
+   "permanent": true
+  },
+  {
    "source": "/drug/rexlemestrocel-l",
    "destination": "/ticker/MESO",
    "permanent": true
