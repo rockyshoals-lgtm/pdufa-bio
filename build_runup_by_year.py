@@ -258,9 +258,9 @@ priced under a company with no stake in the drug were removed. These events have
 split-adjusted daily closes (Polygon through 2026-11-09, FMP since; checked close by close at the switch); for the events
 that came from the research set (through January 2026), the closes of some dividend-paying companies, such as Pfizer and
 Merck, were also adjusted for dividends. Those closes feed the price on the eve of the decision, the decision-day move and
-the T+5 move; the T-120 baseline and the peak come from split-adjusted closes alone. That moves a T-120 run-up by under
-1.7 points for nine in ten of those events, changes a decision-day move only when that day is an ex-dividend day, and
-changes a T+5 move only when an ex-dividend day falls inside it (checked against split-adjusted closes on 2026-12-24).
+the T+5 move. The T-120 run-up and the peak use split-adjusted closes at both ends, so the dividend adjustment does not
+affect them. It changes a decision-day move only when that day is an ex-dividend day, and a T+5 move only when an
+ex-dividend day falls inside it (checked against split-adjusted closes on 2026-12-24).
 Returns are
 computed in trading days, not calendar days.<br><br>
 <b>T-120 coverage.</b> {n120:,} of {len(rows):,} events ({100*n120/len(rows):.1f}%) have a full 120 sessions of prior trading history; the rest are companies that had not been listed long enough, and they are excluded from the T-120 columns rather than measured over a short window. Coverage is 100% for {years[-1]}.<br><br><b>Limits worth stating.</b> Daily closes understate intraday ranges, so every move here is a floor, not a ceiling.
