@@ -13,9 +13,15 @@ site rests on those tiers. This script measures them from SEC's free XBRL data i
     classes summed are recorded; several unlabeled counts for one filing are not summed ('unlabeled multiple counts');
     a later 10-Q/10-K filed before the eve with no cover count (a company that moved to per-class tagging, which the
     companyfacts feed leaves out) leaves the row unmeasured ('later filing has no count');
-  * eve_price is split-ADJUSTED to today (FMP), the count is as reported then: a split ratio fact dated after the
-    count, or a jump of more than 3x / less than 1/3 between consecutive counts after it, leaves the row unmeasured
-    ('possible split') rather than guessing a ratio;
+  * eve_price (2026-12-24, coordinator's choice): the FMP split-adjusted, NOT dividend-adjusted close on the eve date
+    already saved in conf_study/px_fmp.json (historical-price-eod/light; no new FMP calls). The study CSV's own
+    eve_price is not used: for the 2020-2025 research rows it is also dividend-adjusted (Pfizer 2020-02-25: $24.64
+    against a close of about $33). A row with no saved close is unmeasured ('no as-traded close on file') until FMP's
+    non-split-adjusted closes can be read inside the current plan. Each record names its price source;
+  * the count is as reported then, the close is split-adjusted to the day it was saved: a split ratio fact dated
+    after the count, a jump of more than 3x / less than 1/3 between consecutive counts after it, or (with the saved
+    closes) a change of more than SPLIT_JUMP between consecutive counts after the eve, leaves the row unmeasured
+    ('possible split') rather than guessing a ratio; a 3-for-2 split is not caught by counts alone;
   * foreign filers and ADRs (20-F/40-F/6-K counts, OTC Y/F tickers, known ADS lines) are unmeasured
     ('foreign filer / ADR'); ADR ratios are never guessed;
   * a ticker with no CIK in sec_ticker_cik.json, or whose SEC name does not match the study's company (a reused
@@ -56,6 +62,9 @@ SEC_UA = os.environ.get("SEC_USER_AGENT", "").strip() or "pdufa.bio research sup
 
 STALE_DAYS = 200
 JUMP = 3.0
+SPLIT_JUMP = 1.9              # with the saved split-adjusted closes: a 2-for-1 split (or 1-for-2) shows in the counts
+PXF = os.path.join(HERE, "conf_study", "px_fmp.json")
+PRICE_SOURCE = "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json"
 SPLIT_FILED_WINDOW = 100      # a split fact filed after the count, for a period ending this close before it
 REFETCH_DAYS = 7
 SHARES = "EntityCommonStockSharesOutstanding"
@@ -203,16 +212,32 @@ def foreign_ticker(t):
     return t in KNOWN_ADS or (len(t) == 5 and t[-1] in "YF")
 
 
+_PX = None
+
+
+def saved_close(t, day):
+    """The saved FMP split-adjusted close for t on day, or None."""
+    global _PX
+    if _PX is None:
+        try:
+            _PX = json.load(open(PXF, encoding="utf-8"))
+        except (OSError, ValueError):
+            _PX = {}
+    v = (_PX.get(t) or {}).get(day)
+    try:
+        return float(v) if v else None
+    except (TypeError, ValueError):
+        return None
+
+
 def measure(row, co, sec_title=""):
     """Record for one study row. `co` is the compact cache entry (or None)."""
     t, eve = row["ticker"].upper(), row["eve_date"]
     rec = {"shares": None, "shares_asof": None, "classes": None, "form": None, "accession": None, "eve_date": eve,
-           "eve_price": None, "mcap": None, "tier": None, "status": "unmeasured", "reason": ""}
-    try:
-        price = float(row["eve_price"])
-    except (TypeError, ValueError):
-        price = 0.0
+           "eve_price": None, "price_source": None, "mcap": None, "tier": None, "status": "unmeasured", "reason": ""}
+    price = saved_close(t, eve) or 0.0
     rec["eve_price"] = price or None
+    rec["price_source"] = PRICE_SOURCE if price else None
 
     def un(reason):
         rec["reason"] = reason
@@ -225,8 +250,10 @@ def measure(row, co, sec_title=""):
         return un("no SEC companyfacts")
     if not names_match(row.get("company", ""), sec_title, co.get("name", "")):
         return un("ticker/CIK name mismatch")
-    if not price or not eve:
-        return un("no eve price")
+    if not eve:
+        return un("no eve date")
+    if not price:
+        return un("no as-traded close on file")
     groups = _groups(co)
     cands = sorted({end for (_, end) in groups if end <= eve}, reverse=True)
     if not cands:
@@ -254,6 +281,12 @@ def measure(row, co, sec_title=""):
         if f in PERIODIC and filed0 < filed <= eve and a not in has_count:
             return un("later filing has no count")
     sp = _split_after(co, end, accn)
+    if not sp:
+        s = _series(co)
+        for (e0, n0, _), (e1, n1, _) in zip(s, s[1:]):
+            if e1 > eve and n0 and (n1 / n0 > SPLIT_JUMP or n1 / n0 < 1 / SPLIT_JUMP):
+                sp = f"count {n0:,} ({e0}) -> {n1:,} ({e1}) after the eve"
+                break
     if sp:
         rec["split_evidence"] = sp
         return un("possible split")
