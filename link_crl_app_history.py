@@ -97,6 +97,13 @@ def approvals():
     return out
 
 
+# 2026-12-24 (red team, EYLEA HD): a page whose own letter the FDA has not released can be dated by a LATER FDA letter
+# that cites it (REGN-2025-04-21: the April 2, 2026 approval letter for BLA 761355/S-005 calls the resubmission a
+# response to "our April 17, 2025, action letter"). That citing letter is not the page's own action, so it must not be
+# marked "this page". Such pages are listed here with their own action; the block names it in its own row.
+OWN_PATH = os.path.join(HERE, "_apphist_own.json")
+OWN = {k: v for k, v in (json.load(io.open(OWN_PATH, encoding="utf-8")) if os.path.exists(OWN_PATH) else {}).items()
+       if not k.startswith("_")}
 RE_APPL = re.compile(r'href="(https://www\.accessdata\.fda\.gov/drugsatfda_docs/appletter/\d{4}/(\d{6})[^"]*\.pdf)"')
 RE_CRL = re.compile(r'href="(https://download\.open\.fda\.gov/crl/([^"]+\.pdf))"')
 
@@ -153,6 +160,8 @@ def pages():
         num, rec = own_record(doc)
         if not num:
             num, rec = overview_record(doc, slug, appr)
+        if slug in OWN:
+            num, rec = OWN[slug]["num"], None
         out[slug] = {"path": p, "doc": doc, "num": num, "rec": rec}
     return out
 
@@ -187,6 +196,14 @@ def block(slug, num, rec, crls, apprs, cites):
         rows.append((a["date"], f'<li style="margin:3px 0"><b>{pretty(a["date"])}</b>: {a["kind"]}, '
                                 f'{esc(a["label"])}' + (" &middot; " + " &middot; ".join(bits) if bits else "")
                      + (' &middot; <b>this page</b>' if mine else "") + "</li>"))
+    for osl, own in OWN.items():
+        if own["num"] != num:
+            continue
+        d0 = dt.date.fromisoformat(own["date"])
+        tail = (' &middot; <b>this page</b>' if osl == slug
+                else f' &middot; <a href="/fda-decision/{esc(osl)}" {LINK}>decision page</a>')
+        rows.append((d0, f'<li style="margin:3px 0"><b>{pretty(d0)}</b>: {esc(own["kind"])}, {esc(own["label"])} '
+                         f'({esc(own["note"])}){tail}</li>'))
     rows.sort(key=lambda t: t[0])
     app = crls[0]["label"].split("/")[0]
     return (f'{B}<div data-apphist="{num}" style="background:#0c1d38;border:1px solid #2a496f;border-radius:10px;'
@@ -195,7 +212,9 @@ def block(slug, num, rec, crls, apprs, cites):
             f'<ul style="margin:6px 0 4px 18px;padding:0">' + "".join(r for _, r in rows) + '</ul>'
             f'<span style="color:#a7bcd9;font-size:12.5px">From the FDA\'s released Complete Response Letters '
             f'(<a href="/crl" {LINK}>every released letter</a>) and the approvals Drugs@FDA lists since January 1, '
-            f'2025. A letter the FDA has not released, or an approval before 2025, is not listed.</span></div>{E}')
+            f'2025. A letter the FDA has not released, or an approval before 2025, is not listed'
+            + (', except one dated by a later FDA letter, as that row says' if any(o["num"] == num for o in OWN.values())
+               else '') + f'.</span></div>{E}')
 
 
 def main():
@@ -233,7 +252,7 @@ def main():
             others = [c for c in crls if c["pdf"] != pg["rec"]] + [a for a in apprs if a["letter"] != pg["rec"]]
             # 2026-11-27: a page whose only action on the application is its own CRL still gets the block when that
             # letter has a text page (/crl/letter/<slug>); 14 CRL decision pages could not reach their letter's text
-            if others or own_text(crls, pg["rec"]):
+            if others or own_text(crls, pg["rec"]) or slug in OWN:
                 blk = block(slug, pg["num"], pg["rec"], crls, apprs, cites)
                 for tag in ("FDAREC", "CRLSRC", "VERIFIED"):
                     end = f"<!--{tag}:END-->"

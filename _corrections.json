@@ -1731,6 +1731,13 @@
    "date": "2026-12-23"
   },
   {
+   "date": "2026-12-23",
+   "page": "/fda-decision/REGN-2025-04-20",
+   "was": "A decision page for Regeneron's EYLEA HD extended-dosing CRL dated April 20, 2025, the review's target date (a Sunday), which said the letter was received and announced that day.",
+   "now": "The FDA issued the EYLEA HD extended-dosing Complete Response Letter on April 17, 2025 and Regeneron announced it on April 18, Good Friday, when US markets were closed. April 20 was the review's target date, a Sunday. The decision now has its page on April 21, the first day Regeneron's shares traded on the news. The page is retired and redirects to /fda-decision/REGN-2025-04-21.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf"
+  },
+  {
    "page": "/ticker/CABA",
    "was": "The Cabaletta rese-cel RESET-Myositis registrational cohort row still expected topline results in the second half of 2027 after Cabaletta withdrew its rese-cel guidance on December 14, 2026, when it paused the RESET program following a patient death, and after the FDA placed the program on clinical hold on December 22, 2026.",
    "now": "Removed from the upcoming readouts. Cabaletta's 8-K of December 14, 2026 says it is withdrawing its existing guidance for rese-cel; its 8-K of December 22, 2026 says the FDA verbally placed its IND, including all ongoing RESET trials, on clinical hold pending investigation of the fatal event.",

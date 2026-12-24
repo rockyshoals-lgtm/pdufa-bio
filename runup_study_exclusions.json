@@ -827,6 +827,12 @@
    "document": "https://download.open.fda.gov/crl/CRL_BLA761376_20251016.pdf",
    "finding": "the FDA letter is real, but the company did not announce it on its date, so the share price had no news to react to on that day",
    "checked": "2026-11-26"
+  },
+  "REGN-2025-04-20": {
+   "reason": "wrong date: The FDA issued the EYLEA HD extended-dosing Complete Response Letter on April 17, 2025 and Regeneron announced it on April 18, Good Friday, when US markets were closed. April 20 was the review's target date, a Sunday. The decision now has its page on April 21, the first day Regeneron's shares traded on the news.",
+   "document": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf",
+   "finding": "the page sat on the review's target date, a day the US market was closed; the decision is re-keyed to the first trading day after the announcement",
+   "checked": "2026-12-23"
   }
  }
 }

@@ -82,6 +82,10 @@ CORRECTED = {"CRL_NDA219398_20260128.pdf": "2025-12-30",
              # 2026-11-25: Telix Zircaix. The corrected letter (April 10, 2026) states the original CRL issued on
              # August 27, 2025 and that the original action date stays the same.
              "CRL_BLA761401_20260410.pdf": "2025-08-27"}
+# A CRL page that cites a LATER approval letter because that letter is the FDA's own record of the CRL's day:
+# EYLEA HD's April 2, 2026 approval letter (BLA 761355/S-005) calls the resubmission a complete response to "our
+# April 17, 2025, action letter", and the April 2025 CRL itself is not in openFDA's file. Page -> letter file.
+CRL_DATED_BY_APPROVAL = {"REGN-2025-04-21": "761355Orig1s005ltr.pdf"}
 BADGE_Q = re.compile(r"Was (?:source-verified|primary-sourced|verified|price-only)[^?<]{0,20} approved by the FDA\?", re.I)
 
 
@@ -201,6 +205,8 @@ def check(pages, study, plant=""):
                 n = re.match(r"(\d{6})", f)
                 if n:
                     same_app(n.group(1), f)
+                if crl_page and re.search(r"ltr\.pdf$", f) and CRL_DATED_BY_APPROVAL.get(slug) == f:
+                    continue
                 if crl_page and re.search(r"ltr\.pdf$", f):
                     bad.append(f"{slug}: a Complete Response page cites an approval letter ({f})")
                 elif m.group(1) != (fda_day or day)[:4]:
