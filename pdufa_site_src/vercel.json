@@ -378,6 +378,11 @@
    "permanent": true
   },
   {
+   "source": "/api/v1/dataset",
+   "destination": "/api/v1/pdufa",
+   "permanent": true
+  },
+  {
    "source": "/pdufa/GH",
    "destination": "/calendar",
    "permanent": true
