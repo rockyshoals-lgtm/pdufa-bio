@@ -2,9 +2,10 @@
 """hold_size_figures.py -- hold every published figure that rests on an unmeasured market-cap tier.
 
 2026-12-24. The run-up study (pdufa_runup_bifrost_v2.csv, 1,165 FDA decisions) gives each decision a market-cap tier
-(Nano / Micro / Small / Mid / Large). Only 64 rows carry a market cap measured at the decision's eve date (a number in
-the `mcap` column, from backfill_runup_mcap_tier.py). 953 rows hold a size word ("micro", "large", ...) copied from an
-older file, and 148 carry a tier with no market cap on record. Some of those labels are badly wrong: Amneal is labeled
+(Nano / Micro / Small / Mid / Large). When the hold began, only 64 rows carried a market cap measured at the decision's
+eve date (a number in the `mcap` column, from backfill_runup_mcap_tier.py), 953 held a size word ("micro", "large", ...)
+copied from an older file, and 148 carried a tier with no market cap on record. With Amneal's 16 rows measured from SEC
+share counts the split is 80 / 939 / 146. Some of those labels are badly wrong: Amneal is labeled
 Micro while worth $2-4B, argenx Mid while worth $18-35B. Every by-size median the site printed (the cohort chips, the
 by-size tables, the market-cap study) was computed over those labels.
 

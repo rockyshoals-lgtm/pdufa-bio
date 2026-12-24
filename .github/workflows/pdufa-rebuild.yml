@@ -1554,8 +1554,9 @@ jobs:
       - name: "Links carry no raw spaces (FDA letter addresses)"
         run: python fix_href_spaces.py
 
-      # 2026-12-24: only 64 of the run-up study's 1,165 market-cap tiers rest on a market cap measured at the decision
-      # date (953 are size labels copied from an older file, e.g. Amneal "Micro" while worth $2-4B). While
+      # 2026-12-24: when the hold began, only 64 of the run-up study's 1,165 market-cap tiers rested on a market cap measured
+      # at the decision date (953 were size labels copied from an older file, e.g. Amneal "Micro" while worth $2-4B;
+      # 80 / 939 / 146 once Amneal's rows were measured). While
       # _size_hold.json says held, every by-size figure is taken down: cohort chips and lines, the /pdufa cohort cards,
       # the /learn and /runup-by-year by-size tables, the market-cap study's figures, unmeasured decision-page tiers and
       # the API's cohort fields. Last of the page writers (refresh_cohort_figures, build_cap_study_page,

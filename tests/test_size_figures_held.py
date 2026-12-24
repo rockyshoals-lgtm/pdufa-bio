@@ -2,9 +2,9 @@
 """test_size_figures_held.py -- while _size_hold.json holds them, no figure that rests on an unmeasured market-cap tier
 is published anywhere.
 
-2026-12-24. Only 64 of the run-up study's 1,165 tiers rest on a market cap measured at the decision date; 953 are size
-labels copied from an older file (Amneal labeled Micro while worth $2-4B, argenx Mid while worth $18-35B) and 148 have
-no market cap on record. hold_size_figures.py takes every by-size figure down after the builders run. This fails, while
+2026-12-24. When the hold began, only 64 of the run-up study's 1,165 tiers rested on a market cap measured at the
+decision date; 953 were size labels copied from an older file (Amneal labeled Micro while worth $2-4B, argenx Mid while
+worth $18-35B) and 148 had no market cap on record (80 / 939 / 146 once Amneal's rows were measured). hold_size_figures.py takes every by-size figure down after the builders run. This fails, while
 the hold is on, if any indexable page (or the API dataset) still shows:
 
   1. a home cohort chip (<span class="coh">) or the home "Cohort: the median decision-day stock move" note;

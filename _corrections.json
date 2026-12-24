@@ -2594,16 +2594,65 @@
   {
    "page": "/drug/revumenib",
    "was": "The title, opening, description and questions named the drug \"revumenib (pre-emptive therapy)\", the use studied in a trial.",
-   "now": "The title, opening, description and questions name it Revuforj (revumenib), the brand on its FDA approval. The page's heading and record rows keep the name of the tracked program.",
+   "now": "The title, opening, description and questions name it with Revuforj, the brand on its FDA approval, as \"revumenib (Revuforj)\". The heading and About section read the same since a later fix the same day; the record rows keep the names of the tracked trials.",
    "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib).",
    "date": "2026-12-24"
   },
   {
    "date": "2026-12-24",
+   "page": "/fda-decision/ACAD-2025-12-12",
+   "was": "The Announced line said \"2025-12-12 (Acadia release; no time printed)\", and the chart called December 12 the \"move day\".",
+   "now": "Acadia's release was published at 8:00 AM ET on December 12, 2025, before the US open, so the December 12 move includes the news. The Announced line gives that time, and the chart marks December 12 as the announcement day. The FDA's action day stays December 11, 2025.",
+   "source": "https://www.financialcontent.com/article/bizwire-2025-12-12-acadia-pharmaceuticals-announces-fda-approval-of-daybue-stix-trofinetide-for-oral-solution-a-new-powder-formulation-of-trofinetide-for-the-treatment-of-rett-syndrome"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/AMRX-2025-12-23",
+   "was": "The market-cap tier read \"Micro\".",
+   "now": "It reads \"Mid\". Amneal had 314,362,920 Class A shares outstanding on October 31, 2025 (10-Q cover page), which at the December 22, 2025 close of $12.82 is about $4.0 billion, in the $2 billion to $10 billion band.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1723128/000172312825000062/amrx-20250930.htm"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/drug/bictegravir",
+   "was": "The questions said \"Bictegravir is FDA-approved for HIV (approved Aug 27, 2026)\" and \"The FDA approved an application for Bictegravir on Aug 27, 2026\", as if that were bictegravir's first approval.",
+   "now": "They name the product the FDA approved that day, Bixlenvo (bictegravir and lenacapavir), and say that other approved products containing bictegravir are not tracked on the page.",
+   "source": "https://gilead.com/news/news-details/2026/u-s--fda-approves-gileads-bixlenvo-a-new-once-daily-single-tablet-option-for-virologically-suppressed-adults-with-hiv-including-those-on-complex-regimens"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/drug/revumenib",
+   "was": "The heading and About section still named the drug \"revumenib (pre-emptive therapy)\", a use studied in a trial after transplant.",
+   "now": "They read \"revumenib (Revuforj)\", as the title, opening, description and questions do. The FDA approved revumenib as Revuforj.",
+   "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib)."
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/research/pdufa-stock-run-up-by-market-cap",
+   "was": "The site published run-up and decision-day medians by market-cap tier: the market-cap study, the cohort chips on the home page, the cohort move on decision pages and /pdufa pages, and the by-size tables on /learn, /runup-by-year and other pages. Of the study's 1,165 tiers, only 64 rested on a market cap measured at the decision date; 953 were size labels copied from an older file and 148 had no market cap on record.",
+   "now": "Every figure by company size is held while company sizes are re-measured at each decision date from SEC share counts. The study page stays at its address with a note. A decision page shows a market-cap tier only where the market cap was measured at that date (80 rows); the others read \"Being re-measured\".",
+   "source": "pdufa.bio audit of the run-up study's market-cap column (December 24, 2026): 64 numeric market caps, 953 copied size labels and 148 blanks among 1,165 rows."
+  },
+  {
+   "date": "2026-12-24",
    "page": "/research/pdufa-stock-run-up-by-market-cap",
    "was": "The run-up study counted 13 Amneal (AMRX) decisions from April 2022 to November 2025 as micro-cap or nano-cap, and the Amneal decision pages from January to December 2025 said \"Market-cap tier: Micro\".",
-   "now": "Measured at each event date from Amneal's SEC share counts and the eve-of-decision close, the 2022 and 2023 decisions are small-cap ($0.8 billion to $1.3 billion, Class A and Class B shares together) and the 2024 and 2025 decisions are mid-cap ($2.1 billion to $3.9 billion). Those decision pages show the measured tier; the study's figures by company size stay held until every row is re-measured.",
+   "now": "Measured at each event date from Amneal's SEC share counts and the eve-of-decision close, the 2022 and 2023 decisions are small-cap ($0.8 billion to $1.3 billion, Class A and Class B shares together) and the 2024 and 2025 decisions are mid-cap ($2.1 billion to $4.0 billion). Those decision pages show the measured tier; the study's figures by company size stay held until every row is re-measured.",
    "source": "Amneal 10-Q cover pages: April 25, 2022 (150,807,252 Class A and 152,116,890 Class B shares), April 30, 2023 (153,337,273 and 152,116,890), and SEC share counts from April 30, 2024 to October 31, 2025 (308,651,373 to 314,362,920): https://www.sec.gov/Archives/edgar/data/1723128/000172312822000016/amrx-20220331.htm"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/JAZZ-2026-08-25",
+   "was": "Market-cap tier: Mid.",
+   "now": "Market-cap tier: Large. Jazz's market cap the evening before the decision was about $16.5 billion (64,914,577 shares at the $254.47 close of August 24, 2026).",
+   "source": "Jazz Pharmaceuticals 10-Q filed August 3, 2026: 64,914,577 ordinary shares outstanding as of July 27, 2026 (SEC filing 0001232524-26-000045)."
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/RARE-2026-09-17",
+   "was": "Market-cap tier: Mid.",
+   "now": "Market-cap tier: Small. Ultragenyx's market cap the evening before the decision was about $1.27 billion (98,588,873 shares at the $12.88 close of September 16, 2026).",
+   "source": "Ultragenyx 10-Q filed August 5, 2026: 98,588,873 shares of common stock outstanding as of July 31, 2026 (SEC filing 0001193125-26-333233)."
   },
   {
    "page": "/drug/anktiva",
@@ -2616,7 +2665,7 @@
    "page": "/drug/yeztugo",
    "was": "The question \"What is Yeztugo (lenacapavir) used for?\" answered that it is under FDA review for HIV pre-exposure prophylaxis (PrEP), though the FDA approved Yeztugo on Jun 18, 2025; the application under review is a supplement.",
    "now": "The answer says Yeztugo is FDA-approved (most recently on Jun 18, 2025) and has an application under FDA review for PrEP. 20 other drug pages with an approval and a pending application (Keytruda, Redemplo, Enflonsia among them) now say \"has an application under FDA review for\" in place of \"is under FDA review for\".",
-   "source": "Drugs@FDA, Yeztugo (NDA 220018 and 220020) approval of Jun 18, 2025; Gilead Q3 2026 10-Q (pending PrEP application, goal date Feb 2, 2027).",
+   "source": "Drugs@FDA, Yeztugo (NDA 220018 and 220020) approval of Jun 18, 2025; Gilead release, June 15, 2026 (FDA accepted the sNDA for once-weekly oral Yeztugo for PrEP; PDUFA action date February 2, 2027): https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-gileads-application-for-investigational-once-weekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-prevention",
    "date": "2026-12-24"
   }
  ],
