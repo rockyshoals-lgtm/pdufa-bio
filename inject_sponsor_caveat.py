@@ -30,6 +30,11 @@ SITE = os.path.join(HERE, "pdufa_site_src")
 B, E = "<!--CAVEAT:BEGIN-->", "<!--CAVEAT:END-->"
 
 
+def _stop(q):
+    """The full stop after a quoted sentence, unless the quote already ends with its own."""
+    return "" if str(q).rstrip().endswith((".", "!", "?")) else "."
+
+
 def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", str(s or "").lower()).strip("-")
 
@@ -59,8 +64,11 @@ def main():
             # company's report of what the FDA said, so two statements need not be fused into one quote.
             # 2026-12-24 (OMW, Organogenesis): `sponsor_caveat_2_lead` replaces "the FDA" when the second fragment is
             # the company's own statement, not its report of the FDA's ("It also said: ...").
-            + (f'. It also said{_html.escape(str(d.get("sponsor_caveat_2_lead", " the FDA")))} '
-               f'&ldquo;{_html.escape(str(d.get("sponsor_caveat_2")).strip())}&rdquo;.'
+            # 2026-12-24 (upkeep red team): no second full stop after a quote that already ends with one
+            # ('remediation.". It also said').
+            + (f'{_stop(caveat)} It also said{_html.escape(str(d.get("sponsor_caveat_2_lead", " the FDA")))} '
+               f'&ldquo;{_html.escape(str(d.get("sponsor_caveat_2")).strip())}&rdquo;'
+               f'{_stop(str(d.get("sponsor_caveat_2")))}'
                if str(d.get("sponsor_caveat_2") or "").strip() else "")
             + (f' <a href="{_html.escape(url)}" rel="nofollow" style="color:#9ec5ff">'
                f'{_html.escape(label)}</a>.' if url.startswith("http") else "")
@@ -161,7 +169,8 @@ def date_caveat(r):
     date is recorded. Tied to nothing else on the page (no sparkline, no price data)."""
     d = (r or {}).get("_d") or {}
     cal = str(d.get("sponsor_caveat_cal") or "").strip()
-    full = str(d.get("sponsor_caveat") or "")
+    # 2026-12-24 (ORGO): the date may be named in the second fragment ("... expected to be extended from April 24, 2027")
+    full = str(d.get("sponsor_caveat") or "") + " " + str(d.get("sponsor_caveat_2") or "")
     day = str((r or {}).get("d") or "")
     if not cal or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day) or not re.search(r"\bextend", cal, re.I):
         return ""
@@ -173,7 +182,10 @@ def date_caveat(r):
     rel = ""
     if re.fullmatch(r"\d{4}-\d{2}-\d{2}", when):
         ry, rm, rd = when.split("-")
-        rel = f", per its release of {MONTHS[int(rm) - 1]} {int(rd)}, {ry}"
+        # name the source by its kind: a 10-Q is not a release (2026-12-24, ORGO)
+        km = re.search(r"\b(10-Q|10-K|8-K|6-K|20-F)\b", str(d.get("sponsor_caveat_source") or ""))
+        kind = km.group(1) if km else "release"
+        rel = f", per its {kind} of {MONTHS[int(rm) - 1]} {int(rd)}, {ry}"
     return f"{who} expects this date to be extended{rel}"
 
 

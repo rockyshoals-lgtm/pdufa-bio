@@ -52070,7 +52070,7 @@ export default [
   "company": "Organogenesis Holdings Inc.",
   "d": "2027-04-24",
   "dp": "day",
-  "name": "ReNu - knee osteoarthritis pain (BLA)",
+  "name": "Amnuvx (formerly ReNu) - knee osteoarthritis pain (BLA)",
   "type": "PDUFA",
   "ta": "Other",
   "cap": "Micro",
@@ -52101,7 +52101,9 @@ export default [
    "sponsor_caveat_date": "2026-11-05",
    "sponsor_caveat_checked": "2026-12-24",
    "sponsor_caveat_cal": "Organogenesis expects this PDUFA date to be extended (10-Q 2026-11-05)",
-   "sponsor_caveat_2_lead": ":"
+   "sponsor_caveat_2_lead": ":",
+   "name_note": "Named Amnuvx in Organogenesis's 10-Q filed November 5, 2026 (the BLA submitted April 24, 2026); the company's Q3 2026 call calls it 'formerly ReNu program'. Renamed 2026-12-24; the event page keeps /pdufa/ORGO-renu.",
+   "name_source_url": "https://www.sec.gov/Archives/edgar/data/1661181/000119312526449888/orgo-20260930.htm"
   }
  },
  {
