@@ -203,7 +203,7 @@ def main():
     eves = study_eves()
     import fix_chart_captions as fcc
     ds = fcc.pairs()
-    changed = removed = day_fixed = day_added = 0
+    changed = removed = day_fixed = day_added = run_added = run_removed = 0
     for p in sorted(glob.glob(os.path.join(SITE, "fda-decision", "*", "index.html"))):
         pid = os.path.basename(os.path.dirname(p))
         tk, d = pid.split("-", 1)
@@ -218,6 +218,20 @@ def main():
                 new = OLD_CHIP.sub(f'<div class="kv"><span>120-day run-up (T-120→T-1)</span><b>{run}</b></div>', new)
         if run is not None and RUN_CHIP.search(new):
             new = RUN_CHIP.sub(lambda m: m.group(1) + run + m.group(2), new)
+        elif run is None and (tk, d) in fig and RUN_ROW.search(new):
+            # 2026-12-24 (OMW): the study holds this event but has no T-120 figure for it (left blank, e.g. a window
+            # reaching into held closes): the page shows none either, rather than an older figure
+            new = RUN_ROW.sub("", new, count=1)
+            run_removed += 1
+        elif run is not None:
+            # 2026-12-24 (OMW): 44 pages the study measured never carried the run-up row (their page builder had no
+            # price window). Add it right after Outcome, ahead of the decision-day move, so every measured event
+            # shows its run-up (the ticker hubs' "measured run-up on every one" rests on this).
+            m = OUTCOME_ROW.search(new)
+            if m:
+                new = (new[:m.end()] + f'<div class="kv"><span>120-day run-up (T-120→T-1)</span><b>{run}</b></div>'
+                       + new[m.end():])
+                run_added += 1
         if day is not None and (tk, d) in eves:
             had = DAY_CHIP.search(new)
             label, _cap = fcc.basis(new, d, ds.get((tk, d)))
@@ -237,7 +251,7 @@ def main():
                 with open(p, "w", encoding="utf-8", newline="") as fh:
                     fh.write(new)
     print(f"decision pages: {changed} updated ({removed} old low-high chips removed: event not in the study; "
-          f"{day_fixed} decision-day moves corrected, {day_added} added to key facts){' DRY RUN' if a.dry_run else ''}")
+          f"{day_fixed} decision-day moves corrected, {day_added} added to key facts; {run_added} run-up rows added, {run_removed} removed){' DRY RUN' if a.dry_run else ''}")
 
 
 if __name__ == "__main__":

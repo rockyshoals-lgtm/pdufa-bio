@@ -43,13 +43,26 @@ def holds():
     return {k: v for k, v in d.items() if not k.startswith("_") and isinstance(v, dict) and v.get("before")}
 
 
-def note(t, before):
+
+def t120_window_held(ticker, decision_date):
+    """True when a T-120 window for this event would reach back before its ticker's hold date (_price_hold.json):
+    add_t120_baseline.py and backfill_runup_blanks.py then leave its T-120 cells blank rather than fill them from the
+    held closes. 120 sessions are about 175 calendar days; 180 keeps a margin."""
+    spec = holds().get((ticker or "").strip().upper())
+    if not spec or len(decision_date or "") < 10:
+        return False
+    start = dt.date.fromisoformat(decision_date[:10]) - dt.timedelta(days=180)
+    return start.isoformat() < spec["before"]
+
+def note(t, before, has_runup=True):
     b = dt.date.fromisoformat(before)
     when = f"{b.strftime('%B')} {b.day}, {b.year}"
+    tail = ("The run-up and decision-day figures come from the run-up study and are not affected." if has_runup else
+            "The decision-day figure comes from the run-up study and is not affected; the study has no 120-day run-up "
+            "for this decision, because its window reaches into the same held closes.")
     return (f'<p class="note" data-price-held style="color:#9db3d4;font-size:13px">The price chart for this decision '
             f'is held while the chart&rsquo;s saved {t} closes before {when} are re-checked against a second source '
-            f'(<a href="/corrections" style="color:#f0c86a">correction</a>). The run-up and decision-day figures come '
-            f'from the run-up study and are not affected.</p>')
+            f'(<a href="/corrections" style="color:#f0c86a">correction</a>). {tail}</p>')
 
 
 def mdy(s):
@@ -60,11 +73,18 @@ def mdy(s):
 def decision_page(h, t, before):
     """Returns (html, chart_held)."""
     m = re.search(r"T-120 \((\d{1,2}/\d{1,2}/\d{2})\)", h)
+    has_runup = "<span>120-day run-up (T-120→T-1)</span>" in h
+    if "data-price-held" in h:
+        # already held: keep the note true to the page (a run-up row can be dropped later by the study)
+        h = re.sub(r'<p class="note" data-price-held[^>]*>.*?</p>', lambda _: note(t, before, has_runup), h, count=1,
+                   flags=re.S)
+        return h, True
     if not m or mdy(m.group(1)).isoformat() >= before:
-        return h, "data-price-held" in h
+        return h, False
     # the chart block and the note under it; the 120-day run-up and decision-day figures stay (they are written by
     # sync_decision_runup_chip.py from the run-up study, not from the chart's saved closes)
-    h = re.sub(r"<!--PH:B-->.*?<!--PH:E-->(?:<div class=\"note\">[^<]*</div>)?", note(t, before), h, count=1, flags=re.S)
+    h = re.sub(r"<!--PH:B-->.*?<!--PH:E-->(?:<div class=\"note\">[^<]*</div>)?", note(t, before, has_runup), h, count=1,
+               flags=re.S)
     return h, True
 
 

@@ -5,7 +5,7 @@ extend_runup_study.py appends a decision's row on the first run after the decisi
 some rows the T-120 baseline) cannot be computed yet; rows are "appended, never rewritten", so those cells stayed blank
 forever and every post-decision figure silently excluded the newest events. This fills ONLY empty cells, from FMP closes
 via price_source, with the study's own conventions (eve = last session strictly before the decision; post_N = eve close
--> close N sessions later, percent; T-120_* fractions from 120 sessions before eve). A cell that already holds a value
+-> close N sessions later, percent; T-120_* fractions from 120 sessions before eve, computed by add_t120_baseline.compute). A cell that already holds a value
 is never touched. Facts only, not investment advice.
 
     python backfill_runup_blanks.py [--dry-run]
@@ -21,6 +21,7 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from site_dates import eastern_today  # noqa: E402
+from add_t120_baseline import compute as t120_compute, held  # noqa: E402
 
 CSVF = os.path.join(HERE, "pdufa_runup_bifrost_v2.csv")
 POST = {"post_1d": 1, "post_2d": 2, "post_5d": 5}
@@ -60,11 +61,12 @@ def main():
             j = eve_i + POST[k]
             if j < len(closes) and eve_p:
                 r[k] = (closes[j] / eve_p - 1) * 100; filled += 1
+        if need_120 and held(r["ticker"], d):
+            need_120 = []          # the window reaches into closes held in _price_hold.json
         if need_120 and eve_i >= 120 and closes[eve_i - 120]:
-            base = closes[eve_i - 120]
-            vals = {"T-120_T-1": closes[eve_i - 1] / base - 1 if eve_i >= 1 else None,
-                    "T-120_T-7": closes[eve_i - 7] / base - 1, "T-120_T-3": closes[eve_i - 3] / base - 1,
-                    "T-120_peak": max(closes[eve_i - 120:eve_i]) / base - 1}
+            # 2026-12-24 (OMW): the same measurement as add_t120_baseline.py (T-1 is the eve close; the peak window
+            # includes the eve). This step used the close before the eve and left the eve out of the peak.
+            vals = t120_compute(list(zip(dates, closes)), d)
             for k in need_120:
                 if vals.get(k) is not None:
                     r[k] = vals[k]; filled += 1

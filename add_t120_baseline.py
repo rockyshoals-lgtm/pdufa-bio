@@ -65,6 +65,15 @@ def bars(t, start, end):
     return [[d, c] for d, c in price_source.closes(t, start, end)]
 
 
+def held(tk, d):
+    """2026-12-24 (OMW): a T-120 window reaching into a ticker's held closes (_price_hold.json) stays blank."""
+    try:
+        from hold_price_figures import t120_window_held
+    except ImportError:
+        return False
+    return t120_window_held(tk, d)
+
+
 def compute(b, decision_date):
     """-> dict of the four fractions, or {} if the window is not fully available."""
     if not b:
@@ -136,6 +145,8 @@ def main():
             continue                      # already computed
         if not a.all and k in short:
             continue                      # known to lack the window; do not retry nightly
+        if held(tk, d):
+            continue                      # the window reaches into closes held in _price_hold.json
         if k not in cache:
             todo.append((tk, d, k))
     if a.limit:
@@ -185,7 +196,7 @@ def main():
         if had and not a.all:
             filled += 1
             continue                      # never recompute a value we already have
-        vals = compute(cache.get(k) or [], d) if len(d) == 10 else {}
+        vals = compute(cache.get(k) or [], d) if len(d) == 10 and not held(tk, d) else {}
         if vals:
             filled += 1
             new += 1
