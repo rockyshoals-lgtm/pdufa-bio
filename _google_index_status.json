@@ -10199,10 +10199,10 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
-"/drug/risperidone-extended": {
-"checked": "2026-12-17",
+"/drug/risperidone-extended-release": {
+"checked": "2026-12-24",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/risto-cel": {
@@ -14981,8 +14981,8 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
-"/fda-decision/AMRX-2025-09-04": {
-"checked": "2026-12-23",
+"/fda-decision/AMRX-2025-09-05": {
+"checked": "2026-12-24",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"

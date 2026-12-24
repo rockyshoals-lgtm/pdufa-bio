@@ -8,7 +8,7 @@
  "t120_coverage_n": 1131,
  "t120_coverage_pct": 97.1,
  "T-120_T-1_median_pct": 4.29,
- "T-120_T-1_mean_pct": 9.59,
+ "T-120_T-1_mean_pct": 9.6,
  "T-120_T-7_median_pct": 4.47,
  "T-120_T-7_mean_pct": 9.48,
  "T-120_T-3_median_pct": 4.78,
@@ -17,8 +17,8 @@
  "T-120_peak_mean_pct": 28.6,
  "runup_30d_median": 0.72,
  "runup_21d_median": 0.31,
- "runup_14d_median": 0.16,
- "runup_7d_median": -0.03,
+ "runup_14d_median": 0.17,
+ "runup_7d_median": -0.02,
  "runup_5d_median": 0.0,
  "runup_3d_median": 0.0,
  "post_1d_median": -0.02,
@@ -32,20 +32,20 @@
  "post_5d_median_crl": -6.42,
  "cohort_abs_move": {
   "Nano (<$50M)": {
-   "median_abs_pct": 9.0909,
-   "n": 33
+   "median_abs_pct": 9.285,
+   "n": 32
   },
   "Micro ($50M-$300M)": {
-   "median_abs_pct": 4.1706,
-   "n": 136
+   "median_abs_pct": 4.8403,
+   "n": 124
   },
   "Small ($300M-$2B)": {
-   "median_abs_pct": 3.5651,
-   "n": 154
+   "median_abs_pct": 3.4674,
+   "n": 158
   },
   "Mid ($2B-$10B)": {
-   "median_abs_pct": 2.3665,
-   "n": 164
+   "median_abs_pct": 2.3654,
+   "n": 173
   },
   "Large (>$10B)": {
    "median_abs_pct": 0.9871,
