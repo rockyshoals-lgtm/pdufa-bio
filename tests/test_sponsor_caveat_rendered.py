@@ -100,7 +100,48 @@ def test_sponsor_caveat_calendar_tag():
     assert not bad, "sponsor-caveat calendar tags wrong:\n  " + "\n  ".join(bad)
 
 
+def test_sponsor_caveat_on_drug_pages():
+    """2026-12-24 (upkeep red team, ORGO): /drug/amnuvx carried none of Organogenesis's words that /ticker/ORGO and
+    the event page carried. Every drug page that links an upcoming row with a sponsor statement carries the quote box
+    (its marker and the statement's opening words); where the statement is about that date, the FAQ answer carries
+    the short note. PLANT=1 deletes one box and must FAIL."""
+    sys.path.insert(0, HERE)
+    from inject_sponsor_caveat import date_caveat
+    src = io.open(DATASET, encoding="utf-8", errors="replace").read().replace("\x00", "")
+    rows = json.loads(src[src.index("["):src.rindex("]") + 1])
+    drug = sorted(glob.glob(os.path.join(SITE, "drug", "*", "index.html")))
+    docs = {p: io.open(p, encoding="utf-8", errors="replace").read() for p in drug}
+    if os.environ.get("PLANT") == "1":
+        for p, doc in docs.items():
+            m = re.search(r"<!--DCAVEAT:BEGIN:[^>]*-->.*?<!--DCAVEAT:END:[^>]*-->", doc, re.S)
+            if m:
+                docs[p] = doc.replace(m.group(0), "", 1)
+                break
+    bad, checked = [], 0
+    for r in rows:
+        d = r.get("_d") or {}
+        caveat = str(d.get("sponsor_caveat") or "").strip()
+        own = str(r.get("url") or "")
+        if (not caveat or r.get("type") != "PDUFA" or str(r.get("st") or "") == "Decided"
+                or not own.startswith("/pdufa/")):
+            continue
+        head = re.sub(r"\s+", " ", caveat)[:40]
+        note = date_caveat(r)
+        for p, doc in docs.items():
+            if f'href="{own}"' not in doc:
+                continue
+            checked += 1
+            slug = os.path.basename(os.path.dirname(p))
+            if f"<!--DCAVEAT:BEGIN:{r.get('id')}-->" not in doc or (head not in doc and head.replace("'", "&#x27;") not in doc):
+                bad.append(f"/drug/{slug}: no sponsor statement for {r.get('t')} ('{head}...')")
+            if note and (note[0].upper() + note[1:]) not in doc:
+                bad.append(f"/drug/{slug}: FAQ lacks '{note}'")
+    assert checked > 0, "no drug page links a row with a sponsor statement -- guard cannot see"
+    assert not bad, "sponsor statements missing from drug page(s):\n  " + "\n  ".join(bad)
+
+
 if __name__ == "__main__":
     test_sponsor_caveat_rendered()
     test_sponsor_caveat_calendar_tag()
+    test_sponsor_caveat_on_drug_pages()
     print("OK")

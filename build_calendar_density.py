@@ -13,7 +13,9 @@ This rewrites the chart's bars, week tooltips and footer from api/v1/dataset.mjs
     the month rules and legend are left as they are);
   * every PDUFA row whose goal date is known to the DAY and falls in that frame, decided or not, at its
     goal date (the date the FDA set, which is what the chart has always plotted);
-  * stacked by the row's market-cap tier, bottom to top Nano, Micro, Small, Mid, Large, then Unlisted;
+  * one plain bar per week with its count (2026-12-24, upkeep red team: the bars were stacked by the row's
+    market-cap tier, but 48 of those tiers rested on an undated market cap and 13 were typed by hand, so the size
+    stacking and its legend are gone; the rows' tiers are not used here at all);
   * the footer counts those decisions and, separately, the PDUFA goals in the frame that are known only
     to a month or quarter, which are not placed on any week.
 The tooltip tickers are exactly the dataset rows of that week. tests/test_calendar_density.py fails the
@@ -49,6 +51,12 @@ TOP = 54.0                           # the tallest stack may reach y=54 (axis ar
 TIERS = [("Nano", "#ffd27a"), ("Micro", "#f0c86a"), ("Small", "#46d17f"), ("Mid", "#5b8fd0"),
          ("Large", "#33547e"), ("Unlisted", "#28405f")]
 TIER_NAMES = [t for t, _ in TIERS]
+
+BAR = "#5b8fd0"
+ARIA = "Weekly FDA decision density, July to December 2026"
+# the old size legend (one swatch and name per tier), above the axis
+LEGEND = re.compile(r'<rect x="[\d.]+" y="9" width="9" height="9" rx="2" fill="#[0-9a-f]{6}"/>'
+                    r'<text x="[\d.]+" y="17" fill="#9db3d4" font-size="10\.5">(?:Nano|Micro|Small|Mid|Large|Unlisted)</text>')
 
 SVG_OPEN = re.compile(r'<svg [^>]*aria-label="Weekly FDA decision density[^"]*">')
 # everything after the axis baseline, up to the end of the svg, is ours to rewrite
@@ -106,29 +114,19 @@ def render(weeks, approx):
         if not w:
             out.append(f'<rect x="{fmt(x)}" y="186" width="{BAR_W}" height="3" rx="1" fill="#132745"/>')
             continue
-        counts = {t: sum(1 for r in w if tier(r) == t) for t in TIER_NAMES}
         n = len(w)
-        mix = ", ".join(f"{counts[t]} {t}" for t in TIER_NAMES if counts[t])
         tickers = " ".join(sorted({str(r.get("t") or "").upper() for r in w}))
-        title = f"Week of {week_label(i)} · {n} decision{'s' if n != 1 else ''} · {mix}\n{tickers}"
-        g = [f"<g><title>{html.escape(title, quote=False)}</title>"]
-        cum = 0
-        for t, color in TIERS:
-            k = counts[t]
-            if not k:
-                continue
-            cum += k
-            y = BASE - unit * cum
-            g.append(f'<rect x="{fmt(x)}" y="{fmt(y)}" width="{BAR_W}" height="{fmt(unit * k - 1.2)}" rx="1.5" '
-                     f'fill="{color}"/>')
+        title = f"Week of {week_label(i)} · {n} decision{'s' if n != 1 else ''}\n{tickers}"
+        g = [f"<g><title>{html.escape(title, quote=False)}</title>",
+             f'<rect x="{fmt(x)}" y="{fmt(BASE - unit * n)}" width="{BAR_W}" height="{fmt(unit * n - 1.2)}" rx="1.5" '
+             f'fill="{BAR}"/>']
         if n >= 3:
             g.append(f'<text x="{fmt(x + BAR_W / 2)}" y="{fmt(BASE - unit * n - 3)}" fill="#eef4fc" font-size="10" '
                      f'font-weight="700" text-anchor="middle">{n}</text>')
         g.append("</g>")
         out.append("".join(g))
     total = sum(len(w) for w in weeks)
-    foot = (f"{total} scheduled FDA decision{'s' if total != 1 else ''} across {WEEKS} weeks, stacked by "
-            f"market-cap tier")
+    foot = f"{total} scheduled FDA decision{'s' if total != 1 else ''} across {WEEKS} weeks"
     if approx:
         foot += f" · plus {approx} more dated only to a month or quarter"
     foot += ". Hover a bar for the week&#8217;s tickers."
@@ -148,6 +146,9 @@ def rebuild(doc, rows):
         return None
     weeks, approx = weekly(rows)
     new_svg = svg[:b.start(2)] + render(weeks, approx) + svg[b.end(2):]
+    head = LEGEND.sub("", new_svg[:new_svg.index(b.group(1))])
+    head = re.sub(r'aria-label="Weekly FDA decision density[^"]*"', f'aria-label="{ARIA}"', head, count=1)
+    new_svg = head + new_svg[new_svg.index(b.group(1)):]
     return doc[:m.start()] + new_svg + doc[end:]
 
 

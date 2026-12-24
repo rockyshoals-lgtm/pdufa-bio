@@ -24,8 +24,14 @@ FX = json.load(open(os.path.join(HERE, "tests", "fixtures", "sec_companyfacts_am
 CO = {k: M.extract(v) for k, v in FX.items() if not k.startswith("_")}
 
 
+M._PX = {}   # fixture closes only: measure() reads the saved FMP close for (ticker, eve), never the CSV's eve_price
+
+
 def row(ticker, eve, price, company):
-    return {"ticker": ticker, "eve_date": eve, "eve_price": str(price), "company": company, "pdufa_date": eve}
+    if price:
+        M._PX.setdefault(ticker, {})[eve] = price
+    # the CSV's own (dividend-adjusted) eve_price is deliberately wrong here: it must never be used
+    return {"ticker": ticker, "eve_date": eve, "eve_price": "999999", "company": company, "pdufa_date": eve}
 
 
 def self_tests():
@@ -112,6 +118,18 @@ def self_tests():
            "unmeasured", "later filing has no count")
     expect("before that filing", M.measure(row("GAPB", "2022-05-01", 2.0, "Gap Bio"), gap, ""), "measured",
            shares=5000000)
+    # 12a. 2026-12-24: the price is the saved split-adjusted close, named per record; no saved close -> unmeasured
+    r = M.measure(row("AMRX", "2024-05-01", 7.0, name), amrx, "Amneal Pharmaceuticals, Inc.")
+    if r.get("eve_price") != 7.0 or r.get("price_source") != M.PRICE_SOURCE:
+        bad.append(f"price source: eve_price={r.get('eve_price')!r} source={r.get('price_source')!r}")
+    expect("no saved close", M.measure(row("AMRX", "2024-05-02", 0, name), amrx, ""), "unmeasured",
+           "no as-traded close on file")
+    # 12b. a 2-for-1 change in the counts after the eve (below the 3x JUMP) is a possible split with saved closes
+    two_for_one = {"name": "Fixture Twofer Bio", "splits": [], "filings": [],
+                   "shares": [{"end": "2024-01-31", "val": 10_000_000, "accn": "a1", "form": "10-K", "filed": "2024-02-20"},
+                              {"end": "2024-07-31", "val": 20_100_000, "accn": "a2", "form": "10-Q", "filed": "2024-08-08"}]}
+    expect("2-for-1 after the eve", M.measure(row("TWOF", "2024-03-01", 5.0, "Fixture Twofer Bio"), two_for_one, ""),
+           "unmeasured", "possible split")
     # 12. tier thresholds (one owner: fmp_mcap.tier_label)
     for m, t in ((49_999_999, "Nano (<$50M)"), (50e6, "Micro ($50M-$300M)"), (300e6, "Small ($300M-$2B)"),
                  (2e9, "Mid ($2B-$10B)"), (10e9, "Large (>$10B)")):
@@ -139,6 +157,8 @@ def record_checks():
                 bad.append(f"{k}: measured record inconsistent")
             elif r["shares_asof"] > r["eve_date"]:
                 bad.append(f"{k}: share count dated after the eve")
+            elif not r.get("price_source"):
+                bad.append(f"{k}: measured record names no price source")
         elif not r.get("reason") or r.get("tier"):
             bad.append(f"{k}: unmeasured record without a reason or with a tier")
     return bad, len(recs)

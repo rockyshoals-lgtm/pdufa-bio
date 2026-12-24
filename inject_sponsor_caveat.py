@@ -115,6 +115,7 @@ def main():
                 n += 1
                 print(f"  caveat rendered on {os.path.relpath(p, SITE)}")
     print(f"sponsor caveats: {n} page(s) updated")
+    print(f"sponsor caveat drug pages: {drug_pages(rows)} page(s) updated")
     print(f"sponsor caveat calendar tags: {tag_calendar(rows)} calendar page(s) updated")
     return 0
 
@@ -239,6 +240,74 @@ def tag_home(rows, tags):
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
           "November", "December"]
 
+
+
+DB, DE = "<!--DCAVEAT:BEGIN:{}-->", "<!--DCAVEAT:END:{}-->"
+
+
+def _block(r):
+    """The same quote box as the event page's, for one row (without its markers)."""
+    d = r.get("_d") or {}
+    caveat = str(d.get("sponsor_caveat") or "").strip()
+    company = str(r.get("company") or "the sponsor").strip()
+    url = str(d.get("sponsor_caveat_url") or d.get("source_url_2") or d.get("source_url") or r.get("url") or "")
+    label = str(d.get("sponsor_caveat_source") or d.get("source") or "the company's release")
+    c2 = str(d.get("sponsor_caveat_2") or "").strip()
+    return ('<div style="background:#0c1d38;border:1px solid #1e3a63;border-radius:12px;padding:13px 15px;margin:12px 0">'
+            '<b style="color:#e3ba5e">What the sponsor said about the review</b><div style="color:#9db3d4;'
+            f'font-size:13.5px;margin-top:6px;line-height:1.65">{_html.escape(company)}, in its own words: '
+            f'&ldquo;{_html.escape(caveat)}&rdquo;'
+            + (f'{_stop(caveat)} It also said{_html.escape(str(d.get("sponsor_caveat_2_lead", " the FDA")))} '
+               f'&ldquo;{_html.escape(c2)}&rdquo;{_stop(c2)}' if c2 else "")
+            + (f' <a href="{_html.escape(url)}" rel="nofollow" style="color:#9ec5ff">{_html.escape(label)}</a>.'
+               if url.startswith("http") else "")
+            + "</div></div>")
+
+
+def drug_pages(rows):
+    """2026-12-24 (upkeep red team, ORGO): /drug/amnuvx carried none of Organogenesis's words while /ticker/ORGO and
+    the event page did. Every drug page that lists an upcoming row with a sponsor statement gets the same quote box,
+    under the page's opening paragraph (which states the date), and, where the statement is about that date
+    (date_caveat), the FAQ's "PDUFA date is <day>." answer carries the short note. Decided rows are left to their
+    event pages. Marker-bounded per row and idempotent; build_drug_pages.py runs before this step in CI."""
+    import glob
+    drug = sorted(glob.glob(os.path.join(SITE, "drug", "*", "index.html")))
+    n = 0
+    for r in rows:
+        d = r.get("_d") or {}
+        own = str(r.get("url") or "")
+        if (not str(d.get("sponsor_caveat") or "").strip() or r.get("type") != "PDUFA"
+                or str(r.get("st") or "") == "Decided" or not own.startswith("/pdufa/")):
+            continue
+        b, e = DB.format(r.get("id")), DE.format(r.get("id"))
+        block = b + _block(r) + e
+        note = date_caveat(r)
+        for p in drug:
+            doc = io.open(p, encoding="utf-8", errors="replace").read()
+            if f'href="{own}"' not in doc:
+                continue
+            base = (doc.split(b, 1)[0] + doc.split(e, 1)[1]) if (b in doc and e in doc) else doc
+            i = base.find("<!--FRESH:END-->")
+            j = base.find("</p>", i) if i >= 0 else -1
+            if j < 0:
+                h = base.find("</h1>")
+                if h < 0:
+                    continue
+                at = h + len("</h1>")
+            else:
+                at = j + len("</p>")
+            new = base[:at] + block + base[at:]
+            if note:
+                y, mo, dd = str(r.get("d")).split("-")
+                day = f"{MONTHS[int(mo) - 1][:3]} {int(dd)}, {y}"
+                sent = note[0].upper() + note[1:] + "."
+                new = re.sub(re.escape(f"PDUFA date is {day}.") + r"(?! " + re.escape(sent) + ")",
+                             f"PDUFA date is {day}. {sent}", new)
+            if new != doc:
+                io.open(p, "w", encoding="utf-8").write(new)
+                n += 1
+                print(f"  caveat rendered on {os.path.relpath(p, SITE)}")
+    return n
 
 if __name__ == "__main__":
     sys.exit(main())

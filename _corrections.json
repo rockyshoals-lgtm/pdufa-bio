@@ -2691,6 +2691,20 @@
   },
   {
    "date": "2026-12-24",
+   "page": "/research/conference-runup",
+   "was": "The conference run-up study published medians and a tier mix by company size (for example nano-caps at a median of −7.86%, n=108), and every /conference page carried a by-size block, from point-in-time market caps whose share counts mixed shares outstanding with shares issued: Merck's quarter-end issued count of 3,577,103,522, which includes treasury shares, against about 2.5 billion outstanding put Merck at $311.9 billion in place of about $216.7 billion on October 24, 2025. The same share-count file also held a few filing scale errors and ADS counts beside ordinary-share counts.",
+   "now": "Every figure of the study that rests on company size is held: the tier table, the tier mix, the tier answer in the FAQ, the size blocks on the /conference pages and the tier column of both CSV downloads. They return once sizes are re-measured from shares outstanding only and checked. The study's figures that do not use size (overall, by year, by conference) are unchanged.",
+   "source": "SEC XBRL company facts for Merck & Co. (CIK 310158): CommonStockSharesIssued 3,577,103,522 at September 30, 2025; dei EntityCommonStockSharesOutstanding about 2.5 billion on the 10-Q cover: https://data.sec.gov/api/xbrl/companyfacts/CIK0000310158.json"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/research/conference-runup",
+   "was": "The study said it computes market cap \"as of the day of each presentation\".",
+   "now": "It says what the code does: market cap as of the last trading day before each row's anchor day (the share count on or before that day times that close, split-unadjusted).",
+   "source": "rebuild_conference_study.py (raw_price uses the last close before the anchor day)"
+  },
+  {
+   "date": "2026-12-24",
    "page": "/runup-by-year",
    "was": "The by-year table had a \"Run-up 30d\" column described as the run-up \"measured over 30 trading days\". For the events from the research set (2020 to early 2026) that figure was measured over 30 calendar days, about 20 trading days; only the events added since were measured over 30 trading days, so each year's median mixed two windows. The method note also said every close was split-adjusted only, while the research set's closes for some dividend-paying companies, such as Pfizer and Merck, were also adjusted for dividends.",
    "now": "The 30-day column is removed until every event is measured over one window. The method note says which closes were also adjusted for dividends: for nine in ten of those events that moves the T-120 run-up by under 1.7 points, and it changes a one-day move only on an ex-dividend day. The T-120, peak, decision-day and T+5 figures are unchanged.",

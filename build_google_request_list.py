@@ -59,6 +59,10 @@ PINNED = [
     ("/learn/what-is-a-crl", "recrawl: CRL explainer now quotes the FDA's released-letter counts (PR 872)", "2027-01-07"),
     ("/crl/review-clock", "recrawl: opens with the 304-day median, receipt to CRL (PR 872)", "2027-01-07"),
     ("/research/fda-decision-timing", "recrawl: headline gives the early, on-time and late shares (PR 872)", "2027-01-07"),
+    # 2026-12-24 (PR 890): the run-up study's by-size figures came down while company sizes are re-measured at each
+    # decision date; its title and description changed, and an indexed copy would still quote the old figures.
+    ("/research/pdufa-stock-run-up-by-market-cap", "recrawl: by-size figures held, new title and description (PR 890)",
+     "2027-01-07"),
 ]
 
 

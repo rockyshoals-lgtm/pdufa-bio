@@ -1,0 +1,5 @@
+{
+ "held": true,
+ "since": "2026-12-24",
+ "reason": "The conference run-up study's point-in-time company sizes (cap_tier_pit, mcap_pit) multiply a close by the latest SEC share count on or before each row's anchor day, taken from a cache that mixes shares outstanding with shares issued (Merck's quarter-end 'issued' count of 3,577,103,522 against about 2.5 billion outstanding, so $311.9B in place of about $216.7B on October 24, 2025), with XBRL scale errors (one ticker at 55.3 billion shares) and with ADS counts next to ordinary-share counts. A rough check flagged 211 of the 1,106 measured rows and at least 20 whose tier would change. The study's by-size figures are held until the sizes are re-measured from shares outstanding and checked. The figures that do not use size (overall, by year, by conference) are not affected. Set held to false to stop the hold: hold_conference_size_figures.py then does nothing."
+}
