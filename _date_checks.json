@@ -9380,6 +9380,30 @@
    "by": "manual",
    "note": "Zealand release Dec 21, 2026: 'FDA has set a Prescription Drug User Fee Act (PDUFA) target action date at the end of the second quarter of 2027.' Row stays quarter-precision Q2 2027 (read 2026-12-24)",
    "sig": "fedbb29b7c30ab8c"
+  },
+  "pdufa_azn_2027-06-30_orpathys": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/orpathys-plus-tagrisso-granted-priority-review-in-the-us-for-patients-with-met-driven-egfr-mutated-lung-cancer-after-progression-on-tagrisso.html",
+   "by": "manual",
+   "note": "AstraZeneca release published 30 November 2026 re-read: the PDUFA date 'is anticipated during the second quarter of 2027' (quarter only)",
+   "sig": "b52ddd88f928e881"
+  },
+  "pdufa_azn_2027-06-30_sone-ve": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/sonesitatug-vedotin-granted-priority-review-us-for-2nd-later-line-treatment-patients-with-cldn182-positive-advanced-gastric-gej-cancers.html",
+   "by": "manual",
+   "note": "AstraZeneca release published 19 November 2026 re-read: the PDUFA date 'is anticipated during the second quarter of 2027' (quarter only)",
+   "sig": "570d0eef90755986"
+  },
+  "pdufa_cmps_2027-07-04": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261223456848/en/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression",
+   "by": "manual",
+   "note": "Compass Pathways release of 2026-12-23 (Business Wire) re-read: 'customary 6-month PDUFA action date of July 4, 2027.'",
+   "sig": "97b97b4ba1e3a8f4"
   }
  },
  "sweep": {

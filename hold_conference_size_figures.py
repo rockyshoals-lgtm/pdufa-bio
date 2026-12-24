@@ -13,7 +13,11 @@ Held while _conference_size_hold.json says held (run in CI after hold_size_figur
   * /research/conference-runup: the "By market-cap tier" table and its notes, the nano/micro/small tail sentence,
     the point-in-time tier mix table, the FAQ answer on which tier runs up most (JSON-LD), "market-cap tier" in the
     dataset description, and the tier columns of both CSV downloads;
-  * a dated card at the top of the page's Corrections section;
+  * a dated card at the top of the page's Corrections section (rewritten in place when its wording changes); it says
+    the tier figures in the dated entries below it are history, not current findings;
+  * the hero image conference_runup.png (also og:image and the Article JSON-LD image): the file had its by-size panel
+    replaced on 2026-12-24 (pinned by sha256 in _conference_size_hold.json); its alt text and cache version follow;
+  * the tier mix table is matched with or without the mobile-polish wrapper, so the order of CI steps does not matter;
   * every /conference/{CODE} page: the study's "Small caps ... nano caps ..." sentence and the "By company size" block;
   * /research: "by market-cap tier" in the study card.
 What is NOT held: every figure that does not use size (overall, by year, by conference, the run-up path).
@@ -45,9 +49,16 @@ CORR = ('<div class="card" data-conf-size-held style="border-color:#ff8f6b"><b>2
         '<div class="sub" style="margin-top:6px">The share counts behind the point-in-time sizes mixed shares '
         'outstanding with shares issued (Merck&rsquo;s quarter-end issued count of 3,577,103,522 against about 2.5 '
         'billion outstanding put it at $311.9B in place of about $216.7B on October 24, 2025), and carried a few '
-        'filing scale errors and ADS-versus-ordinary-share counts. The tier table, the tier mix and the tier figures in '
-        'the entries below are held until sizes are re-measured from shares outstanding and checked. The figures that '
-        'do not use size are not affected.</div></div>')
+        'filing scale errors and ADS-versus-ordinary-share counts. The tier table and the tier mix are held until sizes '
+        'are re-measured from shares outstanding and checked. The tier figures quoted in the dated entries below are the '
+        'record of those earlier corrections and rest on the same share counts, so they are history, not current '
+        'findings. The figures that do not use size are not affected.</div></div>')
+CORR_RX = re.compile(r'<div class="card" data-conf-size-held style="border-color:#ff8f6b">.*?</div></div>', re.S)
+MIX_RX = re.compile(r'(<!--TW:B-->)?(<div class="pd-tw">)?<table><caption>Point-in-time market-cap mix:.*?</table>', re.S)
+IMG_ALT_OLD = "Biotech conference run-up by year, market-cap tier, and the post-event fade"
+IMG_ALT_NEW = "Biotech conference run-up by year and the post-event fade (by-size panel held)"
+IMG_V = "/research/conference_runup.png?v=7"
+
 TIME_OLD = "We now compute market cap <b>as of the day of each presentation</b>"
 TIME_NEW = "We now compute market cap <b>as of the last trading day before each row&rsquo;s anchor day</b>"
 
@@ -75,9 +86,17 @@ def study_page(h):
                 n += 1
     h, k = re.subn(r"<p>Among nano, micro and small-cap presenters \(n=[\d,]+, point-in-time tiers\),[^<]*</p>", "", h)
     n += k
-    h, k = re.subn(r'<!--TW:B--><div class="pd-tw"><table><caption>Point-in-time market-cap mix:.*?</table></div><!--TW:E-->',
-                   "", h, flags=re.S)
-    n += k
+    # with or without the mobile-polish wrapper (<!--TW:B--><div class="pd-tw"> ... </div><!--TW:E-->)
+    m = MIX_RX.search(h)
+    while m:
+        end = m.end()
+        if m.group(2) and h.startswith("</div>", end):
+            end += len("</div>")
+        if m.group(1) and h.startswith("<!--TW:E-->", end):
+            end += len("<!--TW:E-->")
+        h = h[:m.start()] + h[end:]
+        n += 1
+        m = MIX_RX.search(h)
     h, k = drop_ld_questions(h, lambda name, ans: name.startswith("Which market-cap tier runs up most"))
     n += k
     h, k = re.subn(r"segmented by year, market-cap tier and conference", "segmented by year and conference", h)
@@ -86,9 +105,22 @@ def study_page(h):
                    " (CC BY 4.0; ticker, meeting, year and each window's return)", h)
     n += k
     anchor = '<h2 id="corrections">Corrections</h2>'
-    if anchor in h and 'data-conf-size-held style="border-color' not in h:
-        h = h.replace(anchor, anchor + "\n" + CORR, 1)
+    if anchor in h and CORR not in h:
+        h = CORR_RX.sub("", h)
+        h = h.replace(anchor + "\n\n", anchor + "\n", 1).replace(anchor, anchor + "\n" + CORR, 1)
         n += 1
+    # the hero image (also og:image and the Article JSON-LD image): the file itself had its by-size panel replaced on
+    # 2026-12-24 (its sha256 is in _conference_size_hold.json and checked by the guard); the alt text and the cache
+    # version follow it
+    if IMG_ALT_OLD in h:
+        h = h.replace(IMG_ALT_OLD, IMG_ALT_NEW)
+        n += 1
+    h2 = re.sub(r"/research/conference_runup\.png\?v=\d+", IMG_V, h)
+    h2 = re.sub(r'(<img src="/research/conference_runup\.png\?v=\d+"[^>]*?) height="1500"', r'\1 height="750"', h2)
+    h2 = h2.replace('content="https://www.pdufa.bio/research/conference_runup.png"',
+                    'content="https://www.pdufa.bio/research/conference_runup.png?v=7"')
+    if h2 != h:
+        h, n = h2, n + 1
     if TIME_OLD in h:
         h = h.replace(TIME_OLD, TIME_NEW)
         n += 1
