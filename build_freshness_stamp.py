@@ -77,7 +77,7 @@ if(d&&n!=null)d.textContent=(j.next_status==='awaiting'||n<0)?', past its goal d
    build-info's data_built_at (the same value the API serves as meta.data_built_at). On 10-03 the
    stamps sat on 09-27 for six days with nothing on the page to say the build had stopped. */
 var b=e.querySelector('[data-fresh-built]');var w=j.data_built_at||j.built;if(b&&w){var x=new Date(w);if(!isNaN(x)){b.textContent='Data as of '+x.toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' ET';b.setAttribute('title',w);}}
-var k=e.querySelector('[data-fresh-tk]');if(k&&j.next_ticker){var cv=e.querySelector('[data-fresh-caveat]');if(cv&&k.textContent!==j.next_ticker)cv.remove();k.textContent=j.next_ticker;k.setAttribute('href','/ticker/'+j.next_ticker)}
+var k=e.querySelector('[data-fresh-tk]');if(k&&j.next_ticker){var cv=e.querySelector('[data-fresh-caveat]');if(cv&&(k.textContent!==j.next_ticker||(j.next_date&&cv.getAttribute('data-fresh-caveat-day')!==j.next_date)))cv.remove();k.textContent=j.next_ticker;k.setAttribute('href','/ticker/'+j.next_ticker)}
 }).catch(function(){});})();
 </script>"""
 
@@ -137,23 +137,25 @@ def next_decision():
 
 def next_caveat(nxt):
     """2026-12-24 (OMW sweep of open rows): the stamp on every page named COGT, December 30, 2026 as the next FDA
-    decision without Cogent's own word (release of December 7, 2026) that it expects that date to be extended. When the
-    next decision's row carries a sponsor statement about the date itself (`_d.sponsor_caveat_cal`, the same text the
-    calendar row shows, inject_sponsor_caveat.py), the stamp says so in a few words. The date is not changed."""
+    decision without Cogent's own word (release of December 7, 2026) that it expects that date to be extended. When
+    the next decision's row carries a sponsor statement about that same date (inject_sponsor_caveat.date_caveat), the
+    stamp says so in the sponsor's word. If the row moves to another date, the note goes with the old date."""
     if not nxt or not os.path.exists(DATASET):
         return ""
     m = re.search(r"export default (\[.*\])", open(DATASET, encoding="utf-8", errors="replace").read(), re.S)
     if not m:
         return ""
+    try:
+        from inject_sponsor_caveat import date_caveat
+    except Exception:  # noqa: BLE001
+        return ""
     for r in json.loads(m.group(1)):
         if (r.get("type") == "PDUFA" and (r.get("t") or "").upper() == nxt[1] and str(r.get("d") or "") == nxt[0].isoformat()
                 and str(r.get("st") or "").lower() not in ("decided", "withdrawn")):
-            txt = str((r.get("_d") or {}).get("sponsor_caveat_cal") or "")
-            if re.search(r"\bextend", txt, re.I):
-                who = str(r.get("company") or nxt[1]).split()[0]
-                # "flagged an extension", not "expects": several pages ban forecast words in their own text
-                # (tests/test_fda_approval_weekdays.py), and the stamp is on every page
-                return f'<span data-fresh-caveat style="color:var(--mut2)"> ({html.escape(who)} has flagged an extension of this date)</span>'
+            note = date_caveat(r).split(", per its release")[0]
+            if note:
+                return (f'<span data-fresh-caveat data-fresh-caveat-day="{nxt[0].isoformat()}" '
+                        f'style="color:var(--mut2)"> ({html.escape(note)})</span>')
     return ""
 
 

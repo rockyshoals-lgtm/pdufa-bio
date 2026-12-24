@@ -385,7 +385,10 @@ def main():
 
     # ---- the page's own words ----
     i, j = h.find("<h1"), h.find('<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset"')
-    own = plain(h[i:j]) + " " + title + " " + desc
+    # 2026-12-24: the site-wide freshness stamp may carry a sponsor's own attributed statement about the next date
+    # ("Cogent expects this date to be extended", build_freshness_stamp.next_caveat). That is the sponsor's word,
+    # quoted and credited, not this page's forecast, so only that one marked span is set aside here.
+    own = plain(re.sub(r"<span data-fresh-caveat\b[^>]*>[^<]*</span>", " ", h[i:j])) + " " + title + " " + desc
     m = BAD.search(own)
     if m:
         fails.append(f"forecast or tendency word on the page: {m.group(0)!r}")
