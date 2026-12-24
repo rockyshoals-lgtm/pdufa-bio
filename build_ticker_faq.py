@@ -181,7 +181,9 @@ def study_rows(doc, tk):
         c = [html.unescape(re.sub(r"<[^>]+>", "", x)).strip()
              for x in re.findall(r"<td[^>]*>(.*?)</td>", r, re.S)]
         if len(c) != 4 or not re.fullmatch(r"20\d\d-\d\d-\d\d", c[0]) or c[1] not in OUTCOME \
-                or not all(re.fullmatch(r"[+-]\d+(?:\.\d)?%", x) for x in c[2:]):
+                or not all(re.fullmatch(r"[+-]\d+(?:\.\d)?%|0\.0%", x) for x in c[2:]):
+            # 2026-12-24: a zero now prints as "0.0%", with no sign (PR 911); the old pattern needed a sign, so a
+            # row with a zero no longer parsed and the hub lost its run-up answer (GLPG, INO, ONC, SIGA, SPRO).
             return None
         parts.append(f"into its {pretty(c[0], 'day')} decision, recorded in the study as "
                      f"{OUTCOME[c[1]]}, the stock closed {move(c[2])} its T-120 baseline on the last "
