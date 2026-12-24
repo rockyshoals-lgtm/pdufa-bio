@@ -33,8 +33,9 @@ SLUG = re.compile(r"^([A-Z]+)-(\d{4}-\d{2}-\d{2})$")
 ANN = re.compile(r'<span>Announced</span><b>\s*(\d{4}-\d{2}-\d{2})')
 FDA = re.compile(r'<span>FDA decision date</span><b>\s*(\d{4}-\d{2}-\d{2})')
 # Pages keyed to a closed-market day before this guard existed. Review each; never add to this list.
-KNOWN = {"ALVO-2025-11-02", "BIIB-2025-01-26", "MRNA-2025-05-31", "PHAR-2026-02-01", "REGN-2025-04-18",
-         "SMMT-2026-11-15", "SNY-2025-04-18"}
+# 2026-12-24: ALVO, BIIB, MRNA, PHAR and SMMT moved to their first trading day (apply_1224b_closed_day_pages.py).
+# Regeneron's and Sanofi's Dupixent page of Good Friday stays: REGN-2025-04-21 is the EYLEA HD page.
+KNOWN = {"REGN-2025-04-18", "SNY-2025-04-18"}
 
 
 def main():

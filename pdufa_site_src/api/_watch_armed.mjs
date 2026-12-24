@@ -1861,7 +1861,7 @@ export default {
    "dcd": "2026-11-15",
    "oc": "CRL",
    "st": "Decided",
-   "url": "/fda-decision/SMMT-2026-11-15"
+   "url": "/fda-decision/SMMT-2026-11-16"
   },
   "pdufa_spro_2026-06-18": {
    "dcd": "2026-06-17",

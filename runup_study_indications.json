@@ -416,6 +416,15 @@
    "kind": "fda_letter",
    "quote": "Lumvoa is indicated for treatment of thyroid eye disease.",
    "checked": "2026-11-18"
+  },
+  "PHAR-2026-02-02": {
+   "drug": "JOENJA (leniolisib)",
+   "indication": "APDS in children aged 4 to 11 years",
+   "source": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000004/pharminggroupreceivescompl.htm",
+   "kind": "sec_filing",
+   "quote": "as a treatment for children aged 4 to 11 years with activated phosphoinositide 3-kinase delta syndrome (APDS)",
+   "checked": "2026-11-18",
+   "note": "drug renamed 2026-11-18 to the FDA letter's name (was 'Leniolisib - (pediactric)')"
   }
  }
 }

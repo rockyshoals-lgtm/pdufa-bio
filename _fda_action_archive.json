@@ -169,7 +169,7 @@
   "record": "NDA 217225 S-001",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217225"
  },
- "ALVO-2025-11-02": {
+ "ALVO-2025-11-03": {
   "basis": "red team 2026-11-18: FDA Complete Response Letter file read directly",
   "checked": "2026-11-18",
   "date": "2025-10-31",
@@ -665,7 +665,7 @@
   "record": "NDA 219776",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219776"
  },
- "BIIB-2025-01-26": {
+ "BIIB-2025-01-27": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
   "cid": "C169",
@@ -1607,7 +1607,7 @@
    "belzutifan"
   ]
  },
- "MRNA-2025-05-31": {
+ "MRNA-2025-06-02": {
   "basis": "held-page audit 2026-11-26: FDA record read directly",
   "checked": "2026-11-26",
   "date": "2025-05-30",
@@ -1940,6 +1940,15 @@
   "oc": "Approved",
   "record": "FDA announcement",
   "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-immunotherapy-recurrent-respiratory-papillomatosis"
+ },
+ "PHAR-2026-02-02": {
+  "checked": "2026-12-23",
+  "name": "JOENJA (leniolisib) pediatric sNDA",
+  "reason": "the FDA's action day is not stated: Pharming's release does not give it and the letter is not in the FDA's public CRL file",
+  "terms": [
+   "JOENJA",
+   "leniolisib"
+  ]
  },
  "PTCT-2025-07-28": {
   "basis": "decision-timing census 2026-11-26: FDA record read",

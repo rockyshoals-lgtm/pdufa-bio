@@ -504,5 +504,16 @@
   "quote": "target action date of April 20, 2025",
   "note": "Regeneron 10-K for 2024 (filed 2025-02-05), EYLEA HD row: FDA decision on the sBLA with two-year data for wAMD and DME. Read 2026-12-24 (red team: the page named this target while its Verified line said none on record).",
   "checked": "2026-12-24"
+ },
+ "PHAR-2026-02-02": {
+  "goal": "2026-01-31",
+  "source_url": "https://www.globenewswire.com/news-release/2025/10/01/3159182/0/en/Pharming-Group-announces-U-S-FDA-acceptance-and-Priority-Review-of-supplemental-New-Drug-Application-for-leniolisib-in-children-with-APDS-aged-4-to-11-years.html",
+  "doc_date": "2025-10-01",
+  "source_type": "sponsor",
+  "extended": false,
+  "goal_original": null,
+  "action": "2026-02-01",
+  "quote": "The application has been granted Priority Review and assigned a Prescription Drug User Fee Act (PDUFA) target action date of January 31, 2026.",
+  "checked": "2026-12-01"
  }
 }

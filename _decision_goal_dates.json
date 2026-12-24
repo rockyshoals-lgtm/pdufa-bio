@@ -1252,5 +1252,16 @@
   "goal_original": null,
   "action": "2025-05-08",
   "outcome": "Approved"
+ },
+ "BIIB-2025-01-27": {
+  "cid": "C169",
+  "goal": "2025-01-25",
+  "source_url": "https://investors.biogen.com/node/28091",
+  "doc_date": "2024-06-09",
+  "source_type": "sponsor",
+  "extended": false,
+  "goal_original": null,
+  "action": "2025-01-24",
+  "outcome": "Approved"
  }
 }
