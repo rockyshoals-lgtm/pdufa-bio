@@ -41,7 +41,10 @@ BLOCK = re.compile(re.escape(B) + r".*?" + re.escape(E), re.S)
 H1 = re.compile(r"<h1[^>]*>(.*?)</h1>", re.S)
 CANON = re.compile(r'<link rel="canonical" href="([^"]+)"')
 NOINDEX = re.compile(r'<meta[^>]+name="robots"[^>]+content="[^"]*noindex', re.I)
-HIST = re.compile(r"<h2>Catalyst history</h2>(.*?)(?=<h2|<!--|<section|<nav|<div class=\"legal\"|$)", re.S)
+# ends at the next heading or marker-bounded block; inline markers inside a row (<!--PV:B-->, the provenance badge
+# added after this step) must not cut it short, or a rebuild's guard reads fewer rows than this step linked
+HIST = re.compile(r"<h2>Catalyst history</h2>(.*?)(?=<h2|<!--[A-Z0-9_]+:BEGIN-->|<section|<nav|<div class=\"legal\"|$)",
+                  re.S)
 # a Catalyst history row of the drug's own FDA catalyst (not a readout or conference row)
 EVENT_HREF = re.compile(r'<a class="row" href="(/(?:pdufa|fda-decision)/[^"#?]+)"><span class="t">'
                         r'(?:FDA decision|FDA action|PDUFA|Application withdrawn) ')
