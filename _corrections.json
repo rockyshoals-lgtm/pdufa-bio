@@ -2688,6 +2688,13 @@
    "was": "A decision page dated September 4, 2025 that gave that day as the FDA's decision date, measured the share move on the September 4 close, before the news came out, and called itself verified against Drugs@FDA ANDA 077953 with an action date of September 11, 2025.",
    "now": "Amneal announced the FDA's approval of its risperidone extended-release injectable suspension, a generic of Risperdal Consta, at 4:01 PM ET on September 4, 2025, after the US close. The decision now has its page on September 5, the first day Amneal's shares traded on the news, its decision-day move is measured on September 5, and its FDA decision date is September 2, 2025, the action date of Drugs@FDA ANDA 218586 (Amneal, risperidone for injection, 12.5, 25, 37.5 and 50 mg vials). It no longer cites ANDA 077953 (an action on September 11, 2025), which nothing ties to this approval. The page is retired and redirects to /fda-decision/AMRX-2025-09-05.",
    "source": "Drugs@FDA, ANDA 218586 (Amneal, risperidone for injection), original approval September 2, 2025: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218586 ; Amneal release, September 4, 2025, 4:01 PM EDT: https://www.nasdaq.com/press-release/amneal-receives-us-fda-approval-risperidone-extended-release-injectable-suspension"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/ticker/AZN",
+   "was": "Seventeen AstraZeneca decision pages (January 17, 2025 to June 12, 2026) showed price charts and 120-day run-ups, and eight of them (through December 15, 2025) showed a decision-day move, built from saved daily closes for days before February 2, 2026. Those closes are on the basis of AstraZeneca's ordinary shares, about twice the price of the ADSs that traded in the US before that date (\"Run-up high $155.92 on 3/5/25\" was labelled a daily close), and they move up and down on alternating days far more than other large drugmakers' closes. The AZN ticker page's run-up box and one API run-up summary rested on the same closes.",
+   "now": "Those charts, run-ups and day moves, the ticker page's run-up box and the API run-up summary are held until AstraZeneca's closes before February 2, 2026 match a second source. Decision pages from September 2026 on, whose windows start after that date, are unchanged.",
+   "source": "AstraZeneca release, \"AstraZeneca to complete direct listing of ordinary shares and all US debt securities on the New York Stock Exchange\": ordinary shares to trade on the NYSE from 2 February 2026; the ADSs represented the ordinary shares on a two-for-one basis: https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-complete-direct-listing-on-NYSE.html"
   }
  ],
  "legacy": [

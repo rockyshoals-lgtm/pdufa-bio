@@ -1525,24 +1525,13 @@ export default [
    "cohort_move_p25_pct": null,
    "cohort_move_p75_pct": null,
    "cohort_n": null,
-   "runup_summary": {
-    "basis": "decided",
-    "unit": "pct",
-    "eve_date": "2026-06-11",
-    "t120": 1.42,
-    "t30": -1.58,
-    "t14": -3.94,
-    "t7": 2.72,
-    "t3": 0.4,
-    "post_1d": -1.94,
-    "post_5d": -4.03,
-    "source": "pdufa.bio run-up study (split-adjusted daily closes)"
-   },
+   "runup_summary": null,
    "date_note": "No AstraZeneca filing states a PDUFA goal date for Truqap (capivasertib) in this indication. AstraZeneca names capivasertib in many 6-K/20-F filings but as portfolio narrative; it does not publish goal dates. The June 30 day is unsourced and is withdrawn. The month is retained only because our own sourced decision page places the FDA action in June 2026 -- it is NOT independently sourced to a goal-date statement.",
    "fda_action_date": "2026-06-12",
    "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218197Orig1s004ltr.pdf",
    "fda_action_record": "NDA 218197 S-004",
-   "census_note": "Not in the decision-timing census (checked 2026-10-24): AstraZeneca stated no goal date for this sNDA (searched 2026-10-24)."
+   "census_note": "Not in the decision-timing census (checked 2026-10-24): AstraZeneca stated no goal date for this sNDA (searched 2026-10-24).",
+   "runup_note": "Run-up held while AZN's saved closes before 2026-02-02 are re-checked against a second source (see /corrections)"
   },
   "oc": "Approved",
   "dcd": "2026-06-12",
