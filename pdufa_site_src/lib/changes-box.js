@@ -1,7 +1,8 @@
-/* "Added since your last visit" (build_changes_box.py). Two times are kept in this browser only (localStorage pb_lv):
-   the current visit and the one before it; a new visit starts 30 minutes after the last page view. Lines added to
-   pdufa.bio's records after the previous visit are marked. Nothing is sent anywhere; a click on a line is counted as
-   the GA4 event changes_box_click (item kind, new or not, page type). */
+/* Latest additions box (build_changes_box.py). Two times are kept in this browser only (localStorage pb_lv): the
+   latest view of a page with the box (cur) and the last such view of the visit before (prev); a new visit starts
+   when 30 minutes have passed since cur. Lines added to pdufa.bio's records after prev get a "New" badge. The times
+   are never sent; a click on a line is counted as the GA4 event changes_box_click (item kind, whether the line had
+   the badge, ticker, page type). */
 (function () {
   if (window.__chgb) return; window.__chgb = 1;
   var GAP = 30 * 60 * 1000, now = Date.now(), prev = 0;
@@ -22,7 +23,11 @@
     if (prev) {
       for (var i = 0; i < lis.length; i++) {
         var r = Date.parse(lis[i].getAttribute('data-r'));
-        if (r > prev) { lis[i].className += ' isnew'; n++; }
+        if (r > prev) {
+          lis[i].className += ' isnew'; n++;
+          var sp = document.createElement('span'); sp.className = 'chn'; sp.textContent = 'New';
+          lis[i].insertBefore(sp, lis[i].firstChild);
+        }
       }
       var h = box.querySelector('[data-chg-h]');
       var atl = n === lis.length && box.getAttribute('data-more') ? 'At least ' : '';

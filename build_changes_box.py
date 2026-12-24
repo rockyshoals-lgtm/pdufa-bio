@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """build_changes_box.py -- the "Added since your last visit" box (return hook #3, 2026-12-24).
 
-One box, between <!--CHG:B--> and <!--CHG:E-->, on the home page (top of the side column), on /calendar (under its
-first paragraph) and on every /ticker hub (under the Follow strip). It lists what was added to pdufa.bio's records in
+One box, between <!--CHG:B--> and <!--CHG:E-->, on the home page (side column, under the past-due box), on /calendar
+(after the open months) and on every /ticker hub (after the hub's own catalyst lists). It lists what was added to pdufa.bio's records in
 the last WINDOW days, newest addition first, each line linking its page:
 
   decision     an FDA decision page with an outcome the FDA or the sponsor stated (the same set as /feed/decisions.xml,
@@ -22,10 +22,15 @@ the /changes ledger (_row_history.json via its published copy), else the first r
 moves it.
 
 The list is in the page's HTML, so search engines, AI readers and visitors without JavaScript see it under the plain
-label "Latest additions to pdufa.bio". /lib/changes-box.js (deferred) keeps two timestamps in the reader's own
-browser (localStorage key pb_lv: this visit and the one before, a visit being 30 minutes apart from the last page
-view) and marks the lines added since the previous visit. Nothing is sent anywhere; the clicks are counted as the GA4
-event changes_box_click (item kind, new or not, page type). /privacy says so (inject_analytics.py).
+label "Latest additions to pdufa.bio", with no "New" mark on any line. /lib/changes-box.js (deferred) keeps two
+times in the reader's own browser (localStorage key pb_lv: the latest view of a page with the box, and the last such
+view of the visit before; a visit ends after 30 minutes without one) and adds a "New" badge to the lines added since
+that previous visit. The times are never sent; a click on a line is counted as the GA4 event changes_box_click (item
+kind, whether the line had the badge, ticker, page type). /privacy says so (inject_analytics.py).
+
+A goal date that entered the dataset late (an OMW back-fill) is dated by the sponsor's announcement, read from the
+row's own source fields, and is left out if that day is older than the window. A ticker hub lists that ticker's own
+additions first.
 
 Facts only: every line restates fields the linked page or the dataset already carries.
 
@@ -66,7 +71,7 @@ B, E = "<!--CHG:B-->", "<!--CHG:E-->"
 STRIP = re.compile(re.escape(B) + ".*?" + re.escape(E), re.S)
 DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-KIND_LABEL = {"decision": "FDA decision", "goal_move": "Goal date moved", "goal_new": "New goal date",
+KIND_LABEL = {"decision": "FDA decision", "goal_move": "Goal date moved", "goal_new": "Goal date set",
               "readout": "Readout reported", "held": "Readout held"}
 
 
@@ -77,7 +82,11 @@ def pretty(iso):
 
 def short(s, n):
     s = re.sub(r"\s+", " ", str(s or "")).strip()
-    return s if len(s) <= n else s[:n - 3].rstrip(" ,;:-(") + "..."
+    if len(s) <= n:
+        return s
+    cut = s[:n - 1]
+    cut = cut[:cut.rfind(" ")] if " " in cut[n // 2:] else cut
+    return cut.rstrip(" ,;:-(/") + "\u2026"
 
 
 def z(t):
@@ -88,6 +97,56 @@ def rows():
     src = io.open(os.path.join(SITE, "api", "v1", "dataset.mjs"), encoding="utf-8",
                   errors="replace").read().replace("\x00", "")
     return json.loads(src[src.index("["):src.rindex("]") + 1])
+
+
+def page_facts(slug):
+    """The key facts of an /fda-decision page (its kv rows), as plain text."""
+    try:
+        doc = io.open(os.path.join(SITE, "fda-decision", slug, "index.html"), encoding="utf-8", errors="replace").read()
+    except OSError:
+        return {}
+    return {build_feeds.text(k): build_feeds.text(v)
+            for k, v in re.findall(r'<div class="kv"><span>(.*?)</span><b[^>]*>(.*?)</b></div>', doc)}
+
+
+ANN = (re.compile(r"Announced by the sponsor (\d{4}-\d{2}-\d{2})"), re.compile(r"(\d{4}-\d{2}-\d{2})"))
+URL_DAY = re.compile(r"/(20\d\d)/(\d\d)/(\d\d)/")
+
+
+def announced(r):
+    """The day the sponsor announced a PDUFA row's goal date, from the row's own source fields; None if not stated.
+    A row that entered the dataset late (an OMW back-fill) is dated by this, so it is never shown as recent news."""
+    d = r.get("_d") or {}
+    for pat, field in ((ANN[0], "source_note"), (ANN[0], "goal_note"), (ANN[1], "source")):
+        m = pat.search(str(d.get(field) or ""))
+        if m:
+            try:
+                return dt.date.fromisoformat(m.group(1))
+            except ValueError:
+                pass
+    m = URL_DAY.search(str(d.get("source_url") or ""))
+    if m:
+        try:
+            return dt.date(int(m[1]), int(m[2]), int(m[3]))
+        except ValueError:
+            return None
+    return None
+
+
+_RO = {}
+
+
+def to_readouts(href):
+    """A readout line that falls back to its ticker hub links the hub's readouts section, where the row is."""
+    if not href.startswith("/ticker/") or "#" in href:
+        return href
+    if href not in _RO:
+        try:
+            doc = io.open(os.path.join(SITE, href.strip("/"), "index.html"), encoding="utf-8", errors="replace").read()
+        except OSError:
+            doc = ""
+        _RO[href] = 'id="readouts"' in doc
+    return href + "#readouts" if _RO[href] else href
 
 
 def history():
@@ -133,11 +192,20 @@ def collect(today):
             continue
         slug = x["link"].rsplit("/", 1)[-1]
         t = slug.split("-", 1)[0].upper()
-        title = re.sub(r"\s*\|.*$", "", x["title"]).strip()
+        kv = page_facts(slug)
+        drug = short(kv.get("Drug / candidate") or re.sub(r"\s*\|.*$", "", x["title"]), 80)
+        ind = short(kv.get("Indication", ""), 70)
+        fda_d = build_feeds.fdate(kv.get("FDA decision date", ""))
+        when = (f"FDA action {pretty(fda_d.isoformat())}" if fda_d else f"announced {pretty(ev.isoformat())}")
+        word = {"Approved": "approved", "Complete Response Letter": "Complete Response Letter",
+                "Not approvable letter": "not approvable letter"}[x["cat"]]
         first = x["updated"] if x["updated"] != x["published"] else None
-        items.append({"id": "dec:" + slug, "kind": "decision", "t": t, "text": title, "date": ev.isoformat(),
-                      "href": "/fda-decision/" + slug, "first": first, "show_date": False})
+        items.append({"id": "dec:" + slug, "kind": "decision", "t": t,
+                      "text": f"{drug}{f' for {ind[0].lower() + ind[1:]}' if ind else ''}: {word}",
+                      "date": ev.isoformat(), "href": "/fda-decision/" + slug, "first": first, "show_date": False,
+                      "when": when})
 
+    moved = set()
     for c in build_date_changes.collect_changes():
         when = c.get("changed") or ""
         if not DAY.match(when):
@@ -148,6 +216,8 @@ def collect(today):
         row = next((r for r in by_t.get(c["t"], []) if r.get("type") == "PDUFA" and str(r.get("d"))[:10] == c["now"]),
                    None)
         first = (hist.get(row["id"], {}).get("d", {}).get(c["now"]) if row else None)
+        if row:
+            moved.add(row["id"])
         nm = short(re.sub(r"\s+-\s+\(.*?\)\s*$", "", c["name"]), 90)
         href = F.link_for(row, c["t"], redir, hubs) if row else ""
         items.append({"id": f"chg:{c['t']}/{c['prior']}/{c['now']}", "kind": "goal_move", "t": c["t"],
@@ -163,19 +233,22 @@ def collect(today):
         h = hist.get(r.get("id"), {})
         if r.get("type") == "PDUFA" and r.get("dp") == "day" and DAY.match(d) and r.get("st") == "Upcoming":
             ent = h.get("entered")
-            if ent and lo <= ent.astimezone(ET).date() <= today and d >= today.isoformat():
+            ann = announced(r)
+            if (ent and ann and lo <= ann <= today and d >= today.isoformat()
+                    and r.get("id") not in moved):
                 nm = short(F.P.drug_label(r), 90)
                 items.append({"id": "new:" + r["id"], "kind": "goal_new", "t": t,
-                              "text": f"{nm}: PDUFA goal date {pretty(d)}", "date": ent.astimezone(ET).date().isoformat(),
-                              "href": F.link_for(r, t, redir, hubs) or "/calendar", "first": ent, "show_date": False})
+                              "text": f"{nm}: PDUFA goal date {pretty(d)}", "date": ann.isoformat(),
+                              "href": F.link_for(r, t, redir, hubs) or "/calendar", "first": ent, "show_date": False,
+                              "when": f"announced {pretty(ann.isoformat())}"})
         if r.get("type") == "Readout" and r.get("st") == "Reported" and r.get("dp") == "day" and DAY.match(d):
             ev = dt.date.fromisoformat(d)
             if lo <= ev <= today:
                 oc = str(r.get("oc") or "").strip()
                 nm = short(r.get("name"), 100)
                 items.append({"id": "rep:" + r["id"], "kind": "readout", "t": t,
-                              "text": nm + (f": {oc}" if oc else ": results reported"), "date": d,
-                              "href": F.link_for(r, t, redir, hubs) or "/readouts", "first": h.get("st", {}).get("Reported"),
+                              "text": nm + (f": {oc}" if oc else ""), "date": d,
+                              "href": to_readouts(F.link_for(r, t, redir, hubs)) or "/readouts", "first": h.get("st", {}).get("Reported"),
                               "show_date": True})
         hd = held(r) if r.get("type") == "Readout" and r.get("st") != "Reported" else None
         if hd:
@@ -184,7 +257,7 @@ def collect(today):
                 nm = short(r.get("name"), 90)
                 items.append({"id": f"held:{r['id']}:{hd['date']}", "kind": "held", "t": t,
                               "text": f"{nm}: held, {str(hd['reason']).strip().rstrip('.')}", "date": hd["date"],
-                              "href": F.link_for(r, t, redir, hubs) or "/readouts", "first": None, "show_date": True})
+                              "href": to_readouts(F.link_for(r, t, redir, hubs)) or "/readouts", "first": None, "show_date": True})
     return items
 
 
@@ -204,6 +277,8 @@ def stamp(items, now, dry=False):
             known = dt.datetime.fromisoformat(s.replace("Z", "+00:00")) if s else min(now, eod)
         seen.setdefault(it["id"], z(known))
         it["first"] = known
+    cut = z(now - dt.timedelta(days=WINDOW * 3))
+    seen = {k: v for k, v in seen.items() if v >= cut}   # a stamp is never earlier than its event day
     if not dry:
         io.open(SEEN, "w", encoding="utf-8").write(json.dumps(seen, indent=0, sort_keys=True) + "\n")
     items.sort(key=lambda i: (i["first"], i["date"], i["id"]), reverse=True)
@@ -213,48 +288,81 @@ def stamp(items, now, dry=False):
 CSS = (".chgb{margin:0 0 14px;padding:12px 14px;border:1px solid #2a4366;border-radius:10px}"
        ".chgb h2{font-size:15px;margin:0 0 8px}.chgb ul{list-style:none;margin:0;padding:0}"
        ".chgb li{margin:0 0 7px;font-size:13px;line-height:1.45}.chgb li a{color:#e3ba5e}"
-       ".chgb .chk{color:#a7bcd9}.chgb .chn{display:none;margin-right:6px;padding:0 6px;border-radius:4px;"
-       "font-size:11px;font-weight:700;color:#0b1626;background:#46d17f}.chgb li.isnew .chn{display:inline}"
+       ".chgb .chk{color:#a7bcd9}.chgb .chn{margin-right:6px;padding:0 6px;border-radius:4px;"
+       "font-size:11px;font-weight:700;color:#0b1626;background:#46d17f}"
        ".chgb .chm{font-size:12px;color:#a7bcd9;margin:8px 0 0}.chgb .chm a{color:#e3ba5e}"
        ".chgb a:focus-visible{outline:2px solid currentColor;outline-offset:2px}")
 
 
 def line(it):
-    when = f" ({pretty(it['date'])})" if it["show_date"] else ""
+    when = f" ({it['when']})" if it.get("when") else f" ({pretty(it['date'])})" if it["show_date"] else ""
     lab = KIND_LABEL[it["kind"]]
     txt = f"{html.escape(it['t'])} · {html.escape(it['text'])}{html.escape(when)}"
-    return (f'<li data-r="{z(it["first"])}"><span class="chn">New</span><span class="chk">{lab}:</span> '
+    return (f'<li data-r="{z(it["first"])}"><span class="chk">{lab}:</span> '
             f'<a href="{html.escape(it["href"])}" data-chg="{it["kind"]}" data-t="{html.escape(it["t"])}">{txt}</a></li>')
 
 
-def box(items, n, today):
-    if not items:
-        return ""
-    shown = items[:n]
-    more = ' data-more="1"' if len(items) > n else ""
+def pick(items, n, t=None, self_href=None):
+    """The lines for one box: on a ticker hub, that ticker's own additions first, then the site's; never a link to the
+    page the box is on."""
+    pool = [i for i in items if i["href"] != self_href]
+    if t:
+        own = [i for i in pool if i["t"] == t]
+        pool = own + [i for i in pool if i["t"] != t]
+    return pool[:n], len(pool) > n
+
+
+def box(items, n, today, t=None, self_href=None):
+    shown, more = pick(items, n, t, self_href)
+    more = ' data-more="1"' if more else ""
+    body = (f'<ul>{"".join(line(i) for i in shown)}</ul>' if shown else
+            f'<p class="chm">Nothing was added to pdufa.bio\'s records in the last {WINDOW} days.</p>')
+    order = (f"{html.escape(t)}\'s own additions first, then the site\'s, newest addition first" if t else
+             "newest addition first")
     return (f'{B}<style>{CSS}</style><section class="chgb" data-chgbox{more} aria-labelledby="chgb-h">'
-            f'<h2 id="chgb-h" data-chg-h>Latest additions to pdufa.bio</h2>'
-            f'<ul>{"".join(line(i) for i in shown)}</ul>'
-            f'<p class="chm" data-chg-m>Decisions, goal dates and readouts added in the last {WINDOW} days, newest '
-            f'addition first, as of {pretty(today.isoformat())} (Eastern). Every decision and goal-date change: '
+            f'<h2 id="chgb-h" data-chg-h>Latest additions to pdufa.bio</h2>{body}'
+            f'<p class="chm" data-chg-m>Decisions, goal dates and readouts added in the last {WINDOW} days, {order}, '
+            f'as of {pretty(today.isoformat())} (Eastern). Every decision and goal-date change: '
             f'<a href="/feed" data-chg="more">/feed</a>.</p>'
             f'<script src="/lib/changes-box.js" defer></script></section>{E}')
 
 
-HOME_ANCHOR = "<aside>"
-CAL_ANCHOR = "<!--LEDE:END-->"
+# Where the box goes: home, under the past-due box at the top of the side column (build_home_past_due.py keeps that
+# box first); /calendar, after the open months, so the page still opens on its dates (test_calendar_dates_first);
+# a ticker hub, after the hub's own catalyst lists, ahead of the run-up and question sections.
+HOME_ANCHORS = ["<!--PASTDUE:END-->", "<aside>"]
+CAL_ANCHORS = ["<!--CALSHAPE:MONTHS:END-->", "<!--LEDE:END-->"]   # after the open months, ahead of the 2027+ list
+HUB_ANCHORS = [("<!--STOCKRUNUP:BEGIN-->", False), ("<!--TICKERFAQ:BEGIN-->", False), (F.E, True)]
 
 
-def put(path, blk, anchor):
+def put(path, blk, anchors):
     doc = io.open(path, encoding="utf-8", errors="replace").read()
     base = STRIP.sub("", doc)
-    i = base.find(anchor)
-    if i < 0:
-        return False
-    new = base[:i + len(anchor)] + blk + base[i + len(anchor):] if blk else base
-    if new != doc:
-        io.open(path, "w", encoding="utf-8").write(new)
-    return True
+    for a in anchors:
+        anchor, after = a if isinstance(a, tuple) else (a, True)
+        i = base.find(anchor)
+        if i < 0:
+            continue
+        j = i + len(anchor) if after else i
+        new = base[:j] + blk + base[j:]
+        if new != doc:
+            io.open(path, "w", encoding="utf-8").write(new)
+        return True
+    return False
+
+
+def hub_ticker(path):
+    return os.path.basename(os.path.dirname(path))
+
+
+def build_all(items, today):
+    """{path: box} for every page the box goes on (also used by the guard)."""
+    out = {os.path.join(SITE, "index.html"): (box(items, N_MAIN, today), HOME_ANCHORS),
+           os.path.join(SITE, "calendar", "index.html"): (box(items, N_MAIN, today, self_href="/calendar"), CAL_ANCHORS)}
+    for p in glob.glob(os.path.join(SITE, "ticker", "*", "index.html")):
+        t = hub_ticker(p)
+        out[p] = (box(items, N_HUB, today, t=t, self_href=f"/ticker/{t}"), HUB_ANCHORS)
+    return out
 
 
 def main():
@@ -266,19 +374,17 @@ def main():
     items = stamp(collect(today), now, a.dry)
     print(f"changes box: {len(items)} items in the last {WINDOW} days")
     for it in items[:N_MAIN]:
-        print(" ", z(it["first"]), it["kind"], it["t"], it["text"][:80], it["href"])
+        print(" ", z(it["first"]), it["kind"], it["t"], it["text"][:90], it.get("when", ""), it["href"])
     if a.dry:
         return
-    main_box, hub_box = box(items, N_MAIN, today), box(items, N_HUB, today)
-    ok = put(os.path.join(SITE, "index.html"), main_box, HOME_ANCHOR)
-    print("home:", "ok" if ok else "anchor missing")
-    ok = put(os.path.join(SITE, "calendar", "index.html"), main_box, CAL_ANCHOR)
-    print("calendar:", "ok" if ok else "anchor missing")
-    n = 0
-    for p in glob.glob(os.path.join(SITE, "ticker", "*", "index.html")):
-        if put(p, hub_box, F.E):
+    n = miss = 0
+    for p, (blk, anchors) in build_all(items, today).items():
+        if put(p, blk, anchors):
             n += 1
-    print(f"ticker hubs: {n}")
+        else:
+            miss += 1
+            print("  no anchor:", os.path.relpath(p, SITE))
+    print(f"box written on {n} pages ({miss} without an anchor)")
 
 
 if __name__ == "__main__":
