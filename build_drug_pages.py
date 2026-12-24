@@ -744,7 +744,11 @@ def main():
                               f'<span class="bad">Withdrawn before its {esc(pretty(day, dp))} goal date</span></span>'
                               f'<span class="d">{esc(tk)}</span></a>')
                 continue
-            outcome = arch.get((tk, day), "")
+            # 2026-12-23 (SEO thread): only an FDA row takes the archive's outcome. Lilly's SABCS readouts on
+            # Dec 11, 2026 (abemaciclib, imlunestrant, tersolisib) shared (LLY, day) with the Foundayo approval and
+            # were shown as "Readout, Approved" linking /fda-decision/LLY-2026-12-11, a different drug's decision.
+            _fda_row = typ.upper() in ("PDUFA", "FDA ACTION", "FDA DECISION")
+            outcome = arch.get((tk, day), "") if _fda_row else ""
             decided = str(r.get("st") or "").lower() == "decided"
             if decided and not outcome:
                 outcome = "decided"
@@ -823,13 +827,19 @@ def main():
         def _dkey(r):
             return (str(r.get("t") or "").upper(), _dday(r))
 
+        # 2026-12-23 (SEO thread): an FDA decision belongs to an FDA row of this drug. A readout row that shares the
+        # (ticker, day) of another drug's decision (Lilly's SABCS readouts and the Foundayo approval, Dec 11, 2026)
+        # titled /drug/tersolisib "FDA Approved Dec 11, 2026".
+        def _isfda(r):
+            return str(r.get("type") or "").upper() in ("PDUFA", "FDA DECISION", "FDA ACTION")
+
         # an announced-only decision is dated by the day its page says it was announced, not by its slug (the first
         # trading day after an after-close or weekend announcement)
         _dec = sorted(((FAD.get(_dkey(r)) or (ann_day(*_dkey(r)) if ann_only(*_dkey(r)) else _dday(r)),
                         arch.get(_dkey(r)), kind_of(*_dkey(r)),
                         ann_only(*_dkey(r)) and _dkey(r) not in FAD)
                        for r in rs
-                       if arch.get(_dkey(r)) in ("Approved", "CRL")), key=lambda x: x[0] or "")
+                       if _isfda(r) and arch.get(_dkey(r)) in ("Approved", "CRL")), key=lambda x: x[0] or "")
         dec0 = _dec[-1] if _dec else None      # (date, outcome, provenance, announced-only) of the latest decision
         lede = f"{name} "
         if comps:
@@ -1011,7 +1021,7 @@ def main():
                 a1 = (f"No upcoming catalyst is on our calendar for {name}; "
                       f"{n_dec if n_dec else 'no'} FDA decision"
                       f"{'s are' if n_dec != 1 else ' is'} on record below.")
-        dec_rows = [r for r in rs if arch.get(_dkey(r)) in ("Approved", "CRL")]
+        dec_rows = [r for r in rs if _isfda(r) and arch.get(_dkey(r)) in ("Approved", "CRL")]
         q2 = f"What happened at {name}'s most recent FDA decision?"
         if dec_rows:
             last = max(dec_rows, key=_dday)
@@ -1216,7 +1226,7 @@ def main():
             if up_pdufa is not None:
                 _src = [up_pdufa]
             elif dec0 is not None:
-                _src = [r for r in rs if arch.get(_dkey(r)) == dec0[1]
+                _src = [r for r in rs if _isfda(r) and arch.get(_dkey(r)) == dec0[1]
                         and FAD.get(_dkey(r), _dday(r)) == dec0[0]]
             else:
                 _src = up[:1]
