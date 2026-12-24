@@ -734,6 +734,12 @@ def day_sentence(iso, t, drug, href):
     when = long_date(iso)
     if a == iso:
         return f"Among the PDUFA decisions pdufa.bio tracked, the FDA's action on {drug} ({t}) dated {when} was a Complete Response Letter."
+    if a and an and an not in (iso, a):
+        # 2026-12-24 (red team, EYLEA HD): a page keyed to the first US trading day after a market-closed announcement
+        # (letter Apr 17, announced Good Friday Apr 18, page Apr 21) is listed under that trading day, not announced on it
+        return (f"Among the PDUFA decisions pdufa.bio tracked, the Complete Response Letter on {drug} ({t}) is dated "
+                f"{long_date(a)} and was announced on {long_date(an)}; it is listed under {when}, the first US trading "
+                f"day after that announcement.")
     if a:
         return (f"Among the PDUFA decisions pdufa.bio tracked, the Complete Response Letter on {drug} ({t}) is dated "
                 f"{long_date(a)}, and was announced on {when}.")
