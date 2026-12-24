@@ -1205,7 +1205,7 @@
    "date": "2025-01-26",
    "asset": "LEQEMBI (lecanemab-irmb)",
    "claimed": "approval",
-   "status": "verified_approved",
+   "status": "retracted",
    "evidence": {
     "kind": "approval",
     "matched_name": "LEQEMBI",
@@ -1213,6 +1213,12 @@
     "approval_date": "2025-01-24",
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761269",
     "source_label": "Drugs@FDA, application BLA761269, action date 2025-01-24"
+   },
+   "status_before_retraction": "verified_approved",
+   "retracted": {
+    "date": "2026-12-23",
+    "why": "The FDA approved LEQEMBI IV maintenance dosing (BLA 761269 S-005) on January 24, 2025 and Eisai and Biogen announced it on Sunday, January 26, 2025. The decision now has its page on January 27, the first day Biogen's shares traded on the news.",
+    "source": "https://media-us.eisai.com/2025-01-26-FDA-Approves-LEQEMBI-R-lecanemab-irmb-IV-Maintenance-Dosing-for-the-Treatment-of-Early-Alzheimers-Disease"
    }
   },
   "BIIB-2025-08-29": {
@@ -3227,7 +3233,7 @@
    "date": "2025-05-31",
    "asset": "mRNA-1283 - (NEXTCove)",
    "claimed": "approval",
-   "status": "verified_approved",
+   "status": "retracted",
    "evidence": {
     "kind": "primary",
     "source_url": "https://www.fda.gov/media/186740/download",
@@ -3237,7 +3243,13 @@
     "fda_action_date": "2025-05-30",
     "announced": "2025-05-31"
    },
-   "status_before_recheck": "unverified"
+   "status_before_recheck": "unverified",
+   "status_before_retraction": "verified_approved",
+   "retracted": {
+    "date": "2026-12-23",
+    "why": "The FDA approved MNEXSPIKE (BLA STN 125835/0) on May 30, 2025 and Moderna announced it at 12:16 AM EDT on Saturday, May 31, 2025. The decision now has its page on June 2, the first day Moderna's shares traded on the news.",
+    "source": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/moderna-receives-u.s.-fda-approval-for-covid-19-vaccine-mnexspike-1034131"
+   }
   },
   "MRNA-2025-06-12": {
    "ticker": "MRNA",
@@ -4872,7 +4884,7 @@
    "date": "2025-11-02",
    "asset": "AVT05 (biosimilar to golimumab)",
    "claimed": "crl",
-   "status": "verified_crl",
+   "status": "retracted",
    "evidence": {
     "kind": "primary",
     "source_url": "https://download.open.fda.gov/crl/CRL_BLA761462_20251031.pdf",
@@ -4893,7 +4905,13 @@
     "quote_url": "https://www.sec.gov/Archives/edgar/data/1898416/000117184325006876/f6k_110325.htm",
     "quote_checked": "2026-11-18"
    },
-   "status_before_recheck": "verified_crl"
+   "status_before_recheck": "verified_crl",
+   "status_before_retraction": "verified_crl",
+   "retracted": {
+    "date": "2026-12-23",
+    "why": "The FDA's Complete Response Letter on AVT05 (BLA 761462) is dated October 31, 2025 and Alvotech announced it on Sunday, November 2, 2025. The decision now has its page on November 3, the first day Alvotech's shares traded on the news.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1898416/000117184325006876/exh_991.htm"
+   }
   },
   "AQST-2026-02-02": {
    "ticker": "AQST",
@@ -6839,6 +6857,66 @@
     "announced": "2025-04-18",
     "announcement_url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-provides-update-eylea-hdr-aflibercept-injection-8-mg"
    }
+  },
+  "ALVO-2025-11-03": {
+   "ticker": "ALVO",
+   "date": "2025-11-03",
+   "asset": "AVT05 (biosimilar to golimumab)",
+   "claimed": "crl",
+   "status": "verified_crl",
+   "evidence": {
+    "kind": "primary",
+    "source_url": "https://download.open.fda.gov/crl/CRL_BLA761462_20251031.pdf",
+    "source_label": "FDA Complete Response Letter, BLA 761462, October 31, 2025",
+    "quote": "BLA 761462 COMPLETE RESPONSE Alvotech USA Inc. ... for AVTO5 ... 10/31/2025 08:04:52 AM",
+    "quote_checked": "2026-11-18",
+    "fda_action_date": "2025-10-31",
+    "announced": "2025-11-02"
+   },
+   "evidence_before_recheck": {
+    "kind": "filing",
+    "phrase": "complete response letter",
+    "filing_date": "2025-11-03",
+    "accession": "0001171843-25-006876",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1898416/000117184325006876/f6k_110325.htm",
+    "source_label": "SEC filing 0001171843-25-006876 of 2025-11-03 containing 'complete response letter'",
+    "quote": "has issued a complete response letter (CRL) for Alvotech’s Biologics License Application (BLA) for AVT05",
+    "quote_url": "https://www.sec.gov/Archives/edgar/data/1898416/000117184325006876/f6k_110325.htm",
+    "quote_checked": "2026-11-18"
+   },
+   "status_before_recheck": "verified_crl"
+  },
+  "BIIB-2025-01-27": {
+   "ticker": "BIIB",
+   "date": "2025-01-27",
+   "asset": "LEQEMBI (lecanemab-irmb)",
+   "claimed": "approval",
+   "status": "verified_approved",
+   "evidence": {
+    "kind": "approval",
+    "matched_name": "LEQEMBI",
+    "appl_no": "BLA761269",
+    "approval_date": "2025-01-24",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761269",
+    "source_label": "Drugs@FDA, application BLA761269, action date 2025-01-24"
+   }
+  },
+  "MRNA-2025-06-02": {
+   "ticker": "MRNA",
+   "date": "2025-06-02",
+   "asset": "mRNA-1283 - (NEXTCove)",
+   "claimed": "approval",
+   "status": "verified_approved",
+   "evidence": {
+    "kind": "primary",
+    "source_url": "https://www.fda.gov/media/186740/download",
+    "source_label": "FDA approval letter, BLA STN 125835/0, May 30, 2025",
+    "quote": "COVID-19 Vaccine, mRNA (MNEXSPIKE) is indicated for active immunization to prevent coronavirus disease 2019 (COVID-19)",
+    "quote_checked": "2026-11-26",
+    "fda_action_date": "2025-05-30",
+    "announced": "2025-05-31"
+   },
+   "status_before_recheck": "unverified"
   }
  }
 }
