@@ -284,6 +284,11 @@ def main():
             f"not FDA review time.")
     if lede not in plain:
         P.append("the lede does not match the CSV")
+    # 2026-12-24 red team: the median leads the page, so its first sentence says that some letters print a dated or
+    # submitted day, not a received day.
+    if nd and (f"across the {len(first)} released letters that print both dates ({nd} of them print the date the "
+               f"application was dated or submitted, not the date it was received)") not in plain:
+        P.append(f"the lede's first sentence does not say {nd} letters print a dated or submitted day")
     need = [f"{sum(1 for r in first if r['says_goal_date_extended'] == 'yes')} of these {len(first)} letters say a "
             f"submission extended the goal date",
             f"For {sum(1 for r in resp if r['earlier_letter_in_release'] == 'yes')} of these {len(resp)} letters, the "
