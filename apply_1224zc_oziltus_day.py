@@ -7,8 +7,10 @@ was read at its source on 2026-12-24 (ET):
 
   FDA approval letter, BLA 761457: Oziltus (denosumab-mobz) 120 mg/1.7 mL, biosimilar to US-Xgeva, addressed to Amneal
   Pharmaceuticals, LLC; signed 12/19/2025 at 05:06 PM. Indications in the letter: prevention of skeletal-related events
-  in patients with multiple myeloma; adults and skeletally mature adolescents with giant cell tumor of bone;
-  hypercalcemia of malignancy refractory to bisphosphonate therapy. (Osteoporosis is Boncresa, the Prolia biosimilar.)
+  in patients with multiple myeloma and in patients with bone metastases from solid tumors; adults and skeletally
+  mature adolescents with giant cell tumor of bone that is unresectable or where surgical resection is likely to result
+  in severe morbidity; hypercalcemia of malignancy refractory to bisphosphonate therapy. The label (Highlights and
+  section 1) lists the same three uses, with no limitation of use. (Osteoporosis is Boncresa, the Prolia biosimilar.)
   Amneal release (GlobeNewswire): stamped December 22, 2025 16:01 ET, a Monday, after the 4:00 PM close.
 
 The page moves to AMRX-2025-12-23, the first session after the news. It gives December 19 as the FDA's day, December 22
@@ -32,8 +34,8 @@ R.FDA, R.ANN_DAY = "2025-12-19", "2025-12-22"
 R.LETTER = "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761457Orig1s000ltr.pdf"
 R.ARCH = {"basis": "OMW 2026-12-24: FDA approval letter read directly (signed 12/19/2025 5:06 PM)",
           "name": "Oziltus (denosumab-mobz)", "record": "BLA 761457", "terms": ["Oziltus", "denosumab-mobz"]}
-R.STUDY_FIX = {"indication": "Bone complications of multiple myeloma, giant cell tumor of bone, hypercalcemia of "
-                             "malignancy (Xgeva biosimilar)"}
+R.STUDY_FIX = {"indication": "Bone complications of multiple myeloma and of bone metastases from solid tumors, "
+                             "giant cell tumor of bone, hypercalcemia of malignancy (Xgeva biosimilar)"}
 SRC = "https://www.globenewswire.com/news-release/2025/12/22/3209543/0/en/Amneal-Announces-FDA-Approval-of-Denosumab-Biosimilars-Referencing-Prolia-and-XGEVA.html"
 R.B.MOVES = [dict(
     old=R.OLD, new=R.NEW,
