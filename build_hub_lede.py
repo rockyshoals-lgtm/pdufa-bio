@@ -233,7 +233,10 @@ def sentence(path, rows):
             # It now says so and names the next date. Inert while any goal date is still ahead in the grid's year.
             # Search plan: record Bing's /calendar position and CTR on the day this first renders (revert rule there).
             nx2, lrows = later_first(today)
-            s = f"No FDA PDUFA goal date is still ahead in {cal_year}; {later} {'are' if later != 1 else 'is'} already set for {later_year} and later"
+            # the year the grid ends on, not today's: from Jan 1 the grid can still end in the old year (PR 837 review:
+            # "No FDA PDUFA goal date is still ahead in 2027" would have been false on Jan 1, 2027)
+            grid_year = later_year - 1 if later_year else int(cal_year)
+            s = f"No FDA PDUFA goal date is still ahead in {grid_year}; {later} {'are' if later != 1 else 'is'} already set for {later_year} and later"
             if nx2:
                 y_, m_, d_ = (int(x) for x in nx2.split("-"))
                 s += f", the next on {MONTHS[m_ - 1]} {d_}, {y_}{_next_who(lrows, nx2)}"
