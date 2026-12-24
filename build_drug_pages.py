@@ -901,7 +901,12 @@ def main():
                     _i0 = _i0[:1].lower() + _i0[1:]
                 # 2026-11-20: Tecentriq's indication begins "In combination with ...", and the template's own
                 # " in " made "program in in combination". Don't write the preposition twice.
-                lede += f" {esc(_i0)}" if _i0.lower().startswith("in ") else f" in {esc(_i0)}"
+                # 2026-12-24 (SEO thread): an indication written as a goal ("Reduce proteinuria in adults ...") read
+                # "a Vera Therapeutics Inc. program in reduce proteinuria" on /drug/atacicept: it takes "to".
+                _w0 = _i0.split(" ", 1)[0].lower()
+                lede += (f" {esc(_i0)}" if _i0.lower().startswith("in ")
+                         else f" to {esc(_i0[:1].lower() + _i0[1:])}" if _w0 in _IND_VERBS
+                         else f" in {esc(_i0)}")
             lede += ". "
         elif inds:
             lede += f"is in development for {esc(inds[0])}. "

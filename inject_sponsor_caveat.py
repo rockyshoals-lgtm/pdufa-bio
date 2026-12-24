@@ -77,20 +77,28 @@ def main():
             if not os.path.isfile(p):
                 continue
             doc = io.open(p, encoding="utf-8", errors="replace").read()
-            if B in doc:
-                new = doc.split(B, 1)[0] + block + doc.split(E, 1)[1]
+            # 2026-12-24 (SEO thread): the quote goes AFTER the page's own date line and its source, so the first
+            # thing under the heading answers "<drug> pdufa date". On /pdufa/CMPS-comp360-trd and
+            # /pdufa/BHVN-vyglxia-troriluzole-sca the box sat between the heading and "FDA decision (PDUFA) target
+            # Jul 4, 2027", so the page's first line was the sponsor's review remark, not the date.
+            base = (doc.split(B, 1)[0] + doc.split(E, 1)[1]) if (B in doc and E in doc) else doc
+            m_sub = re.search(r'<div class="sub">.*?</div>', base, re.S)
+            if "<!--SRC:END-->" in base:
+                new = base.replace("<!--SRC:END-->", "<!--SRC:END-->" + block, 1)
+            elif m_sub:
+                new = base[:m_sub.end()] + block + base[m_sub.end():]
             else:
                 # Audit 2026-09-07 item 5 root cause: /pdufa/{TICKER} index pages are
                 # regenerated from a bare shell by build_pdufa_ticker_index.py, which in CI
                 # ran AFTER this step (wiping the block) and leaves neither anchor above
                 # until the freshness stamp runs later still. </h1> is on every page.
-                anchor = ('<h2 id="the-story">' if '<h2 id="the-story">' in doc
-                          else "<!--FRESH:END-->" if "<!--FRESH:END-->" in doc
-                          else "</h1>" if "</h1>" in doc else None)
+                anchor = ('<h2 id="the-story">' if '<h2 id="the-story">' in base
+                          else "<!--FRESH:END-->" if "<!--FRESH:END-->" in base
+                          else "</h1>" if "</h1>" in base else None)
                 if not anchor:
                     continue
-                new = (doc.replace(anchor, block + anchor, 1)
-                       if anchor.startswith("<h2") else doc.replace(anchor, anchor + block, 1))
+                new = (base.replace(anchor, block + anchor, 1)
+                       if anchor.startswith("<h2") else base.replace(anchor, anchor + block, 1))
             if new != doc:
                 io.open(p, "w", encoding="utf-8").write(new)
                 n += 1
