@@ -54241,6 +54241,7 @@ export default [
    "sponsor_caveat_checked": "2026-12-23",
    "runup_summary": null,
    "sponsor_caveat_2": "does not currently plan to hold an advisory committee meeting to discuss this NDA",
+   "sponsor_caveat_3": "COMP360 was previously granted a National Priority Voucher",
    "adcom": "Per Compass's December 23, 2026 release, the FDA's acceptance letter said the FDA does not currently plan to hold an advisory committee meeting to discuss this NDA.",
    "adcom_source_url": "https://www.businesswire.com/news/home/20261223456848/en/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression",
    "adcom_source_quote": "does not currently plan to hold an advisory committee meeting to discuss this NDA",
@@ -54681,6 +54682,60 @@ export default [
    "market_cap_as_of": "2026-12-24",
    "runup_summary": null,
    "runup_note": "No run-up yet: no daily price history for this ticker"
+  }
+ },
+ {
+  "id": "pdufa_iron_bitopertin_resub",
+  "t": "IRON",
+  "company": "Disc Medicine, Inc.",
+  "d": "2027-06-30",
+  "dp": "year",
+  "name": "Bitopertin - EPP and XLP (NDA resubmission)",
+  "type": "PDUFA",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Under review",
+  "ua": "2026-12-24T21:37:39Z",
+  "url": "/pdufa/IRON-bitopertin-epp-xlp",
+  "_d": {
+   "indication": "Erythropoietic protoporphyria (EPP) and X-linked protoporphyria (XLP), ages 12 and older",
+   "event_slug": "IRON-bitopertin-epp-xlp",
+   "application": "NDA resubmission (after the February 13, 2026 complete response letter), seeking traditional approval",
+   "source": "Disc Medicine press release, December 23, 2026, 4:30 PM ET (GlobeNewswire)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3427141/0/en/disc-medicine-announces-resubmission-of-new-drug-application-to-fda-for-bitopertin-in-erythropoietic-protoporphyria-and-x-linked-protoporphyria.html",
+   "source_quote": "If the resubmission is accepted, an FDA communication of the Prescription Drug User Fee Act (PDUFA) action date is expected 30 days after submission",
+  "app_type": "NDA",
+  "app_type_quote": "it has resubmitted its New Drug Application (NDA) to the U.S. Food and Drug Administration (FDA) for bitopertin",
+  "filed_indication": "Erythropoietic protoporphyria (EPP) and X-linked protoporphyria (XLP), ages 12 and older",
+  "indication_quote": "in individuals aged 12 and older for the treatment of erythropoietic protoporphyria (EPP) and X-linked protoporphyria (XLP)",
+  "verified_at": "2026-12-24",
+   "source_note": "Announced by the sponsor 2026-12-23 at 4:30 PM ET and re-read from the release on 2026-12-24 (Eastern). The release gives no PDUFA date.",
+   "goal_date": "not announced",
+   "date_note": "FDA goal date not announced. Disc resubmitted the NDA on December 23, 2026 and says that, if the resubmission is accepted, the FDA is expected to communicate a PDUFA action date 30 days after submission; it anticipates a decision by mid-2027, assuming a standard six-month review. The row's date is a sort key at the end of H1 2027 only; it stays off the calendar and out of counts of dated goals.",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "changed": "2026-12-24",
+     "why": "row created on the resubmission; sort key only, not a stated goal date"
+    }
+   ],
+   "review_update": {
+    "date": "2026-12-23",
+    "source": "Disc Medicine press release, December 23, 2026",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3427141/0/en/disc-medicine-announces-resubmission-of-new-drug-application-to-fda-for-bitopertin-in-erythropoietic-protoporphyria-and-x-linked-protoporphyria.html",
+    "text": "Disc Medicine said on December 23, 2026 that it has resubmitted the NDA for bitopertin for people aged 12 and older with EPP or XLP, seeking traditional approval, with the Phase 3 APOLLO results. It says the FDA is expected to communicate a PDUFA action date 30 days after submission if the resubmission is accepted, and it anticipates a decision by mid-2027 on a standard six-month review.",
+    "quote": "anticipates an FDA decision by mid-2027, assuming a standard six-month review period"
+   },
+   "prior_crl": {
+    "date": "2026-02-13",
+    "page": "/fda-decision/IRON-2026-02-13",
+    "source_url": "https://www.globenewswire.com/news-release/2026/2/13/3238299/0/en/disc-medicine-receives-complete-response-letter-from-fda-for-bitopertin-for-the-treatment-of-epp.html"
+   },
+   "app_type": "NDA",
+   "review_type": "unstated (Disc assumes a standard six-month review)",
+   "runup_summary": null,
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "verified_at": "2026-12-24"
   }
  }
 ];
