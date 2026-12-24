@@ -2627,6 +2627,13 @@
    "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib)."
   },
   {
+   "date": "2026-12-24",
+   "page": "/research/short-interest-fda",
+   "was": "The study split its 1,753 FDA decisions by market-cap tier: days to cover by tier (small-caps 6.7 days, mid-caps 6.8, large-caps 2.2), the share of each short-interest fifth that was large-cap or small and mid-cap, and the correlation inside each tier, and concluded that the most-shorted names moved more only because of company size. The tiers were labels, not company sizes measured at each decision date. The page also said the most-shorted names moved 3 times more than the least-shorted; the least-shorted fifth's median move was 1.73%, so the 3 times compared the most-shorted fifth with the second fifth (1.05%).",
+   "now": "The figures by company size and the conclusion drawn from them are held while company sizes are re-measured at each decision date from SEC filings. The page keeps the figures that do not use size: each fifth's count, median days to cover and median move (3.05% for the most-shorted fifth, 1.73% for the least-shorted) and the pooled rank correlation of +0.160, read as an association only. The chart by tier is off the site, and the glossary no longer says every tier is computed as of the event date.",
+   "source": "pdufa.bio audit of the market-cap fields behind the FDA decision studies (December 24, 2026): most tiers were copied labels, not market caps measured at the decision date."
+  },
+  {
    "page": "/drug/anktiva",
    "was": "The About section said \"FDA approval tracked on pdufa.bio: adults with BCG-unresponsive non-muscle invasive bladder cancer, in combination with BCG; now includes high-grade papillary-only tumors as well as CIS with or without papillary tumors (approved Oct 14, 2026)\", under an opening that says the FDA approved a supplemental application that day. ANKTIVA was first approved on April 22, 2024.",
    "now": "The About section says the FDA approved a supplemental application on Oct 14, 2026, with no use, as the opening does; the label's section 1 does not list papillary-only disease separately. On the other drug pages whose latest approval Drugs@FDA lists as a supplement, that use stays where the drug's current FDA label lists it, without the supplement's day or notes tying it to the supplement (Myqorzo's oHCM, first approved Dec 19, 2025; Gazyva's lupus; Jaypirca's untreated CLL; and 22 more), and is left out where the label's section 1 does not say what our record said (Igalmi, Joenja, Tryngolza, Winrevair).",
