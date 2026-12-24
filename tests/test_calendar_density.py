@@ -6,7 +6,7 @@ Nov 30 after the FDA extended the goal to no later than Feb 28, 2027, six decisi
 has two, and wrong counts in most other weeks. build_calendar_density.py now rebuilds it every run; this guard
 proves it ran:
   * every week's tooltip names exactly the tickers of that week's day-precision PDUFA rows, with the right count;
-  * the bars in each week add up to that count, in the right tier colors;
+  * each week is one plain bar of that count, with no size stacking, legend or tier (2026-12-24);
   * the footer's totals are the dataset's.
 Run against the page as it stood before the builder (PLANT=stale replays the old Nov 30 week), it FAILS.
 
@@ -26,7 +26,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, HERE)
 import build_calendar_density as B  # noqa: E402
 
-GROUP = re.compile(r"<g><title>Week of ([A-Z][a-z]{2} \d{1,2}) · (\d+) decisions? · ([^\n<]*)\n([A-Z0-9. ]*)</title>(.*?)</g>",
+GROUP = re.compile(r"<g><title>Week of ([A-Z][a-z]{2} \d{1,2}) · (\d+) decisions?((?: · [^\n<]*)?)\n([A-Z0-9. ]*)</title>(.*?)</g>",
                    re.S)
 RECT = re.compile(r'<rect x="[\d.]+" y="[\d.]+" width="[\d.]+" height="([\d.]+)" rx="1\.5" fill="(#[0-9a-f]{6})"/>')
 FOOT = re.compile(r"(\d+) scheduled FDA decisions? across (\d+) weeks(?:[^<]*?plus (\d+) more dated only)?")
@@ -45,9 +45,7 @@ def main():
     want = {}
     for i, w in enumerate(weeks):
         if w:
-            want[B.week_label(i)] = (len(w), {str(r["t"]).upper() for r in w},
-                                     {t: sum(1 for r in w if B.tier(r) == t) for t in B.TIER_NAMES})
-    color = dict(B.TIERS)
+            want[B.week_label(i)] = (len(w), {str(r["t"]).upper() for r in w}, None)
     # the frame must cover every day of the chart's span: the first build stopped a week short and dropped
     # Cogent's Dec 30 goal off the right edge
     import datetime as dt
@@ -69,12 +67,16 @@ def main():
         stacked = {}
         for h, fill in RECT.findall(body):
             stacked[fill] = stacked.get(fill, 0) + round((float(h) + 1.2) / B.UNIT)
-        expect = {color[t]: k for t, k in wtiers.items() if k}
-        if stacked != expect:
-            bad.append(f"week of {label}: bars {stacked} != tiers {expect}")
+        # 2026-12-24: one plain bar per week, its height the week's count; no size stacking, no tier in the tooltip
+        if stacked != {B.BAR: wn}:
+            bad.append(f"week of {label}: bars {stacked} != one bar of {wn}")
+        if _mix:
+            bad.append(f"week of {label}: tooltip carries a size mix ({_mix.strip(' ·')})")
     for label, (wn, wt, _) in want.items():
         if label not in got:
             bad.append(f"week of {label}: dataset has {wn} {sorted(wt)}; chart shows no bar")
+    if re.search(r'>(?:Nano|Micro|Small|Mid|Large|Unlisted)</text>|market-cap tier', svg):
+        bad.append("the chart still names company sizes (legend, label or footer)")
     f = FOOT.search(svg)
     total = sum(len(w) for w in weeks)
     if not f:
@@ -87,7 +89,7 @@ def main():
         for b in bad[:40]:
             print("  " + b)
         return 1
-    print("  PASS: every week's bar, tooltip and tier stack is the dataset's")
+    print("  PASS: every week's bar and tooltip is the dataset's, with no size stacking")
     return 0
 
 
