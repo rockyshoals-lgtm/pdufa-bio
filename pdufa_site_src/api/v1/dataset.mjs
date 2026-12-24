@@ -54465,7 +54465,11 @@ export default [
    "sponsor_caveat_date": "2026-12-23",
    "sponsor_caveat_checked": "2026-12-23",
    "runup_summary": null,
-   "runup_note": "No run-up yet: no daily price history for this ticker"
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "sponsor_caveat_2": "does not currently plan to hold an advisory committee meeting to discuss this NDA",
+   "adcom": "Per Compass's December 23, 2026 release, the FDA's acceptance letter said the FDA does not currently plan to hold an advisory committee meeting to discuss this NDA.",
+   "adcom_source_url": "https://www.businesswire.com/news/home/20261223456848/en/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression",
+   "adcom_source_quote": "does not currently plan to hold an advisory committee meeting to discuss this NDA"
   }
  },
  {
