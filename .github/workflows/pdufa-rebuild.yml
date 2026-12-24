@@ -1590,7 +1590,7 @@ jobs:
       # listing of ordinary shares (Feb 2, 2026) are noisy and do not match the Polygon closes on file, so its
       # decision-page price charts are taken down; the pages' run-up and day-move figures come from the run-up study,
       # which matches Polygon, and stay. After every page writer. Guard: tests/test_price_figures_held.py.
-      - name: "Hold chart and move figures built from held closes (_price_hold.json)"
+      - name: "Hold price charts drawn from held closes (_price_hold.json)"
         run: python hold_price_figures.py
 
       - name: CI guards — BLOCK the run (no commit, no deploy) if any hard-fails

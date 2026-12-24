@@ -57,7 +57,7 @@ CORR_RX = re.compile(r'<div class="card" data-conf-size-held style="border-color
 MIX_RX = re.compile(r'(<!--TW:B-->)?(<div class="pd-tw">)?<table><caption>Point-in-time market-cap mix:.*?</table>', re.S)
 IMG_ALT_OLD = "Biotech conference run-up by year, market-cap tier, and the post-event fade"
 IMG_ALT_NEW = "Biotech conference run-up by year and the post-event fade (by-size panel held)"
-IMG_V = "/research/conference_runup.png?v=7"
+IMG_V = "/research/conference_runup.png?v=8"
 
 TIME_OLD = "We now compute market cap <b>as of the day of each presentation</b>"
 TIME_NEW = "We now compute market cap <b>as of the last trading day before each row&rsquo;s anchor day</b>"
@@ -72,6 +72,19 @@ def is_held():
     except (OSError, ValueError):
         return False
 
+
+
+def image_refs(h):
+    """Every reference to the study image (img src, og:image, the Article JSON-LD image) carries the current cache
+    version, with or without the host and whatever version it had."""
+    return re.sub(r'((?:https://www\.pdufa\.bio)?/research/conference_runup\.png)(?:\?v=\d+)?(?=["\'])',
+                  lambda m: m.group(1) + IMG_V[IMG_V.index("?"):], h)
+
+
+def other_page(h):
+    """/glossary, /about, /changelog carry the study image as their og:image."""
+    h2 = image_refs(h)
+    return h2, int(h2 != h)
 
 def study_page(h):
     n = 0
@@ -115,10 +128,8 @@ def study_page(h):
     if IMG_ALT_OLD in h:
         h = h.replace(IMG_ALT_OLD, IMG_ALT_NEW)
         n += 1
-    h2 = re.sub(r"/research/conference_runup\.png\?v=\d+", IMG_V, h)
+    h2 = image_refs(h)
     h2 = re.sub(r'(<img src="/research/conference_runup\.png\?v=\d+"[^>]*?) height="1500"', r'\1 height="750"', h2)
-    h2 = h2.replace('content="https://www.pdufa.bio/research/conference_runup.png"',
-                    'content="https://www.pdufa.bio/research/conference_runup.png?v=7"')
     if h2 != h:
         h, n = h2, n + 1
     if TIME_OLD in h:
@@ -190,6 +201,7 @@ def main():
     counts = {}
     targets = [(os.path.join(SITE, STUDY), study_page), (os.path.join(SITE, "research", "index.html"), research_index)]
     targets += [(p, conference_page) for p in sorted(glob.glob(os.path.join(SITE, "conference", "*", "index.html")))]
+    targets += [(os.path.join(SITE, s, "index.html"), other_page) for s in ("glossary", "about", "changelog")]
     for p, fn in targets:
         if not os.path.isfile(p):
             continue

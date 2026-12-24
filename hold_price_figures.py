@@ -7,8 +7,9 @@ ordinary shares ... on the New York Stock Exchange"). FMP's saved AZN closes bef
 conf_study/px_fmp.json) are noisy (median daily move 1.4%-1.7% with alternating up and down days, against 0.6%-1.0% for
 Novartis and GSK) and do not match the Polygon closes recorded for the same days before the 2026-11-10 cutover
 (stock_runup_cache.json: 167.66 against FMP's 169.12 on 2025-10-16). Only the charts use those closes. The run-up
-study's AZN figures (pdufa_runup_bifrost_v2.csv) match the Polygon closes on 13 of its 17 2025-26 rows, the 13 that the
-Polygon series covers, and upkeep matched 2025-03-31 against trading; the decision pages' "120-day run-up" and
+study's AZN decision-day moves (pdufa_runup_bifrost_v2.csv) match the Polygon closes to 0.01 point on the 13 of its 17
+2025-26 rows that the Polygon series covers, and its 120-day run-ups on the 9 whose T-120 start it covers; upkeep matched
+2025-03-31 against trading; the decision pages' "120-day run-up" and
 "Decision-day move" figures (sync_decision_runup_chip.py), the /ticker/{T} run-up box and the API runup_summary all come
 from the study, so they are not held.
 
