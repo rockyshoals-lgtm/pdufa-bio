@@ -1841,6 +1841,34 @@
    "was": "The answer to \"Has CAM2029 (octreotide) been approved by the FDA?\" said the FDA issued a Complete Response Letter on December 18, 2026.",
    "now": "December 18, 2026 is the day the letter was announced; the FDA's action day is not on a public FDA record. The answer and the decision row now say so.",
    "source": "https://www.pdufa.bio/fda-decision/CAMRF-2026-12-18"
+  },
+  {
+   "page": "/ticker/CABA",
+   "was": "The Cabaletta rese-cel RESET-Myositis registrational cohort row still expected topline results in the second half of 2027 after Cabaletta withdrew its rese-cel guidance on December 14, 2026, when it paused the RESET program following a patient death, and after the FDA placed the program on clinical hold on December 22, 2026.",
+   "now": "Removed from the upcoming readouts. Cabaletta's 8-K of December 14, 2026 says it is withdrawing its existing guidance for rese-cel; its 8-K of December 22, 2026 says the FDA verbally placed its IND, including all ongoing RESET trials, on clinical hold pending investigation of the fatal event.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526507402/d140504d8k.htm",
+   "date": "2026-12-23"
+  },
+  {
+   "page": "/ticker/SER",
+   "was": "The Serina SER-252 single-ascending-dose topline row said the first half of 2027 after Serina's December 17, 2026 release moved it to the fourth quarter of 2027.",
+   "now": "Dated the fourth quarter of 2027 (quarter precision), quoting the December 17 release.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/17/3424137/0/en/serina-therapeutics-reports-positive-unblinded-results-from-first-two-single-dose-cohorts-of-ser-252-registrational-study-in-advanced-parkinson-s-disease.html",
+   "date": "2026-12-23"
+  },
+  {
+   "page": "/ticker/MGNX",
+   "was": "The MacroGenics lorigerlimab LINNET row still expected updated results in the first half of 2027 after MacroGenics said on December 21, 2026 that it is discontinuing lorigerlimab in clear cell gynecologic cancer.",
+   "now": "Removed from the upcoming readouts: MacroGenics is discontinuing lorigerlimab in clear cell gynecologic cancer and stopped LINNET enrollment (release of December 21, 2026).",
+   "source": "https://www.globenewswire.com/news-release/2026/12/21/3425655/0/en/macrogenics-discontinues-lorigerlimab-development-in-clear-cell-gynecologic-cancer.html",
+   "date": "2026-12-23"
+  },
+  {
+   "page": "/ticker/COCP",
+   "was": "The Cocrystal CDI-988 Phase 1b challenge study row said preliminary efficacy results in late 2026 after Cocrystal's December 14, 2026 prospectus supplement said the study would be completed in the first quarter of 2027 and that it was not likely to receive and assess the report until January 2027.",
+   "now": "Dated the first quarter of 2027 (quarter precision), quoting the December 14 prospectus supplement.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1412486/000149315226056701/form424b5.htm",
+   "date": "2026-12-23"
   }
  ],
  "legacy": [

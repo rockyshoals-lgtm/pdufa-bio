@@ -3943,11 +3943,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/lorigerlimab-linnet",
-   "destination": "/drug/lorigerlimab",
-   "permanent": true
-  },
-  {
    "source": "/drug/lumateperone",
    "destination": "/drug/caplyta",
    "permanent": true
@@ -4978,6 +4973,16 @@
    "permanent": true
   },
   {
+   "source": "/drug/lorigerlimab",
+   "destination": "/ticker/MGNX",
+   "permanent": true
+  },
+  {
+   "source": "/drug/lorigerlimab-linnet",
+   "destination": "/ticker/MGNX",
+   "permanent": true
+  },
+  {
    "source": "/drug/losartan",
    "destination": "/ticker/ACTU",
    "permanent": true
@@ -5040,6 +5045,11 @@
   {
    "source": "/drug/ptc923",
    "destination": "/ticker/PTCT",
+   "permanent": true
+  },
+  {
+   "source": "/drug/rese-cel",
+   "destination": "/ticker/CABA",
    "permanent": true
   },
   {

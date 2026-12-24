@@ -23784,6 +23784,16 @@ export default [
    "guidance_checked": {
     "date": "2026-11-17",
     "note": "Newest statement still 2026-09-24: topline by the end of 2026."
+   },
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-23",
+    "headline": "MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426619/7767/en/index.html",
+    "quote": "the double-blind portion of the study did not meet its primary endpoint",
+    "checked": "2026-12-23",
+    "reviewed": "2026-12-23",
+    "basis": "read by hand 2026-12-23: GlobeNewswire, December 23, 2026, 06:00 ET; the release reports this trial and says \u201cthe double-blind portion of the study did not meet its primary endpoint\u201d"
    }
   }
  },
@@ -27520,29 +27530,29 @@ export default [
   "id": "readout_cocp_2026-12-31",
   "t": "COCP",
   "company": "Cocrystal Pharma, Inc.",
-  "d": "2026-12-31",
-  "dp": "year",
+  "d": "2027-03-31",
+  "dp": "quarter",
   "name": "CDI-988 Phase 1b human challenge study Preliminary efficacy results",
   "type": "Readout",
   "ta": "Infectious",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/15/3403093/0/en/cocrystal-pharma-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
-  "ua": "2026-11-25T20:40:23Z",
+  "url": "https://www.sec.gov/Archives/edgar/data/1412486/000149315226056701/form424b5.htm",
+  "ua": "2026-12-24T03:26:09Z",
   "_d": {
    "nct_id": null,
    "indication": "Norovirus prevention and treatment",
    "market_cap_usd": null,
    "program": "CDI-988",
    "trial": "Phase 1b human challenge study",
-   "guided_precision": "year",
-   "guided_window": "2026",
-   "guided_label": "late 2026",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-15",
-   "guidance_text": "Preliminary efficacy results are expected in late 2026.",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/15/3403093/0/en/cocrystal-pharma-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
-   "source": "company guidance (company release)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q1",
+   "guided_label": "in the first quarter of 2027 (study completion; Cocrystal says it is not likely to receive the report until January 2027)",
+   "guided_form": "424B5",
+   "guided_filed": "2026-12-14",
+   "guidance_text": "We expect the study to be completed in the first quarter of 2027. \u2026 It is not likely we will receive the report and be able to assess the report until January 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1412486/000149315226056701/form424b5.htm",
+   "source": "company guidance (SEC filing)",
    "readout_described": "Preliminary efficacy results",
    "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GNW Q3 release (Nov 15 2026): 'Preliminary efficacy results are expected in late 2026.' verbatim; body also says 'near the end of 2026'. FLAG: About boilerplate says 'near the end of 2026 or early 2027' (notes misattribute wording).",
    "nct_stated": "NCT07198139",
@@ -27550,10 +27560,16 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-15)"
+    },
+    {
+     "date": "2027-03-31",
+     "changed": "2026-12-23",
+     "why": "Re-sourced to the company's newest statement (prospectus supplement 2026-12-14): \u201cWe expect the study to be completed in the first quarter of 2027. \u2026 It is not likely we will receive the report and be able to assess the report until January 2027.\u201d. Was 2026-12-31 (year, late 2026)."
     }
    ],
    "ta_basis": "Company release: indication stated as Norovirus prevention and treatment"
-  }
+  },
+  "dm": "2027-03"
  },
  {
   "id": "readout_crsp_2026-12-31",
@@ -29129,44 +29145,6 @@ export default [
   }
  },
  {
-  "id": "readout_mgnx_2027-06-30-lorigerlim",
-  "t": "MGNX",
-  "company": "MacroGenics, Inc.",
-  "d": "2027-06-30",
-  "dp": "year",
-  "name": "Lorigerlimab LINNET (Phase 2), 3 mg/kg Q3W cohort Updated results",
-  "type": "Readout",
-  "ta": "Oncology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402151/0/en/macrogenics-reports-third-quarter-2026-financial-results-and-highlights-recent-corporate-progress.html",
-  "ua": "2026-11-25T20:40:23Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "Advanced clear cell gynecologic cancer",
-   "market_cap_usd": null,
-   "program": "Lorigerlimab",
-   "trial": "LINNET (Phase 2), 3 mg/kg Q3W cohort",
-   "guided_precision": "half",
-   "guided_window": "2027-H1",
-   "guided_label": "first half of 2027",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-12",
-   "guidance_text": "report updated results in the first half of 2027",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3402151/0/en/macrogenics-reports-third-quarter-2026-financial-results-and-highlights-recent-corporate-progress.html",
-   "source": "company guidance (company release)",
-   "readout_described": "Updated results",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the 11-12 Q3 release: '...20 CCGC patients at a lower dose of 3 mg/kg Q3W by year end 2026, and report updated results in the first half of 2027.' Trial name LINNET confirmed by MacroGenics' own 10-26 GlobeNewswire release (FMP feed).",
-   "date_history": [
-    {
-     "date": "2027-06-30",
-     "note": "created 2026-11-25 from the company's own statement (press release 2026-11-12)"
-    }
-   ],
-   "ta_basis": "Company release: indication stated as Advanced clear cell gynecologic cancer"
-  }
- },
- {
   "id": "readout_mist_2028-12-31",
   "t": "MIST",
   "company": "Milestone Pharmaceuticals Inc.",
@@ -30421,7 +30399,17 @@ export default [
      "note": "created 2026-11-25 from the company's own statement (8-K 2026-11-06)"
     }
    ],
-   "ta_basis": "Company release: indication stated as Intestinal failure in patients dependent on parenteral support (PS) with choline deficiency"
+   "ta_basis": "Company release: indication stated as Intestinal failure in patients dependent on parenteral support (PS) with choline deficiency",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-22",
+    "headline": "Protara Therapeutics Reports Positive Interim Results from Phase 2b Open-Label Dose Confirmation Phase of the THRIVE-3 Registrational Trial of IV Choline Chloride in Patients on Parenteral Support",
+    "url": "https://www.globenewswire.com/news-release/2026/12/22/3426456/0/en/index.html",
+    "quote": "All evaluable patients met the primary endpoint of increases in plasma choline levels at Week 8",
+    "checked": "2026-12-23",
+    "reviewed": "2026-12-23",
+    "basis": "read by hand 2026-12-23: GlobeNewswire, December 22, 2026, 16:15 ET, after the 4:00 PM ET close; the release reports this trial and says \u201cAll evaluable patients met the primary endpoint of increases in plasma choline levels at Week 8\u201d"
+   }
   },
   "dm": "2026-12"
  },
@@ -37296,44 +37284,6 @@ export default [
   }
  },
  {
-  "id": "readout_caba_2027-12-31",
-  "t": "CABA",
-  "company": "Cabaletta Bio, Inc.",
-  "d": "2027-12-31",
-  "dp": "year",
-  "name": "rese-cel (resecabtagene autoleucel, CD19-CAR T) RESET-Myositis registrational cohort\u2026",
-  "type": "Readout",
-  "ta": "Immunology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000046/caba-ex99_1.htm",
-  "ua": "2026-11-26T23:19:37Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "adult dermatomyositis and antisynthetase syndrome",
-   "market_cap_usd": null,
-   "program": "rese-cel (resecabtagene autoleucel, CD19-CAR T)",
-   "trial": "RESET-Myositis registrational cohort",
-   "guided_precision": "half",
-   "guided_window": "2027-H2",
-   "guided_label": "second half of 2027",
-   "guided_form": "8-K",
-   "guided_filed": "2026-11-05",
-   "guidance_text": "is expected to deliver topline results in the second half of 2027",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000046/caba-ex99_1.htm",
-   "source": "company guidance (SEC filing)",
-   "readout_described": "registrational adult topline results",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Cabaletta EX-99.1 (2026-11-05): 'The registrational, 17-patient dermatomyositis (DM) and antisynthetase syndrome (ASyS) cohort, which incorporates an outpatient dosing option, is expected to deliver topline results in the second half of 2027...' Quote verbatim; headline matches.",
-   "date_history": [
-    {
-     "date": "2027-12-31",
-     "note": "created 2026-11-26 from the company's own statement (8-K 2026-11-05)"
-    }
-   ],
-   "ta_basis": "Sponsor SEC filing: indication stated as adult dermatomyositis and antisynthetase syndrome"
-  }
- },
- {
   "id": "readout_edit_2027-03-31",
   "t": "EDIT",
   "company": "Editas Medicine, Inc.",
@@ -38633,39 +38583,45 @@ export default [
   "id": "readout_ser_2027-06-30",
   "t": "SER",
   "company": "Serina Therapeutics, Inc.",
-  "d": "2027-06-30",
-  "dp": "year",
+  "d": "2027-12-31",
+  "dp": "quarter",
   "name": "SER-252 (POZ-apomorphine) SER-252 registrational trial (single-ascending-dose portion)\u2026",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/0001708599/000170859926000069/ser-20261112xex991_earning.htm",
-  "ua": "2026-11-26T23:43:23Z",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3424137/0/en/serina-therapeutics-reports-positive-unblinded-results-from-first-two-single-dose-cohorts-of-ser-252-registrational-study-in-advanced-parkinson-s-disease.html",
+  "ua": "2026-12-24T04:05:46Z",
   "_d": {
    "nct_id": null,
    "indication": "Parkinson's disease with motor fluctuations",
    "market_cap_usd": null,
    "program": "SER-252 (POZ-apomorphine)",
    "trial": "SER-252 registrational trial (single-ascending-dose portion)",
-   "guided_precision": "half",
-   "guided_window": "2027-H1",
-   "guided_label": "in the first half of 2027",
-   "guided_form": "8-K",
-   "guided_filed": "2026-11-12",
-   "guidance_text": "The trial continues to assess safety, tolerability, pharmacokinetics and exploratory clinical measures of motor function, with topline data from the single-ascending-dose portion expected in the first half of 2027.",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0001708599/000170859926000069/ser-20261112xex991_earning.htm",
-   "source": "company guidance (SEC filing)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q4",
+   "guided_label": "in the fourth quarter of 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-17",
+   "guidance_text": "the Company expects topline data from the SAD portion of the study in the fourth quarter of 2027",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/17/3424137/0/en/serina-therapeutics-reports-positive-unblinded-results-from-first-two-single-dose-cohorts-of-ser-252-registrational-study-in-advanced-parkinson-s-disease.html",
+   "source": "company guidance (company release)",
    "readout_described": "Topline single-ascending-dose data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read SEC EX-99.1 (Serina Q3 2026 results, 2026-11-12, 'NYSE American: SER'). Quote verbatim: 'The trial continues to assess safety, tolerability, pharmacokinetics and exploratory clinical measures of motor function, with topline data from the single-ascending-dose portion expected in the first\u2026",
    "date_history": [
     {
      "date": "2027-06-30",
      "note": "created 2026-11-26 from the company's own statement (8-K 2026-11-12)"
+    },
+    {
+     "date": "2027-12-31",
+     "changed": "2026-12-23",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-17): \u201cthe Company expects topline data from the SAD portion of the study in the fourth quarter of 2027\u201d. Was 2027-06-30 (year, in the first half of 2027)."
     }
    ],
    "ta_basis": "Sponsor SEC filing: indication stated as Parkinson's disease with motor fluctuations"
-  }
+  },
+  "dm": "2027-12"
  },
  {
   "id": "readout_ikt_2027-06-30",
@@ -54629,6 +54585,261 @@ export default [
    "red_team": "2026-12-21: both Takeda releases read at takeda.com; quotes, ages, goal quarter and day checked.",
    "runup_summary": null,
    "runup_note": "No run-up record: no usable daily closes around the decision"
+  }
+ },
+ {
+  "id": "readout_mrk_2026-12-17-interpath005",
+  "t": "MRK",
+  "company": "Merck & Co., Inc.",
+  "d": "2026-12-17",
+  "dp": "day",
+  "name": "intismeran autogene + KEYTRUDA, muscle-invasive urothelial cancer: Phase 2 INTerpath-005 interim analysis (with Moderna)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/",
+  "ua": "2026-12-24T04:05:46Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Radically resected high-risk muscle-invasive urothelial carcinoma",
+   "market_cap_usd": null,
+   "program": "intismeran autogene (V940/mRNA-4157) + KEYTRUDA (pembrolizumab)",
+   "trial": "INTerpath-005 (Phase 2)",
+   "source_url": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/",
+   "source": "company release",
+   "readout_described": "topline / interim results",
+   "review": "Merck & Co., Inc. reported this readout on 2026-12-17: \u201cMerck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA\u00ae (pembrolizumab) in Patients With Radically Resected High-Risk Muscle-Invasive Urothelial Cancer Met Criteria to Support Clinical Program Expansion\u201d (Merck and Moderna release, Business Wire, December 17, 2026, 6:45 am EST). Per the company, treatment with intismeran in combination with KEYTRUDA \u201cmet the pre-specified interim efficacy threshold for disease-free survival (DFS), the trial\u2019s primary endpoint\u201d.",
+   "reported_source_url": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/",
+   "date_history": [
+    {
+     "date": "2026-12-17",
+     "note": "created 2026-12-23 from the company's own release of 2026-12-17 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Radically resected high-risk muscle-invasive urothelial carcinoma",
+   "red_team": "2026-12-23: release read at its primary source; quote, trial and date checked."
+  }
+ },
+ {
+  "id": "readout_azn_2026-12-22-lavender",
+  "t": "AZN",
+  "company": "AstraZeneca/Alexion",
+  "d": "2026-12-22",
+  "dp": "day",
+  "name": "Saphnelo (anifrolumab) Phase III LAVENDER topline",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
+  "ua": "2026-12-24T04:05:46Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Cutaneous lupus erythematosus (CLE)",
+   "market_cap_usd": null,
+   "program": "Saphnelo (anifrolumab)",
+   "trial": "LAVENDER (Phase III)",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
+   "source": "company release",
+   "readout_described": "topline / interim results",
+   "review": "AstraZeneca/Alexion reported this readout on 2026-12-22: \u201cSaphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus\u201d (AstraZeneca release, published 22 December 2026; no time printed). Per the company, the primary endpoint was \u201cthe proportion of patients treated with Saphnelo achieving CLASI-70 (a 70% or greater reduction from baseline in skin disease activity \u2026) at Week 24 compared with placebo\u201d.",
+   "reported_source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
+   "date_history": [
+    {
+     "date": "2026-12-22",
+     "note": "created 2026-12-23 from the company's own release of 2026-12-22 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Cutaneous lupus erythematosus (CLE)",
+   "red_team": "2026-12-23: release read at its primary source; quote, trial and date checked."
+  }
+ },
+ {
+  "id": "readout_regn_2026-12-22-access1",
+  "t": "REGN",
+  "company": "Regeneron Pharmaceuticals Inc.",
+  "d": "2026-12-22",
+  "dp": "day",
+  "name": "cemdisiran + pozelimab (cemdi-poze), paroxysmal nocturnal hemoglobinuria: Phase 3 ACCESS-1 registrational Cohort B (vs eculizumab)",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/22/3425853/0/en/index.html",
+  "ua": "2026-12-24T03:26:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Paroxysmal nocturnal hemoglobinuria (PNH)",
+   "market_cap_usd": null,
+   "program": "cemdisiran + pozelimab (cemdi-poze)",
+   "trial": "ACCESS-1 (Phase 3), registrational Cohort B",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3425853/0/en/index.html",
+   "source": "company release",
+   "readout_described": "pivotal topline results",
+   "review": "Regeneron Pharmaceuticals Inc. reported this readout on 2026-12-22: \u201cCemdisiran and Pozelimab (cemdi-poze) Pivotal Trial Met Co-Primary Endpoints of Non-Inferiority Compared to Eculizumab in Transfusion Avoidance and Control of Hemolysis in Patients with Paroxysmal Nocturnal Hemoglobinuria\u201d (GlobeNewswire, December 22, 2026, 07:00 ET). Per the company, the registrational Cohort B result: \u201c74.0% of cemdi-poze patients did not require a transfusion\u201d.",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/22/3425853/0/en/index.html",
+   "date_history": [
+    {
+     "date": "2026-12-22",
+     "note": "created 2026-12-23 from the company's own release of 2026-12-22 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Paroxysmal nocturnal hemoglobinuria (PNH)",
+   "red_team": "2026-12-23: release read at its primary source; quote, trial and date checked."
+  }
+ },
+ {
+  "id": "readout_rntx_2027-09-30",
+  "t": "RNTX",
+  "company": "Rein Therapeutics, Inc.",
+  "d": "2027-09-30",
+  "dp": "quarter",
+  "name": "LTI-03 Phase 2 RENEW topline (idiopathic pulmonary fibrosis)",
+  "type": "Readout",
+  "ta": "Respiratory",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1420565/000119312526506203/d101320dex991.htm",
+  "ua": "2026-12-24T03:26:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Idiopathic pulmonary fibrosis (IPF)",
+   "market_cap_usd": null,
+   "program": "LTI-03",
+   "trial": "RENEW (Phase 2)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q3",
+   "guided_label": "in the third quarter of 2027",
+   "guided_form": "8-K",
+   "guided_filed": "2026-12-22",
+   "guidance_text": "we expect to report topline data in the third quarter of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1420565/000119312526506203/d101320dex991.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline data",
+   "red_team": "2026-12-23: source read at its primary source; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-09-30",
+     "note": "created 2026-12-23 from the company's own statement (8-K 2026-12-22)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Idiopathic pulmonary fibrosis (IPF)"
+  },
+  "dm": "2027-09"
+ },
+ {
+  "id": "readout_dare_2027-12-31",
+  "t": "DARE",
+  "company": "Dar\u00e9 Bioscience, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "Ovaprene pivotal Phase 3 topline",
+  "type": "Readout",
+  "ta": "Women's health",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425150/30757/en/index.html",
+  "ua": "2026-12-24T03:26:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Non-hormonal monthly contraception",
+   "market_cap_usd": null,
+   "program": "Ovaprene",
+   "trial": "Pivotal Phase 3 (NCT06127199)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "summer 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-21",
+   "guidance_text": "anticipates reporting topline efficacy and safety results in summer 2027",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/21/3425150/30757/en/index.html",
+   "source": "company guidance (company release)",
+   "readout_described": "topline efficacy and safety results",
+   "red_team": "2026-12-23: source read at its primary source; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-23 from the company's own statement (press release 2026-12-21)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Non-hormonal monthly contraception"
+  }
+ },
+ {
+  "id": "readout_vrtx_2027-12-31-vx670",
+  "t": "VRTX",
+  "company": "Vertex",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "VX-670 Phase 1/2 GALILEO update",
+  "type": "Readout",
+  "ta": "Rare disease",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.businesswire.com/news/home/20261221109635/en/Vertex-Provides-Update-on-Phase-12-GALILEO-Study-of-VX-670-in-Myotonic-Dystrophy-Type-1",
+  "ua": "2026-12-24T03:26:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Myotonic dystrophy type 1",
+   "market_cap_usd": null,
+   "program": "VX-670",
+   "trial": "Phase 1/2 GALILEO",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "in the second half of 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-21",
+   "guidance_text": "Vertex expects to provide an update in the second half of 2027.",
+   "source_url": "https://www.businesswire.com/news/home/20261221109635/en/Vertex-Provides-Update-on-Phase-12-GALILEO-Study-of-VX-670-in-Myotonic-Dystrophy-Type-1",
+   "source": "company guidance (company release)",
+   "readout_described": "update",
+   "red_team": "2026-12-23: source read at its primary source; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-23 from the company's own statement (press release 2026-12-21)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Myotonic dystrophy type 1"
+  }
+ },
+ {
+  "id": "readout_tara_2027-12-31",
+  "t": "TARA",
+  "company": "Protara Therapeutics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "IV Choline Chloride THRIVE-3 dose confirmation phase final results",
+  "type": "Readout",
+  "ta": "Gastroenterology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/22/3426456/0/en/index.html",
+  "ua": "2026-12-24T03:26:09Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Intestinal failure in patients dependent on parenteral support (PS) with choline deficiency",
+   "market_cap_usd": null,
+   "program": "IV Choline Chloride",
+   "trial": "THRIVE-3 (Phase 2b dose confirmation phase, registrational)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-22",
+   "guidance_text": "Expect to announce final results from dose confirmation phase of THRIVE-3 in mid-2027",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3426456/0/en/index.html",
+   "source": "company guidance (company release)",
+   "readout_described": "final results (dose confirmation phase)",
+   "red_team": "2026-12-23: source read at its primary source; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-23 from the company's own statement (press release 2026-12-22)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Intestinal failure in patients dependent on parenteral support (PS) with choline deficiency"
   }
  }
 ];

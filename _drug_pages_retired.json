@@ -76,6 +76,9 @@
   "eular-european": "/conference/EULAR",
   "heart-rhythm": "/conference/HRS",
   "j-p-morgan": "/conference/JPM",
-  "wms-32": "/conference/WMS"
+  "wms-32": "/conference/WMS",
+  "rese-cel": "/ticker/CABA",
+  "lorigerlimab": "/ticker/MGNX",
+  "lorigerlimab-linnet": "/ticker/MGNX"
  }
 }

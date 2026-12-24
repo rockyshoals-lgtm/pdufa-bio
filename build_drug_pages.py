@@ -1022,7 +1022,11 @@ def main():
                 if (r.get("_d") or {}).get("review")]
         if revs:
             _rv, _rr = revs[-1]
-            _lab = ("Approval record" if str(_rr.get("st")) == "Decided" and str(_rr.get("oc")) == "Approved"
+            # 2026-12-24 (red team, /drug/intismeran-autogene): a reported readout row also carries _d.review (its
+            # company-release summary), and was labelled "Review status" under the melanoma application's review.
+            # A readout row is named as one; the FDA labels stay for FDA rows.
+            _lab = ("Latest readout" if str(_rr.get("type")) == "Readout"
+                    else "Approval record" if str(_rr.get("st")) == "Decided" and str(_rr.get("oc")) == "Approved"
                     else "Decision record" if str(_rr.get("st")) == "Decided" else "Review status")
             about.append(f"{_lab}: {esc(_rv)}" + ("" if _rv.rstrip().endswith((".", "!", "?")) else "."))
         # COMMON MISSPELLING (2026-08-24). "daraonrasib" -- the x dropped -- drives 47 Bing
