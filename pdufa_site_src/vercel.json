@@ -5223,6 +5223,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/risperidone-extended",
+   "destination": "/drug/risperidone-extended-release",
+   "permanent": true
+  },
+  {
    "source": "/fda-decision/AMRX-2025-09-04",
    "destination": "/fda-decision/AMRX-2025-09-05",
    "permanent": true

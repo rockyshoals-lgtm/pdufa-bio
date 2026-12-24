@@ -70,6 +70,13 @@ def basis(doc, day, ds_fad=None):
     av = ka.group(1).strip() if ka else ""
     ann = av[:10] if re.match(r"\d{4}-\d{2}-\d{2}", av) else None
     fda_txt = f"FDA action {mdy(fad)}" if fad else "no public FDA record of the action day"
+    note0 = av[10:].lstrip(" ,;") if ann else ""
+    if ann == day and re.search(r"\bbefore the (?:US )?open\b", note0):
+        # 2026-12-24 (OMW): news out before that day's open (ACAD-2025-12-12, DAYBUE STIX: Acadia's release at
+        # 8:00 AM ET on December 12, 2025) is in that day's move, so the marker is the announcement and the caption
+        # says when it came, not "move day" with a note in brackets inside brackets
+        _n = re.sub(r"\s*\(([^()]*)\)", r", \1", note0)     # no bracket inside the caption's bracket
+        return "announced", f"Announced {mdy(day)} ({_n}; {fda_txt})"
     if ann and av != ann:
         # the announcement carries a note ("2026-03-19, after the close", "2025-05-16 per the Novavax 8-K; ..."): the
         # page's day is the trading day the move is measured on, which is neither the FDA's day nor plainly the
@@ -89,7 +96,8 @@ def fix(doc, day, label, caption):
         return re.sub(r'(text-anchor="end"[^>]*>)PDUFA ' + re.escape(mdy(day)) + "<",
                       r"\1FDA decision " + mdy(day) + "<", new)
     new = re.sub(MARK + re.escape(mdy(day)) + "<", lambda m: m.group(1) + f"{label} {mdy(day)}<", new)
-    new = re.sub(CAP + re.escape(mdy(day)) + r"(?: \([^)]*\))?\. ", lambda m: caption + ". ", new)
+    # the bracket may hold one more bracket ("(announced 12/12/25, (Acadia release; no time printed); ...)")
+    new = re.sub(CAP + re.escape(mdy(day)) + r"(?: \((?:[^()]|\([^()]*\))*\))?\. ", lambda m: caption + ". ", new)
     return new
 
 
