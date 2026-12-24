@@ -2177,6 +2177,34 @@
    "now": "The title, opening and description name it Revuforj (revumenib), the brand on its FDA approval. The page's heading and record rows keep the name of the tracked program.",
    "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib).",
    "date": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/AZN-2025-12-15",
+   "was": "Its indication read \"Early HER2+ Metastatic Breast Cancer\".",
+   "now": "It reads \"First-line HER2-positive (IHC 3+ or ISH+) unresectable or metastatic breast cancer, with pertuzumab\". The FDA's letter for BLA 761139 S-038 approves first-line treatment of unresectable or metastatic HER2-positive breast cancer; it is not an early breast cancer approval.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761139Orig1s038;%20s042ltr.pdf"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/JNJ-2025-09-19",
+   "was": "Its indication read \"Ulcerative Colitis Subcutaneous Induction (ASTRO) Crohn's Disease Subcutaneous Induction\".",
+   "now": "It reads \"Moderately to severely active ulcerative colitis in adults: subcutaneous induction (ASTRO)\". The FDA's letter for BLA 761061 S-026 covers subcutaneous induction in ulcerative colitis only; Crohn's disease was a separate approval.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761061Orig1s026ltr.pdf"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/LLY-2025-01-15",
+   "was": "Its indication read \"Inflammatory bowel disease (IBD)\".",
+   "now": "It reads \"Moderately to severely active Crohn's disease in adults\". The FDA's letter for BLA 761279 S-002 approves Crohn's disease; ulcerative colitis was approved in 2023.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761279Orig1s002ltr.pdf"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/DSNKY-2025-12-15",
+   "was": "Its indication read \"Early HER2+ Metastatic Breast Cancer\".",
+   "now": "It reads \"First-line HER2-positive (IHC 3+ or ISH+) unresectable or metastatic breast cancer, with pertuzumab\". The FDA's letter for BLA 761139 S-038 approves first-line treatment of unresectable or metastatic HER2-positive breast cancer; it is not an early breast cancer approval.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761139Orig1s038;%20s042ltr.pdf"
   }
  ],
  "legacy": [
