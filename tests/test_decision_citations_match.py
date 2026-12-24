@@ -27,7 +27,7 @@ THE INVARIANTS, on every /fda-decision/ page:
 
 Plants (each must FAIL): PLANT=cik (MRK page cites Pfizer's CIK), PLANT=letter (FBIO CRL page cites its approval
 letter), PLANT=crl_day (ALDX-2025-04-03 cites the March 2026 CRL),
-PLANT=release (PHAR-2026-02-01 cites a May release), PLANT=drug (a study page loses its drug row),
+PLANT=release (PHAR-2026-02-02 cites a May release), PLANT=drug (a study page loses its drug row),
 PLANT=crl_other (ALDX-2025-04-03 cites Amneal's CRL of the same day), PLANT=letter_other (SNY cites Eton's approval
 letter of the same year), PLANT=styled (a CRL page on the styled template cites an approval letter),
 PLANT=drug_wrong (SNY's Drug row says venglustat).
@@ -71,6 +71,9 @@ PARTNERS = {
     # 2026-11-26 (CRL task): Dr. Reddy's disclosure names the AVT03 maker's Reykjavik facility; Alvotech's 20-F states
     # the FDA's CRLs on AVT03, AVT05 and AVT06
     # 2026-12-24: the Q3 2026 goal on Protagonist's rusfertide page is quoted from Takeda's 6-K (Mar 2, 2026)
+    # 2026-12-24: the Q3 2026 goal on the brepocitinib page is quoted from Roivant's 8-K; its subsidiary Priovant is the
+    # sponsor and Pfizer, which originated brepocitinib, holds a stake in Priovant (both stated on the page)
+    "PFE": {1635088: "Roivant Sciences: parent of Priovant, brepocitinib's sponsor (Pfizer holds a stake), the goal quarter's source"},
     "PTGX": {1395064: "Takeda: rusfertide's licensee and co-developer, the goal date's source (6-K, Mar 2, 2026)"},
     "RDY": {1898416: "Alvotech: AVT03's maker (Reykjavik facility named in Dr. Reddy's CRL disclosure)"},
 }
@@ -79,6 +82,10 @@ CORRECTED = {"CRL_NDA219398_20260128.pdf": "2025-12-30",
              # 2026-11-25: Telix Zircaix. The corrected letter (April 10, 2026) states the original CRL issued on
              # August 27, 2025 and that the original action date stays the same.
              "CRL_BLA761401_20260410.pdf": "2025-08-27"}
+# A CRL page that cites a LATER approval letter because that letter is the FDA's own record of the CRL's day:
+# EYLEA HD's April 2, 2026 approval letter (BLA 761355/S-005) calls the resubmission a complete response to "our
+# April 17, 2025, action letter", and the April 2025 CRL itself is not in openFDA's file. Page -> letter file.
+CRL_DATED_BY_APPROVAL = {"REGN-2025-04-21": "761355Orig1s005ltr.pdf"}
 BADGE_Q = re.compile(r"Was (?:source-verified|primary-sourced|verified|price-only)[^?<]{0,20} approved by the FDA\?", re.I)
 
 
@@ -198,6 +205,8 @@ def check(pages, study, plant=""):
                 n = re.match(r"(\d{6})", f)
                 if n:
                     same_app(n.group(1), f)
+                if crl_page and re.search(r"ltr\.pdf$", f) and CRL_DATED_BY_APPROVAL.get(slug) == f:
+                    continue
                 if crl_page and re.search(r"ltr\.pdf$", f):
                     bad.append(f"{slug}: a Complete Response page cites an approval letter ({f})")
                 elif m.group(1) != (fda_day or day)[:4]:
@@ -246,7 +255,7 @@ def plant(pages, study, which):
         s = "ALDX-2025-04-03"
         pages[s] = pages[s].replace("CRL_NDA216442_20250402.pdf", "CRL_NDA216442_20260316.pdf")
     elif which == "release":
-        s = "PHAR-2026-02-01"
+        s = "PHAR-2026-02-02"
         pages[s] = pages[s].replace("globenewswire.com/news-release/2026/02/01/", "globenewswire.com/news-release/2026/05/05/")
     elif which == "drug":
         s = "MIST-2025-03-28"

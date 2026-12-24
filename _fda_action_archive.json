@@ -169,7 +169,7 @@
   "record": "NDA 217225 S-001",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217225"
  },
- "ALVO-2025-11-02": {
+ "ALVO-2025-11-03": {
   "basis": "red team 2026-11-18: FDA Complete Response Letter file read directly",
   "checked": "2026-11-18",
   "date": "2025-10-31",
@@ -665,7 +665,7 @@
   "record": "NDA 219776",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219776"
  },
- "BIIB-2025-01-26": {
+ "BIIB-2025-01-27": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
   "cid": "C169",
@@ -878,13 +878,13 @@
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761464"
  },
  "EBS-2026-01-14": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-24",
   "name": "OTC NARCAN Nasal Spray - carrying case",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": []
  },
  "EBS-2026-02-12": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-24",
   "name": "OTC NARCAN Nasal Spray - 6-count and 24-count multipacks",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": []
@@ -1607,7 +1607,7 @@
    "belzutifan"
   ]
  },
- "MRNA-2025-05-31": {
+ "MRNA-2025-06-02": {
   "basis": "held-page audit 2026-11-26: FDA record read directly",
   "checked": "2026-11-26",
   "date": "2025-05-30",
@@ -1655,7 +1655,7 @@
   "source_url": "https://www.fda.gov/vaccines-blood-biologics/vaccines/nuvaxovid"
  },
  "NVCR-2026-02-11": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-24",
   "name": "Optune Pax (Tumor Treating Fields) - locally advanced pancreatic cancer",
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": [
@@ -1941,6 +1941,15 @@
   "record": "FDA announcement",
   "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-immunotherapy-recurrent-respiratory-papillomatosis"
  },
+ "PHAR-2026-02-02": {
+  "checked": "2026-12-23",
+  "name": "JOENJA (leniolisib) pediatric sNDA",
+  "reason": "the FDA's action day is not stated: Pharming's release does not give it and the letter is not in the FDA's public CRL file",
+  "terms": [
+   "JOENJA",
+   "leniolisib"
+  ]
+ },
  "PTCT-2025-07-28": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -2018,6 +2027,15 @@
   "oc": "CRL",
   "record": "BLA 761471 CRL",
   "source_url": "https://download.open.fda.gov/crl/CRL_BLA761471_20251230.pdf"
+ },
+ "REGN-2025-04-21": {
+  "basis": "OMW 2026-12-23: FDA record read directly",
+  "checked": "2026-12-23",
+  "date": "2025-04-17",
+  "name": "EYLEA HD (aflibercept) 8 mg",
+  "oc": "CRL",
+  "record": "BLA 761355 S-005 approval letter, April 2, 2026",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf"
  },
  "REGN-2025-06-20": {
   "basis": "red team 2026-11-18: FDA record read directly",
@@ -2346,6 +2364,15 @@
   "oc": "Approved",
   "record": "STN 125577/691",
   "source_url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-supplement-noteworthy-approvals"
+ },
+ "TAK-2026-12-21": {
+  "checked": "2026-12-23",
+  "name": "ENTYVIO (vedolizumab), intravenous, pediatric",
+  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
+  "terms": [
+   "ENTYVIO",
+   "vedolizumab"
+  ]
  },
  "TEVA-2025-08-06": {
   "basis": "decision-timing census 2026-11-26: FDA record read",

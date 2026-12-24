@@ -1,6 +1,6 @@
 {
 "about": "Conference run-up rows after the published study, from companies' own releases. Not in the published study; folded in only after a red team. See extend_conference_runup.py.",
-"built": "2026-12-23",
+"built": "2026-12-24",
 "fails": {
 "AAPG": 3,
 "AARD": 3,
@@ -16,7 +16,12 @@
 "ACIU": 3,
 "ACRS": 3,
 "ACRV": 3,
-"ACTU": 3
+"ACTU": 3,
+"ADAG": 2,
+"ADCT": 2,
+"ADMA": 2,
+"AGEN": 2,
+"AGIO": 2
 },
 "held": {},
 "meetings": [
@@ -25644,11 +25649,11 @@
 "ACRS": "2026-12-23",
 "ACRV": "2026-12-23",
 "ACTU": "2026-12-23",
-"ADAG": "2026-12-23",
-"ADCT": "2026-12-23",
-"ADMA": "2026-12-23",
-"AGEN": "2026-12-23",
-"AGIO": "2026-12-23",
+"ADAG": "2026-12-24",
+"ADCT": "2026-12-24",
+"ADMA": "2026-12-24",
+"AGEN": "2026-12-24",
+"AGIO": "2026-12-24",
 "AGMB": "2026-12-23",
 "AIM": "2026-12-23",
 "AKBA": "2026-12-23",

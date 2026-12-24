@@ -184,7 +184,11 @@ def collect(year):
         delta = (dt.date.fromisoformat(measured) - dt.date.fromisoformat(goal)).days
         dd = r.get("_d") or {}
         out.append({"ticker": tk, "drug": r.get("name") or "", "goal": goal,
-                    "actual": measured, "announced": actual if measured != actual else None,
+                    # 2026-12-24 (OMW): _d.announcement_date is the release's own day where the page (slug) is keyed
+                    # to the next trading day (SMMT-2026-11-16, Summit's Sunday Nov 15 release)
+                    "actual": measured, "announced": (str(dd.get("announcement_date") or actual)
+                                                      if str(dd.get("announcement_date") or actual) != measured
+                                                      else None),
                     "delta": delta, "outcome": r.get("oc") or "",
                     "slug": f"{tk}-{actual}",
                     "fda_url": dd.get("fda_action_source_url") or "",

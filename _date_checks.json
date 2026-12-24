@@ -453,11 +453,11 @@
    }
   },
   "pdufa_gild_2027-02-02": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation",
+   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-and-ema-validates-applications-for-islatravirlenacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen",
    "by": "manual",
-   "note": "Gilead Dec 1, 2026 Biktarvy pediatric release re-read in full: it does not mention this program, so the row stands.",
+   "note": "Gilead and Merck's Dec 14, 2026 release is about once-weekly islatravir/lenacapavir (ISL/LEN) for HIV treatment only and gives no timing for the Yeztugo once-weekly oral application; this row's own source still stands.",
    "sig": "15626b8fb0b8317e"
   },
   "pdufa_apmd_2027-02-28": {
@@ -526,53 +526,60 @@
    "note": "Cited 2026-07-30 release contains 'with a target action date in November 2026.' Regeneron Q3 release (8-K EX-99.1, 2026-10-30): 'We expect an FDA decision for cemdisiran in generalized myasthenia grav"
   },
   "pdufa_vrtx_2026-11-30": {
-   "checked": "2026-11-25",
-   "verdict": "FIXED",
-   "source": "https://investors.vrtx.com/news-releases/news-release-details/vertex-announces-extension-pdufa-target-action-date-three-months",
+   "checked": "2026-12-23",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20261125185870/en/Vertex-Announces-Extension-of-PDUFA-Target-Action-Date-by-up-to-Three-Months-as-FDA-Completes-Review-of-the-Biologics-License-Application-for-Povetacicept-in-IgA-Nephropathy",
    "by": "manual",
-   "note": "Goal date moved 2026-11-30 -> 2027-02-28: Vertex release 2026-11-25 16:02 ET (FDA told Vertex 2026-11-24) states the revised target action date is no later than February 28, 2027."
+   "note": "Re-opened Dec 23 (ET): Vertex's Nov 25 release still says the revised target action date is no later than February 28, 2027. Vertex's Dec 21 release is about VX-670 only.",
+   "sig": "2b0fdb373615bf1c"
   },
   "readout_dnli_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/03/3394747/0/en/denali-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Denali Q3 release 2026-11-03: 'Denali plans to present additional data from the Phase 1/2 study at a medical congress in the first quarter of 2027.' verbatim. Denali IR newsroom lists nothing a"
+   "source": "https://www.globenewswire.com/news-release/2026/12/07/3416243/0/en/denali-therapeutics-announces-positive-topline-results-from-pivotal-phase-1-2-study-of-zafinofusp-alfa-dnl126-in-sanfilippo-syndrome-type-a-mps-iiia.html",
+   "by": "manual",
+   "note": "Denali's Dec 7, 2026 (08:00 ET) release: detailed results at WORLDSymposium 2027, held Jan 31 to Feb 4 in San Diego, inside the Q1 2027 its Nov 3 release gave.",
+   "sig": "1505785814696334"
   },
   "readout_dnli_2027-06-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394747/0/en/denali-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Denali Q3 release 2026-11-03: 'Data are expected in the first half of 2027.' under DNL593 verbatim. Note: site dp field reads 'year' while precision is 'half'; date 2027-06-30 is correct for 1H"
+   "by": "manual",
+   "note": "Denali's Dec 7, 2026 release is about zafinofusp alfa (DNL126) only and gives no timing for this program; this row's own source still stands.",
+   "sig": "f441f6dfc23cf665"
   },
   "readout_dnli_2027-06-30-dnl628": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394747/0/en/denali-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Denali Q3 release 2026-11-03: DNL628 initial clinical biomarker data 'are expected in the first half of 2027.' Note: dp 'year' vs precision 'half'; date correct. Denali IR newsroom lists nothin"
+   "by": "manual",
+   "note": "Denali's Dec 7, 2026 release is about zafinofusp alfa (DNL126) only and gives no timing for this program; this row's own source still stands.",
+   "sig": "5d573dbb3f41c668"
   },
   "readout_dnli_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394747/0/en/denali-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Denali Q3 release 2026-11-03: DNL921 safety and clinical proof-of-concept data 'expected in 2027.' Denali IR newsroom lists nothing after 11-03."
+   "by": "manual",
+   "note": "Denali's Dec 7, 2026 release is about zafinofusp alfa (DNL126) only and gives no timing for this program; this row's own source still stands.",
+   "sig": "51970414fe8af449"
   },
   "readout_dnli_2027-12-31-dnl952": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394747/0/en/denali-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Denali Q3 release 2026-11-03: DNL952 'initial clinical data are expected in 2027.' Denali IR newsroom lists nothing after 11-03."
+   "by": "manual",
+   "note": "Denali's Dec 7, 2026 release is about zafinofusp alfa (DNL126) only and gives no timing for this program; this row's own source still stands.",
+   "sig": "d13df3d42bf4d92c"
   },
   "readout_dnli_2028-06-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394747/0/en/denali-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Denali Q3 release 2026-11-03: 'Data from the COMPASS study are expected in the first half of 2028.' verbatim. Note: dp 'year' vs precision 'half'; date correct. Denali IR newsroom lists nothing"
+   "by": "manual",
+   "note": "Denali's Dec 7, 2026 release is about zafinofusp alfa (DNL126) only and gives no timing for this program; this row's own source still stands.",
+   "sig": "0330ed0508901d5a"
   },
   "readout_dnli_2027-06-30-dnl151": {
    "checked": "2026-11-17",
@@ -670,11 +677,12 @@
    "sig": "ff55c1bceec50ab1"
   },
   "readout_aim_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/13/3402575/29489/en/aim-immunotech-approaches-major-clinical-inflection-point-with-phase-2-pancreatic-cancer-data-expected-q1-2027-reports-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened AIM 2026-11-13: 'AIM anticipates topline clinical benefit results in Q1 2027 and survival results analyses in Q3 2027,' and subtitle 'Primary Phase 2 endpoint analysis expected to begin in Dece"
+   "source": "https://www.globenewswire.com/news-release/2026/12/22/3426009/0/en/aim-immunotech-issues-2026-year-end-letter-to-shareholders.html",
+   "by": "manual",
+   "note": "AIM's Dec 22, 2026 shareholder letter: DURIPANC topline results expected in Q1 2027.",
+   "sig": "93a0f93c7794a7e4"
   },
   "readout_aim_2027-09-30": {
    "checked": "2026-11-17",
@@ -814,18 +822,19 @@
    "note": "Retired 2026-11-27: duplicate of readout_iva_2026-12-31 (same trial, OTC symbol)"
   },
   "readout_lxrx_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/05/3396236/0/en/lexicon-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-clinical-updates.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Lexicon 2026-11-05: 'Lexicon continues to expect topline results in the first quarter of 2027.' Lexicon 11-09 AHA release (FMP summary) says 'ahead of SONATA-HCM topline results in Q1 2027'."
+   "source": "https://www.globenewswire.com/NewsRoom/ReleaseNg/7997047",
+   "by": "manual",
+   "note": "Lexicon's Dec 3, 2026 release: SONATA-HCM topline results anticipated in the first quarter of 2027.",
+   "sig": "57fc9dc51d2c2dfb"
   },
   "readout_mltx_2026-09-15": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm",
+   "source": "https://www.globenewswire.com/NewsRoom/ReleaseNg/402586946",
    "by": "manual",
-   "note": "MoonLake 8-K Ex 99.1, Dec 15, 2026: 'Expected presentation of VELA-TEEN final topline results at a scientific meeting in Q1 2027' (window unchanged)",
+   "note": "MoonLake's Dec 15, 2026 release: VELA-TEEN final topline results at a scientific meeting in Q1 2027.",
    "sig": "54277362937679ee"
   },
   "readout_onc_2026-12-15-brukinsa": {
@@ -913,19 +922,19 @@
    "sig": "c56b6b87d2873e05"
   },
   "readout_alny_2027-02-28": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=685020",
+   "source": "https://investors.alnylam.com/press-release/2026/alnylam-reports-positive-phase-1-results-for-pexamsiran-aln-6400-supporting-development-in-bleeding-disorders",
    "by": "manual",
-   "note": "ASH 2026 abstract #882 re-read: notes ALN-6400 is in Phase 2 HHT (InsigHHT) with no new timing; February 2027 guidance stands.",
+   "note": "Alnylam's Dec 14, 2026 release: topline Phase 2 HHT results to be shared in Q1 2027. The Oct 29 Q3 release's February 2027 (with the Q4 call) falls inside it.",
    "sig": "8759b0b268ab9be1"
   },
   "readout_alny_2027-02-28-aln2232": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=685020",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001178670/000117867026000074/alny2026q3earningsrelease.htm",
    "by": "manual",
-   "note": "ASH 2026 abstract #882 re-read: no mention of ALN-2232; February 2027 guidance stands.",
+   "note": "Alnylam's Q3 2026 release (Oct 29) gives ALN-2232 Phase 1 data with its Q4 and full-year 2026 call in February 2027; the Dec 14 release does not mention ALN-2232. The earlier check cited an ASH abstract about ALN-6400.",
    "sig": "f70196d1b7c45efc"
   },
   "readout_alny_2026-12-15": {
@@ -1329,11 +1338,12 @@
    "note": "Q3 release 2026-11-05 quote verified. Agios ASH release 2026-11-04: Abstract 3772 'Safety and tolerability of AG-236, an investigational TMPRSS6-targeting small interfering RNA for polycythemia vera i"
   },
   "readout_akts_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/12/3401509/0/en/aktis-oncology-reports-third-quarter-financial-results-and-highlights-clinical-trial-progress.html",
-   "by": "red team 2026-11-17",
-   "note": "Aktis Q3 release (GNW 2026-11-12) verbatim: 'Expect preliminary data from the ongoing Phase 1b NECTINIUM-2 trial in the first quarter of 2027.' Search found nothing newer from Aktis."
+   "source": "https://www.globenewswire.com/news-release/2026/12/16/3422511/0/en/aktis-oncology-receives-u-s-fda-fast-track-designation-for-aky-2519-a-b7-h3-miniprotein-radioconjugate-in-metastatic-castration-resistant-prostate-cancer-mcrpc.html",
+   "by": "manual",
+   "note": "Aktis' Dec 16, 2026 release: preliminary data expected in the first quarter of 2027.",
+   "sig": "3aa8a4b2d72938f0"
   },
   "readout_akts_2027-12-31": {
    "checked": "2026-11-17",
@@ -1876,11 +1886,11 @@
    "note": "Axsome Q3 release 2026-11-02, SUSTAIN (solriamfetol shift work disorder): 'The Company anticipates topline results from SUSTAIN in the second half of 2027.' verbatim. dp 'year' vs precision 'half' (d"
   },
   "readout_hrmy_2027-03-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/24/3409238/0/en/harmony-biosciences-to-present-new-18-month-open-label-extension-data-from-the-epx-100-phase-3-dravet-syndrome-trial-at-the-2026-american-epilepsy-society-annual-meeting.html",
+   "source": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm",
    "by": "manual",
-   "note": "Re-read the HRMY 2026-11-24 release (AES OLE poster): it gives no timing for this item, so the row's 2026-11-04 source stands.",
+   "note": "Harmony's Nov 4, 2026 Q3 release: on track to report Phase 1b data in sleep-deprived healthy volunteers in the first quarter of 2027. The earlier check cited an unrelated AES release.",
    "sig": "a3f5b95edf2bd151"
   },
   "readout_hrmy_2027-12-31": {
@@ -2459,11 +2469,12 @@
    "sig": "9f5d8b410241e746"
   },
   "readout_ird_2027-06-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/10/3399299/0/en/opus-genetics-announces-financial-results-for-third-quarter-2026-and-provides-corporate-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Opus Genetics Nov 10 Q3 release headline 'OPGx-BEST1 Cohort 2 Dosing Complete and Data Expected in Q1 2027' verbatim; body: topline incl. 3-month Cohort 2 and 6-month Cohort 1 BVMD data in Q1 2027. No"
+   "source": "https://www.globenewswire.com/NewsRoom/ReleaseNg/8001739",
+   "by": "manual",
+   "note": "Opus Genetics' Dec 7, 2026 release: clinical data from BIRD-1 Cohort 2 expected in the first quarter of 2027.",
+   "sig": "aeecffc538d2437f"
   },
   "readout_lsta_2027-12-31": {
    "checked": "2026-11-17",
@@ -3634,11 +3645,12 @@
    }
   },
   "readout_tara_2026-12-31": {
-   "checked": "2026-11-25",
-   "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116607/ea030956701ex99-1.htm",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "checked": "2026-12-23",
+   "verdict": "RESOLVED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/22/3426456/0/en/index.html",
+   "by": "manual",
+   "note": "Protara reported THRIVE-3 Phase 2b interim results on Dec 22, 2026, 16:15 ET (resolution sponsor_release)",
+   "sig": "fd57c07f6d180ab4"
   },
   "readout_tecx_2027-01-31": {
    "checked": "2026-12-18",
@@ -3736,40 +3748,36 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_vrtx_2027-12-31": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-23",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "sig": "a280b90b7a23c067",
-   "prior": {
-    "checked": "2026-11-25",
-    "verdict": "CONFIRMED",
-    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
-    "by": "red team 2026-11-25",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   }
+   "by": "manual",
+   "note": "Re-opened Dec 23 (ET): Vertex's Q3 2026 release still says it will share results of both suzetrigine DPN Phase 3 studies in mid-2027. Vertex's Dec 21 release is about VX-670 only.",
+   "sig": "a280b90b7a23c067"
   },
   "readout_vrtx_2027-12-31-vx993": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-23",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Re-opened Dec 23 (ET): Vertex's Q3 2026 release still says it will share VX-993 Phase 2 DPN results in mid-2027. Vertex's Dec 21 release is about VX-670 only.",
+   "sig": "29f7bfc083a49844"
   },
   "readout_vrtx_2027-06-30": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-23",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Re-opened Dec 23 (ET): Vertex's Q3 2026 release still says it will share results from the povetacicept Phase 2 gMG study in the first half of 2027. Vertex's Dec 21 release is about VX-670 only.",
+   "sig": "b1ede4af4ae1f7a5"
   },
   "readout_vrtx_2027-12-31-inaxaplin": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-23",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Re-opened Dec 23 (ET): Vertex's Q3 2026 release still says it will share data from the AMPLITUDE interim analysis in early 2027. Vertex's Dec 21 release is about VX-670 only.",
+   "sig": "7ca21d8bad54904e"
   },
   "readout_vrtx_2026-12-31": {
    "checked": "2026-12-23",
@@ -4268,11 +4276,12 @@
    }
   },
   "readout_ctmx_2027-01-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/05/3397134/37704/en/cytomx-therapeutics-announces-q3-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.globenewswire.com/news-release/2026/12/15/3421937/37704/en/cytomx-therapeutics-to-present-interim-phase-1-data-for-varsetatug-masetecan-varseta-m-in-metastatic-colorectal-cancer-at-the-2027-asco-gastrointestinal-cancers-symposium.html",
+   "by": "manual",
+   "note": "CytomX's Dec 15, 2026 release: rapid oral abstract session, Saturday, Jan 23, 2027, 9:30 to 10:15 a.m. PT.",
+   "sig": "d0c4cd06ada29221"
   },
   "readout_ctmx_2027-06-30": {
    "checked": "2026-12-16",
@@ -4481,11 +4490,12 @@
    }
   },
   "readout_absi_2027-12-31": {
-   "checked": "2026-11-26",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/12/3401436/0/en/absci-reports-business-updates-and-third-quarter-2026-financial-and-operating-results.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "checked": "2026-12-24",
+   "verdict": "FIXED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+   "by": "manual",
+   "note": "Absci 8-K Ex 99.1, Dec 15, 2026: 'Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.' Was early 2027 (Nov 12 release).",
+   "sig": "aa24507950fb36b9"
   },
   "readout_qttb_2027-12-31": {
    "checked": "2026-11-26",
@@ -4509,11 +4519,12 @@
    "note": "Duplicate of readout_mdgl_2027-12-31 (same company release and session/statement, drug named in the other order); removed 2026-11-27, readout_mdgl_2027-12-31 is the one listing."
   },
   "readout_dnli_2027-06-30-biib122": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://investors.denalitherapeutics.com/news-releases/news-release-details/denali-therapeutics-reports-third-quarter-2026-financial-results",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Denali's Dec 7, 2026 release is about zafinofusp alfa (DNL126) only and gives no timing for this program; this row's own source still stands.",
+   "sig": "1d6d9f947cee67ae"
   },
   "readout_vxrt_2027-12-31-oral": {
    "checked": "2026-11-26",
@@ -5628,11 +5639,11 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_gild_2027-12-31": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation",
+   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-and-ema-validates-applications-for-islatravirlenacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen",
    "by": "manual",
-   "note": "Gilead Dec 1, 2026 Biktarvy pediatric release re-read in full: it does not mention this program, so the row stands.",
+   "note": "Gilead and Merck's Dec 14, 2026 release is about once-weekly islatravir/lenacapavir (ISL/LEN) for HIV treatment only and gives no timing for PURPOSE-365; this row's own source still stands.",
    "sig": "3e1badb9041b0e3b"
   },
   "readout_incy_2027-03-31": {
@@ -8284,9 +8295,9 @@
  },
  "sweep": {
   "last": "2026-12-18",
-  "read": 265,
-  "left": 270,
-  "confirmed": 40,
+  "read": 4,
+  "left": 520,
+  "confirmed": 0,
   "for_a_person": 65,
   "held": [
    {
@@ -8680,6 +8691,6 @@
     "why": "3 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"pportunity, business strategy, business development, products, prospective products, product approvals, (5)"
    }
   ],
-  "held_since": "2026-12-18"
+  "held_since": "2026-12-24"
  }
 }

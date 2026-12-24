@@ -2786,6 +2786,68 @@
    "source_url": "https://www.novartis.com/news/media-releases/novartis-provides-update-phase-iii-vayhit1-study-ianalumab-first-line-immune-thrombocytopenia",
    "guided_window": "2026-12-31",
    "note": "OMW 2026-12-23: Dec 31 guided-window check"
+  },
+  {
+   "id": "readout_mrk_2026-12-17-interpath005",
+   "t": "MRK",
+   "drug": "intismeran autogene (V940/mRNA-4157) + KEYTRUDA (pembrolizumab)",
+   "reported_date": "2026-12-17",
+   "outcome": "reported",
+   "summary": "Merck & Co., Inc. reported this readout on 2026-12-17: “Merck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA® (pembrolizumab) in Patients With Radically Resected High-Risk Muscle-Invasive Urothelial Cancer Met Criteria to Support Clinical Program Expansion” (Merck and Moderna release, Business Wire, December 17, 2026, 6:45 am EST). Per the company, treatment with intismeran in combination with KEYTRUDA “met the pre-specified interim efficacy threshold for disease-free survival (DFS), the trial’s primary endpoint”.",
+   "source_url": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/",
+   "guided_window": "",
+   "trial": "INTerpath-005 (Phase 2)",
+   "indication": "Radically resected high-risk muscle-invasive urothelial carcinoma",
+   "note": "OMW 2026-12-23: Dec 17-24 readout news check"
+  },
+  {
+   "id": "readout_azn_2026-12-22-lavender",
+   "t": "AZN",
+   "drug": "Saphnelo (anifrolumab)",
+   "reported_date": "2026-12-22",
+   "outcome": "positive",
+   "summary": "AstraZeneca/Alexion reported this readout on 2026-12-22: “Saphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus” (AstraZeneca release, published 22 December 2026; no time printed). Per the company, the primary endpoint was “the proportion of patients treated with Saphnelo achieving CLASI-70 (a 70% or greater reduction from baseline in skin disease activity …) at Week 24 compared with placebo”.",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
+   "guided_window": "",
+   "trial": "LAVENDER (Phase III)",
+   "indication": "Cutaneous lupus erythematosus (CLE)",
+   "note": "OMW 2026-12-23: Dec 17-24 readout news check"
+  },
+  {
+   "id": "readout_tara_2026-12-31",
+   "t": "TARA",
+   "drug": "IV Choline Chloride",
+   "reported_date": "2026-12-22",
+   "outcome": "reported",
+   "summary": "Protara Therapeutics, Inc. reported this readout on 2026-12-22: “Protara Therapeutics Reports Positive Interim Results from Phase 2b Open-Label Dose Confirmation Phase of the THRIVE-3 Registrational Trial of IV Choline Chloride in Patients on Parenteral Support” (GlobeNewswire, December 22, 2026, 16:15 ET, after the 4:00 PM ET close). Per the company, “All evaluable patients met the primary endpoint of increases in plasma choline levels at Week 8”.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3426456/0/en/index.html",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-23: Dec 17-23 readout news check",
+   "released_after_close": true
+  },
+  {
+   "id": "readout_mnov_2026-12-31",
+   "t": "MNOV",
+   "drug": "MN-166 (ibudilast)",
+   "reported_date": "2026-12-23",
+   "outcome": "primary endpoint not met",
+   "summary": "Medicinova Inc reported this readout on 2026-12-23: “MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population” (GlobeNewswire, December 23, 2026, 06:00 ET). Per the company, “the double-blind portion of the study did not meet its primary endpoint”.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3426619/7767/en/index.html",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-23: Dec 17-23 readout news check"
+  },
+  {
+   "id": "readout_regn_2026-12-22-access1",
+   "t": "REGN",
+   "drug": "cemdisiran + pozelimab (cemdi-poze)",
+   "reported_date": "2026-12-22",
+   "outcome": "positive",
+   "summary": "Regeneron Pharmaceuticals Inc. reported this readout on 2026-12-22: “Cemdisiran and Pozelimab (cemdi-poze) Pivotal Trial Met Co-Primary Endpoints of Non-Inferiority Compared to Eculizumab in Transfusion Avoidance and Control of Hemolysis in Patients with Paroxysmal Nocturnal Hemoglobinuria” (GlobeNewswire, December 22, 2026, 07:00 ET). Per the company, the registrational Cohort B result: “74.0% of cemdi-poze patients did not require a transfusion”.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3425853/0/en/index.html",
+   "guided_window": "",
+   "trial": "ACCESS-1 (Phase 3), registrational Cohort B",
+   "indication": "Paroxysmal nocturnal hemoglobinuria (PNH)",
+   "note": "OMW 2026-12-23: Dec 17-23 readout news check"
   }
  ]
 }

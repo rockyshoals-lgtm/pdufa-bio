@@ -1729,6 +1729,251 @@
    "now": "Shown as reported on Aug 27, 2026, linking Amgen's release, which says TEZSPIRE met both co-primary and all key secondary endpoints.",
    "source": "Amgen press release, August 27, 2026 (https://www.amgen.com/newsroom/press-releases/2026/08/tezspire-demonstrates-positive-phase-3-results-in-eosinophilic-esophagitis-across-both-co-primary-and-all-key-secondary-endpoints)",
    "date": "2026-12-23"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/fda-decision/REGN-2025-04-20",
+   "was": "A decision page for Regeneron's EYLEA HD extended-dosing CRL dated April 20, 2025, the review's target date (a Sunday), which said the letter was received and announced that day.",
+   "now": "The FDA issued the EYLEA HD extended-dosing Complete Response Letter on April 17, 2025 and Regeneron announced it on April 18, Good Friday, when US markets were closed. April 20 was the review's target date, a Sunday. The decision now has its page on April 21, the first day Regeneron's shares traded on the news. The page is retired and redirects to /fda-decision/REGN-2025-04-21.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/fda-decision/ALVO-2025-11-02",
+   "was": "A decision page for Alvotech's AVT05 Complete Response Letter dated November 2, 2025, the announcement day, a Sunday.",
+   "now": "The FDA's Complete Response Letter on AVT05 (BLA 761462) is dated October 31, 2025 and Alvotech announced it on Sunday, November 2, 2025. The decision now has its page on November 3, the first day Alvotech's shares traded on the news. The page is retired and redirects to /fda-decision/ALVO-2025-11-03.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1898416/000117184325006876/exh_991.htm"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/fda-decision/BIIB-2025-01-26",
+   "was": "A decision page for the LEQEMBI IV maintenance dosing approval dated January 26, 2025, the announcement day, a Sunday.",
+   "now": "The FDA approved LEQEMBI IV maintenance dosing (BLA 761269 S-005) on January 24, 2025 and Eisai and Biogen announced it on Sunday, January 26, 2025. The decision now has its page on January 27, the first day Biogen's shares traded on the news. The page is retired and redirects to /fda-decision/BIIB-2025-01-27.",
+   "source": "https://media-us.eisai.com/2025-01-26-FDA-Approves-LEQEMBI-R-lecanemab-irmb-IV-Maintenance-Dosing-for-the-Treatment-of-Early-Alzheimers-Disease"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/fda-decision/MRNA-2025-05-31",
+   "was": "A decision page for the MNEXSPIKE approval dated May 31, 2025, the announcement day, a Saturday.",
+   "now": "The FDA approved MNEXSPIKE (BLA STN 125835/0) on May 30, 2025 and Moderna announced it at 12:16 AM EDT on Saturday, May 31, 2025. The decision now has its page on June 2, the first day Moderna's shares traded on the news. The page is retired and redirects to /fda-decision/MRNA-2025-06-02.",
+   "source": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/moderna-receives-u.s.-fda-approval-for-covid-19-vaccine-mnexspike-1034131"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/fda-decision/PHAR-2026-02-01",
+   "was": "A decision page for Pharming's JOENJA pediatric Complete Response Letter dated February 1, 2026, the announcement day, a Sunday, which gave that day as the FDA's decision date.",
+   "now": "Pharming announced the FDA's Complete Response Letter on the JOENJA pediatric supplement at 15:17 ET on Sunday, February 1, 2026, without saying on what day the FDA acted, and the letter is not in the FDA's public file. The decision now has its page on February 2, the first day Pharming's shares traded on the news, and gives no FDA action day. The page is retired and redirects to /fda-decision/PHAR-2026-02-02.",
+   "source": "https://www.globenewswire.com/news-release/2026/02/01/3229924/0/en/index.html"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/anaphylm",
+   "was": "Dated the FDA's Complete Response Letter for Anaphylm (dibutepinephrine) February 2, 2026, the day Aquestive announced it, and said the FDA issued the letter that day.",
+   "now": "The FDA's letter (NDA 219870) is dated January 30, 2026. The page gives that day, with Aquestive's announcement on February 2, 2026 beside it.",
+   "source": "https://download.open.fda.gov/crl/CRL_NDA219870_20260130.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/ctx-1301",
+   "was": "Dated the FDA's Complete Response Letter for CTx-1301 June 2, 2026, the day Cingulate announced it, and said the FDA issued the letter that day.",
+   "now": "The FDA's letter (NDA 220283) is dated May 29, 2026. The page gives that day, with Cingulate's announcement on June 2, 2026 beside it.",
+   "source": "https://download.open.fda.gov/crl/CRL_NDA220283_20260529_Redacted.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/cytisinicline",
+   "was": "Dated the FDA's Complete Response Letter for Cytisinicline June 22, 2026, the day Achieve Life Sciences announced it, and said the FDA issued the letter that day.",
+   "now": "The FDA's letter (NDA 218995) is dated June 20, 2026. The page gives that day, with Achieve Life Sciences's announcement on June 22, 2026 beside it.",
+   "source": "https://download.open.fda.gov/crl/CRL_NDA218995_20260620_Redacted.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/ivonescimab",
+   "was": "Dated the FDA's Complete Response Letter for Ivonescimab November 15, 2026, the day Summit Therapeutics announced it, and said the FDA issued the letter that day.",
+   "now": "The FDA's letter (BLA 761524) is dated November 13, 2026. The page gives that day, with Summit Therapeutics's announcement on November 15, 2026 beside it.",
+   "source": "https://download.open.fda.gov/crl/CRL_BLA761524_20261113.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/oxylanthanum-carbonate",
+   "was": "Dated the FDA's Complete Response Letter for Oxylanthanum carbonate June 30, 2026, the day Unicycive announced it, and said the FDA issued the letter that day.",
+   "now": "The FDA's letter (NDA 218607) is dated June 29, 2026. The page gives that day, with Unicycive's announcement on June 30, 2026 beside it.",
+   "source": "https://download.open.fda.gov/crl/CRL_NDA218607_20260629.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/relutrigine",
+   "was": "Dated the FDA's Complete Response Letter for Relutrigine December 15, 2026, the day Praxis announced it, and said the FDA issued the letter that day.",
+   "now": "The FDA's letter (NDA 221226) is dated December 14, 2026. The page gives that day, with Praxis's announcement on December 15, 2026 beside it.",
+   "source": "https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/columvi",
+   "was": "The answer to \"Has Columvi (glofitamab-gxbm) been approved by the FDA?\" said the FDA issued a Complete Response Letter on July 18, 2025.",
+   "now": "July 18, 2025 is the day the letter was announced; the FDA's action day is not on a public FDA record. The answer and the decision row now say so.",
+   "source": "https://www.pdufa.bio/fda-decision/RHHBY-2025-07-18"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/glofitamab",
+   "was": "The answer to \"Has Glofitamab been approved by the FDA?\" said the FDA issued a Complete Response Letter on July 18, 2025.",
+   "now": "July 18, 2025 is the day the letter was announced; the FDA's action day is not on a public FDA record. The answer and the decision row now say so.",
+   "source": "https://www.pdufa.bio/fda-decision/RHHBY-2025-07-18"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/imlifidase",
+   "was": "The answer to \"Has Imlifidase been approved by the FDA?\" said the FDA issued a Complete Response Letter on December 18, 2026.",
+   "now": "December 18, 2026 is the day the letter was announced; the FDA's action day is not on a public FDA record. The answer and the decision row now say so.",
+   "source": "https://www.pdufa.bio/fda-decision/HNSBF-2026-12-18"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/imsidolimab",
+   "was": "The answer to \"Has Imsidolimab been approved by the FDA?\" said the FDA issued a Complete Response Letter on December 11, 2026.",
+   "now": "December 11, 2026 is the day the letter was announced; the FDA's action day is not on a public FDA record. The answer and the decision row now say so.",
+   "source": "https://www.pdufa.bio/fda-decision/VNDA-2026-12-11"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/cam2029",
+   "was": "The answer to \"Has CAM2029 (octreotide) been approved by the FDA?\" said the FDA issued a Complete Response Letter on December 18, 2026.",
+   "now": "December 18, 2026 is the day the letter was announced; the FDA's action day is not on a public FDA record. The answer and the decision row now say so.",
+   "source": "https://www.pdufa.bio/fda-decision/CAMRF-2026-12-18"
+  },
+  {
+   "page": "/ticker/CABA",
+   "was": "The Cabaletta rese-cel RESET-Myositis registrational cohort row still expected topline results in the second half of 2027 after Cabaletta withdrew its rese-cel guidance on December 14, 2026, when it paused the RESET program following a patient death, and after the FDA placed the program on clinical hold on December 22, 2026.",
+   "now": "Removed from the upcoming readouts. Cabaletta's 8-K of December 14, 2026 says it is withdrawing its existing guidance for rese-cel; its 8-K of December 22, 2026 says the FDA verbally placed its IND, including all ongoing RESET trials, on clinical hold pending investigation of the fatal event.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526507402/d140504d8k.htm",
+   "date": "2026-12-23"
+  },
+  {
+   "page": "/ticker/SER",
+   "was": "The Serina SER-252 single-ascending-dose topline row said the first half of 2027 after Serina's December 17, 2026 release moved it to the fourth quarter of 2027.",
+   "now": "Dated the fourth quarter of 2027 (quarter precision), quoting the December 17 release.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/17/3424137/0/en/serina-therapeutics-reports-positive-unblinded-results-from-first-two-single-dose-cohorts-of-ser-252-registrational-study-in-advanced-parkinson-s-disease.html",
+   "date": "2026-12-23"
+  },
+  {
+   "page": "/ticker/MGNX",
+   "was": "The MacroGenics lorigerlimab LINNET row still expected updated results in the first half of 2027 after MacroGenics said on December 21, 2026 that it is discontinuing lorigerlimab in clear cell gynecologic cancer.",
+   "now": "Removed from the upcoming readouts: MacroGenics is discontinuing lorigerlimab in clear cell gynecologic cancer and stopped LINNET enrollment (release of December 21, 2026).",
+   "source": "https://www.globenewswire.com/news-release/2026/12/21/3425655/0/en/macrogenics-discontinues-lorigerlimab-development-in-clear-cell-gynecologic-cancer.html",
+   "date": "2026-12-23"
+  },
+  {
+   "page": "/ticker/COCP",
+   "was": "The Cocrystal CDI-988 Phase 1b challenge study row said preliminary efficacy results in late 2026 after Cocrystal's December 14, 2026 prospectus supplement said the study would be completed in the first quarter of 2027 and that it was not likely to receive and assess the report until January 2027.",
+   "now": "Dated the first quarter of 2027 (quarter precision), quoting the December 14 prospectus supplement.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1412486/000149315226056701/form424b5.htm",
+   "date": "2026-12-23"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/ticker/AXGN",
+   "was": "The decision history listed the Avance Nerve Graft approval: \"Dec 3, 2025 (announced Dec 4, 2025)\".",
+   "now": "Axogen announced the approval on December 3, 2025, after the close, the same day the FDA acted. December 4 is the first trading day after the release, which keys the decision page.",
+   "source": "https://www.pdufa.bio/fda-decision/AXGN-2025-12-04"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/ticker/INCY",
+   "was": "The decision history listed the Niktimvo vials approval: \"Jan 16, 2025 (announced; no public FDA record of the day)\".",
+   "now": "The approval was announced on January 15, 2025, after the close; the FDA's action day is not on a public FDA record. January 16 is the first trading day after the release.",
+   "source": "https://www.pdufa.bio/fda-decision/INCY-2025-01-16"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/ticker/SNDX",
+   "was": "The decision history listed the Niktimvo vials approval: \"Jan 16, 2025 (announced; no public FDA record of the day)\".",
+   "now": "The approval was announced on January 15, 2025, after the close; the FDA's action day is not on a public FDA record. January 16 is the first trading day after the release.",
+   "source": "https://www.pdufa.bio/fda-decision/SNDX-2025-01-16"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/ticker/REGN",
+   "was": "The decision history listed the EYLEA HD extended-dosing Complete Response Letter: \"Apr 17, 2025 (announced Apr 21, 2025)\".",
+   "now": "Regeneron announced the letter on April 18, 2025, Good Friday, when US markets were closed. April 21 is the first trading day after it.",
+   "source": "https://www.pdufa.bio/fda-decision/REGN-2025-04-21"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/ticker/RHHBY",
+   "was": "The decision history listed the Gazyva lupus nephritis approval: \"Oct 17, 2025 (announced Oct 20, 2025)\".",
+   "now": "Roche announced the approval on Sunday, October 19, 2025. October 20 is the first trading day after it.",
+   "source": "https://www.pdufa.bio/fda-decision/RHHBY-2025-10-20"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/ticker/RYTM",
+   "was": "The decision history listed the IMCIVREE approval: \"Mar 19, 2026 (announced Mar 20, 2026)\".",
+   "now": "Rhythm announced the approval on March 19, 2026, after the close, the same day the FDA acted. March 20 is the first trading day after the release.",
+   "source": "https://www.pdufa.bio/fda-decision/RYTM-2026-03-20"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/axatilimab",
+   "was": "The Niktimvo vials approval was listed as \"FDA decision · Jan 16, 2025\".",
+   "now": "January 16, 2025 is the first trading day after Incyte and Syndax announced the approval on January 15, after the close; the FDA's action day is not on a public FDA record. The row now reads \"announced Jan 15, 2025\".",
+   "source": "https://www.pdufa.bio/fda-decision/INCY-2025-01-16"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/joenja",
+   "was": "The pediatric Complete Response Letter was listed as \"FDA decision · Feb 1, 2026\", as if the FDA acted that day.",
+   "now": "February 1, 2026 is the day Pharming announced the letter; its release does not give the FDA's action day and the letter is not in the FDA's public file. The row now reads \"announced Feb 1, 2026\".",
+   "source": "https://www.pdufa.bio/fda-decision/PHAR-2026-02-02"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/leniolisib",
+   "was": "The pediatric Complete Response Letter was listed as \"FDA decision · Feb 1, 2026\", as if the FDA acted that day.",
+   "now": "February 1, 2026 is the day Pharming announced the letter; its release does not give the FDA's action day and the letter is not in the FDA's public file. The row now reads \"announced Feb 1, 2026\".",
+   "source": "https://www.pdufa.bio/fda-decision/PHAR-2026-02-02"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/ticker/GSK",
+   "was": "The decision history listed the Penmenvy approval: \"Feb 14, 2025 (announced Feb 18, 2025)\".",
+   "now": "GSK's US release (Business Wire) is dated February 14, 2025, the FDA's day, so the row shows February 14 alone. February 18 is the first US trading day after it (February 17 was a market holiday).",
+   "source": "https://www.pdufa.bio/fda-decision/GSK-2025-02-18"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/GSK-2025-02-18",
+   "was": "Said GSK announced the Penmenvy approval on Saturday, February 15, 2025, from London.",
+   "now": "GSK's US release on Business Wire is dated Friday, February 14, 2025, the FDA's day; the London release is dated February 15. February 17 was a US market holiday, so February 18 stays the first trading day measured.",
+   "source": "https://www.businesswire.com/news/home/20250214551710/en"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/NVAX-2025-05-19",
+   "was": "Said Novavax announced the NUVAXOVID approval on May 16, 2025, per its 8-K.",
+   "now": "Novavax's press release is dated May 19, 2025, and its 8-K was filed that day at 7:34 AM ET; May 16, the FDA's day, is the 8-K's date of report.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1000694/000110465925050226/"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/AZN-2026-10-21",
+   "was": "A decision page for the Ultomiris IgA nephropathy approval dated October 21, 2026, the FDA's day, which said AstraZeneca announced it the same day and measured the share move on October 21.",
+   "now": "The FDA approved Ultomiris for IgA nephropathy on October 21, 2026 (Drugs@FDA, BLA 761108 S-046). AstraZeneca announced it in a release dated October 22, 2026, filed as a 6-K at 7:10 AM ET that day. The decision now has its page on October 22, the first day AstraZeneca's shares traded on the news, and its decision-day move is measured that day. The page is retired and redirects to /fda-decision/AZN-2026-10-22.",
+   "source": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009093/a9580z.htm"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/SMMT-2026-11-15",
+   "was": "A decision page for Summit's ivonescimab Complete Response Letter dated November 15, 2026, the announcement day, a Sunday.",
+   "now": "The FDA's Complete Response Letter on ivonescimab (BLA 761524) is dated November 13, 2026 and Summit announced it on Sunday, November 15, 2026. The decision now has its page on November 16, the first day Summit's shares traded on the news. The page is retired and redirects to /fda-decision/SMMT-2026-11-16.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm"
+  },
+  {
+   "page": "/ticker/ABSI",
+   "was": "The Absci ABS-201 HEADLINE Phase 1/2a row showed full 26-week proof-of-concept data in early 2027, from Absci's November 12, 2026 release.",
+   "now": "Shown for the second quarter of 2027. Absci's 8-K of December 15, 2026, which reported interim HEADLINE data, says it \"anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.\"",
+   "source": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+   "date": "2026-12-24"
   }
  ],
  "legacy": [

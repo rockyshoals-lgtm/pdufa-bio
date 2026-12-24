@@ -162,6 +162,20 @@ URL:https://www.pdufa.bio/ticker/REGN
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:readout_regn_2026-12-22-access1@pdufa.bio
+DTSTAMP:20261224T032609Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:REGN Readout: cemdisiran + pozelimab (cemdi-poze)\, paroxysmal noct
+ urnal hemoglobinuria: Phase 3 ACCESS-1 registrational Cohort B (vs eculizu
+ mab)
+DESCRIPTION:Confirmed date. Area: Hematology. Status: Reported. Primary sou
+ rce: https://www.globenewswire.com/news-release/2026/12/22/3425853/0/en/in
+ dex.html Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/REGN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_regn_2027-05-15@pdufa.bio
 DTSTAMP:20260711T152327Z
 DTSTART;VALUE=DATE:20270501

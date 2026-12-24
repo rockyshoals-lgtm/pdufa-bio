@@ -153,6 +153,14 @@ def main():
                                            r' <small[^>]*>\(announced; no public FDA record', hdoc):
                 bad.append(f"/ticker/{os.path.basename(os.path.dirname(hp))}: history row {slug} shows {shown} as the "
                            f"FDA's day; no public FDA record holds it")
+            if not known:
+                # 2026-12-24: with no FDA record the row shows the announcement, which is the page's Announced fact
+                # (a page keyed to the trading day after an after-close release, INCY-2025-01-16, says Jan 15)
+                sys.path.insert(0, os.path.dirname(SITE))
+                from announced_day import announced_iso
+                pp = os.path.join(SITE, "fda-decision", slug, "index.html")
+                want = announced_iso(open(pp, encoding="utf-8", errors="replace").read() if os.path.exists(pp) else "",
+                                     want)
             if dt.datetime.strptime(shown, "%b %d, %Y").date().isoformat() != want:
                 bad.append(f"/ticker/{os.path.basename(os.path.dirname(hp))}: history row {slug} shows {shown}; "
                            f"the FDA's action day is {want}")

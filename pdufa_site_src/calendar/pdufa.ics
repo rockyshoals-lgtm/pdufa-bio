@@ -12,25 +12,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:pdufa-c3e09c8d24172736d71e@pdufa.bio
-DTSTAMP:20260825T211931Z
-DTSTART;VALUE=DATE:20260825
-DTEND;VALUE=DATE:20260826
-SUMMARY:JAZZ/ZYME FDA decision (Approved): Ziihera (zanidatamab-hrii) - (HE
- RIZON-GEA-01)
-DESCRIPTION:Ziihera (zanidatamab-hrii) - (HERIZON-GEA-01)\, Jazz Pharmaceut
- icals plc (JAZZ) and Zymeworks Inc. (ZYME).\nFDA decision: Approved. Decis
- ion date on record: August 25\, 2026. The PDUFA goal date was August 25\, 
- 2026.\nSource for the decision: https://www.accessdata.fda.gov/drugsatfda_
- docs/appletter/2026/761416Orig1s003ltr.pdf\nSource for the date: https://w
- ww.sec.gov/Archives/edgar/data/1937653/000193765326000033/ex991q12026_earn
- ingsxrelea.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/JAZZ-2026-08
- -25\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20260825T211931Z
-URL:https://www.pdufa.bio/fda-decision/JAZZ-2026-08-25
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:pdufa-e236df6768225c72ed60@pdufa.bio
 DTSTAMP:20260829T053700Z
 DTSTART;VALUE=DATE:20260827
@@ -1663,6 +1644,26 @@ DESCRIPTION:VYGLXIA (troriluzole) - spinocerebellar ataxia (NDA resubmissio
  e US Eastern date. Facts only\, not investment advice.
 LAST-MODIFIED:20261224T000148Z
 URL:https://www.pdufa.bio/pdufa/BHVN-vyglxia-troriluzole-sca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-64c0d18f28246a9e88e6@pdufa.bio
+DTSTAMP:20261224T011816Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:TAK FDA decision (Approved): ENTYVIO IV (vedolizumab) - pediatric u
+ lcerative colitis and Crohn's disease
+DESCRIPTION:ENTYVIO IV (vedolizumab) - pediatric ulcerative colitis and Cro
+ hn's disease\, Takeda Pharmaceutical Co Ltd (TAK).\nFDA decision: Approved
+ . Announced on December 21\, 2026\; the FDA's action day is not in a publi
+ c FDA record. The PDUFA goal date was Q1 2027.\nSource for the decision: h
+ ttps://takeda.com/newsroom/newsreleases/2026/entyvio-approved-pediatric-ul
+ cerative-colitis-crohns\nSource for the date: https://www.takeda.com/newsr
+ oom/newsreleases/2026/application-intravenous-entyvio-pediatric/\npdufa.bi
+ o: https://www.pdufa.bio/fda-decision/TAK-2026-12-21\nAll-day\, on the US 
+ Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261224T011816Z
+URL:https://www.pdufa.bio/fda-decision/TAK-2026-12-21
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

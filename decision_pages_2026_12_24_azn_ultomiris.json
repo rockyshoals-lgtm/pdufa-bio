@@ -1,0 +1,17 @@
+[
+ {
+  "ticker": "AZN",
+  "date": "2026-10-22",
+  "fda_action_date": "2026-10-21",
+  "outcome": "Approved",
+  "drug": "Ultomiris (ravulizumab)",
+  "indication": "Adults with primary IgA nephropathy at risk of disease progression (accelerated approval)",
+  "company": "AstraZeneca (Alexion)",
+  "cap": "Large",
+  "headline": "The FDA approved Ultomiris (ravulizumab) for adults with primary IgA nephropathy at risk of disease progression on Wednesday, October 21, 2026, under accelerated approval. AstraZeneca announced it on Thursday, October 22, 2026, before the US market opened, so October 22 is the first day its shares could trade on the news.",
+  "pdufa_note": "Drugs@FDA records BLA 761108 supplement 46 (efficacy) for Ultomiris as approved on October 21, 2026 (<a href=\"https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&amp;ApplNo=761108\" rel=\"noopener\" style=\"color:#e3ba5e\">Drugs@FDA</a>). AstraZeneca announced it in a release dated 22 October 2026, filed as a 6-K at 7:10 AM ET that day (<a href=\"https://www.sec.gov/Archives/edgar/data/901832/000165495426009093/a9580z.htm\" rel=\"noopener\" style=\"color:#e3ba5e\">AstraZeneca 6-K</a>), so October 22 is the first day AstraZeneca&rsquo;s shares could trade on the news. The release says the indication is approved under accelerated approval based on reduction of proteinuria, and it has not been established whether Ultomiris slows kidney function decline. Continued approval may be contingent on the ongoing I CAN Phase III trial, whose primary endpoint is change in eGFR at week 106; the pre-specified interim analysis showed a 43.4% reduction in proteinuria versus placebo at 34 weeks. AstraZeneca stated no goal date for this application, so no early or late margin is published. This page replaces one dated October 21, 2026, the FDA&rsquo;s day, which said AstraZeneca announced it the same day (see /corrections).",
+  "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761108",
+  "source_label": "Drugs@FDA, BLA 761108 S-046",
+  "h1": "Ultomiris (ravulizumab) <span class=\"g\">FDA approval for IgA nephropathy</span>: Oct 21, 2026"
+ }
+]
