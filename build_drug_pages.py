@@ -350,7 +350,7 @@ _IND_VERBS = {"reduce", "prevent", "treat", "lower", "improve", "increase", "del
 
 
 _FL = re.compile(r"<!--FACTLEDE:BEGIN-->(.*?)<!--FACTLEDE:END-->", re.S)
-_FL_USE = re.compile(r"\bwas approved by the FDA on ([A-Z][a-z]+ \d{1,2}, \d{4}) for (.+?)\.(?:\s|$)")
+_FL_USE = re.compile(r"\bwas approved by the FDA on ([A-Z][a-z]+ \d{1,2}, \d{4}) for (.+?)\.(?=\s+(?:[A-Z][a-z]|\d)|\s*$)")
 
 
 def factlede_use(tk, day, dec_day):
