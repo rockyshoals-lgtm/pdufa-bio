@@ -2705,7 +2705,7 @@
   },
   {
    "date": "2026-12-24",
-   "page": "/fda-decision (AstraZeneca, 2025-26)",
+   "page": "/ticker/AZN",
    "was": "Seventeen AstraZeneca decision pages (January 17, 2025 to June 12, 2026) showed price charts drawn from the chart's saved daily closes for days before February 2, 2026, when AstraZeneca's ordinary shares began trading on the NYSE. Those saved closes move up and down on alternating days far more than other large drugmakers' closes and do not match the closes recorded for the same days from a second source (for example 169.12 against 167.66 on October 16, 2025).",
    "now": "Those 17 charts are held until AstraZeneca's saved closes before February 2, 2026 match a second source. The pages' 120-day run-up and decision-day figures, the AZN ticker page's run-up box and the API run-up summaries come from the run-up study, not from the chart's closes, and are unchanged; the study's AstraZeneca decision-day moves match the second source to 0.01 point on the 13 of 17 rows it covers, and its 120-day run-ups on the 9 whose 120-day window it covers. Decision pages from September 2026 on, whose windows start after that date, are unchanged.",
    "source": "AstraZeneca release, \"AstraZeneca to complete direct listing of ordinary shares and all US debt securities on the New York Stock Exchange\": ordinary shares to trade on the NYSE from 2 February 2026; the ADSs represented the ordinary shares on a two-for-one basis: https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-complete-direct-listing-on-NYSE.html"
