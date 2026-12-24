@@ -116,7 +116,7 @@ def main():
     arch = json.load(io.open(ARCH, encoding="utf-8"))
     na = 0
     for k, v in ARCHIVE.items():
-        if (arch.get(k) or {}).get("date") != v["date"]:
+        if (arch.get(k) or {}).get("date") != v["date"] or (arch.get(k) or {}).get("source_url") != v["source_url"]:
             arch[k] = v
             na += 1
     if na:
