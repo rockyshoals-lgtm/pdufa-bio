@@ -7199,58 +7199,6 @@ export default [
   "dm": "2027-03"
  },
  {
-  "id": "pdufa_pfe_2026-09-30",
-  "t": "PFE",
-  "company": "Pfizer Inc.",
-  "d": "2026-09-30",
-  "dp": "quarter",
-  "name": "Brepocitinib (VALOR)",
-  "type": "PDUFA",
-  "ta": "",
-  "cap": "Large",
-  "st": "Decided",
-  "url": "/pdufa/PFE",
-  "ua": "2026-09-05T20:39:06Z",
-  "_d": {
-   "nct_id": {
-    "nct": "NCT04700124",
-    "status": "completed",
-    "ongoing": false,
-    "pcd": "2025-10-27",
-    "pcd_type": "actual",
-    "updated": "2026-02-05",
-    "slip": null
-   },
-   "indication": "Dermatomyositis",
-   "market_cap_usd": 162155713607.05,
-   "cash_runway_months": null,
-   "days_to_decision": 82,
-   "runup_summary": {
-    "basis": "decided",
-    "unit": "pct",
-    "eve_date": "2026-08-26",
-    "t120": 6.35,
-    "t30": 14.02,
-    "t14": 8.02,
-    "t7": 5.32,
-    "t3": 0.82,
-    "post_1d": -0.99,
-    "post_5d": 2.54,
-    "source": "pdufa.bio run-up study (split-adjusted daily closes)"
-   },
-   "source": "Priovant/Roivant 8-K 2026-03-03 (EX-99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126007447/ef20066998_ex99-1.htm",
-   "date_note": "Roivant states the FDA \"assigns PDUFA target action date in the third quarter of calendar year 2026\". The sponsor gave a QUARTER; our 2026-09-30 was the last day of it, not an announced day. Day withdrawn 2026-09-10; quarter is the sourced precision.",
-   "fda_action_date": "2026-08-27",
-   "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220106Orig1s000ltr.pdf",
-   "fda_action_record": "NDA 220106 ORIG-1",
-   "census_note": "Not in the decision-timing census (checked 2026-10-24): Priovant stated the goal only as the third calendar quarter of 2026."
-  },
-  "oc": "Approved",
-  "dcd": "2026-08-27",
-  "dm": "2026-09"
- },
- {
   "id": "readout_pmn_2026-09-30",
   "t": "PMN",
   "company": "ProMIS Neurosciences Inc.",

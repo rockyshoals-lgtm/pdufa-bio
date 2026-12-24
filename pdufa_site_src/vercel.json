@@ -43,6 +43,11 @@
  },
  "redirects": [
   {
+   "source": "/pdufa/PFE-brepocitinib",
+   "destination": "/pdufa/ROIV-brepocitinib",
+   "permanent": true
+  },
+  {
    "source": "/research/implied-vs-actual",
    "destination": "/research",
    "permanent": true
