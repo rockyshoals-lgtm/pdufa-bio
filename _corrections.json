@@ -2670,6 +2670,13 @@
   },
   {
    "date": "2026-12-24",
+   "page": "/pdufa/ORGO-renu",
+   "was": "The page and the calendar gave April 24, 2027 as the FDA goal date for Organogenesis's knee osteoarthritis BLA (ReNu) without saying that the company expects that date to be extended.",
+   "now": "They quote Organogenesis's 10-Q of November 5, 2026: an FDA pre-license inspection of its Norwood facility found 18 items requiring remediation, and the PDUFA target action date is expected to be extended from April 24, 2027. No new date has been given, so April 24, 2027 stays as the last date stated.",
+   "source": "Organogenesis 10-Q for the quarter ended September 30, 2026, filed November 5, 2026: https://www.sec.gov/Archives/edgar/data/1661181/000119312526449888/orgo-20260930.htm"
+  },
+  {
+   "date": "2026-12-24",
    "page": "/research/short-interest-fda",
    "was": "The study split its 1,753 FDA decisions by market-cap tier: days to cover by tier (small-caps 6.7 days, mid-caps 6.8, large-caps 2.2), the share of each short-interest fifth that was large-cap or small and mid-cap, and the correlation inside each tier, and concluded that the most-shorted names moved more only because of company size. The tiers were labels, not company sizes measured at each decision date. The page also said the most-shorted names moved 3 times more than the least-shorted; the least-shorted fifth's median move was 1.73%, so the 3 times compared the most-shorted fifth with the second fifth (1.05%).",
    "now": "The figures by company size and the conclusion drawn from them are held while company sizes are re-measured at each decision date from SEC filings. The page keeps the figures that do not use size: each fifth's count, median days to cover and median move (3.05% for the most-shorted fifth, 1.73% for the least-shorted) and the pooled rank correlation of +0.160, read as an association only. The chart by tier is off the site, and the glossary no longer says every tier is computed as of the event date.",

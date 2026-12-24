@@ -57,7 +57,10 @@ def main():
             f'&ldquo;{_html.escape(caveat)}&rdquo;'
             # 2026-12-23 (OMW, Compass COMP360): a second verbatim fragment from the same release, introduced as the
             # company's report of what the FDA said, so two statements need not be fused into one quote.
-            + (f'. It also said the FDA &ldquo;{_html.escape(str(d.get("sponsor_caveat_2")).strip())}&rdquo;.'
+            # 2026-12-24 (OMW, Organogenesis): `sponsor_caveat_2_lead` replaces "the FDA" when the second fragment is
+            # the company's own statement, not its report of the FDA's ("It also said: ...").
+            + (f'. It also said{_html.escape(str(d.get("sponsor_caveat_2_lead", " the FDA")))} '
+               f'&ldquo;{_html.escape(str(d.get("sponsor_caveat_2")).strip())}&rdquo;.'
                if str(d.get("sponsor_caveat_2") or "").strip() else "")
             + (f' <a href="{_html.escape(url)}" rel="nofollow" style="color:#9ec5ff">'
                f'{_html.escape(label)}</a>.' if url.startswith("http") else "")
