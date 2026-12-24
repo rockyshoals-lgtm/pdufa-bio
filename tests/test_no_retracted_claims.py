@@ -103,6 +103,12 @@ try:
     RETRACTED.update({s: v[1] for s, v in _R1223E.items()})
 except Exception:  # noqa: BLE001
     pass
+# 2026-12-24: the Pfizer copy of the Lisraya (brepocitinib) approval; the applicant is Priovant (apply_1224za_brepocitinib_sponsor.py).
+try:
+    from apply_1224za_brepocitinib_sponsor import RETIRE as _R1224ZA
+    RETRACTED.update({s: v[1] for s, v in _R1224ZA.items()})
+except Exception:  # noqa: BLE001
+    pass
 # Pages allowed to mention a retracted slug, because their job is to document the retraction.
 ALLOWED = {"corrections/index.html", "changelog/index.html"}
 DEC_LINK = re.compile(r"/fda-decision/([A-Z]+-\d{4}-\d{2}-\d{2})")
