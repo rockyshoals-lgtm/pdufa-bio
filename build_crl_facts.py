@@ -395,6 +395,17 @@ def main():
     out = os.path.join(SITE, "crl", "facts", "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     io.open(out, "w", encoding="utf-8").write(doc)
+    # 2026-12-24 (SEO thread): the same counts, for /learn/what-is-a-crl (inject_learn_crl_facts.py), so the explainer
+    # quotes this page's numbers and never a second count of its own
+    summ = {"as_of": last_updated, "snapshot": snap, "n_crl": n_cr, "year_first": yr0, "year_last": yr1,
+            "by_year": {str(y): by_year[y] for y in sorted(by_year)},
+            "own_2024": len(own), "read_2024": n_read, "with_heading": n_head,
+            "families": sorted(([name, fam_n[name]] for name, _ in FAMILIES if fam_n[name]), key=lambda nc: -nc[1]),
+            "multi_crl_apps": n_multi, "multi_crl_apps_3plus": n_multi3,
+            "nda_gap_n": len(gaps), "nda_gap_median_days": med, "nda_gap_q1": q[0], "nda_gap_q3": q[2],
+            "nda_gap_buckets": dict(buckets)}
+    io.open(os.path.join(HERE, "_crl_facts_summary.json"), "w", encoding="utf-8").write(
+        json.dumps(summ, indent=1, ensure_ascii=False) + "\n")
     print(f"/crl/facts: {n_cr} CRLs ({n_all} distinct of {len(recs)} records); sections {n_head}/{n_read} read 2024+ letters; "
           f"{n_multi} repeat-CRL applications; {len(gaps)} NDA CRL->approval gaps (median "
           f"{med_s} d); {len(stale_status)} openFDA-unapproved but OB-approved; "

@@ -1935,19 +1935,6 @@
    "pembrolizumab"
   ]
  },
- "PFE-2026-08-27": {
-  "checked": "2026-10-15",
-  "class": "TYPE 1",
-  "date": "2026-08-27",
-  "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220106Orig1s000ltr.pdf",
-  "name": "LISRAYA (brepocitinib)",
-  "record": "NDA 220106 ORIG-1",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220106Orig1s000ltr.pdf",
-  "terms": [
-   "LISRAYA",
-   "brepocitinib"
-  ]
- },
  "PFE-2026-10-07": {
   "checked": "2026-10-15",
   "class": "EFFICACY",

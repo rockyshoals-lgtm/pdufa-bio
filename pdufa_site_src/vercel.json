@@ -43,6 +43,11 @@
  },
  "redirects": [
   {
+   "source": "/pdufa/PFE-brepocitinib",
+   "destination": "/pdufa/ROIV-brepocitinib",
+   "permanent": true
+  },
+  {
    "source": "/research/implied-vs-actual",
    "destination": "/research",
    "permanent": true
@@ -5205,6 +5210,11 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
+   "permanent": true
+  },
+  {
+   "source": "/fda-decision/PFE-2026-08-27",
+   "destination": "/fda-decision/ROIV-2026-08-27",
    "permanent": true
   },
   {

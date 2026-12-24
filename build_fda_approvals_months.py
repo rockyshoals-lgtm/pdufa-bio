@@ -154,6 +154,7 @@ def page(y, m, items, fetched, prev_, next_, tpl):
     nav = " &middot; ".join(z for z in (
         f'<a href="/fda-approvals/{prev_[0]}/{MON[prev_[1] - 1]}">&larr; {MON[prev_[1] - 1].capitalize()} {prev_[0]}</a>' if prev_ else "",
         f'<a href="/fda-approvals/{next_[0]}/{MON[next_[1] - 1]}">{MON[next_[1] - 1].capitalize()} {next_[0]} &rarr;</a>' if next_ else "",
+        f'<a href="/fda-approvals/{y}">all of {y} in one page</a>',
         '<a href="/fda-approvals">all months</a>', '<a href="/fda-this-month">PDUFA decisions this month</a>',
         f'<a href="/decisions/{y}">decisions we tracked in {y}</a>' if os.path.exists(os.path.join(SITE, "decisions", str(y))) else "") if z)
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "url": url, "mainEntity": [
@@ -184,6 +185,128 @@ def page(y, m, items, fetched, prev_, next_, tpl):
     foot = tpl[tpl.index("<footer"):] if "<footer" in tpl else "</div></body></html>"
     foot = re.sub(r"<!--(SITELINKS|RELATED):BEGIN-->.*?<!--\1:END-->", "", foot, flags=re.S)
     return head + body + foot, len(items), n_new, n_eff
+
+
+def is_type1(x):
+    """Drugs@FDA's Type 1 (new molecular entity) only: "Type 10 - New Indication..." must not count (red team 2026-12-24,
+    three Type 10 records had pushed 2025 from 47 to 50)."""
+    return re.match(r"Type 1\b", str(x.get("class") or "").strip()) is not None
+
+
+# The FDA's own CDER list of novel drug approvals, read by hand from its page (it has no feed). Drugs@FDA's Type 1 code
+# counts applications, so a drug approved under two applications counts twice there and once on the FDA's list.
+FDA_NOVEL = {
+    2025: {"n": 46, "read": "2026-12-22", "through": "2025-12-30",
+           "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"},
+    2026: {"n": 61, "read": "2026-12-24", "through": "2026-12-18",
+           "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"},
+}
+
+
+def novel_note(yr, t1, done, pd_):
+    """One sentence beside the Type 1 count: the FDA's own novel-drug count for the year, and why the two differ."""
+    f = FDA_NOVEL.get(yr)
+    if not f:
+        return "", ""
+    key = lambda x: (x.get("brand") or x.get("generic") or x.get("app") or "").strip().lower()
+    by = collections.Counter(key(x) for x in t1)
+    drugs = len(by)
+    twice = sorted({(x.get("brand") or x.get("generic") or "").strip() for x in t1 if by[key(x)] > 1})
+    thr = pd_(dt.date.fromisoformat(f["through"]))
+    rd = pd_(dt.date.fromisoformat(f["read"]))
+    lead = (f"The FDA's own Novel Drug Approvals for {yr} page lists {f['n']} novel drugs" +
+            ("" if done else f" through {thr}") + f", as read on {rd}")
+    why = []
+    if twice:
+        why.append(f"Drugs@FDA counts applications, and {' and '.join(twice)} "
+                   f"{'was' if len(twice) == 1 else 'were'} approved under two, so its {len(t1)} Type 1 applications are "
+                   f"{drugs} drugs")
+    if f["n"] > drugs:
+        k = f["n"] - drugs
+        why.append(f"{k} drug{'s' if k > 1 else ''} on the FDA's list {'is' if k == 1 else 'are'} not yet in the "
+                   f"openFDA read of Drugs@FDA")
+    elif f["n"] < drugs:
+        why.append("the FDA's list and Drugs@FDA's type code are kept separately")
+    txt = lead + ("; " + "; ".join(why) if why else "") + "."
+    return txt, f["url"]
+
+
+def year_page(yr, month_caches, td, tpl):
+    """/fda-approvals/<year>: the year's count in its first sentence, by month and by application type."""
+    items = [x for _, v in month_caches for x in (v.get("items") or [])]
+    new = [x for x in items if x["kind"] == "new application"]
+    n_new, n_eff = len(new), len(items) - len(new)
+    t1 = [x for x in new if is_type1(x)]
+    n_bla = sum(1 for x in new if str(x.get("app") or "").startswith("BLA"))
+    last = max((x["date"] for x in items), default="")
+    fetched = max((v.get("fetched") or "" for _, v in month_caches), default="")
+    lastd = dt.date.fromisoformat(last) if last else None
+    pd_ = lambda d: f"{MON[d.month - 1].capitalize()} {d.day}, {d.year}"
+    done = yr < td.year
+    span = (f"in {yr}" if done else
+            f"in {yr} through {MON[lastd.month - 1].capitalize()} {lastd.day}, the latest action day in Drugs@FDA as read "
+            f"on {pd_(dt.date.fromisoformat(fetched))}" if lastd and fetched else f"so far in {yr}")
+    # red team 2026-12-24: "145 new drug applications" reads against the FDA's own novel-approvals list, which counts
+    # something else. The first sentence says what the 145 are; the second gives the Type 1 count beside it.
+    first = (f"Drugs@FDA lists {n_new} original NDA and BLA approvals {span}: every original application except generics, "
+             f"including new formulations, dosage forms and biosimilars, so this is not a count of new drugs. "
+             f"Drugs@FDA types {len(t1)} of them as Type 1 new molecular entities ({n_bla} of the {n_new} are BLAs), "
+             f"and it lists {n_eff} efficacy supplements that added uses to drugs already approved.")
+    novel, novel_url = novel_note(yr, t1, done, pd_)
+    title = f"FDA Approvals {yr}: {n_new} Original NDAs and BLAs, {n_eff} New Uses | pdufa.bio"
+    desc = (f"FDA approvals in {yr} by month from Drugs@FDA: {n_new} original NDAs and BLAs ({len(t1)} typed new molecular "
+            f"entities) and {n_eff} efficacy supplements.")[:160]
+    url = f"{BASE}/fda-approvals/{yr}"
+    rows = []
+    for m, v in month_caches:
+        its = v.get("items") or []
+        nn = sum(1 for x in its if x["kind"] == "new application")
+        n1 = sum(1 for x in its if x["kind"] == "new application" and is_type1(x))
+        rows.append(f'<tr><td><a href="/fda-approvals/{yr}/{MON[m - 1]}">{MON[m - 1].capitalize()}</a></td><td>{nn}</td>'
+                    f'<td>{n1}</td><td>{len(its) - nn}</td></tr>')
+    import collections as _c
+    types = _c.Counter(re.sub(r"^Type (\d+) - ", r"Type \1: ", str(x.get("class") or "").strip()) or
+                       ("Original BLA (no type given)" if str(x.get("app") or "").startswith("BLA") else "No type given")
+                       for x in new)
+    trows = "".join(f"<tr><td>{esc(k)}</td><td>{v}</td></tr>" for k, v in types.most_common())
+    faq = {"@context": "https://schema.org", "@type": "FAQPage", "url": url, "mainEntity": [
+        {"@type": "Question", "name": f"How many FDA approvals were there in {yr}?",
+         "acceptedAnswer": {"@type": "Answer", "text": first}},
+        {"@type": "Question", "name": f"How many new molecular entities did the FDA approve in {yr}?",
+         "acceptedAnswer": {"@type": "Answer", "text":
+             f"Drugs@FDA types {len(t1)} of the {n_new} original applications approved {span} as Type 1 new molecular "
+             f"entities. That is Drugs@FDA's own submission type; it is not the FDA's published list of novel approvals, "
+             f"which is counted separately." + ((" " + novel) if novel else "")}}]}
+    body = (f'<h1>FDA approvals, {yr}</h1><!--APLEDE:BEGIN--><p class="sub" style="color:#cfe0f5">{esc(first)}</p>'
+            f'<!--APLEDE:END-->'
+            + (f'<p class="sub">{esc(novel)} <a href="{novel_url}" rel="noopener">FDA: Novel Drug Approvals for {yr}</a></p>'
+               if novel else '') +
+            f'<h2>By month</h2><table><tr><th>Month</th><th>New applications</th><th>Type 1 new molecular entity</th>'
+            f'<th>Efficacy supplements</th></tr>{"".join(rows)}</table>'
+            f'<h2>Original applications by Drugs@FDA type</h2><table><tr><th>Type</th><th>Applications</th></tr>{trows}</table>'
+            f'<p class="sub" style="font-size:13px">Source: openFDA drugsfda (the Drugs@FDA data). openFDA trails Drugs@FDA by '
+            f'about a week, so the latest days can be missing until the next read. Generic approvals (ANDAs), labeling-only '
+            f'and manufacturing supplements are not counted. Each month page lists every approval with its sponsor, FDA '
+            f'action day and letter. <a href="/fda-approvals">All months</a> &middot; '
+            f'<a href="/fda-approvals/types">original approvals by NDA type</a></p>')
+    head = tpl[:tpl.index("<h1")]
+    head = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", head, count=1, flags=re.S)
+    for pat in (r'(<meta name="description" content=")[^"]*(")', r'(<meta property="og:description" content=")[^"]*(")'):
+        head = re.sub(pat, lambda mm: mm.group(1) + esc(desc) + mm.group(2), head)
+    for pat in (r'(<link rel="canonical" href=")[^"]*(")', r'(<meta property="og:url" content=")[^"]*(")'):
+        head = re.sub(pat, lambda mm: mm.group(1) + url + mm.group(2), head)
+    head = re.sub(r'(<meta property="og:title" content=")[^"]*(")', lambda mm: mm.group(1) + esc(title.split(" | ")[0]) + mm.group(2), head)
+    head = re.sub(r'(<meta name="twitter:title" content=")[^"]*(")', lambda mm: mm.group(1) + esc(title) + mm.group(2), head)
+    head = re.sub(r'<div class="bc">.*?</div>', f'<div class="bc"><a href="/">Home</a> › <a href="/fda-approvals">FDA '
+                  f'approvals</a> › {yr}</div>', head, count=1, flags=re.S)
+    head = re.sub(r'<script type="application/ld\+json"[^>]*>.*?</script>', "", head, flags=re.S)
+    head = re.sub(r"<!--DMOD:BEGIN-->.*?<!--DMOD:END-->", "", head, flags=re.S)
+    head = head.replace("</head>", f'<script type="application/ld+json">{json.dumps(faq, ensure_ascii=False)}</script>'
+                        + crumbs([("Home", "/"), ("FDA approvals by month", "/fda-approvals"), (str(yr), f"/fda-approvals/{yr}")])
+                        + "</head>", 1)
+    foot = tpl[tpl.index("<footer"):] if "<footer" in tpl else "</div></body></html>"
+    foot = re.sub(r"<!--(SITELINKS|RELATED):BEGIN-->.*?<!--\1:END-->", "", foot, flags=re.S)
+    return head + body + foot
 
 
 def main():
@@ -236,6 +359,16 @@ def main():
             p = os.path.join(SITE, "fda-approvals", str(y), MON[m - 1], "index.html")
             os.makedirs(os.path.dirname(p), exist_ok=True)
             io.open(p, "w", encoding="utf-8").write(doc)
+    # 2026-12-24 (SEO thread): one page per year. /fda-approvals/2026 was linked nowhere and did not exist (Search Console:
+    # "unknown to Google"), and "how many FDA approvals were there in 2026" had no page that answered it in a sentence:
+    # the hub's count sat beside 2025's months. Counts only, exactly what Drugs@FDA types each approval as.
+    for yr in sorted({y for y, m in months}):
+        ym = [(y, m) for (y, m) in months if y == yr and f"{y}-{m:02d}" in cache]
+        if ym and not a.dry_run:
+            doc = year_page(yr, [(m, cache[f"{yr}-{m:02d}"]) for (_, m) in ym], td, tpl)
+            p = os.path.join(SITE, "fda-approvals", str(yr), "index.html")
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            io.open(p, "w", encoding="utf-8").write(doc)
     # hub
     lis = "".join(f'<li><a href="/fda-approvals/{y}/{MON[m - 1]}">{MON[m - 1].capitalize()} {y}</a>: {nn} new application'
                   f'{"s" if nn != 1 else ""}, {ne} efficacy supplement{"s" if ne != 1 else ""}</li>' for y, m, nn, ne in reversed(rows))
@@ -264,7 +397,9 @@ def main():
             head + f'<h1>FDA approvals by month</h1><p class="sub" style="color:#cfe0f5">{esc(hub_first)}</p>'
             f'<p class="sub"><a href="/fda-approvals/companies">Every approval by company</a>, with its FDA letter &middot; '
             f'<a href="/fda-approvals/drugs">every approval by drug application</a>, with any released CRL &middot; '
-            f'<a href="/fda-approvals/types">original approvals by NDA type</a>, Type 1 new molecular entity and the rest</p>'
+            f'<a href="/fda-approvals/types">original approvals by NDA type</a>, Type 1 new molecular entity and the rest'
+            + "".join(f' &middot; <a href="/fda-approvals/{yy}">{yy} in one page</a>'
+                      for yy in sorted({r[0] for r in rows}, reverse=True)) + '</p>'
             f'<ul style="line-height:1.9">{lis}</ul>' + foot)
     for y, m, nn, ne in rows[-3:]:
         print(f"  /fda-approvals/{y}/{MON[m - 1]:9s} new {nn}, efficacy supplements {ne}")
