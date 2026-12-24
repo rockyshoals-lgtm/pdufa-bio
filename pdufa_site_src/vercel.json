@@ -5223,6 +5223,16 @@
    "permanent": true
   },
   {
+   "source": "/drug/renu",
+   "destination": "/drug/amnuvx",
+   "permanent": true
+  },
+  {
+   "source": "/drug/pre-emptive-therapy",
+   "destination": "/drug/revumenib",
+   "permanent": true
+  },
+  {
    "source": "/fda-decision/AMRX-2025-09-04",
    "destination": "/fda-decision/AMRX-2025-09-05",
    "permanent": true

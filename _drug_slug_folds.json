@@ -133,8 +133,9 @@
   "ziftomenib-komet-017": "ziftomenib",
   "zovegalisib-reinspire": "zovegalisib",
   "pre-emptive-therapy": "revumenib",
-  "risperidone-extended": "risperidone-extended-release"
+  "risperidone-extended": "risperidone-extended-release",
+  "renu": "amnuvx"
  },
  "_note_2026_12_11": "Drug pages once named for a TRIAL (build_drug_pages.clean_name kept \"X TRIALNAME\" before 2026-12-11: /drug/abs-201-headline, /drug/mavorixafor-4ward) folded into the drug page the same way.",
- "_note_2026_12_24": "pre-emptive-therapy -> revumenib: the revumenib page took its drug name on 2026-12-24 (PR 884), and this block replaces its hand-added redirect. risperidone-extended -> risperidone-extended-release: Amneal's risperidone ER injectable page takes the full drug name (PR 888)."
+ "_note_2026_12_24": "pre-emptive-therapy -> revumenib: the revumenib page took its drug name on 2026-12-24 (PR 884), and this block replaces its hand-added redirect. risperidone-extended -> risperidone-extended-release: Amneal's risperidone ER injectable page takes the full drug name (PR 888). renu -> amnuvx: Organogenesis's knee osteoarthritis product is now named Amnuvx (formerly ReNu), per its Q3 2026 10-Q."
 }
