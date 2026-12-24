@@ -181,7 +181,12 @@ def main():
         raw_name = r.get("name") or (html.unescape(kv.group(1)) if kv else "") or old_drug or ""
         name = clean_drug_name(raw_name)
         if d.get("brand") and d["brand"].lower() not in name.lower():
-            name = f"{d['brand']} ({name})"
+            # 2026-12-23 (SEO thread): an assistant quotes this sentence; "ZENDDMYA (Anito-cel (anitocabtagene
+            # autoleucel))" nested its parentheses. A name that ends in one bracketed generic name (all lower case:
+            # "anitocabtagene autoleucel", "fast-acting meloxicam") joins it with a comma. A trial name, code or
+            # combination ("lidERA", "NVL-655", "+ everolimus") keeps its own brackets.
+            _m = re.match(r"^([^()]+?)\s*\(([a-z][a-z0-9 .%/-]*)\)$", name)
+            name = f"{d['brand']} ({_m.group(1)}, {_m.group(2)})" if _m else f"{d['brand']} ({name})"
         if not name:
             stats["skipped"] += 1
             continue
