@@ -72,6 +72,21 @@ URL:https://www.pdufa.bio/pdufa/MRK-ifinatamab-deruxtecan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:readout_mrk_2026-12-17-interpath005@pdufa.bio
+DTSTAMP:20261224T040546Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:MRK Readout: intismeran autogene + KEYTRUDA\, muscle-invasive uroth
+ elial cancer: Phase 2 INTerpath-005 interim analysis (with Moderna)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Primary sourc
+ e: https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath
+ -005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-p
+ atients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance
+ / Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/MRK
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-3df9a992b2d077f1525e@pdufa.bio
 DTSTAMP:20261223T110027Z
 DTSTART;VALUE=DATE:20270322

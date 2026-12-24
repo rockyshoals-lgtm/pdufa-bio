@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RNTX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Rein Therapeutics\, Inc. (
+ RNTX): FDA PDUFA goal dates and their outcomes\, readouts\, conference pre
+ sentations and advisory committees. Refreshed daily. All-day on the US Eas
+ tern date\; an entry spanning a month or quarter is known only to that win
+ dow. Each entry links its source. Facts only\, not investment advice. http
+ s://www.pdufa.bio/ticker/RNTX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_rntx_2027-09-30@pdufa.bio
+DTSTAMP:20261224T032609Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20271001
+SUMMARY:~RNTX Readout: LTI-03 Phase 2 RENEW topline (idiopathic pulmonary f
+ ibrosis)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Respiratory. Status: Guided. Primary sou
+ rce: https://www.sec.gov/Archives/edgar/data/1420565/000119312526506203/d1
+ 01320dex991.htm Source: pdufa.bio. Informational only\, not investment adv
+ ice.
+URL:https://www.pdufa.bio/ticker/RNTX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
