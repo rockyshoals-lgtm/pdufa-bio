@@ -2580,7 +2580,7 @@
   {
    "page": "/drug/anktiva",
    "was": "The About section said \"FDA approval tracked on pdufa.bio: adults with BCG-unresponsive non-muscle invasive bladder cancer, in combination with BCG; now includes high-grade papillary-only tumors as well as CIS with or without papillary tumors (approved Oct 14, 2026)\", under an opening that says the FDA approved a supplemental application that day. ANKTIVA was first approved on April 22, 2024.",
-   "now": "PLACEHOLDER",
+   "now": "The About section says the FDA approved a supplemental application on Oct 14, 2026, with no use, as the opening does; the label's section 1 does not list papillary-only disease separately. On the other drug pages whose latest approval Drugs@FDA lists as a supplement, that use stays where the drug's current FDA label lists it, without the supplement's day (Gazyva's lupus, Jaypirca's untreated CLL and 25 more), and is left out where the label's section 1 does not say what our record said (Igalmi, Tryngolza, Winrevair).",
    "source": "Drugs@FDA: ANKTIVA (BLA 761336) supplement 2, approved Oct 14, 2026; ANKTIVA prescribing information, revised 10/2026, section 1.",
    "date": "2026-12-24"
   }

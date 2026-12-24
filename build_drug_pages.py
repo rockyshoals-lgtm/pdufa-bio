@@ -449,6 +449,14 @@ _AP_DATE_NOT_THE_DRUG = {"axatilimab", "mirikizumab", "omvoh"}
 # pages whose date moves to the FDA's own day (each with a /corrections entry). Other pages whose record sits a few days
 # off Drugs@FDA keep their date until the decision pages move with them (OMW thread), so the two never disagree.
 _DFA_DATE_ALIGN = {"ranibizumab", "vyvgart", "enhertu"}
+# 2026-12-24 (PR 873 red team): pages whose supplement-day use the drug's current FDA label lists in section 1, read that
+# day from the label (Drugs@FDA label PDF, DailyMed, FDALabel, or the sponsor's prescribing information). Only these keep
+# that use, without the supplement's day.
+_SUPP_USE_ON_LABEL = {
+    "aficamten", "ameluz", "capivasertib", "truqap", "satralizumab", "enspryng", "foundayo", "gazyva", "hyrnuo",
+    "ibtrozi", "imlunestrant", "inluriyo", "jaypirca", "jemperli", "joenja", "leniolisib", "kerendia", "mr-141",
+    "pombiliti", "remibrutinib", "rhapsido", "talzenna", "tecentriq", "ultomiris", "zanidatamab", "ziihera", "zoryve",
+}
 # what the questions on those pages say instead of an approval on the record's date
 _AP_DATE_NOTE = {
     "axatilimab": ("Niktimvo (axatilimab-csfr) was first approved on August 14, 2024. The January 15, 2025 action on "
@@ -1292,13 +1300,20 @@ def main():
         # states it with no use (PR 862), and the About line no longer states that day's use either: /drug/anktiva said
         # "FDA approval tracked on pdufa.bio: adults with BCG-unresponsive ... now includes high-grade papillary-only
         # tumors (approved Oct 14, 2026)" under an opening that says a supplemental application was approved that day.
+        # Where the drug's current FDA label lists that use (read Dec 24, 2026: _SUPP_USE_ON_LABEL), the use stays, with no
+        # "(approved <day>)": the use is the label's, the day is the supplement's, and Drugs@FDA does not say which use
+        # each supplement added. Elsewhere it is left out (Anktiva, Igalmi's "at-home", Tryngolza's broader wording,
+        # Winrevair's "recently diagnosed": section 1 of their labels does not say what our row says).
         _supp_day = str(dec0[0])[:10] if (_supp_kind and dec0 is not None) else ""
-        _ap_shown = [i for i in ap_inds if not (_supp_day and str(_ap_day.get(i) or "")[:10] == _supp_day)]
+        _is_sd = lambda i: bool(_supp_day and str(_ap_day.get(i) or "")[:10] == _supp_day)
+        _ap_shown = [i for i in ap_inds if not _is_sd(i) or slug in _SUPP_USE_ON_LABEL]
+        _ap_txt0 = _ap_txt
+        _ap_txt = lambda i: indication_clause(i) if _is_sd(i) else _ap_txt0(i)
         if ap_inds:
             about.append(("FDA approval" + ("s" if len(_ap_shown) > 1 else "") + " tracked on pdufa.bio: "
                           + "; ".join(esc(_ap_txt(i)) for i in _ap_shown[:3]) + ". " if _ap_shown else "")
                          + (f"The FDA approved a supplemental application on {esc(pretty(_supp_day))}. "
-                            if len(_ap_shown) < len(ap_inds) else "")
+                            if _supp_day and any(_is_sd(i) for i in ap_inds) else "")
                          + "Earlier approvals may not be listed here; the FDA label is the full record.")
         if rev_inds:
             about.append(f"Indication{'s' if len(rev_inds) > 1 else ''} under FDA review: "
