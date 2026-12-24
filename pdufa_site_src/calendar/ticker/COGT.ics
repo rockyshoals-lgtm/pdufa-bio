@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-0715f8fa9b9795553c8a@pdufa.bio
-DTSTAMP:20261224T072643Z
+DTSTAMP:20261224T081233Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:COGT PDUFA: Bezuclastinib (CGT9486) - (SUMMIT)
@@ -63,7 +63,7 @@ DESCRIPTION:Bezuclastinib (CGT9486) - (SUMMIT)\, Cogent Biosciences (COGT).
  15/cogt-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/COGT-bezuclasti
  nib-summit\nAll-day\, on the US Eastern date. Facts only\, not investment 
  advice.
-LAST-MODIFIED:20261224T072643Z
+LAST-MODIFIED:20261224T081233Z
 URL:https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -84,7 +84,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-0eddb389f35d296593ce@pdufa.bio
-DTSTAMP:20261224T072643Z
+DTSTAMP:20261224T081233Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:COGT PDUFA: Bezuclastinib - advanced systemic mastocytosis (AdvSM)
@@ -95,7 +95,7 @@ DESCRIPTION:Bezuclastinib - advanced systemic mastocytosis (AdvSM)\, Cogent
  19312526449926/cogt-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/COG
  T-bezuclastinib-advsm\nAll-day\, on the US Eastern date. Facts only\, not 
  investment advice.
-LAST-MODIFIED:20261224T072643Z
+LAST-MODIFIED:20261224T081233Z
 URL:https://www.pdufa.bio/pdufa/COGT-bezuclastinib-advsm
 TRANSP:TRANSPARENT
 END:VEVENT

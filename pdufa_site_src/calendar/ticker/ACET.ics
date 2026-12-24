@@ -4,12 +4,12 @@ PRODID:-//pdufa.bio//ticker catalysts//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:ACET catalysts (pdufa.bio)
-X-WR-CALDESC:Dated catalysts pdufa.bio holds for Adicet Bio\, Inc. (ACET): 
- FDA PDUFA goal dates and their outcomes\, readouts\, conference presentati
- ons and advisory committees. Refreshed daily. All-day on the US Eastern da
- te\; an entry spanning a month or quarter is known only to that window. Ea
- ch entry links its source. Facts only\, not investment advice. https://www
- .pdufa.bio/ticker/ACET
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for ACET: FDA PDUFA goal dates
+  and their outcomes\, readouts\, conference presentations and advisory com
+ mittees. Refreshed daily. All-day on the US Eastern date\; an entry spanni
+ ng a month or quarter is known only to that window. Each entry links its s
+ ource. Facts only\, not investment advice. https://www.pdufa.bio/ticker/AC
+ ET
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -30,34 +30,4 @@ DTSTART:20071104T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:readout_acet_2027-03-31@pdufa.bio
-DTSTAMP:20261126T231937Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270401
-SUMMARY:~ACET Readout: prula-cel (ADI-001) Phase 1 12-month follow-up data 
- from ~22 patients (plus regulatory…
-DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
- rather than claiming a day. Area: Immunology. Status: Guided. Primary sour
- ce: https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/ace
- t-ex99_1.htm Source: pdufa.bio. Informational only\, not investment advice
- .
-URL:https://www.pdufa.bio/ticker/ACET
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:readout_acet_2027-06-30@pdufa.bio
-DTSTAMP:20261126T231937Z
-DTSTART;VALUE=DATE:20270401
-DTEND;VALUE=DATE:20270701
-SUMMARY:~ACET Readout: prula-cel (ADI-001) Phase 1 (SSc cohort) Phase 1 cli
- nical data in SSc
-DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
- rather than claiming a day. Area: Immunology. Status: Guided. Primary sour
- ce: https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/ace
- t-ex99_1.htm Source: pdufa.bio. Informational only\, not investment advice
- .
-URL:https://www.pdufa.bio/ticker/ACET
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

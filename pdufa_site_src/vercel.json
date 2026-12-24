@@ -5068,8 +5068,18 @@
    "permanent": true
   },
   {
+   "source": "/drug/olevaprubart",
+   "destination": "/ticker/IMA",
+   "permanent": true
+  },
+  {
    "source": "/drug/pi-2620",
    "destination": "/ticker/LNTH",
+   "permanent": true
+  },
+  {
+   "source": "/drug/prula-cel",
+   "destination": "/ticker/ACET",
    "permanent": true
   },
   {
@@ -5165,6 +5175,11 @@
   {
    "source": "/drug/vgx-3100",
    "destination": "/ticker/INO",
+   "permanent": true
+  },
+  {
+   "source": "/drug/volrustomig",
+   "destination": "/ticker/AZN",
    "permanent": true
   },
   {

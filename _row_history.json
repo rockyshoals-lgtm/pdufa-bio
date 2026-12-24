@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 882,
-"last_sha": "3c63f711d39a76e8b3da49cbb6690150f139b122",
-"last_ts": "2026-12-24 02:20 ET",
+"versions": 884,
+"last_sha": "925f6c4c1dea534e6a26e998d337b29098d1e092",
+"last_ts": "2026-12-24 02:57 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -48678,6 +48678,150 @@
 "name": "ABS-201 HEADLINE Phase 1/2a full 26-week proof-of-concept data",
 "st_was": "Guided",
 "st_now": "Guided"
+},
+{
+"sha": "925f6c4c1dea534e6a26e998d337b29098d1e092",
+"ts": "2026-12-24 02:57 ET",
+"id": "readout_acet_2027-03-31",
+"field": "row",
+"old": "",
+"new": "left",
+"t": "ACET",
+"name": "prula-cel (ADI-001) Phase 1 12-month follow-up data from ~22 patients (plus regulatory…",
+"st_was": "Guided",
+"st_now": ""
+},
+{
+"sha": "925f6c4c1dea534e6a26e998d337b29098d1e092",
+"ts": "2026-12-24 02:57 ET",
+"id": "readout_acet_2027-06-30",
+"field": "row",
+"old": "",
+"new": "left",
+"t": "ACET",
+"name": "prula-cel (ADI-001) Phase 1 (SSc cohort) Phase 1 clinical data in SSc",
+"st_was": "Guided",
+"st_now": ""
+},
+{
+"sha": "925f6c4c1dea534e6a26e998d337b29098d1e092",
+"ts": "2026-12-24 02:57 ET",
+"id": "readout_aciu_2027-06-30",
+"field": "d",
+"old": "2027-06-30",
+"new": "2027-12-31",
+"t": "ACIU",
+"name": "ACI-19764 (KPL-630) Phase 1b Data from Phase 1b cohort with elevated cardiovascular risk",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "925f6c4c1dea534e6a26e998d337b29098d1e092",
+"ts": "2026-12-24 02:57 ET",
+"id": "readout_aciu_2027-06-30",
+"field": "name",
+"old": "ACI-19764 Phase 1b Initial results from Phase 1b trial in patient cohort with elevated…",
+"new": "ACI-19764 (KPL-630) Phase 1b Data from Phase 1b cohort with elevated cardiovascular risk",
+"t": "ACIU",
+"name": "ACI-19764 (KPL-630) Phase 1b Data from Phase 1b cohort with elevated cardiovascular risk",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "925f6c4c1dea534e6a26e998d337b29098d1e092",
+"ts": "2026-12-24 02:57 ET",
+"id": "readout_aciu_2027-06-30",
+"field": "url",
+"old": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000027/aciu-ex99d1.htm",
+"new": "https://www.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html",
+"t": "ACIU",
+"name": "ACI-19764 (KPL-630) Phase 1b Data from Phase 1b cohort with elevated cardiovascular risk",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "925f6c4c1dea534e6a26e998d337b29098d1e092",
+"ts": "2026-12-24 02:57 ET",
+"id": "readout_aciu_2027-06-30",
+"field": "source_url",
+"old": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000027/aciu-ex99d1.htm",
+"new": "https://www.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html",
+"t": "ACIU",
+"name": "ACI-19764 (KPL-630) Phase 1b Data from Phase 1b cohort with elevated cardiovascular risk",
+"st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "925f6c4c1dea534e6a26e998d337b29098d1e092",
+"ts": "2026-12-24 02:57 ET",
+"id": "readout_azn_2027-12-31-rilvegosto",
+"field": "row",
+"old": "",
+"new": "left",
+"t": "AZN",
+"name": "rilvegostomig and volrustomig combinations (GEMINI-Hepatobiliary platform) Phase 2b…",
+"st_was": "Guided",
+"st_now": ""
+},
+{
+"sha": "925f6c4c1dea534e6a26e998d337b29098d1e092",
+"ts": "2026-12-24 02:57 ET",
+"id": "readout_azn_2027-12-31-volrustomi",
+"field": "row",
+"old": "",
+"new": "left",
+"t": "AZN",
+"name": "volrustomig Phase 3 eVOLVE-Cervical data readout",
+"st_was": "Guided",
+"st_now": ""
+},
+{
+"sha": "925f6c4c1dea534e6a26e998d337b29098d1e092",
+"ts": "2026-12-24 02:57 ET",
+"id": "readout_azn_2027-12-31-volrustomi-2",
+"field": "row",
+"old": "",
+"new": "left",
+"t": "AZN",
+"name": "volrustomig + chemotherapy Phase 2b eVOLVE-01 data readout",
+"st_was": "Guided",
+"st_now": ""
+},
+{
+"sha": "925f6c4c1dea534e6a26e998d337b29098d1e092",
+"ts": "2026-12-24 02:57 ET",
+"id": "readout_eras_2027-06-30",
+"field": "row",
+"old": "",
+"new": "left",
+"t": "ERAS",
+"name": "ERAS-0015 AURORAS-1 Phase 1 (monotherapy expansion) Phase 1 monotherapy expansion data",
+"st_was": "Guided",
+"st_now": ""
+},
+{
+"sha": "925f6c4c1dea534e6a26e998d337b29098d1e092",
+"ts": "2026-12-24 02:57 ET",
+"id": "readout_ima_2027-12-31",
+"field": "row",
+"old": "",
+"new": "left",
+"t": "IMA",
+"name": "olevaprubart (IMG-007) Phase 2b ADAPTIVE Phase 2b topline",
+"st_was": "Guided",
+"st_now": ""
+},
+{
+"sha": "925f6c4c1dea534e6a26e998d337b29098d1e092",
+"ts": "2026-12-24 02:57 ET",
+"id": "readout_ima_2028-12-31",
+"field": "row",
+"old": "",
+"new": "left",
+"t": "IMA",
+"name": "olevaprubart (IMG-007) Phase 2 study (to initiate by end of 2026) Initial data",
+"st_was": "Guided",
+"st_now": ""
 }
 ]
 }

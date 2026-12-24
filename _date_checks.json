@@ -45,11 +45,19 @@
    "sig": "03ac512d189f225e"
   },
   "pdufa_nvo_mim8_2026-09-30": {
-   "checked": "2026-11-17",
-   "verdict": "FIXED",
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
-   "by": "red team 2026-11-17",
-   "note": "The quoted sentence is in the 2026-11-04 6-K (highlights also say 'denecimig BLA review extended in the US'). The same 6-K's R&D milestones table puts the Frehemgo/denecimig 'US decision' in the H1 20"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "ebc37a1491bbc940",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "FIXED",
+    "source": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
+    "by": "red team 2026-11-17",
+    "note": "The quoted sentence is in the 2026-11-04 6-K (highlights also say 'denecimig BLA review extended in the US'). The same 6-K's R&D milestones table puts the Frehemgo/denecimig 'US decision' in the H1 20"
+   }
   },
   "pdufa_aqst_2027-03-16": {
    "checked": "2026-12-13",
@@ -314,11 +322,19 @@
    }
   },
   "pdufa_bmy_2027-03-11": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
-   "by": "manual",
-   "note": "Re-read BMS's 2026-11-18 ASH 2026 release: it gives no FDA action date or regulatory timing for this application, so the row's goal date stands."
+   "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000018/a2026q2ex991-filing.htm",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "c061fc6c453483db",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.businesswire.com/news/home/20261118967070/en/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/",
+    "by": "manual",
+    "note": "Re-read BMS's 2026-11-18 ASH 2026 release: it gives no FDA action date or regulatory timing for this application, so the row's goal date stands."
+   }
   },
   "pdufa_bmy_2027-05-13": {
    "checked": "2026-11-26",
@@ -328,11 +344,19 @@
    "note": "Re-read BMS's 2026-11-18 ASH 2026 release: it gives no FDA action date or regulatory timing for this application, so the row's goal date stands."
   },
   "pdufa_agio_2026-11-01": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/0001439222/000143922226000129/agio-110526xfyxex991earnin.htm",
-   "by": "red team 2026-11-17",
-   "note": "Oct 30 2026 GlobeNewswire release states 'The PDUFA goal date for this sNDA ... is now February 1, 2027.' Q3 2026 results (8-K, Nov 5 2026) restate it: 'we are launch-ready ahead of our PDUFA goal dat"
+   "source": "https://www.globenewswire.com/news-release/2026/10/30/3392151/31990/en/agios-announces-new-pdufa-goal-date-of-february-1-2027-for-mitapivat-sickle-cell-disease-snda-company-is-launch-ready-and-in-labeling-discussions-with-fda.html",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "536995bd733dab35",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001439222/000143922226000129/agio-110526xfyxex991earnin.htm",
+    "by": "red team 2026-11-17",
+    "note": "Oct 30 2026 GlobeNewswire release states 'The PDUFA goal date for this sNDA ... is now February 1, 2027.' Q3 2026 results (8-K, Nov 5 2026) restate it: 'we are launch-ready ahead of our PDUFA goal dat"
+   }
   },
   "pdufa_arqt_2027-02-23": {
    "checked": "2026-11-17",
@@ -625,11 +649,19 @@
    }
   },
   "readout_gpcr_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398932/0/en/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Structure Q3 release 2026-11-09: 'Topline data from the MAD portion are expected in the first half of 2027.' Row d 2027-06-30 correct (row id suffix 2027-12-31 is stale; dp 'year' vs precision"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "bc7ac0b8180c48cd",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398932/0/en/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights.html",
+    "by": "red team 2026-11-17",
+    "note": "Opened Structure Q3 release 2026-11-09: 'Topline data from the MAD portion are expected in the first half of 2027.' Row d 2027-06-30 correct (row id suffix 2027-12-31 is stale; dp 'year' vs precision"
+   }
   },
   "readout_gpcr_2028-12-31": {
    "checked": "2026-11-17",
@@ -765,18 +797,34 @@
    "note": "Opened ProKidney 2026-11-12: 'the confirmatory endpoint (composite time-to-event) topline readout is expected in 2H 2029' verbatim. dp 'year' vs precision 'half'."
   },
   "readout_trax_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394821/0/en/first-tracks-biotherapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened First Tracks 2026-11-03: 'reporting top-line results from the celiac disease mucosal-healing cohort in the first quarter of 2027' and bullet 'Enrollment complete with top-line data anticipated"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "79257768d9395652",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394821/0/en/first-tracks-biotherapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Opened First Tracks 2026-11-03: 'reporting top-line results from the celiac disease mucosal-healing cohort in the first quarter of 2027' and bullet 'Enrollment complete with top-line data anticipated"
+   }
   },
   "readout_trax_2027-09-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394821/0/en/first-tracks-biotherapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened First Tracks 2026-11-03: EoE Phase 1b 'Top-line data anticipated in Q3 2027'."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "441c2aa09edc7f42",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394821/0/en/first-tracks-biotherapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Opened First Tracks 2026-11-03: EoE Phase 1b 'Top-line data anticipated in Q3 2027'."
+   }
   },
   "readout_agen_2027-12-31": {
    "checked": "2026-12-01",
@@ -845,11 +893,19 @@
    "note": "BeOne's Nov 30 ASH release lists MANGROVE in the Plenary Scientific Session, December 13, 2026, 2:00-4:00 PM CT; matches the row (read 2026-12-02)."
   },
   "readout_rare_2027-06-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394751/20739/en/ultragenyx-reports-third-quarter-2026-financial-results-announces-substantial-expense-reductions-and-reaffirms-profitability-in-2027.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Ultragenyx 2026-11-03: DTX301 section ends 'Data are expected in the first half of 2027.' and R&D focus is 'delivering primary data from the responder endpoint of the ongoing Phase 3 study for"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "b428f55408ce25bf",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394751/20739/en/ultragenyx-reports-third-quarter-2026-financial-results-announces-substantial-expense-reductions-and-reaffirms-profitability-in-2027.html",
+    "by": "red team 2026-11-17",
+    "note": "Opened Ultragenyx 2026-11-03: DTX301 section ends 'Data are expected in the first half of 2027.' and R&D focus is 'delivering primary data from the responder endpoint of the ongoing Phase 3 study for"
+   }
   },
   "readout_tlsi_2027-03-31": {
    "checked": "2026-11-17",
@@ -1026,18 +1082,34 @@
    "note": "Q3 release: '... proof-of-concept trial (POC) to evaluate clinical activity and safety with data anticipated in 2027'. Nothing newer."
   },
   "readout_bolt_2027-06-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402184/0/en/bolt-biotherapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Bolt Q3 release (GlobeNewswire, 2026-11-12, 16:05 ET): first bullet contains 'Initiated Phase 2 studies with PRA-216' and 'with initial data expected in 2Q 2027'; CSO quote adds 'patient proof-"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "8d5e0236652f279c",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402184/0/en/bolt-biotherapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Opened Bolt Q3 release (GlobeNewswire, 2026-11-12, 16:05 ET): first bullet contains 'Initiated Phase 2 studies with PRA-216' and 'with initial data expected in 2Q 2027'; CSO quote adds 'patient proof-"
+   }
   },
   "readout_bolt_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402184/0/en/bolt-biotherapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Same release: 'a second wholly owned INSPIRE program is expected to enter the clinic and generate initial clinical data in 2H 2027'. Nothing newer found. 2027-12-31 is the correct window end for 2H 20"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "ad8dd17c49c4c939",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402184/0/en/bolt-biotherapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Same release: 'a second wholly owned INSPIRE program is expected to enter the clinic and generate initial clinical data in 2H 2027'. Nothing newer found. 2027-12-31 is the correct window end for 2H 20"
+   }
   },
   "readout_imvt_2027-12-31": {
    "checked": "2026-12-09",
@@ -1069,39 +1141,79 @@
    "note": "Q3 release: 'MRM-3379 BLOOM Phase 2 in fragile X syndrome (FXS) topline data expected in 2027.' 2026-11-10 AZURE-4 release gives no BLOOM change."
   },
   "readout_qure_2027-06-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395189/0/en/uniqure-announces-third-quarter-2026-financial-results-and-provides-company-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened uniQure Q3 release (GlobeNewswire, 2026-11-04): AMT-260 text '... expects to present updated results in the first half of 2027' present verbatim. uniQure news list newest item is this 2026-11-0"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "2cb2683ad0ca1596",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395189/0/en/uniqure-announces-third-quarter-2026-financial-results-and-provides-company-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Opened uniQure Q3 release (GlobeNewswire, 2026-11-04): AMT-260 text '... expects to present updated results in the first half of 2027' present verbatim. uniQure news list newest item is this 2026-11-0"
+   }
   },
   "readout_qure_2027-06-30-amt191": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395189/0/en/uniqure-announces-third-quarter-2026-financial-results-and-provides-company-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Same release: 'The Company expects to present updated results from the Phase I/II study in all dosing cohorts in the first half of 2027.' present verbatim; nothing newer."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "5c65fbdc8787b9d8",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395189/0/en/uniqure-announces-third-quarter-2026-financial-results-and-provides-company-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Same release: 'The Company expects to present updated results from the Phase I/II study in all dosing cohorts in the first half of 2027.' present verbatim; nothing newer."
+   }
   },
   "readout_upb_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399310/0/en/upstream-bio-reports-third-quarter-2026-financial-results-and-highlights-continued-progress.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Upstream Bio Q3 release (2026-11-10): VENTURE (Phase 2, COPD) 'Enrollment completion was announced in August 2026 and data from the study are expected in the second half of 2027.' Company IR li"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "bef1fa71b92fe14c",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399310/0/en/upstream-bio-reports-third-quarter-2026-financial-results-and-highlights-continued-progress.html",
+    "by": "red team 2026-11-17",
+    "note": "Opened Upstream Bio Q3 release (2026-11-10): VENTURE (Phase 2, COPD) 'Enrollment completion was announced in August 2026 and data from the study are expected in the second half of 2027.' Company IR li"
+   }
   },
   "readout_upb_2027-12-31-verekitug": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399310/0/en/upstream-bio-reports-third-quarter-2026-financial-results-and-highlights-continued-progress.html",
-   "by": "red team 2026-11-17",
-   "note": "Same release, VALOUR severe-asthma extension: 'Data from the study are expected in the second half of 2027.' present verbatim."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "13216fa0ae769eb4",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399310/0/en/upstream-bio-reports-third-quarter-2026-financial-results-and-highlights-continued-progress.html",
+    "by": "red team 2026-11-17",
+    "note": "Same release, VALOUR severe-asthma extension: 'Data from the study are expected in the second half of 2027.' present verbatim."
+   }
   },
   "readout_akba_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396286/37519/en/akebia-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Akebia Q3 release (GlobeNewswire, 2026-11-05): first patient dosed in Phase 2 open-label basket trial of ebribafusp alfa (C3G, LN, IgAN); 'Akebia expects to report initial data from this trial"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "21d925db076fded2",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396286/37519/en/akebia-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+    "by": "red team 2026-11-17",
+    "note": "Opened Akebia Q3 release (GlobeNewswire, 2026-11-05): first patient dosed in Phase 2 open-label basket trial of ebribafusp alfa (C3G, LN, IgAN); 'Akebia expects to report initial data from this trial"
+   }
   },
   "readout_asnd_2027-09-30": {
    "checked": "2026-11-17",
@@ -1139,11 +1251,19 @@
    }
   },
   "readout_klrs_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399359/0/en/kalaris-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Opened Kalaris Q3 release (GlobeNewswire, 2026-11-10): subtitle 'Preliminary data from the ongoing Phase 1b/2 study of TH103 in nAMD is now expected in 2H 2027' verbatim; delay tied to a pilot batch f"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "1dd75d739c9293bf",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399359/0/en/kalaris-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Opened Kalaris Q3 release (GlobeNewswire, 2026-11-10): subtitle 'Preliminary data from the ongoing Phase 1b/2 study of TH103 in nAMD is now expected in 2H 2027' verbatim; delay tied to a pilot batch f"
+   }
   },
   "readout_maia_2027-12-31": {
    "checked": "2026-11-17",
@@ -1218,46 +1338,94 @@
    "note": "Q3 release (2026-11-03) verbatim: 'Submitted initial Phase 1 monotherapy dose escalation data for presentation at the 68th American Society of Hematology Annual Meeting (Dec. 12-15, 2026).' Newer Arvi"
   },
   "readout_arvn_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394044/0/en/arvinas-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Arvinas Q3 release 2026-11-03 contains 'Share additional monotherapy data from the ongoing Phase 1 dose escalation clinical trial ... in patients with B- and T-cell lymphomas (mid-2027).' Newsroom thr"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "780c3f25f6f602e8",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394044/0/en/arvinas-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Arvinas Q3 release 2026-11-03 contains 'Share additional monotherapy data from the ongoing Phase 1 dose escalation clinical trial ... in patients with B- and T-cell lymphomas (mid-2027).' Newsroom thr"
+   }
   },
   "readout_arvn_2027-12-31-arv393": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394044/0/en/arvinas-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Q3 release 2026-11-03: 'Share initial data from the combination cohort with glofitamab in patients with DLBCL ... in the ongoing Phase 1 clinical trial (mid-2027).' No newer change through 2026-11-11"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "2a66b8332f58e409",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394044/0/en/arvinas-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Q3 release 2026-11-03: 'Share initial data from the combination cohort with glofitamab in patients with DLBCL ... in the ongoing Phase 1 clinical trial (mid-2027).' No newer change through 2026-11-11"
+   }
   },
   "readout_arvn_2027-06-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394044/0/en/arvinas-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Q3 release 2026-11-03: 'Share initial data from the Phase 1 clinical trial in healthy volunteers ... in muscle (1H 2027).' under ARV-027. Note row dp is 'year' while d=2027-06-30 is a half-year window"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "d2d0694c41397102",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394044/0/en/arvinas-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Q3 release 2026-11-03: 'Share initial data from the Phase 1 clinical trial in healthy volunteers ... in muscle (1H 2027).' under ARV-027. Note row dp is 'year' while d=2027-06-30 is a half-year window"
+   }
   },
   "readout_arvn_2027-12-31-arv6723": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394044/0/en/arvinas-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Q3 release 2026-11-03 verbatim under ARV-6723: 'Present initial monotherapy data from the Phase 1 clinical trial (2H 2027).' Nothing newer."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "38276fbe56c7e683",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394044/0/en/arvinas-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Q3 release 2026-11-03 verbatim under ARV-6723: 'Present initial monotherapy data from the Phase 1 clinical trial (2H 2027).' Nothing newer."
+   }
   },
   "readout_sndx_2026-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3393699/0/en/syndax-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Syndax Q3 release 2026-11-02 verbatim: MF proof-of-principle trial of revumenib 'expected to initiate in the fourth quarter of 2026' 'with initial clinical data expected in the second half of 2027'. N"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "099d15735fdb8cd5",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/02/3393699/0/en/syndax-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Syndax Q3 release 2026-11-02 verbatim: MF proof-of-principle trial of revumenib 'expected to initiate in the fourth quarter of 2026' 'with initial clinical data expected in the second half of 2027'. N"
+   }
   },
   "readout_sndx_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3393699/0/en/syndax-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Q3 release 2026-11-02: 'The Company expects topline data from the Phase 2 trial of axatilimab in combination with ruxolitinib to be presented at a medical meeting in the first quarter of 2027.' The 11"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "93c8bbfc701a79f1",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/02/3393699/0/en/syndax-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Q3 release 2026-11-02: 'The Company expects topline data from the Phase 2 trial of axatilimab in combination with ruxolitinib to be presented at a medical meeting in the first quarter of 2027.' The 11"
+   }
   },
   "readout_sndx_2028-12-31": {
    "checked": "2026-11-17",
@@ -1303,25 +1471,49 @@
    "note": "Enanta 2026-11-16 release verbatim: 'Topline data from the Phase 2b portion of RESOLVE are expected in 2027.' Nothing newer."
   },
   "readout_rnac_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396234/0/en/cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Cartesian Q3 release 2026-11-05: headline 'Phase 3 AURORA trial ... advances towards data readout expected in 1Q27' and CEO 'With Phase 3 AURORA data expected in the first quarter of 2027'. Searches o"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "4675978e6e27bee3",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396234/0/en/cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Cartesian Q3 release 2026-11-05: headline 'Phase 3 AURORA trial ... advances towards data readout expected in 1Q27' and CEO 'With Phase 3 AURORA data expected in the first quarter of 2027'. Searches o"
+   }
   },
   "readout_rnac_2027-06-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396234/0/en/cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Cartesian Q3 release 2026-11-05 verbatim heading: 'Phase 2 TRITON Trial in Myositis Remains on Track with Data from Subset of Patients Expected in 1H27'. CEO quote in same release says only 'expected"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "45a172c1df81735f",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396234/0/en/cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Cartesian Q3 release 2026-11-05 verbatim heading: 'Phase 2 TRITON Trial in Myositis Remains on Track with Data from Subset of Patients Expected in 1H27'. CEO quote in same release says only 'expected"
+   }
   },
   "readout_rnac_2027-06-30-descartes0": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396234/0/en/cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Cartesian Q3 release 2026-11-05: HELIOS heading '... Continues to Progress with Data Expected in 1H27'. No newer release found."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "a8af4c2e862a1f31",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396234/0/en/cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Cartesian Q3 release 2026-11-05: HELIOS heading '... Continues to Progress with Data Expected in 1H27'. No newer release found."
+   }
   },
   "readout_agio_2026-12-15": {
    "checked": "2026-11-17",
@@ -1346,11 +1538,19 @@
    "sig": "3aa8a4b2d72938f0"
   },
   "readout_akts_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401509/0/en/aktis-oncology-reports-third-quarter-financial-results-and-highlights-clinical-trial-progress.html",
-   "by": "red team 2026-11-17",
-   "note": "Aktis Q3 release (GNW 2026-11-12) verbatim: 'Expect preliminary data from the ongoing Phase 1b BActinium-1 trial in 2027.' Nothing newer found."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "c84ab1cd4a0e6b3a",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401509/0/en/aktis-oncology-reports-third-quarter-financial-results-and-highlights-clinical-trial-progress.html",
+    "by": "red team 2026-11-17",
+    "note": "Aktis Q3 release (GNW 2026-11-12) verbatim: 'Expect preliminary data from the ongoing Phase 1b BActinium-1 trial in 2027.' Nothing newer found."
+   }
   },
   "readout_cgem_2026-12-31": {
    "checked": "2026-12-22",
@@ -1453,11 +1653,19 @@
    "note": "Same Vir 2026-11-08 sentence covers ECLIPSE 3: 'data expected in the first quarter of 2027'. Nothing newer found."
   },
   "readout_avir_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398942/0/en/atea-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Atea Q3 release (GNW 2026-11-09 16:05 ET) verbatim: 'Topline results from C-FORWARD, Atea’s Phase 3 trial in patients with HCV outside of North America, are anticipated in early 2027.' Headline also '"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "c01441381f141170",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398942/0/en/atea-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Atea Q3 release (GNW 2026-11-09 16:05 ET) verbatim: 'Topline results from C-FORWARD, Atea’s Phase 3 trial in patients with HCV outside of North America, are anticipated in early 2027.' Headline also '"
+   }
   },
   "readout_cogt_2026-12-15": {
    "checked": "2026-12-08",
@@ -1474,11 +1682,19 @@
    }
   },
   "readout_dyn_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396308/0/en/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Dyne Q3 release (GNW 2026-11-05) verbatim: 'Topline data from the ACHIEVE REC are planned for Q1 2027.' (to support potential BLA for Accelerated Approval in Q3 2027). Dyne IR newsroom would not load;"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "2c53905203dbd0cc",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396308/0/en/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
+    "by": "red team 2026-11-17",
+    "note": "Dyne Q3 release (GNW 2026-11-05) verbatim: 'Topline data from the ACHIEVE REC are planned for Q1 2027.' (to support potential BLA for Accelerated Approval in Q3 2027). Dyne IR newsroom would not load;"
+   }
   },
   "readout_ions_2027-12-31": {
    "checked": "2026-11-17",
@@ -1488,11 +1704,19 @@
    "note": "Ionis Q3 release (BW 2026-11-09) verbatim: 'Completed enrollment in the Phase 3 REVEAL study, with data expected in the second half of 2027'. Ionis newsroom newer items (11-10 conferences, 11-12 donid"
   },
   "readout_krro_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396271/0/en/korro-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Korro Q3 release (GNW 2026-11-05) 'Anticipated Milestones over the next 12 months': 'KRRO-121: report interim data from ANCHOR in the second half of 2027'; also 'Anticipate reporting interim data in t"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "ef3be93749c52736",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396271/0/en/korro-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Korro Q3 release (GNW 2026-11-05) 'Anticipated Milestones over the next 12 months': 'KRRO-121: report interim data from ANCHOR in the second half of 2027'; also 'Anticipate reporting interim data in t"
+   }
   },
   "readout_mane_2027-06-30": {
    "checked": "2026-11-17",
@@ -1509,11 +1733,19 @@
    "note": "Satellos Q3 release (GNW 2026-11-12) verbatim: 'Topline data from BASECAMP's 12-week placebo-controlled period are expected in the first quarter of 2027.' CEO: 'which we expect in the first quarter of"
   },
   "readout_phvs_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401374/0/en/pharvaris-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Pharvaris Q3 release (GNW 2026-11-12) verbatim: 'Pharvaris expects to announce topline data from part 1 of CREAATE in the first quarter of 2027.' Highlights: 'expected in 1Q2027'. Pharvaris IR newsroo"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "062d3f102df9e93a",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401374/0/en/pharvaris-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Pharvaris Q3 release (GNW 2026-11-12) verbatim: 'Pharvaris expects to announce topline data from part 1 of CREAATE in the first quarter of 2027.' Highlights: 'expected in 1Q2027'. Pharvaris IR newsroo"
+   }
   },
   "readout_rgnx_2026-12-31": {
    "checked": "2026-12-08",
@@ -1531,11 +1763,19 @@
    "sig": "1f859916f171bd53"
   },
   "readout_trxb_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/13/3402951/0/en/trexbio-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "TRexBio Q3 release (GNW 2026-11-13) verbatim: '...topline Phase 1b data in atopic dermatitis expected in mid-2027' and 'Topline data are expected in mid-2027.' Published as year 2027 (loosest bucket)."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "d8a964658d2f5a23",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/13/3402951/0/en/trexbio-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
+    "by": "red team 2026-11-17",
+    "note": "TRexBio Q3 release (GNW 2026-11-13) verbatim: '...topline Phase 1b data in atopic dermatitis expected in mid-2027' and 'Topline data are expected in mid-2027.' Published as year 2027 (loosest bucket)."
+   }
   },
   "readout_cort_2027-12-31": {
    "checked": "2026-11-17",
@@ -1615,25 +1855,49 @@
    }
   },
   "readout_avln_2027-12-31": {
-   "checked": "2026-11-17",
-   "verdict": "FIXED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/12/3401531/0/en/avalyn-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Quote verbatim in the forward-looking statements of Avalyn's Q3 release (11-12); body also says MIST results 'are anticipated in the second half of 2027'. Date 2027-12-31 is right, but dp is 'year' wh"
-  },
-  "readout_avln_2027-12-31-ap02": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401531/0/en/avalyn-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "'Results from the AURA study of AP02, a global Phase 2 clinical trial in patients with IPF, are anticipated in late 2027.' verbatim in Avalyn Q3 release (11-12). 'late 2027' -> year 2027-12-31 accepta"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "cf1c5a582e49b55a",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "FIXED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401531/0/en/avalyn-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
+    "by": "red team 2026-11-17",
+    "note": "Quote verbatim in the forward-looking statements of Avalyn's Q3 release (11-12); body also says MIST results 'are anticipated in the second half of 2027'. Date 2027-12-31 is right, but dp is 'year' wh"
+   }
+  },
+  "readout_avln_2027-12-31-ap02": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/12/3401531/0/en/avalyn-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "ff3189121bb6bd75",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401531/0/en/avalyn-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
+    "by": "red team 2026-11-17",
+    "note": "'Results from the AURA study of AP02, a global Phase 2 clinical trial in patients with IPF, are anticipated in late 2027.' verbatim in Avalyn Q3 release (11-12). 'late 2027' -> year 2027-12-31 accepta"
+   }
   },
   "readout_avln_2027-12-31-ap03": {
-   "checked": "2026-11-17",
-   "verdict": "FIXED",
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401531/0/en/avalyn-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "'Results from the Phase 1 healthy volunteer study of AP03 are anticipated in the second half of 2027.' verbatim (Avalyn Q3, 11-12). Date right but dp 'year' should be 'half' (row's own precision field"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "b602c2ebcd97a994",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "FIXED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401531/0/en/avalyn-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
+    "by": "red team 2026-11-17",
+    "note": "'Results from the Phase 1 healthy volunteer study of AP03 are anticipated in the second half of 2027.' verbatim (Avalyn Q3, 11-12). Date right but dp 'year' should be 'half' (row's own precision field"
+   }
   },
   "readout_kpti_2026-12-13": {
    "checked": "2026-11-17",
@@ -1702,11 +1966,19 @@
    }
   },
   "readout_cmpx_2027-12-31": {
-   "checked": "2026-11-17",
-   "verdict": "FIXED",
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398382/0/en/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-17",
-   "note": "'Initial data from the first stage of the study are expected in the second half of 2027.' verbatim (Compass Q3, 11-09). Date right; dp 'year' should be 'half' (row's own precision field says half). No"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "be8c1d835cd0da41",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "FIXED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398382/0/en/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-17",
+    "note": "'Initial data from the first stage of the study are expected in the second half of 2027.' verbatim (Compass Q3, 11-09). Date right; dp 'year' should be 'half' (row's own precision field says half). No"
+   }
   },
   "readout_irla_2028-03-31": {
    "checked": "2026-11-17",
@@ -1723,25 +1995,49 @@
    "note": "IRulya Q3 (11-13): 'plans to initiate a Phase 2 study of LAM-001 in SAPH in the fourth quarter of 2026, with data anticipated in the fourth quarter of 2028.' Trial not yet started per release. No newe"
   },
   "readout_ocgn_2026-09-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395173/0/en/ocugen-provides-business-update-with-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-17",
-   "note": "'Top-line data from the 140-patient Phase 3 liMeliGhT trial are expected in the first quarter of 2027' verbatim (Ocugen Q3, 11-04). Searches found no newer Ocugen data/timing release (only conference-"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "7e37f3ea5a719dbe",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395173/0/en/ocugen-provides-business-update-with-third-quarter-2026-financial-results.html",
+    "by": "red team 2026-11-17",
+    "note": "'Top-line data from the 140-patient Phase 3 liMeliGhT trial are expected in the first quarter of 2027' verbatim (Ocugen Q3, 11-04). Searches found no newer Ocugen data/timing release (only conference-"
+   }
   },
   "readout_ocgn_2027-06-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395173/0/en/ocugen-provides-business-update-with-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-17",
-   "note": "'Topline data from the Phase 2/3 pivotal confirmatory trial (N=63 subjects) are anticipated in the second quarter of 2027' verbatim (Ocugen Q3, 11-04). No newer release changes it."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "edab4c0b0b71a876",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395173/0/en/ocugen-provides-business-update-with-third-quarter-2026-financial-results.html",
+    "by": "red team 2026-11-17",
+    "note": "'Topline data from the Phase 2/3 pivotal confirmatory trial (N=63 subjects) are anticipated in the second quarter of 2027' verbatim (Ocugen Q3, 11-04). No newer release changes it."
+   }
   },
   "readout_syre_2027-09-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394730/0/en/spyre-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Spyre Q3 (11-03): 'topline induction results for three potential best-in-indication combinations, which are expected in Q3 2027'; CEO: 'we plan to deliver topline data in Q3 2027'. Later releases (11-"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "f58085d7bca97b4e",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394730/0/en/spyre-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Spyre Q3 (11-03): 'topline induction results for three potential best-in-indication combinations, which are expected in Q3 2027'; CEO: 'we plan to deliver topline data in Q3 2027'. Later releases (11-"
+   }
   },
   "readout_syre_2028-12-31": {
    "checked": "2026-11-17",
@@ -1788,11 +2084,19 @@
    "note": "Reported Dec 9"
   },
   "readout_crbp_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399418/0/en/corbus-pharmaceuticals-reports-q3-2026-financial-results-and-provides-a-corporate-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Corbus Q3 (11-10): 'Anticipate reporting sutantatug envedotin plus Keytruda® combination data in first-line (1L) OPSCC in Q1 2027' verbatim. Newer 11-16 release is CRB-913 CANYON-1 only."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "ce63c2e80aeb21b1",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399418/0/en/corbus-pharmaceuticals-reports-q3-2026-financial-results-and-provides-a-corporate-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Corbus Q3 (11-10): 'Anticipate reporting sutantatug envedotin plus Keytruda® combination data in first-line (1L) OPSCC in Q1 2027' verbatim. Newer 11-16 release is CRB-913 CANYON-1 only."
+   }
   },
   "readout_eypt_2027-12-31": {
    "checked": "2026-11-17",
@@ -1802,11 +2106,19 @@
    "note": "EyePoint Q3 (11-12): 'Topline data for both DME trials are anticipated early in the fourth quarter of 2027.' Consistent with 10-19 strategic prioritization ('fourth quarter of 2027'). Wet AMD program"
   },
   "readout_iova_2027-06-30": {
-   "checked": "2026-11-17",
-   "verdict": "FIXED",
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396260/0/en/iovance-biotherapeutics-reports-record-third-quarter-2026-revenue-of-122m-business-achievements-and-corporate-updates.html",
-   "by": "red team 2026-11-17",
-   "note": "'Confirmed clinical activity in both CSCC and MCC was observed, and initial results are expected in 1H27.' verbatim (Iovance Q3, 11-05). d=2027-06-30 with dp='year' is internally inconsistent (would d"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "a7fff3ec779cee2f",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "FIXED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396260/0/en/iovance-biotherapeutics-reports-record-third-quarter-2026-revenue-of-122m-business-achievements-and-corporate-updates.html",
+    "by": "red team 2026-11-17",
+    "note": "'Confirmed clinical activity in both CSCC and MCC was observed, and initial results are expected in 1H27.' verbatim (Iovance Q3, 11-05). d=2027-06-30 with dp='year' is internally inconsistent (would d"
+   }
   },
   "readout_kytx_2026-12-15": {
    "checked": "2026-12-08",
@@ -1837,53 +2149,109 @@
    "note": "MetaVia 11-17 release subtitle 'Full Data from Parts 3A and 3B Expected in First Quarter of 2027'; body 'reporting the full data from Parts 3A and 3B in the first quarter of 2027'. Newest MTVA release"
   },
   "readout_pmn_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402215/0/en/promis-neurosciences-announces-third-quarter-2026-financial-results-and-reaffirms-first-quarter-2027-topline-data-timing.html",
-   "by": "red team 2026-11-17",
-   "note": "ProMIS Q3 (11-12): 'remains on track for unblinded 12-month topline data in the first quarter of 2027' verbatim. No newer release found."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "b504649ae4a724b1",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402215/0/en/promis-neurosciences-announces-third-quarter-2026-financial-results-and-reaffirms-first-quarter-2027-topline-data-timing.html",
+    "by": "red team 2026-11-17",
+    "note": "ProMIS Q3 (11-12): 'remains on track for unblinded 12-month topline data in the first quarter of 2027' verbatim. No newer release found."
+   }
   },
   "readout_scyx_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396422/0/en/scynexis-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-17",
-   "note": "SCYNEXIS Q3 (11-05): 'remains on track to initiate its Phase 2 proof-of-concept study of SCY-770 in ADPKD patients in Q4 2026, with an anticipated interim analysis in Q4 2027.' No newer release found."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "f80845554a18ee16",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396422/0/en/scynexis-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-17",
+    "note": "SCYNEXIS Q3 (11-05): 'remains on track to initiate its Phase 2 proof-of-concept study of SCY-770 in ADPKD patients in Q4 2026, with an anticipated interim analysis in Q4 2027.' No newer release found."
+   }
   },
   "readout_tsha_2027-06-30": {
-   "checked": "2026-11-17",
-   "verdict": "FIXED",
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401459/0/en/taysha-gene-therapies-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Taysha Q3 (11-12) summary line contains quote verbatim; milestones: 'expected in the first half of 2027'. d=2027-06-30 with dp='year' is inconsistent (displays as 2027); dp should be 'half'. No newer"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "72f257c7c0818af3",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "FIXED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401459/0/en/taysha-gene-therapies-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Taysha Q3 (11-12) summary line contains quote verbatim; milestones: 'expected in the first half of 2027'. d=2027-06-30 with dp='year' is inconsistent (displays as 2027); dp should be 'half'. No newer"
+   }
   },
   "readout_axsm_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3392981/33090/en/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Re-opened Axsome Q3 release (GNW 2026-11-02): 'The Company anticipates topline results from the SUMMIT Phase 3 trial in the second half of 2027.' verbatim in AXS-05 smoking cessation section. No newer"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "9c1b79d798b8d3dc",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/02/3392981/33090/en/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Re-opened Axsome Q3 release (GNW 2026-11-02): 'The Company anticipates topline results from the SUMMIT Phase 3 trial in the second half of 2027.' verbatim in AXS-05 smoking cessation section. No newer"
+   }
   },
   "readout_axsm_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3392981/33090/en/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Axsome Q3 release 2026-11-02, ENGAGE (solriamfetol, binge eating disorder): 'Target enrollment in the trial has been reached, and the Company anticipates topline results in the first quarter of 2027.'"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "b389e1cde1f5e87a",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/02/3392981/33090/en/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Axsome Q3 release 2026-11-02, ENGAGE (solriamfetol, binge eating disorder): 'Target enrollment in the trial has been reached, and the Company anticipates topline results in the first quarter of 2027.'"
+   }
   },
   "readout_axsm_2027-12-31-solriamfet": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3392981/33090/en/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Axsome Q3 release 2026-11-02, FOCUS-2/FOCUS-3 (solriamfetol ADHD children/adolescents): 'The Company anticipates topline results from both studies in the second half of 2027.' verbatim. dp 'year' vs p"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "98bb3b7339fb053a",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/02/3392981/33090/en/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Axsome Q3 release 2026-11-02, FOCUS-2/FOCUS-3 (solriamfetol ADHD children/adolescents): 'The Company anticipates topline results from both studies in the second half of 2027.' verbatim. dp 'year' vs p"
+   }
   },
   "readout_axsm_2027-12-31-solriamfet-2": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3392981/33090/en/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Axsome Q3 release 2026-11-02, SUSTAIN (solriamfetol shift work disorder): 'The Company anticipates topline results from SUSTAIN in the second half of 2027.' verbatim. dp 'year' vs precision 'half' (d"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "5f781d0dc42fcbd7",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/02/3392981/33090/en/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Axsome Q3 release 2026-11-02, SUSTAIN (solriamfetol shift work disorder): 'The Company anticipates topline results from SUSTAIN in the second half of 2027.' verbatim. dp 'year' vs precision 'half' (d"
+   }
   },
   "readout_hrmy_2027-03-31": {
    "checked": "2026-12-24",
@@ -1995,11 +2363,19 @@
    }
   },
   "readout_sttk_2026-09-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396386/0/en/shattuck-labs-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Shattuck Q3 release GNW 2026-11-05: 'Shattuck expects to initiate a Phase 1 healthy volunteer clinical trial of SL-846 and report initial data in 2027.' verbatim. Later STTK items found are only induc"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "324a082d5a9d292c",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396386/0/en/shattuck-labs-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
+    "by": "red team 2026-11-17",
+    "note": "Shattuck Q3 release GNW 2026-11-05: 'Shattuck expects to initiate a Phase 1 healthy volunteer clinical trial of SL-846 and report initial data in 2027.' verbatim. Later STTK items found are only induc"
+   }
   },
   "readout_sttk_2028-06-30": {
    "checked": "2026-11-17",
@@ -2037,18 +2413,34 @@
    "note": "Arcutis Q3 release 2026-11-04: '...expects to report results, as well as a decision on program advancement, in the first quarter of 2027.' verbatim (HS proof-of-concept). No newer release."
   },
   "readout_fdmt_2027-06-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402186/0/en/4dmt-reports-third-quarter-2026-financial-results-operational-highlights-and-expected-upcoming-milestones.html",
-   "by": "red team 2026-11-17",
-   "note": "4DMT Q3 release GNW 2026-11-12: 'topline data for 4FRONT-1 and 4FRONT-2 expected in Q2 2027 and H2 2027, respectively'; body: 4FRONT-1 'randomization completed (N=523) in March 2026; topline data expe"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "80b134b46a713025",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402186/0/en/4dmt-reports-third-quarter-2026-financial-results-operational-highlights-and-expected-upcoming-milestones.html",
+    "by": "red team 2026-11-17",
+    "note": "4DMT Q3 release GNW 2026-11-12: 'topline data for 4FRONT-1 and 4FRONT-2 expected in Q2 2027 and H2 2027, respectively'; body: 4FRONT-1 'randomization completed (N=523) in March 2026; topline data expe"
+   }
   },
   "readout_fdmt_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402186/0/en/4dmt-reports-third-quarter-2026-financial-results-operational-highlights-and-expected-upcoming-milestones.html",
-   "by": "red team 2026-11-17",
-   "note": "4DMT Q3 release 2026-11-12, body: 4FRONT-2 'randomization completed (N=531) in August 2026; topline data expected in H2 2027'. No newer release."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "30bb7cc2c81d79f7",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402186/0/en/4dmt-reports-third-quarter-2026-financial-results-operational-highlights-and-expected-upcoming-milestones.html",
+    "by": "red team 2026-11-17",
+    "note": "4DMT Q3 release 2026-11-12, body: 4FRONT-2 'randomization completed (N=531) in August 2026; topline data expected in H2 2027'. No newer release."
+   }
   },
   "readout_kymr_2026-12-31": {
    "checked": "2026-11-17",
@@ -2080,18 +2472,34 @@
    "note": "Vaxcyte Q3 release 2026-11-04: 'Announce topline data from the Phase 1 study in adults in the second half of 2027.' verbatim (VAX-A1). No newer release."
   },
   "readout_tars_2027-06-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394778/0/en/tarsus-reports-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-17",
-   "note": "Tarsus Q3 release GNW 2026-11-03: TP-04 Kore Phase 2 'topline data expected in the first half of 2027'. Later Tarsus items found are investor-conference notices only."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "5b46b0047874abf5",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394778/0/en/tarsus-reports-third-quarter-2026-financial-results.html",
+    "by": "red team 2026-11-17",
+    "note": "Tarsus Q3 release GNW 2026-11-03: TP-04 Kore Phase 2 'topline data expected in the first half of 2027'. Later Tarsus items found are investor-conference notices only."
+   }
   },
   "readout_tars_2027-06-30-tp05": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394778/0/en/tarsus-reports-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-17",
-   "note": "Tarsus Q3 release 2026-11-03: 'Topline results are expected in the first half of 2027 and are anticipated to support a Phase 3-ready package.' verbatim (TP-05 Calliope). No newer release."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "67a241b272507889",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394778/0/en/tarsus-reports-third-quarter-2026-financial-results.html",
+    "by": "red team 2026-11-17",
+    "note": "Tarsus Q3 release 2026-11-03: 'Topline results are expected in the first half of 2027 and are anticipated to support a Phase 3-ready package.' verbatim (TP-05 Calliope). No newer release."
+   }
   },
   "readout_xene_2026-12-31": {
    "checked": "2026-12-09",
@@ -2132,11 +2540,19 @@
    "note": "Dec 9 2026 07:00 ET company release: poster Date: Sunday, December 13, 2026 at 6:00-8:00 PM CST; no data in the release."
   },
   "readout_guts_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402200/0/en/fractyl-health-reports-third-quarter-2026-financial-results-and-business-updates.html",
-   "by": "red team 2026-11-17",
-   "note": "Fractyl Q3 release GNW 2026-11-12: 'Q1 2027: Anticipated topline 12-month data from the REMAIN-1 Pivotal Cohort, including the second co-primary endpoint.' verbatim. Six-month data were reported Oct 2"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "c23044b207dda218",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402200/0/en/fractyl-health-reports-third-quarter-2026-financial-results-and-business-updates.html",
+    "by": "red team 2026-11-17",
+    "note": "Fractyl Q3 release GNW 2026-11-12: 'Q1 2027: Anticipated topline 12-month data from the REMAIN-1 Pivotal Cohort, including the second co-primary endpoint.' verbatim. Six-month data were reported Oct 2"
+   }
   },
   "readout_ipsc_2026-12-31": {
    "checked": "2026-11-17",
@@ -2153,11 +2569,19 @@
    "note": "LeonaBio GNW 2026-11-16 headline: 'On Track to Complete Enrollment of Phase 3 ELAINE-3 Clinical Trial of Lasofoxifene in 4Q 2026 with Topline Data Expected in 2H 2027'. Topline timing appears only in"
   },
   "readout_mdgl_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394036/0/en/madrigal-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-updates.html",
-   "by": "red team 2026-11-17",
-   "note": "Madrigal Q3 release GNW 2026-11-03: 'MAESTRO NASH OUTCOMES on track, data expected late 2027.' Later Madrigal releases (AASLD real-world data; investor conferences) do not change it."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "839522ecb7edf911",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/03/3394036/0/en/madrigal-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-updates.html",
+    "by": "red team 2026-11-17",
+    "note": "Madrigal Q3 release GNW 2026-11-03: 'MAESTRO NASH OUTCOMES on track, data expected late 2027.' Later Madrigal releases (AASLD real-world data; investor conferences) do not change it."
+   }
   },
   "readout_ntla_2026-11-18": {
    "checked": "2026-11-17",
@@ -2252,25 +2676,49 @@
    "note": "Nov 13 Q3 release: initial results from Phase 1/2 of ordastobart in perioperative NSCLC 'in mid-2027' verbatim. Nothing newer."
   },
   "readout_bmea_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3400208/0/en/biomea-fusion-reports-third-quarter-2026-financial-results-and-corporate-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Re-opened Biomea Nov 10 Q3 release: 'Primary endpoint data evaluating HbA1c reduction at Week 26 are expected in the first quarter of 2027. (COVALENT-211)' verbatim. Only later Biomea release is Nov 1"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "eb7e5caee3c95b43",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/10/3400208/0/en/biomea-fusion-reports-third-quarter-2026-financial-results-and-corporate-highlights.html",
+    "by": "red team 2026-11-17",
+    "note": "Re-opened Biomea Nov 10 Q3 release: 'Primary endpoint data evaluating HbA1c reduction at Week 26 are expected in the first quarter of 2027. (COVALENT-211)' verbatim. Only later Biomea release is Nov 1"
+   }
   },
   "readout_bmea_2027-06-30": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3400208/0/en/biomea-fusion-reports-third-quarter-2026-financial-results-and-corporate-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Re-opened Biomea Nov 10 Q3 release: 'Primary endpoint data evaluating HbA1c reduction at Week 26 are expected in the second quarter of 2027. (COVALENT-212)' verbatim. Only later Biomea release is Nov"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "6f40d1ffa1bede61",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/10/3400208/0/en/biomea-fusion-reports-third-quarter-2026-financial-results-and-corporate-highlights.html",
+    "by": "red team 2026-11-17",
+    "note": "Re-opened Biomea Nov 10 Q3 release: 'Primary endpoint data evaluating HbA1c reduction at Week 26 are expected in the second quarter of 2027. (COVALENT-212)' verbatim. Only later Biomea release is Nov"
+   }
   },
   "readout_bmea_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3400208/0/en/biomea-fusion-reports-third-quarter-2026-financial-results-and-corporate-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Re-opened Biomea Nov 10 Q3 release: 'Topline data is anticipated at the end of 2027. (OPAL)' verbatim. Only later Biomea release is Nov 12 investor-conference notice; no timing change."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "6128ec951bb58953",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/10/3400208/0/en/biomea-fusion-reports-third-quarter-2026-financial-results-and-corporate-highlights.html",
+    "by": "red team 2026-11-17",
+    "note": "Re-opened Biomea Nov 10 Q3 release: 'Topline data is anticipated at the end of 2027. (OPAL)' verbatim. Only later Biomea release is Nov 12 investor-conference notice; no timing change."
+   }
   },
   "readout_oncy_2026-12-31": {
    "checked": "2026-12-18",
@@ -2415,18 +2863,34 @@
    "sig": "dfbc3d4c506b7194"
   },
   "readout_tngx_2027-01-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398261/0/en/tango-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Tango Nov 9 Q3 release: 'Disclose vopimetostat lung cancer monotherapy data in January 2027' verbatim. No newer Tango release."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "990aa8f9e55b044f",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398261/0/en/tango-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-highlights.html",
+    "by": "red team 2026-11-17",
+    "note": "Tango Nov 9 Q3 release: 'Disclose vopimetostat lung cancer monotherapy data in January 2027' verbatim. No newer Tango release."
+   }
   },
   "readout_tngx_2027-01-31-tng456": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398261/0/en/tango-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-highlights.html",
-   "by": "red team 2026-11-17",
-   "note": "Nov 9 release: 'Disclose TNG456 data in lung cancer, glioblastoma and other cancers in January 2027' verbatim."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "6b02cbf97c916799",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398261/0/en/tango-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-highlights.html",
+    "by": "red team 2026-11-17",
+    "note": "Nov 9 release: 'Disclose TNG456 data in lung cancer, glioblastoma and other cancers in January 2027' verbatim."
+   }
   },
   "readout_adag_2027-06-30": {
    "checked": "2026-11-17",
@@ -2436,18 +2900,34 @@
    "note": "Adagene EX-99.1 (Nov 9): 'initial results expected in 1H 2027 to inform dose regimen for the Phase 3 trial' verbatim. Newer Nov 17 City of Hope/Adagene release is a separate ivonescimab + muzastotug P"
   },
   "readout_anl_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1944552/000121390026097850/ea030480101ex99-1.htm",
-   "by": "red team 2026-11-17",
-   "note": "ANL EX-99.1 (Sep 8): 'remain on track to report full Phase Ia data in the second half of 2027.' Newer: Oct 27 release sets an ENA oral (Thu Nov 19, 8:00 a.m. CET) with translational and EGFR-combinati"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "320654e03c5812ed",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/1944552/000121390026097850/ea030480101ex99-1.htm",
+    "by": "red team 2026-11-17",
+    "note": "ANL EX-99.1 (Sep 8): 'remain on track to report full Phase Ia data in the second half of 2027.' Newer: Oct 27 release sets an ENA oral (Thu Nov 19, 8:00 a.m. CET) with translational and EGFR-combinati"
+   }
   },
   "readout_cgtx_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396155/0/en/cognition-therapeutics-reports-financial-results-for-the-third-quarter-2026-and-provides-business-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Cognition Nov 5 Q3 release: 'Top-line results from START are anticipated in the second half of 2027' verbatim. Nov 17 CTAD release is about p-Tau217 screening in the ongoing START study; no timing cha"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "424030506b38e7c4",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396155/0/en/cognition-therapeutics-reports-financial-results-for-the-third-quarter-2026-and-provides-business-update.html",
+    "by": "red team 2026-11-17",
+    "note": "Cognition Nov 5 Q3 release: 'Top-line results from START are anticipated in the second half of 2027' verbatim. Nov 17 CTAD release is about p-Tau217 screening in the ongoing START study; no timing cha"
+   }
   },
   "readout_cris_2026-12-31": {
    "checked": "2026-12-08",
@@ -2501,11 +2981,19 @@
    "note": "Ocular Nov 9 Q3 release: SOL-R primary endpoint moved from Week 56 to Week 40; 'topline results on track for 1Q 2028 after key secondary endpoints are evaluated.' Only later OCUL release is an inducem"
   },
   "readout_qncx_2027-03-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/13/3402546/0/en/irulya-therapeutics-provides-corporate-update-and-reports-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-17",
-   "note": "IRulya Therapeutics Nov 13 Q3 release: 'The Phase 2 trial of LAM-001 in BOS is fully enrolled, with data anticipated in the first quarter of 2027.' verbatim. Date OK. TICKER IS STALE: Quince Therapeut"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "a98288c5ddbd3de5",
+   "prior": {
+    "checked": "2026-11-17",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/13/3402546/0/en/irulya-therapeutics-provides-corporate-update-and-reports-third-quarter-2026-financial-results.html",
+    "by": "red team 2026-11-17",
+    "note": "IRulya Therapeutics Nov 13 Q3 release: 'The Phase 2 trial of LAM-001 in BOS is fully enrolled, with data anticipated in the first quarter of 2027.' verbatim. Date OK. TICKER IS STALE: Quince Therapeut"
+   }
   },
   "readout_srrk_2027-12-31": {
    "checked": "2026-11-17",
@@ -2733,18 +3221,34 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_allo_2027-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3397016/0/en/allogene-therapeutics-reports-third-quarter-2026-financial-results-and-business-update.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "c0cae09bc0cfaf9b",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/05/3397016/0/en/allogene-therapeutics-reports-third-quarter-2026-financial-results-and-business-update.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_allo_2027-12-31-allo329": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398329/0/en/allogene-therapeutics-reports-first-clinical-data-from-phase-1-resolution-study-of-allo-329-in-autoimmune-disease.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "f73b5c0a80cce8c3",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398329/0/en/allogene-therapeutics-reports-first-clinical-data-from-phase-1-resolution-study-of-allo-329-in-autoimmune-disease.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_alms_2026-12-31": {
    "checked": "2026-12-09",
@@ -2833,11 +3337,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_aura_2027-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398237/0/en/aura-biosciences-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "8cbcf3931d13ce46",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398237/0/en/aura-biosciences-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_autl_2026-12-31": {
    "checked": "2026-12-10",
@@ -2875,18 +3387,34 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_avbp_2027-06-30": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398921/0/en/arrivent-biopharma-reports-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "3a2e4f8079baae3c",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398921/0/en/arrivent-biopharma-reports-third-quarter-2026-financial-results.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_avbp_2027-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398921/0/en/arrivent-biopharma-reports-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "06b346d8dad040b0",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398921/0/en/arrivent-biopharma-reports-third-quarter-2026-financial-results.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_bcrx_2027-09-30": {
    "checked": "2026-12-16",
@@ -2911,11 +3439,19 @@
    }
   },
   "readout_beam_2027-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399328/0/en/beam-therapeutics-announces-positive-topline-pivotal-data-from-beacon-phase-1-2-trial-of-risto-cel-in-patients-with-sickle-cell-disease.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "9b1bfb7fd2cb0cdb",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399328/0/en/beam-therapeutics-announces-positive-topline-pivotal-data-from-beacon-phase-1-2-trial-of-risto-cel-in-patients-with-sickle-cell-disease.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_biib_2026-12-15-litifilima": {
    "checked": "2026-12-02",
@@ -2983,18 +3519,34 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_cccc_2027-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396251/0/en/c4-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "c68efca21a61e812",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396251/0/en/c4-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_cccc_2027-12-31-cemsidomid": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396251/0/en/c4-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "0c917b2a892eab2f",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/05/3396251/0/en/c4-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_clls_2027-12-31": {
    "checked": "2026-11-25",
@@ -3133,11 +3685,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_fbio_2027-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/13/3402542/28889/en/fortress-biotech-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "3604874cff284e2e",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/13/3402542/28889/en/fortress-biotech-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_fth_2027-12-31": {
    "checked": "2026-11-25",
@@ -3345,11 +3905,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_krys_2027-12-31-kb408": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3392990/0/en/krystal-biotech-announces-third-quarter-2026-financial-and-operating-results.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "f13ee32a3633a730",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/02/3392990/0/en/krystal-biotech-announces-third-quarter-2026-financial-and-operating-results.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_kura_2028-12-31": {
    "checked": "2026-11-25",
@@ -3380,18 +3948,34 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_kura_2027-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3400190/35186/en/kura-oncology-reports-third-quarter-2026-financial-results-and-corporate-update.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "10f03f23e9120f0e",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/10/3400190/35186/en/kura-oncology-reports-third-quarter-2026-financial-results-and-corporate-update.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_kura_2027-12-31-darlifarni": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3400190/35186/en/kura-oncology-reports-third-quarter-2026-financial-results-and-corporate-update.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "08de6298cf908e85",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/10/3400190/35186/en/kura-oncology-reports-third-quarter-2026-financial-results-and-corporate-update.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_lyel_2027-12-31": {
    "checked": "2026-11-25",
@@ -3401,25 +3985,49 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_lyel_2027-12-31-lyl273": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395800/0/en/lyell-immunopharma-reports-business-highlights-and-financial-results-for-the-third-quarter-2026.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "9077bf121c9e6caa",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395800/0/en/lyell-immunopharma-reports-business-highlights-and-financial-results-for-the-third-quarter-2026.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_mgnx_2027-06-30": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402151/0/en/macrogenics-reports-third-quarter-2026-financial-results-and-highlights-recent-corporate-progress.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "15ab84bcbdeb4007",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402151/0/en/macrogenics-reports-third-quarter-2026-financial-results-and-highlights-recent-corporate-progress.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_mgnx_2027-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402151/0/en/macrogenics-reports-third-quarter-2026-financial-results-and-highlights-recent-corporate-progress.html",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "d96a3177e5d01bd6",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402151/0/en/macrogenics-reports-third-quarter-2026-financial-results-and-highlights-recent-corporate-progress.html",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_mgnx_2027-06-30-lorigerlim": {
    "checked": "2026-11-25",
@@ -3564,18 +4172,34 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_rvmd_2027-12-31": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://ir.revmed.com/news-releases/news-release-details/revolution-medicines-reports-third-quarter-2026-financial",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "ce2b703a22df094e",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://ir.revmed.com/news-releases/news-release-details/revolution-medicines-reports-third-quarter-2026-financial",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_rvmd_2027-06-30": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://ir.revmed.com/news-releases/news-release-details/revolution-medicines-reports-third-quarter-2026-financial",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "8eb81f1a42d0250c",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://ir.revmed.com/news-releases/news-release-details/revolution-medicines-reports-third-quarter-2026-financial",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_rvmd_2027-12-31-rmc5127": {
    "checked": "2026-11-25",
@@ -3738,11 +4362,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_tvtx_2027-12-31-filspari": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0001438533/000143853326000074/a2026q3_8-kxex991.htm",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "e460e6d28c733887",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001438533/000143853326000074/a2026q3_8-kxex991.htm",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_vrtx_2027-12-31": {
    "checked": "2026-12-23",
@@ -3865,11 +4497,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_zlab_2027-06-30": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://ir.zailaboratory.com/news-releases/news-release-details/zai-lab-presents-positive-first-human-data-zl-1503-novel-il-13il",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "f01b04f71f622b6e",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://ir.zailaboratory.com/news-releases/news-release-details/zai-lab-presents-positive-first-human-data-zl-1503-novel-il-13il",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_zlab_2027-12-31": {
    "checked": "2026-11-25",
@@ -3879,11 +4519,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_zlab_2027-12-31-zocilurtat": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026070517/zlab-2026115x8kex991.htm",
-   "by": "red team 2026-11-25",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "96d70fe6a593b4f4",
+   "prior": {
+    "checked": "2026-11-25",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026070517/zlab-2026115x8kex991.htm",
+    "by": "red team 2026-11-25",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_zlab_2027-06-30-zl6201": {
    "checked": "2026-12-18",
@@ -4013,11 +4661,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_jbio_2027-06-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/13/3402493/0/en/jade-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "5608bc9ed70de40a",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/13/3402493/0/en/jade-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_jbio_2027-12-31": {
    "checked": "2026-11-26",
@@ -4041,11 +4697,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_imrx_2027-06-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/10/29/3391832/0/en/immuneering-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "b0fa055b86eb7cbe",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/10/29/3391832/0/en/immuneering-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_imrx_2027-12-31": {
    "checked": "2026-11-26",
@@ -4304,26 +4968,34 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_nams_2027-03-31": {
-   "checked": "2026-11-26",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395208/0/en/newamsterdam-pharma-provides-corporate-update-and-reports-third-quarter-financial-results.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-  },
-  "readout_nams_2026-12-31": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395208/0/en/newamsterdam-pharma-provides-corporate-update-and-reports-third-quarter-financial-results.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "a40a61334cf2e045",
    "prior": {
     "checked": "2026-11-26",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/04/3395208/0/en/newamsterdam-pharma-provides-corporate-update-and-reports-third-quarter-financial-results.html",
     "by": "red team 2026-11-26",
     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   },
-   "sig": "572ac1563aad03d6"
+   }
+  },
+  "readout_nams_2026-12-31": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395208/0/en/newamsterdam-pharma-provides-corporate-update-and-reports-third-quarter-financial-results.html",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "572ac1563aad03d6",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395208/0/en/newamsterdam-pharma-provides-corporate-update-and-reports-third-quarter-financial-results.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_sana_2027-12-31": {
    "checked": "2026-11-26",
@@ -4452,11 +5124,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_ovid_2027-03-31-ov4071-2": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399333/0/en/ovid-therapeutics-reports-business-updates-and-third-quarter-2026-financial-results.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "401fd34daeb210f2",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/10/3399333/0/en/ovid-therapeutics-reports-business-updates-and-third-quarter-2026-financial-results.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_prme_2027-12-31": {
    "checked": "2026-11-26",
@@ -4905,11 +5585,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_cntx_2027-06-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1842952/000162828026072768/contexttherapeuticsq326ear.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "b9922ab8c2ba5a65",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/1842952/000162828026072768/contexttherapeuticsq326ear.htm",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_cntx_2027-12-31": {
    "checked": "2026-11-26",
@@ -5038,11 +5726,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_edit_2027-03-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000100/editasmedicinepressrelease.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "9fc8b09d930e4774",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000100/editasmedicinepressrelease.htm",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_edit_2027-12-31": {
    "checked": "2026-11-26",
@@ -5059,18 +5755,34 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_brve_2027-06-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072702/brve-q3268xkex991xearnings.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "36826e1ecf750e3f",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072702/brve-q3268xkex991xearnings.htm",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_brve_2027-06-30-bhb1893": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072702/brve-q3268xkex991xearnings.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "ab79dafef0878268",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072702/brve-q3268xkex991xearnings.htm",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_alt_2027-12-31": {
    "checked": "2026-11-26",
@@ -5292,18 +6004,34 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_pbls_2027-03-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0001657677/000119312526456892/ck0001657677-ex99_1.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "8d99d1d76c268933",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001657677/000119312526456892/ck0001657677-ex99_1.htm",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_pbls_2027-03-31-zolucateti": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0001657677/000119312526456892/ck0001657677-ex99_1.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "5082189971a720e0",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001657677/000119312526456892/ck0001657677-ex99_1.htm",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_pbls_2027-06-30": {
    "checked": "2026-11-26",
@@ -5313,11 +6041,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_pbls_2027-03-31-zolucateti-2": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/0001657677/000119312526456892/ck0001657677-ex99_1.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "a6f3d69d9e637959",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001657677/000119312526456892/ck0001657677-ex99_1.htm",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_pbls_2029-12-31": {
    "checked": "2026-11-26",
@@ -5384,19 +6120,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_dtil_2026-12-31": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069115/q32026earningsrelease_final.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "f973faf15ed8cc47",
    "prior": {
     "checked": "2026-11-26",
     "verdict": "CONFIRMED",
     "source": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069115/q32026earningsrelease_final.htm",
     "by": "red team 2026-11-26",
     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   },
-   "sig": "f973faf15ed8cc47"
+   }
   },
   "readout_dtil_2027-06-30": {
    "checked": "2026-11-26",
@@ -5413,11 +6149,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_kros_2027-06-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000065/exhibit991q32026.htm",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "98bb178fa04e4346",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000065/exhibit991q32026.htm",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_aciu_2027-06-30": {
    "checked": "2026-12-24",
@@ -5661,11 +6405,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_eikn_2027-06-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401358/0/en/eikon-therapeutics-reports-third-quarter-2026-financial-results-and-provides-clinical-updates.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "8da26a2231145298",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401358/0/en/eikon-therapeutics-reports-third-quarter-2026-financial-results-and-provides-clinical-updates.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_eikn_2027-12-31": {
    "checked": "2026-11-26",
@@ -6144,11 +6896,19 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_nvct_2027-06-30": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395165/0/en/nuvectis-pharma-reports-third-quarter-2026-financial-results-and-business-highlights.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "3d298b70254f3c85",
+   "prior": {
+    "checked": "2026-11-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395165/0/en/nuvectis-pharma-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+    "by": "red team 2026-11-26",
+    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   }
   },
   "readout_jazz_2027-06-30": {
    "checked": "2026-12-01",
@@ -8299,26 +9059,92 @@
    "by": "manual",
    "note": "Viatris Q3 2026 earnings deck, Nov 5, 2026, slide 30: 'OPUS Studies Fully Enrolled ... Results Expected in H1 2027'. Nothing newer found.",
    "sig": "fb8c6f742a6a3f16"
+  },
+  "pdufa_vera_2027-05-03": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/23/3426687/0/en/vera-therapeutics-announces-u-s-fda-granted-priority-review-for-the-trutakna-atacicept-vymj-supplemental-biologics-license-application-for-full-approval-in-adults-with-iga-nephropa.html",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "43a8ff9e9ee7f2cb"
+  },
+  "pdufa_mrk_2027-06-28": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "92e95607c987a84d"
+  },
+  "pdufa_tgtx_2027-07-10": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.tgtherapeutics.com/news-releases/news-release-details/tg-therapeutics-announces-fda-acceptance-supplemental-biologics",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "a5498c14ae4262f1"
+  },
+  "pdufa_gild_2027-07-25": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-and-ema-validates-applications-for-islatravirlenacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "1bd04aa2d727d89a"
+  },
+  "readout_dare_2027-12-31": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/21/3425150/30757/en/index.html",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "4d228f48a15ea6ee"
+  },
+  "readout_tara_2027-12-31": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/22/3426456/0/en/index.html",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "32a00847975bb509"
   }
  },
  "sweep": {
-  "last": "2026-12-18",
-  "read": 4,
-  "left": 520,
-  "confirmed": 0,
-  "for_a_person": 65,
+  "last": "2026-12-24",
+  "read": 257,
+  "left": 236,
+  "confirmed": 101,
+  "for_a_person": 79,
   "held": [
+   {
+    "id": "pdufa_argx_2027-02-28",
+    "t": "ARGX",
+    "d": "2027-02-28",
+    "why": "4 newer document(s) name this drug; one of 2026-12-02 may record an action or a moved date: \"across multiple severe autoimmune indications. Empasiprubart has been designed for a prolonged half-life an"
+   },
+   {
+    "id": "pdufa_srpt_2027-02-28",
+    "t": "SRPT",
+    "d": "2027-02-28",
+    "why": "4 newer document(s) name this drug; one of 2026-11-05 may record an action or a moved date: \"DMD) in patients who have a confirmed mutation of the DMD gene that is amenable to exon 45 skipping. This i"
+   },
    {
     "id": "pdufa_aqst_2027-03-23",
     "t": "AQST",
     "d": "2027-03-23",
-    "why": "5 newer document(s) name this drug; one of 2026-11-16 may record an action or a moved date: \", milestones, and guidance relating to regulatory submissions, clinical studies, regulatory interactions, a"
+    "why": "7 newer document(s) name this drug; one of 2026-12-23 may record an action or a moved date: \"tment indications; the timing and outcome of FDA review of Libervant® (diazepam) buccal film, including pot"
    },
    {
     "id": "pdufa_atra_2027-03-31",
     "t": "ATRA",
     "d": "2027-03-31",
     "why": "2 newer document(s) name this drug; one of 2026-11-10 may record an action or a moved date: \"strategic flexibility.” Tabelecleucel (tab-cel ® or EBVALLO™) for Post-Transplant Lymphoproliferative Disea"
+   },
+   {
+    "id": "pdufa_bhvn_2027-03-31",
+    "t": "BHVN",
+    "d": "2027-03-31",
+    "why": "4 newer document(s) name this drug; one of 2026-10-29 may record an action or a moved date: \"on (FDA) accepted new drug application resubmission for Vyglxia (troriluzole) in spinocerebeller ataxia (SC"
    },
    {
     "id": "readout_olma_2026-06-15",
@@ -8333,6 +9159,12 @@
     "why": "2 newer document(s) name this drug; one of 2026-08-06 may record an action or a moved date: \"out its Smithfield, Rhode Island facility on time and on budget; (11) whether the Company is able to obtain"
    },
    {
+    "id": "pdufa_clnn_2027-06-09",
+    "t": "CLNN",
+    "d": "2027-06-09",
+    "why": "4 newer document(s) name this drug; one of 2026-12-22 may record an action or a moved date: \"99.1 FDA ACCEPTS CLENE’S NEW DRUG APPLICATION FOR CNM-AU8 IN ALS AND GRANTS PRIORITY REVIEW ● FDA assigns J"
+   },
+   {
     "id": "pdufa_kytx_2027-06-15",
     "t": "KYTX",
     "d": "2027-06-15",
@@ -8345,10 +9177,16 @@
     "why": "1 newer document(s) name this drug; one of 2026-11-04 may record an action or a moved date: \"million paid on January 24, 2019; (2) a one-time milestone payment of $ 250.0 million for the first, if any"
    },
    {
-    "id": "readout_vtrs_2026-10-15",
-    "t": "VTRS",
-    "d": "2027-06-30",
-    "why": "1 newer document(s) name this drug (newest 2026-11-05, https://www.sec.gov/Archives/edgar/data/1792044/000179204426000057/vtrs-20260930.htm); a person must read them"
+    "id": "pdufa_celc_2027-06-25",
+    "t": "CELC",
+    "d": "2027-06-25",
+    "why": "source page no longer carries the quoted sentence"
+   },
+   {
+    "id": "pdufa_gsk_2027-07-23",
+    "t": "GSK",
+    "d": "2027-07-23",
+    "why": "1 newer document(s) name this drug; one of 2026-11-30 may record an action or a moved date: \"itive non-small cell lung cancer ● Submission supported by ARROS-1 data showing 94% objective response rate"
    },
    {
     "id": "pdufa_goss_2027-09-17",
@@ -8375,6 +9213,12 @@
     "why": "2 newer document(s) name this drug; one of 2026-12-15 may record an action or a moved date: \"EX-99.1 2 ea031547201ex99-1.htm PRESS RELEASE, DATED DECEMBER 15, 2026 Exhibit 99.1 MoonLake Announces the "
    },
    {
+    "id": "readout_rntx_2027-09-30",
+    "t": "RNTX",
+    "d": "2027-09-30",
+    "why": "1 newer document(s) name this drug; one of 2026-12-22 may record an action or a moved date: \"e Treatment of Idiopathic Pulmonary Fibrosis • Target enrollment completed more than four months ahead of s"
+   },
+   {
     "id": "pdufa_insm_2027-01-28",
     "t": "INSM",
     "d": "2027-01-28",
@@ -8390,19 +9234,13 @@
     "id": "pdufa_arqt_2027-02-23",
     "t": "ARQT",
     "d": "2027-02-23",
-    "why": "1 newer document(s) name this drug; one of 2026-12-08 may record an action or a moved date: \"egistrant has elected not to use the extended transition period for complying with any new or revised finan"
+    "why": "2 newer document(s) name this drug; one of 2026-12-22 may record an action or a moved date: \"s’s submission to the U.S. Food and Drug Administration (“FDA”) of an Abbreviated New Drug Application (“AN"
    },
    {
     "id": "pdufa_apmd_2027-02-28",
     "t": "APMD",
     "d": "2027-02-28",
     "why": "1 newer document(s) name this drug; one of 2026-11-23 may record an action or a moved date: \"greement dated April 8, 2026, and its associated statements of work cover services directed to preparation "
-   },
-   {
-    "id": "readout_aim_2027-03-31",
-    "t": "AIM",
-    "d": "2027-03-31",
-    "why": "1 newer document(s) name this drug; one of 2026-11-18 may record an action or a moved date: \"changes have been made to the proposals to be voted on by the stockholders at the Annual Meeting. Stockhold"
    },
    {
     "id": "readout_anvs_2027-03-31",
@@ -8414,13 +9252,7 @@
     "id": "readout_arqt_2027-03-31",
     "t": "ARQT",
     "d": "2027-03-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-08 may record an action or a moved date: \"egistrant has elected not to use the extended transition period for complying with any new or revised finan"
-   },
-   {
-    "id": "readout_dnli_2027-03-31",
-    "t": "DNLI",
-    "d": "2027-03-31",
-    "why": "2 newer document(s) name this drug; one of 2026-12-07 may record an action or a moved date: \"EX-99.1 2 ex9912026pressrelease12726.htm EX-99.1 Document Exhibit 99.1 Denali Therapeutics Announces Positi"
+    "why": "2 newer document(s) name this drug; one of 2026-12-22 may record an action or a moved date: \"s’s submission to the U.S. Food and Drug Administration (“FDA”) of an Abbreviated New Drug Application (“AN"
    },
    {
     "id": "readout_enta_2026-12-31",
@@ -8468,7 +9300,7 @@
     "id": "readout_adag_2027-06-30",
     "t": "ADAG",
     "d": "2027-06-30",
-    "why": "3 newer document(s) name this drug; one of 2026-11-19 may record an action or a moved date: \"eyond two years in some patients. Together with ADG138’s robust preclinical findings, this reinforces our c"
+    "why": "4 newer document(s) name this drug; one of 2026-12-21 may record an action or a moved date: \"d retaining all non-ADC rights to the antibody. The buyout agreement supersedes the July 2025 agreement, an"
    },
    {
     "id": "readout_chrs_2027-06-30",
@@ -8477,16 +9309,22 @@
     "why": "1 newer document(s) name this drug (newest 2026-12-02, https://www.sec.gov/Archives/edgar/data/1512762/000110465926133632/chrs-ex99d1.htm); a person must read them"
    },
    {
-    "id": "readout_pcvx_2027-12-31",
-    "t": "PCVX",
+    "id": "readout_ipha_2027-06-30",
+    "t": "IPHA",
     "d": "2027-06-30",
-    "why": "3 newer document(s) name this drug; one of 2026-12-01 may record an action or a moved date: \"EX-99.2 3 d171432dex992.htm EX-99.2 EX-99.2 Exhibit 99.2 VAX-31 Phase 2 Infant Study: Topline Results Decem"
+    "why": "2 newer document(s) name this drug (newest 2026-11-27, https://www.sec.gov/Archives/edgar/data/1598599/000162828026076033/exhibit991-261126.htm); a person must read them"
    },
    {
     "id": "readout_prok_2027-06-30",
     "t": "PROK",
     "d": "2027-06-30",
     "why": "1 newer document(s) name this drug (newest 2026-12-11, https://www.sec.gov/Archives/edgar/data/1850270/000119312526493840/d16125dex991.htm); a person must read them"
+   },
+   {
+    "id": "readout_tlx_2027-06-30",
+    "t": "TLX",
+    "d": "2027-06-30",
+    "why": "2 newer document(s) name this drug; one of 2026-12-01 may record an action or a moved date: \"X disclosure October 21, 2026. 2. Subject to regulatory approvals. ITM assets subject to close of transacti"
    },
    {
     "id": "readout_aim_2027-09-30",
@@ -8501,10 +9339,10 @@
     "why": "1 newer document(s) name this drug; one of 2026-12-11 may record an action or a moved date: \"lasia in children 2 years of age and older whose epiphyses are not closed. Ascendis plans its first Europea"
    },
    {
-    "id": "readout_bhvn_2027-12-31",
-    "t": "BHVN",
+    "id": "readout_bioa_2027-12-31",
+    "t": "BIOA",
     "d": "2027-12-31",
-    "why": "source page no longer carries the quoted sentence"
+    "why": "3 newer document(s) name this drug; one of 2026-12-22 may record an action or a moved date: \"EX-99.2 3 bioa-ex99_2.htm EX-99.2 EX-99.2 Exhibit 99.2 BIOAGE BGE-102 QUELL-CV Topline Results December 22,"
    },
    {
     "id": "readout_cort_2027-12-31",
@@ -8561,12 +9399,6 @@
     "why": "5 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"iabetic Macular Edema (DME) – Capital resources directed to the ongoing, pivotal Phase 3 trial of DURAVYU™ "
    },
    {
-    "id": "readout_ima_2027-12-31",
-    "t": "IMA",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-09 may record an action or a moved date: \"to use the extended transition period for complying with any new or revised financial accounting standards "
-   },
-   {
     "id": "readout_inbx_2027-12-31",
     "t": "INBX",
     "d": "2027-12-31",
@@ -8595,6 +9427,12 @@
     "t": "KZIA",
     "d": "2027-12-31",
     "why": "5 newer document(s) name this drug; one of 2026-11-19 may record an action or a moved date: \"nt Highlights • Encouraging initial Stage IV TNBC data: 100% clinical benefit rate and 83% objective respon"
+   },
+   {
+    "id": "readout_lona_2026-12-31",
+    "t": "LONA",
+    "d": "2027-12-31",
+    "why": "1 newer document(s) name this drug; one of 2026-12-23 may record an action or a moved date: \"the proceeds, together with its existing cash, cash equivalents and investments, will support such developm"
    },
    {
     "id": "readout_lsta_2027-12-31",
@@ -8633,28 +9471,28 @@
     "why": "4 newer document(s) name this drug; one of 2026-11-30 may record an action or a moved date: \"strated broad utility across many rheumatic and dermatologic indications. Currently, no oral IL-17 inhibito"
    },
    {
-    "id": "readout_bivi_2027-03-20",
-    "t": "BIVI",
-    "d": "2027-03-20",
-    "why": "1 newer document(s) name this drug; one of 2026-12-08 may record an action or a moved date: \"shares, and the repurchase program may be suspended, modified or discontinued at any time at the Company’s "
+    "id": "readout_vygr_2027-03-31",
+    "t": "VYGR",
+    "d": "2027-03-31",
+    "why": "1 newer document(s) name this drug; one of 2026-12-10 may record an action or a moved date: \"lowering cerebrospinal fluid levels of tau containing the microtubule-binding region by greater than 70%, t"
    },
    {
-    "id": "readout_eras_2027-06-30",
-    "t": "ERAS",
+    "id": "readout_argx_2027-06-30",
+    "t": "ARGX",
     "d": "2027-06-30",
-    "why": "1 newer document(s) name this drug; one of 2026-12-14 may record an action or a moved date: \"pment or regulatory review process, and such FTD does not increase the likelihood that ERAS-0015 will recei"
-   },
-   {
-    "id": "readout_krys_2027-06-30",
-    "t": "KRYS",
-    "d": "2027-06-30",
-    "why": "1 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"; estimates of the number of patients who may benefit from KB111 and KB113; the expected timing of registra"
+    "why": "1 newer document(s) name this drug; one of 2026-12-02 may record an action or a moved date: \"across multiple severe autoimmune indications. Empasiprubart has been designed for a prolonged half-life an"
    },
    {
     "id": "readout_rapp_2027-09-30",
     "t": "RAPP",
     "d": "2027-09-30",
     "why": "3 newer document(s) name this drug; one of 2026-12-01 may record an action or a moved date: \"ough a median of more than six months of treatment; all treatment-emergent adverse events mild or moderate,"
+   },
+   {
+    "id": "readout_autl_2027-10-31",
+    "t": "AUTL",
+    "d": "2027-10-31",
+    "why": "2 newer document(s) name this drug; one of 2026-12-21 may record an action or a moved date: \"revenue of approximately $160 million, representing growth of approximately 115% over full-year 2025 result"
    },
    {
     "id": "readout_ardx_2027-12-31",
@@ -8669,16 +9507,22 @@
     "why": "1 newer document(s) name this drug; one of 2026-12-02 may record an action or a moved date: \"EX-99.1 2 tm2631030d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 argenx Announces Positive Topline Results from P"
    },
    {
+    "id": "readout_autl_2027-12-31",
+    "t": "AUTL",
+    "d": "2027-12-31",
+    "why": "2 newer document(s) name this drug; one of 2026-12-21 may record an action or a moved date: \"revenue of approximately $160 million, representing growth of approximately 115% over full-year 2025 result"
+   },
+   {
     "id": "readout_krys_2027-12-31",
     "t": "KRYS",
     "d": "2027-12-31",
     "why": "1 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"; estimates of the number of patients who may benefit from KB111 and KB113; the expected timing of registra"
    },
    {
-    "id": "readout_krys_2027-12-31-kb801",
-    "t": "KRYS",
+    "id": "readout_lyel_2027-12-31",
+    "t": "LYEL",
     "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"; estimates of the number of patients who may benefit from KB111 and KB113; the expected timing of registra"
+    "why": "4 newer document(s) name this drug; one of 2026-12-15 may record an action or a moved date: \"mark if the registrant has elected not to use the extended transition period for complying with any new or "
    },
    {
     "id": "readout_pbyi_2027-12-31",
@@ -8687,16 +9531,64 @@
     "why": "2 newer document(s) name this drug; one of 2026-12-10 may record an action or a moved date: \", diarrhea (21.8%), and arthralgia (21.3%). Grade 3 or 4 TEAEs were reported in 39.1% of patients, and 7.5%"
    },
    {
-    "id": "readout_acet_2027-03-31",
-    "t": "ACET",
-    "d": "2027-03-31",
-    "why": "3 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"to enter clinical studies in 2H/2027; dual CAR design and armoring intended to enhance efficacy and safety-"
+    "id": "readout_rapp_2027-12-31",
+    "t": "RAPP",
+    "d": "2027-12-31",
+    "why": "1 newer document(s) name this drug (newest 2026-12-01, https://www.sec.gov/Archives/edgar/data/2012593/000119312526482919/d16445dex992.htm); a person must read them"
    },
    {
-    "id": "readout_hrmy_2027-03-31",
-    "t": "HRMY",
+    "id": "readout_bcax_2027-01-31",
+    "t": "BCAX",
+    "d": "2027-01-31",
+    "why": "1 newer document(s) name this drug; one of 2026-12-23 may record an action or a moved date: \"operating companies, will manufacture and supply ficerafusp alfa drug substance (the “Product”) for commerc"
+   },
+   {
+    "id": "readout_cbio_2027-03-31",
+    "t": "CBIO",
     "d": "2027-03-31",
-    "why": "3 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"pportunity, business strategy, business development, products, prospective products, product approvals, (5)"
+    "why": "2 newer document(s) name this drug (newest 2026-12-04, https://www.sec.gov/Archives/edgar/data/1253689/000162828026077307/exhibit992-crescentxpricin.htm); a person must read them"
+   },
+   {
+    "id": "readout_crvs_2027-03-31",
+    "t": "CRVS",
+    "d": "2027-03-31",
+    "why": "2 newer document(s) name this drug; one of 2026-12-14 may record an action or a moved date: \"arr virus (EBV) viral genome in blood. ● All patients were able to discontinue background immunosuppressive"
+   },
+   {
+    "id": "pdufa_hrmy_2027-04-01",
+    "t": "HRMY",
+    "d": "2027-04-01",
+    "why": "3 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"we are becoming an enduring leader in neuroscience. Our first medicine, WAKIX® (pitolisant), is the first a"
+   },
+   {
+    "id": "readout_crvs_2027-06-30",
+    "t": "CRVS",
+    "d": "2027-06-30",
+    "why": "2 newer document(s) name this drug; one of 2026-12-14 may record an action or a moved date: \"arr virus (EBV) viral genome in blood. ● All patients were able to discontinue background immunosuppressive"
+   },
+   {
+    "id": "readout_bhvn_2027-12-31",
+    "t": "BHVN",
+    "d": "2027-12-31",
+    "why": "source page no longer carries the quoted sentence"
+   },
+   {
+    "id": "readout_bivi_2027-03-20",
+    "t": "BIVI",
+    "d": "2027-03-20",
+    "why": "1 newer document(s) name this drug; one of 2026-12-08 may record an action or a moved date: \"shares, and the repurchase program may be suspended, modified or discontinued at any time at the Company’s "
+   },
+   {
+    "id": "readout_krys_2027-06-30",
+    "t": "KRYS",
+    "d": "2027-06-30",
+    "why": "1 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"; estimates of the number of patients who may benefit from KB111 and KB113; the expected timing of registra"
+   },
+   {
+    "id": "readout_krys_2027-12-31-kb801",
+    "t": "KRYS",
+    "d": "2027-12-31",
+    "why": "1 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"; estimates of the number of patients who may benefit from KB111 and KB113; the expected timing of registra"
    }
   ],
   "held_since": "2026-12-24"

@@ -33,19 +33,19 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-548a2f23299867dbd386@pdufa.bio
 DTSTAMP:20261222T053658Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
 SUMMARY:MLYS FDA decision (Approved): Lorundrostat
 DESCRIPTION:Lorundrostat\, Mineralys Therapeutics\, Inc. (MLYS).\nFDA decis
- ion: Approved. The FDA acted on December 18\, 2026. The PDUFA goal date wa
- s December 22\, 2026.\nSource for the decision: https://www.fda.gov/drugs/
- novel-drug-approvals-fda/novel-drug-approvals-2026\nApplication: NDA. File
- d for: Hypertension\, in combination with other antihypertensive drugs.\nS
- ource for the date: https://www.globenewswire.com/news-release/2026/11/04/
- 3395833/0/en/mineralys-therapeutics-reports-third-quarter-2026-financial-r
- esults-and-provides-corporate-update.html\npdufa.bio: https://www.pdufa.bi
- o/fda-decision/MLYS-2026-12-18\nAll-day\, on the US Eastern date. Facts on
- ly\, not investment advice.
+ ion: Approved. The FDA acted on December 18\, 2026\; announced December 21
+ \, 2026. The PDUFA goal date was December 22\, 2026.\nSource for the decis
+ ion: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approva
+ ls-2026\nApplication: NDA. Filed for: Hypertension\, in combination with o
+ ther antihypertensive drugs.\nSource for the date: https://www.globenewswi
+ re.com/news-release/2026/11/04/3395833/0/en/mineralys-therapeutics-reports
+ -third-quarter-2026-financial-results-and-provides-corporate-update.html\n
+ pdufa.bio: https://www.pdufa.bio/fda-decision/MLYS-2026-12-18\nAll-day\, o
+ n the US Eastern date. Facts only\, not investment advice.
 LAST-MODIFIED:20261222T053658Z
 URL:https://www.pdufa.bio/fda-decision/MLYS-2026-12-18
 TRANSP:TRANSPARENT

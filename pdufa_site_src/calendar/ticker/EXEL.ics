@@ -32,7 +32,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-5adb4c2c93c977a2f8a1@pdufa.bio
-DTSTAMP:20261224T072643Z
+DTSTAMP:20261224T081233Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:EXEL PDUFA: Zanzalintinib (XL092) + atezolizumab - (STELLAR-303)
@@ -43,7 +43,7 @@ DESCRIPTION:Zanzalintinib (XL092) + atezolizumab - (STELLAR-303)\, Exelixis
  data/939767/000093976726000114/exel20260930exhibit991.htm\npdufa.bio: http
  s://www.pdufa.bio/pdufa/EXEL-zanzalintinib\nAll-day\, on the US Eastern da
  te. Facts only\, not investment advice.
-LAST-MODIFIED:20261224T072643Z
+LAST-MODIFIED:20261224T081233Z
 URL:https://www.pdufa.bio/pdufa/EXEL-zanzalintinib
 TRANSP:TRANSPARENT
 END:VEVENT
