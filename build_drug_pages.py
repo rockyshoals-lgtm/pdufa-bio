@@ -292,6 +292,8 @@ def pretty(d, dp="day"):
     # 2026-12-24 (OMW reviewer): a year-only row is stated as the year and a half-year row as the half. Both used to
     # fall through to the quarter of their placeholder day, so "in 2027" (dated 2027-12-31) printed as "Q4 2027" on
     # 254 drug pages. See row_dp() for how a half-year row is told apart.
+    if dp.startswith("text:"):   # the company's own words for a year-level window (row_dp)
+        return dp[5:]
     if dp == "year":
         return str(y)
     if dp == "half":
@@ -299,13 +301,45 @@ def pretty(d, dp="day"):
     return f"Q{(m - 1) // 3 + 1} {y}"
 
 
+_LABEL_OK = re.compile(r"^(?:CY\d{4}|[A-Za-z][A-Za-z ,/\-]*\d{4}(?:[A-Za-z ,/\-]+\d{4})?)$")
+_LABEL_NO = re.compile(r"\b(?:readouts?|data|expected|studies|topline|results?|upcoming|spoken|patients?|subject|"
+                       r"anticipated)\b", re.I)
+
+
+def guided_words(r):
+    """The company's own words for a year-level window ("mid 2027", "late 2027 or early 2028", "by the end of January
+    2027"), when the row's guided label is a short, clean phrase; else ''. A leading "in" is dropped."""
+    lab = re.sub(r"^\s*in\s+", "", str((r.get("_d") or {}).get("guided_label") or "").strip(), flags=re.I)
+    if (len(lab) <= 32 and re.search(r"\d{4}", lab) and not re.fullmatch(r"\d{4}", lab)
+            and _LABEL_OK.match(lab) and not _LABEL_NO.search(lab)):
+        return lab
+    return ""
+
+
 def row_dp(r):
-    """The precision to state a row at. The dataset stores both year-only and half-year guidance as dp "year" (dated to
-    the window's last day); `_d.guided_precision` says which, so a half-year row reads "H1 2027", not "2027"."""
+    """The precision to state a row at. The dataset stores year-only, half-year and other year-level guidance as dp
+    "year" (dated to the window's last day). `_d.guided_precision` "half" reads "H1 2027"; a year or window row whose
+    guided label is a short, clean phrase is stated in the company's words ("text:mid 2027", see pretty()); any other
+    year row reads as its year."""
     dp = r.get("dp") or "day"
-    if dp == "year" and str((r.get("_d") or {}).get("guided_precision") or "") == "half":
-        return "half"
+    if dp == "year":
+        gp = str((r.get("_d") or {}).get("guided_precision") or "")
+        if gp == "half":
+            return "half"
+        w = guided_words(r)
+        if w:
+            return "text:" + w
     return dp
+
+
+def prep(dp):
+    """'on' a day, '' before the company's own "by ..." words, else 'in'."""
+    dp = dp or "day"
+    if dp == "day":
+        return "on"
+    if dp.startswith("text:") and re.match(r"(?i)(by|around|as early as|at)\b", dp[5:]):
+        return ""
+    return "in"
 
 
 def esc(s):
@@ -964,7 +998,7 @@ def main():
                          f"goal date to complete review of the application. ")
             else:
                 lede += (f"Its next catalyst is a {esc(str(n.get('type') or 'catalyst'))} "
-                         f"{'on' if (n.get('dp') or 'day') == 'day' else 'in'} "
+                         f"{(prep(n.get('dp')) + ' ') if prep(n.get('dp')) else ''}"
                          f"{esc(pretty(n['d'], n.get('dp') or 'day'))}. ")
         elif dec0 is not None and dec0[2] in ("inferred", "unsourced"):
             # an outcome the decision page does not source is stated as our record, with what it rests on
@@ -1090,7 +1124,7 @@ def main():
                       f"the agency can act earlier or extend it.")
             else:
                 a1 = (f"The next tracked catalyst for {name} is a {n0.get('type', 'catalyst')} "
-                      f"{'on' if (n0.get('dp') or 'day') == 'day' else 'in'} "
+                      f"{(prep(n0.get('dp')) + ' ') if prep(n0.get('dp')) else ''}"
                       f"{pretty(n0['d'], n0.get('dp') or 'day')}.")
                 # 2026-12-09 (Bing AI citations: "anitocel fda approval" 17.6% share): when a
                 # readout comes first, the question still asks about the FDA decision, so name the
@@ -1314,6 +1348,7 @@ def main():
             else:
                 brand_desc = (f"{name}: next tracked catalyst is a "
                               f"{str(n0.get('type') or 'catalyst')} "
+                              f"{(prep(n0.get('dp')) + ' ') if prep(n0.get('dp')) else ''}"
                               f"{pretty(n0['d'], n0.get('dp') or 'day')}.")
         desc = brand_desc or f"{name}: FDA catalyst dates and outcomes."
         # 2026-12-16 (OMW item 7, Bing): 844 of 1,001 drug descriptions spent their spare room on
