@@ -2812,6 +2812,42 @@
    "trial": "LAVENDER (Phase III)",
    "indication": "Cutaneous lupus erythematosus (CLE)",
    "note": "OMW 2026-12-23: Dec 17-24 readout news check"
+  },
+  {
+   "id": "readout_tara_2026-12-31",
+   "t": "TARA",
+   "drug": "IV Choline Chloride",
+   "reported_date": "2026-12-22",
+   "outcome": "reported",
+   "summary": "Protara Therapeutics, Inc. reported this readout on 2026-12-22: “Protara Therapeutics Reports Positive Interim Results from Phase 2b Open-Label Dose Confirmation Phase of the THRIVE-3 Registrational Trial of IV Choline Chloride in Patients on Parenteral Support” (GlobeNewswire, December 22, 2026, 16:15 ET, after the 4:00 PM ET close). Per the company, “All evaluable patients met the primary endpoint of increases in plasma choline levels at Week 8”.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3426456/0/en/index.html",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-23: Dec 17-23 readout news check",
+   "released_after_close": true
+  },
+  {
+   "id": "readout_mnov_2026-12-31",
+   "t": "MNOV",
+   "drug": "MN-166 (ibudilast)",
+   "reported_date": "2026-12-23",
+   "outcome": "primary endpoint not met",
+   "summary": "Medicinova Inc reported this readout on 2026-12-23: “MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population” (GlobeNewswire, December 23, 2026, 06:00 ET). Per the company, “the double-blind portion of the study did not meet its primary endpoint”.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3426619/7767/en/index.html",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-23: Dec 17-23 readout news check"
+  },
+  {
+   "id": "readout_regn_2026-12-22-access1",
+   "t": "REGN",
+   "drug": "cemdisiran + pozelimab (cemdi-poze)",
+   "reported_date": "2026-12-22",
+   "outcome": "positive",
+   "summary": "Regeneron Pharmaceuticals Inc. reported this readout on 2026-12-22: “Cemdisiran and Pozelimab (cemdi-poze) Pivotal Trial Met Co-Primary Endpoints of Non-Inferiority Compared to Eculizumab in Transfusion Avoidance and Control of Hemolysis in Patients with Paroxysmal Nocturnal Hemoglobinuria” (GlobeNewswire, December 22, 2026, 07:00 ET). Per the company, the registrational Cohort B result: “74.0% of cemdi-poze patients did not require a transfusion”.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3425853/0/en/index.html",
+   "guided_window": "",
+   "trial": "ACCESS-1 (Phase 3), registrational Cohort B",
+   "indication": "Paroxysmal nocturnal hemoglobinuria (PNH)",
+   "note": "OMW 2026-12-23: Dec 17-23 readout news check"
   }
  ]
 }

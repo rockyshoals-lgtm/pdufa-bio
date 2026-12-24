@@ -631,7 +631,7 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
                 elif r.get('res_tip'):
                     lab = TIP_LABEL
                 badge = '<span class="badge past">' + lab + '</span>'
-            when = (pretty(r['date']) if r.get('precision') == 'day' else esc(r['label']) if (r.get('precision') == 'year' and r.get('label')) else r['date'][:4] if r.get('precision') == 'year' else r['date'][:7])  # 2026-11-17: a year-precision window is not its December
+            when = (pretty(r['date']) if r.get('precision') == 'day' else f"Q{(int(r['date'][5:7]) - 1) // 3 + 1} {r['date'][:4]}" if (r.get('precision') == 'quarter' and len(r['date']) >= 7) else esc(r['label']) if (r.get('precision') == 'year' and r.get('label')) else r['date'][:4] if r.get('precision') == 'year' else r['date'][:7])  # 2026-11-17: a year-precision window is not its December; 2026-12-24: nor a quarter its last month ("2027-03" read as March for Cocrystal's "first quarter of 2027")
             href = r.get('url') or '/readouts'
             if r.get('resolution') == 'sponsor_release' and str(r.get('res_url') or '').startswith('https://') \
                     and r.get('status') != 'Reported':
