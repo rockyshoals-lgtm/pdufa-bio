@@ -2695,6 +2695,13 @@
    "was": "The by-year table had a \"Run-up 30d\" column described as the run-up \"measured over 30 trading days\". For the events from the research set (2020 to early 2026) that figure was measured over 30 calendar days, about 20 trading days; only the events added since were measured over 30 trading days, so each year's median mixed two windows. The method note also said every close was split-adjusted only, while the research set's closes for some dividend-paying companies, such as Pfizer and Merck, were also adjusted for dividends.",
    "now": "The 30-day column is removed until every event is measured over one window. The method note says which closes were also adjusted for dividends: for nine in ten of those events that moves the T-120 run-up by under 1.7 points, and it changes a one-day move only on an ex-dividend day. The T-120, peak, decision-day and T+5 figures are unchanged.",
    "source": "pdufa_runup_bifrost_v2.csv (runup_30d, eve_price) checked on 2026-12-24 against split-adjusted daily closes for the 808 events with one on file: for the 2020 to 2024 events the 30-day figure matches a window of 19 to 21 trading days, for 2026 events 30 trading days."
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/runup-by-year",
+   "was": "The run-up study's price figures included 17 AstraZeneca decisions from 2025 and 2026 whose price window starts before February 2, 2026, measured on saved closes that are on the ordinary-share basis and noisy. With them, 2025 read a median run-up from T-120 of +1.4% and a median peak of +17.2%; 2026 read a median peak of +25.9%, a median decision-day move of −0.0% and a median T+5 move of −0.6%; T-120 coverage read 1,131 of 1,165 events (97.1%).",
+   "now": "Those 17 decisions are left out of every price figure and kept in the event and approval counts, and the page says so. 2025 now reads +1.0% and +16.9%; 2026 reads +26.5%, +0.0% and −0.5%; T-120 coverage reads 1,114 of 1,148 priced events (97.0%). The site-wide medians are unchanged at the precision shown.",
+   "source": "pdufa_runup_bifrost_v2.csv and runup_study_stats.json, recomputed on 2026-12-24 without the rows listed in _runup_price_excluded.json; AstraZeneca release on its NYSE listing of ordinary shares from 2 February 2026: https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-complete-direct-listing-on-NYSE.html"
   }
  ],
  "legacy": [

@@ -15,6 +15,11 @@ except Exception:
 HERE = os.path.dirname(os.path.abspath(__file__))
 CSVF = os.path.join(HERE, "pdufa_runup_bifrost_v2.csv")
 rows = list(csv.DictReader(open(CSVF, encoding="utf-8-sig", errors="replace")))
+sys.path.insert(0, HERE)
+from runup_price_excluded import excluded  # noqa: E402
+# 2026-12-24: rows whose saved closes are held (AstraZeneca before its Feb 2, 2026 NYSE listing) stay in every count
+# and leave every price-based figure (px below). _runup_price_excluded.json lists them.
+px = [r for r in rows if not excluded(r)]
 
 
 def f(r, k):
@@ -44,6 +49,7 @@ out = {
     "date_min": min(dates), "date_max": max(dates),
     "n_approval": len(appr), "n_crl": len(crl),
     "approval_rate": round(100 * len(appr) / len(rows), 1),
+    "n_price_excluded": len(rows) - len(px),
 }
 
 print("=" * 78)
@@ -53,11 +59,13 @@ print(f"  approvals {len(appr)} ({out['approval_rate']}%)   CRLs {len(crl)}")
 
 # T-120 is the site-wide baseline: one baseline everywhere, no page quoting a different window.
 print("\n  RUN-UP FROM THE T-120 BASELINE (fractions in the csv, shown as %)")
+# coverage is a count of events with 120 sessions of history (the Pro path count on /developers and /pricing), so it
+# counts every row; the medians below use px
 t120n = sum(1 for r in rows if f(r, "T-120_T-1") is not None)
 out["t120_coverage_n"] = t120n
 out["t120_coverage_pct"] = round(100 * t120n / len(rows), 1)
 for k in ("T-120_T-1", "T-120_T-7", "T-120_T-3", "T-120_peak"):
-    vals = [f(r, k) for r in rows]
+    vals = [f(r, k) for r in px]
     m, mn = med(vals), mean(vals)
     out[k + "_median_pct"] = round(m * 100, 2) if m is not None else None
     out[k + "_mean_pct"] = round(mn * 100, 2) if mn is not None else None
@@ -67,15 +75,15 @@ print(f"    coverage: {t120n:,}/{len(rows):,} events ({out['t120_coverage_pct']}
 
 print("\n  RUN-UP INTO THE DECISION (median %, eve vs N trading days before)")
 for k in ("runup_30d", "runup_21d", "runup_14d", "runup_7d", "runup_5d", "runup_3d"):
-    m = med([f(r, k) for r in rows])
+    m = med([f(r, k) for r in px])
     out[k + "_median"] = round(m, 2) if m is not None else None
     print(f"    {k:11s} median {m:+6.2f}%" if m is not None else f"    {k:11s} n/a")
 
 print("\n  DECISION-DAY / POST REACTION (median %, vs eve close)")
 for k in ("post_1d", "post_2d", "post_5d"):
-    m = med([f(r, k) for r in rows])
-    ma = med([f(r, k) for r in appr])
-    mc = med([f(r, k) for r in crl])
+    m = med([f(r, k) for r in px])
+    ma = med([f(r, k) for r in appr if not excluded(r)])
+    mc = med([f(r, k) for r in crl if not excluded(r)])
     out[k + "_median"] = round(m, 2) if m is not None else None
     out[k + "_median_approval"] = round(ma, 2) if ma is not None else None
     out[k + "_median_crl"] = round(mc, 2) if mc is not None else None
@@ -84,7 +92,7 @@ for k in ("post_1d", "post_2d", "post_5d"):
 # absolute decision-day move by market-cap tier -- this is the "cohort move" the site quotes
 print("\n  |DECISION-DAY MOVE| BY MARKET-CAP TIER (median absolute post_1d)")
 tiers = collections.defaultdict(list)
-for r in rows:
+for r in px:
     v = f(r, "post_1d")
     if v is not None and r.get("mcap_tier"):
         tiers[r["mcap_tier"]].append(abs(v))
@@ -103,13 +111,14 @@ for r in rows:
 out["by_year"] = {}
 for y in sorted(byyr):
     g = byyr[y]
-    r30 = med([f(r, "runup_30d") for r in g])
-    p1 = med([f(r, "post_1d") for r in g])
-    t120 = med([f(r, "T-120_T-1") for r in g])
-    t120pk = med([f(r, "T-120_peak") for r in g])
-    t120n = sum(1 for r in g if f(r, "T-120_T-1") is not None)
+    gp = [r for r in g if not excluded(r)]
+    r30 = med([f(r, "runup_30d") for r in gp])
+    p1 = med([f(r, "post_1d") for r in gp])
+    t120 = med([f(r, "T-120_T-1") for r in gp])
+    t120pk = med([f(r, "T-120_peak") for r in gp])
+    t120n = sum(1 for r in gp if f(r, "T-120_T-1") is not None)
     ar = 100 * sum(1 for r in g if r.get("outcome") == "APPROVAL") / len(g)
-    out["by_year"][y] = {"n": len(g),
+    out["by_year"][y] = {"n": len(g), "n_price_excluded": len(g) - len(gp),
                          "t120_median_pct": round(t120 * 100, 2) if t120 is not None else None,
                          "t120_peak_median_pct": round(t120pk * 100, 2) if t120pk is not None else None,
                          "t120_n": t120n,

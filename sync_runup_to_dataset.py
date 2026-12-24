@@ -68,7 +68,11 @@ def main():
                     continue
                 if gap <= 45 and (best is None or gap < best[0]):
                     best = (gap, x)
-            if best:
+            if best and __import__("runup_price_excluded").excluded(best[1]):
+                # 2026-12-24: the row's saved closes are held (_runup_price_excluded.json)
+                note = "Run-up held: this decision's saved closes are being re-checked against a second source (see /corrections)"
+                n["decided_held"] += 1
+            elif best:
                 x = best[1]
                 summ = {"basis": "decided", "unit": "pct", "eve_date": x.get("eve_date") or None,
                         "t120": f2(x.get("T-120_T-1"), 100), "t30": f2(x.get("runup_30d")), "t14": f2(x.get("runup_14d")),

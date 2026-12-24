@@ -1,0 +1,8 @@
+{
+ "since": "2026-12-24",
+ "reason": "AstraZeneca's run-up study rows from 2025 and 2026 whose price window starts before February 2, 2026, the day its ordinary shares began trading on the NYSE (before that its US line was ADSs, two per ordinary share). The saved daily closes for those days are on the ordinary-share basis and noisy (see /corrections). These rows stay in every decision and approval count and are left out of every price-based figure until the closes are re-checked against a second source.",
+ "rows": ["AZN|2025-01-17", "AZN|2025-01-27", "AZN|2025-03-31", "AZN|2025-06-23", "AZN|2025-10-17",
+          "AZN|2025-11-20", "AZN|2025-11-25", "AZN|2025-12-15", "AZN|2026-02-03", "AZN|2026-02-20",
+          "AZN|2026-04-27", "AZN|2026-04-28", "AZN|2026-05-15", "AZN|2026-05-18", "AZN|2026-05-22",
+          "AZN|2026-05-28", "AZN|2026-06-12"]
+}

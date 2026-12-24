@@ -99,6 +99,11 @@ def main():
     a = ap.parse_args()
 
     rows = list(csv.DictReader(open(CSVF, encoding="utf-8-sig", errors="replace")))
+    sys.path.insert(0, HERE)
+    from runup_price_excluded import excluded, spec as _xspec  # noqa: E402
+    # 2026-12-24: rows whose saved closes are held stay in every count and leave every price figure
+    px = [r for r in rows if not excluded(r)]
+    nx = len(rows) - len(px)
     byyr = collections.defaultdict(list)
     for r in rows:
         d = (r.get("pdufa_date") or "")[:10]
@@ -112,14 +117,15 @@ def main():
     trs = []
     for y in years:
         g = byyr[y]
-        r120 = med([fnum(r, "T-120_T-1") for r in g])       # fraction
-        rpk = med([fnum(r, "T-120_peak") for r in g])       # fraction
-        n120 = sum(1 for r in g if fnum(r, "T-120_T-1") is not None)
+        gp = [r for r in g if not excluded(r)]
+        r120 = med([fnum(r, "T-120_T-1") for r in gp])      # fraction
+        rpk = med([fnum(r, "T-120_peak") for r in gp])      # fraction
+        n120 = sum(1 for r in gp if fnum(r, "T-120_T-1") is not None)
         # 2026-12-24 (OMW): no 30-day column. runup_30d is about 20 sessions (30 calendar days) for the 2020-2025 research
         # rows and 30 sessions for rows added since (extend_runup_study.py), so a median across them measures neither;
         # the page said "30 trading days". It returns once every row is measured over one window.
-        p1 = med([fnum(r, "post_1d") for r in g])            # percent
-        p5 = med([fnum(r, "post_5d") for r in g])            # percent
+        p1 = med([fnum(r, "post_1d") for r in gp])           # percent
+        p5 = med([fnum(r, "post_5d") for r in gp])           # percent
         appr = sum(1 for r in g if r.get("outcome") == "APPROVAL")
         ar = 100 * appr / len(g)
         star = "*" if y == str(TODAY.year) else ""
@@ -131,7 +137,7 @@ def main():
 
     # tier cohort table -- the numbers the decision pages quote
     tiers = collections.defaultdict(list)
-    for r in rows:
+    for r in px:
         v = fnum(r, "post_1d")
         if v is not None and r.get("mcap_tier"):
             tiers[r["mcap_tier"]].append(abs(v))
@@ -142,11 +148,11 @@ def main():
             ttrs.append(f"<tr><td class='y'>{t}</td><td class='num'>{len(tiers[t])}</td>"
                         f"<td class='num'>{st.median(tiers[t]):.1f}%</td></tr>")
 
-    chart = tier_runup_chart(rows, order)
-    allr120 = med([fnum(r, "T-120_T-1") for r in rows])
-    allpk = med([fnum(r, "T-120_peak") for r in rows])
-    n120 = sum(1 for r in rows if fnum(r, "T-120_T-1") is not None)
-    allp1 = med([fnum(r, "post_1d") for r in rows])
+    chart = tier_runup_chart(px, order)
+    allr120 = med([fnum(r, "T-120_T-1") for r in px])
+    allpk = med([fnum(r, "T-120_peak") for r in px])
+    n120 = sum(1 for r in px if fnum(r, "T-120_T-1") is not None)
+    allp1 = med([fnum(r, "post_1d") for r in px])
     appr_all = sum(1 for r in rows if r.get("outcome") == "APPROVAL")
 
     html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="index,follow,max-image-preview:large">
@@ -215,7 +221,7 @@ All run-up figures use a single <b>T-120 baseline</b> (120 trading days before t
 return from 120 trading days before the decision to the last session before it. <b>Peak run-up</b> is the
 return from that same T-120 close to the highest close anywhere in the window, which is what was actually
 on the table for anyone who sold into the run-up rather than holding to the last session. <b>Decision day</b> is the first session on/after the decision versus the prior close.
-<b>T+5</b> is five sessions after the decision versus that same prior close. {"*" + str(TODAY.year) + " is a partial year." if str(TODAY.year) in byyr else ""}<br><br>
+<b>T+5</b> is five sessions after the decision versus that same prior close.{(" Every price figure on this page leaves out " + str(nx) + " AstraZeneca decisions from 2025 and 2026 whose price window starts before February 2, 2026, the day its ordinary shares began trading on the NYSE: the saved closes for those days are on the ordinary-share basis and are being re-checked (<a href=\"/corrections\">correction</a>). They stay in the event and approval counts.") if nx else ""} {"*" + str(TODAY.year) + " is a partial year." if str(TODAY.year) in byyr else ""}<br><br>
 <b>How each year was checked.</b> From 2025 every event is a decision in our archive with its own page and primary
 source ({sum(1 for r in rows if str(r.get("pdufa_date", ""))[:4] >= "2025"):,} events). The 2020 to 2024 events
 ({sum(1 for r in rows if str(r.get("pdufa_date", ""))[:4] < "2025"):,}) were re-checked on 2026-11-20 against the FDA&rsquo;s
@@ -261,7 +267,7 @@ Merck, were also adjusted for dividends. That moves a T-120 run-up by under 1.7 
 and changes a one-day move only when that day is an ex-dividend day (checked against split-adjusted closes on
 2026-12-24). Returns are
 computed in trading days, not calendar days.<br><br>
-<b>T-120 coverage.</b> {n120:,} of {len(rows):,} events ({100*n120/len(rows):.1f}%) have a full 120 sessions of prior trading history; the rest are companies that had not been listed long enough, and they are excluded from the T-120 columns rather than measured over a short window. Coverage is 100% for {years[-1]}.<br><br><b>Limits worth stating.</b> Daily closes understate intraday ranges, so every move here is a floor, not a ceiling.
+<b>T-120 coverage.</b> {n120:,} of {len(px):,} priced events ({100*n120/len(px):.1f}%) have a full 120 sessions of prior trading history; the rest are companies that had not been listed long enough, and they are excluded from the T-120 columns rather than measured over a short window. Coverage is 100% for {years[-1]}.<br><br><b>Limits worth stating.</b> Daily closes understate intraday ranges, so every move here is a floor, not a ceiling.
 Medians hide dispersion, a typical move of a few percent coexists with a long tail of very large ones. A
 partial current year is marked with an asterisk and will move as more decisions land. Market-cap tier is assigned
 from the company's size at the time we recorded the event. This is a description of what happened historically; it

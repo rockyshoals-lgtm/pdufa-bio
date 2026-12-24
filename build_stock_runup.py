@@ -162,8 +162,9 @@ def live_runup(series, decision_date, today_et=None):
 
 def history(rows, ticker):
     ev = []
+    from runup_price_excluded import excluded   # 2026-12-24: rows whose saved closes are held
     for r in rows:
-        if (r.get("ticker") or "").upper() != ticker:
+        if (r.get("ticker") or "").upper() != ticker or excluded(r):
             continue
         v = r.get("T-120_T-1")
         if v in (None, "", "nan"):
