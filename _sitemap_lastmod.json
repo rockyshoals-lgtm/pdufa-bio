@@ -133,15 +133,15 @@
 },
 "pdufa_site_src/calendar/index.html": {
 "date": "2026-12-24",
-"hash": "876aa656c20d1ed8",
+"hash": "cba8d3ef0857cea8",
 "hv": 3,
-"ts": "2026-12-24T11:32:13-05:00"
+"ts": "2026-12-24T14:33:41-05:00"
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-24",
-"hash": "013c19d7f4d801ea",
+"hash": "48ababc7f8d88293",
 "hv": 3,
-"ts": "2026-12-24T13:51:56-05:00"
+"ts": "2026-12-24T14:33:37-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -589,9 +589,9 @@
 },
 "pdufa_site_src/corrections/index.html": {
 "date": "2026-12-24",
-"hash": "a8ed2e72fc42e49b",
+"hash": "adec62878661302f",
 "hv": 3,
-"ts": "2026-12-24T13:18:03-05:00"
+"ts": "2026-12-24T14:33:40-05:00"
 },
 "pdufa_site_src/coverage/index.html": {
 "date": "2026-12-06",
@@ -6184,9 +6184,9 @@
 },
 "pdufa_site_src/drug/amnuvx/index.html": {
 "date": "2026-12-24",
-"hash": "d57efe66b124e076",
+"hash": "e01c858fb8b425ad",
 "hv": 3,
-"ts": "2026-12-24T13:18:08-05:00"
+"ts": "2026-12-24T14:33:46-05:00"
 },
 "pdufa_site_src/drug/amondys-45/index.html": {
 "date": "2026-12-16",
@@ -6880,9 +6880,9 @@
 },
 "pdufa_site_src/drug/bezuclastinib/index.html": {
 "date": "2026-12-24",
-"hash": "a78aeacc531ef7fc",
+"hash": "d25e0ae1c1debb74",
 "hv": 3,
-"ts": "2026-12-24T08:52:47-05:00"
+"ts": "2026-12-24T14:33:46-05:00"
 },
 "pdufa_site_src/drug/bgb-11417/index.html": {
 "date": "2026-11-18",
@@ -7503,9 +7503,9 @@
 },
 "pdufa_site_src/drug/comp360/index.html": {
 "date": "2026-12-24",
-"hash": "f6fc3673f0fe100a",
+"hash": "74d00c0820397a6b",
 "hv": 3,
-"ts": "2026-12-24T02:45:08-05:00"
+"ts": "2026-12-24T14:33:47-05:00"
 },
 "pdufa_site_src/drug/corticosteroids/index.html": {
 "date": "2026-10-13",
@@ -12559,10 +12559,10 @@
 "ts": "2026-12-24T06:05:22-05:00"
 },
 "pdufa_site_src/drug/troriluzole/index.html": {
-"date": "2026-12-23",
-"hash": "96c5197a1fd3dd31",
+"date": "2026-12-24",
+"hash": "cb16cbb9768d5447",
 "hv": 3,
-"ts": "2026-12-23T20:18:16-05:00"
+"ts": "2026-12-24T14:33:46-05:00"
 },
 "pdufa_site_src/drug/truqap/index.html": {
 "date": "2026-12-24",
@@ -20809,9 +20809,9 @@
 },
 "pdufa_site_src/research/conference-runup/index.html": {
 "date": "2026-12-24",
-"hash": "698f83a8a4a955dd",
+"hash": "3de2bed51527fafc",
 "hv": 3,
-"ts": "2026-12-24T02:45:01-05:00"
+"ts": "2026-12-24T14:33:40-05:00"
 },
 "pdufa_site_src/research/fda-approval-weekdays/index.html": {
 "date": "2026-12-24",
@@ -20839,9 +20839,9 @@
 },
 "pdufa_site_src/research/index.html": {
 "date": "2026-12-24",
-"hash": "0c4adc9f8745fcbf",
+"hash": "222c870bb4c8c490",
 "hv": 3,
-"ts": "2026-12-24T11:32:13-05:00"
+"ts": "2026-12-24T14:33:40-05:00"
 },
 "pdufa_site_src/research/pdufa-stock-run-up-by-market-cap/index.html": {
 "date": "2026-12-24",
@@ -20886,9 +20886,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-24",
-"hash": "7350d31d57333bbc",
+"hash": "578e26e7bb48fc6f",
 "hv": 3,
-"ts": "2026-12-24T13:18:09-05:00"
+"ts": "2026-12-24T14:33:48-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-18",
