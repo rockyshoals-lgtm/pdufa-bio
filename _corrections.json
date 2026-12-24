@@ -2132,7 +2132,7 @@
   {
    "page": "/drug/ranibizumab",
    "was": "The description said the FDA approved ranibizumab (Susvimo Port Delivery) on May 22, 2025.",
-   "now": "States the FDA's own day, May 21, 2025, for the supplemental application, in the opening, title, description and questions.",
+   "now": "States the FDA's own day, May 21, 2025, for the supplemental application, in the opening, title, description, questions and the history row (announced May 22, 2025).",
    "source": "Drugs@FDA: BLA 761197 S-007 (Susvimo, efficacy supplement, approved May 21, 2025).",
    "date": "2026-12-24"
   },
@@ -2173,8 +2173,8 @@
   },
   {
    "page": "/drug/revumenib",
-   "was": "The title, opening and description named the drug \"revumenib (pre-emptive therapy)\", the use studied in a trial.",
-   "now": "The title, opening and description name it Revuforj (revumenib), the brand on its FDA approval. The page's heading and record rows keep the name of the tracked program.",
+   "was": "The title, opening, description and questions named the drug \"revumenib (pre-emptive therapy)\", the use studied in a trial.",
+   "now": "The title, opening, description and questions name it Revuforj (revumenib), the brand on its FDA approval. The page's heading and record rows keep the name of the tracked program.",
    "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib).",
    "date": "2026-12-24"
   },
@@ -2576,6 +2576,13 @@
    "was": "Its indication read \"Early HER2+ Metastatic Breast Cancer\".",
    "now": "It reads \"First-line HER2-positive (IHC 3+ or ISH+) unresectable or metastatic breast cancer, with pertuzumab\". The FDA's letter for BLA 761139 S-038 approves first-line treatment of unresectable or metastatic HER2-positive breast cancer; it is not an early breast cancer approval.",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761139Orig1s038;%20s042ltr.pdf"
+  },
+  {
+   "page": "/drug/anktiva",
+   "was": "The About section said \"FDA approval tracked on pdufa.bio: adults with BCG-unresponsive non-muscle invasive bladder cancer, in combination with BCG; now includes high-grade papillary-only tumors as well as CIS with or without papillary tumors (approved Oct 14, 2026)\", under an opening that says the FDA approved a supplemental application that day. ANKTIVA was first approved on April 22, 2024.",
+   "now": "PLACEHOLDER",
+   "source": "Drugs@FDA: ANKTIVA (BLA 761336) supplement 2, approved Oct 14, 2026; ANKTIVA prescribing information, revised 10/2026, section 1.",
+   "date": "2026-12-24"
   }
  ],
  "legacy": [

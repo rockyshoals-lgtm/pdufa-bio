@@ -1064,6 +1064,16 @@ def main():
         # the decision whose FDA day Drugs@FDA settled (VYVGART's announcement is the FDA's day; Susvimo's is a day earlier):
         # the questions below say the same day
         _fda_day = {dec0[4]: dec0[0]} if (dec0 is not None and _dfa_it is not None and slug in _DFA_DATE_ALIGN) else {}
+        # 2026-12-24 (PR 868 red team, leftovers): the history row of that decision carries the FDA's day too (Susvimo's
+        # row said May 22, 2025 under an opening that says May 21), with the announcement after it.
+        for (_tk, _dy), _fday in _fda_day.items():
+            if str(_fday)[:10] != str(_dy)[:10]:
+                _h = f'href="/fda-decision/{esc(_tk)}-{esc(_dy)}"><span class="t">'
+                _an = ann_day(_tk, _dy)
+                _w = (f"{pretty(_fday, 'day')} (announced {pretty(_an, 'day')})" if str(_an)[:10] != str(_fday)[:10]
+                      else pretty(_fday, 'day'))
+                events = [re.sub(r"(&middot; )" + re.escape(esc(pretty(_dy, 'day'))) + r"(?= |<)",
+                                 lambda m: m.group(1) + esc(_w), e, count=1) if _h in e else e for e in events]
         if dec0 is not None and slug in _AP_DATE_NOT_THE_DRUG:
             dec0 = None
         _exp = dfa_expanded(_dfa_it, _dfa_first)
@@ -1278,10 +1288,18 @@ def main():
             about.append(f'{name} is marketed as <a class="lit" href="/drug/{esc(bslug)}">'
                          f"{esc(bn)}</a>; the events below include those tracked under the "
                          f"brand name.")
+        # 2026-12-24 (PR 868 red team, leftovers): where Drugs@FDA lists the page's approval as a supplement, the opening
+        # states it with no use (PR 862), and the About line no longer states that day's use either: /drug/anktiva said
+        # "FDA approval tracked on pdufa.bio: adults with BCG-unresponsive ... now includes high-grade papillary-only
+        # tumors (approved Oct 14, 2026)" under an opening that says a supplemental application was approved that day.
+        _supp_day = str(dec0[0])[:10] if (_supp_kind and dec0 is not None) else ""
+        _ap_shown = [i for i in ap_inds if not (_supp_day and str(_ap_day.get(i) or "")[:10] == _supp_day)]
         if ap_inds:
-            about.append(f"FDA approval{'s' if len(ap_inds) > 1 else ''} tracked on pdufa.bio: "
-                         + "; ".join(esc(_ap_txt(i)) for i in ap_inds[:3])
-                         + ". Earlier approvals may not be listed here; the FDA label is the full record.")
+            about.append(("FDA approval" + ("s" if len(_ap_shown) > 1 else "") + " tracked on pdufa.bio: "
+                          + "; ".join(esc(_ap_txt(i)) for i in _ap_shown[:3]) + ". " if _ap_shown else "")
+                         + (f"The FDA approved a supplemental application on {esc(pretty(_supp_day))}. "
+                            if len(_ap_shown) < len(ap_inds) else "")
+                         + "Earlier approvals may not be listed here; the FDA label is the full record.")
         if rev_inds:
             about.append(f"Indication{'s' if len(rev_inds) > 1 else ''} under FDA review: "
                          + "; ".join(esc(i) for i in rev_inds[:3]) + ".")
@@ -1329,6 +1347,11 @@ def main():
 
         # FAQ: two questions, answered from the same rows the table shows, emitted as FAQPage
         # schema because drug-name queries are exactly where the AI-citation baseline (8) grows.
+        # 2026-12-24 (PR 868 red team, leftovers): the questions name the drug as the title and description do,
+        # "Revuforj (revumenib)", never the tracked program's "revumenib (pre-emptive therapy)". The page name is put
+        # back after the FAQ.
+        _page_name = name
+        name = name if _ap_combo else _ap_name
         q1 = f"When is {name}'s next FDA decision or readout?"
         if up:
             n0 = up[0]
@@ -1402,17 +1425,19 @@ def main():
         qa = [(q1, a1), (q2, a2)]
         if ap_inds or pend_inds:
             _parts = []
-            if ap_inds:
-                _ap0 = "; ".join(_ap_txt(i) for i in ap_inds[:2])
+            if _ap_shown:
+                _ap0 = "; ".join(_ap_txt(i) for i in _ap_shown[:2])
                 _parts.append("FDA-approved " + ("" if _ap0.startswith("to ") else "for ") + _ap0)
             if rev_inds:
                 _parts.append("under FDA review for " + "; ".join(rev_inds[:2]))
             if dev_inds:
                 _parts.append("in clinical trials for " + "; ".join(dev_inds[:2]))
-            qa.append((f"What is {name} used for?",
+            # a supplement's use is not stated (above); with nothing else held the question is skipped
+            if _parts:
+                qa.append((f"What is {name} used for?",
                        f"In our records {name} is " + ", and ".join(_parts) + "."
                        + (" Other approved uses may not be tracked here; the FDA label is the full record."
-                          if ap_inds else
+                          if _ap_shown else
                           f" FDA approvals before {ARCH_START} are not tracked here; Drugs@FDA is the full "
                           f"record." if ARCH_START else "")))
         if comps:
@@ -1472,6 +1497,7 @@ def main():
                      {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}}
                  for q, a in qa]},
             separators=(",", ":")) + "</script>")
+        name = _page_name
 
         # /calendar carries 47% of Bing impressions at position 5.04 and the 08-29 ranking
         # map's finding is that almost nothing links it with descriptive anchor text -- the
