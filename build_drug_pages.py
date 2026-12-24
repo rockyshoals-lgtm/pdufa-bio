@@ -452,9 +452,11 @@ _DFA_DATE_ALIGN = {"ranibizumab", "vyvgart", "enhertu"}
 # 2026-12-24 (PR 873 red team): pages whose supplement-day use the drug's current FDA label lists in section 1, read that
 # day from the label (Drugs@FDA label PDF, DailyMed, FDALabel, or the sponsor's prescribing information). Only these keep
 # that use, without the supplement's day.
+# Joenja and leniolisib are left out: our row says "APDS in children", while the label limits use to patients 4 years
+# and older weighing 27 kg or more.
 _SUPP_USE_ON_LABEL = {
     "aficamten", "ameluz", "capivasertib", "truqap", "satralizumab", "enspryng", "foundayo", "gazyva", "hyrnuo",
-    "ibtrozi", "imlunestrant", "inluriyo", "jaypirca", "jemperli", "joenja", "leniolisib", "kerendia", "mr-141",
+    "ibtrozi", "imlunestrant", "inluriyo", "jaypirca", "jemperli", "kerendia", "mr-141",
     "pombiliti", "remibrutinib", "rhapsido", "talzenna", "tecentriq", "ultomiris", "zanidatamab", "ziihera", "zoryve",
 }
 # what the questions on those pages say instead of an approval on the record's date
@@ -1308,7 +1310,12 @@ def main():
         _is_sd = lambda i: bool(_supp_day and str(_ap_day.get(i) or "")[:10] == _supp_day)
         _ap_shown = [i for i in ap_inds if not _is_sd(i) or slug in _SUPP_USE_ON_LABEL]
         _ap_txt0 = _ap_txt
-        _ap_txt = lambda i: indication_clause(i) if _is_sd(i) else _ap_txt0(i)
+        # A kept use loses the notes in brackets that tie it to that supplement ("MAPLE-HCM sNDA, aficamten vs
+        # metoprolol", "sNDA; RYZUMVI was already approved ...", "label expansion; first approved in 2023 for adults",
+        # "new indication"): Myqorzo's oHCM was first approved Dec 19, 2025, not with the Nov 13, 2026 supplement.
+        _sn = re.compile(r"\s*\((?=[^()]*(?:\bsNDA\b|\bsBLA\b|supplement|resubmission|label (?:expansion|update)|"
+                         r"new indication|\bvs\.?\b|first approved|already approved))[^()]*\)", re.I)
+        _ap_txt = lambda i: indication_clause(_sn.sub("", i)) if _is_sd(i) else _ap_txt0(i)
         if ap_inds:
             about.append(("FDA approval" + ("s" if len(_ap_shown) > 1 else "") + " tracked on pdufa.bio: "
                           + "; ".join(esc(_ap_txt(i)) for i in _ap_shown[:3]) + ". " if _ap_shown else "")
@@ -1365,8 +1372,11 @@ def main():
         # 2026-12-24 (PR 868 red team, leftovers): the questions name the drug as the title and description do,
         # "Revuforj (revumenib)", never the tracked program's "revumenib (pre-emptive therapy)". The page name is put
         # back after the FAQ.
+        # Not where the page's program is itself under FDA review: /drug/lenacapavir tracks the once-yearly injection
+        # (goal date Feb 2, 2027), and "Yeztugo (lenacapavir) is under FDA review for HIV PrEP" was false, Yeztugo having
+        # been approved for PrEP on Jun 18, 2025.
         _page_name = name
-        name = name if _ap_combo else _ap_name
+        name = name if (_ap_combo or rev_inds) else _ap_name
         q1 = f"When is {name}'s next FDA decision or readout?"
         if up:
             n0 = up[0]
@@ -1440,17 +1450,28 @@ def main():
         qa = [(q1, a1), (q2, a2)]
         if ap_inds or pend_inds:
             _parts = []
+            # 2026-12-24 (PR 873 red team): an approved drug with a pending application read as not yet approved:
+            # "Yeztugo (lenacapavir) is under FDA review for HIV pre-exposure prophylaxis (PrEP)", though the FDA
+            # approved Yeztugo for PrEP on Jun 18, 2025 (the pending sNDA is a new dosing form). Where this page holds
+            # an approval, the pending use reads "has an application under FDA review for", and, where no approved
+            # use is listed, the answer first says the drug is approved and on what day.
+            _apd = sorted(str(_fda_day.get(_dkey(r)) or _dday(r))[:10] for r in dec_rows
+                          if arch.get(_dkey(r)) == "Approved")
             if _ap_shown:
                 _ap0 = "; ".join(_ap_txt(i) for i in _ap_shown[:2])
-                _parts.append("FDA-approved " + ("" if _ap0.startswith("to ") else "for ") + _ap0)
+                _parts.append("is FDA-approved " + ("" if _ap0.startswith("to ") else "for ") + _ap0)
+            elif (_apd and rev_inds and not d.get("marketed_as") and re.match(r"^\d{4}-\d{2}-\d{2}$", _apd[-1])):
+                # not on a program page whose approval is its brand's (/drug/lenacapavir tracks a new form of Yeztugo)
+                _parts.append(f"is FDA-approved (most recently on {pretty(_apd[-1])}; the decision page names the use)")
             if rev_inds:
-                _parts.append("under FDA review for " + "; ".join(rev_inds[:2]))
+                _parts.append(("has an application under FDA review for " if _apd else "is under FDA review for ")
+                              + "; ".join(rev_inds[:2]))
             if dev_inds:
-                _parts.append("in clinical trials for " + "; ".join(dev_inds[:2]))
+                _parts.append("is in clinical trials for " + "; ".join(dev_inds[:2]))
             # a supplement's use is not stated (above); with nothing else held the question is skipped
             if _parts:
                 qa.append((f"What is {name} used for?",
-                       f"In our records {name} is " + ", and ".join(_parts) + "."
+                       f"In our records {name} " + ", and ".join(_parts) + "."
                        + (" Other approved uses may not be tracked here; the FDA label is the full record."
                           if _ap_shown else
                           f" FDA approvals before {ARCH_START} are not tracked here; Drugs@FDA is the full "
