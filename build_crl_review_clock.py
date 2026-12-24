@@ -159,7 +159,9 @@ def lede_text(f):
     # 2026-12-24 (SEO thread): the tracked AI question "how many days after submission does the FDA send a complete
     # response letter" is answered by this page's median, which sat in its second sentence; it now leads.
     return (f"A median of {g(med)} calendar days passed between the date the FDA received an original application and "
-            f"its Complete Response Letter, across the {n} released letters that print both dates. "
+            f"its Complete Response Letter, across the {n} released letters that print both dates"
+            + (f" ({k} of them print the date the application was dated or submitted, not the date it was received)"
+               if k else "") + ". "
             f"Of the {f['n']} Complete Response Letters in the FDA's release (rescinded letters left out), {n} are on an "
             f"original application, name no earlier FDA action, and print the date the FDA received the application"
             + (f" (or, for {k}, only the date it was dated or submitted)" if k else "") +
