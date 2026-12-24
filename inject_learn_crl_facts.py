@@ -111,7 +111,7 @@ def main():
                 .replace("</", "<\\/") + "</script>")
     h = re.sub(r'<script type="application/ld\+json">(\{[^<]*"FAQPage"[^<]*\})</script>', ld, h, count=1)
     # 4. a description that says what the page holds
-    desc = (f"A Complete Response Letter (CRL) is the FDA's notice that it won't approve an application as submitted. "
+    desc = (f"A Complete Response Letter (CRL) is the FDA's notice it won't approve an application as submitted. "
             f"What {S['n_crl']} FDA-released CRLs cite, and how long approval took.")
     h = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + esc(desc) + m.group(2), h, count=1)
     h = re.sub(r'(<meta property="og:description" content=")[^"]*(")', lambda m: m.group(1) + esc(desc) + m.group(2), h,
