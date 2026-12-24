@@ -120,7 +120,7 @@ def main():
         rpk = med([fnum(r, "T-120_peak") for r in g])       # fraction
         n120 = sum(1 for r in g if fnum(r, "T-120_T-1") is not None)
         # 2026-12-24 (OMW): no 30-day column. runup_30d is about 20 sessions (30 calendar days) for the research rows
-        # (through January 2026) and 30 sessions for rows added since (extend_runup_study.py), so a median across them measures neither;
+        # (through February 2, 2026) and 30 sessions for rows added later by extend_runup_study.py, so a median across them measures neither;
         # the page said "30 trading days". It returns once every row is measured over one window.
         p1 = med([fnum(r, "post_1d") for r in g])            # percent
         p5 = med([fnum(r, "post_5d") for r in g])            # percent
@@ -260,7 +260,7 @@ were not a PDUFA approval or CRL (trial readouts, advisory votes, emergency use 
 generic-drug and device actions), matched neither the action nor its announcement, counted one action twice, or were
 priced under a company with no stake in the drug were removed. These events have no per-decision pages on this site. Prices are
 split-adjusted daily closes (Polygon through 2026-11-09, FMP since; checked close by close at the switch); for the events
-that came from the research set (through January 2026), the closes of some dividend-paying companies, such as Pfizer and
+that came from the research set (through February 2, 2026), the closes of some dividend-paying companies, such as Pfizer and
 Merck, were also adjusted for dividends. Those closes feed the price on the eve of the decision, the decision-day move and
 the T+5 move. The T-120 run-up and the peak use split-adjusted closes at both ends, so the dividend adjustment does not
 affect them. It changes a decision-day move only when that day is an ex-dividend day, and a T+5 move only when an

@@ -12,10 +12,17 @@ import statistics as st
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
+def _sg(x):
+    """Signed one-decimal percent; a value that rounds to zero reads 0.0% (2026-12-24)."""
+    return "0.0%" if round(x, 1) == 0 else f"{x:+.1f}%"
+
+
 # The "80th event has not been announced" claim is a statement of ABSENCE. It is dated from
 # _sls_verified_through.json, which check_sls_filings.py only advances when EDGAR confirms SELLAS
 # has filed nothing material. Never from the clock: stamping today's date on an unverified negative
 # is how a site ends up confidently wrong the morning after an announcement.
+
+
 def _verified_through():
     import json as _json
     p = os.path.join(HERE, "_sls_verified_through.json")
@@ -180,8 +187,8 @@ def main():
         volx = f'{e["vol_x"]:.1f}x' if e.get("vol_x") else "n/a"
         trs.append(
             f'<tr><td class="dt">{e["trade_date"]}</td><td>{e["label"]}</td>'
-            f'<td class="num" style="color:{c(e["day_of_pct"])}">{e["day_of_pct"]:+.1f}%</td>'
-            f'<td class="num" style="color:{c(e["plus5_pct"])}">{e["plus5_pct"]:+.1f}%</td>'
+            f'<td class="num" style="color:{c(e["day_of_pct"])}">{_sg(e["day_of_pct"])}</td>'
+            f'<td class="num" style="color:{c(e["plus5_pct"])}">{_sg(e["plus5_pct"])}</td>'
             f'<td class="num">{volx}</td></tr>')
 
     html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="index,follow,max-image-preview:large">
@@ -297,8 +304,8 @@ trailing 30-day average. Computed from split-adjusted daily closes (FMP; Polygon
 <h3>What the reaction record shows</h3>
 <div class="fact">Across {len(EV)} dated events, the <b>mean absolute day-of move was {mean_abs:.1f}%</b> and the median
 absolute move was {med_abs:.1f}%. {up} of {len(EV)} ({100*up/len(EV):.0f}%) closed higher on the day.</div>
-<div class="fact">The mean signed day-of move was <b>{st.mean(dayof):+.1f}%</b>, while the mean move measured five
-sessions later was <b>{mean_p5:+.1f}%</b>: i.e. on average the five-day drift after these events was larger
+<div class="fact">The mean signed day-of move was <b>{_sg(st.mean(dayof))}</b>, while the mean move measured five
+sessions later was <b>{_sg(mean_p5)}</b>: i.e. on average the five-day drift after these events was larger
 and more positive than the day-of reaction.</div>
 <div class="fact">Only 4 of {len(EV)} events produced a day-of move of 10% or more in absolute terms; the largest
 single-day gain was +16.7% (Dec 29, 2025, the 72-event update) and the largest loss was &minus;17.0% (Jan 28, 2025,

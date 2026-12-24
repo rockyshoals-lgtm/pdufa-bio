@@ -176,12 +176,17 @@ def study_figures():
     return out
 
 
+def _sg(x):
+    """Signed one-decimal percent; a value that rounds to zero reads 0.0%, never -0.0% or +0.0% (2026-12-24)."""
+    return "0.0%" if round(x, 1) == 0 else f"{x:+.1f}%"
+
+
 def run_text(t1):
-    return f"{t1 * 100:+.1f}%"
+    return _sg(t1 * 100)
 
 
 def day_text(d1):
-    return f"{d1:+.1f}%"
+    return _sg(d1)
 
 
 def expected(fig, tk, d):

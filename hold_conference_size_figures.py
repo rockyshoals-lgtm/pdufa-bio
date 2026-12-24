@@ -57,7 +57,7 @@ CORR_RX = re.compile(r'<div class="card" data-conf-size-held style="border-color
 MIX_RX = re.compile(r'(<!--TW:B-->)?(<div class="pd-tw">)?<table><caption>Point-in-time market-cap mix:.*?</table>', re.S)
 IMG_ALT_OLD = "Biotech conference run-up by year, market-cap tier, and the post-event fade"
 IMG_ALT_NEW = "Biotech conference run-up by year and the post-event fade (by-size panel held)"
-IMG_V = "/research/conference_runup.png?v=6"
+IMG_V = "/research/conference_runup.png?v=7"
 
 TIME_OLD = "We now compute market cap <b>as of the day of each presentation</b>"
 TIME_NEW = "We now compute market cap <b>as of the last trading day before each row&rsquo;s anchor day</b>"
@@ -116,9 +116,9 @@ def study_page(h):
         h = h.replace(IMG_ALT_OLD, IMG_ALT_NEW)
         n += 1
     h2 = re.sub(r"/research/conference_runup\.png\?v=\d+", IMG_V, h)
-    h2 = re.sub(r'(<img src="/research/conference_runup\.png\?v=6"[^>]*?) height="1500"', r'\1 height="750"', h2)
+    h2 = re.sub(r'(<img src="/research/conference_runup\.png\?v=\d+"[^>]*?) height="1500"', r'\1 height="750"', h2)
     h2 = h2.replace('content="https://www.pdufa.bio/research/conference_runup.png"',
-                    'content="https://www.pdufa.bio/research/conference_runup.png?v=6"')
+                    'content="https://www.pdufa.bio/research/conference_runup.png?v=7"')
     if h2 != h:
         h, n = h2, n + 1
     if TIME_OLD in h:
