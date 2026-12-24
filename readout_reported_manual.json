@@ -2718,6 +2718,32 @@
    "source_url": "https://www.amgen.com/newsroom/press-releases/2026/08/tezspire-demonstrates-positive-phase-3-results-in-eosinophilic-esophagitis-across-both-co-primary-and-all-key-secondary-endpoints",
    "guided_window": "2026-07-15",
    "note": "OMW 2026-12-23: found on re-check of passed readouts; row had said no topline found"
+  },
+  {
+   "id": "readout_mrk_2026-12-17-interpath005",
+   "t": "MRK",
+   "drug": "intismeran autogene (V940/mRNA-4157) + KEYTRUDA (pembrolizumab)",
+   "reported_date": "2026-12-17",
+   "outcome": "reported",
+   "summary": "Merck & Co., Inc. reported this readout on 2026-12-17: “Merck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA (pembrolizumab) in Patients with Radically Resected High-Risk Muscle-Invasive Urothelial Cancer” (Merck and Moderna release, Business Wire, December 17, 2026, 6:45 am EST). Per the company, “met the pre-specified interim efficacy threshold for disease-free survival (DFS)”.",
+   "source_url": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/",
+   "guided_window": "",
+   "trial": "INTerpath-005 (Phase 2)",
+   "indication": "Radically resected high-risk muscle-invasive urothelial carcinoma",
+   "note": "OMW 2026-12-23: Dec 17-24 readout news check"
+  },
+  {
+   "id": "readout_azn_2026-12-22-lavender",
+   "t": "AZN",
+   "drug": "Saphnelo (anifrolumab)",
+   "reported_date": "2026-12-22",
+   "outcome": "positive",
+   "summary": "AstraZeneca/Alexion reported this readout on 2026-12-22: “Saphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints” (AstraZeneca release, published 22 December 2026 (no time printed)). Per the company, “The primary endpoint was the proportion of patients treated with Saphnelo achieving CLASI-70.”.",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
+   "guided_window": "",
+   "trial": "LAVENDER (Phase III)",
+   "indication": "Cutaneous lupus erythematosus (CLE)",
+   "note": "OMW 2026-12-23: Dec 17-24 readout news check"
   }
  ]
 }

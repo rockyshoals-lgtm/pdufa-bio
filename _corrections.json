@@ -1729,6 +1729,20 @@
    "now": "Shown as reported on Aug 27, 2026, linking Amgen's release, which says TEZSPIRE met both co-primary and all key secondary endpoints.",
    "source": "Amgen press release, August 27, 2026 (https://www.amgen.com/newsroom/press-releases/2026/08/tezspire-demonstrates-positive-phase-3-results-in-eosinophilic-esophagitis-across-both-co-primary-and-all-key-secondary-endpoints)",
    "date": "2026-12-23"
+  },
+  {
+   "page": "/ticker/SER",
+   "was": "The Serina SER-252 single-ascending-dose topline row said the first half of 2027 after Serina's December 17, 2026 release moved it to the fourth quarter of 2027.",
+   "now": "Dated the fourth quarter of 2027 (quarter precision), quoting the December 17 release.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/17/3424137/0/en/serina-therapeutics-reports-positive-unblinded-results-from-first-two-single-dose-cohorts-of-ser-252-registrational-study-in-advanced-parkinson-s-disease.html",
+   "date": "2026-12-23"
+  },
+  {
+   "page": "/ticker/MGNX",
+   "was": "The MacroGenics lorigerlimab LINNET row still expected updated results in the first half of 2027 after MacroGenics said on December 21, 2026 that it is discontinuing lorigerlimab in clear cell gynecologic cancer.",
+   "now": "Removed from the upcoming readouts: MacroGenics is discontinuing lorigerlimab in clear cell gynecologic cancer and stopped LINNET enrollment (release of December 21, 2026).",
+   "source": "https://www.globenewswire.com/news-release/2026/12/21/3425655/0/en/macrogenics-discontinues-lorigerlimab-development-in-clear-cell-gynecologic-cancer.html",
+   "date": "2026-12-23"
   }
  ],
  "legacy": [

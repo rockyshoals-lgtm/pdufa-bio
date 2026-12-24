@@ -29029,44 +29029,6 @@ export default [
   }
  },
  {
-  "id": "readout_mgnx_2027-06-30-lorigerlim",
-  "t": "MGNX",
-  "company": "MacroGenics, Inc.",
-  "d": "2027-06-30",
-  "dp": "year",
-  "name": "Lorigerlimab LINNET (Phase 2), 3 mg/kg Q3W cohort Updated results",
-  "type": "Readout",
-  "ta": "Oncology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402151/0/en/macrogenics-reports-third-quarter-2026-financial-results-and-highlights-recent-corporate-progress.html",
-  "ua": "2026-11-25T20:40:23Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "Advanced clear cell gynecologic cancer",
-   "market_cap_usd": null,
-   "program": "Lorigerlimab",
-   "trial": "LINNET (Phase 2), 3 mg/kg Q3W cohort",
-   "guided_precision": "half",
-   "guided_window": "2027-H1",
-   "guided_label": "first half of 2027",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-12",
-   "guidance_text": "report updated results in the first half of 2027",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3402151/0/en/macrogenics-reports-third-quarter-2026-financial-results-and-highlights-recent-corporate-progress.html",
-   "source": "company guidance (company release)",
-   "readout_described": "Updated results",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the 11-12 Q3 release: '...20 CCGC patients at a lower dose of 3 mg/kg Q3W by year end 2026, and report updated results in the first half of 2027.' Trial name LINNET confirmed by MacroGenics' own 10-26 GlobeNewswire release (FMP feed).",
-   "date_history": [
-    {
-     "date": "2027-06-30",
-     "note": "created 2026-11-25 from the company's own statement (press release 2026-11-12)"
-    }
-   ],
-   "ta_basis": "Company release: indication stated as Advanced clear cell gynecologic cancer"
-  }
- },
- {
   "id": "readout_mist_2028-12-31",
   "t": "MIST",
   "company": "Milestone Pharmaceuticals Inc.",
@@ -38513,39 +38475,45 @@ export default [
   "id": "readout_ser_2027-06-30",
   "t": "SER",
   "company": "Serina Therapeutics, Inc.",
-  "d": "2027-06-30",
-  "dp": "year",
+  "d": "2027-12-31",
+  "dp": "quarter",
   "name": "SER-252 (POZ-apomorphine) SER-252 registrational trial (single-ascending-dose portion)\u2026",
   "type": "Readout",
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/0001708599/000170859926000069/ser-20261112xex991_earning.htm",
-  "ua": "2026-11-26T23:43:23Z",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3424137/0/en/serina-therapeutics-reports-positive-unblinded-results-from-first-two-single-dose-cohorts-of-ser-252-registrational-study-in-advanced-parkinson-s-disease.html",
+  "ua": "2026-12-24T01:10:59Z",
   "_d": {
    "nct_id": null,
    "indication": "Parkinson's disease with motor fluctuations",
    "market_cap_usd": null,
    "program": "SER-252 (POZ-apomorphine)",
    "trial": "SER-252 registrational trial (single-ascending-dose portion)",
-   "guided_precision": "half",
-   "guided_window": "2027-H1",
-   "guided_label": "in the first half of 2027",
-   "guided_form": "8-K",
-   "guided_filed": "2026-11-12",
-   "guidance_text": "The trial continues to assess safety, tolerability, pharmacokinetics and exploratory clinical measures of motor function, with topline data from the single-ascending-dose portion expected in the first half of 2027.",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0001708599/000170859926000069/ser-20261112xex991_earning.htm",
-   "source": "company guidance (SEC filing)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q4",
+   "guided_label": "in the fourth quarter of 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-17",
+   "guidance_text": "the Company expects topline data from the SAD portion of the study in the fourth quarter of 2027",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/17/3424137/0/en/serina-therapeutics-reports-positive-unblinded-results-from-first-two-single-dose-cohorts-of-ser-252-registrational-study-in-advanced-parkinson-s-disease.html",
+   "source": "company guidance (company release)",
    "readout_described": "Topline single-ascending-dose data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Read SEC EX-99.1 (Serina Q3 2026 results, 2026-11-12, 'NYSE American: SER'). Quote verbatim: 'The trial continues to assess safety, tolerability, pharmacokinetics and exploratory clinical measures of motor function, with topline data from the single-ascending-dose portion expected in the first\u2026",
    "date_history": [
     {
      "date": "2027-06-30",
      "note": "created 2026-11-26 from the company's own statement (8-K 2026-11-12)"
+    },
+    {
+     "date": "2027-12-31",
+     "changed": "2026-12-23",
+     "why": "Re-sourced to the company's newest statement (press release 2026-12-17): \u201cthe Company expects topline data from the SAD portion of the study in the fourth quarter of 2027\u201d. Was 2027-06-30 (year, in the first half of 2027)."
     }
    ],
    "ta_basis": "Sponsor SEC filing: indication stated as Parkinson's disease with motor fluctuations"
-  }
+  },
+  "dm": "2027-12"
  },
  {
   "id": "readout_ikt_2027-06-30",
@@ -54451,6 +54419,74 @@ export default [
    "adcom_date": "2027-02-08",
    "adcom_source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
    "adcom_source_quote": "The meeting will be held on February 8, 2027, from 8:30 a.m. to 4:00 p.m. Eastern Time."
+  }
+ },
+ {
+  "id": "readout_mrk_2026-12-17-interpath005",
+  "t": "MRK",
+  "company": "Merck & Co., Inc.",
+  "d": "2026-12-17",
+  "dp": "day",
+  "name": "intismeran autogene + KEYTRUDA Phase 2 INTerpath-005 interim analysis (with Moderna)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/",
+  "ua": "2026-12-24T01:10:59Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Radically resected high-risk muscle-invasive urothelial carcinoma",
+   "market_cap_usd": null,
+   "program": "intismeran autogene (V940/mRNA-4157) + KEYTRUDA (pembrolizumab)",
+   "trial": "INTerpath-005 (Phase 2)",
+   "source_url": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/",
+   "source": "company release",
+   "readout_described": "topline / interim results",
+   "review": "Merck & Co., Inc. reported this readout on 2026-12-17: \u201cMerck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA (pembrolizumab) in Patients with Radically Resected High-Risk Muscle-Invasive Urothelial Cancer\u201d (Merck and Moderna release, Business Wire, December 17, 2026, 6:45 am EST). Per the company, \u201cmet the pre-specified interim efficacy threshold for disease-free survival (DFS)\u201d",
+   "reported_source_url": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/",
+   "date_history": [
+    {
+     "date": "2026-12-17",
+     "note": "created 2026-12-23 from the company's own release of 2026-12-17 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Radically resected high-risk muscle-invasive urothelial carcinoma",
+   "red_team": "2026-12-23: release read at its primary source; quote, trial and date checked."
+  }
+ },
+ {
+  "id": "readout_azn_2026-12-22-lavender",
+  "t": "AZN",
+  "company": "AstraZeneca/Alexion",
+  "d": "2026-12-22",
+  "dp": "day",
+  "name": "Saphnelo (anifrolumab) Phase III LAVENDER topline",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
+  "ua": "2026-12-24T01:10:59Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Cutaneous lupus erythematosus (CLE)",
+   "market_cap_usd": null,
+   "program": "Saphnelo (anifrolumab)",
+   "trial": "LAVENDER (Phase III)",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
+   "source": "company release",
+   "readout_described": "topline / interim results",
+   "review": "AstraZeneca/Alexion reported this readout on 2026-12-22: \u201cSaphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints\u201d (AstraZeneca release, published 22 December 2026 (no time printed)). Per the company, \u201cThe primary endpoint was the proportion of patients treated with Saphnelo achieving CLASI-70.\u201d",
+   "reported_source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
+   "date_history": [
+    {
+     "date": "2026-12-22",
+     "note": "created 2026-12-23 from the company's own release of 2026-12-22 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Cutaneous lupus erythematosus (CLE)",
+   "red_team": "2026-12-23: release read at its primary source; quote, trial and date checked."
   }
  }
 ];
