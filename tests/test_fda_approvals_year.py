@@ -69,7 +69,9 @@ def main():
         m = re.search(r"Drugs@FDA types (\d+) of them as Type 1", text(lede.group(1)) if lede else "")
         if not m or int(m.group(1)) != want:
             fails.append(f"/fda-approvals/{yr} lede says {m.group(1) if m else 'no'} Type 1; the cache has {want}")
-        tab = re.search(r"<h2>By month</h2><table>(.*?)</table>", doc, re.S)
+        # inject_mobile_polish.py wraps every table in <!--TW:B--><div class="pd-tw"> later in the rebuild (CI run
+        # 51572975884 read that page as a table with no rows and failed); the wrapper is allowed, nothing else is.
+        tab = re.search(r'<h2>By month</h2>(?:<!--TW:B--><div class="pd-tw">)?<table>(.*?)</table>', doc, re.S)
         col = sum(int(r[1]) for r in re.findall(r"<tr><td><a [^>]*>[^<]*</a></td><td>(\d+)</td><td>(\d+)</td>",
                                                 tab.group(1) if tab else ""))
         if col != want:
