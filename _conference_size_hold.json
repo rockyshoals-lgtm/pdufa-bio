@@ -4,7 +4,7 @@
  "reason": "The conference run-up study's point-in-time company sizes (cap_tier_pit, mcap_pit) multiply a close by the latest SEC share count on or before each row's anchor day, taken from a cache that mixes shares outstanding with shares issued (Merck's quarter-end 'issued' count of 3,577,103,522 against about 2.5 billion outstanding, so $311.9B in place of about $216.7B on October 24, 2025), with XBRL scale errors (one ticker at 55.3 billion shares) and with ADS counts next to ordinary-share counts. A rough check flagged 211 of the 1,106 measured rows as taking an issued or mixed count (238 with the scale errors), 20 of which would change tier with the lower count; flag_conference_size_rows.py writes the list to conf_study/conference_size_flagged_rows.csv. The study's by-size figures are held until the sizes are re-measured from shares outstanding and checked. The figures that do not use size (overall, by year, by conference) are not affected. Set held to false to stop the hold: hold_conference_size_figures.py then does nothing.",
  "image": {
   "path": "pdufa_site_src/research/conference_runup.png",
-  "sha256": "d307401baea7a89be002ebfd03ab6d039555b6de6d46706481e0e82a26b033fe",
-  "note": "The study's hero image (also og:image and the Article JSON-LD image) with its by-size panel replaced by a held notice on 2026-12-24. No builder writes it; the guard checks this hash so the old image cannot come back."
+  "sha256": "808fd5f7e14322fad70f30b7f4d67b7239c7389c3d008167cc9ca7ac5e2404bc",
+  "note": "The study's hero image (also og:image and the Article JSON-LD image) with its by-size panel replaced by a held notice on 2026-12-24. No builder writes it; the guard checks this hash so the old image cannot come back. Path labels fixed the same day: the D-30 median (-0.03%) reads 0.0, and the D-10 label (+0.6) no longer overlaps the panel title."
  }
 }
