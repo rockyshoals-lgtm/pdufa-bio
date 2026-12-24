@@ -292,6 +292,25 @@ def main():
                 out += s
         return out.strip()
 
+    run_rows = {}
+    for _p in glob.glob(os.path.join(SITE, "fda-decision", "*", "index.html")):
+        _tk = os.path.basename(os.path.dirname(_p)).split("-", 1)[0]
+        _n = run_rows.setdefault(_tk, [0, 0])
+        _n[1] += 1
+        _n[0] += "<span>120-day run-up (T-120→T-1)</span>" in open(_p, encoding="utf-8", errors="replace").read()
+
+    def runup_clause(tk, upcoming=True):
+        """2026-12-24 (OMW): the hub snippet said "Source document and measured run-up on every one." on 184 hubs,
+        while 94 of them had upcoming catalysts only (whose pages carry no measured run-up) or a past decision page
+        without a run-up figure. The sentence now speaks of the hub's own decision pages and counts their run-up rows;
+        a hub with no decision page gets none."""
+        n, m = run_rows.get(tk, (0, 0))
+        if not m:
+            return ""   # no decision page: nothing measured for "every one" to refer to
+        if n == m:
+            return " Source document on every one, and a measured run-up on every past decision."
+        return f" Source document on every one, and a measured run-up on {n} of {m} past decisions."
+
     def ticker_desc(tk, doc=""):
         """The snippet for /ticker/{TK}, read from the page it describes.
 
@@ -340,8 +359,11 @@ def main():
             # keeps its hub address; the current symbol leads the snippet, where a searcher for it looks.
             lm = re.search(r'data-listing="([^"]+)"', doc)
             lead = f"{tk}, now {html.unescape(lm.group(1))}: " if lm else ""
-            return fit([f"{lead}{co} ({tk}) FDA catalyst hub." if not lm else f"{lead}{co} FDA catalyst hub.", nxt, hist,
-                        "" if empty else " Source document and measured run-up on every one."])
+            out = fit([f"{lead}{co} ({tk}) FDA catalyst hub." if not lm else f"{lead}{co} FDA catalyst hub.", nxt, hist,
+                       "" if empty else runup_clause(tk, bool(re.search(r"\b[1-9]\d* upcoming", " ".join(state))))])
+            if len(out) < DESC_MIN_KEEP:
+                out = fit([out, " Facts only, not investment advice."])
+            return out
 
         co = short_company(name_of.get(tk, ""), tk)
         up = sorted([r for r in by_tk.get(tk, [])
@@ -361,7 +383,7 @@ def main():
 
         hist = f" {dec} FDA decision{'s' if dec != 1 else ''} on record." if dec else ""
         return fit([f"{co} ({tk}) FDA catalysts.", nxt, hist,
-                    " Source document and measured run-up on every one." if (up or dec) else ""])
+                    runup_clause(tk, bool(up)) if (up or dec) else ""])
 
     facts = decision_facts()
 

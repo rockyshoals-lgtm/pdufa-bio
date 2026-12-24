@@ -44,7 +44,7 @@ RETIRED_1015 = {
 ALLOWED = {"corrections/index.html", "changelog/index.html"}
 HIST = re.compile(r'<h2>FDA decision history \((\d+)\)</h2>')
 PAST = re.compile(r'(\d+) past FDA decisions?(?=</div>)')
-DESC = re.compile(r'(\d+) past FDA decisions?\.( Source document and measured run-up on every one\.)?(?=")')
+DESC = re.compile(r'(\d+) past FDA decisions?\.( Source document[^"]*?\.)?(?=")')
 ROW = re.compile(r'<a class="row" href="/fda-decision/[^"]+"')
 
 

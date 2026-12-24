@@ -41,13 +41,13 @@ END = re.compile(r'<h2|<a class="cta"|<!--TICKERFAQ:BEGIN-->')
 STUDY = re.compile(r'FDA decisions in the run-up study \(n=[1-9]')
 # Sarepta and 33 other hubs built with no decision page say "0 past FDA decisions" over a run-up table of real ones
 ZERO_D = re.compile(r'(?:No past FDA decision on file|0 past FDA decisions)\.'
-                    r'(?=(?: Source document and measured run-up on every one\.)?")')      # description, og, twitter
+                    r'(?=(?: Source document[^"]*?\.)?")')      # description, og, twitter
 ZERO_S = re.compile(r'(?:no past FDA decision on file|0 past FDA decisions)(?=</div>)')    # the summary line
 ABOVE = re.compile(r', so the decision history above does not list (it|them)\.')
 
 
 LD = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
-DCOUNT = re.compile(r'(\d+) past FDA decisions?\.(?=(?: Source document and measured run-up on every one\.)?")')
+DCOUNT = re.compile(r'(\d+) past FDA decisions?\.(?=(?: Source document[^"]*?\.)?")')
 
 
 def rows_of(doc):

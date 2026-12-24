@@ -226,7 +226,7 @@ def main():
         elif run is not None:
             # 2026-12-24 (OMW): 44 pages the study measured never carried the run-up row (their page builder had no
             # price window). Add it right after Outcome, ahead of the decision-day move, so every measured event
-            # shows its run-up (the ticker hubs' "measured run-up on every one" rests on this).
+            # shows its run-up (fix_meta_lengths.runup_clause counts these rows for the ticker hub snippets).
             m = OUTCOME_ROW.search(new)
             if m:
                 new = (new[:m.end()] + f'<div class="kv"><span>120-day run-up (T-120→T-1)</span><b>{run}</b></div>'
