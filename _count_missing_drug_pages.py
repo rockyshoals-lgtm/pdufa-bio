@@ -9,5 +9,5 @@ for k, v in c.items():
         if x["kind"] == "new application":
             new.setdefault(x["app"], x)
 miss = [x for x in new.values() if slug(x["generic"].split(",")[0]) not in have and slug(x["brand"]) not in have]
-nme = [x for x in miss if "Type 1" in x.get("class", "")]
+nme = [x for x in miss if re.match(r"Type 1\b", x.get("class", "") or "")]
 print(f"2025-2026 new-application approvals (openFDA): {len(new)}; without a /drug/ page: {len(miss)}; of those Type 1 NMEs: {len(nme)}")
