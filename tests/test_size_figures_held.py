@@ -58,6 +58,7 @@ ANY_PAGE = [
     ("by-size claim", re.compile(r"falls cleanly with size|swings about \d+&times; more than a large-cap|"
                                  r"median decision-day move scales with size|Smaller companies move far more")),
     ("nano-cap figure", re.compile(r"\d+(?:\.\d)?% for nano-caps")),
+    ("pointer to held cohort figures", re.compile(r"cohort figures on the (?:<a [^>]*>)?run-up study(?:</a>)? are the larger statistical base")),
     ("market-cap study Dataset", re.compile(r"<!--CAPDS:BEGIN-->")),
     ("research tier count", re.compile(r"run-up by market cap \([\d,]+ decisions\)|[\d,]+ FDA decisions \(20\d\d-20\d\d\) "
                                        r"with pre-decision stock run-up by market-cap cohort")),

@@ -217,6 +217,8 @@ def common(h):
     h, k = re.subn(CAP_SENT, "", h); n += k
     h, k = drop_elements(h, HOME_CHIP); n += k
     h, k = re.subn(HOME_GLOSS, "", h); n += k
+    # ticker run-up box (build_stock_runup.py): it points readers to the study's cohort figures, which are held
+    h, k = re.subn(r", and the cohort figures on the (?:<a [^>]*>)?run-up study(?:</a>)? are the larger statistical base\.", ".", h); n += k
     return h, n
 
 
