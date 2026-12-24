@@ -200,6 +200,9 @@ jobs:
       # (--write-csv comes after a red team re-derives a sample from the filings). A failed read keeps the cache.
       - name: "Run-up study: market cap measured from SEC share counts (record only)"
         continue-on-error: true
+        # reads stop after 240 s (--budget) or 5 failures in a row; the step is cut at 6 minutes either way, and a
+        # cut or failed step leaves the rebuild running (continue-on-error) with the previous cache in place.
+        timeout-minutes: 6
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
         run: python measure_runup_mcap.py --fetch

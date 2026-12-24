@@ -287,18 +287,25 @@ def save_json(path, obj):
 
 def _get(url):
     req = urllib.request.Request(url, headers={"User-Agent": SEC_UA, "Accept-Encoding": "identity"})
-    with urllib.request.urlopen(req, timeout=40) as r:
+    with urllib.request.urlopen(req, timeout=20) as r:
         return json.loads(r.read().decode("utf-8"))
 
 
-def fetch(rows, cikmap, cache, today):
-    """Read companyfacts for each needed CIK whose cache is missing or behind its latest eve date."""
+def fetch(rows, cikmap, cache, today, budget=240.0, max_fail_run=5):
+    """Read companyfacts for each needed CIK whose cache is missing or behind its latest eve date.
+
+    A slow or failing SEC must not hold up the rebuild: the reads stop once `budget` seconds have passed, or after
+    `max_fail_run` failures in a row, and whatever was read is kept. The companies not reached are read on the next
+    run, since their cache entries are still missing or old."""
+    t0 = time.monotonic()
+    fail_run = 0
     need = defaultdict(str)
     for r in rows:
         t = r["ticker"].upper()
         if t in cikmap and not foreign_ticker(t):
             need[cikmap[t][0]] = max(need[cikmap[t][0]], r["eve_date"])
     read = failed = 0
+    stopped = ""
     for cik, last_eve in sorted(need.items()):
         k = str(cik)
         c = cache.get(k)
@@ -306,6 +313,12 @@ def fetch(rows, cikmap, cache, today):
             latest = max((e.get("end", "") for e in c.get("shares", [])), default="")
             if latest >= last_eve or (today - _d(c["fetched"])).days < REFETCH_DAYS:
                 continue
+        if time.monotonic() - t0 > budget:
+            stopped = f"time budget of {budget:.0f}s used"
+            break
+        if fail_run >= max_fail_run:
+            stopped = f"{fail_run} failures in a row"
+            break
         time.sleep(0.17)   # SEC fair access: under 6 requests a second
         try:
             facts = _get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json")
@@ -315,14 +328,19 @@ def fetch(rows, cikmap, cache, today):
                 cache[k] = {"missing": True, "name": "", "shares": [], "splits": [], "filings": []}
             else:
                 failed += 1
+                fail_run += 1
                 print(f"::warning::SEC companyfacts CIK {cik}: HTTP {e.code}; keeping the cached entry")
                 continue
         except Exception as e:  # noqa: BLE001
             failed += 1
+            fail_run += 1
             print(f"::warning::SEC companyfacts CIK {cik}: {e.__class__.__name__}; keeping the cached entry")
             continue
+        fail_run = 0
         cache[k]["fetched"] = today.isoformat()
         read += 1
+    if stopped:
+        print(f"::warning::SEC reads stopped early ({stopped}); the rest are read on the next run")
     print(f"fetched {read} companyfacts, {failed} failed, {len(need)} companies needed")
     return cache
 
@@ -342,6 +360,7 @@ def main(argv=None):
     g.add_argument("--dry-run", action="store_true")
     g.add_argument("--write-csv", action="store_true")
     ap.add_argument("--fetch", action="store_true", help="read SEC companyfacts (CI)")
+    ap.add_argument("--budget", type=float, default=240.0, help="seconds of SEC reads per run (default 240)")
     ap.add_argument("--inspect", metavar="TICKER", help="print the cached share counts for one ticker")
     a = ap.parse_args(argv)
 
@@ -353,7 +372,7 @@ def main(argv=None):
     cache = load_cache()
     today = dt.date.today()
     if a.fetch:
-        cache = fetch(rows, cikmap, cache, today)
+        cache = fetch(rows, cikmap, cache, today, budget=a.budget)
         save_json(CACHEF, cache)
     if a.inspect:
         t = a.inspect.upper()

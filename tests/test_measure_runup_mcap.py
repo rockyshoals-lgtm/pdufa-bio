@@ -144,8 +144,40 @@ def record_checks():
     return bad, len(recs)
 
 
+def fetch_limits():
+    """A slow or failing SEC cannot hold up the rebuild: reads stop at the time budget or after 5 failures in a row,
+    and nothing already cached is lost. No network: _get is replaced and sleep is a no-op."""
+    import datetime as dt
+    bad = []
+    rows = [row(f"T{i}", "2026-01-02", "10", "X") for i in range(12)]
+    cikmap = {f"T{i}": (1000 + i, "X") for i in range(12)}
+    real_get, real_sleep = M._get, M.time.sleep
+    calls = []
+    try:
+        M.time.sleep = lambda s: None
+
+        def boom(url):
+            calls.append(url)
+            raise TimeoutError("slow")
+        M._get = boom
+        cache = {"1000": {"fetched": "2020-01-01", "shares": [], "splits": [], "filings": [], "name": "kept"}}
+        out = M.fetch(rows, cikmap, cache, dt.date(2026, 12, 24), budget=240.0)
+        if len(calls) != 5:
+            bad.append(f"fetch did not stop after 5 failures in a row ({len(calls)} reads)")
+        if out.get("1000", {}).get("name") != "kept":
+            bad.append("a failed read dropped the cached entry")
+        calls.clear()
+        M._get = lambda url: (calls.append(url), {"facts": {}})[1]
+        M.fetch(rows, cikmap, {}, dt.date(2026, 12, 24), budget=-1.0)
+        if calls:
+            bad.append(f"fetch read {len(calls)} companies past its time budget")
+    finally:
+        M._get, M.time.sleep = real_get, real_sleep
+    return bad
+
+
 def main():
-    bad = self_tests()
+    bad = self_tests() + fetch_limits()
     more, n = record_checks()
     bad += more
     if bad:
