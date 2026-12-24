@@ -116,6 +116,22 @@ def main():
         rows.append(ROW)
         io.open(P, "w", encoding="utf-8").write(src[:i] + json.dumps(rows, indent=1, ensure_ascii=asc) + src[j:])
         print(f"  {RID}: Decided / Approved, announced {DAY} (goal Q1 2027; FDA day not posted; no margin)")
+    # /decisions rows are hand-inserted at publish time (fix_decisions_order.py re-sorts them); the drug pages, the
+    # year and month sub-hubs read the decision from this list, so without the row /drug/entyvio-iv listed the
+    # decision twice (once as the Q1 2027 goal row).
+    dpath = os.path.join(HERE, "pdufa_site_src", "decisions", "index.html")
+    dh = io.open(dpath, encoding="utf-8").read()
+    if f'href="{PAGE_URL}"' not in dh:
+        row = (f'<a class="row" href="{PAGE_URL}"><div class="t">TAK &middot; {DAY} <span class="ok">&#10003;</span></div>'
+               f'<div class="d"><span class="ok">Approved</span>: ENTYVIO IV (vedolizumab), pediatric UC and Crohn\'s '
+               f'disease</div></a>')
+        anchor = '<a class="row" href="/fda-decision/VTRS-2026-12-22">'
+        assert anchor in dh, "anchor row missing"
+        dh = dh.replace(anchor, row + anchor, 1)
+        io.open(dpath, "w", encoding="utf-8").write(dh)
+        import subprocess
+        subprocess.run([sys.executable, os.path.join(HERE, "fix_decisions_order.py")], check=True)
+        print(f"  /decisions: row added for {SLUG}")
     faq = jload("_decision_extra_faq.json", {})
     faq[SLUG] = FAQ
     jsave("_decision_extra_faq.json", faq)
