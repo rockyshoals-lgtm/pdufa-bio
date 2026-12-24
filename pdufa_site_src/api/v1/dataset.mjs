@@ -1800,9 +1800,14 @@ export default [
     "source_url": "https://clinicaltrials.gov/study/NCT05583227"
    },
    "resolution": {
-    "state": "no_topline",
+    "state": "sponsor_release",
+    "date": "2026-08-27",
+    "headline": "TEZSPIRE\u00ae Demonstrates Positive Phase 3 Results in Eosinophilic Esophagitis Across Both Co-Primary and All Key Secondary Endpoints",
+    "url": "https://www.amgen.com/newsroom/press-releases/2026/08/tezspire-demonstrates-positive-phase-3-results-in-eosinophilic-esophagitis-across-both-co-primary-and-all-key-secondary-endpoints",
+    "quote": "TEZSPIRE demonstrated statistically significant and clinically meaningful improvements",
+    "basis": "read by hand: Amgen's release (THOUSAND OAKS, Calif., Aug. 27, 2026; no time printed) names the Phase 3 CROSSING trial, NCT05583227, and reports the co-primary endpoints",
     "checked": "2026-12-23",
-    "searched": "35 sponsor press releases (FMP) through 2026-12-23; ClinicalTrials.gov 2026-12-23"
+    "reviewed": "2026-12-23"
    }
   },
   "dm": "2026-07"
@@ -1924,9 +1929,13 @@ export default [
    "source": "trial-estimate (not company-confirmed)",
    "source_url": "https://clinicaltrials.gov/study/NCT05650879",
    "resolution": {
-    "state": "no_topline",
+    "state": "company_stopped",
+    "date": "2025-05-14",
+    "url": "https://www.prnewswire.com/news-releases/enliven-therapeutics-reports-first-quarter-financial-results-and-provides-a-business-update-302455583.html",
+    "quote": "the Company plans to explore strategic alternatives for the ELVN-002 program",
+    "basis": "read by hand: Enliven's Q1 2025 release (May 14, 2025, 16:05 ET) says it does not intend to pursue ELVN-002's development beyond 2025; ClinicalTrials.gov still says active, not recruiting, last updated 2025-07-10",
     "checked": "2026-12-23",
-    "searched": "12 sponsor press releases (FMP) through 2026-12-23"
+    "reviewed": "2026-12-23"
    }
   },
   "dm": "2026-07"
@@ -52563,9 +52572,14 @@ export default [
     }
    ],
    "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-15",
-    "searched": "hand check on 2026-12-15 (Eastern), two independent passes: the company's newsroom and wire releases Dec 7-15, SEC 8-K/6-K filings, and its congress, publications and medical pages; no release or company-posted poster covering this presentation was found"
+    "state": "sponsor_release",
+    "date": "2026-12-16",
+    "headline": "SIM0500 Phase I Dose Escalation Data in 6L+ RRMM Presented in an Oral Session at 2026 ASH Annual Meeting, Demonstrating an ORR of >90%",
+    "url": "https://en.simcere.com/news/detail.aspx?mtt=1652",
+    "quote": "the objective response rate (ORR) was 92.9% among 14 patients",
+    "basis": "read by hand: release of AbbVie's co-developer Simcere Zaiming (release time 2026-12-16, no hour printed), which says the Phase I dose-escalation data were presented orally at ASH on December 12 and that SIM0500 is being jointly advanced by Simcere Zaiming and AbbVie",
+    "checked": "2026-12-23",
+    "reviewed": "2026-12-23"
    }
   }
  },

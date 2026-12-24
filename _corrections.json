@@ -1722,6 +1722,13 @@
    "was": "The drug pages for tersolisib, abemaciclib (Verzenio) and imlunestrant listed Lilly's December 11, 2026 San Antonio Breast Cancer Symposium readouts as \"Readout, Approved\", linking the FDA's December 11, 2026 approval of Foundayo (orforglipron), another Lilly drug. Tersolisib's and abemaciclib's titles said \"FDA Approved Dec 11, 2026\", and imlunestrant's said its latest approval was December 11, 2026.",
    "now": "Those rows are readouts and link Lilly's own release. No FDA decision on December 11, 2026 is recorded for these three drugs; imlunestrant's latest approval in our record is September 18, 2026. The fault was a readout row taking the outcome of a same-day decision by the same company; only FDA rows now take a decision's outcome.",
    "source": "FDA decision page /fda-decision/LLY-2026-12-11 (Foundayo, orforglipron); Eli Lilly and Company release on its SABCS 2026 data, the readout rows' own source"
+  },
+  {
+   "page": "/ticker/AMGN",
+   "was": "Amgen's tezepelumab CROSSING Phase 3 in eosinophilic esophagitis (NCT05583227) showed as having no topline found, as of Dec 15, 2026.",
+   "now": "Shown as reported on Aug 27, 2026, linking Amgen's release, which says TEZSPIRE met both co-primary and all key secondary endpoints.",
+   "source": "Amgen press release, August 27, 2026 (https://www.amgen.com/newsroom/press-releases/2026/08/tezspire-demonstrates-positive-phase-3-results-in-eosinophilic-esophagitis-across-both-co-primary-and-all-key-secondary-endpoints)",
+   "date": "2026-12-23"
   }
  ],
  "legacy": [
