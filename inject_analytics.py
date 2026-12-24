@@ -96,6 +96,16 @@ DESC_OFF = ('What pdufa.bio collects: no analytics run on the site. For PRO and 
             'to sign in. Payments go through Stripe.')
 
 
+# 2026-12-24 (build_changes_box.py): the Latest additions box keeps two times in the reader's browser. Stated
+# whether or not analytics run, because the box works either way.
+STORED = ('<h2>Stored in your browser</h2>\n<div class="card">\n'
+          '<p>The Latest additions box on the home page, the calendar and ticker pages keeps two times in your '
+          'browser\'s local storage, under the name <code>pb_lv</code>: when your current visit started and when the '
+          'one before it did, so it can mark what was added to pdufa.bio since you were last here. They stay in your '
+          'browser and are never sent to pdufa.bio or anyone else. Clearing this site\'s data in your browser '
+          'removes them.</p>\n</div>\n')
+
+
 def body_html(mid):
     if mid:
         analytics = (
@@ -105,9 +115,10 @@ def body_html(mid):
             'screen size, and an approximate location (country and city) that Google works out from your IP address. '
             'Its enhanced measurement also records when you scroll to the bottom of a page, click a link to another '
             'site, download a file such as a CSV, search the site, play an embedded video, or use a form (not what you type into it). '
-            'The site adds two events of its own: when you click a calendar link (Add to calendar, Subscribe, a '
-            'Follow link) or a link in a decision page\'s What\'s next box, it records which kind of link it was, '
-            'the ticker it names and the type of page, and nothing about you. '
+            'The site adds three events of its own: when you click a calendar link (Add to calendar, Subscribe, a '
+            'Follow link), a link in a decision page\'s What\'s next box, or a line in the Latest additions box, it '
+            'records which kind of link it was, the ticker it names, the type of page and, for the Latest additions '
+            'box, whether the line was marked as added since your last visit, and nothing about you. '
             'Your IP address is sent to Google with each hit; Google says Google Analytics 4 does not log or store '
             'IP addresses.</p>\n'
             '<p>It sets first-party cookies whose names start with <code>_ga</code> so that repeat visits can be '
@@ -123,7 +134,7 @@ def body_html(mid):
         analytics = ('<h2>Analytics</h2>\n<div class="card">\n<p>pdufa.bio runs no analytics or tracking scripts. '
                      'Reading the site sets no cookies.</p>\n</div>\n')
     return (
-        '<div class="sub">What this site collects, and what it does not.</div>\n\n' + analytics +
+        '<div class="sub">What this site collects, and what it does not.</div>\n\n' + analytics + STORED +
         '<h2>If you buy PRO or API credits</h2>\n<div class="card">\n'
         '<p>Payments go through <a href="https://stripe.com/privacy">Stripe</a>. Your card details go to Stripe and '
         'never reach pdufa.bio. Stripe sends pdufa.bio your customer ID, subscription ID and email address. The site '
