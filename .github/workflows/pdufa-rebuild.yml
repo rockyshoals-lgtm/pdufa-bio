@@ -1341,13 +1341,6 @@ jobs:
       - name: "Decision pages link back to their PDUFA date page"
         run: python link_decision_event_page.py
 
-      # 2026-12-23 (SEO thread): Google had crawled 1 of 11 /drug/ pages inspected; no hub, /pdufa/ or /fda-decision/ page
-      # linked a drug page. Every page that lists a drug's FDA catalyst (its own event or decision page, and any hub whose
-      # rows link those) links that drug's page, from the drug page's own Catalyst history (never a guessed match).
-      # After retarget_event_links.py and link_decision_event_page.py, before the sitemap. tests/test_drug_pages_linked.py.
-      - name: "Drug pages linked from the pages that list their FDA catalysts"
-        run: python link_drug_pages.py
-
       # 2026-11-18 (design red team, change 5): every link to a decision page whose outcome was inferred from the price
       # move, or whose page cites no source, carries an "Inferred" or "Unsourced" badge wherever it is listed. After
       # every writer of those lists (archive, calendar, hubs, drug pages, /sitemap). tests/test_provenance_badges.py.
@@ -1406,6 +1399,13 @@ jobs:
       # After the last link writer, before the sitemap. tests/test_no_links_through_redirects.py.
       - name: "Internal links skip redirects (one hop at most)"
         run: python unredirect_internal_links.py
+
+      # 2026-12-23 (SEO thread): Google had crawled 1 of 11 /drug/ pages inspected; no hub, /pdufa/ or /fda-decision/ page
+      # linked a drug page. Every page that lists a drug's FDA catalyst (its own event or decision page, and any hub whose
+      # rows link those) links that drug's page, from the drug page's own Catalyst history (never a guessed match).
+      # After the last link writers and unredirect_internal_links.py (final URLs), before the sitemap. tests/test_drug_pages_linked.py.
+      - name: "Drug pages linked from the pages that list their FDA catalysts"
+        run: python link_drug_pages.py
 
       # 2026-12-22 (David: "Get them ready"): the public email alert pages (/alerts sign-up with optional tickers, /terms)
       # exist only while alerts_launch.json says open with every sender detail filled in; closed, nothing is written and
