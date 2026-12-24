@@ -453,11 +453,11 @@
    }
   },
   "pdufa_gild_2027-02-02": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation",
+   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-and-ema-validates-applications-for-islatravirlenacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen",
    "by": "manual",
-   "note": "Gilead Dec 1, 2026 Biktarvy pediatric release re-read in full: it does not mention this program, so the row stands.",
+   "note": "Gilead and Merck's Dec 14, 2026 release is about once-weekly islatravir/lenacapavir (ISL/LEN) for HIV treatment only and gives no timing for the Yeztugo once-weekly oral application; this row's own source still stands.",
    "sig": "15626b8fb0b8317e"
   },
   "pdufa_apmd_2027-02-28": {
@@ -4490,11 +4490,12 @@
    }
   },
   "readout_absi_2027-12-31": {
-   "checked": "2026-11-26",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/12/3401436/0/en/absci-reports-business-updates-and-third-quarter-2026-financial-and-operating-results.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "checked": "2026-12-24",
+   "verdict": "FIXED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+   "by": "manual",
+   "note": "Absci 8-K Ex 99.1, Dec 15, 2026: 'Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.' Was early 2027 (Nov 12 release).",
+   "sig": "aa24507950fb36b9"
   },
   "readout_qttb_2027-12-31": {
    "checked": "2026-11-26",
@@ -5638,11 +5639,11 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_gild_2027-12-31": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "verdict": "CONFIRMED",
-   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation",
+   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-and-ema-validates-applications-for-islatravirlenacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen",
    "by": "manual",
-   "note": "Gilead Dec 1, 2026 Biktarvy pediatric release re-read in full: it does not mention this program, so the row stands.",
+   "note": "Gilead and Merck's Dec 14, 2026 release is about once-weekly islatravir/lenacapavir (ISL/LEN) for HIV treatment only and gives no timing for PURPOSE-365; this row's own source still stands.",
    "sig": "3e1badb9041b0e3b"
   },
   "readout_incy_2027-03-31": {

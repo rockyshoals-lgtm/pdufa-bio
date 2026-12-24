@@ -1969,6 +1969,13 @@
    "source": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm"
   },
   {
+   "page": "/ticker/ABSI",
+   "was": "The Absci ABS-201 HEADLINE Phase 1/2a row showed full 26-week proof-of-concept data in early 2027, from Absci's November 12, 2026 release.",
+   "now": "Shown for the second quarter of 2027. Absci's 8-K of December 15, 2026, which reported interim HEADLINE data, says it \"anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.\"",
+   "source": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+   "date": "2026-12-24"
+  },
+  {
    "page": "/drug/4d-150",
    "was": "Drug pages showed readouts that companies had guided only to a year or a half-year as a quarter: about 254 drug pages listed a readout guided \"in 2027\" as \"Q4 2027\", and readouts guided to the first or second half of a year as Q2 or Q4. On the 4D-150 page, 4DMT's 4FRONT-2 topline, which 4DMT expects in the second half of 2027, read \"Q4 2027\".",
    "now": "Each drug page states the precision the company gave: the year (\"2027\") or the half (\"H1 2027\", \"H2 2027\"). A quarter is shown only where the company named the quarter.",
