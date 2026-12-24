@@ -12,8 +12,8 @@ rank correlation). This fails if any of these come back:
   2. a tier row (Nano, Micro, Small, Mid, Large) in any table, a "% large-cap" or "% small+mid" column, or a
      "Within cap tier" table;
   3. a size claim: "market-cap artifact", "Simpson", "sorted by company size", "63% small- and mid-cap",
-     "82% large-cap", the tier medians in the FAQ ("6.7 days", "6.8", "2.2 for large-caps"), or a within-tier
-     correlation ("-0.00 for micro");
+     "82% large-cap", a tier median ("6.7 days" or "6.8" next to a size word, "2.2 for large-caps"), a within-tier
+     correlation ("-0.00 for micro"), "3x more" / "3x a large-cap" / "moves 3x", or "the relationship vanishes";
   4. the by-tier chart (short_interest_fda.png) on the site, or any page or schema pointing at it;
   5. the /research card's "market-cap artifact" line, the llms.txt "does not predict FDA outcomes" line, or the
      glossary's "We compute the tier as of the event date" (most study tiers were not computed that way).
@@ -44,7 +44,10 @@ PAGE_BAD = [
     ("within-tier table", re.compile(r"Within cap tier")),
     ("size claim", re.compile(r"market-cap artifact|Simpson|sorted by <b>company size|sorted by company size|"
                               r"63% small- and mid-cap|82% large-cap|small-caps carried a median|"
-                              r"2\.2 for large-caps|-0\.00 for micro|It is a size effect", re.I)),
+                              r"2\.2 for large-caps|-0\.00 for micro|It is a size effect|"
+                              r"\b[67]\.[0-9] ?d(?:ays)?\b.{0,80}(?:large-cap|small-|mid-cap)|"
+                              r"3(?:&times;|\u00d7|x) (?:more|a large-cap)|move[sd]? (?:about )?3(?:&times;|\u00d7|x)|"
+                              r"relationship (?:<b>)?vanishes", re.I | re.S)),
     ("by-tier chart", re.compile(r"short_interest_fda\.png")),
 ]
 
@@ -64,8 +67,10 @@ def main():
         h = h.replace("</table>", "<tr><td>Large</td><td>827</td></tr></table>", 1)
     if "data-size-held" not in h:
         errs.append("the held note (data-size-held) is missing from the page")
+    # the claims are also matched on the page's text with tags removed: "move <b>3&times;</b> more" is "move 3x more"
+    text = re.sub(r"<[^>]+>", "", h)
     for name, rx in PAGE_BAD:
-        m = rx.search(h)
+        m = rx.search(h) or (rx.search(text) if name == "size claim" else None)
         if m:
             errs.append(f"page shows a {name}: {m.group(0)[:80]!r}")
     for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
