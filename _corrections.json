@@ -2627,6 +2627,13 @@
    "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib)."
   },
   {
+   "date": "2026-12-24",
+   "page": "/pdufa/ORGO-renu",
+   "was": "The page and the calendar gave April 24, 2027 as the FDA goal date for Organogenesis's knee osteoarthritis BLA (ReNu) without saying that the company expects that date to be extended.",
+   "now": "They quote Organogenesis's 10-Q of November 5, 2026: an FDA pre-license inspection of its Norwood facility found 18 items requiring remediation, and the PDUFA target action date is expected to be extended from April 24, 2027. No new date has been given, so April 24, 2027 stays as the last date stated.",
+   "source": "Organogenesis 10-Q for the quarter ended September 30, 2026, filed November 5, 2026: https://www.sec.gov/Archives/edgar/data/1661181/000119312526449888/orgo-20260930.htm"
+  },
+  {
    "page": "/drug/anktiva",
    "was": "The About section said \"FDA approval tracked on pdufa.bio: adults with BCG-unresponsive non-muscle invasive bladder cancer, in combination with BCG; now includes high-grade papillary-only tumors as well as CIS with or without papillary tumors (approved Oct 14, 2026)\", under an opening that says the FDA approved a supplemental application that day. ANKTIVA was first approved on April 22, 2024.",
    "now": "The About section says the FDA approved a supplemental application on Oct 14, 2026, with no use, as the opening does; the label's section 1 does not list papillary-only disease separately. On the other drug pages whose latest approval Drugs@FDA lists as a supplement, that use stays where the drug's current FDA label lists it, without the supplement's day or notes tying it to the supplement (Myqorzo's oHCM, first approved Dec 19, 2025; Gazyva's lupus; Jaypirca's untreated CLL; and 22 more), and is left out where the label's section 1 does not say what our record said (Igalmi, Joenja, Tryngolza, Winrevair).",

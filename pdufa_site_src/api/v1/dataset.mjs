@@ -52093,7 +52093,15 @@ export default [
    "runup_summary": null,
    "market_cap_usd": 78075735.0,
    "market_cap_as_of": "2026-12-24",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "sponsor_caveat": "During the third quarter, the FDA completed a Pre-License Inspection of our Norwood Facility and identified 18 items requiring remediation.",
+   "sponsor_caveat_2": "Accordingly, the PDUFA target action date is expected to be extended from April 24, 2027.",
+   "sponsor_caveat_source": "Organogenesis 10-Q, filed November 5, 2026",
+   "sponsor_caveat_url": "https://www.sec.gov/Archives/edgar/data/1661181/000119312526449888/orgo-20260930.htm",
+   "sponsor_caveat_date": "2026-11-05",
+   "sponsor_caveat_checked": "2026-12-24",
+   "sponsor_caveat_cal": "Organogenesis expects this PDUFA date to be extended (10-Q 2026-11-05)",
+   "sponsor_caveat_2_lead": ":"
   }
  },
  {
