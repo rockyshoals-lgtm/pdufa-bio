@@ -4388,11 +4388,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/pre-emptive-therapy",
-   "destination": "/drug/revumenib",
-   "permanent": true
-  },
-  {
    "source": "/drug/prefilled-syringe",
    "destination": "/drug/shingrix",
    "permanent": true
