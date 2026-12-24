@@ -2599,6 +2599,13 @@
    "date": "2026-12-24"
   },
   {
+   "date": "2026-12-24",
+   "page": "/research/pdufa-stock-run-up-by-market-cap",
+   "was": "The run-up study counted 13 Amneal (AMRX) decisions from April 2022 to November 2025 as micro-cap or nano-cap, and the Amneal decision pages from January to December 2025 said \"Market-cap tier: Micro\".",
+   "now": "Measured at each event date from Amneal's SEC share counts and the eve-of-decision close, the 2022 and 2023 decisions are small-cap ($0.8 billion to $1.3 billion, Class A and Class B shares together) and the 2024 and 2025 decisions are mid-cap ($2.1 billion to $3.9 billion). The study's by-size figures and the cohort line on those decision pages are recomputed with the corrected tiers.",
+   "source": "Amneal 10-Q cover pages: April 25, 2022 (150,807,252 Class A and 152,116,890 Class B shares), April 30, 2023 (153,337,273 and 152,116,890), and SEC share counts from April 30, 2024 to October 31, 2025 (308,651,373 to 314,362,920): https://www.sec.gov/Archives/edgar/data/1723128/000172312822000016/amrx-20220331.htm"
+  },
+  {
    "page": "/drug/anktiva",
    "was": "The About section said \"FDA approval tracked on pdufa.bio: adults with BCG-unresponsive non-muscle invasive bladder cancer, in combination with BCG; now includes high-grade papillary-only tumors as well as CIS with or without papillary tumors (approved Oct 14, 2026)\", under an opening that says the FDA approved a supplemental application that day. ANKTIVA was first approved on April 22, 2024.",
    "now": "The About section says the FDA approved a supplemental application on Oct 14, 2026, with no use, as the opening does; the label's section 1 does not list papillary-only disease separately. On the other drug pages whose latest approval Drugs@FDA lists as a supplement, that use stays where the drug's current FDA label lists it, without the supplement's day or notes tying it to the supplement (Myqorzo's oHCM, first approved Dec 19, 2025; Gazyva's lupus; Jaypirca's untreated CLL; and 22 more), and is left out where the label's section 1 does not say what our record said (Igalmi, Joenja, Tryngolza, Winrevair).",
