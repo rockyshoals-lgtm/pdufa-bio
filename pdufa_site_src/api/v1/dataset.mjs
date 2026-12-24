@@ -54452,5 +54452,44 @@ export default [
    "adcom_source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
    "adcom_source_quote": "The meeting will be held on February 8, 2027, from 8:30 a.m. to 4:00 p.m. Eastern Time."
   }
+ },
+ {
+  "id": "pdufa_tak_2027-03-31_entyvio_peds",
+  "t": "TAK",
+  "company": "Takeda Pharmaceutical Co Ltd",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "dm": "2027-03",
+  "name": "ENTYVIO IV (vedolizumab) - pediatric ulcerative colitis and Crohn's disease",
+  "type": "PDUFA",
+  "ta": "Immunology",
+  "cap": "Large",
+  "st": "Decided",
+  "oc": "Approved",
+  "dcd": "2026-12-21",
+  "url": "/fda-decision/TAK-2026-12-21",
+  "ua": "2026-12-24T01:18:16Z",
+  "_d": {
+   "indication": "Moderately to severely active ulcerative colitis and Crohn's disease in pediatric patients 2 years of age and older (intravenous; sBLA)",
+   "brand": "ENTYVIO",
+   "inn": "vedolizumab",
+   "app_number": "BLA 125476 (supplement)",
+   "indication_short": "pediatric ulcerative colitis and Crohn's disease",
+   "title_indication": "Pediatric Ulcerative Colitis and Crohn's Disease",
+   "source": "Takeda release, June 9, 2026",
+   "source_url": "https://www.takeda.com/newsroom/newsreleases/2026/application-intravenous-entyvio-pediatric/",
+   "source_quote": "The FDA has set a Prescription Drug User Fee Act (PDUFA) goal date in the first quarter of calendar year 2027.",
+   "date_note": "Takeda stated the PDUFA goal only as the first quarter of calendar year 2027 (June 9, 2026 release). The sponsor gave a QUARTER; quarter is the sourced precision.",
+   "census_note": "Not in the decision-timing census: Takeda stated the goal only as a calendar quarter.",
+   "decision_date_unsourced": true,
+   "decision_source": "Takeda release, December 21, 2026",
+   "decision_source_url": "https://takeda.com/newsroom/newsreleases/2026/entyvio-approved-pediatric-ulcerative-colitis-crohns",
+   "decision_quote": "the U.S. Food and Drug Administration (FDA) has approved intravenous (IV) ENTYVIO\u00ae (vedolizumab)",
+   "decision_note": "Takeda's release dated December 21, 2026 announced the approval, before the first-quarter 2027 goal Takeda had disclosed. The FDA's own record of the action day was not posted when this row was added, so the date shown is Takeda's release.",
+   "announcement": "Takeda release, December 21, 2026",
+   "announcement_url": "https://takeda.com/newsroom/newsreleases/2026/entyvio-approved-pediatric-ulcerative-colitis-crohns",
+   "seo_desc": "Takeda announced Dec 21, 2026 that the FDA approved IV ENTYVIO (vedolizumab) for moderately to severely active UC and Crohn's disease in children 2 and older. Source: Takeda.",
+   "red_team": "2026-12-21: both Takeda releases read at takeda.com; quotes, ages, goal quarter and day checked."
+  }
  }
 ];
