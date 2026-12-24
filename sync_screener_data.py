@@ -23,6 +23,7 @@ an approval from September showed as a December catalyst. Now, through site_wind
     python sync_screener_data.py [--dry-run]
 """
 import argparse
+from held_rows import held as _held  # 2026-12-24
 import datetime as dt
 import io
 import json
@@ -72,7 +73,8 @@ def screener_row(r):
       ar  the therapeutic area the dropdown filters on (ta folded onto one spelling; "Not classified" when empty)."""
     d = str(r.get("d") or "")
     out = {"t": r.get("t") or "", "d": d, "name": _no_dash(str(r.get("name") or ""))[:50], "type": r.get("type"),
-           "ta": r.get("ta") or "", "cap": r.get("cap") or "", "st": r.get("st") or "",
+           "ta": r.get("ta") or "", "cap": r.get("cap") or "",
+           "st": "Held" if _held(r) and r.get("st") != "Reported" else (r.get("st") or ""),   # 2026-12-24 held_rows.py
            "url": r.get("url") or f"/ticker/{r.get('t')}"}
     out["ar"] = area(out["ta"])
     # change 9: 456 readouts (and two decided PDUFAs) linked straight off-site, to the registry or a press release, while

@@ -180,7 +180,7 @@ var w=j.data_built_at||j.built;if(w){var x=new Date(w);if(!isNaN(x)){b.setAttrib
 </script>"""
 
 
-def block(date_iso, home=False):
+def block(date_iso, home=False, nxt=None):
     """Per-page markup. The date is baked because a crawler has to see it.
 
     The earlier version rendered the time client-side, which was fine for humans and useless for
@@ -210,9 +210,18 @@ def block(date_iso, home=False):
         f'background:#46d17f"></span>'
         f'<span>{when}</span>'
         f'<span style="color:var(--mut2)">·</span>'
-        f'<span>next FDA decision:<a data-fresh-tk href="/calendar" style="color:#eef4fc;margin-left:4px"></a>'
-        f'<b data-fresh-next style="color:#eef4fc;font-weight:400"> on the calendar</b></span>'
-        f'<span style="color:var(--mut2)">·</span><span data-fresh-built style="color:var(--mut2)" title="when the dataset was last rebuilt (Eastern)">Data as of {built_eastern_label()}</span>'
+        # 2026-12-24 (OMW reviewer): without script the stamp read "next FDA decision: on the calendar", no ticker and no
+        # date, on every page, so /ticker/IMA (no upcoming date of its own) looked as if its next decision were pending.
+        # The site-wide next decision is now baked in (ticker and day, from next_decision()), and the label says it is
+        # the calendar's, not this page's. The script still swaps the day for a live countdown.
+        + (f'<span>next FDA decision on our calendar:<a data-fresh-tk href="/ticker/{nxt[1]}" '
+           f'style="color:#eef4fc;margin-left:4px">{nxt[1]}</a>'
+           f'<b data-fresh-next style="color:#eef4fc;font-weight:400">'
+           f'{(", past its goal date of " if nxt[2] < 0 else " on ") + human(nxt[0].isoformat())}</b></span>'
+           if nxt else
+           f'<span>next FDA decision on our calendar:<a data-fresh-tk href="/calendar" style="color:#eef4fc;margin-left:4px">'
+           f'none dated</a><b data-fresh-next style="color:#eef4fc;font-weight:400"></b></span>')
+        + f'<span style="color:var(--mut2)">·</span><span data-fresh-built style="color:var(--mut2)" title="when the dataset was last rebuilt (Eastern)">Data as of {built_eastern_label()}</span>'
         f'</div>{SCRIPT}{E}')
 
 
@@ -313,7 +322,7 @@ def main():
         if SKIP.search(p):
             continue
         rel = os.path.relpath(p, SITE).replace("\\", "/")
-        blk = block(dates.get("pdufa_site_src/" + rel), home=(rel == "index.html"))
+        blk = block(dates.get("pdufa_site_src/" + rel), home=(rel == "index.html"), nxt=nxt)
         doc = open(p, encoding="utf-8", errors="replace").read()
         if B in doc:
             doc = doc.split(B, 1)[0] + blk + doc.split(E, 1)[1]
