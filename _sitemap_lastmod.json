@@ -11502,7 +11502,7 @@
 "hv": 3,
 "ts": "2026-12-24T07:19:06-05:00"
 },
-"pdufa_site_src/drug/risperidone-extended/index.html": {
+"pdufa_site_src/drug/risperidone-extended-release/index.html": {
 "date": "2026-11-18",
 "hash": "a53f3ea6e1b99d16",
 "hv": 3,
@@ -16704,12 +16704,6 @@
 "pdufa_site_src/fda-decision/AMRX-2025-06-12/index.html": {
 "date": "2026-12-23",
 "hash": "64e34900832a207f",
-"hv": 3,
-"ts": "2026-12-23T20:18:18-05:00"
-},
-"pdufa_site_src/fda-decision/AMRX-2025-09-04/index.html": {
-"date": "2026-12-23",
-"hash": "987a68bab6417a0f",
 "hv": 3,
 "ts": "2026-12-23T20:18:18-05:00"
 },
