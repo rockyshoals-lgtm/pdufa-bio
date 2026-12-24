@@ -9,9 +9,10 @@ eVOLVE-HNSCC, eVOLVE-Cervical and eVOLVE-Meso, plus trials in several solid tumo
   * readout_azn_2027-12-31-volrustomi (eVOLVE-Cervical, "Data anticipated: H2 2027") and
     readout_azn_2027-12-31-volrustomi-2 (volrustomig + chemotherapy, Phase 2b eVOLVE-01, H2 2027) are removed, as
     apply_1224d_caba_guidance.py did for Cabaletta, each with a /corrections entry.
-  * readout_azn_2027-12-31-rilvegosto (GEMINI-Hepatobiliary, rilvegostomig and volrustomig combinations) stays: the
-    release does not mention rilvegostomig or the platform, so whether its rilvegostomig arms continue is not stated. It
-    is held (HELD check recorded separately), and /ticker/AZN states the discontinuation in a sourced status line.
+  * readout_azn_2027-12-31-rilvegosto (Phase 2b GEMINI-Hepatobiliary platform, rilvegostomig and volrustomig
+    combinations, H2 2027) is removed too (review of #858): the platform tests volrustomig combinations, and the
+    release does not restate timing for any rilvegostomig cohort, so the row's H2 2027 no longer rests on a current
+    statement. /ticker/AZN states the discontinuation in a sourced status line.
   * /drug/volrustomig is listed in _drug_pages_retired.json -> /ticker/AZN; if a remaining row still builds the page,
     build_drug_pages.py drops the redirect on its own.
 Idempotent. Facts only, not investment advice.
@@ -33,7 +34,7 @@ RETIRED = os.path.join(HERE, "_drug_pages_retired.json")
 STATUS = os.path.join(HERE, "ticker_status.json")
 DAY = eastern_today().isoformat()
 URL = "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html"
-ROWS = ("readout_azn_2027-12-31-volrustomi", "readout_azn_2027-12-31-volrustomi-2")
+ROWS = ("readout_azn_2027-12-31-volrustomi", "readout_azn_2027-12-31-volrustomi-2", "readout_azn_2027-12-31-rilvegosto")
 LINE = {"date": "2026-12-22",
         "text": ("AstraZeneca said it is discontinuing the clinical development programme for volrustomig, its PD-1 and "
                  "CTLA-4 bispecific antibody, citing among other data a prespecified futility analysis of the Phase III "
@@ -41,6 +42,14 @@ LINE = {"date": "2026-12-22",
                  "eVOLVE-Meso. The release does not mention rilvegostomig."),
         "label": "Release", "url": URL}
 CORRS = [{
+    "page": "/ticker/AZN",
+    "was": ("The AstraZeneca Phase 2b GEMINI-Hepatobiliary platform row (rilvegostomig and volrustomig combinations) still "
+            "showed data anticipated in the second half of 2027 after AstraZeneca said on December 22, 2026 that it is "
+            "discontinuing the volrustomig programme."),
+    "now": ("Removed from the upcoming readouts. The December 22, 2026 release discontinues volrustomig, one of the two drugs "
+            "the platform's combinations test, and gives no timing for its rilvegostomig cohorts."),
+    "source": URL,
+}, {
     "page": "/ticker/AZN",
     "was": ("Two AstraZeneca volrustomig readout rows (Phase III eVOLVE-Cervical, and volrustomig plus chemotherapy in the "
             "Phase 2b eVOLVE-01) still showed data anticipated in the second half of 2027 after AstraZeneca said on "

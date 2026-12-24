@@ -1969,6 +1969,20 @@
    "source": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm"
   },
   {
+   "page": "/ticker/ABSI",
+   "was": "The Absci ABS-201 HEADLINE Phase 1/2a row showed full 26-week proof-of-concept data in early 2027, from Absci's November 12, 2026 release.",
+   "now": "Shown for the second quarter of 2027. Absci's 8-K of December 15, 2026, which reported interim HEADLINE data, says it \"anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.\"",
+   "source": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/ticker/AZN",
+   "was": "The AstraZeneca Phase 2b GEMINI-Hepatobiliary platform row (rilvegostomig and volrustomig combinations) still showed data anticipated in the second half of 2027 after AstraZeneca said on December 22, 2026 that it is discontinuing the volrustomig programme.",
+   "now": "Removed from the upcoming readouts. The December 22, 2026 release discontinues volrustomig, one of the two drugs the platform's combinations test, and gives no timing for its rilvegostomig cohorts.",
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html",
+   "date": "2026-12-24"
+  },
+  {
    "page": "/ticker/AZN",
    "was": "Two AstraZeneca volrustomig readout rows (Phase III eVOLVE-Cervical, and volrustomig plus chemotherapy in the Phase 2b eVOLVE-01) still showed data anticipated in the second half of 2027 after AstraZeneca said on December 22, 2026 that it is discontinuing the volrustomig programme.",
    "now": "Removed from the upcoming readouts. AstraZeneca's release of December 22, 2026 says it is discontinuing the clinical development programme for volrustomig.",
