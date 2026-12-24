@@ -526,6 +526,18 @@ def main():
                "st": "Decided", "name": drug_,
                "url": f"/fda-decision/{slug_}"}
         _fd = str((_faa.get(slug_) or {}).get("date") or "")
+        if not _fd:
+            # 2026-12-24 (OMW): with no archive entry, the decision page's own verified line names the FDA's action day
+            # ("FDA action day January 30, 2026 (FDA Complete Response Letter)"); /drug/anaphylm dated Aquestive's CRL by
+            # the Feb 2 announcement and /drug/ctx-1301 Cingulate's by Jun 2, though both pages cite the FDA's letter
+            _vb = re.search(r"<!--VERIFIED:BEGIN-->(.*?)<!--VERIFIED:END-->", doc_, re.S)
+            _vm = re.search(r"FDA action day ([A-Z][a-z]+ \d{1,2}, \d{4})",
+                            html.unescape(re.sub(r"<[^>]+>", "", _vb.group(1))) if _vb else "")
+            if _vm:
+                try:
+                    _fd = dt.datetime.strptime(_vm.group(1), "%B %d, %Y").date().isoformat()
+                except ValueError:
+                    _fd = ""
         if re.match(r"\d{4}-\d{2}-\d{2}$", _fd) and _fd != md_.group(2):
             _ar["_d"] = {"fda_action_date": _fd}
         arch_rows.append(_ar)
@@ -571,7 +583,10 @@ def main():
     FAD = {}
     for _r in rows:
         _fa = (_r.get("_d") or {}).get("fda_action_date")
-        if _fa and _r.get("dcd") and str(_r.get("oc") or "") == "Approved":
+        # 2026-12-24 (OMW): a CRL is dated by the FDA's letter too where the row cites it (the ivonescimab page said the
+        # FDA "issued a Complete Response Letter ... on Nov 15, 2026", Summit's announcement day; the letter is dated Nov 13)
+        if _fa and _r.get("dcd") and (str(_r.get("oc") or "") == "Approved"
+                                      or (_r.get("_d") or {}).get("fda_action_source_url")):
             FAD[(str(_r.get("t") or "").upper(), _r["dcd"])] = _fa
     for _r in arch_rows:     # the FDA's own day for archive-only decisions (see _faa above)
         _fa = (_r.get("_d") or {}).get("fda_action_date")
@@ -812,6 +827,9 @@ def main():
                 _an = ann_day(tk, day)
                 when = (f"{pretty(_fd, 'day')} (announced {pretty(_an, 'day')})" if _an != _fd
                         else pretty(_fd, 'day'))
+            elif outcome in ("Approved", "CRL") and not _fd and not r.get("when_text") and ann_only(tk, day):
+                # 2026-12-24 (OMW): no FDA record of the action day, so the row's day is the announcement's
+                when = f"announced {pretty(ann_day(tk, day), 'day')}"
             badge = (f' <span class="ok">&#10003; Approved</span>' if outcome == "Approved"
                      else f' <span class="bad">CRL</span>' if outcome == "CRL" else "")
             href = (f"/fda-decision/{tk}-{day}" if outcome in ("Approved", "CRL")
@@ -1140,8 +1158,14 @@ def main():
                 # 2026-12-11 red team (/drug/phenylephrine-hydrochloride): "Not in our records" read as a
                 # statement about the molecule, which other sponsors' applications have approved. Scope the
                 # answer to the application tracked here and point to Drugs@FDA for the rest.
-                a5 = (f"The application tracked here was not approved: the FDA issued a Complete Response "
-                      f"Letter on {pretty(FAD.get(_dkey(cd), _dday(cd)))}"
+                # 2026-12-24 (OMW): with no FDA record of the action day the answer gives the announcement as one
+                # (/drug/columvi said the FDA "issued a Complete Response Letter on Jul 18, 2025", Genentech's day)
+                _cann = ann_only(*_dkey(cd)) and _dkey(cd) not in FAD
+                a5 = ((f"The application tracked here was not approved: a Complete Response Letter was announced on "
+                       f"{pretty(ann_day(*_dkey(cd)))}, and the FDA's action day is not yet on a public FDA record"
+                       if _cann else
+                       f"The application tracked here was not approved: the FDA issued a Complete Response "
+                       f"Letter on {pretty(FAD.get(_dkey(cd), _dday(cd)))}")
                       + (f"; the next tracked catalyst is "
                          f"{pretty(up[0]['d'], up[0].get('dp') or 'day')}." if up else ".")
                       + " Approvals of other applications for this ingredient, by this sponsor or others"

@@ -1736,6 +1736,83 @@
    "was": "A decision page for Regeneron's EYLEA HD extended-dosing CRL dated April 20, 2025, the review's target date (a Sunday), which said the letter was received and announced that day.",
    "now": "The FDA issued the EYLEA HD extended-dosing Complete Response Letter on April 17, 2025 and Regeneron announced it on April 18, Good Friday, when US markets were closed. April 20 was the review's target date, a Sunday. The decision now has its page on April 21, the first day Regeneron's shares traded on the news. The page is retired and redirects to /fda-decision/REGN-2025-04-21.",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/anaphylm",
+   "was": "Dated the FDA's Complete Response Letter for Anaphylm (dibutepinephrine) February 2, 2026, the day Aquestive announced it, and said the FDA issued the letter that day.",
+   "now": "The FDA's letter (NDA 219870) is dated January 30, 2026. The page gives that day, with Aquestive's announcement on February 2, 2026 beside it.",
+   "source": "https://download.open.fda.gov/crl/CRL_NDA219870_20260130.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/ctx-1301",
+   "was": "Dated the FDA's Complete Response Letter for CTx-1301 June 2, 2026, the day Cingulate announced it, and said the FDA issued the letter that day.",
+   "now": "The FDA's letter (NDA 220283) is dated May 29, 2026. The page gives that day, with Cingulate's announcement on June 2, 2026 beside it.",
+   "source": "https://download.open.fda.gov/crl/CRL_NDA220283_20260529_Redacted.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/cytisinicline",
+   "was": "Dated the FDA's Complete Response Letter for Cytisinicline June 22, 2026, the day Achieve Life Sciences announced it, and said the FDA issued the letter that day.",
+   "now": "The FDA's letter (NDA 218995) is dated June 20, 2026. The page gives that day, with Achieve Life Sciences's announcement on June 22, 2026 beside it.",
+   "source": "https://download.open.fda.gov/crl/CRL_NDA218995_20260620_Redacted.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/ivonescimab",
+   "was": "Dated the FDA's Complete Response Letter for Ivonescimab November 15, 2026, the day Summit Therapeutics announced it, and said the FDA issued the letter that day.",
+   "now": "The FDA's letter (BLA 761524) is dated November 13, 2026. The page gives that day, with Summit Therapeutics's announcement on November 15, 2026 beside it.",
+   "source": "https://download.open.fda.gov/crl/CRL_BLA761524_20261113.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/oxylanthanum-carbonate",
+   "was": "Dated the FDA's Complete Response Letter for Oxylanthanum carbonate June 30, 2026, the day Unicycive announced it, and said the FDA issued the letter that day.",
+   "now": "The FDA's letter (NDA 218607) is dated June 29, 2026. The page gives that day, with Unicycive's announcement on June 30, 2026 beside it.",
+   "source": "https://download.open.fda.gov/crl/CRL_NDA218607_20260629.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/relutrigine",
+   "was": "Dated the FDA's Complete Response Letter for Relutrigine December 15, 2026, the day Praxis announced it, and said the FDA issued the letter that day.",
+   "now": "The FDA's letter (NDA 221226) is dated December 14, 2026. The page gives that day, with Praxis's announcement on December 15, 2026 beside it.",
+   "source": "https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/columvi",
+   "was": "The answer to \"Has Columvi (glofitamab-gxbm) been approved by the FDA?\" said the FDA issued a Complete Response Letter on July 18, 2025.",
+   "now": "July 18, 2025 is the day the letter was announced; the FDA's action day is not on a public FDA record. The answer and the decision row now say so.",
+   "source": "https://www.pdufa.bio/fda-decision/RHHBY-2025-07-18"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/glofitamab",
+   "was": "The answer to \"Has Glofitamab been approved by the FDA?\" said the FDA issued a Complete Response Letter on July 18, 2025.",
+   "now": "July 18, 2025 is the day the letter was announced; the FDA's action day is not on a public FDA record. The answer and the decision row now say so.",
+   "source": "https://www.pdufa.bio/fda-decision/RHHBY-2025-07-18"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/imlifidase",
+   "was": "The answer to \"Has Imlifidase been approved by the FDA?\" said the FDA issued a Complete Response Letter on December 18, 2026.",
+   "now": "December 18, 2026 is the day the letter was announced; the FDA's action day is not on a public FDA record. The answer and the decision row now say so.",
+   "source": "https://www.pdufa.bio/fda-decision/HNSBF-2026-12-18"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/imsidolimab",
+   "was": "The answer to \"Has Imsidolimab been approved by the FDA?\" said the FDA issued a Complete Response Letter on December 11, 2026.",
+   "now": "December 11, 2026 is the day the letter was announced; the FDA's action day is not on a public FDA record. The answer and the decision row now say so.",
+   "source": "https://www.pdufa.bio/fda-decision/VNDA-2026-12-11"
+  },
+  {
+   "date": "2026-12-23",
+   "page": "/drug/cam2029",
+   "was": "The answer to \"Has CAM2029 (octreotide) been approved by the FDA?\" said the FDA issued a Complete Response Letter on December 18, 2026.",
+   "now": "December 18, 2026 is the day the letter was announced; the FDA's action day is not on a public FDA record. The answer and the decision row now say so.",
+   "source": "https://www.pdufa.bio/fda-decision/CAMRF-2026-12-18"
   }
  ],
  "legacy": [
