@@ -2023,6 +2023,160 @@
    "now": "Removed from the upcoming readouts. AstraZeneca's release of December 22, 2026 says it is discontinuing the clinical development programme for volrustomig.",
    "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html",
    "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/blujepa",
+   "was": "Opened with \"The FDA approved Blujepa (gepotidacin) on Dec 11, 2025.\", which read as the drug's first approval.",
+   "now": "Opens with \"The FDA approved a supplemental application for Blujepa (gepotidacin) on Dec 11, 2025; it was first approved on Mar 25, 2025.\"",
+   "source": "Drugs@FDA: NDA 218230 S-001 (efficacy supplement, approved December 11, 2025) and NDA 218230 original application (approved March 25, 2025).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/datroway",
+   "was": "Opened with \"The FDA approved DATROWAY (datopotamab deruxtecan-dlnk) on Jun 23, 2025.\", which read as the drug's first approval.",
+   "now": "Opens with \"The FDA approved a new application for DATROWAY (datopotamab deruxtecan-dlnk) on Jun 23, 2025; it was first approved on Jan 17, 2025.\"",
+   "source": "Drugs@FDA: BLA 761464 original application (new application, approved June 23, 2025) and BLA 761394 original application (approved January 17, 2025).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/foundayo",
+   "was": "Opened with \"The FDA approved Foundayo (orforglipron) on Dec 11, 2026 for adults with type 2 diabetes, to improve glycemic control alongside diet and exercise.\", which read as the drug's first approval.",
+   "now": "Opens with \"The FDA approved a supplemental application for Foundayo (orforglipron) on Dec 11, 2026; it was first approved on Apr 1, 2026.\"",
+   "source": "Drugs@FDA: NDA 220934 S-002 (efficacy supplement, approved December 11, 2026) and NDA 220934 original application (approved April 1, 2026).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/giredestrant",
+   "was": "Opened with \"The FDA approved Giredestrant on Nov 23, 2026 for adjuvant treatment of adults with ER-positive, HER2-negative, stage I, II and III breast cancer at intermediate to high risk of recurrence, as a single agent.\", which read as the drug's first approval.",
+   "now": "Opens with \"The FDA approved a new application for Wilserdly (Giredestrant) on Nov 23, 2026 for adjuvant treatment of adults with ER-positive, HER2-negative, stage I, II and III breast cancer at intermediate to high risk of recurrence, as a single agent; it was first approved on Nov 16, 2026.\"",
+   "source": "Drugs@FDA: NDA 221325 original application (new application, approved November 23, 2026) and NDA 220791 original application (approved November 16, 2026).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/hyrnuo",
+   "was": "Opened with \"The FDA approved HYRNUO (sevabertinib) on Sep 9, 2026 for locally advanced or metastatic non-squamous NSCLC with HER2 (ERBB2) tyrosine kinase domain activating mutations (accelerated approval).\", which read as the drug's first approval.",
+   "now": "Opens with \"The FDA approved a supplemental application for HYRNUO (sevabertinib) on Sep 9, 2026; it was first approved on Nov 19, 2025.\"",
+   "source": "Drugs@FDA: NDA 219972 S-001 (efficacy supplement, approved September 9, 2026) and NDA 219972 original application (approved November 19, 2025).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/ibtrozi",
+   "was": "Opened with \"The FDA approved IBTROZI (taletrectinib) on Sep 16, 2026 for ROS1-positive non-small cell lung cancer.\", which read as the drug's first approval.",
+   "now": "Opens with \"The FDA approved a supplemental application for IBTROZI (taletrectinib) on Sep 16, 2026; it was first approved on Jun 11, 2025.\"",
+   "source": "Drugs@FDA: NDA 219713 S-004 (efficacy supplement, approved September 16, 2026) and NDA 219713 original application (approved June 11, 2025).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/imlunestrant",
+   "was": "Opened with \"The FDA approved imlunestrant on Sep 18, 2026 for ER-positive, HER2-negative, ESR1-mutated advanced or metastatic breast cancer, in combination with abemaciclib.\", which read as the drug's first approval.",
+   "now": "Opens with \"The FDA approved a supplemental application for imlunestrant on Sep 18, 2026; it was first approved on Sep 25, 2025.\"",
+   "source": "Drugs@FDA: NDA 218881 S-001 (efficacy supplement, approved September 18, 2026) and NDA 218881 original application (approved September 25, 2025).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/inluriyo",
+   "was": "Opened with \"The FDA approved Inluriyo (imlunestrant) on Sep 18, 2026 for ER-positive, HER2-negative, ESR1-mutated advanced or metastatic breast cancer, in combination with abemaciclib.\", which read as the drug's first approval.",
+   "now": "Opens with \"The FDA approved a supplemental application for Inluriyo (imlunestrant) on Sep 18, 2026; it was first approved on Sep 25, 2025.\"",
+   "source": "Drugs@FDA: NDA 218881 S-001 (efficacy supplement, approved September 18, 2026) and NDA 218881 original application (approved September 25, 2025).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/leqembi-iqlik",
+   "was": "Opened with \"The FDA approved LEQEMBI IQLIK (lecanemab-irmb) on Jul 13, 2026 for early Alzheimer's disease.\", which read as the drug's first approval.",
+   "now": "Opens with \"The FDA approved a supplemental application for LEQEMBI IQLIK (lecanemab-irmb) on Jul 13, 2026; it was first approved on Aug 29, 2025.\"",
+   "source": "Drugs@FDA: BLA 761375 S-001 (efficacy supplement, approved July 13, 2026) and BLA 761375 original application (approved August 29, 2025).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/myqorzo",
+   "was": "Opened with \"The FDA approved MYQORZO (aficamten) on Nov 13, 2026 for obstructive hypertrophic cardiomyopathy (MAPLE-HCM sNDA, aficamten vs metoprolol).\", which read as the drug's first approval.",
+   "now": "Opens with \"The FDA approved a supplemental application for MYQORZO (aficamten) on Nov 13, 2026; it was first approved on Dec 19, 2025.\"",
+   "source": "Drugs@FDA: NDA 219083 S-002 (efficacy supplement, approved November 13, 2026) and NDA 219083 original application (approved December 19, 2025).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/rhapsido",
+   "was": "Opened with \"The FDA approved Rhapsido (remibrutinib) on Oct 6, 2026 for adults with symptomatic dermographism (SD) inadequately controlled by H1 antihistamines.\", which read as the drug's first approval.",
+   "now": "Opens with \"The FDA approved a supplemental application for Rhapsido (remibrutinib) on Oct 6, 2026; it was first approved on Sep 30, 2025.\"",
+   "source": "Drugs@FDA: NDA 218436 S-001 (efficacy supplement, approved October 6, 2026) and NDA 218436 original application (approved September 30, 2025).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/rybrevant-faspro",
+   "was": "Opened with \"The FDA approved RYBREVANT FASPRO (amivantamab and hyaluronidase-lpuj) on Nov 5, 2026 for adults with recurrent or metastatic head and neck squamous cell carcinoma that progressed on or after platinum-based chemotherapy and an anti-PD-(L)1 antibody (accelerated approval).\", which read as the drug's first approval.",
+   "now": "Opens with \"The FDA approved a supplemental application for RYBREVANT FASPRO (amivantamab and hyaluronidase-lpuj) on Nov 5, 2026; it was first approved on Dec 17, 2025.\"",
+   "source": "Drugs@FDA: BLA 761433 S-002 (efficacy supplement, approved November 5, 2026) and BLA 761433 original application (approved December 17, 2025).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug",
+   "was": "92 more drug pages titled and opened their latest FDA action as \"Approved\", or stated a use, where Drugs@FDA lists that action as an efficacy supplement to an existing approval (among them afrezza, camzyos, eylea-hd, gazyva, imfinzi and tremfya).",
+   "now": "Those pages say \"The FDA approved a supplemental application for ... on <day>\", with no use, since Drugs@FDA does not say what each supplement added, and their titles say \"Supplement Approved\". 21 pages where Drugs@FDA lists a later approval the page does not yet hold (among them Truqap, Sep 16, 2026, and Fabhalta, Jul 16, 2026) now say so.",
+   "source": "Drugs@FDA approval records (application, submission type and number) for each page's approval date.",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/vyvgart",
+   "was": "Said the FDA's approval of VYVGART was announced on May 8, 2026 and that the FDA's action day was not yet on a public FDA record.",
+   "now": "Says the FDA approved a supplemental application for VYVGART on May 8, 2026, in the opening, title, description and questions.",
+   "source": "Drugs@FDA: BLA 761195 S-016 (efficacy supplement, approved May 8, 2026).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/enhertu",
+   "was": "Said the FDA's approval of Enhertu was announced on May 15, 2026 and that the FDA's action day was not yet on a public FDA record.",
+   "now": "Says the FDA approved a supplemental application for Enhertu on May 15, 2026, in the opening, title, description and questions.",
+   "source": "Drugs@FDA: BLA 761139 S-041 and S-043 (efficacy supplements, approved May 15, 2026).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/ranibizumab",
+   "was": "The description said the FDA approved ranibizumab (Susvimo Port Delivery) on May 22, 2025.",
+   "now": "States the FDA's own day, May 21, 2025, for the supplemental application, in the opening, title, description and questions.",
+   "source": "Drugs@FDA: BLA 761197 S-007 (Susvimo, efficacy supplement, approved May 21, 2025).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/mirikizumab",
+   "was": "The description and the page's questions said the FDA approved mirikizumab on October 27, 2025.",
+   "now": "Removed. The FDA's action behind that date is a labeling supplement for Omvoh (mirikizumab-mrkz), approved October 23, 2025 with letters dated October 27, 2025, not a new approval of the drug. The page's questions now say so and cite the efficacy supplements approved January 15, 2025.",
+   "source": "Drugs@FDA: BLA 761279, labeling supplement approved October 23, 2025 (letters dated October 27, 2025) and efficacy supplements approved January 15, 2025.",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/omvoh",
+   "was": "The page's title, opening, description and questions stated an FDA approval of Omvoh (mirikizumab-mrkz) on October 27, 2025.",
+   "now": "Removed. The FDA's action behind that date is a labeling supplement for Omvoh (mirikizumab-mrkz), approved October 23, 2025 with letters dated October 27, 2025, not a new approval of the drug. The page's questions now say so and cite the efficacy supplements approved January 15, 2025.",
+   "source": "Drugs@FDA: BLA 761279, labeling supplement approved October 23, 2025 (letters dated October 27, 2025) and efficacy supplements approved January 15, 2025.",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/axatilimab",
+   "was": "The description said \"FDA approval announced January 15, 2025\" for Niktimvo (axatilimab-csfr), and the page's questions said the FDA approved it that day.",
+   "now": "Removed. The January 15, 2025 action added 9 mg and 22 mg vials; Niktimvo was first approved August 14, 2024. The questions now say so.",
+   "source": "Incyte and Syndax release of January 15, 2025 (9 mg and 22 mg vials), cited on the decision page; Drugs@FDA lists Niktimvo's original approval on August 14, 2024.",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/bictegravir",
+   "was": "Opened with \"The FDA approved Bictegravir on Aug 27, 2026 for HIV\", and the description said \"as Biktarvy\". Bictegravir has been approved since 2018, in Biktarvy.",
+   "now": "Says the FDA approved Bixlenvo (bictegravir and lenacapavir) on Aug 27, 2026.",
+   "source": "Drugs@FDA: NDA 221104 original application (Bixlenvo, bictegravir/lenacapavir, approved August 27, 2026).",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/bevacizumab",
+   "was": "The description said the FDA approved ONS-5010 (bevacizumab-vikg) on July 24, 2026 \"as Zirabev\", which is Pfizer's bevacizumab biosimilar.",
+   "now": "Names the brand on that day's FDA approval, Lytenava.",
+   "source": "Drugs@FDA approval record of July 24, 2026 for Lytenava (bevacizumab-vikg), Outlook Therapeutics.",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/drug/revumenib",
+   "was": "The title, opening and description named the drug \"revumenib (pre-emptive therapy)\", the use studied in a trial.",
+   "now": "The title, opening and description name it Revuforj (revumenib), the brand on its FDA approval. The page's heading and record rows keep the name of the tracked program.",
+   "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib).",
+   "date": "2026-12-24"
   }
  ],
  "legacy": [
