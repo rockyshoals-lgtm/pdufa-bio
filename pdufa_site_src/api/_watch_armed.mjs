@@ -1893,6 +1893,12 @@ export default {
    "st": "Decided",
    "url": "/pdufa/TAK"
   },
+  "pdufa_tak_2027-03-31_entyvio_peds": {
+   "dcd": "2026-12-21",
+   "oc": "Approved",
+   "st": "Decided",
+   "url": "/fda-decision/TAK-2026-12-21"
+  },
   "pdufa_tgtx_2027-07-10": {
    "dcd": "",
    "oc": "",

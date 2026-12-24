@@ -3025,34 +3025,34 @@
    }
   },
   "readout_cocp_2026-12-31": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-23",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/15/3403093/0/en/cocrystal-pharma-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "dffeda5aade4c275",
    "prior": {
     "checked": "2026-11-25",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/15/3403093/0/en/cocrystal-pharma-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
     "by": "red team 2026-11-25",
     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   },
-   "sig": "dffeda5aade4c275"
+   }
   },
   "readout_crsp_2026-12-31": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-23",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "fa6ac8fc4e5d0a23",
    "prior": {
     "checked": "2026-11-25",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/2/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
     "by": "red team 2026-11-25",
     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
-   },
-   "sig": "fa6ac8fc4e5d0a23"
+   }
   },
   "readout_crsp_2026-12-31-zugocabtag": {
    "checked": "2026-12-10",

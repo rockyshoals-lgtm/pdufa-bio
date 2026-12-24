@@ -331,7 +331,8 @@ def homepage_sentence():
     ap = sum(1 for r in dec if r["approved"])
     crl = sum(1 for r in dec if r["crl"])
 
-    s = f"pdufa.bio tracks {ahead} upcoming FDA decision dates"
+    # 2026-12-24 (SEO thread): with one 2026 goal left the sentence read "tracks 1 upcoming FDA decision dates".
+    s = f"pdufa.bio tracks {ahead} upcoming FDA decision date{'' if ahead == 1 else 's'}"
     # 2026-11-05: /calendar's live grid stops at December 2026, but 40+ sourced goal dates already sit in 2027 on
     # the year's month pages. "Tracks 25" undersold the dataset by more than half. Count those published rows too
     # (same rule: read from the pages, never recomputed), naming the window so the 25 still matches /calendar.
@@ -647,6 +648,9 @@ def main():
         doc, n = re.subn(r'(<span class="stat gld"><b>)[\d,]+(</b><span>upcoming)',
                          rf"\g<1>{ahead}\g<2>", doc, count=1)
         n_tiles += n
+        # the tile's label agrees in number with it ("1 upcoming PDUFAs" on 2026-12-23)
+        doc = re.sub(r'(<span class="stat gld"><b>[\d,]+</b><span>upcoming PDUFA)s?(</span>)',
+                     rf"\g<1>{'' if ahead == 1 else 's'}\g<2>", doc, count=1)
         doc, n = re.subn(r'(<span class="stat grn"><b>)[\d,]+(</b><span>decided in 2026)',
                          rf"\g<1>{dec_2026}\g<2>", doc, count=1)
         n_tiles += n

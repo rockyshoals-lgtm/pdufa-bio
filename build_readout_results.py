@@ -212,6 +212,8 @@ def build_section(readouts, key, limit):
             # self-healing: entry written before the close (or without prices) -- compute from
             # Polygon at build time; render honestly as pending until the day's bar exists.
             pc, dc = c.get("prior_close"), c.get("day_close")
+            if c.get("released_after_close"):
+                rday = "next"           # resolved to a dated session below once bars are read
             if key:
                 start = (dt.date.fromisoformat(d) - dt.timedelta(days=9)).isoformat()
                 # 2026-11-29 (live check): a release dated a Saturday or Sunday (MLYS Nov 8, ZYME Oct 24,
@@ -219,10 +221,16 @@ def build_section(readouts, key, limit):
                 # weeks. Its reaction is the first session after the release: fetch a few days past d.
                 end = (dt.date.fromisoformat(d) + dt.timedelta(days=5)).isoformat()
                 bars = poly_daily_dated(key, c.get("t", ""), start, end)
-                pcs = [cl for bd, cl in bars if bd < d]
+                # 2026-12-24 (red team, Incyte and Vertex Dec 21, released 4:30 and 4:02 PM EST): a release put out
+                # after the 4:00 PM ET close moves the NEXT session. Its prior close is the release day's own close.
+                ac = bool(c.get("released_after_close"))
+                pcs = [cl for bd, cl in bars if (bd <= d if ac else bd < d)]
                 if pcs:
                     pc = pcs[-1]
-                if not any(bd == d for bd, _ in bars) and _day_bar_final(d):
+                if ac:
+                    nxt = [bd for bd, _ in bars if bd > d]
+                    rday = nxt[0] if nxt else "next"
+                elif not any(bd == d for bd, _ in bars) and _day_bar_final(d):
                     nxt = [bd for bd, _ in bars if bd > d]
                     if nxt:
                         rday = nxt[0]
@@ -236,7 +244,8 @@ def build_section(readouts, key, limit):
             if pc and dc:
                 mv = (dc / pc - 1) * 100.0
         # a weekend is named as such; a weekday with no bar (a holiday, a halt or a feed gap) is not called one
-        why = ("released on a weekend" if d and dt.date.fromisoformat(d).weekday() >= 5
+        why = ("released after the 4:00 PM ET close" if c.get("released_after_close")
+               else "released on a weekend" if d and dt.date.fromisoformat(d).weekday() >= 5
                else "no session bar on the release date")
         oc = str(c.get("outcome", "")).lower()
         col = ("#46d17f" if (mv if mv is not None else (1 if oc == "positive" else -1)) >= 0
@@ -252,7 +261,9 @@ def build_section(readouts, key, limit):
             sub = "no close found for the reaction session"
         elif mv is None:
             tail = ('<div style="margin-left:auto;color:#7c93b6;font-size:12px">close pending</div>')
-            if rday != d:
+            if rday == "next":
+                sub = f"{why}; the next session's close is logged once its bar is final"
+            elif rday != d:
                 sub = f"{why}; the {esc(rday)} close is logged after the market close"
             elif d == _today_et():
                 sub = "reported today; day-of close is logged after the market close"

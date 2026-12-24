@@ -70,6 +70,11 @@ PARTNERS = {
     "AZN": {318154: "Amgen: TEZSPIRE's co-developer and BLA holder (with AstraZeneca), the goal date's source"},
     # 2026-11-26 (CRL task): Dr. Reddy's disclosure names the AVT03 maker's Reykjavik facility; Alvotech's 20-F states
     # the FDA's CRLs on AVT03, AVT05 and AVT06
+    # 2026-12-24: the Q3 2026 goal on Protagonist's rusfertide page is quoted from Takeda's 6-K (Mar 2, 2026)
+    # 2026-12-24: the Q3 2026 goal on the brepocitinib page is quoted from Roivant's 8-K; its subsidiary Priovant is the
+    # sponsor and Pfizer, which originated brepocitinib, holds a stake in Priovant (both stated on the page)
+    "PFE": {1635088: "Roivant Sciences: parent of Priovant, brepocitinib's sponsor (Pfizer holds a stake), the goal quarter's source"},
+    "PTGX": {1395064: "Takeda: rusfertide's licensee and co-developer, the goal date's source (6-K, Mar 2, 2026)"},
     "RDY": {1898416: "Alvotech: AVT03's maker (Reykjavik facility named in Dr. Reddy's CRL disclosure)"},
 }
 # openFDA CRL files whose file date is not the action date (a corrected letter keeps the original action date)

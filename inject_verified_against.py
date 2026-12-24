@@ -102,6 +102,17 @@ def line(r):
         # whose `source` is its own decision letter (HYRNUO: date_note "never sourced") does not qualify.
         y, m = (int(x) for x in str(goal)[:7].split("-"))
         parts.append(f"Goal month {MON[m]} {y}, no day stated ({link(short_source(d.get('source') or 'sponsor filing'), d.get('source_url'))})")
+    elif (goal and str(r.get("dp")) == "quarter" and not d.get("goal_unsourced") and (d.get("source") or d.get("source_url"))
+          and d.get("source_url") not in (d.get("decision_source_url"), d.get("fda_action_source_url"))
+          and re.search(r"quarter", str(d.get("date_note") or "") + str(d.get("source_quote") or ""), re.I)
+          and not re.search(r"not announced|states no goal|no goal date", str(d.get("date_note") or ""), re.I)
+          and str(d.get("goal_date") or "").lower() != "not announced"):
+        # 2026-12-24 (red team, ENTYVIO pediatric): Takeda stated the goal as "the first quarter of calendar year
+        # 2027", and the page said "Goal date: none on record" beside a body that quotes it. A sourced quarter is
+        # named as a quarter; no day, so still no margin anywhere.
+        y, m = (int(x) for x in str(goal)[:7].split("-"))
+        parts.append(f"Goal quarter Q{(m - 1) // 3 + 1} {y}, no day stated "
+                     f"({link(short_source(d.get('source') or 'sponsor filing'), d.get('source_url'))})")
     else:
         parts.append("Goal date: none on record")
     return (f'{B}<p class="note" style="margin:6px 0 10px;font-size:12.5px;color:#a7bcd9">'
