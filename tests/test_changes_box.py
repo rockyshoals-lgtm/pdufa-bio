@@ -3,7 +3,8 @@
 
 Fails if the home page, /calendar or a /ticker hub lacks its one box; if a box carries more lines than it should,
 a "New" badge in its HTML, a line without a valid added time (data-r, UTC), a line added in the future, or a link to
-a page that does not exist or goes through a redirect; in the rebuild (GITHUB_ACTIONS), if a box differs from what
+a page that does not exist, goes through a redirect or does not state the line's fact (a readout's name, a goal
+date); in the rebuild (GITHUB_ACTIONS), if a box differs from what
 build_changes_box.py writes from the records of the box's own as-of day, and elsewhere if a line is not one of that
 day's additions; if a line restates price, run-up or odds wording; if /lib/changes-box.js sends anything anywhere
 but the GA4 event (fetch, XMLHttpRequest, sendBeacon, a cookie or an image beacon); if /privacy does not state the
@@ -96,6 +97,13 @@ def main():
         except Exception as e:  # noqa: BLE001
             fails.append(f"build_changes_box.py could not collect the items for {day}: {e}")
             break
+        by_href = {}
+        for it in items:
+            by_href.setdefault(it["href"], []).append(it)
+        for h in re.findall(r'<li data-r="[^"]*">.*?href="([^"]+)"', blk, re.S):
+            for it in by_href.get(h, []):
+                if it["kind"] != "decision" and not C.shows(h, it["fact"]):
+                    fails.append(f"{name}: {h} does not state the line's fact ({it['kind']} {it['t']})")
         if exact:
             if blk != want.get(p, ("", None))[0]:
                 fails.append(f"{name}: box differs from what build_changes_box.py writes from today's records")

@@ -3,7 +3,7 @@
 
 One box, between <!--CHG:B--> and <!--CHG:E-->, on the home page (side column, under the past-due box), on /calendar
 (after the open months) and on every /ticker hub (after the hub's own catalyst lists). It lists what was added to pdufa.bio's records in
-the last WINDOW days, newest addition first, each line linking its page:
+the last WINDOW days, newest first, each line linking its page:
 
   decision     an FDA decision page with an outcome the FDA or the sponsor stated (the same set as /feed/decisions.xml,
                build_feeds.decision_entries): approval, Complete Response Letter, not approvable letter
@@ -71,8 +71,8 @@ B, E = "<!--CHG:B-->", "<!--CHG:E-->"
 STRIP = re.compile(re.escape(B) + ".*?" + re.escape(E), re.S)
 DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-KIND_LABEL = {"decision": "FDA decision", "goal_move": "Goal date moved", "goal_new": "Goal date set",
-              "readout": "Readout reported", "held": "Readout held"}
+KIND_LABEL = {"decision": "FDA decision", "goal_move": "Goal date", "goal_new": "Goal date",
+              "readout": "Readout", "held": "Readout"}
 
 
 def pretty(iso):
@@ -99,14 +99,21 @@ def rows():
     return json.loads(src[src.index("["):src.rindex("]") + 1])
 
 
+SUPP = re.compile(r"efficacy supplement|supplemental (?:Biologics License |New Drug )?Application|supplemental "
+                  r"regulatory application|\bs(?:BLA|NDA)\b|supplement approval|\bsupplements?\b on", re.I)
+OWN_BLOCKS = re.compile(r"<head.*?</head>|<nav.*?</nav>|<footer.*?</footer>|<!--(CHG|FOLLOW):B-->.*?<!--\1:E-->", re.S)
+
+
 def page_facts(slug):
-    """The key facts of an /fda-decision page (its kv rows), as plain text."""
+    """The key facts of an /fda-decision page (its kv rows, as plain text) and whether the page calls the
+    application a supplement (a new use of an approved drug), so the line never reads as a first approval."""
     try:
         doc = io.open(os.path.join(SITE, "fda-decision", slug, "index.html"), encoding="utf-8", errors="replace").read()
     except OSError:
-        return {}
-    return {build_feeds.text(k): build_feeds.text(v)
-            for k, v in re.findall(r'<div class="kv"><span>(.*?)</span><b[^>]*>(.*?)</b></div>', doc)}
+        return {}, False
+    kv = {build_feeds.text(k): build_feeds.text(v)
+          for k, v in re.findall(r'<div class="kv"><span>(.*?)</span><b[^>]*>(.*?)</b></div>', doc)}
+    return kv, bool(SUPP.search(OWN_BLOCKS.sub(" ", doc)))
 
 
 ANN = (re.compile(r"Announced by the sponsor (\d{4}-\d{2}-\d{2})"), re.compile(r"(\d{4}-\d{2}-\d{2})"))
@@ -133,20 +140,64 @@ def announced(r):
     return None
 
 
-_RO = {}
+_TXT = {}
+LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+        "November", "December"]
 
 
-def to_readouts(href):
-    """A readout line that falls back to its ticker hub links the hub's readouts section, where the row is."""
-    if not href.startswith("/ticker/") or "#" in href:
-        return href
-    if href not in _RO:
+def page_text(href):
+    """The plain text of the page a line links (its own box left out), lower-cased, for the same-fact check."""
+    u = href.split("#")[0]
+    if u not in _TXT:
+        p = os.path.join(SITE, u.strip("/"), "index.html")
+        if not os.path.isfile(p):
+            p = os.path.join(SITE, u.strip("/") + ".html")
         try:
-            doc = io.open(os.path.join(SITE, href.strip("/"), "index.html"), encoding="utf-8", errors="replace").read()
+            doc = io.open(p, encoding="utf-8", errors="replace").read()
         except OSError:
             doc = ""
-        _RO[href] = 'id="readouts"' in doc
-    return href + "#readouts" if _RO[href] else href
+        doc = OWN_BLOCKS.sub(" ", doc)
+        doc = re.sub(r"<script.*?</script>|<style.*?</style>", " ", doc, flags=re.S)
+        _TXT[u] = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", doc))).lower()
+    return _TXT[u]
+
+
+def day_forms(iso):
+    d = dt.date.fromisoformat(iso)
+    return [iso, f"{LONG[d.month - 1]} {d.day}, {d.year}".lower(), f"{MON[d.month - 1]} {d.day}, {d.year}".lower()]
+
+
+def shows(href, fact):
+    """True if the linked page states the line's fact: a readout's name, or a goal date in any of its forms."""
+    txt = page_text(href)
+    if not txt:
+        return False
+    if isinstance(fact, list):
+        return any(f in txt for f in fact)
+    return fact in txt
+
+
+def name_key(name):
+    return re.sub(r"\s+", " ", html.unescape(str(name or ""))).strip().lower()[:40]
+
+
+def readout_page(r, t, redir, hubs):
+    """The first page that shows this readout: its ticker hub's readouts section, its month on /readouts, /readouts."""
+    key = name_key(r.get("name"))
+    cands = []
+    hub = F.link_for(r, t, redir, hubs)
+    if hub:
+        cands.append(hub + ("#readouts" if 'id="readouts"' in io.open(
+            os.path.join(SITE, hub.strip("/"), "index.html"), encoding="utf-8", errors="replace").read() else "")
+            if os.path.isfile(os.path.join(SITE, hub.strip("/"), "index.html")) else hub)
+    d = str(r.get("d") or "")
+    if DAY.match(d):
+        cands.append(f"/readouts/{d[:4]}/{LONG[int(d[5:7]) - 1].lower()}")
+    cands.append("/readouts")
+    for c in cands:
+        if F.page_exists(c.split("#")[0]) and shows(c, key):
+            return c
+    return ""
 
 
 def history():
@@ -174,7 +225,7 @@ def history():
 
 def collect(today):
     """Every item whose event date is within WINDOW days, with its first-recorded time (None: not known yet)."""
-    lo = today - dt.timedelta(days=WINDOW)
+    lo = today - dt.timedelta(days=WINDOW - 1)   # 30 days counting today
     redir, hubs = F.redirects(), F.hub_tickers()
     hist = history()
     data = rows()
@@ -192,16 +243,16 @@ def collect(today):
             continue
         slug = x["link"].rsplit("/", 1)[-1]
         t = slug.split("-", 1)[0].upper()
-        kv = page_facts(slug)
-        drug = short(kv.get("Drug / candidate") or re.sub(r"\s*\|.*$", "", x["title"]), 80)
-        ind = short(kv.get("Indication", ""), 70)
+        kv, supp = page_facts(slug)
+        drug = short(kv.get("Drug / candidate") or re.sub(r"\s*\|.*$", "", x["title"]), 90)
         fda_d = build_feeds.fdate(kv.get("FDA decision date", ""))
         when = (f"FDA action {pretty(fda_d.isoformat())}" if fda_d else f"announced {pretty(ev.isoformat())}")
-        word = {"Approved": "approved", "Complete Response Letter": "Complete Response Letter",
+        word = {"Approved": "supplement approved" if supp else "approved",
+                "Complete Response Letter": "Complete Response Letter",
                 "Not approvable letter": "not approvable letter"}[x["cat"]]
         first = x["updated"] if x["updated"] != x["published"] else None
         items.append({"id": "dec:" + slug, "kind": "decision", "t": t,
-                      "text": f"{drug}{f' for {ind[0].lower() + ind[1:]}' if ind else ''}: {word}",
+                      "text": f"{drug}: {word}",
                       "date": ev.isoformat(), "href": "/fda-decision/" + slug, "first": first, "show_date": False,
                       "when": when})
 
@@ -223,7 +274,8 @@ def collect(today):
         items.append({"id": f"chg:{c['t']}/{c['prior']}/{c['now']}", "kind": "goal_move", "t": c["t"],
                       "text": f"{nm}: PDUFA goal date moved from {pretty(c['prior'])} to {pretty(c['now'])}",
                       "date": ev.isoformat(), "href": href or "/pdufa-date-changes", "first": first,
-                      "show_date": True})
+                      "show_date": True, "when": f"change dated {pretty(ev.isoformat())}",
+                      "fact": day_forms(c["now"])})
 
     for r in data:
         t = str(r.get("t") or "").upper()
@@ -240,6 +292,7 @@ def collect(today):
                 items.append({"id": "new:" + r["id"], "kind": "goal_new", "t": t,
                               "text": f"{nm}: PDUFA goal date {pretty(d)}", "date": ann.isoformat(),
                               "href": F.link_for(r, t, redir, hubs) or "/calendar", "first": ent, "show_date": False,
+                              "fact": day_forms(d),
                               "when": f"announced {pretty(ann.isoformat())}"})
         if r.get("type") == "Readout" and r.get("st") == "Reported" and r.get("dp") == "day" and DAY.match(d):
             ev = dt.date.fromisoformat(d)
@@ -247,8 +300,9 @@ def collect(today):
                 oc = str(r.get("oc") or "").strip()
                 nm = short(r.get("name"), 100)
                 items.append({"id": "rep:" + r["id"], "kind": "readout", "t": t,
-                              "text": nm + (f": {oc}" if oc else ""), "date": d,
-                              "href": to_readouts(F.link_for(r, t, redir, hubs)) or "/readouts", "first": h.get("st", {}).get("Reported"),
+                              "text": nm + (f": {oc}" if oc else ""), "date": d, "when": f"reported {pretty(d)}",
+                              "href": readout_page(r, t, redir, hubs), "first": h.get("st", {}).get("Reported"),
+                              "fact": name_key(r.get("name")),
                               "show_date": True})
         hd = held(r) if r.get("type") == "Readout" and r.get("st") != "Reported" else None
         if hd:
@@ -257,8 +311,11 @@ def collect(today):
                 nm = short(r.get("name"), 90)
                 items.append({"id": f"held:{r['id']}:{hd['date']}", "kind": "held", "t": t,
                               "text": f"{nm}: held, {str(hd['reason']).strip().rstrip('.')}", "date": hd["date"],
-                              "href": to_readouts(F.link_for(r, t, redir, hubs)) or "/readouts", "first": None, "show_date": True})
-    return items
+                              "when": f"disclosed {pretty(hd['date'])}",
+                              "href": readout_page(r, t, redir, hubs), "first": None, "show_date": True,
+                              "fact": name_key(r.get("name"))})
+    # every line links a page that states the same fact; a line whose page does not is left out, not mislinked
+    return [i for i in items if i["href"] and (i["kind"] == "decision" or shows(i["href"], i["fact"]))]
 
 
 def stamp(items, now, dry=False):
@@ -281,15 +338,16 @@ def stamp(items, now, dry=False):
     seen = {k: v for k, v in seen.items() if v >= cut}   # a stamp is never earlier than its event day
     if not dry:
         io.open(SEEN, "w", encoding="utf-8").write(json.dumps(seen, indent=0, sort_keys=True) + "\n")
-    items.sort(key=lambda i: (i["first"], i["date"], i["id"]), reverse=True)
+    items.sort(key=lambda i: (i["date"], i["first"], i["id"]), reverse=True)   # newest event first
     return items
 
 
 CSS = (".chgb{margin:0 0 14px;padding:12px 14px;border:1px solid #2a4366;border-radius:10px}"
        ".chgb h2{font-size:15px;margin:0 0 8px}.chgb ul{list-style:none;margin:0;padding:0}"
-       ".chgb li{margin:0 0 7px;font-size:13px;line-height:1.45}.chgb li a{color:#e3ba5e}"
-       ".chgb .chk{color:#a7bcd9}.chgb .chn{margin-right:6px;padding:0 6px;border-radius:4px;"
-       "font-size:11px;font-weight:700;color:#0b1626;background:#46d17f}"
+       ".chgb li{margin:0 0 7px;padding-left:8px;border-left:3px solid transparent;font-size:13px;line-height:1.45}"
+       ".chgb li a{color:#e3ba5e}.chgb .chk{color:#a7bcd9}.chgb li.isnew{border-left-color:#46d17f}"
+       ".chgb li.isnew .chk{color:#46d17f;font-weight:700}"
+       ".chgb .chn{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}"
        ".chgb .chm{font-size:12px;color:#a7bcd9;margin:8px 0 0}.chgb .chm a{color:#e3ba5e}"
        ".chgb a:focus-visible{outline:2px solid currentColor;outline-offset:2px}")
 
@@ -317,8 +375,8 @@ def box(items, n, today, t=None, self_href=None):
     more = ' data-more="1"' if more else ""
     body = (f'<ul>{"".join(line(i) for i in shown)}</ul>' if shown else
             f'<p class="chm">Nothing was added to pdufa.bio\'s records in the last {WINDOW} days.</p>')
-    order = (f"{html.escape(t)}\'s own additions first, then the site\'s, newest addition first" if t else
-             "newest addition first")
+    order = (f"{html.escape(t)}\'s own additions first, then the site\'s, newest first" if t else
+             "newest first")
     return (f'{B}<style>{CSS}</style><section class="chgb" data-chgbox{more} aria-labelledby="chgb-h">'
             f'<h2 id="chgb-h" data-chg-h>Latest additions to pdufa.bio</h2>{body}'
             f'<p class="chm" data-chg-m>Decisions, goal dates and readouts added in the last {WINDOW} days, {order}, '
