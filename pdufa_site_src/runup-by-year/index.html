@@ -99,26 +99,8 @@ source (387 events). The 2020 to 2024 events
 records, the company&rsquo;s own release or filing, or a dated report of the action, and rows that were not a PDUFA approval
 or CRL were removed (see Method &amp; limits); they have no per-decision pages.</div></div>
 
-<h2>Run-up by market-cap tier</h2>
-<p>How a stock typically moved over the 120 trading days into its decision, by company size: the median return from
-T-120 to the last session before the decision.</p>
-<div class="card"><div class="rc" role="figure" aria-label="Median run-up from T-120 to T-1 by market-cap tier, decisions 2020 to 2026. Nano (&lt;$50M): down 7.0% (n=33); Micro ($50M-$300M): down 0.8% (n=129); Small ($300M-$2B): up 6.3% (n=149); Mid ($2B-$10B): up 4.9% (n=158); Large (&gt;$10B): up 4.4% (n=662)."><div class="rc-r" title="Nano (&lt;$50M): median run-up -7.0%, n=33"><div class="rc-l">Nano <span>(&lt;$50M)</span><small>n=33</small></div><div class="rc-t" aria-hidden="true"><i style="left:52.4%"></i><b style="left:0.0%;width:52.4%;background:#d9703a;border-radius:4px 0 0 4px"></b></div><div class="rc-v">&minus;7.0%</div></div><div class="rc-r" title="Micro ($50M-$300M): median run-up -0.8%, n=129"><div class="rc-l">Micro <span>($50M-$300M)</span><small>n=129</small></div><div class="rc-t" aria-hidden="true"><i style="left:52.4%"></i><b style="left:46.2%;width:6.2%;background:#d9703a;border-radius:4px 0 0 4px"></b></div><div class="rc-v">&minus;0.8%</div></div><div class="rc-r" title="Small ($300M-$2B): median run-up +6.3%, n=149"><div class="rc-l">Small <span>($300M-$2B)</span><small>n=149</small></div><div class="rc-t" aria-hidden="true"><i style="left:52.4%"></i><b style="left:52.4%;width:47.6%;background:#3d8ad0;border-radius:0 4px 4px 0"></b></div><div class="rc-v">+6.3%</div></div><div class="rc-r" title="Mid ($2B-$10B): median run-up +4.9%, n=158"><div class="rc-l">Mid <span>($2B-$10B)</span><small>n=158</small></div><div class="rc-t" aria-hidden="true"><i style="left:52.4%"></i><b style="left:52.4%;width:36.8%;background:#3d8ad0;border-radius:0 4px 4px 0"></b></div><div class="rc-v">+4.9%</div></div><div class="rc-r" title="Large (&gt;$10B): median run-up +4.4%, n=662"><div class="rc-l">Large <span>(&gt;$10B)</span><small>n=662</small></div><div class="rc-t" aria-hidden="true"><i style="left:52.4%"></i><b style="left:52.4%;width:32.8%;background:#3d8ad0;border-radius:0 4px 4px 0"></b></div><div class="rc-v">+4.4%</div></div></div>
-<div class="note" style="margin-top:12px">Medians of the events in each tier with a full 120 sessions of history
-(n shown), across every decision in the study, 2020 to 2026. The
-<a href="/research/pdufa-stock-run-up-by-market-cap">run-up by market cap study</a> covers 2024 onward only, so its tier
-medians are not the same as these. A bar right of the line is a rise into the decision; left is a fall. The typical peak inside the window is far
-higher than where the run-up ended (see <b>Peak run-up</b> by year above).</div></div>
-
-<h2>Decision-day move by market-cap tier</h2>
-<p>The single most useful number here: how far a stock typically moves on the day, by company size. This is the
-figure quoted on every individual decision page.</p>
-<div class="card"><!--TW:B--><div class="pd-tw"><table>
-<tr><th>Market-cap tier</th><th class="num">Events</th><th class="num">Median absolute move</th></tr>
-<tr><td class='y'>Nano (<$50M)</td><td class='num'>33</td><td class='num'>9.1%</td></tr><tr><td class='y'>Micro ($50M-$300M)</td><td class='num'>136</td><td class='num'>4.2%</td></tr><tr><td class='y'>Small ($300M-$2B)</td><td class='num'>154</td><td class='num'>3.6%</td></tr><tr><td class='y'>Mid ($2B-$10B)</td><td class='num'>164</td><td class='num'>2.4%</td></tr><tr><td class='y'>Large (>$10B)</td><td class='num'>678</td><td class='num'>1.0%</td></tr>
-</table></div><!--TW:E-->
-<div class="note" style="margin-top:10px">Median <b>absolute</b> decision-day move. Direction removed, so this
-answers &ldquo;how big is the move&rdquo; not &ldquo;which way&rdquo;. Smaller companies move far more: the nano-cap
-median is several times the large-cap median.</div></div>
+<h2>By company size</h2>
+<p>Figures by company size are held while the company sizes in our run-up study are re-measured at each decision date from SEC filings (<a href="/research/pdufa-stock-run-up-by-market-cap">why</a>). They return once that is done and checked.</p>
 
 <h2>Method &amp; limits</h2>
 <p class="note">Universe: FDA decisions with usable daily price history, 2020-01-08 to 2026-12-22, one row per price event
@@ -136,8 +118,7 @@ split-adjusted daily closes (Polygon through 2026-11-09, FMP since; checked clos
 computed in trading days, not calendar days.<br><br>
 <b>T-120 coverage.</b> 1,131 of 1,165 events (97.1%) have a full 120 sessions of prior trading history; the rest are companies that had not been listed long enough, and they are excluded from the T-120 columns rather than measured over a short window. Coverage is 100% for 2026.<br><br><b>Limits worth stating.</b> Daily closes understate intraday ranges, so every move here is a floor, not a ceiling.
 Medians hide dispersion, a typical move of a few percent coexists with a long tail of very large ones. A
-partial current year is marked with an asterisk and will move as more decisions land. Market-cap tier is assigned
-from the company's size at the time we recorded the event. This is a description of what happened historically; it
+partial current year is marked with an asterisk and will move as more decisions land. This is a description of what happened historically; it
 is not a prediction and not investment advice.</p>
 <p class="note">Reuse encouraged with attribution: &ldquo;pdufa.bio, PDUFA run-up study (n=1,165,
 2020-01-08 to 2026-12-22)&rdquo;. See <a href="/research">all research</a> and the free

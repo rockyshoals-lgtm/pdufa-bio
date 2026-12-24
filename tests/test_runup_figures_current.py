@@ -7,6 +7,7 @@ Fails when
   * an event or decision page's "Cohort decision-day move (history)" chip differs from runup_study_stats.json for
     the page's stated tier, or a page states a chip with no recognised tier;
   * the home board's cohort chips differ from the stats;
+  * while _size_hold.json holds the by-size figures: ANY cohort chip on an event, decision or home page;
   * an indexable /fda-decision page lacks the NewsArticle block, or its datePublished is after its dateModified.
 Plants: PLANT_RUNUP=chip (pretends /pdufa/INO's chip reads "±7% median"), =home (Mid chip "2.2%"),
         =article (drops GSK-2026-10-20's NewsArticle). Each must FAIL.
@@ -23,12 +24,22 @@ import sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(HERE, "pdufa_site_src")
 PLANT = os.environ.get("PLANT_RUNUP", "")
+# 2026-12-24: while _size_hold.json holds the by-size figures (most study tiers were copied labels, not sizes measured
+# at the decision date), the cohort chips must be ABSENT: every chip is then a held figure still published. The
+# 763-cohort, placeholder and NewsArticle checks are unchanged. tests/test_size_figures_held.py checks the rest.
+sys.path.insert(0, HERE)
+try:
+    from hold_size_figures import is_held
+    HELD = is_held()
+except ImportError:
+    HELD = False
 
 
 def main():
     s = json.load(io.open(os.path.join(HERE, "runup_study_stats.json"), encoding="utf-8"))
     want = {k.split(" ")[0]: f"{v['median_abs_pct']:.1f}% median (n={v['n']:,})" for k, v in s["cohort_abs_move"].items()}
     fails = []
+    planted = []
     for p in glob.glob(os.path.join(SITE, "**", "index.html"), recursive=True):
         rel = p[len(SITE):].replace("\\", "/")
         if rel.startswith("/_"):
@@ -39,6 +50,12 @@ def main():
         if re.search(r"(?:±|\\u00b1|&plusmn;)\?%", doc):
             fails.append(f"{rel}: placeholder ±?% rendered")
         chip = re.search(r"<span>Cohort decision-day move \(history\)</span><b>([^<]*)</b>", doc)
+        if HELD and PLANT == "chip" and rel.startswith("/pdufa/") and not planted:
+            chip = re.search(r"(.*)", "±7% median")   # /pdufa/INO has no page now; plant on the first event page
+            planted.append(rel)
+        if HELD and chip:
+            fails.append(f"{rel}: cohort chip '{chip.group(1)}' published while the size figures are held")
+            chip = None
         if chip and (rel.startswith("/pdufa/") or rel.startswith("/fda-decision/")):
             val = chip.group(1)
             if PLANT == "chip" and rel == "/pdufa/INO/index.html":
@@ -67,7 +84,12 @@ def main():
                 fails.append(f"/: home {tm.group(1)} chip is labelled {ttl.group(1)!r}")
         if re.search(r'<span class="coh"[^>]*>[^<]*±', card):
             fails.append(f"/: home chip shows the borrowed '±3%' placeholder: {card[:80]}")
-    if not pairs:
+    if HELD:
+        n_home = len(re.findall(r'<span class="coh"[\s>]', home)) + (1 if PLANT == "home" else 0)
+        if n_home:
+            fails.append(f"/: {n_home} home cohort chip(s) published while the size figures are held")
+        pairs = []
+    elif not pairs:
         fails.append("/: home board cohort chips not found (markup changed?)")
     for t, c in pairs:
         if PLANT == "home" and t == "Mid":
@@ -95,6 +117,10 @@ def main():
         for f in fails[:25]:
             print("   " + f)
         return 1
+    if HELD:
+        print("OK -- no cohort chip is published while the size figures are held (_size_hold.json); every indexable "
+              "decision page carries its NewsArticle block.")
+        return 0
     print(f"OK -- cohort figures match the {s['n_events']:,}-decision study everywhere; every indexable decision page "
           f"carries its NewsArticle block.")
     return 0
