@@ -79,6 +79,21 @@ def read(rel):
         if os.path.exists(p) else (p, None)
 
 
+NEXT_DUE = {}   # {"when": "in 6 days", "date": "2026-12-30"}: the countdown words of the next-decision answer
+
+
+def live_countdown(a_html):
+    """2026-12-24 (OMW, after an outside audit saw /calendar's FAQ still say "tomorrow" the day after): the visible copy
+    of the next-decision answer carries its goal date in data-due, so build_freshness_stamp.py's script recounts the
+    words at view time in Eastern time, as it does for every row countdown. The JSON-LD copy keeps the build-day words
+    (it is the dated answer that lets the page's dateModified move daily)."""
+    w, d = NEXT_DUE.get("when"), NEXT_DUE.get("date")
+    if not (w and d):
+        return a_html
+    tail = f", {html.escape(w)}."
+    return a_html.replace(tail, f', <span data-due="{d}">{html.escape(w)}</span>.', 1) if tail in a_html else a_html
+
+
 def block(url, qa):
     """Visible FAQ section + FAQPage JSON-LD, mirrored, wrapped in markers."""
     vis = ('<section style="max-width:820px;margin:28px auto 0;padding:0 2px">'
@@ -86,7 +101,7 @@ def block(url, qa):
            + "".join(
                f'<h3 style="font-size:14.5px;margin:14px 0 3px">{html.escape(q)}</h3>'
                f'<p style="margin:0;font-size:14px;line-height:1.6;opacity:.85">'
-               f'{html.escape(a)}{link}</p>'
+               f'{live_countdown(html.escape(a))}{link}</p>'
                for q, a, link in qa)
            + "</section>")
     ld = ('<script type="application/ld+json">' + json.dumps(
@@ -150,6 +165,7 @@ def main():
         n = up[0]
         days = (dt.date.fromisoformat(n["d"]) - today).days
         when = "today" if days == 0 else ("tomorrow" if days == 1 else f"in {days} days")
+        NEXT_DUE.update(when=when, date=n["d"])
         nxt = (f"{str(n.get('t', '')).upper()}'s "
                f"{re.split(r'[(]', str(n.get('name') or 'application'))[0].strip()} "
                f"on {pretty(n['d'])}, {when}." + announced_miss_note(n))

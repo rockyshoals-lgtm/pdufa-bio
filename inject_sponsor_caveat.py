@@ -70,6 +70,12 @@ def main():
                f'&ldquo;{_html.escape(str(d.get("sponsor_caveat_2")).strip())}&rdquo;'
                f'{_stop(str(d.get("sponsor_caveat_2")))}'
                if str(d.get("sponsor_caveat_2") or "").strip() else "")
+            # 2026-12-24 (OMW, Compass COMP360): a third verbatim fragment of the same release, the company's own
+            # statement ("It also said: ..."), when the release states a third fact about the review.
+            + (f' It also said{_html.escape(str(d.get("sponsor_caveat_3_lead", ":")))} '
+               f'&ldquo;{_html.escape(str(d.get("sponsor_caveat_3")).strip())}&rdquo;'
+               f'{_stop(str(d.get("sponsor_caveat_3")))}'
+               if str(d.get("sponsor_caveat_3") or "").strip() else "")
             + (f' <a href="{_html.escape(url)}" rel="nofollow" style="color:#9ec5ff">'
                f'{_html.escape(label)}</a>.' if url.startswith("http") else "")
             + "</div></div>" + E)
@@ -253,12 +259,15 @@ def _block(r):
     url = str(d.get("sponsor_caveat_url") or d.get("source_url_2") or d.get("source_url") or r.get("url") or "")
     label = str(d.get("sponsor_caveat_source") or d.get("source") or "the company's release")
     c2 = str(d.get("sponsor_caveat_2") or "").strip()
+    c3 = str(d.get("sponsor_caveat_3") or "").strip()
     return ('<div style="background:#0c1d38;border:1px solid #1e3a63;border-radius:12px;padding:13px 15px;margin:12px 0">'
             '<b style="color:#e3ba5e">What the sponsor said about the review</b><div style="color:#9db3d4;'
             f'font-size:13.5px;margin-top:6px;line-height:1.65">{_html.escape(company)}, in its own words: '
             f'&ldquo;{_html.escape(caveat)}&rdquo;'
             + (f'{_stop(caveat)} It also said{_html.escape(str(d.get("sponsor_caveat_2_lead", " the FDA")))} '
                f'&ldquo;{_html.escape(c2)}&rdquo;{_stop(c2)}' if c2 else "")
+            + (f' It also said{_html.escape(str(d.get("sponsor_caveat_3_lead", ":")))} &ldquo;{_html.escape(c3)}&rdquo;'
+               f'{_stop(c3)}' if c3 else "")
             + (f' <a href="{_html.escape(url)}" rel="nofollow" style="color:#9ec5ff">{_html.escape(label)}</a>.'
                if url.startswith("http") else "")
             + "</div></div>")
