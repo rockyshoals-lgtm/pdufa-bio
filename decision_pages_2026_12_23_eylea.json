@@ -1,0 +1,17 @@
+[
+ {
+  "ticker": "REGN",
+  "date": "2025-04-21",
+  "fda_action_date": "2025-04-17",
+  "outcome": "CRL",
+  "drug": "EYLEA HD (aflibercept) 8 mg, extended dosing intervals",
+  "indication": "Extended dosing intervals (up to every 24 weeks) across EYLEA HD's approved indications, wet age-related macular degeneration and diabetic macular edema",
+  "company": "Regeneron Pharmaceuticals Inc.",
+  "cap": "Large",
+  "headline": "The FDA issued a Complete Response Letter on Thursday, April 17, 2025 for Regeneron's supplemental application to add dosing intervals of up to every 24 weeks to EYLEA HD (aflibercept) 8 mg. Regeneron announced it on Friday, April 18 at 3:00 PM EDT, Good Friday, when US markets were closed, so April 21 is the first day Regeneron's shares could trade on the news. The review's target action date was April 20, 2025.",
+  "pdufa_note": "The FDA's own record dates the letter: its April 2, 2026 approval letter for BLA 761355/S-005 calls Regeneron's resubmission a complete response to \"our April 17, 2025, action letter\" (<a href=\"https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf\" rel=\"noopener\" style=\"color:#e3ba5e\">FDA letter</a>). Regeneron's release is dated April 18, 2025, 3:00 PM EDT, and says the FDA did not agree with its proposal to add dosing intervals longer than every 16 weeks (<a href=\"https://investor.regeneron.com/news-releases/news-release-details/regeneron-provides-update-eylea-hdr-aflibercept-injection-8-mg\" rel=\"noopener\" style=\"color:#e3ba5e\">Regeneron release</a>). The FDA later approved dosing up to every 20 weeks on that same supplement (April 2026). This page replaces one dated April 20, 2025, the review's target date (see /corrections).",
+  "source": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-provides-update-eylea-hdr-aflibercept-injection-8-mg",
+  "source_label": "Regeneron press release, April 18, 2025, 3:00 PM EDT",
+  "h1": "EYLEA HD (REGN) <span class=\"g\">FDA Complete Response Letter, extended dosing</span>: Apr 17, 2025"
+ }
+]

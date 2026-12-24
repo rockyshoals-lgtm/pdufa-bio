@@ -54,7 +54,7 @@ def main():
         crls = crl_by.get(num, []) if num else []
         apprs = appr_by.get(num, []) if crls else []
         others = [c for c in crls if c["pdf"] != rec] + [a for a in apprs if a["letter"] != rec]
-        want = bool(crls and (others or h.own_text(crls, rec)))
+        want = bool(crls and (others or h.own_text(crls, rec) or slug in h.OWN))
         if want and not m:
             fails.append(f"/fda-decision/{slug}: application {num} has a released CRL and another FDA action (or its own CRL has a text page), "
                          f"but the page does not list them")
@@ -81,6 +81,7 @@ def main():
                 fails.append(f"/fda-decision/{slug}: block leaves out the {h.pretty(a['date'])} approval on {num}")
         for d in re.findall(r"<b>([A-Z][a-z]+ \d{1,2}, \d{4})</b>", blk):
             known = {h.pretty(c["action"]) for c in crls} | {h.pretty(a["date"]) for a in apprs}
+            known |= {h.pretty(o["date"]) for o in h.OWN.values() if o["num"] == num}
             if d not in known:
                 fails.append(f"/fda-decision/{slug}: block lists {d}, which no released letter or approval on {num} "
                              f"holds")
@@ -90,6 +91,8 @@ def main():
         for sl in re.findall(r'href="/fda-decision/([^"]+)"', blk):
             if not os.path.exists(os.path.join(SITE, "fda-decision", sl, "index.html")):
                 fails.append(f"/fda-decision/{slug}: links /fda-decision/{sl}, which does not exist")
+        if slug in h.OWN and h.pretty(h.OWN[slug]["date"]) + "</b>" not in blk:
+            fails.append(f"/fda-decision/{slug}: _apphist_own.json names its own action, the block leaves it out")
         if blk.count("<b>this page</b>") > 1:
             fails.append(f"/fda-decision/{slug}: more than one row marked as this page")
 

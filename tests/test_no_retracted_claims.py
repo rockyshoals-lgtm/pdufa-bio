@@ -96,6 +96,13 @@ try:
     RETRACTED.update({s: v[1] for s, v in _R1201.items()})
 except Exception:  # noqa: BLE001
     pass
+# 2026-12-23: the EYLEA HD extended-dosing CRL, dated to its April 20, 2025 target date; FDA letter April 17, announced
+# April 18 (Good Friday), re-keyed to April 21 (apply_1223e_eylea_hd_day.py).
+try:
+    from apply_1223e_eylea_hd_day import RETIRE as _R1223E
+    RETRACTED.update({s: v[1] for s, v in _R1223E.items()})
+except Exception:  # noqa: BLE001
+    pass
 # Pages allowed to mention a retracted slug, because their job is to document the retraction.
 ALLOWED = {"corrections/index.html", "changelog/index.html"}
 DEC_LINK = re.compile(r"/fda-decision/([A-Z]+-\d{4}-\d{2}-\d{2})")

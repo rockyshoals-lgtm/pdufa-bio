@@ -494,5 +494,15 @@
   "quote": "Dupixent sBLA accepted for priority review by the US FDA with a target action date of February 28, 2026",
   "checked": "2026-12-01",
   "note": "The date is in a summary bullet at the top of the Sanofi release."
+ },
+ "REGN-2025-04-21": {
+  "goal": "2025-04-20",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/872589/000180422025000011/regn-20241231.htm",
+  "doc_date": "2025-02-05",
+  "source_type": "sponsor",
+  "action": "2025-04-17",
+  "quote": "target action date of April 20, 2025",
+  "note": "Regeneron 10-K for 2024 (filed 2025-02-05), EYLEA HD row: FDA decision on the sBLA with two-year data for wAMD and DME. Read 2026-12-24 (red team: the page named this target while its Verified line said none on record).",
+  "checked": "2026-12-24"
  }
 }
