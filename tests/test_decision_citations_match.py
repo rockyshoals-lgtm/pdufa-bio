@@ -30,7 +30,9 @@ letter), PLANT=crl_day (ALDX-2025-04-03 cites the March 2026 CRL),
 PLANT=release (PHAR-2026-02-02 cites a May release), PLANT=drug (a study page loses its drug row),
 PLANT=crl_other (ALDX-2025-04-03 cites Amneal's CRL of the same day), PLANT=letter_other (SNY cites Eton's approval
 letter of the same year), PLANT=styled (a CRL page on the styled template cites an approval letter),
-PLANT=drug_wrong (SNY's Drug row says venglustat).
+PLANT=drug_wrong (SNY's Drug row says venglustat), PLANT=filed_next (an approval page cites a letter filed under
+the next year that is not in FILED_NEXT_YEAR), PLANT=filed_next_day (ANIP-2025-01-02's FDA decision date no longer
+matches its letter's signed day).
 
 NOT CAUGHT (known limit): an undated company IR page from another review cycle. Only GlobeNewswire and Business
 Wire URLs carry a date this test can read.
@@ -86,6 +88,11 @@ CORRECTED = {"CRL_NDA219398_20260128.pdf": "2025-12-30",
 # EYLEA HD's April 2, 2026 approval letter (BLA 761355/S-005) calls the resubmission a complete response to "our
 # April 17, 2025, action letter", and the April 2025 CRL itself is not in openFDA's file. Page -> letter file.
 CRL_DATED_BY_APPROVAL = {"REGN-2025-04-21": "761355Orig1s005ltr.pdf"}
+# Letters the FDA signed late in December but filed under the next year's appletter folder. Each is allowed only on its
+# own page, only for that letter, and only while the page's FDA decision date is the day the letter is signed.
+# 2026-12-24 (OMW): ANDA 218492 prucalopride tablets (Novitium Pharma, ANI), "the ANDA is approved, effective on the date
+# of this letter", signed 12/26/2024 12:48 PM, filed under appletter/2025/.
+FILED_NEXT_YEAR = {"ANIP-2025-01-02": ("218492Orig1s000TAltr.pdf", "2024-12-26")}
 BADGE_Q = re.compile(r"Was (?:source-verified|primary-sourced|verified|price-only)[^?<]{0,20} approved by the FDA\?", re.I)
 
 
@@ -209,6 +216,8 @@ def check(pages, study, plant=""):
                     continue
                 if crl_page and re.search(r"ltr\.pdf$", f):
                     bad.append(f"{slug}: a Complete Response page cites an approval letter ({f})")
+                elif FILED_NEXT_YEAR.get(slug) == (f, fda_day) and int(m.group(1)) == int(fda_day[:4]) + 1:
+                    continue
                 elif m.group(1) != (fda_day or day)[:4]:
                     bad.append(f"{slug}: cites a {m.group(1)} FDA letter ({f}) for a {(fda_day or day)[:4]} decision")
                 continue
@@ -264,6 +273,13 @@ def plant(pages, study, which):
     elif which == "crl_other":
         s = "ALDX-2025-04-03"
         pages[s] = pages[s].replace("CRL_NDA216442_20250402.pdf", "CRL_NDA218345_20250402.pdf")
+    elif which == "filed_next":
+        s = "SNY-2026-02-24"
+        pages[s] = pages[s].replace("appletter/2026/761055Orig1s075ltr.pdf", "appletter/2027/761055Orig1s075ltr.pdf")
+    elif which == "filed_next_day":
+        s = "ANIP-2025-01-02"
+        pages[s] = pages[s].replace('<div class="kv"><span>FDA decision date</span><b>2024-12-26</b></div>',
+                                    '<div class="kv"><span>FDA decision date</span><b>2024-12-27</b></div>')
     elif which == "letter_other":
         s = "SNY-2026-02-24"
         pages[s] = pages[s].replace("761055Orig1s075ltr.pdf", "219873Orig1s000ltr.pdf")

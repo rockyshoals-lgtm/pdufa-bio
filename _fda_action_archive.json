@@ -9,6 +9,15 @@
   "record": "NDA 217906",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217906"
  },
+ "ABBV-2025-04-29": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-04-28",
+  "name": "Rinvoq (upadacitinib), giant cell arteritis",
+  "oc": "Approved",
+  "record": "NDA 211675 S-025",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s025ltr.pdf"
+ },
  "ABBV-2025-05-14": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -18,6 +27,24 @@
   "oc": "Approved",
   "record": "BLA761384",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761384Orig1s000ltr.pdf"
+ },
+ "ABBV-2025-06-11": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-06-10",
+  "name": "Mavyret (glecaprevir and pibrentasvir), acute hepatitis C",
+  "oc": "Approved",
+  "record": "NDA 215110 S-005 (with NDA 209394 S-019)",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209394Orig1s019;215110Orig1s005ltr.pdf"
+ },
+ "ABBV-2025-10-13": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-10-10",
+  "name": "Rinvoq (upadacitinib), updated inflammatory bowel disease indication",
+  "oc": "Approved",
+  "record": "NDA 211675 S-028 (with NDA 218347 S-005), corrected letter; effective action date October 10, 2025",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s028,218347Orig1s005Correctedltr.pdf"
  },
  "ABBV-2025-11-18": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
@@ -92,6 +119,15 @@
    "upadacitinib",
    "vitiligo"
   ]
+ },
+ "ACAD-2025-12-12": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-12-11",
+  "name": "DAYBUE STIX (trofinetide) for oral solution, Rett syndrome",
+  "oc": "Approved",
+  "record": "NDA 219884",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219884Orig1s000ltr.pdf"
  },
  "ADMA-2026-05-04": {
   "checked": "2026-12-22",
@@ -168,6 +204,15 @@
   "oc": "Approved",
   "record": "NDA 217225 S-001",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217225"
+ },
+ "ALVO-2025-05-05": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-04-30",
+  "name": "Selarsdi (ustekinumab-aekn), interchangeability with Stelara",
+  "oc": "Approved",
+  "record": "BLA 761343 S-004",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761343Orig1s004ltr.pdf"
  },
  "ALVO-2025-11-03": {
   "basis": "red team 2026-11-18: FDA Complete Response Letter file read directly",
@@ -285,6 +330,15 @@
   "record": "NDA 218345 CRL",
   "source_url": "https://download.open.fda.gov/crl/CRL_NDA218345_20250402.pdf"
  },
+ "AMRX-2025-05-15": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-05-14",
+  "name": "Brekiya (dihydroergotamine mesylate) injection",
+  "oc": "Approved",
+  "record": "NDA 215400",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215400Orig1s000ltr.pdf"
+ },
  "AMRX-2025-06-12": {
   "basis": "held-page audit 2026-11-26: FDA record read directly",
   "checked": "2026-11-26",
@@ -301,6 +355,24 @@
   "terms": [
    "Romidepsin"
   ]
+ },
+ "ANIP-2025-01-02": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2024-12-26",
+  "name": "prucalopride tablets (generic of Motegrity)",
+  "oc": "Approved",
+  "record": "ANDA 218492",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218492Orig1s000TAltr.pdf"
+ },
+ "ANIP-2025-03-14": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-03-12",
+  "name": "Iluvien (fluocinolone acetonide intravitreal implant), chronic non-infectious uveitis of the posterior segment",
+  "oc": "Approved",
+  "record": "NDA 201923 S-006",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/201923Orig1s006ltr.pdf"
  },
  "ANIP-2026-04-08": {
   "checked": "2026-12-22",
@@ -464,6 +536,15 @@
   "record": "BLA 761394",
   "source_url": "https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications"
  },
+ "AZN-2025-03-31": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-03-28",
+  "name": "Imfinzi (durvalumab), perioperative muscle-invasive bladder cancer",
+  "oc": "Approved",
+  "record": "BLA 761069 S-050",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761069Orig1s050ltr.pdf"
+ },
  "AZN-2025-06-23": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -473,6 +554,15 @@
   "oc": "Approved",
   "record": "BLA 761464",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761464"
+ },
+ "AZN-2025-11-20": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-11-19",
+  "name": "Koselugo (selumetinib), adults with NF1 plexiform neurofibromas",
+  "oc": "Approved",
+  "record": "NDA 213756 S-006",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213756Orig1s006ltr.pdf"
  },
  "AZN-2025-12-15": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
@@ -889,6 +979,15 @@
   "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
   "terms": []
  },
+ "ENTA-2025-06-11": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-06-10",
+  "name": "Mavyret (glecaprevir and pibrentasvir), acute hepatitis C",
+  "oc": "Approved",
+  "record": "NDA 215110 S-005 (with NDA 209394 S-019)",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209394Orig1s019;215110Orig1s005ltr.pdf"
+ },
  "ETON-2025-05-29": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -926,6 +1025,15 @@
   "oc": "CRL",
   "record": "NDA 211241 CRL",
   "source_url": "https://download.open.fda.gov/crl/CRL_NDA211241_20250930.pdf"
+ },
+ "FBIO-2026-01-13": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2026-01-12",
+  "name": "Zycubo (copper histidinate), Menkes disease",
+  "oc": "Approved",
+  "record": "NDA 211241",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211241Orig1s000ltr.pdf"
  },
  "GILD-2025-06-18": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
@@ -978,6 +1086,15 @@
   "record": "NDA 219910",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219910"
  },
+ "GKOS-2026-01-28": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2026-01-27",
+  "name": "iDose TR (travoprost intracameral implant), re-administration",
+  "oc": "Approved",
+  "record": "NDA 218010 S-004",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218010Orig1s004ltr.pdf"
+ },
  "GSK-2025-02-18": {
   "basis": "held-page audit 2026-11-26: FDA record read directly",
   "checked": "2026-11-26",
@@ -1006,6 +1123,15 @@
   "oc": "Approved",
   "record": "BLA 125526 S-007",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125526"
+ },
+ "GSK-2025-06-24": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-06-20",
+  "name": "Benlysta (belimumab) autoinjector, children 5 and older with active lupus nephritis",
+  "oc": "Approved",
+  "record": "BLA 125370 S-085",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125370Orig1s085ltr.pdf"
  },
  "GSK-2025-12-11": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
@@ -1204,6 +1330,15 @@
   "record": "NDA 213702 S-011",
   "source_url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-lurbinectedin-combination-atezolizumab-or-atezolizumab-and-hyaluronidase-tqjs-extensive"
  },
+ "JNJ-2025-01-21": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-01-17",
+  "name": "Spravato (esketamine), monotherapy for treatment-resistant depression",
+  "oc": "Approved",
+  "record": "NDA 211243 S-016",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211243Orig1s016ltr.pdf"
+ },
  "JNJ-2025-04-30": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -1223,6 +1358,42 @@
   "oc": "Approved",
   "record": "NDA 219683 (505(b)(2), Type 3 new dosage form, priority)",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219683"
+ },
+ "JNJ-2025-09-29": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-09-26",
+  "name": "Tremfya (guselkumab), pediatric plaque psoriasis and psoriatic arthritis",
+  "oc": "Approved",
+  "record": "BLA 761061 S-028 and S-029",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761061Orig1s028s029ltr.pdf"
+ },
+ "JNJ-2025-11-06": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-11-05",
+  "name": "Caplyta (lumateperone), adjunctive treatment of major depressive disorder",
+  "oc": "Approved",
+  "record": "NDA 209500 S-016",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209500Orig1s016ltr.pdf"
+ },
+ "JNJ-2025-12-15": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-12-12",
+  "name": "Akeega (niraparib and abiraterone acetate), BRCA2-mutated metastatic castration-sensitive prostate cancer",
+  "oc": "Approved",
+  "record": "NDA 216793 S-001",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/216793Orig1s001ltr.pdf"
+ },
+ "JNJ-2025-12-18": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-12-17",
+  "name": "Rybrevant Faspro (amivantamab and hyaluronidase-lpuj)",
+  "oc": "Approved",
+  "record": "BLA 761433",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761433Orig1s000ltr.pdf"
  },
  "JNJ-2026-03-05": {
   "checked": "2026-10-03",
@@ -1363,6 +1534,15 @@
   "record": "NDA 218881",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218881"
  },
+ "LLY-2025-10-27": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-10-23",
+  "name": "Omvoh (mirikizumab-mrkz), 200 mg/2 mL pen and syringe for maintenance",
+  "oc": "Approved",
+  "record": "BLA 761279 S-005",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761279Orig1s005ltr.pdf"
+ },
  "LLY-2026-04-01": {
   "checked": "2026-10-03",
   "class": "TYPE 1",
@@ -1466,6 +1646,15 @@
   "record": "NDA 219488",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219488Orig1s000ltr.pdf"
  },
+ "MIRM-2025-04-14": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-04-10",
+  "name": "Livmarli (maralixibat) tablets",
+  "oc": "Approved",
+  "record": "NDA 219485, corrected letter; effective action date April 10, 2025",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219485Orig1s000ltr.pdf"
+ },
  "MIST-2025-03-28": {
   "basis": "red team 2026-11-18: FDA Complete Response Letter file read directly",
   "checked": "2026-11-18",
@@ -1516,6 +1705,15 @@
   "oc": "Approved",
   "record": "BLA 761432",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761432Orig1s000Correctedltr.pdf"
+ },
+ "MRK-2025-06-13": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-06-12",
+  "name": "Keytruda (pembrolizumab), resectable locally advanced head and neck cancer",
+  "oc": "Approved",
+  "record": "BLA 125514 S-180",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125514Orig1s180ltr.pdf"
  },
  "MRK-2025-09-19": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
@@ -1793,6 +1991,15 @@
    "ianalumab-bdux"
   ]
  },
+ "OGN-2025-11-17": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-11-13",
+  "name": "Poherdy (pertuzumab-dpzb)",
+  "oc": "Approved",
+  "record": "BLA 761450",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761450Orig1s000ltr.pdf"
+ },
  "OMER-2025-12-24": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -1843,6 +2050,15 @@
   "oc": "CRL",
   "record": "NDA 219112 CRL",
   "source_url": "https://download.open.fda.gov/crl/CRL_NDA219112_20250117.pdf"
+ },
+ "PFE-2025-02-12": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-02-11",
+  "name": "Adcetris (brentuximab vedotin) with lenalidomide and rituximab, large B-cell lymphoma",
+  "oc": "Approved",
+  "record": "BLA 125388 S-108",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125388Orig1s108ltr.pdf"
  },
  "PFE-2025-08-27": {
   "basis": "held-page audit 2026-11-26: FDA record read directly",
@@ -2015,6 +2231,15 @@
   "record": "BLA 761471 CRL",
   "source_url": "https://download.open.fda.gov/crl/CRL_BLA761471_20251230.pdf"
  },
+ "REGN-2025-04-18": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-04-17",
+  "name": "Dupixent (dupilumab), chronic spontaneous urticaria",
+  "oc": "Approved",
+  "record": "BLA 761055 S-051, corrected letter; effective action date April 17, 2025",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761055Orig1s051correctedltr.pdf"
+ },
  "REGN-2025-04-21": {
   "basis": "OMW 2026-12-23: FDA record read directly",
   "checked": "2026-12-23",
@@ -2125,6 +2350,15 @@
   "record": "BLA 125840 CRL",
   "source_url": "https://download.open.fda.gov/crl/CRL_BLA125840_20260207.pdf"
  },
+ "RHHBY-2025-02-04": {
+  "basis": "OMW 2026-12-24: FDA approval letter read (electronic signature 02/03/2025 1:20 PM)",
+  "checked": "2026-12-24",
+  "date": "2025-02-03",
+  "name": "Susvimo (ranibizumab injection), diabetic macular edema",
+  "oc": "Approved",
+  "record": "BLA 761197 S-006",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761197Orig1s006ltr.pdf"
+ },
  "RHHBY-2025-02-12": {
   "basis": "decision-timing census 2026-11-27 (pass 5): FDA record read",
   "checked": "2026-11-27",
@@ -2135,6 +2369,24 @@
   "record": "NDA 219285 ORIG-1",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219285"
  },
+ "RHHBY-2025-03-03": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-02-28",
+  "name": "TNKase (tenecteplase), acute ischemic stroke",
+  "oc": "Approved",
+  "record": "BLA 103909 S-5197",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/103909Orig1s5197ltr.pdf"
+ },
+ "RHHBY-2025-05-22": {
+  "basis": "OMW 2026-12-24: FDA approval letter read (electronic signature 05/21/2025 3:15 PM)",
+  "checked": "2026-12-24",
+  "date": "2025-05-21",
+  "name": "Susvimo (ranibizumab injection), diabetic retinopathy",
+  "oc": "Approved",
+  "record": "BLA 761197 S-007",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761197Orig1s007ltr.pdf"
+ },
  "RHHBY-2025-10-20": {
   "basis": "OMW 2026-12-20: FDA approval letter read (electronic signature 10/17/2025 11:54 AM)",
   "checked": "2026-12-20",
@@ -2143,6 +2395,15 @@
   "oc": "Approved",
   "record": "BLA 125486 S-037, S-038",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125486Orig1s037,s038ltr.pdf"
+ },
+ "RHHBY-2025-12-22": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-12-19",
+  "name": "Lunsumio VELO (mosunetuzumab), subcutaneous, relapsed or refractory follicular lymphoma",
+  "oc": "Approved",
+  "record": "BLA 761263 S-006",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761263Orig1s006ltr.pdf"
  },
  "RHHBY-2026-02-20": {
   "checked": "2026-12-22",
@@ -2215,6 +2476,15 @@
   "oc": "Approved",
   "record": "NDA 218944 S-003",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218944"
+ },
+ "SNY-2025-04-18": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-04-17",
+  "name": "Dupixent (dupilumab), chronic spontaneous urticaria",
+  "oc": "Approved",
+  "record": "BLA 761055 S-051, corrected letter; effective action date April 17, 2025",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761055Orig1s051correctedltr.pdf"
  },
  "SNY-2025-06-20": {
   "basis": "red team 2026-11-18: FDA record read directly",
@@ -2360,6 +2630,15 @@
    "ENTYVIO",
    "vedolizumab"
   ]
+ },
+ "TEVA-2025-05-05": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-04-30",
+  "name": "Selarsdi (ustekinumab-aekn), interchangeability with Stelara",
+  "oc": "Approved",
+  "record": "BLA 761343 S-004",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761343Orig1s004ltr.pdf"
  },
  "TEVA-2025-08-06": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
@@ -2568,5 +2847,14 @@
    "KLADGLO",
    "meloxicam"
   ]
+ },
+ "XERS-2025-03-17": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-03-14",
+  "name": "Gvoke (glucagon) injection, diagnostic aid",
+  "oc": "Approved",
+  "record": "NDA 212097 S-012",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212097Orig1s012ltr.pdf"
  }
 }

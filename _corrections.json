@@ -2205,6 +2205,258 @@
    "was": "A decision page filed under Pfizer (PFE) for the Lisraya (brepocitinib) approval of August 27, 2026, as Pfizer's application.",
    "now": "The FDA's approval letter for Lisraya (brepocitinib, NDA 220106, dermatomyositis), signed August 27, 2026, is addressed to Priovant Therapeutics, which Roivant majority-owns; Pfizer licensed brepocitinib to Priovant and is not the applicant. /fda-decision/ROIV-2026-08-27 carries the approval. The page is retired and redirects to /fda-decision/ROIV-2026-08-27.",
    "source": "FDA approval letter, NDA 220106, August 27, 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220106Orig1s000ltr.pdf); Roivant 10-K (https://www.sec.gov/Archives/edgar/data/0001635088/000114036125020715/ef20047582_10k.htm)"
+  },
+  {
+   "page": "/fda-decision/RHHBY-2025-05-22",
+   "was": "Titled \"Susvimo Approved May 22, 2025\", and its key facts gave May 22, 2025 as the FDA decision date.",
+   "now": "The FDA approved Susvimo for diabetic retinopathy on May 21, 2025, per its approval letter for BLA 761197 S-007; Genentech announced it on May 22, 2025. The key facts now give both days.",
+   "source": "FDA approval letter, BLA 761197 S-007, signed May 21, 2025 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761197Orig1s007ltr.pdf); Genentech release, May 22, 2025 (https://www.gene.com/media/press-releases/15062/2025-05-22/fda-approves-genentechs-susvimo-for-diab)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/RHHBY-2025-02-04",
+   "was": "Its key facts gave February 4, 2025 as the FDA decision date, and named the indication as diabetic macular edema and diabetic retinopathy.",
+   "now": "The FDA approved Susvimo for diabetic macular edema on February 3, 2025, per its approval letter for BLA 761197 S-006; Genentech announced it on February 4, 2025. That approval covers diabetic macular edema only; diabetic retinopathy followed on May 21, 2025. The key facts now say so.",
+   "source": "FDA approval letter, BLA 761197 S-006, signed February 3, 2025 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761197Orig1s006ltr.pdf); Genentech release, February 4, 2025 (https://www.gene.com/media/press-releases/15050/2025-02-04/fda-approves-genentechs-susvimo-as-the-f)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/ABBV-2025-10-13",
+   "was": "Its key facts and title gave October 13, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on October 10, 2025, per its letter for NDA 211675 S-028 (with NDA 218347 S-005), corrected letter; effective action date October 10, 2025; it was announced on October 13, 2025. The page now gives both days.",
+   "source": "FDA letter, NDA 211675 S-028 (with NDA 218347 S-005), corrected letter; effective action date October 10, 2025 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s028,218347Orig1s005Correctedltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/AMRX-2025-05-15",
+   "was": "Its key facts and title gave May 15, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on May 14, 2025, per its letter for NDA 215400; it was announced on May 15, 2025. The page now gives both days.",
+   "source": "FDA letter, NDA 215400 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215400Orig1s000ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/ANIP-2025-03-14",
+   "was": "Its key facts and title gave March 14, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on March 12, 2025, per its letter for NDA 201923 S-006; it was announced on March 14, 2025. The page now gives both days.",
+   "source": "FDA letter, NDA 201923 S-006 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/201923Orig1s006ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/GKOS-2026-01-28",
+   "was": "Its key facts and title gave January 28, 2026, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on January 27, 2026, per its letter for NDA 218010 S-004; it was announced on January 28, 2026. The page now gives both days.",
+   "source": "FDA letter, NDA 218010 S-004 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218010Orig1s004ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/JNJ-2025-11-06",
+   "was": "Its key facts and title gave November 6, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on November 5, 2025, per its letter for NDA 209500 S-016; it was announced on November 6, 2025. The page now gives both days.",
+   "source": "FDA letter, NDA 209500 S-016 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209500Orig1s016ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/MIRM-2025-04-14",
+   "was": "Its key facts and title gave April 14, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on April 10, 2025, per its letter for NDA 219485, corrected letter; effective action date April 10, 2025; it was announced on April 14, 2025. The page now gives both days.",
+   "source": "FDA letter, NDA 219485, corrected letter; effective action date April 10, 2025 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219485Orig1s000ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/OGN-2025-11-17",
+   "was": "Its key facts and title gave November 17, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on November 13, 2025, per its letter for BLA 761450; it was announced on November 17, 2025. The page now gives both days.",
+   "source": "FDA letter, BLA 761450 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761450Orig1s000ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/REGN-2025-04-18",
+   "was": "Its key facts and title gave April 18, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on April 17, 2025, per its letter for BLA 761055 S-051, corrected letter; effective action date April 17, 2025; it was announced on April 18, 2025. The page now gives both days.",
+   "source": "FDA letter, BLA 761055 S-051, corrected letter; effective action date April 17, 2025 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761055Orig1s051correctedltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/SNY-2025-04-18",
+   "was": "Its key facts and title gave April 18, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on April 17, 2025, per its letter for BLA 761055 S-051, corrected letter; effective action date April 17, 2025; it was announced on April 18, 2025. The page now gives both days.",
+   "source": "FDA letter, BLA 761055 S-051, corrected letter; effective action date April 17, 2025 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761055Orig1s051correctedltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/ABBV-2025-04-29",
+   "was": "Its key facts and title gave April 29, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on April 28, 2025, per its letter for NDA 211675 S-025; it was announced on April 29, 2025. The page now gives both days.",
+   "source": "FDA letter, NDA 211675 S-025 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s025ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/AZN-2025-03-31",
+   "was": "Its key facts and title gave March 31, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on March 28, 2025, per its letter for BLA 761069 S-050; it was announced on March 31, 2025. The page now gives both days.",
+   "source": "FDA letter, BLA 761069 S-050 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761069Orig1s050ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/ENTA-2025-06-11",
+   "was": "Its key facts and title gave June 11, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on June 10, 2025, per its letter for NDA 215110 S-005 (with NDA 209394 S-019); it was announced on June 11, 2025. The page now gives both days.",
+   "source": "FDA letter, NDA 215110 S-005 (with NDA 209394 S-019) (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209394Orig1s019;215110Orig1s005ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/ABBV-2025-06-11",
+   "was": "Its key facts and title gave June 11, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on June 10, 2025, per its letter for NDA 215110 S-005 (with NDA 209394 S-019); it was announced on June 11, 2025. The page now gives both days.",
+   "source": "FDA letter, NDA 215110 S-005 (with NDA 209394 S-019) (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209394Orig1s019;215110Orig1s005ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/LLY-2025-10-27",
+   "was": "Its key facts and title gave October 27, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on October 23, 2025, per its letter for BLA 761279 S-005; it was announced on October 27, 2025. The page now gives both days.",
+   "source": "FDA letter, BLA 761279 S-005 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761279Orig1s005ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/MRK-2025-06-13",
+   "was": "Its key facts and title gave June 13, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on June 12, 2025, per its letter for BLA 125514 S-180; it was announced on June 13, 2025. The page now gives both days.",
+   "source": "FDA letter, BLA 125514 S-180 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125514Orig1s180ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/PFE-2025-02-12",
+   "was": "Its key facts and title gave February 12, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on February 11, 2025, per its letter for BLA 125388 S-108; it was announced on February 12, 2025. The page now gives both days.",
+   "source": "FDA letter, BLA 125388 S-108 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125388Orig1s108ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/RHHBY-2025-03-03",
+   "was": "Its key facts and title gave March 3, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on February 28, 2025, per its letter for BLA 103909 S-5197; it was announced on March 3, 2025. The page now gives both days.",
+   "source": "FDA letter, BLA 103909 S-5197 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/103909Orig1s5197ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/TEVA-2025-05-05",
+   "was": "Its key facts and title gave May 5, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on April 30, 2025, per its letter for BLA 761343 S-004; it was announced on May 5, 2025. The page now gives both days.",
+   "source": "FDA letter, BLA 761343 S-004 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761343Orig1s004ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/ALVO-2025-05-05",
+   "was": "Its key facts and title gave May 5, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on April 30, 2025, per its letter for BLA 761343 S-004; it was announced on May 5, 2025. The page now gives both days.",
+   "source": "FDA letter, BLA 761343 S-004 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761343Orig1s004ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/AZN-2025-11-20",
+   "was": "Its key facts and title gave November 20, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on November 19, 2025, per its letter for NDA 213756 S-006; it was announced on November 20, 2025. The page now gives both days.",
+   "source": "FDA letter, NDA 213756 S-006 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213756Orig1s006ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/FBIO-2026-01-13",
+   "was": "Its key facts and title gave January 13, 2026, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on January 12, 2026, per its letter for NDA 211241; it was announced on January 13, 2026. The page now gives both days.",
+   "source": "FDA letter, NDA 211241 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211241Orig1s000ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/JNJ-2025-01-21",
+   "was": "Its key facts and title gave January 21, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on January 17, 2025, per its letter for NDA 211243 S-016; it was announced on January 21, 2025. The page now gives both days.",
+   "source": "FDA letter, NDA 211243 S-016 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211243Orig1s016ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/JNJ-2025-09-29",
+   "was": "Its key facts and title gave September 29, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on September 26, 2025, per its letter for BLA 761061 S-028 and S-029; it was announced on September 29, 2025. The page now gives both days.",
+   "source": "FDA letter, BLA 761061 S-028 and S-029 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761061Orig1s028s029ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/XERS-2025-03-17",
+   "was": "Its key facts and title gave March 17, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on March 14, 2025, per its letter for NDA 212097 S-012; it was announced on March 17, 2025. The page now gives both days.",
+   "source": "FDA letter, NDA 212097 S-012 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212097Orig1s012ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/GSK-2025-06-24",
+   "was": "Its key facts and title gave June 24, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on June 20, 2025, per its letter for BLA 125370 S-085; it was announced on June 24, 2025. The page now gives both days.",
+   "source": "FDA letter, BLA 125370 S-085 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125370Orig1s085ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/JNJ-2025-12-18",
+   "was": "Its key facts and title gave December 18, 2025, the first US trading day after the announcement, as the FDA decision date.",
+   "now": "The FDA approved it on December 17, 2025, per its letter for BLA 761433; it was announced on December 17, 2025, 6:49 PM ET, after the close. The page now gives both days.",
+   "source": "FDA letter, BLA 761433 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761433Orig1s000ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/RHHBY-2025-12-22",
+   "was": "Its key facts and title gave December 22, 2025, the first US trading day after the announcement, as the FDA decision date.",
+   "now": "The FDA approved it on December 19, 2025, per its letter for BLA 761263 S-006; it was announced on December 21, 2025, a Sunday. The page now gives both days.",
+   "source": "FDA letter, BLA 761263 S-006 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761263Orig1s006ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/JNJ-2025-12-15",
+   "was": "Its key facts and title gave December 15, 2025, the first US trading day after the announcement, as the FDA decision date.",
+   "now": "The FDA approved it on December 12, 2025, per its letter for NDA 216793 S-001; it was announced on December 12, 2025, 8:25 PM ET, a Friday, after the US close. The page now gives both days.",
+   "source": "FDA letter, NDA 216793 S-001 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/216793Orig1s001ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/ANIP-2025-01-02",
+   "was": "Its key facts and title gave January 2, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on December 26, 2024, per its letter for ANDA 218492; it was announced on January 2, 2025. The page now gives both days.",
+   "source": "FDA letter, ANDA 218492 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218492Orig1s000TAltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "page": "/fda-decision/ACAD-2025-12-12",
+   "was": "Its key facts and title gave December 12, 2025, the day the approval was announced, as the FDA decision date.",
+   "now": "The FDA approved it on December 11, 2025, per its letter for NDA 219884; it was announced on December 12, 2025 (Acadia release; no time printed). The page now gives both days.",
+   "source": "FDA letter, NDA 219884 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219884Orig1s000ltr.pdf)",
+   "date": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/JNJ-2025-09-29",
+   "was": "Its indication read \"Severe plaque psoriasis (PsO)\".",
+   "now": "It reads \"Children 6 and older weighing at least 40 kg: moderate-to-severe plaque psoriasis and active psoriatic arthritis\". The FDA's letter for BLA 761061 S-028 and S-029 extends Tremfya to pediatric patients 6 years and older who weigh at least 40 kg, for plaque psoriasis and psoriatic arthritis.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761061Orig1s028s029ltr.pdf"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/TEVA-2025-05-05",
+   "was": "Its indication read \"Adults and pediatric psoriatic arthritis and plaque psoriasis\".",
+   "now": "It reads \"Interchangeable with Stelara: plaque psoriasis and psoriatic arthritis (adults and children 6 and older), Crohn's disease and ulcerative colitis (adults)\". The April 30, 2025 action made Selarsdi interchangeable with Stelara for all of Stelara's presentations and indications, as Teva and Alvotech announced on May 5, 2025.",
+   "source": "https://investors.alvotech.com/news-releases/news-release-details/teva-and-alvotech-announce-fda-approval-interchangeability"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/ANIP-2025-01-02",
+   "was": "Its indication read \"(RLD) Motegrity Biosimilar\".",
+   "now": "It reads \"Chronic idiopathic constipation in adults (generic of Motegrity)\". Prucalopride tablets (ANDA 218492) are a generic of Motegrity, which treats chronic idiopathic constipation in adults; a generic drug is not a biosimilar.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218492Orig1s000TAltr.pdf"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/ALVO-2025-05-05",
+   "was": "Its indication read \"Adults and pediatric psoriatic arthritis and plaque psoriasis\".",
+   "now": "It reads \"Interchangeable with Stelara: plaque psoriasis and psoriatic arthritis (adults and children 6 and older), Crohn's disease and ulcerative colitis (adults)\". The April 30, 2025 action made Selarsdi interchangeable with Stelara for all of Stelara's presentations and indications, as Teva and Alvotech announced on May 5, 2025.",
+   "source": "https://investors.alvotech.com/news-releases/news-release-details/teva-and-alvotech-announce-fda-approval-interchangeability"
   }
  ],
  "legacy": [
