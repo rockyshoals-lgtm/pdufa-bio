@@ -4490,11 +4490,12 @@
    }
   },
   "readout_absi_2027-12-31": {
-   "checked": "2026-11-26",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/12/3401436/0/en/absci-reports-business-updates-and-third-quarter-2026-financial-and-operating-results.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "checked": "2026-12-24",
+   "verdict": "FIXED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+   "by": "manual",
+   "note": "Absci 8-K Ex 99.1, Dec 15, 2026: 'Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.' Was early 2027 (Nov 12 release).",
+   "sig": "aa24507950fb36b9"
   },
   "readout_qttb_2027-12-31": {
    "checked": "2026-11-26",

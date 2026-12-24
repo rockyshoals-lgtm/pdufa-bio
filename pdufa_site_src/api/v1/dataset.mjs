@@ -34306,39 +34306,45 @@ export default [
   "id": "readout_absi_2027-12-31",
   "t": "ABSI",
   "company": "Absci Corporation",
-  "d": "2027-12-31",
-  "dp": "year",
+  "d": "2027-06-30",
+  "dp": "quarter",
   "name": "ABS-201 HEADLINE Phase 1/2a full 26-week proof-of-concept data",
   "type": "Readout",
   "ta": "Dermatology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/12/3401436/0/en/absci-reports-business-updates-and-third-quarter-2026-financial-and-operating-results.html",
-  "ua": "2026-11-26T21:03:06Z",
+  "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+  "ua": "2026-12-24T07:04:06Z",
   "_d": {
    "nct_id": null,
    "indication": "pattern hair loss",
    "market_cap_usd": null,
    "program": "ABS-201",
    "trial": "HEADLINE Phase 1/2a",
-   "guided_precision": "year",
-   "guided_window": "2027",
-   "guided_label": "early 2027",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-12",
-   "guidance_text": "full 26-week proof-of-concept data in early 2027",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3401436/0/en/absci-reports-business-updates-and-third-quarter-2026-financial-and-operating-results.html",
-   "source": "company guidance (company release)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q2",
+   "guided_label": "second quarter of 2027",
+   "guided_form": "8-K",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+   "source": "company guidance (SEC filing)",
    "readout_described": "full 26-week proof-of-concept data",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Same Absci release: 'full 26-week proof-of-concept data in early 2027'. Early 2027 -> year convention.",
+   "red_team": "2026-12-24: re-sourced to Absci's 8-K Ex 99.1 of December 15, 2026 (interim HEADLINE data). Quote verbatim: “Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.” Replaces the November 12, 2026 release's “early 2027”.",
    "date_history": [
     {
      "date": "2027-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-12)"
+    },
+    {
+     "date": "2027-06-30",
+     "changed": "2026-12-24",
+     "why": "Re-sourced to the company's newest statement (8-K 2026-12-15): “Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.”. Was 2027-12-31 (early 2027, from the November 12, 2026 release)."
     }
    ],
    "ta_basis": "Company release: indication stated as pattern hair loss"
-  }
+  },
+  "dm": "2027-06"
  },
  {
   "id": "readout_qttb_2027-12-31",
