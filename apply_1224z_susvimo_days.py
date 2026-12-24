@@ -86,9 +86,9 @@ CORRS = [
 FIXES = os.path.join(HERE, "_fda_day_fixes_1224.tsv")
 # pages whose day is the first US trading day after an announcement made when the market was closed: the FDA's letter
 # for Rybrevant Faspro is signed 4:24 PM on Dec 17, 2025, after the close, and Genentech announced Lunsumio VELO on a
-# Sunday. Akeega (JNJ-2025-12-15) and Rybelsus (NVO-2025-10-15) are not: their pages sit on a day that neither the
-# letter nor the release gives, so the key facts are corrected and the page's day itself is left for a move.
-AFTER_CLOSE = {"JNJ-2025-12-18", "RHHBY-2025-12-22"}
+# Sunday. J&J announced Akeega at 8:25 PM ET on Friday, Dec 12, 2025 (PR Newswire stamp). Rybelsus (NVO-2025-10-15)
+# sat two days before the FDA acted and moves to its own page in another change (apply_1224zb_rybelsus_day.py).
+AFTER_CLOSE = {"JNJ-2025-12-15", "JNJ-2025-12-18", "RHHBY-2025-12-22"}
 MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November",
        "December"]
 

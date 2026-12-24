@@ -120,6 +120,15 @@
    "vitiligo"
   ]
  },
+ "ACAD-2025-12-12": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2025-12-11",
+  "name": "DAYBUE STIX (trofinetide) for oral solution, Rett syndrome",
+  "oc": "Approved",
+  "record": "NDA 219884",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219884Orig1s000ltr.pdf"
+ },
  "ADMA-2026-05-04": {
   "checked": "2026-12-22",
   "name": "ASCENIV (RI-002)",
@@ -346,6 +355,15 @@
   "terms": [
    "Romidepsin"
   ]
+ },
+ "ANIP-2025-01-02": {
+  "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
+  "checked": "2026-12-24",
+  "date": "2024-12-26",
+  "name": "prucalopride tablets (generic of Motegrity)",
+  "oc": "Approved",
+  "record": "ANDA 218492",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218492Orig1s000TAltr.pdf"
  },
  "ANIP-2025-03-14": {
   "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
