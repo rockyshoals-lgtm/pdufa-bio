@@ -76,7 +76,43 @@ CORRS = [
 ]
 
 
+# 2026-12-24, second part (coordinator: "check whether other decision pages show the announcement day as the FDA's
+# day"): 44 pages whose key facts gave a day later or earlier than Drugs@FDA's nearest action on the same application
+# were read against the FDA letter. These 27 were confirmed: the letter is plainly this decision, it is signed before
+# the page's day, and the page's day is the sponsor's announcement (its release's date). For corrected letters the FDA's
+# day is the effective action date the letter states. Held back, not changed here: pages whose announcement is not the
+# page's day (JNJ-2025-11-07, JNJ-2025-12-15, JNJ-2025-12-18, RHHBY-2025-12-22, ACAD-2025-12-12, AMRX-2025-12-22),
+# NVO-2025-10-15 (page earlier than the letter), and ANDA pages with no FDA letter on Drugs@FDA.
+FIXES = os.path.join(HERE, "_fda_day_fixes_1224.tsv")
+MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November",
+       "December"]
+
+
+def _h(iso):
+    y, m, d = iso.split("-")
+    return f"{MON[int(m) - 1]} {int(d)}, {y}"
+
+
+def load_fixes():
+    for line in io.open(FIXES, encoding="utf-8"):
+        if not line.strip():
+            continue
+        slug, fda, record, url, name = line.rstrip("\n").split("\t")
+        ann = slug.split("-", 1)[1]
+        ARCHIVE[slug] = {"basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)", "checked": DAY,
+                         "date": fda, "name": name, "oc": "Approved", "record": record, "source_url": url}
+        SWAPS[slug] = [(f'<div class="kv"><span>FDA decision date</span><b>{ann}</b></div>',
+                        f'<div class="kv"><span>FDA decision date</span><b>{fda}</b></div>'
+                        f'<div class="kv"><span>Announced</span><b>{ann}</b></div>')]
+        CORRS.append({"page": f"/fda-decision/{slug}",
+                      "was": f"Its key facts and title gave {_h(ann)}, the day the approval was announced, as the FDA decision date.",
+                      "now": (f"The FDA approved it on {_h(fda)}, per its letter for {record}; it was announced on "
+                              f"{_h(ann)}. The page now gives both days."),
+                      "source": f"FDA letter, {record} ({url})"})
+
+
 def main():
+    load_fixes()
     arch = json.load(io.open(ARCH, encoding="utf-8"))
     na = 0
     for k, v in ARCHIVE.items():
