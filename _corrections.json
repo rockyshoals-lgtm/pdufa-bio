@@ -2177,6 +2177,13 @@
    "now": "The title, opening and description name it Revuforj (revumenib), the brand on its FDA approval. The page's heading and record rows keep the name of the tracked program.",
    "source": "Drugs@FDA approval record of October 24, 2025 for Revuforj (revumenib).",
    "date": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/NVO-2025-10-15",
+   "was": "A decision page for the Rybelsus cardiovascular approval dated October 15, 2025, two days before the FDA acted, which gave October 15 as the FDA's decision date and measured the share move on October 15.",
+   "now": "The FDA approved Rybelsus for cardiovascular risk reduction in type 2 diabetes on October 17, 2025 (its letter for NDA 213051 S-024 is signed at 4:32 PM). Novo Nordisk announced it at 5:15 PM ET that day, after the US close. The decision now has its page on October 20, the first day Novo Nordisk's shares traded on the news, it gives October 17 as both the FDA's day and the announcement day, and its decision-day move is measured on October 20. The page is retired and redirects to /fda-decision/NVO-2025-10-20.",
+   "source": "https://www.prnewswire.com/news-releases/fda-approves-novo-nordisks-oral-semaglutide-for-cardiovascular-cv-risk-reduction-in-adults-with-type-2-diabetes-who-are-at-high-risk-including-those-who-have-not-had-a-prior-cv-event-302588005.html"
   }
  ],
  "legacy": [

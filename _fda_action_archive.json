@@ -1672,6 +1672,21 @@
   "record": "NDA 209637 S-025",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209637Orig1s025ltr.pdf"
  },
+ "NVO-2025-10-20": {
+  "basis": "OMW 2026-12-24: FDA approval letter read directly (signed 10/17/2025 4:32 PM)",
+  "checked": "2026-12-24",
+  "class": "EFFICACY",
+  "date": "2025-10-17",
+  "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213051Orig1s024,s028,s029ltr.pdf",
+  "name": "Rybelsus (semaglutide) tablets",
+  "oc": "Approved",
+  "record": "NDA 213051 S-024",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213051Orig1s024,s028,s029ltr.pdf",
+  "terms": [
+   "Rybelsus",
+   "semaglutide"
+  ]
+ },
  "NVO-2025-12-22": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
