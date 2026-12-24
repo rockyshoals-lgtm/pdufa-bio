@@ -1191,6 +1191,12 @@ export default {
    "st": "Decided",
    "url": "/ticker/BFRI"
   },
+  "pdufa_bhvn_2027-03-31": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/BHVN-vyglxia-troriluzole-sca"
+  },
   "pdufa_blte_2027-02-12": {
    "dcd": "",
    "oc": "",
@@ -1274,6 +1280,12 @@ export default {
    "oc": "",
    "st": "Upcoming",
    "url": "/pdufa/CLNN-cnm-au8-als"
+  },
+  "pdufa_cmps_2027-07-04": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/CMPS-comp360-trd"
   },
   "pdufa_cogt_2026-11-30": {
    "dcd": "2026-11-24",

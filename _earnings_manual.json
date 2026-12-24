@@ -1,0 +1,55 @@
+{
+ "note": "Report days read by hand on the company's own pages (OMW 2026-12-23, Eastern). Read by build_earnings_pages.add_manual. Each entry names its source; an entry that is not a press release carries source_label and source_link_text. Facts only.",
+ "releases": [
+  {
+   "ticker": "JNJ",
+   "kind": "schedule",
+   "period": "fourth-quarter results",
+   "period_key": "2026Q4",
+   "published_et": "2026-12-16",
+   "report_date": "2027-01-26",
+   "call_time": "8:30 a.m. ET",
+   "timing": "before_open",
+   "timing_words": "at approximately 6:45 a.m. (Eastern Time) the morning of the conference call",
+   "site": "jnj.com",
+   "stem": "Johnson & Johnson",
+   "title": "Johnson & Johnson to Host Investor Conference Call on Fourth-Quarter Results",
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-host-investor-conference-call-on-fourth-quarter-results-2027",
+   "read_by_hand": "2026-12-23: jnj.com release dated December 16, 2026 (no time printed): conference call \"8:30 a.m. (Eastern Time) on Tuesday, January 26th\" to review fourth-quarter results."
+  },
+  {
+   "ticker": "TAK",
+   "kind": "schedule",
+   "period": "Quarterly Results - Quarter 3 FY2026",
+   "period_key": "FY2026Q3",
+   "published_et": "2026-12-23",
+   "report_date": "2027-01-28",
+   "call_time": null,
+   "timing": null,
+   "timing_words": null,
+   "site": "takeda.com",
+   "stem": "Takeda",
+   "title": "Takeda investor events: Quarterly Results - Quarter 3 FY2026 (January 28, 2027)",
+   "url": "https://www.takeda.com/investors/events",
+   "source_label": "Takeda's investor events page, read Dec 23, 2026",
+   "source_link_text": "investor events page",
+   "read_by_hand": "2026-12-23: takeda.com/investors/events lists \"Quarterly Results - Quarter 3 FY2026\" with \"(January 28, 2027)\"; no time given and no press release yet. The date is as Takeda's page prints it."
+  },
+  {
+   "ticker": "TAK",
+   "kind": "results",
+   "period": "first half of fiscal year 2026",
+   "period_key": "FY2026Q2",
+   "published_et": "2026-10-29",
+   "report_date": null,
+   "call_time": null,
+   "timing": null,
+   "timing_words": null,
+   "site": "takeda.com",
+   "stem": "Takeda",
+   "title": "Takeda Announces FY2026 First-Half Results Highlighting Launch Momentum and Pipeline Milestones",
+   "url": "https://www.takeda.com/newsroom/newsreleases/2026/takeda-reports-second-quarter-fy2026-results/",
+   "read_by_hand": "2026-12-23: takeda.com release, dateline \"OSAKA, Japan, Oct. 29, 2026\" (no time printed): Takeda \"announced financial results for the first half of fiscal year 2026\" (April 1 to September 30, 2026). The feed carried no row for it. Day only, as the release prints it (Osaka date)."
+  }
+ ]
+}
