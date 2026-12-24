@@ -115,7 +115,9 @@ def main():
         r120 = med([fnum(r, "T-120_T-1") for r in g])       # fraction
         rpk = med([fnum(r, "T-120_peak") for r in g])       # fraction
         n120 = sum(1 for r in g if fnum(r, "T-120_T-1") is not None)
-        r30 = med([fnum(r, "runup_30d") for r in g])         # percent
+        # 2026-12-24 (OMW): no 30-day column. runup_30d is about 20 sessions (30 calendar days) for the 2020-2025 research
+        # rows and 30 sessions for rows added since (extend_runup_study.py), so a median across them measures neither;
+        # the page said "30 trading days". It returns once every row is measured over one window.
         p1 = med([fnum(r, "post_1d") for r in g])            # percent
         p5 = med([fnum(r, "post_5d") for r in g])            # percent
         appr = sum(1 for r in g if r.get("outcome") == "APPROVAL")
@@ -124,7 +126,6 @@ def main():
         trs.append(
             f"<tr><td class='y'>{y}{star}</td><td class='num'>{len(g)}</td>"
             f"<td class='num'>{pc(r120, frac=True)}</td><td class='num'>{pc(rpk, frac=True)}</td>"
-            f"<td class='num'>{pc(r30)}</td>"
             f"<td class='num'>{pc(p1)}</td><td class='num'>{pc(p5)}</td>"
             f"<td class='num'>{ar:.1f}%</td></tr>")
 
@@ -207,14 +208,13 @@ All run-up figures use a single <b>T-120 baseline</b> (120 trading days before t
 
 <h2>By year</h2>
 <div class="card"><table>
-<tr><th>Year</th><th class="num">Events</th><th class="num">Run-up T-120&rarr;T-1</th><th class="num">Peak run-up from T-120</th><th class="num">Run-up 30d</th><th class="num">Decision day</th><th class="num">T+5</th><th class="num">Approval rate</th></tr>
+<tr><th>Year</th><th class="num">Events</th><th class="num">Run-up T-120&rarr;T-1</th><th class="num">Peak run-up from T-120</th><th class="num">Decision day</th><th class="num">T+5</th><th class="num">Approval rate</th></tr>
 {"".join(trs)}
 </table>
 <div class="note" style="margin-top:10px">All figures are medians of the events in that year. <b>Run-up T-120&rarr;T-1</b> is the
 return from 120 trading days before the decision to the last session before it. <b>Peak run-up</b> is the
 return from that same T-120 close to the highest close anywhere in the window, which is what was actually
-on the table for anyone who sold into the run-up rather than holding to the last session. <b>Run-up 30d</b> is the same measured
-over 30 trading days. <b>Decision day</b> is the first session on/after the decision versus the prior close.
+on the table for anyone who sold into the run-up rather than holding to the last session. <b>Decision day</b> is the first session on/after the decision versus the prior close.
 <b>T+5</b> is five sessions after the decision versus that same prior close. {"*" + str(TODAY.year) + " is a partial year." if str(TODAY.year) in byyr else ""}<br><br>
 <b>How each year was checked.</b> From 2025 every event is a decision in our archive with its own page and primary
 source ({sum(1 for r in rows if str(r.get("pdufa_date", ""))[:4] >= "2025"):,} events). The 2020 to 2024 events
@@ -255,7 +255,11 @@ release or SEC filing, or for a few a dated trade report; each is dated to the d
 were not a PDUFA approval or CRL (trial readouts, advisory votes, emergency use authorizations, tentative approvals,
 generic-drug and device actions), matched neither the action nor its announcement, counted one action twice, or were
 priced under a company with no stake in the drug were removed. These events have no per-decision pages on this site. Prices are
-split-adjusted daily closes (Polygon through 2026-11-09, FMP since; checked close by close at the switch). Returns are
+split-adjusted daily closes (Polygon through 2026-11-09, FMP since; checked close by close at the switch); for the events
+that came from the research set (through January 2026), the closes of some dividend-paying companies, such as Pfizer and
+Merck, were also adjusted for dividends. That moves a T-120 run-up by under 1.7 points for nine in ten of those events,
+and changes a one-day move only when that day is an ex-dividend day (checked against split-adjusted closes on
+2026-12-24). Returns are
 computed in trading days, not calendar days.<br><br>
 <b>T-120 coverage.</b> {n120:,} of {len(rows):,} events ({100*n120/len(rows):.1f}%) have a full 120 sessions of prior trading history; the rest are companies that had not been listed long enough, and they are excluded from the T-120 columns rather than measured over a short window. Coverage is 100% for {years[-1]}.<br><br><b>Limits worth stating.</b> Daily closes understate intraday ranges, so every move here is a floor, not a ceiling.
 Medians hide dispersion, a typical move of a few percent coexists with a long tail of very large ones. A

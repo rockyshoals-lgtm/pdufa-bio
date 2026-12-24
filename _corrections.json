@@ -2688,6 +2688,13 @@
    "was": "A decision page dated September 4, 2025 that gave that day as the FDA's decision date, measured the share move on the September 4 close, before the news came out, and called itself verified against Drugs@FDA ANDA 077953 with an action date of September 11, 2025.",
    "now": "Amneal announced the FDA's approval of its risperidone extended-release injectable suspension, a generic of Risperdal Consta, at 4:01 PM ET on September 4, 2025, after the US close. The decision now has its page on September 5, the first day Amneal's shares traded on the news, its decision-day move is measured on September 5, and its FDA decision date is September 2, 2025, the action date of Drugs@FDA ANDA 218586 (Amneal, risperidone for injection, 12.5, 25, 37.5 and 50 mg vials). It no longer cites ANDA 077953 (an action on September 11, 2025), which nothing ties to this approval. The page is retired and redirects to /fda-decision/AMRX-2025-09-05.",
    "source": "Drugs@FDA, ANDA 218586 (Amneal, risperidone for injection), original approval September 2, 2025: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218586 ; Amneal release, September 4, 2025, 4:01 PM EDT: https://www.nasdaq.com/press-release/amneal-receives-us-fda-approval-risperidone-extended-release-injectable-suspension"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/runup-by-year",
+   "was": "The by-year table had a \"Run-up 30d\" column described as the run-up \"measured over 30 trading days\". For the events from the research set (2020 to early 2026) that figure was measured over 30 calendar days, about 20 trading days; only the events added since were measured over 30 trading days, so each year's median mixed two windows. The method note also said every close was split-adjusted only, while the research set's closes for some dividend-paying companies, such as Pfizer and Merck, were also adjusted for dividends.",
+   "now": "The 30-day column is removed until every event is measured over one window. The method note says which closes were also adjusted for dividends: for nine in ten of those events that moves the T-120 run-up by under 1.7 points, and it changes a one-day move only on an ex-dividend day. The T-120, peak, decision-day and T+5 figures are unchanged.",
+   "source": "pdufa_runup_bifrost_v2.csv (runup_30d, eve_price) checked on 2026-12-24 against split-adjusted daily closes for the 808 events with one on file: for the 2020 to 2024 events the 30-day figure matches a window of 19 to 21 trading days, for 2026 events 30 trading days."
   }
  ],
  "legacy": [
