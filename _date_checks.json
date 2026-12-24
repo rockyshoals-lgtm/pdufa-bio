@@ -9206,6 +9206,22 @@
    "by": "manual",
    "note": "8-K Dec 22, 2026: topline in the third quarter of 2027",
    "sig": "a6a1b6b5fe5d693a"
+  },
+  "pdufa_srpt_2027-02-28": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.businesswire.com/news/home/20260630779541/en/Sarepta-Announces-FDA-Acceptance-of-sNDAs-for-AMONDYS-45-and-VYONDYS-53",
+   "by": "manual",
+   "note": "Last stated date: Feb 28, 2027 (Jun 30, 2026 release). Sarepta's Nov 6, 2026 Q3 release, as read on BioSpace, does not mention these sNDAs; no newer date found.",
+   "sig": "e07d7dd36be1a6c9"
+  },
+  "pdufa_sgioy_2027-02-23": {
+   "checked": "2026-12-24",
+   "verdict": "CONFIRMED",
+   "source": "https://www.shionogi.com/global/en/news/2026/07/20260717.html",
+   "by": "manual",
+   "note": "Jul 17, 2026 release: action date February 23, 2027. The only later FDA letter on NDA 209445 (S-012, Jul 1, 2026) is a labeling change.",
+   "sig": "5164b0fec4c539e1"
   }
  },
  "sweep": {
