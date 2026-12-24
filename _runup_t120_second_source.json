@@ -1,5 +1,5 @@
 {
- "_note": "check_runup_second_source.py -- record which run-up study figures for a held ticker (_price_hold.json) match a",
+ "_note": "check_runup_second_source.py -- record which run-up study figures for a held ticker (_price_hold.json) are reproduced from the Polygon closes, so were not drawn from the held FMP closes.",
  "tolerance_points": 0.1,
  "rows": {
   "AZN|2026-02-03": {

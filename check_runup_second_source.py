@@ -1,13 +1,15 @@
 # -*- coding: utf-8 -*-
-"""check_runup_second_source.py -- record which run-up study figures for a held ticker (_price_hold.json) match a
-second price series.
+"""check_runup_second_source.py -- record which run-up study figures for a held ticker (_price_hold.json) are
+reproduced from the Polygon closes, so were not drawn from the held FMP closes.
 
 2026-12-24 (upkeep red team, PR 913): AstraZeneca's saved FMP closes before February 2, 2026 are held
 (hold_price_figures.py). A decision page whose 120-day window reaches into those days showed its run-up with the line
 "not affected", which nothing on record showed. This recomputes, for every study row of a held ticker added after the research set whose window reaches into the held days, the T-120 run-up
 (eve close over the close 120 sessions earlier) and the T-120 peak from the Polygon closes recorded before the
 2026-11-10 cutover (stock_runup_cache.json), and writes _runup_t120_second_source.json: for each row whose eve and
-T-120 base the Polygon series covers, both values and whether they agree with the study to 0.1 point. A row the
+T-120 base the Polygon series covers, both values and whether they agree with the study to 0.1 point. This is a
+reproduction, not an independent check: price_source._apply_recorded already serves AZN closes before its hold date
+from this same file, so a match shows the figure came from the Polygon series (upkeep red team, PR 913). A row the
 Polygon series does not cover is listed as not checked. hold_price_figures.py says on the page only what this file
 shows. Offline; reads two files in the repo.
 """
@@ -51,10 +53,10 @@ def main():
                      "runup_study": round(s1, 2), "runup_polygon": round(p1, 2),
                      "peak_study": round(sk, 2), "peak_polygon": round(pk, 2),
                      "match": abs(p1 - s1) <= TOL and abs(pk - sk) <= TOL}
-    doc = {"_note": __doc__.strip().splitlines()[0], "tolerance_points": TOL, "rows": rows}
+    doc = {"_note": " ".join(__doc__.strip().split("\n\n")[0].split()), "tolerance_points": TOL, "rows": rows}
     io.open(OUT, "w", encoding="utf-8").write(json.dumps(doc, indent=1, ensure_ascii=False) + "\n")
     ok = sum(1 for v in rows.values() if v.get("match"))
-    print(f"second source: {ok} matched, {sum(1 for v in rows.values() if v.get('checked'))} checked, {len(rows)} rows")
+    print(f"Polygon reproduction: {ok} matched, {sum(1 for v in rows.values() if v.get('checked'))} checked, {len(rows)} rows")
 
 
 if __name__ == "__main__":

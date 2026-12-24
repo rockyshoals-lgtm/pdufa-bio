@@ -68,12 +68,14 @@ def note(t, before, has_runup=True, d=""):
     b = dt.date.fromisoformat(before)
     when = f"{b.strftime('%B')} {b.day}, {b.year}"
     # 2026-12-24 (upkeep red team, PR 913): say only what is on record. A run-up the study added after its research set
-    # (from the same saved closes) is shown only with its second-source match; "not affected" alone was a claim.
+    # is described by what was done: recomputing it from the Polygon closes the study itself uses for AZN before the
+    # hold date (price_source._apply_recorded) reproduces it, so it was not drawn from the held FMP closes. That is
+    # a reproduction, not an independent second series (upkeep red team). "not affected" alone was a claim.
     chk = second_source(t, d) if d else {}
     if has_runup and chk.get("match"):
         tail = ("The run-up and decision-day figures come from the run-up study, not from the chart; the study&rsquo;s "
-                "120-day run-up for this decision matches a second price series (Polygon closes recorded before "
-                "November 10, 2026) to within 0.1 point.")
+                "120-day run-up for this decision is computed from Polygon closes recorded before November 10, 2026, "
+                "not from the closes under re-check.")
     elif has_runup:
         tail = "The run-up and decision-day figures come from the run-up study, not from the chart&rsquo;s saved closes."
     else:
