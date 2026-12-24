@@ -437,6 +437,10 @@ _DFA_STOP = {"with", "injection", "tablets", "tablet", "sodium", "hydrochloride"
 # where the Drugs@FDA cache carries only the new brand: AQVESME (mitapivat, thalassemia, Dec 23, 2025, NDA 216196
 # SUPPL-3; Agios release of Dec 23, 2025) is a new brand, not an expanded AQVESME
 _DFA_NEW_BRAND_SUPPL = {"NDA216196": "mitapivat"}
+# approved drugs with only readouts ahead whose dated approval on the page is not an approval of the drug itself:
+# Niktimvo (axatilimab) Jan 15, 2025 added vial sizes (first approved Aug 14, 2024); Jakafi XR May 1, 2026 is a new
+# formulation of ruxolitinib. PR 862 red team, Dec 24.
+_AP_FIRST_SKIP = {"axatilimab", "ruxolitinib"}
 
 
 def _dfa_toks(s):
@@ -1058,8 +1062,28 @@ def main():
         # Anito-cel on Dec 21, 2026. It is a Gilead program in newly diagnosed multiple myeloma": the approval was
         # for relapsed or refractory disease after three or more prior lines; newly diagnosed is a trial. With no
         # such row the opening is unchanged.
+        # 2026-12-24 (SEO thread, OMW): an approved drug whose only upcoming catalysts are readouts or conferences
+        # opened on the next readout and never said it was approved (/drug/daraxonrasib, approved Aug 26, 2026 as
+        # Rasonque: "a Revolution Medicines program in previously treated RAS mutant NSCLC. Its next catalyst is a
+        # Readout in 2027"; Bing: "pdufa date for daraxonrasib in usa", 64 impressions, no click). Its opening and title
+        # now state the approval first. A pending FDA decision still leads. Red team of the first version (PR 862):
+        # only where Drugs@FDA holds an approval on the page's own decision day (no CBER product, no day the FDA's
+        # record does not carry, as ranibizumab's May 22 against the FDA's May 21), worded "expanded" for a
+        # supplement; Niktimvo's Jan 15, 2025 (new vial sizes) and Jakafi XR's May 1, 2026 (a new formulation) are
+        # not approvals of the drug, so those two pages keep their opening.
+        _upfda = any(str(r.get("type") or "").upper() == "PDUFA" or str(r.get("st") or "").lower() == "under review"
+                     for r in up)
+        _ap_first = (bool(up) and not _upfda and dec0 is not None and dec0[1] == "Approved" and dec0[2] == "sourced"
+                     and not dec0[3] and _dfa_it is not None and slug not in _AP_FIRST_SKIP)
+        _ap_name = name
+        if _ap_first:
+            _m = re.match(r"^(.*?)\s*\(([^()]*)\)$", name)
+            if _m and not (_dfa_toks(_m.group(2)) & (_dfa_toks(_dfa_it.get("brand")) | _dfa_toks(_dfa_it.get("generic")))):
+                _b = str(_dfa_it.get("brand") or "")
+                _b = _b[:1].upper() + _b[1:].lower() if _b.isupper() else _b
+                _ap_name = f"{_b} ({_m.group(1)})" if _b else _m.group(1)
         _ap0 = None
-        if dec0 is not None and dec0[1] == "Approved" and dec0[2] == "sourced" and not up:
+        if dec0 is not None and dec0[1] == "Approved" and dec0[2] == "sourced" and (not up or _ap_first):
             _same = sorted(i for i in ap_inds if str(_ap_day.get(i) or "")[:10] == str(dec0[0] or "")[:10])
             _ap0 = _same[0] if len(_same) == 1 else None
             if _ap0 is None:
@@ -1070,7 +1094,7 @@ def main():
         lede = f"{name} "
         if comps:
             lede += f"is {_art(comps[0])} {esc(', '.join(comps[:2]))} program"
-            if inds and not _ap0:
+            if inds and not (_ap0 or _ap_first):
                 # 2026-11-27 (OMW round 2): name the indication of the catalyst the next sentence dates. Taking the
                 # alphabetically first pending one, /drug/bezuclastinib said "a program in advanced systemic
                 # mastocytosis. Its PDUFA date is Dec 30, 2026": Dec 30 is the NonAdvSM (SUMMIT) goal; AdvSM is 2027.
@@ -1112,6 +1136,25 @@ def main():
                 lede += (f"Its next catalyst is a {esc(str(n.get('type') or 'catalyst'))} "
                          f"{(prep(n.get('dp')) + ' ') if prep(n.get('dp')) else ''}"
                          f"{esc(pretty(n['d'], n.get('dp') or 'day'))}. ")
+            if _ap_first:
+                # the readout's own indication rides in its own sentence ("..., in newly diagnosed AML"), never in the
+                # program clause right after the approval, where it would read as the approved use (/drug/anito-cel)
+                _ni = str((n.get("_d") or {}).get("indication") or "").strip()
+                if _ni and lede.endswith(". "):
+                    _ni = _ni[:1].lower() + _ni[1:] if re.match(r"[A-Z][a-z]+\b(?!['\u2019])", _ni) and \
+                        re.match(r"[^\s/(-]+", _ni).group(0) not in _EPONYMS else _ni
+                    lede = lede[:-2] + (f", {esc(indication_clause(_ni))}" if indication_clause(_ni).startswith("to ")
+                                        else f", in {esc(_ni)}") + ". "
+                _c = indication_clause(_ap0) if _ap0 else ""
+                # a use written in title case ("Neovascular Age-related Macular Degeneration", "Psoriatic Arthritis")
+                # reads in lower case mid-sentence; acronyms and names keep their capitals
+                _cw = _c.split()
+                if _cw and all(re.fullmatch(r"[A-Z][a-z]+(?:-[a-z]+)?", w) and w not in _EPONYMS for w in _cw):
+                    _c = _c.lower()
+                _nm = re.sub(r"\s*\(\+[^()]*\)$", "", _ap_name) if "as a single agent" in _c else _ap_name
+                _rest = (lede[len(name) + 1:] if lede.startswith(f"{name} Its ") else
+                         lede.replace(f"{name} ", "It ", 1) if lede.startswith(f"{name} ") else lede)
+                lede = _approval_sentence(_nm, _c) + _rest
         elif dec0 is not None and dec0[2] in ("inferred", "unsourced"):
             # an outcome the decision page does not source is stated as our record, with what it rests on
             what = "an approval" if dec0[1] == "Approved" else "a Complete Response Letter"
@@ -1383,7 +1426,9 @@ def main():
         title = _fit([f"{n}{t}" for n in _names for t in (
             ": FDA Decision Dates &amp; Catalyst History | pdufa.bio", ": FDA Decision Dates &amp; Catalyst History",
             ": FDA Decision Dates | pdufa.bio", ": FDA Decision Dates", " FDA Catalysts")])
-        if not up and dec0 is not None and dec0[2] == "sourced":
+        if _ap_first and _ap_name != name:
+            _names = [_ap_name] + [x for x in _names if x != _ap_name]
+        if (not up or _ap_first) and dec0 is not None and dec0[2] == "sourced":
             # decided and nothing pending: the title answers "{drug} pdufa date / fda approval" with the outcome
             _ok = dec0[1] == "Approved"
             _word = (("Announced" if _ok else "Complete Response Letter announced") if dec0[3]
