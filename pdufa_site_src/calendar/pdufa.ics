@@ -1647,6 +1647,25 @@ URL:https://www.pdufa.bio/pdufa/ATRA-tabelecleucel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-7bc62ee998ccf0d715ee@pdufa.bio
+DTSTAMP:20261224T000148Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~BHVN PDUFA: VYGLXIA (troriluzole) - spinocerebellar ataxia (NDA re
+ submission)
+DESCRIPTION:VYGLXIA (troriluzole) - spinocerebellar ataxia (NDA resubmissio
+ n)\, Biohaven Ltd. (BHVN).\nFDA PDUFA goal date: Q1 2027. The FDA goal dat
+ e is known only to the quarter\, so this entry spans the whole quarter rat
+ her than claiming a day.\nStatus: Upcoming.\nApplication: NDA. Filed for: 
+ Spinocerebellar ataxia (SCA).\nSource for the date: https://www.sec.gov/Ar
+ chives/edgar/data/1935979/000193597926000083/bhvn-20261022.htm\npdufa.bio:
+  https://www.pdufa.bio/pdufa/BHVN-vyglxia-troriluzole-sca\nAll-day\, on th
+ e US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261224T000148Z
+URL:https://www.pdufa.bio/pdufa/BHVN-vyglxia-troriluzole-sca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-ffb508e71f0485500a0c@pdufa.bio
 DTSTAMP:20261223T110027Z
 DTSTART;VALUE=DATE:20270401

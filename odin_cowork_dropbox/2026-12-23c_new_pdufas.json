@@ -1,0 +1,27 @@
+[
+ {
+  "ticker": "BHVN",
+  "meta_key": "BHVN-troriluzole",
+  "company": "Biohaven Ltd.",
+  "drug": "VYGLXIA (troriluzole)",
+  "indication": "Spinocerebellar ataxia (SCA)",
+  "app_type": "NDA",
+  "review": "unstated",
+  "goal_date": "2027-03-31",
+  "goal_precision": "quarter",
+  "goal_quote": "has assigned a user fee goal date in the first quarter of 2027.",
+  "app_type_quote": "the company's new drug application resubmission for Vyglxia (troriluzole) in SCA has been accepted for review.",
+  "indication_quote": "provided an update on the spinocerebeller ataxia (SCA) program",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000083/bhvn-20261022.htm",
+  "source_label": "Biohaven 8-K 2026-10-22 (NDA resubmission accepted)",
+  "source_date": "2026-10-22",
+  "listing": "NYSE: BHVN",
+  "adcom_quote": "The FDA plans to convene a meeting of the Peripheral and Central Nervous System Advisory Committee to obtain input from external stakeholders.",
+  "adcom_date": "2027-02-08",
+  "adcom_source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
+  "adcom_source_quote": "The meeting will be held on February 8, 2027, from 8:30 a.m. to 4:00 p.m. Eastern Time.",
+  "notes": "Found 2026-12-23 (Eastern) while checking FDA advisory committee notices against the dataset: the Federal Register notice of Dec 15, 2026 (2026-25515) sets a Peripheral and Central Nervous System Drugs Advisory Committee meeting on Feb 8, 2027 for NDA 210862, troriluzole, and pdufa.bio held no row for the review. The 8-K (Oct 22, 2026) says the FDA accepted the resubmission, considers it a complete response to the Nov 4, 2025 action letter (the CRL pdufa.bio already lists as nda-210862-2025-11-04), and set the goal date in Q1 2027, with no day. The 8-K spells the indication 'spinocerebeller'; quoted as written.",
+  "rt_verdict": "CONFIRMED",
+  "rt_reason": "Thread read the SEC 8-K (Date: October 22, 2026) and the Federal Register notice (published 2026-12-15) on 2026-12-23; acceptance, Q1 2027 goal, advisory-committee and meeting-date sentences read on the pages."
+ }
+]

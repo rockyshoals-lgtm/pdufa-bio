@@ -54391,5 +54391,52 @@ export default [
    "sponsor_caveat_date": "2026-12-23",
    "sponsor_caveat_checked": "2026-12-23"
   }
+ },
+ {
+  "id": "pdufa_bhvn_2027-03-31",
+  "t": "BHVN",
+  "company": "Biohaven Ltd.",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "dm": "2027-03",
+  "name": "VYGLXIA (troriluzole) - spinocerebellar ataxia (NDA resubmission)",
+  "type": "PDUFA",
+  "ta": "Neurology",
+  "cap": "",
+  "st": "Upcoming",
+  "ua": "2026-12-24T00:01:48Z",
+  "url": "/pdufa/BHVN-vyglxia-troriluzole-sca",
+  "_d": {
+   "indication": "Spinocerebellar ataxia (SCA)",
+   "event_slug": "BHVN-vyglxia-troriluzole-sca",
+   "source": "Biohaven 8-K 2026-10-22 (NDA resubmission accepted)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000083/bhvn-20261022.htm",
+   "source_quote": "has assigned a user fee goal date in the first quarter of 2027.",
+   "source_note": "Found 2026-12-23 by checking FDA advisory committee notices against the dataset, and read on the sponsor's 8-K itself; the quarter is the sponsor's own statement.",
+   "date_note": "Biohaven stated the user fee goal date as the first quarter of 2027, with no day. The row is keyed to the quarter's last day as a sort key only; it is not a stated goal day.",
+   "goal_date": "Q1 2027 (quarter stated by the sponsor)",
+   "app_type": "NDA",
+   "app_type_quote": "the company's new drug application resubmission for Vyglxia (troriluzole) in SCA has been accepted for review.",
+   "filed_indication": "Spinocerebellar ataxia (SCA)",
+   "indication_quote": "provided an update on the spinocerebeller ataxia (SCA) program",
+   "review_type": "unstated",
+   "verified_at": "2026-12-23",
+   "listing": "NYSE: BHVN",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-23 from the sponsor's own statement (8-K 2026-10-22): quarter only"
+    }
+   ],
+   "sponsor_caveat": "The FDA plans to convene a meeting of the Peripheral and Central Nervous System Advisory Committee to obtain input from external stakeholders.",
+   "sponsor_caveat_source": "Biohaven 8-K, October 22, 2026",
+   "sponsor_caveat_url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000083/bhvn-20261022.htm",
+   "sponsor_caveat_date": "2026-10-22",
+   "sponsor_caveat_checked": "2026-12-23",
+   "adcom_date": "2027-02-08",
+   "adcom_source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
+   "adcom_source_quote": "The meeting will be held on February 8, 2027, from 8:30 a.m. to 4:00 p.m. Eastern Time."
+  }
  }
 ];
