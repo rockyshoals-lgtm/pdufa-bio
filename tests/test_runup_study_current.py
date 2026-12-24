@@ -139,8 +139,6 @@ def main():
         if OLD_CHIP.search(doc):
             chip_bad.append(f"/fda-decision/{slug}: still shows the old low-high run-up chip")
         m = RUN_CHIP.search(doc)
-        if "data-price-held" in doc:      # 2026-12-24: held closes (hold_price_figures.py); guard test_price_figures_held
-            continue
         if m and run is not None and not doc[m.end(1):].startswith(run + "</b>"):
             chip_bad.append(f"/fda-decision/{slug}: run-up chip differs from the study ({run})")
         m = DAY_CHIP.search(doc)

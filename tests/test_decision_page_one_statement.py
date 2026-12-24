@@ -115,9 +115,7 @@ def main():
                or re.search(r'<tr><td[^>]*>Decision-day move</td><td class="lit"[^>]*>([^<]*)</td></tr>', doc))
         basis = (re.search(r'<div class="kv"><span>Move measured on</span><b>([^<]*)</b></div>', doc)
                  or re.search(r'<tr><td[^>]*>Move measured on</td><td class="lit"[^>]*>([^<]*)</td></tr>', doc))
-        # 2026-12-24: a move built from held closes (_price_hold.json, hold_price_figures.py) reads "Held"; its own
-        # guard is tests/test_price_figures_held.py
-        if mv is not None and (tk, day) in eves and "data-price-move-held" not in doc:
+        if mv is not None and (tk, day) in eves:
             moves += 1
             if not row or row.group(1) != mv:
                 bad.append(f"/fda-decision/{slug}: key facts lack the event's decision-day move {mv} "
