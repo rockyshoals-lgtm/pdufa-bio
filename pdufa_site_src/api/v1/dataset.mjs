@@ -21647,8 +21647,8 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/13/3402575/29489/en/aim-immunotech-approaches-major-clinical-inflection-point-with-phase-2-pancreatic-cancer-data-expected-q1-2027-reports-third-quarter-2026-financial-results.html",
-  "ua": "2026-11-17T19:57:31Z",
+  "url": "https://www.globenewswire.com/news-release/2026/12/22/3426009/0/en/aim-immunotech-issues-2026-year-end-letter-to-shareholders.html",
+  "ua": "2026-12-24T10:02:01Z",
   "_d": {
    "nct_id": null,
    "indication": "metastatic pancreatic cancer",
@@ -21659,12 +21659,12 @@ export default [
    "guided_window": "2027-Q1",
    "guided_label": "Q1 2027",
    "guided_form": "press release",
-   "guided_filed": "2026-11-13",
-   "guidance_text": "AIM anticipates topline clinical benefit results in Q1 2027 and survival results analyses in Q3 2027",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/13/3402575/29489/en/aim-immunotech-approaches-major-clinical-inflection-point-with-phase-2-pancreatic-cancer-data-expected-q1-2027-reports-third-quarter-2026-financial-results.html",
+   "guided_filed": "2026-12-22",
+   "guidance_text": "We expect topline results in Q1 2027, followed by additional analyses of overall survival and immune response later in the year.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3426009/0/en/aim-immunotech-issues-2026-year-end-letter-to-shareholders.html",
    "source": "company guidance (company release)",
    "readout_described": "Phase 2 topline (clinical benefit endpoint)",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. AIM Nov 13 release; quote verbatim; DURIPANC Phase 2 of Ampligen (rintatolimod) in metastatic pancreatic cancer.",
+   "red_team": "2026-12-24: re-sourced to AIM's year-end shareholder letter of December 22, 2026; timing unchanged (Q1 2027). Quote verbatim: \u201cWe expect topline results in Q1 2027, followed by additional analyses of overall survival and immune response later in the year.\u201d",
    "date_history": [
     {
      "date": "2027-03-31",

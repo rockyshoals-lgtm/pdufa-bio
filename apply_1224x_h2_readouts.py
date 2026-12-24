@@ -38,6 +38,7 @@ AIM_URL = ("https://www.globenewswire.com/news-release/2026/12/22/3426009/0/en/"
            "aim-immunotech-issues-2026-year-end-letter-to-shareholders.html")
 AIM_Q = ("We expect topline results in Q1 2027, followed by additional analyses of overall survival and immune "
          "response later in the year.")
+AIM_TOP_ID = "readout_aim_2027-03-31"   # the topline row: same letter, Q1 2027 unchanged, re-quoted (review of #864)
 LONA_ID = "readout_lona_2026-12-31"
 LONA_URL = "https://www.sec.gov/Archives/edgar/data/0001620463/000119312526507407/lona-ex99_1.htm"
 LONA_Q = ("the company intends to modify the ELAINE-3 study design to support a topline data readout in the second "
@@ -106,6 +107,16 @@ def main():
                        "for the survival analyses; shown at year precision."))
         n += 1
         print(f"  {AIM_ID}: Q3 2027 -> later in 2027")
+    r = by.get(AIM_TOP_ID)
+    if r and r["_d"].get("source_url") != AIM_URL:
+        dd = r["_d"]
+        assert r["t"] == "AIM" and dd["guided_window"] == "2027-Q1", dd
+        r.update({"url": AIM_URL, "ua": NOW})
+        dd.update({"guided_filed": "2026-12-22", "guidance_text": AIM_Q, "source_url": AIM_URL,
+                   "red_team": (f"{DAY}: re-sourced to AIM's year-end shareholder letter of December 22, 2026; timing "
+                                f"unchanged (Q1 2027). Quote verbatim: \u201c{AIM_Q}\u201d")})
+        n += 1
+        print(f"  {AIM_TOP_ID}: re-quoted from the Dec 22 letter (Q1 2027 unchanged)")
     r = by.get(LONA_ID)
     if r and r["_d"].get("source_url") != LONA_URL:
         dd = r["_d"]
