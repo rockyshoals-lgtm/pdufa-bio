@@ -92,6 +92,23 @@ def main():
             nc += 1
     if nc:
         io.open(CORR, "w", encoding="utf-8").write(json.dumps(corr, indent=1, ensure_ascii=False) + "\n")
+    # The two calendar pages carry the approval as static rows that the retirement's unlink patterns do not match
+    # (data-dec="1" sits before href): /calendar's one row becomes ROIV's, and /calendar/2026/september keeps only ROIV's.
+    cal = [
+        (os.path.join(SITE, "calendar", "index.html"),
+         '<a class="row" data-dec="1" href="/fda-decision/PFE-2026-08-27"><div class="t">PFE / ROIV &middot; 2026-08-27 ',
+         '<a class="row" data-dec="1" href="/fda-decision/ROIV-2026-08-27"><div class="t">ROIV &middot; 2026-08-27 '),
+        (os.path.join(SITE, "calendar", "2026", "september", "index.html"),
+         '<a class="row" data-dec="1" href="/fda-decision/PFE-2026-08-27"><div class="t">PFE &middot; Q3 2026 <span '
+         'style="color:#5fd07a;font-weight:700">\u2713</span> <span class="dd" style="color:#94a9c9;font-size:12px;'
+         'font-weight:400">&middot; FDA action Aug 27, 2026</span></div><div class="d"><span style="color:#5fd07a;'
+         'font-weight:700">Approved</span>: Brepocitinib (VALOR)</div></a>', ""),
+    ]
+    for p, a, b in cal:
+        doc = io.open(p, encoding="utf-8").read()
+        if a in doc:
+            io.open(p, "w", encoding="utf-8", newline="").write(doc.replace(a, b))
+            print(f"  {os.path.relpath(p, SITE)}: Pfizer row fixed")
     import apply_1222d_retire_duplicates as R
     R.RETIRE = RETIRE
     R.TODAY = DAY
