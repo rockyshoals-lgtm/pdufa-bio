@@ -60,6 +60,12 @@ try:
     RETRACTED.update({s: v[1] for s, v in _R1125.items()})
 except Exception:  # noqa: BLE001
     pass
+# 2026-12-25: Calquence + venetoclax filed under Roche; the applicants are AstraZeneca and AbbVie (apply_1225i_misfiled_calquence.py).
+try:
+    from apply_1225i_misfiled_calquence import RETIRE as _R1225I
+    RETRACTED.update({s: v[1] for s, v in _R1225I.items()})
+except Exception:  # noqa: BLE001
+    pass
 # 2026-11-26: six pages filed under a company that is not the applicant (apply_1126b_misfiled_decisions.py).
 try:
     from apply_1126b_misfiled_decisions import RETIRE as _R1126B

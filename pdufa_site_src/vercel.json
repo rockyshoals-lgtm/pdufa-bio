@@ -5236,6 +5236,11 @@
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
    "permanent": true
+  },
+  {
+   "source": "/fda-decision/RHHBY-2026-02-20",
+   "destination": "/fda-decision/AZN-2026-02-20",
+   "permanent": true
   }
  ],
  "headers": [

@@ -6449,8 +6449,14 @@
    "date": "2026-02-20",
    "asset": "",
    "claimed": "approval",
-   "status": "unverified",
-   "evidence": null
+   "status": "retracted",
+   "evidence": null,
+   "status_before_retraction": "unverified",
+   "retracted": {
+    "date": "2026-12-24",
+    "why": "Filed under the wrong company. The FDA approved Calquence (acalabrutinib) with venetoclax for adults with CLL or SLL on February 19, 2026; its letter for NDA 210259 S-012 and NDA 216387 S-006 is addressed to AstraZeneca, and the companion Venclexta letter (NDA 208573 S-031) to AbbVie. Roche was not an applicant. The approval's pages are /fda-decision/AZN-2026-02-20 and /fda-decision/ABBV-2026-02-20.",
+    "source": "FDA approval letter, NDA 210259 S-012 and NDA 216387 S-006, February 19, 2026"
+   }
   },
   "RYTM-2026-03-20": {
    "ticker": "RYTM",

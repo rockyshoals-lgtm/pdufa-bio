@@ -2870,6 +2870,13 @@
    "was": "It gave September 23, 2025 as the decision's date and cited a Drugs@FDA application without matching it to this decision.",
    "now": "The FDA's record (ANDA 217289) gives September 22, 2025; September 23, 2025 is the day the news reached the market. The page now gives both days and links the FDA's record.",
    "source": "FDA, ANDA 217289 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217289)"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/RHHBY-2026-02-20",
+   "was": "A Roche decision page dated 2026-02-20 listing CALQUENCE plus venetoclax as approved February 20, 2026, with no source cited.",
+   "now": "Filed under the wrong company. The FDA approved Calquence (acalabrutinib) with venetoclax for adults with CLL or SLL on February 19, 2026; its letter for NDA 210259 S-012 and NDA 216387 S-006 is addressed to AstraZeneca, and the companion Venclexta letter (NDA 208573 S-031) to AbbVie. Roche was not an applicant. The approval's pages are /fda-decision/AZN-2026-02-20 and /fda-decision/ABBV-2026-02-20. The page is retired and redirects to /fda-decision/AZN-2026-02-20.",
+   "source": "FDA approval letter, NDA 210259 S-012 and NDA 216387 S-006, February 19, 2026"
   }
  ],
  "legacy": [
