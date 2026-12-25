@@ -1495,7 +1495,7 @@ export default [
  {
   "id": "pdufa_azn_2026-06-30",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-06-30",
   "dp": "month",
   "name": "Truqap - (CAPItello-281)",
@@ -12216,7 +12216,7 @@ export default [
  {
   "id": "pdufa_azn_2026-12-31",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "Alexion, AstraZeneca Rare Disease",
   "d": "2026-12-31",
   "dp": "month",
   "name": "Ultomiris (ravulizumab) - IgA nephropathy",
@@ -40931,7 +40931,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "datopotamab deruxtecan (Datroway) + durvalumab + carboplatin Phase 3 AVANZAR data readout",
@@ -40970,7 +40970,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30-datopotama",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "datopotamab deruxtecan (Datroway) + pembrolizumab Phase 3 TROPION-Lung07 data readout",
@@ -41009,7 +41009,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30-datopotama-2",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "datopotamab deruxtecan (Datroway) + pembrolizumab Phase 3 TROPION-Lung08 data readout",
@@ -41048,7 +41048,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30-datopotama-3",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "datopotamab deruxtecan (Datroway) +/- osimertinib Phase 3 TROPION-Lung15 data readout",
@@ -41087,7 +41087,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30-trastuzuma",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "trastuzumab deruxtecan (Enhertu) monotherapy Phase 3 DESTINY-Breast09 (Enhertu\u2026",
@@ -41165,7 +41165,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "datopotamab deruxtecan (Datroway) +/- durvalumab Phase 3 TROPION-Breast03 data readout",
@@ -41204,7 +41204,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-datopotama",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "datopotamab deruxtecan (Datroway) + durvalumab Phase 3 TROPION-Breast05 data readout",
@@ -41243,7 +41243,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-datopotama-2",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "datopotamab deruxtecan (Datroway) Phase 2 TROPION-PanTumor03 data readout",
@@ -41282,7 +41282,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-trastuzuma",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "trastuzumab deruxtecan (Enhertu) combinations Phase 1b/2 DESTINY-Gastric03 data readout",
@@ -41321,7 +41321,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-camizestra",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "camizestrant (Etcamah) Phase 3 CAMBRIA-1 data readout",
@@ -41360,7 +41360,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-durvalumab",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "durvalumab (Imfinzi) + chemoradiotherapy Phase 3 KUNLUN data readout",
@@ -41399,7 +41399,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-durvalumab-2",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "durvalumab (Imfinzi) + SBRT Phase 3 PACIFIC-4 data readout",
@@ -41438,7 +41438,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-capivasert",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "capivasertib (Truqap) + palbociclib + fulvestrant Phase 1b/3 CAPItello-292 data readout",
@@ -41477,7 +41477,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-puxitatug",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "puxitatug samrotecan (puxi-sam) Phase 3 Bluestar-Endometrial01 data readout",
@@ -41516,7 +41516,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-saruparib",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "saruparib Phase 3 EvoPAR-Prostate01 data readout",
@@ -41555,7 +41555,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-surovatami",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "surovatamig Phase 2 SOUNDTRACK-B data readout",
@@ -41594,7 +41594,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-saruparib-2",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "saruparib Phase 1/2a PETRA data readout",
@@ -41633,7 +41633,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30-laroprovst",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "laroprovstat (AZD0780) and laroprovstat + rosuvastatin Phase 3 AZURE programme (first\u2026",
@@ -41671,7 +41671,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30-acalabruti",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "acalabrutinib (Calquence) + R-CHOP Phase 3 ESCALADE data readout",
@@ -52505,7 +52505,7 @@ export default [
  {
   "id": "readout_azn_2026-12-13",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-13",
   "dp": "day",
   "name": "acalabrutinib (Calquence) + venetoclax Phase 3 MAJIC Interim results vs venetoclax +\u2026",
@@ -52551,7 +52551,7 @@ export default [
  {
   "id": "readout_azn_2026-12-13-acalabruti",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-13",
   "dp": "day",
   "name": "acalabrutinib (Calquence) + venetoclax \u00b1 obinutuzumab Phase 3 AMPLIFY 5-year follow-up\u2026",
@@ -52597,7 +52597,7 @@ export default [
  {
   "id": "readout_azn_2026-12-12",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-12",
   "dp": "day",
   "name": "acalabrutinib (Calquence) + R-miniCHOP Phase 3 ARCHED Formal interim safety analysis\u2026",
@@ -52641,7 +52641,7 @@ export default [
  {
   "id": "readout_azn_2026-12-12-surovatami",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-12",
   "dp": "day",
   "name": "surovatamig (AZD0486) \u00b1 rituximab Phase 3 SOUNDTRACK-F1 safety run-in + Phase I\u2026",
@@ -52685,7 +52685,7 @@ export default [
  {
   "id": "readout_azn_2026-12-14",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-14",
   "dp": "day",
   "name": "AZD0120 Phase 1 DURGA-2 First results, safety and preliminary efficacy (ASH 2026 oral\u2026",
@@ -52729,7 +52729,7 @@ export default [
  {
   "id": "readout_azn_2026-12-12-vemzatatug",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-12",
   "dp": "day",
   "name": "vemzatatug vedotin (AZD0305) Phase I/II study Safety and preliminary efficacy,\u2026",
@@ -52773,7 +52773,7 @@ export default [
  {
   "id": "readout_azn_2026-12-14-acalabruti",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-14",
   "dp": "day",
   "name": "acalabrutinib (Calquence) + rituximab Phase 2 CARAMEL Primary analysis (ASH 2026 oral\u2026",
@@ -52817,7 +52817,7 @@ export default [
  {
   "id": "readout_azn_2026-12-14-acalabruti-2",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-14",
   "dp": "day",
   "name": "acalabrutinib (Calquence) + venetoclax + rituximab Phase 2 TrAVeRse Updated results,\u2026",
@@ -52861,7 +52861,7 @@ export default [
  {
   "id": "readout_azn_2026-12-12-surovatami-2",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-12",
   "dp": "day",
   "name": "surovatamig Phase 1/2 SOUNDTRACK-E Safety and efficacy in R/R CLL/SLL (ASH 2026 oral #253)",
@@ -52905,7 +52905,7 @@ export default [
  {
   "id": "readout_azn_2026-12-14-surovatami",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-14",
   "dp": "day",
   "name": "surovatamig Phase 1 First-in-human study Phase I data supporting the recommended Phase\u2026",
@@ -53452,7 +53452,7 @@ export default [
  {
   "id": "pdufa_azn_2027-06-30_orpathys",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "quarter",
   "dm": "2027-06",
@@ -54392,7 +54392,7 @@ export default [
  {
   "id": "readout_azn_2026-12-22-lavender",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-22",
   "dp": "day",
   "name": "Saphnelo (anifrolumab) Phase III LAVENDER topline",
@@ -54411,7 +54411,7 @@ export default [
    "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
    "source": "company release",
    "readout_described": "topline / interim results",
-   "review": "AstraZeneca/Alexion reported this readout on 2026-12-22: \u201cSaphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus\u201d (AstraZeneca release, published 22 December 2026; no time printed). Per the company, the primary endpoint was \u201cthe proportion of patients treated with Saphnelo achieving CLASI-70 (a 70% or greater reduction from baseline in skin disease activity \u2026) at Week 24 compared with placebo\u201d.",
+   "review": "AstraZeneca reported this readout on 2026-12-22: \u201cSaphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus\u201d (AstraZeneca release, published 22 December 2026; no time printed). Per the company, the primary endpoint was \u201cthe proportion of patients treated with Saphnelo achieving CLASI-70 (a 70% or greater reduction from baseline in skin disease activity \u2026) at Week 24 compared with placebo\u201d.",
    "reported_source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
    "date_history": [
     {
