@@ -98,6 +98,31 @@ def device_rows(block):
     return out
 
 
+MILESTONES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "device_milestones.json")
+
+
+def milestone_rows(today, path=MILESTONES):
+    """2026-12-25 (OMW): [(group label, row html)] for device_milestones.json, the FDA device decisions companies
+    themselves say they expect, each with the company's words and a link to its document. A row is drawn while its
+    window_end (Eastern) is today or later; grouped by the year the stated window ends, earliest first."""
+    if not os.path.exists(path):
+        return []
+    import json
+    ms = json.load(open(path, encoding="utf-8")).get("milestones", [])
+    out = []
+    for m in sorted(ms, key=lambda x: (x.get("window_end") or "", x.get("t") or "", x.get("id") or "")):
+        url, end = str(m.get("url") or ""), str(m.get("window_end") or "")
+        if not re.match(r"https://", url) or not end or end < today.isoformat():
+            continue
+        e = html.escape
+        row = (f'<a class="row" href="{e(url, quote=True)}" rel="nofollow" data-ms="{e(str(m.get("id")))}"><div class="t">'
+               f'{e(str(m.get("t")))} &middot; {e(str(m.get("when")))}</div><div class="d">{e(str(m.get("device")))} '
+               f'({e(str(m.get("pathway")))}) &mdash; {e(str(m.get("indication")))}. {e(str(m.get("company")))}: '
+               f'&ldquo;{e(str(m.get("quote")))}&rdquo; ({e(str(m.get("source")))}, {e(str(m.get("source_date")))})</div></a>')
+        out.append((f"Company-stated FDA decision windows ending in {end[:4]}", row))
+    return out
+
+
 def fix_devices(s, today):
     s = re.sub(r'<div class="sub">Upcoming medical-device FDA milestones.*?</div>(?=<div class="toggle">)',
                lambda m: DEVICES_SUB, s, count=1, flags=re.S)
@@ -116,8 +141,16 @@ def fix_devices(s, today):
     kept, groups = 0, {}
     order = []
     for label, row, href, when in device_rows(block):
+        if 'data-ms="' in row:   # a sourced milestone from device_milestones.json: drawn again below
+            continue
         if not re.match(r"https?://", href) or window_passed(when, today):
             continue
+        if label not in groups:
+            groups[label] = []
+            order.append(label)
+        groups[label].append(row)
+        kept += 1
+    for label, row in milestone_rows(today):
         if label not in groups:
             groups[label] = []
             order.append(label)
@@ -127,7 +160,7 @@ def fix_devices(s, today):
         body = "".join(f'<div class="mhead">{lb}</div><div class="grid">{"".join(groups[lb])}</div>' for lb in order)
         body += (f'<div class="note" style="margin-top:18px">{kept} upcoming device milestone'
                  f'{"" if kept == 1 else "s"}, each linked to its source. Many device dates are quarter or '
-                 f'half-year windows.</div>')
+                 f'half-year windows. A window a company states is its own expectation, not an FDA date.</div>')
     else:
         body = ('<p class="note" style="margin:18px 0 0;font-size:14px;line-height:1.6;color:#dce6f5">No upcoming device '
                 'milestone with a linked source is on file right now, so none is listed. Past FDA device decisions are '
