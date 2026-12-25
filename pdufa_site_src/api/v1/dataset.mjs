@@ -55078,5 +55078,44 @@ export default [
    "decision_note": "First approval of ensitrelvir in the US (FDA Novel Drug Approvals for 2026). The FDA acted on May 29, 18 days before the June 16, 2026 goal date.",
    "seo_desc": "The FDA approved Shionogi's XOCOVA (ensitrelvir) on May 29, 2026 for COVID-19 post-exposure prophylaxis in people 12 and older, 18 days before its June 16 goal date."
   }
+ },
+ {
+  "id": "pdufa_ucbjy_2025-11-04_kygevvi",
+  "t": "UCBJY",
+  "company": "UCB SA",
+  "d": "2025-11-04",
+  "dp": "day",
+  "name": "KYGEVVI (doxecitine and doxribtimine) - thymidine kinase 2 deficiency (NDA)",
+  "type": "PDUFA",
+  "ta": "Rare disease",
+  "cap": "Large",
+  "st": "Decided",
+  "oc": "Approved",
+  "dcd": "2025-11-04",
+  "url": "/fda-decision/UCBJY-2025-11-04",
+  "ua": "2026-12-25T20:56:22Z",
+  "_d": {
+   "indication": "Thymidine kinase 2 deficiency (TK2d) in adults and children with an age of symptom onset on or before 12 years",
+   "brand": "KYGEVVI",
+   "inn": "doxecitine and doxribtimine",
+   "app_type": "NDA (new molecular entity)",
+   "app_number": "NDA 219792",
+   "review_type": "Priority",
+   "goal_unsourced": true,
+   "date_note": "UCB stated no PDUFA goal date. The row's date is the first trading day after UCB announced the approval (Nov 3, 2025, 22:00 CET, the US close); the FDA's letter is dated Nov 3.",
+   "census_note": "Not in the decision-timing census: no sponsor-stated goal date.",
+   "source": "FDA approval letter, NDA 219792",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf",
+   "decision_source": "UCB release, November 3, 2025",
+   "decision_source_url": "https://www.ucb.com/newsroom/press-releases/article/us-fda-approves-kygevvir-doxecitine-and-doxribtimine-the-first-and-only-treatment-for-adults-and-children-living-with-thymidine-kinase-2-deficiency-tk2d",
+   "decision_quote": "has been granted approval by the U.S. Food and Drug Administration (FDA)",
+   "announcement": "UCB release, November 3, 2025, 22:00 CET (4:00 PM ET)",
+   "announcement_url": "https://www.ucb.com/newsroom/press-releases/article/us-fda-approves-kygevvir-doxecitine-and-doxribtimine-the-first-and-only-treatment-for-adults-and-children-living-with-thymidine-kinase-2-deficiency-tk2d",
+   "fda_action_date": "2025-11-03",
+   "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf",
+   "fda_action_record": "NDA 219792 ORIG-1",
+   "decision_date_note": "The FDA's action date, November 3, 2025, is from its approval letter (NDA 219792). UCB announced it at 22:00 CET (4:00 PM ET, the US close); 2025-11-04 is the first trading day after.",
+   "seo_desc": "The FDA approved UCB's KYGEVVI (doxecitine and doxribtimine) on November 3, 2025, the first treatment for thymidine kinase 2 deficiency."
+  }
  }
 ];
