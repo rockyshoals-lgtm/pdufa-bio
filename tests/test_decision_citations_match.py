@@ -87,7 +87,7 @@ CORRECTED = {"CRL_NDA219398_20260128.pdf": "2025-12-30",
 # A CRL page that cites a LATER approval letter because that letter is the FDA's own record of the CRL's day:
 # EYLEA HD's April 2, 2026 approval letter (BLA 761355/S-005) calls the resubmission a complete response to "our
 # April 17, 2025, action letter", and the April 2025 CRL itself is not in openFDA's file. Page -> letter file.
-CRL_DATED_BY_APPROVAL = {"REGN-2025-04-21": "761355Orig1s005ltr.pdf"}
+CRL_DATED_BY_APPROVAL = {"REGN-2025-04-21": "761355Orig1s005ltr.pdf", "PHAR-2026-02-02": "217759Orig1s006ltr.pdf"}
 # Letters the FDA signed late in December but filed under the next year's appletter folder. Each is allowed only on its
 # own page, only for that letter, and only while the page's FDA decision date is the day the letter is signed.
 # 2026-12-24 (OMW): ANDA 218492 prucalopride tablets (Novitium Pharma, ANI), "the ANDA is approved, effective on the date
