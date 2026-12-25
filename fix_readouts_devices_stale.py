@@ -116,7 +116,7 @@ def milestone_rows(today, path=MILESTONES):
             continue
         # A range dash in a company's words is written as a hyphen ("2H 2027-1H 2028"), the form strip_dashes.py gives
         # it, so the rebuild's copy step leaves these rows exactly as drawn and never turns a range into a colon.
-        e = lambda v, quote=False: html.escape(re.sub("(\\w) *[\u2013\u2014] *(\\w)", r"\1-\2", v), quote=quote)
+        e = lambda v, quote=True: html.escape(re.sub("(\\w) *[\u2013\u2014] *(\\w)", r"\1-\2", v), quote=quote)
         row = (f'<a class="row" href="{e(url, quote=True)}" rel="nofollow" data-ms="{e(str(m.get("id")))}"><div class="t">'
                f'{e(str(m.get("t")))} &middot; {e(str(m.get("when")))}</div><div class="d">{e(str(m.get("device")))} '
                f'({e(str(m.get("pathway")))}): {e(str(m.get("indication")))}. {e(str(m.get("company")))}: '
