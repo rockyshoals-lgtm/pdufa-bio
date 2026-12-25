@@ -2898,6 +2898,13 @@
    "was": "Verastem's initial data from the TARGET-D 101 pancreatic cancer cohort testing VS-7375 600 mg with cetuximab were listed as a separate upcoming readout for early 2027.",
    "now": "Removed as a second listing of one readout. Verastem said on Dec 15, 2026 that its ASCO GI late-breaking oral (LBA537) on January 22, 2027 includes preliminary data for VS-7375 at 600 mg with anti-EGFR therapy; that January 22 row stays.",
    "source": "Verastem Oncology press releases, Nov 5 and Dec 15, 2026 (Business Wire)"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/PHRRF-2025-08-11",
+   "was": "It gave August 11, 2025, the day PharmaTher announced the approval, as the FDA's decision date.",
+   "now": "Drugs@FDA lists the approval of ANDA 217858 on August 7, 2025 (no letter is posted); PharmaTher's release of August 11 says August 8. The page now gives the FDA's listed day, the announcement, and PharmaTher's own date.",
+   "source": "Drugs@FDA, ANDA 217858; PharmaTher release, August 11, 2025 (GlobeNewswire)"
   }
  ],
  "legacy": [
