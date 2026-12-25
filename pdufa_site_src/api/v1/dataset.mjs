@@ -55141,7 +55141,7 @@ export default [
    "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf",
    "fda_action_record": "NDA 219792 ORIG-1",
    "decision_date_note": "The FDA's action date, November 3, 2025, is from its approval letter (NDA 219792). UCB announced it at 22:00 CET (4:00 PM ET, the US close); 2025-11-04 is the first trading day after.",
-   "seo_desc": "The FDA approved UCB's KYGEVVI (doxecitine and doxribtimine) on November 3, 2025, the first treatment for thymidine kinase 2 deficiency."
+   "seo_desc": "UCB's KYGEVVI (doxecitine and doxribtimine) was approved on November 3, 2025 for thymidine kinase 2 deficiency."
   }
  }
 ];

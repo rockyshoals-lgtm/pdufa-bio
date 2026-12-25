@@ -73,10 +73,20 @@ if not any(r["id"] == RID for r in rows):
                "decision_date_note": ("The FDA's action date, November 3, 2025, is from its approval letter (NDA 219792). "
                                       "UCB announced it at 22:00 CET (4:00 PM ET, the US close); 2025-11-04 is the "
                                       "first trading day after."),
-               "seo_desc": ("The FDA approved UCB's KYGEVVI (doxecitine and doxribtimine) on November 3, 2025, the first "
-                            "treatment for thymidine kinase 2 deficiency.")}})
+               "seo_desc": ("UCB's KYGEVVI (doxecitine and doxribtimine) was approved on November 3, 2025 for thymidine "
+                            "kinase 2 deficiency.")}})
     io.open(P, "w", encoding="utf-8").write(src[:i] + json.dumps(rows, indent=1, ensure_ascii=asc) + src[j:])
     print("  decided row added")
+
+_SD = "UCB's KYGEVVI (doxecitine and doxribtimine) was approved on November 3, 2025 for thymidine kinase 2 deficiency."
+src = io.open(P, encoding="utf-8").read()
+i, j = src.index("["), src.rindex("]") + 1
+rows = json.loads(src[i:j])
+for r in rows:
+    if r["id"] == RID and r["_d"].get("seo_desc") != _SD:
+        r["_d"]["seo_desc"] = _SD
+        io.open(P, "w", encoding="utf-8").write(src[:i] + json.dumps(rows, indent=1, ensure_ascii=asc) + src[j:])
+        break
 
 dpath = os.path.join(HERE, "pdufa_site_src", "decisions", "index.html")
 dh = io.open(dpath, encoding="utf-8").read()
@@ -126,6 +136,20 @@ spec = {"ticker": "UCBJY", "date": "2025-11-04", "outcome": "Approved", "no_pric
         "source": LETTER, "source_label": "FDA approval letter, NDA 219792"}
 jsave("decision_pages_2025_11_04_ucbjy.json", [spec])
 bdp.build(spec, px)
+# #971 red team: state the announcement as a key fact (AMRX-2025-09-05 form), so generated sentences read it
+_pp = os.path.join(HERE, "pdufa_site_src", "fda-decision", SLUG, "index.html")
+_doc = io.open(_pp, encoding="utf-8").read()
+_ann = ('<div class="kv"><span>Announced</span><b>2025-11-03, 4:00 PM ET (22:00 CET), at the US close</b></div>'
+        '<div class="kv"><span>First US trading day</span><b>2025-11-04</b></div>')
+_new = _doc
+for _a in ('<div class="kv"><span>Announced</span><b>2025-11-04</b></div>',
+           '<div class="kv"><span>Announced</span><b>2025-11-03</b></div>'):
+    _new = _new.replace(_a, _ann)
+if "<span>Announced</span>" not in _new:
+    _k = '<div class="kv"><span>FDA decision date</span><b>2025-11-03</b></div>'
+    _new = _new.replace(_k, _k + _ann, 1)
+if _new != _doc:
+    io.open(_pp, "w", encoding="utf-8", newline="").write(_new)
 
 CORR = "_corrections.json"
 craw = io.open(os.path.join(HERE, CORR), encoding="utf-8").read()

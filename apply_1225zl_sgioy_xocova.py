@@ -130,6 +130,14 @@ spec = {"ticker": "SGIOY", "date": "2026-06-01", "outcome": "Approved", "no_pric
         "source": LETTER, "source_label": "FDA approval letter, NDA 220442"}
 jsave("decision_pages_2026_06_01_sgioy.json", [spec])
 bdp.build(spec, px)
+# #971 red team: the builder writes "Announced <slug day>"; Shionogi announced on Sunday May 31 (AMRX-2025-09-05 form)
+_pp = os.path.join(HERE, "pdufa_site_src", "fda-decision", SLUG, "index.html")
+_doc = io.open(_pp, encoding="utf-8").read()
+_new = _doc.replace('<div class="kv"><span>Announced</span><b>2026-06-01</b></div>',
+                    '<div class="kv"><span>Announced</span><b>2026-05-31, a Sunday</b></div>'
+                    '<div class="kv"><span>First US trading day</span><b>2026-06-01</b></div>')
+if _new != _doc:
+    io.open(_pp, "w", encoding="utf-8", newline="").write(_new)
 
 CORR = "_corrections.json"
 craw = io.open(os.path.join(HERE, CORR), encoding="utf-8").read()
