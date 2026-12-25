@@ -114,10 +114,12 @@ def milestone_rows(today, path=MILESTONES):
         url, end = str(m.get("url") or ""), str(m.get("window_end") or "")
         if not re.match(r"https://", url) or not end or end < today.isoformat():
             continue
-        e = html.escape
+        # A range dash in a company's words is written as a hyphen ("2H 2027-1H 2028"), the form strip_dashes.py gives
+        # it, so the rebuild's copy step leaves these rows exactly as drawn and never turns a range into a colon.
+        e = lambda v, quote=True: html.escape(re.sub("(\\w) *[\u2013\u2014] *(\\w)", r"\1-\2", v), quote=quote)
         row = (f'<a class="row" href="{e(url, quote=True)}" rel="nofollow" data-ms="{e(str(m.get("id")))}"><div class="t">'
                f'{e(str(m.get("t")))} &middot; {e(str(m.get("when")))}</div><div class="d">{e(str(m.get("device")))} '
-               f'({e(str(m.get("pathway")))}) &mdash; {e(str(m.get("indication")))}. {e(str(m.get("company")))}: '
+               f'({e(str(m.get("pathway")))}): {e(str(m.get("indication")))}. {e(str(m.get("company")))}: '
                f'&ldquo;{e(str(m.get("quote")))}&rdquo; ({e(str(m.get("source")))}, {e(str(m.get("source_date")))})</div></a>')
         out.append((f"Company-stated FDA decision windows ending in {end[:4]}", row))
     return out
