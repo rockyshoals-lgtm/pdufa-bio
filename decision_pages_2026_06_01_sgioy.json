@@ -1,0 +1,18 @@
+[
+ {
+  "ticker": "SGIOY",
+  "date": "2026-06-01",
+  "outcome": "Approved",
+  "no_prices": true,
+  "fda_action_date": "2026-05-29",
+  "drug": "XOCOVA (ensitrelvir)",
+  "indication": "Post-exposure prophylaxis of COVID-19 in adults and adolescents 12 years and older after contact with someone who has COVID-19",
+  "company": "Shionogi & Co., Ltd.",
+  "cap": "Large",
+  "headline": "The FDA approved Shionogi's XOCOVA (ensitrelvir) on May 29, 2026 for post-exposure prophylaxis of COVID-19 in adults and adolescents 12 and older, 18 days before its June 16, 2026 PDUFA date; Shionogi announced it on Sunday, May 31.",
+  "h1": "XOCOVA (ensitrelvir) <span class=\"g\">FDA approval for COVID-19 post-exposure prophylaxis</span>: May 29, 2026",
+  "pdufa_note": "The FDA approved XOCOVA (ensitrelvir), an oral antiviral, on May 29, 2026 (<a href=\"https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220442Orig1s000ltr.pdf\" rel=\"noopener\" style=\"color:#e3ba5e\">FDA letter, NDA 220442</a>; <a href=\"https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026\" rel=\"noopener\" style=\"color:#e3ba5e\">FDA Novel Drug Approvals for 2026</a>). Shionogi's release of May 31, 2026 says the approval \"occurred ahead of the Prescription Drug User Fee Act (PDUFA) action date of June 16, 2026\" (<a href=\"https://www.businesswire.com/news/home/20260531335709/en/\" rel=\"noopener\" style=\"color:#e3ba5e\">Shionogi, May 31, 2026</a>), the date it gave when the FDA accepted the application (<a href=\"https://www.businesswire.com/news/home/20250902536554/en/FDA-Accepts-Shionogis-Ensitrelvir-NDA-as-the-First-Oral-Therapy-for-the-Prevention-of-COVID-19-Following-Exposure\" rel=\"noopener\" style=\"color:#e3ba5e\">Shionogi, September 2, 2025</a>). May 31 was a Sunday, so this page is filed under Monday, June 1, the first trading day after the announcement.",
+  "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220442Orig1s000ltr.pdf",
+  "source_label": "FDA approval letter, NDA 220442"
+ }
+]
