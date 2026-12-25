@@ -5963,6 +5963,7 @@ export default [
   "ua": "2026-12-24T10:43:29Z",
   "url": "/pdufa/UNCY-olc",
   "_d": {
+   "prior_crl": {"date": "2026-06-29", "page": "/fda-decision/UNCY-2026-06-30"},
    "indication": "Hyperphosphatemia in patients with chronic kidney disease on dialysis (Class 2 resubmission after the June 29, 2026 CRL)",
    "event_slug": "UNCY-olc",
    "source": "Unicycive press release 2026-10-21 (NDA resubmission accepted)",
@@ -11696,6 +11697,7 @@ export default [
   "url": "/pdufa/CORT-relacorilant",
   "ua": "2026-12-24T10:43:29Z",
   "_d": {
+   "prior_crl": {"date": "2025-12-30", "page": "/fda-decision/CORT-2025-12-31"},
    "nct_id": {
     "nct": "NCT06108219"
    },
@@ -14644,6 +14646,7 @@ export default [
   "ua": "2026-12-24T10:43:29Z",
   "url": "/pdufa/AQST-anaphylm",
   "_d": {
+   "prior_crl": {"date": "2026-01-30", "page": "/fda-decision/AQST-2026-02-02"},
    "indication": "Anaphylaxis (Class 2 resubmission after the January 30, 2026 CRL)",
    "event_slug": "AQST-anaphylm",
    "source": "Aquestive 8-K 2026-10-15 (EX-99.1, resubmission accepted)",
@@ -51982,6 +51985,7 @@ export default [
   "ua": "2026-12-24T10:43:29Z",
   "url": "/pdufa/ATRA-tabelecleucel",
   "_d": {
+   "prior_crl": {"date": "2026-01-09", "page": "/fda-decision/ATRA-2026-01-12"},
    "indication": "EBV+ post-transplant lymphoproliferative disease (EBV+ PTLD), ages 2+, after at least one prior therapy",
    "event_slug": "ATRA-tabelecleucel",
    "source": "Atara Q3 2026 results press release, 8-K Ex.99.1 filed 2026-11-10 (BLA resubmission accepted, Class 2)",
@@ -54265,6 +54269,7 @@ export default [
   "ua": "2026-12-24T00:01:48Z",
   "url": "/pdufa/BHVN-vyglxia-troriluzole-sca",
   "_d": {
+   "prior_crl": {"date": "2025-11-04", "page": "/fda-decision/BHVN-2025-11-04"},
    "indication": "Spinocerebellar ataxia (SCA)",
    "event_slug": "BHVN-vyglxia-troriluzole-sca",
    "source": "Biohaven 8-K 2026-10-22 (NDA resubmission accepted)",
@@ -54873,6 +54878,57 @@ export default [
     }
    ],
    "runup_summary": null
+  }
+ },
+ {
+  "id": "pdufa_camrf_cam2029_resub",
+  "t": "CAMRF",
+  "company": "Camurus AB",
+  "d": "2027-06-30",
+  "dp": "year",
+  "name": "CAM2029 (Oclaiz, octreotide) - acromegaly (NDA resubmission)",
+  "type": "PDUFA",
+  "ta": "Endocrinology / Metabolic",
+  "cap": "Mid",
+  "st": "Under review",
+  "ua": "2026-12-25T03:54:15Z",
+  "url": "/pdufa/CAMRF-cam2029-acromegaly-resub",
+  "_d": {
+   "indication": "Acromegaly",
+   "event_slug": "CAMRF-cam2029-acromegaly-resub",
+   "application": "NDA resubmission (after the December 18, 2026 complete response letter)",
+   "source": "Camurus press release, December 23, 2026, 9:00 AM CET (camurus.com)",
+   "source_url": "https://www.camurus.com/media/press-releases/2026/camurus-resubmits-nda-to-the-fda-for-cam2029-in-acromegaly-in-the-us/",
+   "source_quote": "The FDA will assign a new PDUFA target action date on acceptance of the resubmission.",
+   "app_type": "NDA",
+   "app_type_quote": "resubmitted the new drug application (NDA) for CAM2029",
+   "filed_indication": "Acromegaly",
+   "indication_quote": "Camurus resubmits NDA to the FDA for CAM2029 in acromegaly in the US",
+   "source_note": "Announced by the sponsor 2026-12-23 at 9:00 AM CET (3:00 AM ET) and read from its release on 2026-12-24 (Eastern). The release gives no PDUFA date.",
+   "goal_date": "not announced",
+   "date_note": "FDA goal date not announced. Camurus resubmitted the NDA on December 22, 2026 and says the FDA will assign a new PDUFA target action date when it accepts the resubmission; the review period is two or six months from the resubmission, depending on the FDA's classification. The row's date is a sort key at the end of H1 2027 only; it stays off the calendar and out of counts of dated goals.",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "changed": "2026-12-24",
+     "why": "row created on the resubmission; sort key only, not a stated goal date"
+    }
+   ],
+   "review_update": {
+    "date": "2026-12-23",
+    "source": "Camurus press release, December 23, 2026",
+    "source_url": "https://www.camurus.com/media/press-releases/2026/camurus-resubmits-nda-to-the-fda-for-cam2029-in-acromegaly-in-the-us/",
+    "text": "Camurus said on December 23, 2026 that it resubmitted the NDA for CAM2029 (Oclaiz) in acromegaly on December 22, after the FDA's December 18 complete response letter. It says the resubmission rests on amendments filed November 30 and December 2 that set up a US-based contract manufacturer, and that the review period is two or six months from the resubmission, depending on the FDA's classification.",
+    "quote": "The resubmission follows the complete response letter (CRL) issued by the FDA on 18 December 2026"
+   },
+   "prior_crl": {
+    "date": "2026-12-18",
+    "page": "/fda-decision/CAMRF-2026-12-18"
+   },
+   "review_type": "unstated (two or six months, by the FDA's classification)",
+   "runup_summary": null,
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "verified_at": "2026-12-24"
   }
  }
 ];
