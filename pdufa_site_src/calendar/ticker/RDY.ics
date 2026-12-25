@@ -4,11 +4,12 @@ PRODID:-//pdufa.bio//ticker catalysts//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:RDY catalysts (pdufa.bio)
-X-WR-CALDESC:Dated catalysts pdufa.bio holds for RDY: FDA PDUFA goal dates 
- and their outcomes\, readouts\, conference presentations and advisory comm
- ittees. Refreshed daily. All-day on the US Eastern date\; an entry spannin
- g a month or quarter is known only to that window. Each entry links its so
- urce. Facts only\, not investment advice. https://www.pdufa.bio/ticker/RDY
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Dr. Reddy's Laboratories L
+ imited (RDY): FDA PDUFA goal dates and their outcomes\, readouts\, confere
+ nce presentations and advisory committees. Refreshed daily. All-day on the
+  US Eastern date\; an entry spanning a month or quarter is known only to t
+ hat window. Each entry links its source. Facts only\, not investment advic
+ e. https://www.pdufa.bio/ticker/RDY
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -29,4 +30,22 @@ DTSTART:20071104T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-30658554f33b08cbc898@pdufa.bio
+DTSTAMP:20261225T204255Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:RDY FDA decision (Approved): AVT03 (SYBDENSI and FIDONCY\, denosuma
+ b-bcfi) - interchangeable biosimilars to Prolia and Xgeva
+DESCRIPTION:AVT03 (SYBDENSI and FIDONCY\, denosumab-bcfi) - interchangeable
+  biosimilars to Prolia and Xgeva\, Dr. Reddy's Laboratories Limited (RDY).
+ \nFDA decision: Approved. The FDA acted on December 4\, 2026. No PDUFA goa
+ l date is on record.\nSource for the decision: https://www.accessdata.fda.
+ gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf\npdufa.bio: http
+ s://www.pdufa.bio/fda-decision/RDY-2026-12-04\nAll-day\, on the US Eastern
+  date. Facts only\, not investment advice.
+LAST-MODIFIED:20261225T204255Z
+URL:https://www.pdufa.bio/fda-decision/RDY-2026-12-04
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

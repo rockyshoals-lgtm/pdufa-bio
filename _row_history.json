@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 937,
-"last_sha": "6c83c21856f2dd49039586feed1c6120456475fc",
-"last_ts": "2026-12-25 16:59 ET",
+"versions": 940,
+"last_sha": "662b5d2efc9c0cb672d66e25c96a432bdb37e4a0",
+"last_ts": "2026-12-25 17:34 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -49793,6 +49793,66 @@
 "t": "OTLK",
 "name": "LYTENAVA (bevacizumab-vikg)",
 "st_was": "Decided",
+"st_now": "Decided"
+},
+{
+"sha": "05d39db1638b8c8883678da67605aa7fd9a0bc53",
+"ts": "2026-12-25 17:22 ET",
+"id": "pdufa_alvo_2026-12-03_avt06",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "ALVO",
+"name": "AVT06 (JYELEI, aflibercept-cyyn) - interchangeable biosimilar to Eylea 2 mg",
+"st_was": "",
+"st_now": "Decided"
+},
+{
+"sha": "05d39db1638b8c8883678da67605aa7fd9a0bc53",
+"ts": "2026-12-25 17:22 ET",
+"id": "pdufa_alvo_2026-12-04_avt05",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "ALVO",
+"name": "AVT05 (GOMOSDI and GOMOSDI VICI, golimumab-akft) - biosimilars to Simponi and Simponi Aria",
+"st_was": "",
+"st_now": "Decided"
+},
+{
+"sha": "05d39db1638b8c8883678da67605aa7fd9a0bc53",
+"ts": "2026-12-25 17:22 ET",
+"id": "pdufa_rdy_2026-12-04_avt03",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "RDY",
+"name": "AVT03 (SYBDENSI and FIDONCY, denosumab-bcfi) - interchangeable biosimilars to Prolia and Xgeva",
+"st_was": "",
+"st_now": "Decided"
+},
+{
+"sha": "ccb3698eea82ba1a71d859d86fa1c30406fbd604",
+"ts": "2026-12-25 17:23 ET",
+"id": "pdufa_sgioy_2026-06-16",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "SGIOY",
+"name": "XOCOVA (ensitrelvir) - COVID-19 post-exposure prophylaxis (NDA)",
+"st_was": "",
+"st_now": "Decided"
+},
+{
+"sha": "ccb3698eea82ba1a71d859d86fa1c30406fbd604",
+"ts": "2026-12-25 17:23 ET",
+"id": "pdufa_ucbjy_2025-11-04_kygevvi",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "UCBJY",
+"name": "KYGEVVI (doxecitine and doxribtimine) - thymidine kinase 2 deficiency (NDA)",
+"st_was": "",
 "st_now": "Decided"
 }
 ]

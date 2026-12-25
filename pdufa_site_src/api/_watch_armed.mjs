@@ -1083,6 +1083,18 @@ export default {
    "st": "Upcoming",
    "url": "/pdufa/AGIO-mitapivat"
   },
+  "pdufa_alvo_2026-12-03_avt06": {
+   "dcd": "2026-12-03",
+   "oc": "Approved",
+   "st": "Decided",
+   "url": "/fda-decision/ALVO-2026-12-03"
+  },
+  "pdufa_alvo_2026-12-04_avt05": {
+   "dcd": "2026-12-04",
+   "oc": "Approved",
+   "st": "Decided",
+   "url": "/fda-decision/ALVO-2026-12-04"
+  },
   "pdufa_apmd_2027-02-28": {
    "dcd": "",
    "oc": "",
@@ -1803,6 +1815,12 @@ export default {
    "st": "Decided",
    "url": "/ticker/RARE"
   },
+  "pdufa_rdy_2026-12-04_avt03": {
+   "dcd": "2026-12-04",
+   "oc": "Approved",
+   "st": "Decided",
+   "url": "/fda-decision/RDY-2026-12-04"
+  },
   "pdufa_regn_2026-08-31": {
    "dcd": "2026-08-19",
    "oc": "Approved",
@@ -1887,6 +1905,12 @@ export default {
    "st": "Decided",
    "url": "/pdufa/ROIV"
   },
+  "pdufa_sgioy_2026-06-16": {
+   "dcd": "2026-06-01",
+   "oc": "Approved",
+   "st": "Decided",
+   "url": "/fda-decision/SGIOY-2026-06-01"
+  },
   "pdufa_sgioy_2027-02-23": {
    "dcd": "",
    "oc": "",
@@ -1952,6 +1976,12 @@ export default {
    "oc": "",
    "st": "Under review",
    "url": "/pdufa/TLX-zircaix-ccrcc-imaging"
+  },
+  "pdufa_ucbjy_2025-11-04_kygevvi": {
+   "dcd": "2025-11-04",
+   "oc": "Approved",
+   "st": "Decided",
+   "url": "/fda-decision/UCBJY-2025-11-04"
   },
   "pdufa_uncy_2026-06-29": {
    "dcd": "2026-06-30",

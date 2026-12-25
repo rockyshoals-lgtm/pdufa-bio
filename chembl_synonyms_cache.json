@@ -7688,5 +7688,9 @@
  "tlx250-px": {
   "name": "TLX250-Px",
   "synonyms": []
+ },
+ "xocova": {
+  "name": "XOCOVA",
+  "synonyms": []
  }
 }

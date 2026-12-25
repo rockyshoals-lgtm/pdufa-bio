@@ -716,6 +716,60 @@ URL:https://www.pdufa.bio/fda-decision/RHHBY-2026-11-23
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-20dcd09ca376ec36524d@pdufa.bio
+DTSTAMP:20261225T204255Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ALVO FDA decision (Approved): AVT06 (JYELEI\, aflibercept-cyyn) - i
+ nterchangeable biosimilar to Eylea 2 mg
+DESCRIPTION:AVT06 (JYELEI\, aflibercept-cyyn) - interchangeable biosimilar 
+ to Eylea 2 mg\, Alvotech (ALVO).\nFDA decision: Approved. The FDA acted on
+  December 3\, 2026. No PDUFA goal date is on record.\nSource for the decis
+ ion: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435O
+ rig1s000ltr.pdf\npdufa.bio: https://www.pdufa.bio/fda-decision/ALVO-2026-1
+ 2-03\nAll-day\, on the US Eastern date. Facts only\, not investment advice
+ .
+LAST-MODIFIED:20261225T204255Z
+URL:https://www.pdufa.bio/fda-decision/ALVO-2026-12-03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-1ce921527a67729c423a@pdufa.bio
+DTSTAMP:20261225T204255Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:ALVO FDA decision (Approved): AVT05 (GOMOSDI and GOMOSDI VICI\, gol
+ imumab-akft) - biosimilars to Simponi and Simponi Aria
+DESCRIPTION:AVT05 (GOMOSDI and GOMOSDI VICI\, golimumab-akft) - biosimilars
+  to Simponi and Simponi Aria\, Alvotech (ALVO).\nFDA decision: Approved. T
+ he FDA acted on December 4\, 2026. No PDUFA goal date is on record.\nSourc
+ e for the decision: https://www.accessdata.fda.gov/drugsatfda_docs/applett
+ er/2026/761462Orig1s000ltr.pdf\npdufa.bio: https://www.pdufa.bio/fda-decis
+ ion/ALVO-2026-12-04\nAll-day\, on the US Eastern date. Facts only\, not in
+ vestment advice.
+LAST-MODIFIED:20261225T204255Z
+URL:https://www.pdufa.bio/fda-decision/ALVO-2026-12-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-30658554f33b08cbc898@pdufa.bio
+DTSTAMP:20261225T204255Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:RDY FDA decision (Approved): AVT03 (SYBDENSI and FIDONCY\, denosuma
+ b-bcfi) - interchangeable biosimilars to Prolia and Xgeva
+DESCRIPTION:AVT03 (SYBDENSI and FIDONCY\, denosumab-bcfi) - interchangeable
+  biosimilars to Prolia and Xgeva\, Dr. Reddy's Laboratories Limited (RDY).
+ \nFDA decision: Approved. The FDA acted on December 4\, 2026. No PDUFA goa
+ l date is on record.\nSource for the decision: https://www.accessdata.fda.
+ gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf\npdufa.bio: http
+ s://www.pdufa.bio/fda-decision/RDY-2026-12-04\nAll-day\, on the US Eastern
+  date. Facts only\, not investment advice.
+LAST-MODIFIED:20261225T204255Z
+URL:https://www.pdufa.bio/fda-decision/RDY-2026-12-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-d4512a767fdf76effbf2@pdufa.bio
 DTSTAMP:20261215T181653Z
 DTSTART;VALUE=DATE:20261211
