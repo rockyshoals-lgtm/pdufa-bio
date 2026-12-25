@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 909,
-"last_sha": "fbb7b0c513fc70f0290dbb14f24b69cf25a8ee27",
-"last_ts": "2026-12-24 19:03 ET",
+"versions": 911,
+"last_sha": "dc4e4839da6bba899d4f1eb061d3793b08392da8",
+"last_ts": "2026-12-24 22:51 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -49038,6 +49038,18 @@
 "name": "TLX250-Px (Zircaix) - ccRCC PET imaging (BLA resubmission)",
 "st_was": "",
 "st_now": "Under review"
+},
+{
+"sha": "dc4e4839da6bba899d4f1eb061d3793b08392da8",
+"ts": "2026-12-24 22:51 ET",
+"id": "pdufa_gild_2027-02-02",
+"field": "source_url",
+"old": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000031/gild-20260630.htm",
+"new": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-gileads-application-for-investigational-once-weekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-prevention",
+"t": "GILD",
+"name": "Yeztugo (lenacapavir) once-weekly oral",
+"st_was": "Upcoming",
+"st_now": "Upcoming"
 }
 ]
 }
