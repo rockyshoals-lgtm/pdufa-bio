@@ -1360,6 +1360,13 @@ jobs:
       - name: "Inferred and Unsourced badges on every list that links a decision page"
         run: python badge_decision_provenance.py
 
+      # 2026-12-25 (search thread, technical audit): every question a page's FAQPage JSON-LD asks is shown on the page,
+      # with its JSON-LD answer word for word (181 answers on 75 pages lived only in the markup). After every FAQ writer
+      # and inject_site_links.py (the block goes before the site links), before the One look pass and the sitemap.
+      # Pages under a search test and the research studies are left alone. tests/test_faq_visible.py.
+      - name: "FAQ answers shown on the page (structured data matches the visible text)"
+        run: python inject_faq_visible.py
+
       # 2026-11-18 design red team, change 11: one look everywhere. After the last page builder, every public page gets
       # the site fonts, the type rules and the logo mark it lacks (1,371 pages lacked one). tests/test_one_look.py.
       - name: "One look: site fonts, type rules and logo mark on every page"
