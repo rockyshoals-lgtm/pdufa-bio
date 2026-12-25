@@ -42,4 +42,18 @@ DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.s
 URL:https://www.pdufa.bio/ticker/TECX
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:readout_tecx_2027-01-31@pdufa.bio
+DTSTAMP:20261125T204023Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:~TECX Readout: TX45 Phase 2 APEX Phase 2 topline
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Res
+ piratory. Status: Guided. Primary source: https://www.sec.gov/Archives/edg
+ ar/data/1681087/000119312526449965/tecx-ex99_1.htm Source: pdufa.bio. Info
+ rmational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/TECX
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

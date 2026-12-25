@@ -2737,7 +2737,7 @@
    }
   },
   "readout_oncy_2026-12-31": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/10/14/3380838/0/en/oncolytics-biotech-provides-update-on-goblet-study-clinical-data-and-final-pancan-grant-payment.html",
    "by": "auto re-check (recheck_upcoming_dates.py)",
