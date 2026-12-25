@@ -30,7 +30,7 @@ THE INVARIANTS, on every /fda-decision/ page:
 
 Plants (each must FAIL): PLANT=cik (MRK page cites Pfizer's CIK), PLANT=letter (FBIO CRL page cites its approval
 letter), PLANT=crl_day (ALDX-2025-04-03 cites the March 2026 CRL),
-PLANT=release (PHAR-2026-02-02 cites a May release), PLANT=drug (a study page loses its drug row),
+PLANT=release (the first page citing a GlobeNewswire release cites one 60 days after the decision), PLANT=drug (a study page loses its drug row),
 PLANT=crl_other (ALDX-2025-04-03 cites Amneal's CRL of the same day), PLANT=letter_other (SNY cites Eton's approval
 letter of the same year), PLANT=styled (a CRL page on the styled template cites an approval letter),
 PLANT=drug_wrong (SNY's Drug row says venglustat), PLANT=filed_next (an approval page cites a letter filed under
@@ -274,8 +274,20 @@ def plant(pages, study, which):
         s = "ALDX-2025-04-03"
         pages[s] = pages[s].replace("CRL_NDA216442_20250402.pdf", "CRL_NDA216442_20260316.pdf")
     elif which == "release":
-        s = "PHAR-2026-02-02"
-        pages[s] = pages[s].replace("globenewswire.com/news-release/2026/02/01/", "globenewswire.com/news-release/2026/05/05/")
+        # 2026-12-25: PHAR-2026-02-02 now cites the FDA's letter, not its Feb 1 release, so the old plant changed
+        # nothing and passed. Take the first page whose cited sources include a GlobeNewswire release and move that
+        # release 60 days after the page's decision day.
+        for s in sorted(pages):
+            day = dt.date.fromisoformat("-".join(s.rsplit("-", 3)[1:]))
+            m = next((re.search(r"globenewswire\.com/news-release/\d{4}/\d{2}/\d{2}/", u)
+                      for u in source_links(pages[s])
+                      if re.search(r"globenewswire\.com/news-release/\d{4}/\d{2}/\d{2}/", u)), None)
+            if m:
+                late = day + dt.timedelta(days=60)
+                pages[s] = pages[s].replace(m.group(0), f"globenewswire.com/news-release/{late:%Y/%m/%d}/")
+                break
+        else:
+            sys.exit("PLANT=release found no page citing a GlobeNewswire release")
     elif which == "drug":
         s = "MIST-2025-03-28"
         pages[s] = re.sub(r'<div class="kv"><span>Drug</span><b>[^<]*</b></div>', "", pages[s])

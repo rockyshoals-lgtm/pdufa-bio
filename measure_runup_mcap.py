@@ -361,6 +361,12 @@ def measure(row, co, sec_title=""):
     rec["mcap"] = round(n * price)
     rec["tier"] = tier_label(rec["mcap"])
     rec["status"] = "measured"
+    # 2026-12-25 (red team on 918): a size within 5% of a tier line is stated as such (records only).
+    for b, lo, hi in ((50e6, "Nano", "Micro"), (300e6, "Micro", "Small"), (2e9, "Small", "Mid"), (10e9, "Mid", "Large")):
+        if abs(rec["mcap"] - b) / b <= 0.05:
+            amt = f"${b / 1e9:g}B" if b >= 1e9 else f"${b / 1e6:g}M"
+            rec["tier_note"] = (f"within 5% of the {amt} line between {lo} and {hi}; a small change in the share count "
+                                f"or the close would put it in the other tier")
     return rec
 
 

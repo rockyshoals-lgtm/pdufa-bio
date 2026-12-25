@@ -19572,7 +19572,8 @@ export default [
     "kind": "presentation",
     "quote": "Median OS in the FAS was 17.5 months (Figure 4) and the 12-month survival rate was 64.9%.",
     "session": "Poster 269P, Poster Display session, ESMO Immuno-Oncology & Advanced Therapies Congress 2026, London, 14 December 2026, 17:30 GMT (Nov 5 release)",
-    "note": "The poster gives median OS of 17.5 months in the full analysis set (N=33) and 17.6 months in the evaluable population (N=31)."
+    "note": "The poster gives median OS of 17.5 months in the full analysis set (N=33) and 17.6 months in the evaluable population (N=31). Immutep first released the final OS result (17.6 months) with the abstract on Dec 9, 2026, 7:15 PM ET (Dec 10 in Sydney), before the Dec 14 poster.",
+    "first_release_url": "https://www.globenewswire.com/news-release/2026/12/10/3418796/0/en/immutep-announces-final-overall-survival-results-reinforcing-the-potential-of-chemo-free-therapy-in-first-line-pd-l1-negative-head-and-neck-cancer.html"
    }
   }
  },
@@ -23160,8 +23161,8 @@ export default [
    "guided_form": "press release",
    "guided_filed": "2026-11-03",
    "guidance_text": "Denali plans to present additional data from the Phase 1/2 study at a medical congress in the first quarter of 2027.",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0001714899/000171489926000123/ex9912026pressrelease12726.htm",
-   "source": "Denali Therapeutics 8-K, December 7, 2026 (EX-99.1)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/03/3394747/0/en/denali-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+   "source": "company guidance (Denali Therapeutics Q3 2026 release, Nov 3, 2026, GlobeNewswire)",
    "readout_described": "Phase 1/2 additional data at a medical congress",
    "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Verbatim on Denali 2026-11-03 under zafinofusp alfa (MPS IIIA). Congress unnamed but the company gives a dated window (Q1 2027) for the data, so kept per rule 2.",
    "date_history": [
@@ -23171,7 +23172,12 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as Sanfilippo syndrome type A (MPS IIIA)",
-   "source_quote": "Detailed results from the study will be presented at WORLD Symposium ™ 2027, held Jan. 31-Feb. 4 in San Diego, California."
+   "newer_source": {
+    "date": "2026-12-07",
+    "url": "https://www.globenewswire.com/news-release/2026/12/07/3416243/0/en/denali-therapeutics-announces-positive-topline-results-from-pivotal-phase-1-2-study-of-zafinofusp-alfa-dnl126-in-sanfilippo-syndrome-type-a-mps-iiia.html",
+    "quote": "Detailed results from the study will be presented at WORLDSymposium™ 2027, held Jan. 31-Feb. 4 in San Diego, California.",
+    "note": "Denali's Dec 7, 2026 release (GlobeNewswire, 8:00 ET; 8-K EX-99.1) names the meeting, WORLDSymposium 2027, January 31 to February 4, 2027, inside the first quarter of 2027. It gives no presentation day."
+   }
   },
   "dm": "2027-03"
  },
@@ -27058,7 +27064,7 @@ export default [
   "ta": "Respiratory",
   "cap": "",
   "st": "Guided",
-  "url": "https://finviz.com/news/429572/calcimedica-to-initiate-a-poc-phase-1b2a-trial-of-auxora-in-patients-with-group-4-pulmonary-hypertension-cteph",
+  "url": "https://www.globenewswire.com/news-release/2026/12/03/3414583/0/en/calcimedica-to-initiate-a-poc-phase-1b-2a-trial-of-auxora-in-patients-with-group-4-pulmonary-hypertension-cteph.html",
   "ua": "2026-11-25T20:40:23Z",
   "_d": {
    "nct_id": null,
@@ -27072,8 +27078,8 @@ export default [
    "guided_form": "press release",
    "guided_filed": "2026-12-03",
    "guidance_text": "The Company expects to dose the first patient in the trial in 1Q27 and have initial data in mid-2027.",
-   "source_url": "https://finviz.com/news/429572/calcimedica-to-initiate-a-poc-phase-1b2a-trial-of-auxora-in-patients-with-group-4-pulmonary-hypertension-cteph",
-   "source": "company guidance (company release, Dec 3, 2026; read on a reprint)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414583/0/en/calcimedica-to-initiate-a-poc-phase-1b-2a-trial-of-auxora-in-patients-with-group-4-pulmonary-hypertension-cteph.html",
+   "source": "company guidance (CalciMedica release, Dec 3, 2026, 7:00 AM ET, GlobeNewswire)",
    "readout_described": "Phase 1b data",
    "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GNW Q3 release (Nov 10 2026): 'Phase 1b proof-of-concept trial, with data anticipated in mid-2027' (trial is planned, not started). Mid-2027 kept as year precision.",
    "date_history": [
@@ -41047,7 +41053,10 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-30)"
     }
    ],
-   "ta_basis": "drug/indication named in company source"
+   "ta_basis": "drug/indication named in company source",
+   "partner": "Daiichi Sankyo",
+   "partner_quote": "Partnered (Daiichi Sankyo)",
+   "partner_source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
   }
  },
  {
@@ -41086,7 +41095,10 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-30)"
     }
    ],
-   "ta_basis": "drug/indication named in company source"
+   "ta_basis": "drug/indication named in company source",
+   "partner": "Daiichi Sankyo",
+   "partner_quote": "Partnered (Daiichi Sankyo)",
+   "partner_source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
   }
  },
  {
@@ -41125,7 +41137,10 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-30)"
     }
    ],
-   "ta_basis": "drug/indication named in company source"
+   "ta_basis": "drug/indication named in company source",
+   "partner": "Daiichi Sankyo",
+   "partner_quote": "Partnered (Daiichi Sankyo)",
+   "partner_source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
   }
  },
  {
@@ -41164,7 +41179,10 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-30)"
     }
    ],
-   "ta_basis": "drug/indication named in company source"
+   "ta_basis": "drug/indication named in company source",
+   "partner": "Daiichi Sankyo",
+   "partner_quote": "Partnered (Daiichi Sankyo)",
+   "partner_source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
   }
  },
  {
@@ -41242,7 +41260,10 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-30)"
     }
    ],
-   "ta_basis": "drug/indication named in company source"
+   "ta_basis": "drug/indication named in company source",
+   "partner": "Daiichi Sankyo",
+   "partner_quote": "Partnered (Daiichi Sankyo)",
+   "partner_source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
   }
  },
  {
@@ -41281,7 +41302,10 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-30)"
     }
    ],
-   "ta_basis": "drug/indication named in company source"
+   "ta_basis": "drug/indication named in company source",
+   "partner": "Daiichi Sankyo",
+   "partner_quote": "Partnered (Daiichi Sankyo)",
+   "partner_source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
   }
  },
  {
@@ -41320,7 +41344,10 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-30)"
     }
    ],
-   "ta_basis": "drug/indication named in company source"
+   "ta_basis": "drug/indication named in company source",
+   "partner": "Daiichi Sankyo",
+   "partner_quote": "Partnered (Daiichi Sankyo)",
+   "partner_source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
   }
  },
  {
@@ -41359,7 +41386,10 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-30)"
     }
    ],
-   "ta_basis": "drug/indication named in company source"
+   "ta_basis": "drug/indication named in company source",
+   "partner": "Daiichi Sankyo",
+   "partner_quote": "Partnered (Daiichi Sankyo)",
+   "partner_source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
   }
  },
  {

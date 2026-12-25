@@ -207,8 +207,15 @@ def load_events():
             continue
         ind = (r.get("_d") or {}).get("indication") or ""
         drug = str(r.get("name") or "").strip() or "-"
-        date = (f"{MON[int(d[5:7])][:3]} {d[:4]} (est.)"
-                if prec == "month" and d[5:7].isdigit() else d[:10])
+        # 2026-12-25 (upkeep red team): a quarter, half or year row printed its keyed last day ("2027-03-31") as if
+        # the company had named that day. Print it at the precision the source gave, as /readouts does.
+        if prec == "month" and d[5:7].isdigit():
+            date = f"{MON[int(d[5:7])][:3]} {d[:4]} (est.)"
+        elif prec == "day":
+            date = d[:10]
+        else:
+            from build_guided_readouts import label as _label
+            date = _label(d[:10], prec, r.get("_d") or {})
         ta = (TA_MAP.get(str(r.get("ta") or "").strip().lower())
               or classify_ta(str(ind), drug))
         out.append(dict(cat=cat, tk=str(r.get("t") or "").upper(), _d=d, date=date,
