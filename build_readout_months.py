@@ -57,6 +57,7 @@ except Exception:  # noqa: BLE001
 
 
 from held_rows import held as _held, held_label as _held_label  # noqa: E402  2026-12-24
+from readout_interim import interim as _interim  # noqa: E402
 
 
 def esc(s):
@@ -279,6 +280,9 @@ def render(rows, ym, today, site):
             if r.get("dp") == "day" and str(r["d"]) < today.isoformat():
                 words, url = found(r)
                 bits.append(ext(url, words) if url else esc(words))
+                ix = _interim(r.get("_d") or {}, r)
+                if ix:
+                    bits.append(ext(ix["url"], f"interim data released {day(ix['date'])}"))
             out.append(row(r["t"], f"{when} (company-guided)", bits, site))
         out.append("</div>")
     hs = held_in(rows, ym)
@@ -302,6 +306,9 @@ def render(rows, ym, today, site):
             if past:
                 words, url = found(r)
                 bits.append(ext(url, words) if url else esc(words))
+                ix = _interim(r.get("_d") or {}, r)
+                if ix:   # 2026-12-25: interim data released before the window closed (readout_interim)
+                    bits.append(ext(ix["url"], f"interim data released {day(ix['date'])}"))
             out.append(row(r["t"], f"{mon(r['d'])} (est.)", bits, site))
         out.append("</div>")
     if not n:
