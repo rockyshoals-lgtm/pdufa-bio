@@ -10419,15 +10419,13 @@ export default [
      "why": "ClinicalTrials.gov's primary-completion date for NCT06106308 is now 2027-04-16 (estimated; registry status active_not_recruiting, record updated 2026-11-09); the row's window moved from 2026-11 to 2027-04 on 2026-11-10. /readouts defines an estimated date as that registry window, so the row follows it."
     }
    ],
-   "resolution": {
-    "state": "sponsor_release",
+   "interim_release": {
     "date": "2026-06-02",
-    "headline": "Cardiff Oncology Announces Presentation of Positive Results from its Randomized, Controlled Phase 2 Trial of Onvansertib in First-Line RAS-Mutated mCRC at the 2026 ASCO Annual Meeting",
     "url": "https://www.biospace.com/press-releases/cardiff-oncology-announces-presentation-of-positive-results-from-its-randomized-controlled-phase-2-trial-of-onvansertib-in-first-line-ras-mutated-mcrc-at-the-2026-asco-annual-meeting",
-    "quote": "confirmed objective response rate of 72.2% (13/18), compared with 42.1% (8/19) for FOLFIRI/bev alone",
+    "headline": "Cardiff Oncology Announces Presentation of Positive Results from its Randomized, Controlled Phase 2 Trial of Onvansertib in First-Line RAS-Mutated mCRC at the 2026 ASCO Annual Meeting",
+    "basis": "Cardiff release (GlobeNewswire, San Diego, Jun 2, 2026; read on BioSpace's copy), naming NCT06106308 (CRDF-004): “Data Highlights from the ongoing Phase 2 trial (Data cut: March 18, 2026)”",
     "checked": "2026-12-25",
-    "reviewed": "2026-12-25",
-    "basis": "read by hand 2026-12-25: Cardiff Oncology release (GlobeNewswire, San Diego, June 2, 2026, no time printed; read on BioSpace's copy), which names NCT06106308 (CRDF-004); the release reports this trial and says “confirmed objective response rate of 72.2% (13/18), compared with 42.1% (8/19) for FOLFIRI/bev alone”"
+    "was_resolution": "sponsor_release (marked results released; moved 2026-12-25)"
    }
   },
   "dm": "2027-04"
@@ -39094,15 +39092,13 @@ export default [
     }
    ],
    "ta_basis": "Sponsor SEC filing: indication stated as Duchenne muscular dystrophy (DMD)",
-   "resolution": {
-    "state": "sponsor_release",
+   "interim_release": {
     "date": "2026-11-05",
-    "headline": "Precision BioSciences Announces Positive DSMB Safety Review Supporting Additional PBGENE-DMD Dosing in Phase 1/2 FUNCTION-DMD Study",
     "url": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex993dmddsmbsafetyreview11.htm",
-    "quote": "No serious adverse events or adverse events of special interest were reported in the first patient through week eight.",
+    "headline": "Precision BioSciences Announces Positive DSMB Safety Review Supporting Additional PBGENE-DMD Dosing in Phase 1/2 FUNCTION-DMD Study",
+    "basis": "Precision BioSciences release (8-K exhibit 99.3, Durham, N.C., Nov 5, 2026): the DSMB “completed its review of safety data from the first patient treated with PBGENE-DMD”; the company looks forward to “providing safety and efficacy updates from the FUNCTION-DMD study throughout 2027”",
     "checked": "2026-12-25",
-    "reviewed": "2026-12-25",
-    "basis": "read by hand 2026-12-25: Precision BioSciences release (8-K exhibit 99.3), Durham, N.C., November 5, 2026 (no time printed); the release reports this trial and says “No serious adverse events or adverse events of special interest were reported in the first patient through week eight.”"
+    "was_resolution": "sponsor_release (marked results released; moved 2026-12-25)"
    }
   }
  },

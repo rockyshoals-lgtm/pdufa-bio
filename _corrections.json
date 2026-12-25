@@ -2954,6 +2954,20 @@
    "was": "The nine /condition pages printed 502 catalysts that their sources date only to a quarter, a half or a year as a single day (396 from year rows, 93 from quarter rows and 13 shared by a year row and a quarter row), the last day of that window (for example Denali's first-quarter 2027 readout as 2027-03-31), a day no company named.",
    "now": "Each prints the window its source gave, as /readouts does: Q1 2027, First half of 2027, 2027, or the company's own words for a meeting window.",
    "source": "The date and stated precision of each row in pdufa.bio's dataset (api/v1/dataset.mjs), each with its company or registry source on the row's page"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/ticker/CRDF",
+   "was": "Cardiff Oncology's CRDF-004 trial of onvansertib in first-line RAS-mutated colorectal cancer (NCT06106308), whose registry primary completion is Apr 16, 2027, was marked “Results released Jun 2, 2026”, and the onvansertib page and /readouts listed it as reported on that day.",
+   "now": "Interim data released Jun 2, 2026: Cardiff's ASCO release reports data from “the ongoing Phase 2 trial (Data cut: March 18, 2026)”. The trial's April 2027 window is still open.",
+   "source": "Cardiff Oncology press release, Jun 2, 2026 (GlobeNewswire; BioSpace copy): https://www.biospace.com/press-releases/cardiff-oncology-announces-presentation-of-positive-results-from-its-randomized-controlled-phase-2-trial-of-onvansertib-in-first-line-ras-mutated-mcrc-at-the-2026-asco-annual-meeting; ClinicalTrials.gov NCT06106308"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/ticker/DTIL",
+   "was": "Precision BioSciences' guided year-end 2026 initial safety data from the FUNCTION-DMD trial of PBGENE-DMD was marked “Results released Nov 5, 2026”, and the PBGENE-DMD page and /readouts listed it as reported on that day.",
+   "now": "Interim data released Nov 5, 2026: a safety committee's review of the first patient treated, which cleared dosing of more patients. Precision looks forward to “providing safety and efficacy updates from the FUNCTION-DMD study throughout 2027”.",
+   "source": "Precision BioSciences press release, Nov 5, 2026 (SEC 8-K exhibit 99.3): https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex993dmddsmbsafetyreview11.htm; Q3 2026 release (8-K exhibit 99.1): https://www.sec.gov/Archives/edgar/data/1357874/000162828026069115/q32026earningsrelease_final.htm"
   }
  ],
  "legacy": [

@@ -203,11 +203,11 @@ def row_event(e, today, cutoff, runup_note, stamp):
         ru = str(((e.get("_d") or {}).get("resolution") or {}).get("url") or "")
         if ru.startswith("https://"):
             desc.append(f"{'Company source' if is_tip((e.get('_d') or {}).get('resolution')) else 'Results source'}: {ru}")
-        ix = _interim(e.get("_d") or {})
-        if ix:
-            desc.append(f"Interim data source ({_human(ix['date'])}): {ix['url']}")
     elif e.get("st"):
         desc.append(f"Status: {e['st']}.")
+    ix = _interim(e.get("_d") or {}) if typ == "Readout" else None
+    if ix:   # 2026-12-25: interim data released before the window closed, open or passed (readout_interim)
+        desc.append(f"Interim data source ({_human(ix['date'])}): {ix['url']}")
     if e.get("oc"):
         # 2026-11-18 (design red team, change 5): an outcome the decision page infers from the price move, or
         # gives with no source, is said so here too

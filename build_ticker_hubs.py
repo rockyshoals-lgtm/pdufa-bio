@@ -680,10 +680,11 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
             out.append(f'<a class="row" href="{esc(href)}"{ext}>'
                        f'<span class="t">{when}{badge}</span>'
                        f'<span class="d">{esc(r.get("drug") or "Clinical readout")}</span></a>')
-            if r.get('interim') and 'badge past' in badge:
-                # 2026-12-25 (upkeep red team): interim data released before the window closed (readout_interim)
+            if r.get('interim') and r.get('status') != 'Reported':
+                # 2026-12-25 (upkeep red team): interim data the company released before the window closed, linked
+                # (readout_interim). Shown while the window is open too (Cardiff's CRDF-004 ASCO data, Jun 2, 2026).
                 out.append(f'<div class="note" style="margin:-2px 0 8px 12px;font-size:12.5px">Interim data released '
-                           f'{pretty(r["interim"]["date"])}, before the window closed: '
+                           f'{pretty(r["interim"]["date"])}{", before the window closed" if "badge past" in badge else ""}: '
                            f'<a href="{esc(r["interim"]["url"])}" rel="nofollow">company release</a></div>')
 
         # 2026-11-25 (David: link the readouts): each readout row links its source, so the drug pages those
