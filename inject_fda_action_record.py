@@ -76,7 +76,8 @@ def main():
         doc = io.open(p, encoding="utf-8", errors="replace").read()
         verb = "approved" if r.get("oc") == "Approved" else "issued a Complete Response Letter"
         rec = d.get("fda_action_record") or "FDA record"
-        kind = ("FDA letter" if re.search(r"ltr\.pdf$|/media/\d+/download|download\.open\.fda\.gov/crl/", url)
+        # 2026-12-25 (OMW): a CDRH device letter (cdrh_docs/...pdf) is the FDA's letter, not a Drugs@FDA entry
+        kind = ("FDA letter" if re.search(r"ltr\.pdf$|/media/\d+/download|download\.open\.fda\.gov/crl/|/cdrh_docs/.+\.pdf$", url)
                 else "Drugs@FDA" if "accessdata.fda.gov" in url else "FDA notice")
         from announced_day import announced_iso, after_close   # the page's own Announced day, not the slug
         ad = announced_iso(doc, dcd)
