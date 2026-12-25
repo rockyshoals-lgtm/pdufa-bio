@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "655e75c7b575531b0d686b659318326b24daa913",
- "last_time_et": "2026-12-25 08:10 ET",
- "versions": 923,
+ "last_commit": "bd1d830dfd0d260372421657eaa3b8b40afaf53b",
+ "last_time_et": "2026-12-25 10:16 ET",
+ "versions": 926,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -49687,6 +49687,42 @@
    "new": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026070517/zlab-2026115x8kex991.htm",
    "t": "ZLAB",
    "name": "zocilurtatug pelitecan (zoci, DLL3 ADC) Phase 1 (potentially registrational 2L epNEC…",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "89d881619575b03439bc4fbd1b3fd1f0c9e08f3b",
+   "ts": "2026-12-25 10:15 ET",
+   "id": "readout_calc_2027-12-31",
+   "field": "url",
+   "old": "https://finviz.com/news/429572/calcimedica-to-initiate-a-poc-phase-1b2a-trial-of-auxora-in-patients-with-group-4-pulmonary-hypertension-cteph",
+   "new": "https://www.globenewswire.com/news-release/2026/12/03/3414583/0/en/calcimedica-to-initiate-a-poc-phase-1b-2a-trial-of-auxora-in-patients-with-group-4-pulmonary-hypertension-cteph.html",
+   "t": "CALC",
+   "name": "Auxora (zegocractin; CM4620) IV Phase 1b/2a CMZ-103 initial data",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "89d881619575b03439bc4fbd1b3fd1f0c9e08f3b",
+   "ts": "2026-12-25 10:15 ET",
+   "id": "readout_calc_2027-12-31",
+   "field": "source_url",
+   "old": "https://finviz.com/news/429572/calcimedica-to-initiate-a-poc-phase-1b2a-trial-of-auxora-in-patients-with-group-4-pulmonary-hypertension-cteph",
+   "new": "https://www.globenewswire.com/news-release/2026/12/03/3414583/0/en/calcimedica-to-initiate-a-poc-phase-1b-2a-trial-of-auxora-in-patients-with-group-4-pulmonary-hypertension-cteph.html",
+   "t": "CALC",
+   "name": "Auxora (zegocractin; CM4620) IV Phase 1b/2a CMZ-103 initial data",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "89d881619575b03439bc4fbd1b3fd1f0c9e08f3b",
+   "ts": "2026-12-25 10:15 ET",
+   "id": "readout_dnli_2027-03-31",
+   "field": "source_url",
+   "old": "https://www.sec.gov/Archives/edgar/data/0001714899/000171489926000123/ex9912026pressrelease12726.htm",
+   "new": "https://www.globenewswire.com/news-release/2026/11/03/3394747/0/en/denali-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+   "t": "DNLI",
+   "name": "Zafinofusp alfa (ETV:SGSH) Phase 1/2 additional data at a medical congress",
    "st_was": "Guided",
    "st_now": "Guided"
   }
