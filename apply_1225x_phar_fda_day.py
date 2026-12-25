@@ -10,8 +10,8 @@ letter only where tests/test_decision_citations_match.py's CRL_DATED_BY_APPROVAL
 does), and the page's own paragraph still said it "gives no FDA action day and no early or late margin", which
 tests/test_decision_timing_current.py rejects once the Verified line has both days. This sets the archive record,
 names the letter in CRL_DATED_BY_APPROVAL, rewrites the key-facts row, the h1 and that sentence, and gives the
-day on /crl/2026, /crl/2026/february and the February 2 day page (the rebuild adds it to the January 30
-day page). The rebuild's
+day on /crl/2026, /crl/2026/february and the February 2 day page, where it stays listed (as Aquestive's
+Jan 30 letter does), not on the January 30 day page. The rebuild's
 injectors (inject_fda_action_record, rewrite_decision_snippets, fix_decision_h1_action_date) then state the day.
 Goal date January 31, 2026 is Pharming's own disclosure (October 1, 2025 release), so the FDA acted 1 day early.
 The page made no false claim (it said the day was not found), so no /corrections entry. Idempotent.
