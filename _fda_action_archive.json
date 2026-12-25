@@ -2194,6 +2194,15 @@
    "leniolisib"
   ]
  },
+ "PHRRF-2025-08-11": {
+  "basis": "OMW 2026-12-25: Drugs@FDA read (ANDA 217858 ORIG-1, approval 08/07/2025; no letter posted; the sponsor's release says August 8, 2025)",
+  "checked": "2026-12-25",
+  "date": "2025-08-07",
+  "name": "Ketamine hydrochloride injection, EQ 10 mg base/mL (ANDA)",
+  "oc": "Approved",
+  "record": "ANDA 217858",
+  "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217858"
+ },
  "PTCT-2025-07-28": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
