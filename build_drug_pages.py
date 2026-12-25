@@ -766,6 +766,7 @@ def main():
         _fa = (_r.get("_d") or {}).get("fda_action_date")
         if _fa:
             FAD.setdefault((str(_r.get("t") or "").upper(), _r["d"]), _fa)
+    FAD_ALL = FAD
     drugs = {}
     rejected = []
     for r in rows + arch_rows + manual_rows + same_day_rows:
@@ -922,6 +923,12 @@ def main():
     for slug, d in sorted(drugs.items()):
         name = d["name"]
         rs = sorted(d["rows"], key=lambda r: r.get("d") or "")
+        # 2026-12-25 (OMW): a same-day row (DECNUPAZ, on the LINZESS page ABBV-2026-05-27) shares its page key with
+        # the page's own decision, so every (ticker, day) lookup below would date it by LINZESS's May 21 FDA action.
+        # On its own drug page the key carries the same-day decision's FDA day instead.
+        _sdr = {(str(r.get("t") or "").upper(), r.get("d")): r["_d"]["fda_action_date"]
+                for r in rs if (r.get("_d") or {}).get("same_day_anchor") and (r.get("_d") or {}).get("fda_action_date")}
+        FAD = {**FAD_ALL, **_sdr} if _sdr else FAD_ALL
         tks = sorted({str(r.get("t") or "").upper() for r in rs if r.get("t")})
         # 2026-12-20 (OMW): sponsor of the FDA application (the company with PDUFA rows) first, then alphabetical as before.
         # Alphabetical order put a partner ahead of the sponsor: /drug/jemperli read "For AnaptysBio" over GSK's Oct 19,
@@ -1012,6 +1019,8 @@ def main():
             # were shown as "Readout, Approved" linking /fda-decision/LLY-2026-12-11, a different drug's decision.
             _fda_row = typ.upper() in ("PDUFA", "FDA ACTION", "FDA DECISION")
             outcome = arch.get((tk, day), "") if _fda_row else ""
+            if (r.get("_d") or {}).get("same_day_anchor"):
+                outcome = r.get("oc") or ""   # the second decision's own outcome, not the page's
             decided = str(r.get("st") or "").lower() == "decided"
             if decided and not outcome:
                 outcome = "decided"
