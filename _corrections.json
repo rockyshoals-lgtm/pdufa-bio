@@ -2968,6 +2968,13 @@
    "was": "Cardiff Oncology's CRDF-004 trial of onvansertib in first-line RAS-mutated colorectal cancer (NCT06106308), whose registry primary completion is Apr 16, 2027, was marked “Results released Jun 2, 2026”, and the onvansertib page and /readouts listed it as reported on that day.",
    "now": "Interim data released Jun 2, 2026: Cardiff's ASCO release reports data from “the ongoing Phase 2 trial (Data cut: March 18, 2026)”. The trial's April 2027 window is still open.",
    "source": "Cardiff Oncology press release, Jun 2, 2026 (GlobeNewswire; BioSpace copy): https://www.biospace.com/press-releases/cardiff-oncology-announces-presentation-of-positive-results-from-its-randomized-controlled-phase-2-trial-of-onvansertib-in-first-line-ras-mutated-mcrc-at-the-2026-asco-annual-meeting; ClinicalTrials.gov NCT06106308"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/drug/voyxact",
+   "was": "The page said “No FDA decision for VOYXACT (sibeprenlimab-szsi) is in pdufa.bio's decision archive, which begins in Jan 2025”, and listed only the April 6, 2027 goal date for traditional approval.",
+   "now": "The FDA granted VOYXACT accelerated approval on November 25, 2025, to reduce proteinuria in adults with primary IgA nephropathy at risk for disease progression. The decision is in the archive at /fda-decision/OTSKY-2025-11-25; the April 6, 2027 goal date is for Otsuka's traditional-approval application.",
+   "source": "FDA, Nov 25, 2025: https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-treatment-primary-immunoglobulin-nephropathy; Drugs@FDA BLA 761434 letter: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761434Orig1s000ltr.pdf; Otsuka release, Nov 25, 2025: https://www.otsuka-us.com/news/otsuka-receives-fda-accelerated-approval-voyxactr-sibeprenlimab-szsi-reduction-proteinuria"
   }
  ],
  "legacy": [
