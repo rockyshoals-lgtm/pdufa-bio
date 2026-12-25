@@ -4344,19 +4344,21 @@
   "tier": "Large (>$10B)"
  },
  "BMRN|2026-12-11": {
-  "accession": null,
+  "accession": "0001048477-26-000023",
   "cik": 1048477,
-  "classes": null,
+  "classes": [
+   "common (one count)"
+  ],
   "eve_date": "2026-12-10",
-  "eve_price": null,
-  "form": null,
-  "mcap": null,
-  "price_source": null,
-  "reason": "no as-traded close on file",
-  "shares": null,
-  "shares_asof": null,
-  "status": "unmeasured",
-  "tier": null
+  "eve_price": 66.62,
+  "form": "10-Q",
+  "mcap": 12903943179,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
+  "reason": "",
+  "shares": 193694734,
+  "shares_asof": "2026-10-26",
+  "status": "measured",
+  "tier": "Large (>$10B)"
  },
  "BMY|2020-03-11": {
   "accession": "0000014272-20-000082",
@@ -5132,10 +5134,10 @@
   "accession": null,
   "classes": null,
   "eve_date": "2026-12-17",
-  "eve_price": null,
+  "eve_price": 71.9,
   "form": null,
   "mcap": null,
-  "price_source": null,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
   "reason": "foreign filer / ADR",
   "shares": null,
   "shares_asof": null,
@@ -6943,19 +6945,21 @@
   "tier": "Large (>$10B)"
  },
  "GILD|2026-12-21": {
-  "accession": null,
+  "accession": "0000882095-26-000039",
   "cik": 882095,
-  "classes": null,
+  "classes": [
+   "common (one count)"
+  ],
   "eve_date": "2026-12-18",
-  "eve_price": null,
-  "form": null,
-  "mcap": null,
-  "price_source": null,
-  "reason": "no as-traded close on file",
-  "shares": null,
-  "shares_asof": null,
-  "status": "unmeasured",
-  "tier": null
+  "eve_price": 156.56,
+  "form": "10-Q",
+  "mcap": 194187413408,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
+  "reason": "",
+  "shares": 1240338614,
+  "shares_asof": "2026-10-23",
+  "status": "measured",
+  "tier": "Large (>$10B)"
  },
  "GKOS|2023-12-14": {
   "accession": null,
@@ -7949,10 +7953,10 @@
   "accession": null,
   "classes": null,
   "eve_date": "2026-12-17",
-  "eve_price": null,
+  "eve_price": 3.15,
   "form": null,
   "mcap": null,
-  "price_source": null,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
   "reason": "foreign filer / ADR",
   "shares": null,
   "shares_asof": null,
@@ -9756,19 +9760,21 @@
   "tier": "Large (>$10B)"
  },
  "JNJ|2026-12-10": {
-  "accession": null,
+  "accession": "0000200406-26-000197",
   "cik": 200406,
-  "classes": null,
+  "classes": [
+   "common (one count)"
+  ],
   "eve_date": "2026-12-09",
-  "eve_price": null,
-  "form": null,
-  "mcap": null,
-  "price_source": null,
-  "reason": "no as-traded close on file",
-  "shares": null,
-  "shares_asof": null,
-  "status": "unmeasured",
-  "tier": null
+  "eve_price": 266.58,
+  "form": "10-Q",
+  "mcap": 641740770710,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
+  "reason": "",
+  "shares": 2407310266,
+  "shares_asof": "2026-10-15",
+  "status": "measured",
+  "tier": "Large (>$10B)"
  },
  "KALA|2020-10-27": {
   "accession": null,
@@ -10732,19 +10738,21 @@
   "tier": "Large (>$10B)"
  },
  "LLY|2026-12-11": {
-  "accession": null,
+  "accession": "0000059478-26-000108",
   "cik": 59478,
-  "classes": null,
+  "classes": [
+   "common (one count)"
+  ],
   "eve_date": "2026-12-10",
-  "eve_price": null,
-  "form": null,
-  "mcap": null,
-  "price_source": null,
-  "reason": "no as-traded close on file",
-  "shares": null,
-  "shares_asof": null,
-  "status": "unmeasured",
-  "tier": null
+  "eve_price": 1369.98,
+  "form": "10-Q",
+  "mcap": 1288801877569,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
+  "reason": "",
+  "shares": 940745031,
+  "shares_asof": "2026-10-26",
+  "status": "measured",
+  "tier": "Large (>$10B)"
  },
  "LNTH|2021-05-27": {
   "accession": null,
@@ -11203,19 +11211,21 @@
   "tier": null
  },
  "MLYS|2026-12-18": {
-  "accession": null,
+  "accession": "0001933414-26-000144",
   "cik": 1933414,
-  "classes": null,
+  "classes": [
+   "common (one count)"
+  ],
   "eve_date": "2026-12-17",
-  "eve_price": null,
-  "form": null,
-  "mcap": null,
-  "price_source": null,
-  "reason": "no as-traded close on file",
-  "shares": null,
-  "shares_asof": null,
-  "status": "unmeasured",
-  "tier": null
+  "eve_price": 13.43,
+  "form": "10-Q",
+  "mcap": 1189321813,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
+  "reason": "",
+  "shares": 88557097,
+  "shares_asof": "2026-10-29",
+  "status": "measured",
+  "tier": "Small ($300M-$2B)"
  },
  "MNKD|2021-10-15": {
   "accession": "0001564590-21-043433",
@@ -12837,10 +12847,10 @@
   "cik": 353278,
   "classes": null,
   "eve_date": "2026-12-16",
-  "eve_price": null,
+  "eve_price": 39.61,
   "form": null,
   "mcap": null,
-  "price_source": null,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
   "reason": "foreign filer / ADR",
   "shares": null,
   "shares_asof": null,
@@ -13257,10 +13267,10 @@
   "cik": 1114448,
   "classes": null,
   "eve_date": "2026-12-14",
-  "eve_price": null,
+  "eve_price": 149.52,
   "form": null,
   "mcap": null,
-  "price_source": null,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
   "reason": "foreign filer / ADR",
   "shares": null,
   "shares_asof": null,
@@ -14559,19 +14569,21 @@
   "tier": null
  },
  "PRAX|2026-12-15": {
-  "accession": null,
+  "accession": "0001689548-26-000089",
   "cik": 1689548,
-  "classes": null,
+  "classes": [
+   "common (one count)"
+  ],
   "eve_date": "2026-12-14",
-  "eve_price": null,
-  "form": null,
-  "mcap": null,
-  "price_source": null,
-  "reason": "no as-traded close on file",
-  "shares": null,
-  "shares_asof": null,
-  "status": "unmeasured",
-  "tier": null
+  "eve_price": 363.1,
+  "form": "10-Q",
+  "mcap": 10149208894,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
+  "reason": "",
+  "shares": 27951553,
+  "shares_asof": "2026-11-04",
+  "status": "measured",
+  "tier": "Large (>$10B)"
  },
  "PRTC|2024-09-27": {
   "accession": null,
@@ -17272,10 +17284,10 @@
   "cik": 1395064,
   "classes": null,
   "eve_date": "2026-12-18",
-  "eve_price": null,
+  "eve_price": 20.92,
   "form": null,
   "mcap": null,
-  "price_source": null,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
   "reason": "foreign filer / ADR",
   "shares": null,
   "shares_asof": null,
@@ -18089,19 +18101,21 @@
   "tier": "Small ($300M-$2B)"
  },
  "VNDA|2026-12-11": {
-  "accession": null,
+  "accession": "0001347178-26-000002",
   "cik": 1347178,
-  "classes": null,
+  "classes": [
+   "common (one count)"
+  ],
   "eve_date": "2026-12-10",
-  "eve_price": null,
-  "form": null,
-  "mcap": null,
-  "price_source": null,
-  "reason": "no as-traded close on file",
-  "shares": null,
-  "shares_asof": null,
-  "status": "unmeasured",
-  "tier": null
+  "eve_price": 5.62,
+  "form": "10-Q",
+  "mcap": 339839641,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
+  "reason": "",
+  "shares": 60469687,
+  "shares_asof": "2026-10-22",
+  "status": "measured",
+  "tier": "Small ($300M-$2B)"
  },
  "VRCA|2020-07-13": {
   "accession": "0001564590-20-022364",
@@ -18449,19 +18463,21 @@
   "tier": "Large (>$10B)"
  },
  "VTRS|2026-12-22": {
-  "accession": null,
+  "accession": "0001792044-26-000057",
   "cik": 1792044,
-  "classes": null,
+  "classes": [
+   "common (one count)"
+  ],
   "eve_date": "2026-12-21",
-  "eve_price": null,
-  "form": null,
-  "mcap": null,
-  "price_source": null,
-  "reason": "no as-traded close on file",
-  "shares": null,
-  "shares_asof": null,
-  "status": "unmeasured",
-  "tier": null
+  "eve_price": 19.59,
+  "form": "10-Q",
+  "mcap": 22459048141,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
+  "reason": "",
+  "shares": 1146454729,
+  "shares_asof": "2026-11-02",
+  "status": "measured",
+  "tier": "Large (>$10B)"
  },
  "VYNE|2020-05-29": {
   "accession": null,
