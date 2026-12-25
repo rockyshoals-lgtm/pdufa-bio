@@ -182,6 +182,16 @@ def build(e, px, write=True):
                         f'https://www.pdufa.bio/fda-decision/{tk}-{d}')
     head = re.sub(r'(<meta property="og:title" content=")[^"]*(")',
                   lambda m: m.group(1) + f'{tk} FDA Decision: {e["drug"]} — {otxt}' + m.group(2), head)
+    # 2026-12-25 (OMW live check): the template's og:description and its TITLEDRUG drug-page key carried VERA's
+    # facts onto five new pages (SGIOY-2026-06-01, UCBJY-2025-11-04, ALVO-2026-12-03, ALVO-2026-12-04, RDY-2026-12-04
+    # all shared "Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026"). The page's own description
+    # stands in until rewrite_decision_snippets.py writes its snippet; the drug-page key is the page's own drug.
+    head = re.sub(r"<!--TITLEDRUG:.*?-->", f"<!--TITLEDRUG:{e['drug'].replace('--', '&#45;&#45;')}-->", head)
+    _own = re.search(r'<meta name="description" content="([^"]*)"', head)
+    for _m in ("og:description", "twitter:description"):
+        _at = "property" if _m.startswith("og:") else "name"
+        head = re.sub(r'(<meta ' + _at + r'="' + _m + r'" content=")[^"]*("+)',
+                      lambda m: m.group(1) + (_own.group(1) if _own else "") + '"', head)
 
     body = [head]
     body.append(f'<div class="bc"><a href="/">Home</a> &rsaquo; <a href="/decisions">Decisions</a> '

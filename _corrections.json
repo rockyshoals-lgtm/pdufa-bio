@@ -3031,6 +3031,41 @@
    "was": "AbbVie's May 27, 2026 decision page (LINZESS, approved by the FDA May 21 and announced May 27) listed only LINZESS; DECNUPAZ, a novel approval the FDA made on May 27, 2026, was missing from the archive.",
    "now": "The FDA approved DECNUPAZ (pivekimab sunirine-pvzy) on May 27, 2026 (BLA 761460) for BPDCN. It is shown on the same page, under Also decided this day, because the archive keeps one page and one share move per company per day. It is counted in the approvals ledger, the FDA approval letters page, the /decisions line for that day and its own drug page (/drug/decnupaz). It is not in counts built from the dataset (approval rate, approvals by company, decision timing), and the /decisions count for 2026 is unchanged (one page for the day).",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761460Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/SGIOY-2026-06-01",
+   "was": "The page's link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\".",
+   "now": "The link preview describes this page's own decision (XOCOVA). The visible page was correct throughout; the page builder no longer copies that description.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220442Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/UCBJY-2025-11-04",
+   "was": "The page's link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\".",
+   "now": "The link preview describes this page's own decision (KYGEVVI). The visible page was correct throughout; the page builder no longer copies that description.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/ALVO-2026-12-03",
+   "was": "The page's link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\".",
+   "now": "The link preview describes this page's own decision (AVT06 (JYELEI)). The visible page was correct throughout; the page builder no longer copies that description.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/ALVO-2026-12-04",
+   "was": "The page's link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\".",
+   "now": "The link preview describes this page's own decision (AVT05 (GOMOSDI)). The visible page was correct throughout; the page builder no longer copies that description.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761462Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/RDY-2026-12-04",
+   "was": "The page's link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\".",
+   "now": "The link preview describes this page's own decision (AVT03 (SYBDENSI and FIDONCY)). The visible page was correct throughout; the page builder no longer copies that description.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf"
   }
  ],
  "legacy": [
