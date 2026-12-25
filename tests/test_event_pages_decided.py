@@ -30,6 +30,11 @@ def test_decided_event_pages_carry_banner():
     decided = [r for r in rows if r.get("type") == "PDUFA"
                and str(r.get("st", "")).lower() == "decided" and r.get("dcd")]
     assert decided, "no decided PDUFA rows in dataset -- dataset parse broken?"
+    # 2026-12-25 (CAMRF CAM2029 resubmission): a page that a PENDING row links is that row's event and must
+    # NOT carry a decision banner (mark_event_pages_decided.py's rule). /pdufa/CAMRF-cam2029-acromegaly-resub
+    # shares name tokens with the Dec 18, 2026 CRL of the application it answers; that CRL is not its outcome.
+    pending_urls = {str(r.get("url") or "") for r in rows if r.get("type") == "PDUFA"
+                    and str(r.get("st", "")).lower() not in ("decided", "withdrawn")}
 
     bad = []
     for p in sorted(glob.glob(os.path.join(SITE, "pdufa", "*", "index.html"))):
@@ -40,6 +45,10 @@ def test_decided_event_pages_carry_banner():
         tk, drug_part = m.group(1), (m.group(2) or "").replace("-", " ")
         tk_cands = [r for r in decided if str(r.get("t", "")).upper() == tk]
         doc = io.open(p, encoding="utf-8", errors="replace").read()
+        if f"/pdufa/{slug}" in pending_urls:
+            if "<!--DECBAN:BEGIN-->" in doc:
+                bad.append(f"/pdufa/{slug} (a pending row links this page, but it carries a decision banner)")
+            continue
         if drug_part:
             cands = [r for r in tk_cands if toks(drug_part) & toks(r.get("name"))]
             if not cands and tk_cands:
