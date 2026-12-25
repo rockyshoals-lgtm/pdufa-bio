@@ -1403,6 +1403,15 @@
   "record": "NDA 209500 S-016",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209500Orig1s016ltr.pdf"
  },
+ "JNJ-2025-11-07": {
+  "basis": "OMW 2026-12-25: FDA letter read (electronic signature 11/06/2025 12:50 PM)",
+  "checked": "2026-12-24",
+  "date": "2025-11-06",
+  "name": "DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), high-risk smoldering multiple myeloma",
+  "oc": "Approved",
+  "record": "BLA 761145 S-029",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761145Orig1s029ltr.pdf"
+ },
  "JNJ-2025-12-15": {
   "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
   "checked": "2026-12-24",
