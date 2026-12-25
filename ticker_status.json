@@ -65,5 +65,21 @@
     "url": "https://www.sec.gov/Archives/edgar/data/0001620463/000119312526507407/lona-ex99_1.htm"
    }
   ]
+ },
+ "KPTI": {
+  "items": [
+   {
+    "date": "2026-12-02",
+    "text": "Karyopharm reported that trading of its common stock was suspended on the Nasdaq Global Select Market on November 11, 2026 and that the stock began trading on The Pink Limited Market under the symbol KPTIQ; Nasdaq had not yet filed the Form 25 that completes the delisting.",
+    "label": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526487276/d33471d8k.htm"
+   },
+   {
+    "date": "2026-11-02",
+    "text": "Karyopharm filed voluntary petitions under Chapter 11 of the U.S. Bankruptcy Code in the U.S. Bankruptcy Court for the Southern District of Texas, with a restructuring support agreement with its lenders and noteholders that provides for a merger between Ayrmid Ltd. and a reorganized Karyopharm. The filing states that holders of the company's common stock and convertible preferred stock will not receive any payment under the prepackaged plan.",
+    "label": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526442822/d87273d8k.htm"
+   }
+  ]
  }
 }

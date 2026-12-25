@@ -198,6 +198,10 @@ def name_of(L):
 def apps_short(L):
     """The first application number, and how many more: never cut inside a number."""
     a = [x.strip() for x in L["app_txt"].split(",") if x.strip()] if L["app_txt"] else []
+    # 2026-12-25 (OMW letter-page sample): openFDA lists "BLA 761215, BLA 761215/Original 2" for a letter on Original 2
+    # alone, and the title said "BLA 761215 and 1 more". A bare number listed beside a part of the same application
+    # ("/Original 2", "/S-05") is that part, not a second application, so it is not counted again.
+    a = [x for x in a if not ("/" not in x and any(y.startswith(x + "/") for y in a))] or a
     if not a:
         return "an application the release does not give"
     return a[0] + (f" and {len(a) - 1} more" if len(a) > 1 else "")

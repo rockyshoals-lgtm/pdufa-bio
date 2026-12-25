@@ -403,6 +403,15 @@ export default [
     "results_first_submitted": null,
     "checked": "2026-12-24",
     "source_url": "https://clinicaltrials.gov/study/NCT05747794"
+   },
+   "resolution": {
+    "state": "company_stopped",
+    "date": "2026-06-30",
+    "url": "https://clinicaltrials.gov/study/NCT05747794",
+    "quote": "Sponsor Decision",
+    "basis": "read 2026-12-25: ClinicalTrials.gov lists NCT05747794 (AIPAC-003) as Terminated, why stopped \"Sponsor Decision\", primary completion 2026-04-30 (actual), study completion 2026-06-30, no results posted; Immutep's quarterly activities report of October 29, 2026 says the trial closed effective 30 June 2026",
+    "checked": "2026-12-25",
+    "reviewed": "2026-12-25"
    }
   },
   "dm": "2026-04"
@@ -1495,7 +1504,7 @@ export default [
  {
   "id": "pdufa_azn_2026-06-30",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-06-30",
   "dp": "month",
   "name": "Truqap - (CAPItello-281)",
@@ -5963,7 +5972,10 @@ export default [
   "ua": "2026-12-24T10:43:29Z",
   "url": "/pdufa/UNCY-olc",
   "_d": {
-   "prior_crl": {"date": "2026-06-29", "page": "/fda-decision/UNCY-2026-06-30"},
+   "prior_crl": {
+    "date": "2026-06-29",
+    "page": "/fda-decision/UNCY-2026-06-30"
+   },
    "indication": "Hyperphosphatemia in patients with chronic kidney disease on dialysis (Class 2 resubmission after the June 29, 2026 CRL)",
    "event_slug": "UNCY-olc",
    "source": "Unicycive press release 2026-10-21 (NDA resubmission accepted)",
@@ -7124,7 +7136,7 @@ export default [
   "ua": "2026-08-03T01:55:49Z",
   "_d": {
    "nct_id": null,
-   "indication": null,
+   "indication": "Duchenne muscular dystrophy (DMD)",
    "market_cap_usd": null,
    "source": "company guidance (company release)",
    "guided_precision": "quarter",
@@ -9326,7 +9338,7 @@ export default [
     "updated": "2026-08-11",
     "ongoing": true
    },
-   "indication": null,
+   "indication": "ER+/HER2- metastatic breast cancer (second and third line)",
    "market_cap_usd": null,
    "source": "company guidance (company release)",
    "date_history": [
@@ -9352,7 +9364,8 @@ export default [
    "guided_form": "press release",
    "guided_filed": "2026-11-10",
    "guidance_text": "On track to announce top-line data from the pivotal Phase 3 OPERA-01 trial in the first quarter of 2027",
-   "red_team": "2026-11-18: stale-window check; source re-opened by an independent red-team pass. "
+   "red_team": "2026-11-18: stale-window check; source re-opened by an independent red-team pass. ",
+   "source_quote": "On track to announce top-line data from the pivotal Phase 3 OPERA-01 trial in the first quarter of 2027"
   },
   "dm": "2027-03"
  },
@@ -10386,7 +10399,17 @@ export default [
      "changed": "2026-11-10",
      "why": "ClinicalTrials.gov's primary-completion date for NCT06106308 is now 2027-04-16 (estimated; registry status active_not_recruiting, record updated 2026-11-09); the row's window moved from 2026-11 to 2027-04 on 2026-11-10. /readouts defines an estimated date as that registry window, so the row follows it."
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-06-02",
+    "headline": "Cardiff Oncology Announces Presentation of Positive Results from its Randomized, Controlled Phase 2 Trial of Onvansertib in First-Line RAS-Mutated mCRC at the 2026 ASCO Annual Meeting",
+    "url": "https://www.biospace.com/press-releases/cardiff-oncology-announces-presentation-of-positive-results-from-its-randomized-controlled-phase-2-trial-of-onvansertib-in-first-line-ras-mutated-mcrc-at-the-2026-asco-annual-meeting",
+    "quote": "confirmed objective response rate of 72.2% (13/18), compared with 42.1% (8/19) for FOLFIRI/bev alone",
+    "checked": "2026-12-25",
+    "reviewed": "2026-12-25",
+    "basis": "read by hand 2026-12-25: Cardiff Oncology release (GlobeNewswire, San Diego, June 2, 2026, no time printed; read on BioSpace's copy), which names NCT06106308 (CRDF-004); the release reports this trial and says \u201cconfirmed objective response rate of 72.2% (13/18), compared with 42.1% (8/19) for FOLFIRI/bev alone\u201d"
+   }
   },
   "dm": "2027-04"
  },
@@ -11697,7 +11720,10 @@ export default [
   "url": "/pdufa/CORT-relacorilant",
   "ua": "2026-12-24T10:43:29Z",
   "_d": {
-   "prior_crl": {"date": "2025-12-30", "page": "/fda-decision/CORT-2025-12-31"},
+   "prior_crl": {
+    "date": "2025-12-30",
+    "page": "/fda-decision/CORT-2025-12-31"
+   },
    "nct_id": {
     "nct": "NCT06108219"
    },
@@ -12217,7 +12243,7 @@ export default [
  {
   "id": "pdufa_azn_2026-12-31",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "Alexion, AstraZeneca Rare Disease",
   "d": "2026-12-31",
   "dp": "month",
   "name": "Ultomiris (ravulizumab) - IgA nephropathy",
@@ -14647,7 +14673,10 @@ export default [
   "ua": "2026-12-24T10:43:29Z",
   "url": "/pdufa/AQST-anaphylm",
   "_d": {
-   "prior_crl": {"date": "2026-01-30", "page": "/fda-decision/AQST-2026-02-02"},
+   "prior_crl": {
+    "date": "2026-01-30",
+    "page": "/fda-decision/AQST-2026-02-02"
+   },
    "indication": "Anaphylaxis (Class 2 resubmission after the January 30, 2026 CRL)",
    "event_slug": "AQST-anaphylm",
    "source": "Aquestive 8-K 2026-10-15 (EX-99.1, resubmission accepted)",
@@ -22145,7 +22174,7 @@ export default [
   "ua": "2026-11-17T19:57:31Z",
   "_d": {
    "nct_id": null,
-   "indication": null,
+   "indication": "Sleep-deprived healthy volunteers (Phase 1b)",
    "market_cap_usd": null,
    "program": "BP-205 (orexin-2 agonist)",
    "trial": "Phase 1b",
@@ -22598,7 +22627,17 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-12)"
     }
    ],
-   "ta_basis": "Company release: indication stated as Propionic acidemia"
+   "ta_basis": "Company release: indication stated as Propionic acidemia",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-12-24",
+    "headline": "Moderna and Recordati Announce Positive Results from Pivotal Study of mRNA-3927 in Propionic Acidemia",
+    "url": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html",
+    "quote": "mRNA-3927 demonstrated statistically significant and clinically meaningful reductions",
+    "checked": "2026-12-25",
+    "reviewed": "2026-12-25",
+    "basis": "read by hand 2026-12-25: GlobeNewswire, December 24, 2026, 11:12 ET; the release reports this trial and says \u201cmRNA-3927 demonstrated statistically significant and clinically meaningful reductions\u201d"
+   }
   }
  },
  {
@@ -23103,8 +23142,8 @@ export default [
    "guided_form": "press release",
    "guided_filed": "2026-11-03",
    "guidance_text": "Denali plans to present additional data from the Phase 1/2 study at a medical congress in the first quarter of 2027.",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/03/3394747/0/en/denali-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001714899/000171489926000123/ex9912026pressrelease12726.htm",
+   "source": "Denali Therapeutics 8-K, December 7, 2026 (EX-99.1)",
    "readout_described": "Phase 1/2 additional data at a medical congress",
    "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Verbatim on Denali 2026-11-03 under zafinofusp alfa (MPS IIIA). Congress unnamed but the company gives a dated window (Q1 2027) for the data, so kept per rule 2.",
    "date_history": [
@@ -23113,7 +23152,8 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-03)"
     }
    ],
-   "ta_basis": "Company release: indication stated as Sanfilippo syndrome type A (MPS IIIA)"
+   "ta_basis": "Company release: indication stated as Sanfilippo syndrome type A (MPS IIIA)",
+   "source_quote": "Detailed results from the study will be presented at WORLD Symposium \u2122 2027, held Jan. 31-Feb. 4 in San Diego, California."
   },
   "dm": "2027-03"
  },
@@ -24113,7 +24153,7 @@ export default [
   "company": "Ultragenyx Pharmaceutical Inc.",
   "d": "2027-06-30",
   "dp": "year",
-  "name": "DTX301 (avalotcagene ontaparvovec) Enh3ance (Phase 3) Phase 3 data",
+  "name": "DTX301 (avalotcagene ontaparvovec) Enh3ance (Phase 3) second primary endpoint data (ammonia scavenger and dietary management reduction)",
   "type": "Readout",
   "ta": "Rare disease",
   "cap": "",
@@ -24142,7 +24182,8 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-03)"
     }
    ],
-   "ta_basis": "Company release: indication stated as ornithine transcarbamylase (OTC) deficiency"
+   "ta_basis": "Company release: indication stated as ornithine transcarbamylase (OTC) deficiency",
+   "source_quote": "to evaluate the second primary endpoint of the reduction in the use of ammonia scavengers and dietary management. ... Data are expected in the first half of 2027."
   }
  },
  {
@@ -25402,6 +25443,7 @@ export default [
   "ua": "2026-12-24T10:43:29Z",
   "url": "/pdufa/KPTI-xpovio-myelofibrosis",
   "_d": {
+   "listing": "The Pink Limited Market: KPTIQ (Karyopharm 8-K, Dec 2, 2026); Nasdaq: KPTI suspended Nov 11, 2026",
    "indication": "Myelofibrosis, in combination with ruxolitinib",
    "event_slug": "KPTI-xpovio-myelofibrosis",
    "application": "sNDA",
@@ -30314,8 +30356,8 @@ export default [
   "id": "readout_tecx_2027-01-31",
   "t": "TECX",
   "company": "Tectonic Therapeutic, Inc.",
-  "d": "2027-01-31",
-  "dp": "year",
+  "d": "2027-01-15",
+  "dp": "month",
   "name": "TX45 Phase 2 APEX Phase 2 topline",
   "type": "Readout",
   "ta": "Respiratory",
@@ -30343,6 +30385,11 @@ export default [
     {
      "date": "2027-01-31",
      "note": "created 2026-11-25 from the company's own statement (8-K 2026-11-05)"
+    },
+    {
+     "date": "2027-01-15",
+     "changed": "2026-12-25",
+     "why": "Tectonic's 8-K of Nov 5, 2026: \u201cTopline results are expected by the end of January 2027.\u201d The row was labelled year precision; it is a January 2027 window, same last day."
     }
    ],
    "ta_basis": "Company release: indication stated as Pulmonary hypertension with HFpEF (PH-HFpEF)"
@@ -38502,7 +38549,7 @@ export default [
   "ua": "2026-11-26T23:43:23Z",
   "_d": {
    "nct_id": null,
-   "indication": "preserve muscle and improve body composition (no disease indication stated in release)",
+   "indication": "Adults with overweight and obesity",
    "market_cap_usd": null,
    "program": "IBIO-600 (long-acting anti-myostatin antibody)",
    "trial": "First-in-human Phase 1 trial, single ascending dose (SAD) portion",
@@ -39038,7 +39085,17 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (SEC 8-K EX-99.1 (Q3 2026 results) 2026-11-03)"
     }
    ],
-   "ta_basis": "Sponsor SEC filing: indication stated as Duchenne muscular dystrophy (DMD)"
+   "ta_basis": "Sponsor SEC filing: indication stated as Duchenne muscular dystrophy (DMD)",
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-11-05",
+    "headline": "Precision BioSciences Announces Positive DSMB Safety Review Supporting Additional PBGENE-DMD Dosing in Phase 1/2 FUNCTION-DMD Study",
+    "url": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex993dmddsmbsafetyreview11.htm",
+    "quote": "No serious adverse events or adverse events of special interest were reported in the first patient through week eight.",
+    "checked": "2026-12-25",
+    "reviewed": "2026-12-25",
+    "basis": "read by hand 2026-12-25: Precision BioSciences release (8-K exhibit 99.3), Durham, N.C., November 5, 2026 (no time printed); the release reports this trial and says \u201cNo serious adverse events or adverse events of special interest were reported in the first patient through week eight.\u201d"
+   }
   }
  },
  {
@@ -40932,7 +40989,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "datopotamab deruxtecan (Datroway) + durvalumab + carboplatin Phase 3 AVANZAR data readout",
@@ -40971,7 +41028,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30-datopotama",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "datopotamab deruxtecan (Datroway) + pembrolizumab Phase 3 TROPION-Lung07 data readout",
@@ -41010,7 +41067,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30-datopotama-2",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "datopotamab deruxtecan (Datroway) + pembrolizumab Phase 3 TROPION-Lung08 data readout",
@@ -41022,7 +41079,7 @@ export default [
   "ua": "2026-11-27T02:56:55Z",
   "_d": {
    "nct_id": null,
-   "indication": "1L PD-L1 >=50% NSCLC",
+   "indication": "1L PD-L1 >=50% non-squamous NSCLC",
    "market_cap_usd": null,
    "program": "datopotamab deruxtecan (Datroway) + pembrolizumab",
    "trial": "Phase 3 TROPION-Lung08",
@@ -41049,7 +41106,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30-datopotama-3",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "datopotamab deruxtecan (Datroway) +/- osimertinib Phase 3 TROPION-Lung15 data readout",
@@ -41088,7 +41145,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30-trastuzuma",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "trastuzumab deruxtecan (Enhertu) monotherapy Phase 3 DESTINY-Breast09 (Enhertu\u2026",
@@ -41127,7 +41184,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30-sonesitatu",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "sonesitatug vedotin Phase 2 CLARITY-PanTumour01 data readout",
@@ -41166,7 +41223,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "datopotamab deruxtecan (Datroway) +/- durvalumab Phase 3 TROPION-Breast03 data readout",
@@ -41205,7 +41262,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-datopotama",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "datopotamab deruxtecan (Datroway) + durvalumab Phase 3 TROPION-Breast05 data readout",
@@ -41244,7 +41301,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-datopotama-2",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "datopotamab deruxtecan (Datroway) Phase 2 TROPION-PanTumor03 data readout",
@@ -41283,7 +41340,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-trastuzuma",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "trastuzumab deruxtecan (Enhertu) combinations Phase 1b/2 DESTINY-Gastric03 data readout",
@@ -41322,7 +41379,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-camizestra",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "camizestrant (Etcamah) Phase 3 CAMBRIA-1 data readout",
@@ -41361,7 +41418,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-durvalumab",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "durvalumab (Imfinzi) + chemoradiotherapy Phase 3 KUNLUN data readout",
@@ -41400,7 +41457,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-durvalumab-2",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "durvalumab (Imfinzi) + SBRT Phase 3 PACIFIC-4 data readout",
@@ -41439,7 +41496,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-capivasert",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "capivasertib (Truqap) + palbociclib + fulvestrant Phase 1b/3 CAPItello-292 data readout",
@@ -41478,7 +41535,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-puxitatug",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "puxitatug samrotecan (puxi-sam) Phase 3 Bluestar-Endometrial01 data readout",
@@ -41517,7 +41574,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-saruparib",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "saruparib Phase 3 EvoPAR-Prostate01 data readout",
@@ -41556,7 +41613,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-surovatami",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "surovatamig Phase 2 SOUNDTRACK-B data readout",
@@ -41595,7 +41652,7 @@ export default [
  {
   "id": "readout_azn_2027-12-31-saruparib-2",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-12-31",
   "dp": "year",
   "name": "saruparib Phase 1/2a PETRA data readout",
@@ -41634,7 +41691,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30-laroprovst",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "laroprovstat (AZD0780) and laroprovstat + rosuvastatin Phase 3 AZURE programme (first\u2026",
@@ -41672,7 +41729,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30-acalabruti",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "acalabrutinib (Calquence) + R-CHOP Phase 3 ESCALADE data readout",
@@ -51987,7 +52044,10 @@ export default [
   "ua": "2026-12-24T10:43:29Z",
   "url": "/pdufa/ATRA-tabelecleucel",
   "_d": {
-   "prior_crl": {"date": "2026-01-09", "page": "/fda-decision/ATRA-2026-01-12"},
+   "prior_crl": {
+    "date": "2026-01-09",
+    "page": "/fda-decision/ATRA-2026-01-12"
+   },
    "indication": "EBV+ post-transplant lymphoproliferative disease (EBV+ PTLD), ages 2+, after at least one prior therapy",
    "event_slug": "ATRA-tabelecleucel",
    "source": "Atara Q3 2026 results press release, 8-K Ex.99.1 filed 2026-11-10 (BLA resubmission accepted, Class 2)",
@@ -52507,7 +52567,7 @@ export default [
  {
   "id": "readout_azn_2026-12-13",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-13",
   "dp": "day",
   "name": "acalabrutinib (Calquence) + venetoclax Phase 3 MAJIC Interim results vs venetoclax +\u2026",
@@ -52553,7 +52613,7 @@ export default [
  {
   "id": "readout_azn_2026-12-13-acalabruti",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-13",
   "dp": "day",
   "name": "acalabrutinib (Calquence) + venetoclax \u00b1 obinutuzumab Phase 3 AMPLIFY 5-year follow-up\u2026",
@@ -52599,7 +52659,7 @@ export default [
  {
   "id": "readout_azn_2026-12-12",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-12",
   "dp": "day",
   "name": "acalabrutinib (Calquence) + R-miniCHOP Phase 3 ARCHED Formal interim safety analysis\u2026",
@@ -52643,7 +52703,7 @@ export default [
  {
   "id": "readout_azn_2026-12-12-surovatami",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-12",
   "dp": "day",
   "name": "surovatamig (AZD0486) \u00b1 rituximab Phase 3 SOUNDTRACK-F1 safety run-in + Phase I\u2026",
@@ -52687,7 +52747,7 @@ export default [
  {
   "id": "readout_azn_2026-12-14",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-14",
   "dp": "day",
   "name": "AZD0120 Phase 1 DURGA-2 First results, safety and preliminary efficacy (ASH 2026 oral\u2026",
@@ -52731,7 +52791,7 @@ export default [
  {
   "id": "readout_azn_2026-12-12-vemzatatug",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-12",
   "dp": "day",
   "name": "vemzatatug vedotin (AZD0305) Phase I/II study Safety and preliminary efficacy,\u2026",
@@ -52775,7 +52835,7 @@ export default [
  {
   "id": "readout_azn_2026-12-14-acalabruti",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-14",
   "dp": "day",
   "name": "acalabrutinib (Calquence) + rituximab Phase 2 CARAMEL Primary analysis (ASH 2026 oral\u2026",
@@ -52819,7 +52879,7 @@ export default [
  {
   "id": "readout_azn_2026-12-14-acalabruti-2",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-14",
   "dp": "day",
   "name": "acalabrutinib (Calquence) + venetoclax + rituximab Phase 2 TrAVeRse Updated results,\u2026",
@@ -52863,7 +52923,7 @@ export default [
  {
   "id": "readout_azn_2026-12-12-surovatami-2",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-12",
   "dp": "day",
   "name": "surovatamig Phase 1/2 SOUNDTRACK-E Safety and efficacy in R/R CLL/SLL (ASH 2026 oral #253)",
@@ -52907,7 +52967,7 @@ export default [
  {
   "id": "readout_azn_2026-12-14-surovatami",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-14",
   "dp": "day",
   "name": "surovatamig Phase 1 First-in-human study Phase I data supporting the recommended Phase\u2026",
@@ -53454,7 +53514,7 @@ export default [
  {
   "id": "pdufa_azn_2027-06-30_orpathys",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "quarter",
   "dm": "2027-06",
@@ -53493,7 +53553,7 @@ export default [
  {
   "id": "pdufa_azn_2027-06-30_sone-ve",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "quarter",
   "dm": "2027-06",
@@ -54271,7 +54331,10 @@ export default [
   "ua": "2026-12-24T00:01:48Z",
   "url": "/pdufa/BHVN-vyglxia-troriluzole-sca",
   "_d": {
-   "prior_crl": {"date": "2025-11-04", "page": "/fda-decision/BHVN-2025-11-04"},
+   "prior_crl": {
+    "date": "2025-11-04",
+    "page": "/fda-decision/BHVN-2025-11-04"
+   },
    "indication": "Spinocerebellar ataxia (SCA)",
    "event_slug": "BHVN-vyglxia-troriluzole-sca",
    "source": "Biohaven 8-K 2026-10-22 (NDA resubmission accepted)",
@@ -54394,7 +54457,7 @@ export default [
  {
   "id": "readout_azn_2026-12-22-lavender",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2026-12-22",
   "dp": "day",
   "name": "Saphnelo (anifrolumab) Phase III LAVENDER topline",
@@ -54413,7 +54476,7 @@ export default [
    "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
    "source": "company release",
    "readout_described": "topline / interim results",
-   "review": "AstraZeneca/Alexion reported this readout on 2026-12-22: \u201cSaphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus\u201d (AstraZeneca release, published 22 December 2026; no time printed). Per the company, the primary endpoint was \u201cthe proportion of patients treated with Saphnelo achieving CLASI-70 (a 70% or greater reduction from baseline in skin disease activity \u2026) at Week 24 compared with placebo\u201d.",
+   "review": "AstraZeneca reported this readout on 2026-12-22: \u201cSaphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus\u201d (AstraZeneca release, published 22 December 2026; no time printed). Per the company, the primary endpoint was \u201cthe proportion of patients treated with Saphnelo achieving CLASI-70 (a 70% or greater reduction from baseline in skin disease activity \u2026) at Week 24 compared with placebo\u201d.",
    "reported_source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
    "date_history": [
     {

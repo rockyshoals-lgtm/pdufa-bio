@@ -19,7 +19,9 @@ site rests on those tiers. This script measures them from SEC's free XBRL data i
     against a close of about $33). 2026-12-24: when px_fmp.json has no close for the eve, the same-convention closes
     saved in _chart_pxcache.json (FMP, for the charts) and then stock_runup_cache.json (Polygon) are read; a held
     ticker's FMP closes (_price_hold.json) are skipped. A row with no saved close is unmeasured ('no as-traded close
-    on file'). Each record names its price source;
+    on file'). 2026-12-25: a row decided on or after CSV_CLOSE_FROM with no saved close takes its own CSV eve_price,
+    which extend_runup_study.py wrote from Polygon's split-adjusted bars (the same convention; it matches the saved
+    closes on all 156 such rows that have one). Each record names its price source;
   * the count is as reported then, the close is split-adjusted to the day it was saved: a split ratio fact dated
     after the count, a jump of more than 3x / less than 1/3 between consecutive counts after it, or (with the saved
     closes) a change of more than SPLIT_JUMP between consecutive counts after the eve, leaves the row unmeasured
@@ -245,6 +247,16 @@ def _num(v):
         return None
 
 
+# 2026-12-25 (OMW): rows decided on or after CSV_CLOSE_FROM were appended by extend_runup_study.py, whose eve_price is
+# the eve-date close from Polygon's split-adjusted daily bars (no dividend adjustment), the same convention as the
+# saved closes. On all 156 such rows that also have a saved close, the two agree within 0.5% (153 FMP, 3 Polygon).
+# Where no saved close exists (the newest decisions, not yet in the saved series), that row's own eve_price is used
+# and named. The 2020-2025 research rows' eve_price is dividend-adjusted and is never used.
+CSV_CLOSE_FROM = "2026-02-22"
+PRICE_SOURCE_CSV = ("eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by "
+                    "extend_runup_study.py)")
+
+
 def _fmp_held(t, day):
     global _HOLD
     if _HOLD is None:
@@ -289,6 +301,8 @@ def measure(row, co, sec_title=""):
     rec = {"shares": None, "shares_asof": None, "classes": None, "form": None, "accession": None, "eve_date": eve,
            "eve_price": None, "price_source": None, "mcap": None, "tier": None, "status": "unmeasured", "reason": ""}
     price, src = saved_close_src(t, eve)
+    if not price and str(row.get("pdufa_date") or "") >= CSV_CLOSE_FROM:
+        price, src = _num(row.get("eve_price")), PRICE_SOURCE_CSV
     price = price or 0.0
     rec["eve_price"] = price or None
     rec["price_source"] = src if price else None

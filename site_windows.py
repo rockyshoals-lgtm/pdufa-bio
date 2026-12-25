@@ -95,6 +95,12 @@ def window_span(row):
     if y is None:
         return None, None
     if dp == "year":
+        # 2026-12-25 (OMW readout check): a readout guided for the first half ("first half of 2027", "1H27", "H1
+        # 2027", "mid-year 2027") is stored as year precision keyed on June 30, its last day, as every half and year
+        # readout is keyed; all 114 such rows on that day carry first-half wording. Its Event span ends there, not
+        # on December 31. (PDUFA rows keyed June 30 with year precision are unannounced resubmission windows: unchanged.)
+        if row.get("type") == "Readout" and str(row.get("d") or "")[5:10] == "06-30":
+            return f"{y}-01-01", f"{y}-06-30"
         return f"{y}-01-01", f"{y}-12-31"
     if dp == "quarter":
         q = (m - 1) // 3 + 1

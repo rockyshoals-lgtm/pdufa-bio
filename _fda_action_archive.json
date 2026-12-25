@@ -121,6 +121,15 @@
    "vitiligo"
   ]
  },
+ "ABEO-2025-04-29": {
+  "basis": "OMW 2026-12-25: FDA record read (CBER letter dated April 28, 2025)",
+  "checked": "2026-12-25",
+  "date": "2025-04-28",
+  "name": "ZEVASKYN (prademagene zamikeracel), recessive dystrophic epidermolysis bullosa wounds",
+  "oc": "Approved",
+  "record": "BL 125807/0",
+  "source_url": "https://www.fda.gov/media/186513/download"
+ },
  "ACAD-2025-12-12": {
   "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
   "checked": "2026-12-24",
@@ -131,12 +140,13 @@
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219884Orig1s000ltr.pdf"
  },
  "ADMA-2026-05-04": {
-  "checked": "2026-12-22",
-  "name": "ASCENIV (RI-002)",
-  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
-  "terms": [
-   "ASCENIV"
-  ]
+  "basis": "OMW 2026-12-25: FDA record read (CBER letter dated April 30, 2026)",
+  "checked": "2026-12-25",
+  "date": "2026-04-30",
+  "name": "ASCENIV, primary humoral immunodeficiency in patients aged 2 to 11",
+  "oc": "Approved",
+  "record": "BL 125590/190",
+  "source_url": "https://www.fda.gov/media/192278/download"
  },
  "AGIO-2025-12-23": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
@@ -305,13 +315,32 @@
    "evolocumab"
   ]
  },
+ "AMPH-2025-08-11": {
+  "basis": "OMW 2026-12-25: FDA record read (Drugs@FDA approval date 08/08/2025; no letter posted)",
+  "checked": "2026-12-25",
+  "date": "2025-08-08",
+  "name": "Iron sucrose injection (applicant International Medication Systems, an Amphastar subsidiary)",
+  "oc": "Approved",
+  "record": "ANDA 208977",
+  "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208977"
+ },
+ "AMPH-2025-12-15": {
+  "basis": "OMW 2026-12-25: FDA record read (Drugs@FDA approval date 12/12/2025; no letter posted)",
+  "checked": "2026-12-25",
+  "date": "2025-12-12",
+  "name": "Teriparatide injection 560 mcg/2.24 mL",
+  "oc": "Approved",
+  "record": "ANDA 213641",
+  "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213641"
+ },
  "AMPH-2026-02-24": {
-  "checked": "2026-12-22",
-  "name": "Ipratropium Bromide HFA Inhalation Aerosol",
-  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
-  "terms": [
-   "Ipratropium"
-  ]
+  "basis": "OMW 2026-12-25: FDA record read (Drugs@FDA approval date 02/23/2026)",
+  "checked": "2026-12-25",
+  "date": "2026-02-23",
+  "name": "Ipratropium bromide inhalation aerosol (applicant Armstrong Pharmaceuticals, an Amphastar subsidiary)",
+  "oc": "Approved",
+  "record": "ANDA 217953",
+  "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217953"
  },
  "AMPH-2026-02-26": {
   "basis": "red team 2026-11-26: openFDA's text of the FDA's Complete Response Letter, dated 2026-02-26",
@@ -321,6 +350,15 @@
   "oc": "CRL",
   "record": "BLA 761403 CRL",
   "source_url": "https://download.open.fda.gov/crl/CRL_BLA761403_20260226.pdf"
+ },
+ "AMRX-2025-01-23": {
+  "basis": "OMW 2026-12-25: FDA record read (Drugs@FDA approval date 01/10/2025; no letter posted)",
+  "checked": "2026-12-25",
+  "date": "2025-01-10",
+  "name": "Everolimus tablets for oral suspension",
+  "oc": "Approved",
+  "record": "ANDA 218863",
+  "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218863"
  },
  "AMRX-2025-04-02": {
   "basis": "red team 2026-11-26: openFDA's text of the FDA's Complete Response Letter, dated 2025-04-02",
@@ -360,6 +398,33 @@
   "terms": [
    "risperidone"
   ]
+ },
+ "AMRX-2025-09-11": {
+  "basis": "OMW 2026-12-25: FDA record read (Drugs@FDA approval date 09/10/2025; no letter posted)",
+  "checked": "2026-12-25",
+  "date": "2025-09-10",
+  "name": "Sodium oxybate oral solution 0.5 g/mL",
+  "oc": "Approved",
+  "record": "ANDA 203631",
+  "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203631"
+ },
+ "AMRX-2025-09-23": {
+  "basis": "OMW 2026-12-25: FDA record read (Drugs@FDA approval date 09/22/2025; no letter posted)",
+  "checked": "2026-12-25",
+  "date": "2025-09-22",
+  "name": "Bimatoprost ophthalmic solution 0.01%",
+  "oc": "Approved",
+  "record": "ANDA 217289",
+  "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217289"
+ },
+ "AMRX-2025-12-01": {
+  "basis": "OMW 2026-12-25: FDA record read (Drugs@FDA approval date 11/28/2025; no letter posted)",
+  "checked": "2026-12-25",
+  "date": "2025-11-28",
+  "name": "Cyclosporine ophthalmic emulsion 0.05% (generic Restasis)",
+  "oc": "Approved",
+  "record": "ANDA 211909",
+  "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211909"
  },
  "AMRX-2025-12-23": {
   "basis": "OMW 2026-12-24: FDA approval letter read directly (signed 12/19/2025 5:06 PM)",
@@ -431,12 +496,13 @@
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761304"
  },
  "ARGX-2026-05-08": {
-  "checked": "2026-12-22",
-  "name": "VYVGART - (ADAPT SERON)",
-  "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "VYVGART"
-  ]
+  "basis": "OMW 2026-12-25: FDA record read (signed 05/08/2026 2:56 PM)",
+  "checked": "2026-12-25",
+  "date": "2026-05-08",
+  "name": "VYVGART and VYVGART Hytrulo, generalized myasthenia gravis including AChR antibody-negative adults",
+  "oc": "Approved",
+  "record": "BLA 761195 S-016 and BLA 761304 S-018",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761195Orig1s016;%20761304Orig1s018ltr.pdf"
  },
  "ARQT-2025-05-22": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
@@ -646,13 +712,13 @@
   ]
  },
  "AZN-2026-05-15": {
-  "checked": "2026-12-22",
-  "name": "ENHERTU (fam-trastuzumab deruxtecan-nxki)",
-  "reason": "3 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "ENHERTU",
-   "fam-trastuzumab"
-  ]
+  "basis": "OMW 2026-12-25: FDA record read (signed 05/15/2026 3:59 PM)",
+  "checked": "2026-12-25",
+  "date": "2026-05-15",
+  "name": "ENHERTU (trastuzumab deruxtecan), neoadjuvant and adjuvant HER2-positive early breast cancer (applicant Daiichi Sankyo)",
+  "oc": "Approved",
+  "record": "BLA 761139 S-041 and S-043",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761139Orig1s041,s043ltr.pdf"
  },
  "AZN-2026-05-18": {
   "checked": "2026-10-03",
@@ -861,6 +927,15 @@
    "cipaglucosidase"
   ]
  },
+ "BMY-2025-04-11": {
+  "basis": "OMW 2026-12-25: FDA record read (signed 04/11/2025 7:21 AM)",
+  "checked": "2026-12-25",
+  "date": "2025-04-11",
+  "name": "OPDIVO (nivolumab) with YERVOY, first-line unresectable or metastatic hepatocellular carcinoma",
+  "oc": "Approved",
+  "record": "BLA 125554 S-129",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125554Orig1s129ltr.pdf"
+ },
  "BMY-2025-12-04": {
   "basis": "held-page audit 2026-11-26: FDA record read directly",
   "checked": "2026-11-26",
@@ -907,6 +982,15 @@
    "Camzyos",
    "mavacamten"
   ]
+ },
+ "BNTX-2025-08-27": {
+  "basis": "OMW 2026-12-25: FDA record read (CBER letter dated August 27, 2025)",
+  "checked": "2026-12-25",
+  "date": "2025-08-27",
+  "name": "COMIRNATY 2025-2026 Formula",
+  "oc": "Approved",
+  "record": "BL 125742/656",
+  "source_url": "https://www.fda.gov/media/188439/download"
  },
  "CAPR-2025-07-11": {
   "basis": "red team 2026-11-18: FDA Complete Response Letter file read directly",
@@ -1161,6 +1245,15 @@
   "record": "BLA 125370 S-085",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125370Orig1s085ltr.pdf"
  },
+ "GSK-2025-07-17": {
+  "basis": "OMW 2026-12-25: FDA record read (CBER letter dated July 16, 2025)",
+  "checked": "2026-12-25",
+  "date": "2025-07-16",
+  "name": "SHINGRIX, liquid formulation in prefilled syringes",
+  "oc": "Approved",
+  "record": "BL 125614/1131",
+  "source_url": "https://www.fda.gov/media/187677/download"
+ },
  "GSK-2025-12-11": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -1367,6 +1460,15 @@
   "record": "NDA 211243 S-016",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211243Orig1s016ltr.pdf"
  },
+ "JNJ-2025-03-20": {
+  "basis": "OMW 2026-12-25: FDA record read (signed 03/20/2025 1:29 PM)",
+  "checked": "2026-12-25",
+  "date": "2025-03-20",
+  "name": "TREMFYA (guselkumab), moderately to severely active Crohn's disease",
+  "oc": "Approved",
+  "record": "BLA 761061 S-024",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761061Orig1s024ltr.pdf"
+ },
  "JNJ-2025-04-30": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -1386,6 +1488,15 @@
   "oc": "Approved",
   "record": "NDA 219683 (505(b)(2), Type 3 new dosage form, priority)",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219683"
+ },
+ "JNJ-2025-09-19": {
+  "basis": "OMW 2026-12-25: FDA record read (signed 09/19/2025 9:24 AM)",
+  "checked": "2026-12-25",
+  "date": "2025-09-19",
+  "name": "TREMFYA (guselkumab), subcutaneous induction in ulcerative colitis",
+  "oc": "Approved",
+  "record": "BLA 761061 S-026",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761061Orig1s026ltr.pdf"
  },
  "JNJ-2025-09-29": {
   "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
@@ -1431,6 +1542,15 @@
   "oc": "Approved",
   "record": "BLA 761433",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761433Orig1s000ltr.pdf"
+ },
+ "JNJ-2026-02-17": {
+  "basis": "OMW 2026-12-25: FDA record read (signed 02/13/2026 2:17 PM)",
+  "checked": "2026-12-25",
+  "date": "2026-02-13",
+  "name": "RYBREVANT FASPRO (amivantamab and hyaluronidase-lpuj), every-4-week dosing",
+  "oc": "Approved",
+  "record": "BLA 761484",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761484Orig1s000correctedltr.pdf"
  },
  "JNJ-2026-03-05": {
   "checked": "2026-10-03",
@@ -1579,6 +1699,15 @@
   "oc": "Approved",
   "record": "BLA 761279 S-005",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761279Orig1s005ltr.pdf"
+ },
+ "LLY-2025-12-03": {
+  "basis": "OMW 2026-12-25: FDA record read (signed 12/03/2025 9:12 AM (Drugs@FDA lists 12/02/2025))",
+  "checked": "2026-12-25",
+  "date": "2025-12-03",
+  "name": "JAYPIRCA (pirtobrutinib), traditional approval in relapsed or refractory CLL/SLL",
+  "oc": "Approved",
+  "record": "NDA 216059 S-005",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/216059Orig1s005ltr.pdf"
  },
  "LLY-2026-04-01": {
   "checked": "2026-10-03",
@@ -1822,13 +1951,13 @@
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s187ltr.pdf"
  },
  "MRK-2026-07-10": {
-  "checked": "2026-12-22",
-  "name": "KEYTRUDA (pembrolizumab) plus Padcev (enfortumab vedotin-ejfv) - (KEYNOTE-B15/EV-304)",
-  "reason": "4 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "KEYTRUDA",
-   "pembrolizumab"
-  ]
+  "basis": "OMW 2026-12-25: FDA record read (signed 07/10/2026 9:03 AM)",
+  "checked": "2026-12-25",
+  "date": "2026-07-10",
+  "name": "KEYTRUDA (pembrolizumab) with enfortumab vedotin, muscle-invasive bladder cancer",
+  "oc": "Approved",
+  "record": "BLA 125514 S-194",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s194ltr.pdf"
  },
  "MRK-2026-09-24": {
   "checked": "2026-10-16",
@@ -1890,6 +2019,15 @@
   "record": "BLA STN 125817/0 (CBER)",
   "source_url": "https://www.fda.gov/vaccines-blood-biologics/vaccines/nuvaxovid"
  },
+ "NVAX-2025-08-27": {
+  "basis": "OMW 2026-12-25: FDA record read (CBER letter dated August 27, 2025)",
+  "checked": "2026-12-25",
+  "date": "2025-08-27",
+  "name": "NUVAXOVID 2025-2026 Formula",
+  "oc": "Approved",
+  "record": "BL 125817/6",
+  "source_url": "https://www.fda.gov/media/188446/download"
+ },
  "NVCR-2026-02-11": {
   "checked": "2026-12-24",
   "name": "Optune Pax (Tumor Treating Fields) - locally advanced pancreatic cancer",
@@ -1933,14 +2071,20 @@
   "record": "NDA 218316",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218316"
  },
- "NVO-2026-03-03": {
-  "checked": "2026-12-22",
-  "name": "Sogroya (somapacitan) - (REAL8)",
-  "reason": "3 decision-class approvals within -20..+3 days: ambiguous, not assigned",
+ "NVO-2026-02-27": {
+  "basis": "OMW 2026-12-25: FDA approval letter read directly (signed 02/27/2026 2:52 PM)",
+  "class": "EFFICACY",
+  "name": "Sogroya (somapacitan-beco), three pediatric indications",
+  "record": "BLA 761156 S-012, S-014, S-015",
   "terms": [
    "Sogroya",
    "somapacitan"
-  ]
+  ],
+  "checked": "2026-12-24",
+  "date": "2026-02-27",
+  "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761156Orig1s012,%20761156Orig1s014,%20761156Orig1s015ltr.pdf",
+  "oc": "Approved",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761156Orig1s012,%20761156Orig1s014,%20761156Orig1s015ltr.pdf"
  },
  "NVO-2026-03-19": {
   "checked": "2026-10-03",
@@ -2167,13 +2311,13 @@
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/212436Orig1s012ltr.pdf"
  },
  "PFE-2026-07-10": {
-  "checked": "2026-12-22",
-  "name": "KEYTRUDA (pembrolizumab) plus Padcev (enfortumab vedotin-ejfv) - (KEYNOTE-B15/EV-304)",
-  "reason": "4 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "KEYTRUDA",
-   "pembrolizumab"
-  ]
+  "basis": "OMW 2026-12-25: FDA record read (signed 07/10/2026 9:01 AM)",
+  "checked": "2026-12-25",
+  "date": "2026-07-10",
+  "name": "PADCEV (enfortumab vedotin) with pembrolizumab, muscle-invasive bladder cancer (applicant Astellas)",
+  "oc": "Approved",
+  "record": "BLA 761137 S-037",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761137Orig1s037ltr.pdf"
  },
  "PFE-2026-10-07": {
   "checked": "2026-10-15",
@@ -2267,13 +2411,13 @@
   "source_url": "https://download.open.fda.gov/crl/CRL_BLA125845_20250707.pdf"
  },
  "RCKT-2026-03-27": {
-  "checked": "2026-12-22",
-  "name": "KRESLADI (marnetegragene autotemcel)",
-  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
-  "terms": [
-   "KRESLADI",
-   "marnetegragene"
-  ]
+  "basis": "OMW 2026-12-25: FDA record read (CBER letter dated March 26, 2026)",
+  "checked": "2026-12-25",
+  "date": "2026-03-26",
+  "name": "KRESLADI (marnetegragene autotemcel), severe LAD-I",
+  "oc": "Approved",
+  "record": "BLA 125806/0",
+  "source_url": "https://www.fda.gov/media/191723/download"
  },
  "RDY-2025-10-16": {
   "basis": "red team 2026-11-26: openFDA's text of the FDA's Complete Response Letter, dated 2025-10-16",
@@ -2377,13 +2521,13 @@
   ]
  },
  "REGN-2026-04-23": {
-  "checked": "2026-12-22",
-  "name": "OTARMENI (lunsotogene parvec-cwha)",
-  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
-  "terms": [
-   "OTARMENI",
-   "lunsotogene"
-  ]
+  "basis": "OMW 2026-12-25: FDA record read (CBER letter dated April 23, 2026)",
+  "checked": "2026-12-25",
+  "date": "2026-04-23",
+  "name": "Otarmeni (lunsotogene parvec-cwha), OTOF-related hearing loss",
+  "oc": "Approved",
+  "record": "BL 125874/0",
+  "source_url": "https://www.fda.gov/media/192111/download"
  },
  "REGN-2026-11-18": {
   "checked": "2026-11-18",
@@ -2466,14 +2610,6 @@
   "oc": "Approved",
   "record": "BLA 761263 S-006",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761263Orig1s006ltr.pdf"
- },
- "RHHBY-2026-02-20": {
-  "checked": "2026-12-22",
-  "name": "CALQUENCE plus venetoclax",
-  "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "CALQUENCE"
-  ]
  },
  "RHHBY-2026-10-15": {
   "checked": "2026-10-16",

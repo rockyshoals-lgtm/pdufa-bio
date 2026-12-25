@@ -6163,8 +6163,14 @@
    "date": "2026-03-03",
    "asset": "",
    "claimed": "approval",
-   "status": "unverified",
-   "evidence": null
+   "status": "retracted",
+   "evidence": null,
+   "status_before_retraction": "unverified",
+   "retracted": {
+    "date": "2026-12-24",
+    "why": "The FDA approved Sogroya (somapacitan-beco) for three more pediatric growth indications on February 27, 2026 (its letter for BLA 761156 S-012, S-014 and S-015 is signed at 2:52 PM), and Novo Nordisk announced it at 3:51 PM ET that day, before the US close. The decision now has its page on February 27, and its decision-day move is measured on the February 27 close against February 26.",
+    "source": "https://www.prnewswire.com/news-releases/fda-approves-novo-nordisks-sogroya-as-the-first-and-only-once-weekly-long-acting-growth-hormone-for-three-additional-pediatric-indications-302699946.html"
+   }
   },
   "NVO-2026-03-19": {
    "ticker": "NVO",
@@ -6449,8 +6455,14 @@
    "date": "2026-02-20",
    "asset": "",
    "claimed": "approval",
-   "status": "unverified",
-   "evidence": null
+   "status": "retracted",
+   "evidence": null,
+   "status_before_retraction": "unverified",
+   "retracted": {
+    "date": "2026-12-24",
+    "why": "Filed under the wrong company. The FDA approved Calquence (acalabrutinib) with venetoclax for adults with CLL or SLL on February 19, 2026; its letter for NDA 210259 S-012 and NDA 216387 S-006 is addressed to AstraZeneca, and the companion Venclexta letter (NDA 208573 S-031) to AbbVie. Roche was not an applicant. The approval's pages are /fda-decision/AZN-2026-02-20 and /fda-decision/ABBV-2026-02-20.",
+    "source": "FDA approval letter, NDA 210259 S-012 and NDA 216387 S-006, February 19, 2026"
+   }
   },
   "RYTM-2026-03-20": {
    "ticker": "RYTM",
@@ -6988,6 +7000,14 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218586",
     "source_label": "Drugs@FDA, application ANDA218586, action date 2025-09-02"
    }
+  },
+  "NVO-2026-02-27": {
+   "ticker": "NVO",
+   "date": "2026-02-27",
+   "asset": "",
+   "claimed": "approval",
+   "status": "unverified",
+   "evidence": null
   }
  }
 }
