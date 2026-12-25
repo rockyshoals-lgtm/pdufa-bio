@@ -168,7 +168,8 @@ def eligibility(tk, d, facts=None, excl=None, research=None):
         if not e:
             return False, "research row with no recorded primary source for an FDA action on this date"
         if not e.get("in_study"):
-            return False, "research row re-checked 2026-11-20: " + e.get("reason", "")
+            # 2026-12-25: an exclusion made later carries its own check date (upkeep red team on #954)
+            return False, f"research row re-checked {e.get('checked') or '2026-11-20'}: " + e.get("reason", "")
         if not e.get("source"):
             return False, "research row's entry names no source"
         return True, "research row (2020-2024), primary source on record"

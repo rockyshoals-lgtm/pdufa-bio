@@ -1585,6 +1585,12 @@ jobs:
       - name: "Hold by-size figures while company sizes are re-measured (_size_hold.json)"
         run: python hold_size_figures.py
 
+      # 2026-12-25 (OMW): /fda-approval-rate's 2026 novel-drug count, last approval date and read date come from
+      # _fda_novel_approvals.json (sync_novel_approvals.py, above), never a hand-typed number. After hold_size_figures,
+      # the last writer of that page. Guard: tests/test_novel_count_current.py.
+      - name: "2026 novel-drug count on /fda-approval-rate from the FDA list"
+        run: python inject_novel_count.py
+
       # 2026-12-24 (upkeep red team): the conference run-up study's point-in-time sizes came from a share-count cache
       # that mixed shares issued with shares outstanding (Merck $311.9B in place of ~$216.7B), with XBRL scale errors and
       # ADS counts. While _conference_size_hold.json says held, the study's by-size table, tier mix, tier FAQ, the tier
