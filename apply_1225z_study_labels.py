@@ -67,8 +67,7 @@ CORR = {"page": "/runup-by-year",
         "was": ("The run-up study counted two rows that are not PDUFA decisions for the listed company: Merck on June 26, "
                 "2024 (Ohtuvayre, Verona Pharma's drug, which Merck acquired only in October 2025) and Jaguar Health on "
                 "December 21, 2021 (Canalevia-CA1, a veterinary drug for dogs)."),
-        "now": ("Both rows leave the study: 1,173 to 1,171 events. On this page 2021's median 120-day run-up moves from "
-                "+2.4% to +2.6% and 2024's from +11.4% to +10.9%; the all-years medians are unchanged."),
+        "now": "Both rows leave the study: 1,173 to 1,171 events. On /runup-by-year, 2021 goes from 158 to 157 events, its median 120-day run-up from +2.4% to +2.6%, its median peak from +12.9% to +13.1% and its approval rate from 86.1% to 86.0%. 2024 goes from 183 to 182 events, its median 120-day run-up from +11.4% to +10.9%, its median peak from +20.5% to +20.6%, its median T+5 move from +0.1% to +0.2% and its approval rate from 90.2% to 90.1% (also on /fda-approval-rate). The study's approvals go from 1,014 to 1,012 and T-120 coverage from 1,136 to 1,134. In the figures by company size, held from view while sizes are re-measured, nano-caps go from n=32 to 31 (median run-up -7.3% to -7.0%, median decision-day move 9.3% to 9.1%) and large-caps from n=666 to 665 (+4.4% to +4.3%). The method note's re-checked 2020 to 2024 events go from 778 to 776, /ticker/MRK's study count from 65 to 64, and /ticker/JAGX loses its run-up block. The all-years medians are unchanged.",
         "source": ("Merck release, October 7, 2025 (completion of the Verona Pharma acquisition); Jaguar Health release, "
                    "December 21, 2021 (conditional approval of Canalevia-CA1 for dogs, application 141-552)")}
 
