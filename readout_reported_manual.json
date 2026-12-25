@@ -2848,6 +2848,28 @@
    "trial": "ACCESS-1 (Phase 3), registrational Cohort B",
    "indication": "Paroxysmal nocturnal hemoglobinuria (PNH)",
    "note": "OMW 2026-12-23: Dec 17-23 readout news check"
+  },
+  {
+   "id": "readout_mrna_2026-12-31",
+   "t": "MRNA",
+   "drug": "mRNA-3927",
+   "reported_date": "2026-12-24",
+   "outcome": "reported",
+   "summary": "Moderna Inc. reported this readout on 2026-12-24: “Moderna and Recordati Announce Positive Results from Pivotal Study of mRNA-3927 in Propionic Acidemia” (GlobeNewswire, December 24, 2026, 11:12 ET). Per the company, “mRNA-3927 demonstrated statistically significant and clinically meaningful reductions”; per the release, the annualized rate of metabolic decompensation events fell 54% and PA-related hospitalizations 52% against participants' own pretreatment period (Paramount, P101 Part 2).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-25: windows ending by March 31, 2027 checked"
+  },
+  {
+   "id": "readout_dtil_2026-12-31",
+   "t": "DTIL",
+   "drug": "PBGENE-DMD",
+   "reported_date": "2026-11-05",
+   "outcome": "reported",
+   "summary": "Precision BioSciences reported this readout on 2026-11-05: “Precision BioSciences Announces Positive DSMB Safety Review Supporting Additional PBGENE-DMD Dosing in Phase 1/2 FUNCTION-DMD Study” (Precision BioSciences release (8-K exhibit 99.3), Durham, N.C., November 5, 2026 (no time printed)). Per the company, “No serious adverse events or adverse events of special interest were reported in the first patient through week eight.”; the company says it expects to provide safety and efficacy updates from FUNCTION-DMD throughout 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex993dmddsmbsafetyreview11.htm",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-25: windows ending by March 31, 2027 checked"
   }
  ]
 }
