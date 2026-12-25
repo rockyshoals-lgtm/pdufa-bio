@@ -23140,14 +23140,14 @@ export default [
   "id": "readout_dnli_2027-03-31",
   "t": "DNLI",
   "company": "Denali Therapeutics Inc.",
-  "d": "2027-03-31",
-  "dp": "quarter",
+  "d": "2027-02-04",
+  "dp": "year",
   "name": "Zafinofusp alfa (ETV:SGSH) Phase 1/2 additional data at a medical congress",
   "type": "Readout",
   "ta": "Rare disease",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/03/3394747/0/en/denali-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/07/3416243/0/en/denali-therapeutics-announces-positive-topline-results-from-pivotal-phase-1-2-study-of-zafinofusp-alfa-dnl126-in-sanfilippo-syndrome-type-a-mps-iiia.html",
   "ua": "2026-11-17T19:57:31Z",
   "_d": {
    "nct_id": null,
@@ -23155,31 +23155,35 @@ export default [
    "market_cap_usd": null,
    "program": "Zafinofusp alfa (ETV:SGSH)",
    "trial": "Phase 1/2",
-   "guided_precision": "quarter",
-   "guided_window": "2027-Q1",
-   "guided_label": "first quarter of 2027",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-03",
-   "guidance_text": "Denali plans to present additional data from the Phase 1/2 study at a medical congress in the first quarter of 2027.",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/03/3394747/0/en/denali-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
-   "source": "company guidance (Denali Therapeutics Q3 2026 release, Nov 3, 2026, GlobeNewswire)",
+   "guided_precision": "window",
+   "guided_window": "2027-01-31..2027-02-04",
+   "guided_label": "WORLDSymposium 2027, January 31 to February 4, 2027",
+   "guided_form": "press release (8-K EX-99.1)",
+   "guided_filed": "2026-12-07",
+   "guidance_text": "Detailed results from the study will be presented at WORLD Symposium ™ 2027, held Jan. 31-Feb. 4 in San Diego, California.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416243/0/en/denali-therapeutics-announces-positive-topline-results-from-pivotal-phase-1-2-study-of-zafinofusp-alfa-dnl126-in-sanfilippo-syndrome-type-a-mps-iiia.html",
+   "source": "company guidance (Denali Therapeutics release, Dec 7, 2026, GlobeNewswire; 8-K EX-99.1)",
    "readout_described": "Phase 1/2 additional data at a medical congress",
    "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Verbatim on Denali 2026-11-03 under zafinofusp alfa (MPS IIIA). Congress unnamed but the company gives a dated window (Q1 2027) for the data, so kept per rule 2.",
    "date_history": [
     {
      "date": "2027-03-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-03)"
+    },
+    {
+     "date": "2027-02-04",
+     "changed": "2026-12-25",
+     "why": "Denali's Dec 7, 2026 release names the meeting: WORLDSymposium 2027, held Jan. 31-Feb. 4. Was 2027-03-31 (quarter, first quarter of 2027, Nov 3 release)."
     }
    ],
    "ta_basis": "Company release: indication stated as Sanfilippo syndrome type A (MPS IIIA)",
-   "newer_source": {
-    "date": "2026-12-07",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001714899/000171489926000123/ex9912026pressrelease12726.htm",
-    "quote": "Detailed results from the study will be presented at WORLD Symposium ™ 2027, held Jan. 31-Feb. 4 in San Diego, California.",
-    "note": "Denali's Dec 7, 2026 release (8-K EX-99.1) names the meeting, which falls in the first quarter of 2027."
+   "date_quote": "Detailed results from the study will be presented at WORLD Symposium ™ 2027, held Jan. 31-Feb. 4 in San Diego, California.",
+   "earlier_source": {
+    "date": "2026-11-03",
+    "url": "https://www.globenewswire.com/news-release/2026/11/03/3394747/0/en/denali-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+    "quote": "Denali plans to present additional data from the Phase 1/2 study at a medical congress in the first quarter of 2027."
    }
-  },
-  "dm": "2027-03"
+  }
  },
  {
   "id": "readout_dnli_2027-06-30",

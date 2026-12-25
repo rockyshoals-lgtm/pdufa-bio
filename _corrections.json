@@ -2930,7 +2930,7 @@
   {
    "date": "2026-12-25",
    "page": "/ticker/AZN",
-   "was": "34 AstraZeneca rows named the company “AstraZeneca/Alexion”, including drugs Alexion has no part in (Truqap, Orpathys with Tagrisso, sonesitatug vedotin, and the oncology and cardiovascular readouts).",
+   "was": "35 AstraZeneca rows named the company “AstraZeneca/Alexion”, 34 of them for drugs Alexion has no part in (Truqap, Orpathys with Tagrisso, sonesitatug vedotin, and the oncology and cardiovascular readouts).",
    "now": "Each row names the company as its own release or FDA letter does: “AstraZeneca”. The Ultomiris IgA nephropathy approval names “Alexion, AstraZeneca Rare Disease”.",
    "source": "AstraZeneca 9M and Q3 2026 clinical-trials appendix (https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf); AstraZeneca 6-K of Oct 22, 2026; Drugs@FDA for NDA 218197 and BLA 761108"
   }
