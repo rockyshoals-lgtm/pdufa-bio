@@ -2936,6 +2936,13 @@
   },
   {
    "date": "2026-12-25",
+   "page": "/drug/datopotamab-deruxtecan",
+   "was": "The page's structured data, which search engines and AI assistants read, answered “What is datopotamab deruxtecan (Datroway) used for?” with “in clinical trials for 1L PD-L1 =50% non-squamous NSCLC”: a wrong PD-L1 threshold, with one of the two trial groups missing.",
+   "now": "It gives the answer the page shows: in clinical trials for 1L PD-L1 <50% non-squamous NSCLC and 1L PD-L1 >=50% non-squamous NSCLC.",
+   "source": "AstraZeneca 9M and Q3 2026 clinical-trials appendix (TROPION-Lung07 and TROPION-Lung08): https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
+  },
+  {
+   "date": "2026-12-25",
    "page": "/ticker/AZN",
    "was": "35 AstraZeneca rows named the company “AstraZeneca/Alexion”, 34 of them for drugs Alexion has no part in (Truqap, Orpathys with Tagrisso, sonesitatug vedotin, Saphnelo, and the oncology and cardiovascular readouts).",
    "now": "All 35 rows name the company “AstraZeneca”.",
@@ -2944,7 +2951,7 @@
   {
    "date": "2026-12-25",
    "page": "/condition/rare-disease",
-   "was": "The nine /condition pages printed 389 catalysts that their sources date only to a quarter, a half or a year as a single day, the last day of that window (for example Denali's first-quarter 2027 readout as 2027-03-31), a day no company named.",
+   "was": "The nine /condition pages printed 502 catalysts that their sources date only to a quarter, a half or a year as a single day (396 from year rows, 93 from quarter rows and 13 shared by a year row and a quarter row), the last day of that window (for example Denali's first-quarter 2027 readout as 2027-03-31), a day no company named.",
    "now": "Each prints the window its source gave, as /readouts does: Q1 2027, First half of 2027, 2027, or the company's own words for a meeting window.",
    "source": "The date and stated precision of each row in pdufa.bio's dataset (api/v1/dataset.mjs), each with its company or registry source on the row's page"
   }

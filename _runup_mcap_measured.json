@@ -9035,21 +9035,6 @@
   "status": "unmeasured",
   "tier": null
  },
- "JAGX|2021-12-21": {
-  "accession": null,
-  "cik": 1585608,
-  "classes": null,
-  "eve_date": "2021-12-20",
-  "eve_price": null,
-  "form": null,
-  "mcap": null,
-  "price_source": null,
-  "reason": "no as-traded close on file",
-  "shares": null,
-  "shares_asof": null,
-  "status": "unmeasured",
-  "tier": null
- },
  "JAZZ|2020-06-15": {
   "accession": "0001232524-20-000034",
   "cik": 1232524,
@@ -12179,23 +12164,6 @@
   "eve_price": 127.5,
   "form": "10-Q",
   "mcap": 322932804142,
-  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
-  "reason": "",
-  "shares": 2532806307,
-  "shares_asof": "2024-04-30",
-  "status": "measured",
-  "tier": "Large (>$10B)"
- },
- "MRK|2024-06-26": {
-  "accession": "0001628280-24-020283",
-  "cik": 310158,
-  "classes": [
-   "common (one count)"
-  ],
-  "eve_date": "2024-06-25",
-  "eve_price": 132.92,
-  "form": "10-Q",
-  "mcap": 336660614326,
   "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
   "reason": "",
   "shares": 2532806307,

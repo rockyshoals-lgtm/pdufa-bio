@@ -138,8 +138,8 @@ def main():
 
     cond = {
         "date": "2026-12-25", "page": "/condition/rare-disease",
-        "was": ("The nine /condition pages printed 389 catalysts that their sources date only to a quarter, a half or a "
-                "year as a single day, the last day of that window (for example Denali's first-quarter 2027 readout as "
+        "was": ("The nine /condition pages printed 502 catalysts that their sources date only to a quarter, a half or a "
+                "year as a single day (396 from year rows, 93 from quarter rows and 13 shared by a year row and a quarter row), the last day of that window (for example Denali's first-quarter 2027 readout as "
                 "2027-03-31), a day no company named."),
         "now": ("Each prints the window its source gave, as /readouts does: Q1 2027, First half of 2027, 2027, or the "
                 "company's own words for a meeting window."),
@@ -147,7 +147,7 @@ def main():
                    "company or registry source on the row's page")}
     craw = io.open(CORR, encoding="utf-8").read()
     cor = json.loads(craw)
-    if not any(e.get("page") == cond["page"] and "389 catalysts" in e.get("was", "") for e in cor["entries"]):
+    if not any(e.get("page") == cond["page"] and "catalysts that their sources date only to a quarter" in e.get("was", "") for e in cor["entries"]):
         cor["entries"].append(cond)
         io.open(CORR, "w", encoding="utf-8").write(
             json.dumps(cor, indent=1, ensure_ascii=craw.isascii()) + ("\n" if craw.endswith("\n") else ""))

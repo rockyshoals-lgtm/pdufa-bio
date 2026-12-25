@@ -1556,7 +1556,9 @@ def main():
              "url": f"{BASE}/drug/{slug}",
              "mainEntity": [
                  {"@type": "Question", "name": q, "acceptedAnswer":
-                     {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}}
+                     # 2026-12-25 (OMW): the answers are plain text (the page escapes them); stripping "tags" cut
+                     # "<50% ... >=" out of Datroway's indications, so the structured data said "PD-L1 =50%".
+                     {"@type": "Answer", "text": a}}
                  for q, a in qa]},
             separators=(",", ":")) + "</script>")
         name = _page_name
