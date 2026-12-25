@@ -5,7 +5,8 @@ OMW 2026-12-25 (read at the source 2026-12-25 UTC). Both filings read in full at
 - 8-K, date of report November 2, 2026 (filed Nov 2, accession 0001193125-26-442822): Karyopharm "has filed
   voluntary petitions under Chapter 11 of the U.S. Bankruptcy Code in the United States Bankruptcy Court for the
   Southern District of Texas", with a Restructuring Support Agreement with its existing lenders and noteholders that
-  "provides for a merger between Ayrmid Ltd." and a reorganized Karyopharm.
+  "provides for a merger between Ayrmid Ltd." and a reorganized Karyopharm; "holders of the Company's common stock
+  and the Convertible Preferred Stock will not receive any payment" under the Prepackaged Plan.
 - 8-K, date of report December 2, 2026 (accession 0001193125-26-487276): "On November 11, 2026, trading of the
   registrant's common stock was suspended on the Nasdaq Global Select Market"; the stock "began trading on The Pink
   Limited Market under the symbol "KPTIQ.""; "Nasdaq has not, as of the date of this report, filed a Form 25-NSE".
@@ -39,14 +40,17 @@ ITEMS = [
     {"date": "2026-11-02",
      "text": "Karyopharm filed voluntary petitions under Chapter 11 of the U.S. Bankruptcy Code in the U.S. Bankruptcy "
              "Court for the Southern District of Texas, with a restructuring support agreement with its lenders and "
-             "noteholders that provides for a merger between Ayrmid Ltd. and a reorganized Karyopharm.",
+             "noteholders that provides for a merger between Ayrmid Ltd. and a reorganized Karyopharm. The filing states that "
+             "holders of the company's common stock and convertible preferred stock will not receive any payment under "
+             "the prepackaged plan.",
      "label": "8-K", "url": K_NOV2},
 ]
 LISTING = "The Pink Limited Market: KPTIQ (Karyopharm 8-K, Dec 2, 2026); Nasdaq: KPTI suspended Nov 11, 2026"
 KV = ('<div class="kv"><span>Listing</span><b>The Pink Limited Market: KPTIQ; trading on Nasdaq (KPTI) was suspended '
       f'November 11, 2026 (<a href="{K_DEC2}" rel="nofollow noopener">8-K, Dec 2, 2026</a>)</b></div>'
       '<div class="kv"><span>Chapter 11</span><b>Filed November 2, 2026, U.S. Bankruptcy Court for the Southern District '
-      f'of Texas (<a href="{K_NOV2}" rel="nofollow noopener">8-K, Nov 2, 2026</a>)</b></div>')
+      f'of Texas; the filing states that holders of the company\'s common stock will not receive any payment under the '
+      f'prepackaged plan (<a href="{K_NOV2}" rel="nofollow noopener">8-K, Nov 2, 2026</a>)</b></div>')
 
 
 def span(src, rid):
@@ -58,7 +62,7 @@ def span(src, rid):
 def main():
     raw = io.open(STATUS, encoding="utf-8").read()
     st = json.loads(raw)
-    if "KPTI" not in st:
+    if st.get("KPTI", {}).get("items") != ITEMS:
         st["KPTI"] = {"items": ITEMS}
         io.open(STATUS, "w", encoding="utf-8", newline="").write(
             json.dumps(st, indent=1, ensure_ascii=False) + ("\n" if raw.endswith("\n") else ""))
@@ -75,7 +79,9 @@ def main():
         io.open(DATASET, "w", encoding="utf-8").write(src)
         print("  + pdufa_kpti_2027-06-28: listing")
     doc = io.open(PAGE, encoding="utf-8").read()
-    if "<span>Chapter 11</span>" not in doc:
+    if KV not in doc:
+        doc = re.sub(r'<div class="kv"><span>Listing</span><b>.*?</b></div><div class="kv"><span>Chapter 11</span><b>.*?</b></div>',
+                     '', doc, flags=re.S)
         m = re.search(r'<div class="kv"><span>Company</span><b>[^<]*</b></div>', doc)
         assert m, "Company kv"
         doc = doc[:m.end()] + KV + doc[m.end():]
