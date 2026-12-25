@@ -1,0 +1,5 @@
+{
+ "_note": "watch_resubmissions.py: lead keys (resub:{letter page slug}|{accession}) checked by hand and found not to be a resubmission or a new goal date, or already on the site. Add the key with the reason in reasons.",
+ "acked": [],
+ "reasons": {}
+}
