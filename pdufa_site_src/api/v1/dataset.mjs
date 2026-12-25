@@ -54365,7 +54365,12 @@ export default [
    "adcom_date": "2027-02-08",
    "adcom_source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
    "adcom_source_quote": "The meeting will be held on February 8, 2027, from 8:30 a.m. to 4:00 p.m. Eastern Time.",
-   "runup_summary": null
+   "runup_summary": null,
+   "adcom_agenda_quote": "The Committee will discuss new drug application (NDA) 210862 for troriluzole oral capsules, submitted by Biohaven, Ltd., for the treatment of spinocerebellar ataxia.",
+   "adcom_committee": "Peripheral and Central Nervous System Drugs Advisory Committee",
+   "adcom_fr_doc": "2026-25515",
+   "adcom_docket": "FDA-2026-N-15118",
+   "adcom_checked": "2026-12-25"
   }
  },
  {
