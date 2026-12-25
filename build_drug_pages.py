@@ -839,10 +839,16 @@ def main():
                   "capsule", "oral", "solution", "cream", "gel", "ointment", "topical",
                   "subcutaneous", "intravenous", "nasal", "spray", "powder", "suspension"}
     for slug in list(drugs):
-        m = re.search(r"\(([a-z][a-z0-9-]{4,40})((?:\s+[a-z-]+){0,2})\)\s*$", drugs[slug]["name"])
+        # 2026-12-25 (OMW, upkeep red team of #965): a capitalised generic in the brackets ("BEQALZI (Sonrotoclax)",
+        # the archive's own spelling) was never matched, so /drug/sonrotoclax said no FDA decision was on record.
+        m = re.search(r"\(([A-Za-z][a-z0-9-]{4,40})((?:\s+[a-z-]+){0,2})\)\s*$", drugs[slug]["name"])
         if not m or any(w not in FORM_WORDS for w in m.group(2).split()):
             continue
-        gen = slugify(re.sub(r"-[a-z]{4}$", "", m.group(1)))
+        # a capitalised bracket counts only after an all-capitals brand: "acalabrutinib (Calquence)" names the brand
+        # in its brackets, and the generic page must not hand its events to the brand page
+        if m.group(1)[:1].isupper() and not re.fullmatch(r"[A-Z][A-Z0-9 -]+", drugs[slug]["name"][:m.start()].strip()):
+            continue
+        gen = slugify(re.sub(r"-[a-z]{4}$", "", m.group(1).lower()))
         if gen and gen != slug and gen in drugs:
             g = drugs[gen]
             have = {(str(r.get("t") or ""), str(r.get("d") or "")) for r in g["rows"]}
