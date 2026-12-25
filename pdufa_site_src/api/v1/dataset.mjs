@@ -55000,5 +55000,45 @@ export default [
    "runup_note": "Run-up is measured for day-dated goals and decided events only",
    "verified_at": "2026-12-24"
   }
+ },
+ {
+  "id": "pdufa_otsky_2025-11-28",
+  "t": "OTSKY",
+  "company": "Otsuka Pharmaceutical",
+  "d": "2025-11-28",
+  "dp": "day",
+  "name": "VOYXACT (sibeprenlimab-szsi) - IgA nephropathy (BLA, accelerated approval, priority review)",
+  "type": "PDUFA",
+  "ta": "Nephrology",
+  "cap": "Large",
+  "st": "Decided",
+  "oc": "Approved",
+  "dcd": "2025-11-25",
+  "url": "/fda-decision/OTSKY-2025-11-25",
+  "ua": "2026-12-25T20:02:24Z",
+  "_d": {
+   "indication": "Reduce proteinuria in adults with primary immunoglobulin A nephropathy (IgAN) at risk for disease progression",
+   "brand": "VOYXACT",
+   "inn": "sibeprenlimab-szsi",
+   "app_type": "BLA",
+   "app_number": "BLA 761434",
+   "review_type": "priority",
+   "approval_pathway": "accelerated approval",
+   "goal_note": "Goal date November 28, 2025 from Otsuka's release of May 27, 2025; the FDA's letter for BLA 761434 is dated November 25, 2025, three days before it.",
+   "source": "Otsuka release 2025-05-27 (BLA accepted, priority review)",
+   "source_url": "https://otsuka-us.com/news/otsuka-announces-fda-acceptance-and-priority-review-biologics-license-application-bla",
+   "source_quote": "The FDA target action date (PDUFA date) is set for November 28, 2025",
+   "fda_action_date": "2025-11-25",
+   "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761434Orig1s000ltr.pdf",
+   "fda_action_record": "BLA 761434 ORIG-1",
+   "decision_source": "FDA, November 25, 2025",
+   "decision_source_url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-treatment-primary-immunoglobulin-nephropathy",
+   "decision_quote": "granted accelerated approval",
+   "announcement": "Otsuka release, November 25, 2025",
+   "announcement_url": "https://www.otsuka-us.com/news/otsuka-receives-fda-accelerated-approval-voyxactr-sibeprenlimab-szsi-reduction-proteinuria",
+   "decision_note": "The FDA granted accelerated approval on November 25, 2025, based on reduction of proteinuria. Continued approval may depend on the Phase 3 VISIONARY study; Otsuka's application for traditional approval has a PDUFA goal date of April 6, 2027.",
+   "seo_desc": "The FDA granted accelerated approval to Otsuka's VOYXACT (sibeprenlimab-szsi) for IgA nephropathy on Nov 25, 2025, before its Nov 28 goal date. Sources: FDA and Otsuka.",
+   "red_team": "2026-12-25: FDA page, Drugs@FDA record and both Otsuka releases read at source."
+  }
  }
 ];
