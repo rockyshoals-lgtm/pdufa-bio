@@ -82,7 +82,7 @@ cor = json.loads(craw)
 if not any(x.get("page") == f"/fda-decision/{PAGE}" and "DECNUPAZ" in x.get("now", "") for x in cor["entries"]):
     cor["entries"].append({
         "date": "2026-12-25", "page": f"/fda-decision/{PAGE}",
-        "was": "AbbVie's May 27, 2026 decision page listed only LINZESS; DECNUPAZ, a 2026 novel approval of the same day, was missing from the archive.",
+        "was": "AbbVie's May 27, 2026 decision page (LINZESS, approved by the FDA May 21 and announced May 27) listed only LINZESS; DECNUPAZ, a novel approval the FDA made on May 27, 2026, was missing from the archive.",
         "now": ("The FDA approved DECNUPAZ (pivekimab sunirine-pvzy) on May 27, 2026 (BLA 761460) for BPDCN. It is shown on "
                 "the same page, under Also decided this day, because the archive keeps one page and one share move per "
                 "company per day. It is counted in the approvals ledger, the FDA approval letters page, the /decisions "

@@ -3028,7 +3028,7 @@
   {
    "date": "2026-12-25",
    "page": "/fda-decision/ABBV-2026-05-27",
-   "was": "AbbVie's May 27, 2026 decision page listed only LINZESS; DECNUPAZ, a 2026 novel approval of the same day, was missing from the archive.",
+   "was": "AbbVie's May 27, 2026 decision page (LINZESS, approved by the FDA May 21 and announced May 27) listed only LINZESS; DECNUPAZ, a novel approval the FDA made on May 27, 2026, was missing from the archive.",
    "now": "The FDA approved DECNUPAZ (pivekimab sunirine-pvzy) on May 27, 2026 (BLA 761460) for BPDCN. It is shown on the same page, under Also decided this day, because the archive keeps one page and one share move per company per day. It is counted in the approvals ledger, the FDA approval letters page, the /decisions line for that day and its own drug page (/drug/decnupaz). It is not in counts built from the dataset (approval rate, approvals by company, decision timing), and the /decisions count for 2026 is unchanged (one page for the day).",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761460Orig1s000ltr.pdf"
   }
