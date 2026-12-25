@@ -2342,13 +2342,13 @@
   "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-immunotherapy-recurrent-respiratory-papillomatosis"
  },
  "PHAR-2026-02-02": {
-  "basis": "OMW 2026-12-25: FDA record read (the FDA's September 11, 2026 approval letter for NDA 217759 S-006 names 'our January 30, 2026, action letter')",
-  "checked": "2026-12-25",
-  "date": "2026-01-30",
-  "name": "JOENJA (leniolisib), pediatric supplement",
-  "oc": "CRL",
-  "record": "NDA 217759 (January 30, 2026 action letter, cited in the S-006 approval letter)",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217759Orig1s006ltr.pdf"
+  "checked": "2026-12-23",
+  "name": "JOENJA (leniolisib) pediatric sNDA",
+  "reason": "the FDA's action day is not stated: Pharming's release does not give it and the letter is not in the FDA's public CRL file",
+  "terms": [
+   "JOENJA",
+   "leniolisib"
+  ]
  },
  "PTCT-2025-07-28": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
