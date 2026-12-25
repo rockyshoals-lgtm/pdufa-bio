@@ -344,7 +344,7 @@
   },
   {
    "source": "/pdufa/NVO-sogroya",
-   "destination": "/fda-decision/NVO-2026-03-03",
+   "destination": "/fda-decision/NVO-2026-02-27",
    "permanent": true
   },
   {
@@ -5240,6 +5240,11 @@
   {
    "source": "/fda-decision/RHHBY-2026-02-20",
    "destination": "/fda-decision/AZN-2026-02-20",
+   "permanent": true
+  },
+  {
+   "source": "/fda-decision/NVO-2026-03-03",
+   "destination": "/fda-decision/NVO-2026-02-27",
    "permanent": true
   }
  ],
