@@ -42,11 +42,22 @@ def _indexed():
     return _INDEXED
 
 
+# Pages in either group that earn search traffic stay in the sitemap (coordinator, Dec 24: "Keep any page in those groups
+# that earns traffic"). Read in Bing Webmaster Tools, David's Chrome, Dec 24 7:45 PM PT, last 30 days: these three
+# single-day CRL pages were the only ones of the 647 with Bing web impressions or Copilot citations. No earnings page had
+# either, and none of the 647 was indexed by Google.
+EARNING = {
+    "/crl/2026/december/11",   # Bing web: 88 impressions, 1 click, average position 3.5; Copilot: 7 citations
+    "/crl/2026/december/15",   # Copilot: 6 citations
+    "/crl/2026/october/19",    # Copilot: 12 citations
+}
+
+
 def is_thin(path):
     """True for /earnings/<TICKER> and /crl/<year>/<month>/<day> that Google has not indexed. The /earnings hub and the
     CRL month and year pages stay, and so does any page in either group that Google has indexed."""
     p = (path or "").rstrip("/")
-    return bool(MODE) and bool(THIN.match(p)) and p not in _indexed()
+    return bool(MODE) and bool(THIN.match(p)) and p not in _indexed() and p not in EARNING
 
 
 def mark(doc, path):
