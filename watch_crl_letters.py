@@ -31,6 +31,7 @@ sys.path.insert(0, HERE)
 SITE = os.path.join(HERE, "pdufa_site_src")
 DATASET = os.path.join(SITE, "api", "v1", "dataset.mjs")
 LETTERS = os.path.join(SITE, "crl", "data", "crl-letters.json")
+APPROVALS = os.path.join(HERE, "_fda_approvals_months.json")
 ACK = os.path.join(HERE, "_crl_letter_watch_ack.json")
 GENERIC = {"inc", "ltd", "plc", "corp", "corporation", "company", "pharma", "pharmaceuticals", "pharmaceutical",
            "therapeutics", "biopharma", "biosciences", "bioscience", "biotherapeutics", "holdings", "group",
@@ -94,6 +95,55 @@ def matches(r, day, letters):
     return out
 
 
+def approval_watch_list(rows, today, lookback=120):
+    """Decided approvals of the last `lookback` days whose day came from a company release or an FDA notice rather than
+    the FDA's approval letter: they are re-checked against Drugs@FDA's letters as they arrive."""
+    out = []
+    for r in rows:
+        d = r.get("_d") or {}
+        if r.get("type") != "PDUFA" or r.get("st") != "Decided" or str(r.get("oc") or "") != "Approved":
+            continue
+        src = str(d.get("decision_source_url") or "")
+        if not (d.get("decision_date_unsourced") in (True, "True") or re.match(r"https://(www\.)?fda\.gov/", src)):
+            continue
+        day = str(d.get("fda_action_date") or r.get("dcd") or "")[:10]
+        try:
+            dd = dt.date.fromisoformat(day)
+        except ValueError:
+            continue
+        if (today - dd).days <= lookback:
+            out.append((r, dd))
+    return out
+
+
+def name_terms(r):
+    d = r.get("_d") or {}
+    words_ = re.findall(r"[A-Za-z][A-Za-z\-]{5,}", " ".join(str(x or "") for x in (r.get("name"), d.get("brand"),
+                                                                                   d.get("inn"), d.get("generic"))))
+    stop = {"approval", "approved", "injection", "tablets", "capsules", "phase", "pediatric", "patients", "indication",
+            "supplement", "treatment", "disease", "cancer", "adjuvant", "therapy", "subcutaneous", "intravenous"}
+    return {w.lower() for w in words_ if w.lower() not in stop}
+
+
+def approval_matches(r, day, items):
+    d = r.get("_d") or {}
+    an = appnums(d.get("app_number"))
+    terms = name_terms(r)
+    out = []
+    for it in items:
+        try:
+            ld = dt.date.fromisoformat(str(it.get("date")))
+        except ValueError:
+            continue
+        if not (day - dt.timedelta(days=10) <= ld <= day + dt.timedelta(days=10)):
+            continue
+        same_app = bool(an & appnums(str(it.get("app") or "").replace("NDA", "NDA ").replace("BLA", "BLA ")))
+        names = {w.lower() for w in re.findall(r"[A-Za-z][A-Za-z\-]{5,}", f"{it.get('brand')} {it.get('generic')}")}
+        if same_app or (terms & names):
+            out.append((it, "application number" if same_app else "drug name"))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--lookback", type=int, default=180)
@@ -128,6 +178,33 @@ def main():
             print(f"   LEAD {text}\n      ack key: {key}")
             _emit_lead("crl_letter_watch", f"crlletter:{r['id']}", key, text)
             leads += 1
+    # approvals: Drugs@FDA letters (openFDA drugsfda, committed by the rebuild in _fda_approvals_months.json)
+    items = []
+    if os.path.exists(APPROVALS):
+        for v in json.load(io.open(APPROVALS, encoding="utf-8")).values():
+            items += (v or {}).get("items", []) if isinstance(v, dict) else []
+    aw = approval_watch_list(rows, today)
+    print(f"approval letter watch: {len(aw)} approval(s) dated from a release or an FDA notice in the last 120 days; "
+          f"Drugs@FDA holds {len(items)} approval records")
+    for r, day in aw:
+        found = approval_matches(r, day, items)
+        same = [it for it, _w in found if str(it.get("date")) == day.isoformat()]
+        if same:
+            print(f"   matches Drugs@FDA: {r['id']} ({day}) {same[0].get('app')} {same[0].get('sub') or ''}")
+            continue
+        new = [(it, w) for it, w in found if f"appr:{r['id']}|{it.get('app')}|{it.get('sub')}|{it.get('date')}" not in ack]
+        if not new:
+            print(f"   waiting: {r['id']} ({r.get('company')}, page day {day}): no Drugs@FDA approval record yet")
+            continue
+        for it, why in new:
+            key = f"appr:{r['id']}|{it.get('app')}|{it.get('sub')}|{it.get('date')}"
+            text = (f"Drugs@FDA approval {it.get('app')} {it.get('sub') or ''} dated {it.get('date')} ({it.get('brand')}; "
+                    f"matched on {why}) for {r['id']}, page day {day}. {it.get('letter') or ''}")
+            print(f"   LEAD {text}\n      ack key: {key}")
+            _emit_lead("crl_letter_watch", f"crlletter:{r['id']}", key, text)
+            leads += 1
+    print("not covered: device decisions (the FDA publishes PMA approvals, not not-approvable letters; NovoCure's "
+          "Optune Mya letter of Nov 2026 is not public), and CBER products, which Drugs@FDA does not list")
     return 1 if leads else 0
 
 

@@ -21,7 +21,16 @@ def main():
     assert len(W.watch_list([r], dt.date(2026, 12, 25), 180)) == 1
     if got != want:
         print("FAIL --", got); sys.exit(1)
-    print("OK -- CRL letter watch matches by applicant or application number inside its window only.")
+    a = {"id": "pdufa_y", "type": "PDUFA", "st": "Decided", "oc": "Approved", "dcd": "2026-12-22", "name": "KLADGLO (x)",
+         "_d": {"decision_date_unsourced": True, "app_number": "NDA 220695"}}
+    items = [{"app": "NDA220695", "brand": "Other", "date": "2026-12-19"}, {"app": "NDA999999", "brand": "Kladglo", "date": "2026-12-22"},
+             {"app": "NDA111111", "brand": "Unrelated", "date": "2026-12-22"}, {"app": "NDA220695", "brand": "x", "date": "2026-10-01"}]
+    got2 = [(m[0]["app"], m[1]) for m in W.approval_matches(a, dt.date(2026, 12, 22), items)]
+    if got2 != [("NDA220695", "application number"), ("NDA999999", "drug name")]:
+        print("FAIL -- approvals", got2); sys.exit(1)
+    if len(W.approval_watch_list([a], dt.date(2026, 12, 25))) != 1:
+        print("FAIL -- approval watch list"); sys.exit(1)
+    print("OK -- CRL and approval letter watch match by applicant, application number or drug name inside the window only.")
 
 
 if __name__ == "__main__":

@@ -18,8 +18,8 @@ name: pdufa.bio news watch (every 3 hours; keeper every 15 minutes)
 #   watch_sponsor_newswire.py  the sponsor newsroom feeds it knows (no --discover: discovery stays in the rebuild)
 #   watch_edgar_8k.py          armed SEC registrants' newest 8-K / 6-K
 #   watch_fda_drugs_feed.py    the FDA's own press-release feed
-#   watch_crl_letters.py       2026-12-25: decided CRLs dated from a company release, against the FDA letters in the
-#                              committed CRL release (crl-letters.json); a matching letter is a lead to re-date the page
+#   watch_crl_letters.py       2026-12-25: decided CRLs and approvals dated from a release or FDA notice, against the FDA letters in the
+#                              committed CRL release and Drugs@FDA approvals; a letter with another day is a lead to re-date the page
 #   watch_resubmissions.py     2026-12-24: sponsors with a recent complete response letter and NO open row (8-K / 6-K), for
 #                              a resubmission or a new goal date, which the armed-only watchers cannot hear
 # Cost: about 8 FMP requests a run (5 symbols per request), ~770 a day on the paid plan the rebuild already uses.
