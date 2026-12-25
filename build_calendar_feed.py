@@ -123,7 +123,7 @@ def _past_readout_label(e, end, today):
             lab += f" {_human(rd)}"
         if is_tip(res):  # 2026-12-20: a trial-in-progress poster gives the study design only (Geron IMAGINE)
             lab = TIP_LABEL + (f", {_human(rd)}" if re.match(r"^\d{4}-\d{2}-\d{2}$", rd) else "")
-    iw = _interim_words(d_, _human)   # 2026-12-25: interim data released before the window closed (readout_interim)
+    iw = _interim_words(d_, _human, e)   # 2026-12-25: interim data released before the window closed (readout_interim)
     if iw:
         lab += f"; {iw}"
     return lab
@@ -205,7 +205,7 @@ def row_event(e, today, cutoff, runup_note, stamp):
             desc.append(f"{'Company source' if is_tip((e.get('_d') or {}).get('resolution')) else 'Results source'}: {ru}")
     elif e.get("st"):
         desc.append(f"Status: {e['st']}.")
-    ix = _interim(e.get("_d") or {}) if typ == "Readout" else None
+    ix = _interim(e.get("_d") or {}, e) if typ == "Readout" else None
     if ix:   # 2026-12-25: interim data released before the window closed, open or passed (readout_interim)
         desc.append(f"Interim data source ({_human(ix['date'])}): {ix['url']}")
     if e.get("oc"):

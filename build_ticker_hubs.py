@@ -308,7 +308,7 @@ def load_data():
                                       res_url=((r.get('_d') or {}).get('resolution') or {}).get('url'),
                                       res_kind=((r.get('_d') or {}).get('resolution') or {}).get('kind'),
                                       res_tip=is_tip((r.get('_d') or {}).get('resolution')),
-                                      interim=_interim(r.get('_d') or {}),
+                                      interim=_interim(r.get('_d') or {}, r),
                                       reg_status=str(((r.get('_d') or {}).get('registry') or {}).get('overall_status') or ''),
                                       drug_page=_drug_page(r),
                                       held=_held_label(r), held_url=(_held(r) or {}).get('url')))

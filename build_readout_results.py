@@ -141,7 +141,7 @@ def load_past_readouts():
         out.append({"id": r.get("id"), "t": r["t"], "ym": ym,
                     "name": r.get("name") or r["t"], "url": r.get("url") or "",
                     "resolution": d.get("resolution") or {}, "registry": d.get("registry") or {},
-                    "dp": r.get("dp") or "", "interim_release": d.get("interim_release")})
+                    "dp": r.get("dp") or "", "interim": _interim(d, r)})
     out.sort(key=lambda x: x["ym"], reverse=True)
     return out
 
@@ -178,6 +178,12 @@ def window_bounds(ym):
     start = dt.date(y, m, 1)
     end = (dt.date(y + (m == 12), (m % 12) + 1, 1) - dt.timedelta(days=1))
     return (start - dt.timedelta(days=6)).isoformat(), min(end + dt.timedelta(days=6), TODAY).isoformat()
+
+
+def _human_day(iso):
+    """2026-01-08 -> Jan 8, 2026."""
+    y, m, d = int(iso[:4]), int(iso[5:7]), int(iso[8:10])
+    return f"{dt.date(y, m, d):%b} {d}, {y}"
 
 
 def esc(s):
@@ -320,13 +326,18 @@ def build_section(readouts, key, limit):
             found = '<span style="color:#a7bcd9">Trial completed per ClinicalTrials.gov; no sponsor result on record</span>'
         else:
             found = '<span style="color:#7c93b6">Window passed; not yet checked</span>'
-        _ix = _interim({"interim_release": r.get("interim_release"), "resolution": res})
+        _ix = r.get("interim")
         if _ix:   # 2026-12-25: interim data released before the window closed (readout_interim)
-            found += (f'; <span style="color:#a7bcd9">interim data released {esc(_ix["date"])}</span>')
-        rows.append(
+            found = found[:-len("</span>")] + f'; interim data released {_human_day(_ix["date"])}</span>'
+        row_html = (
             f'<a class="row" href="{href}" rel="nofollow" style="display:flex;align-items:center;gap:12px">'
             f'<div style="min-width:150px"><div class="t">{esc(r["t"])} &middot; {win}</div>'
             f'<div class="d">{esc(r["name"])[:60]} &middot; {found}</div></div>{svg}{mv}</a>')
+        if _ix:   # the row is one link (to the result or the trial), so the interim release is linked beneath it
+            row_html = (f'<div>{row_html}<div class="note" style="margin:-4px 0 8px 12px">Interim data released '
+                        f'{_human_day(_ix["date"])}, before the window closed: <a href="{esc(_ix["url"])}" '
+                        f'rel="nofollow">company release</a></div></div>')
+        rows.append(row_html)
     if not rows and not crows:
         return ""
     conf_html = ""

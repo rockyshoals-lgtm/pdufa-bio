@@ -44,7 +44,35 @@ export async function resolveTier(req) {
 export function easternToday() {
   return new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
 }
+/* 2026-12-25 (upkeep red team, readout_interim.py): interim data the company released on or before the last day of
+   a readout's window. Mirrors readout_interim.interim(): a YYYY-MM-DD date, an https source, no sponsor results
+   release on the row, and a date no later than the window's end. */
+export function interimRelease(e) {
+  const d = (e && e._d) || {}, x = d.interim_release || {};
+  const date = String(x.date || ''), url = String(x.url || '');
+  if (!/^\d{4}-\d\d-\d\d$/.test(date) || !url.startsWith('https://')) return null;
+  if (d.resolution && d.resolution.state === 'sponsor_release') return null;
+  let end = '';
+  if (e.dp === 'month') {
+    const ym = String(e.dm || e.d || '').slice(0, 7);
+    if (/^\d{4}-\d\d$/.test(ym)) {
+      const last = new Date(Date.UTC(+ym.slice(0, 4), +ym.slice(5, 7), 0)).getUTCDate();
+      end = ym + '-' + String(last).padStart(2, '0');
+    }
+  } else if (/^\d{4}-\d\d-\d\d$/.test(String(e.d || '').slice(0, 10))) end = String(e.d).slice(0, 10);
+  if (!end || date > end) return null;
+  return { date, url };
+}
 export function liveStatus(e, today = easternToday()) {
+  const s = _liveStatus(e, today);
+  /* 2026-12-25: a passed window with no result says when the company released interim data, as the site does. */
+  if (s && e && e.type === 'Readout' && /^(Window passed|No topline as of|Completed per registry|Scheduled date passed|Results posted on ClinicalTrials\.gov)/.test(s)) {
+    const ix = interimRelease(e);
+    if (ix) return s + '; interim data released ' + ix.date;
+  }
+  return s;
+}
+function _liveStatus(e, today) {
   if (!e || !e.d) return null;
   const st = String(e.st || '');
   if (e.type === 'Conference') {
@@ -152,7 +180,9 @@ const CORE_EXTRA = ['nct_id','indication','market_cap_usd','market_cap_as_of','c
   'fda_action_date',
   /* 2026-10-03: the registry's own status on a readout row (ruling for leads #52) and the basis of a
      hand-assigned therapeutic area (item 3.3), so a consumer can see why a status or tag is what it is. */
-  'registry','ta_basis'];
+  'registry','ta_basis',
+  /* 2026-12-25: interim data released before a readout's window closed (date, source url, headline). */
+  'interim_release'];
 const DEPTH_KEYS = [];
 
 export function shape(e, tier) {
@@ -365,7 +395,7 @@ export async function serve(req, res, type) {
   if (q.ticker) { const set = String(q.ticker).toLowerCase().split(',').map(s=>s.trim()); rows = rows.filter(e => set.includes(String(e.t).toLowerCase())); }
   if (q.type)   rows = rows.filter(e => String(e.type).toLowerCase() === String(q.type).toLowerCase());
   if (q.ta)     rows = rows.filter(e => String(e.ta || '').toLowerCase() === String(q.ta).toLowerCase());
-  if (q.status) { const td = easternToday(); rows = rows.filter(e => String(liveStatus(e, td) || '').toLowerCase() === String(q.status).toLowerCase()); }
+  if (q.status) { const td = easternToday(); rows = rows.filter(e => String(liveStatus(e, td) || '').toLowerCase().split('; interim data released ')[0] === String(q.status).toLowerCase() || String(liveStatus(e, td) || '').toLowerCase() === String(q.status).toLowerCase()); }  /* 2026-12-25: the status matches with or without the interim words */
   if (q.from)   rows = rows.filter(e => (e.d || '') >= q.from);
   if (q.to)     rows = rows.filter(e => (e.d || '') <= q.to);
   if (q.q)      { const s = String(q.q).toLowerCase(); rows = rows.filter(e => (e.t+' '+e.name+' '+(e.company||'')).toLowerCase().includes(s)); }

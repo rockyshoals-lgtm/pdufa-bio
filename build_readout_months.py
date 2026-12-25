@@ -280,7 +280,7 @@ def render(rows, ym, today, site):
             if r.get("dp") == "day" and str(r["d"]) < today.isoformat():
                 words, url = found(r)
                 bits.append(ext(url, words) if url else esc(words))
-                ix = _interim(r.get("_d") or {})
+                ix = _interim(r.get("_d") or {}, r)
                 if ix:
                     bits.append(ext(ix["url"], f"interim data released {day(ix['date'])}"))
             out.append(row(r["t"], f"{when} (company-guided)", bits, site))
@@ -306,7 +306,7 @@ def render(rows, ym, today, site):
             if past:
                 words, url = found(r)
                 bits.append(ext(url, words) if url else esc(words))
-                ix = _interim(r.get("_d") or {})
+                ix = _interim(r.get("_d") or {}, r)
                 if ix:   # 2026-12-25: interim data released before the window closed (readout_interim)
                     bits.append(ext(ix["url"], f"interim data released {day(ix['date'])}"))
             out.append(row(r["t"], f"{mon(r['d'])} (est.)", bits, site))
