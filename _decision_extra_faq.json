@@ -451,5 +451,15 @@
    "Is there another VOYXACT PDUFA date?",
    "Yes. Otsuka's supplemental application for traditional approval has a PDUFA goal date of April 6, 2027 (Otsuka release of December 4, 2026)."
   ]
+ ],
+ "SGIOY-2026-06-01": [
+  [
+   "Is XOCOVA (ensitrelvir) FDA approved?",
+   "Yes. The FDA approved XOCOVA (ensitrelvir) on May 29, 2026 (NDA 220442) for post-exposure prophylaxis of COVID-19 in adults and adolescents 12 years and older after contact with someone who has COVID-19."
+  ],
+  [
+   "Was XOCOVA approved before its PDUFA date?",
+   "Yes. Shionogi gave a PDUFA action date of June 16, 2026; the FDA acted on May 29, 18 days earlier. Shionogi announced the approval on Sunday, May 31, 2026."
+  ]
  ]
 }

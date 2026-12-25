@@ -55040,5 +55040,43 @@ export default [
    "seo_desc": "The FDA granted accelerated approval to Otsuka's VOYXACT (sibeprenlimab-szsi) for IgA nephropathy on Nov 25, 2025, before its Nov 28 goal date. Sources: FDA and Otsuka.",
    "red_team": "2026-12-25: FDA page, Drugs@FDA record and both Otsuka releases read at source."
   }
+ },
+ {
+  "id": "pdufa_sgioy_2026-06-16",
+  "t": "SGIOY",
+  "company": "Shionogi & Co., Ltd.",
+  "d": "2026-06-16",
+  "dp": "day",
+  "name": "XOCOVA (ensitrelvir) - COVID-19 post-exposure prophylaxis (NDA)",
+  "type": "PDUFA",
+  "ta": "Infectious disease",
+  "cap": "Large",
+  "st": "Decided",
+  "oc": "Approved",
+  "dcd": "2026-06-01",
+  "url": "/fda-decision/SGIOY-2026-06-01",
+  "ua": "2026-12-25T20:53:04Z",
+  "_d": {
+   "indication": "Post-exposure prophylaxis of COVID-19 in adults and adolescents 12 years and older after contact with someone who has COVID-19",
+   "brand": "XOCOVA",
+   "inn": "ensitrelvir",
+   "app_type": "NDA (new molecular entity)",
+   "app_number": "NDA 220442",
+   "review_type": "Standard",
+   "source": "Shionogi release, September 2, 2025 (Business Wire)",
+   "source_url": "https://www.businesswire.com/news/home/20250902536554/en/FDA-Accepts-Shionogis-Ensitrelvir-NDA-as-the-First-Oral-Therapy-for-the-Prevention-of-COVID-19-Following-Exposure",
+   "source_quote": "The FDA has set an action date of June 16, 2026 under the Prescription Drug User Fee Act (PDUFA).",
+   "decision_source": "Shionogi release, May 31, 2026 (Business Wire)",
+   "decision_source_url": "https://www.businesswire.com/news/home/20260531335709/en/",
+   "decision_quote": "The approval occurred ahead of the Prescription Drug User Fee Act (PDUFA) action date of June 16, 2026.",
+   "announcement": "Shionogi release, May 31, 2026 (Business Wire)",
+   "announcement_url": "https://www.businesswire.com/news/home/20260531335709/en/",
+   "fda_action_date": "2026-05-29",
+   "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220442Orig1s000ltr.pdf",
+   "fda_action_record": "NDA 220442 ORIG-1",
+   "decision_date_note": "The FDA's action date, May 29, 2026, is from its approval letter (NDA 220442) and its Novel Drug Approvals for 2026 list. Shionogi announced it on Sunday May 31; 2026-06-01 is the first trading day after.",
+   "decision_note": "First approval of ensitrelvir in the US (FDA Novel Drug Approvals for 2026). The FDA acted on May 29, 18 days before the June 16, 2026 goal date.",
+   "seo_desc": "The FDA approved Shionogi's XOCOVA (ensitrelvir) on May 29, 2026 for COVID-19 post-exposure prophylaxis in people 12 and older, 18 days before its June 16 goal date."
+  }
  }
 ];

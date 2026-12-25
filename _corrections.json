@@ -2975,6 +2975,13 @@
    "was": "The page said “No FDA decision for VOYXACT (sibeprenlimab-szsi) is in pdufa.bio's decision archive, which begins in Jan 2025”, and listed only the April 6, 2027 goal date for traditional approval.",
    "now": "The FDA granted VOYXACT accelerated approval on November 25, 2025, to reduce proteinuria in adults with primary IgA nephropathy at risk for disease progression. The decision is in the archive at /fda-decision/OTSKY-2025-11-25; the April 6, 2027 goal date is for Otsuka's traditional-approval application.",
    "source": "FDA, Nov 25, 2025: https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-treatment-primary-immunoglobulin-nephropathy; Drugs@FDA BLA 761434 letter: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761434Orig1s000ltr.pdf; Otsuka release, Nov 25, 2025: https://www.otsuka-us.com/news/otsuka-receives-fda-accelerated-approval-voyxactr-sibeprenlimab-szsi-reduction-proteinuria"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/ticker/SGIOY",
+   "was": "Shionogi's page listed no FDA decision for XOCOVA (ensitrelvir), a 2026 novel approval.",
+   "now": "The FDA approved XOCOVA (ensitrelvir) on May 29, 2026 (NDA 220442) for COVID-19 post-exposure prophylaxis, 18 days before its June 16, 2026 PDUFA date. The decision is at /fda-decision/SGIOY-2026-06-01.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220442Orig1s000ltr.pdf"
   }
  ],
  "legacy": [
