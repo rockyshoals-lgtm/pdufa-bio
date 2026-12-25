@@ -4,12 +4,12 @@ PRODID:-//pdufa.bio//ticker catalysts//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:ALVO catalysts (pdufa.bio)
-X-WR-CALDESC:Dated catalysts pdufa.bio holds for ALVO: FDA PDUFA goal dates
-  and their outcomes\, readouts\, conference presentations and advisory com
- mittees. Refreshed daily. All-day on the US Eastern date\; an entry spanni
- ng a month or quarter is known only to that window. Each entry links its s
- ource. Facts only\, not investment advice. https://www.pdufa.bio/ticker/AL
- VO
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Alvotech (ALVO): FDA PDUFA
+  goal dates and their outcomes\, readouts\, conference presentations and a
+ dvisory committees. Refreshed daily. All-day on the US Eastern date\; an e
+ ntry spanning a month or quarter is known only to that window. Each entry 
+ links its source. Facts only\, not investment advice. https://www.pdufa.bi
+ o/ticker/ALVO
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -30,4 +30,40 @@ DTSTART:20071104T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-20dcd09ca376ec36524d@pdufa.bio
+DTSTAMP:20261225T204255Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ALVO FDA decision (Approved): AVT06 (JYELEI\, aflibercept-cyyn) - i
+ nterchangeable biosimilar to Eylea 2 mg
+DESCRIPTION:AVT06 (JYELEI\, aflibercept-cyyn) - interchangeable biosimilar 
+ to Eylea 2 mg\, Alvotech (ALVO).\nFDA decision: Approved. The FDA acted on
+  December 3\, 2026. No PDUFA goal date is on record.\nSource for the decis
+ ion: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435O
+ rig1s000ltr.pdf\npdufa.bio: https://www.pdufa.bio/fda-decision/ALVO-2026-1
+ 2-03\nAll-day\, on the US Eastern date. Facts only\, not investment advice
+ .
+LAST-MODIFIED:20261225T204255Z
+URL:https://www.pdufa.bio/fda-decision/ALVO-2026-12-03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pdufa-1ce921527a67729c423a@pdufa.bio
+DTSTAMP:20261225T204255Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:ALVO FDA decision (Approved): AVT05 (GOMOSDI and GOMOSDI VICI\, gol
+ imumab-akft) - biosimilars to Simponi and Simponi Aria
+DESCRIPTION:AVT05 (GOMOSDI and GOMOSDI VICI\, golimumab-akft) - biosimilars
+  to Simponi and Simponi Aria\, Alvotech (ALVO).\nFDA decision: Approved. T
+ he FDA acted on December 4\, 2026. No PDUFA goal date is on record.\nSourc
+ e for the decision: https://www.accessdata.fda.gov/drugsatfda_docs/applett
+ er/2026/761462Orig1s000ltr.pdf\npdufa.bio: https://www.pdufa.bio/fda-decis
+ ion/ALVO-2026-12-04\nAll-day\, on the US Eastern date. Facts only\, not in
+ vestment advice.
+LAST-MODIFIED:20261225T204255Z
+URL:https://www.pdufa.bio/fda-decision/ALVO-2026-12-04
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
