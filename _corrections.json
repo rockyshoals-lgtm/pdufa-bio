@@ -2978,6 +2978,20 @@
   },
   {
    "date": "2026-12-25",
+   "page": "/ticker/IMMX",
+   "was": "Immix Biopharma's NEXICART-2 trial of NXC-201, guided to topline results in Q3 2026, was marked “Reported” on Sep 29, 2026, as a positive readout.",
+   "now": "Window passed, no topline announced; interim data released Sep 29, 2026. Immix's release calls it “an interim update across all forty-five NEXICART-2 patients” and says the “NEXICART-2 final readout and BLA submission are planned in 2027”.",
+   "source": "Immix Biopharma release, Sep 29, 2026 (SEC 8-K exhibit 99.1): https://www.sec.gov/Archives/edgar/data/1873835/000149315226044761/ex99-1.htm"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/drug/lytenava",
+   "was": "The page listed only the FDA's Complete Response Letter of Dec 30, 2025 and answered “Has LYTENAVA (bevacizumab-vikg) been approved by the FDA? The application tracked here was not approved”.",
+   "now": "The FDA approved LYTENAVA (bevacizumab-vikg) on July 24, 2026 for neovascular (wet) age-related macular degeneration. The page lists that approval after the Dec 30, 2025 letter.",
+   "source": "FDA approval letter, BLA 761320 (Drugs@FDA): https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761320Orig1s000ltr.pdf; Outlook Therapeutics 8-K, July 24, 2026: https://www.sec.gov/Archives/edgar/data/0001649989/000110465926086685/tm2621316d1_ex99-1.htm"
+  },
+  {
+   "date": "2026-12-25",
    "page": "/ticker/SGIOY",
    "was": "Shionogi's page listed no FDA decision for XOCOVA (ensitrelvir), a 2026 novel approval.",
    "now": "The FDA approved XOCOVA (ensitrelvir) on May 29, 2026 (NDA 220442) for COVID-19 post-exposure prophylaxis, 18 days before its June 16, 2026 PDUFA date. The decision is at /fda-decision/SGIOY-2026-06-01.",
