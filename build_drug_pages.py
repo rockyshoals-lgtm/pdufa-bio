@@ -857,10 +857,16 @@ def main():
                   "capsule", "oral", "solution", "cream", "gel", "ointment", "topical",
                   "subcutaneous", "intravenous", "nasal", "spray", "powder", "suspension"}
     for slug in list(drugs):
-        m = re.search(r"\(([a-z][a-z0-9-]{4,40})((?:\s+[a-z-]+){0,2})\)\s*$", drugs[slug]["name"])
+        # 2026-12-25 (OMW, upkeep red team of #965): a capitalised generic in the brackets ("BEQALZI (Sonrotoclax)",
+        # the archive's own spelling) was never matched, so /drug/sonrotoclax said no FDA decision was on record.
+        m = re.search(r"\(([A-Za-z][a-z0-9-]{4,40})((?:\s+[a-z-]+){0,2})\)\s*$", drugs[slug]["name"])
         if not m or any(w not in FORM_WORDS for w in m.group(2).split()):
             continue
-        gen = slugify(re.sub(r"-[a-z]{4}$", "", m.group(1)))
+        # a capitalised bracket counts only after an all-capitals brand: "acalabrutinib (Calquence)" names the brand
+        # in its brackets, and the generic page must not hand its events to the brand page
+        if m.group(1)[:1].isupper() and not re.fullmatch(r"[A-Z][A-Z0-9 -]+", drugs[slug]["name"][:m.start()].strip()):
+            continue
+        gen = slugify(re.sub(r"-[a-z]{4}$", "", m.group(1).lower()))
         if gen and gen != slug and gen in drugs:
             g = drugs[gen]
             have = {(str(r.get("t") or ""), str(r.get("d") or "")) for r in g["rows"]}
@@ -871,6 +877,28 @@ def main():
                 g["marketed_as"] = (drugs[slug]["name"], slug)
                 print(f"  alias join: /drug/{gen} inherits {len(extra)} event(s) from "
                       f"/drug/{slug} ({drugs[slug]['name']})")
+
+    # 2026-12-25 (OMW, from the search thread): a page named by a code name or nickname whose approved PDUFA row carries
+    # the FDA brand (_d.brand) never named that brand when the brand has its own page: /drug/anito-cel (273 Bing AI
+    # citations) never said ZENDDMYA, /drug/cagrisema never said Glemway, /drug/mr-107a-02 never said KLADGLO. CBER
+    # products (CAR-T) are not in Drugs@FDA, so no Drugs@FDA match names the brand either. The page now states the
+    # marketing name and links the brand page, as the alias join does. Only an approved FDA row's own brand counts,
+    # only when /drug/<brand> exists, and never where the brand already shares a word with the page's name.
+    for slug, g in drugs.items():
+        if g.get("marketed_as"):
+            continue
+        for r in g["rows"]:
+            b = str((r.get("_d") or {}).get("brand") or "").strip()
+            if (not b or str(r.get("oc") or "") != "Approved"
+                    or str(r.get("type") or "").upper() not in ("PDUFA", "FDA DECISION", "FDA ACTION")):
+                continue
+            b0 = re.split(r"\s*[(+]", b)[0].strip()
+            bs = slugify(b0)
+            if bs and bs != slug and bs in drugs and not (_dfa_toks(b) & _dfa_toks(g["name"])):
+                g["marketed_as"] = (drugs[bs]["name"], bs)
+                g["row_brand"] = b0
+                print(f"  brand on file: /drug/{slug} is marketed as {b0} (/drug/{bs})")
+                break
 
     # regenerate from scratch: a vanished drug must lose its page.
     # Windows quirk (2026-08-12): synced folders set the ReadOnly attribute on directories, and
@@ -1093,7 +1121,10 @@ def main():
         dec0 = _dec[-1] if _dec else None      # (date, outcome, provenance, announced-only) of the latest decision
         _dfa_it, _dfa_first, _dfa_later = (None, None, None)
         _dfa_names = [name, slug.replace("-", " "), str(d.get("brand_alias") or ""),
-                      str((d.get("marketed_as") or ("", ""))[0])]
+                      # 2026-12-25 (#970 red team): a brand set from the page's own row (row_brand) stays out of the
+                      # Drugs@FDA search names, or /drug/phentolamine-ophthalmic matched RYZUMVI's supplement and lost
+                      # its use line, its "used for" FAQ and its title
+                      "" if d.get("row_brand") else str((d.get("marketed_as") or ("", ""))[0])]
         if dec0 is not None and dec0[1] == "Approved" and dec0[2] == "sourced" and slug not in _DFA_LEAVE:
             _dfa_it, _dfa_first, _dfa_later = dfa_match(dec0[0], _dfa_names)
             if _dfa_it is not None and dec0[3]:
@@ -1341,7 +1372,12 @@ def main():
         elif d.get("brand_alias") and not d.get("marketed_as"):
             about.append(f"{esc(d['brand_alias'])} is the brand name of {esc(slug)} "
                          f"(the name it carries since FDA approval); this page tracks both names.")
-        if d.get("marketed_as"):
+        if d.get("marketed_as") and d.get("row_brand"):
+            # 2026-12-25 (OMW): the brand comes from this page's own approved row, not an alias join; no events moved
+            bn, bslug = d["marketed_as"]
+            about.append(f'{name} is marketed as <a class="lit" href="/drug/{esc(bslug)}">{esc(d["row_brand"])}</a>, '
+                         f"the brand name of the FDA approval tracked below.")
+        elif d.get("marketed_as"):
             bn, bslug = d["marketed_as"]
             about.append(f'{name} is marketed as <a class="lit" href="/drug/{esc(bslug)}">'
                          f"{esc(bn)}</a>; the events below include those tracked under the "
@@ -1686,6 +1722,17 @@ def main():
             # no such match, a list of several brands names none.
             bn = (str(_dfa_it.get("brand") or "") if _dfa_it else (bl[0] if len(bl) == 1 else ""))
             bn = bn[:1].upper() + bn[1:].lower() if bn.isupper() else bn
+            # 2026-12-25 (OMW): with no Drugs@FDA brand for that day, the approved row's own brand, as the sponsor writes it
+            # never where Drugs@FDA lists that brand's approval as a supplement: RYZUMVI predates its Oct 16, 2026
+            # presbyopia supplement, and "approved ... as RYZUMVI" would read as a new brand
+            if not bn and d.get("row_brand"):
+                global _DFA
+                if _DFA is None:
+                    _DFA = _load_dfa()
+                _rb = str(d["row_brand"]).lower()
+                if not any(str(it.get("brand") or "").lower().startswith(_rb) and it.get("kind") == "efficacy supplement"
+                           for it in _DFA):
+                    bn = str(d["row_brand"])
             # Drugs@FDA's brand as written for the page: no code in brackets ("Imdelltra (Amg757)"), release and
             # strength suffixes in capitals ("Jakafi XR"), and none at all when the page's own name already carries
             # that brand ("Padcev Ejfv", "Lecanemab Autoinjector" on LEQEMBI IQLIK)

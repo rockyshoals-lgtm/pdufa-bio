@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "7dd004d3e93eed464b3816cfdb4e6ef60a3de297",
- "last_time_et": "2026-12-25 15:42 ET",
- "versions": 934,
+ "last_commit": "6c83c21856f2dd49039586feed1c6120456475fc",
+ "last_time_et": "2026-12-25 16:59 ET",
+ "versions": 937,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -49748,6 +49748,66 @@
    "t": "OTSKY",
    "name": "VOYXACT (sibeprenlimab-szsi) - IgA nephropathy (BLA, accelerated approval, priority review)",
    "st_was": "",
+   "st_now": "Decided"
+  },
+  {
+   "sha": "2acd6228af5fb8f10f18223a0cd12da28b8c31ce",
+   "ts": "2026-12-25 16:57 ET",
+   "id": "readout_immx_2026-09-30",
+   "field": "d",
+   "old": "2026-09-29",
+   "new": "2026-09-30",
+   "t": "IMMX",
+   "name": "NXC-201 readout",
+   "st_was": "Reported",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "2acd6228af5fb8f10f18223a0cd12da28b8c31ce",
+   "ts": "2026-12-25 16:57 ET",
+   "id": "readout_immx_2026-09-30",
+   "field": "dp",
+   "old": "day",
+   "new": "quarter",
+   "t": "IMMX",
+   "name": "NXC-201 readout",
+   "st_was": "Reported",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "2acd6228af5fb8f10f18223a0cd12da28b8c31ce",
+   "ts": "2026-12-25 16:57 ET",
+   "id": "readout_immx_2026-09-30",
+   "field": "st",
+   "old": "Reported",
+   "new": "Guided",
+   "t": "IMMX",
+   "name": "NXC-201 readout",
+   "st_was": "Reported",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "2acd6228af5fb8f10f18223a0cd12da28b8c31ce",
+   "ts": "2026-12-25 16:57 ET",
+   "id": "readout_immx_2026-09-30",
+   "field": "url",
+   "old": "https://www.sec.gov/Archives/edgar/data/1873835/000149315226044761/ex99-1.htm",
+   "new": "https://www.sec.gov/Archives/edgar/data/0001873835/000149315226013663/form8-k.htm",
+   "t": "IMMX",
+   "name": "NXC-201 readout",
+   "st_was": "Reported",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "6c83c21856f2dd49039586feed1c6120456475fc",
+   "ts": "2026-12-25 16:59 ET",
+   "id": "pdufa_otlk_2026-07-29",
+   "field": "name",
+   "old": "bevacizumab",
+   "new": "LYTENAVA (bevacizumab-vikg)",
+   "t": "OTLK",
+   "name": "LYTENAVA (bevacizumab-vikg)",
+   "st_was": "Decided",
    "st_now": "Decided"
   }
  ]

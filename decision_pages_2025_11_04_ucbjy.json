@@ -1,0 +1,18 @@
+[
+ {
+  "ticker": "UCBJY",
+  "date": "2025-11-04",
+  "outcome": "Approved",
+  "no_prices": true,
+  "fda_action_date": "2025-11-03",
+  "drug": "KYGEVVI (doxecitine and doxribtimine)",
+  "indication": "Thymidine kinase 2 deficiency (TK2d) in adults and children with an age of symptom onset on or before 12 years",
+  "company": "UCB SA",
+  "cap": "Large",
+  "headline": "The FDA approved UCB's KYGEVVI (doxecitine and doxribtimine) on November 3, 2025, the first treatment for thymidine kinase 2 deficiency (TK2d) in adults and children whose symptoms began at or before age 12.",
+  "h1": "KYGEVVI (doxecitine and doxribtimine) <span class=\"g\">FDA approval for TK2 deficiency</span>: Nov 3, 2025",
+  "pdufa_note": "The FDA approved KYGEVVI (doxecitine and doxribtimine) powder for oral solution on November 3, 2025 (<a href=\"https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf\" rel=\"noopener\" style=\"color:#e3ba5e\">FDA letter, NDA 219792</a>). UCB announced the approval that day at 22:00 CET, 4:00 PM ET, the US market close (<a href=\"https://www.ucb.com/newsroom/press-releases/article/us-fda-approves-kygevvir-doxecitine-and-doxribtimine-the-first-and-only-treatment-for-adults-and-children-living-with-thymidine-kinase-2-deficiency-tk2d\" rel=\"noopener\" style=\"color:#e3ba5e\">UCB, November 3, 2025</a>), so this page is filed under November 4, 2025, the first trading day after. UCB says the product held Orphan Drug, Breakthrough, Priority Review and Rare Pediatric Disease designations; it stated no PDUFA goal date, so no early or late margin is given.",
+  "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf",
+  "source_label": "FDA approval letter, NDA 219792"
+ }
+]

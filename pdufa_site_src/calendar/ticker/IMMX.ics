@@ -32,13 +32,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:readout_immx_2026-09-30@pdufa.bio
-DTSTAMP:20261012T005834Z
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20260930
-SUMMARY:IMMX Readout: NXC-201 readout
-DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.s
- ec.gov/Archives/edgar/data/1873835/000149315226044761/ex99-1.htm Source: p
- dufa.bio. Informational only\, not investment advice.
+DTSTAMP:20261225T202559Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20261001
+SUMMARY:~IMMX Readout: NXC-201 readout (window passed\, no topline announce
+ d\; interim data released Sep 29\, 2026)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Status: Window passed\, no topline announced\;
+  interim data released Sep 29\, 2026. Interim data source (Sep 29\, 2026):
+  https://www.sec.gov/Archives/edgar/data/1873835/000149315226044761/ex99-1
+ .htm Primary source: https://www.sec.gov/Archives/edgar/data/0001873835/00
+ 0149315226013663/form8-k.htm Source: pdufa.bio. Informational only\, not i
+ nvestment advice.
 URL:https://www.pdufa.bio/ticker/IMMX
 TRANSP:TRANSPARENT
 END:VEVENT
