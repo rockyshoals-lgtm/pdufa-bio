@@ -175,6 +175,18 @@ def main():
                  for r in rows if r.get("type") == "PDUFA" and (r.get("_d") or {}).get("fda_action_date")
                  and str((r.get("_d") or {}).get("fda_action_date")) != str(r.get("dcd", ""))[:10]}
 
+    # 2026-12-25 (OMW, upkeep red team on PR 934): a Complete Response Letter the FDA has not released but whose company
+    # filing dates the letter (crl_company_announced.json, each record re-read at its source): Incyte's 8-K filed March
+    # 6, 2026 says "On February 27, 2026, the U.S. Food and Drug Administration ("FDA") issued a Complete Response
+    # Letter". The page's slug keeps the filing day; the rebuild titled it "CRL Mar 6, 2026" and "received a Complete
+    # Response Letter on March 6, 2026", a letter day no source gives. Keyed on (ticker, announcement day).
+    company_letter = {}
+    _cp = os.path.join(HERE, "crl_company_announced.json")
+    for _r in (json.load(io.open(_cp, encoding="utf-8")).get("records", []) if os.path.exists(_cp) else []):
+        _t, _a, _c = str(_r.get("ticker") or "").upper(), str(_r.get("announce_date") or ""), str(_r.get("crl_date") or "")
+        if _t and _a and _c and _c != _a and re.fullmatch(r"\d{4}-\d{2}-\d{2}", _c):
+            company_letter[(_t, _a)] = (_c, str(_r.get("company_short") or _r.get("company") or "the company"),
+                                        str(_r.get("source_kind") or "release"))
     # 2026-10-03: archive pages dated by Drugs@FDA (sync_archive_fda_dates.py) carry the FDA date too
     _ap = os.path.join(HERE, "_fda_action_archive.json")
     for _slug, _e in (json.load(io.open(_ap, encoding="utf-8")) if os.path.exists(_ap) else {}).items():
@@ -305,6 +317,9 @@ def main():
         elif oc == "CRL" and (tk, dcd) in fda_dates:
             word_t, verb = (f"CRL {pretty(fda_dates[(tk, dcd)], short=True)}",
                             "received a Complete Response Letter dated")
+        elif oc == "CRL" and (tk, dcd) in company_letter:
+            word_t, verb = (f"CRL {pretty(company_letter[(tk, dcd)][0], short=True)}",
+                            "received a Complete Response Letter dated")
         elif oc == "CRL" and (tk, dcd) in announced:
             # 2026-12-11 (VNDA Quimilza): the sponsor's release dates its announcement, not the letter. "CRL Dec 11" /
             # "received a Complete Response Letter on" asserted a letter day no source gives; say "announced".
@@ -405,6 +420,9 @@ def main():
                     + (", its PDUFA goal date" if fdelta == 0 else
                        f", {-fdelta} {_dw(fdelta)} before its {pretty(goal)} PDUFA goal date" if fdelta is not None and fdelta < 0 else
                        f", {fdelta} {_dw(fdelta)} after its {pretty(goal)} PDUFA goal date" if fdelta is not None else ""))
+        elif oc == "CRL" and (tk, dcd) in company_letter:
+            _cl, _co, _kind = company_letter[(tk, dcd)]
+            when = f"{pretty(_cl)}, per {_co}'s {_kind} (announced {pretty(announced_iso(doc, dcd))})"
         elif (tk, dcd) in announced:
             # fits fix_meta_lengths' 158-char budget with a 40-char drug name; over budget that
             # step regenerates the whole snippet in its own shape and the caveat is lost
