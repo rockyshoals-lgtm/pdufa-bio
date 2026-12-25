@@ -2954,6 +2954,13 @@
    "was": "The nine /condition pages printed 502 catalysts that their sources date only to a quarter, a half or a year as a single day (396 from year rows, 93 from quarter rows and 13 shared by a year row and a quarter row), the last day of that window (for example Denali's first-quarter 2027 readout as 2027-03-31), a day no company named.",
    "now": "Each prints the window its source gave, as /readouts does: Q1 2027, First half of 2027, 2027, or the company's own words for a meeting window.",
    "source": "The date and stated precision of each row in pdufa.bio's dataset (api/v1/dataset.mjs), each with its company or registry source on the row's page"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/ticker/BHVN",
+   "was": "Biohaven's Phase 2 trial of taldefgrobep alfa in overweight and obesity (NCT07281495) was listed twice: once as a registry estimate for September 2026, shown after that month as “Window passed, no topline announced”, and once with Biohaven's own timing.",
+   "now": "One listing, with Biohaven's timing: topline data from the monotherapy and combination therapy portions of the trial in 2H 2027. Biohaven says “The study is being amended to include an assessment of taldefgrobep alfa in combination with a GLP-1-based therapy.”",
+   "source": "Biohaven press release, Oct 29, 2026 (PR Newswire): https://www.prnewswire.com/news-releases/biohaven-reports-recent-business-developments-and-third-quarter-2026-financial-results-302924206.html; ClinicalTrials.gov NCT07281495"
   }
  ],
  "legacy": [

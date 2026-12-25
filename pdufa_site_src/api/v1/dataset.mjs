@@ -4576,42 +4576,6 @@ export default [
   }
  },
  {
-  "id": "readout_bhvn_2026-09-15",
-  "t": "BHVN",
-  "company": "Biohaven Ltd.",
-  "d": "2026-09-15",
-  "dp": "month",
-  "name": "Taldefgrobep Alfa",
-  "type": "Readout",
-  "ta": "Metabolic",
-  "cap": "",
-  "st": "Estimated",
-  "url": "https://clinicaltrials.gov/study/NCT07281495",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": {
-    "nct": "NCT07281495",
-    "status": "active_not_recruiting",
-    "pcd": "2026-09",
-    "pcd_type": "estimated",
-    "updated": "2026-03-19",
-    "ongoing": true,
-    "title": "A Phase 2b, Multicenter, Randomized, Double-Blind, Placebo-Controlled, Multiple Dose Study With Open-Label Extension to Assess the Efficacy, Safety, and Pharmacokinetics of Subcutaneously Administered Taldefgrobep Alfa in Adults Living With Overweight and Obesity",
-    "brief_title": "Taldefgrobep Alfa in Adults With Overweight and Obesity"
-   },
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "source_url": "https://clinicaltrials.gov/study/NCT07281495",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-25",
-    "searched": "14 sponsor press releases (FMP) through 2026-12-25"
-   }
-  },
-  "dm": "2026-09"
- },
- {
   "id": "conf_aes_2026-12-04",
   "t": "AES",
   "company": "American Epilepsy Society Annual Meeting",
@@ -23053,7 +23017,9 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-10-29)"
     }
    ],
-   "ta_basis": "Company release: indication stated as Obesity"
+   "ta_basis": "Company release: indication stated as Obesity",
+   "supersedes_estimate": "readout_bhvn_2026-09-15",
+   "nct_stated": "NCT07281495"
   }
  },
  {
