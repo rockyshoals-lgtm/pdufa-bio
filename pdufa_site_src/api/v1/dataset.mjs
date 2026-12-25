@@ -25401,6 +25401,7 @@ export default [
   "ua": "2026-12-24T10:43:29Z",
   "url": "/pdufa/KPTI-xpovio-myelofibrosis",
   "_d": {
+   "listing": "The Pink Limited Market: KPTIQ (Karyopharm 8-K, Dec 2, 2026); Nasdaq: KPTI suspended Nov 11, 2026",
    "indication": "Myelofibrosis, in combination with ruxolitinib",
    "event_slug": "KPTI-xpovio-myelofibrosis",
    "application": "sNDA",
