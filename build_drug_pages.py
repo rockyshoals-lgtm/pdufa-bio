@@ -1099,7 +1099,10 @@ def main():
         dec0 = _dec[-1] if _dec else None      # (date, outcome, provenance, announced-only) of the latest decision
         _dfa_it, _dfa_first, _dfa_later = (None, None, None)
         _dfa_names = [name, slug.replace("-", " "), str(d.get("brand_alias") or ""),
-                      str((d.get("marketed_as") or ("", ""))[0])]
+                      # 2026-12-25 (#970 red team): a brand set from the page's own row (row_brand) stays out of the
+                      # Drugs@FDA search names, or /drug/phentolamine-ophthalmic matched RYZUMVI's supplement and lost
+                      # its use line, its "used for" FAQ and its title
+                      "" if d.get("row_brand") else str((d.get("marketed_as") or ("", ""))[0])]
         if dec0 is not None and dec0[1] == "Approved" and dec0[2] == "sourced" and slug not in _DFA_LEAVE:
             _dfa_it, _dfa_first, _dfa_later = dfa_match(dec0[0], _dfa_names)
             if _dfa_it is not None and dec0[3]:
@@ -1689,7 +1692,16 @@ def main():
             bn = (str(_dfa_it.get("brand") or "") if _dfa_it else (bl[0] if len(bl) == 1 else ""))
             bn = bn[:1].upper() + bn[1:].lower() if bn.isupper() else bn
             # 2026-12-25 (OMW): with no Drugs@FDA brand for that day, the approved row's own brand, as the sponsor writes it
-            bn = bn or str(d.get("row_brand") or "")
+            # never where Drugs@FDA lists that brand's approval as a supplement: RYZUMVI predates its Oct 16, 2026
+            # presbyopia supplement, and "approved ... as RYZUMVI" would read as a new brand
+            if not bn and d.get("row_brand"):
+                global _DFA
+                if _DFA is None:
+                    _DFA = _load_dfa()
+                _rb = str(d["row_brand"]).lower()
+                if not any(str(it.get("brand") or "").lower().startswith(_rb) and it.get("kind") == "efficacy supplement"
+                           for it in _DFA):
+                    bn = str(d["row_brand"])
             # Drugs@FDA's brand as written for the page: no code in brackets ("Imdelltra (Amg757)"), release and
             # strength suffixes in capitals ("Jakafi XR"), and none at all when the page's own name already carries
             # that brand ("Padcev Ejfv", "Lecanemab Autoinjector" on LEQEMBI IQLIK)
