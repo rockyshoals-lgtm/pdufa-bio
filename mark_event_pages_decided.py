@@ -482,6 +482,17 @@ def main():
         if not tk_cands and tk not in archive and slug not in hand:
             continue
         doc0 = io.open(p, encoding="utf-8", errors="replace").read()
+        # 2026-12-25 (CAMRF CAM2029 resubmission): a page that a PENDING dataset row links is that row's event,
+        # and the dataset says it is undecided, so no decision banner goes on it, from the dataset or the
+        # archive. /pdufa/CAMRF-cam2029-acromegaly-resub (the Dec 22, 2026 resubmission, goal date not
+        # announced) took the Dec 18, 2026 CRL of the application it answers, whose row has the same name
+        # tokens, because a not-announced page states no target date to filter on. A hand link still wins.
+        if f"/pdufa/{slug}" in pending_urls and slug not in hand:
+            if E in doc0:
+                io.open(p, "w", encoding="utf-8").write(doc0.split(B, 1)[0] + doc0.split(E, 1)[1])
+                changed += 1
+                print(f"  REMOVED banner on /pdufa/{slug}: a pending dataset row links this page")
+            continue
         # Already bannered: the page has named its decision. Re-validate THAT decision only
         # (dataset first, archive second) so a re-run is idempotent -- the rewrites below
         # change the title and remove the target-date fact the first-pass matching reads.
