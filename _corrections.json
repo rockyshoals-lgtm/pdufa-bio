@@ -3029,7 +3029,7 @@
    "date": "2026-12-25",
    "page": "/fda-decision/ABBV-2026-05-27",
    "was": "AbbVie's May 27, 2026 decision page (LINZESS, approved by the FDA May 21 and announced May 27) listed only LINZESS; DECNUPAZ, a novel approval the FDA made on May 27, 2026, was missing from the archive.",
-   "now": "The FDA approved DECNUPAZ (pivekimab sunirine-pvzy) on May 27, 2026 (BLA 761460) for BPDCN. It is shown on the same page, under Also decided this day, because the archive keeps one page and one share move per company per day. It is counted in the approvals ledger, the FDA approval letters page, the /decisions line for that day and its own drug page (/drug/decnupaz). It is not in counts built from the dataset (approval rate, approvals by company, decision timing), and the /decisions count for 2026 is unchanged (one page for the day).",
+   "now": "The FDA approved DECNUPAZ (pivekimab sunirine-pvzy) on May 27, 2026 (BLA 761460) for BPDCN. It is shown on the same page, under Also decided this day, because the archive keeps one page and one share move per company per day. It is counted in the approvals ledger, the FDA approval letters page, the /decisions line for that day and its own drug page (/drug/decnupaz, so the /drug index grows from 1,016 to 1,017 pages). It is not in counts built from the dataset (approval rate, approvals by company, decision timing), and the /decisions count for 2026 is unchanged (one page for the day).",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761460Orig1s000ltr.pdf"
   },
   {
@@ -3066,6 +3066,34 @@
    "was": "The page's link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\".",
    "now": "The link preview describes this page's own decision (AVT03 (SYBDENSI and FIDONCY)). The visible page was correct throughout; the page builder no longer copies that description.",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/OTSKY-2025-11-25",
+   "was": "When the page was first published (December 25, 2026), its link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\", until the next rebuild rewrote it.",
+   "now": "The link preview describes this page's own decision (VOYXACT). The visible page was correct throughout; the page builder no longer copies that description.",
+   "source": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-treatment-primary-immunoglobulin-nephropathy"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/GILD-2026-12-21",
+   "was": "When the page was first published (December 22 and 23, 2026), its link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\", until the next rebuild rewrote it.",
+   "now": "The link preview describes this page's own decision (ZENDDMYA). The visible page was correct throughout; the page builder no longer copies that description.",
+   "source": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/NVS-2026-12-15",
+   "was": "When the page was first published (December 15, 2026), its link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\", until the next rebuild rewrote it.",
+   "now": "The link preview describes this page's own decision (Khondaya). The visible page was correct throughout; the page builder no longer copies that description.",
+   "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/BMRN-2026-12-11",
+   "was": "When the page was first published (December 15, 2026), its link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\", until the next rebuild rewrote it.",
+   "now": "The link preview describes this page's own decision (POMBILITI and OPFOLDA). The visible page was correct throughout; the page builder no longer copies that description.",
+   "source": "https://www.prnewswire.com/news-releases/biomarins-pombiliti-cipaglucosidase-alfa-atga--opfolda-miglustat-receive-us-food-and-drug-administration-approval-to-expand-treatment-to-adolescents-12-years-of-age-and-older-with-late-onset-pompe-disease-302964904.html"
   }
  ],
  "legacy": [

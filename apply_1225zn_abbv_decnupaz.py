@@ -86,7 +86,7 @@ if not any(x.get("page") == f"/fda-decision/{PAGE}" and "DECNUPAZ" in x.get("now
         "now": ("The FDA approved DECNUPAZ (pivekimab sunirine-pvzy) on May 27, 2026 (BLA 761460) for BPDCN. It is shown on "
                 "the same page, under Also decided this day, because the archive keeps one page and one share move per "
                 "company per day. It is counted in the approvals ledger, the FDA approval letters page, the /decisions "
-                "line for that day and its own drug page (/drug/decnupaz). It is not in counts built from the dataset "
+                "line for that day and its own drug page (/drug/decnupaz, so the /drug index grows from 1,016 to 1,017 pages). It is not in counts built from the dataset "
                 "(approval rate, approvals by company, decision timing), and the /decisions count for 2026 is unchanged "
                 "(one page for the day)."),
         "source": LETTER})

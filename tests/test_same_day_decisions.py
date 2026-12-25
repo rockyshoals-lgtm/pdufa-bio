@@ -58,3 +58,9 @@ def test_same_day_entries_stay_out_of_the_dataset():
                 if num and re.search(r"(?<!\d)" + num + r"(?!\d)", v):
                     bad.append(f"{r['id']} carries {num} ({f}), the application of same-day entry {eid}")
     assert not bad, "\n  ".join(bad)
+
+
+if __name__ == "__main__":
+    test_same_day_entries_are_shown()
+    test_same_day_entries_stay_out_of_the_dataset()
+    print("PASS: same-day decisions are shown and stay out of the dataset")
