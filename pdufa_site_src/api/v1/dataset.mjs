@@ -12243,7 +12243,7 @@ export default [
  {
   "id": "pdufa_azn_2026-12-31",
   "t": "AZN",
-  "company": "Alexion, AstraZeneca Rare Disease",
+  "company": "AstraZeneca",
   "d": "2026-12-31",
   "dp": "month",
   "name": "Ultomiris (ravulizumab) - IgA nephropathy",
@@ -30356,7 +30356,7 @@ export default [
   "id": "readout_tecx_2027-01-31",
   "t": "TECX",
   "company": "Tectonic Therapeutic, Inc.",
-  "d": "2027-01-15",
+  "d": "2027-01-31",
   "dp": "month",
   "name": "TX45 Phase 2 APEX Phase 2 topline",
   "type": "Readout",
@@ -30387,13 +30387,14 @@ export default [
      "note": "created 2026-11-25 from the company's own statement (8-K 2026-11-05)"
     },
     {
-     "date": "2027-01-15",
+     "date": "2027-01-31",
      "changed": "2026-12-25",
-     "why": "Tectonic's 8-K of Nov 5, 2026: \u201cTopline results are expected by the end of January 2027.\u201d The row was labelled year precision; it is a January 2027 window, same last day."
+     "why": "Tectonic's 8-K of Nov 5, 2026: \u201cTopline results are expected by the end of January 2027.\u201d The row was labelled year precision; it is a January 2027 window, same last day (January 31, 2027)."
     }
    ],
    "ta_basis": "Company release: indication stated as Pulmonary hypertension with HFpEF (PH-HFpEF)"
-  }
+  },
+  "dm": "2027-01"
  },
  {
   "id": "readout_tecx_2027-12-31",
