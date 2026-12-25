@@ -966,6 +966,7 @@ jobs:
           # /fda-approvals/companies (every approval by company, CSV, a line on each /crl/company page) reads the
           # same cache. tests/test_fda_approval_weekdays.py, test_fda_approvals_companies.py.
           python build_fda_approvals_months.py
+          python sync_approval_rate_novel.py   # 2026-12-25: /fda-approval-rate gives FDA_NOVEL's count (search thread)
           python build_fda_approvals_companies.py || echo "::warning::/fda-approvals/companies not rebuilt this run; tests/test_fda_approvals_companies.py checks it against the cache"
           # 2026-11-25: /fda-approvals/drugs (every approval by application, CSV, with the released CRLs on the same
           # application number) and a line on each /crl/letter page; after build_crl_letters.py, which redraws those
