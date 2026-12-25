@@ -36,6 +36,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, "pdufa_site_src")
 sys.path.insert(0, HERE)
 from readout_tip import is_tip, LABEL as TIP_LABEL  # noqa: E402
+from readout_interim import interim as _interim, words as _interim_words  # noqa: E402
 DATASET = os.path.join(SITE, "api", "v1", "dataset.mjs")
 STATS = os.path.join(HERE, "runup_study_stats.json")
 OUT = os.path.join(SITE, "calendar.ics")
@@ -122,6 +123,9 @@ def _past_readout_label(e, end, today):
             lab += f" {_human(rd)}"
         if is_tip(res):  # 2026-12-20: a trial-in-progress poster gives the study design only (Geron IMAGINE)
             lab = TIP_LABEL + (f", {_human(rd)}" if re.match(r"^\d{4}-\d{2}-\d{2}$", rd) else "")
+    iw = _interim_words(d_, _human)   # 2026-12-25: interim data released before the window closed (readout_interim)
+    if iw:
+        lab += f"; {iw}"
     return lab
 
 
@@ -199,6 +203,9 @@ def row_event(e, today, cutoff, runup_note, stamp):
         ru = str(((e.get("_d") or {}).get("resolution") or {}).get("url") or "")
         if ru.startswith("https://"):
             desc.append(f"{'Company source' if is_tip((e.get('_d') or {}).get('resolution')) else 'Results source'}: {ru}")
+        ix = _interim(e.get("_d") or {})
+        if ix:
+            desc.append(f"Interim data source ({_human(ix['date'])}): {ix['url']}")
     elif e.get("st"):
         desc.append(f"Status: {e['st']}.")
     if e.get("oc"):

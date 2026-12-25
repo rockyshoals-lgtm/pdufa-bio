@@ -23,6 +23,7 @@ import urllib.request, urllib.error
 import sys as _tsys
 _tsys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from readout_tip import is_tip, LABEL as TIP_LABEL  # noqa: E402
+from readout_interim import interim as _interim  # noqa: E402
 
 SITE = "pdufa_site_src"
 PAGE = os.path.join(SITE, "readouts", "index.html")
@@ -140,7 +141,7 @@ def load_past_readouts():
         out.append({"id": r.get("id"), "t": r["t"], "ym": ym,
                     "name": r.get("name") or r["t"], "url": r.get("url") or "",
                     "resolution": d.get("resolution") or {}, "registry": d.get("registry") or {},
-                    "dp": r.get("dp") or ""})
+                    "dp": r.get("dp") or "", "interim_release": d.get("interim_release")})
     out.sort(key=lambda x: x["ym"], reverse=True)
     return out
 
@@ -319,6 +320,9 @@ def build_section(readouts, key, limit):
             found = '<span style="color:#a7bcd9">Trial completed per ClinicalTrials.gov; no sponsor result on record</span>'
         else:
             found = '<span style="color:#7c93b6">Window passed; not yet checked</span>'
+        _ix = _interim({"interim_release": r.get("interim_release"), "resolution": res})
+        if _ix:   # 2026-12-25: interim data released before the window closed (readout_interim)
+            found += (f'; <span style="color:#a7bcd9">interim data released {esc(_ix["date"])}</span>')
         rows.append(
             f'<a class="row" href="{href}" rel="nofollow" style="display:flex;align-items:center;gap:12px">'
             f'<div style="min-width:150px"><div class="t">{esc(r["t"])} &middot; {win}</div>'

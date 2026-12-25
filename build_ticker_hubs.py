@@ -33,6 +33,7 @@ import sys as _sys
 _sys.path.insert(0, HERE)
 from readout_links import drug_page as _drug_page, drug_title as _drug_title  # noqa: E402
 from readout_tip import is_tip, LABEL as TIP_LABEL  # noqa: E402
+from readout_interim import interim as _interim  # noqa: E402
 from whole_decision_names import page_names as _page_names, whole as _whole  # noqa: E402
 SITE = os.path.join(HERE, 'pdufa_site_src')
 TODAY = dt.date.today().isoformat()
@@ -307,6 +308,7 @@ def load_data():
                                       res_url=((r.get('_d') or {}).get('resolution') or {}).get('url'),
                                       res_kind=((r.get('_d') or {}).get('resolution') or {}).get('kind'),
                                       res_tip=is_tip((r.get('_d') or {}).get('resolution')),
+                                      interim=_interim(r.get('_d') or {}),
                                       reg_status=str(((r.get('_d') or {}).get('registry') or {}).get('overall_status') or ''),
                                       drug_page=_drug_page(r),
                                       held=_held_label(r), held_url=(_held(r) or {}).get('url')))
@@ -678,6 +680,11 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
             out.append(f'<a class="row" href="{esc(href)}"{ext}>'
                        f'<span class="t">{when}{badge}</span>'
                        f'<span class="d">{esc(r.get("drug") or "Clinical readout")}</span></a>')
+            if r.get('interim') and 'badge past' in badge:
+                # 2026-12-25 (upkeep red team): interim data released before the window closed (readout_interim)
+                out.append(f'<div class="note" style="margin:-2px 0 8px 12px;font-size:12.5px">Interim data released '
+                           f'{pretty(r["interim"]["date"])}, before the window closed: '
+                           f'<a href="{esc(r["interim"]["url"])}" rel="nofollow">company release</a></div>')
 
         # 2026-11-25 (David: link the readouts): each readout row links its source, so the drug pages those
         # readouts belong to are listed once beneath them (only pages that exist; readout_links.py).
