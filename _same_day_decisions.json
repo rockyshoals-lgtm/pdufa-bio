@@ -1,0 +1,29 @@
+{
+ "note": "Second FDA decisions on a company's decision day, shown on that day's page in an 'Also decided this day' block (inject_same_day_decisions.py). Kept out of the dataset so that no page-to-row resolver can take these facts for the page's own decision. Facts only; each from the source named.",
+ "entries": [
+  {
+   "id": "sameday_abbv_2026-05-27_decnupaz",
+   "t": "ABBV",
+   "company": "AbbVie",
+   "page": "ABBV-2026-05-27",
+   "anchor": "also-decnupaz",
+   "oc": "Approved",
+   "name": "DECNUPAZ (pivekimab sunirine-pvzy)",
+   "brand": "DECNUPAZ",
+   "inn": "pivekimab sunirine-pvzy",
+   "indication": "adults with blastic plasmacytoid dendritic cell neoplasm (BPDCN)",
+   "ta": "Oncology",
+   "app_number": "BLA 761460",
+   "fda_action_record": "BLA 761460 ORIG-1",
+   "fda_action_date": "2026-05-27",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761460Orig1s000ltr.pdf",
+   "fda_notice": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-pivekimab-sunirine-pvzy-blastic-plasmacytoid-dendritic-cell-neoplasm-ultra-rare",
+   "announcement": "AbbVie release, May 27, 2026",
+   "announcement_url": "https://news.abbvie.com/2026-05-27-U-S-FDA-Approves-DECNUPAZTM-pivekimab-sunirine-pvzy-for-Treatment-of-Adult-Patients-with-Blastic-Plasmacytoid-Dendritic-Cell-Neoplasm,-an-Ultra-Rare-and-Aggressive-Blood-Cancer-With-Limited-Treatment-Options",
+   "announcement_dateline": "AbbVie announced it in a release datelined North Chicago, Ill., May 27, 2026",
+   "goal_unsourced": true,
+   "added": "2026-12-25",
+   "by": "apply_1225zn_abbv_decnupaz.py"
+  }
+ ]
+}

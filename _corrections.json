@@ -2989,6 +2989,13 @@
    "was": "The page listed only the FDA's Complete Response Letter of Dec 30, 2025 and answered “Has LYTENAVA (bevacizumab-vikg) been approved by the FDA? The application tracked here was not approved”.",
    "now": "The FDA approved LYTENAVA (bevacizumab-vikg) on July 24, 2026 for neovascular (wet) age-related macular degeneration. The page lists that approval after the Dec 30, 2025 letter.",
    "source": "FDA approval letter, BLA 761320 (Drugs@FDA): https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761320Orig1s000ltr.pdf; Outlook Therapeutics 8-K, July 24, 2026: https://www.sec.gov/Archives/edgar/data/0001649989/000110465926086685/tm2621316d1_ex99-1.htm"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/ABBV-2026-05-27",
+   "was": "AbbVie's May 27, 2026 decision page listed only LINZESS; DECNUPAZ, a 2026 novel approval of the same day, was missing from the archive.",
+   "now": "The FDA approved DECNUPAZ (pivekimab sunirine-pvzy) on May 27, 2026 (BLA 761460) for BPDCN. It is shown on the same page, under Also decided this day, because the archive keeps one page and one share move per company per day. It is counted in the approvals ledger, the FDA approval letters page, the /decisions line for that day and its own drug page (/drug/decnupaz). It is not in counts built from the dataset (approval rate, approvals by company, decision timing), and the /decisions count for 2026 is unchanged (one page for the day).",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761460Orig1s000ltr.pdf"
   }
  ],
  "legacy": [

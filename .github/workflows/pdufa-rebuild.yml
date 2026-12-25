@@ -403,6 +403,12 @@ jobs:
       - name: "Decision pages cite the FDA record of the action date"
         run: python inject_fda_action_record.py
 
+      # 2026-12-25 (OMW): a second FDA decision on a company's decision day (AbbVie, May 27, 2026: DECNUPAZ beside
+      # LINZESS) is shown on that day's page in an "Also decided this day" block, rewritten from the dataset row.
+      # tests/test_same_day_decisions.py.
+      - name: "Same-day decisions: Also decided this day"
+        run: python inject_same_day_decisions.py
+
       - name: "Verified against: three dates, three sources, one line on every decision page"
         run: python inject_verified_against.py
 

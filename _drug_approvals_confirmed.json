@@ -208,6 +208,13 @@
    "brand": "VOYXACT",
    "source": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-treatment-primary-immunoglobulin-nephropathy",
    "by": "apply_1225zg_otsky_voyxact_aa.py"
+  },
+  {
+   "slug": "decnupaz",
+   "date": "2026-05-27",
+   "brand": "DECNUPAZ",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761460Orig1s000ltr.pdf",
+   "by": "apply_1225zn_abbv_decnupaz.py"
   }
  ]
 }
