@@ -39,6 +39,30 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", str(s or "").lower()).strip("-")
 
 
+def _adcom_box(d):
+    """2026-12-25 (OMW, Biohaven): an advisory committee meeting the FDA has noticed in the Federal Register for this
+    application, in the notice's own words (`adcom_agenda_quote`, `adcom_source_quote`), boxed apart from the sponsor's
+    words because it is the FDA's notice, not the company's. Only while the meeting is still ahead (Eastern date)."""
+    url = str(d.get("adcom_source_url") or "")
+    agenda = str(d.get("adcom_agenda_quote") or "").strip()
+    when = str(d.get("adcom_source_quote") or "").strip()
+    day = str(d.get("adcom_date") or "")
+    try:
+        from zoneinfo import ZoneInfo
+        import datetime as _dt
+        today = _dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    except Exception:
+        today = ""
+    if not (url.startswith("https://www.federalregister.gov/") and agenda and when and day >= today):
+        return ""
+    return (f'<div style="background:#0c1d38;border:1px solid #1e3a63;border-radius:12px;padding:13px 15px;margin:12px 0">'
+            f'<b style="color:#e3ba5e">FDA advisory committee meeting</b><div style="color:#9db3d4;font-size:13.5px;'
+            f'margin-top:6px;line-height:1.65">The FDA&#x27;s Federal Register notice: &ldquo;{_html.escape(agenda)}&rdquo;'
+            f'{_stop(agenda)} &ldquo;{_html.escape(when)}&rdquo;{_stop(when)} An advisory committee gives advice; the FDA '
+            f'is not bound by it. <a href="{_html.escape(url)}" rel="nofollow" style="color:#9ec5ff">Federal Register '
+            f'notice</a>.</div></div>')
+
+
 def main():
     src = io.open(os.path.join(SITE, "api", "v1", "dataset.mjs"), encoding="utf-8",
                   errors="replace").read().replace("\x00", "")
@@ -78,7 +102,7 @@ def main():
                if str(d.get("sponsor_caveat_3") or "").strip() else "")
             + (f' <a href="{_html.escape(url)}" rel="nofollow" style="color:#9ec5ff">'
                f'{_html.escape(label)}</a>.' if url.startswith("http") else "")
-            + "</div></div>" + E)
+            + "</div></div>" + _adcom_box(d) + E)
 
         # every event page for this application: the bare ticker and the drug slug
         # 2026-12-08 (COGT): when the row names its own event page, use it, not a slug guessed from the drug
@@ -270,7 +294,7 @@ def _block(r):
                f'{_stop(c3)}' if c3 else "")
             + (f' <a href="{_html.escape(url)}" rel="nofollow" style="color:#9ec5ff">{_html.escape(label)}</a>.'
                if url.startswith("http") else "")
-            + "</div></div>")
+            + "</div></div>" + _adcom_box(d))
 
 
 def drug_pages(rows):

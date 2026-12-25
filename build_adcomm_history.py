@@ -63,6 +63,29 @@ def meeting_dates(text, pub):
     return sorted(set(out))
 
 
+def _today_et():
+    try:
+        from zoneinfo import ZoneInfo
+        return dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    except Exception:
+        return dt.date.today().isoformat()
+
+
+def _long(day):
+    return f"{MONTHS[int(day[5:7]) - 1]} {int(day[8:10])}, {day[:4]}"
+
+
+def _pub_words(m):
+    """2026-12-25 (OMW, coordinator): "published 2026-12-28" read on Dec 25 was not yet true. A notice whose Federal
+    Register issue date is still ahead (Eastern) is "scheduled for publication", with the day it was posted for public
+    inspection where the FR gives it; on and after the issue date it is "published"."""
+    pub = str(m.get("pub") or "")
+    if pub and pub > _today_et():
+        pi = str(m.get("pi_filed") or "")
+        return f"scheduled for publication {_long(pub)}" + (f", posted for public inspection {_long(pi)}" if pi else "")
+    return f"published {pub}"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true")
@@ -97,6 +120,14 @@ def main():
                     cache[dn] = {"title": j["title"], "pub": j["publication_date"], "dates": j.get("dates") or "",
                                  "url": j.get("html_url") or r["fr_url"]}
                 time.sleep(0.2)
+        # 2026-12-25 (OMW): a notice posted for public inspection carries an issue date still ahead; keep the day it was
+        # filed for inspection (the FR's own filed_at, Eastern) so the page can say so instead of "published".
+        for dn, n in cache.items():
+            if str(n.get("pub") or "") > _today_et() and not n.get("pi_filed"):
+                j = get(f"https://www.federalregister.gov/api/v1/public-inspection-documents/{dn}.json")
+                if j and str(j.get("filed_at") or "")[:10]:
+                    n["pi_filed"] = str(j["filed_at"])[:10]
+                time.sleep(0.2)
         io.open(CACHE, "w", encoding="utf-8", newline="\n").write(json.dumps(cache, indent=1, sort_keys=True) + "\n")
         print(f"adcomm history: {found} FR notice(s) read from the Federal Register API; CSV seed {len(seed)}")
     meetings, skipped = [], {"device panel": 0, "not a committee meeting notice": 0, "no meeting date": 0}
@@ -118,7 +149,7 @@ def main():
             skipped["no meeting date"] += 1
             continue
         meetings.append({"doc": dn, "committee": committee, "dates": [d.isoformat() for d in ds], "status": status,
-                         "pub": n.get("pub"), "url": n.get("url") or f"https://www.federalregister.gov/d/{dn}",
+                         "pub": n.get("pub"), "pi_filed": n.get("pi_filed"), "url": n.get("url") or f"https://www.federalregister.gov/d/{dn}",
                          "in_seed_csv": dn in seeded})
     meetings.sort(key=lambda m: (m["dates"][0] if m["dates"] else m["pub"]), reverse=True)
     # render
@@ -140,7 +171,7 @@ def main():
             st = f' <span style="color:#ff8f6b">({m["status"]})</span>' if m["status"] else ""
             rows.append(f'<tr><td style="padding:5px 4px;white-space:nowrap">{when}</td><td style="padding:5px 4px">'
                         f'{html.escape(m["committee"])}{st}</td><td style="padding:5px 4px"><a href="{html.escape(m["url"], quote=True)}" '
-                        f'rel="noopener">FR {html.escape(m["doc"])}</a>, published {m["pub"]}</td></tr>')
+                        f'rel="noopener">FR {html.escape(m["doc"])}</a>, {_pub_words(m)}</td></tr>')
         rows.append("</table>")
     n_all = len(meetings)
     # Audit 2026-10-04 UX P1: join each hand-sourced vote (the "Meetings & results" cards) to its FR notice
