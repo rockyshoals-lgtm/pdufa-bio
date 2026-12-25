@@ -98,13 +98,13 @@
   ]
  },
  "ABBV-2026-06-26": {
-  "checked": "2026-12-22",
-  "name": "SKYRIZI (risankizumab-rzaa)",
-  "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "SKYRIZI",
-   "risankizumab-rzaa"
-  ]
+  "basis": "OMW 2026-12-25: FDA letter read (signed 06/26/2026 12:52 PM)",
+  "checked": "2026-12-24",
+  "date": "2026-06-26",
+  "name": "SKYRIZI (risankizumab-rzaa), pediatric psoriatic arthritis, ages 6 and older",
+  "oc": "Approved",
+  "record": "BLA 761105 S-045",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761105Orig1s045;761262Orig1s016ltr.pdf"
  },
  "ABBV-2026-11-23": {
   "checked": "2026-12-06",
@@ -1784,13 +1784,13 @@
   ]
  },
  "MRK-2026-06-12": {
-  "checked": "2026-12-22",
-  "name": "KEYTRUDA (pembrolizumab) and KEYTRUDA QLEX (",
-  "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "KEYTRUDA",
-   "pembrolizumab"
-  ]
+  "basis": "OMW 2026-12-25: FDA letter read (signed 06/12/2026 11:18 AM (Keytruda Qlex BLA 761467 S-009 at 11:34 AM))",
+  "checked": "2026-12-24",
+  "date": "2026-06-12",
+  "name": "KEYTRUDA (pembrolizumab) with WELIREG (belzutifan), adjuvant clear cell renal cell carcinoma",
+  "oc": "Approved",
+  "record": "BLA 125514 S-192",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s192ltr.pdf"
  },
  "MRK-2026-06-18": {
   "checked": "2026-12-22",
@@ -2111,13 +2111,13 @@
   "source_url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-supplement-noteworthy-approvals"
  },
  "PFE-2026-02-24": {
-  "checked": "2026-12-22",
-  "name": "BRAFTOVI (encorafenib) in combination with c",
-  "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "BRAFTOVI",
-   "encorafenib"
-  ]
+  "basis": "OMW 2026-12-25: FDA letter read (signed 02/24/2026 11:56 AM (S-019, traditional approval, 11:52 AM))",
+  "checked": "2026-12-24",
+  "date": "2026-02-24",
+  "name": "BRAFTOVI (encorafenib) with cetuximab and fluorouracil-based chemotherapy, BRAF V600E mCRC",
+  "oc": "Approved",
+  "record": "NDA 210496 S-021",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210496Orig1s021ltr.pdf"
  },
  "PFE-2026-05-01": {
   "checked": "2026-10-03",
@@ -2146,13 +2146,13 @@
   ]
  },
  "PFE-2026-06-24": {
-  "checked": "2026-12-22",
-  "name": "IBRANCE (palbociclib) in combination with tr",
-  "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "IBRANCE",
-   "palbociclib"
-  ]
+  "basis": "OMW 2026-12-25: FDA letter read (signed 06/24/2026 10:28 AM)",
+  "checked": "2026-12-24",
+  "date": "2026-06-24",
+  "name": "IBRANCE (palbociclib) with trastuzumab, with or without pertuzumab, and endocrine therapy, HR+/HER2+",
+  "oc": "Approved",
+  "record": "NDA 212436 S-012",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/212436Orig1s012ltr.pdf"
  },
  "PFE-2026-07-10": {
   "checked": "2026-12-22",
