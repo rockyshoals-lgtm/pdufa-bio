@@ -2073,18 +2073,18 @@
  },
  "NVO-2026-02-27": {
   "basis": "OMW 2026-12-25: FDA approval letter read directly (signed 02/27/2026 2:52 PM)",
+  "checked": "2026-12-24",
   "class": "EFFICACY",
+  "date": "2026-02-27",
+  "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761156Orig1s012,%20761156Orig1s014,%20761156Orig1s015ltr.pdf",
   "name": "Sogroya (somapacitan-beco), three pediatric indications",
+  "oc": "Approved",
   "record": "BLA 761156 S-012, S-014, S-015",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761156Orig1s012,%20761156Orig1s014,%20761156Orig1s015ltr.pdf",
   "terms": [
    "Sogroya",
    "somapacitan"
-  ],
-  "checked": "2026-12-24",
-  "date": "2026-02-27",
-  "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761156Orig1s012,%20761156Orig1s014,%20761156Orig1s015ltr.pdf",
-  "oc": "Approved",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761156Orig1s012,%20761156Orig1s014,%20761156Orig1s015ltr.pdf"
+  ]
  },
  "NVO-2026-03-19": {
   "checked": "2026-10-03",
