@@ -41126,7 +41126,7 @@ export default [
  {
   "id": "readout_azn_2027-06-30-sonesitatu",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "year",
   "name": "sonesitatug vedotin Phase 2 CLARITY-PanTumour01 data readout",
@@ -53491,7 +53491,7 @@ export default [
  {
   "id": "pdufa_azn_2027-06-30_sone-ve",
   "t": "AZN",
-  "company": "AstraZeneca/Alexion",
+  "company": "AstraZeneca",
   "d": "2027-06-30",
   "dp": "quarter",
   "dm": "2027-06",
