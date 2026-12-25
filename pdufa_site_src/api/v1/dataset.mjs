@@ -4008,6 +4008,8 @@ export default [
     "post_5d": 3.81,
     "source": "pdufa.bio run-up study (split-adjusted daily closes)"
    },
+   "brand": "GENGLYCOS",
+   "inn": "pariglasgene brecaparvovec-opnr",
    "fda_action_date": "2026-08-19",
    "fda_action_source_url": "https://www.fda.gov/media/194371/download",
    "fda_action_record": "CBER approval letter (GENGLYCOS)",
@@ -4073,8 +4075,8 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000033/ex991q12026_earningsxrelea.htm",
    "source": "Zymeworks 8-K 2026-05-07 (EX-99.1, Q1 2026 results)",
    "fda_action_date": "2026-08-25",
-   "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761416Orig1s003ltr.pdf",
-   "fda_action_record": "BLA 761416 S-003"
+   "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761416Orig1s002ltr.pdf",
+   "fda_action_record": "BLA 761416 S-002"
   },
   "oc": "Approved",
   "dcd": "2026-08-25"
@@ -4134,8 +4136,8 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000033/ex991q12026_earningsxrelea.htm",
    "source": "Zymeworks 8-K 2026-05-07 (EX-99.1) -- Jazz holds the BLA; Zymeworks licensed zanidatamab to Jazz",
    "fda_action_date": "2026-08-25",
-   "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761416Orig1s003ltr.pdf",
-   "fda_action_record": "BLA 761416 S-003"
+   "fda_action_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761416Orig1s002ltr.pdf",
+   "fda_action_record": "BLA 761416 S-002"
   },
   "oc": "Approved",
   "dcd": "2026-08-25"

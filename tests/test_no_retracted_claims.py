@@ -78,6 +78,12 @@ try:
     RETRACTED.update({s: v[1] for s, v in _R1222D.items()})
 except Exception:  # noqa: BLE001
     pass
+# 2026-12-25: Monjuvi's June 18, 2025 approval filed under Novartis; the FDA letter's applicant is Incyte (apply_1225o_handcheck_fixes.py).
+try:
+    from apply_1225o_handcheck_fixes import RETIRE as _R1225O
+    RETRACTED.update({s: v[1] for s, v in _R1225O.items()})
+except Exception:  # noqa: BLE001
+    pass
 # 2026-11-26: eight held pages that were not FDA decisions, and one re-keyed to its first US trading day (apply_1126d_held_real.py).
 try:
     from apply_1126d_held_real import RETIRE as _R1126D
