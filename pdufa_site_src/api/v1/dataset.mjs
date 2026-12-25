@@ -2126,6 +2126,12 @@ export default [
     "searched": "14 sponsor press releases (FMP) through 2026-12-25; ClinicalTrials.gov 2026-12-25",
     "note": "Jasper released updated BEACON data (Phase 1b/2a, chronic spontaneous urticaria) on Jan 8, 2026, before the trial's primary completion on Jul 8, 2026; no release after completion was found.",
     "earlier_release_url": "https://www.globenewswire.com/news-release/2026/01/08/3215192/0/en/Jasper-Therapeutics-Reports-Positive-Updated-Data-from-Briquilimab-Studies-in-Chronic-Spontaneous-Urticaria.html"
+   },
+   "interim_release": {
+    "date": "2026-01-08",
+    "url": "https://www.globenewswire.com/news-release/2026/01/08/3215192/0/en/Jasper-Therapeutics-Reports-Positive-Updated-Data-from-Briquilimab-Studies-in-Chronic-Spontaneous-Urticaria.html",
+    "headline": "Jasper Therapeutics Reports Positive Updated Data from Briquilimab Studies in Chronic Spontaneous Urticaria",
+    "checked": "2026-12-25"
    }
   },
   "dm": "2026-07"
@@ -9554,6 +9560,14 @@ export default [
     "results_first_submitted": null,
     "checked": "2026-12-25",
     "source_url": "https://clinicaltrials.gov/study/NCT06772597"
+   },
+   "interim_release": {
+    "date": "2026-06-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001649904/000162828026043170/ex991rytmprpwsatendo2026.htm",
+    "headline": "Rhythm Pharmaceuticals Presents Positive Interim Six-month Data from Phase 2 Trial of Setmelanotide in Patients with Prader-Willi Syndrome (PWS) at ENDO 2026",
+    "quote": "The 52-week trial remains ongoing, and 17 patients remain on active therapy as of June 12, 2026.",
+    "source": "Rhythm release, Boston, Jun 13, 2026 (exhibit 99.1 to its Form 8-K)",
+    "checked": "2026-12-25"
    }
   },
   "dm": "2026-11"
@@ -10369,15 +10383,13 @@ export default [
      "why": "ClinicalTrials.gov's primary-completion date for NCT06106308 is now 2027-04-16 (estimated; registry status active_not_recruiting, record updated 2026-11-09); the row's window moved from 2026-11 to 2027-04 on 2026-11-10. /readouts defines an estimated date as that registry window, so the row follows it."
     }
    ],
-   "resolution": {
-    "state": "sponsor_release",
+   "interim_release": {
     "date": "2026-06-02",
-    "headline": "Cardiff Oncology Announces Presentation of Positive Results from its Randomized, Controlled Phase 2 Trial of Onvansertib in First-Line RAS-Mutated mCRC at the 2026 ASCO Annual Meeting",
     "url": "https://www.biospace.com/press-releases/cardiff-oncology-announces-presentation-of-positive-results-from-its-randomized-controlled-phase-2-trial-of-onvansertib-in-first-line-ras-mutated-mcrc-at-the-2026-asco-annual-meeting",
-    "quote": "confirmed objective response rate of 72.2% (13/18), compared with 42.1% (8/19) for FOLFIRI/bev alone",
+    "headline": "Cardiff Oncology Announces Presentation of Positive Results from its Randomized, Controlled Phase 2 Trial of Onvansertib in First-Line RAS-Mutated mCRC at the 2026 ASCO Annual Meeting",
+    "basis": "Cardiff release (GlobeNewswire, San Diego, Jun 2, 2026; read on BioSpace's copy), naming NCT06106308 (CRDF-004): “Data Highlights from the ongoing Phase 2 trial (Data cut: March 18, 2026)”",
     "checked": "2026-12-25",
-    "reviewed": "2026-12-25",
-    "basis": "read by hand 2026-12-25: Cardiff Oncology release (GlobeNewswire, San Diego, June 2, 2026, no time printed; read on BioSpace's copy), which names NCT06106308 (CRDF-004); the release reports this trial and says “confirmed objective response rate of 72.2% (13/18), compared with 42.1% (8/19) for FOLFIRI/bev alone”"
+    "was_resolution": "sponsor_release (marked results released; moved 2026-12-25)"
    }
   },
   "dm": "2027-04"
