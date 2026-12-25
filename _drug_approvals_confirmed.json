@@ -229,6 +229,20 @@
    "brand": "SYBDENSI",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf",
    "by": "apply_1225zj_alvotech_approvals.py"
+  },
+  {
+   "slug": "xocova",
+   "date": "2026-05-29",
+   "brand": "XOCOVA",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220442Orig1s000ltr.pdf",
+   "by": "apply_1225zl_sgioy_xocova.py"
+  },
+  {
+   "slug": "kygevvi",
+   "date": "2025-11-03",
+   "brand": "KYGEVVI",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf",
+   "by": "apply_1225zm_ucbjy_kygevvi.py"
   }
  ]
 }
