@@ -2737,6 +2737,13 @@
    "was": "The decision pages for Ipsen's March 26, 2025 decision and Roche's February 4, 2025 decision showed 120-day run-ups of +3.8% and -0.4%, and the run-up study counted them in its T-120 and peak figures. Re-computed on the daily closes on file, those run-ups come out at -5.0% (8.8 points away) and -2.1% (1.7 points away), and the series behind the published figures is not on file.",
    "now": "Both 120-day run-ups are held as unverified: off the two pages, out of the study's T-120 and peak figures, and out of the hubs' run-up counts, until they are re-measured from one series of record. T-120 coverage moves from 1,130 to 1,128 of 1,165 events, the 2025 median peak run-up on /runup-by-year from +17.2% to +17.3%, and the all-years median peak run-up quoted across the site (home page, ticker hubs, calendar) from 17.2% to 17.3% (17.24 to 17.26 before rounding). The decision-day moves are unchanged.",
    "source": "pdufa_runup_bifrost_v2.csv rows IPSEY 2025-03-26 (T-120_T-1 0.038060, peak 0.130940) and RHHBY 2025-02-04 (T-120_T-1 -0.004053, peak 0.072188) re-computed on 2026-12-24 from conf_study/px_fmp.json with add_t120_baseline.py's method; held in _runup_t120_hold.json, which add_t120_baseline.py and backfill_runup_blanks.py read."
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/NVO-2026-03-03",
+   "was": "A decision page for Sogroya dated March 3, 2026, which cited no source, gave March 3 as the FDA's decision date and showed a -2.9% move measured on March 3, a day neither the FDA nor Novo Nordisk names.",
+   "now": "The FDA approved Sogroya (somapacitan-beco) for three more pediatric growth indications on February 27, 2026 (its letter for BLA 761156 S-012, S-014 and S-015 is signed at 2:52 PM), and Novo Nordisk announced it at 3:51 PM ET that day, before the US close. The decision now has its page on February 27, and its decision-day move is measured on the February 27 close against February 26. The page is retired and redirects to /fda-decision/NVO-2026-02-27.",
+   "source": "https://www.prnewswire.com/news-releases/fda-approves-novo-nordisks-sogroya-as-the-first-and-only-once-weekly-long-acting-growth-hormone-for-three-additional-pediatric-indications-302699946.html"
   }
  ],
  "legacy": [
