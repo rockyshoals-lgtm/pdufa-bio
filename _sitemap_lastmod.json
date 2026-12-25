@@ -139,9 +139,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-25",
-"hash": "6445372042369fc3",
+"hash": "b0aa3bf6027dc529",
 "hv": 3,
-"ts": "2026-12-25T09:17:31-05:00"
+"ts": "2026-12-25T10:39:46-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-12-25",
@@ -151,33 +151,33 @@
 },
 "pdufa_site_src/condition/cancer/index.html": {
 "date": "2026-12-25",
-"hash": "3945007ad27c11aa",
+"hash": "885411e017a5c1db",
 "hv": 3,
-"ts": "2026-12-25T09:17:33-05:00"
+"ts": "2026-12-25T10:39:47-05:00"
 },
 "pdufa_site_src/condition/cardiovascular/index.html": {
 "date": "2026-12-25",
-"hash": "b8fb1d09a66c1d57",
+"hash": "952728eb066a1a2b",
 "hv": 3,
-"ts": "2026-12-25T09:17:33-05:00"
+"ts": "2026-12-25T10:39:47-05:00"
 },
 "pdufa_site_src/condition/cns-neurology/index.html": {
 "date": "2026-12-25",
-"hash": "b08a6c504d6ece7e",
+"hash": "c17527620d4f405e",
 "hv": 3,
-"ts": "2026-12-25T09:17:33-05:00"
+"ts": "2026-12-25T10:39:47-05:00"
 },
 "pdufa_site_src/condition/hematology/index.html": {
 "date": "2026-12-25",
-"hash": "acddf6d71f0080fb",
+"hash": "95117684abb9b7b6",
 "hv": 3,
-"ts": "2026-12-25T09:17:33-05:00"
+"ts": "2026-12-25T10:39:47-05:00"
 },
 "pdufa_site_src/condition/immunology/index.html": {
 "date": "2026-12-25",
-"hash": "1d1f695be750b002",
+"hash": "4d3aceda12cc634d",
 "hv": 3,
-"ts": "2026-12-25T09:17:33-05:00"
+"ts": "2026-12-25T10:39:47-05:00"
 },
 "pdufa_site_src/condition/index.html": {
 "date": "2026-12-25",
@@ -187,27 +187,27 @@
 },
 "pdufa_site_src/condition/infectious-disease/index.html": {
 "date": "2026-12-25",
-"hash": "835f253b156fa740",
+"hash": "0bde540ce0704c61",
 "hv": 3,
-"ts": "2026-12-25T09:17:33-05:00"
+"ts": "2026-12-25T10:39:47-05:00"
 },
 "pdufa_site_src/condition/obesity-metabolic/index.html": {
 "date": "2026-12-25",
-"hash": "c2a900fd56d6af74",
+"hash": "51219c90ae57bc21",
 "hv": 3,
-"ts": "2026-12-25T09:17:33-05:00"
+"ts": "2026-12-25T10:39:47-05:00"
 },
 "pdufa_site_src/condition/ophthalmology/index.html": {
 "date": "2026-12-25",
-"hash": "ca2da1f92e6e52ae",
+"hash": "0326c97c0a37570b",
 "hv": 3,
-"ts": "2026-12-25T09:17:33-05:00"
+"ts": "2026-12-25T10:39:47-05:00"
 },
 "pdufa_site_src/condition/rare-disease/index.html": {
 "date": "2026-12-25",
-"hash": "5ade3b65f97d47ed",
+"hash": "561ffa1927fe64f1",
 "hv": 3,
-"ts": "2026-12-25T09:17:33-05:00"
+"ts": "2026-12-25T10:39:47-05:00"
 },
 "pdufa_site_src/conference/AAAAI/index.html": {
 "date": "2026-12-16",
@@ -589,9 +589,9 @@
 },
 "pdufa_site_src/corrections/index.html": {
 "date": "2026-12-25",
-"hash": "7b9192209358fec3",
+"hash": "d57a9c486201efc8",
 "hv": 3,
-"ts": "2026-12-25T09:17:33-05:00"
+"ts": "2026-12-25T10:39:47-05:00"
 },
 "pdufa_site_src/coverage/index.html": {
 "date": "2026-12-06",
@@ -6552,9 +6552,9 @@
 },
 "pdufa_site_src/drug/auxora/index.html": {
 "date": "2026-12-25",
-"hash": "180be1d19f14e6bf",
+"hash": "77ceabcf7f6ef50e",
 "hv": 3,
-"ts": "2026-12-25T05:09:07-05:00"
+"ts": "2026-12-25T10:39:52-05:00"
 },
 "pdufa_site_src/drug/avance-nerve/index.html": {
 "date": "2026-12-20",
@@ -18943,9 +18943,9 @@
 },
 "pdufa_site_src/glossary/index.html": {
 "date": "2026-12-25",
-"hash": "7837bc247b23fba2",
+"hash": "bc318b0e604c5ae0",
 "hv": 3,
-"ts": "2026-12-25T09:17:31-05:00"
+"ts": "2026-12-25T10:39:45-05:00"
 },
 "pdufa_site_src/index.html": {
 "date": "2026-12-25",
@@ -20830,9 +20830,9 @@
 },
 "pdufa_site_src/readouts/index.html": {
 "date": "2026-12-25",
-"hash": "afeb632242f43dcc",
+"hash": "fea0c5e2f3fe6e6e",
 "hv": 3,
-"ts": "2026-12-25T06:28:50-05:00"
+"ts": "2026-12-25T10:39:46-05:00"
 },
 "pdufa_site_src/readouts/oncology/index.html": {
 "date": "2026-12-25",
@@ -20919,15 +20919,15 @@
 },
 "pdufa_site_src/screener/index.html": {
 "date": "2026-12-25",
-"hash": "d29611bb3ab0a08b",
+"hash": "ee0c3b88e3c95c9b",
 "hv": 3,
-"ts": "2026-12-25T05:09:05-05:00"
+"ts": "2026-12-25T10:39:50-05:00"
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-25",
-"hash": "7352f46fd8644c5b",
+"hash": "e55bcad95dc6a934",
 "hv": 3,
-"ts": "2026-12-25T09:17:39-05:00"
+"ts": "2026-12-25T10:39:53-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-18",
@@ -21585,9 +21585,9 @@
 },
 "pdufa_site_src/ticker/CALC/index.html": {
 "date": "2026-12-25",
-"hash": "4b8da1e4ac3b7e00",
+"hash": "d7831ceb8ad68b26",
 "hv": 3,
-"ts": "2026-12-25T05:09:01-05:00"
+"ts": "2026-12-25T10:39:47-05:00"
 },
 "pdufa_site_src/ticker/CAMRF/index.html": {
 "date": "2026-12-25",
