@@ -1123,6 +1123,15 @@ def main():
             elif _m and _b and not (_dfa_toks(_m.group(2)) & (_dfa_toks(_b) | _dfa_toks(_g))) \
                     and not (_dfa_toks(_m.group(1)) & _dfa_toks(_b)):
                 _ap_name = f"{_b} ({_m.group(1)})"
+            # 2026-12-25 (SEO thread): a page named by its molecule alone ("Ziftomenib", "teclistamab") kept that bare
+            # name after approval, so its title and heading never named the brand readers search next ("Komzifti").
+            # Drugs@FDA's brand is added in front when its generic shares the page's molecule and the brand is not
+            # already in the name: "Komzifti (ziftomenib)". Code names ("MR-141") share no word with the generic and
+            # stay as they are. Where the brand has its own page (/drug/komzifti beside /drug/ziftomenib), the molecule
+            # page keeps its name: the brand page answers the brand search, and two pages titled alike read as one.
+            elif not _m and _b and _nt and (_nt & _gt) and not (_dfa_toks(name) & _dfa_toks(_b)) \
+                    and slugify(_b) not in drugs:
+                _ap_name = f"{_b} ({name[:1].lower() + name[1:] if name[:1].isupper() and name[1:2].islower() else name})"
         # a new strength or presentation the FDA approved as a supplement to an older brand's application, with no
         # first approval of its own on file (Wegovy HD under Wegovy's NDA, FUROSCIX ReadyFlow, neffy 1 mg): the page's
         # product is new, so it is not "expanded"; say whose application it was approved under
