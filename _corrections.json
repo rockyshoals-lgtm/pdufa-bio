@@ -2765,6 +2765,20 @@
    "was": "Its key facts and title gave November 7, 2025, the first US trading day after the announcement, as the FDA decision date, and its record line said the FDA's November 6 action was not matched to this decision.",
    "now": "The FDA approved Darzalex Faspro for high-risk smoldering multiple myeloma on November 6, 2025, per its letter for BLA 761145 S-029, signed 12:50 PM; Johnson & Johnson announced it that day at 5:07 PM ET, after the close. The page now gives both days.",
    "source": "FDA letter, BLA 761145 S-029 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761145Orig1s029ltr.pdf); Johnson & Johnson release, November 6, 2025 (PR Newswire)"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/pdufa/CORT-relacorilant",
+   "was": "The published dataset (api/v1) gave two quotes for this application, the application type (\"New Drug Application for relacorilant resubmitted\") and the indication (\"We resubmitted our New Drug Application (NDA) for relacorilant in Cushing's syndrome in June\"), under Corcept's December 11, 2026 extension release as source. Neither sentence is in that release.",
+   "now": "Both sentences are Corcept's own words from its July 29, 2026 release, which the row now names as the page the quotes come from. The March 17, 2027 goal date, the drug, the NDA and the indication are unchanged; both releases support them.",
+   "source": "Corcept Therapeutics release, July 29, 2026 (8-K exhibit 99.1); Corcept release, December 11, 2026"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/pdufa/AQST-libervant",
+   "was": "The published dataset (api/v1) gave, as the quote naming this application's type, a sentence of our own describing the FDA's letter, not a quotation.",
+   "now": "The quote is now the FDA's own heading, \"NDA 212641\", from its tentative approval letter to Aquestive Therapeutics for Libervant (diazepam) buccal film (signed August 30, 2022), which the row now links. The March 23, 2027 goal date and the NDA are unchanged.",
+   "source": "FDA tentative approval letter, NDA 212641, August 30, 2022; Aquestive Therapeutics release, November 3, 2026"
   }
  ],
  "legacy": [
