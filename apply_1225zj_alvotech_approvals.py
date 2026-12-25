@@ -47,7 +47,8 @@ EV = [
      "short": "AVT06 (Jyelei, aflibercept-cyyn)", "brand": "JYELEI", "inn": "aflibercept-cyyn",
      "ind": "Interchangeable biosimilar to Eylea (aflibercept) 2 mg", "ta": "Ophthalmology",
      "apps": "BLA 761435", "letters": [L + "761435Orig1s000ltr.pdf"], "crl": "November 24, 2025",
-     "quote": "biosimilar to and interchangeable with US-Eylea (aflibercept)",
+     "quote": "biosimilar to and interchangeable with US-Eylea (aflibercept)", "announced": "2026-12-04",
+     "rel": "https://finviz.com/news/430103/alvotech-receives-us-fda-approval-for-avt06-its-biosimilar-to-eylea",
      "lead": ("The FDA approved Alvotech's AVT06 as JYELEI (aflibercept-cyyn) injection on December 3, 2026, as "
               "biosimilar to and interchangeable with Eylea (aflibercept)"),
      "crl_page": "/fda-decision/ALVO-2025-11-24"},
@@ -56,7 +57,7 @@ EV = [
      "short": "AVT05 (Gomosdi and Gomosdi Vici, golimumab-akft)", "brand": "GOMOSDI", "inn": "golimumab-akft",
      "ind": "Biosimilars to Simponi and Simponi Aria (golimumab)", "ta": "Immunology",
      "apps": "BLA 761462 and BLA 761461", "letters": [L + "761462Orig1s000ltr.pdf", L + "761461Orig1s000ltr.pdf"],
-     "crl": "October 31, 2025 and November 26, 2025",
+     "crl": "October 31, 2025 and November 26, 2025", "crl_pages": ["/fda-decision/ALVO-2025-11-03", "/fda-decision/ALVO-2025-11-26"],
      "quote": "has approved GOMOSDI\u2122 and GOMOSDI VICI\u2122 (golimumab-akft)",
      "lead": ("The FDA approved Alvotech's AVT05 as GOMOSDI and GOMOSDI VICI (golimumab-akft) on December 4, 2026, "
               "biosimilars to Simponi and Simponi Aria; Teva holds exclusive U.S. rights"),
@@ -120,6 +121,16 @@ for e in EV:
                                  f"U.S. marketing authorizations."),
                "seo_desc": f"{e['lead']}. Source: FDA approval letter."}})
     add += 1
+for e in EV:
+    if not e.get("announced"):
+        continue
+    for r in rows:
+        if r["id"] == e["rid"] and r["_d"].get("announcement_url") != e["rel"]:
+            r["_d"]["announcement"] = "Alvotech release, December 4, 2026"
+            r["_d"]["announcement_url"] = e["rel"]
+            r["_d"]["decision_date_note"] = ("The FDA's letter for BLA 761435 is signed December 3, 2026; Alvotech "
+                                             "announced the approval on December 4, 2026.")
+            add += 1
 if add:
     io.open(P, "w", encoding="utf-8").write(src[:i] + json.dumps(rows, indent=1, ensure_ascii=asc) + src[j:])
 print(f"  {add} decided row(s) added")
@@ -180,10 +191,20 @@ import build_decision_page as bdp  # noqa: E402
 px = json.load(open(os.path.join(HERE, "_chart_pxcache.json")))
 for e in EV:
     links = " and ".join(f'<a href="{u}" {A}>FDA letter, BLA {u.rsplit("/", 1)[1][:6]}</a>' for u in e["letters"])
-    note = (f'{html.escape(e["lead"])} ({links}). The FDA\'s letter says Alvotech\'s June 4, 2026 resubmission was a '
-            f'complete response to its action letter of {e["crl"]} (<a href="{e["crl_page"]}">the Complete Response '
-            f'Letter</a>). Alvotech disclosed no PDUFA goal date for the resubmission, so no early or late margin is '
-            f'given.')
+    if e.get("crl_pages"):
+        crl_txt = (f'its letters say Alvotech\'s June 4, 2026 resubmissions were complete responses to its action letters '
+                   f'of October 31, 2025 (<a href="{e["crl_pages"][0]}">BLA 761462</a>) and November 26, 2025 '
+                   f'(<a href="{e["crl_pages"][1]}">BLA 761461</a>)')
+        note = (f'{html.escape(e["lead"])} ({links}). The FDA approved the two applications together; {crl_txt}. '
+                f'Alvotech disclosed no PDUFA goal date for the resubmissions, so no early or late margin is given.')
+    else:
+        note = (f'{html.escape(e["lead"])} ({links}). The FDA\'s letter says Alvotech\'s June 4, 2026 resubmission was a '
+                f'complete response to its action letter of {e["crl"]} (<a href="{e["crl_page"]}">the Complete Response '
+                f'Letter</a>). Alvotech disclosed no PDUFA goal date for the resubmission, so no early or late margin is '
+                f'given.')
+    if e.get("announced"):
+        note += (f' Alvotech announced the approval on December 4, 2026, the day after the FDA\'s letter '
+                 f'(<a href="{e["rel"]}" {A}>Alvotech, December 4, 2026</a>).')
     if e["page"] == "avt03":
         note = note.replace("Alvotech\'s June 4", "the June 4").replace("Alvotech disclosed no", "Neither company disclosed a")
         note += (f' Alvotech\'s release of December 4, 2026 says Dr. Reddy\'s holds the U.S. marketing authorizations '
@@ -200,6 +221,15 @@ for e in EV:
             "pdufa_note": note, "source": e["letters"][0], "source_label": f"FDA approval letter, {e['apps']}"}
     jsave(f"decision_pages_{e['day'].replace('-', '_')}_{e['t'].lower()}.json", [spec])
     bdp.build(spec, px)
+    if e.get("announced"):
+        # #968 red team: Alvotech announced AVT06 on Dec 4, the day after the FDA's letter; the page stays on Dec 3
+        # (Dec 4 is AVT05's page) and states the announcement day as a key fact, which announced_day.py reads
+        _pp = os.path.join(HERE, "pdufa_site_src", "fda-decision", e["slug"], "index.html")
+        _doc = io.open(_pp, encoding="utf-8").read()
+        _k = f'<div class="kv"><span>FDA decision date</span><b>{e["day"]}</b></div>'
+        if "<span>Announced</span>" not in _doc and _k in _doc:
+            _doc = _doc.replace(_k, _k + f'<div class="kv"><span>Announced</span><b>{e["announced"]}</b></div>', 1)
+            io.open(_pp, "w", encoding="utf-8", newline="").write(_doc)
 
 CORR = "_corrections.json"
 craw = io.open(os.path.join(HERE, CORR), encoding="utf-8").read()

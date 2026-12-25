@@ -55100,7 +55100,10 @@ export default [
    "decision_source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435Orig1s000ltr.pdf",
    "decision_quote": "biosimilar to and interchangeable with US-Eylea (aflibercept)",
    "decision_note": "The FDA's letter says Alvotech's June 4, 2026 resubmission was a complete response to its action letter of November 24, 2025.",
-   "seo_desc": "The FDA approved Alvotech's AVT06 as JYELEI (aflibercept-cyyn) injection on December 3, 2026, as biosimilar to and interchangeable with Eylea (aflibercept). Source: FDA approval letter."
+   "seo_desc": "The FDA approved Alvotech's AVT06 as JYELEI (aflibercept-cyyn) injection on December 3, 2026, as biosimilar to and interchangeable with Eylea (aflibercept). Source: FDA approval letter.",
+   "announcement": "Alvotech release, December 4, 2026",
+   "announcement_url": "https://finviz.com/news/430103/alvotech-receives-us-fda-approval-for-avt06-its-biosimilar-to-eylea",
+   "decision_date_note": "The FDA's letter for BLA 761435 is signed December 3, 2026; Alvotech announced the approval on December 4, 2026."
   }
  },
  {
