@@ -2971,6 +2971,13 @@
   },
   {
    "date": "2026-12-25",
+   "page": "/drug/voyxact",
+   "was": "The page said “No FDA decision for VOYXACT (sibeprenlimab-szsi) is in pdufa.bio's decision archive, which begins in Jan 2025”, and listed only the April 6, 2027 goal date for traditional approval.",
+   "now": "The FDA granted VOYXACT accelerated approval on November 25, 2025, to reduce proteinuria in adults with primary IgA nephropathy at risk for disease progression. The decision is in the archive at /fda-decision/OTSKY-2025-11-25; the April 6, 2027 goal date is for Otsuka's traditional-approval application.",
+   "source": "FDA, Nov 25, 2025: https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-treatment-primary-immunoglobulin-nephropathy; Drugs@FDA BLA 761434 letter: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761434Orig1s000ltr.pdf; Otsuka release, Nov 25, 2025: https://www.otsuka-us.com/news/otsuka-receives-fda-accelerated-approval-voyxactr-sibeprenlimab-szsi-reduction-proteinuria"
+  },
+  {
+   "date": "2026-12-25",
    "page": "/ticker/IMMX",
    "was": "Immix Biopharma's NEXICART-2 trial of NXC-201, guided to topline results in Q3 2026, was marked “Reported” on Sep 29, 2026, as a positive readout.",
    "now": "Window passed, no topline announced; interim data released Sep 29, 2026. Immix's release calls it “an interim update across all forty-five NEXICART-2 patients” and says the “NEXICART-2 final readout and BLA submission are planned in 2027”.",
