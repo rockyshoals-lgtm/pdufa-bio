@@ -3113,6 +3113,16 @@
    "permanent": true
   },
   {
+   "source": "/fda-decision/RHHBY-2026-02-20",
+   "destination": "/fda-decision/AZN-2026-02-20",
+   "permanent": true
+  },
+  {
+   "source": "/fda-decision/NVO-2026-03-03",
+   "destination": "/fda-decision/NVO-2026-02-27",
+   "permanent": true
+  },
+  {
    "source": "/drug/4d-150-4front-1",
    "destination": "/drug/4d-150",
    "permanent": true
@@ -4218,11 +4228,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/octreotide",
-   "destination": "/drug/cam2029",
-   "permanent": true
-  },
-  {
    "source": "/drug/ocu400-phase",
    "destination": "/drug/ocu400",
    "permanent": true
@@ -4583,7 +4588,7 @@
    "permanent": true
   },
   {
-   "source": "/drug/somapacitan",
+   "source": "/drug/somapacitan-beco",
    "destination": "/drug/sogroya",
    "permanent": true
   },
@@ -5235,16 +5240,6 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
-   "permanent": true
-  },
-  {
-   "source": "/fda-decision/RHHBY-2026-02-20",
-   "destination": "/fda-decision/AZN-2026-02-20",
-   "permanent": true
-  },
-  {
-   "source": "/fda-decision/NVO-2026-03-03",
-   "destination": "/fda-decision/NVO-2026-02-27",
    "permanent": true
   },
   {

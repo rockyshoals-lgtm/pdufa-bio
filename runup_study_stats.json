@@ -1,23 +1,23 @@
 {
- "n_events": 1165,
+ "n_events": 1174,
  "date_min": "2020-01-08",
  "date_max": "2026-12-22",
- "n_approval": 1006,
+ "n_approval": 1015,
  "n_crl": 159,
- "approval_rate": 86.4,
- "t120_coverage_n": 1128,
+ "approval_rate": 86.5,
+ "t120_coverage_n": 1137,
  "t120_coverage_pct": 96.8,
- "T-120_T-1_median_pct": 4.31,
- "T-120_T-1_mean_pct": 9.6,
- "T-120_T-7_median_pct": 4.45,
- "T-120_T-7_mean_pct": 9.48,
- "T-120_T-3_median_pct": 4.77,
- "T-120_T-3_mean_pct": 9.98,
- "T-120_peak_median_pct": 17.26,
- "T-120_peak_mean_pct": 28.63,
- "runup_30d_median": 0.72,
- "runup_21d_median": 0.31,
- "runup_14d_median": 0.17,
+ "T-120_T-1_median_pct": 4.34,
+ "T-120_T-1_mean_pct": 9.53,
+ "T-120_T-7_median_pct": 4.44,
+ "T-120_T-7_mean_pct": 9.42,
+ "T-120_T-3_median_pct": 4.76,
+ "T-120_T-3_mean_pct": 9.91,
+ "T-120_peak_median_pct": 17.22,
+ "T-120_peak_mean_pct": 28.52,
+ "runup_30d_median": 0.76,
+ "runup_21d_median": 0.35,
+ "runup_14d_median": 0.18,
  "runup_7d_median": -0.02,
  "runup_5d_median": 0.0,
  "runup_3d_median": 0.0,
@@ -25,10 +25,10 @@
  "post_1d_median_approval": 0.11,
  "post_1d_median_crl": -1.98,
  "post_2d_median": 0.1,
- "post_2d_median_approval": 0.46,
+ "post_2d_median_approval": 0.45,
  "post_2d_median_crl": -5.95,
- "post_5d_median": -0.08,
- "post_5d_median_approval": 0.4,
+ "post_5d_median": -0.05,
+ "post_5d_median_approval": 0.41,
  "post_5d_median_crl": -6.42,
  "cohort_abs_move": {
   "Nano (<$50M)": {
@@ -40,16 +40,16 @@
    "n": 124
   },
   "Small ($300M-$2B)": {
-   "median_abs_pct": 3.4674,
-   "n": 158
+   "median_abs_pct": 3.4464,
+   "n": 159
   },
   "Mid ($2B-$10B)": {
-   "median_abs_pct": 2.3654,
-   "n": 173
+   "median_abs_pct": 2.3657,
+   "n": 174
   },
   "Large (>$10B)": {
-   "median_abs_pct": 0.9871,
-   "n": 678
+   "median_abs_pct": 0.9877,
+   "n": 685
   }
  },
  "by_year": {
@@ -108,13 +108,13 @@
    "approval_rate": 88.5
   },
   "2026": {
-   "n": 187,
-   "t120_median_pct": 13.36,
-   "t120_peak_median_pct": 25.91,
-   "t120_n": 187,
-   "runup_30d_median": 2.66,
-   "post_1d_median": -0.05,
-   "approval_rate": 89.3
+   "n": 196,
+   "t120_median_pct": 12.29,
+   "t120_peak_median_pct": 25.7,
+   "t120_n": 196,
+   "runup_30d_median": 2.69,
+   "post_1d_median": -0.06,
+   "approval_rate": 89.8
   }
  }
 }
