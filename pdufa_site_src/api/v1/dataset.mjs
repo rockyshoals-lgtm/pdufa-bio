@@ -2451,7 +2451,7 @@ export default [
   "company": "Outlook Therapeutics, Inc.",
   "d": "2026-07-29",
   "dp": "day",
-  "name": "bevacizumab",
+  "name": "LYTENAVA (bevacizumab-vikg)",
   "type": "PDUFA",
   "ta": "",
   "cap": "Micro",
@@ -2486,7 +2486,12 @@ export default [
    "fda_action_record": "BLA 761320 ORIG-1",
    "source": "Outlook Therapeutics 8-K 2026-06-16 (EX-99.1)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1649989/000110465926074346/tm2618010d1_ex99-1.htm",
-   "source_quote": "The FDA set a Prescription Drug User Fee Act (PDUFA) goal date of July 29, 2026."
+   "source_quote": "The FDA set a Prescription Drug User Fee Act (PDUFA) goal date of July 29, 2026.",
+   "name_fix": {
+    "checked": "2026-12-25",
+    "was": "bevacizumab",
+    "why": "Outlook's approved product is LYTENAVA (bevacizumab-vikg), BLA 761320; the Dec 30, 2025 CRL page names it so, and /drug/lytenava missed the approval"
+   }
   },
   "oc": "Approved",
   "dcd": "2026-07-24"
