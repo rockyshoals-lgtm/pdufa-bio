@@ -2992,6 +2992,27 @@
   },
   {
    "date": "2026-12-25",
+   "page": "/drug/avt06",
+   "was": "The page answered that the application was not approved, citing only the Complete Response Letter of November 24, 2025.",
+   "now": "The FDA approved Alvotech's AVT06 as JYELEI (aflibercept-cyyn) injection on December 3, 2026, as biosimilar to and interchangeable with Eylea (aflibercept) (BLA 761435). The approval is in the archive at /fda-decision/ALVO-2026-12-03 (2026-12).",
+   "source": "FDA approval letter(s): https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/drug/avt05",
+   "was": "The page answered that the application was not approved, citing only the Complete Response Letter of November 26, 2025.",
+   "now": "The FDA approved Alvotech's AVT05 as GOMOSDI and GOMOSDI VICI (golimumab-akft) on December 4, 2026, biosimilars to Simponi and Simponi Aria; Teva holds exclusive U.S. rights (BLA 761462 and BLA 761461). The approval is in the archive at /fda-decision/ALVO-2026-12-04 (2026-12).",
+   "source": "FDA approval letter(s): https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761462Orig1s000ltr.pdf; https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761461Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/drug/avt03",
+   "was": "The page answered that the application was not approved, citing only the Complete Response Letter of December 30, 2025.",
+   "now": "The FDA approved AVT03 as SYBDENSI and FIDONCY (denosumab-bcfi) on December 4, 2026, biosimilar to and interchangeable with Prolia and Xgeva; Dr. Reddy's holds the U.S. marketing authorizations (BLA 761471). The approval is in the archive at /fda-decision/RDY-2026-12-04 (2026-12).",
+   "source": "FDA approval letter(s): https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
    "page": "/ticker/SGIOY",
    "was": "Shionogi's page listed no FDA decision for XOCOVA (ensitrelvir), a 2026 novel approval.",
    "now": "The FDA approved XOCOVA (ensitrelvir) on May 29, 2026 (NDA 220442) for COVID-19 post-exposure prophylaxis, 18 days before its June 16, 2026 PDUFA date. The decision is at /fda-decision/SGIOY-2026-06-01.",
