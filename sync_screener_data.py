@@ -62,6 +62,14 @@ def date_text(r):
     return lab + (" (est.)" if r.get("st") == "Estimated" else "")
 
 
+RES_MARK = {
+    "sponsor_release": lambda res: ("Results presented" if res.get("kind") == "presentation" else "Results released"),
+    "no_topline": lambda res: "Window passed, no topline announced",
+    "company_stopped": lambda res: "Stopped by company",
+    "results_posted_registry": lambda res: "Results posted to registry",
+}
+
+
 def screener_row(r):
     """The DATA entry for one dataset row (also used by tests/test_date_precision.py).
 
@@ -81,6 +89,11 @@ def screener_row(r):
     # every other row opened its page here. Each now opens the site's own page, which links the same source one click on.
     if str(out["url"]).startswith("http") and out["t"]:
         out["url"] = on_site(r, out)
+    # 2026-12-25 (OMW, upkeep red team): a readout whose result we looked up carries it in _d.resolution (the ticker hubs
+    # print it); the table showed it as a bare date. The mark says what happened, in the hubs' words.
+    res = (r.get("_d") or {}).get("resolution") or {}
+    if r.get("type") == "Readout" and res.get("state") in RES_MARK:
+        out["oc"] = RES_MARK[res["state"]](res)
     decided = r.get("type") == "PDUFA" and r.get("st") == "Decided"
     if decided and r.get("oc"):
         out["oc"] = str(r.get("oc"))
