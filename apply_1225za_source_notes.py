@@ -6,16 +6,18 @@ source on 2026-12-25 (UTC). Idempotent.
    the quoted sentence is, in place of a Finviz reprint.
 2. Denali zafinofusp alfa congress readout (942): the quoted sentence ("...at a medical congress in the first quarter
    of 2027.") is in Denali's Nov 3, 2026 Q3 release, not in the Dec 7 8-K exhibit the row cited. The row cites the
-   Dec 7 release, which names WORLDSymposium 2027 (Jan. 31-Feb. 4): the row moves to that window (stored at year
-   precision on its last day, like the other cross-month windows, so the page prints the meeting's dates) with a
-   date_history entry; the Nov 3 sentence is kept as earlier_source.
+   Nov 3 release again and stays Q1 2027 on every surface; the Dec 7 release, which names WORLDSymposium 2027 (Jan.
+   31-Feb. 4, no presentation day), is kept verbatim as newer_source. (A cross-month window stored at year precision
+   printed a bare "2027" on several surfaces and fell off the calendar feeds, so it is not used.)
 3. Immutep TACTI-003 Part B (942): the label matches Immutep's Nov 5 release ("14 December 2026, 17:30 GMT"). The
    result note now says Immutep first released the final OS result with the abstract on Dec 9, 2026, 19:15 ET.
 4. AstraZeneca Datroway and Enhertu readouts (940): AstraZeneca's 9M/Q3 2026 clinical-trials appendix marks eight of
    these trials "Partnered (Daiichi Sankyo)"; those rows name Daiichi Sankyo as partner. AVANZAR's entry carries no
    such line, so it gets none.
 5. /corrections: one entry for the 35 AstraZeneca rows that were labelled "AstraZeneca/Alexion" until PR 940.
-6. Run-up company sizes (918): a measured size within 5% of a tier boundary carries `tier_note` (records only; the
+6. /condition pages printed quarter, half and year rows as a single day (their keyed last day); build_condition_pages
+   now prints the stated window. One /corrections entry. Guard: tests/test_condition_dates_precision.py.
+7. Run-up company sizes (918): a measured size within 5% of a tier boundary carries `tier_note` (records only; the
    by-size figures stay held). measure_runup_mcap.py writes the same note on its next run.
 """
 import io
@@ -35,8 +37,8 @@ DNLI_DEC7_GNW = ("https://www.globenewswire.com/news-release/2026/12/07/3416243/
                  "positive-topline-results-from-pivotal-phase-1-2-study-of-zafinofusp-alfa-dnl126-in-sanfilippo-syndrome-"
                  "type-a-mps-iiia.html")
 DNLI_WIN = "2027-01-31..2027-02-04"
-DNLI_DEC7_QUOTE = ("Detailed results from the study will be presented at WORLD Symposium \u2122 2027, held Jan. 31-Feb. 4 "
-                   "in San Diego, California.")
+DNLI_DEC7_QUOTE = ("Detailed results from the study will be presented at WORLDSymposium\u2122 2027, held Jan. 31-Feb. 4 in "
+                   "San Diego, California.")
 DNLI_DEC7 = "https://www.sec.gov/Archives/edgar/data/0001714899/000171489926000123/ex9912026pressrelease12726.htm"
 IMMP_ABS = ("https://www.globenewswire.com/news-release/2026/12/10/3418796/0/en/immutep-announces-final-overall-"
             "survival-results-reinforcing-the-potential-of-chemo-free-therapy-in-first-line-pd-l1-negative-head-and-"
@@ -77,26 +79,22 @@ def main():
 
     r = R["readout_dnli_2027-03-31"]
     d = r["_d"]
-    if d.get("guided_window") != DNLI_WIN:
-        r["d"], r["dp"], r["url"] = "2027-02-04", "year", DNLI_DEC7_GNW
-        r.pop("dm", None)
+    want_newer = {"date": "2026-12-07", "url": DNLI_DEC7_GNW, "quote": DNLI_DEC7_QUOTE, "note": (
+        "Denali's Dec 7, 2026 release (GlobeNewswire, 8:00 ET; 8-K EX-99.1) names the meeting, WORLDSymposium 2027, "
+        "January 31 to February 4, 2027, inside the first quarter of 2027. It gives no presentation day.")}
+    if r.get("dp") != "quarter" or d.get("newer_source") != want_newer or d.get("source_url") != DNLI_Q3:
+        r["d"], r["dp"], r["dm"], r["url"] = "2027-03-31", "quarter", "2027-03", DNLI_Q3
         d.update({
-            "guided_precision": "window", "guided_window": DNLI_WIN,
-            "guided_label": "WORLDSymposium 2027, January 31 to February 4, 2027",
-            "guided_filed": "2026-12-07", "guided_form": "press release (8-K EX-99.1)",
-            "guidance_text": DNLI_DEC7_QUOTE, "date_quote": DNLI_DEC7_QUOTE,
-            "source_url": DNLI_DEC7_GNW,
-            "source": "company guidance (Denali Therapeutics release, Dec 7, 2026, GlobeNewswire; 8-K EX-99.1)",
-            "earlier_source": {"date": "2026-11-03", "url": DNLI_Q3, "quote": (
-                "Denali plans to present additional data from the Phase 1/2 study at a medical congress in the first "
-                "quarter of 2027.")}})
-        d.pop("source_quote", None)
-        d.pop("newer_source", None)
-        hist = d.setdefault("date_history", [])
-        if not any(h.get("date") == "2027-02-04" for h in hist):
-            hist.append({"date": "2027-02-04", "changed": "2026-12-25", "why": (
-                "Denali's Dec 7, 2026 release names the meeting: WORLDSymposium 2027, held Jan. 31-Feb. 4. Was "
-                "2027-03-31 (quarter, first quarter of 2027, Nov 3 release).")})
+            "guided_precision": "quarter", "guided_window": "2027-Q1", "guided_label": "first quarter of 2027",
+            "guided_filed": "2026-11-03", "guided_form": "press release",
+            "guidance_text": ("Denali plans to present additional data from the Phase 1/2 study at a medical congress in "
+                              "the first quarter of 2027."),
+            "source_url": DNLI_Q3,
+            "source": "company guidance (Denali Therapeutics Q3 2026 release, Nov 3, 2026, GlobeNewswire)",
+            "newer_source": want_newer})
+        for k in ("source_quote", "date_quote", "earlier_source"):
+            d.pop(k, None)
+        d["date_history"] = [h for h in d.get("date_history") or [] if h.get("date") != "2027-02-04"]
         n += 1
 
     res = R["readout_immp_2026-12-14"]["_d"]["resolution"]
@@ -123,10 +121,9 @@ def main():
     want = {
             "date": "2026-12-25", "page": page,
             "was": ("35 AstraZeneca rows named the company \u201cAstraZeneca/Alexion\u201d, 34 of them for drugs Alexion has "
-                    "no part in (Truqap, Orpathys with Tagrisso, sonesitatug vedotin, and the oncology and "
+                    "no part in (Truqap, Orpathys with Tagrisso, sonesitatug vedotin, Saphnelo, and the oncology and "
                     "cardiovascular readouts)."),
-            "now": ("Each row names the company as its own release or FDA letter does: \u201cAstraZeneca\u201d. The "
-                    "Ultomiris IgA nephropathy approval names \u201cAlexion, AstraZeneca Rare Disease\u201d."),
+            "now": "All 35 rows name the company \u201cAstraZeneca\u201d.",
             "source": ("AstraZeneca 9M and Q3 2026 clinical-trials appendix (" + AZ_APPX + "); AstraZeneca 6-K of Oct 22, "
                        "2026; Drugs@FDA for NDA 218197 and BLA 761108")}
     have = [e for e in cor["entries"] if e.get("page") == page and "AstraZeneca/Alexion" in e.get("was", "")]
@@ -135,6 +132,23 @@ def main():
     elif have[0] != want:
         have[0].update(want)
     if json.dumps(cor) != json.dumps(json.loads(craw)):
+        io.open(CORR, "w", encoding="utf-8").write(
+            json.dumps(cor, indent=1, ensure_ascii=craw.isascii()) + ("\n" if craw.endswith("\n") else ""))
+        n += 1
+
+    cond = {
+        "date": "2026-12-25", "page": "/condition/rare-disease",
+        "was": ("The nine /condition pages printed 389 catalysts that their sources date only to a quarter, a half or a "
+                "year as a single day, the last day of that window (for example Denali's first-quarter 2027 readout as "
+                "2027-03-31), a day no company named."),
+        "now": ("Each prints the window its source gave, as /readouts does: Q1 2027, First half of 2027, 2027, or the "
+                "company's own words for a meeting window."),
+        "source": ("The date and stated precision of each row in pdufa.bio's dataset (api/v1/dataset.mjs), each with its "
+                   "company or registry source on the row's page")}
+    craw = io.open(CORR, encoding="utf-8").read()
+    cor = json.loads(craw)
+    if not any(e.get("page") == cond["page"] and "389 catalysts" in e.get("was", "") for e in cor["entries"]):
+        cor["entries"].append(cond)
         io.open(CORR, "w", encoding="utf-8").write(
             json.dumps(cor, indent=1, ensure_ascii=craw.isascii()) + ("\n" if craw.endswith("\n") else ""))
         n += 1

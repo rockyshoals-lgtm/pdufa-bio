@@ -2929,10 +2929,24 @@
   },
   {
    "date": "2026-12-25",
+   "page": "/runup-by-year",
+   "was": "The run-up study counted two rows that are not PDUFA decisions for the listed company: Merck on June 26, 2024 (Ohtuvayre, Verona Pharma's drug, which Merck acquired only in October 2025) and Jaguar Health on December 21, 2021 (Canalevia-CA1, a veterinary drug for dogs).",
+   "now": "Both rows leave the study: 1,173 to 1,171 events. On /runup-by-year, 2021 goes from 158 to 157 events, its median 120-day run-up from +2.4% to +2.6%, its median peak from +12.9% to +13.1% and its approval rate from 86.1% to 86.0%. 2024 goes from 183 to 182 events, its median 120-day run-up from +11.4% to +10.9%, its median peak from +20.5% to +20.6%, its median T+5 move from +0.1% to +0.2% and its approval rate from 90.2% to 90.1% (also on /fda-approval-rate). The study's approvals go from 1,014 to 1,012 and T-120 coverage from 1,136 to 1,134. In the figures by company size, held from view while sizes are re-measured, nano-caps go from n=32 to 31 (median run-up -7.3% to -7.0%, median decision-day move 9.3% to 9.1%) and large-caps from n=666 to 665 (+4.4% to +4.3%). The method note's re-checked 2020 to 2024 events go from 778 to 776, /ticker/MRK's study count from 65 to 64, and /ticker/JAGX loses its run-up block. The all-years medians are unchanged.",
+   "source": "Merck release, October 7, 2025 (completion of the Verona Pharma acquisition); Jaguar Health release, December 21, 2021 (conditional approval of Canalevia-CA1 for dogs, application 141-552)"
+  },
+  {
+   "date": "2026-12-25",
    "page": "/ticker/AZN",
-   "was": "35 AstraZeneca rows named the company “AstraZeneca/Alexion”, 34 of them for drugs Alexion has no part in (Truqap, Orpathys with Tagrisso, sonesitatug vedotin, and the oncology and cardiovascular readouts).",
-   "now": "Each row names the company as its own release or FDA letter does: “AstraZeneca”. The Ultomiris IgA nephropathy approval names “Alexion, AstraZeneca Rare Disease”.",
+   "was": "35 AstraZeneca rows named the company “AstraZeneca/Alexion”, 34 of them for drugs Alexion has no part in (Truqap, Orpathys with Tagrisso, sonesitatug vedotin, Saphnelo, and the oncology and cardiovascular readouts).",
+   "now": "All 35 rows name the company “AstraZeneca”.",
    "source": "AstraZeneca 9M and Q3 2026 clinical-trials appendix (https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf); AstraZeneca 6-K of Oct 22, 2026; Drugs@FDA for NDA 218197 and BLA 761108"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/condition/rare-disease",
+   "was": "The nine /condition pages printed 389 catalysts that their sources date only to a quarter, a half or a year as a single day, the last day of that window (for example Denali's first-quarter 2027 readout as 2027-03-31), a day no company named.",
+   "now": "Each prints the window its source gave, as /readouts does: Q1 2027, First half of 2027, 2027, or the company's own words for a meeting window.",
+   "source": "The date and stated precision of each row in pdufa.bio's dataset (api/v1/dataset.mjs), each with its company or registry source on the row's page"
   }
  ],
  "legacy": [
