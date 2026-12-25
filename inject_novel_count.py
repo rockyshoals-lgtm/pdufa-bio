@@ -79,7 +79,8 @@ def main():
     a = ap.parse_args()
     f = facts()
     if not f:
-        print("inject_novel_count: _fda_novel_approvals.json does not hold together; page left as it is")
+        print("::warning::inject_novel_count: _fda_novel_approvals.json does not hold together (rows not numbered "
+              "1..N within the year, or unreadable); /fda-approval-rate left as it is")
         return
     if not os.path.exists(PAGE):
         print("inject_novel_count: no /fda-approval-rate page")
