@@ -422,7 +422,8 @@ def main():
                        f", {fdelta} {_dw(fdelta)} after its {pretty(goal)} PDUFA goal date" if fdelta is not None else ""))
         elif oc == "CRL" and (tk, dcd) in company_letter:
             _cl, _co, _kind = company_letter[(tk, dcd)]
-            when = f"{pretty(_cl)}, per {_co}'s {_kind} (announced {pretty(announced_iso(doc, dcd))})"
+            when = (f"{pretty(_cl)}, per {_co}{chr(39) if _co.endswith('s') else chr(39) + 's'} {_kind} "
+                    f"(announced {pretty(announced_iso(doc, dcd))})")
         elif (tk, dcd) in announced:
             # fits fix_meta_lengths' 158-char budget with a 40-char drug name; over budget that
             # step regenerates the whole snippet in its own shape and the caveat is lost
