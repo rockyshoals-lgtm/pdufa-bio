@@ -73,7 +73,14 @@ def past_mark(r, today=None):
         end = dt.date.fromisoformat(str(e)[:10]) + dt.timedelta(days=1)
     except ValueError:
         return ""
-    return _past_readout_label(r, end, today or eastern_today())
+    today = today or eastern_today()
+    # The hubs print a released result on its day, before the window closes (build_ticker_hubs: _released); so does
+    # this table (upkeep red team, 2026-12-25: 11 such rows had no mark here).
+    res = (r.get("_d") or {}).get("resolution") or {}
+    rd = str(res.get("date") or "")
+    if res.get("state") == "sponsor_release" and re.match(r"^\d{4}-\d{2}-\d{2}$", rd) and rd <= today.isoformat():
+        end = min(end, today)
+    return _past_readout_label(r, end, today)
 
 
 def screener_row(r):
