@@ -2877,6 +2877,20 @@
    "was": "A decision page for Sogroya dated March 3, 2026, which cited no source, gave March 3 as the FDA's decision date and showed a -2.9% move measured on March 3, a day neither the FDA nor Novo Nordisk names.",
    "now": "The FDA approved Sogroya (somapacitan-beco) for three more pediatric growth indications on February 27, 2026 (its letter for BLA 761156 S-012, S-014 and S-015 is signed at 2:52 PM), and Novo Nordisk announced it at 3:51 PM ET that day, before the US close. The decision now has its page on February 27, and its decision-day move is measured on the February 27 close against February 26. The page is retired and redirects to /fda-decision/NVO-2026-02-27.",
    "source": "https://www.prnewswire.com/news-releases/fda-approves-novo-nordisks-sogroya-as-the-first-and-only-once-weekly-long-acting-growth-hormone-for-three-additional-pediatric-indications-302699946.html"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/IPSEY-2025-03-26",
+   "was": "Ipsen's decision page for the March 26, 2025 Cabometyx approval (pancreatic and extra-pancreatic neuroendocrine tumors) did not say who the FDA's applicant was, so it read as Ipsen's own US application.",
+   "now": "The page names Exelixis, Inc. as the US applicant on the FDA letter (NDA 208692 S-017) and Ipsen as the holder of Cabometyx rights outside the US and Japan, and links Exelixis's page for the same approval.",
+   "source": "FDA approval letter, NDA 208692 S-017, e-signed 03/26/2025 7:31:21 AM (applicant Exelixis, Inc.); Exelixis release, June 19, 2025: Ipsen has \"exclusive rights for the commercialization and further clinical development of cabozantinib outside of the U.S. and Japan\" (https://www.businesswire.com/news/home/20250619250880/en/)"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/NVS-2025-06-18",
+   "was": "A Novartis decision page dated 2025-06-18 listing MONJUVI (tafasitamab) as approved June 18, 2025, counted in the run-up study with Novartis's share-price move.",
+   "now": "Filed under the wrong company. The FDA approved MONJUVI (tafasitamab) with lenalidomide and rituximab for relapsed or refractory follicular lymphoma on June 18, 2025; its letter for BLA 761163 S-013 is addressed to Incyte Corporation, which acquired exclusive global rights to tafasitamab from MorphoSys in February 2024. Novartis was not the applicant or a party to the product. The approval's page is /fda-decision/INCY-2025-06-18. The run-up study drops this row, one event fewer: the all-years median peak run-up moves from 17.26% to 17.24% (17.3% to 17.2% rounded) and the 2025 median 120-day run-up on /runup-by-year from +1.3% to +1.0%. The page is retired and redirects to /fda-decision/INCY-2025-06-18.",
+   "source": "FDA approval letter, BLA 761163 S-013, June 18, 2025 (applicant Incyte Corporation)"
   }
  ],
  "legacy": [
