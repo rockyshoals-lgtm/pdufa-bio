@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-5476e83260469e46439b@pdufa.bio
-DTSTAMP:20261224T104329Z
+DTSTAMP:20261225T073128Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:ARWR PDUFA: REDEMPLO (plozasiran) - severe hypertriglyceridemia (sN
@@ -18,7 +18,7 @@ DESCRIPTION:REDEMPLO (plozasiran) - severe hypertriglyceridemia (sNDA\, pri
  ire.com/news/home/20261218734737/en/\npdufa.bio: https://www.pdufa.bio/pdu
  fa/ARWR-redemplo-shtg\nAll-day\, on the US Eastern date. Facts only\, not 
  investment advice.
-LAST-MODIFIED:20261224T104329Z
+LAST-MODIFIED:20261225T073128Z
 URL:https://www.pdufa.bio/pdufa/ARWR-redemplo-shtg
 TRANSP:TRANSPARENT
 END:VEVENT

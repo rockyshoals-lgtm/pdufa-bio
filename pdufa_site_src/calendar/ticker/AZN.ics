@@ -4,12 +4,12 @@ PRODID:-//pdufa.bio//ticker catalysts//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:AZN catalysts (pdufa.bio)
-X-WR-CALDESC:Dated catalysts pdufa.bio holds for AstraZeneca/Alexion (AZN):
-  FDA PDUFA goal dates and their outcomes\, readouts\, conference presentat
- ions and advisory committees. Refreshed daily. All-day on the US Eastern d
- ate\; an entry spanning a month or quarter is known only to that window. E
- ach entry links its source. Facts only\, not investment advice. https://ww
- w.pdufa.bio/ticker/AZN
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for AstraZeneca (AZN): FDA PDU
+ FA goal dates and their outcomes\, readouts\, conference presentations and
+  advisory committees. Refreshed daily. All-day on the US Eastern date\; an
+  entry spanning a month or quarter is known only to that window. Each entr
+ y links its source. Facts only\, not investment advice. https://www.pdufa.
+ bio/ticker/AZN
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -37,13 +37,13 @@ DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:AZN FDA decision (Approved): Ultomiris (ravulizumab) - IgA nephropa
  thy
-DESCRIPTION:Ultomiris (ravulizumab) - IgA nephropathy\, AstraZeneca/Alexion
-  (AZN).\nFDA decision: Approved. The FDA acted on October 21\, 2026\; anno
- unced October 22\, 2026. The PDUFA goal date was December 2026.\nSource fo
- r the decision: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?
- event=overview.process&ApplNo=761108\npdufa.bio: https://www.pdufa.bio/fda
- -decision/AZN-2026-10-22\nAll-day\, on the US Eastern date. Facts only\, n
- ot investment advice.
+DESCRIPTION:Ultomiris (ravulizumab) - IgA nephropathy\, AstraZeneca (AZN).\
+ nFDA decision: Approved. The FDA acted on October 21\, 2026\; announced Oc
+ tober 22\, 2026. The PDUFA goal date was December 2026.\nSource for the de
+ cision: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=ov
+ erview.process&ApplNo=761108\npdufa.bio: https://www.pdufa.bio/fda-decisio
+ n/AZN-2026-10-22\nAll-day\, on the US Eastern date. Facts only\, not inves
+ tment advice.
 LAST-MODIFIED:20261102T012219Z
 URL:https://www.pdufa.bio/fda-decision/AZN-2026-10-22
 TRANSP:TRANSPARENT
@@ -223,16 +223,16 @@ DTEND;VALUE=DATE:20270701
 SUMMARY:~AZN PDUFA: Orpathys (savolitinib) + Tagrisso (osimertinib) - (SAFF
  RON)
 DESCRIPTION:Orpathys (savolitinib) + Tagrisso (osimertinib) - (SAFFRON)\, A
- straZeneca/Alexion (AZN).\nFDA PDUFA goal date: Q2 2027. The FDA goal date
-  is known only to the quarter\, so this entry spans the whole quarter rath
- er than claiming a day.\nStatus: Upcoming.\nApplication: NDA. Filed for: E
- GFR-mutated NSCLC with MET overexpression or amplification\, after progres
- sion on Tagrisso.\nSource for the date: https://www.astrazeneca.com/media-
- centre/press-releases/2026/orpathys-plus-tagrisso-granted-priority-review-
- in-the-us-for-patients-with-met-driven-egfr-mutated-lung-cancer-after-prog
- ression-on-tagrisso.html\npdufa.bio: https://www.pdufa.bio/pdufa/AZN-orpat
- hys-tagrisso-saffron\nAll-day\, on the US Eastern date. Facts only\, not i
- nvestment advice.
+ straZeneca (AZN).\nFDA PDUFA goal date: Q2 2027. The FDA goal date is know
+ n only to the quarter\, so this entry spans the whole quarter rather than 
+ claiming a day.\nStatus: Upcoming.\nApplication: NDA. Filed for: EGFR-muta
+ ted NSCLC with MET overexpression or amplification\, after progression on 
+ Tagrisso.\nSource for the date: https://www.astrazeneca.com/media-centre/p
+ ress-releases/2026/orpathys-plus-tagrisso-granted-priority-review-in-the-u
+ s-for-patients-with-met-driven-egfr-mutated-lung-cancer-after-progression-
+ on-tagrisso.html\npdufa.bio: https://www.pdufa.bio/pdufa/AZN-orpathys-tagr
+ isso-saffron\nAll-day\, on the US Eastern date. Facts only\, not investmen
+ t advice.
 LAST-MODIFIED:20261213T212010Z
 URL:https://www.pdufa.bio/pdufa/AZN-orpathys-tagrisso-saffron
 TRANSP:TRANSPARENT
@@ -244,15 +244,15 @@ DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270701
 SUMMARY:~AZN PDUFA: Sonesitatug vedotin (Sone-Ve) - (CLARITY-Gastric01)
 DESCRIPTION:Sonesitatug vedotin (Sone-Ve) - (CLARITY-Gastric01)\, AstraZene
- ca/Alexion (AZN).\nFDA PDUFA goal date: Q2 2027. The FDA goal date is know
- n only to the quarter\, so this entry spans the whole quarter rather than 
- claiming a day.\nStatus: Upcoming.\nApplication: BLA. Filed for: 2L+ CLDN1
- 8.2-positive advanced gastric\, GEJ or oesophageal adenocarcinoma.\nSource
-  for the date: https://www.astrazeneca.com/media-centre/press-releases/202
- 6/sonesitatug-vedotin-granted-priority-review-us-for-2nd-later-line-treatm
- ent-patients-with-cldn182-positive-advanced-gastric-gej-cancers.html\npduf
- a.bio: https://www.pdufa.bio/pdufa/AZN-sonesitatug-vedotin-clarity-gastric
- 01\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
+ ca (AZN).\nFDA PDUFA goal date: Q2 2027. The FDA goal date is known only t
+ o the quarter\, so this entry spans the whole quarter rather than claiming
+  a day.\nStatus: Upcoming.\nApplication: BLA. Filed for: 2L+ CLDN18.2-posi
+ tive advanced gastric\, GEJ or oesophageal adenocarcinoma.\nSource for the
+  date: https://www.astrazeneca.com/media-centre/press-releases/2026/sonesi
+ tatug-vedotin-granted-priority-review-us-for-2nd-later-line-treatment-pati
+ ents-with-cldn182-positive-advanced-gastric-gej-cancers.html\npdufa.bio: h
+ ttps://www.pdufa.bio/pdufa/AZN-sonesitatug-vedotin-clarity-gastric01\nAll-
+ day\, on the US Eastern date. Facts only\, not investment advice.
 LAST-MODIFIED:20261213T212844Z
 URL:https://www.pdufa.bio/pdufa/AZN-sonesitatug-vedotin-clarity-gastric01
 TRANSP:TRANSPARENT
