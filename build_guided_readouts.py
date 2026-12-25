@@ -138,7 +138,7 @@ def main():
             oc = str(rep.get("outcome", "")).lower()
             col = "#46d17f" if oc == "positive" else "#ff7a72" if oc == "negative" else "#9db3d4"
             mv = rep.get("day_move_pct")
-            mvtxt = (f' {"+" if (mv or 0) >= 0 else ""}{mv:.1f}% day-of' if mv is not None else "")
+            mvtxt = (f' {"0.0" if round(mv, 1) == 0 else f"{mv:+.1f}"}% day-of' if mv is not None else "")  # no signed zero (2026-12-25)
             date_cell = (f'<span style="color:{col};font-weight:700">&#10003; Reported '
                          f'{esc(rep.get("reported_date", ""))}</span>'
                          f'<div style="font-size:11px;color:{col}">{esc(oc)}{mvtxt} &middot; '
