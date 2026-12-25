@@ -287,7 +287,8 @@ def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=
         return (f"The FDA decided {tk}'s application for {m.group(1)} {faq_on}: {word}.{goal_sent} "
                 "Verify against the linked primary source.").replace('"', "'")
     doc = re.sub(r"No FDA goal date has been announced for ([^\"<]*?) \(" + re.escape(tk) + r"\); the sponsor's latest filing "
-                 r"states none\. Dates are company/FDA-sourced; verify against the filing\.", _no_goal_answer, doc)
+                 r"states none\. Dates are company/FDA-sourced(?:; verify against the filing| and can slip\. Verify against primary "
+                 r"filings)\.", _no_goal_answer, doc)
     doc = doc.replace("candidate under FDA review for", verb_faq)
     doc = doc.replace("candidate under FDA review", verb_faq[: -len(" for")])
     # 5. Event schema: the decision, not the target

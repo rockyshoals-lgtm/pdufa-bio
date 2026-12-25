@@ -198,7 +198,7 @@ def is_type1(x):
 FDA_NOVEL = {
     2025: {"n": 46, "read": "2026-12-22", "through": "2025-12-30",
            "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"},
-    2026: {"n": 61, "read": "2026-12-24", "through": "2026-12-18",
+    2026: {"n": 61, "read": "2026-12-25", "through": "2026-12-18",
            "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"},
 }
 

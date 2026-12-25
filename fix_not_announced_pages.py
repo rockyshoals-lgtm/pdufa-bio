@@ -91,7 +91,8 @@ def fix(doc, r):
                 if o.get("@graph"):
                     o["@graph"] = [clean(x) for x in o["@graph"] if not (isinstance(x, dict) and x.get("@type") == "Event")]
                 if o.get("@type") == "Answer" and re.search(r"PDUFA target date|expected in|goal date", str(o.get("text"))):
-                    o["text"] = sent + " Dates are company/FDA-sourced; verify against the filing."
+                    # 2026-12-25: the same words the visible answer carries (it keeps the template's tail)
+                    o["text"] = sent + " Dates are company/FDA-sourced and can slip. Verify against primary filings."
                 for k, v in list(o.items()):
                     if isinstance(v, (dict, list)) and k != "@graph":
                         o[k] = clean(v)
