@@ -2446,14 +2446,6 @@
   "record": "BLA 761263 S-006",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761263Orig1s006ltr.pdf"
  },
- "RHHBY-2026-02-20": {
-  "checked": "2026-12-22",
-  "name": "CALQUENCE plus venetoclax",
-  "reason": "2 decision-class approvals within -20..+3 days: ambiguous, not assigned",
-  "terms": [
-   "CALQUENCE"
-  ]
- },
  "RHHBY-2026-10-15": {
   "checked": "2026-10-16",
   "name": "Enspryng (satralizumab-mwge)",
