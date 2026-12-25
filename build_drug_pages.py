@@ -854,6 +854,28 @@ def main():
                 print(f"  alias join: /drug/{gen} inherits {len(extra)} event(s) from "
                       f"/drug/{slug} ({drugs[slug]['name']})")
 
+    # 2026-12-25 (OMW, from the search thread): a page named by a code name or nickname whose approved PDUFA row carries
+    # the FDA brand (_d.brand) never named that brand when the brand has its own page: /drug/anito-cel (273 Bing AI
+    # citations) never said ZENDDMYA, /drug/cagrisema never said Glemway, /drug/mr-107a-02 never said KLADGLO. CBER
+    # products (CAR-T) are not in Drugs@FDA, so no Drugs@FDA match names the brand either. The page now states the
+    # marketing name and links the brand page, as the alias join does. Only an approved FDA row's own brand counts,
+    # only when /drug/<brand> exists, and never where the brand already shares a word with the page's name.
+    for slug, g in drugs.items():
+        if g.get("marketed_as"):
+            continue
+        for r in g["rows"]:
+            b = str((r.get("_d") or {}).get("brand") or "").strip()
+            if (not b or str(r.get("oc") or "") != "Approved"
+                    or str(r.get("type") or "").upper() not in ("PDUFA", "FDA DECISION", "FDA ACTION")):
+                continue
+            b0 = re.split(r"\s*[(+]", b)[0].strip()
+            bs = slugify(b0)
+            if bs and bs != slug and bs in drugs and not (_dfa_toks(b) & _dfa_toks(g["name"])):
+                g["marketed_as"] = (drugs[bs]["name"], bs)
+                g["row_brand"] = b0
+                print(f"  brand on file: /drug/{slug} is marketed as {b0} (/drug/{bs})")
+                break
+
     # regenerate from scratch: a vanished drug must lose its page.
     # Windows quirk (2026-08-12): synced folders set the ReadOnly attribute on directories, and
     # os.rmdir then fails with Access Denied. The onexc handler clears the attribute and retries,
@@ -1310,7 +1332,12 @@ def main():
         elif d.get("brand_alias") and not d.get("marketed_as"):
             about.append(f"{esc(d['brand_alias'])} is the brand name of {esc(slug)} "
                          f"(the name it carries since FDA approval); this page tracks both names.")
-        if d.get("marketed_as"):
+        if d.get("marketed_as") and d.get("row_brand"):
+            # 2026-12-25 (OMW): the brand comes from this page's own approved row, not an alias join; no events moved
+            bn, bslug = d["marketed_as"]
+            about.append(f'{name} is marketed as <a class="lit" href="/drug/{esc(bslug)}">{esc(d["row_brand"])}</a>, '
+                         f"the brand name of the FDA approval tracked below.")
+        elif d.get("marketed_as"):
             bn, bslug = d["marketed_as"]
             about.append(f'{name} is marketed as <a class="lit" href="/drug/{esc(bslug)}">'
                          f"{esc(bn)}</a>; the events below include those tracked under the "
@@ -1655,6 +1682,8 @@ def main():
             # no such match, a list of several brands names none.
             bn = (str(_dfa_it.get("brand") or "") if _dfa_it else (bl[0] if len(bl) == 1 else ""))
             bn = bn[:1].upper() + bn[1:].lower() if bn.isupper() else bn
+            # 2026-12-25 (OMW): with no Drugs@FDA brand for that day, the approved row's own brand, as the sponsor writes it
+            bn = bn or str(d.get("row_brand") or "")
             # Drugs@FDA's brand as written for the page: no code in brackets ("Imdelltra (Amg757)"), release and
             # strength suffixes in capitals ("Jakafi XR"), and none at all when the page's own name already carries
             # that brand ("Padcev Ejfv", "Lecanemab Autoinjector" on LEQEMBI IQLIK)
