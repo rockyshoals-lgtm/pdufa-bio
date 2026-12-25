@@ -28,15 +28,18 @@ ARCH = os.path.join(HERE, "_fda_action_archive.json")
 CORR = os.path.join(HERE, "_corrections.json")
 DAY = eastern_today().isoformat()
 PATCH = {
-    "INCY-2026-03-06": [('<div class="kv"><span>FDA decision date</span><b>2026-02-27</b></div>',
-                         '<div class="kv"><span>FDA decision date</span><b>2026-02-27</b></div>'
+    # upkeep red team: the source row goes after "Announced", because fix_decision_h1_action_date.py's KV_PAIR reads
+    # "FDA decision date" and "Announced" only as neighbours; a row between them left the rebuild with the 8-K's day.
+    "INCY-2026-03-06": [('<div class="kv"><span>Announced</span><b>2026-03-06</b></div>',
+                         '<div class="kv"><span>Announced</span><b>2026-03-06</b></div>'
                          '<div class="kv"><span>Source of that date</span><b>Incyte&#x27;s 8-K of March 6, 2026; the letter '
                          'is not in a public FDA record</b></div>')],
     "RHHBY-2025-07-18": [('<span class="g">CRL</span> · 2025-07-18</h1>', '<span class="g">CRL</span> · announced 2025-07-18</h1>')],
     "PHRRF-2025-08-11": [('<div class="kv"><span>FDA decision date</span><b>2025-08-11</b></div>',
                           '<div class="kv"><span>FDA decision date</span><b>2025-08-07</b></div>'
                           '<div class="kv"><span>Announced</span><b>2025-08-11, 09:26 ET (PharmaTher release, which says the '
-                          'FDA approved it on August 8, 2025)</b></div>'),
+                          'FDA approved it on August 8, 2025)</b></div>'
+                          '<div class="kv"><span>Holder on Drugs@FDA</span><b>Caplin (ANDA 217858)</b></div>'),
                          ('<span class="g">Approved</span> · 2025-08-11</h1>',
                           '<span class="g">Approved</span> · 2025-08-07 (announced 2025-08-11)</h1>')],
 }
@@ -53,7 +56,8 @@ def main():
         doc = io.open(p, encoding="utf-8").read()
         new = doc
         for a, b in swaps:
-            new = new.replace(a, b)
+            if b not in new:
+                new = new.replace(a, b, 1)
         if new != doc:
             io.open(p, "w", encoding="utf-8").write(new)
             np_ += 1
