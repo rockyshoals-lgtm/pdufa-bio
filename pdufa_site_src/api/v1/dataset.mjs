@@ -6784,15 +6784,15 @@ export default [
   "id": "readout_immx_2026-09-30",
   "t": "IMMX",
   "company": "Immix Biopharma, Inc.",
-  "d": "2026-09-29",
-  "dp": "day",
+  "d": "2026-09-30",
+  "dp": "quarter",
   "name": "NXC-201 readout",
   "type": "Readout",
   "ta": "",
   "cap": "",
-  "st": "Reported",
-  "url": "https://www.sec.gov/Archives/edgar/data/1873835/000149315226044761/ex99-1.htm",
-  "ua": "2026-10-12T00:58:34Z",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001873835/000149315226013663/form8-k.htm",
+  "ua": "2026-12-25T20:25:59Z",
   "_d": {
    "nct_id": null,
    "indication": null,
@@ -6805,8 +6805,6 @@ export default [
    "accession": "0001493152-26-013663",
    "guidance_text": "Immix Biopharma, Inc., a Delaware corporation (the &#8220;Company&#8221;), issued a press release announcing that the enrollment for its NEXICART-2 clinical trial of NXC-201 is complete, with topline results expected in Q3 2026. A copy of the press release is furnished as Exhibit 99.1 to this Curren",
    "source_url": "https://www.sec.gov/Archives/edgar/data/0001873835/000149315226013663/form8-k.htm",
-   "review": "Immix Biopharma announced an interim update across all NEXICART-2 patients on September 29, 2026: an 89% complete response rate (8-K exhibit 99.1). Interim data, not a final readout.",
-   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1873835/000149315226044761/ex99-1.htm",
    "date_history": [
     {
      "date": "2026-09-30",
@@ -6816,9 +6814,30 @@ export default [
      "date": "2026-09-29",
      "changed": "2026-10-11",
      "why": "The sponsor's SEC exhibit of 2026-09-29 states the readout; a reported row carries the day it was reported. Was 2026-09-30 (quarter)."
+    },
+    {
+     "date": "2026-09-30",
+     "changed": "2026-12-25",
+     "why": "Immix's Sep 29, 2026 release is an interim update; Immix plans the NEXICART-2 final readout in 2027. The row returns to its guided Q3 2026 window and the release is recorded as interim data. Was 2026-09-29 (day), marked Reported."
     }
-   ]
-  }
+   ],
+   "interim_release": {
+    "date": "2026-09-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1873835/000149315226044761/ex99-1.htm",
+    "headline": "Immix Biopharma Announces 89% Complete Response Rate at Interim Update Across All NEXICART-2 Patients",
+    "quote": "in an interim update across all forty-five NEXICART-2 patients",
+    "source": "Immix release, Los Angeles, Sep 29, 2026 (8-K exhibit 99.1)",
+    "checked": "2026-12-25"
+   },
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-25",
+    "reviewed": "2026-12-25",
+    "searched": "Immix releases and 8-K exhibits through Dec 2026, read 2026-12-25",
+    "basis": "read by hand 2026-12-25: the Sep 29, 2026 release is an interim update; Immix plans the NEXICART-2 final readout and BLA submission in 2027"
+   }
+  },
+  "dm": "2026-09"
  },
  {
   "id": "readout_tecx_2026-09-30",
