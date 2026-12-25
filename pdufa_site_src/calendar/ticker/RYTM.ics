@@ -35,12 +35,15 @@ UID:readout_rytm_2026-10-15@pdufa.bio
 DTSTAMP:20261113T173128Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261201
-SUMMARY:~RYTM Readout: Setmelanotide (window passed\, no topline announced)
+SUMMARY:~RYTM Readout: Setmelanotide (window passed\, no topline announced\
+ ; interim data released Jun 13\, 2026)
 DESCRIPTION:Company guidance or FDA action window is known to the month onl
  y\; this entry spans the whole month rather than claiming a day. Area: Rar
- e disease. Status: Window passed\, no topline announced. Primary source: h
- ttps://clinicaltrials.gov/study/NCT06772597 Source: pdufa.bio. Information
- al only\, not investment advice.
+ e disease. Status: Window passed\, no topline announced\; interim data rel
+ eased Jun 13\, 2026. Interim data source (Jun 13\, 2026): https://www.sec.
+ gov/Archives/edgar/data/0001649904/000162828026043170/ex991rytmprpwsatendo
+ 2026.htm Primary source: https://clinicaltrials.gov/study/NCT06772597 Sour
+ ce: pdufa.bio. Informational only\, not investment advice.
 URL:https://www.pdufa.bio/ticker/RYTM
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -139,9 +139,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-25",
-"hash": "6812a6285783f64d",
+"hash": "85c9f38102fb2bee",
 "hv": 3,
-"ts": "2026-12-25T13:53:29-05:00"
+"ts": "2026-12-25T14:28:11-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-12-25",
@@ -589,9 +589,9 @@
 },
 "pdufa_site_src/corrections/index.html": {
 "date": "2026-12-25",
-"hash": "371723c0375758bc",
+"hash": "ac7f8e7ba1e63aeb",
 "hv": 3,
-"ts": "2026-12-25T13:14:50-05:00"
+"ts": "2026-12-25T14:28:13-05:00"
 },
 "pdufa_site_src/coverage/index.html": {
 "date": "2026-12-06",
@@ -2670,9 +2670,9 @@
 },
 "pdufa_site_src/crl/index.html": {
 "date": "2026-12-25",
-"hash": "0026f446d7e73b0f",
+"hash": "9e436a71c8937c63",
 "hv": 3,
-"ts": "2026-12-25T13:53:34-05:00"
+"ts": "2026-12-25T14:28:14-05:00"
 },
 "pdufa_site_src/crl/letter/bl-125706-2023-08-01/index.html": {
 "date": "2026-12-18",
@@ -10652,9 +10652,9 @@
 },
 "pdufa_site_src/drug/onvansertib/index.html": {
 "date": "2026-12-25",
-"hash": "071b7ef618d69c5a",
+"hash": "980607aa7a6a5f00",
 "hv": 3,
-"ts": "2026-12-25T02:57:51-05:00"
+"ts": "2026-12-25T14:28:19-05:00"
 },
 "pdufa_site_src/drug/onzotrigine/index.html": {
 "date": "2026-12-24",
@@ -20728,9 +20728,9 @@
 },
 "pdufa_site_src/readouts/2026/july/index.html": {
 "date": "2026-12-25",
-"hash": "d442b8959093a0ef",
+"hash": "3d7e6865bb53d2a4",
 "hv": 3,
-"ts": "2026-12-25T09:17:31-05:00"
+"ts": "2026-12-25T14:28:11-05:00"
 },
 "pdufa_site_src/readouts/2026/june/index.html": {
 "date": "2026-12-25",
@@ -20740,9 +20740,9 @@
 },
 "pdufa_site_src/readouts/2026/november/index.html": {
 "date": "2026-12-25",
-"hash": "ac48fd8105e4b3c6",
+"hash": "cd886b15a23b3024",
 "hv": 3,
-"ts": "2026-12-25T09:17:31-05:00"
+"ts": "2026-12-25T14:28:11-05:00"
 },
 "pdufa_site_src/readouts/2026/october/index.html": {
 "date": "2026-12-25",
@@ -20830,9 +20830,9 @@
 },
 "pdufa_site_src/readouts/index.html": {
 "date": "2026-12-25",
-"hash": "364e7f76de5d8c49",
+"hash": "a6206b5c617c5834",
 "hv": 3,
-"ts": "2026-12-25T13:14:49-05:00"
+"ts": "2026-12-25T14:28:11-05:00"
 },
 "pdufa_site_src/readouts/oncology/index.html": {
 "date": "2026-12-25",
@@ -20919,15 +20919,15 @@
 },
 "pdufa_site_src/screener/index.html": {
 "date": "2026-12-25",
-"hash": "6c0d43709cd8a1fa",
+"hash": "ec3b8e54bdf4e2bc",
 "hv": 3,
-"ts": "2026-12-25T13:14:54-05:00"
+"ts": "2026-12-25T14:28:16-05:00"
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-25",
-"hash": "e9d1eff2a67b2581",
+"hash": "979b9377f214dcf6",
 "hv": 3,
-"ts": "2026-12-25T13:14:58-05:00"
+"ts": "2026-12-25T14:28:20-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-18",
@@ -21786,9 +21786,9 @@
 },
 "pdufa_site_src/ticker/CRDF/index.html": {
 "date": "2026-12-25",
-"hash": "27b9ea6cd63c2cc8",
+"hash": "25e3bd65abd18e93",
 "hv": 3,
-"ts": "2026-12-25T02:57:49-05:00"
+"ts": "2026-12-25T14:28:12-05:00"
 },
 "pdufa_site_src/ticker/CRIS/index.html": {
 "date": "2026-12-24",
@@ -22421,10 +22421,10 @@
 "ts": "2026-12-25T02:57:48-05:00"
 },
 "pdufa_site_src/ticker/JSPR/index.html": {
-"date": "2026-12-24",
-"hash": "ef77185c850a3214",
+"date": "2026-12-25",
+"hash": "af64fb359ddffa44",
 "hv": 3,
-"ts": "2026-12-24T02:45:01-05:00"
+"ts": "2026-12-25T14:28:12-05:00"
 },
 "pdufa_site_src/ticker/KALV/index.html": {
 "date": "2026-12-24",
@@ -23270,10 +23270,10 @@
 "ts": "2026-12-06T22:16:26-05:00"
 },
 "pdufa_site_src/ticker/RYTM/index.html": {
-"date": "2026-12-24",
-"hash": "ce38ce2c385df3b5",
+"date": "2026-12-25",
+"hash": "db6504fa1c53dfb5",
 "hv": 3,
-"ts": "2026-12-24T18:55:58-05:00"
+"ts": "2026-12-25T14:28:11-05:00"
 },
 "pdufa_site_src/ticker/RZLT/index.html": {
 "date": "2026-12-24",
