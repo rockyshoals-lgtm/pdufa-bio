@@ -273,7 +273,7 @@ why_body = (
  'A &ldquo;99% approval&rdquo; tile cannot see that. The history is full of strong-data drugs that were delayed or rejected on issues no efficacy model captures.</p>'
  '<p>So instead of inventing a probability, we show you the things that are <b>actually true and verifiable</b>:</p>'
  '<p>&bull; <b>The verified facts</b>, the FDA-set or company-guided date, the drug, the indication, each tagged by how we know it and linked to a primary FDA, SEC, or ClinicalTrials.gov source.<br>'
- '&bull; <b>Historical base rates</b>: how this <i>kind</i> of decision has resolved (by therapeutic area, by cap size, after a prior CRL), with the sample size shown, not a confident point estimate dressed up as one.<br>'
+ '&bull; <b>Historical base rates</b>: how this <i>kind</i> of decision has resolved (by therapeutic area, after a prior CRL), with the sample size shown, not a confident point estimate dressed up as one.<br>'
  '&bull; <b>The run-up path and options-implied move</b>; what the market is actually pricing into the date, not what we guess the FDA will do.<br>'
  '&bull; <b>Our own misses</b>, we label price-only data, flag unverified items, and post corrections. A black box can\'t do that.</p>'
  '<p>A fake 82% asks you to trust a model you can\'t inspect. Verified history and sourced facts ask you to <b>think for yourself</b>, and give you what you need to. '
@@ -285,7 +285,7 @@ why_faq = [("Does pdufa.bio predict FDA approval probability?",
            ("Why do other sites show an AI approval %?",
             "Some catalyst sites publish an AI-generated probability per drug. It is easy to display and feels precise, but it cannot account for CMC, facility-inspection, or labeling CRLs that reject strong-data drugs, so it can badly mislead."),
            ("What does pdufa.bio show instead of a probability?",
-            "Verified FDA/SEC/registry facts with source links, historical base rates by therapeutic area and cap size (with sample sizes), the pre-event run-up path and options-implied move, and transparent labeling of our own data limitations.")]
+            "Verified FDA/SEC/registry facts with source links, historical base rates by therapeutic area (with sample sizes), the pre-event run-up path, and transparent labeling of our own data limitations.")]
 write("why-no-approval-probability/index.html",
       shell("Why pdufa.bio won't show a fake FDA approval probability | pdufa.bio",
             "Why pdufa.bio refuses to publish a per-drug approval percentage: a single number is false precision for a binary event that can fail on CMC or labeling grounds. We show verified facts, primary sources, and historical base rates instead.",
