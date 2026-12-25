@@ -1713,6 +1713,12 @@ export default {
    "st": "Decided",
    "url": "/pdufa/OTLK"
   },
+  "pdufa_otsky_2025-11-28": {
+   "dcd": "2025-11-25",
+   "oc": "Approved",
+   "st": "Decided",
+   "url": "/fda-decision/OTSKY-2025-11-25"
+  },
   "pdufa_otsky_2026-07-24": {
    "dcd": "2026-07-24",
    "oc": "Approved",

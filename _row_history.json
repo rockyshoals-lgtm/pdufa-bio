@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 932,
-"last_sha": "38ddb4f94580a3cbf2ece0124b8016cfe99c7a63",
-"last_ts": "2026-12-25 14:00 ET",
+"versions": 934,
+"last_sha": "7dd004d3e93eed464b3816cfdb4e6ef60a3de297",
+"last_ts": "2026-12-25 15:42 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -49722,6 +49722,18 @@
 "name": "Taldefgrobep Alfa",
 "st_was": "Estimated",
 "st_now": ""
+},
+{
+"sha": "7dd004d3e93eed464b3816cfdb4e6ef60a3de297",
+"ts": "2026-12-25 15:42 ET",
+"id": "pdufa_otsky_2025-11-28",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "OTSKY",
+"name": "VOYXACT (sibeprenlimab-szsi) - IgA nephropathy (BLA, accelerated approval, priority review)",
+"st_was": "",
+"st_now": "Decided"
 }
 ]
 }

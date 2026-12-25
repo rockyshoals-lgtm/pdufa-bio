@@ -104,17 +104,6 @@
    "note": "red team 2026-10-11, EDGAR exhibit read"
   },
   {
-   "id": "readout_immx_2026-09-30",
-   "t": "IMMX",
-   "drug": "NXC-201",
-   "reported_date": "2026-09-29",
-   "outcome": "positive",
-   "summary": "Immix Biopharma announced an interim update across all NEXICART-2 patients on September 29, 2026: an 89% complete response rate (8-K exhibit 99.1). Interim data, not a final readout.",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1873835/000149315226044761/ex99-1.htm",
-   "guided_window": "Q3 2026",
-   "note": "red team 2026-10-11, EDGAR exhibit read"
-  },
-  {
    "id": "readout_iron_2026-09-30",
    "t": "IRON",
    "drug": "DISC-3405",
