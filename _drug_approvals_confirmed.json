@@ -208,6 +208,27 @@
    "brand": "VOYXACT",
    "source": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-treatment-primary-immunoglobulin-nephropathy",
    "by": "apply_1225zg_otsky_voyxact_aa.py"
+  },
+  {
+   "slug": "avt06",
+   "date": "2026-12-03",
+   "brand": "JYELEI",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435Orig1s000ltr.pdf",
+   "by": "apply_1225zj_alvotech_approvals.py"
+  },
+  {
+   "slug": "avt05",
+   "date": "2026-12-04",
+   "brand": "GOMOSDI",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761462Orig1s000ltr.pdf",
+   "by": "apply_1225zj_alvotech_approvals.py"
+  },
+  {
+   "slug": "avt03",
+   "date": "2026-12-04",
+   "brand": "SYBDENSI",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf",
+   "by": "apply_1225zj_alvotech_approvals.py"
   }
  ]
 }
