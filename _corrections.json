@@ -2905,6 +2905,27 @@
    "was": "It gave August 11, 2025, the day PharmaTher announced the approval, as the FDA's decision date.",
    "now": "Drugs@FDA lists the approval of ANDA 217858 on August 7, 2025 (no letter is posted); PharmaTher's release of August 11 says August 8. The page now gives the FDA's listed day, the announcement, and PharmaTher's own date.",
    "source": "Drugs@FDA, ANDA 217858; PharmaTher release, August 11, 2025 (GlobeNewswire)"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/AMRX-2025-01-23",
+   "was": "After the earlier fix that gave the FDA's record, the page's Validation line still cited Drugs@FDA application ANDA217640 (action date 2025-01-28), an application unrelated to this decision.",
+   "now": "The Validation line cites the decision's own record, ANDA 218863, approved 2025-01-10.",
+   "source": "FDA, ANDA 218863 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218863)"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/AMPH-2025-08-11",
+   "was": "After the earlier fix that gave the FDA's record, the page's Validation line still cited Drugs@FDA application ANDA212340 (action date 2025-08-08), an application unrelated to this decision.",
+   "now": "The Validation line cites the decision's own record, ANDA 208977, approved 2025-08-08.",
+   "source": "FDA, ANDA 208977 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208977)"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/AMRX-2025-09-11",
+   "was": "After the earlier fix that gave the FDA's record, the page's Validation line still cited Drugs@FDA application ANDA078215 (action date 2025-09-09), an application unrelated to this decision.",
+   "now": "The Validation line cites the decision's own record, ANDA 203631, approved 2025-09-10.",
+   "source": "FDA, ANDA 203631 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203631)"
   }
  ],
  "legacy": [
