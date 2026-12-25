@@ -2803,13 +2803,6 @@
   },
   {
    "date": "2026-12-25",
-   "page": "/fda-decision/PHAR-2026-02-02",
-   "was": "It showed the decision as announced February 1, 2026 and cited no FDA record of the action.",
-   "now": "The FDA's record (NDA 217759 (January 30, 2026 action letter, cited in the S-006 approval letter)) gives January 30, 2026, the date of its Complete Response Letter; February 2, 2026 is the day the news reached the market. The page now gives both days and links the FDA's record.",
-   "source": "FDA, NDA 217759 (January 30, 2026 action letter, cited in the S-006 approval letter) (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217759Orig1s006ltr.pdf)"
-  },
-  {
-   "date": "2026-12-25",
    "page": "/fda-decision/AMRX-2025-12-01",
    "was": "It gave December 1, 2025 as the decision's date and cited no FDA record of the action.",
    "now": "The FDA's record (ANDA 211909) gives November 28, 2025; December 1, 2025 is the day the news reached the market. The page now gives both days and links the FDA's record.",

@@ -271,7 +271,7 @@ def build_section(readouts, key, limit):
                 sub = "the reaction close is logged once the session's bar is final"
         else:
             tail = (f'<div style="margin-left:auto;font-weight:800;color:{col}">'
-                    f'{"+" if mv >= 0 else ""}{mv:.1f}%</div>')
+                    f'{"0.0" if round(mv, 1) == 0 else f"{mv:+.1f}"}%</div>')  # no signed zero (2026-12-25)
             sub = ("day-of close reaction, confirmed against the company release" if rday == d
                    else f"{why}; reaction is the {esc(rday)} close")
         crows.append(
