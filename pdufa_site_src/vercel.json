@@ -2993,11 +2993,6 @@
    "permanent": true
   },
   {
-   "source": "/pdufa/SGIOY",
-   "destination": "/pdufa/SGIOY-fetroja-pediatric",
-   "permanent": true
-  },
-  {
    "source": "/pdufa/SRPT",
    "destination": "/pdufa/SRPT-amondys-vyondys-traditional",
    "permanent": true
@@ -3628,6 +3623,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/doxecitine-and-doxribtimine",
+   "destination": "/drug/kygevvi",
+   "permanent": true
+  },
+  {
    "source": "/drug/doxycycline-hyclate",
    "destination": "/drug/bacfenssi",
    "permanent": true
@@ -3670,6 +3670,11 @@
   {
    "source": "/drug/enlicitide-decanoate",
    "destination": "/drug/lipfendra",
+   "permanent": true
+  },
+  {
+   "source": "/drug/ensitrelvir",
+   "destination": "/drug/xocova",
    "permanent": true
   },
   {
@@ -4415,16 +4420,6 @@
   {
    "source": "/drug/proposed-aflibercept-biosimilar",
    "destination": "/drug/avt06",
-   "permanent": true
-  },
-  {
-   "source": "/drug/proposed-denosumab-biosimilar",
-   "destination": "/drug/avt03",
-   "permanent": true
-  },
-  {
-   "source": "/drug/proposed-golimumab-biosimilar",
-   "destination": "/drug/avt05",
    "permanent": true
   },
   {
