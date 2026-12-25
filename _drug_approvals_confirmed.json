@@ -201,6 +201,20 @@
    "brand": "Lohypto",
    "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
    "by": "auto_fda_outcomes.py"
+  },
+  {
+   "slug": "avt06",
+   "date": "2026-12-03",
+   "brand": "JYELEI",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435Orig1s000ltr.pdf",
+   "by": "apply_1225zj_alvotech_approvals.py"
+  },
+  {
+   "slug": "avt05",
+   "date": "2026-12-04",
+   "brand": "GOMOSDI",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761462Orig1s000ltr.pdf",
+   "by": "apply_1225zj_alvotech_approvals.py"
   }
  ]
 }

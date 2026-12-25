@@ -1,0 +1,17 @@
+[
+ {
+  "ticker": "ALVO",
+  "date": "2026-12-04",
+  "outcome": "Approved",
+  "no_prices": true,
+  "drug": "AVT05 (Gomosdi and Gomosdi Vici, golimumab-akft)",
+  "indication": "Biosimilars to Simponi and Simponi Aria (golimumab)",
+  "company": "Alvotech",
+  "cap": "Micro",
+  "headline": "The FDA approved Alvotech's AVT05 as GOMOSDI and GOMOSDI VICI (golimumab-akft) on December 4, 2026, biosimilars to Simponi and Simponi Aria; Teva holds exclusive U.S. rights.",
+  "h1": "AVT05 (Gomosdi and Gomosdi Vici, golimumab-akft) <span class=\"g\">FDA approval</span>: Dec 4, 2026",
+  "pdufa_note": "The FDA approved Alvotech&#x27;s AVT05 as GOMOSDI and GOMOSDI VICI (golimumab-akft) on December 4, 2026, biosimilars to Simponi and Simponi Aria; Teva holds exclusive U.S. rights (<a href=\"https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761462Orig1s000ltr.pdf\" rel=\"noopener\" style=\"color:#e3ba5e\">FDA letter, BLA 761462</a> and <a href=\"https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761461Orig1s000ltr.pdf\" rel=\"noopener\" style=\"color:#e3ba5e\">FDA letter, BLA 761461</a>). The FDA's letter says Alvotech's June 4, 2026 resubmission was a complete response to its action letter of October 31, 2025 and November 26, 2025 (<a href=\"/fda-decision/ALVO-2025-11-26\">the Complete Response Letter</a>). Alvotech disclosed no PDUFA goal date for the resubmission, so no early or late margin is given. Alvotech's release of December 4, 2026 says Teva holds exclusive U.S. rights to AVT05 (<a href=\"https://finviz.com/news/430281/alvotech-receives-us-fda-approval-for-avt05-its-biosimilar-to-simponi-and-simponi-aria\" rel=\"noopener\" style=\"color:#e3ba5e\">Alvotech, December 4, 2026</a>).",
+  "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761462Orig1s000ltr.pdf",
+  "source_label": "FDA approval letter, BLA 761462 and BLA 761461"
+ }
+]

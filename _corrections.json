@@ -2968,6 +2968,20 @@
    "was": "Cardiff Oncology's CRDF-004 trial of onvansertib in first-line RAS-mutated colorectal cancer (NCT06106308), whose registry primary completion is Apr 16, 2027, was marked “Results released Jun 2, 2026”, and the onvansertib page and /readouts listed it as reported on that day.",
    "now": "Interim data released Jun 2, 2026: Cardiff's ASCO release reports data from “the ongoing Phase 2 trial (Data cut: March 18, 2026)”. The trial's April 2027 window is still open.",
    "source": "Cardiff Oncology press release, Jun 2, 2026 (GlobeNewswire; BioSpace copy): https://www.biospace.com/press-releases/cardiff-oncology-announces-presentation-of-positive-results-from-its-randomized-controlled-phase-2-trial-of-onvansertib-in-first-line-ras-mutated-mcrc-at-the-2026-asco-annual-meeting; ClinicalTrials.gov NCT06106308"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/drug/avt06",
+   "was": "The page answered that the application was not approved, citing only the Complete Response Letter of November 24, 2025.",
+   "now": "The FDA approved Alvotech's AVT06 as JYELEI (aflibercept-cyyn) injection on December 3, 2026, as biosimilar to and interchangeable with Eylea (aflibercept) (BLA 761435). The approval is in the archive at /fda-decision/ALVO-2026-12-03 (2026-12).",
+   "source": "FDA approval letter(s): https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/drug/avt05",
+   "was": "The page answered that the application was not approved, citing only the Complete Response Letter of November 26, 2025.",
+   "now": "The FDA approved Alvotech's AVT05 as GOMOSDI and GOMOSDI VICI (golimumab-akft) on December 4, 2026, biosimilars to Simponi and Simponi Aria; Teva holds exclusive U.S. rights (BLA 761462 and BLA 761461). The approval is in the archive at /fda-decision/ALVO-2026-12-04 (2026-12).",
+   "source": "FDA approval letter(s): https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761462Orig1s000ltr.pdf; https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761461Orig1s000ltr.pdf"
   }
  ],
  "legacy": [
