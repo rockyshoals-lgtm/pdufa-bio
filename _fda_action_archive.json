@@ -3054,5 +3054,14 @@
   "oc": "Approved",
   "record": "NDA 212097 S-012",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212097Orig1s012ltr.pdf"
+ },
+ "AQST-2026-02-02": {
+  "basis": "OMW 2026-12-25: FDA record read (openFDA released CRL for NDA 219870, dated January 30, 2026; Aquestive's February 2, 2026 release says the letter was received on January 30, 2026)",
+  "checked": "2026-12-25",
+  "date": "2026-01-30",
+  "name": "Anaphylm (dibutepinephrine) sublingual film",
+  "oc": "CRL",
+  "record": "NDA 219870 CRL",
+  "source_url": "https://download.open.fda.gov/crl/CRL_NDA219870_20260130.pdf"
  }
 }
