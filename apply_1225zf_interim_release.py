@@ -12,13 +12,13 @@ window closed should say so, with the date and the release linked (readout_inter
   NCT06772597 as Rhythm's only Phase 2 open-label setmelanotide trial in Prader-Willi syndrome, 52 weeks of dosing.
 
 Upkeep red team, second pass (2026-12-25): two rows I had marked "Results released" (#942) overstate what the company
-released, so their release moves from _d.resolution to _d.interim_release, with a /corrections entry each:
+released. One moves from _d.resolution to _d.interim_release, with a /corrections entry, and leaves
+readout_reported_manual.json:
 
 - CRDF readout_crdf_2026-11-15 (NCT06106308, CRDF-004, registry primary completion Apr 16, 2027, estimated): Cardiff's
   Jun 2, 2026 ASCO release reports "Data Highlights from the ongoing Phase 2 trial (Data cut: March 18, 2026)".
-- DTIL readout_dtil_2026-12-31 (FUNCTION-DMD, guided "Initial safety data are targeted for year-end 2026"): Precision's
-  Nov 5, 2026 release (8-K ex 99.3) reports the DSMB's review "of safety data from the first patient treated" and looks
-  forward to "safety and efficacy updates from the FUNCTION-DMD study throughout 2027".
+(Precision's Nov 5, 2026 DSMB release for DTIL's FUNCTION-DMD row stays a sponsor release: upkeep's red team read it as
+the guided "Initial safety data", which the Nov 3 release had targeted for year-end 2026.)
 
 Then re-runs apply_1225zd_screener_marks so /screener's DATA carries the same words (patched in place).
 """
@@ -54,12 +54,9 @@ MOVE = {
     "readout_crdf_2026-11-15": "Cardiff release (GlobeNewswire, San Diego, Jun 2, 2026; read on BioSpace's copy), naming "
                                "NCT06106308 (CRDF-004): \u201cData Highlights from the ongoing Phase 2 trial (Data cut: "
                                "March 18, 2026)\u201d",
-    "readout_dtil_2026-12-31": "Precision BioSciences release (8-K exhibit 99.3, Durham, N.C., Nov 5, 2026): the DSMB "
-                               "\u201ccompleted its review of safety data from the first patient treated with "
-                               "PBGENE-DMD\u201d; the company looks forward to \u201cproviding safety and efficacy updates "
-                               "from the FUNCTION-DMD study throughout 2027\u201d",
 }
 CORR = os.path.join(HERE, "_corrections.json")
+MANUAL = os.path.join(HERE, "readout_reported_manual.json")
 ENTRIES = [
     {"date": "2026-12-25", "page": "/ticker/CRDF",
      "was": ("Cardiff Oncology's CRDF-004 trial of onvansertib in first-line RAS-mutated colorectal cancer "
@@ -71,16 +68,6 @@ ENTRIES = [
                 "press-releases/cardiff-oncology-announces-presentation-of-positive-results-from-its-randomized-"
                 "controlled-phase-2-trial-of-onvansertib-in-first-line-ras-mutated-mcrc-at-the-2026-asco-annual-meeting; "
                 "ClinicalTrials.gov NCT06106308")},
-    {"date": "2026-12-25", "page": "/ticker/DTIL",
-     "was": ("Precision BioSciences' guided year-end 2026 initial safety data from the FUNCTION-DMD trial of PBGENE-DMD "
-             "was marked \u201cResults released Nov 5, 2026\u201d, and the PBGENE-DMD page and /readouts listed it as "
-             "reported on that day."),
-     "now": ("Interim data released Nov 5, 2026: a safety committee's review of the first patient treated, which "
-             "cleared dosing of more patients. Precision looks forward to \u201cproviding safety and efficacy updates "
-             "from the FUNCTION-DMD study throughout 2027\u201d."),
-     "source": ("Precision BioSciences press release, Nov 5, 2026 (SEC 8-K exhibit 99.3): https://www.sec.gov/Archives/"
-                "edgar/data/1357874/000162828026070542/ex993dmddsmbsafetyreview11.htm; Q3 2026 release (8-K exhibit "
-                "99.1): https://www.sec.gov/Archives/edgar/data/1357874/000162828026069115/q32026earningsrelease_final.htm")},
 ]
 
 
@@ -118,6 +105,14 @@ def main():
         io.open(CORR, "w", encoding="utf-8").write(
             json.dumps(cor, indent=1, ensure_ascii=craw.isascii()) + ("\n" if craw.endswith("\n") else ""))
     print(f"{m} /corrections entr(ies) added")
+    mraw = io.open(MANUAL, encoding="utf-8").read()
+    man = json.loads(mraw)
+    keep = [e for e in man["reported"] if e.get("id") not in MOVE]
+    if len(keep) != len(man["reported"]):
+        print(f"{len(man['reported']) - len(keep)} reported entr(ies) dropped for rows now interim")
+        man["reported"] = keep
+        io.open(MANUAL, "w", encoding="utf-8").write(
+            json.dumps(man, indent=1, ensure_ascii=mraw.isascii()) + ("\n" if mraw.endswith("\n") else ""))
     import apply_1225zd_screener_marks
     apply_1225zd_screener_marks.main()
 

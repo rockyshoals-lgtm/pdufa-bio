@@ -177,6 +177,17 @@ def faq_jsonld(qa):
 
 
 # ---- events from the living dataset -----------------------------------------------------
+def _when_phrase(date):
+    """'around 2026-12-30' / 'around Q1 2027' / 'around Dec 2026 (est.)'; a company's own words read as prose:
+    'expected late 2026', 'expected in 2027', 'expected first half of 2028' (2026-12-25: the lede read "around Late
+    2026")."""
+    if re.match(r"^(\d|Q[1-4] |[A-Z][a-z]{2} \d{4})", date or ""):
+        return f"around {date}"
+    if len(date) > 1 and date[0].isupper() and date[1].islower():
+        date = date[0].lower() + date[1:]
+    return f"expected {date}"
+
+
 def load_events():
     p = os.path.join(SITE, "api", "v1", "dataset.mjs")
     src = io.open(p, encoding="utf-8", errors="replace").read().replace("\x00", "")
@@ -310,7 +321,7 @@ def main():
         if rd:
             qa.append((f"What {label.lower()} clinical trial readouts are expected?",
                        f"We track {len(rd)} upcoming {noun} readouts; the nearest is "
-                       f"{rd[0]['tk']}'s {rd[0]['drug']} around {rd[0]['date']}. Readout "
+                       f"{rd[0]['tk']}'s {rd[0]['drug']} {_when_phrase(rd[0]['date'])}. Readout "
                        f"dates are estimates from trial registries and company guidance, "
                        f"and they shift."))
         qa.append(("Does pdufa.bio predict whether these will be approved?",

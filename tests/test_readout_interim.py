@@ -86,6 +86,13 @@ def main():
             bad.append(f"{r.get('id')}: /screener lacks {mark!r}")
         if mark and ri.interim(r.get("_d")) and "interim data released" not in mark:
             bad.append(f"{r.get('id')}: passed-window label {mark!r} omits the interim release")
+    # 2026-12-25 (upkeep red team): a row kept as interim is not reported; readout_reported_manual.json marks a row
+    # Reported on the drug pages, /readouts and the guided hubs, which would contradict the interim note.
+    man = json.load(io.open(os.path.join(HERE, "readout_reported_manual.json"), encoding="utf-8"))
+    rep = {e.get("id") for e in man.get("reported") or []}
+    for r in rows:
+        if ri.interim(r.get("_d"), r) and r.get("id") in rep:
+            bad.append(f"{r.get('id')}: recorded as interim but listed as reported in readout_reported_manual.json")
     if n == 0:
         bad.append("no dataset row records an interim release (JSPR and RYTM should)")
     for b in bad:
