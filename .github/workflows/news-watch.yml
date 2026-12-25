@@ -18,6 +18,8 @@ name: pdufa.bio news watch (every 3 hours; keeper every 15 minutes)
 #   watch_sponsor_newswire.py  the sponsor newsroom feeds it knows (no --discover: discovery stays in the rebuild)
 #   watch_edgar_8k.py          armed SEC registrants' newest 8-K / 6-K
 #   watch_fda_drugs_feed.py    the FDA's own press-release feed
+#   watch_resubmissions.py     2026-12-24: sponsors with a recent complete response letter and NO open row (8-K / 6-K), for
+#                              a resubmission or a new goal date, which the armed-only watchers cannot hear
 # Cost: about 8 FMP requests a run (5 symbols per request), ~770 a day on the paid plan the rebuild already uses.
 #
 # 2026-11-26 second pass: GitHub ran the "every 15 minutes" cron ONCE in this job's first 12 hours, the hourly
@@ -85,7 +87,7 @@ jobs:
             # pick up rows the rebuild armed since the loop started (a watcher only hears armed sponsors)
             git fetch -q --depth=1 origin main && git reset -q --hard FETCH_HEAD
             rm -f "$WATCH_LEADS_JSONL"
-            for w in "watch_fmp_press.py" "watch_sponsor_newswire.py" "watch_edgar_8k.py" "watch_fda_drugs_feed.py"; do
+            for w in "watch_fmp_press.py" "watch_sponsor_newswire.py" "watch_edgar_8k.py" "watch_fda_drugs_feed.py" "watch_resubmissions.py"; do
               echo "== $w"
               before=$(cat "$WATCH_LEADS_JSONL" 2>/dev/null | wc -l)
               timeout 240 python $w
