@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """CI guard: the "Follow a ticker" feeds and blocks say what the dataset says (2026-12-20, build_follow.py).
 
-Fails if a /calendar/ticker/{T}.ics feed is malformed (a line over 75 octets, a bare LF, unbalanced blocks, no
+Fails if the home page's upcoming rows lack their Follow links (2026-12-25) or one points at a hub with no strip; if a
+/calendar/ticker/{T}.ics feed is malformed (a line over 75 octets, a bare LF, unbalanced blocks, no
 component), differs from what build_follow.py would write from today's dataset (DTSTAMP aside), carries price, run-up,
 odds or cash wording, or puts a catalyst known only to a year on a single day; if a feed a page links to is missing;
 if a /ticker hub, /pdufa event page or /fda-decision page lacks its one block or carries one that differs from today's;
@@ -128,6 +129,22 @@ def main():
             for tk in re.findall(r"/calendar/ticker/([A-Z0-9.]+)\.ics", blk):
                 if tk not in feeds:
                     fails.append(f"feed {tk}.ics linked but missing")
+
+    # 2026-12-25: the home page's upcoming rows carry a Follow link to their hub's strip (build_follow.home_follow)
+    hdoc = io.open(os.path.join(SITE, "index.html"), encoding="utf-8", errors="replace").read()
+    want_home, n_home = W.home_follow(hdoc, feeds if W.TICKER_FEEDS else set(), redir)
+    if want_home != hdoc:
+        fails.append("home page: upcoming rows' Follow links missing or stale")
+    for t in re.findall(r'<a class="rwfl" href="/ticker/([A-Z0-9.]+)#follow"', hdoc):
+        try:
+            h = io.open(os.path.join(SITE, "ticker", t, "index.html"), encoding="utf-8", errors="replace").read()
+        except OSError:
+            h = ""
+        if 'id="follow"' not in h:
+            fails.append(f"home page: Follow link to /ticker/{t}#follow, which has no Follow strip")
+    if re.search(r'<a class="row"[^>]*>(?:(?!</a>).)*<a ', hdoc, re.S):
+        fails.append("home page: a link inside a row link")
+    checked += 1
 
     if fails:
         print("FOLLOW feeds/blocks: FAIL")

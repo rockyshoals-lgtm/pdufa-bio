@@ -216,7 +216,7 @@ def follow_strip(t, company):
             f"outcomes, readouts, conferences) appear in your calendar and stay current when a date moves or a decision "
             f"comes in; one known only to a year is added once a month or day is announced. Calendar apps refresh "
             f"subscriptions on their own schedule, and Google can take a day or longer.")
-    return (f'<div class="pdfw" role="group" aria-label="Follow {te} catalysts in a calendar">'
+    return (f'<div class="pdfw" id="follow" role="group" aria-label="Follow {te} catalysts in a calendar">'
             f'<span>Follow {te}:</span>'
             f'<a class="pdfw-p" href="{html.escape(webcal(t))}" data-fw="ticker_webcal" data-t="{te}">'
             f'Follow {te} in Apple or Outlook</a>'
@@ -412,6 +412,59 @@ def pdufa_ticker(slug, known):
     return best
 
 
+# 2026-12-25 (coordinator, from David's pasted audit: a per-row follow hook): each upcoming row of the home page's
+# "Next FDA decisions" list gets a small Follow link to its ticker hub's Follow strip (/ticker/{T}#follow: Apple or
+# Outlook, Google, the feed link). The row itself is a link, so the Follow link sits beside it in a wrapper, never
+# inside it. Only a ticker with a feed and a hub that shows the strip gets one; nothing promises email.
+HOME_LIST_H = "<h2>Next FDA decisions</h2>"
+RWF_B, RWF_E = "<!--RWF:B-->", "<!--RWF:E-->"
+RWF_BLOCK = re.compile(re.escape(RWF_B) + ".*?" + re.escape(RWF_E), re.S)
+RWF_ROW = re.compile(r'<div class="rwf">(<a class="row".*?</a>)<a class="rwfl"[^>]*>.*?</a></div>', re.S)
+RWF_CSS = (".rwf{position:relative}.rwf>.row{padding-right:86px}"
+           ".rwfl{position:absolute;right:12px;top:50%;transform:translateY(-50%);display:inline-flex;"
+           "align-items:center;min-height:28px;padding:3px 10px;border:1px solid #3a5a85;border-radius:6px;"
+           "font-size:12px;color:#e3ba5e;text-decoration:none;background:var(--card)}"
+           ".rwfl:hover{border-color:var(--gold)}.rwfl:focus-visible{outline:2px solid currentColor;outline-offset:2px}"
+           "@media(max-width:480px){.rwf>.row{padding-right:72px}.rwfl{right:8px;padding:2px 8px;font-size:11.5px}}")
+
+
+def home_follow(doc, have_feed, redir):
+    """The home page with a Follow link beside each upcoming row whose ticker has a feed and a hub Follow strip."""
+    base = RWF_ROW.sub(r"\1", RWF_BLOCK.sub("", doc))
+    h = base.find(HOME_LIST_H)
+    s = base.find('<div class="list">', h) if h >= 0 else -1
+    e = base.find("</div>", s) if s >= 0 else -1
+    if s < 0 or e < 0:
+        return base, 0
+    n = 0
+
+    def wrap_row(m):
+        nonlocal n
+        row = m.group(0)
+        tk = re.search(r'<span class="tk">([A-Z0-9.]+)', row)
+        t = tk.group(1) if tk else ""
+        hub = f"/ticker/{t}"
+        if not t or t not in have_feed or hub in redir:
+            return row
+        try:
+            hdoc = io.open(os.path.join(SITE, "ticker", t, "index.html"), encoding="utf-8", errors="replace").read()
+        except OSError:
+            return row
+        if 'id="follow"' not in hdoc:
+            return row
+        n += 1
+        te = html.escape(t)
+        return (f'<div class="rwf">{row}<a class="rwfl" href="{hub}#follow" data-fw="home_row" data-t="{te}" '
+                f'aria-label="Follow {te} FDA dates in your calendar" title="Free calendar feed, no sign-up">'
+                f'Follow</a></div>')
+
+    seg = re.sub(r'<a class="row".*?</a>', wrap_row, base[s:e], flags=re.S)
+    if not n:
+        return base[:s] + seg + base[e:], 0
+    blk = f"{RWF_B}<style>{RWF_CSS}</style>{JS}{RWF_E}"
+    return base[:s] + blk + seg + base[e:], n
+
+
 def main(dry=False):
     rows = U.load_rows()
     today = U.eastern_today()
@@ -480,7 +533,16 @@ def main(dry=False):
         put(f, blk, [("<!--DFAQ:BEGIN-->", False), ("<!--SITELINKS:BEGIN-->", False), ("<footer", False)],
             "decision")
 
-    print(f"Follow: {written} ticker feed(s) under /calendar/ticker/ ({changed} changed, "
+    # 3. the home page's upcoming rows (after the hubs, whose strips now carry id="follow")
+    hf = os.path.join(SITE, "index.html")
+    hdoc = io.open(hf, encoding="utf-8", errors="replace").read()
+    new, n_home = home_follow(hdoc, have_feed, redir)
+    if new != hdoc:
+        pages_changed += 1
+        if not dry:
+            io.open(hf, "w", encoding="utf-8", newline="").write(new)
+
+    print(f"Follow: {n_home} home row Follow link(s); {written} ticker feed(s) under /calendar/ticker/ ({changed} changed, "
           f"{sum(1 for t in tickers if events.get(t))} with entries); Follow strip on {placed['hub']} hub(s) and "
           f"{placed['pdufa']} event page(s); What's next on {placed['decision']} decision page(s); "
           f"{pages_changed} page(s) changed" + (" (dry run)" if dry else ""))
