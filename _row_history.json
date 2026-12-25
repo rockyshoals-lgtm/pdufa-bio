@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 927,
-"last_sha": "2857a6bfa8d5ad40bf591f4946cc8f06651085f6",
-"last_ts": "2026-12-25 10:48 ET",
+"versions": 929,
+"last_sha": "04b17489506c6c75508c5adb60a9ade4a68f9d3b",
+"last_ts": "2026-12-25 12:30 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -49710,6 +49710,18 @@
 "name": "Zafinofusp alfa (ETV:SGSH) Phase 1/2 additional data at a medical congress",
 "st_was": "Guided",
 "st_now": "Guided"
+},
+{
+"sha": "7dce8c285c6b933f2336610ae39ba41598140579",
+"ts": "2026-12-25 12:30 ET",
+"id": "readout_bhvn_2026-09-15",
+"field": "row",
+"old": "",
+"new": "left",
+"t": "BHVN",
+"name": "Taldefgrobep Alfa",
+"st_was": "Estimated",
+"st_now": ""
 }
 ]
 }
