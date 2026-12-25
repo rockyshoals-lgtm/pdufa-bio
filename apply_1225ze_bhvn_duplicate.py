@@ -29,8 +29,9 @@ ENTRY = {
     "was": ("Biohaven's Phase 2 trial of taldefgrobep alfa in overweight and obesity (NCT07281495) was listed twice: "
             "once as a registry estimate for September 2026, shown after that month as \u201cWindow passed, no "
             "topline announced\u201d, and once with Biohaven's own timing."),
-    "now": ("One listing, with Biohaven's timing: topline data from the monotherapy and GLP-1 combination portions of "
-            "the trial in the second half of 2027, after the study was amended."),
+    "now": ("One listing, with Biohaven's timing: topline data from the monotherapy and combination therapy portions "
+            "of the trial in 2H 2027. Biohaven says \u201cThe study is being amended to include an assessment of "
+            "taldefgrobep alfa in combination with a GLP-1-based therapy.\u201d"),
     "source": ("Biohaven press release, Oct 29, 2026 (PR Newswire): https://www.prnewswire.com/news-releases/"
                "biohaven-reports-recent-business-developments-and-third-quarter-2026-financial-results-302924206.html; "
                "ClinicalTrials.gov NCT07281495")}
