@@ -477,11 +477,11 @@
    "status": "verified_approved",
    "evidence": {
     "kind": "approval",
-    "matched_name": "Iron",
-    "appl_no": "ANDA212340",
+    "matched_name": "Iron sucrose injection (International Medication Systems)",
+    "appl_no": "ANDA208977",
     "approval_date": "2025-08-08",
-    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212340",
-    "source_label": "Drugs@FDA, application ANDA212340, action date 2025-08-08"
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208977",
+    "source_label": "Drugs@FDA, application ANDA208977, action date 2025-08-08"
    }
   },
   "AMPH-2025-12-15": {
@@ -528,11 +528,11 @@
    "status": "verified_approved",
    "evidence": {
     "kind": "approval",
-    "matched_name": "Everolimus",
-    "appl_no": "ANDA217640",
-    "approval_date": "2025-01-28",
-    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217640",
-    "source_label": "Drugs@FDA, application ANDA217640, action date 2025-01-28"
+    "matched_name": "Everolimus tablets for oral suspension (Amneal)",
+    "appl_no": "ANDA218863",
+    "approval_date": "2025-01-10",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218863",
+    "source_label": "Drugs@FDA, application ANDA218863, action date 2025-01-10"
    }
   },
   "AMRX-2025-05-15": {
@@ -596,11 +596,11 @@
    "status": "verified_approved",
    "evidence": {
     "kind": "approval",
-    "matched_name": "Sodium",
-    "appl_no": "ANDA078215",
-    "approval_date": "2025-09-09",
-    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=078215",
-    "source_label": "Drugs@FDA, application ANDA078215, action date 2025-09-09"
+    "matched_name": "Sodium oxybate oral solution (Amneal)",
+    "appl_no": "ANDA203631",
+    "approval_date": "2025-09-10",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203631",
+    "source_label": "Drugs@FDA, application ANDA203631, action date 2025-09-10"
    }
   },
   "AMRX-2025-09-23": {

@@ -2877,6 +2877,27 @@
    "was": "A decision page for Sogroya dated March 3, 2026, which cited no source, gave March 3 as the FDA's decision date and showed a -2.9% move measured on March 3, a day neither the FDA nor Novo Nordisk names.",
    "now": "The FDA approved Sogroya (somapacitan-beco) for three more pediatric growth indications on February 27, 2026 (its letter for BLA 761156 S-012, S-014 and S-015 is signed at 2:52 PM), and Novo Nordisk announced it at 3:51 PM ET that day, before the US close. The decision now has its page on February 27, and its decision-day move is measured on the February 27 close against February 26. The page is retired and redirects to /fda-decision/NVO-2026-02-27.",
    "source": "https://www.prnewswire.com/news-releases/fda-approves-novo-nordisks-sogroya-as-the-first-and-only-once-weekly-long-acting-growth-hormone-for-three-additional-pediatric-indications-302699946.html"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/AMRX-2025-01-23",
+   "was": "After the earlier fix that gave the FDA's record, the page's Validation line still cited Drugs@FDA application ANDA217640 (action date 2025-01-28), an application unrelated to this decision.",
+   "now": "The Validation line cites the decision's own record, ANDA 218863, approved 2025-01-10.",
+   "source": "FDA, ANDA 218863 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218863)"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/AMPH-2025-08-11",
+   "was": "After the earlier fix that gave the FDA's record, the page's Validation line still cited Drugs@FDA application ANDA212340 (action date 2025-08-08), an application unrelated to this decision.",
+   "now": "The Validation line cites the decision's own record, ANDA 208977, approved 2025-08-08.",
+   "source": "FDA, ANDA 208977 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208977)"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/AMRX-2025-09-11",
+   "was": "After the earlier fix that gave the FDA's record, the page's Validation line still cited Drugs@FDA application ANDA078215 (action date 2025-09-09), an application unrelated to this decision.",
+   "now": "The Validation line cites the decision's own record, ANDA 203631, approved 2025-09-10.",
+   "source": "FDA, ANDA 203631 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203631)"
   }
  ],
  "legacy": [

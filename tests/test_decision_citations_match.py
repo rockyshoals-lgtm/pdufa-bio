@@ -23,7 +23,10 @@ THE INVARIANTS, on every /fda-decision/ page:
      more than seven days after the page date;
   4. the Drug row shares a name word with the archive's drug name for the page, where the archive has one;
   5. every page in the run-up study (pdufa_runup_bifrost_v2.csv) names its drug in a key-facts or facts-table row,
-     and no FAQ asks whether a badge ("source-verified", "primary-sourced") was approved.
+     and no FAQ asks whether a badge ("source-verified", "primary-sourced") was approved;
+  6. (2026-12-25, upkeep red team of PR 931) a "Validation" key fact that links a Drugs@FDA application names one the
+     archive's record for the page names: AMRX-2025-01-23, AMPH-2025-08-11 and AMRX-2025-09-11 kept a drug-name-word
+     match to an unrelated ANDA beside the corrected FDA record.
 
 Plants (each must FAIL): PLANT=cik (MRK page cites Pfizer's CIK), PLANT=letter (FBIO CRL page cites its approval
 letter), PLANT=crl_day (ALDX-2025-04-03 cites the March 2026 CRL),
@@ -32,7 +35,7 @@ PLANT=crl_other (ALDX-2025-04-03 cites Amneal's CRL of the same day), PLANT=lett
 letter of the same year), PLANT=styled (a CRL page on the styled template cites an approval letter),
 PLANT=drug_wrong (SNY's Drug row says venglustat), PLANT=filed_next (an approval page cites a letter filed under
 the next year that is not in FILED_NEXT_YEAR), PLANT=filed_next_day (ANIP-2025-01-02's FDA decision date no longer
-matches its letter's signed day).
+matches its letter's signed day), PLANT=validation (AMRX-2025-01-23's Validation line back on ANDA 217640).
 
 NOT CAUGHT (known limit): an undated company IR page from another review cycle. Only GlobeNewswire and Business
 Wire URLs carry a date this test can read.
@@ -227,6 +230,13 @@ def check(pages, study, plant=""):
                 rd = dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
                 if (rd - d(day)).days > 7:
                     bad.append(f"{slug}: cites a release of {rd} for a {day} decision")
+        # 6. the Validation line's Drugs@FDA application is the archive's record
+        val = re.search(r'<div class="kv"><span>Validation</span><b>(.*?)</b></div>', doc, re.S)
+        if val and rec:
+            for num in re.findall(r"ApplNo=0*(\d+)", val.group(1)):
+                if num.zfill(6) not in rec:
+                    bad.append(f"{slug}: Validation line cites Drugs@FDA application {num.zfill(6)} but this action is "
+                               f"{arc['record']}")
         # 4. the Drug row names the archive's drug
         drug = kv(doc, "Drug") or kv(doc, "Drug / candidate") or kv(doc, "Brand / candidate")
         if drug and arc.get("name") and not (words(drug) & words(arc["name"])):
@@ -288,6 +298,10 @@ def plant(pages, study, which):
         assert re.search(r'<span>Outcome</span><b style=', pages[s]), "plant expects the styled template"
         pages[s] = pages[s].replace("https://download.open.fda.gov/crl/CRL_NDA216442_20260316.pdf",
                                     "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/216442Orig1s000ltr.pdf")
+    elif which == "validation":
+        s = "AMRX-2025-01-23"
+        pages[s] = pages[s].replace("ApplNo=218863\" rel=\"nofollow noopener\">Drugs@FDA, application ANDA218863",
+                                    "ApplNo=217640\" rel=\"nofollow noopener\">Drugs@FDA, application ANDA217640")
     elif which == "drug_wrong":
         s = "SNY-2026-02-24"
         pages[s] = re.sub(r'(<div class="kv"><span>Drug</span><b[^>]*>)[^<]*', r"\1Venglustat", pages[s])
