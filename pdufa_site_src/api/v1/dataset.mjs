@@ -8603,7 +8603,7 @@ export default [
   "ua": "2026-08-04T00:52:03Z",
   "_d": {
    "nct_id": null,
-   "indication": "Obesity with type 2 diabetes",
+   "indication": "Obesity (VANQUISH-1); obesity with type 2 diabetes (VANQUISH-2)",
    "market_cap_usd": null,
    "source": "company guidance (company release)",
    "guided_precision": "year",
@@ -8625,7 +8625,8 @@ export default [
    "guided_window": "2027",
    "guided_label": "studies expected to be completed in 2027",
    "source_url": "https://www.prnewswire.com/news-releases/viking-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update-302922632.html",
-   "red_team": "2026-11-17: stale-window check; source re-opened by an independent red-team pass. Opened Viking's own Q3 2026 release on PR Newswire (dateline Oct. 28, 2026): 'The company expects these studies to be completed in 2027.' is verbatim and follows 'both VANQUISH studies continued to advance on track', so it covers VANQUISH-1 and -2; label 'studies expected to be completed in 2027'…"
+   "red_team": "2026-11-17: stale-window check; source re-opened by an independent red-team pass. Opened Viking's own Q3 2026 release on PR Newswire (dateline Oct. 28, 2026): 'The company expects these studies to be completed in 2027.' is verbatim and follows 'both VANQUISH studies continued to advance on track', so it covers VANQUISH-1 and -2; label 'studies expected to be completed in 2027'\u2026",
+   "indication_quote": "VANQUISH-1 in adults with obesity and VANQUISH-2 in adults with obesity and type 2 diabetes"
   }
  },
  {
@@ -17167,7 +17168,7 @@ export default [
     "title": "A Phase 3, Multicenter, Randomized Clinical Study to Evaluate Mirikizumab in Pediatric Crohn's Disease",
     "brief_title": "A Study of Mirikizumab (LY3074828) in Pediatric Participants With Crohn's Disease"
    },
-   "indication": null,
+   "indication": "Pediatric Crohn's disease",
    "market_cap_usd": null,
    "source": "trial-estimate (not company-confirmed)",
    "source_url": "https://clinicaltrials.gov/study/NCT05509777",
@@ -17476,7 +17477,7 @@ export default [
   "company": "KAZIA THERAPEUTICS LTD",
   "d": "2027-12-31",
   "dp": "year",
-  "name": "paxalisib Stage IV TNBC study TNBC data readout",
+  "name": "paxalisib Phase 1b Stage IV TNBC study PFS milestone readout",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -17498,10 +17499,17 @@ export default [
    "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Kazia PRN 2026-08-28 (offering pricing); quote verbatim (Series A warrant expiry tied to Stage IV TNBC readout 2H 2027); page ties proceeds to paxalisib TNBC studies. Aug 31 closing release reiterates the TNBC readout tie; no newer Kazia release (to 11-17) changes it.",
    "ta_basis": "SEC filing sentence (Kazia EX-99.2 2026-08-31): paxalisib Stage IV triple-negative breast cancer data readout",
    "guided_label": "second half of 2027",
-   "readout_described": "TNBC data readout",
+   "readout_described": "PFS milestone readout (linked to the Series A warrants)",
    "guidance_checked": {
     "date": "2026-11-17",
     "note": "Newest dated statement still 2026-08-28: 'second half of 2027'."
+   },
+   "trial": "Phase 1b Stage IV TNBC study (PFS milestone)",
+   "newer_source": {
+    "date": "2026-08-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001075880/000121390026095303/ea0303882-424b5_kazia.htm",
+    "quote": "We currently expect the PFS Milestone Date to occur in the second half of 2027.",
+    "note": "The same prospectus supplement expects \u201ctopline data from our Phase 1b trial in advanced triple-negative breast cancer in early 2027\u201d."
    }
   }
  },
@@ -17678,7 +17686,7 @@ export default [
     "title": "A Phase 3, Randomized, Double-Blind, Safety, and Efficacy Study of Ruxolitinib Cream in Pediatric Participants With Nonsegmental Vitiligo",
     "brief_title": "A Study to Evaluate the Safety and Efficacy of Ruxolitinib Cream in Pediatric Participants With Nonsegmental Vitiligo"
    },
-   "indication": null,
+   "indication": "Nonsegmental vitiligo in children (ruxolitinib cream)",
    "market_cap_usd": null,
    "source": "trial-estimate (not company-confirmed)",
    "date_history": [
@@ -17769,7 +17777,7 @@ export default [
     "title": "Vadadustat for the Treatment of Nonintubated Acute Respiratory Distress Syndrome Due to Pathogen-Associated Lung Injury",
     "brief_title": "Vadadustat for the Treatment of Nonintubated Acute Respiratory Distress Syndrome Due to Pathogen-Associated Lung Injury"
    },
-   "indication": null,
+   "indication": "Nonintubated acute respiratory distress syndrome (ARDS) from pathogen-associated lung injury",
    "market_cap_usd": null,
    "source": "trial-estimate (not company-confirmed)",
    "date_history": [
@@ -17783,7 +17791,8 @@ export default [
      "why": "ClinicalTrials.gov's primary-completion estimate for this trial moved; the row was re-synced to the registry on 2026-07-11. /readouts defines an estimated date as that registry window, so the row follows it."
     }
    ],
-   "source_url": "https://clinicaltrials.gov/study/NCT07086755"
+   "source_url": "https://clinicaltrials.gov/study/NCT07086755",
+   "registry_sponsor": "Sponsor-investigator Paul Potnuru, UTHealth Houston; Akebia Therapeutics is listed as a collaborator (ClinicalTrials.gov NCT07086755)"
   },
   "dm": "2031-05"
  },
@@ -17811,7 +17820,7 @@ export default [
     "title": "An Open-Label, Multicenter, First-in-Human, Dose-Escalation, Multicohort, Phase 1/2 Study of INBRX-106 and INBRX-106 in Combination With Pembrolizumab in Subjects With Locally Advanced or Metastatic Solid Tumors",
     "brief_title": "Study of INBRX-106 and INBRX-106 in Combination With Pembrolizumab (Keytruda®) in Subjects With Locally Advanced or Metastatic Solid Tumors (Hexavalent OX40 Agonist)"
    },
-   "indication": null,
+   "indication": "Locally advanced or metastatic solid tumors (Phase 1/2, with pembrolizumab combinations)",
    "market_cap_usd": null,
    "source": "trial-estimate (not company-confirmed)",
    "date_history": [
@@ -18988,10 +18997,10 @@ export default [
   "ua": "2026-11-17T19:57:31Z",
   "_d": {
    "nct_id": null,
-   "indication": "Not specified",
+   "indication": "Psoriatic arthritis",
    "market_cap_usd": null,
    "program": "ZB021 (oral IL-17AA/AF inhibitor)",
-   "trial": "Proof-of-concept trial (planned after SAD/MAD)",
+   "trial": "Phase 2a proof-of-concept (planned start by mid-2027)",
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
@@ -19007,7 +19016,13 @@ export default [
      "date": "2027-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-05)"
     }
-   ]
+   ],
+   "newer_source": {
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001953926/000110465926132850/tm2630913d1_ex99-1.htm",
+    "quote": "We plan to advance ZB021 into a Phase 2a proof-of-concept trial in patients with psoriatic arthritis by mid-2027.",
+    "note": "The Nov 30 release gives no date for the trial's data."
+   }
   }
  },
  {
@@ -19391,7 +19406,7 @@ export default [
   "ua": "2026-11-17T19:57:31Z",
   "_d": {
    "nct_id": null,
-   "indication": "1L PD-L1-high R/M HNSCC (HPV+ expansion)",
+   "indication": "HPV-positive oropharyngeal squamous cell carcinoma (head and neck)",
    "market_cap_usd": null,
    "program": "ordastobart (INBRX-106) + pembrolizumab",
    "trial": "HexAgon Phase 2 expansion",
@@ -19411,7 +19426,8 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-13)"
     }
    ],
-   "ta_basis": "Company release: indication stated as 1L PD-L1-high R/M HNSCC (HPV+ expansion)"
+   "ta_basis": "Company release: indication stated as 1L PD-L1-high R/M HNSCC (HPV+ expansion)",
+   "indication_quote": "approximately 50 additional HPV-positive Oropharyngeal Squamous Cell Carcinoma patients"
   }
  },
  {
@@ -21950,7 +21966,7 @@ export default [
   "ua": "2026-11-25T20:40:23Z",
   "_d": {
    "nct_id": null,
-   "indication": null,
+   "indication": "RAS-mutant solid tumors (the 2027 combination data name no tumor type)",
    "market_cap_usd": null,
    "program": "ERAS-0015 combinations including panitumumab AURORAS-1 Phase 1 (combination dose…",
    "trial": "AURORAS-1 Phase 1 (combination dose escalation)",
@@ -24622,44 +24638,6 @@ export default [
   "dm": "2027-06"
  },
  {
-  "id": "readout_vstm_2027-12-31-vs7375",
-  "t": "VSTM",
-  "company": "Verastem, Inc.",
-  "d": "2027-12-31",
-  "dp": "year",
-  "name": "VS-7375 TARGET-D 101 (mPDAC cohort) Initial data",
-  "type": "Readout",
-  "ta": "Oncology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261105389426/en/Verastem-Oncology-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Business-Updates/",
-  "ua": "2026-11-17T19:57:31Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "metastatic pancreatic ductal adenocarcinoma (mPDAC)",
-   "market_cap_usd": null,
-   "program": "VS-7375",
-   "trial": "TARGET-D 101 (mPDAC cohort)",
-   "guided_precision": "year",
-   "guided_window": "2027",
-   "guided_label": "early 2027",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-05",
-   "guidance_text": "Plan to report initial data from the TARGET-D 101 mPDAC cohort ... in early 2027",
-   "source_url": "https://www.businesswire.com/news/home/20261105389426/en/Verastem-Oncology-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Business-Updates/",
-   "source": "company guidance (company release)",
-   "readout_described": "Initial data",
-   "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Verastem Q3 release 2026-11-05; full text: \"Plan to report initial data from the TARGET-D 101 mPDAC cohort evaluating VS-7375 600 mg plus cetuximab in early 2027\"; early 2027->year; no newer VSTM release.",
-   "date_history": [
-    {
-     "date": "2027-12-31",
-     "note": "created 2026-11-17 from the company's own statement (press release 2026-11-05)"
-    }
-   ],
-   "ta_basis": "Company release: indication stated as metastatic pancreatic ductal adenocarcinoma (mPDAC)"
-  }
- },
- {
   "id": "readout_vstm_2027-03-31",
   "t": "VSTM",
   "company": "Verastem, Inc.",
@@ -26896,7 +26874,7 @@ export default [
   "ua": "2026-11-25T20:40:23Z",
   "_d": {
    "nct_id": null,
-   "indication": "Colorectal cancer",
+   "indication": "Solid tumors (the combination data name no tumor type; Phase 1 in advanced solid tumors)",
    "market_cap_usd": null,
    "program": "ARR-217 (MRG007) + bevacizumab / + chemotherapy",
    "trial": "Phase 1",
@@ -27362,27 +27340,27 @@ export default [
   "company": "CalciMedica, Inc.",
   "d": "2027-12-31",
   "dp": "year",
-  "name": "Auxora (zegocractin; CM4620) IV Phase 1b proof-of-concept Phase 1b data",
+  "name": "Auxora (zegocractin; CM4620) IV Phase 1b/2a CMZ-103 initial data",
   "type": "Readout",
   "ta": "Respiratory",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/10/3399306/0/en/calcimedica-reports-third-quarter-2026-financial-results-and-provides-clinical-corporate-updates.html",
+  "url": "https://finviz.com/news/429572/calcimedica-to-initiate-a-poc-phase-1b2a-trial-of-auxora-in-patients-with-group-4-pulmonary-hypertension-cteph",
   "ua": "2026-11-25T20:40:23Z",
   "_d": {
    "nct_id": null,
-   "indication": "Pulmonary hypertension",
+   "indication": "Chronic thromboembolic pulmonary hypertension (CTEPH, Group 4 PH)",
    "market_cap_usd": null,
    "program": "Auxora (zegocractin; CM4620) IV",
-   "trial": "Phase 1b proof-of-concept",
+   "trial": "Phase 1b/2a CMZ-103 (proof of concept)",
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "mid-2027",
    "guided_form": "press release",
-   "guided_filed": "2026-11-10",
-   "guidance_text": "data anticipated in mid-2027",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/10/3399306/0/en/calcimedica-reports-third-quarter-2026-financial-results-and-provides-clinical-corporate-updates.html",
-   "source": "company guidance (company release)",
+   "guided_filed": "2026-12-03",
+   "guidance_text": "The Company expects to dose the first patient in the trial in 1Q27 and have initial data in mid-2027.",
+   "source_url": "https://finviz.com/news/429572/calcimedica-to-initiate-a-poc-phase-1b2a-trial-of-auxora-in-patients-with-group-4-pulmonary-hypertension-cteph",
+   "source": "company guidance (company release, Dec 3, 2026; read on a reprint)",
    "readout_described": "Phase 1b data",
    "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GNW Q3 release (Nov 10 2026): 'Phase 1b proof-of-concept trial, with data anticipated in mid-2027' (trial is planned, not started). Mid-2027 kept as year precision.",
    "date_history": [
@@ -31498,14 +31476,14 @@ export default [
   "id": "readout_zlab_2027-12-31",
   "t": "ZLAB",
   "company": "Zai Lab Limited",
-  "d": "2027-12-31",
+  "d": "2027-06-30",
   "dp": "year",
   "name": "zocilurtatug pelitecan (zoci, DLL3 ADC) Phase 1 (potentially registrational 2L epNEC…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261105430679/en/Zai-Lab-Presents-Updated-Clinical-Data-Demonstrating-Zocilurtatug-Pelitecan-Zoci-Induces-Clinically-Meaningful-Responses-and-a-Manageable-Safety-Profile-in-Previously-Treated-Extrapulmonary-Neuroendocrine-Carcinomas/",
+  "url": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026070517/zlab-2026115x8kex991.htm",
   "ua": "2026-11-25T20:40:23Z",
   "_d": {
    "nct_id": null,
@@ -31513,20 +31491,25 @@ export default [
    "market_cap_usd": null,
    "program": "zocilurtatug pelitecan (zoci, DLL3 ADC)",
    "trial": "Phase 1 (potentially registrational 2L epNEC expansion cohort)",
-   "guided_precision": "year",
-   "guided_window": "2027",
-   "guided_label": "in 2027",
-   "guided_form": "press release",
+   "guided_precision": "half",
+   "guided_window": "2027-H1",
+   "guided_label": "first half of 2027",
+   "guided_form": "SEC filing (8-K EX-99.1)",
    "guided_filed": "2026-11-05",
-   "guidance_text": "with topline data of the full epNEC population expected in 2027",
-   "source_url": "https://www.businesswire.com/news/home/20261105430679/en/Zai-Lab-Presents-Updated-Clinical-Data-Demonstrating-Zocilurtatug-Pelitecan-Zoci-Induces-Clinically-Meaningful-Responses-and-a-Manageable-Safety-Profile-in-Previously-Treated-Extrapulmonary-Neuroendocrine-Carcinomas/",
-   "source": "company guidance (company release)",
+   "guidance_text": "with topline data expected in the first half of 2027",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026070517/zlab-2026115x8kex991.htm",
+   "source": "company guidance (SEC filing)",
    "readout_described": "Topline data, full epNEC population (2L expansion cohort)",
    "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Zai Lab's Q3 2026 release (8-K Ex 99.1, Nov 5, 2026). Q3 release says 'with data expected in the first half of 2027', but Zai's later same-day NANETS release (Business Wire, Nov 5, 2026, 09:00 ET) on the same accelerated-approval cohort says 'topline data of the full epNEC population…",
    "date_history": [
     {
      "date": "2027-12-31",
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-05)"
+    },
+    {
+     "date": "2027-06-30",
+     "changed": "2026-12-25",
+     "why": "Zai Lab's 8-K of Nov 5, 2026 (EX-99.1) says \u201ctopline data expected in the first half of 2027\u201d; the row said 2027. Keyed on June 30, the window's last day."
     }
    ],
    "ta_basis": "Company release: indication stated as 2L+ extrapulmonary neuroendocrine carcinomas"
@@ -42376,7 +42359,7 @@ export default [
   "ua": "2026-11-27T02:56:55Z",
   "_d": {
    "nct_id": null,
-   "indication": "Overweight/obesity (switch from semaglutide 1.0/2.0 mg to CagriSema; tolerability and safety)",
+   "indication": "Type 2 diabetes (switch from semaglutide 1.0/2.0 mg to CagriSema; tolerability and safety)",
    "market_cap_usd": null,
    "program": "cagrilintide + semaglutide (CagriSema)",
    "trial": "Phase 3b REIMAGINE SWITCH",
@@ -42396,7 +42379,9 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (SEC filing 2026-11-04)"
     }
    ],
-   "ta_basis": "drug/indication named in company source"
+   "ta_basis": "drug/indication named in company source",
+   "nct_stated_registry": "NCT07817251",
+   "indication_note": "Novo Nordisk's 6-K of Nov 4, 2026 lists REIMAGINE SWITCH under Diabetes; the matching registry record (NCT07817251, Phase 3, switch regimens from semaglutide 1.0 and 2.0 mg) enrolls people with type 2 diabetes."
   }
  },
  {
@@ -43907,7 +43892,7 @@ export default [
   "ta": "Cardiovascular",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43918,11 +43903,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2026",
    "guided_label": "2026",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
-   "guidance_text": "Significant data expected in 2026…and beyond* … Key next wave early-stage data … 2026 … Delocamten (MYK-224) HFpEF (AURORA)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "guidance_text": "Significant data expected in 2026\u2026and beyond* \u2026 Key next wave early-stage data \u2026 2026 \u2026 Delocamten (MYK-224) HFpEF (AURORA)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Delocamten (MYK-224) HFpEF (AURORA)' under the 2026 column of the 'Key next wave early-stage data' row with no reported date in parentheses; no half/quarter, so…",
    "nct_stated": "NCT06122779",
@@ -43932,7 +43917,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Heart failure with preserved ejection fraction"
+   "ta_basis": "indication named in company source: Heart failure with preserved ejection fraction",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide 5, \"Significant data expected in 2026\u2026and beyond*\", lists \"Delocamten (MYK-224) HFpEF (AURORA)\" under \"Key next wave early-stage data 2026\", with no reported date beside it."
   }
  },
  {
@@ -54483,7 +54469,8 @@ export default [
      "date": "2027-01-22",
      "note": "created 2026-12-16 from the company's own statement (company press release (Business Wire, read on company IR site) 2026-12-15)"
     }
-   ]
+   ],
+   "covers": "Verastem, Dec 15, 2026: the presentation includes \u201cpreliminary data for VS-7375 at 600 mg dose in combination with anti-EGFR therapy\u201d (the TARGET-D 101 mPDAC cohort Verastem guided for early 2027 on Nov 5, 2026)."
   }
  },
  {

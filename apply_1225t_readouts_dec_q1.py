@@ -3,8 +3,9 @@
 
 OMW 2026-12-25 (read 2026-12-25 UTC; dates as the sources print them, RULE 1). All 120 readout rows the site shows as
 upcoming with a window ending by 2027-03-31 (23 ending Dec 31, 2026, 96 in Jan-Mar 2027, and one whose window had
-passed), and the 136 ending April-June 2027, were read against the sponsor's newest release or filing, or the ClinicalTrials.gov record. 111 and 133 held as they
-stood; one (Bristol Myers Squibb delocamten, "2026") could not be confirmed and is left as it stands. Here:
+passed), and the 136 ending April-June 2027, were read against the sponsor's newest release or filing, or the ClinicalTrials.gov record. 110 and 133 held as they
+stood; Bristol Myers Squibb delocamten ("2026") was confirmed on the SEC copy of BMS's Oct 29, 2026 deck, which it now
+cites (apply_1225u_readouts_h2.py). Here:
 
 Reported (sponsor_release, with a readout_reported_manual.json entry in the release's own words):
   MRNA mRNA-3927 Paramount registrational study (propionic acidemia): GlobeNewswire, December 24, 2026 11:12 ET.

@@ -2880,6 +2880,7 @@
   },
   {
    "date": "2026-12-25",
+<<<<<<< HEAD
    "page": "/fda-decision/IPSEY-2025-03-26",
    "was": "Ipsen's decision page for the March 26, 2025 Cabometyx approval (pancreatic and extra-pancreatic neuroendocrine tumors) did not say who the FDA's applicant was, so it read as Ipsen's own US application.",
    "now": "The page names Exelixis, Inc. as the US applicant on the FDA letter (NDA 208692 S-017) and Ipsen as the holder of Cabometyx rights outside the US and Japan, and links Exelixis's page for the same approval.",
@@ -2891,6 +2892,12 @@
    "was": "A Novartis decision page dated 2025-06-18 listing MONJUVI (tafasitamab) as approved June 18, 2025, counted in the run-up study with Novartis's share-price move.",
    "now": "Filed under the wrong company. The FDA approved MONJUVI (tafasitamab) with lenalidomide and rituximab for relapsed or refractory follicular lymphoma on June 18, 2025; its letter for BLA 761163 S-013 is addressed to Incyte Corporation, which acquired exclusive global rights to tafasitamab from MorphoSys in February 2024. Novartis was not the applicant or a party to the product. The approval's page is /fda-decision/INCY-2025-06-18. The run-up study drops this row, one event fewer: the all-years median peak run-up moves from 17.26% to 17.24% (17.3% to 17.2% rounded) and the 2025 median 120-day run-up on /runup-by-year from +1.3% to +1.0%. The page is retired and redirects to /fda-decision/INCY-2025-06-18.",
    "source": "FDA approval letter, BLA 761163 S-013, June 18, 2025 (applicant Incyte Corporation)"
+=======
+   "page": "/ticker/VSTM",
+   "was": "Verastem's initial data from the TARGET-D 101 pancreatic cancer cohort testing VS-7375 600 mg with cetuximab were listed as a separate upcoming readout for early 2027.",
+   "now": "Removed as a second listing of one readout. Verastem said on Dec 15, 2026 that its ASCO GI late-breaking oral (LBA537) on January 22, 2027 includes preliminary data for VS-7375 at 600 mg with anti-EGFR therapy; that January 22 row stays.",
+   "source": "Verastem Oncology press releases, Nov 5 and Dec 15, 2026 (Business Wire)"
+>>>>>>> q945
   }
  ],
  "legacy": [

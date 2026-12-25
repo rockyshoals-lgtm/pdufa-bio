@@ -101,6 +101,13 @@ def window_span(row):
         # on December 31. (PDUFA rows keyed June 30 with year precision are unannounced resubmission windows: unchanged.)
         if row.get("type") == "Readout" and str(row.get("d") or "")[5:10] == "06-30":
             return f"{y}-01-01", f"{y}-06-30"
+        # 2026-12-25: a readout guided across two years ("late 2027 or early 2028") keeps its stated window, which
+        # holds the keyed day; 2028 alone would drop late 2027 (Spyre SKYLIGHT, BridgeBio FORTIFY).
+        dd = row.get("_d") or {}
+        gw = str(dd.get("guided_window") or "")
+        if (row.get("type") == "Readout" and dd.get("guided_precision") == "window" and len(gw) == 22
+                and gw[10:12] == ".." and gw[:10] <= str(row.get("d") or "") <= gw[12:]):
+            return gw[:10], gw[12:]
         return f"{y}-01-01", f"{y}-12-31"
     if dp == "quarter":
         q = (m - 1) // 3 + 1
