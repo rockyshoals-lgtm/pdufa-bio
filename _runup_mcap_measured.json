@@ -2156,7 +2156,8 @@
   "shares": 26487240,
   "shares_asof": "2023-05-09",
   "status": "measured",
-  "tier": "Small ($300M-$2B)"
+  "tier": "Small ($300M-$2B)",
+  "tier_note": "within 5% of the $300M line between Micro and Small; a small change in the share count or the close would put it in the other tier"
  },
  "ANIP|2021-11-01": {
   "accession": null,
@@ -2380,7 +2381,8 @@
   "shares": 73301201,
   "shares_asof": "2024-03-01",
   "status": "measured",
-  "tier": "Micro ($50M-$300M)"
+  "tier": "Micro ($50M-$300M)",
+  "tier_note": "within 5% of the $300M line between Micro and Small; a small change in the share count or the close would put it in the other tier"
  },
  "AQST|2026-02-02": {
   "accession": "0001398733-25-000028",
@@ -3934,7 +3936,8 @@
   "shares": 148956329,
   "shares_asof": "2021-02-19",
   "status": "measured",
-  "tier": "Mid ($2B-$10B)"
+  "tier": "Mid ($2B-$10B)",
+  "tier_note": "within 5% of the $10B line between Mid and Large; a small change in the share count or the close would put it in the other tier"
  },
  "BBIO|2024-11-22": {
   "accession": "0000950170-24-124577",
@@ -5410,7 +5413,8 @@
   "shares": 13276022,
   "shares_asof": "2026-05-12",
   "status": "measured",
-  "tier": "Nano (<$50M)"
+  "tier": "Nano (<$50M)",
+  "tier_note": "within 5% of the $50M line between Nano and Micro; a small change in the share count or the close would put it in the other tier"
  },
  "CLSD|2021-10-25": {
   "accession": null,
@@ -8074,7 +8078,8 @@
   "shares": 57596358,
   "shares_asof": "2025-10-31",
   "status": "measured",
-  "tier": "Mid ($2B-$10B)"
+  "tier": "Mid ($2B-$10B)",
+  "tier_note": "within 5% of the $2B line between Small and Mid; a small change in the share count or the close would put it in the other tier"
  },
  "HRTX|2020-06-29": {
   "accession": null,
@@ -8217,7 +8222,8 @@
   "shares": 1059836273,
   "shares_asof": "2026-07-31",
   "status": "measured",
-  "tier": "Large (>$10B)"
+  "tier": "Large (>$10B)",
+  "tier_note": "within 5% of the $10B line between Mid and Large; a small change in the share count or the close would put it in the other tier"
  },
  "IMCR|2022-01-26": {
   "accession": null,
@@ -8802,7 +8808,8 @@
   "shares": 166184322,
   "shares_asof": "2026-07-23",
   "status": "measured",
-  "tier": "Large (>$10B)"
+  "tier": "Large (>$10B)",
+  "tier_note": "within 5% of the $10B line between Mid and Large; a small change in the share count or the close would put it in the other tier"
  },
  "IOVA|2024-02-16": {
   "accession": "0001558370-23-018029",
@@ -9109,7 +9116,8 @@
   "shares": 56895944,
   "shares_asof": "2021-04-27",
   "status": "measured",
-  "tier": "Large (>$10B)"
+  "tier": "Large (>$10B)",
+  "tier_note": "within 5% of the $10B line between Mid and Large; a small change in the share count or the close would put it in the other tier"
  },
  "JAZZ|2021-08-12": {
   "accession": "0001232524-21-000045",
@@ -11209,7 +11217,8 @@
   "shares": 49014190,
   "shares_asof": "2025-02-21",
   "status": "measured",
-  "tier": "Small ($300M-$2B)"
+  "tier": "Small ($300M-$2B)",
+  "tier_note": "within 5% of the $2B line between Small and Mid; a small change in the share count or the close would put it in the other tier"
  },
  "MIRM|2026-09-25": {
   "accession": "0001759425-26-000045",
@@ -12549,7 +12558,8 @@
   "shares": 386741820,
   "shares_asof": "2025-04-25",
   "status": "measured",
-  "tier": "Large (>$10B)"
+  "tier": "Large (>$10B)",
+  "tier_note": "within 5% of the $10B line between Mid and Large; a small change in the share count or the close would put it in the other tier"
  },
  "MRNA|2025-06-12": {
   "accession": "0001682852-25-000034",
@@ -12583,7 +12593,8 @@
   "shares": 389079757,
   "shares_asof": "2025-07-25",
   "status": "measured",
-  "tier": "Mid ($2B-$10B)"
+  "tier": "Mid ($2B-$10B)",
+  "tier_note": "within 5% of the $10B line between Mid and Large; a small change in the share count or the close would put it in the other tier"
  },
  "MRNA|2026-08-05": {
   "accession": "0001682852-26-000150",
@@ -12709,7 +12720,8 @@
   "shares": 351123233,
   "shares_asof": "2026-08-03",
   "status": "measured",
-  "tier": "Mid ($2B-$10B)"
+  "tier": "Mid ($2B-$10B)",
+  "tier_note": "within 5% of the $2B line between Small and Mid; a small change in the share count or the close would put it in the other tier"
  },
  "NVAX|2025-05-19": {
   "accession": "0001000694-25-000021",
@@ -13426,7 +13438,8 @@
   "shares": 259982912,
   "shares_asof": "2025-11-03",
   "status": "measured",
-  "tier": "Small ($300M-$2B)"
+  "tier": "Small ($300M-$2B)",
+  "tier_note": "within 5% of the $2B line between Small and Mid; a small change in the share count or the close would put it in the other tier"
  },
  "OMER|2021-10-18": {
   "accession": "0001558370-21-010974",
@@ -14717,7 +14730,8 @@
   "shares": 27951553,
   "shares_asof": "2026-11-04",
   "status": "measured",
-  "tier": "Large (>$10B)"
+  "tier": "Large (>$10B)",
+  "tier_note": "within 5% of the $10B line between Mid and Large; a small change in the share count or the close would put it in the other tier"
  },
  "PRTC|2024-09-27": {
   "accession": null,
@@ -14850,7 +14864,8 @@
   "shares": 64708285,
   "shares_asof": "2026-07-31",
   "status": "measured",
-  "tier": "Mid ($2B-$10B)"
+  "tier": "Mid ($2B-$10B)",
+  "tier_note": "within 5% of the $10B line between Mid and Large; a small change in the share count or the close would put it in the other tier"
  },
  "PYPD|2026-11-24": {
   "accession": null,
@@ -14978,7 +14993,8 @@
   "shares": 90782211,
   "shares_asof": "2024-05-01",
   "status": "measured",
-  "tier": "Small ($300M-$2B)"
+  "tier": "Small ($300M-$2B)",
+  "tier_note": "within 5% of the $2B line between Small and Mid; a small change in the share count or the close would put it in the other tier"
  },
  "RCKT|2026-03-27": {
   "accession": "0001193125-26-076551",
@@ -17142,7 +17158,8 @@
   "shares": 55219273,
   "shares_asof": "2024-10-30",
   "status": "measured",
-  "tier": "Mid ($2B-$10B)"
+  "tier": "Mid ($2B-$10B)",
+  "tier_note": "within 5% of the $2B line between Small and Mid; a small change in the share count or the close would put it in the other tier"
  },
  "SWTX|2025-02-11": {
   "accession": null,
@@ -18198,7 +18215,8 @@
   "shares": 58289808,
   "shares_asof": "2024-07-25",
   "status": "measured",
-  "tier": "Micro ($50M-$300M)"
+  "tier": "Micro ($50M-$300M)",
+  "tier_note": "within 5% of the $300M line between Micro and Small; a small change in the share count or the close would put it in the other tier"
  },
  "VNDA|2025-12-30": {
   "accession": "0001628280-25-047317",
@@ -18822,6 +18840,7 @@
   "shares": 70959241,
   "shares_asof": "2026-08-04",
   "status": "measured",
-  "tier": "Mid ($2B-$10B)"
+  "tier": "Mid ($2B-$10B)",
+  "tier_note": "within 5% of the $2B line between Small and Mid; a small change in the share count or the close would put it in the other tier"
  }
 }

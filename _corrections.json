@@ -2926,6 +2926,13 @@
    "was": "After the earlier fix that gave the FDA's record, the page's Validation line still cited Drugs@FDA application ANDA078215 (action date 2025-09-09), an application unrelated to this decision.",
    "now": "The Validation line cites the decision's own record, ANDA 203631, approved 2025-09-10.",
    "source": "FDA, ANDA 203631 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203631)"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/ticker/AZN",
+   "was": "34 AstraZeneca rows named the company “AstraZeneca/Alexion”, including drugs Alexion has no part in (Truqap, Orpathys with Tagrisso, sonesitatug vedotin, and the oncology and cardiovascular readouts).",
+   "now": "Each row names the company as its own release or FDA letter does: “AstraZeneca”. The Ultomiris IgA nephropathy approval names “Alexion, AstraZeneca Rare Disease”.",
+   "source": "AstraZeneca 9M and Q3 2026 clinical-trials appendix (https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf); AstraZeneca 6-K of Oct 22, 2026; Drugs@FDA for NDA 218197 and BLA 761108"
   }
  ],
  "legacy": [
