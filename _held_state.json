@@ -1,8 +1,16 @@
 {
- "held_since": null,
- "consecutive_held_runs": 0,
+ "held_since": "2026-12-25T07:46:45Z",
+ "consecutive_held_runs": 1,
  "emailed_at": null,
- "leads": [],
+ "leads": [
+  {
+   "source": "edgar_8k",
+   "row_id": "pdufa_arqt_2027-02-23",
+   "key": "pdufa_arqt_2027-02-23|0001628280-26-080962",
+   "text": "8-K 2026-12-22 [ZORYVE] The automatic 30-month stay of FDA approval of Padagis’s ANDA for ZORYVE cream 0.3%, which was originally set to expire on August 14, 2026, is extended for each day the litigation stay is in place, st https://www.sec.gov/Archives/edgar/data/1787306/000162828026080962/arqt-20261222.htm",
+   "first_seen": "2026-12-25T07:46:45Z"
+  }
+ ],
  "issued_keys": [
   "drug_pages|abs-201-headline|fda-oncology-notifications",
   "drug_pages|abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
@@ -56,6 +64,7 @@
   "drug_pages|vidofludimus-calcium|openfda:20261019",
   "drug_pages|ziftomenib-clinical|fda-press:fda-approves-first-treatment-limb-girdle-muscular-dystrophy-",
   "drugs_at_fda|MRK|2026-10-14",
+  "edgar_8k|pdufa_arqt_2027-02-23|0001628280-26-080962",
   "edgar_8k|pdufa_insm_2027-01-28|0001140361-26-045364",
   "edgar_8k|pdufa_mlys_2026-12-22|0001933414-26-000146",
   "edgar_8k|pdufa_nuvl_2026-11-27|0001654954-26-009181",
