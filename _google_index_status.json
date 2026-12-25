@@ -12581,6 +12581,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/fda-decision/OTSKY-2025-11-25": {
+"checked": "2026-12-25",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/fda-decision/OTSKY-2026-07-24": {
 "checked": "2026-12-24",
 "crawled": null,
