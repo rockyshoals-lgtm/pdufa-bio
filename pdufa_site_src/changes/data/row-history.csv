@@ -4143,3 +4143,8 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-25 10:15 ET,89d881619575b03439bc4fbd1b3fd1f0c9e08f3b,readout_dnli_2027-03-31,DNLI,Zafinofusp alfa (ETV:SGSH) Phase 1/2 additional data at a medical congress,source_url,https://www.sec.gov/Archives/edgar/data/0001714899/000171489926000123/ex9912026pressrelease12726.htm,https://www.globenewswire.com/news-release/2026/11/03/3394747/0/en/denali-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html,Guided,Guided
 2026-12-25 12:30 ET,7dce8c285c6b933f2336610ae39ba41598140579,readout_bhvn_2026-09-15,BHVN,Taldefgrobep Alfa,row,,left,Estimated,
 2026-12-25 15:42 ET,7dd004d3e93eed464b3816cfdb4e6ef60a3de297,pdufa_otsky_2025-11-28,OTSKY,"VOYXACT (sibeprenlimab-szsi) - IgA nephropathy (BLA, accelerated approval, priority review)",row,,entered,,Decided
+2026-12-25 16:57 ET,2acd6228af5fb8f10f18223a0cd12da28b8c31ce,readout_immx_2026-09-30,IMMX,NXC-201 readout,d,2026-09-29,2026-09-30,Reported,Guided
+2026-12-25 16:57 ET,2acd6228af5fb8f10f18223a0cd12da28b8c31ce,readout_immx_2026-09-30,IMMX,NXC-201 readout,dp,day,quarter,Reported,Guided
+2026-12-25 16:57 ET,2acd6228af5fb8f10f18223a0cd12da28b8c31ce,readout_immx_2026-09-30,IMMX,NXC-201 readout,st,Reported,Guided,Reported,Guided
+2026-12-25 16:57 ET,2acd6228af5fb8f10f18223a0cd12da28b8c31ce,readout_immx_2026-09-30,IMMX,NXC-201 readout,url,https://www.sec.gov/Archives/edgar/data/1873835/000149315226044761/ex99-1.htm,https://www.sec.gov/Archives/edgar/data/0001873835/000149315226013663/form8-k.htm,Reported,Guided
+2026-12-25 16:59 ET,6c83c21856f2dd49039586feed1c6120456475fc,pdufa_otlk_2026-07-29,OTLK,LYTENAVA (bevacizumab-vikg),name,bevacizumab,LYTENAVA (bevacizumab-vikg),Decided,Decided
