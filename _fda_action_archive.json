@@ -90,12 +90,13 @@
   ]
  },
  "ABBV-2026-06-16": {
-  "checked": "2026-12-22",
-  "name": "JUVÉDERM - (SKINVIVE) (injectable HA)",
-  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
-  "terms": [
-   "injectable"
-  ]
+  "basis": "OMW 2026-12-25: FDA approval letter dated June 11, 2026; PMA database decision date 06/11/2026",
+  "checked": "2026-12-24",
+  "date": "2026-06-11",
+  "name": "SKINVIVE by JUVEDERM, neck lines (PMA supplement)",
+  "oc": "Approved",
+  "record": "PMA P110033 S099",
+  "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110033S099A.pdf"
  },
  "ABBV-2026-06-26": {
   "checked": "2026-12-22",
@@ -375,12 +376,13 @@
   ]
  },
  "AMRX-2026-06-04": {
-  "checked": "2026-12-22",
-  "name": "Romidepsin injection solution, 27.5 mg/5.5 m",
-  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
-  "terms": [
-   "Romidepsin"
-  ]
+  "basis": "OMW 2026-12-25: Drugs@FDA lists approval 06/02/2026 (letter is an image scan)",
+  "checked": "2026-12-24",
+  "date": "2026-06-02",
+  "name": "Romidepsin injection solution, 27.5 mg/5.5 mL (ANDA)",
+  "oc": "Approved",
+  "record": "ANDA 219099",
+  "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219099"
  },
  "ANIP-2025-01-02": {
   "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
@@ -1403,6 +1405,15 @@
   "record": "NDA 209500 S-016",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209500Orig1s016ltr.pdf"
  },
+ "JNJ-2025-11-07": {
+  "basis": "OMW 2026-12-25: FDA letter read (electronic signature 11/06/2025 12:50 PM)",
+  "checked": "2026-12-24",
+  "date": "2025-11-06",
+  "name": "DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), high-risk smoldering multiple myeloma",
+  "oc": "Approved",
+  "record": "BLA 761145 S-029",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761145Orig1s029ltr.pdf"
+ },
  "JNJ-2025-12-15": {
   "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
   "checked": "2026-12-24",
@@ -1793,12 +1804,13 @@
   ]
  },
  "MRK-2026-06-18": {
-  "checked": "2026-12-22",
-  "name": "CAPVAXIVE (Pneumococcal 21-valent Conjugate ",
-  "reason": "no decision-class Drugs@FDA approval near this date (CBER product, or not yet posted)",
-  "terms": [
-   "CAPVAXIVE"
-  ]
+  "basis": "OMW 2026-12-25: CBER approval letter dated June 17, 2026",
+  "checked": "2026-12-24",
+  "date": "2026-06-17",
+  "name": "CAPVAXIVE, children and adolescents 2 through 17 at increased risk",
+  "oc": "Approved",
+  "record": "BL 125814/428",
+  "source_url": "https://www.fda.gov/media/193219/download"
  },
  "MRK-2026-06-24": {
   "basis": "quote audit 2026-12-06: Merck's FDA approval letters (Keytruda S-187, Keytruda Qlex S-004) read directly",

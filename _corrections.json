@@ -2737,6 +2737,48 @@
    "was": "The decision pages for Ipsen's March 26, 2025 decision and Roche's February 4, 2025 decision showed 120-day run-ups of +3.8% and -0.4%, and the run-up study counted them in its T-120 and peak figures. Re-computed on the daily closes on file, those run-ups come out at -5.0% (8.8 points away) and -2.1% (1.7 points away), and the series behind the published figures is not on file.",
    "now": "Both 120-day run-ups are held as unverified: off the two pages, out of the study's T-120 and peak figures, and out of the hubs' run-up counts, until they are re-measured from one series of record. T-120 coverage moves from 1,130 to 1,128 of 1,165 events, the 2025 median peak run-up on /runup-by-year from +17.2% to +17.3%, and the all-years median peak run-up quoted across the site (home page, ticker hubs, calendar) from 17.2% to 17.3% (17.24 to 17.26 before rounding). The decision-day moves are unchanged.",
    "source": "pdufa_runup_bifrost_v2.csv rows IPSEY 2025-03-26 (T-120_T-1 0.038060, peak 0.130940) and RHHBY 2025-02-04 (T-120_T-1 -0.004053, peak 0.072188) re-computed on 2026-12-24 from conf_study/px_fmp.json with add_t120_baseline.py's method; held in _runup_t120_hold.json, which add_t120_baseline.py and backfill_runup_blanks.py read."
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/ABBV-2026-06-16",
+   "was": "Its key facts and title gave June 16, 2026, the day the approval was announced, as the FDA decision date, and the page cited no source.",
+   "now": "The FDA's record (PMA P110033 S099) gives June 11, 2026; it was announced on June 16, 2026. The page now gives both days and links the FDA record.",
+   "source": "FDA, PMA P110033 S099 (https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110033S099A.pdf); Allergan Aesthetics (AbbVie) release, June 16, 2026 (PR Newswire)"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/AMRX-2026-06-04",
+   "was": "Its key facts and title gave June 4, 2026, the day the approval was announced, as the FDA decision date, and the page cited no source.",
+   "now": "The FDA's record (ANDA 219099) gives June 2, 2026; it was announced on June 4, 2026. The page now gives both days and links the FDA record.",
+   "source": "FDA, ANDA 219099 (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219099); Amneal release, June 4, 2026 (GlobeNewswire)"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/fda-decision/MRK-2026-06-18",
+   "was": "Its key facts and title gave June 18, 2026, the day the approval was announced, as the FDA decision date, and the page cited no source.",
+   "now": "The FDA's record (BL 125814/428) gives June 17, 2026; it was announced on June 18, 2026. The page now gives both days and links the FDA record.",
+   "source": "FDA, BL 125814/428 (https://www.fda.gov/media/193219/download); Merck release, June 18, 2026 (Business Wire)"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/JNJ-2025-11-07",
+   "was": "Its key facts and title gave November 7, 2025, the first US trading day after the announcement, as the FDA decision date, and its record line said the FDA's November 6 action was not matched to this decision.",
+   "now": "The FDA approved Darzalex Faspro for high-risk smoldering multiple myeloma on November 6, 2025, per its letter for BLA 761145 S-029, signed 12:50 PM; Johnson & Johnson announced it that day at 5:07 PM ET, after the close. The page now gives both days.",
+   "source": "FDA letter, BLA 761145 S-029 (https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761145Orig1s029ltr.pdf); Johnson & Johnson release, November 6, 2025 (PR Newswire)"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/pdufa/CORT-relacorilant",
+   "was": "The published dataset (api/v1) gave two quotes for this application, the application type (\"New Drug Application for relacorilant resubmitted\") and the indication (\"We resubmitted our New Drug Application (NDA) for relacorilant in Cushing's syndrome in June\"), under Corcept's December 11, 2026 extension release as source. Neither sentence is in that release.",
+   "now": "Both sentences are Corcept's own words from its July 29, 2026 release, which the row now names as the page the quotes come from. The March 17, 2027 goal date, the drug, the NDA and the indication are unchanged; both releases support them.",
+   "source": "Corcept Therapeutics release, July 29, 2026 (8-K exhibit 99.1); Corcept release, December 11, 2026"
+  },
+  {
+   "date": "2026-12-24",
+   "page": "/pdufa/AQST-libervant",
+   "was": "The published dataset (api/v1) gave, as the quote naming this application's type, a sentence of our own describing the FDA's letter, not a quotation.",
+   "now": "The quote is now the FDA's own heading, \"NDA 212641\", from its tentative approval letter to Aquestive Therapeutics for Libervant (diazepam) buccal film (signed August 30, 2022), which the row now links. The March 23, 2027 goal date and the NDA are unchanged.",
+   "source": "FDA tentative approval letter, NDA 212641, August 30, 2022; Aquestive Therapeutics release, November 3, 2026"
   }
  ],
  "legacy": [
