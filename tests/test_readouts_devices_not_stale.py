@@ -36,6 +36,16 @@ for label, row, href, when in fx.device_rows(d):
 if fx.fix_devices(d, today)[0] != d:
     bad.append("/devices: fix_readouts_devices_stale.py would still change the page")
 
+# 2026-12-25: the rebuild runs strip_dashes.py (copy step) after the fixer; it must leave every drawn row exactly as
+# drawn, or the fixer and the copy step disagree and this guard blocks the run. A range dash must also never become a
+# colon inside a company's quoted words.
+import collections  # noqa: E402
+import strip_dashes  # noqa: E402
+for _lab, row in fx.milestone_rows(today):
+    plain = row.replace("&mdash;", strip_dashes.EM).replace("&ndash;", strip_dashes.EN)
+    if strip_dashes.sweep(plain, collections.Counter()) != plain:
+        bad.append(f"/devices milestone row the copy step would rewrite: {row[:160]}")
+
 # The window rule itself.
 import datetime as dt  # noqa: E402
 t = dt.date(2026, 12, 15)
