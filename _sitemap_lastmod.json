@@ -133,15 +133,15 @@
 },
 "pdufa_site_src/calendar/index.html": {
 "date": "2026-12-25",
-"hash": "7933a93feb3f8639",
+"hash": "157df32fe9b39410",
 "hv": 3,
-"ts": "2026-12-25T05:09:02-05:00"
+"ts": "2026-12-25T08:01:41-05:00"
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-25",
-"hash": "8d7278703a2eb298",
+"hash": "b79db058b093b097",
 "hv": 3,
-"ts": "2026-12-25T06:28:50-05:00"
+"ts": "2026-12-25T08:01:39-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-11-18",
@@ -589,9 +589,9 @@
 },
 "pdufa_site_src/corrections/index.html": {
 "date": "2026-12-25",
-"hash": "bde59f70d6446ef4",
+"hash": "e5ee4f6e232e3a02",
 "hv": 3,
-"ts": "2026-12-25T05:09:01-05:00"
+"ts": "2026-12-25T08:01:41-05:00"
 },
 "pdufa_site_src/coverage/index.html": {
 "date": "2026-12-06",
@@ -5609,15 +5609,15 @@
 },
 "pdufa_site_src/decisions/2025/index.html": {
 "date": "2026-12-25",
-"hash": "f570375a9f4b9a1f",
+"hash": "6378fc09b7a0a8a1",
 "hv": 3,
-"ts": "2026-12-25T05:09:03-05:00"
+"ts": "2026-12-25T08:01:42-05:00"
 },
 "pdufa_site_src/decisions/2026/index.html": {
 "date": "2026-12-25",
-"hash": "9beee5f4ab62bb4d",
+"hash": "916f4b7db8c90f60",
 "hv": 3,
-"ts": "2026-12-25T05:09:03-05:00"
+"ts": "2026-12-25T08:01:42-05:00"
 },
 "pdufa_site_src/decisions/approvals/index.html": {
 "date": "2026-12-25",
@@ -5633,15 +5633,15 @@
 },
 "pdufa_site_src/decisions/index.html": {
 "date": "2026-12-25",
-"hash": "3b5ad5bea9a538f1",
+"hash": "9f0025fed2134213",
 "hv": 3,
-"ts": "2026-12-25T06:28:51-05:00"
+"ts": "2026-12-25T08:01:42-05:00"
 },
 "pdufa_site_src/developers/index.html": {
 "date": "2026-12-25",
-"hash": "d651f5488750849b",
+"hash": "a15892c461c556eb",
 "hv": 3,
-"ts": "2026-12-25T05:09:00-05:00"
+"ts": "2026-12-25T08:01:39-05:00"
 },
 "pdufa_site_src/devices/decisions/2010/index.html": {
 "date": "2026-12-25",
@@ -16276,9 +16276,9 @@
 },
 "pdufa_site_src/fda-approval-rate/index.html": {
 "date": "2026-12-25",
-"hash": "6b9b12a29388f99f",
+"hash": "4bd1627e2a3b740b",
 "hv": 3,
-"ts": "2026-12-25T05:09:02-05:00"
+"ts": "2026-12-25T08:01:41-05:00"
 },
 "pdufa_site_src/fda-approvals/2025/april/index.html": {
 "date": "2026-12-24",
@@ -18948,9 +18948,9 @@
 },
 "pdufa_site_src/index.html": {
 "date": "2026-12-25",
-"hash": "c1b0ee1d7e6f5954",
+"hash": "456f5943f9cf7198",
 "hv": 3,
-"ts": "2026-12-25T06:28:49-05:00"
+"ts": "2026-12-25T08:01:39-05:00"
 },
 "pdufa_site_src/learn/accelerated-approval-explained/index.html": {
 "date": "2026-11-27",
@@ -20696,9 +20696,9 @@
 },
 "pdufa_site_src/pricing.html": {
 "date": "2026-12-25",
-"hash": "3b37937be6cb123d",
+"hash": "bc3821843c107a0d",
 "hv": 3,
-"ts": "2026-12-25T05:08:59-05:00"
+"ts": "2026-12-25T08:01:39-05:00"
 },
 "pdufa_site_src/pricing/credits/index.html": {
 "date": "2026-12-03",
@@ -20876,9 +20876,9 @@
 },
 "pdufa_site_src/research/index.html": {
 "date": "2026-12-25",
-"hash": "e5531979683b57c7",
+"hash": "999a2b9e35583ada",
 "hv": 3,
-"ts": "2026-12-25T05:09:02-05:00"
+"ts": "2026-12-25T08:01:41-05:00"
 },
 "pdufa_site_src/research/pdufa-stock-run-up-by-market-cap/index.html": {
 "date": "2026-12-24",
@@ -20911,9 +20911,9 @@
 },
 "pdufa_site_src/runup-by-year/index.html": {
 "date": "2026-12-25",
-"hash": "674cb4aeb7401cd7",
+"hash": "44ab1e4e382526e0",
 "hv": 3,
-"ts": "2026-12-25T05:09:00-05:00"
+"ts": "2026-12-25T08:01:39-05:00"
 },
 "pdufa_site_src/screener/index.html": {
 "date": "2026-12-25",
@@ -20923,9 +20923,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-25",
-"hash": "c8097bc00c18cfa1",
+"hash": "51bc26b141ccbc45",
 "hv": 3,
-"ts": "2026-12-25T06:28:55-05:00"
+"ts": "2026-12-25T08:01:47-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-18",
@@ -22713,9 +22713,9 @@
 },
 "pdufa_site_src/ticker/MRK/index.html": {
 "date": "2026-12-25",
-"hash": "a264c2dbfe73698e",
+"hash": "f756d72d8bb56e0b",
 "hv": 3,
-"ts": "2026-12-25T06:28:50-05:00"
+"ts": "2026-12-25T08:01:40-05:00"
 },
 "pdufa_site_src/ticker/MRKR/index.html": {
 "date": "2026-12-24",
@@ -23878,9 +23878,9 @@
 },
 "pdufa_site_src/vktx/index.html": {
 "date": "2026-12-25",
-"hash": "41183449b6e9403e",
+"hash": "4626f27aee3263fe",
 "hv": 3,
-"ts": "2026-12-25T05:09:05-05:00"
+"ts": "2026-12-25T08:01:44-05:00"
 },
 "pdufa_site_src/why-no-approval-probability/index.html": {
 "date": "2026-11-05",
