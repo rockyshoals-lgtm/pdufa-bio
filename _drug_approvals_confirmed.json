@@ -203,6 +203,13 @@
    "by": "auto_fda_outcomes.py"
   },
   {
+   "slug": "voyxact",
+   "date": "2025-11-25",
+   "brand": "VOYXACT",
+   "source": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-treatment-primary-immunoglobulin-nephropathy",
+   "by": "apply_1225zg_otsky_voyxact_aa.py"
+  },
+  {
    "slug": "avt06",
    "date": "2026-12-03",
    "brand": "JYELEI",
