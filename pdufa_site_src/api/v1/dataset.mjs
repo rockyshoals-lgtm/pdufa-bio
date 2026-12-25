@@ -2123,7 +2123,9 @@ export default [
    "resolution": {
     "state": "no_topline",
     "checked": "2026-12-25",
-    "searched": "14 sponsor press releases (FMP) through 2026-12-25; ClinicalTrials.gov 2026-12-25"
+    "searched": "14 sponsor press releases (FMP) through 2026-12-25; ClinicalTrials.gov 2026-12-25",
+    "note": "Jasper released updated BEACON data (Phase 1b/2a, chronic spontaneous urticaria) on Jan 8, 2026, before the trial's primary completion on Jul 8, 2026; no release after completion was found.",
+    "earlier_release_url": "https://www.globenewswire.com/news-release/2026/01/08/3215192/0/en/Jasper-Therapeutics-Reports-Positive-Updated-Data-from-Briquilimab-Studies-in-Chronic-Spontaneous-Urticaria.html"
    }
   },
   "dm": "2026-07"
