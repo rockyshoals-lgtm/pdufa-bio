@@ -45,6 +45,21 @@ def review_update(d):
             + (f': &ldquo;{esc(u["quote"])}&rdquo;' if u.get("quote") else "") + ")</div>")
 
 
+def prior_crl(d):
+    """2026-12-25 (OMW, coordinator): a resubmission row links the complete response letter it answers, from
+    _d.prior_crl {date, page}, when that decision page is on the site."""
+    c = d.get("prior_crl") or {}
+    page, day = str(c.get("page") or ""), str(c.get("date") or "")
+    if not (page.startswith("/fda-decision/") and re.fullmatch(r"\d{4}-\d{2}-\d{2}", day)
+            and os.path.exists(os.path.join(SITE, page.strip("/"), "index.html"))):
+        return ""
+    y, m, dd = (int(x) for x in day.split("-"))
+    months = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+              "November", "December")
+    return (f'<div style="margin-top:8px">The FDA issued a complete response letter on this application on '
+            f'{months[m - 1]} {dd}, {y} (<a href="{esc(page)}">that decision</a>).</div>')
+
+
 def fix(doc, r):
     d = r.get("_d") or {}
     drug = re.sub(r"\s*\(.*?\)\s*$", "", str(r.get("name") or "")).strip() or str(r.get("name") or "")
@@ -92,7 +107,7 @@ def fix(doc, r):
             f'announced.</b> {esc(d.get("source") or "The sponsor")} (<a href="{esc(d.get("source_url"))}" rel="noopener">'
             f'source</a>) says: &ldquo;{esc(d.get("source_quote"))}&rdquo; That is not the FDA&#x27;s goal date, so this '
             f'application is not on the calendar. We add the date when the sponsor or the FDA states it.'
-            + expected(d) + review_update(d) + '</div><!--NOGOAL:END-->')
+            + expected(d) + review_update(d) + prior_crl(d) + '</div><!--NOGOAL:END-->')
     if "<!--NOGOAL:BEGIN-->" in doc:
         doc = re.sub(r"<!--NOGOAL:BEGIN-->.*?<!--NOGOAL:END-->", lambda _: note, doc, flags=re.S)
     else:

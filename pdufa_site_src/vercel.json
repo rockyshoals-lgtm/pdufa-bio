@@ -2963,11 +2963,6 @@
    "permanent": true
   },
   {
-   "source": "/pdufa/CAMRF",
-   "destination": "/pdufa/CAMRF-cam2029-acromegaly",
-   "permanent": true
-  },
-  {
    "source": "/pdufa/HNSBF",
    "destination": "/pdufa/HNSBF-imlifidase",
    "permanent": true
