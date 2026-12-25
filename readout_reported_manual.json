@@ -2870,6 +2870,17 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex993dmddsmbsafetyreview11.htm",
    "guided_window": "2026-12-31",
    "note": "OMW 2026-12-25: windows ending by March 31, 2027 checked"
+  },
+  {
+   "id": "readout_crdf_2026-11-15",
+   "t": "CRDF",
+   "drug": "onvansertib",
+   "reported_date": "2026-06-02",
+   "outcome": "reported",
+   "summary": "Cardiff Oncology, Inc. reported this readout on 2026-06-02: “Cardiff Oncology Announces Presentation of Positive Results from its Randomized, Controlled Phase 2 Trial of Onvansertib in First-Line RAS-Mutated mCRC at the 2026 ASCO Annual Meeting” (Cardiff Oncology release (GlobeNewswire, San Diego, June 2, 2026, no time printed; read on BioSpace's copy), which names NCT06106308 (CRDF-004)). Per the company, “confirmed objective response rate of 72.2% (13/18), compared with 42.1% (8/19) for FOLFIRI/bev alone”; Cardiff's August 11, 2026 release says the trial “achieved its primary goal of selecting the efficacious and safe dose of onvansertib plus SoC regimen”; ClinicalTrials.gov still lists primary completion in April 2027.",
+   "source_url": "https://www.biospace.com/press-releases/cardiff-oncology-announces-presentation-of-positive-results-from-its-randomized-controlled-phase-2-trial-of-onvansertib-in-first-line-ras-mutated-mcrc-at-the-2026-asco-annual-meeting",
+   "guided_window": "2027-04-15",
+   "note": "OMW 2026-12-25: windows ending by March 31, 2027 checked"
   }
  ]
 }

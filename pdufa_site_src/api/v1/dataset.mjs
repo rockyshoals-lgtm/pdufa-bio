@@ -10399,7 +10399,17 @@ export default [
      "changed": "2026-11-10",
      "why": "ClinicalTrials.gov's primary-completion date for NCT06106308 is now 2027-04-16 (estimated; registry status active_not_recruiting, record updated 2026-11-09); the row's window moved from 2026-11 to 2027-04 on 2026-11-10. /readouts defines an estimated date as that registry window, so the row follows it."
     }
-   ]
+   ],
+   "resolution": {
+    "state": "sponsor_release",
+    "date": "2026-06-02",
+    "headline": "Cardiff Oncology Announces Presentation of Positive Results from its Randomized, Controlled Phase 2 Trial of Onvansertib in First-Line RAS-Mutated mCRC at the 2026 ASCO Annual Meeting",
+    "url": "https://www.biospace.com/press-releases/cardiff-oncology-announces-presentation-of-positive-results-from-its-randomized-controlled-phase-2-trial-of-onvansertib-in-first-line-ras-mutated-mcrc-at-the-2026-asco-annual-meeting",
+    "quote": "confirmed objective response rate of 72.2% (13/18), compared with 42.1% (8/19) for FOLFIRI/bev alone",
+    "checked": "2026-12-25",
+    "reviewed": "2026-12-25",
+    "basis": "read by hand 2026-12-25: Cardiff Oncology release (GlobeNewswire, San Diego, June 2, 2026, no time printed; read on BioSpace's copy), which names NCT06106308 (CRDF-004); the release reports this trial and says \u201cconfirmed objective response rate of 72.2% (13/18), compared with 42.1% (8/19) for FOLFIRI/bev alone\u201d"
+   }
   },
   "dm": "2027-04"
  },
@@ -24143,7 +24153,7 @@ export default [
   "company": "Ultragenyx Pharmaceutical Inc.",
   "d": "2027-06-30",
   "dp": "year",
-  "name": "DTX301 (avalotcagene ontaparvovec) Enh3ance (Phase 3) Phase 3 data",
+  "name": "DTX301 (avalotcagene ontaparvovec) Enh3ance (Phase 3) second primary endpoint data (ammonia scavenger and dietary management reduction)",
   "type": "Readout",
   "ta": "Rare disease",
   "cap": "",
@@ -24172,7 +24182,8 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-03)"
     }
    ],
-   "ta_basis": "Company release: indication stated as ornithine transcarbamylase (OTC) deficiency"
+   "ta_basis": "Company release: indication stated as ornithine transcarbamylase (OTC) deficiency",
+   "source_quote": "to evaluate the second primary endpoint of the reduction in the use of ammonia scavengers and dietary management. ... Data are expected in the first half of 2027."
   }
  },
  {
@@ -41067,7 +41078,7 @@ export default [
   "ua": "2026-11-27T02:56:55Z",
   "_d": {
    "nct_id": null,
-   "indication": "1L PD-L1 >=50% NSCLC",
+   "indication": "1L PD-L1 >=50% non-squamous NSCLC",
    "market_cap_usd": null,
    "program": "datopotamab deruxtecan (Datroway) + pembrolizumab",
    "trial": "Phase 3 TROPION-Lung08",
