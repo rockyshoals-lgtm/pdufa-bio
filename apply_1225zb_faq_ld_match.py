@@ -12,10 +12,21 @@ the JSON-LD answer string changes); the builders now write the same text, so the
   "Often, yes:". The structured data now carries the shown punctuation.
 """
 import io
+import json
 import os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(ROOT, "pdufa_site_src")
+CORR = os.path.join(ROOT, "_corrections.json")
+DATROWAY = {
+    "date": "2026-12-25", "page": "/drug/datopotamab-deruxtecan",
+    "was": ("The page's structured data, which search engines and AI assistants read, answered \u201cWhat is "
+            "datopotamab deruxtecan (Datroway) used for?\u201d with \u201cin clinical trials for 1L PD-L1 =50% "
+            "non-squamous NSCLC\u201d: a wrong PD-L1 threshold, with one of the two trial groups missing."),
+    "now": ("It gives the answer the page shows: in clinical trials for 1L PD-L1 <50% non-squamous NSCLC and 1L PD-L1 "
+            ">=50% non-squamous NSCLC."),
+    "source": ("AstraZeneca 9M and Q3 2026 clinical-trials appendix (TROPION-Lung07 and TROPION-Lung08): "
+               "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf")}
 OLD_TAIL = "; the sponsor's latest filing states none. Dates are company/FDA-sourced; verify against the filing."
 NEW_TAIL = "; the sponsor's latest filing states none. Dates are company/FDA-sourced and can slip. Verify against primary filings."
 EDITS = {
@@ -49,7 +60,14 @@ def main():
         if new != doc:
             io.open(p, "w", encoding="utf-8", newline="").write(new)
             n += 1
-    print(f"{n} pages patched")
+    craw = io.open(CORR, encoding="utf-8").read()
+    cor = json.loads(craw)
+    if not any(e.get("page") == DATROWAY["page"] and "PD-L1 =50%" in e.get("was", "") for e in cor["entries"]):
+        cor["entries"].append(DATROWAY)
+        io.open(CORR, "w", encoding="utf-8").write(
+            json.dumps(cor, indent=1, ensure_ascii=craw.isascii()) + ("\n" if craw.endswith("\n") else ""))
+        n += 1
+    print(f"{n} pages patched or entries added")
 
 
 if __name__ == "__main__":

@@ -10,7 +10,7 @@
   },
   "ABBV-2020-05-29": {
    "in_study": true,
-   "drug": "ORILISSA (Elagolix)",
+   "drug": "ORIAHNN (elagolix, estradiol and norethindrone acetate)",
    "outcome": "APPROVAL",
    "source": "FDA Orange Book, N213388 approved 2020-05-29",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213388",
@@ -2678,8 +2678,8 @@
    "in_study": true,
    "drug": "Plinabulin + G-CSF Combination - (PROTECTIVE 2)",
    "outcome": "CRL",
-   "source": "https://www.marketwatch.com/story/beyondsprings-nda-for-cin-treatment-cannot-be-approved-in-current-form-fda-says-2021-12-01",
-   "checked": "2026-11-20"
+   "source": "https://www.biospace.com/beyondspring-pharmaceuticals-receives-complete-response-letter-from-the-fda-for-plinabulin-new-drug-application-for-prevention-of-chemotherapy-induced-neutropenia-cin",
+   "checked": "2026-12-25"
   },
   "CADL-2021-09-25": {
    "in_study": false,
@@ -3317,7 +3317,7 @@
   },
   "ESPR-2020-02-26": {
    "in_study": true,
-   "drug": "NEXLETOL (bempedoic acid) / Ezetimibe",
+   "drug": "NEXLIZET (bempedoic acid and ezetimibe)",
    "outcome": "APPROVAL",
    "source": "FDA Orange Book, N211617 approved 2020-02-26",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211617",
@@ -4061,7 +4061,7 @@
   },
   "GSK-2021-01-21": {
    "in_study": true,
-   "drug": "JULUCA (dolutegravir and rilpivirine)",
+   "drug": "CABENUVA (cabotegravir and rilpivirine)",
    "outcome": "APPROVAL",
    "source": "FDA Orange Book, N212888 approved 2021-01-21",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212888",
@@ -4402,8 +4402,8 @@
    "in_study": true,
    "drug": "ANKTIVA",
    "outcome": "CRL",
-   "source": "http://www.businesswire.com/news/home/20230512005091/en/INVESTIGATION-REMINDER-The-Schall-Law-Firm-Announces-it-is-Investigating-Claims-Against-ImmunityBio-Inc.-and-Encourages-Investors-with-Losses-to-Contact-the-Firm",
-   "checked": "2026-11-20"
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761336Orig1s000OtherActionLtrs.pdf",
+   "checked": "2026-12-25"
   },
   "IBRX-2024-04-22": {
    "in_study": true,
@@ -4881,11 +4881,13 @@
    "checked": "2026-11-20"
   },
   "JAGX-2021-12-21": {
-   "in_study": true,
+   "in_study": false,
    "drug": "Canalevia-CA1",
    "outcome": "APPROVAL",
    "source": "https://www.accesswire.com/viewarticle.aspx?id=678953",
-   "checked": "2026-11-20"
+   "checked": "2026-12-25",
+   "reason": "not a PDUFA decision: Canalevia-CA1 is a veterinary drug for dogs (application 141-552), conditionally approved under the animal drug rules, which have no PDUFA goal date",
+   "evidence": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/jaguar-health-announces-fda-conditional-approval-of-canalevia-ca1-crof-678953"
   },
   "JAZZ-2020-06-15": {
    "in_study": true,
@@ -6308,12 +6310,14 @@
    "checked": "2026-11-20"
   },
   "MRK-2024-06-26": {
-   "in_study": true,
+   "in_study": false,
    "drug": "Ohtuvayre (ensifentrine)",
    "outcome": "APPROVAL",
    "source": "FDA Orange Book, N217389 approved 2024-06-26",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217389",
-   "checked": "2026-11-20"
+   "checked": "2026-12-25",
+   "reason": "not a party to the product then: Ohtuvayre is Verona Pharma's drug, and Merck completed its acquisition of Verona only on October 7, 2025",
+   "evidence": "https://www.merck.com/news/merck-completes-acquisition-of-verona-pharma/"
   },
   "MRK-2024-06-27": {
    "in_study": true,
@@ -6436,7 +6440,7 @@
   },
   "NBIX-2020-05-29": {
    "in_study": true,
-   "drug": "ORILISSA (Elagolix)",
+   "drug": "ORIAHNN (elagolix, estradiol and norethindrone acetate)",
    "outcome": "APPROVAL",
    "source": "FDA Orange Book, N213388 approved 2020-05-29",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213388",
