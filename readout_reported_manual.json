@@ -2806,7 +2806,7 @@
    "drug": "Saphnelo (anifrolumab)",
    "reported_date": "2026-12-22",
    "outcome": "positive",
-   "summary": "AstraZeneca/Alexion reported this readout on 2026-12-22: “Saphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus” (AstraZeneca release, published 22 December 2026; no time printed). Per the company, the primary endpoint was “the proportion of patients treated with Saphnelo achieving CLASI-70 (a 70% or greater reduction from baseline in skin disease activity …) at Week 24 compared with placebo”.",
+   "summary": "AstraZeneca reported this readout on 2026-12-22: “Saphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus” (AstraZeneca release, published 22 December 2026; no time printed). Per the company, the primary endpoint was “the proportion of patients treated with Saphnelo achieving CLASI-70 (a 70% or greater reduction from baseline in skin disease activity …) at Week 24 compared with placebo”.",
    "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
    "guided_window": "",
    "trial": "LAVENDER (Phase III)",
@@ -2848,6 +2848,39 @@
    "trial": "ACCESS-1 (Phase 3), registrational Cohort B",
    "indication": "Paroxysmal nocturnal hemoglobinuria (PNH)",
    "note": "OMW 2026-12-23: Dec 17-23 readout news check"
+  },
+  {
+   "id": "readout_mrna_2026-12-31",
+   "t": "MRNA",
+   "drug": "mRNA-3927",
+   "reported_date": "2026-12-24",
+   "outcome": "reported",
+   "summary": "Moderna Inc. reported this readout on 2026-12-24: “Moderna and Recordati Announce Positive Results from Pivotal Study of mRNA-3927 in Propionic Acidemia” (GlobeNewswire, December 24, 2026, 11:12 ET). Per the company, “mRNA-3927 demonstrated statistically significant and clinically meaningful reductions”; per the release, the annualized rate of metabolic decompensation events fell 54% and PA-related hospitalizations 52% against participants' own pretreatment period (Paramount, P101 Part 2).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-25: windows ending by March 31, 2027 checked"
+  },
+  {
+   "id": "readout_dtil_2026-12-31",
+   "t": "DTIL",
+   "drug": "PBGENE-DMD",
+   "reported_date": "2026-11-05",
+   "outcome": "reported",
+   "summary": "Precision BioSciences reported this readout on 2026-11-05: “Precision BioSciences Announces Positive DSMB Safety Review Supporting Additional PBGENE-DMD Dosing in Phase 1/2 FUNCTION-DMD Study” (Precision BioSciences release (8-K exhibit 99.3), Durham, N.C., November 5, 2026 (no time printed)). Per the company, “No serious adverse events or adverse events of special interest were reported in the first patient through week eight.”; the company says it expects to provide safety and efficacy updates from FUNCTION-DMD throughout 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex993dmddsmbsafetyreview11.htm",
+   "guided_window": "2026-12-31",
+   "note": "OMW 2026-12-25: windows ending by March 31, 2027 checked"
+  },
+  {
+   "id": "readout_crdf_2026-11-15",
+   "t": "CRDF",
+   "drug": "onvansertib",
+   "reported_date": "2026-06-02",
+   "outcome": "reported",
+   "summary": "Cardiff Oncology, Inc. reported this readout on 2026-06-02: “Cardiff Oncology Announces Presentation of Positive Results from its Randomized, Controlled Phase 2 Trial of Onvansertib in First-Line RAS-Mutated mCRC at the 2026 ASCO Annual Meeting” (Cardiff Oncology release (GlobeNewswire, San Diego, June 2, 2026, no time printed; read on BioSpace's copy), which names NCT06106308 (CRDF-004)). Per the company, “confirmed objective response rate of 72.2% (13/18), compared with 42.1% (8/19) for FOLFIRI/bev alone”; Cardiff's August 11, 2026 release says the trial “achieved its primary goal of selecting the efficacious and safe dose of onvansertib plus SoC regimen”; ClinicalTrials.gov still lists primary completion in April 2027.",
+   "source_url": "https://www.biospace.com/press-releases/cardiff-oncology-announces-presentation-of-positive-results-from-its-randomized-controlled-phase-2-trial-of-onvansertib-in-first-line-ras-mutated-mcrc-at-the-2026-asco-annual-meeting",
+   "guided_window": "2027-04-15",
+   "note": "OMW 2026-12-25: windows ending by March 31, 2027 checked"
   }
  ]
 }

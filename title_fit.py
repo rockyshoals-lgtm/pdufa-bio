@@ -60,6 +60,10 @@ def clip_words(s, n):
     cut = s[:n + 1].rsplit(" ", 1)[0].rstrip(" ,;:-(&")
     while " " in cut and cut.rsplit(" ", 1)[1].lower() in _DANGLING:   # never end on "of", "fur", "and"
         cut = cut.rsplit(" ", 1)[0].rstrip(" ,;:-(&")
+    # 2026-12-25 (OMW letter-page sample): "3M Health Care (Infection Prevention Division)" was cut to
+    # "3M Health Care (Infection": a cut inside a parenthesis drops the whole parenthesis instead.
+    if cut.count("(") > cut.count(")"):
+        cut = cut[:cut.rindex("(")].rstrip(" ,;:-(&")
     return cut if cut else s[:n]
 
 
