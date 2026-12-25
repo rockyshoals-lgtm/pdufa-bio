@@ -1,33 +1,33 @@
 {
- "n_events": 1174,
+ "n_events": 1173,
  "date_min": "2020-01-08",
  "date_max": "2026-12-22",
- "n_approval": 1015,
+ "n_approval": 1014,
  "n_crl": 159,
- "approval_rate": 86.5,
- "t120_coverage_n": 1137,
+ "approval_rate": 86.4,
+ "t120_coverage_n": 1136,
  "t120_coverage_pct": 96.8,
- "T-120_T-1_median_pct": 4.34,
- "T-120_T-1_mean_pct": 9.53,
- "T-120_T-7_median_pct": 4.44,
- "T-120_T-7_mean_pct": 9.42,
- "T-120_T-3_median_pct": 4.76,
- "T-120_T-3_mean_pct": 9.91,
+ "T-120_T-1_median_pct": 4.31,
+ "T-120_T-1_mean_pct": 9.52,
+ "T-120_T-7_median_pct": 4.43,
+ "T-120_T-7_mean_pct": 9.41,
+ "T-120_T-3_median_pct": 4.73,
+ "T-120_T-3_mean_pct": 9.9,
  "T-120_peak_median_pct": 17.22,
  "T-120_peak_mean_pct": 28.52,
- "runup_30d_median": 0.76,
- "runup_21d_median": 0.35,
- "runup_14d_median": 0.18,
+ "runup_30d_median": 0.75,
+ "runup_21d_median": 0.34,
+ "runup_14d_median": 0.2,
  "runup_7d_median": -0.02,
  "runup_5d_median": 0.0,
  "runup_3d_median": 0.0,
  "post_1d_median": -0.02,
  "post_1d_median_approval": 0.11,
  "post_1d_median_crl": -1.98,
- "post_2d_median": 0.1,
- "post_2d_median_approval": 0.45,
+ "post_2d_median": 0.11,
+ "post_2d_median_approval": 0.46,
  "post_2d_median_crl": -5.95,
- "post_5d_median": -0.05,
+ "post_5d_median": -0.06,
  "post_5d_median_approval": 0.41,
  "post_5d_median_crl": -6.42,
  "cohort_abs_move": {
@@ -48,8 +48,8 @@
    "n": 174
   },
   "Large (>$10B)": {
-   "median_abs_pct": 0.9877,
-   "n": 685
+   "median_abs_pct": 0.9878,
+   "n": 684
   }
  },
  "by_year": {
@@ -99,13 +99,13 @@
    "approval_rate": 90.2
   },
   "2025": {
-   "n": 200,
-   "t120_median_pct": 1.34,
-   "t120_peak_median_pct": 17.27,
-   "t120_n": 195,
-   "runup_30d_median": 3.11,
-   "post_1d_median": 0.03,
-   "approval_rate": 88.5
+   "n": 199,
+   "t120_median_pct": 1.0,
+   "t120_peak_median_pct": 17.24,
+   "t120_n": 194,
+   "runup_30d_median": 3.1,
+   "post_1d_median": 0.04,
+   "approval_rate": 88.4
   },
   "2026": {
    "n": 196,

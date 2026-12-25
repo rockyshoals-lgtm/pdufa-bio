@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-13c3d72ead094a0d08af@pdufa.bio
-DTSTAMP:20261225T073128Z
+DTSTAMP:20261225T095120Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:GILD PDUFA: Yeztugo (lenacapavir) once-weekly oral
@@ -17,7 +17,7 @@ DESCRIPTION:Yeztugo (lenacapavir) once-weekly oral\, Gilead Sciences\, Inc.
  ekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-preventio
  n\npdufa.bio: https://www.pdufa.bio/pdufa/GILD-yeztugo\nAll-day\, on the U
  S Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261225T073128Z
+LAST-MODIFIED:20261225T095120Z
 URL:https://www.pdufa.bio/pdufa/GILD-yeztugo
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -179,7 +179,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-13c3d72ead094a0d08af@pdufa.bio
-DTSTAMP:20261225T073128Z
+DTSTAMP:20261225T095120Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:GILD PDUFA: Yeztugo (lenacapavir) once-weekly oral
@@ -191,13 +191,13 @@ DESCRIPTION:Yeztugo (lenacapavir) once-weekly oral\, Gilead Sciences\, Inc.
  ekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-preventio
  n\npdufa.bio: https://www.pdufa.bio/pdufa/GILD-yeztugo\nAll-day\, on the U
  S Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261225T073128Z
+LAST-MODIFIED:20261225T095120Z
 URL:https://www.pdufa.bio/pdufa/GILD-yeztugo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-567634ede6f3554b59da@pdufa.bio
-DTSTAMP:20261225T073128Z
+DTSTAMP:20261225T095120Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:GILD PDUFA: Biktarvy - HIV-1 in infants and children from 4 weeks (
@@ -212,13 +212,13 @@ DESCRIPTION:Biktarvy - HIV-1 in infants and children from 4 weeks (sNDA + t
  ablet-for-oral-suspension-formulation\npdufa.bio: https://www.pdufa.bio/pd
  ufa/GILD-biktarvy-pediatric\nAll-day\, on the US Eastern date. Facts only\
  , not investment advice.
-LAST-MODIFIED:20261225T073128Z
+LAST-MODIFIED:20261225T095120Z
 URL:https://www.pdufa.bio/pdufa/GILD-biktarvy-pediatric
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-782527a9aa2754abc3fe@pdufa.bio
-DTSTAMP:20261225T073128Z
+DTSTAMP:20261225T095120Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:GILD PDUFA: Islatravir/lenacapavir (ISL/LEN) once-weekly tablet - H
@@ -232,7 +232,7 @@ DESCRIPTION:Islatravir/lenacapavir (ISL/LEN) once-weekly tablet - HIV treat
  enacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment
  -regimen\npdufa.bio: https://www.pdufa.bio/pdufa/GILD-islatravir-lenacapav
  ir\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261225T073128Z
+LAST-MODIFIED:20261225T095120Z
 URL:https://www.pdufa.bio/pdufa/GILD-islatravir-lenacapavir
 TRANSP:TRANSPARENT
 END:VEVENT

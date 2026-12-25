@@ -32,7 +32,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-2153987f7f689569715c@pdufa.bio
-DTSTAMP:20261225T073128Z
+DTSTAMP:20261225T095120Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:VERA PDUFA: TRUTAKNA (atacicept-vymj) - IgA nephropathy full approv
@@ -47,7 +47,7 @@ DESCRIPTION:TRUTAKNA (atacicept-vymj) - IgA nephropathy full approval (sBLA
  -license-application-for-full-approval-in-adults-with-iga-nephropa.html\np
  dufa.bio: https://www.pdufa.bio/pdufa/VERA-trutakna-full-approval\nAll-day
  \, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261225T073128Z
+LAST-MODIFIED:20261225T095120Z
 URL:https://www.pdufa.bio/pdufa/VERA-trutakna-full-approval
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -13272,21 +13272,6 @@
   "status": "unmeasured",
   "tier": null
  },
- "NVS|2025-06-18": {
-  "accession": null,
-  "cik": 1114448,
-  "classes": null,
-  "eve_date": "2025-06-17",
-  "eve_price": 116.41,
-  "form": null,
-  "mcap": null,
-  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
-  "reason": "foreign filer / ADR",
-  "shares": null,
-  "shares_asof": null,
-  "status": "unmeasured",
-  "tier": null
- },
  "NVS|2025-09-30": {
   "accession": null,
   "cik": 1114448,

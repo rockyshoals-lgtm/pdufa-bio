@@ -17456,7 +17456,7 @@
 {
 "app": "BLA761433",
 "brand": "Rybrevant Faspro",
-"generic": "amivantamab and hyaluronidase-lpuj (human recombinant)",
+"generic": "amivantamab and hyaluronidase-lpuj",
 "sponsor": "Janssen Biotech",
 "kind": "efficacy supplement",
 "sub": "SUPPL-2",
@@ -18651,7 +18651,7 @@
 },
 {
 "app": "NDA216352",
-"brand": "Erzofri Extended-Release",
+"brand": "Erzofri",
 "generic": "paliperidone palmitate",
 "sponsor": "Luye Innomind Pharma",
 "kind": "efficacy supplement",
@@ -18781,7 +18781,7 @@
 },
 {
 "app": "BLA761204",
-"brand": "Pombiliti",
+"brand": "Pombiliti Atga",
 "generic": "cipaglucosidase alfa-atga",
 "sponsor": "Amicus Therap Us",
 "kind": "efficacy supplement",
@@ -18822,7 +18822,7 @@
 {
 "app": "BLA761518",
 "brand": "Nylaspeg",
-"generic": "pegfilgrastim",
+"generic": "pegfilgrastim-ynes",
 "sponsor": "Qilu Pharmaceutical Co., Ltd.",
 "kind": "new application",
 "sub": "ORIG-1",
@@ -18862,7 +18862,7 @@
 {
 "app": "NDA220573",
 "brand": "Glemway",
-"generic": "semaglutide, cagrilintide",
+"generic": "semaglutide and cagrilintide",
 "sponsor": "Novo Nordisk Inc",
 "kind": "new application",
 "sub": "ORIG-1",
@@ -18900,31 +18900,6 @@
 ]
 },
 {
-"app": "NDA210854",
-"brand": "Xofluza",
-"generic": "baloxavir marboxil",
-"sponsor": "Genentech Inc",
-"kind": "efficacy supplement",
-"sub": "SUPPL-27",
-"class": "Efficacy",
-"date": "2026-12-17",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210854Orig1s027;%20214410Orig1s010ltr.pdf",
-"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210854s027lbl.pdf",
-"priority": "STANDARD",
-"products": [
-{
-"form": "TABLET",
-"route": "ORAL",
-"strength": "40MG"
-},
-{
-"form": "TABLET",
-"route": "ORAL",
-"strength": "80MG"
-}
-]
-},
-{
 "app": "NDA214410",
 "brand": "Xofluza",
 "generic": "baloxavir marboxil",
@@ -18951,6 +18926,31 @@
 "form": "FOR SUSPENSION",
 "route": "ORAL",
 "strength": "2MG/ML"
+}
+]
+},
+{
+"app": "NDA210854",
+"brand": "Xofluza",
+"generic": "baloxavir marboxil",
+"sponsor": "Genentech Inc",
+"kind": "efficacy supplement",
+"sub": "SUPPL-27",
+"class": "Efficacy",
+"date": "2026-12-17",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210854Orig1s027;%20214410Orig1s010ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210854s027lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "40MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "80MG"
 }
 ]
 },
