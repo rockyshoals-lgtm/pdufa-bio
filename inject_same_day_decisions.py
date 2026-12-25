@@ -72,7 +72,7 @@ def block(rs, company):
             s += (f' {esc(d.get("announcement_dateline") or d.get("announcement"))} '
                   f'(<a href="{esc(d["announcement_url"])}" {A}>{esc(d.get("announcement"))}</a>).')
         if d.get("goal_unsourced"):
-            s += " The company stated no PDUFA goal date for it, so no early or late margin is given."
+            s += f" {esc(company)} did not state a PDUFA goal date for it."
         s += "</p></div>"
         parts.append(s)
     n = len(rs)
