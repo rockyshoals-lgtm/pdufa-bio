@@ -5268,10 +5268,18 @@
   "ANIP-2026-04-08": {
    "ticker": "ANIP",
    "date": "2026-04-08",
-   "asset": "",
+   "asset": "Isosorbide Mononitrate Tablet USP, 10 mg and 20 mg",
    "claimed": "approval",
-   "status": "unverified",
-   "evidence": null
+   "status": "verified_approved",
+   "evidence": {
+    "kind": "primary",
+    "source_url": "https://investor.anipharmaceuticals.com/node/18796/pdf",
+    "source_label": "ANI Pharmaceuticals release, April 8, 2026 (GlobeNewswire)",
+    "quote": "following final approval from the U.S. Food and Drug Administration (FDA)",
+    "quote_checked": "2026-12-24",
+    "fda_action_date": null,
+    "announced": "2026-04-08"
+   }
   },
   "ARGX-2026-05-08": {
    "ticker": "ARGX",
