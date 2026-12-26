@@ -64,6 +64,20 @@ def window_label(row):
     return f"{MON[m]} {y}"
 
 
+def readout_window_words(row):
+    """2026-12-26 (red team, PR 985): a readout the company guided across two years ("late Q4 2027/early Q1 2028",
+    Sabre; "late 2027 or early 2028", Spyre) is keyed to its window's end at year precision, so window_label prints
+    the later year alone ("2028") and drops the company's earlier year. Its own words, when the row stores a
+    two-year window and a label; else None."""
+    dd = row.get("_d") or {}
+    gw = str(dd.get("guided_window") or "")
+    gl = str(dd.get("guided_label") or "").strip()
+    if (row.get("type") == "Readout" and str(row.get("dp") or "") == "year" and dd.get("guided_precision") == "window"
+            and gl and len(gw) == 22 and gw[10:12] == ".." and gw[:4] != gw[12:16]):
+        return gl[:1].upper() + gl[1:]
+    return None
+
+
 def window_label_long(row):
     """Prose form for body copy, e.g. 'December 2026' / 'the fourth quarter of 2026'."""
     if _not_announced(row):
