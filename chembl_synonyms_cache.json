@@ -7696,5 +7696,62 @@
  "decnupaz": {
   "name": "DECNUPAZ",
   "synonyms": []
+ },
+ "agazisiran": {
+  "name": "agazisiran",
+  "synonyms": []
+ },
+ "city-rbp4": {
+  "name": "CITY-RBP4",
+  "synonyms": []
+ },
+ "city-tfr2": {
+  "name": "CITY-TFR2",
+  "synonyms": []
+ },
+ "exaluren": {
+  "name": "exaluren",
+  "synonyms": [
+   "ELX-02",
+   "Exalurene",
+   "Exalureno",
+   "NB-124"
+  ]
+ },
+ "igc-ad1": {
+  "name": "IGC-AD1",
+  "synonyms": []
+ },
+ "ihl-42x": {
+  "name": "IHL-42X",
+  "synonyms": []
+ },
+ "lx2006": {
+  "name": "LX2006",
+  "synonyms": []
+ },
+ "nomlabofusp-open": {
+  "name": "nomlabofusp open",
+  "synonyms": []
+ },
+ "onvuzosiran": {
+  "name": "onvuzosiran",
+  "synonyms": []
+ },
+ "opgx-lca5-registrational": {
+  "name": "OPGx-LCA5 registrational",
+  "synonyms": []
+ },
+ "reyobiq": {
+  "name": "REYOBIQ",
+  "synonyms": []
+ },
+ "selective-cytopheretic": {
+  "name": "Selective Cytopheretic",
+  "synonyms": []
+ },
+ "subcutaneous": {
+  "name": "subcutaneous",
+  "synonyms": []
  }
 }

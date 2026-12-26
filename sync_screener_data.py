@@ -58,7 +58,8 @@ def date_text(r):
     """What a row prints as its date (also build_screener_rows.py's table): a stated day as that day, a month /
     quarter / year as its window ("Nov 2026", "Q4 2026", "2026"), "Not announced" when the sponsor states no goal
     date, and " (est.)" on pdufa.bio's own estimates."""
-    lab = window_label(r)                     # a day row's label is its day; not-announced wins over precision
+    from site_windows import readout_window_words
+    lab = readout_window_words(r) or window_label(r)   # a day row's label is its day; not-announced wins over precision
     return lab + (" (est.)" if r.get("st") == "Estimated" else "")
 
 
