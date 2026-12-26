@@ -5412,9 +5412,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/blenrep": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/bleximenib": {
@@ -6257,6 +6257,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/ecopipam": {
+"checked": "2026-12-26",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/edit-401": {
 "checked": "2026-12-22",
 "crawled": null,
@@ -6283,6 +6289,12 @@
 },
 "/drug/eftilagimod-alfa": {
 "checked": "2026-12-23",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/efzimfotase-alfa": {
+"checked": "2026-12-26",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -7890,9 +7902,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/molbreevi": {
-"checked": "2026-12-25",
+"checked": "2026-12-26",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/molgramostim": {
@@ -8951,6 +8963,12 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/drug/rezzayo": {
+"checked": "2026-12-26",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/rhapsido": {
 "checked": "2026-12-25",
 "crawled": null,
@@ -9660,7 +9678,7 @@
 "verdict": "NEUTRAL"
 },
 "/drug/tenapanor": {
-"checked": "2026-12-25",
+"checked": "2026-12-26",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -9781,6 +9799,12 @@
 },
 "/drug/tonmya": {
 "checked": "2026-12-24",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/tozorakimab": {
+"checked": "2026-12-26",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -10332,9 +10356,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/wve-n531": {
-"checked": "2026-12-25",
+"checked": "2026-12-26",
 "crawled": null,
-"state": "URL is unknown to Google",
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/xanomeline-trospium": {
@@ -10475,6 +10499,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/zasocitinib": {
+"checked": "2026-12-26",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/drug/zb021": {
 "checked": "2026-12-23",
 "crawled": null,
@@ -10506,9 +10536,9 @@
 "verdict": "NEUTRAL"
 },
 "/drug/zepzelca": {
-"checked": "2026-12-25",
+"checked": "2026-12-26",
 "crawled": null,
-"state": "Discovered - currently not indexed",
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/zervimesine": {
@@ -14935,6 +14965,12 @@
 },
 "/pdufa/URGN-ugn-103": {
 "checked": "2026-12-23",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/pdufa/UTHR": {
+"checked": "2026-12-26",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
