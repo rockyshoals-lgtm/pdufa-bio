@@ -155,12 +155,25 @@ def readout_sections(rows, mon, sun, nmon, nsun, today, esc, pretty):
         return str(r.get("d") or "")[:10]
     # 2026-12-26 (red team, PR 988): the end day printed here is the row's sort key. It is the company's own last day
     # only when the window has a hard end: a whole month, quarter, half or year, or "by year-end" / "by the end of".
-    # A window the company called early, mid, around or late ("around year-end 2026", "early January 2027", "mid-2027")
-    # has no last day it stated, so it is not listed as closing.
-    soft = re.compile(r"\b(early|mid|middle|around|late|approximately|about|roughly|or)\b|\bmid-", re.I)
+    # Any other wording ("around year-end 2026", "early January 2027", "mid-2027", "summer 2027") has no last day it
+    # stated, so it is not listed as closing.
+    # 2026-12-26 (red team round 2): a whitelist, not a list of soft words ("summer 2027", "shortly thereafter" got
+    # through the first version). Only these state their own last day; an empty label is a whole month, quarter or
+    # year by the row's precision.
+    mon_ = "january|february|march|april|may|june|july|august|september|october|november|december"
+    yr = r"(?:20\d\d)"
+    pre = r"(?:(?:in|during|by|by the end of|by end of|before the end of)\s+)?(?:the\s+)?"
+    hard_rx = re.compile("(?:" + "|".join([
+        pre + r"(?:q[1-4](?:\s+of)?|[1-4]q|(?:first|second|third|fourth|1st|2nd|3rd|4th)\s+quarter(?:\s+of)?)\s*" + yr,
+        pre + r"(?:[12]h|h[12]|(?:first|second)\s+half(?:\s+of)?)\s*" + yr,
+        pre + yr,
+        pre + r"(?:" + mon_ + r")\s+" + yr,
+        r"by\s+(?:the\s+)?(?:year-end|year end|ye|end\s+of\s+(?:the\s+)?year)\s*(?:of\s+)?" + yr,
+        r"(?:later\s+)?this\s+year\s*\(" + yr + r"\)"]) + ")")
 
     def hard_end(r):
-        return not soft.search(str((r.get("_d") or {}).get("guided_label") or ""))
+        lab = str((r.get("_d") or {}).get("guided_label") or "").strip().rstrip(".").lower()
+        return not lab or bool(hard_rx.fullmatch(lab))
     closing = sorted((r for r in guided if r.get("dp") != "day" and hard_end(r)
                       and today.isoformat() <= wend(r) <= nsun.isoformat()),
                      key=lambda r: (wend(r), str(r.get("t"))))
@@ -176,8 +189,8 @@ def readout_sections(rows, mon, sun, nmon, nsun, today, esc, pretty):
            + ("".join(row(r, pretty(r.get("d")), "company-dated", "#e3ba5e") for r in dated)
               or '<p class="sub">No company has dated a tracked readout to a day this week or next.</p>') + "</div>",
            f'<h2>Company readout windows closing by {short(nsun)} ({len(closing)})</h2>'
-           '<p class="sub">The company gave a window, not a day; each row shows its own words. Windows the company '
-           'described as early, mid, around or late are left out: their last day would be ours, not theirs.</p>'
+           '<p class="sub">The company gave a window, not a day; each row shows its own words. Only windows with an '
+           'end the company stated (a month, quarter, half or year, or by year-end) are listed.</p>'
            '<div class="grid">'
            + ("".join(row(r, "window ends " + pretty(wend(r)), str((r.get("_d") or {}).get("guided_label") or _wl(r)),
                           "#9ec5ff") for r in closing)

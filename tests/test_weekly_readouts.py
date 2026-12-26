@@ -33,8 +33,13 @@ def main():
             "name": "soft window test row", "_d": {"guided_label": "around year-end 2026", "guided_precision": "year"}}
     hard = {"id": "readout_zzzx_test", "t": "ZZZX", "type": "Readout", "st": "Guided", "d": "2026-12-31", "dp": "year",
             "name": "hard window test row", "_d": {"guided_label": "by year-end 2026", "guided_precision": "year"}}
-    html, n_rep, n_dated, n_close = W.readout_sections(rows + [fake, soft, hard], mon, sun, nmon, nsun, today, W.esc,
-                                                       W.pretty)
+    soft2 = dict(soft, id="readout_zzzw_test", t="ZZZW", name="season window test row",
+                 _d={"guided_label": "winter 2026", "guided_precision": "year"})
+    soft3 = dict(soft, id="readout_zzzv_test", t="ZZZV", name="thereafter window test row",
+                 _d={"guided_label": "last patient visit in December 2026 with top-line results shortly thereafter",
+                     "guided_precision": "year"})
+    html, n_rep, n_dated, n_close = W.readout_sections(rows + [fake, soft, soft2, soft3, hard], mon, sun, nmon, nsun,
+                                                       today, W.esc, W.pretty)
     page = "".join(html)
     bad = []
     if "registry-only test row" in page:
@@ -44,6 +49,9 @@ def main():
             bad.append(f"registry estimate listed: {r['id']}")
     if "soft window test row" in page:
         bad.append("a window the company called 'around' is listed as closing on an end day it never gave")
+    for nm in ("season window test row", "thereafter window test row"):
+        if nm in page:
+            bad.append(f"{nm}: a window with no stated end is listed as closing")
     if "hard window test row" not in page:
         bad.append("a 'by year-end' window closing this week is missing from the closing list")
     if not page.count("<h2>") == 3:
