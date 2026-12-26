@@ -130,20 +130,29 @@ def main():
                 if tk not in feeds:
                     fails.append(f"feed {tk}.ics linked but missing")
 
-    # 2026-12-25: the home page's upcoming rows carry a Follow link to their hub's strip (build_follow.home_follow)
+    # 2026-12-25: the home page's upcoming rows get a Follow link in the browser from one block before the list
+    # (build_follow.home_follow); the rows' HTML must stay as the board writes it.
     hdoc = io.open(os.path.join(SITE, "index.html"), encoding="utf-8", errors="replace").read()
-    want_home, n_home = W.home_follow(hdoc, feeds if W.TICKER_FEEDS else set(), redir)
+    want_home, home_ticks = W.home_follow(hdoc, feeds if W.TICKER_FEEDS else set(), redir)
     if want_home != hdoc:
-        fails.append("home page: upcoming rows' Follow links missing or stale")
-    for t in re.findall(r'<a class="rwfl" href="/ticker/([A-Z0-9.]+)#follow"', hdoc):
+        fails.append("home page: the Follow block before Next FDA decisions is missing or stale")
+    for t in home_ticks:
         try:
             h = io.open(os.path.join(SITE, "ticker", t, "index.html"), encoding="utf-8", errors="replace").read()
         except OSError:
             h = ""
         if 'id="follow"' not in h:
-            fails.append(f"home page: Follow link to /ticker/{t}#follow, which has no Follow strip")
-    if re.search(r'<a class="row"[^>]*>(?:(?!</a>).)*<a ', hdoc, re.S):
-        fails.append("home page: a link inside a row link")
+            fails.append(f"home page: Follow for {t} points at /ticker/{t}#follow, which has no Follow strip")
+    if 'class="rwf"' in hdoc or 'class="rwfl"' in hdoc:
+        fails.append("home page: a row is wrapped in the HTML (the board reads the list to its first </div>)")
+    # every upcoming row sits inside the list (red team of #976: wrapped rows left stale copies outside it)
+    hs = hdoc.find(W.HOME_LIST_H)
+    sec = hdoc[hs:hdoc.find("</section>", hs)] if hs >= 0 else ""
+    ls = sec.find(W.HOME_LIST)
+    in_list = sec[ls:sec.find("</div>", ls)].count('<a class="row"') if ls >= 0 else 0
+    if sec.count('<a class="row"') != in_list:
+        fails.append(f"home page: {sec.count('<a class=' + chr(34) + 'row' + chr(34)) - in_list} upcoming row(s) "
+                     "sit outside the Next FDA decisions list")
     checked += 1
 
     if fails:

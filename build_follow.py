@@ -414,8 +414,12 @@ def pdufa_ticker(slug, known):
 
 # 2026-12-25 (coordinator, from David's pasted audit: a per-row follow hook): each upcoming row of the home page's
 # "Next FDA decisions" list gets a small Follow link to its ticker hub's Follow strip (/ticker/{T}#follow: Apple or
-# Outlook, Google, the feed link). The row itself is a link, so the Follow link sits beside it in a wrapper, never
-# inside it. Only a ticker with a feed and a hub that shows the strip gets one; nothing promises email.
+# Outlook, Google, the feed link). The rows' HTML is left exactly as build_home_board.py and refresh_home.py write it,
+# because both read the list up to its first </div> and by fixed row patterns (red team of #976: a wrapper div per row
+# made the next board run leave 7 stale rows outside the list). So the links are added in the browser: one block just
+# before the list carries the tickers that have a feed and a hub strip, and a small script puts a Follow link beside
+# (never inside) each matching row. Nothing promises email.
+HOME_LIST = '<div class="list">'
 HOME_LIST_H = "<h2>Next FDA decisions</h2>"
 RWF_B, RWF_E = "<!--RWF:B-->", "<!--RWF:E-->"
 RWF_BLOCK = re.compile(re.escape(RWF_B) + ".*?" + re.escape(RWF_E), re.S)
@@ -426,43 +430,44 @@ RWF_CSS = (".rwf{position:relative}.rwf>.row{padding-right:86px}"
            "font-size:12px;color:#e3ba5e;text-decoration:none;background:var(--card)}"
            ".rwfl:hover{border-color:var(--gold)}.rwfl:focus-visible{outline:2px solid currentColor;outline-offset:2px}"
            "@media(max-width:480px){.rwf>.row{padding-right:72px}.rwfl{right:8px;padding:2px 8px;font-size:11.5px}}")
+RWF_JS = ("<script>(function(){function go(){var L=document.querySelector('[data-rwf]');if(!L)return;var T={};"
+          "try{T=JSON.parse(L.getAttribute('data-rwf'))}catch(e){return}var list=L.nextElementSibling;"
+          "while(list&&!(list.classList&&list.classList.contains('list')))list=list.nextElementSibling;if(!list)return;var rows=list.querySelectorAll(':scope>a.row');"
+          "for(var i=0;i<rows.length;i++){var r=rows[i],k=r.querySelector('.tk');if(!k)continue;"
+          "var t=(k.firstChild&&k.firstChild.nodeValue||'').trim();if(!T[t])continue;var w=document.createElement('div');"
+          "w.className='rwf';r.parentNode.insertBefore(w,r);w.appendChild(r);var a=document.createElement('a');"
+          "a.className='rwfl';a.href='/ticker/'+t+'#follow';a.textContent='Follow';a.setAttribute('data-fw','home_row');"
+          "a.setAttribute('data-t',t);a.setAttribute('aria-label','Follow '+t+' FDA dates in your calendar');"
+          "a.title='Free calendar feed, no sign-up';w.appendChild(a);}}"
+          "if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>")
 
 
 def home_follow(doc, have_feed, redir):
-    """The home page with a Follow link beside each upcoming row whose ticker has a feed and a hub Follow strip."""
-    base = RWF_ROW.sub(r"\1", RWF_BLOCK.sub("", doc))
+    """The home page with the Follow block just before its upcoming list; the rows themselves are not touched.
+    Returns (page, tickers that get a Follow link)."""
+    base = RWF_ROW.sub(r"\1", RWF_BLOCK.sub("", doc))     # also undoes the first version's wrappers
     h = base.find(HOME_LIST_H)
-    s = base.find('<div class="list">', h) if h >= 0 else -1
+    s = base.find(HOME_LIST, h) if h >= 0 else -1
     e = base.find("</div>", s) if s >= 0 else -1
     if s < 0 or e < 0:
-        return base, 0
-    n = 0
-
-    def wrap_row(m):
-        nonlocal n
-        row = m.group(0)
+        return base, []
+    ticks = []
+    for row in re.findall(r'<a class="row".*?</a>', base[s:e], re.S):
         tk = re.search(r'<span class="tk">([A-Z0-9.]+)', row)
         t = tk.group(1) if tk else ""
-        hub = f"/ticker/{t}"
-        if not t or t not in have_feed or hub in redir:
-            return row
+        if not t or t in ticks or t not in have_feed or f"/ticker/{t}" in redir:
+            continue
         try:
             hdoc = io.open(os.path.join(SITE, "ticker", t, "index.html"), encoding="utf-8", errors="replace").read()
         except OSError:
-            return row
-        if 'id="follow"' not in hdoc:
-            return row
-        n += 1
-        te = html.escape(t)
-        return (f'<div class="rwf">{row}<a class="rwfl" href="{hub}#follow" data-fw="home_row" data-t="{te}" '
-                f'aria-label="Follow {te} FDA dates in your calendar" title="Free calendar feed, no sign-up">'
-                f'Follow</a></div>')
-
-    seg = re.sub(r'<a class="row".*?</a>', wrap_row, base[s:e], flags=re.S)
-    if not n:
-        return base[:s] + seg + base[e:], 0
-    blk = f"{RWF_B}<style>{RWF_CSS}</style>{JS}{RWF_E}"
-    return base[:s] + blk + seg + base[e:], n
+            continue
+        if 'id="follow"' in hdoc:
+            ticks.append(t)
+    if not ticks:
+        return base, []
+    data = html.escape(json.dumps({t: 1 for t in ticks}, separators=(",", ":")), quote=True)
+    blk = f'{RWF_B}<style>{RWF_CSS}</style><span hidden data-rwf="{data}"></span>{RWF_JS}{JS}{RWF_E}'
+    return base[:s] + blk + base[s:], ticks
 
 
 def main(dry=False):
@@ -536,7 +541,8 @@ def main(dry=False):
     # 3. the home page's upcoming rows (after the hubs, whose strips now carry id="follow")
     hf = os.path.join(SITE, "index.html")
     hdoc = io.open(hf, encoding="utf-8", errors="replace").read()
-    new, n_home = home_follow(hdoc, have_feed, redir)
+    new, home_ticks = home_follow(hdoc, have_feed, redir)
+    n_home = len(home_ticks)
     if new != hdoc:
         pages_changed += 1
         if not dry:
