@@ -152,6 +152,15 @@ def main():
                          "pub": n.get("pub"), "pi_filed": n.get("pi_filed"), "url": n.get("url") or f"https://www.federalregister.gov/d/{dn}",
                          "in_seed_csv": dn in seeded})
     meetings.sort(key=lambda m: (m["dates"][0] if m["dates"] else m["pub"]), reverse=True)
+    # 2026-12-26 (OMW): an upcoming meeting whose notice names the product gets the notice's own agenda sentence
+    # (_adcomm_fr_agenda.json, read by hand at the notice). ChatGPT cited the FDA for Biohaven's Feb 8, 2027 meeting
+    # while /adcomm listed it by committee only.
+    try:
+        AG = json.load(io.open(os.path.join(HERE, "_adcomm_fr_agenda.json"), encoding="utf-8")).get("notices", {})
+    except Exception:
+        AG = {}
+    today = _today_et()
+    upcoming = [m for m in meetings if m["dates"] and m["dates"][-1] >= today and not m["status"]]
     # render
     years = {}
     for m in meetings:
@@ -169,8 +178,12 @@ def main():
                     f"{MONTHS[int(ds[0][5:7]) - 1][:3]} {int(ds[0][8:])} and {MONTHS[int(ds[-1][5:7]) - 1][:3]} "
                     f"{int(ds[-1][8:])}, {ds[-1][:4]}" if ds else "&middot;")
             st = f' <span style="color:#ff8f6b">({m["status"]})</span>' if m["status"] else ""
+            ag = AG.get(m["doc"]) if (ds and ds[-1] >= today) else None
+            agl = (f'<br><span style="color:#cfe0f5">{html.escape(ag["product"])}</span> &middot; '
+                   f'<a href="{html.escape(ag["page"], quote=True)}" style="color:#9ec5ff">{html.escape(ag["ticker"])}</a>'
+                   if ag else "")
             rows.append(f'<tr><td style="padding:5px 4px;white-space:nowrap">{when}</td><td style="padding:5px 4px">'
-                        f'{html.escape(m["committee"])}{st}</td><td style="padding:5px 4px"><a href="{html.escape(m["url"], quote=True)}" '
+                        f'{html.escape(m["committee"])}{st}{agl}</td><td style="padding:5px 4px"><a href="{html.escape(m["url"], quote=True)}" '
                         f'rel="noopener">FR {html.escape(m["doc"])}</a>, {_pub_words(m)}</td></tr>')
         rows.append("</table>")
     n_all = len(meetings)
@@ -204,10 +217,27 @@ def main():
                   f'style="color:#9ec5ff">FR {html.escape(m["doc"])}</a><!--/FRJ-->')
             doc = pat.sub(lambda x: x.group(1) + fr + x.group(3), doc, count=1)
     n_voted = len(voted)
-    sec = (f'{B}<h2>FDA advisory committee meetings, 2020 to 2026: {n_all} Federal Register notices</h2>'
+    up_rows = []
+    for m in sorted(upcoming, key=lambda m: m["dates"][0]):
+        ds = m["dates"]
+        when = (f"{MONTHS[int(ds[0][5:7]) - 1]} {int(ds[0][8:])}, {ds[0][:4]}" if len(ds) == 1 else
+                f"{MONTHS[int(ds[0][5:7]) - 1]} {int(ds[0][8:])} and {MONTHS[int(ds[-1][5:7]) - 1]} {int(ds[-1][8:])}, {ds[-1][:4]}")
+        ag = AG.get(m["doc"])
+        what = (f' The notice: &ldquo;{html.escape(ag["agenda"])}&rdquo; '
+                f'<a href="{html.escape(ag["page"], quote=True)}" style="color:#9ec5ff">{html.escape(ag["ticker"])} FDA review page</a>.'
+                if ag else " The notice does not name a product we track.")
+        up_rows.append(f'<li style="margin:6px 0"><b>{when}</b>: {html.escape(m["committee"])} '
+                       f'(<a href="{html.escape(m["url"], quote=True)}" rel="noopener" style="color:#9ec5ff">FR {html.escape(m["doc"])}</a>).'
+                       f'{what}</li>')
+    up_sec = (f'<h2>Next scheduled FDA drug advisory committee meetings</h2><p class="sub">From the FDA&#x27;s Federal '
+              f'Register notices; a meeting is listed here from its notice until it is held. A committee&#x27;s advice is '
+              f'not binding on the FDA.</p><ul style="padding-left:18px;font-size:14px;line-height:1.5">' + "".join(up_rows)
+              + "</ul>") if up_rows else ""
+    sec = (f'{B}{up_sec}<h2>FDA advisory committee meetings, 2020 to 2026: {n_all} Federal Register notices</h2>'
            f'<p class="sub">Every drug and biologic advisory committee meeting the FDA announced in the Federal '
            f'Register since January 2020, with the meeting date the notice states. Notices only: which product a '
-           f'meeting reviewed, and any vote, are on the FDA&#x27;s meeting page and are not restated here; votes we '
+           f'meeting reviewed, and any vote, are on the FDA&#x27;s meeting page and are not restated here, except an '
+           f'upcoming meeting whose notice names the product, which quotes that notice; votes we '
            f'cite are sourced by hand in the table above. Medical-device panels are not listed. Cancelled and '
            f'postponed meetings are marked.</p>' + "".join(rows) + E)
     new = re.sub(re.escape(B) + r".*?" + re.escape(E), "", doc, flags=re.S)
