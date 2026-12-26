@@ -1,0 +1,12 @@
+{
+ "note": "Agenda sentences quoted verbatim from Federal Register advisory committee notices, for upcoming meetings only, so /adcomm can name the product a scheduled meeting will review (build_adcomm_history.py). Each entry read at its notice. Facts only.",
+ "notices": {
+  "2026-25515": {
+   "agenda": "The Committee will discuss new drug application (NDA) 210862 for troriluzole oral capsules, submitted by Biohaven, Ltd., for the treatment of spinocerebellar ataxia.",
+   "ticker": "BHVN",
+   "product": "troriluzole (NDA 210862), Biohaven, spinocerebellar ataxia",
+   "page": "/pdufa/BHVN-vyglxia-troriluzole-sca",
+   "read": "2026-12-25"
+  }
+ }
+}
