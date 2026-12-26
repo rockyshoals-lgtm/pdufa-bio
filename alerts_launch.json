@@ -8,9 +8,9 @@
     "5. Set open:true and the details here, merge, and let the rebuild write /alerts, /terms, the /privacy section and the Email me links."
   ],
   "open": false,
-  "operator_legal_name": "",
+  "operator_legal_name": "Odin Catalyst LLC",
   "contact_email": "info@pdufa.bio",
   "postal_address": "",
-  "state": "",
+  "state": "Oregon",
   "launch_date": ""
 }
