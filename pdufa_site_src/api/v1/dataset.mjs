@@ -42365,36 +42365,42 @@ export default [
   "company": "GSK plc",
   "d": "2027-12-31",
   "dp": "year",
-  "name": "velzatinib Phase 3 (GIST) data readout",
+  "name": "velzatinib Phase III second-line GIST trial data",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426009980/a7721d.htm",
   "ua": "2026-11-27T02:56:55Z",
   "_d": {
    "nct_id": null,
-   "indication": "1L or 2L advanced gastrointestinal stromal tumours",
+   "indication": "Second-line advanced or metastatic gastrointestinal stromal tumours",
    "market_cap_usd": null,
    "program": "velzatinib",
-   "trial": "Phase 3 (GIST)",
+   "trial": "Phase III (second-line GIST)",
    "guided_precision": "half",
    "guided_window": "2027-H2",
-   "guided_label": "H2 2027",
-   "guided_form": "press release",
-   "guided_filed": "2026-10-28",
-   "guidance_text": "H2 2027 velzatinib GIST - 1L or 2L therapy for advanced gastrointestinal stromal tumors Phase III data readout",
-   "source_url": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
-   "source": "company guidance (company release)",
+   "guided_label": "in the second half of 2027",
+   "guided_form": "Form 6-K",
+   "guided_filed": "2026-11-19",
+   "guidance_text": "Enrolment in the second-line clinical trial is tracking ahead of schedule, reflecting strong interest in velzatinib from the GIST community, with data expected in the second half of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426009980/a7721d.htm",
+   "source": "company guidance (SEC filing)",
    "readout_described": "data readout",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GSK's Q3 2026 results announcement PDF (28 October 2026) on gsk.com; 'Anticipated pipeline milestones' table (columns Timing | Medicine/vaccine | Trial (indication, presentation) | Event). Row present as stated with Event 'Phase III data readout'. Fixed quote, notes: quote reformatted to…",
    "date_history": [
     {
      "date": "2027-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-10-28)"
+    },
+    {
+     "date": "2027-12-31",
+     "changed": "2026-12-25",
+     "why": "Re-sourced to GSK's Form 6-K of 2026-11-19: “Enrolment in the second-line clinical trial is tracking ahead of schedule, reflecting strong interest in velzatinib from the GIST community, with data expected in the second half of 2027.”. The H2 2027 data are the second-line trial's; the Q3 table's “1L or 2L” is narrowed. Window unchanged."
     }
    ],
-   "ta_basis": "drug/indication named in company source"
+   "ta_basis": "drug/indication named in company source",
+   "date_quote": "Enrolment in the second-line clinical trial is tracking ahead of schedule, reflecting strong interest in velzatinib from the GIST community, with data expected in the second half of 2027."
   }
  },
  {
@@ -43679,7 +43685,7 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43690,11 +43696,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … NME registrational data … 2027 … Atigotatug + nivolumab 1L ES-SCLC (TIGOS)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Atigotatug + nivolumab 1L ES-SCLC (TIGOS)' under the 2027 column of the 'NME registrational data' row with no reported date in parentheses; no half/quarter, so year…",
    "date_history": [
@@ -43703,7 +43709,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: 1L extensive-stage small cell lung cancer"
+   "ta_basis": "indication named in company source: 1L extensive-stage small cell lung cancer",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -43717,7 +43724,7 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43728,11 +43735,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … NME registrational data … 2027 … Golcadomide High-Risk 1L LBCL (GOLSEEK-1)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Golcadomide High-Risk 1L LBCL (GOLSEEK-1)' under the 2027 column of the 'NME registrational data' row with no reported date in parentheses; no half/quarter, so year…",
    "date_history": [
@@ -43741,7 +43748,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: High-risk 1L large B-cell lymphoma"
+   "ta_basis": "indication named in company source: High-risk 1L large B-cell lymphoma",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -43799,7 +43807,7 @@ export default [
   "ta": "Respiratory",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43810,11 +43818,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … LCM pivotal data … 2027 … Admilparant PPF (ALOFT-PPF)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Admilparant PPF (ALOFT-PPF)' under the 2027 column of the 'LCM pivotal data' row with no reported date in parentheses; no half/quarter, so year precision stands.…",
    "date_history": [
@@ -43823,7 +43831,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Progressive pulmonary fibrosis"
+   "ta_basis": "indication named in company source: Progressive pulmonary fibrosis",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -43837,7 +43846,7 @@ export default [
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43848,11 +43857,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … LCM pivotal data … 2027 … Cobenfy AD Psychosis (ADEPT)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Cobenfy AD Psychosis (ADEPT)' under the 2027 column of the 'LCM pivotal data' row with no reported date in parentheses; no half/quarter, so year precision stands.…",
    "date_history": [
@@ -43861,7 +43870,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Psychosis associated with Alzheimer's disease"
+   "ta_basis": "indication named in company source: Psychosis associated with Alzheimer's disease",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -43875,7 +43885,7 @@ export default [
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43886,11 +43896,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … LCM pivotal data … 2027 … Cobenfy Bipolar-I (BALSAM-1 & 2)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Cobenfy Bipolar-I (BALSAM-1 & 2)' under the 2027 column of the 'LCM pivotal data' row with no reported date in parentheses; no half/quarter, so year precision…",
    "date_history": [
@@ -43899,7 +43909,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Bipolar I disorder"
+   "ta_basis": "indication named in company source: Bipolar I disorder",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -43913,7 +43924,7 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43924,11 +43935,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … LCM pivotal data … 2027 … Mezigdomide RRMM (SUCCESSOR-1)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Mezigdomide RRMM (SUCCESSOR-1)' under the 2027 column of the 'LCM pivotal data' row with no reported date in parentheses; no half/quarter, so year precision stands.…",
    "date_history": [
@@ -43937,7 +43948,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Relapsed/refractory multiple myeloma"
+   "ta_basis": "indication named in company source: Relapsed/refractory multiple myeloma",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -43951,7 +43963,7 @@ export default [
   "ta": "Immunology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43962,11 +43974,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … LCM pivotal data … 2027 … Sotyktu Sjogren’s Disease (POETYK SjS-1)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Sotyktu Sjogren’s Disease (POETYK SjS-1)' under the 2027 column of the 'LCM pivotal data' row with no reported date in parentheses; no half/quarter, so year…",
    "date_history": [
@@ -43975,7 +43987,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Sjögren's disease"
+   "ta_basis": "indication named in company source: Sjögren's disease",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -43989,7 +44002,7 @@ export default [
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -44000,11 +44013,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … Key next wave early-stage data … 2027 … Moponetug (anti-MTBR-tau) Alzheimer’s Disease (TargetTau-1)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Moponetug (anti-MTBR-tau) Alzheimer’s Disease (TargetTau-1)' under the 2027 column of the 'Key next wave early-stage data' row with no reported date in parentheses;…",
    "nct_stated": "NCT06268886",
@@ -44014,7 +44027,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Early Alzheimer's disease"
+   "ta_basis": "indication named in company source: Early Alzheimer's disease",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -44028,7 +44042,7 @@ export default [
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -44039,11 +44053,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … Key next wave early-stage data … 2027 … Irafamdastat (FAAH/MAGL) AD Agitation (BALANCE-AAD-1)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Irafamdastat (FAAH/MAGL) AD Agitation (BALANCE-AAD-1)' under the 2027 column of the 'Key next wave early-stage data' row with no reported date in parentheses; no…",
    "date_history": [
@@ -44052,7 +44066,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Alzheimer's disease agitation"
+   "ta_basis": "indication named in company source: Alzheimer's disease agitation",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -44066,7 +44081,7 @@ export default [
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -44077,11 +44092,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … Key next wave early-stage data … 2027 … Irafamdastat (FAAH/MAGL) MS Spasticity (BALANCE-MSS-1)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Irafamdastat (FAAH/MAGL) MS Spasticity (BALANCE-MSS-1)' under the 2027 column of the 'Key next wave early-stage data' row with no reported date in parentheses; no…",
    "date_history": [
@@ -44090,7 +44105,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Multiple sclerosis spasticity"
+   "ta_basis": "indication named in company source: Multiple sclerosis spasticity",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
