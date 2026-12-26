@@ -33,6 +33,13 @@ MONTHS = ["january", "february", "march", "april", "may", "june", "july", "augus
           "november", "december"]
 
 
+def _read(p):
+    try:
+        return io.open(p, encoding="utf-8", errors="replace").read()
+    except OSError:
+        return ""
+
+
 def month_chips(doc, rows, today):
     """The homepage's month browser, from the current month forward.
 
@@ -45,9 +52,16 @@ def month_chips(doc, rows, today):
                    for p in glob.glob(os.path.join(SITE, "calendar", "20[0-9][0-9]", "*", "index.html"))
                    if p.split(os.sep)[-2] in MONTHS)
     cur = (int(today[:4]), int(today[5:7]))
-    cnt = {}
+    cnt, per = {}, {}
     for r in rows:
         if r.get("type") == "PDUFA" and r.get("st") in ("Upcoming", "Awaiting") and str(r.get("d") or "") >= today:
+            # 2026-12-26 (Gemini audit): a goal the sponsor stated only as a month, quarter or half is keyed to the
+            # period's last day (Q1 -> Mar 31), so it was counted in that month's chip but is on no month page: the
+            # 2027 chips summed to 78 beside "67 more already set for 2027". A chip counts the day-dated goals its
+            # month page lists; the period goals get their own line pointing at the year page's list of them.
+            if r.get("dp") not in (None, "", "day"):
+                per[int(r["d"][:4])] = per.get(int(r["d"][:4]), 0) + 1
+                continue
             k = (int(r["d"][:4]), int(r["d"][5:7]))
             cnt[k] = cnt.get(k, 0) + 1
     ahead = [k for k in pages if k >= cur]
@@ -58,15 +72,22 @@ def month_chips(doc, rows, today):
     hubs = "".join(f'<a class="chip" href="/calendar/{y}">All {y} dates</a>'
                    for y in sorted({y for y, _ in ahead if y > cur[0]})
                    if os.path.exists(os.path.join(SITE, "calendar", str(y), "index.html")))
+    per_html = ""
+    per_years = [y for y in sorted(per) if 'id="windows"' in _read(os.path.join(SITE, "calendar", str(y), "index.html"))]
+    if per_years:
+        per_html = ('<div style="margin-top:8px;font-size:12.5px;color:var(--mut2)">Not in the month counts: '
+                    + "; ".join(f'<a href="/calendar/{y}#windows" style="color:var(--mut2)">{per[y]} {y} goal '
+                                f'date{"s" if per[y] != 1 else ""} stated as a period, not a day</a>'
+                                for y in per_years) + "</div>")
     past_html = ""
     if past:
         past_html = ('<div style="margin-top:8px;font-size:12.5px;color:var(--mut2)">Earlier in ' + str(cur[0]) + ': '
                      + " &middot; ".join(f'<a href="/calendar/{y}/{MONTHS[mo - 1]}" style="color:var(--mut2)">'
                                          f'{MONTHS[mo - 1].capitalize()}</a>' for y, mo in past) + "</div>")
     block = (f'<div class="blk"><h2>Upcoming PDUFA dates by month</h2><div class="chips">{html_}{hubs}</div>'
-             f'{past_html}</div>')
+             f'{per_html}{past_html}</div>')
     pat = re.compile(r'<div class="blk"><h2>(?:Browse \d{4} by month|Upcoming PDUFA dates by month)</h2>.*?</div>'
-                     r'(?:<div style="margin-top:8px;font-size:12.5px[^>]*>.*?</div>)?</div>', re.S)
+                     r'(?:<div style="margin-top:8px;font-size:12.5px[^>]*>.*?</div>){0,2}</div>', re.S)
     return pat.sub(lambda _: block, doc, count=1)
 
 
