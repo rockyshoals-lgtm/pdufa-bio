@@ -3024,6 +3024,41 @@
    "was": "UCB's page listed no FDA decision; its 2025 novel approval KYGEVVI was missing.",
    "now": "The FDA approved KYGEVVI (doxecitine and doxribtimine) on November 3, 2025 (NDA 219792) for thymidine kinase 2 deficiency. The decision is at /fda-decision/UCBJY-2025-11-04.",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/SGIOY-2026-06-01",
+   "was": "The page's link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\".",
+   "now": "The link preview describes this page's own decision (XOCOVA). The visible page was correct throughout; the page builder no longer copies that description.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220442Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/UCBJY-2025-11-04",
+   "was": "The page's link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\".",
+   "now": "The link preview describes this page's own decision (KYGEVVI). The visible page was correct throughout; the page builder no longer copies that description.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/ALVO-2026-12-03",
+   "was": "The page's link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\".",
+   "now": "The link preview describes this page's own decision (AVT06 (JYELEI)). The visible page was correct throughout; the page builder no longer copies that description.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/ALVO-2026-12-04",
+   "was": "The page's link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\".",
+   "now": "The link preview describes this page's own decision (AVT05 (GOMOSDI)). The visible page was correct throughout; the page builder no longer copies that description.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761462Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/fda-decision/RDY-2026-12-04",
+   "was": "The page's link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\".",
+   "now": "The link preview describes this page's own decision (AVT03 (SYBDENSI and FIDONCY)). The visible page was correct throughout; the page builder no longer copies that description.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf"
   }
  ],
  "legacy": [
