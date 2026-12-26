@@ -15522,7 +15522,13 @@ export default [
    "indication_quote": "an investigational gene therapy for the treatment of Huntington’s disease submitted under the Accelerated Approval pathway",
    "verified_at": "2026-12-06",
    "market_cap_as_of": "2026-12-25",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "sponsor_caveat": "In its acceptance letter, the FDA stated that they are tentatively planning to discuss this application at an Advisory Committee meeting.",
+   "sponsor_caveat_source": "uniQure release (8-K EX-99.1), November 2, 2026",
+   "sponsor_caveat_url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926120915/tm2628699d1_ex99-1.htm",
+   "sponsor_caveat_date": "2026-11-02",
+   "sponsor_caveat_checked": "2026-12-26",
+   "sponsor_caveat_cal": "uniQure says the FDA is tentatively planning an advisory committee meeting; no date announced"
   }
  },
  {
