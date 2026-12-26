@@ -98,6 +98,11 @@ def drug_map(site):
                 owners.setdefault(href, [])
                 if slug not in owners[href]:
                     owners[href].append(slug)
+    # SAME is filled here, so every caller of block_for (the guard tests too) dedupes the same way main() does
+    SAME.clear()
+    for href, v in owners.items():
+        for s_ in v:
+            SAME.setdefault(s_, set()).add(href)
     return {k: [(s, names[s]) for s in v] for k, v in owners.items()}
 
 
@@ -109,7 +114,7 @@ def _parts(name):
     return (norm(m.group(1)), norm(m.group(2))) if m else (norm(name), "")
 
 
-SAME = {}   # slug -> set of event/decision pages its Catalyst history lists; filled by main()
+SAME = {}   # slug -> set of event/decision pages its Catalyst history lists; filled by drug_map()
 
 
 def one_per_drug(pairs):
@@ -196,10 +201,6 @@ def main():
     a = ap.parse_args()
     owners = drug_map(a.site)
     linked = {s for v in owners.values() for s, _ in v}
-    SAME.clear()
-    for href, v in owners.items():
-        for s_, _ in v:
-            SAME.setdefault(s_, set()).add(href)
     changed = with_block = 0
     for p in sorted(pages(a.site)):
         doc = _read(p)

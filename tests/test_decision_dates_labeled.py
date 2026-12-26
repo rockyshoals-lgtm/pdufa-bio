@@ -139,7 +139,10 @@ def main():
         elif known == bool(ann):
             bad.append(f"home: Recently decided card {slug} " + ("calls the FDA's day 'announced'" if known else
                        "shows its announcement as the FDA's day; no public FDA record holds that day"))
-    if homecards and "first trading day after the decision was made public" not in block:
+    # 2026-12-25: the move sentence is required only when a card prints a move (no closes load while FMP is at its
+    # data limit, and the note then says nothing about a move it does not show)
+    shows_move = bool(re.search(r'<span class="dd">[^<]*· <b style="color:[^"]*">[+-]?\d+%</b>', block))
+    if homecards and shows_move and "first trading day after the decision was made public" not in block:
         bad.append("home: Recently decided cards do not say how the move is measured")
     # 5. ticker hubs: each "FDA decision history" row leads with the FDA's action day
     hubrows = 0
