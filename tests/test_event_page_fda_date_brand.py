@@ -16,6 +16,8 @@ import json
 import os
 import re
 import sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from decided_title import is_decided_title  # noqa: E402
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(HERE, "pdufa_site_src")
@@ -43,7 +45,7 @@ def main():
         doc = io.open(p, encoding="utf-8", errors="replace").read()
         m = re.search(r"<title>(.*?)</title>", doc, re.S)
         title = html.unescape(m.group(1)) if m else ""
-        if "FDA decision:" not in title:
+        if not is_decided_title(title):
             continue                     # pages not (yet) in decided form are another guard's job
         n += 1
         if fad != dcd and pretty(dcd) in title and pretty(fad) not in title:

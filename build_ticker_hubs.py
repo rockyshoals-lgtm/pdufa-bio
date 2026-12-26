@@ -71,7 +71,8 @@ def _page_decided(slug):
     try:
         with open(os.path.join(SITE, 'pdufa', slug, 'index.html'), encoding='utf-8', errors='replace') as f:
             m = re.search(r'<title>([^<]*)', f.read())
-        return bool(m) and ' FDA decision: ' in m.group(1)
+        from decided_title import is_decided_title   # both decided title forms (answer_first_decided_titles.py)
+        return bool(m) and is_decided_title(m.group(1))
     except OSError:
         return False
 
