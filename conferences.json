@@ -2089,6 +2089,17 @@
    "verified_on": "2026-12-01"
   },
   {
+   "code": "ASH",
+   "name": "American Society of Hematology Annual Meeting",
+   "start": "2027-12-04",
+   "end": "2027-12-07",
+   "city": "San Diego, US",
+   "focus": "Haematology",
+   "source": "https://www.hematology.org/meetings/annual-meeting",
+   "verified_on": "2026-12-25",
+   "quote": "The 69th ASH Annual Meeting and Exposition will be held December 4-7, 2027, in San Diego, California."
+  },
+  {
    "code": "CTAD",
    "name": "Clinical Trials on Alzheimer's Disease",
    "start": "2027-12-07",

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""apply_1226d_readout_fixes.py -- three 2027 readout rows brought to the company's newest statement.
+"""apply_1226d_readout_fixes.py -- two 2027 readout rows brought to the company's newest statement, one noted.
 
 OMW 2026-12-26 (UTC), red team of the 413 company-guided readouts due April to December 2027, nearest first. The first
 180 rows were re-read at their cited sources by independent readers and searched for newer company statements: 177
@@ -7,8 +7,8 @@ hold. These three did not, and each was then read again here at the newer source
 
   ZBIO  readout_zbio_2027-12-31  ZB021 proof-of-concept data "anticipated in 2027" (Zenas Q3 release, Nov 5, 2026). Zenas's
         newer release of Nov 30, 2026 (8-K EX-99.1) plans to *initiate* the Phase 2a proof-of-concept trial in psoriatic
-        arthritis "in mid-2027" and gives no data timing. No current company statement supports 2027 data: removed,
-        with a /corrections entry.
+        arthritis "in mid-2027" and says nothing about data timing; it does not withdraw the Nov 5 statement. Red team
+        (upkeep, PR 984): kept, as PR 985 keeps Sana's SC451. The row now carries a note naming the newer release.
   ALGS  readout_algs_2027-09-30  B-SUPREME topline: the row said "late Q3 2027" (Nov 6, 2026 8-K). Aligos's newer release
         of Dec 9, 2026 (GlobeNewswire, 16:05 ET) says "topline data, which are expected in Q3 2027". Same quarter; the
         label and source now follow the newer release.
@@ -38,16 +38,15 @@ ALGS_URL = ("https://www.globenewswire.com/news-release/2026/12/09/3418712/0/en/
 HRMY_URL = ("https://ir.harmonybiosciences.com/news-releases/news-release-details/harmony-biosciences-announces-"
             "clinically-meaningful-durable-18")
 
-RETIRE = {
-    "readout_zbio_2027-12-31": {
-        "page": "/ticker/ZBIO",
-        "was": ("Zenas BioPharma's ZB021 proof-of-concept trial in psoriatic arthritis was listed as an upcoming readout "
-                "with data in 2027, from Zenas's November 5, 2026 release."),
-        "now": ("Removed. Zenas's newer release of November 30, 2026 says it plans to initiate the Phase 2a "
-                "proof-of-concept trial \u201cin mid-2027\u201d and gives no date for its data, so no current company "
-                "statement supports a 2027 readout."),
-        "src": ZBIO_URL},
+RETIRE = {}
+NOTES = {
+    "readout_zbio_2027-12-31": (
+        "Zenas's newer release of November 30, 2026 (8-K EX-99.1) says it plans to initiate the Phase 2a "
+        "proof-of-concept trial in psoriatic arthritis \u201cin mid-2027\u201d and gives no timing for its data. "
+        "The November 5, 2026 statement that data are \u201canticipated in 2027\u201d is the company's latest word "
+        "on data timing and has not been withdrawn."),
 }
+NOTE_URL = {"readout_zbio_2027-12-31": ZBIO_URL}
 EDITS = {
     "readout_algs_2027-09-30": {
         "fields": {"guided_label": "Q3 2027", "guided_form": "press release", "guided_filed": "2026-12-09",
@@ -102,6 +101,13 @@ def main():
             n += 1
             print(f"  ~ {rid}: {e['fields']['guided_label']}")
         corrs.append(e["corr"])
+    for rid, note in NOTES.items():
+        d = by[rid]["_d"]
+        if d.get("source_note") != note:
+            d["source_note"] = note
+            d["newer_source_url"] = NOTE_URL[rid]
+            n += 1
+            print(f"  ~ {rid}: note on the newer release")
     gone = [rid for rid in RETIRE if rid in by]
     for rid in gone:
         print(f"  - {rid}: removed")

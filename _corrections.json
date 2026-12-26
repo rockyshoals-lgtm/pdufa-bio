@@ -3096,11 +3096,11 @@
    "source": "https://www.prnewswire.com/news-releases/biomarins-pombiliti-cipaglucosidase-alfa-atga--opfolda-miglustat-receive-us-food-and-drug-administration-approval-to-expand-treatment-to-adolescents-12-years-of-age-and-older-with-late-onset-pompe-disease-302964904.html"
   },
   {
-   "date": "2026-12-25",
-   "page": "/ticker/ZBIO",
-   "was": "Zenas BioPharma's ZB021 proof-of-concept trial in psoriatic arthritis was listed as an upcoming readout with data in 2027, from Zenas's November 5, 2026 release.",
-   "now": "Removed. Zenas's newer release of November 30, 2026 says it plans to initiate the Phase 2a proof-of-concept trial “in mid-2027” and gives no date for its data, so no current company statement supports a 2027 readout.",
-   "source": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132850/tm2630913d1_ex99-1.htm"
+   "page": "/ticker/GSK",
+   "was": "GSK's velzatinib Phase III data in the second half of 2027 were listed for first- or second-line GIST, from GSK's Q3 2026 results table.",
+   "now": "GSK's Form 6-K of November 19, 2026 ties the second-half 2027 data to the second-line trial and gives no timing for the first-line trial. The row now names the second-line trial.",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426009980/a7721d.htm",
+   "date": "2026-12-25"
   },
   {
    "date": "2026-12-25",

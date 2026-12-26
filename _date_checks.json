@@ -1090,11 +1090,12 @@
    "note": "Q3 release highlights: 'ZB021 (oral IL-17AA/AF inhibitor) dosing ongoing in Phase 1 trial; initial clinical data expected in Q4 2026'. No ZB021 data release through 2026-11-17."
   },
   "readout_zbio_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/05/3396247/0/en/zenas-biopharma-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Q3 release: '... proof-of-concept trial (POC) to evaluate clinical activity and safety with data anticipated in 2027'. Nothing newer."
+   "source": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132850/tm2630913d1_ex99-1.htm",
+   "by": "manual",
+   "note": "Re-read 2026-12-26: Zenas Nov 30, 2026 8-K EX-99.1 plans to initiate the Phase 2a POC trial in psoriatic arthritis in mid-2027 and gives no data timing; it does not withdraw the Nov 5, 2026 release's 'data anticipated in 2027', which stays the row's source. Row carries a note on the Nov 30 release.",
+   "sig": "0903f896f3d4a1ea"
   },
   "readout_bolt_2027-06-30": {
    "checked": "2026-12-24",
@@ -6798,12 +6799,12 @@
    "sig": "bc1a916307ccd1f5"
   },
   "readout_gsk_2027-12-31-velzatinib": {
-   "checked": "2026-12-24",
-   "verdict": "CONFIRMED",
-   "source": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
+   "checked": "2026-12-25",
+   "verdict": "FIXED",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426009980/a7721d.htm",
    "by": "manual",
-   "note": "row source re-read Dec 24, 2026; no newer company timing found",
-   "sig": "3e2f5f1280ed478b"
+   "note": "Re-sourced to GSK 6-K Nov 19, 2026: second-line trial data in H2 2027.",
+   "sig": "9cef403f4406dab4"
   },
   "readout_gsk_2027-12-31-cabotegrav": {
    "checked": "2026-12-24",
@@ -7065,20 +7066,20 @@
    "sig": "cdd993416d95e27e"
   },
   "readout_bmy_2027-12-31": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
-   "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+   "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
    "by": "manual",
-   "note": "Re-checked Dec 24, 2026 against BMS's Dec 14, 2026 release (Update on Phase 3 LIBREXIA Stroke Trial): it names only milvexian, the LIBREXIA trials and the apixaban comparator, nothing on this program; no BMS release from Nov 6 to Dec 17, 2026 gives new timing for it, so the row stands on its own source",
-   "sig": "4f6668ad9e3f1bce"
+   "note": "BMS Q3 2026 deck (SEC copy) lists this program under 2027 data; no newer BMS statement moves it.",
+   "sig": "e99f41b9bc5f69ce"
   },
   "readout_bmy_2027-12-31-golcadomid": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
-   "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+   "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
    "by": "manual",
-   "note": "Re-checked Dec 24, 2026 against BMS's Dec 14, 2026 release (Update on Phase 3 LIBREXIA Stroke Trial): it names only milvexian, the LIBREXIA trials and the apixaban comparator, nothing on this program; no BMS release from Nov 6 to Dec 17, 2026 gives new timing for it, so the row stands on its own source",
-   "sig": "8cda768a6911a736"
+   "note": "BMS Q3 2026 deck (SEC copy) lists this program under 2027 data; no newer BMS statement moves it.",
+   "sig": "f21b11a85af28367"
   },
   "readout_bmy_2027-12-31-milvexian": {
    "checked": "2026-12-24",
@@ -7089,68 +7090,68 @@
    "sig": "070cb0a7c95d0466"
   },
   "readout_bmy_2027-12-31-admilparan": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
-   "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+   "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
    "by": "manual",
-   "note": "Re-checked Dec 24, 2026 against BMS's Dec 14, 2026 release (Update on Phase 3 LIBREXIA Stroke Trial): it names only milvexian, the LIBREXIA trials and the apixaban comparator, nothing on this program; no BMS release from Nov 6 to Dec 17, 2026 gives new timing for it, so the row stands on its own source",
-   "sig": "88e5012dac73648c"
+   "note": "BMS Q3 2026 deck (SEC copy) lists this program under 2027 data; no newer BMS statement moves it.",
+   "sig": "090474ec6150aac5"
   },
   "readout_bmy_2027-12-31-xanomeline": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
-   "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+   "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
    "by": "manual",
-   "note": "Re-checked Dec 24, 2026 against BMS's Dec 14, 2026 release (Update on Phase 3 LIBREXIA Stroke Trial): it names only milvexian, the LIBREXIA trials and the apixaban comparator, nothing on this program; no BMS release from Nov 6 to Dec 17, 2026 gives new timing for it, so the row stands on its own source",
-   "sig": "1b3e4b4b1ae68ccb"
+   "note": "BMS Q3 2026 deck (SEC copy) lists this program under 2027 data; no newer BMS statement moves it.",
+   "sig": "59487aa5832ed979"
   },
   "readout_bmy_2027-12-31-xanomeline-2": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
-   "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+   "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
    "by": "manual",
-   "note": "Re-checked Dec 24, 2026 against BMS's Dec 14, 2026 release (Update on Phase 3 LIBREXIA Stroke Trial): it names only milvexian, the LIBREXIA trials and the apixaban comparator, nothing on this program; no BMS release from Nov 6 to Dec 17, 2026 gives new timing for it, so the row stands on its own source",
-   "sig": "58daf9196fe9c3c2"
+   "note": "BMS Q3 2026 deck (SEC copy) lists this program under 2027 data; no newer BMS statement moves it.",
+   "sig": "8f09185804eb7c90"
   },
   "readout_bmy_2027-12-31-mezigdomid": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
-   "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+   "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
    "by": "manual",
-   "note": "Re-checked Dec 24, 2026 against BMS's Dec 14, 2026 release (Update on Phase 3 LIBREXIA Stroke Trial): it names only milvexian, the LIBREXIA trials and the apixaban comparator, nothing on this program; no BMS release from Nov 6 to Dec 17, 2026 gives new timing for it, so the row stands on its own source",
-   "sig": "bf964959216ab980"
+   "note": "BMS Q3 2026 deck (SEC copy) lists this program under 2027 data; no newer BMS statement moves it.",
+   "sig": "5036eab8c8151406"
   },
   "readout_bmy_2027-12-31-deucravaci": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
-   "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+   "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
    "by": "manual",
-   "note": "Re-checked Dec 24, 2026 against BMS's Dec 14, 2026 release (Update on Phase 3 LIBREXIA Stroke Trial): it names only milvexian, the LIBREXIA trials and the apixaban comparator, nothing on this program; no BMS release from Nov 6 to Dec 17, 2026 gives new timing for it, so the row stands on its own source",
-   "sig": "d51c55178a1f26e8"
+   "note": "BMS Q3 2026 deck (SEC copy) lists this program under 2027 data; no newer BMS statement moves it.",
+   "sig": "4afbaa027c848abd"
   },
   "readout_bmy_2027-12-31-moponetug": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
-   "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+   "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
    "by": "manual",
-   "note": "Re-checked Dec 24, 2026 against BMS's Dec 14, 2026 release (Update on Phase 3 LIBREXIA Stroke Trial): it names only milvexian, the LIBREXIA trials and the apixaban comparator, nothing on this program; no BMS release from Nov 6 to Dec 17, 2026 gives new timing for it, so the row stands on its own source",
-   "sig": "5a2c713404ccd4f5"
+   "note": "BMS Q3 2026 deck (SEC copy) lists this program under 2027 data; no newer BMS statement moves it.",
+   "sig": "c4d1714092abd0e9"
   },
   "readout_bmy_2027-12-31-irafamdast": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
-   "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+   "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
    "by": "manual",
-   "note": "Re-checked Dec 24, 2026 against BMS's Dec 14, 2026 release (Update on Phase 3 LIBREXIA Stroke Trial): it names only milvexian, the LIBREXIA trials and the apixaban comparator, nothing on this program; no BMS release from Nov 6 to Dec 17, 2026 gives new timing for it, so the row stands on its own source",
-   "sig": "866d2b80423ceee8"
+   "note": "BMS Q3 2026 deck (SEC copy) lists this program under 2027 data; no newer BMS statement moves it.",
+   "sig": "be2ffd757a81b638"
   },
   "readout_bmy_2027-12-31-irafamdast-2": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
-   "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+   "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
    "by": "manual",
-   "note": "Re-checked Dec 24, 2026 against BMS's Dec 14, 2026 release (Update on Phase 3 LIBREXIA Stroke Trial): it names only milvexian, the LIBREXIA trials and the apixaban comparator, nothing on this program; no BMS release from Nov 6 to Dec 17, 2026 gives new timing for it, so the row stands on its own source",
-   "sig": "ff85d371eb9cd371"
+   "note": "BMS Q3 2026 deck (SEC copy) lists this program under 2027 data; no newer BMS statement moves it.",
+   "sig": "7b6a38c44e06adc7"
   },
   "readout_bmy_2028-12-31": {
    "checked": "2026-12-24",
