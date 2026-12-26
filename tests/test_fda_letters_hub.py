@@ -42,6 +42,12 @@ def main():
         mm = re.match(r"([A-Z]{1,6})-(\d{4}-\d{2}-\d{2})$", slug)
         if mm and e.get("date") and e.get("source_url") and os.path.exists(os.path.join(SITE, "fda-decision", slug, "index.html")):
             acts.add((e.get("record") or e["source_url"], e["date"]))
+    # 2026-12-25: second decisions on a decision day (_same_day_decisions.json, kept out of the dataset) are FDA actions
+    # the hub lists too (build_fda_letters_hub.py)
+    sp = os.path.join(HERE, "_same_day_decisions.json")
+    for e in (json.load(io.open(sp, encoding="utf-8")).get("entries", []) if os.path.exists(sp) else []):
+        if e.get("letter") and e.get("fda_action_date") and re.match(r"https://(www\.)?[a-z.]*fda\.gov/", e["letter"]):
+            acts.add((e.get("fda_action_record") or e["letter"], e["fda_action_date"]))
     fails = []
     if stated != len(trs):
         fails.append(f"h1 states {stated}, table lists {len(trs)}")

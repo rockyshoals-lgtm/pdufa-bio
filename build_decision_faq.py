@@ -117,7 +117,10 @@ def main():
         # 2026-11-18 (change 10 red team): the 13F block's sec.gov links and the page's public-commit link counted as
         # a citation, so 20 pages that cite nothing (ABBV-2026-05-27) answered "The primary source is linked on this
         # page". Only links outside our own blocks count, and a page that no longer qualifies loses its old FAQ.
-        body = re.sub(r"<!--(DFAQ|F13|FIRSTREC|VERIFIED):BEGIN-->.*?<!--\1:END-->", "", doc, flags=re.S)
+        # 2026-12-25: the SAMEDAY block (a second FDA decision that day, inject_same_day_decisions.py) cites another
+        # drug's letter and release; it must not count as this page's own source or change its company answer.
+        body = re.sub(r"<!--(DFAQ|F13|FIRSTREC|VERIFIED|SAMEDAY):BEGIN-->.*?<!--\1:END-->", "", doc, flags=re.S)
+        own = re.sub(r"<!--SAMEDAY:BEGIN-->.*?<!--SAMEDAY:END-->", "", doc, flags=re.S)
         if ("price-only" in low or "outcome unverified" in low or "outcome shown is inferred" in low
                 or not re.search(r'href="https?://(?!www\.pdufa\.bio|github\.com/rockyshoals-lgtm/)', body)):
             skipped += 1
@@ -201,11 +204,11 @@ def main():
                           if (tk, date) in announced or not fd else
                           f"The FDA decision came on {pretty(fd)}; ")
                        + ("the company did not announce it that day; the FDA's own letter is linked on this page."
-                          if re.search(r"did not announce (?:the|this) letter on its date", doc)
+                          if re.search(r"did not announce (?:the|this) letter on its date", own)
                           else "the company's own announcement is linked on this page."
-                          if re.search(r'href="https?://(?!www\.pdufa\.bio|[a-z.]*fda\.gov|www\.sec\.gov|clinicaltrials\.gov)[^"]+"[^>]*>[^<]*(?:announce|release|Lilly|AbbVie|Roche|Mirum|Incyte)', doc, re.I)
+                          if re.search(r'href="https?://(?!www\.pdufa\.bio|[a-z.]*fda\.gov|www\.sec\.gov|clinicaltrials\.gov)[^"]+"[^>]*>[^<]*(?:announce|release|Lilly|AbbVie|Roche|Mirum|Incyte)', own, re.I)
                           else "the FDA's own record of the decision is linked on this page."
-                          if re.search(r'href="https?://[a-z.]*fda\.gov/', doc)
+                          if re.search(r'href="https?://[a-z.]*fda\.gov/', own)
                           else "the primary source is linked on this page.")))
         elif im and __import__("drug_names").clean_indication(html.unescape(im.group(1))):
             ind = __import__("drug_names").clean_indication(html.unescape(im.group(1)))

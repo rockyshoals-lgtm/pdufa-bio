@@ -81,6 +81,22 @@ def main():
         ent.setdefault("cos", {})[tk] = str(r.get("company") or "")
         if has_page:
             ent["pages"].append((tk, page))
+    # 2026-12-25 (OMW): second decisions on a company's decision day (_same_day_decisions.json, kept out of the
+    # dataset): one FDA action each, linked to its block on the day's page.
+    _sp = os.path.join(HERE, "_same_day_decisions.json")
+    for e in (json.load(io.open(_sp, encoding="utf-8")).get("entries", []) if os.path.exists(_sp) else []):
+        if not (e.get("letter") and e.get("fda_action_date")):
+            continue
+        key = (e.get("fda_action_record") or e["letter"], e["fda_action_date"])
+        ent = by_action.setdefault(key, {"date": e["fda_action_date"], "url": e["letter"],
+                                         "record": e.get("fda_action_record") or "",
+                                         "kind": kind_of(e["letter"], e.get("fda_action_record")),
+                                         "drug": _cdn(str(e.get("name") or "")), "company": str(e.get("company") or ""),
+                                         "tickers": [], "pages": [], "announced": "", "oc": e.get("oc")})
+        ent["tickers"].append(e["t"])
+        ent.setdefault("cos", {})[e["t"]] = str(e.get("company") or "")
+        if os.path.exists(os.path.join(SITE, "fda-decision", e["page"], "index.html")):
+            ent["pages"].append((e["t"], f"/fda-decision/{e['page']}#{e['anchor']}"))
     # Audit 2026-10-03 (2.1 / 3.1): archive decision pages with no API row, dated by Drugs@FDA through
     # sync_archive_fda_dates.py (one unambiguous decision-class approval 0-4 days before the
     # announcement). Same key (record, date), so a record already held through a row is not repeated.
