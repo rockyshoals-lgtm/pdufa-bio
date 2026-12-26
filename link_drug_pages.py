@@ -98,7 +98,49 @@ def drug_map(site):
                 owners.setdefault(href, [])
                 if slug not in owners[href]:
                     owners[href].append(slug)
+    # SAME is filled here, so every caller of block_for (the guard tests too) dedupes the same way main() does
+    SAME.clear()
+    for href, v in owners.items():
+        for s_ in v:
+            SAME.setdefault(s_, set()).add(href)
     return {k: [(s, names[s]) for s in v] for k, v in owners.items()}
+
+
+def _parts(name):
+    """('enspryng', 'satralizumab') from "Enspryng (satralizumab-mwge)": the name and its bracketed second name, lower
+    case, without a biologic's four-letter suffix."""
+    m = re.match(r"\s*([^()]+?)\s*(?:\(([^()]+)\))?\s*$", name)
+    norm = lambda x: re.sub(r"-[a-z]{4}$", "", (x or "").strip().lower())  # noqa: E731
+    return (norm(m.group(1)), norm(m.group(2))) if m else (norm(name), "")
+
+
+SAME = {}   # slug -> set of event/decision pages its Catalyst history lists; filled by drug_map()
+
+
+def one_per_drug(pairs):
+    """2026-12-25 (outside audit, Day 20): a brand page and its generic page ("Enspryng (satralizumab-mwge)" and
+    "satralizumab (Enspryng)", "Yeztugo (lenacapavir)" and "lenacapavir") list the same decisions, so the home page
+    footer linked three drugs twice and counted 11. Two pages are one drug only when one's name is the other's
+    bracketed name (or both share a first name) AND their Catalyst histories list exactly the same pages; then the
+    brand page stays. Different products that share an ingredient (Wegovy and Rybelsus, Islatravir/lenacapavir and
+    Yeztugo, VYVGART and VYVGART Hytrulo) are not one drug and both stay."""
+    out = []
+    for s, n in pairs:
+        a1, a2 = _parts(n)
+        hit = None
+        for i, (_s, _n) in enumerate(out):
+            b1, b2 = _parts(_n)
+            named = a1 == b1 or (a2 and a2 == b1) or (b2 and b2 == a1)
+            if named and SAME.get(s) is not None and SAME.get(s) == SAME.get(_s):
+                hit = i
+                break
+        if hit is None:
+            out.append((s, n))
+            continue
+        rank = lambda nm: (nm[:1].isupper(), "(" in nm)  # noqa: E731
+        if rank(n) > rank(out[hit][1]):
+            out[hit] = (s, n)
+    return out
 
 
 def block_for(path, doc, owners):
@@ -108,7 +150,7 @@ def block_for(path, doc, owners):
     if not mine and path.startswith("/pdufa/"):
         m = DECBAN.search(doc)
         mine = owners.get(m.group(1)) if m else None
-    own = [d for d in (mine or []) if d[0] not in have]
+    own = one_per_drug([d for d in (mine or []) if d[0] not in have])
     if own:
         links = " &middot; ".join(f'<a href="/drug/{s}">{html.escape(n)}</a>' for s, n in own)
         word = "Drug page" if len(own) == 1 else "Drug pages"
@@ -119,6 +161,7 @@ def block_for(path, doc, owners):
             if s not in seen:
                 seen.add(s)
                 out.append((s, n))
+    out = one_per_drug(out)
     if not out:
         return ""
     links = " &middot; ".join(f'<a href="/drug/{s}">{html.escape(n)}</a>' for s, n in out)

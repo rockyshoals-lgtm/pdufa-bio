@@ -552,14 +552,18 @@ def _md(iso):
     return f"{x.strftime('%b')} {x.day}"
 
 
-DECIDED_NOTE = ('<p class="decn" style="margin:8px 0 0;font-size:11.5px;line-height:1.45;color:var(--mut2,#94a9c9)">'
-                "Dates are the FDA's action day; a date marked announced has no public FDA record of its own. The move "
-                "is the close on the first trading day after the decision was made public (the same day if it came "
-                "before the close), against the close before it.</p>")
+# 2026-12-25 (outside audit, Day 20): with no closes loaded (FMP at its data limit) no card shows a move, yet the note
+# still explained "the move". The move sentence now appears only when at least one card prints a move.
+DECIDED_NOTE_HEAD = ('<p class="decn" style="margin:8px 0 0;font-size:11.5px;line-height:1.45;color:var(--mut2,#94a9c9)">'
+                     "Dates are the FDA's action day; a date marked announced has no public FDA record of its own.")
+DECIDED_NOTE_MOVE = (" The move is the close on the first trading day after the decision was made public (the same day if "
+                     "it came before the close), against the close before it.")
+DECIDED_NOTE = DECIDED_NOTE_HEAD + DECIDED_NOTE_MOVE + "</p>"
 
 
 def render_decided(decs, key):
     cards = []
+    any_move = False
     acts = {(tk, date): fda_day(tk, date) for tk, date, _o, _d in decs}
     for tk, date, outcome, _drug in sorted(decs, key=lambda r: (acts[(r[0], r[1])][0], r[1]), reverse=True):
         cls = "dec ap" if outcome == "ap" else "dec cr"   # CSS styles CRL cards via .dec.cr
@@ -579,6 +583,7 @@ def render_decided(decs, key):
             r = round(move)
             mc = "#46d17f" if r > 0 else ("#ff7a72" if r < 0 else "#94a9c9")
             mv = f' · <b style="color:{mc}">{"+" if r > 0 else ""}{r}%</b>'
+            any_move = True
             why += f"; move {'+' if r > 0 else ''}{r}% on {_md(rday)}, close against the previous close"
         shown = act if known else f"{date} announced"
         nm = drug_shown(tk, date)
@@ -586,7 +591,8 @@ def render_decided(decs, key):
         cards.append(
             f'<a class="{cls}" href="/fda-decision/{tk}-{date}" title="{esc(why)}"><span class="di">{icon}</span>'
             f'<span class="dt">{esc(tk)}</span>{dn}{spk}<span class="dd">{shown} · {word}{mv}</span></a>')
-    return "".join(cards) + (DECIDED_NOTE if cards else "")
+    note = DECIDED_NOTE_HEAD + (DECIDED_NOTE_MOVE if any_move else "") + "</p>"
+    return "".join(cards) + (note if cards else "")
 
 
 def _ua_eastern_date(ua):
