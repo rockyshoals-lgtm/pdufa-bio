@@ -55264,5 +55264,1024 @@ export default [
    "runup_summary": null,
    "runup_note": "No run-up record: no usable daily closes around the decision"
   }
+ },
+ {
+  "id": "readout_lrmr_2027-03-31-nomlabofusp-ole",
+  "t": "LRMR",
+  "company": "Larimar Therapeutics, Inc.",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "name": "nomlabofusp open label study safety update",
+  "type": "Readout",
+  "ta": "Neurology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/16/3403379/0/en/larimar-therapeutics-reports-third-quarter-2026-financial-and-business-update.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Friedreich's ataxia",
+   "market_cap_usd": null,
+   "program": "nomlabofusp",
+   "trial": "Open label study",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q1",
+   "guided_label": "Q1 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-16",
+   "guidance_text": "Open Label Study Safety Update: Q1 2027",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/16/3403379/0/en/larimar-therapeutics-reports-third-quarter-2026-financial-and-business-update.html",
+   "source": "company guidance (company release)",
+   "readout_described": "safety update",
+   "date_quote": "Open Label Study Safety Update: Q1 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-16)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Friedreich's ataxia"
+  },
+  "dm": "2027-03"
+ },
+ {
+  "id": "readout_mltx_2027-03-31-izar2-wk16",
+  "t": "MLTX",
+  "company": "MoonLake Immunotherapeutics",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "name": "sonelokimab Phase 3 IZAR-2 Week 16 topline (psoriatic arthritis)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Psoriatic arthritis",
+   "market_cap_usd": null,
+   "program": "sonelokimab",
+   "trial": "IZAR-2 (Phase 3)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q1",
+   "guided_label": "in Q1 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Expected to announce Week 16 topline results in Q1 2027",
+   "source_url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "source": "company guidance (company release)",
+   "readout_described": "Week 16 topline results",
+   "date_quote": "Expected to announce Week 16 topline results in Q1 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-15)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Psoriatic arthritis"
+  },
+  "dm": "2027-03"
+ },
+ {
+  "id": "readout_mltx_2027-06-30-izar1-wk52",
+  "t": "MLTX",
+  "company": "MoonLake Immunotherapeutics",
+  "d": "2027-06-30",
+  "dp": "quarter",
+  "name": "sonelokimab Phase 3 IZAR-1 Week 52 topline (psoriatic arthritis)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Psoriatic arthritis",
+   "market_cap_usd": null,
+   "program": "sonelokimab",
+   "trial": "IZAR-1 (Phase 3)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q2",
+   "guided_label": "in Q2 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Expected to announce Week 52 topline results in Q2 2027",
+   "source_url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "source": "company guidance (company release)",
+   "readout_described": "Week 52 topline results",
+   "date_quote": "Expected to announce Week 52 topline results in Q2 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-15)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Psoriatic arthritis"
+  },
+  "dm": "2027-06"
+ },
+ {
+  "id": "readout_mltx_2027-12-31-izar2-wk52",
+  "t": "MLTX",
+  "company": "MoonLake Immunotherapeutics",
+  "d": "2027-12-31",
+  "dp": "quarter",
+  "name": "sonelokimab Phase 3 IZAR-2 Week 52 topline (psoriatic arthritis)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Psoriatic arthritis",
+   "market_cap_usd": null,
+   "program": "sonelokimab",
+   "trial": "IZAR-2 (Phase 3)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q4",
+   "guided_label": "in Q4 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Expected to announce Week 52 topline results in Q4 2027",
+   "source_url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "source": "company guidance (company release)",
+   "readout_described": "Week 52 topline results",
+   "date_quote": "Expected to announce Week 52 topline results in Q4 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-15)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Psoriatic arthritis"
+  },
+  "dm": "2027-12"
+ },
+ {
+  "id": "readout_mltx_2027-12-31-polaris",
+  "t": "MLTX",
+  "company": "MoonLake Immunotherapeutics",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "sonelokimab Phase 2 P-OLARIS results",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Psoriatic arthritis",
+   "market_cap_usd": null,
+   "program": "sonelokimab",
+   "trial": "P-OLARIS (Phase 2)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in early 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Expected to announce results from the P-OLARIS trial in early 2027",
+   "source_url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "source": "company guidance (company release)",
+   "readout_described": "results",
+   "date_quote": "Expected to announce results from the P-OLARIS trial in early 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-15)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Psoriatic arthritis"
+  }
+ },
+ {
+  "id": "readout_mltx_2027-12-31-vela-ole",
+  "t": "MLTX",
+  "company": "MoonLake Immunotherapeutics",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "sonelokimab VELA open-label extension 1-year data (hidradenitis suppurativa)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Hidradenitis suppurativa",
+   "market_cap_usd": null,
+   "program": "sonelokimab",
+   "trial": "VELA open-label extension (Phase 3)",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "in H2 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Expected presentation of 1-year VELA open-label extension (OLE) data in H2 2027",
+   "source_url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "source": "company guidance (company release)",
+   "readout_described": "1-year open-label extension data (presentation)",
+   "date_quote": "Expected presentation of 1-year VELA open-label extension (OLE) data in H2 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-15)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Hidradenitis suppurativa"
+  }
+ },
+ {
+  "id": "readout_tgtx_2027-03-31-subq-briumvi",
+  "t": "TGTX",
+  "company": "TG Therapeutics, Inc.",
+  "d": "2027-03-31",
+  "dp": "year",
+  "name": "subcutaneous BRIUMVI Phase 3 topline",
+  "type": "Readout",
+  "ta": "Neurology",
+  "cap": "Mid",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1001316/000162828026071870/q3-26earningsprxexx991.htm",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsing multiple sclerosis",
+   "market_cap_usd": null,
+   "program": "BRIUMVI (ublituximab), subcutaneous",
+   "trial": "Phase 3",
+   "guided_precision": "window",
+   "guided_window": "2026-12-01..2027-03-31",
+   "guided_label": "by year-end 2026 or early 2027",
+   "guided_form": "8-K exhibit 99.1",
+   "guided_filed": "2026-11-09",
+   "guidance_text": "Top-line Phase 3 data are expected by year-end 2026 or early 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001316/000162828026071870/q3-26earningsprxexx991.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline Phase 3 data",
+   "date_quote": "Top-line Phase 3 data are expected by year-end 2026 or early 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-25 from the company's own statement (8-K exhibit 99.1 2026-11-09)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Relapsing multiple sclerosis"
+  }
+ },
+ {
+  "id": "readout_labt_2027-03-31-nu3",
+  "t": "LABT",
+  "company": "Lakewood-Amedex Biotherapeutics Inc.",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "name": "Nu-3 topical gel Phase 2a topline",
+  "type": "Readout",
+  "ta": "Infectious Disease",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/lakewood-amedex-biotherapeutics-announces-first-patient-dosed-in-phase-2a-clinical-trial-of-nu-3-for-infected-diabetic-foot-ulcers-302888387.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Mildly infected diabetic foot ulcers",
+   "market_cap_usd": null,
+   "program": "Nu-3",
+   "trial": "Phase 2a dose-finding study",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q1",
+   "guided_label": "in the first quarter of 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-09-24",
+   "guidance_text": "Topline data from the Phase 2a study are expected in the first quarter of 2027.",
+   "source_url": "https://www.prnewswire.com/news-releases/lakewood-amedex-biotherapeutics-announces-first-patient-dosed-in-phase-2a-clinical-trial-of-nu-3-for-infected-diabetic-foot-ulcers-302888387.html",
+   "source": "company guidance (company release)",
+   "readout_described": "topline data",
+   "date_quote": "Topline data from the Phase 2a study are expected in the first quarter of 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-09-24)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Mildly infected diabetic foot ulcers"
+  },
+  "dm": "2027-03"
+ },
+ {
+  "id": "readout_igc_2027-01-31-calma",
+  "t": "IGC",
+  "company": "IGC Pharma, Inc.",
+  "d": "2027-01-31",
+  "dp": "year",
+  "name": "IGC-AD1 Phase 2 CALMA topline (agitation in Alzheimer's dementia)",
+  "type": "Readout",
+  "ta": "Neurology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.accessnewswire.com/newsroom/en/biotechnology/igc-pharma-completes-dosing-in-phase-2-calma-trial-of-igc-ad1-for-agitation-in-alzhei-1253231",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Agitation in Alzheimer's dementia",
+   "market_cap_usd": null,
+   "program": "IGC-AD1",
+   "trial": "CALMA (Phase 2)",
+   "guided_precision": "window",
+   "guided_window": "2026-12-01..2027-01-31",
+   "guided_label": "during the December 2026/January 2027 timeframe",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-18",
+   "guidance_text": "The Company anticipates reporting topline results during the December 2026/January 2027 timeframe, subject to clinical trial and data-management uncertainties.",
+   "source_url": "https://www.accessnewswire.com/newsroom/en/biotechnology/igc-pharma-completes-dosing-in-phase-2-calma-trial-of-igc-ad1-for-agitation-in-alzhei-1253231",
+   "source": "company guidance (company release)",
+   "readout_described": "topline results",
+   "date_quote": "The Company anticipates reporting topline results during the December 2026/January 2027 timeframe, subject to clinical trial and data-management uncertainties.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-01-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-18)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Agitation in Alzheimer's dementia"
+  }
+ },
+ {
+  "id": "readout_lxeo_2027-12-31-sunrise-fa2",
+  "t": "LXEO",
+  "company": "Lexeo Therapeutics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "LX2006 SUNRISE-FA 2 topline (Friedreich ataxia cardiomyopathy)",
+  "type": "Readout",
+  "ta": "Rare Disease",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526462015/lxeo-ex99_3.htm",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Friedreich ataxia cardiomyopathy",
+   "market_cap_usd": null,
+   "program": "LX2006",
+   "trial": "SUNRISE-FA 2 (pivotal)",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "in the second half of 2027",
+   "guided_form": "8-K exhibit 99.3 (corporate presentation)",
+   "guided_filed": "2026-11-16",
+   "guidance_text": "Expect topline data in the second half of 2027 and a potential BLA filing in the first half of 2028",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526462015/lxeo-ex99_3.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline data",
+   "date_quote": "Expect topline data in the second half of 2027 and a potential BLA filing in the first half of 2028",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (8-K exhibit 99.3 (corporate presentation) 2026-11-16)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Friedreich ataxia cardiomyopathy"
+  }
+ },
+ {
+  "id": "readout_ird_2027-12-31-opgx-lca5",
+  "t": "IRD",
+  "company": "Opus Genetics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "OPGx-LCA5 registrational Phase 3 six-month efficacy topline",
+  "type": "Readout",
+  "ta": "Ophthalmology",
+  "cap": "Small",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3423388/0/en/opus-genetics-announces-first-participant-dosed-in-registrational-phase-3-trial-of-opgx-lca5-for-lca5-associated-inherited-retinal-disease.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "LCA5-associated inherited retinal disease",
+   "market_cap_usd": null,
+   "program": "OPGx-LCA5",
+   "trial": "Registrational Phase 3",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "by the end of 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-17",
+   "guidance_text": "The Company remains on track to report topline six-month efficacy data by the end of 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/17/3423388/0/en/opus-genetics-announces-first-participant-dosed-in-registrational-phase-3-trial-of-opgx-lca5-for-lca5-associated-inherited-retinal-disease.html",
+   "source": "company guidance (company release)",
+   "readout_described": "topline six-month efficacy data",
+   "date_quote": "The Company remains on track to report topline six-month efficacy data by the end of 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-17)"
+    }
+   ],
+   "ta_basis": "indication named in company source: LCA5-associated inherited retinal disease"
+  }
+ },
+ {
+  "id": "readout_ixhl_2027-12-31-dreamzz",
+  "t": "IXHL",
+  "company": "Incannex Healthcare Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "IHL-42X Phase 2 DReAMzz topline (obstructive sleep apnea)",
+  "type": "Readout",
+  "ta": "Other",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/16/3422540/0/en/incannex-healthcare-reports-significant-clinical-and-corporate-progress-in-2026-and-outlines-priorities-for-2027.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Obstructive sleep apnea",
+   "market_cap_usd": null,
+   "program": "IHL-42X",
+   "trial": "DReAMzz (Phase 2)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-16",
+   "guidance_text": "The study remains on track to deliver topline results in mid-2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/16/3422540/0/en/incannex-healthcare-reports-significant-clinical-and-corporate-progress-in-2026-and-outlines-priorities-for-2027.html",
+   "source": "company guidance (company release)",
+   "readout_described": "topline results",
+   "date_quote": "The study remains on track to deliver topline results in mid-2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-16)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Obstructive sleep apnea"
+  }
+ },
+ {
+  "id": "readout_icu_2027-12-31-neutralize-aki",
+  "t": "ICU",
+  "company": "SeaStar Medical Holding Corp.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "Selective Cytopheretic Device NEUTRALIZE-AKI pivotal topline (device)",
+  "type": "Readout",
+  "ta": "Nephrology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://globenewswire.com/news-release/2026/12/21/3425122/0/en/seastar-medical-achieves-80-enrollment-in-neutralize-aki-pivotal-trial-for-acute-kidney-injury-aki.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Acute kidney injury",
+   "market_cap_usd": null,
+   "program": "Selective Cytopheretic Device (medical device)",
+   "trial": "NEUTRALIZE-AKI (pivotal device trial)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "by year-end 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-21",
+   "guidance_text": "The Company continues to anticipate complete enrollment by mid-year 2027 with topline results from the pivotal trial by year-end 2027.",
+   "source_url": "https://globenewswire.com/news-release/2026/12/21/3425122/0/en/seastar-medical-achieves-80-enrollment-in-neutralize-aki-pivotal-trial-for-acute-kidney-injury-aki.html",
+   "source": "company guidance (company release)",
+   "readout_described": "pivotal topline results",
+   "date_quote": "The Company continues to anticipate complete enrollment by mid-year 2027 with topline results from the pivotal trial by year-end 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-21)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Acute kidney injury"
+  }
+ },
+ {
+  "id": "readout_elox_2027-12-31-exact-16wk",
+  "t": "ELOX",
+  "company": "Eloxx Pharmaceuticals, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "exaluren Phase 2b EXACT 16-week topline (Alport syndrome)",
+  "type": "Readout",
+  "ta": "Nephrology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/eloxx-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update-302939970.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Nonsense mutation Alport syndrome",
+   "market_cap_usd": null,
+   "program": "exaluren",
+   "trial": "EXACT (Phase 2b, NCT07523581)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-16",
+   "guidance_text": "The Company expects to report topline data from the 16-week placebo-controlled portion in mid-2027",
+   "source_url": "https://www.prnewswire.com/news-releases/eloxx-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update-302939970.html",
+   "source": "company guidance (company release)",
+   "readout_described": "16-week placebo-controlled topline data",
+   "date_quote": "The Company expects to report topline data from the 16-week placebo-controlled portion in mid-2027 and final 32-week data by the end of 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-16)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Nonsense mutation Alport syndrome"
+  }
+ },
+ {
+  "id": "readout_elox_2027-12-31-exact-32wk",
+  "t": "ELOX",
+  "company": "Eloxx Pharmaceuticals, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "exaluren Phase 2b EXACT final 32-week data (Alport syndrome)",
+  "type": "Readout",
+  "ta": "Nephrology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/eloxx-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update-302939970.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Nonsense mutation Alport syndrome",
+   "market_cap_usd": null,
+   "program": "exaluren",
+   "trial": "EXACT (Phase 2b, NCT07523581)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "by the end of 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-16",
+   "guidance_text": "final 32-week data by the end of 2027.",
+   "source_url": "https://www.prnewswire.com/news-releases/eloxx-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update-302939970.html",
+   "source": "company guidance (company release)",
+   "readout_described": "final 32-week data",
+   "date_quote": "The Company expects to report topline data from the 16-week placebo-controlled portion in mid-2027 and final 32-week data by the end of 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-16)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Nonsense mutation Alport syndrome"
+  }
+ },
+ {
+  "id": "readout_adrx_2027-12-31-stop-hae",
+  "t": "ADRX",
+  "company": "ADARx Pharmaceuticals",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "onvuzosiran Phase 3 STOP-HAE topline (hereditary angioedema)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425011/0/en/adarx-completes-enrollment-in-phase-3-clinical-trial-for-onvuzosiran-in-hereditary-angioedema.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Hereditary angioedema",
+   "market_cap_usd": null,
+   "program": "onvuzosiran",
+   "trial": "STOP-HAE (Phase 3)",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "in the second half of 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-21",
+   "guidance_text": "Topline data from the STOP-HAE trial are anticipated in the second half of 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/21/3425011/0/en/adarx-completes-enrollment-in-phase-3-clinical-trial-for-onvuzosiran-in-hereditary-angioedema.html",
+   "source": "company guidance (company release)",
+   "readout_described": "topline data",
+   "date_quote": "Topline data from the STOP-HAE trial are anticipated in the second half of 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-21)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Hereditary angioedema"
+  }
+ },
+ {
+  "id": "readout_adrx_2027-12-31-agazisiran-igan-9mo",
+  "t": "ADRX",
+  "company": "ADARx Pharmaceuticals",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "agazisiran Phase 2 IgAN 9-month UPCR reduction data",
+  "type": "Readout",
+  "ta": "Nephrology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "IgA nephropathy",
+   "market_cap_usd": null,
+   "program": "agazisiran",
+   "trial": "Phase 2",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-12",
+   "guidance_text": "IgAN - mid-2027 (9-month UPCR reduction data)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+   "source": "company guidance (company release)",
+   "readout_described": "9-month UPCR reduction data",
+   "date_quote": "IgAN - mid-2027 (9-month UPCR reduction data)",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: IgA nephropathy"
+  }
+ },
+ {
+  "id": "readout_adrx_2027-12-31-agazisiran-igan-1yr",
+  "t": "ADRX",
+  "company": "ADARx Pharmaceuticals",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "agazisiran Phase 2 IgAN 1-year eGFR stabilization data",
+  "type": "Readout",
+  "ta": "Nephrology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "IgA nephropathy",
+   "market_cap_usd": null,
+   "program": "agazisiran",
+   "trial": "Phase 2",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "2H 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-12",
+   "guidance_text": "2H 2027 (1-year eGFR stabilization data)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+   "source": "company guidance (company release)",
+   "readout_described": "1-year eGFR stabilization data",
+   "date_quote": "2H 2027 (1-year eGFR stabilization data)",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: IgA nephropathy"
+  }
+ },
+ {
+  "id": "readout_adrx_2027-12-31-agazisiran-c3g",
+  "t": "ADRX",
+  "company": "ADARx Pharmaceuticals",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "agazisiran Phase 2 C3G data",
+  "type": "Readout",
+  "ta": "Nephrology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "C3 glomerulopathy",
+   "market_cap_usd": null,
+   "program": "agazisiran",
+   "trial": "Phase 2",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "2H 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-12",
+   "guidance_text": "C3G - 2H 2027",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Phase 2 data",
+   "date_quote": "C3G - 2H 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: C3 glomerulopathy"
+  }
+ },
+ {
+  "id": "readout_adrx_2027-12-31-agazisiran-pnh",
+  "t": "ADRX",
+  "company": "ADARx Pharmaceuticals",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "agazisiran Phase 2 PNH data",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Paroxysmal nocturnal hemoglobinuria",
+   "market_cap_usd": null,
+   "program": "agazisiran",
+   "trial": "Phase 2",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "2H 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-12",
+   "guidance_text": "PNH - 2H 2027",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Phase 2 data",
+   "date_quote": "PNH - 2H 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Paroxysmal nocturnal hemoglobinuria"
+  }
+ },
+ {
+  "id": "readout_cnsy_2027-12-31-respect-gbm",
+  "t": "CNSY",
+  "company": "Cerenome",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "REYOBIQ (rhenium Re-186 obisbemeda) Phase 2 ReSPECT-GBM topline",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/13/3403001/0/en/cerenome-reports-third-quarter-2026-financial-results-and-business-highlights-featuring-reyobiq-respect-lm-data-and-cnside-commercial-and-reimbursement-progress.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Recurrent glioblastoma",
+   "market_cap_usd": null,
+   "program": "REYOBIQ (rhenium Re-186 obisbemeda)",
+   "trial": "ReSPECT-GBM (Phase 2)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-13",
+   "guidance_text": "Cerenome expects topline data in mid-2027 following additional patient follow-up, and plans to hold an End-of-Phase 2 meeting with the FDA thereafter.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/13/3403001/0/en/cerenome-reports-third-quarter-2026-financial-results-and-business-highlights-featuring-reyobiq-respect-lm-data-and-cnside-commercial-and-reimbursement-progress.html",
+   "source": "company guidance (company release)",
+   "readout_described": "topline data",
+   "date_quote": "Cerenome expects topline data in mid-2027 following additional patient follow-up, and plans to hold an End-of-Phase 2 meeting with the FDA thereafter.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-13)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Recurrent glioblastoma"
+  }
+ },
+ {
+  "id": "readout_cnsy_2027-12-31-respect-lm",
+  "t": "CNSY",
+  "company": "Cerenome",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "REYOBIQ (rhenium Re-186 obisbemeda) ReSPECT-LM multi-dose topline",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/13/3403001/0/en/cerenome-reports-third-quarter-2026-financial-results-and-business-highlights-featuring-reyobiq-respect-lm-data-and-cnside-commercial-and-reimbursement-progress.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Leptomeningeal metastases",
+   "market_cap_usd": null,
+   "program": "REYOBIQ (rhenium Re-186 obisbemeda)",
+   "trial": "ReSPECT-LM multi-dose study",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-13",
+   "guidance_text": "Continue dose escalation in LM Multi-dose study and follow patients in ReSPECT-GBM for the anticipated mid-2027 topline readouts from both trials.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/13/3403001/0/en/cerenome-reports-third-quarter-2026-financial-results-and-business-highlights-featuring-reyobiq-respect-lm-data-and-cnside-commercial-and-reimbursement-progress.html",
+   "source": "company guidance (company release)",
+   "readout_described": "topline readout",
+   "date_quote": "Continue dose escalation in LM Multi-dose study and follow patients in ReSPECT-GBM for the anticipated mid-2027 topline readouts from both trials.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-13)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Leptomeningeal metastases"
+  }
+ },
+ {
+  "id": "readout_cty_2027-12-31-cityfxi-sad",
+  "t": "CTY",
+  "company": "City Therapeutics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "CITY-FXI Phase 1 additional SAD data",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/12/3420327/0/en/city-therapeutics-presents-phase-1-data-for-city-fxi-and-nonclinical-data-for-city-tfr2-at-ash.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Prevention of thromboembolic diseases",
+   "market_cap_usd": null,
+   "program": "CITY-FXI",
+   "trial": "Phase 1 (SAD cohorts)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-12",
+   "guidance_text": "City expects to report additional data from the SAD cohorts of the Phase 1 trial in mid-2027 and data from the MAD portion of the study in late 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/12/3420327/0/en/city-therapeutics-presents-phase-1-data-for-city-fxi-and-nonclinical-data-for-city-tfr2-at-ash.html",
+   "source": "company guidance (company release)",
+   "readout_described": "additional SAD data",
+   "date_quote": "City expects to report additional data from the SAD cohorts of the Phase 1 trial in mid-2027 and data from the MAD portion of the study in late 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Prevention of thromboembolic diseases"
+  }
+ },
+ {
+  "id": "readout_cty_2027-12-31-cityfxi-mad",
+  "t": "CTY",
+  "company": "City Therapeutics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "CITY-FXI Phase 1 MAD data",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/12/3420327/0/en/city-therapeutics-presents-phase-1-data-for-city-fxi-and-nonclinical-data-for-city-tfr2-at-ash.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Prevention of thromboembolic diseases",
+   "market_cap_usd": null,
+   "program": "CITY-FXI",
+   "trial": "Phase 1 (MAD portion)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in late 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-12",
+   "guidance_text": "City expects to report additional data from the SAD cohorts of the Phase 1 trial in mid-2027 and data from the MAD portion of the study in late 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/12/3420327/0/en/city-therapeutics-presents-phase-1-data-for-city-fxi-and-nonclinical-data-for-city-tfr2-at-ash.html",
+   "source": "company guidance (company release)",
+   "readout_described": "MAD data",
+   "date_quote": "City expects to report additional data from the SAD cohorts of the Phase 1 trial in mid-2027 and data from the MAD portion of the study in late 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Prevention of thromboembolic diseases"
+  }
+ },
+ {
+  "id": "readout_cty_2027-12-31-cityrbp4",
+  "t": "CTY",
+  "company": "City Therapeutics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "CITY-RBP4 Phase 1 initial data (Stargardt disease)",
+  "type": "Readout",
+  "ta": "Ophthalmology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/23/3408223/0/en/city-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Stargardt disease",
+   "market_cap_usd": null,
+   "program": "CITY-RBP4",
+   "trial": "Phase 1",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-23",
+   "guidance_text": "Report initial data from Phase 1 trial in mid-2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/23/3408223/0/en/city-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+   "source": "company guidance (company release)",
+   "readout_described": "initial data",
+   "date_quote": "Report initial data from Phase 1 trial in mid-2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-23)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Stargardt disease"
+  }
+ },
+ {
+  "id": "readout_cty_2027-12-31-citytfr2",
+  "t": "CTY",
+  "company": "City Therapeutics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "CITY-TFR2 Phase 1/2 data (anemia of chronic disease)",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/23/3408223/0/en/city-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Anemia associated with chronic diseases",
+   "market_cap_usd": null,
+   "program": "CITY-TFR2",
+   "trial": "Phase 1/2",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in late 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-23",
+   "guidance_text": "File investigational new drug application or equivalent in late 2026 and initiate a Phase 1/2 trial in early 2027, with data expected in late 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/23/3408223/0/en/city-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+   "source": "company guidance (company release)",
+   "readout_described": "data",
+   "date_quote": "File investigational new drug application or equivalent in late 2026 and initiate a Phase 1/2 trial in early 2027, with data expected in late 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-23)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Anemia associated with chronic diseases"
+  }
  }
 ];
