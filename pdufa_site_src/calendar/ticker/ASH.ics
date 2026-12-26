@@ -32,12 +32,23 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:conf_ash_2026-12-12@pdufa.bio
-DTSTAMP:20261226T023146Z
+DTSTAMP:20261226T042428Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:ASH Conference: American Society of Hematology Annual Meeting
 DESCRIPTION:Confirmed date. Area: Haematology. Status: Ended. Source: pdufa
  .bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/conference/ASH
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:conf_ash_2027-12-04@pdufa.bio
+DTSTAMP:20261226T042428Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:ASH Conference: American Society of Hematology Annual Meeting
+DESCRIPTION:Confirmed date. Area: Haematology. Status: Scheduled. Source: p
+ dufa.bio. Informational only\, not investment advice.
 URL:https://www.pdufa.bio/conference/ASH
 TRANSP:TRANSPARENT
 END:VEVENT

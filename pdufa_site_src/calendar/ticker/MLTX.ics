@@ -65,4 +65,49 @@ DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter
 URL:https://www.pdufa.bio/ticker/MLTX
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:readout_mltx_2027-03-31-izar2-wk16@pdufa.bio
+DTSTAMP:20261226T014511Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~MLTX Readout: sonelokimab Phase 3 IZAR-2 Week 16 topline (psoriati
+ c arthritis)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Immunology. Status: Guided. Primary sour
+ ce: https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-
+ announces-pdufa-goal-date-its-biologics-license Source: pdufa.bio. Informa
+ tional only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/MLTX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_mltx_2027-06-30-izar1-wk52@pdufa.bio
+DTSTAMP:20261226T014511Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~MLTX Readout: sonelokimab Phase 3 IZAR-1 Week 52 topline (psoriati
+ c arthritis)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Immunology. Status: Guided. Primary sour
+ ce: https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-
+ announces-pdufa-goal-date-its-biologics-license Source: pdufa.bio. Informa
+ tional only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/MLTX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_mltx_2027-12-31-izar2-wk52@pdufa.bio
+DTSTAMP:20261226T014511Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20280101
+SUMMARY:~MLTX Readout: sonelokimab Phase 3 IZAR-2 Week 52 topline (psoriati
+ c arthritis)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Immunology. Status: Guided. Primary sour
+ ce: https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-
+ announces-pdufa-goal-date-its-biologics-license Source: pdufa.bio. Informa
+ tional only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/MLTX
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
