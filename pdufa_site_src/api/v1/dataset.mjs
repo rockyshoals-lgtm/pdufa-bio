@@ -24912,7 +24912,7 @@ export default [
   "ta": "",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/12/3401531/0/en/avalyn-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
+  "url": "https://www.globenewswire.com/news-release/2026/12/15/3421499/0/en/avalyn-announces-first-participant-dosed-in-phase-1-healthy-volunteer-trial-of-ap03-an-investigational-inhaled-combination-therapy-for-pulmonary-fibrosis.html",
   "ua": "2026-11-17T19:57:31Z",
   "_d": {
    "nct_id": null,
@@ -24920,13 +24920,13 @@ export default [
    "market_cap_usd": null,
    "program": "AP03",
    "trial": "Phase 1 healthy volunteer study",
-   "guided_precision": "half",
-   "guided_window": "2027-H2",
-   "guided_label": "second half of 2027",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "mid-year 2027",
    "guided_form": "press release",
-   "guided_filed": "2026-11-12",
-   "guidance_text": "Results from the Phase 1 healthy volunteer study of AP03 are anticipated in the second half of 2027.",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3401531/0/en/avalyn-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Avalyn is conducting the Phase 1 trial in Australia and expects to share initial results mid-year 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/15/3421499/0/en/avalyn-announces-first-participant-dosed-in-phase-1-healthy-volunteer-trial-of-ap03-an-investigational-inhaled-combination-therapy-for-pulmonary-fibrosis.html",
    "source": "company guidance (company release)",
    "readout_described": "Phase 1 results",
    "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Avalyn Q3 release 2026-11-12; sentence verbatim in AP03 section; 2H 2027.",
@@ -24934,8 +24934,14 @@ export default [
     {
      "date": "2027-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-11-12)"
+    },
+    {
+     "date": "2027-12-31",
+     "changed": "2026-12-25",
+     "why": "Re-sourced to the company's newer statement (press release 2026-12-15): “Avalyn is conducting the Phase 1 trial in Australia and expects to share initial results mid-year 2027.”. Was “second half of 2027” (2026-11-12); window unchanged."
     }
-   ]
+   ],
+   "date_quote": "Avalyn is conducting the Phase 1 trial in Australia and expects to share initial results mid-year 2027."
   }
  },
  {
@@ -31432,14 +31438,14 @@ export default [
   "id": "readout_sabs_2027-12-31",
   "t": "SABS",
   "company": "SAB Biotherapeutics, Inc.",
-  "d": "2027-12-31",
+  "d": "2028-03-31",
   "dp": "year",
   "name": "SAB-142 Phase 2b SAFEGUARD topline data",
   "type": "Readout",
   "ta": "Endocrinology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/05/3396298/0/en/sab-bio-reports-q3-2026-financial-results-and-provides-business-highlights.html",
+  "url": "https://www.sec.gov/Archives/edgar/data/1833214/000119312526500300/sabs-ex99_1.htm",
   "ua": "2026-11-26T00:58:21Z",
   "_d": {
    "nct_id": null,
@@ -31447,23 +31453,29 @@ export default [
    "market_cap_usd": null,
    "program": "SAB-142",
    "trial": "Phase 2b SAFEGUARD",
-   "guided_precision": "half",
-   "guided_window": "2027-H2",
-   "guided_label": "2H 2027",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-05",
-   "guidance_text": "SAFEGUARD is on track for full enrollment in Q4 2026 with topline data expected in 2H 2027.",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/05/3396298/0/en/sab-bio-reports-q3-2026-financial-results-and-provides-business-highlights.html",
-   "source": "company guidance (company release)",
+   "guided_precision": "window",
+   "guided_window": "2027-10-01..2028-03-31",
+   "guided_label": "late Q4 2027/early Q1 2028",
+   "guided_form": "8-K exhibit 99.1",
+   "guided_filed": "2026-12-17",
+   "guidance_text": "With enrollment complete and the last patient last visit expected in Q4 2027, topline data are expected in late Q4 2027/early Q1 2028.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1833214/000119312526500300/sabs-ex99_1.htm",
+   "source": "company guidance (SEC filing)",
    "readout_described": "topline data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. SAB BIO GNW 2026-11-05 Q3 release; quote verbatim; 2H 2027 -> half.",
    "date_history": [
     {
      "date": "2027-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-05)"
+    },
+    {
+     "date": "2028-03-31",
+     "changed": "2026-12-25",
+     "why": "Re-sourced to the company's newer statement (8-K exhibit 99.1 2026-12-17): “With enrollment complete and the last patient last visit expected in Q4 2027, topline data are expected in late Q4 2027/early Q1 2028.”. Was “2H 2027” (2026-11-05); window unchanged. Keyed to the window's last day, 2028-03-31, as other readouts guided across two years are (Spyre SKYLIGHT, BridgeBio FORTIFY)."
     }
    ],
-   "ta_basis": "Company release: indication stated as New onset Stage 3 type 1 diabetes"
+   "ta_basis": "Company release: indication stated as New onset Stage 3 type 1 diabetes",
+   "date_quote": "With enrollment complete and the last patient last visit expected in Q4 2027, topline data are expected in late Q4 2027/early Q1 2028."
   }
  },
  {
@@ -33448,7 +33460,7 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/11/05/3397063/0/en/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates.html",
+  "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm",
   "ua": "2026-11-26T21:03:06Z",
   "_d": {
    "nct_id": null,
@@ -33458,21 +33470,27 @@ export default [
    "trial": "first-in-human trial",
    "guided_precision": "year",
    "guided_window": "2027",
-   "guided_label": "as early as the first half of 2027",
-   "guided_form": "press release",
-   "guided_filed": "2026-11-05",
-   "guidance_text": "Sana has the potential to share first-in-human data for SG293 in non-Hodgkin lymphoma as early as the first half of 2027.",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/05/3397063/0/en/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates.html",
-   "source": "company guidance (company release)",
+   "guided_label": "in 2027",
+   "guided_form": "8-K (Item 8.01)",
+   "guided_filed": "2026-12-21",
+   "guidance_text": "In addition, the Company expects to share initial clinical data for SG293, a CD8-targeted fusosome that delivers the genetic material to make CD19-directed CAR T cells, in 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm",
+   "source": "company guidance (SEC filing)",
    "readout_described": "first-in-human data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Sana 11/5/2026 release: SG293 data 'as early as the first half of 2027' is a possibility, not a 1H commitment; CEO says data from SG293 in 2027 and trial starts 1Q 2027. Window widened to 2027 to avoid narrowing.",
    "date_history": [
     {
      "date": "2027-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-11-05)"
+    },
+    {
+     "date": "2027-12-31",
+     "changed": "2026-12-25",
+     "why": "Re-sourced to the company's newer statement (8-K (Item 8.01) 2026-12-21): “In addition, the Company expects to share initial clinical data for SG293, a CD8-targeted fusosome that delivers the genetic material to make CD19-directed CAR T cells, in 2027.”. Was “as early as the first half of 2027” (2026-11-05); window unchanged."
     }
    ],
-   "ta_basis": "Company release: indication stated as non-Hodgkin lymphoma"
+   "ta_basis": "Company release: indication stated as non-Hodgkin lymphoma",
+   "date_quote": "In addition, the Company expects to share initial clinical data for SG293, a CD8-targeted fusosome that delivers the genetic material to make CD19-directed CAR T cells, in 2027."
   }
  },
  {

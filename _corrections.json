@@ -3094,6 +3094,27 @@
    "was": "When the page was first published (December 15, 2026), its link-preview description (og:description, shown when the page is shared) was copied from another decision page and read \"Vera Therapeutics Inc. (VERA): Atacicept was approved on July 7, 2026\", until the next rebuild rewrote it.",
    "now": "The link preview describes this page's own decision (POMBILITI and OPFOLDA). The visible page was correct throughout; the page builder no longer copies that description.",
    "source": "https://www.prnewswire.com/news-releases/biomarins-pombiliti-cipaglucosidase-alfa-atga--opfolda-miglustat-receive-us-food-and-drug-administration-approval-to-expand-treatment-to-adolescents-12-years-of-age-and-older-with-late-onset-pompe-disease-302964904.html"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/ticker/SABS",
+   "was": "SAB Biotherapeutics' SAFEGUARD topline (SAB-142) was listed as expected in the second half of 2027, from its November 5, 2026 release.",
+   "now": "SAB's 8-K of December 17, 2026 says topline data are expected “late Q4 2027/early Q1 2028”. The row now shows that window, which can run into 2028.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1833214/000119312526500300/sabs-ex99_1.htm"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/ticker/AVLN",
+   "was": "Avalyn's AP03 Phase 1 results were listed as expected in the second half of 2027, from its November 12, 2026 release.",
+   "now": "Avalyn's newer release of December 15, 2026 says it “expects to share initial results mid-year 2027”. The row now quotes it.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/15/3421499/0/en/avalyn-announces-first-participant-dosed-in-phase-1-healthy-volunteer-trial-of-ap03-an-investigational-inhaled-combination-therapy-for-pulmonary-fibrosis.html"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/ticker/SANA",
+   "was": "Sana's first data for SG293 were listed as possible “as early as the first half of 2027”, from its November 5, 2026 release.",
+   "now": "Sana's 8-K of December 21, 2026 says it expects to share initial clinical data for SG293 “in 2027”. The row now quotes it; the year window is unchanged.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm"
   }
  ],
  "legacy": [

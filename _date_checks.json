@@ -1900,19 +1900,12 @@
    }
   },
   "readout_avln_2027-12-31-ap03": {
-   "checked": "2026-12-24",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/12/3401531/0/en/avalyn-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "sig": "b602c2ebcd97a994",
-   "prior": {
-    "checked": "2026-11-17",
-    "verdict": "FIXED",
-    "source": "https://www.globenewswire.com/news-release/2026/11/12/3401531/0/en/avalyn-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html",
-    "by": "red team 2026-11-17",
-    "note": "'Results from the Phase 1 healthy volunteer study of AP03 are anticipated in the second half of 2027.' verbatim (Avalyn Q3, 11-12). Date right but dp 'year' should be 'half' (row's own precision field"
-   }
+   "checked": "2026-12-25",
+   "verdict": "FIXED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/15/3421499/0/en/avalyn-announces-first-participant-dosed-in-phase-1-healthy-volunteer-trial-of-ap03-an-investigational-inhaled-combination-therapy-for-pulmonary-fibrosis.html",
+   "by": "manual",
+   "note": "Re-sourced to the company's newer statement (OMW red team, 2026-12-26 UTC).",
+   "sig": "f9f86d1d23030d3e"
   },
   "readout_kpti_2026-12-13": {
    "checked": "2026-11-17",
@@ -4574,12 +4567,12 @@
    "sig": "4f7929507ca76e42"
   },
   "readout_sabs_2027-12-31": {
-   "checked": "2026-11-26",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/05/3396298/0/en/sab-bio-reports-q3-2026-financial-results-and-provides-business-highlights.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked.",
-   "sig": "0fb8b738172b6476"
+   "checked": "2026-12-25",
+   "verdict": "FIXED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1833214/000119312526500300/sabs-ex99_1.htm",
+   "by": "manual",
+   "note": "Re-sourced to the company's newer statement (OMW red team, 2026-12-26 UTC).",
+   "sig": "5bac11eb943e3215"
   },
   "readout_anro_2027-06-30": {
    "checked": "2026-11-26",
@@ -5003,18 +4996,20 @@
    }
   },
   "readout_sana_2027-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/05/3397063/0/en/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm",
+   "by": "manual",
+   "note": "Sana's 8-K of Dec 21, 2026 reports FDA clearance of the SC451 Phase 1/2 IND and gives no SC451 data timing; it neither restates nor withdraws the Nov 5, 2026 statement of data in 2027, which stands.",
+   "sig": "964e66de16eea703"
   },
   "readout_sana_2027-12-31-sg293": {
-   "checked": "2026-11-26",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/05/3397063/0/en/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates.html",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "checked": "2026-12-25",
+   "verdict": "FIXED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm",
+   "by": "manual",
+   "note": "Re-sourced to the company's newer statement (OMW red team, 2026-12-26 UTC).",
+   "sig": "05010090cb5090af"
   },
   "readout_clym_2027-06-30": {
    "checked": "2026-11-26",
