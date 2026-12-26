@@ -774,7 +774,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESC",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-08-31",
    "location": "Munich, DE",
@@ -810,7 +810,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ERS",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-09-09",
    "location": "Barcelona, ES",
@@ -895,7 +895,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WCLC",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-09-15",
    "location": "Seoul, KR",
@@ -2817,7 +2817,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AACR-PANC",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-09-28",
    "location": "San Diego, US",
@@ -2846,7 +2846,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASTRO",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-09-30",
    "location": "Boston, US",
@@ -2882,7 +2882,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/EASD",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-10-02",
    "location": "Milan, IT",
@@ -2932,7 +2932,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WMS",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-10-03",
    "location": "Hiroshima, JP",
@@ -2953,7 +2953,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AAO",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-10-12",
    "location": "New Orleans, US",
@@ -2974,7 +2974,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACG",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-10-14",
    "location": "Nashville, US",
@@ -2995,7 +2995,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASBMR",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-10-12",
    "location": "Boston, US",
@@ -3024,7 +3024,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASN",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-10-25",
    "location": "Denver, US",
@@ -3060,7 +3060,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-10-23",
    "location": "Toronto, CA",
@@ -3117,7 +3117,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/IDWeek",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-10-24",
    "location": "Washington DC, US",
@@ -3138,7 +3138,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-10-27",
    "location": "Madrid, ES",
@@ -3286,7 +3286,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SITC",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-11-08",
    "location": "Phoenix, US",
@@ -3540,7 +3540,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AASLD",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-11-09",
    "location": "Denver, US",
@@ -3576,7 +3576,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACR",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-11-11",
    "location": "Orlando, US",
@@ -3612,7 +3612,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AHA",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-11-09",
    "location": "Chicago, US",
@@ -3633,7 +3633,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACAAI",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-11-16",
    "location": "Phoenix, US",
@@ -3654,7 +3654,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SNO",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-11-15",
    "location": "Philadelphia, US",
@@ -3675,7 +3675,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-11-17",
    "location": "National Harbor, US",
@@ -3704,7 +3704,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/CTAD",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-11-19",
    "location": "Boston, US",
@@ -3733,7 +3733,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ENA",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-11-20",
    "location": "Barcelona, ES",
@@ -4598,7 +4598,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AES",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-12-08",
    "location": "Denver, US",
@@ -4655,7 +4655,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-12-06",
    "location": "Singapore, SG",
@@ -4684,7 +4684,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SABCS",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-12-11",
    "location": "San Antonio, US",
@@ -4867,7 +4867,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASH",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-12-15",
    "location": "New Orleans, US",
@@ -5288,7 +5288,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO-IO",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2026-12-16",
    "location": "London, UK",
@@ -5331,7 +5331,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/JPM",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-01-14",
    "location": "San Francisco, US",
@@ -5718,7 +5718,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GI",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-01-23",
    "location": "San Francisco, US",
@@ -5739,7 +5739,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WORLD",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-02-04",
    "location": "San Diego, US",
@@ -5760,7 +5760,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISC",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-02-12",
    "location": "Houston, US",
@@ -5781,7 +5781,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GU",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-02-13",
    "location": "San Francisco, US",
@@ -5802,7 +5802,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAAAI",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-02-22",
    "location": "New Orleans, US",
@@ -5823,7 +5823,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATTD",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-03-06",
    "location": "Paris, FR",
@@ -5844,7 +5844,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECCO",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-03-06",
    "location": "Copenhagen, DK",
@@ -5865,7 +5865,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADPD",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-03-20",
    "location": "Barcelona, ES",
@@ -5886,7 +5886,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAD",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-03-23",
    "location": "San Francisco, US",
@@ -5907,7 +5907,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAU",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-03-22",
    "location": "Amsterdam, NL",
@@ -5928,7 +5928,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/CROI",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-03-24",
    "location": "San Diego, US",
@@ -7485,7 +7485,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-04-07",
    "location": "Orlando, US",
@@ -7506,7 +7506,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESCMID",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-04-13",
    "location": "Stockholm, SE",
@@ -7527,7 +7527,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACC",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-04-12",
    "location": "Houston, US",
@@ -7548,7 +7548,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAN",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-05-05",
    "location": "Washington DC, US",
@@ -7569,7 +7569,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/APA",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-05-05",
    "location": "New York, US",
@@ -7590,7 +7590,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASGCT",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-05-07",
    "location": "Philadelphia, US",
@@ -7611,7 +7611,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Breast",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-05-14",
    "location": "Milan, IT",
@@ -7632,7 +7632,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/HRS",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-05-16",
    "location": "San Francisco, US",
@@ -7653,7 +7653,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATS",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-05-19",
    "location": "New Orleans, US",
@@ -7674,7 +7674,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/DDW",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-05-18",
    "location": "Washington DC, US",
@@ -7695,7 +7695,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AUA",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-05-24",
    "location": "San Diego, US",
@@ -7716,7 +7716,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERA",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-06-06",
    "location": "Rotterdam, NL",
@@ -7737,7 +7737,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-06-08",
    "location": "Chicago, US",
@@ -7758,7 +7758,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENDO",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-06-07",
    "location": "Toronto, CA",
@@ -7779,7 +7779,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EULAR",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-06-12",
    "location": "Berlin, DE",
@@ -7800,7 +7800,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EHA",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-06-13",
    "location": "Barcelona, ES",
@@ -7821,7 +7821,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAN",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-06-15",
    "location": "Gothenburg, SE",
@@ -7842,7 +7842,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASL",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-06-19",
    "location": "London, UK",
@@ -7863,7 +7863,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADA",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-06-21",
    "location": "Washington DC, US",
@@ -7884,7 +7884,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISTH",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-06-30",
    "location": "Vancouver, CA",
@@ -7905,7 +7905,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAIC",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-07-21",
    "location": "Chicago, US",
@@ -7926,7 +7926,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESC",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-08-30",
    "location": "Milan, IT",
@@ -7947,7 +7947,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR-PANC",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-09-11",
    "location": "Boston, US",
@@ -7968,7 +7968,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERS",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-09-14",
    "location": "Milan, IT",
@@ -7989,7 +7989,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WCLC",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-09-14",
    "location": "Denver, US",
@@ -8010,7 +8010,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-09-21",
    "location": "Barcelona, ES",
@@ -8031,7 +8031,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASTRO",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-09-22",
    "location": "Chicago, US",
@@ -8052,7 +8052,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASD",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-09-24",
    "location": "Budapest, HU",
@@ -8073,7 +8073,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WMS",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-10-02",
    "location": "Helsinki, FI",
@@ -8094,7 +8094,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-10-08",
    "location": "Vienna, AT",
@@ -8115,7 +8115,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/IDWeek",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-10-09",
    "location": "Boston, US",
@@ -8136,7 +8136,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASBMR",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-10-18",
    "location": "Toronto, CA",
@@ -8157,7 +8157,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENA",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-10-30",
    "location": "Chicago, US",
@@ -8178,7 +8178,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASN",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-10-31",
    "location": "San Diego, US",
@@ -8199,7 +8199,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACR",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-11-03",
    "location": "San Francisco, US",
@@ -8220,7 +8220,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SITC",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-11-07",
    "location": "National Harbor, US",
@@ -8241,7 +8241,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AHA",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-11-08",
    "location": "Boston, US",
@@ -8262,7 +8262,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-11-10",
    "location": "Orlando, US",
@@ -8283,7 +8283,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACAAI",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-11-15",
    "location": "Nashville, US",
@@ -8304,7 +8304,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAO",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-11-15",
    "location": "Las Vegas, US",
@@ -8325,7 +8325,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AASLD",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-11-16",
    "location": "Philadelphia, US",
@@ -8346,7 +8346,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SNO",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-11-21",
    "location": "Phoenix, US",
@@ -8367,7 +8367,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AES",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-12-07",
    "location": "Baltimore, US",
@@ -8388,7 +8388,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-12-05",
    "location": "Singapore, SG",
@@ -8409,7 +8409,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/CTAD",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-12-10",
    "location": "Barcelona, ES",
@@ -8430,7 +8430,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SABCS",
-  "ua": "2026-12-26T00:55:01Z",
+  "ua": "2026-12-26T02:31:46Z",
   "_d": {
    "end": "2027-12-10",
    "location": "San Antonio, US",
@@ -15522,7 +15522,13 @@ export default [
    "indication_quote": "an investigational gene therapy for the treatment of Huntington’s disease submitted under the Accelerated Approval pathway",
    "verified_at": "2026-12-06",
    "market_cap_as_of": "2026-12-25",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "sponsor_caveat": "In its acceptance letter, the FDA stated that they are tentatively planning to discuss this application at an Advisory Committee meeting.",
+   "sponsor_caveat_source": "uniQure release (8-K EX-99.1), November 2, 2026",
+   "sponsor_caveat_url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926120915/tm2628699d1_ex99-1.htm",
+   "sponsor_caveat_date": "2026-11-02",
+   "sponsor_caveat_checked": "2026-12-26",
+   "sponsor_caveat_cal": "uniQure says the FDA is tentatively planning an advisory committee meeting; no date announced"
   }
  },
  {
@@ -42365,36 +42371,42 @@ export default [
   "company": "GSK plc",
   "d": "2027-12-31",
   "dp": "year",
-  "name": "velzatinib Phase 3 (GIST) data readout",
+  "name": "velzatinib Phase III second-line GIST trial data",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426009980/a7721d.htm",
   "ua": "2026-11-27T02:56:55Z",
   "_d": {
    "nct_id": null,
-   "indication": "1L or 2L advanced gastrointestinal stromal tumours",
+   "indication": "Second-line advanced or metastatic gastrointestinal stromal tumours",
    "market_cap_usd": null,
    "program": "velzatinib",
-   "trial": "Phase 3 (GIST)",
+   "trial": "Phase III (second-line GIST)",
    "guided_precision": "half",
    "guided_window": "2027-H2",
-   "guided_label": "H2 2027",
-   "guided_form": "press release",
-   "guided_filed": "2026-10-28",
-   "guidance_text": "H2 2027 velzatinib GIST - 1L or 2L therapy for advanced gastrointestinal stromal tumors Phase III data readout",
-   "source_url": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
-   "source": "company guidance (company release)",
+   "guided_label": "in the second half of 2027",
+   "guided_form": "Form 6-K",
+   "guided_filed": "2026-11-19",
+   "guidance_text": "Enrolment in the second-line clinical trial is tracking ahead of schedule, reflecting strong interest in velzatinib from the GIST community, with data expected in the second half of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426009980/a7721d.htm",
+   "source": "company guidance (SEC filing)",
    "readout_described": "data readout",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened GSK's Q3 2026 results announcement PDF (28 October 2026) on gsk.com; 'Anticipated pipeline milestones' table (columns Timing | Medicine/vaccine | Trial (indication, presentation) | Event). Row present as stated with Event 'Phase III data readout'. Fixed quote, notes: quote reformatted to…",
    "date_history": [
     {
      "date": "2027-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-10-28)"
+    },
+    {
+     "date": "2027-12-31",
+     "changed": "2026-12-25",
+     "why": "Re-sourced to GSK's Form 6-K of 2026-11-19: “Enrolment in the second-line clinical trial is tracking ahead of schedule, reflecting strong interest in velzatinib from the GIST community, with data expected in the second half of 2027.”. The H2 2027 data are the second-line trial's; the Q3 table's “1L or 2L” is narrowed. Window unchanged."
     }
    ],
-   "ta_basis": "drug/indication named in company source"
+   "ta_basis": "drug/indication named in company source",
+   "date_quote": "Enrolment in the second-line clinical trial is tracking ahead of schedule, reflecting strong interest in velzatinib from the GIST community, with data expected in the second half of 2027."
   }
  },
  {
@@ -43679,7 +43691,7 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43690,11 +43702,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … NME registrational data … 2027 … Atigotatug + nivolumab 1L ES-SCLC (TIGOS)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Atigotatug + nivolumab 1L ES-SCLC (TIGOS)' under the 2027 column of the 'NME registrational data' row with no reported date in parentheses; no half/quarter, so year…",
    "date_history": [
@@ -43703,7 +43715,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: 1L extensive-stage small cell lung cancer"
+   "ta_basis": "indication named in company source: 1L extensive-stage small cell lung cancer",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -43717,7 +43730,7 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43728,11 +43741,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … NME registrational data … 2027 … Golcadomide High-Risk 1L LBCL (GOLSEEK-1)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Golcadomide High-Risk 1L LBCL (GOLSEEK-1)' under the 2027 column of the 'NME registrational data' row with no reported date in parentheses; no half/quarter, so year…",
    "date_history": [
@@ -43741,7 +43754,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: High-risk 1L large B-cell lymphoma"
+   "ta_basis": "indication named in company source: High-risk 1L large B-cell lymphoma",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -43799,7 +43813,7 @@ export default [
   "ta": "Respiratory",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43810,11 +43824,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … LCM pivotal data … 2027 … Admilparant PPF (ALOFT-PPF)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Admilparant PPF (ALOFT-PPF)' under the 2027 column of the 'LCM pivotal data' row with no reported date in parentheses; no half/quarter, so year precision stands.…",
    "date_history": [
@@ -43823,7 +43837,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Progressive pulmonary fibrosis"
+   "ta_basis": "indication named in company source: Progressive pulmonary fibrosis",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -43837,7 +43852,7 @@ export default [
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43848,11 +43863,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … LCM pivotal data … 2027 … Cobenfy AD Psychosis (ADEPT)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Cobenfy AD Psychosis (ADEPT)' under the 2027 column of the 'LCM pivotal data' row with no reported date in parentheses; no half/quarter, so year precision stands.…",
    "date_history": [
@@ -43861,7 +43876,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Psychosis associated with Alzheimer's disease"
+   "ta_basis": "indication named in company source: Psychosis associated with Alzheimer's disease",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -43875,7 +43891,7 @@ export default [
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43886,11 +43902,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … LCM pivotal data … 2027 … Cobenfy Bipolar-I (BALSAM-1 & 2)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Cobenfy Bipolar-I (BALSAM-1 & 2)' under the 2027 column of the 'LCM pivotal data' row with no reported date in parentheses; no half/quarter, so year precision…",
    "date_history": [
@@ -43899,7 +43915,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Bipolar I disorder"
+   "ta_basis": "indication named in company source: Bipolar I disorder",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -43913,7 +43930,7 @@ export default [
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43924,11 +43941,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … LCM pivotal data … 2027 … Mezigdomide RRMM (SUCCESSOR-1)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Mezigdomide RRMM (SUCCESSOR-1)' under the 2027 column of the 'LCM pivotal data' row with no reported date in parentheses; no half/quarter, so year precision stands.…",
    "date_history": [
@@ -43937,7 +43954,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Relapsed/refractory multiple myeloma"
+   "ta_basis": "indication named in company source: Relapsed/refractory multiple myeloma",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -43951,7 +43969,7 @@ export default [
   "ta": "Immunology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -43962,11 +43980,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … LCM pivotal data … 2027 … Sotyktu Sjogren’s Disease (POETYK SjS-1)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Sotyktu Sjogren’s Disease (POETYK SjS-1)' under the 2027 column of the 'LCM pivotal data' row with no reported date in parentheses; no half/quarter, so year…",
    "date_history": [
@@ -43975,7 +43993,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Sjögren's disease"
+   "ta_basis": "indication named in company source: Sjögren's disease",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -43989,7 +44008,7 @@ export default [
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -44000,11 +44019,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … Key next wave early-stage data … 2027 … Moponetug (anti-MTBR-tau) Alzheimer’s Disease (TargetTau-1)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Moponetug (anti-MTBR-tau) Alzheimer’s Disease (TargetTau-1)' under the 2027 column of the 'Key next wave early-stage data' row with no reported date in parentheses;…",
    "nct_stated": "NCT06268886",
@@ -44014,7 +44033,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Early Alzheimer's disease"
+   "ta_basis": "indication named in company source: Early Alzheimer's disease",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -44028,7 +44048,7 @@ export default [
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -44039,11 +44059,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … Key next wave early-stage data … 2027 … Irafamdastat (FAAH/MAGL) AD Agitation (BALANCE-AAD-1)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Irafamdastat (FAAH/MAGL) AD Agitation (BALANCE-AAD-1)' under the 2027 column of the 'Key next wave early-stage data' row with no reported date in parentheses; no…",
    "date_history": [
@@ -44052,7 +44072,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Alzheimer's disease agitation"
+   "ta_basis": "indication named in company source: Alzheimer's disease agitation",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -44066,7 +44087,7 @@ export default [
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
   "ua": "2026-11-27T03:01:06Z",
   "_d": {
    "nct_id": null,
@@ -44077,11 +44098,11 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "2027",
-   "guided_form": "company presentation",
+   "guided_form": "company presentation (8-K EX-99.2)",
    "guided_filed": "2026-10-29",
    "guidance_text": "Significant data expected in 2026…and beyond* … Key next wave early-stage data … 2027 … Irafamdastat (FAAH/MAGL) MS Spasticity (BALANCE-MSS-1)",
-   "source_url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
+   "source": "company guidance (BMS Q3 2026 deck, 8-K EX-99.2, Oct 29, 2026)",
    "readout_described": "data",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. BMS Q3 2026 deck (Oct 29) opened: slide 5 'Significant data expected in 2026...and beyond' (a data-readout slide, not filings) lists 'Irafamdastat (FAAH/MAGL) MS Spasticity (BALANCE-MSS-1)' under the 2027 column of the 'Key next wave early-stage data' row with no reported date in parentheses; no…",
    "date_history": [
@@ -44090,7 +44111,8 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-29)"
     }
    ],
-   "ta_basis": "indication named in company source: Multiple sclerosis spasticity"
+   "ta_basis": "indication named in company source: Multiple sclerosis spasticity",
+   "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide “Significant data expected in 2026…and beyond*” lists this program under 2027."
   }
  },
  {
@@ -55266,6 +55288,1025 @@ export default [
   }
  },
  {
+  "id": "readout_lrmr_2027-03-31-nomlabofusp-ole",
+  "t": "LRMR",
+  "company": "Larimar Therapeutics, Inc.",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "name": "nomlabofusp open label study safety update",
+  "type": "Readout",
+  "ta": "Neurology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/16/3403379/0/en/larimar-therapeutics-reports-third-quarter-2026-financial-and-business-update.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Friedreich's ataxia",
+   "market_cap_usd": null,
+   "program": "nomlabofusp",
+   "trial": "Open label study",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q1",
+   "guided_label": "Q1 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-16",
+   "guidance_text": "Open Label Study Safety Update: Q1 2027",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/16/3403379/0/en/larimar-therapeutics-reports-third-quarter-2026-financial-and-business-update.html",
+   "source": "company guidance (company release)",
+   "readout_described": "safety update",
+   "date_quote": "Open Label Study Safety Update: Q1 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-16)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Friedreich's ataxia"
+  },
+  "dm": "2027-03"
+ },
+ {
+  "id": "readout_mltx_2027-03-31-izar2-wk16",
+  "t": "MLTX",
+  "company": "MoonLake Immunotherapeutics",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "name": "sonelokimab Phase 3 IZAR-2 Week 16 topline (psoriatic arthritis)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Psoriatic arthritis",
+   "market_cap_usd": null,
+   "program": "sonelokimab",
+   "trial": "IZAR-2 (Phase 3)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q1",
+   "guided_label": "in Q1 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Expected to announce Week 16 topline results in Q1 2027",
+   "source_url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "source": "company guidance (company release)",
+   "readout_described": "Week 16 topline results",
+   "date_quote": "Expected to announce Week 16 topline results in Q1 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-15)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Psoriatic arthritis"
+  },
+  "dm": "2027-03"
+ },
+ {
+  "id": "readout_mltx_2027-06-30-izar1-wk52",
+  "t": "MLTX",
+  "company": "MoonLake Immunotherapeutics",
+  "d": "2027-06-30",
+  "dp": "quarter",
+  "name": "sonelokimab Phase 3 IZAR-1 Week 52 topline (psoriatic arthritis)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Psoriatic arthritis",
+   "market_cap_usd": null,
+   "program": "sonelokimab",
+   "trial": "IZAR-1 (Phase 3)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q2",
+   "guided_label": "in Q2 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Expected to announce Week 52 topline results in Q2 2027",
+   "source_url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "source": "company guidance (company release)",
+   "readout_described": "Week 52 topline results",
+   "date_quote": "Expected to announce Week 52 topline results in Q2 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-15)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Psoriatic arthritis"
+  },
+  "dm": "2027-06"
+ },
+ {
+  "id": "readout_mltx_2027-12-31-izar2-wk52",
+  "t": "MLTX",
+  "company": "MoonLake Immunotherapeutics",
+  "d": "2027-12-31",
+  "dp": "quarter",
+  "name": "sonelokimab Phase 3 IZAR-2 Week 52 topline (psoriatic arthritis)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Psoriatic arthritis",
+   "market_cap_usd": null,
+   "program": "sonelokimab",
+   "trial": "IZAR-2 (Phase 3)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q4",
+   "guided_label": "in Q4 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Expected to announce Week 52 topline results in Q4 2027",
+   "source_url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "source": "company guidance (company release)",
+   "readout_described": "Week 52 topline results",
+   "date_quote": "Expected to announce Week 52 topline results in Q4 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-15)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Psoriatic arthritis"
+  },
+  "dm": "2027-12"
+ },
+ {
+  "id": "readout_mltx_2027-12-31-polaris",
+  "t": "MLTX",
+  "company": "MoonLake Immunotherapeutics",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "sonelokimab Phase 2 P-OLARIS results",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Psoriatic arthritis",
+   "market_cap_usd": null,
+   "program": "sonelokimab",
+   "trial": "P-OLARIS (Phase 2)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in early 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Expected to announce results from the P-OLARIS trial in early 2027",
+   "source_url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "source": "company guidance (company release)",
+   "readout_described": "results",
+   "date_quote": "Expected to announce results from the P-OLARIS trial in early 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-15)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Psoriatic arthritis"
+  }
+ },
+ {
+  "id": "readout_mltx_2027-12-31-vela-ole",
+  "t": "MLTX",
+  "company": "MoonLake Immunotherapeutics",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "sonelokimab VELA open-label extension 1-year data (hidradenitis suppurativa)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Hidradenitis suppurativa",
+   "market_cap_usd": null,
+   "program": "sonelokimab",
+   "trial": "VELA open-label extension (Phase 3)",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "in H2 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-15",
+   "guidance_text": "Expected presentation of 1-year VELA open-label extension (OLE) data in H2 2027",
+   "source_url": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "source": "company guidance (company release)",
+   "readout_described": "1-year open-label extension data (presentation)",
+   "date_quote": "Expected presentation of 1-year VELA open-label extension (OLE) data in H2 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-15)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Hidradenitis suppurativa"
+  }
+ },
+ {
+  "id": "readout_tgtx_2027-03-31-subq-briumvi",
+  "t": "TGTX",
+  "company": "TG Therapeutics, Inc.",
+  "d": "2027-03-31",
+  "dp": "year",
+  "name": "subcutaneous BRIUMVI Phase 3 topline",
+  "type": "Readout",
+  "ta": "Neurology",
+  "cap": "Mid",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1001316/000162828026071870/q3-26earningsprxexx991.htm",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsing multiple sclerosis",
+   "market_cap_usd": null,
+   "program": "BRIUMVI (ublituximab), subcutaneous",
+   "trial": "Phase 3",
+   "guided_precision": "window",
+   "guided_window": "2026-12-01..2027-03-31",
+   "guided_label": "by year-end 2026 or early 2027",
+   "guided_form": "8-K exhibit 99.1",
+   "guided_filed": "2026-11-09",
+   "guidance_text": "Top-line Phase 3 data are expected by year-end 2026 or early 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001316/000162828026071870/q3-26earningsprxexx991.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline Phase 3 data",
+   "date_quote": "Top-line Phase 3 data are expected by year-end 2026 or early 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-25 from the company's own statement (8-K exhibit 99.1 2026-11-09)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Relapsing multiple sclerosis"
+  }
+ },
+ {
+  "id": "readout_labt_2027-03-31-nu3",
+  "t": "LABT",
+  "company": "Lakewood-Amedex Biotherapeutics Inc.",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "name": "Nu-3 topical gel Phase 2a topline",
+  "type": "Readout",
+  "ta": "Infectious Disease",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/lakewood-amedex-biotherapeutics-announces-first-patient-dosed-in-phase-2a-clinical-trial-of-nu-3-for-infected-diabetic-foot-ulcers-302888387.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Mildly infected diabetic foot ulcers",
+   "market_cap_usd": null,
+   "program": "Nu-3",
+   "trial": "Phase 2a dose-finding study",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q1",
+   "guided_label": "in the first quarter of 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-09-24",
+   "guidance_text": "Topline data from the Phase 2a study are expected in the first quarter of 2027.",
+   "source_url": "https://www.prnewswire.com/news-releases/lakewood-amedex-biotherapeutics-announces-first-patient-dosed-in-phase-2a-clinical-trial-of-nu-3-for-infected-diabetic-foot-ulcers-302888387.html",
+   "source": "company guidance (company release)",
+   "readout_described": "topline data",
+   "date_quote": "Topline data from the Phase 2a study are expected in the first quarter of 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-09-24)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Mildly infected diabetic foot ulcers"
+  },
+  "dm": "2027-03"
+ },
+ {
+  "id": "readout_igc_2027-01-31-calma",
+  "t": "IGC",
+  "company": "IGC Pharma, Inc.",
+  "d": "2027-01-31",
+  "dp": "year",
+  "name": "IGC-AD1 Phase 2 CALMA topline (agitation in Alzheimer's dementia)",
+  "type": "Readout",
+  "ta": "Neurology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.accessnewswire.com/newsroom/en/biotechnology/igc-pharma-completes-dosing-in-phase-2-calma-trial-of-igc-ad1-for-agitation-in-alzhei-1253231",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Agitation in Alzheimer's dementia",
+   "market_cap_usd": null,
+   "program": "IGC-AD1",
+   "trial": "CALMA (Phase 2)",
+   "guided_precision": "window",
+   "guided_window": "2026-12-01..2027-01-31",
+   "guided_label": "during the December 2026/January 2027 timeframe",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-18",
+   "guidance_text": "The Company anticipates reporting topline results during the December 2026/January 2027 timeframe, subject to clinical trial and data-management uncertainties.",
+   "source_url": "https://www.accessnewswire.com/newsroom/en/biotechnology/igc-pharma-completes-dosing-in-phase-2-calma-trial-of-igc-ad1-for-agitation-in-alzhei-1253231",
+   "source": "company guidance (company release)",
+   "readout_described": "topline results",
+   "date_quote": "The Company anticipates reporting topline results during the December 2026/January 2027 timeframe, subject to clinical trial and data-management uncertainties.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-01-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-18)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Agitation in Alzheimer's dementia"
+  }
+ },
+ {
+  "id": "readout_lxeo_2027-12-31-sunrise-fa2",
+  "t": "LXEO",
+  "company": "Lexeo Therapeutics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "LX2006 SUNRISE-FA 2 topline (Friedreich ataxia cardiomyopathy)",
+  "type": "Readout",
+  "ta": "Rare Disease",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526462015/lxeo-ex99_3.htm",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Friedreich ataxia cardiomyopathy",
+   "market_cap_usd": null,
+   "program": "LX2006",
+   "trial": "SUNRISE-FA 2 (pivotal)",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "in the second half of 2027",
+   "guided_form": "8-K exhibit 99.3 (corporate presentation)",
+   "guided_filed": "2026-11-16",
+   "guidance_text": "Expect topline data in the second half of 2027 and a potential BLA filing in the first half of 2028",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526462015/lxeo-ex99_3.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline data",
+   "date_quote": "Expect topline data in the second half of 2027 and a potential BLA filing in the first half of 2028",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (8-K exhibit 99.3 (corporate presentation) 2026-11-16)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Friedreich ataxia cardiomyopathy"
+  }
+ },
+ {
+  "id": "readout_ird_2027-12-31-opgx-lca5",
+  "t": "IRD",
+  "company": "Opus Genetics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "OPGx-LCA5 registrational Phase 3 six-month efficacy topline",
+  "type": "Readout",
+  "ta": "Ophthalmology",
+  "cap": "Small",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3423388/0/en/opus-genetics-announces-first-participant-dosed-in-registrational-phase-3-trial-of-opgx-lca5-for-lca5-associated-inherited-retinal-disease.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "LCA5-associated inherited retinal disease",
+   "market_cap_usd": null,
+   "program": "OPGx-LCA5",
+   "trial": "Registrational Phase 3",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "by the end of 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-17",
+   "guidance_text": "The Company remains on track to report topline six-month efficacy data by the end of 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/17/3423388/0/en/opus-genetics-announces-first-participant-dosed-in-registrational-phase-3-trial-of-opgx-lca5-for-lca5-associated-inherited-retinal-disease.html",
+   "source": "company guidance (company release)",
+   "readout_described": "topline six-month efficacy data",
+   "date_quote": "The Company remains on track to report topline six-month efficacy data by the end of 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-17)"
+    }
+   ],
+   "ta_basis": "indication named in company source: LCA5-associated inherited retinal disease"
+  }
+ },
+ {
+  "id": "readout_ixhl_2027-12-31-dreamzz",
+  "t": "IXHL",
+  "company": "Incannex Healthcare Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "IHL-42X Phase 2 DReAMzz topline (obstructive sleep apnea)",
+  "type": "Readout",
+  "ta": "Other",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/16/3422540/0/en/incannex-healthcare-reports-significant-clinical-and-corporate-progress-in-2026-and-outlines-priorities-for-2027.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Obstructive sleep apnea",
+   "market_cap_usd": null,
+   "program": "IHL-42X",
+   "trial": "DReAMzz (Phase 2)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-16",
+   "guidance_text": "The study remains on track to deliver topline results in mid-2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/16/3422540/0/en/incannex-healthcare-reports-significant-clinical-and-corporate-progress-in-2026-and-outlines-priorities-for-2027.html",
+   "source": "company guidance (company release)",
+   "readout_described": "topline results",
+   "date_quote": "The study remains on track to deliver topline results in mid-2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-16)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Obstructive sleep apnea"
+  }
+ },
+ {
+  "id": "readout_icu_2027-12-31-neutralize-aki",
+  "t": "ICU",
+  "company": "SeaStar Medical Holding Corp.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "Selective Cytopheretic Device NEUTRALIZE-AKI pivotal topline (device)",
+  "type": "Readout",
+  "ta": "Nephrology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://globenewswire.com/news-release/2026/12/21/3425122/0/en/seastar-medical-achieves-80-enrollment-in-neutralize-aki-pivotal-trial-for-acute-kidney-injury-aki.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Acute kidney injury",
+   "market_cap_usd": null,
+   "program": "Selective Cytopheretic Device (medical device)",
+   "trial": "NEUTRALIZE-AKI (pivotal device trial)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "by year-end 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-21",
+   "guidance_text": "The Company continues to anticipate complete enrollment by mid-year 2027 with topline results from the pivotal trial by year-end 2027.",
+   "source_url": "https://globenewswire.com/news-release/2026/12/21/3425122/0/en/seastar-medical-achieves-80-enrollment-in-neutralize-aki-pivotal-trial-for-acute-kidney-injury-aki.html",
+   "source": "company guidance (company release)",
+   "readout_described": "pivotal topline results",
+   "date_quote": "The Company continues to anticipate complete enrollment by mid-year 2027 with topline results from the pivotal trial by year-end 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-21)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Acute kidney injury"
+  }
+ },
+ {
+  "id": "readout_elox_2027-12-31-exact-16wk",
+  "t": "ELOX",
+  "company": "Eloxx Pharmaceuticals, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "exaluren Phase 2b EXACT 16-week topline (Alport syndrome)",
+  "type": "Readout",
+  "ta": "Nephrology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/eloxx-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update-302939970.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Nonsense mutation Alport syndrome",
+   "market_cap_usd": null,
+   "program": "exaluren",
+   "trial": "EXACT (Phase 2b, NCT07523581)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-16",
+   "guidance_text": "The Company expects to report topline data from the 16-week placebo-controlled portion in mid-2027",
+   "source_url": "https://www.prnewswire.com/news-releases/eloxx-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update-302939970.html",
+   "source": "company guidance (company release)",
+   "readout_described": "16-week placebo-controlled topline data",
+   "date_quote": "The Company expects to report topline data from the 16-week placebo-controlled portion in mid-2027 and final 32-week data by the end of 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-16)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Nonsense mutation Alport syndrome"
+  }
+ },
+ {
+  "id": "readout_elox_2027-12-31-exact-32wk",
+  "t": "ELOX",
+  "company": "Eloxx Pharmaceuticals, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "exaluren Phase 2b EXACT final 32-week data (Alport syndrome)",
+  "type": "Readout",
+  "ta": "Nephrology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/eloxx-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update-302939970.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Nonsense mutation Alport syndrome",
+   "market_cap_usd": null,
+   "program": "exaluren",
+   "trial": "EXACT (Phase 2b, NCT07523581)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "by the end of 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-16",
+   "guidance_text": "final 32-week data by the end of 2027.",
+   "source_url": "https://www.prnewswire.com/news-releases/eloxx-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update-302939970.html",
+   "source": "company guidance (company release)",
+   "readout_described": "final 32-week data",
+   "date_quote": "The Company expects to report topline data from the 16-week placebo-controlled portion in mid-2027 and final 32-week data by the end of 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-16)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Nonsense mutation Alport syndrome"
+  }
+ },
+ {
+  "id": "readout_adrx_2027-12-31-stop-hae",
+  "t": "ADRX",
+  "company": "ADARx Pharmaceuticals",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "onvuzosiran Phase 3 STOP-HAE topline (hereditary angioedema)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425011/0/en/adarx-completes-enrollment-in-phase-3-clinical-trial-for-onvuzosiran-in-hereditary-angioedema.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Hereditary angioedema",
+   "market_cap_usd": null,
+   "program": "onvuzosiran",
+   "trial": "STOP-HAE (Phase 3)",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "in the second half of 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-21",
+   "guidance_text": "Topline data from the STOP-HAE trial are anticipated in the second half of 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/21/3425011/0/en/adarx-completes-enrollment-in-phase-3-clinical-trial-for-onvuzosiran-in-hereditary-angioedema.html",
+   "source": "company guidance (company release)",
+   "readout_described": "topline data",
+   "date_quote": "Topline data from the STOP-HAE trial are anticipated in the second half of 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-21)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Hereditary angioedema"
+  }
+ },
+ {
+  "id": "readout_adrx_2027-12-31-agazisiran-igan-9mo",
+  "t": "ADRX",
+  "company": "ADARx Pharmaceuticals",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "agazisiran Phase 2 IgAN 9-month UPCR reduction data",
+  "type": "Readout",
+  "ta": "Nephrology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "IgA nephropathy",
+   "market_cap_usd": null,
+   "program": "agazisiran",
+   "trial": "Phase 2",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-12",
+   "guidance_text": "IgAN - mid-2027 (9-month UPCR reduction data)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+   "source": "company guidance (company release)",
+   "readout_described": "9-month UPCR reduction data",
+   "date_quote": "IgAN - mid-2027 (9-month UPCR reduction data)",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: IgA nephropathy"
+  }
+ },
+ {
+  "id": "readout_adrx_2027-12-31-agazisiran-igan-1yr",
+  "t": "ADRX",
+  "company": "ADARx Pharmaceuticals",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "agazisiran Phase 2 IgAN 1-year eGFR stabilization data",
+  "type": "Readout",
+  "ta": "Nephrology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "IgA nephropathy",
+   "market_cap_usd": null,
+   "program": "agazisiran",
+   "trial": "Phase 2",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "2H 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-12",
+   "guidance_text": "2H 2027 (1-year eGFR stabilization data)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+   "source": "company guidance (company release)",
+   "readout_described": "1-year eGFR stabilization data",
+   "date_quote": "2H 2027 (1-year eGFR stabilization data)",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: IgA nephropathy"
+  }
+ },
+ {
+  "id": "readout_adrx_2027-12-31-agazisiran-c3g",
+  "t": "ADRX",
+  "company": "ADARx Pharmaceuticals",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "agazisiran Phase 2 C3G data",
+  "type": "Readout",
+  "ta": "Nephrology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "C3 glomerulopathy",
+   "market_cap_usd": null,
+   "program": "agazisiran",
+   "trial": "Phase 2",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "2H 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-12",
+   "guidance_text": "C3G - 2H 2027",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Phase 2 data",
+   "date_quote": "C3G - 2H 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: C3 glomerulopathy"
+  }
+ },
+ {
+  "id": "readout_adrx_2027-12-31-agazisiran-pnh",
+  "t": "ADRX",
+  "company": "ADARx Pharmaceuticals",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "agazisiran Phase 2 PNH data",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Paroxysmal nocturnal hemoglobinuria",
+   "market_cap_usd": null,
+   "program": "agazisiran",
+   "trial": "Phase 2",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "2H 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-12",
+   "guidance_text": "PNH - 2H 2027",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+   "source": "company guidance (company release)",
+   "readout_described": "Phase 2 data",
+   "date_quote": "PNH - 2H 2027",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Paroxysmal nocturnal hemoglobinuria"
+  }
+ },
+ {
+  "id": "readout_cnsy_2027-12-31-respect-gbm",
+  "t": "CNSY",
+  "company": "Cerenome",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "REYOBIQ (rhenium Re-186 obisbemeda) Phase 2 ReSPECT-GBM topline",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/13/3403001/0/en/cerenome-reports-third-quarter-2026-financial-results-and-business-highlights-featuring-reyobiq-respect-lm-data-and-cnside-commercial-and-reimbursement-progress.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Recurrent glioblastoma",
+   "market_cap_usd": null,
+   "program": "REYOBIQ (rhenium Re-186 obisbemeda)",
+   "trial": "ReSPECT-GBM (Phase 2)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-13",
+   "guidance_text": "Cerenome expects topline data in mid-2027 following additional patient follow-up, and plans to hold an End-of-Phase 2 meeting with the FDA thereafter.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/13/3403001/0/en/cerenome-reports-third-quarter-2026-financial-results-and-business-highlights-featuring-reyobiq-respect-lm-data-and-cnside-commercial-and-reimbursement-progress.html",
+   "source": "company guidance (company release)",
+   "readout_described": "topline data",
+   "date_quote": "Cerenome expects topline data in mid-2027 following additional patient follow-up, and plans to hold an End-of-Phase 2 meeting with the FDA thereafter.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-13)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Recurrent glioblastoma"
+  }
+ },
+ {
+  "id": "readout_cnsy_2027-12-31-respect-lm",
+  "t": "CNSY",
+  "company": "Cerenome",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "REYOBIQ (rhenium Re-186 obisbemeda) ReSPECT-LM multi-dose topline",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/13/3403001/0/en/cerenome-reports-third-quarter-2026-financial-results-and-business-highlights-featuring-reyobiq-respect-lm-data-and-cnside-commercial-and-reimbursement-progress.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Leptomeningeal metastases",
+   "market_cap_usd": null,
+   "program": "REYOBIQ (rhenium Re-186 obisbemeda)",
+   "trial": "ReSPECT-LM multi-dose study",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-13",
+   "guidance_text": "Continue dose escalation in LM Multi-dose study and follow patients in ReSPECT-GBM for the anticipated mid-2027 topline readouts from both trials.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/13/3403001/0/en/cerenome-reports-third-quarter-2026-financial-results-and-business-highlights-featuring-reyobiq-respect-lm-data-and-cnside-commercial-and-reimbursement-progress.html",
+   "source": "company guidance (company release)",
+   "readout_described": "topline readout",
+   "date_quote": "Continue dose escalation in LM Multi-dose study and follow patients in ReSPECT-GBM for the anticipated mid-2027 topline readouts from both trials.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-13)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Leptomeningeal metastases"
+  }
+ },
+ {
+  "id": "readout_cty_2027-12-31-cityfxi-sad",
+  "t": "CTY",
+  "company": "City Therapeutics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "CITY-FXI Phase 1 additional SAD data",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/12/3420327/0/en/city-therapeutics-presents-phase-1-data-for-city-fxi-and-nonclinical-data-for-city-tfr2-at-ash.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Prevention of thromboembolic diseases",
+   "market_cap_usd": null,
+   "program": "CITY-FXI",
+   "trial": "Phase 1 (SAD cohorts)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-12",
+   "guidance_text": "City expects to report additional data from the SAD cohorts of the Phase 1 trial in mid-2027 and data from the MAD portion of the study in late 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/12/3420327/0/en/city-therapeutics-presents-phase-1-data-for-city-fxi-and-nonclinical-data-for-city-tfr2-at-ash.html",
+   "source": "company guidance (company release)",
+   "readout_described": "additional SAD data",
+   "date_quote": "City expects to report additional data from the SAD cohorts of the Phase 1 trial in mid-2027 and data from the MAD portion of the study in late 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Prevention of thromboembolic diseases"
+  }
+ },
+ {
+  "id": "readout_cty_2027-12-31-cityfxi-mad",
+  "t": "CTY",
+  "company": "City Therapeutics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "CITY-FXI Phase 1 MAD data",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/12/12/3420327/0/en/city-therapeutics-presents-phase-1-data-for-city-fxi-and-nonclinical-data-for-city-tfr2-at-ash.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Prevention of thromboembolic diseases",
+   "market_cap_usd": null,
+   "program": "CITY-FXI",
+   "trial": "Phase 1 (MAD portion)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in late 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-12",
+   "guidance_text": "City expects to report additional data from the SAD cohorts of the Phase 1 trial in mid-2027 and data from the MAD portion of the study in late 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/12/3420327/0/en/city-therapeutics-presents-phase-1-data-for-city-fxi-and-nonclinical-data-for-city-tfr2-at-ash.html",
+   "source": "company guidance (company release)",
+   "readout_described": "MAD data",
+   "date_quote": "City expects to report additional data from the SAD cohorts of the Phase 1 trial in mid-2027 and data from the MAD portion of the study in late 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-12-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Prevention of thromboembolic diseases"
+  }
+ },
+ {
+  "id": "readout_cty_2027-12-31-cityrbp4",
+  "t": "CTY",
+  "company": "City Therapeutics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "CITY-RBP4 Phase 1 initial data (Stargardt disease)",
+  "type": "Readout",
+  "ta": "Ophthalmology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/23/3408223/0/en/city-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Stargardt disease",
+   "market_cap_usd": null,
+   "program": "CITY-RBP4",
+   "trial": "Phase 1",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-23",
+   "guidance_text": "Report initial data from Phase 1 trial in mid-2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/23/3408223/0/en/city-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+   "source": "company guidance (company release)",
+   "readout_described": "initial data",
+   "date_quote": "Report initial data from Phase 1 trial in mid-2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-23)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Stargardt disease"
+  }
+ },
+ {
+  "id": "readout_cty_2027-12-31-citytfr2",
+  "t": "CTY",
+  "company": "City Therapeutics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "CITY-TFR2 Phase 1/2 data (anemia of chronic disease)",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.globenewswire.com/news-release/2026/11/23/3408223/0/en/city-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+  "ua": "2026-12-26T01:45:11Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Anemia associated with chronic diseases",
+   "market_cap_usd": null,
+   "program": "CITY-TFR2",
+   "trial": "Phase 1/2",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in late 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-11-23",
+   "guidance_text": "File investigational new drug application or equivalent in late 2026 and initiate a Phase 1/2 trial in early 2027, with data expected in late 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/23/3408223/0/en/city-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+   "source": "company guidance (company release)",
+   "readout_described": "data",
+   "date_quote": "File investigational new drug application or equivalent in late 2026 and initiate a Phase 1/2 trial in early 2027, with data expected in late 2027.",
+   "red_team": "2026-12-25: found by an OMW sweep of sponsor releases and filings, then re-read blind at its primary source by a second reader; quote, program, timing and date checked.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-25 from the company's own statement (press release 2026-11-23)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Anemia associated with chronic diseases"
+  }
+ },
+ {
   "id": "pdufa_uthr_2027-04-26",
   "t": "UTHR",
   "company": "United Therapeutics Corporation",
@@ -55276,7 +56317,7 @@ export default [
   "ta": "Respiratory",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-26T01:38:55Z",
+  "ua": "2026-12-26T04:03:39Z",
   "url": "/pdufa/UTHR-tyvaso-ipf",
   "_d": {
    "indication": "Idiopathic pulmonary fibrosis (IPF)",
@@ -55314,7 +56355,7 @@ export default [
   "ta": "Neurology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-26T01:38:55Z",
+  "ua": "2026-12-26T04:03:39Z",
   "url": "/pdufa/TEVA-ecopipam-tourette",
   "_d": {
    "indication": "Tourette syndrome in pediatric patients",
@@ -55355,7 +56396,7 @@ export default [
   "ta": "Immunology",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-26T01:38:55Z",
+  "ua": "2026-12-26T04:03:39Z",
   "url": "/pdufa/TAK-zasocitinib-psoriasis",
   "_d": {
    "indication": "Moderate-to-severe plaque psoriasis in adults",
@@ -55397,7 +56438,7 @@ export default [
   "ta": "Respiratory",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-26T01:38:55Z",
+  "ua": "2026-12-26T04:03:39Z",
   "url": "/pdufa/AZN-tozorakimab-copd",
   "_d": {
    "indication": "Chronic obstructive pulmonary disease (COPD), add-on maintenance treatment in adults",
@@ -55434,7 +56475,7 @@ export default [
   "ta": "Rare Disease",
   "cap": "Large",
   "st": "Upcoming",
-  "ua": "2026-12-26T01:38:55Z",
+  "ua": "2026-12-26T04:03:39Z",
   "url": "/pdufa/AZN-efzimfotase-hpp",
   "_d": {
    "indication": "Hypophosphatasia (HPP) in patients aged 2 years and older",
@@ -55472,7 +56513,7 @@ export default [
   "ta": "Infectious Disease",
   "cap": "",
   "st": "Upcoming",
-  "ua": "2026-12-26T01:38:55Z",
+  "ua": "2026-12-26T04:03:39Z",
   "url": "/pdufa/CRMD-rezzayo-prophylaxis",
   "_d": {
    "indication": "Prophylaxis of invasive fungal diseases in adults undergoing allogeneic hematopoietic stem cell transplant",

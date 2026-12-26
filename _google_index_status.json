@@ -6005,6 +6005,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/decnupaz": {
+"checked": "2026-12-25",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/degevma": {
 "checked": "2026-12-24",
 "crawled": null,
