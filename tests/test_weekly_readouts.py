@@ -27,7 +27,14 @@ def main():
     # a fixture row: a registry estimate dated this week must not be listed
     fake = {"id": "readout_zzzz_test", "t": "ZZZZ", "type": "Readout", "st": "Estimated", "d": today.isoformat(),
             "dp": "day", "name": "registry-only test row", "_d": {}}
-    html, n_rep, n_dated, n_close = W.readout_sections(rows + [fake], mon, sun, nmon, nsun, today, W.esc, W.pretty)
+    # 2026-12-26 (red team, PR 988): a window with no stated last day ("around year-end 2026") is never listed as
+    # closing on its sort key; a hard end ("by year-end 2026") is.
+    soft = {"id": "readout_zzzy_test", "t": "ZZZY", "type": "Readout", "st": "Guided", "d": "2026-12-31", "dp": "year",
+            "name": "soft window test row", "_d": {"guided_label": "around year-end 2026", "guided_precision": "year"}}
+    hard = {"id": "readout_zzzx_test", "t": "ZZZX", "type": "Readout", "st": "Guided", "d": "2026-12-31", "dp": "year",
+            "name": "hard window test row", "_d": {"guided_label": "by year-end 2026", "guided_precision": "year"}}
+    html, n_rep, n_dated, n_close = W.readout_sections(rows + [fake, soft, hard], mon, sun, nmon, nsun, today, W.esc,
+                                                       W.pretty)
     page = "".join(html)
     bad = []
     if "registry-only test row" in page:
@@ -35,6 +42,10 @@ def main():
     for r in est.values():
         if f'>{r.get("t")} &middot;' in page and str(r.get("name")) in page:
             bad.append(f"registry estimate listed: {r['id']}")
+    if "soft window test row" in page:
+        bad.append("a window the company called 'around' is listed as closing on an end day it never gave")
+    if "hard window test row" not in page:
+        bad.append("a 'by year-end' window closing this week is missing from the closing list")
     if not page.count("<h2>") == 3:
         bad.append("expected three readout sections")
     # the live page, when built, carries the same counts as today's dataset

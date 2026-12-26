@@ -15,6 +15,7 @@ import datetime as dt
 import io
 import json
 import os
+import re
 import sys
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -118,6 +119,7 @@ def title_counts(decided, pending, ahead, room=None):
 
 
 def readout_sections(rows, mon, sun, nmon, nsun, today, esc, pretty):
+    from site_windows import window_label as _wl
     """2026-12-26 (OMW, search-thread gap): the week's clinical readouts, company statements only.
 
     Three lists, each from the dataset alone: readouts the company reported this week (resolution state
@@ -151,7 +153,16 @@ def readout_sections(rows, mon, sun, nmon, nsun, today, esc, pretty):
         if d.get("guided_precision") == "window" and len(gw) == 22 and gw[10:12] == "..":
             return gw[12:]
         return str(r.get("d") or "")[:10]
-    closing = sorted((r for r in guided if r.get("dp") != "day" and today.isoformat() <= wend(r) <= nsun.isoformat()),
+    # 2026-12-26 (red team, PR 988): the end day printed here is the row's sort key. It is the company's own last day
+    # only when the window has a hard end: a whole month, quarter, half or year, or "by year-end" / "by the end of".
+    # A window the company called early, mid, around or late ("around year-end 2026", "early January 2027", "mid-2027")
+    # has no last day it stated, so it is not listed as closing.
+    soft = re.compile(r"\b(early|mid|middle|around|late|approximately|about|roughly|or)\b|\bmid-", re.I)
+
+    def hard_end(r):
+        return not soft.search(str((r.get("_d") or {}).get("guided_label") or ""))
+    closing = sorted((r for r in guided if r.get("dp") != "day" and hard_end(r)
+                      and today.isoformat() <= wend(r) <= nsun.isoformat()),
                      key=lambda r: (wend(r), str(r.get("t"))))
 
     def row(r, when, label, col):
@@ -165,8 +176,10 @@ def readout_sections(rows, mon, sun, nmon, nsun, today, esc, pretty):
            + ("".join(row(r, pretty(r.get("d")), "company-dated", "#e3ba5e") for r in dated)
               or '<p class="sub">No company has dated a tracked readout to a day this week or next.</p>') + "</div>",
            f'<h2>Company readout windows closing by {short(nsun)} ({len(closing)})</h2>'
-           '<p class="sub">The company gave a window, not a day; each row shows its own words.</p><div class="grid">'
-           + ("".join(row(r, "window ends " + pretty(wend(r)), str((r.get("_d") or {}).get("guided_label") or ""),
+           '<p class="sub">The company gave a window, not a day; each row shows its own words. Windows the company '
+           'described as early, mid, around or late are left out: their last day would be ours, not theirs.</p>'
+           '<div class="grid">'
+           + ("".join(row(r, "window ends " + pretty(wend(r)), str((r.get("_d") or {}).get("guided_label") or _wl(r)),
                           "#9ec5ff") for r in closing)
               or '<p class="sub">No company readout window closes by then.</p>') + "</div>"]
     return out, len(reported), len(dated), len(closing)
