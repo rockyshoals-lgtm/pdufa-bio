@@ -243,6 +243,13 @@
    "brand": "KYGEVVI",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf",
    "by": "apply_1225zm_ucbjy_kygevvi.py"
+  },
+  {
+   "slug": "decnupaz",
+   "date": "2026-05-27",
+   "brand": "DECNUPAZ",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761460Orig1s000ltr.pdf",
+   "by": "apply_1225zn_abbv_decnupaz.py"
   }
  ]
 }

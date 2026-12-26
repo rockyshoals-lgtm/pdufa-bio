@@ -718,6 +718,24 @@ def main():
     except Exception:
         pass
 
+    # FOURTH SOURCE (2026-12-25, OMW): a second FDA decision on a company's decision day (_same_day_decisions.json;
+    # DECNUPAZ on AbbVie's May 27, 2026 LINZESS page) gets its own drug page here. It is kept out of the dataset (see
+    # inject_same_day_decisions.py); this row exists only inside this build and links to the page's block.
+    same_day_rows = []
+    try:
+        for _e in json.load(open(os.path.join(HERE, "_same_day_decisions.json"), encoding="utf-8")).get("entries", []):
+            _dy = _e["page"].rsplit("-", 3)
+            same_day_rows.append({
+                "id": _e["id"], "t": _e["t"], "company": _e.get("company"), "d": "-".join(_dy[1:]), "dp": "day",
+                "dcd": "-".join(_dy[1:]), "name": _e["name"], "type": "PDUFA", "ta": _e.get("ta", ""), "cap": "",
+                "st": "Decided", "oc": _e.get("oc"), "url": f"/fda-decision/{_e['page']}",
+                "_d": {"indication": _e.get("indication"), "brand": _e.get("brand"), "inn": _e.get("inn"),
+                       "same_day_anchor": _e["anchor"], "fda_action_date": _e.get("fda_action_date"),
+                       "fda_action_source_url": _e.get("letter"), "goal_unsourced": _e.get("goal_unsourced")}})
+        print(f"same-day source: {len(same_day_rows)} second decision(s) on a decision day")
+    except Exception:
+        pass
+
     # Confirmed readout outcomes: an event with a reported result must not be presented as an
     # upcoming catalyst on its drug page, and its row should link the company release.
     try:
@@ -748,9 +766,10 @@ def main():
         _fa = (_r.get("_d") or {}).get("fda_action_date")
         if _fa:
             FAD.setdefault((str(_r.get("t") or "").upper(), _r["d"]), _fa)
+    FAD_ALL = FAD
     drugs = {}
     rejected = []
-    for r in rows + arch_rows + manual_rows:
+    for r in rows + arch_rows + manual_rows + same_day_rows:
         # 2026-12-11 (OMW): a conference row names a meeting, never a drug. CORE cut "Heart Rhythm Society Annual
         # Meeting" to "Heart Rhythm" before ORG_WORDS could see "Society", and ten meetings had drug pages
         # (/drug/heart-rhythm, /drug/escmid-global, /drug/j-p-morgan ...); they 301 to their conference pages.
@@ -904,6 +923,12 @@ def main():
     for slug, d in sorted(drugs.items()):
         name = d["name"]
         rs = sorted(d["rows"], key=lambda r: r.get("d") or "")
+        # 2026-12-25 (OMW): a same-day row (DECNUPAZ, on the LINZESS page ABBV-2026-05-27) shares its page key with
+        # the page's own decision, so every (ticker, day) lookup below would date it by LINZESS's May 21 FDA action.
+        # On its own drug page the key carries the same-day decision's FDA day instead.
+        _sdr = {(str(r.get("t") or "").upper(), r.get("d")): r["_d"]["fda_action_date"]
+                for r in rs if (r.get("_d") or {}).get("same_day_anchor") and (r.get("_d") or {}).get("fda_action_date")}
+        FAD = {**FAD_ALL, **_sdr} if _sdr else FAD_ALL
         tks = sorted({str(r.get("t") or "").upper() for r in rs if r.get("t")})
         # 2026-12-20 (OMW): sponsor of the FDA application (the company with PDUFA rows) first, then alphabetical as before.
         # Alphabetical order put a partner ahead of the sponsor: /drug/jemperli read "For AnaptysBio" over GSK's Oct 19,
@@ -994,6 +1019,8 @@ def main():
             # were shown as "Readout, Approved" linking /fda-decision/LLY-2026-12-11, a different drug's decision.
             _fda_row = typ.upper() in ("PDUFA", "FDA ACTION", "FDA DECISION")
             outcome = arch.get((tk, day), "") if _fda_row else ""
+            if (r.get("_d") or {}).get("same_day_anchor"):
+                outcome = r.get("oc") or ""   # the second decision's own outcome, not the page's
             decided = str(r.get("st") or "").lower() == "decided"
             if decided and not outcome:
                 outcome = "decided"
@@ -1042,6 +1069,10 @@ def main():
                      else f' <span class="bad">CRL</span>' if outcome == "CRL" else "")
             href = (f"/fda-decision/{tk}-{day}" if outcome in ("Approved", "CRL")
                     else str(r.get("url") or f"/ticker/{tk}"))
+            # 2026-12-25 (OMW): a second decision on a ticker-day lives in its page's "Also decided this day" block
+            # (inject_same_day_decisions.py); link straight to it
+            if outcome in ("Approved", "CRL") and (r.get("_d") or {}).get("same_day_anchor"):
+                href += "#" + str(r["_d"]["same_day_anchor"])
             # ONE DECISION, ONE ROW (2026-09-18). This page is fed by the dataset AND by the
             # decisions archive. When a decided row's goal date equals its action date the two
             # sources produce the same (ticker, day) event, and it was rendered twice: six pages
