@@ -154,7 +154,10 @@ def main():
                + sorted(glob.glob(os.path.join(SITE, "calendar", "20[0-9][0-9]", "*", "index.html")))):
         # 2026-11-01: was "2026" only, so a goal moved INTO 2027 (AGIO, EXEL) was tagged nowhere.
         doc = io.open(cp, encoding="utf-8", errors="replace").read()
-        doc0 = re.sub(r' <span class="dm"><!--DM:[^>]*--><span[^>]*>[^<]*</span></span>', "", doc)
+        # 2026-12-26 (Gemini audit): a later step can drop the space before an existing tag, which this pattern
+        # required, so the old tag survived and a second was added (VRTX on /calendar/2027/february printed "goal
+        # date moved from 2026-11-30" twice; CORT on /calendar/2027/march). Strip every tag, with or without the space.
+        doc0 = re.sub(r'\s*<span class="dm"><!--DM:[^>]*--><span[^>]*>[^<]*</span></span>', "", doc)
         changed_doc = doc0
         for (tk, iso), (old, rid) in cal_tags.items():
             rx = re.compile(r'(<a class="row"[^>]*>\s*<div class="t">' + re.escape(tk) + r'(?:\s*/\s*[A-Z]{1,6})*\s*(?:&middot;|·)\s*'

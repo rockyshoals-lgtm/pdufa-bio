@@ -76,6 +76,15 @@ def main():
             io.open(p, encoding="utf-8", errors="replace").read()
         if "DATEMOVE:BEGIN" not in doc and "EXTN:BEGIN" not in doc and 'class="dm"' not in doc:
             continue
+        # 2026-12-26: one tag per row per page. A doubled tag (VRTX twice on /calendar/2027/february) printed the
+        # same move twice. Plant: PLANT_DUP=1 doubles a /calendar tag in memory and must FAIL.
+        if os.environ.get("PLANT_DUP") == "1" and p == os.path.join(SITE, "calendar", "index.html"):
+            doc = re.sub(r'(<span class="dm"><!--DM:[^>]*-->.*?</span></span>)', r"\1 \1", doc, count=1, flags=re.S)
+        ids = re.findall(r"<!--DM:([^>]*)-->", doc)
+        dup = sorted({i for i in ids if ids.count(i) > 1})
+        if dup:
+            fails.append(f"/{os.path.relpath(os.path.dirname(p), SITE)}: 'goal date moved' tag shown more than once "
+                         f"for {', '.join(dup)}")
         notes = (re.findall(r"<!--DATEMOVE:BEGIN-->.*?<!--DATEMOVE:END-->", doc, re.S)
                  + re.findall(r"<!--EXTN:BEGIN-->.*?<!--EXTN:END-->", doc, re.S)
                  + re.findall(r'<span class="dm">.*?</span></span>', doc, re.S))
