@@ -91,6 +91,11 @@ def main():
             elif re.fullmatch(r"\d{4}", when):
                 if when < today[:4]:
                     fails.append(f"{tk}: next catalyst {when} has passed")
+            elif re.search(r"\b20\d{2}\b", when) and re.match(r"[A-Z]", when):
+                # 2026-12-26 (PR 985): a readout guided across two years prints the company's words ("Late Q4
+                # 2027/early Q1 2028", site_windows.readout_window_words); its last year must not have passed.
+                if max(re.findall(r"\b(20\d{2})\b", when)) < today[:4]:
+                    fails.append(f"{tk}: next catalyst {when} has passed")
             else:
                 fails.append(f"{tk}: next catalyst date {when!r} is in no known form")
 
