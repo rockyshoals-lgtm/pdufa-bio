@@ -32,9 +32,9 @@ PENDING = re.compile(r"\bis under FDA review\b|\bcandidate under FDA review\b", 
 # document -- any page containing both phrases anywhere counted as resolved, and the
 # planted failure passed. A guard that cannot fail is not a guard; scope it tightly.
 RESOLVED = re.compile(r"<!--DECIDED:BEGIN-->|<!--PASSED:BEGIN-->")
-RESOLVED_TITLE = re.compile(r"<title>[^<]*(?:FDA decision:|FDA Approval: Approved|FDA Approval Announced|"
-                            r"FDA Decision: Complete Response|FDA Decision: CRL Announced)[^<]*"
-                            r"(?:Approved|Complete Response|CRL Announced|Approval Announced|Withdrawn)[^<]*</title>", re.I)
+RESOLVED_TITLE = re.compile(r"<title>[^<]*(?:FDA decision:[^<]*(?:Approved|Complete Response|Withdrawn)"
+                            r"|FDA Approval: Approved |FDA Approval Announced |"
+                            r"FDA Decision: (?:Complete Response Letter|CRL Announced) )[^<]*</title>", re.I)
 TARGET = re.compile(r'<div class="kv"><span>FDA (?:PDUFA target date|goal date[^<]*)'
                     r'</span><b>(\d{4}-\d{2}-\d{2})</b>')
 TARGET_ALT = re.compile(r"target date for [A-Z]{1,6} [^<]{0,200}?is (\d{4}-\d{2}-\d{2})")
