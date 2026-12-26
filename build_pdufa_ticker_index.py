@@ -88,7 +88,23 @@ def when(r):
     if no_goal(r):
         e = str((((r or {}).get("_d") or {}).get("expected_decision") or {}).get("when") or "")
         return "Goal date not announced" + (f"; sponsor expects a decision in {e}" if e else "")
-    return pretty(r["d"], r.get("dp") or "day")
+    return label(r)
+
+
+def label(r):
+    """A row's goal at its own precision. 2026-12-26 (red team, PR 982): a year-precision row is the year, never a
+    quarter; AstraZeneca's efzimfotase goal ("first half of 2027", _d.goal_date "H1 2027 ...") printed "Q2 2027",
+    narrower than the sponsor's words. A stated half is shown with the year."""
+    dp = r.get("dp") or "day"
+    if dp == "year":
+        half = str(((r or {}).get("_d") or {}).get("goal_date") or "")[:2].upper()
+        y = str(r["d"])[:4]
+        if half == "H1":
+            return f"first half of {y}"
+        if half == "H2":
+            return f"second half of {y}"
+        return y
+    return pretty(r["d"], dp)
 
 
 def pretty(d, dp="day"):
@@ -97,6 +113,8 @@ def pretty(d, dp="day"):
         return f"{MONTHS[m-1]} {day}, {y}"
     if dp == "month":
         return f"{MONTHS[m-1]} {y}"
+    if dp == "year":
+        return str(y)
     return f"Q{(m-1)//3+1} {y}"
 
 
@@ -412,7 +430,7 @@ def main():
             if dated:
                 lede = (f"{t} has {len(dated)} upcoming FDA decision date"
                         f"{'s' if len(dated) != 1 else ''}; the nearest is "
-                        f"{esc(pretty(nearest['d'], nearest.get('dp') or 'day'))} for "
+                        f"{esc(label(nearest))} for "
                         f"{esc(short_name(drug0, 60))}.")
                 if nd:
                     lede += (f" {nd} more application{'s are' if nd != 1 else ' is'} under FDA review with no goal "

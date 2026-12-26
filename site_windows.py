@@ -104,6 +104,14 @@ def window_span(row):
         # 2026-12-25: a readout guided across two years ("late 2027 or early 2028") keeps its stated window, which
         # holds the keyed day; 2028 alone would drop late 2027 (Spyre SKYLIGHT, BridgeBio FORTIFY).
         dd = row.get("_d") or {}
+        # 2026-12-26 (red team, PR 982): a PDUFA goal the sponsor stated as a half ("first half of 2027"; AstraZeneca
+        # efzimfotase) carries _d.goal_date "H1 2027 ..." and is keyed June 30 with year precision; its span is that
+        # half. Unannounced resubmission windows keyed June 30 carry goal_date "not announced" and keep the year.
+        gd = str(dd.get("goal_date") or "")[:2].upper()
+        if row.get("type") == "PDUFA" and gd == "H1" and str(row.get("d") or "")[5:10] == "06-30":
+            return f"{y}-01-01", f"{y}-06-30"
+        if row.get("type") == "PDUFA" and gd == "H2" and str(row.get("d") or "")[5:10] == "12-31":
+            return f"{y}-07-01", f"{y}-12-31"
         gw = str(dd.get("guided_window") or "")
         if (row.get("type") == "Readout" and dd.get("guided_precision") == "window" and len(gw) == 22
                 and gw[10:12] == ".." and gw[:10] <= str(row.get("d") or "") <= gw[12:]):

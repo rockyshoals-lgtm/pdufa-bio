@@ -241,6 +241,14 @@ jobs:
         # listing row (Welgemda, BBIO 2026-11-23) left its goal on the board, and the home guard blocked every run.
         run: python sync_decisions_listing.py && python build_home_board.py
 
+      # 2026-12-26 (red team, PR 982): the calendar, year-hub and ticker-hub steps below link only event pages that
+      # exist, and the page writer ran after them, so a new PDUFA row reached /calendar/2027 and /ticker/{T} one build
+      # late (the first deploy missed 5 of PR 982's 6 rows). Write any missing event page here, before its first
+      # reader. build_pdufa_event_pages.py writes only missing upcoming pages and never touches an existing one, so the
+      # later run of it (kept for rows a step in between adds) writes nothing for these.
+      - name: "/pdufa/{TICKER}-{drug}: write new event pages before the hubs that link them"
+        run: python build_pdufa_event_pages.py
+
       # 2026-11-18 (design red team, change 7): /calendar is committed shaped (open months first, decided months
       # folded, notes at the end). Every calendar writer below expects date order, so put the page back first;
       # shape_calendar.py runs again just before the phone pass.

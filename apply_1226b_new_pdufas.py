@@ -47,7 +47,7 @@ RUNUP = "Run-up is measured for day-dated goals and decided events only"
 
 R = [
  dict(id="pdufa_uthr_2027-04-26", t="UTHR", company="United Therapeutics Corporation", d="2027-04-26", dp="day",
-      name="Tyvaso (treprostinil) inhalation solution - idiopathic pulmonary fibrosis (sNDA)", ta="Immunology",
+      name="Tyvaso (treprostinil) inhalation solution - idiopathic pulmonary fibrosis (sNDA)", ta="Respiratory",
       slug="UTHR-tyvaso-ipf", indication="Idiopathic pulmonary fibrosis (IPF)",
       source="United Therapeutics Q3 2026 investor presentation, November 4, 2026 (slides 9 and 15)",
       source_url="https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/events-and-presentations/q3-2026-investor-presentation.pdf",
@@ -90,7 +90,7 @@ R = [
       dnote="Takeda stated the PDUFA target action date as the first quarter of calendar 2027, with no day. The row is "
             "keyed to the quarter's last day as a sort key only; it is not a stated goal day."),
  dict(id="pdufa_azn_2027-03-31_tozorakimab", t="AZN", company=None, d="2027-03-31", dp="quarter",
-      name="Tozorakimab - COPD add-on maintenance (BLA)", ta="Immunology", slug="AZN-tozorakimab-copd",
+      name="Tozorakimab - COPD add-on maintenance (BLA)", ta="Respiratory", slug="AZN-tozorakimab-copd",
       indication="Chronic obstructive pulmonary disease (COPD), add-on maintenance treatment in adults",
       source="AstraZeneca press release, September 8, 2026 (BLA accepted, Priority Review)",
       source_url="https://www.astrazeneca.com/media-centre/press-releases/2026/tozorakimab-demonstrated-statistically-significant-highly-clinically-meaningful-reduction-copd-exacerbations-oberon-titania-phase-iii-trials.html",
@@ -123,7 +123,7 @@ R = [
       source="CorMedix 8-K EX-99.1, October 19, 2026 (sNDA accepted, Priority Review)",
       source_url="https://www.sec.gov/Archives/edgar/data/0001410098/000121390026110477/ea030895701ex99-1.htm",
       quote="with a Prescription Drug User Fee Act (PDUFA) target action date in Q1 2027.",
-      extra={"newer_source": "CorMedix Q3 2026 call transcript, 8-K EX-99.1, November 16, 2026",
+      extra={"newer_source": "CorMedix Q3 2026 earnings call transcript (call held November 12, 2026), 8-K EX-99.1",
              "newer_source_url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026120016/ea031221101ex99-1.htm",
              "newer_quote": "a target action date from the FDA in the first quarter of 2027.",
              "filer_note": "The sNDA was submitted by Mundipharma, CorMedix's global development partner."},
