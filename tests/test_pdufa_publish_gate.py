@@ -78,6 +78,8 @@ SPONSOR_HOSTS = {
     "CORT": ("corcept.com",),
     # 2026-12-13 (OMW sweep): Orpathys + Tagrisso NDA cited to AstraZeneca's own release
     "AZN": ("astrazeneca.com",),
+    # 2026-12-26 (OMW 2027 mining): zasocitinib NDA cited to Takeda's own release
+    "TAK": ("takeda.com",),
 }
 
 SUPP = re.compile(r"\bs(?:nda|bla)s?\b|\bsupplemental\s+(?:nda|bla|new drug application|biologics? license application)", re.I)

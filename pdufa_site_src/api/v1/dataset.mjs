@@ -55264,5 +55264,242 @@ export default [
    "runup_summary": null,
    "runup_note": "No run-up record: no usable daily closes around the decision"
   }
+ },
+ {
+  "id": "pdufa_uthr_2027-04-26",
+  "t": "UTHR",
+  "company": "United Therapeutics Corporation",
+  "d": "2027-04-26",
+  "dp": "day",
+  "name": "Tyvaso (treprostinil) inhalation solution - idiopathic pulmonary fibrosis (sNDA)",
+  "type": "PDUFA",
+  "ta": "Immunology",
+  "cap": "Large",
+  "st": "Upcoming",
+  "ua": "2026-12-26T01:38:55Z",
+  "url": "/pdufa/UTHR-tyvaso-ipf",
+  "_d": {
+   "indication": "Idiopathic pulmonary fibrosis (IPF)",
+   "event_slug": "UTHR-tyvaso-ipf",
+   "source": "United Therapeutics Q3 2026 investor presentation, November 4, 2026 (slides 9 and 15)",
+   "source_url": "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/events-and-presentations/q3-2026-investor-presentation.pdf",
+   "source_quote": "April 26, 2027 PDUFA Date Set",
+   "source_note": "Found 2026-12-26 by an OMW sweep of sponsor releases, SEC filings and investor decks, and re-read blind at the sponsor's own document by a second reader; the date is the sponsor's own statement.",
+   "earlier_source": "United Therapeutics release, September 2, 2026 (sNDA acceptance)",
+   "earlier_source_url": "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/press-releases/2026/tyvaso-ipf-snda-acceptance-press-release.pdf",
+   "earlier_quote": "United Therapeutics anticipates the agency's review to be complete in late April 2027.",
+   "app_type": "sNDA",
+   "app_type_quote": "the FDA has accepted the supplemental New Drug Application (sNDA) for nebulized Tyvaso",
+   "filed_indication": "Idiopathic pulmonary fibrosis (IPF)",
+   "indication_quote": "to treat IPF",
+   "review_type": "unstated",
+   "verified_at": "2026-12-25",
+   "date_history": [
+    {
+     "date": "2027-04-26",
+     "note": "created 2026-12-25 from the sponsor's own statement (2026-11-04)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "pdufa_teva_2027-03-31_ecopipam",
+  "t": "TEVA",
+  "company": "Teva Pharmaceutical Industries",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "dm": "2027-03",
+  "name": "Ecopipam - pediatric Tourette syndrome (NDA)",
+  "type": "PDUFA",
+  "ta": "Neurology",
+  "cap": "Large",
+  "st": "Upcoming",
+  "ua": "2026-12-26T01:38:55Z",
+  "url": "/pdufa/TEVA-ecopipam-tourette",
+  "_d": {
+   "indication": "Tourette syndrome in pediatric patients",
+   "event_slug": "TEVA-ecopipam-tourette",
+   "source": "Teva release, August 19, 2026 (GlobeNewswire; NDA accepted, Priority Review)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/08/19/3347619/0/en/index.html",
+   "source_quote": "the U.S. Food and Drug Administration (FDA) accepted the New Drug Application (NDA) for ecopipam, with a targeted action (PDUFA) date late in the first quarter of 2027.",
+   "source_note": "Found 2026-12-26 by an OMW sweep of sponsor releases, SEC filings and investor decks, and re-read blind at the sponsor's own document by a second reader; the quarter is the sponsor's own statement.",
+   "date_note": "Teva stated the PDUFA date as late in the first quarter of 2027, with no day; its November 3, 2026 results release says Q1 2027. The row is keyed to the quarter's last day as a sort key only; it is not a stated goal day.",
+   "goal_date": "Q1 2027, late in the quarter (stated by the sponsor)",
+   "newer_source": "Teva Q3 2026 results, 8-K EX-99.1, November 3, 2026",
+   "newer_source_url": "https://www.sec.gov/Archives/edgar/data/818686/000117184326007054/exh_991.htm",
+   "newer_quote": "with an action date expected in Q1 2027",
+   "app_type": "NDA",
+   "app_type_quote": "U.S. FDA Accepts Teva's New Drug Application (NDA) and Grants Priority Review for Ecopipam",
+   "filed_indication": "Tourette syndrome in pediatric patients",
+   "indication_quote": "a first-in-class investigational therapy for the treatment of pediatric patients with Tourette syndrome",
+   "review_type": "priority",
+   "verified_at": "2026-12-25",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-25 from the sponsor's own statement (2026-08-19): quarter only"
+    }
+   ]
+  }
+ },
+ {
+  "id": "pdufa_tak_2027-03-31_zasocitinib",
+  "t": "TAK",
+  "company": "Takeda Pharmaceutical Co Ltd",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "dm": "2027-03",
+  "name": "Zasocitinib (TAK-279) - moderate-to-severe plaque psoriasis (NDA)",
+  "type": "PDUFA",
+  "ta": "Immunology",
+  "cap": "Large",
+  "st": "Upcoming",
+  "ua": "2026-12-26T01:38:55Z",
+  "url": "/pdufa/TAK-zasocitinib-psoriasis",
+  "_d": {
+   "indication": "Moderate-to-severe plaque psoriasis in adults",
+   "event_slug": "TAK-zasocitinib-psoriasis",
+   "source": "Takeda release, September 14, 2026 (NDA accepted, Priority Review)",
+   "source_url": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/",
+   "source_quote": "The Prescription Drug User Fee Act (PDUFA) target action date is in the first quarter of calendar year 2027",
+   "source_note": "Found 2026-12-26 by an OMW sweep of sponsor releases, SEC filings and investor decks, and re-read blind at the sponsor's own document by a second reader; the quarter is the sponsor's own statement.",
+   "date_note": "Takeda stated the PDUFA target action date as the first quarter of calendar 2027, with no day. The row is keyed to the quarter's last day as a sort key only; it is not a stated goal day.",
+   "goal_date": "Q1 2027 (quarter stated by the sponsor)",
+   "newer_source": "Takeda Capital Markets Day, Form 6-K, December 11, 2026",
+   "newer_source_url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000355/a2026_cmd.htm",
+   "newer_quote": "U.S. PDUFA date FY2026 Q4",
+   "newer_note": "Takeda's fiscal 2026 fourth quarter is January to March 2027.",
+   "app_type": "NDA",
+   "app_type_quote": "accepted its New Drug Application (NDA) under Priority Review for zasocitinib (TAK-279) for the treatment of adults with moderate-to-severe plaque psoriasis",
+   "filed_indication": "Moderate-to-severe plaque psoriasis in adults",
+   "indication_quote": "for the treatment of adults with moderate-to-severe plaque psoriasis",
+   "review_type": "priority",
+   "verified_at": "2026-12-25",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-25 from the sponsor's own statement (2026-09-14): quarter only"
+    }
+   ]
+  }
+ },
+ {
+  "id": "pdufa_azn_2027-03-31_tozorakimab",
+  "t": "AZN",
+  "company": "AstraZeneca",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "dm": "2027-03",
+  "name": "Tozorakimab - COPD add-on maintenance (BLA)",
+  "type": "PDUFA",
+  "ta": "Immunology",
+  "cap": "Large",
+  "st": "Upcoming",
+  "ua": "2026-12-26T01:38:55Z",
+  "url": "/pdufa/AZN-tozorakimab-copd",
+  "_d": {
+   "indication": "Chronic obstructive pulmonary disease (COPD), add-on maintenance treatment in adults",
+   "event_slug": "AZN-tozorakimab-copd",
+   "source": "AstraZeneca press release, September 8, 2026 (BLA accepted, Priority Review)",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/tozorakimab-demonstrated-statistically-significant-highly-clinically-meaningful-reduction-copd-exacerbations-oberon-titania-phase-iii-trials.html",
+   "source_quote": "The Prescription Drug User Fee Act date is anticipated during the first quarter of 2027",
+   "source_note": "Found 2026-12-26 by an OMW sweep of sponsor releases, SEC filings and investor decks, and re-read blind at the sponsor's own document by a second reader; the quarter is the sponsor's own statement.",
+   "date_note": "AstraZeneca stated the PDUFA date to the quarter only (Q1 2027). The row is keyed to the quarter's last day as a sort key only; it is not a stated goal day.",
+   "goal_date": "Q1 2027 (quarter stated by the sponsor)",
+   "app_type": "BLA",
+   "app_type_quote": "Tozorakimab Biologics License Application accepted under Priority Review in US for patients with COPD",
+   "filed_indication": "Add-on maintenance treatment for adults with COPD",
+   "indication_quote": "as an add-on maintenance treatment for adult patients with COPD",
+   "review_type": "priority",
+   "verified_at": "2026-12-25",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-25 from the sponsor's own statement (2026-09-08): quarter only"
+    }
+   ]
+  }
+ },
+ {
+  "id": "pdufa_azn_2027-06-30_efzimfotase",
+  "t": "AZN",
+  "company": "AstraZeneca",
+  "d": "2027-06-30",
+  "dp": "year",
+  "name": "Efzimfotase alfa - hypophosphatasia, ages 2 and older (BLA)",
+  "type": "PDUFA",
+  "ta": "Rare Disease",
+  "cap": "Large",
+  "st": "Upcoming",
+  "ua": "2026-12-26T01:38:55Z",
+  "url": "/pdufa/AZN-efzimfotase-hpp",
+  "_d": {
+   "indication": "Hypophosphatasia (HPP) in patients aged 2 years and older",
+   "event_slug": "AZN-efzimfotase-hpp",
+   "source": "AstraZeneca press release, September 18, 2026 (BLA accepted, Priority Review)",
+   "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/efzimfotase-alfa-granted-priority-review-us-as-treatment-for-patients-with-hypophosphatasia-aged-2-years-and-older.html",
+   "source_quote": "The Prescription Drug User Fee Act (PDUFA) date, the FDA action date for its regulatory decision, is anticipated during the first half of 2027.",
+   "source_note": "Found 2026-12-26 by an OMW sweep of sponsor releases, SEC filings and investor decks, and re-read blind at the sponsor's own document by a second reader; the half-year is the sponsor's own statement.",
+   "date_note": "AstraZeneca stated the PDUFA date as the first half of 2027, with no month or day. The site has no half-year precision, so the row shows the year; it is keyed to June 30, 2027 as a sort key only, not a stated goal day.",
+   "goal_date": "H1 2027 (first half stated by the sponsor)",
+   "app_type": "BLA",
+   "app_type_quote": "Alexion, AstraZeneca's Rare Disease's Biologics License Application (BLA) for efzimfotase alfa has been accepted and granted Priority Review",
+   "filed_indication": "Hypophosphatasia (HPP) in patients aged 2 years and older",
+   "indication_quote": "for the treatment of patients with hypophosphatasia (HPP) aged ≥2 years",
+   "review_type": "priority",
+   "verified_at": "2026-12-25",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "note": "created 2026-12-25 from the sponsor's own statement (2026-09-18): half-year only"
+    }
+   ]
+  }
+ },
+ {
+  "id": "pdufa_crmd_2027-03-31_rezzayo",
+  "t": "CRMD",
+  "company": "CorMedix Inc.",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "dm": "2027-03",
+  "name": "REZZAYO (rezafungin) - prophylaxis of invasive fungal diseases in allogeneic HSCT (sNDA)",
+  "type": "PDUFA",
+  "ta": "Infectious Disease",
+  "cap": "",
+  "st": "Upcoming",
+  "ua": "2026-12-26T01:38:55Z",
+  "url": "/pdufa/CRMD-rezzayo-prophylaxis",
+  "_d": {
+   "indication": "Prophylaxis of invasive fungal diseases in adults undergoing allogeneic hematopoietic stem cell transplant",
+   "event_slug": "CRMD-rezzayo-prophylaxis",
+   "source": "CorMedix 8-K EX-99.1, October 19, 2026 (sNDA accepted, Priority Review)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001410098/000121390026110477/ea030895701ex99-1.htm",
+   "source_quote": "with a Prescription Drug User Fee Act (PDUFA) target action date in Q1 2027.",
+   "source_note": "Found 2026-12-26 by an OMW sweep of sponsor releases, SEC filings and investor decks, and re-read blind at the sponsor's own document by a second reader; the quarter is the sponsor's own statement.",
+   "date_note": "CorMedix stated the PDUFA target action date as Q1 2027, with no day. The row is keyed to the quarter's last day as a sort key only; it is not a stated goal day.",
+   "goal_date": "Q1 2027 (quarter stated by the sponsor)",
+   "newer_source": "CorMedix Q3 2026 call transcript, 8-K EX-99.1, November 16, 2026",
+   "newer_source_url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026120016/ea031221101ex99-1.htm",
+   "newer_quote": "a target action date from the FDA in the first quarter of 2027.",
+   "filer_note": "The sNDA was submitted by Mundipharma, CorMedix's global development partner.",
+   "app_type": "sNDA",
+   "app_type_quote": "has accepted for filing the supplemental New Drug Application (sNDA) seeking approval of REZZAYO (rezafungin for injection) for the prophylaxis of invasive fungal disease",
+   "filed_indication": "Prophylaxis of invasive fungal diseases in adults undergoing allogeneic HSCT",
+   "indication_quote": "for the prophylaxis of invasive fungal diseases in adults undergoing allogeneic HSCT",
+   "review_type": "priority",
+   "verified_at": "2026-12-25",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-25 from the sponsor's own statement (2026-10-19): quarter only"
+    }
+   ]
+  }
  }
 ];
