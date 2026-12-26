@@ -3003,6 +3003,11 @@
    "permanent": true
   },
   {
+   "source": "/pdufa/UTHR",
+   "destination": "/pdufa/UTHR-ralinepag",
+   "permanent": true
+  },
+  {
    "source": "/pdufa/XENE",
    "destination": "/pdufa/XENE-azetukalner",
    "permanent": true
