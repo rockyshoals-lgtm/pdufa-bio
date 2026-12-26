@@ -42,7 +42,7 @@ def main():
         pages += 1
         t = io.open(p, encoding="utf-8", errors="replace").read()
         # 2026-12-25: a same-day decision's row links its block on the day's page (#also-decnupaz)
-        links = re.findall(r'href="(/fda-decision/[A-Z]{1,6}-\d{4}-\d{2}-\d{2}(?:#[a-z0-9-]+)?)"', t)
+        links = re.findall(r'href="(/fda-decision/[A-Z]{1,6}-\d{4}-\d{2}-\d{2}(?:#also-[a-z0-9-]+)?)"', t)
         dupes = {k: v for k, v in Counter(links).items() if v > 1}
         if dupes:
             print(f"  FAIL /drug/{slug}: lists the same decision more than once: {dupes}. "
