@@ -126,6 +126,11 @@ jobs:
       # 10-22 froze three runs). Everything that refreshed is written; if any forward ticker not on
       # _price_no_feed.json got no data, the step fails NAMING it and the next step opens one PRICES issue. The
       # deploy continues on the kept values (a frozen night costs ~80% of the next day's Bing AI citations).
+      # 2026-12-25 (SEO thread): put decided /pdufa/ titles back in the form the decided-page steps read, before any
+      # step runs; answer_first_decided_titles.py (after canonicalise) converts them again. Lossless, see its docstring.
+      - name: "Restore decided event titles for the decided-page steps"
+        run: python answer_first_decided_titles.py --restore
+
       - name: Refresh prices / market caps (FMP, forward catalysts only)
         id: prices
         continue-on-error: true
@@ -1305,6 +1310,11 @@ jobs:
       # tests/test_duplicate_event_pages_canonical.py fails if this step goes missing.
       - name: "Canonicalise duplicate event pages (noindex twins, rewrite links)"
         run: python canonicalise_duplicate_event_pages.py
+
+      # 2026-12-25 (SEO thread): decided /pdufa/ titles lead with the drug and the outcome ("ZENDDMYA (Anito-cel) FDA
+      # Approval: Approved Dec 21, 2026 (GILD)"), not the ticker. After every step that writes the decided title form.
+      - name: "Answer-first decided event titles"
+        run: python answer_first_decided_titles.py
 
       # 2026-09-18: 108 pages linked /pdufa/* pages that were never built and 6 dataset rows
       # pointed at unbuilt pages. Repair runs before the sitemap so nothing dead is submitted.
