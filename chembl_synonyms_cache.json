@@ -7753,5 +7753,51 @@
  "subcutaneous": {
   "name": "subcutaneous",
   "synonyms": []
+ },
+ "ecopipam": {
+  "name": "Ecopipam",
+  "synonyms": []
+ },
+ "efzimfotase-alfa": {
+  "name": "Efzimfotase alfa",
+  "synonyms": [
+   "ALXN1850",
+   "Efzimfotasa alfa",
+   "TPP-2027",
+   "YRO201"
+  ]
+ },
+ "nu-3-topical": {
+  "name": "Nu-3 topical",
+  "synonyms": []
+ },
+ "rezzayo": {
+  "name": "REZZAYO",
+  "synonyms": [
+   "Acetate de rezafungine",
+   "Acetato de rezafungina",
+   "Biafungin acetate",
+   "CD101 acetate",
+   "CD-101 ACETATE",
+   "Rezafungin acetate",
+   "SP-3025 ACETATE"
+  ]
+ },
+ "tozorakimab": {
+  "name": "Tozorakimab",
+  "synonyms": [
+   "Medi 3506",
+   "MEDI-3506",
+   "MEDI3506"
+  ]
+ },
+ "zasocitinib": {
+  "name": "Zasocitinib",
+  "synonyms": [
+   "NDI-034858",
+   "NDI034858",
+   "TAK-279",
+   "TAK279"
+  ]
  }
 }

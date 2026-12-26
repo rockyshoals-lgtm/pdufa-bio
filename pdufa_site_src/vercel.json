@@ -3003,11 +3003,6 @@
    "permanent": true
   },
   {
-   "source": "/pdufa/UTHR",
-   "destination": "/pdufa/UTHR-ralinepag",
-   "permanent": true
-  },
-  {
    "source": "/pdufa/XENE",
    "destination": "/pdufa/XENE-azetukalner",
    "permanent": true
@@ -4473,6 +4468,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/rezafungin",
+   "destination": "/drug/rezzayo",
+   "permanent": true
+  },
+  {
    "source": "/drug/rezpegaldesleukin-zenith",
    "destination": "/drug/rezpegaldesleukin",
    "permanent": true
@@ -5245,6 +5245,11 @@
   {
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
+   "permanent": true
+  },
+  {
+   "source": "/pdufa/CRMD",
+   "destination": "/pdufa/CRMD-rezzayo-prophylaxis",
    "permanent": true
   }
  ],

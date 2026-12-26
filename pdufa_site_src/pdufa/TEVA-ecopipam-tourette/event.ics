@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-82b2e4606e2ef3d4a380@pdufa.bio
+DTSTAMP:20261226T040339Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~TEVA PDUFA: Ecopipam - pediatric Tourette syndrome (NDA)
+DESCRIPTION:Ecopipam - pediatric Tourette syndrome (NDA)\, Teva Pharmaceuti
+ cal Industries (TEVA).\nFDA PDUFA goal date: Q1 2027. The FDA goal date is
+  known only to the quarter\, so this entry spans the whole quarter rather 
+ than claiming a day.\nStatus: Upcoming.\nApplication: NDA. Filed for: Tour
+ ette syndrome in pediatric patients.\nSource for the date: https://www.glo
+ benewswire.com/news-release/2026/08/19/3347619/0/en/index.html\npdufa.bio:
+  https://www.pdufa.bio/pdufa/TEVA-ecopipam-tourette\nAll-day\, on the US E
+ astern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261226T040339Z
+URL:https://www.pdufa.bio/pdufa/TEVA-ecopipam-tourette
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

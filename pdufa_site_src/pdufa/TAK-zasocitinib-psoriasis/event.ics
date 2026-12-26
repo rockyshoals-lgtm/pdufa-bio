@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//PDUFA dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdufa-91fb37899011644fad49@pdufa.bio
+DTSTAMP:20261226T040339Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~TAK PDUFA: Zasocitinib (TAK-279) - moderate-to-severe plaque psori
+ asis (NDA)
+DESCRIPTION:Zasocitinib (TAK-279) - moderate-to-severe plaque psoriasis (ND
+ A)\, Takeda Pharmaceutical Co Ltd (TAK).\nFDA PDUFA goal date: Q1 2027. Th
+ e FDA goal date is known only to the quarter\, so this entry spans the who
+ le quarter rather than claiming a day.\nStatus: Upcoming.\nApplication: ND
+ A. Filed for: Moderate-to-severe plaque psoriasis in adults.\nSource for t
+ he date: https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-re
+ view-zasocitinib-psoriasis/\npdufa.bio: https://www.pdufa.bio/pdufa/TAK-za
+ socitinib-psoriasis\nAll-day\, on the US Eastern date. Facts only\, not in
+ vestment advice.
+LAST-MODIFIED:20261226T040339Z
+URL:https://www.pdufa.bio/pdufa/TAK-zasocitinib-psoriasis
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

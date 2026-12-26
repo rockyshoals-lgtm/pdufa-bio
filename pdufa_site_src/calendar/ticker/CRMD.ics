@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CRMD catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for CorMedix Inc. (CRMD): FDA 
+ PDUFA goal dates and their outcomes\, readouts\, conference presentations 
+ and advisory committees. Refreshed daily. All-day on the US Eastern date\;
+  an entry spanning a month or quarter is known only to that window. Each e
+ ntry links its source. Facts only\, not investment advice. https://www.pdu
+ fa.bio/ticker/CRMD
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-ace2b8aa2eff230bb965@pdufa.bio
+DTSTAMP:20261226T040339Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~CRMD PDUFA: REZZAYO (rezafungin) - prophylaxis of invasive fungal 
+ diseases in allogeneic HSCT (sNDA)
+DESCRIPTION:REZZAYO (rezafungin) - prophylaxis of invasive fungal diseases 
+ in allogeneic HSCT (sNDA)\, CorMedix Inc. (CRMD).\nFDA PDUFA goal date: Q1
+  2027. The FDA goal date is known only to the quarter\, so this entry span
+ s the whole quarter rather than claiming a day.\nStatus: Upcoming.\nApplic
+ ation: sNDA. Filed for: Prophylaxis of invasive fungal diseases in adults 
+ undergoing allogeneic HSCT.\nSource for the date: https://www.sec.gov/Arch
+ ives/edgar/data/0001410098/000121390026110477/ea030895701ex99-1.htm\npdufa
+ .bio: https://www.pdufa.bio/pdufa/CRMD-rezzayo-prophylaxis\nAll-day\, on t
+ he US Eastern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261226T040339Z
+URL:https://www.pdufa.bio/pdufa/CRMD-rezzayo-prophylaxis
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

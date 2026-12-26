@@ -216,6 +216,26 @@ URL:https://www.pdufa.bio/ticker/AZN
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pdufa-78ab32977be725222d3d@pdufa.bio
+DTSTAMP:20261226T040339Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~AZN PDUFA: Tozorakimab - COPD add-on maintenance (BLA)
+DESCRIPTION:Tozorakimab - COPD add-on maintenance (BLA)\, AstraZeneca (AZN)
+ .\nFDA PDUFA goal date: Q1 2027. The FDA goal date is known only to the qu
+ arter\, so this entry spans the whole quarter rather than claiming a day.\
+ nStatus: Upcoming.\nApplication: BLA. Filed for: Add-on maintenance treatm
+ ent for adults with COPD.\nSource for the date: https://www.astrazeneca.co
+ m/media-centre/press-releases/2026/tozorakimab-demonstrated-statistically-
+ significant-highly-clinically-meaningful-reduction-copd-exacerbations-ober
+ on-titania-phase-iii-trials.html\npdufa.bio: https://www.pdufa.bio/pdufa/A
+ ZN-tozorakimab-copd\nAll-day\, on the US Eastern date. Facts only\, not in
+ vestment advice.
+LAST-MODIFIED:20261226T040339Z
+URL:https://www.pdufa.bio/pdufa/AZN-tozorakimab-copd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-33338e9379013df5f6df@pdufa.bio
 DTSTAMP:20261213T212010Z
 DTSTART;VALUE=DATE:20270401
