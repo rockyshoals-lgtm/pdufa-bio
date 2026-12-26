@@ -43,7 +43,10 @@ def main():
             lab = html.escape(x["label"], quote=False)
             rx = re.compile(r'(<a class="row" href="' + re.escape(x["href"]) + r'">\s*<div class="t">[^<]*</div>'
                             r'<div class="d">)([^<]*)')
-            new = rx.sub(lambda m: m.group(1) + lab, new)
+            # 2026-12-26: keep the space that separated the old text from what follows it (the "goal date moved"
+            # note); dropping it glued the two ("IgA nephropathygoal date moved from 2026-11-30") and let
+            # inject_goal_date_moves miss the old note and add a second one
+            new = rx.sub(lambda m: m.group(1) + lab + (" " if m.group(2)[-1:].isspace() else ""), new)
         if new != doc:
             io.open(p, "w", encoding="utf-8").write(new)
             n += 1
