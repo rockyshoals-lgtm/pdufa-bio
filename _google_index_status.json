@@ -7427,6 +7427,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/kygevvi": {
+"checked": "2026-12-25",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/kyv-101": {
 "checked": "2026-12-24",
 "crawled": null,
@@ -10273,6 +10279,12 @@
 },
 "/drug/xmab942": {
 "checked": "2026-12-19",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/xocova": {
+"checked": "2026-12-25",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -14697,6 +14709,12 @@
 "checked": "2026-12-23",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/pdufa/SGIOY": {
+"checked": "2026-12-25",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/pdufa/SGIOY-fetroja-pediatric": {
