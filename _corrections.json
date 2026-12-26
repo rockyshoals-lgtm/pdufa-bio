@@ -3104,6 +3104,20 @@
   },
   {
    "date": "2026-12-25",
+   "page": "/ticker/ALGS",
+   "was": "Aligos's B-SUPREME topline was listed as expected in “late Q3 2027”, from its November 6, 2026 results release.",
+   "now": "Aligos's newer release of December 9, 2026 says the topline data “are expected in Q3 2027”, without “late”. The row now quotes it; the quarter is unchanged.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418712/0/en/aligos-therapeutics-announces-strategic-prioritization-of-its-clinical-hbv-portfolio-including-pevifoscorvir-sodium-and-alg-170675.html"
+  },
+  {
+   "date": "2026-12-25",
+   "page": "/ticker/HRMY",
+   "was": "Harmony's EPX-100 Phase 3 topline was listed as expected “Mid-2027”, from its November 4, 2026 investor deck.",
+   "now": "Harmony's newer release of December 7, 2026 says topline data from both Phase 3 trials, Argus and Lighthouse, are expected “by mid-2027”. The row now quotes it; the year window is unchanged.",
+   "source": "https://ir.harmonybiosciences.com/news-releases/news-release-details/harmony-biosciences-announces-clinically-meaningful-durable-18"
+  },
+  {
+   "date": "2026-12-25",
    "page": "/ticker/SABS",
    "was": "SAB Biotherapeutics' SAFEGUARD topline (SAB-142) was listed as expected in the second half of 2027, from its November 5, 2026 release.",
    "now": "SAB's 8-K of December 17, 2026 says topline data are expected “late Q4 2027/early Q1 2028”. The row now shows that window, which can run into 2028.",

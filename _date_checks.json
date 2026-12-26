@@ -1090,11 +1090,12 @@
    "note": "Q3 release highlights: 'ZB021 (oral IL-17AA/AF inhibitor) dosing ongoing in Phase 1 trial; initial clinical data expected in Q4 2026'. No ZB021 data release through 2026-11-17."
   },
   "readout_zbio_2027-12-31": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/05/3396247/0/en/zenas-biopharma-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-   "by": "red team 2026-11-17",
-   "note": "Q3 release: '... proof-of-concept trial (POC) to evaluate clinical activity and safety with data anticipated in 2027'. Nothing newer."
+   "source": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132850/tm2630913d1_ex99-1.htm",
+   "by": "manual",
+   "note": "Re-read 2026-12-26: Zenas Nov 30, 2026 8-K EX-99.1 plans to initiate the Phase 2a POC trial in psoriatic arthritis in mid-2027 and gives no data timing; it does not withdraw the Nov 5, 2026 release's 'data anticipated in 2027', which stays the row's source. Row carries a note on the Nov 30 release.",
+   "sig": "0903f896f3d4a1ea"
   },
   "readout_bolt_2027-06-30": {
    "checked": "2026-12-24",
@@ -2270,20 +2271,20 @@
    "sig": "a3f5b95edf2bd151"
   },
   "readout_hrmy_2027-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-25",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/24/3409238/0/en/harmony-biosciences-to-present-new-18-month-open-label-extension-data-from-the-epx-100-phase-3-dravet-syndrome-trial-at-the-2026-american-epilepsy-society-annual-meeting.html",
+   "source": "https://ir.harmonybiosciences.com/news-releases/news-release-details/harmony-biosciences-announces-clinically-meaningful-durable-18",
    "by": "manual",
-   "note": "Re-read the HRMY 2026-11-24 release (AES OLE poster): it gives no timing for this item, so the row's 2026-11-04 source stands.",
+   "note": "Harmony's Dec 7, 2026 EPX-100 release does not mention pitolisant HD; the row's Nov 4, 2026 deck (TLD expected in 2027) is still the newest statement on it.",
    "sig": "7519a35df4b5504d"
   },
   "readout_hrmy_2027-12-31-epx100": {
-   "checked": "2026-11-26",
-   "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/24/3409238/0/en/harmony-biosciences-to-present-new-18-month-open-label-extension-data-from-the-epx-100-phase-3-dravet-syndrome-trial-at-the-2026-american-epilepsy-society-annual-meeting.html",
+   "checked": "2026-12-25",
+   "verdict": "FIXED",
+   "source": "https://ir.harmonybiosciences.com/news-releases/news-release-details/harmony-biosciences-announces-clinically-meaningful-durable-18",
    "by": "manual",
-   "note": "Re-read the HRMY 2026-11-24 release (AES OLE poster): it gives no timing for this item, so the row's 2026-11-04 source stands.",
-   "sig": "290343ff6f4ebfca"
+   "note": "Re-sourced to Harmony Dec 7, 2026 release: topline from Argus and Lighthouse by mid-2027.",
+   "sig": "8eb9a80bb90dd745"
   },
   "readout_hrmy_2026-12-31": {
    "checked": "2026-11-27",
@@ -5519,12 +5520,12 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_algs_2027-09-30": {
-   "checked": "2026-12-11",
-   "verdict": "CONFIRMED",
+   "checked": "2026-12-25",
+   "verdict": "FIXED",
    "source": "https://www.globenewswire.com/news-release/2026/12/09/3418712/0/en/aligos-therapeutics-announces-strategic-prioritization-of-its-clinical-hbv-portfolio-including-pevifoscorvir-sodium-and-alg-170675.html",
    "by": "manual",
-   "note": "Aligos Dec 9, 2026 release: capital directed to B-SUPREME, 'topline data expected in Q3 2027'. Matches the row.",
-   "sig": "b57b4d3648d0cdbd"
+   "note": "Re-sourced to Aligos Dec 9, 2026 release: topline expected in Q3 2027.",
+   "sig": "9abe3e278a09bad4"
   },
   "readout_hcwb_2027-03-31": {
    "checked": "2026-12-18",
