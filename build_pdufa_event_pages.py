@@ -163,6 +163,22 @@ def page(r, slug):
     ind = (r.get("_d") or {}).get("indication") or ""
     d, dp = str(r.get("d", "")), str(r.get("dp") or "day")
     human, iso_claim = when_text(d, dp)
+    # 2026-12-26 (red team, PR 982): a window row's Event schema said "2027-06" (start and end) for a goal the
+    # sponsor stated as the first half of 2027, and "2027-03" for a first-quarter goal: a month the source never
+    # gave. A window is a span (site_windows.window_span); the page's label is site_windows.window_label, as on
+    # every other surface. Only pages written from now on change: this builder never overwrites a page.
+    ev_start = ev_end = iso_claim
+    say = d if dp == "day" else human
+    if dp != "day":
+        from site_windows import window_label as _wl0, window_span as _ws0
+        human = _wl0(r)
+        say = human
+        s0, e0 = _ws0(r)
+        if s0:
+            ev_start, ev_end = s0, e0
+        half = str((r.get("_d") or {}).get("goal_date") or "")[:2].upper()
+        if dp == "year" and half in ("H1", "H2"):
+            say = ("the first" if half == "H1" else "the second") + f" half of {d[:4]}"
     prec_note = ("" if dp == "day"
                  else " The sponsor has guided this window, not a specific day; the date shown "
                       "is the window, at the precision the source gave.")
@@ -172,7 +188,7 @@ def page(r, slug):
 
     q1 = f"When is the {tk} PDUFA date?"
     a1 = (f"The FDA PDUFA target date for {tk} ({comp}) is "
-          + (d if dp == "day" else human) + f" for {drug}."
+          + say + f" for {drug}."
           + prec_note + " Dates are company/FDA-sourced and can slip. Verify against primary "
                         "filings.")
     q2 = f"What is {tk}'s drug {drug.split('(')[0].strip()}?"
@@ -211,7 +227,7 @@ def page(r, slug):
                            "name": "U.S. Food and Drug Administration",
                            "url": "https://www.fda.gov"},
              "location": {"@type": "VirtualLocation", "url": url},
-             "url": url, "startDate": iso_claim, "endDate": iso_claim}]},
+             "url": url, "startDate": ev_start, "endDate": ev_end}]},
         ensure_ascii=False)
 
     # 2026-11-13: one owner formats a window (site_windows.window_label; test_cross_surface_values). The page said

@@ -207,7 +207,13 @@ def main():
                 am = AFFIL_RE.search(mask(body))
                 affil = unmask(am.group(0).strip()) if am else "Not affiliated with or endorsed by the FDA."
                 ex = leftover(body)
-                links = trailing_links(body)
+                # 2026-12-26 (red team, PR 982): inject_analytics.py owns the footer's "Privacy and analytics" link
+                # (<!--PRIV:BEGIN-->...<!--PRIV:END-->, exactly one, none when analytics is off). Re-attached here as a
+                # trailing link, it doubled on every page from the second build on, and a new page differed from the
+                # rest until its second build. Never re-attach it.
+                links = [(h, l) for h, l in
+                         trailing_links(re.sub(r"<!--PRIV:BEGIN-->.*?<!--PRIV:END-->", "", body, flags=re.S))
+                         if not (h == "/privacy" and l.strip() == "Privacy and analytics")]
                 affils[affil] += 1
                 if ex:
                     extras[ex] += 1
