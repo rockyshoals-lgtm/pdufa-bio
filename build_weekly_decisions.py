@@ -117,6 +117,61 @@ def title_counts(decided, pending, ahead, room=None):
     return bare or "none decided or due"
 
 
+def readout_sections(rows, mon, sun, nmon, nsun, today, esc, pretty):
+    """2026-12-26 (OMW, search-thread gap): the week's clinical readouts, company statements only.
+
+    Three lists, each from the dataset alone: readouts the company reported this week (resolution state
+    sponsor_release, dated in the week); company-guided readouts dated to a day this week or next; and company-guided
+    windows that close between today and the end of next week, shown in the company's own words because a window is
+    all the company gave. Registry estimates (status Estimated) never appear here: a ClinicalTrials.gov completion
+    date is not a readout date."""
+    rd = [r for r in rows if r.get("type") == "Readout"]
+    inr = lambda d, a, b: a.isoformat() <= str(d or "")[:10] <= b.isoformat()  # noqa: E731
+
+    def res(r):
+        return (r.get("_d") or {}).get("resolution") or {}
+
+    def href(r):
+        tk = str(r.get("t") or "")
+        return f"/ticker/{tk}#readouts" if os.path.exists(os.path.join(SITE, "ticker", tk, "index.html")) else "/readouts"
+
+    def name(r):
+        d = r.get("_d") or {}
+        return str(r.get("name") or d.get("program") or "")
+
+    reported = sorted((r for r in rd if res(r).get("state") == "sponsor_release" and inr(res(r).get("date"), mon, sun)),
+                      key=lambda r: (str(res(r).get("date")), str(r.get("t"))), reverse=True)
+    guided = [r for r in rd if r.get("st") == "Guided" and not res(r)]
+    dated = sorted((r for r in guided if r.get("dp") == "day" and inr(r.get("d"), mon, nsun)
+                    and str(r.get("d")) >= today.isoformat()), key=lambda r: (str(r.get("d")), str(r.get("t"))))
+
+    def wend(r):
+        d = r.get("_d") or {}
+        gw = str(d.get("guided_window") or "")
+        if d.get("guided_precision") == "window" and len(gw) == 22 and gw[10:12] == "..":
+            return gw[12:]
+        return str(r.get("d") or "")[:10]
+    closing = sorted((r for r in guided if r.get("dp") != "day" and today.isoformat() <= wend(r) <= nsun.isoformat()),
+                     key=lambda r: (wend(r), str(r.get("t"))))
+
+    def row(r, when, label, col):
+        return (f'<a class="row" href="{esc(href(r))}"><div class="t">{esc(r.get("t"))} &middot; {esc(when)} '
+                f'<span style="color:{col}">{esc(label)}</span></div><div class="d">{esc(name(r))}</div></a>')
+    out = [f'<h2>Clinical readouts reported this week ({len(reported)})</h2><div class="grid">'
+           + ("".join(row(r, pretty(res(r).get("date")), "presented" if res(r).get("kind") == "presentation" else "reported",
+                          "#7ee2a0") for r in reported)
+              or '<p class="sub">No tracked company has reported a readout this week yet.</p>') + "</div>",
+           f'<h2>Readouts the companies dated for this week and next ({len(dated)})</h2><div class="grid">'
+           + ("".join(row(r, pretty(r.get("d")), "company-dated", "#e3ba5e") for r in dated)
+              or '<p class="sub">No company has dated a tracked readout to a day this week or next.</p>') + "</div>",
+           f'<h2>Company readout windows closing by {short(nsun)} ({len(closing)})</h2>'
+           '<p class="sub">The company gave a window, not a day; each row shows its own words.</p><div class="grid">'
+           + ("".join(row(r, "window ends " + pretty(wend(r)), str((r.get("_d") or {}).get("guided_label") or ""),
+                          "#9ec5ff") for r in closing)
+              or '<p class="sub">No company readout window closes by then.</p>') + "</div>"]
+    return out, len(reported), len(dated), len(closing)
+
+
 def main():
     src = io.open(os.path.join(SITE, "api", "v1", "dataset.mjs"), encoding="utf-8", errors="replace").read().replace("\x00", "")
     rows = json.loads(src[src.index("["):src.rindex("]") + 1])
@@ -218,6 +273,8 @@ def main():
                     + "".join(up_row(r, "awaiting") for r in passed) + "</div>")
     body.append(f'<h2>Next week ({short(nmon)} to {short(nsun)})</h2><div class="grid">'
                 + ("".join(up_row(r, "goal date") for r in nxt) or '<p class="sub">No day-dated goal date falls next week.</p>') + "</div>")
+    ro_html, n_rep, n_dated, n_close = readout_sections(rows, mon, sun, nmon, nsun, today, esc, pretty)
+    body.extend(ro_html)
     body.append('<p class="sub">Every FDA decision date on pdufa.bio comes from the FDA&#x27;s own record where one is held, '
                 'otherwise from the sponsor&#x27;s announcement, and the page says which. See <a href="/fda-decisions-today">today</a>, '
                 '<a href="/fda-this-month">this month</a>, the <a href="/calendar">full PDUFA calendar</a> and '
@@ -250,7 +307,8 @@ def main():
     out = os.path.join(SITE, PATH, "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     io.open(out, "w", encoding="utf-8").write(doc)
-    print(f"/{PATH}: week {mon}..{sun}; decided {n_dec}, withdrawn {len(withdrawn)}, pending {n_pend}, passed {len(passed)}, next week {len(nxt)}")
+    print(f"/{PATH}: week {mon}..{sun}; decided {n_dec}, withdrawn {len(withdrawn)}, pending {n_pend}, passed {len(passed)}, "
+          f"next week {len(nxt)}; readouts reported {n_rep}, dated {n_dated}, windows closing {n_close}")
     return 0
 
 
