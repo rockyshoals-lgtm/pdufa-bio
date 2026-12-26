@@ -18771,7 +18771,9 @@ export default [
     "url": "https://www.sec.gov/Archives/edgar/data/0001953926/000110465926132850/tm2630913d1_ex99-1.htm",
     "quote": "We plan to advance ZB021 into a Phase 2a proof-of-concept trial in patients with psoriatic arthritis by mid-2027.",
     "note": "The Nov 30 release gives no date for the trial's data."
-   }
+   },
+   "source_note": "Zenas's newer release of November 30, 2026 (8-K EX-99.1) says it plans to initiate the Phase 2a proof-of-concept trial in psoriatic arthritis “in mid-2027” and gives no timing for its data. The November 5, 2026 statement that data are “anticipated in 2027” is the company's latest word on data timing and has not been withdrawn.",
+   "newer_source_url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132850/tm2630913d1_ex99-1.htm"
   }
  },
  {
@@ -22294,31 +22296,37 @@ export default [
   "ta": "CNS",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d2.htm",
+  "url": "https://ir.harmonybiosciences.com/news-releases/news-release-details/harmony-biosciences-announces-clinically-meaningful-durable-18",
   "ua": "2026-11-17T19:57:31Z",
   "_d": {
    "nct_id": null,
    "indication": "Dravet syndrome and Lennox-Gastaut syndrome",
    "market_cap_usd": null,
    "program": "EPX-100 (clemizole hydrochloride)",
-   "trial": "Phase 3",
+   "trial": "Phase 3 Argus and Lighthouse",
    "guided_precision": "year",
    "guided_window": "2027",
-   "guided_label": "Mid-2027",
-   "guided_form": "8-K EX-99.2",
-   "guided_filed": "2026-11-04",
-   "guidance_text": "Phase 3 Topline Data Expected Mid-2027",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d2.htm",
-   "source": "company guidance (SEC filing)",
+   "guided_label": "by mid-2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-07",
+   "guidance_text": "We remain on track to report topline data from both the Phase 3 Argus and Lighthouse trials by mid-2027.",
+   "source_url": "https://ir.harmonybiosciences.com/news-releases/news-release-details/harmony-biosciences-announces-clinically-meaningful-durable-18",
+   "source": "company guidance (company release)",
    "readout_described": "Phase 3 topline data",
    "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Slide 15: 'ONGOING PHASE 3 TRIALS IN LENNOX-GASTAUT SYNDROME & DRAVET SYNDROME' and 'Phase 3 Topline Data Expected Mid-2027' verbatim. ARGUS appears only as the OLE and LIGHTHOUSE does not appear in the deck, so trial set to 'Phase 3'.",
    "date_history": [
     {
      "date": "2027-12-31",
      "note": "created 2026-11-17 from the company's own statement (8-K EX-99.2 2026-11-04)"
+    },
+    {
+     "date": "2027-12-31",
+     "changed": "2026-12-25",
+     "why": "Re-sourced to the company's newer statement (press release 2026-12-07): “We remain on track to report topline data from both the Phase 3 Argus and Lighthouse trials by mid-2027.”. Was “Mid-2027” (2026-11-04); window unchanged."
     }
    ],
-   "ta_basis": "Sponsor SEC filing: indication stated as Dravet syndrome and Lennox-Gastaut syndrome"
+   "ta_basis": "Sponsor SEC filing: indication stated as Dravet syndrome and Lennox-Gastaut syndrome",
+   "date_quote": "We remain on track to report topline data from both the Phase 3 Argus and Lighthouse trials by mid-2027."
   }
  },
  {
@@ -36344,7 +36352,7 @@ export default [
   "ta": "Infectious",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1799448/000117184326007214/exh_991.htm",
+  "url": "https://www.globenewswire.com/news-release/2026/12/09/3418712/0/en/aligos-therapeutics-announces-strategic-prioritization-of-its-clinical-hbv-portfolio-including-pevifoscorvir-sodium-and-alg-170675.html",
   "ua": "2026-11-26T23:19:37Z",
   "_d": {
    "nct_id": null,
@@ -36354,12 +36362,12 @@ export default [
    "trial": "B-SUPREME Phase 2 (HBeAg+ and HBeAg- cohorts)",
    "guided_precision": "quarter",
    "guided_window": "2027-Q3",
-   "guided_label": "late Q3 2027",
-   "guided_form": "8-K",
-   "guided_filed": "2026-11-06",
-   "guidance_text": "Topline data for both the HBeAg+ and HBeAg- cohorts are expected in late Q3 2027.",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1799448/000117184326007214/exh_991.htm",
-   "source": "company guidance (SEC filing)",
+   "guided_label": "Q3 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-09",
+   "guidance_text": "as it advances B-SUPREME toward topline data, which are expected in Q3 2027.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418712/0/en/aligos-therapeutics-announces-strategic-prioritization-of-its-clinical-hbv-portfolio-including-pevifoscorvir-sodium-and-alg-170675.html",
+   "source": "company guidance (company release)",
    "readout_described": "topline data for both HBeAg+ and HBeAg- cohorts",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Aligos EX-99.1 (2026-11-06): 'Topline data for both the HBeAg+ and HBeAg- cohorts are expected in late Q3 2027.' verbatim (B-SUPREME, pevifoscorvir sodium). No newer Aligos press release or 8-K found through 2026-11-26 (FMP press releases/filings: only 13G filings after 11-06; 11-05 Liver…",
    "nct_stated": "NCT06963710",
@@ -36367,9 +36375,15 @@ export default [
     {
      "date": "2027-09-30",
      "note": "created 2026-11-26 from the company's own statement (8-K 2026-11-06)"
+    },
+    {
+     "date": "2027-09-30",
+     "changed": "2026-12-25",
+     "why": "Re-sourced to the company's newer statement (press release 2026-12-09): “as it advances B-SUPREME toward topline data, which are expected in Q3 2027.”. Was “late Q3 2027” (2026-11-06); window unchanged."
     }
    ],
-   "ta_basis": "Sponsor SEC filing: indication stated as chronic hepatitis B virus (HBV) infection"
+   "ta_basis": "Sponsor SEC filing: indication stated as chronic hepatitis B virus (HBV) infection",
+   "date_quote": "as it advances B-SUPREME toward topline data, which are expected in Q3 2027."
   },
   "dm": "2027-09"
  },
