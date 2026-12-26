@@ -13893,16 +13893,20 @@ export default [
     "t7": -13.55,
     "source": "FMP split-adjusted daily closes"
    },
-   "source": "Praxis 8-K 2026-08-06 (EX-99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm",
+   "source": "Praxis release, December 15, 2026 (GlobeNewswire)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
    "review": "NDA for essential tremor; Breakthrough Therapy designation December 2025. PDUFA date January 29, 2027; mid-cycle meeting complete with no major safety or efficacy concerns identified to date and no advisory committee planned (Praxis, August 6, 2026).",
-   "source_quote": "Quarter 2026 Financial Results Mid-cycle meeting completed for ulixacaltamide HCl; FDA identified no major safety or efficacy concerns to date and does not plan to request an advisory committee meeting; PDUFA date of January 29, 2027",
+   "source_quote": "Ulixacaltamide HCl NDA continues to progress as expected with a January 29, 2027 action date.",
    "app_type": "NDA",
    "app_type_quote": "its NDAs for ulixacaltamide HCl for Essential Tremor",
    "filed_indication": "Essential tremor",
    "indication_quote": "its NDAs for ulixacaltamide HCl for Essential Tremor",
-   "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-26"
+   "verified_at": "2026-12-26",
+   "market_cap_as_of": "2026-12-26",
+   "prior_source": "Praxis 8-K 2026-08-06 (EX-99.1)",
+   "prior_source_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm",
+   "prior_source_quote": "Quarter 2026 Financial Results Mid-cycle meeting completed for ulixacaltamide HCl; FDA identified no major safety or efficacy concerns to date and does not plan to request an advisory committee meeting; PDUFA date of January 29, 2027",
+   "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm"
   }
  },
  {
