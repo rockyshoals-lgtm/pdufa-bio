@@ -4388,6 +4388,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/pivekimab-sunirine-pvzy",
+   "destination": "/drug/decnupaz",
+   "permanent": true
+  },
+  {
    "source": "/drug/plozasiran",
    "destination": "/drug/redemplo",
    "permanent": true
