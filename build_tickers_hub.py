@@ -15,6 +15,7 @@ the page is genuinely useful rather than a bare link dump.
 """
 import argparse, json, os, re, sys
 from held_rows import held as _held  # 2026-12-24
+from site_windows import readout_window_words  # 2026-12-26 (red team, PR 985)
 import datetime as dt
 
 try:
@@ -83,7 +84,7 @@ def main():
         if d >= TODAY.isoformat():
             cur = upcoming.get(t)
             if cur is None or d < cur[0]:
-                upcoming[t] = (d, r.get("type") or "", r.get("name") or "", when(d, r.get("dp")))
+                upcoming[t] = (d, r.get("type") or "", r.get("name") or "", readout_window_words(r) or when(d, r.get("dp")))
         elif re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) and (r.get("type") or "") == "PDUFA":
             # 2026-11-25: a goal date that has passed with no decision recorded is not "upcoming".
             cur = passed.get(t)

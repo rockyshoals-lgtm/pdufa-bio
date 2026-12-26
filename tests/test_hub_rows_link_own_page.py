@@ -19,6 +19,8 @@ import io
 import os
 import re
 import sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from decided_title import is_decided_title  # noqa: E402
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -45,7 +47,7 @@ def check(site):
         doc = read(p)
         m = TGT.search(doc)
         t = re.search(r"<title>([^<]*)", doc)
-        pages[slug] = (m.group(1) if m else "", bool(t) and " FDA decision: " in t.group(1))
+        pages[slug] = (m.group(1) if m else "", bool(t) and is_decided_title(t.group(1)))
     for hub in sorted(glob.glob(os.path.join(site, "ticker", "*", "index.html"))):
         doc = read(hub)
         i = doc.find("<h2>Upcoming FDA catalysts</h2>")

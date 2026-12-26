@@ -74,6 +74,19 @@ EDITS = {
                  "src": SANA_URL}},
 }
 
+def window_words(prec, gw):
+    """The stored window in words, for the row's date_history note."""
+    gw = str(gw or "")
+    if prec == "half" and len(gw) == 7 and gw[5] == "H":
+        return ("the first" if gw[6] == "1" else "the second") + f" half of {gw[:4]}"
+    if prec == "year" and len(gw) == 4:
+        return f"the year {gw}"
+    if prec == "window" and ".." in gw:
+        a, b = gw.split("..")
+        return f"{a} to {b}"
+    return f"{prec} {gw}".strip()
+
+
 def main():
     dry = "--dry-run" in sys.argv
     src = io.open(DATASET, encoding="utf-8", errors="replace").read().replace("\x00", "")
@@ -90,10 +103,15 @@ def main():
                 {"date": r["d"], "changed": DAY,
                  "why": f"Re-sourced to the company's newer statement ({e['fields']['guided_form']} "
                         f"{e['fields']['guided_filed']}): \u201c{e['fields']['date_quote']}\u201d. Was "
-                        f"\u201c{d.get('guided_label')}\u201d ({d.get('guided_filed')}); window unchanged."})
+                        f"\u201c{d.get('guided_label')}\u201d ({d.get('guided_filed')}); "
+                        + ("window unchanged." if (d.get("guided_precision"), str(d.get("guided_window"))) ==
+                           (e["fields"].get("guided_precision", d.get("guided_precision")),
+                            str(e["fields"].get("guided_window", d.get("guided_window"))))
+                           else f"window was {window_words(d.get('guided_precision'), d.get('guided_window'))}, now "
+                                f"{window_words(e['fields'].get('guided_precision'), e['fields'].get('guided_window'))}.")})
             d.update(e["fields"])
             if e.get("d") and r["d"] != e["d"]:
-                d["date_history"][-1]["why"] += (f" Keyed to the window's last day, {e['d']}, as other readouts guided "
+                d["date_history"][-1]["why"] += (f" Keyed to the window's last day, {e['d']} (was {r['d']}), as other readouts guided "
                                                  f"across two years are (Spyre SKYLIGHT, BridgeBio FORTIFY).")
                 d["date_history"][-1]["date"] = e["d"]
                 r["d"] = e["d"]
