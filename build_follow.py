@@ -216,7 +216,7 @@ def follow_strip(t, company):
             f"outcomes, readouts, conferences) appear in your calendar and stay current when a date moves or a decision "
             f"comes in; one known only to a year is added once a month or day is announced. Calendar apps refresh "
             f"subscriptions on their own schedule, and Google can take a day or longer.")
-    return (f'<div class="pdfw" role="group" aria-label="Follow {te} catalysts in a calendar">'
+    return (f'<div class="pdfw" id="follow" role="group" aria-label="Follow {te} catalysts in a calendar">'
             f'<span>Follow {te}:</span>'
             f'<a class="pdfw-p" href="{html.escape(webcal(t))}" data-fw="ticker_webcal" data-t="{te}">'
             f'Follow {te} in Apple or Outlook</a>'
@@ -412,6 +412,64 @@ def pdufa_ticker(slug, known):
     return best
 
 
+# 2026-12-25 (coordinator, from David's pasted audit: a per-row follow hook): each upcoming row of the home page's
+# "Next FDA decisions" list gets a small Follow link to its ticker hub's Follow strip (/ticker/{T}#follow: Apple or
+# Outlook, Google, the feed link). The rows' HTML is left exactly as build_home_board.py and refresh_home.py write it,
+# because both read the list up to its first </div> and by fixed row patterns (red team of #976: a wrapper div per row
+# made the next board run leave 7 stale rows outside the list). So the links are added in the browser: one block just
+# before the list carries the tickers that have a feed and a hub strip, and a small script puts a Follow link beside
+# (never inside) each matching row. Nothing promises email.
+HOME_LIST = '<div class="list">'
+HOME_LIST_H = "<h2>Next FDA decisions</h2>"
+RWF_B, RWF_E = "<!--RWF:B-->", "<!--RWF:E-->"
+RWF_BLOCK = re.compile(re.escape(RWF_B) + ".*?" + re.escape(RWF_E), re.S)
+RWF_ROW = re.compile(r'<div class="rwf">(<a class="row".*?</a>)<a class="rwfl"[^>]*>.*?</a></div>', re.S)
+RWF_CSS = (".rwf{position:relative}.rwf>.row{padding-right:86px}"
+           ".rwfl{position:absolute;right:12px;top:50%;transform:translateY(-50%);display:inline-flex;"
+           "align-items:center;min-height:28px;padding:3px 10px;border:1px solid #3a5a85;border-radius:6px;"
+           "font-size:12px;color:#e3ba5e;text-decoration:none;background:var(--card)}"
+           ".rwfl:hover{border-color:var(--gold)}.rwfl:focus-visible{outline:2px solid currentColor;outline-offset:2px}"
+           "@media(max-width:480px){.rwf>.row{padding-right:72px}.rwfl{right:8px;padding:2px 8px;font-size:11.5px}}")
+RWF_JS = ("<script>(function(){function go(){var L=document.querySelector('[data-rwf]');if(!L)return;var T={};"
+          "try{T=JSON.parse(L.getAttribute('data-rwf'))}catch(e){return}var list=L.nextElementSibling;"
+          "while(list&&!(list.classList&&list.classList.contains('list')))list=list.nextElementSibling;if(!list)return;var rows=list.querySelectorAll(':scope>a.row');"
+          "for(var i=0;i<rows.length;i++){var r=rows[i],k=r.querySelector('.tk');if(!k)continue;"
+          "var t=(k.firstChild&&k.firstChild.nodeValue||'').trim();if(!T[t])continue;var w=document.createElement('div');"
+          "w.className='rwf';r.parentNode.insertBefore(w,r);w.appendChild(r);var a=document.createElement('a');"
+          "a.className='rwfl';a.href='/ticker/'+t+'#follow';a.textContent='Follow';a.setAttribute('data-fw','home_row');"
+          "a.setAttribute('data-t',t);a.setAttribute('aria-label','Follow '+t+' FDA dates in your calendar');"
+          "a.title='Free calendar feed, no sign-up';w.appendChild(a);}}"
+          "if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>")
+
+
+def home_follow(doc, have_feed, redir):
+    """The home page with the Follow block just before its upcoming list; the rows themselves are not touched.
+    Returns (page, tickers that get a Follow link)."""
+    base = RWF_ROW.sub(r"\1", RWF_BLOCK.sub("", doc))     # also undoes the first version's wrappers
+    h = base.find(HOME_LIST_H)
+    s = base.find(HOME_LIST, h) if h >= 0 else -1
+    e = base.find("</div>", s) if s >= 0 else -1
+    if s < 0 or e < 0:
+        return base, []
+    ticks = []
+    for row in re.findall(r'<a class="row".*?</a>', base[s:e], re.S):
+        tk = re.search(r'<span class="tk">([A-Z0-9.]+)', row)
+        t = tk.group(1) if tk else ""
+        if not t or t in ticks or t not in have_feed or f"/ticker/{t}" in redir:
+            continue
+        try:
+            hdoc = io.open(os.path.join(SITE, "ticker", t, "index.html"), encoding="utf-8", errors="replace").read()
+        except OSError:
+            continue
+        if 'id="follow"' in hdoc:
+            ticks.append(t)
+    if not ticks:
+        return base, []
+    data = html.escape(json.dumps({t: 1 for t in ticks}, separators=(",", ":")), quote=True)
+    blk = f'{RWF_B}<style>{RWF_CSS}</style><span hidden data-rwf="{data}"></span>{RWF_JS}{JS}{RWF_E}'
+    return base[:s] + blk + base[s:], ticks
+
+
 def main(dry=False):
     rows = U.load_rows()
     today = U.eastern_today()
@@ -480,7 +538,17 @@ def main(dry=False):
         put(f, blk, [("<!--DFAQ:BEGIN-->", False), ("<!--SITELINKS:BEGIN-->", False), ("<footer", False)],
             "decision")
 
-    print(f"Follow: {written} ticker feed(s) under /calendar/ticker/ ({changed} changed, "
+    # 3. the home page's upcoming rows (after the hubs, whose strips now carry id="follow")
+    hf = os.path.join(SITE, "index.html")
+    hdoc = io.open(hf, encoding="utf-8", errors="replace").read()
+    new, home_ticks = home_follow(hdoc, have_feed, redir)
+    n_home = len(home_ticks)
+    if new != hdoc:
+        pages_changed += 1
+        if not dry:
+            io.open(hf, "w", encoding="utf-8", newline="").write(new)
+
+    print(f"Follow: {n_home} home row Follow link(s); {written} ticker feed(s) under /calendar/ticker/ ({changed} changed, "
           f"{sum(1 for t in tickers if events.get(t))} with entries); Follow strip on {placed['hub']} hub(s) and "
           f"{placed['pdufa']} event page(s); What's next on {placed['decision']} decision page(s); "
           f"{pages_changed} page(s) changed" + (" (dry run)" if dry else ""))
