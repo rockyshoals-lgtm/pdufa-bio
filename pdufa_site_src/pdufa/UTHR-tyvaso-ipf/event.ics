@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-09e6f75feee2e95646c7@pdufa.bio
-DTSTAMP:20261226T040339Z
+DTSTAMP:20261226T105104Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:UTHR PDUFA: Tyvaso (treprostinil) inhalation solution - idiopathic 
@@ -18,7 +18,7 @@ DESCRIPTION:Tyvaso (treprostinil) inhalation solution - idiopathic pulmonar
  ntations/q3-2026-investor-presentation.pdf\npdufa.bio: https://www.pdufa.b
  io/pdufa/UTHR-tyvaso-ipf\nAll-day\, on the US Eastern date. Facts only\, n
  ot investment advice.
-LAST-MODIFIED:20261226T040339Z
+LAST-MODIFIED:20261226T105104Z
 URL:https://www.pdufa.bio/pdufa/UTHR-tyvaso-ipf
 TRANSP:TRANSPARENT
 END:VEVENT

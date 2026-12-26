@@ -1441,6 +1441,36 @@
   "status": "unmeasured",
   "tier": null
  },
+ "ALVO|2026-12-03": {
+  "accession": null,
+  "cik": 1898416,
+  "classes": null,
+  "eve_date": "2026-12-02",
+  "eve_price": 3.8,
+  "form": null,
+  "mcap": null,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
+  "reason": "stale count",
+  "shares": null,
+  "shares_asof": "2025-12-31",
+  "status": "unmeasured",
+  "tier": null
+ },
+ "ALVO|2026-12-04": {
+  "accession": null,
+  "cik": 1898416,
+  "classes": null,
+  "eve_date": "2026-12-03",
+  "eve_price": 3.53,
+  "form": null,
+  "mcap": null,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
+  "reason": "stale count",
+  "shares": null,
+  "shares_asof": "2025-12-31",
+  "status": "unmeasured",
+  "tier": null
+ },
  "AMGN|2020-12-17": {
   "accession": "0000318154-20-000060",
   "cik": 318154,
@@ -13651,6 +13681,20 @@
   "status": "unmeasured",
   "tier": null
  },
+ "OTSKY|2025-11-25": {
+  "accession": null,
+  "classes": null,
+  "eve_date": "2025-11-24",
+  "eve_price": 27.67,
+  "form": null,
+  "mcap": null,
+  "price_source": "Polygon split-adjusted close (adjusted=true), saved in stock_runup_cache.json before 2026-11-10",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
  "OTSKY|2026-07-24": {
   "accession": null,
   "classes": null,
@@ -15011,6 +15055,21 @@
   "status": "unmeasured",
   "tier": null
  },
+ "RDY|2026-12-04": {
+  "accession": null,
+  "cik": 1135951,
+  "classes": null,
+  "eve_date": "2026-12-03",
+  "eve_price": 15.29,
+  "form": null,
+  "mcap": null,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
  "REGN|2020-05-26": {
   "accession": null,
   "cik": 872589,
@@ -16343,6 +16402,20 @@
   "shares": 32656992,
   "shares_asof": "2022-11-01",
   "split_evidence": "us-gaap:StockholdersEquityNoteStockSplitConversionRatio1 0.125 (2026-05-28)",
+  "status": "unmeasured",
+  "tier": null
+ },
+ "SGIOY|2026-06-01": {
+  "accession": null,
+  "classes": null,
+  "eve_date": "2026-05-29",
+  "eve_price": 9.33,
+  "form": null,
+  "mcap": null,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
   "status": "unmeasured",
   "tier": null
  },
@@ -17918,6 +17991,20 @@
   "shares_asof": "2026-02-13",
   "status": "measured",
   "tier": "Mid ($2B-$10B)"
+ },
+ "UCBJY|2025-11-04": {
+  "accession": null,
+  "classes": null,
+  "eve_date": "2025-11-03",
+  "eve_price": null,
+  "form": null,
+  "mcap": null,
+  "price_source": null,
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
  },
  "UNCY|2025-06-30": {
   "accession": "0001213900-25-042943",

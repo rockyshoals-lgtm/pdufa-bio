@@ -32,7 +32,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-81dd19d55ecfdb426c0f@pdufa.bio
-DTSTAMP:20261225T095120Z
+DTSTAMP:20261226T105104Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
 SUMMARY:CMPS PDUFA: COMP360 (psilocybin) - treatment-resistant depression (
@@ -45,7 +45,7 @@ DESCRIPTION:COMP360 (psilocybin) - treatment-resistant depression (NDA\, pr
  MP360-New-Drug-Application-for-Treatment-Resistant-Depression\npdufa.bio: 
  https://www.pdufa.bio/pdufa/CMPS-comp360-trd\nAll-day\, on the US Eastern 
  date. Facts only\, not investment advice.
-LAST-MODIFIED:20261225T095120Z
+LAST-MODIFIED:20261226T105104Z
 URL:https://www.pdufa.bio/pdufa/CMPS-comp360-trd
 TRANSP:TRANSPARENT
 END:VEVENT
