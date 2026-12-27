@@ -73,7 +73,16 @@ def test_conference_key_dates():
     for c in with_kd:
         tag = f'{c["code"]} {c["start"][:4]}'
         src = c.get("key_dates_source") or ""
-        if not src or host(src) != host(c.get("source") or ""):
+        # 2026-12-27: a row whose organiser link moved to a second organiser-owned page (DDW to AASLD's DDW 2027 page,
+        # ACC to its acc.org ACC.27 PDF) names the host its key dates were read on in organiser_hosts: bare host names.
+        extra = c.get("organiser_hosts") or []
+        if not isinstance(extra, list) or any(not isinstance(h, str) or "/" in h or ":" in h or "." not in h
+                                              for h in extra):
+            bad.append(f"{tag}: organiser_hosts {extra!r} is not a list of bare host names")
+            extra = []
+        hosts = {host(c.get("source") or "")} | {h.lower()[4:] if h.lower().startswith("www.") else h.lower()
+                                                 for h in extra}
+        if not src or host(src) not in hosts:
             bad.append(f"{tag}: key_dates_source {src!r} is not on the organiser's host ({c.get('source')})")
         try:
             dt.date.fromisoformat(c.get("key_dates_read") or "")
@@ -89,7 +98,7 @@ def test_conference_key_dates():
                 continue
             if k.get("source"):                          # an entry read from a second organiser page
                 sp = k.get("source_page")
-                if host(k["source"]) != host(c.get("source") or ""):
+                if host(k["source"]) not in hosts:
                     bad.append(f"{tag}: {what!r} source {k['source']!r} is not on the organiser's host")
                 if not isinstance(sp, str) or not (3 <= len(sp) <= 40) or "<" in sp:
                     bad.append(f"{tag}: {what!r} source_page {sp!r} is not the organiser's page title")
