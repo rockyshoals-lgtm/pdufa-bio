@@ -230,10 +230,10 @@
   "pdufa_prax_2027-01-29": {
    "checked": "2026-12-26",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
+   "source": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/prax-20261221.htm",
    "by": "manual",
-   "note": "Praxis release Dec 15, 2026 (GlobeNewswire, 18:00 ET): 'Ulixacaltamide HCl NDA continues to progress as expected with a January 29, 2027 action date.' No Praxis source found for a Dec 21 postmarketing-requirement statement.",
-   "sig": "902489dd30fe89aa"
+   "note": "Praxis 8-K (Item 7.01) Dec 21, 2026: 'The FDA target action date remains January 29, 2027.' and 'The Company has completed negotiations with FDA regarding postmarketing requirements and commitments for ulixacaltamide HCl in relation to the NDA for Essential Tremor.' Re-read at the SEC Dec 27 UTC. Praxis's Dec 15, 2026 release (GlobeNewswire, 18:00 ET) also states the Jan 29, 2027 action date.",
+   "sig": "2b852227ada90d02"
   },
   "pdufa_capr_2026-08-22": {
    "checked": "2026-11-17",

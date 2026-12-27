@@ -13893,20 +13893,32 @@ export default [
     "t7": -13.55,
     "source": "FMP split-adjusted daily closes"
    },
-   "source": "Praxis release, December 15, 2026 (GlobeNewswire)",
-   "source_url": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
+   "source": "Praxis 8-K (Item 7.01), December 21, 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/prax-20261221.htm",
    "review": "NDA for essential tremor; Breakthrough Therapy designation December 2025. PDUFA date January 29, 2027; mid-cycle meeting complete with no major safety or efficacy concerns identified to date and no advisory committee planned (Praxis, August 6, 2026).",
-   "source_quote": "Ulixacaltamide HCl NDA continues to progress as expected with a January 29, 2027 action date.",
+   "source_quote": "The FDA target action date remains January 29, 2027.",
    "app_type": "NDA",
    "app_type_quote": "its NDAs for ulixacaltamide HCl for Essential Tremor",
    "filed_indication": "Essential tremor",
    "indication_quote": "its NDAs for ulixacaltamide HCl for Essential Tremor",
-   "verified_at": "2026-12-26",
+   "verified_at": "2026-12-06",
    "market_cap_as_of": "2026-12-26",
-   "prior_source": "Praxis 8-K 2026-08-06 (EX-99.1)",
-   "prior_source_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm",
-   "prior_source_quote": "Quarter 2026 Financial Results Mid-cycle meeting completed for ulixacaltamide HCl; FDA identified no major safety or efficacy concerns to date and does not plan to request an advisory committee meeting; PDUFA date of January 29, 2027",
-   "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm"
+   "prior_sources": [
+    {
+     "source": "Praxis release, December 15, 2026 (GlobeNewswire)",
+     "source_url": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
+     "source_quote": "Ulixacaltamide HCl NDA continues to progress as expected with a January 29, 2027 action date."
+    },
+    {
+     "source": "Praxis 8-K 2026-08-06 (EX-99.1)",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm",
+     "source_quote": "Quarter 2026 Financial Results Mid-cycle meeting completed for ulixacaltamide HCl; FDA identified no major safety or efficacy concerns to date and does not plan to request an advisory committee meeting; PDUFA date of January 29, 2027"
+    }
+   ],
+   "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm",
+   "sponsor_caveat": "The Company has completed negotiations with FDA regarding postmarketing requirements and commitments for ulixacaltamide HCl in relation to the NDA for Essential Tremor.",
+   "sponsor_caveat_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/prax-20261221.htm",
+   "sponsor_caveat_source": "Praxis 8-K (Item 7.01), December 21, 2026"
   }
  },
  {
