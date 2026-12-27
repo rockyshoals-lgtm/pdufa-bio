@@ -3150,6 +3150,20 @@
    "was": "The home page's 2027 month buttons added up to 78 next to a line saying 67 goal dates were already set for 2027 and later. Eleven goals the sponsors gave only as a month, a quarter or the year were counted in the last month of their period (a first-quarter goal under March), although no month page lists them.",
    "now": "The month buttons count only goals with a stated day, the same goals each month page lists, and add up to 67. A separate line links the 11 goals stated as a period to their own list on /calendar/2027.",
    "source": "https://www.pdufa.bio/calendar/2027#windows"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/devices/decisions",
+   "was": "The device decisions page ended at Dec 11, 2026 and did not list GRAIL's Galleri multi-cancer detection blood test, which the FDA approved on Dec 15, 2026 (PMA P260005).",
+   "now": "Galleri is listed on Dec 15, 2026 as a PMA original approval for Grail, Inc. (GRAL), with its FDA record. The page is built from openFDA, whose device data was last updated Dec 14, 2026 and does not carry Galleri yet, so this row was read from the FDA's own PMA record page. openFDA's record replaces it once openFDA adds it.",
+   "source": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P260005"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/devices/decisions",
+   "was": "The Dec 2, 2026 approval of the SEISMIQ IVL Coronary System (PMA P260024, applicant Bolt Medical, Inc.) showed no ticker.",
+   "now": "It shows BSX. Boston Scientific completed its purchase of Bolt Medical on April 1, 2025 (its Form 10-Q for the second quarter of 2025) and announced this approval itself on Dec 2, 2026. Bolt decisions before April 1, 2025 get no ticker.",
+   "source": "https://news.bostonscientific.com/2026-12-02-Boston-Scientific-receives-FDA-approval-for-the-SEISMIQ-TM-4CE-Coronary-Intravascular-Lithotripsy-Catheter"
   }
  ],
  "legacy": [

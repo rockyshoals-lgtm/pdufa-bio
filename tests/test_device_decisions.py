@@ -78,6 +78,39 @@ def rule_checks():
         pages0 = B.hub(c0, rows0, set(), ["2015"]) + B.year_page(c0, "2015", rows0, set(), ["2015"], rows0)
         if "HDE" in pages0 or "humanitarian" in pages0.lower():
             f.append("with no HDE cache the pages still name HDE approvals")
+        # rows read from the FDA record page (device_fda_records_manual.json): added only when openFDA lacks the id,
+        # only with the FDA link built from the id, only for a listed pathway and code; a ticker only by the fetch's rules
+        man = os.path.join(tmp, "m.json")
+        pma = "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id="
+        json.dump({"rows": [
+            {"id": "P100001", "pathway": "PMA", "decision_code": "APPR", "decision_date": "2015-06-01",
+             "read_on": "2026-12-27", "fda_url": pma + "P100001", "applicant": "x"},          # openFDA has it
+            {"id": "P150002", "pathway": "PMA", "decision_code": "APPR", "decision_date": "2015-02-01",
+             "read_on": "2026-12-27", "fda_url": pma + "P150002", "applicant": "Zzqx Synthetic Diagnostics, Inc.",
+             "ticker": "ZZZZ"},                                                                   # kept, ticker ignored
+            {"id": "P150003", "pathway": "PMA", "decision_code": "APPR", "decision_date": "2015-02-02",
+             "read_on": "2026-12-27", "fda_url": "https://example.com/P150003"},                  # not the FDA link
+            {"id": "P150004", "pathway": "PMA", "decision_code": "APPR", "decision_date": "2015-02-03",
+             "read_on": "2026-12-27", "fda_url": pma + "P150005"},                                # link for another id
+            {"id": "P150006", "pathway": "PMA", "decision_code": "DENY", "decision_date": "2015-02-04",
+             "read_on": "2026-12-27", "fda_url": pma + "P150006"},                                # not an approval
+            {"id": "P150007", "pathway": "PMA", "decision_code": "APPR", "decision_date": "2015-02-05",
+             "fda_url": pma + "P150007"},                                                         # no read_on
+            {"id": "P150008S001", "pathway": "PMA", "decision_code": "APPR", "decision_date": "2015-02-06",
+             "read_on": "2026-12-27", "fda_url": pma + "P150008S001"}]}, open(man, "w"))          # supplement as original
+        cm, rm = B.load(dev, hde, man)
+        mids = [r["id"] for r in rm]
+        if mids != ["P150002", "P100001", "H140001"]:
+            f.append(f"record-page rows loaded {mids}: a duplicate, a non-FDA link, a mismatched id, a denial, an "
+                     f"unread row or a mislabeled supplement got in")
+        m2 = next((r for r in rm if r["id"] == "P150002"), {})
+        if m2.get("ticker") or m2.get("source") != "fda_record_page":
+            f.append("a record-page row kept a ticker the fetch's rules did not give, or lost its source mark")
+        if "read from the FDA's own PMA or De Novo record page" not in B.source_para(cm) or \
+                "record page" in B.source_para(c):
+            f.append("the source line does not say (only when true) that a row was read from the FDA record page")
+        if [r["id"] for r in B.load(dev, hde)[1]] != ids:
+            f.append("a test cache picked up the committed record-page rows")
         pages1 = B.hub(c, rows, set(), ["2015", "2014"]) + B.year_page(c, "2015", rows[:1], set(), ["2015"], rows)
         if "0 HDE approvals" not in pages1 or "1 HDE approvals" not in pages1 or "listing of HDE approvals" not in pages1:
             f.append("with HDE rows the hub or a year page without one does not count them")
