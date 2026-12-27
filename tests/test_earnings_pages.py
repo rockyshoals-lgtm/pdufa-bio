@@ -198,6 +198,11 @@ def page_checks(plant=False):
                           r'\1<td>January 1, 2026, 4:05 p.m. ET</td>', tdoc, count=1)
             tdoc = tdoc.replace('<tr data-earn-row=', '<tr class="x" data-earn-row=', 1)
         rows = re.findall(r'<tr[^>]*data-earn-row="([^"]+)"[^>]*>(.*?)</tr>', tdoc, re.S)
+        if B.off_topic(T[d]):
+            # not a company this site covers (status "not_tracked"): the page keeps its URL, with no period rows
+            if rows or 'data-earn="status"' not in tdoc:
+                f.append(f"/earnings/{d}: a not-tracked ticker's page must carry only its status line")
+            continue
         if len(rows) != len(P):
             f.append(f"/earnings/{d}: {len(rows)} period rows, the cache has {len(P)} periods")
         for k, cells in rows:
@@ -215,7 +220,8 @@ def page_checks(plant=False):
                 f.append(f"/earnings/{d} row {k}: days cell {tds[3]!r}, the cache gives {n!r}")
             st = B.status_of(P[k], asof)[1]
             want = (B.res_time(P[k]["results"]) if P[k]["results"] else
-                    {"postponed": "postponed by the company", "ahead": "ahead"}.get(
+                    "no results expected under this ticker (see above)" if B.ended(T[d]) and st in ("ahead", "passed")
+                    else {"postponed": "postponed by the company", "ahead": "ahead"}.get(
                         st, "no results release read for this period"))
             if res != want:
                 f.append(f"/earnings/{d} row {k}: results cell {res!r}, the cache says {want!r}")
@@ -224,7 +230,8 @@ def page_checks(plant=False):
         f.append("/earnings/data/earnings-dates.csv missing")
     else:
         rows = list(csv.DictReader(io.open(path, encoding="utf-8-sig")))
-        want = sum(1 for t in T.values() for r in t["rel"] if r.get("kind") in ("schedule", "results", "postponed")
+        want = sum(1 for t in T.values() if not B.off_topic(t) for r in t["rel"]
+                   if r.get("kind") in ("schedule", "results", "postponed")
                    and (not B.is_8k(r) or any(p["results"] is r for p in t["P"].values())))
         if len(rows) != want:
             f.append(f"CSV has {len(rows)} rows, the cache {want}")

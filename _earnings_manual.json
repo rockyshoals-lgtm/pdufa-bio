@@ -1,6 +1,244 @@
 {
  "note": "Report days read by hand on the company's own pages (OMW 2026-12-23, Eastern). Read by build_earnings_pages.add_manual. Each entry names its source; an entry that is not a press release carries source_label and source_link_text. Facts only.",
+ "status": {
+  "APGE": {
+   "kind": "ended",
+   "date": "2026-09-03",
+   "line": "AbbVie completed its acquisition of Apogee Therapeutics on September 3, 2026; Apogee's common stock ceased trading on Nasdaq before the market opened that day. No further results are expected under APGE.",
+   "url": "https://news.abbvie.com/2026-09-03-AbbVie-Completes-Acquisition-of-Apogee-Therapeutics",
+   "link_text": "AbbVie's release",
+   "read_by_hand": "2026-12-27: news.abbvie.com, \"September 03, 2026\": \"AbbVie (NYSE: ABBV) today announced that it has completed its acquisition of Apogee Therapeutics, Inc. (NASDAQ: APGE).\" / \"Apogee's common stock ceased trading on the NASDAQ stock exchange prior to market open on Sept. 3, 2026.\""
+  },
+  "APLS": {
+   "kind": "ended",
+   "date": "2026-05-14",
+   "line": "Biogen completed its acquisition of Apellis Pharmaceuticals on May 14, 2026, and Apellis shares ceased trading on Nasdaq. No further results are expected under APLS.",
+   "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-completes-acquisition-apellis-pharmaceuticals",
+   "link_text": "Biogen's release",
+   "read_by_hand": "2026-12-27: investors.biogen.com, \"May 14, 2026\": \"today announced the successful completion of the acquisition of Apellis Pharmaceuticals, Inc.\" / \"In connection with the completion of the transaction, the Apellis shares ceased trading on Nasdaq.\""
+  },
+  "APTO": {
+   "kind": "ended",
+   "date": "2026-06-30",
+   "line": "Aptose Biosciences announced on June 30, 2026 the closing of its plan of arrangement with Hanmi Pharmaceutical, completing its acquisition by Hanmi; its shares were expected to be delisted from the TSX on or about July 3, 2026. No further results are expected under APTO.",
+   "url": "https://investingnews.com/aptose-biosciences-announces-completion-of-acquisition-by-hanmi-pharmaceutical/",
+   "link_text": "Aptose's release (GlobeNewswire copy)",
+   "read_by_hand": "2026-12-27: Aptose release \"Aptose Biosciences Announces Completion of Acquisition by Hanmi Pharmaceutical\" (GlobeNewswire via QuoteMedia copy on investingnews.com), \"June 30, 2026\": \"today announced the closing of the plan of arrangement (announced on November 19, 2025 and February 24, 2026)\" / \"expected to be delisted from the TSX at the close of trading on or about July 3, 2026.\""
+  },
+  "BCAB": {
+   "kind": "note",
+   "date": "2026-08-31",
+   "line": "BioAtla said in an SEC filing signed August 28, 2026 that trading of its common stock on Nasdaq would be suspended at the opening of business on August 31, 2026, and that the stock would be eligible for quotation on the OTC Markets system under its current symbol, BCAB.",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001826892/000153949726002373/n5620_x8-8k.htm",
+   "link_text": "Form 8-K",
+   "read_by_hand": "2026-12-27: BioAtla 8-K (date of report August 26, 2026, signed August 28, 2026): \"trading of the Common Stock on Nasdaq will be suspended at the opening of business on August 31, 2026\" / \"eligible for quotation on the OTC Markets system under its current trading symbol: BCAB\""
+  },
+  "CASI": {
+   "kind": "note",
+   "date": "2026-02-26",
+   "line": "CASI Pharmaceuticals said on February 25, 2026 that its securities would be suspended from trading on Nasdaq at the open of business on February 26, 2026, and that it expected its ordinary shares to be quoted on the over-the-counter market.",
+   "url": "https://www.biospace.com/press-releases/casi-pharmaceuticals-receives-the-delisting-decision-from-the-nasdaq-hearings-panel",
+   "link_text": "CASI's release (wire copy)",
+   "read_by_hand": "2026-12-27: CASI release (wire copy on biospace.com), \"February 25, 2026\": \"the Company securities will be suspended from trading at the open of business on February 26, 2026\" / \"the Company expects that its ordinary shares will be quoted on the 'over the counter' market\""
+  },
+  "CNTA": {
+   "kind": "ended",
+   "date": "2026-06-24",
+   "line": "Eli Lilly and Company completed its acquisition of Centessa Pharmaceuticals plc on June 24, 2026. No further results are expected under CNTA.",
+   "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-completes-acquisition-centessa-pharmaceuticals-advance",
+   "link_text": "Lilly's release",
+   "read_by_hand": "2026-12-27: investor.lilly.com, \"June 24, 2026\": \"today announced the successful completion of its acquisition of Centessa Pharmaceuticals plc.\" (The release says nothing on delisting, so the page says nothing on it.)"
+  },
+  "CRNX": {
+   "kind": "ended",
+   "date": "2026-09-01",
+   "line": "Vertex completed its acquisition of Crinetics Pharmaceuticals on September 1, 2026. No further results are expected under CRNX.",
+   "url": "https://investors.vrtx.com/news-releases/news-release-details/vertex-completes-acquisition-crinetics-pharmaceuticals-and",
+   "link_text": "Vertex's release",
+   "read_by_hand": "2026-12-27: investors.vrtx.com, \"September 1, 2026\": \"Vertex completed its acquisition of Crinetics on September 1, 2026.\""
+  },
+  "HOWL": {
+   "kind": "note",
+   "date": "2026-12-17",
+   "line": "Werewolf Therapeutics said on December 17, 2026 that its stockholders approved each proposal tied to its proposed merger with Ambros Therapeutics, and that the merger is expected to close on or about December 28, 2026.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3424039/0/en/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics.html",
+   "link_text": "Werewolf's release",
+   "read_by_hand": "2026-12-27: Werewolf release, \"December 17, 2026 16:01 ET\": \"stockholders voted to approve each of the proposals presented in connection with the previously announced proposed merger\" / \"The merger is expected to close on or about December 28, 2026\". Not stated as closed. (A Nasdaq alert names AMBX from Dec 29; left off the page until the change takes effect.)"
+  },
+  "IONI": {
+   "kind": "not_tracked",
+   "date": "2026-12-03",
+   "line": "I-ON Digital Corp. describes itself as a digital-asset treasury and real-world asset tokenization company. It is not a drug, biotech or medical company, and its earnings are not tracked here. Its ticker entered this site's list through an FDA decision once filed under IONI in error; that decision was Ionis Pharmaceuticals' (IONS).",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414680/0/en/i-on-digital-corp-reports-third-quarter-and-nine-month-2026-financial-results.html",
+   "link_text": "I-ON Digital's release",
+   "read_by_hand": "2026-12-27: I-ON Digital release, \"CHICAGO, Dec. 03, 2026 (GLOBE NEWSWIRE)\": \"I-ON Digital Corp. (OTCQB: IONI) is a digital-asset treasury and real-world asset tokenization company providing digital-based enterprise solutions\". The IONI ticker came in with the Dawnzera decision filed under IONI and moved to IONS (apply_1126c_held_pages.py)."
+  },
+  "KALV": {
+   "kind": "ended",
+   "date": "2026-06-11",
+   "line": "Chiesi Group completed its acquisition of KalVista Pharmaceuticals on June 11, 2026, and KalVista's common stock ceased trading on the Nasdaq Global Market. No further results are expected under KALV.",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001348911/000114036126024949/ny20075902x2_ex99-1.htm",
+   "link_text": "the release, filed with the SEC",
+   "read_by_hand": "2026-12-27: KalVista 8-K EX-99.1, dated \"11 June, 2026\" in its dateline: Chiesi Group \"today announced the completion of its acquisition of KalVista Pharmaceuticals, Inc.\" / \"KalVista’s common stock ceased trading on the Nasdaq Global Market.\""
+  },
+  "KPTI": {
+   "kind": "note",
+   "date": "2026-11-02",
+   "line": "Karyopharm Therapeutics said on November 2, 2026 that it filed voluntary petitions under Chapter 11 of the U.S. Bankruptcy Code, under a plan providing for a merger between Ayrmid Ltd. and a reorganized Karyopharm that is expected to close in the first quarter of 2027.",
+   "url": "https://finviz.com/news/413046/karyopharm-therapeutics-inc-announces-planned-merger-with-ayrmid-ltd-to-strengthen-company-for-the-future",
+   "link_text": "Karyopharm's release (PR Newswire copy)",
+   "read_by_hand": "2026-12-27: Karyopharm release, \"NEWTON, Mass., Nov. 2, 2026 /PRNewswire/\" (copy on finviz.com): \"Karyopharm has filed voluntary petitions under Chapter 11 of the U.S. Bankruptcy Code\" / \"which provides for a merger between Ayrmid Ltd. (\"Ayrmid\") and a reorganized Karyopharm\" / \"The Transaction is expected to close in the first quarter of 2027\""
+  },
+  "NUVL": {
+   "kind": "ended",
+   "date": "2026-07-15",
+   "line": "GSK completed its acquisition of Nuvalent, Inc. on July 15, 2026. No further results are expected under NUVL.",
+   "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-nuvalent-inc/",
+   "link_text": "GSK's release",
+   "read_by_hand": "2026-12-27: gsk.com, \"15 July 2026\": \"GSK plc (LSE/NYSE: GSK) today announced completion of its acquisition of Nuvalent, Inc.\""
+  },
+  "QNCX": {
+   "kind": "ended",
+   "date": "2026-10-12",
+   "see": "IRLA",
+   "line": "Quince Therapeutics announced on October 9, 2026 that it changed its name to IRulya Therapeutics Inc., with its shares to trade on the Nasdaq Capital Market under the ticker IRLA from October 12, 2026. No further results are expected under QNCX.",
+   "url": "https://finviz.com/news/400801/quince-therapeutics-relaunches-as-irulya-therapeutics-with-a-focus-on-the-clinical-development-of-lam-001-targeting-a-key-pathway-in-pulmonary-disease",
+   "link_text": "the company's release (GlobeNewswire copy)",
+   "read_by_hand": "2026-12-27: company release (GlobeNewswire copy on finviz.com), \"October 09, 2026, 8:00 AM\": \"it has changed its name to IRulya Therapeutics Inc. effective at 4:01 p.m. Eastern Time.\" / \"will begin trading on the Nasdaq Capital Market under the ticker “IRLA” effective October 12, 2026.\""
+  },
+  "SLNO": {
+   "kind": "ended",
+   "date": "2026-05-18",
+   "line": "Neurocrine Biosciences completed its acquisition of Soleno Therapeutics; as of May 18, 2026, Soleno's common stock is no longer listed or traded on the Nasdaq Capital Market. No further results are expected under SLNO.",
+   "url": "https://www.biospace.com/press-releases/neurocrine-biosciences-completes-acquisition-of-soleno-therapeutics",
+   "link_text": "Neurocrine's release (wire copy)",
+   "read_by_hand": "2026-12-27: Neurocrine release (wire copy on biospace.com), \"May 18, 2026\": \"today announced the completion of its acquisition of Soleno Therapeutics, Inc.,\" / \"As of May 18, 2026, Soleno's common stock will no longer be listed or traded on the Nasdaq Capital Market.\""
+  },
+  "SNSE": {
+   "kind": "ended",
+   "date": "2026-06-15",
+   "see": "FTH",
+   "line": "Sensei Biotherapeutics changed its name to Faeth Therapeutics, Inc. on June 15, 2026, and its common stock was expected to begin trading under the ticker FTH on June 16, 2026. No further results are expected under SNSE.",
+   "url": "https://www.biospace.com/press-releases/sensei-biotherapeutics-announces-name-change-to-faeth-therapeutics-focused-on-advancing-piktor-an-oral-therapy-targeting-one-of-the-most-frequently-altered-pathways-in-cancer",
+   "link_text": "the company's release (wire copy)",
+   "read_by_hand": "2026-12-27: company release (wire copy on biospace.com), \"June 15, 2026\": \"Company changed name to Faeth Therapeutics, Inc. on June 15, 2026\" / \"common stock expected to begin trading under the ticker symbol “FTH” on June 16, 2026\""
+  },
+  "SWTX": {
+   "kind": "ended",
+   "date": "2025-07-01",
+   "line": "Merck KGaA, Darmstadt, Germany closed its acquisition of SpringWorks Therapeutics on July 1, 2025, and SpringWorks shares no longer trade on Nasdaq. No further results are expected under SWTX.",
+   "url": "https://www.emdgroup.com/en/news/springworks-acquisition-completed-01-07-2025",
+   "link_text": "Merck KGaA's release",
+   "read_by_hand": "2026-12-27: emdgroup.com, \"01 Jul 2025 | Darmstadt, Germany\": \"today announced that it has closed the acquisition of SpringWorks Therapeutics, Inc.\" / \"Shares in SpringWorks will no longer be traded on the Nasdaq,\""
+  },
+  "TURN": {
+   "kind": "ended",
+   "date": "2025-09-12",
+   "line": "180 Degree Capital Corp. and Mount Logan Capital Inc. closed their business combination on September 12, 2025; the combined company operates as Mount Logan Capital Inc. and was expected to begin trading on the Nasdaq Capital Market as MLCI on September 15, 2025. No further results are expected under TURN.",
+   "url": "https://d1io3yog0oux5.cloudfront.net/_15e189033743c3c25f32189aa1a32c1b/mountlogancapital/news/2025-09-12_Mount_Logan_Capital_Inc_and_180_Degree_Capital_99.pdf",
+   "link_text": "the companies' release",
+   "read_by_hand": "2026-12-27: joint release on Mount Logan Capital's investor site, \"NEW YORK and MONTCLAIR, N.J., Sept. 12, 2025 (GLOBE NEWSWIRE)\", headline \"Mount Logan Capital Inc. and 180 Degree Capital Corp. Close Strategic Business Combination\": \"The combined company will operate under the name Mount Logan Capital Inc.\" / \"is expected to begin trading on The Nasdaq Capital Market on Monday, September 15, 2025, under the ticker symbol “MLCI”.\" 180 Degree Capital was a closed-end fund, not a drug company."
+  }
+ },
  "releases": [
+  {
+   "ticker": "VERU",
+   "kind": "results",
+   "period": "quarter ended December 31, 2025 (fiscal 2026 first quarter)",
+   "period_key": "FY2026Q1",
+   "published_et": "2026-02-11",
+   "report_date": null,
+   "call_time": null,
+   "timing": null,
+   "timing_words": null,
+   "site": "sec.gov",
+   "stem": "Veru",
+   "title": "Veru Reports Fiscal 2026 First Quarter Financial Results and Clinical Program Progress",
+   "url": "https://www.sec.gov/Archives/edgar/data/863894/000119312526045527/d218771d8k.htm",
+   "read_by_hand": "2026-12-27: Veru 8-K, date of report February 11, 2026, Item 2.02: \"On February 11, 2026, Veru Inc. issued a press release (the “Press Release”)\" \"announcing results for the quarter ended December 31, 2025.\" Exhibit 99.1 headline \"Veru Reports Fiscal 2026 First Quarter Financial Results and Clinical Program Progress\", dated \"February 11, 2026\" in its dateline. The feed carried no row for it. Day only."
+  },
+  {
+   "ticker": "VERU",
+   "kind": "results",
+   "period": "Fiscal 2024 Third Quarter",
+   "period_key": "FY2024Q3",
+   "published_et": "2024-08-08 06:30",
+   "report_date": null,
+   "call_time": null,
+   "timing": null,
+   "timing_words": null,
+   "site": "ir.verupharma.com",
+   "stem": "Veru",
+   "title": "Veru Reaches Full Enrollment for Phase 2b QUALITY Clinical Study of Enobosarm for Obesity and Reports Fiscal 2024 Third Quarter Financial Results",
+   "url": "https://ir.verupharma.com/news-events/press-releases/detail/218/veru-reaches-full-enrollment-for-phase-2b-quality-clinical",
+   "source_label": "Veru's press release of August 8, 2024",
+   "source_link_text": "release",
+   "read_by_hand": "2026-12-27: ir.verupharma.com release, \"August 08, 2024 6:30am EDT\", dateline \"MIAMI, FL, Aug. 08, 2024 (GLOBE NEWSWIRE)\", headline \"... Reports Fiscal 2024 Third Quarter Financial Results\". The feed did not read it as a results release because its headline opens with the trial news."
+  },
+  {
+   "ticker": "ORGO",
+   "kind": "results",
+   "period": "First Quarter 2024",
+   "period_key": "FY2024Q1",
+   "published_et": "2024-05-09",
+   "report_date": null,
+   "call_time": null,
+   "timing": null,
+   "timing_words": null,
+   "site": "sec.gov",
+   "stem": "Organogenesis",
+   "title": "Organogenesis Holdings Inc. Reports First Quarter 2024 Financial Results",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661181/000095017024056885/orgo-ex99_1.htm",
+   "read_by_hand": "2026-12-27: Organogenesis 8-K EX-99.1, headline \"Organogenesis Holdings Inc. Reports First Quarter 2024 Financial Results\", dateline \"CANTON, Mass.,(May 9, 2024) --\". Day only."
+  },
+  {
+   "ticker": "ORGO",
+   "kind": "results",
+   "period": "Second Quarter 2024",
+   "period_key": "FY2024Q2",
+   "published_et": "2024-08-08",
+   "report_date": null,
+   "call_time": null,
+   "timing": null,
+   "timing_words": null,
+   "site": "sec.gov",
+   "stem": "Organogenesis",
+   "title": "Organogenesis Holdings Inc. Reports Second Quarter 2024 Financial Results",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661181/000095017024093893/orgo-ex99_1.htm",
+   "read_by_hand": "2026-12-27: Organogenesis 8-K EX-99.1, headline \"Organogenesis Holdings Inc. Reports Second Quarter 2024 Financial Results\", dateline \"CANTON, Mass.,(August 8, 2024)\". Day only."
+  },
+  {
+   "ticker": "ORGO",
+   "kind": "results",
+   "period": "Third Quarter 2024",
+   "period_key": "FY2024Q3",
+   "published_et": "2024-11-12",
+   "report_date": null,
+   "call_time": null,
+   "timing": null,
+   "timing_words": null,
+   "site": "sec.gov",
+   "stem": "Organogenesis",
+   "title": "Organogenesis Holdings Inc. Reports Third Quarter 2024 Financial Results",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661181/000095017024125331/orgo-ex99_1.htm",
+   "read_by_hand": "2026-12-27: Organogenesis 8-K EX-99.1, headline \"Organogenesis Holdings Inc. Reports Third Quarter 2024 Financial Results\", dateline \"CANTON, Mass.,(November 12, 2024)\". Day only."
+  },
+  {
+   "ticker": "BTAI",
+   "kind": "results",
+   "period": "Third Quarter 2024",
+   "period_key": "2024Q3",
+   "published_et": "2024-11-14 07:00",
+   "report_date": null,
+   "call_time": null,
+   "timing": null,
+   "timing_words": null,
+   "site": "globenewswire.com",
+   "stem": "BioXcel Therapeutics",
+   "title": "BioXcel Therapeutics Reports Third Quarter 2024 Financial Results",
+   "url": "https://www.globenewswire.com/news-release/2024/11/14/2981032/0/en/BioXcel-Therapeutics-Reports-Third-Quarter-2024-Financial-Results.html",
+   "read_by_hand": "2026-12-27: GlobeNewswire, \"November 14, 2024 07:00 ET\", dateline \"NEW HAVEN, Conn., Nov. 14, 2024 (GLOBE NEWSWIRE) --\", headline \"BioXcel Therapeutics Reports Third Quarter 2024 Financial Results\". The feed carried no row for it."
+  },
   {
    "ticker": "JNJ",
    "kind": "schedule",
@@ -498,9 +736,9 @@
    "period_key": "2026Q4",
    "published_et": "2026-12-27",
    "report_date": "2027-03-04",
-   "call_time": null,
-   "timing": "before_open",
-   "timing_words": "will be published on March 4, 2027, at 7 a.m. (CET)",
+   "call_time": "2 p.m. (CET) for analysts",
+   "timing": null,
+   "timing_words": "at 7 a.m. (CET)",
    "site": "emdgroup.com",
    "stem": "Merck KGaA, Darmstadt, Germany",
    "title": "Merck KGaA events: Q4 2026 results on March 4, 2027",

@@ -427,6 +427,58 @@ def add_manual(c, path=MANUAL):
     return c
 
 
+# 2026-12-27 (OMW earnings currency audit): a tracked ticker whose company no longer reports under it (acquired,
+# combined into another company, or renamed with a new ticker that has its own page), or one that is not a drug,
+# biotech or medical company at all. "status" in _earnings_manual.json holds each, read by hand at the source:
+#   kind "ended"        the page states the fact and keeps its history; the ticker leaves every list of report days
+#                       ahead or passed, since no further results are expected under it
+#   kind "not_tracked"  not a company this site covers (it entered the ticker list by a filing error); the page keeps
+#                       its URL with one line saying so, and the ticker leaves every hub list, statistic and the CSV
+#   kind "note"         a plain fact about the listing (moved to the over-the-counter market, a merger the company has
+#                       announced but not closed); printed on the page, nothing else changes
+# Every entry carries line (the sentence printed), date (ISO, when it took effect or was announced), url (https, the
+# company's or acquirer's own release or filing), link_text, and read_by_hand (the day read and the source's words).
+STATUS_KINDS = ("ended", "not_tracked", "note")
+
+
+def statuses(path=MANUAL):
+    """ticker -> status entry from _earnings_manual.json, only entries that pass the checks above."""
+    if not os.path.exists(path):
+        return {}
+    out = {}
+    for tk, st in (json.load(io.open(path, encoding="utf-8")).get("status") or {}).items():
+        if isinstance(st, dict) and st.get("kind") in STATUS_KINDS and str(st.get("line") or "").strip() and \
+                ok_url(st.get("url")) and d_of(st.get("date")) and TICKER_OK.match(tk or ""):
+            out[tk] = st
+    return out
+
+
+def status_kind(t):
+    return ((t or {}).get("status") or {}).get("kind") or ""
+
+
+def ended(t):
+    """No further results are expected under this ticker (acquired, combined, renamed), or it is not tracked."""
+    return status_kind(t) in ("ended", "not_tracked")
+
+
+def off_topic(t):
+    return status_kind(t) == "not_tracked"
+
+
+def status_html(tk, t, pages):
+    """The status sentence with its source link, and a link to the page under the company's new ticker."""
+    st = t.get("status") or {}
+    if not st:
+        return ""
+    out = (f'{esc(st["line"].strip())} (<a href="{esc(st["url"])}" rel="noopener nofollow">'
+           f'{esc(st.get("link_text") or "source")}</a>)')
+    see = st.get("see")
+    if see and see in pages and see != tk:
+        out += f' Its later results are on the <a href="/earnings/{esc(see)}">{esc(see)} earnings page</a>.'
+    return out
+
+
 def ann_text(s):
     """How an announcement is named: its own label (an investor events page) or the day of the release."""
     return s.get("source_label") or pretty(d_of(s["published_et"]))
@@ -464,6 +516,9 @@ def load(path, sec_path=SEC_CACHE):
                 rel.append(r)
         if rel:
             T[tk] = {"name": display_name(v.get("name") or tk), "rel": rel, "P": periods(rel)}
+    for tk, st in statuses().items():
+        if tk in T:
+            T[tk]["status"] = st
     return c, T
 
 
@@ -527,9 +582,13 @@ def when(s):
 def gather(T, today):
     ahead, recent, passed, by_q = [], [], [], collections.defaultdict(list)
     for tk, t in T.items():
+        if off_topic(t):
+            continue                           # not a company this site covers: in no list and no statistic
         for k, p in t["P"].items():
             s, st = status_of(p, today)
-            if st == "ahead":
+            if ended(t) and st in ("ahead", "passed"):
+                pass                           # acquired, combined or renamed: no further results under this ticker
+            elif st == "ahead":
                 ahead.append((d_of(s["report_date"]), tk, k, s, p))
             elif st == "passed":
                 passed.append((d_of(s["report_date"]), tk, k, s))
@@ -560,6 +619,8 @@ def write_csv(T, path, pages):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     rows = []
     for tk, t in T.items():
+        if off_topic(t):
+            continue
         used = {id(p["results"]) for p in t["P"].values() if p["results"]}
         for r in t["rel"]:
             if r.get("kind") not in ("schedule", "results", "postponed"):
@@ -608,7 +669,7 @@ SOURCE = ('Every date on this page comes from the company\'s own press release a
 
 def hub(T, pages, today, fetched, n_csv):
     ahead, recent, passed, by_q = gather(T, today)
-    n_tk = len(T)
+    n_tk = sum(1 for t in T.values() if not off_topic(t))
     title = "Biotech Earnings Dates Companies Have Announced | pdufa.bio"
     desc = ("Biotech and pharma earnings dates as the companies announce them in their own press releases: report days "
             "ahead and recent results. No estimated dates.")
@@ -676,7 +737,18 @@ def hub(T, pages, today, fetched, n_csv):
                      f'<td>{esc(label(k, T[tk]["P"][k]))}</td><td>{rel_link(s, ann_text(s))}</td></tr>')
         B.append('</table>' + (f'<p class="sub">The {len(passed) - 60} older ones show on each company\'s page.</p>'
                                 if len(passed) > 60 else ''))
-    lst = sorted(pages)
+    gone = sorted(tk for tk in pages if status_kind(T[tk]) == "ended")
+    if gone:
+        B += [f'<h2>No longer reporting under the ticker tracked here ({len(gone)})</h2>',
+              '<p class="sub">Companies that were acquired, combined into another company or renamed with a new '
+              'ticker. Their pages keep every date read before the change; no report day is listed for them above, '
+              'since no further results are expected under these tickers. Each line names its source.</p>',
+              '<table><tr><th>Company</th><th>What happened</th></tr>']
+        for tk in gone:
+            B.append(f'<tr data-earn-ended="{esc(tk)}"><td>{co(tk, T, pages)}</td><td>{status_html(tk, T[tk], pages)}'
+                     f'</td></tr>')
+        B.append('</table>')
+    lst = sorted(tk for tk in pages if not off_topic(T[tk]))
     B += [f'<h2>Every company with an earnings page ({len(lst)})</h2>',
           '<p class="sub">A company has a page here once its releases cover at least two periods (an announced report '
           'day or a results release for each), or show an announced report day still ahead or passed.</p>',
@@ -710,7 +782,7 @@ def ticker_page(tk, T, pages, today, fetched, site):
                                                                                  if p["postponed"] else "")
         rows.append((sort, k, p, s, st, r))
     rows.sort(key=lambda x: x[0], reverse=True)
-    nxt = [x for x in rows if x[4] == "ahead"]
+    nxt = [x for x in rows if x[4] == "ahead" and not ended(t)]
     nxt.sort(key=lambda x: x[3]["report_date"])
     if nxt:
         _, k, p, s, _, _ = nxt[0]
@@ -719,6 +791,8 @@ def ticker_page(tk, T, pages, today, fetched, site):
                 + (f', {esc(s["timing_words"])}' if s.get("timing_words") else "")
                 + (f' (per {esc(s["source_label"])}).' if s.get("source_label")
                    else f' (its release of {esc(pretty(d_of(s["published_et"])))}).'))
+    elif ended(t):
+        lede = ""
     elif any(x[4] == "postponed" and x[3] and (today - d_of(x[3]["report_date"])).days <= 90 for x in rows):
         _, k, p, s, _, _ = max((x for x in rows if x[4] == "postponed" and x[3]), key=lambda x: x[3]["published_et"])
         pp = max(p["postponed"], key=lambda x: x["published_et"])
@@ -729,7 +803,13 @@ def ticker_page(tk, T, pages, today, fetched, site):
         lede = (f'{esc(nm)} has not announced its next report day in a release read through '
                 f'{esc(fetched_et(fetched) or pretty(today))}.')
     done = [x for x in rows if x[5]]
-    if done:
+    if done and ended(t):
+        _, k, _, _, _, r = done[0]
+        lede += (f'Its last results read, for {esc(label(k, t["P"][k]))}, were {sent_as(r)} Form {form_of(r)} '
+                 f'(accepted by EDGAR {esc(fmt_et(r["published_et"]))}).' if is_8k(r) else
+                 f'Its last results release read, for {esc(label(k, t["P"][k]))}, went out on '
+                 f'{esc(fmt_et(r["published_et"]))}.')
+    elif done:
         _, k, _, _, _, r = done[0]
         if is_8k(r):
             lede += (f' Its latest results, for {esc(label(k, t["P"][k]))}, were {sent_as(r)} Form {form_of(r)} '
@@ -746,9 +826,15 @@ def ticker_page(tk, T, pages, today, fetched, site):
                 f"from {src}.")
     if len(desc) > 155:
         desc = f"{tk} earnings dates: announced report days and results dates, from {src}."
-    B = [f'<h1>{esc(nm)} ({esc(tk)}) <span class="g">earnings dates</span></h1>',
-         f'<p class="sub" data-earn="lede">{lede}</p>',
-         '<table><tr><th>Period</th><th>Report day announced</th><th>Results released</th>'
+    B = [f'<h1>{esc(nm)} ({esc(tk)}) <span class="g">earnings dates</span></h1>']
+    if t.get("status"):
+        B.append(f'<p class="sub" data-earn="status">{status_html(tk, t, pages)}</p>')
+    if off_topic(t):
+        B += ['<p class="sub"><a href="/earnings">All announced earnings dates</a></p>']
+        return mark(page(title, desc, f"/earnings/{tk}", B), f"/earnings/{tk}")
+    if lede:
+        B.append(f'<p class="sub" data-earn="lede">{lede}</p>')
+    B += ['<table><tr><th>Period</th><th>Report day announced</th><th>Results released</th>'
          '<th>Days after the period ended</th><th>Releases</th></tr>']
     for _, k, p, s, st, r in rows:
         if s:
@@ -764,6 +850,8 @@ def ticker_page(tk, T, pages, today, fetched, site):
             res = res_time(r)
         elif st == "postponed":
             res = "postponed by the company"
+        elif ended(t) and st in ("ahead", "passed"):
+            res = "no results expected under this ticker (see above)"
         elif st == "ahead":
             res = "ahead"
         else:
@@ -784,9 +872,9 @@ def ticker_page(tk, T, pages, today, fetched, site):
     if os.path.isfile(os.path.join(site, "ticker", tk, "index.html")):
         more.append(f'<a href="/ticker/{esc(tk)}">{esc(tk)} FDA dates and decisions</a>')
     more.append('<a href="/earnings">All announced earnings dates</a>')
-    lst = sorted(pages)
+    lst = sorted(x for x in pages if not off_topic(T[x]) or x == tk)
     i = lst.index(tk)
-    near = [x for x in lst[max(0, i - 3):i] + lst[i + 1:i + 4]]
+    near = [x for x in lst[max(0, i - 3):i] + lst[i + 1:i + 4] if x != tk]
     B.append('<p class="sub">' + " &middot; ".join(more) + '</p>')
     if near:
         B.append('<p class="sub" data-earn="near">Other earnings pages: ' + " &middot; ".join(
