@@ -76,7 +76,7 @@ G = [
   "Slide 5 (2027 Priorities) also reads \u201cLiGeR-HN2 topline results in Q1\u201d. The slides name HNSCC for "
   "petosemtamab (LiGeR-HN1 in 1L HNSCC); the LiGeR-HN2 line of therapy is not stated there."),
  ("2027-01-23-asco-gi", "NBTX",
-  "JNJ-1900 (NBTXR3) Phase 1 pancreatic cancer capecitabine cohort, updated data at 2027 ASCO GI", "Oncology",
+  "NBTXR3 Phase 1 pancreatic cancer capecitabine cohort (JNJ-1900), updated data at 2027 ASCO GI", "Oncology",
   "JNJ-1900 (NBTXR3) with radiotherapy and concurrent capecitabine",
   "Phase 1 study sponsored by MD Anderson (capecitabine cohort)",
   "Locally advanced or borderline resectable pancreatic ductal adenocarcinoma", "2027-01-21..2027-01-23", "month",
@@ -99,7 +99,7 @@ G = [
   "The appendix's BaxDuo-Baltic block (NCT07222917, Phase II, baxdrostat/dapagliflozin) reads \u201cData anticipated: "
   "H1 2027\u201d."),
  ("2027-01-31-babesiosis", "SXTP",
-  "tafenoquine randomized placebo-controlled study primary and secondary endpoint results (hospitalized babesiosis)",
+  "tafenoquine study in hospitalized babesiosis (randomized, placebo-controlled): primary and secondary endpoint results",
   "Infectious Disease", "tafenoquine (added to standard of care)",
   "Randomized, placebo-controlled study (NCT06207370)", "Severe babesiosis (hospitalized patients)", "2027-01",
   "month", "in January 2027", "8-K exhibit 99.2", "2026-10-06", SXTP_Q, SXTP_URL, SEC,
