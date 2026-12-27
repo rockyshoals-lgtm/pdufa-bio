@@ -62,12 +62,12 @@
    }
   },
   "pdufa_aqst_2027-03-16": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-27",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1398733/000139873326000082/corporatepowerpointprese.htm",
    "by": "manual",
-   "note": "Aquestive corporate presentation filed Dec 23, 2026 (8-K): Anaphylm 'PDUFA goal date of March 16, 2027' (read 2026-12-24)",
-   "sig": "34497f24d9c612bd"
+   "note": "Aquestive 8-K corporate presentation (December 2026, filed Dec 23, 2026), slide 'Anaphylm Regulatory Milestones': 'Anaphylm advances toward a March 16, 2027, PDUFA goal date following FDA acceptance of the NDA resubmission.'",
+   "sig": "2b9ffe38c2fe8e39"
   },
   "pdufa_blte_2027-02-12": {
    "checked": "2026-12-24",
@@ -124,12 +124,12 @@
    "sig": "988329e95ede9208"
   },
   "pdufa_pvla_2027-02-28": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-27",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/pvla-ex99_1.htm",
    "by": "manual",
-   "note": "Palvella release Dec 15, 2026 (8-K ex.99.1): microcystic lymphatic malformations, PDUFA target action date of February 28, 2027 (QTORIN rapamycin) (read 2026-12-24)",
-   "sig": "686aad615009d653"
+   "note": "Palvella 8-K EX-99.1 Dec 15, 2026: '(PDUFA target action date of February 28, 2027' (QTORIN rapamycin, microcystic lymphatic malformations).",
+   "sig": "090ac257e30a5310"
   },
   "pdufa_svra_2026-11-22": {
    "checked": "2026-11-27",
@@ -5942,18 +5942,20 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_incy_2026-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-27",
    "verdict": "CONFIRMED",
    "source": "https://www.businesswire.com/news/home/20261029846124/en/Incyte-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Updates/",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "by": "manual",
+   "note": "Re-read 2026-12-27: Incyte Q3 2026 release still says 'Topline data from the Phase 2 proof-of-concept trial for povorcitinib in patients with asthma are anticipated by year-end 2026.' No result found as of Dec 27, 2026.",
+   "sig": "0dcf503a14c0b3ee"
   },
   "readout_incy_2026-12-31-ruxolitini": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-27",
    "verdict": "CONFIRMED",
-   "source": "https://www.businesswire.com/news/home/20261029846124/en/Incyte-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Updates/",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.businesswire.com/news/home/20261221740139/en/Incyte-Reports-Topline-Results-from-Phase-3-TRuE-HS-Program-Evaluating-Ruxolitinib-Cream-Opzelura-in-Patients-with-Hidradenitis-Suppurativa",
+   "by": "manual",
+   "note": "Re-checked 2026-12-27: reported Dec 21, 2026 inside the guided Q4 2026 window; the row's resolution cites this release.",
+   "sig": "e83fa2c3a7da2581"
   },
   "readout_incy_2026-12-12": {
    "checked": "2026-11-26",
@@ -7261,11 +7263,12 @@
    "sig": "b04c1db4350970e4"
   },
   "readout_nvs_2026-12-31": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-27",
    "verdict": "CONFIRMED",
-   "source": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf",
-   "by": "red team 2026-11-26",
-   "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+   "source": "https://www.novartis.com/news/media-releases/novartis-provides-update-phase-iii-vayhit1-study-ianalumab-first-line-immune-thrombocytopenia",
+   "by": "manual",
+   "note": "Re-checked 2026-12-27: Novartis reported VAYHIT1 Dec 21, 2026, inside the guided H2 2026 window; the row's resolution cites this release.",
+   "sig": "f88601bdc306d0eb"
   },
   "readout_nvs_2026-12-31-remibrutin": {
    "checked": "2026-11-26",
@@ -9400,6 +9403,14 @@
    "by": "manual",
    "note": "Compass Pathways release of 2026-12-23 (Business Wire) re-read: 'customary 6-month PDUFA action date of July 4, 2027.'",
    "sig": "97b97b4ba1e3a8f4"
+  },
+  "pdufa_regn_2027-03-31_libtayo": {
+   "checked": "2026-12-27",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-reports-third-quarter-2026-financial-and-operating",
+   "by": "manual",
+   "note": "Regeneron Q3 2026 release (Oct 30, 2026, 6:30 AM EDT), Libtayo section: 'There is also a supplemental Biologics License Application (sBLA) under review by the U.S. Food and Drug Administration (FDA), which has a target action date in March 2027.' Nov 17, 2026 GlobeNewswire release: 'In the U.S., a supplemental Biologics License Application (sBLA) for this alternative dosing regimen is under review, with a decision expected in March 2027.'",
+   "sig": "edd858bfd3e90b40"
   }
  },
  "sweep": {

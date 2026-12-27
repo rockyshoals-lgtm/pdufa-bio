@@ -57153,5 +57153,46 @@ export default [
    ],
    "runup_summary": null
   }
+ },
+ {
+  "id": "pdufa_regn_2027-03-31_libtayo",
+  "t": "REGN",
+  "company": "Regeneron Pharmaceuticals Inc.",
+  "d": "2027-03-31",
+  "dp": "month",
+  "dm": "2027-03",
+  "name": "Libtayo (cemiplimab) - alternative dosing regimen, every six weeks (sBLA)",
+  "type": "PDUFA",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Upcoming",
+  "ua": "2026-12-27T10:16:21Z",
+  "url": "/pdufa/REGN-libtayo-dosing",
+  "_d": {
+   "indication": "Alternative dosing regimen for Libtayo (700 mg every six weeks after the first 12 weeks)",
+   "event_slug": "REGN-libtayo-dosing",
+   "source": "Regeneron Q3 2026 results release, October 30, 2026, 6:30 AM EDT",
+   "source_url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-reports-third-quarter-2026-financial-and-operating",
+   "source_quote": "which has a target action date in March 2027",
+   "source_note": "Found 2026-12-27 by an OMW sweep and read on Regeneron's own releases; the month is the sponsor's own statement.",
+   "date_note": "Regeneron stated the target action date as March 2027, with no day. The row is keyed to the month's last day as a sort key only; it is not a stated goal day.",
+   "goal_date": "March 2027 (month stated by the sponsor)",
+   "newer_source": "Regeneron release, November 17, 2026 (GlobeNewswire)",
+   "newer_source_url": "https://www.globenewswire.com/news-release/2026/11/17/3404448/0/en/libtayo-cemiplimab-approved-in-the-european-union-eu-for-extended-dosing-and-faster-infusion-times-across-skin-lung-and-cervical-cancer-indications.html",
+   "newer_quote": "In the U.S., a supplemental Biologics License Application (sBLA) for this alternative dosing regimen is under review, with a decision expected in March 2027.",
+   "evidence_source_url": "https://www.globenewswire.com/news-release/2026/11/17/3404448/0/en/libtayo-cemiplimab-approved-in-the-european-union-eu-for-extended-dosing-and-faster-infusion-times-across-skin-lung-and-cervical-cancer-indications.html",
+   "app_type": "sBLA",
+   "app_type_quote": "a supplemental Biologics License Application (sBLA) for this alternative dosing regimen is under review",
+   "filed_indication": "Alternative dosing regimen for Libtayo",
+   "indication_quote": "a supplemental Biologics License Application (sBLA) for this alternative dosing regimen is under review",
+   "verified_at": "2026-12-27",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-27 from the sponsor's own statement (release 2026-10-30): month only"
+    }
+   ]
+  }
  }
 ];
