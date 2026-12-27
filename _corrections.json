@@ -3136,6 +3136,20 @@
    "was": "Sana's first data for SG293 were listed as possible “as early as the first half of 2027”, from its November 5, 2026 release.",
    "now": "Sana's 8-K of December 21, 2026 says it expects to share initial clinical data for SG293 “in 2027”. The row now quotes it; the year window is unchanged.",
    "source": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm"
+  },
+  {
+   "date": "2026-12-26",
+   "page": "/calendar/2027/february",
+   "was": "The Vertex povetacicept row printed \"goal date moved from 2026-11-30\" twice on /calendar/2027/february and /calendar/2027. Corcept's relacorilant row did the same with \"goal date moved from 2026-12-17\" on /calendar/2027/march and /calendar/2027.",
+   "now": "Each row prints the note once. The page builder only removed an old note when a space came before it, so a note that had lost that space stayed and a second was added. It now removes old notes either way, and a check blocks any page that shows the same note twice. The dates themselves were right.",
+   "source": "https://investors.vrtx.com/news-releases/news-release-details/vertex-announces-extension-pdufa-target-action-date-three-months"
+  },
+  {
+   "date": "2026-12-26",
+   "page": "/",
+   "was": "The home page's 2027 month buttons added up to 78 next to a line saying 67 goal dates were already set for 2027 and later. Eleven goals the sponsors gave only as a month, a quarter or the year were counted in the last month of their period (a first-quarter goal under March), although no month page lists them.",
+   "now": "The month buttons count only goals with a stated day, the same goals each month page lists, and add up to 67. A separate line links the 11 goals stated as a period to their own list on /calendar/2027.",
+   "source": "https://www.pdufa.bio/calendar/2027#windows"
   }
  ],
  "legacy": [

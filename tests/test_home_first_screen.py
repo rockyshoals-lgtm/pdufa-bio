@@ -143,6 +143,21 @@ def main():
         bad.append(f"home: the tile says {tile.group(1) if tile else 'nothing'} upcoming, this year's month chips sum "
                    f"to {chips}")
 
+    # 5b. 2026-12-26 (Gemini audit): the later years' month chips sum to the lede's "N more already set for YYYY and
+    #     later". Period-only goals (Q1, H1) were counted in their last month's chip: 78 in the chips beside 67.
+    #     Plant: PLANT_CHIPS=1 adds 5 to one later-year chip in memory and must FAIL.
+    lede = re.search(r"([\d,]+) more already set for (\d{4}) and later", visible(doc))
+    dch = doc
+    if os.environ.get("PLANT_CHIPS") == "1":
+        dch = re.sub(r'(<a class="chip" href="/calendar/\d{4}/[a-z]+">[A-Za-z]+ \d{4} <b>)(\d+)(</b>)',
+                     lambda m: m.group(1) + str(int(m.group(2)) + 5) + m.group(3) if int(m.group(0).split("/calendar/")[1][:4]) > int(today[:4]) else m.group(0), dch, count=0)
+    if lede:
+        later = sum(int(n) for y, n in re.findall(r'<a class="chip" href="/calendar/(\d{4})/[a-z]+">[A-Za-z]+ \d{4} '
+                                                    r'<b>(\d+)</b></a>', dch) if int(y) >= int(lede.group(2)))
+        if later != int(lede.group(1).replace(",", "")):
+            bad.append(f"home: the lede says {lede.group(1)} more already set for {lede.group(2)} and later, the month "
+                       f"chips for those years sum to {later}")
+
     # 6. one search at a time
     js = io.open(os.path.join(SITE, "cmdk.js"), encoding="utf-8", errors="replace").read()
     if "getElementById('pdq')" not in js or "IntersectionObserver" not in js:
