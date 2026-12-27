@@ -47,6 +47,16 @@ MONF = ["January", "February", "March", "April", "May", "June", "July", "August"
         "November", "December"]
 
 
+
+def clip(s, n):
+    """A sourced sentence is shown whole up to n characters. A longer one (and one the miner already cut at its
+    400-character cap) is cut at a word boundary and marked with an ellipsis, so no card ends mid-word or shows half a
+    time such as "1:30 p.m. PT on Monda" (red team, 2026-12-27)."""
+    if len(s) < n:
+        return s
+    cut = s[:n - 1].rsplit(" ", 1)[0] if " " in s[:n - 1] else s[:n - 1]
+    return cut.rstrip(" ,;:") + "\u2026"
+
 def esc(s):
     return html.escape(str(s or ""), quote=True)
 
@@ -151,7 +161,7 @@ def core_html(c, pres, mined):
                          f'<div style="font-size:12.5px;color:#a7bcd9">{esc("; ".join(bits)) or "presenting at " + esc(code) + " " + esc(year)}'
                          + (f' &middot; <a href="{esc(src)}" rel="nofollow noopener" style="color:#6fb6ff">source</a>' if src else "")
                          + '</div>'
-                         + (f'<div style="font-size:12px;color:#8aa0bf;margin-top:4px">{esc(sent[:220])}</div>' if sent else "")
+                         + (f'<div style="font-size:12px;color:#8aa0bf;margin-top:4px">{esc(clip(sent, 400))}</div>' if sent else "")
                          + '</span>')
         out.append(f'<div class="grid">{"".join(cards)}</div>')
         out.append('<div class="note" style="margin:8px 0 0">Each presenter is sourced to the company\'s own filing or '
@@ -167,7 +177,7 @@ def core_html(c, pres, mined):
             tk = (r.get("ticker") or "").upper()
             sent = re.sub(r"\s+", " ", html.unescape(str(r.get("matched_sentence") or ""))).strip()
             src = r.get("source_url") or r.get("filing_url") or ""
-            items.append(f'<li><b>{esc(tk or r.get("company") or "")}</b>: &ldquo;{esc(sent[:200])}&rdquo;'
+            items.append(f'<li><b>{esc(tk or r.get("company") or "")}</b>: &ldquo;{esc(clip(sent, 300))}&rdquo;'
                          + (f' <a href="{esc(src)}" rel="nofollow noopener" style="color:#6fb6ff">filing</a>' if src else "")
                          + '</li>')
         out.append(f'<h2>Filings that mention {esc(code)} {esc(year)}</h2>'
