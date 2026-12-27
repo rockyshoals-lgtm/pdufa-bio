@@ -20,6 +20,9 @@ Rules:
     listed. 510(k) clearances are not.
   * Review days are calendar days from the FDA's received date to its decision date, both as the FDA records them.
   * A ticker is shown only where fetch_fda_devices.py matched the applicant exactly (see the cache's ticker_basis).
+  * openFDA can trail the FDA's databases by weeks. A decision the FDA's own PMA or De Novo record page shows but
+    openFDA lacks may be listed from device_fda_records_manual.json (2026-12-27, GRAIL's Galleri); it drops out
+    the day openFDA carries the id, and the source line says how many such rows there are.
   * Facts only; not investment advice.
 
     python build_device_decisions.py [--cache _fda_devices.json] [--site pdufa_site_src]
@@ -44,6 +47,8 @@ from build_crl_facts import esc, pretty  # noqa: E402
 
 CACHE = os.path.join(HERE, "_fda_devices.json")
 HDE_CACHE = os.path.join(HERE, "_fda_hde.json")    # fetch_fda_hde.py: the FDA's listing of HDE approvals
+# decisions read from the FDA's own record page while openFDA trails the FDA's databases (see manual_rows)
+MANUAL = os.path.join(HERE, "device_fda_records_manual.json")
 HDE_LISTING = "https://www.fda.gov/medical-devices/hde-approvals/listing-cdrh-humanitarian-device-exemptions"
 SITE = os.path.join(HERE, "pdufa_site_src")
 RECENT = 50
@@ -110,7 +115,42 @@ def hde_rows(path, since):
     return h, out
 
 
-def load(path, hde=HDE_CACHE):
+P_MANUAL_ID = re.compile(r"^(?:P\d{6}(?:S\d{1,4})?|DEN\d{6})$")
+
+
+def manual_rows(path, seen):
+    """Rows read from the FDA's own PMA or De Novo record page that openFDA does not carry yet
+    (device_fda_records_manual.json). A row whose id is already in the openFDA cache (`seen`) is skipped, so openFDA's
+    record replaces it the day it appears. Kept only with a valid id, a listed pathway and code, a date, and the FDA
+    record link exactly as fetch_fda_devices.record_url builds it. The ticker comes from fetch_fda_devices' own rules."""
+    if not path or not os.path.isfile(path):
+        return []
+    import fetch_fda_devices as F
+    m = json.load(io.open(path, encoding="utf-8"))
+    sec, aliases = None, None
+    out = []
+    for r in m.get("rows") or []:
+        if not isinstance(r, dict):
+            continue
+        rid, p, code = str(r.get("id") or ""), r.get("pathway"), (r.get("decision_code") or "").strip()
+        if not P_MANUAL_ID.match(rid) or rid in seen or p not in SHOWN_CODES or code not in SHOWN_CODES[p]:
+            continue
+        if (p == "De Novo") != rid.startswith("DEN") or (p == "PMA panel-track supplement") != ("S" in rid[1:]):
+            continue
+        if not d_of(r.get("decision_date")) or not d_of(r.get("read_on")) or r.get("fda_url") != F.record_url(rid):
+            continue
+        if sec is None:
+            sec, aliases = F.sec_index(), F.load_aliases()
+        tk, how = F.ticker_for(r.get("applicant"), sec, aliases, r["decision_date"])
+        out.append(dict(r, ticker=tk, ticker_match=how, source="fda_record_page"))
+    return out
+
+
+def load(path, hde=HDE_CACHE, manual=None):
+    """`manual` defaults to device_fda_records_manual.json only when `path` is the committed cache, so a test's own
+    cache file is never mixed with real rows."""
+    if manual is None and os.path.abspath(path) == os.path.abspath(CACHE):
+        manual = MANUAL
     c = json.load(io.open(path, encoding="utf-8"))
     rows, seen = [], set()
     for r in c.get("rows") or []:
@@ -123,13 +163,18 @@ def load(path, hde=HDE_CACHE):
             continue
         seen.add(r["id"])
         rows.append(r)
+    mrows = manual_rows(manual, seen)
+    for r in mrows:
+        seen.add(r["id"])
+        rows.append(r)
     since = int(c.get("since") or 0) or (min(int(r["decision_date"][:4]) for r in rows) if rows else 0)
     h, hrows = hde_rows(hde, since)
     for r in hrows:
         if ok_url(r.get("fda_url")) and r["id"] not in seen:
             seen.add(r["id"])
             rows.append(r)
-    c = dict(c, hde_listing={k: h.get(k) for k in ("fetched", "content_current_as_of")} if h else None)
+    c = dict(c, hde_listing={k: h.get(k) for k in ("fetched", "content_current_as_of")} if h else None,
+             record_page_rows=len(mrows))
     rows.sort(key=lambda r: (r["decision_date"], r["id"]), reverse=True)
     return c, rows
 
@@ -208,6 +253,15 @@ def counts_text(cnt, hde, sep=","):
                 else f' and {f(cnt["De Novo"])} De Novo grants')
 
 
+def manual_note(n):
+    """Says how many rows were read from the FDA record page itself because openFDA did not carry them yet."""
+    if not n:
+        return ""
+    what = "One decision was" if n == 1 else f"{n} decisions were"
+    return (f"{what} read from the FDA's own PMA or De Novo record page, because openFDA had not added "
+            f"{'it' if n == 1 else 'them'} yet. ")
+
+
 def source_para(c):
     basis = esc(str(c.get("ticker_basis") or ""))
     f = fetched_day(c)
@@ -217,7 +271,8 @@ def source_para(c):
            + (f' (content current as of {esc(pretty(cur))}' if cur else '') + (f', read {esc(hf)}' if hf else '')
            + (')' if cur else '')) if h else ''
     return (f'<p class="sub">Source: the FDA\'s device databases through openFDA (PMA and De Novo records)'
-            + (f', read {esc(f)},' if f and h else f', read {esc(f)}' if f else '') + hde + '. Each row links to its FDA record. 510(k) clearances are '
+            + (f', read {esc(f)},' if f and h else f', read {esc(f)}' if f else '') + hde + '. '
+            + (manual_note(c.get("record_page_rows") or 0)) + 'Each row links to its FDA record. 510(k) clearances are '
             f'not listed. Tickers: {basis}. Facts only; not investment advice.</p>')
 
 

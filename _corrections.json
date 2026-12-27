@@ -2,6 +2,125 @@
  "_note": "Append-only public record of corrections to published facts. Each entry: date (Eastern, when the fix went live), page (site path the fix landed on), was, now, source (the primary record the correction was read from). Builder notes in odin_cowork_dropbox/ carry the detail. build_corrections_page.py renders /corrections. `legacy` holds the 14 entries of the hand-written corrections log that stood at /corrections from July to September 2026 (title, date, where, text), rendered unchanged under their own heading.",
  "entries": [
   {
+   "date": "2026-12-27",
+   "page": "/earnings/SWTX",
+   "was": "The SWTX earnings page presented SpringWorks Therapeutics as a company still due to report, saying it had not announced its next report day. Merck KGaA, Darmstadt, Germany closed its acquisition of SpringWorks on July 1, 2025.",
+   "now": "The page states that fact with its source, keeps the dates read before it, and no longer treats SWTX as an upcoming reporter; SWTX is off the hub's report-day lists.",
+   "source": "https://www.emdgroup.com/en/news/springworks-acquisition-completed-01-07-2025"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/TURN",
+   "was": "The TURN earnings page presented 180 Degree Capital as a company still due to report, saying it had not announced its next report day. 180 Degree Capital combined with Mount Logan Capital Inc. on September 12, 2025, and the combined company trades as MLCI.",
+   "now": "The page states that fact with its source, keeps the dates read before it, and no longer treats TURN as an upcoming reporter; TURN is off the hub's report-day lists.",
+   "source": "https://d1io3yog0oux5.cloudfront.net/_15e189033743c3c25f32189aa1a32c1b/mountlogancapital/news/2025-09-12_Mount_Logan_Capital_Inc_and_180_Degree_Capital_99.pdf"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/CNTA",
+   "was": "The CNTA earnings page presented Centessa Pharmaceuticals as a company still due to report, saying it had not announced its next report day. Eli Lilly completed its acquisition of Centessa on June 24, 2026.",
+   "now": "The page states that fact with its source, keeps the dates read before it, and no longer treats CNTA as an upcoming reporter; CNTA is off the hub's report-day lists.",
+   "source": "https://investor.lilly.com/news-releases/news-release-details/lilly-completes-acquisition-centessa-pharmaceuticals-advance"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/KALV",
+   "was": "The KALV earnings page presented KalVista Pharmaceuticals as a company still due to report, saying it had not announced its next report day. Chiesi Group completed its acquisition of KalVista on June 11, 2026.",
+   "now": "The page states that fact with its source, keeps the dates read before it, and no longer treats KALV as an upcoming reporter; KALV is off the hub's report-day lists.",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001348911/000114036126024949/ny20075902x2_ex99-1.htm"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/APLS",
+   "was": "The APLS earnings page presented Apellis Pharmaceuticals as a company still due to report, saying it had not announced its next report day. Biogen completed its acquisition of Apellis on May 14, 2026.",
+   "now": "The page states that fact with its source, keeps the dates read before it, and no longer treats APLS as an upcoming reporter; APLS is off the hub's report-day lists.",
+   "source": "https://investors.biogen.com/news-releases/news-release-details/biogen-completes-acquisition-apellis-pharmaceuticals"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/SLNO",
+   "was": "The SLNO earnings page presented Soleno Therapeutics as a company still due to report, saying it had not announced its next report day. Neurocrine Biosciences completed its acquisition of Soleno, and Soleno's stock left Nasdaq on May 18, 2026.",
+   "now": "The page states that fact with its source, keeps the dates read before it, and no longer treats SLNO as an upcoming reporter; SLNO is off the hub's report-day lists.",
+   "source": "https://www.biospace.com/press-releases/neurocrine-biosciences-completes-acquisition-of-soleno-therapeutics"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/NUVL",
+   "was": "The NUVL earnings page presented Nuvalent as a company still due to report, saying it had not announced its next report day. GSK completed its acquisition of Nuvalent on July 15, 2026.",
+   "now": "The page states that fact with its source, keeps the dates read before it, and no longer treats NUVL as an upcoming reporter; NUVL is off the hub's report-day lists.",
+   "source": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-nuvalent-inc/"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/CRNX",
+   "was": "The CRNX earnings page presented Crinetics Pharmaceuticals as a company still due to report, saying it had not announced its next report day. Vertex completed its acquisition of Crinetics on September 1, 2026.",
+   "now": "The page states that fact with its source, keeps the dates read before it, and no longer treats CRNX as an upcoming reporter; CRNX is off the hub's report-day lists.",
+   "source": "https://investors.vrtx.com/news-releases/news-release-details/vertex-completes-acquisition-crinetics-pharmaceuticals-and"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/APGE",
+   "was": "The APGE earnings page presented Apogee Therapeutics as a company still due to report, saying it had not announced its next report day. AbbVie completed its acquisition of Apogee on September 3, 2026.",
+   "now": "The page states that fact with its source, keeps the dates read before it, and no longer treats APGE as an upcoming reporter; APGE is off the hub's report-day lists.",
+   "source": "https://news.abbvie.com/2026-09-03-AbbVie-Completes-Acquisition-of-Apogee-Therapeutics"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/APTO",
+   "was": "The APTO earnings page presented Aptose Biosciences as a company still due to report, saying it had not announced its next report day. Hanmi Pharmaceutical completed its acquisition of Aptose on June 30, 2026.",
+   "now": "The page states that fact with its source, keeps the dates read before it, and no longer treats APTO as an upcoming reporter; APTO is off the hub's report-day lists.",
+   "source": "https://investingnews.com/aptose-biosciences-announces-completion-of-acquisition-by-hanmi-pharmaceutical/"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/SNSE",
+   "was": "The SNSE earnings page presented Sensei Biotherapeutics as a company still due to report, saying it had not announced its next report day. Sensei renamed itself Faeth Therapeutics on June 15, 2026, and trades as FTH, which has its own earnings page.",
+   "now": "The page states that fact with its source, keeps the dates read before it, and no longer treats SNSE as an upcoming reporter; SNSE is off the hub's report-day lists.",
+   "source": "https://www.biospace.com/press-releases/sensei-biotherapeutics-announces-name-change-to-faeth-therapeutics-focused-on-advancing-piktor-an-oral-therapy-targeting-one-of-the-most-frequently-altered-pathways-in-cancer"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/QNCX",
+   "was": "The QNCX earnings page presented Quince Therapeutics as a company still due to report, saying it had not announced its next report day. Quince renamed itself IRulya Therapeutics in October 2026, and trades as IRLA, which has its own earnings page.",
+   "now": "The page states that fact with its source, keeps the dates read before it, and no longer treats QNCX as an upcoming reporter; QNCX is off the hub's report-day lists.",
+   "source": "https://finviz.com/news/400801/quince-therapeutics-relaunches-as-irulya-therapeutics-with-a-focus-on-the-clinical-development-of-lam-001-targeting-a-key-pathway-in-pulmonary-disease"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/IONI",
+   "was": "The earnings pages tracked I-ON Digital (IONI), a digital-asset company and not a drug, biotech or medical company, as one of the companies covered, and counted its results in the hub's lists and quarter statistics.",
+   "now": "The IONI page keeps its address with one line saying the company is not covered and why its ticker was on the list; IONI is out of the hub's lists, statistics and CSV.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/03/3414680/0/en/i-on-digital-corp-reports-third-quarter-and-nine-month-2026-financial-results.html"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings",
+   "was": "The hub table of announced days that passed with no results release read listed Veru's fiscal 2026 first quarter (February 11, 2026) and fiscal 2024 third quarter (August 8, 2024).",
+   "now": "Both rows are gone: Veru released those results on the announced days, and the Veru page now shows each results release with its link.",
+   "source": "https://www.sec.gov/Archives/edgar/data/863894/000119312526045527/d218771d8k.htm"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings",
+   "was": "The hub table of announced days that passed with no results release read listed Organogenesis's first, second and third quarters of 2024 (May 9, August 8 and November 12, 2024).",
+   "now": "All three rows are gone: Organogenesis released those results on the announced days, and the ORGO page shows each release as filed with the SEC.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1661181/000095017024125331/orgo-ex99_1.htm"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings",
+   "was": "The hub table of announced days that passed with no results release read listed BioXcel Therapeutics's third quarter of 2024 (November 14, 2024).",
+   "now": "The row is gone: BioXcel released its third-quarter 2024 results at 7:00 a.m. ET on November 14, 2024, and the BTAI page shows the release.",
+   "source": "https://www.globenewswire.com/news-release/2024/11/14/2981032/0/en/BioXcel-Therapeutics-Reports-Third-Quarter-2024-Financial-Results.html"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/MKKGY",
+   "was": "The Merck KGaA earnings page said it \"will report Q4 2026 results on March 4, 2027, will be published on March 4, 2027, at 7 a.m. (CET)\", repeating the date.",
+   "now": "The page says it will report on March 4, 2027, \"at 7 a.m. (CET)\", as Merck KGaA's event page states.",
+   "source": "https://www.emdgroup.com/en/events/q4-2026"
+  },
+  {
    "date": "2026-10-15",
    "page": "/fda-decision/BMY-2026-09-30",
    "was": "Camzyos (mavacamten) pediatric oHCM listed as approved June 1, 2026.",
@@ -3150,6 +3269,41 @@
    "was": "The home page's 2027 month buttons added up to 78 next to a line saying 67 goal dates were already set for 2027 and later. Eleven goals the sponsors gave only as a month, a quarter or the year were counted in the last month of their period (a first-quarter goal under March), although no month page lists them.",
    "now": "The month buttons count only goals with a stated day, the same goals each month page lists, and add up to 67. A separate line links the 11 goals stated as a period to their own list on /calendar/2027.",
    "source": "https://www.pdufa.bio/calendar/2027#windows"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/GLPG",
+   "was": "The earnings page named the company Galapagos N.V. under ticker GLPG and gave its first-quarter 2026 results (May 6) as the latest. Galapagos renamed itself Lakefront Biotherapeutics effective May 8, 2026, its Euronext and Nasdaq ticker became LKFT, and it released half-year results on August 10, 2026 and nine-month results on November 11, 2026.",
+   "now": "The page names the company Lakefront Biotherapeutics (formerly Galapagos), shows ticker LKFT, lists the August 10 and November 11, 2026 results releases, and gives its full-year 2026 results day, February 24, 2027, from the company's own calendar.",
+   "source": "https://www.globenewswire.com/news-release/2026/08/10/3342175/0/en/lakefront-biotherapeutics-reports-half-year-2026-financial-results-and-provides-business-update.html"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/devices/decisions",
+   "was": "The device decisions page ended at Dec 11, 2026 and did not list GRAIL's Galleri multi-cancer detection blood test, which the FDA approved on Dec 15, 2026 (PMA P260005).",
+   "now": "Galleri is listed on Dec 15, 2026 as a PMA original approval for Grail, Inc. (GRAL), with its FDA record. The page is built from openFDA, whose device data was last updated Dec 14, 2026 and does not carry Galleri yet, so this row was read from the FDA's own PMA record page. openFDA's record replaces it once openFDA adds it.",
+   "source": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P260005"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/devices/decisions",
+   "was": "The Dec 2, 2026 approval of the SEISMIQ IVL Coronary System (PMA P260024, applicant Bolt Medical, Inc.) showed no ticker.",
+   "now": "It shows BSX. Boston Scientific completed its purchase of Bolt Medical on April 1, 2025 (its Form 10-Q for the second quarter of 2025) and announced this approval itself on Dec 2, 2026. Bolt decisions before April 1, 2025 get no ticker.",
+   "source": "https://news.bostonscientific.com/2026-12-02-Boston-Scientific-receives-FDA-approval-for-the-SEISMIQ-TM-4CE-Coronary-Intravascular-Lithotripsy-Catheter"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/conference/DDW",
+   "was": "The DDW 2027 page linked ddw.org's home page as the organiser source, which shows only DDW 2025.",
+   "now": "The page links AASLD's DDW 2027 page, which gives May 15-18, 2027 in Washington, DC; the meeting dates are unchanged.",
+   "source": "https://www.aasld.org/digestive-disease-weekr-2027"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/conference/ACC",
+   "was": "The ACC.27 page linked accscientificsession.acc.org as the organiser source, which answers with a maintenance page.",
+   "now": "The page links the American College of Cardiology's own ACC.27 document, which gives April 10-12, 2027 in Houston; the meeting dates are unchanged.",
+   "source": "https://www.acc.org/-/media/Non-Clinical/Files-PDFs-Excel-MS-Word-etc/ACC27/A27022-ACC27-WCC-Media-and-Communications-Policies.pdf"
   }
  ],
  "legacy": [

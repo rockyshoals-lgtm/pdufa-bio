@@ -56,8 +56,8 @@
    "supplement_number": null,
    "supplement_reason": null,
    "supplement_type": null,
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "BSX",
+   "ticker_match": "alias",
    "trade_name": "SEISMIQ\u0099 IVL Coronary System"
   },
   {

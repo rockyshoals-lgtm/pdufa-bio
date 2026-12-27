@@ -60,13 +60,13 @@ def row(href, when, what, external=False):
 
 
 def earnings_rows(tk, T, pages, today):
-    if tk not in pages:
-        return []
+    if tk not in pages or E.off_topic(T[tk]):
+        return []                              # not a company this site covers (build_earnings_pages status)
     t = T[tk]
     ahead, latest = [], None
     for k, p in t["P"].items():
         s, st = E.status_of(p, today)
-        if st == "ahead":
+        if st == "ahead" and not E.ended(t):   # acquired, combined or renamed: no report day under this ticker
             ahead.append((E.d_of(s["report_date"]), k, p, s))
         r = p["results"]
         if r and (latest is None or (r.get("published_et") or "") > (latest[2].get("published_et") or "")):
