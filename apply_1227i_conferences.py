@@ -81,6 +81,21 @@ LINKS = {
                             "organiser_hosts": ["accscientificsession.acc.org"], "verified_on": DAY},
 }
 
+CORR = os.path.join(HERE, "_corrections.json")
+CORRECTIONS = [
+    {"date": DAY, "page": "/conference/DDW",
+     "was": ("The DDW 2027 page linked ddw.org's home page as the organiser source, which shows only DDW 2025."),
+     "now": ("The page links AASLD's DDW 2027 page, which gives May 15-18, 2027 in Washington, DC; the meeting dates "
+             "are unchanged."),
+     "source": "https://www.aasld.org/digestive-disease-weekr-2027"},
+    {"date": DAY, "page": "/conference/ACC",
+     "was": ("The ACC.27 page linked accscientificsession.acc.org as the organiser source, which answers with a "
+             "maintenance page."),
+     "now": ("The page links the American College of Cardiology's own ACC.27 document, which gives April 10-12, 2027 "
+             "in Houston; the meeting dates are unchanged."),
+     "source": LINKS[("ACC", "2027-04-10")]["source"]},
+]
+
 
 def main():
     dry = "--dry-run" in sys.argv
@@ -103,6 +118,15 @@ def main():
     if n and not dry:
         io.open(CONF, "w", encoding="utf-8").write(json.dumps(conf, indent=1, ensure_ascii=False) + "\n")
     print(f"conferences.json: {n} change(s){' (dry run)' if dry else ''}")
+    corr = json.load(io.open(CORR, encoding="utf-8"))
+    k = 0
+    for e in CORRECTIONS:
+        if not any(x.get("page") == e["page"] and x.get("date") == e["date"] for x in corr["entries"]):
+            corr["entries"].append(e)
+            k += 1
+    if k and not dry:
+        io.open(CORR, "w", encoding="utf-8").write(json.dumps(corr, indent=1, ensure_ascii=False) + "\n")
+    print(f"_corrections.json: {k} entr{'y' if k == 1 else 'ies'} added")
     return 0
 
 
