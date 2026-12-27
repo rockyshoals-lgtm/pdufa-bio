@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 961,
-"last_sha": "0d0cca7596cc30d21a9a6e408dabfcd3aa8f1416",
-"last_ts": "2026-12-26 19:37 ET",
+"versions": 963,
+"last_sha": "10f57d16253d1fea7259b91d04308cc52590fcf6",
+"last_ts": "2026-12-27 06:03 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -50669,6 +50669,18 @@
 "t": "PRAX",
 "name": "ulixacaltamide",
 "st_was": "Upcoming",
+"st_now": "Upcoming"
+},
+{
+"sha": "10f57d16253d1fea7259b91d04308cc52590fcf6",
+"ts": "2026-12-27 06:03 ET",
+"id": "pdufa_regn_2027-03-31_libtayo",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "REGN",
+"name": "Libtayo (cemiplimab) - alternative dosing regimen, every six weeks (sBLA)",
+"st_was": "",
 "st_now": "Upcoming"
 }
 ]

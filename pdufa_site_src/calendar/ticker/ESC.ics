@@ -31,19 +31,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:conf_esc_2026-08-28@pdufa.bio
-DTSTAMP:20261227T010151Z
-DTSTART;VALUE=DATE:20260828
-DTEND;VALUE=DATE:20260829
-SUMMARY:ESC Conference: European Society of Cardiology Congress
-DESCRIPTION:Confirmed date. Area: Cardiology. Status: Ended. Source: pdufa.
- bio. Informational only\, not investment advice.
-URL:https://www.pdufa.bio/conference/ESC
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:conf_esc_2027-08-27@pdufa.bio
-DTSTAMP:20261227T010151Z
+DTSTAMP:20261227T114807Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:ESC Conference: European Society of Cardiology Congress
