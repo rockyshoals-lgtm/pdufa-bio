@@ -415,7 +415,20 @@ def add_manual(c, path=MANUAL):
     print in place of "release". The feed's own rows win: an entry is added only when its URL is not already there."""
     if not os.path.exists(path):
         return c
-    for e in json.load(io.open(path, encoding="utf-8")).get("releases", []):
+    man = json.load(io.open(path, encoding="utf-8"))
+    # 2026-12-27 (OMW): a company that renamed itself after the feed filed it (Galapagos became Lakefront
+    # Biotherapeutics on May 8, 2026) is named as it names itself now; "names" holds those read by hand.
+    for tk, nm in (man.get("names") or {}).items():
+        ent = (c.setdefault("tickers", {})).get(tk)
+        if ent and isinstance(nm, str) and nm.strip():
+            ent["name"] = nm.strip()
+    # The ticker the company trades under now, where the page's URL keeps the one the feed filed it under
+    # (Galapagos's GLPG became LKFT); pages print it in place of the filed ticker ("LKFT", or "LKFT, formerly GLPG").
+    for tk, shown in (man.get("shown_tickers") or {}).items():
+        ent = (c.setdefault("tickers", {})).get(tk)
+        if ent and isinstance(shown, str) and re.fullmatch(r"[A-Z][A-Z0-9.]{0,9}(?:, formerly " + re.escape(tk) + ")?", shown):
+            ent["shown_ticker"] = shown
+    for e in man.get("releases", []):
         tk = e.get("ticker")
         ent = (c.setdefault("tickers", {})).get(tk)
         if not ent or not ok_url(e.get("url")) or (e.get("kind") == "schedule" and not e.get("report_date")):
@@ -515,7 +528,7 @@ def load(path, sec_path=SEC_CACHE):
                 seen.add(key)
                 rel.append(r)
         if rel:
-            T[tk] = {"name": display_name(v.get("name") or tk), "rel": rel, "P": periods(rel)}
+            T[tk] = {"name": display_name(v.get("name") or tk), "rel": rel, "P": periods(rel), "tk": v.get("shown_ticker") or tk}
     for tk, st in statuses().items():
         if tk in T:
             T[tk]["status"] = st
@@ -641,7 +654,8 @@ def write_csv(T, path, pages):
 
 def co(tk, T, pages):
     nm = esc(T[tk]["name"])
-    return (f'<a href="/earnings/{esc(tk)}">{nm} ({esc(tk)})</a>' if tk in pages else f'{nm} ({esc(tk)})')
+    sh = esc(T[tk].get("tk") or tk)
+    return (f'<a href="/earnings/{esc(tk)}">{nm} ({sh})</a>' if tk in pages else f'{nm} ({sh})')
 
 
 SOURCE = ('Every date on this page comes from the company\'s own press release as the newswires carried it, or, '
@@ -816,17 +830,18 @@ def ticker_page(tk, T, pages, today, fetched, site):
                      f'(accepted by EDGAR {esc(fmt_et(r["published_et"]))}).')
         else:
             lede += f' Its latest results release, for {esc(label(k, t["P"][k]))}, went out on {esc(fmt_et(r["published_et"]))}.'
-    title = f"{nm} ({tk}) Earnings Dates | pdufa.bio"
+    shown = t.get("tk") or tk
+    title = f"{nm} ({shown}) Earnings Dates | pdufa.bio"
     src = ("its own press releases and SEC filings" if any(is_8k(p["results"]) for p in t["P"].values())
            else "its own press releases")
-    desc = (f"{nm} ({tk}) earnings dates: the report days it announced and when each results release went out, "
+    desc = (f"{nm} ({shown}) earnings dates: the report days it announced and when each results release went out, "
             f"from {src}.")
     if len(desc) > 155:                     # search engines cut longer descriptions mid-word
         desc = (f"{tk} earnings dates: the report days the company announced and when its results came out, "
                 f"from {src}.")
     if len(desc) > 155:
         desc = f"{tk} earnings dates: announced report days and results dates, from {src}."
-    B = [f'<h1>{esc(nm)} ({esc(tk)}) <span class="g">earnings dates</span></h1>']
+    B = [f'<h1>{esc(nm)} ({esc(shown)}) <span class="g">earnings dates</span></h1>']
     if t.get("status"):
         B.append(f'<p class="sub" data-earn="status">{status_html(tk, t, pages)}</p>')
     if off_topic(t):
@@ -878,7 +893,7 @@ def ticker_page(tk, T, pages, today, fetched, site):
     B.append('<p class="sub">' + " &middot; ".join(more) + '</p>')
     if near:
         B.append('<p class="sub" data-earn="near">Other earnings pages: ' + " &middot; ".join(
-            f'<a href="/earnings/{esc(x)}">{esc(T[x]["name"])} ({esc(x)})</a>' for x in near) + '</p>')
+            f'<a href="/earnings/{esc(x)}">{esc(T[x]["name"])} ({esc(T[x].get("tk") or x)})</a>' for x in near) + '</p>')
     return mark(page(title, desc, f"/earnings/{tk}", B), f"/earnings/{tk}")   # noindex only under thin_pages.MODE "noindex"
 
 

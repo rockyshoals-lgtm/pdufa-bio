@@ -746,6 +746,91 @@
    "source_label": "Merck KGaA's Q4 2026 event page, read Dec 27, 2026",
    "source_link_text": "Q4 2026 event page",
    "read_by_hand": "2026-12-27: emdgroup.com event page \"Q4 2026: Publication of the results for the 4th quarter of 2026\": \"Our Q4 2026 results will be published on March 4, 2027, at 7 a.m. (CET).\" (7 a.m. CET = 1 a.m. ET.) Page metadata shows last update 2026-07-29; no release date printed."
+  },
+  {
+   "ticker": "IPSEY",
+   "kind": "schedule",
+   "period": "full-year results and fourth-quarter sales 2026",
+   "period_key": "2026FY",
+   "published_et": "2026-10-22",
+   "report_date": "2027-02-11",
+   "call_time": null,
+   "timing": null,
+   "timing_words": null,
+   "site": "ipsen.com",
+   "stem": "Ipsen",
+   "title": "Ipsen: full-year 2026 results and fourth-quarter sales on 11 February 2027",
+   "url": "https://www.ipsen.com/press-release/ipsen-delivers-outstanding-sales-growth-in-the-first-nine-months-of-2026-and-further-upgrades-its-full-year-guidance-3386012/",
+   "source_label": "Ipsen's nine-month 2026 release, October 22, 2026",
+   "source_link_text": "release",
+   "read_by_hand": "2026-12-27: Ipsen release (ipsen.com): \"Ipsen intends to publish its full-year results and fourth-quarter sales on 11 February 2027.\" No time given."
+  },
+  {
+   "ticker": "ZLDPF",
+   "kind": "schedule",
+   "period": "Q4/FY 2026",
+   "period_key": "2026Q4+FY",
+   "published_et": "2026-11-12",
+   "report_date": "2027-02-25",
+   "call_time": null,
+   "timing": null,
+   "timing_words": null,
+   "site": "via.ritzau.dk",
+   "stem": "Zealand Pharma",
+   "title": "Zealand Pharma financial calendar: Q4/FY 2026 results on February 25, 2027",
+   "url": "https://via.ritzau.dk/pressemeddelelse/15284007/zealand-pharma?publisherId=90446",
+   "source_label": "Zealand Pharma company announcement No. 56/2026, November 12, 2026",
+   "source_link_text": "company announcement",
+   "read_by_hand": "2026-12-27: Zealand Pharma announcement No. 56/2026 (GlobeNewswire copy on via.ritzau.dk, 12.11.2026 07:00 CET), financial calendar: \"Q4/FY 2026 | February 25, 2027\". No time given."
+  },
+  {
+   "ticker": "GLPG",
+   "kind": "schedule",
+   "period": "Full-year results 2026",
+   "period_key": "2026FY",
+   "published_et": "2026-11-11",
+   "report_date": "2027-02-24",
+   "call_time": null,
+   "timing": null,
+   "timing_words": null,
+   "site": "sec.gov",
+   "stem": "Lakefront Biotherapeutics",
+   "title": "Lakefront Biotherapeutics corporate calendar: full-year results 2026 on February 24, 2027",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001421876/000117184326007363/exh_991.htm",
+   "source_label": "Lakefront Biotherapeutics 6-K exhibit 99.1, November 11, 2026",
+   "source_link_text": "6-K exhibit",
+   "read_by_hand": "2026-12-27: Lakefront Biotherapeutics NV (Euronext & NASDAQ: LKFT; formerly Galapagos NV) 6-K EX-99.1, Corporate Calendar 2027: \"February 24, 2027 | Full-year results 2026\". No time given."
+  },
+  {
+   "ticker": "GLPG",
+   "kind": "results",
+   "period": "Half-Year 2026",
+   "period_key": "2026H1",
+   "published_et": "2026-08-10 16:01",
+   "site": "globenewswire.com",
+   "stem": "Lakefront Biotherapeutics",
+   "title": "Lakefront Biotherapeutics Reports Half-Year 2026 Financial Results and Provides Business Update",
+   "url": "https://www.globenewswire.com/news-release/2026/08/10/3342175/0/en/lakefront-biotherapeutics-reports-half-year-2026-financial-results-and-provides-business-update.html",
+   "read_by_hand": "2026-12-27: GlobeNewswire header August 10, 2026, 16:01 ET; dateline 22.01 CET (Mechelen)."
+  },
+  {
+   "ticker": "GLPG",
+   "kind": "results",
+   "period": "Nine Months 2026",
+   "period_key": "20269M",
+   "published_et": "2026-11-11 16:01",
+   "site": "globenewswire.com",
+   "stem": "Lakefront Biotherapeutics",
+   "title": "Lakefront Biotherapeutics Reports Nine Months 2026 Financial Results and Provides Business Update",
+   "url": "https://www.globenewswire.com/news-release/2026/11/11/3401116/0/en/lakefront-biotherapeutics-reports-nine-months-2026-financial-results-and-provides-business-update.html",
+   "read_by_hand": "2026-12-27: GlobeNewswire header November 11, 2026, 16:01 ET; dateline 22.01 CET (Mechelen). Same text as the 6-K EX-99.1."
   }
- ]
+ ],
+ "names": {
+  "GLPG": "Lakefront Biotherapeutics (formerly Galapagos)",
+  "CSLLY": "CSL Limited"
+ },
+ "shown_tickers": {
+  "GLPG": "LKFT"
+ }
 }
