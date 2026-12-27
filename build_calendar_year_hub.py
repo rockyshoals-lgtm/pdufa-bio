@@ -179,6 +179,8 @@ def main():
                                   f'{html.escape(nm)}</a>{" (" + html.escape(co) + ")" if co else ""}</li>'
                                   for _, lab, t, nm, co, u in win) + "</ul>")
         doc = shell
+        # January's "Same month" line (inject_month_crosslinks.py) is that month's, not the year's: drop it from the copy.
+        doc = re.sub(r"<!--MXL:BEGIN-->.*?<!--MXL:END-->", "", doc, flags=re.S)
         doc = re.sub(r"<title>[^<]*</title>", f"<title>{html.escape(title, quote=False)}</title>", doc, count=1)
         for attr, name, val in (("name", "description", desc), ("property", "og:title", title),
                                 ("property", "og:description", desc), ("name", "twitter:title", title),
