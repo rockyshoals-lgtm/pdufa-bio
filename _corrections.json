@@ -3150,6 +3150,13 @@
    "was": "The home page's 2027 month buttons added up to 78 next to a line saying 67 goal dates were already set for 2027 and later. Eleven goals the sponsors gave only as a month, a quarter or the year were counted in the last month of their period (a first-quarter goal under March), although no month page lists them.",
    "now": "The month buttons count only goals with a stated day, the same goals each month page lists, and add up to 67. A separate line links the 11 goals stated as a period to their own list on /calendar/2027.",
    "source": "https://www.pdufa.bio/calendar/2027#windows"
+  },
+  {
+   "date": "2026-12-27",
+   "page": "/earnings/GLPG",
+   "was": "The earnings page named the company Galapagos N.V. Galapagos renamed itself Lakefront Biotherapeutics effective May 8, 2026, and its Euronext and Nasdaq ticker became LKFT.",
+   "now": "The page names the company Lakefront Biotherapeutics (formerly Galapagos) and lists its full-year 2026 results day, February 24, 2027, from the company's own calendar.",
+   "source": "https://www.globenewswire.com/news-release/2026/08/10/3342175/0/en/lakefront-biotherapeutics-reports-half-year-2026-financial-results-and-provides-business-update.html"
   }
  ],
  "legacy": [

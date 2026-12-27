@@ -415,7 +415,14 @@ def add_manual(c, path=MANUAL):
     print in place of "release". The feed's own rows win: an entry is added only when its URL is not already there."""
     if not os.path.exists(path):
         return c
-    for e in json.load(io.open(path, encoding="utf-8")).get("releases", []):
+    man = json.load(io.open(path, encoding="utf-8"))
+    # 2026-12-27 (OMW): a company that renamed itself after the feed filed it (Galapagos became Lakefront
+    # Biotherapeutics on May 8, 2026) is named as it names itself now; "names" holds those read by hand.
+    for tk, nm in (man.get("names") or {}).items():
+        ent = (c.setdefault("tickers", {})).get(tk)
+        if ent and isinstance(nm, str) and nm.strip():
+            ent["name"] = nm.strip()
+    for e in man.get("releases", []):
         tk = e.get("ticker")
         ent = (c.setdefault("tickers", {})).get(tk)
         if not ent or not ok_url(e.get("url")) or (e.get("kind") == "schedule" and not e.get("report_date")):
