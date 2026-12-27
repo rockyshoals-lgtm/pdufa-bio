@@ -103,7 +103,8 @@ def page_checks():
         if tk in gone and (kind != "recent" or B.off_topic(T[tk])):
             f.append(f"/earnings {kind} row: {tk} is listed though its status is {B.status_kind(T[tk])}")
     idx = re.search(r'data-earn="index">(.*?)</p>', doc, re.S)
-    today = B.d_of(re.search(r'"dateModified": "([\d-]+)"', doc).group(1)) if '"dateModified"' in doc else None
+    _dm = re.search(r'"dateModified"\s*:\s*"([\d-]{10})', doc)   # the workflow later writes the hub compactly
+    today = B.d_of(_dm.group(1)) if _dm else None
     for tk, t in T.items():
         if not t.get("status"):
             continue
