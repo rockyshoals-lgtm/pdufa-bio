@@ -139,9 +139,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-26",
-"hash": "be04b8acbe81c4f0",
+"hash": "1b72ef32ef16dd7f",
 "hv": 3,
-"ts": "2026-12-26T18:12:03-05:00"
+"ts": "2026-12-26T19:28:17-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-12-25",
@@ -12809,10 +12809,10 @@
 "ts": "2026-12-24T08:52:48-05:00"
 },
 "pdufa_site_src/drug/ulixacaltamide/index.html": {
-"date": "2026-12-17",
-"hash": "0dd98398318ed56a",
+"date": "2026-12-26",
+"hash": "9facc3f53d1465cf",
 "hv": 3,
-"ts": "2026-12-17T06:30:00-05:00"
+"ts": "2026-12-26T19:28:23-05:00"
 },
 "pdufa_site_src/drug/ultomiris/index.html": {
 "date": "2026-12-25",
@@ -20447,16 +20447,16 @@
 "ts": "2026-12-25T23:26:48-05:00"
 },
 "pdufa_site_src/pdufa/PRAX-ulixacaltamide/index.html": {
-"date": "2026-12-23",
-"hash": "0af23893e5700800",
+"date": "2026-12-26",
+"hash": "ac26a313790e07a1",
 "hv": 3,
-"ts": "2026-12-23T20:18:16-05:00"
+"ts": "2026-12-26T19:28:20-05:00"
 },
 "pdufa_site_src/pdufa/PRAX/index.html": {
-"date": "2026-12-23",
-"hash": "5dd42370df8eaba5",
+"date": "2026-12-26",
+"hash": "56d32a5f8a55014b",
 "hv": 3,
-"ts": "2026-12-23T20:18:15-05:00"
+"ts": "2026-12-26T19:28:19-05:00"
 },
 "pdufa_site_src/pdufa/PTGX-rusfertide/index.html": {
 "date": "2026-09-15",
@@ -21107,9 +21107,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-26",
-"hash": "266c059c0e7154d5",
+"hash": "5b9b4e0650306210",
 "hv": 3,
-"ts": "2026-12-26T18:12:10-05:00"
+"ts": "2026-12-26T19:28:25-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-18",

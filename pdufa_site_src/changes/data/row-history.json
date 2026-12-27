@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "96da063863060d9efb5fa6145ddcefa650a9b420",
- "last_time_et": "2026-12-26 17:19 ET",
- "versions": 958,
+ "last_commit": "7fdf3302877c63e01e109925e79e3a182709d471",
+ "last_time_et": "2026-12-26 19:08 ET",
+ "versions": 960,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -50673,6 +50673,18 @@
    "name": "SG293 first-in-human trial first-in-human data",
    "st_was": "Guided",
    "st_now": "Guided"
+  },
+  {
+   "sha": "7fdf3302877c63e01e109925e79e3a182709d471",
+   "ts": "2026-12-26 19:08 ET",
+   "id": "pdufa_prax_2027-01-29",
+   "field": "source_url",
+   "old": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm",
+   "new": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/prax-20261221.htm",
+   "t": "PRAX",
+   "name": "ulixacaltamide",
+   "st_was": "Upcoming",
+   "st_now": "Upcoming"
   }
  ]
 }

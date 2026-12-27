@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 958,
-"last_sha": "96da063863060d9efb5fa6145ddcefa650a9b420",
-"last_ts": "2026-12-26 17:19 ET",
+"versions": 960,
+"last_sha": "7fdf3302877c63e01e109925e79e3a182709d471",
+"last_ts": "2026-12-26 19:08 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -50658,6 +50658,18 @@
 "name": "SG293 first-in-human trial first-in-human data",
 "st_was": "Guided",
 "st_now": "Guided"
+},
+{
+"sha": "7fdf3302877c63e01e109925e79e3a182709d471",
+"ts": "2026-12-26 19:08 ET",
+"id": "pdufa_prax_2027-01-29",
+"field": "source_url",
+"old": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm",
+"new": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/prax-20261221.htm",
+"t": "PRAX",
+"name": "ulixacaltamide",
+"st_was": "Upcoming",
+"st_now": "Upcoming"
 }
 ]
 }
