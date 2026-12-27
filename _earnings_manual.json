@@ -531,7 +531,7 @@
    "ticker": "ZLDPF",
    "kind": "schedule",
    "period": "Q4/FY 2026",
-   "period_key": "2026Q4",
+   "period_key": "2026Q4+FY",
    "published_et": "2026-11-12",
    "report_date": "2027-02-25",
    "call_time": null,
@@ -562,10 +562,37 @@
    "source_label": "Lakefront Biotherapeutics 6-K exhibit 99.1, November 11, 2026",
    "source_link_text": "6-K exhibit",
    "read_by_hand": "2026-12-27: Lakefront Biotherapeutics NV (Euronext & NASDAQ: LKFT; formerly Galapagos NV) 6-K EX-99.1, Corporate Calendar 2027: \"February 24, 2027 | Full-year results 2026\". No time given."
+  },
+  {
+   "ticker": "GLPG",
+   "kind": "results",
+   "period": "Half-Year 2026",
+   "period_key": "2026H1",
+   "published_et": "2026-08-10 16:01",
+   "site": "globenewswire.com",
+   "stem": "Lakefront Biotherapeutics",
+   "title": "Lakefront Biotherapeutics Reports Half-Year 2026 Financial Results and Provides Business Update",
+   "url": "https://www.globenewswire.com/news-release/2026/08/10/3342175/0/en/lakefront-biotherapeutics-reports-half-year-2026-financial-results-and-provides-business-update.html",
+   "read_by_hand": "2026-12-27: GlobeNewswire header August 10, 2026, 16:01 ET; dateline 22.01 CET (Mechelen)."
+  },
+  {
+   "ticker": "GLPG",
+   "kind": "results",
+   "period": "Nine Months 2026",
+   "period_key": "20269M",
+   "published_et": "2026-11-11 16:01",
+   "site": "globenewswire.com",
+   "stem": "Lakefront Biotherapeutics",
+   "title": "Lakefront Biotherapeutics Reports Nine Months 2026 Financial Results and Provides Business Update",
+   "url": "https://www.globenewswire.com/news-release/2026/11/11/3401116/0/en/lakefront-biotherapeutics-reports-nine-months-2026-financial-results-and-provides-business-update.html",
+   "read_by_hand": "2026-12-27: GlobeNewswire header November 11, 2026, 16:01 ET; dateline 22.01 CET (Mechelen). Same text as the 6-K EX-99.1."
   }
  ],
  "names": {
   "GLPG": "Lakefront Biotherapeutics (formerly Galapagos)",
   "CSLLY": "CSL Limited"
+ },
+ "shown_tickers": {
+  "GLPG": "LKFT"
  }
 }

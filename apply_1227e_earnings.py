@@ -30,6 +30,22 @@ DAY = "2026-12-27"
 LKFT_HY = ("https://www.globenewswire.com/news-release/2026/08/10/3342175/0/en/lakefront-biotherapeutics-reports-"
            "half-year-2026-financial-results-and-provides-business-update.html")
 NAMES = {"GLPG": "Lakefront Biotherapeutics (formerly Galapagos)", "CSLLY": "CSL Limited"}
+SHOWN = {"GLPG": "LKFT"}
+LKFT_9M_GNW = ("https://www.globenewswire.com/news-release/2026/11/11/3401116/0/en/lakefront-biotherapeutics-reports-"
+               "nine-months-2026-financial-results-and-provides-business-update.html")
+RESULTS = [
+    # Red team on #999: the feed missed both releases because they carry the Lakefront name.
+    {"ticker": "GLPG", "kind": "results", "period": "Half-Year 2026", "period_key": "2026H1",
+     "published_et": "2026-08-10 16:01", "site": "globenewswire.com", "stem": "Lakefront Biotherapeutics",
+     "title": "Lakefront Biotherapeutics Reports Half-Year 2026 Financial Results and Provides Business Update",
+     "url": LKFT_HY,
+     "read_by_hand": f"{DAY}: GlobeNewswire header August 10, 2026, 16:01 ET; dateline 22.01 CET (Mechelen)."},
+    {"ticker": "GLPG", "kind": "results", "period": "Nine Months 2026", "period_key": "20269M",
+     "published_et": "2026-11-11 16:01", "site": "globenewswire.com", "stem": "Lakefront Biotherapeutics",
+     "title": "Lakefront Biotherapeutics Reports Nine Months 2026 Financial Results and Provides Business Update",
+     "url": LKFT_9M_GNW,
+     "read_by_hand": f"{DAY}: GlobeNewswire header November 11, 2026, 16:01 ET; dateline 22.01 CET (Mechelen). Same text as the 6-K EX-99.1."},
+]
 ADD = [
     {"ticker": "IPSEY", "kind": "schedule", "period": "full-year results and fourth-quarter sales 2026",
      "period_key": "2026FY", "published_et": "2026-10-22", "report_date": "2027-02-11", "call_time": None,
@@ -40,7 +56,7 @@ ADD = [
      "source_label": "Ipsen's nine-month 2026 release, October 22, 2026", "source_link_text": "release",
      "read_by_hand": (f"{DAY}: Ipsen release (ipsen.com): \"Ipsen intends to publish its full-year results and "
                       "fourth-quarter sales on 11 February 2027.\" No time given.")},
-    {"ticker": "ZLDPF", "kind": "schedule", "period": "Q4/FY 2026", "period_key": "2026Q4",
+    {"ticker": "ZLDPF", "kind": "schedule", "period": "Q4/FY 2026", "period_key": "2026Q4+FY",
      "published_et": "2026-11-12", "report_date": "2027-02-25", "call_time": None, "timing": None,
      "timing_words": None, "site": "via.ritzau.dk", "stem": "Zealand Pharma",
      "title": "Zealand Pharma financial calendar: Q4/FY 2026 results on February 25, 2027",
@@ -61,10 +77,13 @@ ADD = [
 ]
 CORRECTION = {
     "date": DAY, "page": "/earnings/GLPG",
-    "was": ("The earnings page named the company Galapagos N.V. Galapagos renamed itself Lakefront Biotherapeutics "
-            "effective May 8, 2026, and its Euronext and Nasdaq ticker became LKFT."),
-    "now": ("The page names the company Lakefront Biotherapeutics (formerly Galapagos) and lists its full-year 2026 "
-            "results day, February 24, 2027, from the company's own calendar."),
+    "was": ("The earnings page named the company Galapagos N.V. under ticker GLPG and gave its first-quarter 2026 "
+            "results (May 6) as the latest. Galapagos renamed itself Lakefront Biotherapeutics effective May 8, 2026, "
+            "its Euronext and Nasdaq ticker became LKFT, and it released half-year results on August 10, 2026 and "
+            "nine-month results on November 11, 2026."),
+    "now": ("The page names the company Lakefront Biotherapeutics (formerly Galapagos), shows ticker LKFT, lists the "
+            "August 10 and November 11, 2026 results releases, and gives its full-year 2026 results day, February 24, "
+            "2027, from the company's own calendar."),
     "source": LKFT_HY,
 }
 
@@ -77,6 +96,21 @@ def main():
         if names.get(k) != v:
             names[k] = v
             ch += 1
+    shown = m.setdefault("shown_tickers", {})
+    for k, v in SHOWN.items():
+        if shown.get(k) != v:
+            shown[k] = v
+            ch += 1
+    for e in m["releases"]:     # first run wrote "2026Q4"; Zealand's own label is "Q4/FY 2026"
+        if e.get("ticker") == "ZLDPF" and e.get("report_date") == "2027-02-25" and e.get("period_key") == "2026Q4":
+            e["period_key"] = "2026Q4+FY"
+            ch += 1
+    urls = {r.get("url") for r in m["releases"]}
+    for e in RESULTS:
+        if e["url"] not in urls:
+            m["releases"].append(e)
+            ch += 1
+            print(f"  + results {e['ticker']} {e['period_key']}")
     have = {(r["ticker"], r.get("period_key"), r.get("report_date")) for r in m["releases"]}
     for e in ADD:
         if (e["ticker"], e["period_key"], e["report_date"]) not in have:
@@ -86,10 +120,16 @@ def main():
     if ch:
         io.open(MANUAL, "w", encoding="utf-8").write(json.dumps(m, indent=1, ensure_ascii=False) + "\n")
     c = json.load(io.open(CORR, encoding="utf-8"))
-    if not any(x.get("page") == CORRECTION["page"] and x.get("date") == DAY for x in c["entries"]):
+    cur = next((x for x in c["entries"] if x.get("page") == CORRECTION["page"] and x.get("date") == DAY), None)
+    if cur is None:
         c["entries"].append(CORRECTION)
         io.open(CORR, "w", encoding="utf-8").write(json.dumps(c, indent=1, ensure_ascii=False) + "\n")
         print("  + correction /earnings/GLPG")
+    elif cur != CORRECTION:
+        cur.clear()
+        cur.update(CORRECTION)
+        io.open(CORR, "w", encoding="utf-8").write(json.dumps(c, indent=1, ensure_ascii=False) + "\n")
+        print("  = correction /earnings/GLPG widened")
     print(f"done: {ch} manual changes")
 
 
