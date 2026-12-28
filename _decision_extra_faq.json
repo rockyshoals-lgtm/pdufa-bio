@@ -507,5 +507,19 @@
    "Did the FDA also approve DECNUPAZ on May 27, 2026?",
    "Yes. The FDA also approved AbbVie's DECNUPAZ (pivekimab sunirine-pvzy) on May 27, 2026 (BLA 761460) for adults with blastic plasmacytoid dendritic cell neoplasm (BPDCN). AbbVie announced it the same day. AbbVie's share move that day is shown once on this page and covers both decisions."
   ]
+ ],
+ "OPHLY-2026-12-03": [
+  [
+   "Is VELEXBRU (tirabrutinib) FDA approved?",
+   "Yes. The FDA granted accelerated approval to VELEXBRU (tirabrutinib) on December 3, 2026 (NDA 219758) for adults with primary central nervous system lymphoma (PCNSL) who have received at least one prior line of therapy, including a high-dose methotrexate-based regimen. The approval was granted to Deciphera Pharmaceuticals, a member of Ono Pharmaceutical."
+  ],
+  [
+   "Was VELEXBRU approved before its PDUFA date?",
+   "Yes. Deciphera gave a PDUFA action date of December 18, 2026 when the FDA accepted the application (February 17, 2026). The FDA acted on December 3, 2026, 15 days earlier, and the FDA and Deciphera announced it that day."
+  ],
+  [
+   "Why is VELEXBRU listed under OPHLY?",
+   "Deciphera Pharmaceuticals, which holds the application, is a member of Ono Pharmaceutical and is not listed itself. OPHLY is the US over-the-counter ADR of Ono Pharmaceutical, which trades in Tokyo as 4528."
+  ]
  ]
 }

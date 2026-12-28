@@ -1,0 +1,1135 @@
+{
+ "about": "Therapeutic area for each decision counted on /research/fda-decision-timing/since-2024, keyed by census id (2024-2025, decision_timing_2024_2025.json) or decision page slug (2026). Read 2026-12-28 from the indication our own records name for the decision: the decision page's Indication line, the dataset row's indication, the census row's label, or a quoted source sentence ('from' says which; 'text' is what was read). A dataset row's own 'ta' label, where present, is used ahead of this file. A decision whose records name no indication is left out of this file and shown as not classified; nothing is guessed from a drug name. Autoimmune neuromuscular conditions (myasthenia gravis, CIDP) count under Immunology and inflammation, pulmonary arterial hypertension under Respiratory, lipid disorders under Cardiovascular, pain and neuromuscular disease under Neurology and psychiatry.",
+ "areas": {
+  "ACHV-2026-06-22": {
+   "area": "Neurology and psychiatry",
+   "from": "dataset row indication",
+   "text": "Smoking cessation of cigarettes"
+  },
+  "ARQT-2026-06-29": {
+   "area": "Dermatology",
+   "from": "decision page indication",
+   "text": "Plaque Psoriasis in Children Ages 2 to 5"
+  },
+  "BBIO-2026-11-23": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), patients weighing at least 30 kg"
+  },
+  "BFRI-2026-09-09": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Superficial basal cell carcinoma"
+  },
+  "BMY-2026-08-13": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Multiple myeloma in adults who have received at least one prior line of therapy including a proteasome inhibitor and an immunomodulatory age"
+  },
+  "C003": {
+   "area": "Oncology",
+   "from": "census source quote",
+   "text": "On January 12, 2024, the Food and Drug Administration approved pembrolizumab (Keytruda, Merck) with chemoradiotherapy (CRT) for patients wit"
+  },
+  "C004": {
+   "area": "Hematology",
+   "from": "census row label",
+   "text": "CASGEVY (exagamglogene autotemcel) - transfusion-dependent beta-thalassemia"
+  },
+  "C007": {
+   "area": "Gastroenterology and hepatology",
+   "from": "census row label",
+   "text": "Dupixent (dupilumab) - EoE, ages 1-11"
+  },
+  "C008": {
+   "area": "Immunology and inflammation",
+   "from": "census row label",
+   "text": "GAMMAGARD LIQUID [Immune Globulin Infusion (Human) 10%] - CIDP"
+  },
+  "C010": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "ONIVYDE (irinotecan liposome) NALIRIFOX - 1L metastatic pancreatic adenocarcinoma"
+  },
+  "C012": {
+   "area": "Immunology and inflammation",
+   "from": "census row label",
+   "text": "XOLAIR (omalizumab) - IgE-mediated food allergy (OUtMATCH)"
+  },
+  "C017": {
+   "area": "Neurology and psychiatry",
+   "from": "census row label",
+   "text": "Roluperidone (MIN-101) - negative symptoms of schizophrenia"
+  },
+  "C020": {
+   "area": "Neurology and psychiatry",
+   "from": "census row label",
+   "text": "HETLIOZ (tasimelteon) - insomnia with difficulty in sleep initiation (sNDA)"
+  },
+  "C021": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "Opdivo (nivolumab) + cisplatin and gemcitabine - 1L unresectable/metastatic urothelial carcinoma (CheckMate -901)"
+  },
+  "C023": {
+   "area": "Neurology and psychiatry",
+   "from": "census row label",
+   "text": "GA Depot (glatiramer acetate depot) - relapsing forms of multiple sclerosis"
+  },
+  "C024": {
+   "area": "Gastroenterology and hepatology",
+   "from": "census row label",
+   "text": "LIVMARLI (maralixibat) - cholestatic pruritus in PFIC (age 5+)"
+  },
+  "C025": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "Breyanzi (lisocabtagene maraleucel) - R/R CLL/SLL (accelerated approval)"
+  },
+  "C026": {
+   "area": "Gastroenterology and hepatology",
+   "from": "census row label",
+   "text": "Rezdiffra (resmetirom) - NASH/MASH with moderate-to-advanced fibrosis"
+  },
+  "C027": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "TEVIMBRA (tislelizumab-jsgr) - 2L ESCC"
+  },
+  "C028": {
+   "area": "Infectious disease",
+   "from": "census row label",
+   "text": "EDURANT PED (rilpivirine) tablets for oral suspension - pediatric HIV-1 (age 2+, 14 to <25 kg)"
+  },
+  "C031": {
+   "area": "Cardiovascular",
+   "from": "census row label",
+   "text": "NEXLETOL (bempedoic acid) / NEXLIZET, CLEAR Outcomes CV risk reduction"
+  },
+  "C033": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "Odronextamab (R/R FL and R/R DLBCL)"
+  },
+  "C037": {
+   "area": "Neurology and psychiatry",
+   "from": "census row label",
+   "text": "FANAPT (iloperidone), bipolar I disorder"
+  },
+  "C038": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "Abecma (idecabtagene vicleucel), 3L+ multiple myeloma (KarMMa-3)"
+  },
+  "C039": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "CARVYKTI (ciltacabtagene autoleucel), CARTITUDE-4 (2L+ MM)"
+  },
+  "C040": {
+   "area": "Neurology and psychiatry",
+   "from": "census row label",
+   "text": "SPN-830 (apomorphine infusion, later ONAPGO), Parkinson's motor fluctuations"
+  },
+  "C043": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "ALECENSA (alectinib), adjuvant ALK+ early-stage NSCLC"
+  },
+  "C044": {
+   "area": "Gastroenterology and hepatology",
+   "from": "census row label",
+   "text": "ENTYVIO (vedolizumab) subcutaneous, maintenance in Crohn's disease"
+  },
+  "C045": {
+   "area": "Dermatology",
+   "from": "census row label",
+   "text": "prademagene zamikeracel (pz-cel; later ZEVASKYN), RDEB"
+  },
+  "C046": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "ANKTIVA (nogapendekin alfa inbakicept-pmln), BCG-unresponsive NMIBC"
+  },
+  "C047": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "OJEMDA (tovorafenib), pediatric low-grade glioma"
+  },
+  "C050": {
+   "area": "Hematology",
+   "from": "census row label",
+   "text": "BEQVEZ (fidanacogene elaparvovec-dzkt), hemophilia B gene therapy"
+  },
+  "C052": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "TIVDAK (tisotumab vedotin-tftv), full approval, recurrent/metastatic cervical cancer"
+  },
+  "C053": {
+   "area": "Immunology and inflammation",
+   "from": "census row label",
+   "text": "XOLREMDI (mavorixafor), WHIM syndrome"
+  },
+  "C057": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "Breyanzi (lisocabtagene maraleucel), relapsed/refractory follicular lymphoma"
+  },
+  "C060": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "Breyanzi (lisocabtagene maraleucel), relapsed/refractory mantle cell lymphoma"
+  },
+  "C064": {
+   "area": "Infectious disease",
+   "from": "census row label",
+   "text": "AREXVY (RSV vaccine, adjuvanted), adults 50-59 at increased risk"
+  },
+  "C066": {
+   "area": "Immunology and inflammation",
+   "from": "census row label",
+   "text": "Kevzara (sarilumab), polyarticular juvenile idiopathic arthritis"
+  },
+  "C068": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "BLINCYTO (blinatumomab), consolidation in CD19+ Ph-negative B-ALL"
+  },
+  "C069": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "AUGTYRO (repotrectinib), NTRK-positive solid tumors"
+  },
+  "C072": {
+   "area": "Infectious disease",
+   "from": "census row label",
+   "text": "CAPVAXIVE (Pneumococcal 21-valent Conjugate Vaccine)"
+  },
+  "C073": {
+   "area": "Immunology and inflammation",
+   "from": "census row label",
+   "text": "VYVGART HYTRULO (efgartigimod alfa and hyaluronidase-qvfc), CIDP"
+  },
+  "C074": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "KRAZATI (adagrasib) + cetuximab, KRAS G12C-mutated colorectal cancer"
+  },
+  "C075": {
+   "area": "Neurology and psychiatry",
+   "from": "census row label",
+   "text": "ELEVIDYS (delandistrogene moxeparvovec-rokl), expanded DMD indication (EMBARK)"
+  },
+  "C076": {
+   "area": "Neurology and psychiatry",
+   "from": "census row label",
+   "text": "WAKIX (pitolisant), pediatric narcolepsy (6+)"
+  },
+  "C077": {
+   "area": "Neurology and psychiatry",
+   "from": "census row label",
+   "text": "VYALEV (foscarbidopa/foslevodopa), Parkinson's disease"
+  },
+  "C079": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "EPKINLY (epcoritamab-bysp), relapsed/refractory follicular lymphoma"
+  },
+  "C080": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "patritumab deruxtecan (HER3-DXd), EGFR-mutated NSCLC"
+  },
+  "C081": {
+   "area": "Immunology and inflammation",
+   "from": "census row label",
+   "text": "KRESLADI (marnetegragene autotemcel), LAD-I"
+  },
+  "C082": {
+   "area": "Neurology and psychiatry",
+   "from": "census row label",
+   "text": "Kisunla (donanemab-azbt), early symptomatic Alzheimer's disease"
+  },
+  "C087": {
+   "area": "Gastroenterology and hepatology",
+   "from": "census row label",
+   "text": "VOQUEZNA (vonoprazan) tablets 10 mg - Non-Erosive GERD heartburn"
+  },
+  "C103": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "LAZCLUZE (lazertinib) with RYBREVANT (amivantamab-vmjw), 1L EGFR-mutant NSCLC (MARIPOSA)"
+  },
+  "C110": {
+   "area": "Nephrology",
+   "from": "census row label",
+   "text": "FILSPARI (sparsentan) - full approval, IgA nephropathy"
+  },
+  "C115": {
+   "area": "Respiratory",
+   "from": "census row label",
+   "text": "Dupixent (dupilumab) - CRSwNP adolescents 12-17"
+  },
+  "C119": {
+   "area": "Gastroenterology and hepatology",
+   "from": "census row label",
+   "text": "Tradipitant (gastroparesis)"
+  },
+  "C121": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "SARCLISA (isatuximab) + VRd - IMROZ, transplant-ineligible NDMM"
+  },
+  "C124": {
+   "area": "Neurology and psychiatry",
+   "from": "census source quote",
+   "text": "Drugs@FDA NDA 216158 ORIG-1 Approval action date 09/26/2024 (Type 1 NME, standard review) KarXT has a Prescription Drug User Fee Act (PDUFA)"
+  },
+  "C126": {
+   "area": "Respiratory",
+   "from": "census row label",
+   "text": "Dupixent (dupilumab) - NOTUS/BOREAS, COPD with eosinophilic phenotype"
+  },
+  "C127": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "Opdivo (nivolumab) - CheckMate-77T perioperative resectable NSCLC"
+  },
+  "C129": {
+   "area": "Metabolic and endocrine",
+   "from": "census row label",
+   "text": "Dasiglucagon - congenital hyperinsulinism"
+  },
+  "C133": {
+   "area": "Neurology and psychiatry",
+   "from": "census row label",
+   "text": "LUMRYZ (sodium oxybate) ER oral suspension - pediatric narcolepsy (7+ years)"
+  },
+  "C140": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "SCEMBLIX (asciminib) - ASC4FIRST, newly diagnosed Ph+ CML-CP"
+  },
+  "C141": {
+   "area": "Dermatology",
+   "from": "census source quote",
+   "text": "Drugs@FDA NDA 219015 ORIG-1 approval date 11/01/2024 (letter: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/219015Orig1s000l"
+  },
+  "C150": {
+   "area": "Oncology",
+   "from": "census source quote",
+   "text": "FDA oncology approval notification for cosibelimab: 'On December 13, 2024' the FDA has set a Prescription Drug User Fee Act (“PDUFA”) goal d"
+  },
+  "C151": {
+   "area": "Dermatology",
+   "from": "census row label",
+   "text": "VTAMA (tapinarof) cream 1%, atopic dermatitis sNDA"
+  },
+  "C153": {
+   "area": "Immunology and inflammation",
+   "from": "census source quote",
+   "text": "FDA approves remestemcel-L-rknd for steroid-refractory acute GVHD in pediatric patients: 'On December 18, 2024' the FDA accepted the BLA and"
+  },
+  "C156": {
+   "area": "Metabolic and endocrine",
+   "from": "census row label",
+   "text": "Zynquista (sotagliflozin), T1D with CKD"
+  },
+  "C157": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "BRAFTOVI (encorafenib) + cetuximab + mFOLFOX6, 1L BRAF V600E mCRC"
+  },
+  "C161": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "TEVIMBRA (tislelizumab-jsgr) + chemo, 1L HER2-neg gastric/GEJ adenocarcinoma (PD-L1>=1)"
+  },
+  "C165": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "KRAS G12C-mutated solid tumors, CRC"
+  },
+  "C166": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "HR Positive, HER2 Negative Breast Cancer"
+  },
+  "C169": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "IV maintenance dosing for early Alzheimer's disease"
+  },
+  "C172": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Migraine"
+  },
+  "C173": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Acute Pain following bunionectomy or abdominoplasty surgery"
+  },
+  "C175": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Motor fluctuations in Parkinson’s disease (PD)"
+  },
+  "C176": {
+   "area": "Infectious disease",
+   "from": "decision page indication",
+   "text": "Complicated Intra-abdominal Infection and Hosptial Acquired Pneumonia"
+  },
+  "C177": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Neurofibromas"
+  },
+  "C179": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Spinal muscular atrophy (SMA)"
+  },
+  "C180": {
+   "area": "Ophthalmology",
+   "from": "decision page indication",
+   "text": "Geographic atrophy (GA) secondary to age-related macular degeneration (AMD)"
+  },
+  "C182": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Moderate to severe opioid use disorder (OUD)"
+  },
+  "C183": {
+   "area": "Metabolic and endocrine",
+   "from": "decision page indication",
+   "text": "Cerebrotendinous xanthomatosis (CTX)"
+  },
+  "C185": {
+   "area": "Immunology and inflammation",
+   "from": "decision page indication",
+   "text": "Anaphylaxis"
+  },
+  "C188": {
+   "area": "Cardiovascular",
+   "from": "decision page indication",
+   "text": "ATTR Amyloidosis with Cardiomyopathy (ATTR-CM)"
+  },
+  "C191": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "PSMA-PET imaging agent for prostate cancer"
+  },
+  "C192": {
+   "area": "Infectious disease",
+   "from": "decision page indication",
+   "text": "Uncomplicated urinary tract infection (uUTI)"
+  },
+  "C193": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Advanced Neuroendocrine Tumors"
+  },
+  "C194": {
+   "area": "Metabolic and endocrine",
+   "from": "decision page indication",
+   "text": "Prader-Willi syndrome (PWS)"
+  },
+  "C195": {
+   "area": "Hematology",
+   "from": "decision page indication",
+   "text": "Hemophilia A/B"
+  },
+  "C196": {
+   "area": "Cardiovascular",
+   "from": "census row label",
+   "text": "Etripamil nasal spray (CARDAMYST), PSVT"
+  },
+  "C200": {
+   "area": "Ophthalmology",
+   "from": "census row label",
+   "text": "Reproxalap ophthalmic solution (dry eye disease, resubmitted NDA)"
+  },
+  "C201": {
+   "area": "Immunology and inflammation",
+   "from": "decision page indication",
+   "text": "Immunoglobulin G4-related disease (IgG4-RD)"
+  },
+  "C202": {
+   "area": "Nephrology",
+   "from": "decision page indication",
+   "text": "Proteinuria reduction in primary IgA nephropathy (IgAN)"
+  },
+  "C203": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "Opdivo (nivolumab) plus Yervoy (ipilimumab) - CheckMate-8HW 1L MSI-H/dMMR mCRC"
+  },
+  "C204": {
+   "area": "Immunology and inflammation",
+   "from": "decision page indication",
+   "text": "Generalized myasthenia gravis (gMG), chronic inflammatory demyelinating polyneuropathy (CI"
+  },
+  "C205": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "Opdivo (nivolumab) plus Yervoy (ipilimumab) - CheckMate-9DW 1L HCC"
+  },
+  "C207": {
+   "area": "Immunology and inflammation",
+   "from": "census row label",
+   "text": "Dupixent (dupilumab) - chronic spontaneous urticaria (sBLA resubmission)"
+  },
+  "C208": {
+   "area": "Ophthalmology",
+   "from": "census source quote",
+   "text": "We acknowledge receipt of your amendment dated February 4, 2026, which constituted a complete response to our April 17, 2025, action letter."
+  },
+  "C209": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "penpulimab-kcqx (AK105), R/M non-keratinizing nasopharyngeal carcinoma"
+  },
+  "C210": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Progressive or recurrent glioma"
+  },
+  "C212": {
+   "area": "Dermatology",
+   "from": "decision page indication",
+   "text": "Recessive dystrophic epidermolysis bullosa (RDEB)"
+  },
+  "C213": {
+   "area": "Immunology and inflammation",
+   "from": "decision page indication",
+   "text": "Generalized myasthenia gravis (gMG)"
+  },
+  "C215": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Recurrent low-grade serous ovarian cancer (LGSOC)"
+  },
+  "C216": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Nonsquamous non-small cell lung cancer (NSCLC)"
+  },
+  "C217": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Advanced Pheochromocytoma and Paraganglioma (PPGL)"
+  },
+  "C220": {
+   "area": "Infectious disease",
+   "from": "decision page indication",
+   "text": "Covid-19"
+  },
+  "C221": {
+   "area": "Dermatology",
+   "from": "decision page indication",
+   "text": "Scalp psoriasis"
+  },
+  "C222": {
+   "area": "Respiratory",
+   "from": "decision page indication",
+   "text": "Chronic obstructive pulmonary disease (COPD)"
+  },
+  "C224": {
+   "area": "Respiratory",
+   "from": "decision page indication",
+   "text": "Pulmonary arterial hypertension (PAH)"
+  },
+  "C225": {
+   "area": "Ophthalmology",
+   "from": "decision page indication",
+   "text": "Dry eye disease (DED)"
+  },
+  "C228": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "ROS1+ Non-Small Cell Lung Cancer"
+  },
+  "C229": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Low grade non-muscle invasive bladder cancer (LG-NMIBC)"
+  },
+  "C230": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "KEYTRUDA (pembrolizumab) perioperative resectable locally advanced HNSCC (KEYNOTE-689)"
+  },
+  "C233": {
+   "area": "Infectious disease",
+   "from": "decision page indication",
+   "text": "HIV PrEP: Pre-exposure prophylaxis"
+  },
+  "C235": {
+   "area": "Dermatology",
+   "from": "decision page indication",
+   "text": "Adults with bullous pemphigoid"
+  },
+  "C236": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Non-small cell lung cancer (NSCLC)"
+  },
+  "C238": {
+   "area": "Immunology and inflammation",
+   "from": "decision page indication",
+   "text": "Low immunoglobulin A (IgA)"
+  },
+  "C241": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Multiple myeloma"
+  },
+  "C242": {
+   "area": "Immunology and inflammation",
+   "from": "decision page indication",
+   "text": "Hereditary Angioedema (HAE)"
+  },
+  "C244": {
+   "area": "Metabolic and endocrine",
+   "from": "decision page indication",
+   "text": "Sanfilippo syndrome type A (MPS IIIA)"
+  },
+  "C247": {
+   "area": "Nephrology",
+   "from": "decision page indication",
+   "text": "C3G and IC-MPGN"
+  },
+  "C248": {
+   "area": "Metabolic and endocrine",
+   "from": "decision page indication",
+   "text": "Growth Hormone Deficiency - adults"
+  },
+  "C249": {
+   "area": "Metabolic and endocrine",
+   "from": "decision page indication",
+   "text": "Phenylketonuria (PKU)"
+  },
+  "C250": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Relapsed/refractory (R/R) follicular lymphoma (FL) or R/R diffuse large B-cell lymphoma (D"
+  },
+  "C251": {
+   "area": "Ophthalmology",
+   "from": "decision page indication",
+   "text": "Presbyopia"
+  },
+  "C252": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "H3 K27M-mutant diffuse midline glioma"
+  },
+  "C253": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Episodic migraine in children and adolescent patients aged 6-17 years who weigh 45 kilogra"
+  },
+  "C256": {
+   "area": "Respiratory",
+   "from": "decision page indication",
+   "text": "Non-Cystic Fibrosis Bronchiectasis (NCFBE)"
+  },
+  "C258": {
+   "area": "Respiratory",
+   "from": "decision page indication",
+   "text": "Recurrent Respiratory Papillomatosis (RRP)"
+  },
+  "C259": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Fibromyalgia"
+  },
+  "C260": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Friedreich ataxia"
+  },
+  "C261": {
+   "area": "Immunology and inflammation",
+   "from": "decision page indication",
+   "text": "Hereditary Angioedema (HAE)"
+  },
+  "C263": {
+   "area": "Nephrology",
+   "from": "decision page indication",
+   "text": "IgA nephropathy (IgAN)"
+  },
+  "C265": {
+   "area": "Ophthalmology",
+   "from": "census row label",
+   "text": "ONS-5010 (bevacizumab-vikg), wet AMD"
+  },
+  "C266": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Early Alzheimer's Disease"
+  },
+  "C267": {
+   "area": "Hematology",
+   "from": "decision page indication",
+   "text": "Immune thrombocytopenic purpura (ITP)"
+  },
+  "C269": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Bacillus Calmette-Guérin (BCG)-unresponsive, high-risk non-muscle-invasive bladder cancer"
+  },
+  "C271": {
+   "area": "Dermatology",
+   "from": "decision page indication",
+   "text": "Atopic dermatitis (AD) in children (age ≥2 to <12 years)"
+  },
+  "C273": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Solid tumors"
+  },
+  "C276": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Type 2 and Type 3 Spinal Muscular Atrophy (SMA)"
+  },
+  "C277": {
+   "area": "Metabolic and endocrine",
+   "from": "decision page indication",
+   "text": "Acromegaly"
+  },
+  "C278": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "ER+, HER2-, ESR1-mutated advanced or metastatic breast cancer"
+  },
+  "C280": {
+   "area": "Immunology and inflammation",
+   "from": "decision page indication",
+   "text": "Chronic spontaneous urticaria (CSU)"
+  },
+  "C281": {
+   "area": "Metabolic and endocrine",
+   "from": "census row label",
+   "text": "CUTX-101 (copper histidinate) for Menkes disease"
+  },
+  "C282": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "First-line, Small Cell Lung Cancer (SCLC)"
+  },
+  "C283": {
+   "area": "Dermatology",
+   "from": "decision page indication",
+   "text": "Atopic Dermatitis - ages of 2-5 years old"
+  },
+  "C288": {
+   "area": "Respiratory",
+   "from": "decision page indication",
+   "text": "Chronic Rhinosinusitis with Nasal Polyps (CRwNP)"
+  },
+  "C289": {
+   "area": "Ophthalmology",
+   "from": "decision page indication",
+   "text": "Progressive keratoconus"
+  },
+  "C290": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Multiple myeloma"
+  },
+  "C291": {
+   "area": "Women's health",
+   "from": "decision page indication",
+   "text": "Moderate to severe hot flashes due to menopause"
+  },
+  "C292": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Relapsed/refractory (R/R) acute leukemias"
+  },
+  "C294": {
+   "area": "Respiratory",
+   "from": "decision page indication",
+   "text": "Pulmonary arterial hypertension (PAH, WHO* Group 1)"
+  },
+  "C300": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Relapsed or Refractory NPM1-Mutated Acute Myeloid Leukemia (AML)"
+  },
+  "C302": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Follicular lymphoma (FL)"
+  },
+  "C303": {
+   "area": "Cardiovascular",
+   "from": "decision page indication",
+   "text": "Familial chylomicronemia syndrome (FCS), Hypertriglyceridemia"
+  },
+  "C304": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Small cell lung cancer (SCLC)"
+  },
+  "C307": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "HER2-Mutated Locally Advanced or Metastatic Non-Squamous Non-Small Cell Lung Cancer"
+  },
+  "C308": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Muscle-invasive bladder cancer (MIBC)"
+  },
+  "C309": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Spinal muscular atrophy (SMA)"
+  },
+  "C313": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Severed peripheral nerves"
+  },
+  "C314": {
+   "area": "Immunology and inflammation",
+   "from": "decision page indication",
+   "text": "Myasthenia gravis"
+  },
+  "C315": {
+   "area": "Infectious disease",
+   "from": "decision page indication",
+   "text": "Uncomplicated urogenital gonorrhoea in patients 12 years of age and older"
+  },
+  "C317": {
+   "area": "Immunology and inflammation",
+   "from": "decision page indication",
+   "text": "Pediatric patients with hereditary angioedema (HAE)"
+  },
+  "C319": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "First-line HER2-positive (IHC 3+ or ISH+) unresectable or metastatic breast cancer, with pertuzumab"
+  },
+  "C320": {
+   "area": "Infectious disease",
+   "from": "decision page indication",
+   "text": "Uncomplicated gonorrhea"
+  },
+  "C322": {
+   "area": "Cardiovascular",
+   "from": "decision page indication",
+   "text": "Paroxysmal supraventricular tachycardia (PSVT)"
+  },
+  "C323": {
+   "area": "Respiratory",
+   "from": "decision page indication",
+   "text": "Add-on maintenance treatment of severe asthma with an eosinophilic phenotype, ages 12 and older"
+  },
+  "C325": {
+   "area": "Cardiovascular",
+   "from": "decision page indication",
+   "text": "Hypertrophic cardiomyopathy (HCM)"
+  },
+  "C327": {
+   "area": "Metabolic and endocrine",
+   "from": "decision page indication",
+   "text": "Reduce excess body weight, maintain weight reduction long term, reduce the risk of major a"
+  },
+  "C329": {
+   "area": "Hematology",
+   "from": "decision page indication",
+   "text": "Thalassemia"
+  },
+  "C330": {
+   "area": "Hematology",
+   "from": "decision page indication",
+   "text": "Hematopoietic stem cell-associated TMA (HSCT-TMA)"
+  },
+  "C331": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Non-relapsing secondary progressive multiple sclerosis (nrSPMS)"
+  },
+  "C332": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Motion sickness"
+  },
+  "C333": {
+   "area": "Metabolic and endocrine",
+   "from": "census row label",
+   "text": "relacorilant - hypertension secondary to hypercortisolism (endogenous Cushing's syndrome)"
+  },
+  "C334": {
+   "area": "Ophthalmology",
+   "from": "decision page indication",
+   "text": "Wet age-related macular degeneration (wet AMD)"
+  },
+  "CAPR-2026-11-20": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Duchenne muscular dystrophy (resubmitted BLA; HOPE-3)"
+  },
+  "CELC-2026-07-14": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "HR+/HER2− advanced breast cancer (PIK3CA wild-type)"
+  },
+  "COGT-2026-11-24": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Advanced GIST after imatinib, in combination with sunitinib"
+  },
+  "CORT-2026-03-25": {
+   "area": "Oncology",
+   "from": "dataset row indication",
+   "text": "Platinum-resistant ovarian cancer"
+  },
+  "CYTK-2026-11-16": {
+   "area": "Cardiovascular",
+   "from": "decision page indication",
+   "text": "Symptomatic obstructive hypertrophic cardiomyopathy: label adds MAPLE-HCM data versus metoprolol"
+  },
+  "GILD-2026-08-27": {
+   "area": "Infectious disease",
+   "from": "decision page indication",
+   "text": "HIV-1 in virologically suppressed adults, once-daily single-tablet regimen for those on complex regimens"
+  },
+  "GILD-2026-12-21": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Relapsed or refractory multiple myeloma (4L+)"
+  },
+  "GSK-2026-06-17": {
+   "area": "Infectious disease",
+   "from": "dataset row indication",
+   "text": "Complicated urinary tract infection (cUTI), including acute pyelonephritis (AP)"
+  },
+  "GSK-2026-10-20": {
+   "area": "Infectious disease",
+   "from": "decision page indication",
+   "text": "Chronic hepatitis B, with existing antiviral therapy, in adults without cirrhosis (HBsAg 3,000 IU/mL or less)"
+  },
+  "GSK-2026-11-17": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Previously treated locally advanced or metastatic ALK-positive NSCLC: after alectinib as the only ALK TKI, or after two or more ALK TKIs and"
+  },
+  "IBRX-2026-10-14": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "With BCG, adults with BCG-unresponsive non-muscle invasive bladder cancer (NMIBC); the indication now includes high-grade papillary-only tum"
+  },
+  "INCY-2026-09-25": {
+   "area": "Musculoskeletal",
+   "from": "decision page indication",
+   "text": "Fibrodysplasia ossificans progressiva (FOP), adults and pediatric patients 12 years and older: reduces the volume of total new heterotopic o"
+  },
+  "INO-2026-10-30": {
+   "area": "Respiratory",
+   "from": "decision page indication",
+   "text": "Adults with recurrent respiratory papillomatosis (accelerated approval)"
+  },
+  "IONS-2026-06-24": {
+   "area": "Cardiovascular",
+   "from": "dataset row indication",
+   "text": "Hypertriglyceridemia"
+  },
+  "IONS-2026-09-03": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Alexander disease in pediatric and adult patients"
+  },
+  "IRD-2026-10-16": {
+   "area": "Ophthalmology",
+   "from": "decision page indication",
+   "text": "Presbyopia in adults"
+  },
+  "JAZZ-2026-08-25": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "First-line HER2-positive unresectable locally advanced or metastatic gastric, gastro-oesophageal junction and gastro-oesophageal adenocarcin"
+  },
+  "L053": {
+   "area": "Metabolic and endocrine",
+   "from": "census row label",
+   "text": "CAM2029 (octreotide subcutaneous depot, Oclaiz) for acromegaly"
+  },
+  "L078": {
+   "area": "Oncology",
+   "from": "census row label",
+   "text": "rivoceranib tablets (with camrelizumab), unresectable HCC, resubmission"
+  },
+  "L087": {
+   "area": "Metabolic and endocrine",
+   "from": "census row label",
+   "text": "elamipretide injection (Barth syndrome)"
+  },
+  "L107": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Spinal muscular atrophy (SMA)"
+  },
+  "L114": {
+   "area": "Ophthalmology",
+   "from": "census row label",
+   "text": "atropine sulfate ophthalmic solution 0.01% (SYD-101)"
+  },
+  "L123": {
+   "area": "Cardiovascular",
+   "from": "census row label",
+   "text": "Lerochol (lerodalcibep-liga), homozygous familial hypercholesterolemia indication"
+  },
+  "LNTH-2026-06-26": {
+   "area": "Oncology",
+   "from": "dataset row indication",
+   "text": "Neuroendocrine tumors (NETs) in adult and pediatric patients"
+  },
+  "LNTH-2026-08-13": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "PET imaging of tau neurofibrillary tangle pathology in adults with cognitive impairment being evaluated for Alzheimer's disease"
+  },
+  "MLYS-2026-12-18": {
+   "area": "Cardiovascular",
+   "from": "decision page indication",
+   "text": "To treat hypertension in combination with other antihypertensive drugs in adults who are not adequately controlled on other drugs"
+  },
+  "MNKD-2026-07-24": {
+   "area": "Cardiovascular",
+   "from": "decision page indication",
+   "text": "Edema in adult patients with chronic heart failure (CHF) or chronic kidney disease (CKD)"
+  },
+  "MRK-2026-09-22": {
+   "area": "Respiratory",
+   "from": "decision page indication",
+   "text": "Pulmonary arterial hypertension (WHO Group 1): label updated with HYPERION data in adults newly diagnosed within 12 months"
+  },
+  "MRNA-2026-08-05": {
+   "area": "Infectious disease",
+   "from": "decision page indication",
+   "text": "Prevention of influenza in adults 50 years and older"
+  },
+  "NUVB-2026-09-16": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "ROS1-positive non-small cell lung cancer: label updated with longer-term TRUST-I / TRUST-II response and duration-of-response data"
+  },
+  "NUVL-2026-07-22": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Locally advanced or metastatic ROS1-positive non-small cell lung cancer in adults who have received at least one prior ROS1 tyrosine kinase "
+  },
+  "OTLK-2026-07-24": {
+   "area": "Ophthalmology",
+   "from": "decision page indication",
+   "text": "Neovascular (wet) age-related macular degeneration (nAMD)"
+  },
+  "OTSKY-2026-07-24": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "ADHD in adults and pediatric patients aged 6 years and older (≥20kg)"
+  },
+  "PHAR-2026-09-11": {
+   "area": "Immunology and inflammation",
+   "from": "decision page indication",
+   "text": "Activated PI3K-delta syndrome (APDS) in children"
+  },
+  "PRAX-2026-12-15": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "SCN2A and SCN8A developmental and epileptic encephalopathies (DEEs)"
+  },
+  "PYPD-2026-11-24": {
+   "area": "Infectious disease",
+   "from": "decision page indication",
+   "text": "Reduce surgical site infections in colorectal surgery with incisions longer than 20 cm"
+  },
+  "RARE-2026-08-19": {
+   "area": "Metabolic and endocrine",
+   "from": "decision page indication",
+   "text": "Glycogen storage disease type Ia (GSDIa) in adult and pediatric patients eight years of age and older"
+  },
+  "RARE-2026-09-17": {
+   "area": "Metabolic and endocrine",
+   "from": "decision page indication",
+   "text": "Mucopolysaccharidosis type IIIA (Sanfilippo syndrome type A), pediatric patients"
+  },
+  "REPL-2026-08-06": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Unresectable advanced cutaneous melanoma after progression on a PD-1 blocking antibody"
+  },
+  "RHHBY-2026-10-08": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "In combination with a fluoropyrimidine and oxaliplatin, adjuvant treatment of adult and pediatric patients two years of age and older with S"
+  },
+  "RHHBY-2026-10-15": {
+   "area": "Ophthalmology",
+   "from": "decision page indication",
+   "text": "Adults with thyroid eye disease (TED)"
+  },
+  "RHHBY-2026-11-16": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "ER-positive, HER2-negative, ESR1-mutated locally advanced or metastatic breast cancer after endocrine therapy (evERA)"
+  },
+  "RHHBY-2026-11-23": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "Adjuvant ER-positive, HER2-negative stage I to III breast cancer, intermediate to high risk"
+  },
+  "SGIOY-2026-06-01": {
+   "area": "Infectious disease",
+   "from": "decision page indication",
+   "text": "Post-exposure prophylaxis of COVID-19 in adults and adolescents 12 years and older after contact with someone who has COVID-19"
+  },
+  "SMMT-2026-11-16": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "With platinum chemotherapy, EGFR-mutated locally advanced or metastatic non-squamous NSCLC after an EGFR TKI (HARMONi)"
+  },
+  "SRRK-2026-09-11": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Spinal muscular atrophy (SMA)"
+  },
+  "TEVA-2026-11-16": {
+   "area": "Neurology and psychiatry",
+   "from": "decision page indication",
+   "text": "Acute agitation with schizophrenia, schizoaffective disorder or bipolar I/II disorder: at-home use (adults)"
+  },
+  "TLX-2026-09-14": {
+   "area": "Oncology",
+   "from": "decision page indication",
+   "text": "FET-PET imaging of glioma: differentiating recurrent or progressive glioma from treatment-related change, adults and pediatric patients"
+  },
+  "UNCY-2026-06-30": {
+   "area": "Nephrology",
+   "from": "dataset row indication",
+   "text": "Kidney disease"
+  },
+  "VERA-2026-07-07": {
+   "area": "Nephrology",
+   "from": "decision page indication",
+   "text": "IgA Nephropathy"
+  },
+  "VRDN-2026-06-26": {
+   "area": "Ophthalmology",
+   "from": "dataset row indication",
+   "text": "Thyroid Eye Disease (TED)"
+  },
+  "VTRS-2026-07-29": {
+   "area": "Women's health",
+   "from": "decision page indication",
+   "text": "Prevention of pregnancy in women with BMI < 30 kg/m² for whom a CHC is appropriate"
+  }
+ }
+}
