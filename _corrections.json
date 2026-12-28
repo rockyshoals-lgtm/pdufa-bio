@@ -3528,6 +3528,20 @@
    "was": "From 11:38 PM ET on December 27 to 5:53 AM ET on December 28, 2026, the checks of five Dianthus rows (CAPTIVATE Part A, CAPTIVATE Part B, EMERGE and the two DNTH212 rows) linked Dianthus's December 8, 2026 conference call notice as their source. That notice does not mention those trials.",
    "now": "The CAPTIVATE and EMERGE checks link Dianthus's December 9, 2026 release (8-K exhibit 99.1), which states their timing. The two DNTH212 checks link its November 4, 2026 third-quarter release, which states theirs.",
    "source": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/KPTI",
+   "was": "The KPTI earnings page said only that Karyopharm Therapeutics had filed for Chapter 11 on November 2, 2026, under a planned merger with Ayrmid Ltd. It did not say that Nasdaq suspended trading in the stock on November 11, 2026.",
+   "now": "The page states, from Karyopharm's Form 8-K signed December 18, 2026, that Nasdaq trading was suspended on November 11, 2026, that the stock trades on The Pink Limited Market as KPTIQ, and that the Nasdaq delisting takes effect at the open on December 28, 2026.",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001503802/000119312526502199/d832639d8k.htm"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/NVS",
+   "was": "The NVS earnings page named the company \"Novartis Ag\".",
+   "now": "It names the company Novartis AG, as Novartis names itself.",
+   "source": "https://www.novartis.com/investors/event-calendar"
   }
  ],
  "legacy": [

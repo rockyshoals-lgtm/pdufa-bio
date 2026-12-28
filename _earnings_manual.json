@@ -83,11 +83,11 @@
   },
   "KPTI": {
    "kind": "note",
-   "date": "2026-11-02",
-   "line": "Karyopharm Therapeutics said on November 2, 2026 that it filed voluntary petitions under Chapter 11 of the U.S. Bankruptcy Code, under a plan providing for a merger between Ayrmid Ltd. and a reorganized Karyopharm that is expected to close in the first quarter of 2027.",
-   "url": "https://finviz.com/news/413046/karyopharm-therapeutics-inc-announces-planned-merger-with-ayrmid-ltd-to-strengthen-company-for-the-future",
-   "link_text": "Karyopharm's release (PR Newswire copy)",
-   "read_by_hand": "2026-12-27: Karyopharm release, \"NEWTON, Mass., Nov. 2, 2026 /PRNewswire/\" (copy on finviz.com): \"Karyopharm has filed voluntary petitions under Chapter 11 of the U.S. Bankruptcy Code\" / \"which provides for a merger between Ayrmid Ltd. (\"Ayrmid\") and a reorganized Karyopharm\" / \"The Transaction is expected to close in the first quarter of 2027\""
+   "date": "2026-12-28",
+   "line": "Karyopharm Therapeutics said in a Form 8-K signed December 18, 2026 that trading of its common stock on Nasdaq was suspended on November 11, 2026, that the stock began trading on The Pink Limited Market under the symbol KPTIQ, and that its Nasdaq delisting becomes effective at the opening of trading on December 28, 2026. The filing names Ayrmid Ltd. the successful bidder in Karyopharm's Chapter 11 case and says confirmation of the plan is scheduled for January 11, 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001503802/000119312526502199/d832639d8k.htm",
+   "link_text": "Form 8-K",
+   "read_by_hand": "2026-12-28: Karyopharm 8-K (date of report December 16, 2026, signed December 18, 2026), cover footnote 1: \"On November 11, 2026, trading of the registrant's common stock was suspended on the Nasdaq Global Select Market\" / \"and the common stock began trading on The Pink Limited Market under the symbol \"KPTIQ.\"\" / \"On December 16, 2026, Nasdaq filed a Form 25-NSE with the Securities and Exchange Commission\" / \"and the delisting will become effective at the opening of the trading session on December 28, 2026.\" Item 8.01: Ayrmid Ltd. designated the successful bidder; plan confirmation \"scheduled for January 11, 2027 at 9:00 a.m. (Central Time)\". Earlier note (Nov 2, 2026 release, finviz.com copy): \"Karyopharm has filed voluntary petitions under Chapter 11 of the U.S. Bankruptcy Code\" / \"which provides for a merger between Ayrmid Ltd. (\"Ayrmid\") and a reorganized Karyopharm\"."
   },
   "NUVL": {
    "kind": "ended",
@@ -1621,7 +1621,8 @@
  "names": {
   "GLPG": "Lakefront Biotherapeutics (formerly Galapagos)",
   "CSLLY": "CSL Limited",
-  "ACHV": "Achieve Life Sciences (AchieveRx)"
+  "ACHV": "Achieve Life Sciences (AchieveRx)",
+  "NVS": "Novartis AG"
  },
  "shown_tickers": {
   "GLPG": "LKFT",

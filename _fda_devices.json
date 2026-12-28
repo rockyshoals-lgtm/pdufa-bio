@@ -1279,8 +1279,8 @@
    "id": "DEN250028",
    "pathway": "De Novo",
    "product_code": "SHY",
-   "ticker": null,
-   "ticker_match": null,
+   "ticker": "MDAI",
+   "ticker_match": "alias",
    "trade_name": "DeepView AI\u00ae System"
   },
   {
