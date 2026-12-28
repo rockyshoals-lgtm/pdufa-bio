@@ -7799,5 +7799,28 @@
    "TAK-279",
    "TAK279"
   ]
+ },
+ "balcinrenone-dapagliflozin": {
+  "name": "balcinrenone/dapagliflozin",
+  "synonyms": []
+ },
+ "baxdrostat-dapagliflozin": {
+  "name": "baxdrostat/dapagliflozin",
+  "synonyms": []
+ },
+ "petosemtamab": {
+  "name": "petosemtamab",
+  "synonyms": [
+   "MCLA-158",
+   "MCLA158"
+  ]
+ },
+ "tafenoquine": {
+  "name": "tafenoquine",
+  "synonyms": [
+   "SB-252263-AAB",
+   "Tafenoquina",
+   "WR 238605"
+  ]
  }
 }

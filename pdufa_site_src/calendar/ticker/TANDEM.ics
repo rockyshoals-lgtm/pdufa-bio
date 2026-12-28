@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TANDEM catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Tandem Meetings of ASTCT a
+ nd CIBMTR (TANDEM): FDA PDUFA goal dates and their outcomes\, readouts\, c
+ onference presentations and advisory committees. Refreshed daily. All-day 
+ on the US Eastern date\; an entry spanning a month or quarter is known onl
+ y to that window. Each entry links its source. Facts only\, not investment
+  advice. https://www.pdufa.bio/ticker/TANDEM
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:conf_tandem_2027-02-17@pdufa.bio
+DTSTAMP:20261228T010359Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Tandem Conference: Tandem Meetings of ASTCT and CIBMTR
+DESCRIPTION:Confirmed date. Area: Blood and marrow transplantation\, cell t
+ herapy. Status: Scheduled. Source: pdufa.bio. Informational only\, not inv
+ estment advice.
+URL:https://www.pdufa.bio/conference/Tandem
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

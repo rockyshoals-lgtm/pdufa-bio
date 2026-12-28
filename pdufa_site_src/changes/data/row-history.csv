@@ -4222,3 +4222,16 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-25 23:55 ET,1d1fa1e36128b85053d81933b3ae9943b4c58360,readout_sana_2027-12-31-sg293,SANA,SG293 first-in-human trial first-in-human data,source_url,https://www.globenewswire.com/news-release/2026/11/05/3397063/0/en/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates.html,https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm,Guided,Guided
 2026-12-26 19:08 ET,7fdf3302877c63e01e109925e79e3a182709d471,pdufa_prax_2027-01-29,PRAX,ulixacaltamide,source_url,https://www.sec.gov/Archives/edgar/data/1689548/000168954826000082/praxisq22026pr.htm,https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/prax-20261221.htm,Upcoming,Upcoming
 2026-12-27 06:03 ET,10f57d16253d1fea7259b91d04308cc52590fcf6,pdufa_regn_2027-03-31_libtayo,REGN,"Libtayo (cemiplimab) - alternative dosing regimen, every six weeks (sBLA)",row,,entered,,Upcoming
+2026-12-27 19:22 ET,bfbdced14a1241e408a218c1fb224afdbee92110,readout_azn_2027-06-30-balanced-hf,AZN,balcinrenone/dapagliflozin Phase 3 BalanceD-HF data readout,row,,entered,,Guided
+2026-12-27 19:22 ET,bfbdced14a1241e408a218c1fb224afdbee92110,readout_azn_2027-06-30-baxduo-baltic,AZN,baxdrostat/dapagliflozin Phase 2 BaxDuo-Baltic data readout,row,,entered,,Guided
+2026-12-27 19:22 ET,bfbdced14a1241e408a218c1fb224afdbee92110,readout_gmab_2027-03-31-liger-hn2,GMAB,petosemtamab Phase 3 LiGeR-HN2 topline (head and neck cancer),row,,entered,,Guided
+2026-12-27 19:22 ET,bfbdced14a1241e408a218c1fb224afdbee92110,readout_nbtx_2027-01-23-asco-gi,NBTX,"NBTXR3 Phase 1 pancreatic cancer capecitabine cohort (JNJ-1900), updated data at 2027 ASCO GI",row,,entered,,Guided
+2026-12-27 19:22 ET,bfbdced14a1241e408a218c1fb224afdbee92110,readout_sxtp_2027-01-31-babesiosis,SXTP,"tafenoquine study in hospitalized babesiosis (randomized, placebo-controlled): primary and secondary endpoint results",row,,entered,,Guided
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_arvo_2027-05-02,ARVO,Association for Research in Vision and Ophthalmology Annual Meeting,row,,entered,,Scheduled
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_ebmt_2027-04-11,EBMT,EBMT Annual Meeting,row,,entered,,Scheduled
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_eco_2027-05-18,ECO,European Congress on Obesity,row,,entered,,Scheduled
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_elcc_2027-03-17,ELCC,European Lung Cancer Congress,row,,entered,,Scheduled
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_mda_2027-03-21,MDA,MDA Clinical and Scientific Conference,row,,entered,,Scheduled
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_sgo_2027-03-19,SGO,SGO Annual Meeting on Gynecologic Cancer,row,,entered,,Scheduled
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_snmmi_2027-06-05,SNMMI,Society of Nuclear Medicine and Molecular Imaging Annual Meeting,row,,entered,,Scheduled
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_tandem_2027-02-17,Tandem,Tandem Meetings of ASTCT and CIBMTR,row,,entered,,Scheduled

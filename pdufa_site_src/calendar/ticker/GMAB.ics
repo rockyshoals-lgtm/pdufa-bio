@@ -167,4 +167,18 @@ DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
 URL:https://www.pdufa.bio/ticker/GMAB
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:readout_gmab_2027-03-31-liger-hn2@pdufa.bio
+DTSTAMP:20261227T224010Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:~GMAB Readout: petosemtamab Phase 3 LiGeR-HN2 topline (head and nec
+ k cancer)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://genmab.gcs-web.com/static-files/0ef844b2-a6f4-4a82-94c0-d6e8e560
+ bc0d Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/GMAB
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
