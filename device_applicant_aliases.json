@@ -572,6 +572,11 @@
    "ticker": "RHHBY",
    "source": "https://diagnostics.roche.com/content/dam/diagnostics/Blueprint/en/pdf/rmd/roche-receives-fda-approval-for-cobas-egfr-mutation-test-v2-as-a-companion-diagnostic-for-non-small-cell-lung-cancer-therapies.pdf",
    "note": "Roche's own release of Nov 13, 2015 (Pleasanton; OTCQX: RHHBY) announces FDA approval of the cobas EGFR Mutation Test v2; FDA's approval orders for P120019 (May 14, 2013) and P120019S007 (Nov 13, 2015) are addressed to Roche Molecular Systems, Inc., Pleasanton, CA. Read 2026-12-04."
+  },
+  "Spectralmd, Inc.": {
+   "ticker": "MDAI",
+   "source": "https://investors.spectral-ai.com/news-releases/news-release-details/spectral-ai-receives-fda-de-novo-clearance-deepviewr-system-burn",
+   "note": "Spectral AI, Inc. (Nasdaq: MDAI) release of May 26, 2026 announces that the FDA granted De Novo Classification for its DeepView System, the De Novo DEN250028 the FDA lists under applicant Spectralmd, Inc. (decision 2026-05-21). Read 2026-12-28."
   }
  }
 }

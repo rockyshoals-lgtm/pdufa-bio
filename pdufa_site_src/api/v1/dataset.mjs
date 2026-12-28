@@ -58047,5 +58047,162 @@ export default [
     "source": "pdufa.bio run-up study (split-adjusted daily closes)"
    }
   }
+ },
+ {
+  "id": "pdufa_rfl_2027-06-28",
+  "t": "RFL",
+  "company": "Rafael Holdings, Inc.",
+  "d": "2027-06-28",
+  "dp": "day",
+  "name": "Remibetadex (formerly Trappsol Cyclo) - Niemann-Pick disease type C (NDA, priority review)",
+  "type": "PDUFA",
+  "ta": "Rare Disease",
+  "cap": "",
+  "st": "Upcoming",
+  "ua": "2026-12-28T16:23:42Z",
+  "url": "/pdufa/RFL-remibetadex-npc",
+  "_d": {
+   "indication": "Neurovisceral manifestations of Niemann-Pick disease type C (NPC), adults and children from birth",
+   "event_slug": "RFL-remibetadex-npc",
+   "source": "Rafael Holdings release, December 28, 2026, 07:00 ET (GlobeNewswire; NDA accepted, Priority Review)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/28/3427660/0/en/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-priority-review-of-new-drug-application-for-remibetadex-for-the-treatment-of-niemann-pick-disease-type-c.html",
+   "source_quote": "FDA assigned a Prescription Drug User Fee Act (PDUFA) goal date of June 28, 2027.",
+   "source_note": "Found 2026-12-28 by an OMW sweep of SEC filings and sponsor releases; the date is the sponsor's own statement. The same release is the 8-K exhibit 99.1 filed December 28, 2026.",
+   "sec_copy_url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026132785/ea031662901ex99-1.htm",
+   "sponsor_of_record": "Cyclo Therapeutics, LLC (a subsidiary of Rafael Holdings, Inc.)",
+   "product_note": "Remibetadex, previously identified as intravenous hydroxypropyl-β-cyclodextrin (Trappsol® Cyclo™), per the release.",
+   "app_type": "NDA",
+   "app_type_quote": "accepted for filing the New Drug Application (NDA) for remibetadex",
+   "filed_indication": "Neurovisceral manifestations of Niemann-Pick disease type C (NPC), from birth",
+   "indication_quote": "seeking approval for the treatment of the neurovisceral manifestations of Niemann-Pick Disease Type C (NPC)",
+   "review_type": "priority",
+   "review_quote": "has granted the NDA a Priority Review.",
+   "verified_at": "2026-12-28",
+   "date_history": [
+    {
+     "date": "2027-06-28",
+     "note": "created 2026-12-28 from the sponsor's own statement (2026-12-28)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_sls_2027-12-31-regal-analyses",
+  "t": "SLS",
+  "company": "SELLAS Life Sciences Group, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "galinpepimut-S Phase 3 REGAL additional analyses (secondary and prespecified endpoints), medical meeting presentation",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926140812/tm2632741d1_ex99-1.htm",
+  "ua": "2026-12-28T16:23:42Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Acute myeloid leukemia (AML) in second or later remission, patients who could not proceed to a stem cell transplant",
+   "market_cap_usd": null,
+   "program": "galinpepimut-S (GPS)",
+   "trial": "REGAL (Phase 3)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "mid-year 2027",
+   "guided_form": "8-K exhibit 99.1 (year-end letter to shareholders)",
+   "guided_filed": "2026-12-28",
+   "guidance_text": "We intend to present these findings at a major medical meeting in mid-year 2027 and submit the results for publication in a peer-reviewed medical journal",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926140812/tm2632741d1_ex99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "additional analyses of secondary and prespecified endpoints (medical meeting presentation)",
+   "date_quote": "We intend to present these findings at a major medical meeting in mid-year 2027 and submit the results for publication in a peer-reviewed medical journal",
+   "red_team": "2026-12-28: found by an OMW sweep of SEC filings (8-K and 6-K, Dec 20-28, 2026); quote, program, timing and date copied from the company's own filing. The sentence before it reads “We are conducting additional analyses of the secondary and prespecified endpoints from the REGAL trial.” The REGAL topline was reported November 17, 2026 (readout_sls_regal_2026q4). The same letter targets a BLA submission within the first half of 2027 (not a readout).",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-28 from the company's own statement (8-K exhibit 99.1 (year-end letter to shareholders) 2026-12-28)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Acute myeloid leukemia (AML) in second or later remission, patients who could not proceed to a stem cell transplant"
+  }
+ },
+ {
+  "id": "readout_aatd_2027-12-31-serp01",
+  "t": "AATD",
+  "company": "Serapha Bio, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "SERP-01 Phase 1 additional clinical data (alpha-1 antitrypsin deficiency, in vivo base editing)",
+  "type": "Readout",
+  "ta": "Rare Disease",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/d103009dex991.htm",
+  "ua": "2026-12-28T16:23:42Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Alpha-1 antitrypsin deficiency (AATD) with the PiZZ genotype",
+   "market_cap_usd": null,
+   "program": "SERP-01 (in vivo base editing)",
+   "trial": "Phase 1 clinical trial (PiZZ genotype)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "by mid-2027",
+   "guided_form": "8-K exhibit 99.1",
+   "guided_filed": "2026-12-18",
+   "guidance_text": "Serapha expects to dose the first patients in early 2027 and to disclose additional clinical data from SERP-01 by mid-2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/d103009dex991.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "additional clinical data",
+   "date_quote": "Serapha expects to dose the first patients in early 2027 and to disclose additional clinical data from SERP-01 by mid-2027.",
+   "red_team": "2026-12-28: found by an OMW sweep of SEC filings (8-K and 6-K, Dec 20-28, 2026); quote, program, timing and date copied from the company's own filing. The release calls SERP-01 “a proprietary, investigational in vivo base editing therapy” “currently in a Phase 1 clinical trial for the treatment of AATD with the PiZZ genotype”. It announces the completed merger with Boundless Bio, Inc. (Nasdaq: BOLD) and says the shares were expected to begin trading on the Nasdaq Capital Market under AATD on December 22, 2026; the 8-K was filed December 22, 2026.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-28 from the company's own statement (8-K exhibit 99.1 2026-12-18)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Alpha-1 antitrypsin deficiency (AATD) with the PiZZ genotype",
+   "listing": "Nasdaq Capital Market: AATD (Serapha Bio 8-K exhibit 99.1, December 18, 2026: expected to begin trading December 22, 2026); formerly Boundless Bio, Inc., Nasdaq: BOLD"
+  }
+ },
+ {
+  "id": "readout_drts_2027-06-30-impact",
+  "t": "DRTS",
+  "company": "Alpha Tau Medical Ltd.",
+  "d": "2027-06-30",
+  "dp": "year",
+  "name": "Alpha DaRT with first-line chemotherapy, IMPACT pilot study (pancreatic cancer): initial data",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026132831/ea031664701ex99-1.htm",
+  "ua": "2026-12-28T16:23:42Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Pancreatic cancer",
+   "market_cap_usd": null,
+   "program": "Alpha DaRT (device) with first-line chemotherapy",
+   "trial": "IMPACT, 48-patient multicenter pilot study",
+   "guided_precision": "half",
+   "guided_window": "2027-H1",
+   "guided_label": "first half of 2027",
+   "guided_form": "6-K exhibit 99.1",
+   "guided_filed": "2026-12-28",
+   "guidance_text": "Initial data from IMPACT, the Company’s 48-patient multicenter pilot study of Alpha DaRT with first-line chemotherapy in the United States, Canada and Israel, are expected in the first half of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026132831/ea031664701ex99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "initial data",
+   "date_quote": "Initial data from IMPACT, the Company’s 48-patient multicenter pilot study of Alpha DaRT with first-line chemotherapy in the United States, Canada and Israel, are expected in the first half of 2027.",
+   "red_team": "2026-12-28: found by an OMW sweep of SEC filings (8-K and 6-K, Dec 20-28, 2026); quote, program, timing and date copied from the company's own filing. The sentence itself does not name the cancer; the release as a whole is about pancreatic cancer, under the headline “Alpha Tau Receives Marketing Approval for Alpha DaRT® in Locally Advanced or Metastatic Pancreatic Cancer in Israel”. The study runs in the United States, Canada and Israel.",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "note": "created 2026-12-28 from the company's own statement (6-K exhibit 99.1 2026-12-28)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Pancreatic cancer",
+   "listing": "Nasdaq and TASE: DRTS (Alpha Tau 6-K exhibit 99.1, December 28, 2026)"
+  }
  }
 ];
