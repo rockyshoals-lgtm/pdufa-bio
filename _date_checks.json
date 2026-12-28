@@ -16,12 +16,20 @@
    "note": "Genentech 2026-04-20 release states decision 'by December 2026'. Genentech 2026-11-15 release (Gazyva approved in primary membranous nephropathy) restates SLE decision expected by December 2026."
   },
   "pdufa_rhhby_2027-01-10": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "verdict": "CONFIRMED",
    "source": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent",
    "by": "manual",
-   "note": "Genentech Sep 9, 2026: decision expected by January 10, 2027; Q3 deck: PDUFA 10th Jan",
-   "sig": "508cf3530d42153b"
+   "note": "Re-read 2026-12-28 (UTC). Genentech Sep 9, 2026: \"The FDA is expected to make a decision on approval in MOGAD by January 10, 2027.\" Genentech's releases to Dec 15 have no MOGAD action (the Oct 15 Enspryng approval was thyroid eye disease).",
+   "sig": "e8a37506c23be377",
+   "prior": {
+    "checked": "2026-12-24",
+    "verdict": "CONFIRMED",
+    "source": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent",
+    "by": "manual",
+    "note": "Genentech Sep 9, 2026: decision expected by January 10, 2027; Q3 deck: PDUFA 10th Jan",
+    "sig": "508cf3530d42153b"
+   }
   },
   "pdufa_rhhby_2027-02-09_sunmo": {
    "checked": "2026-12-24",
@@ -78,12 +86,12 @@
    "sig": "554038e9dcce9c1a"
   },
   "pdufa_dyn_2027-01-21": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-28",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1818794/000119312526323940/dyn-ex99_1.htm",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "sig": "1aca9253bdae5f83",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001818794/000181879426000013/dyn-ex99_1.htm",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Dyne Q3 release Nov 5, 2026 (8-K EX-99.1): \"PDUFA target action date of January 21, 2027.\" Dyne's newest release is Dec 16 (inducement grants); no SEC filing since Dec 18 names z-rostudirsen.",
+   "sig": "de16c84615172b5d",
    "prior": {
     "checked": "2026-12-13",
     "verdict": "CONFIRMED",
@@ -228,12 +236,20 @@
    }
   },
   "pdufa_prax_2027-01-29": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-28",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/prax-20261221.htm",
    "by": "manual",
-   "note": "Praxis 8-K (Item 7.01) Dec 21, 2026: 'The FDA target action date remains January 29, 2027.' and 'The Company has completed negotiations with FDA regarding postmarketing requirements and commitments for ulixacaltamide HCl in relation to the NDA for Essential Tremor.' Re-read at the SEC Dec 27 UTC. Praxis's Dec 15, 2026 release (GlobeNewswire, 18:00 ET) also states the Jan 29, 2027 action date.",
-   "sig": "2b852227ada90d02"
+   "note": "Re-read 2026-12-28 (UTC). Praxis 8-K Dec 21, 2026: \"The FDA target action date remains January 29, 2027.\" No SEC filing since names ulixacaltamide.",
+   "sig": "aa9e19257c0a1aab",
+   "prior": {
+    "checked": "2026-12-26",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/prax-20261221.htm",
+    "by": "manual",
+    "note": "Praxis 8-K (Item 7.01) Dec 21, 2026: 'The FDA target action date remains January 29, 2027.' and 'The Company has completed negotiations with FDA regarding postmarketing requirements and commitments for ulixacaltamide HCl in relation to the NDA for Essential Tremor.' Re-read at the SEC Dec 27 UTC. Praxis's Dec 15, 2026 release (GlobeNewswire, 18:00 ET) also states the Jan 29, 2027 action date.",
+    "sig": "2b852227ada90d02"
+   }
   },
   "pdufa_capr_2026-08-22": {
    "checked": "2026-11-17",
@@ -304,12 +320,20 @@
    "note": "Aug 10 2026 8-K EX-99.1 shows 'Potential FDA approval of bezuclastinib in GIST - PDUFA date of November 30, 2026'. Newer Q3 release (Nov 5 2026) restates 'GIST; PDUFA action date November 30, 2026'. C"
   },
   "pdufa_cogt_2026-12-30": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
    "by": "manual",
-   "note": "Nov 5 8-K states Dec 30, 2026; Cogent release Dec 7, 2026 says it expects the date to be extended and gives no new date; Dec 14 release says potential approval in 2027. Row keeps the last stated date with the caveat.",
-   "sig": "cdebe9c95de5c2cf"
+   "note": "Re-read 2026-12-28 (UTC). Cogent Nov 5, 2026 8-K EX-99.1: \"PDUFA date of December 30, 2026\". Newest on the drug is the Dec 7 release (expects the date to be extended, no new date); releases of Dec 15, 16 and 22 and SEC filings since Dec 18 give no new date. Row keeps the caveat.",
+   "sig": "6704a1fc17cf8863",
+   "prior": {
+    "checked": "2026-12-24",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
+    "by": "manual",
+    "note": "Nov 5 8-K states Dec 30, 2026; Cogent release Dec 7, 2026 says it expects the date to be extended and gives no new date; Dec 14 release says potential approval in 2027. Row keeps the last stated date with the caveat.",
+    "sig": "cdebe9c95de5c2cf"
+   }
   },
   "pdufa_cogt_2027-06-29": {
    "checked": "2026-12-18",
@@ -403,20 +427,36 @@
    }
   },
   "pdufa_insm_2027-01-28": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/insmed-reports-third-quarter-2026-financial-results-and-provides-business-update-302922707.html",
    "by": "manual",
-   "note": "Oct 29 release: target action date January 28, 2027; no newer FDA action on NDA 207356 for this sNDA (S-025 of Jun 25, 2026 is labeling).",
-   "sig": "32b5f970a06238b6"
+   "note": "Re-read 2026-12-28 (UTC). Insmed Q3 release Oct 29, 2026: \"set a target action date of January 28, 2027, under the Prescription Drug User Fee Act (PDUFA).\" Drugs@FDA NDA 207356 has no new efficacy action; the Dec 28 DEFM14A (Sanofi merger) gives no new date.",
+   "sig": "d3934b41197c3e7a",
+   "prior": {
+    "checked": "2026-12-24",
+    "verdict": "CONFIRMED",
+    "source": "https://www.prnewswire.com/news-releases/insmed-reports-third-quarter-2026-financial-results-and-provides-business-update-302922707.html",
+    "by": "manual",
+    "note": "Oct 29 release: target action date January 28, 2027; no newer FDA action on NDA 207356 for this sNDA (S-025 of Jun 25, 2026 is labeling).",
+    "sig": "32b5f970a06238b6"
+   }
   },
   "pdufa_phar_2027-01-30": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000041/pharmingannouncesusfdaacce.htm",
    "by": "manual",
-   "note": "Sep 25 6-K: PDUFA January 30, 2027 for the lower-dose sNDA; the Sep 11, 2026 approval (S-006) was the 27 kg+ supplement, a separate action.",
-   "sig": "28cf61d8622e0cb3"
+   "note": "Re-read 2026-12-28 (UTC). Pharming 6-K Sep 25, 2026: \"PDUFA) target action date of January 30, 2027.\" Drugs@FDA NDA 217759 shows no action after S-006 (Sep 11, 2026); Pharming's Dec 23 release does not mention Joenja.",
+   "sig": "4f30f65b04bd3343",
+   "prior": {
+    "checked": "2026-12-24",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000041/pharmingannouncesusfdaacce.htm",
+    "by": "manual",
+    "note": "Sep 25 6-K: PDUFA January 30, 2027 for the lower-dose sNDA; the Sep 11, 2026 approval (S-006) was the 27 kg+ supplement, a separate action.",
+    "sig": "28cf61d8622e0cb3"
+   }
   },
   "pdufa_qure_2027-05-01": {
    "checked": "2026-12-18",
@@ -9459,6 +9499,350 @@
    "by": "manual",
    "note": "Regeneron Q3 2026 release (Oct 30, 2026, 6:30 AM EDT), Libtayo section: 'There is also a supplemental Biologics License Application (sBLA) under review by the U.S. Food and Drug Administration (FDA), which has a target action date in March 2027.' Nov 17, 2026 GlobeNewswire release: 'In the U.S., a supplemental Biologics License Application (sBLA) for this alternative dosing regimen is under review, with a decision expected in March 2027.'",
    "sig": "edd858bfd3e90b40"
+  },
+  "readout_nbtx_2027-01-23-asco-gi": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001760854/000117184326008149/exh_991.htm",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Nanobiotix 6-K EX-99.1, Dec 17, 2026: updated data from the completed capecitabine cohort \"to be presented at the 2027 ASCO Gastrointestinal Cancers Symposium.\"",
+   "sig": "47e98c5d9f2726f9"
+  },
+  "readout_igc_2027-01-31-calma": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.accessnewswire.com/newsroom/en/biotechnology/igc-pharma-completes-dosing-in-phase-2-calma-trial-of-igc-ad1-for-agitation-in-alzhei-1253231",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). IGC release Nov 18, 2026: \"The Company anticipates reporting topline results during the December 2026/January 2027 timeframe\". IGC's Dec 23, 2026 8-K (notes) gives no new timing.",
+   "sig": "00f3ccd8bbccca89"
+  },
+  "readout_sxtp_2027-01-31-babesiosis": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026132206/ea0316355-424b4_60degrees.htm",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). 60 Degrees prospectus dated Dec 21, 2026 (424B4): \"The study remains blinded, with unblinding and primary and secondary endpoint results expected in January 2027.\" Same month as the Oct 6, 2026 release.",
+   "sig": "815e465c309c65ed"
+  },
+  "pdufa_regn_2027-02-28": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-reports-third-quarter-2026-financial-and-operating",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Regeneron Q3 release Oct 30, 2026: the odronextamab BLA resubmission in R/R DLBCL \"has a target action date in February 2027.\" No SEC filing since Dec 18 names odronextamab.",
+   "sig": "480fe3395cc3cff5"
+  },
+  "pdufa_azn_2027-03-31_tozorakimab": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/tozorakimab-demonstrated-statistically-significant-highly-clinically-meaningful-reduction-copd-exacerbations-oberon-titania-phase-iii-trials.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). AstraZeneca 8 September 2026: \"The Prescription Drug User Fee Act date is anticipated during the first quarter of 2027\".",
+   "sig": "e634a28463dd1c28"
+  },
+  "pdufa_crmd_2027-03-31_rezzayo": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001410098/000121390026110477/ea030895701ex99-1.htm",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). CorMedix 8-K EX-99.1 Oct 19, 2026: Priority Review \"with a Prescription Drug User Fee Act (PDUFA) target action date in Q1 2027.\"",
+   "sig": "10c727728655c3ec"
+  },
+  "readout_gmab_2027-03-31-liger-hn2": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://genmab.gcs-web.com/static-files/0ef844b2-a6f4-4a82-94c0-d6e8e560bc0d",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Genmab 2026 R&D Update deck, Dec 16, 2026: \"Phase 3 LiGeR-HN2 topline results expected Q1 2027\".",
+   "sig": "07cfddf4d2fedb55"
+  },
+  "readout_labt_2027-03-31-nu3": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/lakewood-amedex-biotherapeutics-announces-first-patient-dosed-in-phase-2a-clinical-trial-of-nu-3-for-infected-diabetic-foot-ulcers-302888387.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Lakewood-Amedex release Sep 24, 2026: \"Topline data from the Phase 2a study are expected in the first quarter of 2027.\"",
+   "sig": "808c3824f186ff1e"
+  },
+  "readout_lrmr_2027-03-31-nomlabofusp-ole": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/16/3403379/0/en/larimar-therapeutics-reports-third-quarter-2026-financial-and-business-update.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Larimar Q3 release Nov 16, 2026: \"Open Label Study Safety Update: Q1 2027\". No SEC filing since names nomlabofusp.",
+   "sig": "04a0e810f0cdcdb8"
+  },
+  "readout_mltx_2027-03-31-izar2-wk16": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). MoonLake release Dec 15, 2026: \"IZAR-2: Expected to announce Week 16 topline results in Q1 2027\".",
+   "sig": "7102591e318a95b3"
+  },
+  "readout_olma_2026-06-15": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/10/3399295/0/en/olema-oncology-reports-third-quarter-2026-financial-and-operating-results.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Olema Q3 release Nov 10, 2026: \"On track to announce top-line data from the pivotal Phase 3 OPERA-01 trial in the first quarter of 2027\". No SEC filing since names OPERA-01.",
+   "sig": "73969099d59e1d83"
+  },
+  "pdufa_tak_2027-03-31_zasocitinib": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Takeda Sep 14, 2026: \"The Prescription Drug User Fee Act (PDUFA) target action date is in the first quarter of calendar year 2027\".",
+   "sig": "47e8ee3e82af334f"
+  },
+  "pdufa_teva_2027-03-31_ecopipam": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/08/19/3347619/0/en/index.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Teva Aug 19, 2026: accepted the NDA \"with a targeted action (PDUFA) date late in the first quarter of 2027.\"",
+   "sig": "2a7767bf26636f5e"
+  },
+  "readout_tgtx_2027-03-31-subq-briumvi": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1001316/000162828026071870/q3-26earningsprxexx991.htm",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). TG Therapeutics Q3 release Nov 9, 2026: \"Top-line Phase 3 data are expected by year-end 2026 or early 2027.\" No SEC filing since names subcutaneous BRIUMVI.",
+   "sig": "21a31e7579e02648"
+  },
+  "pdufa_uthr_2027-04-26": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/events-and-presentations/q3-2026-investor-presentation.pdf",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). United Therapeutics Q3 deck Nov 4, 2026: \"April 26, 2027 PDUFA Date Set\".",
+   "sig": "400bb933c33703c0"
+  },
+  "pdufa_abbv_trenibote_resub": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/abbvie-announces-resubmission-of-trenibotulinumtoxine-trenibote-biologics-license-application-to-us-food-and-drug-administration-302972982.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). AbbVie Dec 22, 2026: \"The FDA will review the resubmission and determine the appropriate review classification and timeline.\" No PDUFA date; row stays a sort key.",
+   "sig": "8f6c916fb77605f9"
+  },
+  "pdufa_azn_2027-06-30_efzimfotase": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/efzimfotase-alfa-granted-priority-review-us-as-treatment-for-patients-with-hypophosphatasia-aged-2-years-and-older.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). AstraZeneca 18 September 2026: the PDUFA date \"is anticipated during the first half of 2027.\"",
+   "sig": "d3799a8d87efd56f"
+  },
+  "readout_azn_2027-06-30-balanced-hf": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). AstraZeneca 9M/Q3 2026 clinical trials appendix: BalanceD-HF, Phase III, \"Data anticipated: H1 2027\".",
+   "sig": "427c78ad4f16287a"
+  },
+  "readout_azn_2027-06-30-baxduo-baltic": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). AstraZeneca 9M/Q3 2026 clinical trials appendix: BaxDuo-Baltic, Phase II, \"Data anticipated: H1 2027\".",
+   "sig": "1cb0dc15637f2111"
+  },
+  "pdufa_camrf_cam2029_resub": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.camurus.com/media/press-releases/2026/camurus-resubmits-nda-to-the-fda-for-cam2029-in-acromegaly-in-the-us/",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Camurus 23 December 2026: \"The FDA will assign a new PDUFA target action date on acceptance of the resubmission.\" No date yet; row stays a sort key.",
+   "sig": "c104abb4ded4fe0c"
+  },
+  "pdufa_iron_bitopertin_resub": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/23/3427141/0/en/disc-medicine-announces-resubmission-of-new-drug-application-to-fda-for-bitopertin-in-erythropoietic-protoporphyria-and-x-linked-protoporphyria.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Disc Dec 23, 2026: \"Disc anticipates an FDA decision by mid-2027, assuming a standard six-month review period.\" No PDUFA date yet; row stays a sort key.",
+   "sig": "1756a231d7ecdcbe"
+  },
+  "readout_mltx_2027-06-30-izar1-wk52": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). MoonLake release Dec 15, 2026: \"IZAR-1: Expected to announce Week 52 topline results in Q2 2027\".",
+   "sig": "c63eab394cb69ef0"
+  },
+  "readout_adrx_2027-12-31-agazisiran-c3g": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). ADARx Q3 release Nov 12, 2026: \"C3G - 2H 2027\".",
+   "sig": "9a1f53ebd1b783e6"
+  },
+  "readout_adrx_2027-12-31-agazisiran-igan-1yr": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). ADARx Q3 release Nov 12, 2026: \"2H 2027 (1-year eGFR stabilization data)\".",
+   "sig": "0fd37b9a95efddb6"
+  },
+  "readout_adrx_2027-12-31-agazisiran-igan-9mo": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). ADARx Q3 release Nov 12, 2026: \"IgAN - mid-2027 (9-month UPCR reduction data)\".",
+   "sig": "506ce21fdc0e517e"
+  },
+  "readout_adrx_2027-12-31-agazisiran-pnh": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/12/3402192/0/en/adarx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). ADARx Q3 release Nov 12, 2026: \"PNH - 2H 2027\".",
+   "sig": "fc01b459d1909cfa"
+  },
+  "readout_adrx_2027-12-31-stop-hae": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/21/3425011/0/en/adarx-completes-enrollment-in-phase-3-clinical-trial-for-onvuzosiran-in-hereditary-angioedema.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). ADARx Dec 21, 2026: \"Topline data from the STOP-HAE trial are anticipated in the second half of 2027.\"",
+   "sig": "e0dc3e4e90d20bd1"
+  },
+  "readout_cnsy_2027-12-31-respect-gbm": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/13/3403001/0/en/cerenome-reports-third-quarter-2026-financial-results-and-business-highlights-featuring-reyobiq-respect-lm-data-and-cnside-commercial-and-reimbursement-progress.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Cerenome Q3 release Nov 13, 2026: \"Cerenome expects topline data in mid-2027 following additional patient follow-up\".",
+   "sig": "6206920d09509d33"
+  },
+  "readout_cnsy_2027-12-31-respect-lm": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/13/3403001/0/en/cerenome-reports-third-quarter-2026-financial-results-and-business-highlights-featuring-reyobiq-respect-lm-data-and-cnside-commercial-and-reimbursement-progress.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Cerenome Q3 release Nov 13, 2026: \"Continue dose escalation in LM Multi-dose study and follow patients in ReSPECT-GBM for the anticipated mid-2027 topline readouts from both trials.\"",
+   "sig": "08de0e8c4543648c"
+  },
+  "readout_cty_2027-12-31-cityfxi-mad": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/12/3420327/0/en/city-therapeutics-presents-phase-1-data-for-city-fxi-and-nonclinical-data-for-city-tfr2-at-ash.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). City Therapeutics Dec 12, 2026: \"data from the MAD portion of the study in late 2027.\"",
+   "sig": "f07691be45155710"
+  },
+  "readout_cty_2027-12-31-cityfxi-sad": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/12/3420327/0/en/city-therapeutics-presents-phase-1-data-for-city-fxi-and-nonclinical-data-for-city-tfr2-at-ash.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). City Therapeutics Dec 12, 2026: \"City expects to report additional data from the SAD cohorts of the Phase 1 trial in mid-2027\".",
+   "sig": "1b61d16e227b6f11"
+  },
+  "readout_cty_2027-12-31-cityrbp4": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/23/3408223/0/en/city-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). City Therapeutics Q3 release Nov 23, 2026: \"Report initial data from Phase 1 trial in mid-2027.\"",
+   "sig": "90b16fe994a38116"
+  },
+  "readout_cty_2027-12-31-citytfr2": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/11/23/3408223/0/en/city-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). City Therapeutics Q3 release Nov 23, 2026: \"initiate a Phase 1/2 trial in early 2027, with data expected in late 2027.\"",
+   "sig": "375007c29d39d4f5"
+  },
+  "readout_elox_2027-12-31-exact-16wk": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/eloxx-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update-302939970.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Eloxx Q3 release Nov 16, 2026: \"The Company expects to report topline data from the 16-week placebo-controlled portion in mid-2027\".",
+   "sig": "16170b8de4e03ffd"
+  },
+  "readout_elox_2027-12-31-exact-32wk": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.prnewswire.com/news-releases/eloxx-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update-302939970.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Eloxx Q3 release Nov 16, 2026: \"and final 32-week data by the end of 2027.\"",
+   "sig": "25912dc7b93d11d9"
+  },
+  "readout_icu_2027-12-31-neutralize-aki": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://globenewswire.com/news-release/2026/12/21/3425122/0/en/seastar-medical-achieves-80-enrollment-in-neutralize-aki-pivotal-trial-for-acute-kidney-injury-aki.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). SeaStar Medical Dec 21, 2026: \"complete enrollment by mid-year 2027 with topline results from the pivotal trial by year-end 2027.\"",
+   "sig": "6e830ce79cf078b2"
+  },
+  "readout_ird_2027-12-31-opgx-lca5": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/17/3423388/0/en/opus-genetics-announces-first-participant-dosed-in-registrational-phase-3-trial-of-opgx-lca5-for-lca5-associated-inherited-retinal-disease.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Opus Genetics Dec 17, 2026: \"The Company remains on track to report topline six-month efficacy data by the end of 2027.\"",
+   "sig": "369bf8c1a671b4dd"
+  },
+  "readout_ixhl_2027-12-31-dreamzz": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/16/3422540/0/en/incannex-healthcare-reports-significant-clinical-and-corporate-progress-in-2026-and-outlines-priorities-for-2027.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Incannex Dec 16, 2026: \"The study remains on track to deliver topline results in mid-2027.\"",
+   "sig": "1edabf41f4144897"
+  },
+  "readout_lxeo_2027-12-31-sunrise-fa2": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526462015/lxeo-ex99_3.htm",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Lexeo corporate overview, November 2026 (8-K EX-99.3): \"Expect topline data in the second half of 2027 and a potential BLA filing in the first half of 2028\".",
+   "sig": "f7a6decaf9df91f1"
+  },
+  "readout_mltx_2027-12-31-izar2-wk52": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). MoonLake release Dec 15, 2026: \"IZAR-2: Expected to announce Week 52 topline results in Q4 2027\".",
+   "sig": "3d0e6536872f8f70"
+  },
+  "readout_mltx_2027-12-31-polaris": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). MoonLake release Dec 15, 2026: \"Expected to announce results from the P-OLARIS trial in early 2027\". No SEC filing since names P-OLARIS.",
+   "sig": "8bfbe01dd19e5a3e"
+  },
+  "readout_mltx_2027-12-31-vela-ole": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-pdufa-goal-date-its-biologics-license",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). MoonLake release Dec 15, 2026: \"Expected presentation of 1-year VELA open-label extension (OLE) data in H2 2027\".",
+   "sig": "a8168b4d9733822d"
+  },
+  "pdufa_tlx_zircaix_resub": {
+   "checked": "2026-12-28",
+   "verdict": "CONFIRMED",
+   "source": "https://www.globenewswire.com/news-release/2026/12/15/3422193/0/en/telix-files-tlx250-px-zircaix-bla-with-u-s-fda.html",
+   "by": "manual",
+   "note": "Re-read 2026-12-28 (UTC). Telix Dec 15, 2026 (16:54 ET): \"U.S. regulatory decision in 2027, subject to FDA acceptance and review\". No PDUFA date; row stays a sort key.",
+   "sig": "af1ebd8610169a96"
   }
  },
  "sweep": {

@@ -3521,6 +3521,13 @@
    "was": "The page gave its status date as December 28, 2026, a UTC day.",
    "now": "It gives December 27, 2026, the Eastern day on which its sources were read, which matches the site's own page date.",
    "source": "https://www.pdufa.bio/crl/after"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/verified",
+   "was": "From 11:38 PM ET on December 27 to 5:53 AM ET on December 28, 2026, the checks of five Dianthus rows (CAPTIVATE Part A, CAPTIVATE Part B, EMERGE and the two DNTH212 rows) linked Dianthus's December 8, 2026 conference call notice as their source. That notice does not mention those trials.",
+   "now": "The CAPTIVATE and EMERGE checks link Dianthus's December 9, 2026 release (8-K exhibit 99.1), which states their timing. The two DNTH212 checks link its November 4, 2026 third-quarter release, which states theirs.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm"
   }
  ],
  "legacy": [
