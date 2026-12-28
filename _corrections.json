@@ -3542,6 +3542,13 @@
    "was": "The NVS earnings page named the company \"Novartis Ag\".",
    "now": "It names the company Novartis AG, as Novartis names itself.",
    "source": "https://www.novartis.com/investors/event-calendar"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/devices/decisions",
+   "was": "The De Novo decision for DeepView (DEN250028, May 21, 2026), applicant Spectralmd, Inc., showed no ticker.",
+   "now": "It shows MDAI: the applicant is Spectral AI, Inc., which its own release names as \"Spectral AI, Inc. (Nasdaq: MDAI)\".",
+   "source": "https://investors.spectral-ai.com/news-releases/news-release-details/spectral-ai-receives-fda-de-novo-clearance-deepviewr-system-burn"
   }
  ],
  "legacy": [
