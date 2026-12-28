@@ -1,0 +1,258 @@
+{
+ "_note": "One line per open PDUFA row: the pivotal trial supporting the application and its result in the company's own words, copied verbatim (quotes may be a contiguous excerpt of a longer sentence) from the URL, a release dated `date` (the company's own dateline, US Eastern for US issuers). Rendered by inject_goal_date_facts.py; tests/test_pivotal_results.py checks each line against this file. Read 2026-12-28 for goal dates from Dec 28, 2026 to Mar 31, 2027. Nothing computed, no interpretation. `ties_to_application` records how the source links the trial to the application (data for review, not rendered). Rows skipped are listed in `skipped` with the reason.",
+ "read_on": "2026-12-28",
+ "rows": [
+  {
+   "row_id": "pdufa_cogt_2026-12-30",
+   "page": "/pdufa/COGT-bezuclastinib-summit",
+   "trial": "SUMMIT",
+   "company": "Cogent Biosciences",
+   "quotes": [
+    "achieved its primary endpoint with a highly statistically significant difference in the mean change in total symptom score (TSS) at 24 weeks (p=0.0002)"
+   ],
+   "url": "https://investors.cogentbio.com/news-releases/news-release-details/cogent-biosciences-announces-positive-top-line-results-achieving",
+   "date": "2025-07-07",
+   "ties_to_application": "the SUMMIT trial's top-line release; the row's own source names SUMMIT for this NDA"
+  },
+  {
+   "row_id": "pdufa_rhhby_2027-01-10",
+   "page": "/pdufa/RHHBY-enspryng-mogad",
+   "trial": "METEOROID (Phase III)",
+   "company": "Genentech (Roche)",
+   "quotes": [
+    "met its primary endpoint of time from randomization to the first MOGAD relapse during the double-blind treatment period."
+   ],
+   "url": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent",
+   "date": "2026-09-09",
+   "ties_to_application": "Filing acceptance is based on the Phase III METEOROID study"
+  },
+  {
+   "row_id": "pdufa_dyn_2027-01-21",
+   "page": "/pdufa/DYN-z-rostudirsen",
+   "trial": "DELIVER (Phase 1/2), Registrational Expansion Cohort",
+   "company": "Dyne Therapeutics",
+   "quotes": [
+    "The REC met its primary endpoint, demonstrating a statistically significant increase in muscle content-adjusted dystrophin expression to 5.46% of normal relative to baseline at six months (p<0.0001)."
+   ],
+   "url": "https://investors.dyne-tx.com/node/11501/pdf",
+   "date": "2025-12-08",
+   "ties_to_application": "topline release of the registrational cohort; the BLA seeks accelerated approval"
+  },
+  {
+   "row_id": "pdufa_prax_2027-01-29",
+   "page": "/pdufa/PRAX-ulixacaltamide",
+   "trial": "Essential3 (two Phase 3 studies)",
+   "company": "Praxis Precision Medicines",
+   "quotes": [
+    "In Study 1, there was a statistically significant and clinically meaningful 4.3 point mean improvement in the mADL11 score at Week 8",
+    "Study 2 met its pre-specified primary endpoint"
+   ],
+   "url": "https://investors.praxismedicines.com/news-releases/news-release-details/praxis-precision-medicines-announces-positive-topline-results-1",
+   "date": "2025-10-16",
+   "ties_to_application": "release title: Positive Topline Results from Two Pivotal Phase 3 Studies"
+  },
+  {
+   "row_id": "pdufa_phar_2027-01-30",
+   "page": "/pdufa/PHAR-joenja",
+   "trial": "open-label, multinational, single-arm Phase III study in children aged 4 to 11 years",
+   "company": "Pharming Group",
+   "quotes": [
+    "showed improvements over 12 weeks in two clinically relevant hallmarks of the condition"
+   ],
+   "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000041/pharmingannouncesusfdaacce.htm",
+   "date": "2026-09-25",
+   "ties_to_application": "The sNDA is supported by positive data from an open-label, multinational, single-arm Phase III study in children"
+  },
+  {
+   "row_id": "pdufa_agio_2026-11-01",
+   "page": "/pdufa/AGIO-mitapivat",
+   "trial": "RISE UP (Phase 3)",
+   "company": "Agios Pharmaceuticals",
+   "quotes": [
+    "The trial met its primary endpoint of hemoglobin response, with mitapivat demonstrating a statistically significant improvement compared to placebo",
+    "While mitapivat also showed a reduction in the primary endpoint of annualized rate of sickle cell pain crises (SCPCs) compared to placebo, this trend did not achieve statistical significance"
+   ],
+   "url": "https://investor.agios.com/node/18576/pdf",
+   "date": "2025-11-19",
+   "ties_to_application": "the row's sNDA is for mitapivat in sickle cell disease (RISE UP)"
+  },
+  {
+   "row_id": "pdufa_bbio_2027-02-04",
+   "page": "/pdufa/BBIO-infigratinib",
+   "trial": "PROPEL 3 (Phase 3 pivotal study)",
+   "company": "BridgeBio Pharma",
+   "quotes": [
+    "met its primary endpoint of change from baseline in annualized height velocity (AHV) at Week 52"
+   ],
+   "url": "https://www.sec.gov/Archives/edgar/data/1743881/000114036126039334/ef20083591_ex99-1.htm",
+   "date": "2026-10-06",
+   "ties_to_application": "NDA acceptance release"
+  },
+  {
+   "row_id": "pdufa_rhhby_2027-02-09_sunmo",
+   "page": "/pdufa/RHHBY-lunsumio-polivy",
+   "trial": "SUNMO (phase III)",
+   "company": "Roche",
+   "quotes": [
+    "the Lunsumio VELO and Polivy combination demonstrated a 59% reduction in risk of disease progression or death"
+   ],
+   "url": "https://www.roche.com/media/releases/med-cor-2026-06-18",
+   "date": "2026-06-18",
+   "ties_to_application": "The sBLA acceptance is based on results from the phase III SUNMO study."
+  },
+  {
+   "row_id": "pdufa_cgem_2027-02-27",
+   "page": "/pdufa/CGEM-zipalertinib",
+   "trial": "REZILIENT1 (Phase 2b part)",
+   "company": "Taiho and Cullinan Therapeutics",
+   "quotes": [
+    "The study met its primary endpoint of objective response rate."
+   ],
+   "url": "https://taiho.co.jp/en/release/2026/20260428_1.html",
+   "date": "2026-04-28",
+   "ties_to_application": "The NDA is supported by data from the Phase 2b part of the REZILIENT1 clinical trial"
+  },
+  {
+   "row_id": "pdufa_pvla_2027-02-28",
+   "page": "/pdufa/PVLA-qtorin-rapamycin",
+   "trial": "SELVA (Phase 3)",
+   "company": "Palvella Therapeutics",
+   "quotes": [
+    "Phase 3 SELVA study achieved highly statistically significant results across all six prespecified efficacy endpoints"
+   ],
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526435113/pvla-ex99_1.htm",
+   "date": "2026-10-28",
+   "ties_to_application": "NDA acceptance release"
+  },
+  {
+   "row_id": "pdufa_srpt_2027-02-28",
+   "page": "/pdufa/SRPT-amondys-vyondys-traditional",
+   "trial": "ESSENCE (Phase 3)",
+   "company": "Sarepta Therapeutics",
+   "quotes": [
+    "In the Phase 3 ESSENCE study evaluating casimersen and golodirsen versus placebo, the primary endpoint was not met; however, numerical trends favored treatment"
+   ],
+   "url": "https://www.businesswire.com/news/home/20260630779541/en/Sarepta-Announces-FDA-Acceptance-of-sNDAs-for-AMONDYS-45-and-VYONDYS-53",
+   "date": "2026-06-30",
+   "ties_to_application": "The applications are supported by data from the ESSENCE confirmatory study."
+  },
+  {
+   "row_id": "pdufa_vrtx_2026-11-30",
+   "page": "/pdufa/VRTX-povetacicept",
+   "trial": "RAINIER (Phase 3, Week 36 interim analysis)",
+   "company": "Vertex Pharmaceuticals",
+   "quotes": [
+    "The RAINIER trial met its primary objective: patients treated with povetacicept achieved a 52.0% reduction from baseline in urine protein to creatinine ratio"
+   ],
+   "url": "https://www.businesswire.com/news/home/20260601424914/en",
+   "date": "2026-06-01",
+   "ties_to_application": "the submission is supported by positive data from a pre-specified Week 36 interim analysis of the ongoing Phase 3 RAINIER trial"
+  },
+  {
+   "row_id": "pdufa_exel_2026-12-03",
+   "page": "/pdufa/EXEL-zanzalintinib",
+   "trial": "STELLAR-303 (Phase 3)",
+   "company": "Exelixis",
+   "quotes": [
+    "met one of its dual primary endpoints, overall survival (OS) in the intention-to-treat population"
+   ],
+   "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000114/exel20260930exhibit991.htm",
+   "date": "2026-10-29",
+   "ties_to_application": "The NDA is based on positive results from the phase 3 STELLAR-303 pivotal trial"
+  },
+  {
+   "row_id": "pdufa_ntla_2027-03-10",
+   "page": "/pdufa/NTLA-lonvo-z",
+   "trial": "HAELO (Phase 3)",
+   "company": "Intellia Therapeutics",
+   "quotes": [
+    "HAELO met its primary and all key secondary endpoints, demonstrating an 87% reduction (p<0.0001) in mean monthly attacks"
+   ],
+   "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526385194/ntla-ex99_1.htm",
+   "date": "2026-09-08",
+   "ties_to_application": "BLA acceptance release"
+  },
+  {
+   "row_id": "pdufa_bmy_2027-03-11",
+   "page": "/pdufa/BMY-reblozyl-mf",
+   "trial": "INDEPENDENCE (Phase 3)",
+   "company": "Bristol Myers Squibb",
+   "quotes": [
+    "did not meet its primary endpoint of RBC transfusion independence during any consecutive 12-week period"
+   ],
+   "url": "https://www.businesswire.com/news/home/20250717218246/en",
+   "date": "2025-07-17",
+   "ties_to_application": "BMS Q2 2026 release (the row's source): The acceptance was supported by results from the Phase 3 INDEPENDENCE study."
+  },
+  {
+   "row_id": "pdufa_atra_2027-03-31",
+   "page": "/pdufa/ATRA-tabelecleucel",
+   "trial": "ALLELE",
+   "company": "Atara Biotherapeutics",
+   "quotes": [
+    "demonstrated a statistically significant 48.8% Objective Response Rate (ORR) (p<0.0001)"
+   ],
+   "url": "https://investors.atarabio.com/news-events/press-releases/detail/376/atara-biotherapeutics-announces-u-s-fda-acceptance-and",
+   "date": "2025-07-24",
+   "ties_to_application": "release on the earlier BLA's acceptance, which names ALLELE as the pivotal study"
+  }
+ ],
+ "skipped": [
+  {
+   "row_id": "pdufa_insm_2027-01-28",
+   "why": "ENCORE result is stated only in the release subtitle and a table; no release I read ties the sNDA to ENCORE in words"
+  },
+  {
+   "row_id": "pdufa_gild_2027-02-02",
+   "why": "the once-weekly oral application cites PURPOSE 1 and 2, trials of another dosing form; no pivotal trial of the once-weekly pill stated"
+  },
+  {
+   "row_id": "pdufa_vstm_2027-02-07",
+   "why": "packaging (co-pack blister) NDA; no pivotal trial"
+  },
+  {
+   "row_id": "pdufa_arqt_2027-02-23",
+   "why": "the sNDA release names no supporting trial"
+  },
+  {
+   "row_id": "pdufa_sgioy_2027-02-23",
+   "why": "the sNDA release states no trial result"
+  },
+  {
+   "row_id": "pdufa_apmd_2027-02-28",
+   "why": "Phase 3 results found only on news-wire mirrors, not the company's own page or an SEC filing"
+  },
+  {
+   "row_id": "pdufa_bmrn_2027-02-28",
+   "why": "full approval is based on three ongoing studies; no single pivotal result sentence"
+  },
+  {
+   "row_id": "pdufa_aqst_2027-03-16",
+   "why": "the resubmission is not supported by a pivotal efficacy trial in the sources read"
+  },
+  {
+   "row_id": "pdufa_cort_2026-12-17",
+   "why": "the page already shows the FDA complete response letter's reading of the phase 3 trials; no second result line added"
+  },
+  {
+   "row_id": "pdufa_mrk_2027-03-22",
+   "why": "the SMART release states no second-season efficacy result"
+  },
+  {
+   "row_id": "pdufa_aqst_2027-03-23",
+   "why": "final approval after exclusivity; no new pivotal trial"
+  },
+  {
+   "row_id": "pdufa_gild_2027-03-25",
+   "why": "the release names Study GS-US-380-1474 but states no result"
+  },
+  {
+   "row_id": "pdufa_uncy_2027-03-25",
+   "why": "no pivotal efficacy trial result in the sources read"
+  },
+  {
+   "row_id": "pdufa_eton_2027-03-29",
+   "why": "no pivotal efficacy trial result in the sources read"
+  }
+ ]
+}
