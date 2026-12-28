@@ -17663,6 +17663,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/ticker/SXTP": {
+"checked": "2026-12-27",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/ticker/SYRE": {
 "checked": "2026-12-24",
 "crawled": null,

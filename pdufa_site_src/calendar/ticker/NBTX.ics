@@ -31,6 +31,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:readout_nbtx_2027-01-23-asco-gi@pdufa.bio
+DTSTAMP:20261227T224010Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:~NBTX Readout: NBTXR3 Phase 1 pancreatic cancer capecitabine cohort
+  (JNJ-1900)\, updated data at 2027 ASCO GI
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Onc
+ ology. Status: Guided. Primary source: https://www.sec.gov/Archives/edgar/
+ data/0001760854/000117184326008149/exh_991.htm Source: pdufa.bio. Informat
+ ional only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NBTX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_nbtx_2027-04-15@pdufa.bio
 DTSTAMP:20260711T152327Z
 DTSTART;VALUE=DATE:20270401

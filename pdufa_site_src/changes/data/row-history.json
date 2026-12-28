@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "d9da8ce61e410f8d6c3f7fed5838b44f93c4e6af",
- "last_time_et": "2026-12-27 13:20 ET",
- "versions": 967,
+ "last_commit": "bfbdced14a1241e408a218c1fb224afdbee92110",
+ "last_time_et": "2026-12-27 19:22 ET",
+ "versions": 969,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -50697,6 +50697,66 @@
    "name": "Libtayo (cemiplimab) - alternative dosing regimen, every six weeks (sBLA)",
    "st_was": "",
    "st_now": "Upcoming"
+  },
+  {
+   "sha": "bfbdced14a1241e408a218c1fb224afdbee92110",
+   "ts": "2026-12-27 19:22 ET",
+   "id": "readout_azn_2027-06-30-balanced-hf",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "AZN",
+   "name": "balcinrenone/dapagliflozin Phase 3 BalanceD-HF data readout",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "bfbdced14a1241e408a218c1fb224afdbee92110",
+   "ts": "2026-12-27 19:22 ET",
+   "id": "readout_azn_2027-06-30-baxduo-baltic",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "AZN",
+   "name": "baxdrostat/dapagliflozin Phase 2 BaxDuo-Baltic data readout",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "bfbdced14a1241e408a218c1fb224afdbee92110",
+   "ts": "2026-12-27 19:22 ET",
+   "id": "readout_gmab_2027-03-31-liger-hn2",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "GMAB",
+   "name": "petosemtamab Phase 3 LiGeR-HN2 topline (head and neck cancer)",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "bfbdced14a1241e408a218c1fb224afdbee92110",
+   "ts": "2026-12-27 19:22 ET",
+   "id": "readout_nbtx_2027-01-23-asco-gi",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "NBTX",
+   "name": "NBTXR3 Phase 1 pancreatic cancer capecitabine cohort (JNJ-1900), updated data at 2027 ASCO GI",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "bfbdced14a1241e408a218c1fb224afdbee92110",
+   "ts": "2026-12-27 19:22 ET",
+   "id": "readout_sxtp_2027-01-31-babesiosis",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "SXTP",
+   "name": "tafenoquine study in hospitalized babesiosis (randomized, placebo-controlled): primary and secondary endpoint results",
+   "st_was": "",
+   "st_now": "Guided"
   }
  ]
 }

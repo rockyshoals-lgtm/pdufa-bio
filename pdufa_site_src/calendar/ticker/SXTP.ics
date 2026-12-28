@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SXTP catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for 60 Degrees Pharmaceuticals
+ \, Inc. (SXTP): FDA PDUFA goal dates and their outcomes\, readouts\, confe
+ rence presentations and advisory committees. Refreshed daily. All-day on t
+ he US Eastern date\; an entry spanning a month or quarter is known only to
+  that window. Each entry links its source. Facts only\, not investment adv
+ ice. https://www.pdufa.bio/ticker/SXTP
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_sxtp_2027-01-31-babesiosis@pdufa.bio
+DTSTAMP:20261227T224010Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:~SXTP Readout: tafenoquine study in hospitalized babesiosis (random
+ ized\, placebo-controlled): primary and secondary endpoint results
+DESCRIPTION:Company guidance or FDA action window is known to the month onl
+ y\; this entry spans the whole month rather than claiming a day. Area: Inf
+ ectious Disease. Status: Guided. Primary source: https://www.sec.gov/Archi
+ ves/edgar/data/0001946563/000121390026106979/ea030776101ex99-2.htm Source:
+  pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/SXTP
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
