@@ -250,6 +250,13 @@
    "brand": "DECNUPAZ",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761460Orig1s000ltr.pdf",
    "by": "apply_1225zn_abbv_decnupaz.py"
+  },
+  {
+   "slug": "velexbru",
+   "date": "2026-12-03",
+   "brand": "VELEXBRU",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219758Orig1s000ltr.pdf",
+   "by": "apply_1228a_december_fixes.py"
   }
  ]
 }

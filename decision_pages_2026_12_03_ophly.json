@@ -1,0 +1,18 @@
+[
+ {
+  "ticker": "OPHLY",
+  "date": "2026-12-03",
+  "outcome": "Approved",
+  "no_prices": true,
+  "fda_action_date": "2026-12-03",
+  "drug": "VELEXBRU (tirabrutinib)",
+  "indication": "Primary central nervous system lymphoma (PCNSL), after at least one prior line of therapy",
+  "company": "Ono Pharmaceutical",
+  "cap": "Mid",
+  "headline": "The FDA granted accelerated approval to VELEXBRU (tirabrutinib), from Deciphera Pharmaceuticals, a member of Ono Pharmaceutical, on December 3, 2026 for adults with primary central nervous system lymphoma (PCNSL) who have received at least one prior line of therapy, including a high-dose methotrexate-based regimen, 15 days before its December 18, 2026 PDUFA date.",
+  "h1": "VELEXBRU (tirabrutinib) <span class=\"g\">FDA accelerated approval for primary CNS lymphoma</span>: Dec 3, 2026",
+  "pdufa_note": "The FDA granted accelerated approval to VELEXBRU (tirabrutinib), from Deciphera Pharmaceuticals, a member of Ono Pharmaceutical, on December 3, 2026 for adults with primary central nervous system lymphoma (PCNSL) who have received at least one prior line of therapy, including a high-dose methotrexate-based regimen (<a href=\"https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219758Orig1s000ltr.pdf\" rel=\"noopener\" style=\"color:#e3ba5e\">FDA letter, NDA 219758</a>; <a href=\"https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer\" rel=\"noopener\" style=\"color:#e3ba5e\">FDA news release, December 3, 2026</a>; <a href=\"https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026\" rel=\"noopener\" style=\"color:#e3ba5e\">FDA Novel Drug Approvals for 2026</a>). Deciphera gave a PDUFA action date of December 18, 2026 when the FDA accepted the application (<a href=\"https://www.businesswire.com/news/home/20260217277627/en/Deciphera-Pharmaceuticals-Announces-U.S.-Food-and-Drug-Administration-Acceptance-for-Filing-of-New-Drug-Application-for-Tirabrutinib-in-Patients-with-Relapsed-or-Refractory-PCNSL\" rel=\"noopener\" style=\"color:#e3ba5e\">Deciphera, February 17, 2026</a>), so the FDA acted 15 days early. Deciphera announced the approval the same day (<a href=\"https://www.deciphera.com/news/us-fda-approves-deciphera-and-ono-pharmas-velexbrutm-tirabrutinib-treatment-primary-central\" rel=\"noopener\" style=\"color:#e3ba5e\">Deciphera, December 3, 2026</a>): &ldquo;This indication is approved under accelerated approval based on response rate and durability of response.&rdquo; Deciphera is not listed; OPHLY is the US over-the-counter ADR of its parent, Ono Pharmaceutical.",
+  "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219758Orig1s000ltr.pdf",
+  "source_label": "FDA approval letter, NDA 219758"
+ }
+]

@@ -188,5 +188,112 @@ def test_goal_ledger_pages_belong_to_their_row():
         assert gap <= 4, f"{page}: {gap} days from the FDA action"
 
 
+# ---- 2026-12-28: by application type and by therapeutic area ---------------------------------------------------
+CSV = os.path.join(HERE, "pdufa_site_src", "research", "fda-decision-timing", "since-2024",
+                   "pdufa-decision-timing-2024-present.csv")
+AREAS = os.path.join(HERE, "decision_timing_areas.json")
+AREA_NAMES = {"Oncology", "Hematology", "Infectious disease", "Gastroenterology and hepatology", "Ophthalmology",
+              "Dermatology", "Respiratory", "Cardiovascular", "Nephrology", "Metabolic and endocrine",
+              "Immunology and inflammation", "Neurology and psychiatry", "Women's health", "Musculoskeletal"}
+
+
+def _csv_rows():
+    import csv
+    with io.open(CSV, encoding="utf-8") as fh:
+        return list(csv.DictReader(fh))
+
+
+def _split(rs):
+    e = sum(1 for r in rs if r["timing"] == "early")
+    o = sum(1 for r in rs if r["timing"] == "on goal date")
+    l_ = sum(1 for r in rs if r["timing"] == "late")
+    return len(rs), e, o, l_
+
+
+def test_app_type_normaliser():
+    from build_decision_timing_since_2024 import app_type
+    cases = {"NDA 217424": "NDA", "BLA 761365": "BLA", "NDA 207793 S-016": "sNDA", "BLA 761055 S-70": "sBLA",
+             "BLA 125514 (supplement)": "sBLA", "BLA supplement (CBER)": "sBLA", "sNDA (number not verified)": "sNDA",
+             "BLA STN 125856/0 (CBER)": "BLA", "BLA STN 125105/2184 (CBER efficacy supplement)": "sBLA",
+             "BLA 761363 SUPPL-7": "sBLA", "NDA 217225/S-001": "sNDA", "BLA 761427/Original 2": "BLA",
+             "NDA 219008 (reviewed with BLA 761210 S-005)": "NDA",
+             "NDA 218710 (letter shared with NDA 215151 S-006)": "NDA",
+             "BLA 761359 (ORIG-1; the same approval letter also covers BLA 761133 S-005/S-006)": "BLA",
+             "NDA 214665 S-009 / BLA 125147 S-213": "sNDA", "CRL letter CRL_NDA221226_20261214": "NDA",
+             "CRL letter CRL_BLA761524_20261113": "BLA", "NDA 220641 ORIG-1": "NDA",
+             "BLA (CBER) resubmission - number not confirmed": "BLA", "NDA 215192 (class 2 resubmission)": "NDA",
+             "FDA oncology approval notification, November 16, 2026": None, "": None, None: None}
+    for s, want in cases.items():
+        assert app_type(s) == want, f"{s!r}: {app_type(s)!r}, want {want!r}"
+
+
+def test_csv_has_app_type_and_area_for_every_row():
+    rows = _csv_rows()
+    _, counted = _rows()
+    assert len(rows) == len(counted)
+    for r in rows:
+        assert r["app_type"] in ("NDA", "BLA", "sNDA", "sBLA", "Other or not stated"), r["app_type"]
+        assert r["ta"] in AREA_NAMES or r["ta"] == "Not classified", r["ta"]
+        assert (r["ta"] == "Not classified") == (not r["ta_basis"]), (r["drug"], r["ta"], r["ta_basis"])
+
+
+def test_app_type_table_matches_csv():
+    rows = _csv_rows()
+    t = _text()
+    for key, lab in (("NDA", "NDA (new drug application)"), ("BLA", "BLA (biologics license application)"),
+                     ("sNDA", "sNDA (supplement to an approved NDA)"), ("sBLA", "sBLA (supplement to an approved BLA)")):
+        n, e, o, l_ = _split([r for r in rows if r["app_type"] == key])
+        assert re.search(rf"{re.escape(lab)} {n} {e} \(\d+%\) {o} \(\d+%\) {l_} \(\d+%\)", t), (lab, n, e, o, l_)
+    for a, b in (("BLA", "original BLA"), ("NDA", "original NDA")):
+        n, e, _, _ = _split([r for r in rows if r["app_type"] == a])
+        assert f"{e} of {n} {b} decisions" in t, b
+
+
+def test_area_table_matches_csv_with_small_areas_folded():
+    rows = _csv_rows()
+    t = _text()
+    m = re.search(r"Other areas \(each under (\d+)\)", t)
+    assert m, "the area table must state its minimum n"
+    k = int(m.group(1))
+    by = {}
+    for r in rows:
+        by.setdefault(r["ta"], []).append(r)
+    small = []
+    for area, rs in by.items():
+        if area == "Not classified":
+            continue
+        if len(rs) >= k:
+            n, e, o, l_ = _split(rs)
+            assert re.search(rf"{re.escape(area)} {n} {e} \(\d+%\) {o} \(\d+%\) {l_} \(\d+%\)", t), area
+        else:
+            small += rs
+    if small:
+        n, e, o, l_ = _split(small)
+        assert re.search(rf"Other areas \(each under {k}\) {n} {e} \(\d+%\) {o} \(\d+%\) {l_} ", t), "Other areas"
+    unc = by.get("Not classified", [])
+    if unc:
+        n, e, o, l_ = _split(unc)
+        assert re.search(rf"Not classified \(no indication named in our record\) {n} {e} \(", t)
+    onc = by.get("Oncology", [])
+    rest = [r for a, rs in by.items() if a not in ("Oncology", "Not classified") for r in rs]
+    assert f"{_split(onc)[1]} of the {len(onc)} oncology decisions" in t
+    assert f"against {_split(rest)[1]} of {len(rest)} decisions in the other classified areas" in t
+    assert "not a forecast for any pending application" in t
+
+
+def test_area_file_rows_are_counted_and_named():
+    doc = json.load(io.open(AREAS, encoding="utf-8"))
+    data = json.load(io.open(DATA, encoding="utf-8"))
+    cids = {a["cid"] for a in data["actions"] if not a.get("excluded")}
+    from build_early_decisions import collect
+    slugs = {r["slug"] for r in collect(2026)}
+    for key, e in doc["areas"].items():
+        assert key in cids or re.match(r"^[A-Z0-9.]+-\d{4}-\d{2}-\d{2}$", key), key
+        assert e["area"] in AREA_NAMES, (key, e["area"])
+        assert e.get("text", "").strip(), f"{key}: no indication text recorded for its area"
+    # a 2026 decision added later shows as not classified until its area is read; that never blocks the build
+    assert any(k in doc["areas"] for k in slugs), "no 2026 decision has an area"
+
+
 if __name__ == "__main__":
     sys.exit(main())

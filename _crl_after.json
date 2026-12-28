@@ -1,0 +1,1377 @@
+{
+ "as_of": "2026-12-28",
+ "about": "Where each 2025-26 Complete Response Letter on pdufa.bio's decision pages stands now. Each row quotes the newest primary source found (the FDA's letter or the sponsor's own release or filing). Built by build_crl_after.py.",
+ "rows": [
+  {
+   "slug": "ALVO-2025-11-03",
+   "ticker": "ALVO",
+   "company": "Alvotech",
+   "drug": "AVT05 (Gomosdi, golimumab-akft), biosimilar to Simponi",
+   "application": "BLA 761462",
+   "crl_date": "2025-10-31",
+   "crl_url": null,
+   "status": "approved",
+   "resubmitted_on": "2026-06-04",
+   "approved_on": "2026-12-04",
+   "later_page": "ALVO-2026-12-04",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your resubmission dated June 4, 2026, which constituted a complete response to our October 31, 2025, action letter.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761462Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-12-04"
+    },
+    {
+     "text": "We have approved your BLA 761462/Original 1 for Gomosdi (golimumab-akft) effective this date.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761462Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-12-04"
+    }
+   ],
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "ALVO-2025-11-24",
+   "ticker": "ALVO",
+   "company": "Alvotech",
+   "drug": "AVT06 (Jyelei, aflibercept-cyyn), biosimilar to Eylea",
+   "application": "BLA 761435",
+   "crl_date": "2025-11-24",
+   "crl_url": null,
+   "status": "approved",
+   "resubmitted_on": "2026-06-04",
+   "approved_on": "2026-12-03",
+   "later_page": "ALVO-2026-12-03",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your resubmission dated June 4, 2026, which constituted a complete response to our November 24, 2025, action letter.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-12-03"
+    },
+    {
+     "text": "We have approved your BLA for Jyelei (aflibercept-cyyn) effective this date.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-12-03"
+    }
+   ],
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "ALVO-2025-11-26",
+   "ticker": "ALVO",
+   "company": "Alvotech",
+   "drug": "AVT05 (Gomosdi VICI, golimumab-akft), biosimilar to Simponi Aria",
+   "application": "BLA 761461",
+   "crl_date": "2025-11-26",
+   "crl_url": null,
+   "status": "approved",
+   "resubmitted_on": "2026-06-04",
+   "approved_on": "2026-12-04",
+   "later_page": "ALVO-2026-12-04",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your resubmission dated June 4, 2026, which constituted a complete response to our November 26, 2025, action letter.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761461Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-12-04"
+    },
+    {
+     "text": "We have approved your BLA 761461/Original 1 for Gomosdi VICI (golimumab-akft) effective this date.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761461Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-12-04"
+    }
+   ],
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "RDY-2025-10-16",
+   "ticker": "RDY",
+   "company": "Dr. Reddy's Laboratories",
+   "drug": "DRL_RI (Zimrixby, rituximab-cdxx)",
+   "application": "BLA 761376",
+   "crl_date": "2025-10-16",
+   "status": "approved",
+   "resubmitted_on": "2026-02-02",
+   "approved_on": "2026-07-31",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your resubmission dated February 2, 2026, which constituted a complete response to our October 16, 2025, action letter.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761376Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-07-31"
+    },
+    {
+     "text": "It is approved, effective on the date of this letter, for use as recommended in the enclosed agreed-upon labeling.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761376Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-07-31"
+    }
+   ],
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "RDY-2025-12-31",
+   "ticker": "RDY",
+   "company": "Dr. Reddy's Laboratories",
+   "drug": "AVT03 (Sybdensi and Fidoncy, denosumab-bcfi)",
+   "application": "BLA 761471",
+   "crl_date": "2025-12-30",
+   "status": "approved",
+   "resubmitted_on": "2026-06-04",
+   "approved_on": "2026-12-04",
+   "later_page": "RDY-2026-12-04",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your resubmission dated June 4, 2026, which constituted a complete response to our December 30, 2025, action letter.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-12-04"
+    },
+    {
+     "text": "We have approved your BLA for Sybdensi (denosumab-bcfi) and Fidoncy (denosumab-bcfi) effective this date.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-12-04"
+    }
+   ],
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "AZN-2026-02-03",
+   "ticker": "AZN",
+   "company": "AstraZeneca",
+   "drug": "Saphnelo (anifrolumab) for subcutaneous use",
+   "application": "BLA 761451",
+   "crl_date": "2025-10-10",
+   "status": "approved",
+   "resubmitted_on": "2025-10-24",
+   "approved_on": "2026-04-24",
+   "later_page": "AZN-2026-04-27",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your resubmission dated October 24, 2025, which constituted a complete response to our October 10, 2025, action letter.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761451Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-04-24"
+    },
+    {
+     "text": "It is approved, effective on the date of this letter, for use as recommended in the enclosed agreed-upon labeling.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761451Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-04-24"
+    }
+   ],
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "BIIB-2025-09-23",
+   "ticker": "BIIB",
+   "company": "Biogen",
+   "drug": "Spinraza (nusinersen), supplement",
+   "application": "NDA 209531 S-016",
+   "crl_date": "2025-09-22",
+   "status": "approved",
+   "resubmitted_on": "2025-10-03",
+   "approved_on": "2026-03-27",
+   "later_page": "BIIB-2026-03-30",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your amendment dated October 3, 2025, which constituted a complete response to our September 22, 2025, action letter.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/209531Orig1s016ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-03-27"
+    },
+    {
+     "text": "It is approved, effective on the date of this letter, for use as recommended in the enclosed agreed-upon labeling.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/209531Orig1s016ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-03-27"
+    }
+   ],
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "FBIO-2025-10-01",
+   "ticker": "FBIO",
+   "company": "Fortress Biotech",
+   "drug": "Zycubo (copper histidinate)",
+   "application": "NDA 211241",
+   "crl_date": "2025-09-30",
+   "status": "approved",
+   "resubmitted_on": "2025-11-14",
+   "approved_on": "2026-01-12",
+   "later_page": "FBIO-2026-01-13",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your amendment dated November 14, 2025, which constituted a complete response to our September 30, 2025, action letter.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211241Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-01-12"
+    },
+    {
+     "text": "It is approved, effective on the date of this letter, for use as recommended in the enclosed agreed-upon labeling.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211241Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-01-12"
+    }
+   ],
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "MIST-2025-03-28",
+   "ticker": "MIST",
+   "company": "Milestone Pharmaceuticals",
+   "drug": "Cardamyst (etripamil) nasal spray",
+   "application": "NDA 218571",
+   "crl_date": "2025-03-27",
+   "status": "approved",
+   "resubmitted_on": "2025-06-13",
+   "approved_on": "2025-12-12",
+   "later_page": "MIST-2025-12-15",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your amendment dated June 13, 2025, which constituted a complete response to our March 27, 2025, action letter.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218571Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2025-12-12"
+    },
+    {
+     "text": "It is approved, effective on the date of this letter, for use as recommended in the enclosed agreed-upon labeling.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218571Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2025-12-12"
+    }
+   ],
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "OTLK-2025-12-31",
+   "ticker": "OTLK",
+   "company": "Outlook Therapeutics",
+   "drug": "Lytenava (bevacizumab-vikg)",
+   "application": "BLA 761320",
+   "crl_date": "2025-12-30",
+   "status": "approved",
+   "resubmitted_on": "2026-05-29",
+   "approved_on": "2026-07-24",
+   "later_page": "OTLK-2026-07-24",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your resubmission dated May 29, 2026, which constituted a complete response to our December 30, 2025, action letter.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761320Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-07-24"
+    },
+    {
+     "text": "It is approved, effective on the date of this letter, for use as recommended in the enclosed agreed-upon labeling.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761320Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-07-24"
+    }
+   ],
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "PHAR-2026-02-02",
+   "ticker": "PHAR",
+   "company": "Pharming Group",
+   "drug": "Joenja (leniolisib), children 4 and older (supplement)",
+   "application": "NDA 217759 S-006",
+   "crl_date": "2026-01-30",
+   "status": "approved",
+   "resubmitted_on": "2026-04-24",
+   "approved_on": "2026-09-11",
+   "later_page": "PHAR-2026-09-11",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your amendment dated April 24, 2026, which constituted a complete response to our January 30, 2026, action letter.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217759Orig1s006ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-09-11"
+    },
+    {
+     "text": "It is approved, effective on the date of this letter, for use as recommended in the enclosed agreed-upon labeling.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217759Orig1s006ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-09-11"
+    }
+   ],
+   "crl_basis": "FDA approval letter names this action letter",
+   "goal": null,
+   "pdufa_page": null,
+   "note": null
+  },
+  {
+   "slug": "REGN-2025-04-21",
+   "ticker": "REGN",
+   "company": "Regeneron",
+   "drug": "Eylea HD (aflibercept) 8 mg, extended dosing (supplement)",
+   "application": "BLA 761355 S-005",
+   "crl_date": "2025-04-17",
+   "status": "approved",
+   "resubmitted_on": "2026-02-04",
+   "approved_on": "2026-04-02",
+   "later_page": "REGN-2026-04-02",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your amendment dated February 4, 2026, which constituted a complete response to our April 17, 2025, action letter.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-04-02"
+    },
+    {
+     "text": "It is approved, effective on the date of this letter, for use as recommended in the enclosed agreed-upon labeling.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-04-02"
+    }
+   ],
+   "crl_basis": "FDA approval letter names this action letter",
+   "goal": null,
+   "pdufa_page": null,
+   "note": null
+  },
+  {
+   "slug": "SRRK-2025-09-23",
+   "ticker": "SRRK",
+   "company": "Scholar Rock",
+   "drug": "Apitegromab (Isembyld)",
+   "application": "BLA 761463",
+   "crl_date": "2025-09-22",
+   "status": "approved",
+   "resubmitted_on": "2026-03-30",
+   "approved_on": "2026-09-11",
+   "later_page": "SRRK-2026-09-11",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your resubmission dated March 30, 2026, which constituted a complete response to our September 22, 2025, action letter.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761463Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-09-11"
+    },
+    {
+     "text": "It is approved, effective on the date of this letter, for use as recommended in the enclosed agreed-upon labeling",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761463Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-09-11"
+    }
+   ],
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "TLX-2025-04-28",
+   "ticker": "TLX",
+   "company": "Telix Pharmaceuticals",
+   "drug": "TLX101-CDx (Pixclara, floretyrosine F 18)",
+   "application": "NDA 218592",
+   "crl_date": "2025-04-25",
+   "status": "approved",
+   "resubmitted_on": "2026-03-13",
+   "approved_on": "2026-09-11",
+   "later_page": "TLX-2026-09-14",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your amendment dated March 13, 2026, which constituted a complete response to our April 25, 2025, action letter.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218592Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-09-11"
+    },
+    {
+     "text": "It is approved, effective on the date of this letter, for use as recommended in the enclosed agreed-upon labeling.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218592Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-09-11"
+    }
+   ],
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "RARE-2025-07-11",
+   "ticker": "RARE",
+   "company": "Ultragenyx",
+   "drug": "UX111 (Fayuvi, rebisufligene etisparvovec-hopf)",
+   "application": "BLA 125845",
+   "crl_date": "2025-07-07",
+   "status": "approved",
+   "resubmitted_on": "2026-03-20",
+   "approved_on": "2026-09-17",
+   "later_page": "RARE-2026-09-17",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your amendment dated March 20, 2026, which constituted a complete response to our July 7, 2025, action letter.",
+     "url": "https://www.fda.gov/media/194921/download",
+     "source": "FDA approval letter",
+     "date": "2026-09-17"
+    },
+    {
+     "text": "We have approved your BLA for rebisufligene etisparvovec-hopf effective on this date.",
+     "url": "https://www.fda.gov/media/194921/download",
+     "source": "FDA approval letter",
+     "date": "2026-09-17"
+    }
+   ],
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "OTLK-2025-08-28",
+   "ticker": "OTLK",
+   "company": "Outlook Therapeutics",
+   "drug": "ONS-5010 (Lytenava, bevacizumab-vikg)",
+   "application": "BLA 761320",
+   "crl_date": "2025-08-27",
+   "status": "approved",
+   "approved_on": "2026-07-24",
+   "later_page": "OTLK-2026-07-24",
+   "note": "Resubmitted after this letter; the FDA issued a second CRL on December 30, 2025, then approved the application.",
+   "quotes": [
+    {
+     "text": "The FDA has advised that it considers the BLA resubmission a complete, Class 1 response",
+     "url": "https://www.globenewswire.com/news-release/2025/11/13/3187353/0/en/Outlook-Therapeutics-Announces-Acceptance-of-Biologics-License-Application-by-U-S-FDA-for-ONS-5010-as-a-Treatment-for-Wet-AMD.html",
+     "source": "Outlook Therapeutics release",
+     "date": "2025-11-13"
+    },
+    {
+     "text": "It is approved, effective on the date of this letter, for use as recommended in the enclosed agreed-upon labeling.",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761320Orig1s000ltr.pdf",
+     "source": "FDA approval letter",
+     "date": "2026-07-24"
+    }
+   ],
+   "resubmitted_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter"
+  },
+  {
+   "slug": "REPL-2025-07-22",
+   "ticker": "REPL",
+   "company": "Replimune",
+   "drug": "RP1 (Tudriqev, vusolimogene oderparepvec) with nivolumab",
+   "application": "BLA 125827",
+   "crl_date": "2025-07-21",
+   "status": "approved",
+   "resubmitted_on": "2025-10-09",
+   "approved_on": "2026-08-06",
+   "later_page": "REPL-2026-08-06",
+   "note": "The FDA issued a second CRL on April 10, 2026, then approved the application.",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your amendment dated October 9, 2025, which constituted a complete response to our July 21, 2025, action letter.",
+     "url": "https://download.open.fda.gov/crl/CRL_BLA125827_20260410.pdf",
+     "source": "FDA Complete Response Letter of April 10, 2026",
+     "date": "2026-04-10"
+    },
+    {
+     "text": "On August 6, 2026, the Food and Drug Administration granted accelerated approval to vusolimogene oderparepvec-wtpg",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-vusolimogene-oderparepvec-wtpg-combination-nivolumab-melanoma",
+     "source": "FDA announcement",
+     "date": "2026-08-06"
+    }
+   ],
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter"
+  },
+  {
+   "slug": "REPL-2026-04-10",
+   "ticker": "REPL",
+   "company": "Replimune",
+   "drug": "RP1 (Tudriqev, vusolimogene oderparepvec) with nivolumab",
+   "application": "BLA 125827",
+   "crl_date": "2026-04-10",
+   "status": "approved",
+   "approved_on": "2026-08-06",
+   "later_page": "REPL-2026-08-06",
+   "quotes": [
+    {
+     "text": "a complete, class 1 response with a goal date of August 2, 2026.",
+     "url": "https://www.globenewswire.com/news-release/2026/06/26/3318188/0/en/Replimune-Announces-FDA-Acceptance-of-RP1-Biologics-License-Application-Resubmission-for-Advanced-Melanoma.html",
+     "source": "Replimune release",
+     "date": "2026-06-26"
+    },
+    {
+     "text": "On August 6, 2026, the Food and Drug Administration granted accelerated approval to vusolimogene oderparepvec-wtpg",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-vusolimogene-oderparepvec-wtpg-combination-nivolumab-melanoma",
+     "source": "FDA announcement",
+     "date": "2026-08-06"
+    }
+   ],
+   "resubmitted_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "AQST-2026-02-02",
+   "ticker": "AQST",
+   "company": "Aquestive Therapeutics",
+   "drug": "Anaphylm (dibutepinephrine) sublingual film",
+   "application": "NDA 219870",
+   "crl_date": "2026-01-30",
+   "status": "goal_date",
+   "resubmitted_on": "2026-09-16",
+   "goal": "March 16, 2027",
+   "pdufa_page": "AQST-anaphylm",
+   "quotes": [
+    {
+     "text": "Aquestive submitted the resubmission to the Anaphylm NDA on September 16, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1398733/000139873326000058/a2026-10x19aquestivepduf.htm",
+     "source": "Aquestive release (Form 8-K)",
+     "date": "2026-10-15"
+    },
+    {
+     "text": "has assigned a Prescription Drug User Fee Act (PDUFA) goal date of March 16, 2027",
+     "url": "https://www.sec.gov/Archives/edgar/data/1398733/000139873326000058/a2026-10x19aquestivepduf.htm",
+     "source": "Aquestive release (Form 8-K)",
+     "date": "2026-10-15"
+    }
+   ],
+   "approved_on": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "ATRA-2026-01-12",
+   "ticker": "ATRA",
+   "company": "Atara Biotherapeutics",
+   "drug": "Tabelecleucel (Ebvallo)",
+   "application": "BLA 125745",
+   "crl_date": "2026-01-09",
+   "status": "goal_date",
+   "goal": "March 31, 2027",
+   "pdufa_page": "ATRA-tabelecleucel",
+   "quotes": [
+    {
+     "text": "The BLA has a Class 2 Resubmission Prescription Drug User Fee Act (PDUFA) target action date of March 31, 2027.",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001604464/000110465926125171/tmb-ex99d1.htm",
+     "source": "Atara third quarter release (Form 8-K)",
+     "date": "2026-11-10"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "ATRA-2025-01-16",
+   "ticker": "ATRA",
+   "company": "Atara Biotherapeutics",
+   "drug": "Tabelecleucel (Ebvallo)",
+   "application": "BLA 125745",
+   "crl_date": "2025-01-15",
+   "status": "goal_date",
+   "goal": "March 31, 2027",
+   "pdufa_page": "ATRA-tabelecleucel",
+   "later_page": "ATRA-2026-01-12",
+   "note": "Resubmitted after this letter; the FDA issued a second CRL on January 9, 2026, and the application is under review again.",
+   "quotes": [
+    {
+     "text": "which constituted a complete response to our January 15, 2025, action letter.",
+     "url": "https://download.open.fda.gov/crl/CRL_BLA125745_20260109.pdf",
+     "source": "FDA Complete Response Letter of January 9, 2026",
+     "date": "2026-01-09"
+    },
+    {
+     "text": "The BLA has a Class 2 Resubmission Prescription Drug User Fee Act (PDUFA) target action date of March 31, 2027.",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001604464/000110465926125171/tmb-ex99d1.htm",
+     "source": "Atara third quarter release (Form 8-K)",
+     "date": "2026-11-10"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "crl_basis": "FDA letter"
+  },
+  {
+   "slug": "BHVN-2025-11-04",
+   "ticker": "BHVN",
+   "company": "Biohaven",
+   "drug": "Troriluzole (Vyglxia), spinocerebellar ataxia",
+   "application": "NDA 210862",
+   "crl_date": "2025-11-04",
+   "status": "goal_date",
+   "goal": "first quarter of 2027",
+   "pdufa_page": "BHVN-vyglxia-troriluzole-sca",
+   "quotes": [
+    {
+     "text": "has assigned a user fee goal date in the first quarter of 2027.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000083/bhvn-20261022.htm",
+     "source": "Biohaven Form 8-K",
+     "date": "2026-10-22"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "CORT-2025-12-31",
+   "ticker": "CORT",
+   "company": "Corcept Therapeutics",
+   "drug": "Relacorilant, hypercortisolism",
+   "application": "NDA 219398",
+   "crl_date": "2025-12-30",
+   "crl_basis": "FDA letter (a corrected letter dated January 28, 2026 states this action date)",
+   "status": "goal_date",
+   "resubmitted_on": "2026-06-17",
+   "goal": "March 17, 2027 (extended from December 17, 2026)",
+   "pdufa_page": "CORT-relacorilant",
+   "quotes": [
+    {
+     "text": "Corcept resubmitted relacorilant's NDA on June 17, 2026.",
+     "url": "https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug",
+     "source": "Corcept release",
+     "date": "2026-12-11"
+    },
+    {
+     "text": "90 days, to March 17, 2027",
+     "url": "https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug",
+     "source": "Corcept release",
+     "date": "2026-12-11"
+    }
+   ],
+   "approved_on": null,
+   "later_page": null,
+   "note": null
+  },
+  {
+   "slug": "UNCY-2026-06-30",
+   "ticker": "UNCY",
+   "company": "Unicycive Therapeutics",
+   "drug": "Oxylanthanum carbonate (OLC)",
+   "application": "NDA 218607",
+   "crl_date": "2026-06-29",
+   "status": "goal_date",
+   "goal": "March 25, 2027",
+   "pdufa_page": "UNCY-olc",
+   "quotes": [
+    {
+     "text": "has accepted the resubmission of its New Drug Application (NDA) for oxylanthanum carbonate (OLC)",
+     "url": "https://ir.unicycive.com/news/detail/128/unicycive-therapeutics-announces-fda-acceptance-of",
+     "source": "Unicycive release",
+     "date": "2026-10-21"
+    },
+    {
+     "text": "set a Prescription Drug User Fee Act (PDUFA) target action date of March 25, 2027.",
+     "url": "https://ir.unicycive.com/news/detail/128/unicycive-therapeutics-announces-fda-acceptance-of",
+     "source": "Unicycive release",
+     "date": "2026-10-21"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "UNCY-2025-06-30",
+   "ticker": "UNCY",
+   "company": "Unicycive Therapeutics",
+   "drug": "Oxylanthanum carbonate (OLC)",
+   "application": "NDA 218607",
+   "crl_date": "2025-06-27",
+   "status": "goal_date",
+   "resubmitted_on": "2025-12-29",
+   "goal": "March 25, 2027",
+   "pdufa_page": "UNCY-olc",
+   "later_page": "UNCY-2026-06-30",
+   "note": "The FDA issued a second CRL on June 29, 2026; the application is under review again.",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your amendment dated December 29, 2025, which constituted a complete response to our June 27, 2025, action letter.",
+     "url": "https://download.open.fda.gov/crl/CRL_NDA218607_20260629.pdf",
+     "source": "FDA Complete Response Letter of June 29, 2026",
+     "date": "2026-06-29"
+    },
+    {
+     "text": "has accepted the resubmission of its New Drug Application (NDA) for oxylanthanum carbonate (OLC)",
+     "url": "https://ir.unicycive.com/news/detail/128/unicycive-therapeutics-announces-fda-acceptance-of",
+     "source": "Unicycive release",
+     "date": "2026-10-21"
+    },
+    {
+     "text": "set a Prescription Drug User Fee Act (PDUFA) target action date of March 25, 2027.",
+     "url": "https://ir.unicycive.com/news/detail/128/unicycive-therapeutics-announces-fda-acceptance-of",
+     "source": "Unicycive release",
+     "date": "2026-10-21"
+    }
+   ],
+   "approved_on": null,
+   "crl_basis": "FDA letter"
+  },
+  {
+   "slug": "ABBV-2026-04-23",
+   "ticker": "ABBV",
+   "company": "AbbVie",
+   "drug": "TrenibotulinumtoxinE (trenibotE)",
+   "application": "BLA 761459",
+   "crl_date": "2026-04-22",
+   "status": "resubmitted",
+   "pdufa_page": "ABBV-trenibote-glabellar-lines",
+   "quotes": [
+    {
+     "text": "today announced that it has resubmitted its Biologics License Application (BLA) to the U.S. Food and Drug Administration",
+     "url": "https://www.prnewswire.com/news-releases/abbvie-announces-resubmission-of-trenibotulinumtoxine-trenibote-biologics-license-application-to-us-food-and-drug-administration-302972982.html",
+     "source": "AbbVie release",
+     "date": "2026-12-22"
+    },
+    {
+     "text": "The FDA will review the resubmission and determine the appropriate review classification and timeline.",
+     "url": "https://www.prnewswire.com/news-releases/abbvie-announces-resubmission-of-trenibotulinumtoxine-trenibote-biologics-license-application-to-us-food-and-drug-administration-302972982.html",
+     "source": "AbbVie release",
+     "date": "2026-12-22"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "CAMRF-2026-12-18",
+   "ticker": "CAMRF",
+   "company": "Camurus",
+   "drug": "CAM2029 (Oclaiz, octreotide), acromegaly",
+   "application": "NDA (number not published)",
+   "crl_date": "2026-12-18",
+   "crl_basis": "Sponsor announcement (6:20 PM ET; dated December 19 CET)",
+   "status": "resubmitted",
+   "resubmitted_on": "2026-12-22",
+   "pdufa_page": "CAMRF-cam2029-acromegaly-resub",
+   "quotes": [
+    {
+     "text": "the company on 22 December 2026 resubmitted the new drug application (NDA) for CAM2029 (Oclaiz™),",
+     "url": "https://www.camurus.com/media/press-releases/2026/camurus-resubmits-nda-to-the-fda-for-cam2029-in-acromegaly-in-the-us/",
+     "source": "Camurus release",
+     "date": "2026-12-23"
+    },
+    {
+     "text": "The FDA will assign a new PDUFA target action date on acceptance of the resubmission.",
+     "url": "https://www.camurus.com/media/press-releases/2026/camurus-resubmits-nda-to-the-fda-for-cam2029-in-acromegaly-in-the-us/",
+     "source": "Camurus release",
+     "date": "2026-12-23"
+    }
+   ],
+   "approved_on": null,
+   "goal": null,
+   "later_page": null,
+   "note": null
+  },
+  {
+   "slug": "IRON-2026-02-13",
+   "ticker": "IRON",
+   "company": "Disc Medicine",
+   "drug": "Bitopertin, EPP and XLP",
+   "application": "NDA 220707",
+   "crl_date": "2026-02-13",
+   "status": "resubmitted",
+   "pdufa_page": "IRON-bitopertin-epp-xlp",
+   "quotes": [
+    {
+     "text": "has resubmitted its New Drug Application (NDA) to the U.S. Food and Drug Administration (FDA)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/23/3427141/0/en/disc-medicine-announces-resubmission-of-new-drug-application-to-fda-for-bitopertin-in-erythropoietic-protoporphyria-and-x-linked-protoporphyria.html",
+     "source": "Disc Medicine release",
+     "date": "2026-12-23"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "TLX-2025-08-28",
+   "ticker": "TLX",
+   "company": "Telix Pharmaceuticals",
+   "drug": "TLX250-CDx (Zircaix), kidney cancer PET imaging",
+   "application": "BLA 761401",
+   "crl_date": "2025-08-27",
+   "crl_basis": "FDA letter (a corrected letter dated April 10, 2026 states this action date)",
+   "status": "resubmitted",
+   "pdufa_page": "TLX-zircaix-ccrcc-imaging",
+   "quotes": [
+    {
+     "text": "Telix has resubmitted its BLA to the U.S. FDA for TLX250-Px",
+     "url": "https://www.globenewswire.com/news-release/2026/12/15/3422193/0/en/telix-files-tlx250-px-zircaix-bla-with-u-s-fda.html",
+     "source": "Telix release",
+     "date": "2026-12-15"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "later_page": null,
+   "note": null
+  },
+  {
+   "slug": "ALDX-2026-03-17",
+   "ticker": "ALDX",
+   "company": "Aldeyra Therapeutics",
+   "drug": "Reproxalap ophthalmic solution, dry eye disease",
+   "application": "NDA 216442",
+   "crl_date": "2026-03-16",
+   "status": "dispute",
+   "quotes": [
+    {
+     "text": "Aldeyra expects OND to render a decision on the FDRR by approximately January 7, 2027.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341235/000119312526491550/aldx-20261207.htm",
+     "source": "Aldeyra Form 8-K",
+     "date": "2026-12-09"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "ALDX-2025-04-03",
+   "ticker": "ALDX",
+   "company": "Aldeyra Therapeutics",
+   "drug": "Reproxalap ophthalmic solution, dry eye disease",
+   "application": "NDA 216442",
+   "crl_date": "2025-04-02",
+   "status": "dispute",
+   "later_page": "ALDX-2026-03-17",
+   "note": "Resubmitted after this letter; the FDA issued another CRL on March 16, 2026, which Aldeyra is appealing.",
+   "quotes": [
+    {
+     "text": "The FDA assigned a Prescription Drug User Fee Act (PDUFA) target action date of December 16, 2025.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341235/000121390025064869/ea024925701ex99-1_aldeyra.htm",
+     "source": "Aldeyra release (Form 8-K)",
+     "date": "2025-07-17"
+    },
+    {
+     "text": "Aldeyra expects OND to render a decision on the FDRR by approximately January 7, 2027.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341235/000119312526491550/aldx-20261207.htm",
+     "source": "Aldeyra Form 8-K",
+     "date": "2026-12-09"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter"
+  },
+  {
+   "slug": "CAPR-2026-11-20",
+   "ticker": "CAPR",
+   "company": "Capricor Therapeutics",
+   "drug": "Deramiocel (CAP-1002), Duchenne cardiomyopathy",
+   "application": "BLA 125842",
+   "crl_date": "2026-11-20",
+   "status": "meeting",
+   "quotes": [
+    {
+     "text": "Capricor plans to request a Type A meeting with the U.S. Food and Drug Administration (FDA) to align on a path forward",
+     "url": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926136787/capr-ex99d1.htm",
+     "source": "Capricor release (Form 8-K)",
+     "date": "2026-12-14"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "CAPR-2025-07-11",
+   "ticker": "CAPR",
+   "company": "Capricor Therapeutics",
+   "drug": "Deramiocel (CAP-1002), Duchenne cardiomyopathy",
+   "application": "BLA 125842",
+   "crl_date": "2025-07-09",
+   "status": "meeting",
+   "resubmitted_on": "2026-02-20",
+   "later_page": "CAPR-2026-11-20",
+   "note": "The FDA issued a second CRL on November 20, 2026.",
+   "quotes": [
+    {
+     "text": "We acknowledge receipt of your amendment dated February 20, 2026, which constituted a complete response to our July 9, 2025, action letter.",
+     "url": "https://download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf",
+     "source": "FDA Complete Response Letter of November 20, 2026",
+     "date": "2026-11-20"
+    },
+    {
+     "text": "Capricor plans to request a Type A meeting with the U.S. Food and Drug Administration (FDA) to align on a path forward",
+     "url": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926136787/capr-ex99d1.htm",
+     "source": "Capricor release (Form 8-K)",
+     "date": "2026-12-14"
+    }
+   ],
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "crl_basis": "FDA letter"
+  },
+  {
+   "slug": "HNSBF-2026-12-18",
+   "ticker": "HNSBF",
+   "company": "Hansa Biopharma",
+   "drug": "Imlifidase, kidney transplant desensitization",
+   "application": "BLA (number not published)",
+   "crl_date": "2026-12-18",
+   "crl_basis": "Sponsor announcement (5:40 PM ET)",
+   "status": "meeting",
+   "quotes": [
+    {
+     "text": "Hansa intends to promptly request a Type A meeting with the FDA to discuss the CRL,",
+     "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/",
+     "source": "Hansa Biopharma release",
+     "date": "2026-12-18"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "note": null
+  },
+  {
+   "slug": "ACHV-2026-06-22",
+   "ticker": "ACHV",
+   "company": "Achieve Life Sciences (AchieveRx)",
+   "drug": "Cytisinicline, smoking cessation",
+   "application": "NDA 218995",
+   "crl_date": "2026-06-20",
+   "status": "planned",
+   "note": "The company now trades on Nasdaq as QUIT, per its November 10, 2026 release.",
+   "quotes": [
+    {
+     "text": "Resubmission of the New Drug Application (NDA) remains on track for the fourth quarter of 2026",
+     "url": "https://www.globenewswire.com/news-release/2026/11/10/3399420/0/en/achieverx-reports-third-quarter-2026-financial-results-and-provides-business-updates.html",
+     "source": "AchieveRx third quarter release",
+     "date": "2026-11-10"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter"
+  },
+  {
+   "slug": "CING-2026-06-02",
+   "ticker": "CING",
+   "company": "Cingulate",
+   "drug": "CTx-1301 (dexmethylphenidate), ADHD",
+   "application": "NDA 220283",
+   "crl_date": "2026-05-29",
+   "status": "planned",
+   "quotes": [
+    {
+     "text": "The Company expects to resubmit the new drug application (NDA) for CTx-1301 between December 2026 and January 2027.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1862150/000149315226051841/ex99-1.htm",
+     "source": "Cingulate third quarter release (Form 8-K)",
+     "date": "2026-11-13"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "GRCE-2026-04-23",
+   "ticker": "GRCE",
+   "company": "Grace Therapeutics",
+   "drug": "GTx-104 (nimodipine injection)",
+   "application": "NDA 220304",
+   "crl_date": "2026-04-23",
+   "status": "planned",
+   "quotes": [
+    {
+     "text": "the timing of our NDA resubmission will reflect whichever manufacturing site reaches readiness first.",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001444192/000114036126043308/ef20085030_ex99-1.htm",
+     "source": "Grace Therapeutics release (Form 8-K)",
+     "date": "2026-11-12"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "INCY-2026-03-06",
+   "ticker": "INCY",
+   "company": "Incyte",
+   "drug": "Zynyz (retifanlimab-dlwr), NSCLC (supplement)",
+   "application": "sBLA (number not published)",
+   "crl_date": "2026-02-27",
+   "crl_basis": "Sponsor Form 8-K (date of report; filed March 6, 2026)",
+   "status": "planned",
+   "quotes": [
+    {
+     "text": "Incyte Corporation is working closely with the FDA and Catalent Indiana to address the CRL and support a potential sBLA resubmission of Zynyz in NSCLC.",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000013/incy-20260227.htm",
+     "source": "Incyte Form 8-K",
+     "date": "2026-03-06"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "note": null
+  },
+  {
+   "slug": "PTCT-2025-08-19",
+   "ticker": "PTCT",
+   "company": "PTC Therapeutics",
+   "drug": "Vatiquinone, Friedreich ataxia",
+   "application": "NDA 220049",
+   "crl_date": "2025-08-18",
+   "status": "planned",
+   "quotes": [
+    {
+     "text": "Vatiquinone PROVE-FA study to support NDA resubmission for treatment of Friedreich's ataxia initiated in Q3 2026",
+     "url": "https://ir.ptcbio.com/news-releases/news-release-details/ptc-therapeutics-provides-corporate-update-and-reports-third-4",
+     "source": "PTC third quarter release",
+     "date": "2026-10-29"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "LNTH-2026-06-26",
+   "ticker": "LNTH",
+   "company": "Lantheus",
+   "drug": "LNTH-2501 (Ga 68 edotreotide)",
+   "application": "NDA 216900",
+   "crl_date": "2026-06-26",
+   "status": "no_timing",
+   "quotes": [
+    {
+     "text": "We are working closely with our partner and the Agency to address these facility manufacturing-related conditions",
+     "url": "https://investor.lantheus.com/news-releases/news-release-details/lantheus-receives-complete-response-letter-fda-lnth-2501-ga-68",
+     "source": "Lantheus release",
+     "date": "2026-06-26"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "VNDA-2026-12-11",
+   "ticker": "VNDA",
+   "company": "Vanda Pharmaceuticals",
+   "drug": "Imsidolimab (Quimilza), generalized pustular psoriasis",
+   "application": "BLA (number not published)",
+   "crl_date": "2026-12-11",
+   "crl_basis": "Sponsor announcement",
+   "status": "no_timing",
+   "quotes": [
+    {
+     "text": "Vanda intends to work closely with its manufacturing partner and the FDA",
+     "url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-quimilza-citing-third-party-manufacturing-issues-302964913.html",
+     "source": "Vanda release",
+     "date": "2026-12-11"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "note": null
+  },
+  {
+   "slug": "PRAX-2026-12-15",
+   "ticker": "PRAX",
+   "company": "Praxis Precision Medicines",
+   "drug": "Relutrigine (PRAX-562)",
+   "application": "NDA 221226",
+   "crl_date": "2026-12-14",
+   "status": "no_timing",
+   "quotes": [
+    {
+     "text": "intends to promptly engage with the FDA on the best path forward to resolution.",
+     "url": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
+     "source": "Praxis release",
+     "date": "2026-12-15"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "SNY-2025-12-24",
+   "ticker": "SNY",
+   "company": "Sanofi",
+   "drug": "Tolebrutinib, nrSPMS",
+   "application": "NDA 219624",
+   "crl_date": "2025-12-23",
+   "status": "no_timing",
+   "quotes": [
+    {
+     "text": "We remain committed to working with the FDA to find a path forward for tolebrutinib and ultimately serve the MS community.",
+     "url": "https://www.sanofi.com/assets/dotcom/pressreleases/2025/2025-12-24-06-00-00-3210238-en.pdf",
+     "source": "Sanofi release",
+     "date": "2025-12-24"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "SMMT-2026-11-16",
+   "ticker": "SMMT",
+   "company": "Summit Therapeutics",
+   "drug": "Ivonescimab, EGFR-mutated NSCLC",
+   "application": "BLA 761524",
+   "crl_date": "2026-11-13",
+   "status": "no_timing",
+   "quotes": [
+    {
+     "text": "we will continue through our expansive clinical development program.",
+     "url": "https://smmttx.com/news/press-releases/news-details/2026/Summit-Therapeutics-Provides-Update-Regarding-Ivonescimab-Biologics-License-Application/default.aspx",
+     "source": "Summit release",
+     "date": "2026-11-15"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "RHHBY-2025-07-18",
+   "ticker": "RHHBY",
+   "company": "Roche",
+   "drug": "Columvi (glofitamab) with GemOx, DLBCL (supplement)",
+   "application": "sBLA (number not published)",
+   "crl_date": "2025-07-18",
+   "crl_basis": "Sponsor announcement",
+   "status": "no_timing",
+   "quotes": [
+    {
+     "text": "Discussions with the FDA are ongoing to confirm the phase III SKYGLO study",
+     "url": "https://www.roche.com/investors/updates/inv-update-2025-07-18",
+     "source": "Roche investor update",
+     "date": "2025-07-18"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "note": null
+  },
+  {
+   "slug": "RGNX-2026-02-09",
+   "ticker": "RGNX",
+   "company": "REGENXBIO",
+   "drug": "RGX-121 (clemidsogene lanparvovec), MPS II",
+   "application": "BLA 125840",
+   "crl_date": "2026-02-07",
+   "status": "not_resubmitting",
+   "quotes": [
+    {
+     "text": "does not expect to resubmit the RGX-121 BLA in the near term",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526363786/rgnx-20260824.htm",
+     "source": "REGENXBIO Form 8-K",
+     "date": "2026-08-24"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "AMPH-2026-02-26",
+   "ticker": "AMPH",
+   "company": "Amphastar Pharmaceuticals",
+   "drug": "Insulin aspart biosimilar (AMP-004)",
+   "application": "BLA 761403",
+   "crl_date": "2026-02-26",
+   "status": "no_update",
+   "quotes": [
+    {
+     "text": "cannot approve this application in its present form.",
+     "url": "https://download.open.fda.gov/crl/CRL_BLA761403_20260226.pdf",
+     "source": "FDA Complete Response Letter",
+     "date": "2026-02-26"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "AMRX-2025-04-02",
+   "ticker": "AMRX",
+   "company": "Amneal Pharmaceuticals",
+   "drug": "Phenylephrine hydrochloride in sodium chloride injection",
+   "application": "NDA 218345",
+   "crl_date": "2025-04-02",
+   "status": "no_update",
+   "quotes": [
+    {
+     "text": "cannot approve this application in its present form.",
+     "url": "https://download.open.fda.gov/crl/CRL_NDA218345_20250402.pdf",
+     "source": "FDA Complete Response Letter",
+     "date": "2025-04-02"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "PFE-2025-01-17",
+   "ticker": "PFE",
+   "company": "Pfizer (Hospira)",
+   "drug": "Diazepam injection",
+   "application": "NDA 219112",
+   "crl_date": "2025-01-17",
+   "status": "no_update",
+   "quotes": [
+    {
+     "text": "cannot approve this application in its present form.",
+     "url": "https://download.open.fda.gov/crl/CRL_NDA219112_20250117.pdf",
+     "source": "FDA Complete Response Letter",
+     "date": "2025-01-17"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter",
+   "note": null
+  },
+  {
+   "slug": "REGN-2025-07-30",
+   "ticker": "REGN",
+   "company": "Regeneron",
+   "drug": "Odronextamab, follicular lymphoma",
+   "application": "BLA 761303 (Original 1)",
+   "crl_date": "2025-07-30",
+   "status": "no_update",
+   "note": "This row is the follicular lymphoma application. Regeneron's October 30, 2026 release reports a separate resubmission, odronextamab in diffuse large B-cell lymphoma, accepted with a target action date in February 2027.",
+   "quotes": [
+    {
+     "text": "On July 30, 2025, the FDA issued a Complete Response Letter (CRL) for the BLA for odronextamab",
+     "url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-reports-second-quarter-2025-financial-and-operating",
+     "source": "Regeneron second quarter 2025 release",
+     "date": "2025-08-01"
+    }
+   ],
+   "resubmitted_on": null,
+   "approved_on": null,
+   "goal": null,
+   "pdufa_page": null,
+   "later_page": null,
+   "crl_basis": "FDA letter"
+  }
+ ]
+}

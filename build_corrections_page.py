@@ -98,7 +98,8 @@ def main():
             f'sponsor filings. When a published fact turns out to be wrong, the fix is listed here with the page, what it '
             f'said, what it says now, and the record it was corrected from. {n} entries from {pretty(first)} to '
             f'{pretty(last)}, newest first, updated {stamp}. The <a href="/changelog">changelog</a> lists feature '
-            f'changes; this page lists only corrections to facts.</div>']
+            f'changes; this page lists only corrections to facts. The <a href="/verified">verification ledger</a> '
+            f'shows when each open date was last re-read against its source, and what that check found.</div>']
     red = _redirects()
     for e in ents:
         pg = e["page"]

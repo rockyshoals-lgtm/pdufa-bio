@@ -19008,7 +19008,11 @@
 "strength": "50MG/2.4ML (20.8MG/ML)"
 }
 ]
-},
+}
+],
+"openfda_total": 157,
+"complete": true,
+"tentative": [
 {
 "app": "NDA218328",
 "brand": "",
@@ -19023,8 +19027,6 @@
 "priority": "STANDARD",
 "products": []
 }
-],
-"openfda_total": 157,
-"complete": true
+]
 }
 }

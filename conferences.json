@@ -1,6 +1,6 @@
 {
  "_note": "Every row verified against the organiser's own site. Dates that an organiser has not published are absent rather than estimated: a conference calendar that guesses is worse than one with a gap. JPM 2027 is deliberately omitted, see _unannounced.",
- "_verified_on": "2026-11-08",
+ "_verified_on": "2026-12-28",
  "_unannounced": [],
  "conferences": [
   {
@@ -459,7 +459,8 @@
    "end": "2027-01-14",
    "city": "San Francisco, US",
    "focus": "Healthcare investing (company presentations)",
-   "source": "https://www.jpmorgan.com/about-us/events-conferences/health-care-conference"
+   "source": "https://www.jpmorgan.com/about-us/events-conferences/health-care-conference",
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ASCO GI",
@@ -469,6 +470,7 @@
    "city": "San Francisco, US",
    "focus": "GI oncology",
    "source": "https://www.asco.org/gi/dates-know",
+   "verified_on": "2026-12-28",
    "key_dates": [
     {
      "when": "September 22, 2026, 11:59 PM ET",
@@ -518,6 +520,7 @@
    "city": "San Diego, US",
    "focus": "Lysosomal and rare metabolic disease",
    "source": "https://worldsymposia.org/worldsymposium-program-events-lysosomal-disease/lysosomal-diseases-future-meeting-dates/",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://worldsymposia.org/worldsymposium-presenter-information/abstract-submissions/",
    "key_dates_read": "2026-11-29",
    "key_dates_page": "Abstract Submissions",
@@ -588,7 +591,7 @@
    "city": "Houston, US",
    "focus": "Stroke and cerebrovascular",
    "source": "https://professional.heart.org/en/meetings",
-   "verified_on": "2026-11-30",
+   "verified_on": "2026-12-28",
    "venue": "George R. Brown Convention Center"
   },
   {
@@ -599,6 +602,7 @@
    "city": "San Francisco, US",
    "focus": "GU oncology",
    "source": "https://www.asco.org/gu/dates-know",
+   "verified_on": "2026-12-28",
    "key_dates": [
     {
      "when": "October 13, 2026, 11:59 PM ET",
@@ -648,7 +652,7 @@
    "city": "Orlando, US",
    "focus": "Blood and marrow transplantation, cell therapy",
    "source": "https://cibmtr.org/CIBMTR/Meetings/Tandem-Meetings",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "quote": "Orlando, FL February 17-20, 2027 Pre-Meeting: February 16, 2027"
   },
   {
@@ -659,7 +663,7 @@
    "city": "New Orleans, US",
    "focus": "Allergy and immunology",
    "source": "https://annualmeeting.aaaai.org/attendee/future-dates-locations",
-   "verified_on": "2026-11-30"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ATTD",
@@ -669,7 +673,7 @@
    "city": "Paris, FR",
    "focus": "Diabetes technology",
    "source": "https://attd.kenes.com/",
-   "verified_on": "2026-11-30"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ECCO",
@@ -679,7 +683,7 @@
    "city": "Copenhagen, DK",
    "focus": "Inflammatory bowel disease",
    "source": "https://ecco-ibd.eu/ecco27",
-   "verified_on": "2026-11-30"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ADPD",
@@ -689,7 +693,7 @@
    "city": "Barcelona, ES",
    "focus": "Neurology, neurodegeneration",
    "source": "https://adpd.kenes.com/",
-   "verified_on": "2026-11-26",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://adpd.kenes.com/abstract-submission/",
    "key_dates_read": "2026-11-29",
    "key_dates_page": "Late-Breaking Abstract Submission",
@@ -752,7 +756,7 @@
    "city": "Munich, DE",
    "focus": "Oncology, lung",
    "source": "https://www.esmo.org/meeting-calendar/european-lung-cancer-congress-2027",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "quote": "Join ELCC 2027 in Munich, 17-20 March"
   },
   {
@@ -763,6 +767,7 @@
    "city": "San Francisco, US",
    "focus": "Dermatology",
    "source": "https://www.aad.org/member/meetings/events/locations",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://www.aad.org/member/meetings-education/am27/faculty/abstracts",
    "key_dates_read": "2026-11-29",
    "key_dates_page": "Abstract presentations",
@@ -837,7 +842,7 @@
    "city": "Amsterdam, NL",
    "focus": "Urology and urologic oncology",
    "source": "https://uroweb.org/education-events/42nd-annual-eau-congress",
-   "verified_on": "2026-11-30",
+   "verified_on": "2026-12-28",
    "venue": "Amsterdam RAI"
   },
   {
@@ -848,7 +853,7 @@
    "city": "Phoenix, US",
    "focus": "Oncology, gynecologic",
    "source": "https://www.sgo.org/events/annual-meeting/",
-   "verified_on": "2026-12-27"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "CROI",
@@ -858,7 +863,7 @@
    "city": "San Diego, US",
    "focus": "HIV and infectious disease",
    "source": "https://www.croiconference.org/save-the-date-croi-2027/",
-   "verified_on": "2026-11-30"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "MDA",
@@ -868,7 +873,7 @@
    "city": "Orlando, US",
    "focus": "Neuromuscular disease",
    "source": "https://mdaconference.org/",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "venue": "Rosen Shingle Creek",
    "quote": "Join us in-person or for our virtual conference, March 21-24, 2027 at the Rosen Shingle Creek in Orlando, FL."
   },
@@ -880,6 +885,7 @@
    "city": "Orlando, US",
    "focus": "Cancer research",
    "source": "https://www.aacr.org/meeting/aacr-annual-meeting-2027/",
+   "verified_on": "2026-12-28",
    "key_dates": [
     {
      "when": "September 28, 2026",
@@ -942,7 +948,7 @@
    "city": "Stockholm, SE",
    "focus": "Infectious disease",
    "source": "https://escmid.org/congress-events/escmid-global",
-   "verified_on": "2026-11-26",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://www.escmid.org/congress-events/escmid-global/",
    "key_dates_read": "2026-11-29",
    "key_dates_page": "ESCMID Global (Important Dates)",
@@ -1025,7 +1031,7 @@
    "organiser_hosts": [
     "accscientificsession.acc.org"
    ],
-   "verified_on": "2026-12-27"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "EBMT",
@@ -1035,7 +1041,7 @@
    "city": "Rotterdam, NL",
    "focus": "Blood and marrow transplantation, cell therapy",
    "source": "https://www.ebmt.org/annual-meeting/about",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "quote": "taking place in Rotterdam, the Netherlands, from 11-14 April 2027."
   },
   {
@@ -1046,6 +1052,7 @@
    "city": "Washington DC, US",
    "focus": "Neurology",
    "source": "https://www.aan.com/events/upcoming-events",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://www.aan.com/events/annual-meeting/abstracts",
    "key_dates_read": "2026-11-29",
    "key_dates_page": "Annual Meeting Abstracts",
@@ -1096,7 +1103,7 @@
    "city": "New York, US",
    "focus": "Psychiatry",
    "source": "https://psychiatry.org/Psychiatrists/Meetings",
-   "verified_on": "2026-11-26",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://www.psychiatry.org/psychiatrists/meetings/annual-meeting",
    "key_dates_read": "2026-11-29",
    "key_dates_page": "2027 Annual Meeting",
@@ -1123,7 +1130,7 @@
    "city": "San Diego, US",
    "focus": "Ophthalmology",
    "source": "https://www.arvo.org/annual-meeting/meeting-info/meeting-info",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "venue": "San Diego Convention Center",
    "quote": "For 2027, the Meeting will be hosted May 2 - 6 in San Diego, Calif."
   },
@@ -1135,6 +1142,7 @@
    "city": "Philadelphia, US",
    "focus": "Gene and cell therapy",
    "source": "https://annualmeeting.asgct.org/about/future-annual-meetings",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://annualmeeting.asgct.org/abstracts/submission-information",
    "key_dates_read": "2026-11-29",
    "key_dates_page": "Abstract Submission Information",
@@ -1211,7 +1219,7 @@
    "city": "Milan, IT",
    "focus": "Oncology, breast",
    "source": "https://www.esmo.org/meeting-calendar/esmo-breast-cancer-2027",
-   "verified_on": "2026-11-26",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://www.esmo.org/meeting-calendar/esmo-breast-cancer-2027/abstracts",
    "key_dates_read": "2026-11-29",
    "key_dates_page": "ESMO Breast Cancer 2027: Abstracts",
@@ -1258,7 +1266,7 @@
    "city": "San Francisco, US",
    "focus": "Cardiology, electrophysiology",
    "source": "https://www.hrsonline.org/event/heart-rhythm-2027/",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ATS",
@@ -1267,7 +1275,8 @@
    "end": "2027-05-19",
    "city": "New Orleans, US",
    "focus": "Pulmonary and critical care",
-   "source": "https://site.thoracic.org/conference"
+   "source": "https://site.thoracic.org/conference",
+   "verified_on": "2026-12-28"
   },
   {
    "code": "DDW",
@@ -1327,7 +1336,7 @@
    "organiser_hosts": [
     "ddw.org"
    ],
-   "verified_on": "2026-12-27"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ECO",
@@ -1337,7 +1346,7 @@
    "city": "Munich, DE",
    "focus": "Obesity",
    "source": "https://www.eco2027.org/",
-   "verified_on": "2026-12-27"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "AUA",
@@ -1347,7 +1356,7 @@
    "city": "San Diego, US",
    "focus": "Urology",
    "source": "https://www.auanet.org/AUA2027/for-exhibitors",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ERA",
@@ -1357,7 +1366,7 @@
    "city": "Rotterdam, NL",
    "focus": "Nephrology",
    "source": "https://www.era-online.org/events/rotterdam-2027/scientific-programme/",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ASCO",
@@ -1367,6 +1376,7 @@
    "city": "Chicago, US",
    "focus": "Oncology",
    "source": "https://www.asco.org/annual-meeting",
+   "verified_on": "2026-12-28",
    "key_dates": [
     {
      "when": "November 4, 2026",
@@ -1428,7 +1438,7 @@
    "city": "Toronto, CA",
    "focus": "Endocrinology",
    "source": "https://endocrine.org/meetings-and-events/endo-future-meetings",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "SNMMI",
@@ -1438,7 +1448,7 @@
    "city": "Washington DC, US",
    "focus": "Nuclear medicine and radiopharmaceuticals",
    "source": "https://snmmi.org/AM",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "quote": "Washington, D.C., from June 5-8, 2027"
   },
   {
@@ -1449,7 +1459,7 @@
    "city": "Berlin, DE",
    "focus": "Rheumatology",
    "source": "https://congress.eular.org/about",
-   "verified_on": "2026-11-26",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://congress.eular.org/about",
    "key_dates_read": "2026-11-29",
    "key_dates_page": "About EULAR Congress (key dates)",
@@ -1512,6 +1522,7 @@
    "city": "Barcelona, ES",
    "focus": "Haematology",
    "source": "https://ehaweb.org/connect-network/eha2027-congress",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://ehaweb.org/connect-network/eha2027-congress/eha2027-abstract-submission",
    "key_dates_read": "2026-11-28",
    "key_dates_page": "EHA2027 abstract submission",
@@ -1582,7 +1593,7 @@
    "city": "Gothenburg, SE",
    "focus": "Neurology",
    "source": "https://ean.org/meet/congresses/future-congresses",
-   "verified_on": "2026-11-26",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://www.ean.org/congress2027/abstracts/public-submission-instructions",
    "key_dates_read": "2026-11-29",
    "key_dates_page": "Public Submission Instructions",
@@ -1647,6 +1658,7 @@
    "city": "London, UK",
    "focus": "Hepatology",
    "source": "https://www.easlcongress.eu/",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://www.easlcongress.eu/abstracts/",
    "key_dates_read": "2026-11-29",
    "key_dates_page": "Abstract submission",
@@ -1715,6 +1727,7 @@
    "city": "Washington DC, US",
    "focus": "Diabetes",
    "source": "https://professional.diabetes.org/scientific-sessions",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://professional.diabetes.org/scientific-sessions/abstracts",
    "key_dates_read": "2026-11-28",
    "key_dates_page": "Abstracts",
@@ -1783,7 +1796,7 @@
    "city": "Vancouver, CA",
    "focus": "Haematology, thrombosis",
    "source": "https://www.isth.org/page/FutureMeetings",
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "AAIC",
@@ -1793,7 +1806,7 @@
    "city": "Chicago, US",
    "focus": "Neurology, Alzheimer's disease",
    "source": "https://aaic.alz.org/",
-   "verified_on": "2026-11-26",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://aaic.alz.org/abstracts/overview.asp",
    "key_dates_read": "2026-11-29",
    "key_dates_page": "Abstract Submission Overview",
@@ -1858,7 +1871,7 @@
    "city": "Milan, IT",
    "focus": "Cardiology",
    "source": "https://www.escardio.org/events/congresses/esc-congress/future-destinations/",
-   "verified_on": "2026-11-26",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://www.escardio.org/events/congresses/esc-congress/",
    "key_dates_read": "2026-11-29",
    "key_dates_page": "ESC Congress 2027",
@@ -1898,7 +1911,7 @@
    "focus": "Oncology - Pancreatic",
    "source": "https://www.aacr.org/meeting/aacr-conference-on-pancreatic-cancer-2027/",
    "venue": "Westin Copley Place",
-   "verified_on": "2026-12-01"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ERS",
@@ -1908,7 +1921,7 @@
    "city": "Milan, IT",
    "focus": "Respiratory",
    "source": "https://www.ersnet.org/congress-and-events/congress",
-   "verified_on": "2026-11-26",
+   "verified_on": "2026-12-28",
    "key_dates_source": "https://www.ersnet.org/congress-and-events/congress/abstract-and-clinical-case-submission/",
    "key_dates_read": "2026-11-29",
    "key_dates_page": "Abstract and clinical case submission",
@@ -1983,7 +1996,7 @@
    "city": "Denver, US",
    "focus": "Oncology, lung",
    "source": "https://www.iaslc.org/node/38412",
-   "verified_on": "2026-11-30"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ESMO",
@@ -1994,7 +2007,7 @@
    "focus": "Oncology",
    "source": "https://www.esmo.org/meeting-calendar/esmo-congress-2027",
    "venue": "Fira Barcelona Gran Via",
-   "verified_on": "2026-12-01"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ASTRO",
@@ -2004,7 +2017,7 @@
    "city": "Chicago, US",
    "focus": "Radiation oncology",
    "source": "https://www.astro.org/news-and-publications/astrogram/2026/astrogram_101426",
-   "verified_on": "2026-11-30"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "EASD",
@@ -2014,7 +2027,7 @@
    "city": "Budapest, HU",
    "focus": "Diabetes and metabolic",
    "source": "https://www.easd.org/annual-meeting/easd-2027/",
-   "verified_on": "2026-11-30",
+   "verified_on": "2026-12-28",
    "venue": "HUNGEXPO Budapest Congress and Exhibition Centre"
   },
   {
@@ -2025,7 +2038,7 @@
    "city": "Helsinki, FI",
    "focus": "Neuromuscular, including DMD and SMA",
    "source": "https://www.worldmusclesociety.org/m/events/view/wms-32-helsinki-finland-28-september-2-october-2027",
-   "verified_on": "2026-12-01"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ECTRIMS",
@@ -2035,7 +2048,7 @@
    "city": "Vienna, AT",
    "focus": "Multiple sclerosis",
    "source": "https://ectrims.eu/events-ectrims-congress",
-   "verified_on": "2026-12-01"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "IDWeek",
@@ -2045,7 +2058,7 @@
    "city": "Boston, US",
    "focus": "Infectious disease",
    "source": "https://www.idweek.org/",
-   "verified_on": "2026-11-30"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ASBMR",
@@ -2056,7 +2069,7 @@
    "focus": "Bone and mineral",
    "source": "https://www.asbmr.org/Annual-Meeting/Future-Meetings",
    "venue": "Metro Toronto Convention Centre",
-   "verified_on": "2026-12-01"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ENA",
@@ -2067,7 +2080,7 @@
    "focus": "Early-phase oncology",
    "source": "https://www.aacr.org/meeting/aacr-nci-eortc-international-conference-molecular-targets-and-cancer-therapeutics/",
    "venue": "Sheraton Grand Chicago Riverwalk",
-   "verified_on": "2026-12-01"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ASN",
@@ -2077,7 +2090,7 @@
    "city": "San Diego, US",
    "focus": "Nephrology",
    "source": "https://www.asn-online.org/education/kidneyweek/archives/future.aspx",
-   "verified_on": "2026-11-30",
+   "verified_on": "2026-12-28",
    "venue": "San Diego Convention Center"
   },
   {
@@ -2088,7 +2101,7 @@
    "city": "San Francisco, US",
    "focus": "Rheumatology",
    "source": "https://rheumatology.org/annual-meeting-hotels",
-   "verified_on": "2026-11-30"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "SITC",
@@ -2098,7 +2111,7 @@
    "city": "National Harbor, US",
    "focus": "Cancer immunotherapy",
    "source": "https://www.sitcancer.org/2027/home",
-   "verified_on": "2026-11-30",
+   "verified_on": "2026-12-28",
    "venue": "Gaylord National Resort & Convention Center"
   },
   {
@@ -2109,7 +2122,7 @@
    "city": "Boston, US",
    "focus": "Cardiovascular",
    "source": "https://professional.heart.org/en/meetings",
-   "verified_on": "2026-11-30"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ObesityWeek",
@@ -2120,7 +2133,7 @@
    "focus": "Obesity and metabolic",
    "source": "https://obesityweek.org",
    "venue": "Orange County Convention Center",
-   "verified_on": "2026-12-01"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ACAAI",
@@ -2130,7 +2143,7 @@
    "city": "Nashville, US",
    "focus": "Allergy and immunology",
    "source": "https://annualmeeting.acaai.org/2026/future_meeting_dates.cfm",
-   "verified_on": "2026-12-01"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "AAO",
@@ -2140,7 +2153,7 @@
    "city": "Las Vegas, US",
    "focus": "Ophthalmology and ocular gene therapy",
    "source": "https://www.aao.org/annual-meeting/past-and-future-meetings",
-   "verified_on": "2026-11-30",
+   "verified_on": "2026-12-28",
    "venue": "Venetian Expo & Hotel"
   },
   {
@@ -2151,7 +2164,7 @@
    "city": "Philadelphia, US",
    "focus": "Hepatology",
    "source": "https://www.aasld.org/liver-meetingr-2026-draws-highest-registration-total-2019-features-new-research-mash-hepatitis-b",
-   "verified_on": "2026-12-06"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "SNO",
@@ -2161,7 +2174,7 @@
    "city": "Phoenix, US",
    "focus": "Neuro-oncology",
    "source": "https://www.soc-neuro-onc.org/meetings-education/sno-conferences",
-   "verified_on": "2026-12-01"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "AES",
@@ -2171,7 +2184,7 @@
    "city": "Baltimore, US",
    "focus": "Epilepsy",
    "source": "https://aesnet.org/AES-annual-meeting/general-information/future-meetings",
-   "verified_on": "2026-11-30"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ESMO Asia",
@@ -2182,7 +2195,7 @@
    "focus": "Oncology, Asia-Pacific",
    "source": "https://www.esmo.org/meeting-calendar/esmo-asia-congress-2027",
    "venue": "Suntec Singapore Convention & Exhibition Centre",
-   "verified_on": "2026-12-01"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "ASH",
@@ -2192,7 +2205,7 @@
    "city": "San Diego, US",
    "focus": "Haematology",
    "source": "https://www.hematology.org/meetings/annual-meeting",
-   "verified_on": "2026-12-25",
+   "verified_on": "2026-12-28",
    "quote": "The 69th ASH Annual Meeting and Exposition will be held December 4-7, 2027, in San Diego, California."
   },
   {
@@ -2203,7 +2216,7 @@
    "city": "Barcelona, ES",
    "focus": "Alzheimer's disease",
    "source": "https://www.ctad-alzheimer.com/",
-   "verified_on": "2026-11-30"
+   "verified_on": "2026-12-28"
   },
   {
    "code": "SABCS",
@@ -2213,7 +2226,7 @@
    "city": "San Antonio, US",
    "focus": "Breast cancer",
    "source": "https://sabcs.org/media/future-symposia/",
-   "verified_on": "2026-11-30"
+   "verified_on": "2026-12-28"
   }
  ]
 }

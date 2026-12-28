@@ -205,6 +205,12 @@ CASES = [
      {"publishedDate": "2025-08-13 16:15:00", "title": "Alvotech Reports Results for the First Six Months of 2025 and "
       "Provides a Business Update", "text": "Alvotech (NASDAQ: ALVO)", "url": "u-alvo-6r"},
      {"kind": "results", "period_key": "2025H1"}),
+    # real, 2026-12-28 (red team of PR 1007): Mesoblast (June fiscal year) titles its half-year releases "Half-Year
+    # Ended December 31, 2023"; the 'year ended <date>' rule had read that as a full year
+    ("MESO", "Mesoblast Limited",
+     {"publishedDate": "2024-02-28 17:57:00", "title": "Mesoblast Reports Financial Results and Operational Update for "
+      "Half-Year Ended December 31, 2023", "text": "Mesoblast Limited (Nasdaq:MESO)", "url": "u-meso-h2"},
+     {"kind": "results", "period_key": "2023H2"}),
     # real, 2026-11-29: Capricor moved its results day inside a release about an FDA meeting (its text, as FMP carried
     # it, opens with the move); the August 13 day it had announced showed as passed with no results
     ("CAPR", "Capricor Therapeutics Inc.",
