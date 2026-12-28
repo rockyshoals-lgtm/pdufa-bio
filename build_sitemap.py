@@ -372,7 +372,8 @@ def meta(url_path):
                            ("/ticker/", ("weekly", "0.5")),
                            ("/research", ("weekly", "0.8")),
                            ("/conference", ("weekly", "0.6")),
-                           ("/condition/", ("weekly", "0.6"))):
+                           ("/condition/", ("weekly", "0.6")),
+                           ("/verified", ("daily", "0.6"))):          # 2026-12-28: re-check ledger, rebuilt daily
         if url_path.startswith(pref):
             return cf, pr
     return "monthly", "0.5"

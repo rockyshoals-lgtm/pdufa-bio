@@ -474,6 +474,14 @@ jobs:
       - name: "/corrections from _corrections.json (append-only public record)"
         run: python build_corrections_page.py
 
+      # 2026-12-28 (OMW moat item 4): /verified, every open PDUFA goal date and guided readout with the day it was last
+      # re-read against its source, the result and the source link, from _date_checks.json (verdict, day and link only;
+      # never a note or a sweep reason). Here, before the normalisers and the sitemap, so the page gets the site's nav
+      # and footer and is listed; the --refresh step after the date re-checks below redraws its numbers from the day's
+      # checks. Also links it from /coverage and /methodology. tests/test_verification_ledger.py.
+      - name: "/verified: verification ledger of open dates (from _date_checks.json)"
+        run: python build_verification_ledger.py || echo "::warning::/verified not rebuilt this run; tests/test_verification_ledger.py checks it"
+
       # Audit 09-02c item 3: we hold 458 FDA CRLs and cited zero. Each CRL decision page
       # now links the FDA-hosted letter PDF when date (letter <= page date <= +4d) and
       # company both match -- a wrong primary source is worse than none, so ambiguity skips.
@@ -1572,6 +1580,11 @@ jobs:
           timeout 23m python -u recheck_upcoming_dates.py --sweep $LATE > sweep.txt 2>&1 || echo "*** WEEKLY SWEEP NEEDS A HUMAN - the sweep exited with an error or ran out of time (above) ***" >> sweep.txt
           grep -q "confirmed automatically" sweep.txt || echo "*** WEEKLY SWEEP NEEDS A HUMAN - the sweep did not finish its report ***" >> sweep.txt
           cat sweep.txt
+
+      # 2026-12-28: /verified again, now with the re-checks the two steps above wrote. --refresh rewrites only the page's
+      # marked block, its description and its CSV, so the nav, footer and other passes applied earlier in the run stay.
+      - name: "/verified: redraw from today's date re-checks"
+        run: python build_verification_ledger.py --refresh || echo "::warning::/verified not refreshed after the re-checks"
 
       # 2026-12-06: the publish gate (tests/test_pdufa_publish_gate.py) requires each open PDUFA row's
       # application-type and filed-indication quotes; this re-reads their pages and says if a quote is gone.

@@ -38,7 +38,7 @@ LABELS = {
     "conferences": "Conferences", "adcomm": "Advisory Committees", "screener": "Screener",
     "research": "Research", "developers": "API", "sls": "SLS Tracker", "learn": "Learn",
     "runup-by-year": "Run-up by Year", "condition": "Conditions", "about": "About",
-    "corrections": "Corrections", "methodology": "Methodology", "account": "Account",
+    "corrections": "Corrections", "methodology": "Methodology", "account": "Account", "verified": "Verification ledger",
     "pricing": "Pricing", "search": "Search", "login": "Sign in", "crl": "Complete Response Letters",
 }
 # Path segments that map to a real hub page get a link. A segment with no page of its own either
