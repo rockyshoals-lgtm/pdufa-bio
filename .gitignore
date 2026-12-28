@@ -132,6 +132,8 @@ _blocked.json
 !pdufa_site_src/research/fda-decision-timing/since-2024/*.csv
 # 2026-12-28: the verification ledger download (/verified)
 !pdufa_site_src/verified/*.csv
+# 2026-12-28: the CRL signing-times counts (/research/fda-letter-signing-times)
+!pdufa_site_src/research/fda-letter-signing-times/data/*.csv
 # 2026-12-20: two more built-and-linked downloads that *.csv kept out of git, so both 404 live
 # (tests/test_no_dead_internal_links.py fails on a fresh checkout for exactly these two)
 !pdufa_site_src/adcomm/votes/adcomm-votes.csv

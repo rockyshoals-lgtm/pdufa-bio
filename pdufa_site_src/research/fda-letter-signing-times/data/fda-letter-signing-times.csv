@@ -1,0 +1,63 @@
+table,group,letters,of_letters,share_pct,time_zone,corpus_snapshot,license
+hour_of_day,2:00 to 2:59 AM,1,326,0.3,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,6:00 to 6:59 AM,2,326,0.6,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,7:00 to 7:59 AM,4,326,1.2,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,8:00 to 8:59 AM,18,326,5.5,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,9:00 to 9:59 AM,22,326,6.7,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,10:00 to 10:59 AM,25,326,7.7,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,11:00 to 11:59 AM,32,326,9.8,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,12:00 to 12:59 PM,33,326,10.1,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,1:00 to 1:59 PM,37,326,11.3,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,2:00 to 2:59 PM,37,326,11.3,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,3:00 to 3:59 PM,30,326,9.2,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,4:00 to 4:59 PM,40,326,12.3,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,5:00 to 5:59 PM,25,326,7.7,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,6:00 to 6:59 PM,7,326,2.1,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,7:00 to 7:59 PM,5,326,1.5,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,8:00 to 8:59 PM,2,326,0.6,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,9:00 to 9:59 PM,2,326,0.6,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+hour_of_day,10:00 to 10:59 PM,4,326,1.2,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+weekday,Monday,45,326,13.8,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+weekday,Tuesday,51,326,15.6,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+weekday,Wednesday,51,326,15.6,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+weekday,Thursday,68,326,20.9,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+weekday,Friday,109,326,33.4,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+weekday,Saturday,2,326,0.6,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+weekday,Sunday,0,326,0.0,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+summary,signed at or after 4:00 PM,85,326,26.1,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+summary,signed at or after 5:00 PM,45,326,13.8,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+summary,signed before 12:00 PM,104,326,31.9,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+summary,signed on a Friday,109,326,33.4,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+summary,signed on a Saturday or Sunday,2,326,0.6,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+summary,two or more signatures,4,326,1.2,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_letters,2019,35,326,10.7,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_at_or_after_4pm,2019,10,35,28.6,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_friday,2019,8,35,22.9,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_letters,2020,35,326,10.7,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_at_or_after_4pm,2020,13,35,37.1,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_friday,2020,16,35,45.7,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_letters,2021,45,326,13.8,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_at_or_after_4pm,2021,14,45,31.1,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_friday,2021,21,45,46.7,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_letters,2022,24,326,7.4,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_at_or_after_4pm,2022,7,24,29.2,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_friday,2022,7,24,29.2,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_letters,2023,28,326,8.6,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_at_or_after_4pm,2023,6,28,21.4,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_friday,2023,12,28,42.9,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_letters,2024,65,326,19.9,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_at_or_after_4pm,2024,17,65,26.2,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_friday,2024,22,65,33.8,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_letters,2025,56,326,17.2,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_at_or_after_4pm,2025,16,56,28.6,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_friday,2025,12,56,21.4,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_letters,2026,38,326,11.7,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_at_or_after_4pm,2026,2,38,5.3,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+year_friday,2026,11,38,28.9,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+not_counted,no stamp time: signature page prints the date only (older format),113,457,24.7,,2026-12-18,CC BY 4.0 https://pdufa.bio
+not_counted,no stamp time: no electronic signature page in the text (CBER letters),15,457,3.3,,2026-12-18,CC BY 4.0 https://pdufa.bio
+not_counted,no stamp time: no electronic signature page in the text (other letters),0,457,0.0,,2026-12-18,CC BY 4.0 https://pdufa.bio
+not_counted,no stamp time: record has no text,0,457,0.0,,2026-12-18,CC BY 4.0 https://pdufa.bio
+not_counted,left out: corrected or reissued letter,2,457,0.4,,2026-12-18,CC BY 4.0 https://pdufa.bio
+not_counted,left out: stamp reads exactly 12:00:00 AM,1,457,0.2,,2026-12-18,CC BY 4.0 https://pdufa.bio
+not_counted,left out: stamp dated other than the letter,0,457,0.0,,2026-12-18,CC BY 4.0 https://pdufa.bio
