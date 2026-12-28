@@ -5,7 +5,7 @@
 "median_min": 5.0,
 "n": 3177
 },
-"fetched": "2026-12-26T06:05:18Z",
+"fetched": "2026-12-28T00:59:03Z",
 "rules_6k": 7,
 "rules_8k": 3,
 "rules_version": 4,
@@ -74519,6 +74519,10 @@
 "url": "https://www.sec.gov/Archives/edgar/data/1773427/000177342725000008/0001773427-25-000008-index.htm"
 }
 }
+},
+"SXTP": {
+"cik": 1946563,
+"filings": {}
 },
 "SYRE": {
 "cik": 1636282,

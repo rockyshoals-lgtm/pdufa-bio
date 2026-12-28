@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-28T00:28:46Z",
+"fetched": "2026-12-28T00:56:38Z",
 "from": "2024-01-01",
 "parser_version": 9,
 "tickers": {
@@ -51619,6 +51619,104 @@
 "stem": "SpringWorks",
 "title": "SpringWorks Therapeutics Reports Fourth Quarter and Full Year 2024 Financial Results and Highlights Recent Business Updates",
 "url": "https://www.globenewswire.com/news-release/2025/02/20/3029422/0/en/SpringWorks-Therapeutics-Reports-Fourth-Quarter-and-Full-Year-2024-Financial-Results-and-Highlights-Recent-Business-Updates.html"
+}
+],
+"tracked": true
+},
+"SXTP": {
+"backfilled": "2026-12-28",
+"name": "60 Degrees Pharmaceuticals",
+"read": "2026-12-28",
+"releases": [
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-15 13:45",
+"site": "globenewswire.com",
+"stem": "60 Degrees",
+"title": "60 Degrees Pharmaceuticals Announces First Quarter 2024 Results",
+"url": "https://www.globenewswire.com/news-release/2024/05/15/2882774/0/en/60-Degrees-Pharmaceuticals-Announces-First-Quarter-2024-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-14 11:01",
+"site": "globenewswire.com",
+"stem": "60 Degrees",
+"title": "60 Degrees Pharmaceuticals Announces Second Quarter 2024 Results",
+"url": "https://www.globenewswire.com/news-release/2024/08/14/2930260/0/en/60-Degrees-Pharmaceuticals-Announces-Second-Quarter-2024-Results.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-14 14:31",
+"site": "globenewswire.com",
+"stem": "60 Degrees",
+"title": "60 Degrees Pharmaceuticals Announces Third Quarter 2024 Results",
+"url": "https://www.globenewswire.com/news-release/2024/11/14/2981529/0/en/60-Degrees-Pharmaceuticals-Announces-Third-Quarter-2024-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-15 16:31",
+"site": "globenewswire.com",
+"stem": "60 Degrees",
+"title": "60 Degrees Pharmaceuticals Announces First Quarter 2025 Results",
+"url": "https://www.globenewswire.com/news-release/2025/05/15/3082702/0/en/60-Degrees-Pharmaceuticals-Announces-First-Quarter-2025-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-13 16:14",
+"site": "globenewswire.com",
+"stem": "60 Degrees",
+"title": "60 Degrees Pharmaceuticals Announces Second Quarter 2025 Results",
+"url": "https://www.globenewswire.com/news-release/2025/08/13/3132999/0/en/60-Degrees-Pharmaceuticals-Announces-Second-Quarter-2025-Results.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-13 13:51",
+"site": "globenewswire.com",
+"stem": "60 Degrees",
+"title": "60 Degrees Pharmaceuticals Announces Third Quarter 2025 Results",
+"url": "https://www.globenewswire.com/news-release/2025/11/13/3187746/0/en/60-Degrees-Pharmaceuticals-Announces-Third-Quarter-2025-Results.html"
+},
+{
+"kind": "results",
+"period": "2025 Annual",
+"period_key": "2025FY",
+"published_et": "2026-03-31 07:01",
+"site": "globenewswire.com",
+"stem": "60 Degrees",
+"title": "60 Degrees Pharmaceuticals Announces 2025 Annual Results",
+"url": "https://www.globenewswire.com/news-release/2026/03/31/3265329/0/en/60-Degrees-Pharmaceuticals-Announces-2025-Annual-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-15 08:42",
+"site": "globenewswire.com",
+"stem": "60 Degrees",
+"title": "60 Degrees Pharmaceuticals Announces First Quarter 2026 Results",
+"url": "https://www.globenewswire.com/news-release/2026/05/15/3295850/0/en/60-Degrees-Pharmaceuticals-Announces-First-Quarter-2026-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-14 15:47",
+"site": "globenewswire.com",
+"stem": "60 Degrees",
+"title": "60 Degrees Pharmaceuticals Announces Second Quarter 2026 Results",
+"url": "https://www.globenewswire.com/news-release/2026/08/14/3345584/0/en/60-degrees-pharmaceuticals-announces-second-quarter-2026-results.html"
 }
 ],
 "tracked": true

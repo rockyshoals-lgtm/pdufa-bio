@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 969,
-"last_sha": "bfbdced14a1241e408a218c1fb224afdbee92110",
-"last_ts": "2026-12-27 19:22 ET",
+"versions": 970,
+"last_sha": "e3abde63be9f15fccaf11c33b36c30282b95d210",
+"last_ts": "2026-12-27 19:47 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -50742,6 +50742,102 @@
 "name": "tafenoquine study in hospitalized babesiosis (randomized, placebo-controlled): primary and secondary endpoint results",
 "st_was": "",
 "st_now": "Guided"
+},
+{
+"sha": "e3abde63be9f15fccaf11c33b36c30282b95d210",
+"ts": "2026-12-27 19:47 ET",
+"id": "conf_arvo_2027-05-02",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "ARVO",
+"name": "Association for Research in Vision and Ophthalmology Annual Meeting",
+"st_was": "",
+"st_now": "Scheduled"
+},
+{
+"sha": "e3abde63be9f15fccaf11c33b36c30282b95d210",
+"ts": "2026-12-27 19:47 ET",
+"id": "conf_ebmt_2027-04-11",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "EBMT",
+"name": "EBMT Annual Meeting",
+"st_was": "",
+"st_now": "Scheduled"
+},
+{
+"sha": "e3abde63be9f15fccaf11c33b36c30282b95d210",
+"ts": "2026-12-27 19:47 ET",
+"id": "conf_eco_2027-05-18",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "ECO",
+"name": "European Congress on Obesity",
+"st_was": "",
+"st_now": "Scheduled"
+},
+{
+"sha": "e3abde63be9f15fccaf11c33b36c30282b95d210",
+"ts": "2026-12-27 19:47 ET",
+"id": "conf_elcc_2027-03-17",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "ELCC",
+"name": "European Lung Cancer Congress",
+"st_was": "",
+"st_now": "Scheduled"
+},
+{
+"sha": "e3abde63be9f15fccaf11c33b36c30282b95d210",
+"ts": "2026-12-27 19:47 ET",
+"id": "conf_mda_2027-03-21",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "MDA",
+"name": "MDA Clinical and Scientific Conference",
+"st_was": "",
+"st_now": "Scheduled"
+},
+{
+"sha": "e3abde63be9f15fccaf11c33b36c30282b95d210",
+"ts": "2026-12-27 19:47 ET",
+"id": "conf_sgo_2027-03-19",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "SGO",
+"name": "SGO Annual Meeting on Gynecologic Cancer",
+"st_was": "",
+"st_now": "Scheduled"
+},
+{
+"sha": "e3abde63be9f15fccaf11c33b36c30282b95d210",
+"ts": "2026-12-27 19:47 ET",
+"id": "conf_snmmi_2027-06-05",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "SNMMI",
+"name": "Society of Nuclear Medicine and Molecular Imaging Annual Meeting",
+"st_was": "",
+"st_now": "Scheduled"
+},
+{
+"sha": "e3abde63be9f15fccaf11c33b36c30282b95d210",
+"ts": "2026-12-27 19:47 ET",
+"id": "conf_tandem_2027-02-17",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "Tandem",
+"name": "Tandem Meetings of ASTCT and CIBMTR",
+"st_was": "",
+"st_now": "Scheduled"
 }
 ]
 }

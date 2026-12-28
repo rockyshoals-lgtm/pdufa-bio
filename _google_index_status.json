@@ -317,6 +317,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/conference/ARVO": {
+"checked": "2026-12-27",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/conference/ASBMR": {
 "checked": "2026-12-24",
 "crawled": null,
@@ -425,10 +431,22 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/conference/EBMT": {
+"checked": "2026-12-27",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/conference/ECCO": {
 "checked": "2026-12-24",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/conference/ECO": {
+"checked": "2026-12-27",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/conference/ECTRIMS": {
@@ -442,6 +460,12 @@
 "crawled": "2026-11-29",
 "state": "Submitted and indexed",
 "verdict": "PASS"
+},
+"/conference/ELCC": {
+"checked": "2026-12-27",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
 },
 "/conference/ENA": {
 "checked": "2026-12-23",
@@ -539,6 +563,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/conference/MDA": {
+"checked": "2026-12-27",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/conference/ObesityWeek": {
 "checked": "2026-12-23",
 "crawled": null,
@@ -551,14 +581,32 @@
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
+"/conference/SGO": {
+"checked": "2026-12-27",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/conference/SITC": {
 "checked": "2026-12-23",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/conference/SNMMI": {
+"checked": "2026-12-27",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/conference/SNO": {
 "checked": "2026-12-23",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/conference/Tandem": {
+"checked": "2026-12-27",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -5201,6 +5249,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/balcinrenone-dapagliflozin": {
+"checked": "2026-12-27",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/balstilimab": {
 "checked": "2026-12-24",
 "crawled": null,
@@ -5209,6 +5263,12 @@
 },
 "/drug/barzolvolimab": {
 "checked": "2026-12-23",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/baxdrostat-dapagliflozin": {
+"checked": "2026-12-27",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
@@ -8591,6 +8651,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/petosemtamab": {
+"checked": "2026-12-27",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/pevifoscorvir-sodium": {
 "checked": "2026-12-21",
 "crawled": null,
@@ -9601,6 +9667,12 @@
 },
 "/drug/tafasitamab": {
 "checked": "2026-12-26",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/tafenoquine": {
+"checked": "2026-12-27",
 "crawled": null,
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"

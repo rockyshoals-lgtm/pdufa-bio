@@ -4227,3 +4227,11 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-27 19:22 ET,bfbdced14a1241e408a218c1fb224afdbee92110,readout_gmab_2027-03-31-liger-hn2,GMAB,petosemtamab Phase 3 LiGeR-HN2 topline (head and neck cancer),row,,entered,,Guided
 2026-12-27 19:22 ET,bfbdced14a1241e408a218c1fb224afdbee92110,readout_nbtx_2027-01-23-asco-gi,NBTX,"NBTXR3 Phase 1 pancreatic cancer capecitabine cohort (JNJ-1900), updated data at 2027 ASCO GI",row,,entered,,Guided
 2026-12-27 19:22 ET,bfbdced14a1241e408a218c1fb224afdbee92110,readout_sxtp_2027-01-31-babesiosis,SXTP,"tafenoquine study in hospitalized babesiosis (randomized, placebo-controlled): primary and secondary endpoint results",row,,entered,,Guided
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_arvo_2027-05-02,ARVO,Association for Research in Vision and Ophthalmology Annual Meeting,row,,entered,,Scheduled
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_ebmt_2027-04-11,EBMT,EBMT Annual Meeting,row,,entered,,Scheduled
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_eco_2027-05-18,ECO,European Congress on Obesity,row,,entered,,Scheduled
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_elcc_2027-03-17,ELCC,European Lung Cancer Congress,row,,entered,,Scheduled
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_mda_2027-03-21,MDA,MDA Clinical and Scientific Conference,row,,entered,,Scheduled
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_sgo_2027-03-19,SGO,SGO Annual Meeting on Gynecologic Cancer,row,,entered,,Scheduled
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_snmmi_2027-06-05,SNMMI,Society of Nuclear Medicine and Molecular Imaging Annual Meeting,row,,entered,,Scheduled
+2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_tandem_2027-02-17,Tandem,Tandem Meetings of ASTCT and CIBMTR,row,,entered,,Scheduled
