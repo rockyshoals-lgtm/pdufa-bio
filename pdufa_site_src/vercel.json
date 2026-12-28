@@ -4704,6 +4704,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/tirabrutinib",
+   "destination": "/drug/velexbru",
+   "permanent": true
+  },
+  {
    "source": "/drug/treprostinil",
    "destination": "/drug/yutrepia",
    "permanent": true

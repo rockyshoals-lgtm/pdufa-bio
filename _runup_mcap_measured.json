@@ -13578,6 +13578,20 @@
   "status": "unmeasured",
   "tier": null
  },
+ "OPHLY|2026-12-03": {
+  "accession": null,
+  "classes": null,
+  "eve_date": "2026-12-02",
+  "eve_price": 5.52,
+  "form": null,
+  "mcap": null,
+  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
  "OPK|2022-01-21": {
   "accession": "0000944809-21-000058",
   "cik": 944809,

@@ -4235,3 +4235,4 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_sgo_2027-03-19,SGO,SGO Annual Meeting on Gynecologic Cancer,row,,entered,,Scheduled
 2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_snmmi_2027-06-05,SNMMI,Society of Nuclear Medicine and Molecular Imaging Annual Meeting,row,,entered,,Scheduled
 2026-12-27 19:47 ET,e3abde63be9f15fccaf11c33b36c30282b95d210,conf_tandem_2027-02-17,Tandem,Tandem Meetings of ASTCT and CIBMTR,row,,entered,,Scheduled
+2026-12-27 23:10 ET,1c06f9a1bec03a68fbc9554fe2d4f94e94929584,pdufa_ophly_2026-12-18,OPHLY,"VELEXBRU (tirabrutinib) - primary central nervous system lymphoma (NDA, accelerated approval)",row,,entered,,Decided

@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OPHLY catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Ono Pharmaceutical Co.\, L
+ td. (OPHLY): FDA PDUFA goal dates and their outcomes\, readouts\, conferen
+ ce presentations and advisory committees. Refreshed daily. All-day on the 
+ US Eastern date\; an entry spanning a month or quarter is known only to th
+ at window. Each entry links its source. Facts only\, not investment advice
+ . https://www.pdufa.bio/ticker/OPHLY
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdufa-ff9b0c815f5ba7cdd2ce@pdufa.bio
+DTSTAMP:20261228T015124Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:OPHLY FDA decision (Approved): VELEXBRU (tirabrutinib) - primary ce
+ ntral nervous system lymphoma (NDA\, accelerated approval)
+DESCRIPTION:VELEXBRU (tirabrutinib) - primary central nervous system lympho
+ ma (NDA\, accelerated approval)\, Ono Pharmaceutical Co.\, Ltd. (OPHLY).\n
+ FDA decision: Approved. The FDA acted on December 3\, 2026. The PDUFA goal
+  date was December 18\, 2026.\nSource for the decision: https://www.access
+ data.fda.gov/drugsatfda_docs/appletter/2026/219758Orig1s000ltr.pdf\nApplic
+ ation: NDA. Filed for: Relapsed or refractory primary central nervous syst
+ em lymphoma (R/R PCNSL).\nSource for the date: https://www.businesswire.co
+ m/news/home/20260217277627/en/Deciphera-Pharmaceuticals-Announces-U.S.-Foo
+ d-and-Drug-Administration-Acceptance-for-Filing-of-New-Drug-Application-fo
+ r-Tirabrutinib-in-Patients-with-Relapsed-or-Refractory-PCNSL\npdufa.bio: h
+ ttps://www.pdufa.bio/fda-decision/OPHLY-2026-12-03\nAll-day\, on the US Ea
+ stern date. Facts only\, not investment advice.
+LAST-MODIFIED:20261228T015124Z
+URL:https://www.pdufa.bio/fda-decision/OPHLY-2026-12-03
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

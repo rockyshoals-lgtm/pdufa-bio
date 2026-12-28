@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 970,
-"last_sha": "e3abde63be9f15fccaf11c33b36c30282b95d210",
-"last_ts": "2026-12-27 19:47 ET",
+"versions": 972,
+"last_sha": "1c06f9a1bec03a68fbc9554fe2d4f94e94929584",
+"last_ts": "2026-12-27 23:10 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -50838,6 +50838,18 @@
 "name": "Tandem Meetings of ASTCT and CIBMTR",
 "st_was": "",
 "st_now": "Scheduled"
+},
+{
+"sha": "1c06f9a1bec03a68fbc9554fe2d4f94e94929584",
+"ts": "2026-12-27 23:10 ET",
+"id": "pdufa_ophly_2026-12-18",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "OPHLY",
+"name": "VELEXBRU (tirabrutinib) - primary central nervous system lymphoma (NDA, accelerated approval)",
+"st_was": "",
+"st_now": "Decided"
 }
 ]
 }

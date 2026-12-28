@@ -1731,6 +1731,12 @@ export default {
    "st": "Decided",
    "url": "/fda-decision/NVS-2026-12-15"
   },
+  "pdufa_ophly_2026-12-18": {
+   "dcd": "2026-12-03",
+   "oc": "Approved",
+   "st": "Decided",
+   "url": "/fda-decision/OPHLY-2026-12-03"
+  },
   "pdufa_orgo_2027-04-24": {
    "dcd": "",
    "oc": "",

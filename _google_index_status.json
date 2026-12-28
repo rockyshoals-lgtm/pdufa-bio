@@ -911,6 +911,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/crl/after": {
+"checked": "2026-12-27",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/crl/capricor-deramiocel": {
 "checked": "2026-12-24",
 "crawled": "2026-11-22",
@@ -12779,6 +12785,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/fda-decision/OPHLY-2026-12-03": {
+"checked": "2026-12-27",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/fda-decision/OTLK-2025-08-28": {
 "checked": "2026-12-24",
 "crawled": null,
@@ -17219,6 +17231,12 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/ticker/OPHLY": {
+"checked": "2026-12-27",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/ticker/ORGO": {
 "checked": "2026-12-27",
 "crawled": null,
@@ -18106,6 +18124,12 @@
 "crawled": "2026-10-20",
 "state": "Submitted and indexed",
 "verdict": "PASS"
+},
+"/verified": {
+"checked": "2026-12-27",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
 },
 "/vktx": {
 "checked": "2026-12-23",
