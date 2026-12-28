@@ -154,6 +154,11 @@ def period_of(text, published=None):
     period's year."""
     t = clean(text)
     pub_y = published.year if published else 9999
+    # 2026-12-28 (red team of PR 1007): "Half-Year Ended December 31, 2023" (Mesoblast, a June fiscal year) was read
+    # by the 'year ended <date>' rule below as a full year. A half-year ended on a calendar half's last day is that half.
+    m = re.search(r"\bhalf[\s-]+year\s+ended\s+(june\s+30|december\s+31),?\s+(20\d\d)\b", t, re.I)
+    if m and int(m.group(2)) <= pub_y:
+        return m.group(0), f"{m.group(2)}{'H1' if m.group(1).lower().startswith('june') else 'H2'}"
     m = P_FISCAL_Q.search(t)
     if m:
         return m.group(0), f"FY{m.group(1)}Q{ORD[m.group(2).lower()]}"

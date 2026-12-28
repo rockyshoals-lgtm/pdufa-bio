@@ -3372,8 +3372,8 @@
    "date": "2026-12-28",
    "page": "/earnings/MESO",
    "was": "The page gave Mesoblast's results for the fiscal year ended June 30, 2024 (August 28, 2024) as its latest results release.",
-   "now": "The page adds Mesoblast's half-year and full-year results releases for fiscal 2025 and 2026 and its quarterly activity reports for the September and March quarters; the latest is the activity report for the first fiscal quarter ended September 30, 2026, released October 28, 2026, 8:19 p.m. ET.",
-   "source": "https://www.globenewswire.com/news-release/2026/10/29/3390883/0/en/activity-report-for-quarter-ended-september-30-2026-appendix-4c.html"
+   "now": "The page adds Mesoblast's half-year and full-year results releases for fiscal 2025 and 2026; the latest is the results for the fiscal year ended June 30, 2026, released August 26, 2026, 8:32 p.m. ET. Quarterly Appendix 4C activity reports are not counted as results releases.",
+   "source": "https://www.globenewswire.com/news-release/2026/08/27/3351749/0/en/mesoblast-reports-substantial-revenue-growth-to-us-120m.html"
   },
   {
    "date": "2026-12-28",
@@ -3381,6 +3381,13 @@
    "was": "The page gave Adagene's full-year 2025 results (April 1, 2026) as its latest results release.",
    "now": "The page adds Adagene's six-month results releases for 2025 and 2026; the latest is the six months ended June 30, 2026, released August 12, 2026, 7:30 a.m. ET.",
    "source": "https://www.globenewswire.com/news-release/2026/08/12/3343553/0/en/adagene-reports-six-months-2026-financial-results-and-provides-corporate-updates.html"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/MESO",
+   "was": "The release of February 28, 2024 was labelled \"Full year 2023\".",
+   "now": "It is labelled as the second half of 2023: Mesoblast's release reports its half-year ended December 31, 2023 (Mesoblast's fiscal year ends June 30).",
+   "source": "https://www.globenewswire.com/news-release/2024/02/28/2837527/0/en/Mesoblast-Reports-Financial-Results-and-Operational-Update-for-Half-Year-Ended-December-31-2023.html"
   }
  ],
  "legacy": [

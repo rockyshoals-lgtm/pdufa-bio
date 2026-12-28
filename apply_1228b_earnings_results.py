@@ -56,13 +56,9 @@ Results releases added (ticker, period key, published ET, source):
   IMVT FY2027Q1  2026-08-06 07:00  GlobeNewswire, first fiscal quarter ended June 30, 2026
   IMVT FY2027Q2  2026-11-09 07:00  GlobeNewswire, second fiscal quarter ended September 30, 2026
   MESO 2024H2    2025-02-26 17:30  GlobeNewswire, half-year ended December 31, 2024
-  MESO FY2025Q3  2025-04-29 20:53  GlobeNewswire, Appendix 4C activity report, quarter ended March 31, 2025
   MESO FY2025    2025-08-28 20:24  GlobeNewswire, period ended June 30, 2025
-  MESO FY2026Q1  2025-10-19 19:48  GlobeNewswire, Appendix 4C activity report, quarter ended September 30, 2025
   MESO 2025H2    2026-02-26 19:42  GlobeNewswire, half-year ended December 31, 2025
-  MESO FY2026Q3  2026-04-29 20:55  GlobeNewswire, Appendix 4C activity report, quarter ended March 31, 2026
   MESO FY2026    2026-08-26 20:32  GlobeNewswire, period ended June 30, 2026 (FY2026)
-  MESO FY2027Q1  2026-10-28 20:19  GlobeNewswire, Appendix 4C activity report, quarter ended September 30, 2026
   ADAG 2025H1    2025-08-12 16:05  GlobeNewswire, six months ended June 30, 2025
   ADAG 2026H1    2026-08-12 07:30  GlobeNewswire, six months ended June 30, 2026
 
@@ -279,34 +275,18 @@ RESULTS = [
       'Mesoblast Sets Ryoncil® Price Based on Economic Value of Treatment With Planned Product Availability This Quarter',
       'https://www.globenewswire.com/news-release/2025/02/26/3033415/0/en/Mesoblast-Sets-Ryoncil-Price-Based-on-Economic-Value-of-Treatment-With-Planned-Product-Availability-This-Quarter.html',
       '{DAY}: GlobeNewswire header "February 26, 2025 17:30 ET"; headline "Mesoblast Sets Ryoncil® Price Based on Economic Value of Treatment With Planned Product Availability This Quarter"; period line "Financial Results and Operational Update for Half-Year Ended December 31, 2024"'),
-    R('MESO', 'FY2025Q3', 'third quarter ended March 31, 2025 (Appendix 4C activity report)', '2025-04-29 20:53', 'globenewswire.com', 'Mesoblast',
-      'Appendix 4c Quarterly Activity Report for Quarter Ended March 31, 2025',
-      'https://www.globenewswire.com/news-release/2025/04/30/3070895/0/en/Appendix-4c-Quarterly-Activity-Report-for-Quarter-Ended-March-31-2025.html',
-      '{DAY}: GlobeNewswire header "April 29, 2025 20:53 ET"; headline "Appendix 4c Quarterly Activity Report for Quarter Ended March 31, 2025"; period line "today provided highlights of its recent activities for the third quarter ended March 31, 2025."'),
     R('MESO', 'FY2025', 'period ended June 30, 2025 (fiscal year 2025)', '2025-08-28 20:24', 'globenewswire.com', 'Mesoblast',
       'Banner Year for Mesoblast With First FDA Product Approval and Successful Commercial Launch of Ryoncil®',
       'https://www.globenewswire.com/news-release/2025/08/29/3141237/0/en/Banner-Year-for-Mesoblast-With-First-FDA-Product-Approval-and-Successful-Commercial-Launch-of-Ryoncil.html',
       '{DAY}: GlobeNewswire header "August 28, 2025 20:24 ET"; headline "Banner Year for Mesoblast With First FDA Product Approval and Successful Commercial Launch of Ryoncil®"; period line "today provided financial results and an operational update for the period ended June 30, 2025."'),
-    R('MESO', 'FY2026Q1', 'first quarter ended September 30, 2025 (Appendix 4C activity report)', '2025-10-19 19:48', 'globenewswire.com', 'Mesoblast',
-      'Ryoncil® Net Revenues Increase 69% in Second Quarter Post Launch',
-      'https://www.globenewswire.com/news-release/2025/10/19/3169045/0/en/Ryoncil-Net-Revenues-Increase-69-in-Second-Quarter-Post-Launch.html',
-      '{DAY}: GlobeNewswire header "October 19, 2025 19:48 ET"; headline "Ryoncil® Net Revenues Increase 69% in Second Quarter Post Launch"; period line "today provided highlights of its recent activities for the first quarter ended September 30, 2025."'),
     R('MESO', '2025H2', 'Half-Year Ended December 31, 2025', '2026-02-26 19:42', 'globenewswire.com', 'Mesoblast',
       'Ryoncil® Profits Underpinning Substantial Growth Pipeline',
       'https://www.globenewswire.com/news-release/2026/02/27/3246245/0/en/Ryoncil-Profits-Underpinning-Substantial-Growth-Pipeline.html',
       '{DAY}: GlobeNewswire header "February 26, 2026 19:42 ET"; headline "Ryoncil® Profits Underpinning Substantial Growth Pipeline"; period line "Financial Results and Operational Update for Half-Year Ended December 31, 2025"'),
-    R('MESO', 'FY2026Q3', 'third fiscal quarter ended March 31, 2026 (Appendix 4C activity report)', '2026-04-29 20:55', 'globenewswire.com', 'Mesoblast',
-      'Mesoblast Reports Ryoncil® Net Revenues of US$30.3m and Improved Net Operating Cash Spend for the Quarter to US$4.1 Million',
-      'https://www.globenewswire.com/news-release/2026/04/30/3284394/0/en/Mesoblast-Reports-Ryoncil-Net-Revenues-of-US-30-3m-and-Improved-Net-Operating-Cash-Spend-for-the-Quarter-to-US-4-1-Million.html',
-      '{DAY}: GlobeNewswire header "April 29, 2026 20:55 ET"; headline "Mesoblast Reports Ryoncil® Net Revenues of US$30.3m and Improved Net Operating Cash Spend for the Quarter to US$4.1 Million"; period line "today provided highlights of its recent activities for the third fiscal quarter ended March 31, 2026."'),
     R('MESO', 'FY2026', 'period ended June 30, 2026 (FY2026)', '2026-08-26 20:32', 'globenewswire.com', 'Mesoblast',
       'Mesoblast Reports Substantial Revenue Growth to US$120M',
       'https://www.globenewswire.com/news-release/2026/08/27/3351749/0/en/mesoblast-reports-substantial-revenue-growth-to-us-120m.html',
       '{DAY}: GlobeNewswire header "August 26, 2026 20:32 ET"; headline "Mesoblast Reports Substantial Revenue Growth to US$120M"; period line "today provided financial results and an operational update for the period ended June 30, 2026 (FY2026)."'),
-    R('MESO', 'FY2027Q1', 'first fiscal quarter ended September 30, 2026 (Appendix 4C activity report)', '2026-10-28 20:19', 'globenewswire.com', 'Mesoblast',
-      'Activity Report for Quarter Ended September 30, 2026 (Appendix 4C)',
-      'https://www.globenewswire.com/news-release/2026/10/29/3390883/0/en/activity-report-for-quarter-ended-september-30-2026-appendix-4c.html',
-      '{DAY}: GlobeNewswire header "October 28, 2026 20:19 ET"; headline "Activity Report for Quarter Ended September 30, 2026 (Appendix 4C)"; period line "today provided its activity report for the first fiscal quarter ended September 30, 2026."'),
     R('ADAG', '2025H1', 'six months ended June 30, 2025', '2025-08-12 16:05', 'globenewswire.com', 'Adagene',
       'Adagene Reports Six Months 2025 Financial Results and Provides Corporate Updates',
       'https://www.globenewswire.com/news-release/2025/08/12/3132109/0/en/Adagene-Reports-Six-Months-2025-Financial-Results-and-Provides-Corporate-Updates.html',
@@ -382,9 +362,9 @@ CORRECTIONS = [
       "is the second fiscal quarter ended September 30, 2026, released November 9, 2026, 7:00 a.m. ET."),
     C("MESO", "The page gave Mesoblast's results for the fiscal year ended June 30, 2024 (August 28, 2024) as its latest "
               "results release.",
-      "The page adds Mesoblast's half-year and full-year results releases for fiscal 2025 and 2026 and its quarterly "
-      "activity reports for the September and March quarters; the latest is the activity report for the first fiscal "
-      "quarter ended September 30, 2026, released October 28, 2026, 8:19 p.m. ET."),
+      "The page adds Mesoblast's half-year and full-year results releases for fiscal 2025 and 2026; the latest is the "
+      "results for the fiscal year ended June 30, 2026, released August 26, 2026, 8:32 p.m. ET. Quarterly Appendix 4C "
+      "activity reports are not counted as results releases."),
     C("ADAG", "The page gave Adagene's full-year 2025 results (April 1, 2026) as its latest results release.",
       "The page adds Adagene's six-month results releases for 2025 and 2026; the latest is the six months ended June "
       "30, 2026, released August 12, 2026, 7:30 a.m. ET."),

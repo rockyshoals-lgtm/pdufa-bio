@@ -155,8 +155,19 @@ def main():
              'that application stands now, and the earlier row links the later letter.</p>')
 
     ap = [r for r in rows if r["status"] == "approved"]
-    lines = [x for x in (stat_line([r["days_appr"] for r in ap], "Days from the CRL to approval"),
-                         stat_line([r["days_resub"] for r in rows], "Days from the CRL to resubmission")) if x]
+    # 2026-12-28 (red team of PR 1007): a median over only the approvals so far leaves out every application still
+    # open, which are the slower cases, so each figure says how many rows it leaves out and what that means.
+    n_ap = sum(1 for r in ap if r.get("days_appr") is not None)
+    n_rs = sum(1 for r in rows if r.get("days_resub") is not None)
+    lines = []
+    a_line = stat_line([r["days_appr"] for r in ap], "Days from the CRL to approval")
+    if a_line:
+        lines.append(a_line + f" These are the {n_ap} approved so far with both dates sourced; the other {n - n_ap} of the {n} have "
+                     "not been approved, so this median does not show how long approval usually takes after a CRL.")
+    r_line = stat_line([r["days_resub"] for r in rows], "Days from the CRL to resubmission")
+    if r_line:
+        lines.append(r_line + f" These are the {n_rs} resubmissions with both dates sourced; {n - n_rs} of the {n} have "
+                     "no dated resubmission yet, so this median does not show how long resubmission usually takes.")
     if lines:
         B.append('<p class="sub">' + " ".join(esc(x) for x in lines) +
                  ' Counts of past letters on this page only, not a forecast for any application.</p>')

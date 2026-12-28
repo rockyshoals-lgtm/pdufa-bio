@@ -1540,22 +1540,6 @@
   {
    "ticker": "MESO",
    "kind": "results",
-   "period": "third quarter ended March 31, 2025 (Appendix 4C activity report)",
-   "period_key": "FY2025Q3",
-   "published_et": "2025-04-29 20:53",
-   "report_date": null,
-   "call_time": null,
-   "timing": null,
-   "timing_words": null,
-   "site": "globenewswire.com",
-   "stem": "Mesoblast",
-   "title": "Appendix 4c Quarterly Activity Report for Quarter Ended March 31, 2025",
-   "url": "https://www.globenewswire.com/news-release/2025/04/30/3070895/0/en/Appendix-4c-Quarterly-Activity-Report-for-Quarter-Ended-March-31-2025.html",
-   "read_by_hand": "2026-12-28: GlobeNewswire header \"April 29, 2025 20:53 ET\"; headline \"Appendix 4c Quarterly Activity Report for Quarter Ended March 31, 2025\"; period line \"today provided highlights of its recent activities for the third quarter ended March 31, 2025.\""
-  },
-  {
-   "ticker": "MESO",
-   "kind": "results",
    "period": "period ended June 30, 2025 (fiscal year 2025)",
    "period_key": "FY2025",
    "published_et": "2025-08-28 20:24",
@@ -1568,22 +1552,6 @@
    "title": "Banner Year for Mesoblast With First FDA Product Approval and Successful Commercial Launch of Ryoncil®",
    "url": "https://www.globenewswire.com/news-release/2025/08/29/3141237/0/en/Banner-Year-for-Mesoblast-With-First-FDA-Product-Approval-and-Successful-Commercial-Launch-of-Ryoncil.html",
    "read_by_hand": "2026-12-28: GlobeNewswire header \"August 28, 2025 20:24 ET\"; headline \"Banner Year for Mesoblast With First FDA Product Approval and Successful Commercial Launch of Ryoncil®\"; period line \"today provided financial results and an operational update for the period ended June 30, 2025.\""
-  },
-  {
-   "ticker": "MESO",
-   "kind": "results",
-   "period": "first quarter ended September 30, 2025 (Appendix 4C activity report)",
-   "period_key": "FY2026Q1",
-   "published_et": "2025-10-19 19:48",
-   "report_date": null,
-   "call_time": null,
-   "timing": null,
-   "timing_words": null,
-   "site": "globenewswire.com",
-   "stem": "Mesoblast",
-   "title": "Ryoncil® Net Revenues Increase 69% in Second Quarter Post Launch",
-   "url": "https://www.globenewswire.com/news-release/2025/10/19/3169045/0/en/Ryoncil-Net-Revenues-Increase-69-in-Second-Quarter-Post-Launch.html",
-   "read_by_hand": "2026-12-28: GlobeNewswire header \"October 19, 2025 19:48 ET\"; headline \"Ryoncil® Net Revenues Increase 69% in Second Quarter Post Launch\"; period line \"today provided highlights of its recent activities for the first quarter ended September 30, 2025.\""
   },
   {
    "ticker": "MESO",
@@ -1604,22 +1572,6 @@
   {
    "ticker": "MESO",
    "kind": "results",
-   "period": "third fiscal quarter ended March 31, 2026 (Appendix 4C activity report)",
-   "period_key": "FY2026Q3",
-   "published_et": "2026-04-29 20:55",
-   "report_date": null,
-   "call_time": null,
-   "timing": null,
-   "timing_words": null,
-   "site": "globenewswire.com",
-   "stem": "Mesoblast",
-   "title": "Mesoblast Reports Ryoncil® Net Revenues of US$30.3m and Improved Net Operating Cash Spend for the Quarter to US$4.1 Million",
-   "url": "https://www.globenewswire.com/news-release/2026/04/30/3284394/0/en/Mesoblast-Reports-Ryoncil-Net-Revenues-of-US-30-3m-and-Improved-Net-Operating-Cash-Spend-for-the-Quarter-to-US-4-1-Million.html",
-   "read_by_hand": "2026-12-28: GlobeNewswire header \"April 29, 2026 20:55 ET\"; headline \"Mesoblast Reports Ryoncil® Net Revenues of US$30.3m and Improved Net Operating Cash Spend for the Quarter to US$4.1 Million\"; period line \"today provided highlights of its recent activities for the third fiscal quarter ended March 31, 2026.\""
-  },
-  {
-   "ticker": "MESO",
-   "kind": "results",
    "period": "period ended June 30, 2026 (FY2026)",
    "period_key": "FY2026",
    "published_et": "2026-08-26 20:32",
@@ -1632,22 +1584,6 @@
    "title": "Mesoblast Reports Substantial Revenue Growth to US$120M",
    "url": "https://www.globenewswire.com/news-release/2026/08/27/3351749/0/en/mesoblast-reports-substantial-revenue-growth-to-us-120m.html",
    "read_by_hand": "2026-12-28: GlobeNewswire header \"August 26, 2026 20:32 ET\"; headline \"Mesoblast Reports Substantial Revenue Growth to US$120M\"; period line \"today provided financial results and an operational update for the period ended June 30, 2026 (FY2026).\""
-  },
-  {
-   "ticker": "MESO",
-   "kind": "results",
-   "period": "first fiscal quarter ended September 30, 2026 (Appendix 4C activity report)",
-   "period_key": "FY2027Q1",
-   "published_et": "2026-10-28 20:19",
-   "report_date": null,
-   "call_time": null,
-   "timing": null,
-   "timing_words": null,
-   "site": "globenewswire.com",
-   "stem": "Mesoblast",
-   "title": "Activity Report for Quarter Ended September 30, 2026 (Appendix 4C)",
-   "url": "https://www.globenewswire.com/news-release/2026/10/29/3390883/0/en/activity-report-for-quarter-ended-september-30-2026-appendix-4c.html",
-   "read_by_hand": "2026-12-28: GlobeNewswire header \"October 28, 2026 20:19 ET\"; headline \"Activity Report for Quarter Ended September 30, 2026 (Appendix 4C)\"; period line \"today provided its activity report for the first fiscal quarter ended September 30, 2026.\""
   },
   {
    "ticker": "ADAG",
