@@ -71,6 +71,39 @@ def products(prods):
     return out[:8]
 
 
+# 2026-12-28 (red team of PR 1006): openFDA can list a submission as AP when the FDA's own letter is a TENTATIVE
+# approval (NDA218328: openFDA "AP" Dec 18, 2026; its letter 218328Orig1s000TAltr.pdf is headed "TENTATIVE APPROVAL",
+# says "It is tentatively approved under 21 CFR 314.105(a)", e-signed 08/17/2026). A tentatively approved drug can't be
+# marketed until a final approval letter, so it is not an approval. Any record whose letter file is a TA letter is
+# taken out of the approvals list and counts and shown in a separate note. tests/test_fda_approvals_month_names.py guards it.
+TA_LETTER = re.compile(r"TAltr\.pdf$", re.I)
+
+
+def is_tentative(x):
+    return bool(TA_LETTER.search(str(x.get("letter") or "")))
+
+
+# Names for records where openFDA gives no brand and no generic, read from the FDA's own letter for that record.
+LETTER_NAMES = {
+    "NDA218328": ("Sehippy", "vortioxetine"),   # 218328Orig1s000TAltr.pdf: "SEHIPPY (vortioxetine) tablets"
+    "BLA761495": ("", "pembrolizumab and berahyaluronidase alfa-pmph"),   # 761495Orig1s000ltr.pdf, e-signed 10/15/2025
+}
+# The day the FDA e-signed a tentative-approval letter, as printed on it.
+TA_SIGNED = {"NDA218328": "August 17, 2026"}
+
+
+def split_tentative(entry):
+    """Move TA-letter records out of a month's items into entry["tentative"]; returns True if anything moved."""
+    its = entry.get("items") or []
+    ta = [x for x in its if is_tentative(x)]
+    if not ta:
+        return False
+    entry["items"] = [x for x in its if not is_tentative(x)]
+    have = {(x["app"], x["sub"]) for x in entry.get("tentative") or []}
+    entry["tentative"] = (entry.get("tentative") or []) + [x for x in ta if (x["app"], x["sub"]) not in have]
+    return True
+
+
 def fetch_month(y, m):
     lo = f"{y}{m:02d}01"
     hi = (dt.date(y + (m == 12), m % 12 + 1, 1) - dt.timedelta(days=1)).strftime("%Y%m%d")
@@ -138,6 +171,8 @@ def sentence(x):
     blank and no invented name is printed. tests/test_fda_approvals_month_names.py guards it."""
     d = dt.date.fromisoformat(x["date"])
     brand, generic = str(x.get("brand") or "").strip(), str(x.get("generic") or "").strip()
+    if not (brand or generic) and x.get("app") in LETTER_NAMES:
+        brand, generic = LETTER_NAMES[x["app"]]
     name = brand or generic
     who = esc(name) + (f" ({esc(generic)})" if brand and generic and generic.lower() != brand.lower() else "")
     lt = f' <a href="{esc(x["letter"])}" rel="noopener">FDA letter</a>.' if x["letter"] else ""
@@ -151,7 +186,25 @@ def sentence(x):
             f'{esc(x["app"])} {esc(x["sub"])}{cls}.{lt}</li>')
 
 
-def page(y, m, items, fetched, prev_, next_, tpl):
+def tentative_note(tentative):
+    """Records openFDA lists as approved whose FDA letter is a tentative approval: shown, never counted."""
+    if not tentative:
+        return ""
+    lis = []
+    for x in tentative:
+        brand, generic = str(x.get("brand") or "").strip(), str(x.get("generic") or "").strip()
+        if not (brand or generic) and x.get("app") in LETTER_NAMES:
+            brand, generic = LETTER_NAMES[x["app"]]
+        nm = esc(brand) + (f" ({esc(generic)})" if brand and generic else esc(generic) if not brand else "")
+        d = dt.date.fromisoformat(x["date"])
+        lt = f' <a href="{esc(x["letter"])}" rel="noopener">FDA letter</a>.' if x.get("letter") else ""
+        lis.append(f'<li>{esc(x["app"])} {esc(x["sub"])}' + (f", {nm}" if nm else "") + f', {esc(x["sponsor"])}: openFDA '
+                   f'lists it as approved on {d.strftime("%b")} {d.day}, {d.year}, but the FDA\'s letter for it is a '
+                   f'tentative approval' + (f' signed {esc(TA_SIGNED[x["app"]])}' if x.get("app") in TA_SIGNED else "") + f', so the drug can\'t be marketed until the FDA issues a final approval.{lt}</li>')
+    return ('<h2>Tentative approvals (not counted above)</h2><ul style="line-height:1.75">' + "".join(lis) + "</ul>")
+
+
+def page(y, m, items, fetched, prev_, next_, tpl, tentative=()):
     name = f"{MON[m - 1].capitalize()} {y}"
     url = f"{BASE}/fda-approvals/{y}/{MON[m - 1]}"
     n_new = sum(1 for x in items if x["kind"] == "new application")
@@ -179,6 +232,7 @@ def page(y, m, items, fetched, prev_, next_, tpl):
             + (f'<ul style="line-height:1.75">{"".join(sent(x) for x in news)}</ul>' if news else '<p class="sub">None in Drugs@FDA yet.</p>')
             + f'<h2>New uses for approved drugs (efficacy supplements) &middot; {n_eff}</h2>'
             + (f'<ul style="line-height:1.75">{"".join(sent(x) for x in effs)}</ul>' if effs else '<p class="sub">None in Drugs@FDA yet.</p>')
+            + tentative_note(tentative)
             + f'<p class="sub" style="font-size:13px">Source: openFDA drugsfda (the Drugs@FDA data), read {fetched}. openFDA '
               f'trails Drugs@FDA by about a week, so the latest days of a month can be missing until the next read. Generic '
               f'approvals (ANDAs), labeling-only and manufacturing supplements are not listed. {nav}</p>')
@@ -351,6 +405,9 @@ def main():
                 print(f"::warning::{k}: openFDA returned more results ({total:,}) than were read; month marked incomplete")
             cache[k] = {"fetched": td.isoformat(), "items": items, "openfda_total": total, "complete": complete}
             time.sleep(0.3)
+    for _v in cache.values():   # 2026-12-28: tentative approvals never count as approvals (see is_tentative)
+        if isinstance(_v, dict):
+            split_tentative(_v)
     if not a.dry_run:
         # 2026-12-20: letter and label addresses are written so they open (a space becomes %20, see fda_url.py)
         from fda_url import clean as _clean_url
@@ -367,7 +424,7 @@ def main():
         if k not in cache:
             continue
         doc, n, nn, ne = page(y, m, cache[k]["items"], cache[k]["fetched"], months[i - 1] if i else None,
-                              months[i + 1] if i + 1 < len(months) else None, tpl)
+                              months[i + 1] if i + 1 < len(months) else None, tpl, cache[k].get("tentative") or [])
         rows.append((y, m, nn, ne))
         if not a.dry_run:
             p = os.path.join(SITE, "fda-approvals", str(y), MON[m - 1], "index.html")

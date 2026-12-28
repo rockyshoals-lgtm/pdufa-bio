@@ -55,6 +55,20 @@ def main():
             t = text(b.sentence(x))
             if BAD.search(t):
                 fails.append(f"{k} {x.get('app')} {x.get('sub')}: {t[:160]}")
+    # 2026-12-28 (red team of PR 1006): a record whose FDA letter is a tentative approval (TAltr.pdf) is never in a
+    # month's approvals list or counts; it is shown only in the "Tentative approvals" note.
+    for k, v in cache.items():
+        for x in (v.get("items") or []) if isinstance(v, dict) else []:
+            if b.is_tentative(x):
+                fails.append(f"{k} {x.get('app')} {x.get('sub')}: tentative-approval letter counted as an approval")
+    ta = dict(base, brand="", generic="", app="NDA218328",
+              letter="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218328Orig1s000TAltr.pdf")
+    probe = {"items": [dict(base, brand="Examplo", generic="examplumab"), ta]}
+    if not b.split_tentative(probe) or len(probe["items"]) != 1 or len(probe.get("tentative") or []) != 1:
+        fails.append("split_tentative did not move a planted TA-letter record out of the items")
+    note = text(b.tentative_note(probe["tentative"]))
+    if "tentative approval" not in note or "Sehippy (vortioxetine)" not in note or "approved ," in note:
+        fails.append("tentative note wording or name wrong: " + note[:200])
     if fails:
         print(f"FAIL: {len(fails)} blank product name(s) on /fda-approvals month pages:")
         for f in fails[:20]:

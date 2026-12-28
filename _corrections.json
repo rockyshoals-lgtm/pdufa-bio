@@ -3350,15 +3350,15 @@
   {
    "date": "2026-12-28",
    "page": "/fda-approvals/2026/december",
-   "was": "The December 18 line read \"the FDA approved , Seasons Biotechnology (Taizhou) Co Ltd, NDA218328 ORIG-1\", with the product name blank, because openFDA's record gives none.",
-   "now": "A record with no product name is now named by its application and submission (NDA218328 ORIG-1), and the line says openFDA gives no product name for it.",
-   "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218328"
+   "was": "The December 18 line said \"the FDA approved\" NDA218328 ORIG-1 from Seasons Biotechnology (Taizhou), with the product name blank, and the month counted it among 12 new applications. openFDA lists it as approved, but the FDA's letter for it is a tentative approval of Sehippy (vortioxetine), signed August 17, 2026.",
+   "now": "The page no longer counts it as an approval. It is listed under \"Tentative approvals (not counted above)\" as Sehippy (vortioxetine), with the FDA letter: the drug can't be marketed until the FDA issues a final approval.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218328Orig1s000TAltr.pdf"
   },
   {
    "date": "2026-12-28",
    "page": "/fda-approvals/2025/october",
    "was": "The October 15 line read \"the FDA approved , Merck Sharp And Dohme Llc, BLA761495 ORIG-1\", with the product name blank, because openFDA's record gives none.",
-   "now": "The line now names the record by its application and submission (BLA761495 ORIG-1) and says openFDA gives no product name for it.",
+   "now": "The line now names the record by the proper name in the FDA's letter, pembrolizumab and berahyaluronidase alfa-pmph (BLA761495 ORIG-1).",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761495Orig1s000ltr.pdf"
   },
   {
