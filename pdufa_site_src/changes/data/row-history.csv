@@ -4245,3 +4245,4 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-28 12:02 ET,84c31ad2e1c73b839ae866a12fd73a15f71f52f2,readout_aatd_2027-12-31-serp01,AATD,"SERP-01 Phase 1 additional clinical data (alpha-1 antitrypsin deficiency, in vivo base editing)",row,,entered,,Guided
 2026-12-28 12:02 ET,84c31ad2e1c73b839ae866a12fd73a15f71f52f2,readout_drts_2027-06-30-impact,DRTS,"Alpha DaRT with first-line chemotherapy, IMPACT pilot study (pancreatic cancer): initial data",row,,entered,,Guided
 2026-12-28 12:02 ET,84c31ad2e1c73b839ae866a12fd73a15f71f52f2,readout_sls_2027-12-31-regal-analyses,SLS,"galinpepimut-S Phase 3 REGAL additional analyses (secondary and prespecified endpoints), medical meeting presentation",row,,entered,,Guided
+2026-12-28 16:06 ET,a60da5132400aa35d13900cd4f70a652cacaf75c,readout_kpti_2026-12-15,KPTI,Selinexor,d,2026-12-15,2026-07-15,Estimated,Estimated

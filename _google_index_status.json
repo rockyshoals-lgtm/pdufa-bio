@@ -4787,6 +4787,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/alpha-dart": {
+"checked": "2026-12-28",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/alpha-lactalbumin-breast": {
 "checked": "2026-12-24",
 "crawled": null,
@@ -8963,6 +8969,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/remibetadex": {
+"checked": "2026-12-28",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/remibrutinib": {
 "checked": "2026-12-24",
 "crawled": null,
@@ -9343,6 +9355,12 @@
 },
 "/drug/seralutinib": {
 "checked": "2026-12-27",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
+"/drug/serp-01": {
+"checked": "2026-12-28",
 "crawled": null,
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"

@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "84c31ad2e1c73b839ae866a12fd73a15f71f52f2",
- "last_time_et": "2026-12-28 12:02 ET",
- "versions": 977,
+ "last_commit": "a60da5132400aa35d13900cd4f70a652cacaf75c",
+ "last_time_et": "2026-12-28 16:06 ET",
+ "versions": 978,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -50973,6 +50973,18 @@
    "name": "galinpepimut-S Phase 3 REGAL additional analyses (secondary and prespecified endpoints), medical meeting presentation",
    "st_was": "",
    "st_now": "Guided"
+  },
+  {
+   "sha": "a60da5132400aa35d13900cd4f70a652cacaf75c",
+   "ts": "2026-12-28 16:06 ET",
+   "id": "readout_kpti_2026-12-15",
+   "field": "d",
+   "old": "2026-12-15",
+   "new": "2026-07-15",
+   "t": "KPTI",
+   "name": "Selinexor",
+   "st_was": "Estimated",
+   "st_now": "Estimated"
   }
  ]
 }
