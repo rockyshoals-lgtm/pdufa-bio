@@ -767,7 +767,7 @@ def hub(T, pages, today, fetched, n_csv):
           '<p class="sub">A company has a page here once its releases cover at least two periods (an announced report '
           'day or a results release for each), or show an announced report day still ahead or passed.</p>',
           '<p class="sub" data-earn="index">' + " &middot; ".join(
-              f'<a href="/earnings/{esc(tk)}">{esc(tk)}</a>' for tk in lst) + '</p>',
+              f'<a href="/earnings/{esc(tk)}">{esc(T[tk].get("tk") or tk)}</a>' for tk in lst) + '</p>',
           f'<p class="sub">Every row read ({n_csv}): <a href="/earnings/data/earnings-dates.csv">earnings-dates.csv</a> '
           '(CC BY 4.0, please credit pdufa.bio), with each release\'s headline and link. The release is the record: '
           'where a company corrects a date, the newer release is used.</p>',
@@ -837,10 +837,10 @@ def ticker_page(tk, T, pages, today, fetched, site):
     desc = (f"{nm} ({shown}) earnings dates: the report days it announced and when each results release went out, "
             f"from {src}.")
     if len(desc) > 155:                     # search engines cut longer descriptions mid-word
-        desc = (f"{tk} earnings dates: the report days the company announced and when its results came out, "
+        desc = (f"{shown} earnings dates: the report days the company announced and when its results came out, "
                 f"from {src}.")
     if len(desc) > 155:
-        desc = f"{tk} earnings dates: announced report days and results dates, from {src}."
+        desc = f"{shown} earnings dates: announced report days and results dates, from {src}."
     B = [f'<h1>{esc(nm)} ({esc(shown)}) <span class="g">earnings dates</span></h1>']
     if t.get("status"):
         B.append(f'<p class="sub" data-earn="status">{status_html(tk, t, pages)}</p>')
