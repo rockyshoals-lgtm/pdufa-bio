@@ -3304,6 +3304,83 @@
    "was": "The ACC.27 page linked accscientificsession.acc.org as the organiser source, which answers with a maintenance page.",
    "now": "The page links the American College of Cardiology's own ACC.27 document, which gives April 10-12, 2027 in Houston; the meeting dates are unchanged.",
    "source": "https://www.acc.org/-/media/Non-Clinical/Files-PDFs-Excel-MS-Word-etc/ACC27/A27022-ACC27-WCC-Media-and-Communications-Policies.pdf"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/CORT",
+   "was": "The page gave Corcept's first-quarter 2026 results (April 30, 2026) as its latest results release.",
+   "now": "The page adds Corcept's results releases for the first, second and third quarters of 2025 and the second and third quarters of 2026; the latest is the third quarter of 2026, released November 3, 2026, 4:05 p.m. ET.",
+   "source": "https://ir.corcept.com/news-releases/news-release-details/corcept-therapeutics-announces-third-quarter-financial-results-5"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/JAGX",
+   "was": "The page gave Jaguar Health's third-quarter 2024 results (November 13, 2024) as its latest results release.",
+   "now": "The page adds Jaguar Health's eight results releases from March 31, 2025 to November 16, 2026 (full year 2024 through the third quarter of 2026); the latest is the third quarter of 2026, released November 16, 2026.",
+   "source": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/jaguar-health-reports-third-quarter-2026-financials-1251117"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/CMPX",
+   "was": "The page gave Compass Therapeutics' first-quarter 2026 results (May 5, 2026) as its latest results release.",
+   "now": "The page adds Compass Therapeutics' full-year 2024, first-quarter 2025, full-year 2025, and second- and third-quarter 2026 results releases; the latest is the third quarter of 2026, released November 9, 2026, 8:00 a.m. ET.",
+   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398382/0/en/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update.html"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/IRWD",
+   "was": "The page gave Ironwood's first-quarter 2026 results (May 7, 2026) as its latest results release.",
+   "now": "The page adds Ironwood's second- and third-quarter 2026 results releases (August 6 and November 5, 2026, each 7:05 a.m. ET); their headlines lead with the guidance raise.",
+   "source": "https://investor.ironwoodpharma.com/press-releases/press-release-details/2026/Ironwood-Pharmaceuticals-Raises-Full-Year-2026-Financial-Guidance-Driven-by-Continued-LINZESS-U-S--Net-Sales-Growth-and-Strong-Third-Quarter-Financial-Performance/default.aspx"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/NAMS",
+   "was": "The page gave NewAmsterdam Pharma's second-quarter 2026 results, from its Form 8-K of August 5, 2026, as its latest results, and showed no quarterly release for 2025.",
+   "now": "The page adds NewAmsterdam Pharma's six quarterly results releases from May 8, 2025 to November 4, 2026; the latest is the quarter ended September 30, 2026, released November 4, 2026, 7:30 a.m. ET.",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395208/0/en/newamsterdam-pharma-provides-corporate-update-and-reports-third-quarter-financial-results.html"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/VYGR",
+   "was": "The page gave Voyager's second-quarter 2026 results, from its Form 8-K of August 6, 2026, as its latest results.",
+   "now": "The page adds Voyager's full-year 2024, first-quarter 2025, full-year 2025, and second- and third-quarter 2026 results releases; the latest is the third quarter of 2026, released November 5, 2026, 4:01 p.m. ET.",
+   "source": "https://www.globenewswire.com/news-release/2026/11/05/3397004/0/en/voyager-reports-third-quarter-2026-financial-and-operating-results.html"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/VTVT",
+   "was": "The page gave vTv Therapeutics' second-quarter 2026 results (August 6, 2026) as its latest results release.",
+   "now": "The page adds vTv's full-year 2024, first-quarter 2025 and third-quarter 2026 results releases; the latest is the quarter ended September 30, 2026, released November 5, 2026, 4:01 p.m. ET.",
+   "source": "https://www.globenewswire.com/news-release/2026/11/05/3397006/0/en/index.html"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/AIM",
+   "was": "The page gave AIM ImmunoTech's second-quarter 2026 results, from its Form 8-K of August 10, 2026, as its latest results.",
+   "now": "The page adds AIM ImmunoTech's full-year 2024, second-quarter 2026 and third-quarter 2026 results releases; the latest is the third quarter ended September 30, 2026, released November 13, 2026, 8:30 a.m. ET.",
+   "source": "https://www.globenewswire.com/news-release/2026/11/13/3402575/29489/en/aim-immunotech-approaches-major-clinical-inflection-point-with-phase-2-pancreatic-cancer-data-expected-q1-2027-reports-third-quarter-2026-financial-results.html"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/IMVT",
+   "was": "The page gave Immunovant's fourth fiscal quarter and fiscal year ended March 31, 2026 (May 20, 2026) as its latest results release.",
+   "now": "The page adds Immunovant's six quarterly results releases from February 6, 2025 to November 9, 2026; the latest is the second fiscal quarter ended September 30, 2026, released November 9, 2026, 7:00 a.m. ET.",
+   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398263/0/en/immunovant-provides-corporate-updates-and-reports-financial-results-for-the-quarter-ended-september-30-2026.html"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/MESO",
+   "was": "The page gave Mesoblast's results for the fiscal year ended June 30, 2024 (August 28, 2024) as its latest results release.",
+   "now": "The page adds Mesoblast's half-year and full-year results releases for fiscal 2025 and 2026 and its quarterly activity reports for the September and March quarters; the latest is the activity report for the first fiscal quarter ended September 30, 2026, released October 28, 2026, 8:19 p.m. ET.",
+   "source": "https://www.globenewswire.com/news-release/2026/10/29/3390883/0/en/activity-report-for-quarter-ended-september-30-2026-appendix-4c.html"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/ADAG",
+   "was": "The page gave Adagene's full-year 2025 results (April 1, 2026) as its latest results release.",
+   "now": "The page adds Adagene's six-month results releases for 2025 and 2026; the latest is the six months ended June 30, 2026, released August 12, 2026, 7:30 a.m. ET.",
+   "source": "https://www.globenewswire.com/news-release/2026/08/12/3343553/0/en/adagene-reports-six-months-2026-financial-results-and-provides-corporate-updates.html"
   }
  ],
  "legacy": [
