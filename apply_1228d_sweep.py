@@ -38,7 +38,7 @@ states the date, precision and wording the row carries.
      PHAR Jan 30, 2027: Pharming 6-K Sep 25, 2026; Drugs@FDA NDA 217759 shows no action after S-006 (Sep 11, 2026);
        Pharming's Dec 23 release (RUCONEST supply) does not mention Joenja.
 
-3. /verified correction. From Dec 28, 2026 04:38 UTC (11:38 PM ET Dec 27) until the 10:53 UTC rebuild (5:53 AM ET
+3. /verified correction. From Dec 28, 2026 04:38 UTC (11:38 PM ET Dec 27) until the rebuild that started 10:53 UTC and deployed about 11:30 UTC (about 6:30 AM ET
    Dec 28), /verified showed the checks of five Dianthus rows (CAPTIVATE Part A, CAPTIVATE Part B, EMERGE and the two
    DNTH212 rows) citing Dianthus's Dec 8, 2026 call notice, which does not mention those trials. They now cite
    Dianthus's Dec 9, 2026 release (8-K EX-99.1) for CAPTIVATE and EMERGE and its Nov 4, 2026 Q3 release for DNTH212
@@ -230,7 +230,7 @@ CHECKS = [
 CORR = [{
     "date": "2026-12-28",
     "page": "/verified",
-    "was": ("From 11:38 PM ET on December 27 to 5:53 AM ET on December 28, 2026, the checks of five Dianthus rows "
+    "was": ("From 11:38 PM ET on December 27 to about 6:30 AM ET on December 28, 2026, the checks of five Dianthus rows "
             "(CAPTIVATE Part A, CAPTIVATE Part B, EMERGE and the two DNTH212 rows) linked Dianthus's December 8, 2026 "
             "conference call notice as their source. That notice does not mention those trials."),
     "now": ("The CAPTIVATE and EMERGE checks link Dianthus's December 9, 2026 release (8-K exhibit 99.1), which states "

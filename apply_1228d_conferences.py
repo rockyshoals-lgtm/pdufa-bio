@@ -66,7 +66,7 @@ ROWS = [
          filing_url="https://www.globenewswire.com/news-release/2026/12/28/3427663/0/en/climb-bio-to-present-at-45th-annual-j-p-morgan-healthcare-conference.html",
          accession="", filed="2026-12-28",
          matched_sentence="45th Annual J.P. Morgan Healthcare Conference ... Format: Presentation ... Date: "
-                          "Thursday, January 14 ... Time: 9:00 ... 9:40 a.m. PST",
+                          "Thursday, January 14",
          retrieved_at="2026-12-28T12:28:00Z", reviewer=REV,
          review_note="Nasdaq: CLYM (as stated); Thu Jan 14, 2027 9:00 to 9:40 a.m. PST (= 12:00 to 12:40 p.m. ET) "
                      "(the release gives no year; Jan 14 is a Thursday in 2027 and the 45th Annual conference is "

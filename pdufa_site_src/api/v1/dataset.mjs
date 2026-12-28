@@ -58180,7 +58180,7 @@ export default [
   "ua": "2026-12-28T16:23:42Z",
   "_d": {
    "nct_id": null,
-   "indication": "Pancreatic cancer (the sentence sits in the release's pancreatic cancer section)",
+   "indication": "Pancreatic cancer",
    "market_cap_usd": null,
    "program": "Alpha DaRT (device) with first-line chemotherapy",
    "trial": "IMPACT, 48-patient multicenter pilot study",
@@ -58194,14 +58194,14 @@ export default [
    "source": "company guidance (SEC filing)",
    "readout_described": "initial data",
    "date_quote": "Initial data from IMPACT, the Company’s 48-patient multicenter pilot study of Alpha DaRT with first-line chemotherapy in the United States, Canada and Israel, are expected in the first half of 2027.",
-   "red_team": "2026-12-28: found by an OMW sweep of SEC filings (8-K and 6-K, Dec 20-28, 2026); quote, program, timing and date copied from the company's own filing. The sentence itself does not name the cancer; it sits in the release's pancreatic cancer section, under the headline “Alpha Tau Receives Marketing Approval for Alpha DaRT® in Locally Advanced or Metastatic Pancreatic Cancer in Israel”. The study runs in the United States, Canada and Israel.",
+   "red_team": "2026-12-28: found by an OMW sweep of SEC filings (8-K and 6-K, Dec 20-28, 2026); quote, program, timing and date copied from the company's own filing. The sentence itself does not name the cancer; the release as a whole is about pancreatic cancer, under the headline “Alpha Tau Receives Marketing Approval for Alpha DaRT® in Locally Advanced or Metastatic Pancreatic Cancer in Israel”. The study runs in the United States, Canada and Israel.",
    "date_history": [
     {
      "date": "2027-06-30",
      "note": "created 2026-12-28 from the company's own statement (6-K exhibit 99.1 2026-12-28)"
     }
    ],
-   "ta_basis": "indication named in company source: Pancreatic cancer (the sentence sits in the release's pancreatic cancer section)",
+   "ta_basis": "indication named in company source: Pancreatic cancer",
    "listing": "Nasdaq and TASE: DRTS (Alpha Tau 6-K exhibit 99.1, December 28, 2026)"
   }
  }

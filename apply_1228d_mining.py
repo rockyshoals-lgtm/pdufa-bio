@@ -130,10 +130,10 @@ G = [
  ("readout_drts_2027-06-30-impact", "DRTS", "Alpha Tau Medical Ltd.",
   "Alpha DaRT with first-line chemotherapy, IMPACT pilot study (pancreatic cancer): initial data",
   "Oncology", "Alpha DaRT (device) with first-line chemotherapy", "IMPACT, 48-patient multicenter pilot study",
-  "Pancreatic cancer (the sentence sits in the release's pancreatic cancer section)",
+  "Pancreatic cancer",
   "2027-06-30", "year", "half", "2027-H1", "first half of 2027", "6-K exhibit 99.1", "2026-12-28", DRTS_Q, DRTS_URL,
   "initial data",
-  "The sentence itself does not name the cancer; it sits in the release's pancreatic cancer section, under the headline "
+  "The sentence itself does not name the cancer; the release as a whole is about pancreatic cancer, under the headline "
   "\u201cAlpha Tau Receives Marketing Approval for Alpha DaRT\u00ae in Locally Advanced or Metastatic Pancreatic Cancer in "
   "Israel\u201d. The study runs in the United States, Canada and Israel.",
   {"listing": "Nasdaq and TASE: DRTS (Alpha Tau 6-K exhibit 99.1, December 28, 2026)"}),
