@@ -3514,6 +3514,13 @@
    "was": "The Zircaix row named the product TLX250-CDx.",
    "now": "It names it TLX250-Px (Zircaix), the name Telix uses in its December 15, 2026 resubmission release, and says it was named TLX250-CDx at the 2025 CRL. The 2025 CRL's own decision page keeps the name used then.",
    "source": "https://www.globenewswire.com/news-release/2026/12/15/3422193/0/en/telix-files-tlx250-px-zircaix-bla-with-u-s-fda.html"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/crl/after",
+   "was": "The page gave its status date as December 28, 2026, a UTC day.",
+   "now": "It gives December 27, 2026, the Eastern day on which its sources were read, which matches the site's own page date.",
+   "source": "https://www.pdufa.bio/crl/after"
   }
  ],
  "legacy": [
