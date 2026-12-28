@@ -54,6 +54,57 @@ EXCL_LABEL = {
 }
 
 
+# 2026-12-28 (OMW moat item 5): the by-application-type and by-therapeutic-area tables.
+AREAS = os.path.join(HERE, "decision_timing_areas.json")
+MIN_AREA_N = 10          # an area with fewer counted decisions is shown inside "Other areas"
+NOT_CLASSIFIED = "Not classified"
+APP_TYPES = ["NDA", "BLA", "sNDA", "sBLA", "Other or not stated"]
+APP_LABEL = {"NDA": "NDA (new drug application)", "BLA": "BLA (biologics license application)",
+             "sNDA": "sNDA (supplement to an approved NDA)", "sBLA": "sBLA (supplement to an approved BLA)",
+             "Other or not stated": "Other or not stated in our record"}
+# a dataset row's own "ta" label, mapped to this page's areas; a label not listed here falls through to the file
+DS_TA = (("oncolog", "Oncology"), ("cancer", "Oncology"), ("haematolog", "Hematology"), ("hematolog", "Hematology"),
+         ("infectious", "Infectious disease"), ("ophthalm", "Ophthalmology"), ("dermatolog", "Dermatology"),
+         ("respiratory", "Respiratory"), ("cardio", "Cardiovascular"), ("nephrolog", "Nephrology"),
+         ("gastroenterolog", "Gastroenterology and hepatology"), ("hepatolog", "Gastroenterology and hepatology"),
+         ("immunolog", "Immunology and inflammation"), ("rheumatolog", "Immunology and inflammation"),
+         ("metabolic", "Metabolic and endocrine"), ("endocrin", "Metabolic and endocrine"),
+         ("cns", "Neurology and psychiatry"), ("neurolog", "Neurology and psychiatry"),
+         ("multiple sclerosis", "Neurology and psychiatry"), ("alzheimer", "Neurology and psychiatry"))
+
+
+def app_type(s):
+    """NDA / BLA / sNDA / sBLA from the application string as our record writes it ("NDA 207793 S-016",
+    "BLA STN 125105/2184 (CBER efficacy supplement)", "CRL letter CRL_NDA221226_20261214"), else None. The first
+    application named decides: text after "(reviewed with", "(letter shared with", "(ORIG-1;" or "co-approved" names
+    a second application on the same letter and is ignored."""
+    s = str(s or "")
+    head = re.split(r"\((?:reviewed|letter shared|ORIG-1;)|co-approved", s, maxsplit=1, flags=re.I)[0]
+    m = re.search(r"(?<![A-Za-z])(s?)(NDA|BLA)(?![A-Za-z])", head)
+    if not m:
+        return None
+    kind = m.group(2)
+    rest = head[m.start():]
+    stn = re.search(r"STN\s*\d+/(\d+)", rest)
+    supp = bool(m.group(1)) or bool(re.search(r"\bS-?\d|SUPPL|supplement", rest, re.I)) or bool(stn and int(stn.group(1)))
+    return ("s" + kind) if supp else kind
+
+
+def ds_area(label):
+    lab = str(label or "").strip().lower()
+    for k, v in DS_TA:
+        if k in lab:
+            return v
+    return None
+
+
+def load_areas():
+    try:
+        return json.load(io.open(AREAS, encoding="utf-8")).get("areas") or {}
+    except (OSError, ValueError):
+        return {}
+
+
 def esc(s):
     return html.escape(str(s if s is not None else ""), quote=True)
 
@@ -187,6 +238,8 @@ def load_2024_2025():
             "pages": ([f"/fda-decision/{p}" for p in a["decision_pages"]] if a.get("decision_pages")
                       else sibling_pages(pidx, a.get("tickers") or [], ad)),
             "cid": a.get("cid") or "", "goal_source": a.get("goal_source_type") or "sponsor",
+            "app_type": app_type(a.get("application")) or "Other or not stated",
+            "area_key": a.get("cid") or "", "ds_ta": "",
         })
     return doc, rows, dropped
 
@@ -242,6 +295,12 @@ def load_2026():
             "action_basis": "fda_record" if "fda.gov" in (r.get("fda_url") or "") else "",
             "extension_reason": "", "scope_note": "", "red_team": "", "page": "/fda-decision/" + r["slug"],
             "goal_source": "sponsor",
+            # the FDA record named for the action first; where it names no application, the dataset row's sourced
+            # app_type (with its quote) or its BLA number
+            "app_type": (app_type(r.get("fda_record"))
+                         or (None if "351(k)" in str(d.get("app_type") or "") else app_type(d.get("app_type")))
+                         or app_type(d.get("bla")) or "Other or not stated"),
+            "area_key": r["slug"], "ds_ta": rr.get("ta") or "",
         })
     return out
 
@@ -261,9 +320,18 @@ def main():
     rows = sorted(r45 + r26, key=lambda x: (x["action"], x["drug"]))
     n = len(rows)
     years = ["2024", "2025", "2026"]
+    areas = load_areas()
     for x in rows:
         x["bucket"] = bucket(x["delta"])
         x["goal_flag"] = goal_flag(x["goal"])
+        da = ds_area(x.get("ds_ta"))
+        fa = areas.get(x.get("area_key") or "") or {}
+        if da:
+            x["ta"], x["ta_basis"] = da, "dataset row label"
+        elif fa.get("area"):
+            x["ta"], x["ta_basis"] = fa["area"], fa.get("from") or "indication in our record"
+        else:
+            x["ta"], x["ta_basis"] = NOT_CLASSIFIED, ""
 
     def counts(rs):
         return (sum(1 for x in rs if x["bucket"] == "early"), sum(1 for x in rs if x["bucket"] == "on"),
@@ -284,6 +352,42 @@ def main():
                        f'<td>{l} <span class=p>({pct(l, len(rs))})</span></td><td>{esc(fmt_med(m))}</td></tr>')
     yr_table = ('<table><tr><th>FDA action year</th><th>Decisions</th><th>Early</th><th>On the goal date</th>'
                 '<th>Late</th><th>Median</th></tr>' + "".join(yr_rows) + '</table>')
+
+    # ---- by application type and by therapeutic area (2026-12-28) -------------------------------------------
+    def split_row(lab, rs, cls=""):
+        e, o, l = counts(rs)
+        k = len(rs)
+        return (f'<tr{cls}><td>{lab}</td><td>{k}</td><td>{e} <span class=p>({pct(e, k)})</span></td>'
+                f'<td>{o} <span class=p>({pct(o, k)})</span></td><td>{l} <span class=p>({pct(l, k)})</span></td>'
+                f'<td>{esc(fmt_med(median([x["delta"] for x in rs])))}</td></tr>')
+
+    by_app = {t: [x for x in rows if x["app_type"] == t] for t in APP_TYPES}
+    app_table = ('<table><tr><th>Application type</th><th>Decisions</th><th>Early</th><th>On the goal date</th>'
+                 '<th>Late</th><th>Median</th></tr>'
+                 + "".join(split_row(esc(APP_LABEL[t]), by_app[t]) for t in APP_TYPES if by_app[t])
+                 + split_row("Total", rows, " class=tot") + '</table>')
+    orig = by_app["NDA"] + by_app["BLA"]
+    supp = by_app["sNDA"] + by_app["sBLA"]
+
+    ta_all = {}
+    for x in rows:
+        ta_all.setdefault(x["ta"], []).append(x)
+    classified = {k: v for k, v in ta_all.items() if k != NOT_CLASSIFIED}
+    big = sorted((k for k, v in classified.items() if len(v) >= MIN_AREA_N), key=lambda k: (-len(classified[k]), k))
+    small = sorted((k for k, v in classified.items() if len(v) < MIN_AREA_N), key=lambda k: (-len(classified[k]), k))
+    other_rows = [x for k in small for x in classified[k]]
+    unc = ta_all.get(NOT_CLASSIFIED, [])
+    small_txt = ", ".join(f"{esc(k)} {len(classified[k])}" for k in small)
+    ta_table = ('<table><tr><th>Therapeutic area</th><th>Decisions</th><th>Early</th><th>On the goal date</th>'
+                '<th>Late</th><th>Median</th></tr>'
+                + "".join(split_row(esc(k), classified[k]) for k in big)
+                + (split_row(f"Other areas (each under {MIN_AREA_N})", other_rows) if other_rows else "")
+                + (split_row("Not classified (no indication named in our record)", unc) if unc else "")
+                + split_row("Total", rows, " class=tot") + '</table>')
+    onc = classified.get("Oncology", [])
+    non_onc = [x for k, v in classified.items() if k != "Oncology" for x in v]
+    oe_, oo_, ol_ = counts(onc)
+    ne_, no_, nl_ = counts(non_onc)
 
     # ---- distribution --------------------------------------------------------------------------------------
     bins = [("More than 30 days early", lambda d: d < -30), ("8 to 30 days early", lambda d: -30 <= d <= -8),
@@ -411,7 +515,7 @@ def main():
                         "fda_action_date", "days_from_goal", "timing", "extended", "original_goal_date",
                         "goal_weekend_or_holiday", "goal_source_url", "goal_source_date", "original_goal_source_url",
                         "action_source_url", "action_date_basis",
-                        "candidate_set", "decision_page", "goal_source_type", "license"])
+                        "candidate_set", "decision_page", "goal_source_type", "app_type", "ta", "ta_basis", "license"])
             for x in rows:
                 w.writerow([x["year"], x["drug"], x["sponsor"], x["tickers"], x["application"], x["outcome"], x["goal"],
                             x["action"], x["delta"], {"early": "early", "on": "on goal date", "late": "late"}[x["bucket"]],
@@ -419,6 +523,7 @@ def main():
                             x["goal_doc_date"], x["goal_original_url"] if x["goal_original"] else "", x["action_url"], x["action_basis"] or "sponsor_states_day", ORIGIN[x["origin"]],
                             ("https://www.pdufa.bio" + x["page"]) if x["page"] else "",
                             {"fda_review": "FDA review document", "fda_letter": "FDA letter"}.get(x["goal_source"], "sponsor or partner document"),
+                            x["app_type"], x["ta"], x["ta_basis"],
                             "CC BY 4.0 https://pdufa.bio"])
         shutil.copyfile(os.path.join(OUT, csv_rel), os.path.join(OUT, alias_rel))
     vintages = sorted((os.path.basename(p) for p in glob.glob(os.path.join(OUT, "pdufa-decision-timing-2024-present-v*.csv"))),
@@ -453,6 +558,18 @@ def main():
            f"{len(ext)} decisions in the census had a goal date the FDA extended before acting. Measured against the "
            f"extended date, {ee} came early, {eo} on it and {el} late. Where the original date is sourced "
            f"({len(ext_known)}), {oe} came before the original date, {oo} on it and {ol} after it."),
+          ("Do BLAs come before the goal date more often than NDAs?",
+           f"In this census, {counts(by_app['BLA'])[0]} of {len(by_app['BLA'])} original BLA decisions "
+           f"({pct(counts(by_app['BLA'])[0], len(by_app['BLA']))}) came before the goal date, against "
+           f"{counts(by_app['NDA'])[0]} of {len(by_app['NDA'])} original NDA decisions "
+           f"({pct(counts(by_app['NDA'])[0], len(by_app['NDA']))}). For supplements: {counts(by_app['sBLA'])[0]} of "
+           f"{len(by_app['sBLA'])} sBLAs and {counts(by_app['sNDA'])[0]} of {len(by_app['sNDA'])} sNDAs. These are counts "
+           f"of past decisions, not a forecast for any pending application."),
+          ("Do oncology decisions come before the goal date more often?",
+           f"{oe_} of the {len(onc)} oncology decisions in this census ({pct(oe_, len(onc))}) came before the goal "
+           f"date, against {ne_} of {len(non_onc)} decisions in the other classified areas ({pct(ne_, len(non_onc))}). "
+           f"{len(unc)} decisions whose records name no indication are not classified. These are counts of past "
+           f"decisions, not a forecast for any pending application."),
           ("Which decisions are left out?",
            f"Of {cand} candidate rows for 2024 and 2025, {n45} FDA actions are counted. Every other row is listed by "
            f"reason on this page: no document stating the goal date to the day, a goal given only as a month or "
@@ -472,7 +589,8 @@ def main():
         "isAccessibleForFree": True,
         "creator": {"@type": "Organization", "name": "pdufa.bio", "url": "https://www.pdufa.bio/"},
         "temporalCoverage": f"2024-01-01/{last}",
-        "variableMeasured": ["goal_date_in_effect", "fda_action_date", "days_from_goal", "outcome", "original_goal_date"],
+        "variableMeasured": ["goal_date_in_effect", "fda_action_date", "days_from_goal", "outcome", "original_goal_date",
+                             "app_type", "ta"],
         "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "name": f"latest ({ver})",
                           "contentUrl": f"{URL}/{alias_rel}"},
                          {"@type": "DataDownload", "encodingFormat": "text/csv", "name": ver,
@@ -505,6 +623,8 @@ def main():
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{URL}"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#02060d"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{URL}"><style>{css}</style><script type="application/ld+json">{jsonld}</script><script type="application/ld+json">{ds_ld}</script></head><body><div class="wrap"><div class="top"><a class="brand" href="/">pdufa<b>.bio</b></a><div class="nav"><a href="/calendar">Calendar</a><a href="/decisions">Decisions</a><a href="/readouts">Readouts</a><a href="/research">Research</a></div></div><div class="bc"><a href="/">Home</a> &rsaquo; <a href="/research">Research</a> &rsaquo; <a href="/research/fda-decision-timing">Decision timing</a> &rsaquo; Since 2024</div><h1>Early, on the goal date, or late: FDA decisions since January 2024</h1><div class="sub">{lede} The median decision came {esc(fmt_med(median([x["delta"] for x in rows])))} the goal date.</div>
 <div class="box note"><b style="color:#e3ba5e">Definitions.</b> <b>Goal date in effect</b>: the PDUFA goal (target action) date that applied on the day the FDA acted, after any extension. <b>Early</b>: the FDA acted on a calendar day before that date. <b>On the goal date</b>: the same calendar day. <b>Late</b>: a calendar day after it. <b>CRL</b>: a complete response letter. <b>Split</b>: one action that approved part of an application and issued a CRL on another part the same day. Days are calendar days. A decision is counted in the year the FDA acted.</div>
 <h2>By year</h2>{yr_table}
+<h2>By application type</h2>{app_table}<p class="note">{len(orig)} decisions were on original applications (NDA or BLA) and {len(supp)} on supplements to an approved application (sNDA or sBLA): an original came before its goal date in {counts(orig)[0]} of {len(orig)} cases ({pct(counts(orig)[0], len(orig))}) and a supplement in {counts(supp)[0]} of {len(supp)} ({pct(counts(supp)[0], len(supp))}). The type is read from the application number our record gives for the action (an &ldquo;S-&rdquo; supplement number or a supplement named in the FDA record makes it a supplement); where one action covers two applications, the first one named decides. &ldquo;Other or not stated&rdquo; counts actions whose record names no application type ({len(by_app["Other or not stated"])}). Resubmissions after a complete response letter keep the type of the application they answer. Counts of past decisions, not a forecast for any pending application.</p>
+<h2>By therapeutic area</h2>{ta_table}<p class="note">Oncology: {oe_} of {len(onc)} early ({pct(oe_, len(onc))}), {oo_} on the goal date and {ol_} late. Other classified areas together: {ne_} of {len(non_onc)} early ({pct(ne_, len(non_onc))}), {no_} on the goal date and {nl_} late. The area is the dataset row&rsquo;s own therapeutic-area label where the decision is in the dataset, and otherwise is read from the indication our record names for the decision (the decision page&rsquo;s indication line, the census row&rsquo;s label or a quoted source sentence); nothing is assigned from a drug name alone, so {len(unc)} decisions whose records name no indication are shown as not classified. An area with fewer than {MIN_AREA_N} counted decisions is counted under &ldquo;Other areas&rdquo;{" (" + small_txt + ")" if small_txt else ""}. Autoimmune neuromuscular conditions (myasthenia gravis, CIDP) count under Immunology and inflammation, pulmonary arterial hypertension under Respiratory, lipid disorders under Cardiovascular, and pain and neuromuscular disease under Neurology and psychiatry. Small groups move a lot with one decision; these are counts of past decisions, not a forecast for any pending application.</p>
 <h2>How far from the goal date</h2>{dist}<p class="note">Earliest: {esc(short(earliest["drug"], 70))}, {abs(earliest["delta"])} {dw(earliest["delta"])} before its goal date of {esc(pretty(earliest["goal"]))}. Latest: {esc(short(latest["drug"], 70))}, {latest["delta"]} {dw(latest["delta"])} after its goal date of {esc(pretty(latest["goal"]))}.</p>
 <h2>CRLs by timing in this census</h2><div class="sub" style="font-size:14.5px">{ans_crl}</div>{out_table}<p class="note">This table counts only the candidates that were not picked by outcome: decisions on the pdufa.bio tracked list (2024 and 2025) and the 2026 calendar. The {len(letters)} decisions that entered the census because the FDA released their complete response letter are left out of it, because adding letters adds only CRLs or split actions and would inflate the share. So are the {n_fdagoal_tracked} tracked decisions whose goal date is known only from the FDA&rsquo;s own review: the FDA posts its review only once the application is approved, so these decisions were found because an approval followed (in that cycle or a later one), and adding them would tilt the table by outcome. Across every CRL or split action in the census, including those letters ({len(all_crl)}), {ce} came early, {co} on the goal date and {cl} late. Of the {L} late decisions, {len(late_crl)} ended in a CRL or split action. These are counts of what happened; the late group is small, and the page does not claim that timing causes an outcome.</p>
 <h2>Extended goal dates</h2><p class="note">{len(ext)} decisions had a goal date the FDA extended before it acted. Against the extended date in effect, {ee} came early, {eo} on it and {el} late. Where the original date is sourced ({len(ext_known)} of {len(ext)}), {oe} came before the original date, {oo} on it and {ol} after it. Each case is shown against both dates where the original date is sourced.</p><div class=tw><table><tr><th>Decision</th><th>Original goal</th><th>Extended goal</th><th>FDA action</th><th>Days vs extended</th><th>Outcome</th></tr>{ext_list}</table></div>
