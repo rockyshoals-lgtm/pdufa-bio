@@ -23,6 +23,7 @@ import sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, HERE)
 import readout_interim  # noqa: E402
+from readout_tip import is_tip, LABEL  # noqa: E402
 LIB = os.path.join(HERE, "pdufa_site_src", "api", "v1", "_lib.mjs").replace("\\", "/")
 
 JS = r"""
@@ -62,6 +63,8 @@ def _expected(typ, st, dp, d, end, today, reg=None, res=None):
         # audit 2026-10-11 section 2c: a passed window states what we found (resolve_past_readouts.py)
         res = res or {}
         if res.get("state") == "sponsor_release" and res.get("date"):
+            if is_tip(res):  # 2026-12-28: a trial-in-progress poster gives the study design only (readout_tip.py)
+                return LABEL + " " + str(res["date"])[:10]
             if res.get("kind") == "presentation":  # 2026-12-01: posted by the company, no press release
                 return "Company-posted presentation " + str(res["date"])[:10]
             return "Sponsor release " + str(res["date"])[:10]

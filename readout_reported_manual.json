@@ -902,7 +902,7 @@
    "outcome": "reported",
    "summary": "CG Oncology, Inc. reported this readout on 2026-11-16: “PIVOT-006 Phase 3 Registrational Trial Demonstrates Unprecedented Improvement in Recurrence-Free Survival (RFS) for Intermediate-Risk and High-Grade Ta Non-Muscle Invasive Bladder Cancer (NMIBC)” (press release).",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/16/3403439/0/en/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-ca.html",
-   "guided_window": "2026-12-02",
+   "guided_window": "2026-11",
    "note": "readout mine 2026-12-01, red-teamed against the company's release"
   },
   {
@@ -2439,7 +2439,7 @@
    "drug": "DISC-3405",
    "reported_date": "2026-12-14",
    "outcome": "reported",
-   "summary": "Disc Medicine, Inc. reported this readout on 2026-12-14: “Disc Medicine Shares Update from Phase 2 RESTORE-PV Trial of DISC-3405 at 68th American Society of Hematology (ASH) Annual Meeting, Highlighting Consistent Clinical Activity and Differentiated Profile in Polycythemia Vera” (company press release (GlobeNewswire)).",
+   "summary": "Disc Medicine, Inc. reported this readout on 2026-12-14. Its release of that day, headed on the Phase 2 RESTORE-PV trial in polycythemia vera, says: “Disc also presented initial results from a Phase 1b trial of DISC-3405 in patients with sickle cell disease at ASH.” (company press release (GlobeNewswire)).",
    "source_url": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-shares-update-phase-2-restore-pv-trial-disc-3405",
    "guided_window": "2026-12-12",
    "note": "readout mine 2026-12-14, red-teamed against the company's release"

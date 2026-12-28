@@ -10828,13 +10828,14 @@ export default [
    "decision_source_url": "https://download.open.fda.gov/crl/CRL_BLA761524_20261113.pdf",
    "announcement": "Summit Therapeutics 8-K filed 2026-11-16 (EX-99.1, release dated November 15, 2026)",
    "announcement_url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm",
-   "decision_quote": "Summit Therapeutics Inc. (NASDAQ: SMMT) today announced that the U.S. Food and Drug Administration (FDA) has issued a Complete Response Letter (CRL) regarding the Biologics License Application (BLA) for ivonescimab in combination with platinum-containing chemotherapy",
+   "decision_quote": "Substantial evidence of effectiveness is not established and the benefit-risk profile does not support approval.",
    "decision_note": "Per Summit: the FDA determined that substantial evidence of effectiveness is not established in the absence of a statistically significant overall survival improvement. The FDA's letter (BLA 761524) is dated November 13, 2026, one day before the November 14 goal date; Summit announced it on November 15.",
    "fda_action_date": "2026-11-13",
    "decision_date_note": "2026-11-16 is the first US trading day after Summit's announcement of Sunday, November 15, 2026; the FDA's letter is dated 2026-11-13.",
    "fda_action_source_url": "https://download.open.fda.gov/crl/CRL_BLA761524_20261113.pdf",
    "fda_action_record": "CRL letter CRL_BLA761524_20261113",
-   "announcement_date": "2026-11-15"
+   "announcement_date": "2026-11-15",
+   "announcement_quote": "Summit Therapeutics Inc. (NASDAQ: SMMT) today announced that the U.S. Food and Drug Administration (FDA) has issued a Complete Response Letter (CRL) regarding the Biologics License Application (BLA) for ivonescimab in combination with platinum-containing chemotherapy"
   },
   "oc": "CRL",
   "dcd": "2026-11-16"
@@ -11113,11 +11114,12 @@ export default [
    "decision_source_url": "https://download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf",
    "announcement": "Capricor Therapeutics press release, November 20, 2026 (GlobeNewswire, 7:55 PM ET)",
    "announcement_url": "https://www.globenewswire.com/news-release/2026/11/21/3407877/0/en/capricor-therapeutics-provides-regulatory-update-on-deramiocel-bla-for-duchenne-muscular-dystrophy.html",
-   "decision_quote": "Capricor Therapeutics (NASDAQ: CAPR) ... today announced that it received a Complete Response Letter (CRL) from the U.S. Food and Drug Administration (FDA) for its resubmitted Biologics License Application (BLA) for Deramiocel",
-   "decision_note": "Per Capricor, the CRL states that the FDA does not consider the data sufficient to establish substantial evidence of effectiveness and cites certain other clinical deficiencies. The release does not state the letter's own date; the date shown is Capricor's announcement (the evening of Friday November 20, two days before the November 22 goal date), so no early or late margin is stated. This is the second CRL for deramiocel; the first was announced July 11, 2025.",
+   "decision_quote": "Following this comprehensive review, we have concluded that we cannot grant final approval due to the following major deficiencies: (1) critical violations of proper study conduct that compromise the reliability and interpretability of the clinical evidence submitted in support of effectiveness, and (2) failure to provide substantial evidence of effectiveness for the proposed indication, independent of those conduct concerns.",
+   "decision_note": "The FDA's complete response letter (BL 125842) is dated November 20, 2026, 2 days before the November 22, 2026 goal date; Capricor announced it on the evening of November 20, and its release does not state the letter's date. Per Capricor, the CRL states that the FDA does not consider the data sufficient to establish substantial evidence of effectiveness and cites certain other clinical deficiencies. This is the second CRL for deramiocel; the first was announced July 11, 2025.",
    "fda_action_date": "2026-11-20",
    "fda_action_source_url": "https://download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf",
-   "fda_action_record": "CRL letter CRL_BLA125842_20261120"
+   "fda_action_record": "CRL letter CRL_BLA125842_20261120",
+   "announcement_quote": "Capricor Therapeutics (NASDAQ: CAPR) ... today announced that it received a Complete Response Letter (CRL) from the U.S. Food and Drug Administration (FDA) for its resubmitted Biologics License Application (BLA) for Deramiocel"
   },
   "oc": "CRL",
   "dcd": "2026-11-20"
@@ -18746,14 +18748,14 @@ export default [
   "id": "readout_alny_2027-02-28",
   "t": "ALNY",
   "company": "Alnylam Pharmaceuticals, Inc.",
-  "d": "2027-02-28",
-  "dp": "month",
+  "d": "2027-03-31",
+  "dp": "quarter",
   "name": "ALN-6400 Phase 2 clinical data",
   "type": "Readout",
   "ta": "Rare disease",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.businesswire.com/news/home/20261029142833/en/Alnylam-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Period-Progress/",
+  "url": "https://investors.alnylam.com/press-release/2026/alnylam-reports-positive-phase-1-results-for-pexamsiran-aln-6400-supporting-development-in-bleeding-disorders",
   "ua": "2026-11-17T19:57:31Z",
   "_d": {
    "nct_id": null,
@@ -18761,13 +18763,13 @@ export default [
    "market_cap_usd": null,
    "program": "ALN-6400",
    "trial": "Phase 2",
-   "guided_precision": "month",
-   "guided_window": "2027-02",
-   "guided_label": "in conjunction with its fourth quarter and full year 2026…",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q1",
+   "guided_label": "Q1 2027",
    "guided_form": "press release",
-   "guided_filed": "2026-10-29",
-   "guidance_text": "now expects to announce clinical data from the Phase 2 trial of ALN-6400 in patients with hereditary hemorrhagic telangiectasia (HHT) ... fourth quarter and full year 2026 earnings call in February 2027",
-   "source_url": "https://www.businesswire.com/news/home/20261029142833/en/Alnylam-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Period-Progress/",
+   "guided_filed": "2026-12-14",
+   "guidance_text": "Topline Phase 2 results in hereditary hemorrhagic telangiectasia to be shared in Q1 2027",
+   "source_url": "https://investors.alnylam.com/press-release/2026/alnylam-reports-positive-phase-1-results-for-pexamsiran-aln-6400-supporting-development-in-bleeding-disorders",
    "source": "company guidance (company release)",
    "readout_described": "Phase 2 clinical data",
    "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Alnylam Q3 release 2026-10-29 (Business Wire) contains both spans verbatim (ALN-6400 Phase 2 HHT clinical data with Q4/FY2026 earnings call in Feb 2027 -> month Feb 2027). FMP: no newer ALNY release on ALN-6400.",
@@ -18775,11 +18777,17 @@ export default [
     {
      "date": "2027-02-28",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-10-29)"
+    },
+    {
+     "date": "2027-03-31",
+     "changed": "2026-12-28",
+     "why": "Re-sourced to the company's newer statement (press release 2026-12-14): “Topline Phase 2 results in hereditary hemorrhagic telangiectasia to be shared in Q1 2027”. Was “in conjunction with its fourth quarter and full year 2026 earnings call in February 2027” (2026-10-29); window was February 2027, now the first quarter of 2027."
     }
    ],
-   "ta_basis": "Company release: indication stated as Hereditary hemorrhagic telangiectasia (HHT)"
+   "ta_basis": "Company release: indication stated as Hereditary hemorrhagic telangiectasia (HHT)",
+   "date_quote": "Topline Phase 2 results in hereditary hemorrhagic telangiectasia to be shared in Q1 2027"
   },
-  "dm": "2027-02"
+  "dm": "2027-03"
  },
  {
   "id": "readout_alny_2027-02-28-aln2232",
@@ -29115,7 +29123,7 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as Sickle cell disease",
-   "review": "Disc Medicine, Inc. reported this readout on 2026-12-14: “Disc Medicine Shares Update from Phase 2 RESTORE-PV Trial of DISC-3405 at 68th American Society of Hematology (ASH) Annual Meeting, Highlighting Consistent Clinical Activity and Differentiated Profile in Polycythemia Vera” (company press release (GlobeNewswire)).",
+   "review": "Disc Medicine, Inc. reported this readout on 2026-12-14. Its release of that day, headed on the Phase 2 RESTORE-PV trial in polycythemia vera, says: “Disc also presented initial results from a Phase 1b trial of DISC-3405 in patients with sickle cell disease at ASH.” (company press release (GlobeNewswire)).",
    "reported_source_url": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-shares-update-phase-2-restore-pv-trial-disc-3405"
   }
  },
@@ -36488,16 +36496,16 @@ export default [
    "market_cap_usd": null,
    "program": "cretostimogene grenadenorepvec (adjuvant intravesical)",
    "trial": "PIVOT-006, Phase 3",
-   "guided_precision": "day",
-   "guided_window": "2026-12-02",
-   "guided_label": "December 2, 2026, 4:16-4:23 p.m. PT (SUO late-breaking…",
+   "guided_precision": "month",
+   "guided_window": "2026-11",
+   "guided_label": "November 2026",
    "guided_form": "press release",
-   "guided_filed": "2026-11-25",
-   "guidance_text": "December 2, 2026, from 4:16-4:23 p.m. PT",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/25/3410154/0/en/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting.html",
+   "guided_filed": "2026-11-06",
+   "guidance_text": "PIVOT-006 (intermediate-risk and high-grade Ta ≤ 3cm NMIBC): Phase 3 topline data November 2026",
+   "source_url": "https://cgoncology.gcs-web.com/news-releases/news-release-details/cg-oncology-reports-third-quarter-2026-financial-results-and",
    "source": "company guidance (company release)",
-   "readout_described": "topline results, SUO late-breaking podium",
-   "date_quote": "December 2, 2026, from 4:16-4:23 p.m. PT",
+   "readout_described": "topline results (presented again at the SUO 2026 late-breaking podium, Dec 2)",
+   "date_quote": "PIVOT-006 (intermediate-risk and high-grade Ta ≤ 3cm NMIBC): Phase 3 topline data November 2026",
    "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened CG Oncology 11/25/2026 release: late-breaking podium 'Topline Results From PIVOT-006' (Phase 3 adjuvant intravesical cretostimogene), December 2, 2026 4:16-4:23 p.m. PT; SUO Dec 1-4, 2026 San Diego per release. Topline was already announced 11/16/2026, so this is a presentation of reported…",
    "date_history": [
     {
@@ -36508,11 +36516,22 @@ export default [
      "date": "2026-11-16",
      "changed": "2026-12-01",
      "why": "The company's release of 2026-11-16 reports this readout; a reported row carries the day it was reported. Was 2026-12-02 (day)."
+    },
+    {
+     "date": "2026-11-16",
+     "changed": "2026-12-28",
+     "why": "Guidance re-sourced to the company's last statement of timing before the readout (press release 2026-11-06): “PIVOT-006 (intermediate-risk and high-grade Ta ≤ 3cm NMIBC): Phase 3 topline data November 2026”. Was the 2026-11-25 release of the Dec 2 SUO talk, which came after the 2026-11-16 topline release."
     }
    ],
    "ta_basis": "Company release: indication stated as intermediate-risk non-muscle invasive bladder cancer",
    "review": "CG Oncology, Inc. reported this readout on 2026-11-16: “PIVOT-006 Phase 3 Registrational Trial Demonstrates Unprecedented Improvement in Recurrence-Free Survival (RFS) for Intermediate-Risk and High-Grade Ta Non-Muscle Invasive Bladder Cancer (NMIBC)” (press release).",
-   "reported_source_url": "https://www.globenewswire.com/news-release/2026/11/16/3403439/0/en/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-ca.html"
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/11/16/3403439/0/en/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-ca.html",
+   "later_presentation": {
+    "date": "2026-12-02",
+    "quote": "December 2, 2026, from 4:16-4:23 p.m. PT",
+    "what": "SUO 2026 late-breaking podium, Topline Results From PIVOT-006",
+    "url": "https://www.globenewswire.com/news-release/2026/11/25/3410154/0/en/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting.html"
+   }
   }
  },
  {
@@ -39987,8 +40006,8 @@ export default [
    "market_cap_usd": null,
    "program": "PBGENE-DMD",
    "trial": "Phase 1/2 FUNCTION-DMD",
-   "guided_precision": "half",
-   "guided_window": "2026-H2",
+   "guided_precision": "year",
+   "guided_window": "2026",
    "guided_label": "year-end 2026",
    "guided_form": "SEC 8-K EX-99.1 (Q3 2026 results)",
    "guided_filed": "2026-11-03",
@@ -40002,6 +40021,11 @@ export default [
     {
      "date": "2026-12-31",
      "note": "created 2026-11-26 from the company's own statement (SEC 8-K EX-99.1 (Q3 2026 results) 2026-11-03)"
+    },
+    {
+     "date": "2026-12-31",
+     "changed": "2026-12-28",
+     "why": "Precision corrected: the company's “year-end 2026” (SEC 8-K EX-99.1, 2026-11-03) is stored as the year 2026, as other year-end guidance is. Was stored as the second half of 2026."
     }
    ],
    "ta_basis": "Sponsor SEC filing: indication stated as Duchenne muscular dystrophy (DMD)",

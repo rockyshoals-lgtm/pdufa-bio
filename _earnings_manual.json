@@ -1620,9 +1620,11 @@
  ],
  "names": {
   "GLPG": "Lakefront Biotherapeutics (formerly Galapagos)",
-  "CSLLY": "CSL Limited"
+  "CSLLY": "CSL Limited",
+  "ACHV": "Achieve Life Sciences (AchieveRx)"
  },
  "shown_tickers": {
-  "GLPG": "LKFT"
+  "GLPG": "LKFT",
+  "ACHV": "QUIT, formerly ACHV"
  }
 }
