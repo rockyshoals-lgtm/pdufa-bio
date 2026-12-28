@@ -1,0 +1,32 @@
+{
+  "_note": "US federal holidays at the dates OPM lists them (the observed date when the legal holiday falls on a weekend), for the weekend and holiday line on /pdufa event pages (inject_goal_date_facts.py). Read from OPM's federal holiday page on 2026-12-28. OPM's footnotes: if a holiday falls on a Saturday, \"the preceding Friday will be treated as a holiday for pay and leave purposes\"; if it falls on a Sunday, \"the following Monday will be treated as a holiday for pay and leave purposes.\" A federal business day here is a Monday to Friday that is not one of these dates. Add a year from OPM's page before goal dates reach it; tests/test_weekend_goal_dates.py fails when an open goal date's year is missing.",
+  "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+  "source_name": "U.S. Office of Personnel Management, Federal Holidays",
+  "read_on": "2026-12-28",
+  "years": [2026, 2027],
+  "holidays": [
+    {"date": "2026-01-01", "name": "New Year's Day"},
+    {"date": "2026-01-19", "name": "Birthday of Martin Luther King, Jr."},
+    {"date": "2026-02-16", "name": "Washington's Birthday"},
+    {"date": "2026-05-25", "name": "Memorial Day"},
+    {"date": "2026-06-19", "name": "Juneteenth National Independence Day"},
+    {"date": "2026-07-03", "name": "Independence Day", "observed_for": "2026-07-04"},
+    {"date": "2026-09-07", "name": "Labor Day"},
+    {"date": "2026-10-12", "name": "Columbus Day"},
+    {"date": "2026-11-11", "name": "Veterans Day"},
+    {"date": "2026-11-26", "name": "Thanksgiving Day"},
+    {"date": "2026-12-25", "name": "Christmas Day"},
+    {"date": "2027-01-01", "name": "New Year's Day"},
+    {"date": "2027-01-18", "name": "Birthday of Martin Luther King, Jr."},
+    {"date": "2027-02-15", "name": "Washington's Birthday"},
+    {"date": "2027-05-31", "name": "Memorial Day"},
+    {"date": "2027-06-18", "name": "Juneteenth National Independence Day", "observed_for": "2027-06-19"},
+    {"date": "2027-07-05", "name": "Independence Day", "observed_for": "2027-07-04"},
+    {"date": "2027-09-06", "name": "Labor Day"},
+    {"date": "2027-10-11", "name": "Columbus Day"},
+    {"date": "2027-11-11", "name": "Veterans Day"},
+    {"date": "2027-11-25", "name": "Thanksgiving Day"},
+    {"date": "2027-12-24", "name": "Christmas Day", "observed_for": "2027-12-25"},
+    {"date": "2027-12-31", "name": "New Year's Day", "observed_for": "2028-01-01"}
+  ]
+}
