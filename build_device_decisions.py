@@ -44,6 +44,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from build_crl_companies import BASE, page  # noqa: E402
 from build_crl_facts import esc, pretty  # noqa: E402
+from fetch_fda_devices import c1_fix  # noqa: E402
 
 CACHE = os.path.join(HERE, "_fda_devices.json")
 HDE_CACHE = os.path.join(HERE, "_fda_hde.json")    # fetch_fda_hde.py: the FDA's listing of HDE approvals
@@ -190,7 +191,8 @@ def fetched_day(c):
 
 
 def name_of(r):
-    return (r.get("trade_name") or r.get("generic_name") or r.get("id") or "").strip()
+    # fetch_fda_devices.c1_fix repairs new fetches; this repairs rows cached before it ("SEISMIQ\x99" -> "SEISMIQ™")
+    return c1_fix(r.get("trade_name") or r.get("generic_name") or r.get("id") or "")
 
 
 def ticker_of(r):

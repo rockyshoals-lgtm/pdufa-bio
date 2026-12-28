@@ -50,6 +50,23 @@ HDE_URL = "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfhde/hde.cfm?id={
 FLOORS = {"PMA": 150, "De Novo": 150, "PMA panel-track supplement": 40}
 
 
+
+def c1_fix(s):
+    """openFDA passes some trade names through with Windows-1252 bytes read as Latin-1, so a trademark sign arrives as
+    the control character U+0099 ("SEISMIQ\x99") and curly quotes as U+0093/U+0094. Map C1 controls back through
+    cp1252 (U+0099 -> the trademark sign) and drop any that has no cp1252 meaning. (Red team, 2026-12-27: 125 names.)"""
+    out = []
+    for ch in str(s or ""):
+        o = ord(ch)
+        if 0x80 <= o <= 0x9F:
+            try:
+                out.append(bytes([o]).decode("cp1252"))
+            except UnicodeDecodeError:
+                pass
+        else:
+            out.append(ch)
+    return "".join(out).strip()
+
 def record_url(rid):
     if rid.startswith("DEN"):
         return DEN_URL.format(id=rid)
@@ -169,9 +186,9 @@ def pma_row(r, sec, aliases):
         "supplement_number": sup or None,
         "supplement_type": r.get("supplement_type") or None,
         "supplement_reason": r.get("supplement_reason") or None,
-        "applicant": (r.get("applicant") or "").strip(),
-        "trade_name": (r.get("trade_name") or "").strip(),
-        "generic_name": (r.get("generic_name") or "").strip(),
+        "applicant": c1_fix(r.get("applicant")),
+        "trade_name": c1_fix(r.get("trade_name")),
+        "generic_name": c1_fix(r.get("generic_name")),
         "product_code": (r.get("product_code") or "").strip(),
         "advisory_committee": (r.get("advisory_committee_description") or r.get("advisory_committee") or "").strip(),
         "decision_code": (r.get("decision_code") or "").strip(),
@@ -193,8 +210,8 @@ def den_row(r, sec, aliases):
     return {
         "id": num,
         "pathway": "De Novo",
-        "applicant": (r.get("applicant") or "").strip(),
-        "trade_name": (r.get("device_name") or "").strip(),
+        "applicant": c1_fix(r.get("applicant")),
+        "trade_name": c1_fix(r.get("device_name")),
         "generic_name": "",
         "product_code": (r.get("product_code") or "").strip(),
         "advisory_committee": (r.get("advisory_committee_description") or r.get("advisory_committee") or "").strip(),
