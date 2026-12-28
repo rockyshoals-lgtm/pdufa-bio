@@ -141,7 +141,11 @@ def readout_sections(rows, mon, sun, nmon, nsun, today, esc, pretty):
         d = r.get("_d") or {}
         return str(r.get("name") or d.get("program") or "")
 
-    reported = sorted((r for r in rd if res(r).get("state") == "sponsor_release" and inr(res(r).get("date"), mon, sun)),
+    # 2026-12-28 (red team lead): a trial-in-progress poster (readout_tip.is_tip) gives the study design only, no
+    # results, so it is not a readout reported this week.
+    from readout_tip import is_tip
+    reported = sorted((r for r in rd if res(r).get("state") == "sponsor_release" and not is_tip(res(r))
+                       and inr(res(r).get("date"), mon, sun)),
                       key=lambda r: (str(res(r).get("date")), str(r.get("t"))), reverse=True)
     guided = [r for r in rd if r.get("st") == "Guided" and not res(r)]
     dated = sorted((r for r in guided if r.get("dp") == "day" and inr(r.get("d"), mon, nsun)

@@ -94,6 +94,11 @@ function _liveStatus(e, today) {
        (resolve_past_readouts.py). A sponsor's own results release is the strongest fact and is served
        first, dated; "No topline as of {date}" replaces a bare "Window passed" once a check has run. */
     const res = e._d && e._d.resolution;
+    /* 2026-12-28 (red team lead): a trial-in-progress poster gives the study design only, never results. Mirrors
+       readout_tip.is_tip() and LABEL, which the ticker hubs, the month pages and the calendar feed already use. */
+    if (res && res.state === 'sponsor_release' && res.date
+        && /trial[- ]in[- ]progress/i.test([res.quote, res.note, res.headline].map(x => String(x || '')).join(' ')))
+      return 'Trial-in-progress poster, study design only, no results ' + String(res.date).slice(0, 10);
     /* 2026-12-01: a talk or poster the company posted on its own site (no press release) is named as that. */
     if (res && res.state === 'sponsor_release' && res.date && res.kind === 'presentation') return 'Company-posted presentation ' + String(res.date).slice(0, 10);
     if (res && res.state === 'sponsor_release' && res.date) return 'Sponsor release ' + String(res.date).slice(0, 10);

@@ -369,7 +369,8 @@
   "C173": {
    "area": "Neurology and psychiatry",
    "from": "decision page indication",
-   "text": "Acute Pain following bunionectomy or abdominoplasty surgery"
+   "text": "Acute Pain following bunionectomy or abdominoplasty surgery",
+   "why": "Kept under Neurology and psychiatry: this file counts pain under Neurology and psychiatry, and the page has no separate pain or anesthesia area."
   },
   "C175": {
    "area": "Neurology and psychiatry",
@@ -469,7 +470,8 @@
   "C204": {
    "area": "Immunology and inflammation",
    "from": "decision page indication",
-   "text": "Generalized myasthenia gravis (gMG), chronic inflammatory demyelinating polyneuropathy (CI"
+   "text": "Generalized myasthenia gravis (gMG), chronic inflammatory demyelinating polyneuropathy (CI",
+   "why": "Kept under Immunology and inflammation: this file counts autoimmune neuromuscular conditions (myasthenia gravis, CIDP) there."
   },
   "C205": {
    "area": "Oncology",
@@ -504,7 +506,8 @@
   "C213": {
    "area": "Immunology and inflammation",
    "from": "decision page indication",
-   "text": "Generalized myasthenia gravis (gMG)"
+   "text": "Generalized myasthenia gravis (gMG)",
+   "why": "Kept under Immunology and inflammation: this file counts autoimmune neuromuscular conditions (myasthenia gravis, CIDP) there."
   },
   "C215": {
    "area": "Oncology",
@@ -799,7 +802,8 @@
   "C314": {
    "area": "Immunology and inflammation",
    "from": "decision page indication",
-   "text": "Myasthenia gravis"
+   "text": "Myasthenia gravis",
+   "why": "Kept under Immunology and inflammation: this file counts autoimmune neuromuscular conditions (myasthenia gravis, CIDP) there."
   },
   "C315": {
    "area": "Infectious disease",

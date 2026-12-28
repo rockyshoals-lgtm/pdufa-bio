@@ -3451,6 +3451,76 @@
    "was": "The release of February 28, 2024 was labelled \"Full year 2023\".",
    "now": "It is labelled as the second half of 2023: Mesoblast's release reports its half-year ended December 31, 2023 (Mesoblast's fiscal year ends June 30).",
    "source": "https://www.globenewswire.com/news-release/2024/02/28/2837527/0/en/Mesoblast-Reports-Financial-Results-and-Operational-Update-for-Half-Year-Ended-December-31-2023.html"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/earnings/ACHV",
+   "was": "The earnings page named the company Achieve Life Sciences under ticker ACHV only. Achieve's common stock began trading on Nasdaq as QUIT on November 10, 2026, and it does business as AchieveRx.",
+   "now": "The page names the company Achieve Life Sciences (AchieveRx) and shows ticker QUIT, formerly ACHV, as /ticker/ACHV already did. The page keeps its ACHV address so existing links still work.",
+   "source": "https://www.globenewswire.com/news-release/2026/11/09/3398360/0/en/achieve-life-sciences-becomes-achieverx-the-quit-company-and-will-trade-under-the-ticker-quit.html"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/ticker/IRON",
+   "was": "The DISC-3405 sickle cell disease Phase 1b readout (DISC-3405-102, ASH 2026 poster) was shown as reported with only the headline of Disc's December 14, 2026 release, which names the RESTORE-PV trial in polycythemia vera, so the link read as another trial's report.",
+   "now": "The row quotes the sentence of that release that reports this trial: “Disc also presented initial results from a Phase 1b trial of DISC-3405 in patients with sickle cell disease at ASH.” The link and the reported day are unchanged.",
+   "source": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-shares-update-phase-2-restore-pv-trial-disc-3405"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/ticker/DTIL",
+   "was": "The published dataset (api/v1) stored Precision BioSciences' “year-end 2026” guidance for PBGENE-DMD initial safety data as a window covering the second half of 2026.",
+   "now": "It is stored as the year 2026 with the company's words, “year-end 2026”, as the site stores other year-end guidance.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069115/q32026earningsrelease_final.htm"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/ticker/CGON",
+   "was": "The PIVOT-006 Phase 3 topline row named as its guidance CG Oncology's November 25, 2026 release of its December 2 SUO talk, dated after the November 16, 2026 topline release it reports.",
+   "now": "Its guidance is now the company's last statement of timing before the readout, its November 6, 2026 third-quarter release: “Phase 3 topline data November 2026”. The reported day, November 16, is unchanged, and the SUO talk is kept as a later presentation.",
+   "source": "https://cgoncology.gcs-web.com/news-releases/news-release-details/cg-oncology-reports-third-quarter-2026-financial-results-and"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/ticker/ALNY",
+   "was": "ALN-6400 (pexamsiran) Phase 2 results in hereditary hemorrhagic telangiectasia were listed for February 2027, from Alnylam's October 29, 2026 release.",
+   "now": "Alnylam's newer release of December 14, 2026 says topline Phase 2 results are “to be shared in Q1 2027”. The row now shows the first quarter of 2027 and quotes it.",
+   "source": "https://investors.alnylam.com/press-release/2026/alnylam-reports-positive-phase-1-results-for-pexamsiran-aln-6400-supporting-development-in-bleeding-disorders"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/ticker/GERN",
+   "was": "The public API (api/v1) gave Geron's IMAGINE trial-in-progress poster (ASH 2026 #3402) the status “Company-posted presentation 2026-12-13”, though the poster described the study design and gave no results.",
+   "now": "The API now gives it the status “Trial-in-progress poster, study design only, no results 2026-12-13”, as the ticker page, the December readouts page and the calendar feed already did.",
+   "source": "https://ir.geron.com/news-releases/news-release-details/geron-corporation-announces-six-presentations-ash-2026-highlight"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/fda-decision/SMMT-2026-11-16",
+   "was": "The published dataset (api/v1) row for this decision named the FDA's complete response letter as the source of a quote that is Summit's wording from its November 15, 2026 release.",
+   "now": "The row's decision quote is now the letter's own words: “Substantial evidence of effectiveness is not established and the benefit-risk profile does not support approval.” Summit's wording is kept as the announcement's quote beside its release. The page's dates and outcome are unchanged.",
+   "source": "https://download.open.fda.gov/crl/CRL_BLA761524_20261113.pdf"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/fda-decision/CAPR-2026-11-20",
+   "was": "The published dataset (api/v1) row for this decision named the FDA's complete response letter as the source of a quote that is Capricor's wording from its November 20, 2026 release, and its note said the letter's own date was not known, so no early or late margin was stated.",
+   "now": "The row's decision quote is now the letter's own words, and Capricor's wording is kept as the announcement's quote. The note gives the letter's date, November 20, 2026, 2 days before the November 22 goal date, as the page already did. The page's dates and outcome are unchanged.",
+   "source": "https://download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/crl/after",
+   "was": "The Zircaix row named the product TLX250-CDx.",
+   "now": "It names it TLX250-Px (Zircaix), the name Telix uses in its December 15, 2026 resubmission release, and says it was named TLX250-CDx at the 2025 CRL. The 2025 CRL's own decision page keeps the name used then.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/15/3422193/0/en/telix-files-tlx250-px-zircaix-bla-with-u-s-fda.html"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/crl/after",
+   "was": "The page gave its status date as December 28, 2026, a UTC day.",
+   "now": "It gives December 27, 2026, the Eastern day on which its sources were read, which matches the site's own page date.",
+   "source": "https://www.pdufa.bio/crl/after"
   }
  ],
  "legacy": [
