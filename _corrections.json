@@ -3360,6 +3360,13 @@
    "was": "The October 15 line read \"the FDA approved , Merck Sharp And Dohme Llc, BLA761495 ORIG-1\", with the product name blank, because openFDA's record gives none.",
    "now": "The line now names the record by its application and submission (BLA761495 ORIG-1) and says openFDA gives no product name for it.",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761495Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/devices/decisions",
+   "was": "Device trade names that carry a trademark sign or curly quotes, as openFDA records them in cp1252 bytes, showed an invisible control character in place of the sign (for example SEISMIQ followed by a control character).",
+   "now": "Those names now show the sign itself (SEISMIQ™) or the curly quotes, read the way openFDA's bytes were written. No date, applicant or decision changed.",
+   "source": "https://open.fda.gov/apis/device/pma/"
   }
  ],
  "legacy": [
