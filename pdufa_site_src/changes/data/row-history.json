@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "1c06f9a1bec03a68fbc9554fe2d4f94e94929584",
- "last_time_et": "2026-12-27 23:10 ET",
- "versions": 972,
+ "last_commit": "e6ae2536d8c1c8624b47644a00716ddf331e2666",
+ "last_time_et": "2026-12-28 00:35 ET",
+ "versions": 974,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -50865,6 +50865,66 @@
    "name": "VELEXBRU (tirabrutinib) - primary central nervous system lymphoma (NDA, accelerated approval)",
    "st_was": "",
    "st_now": "Decided"
+  },
+  {
+   "sha": "e6ae2536d8c1c8624b47644a00716ddf331e2666",
+   "ts": "2026-12-28 00:35 ET",
+   "id": "readout_alny_2027-02-28",
+   "field": "d",
+   "old": "2027-02-28",
+   "new": "2027-03-31",
+   "t": "ALNY",
+   "name": "ALN-6400 Phase 2 clinical data",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "e6ae2536d8c1c8624b47644a00716ddf331e2666",
+   "ts": "2026-12-28 00:35 ET",
+   "id": "readout_alny_2027-02-28",
+   "field": "dp",
+   "old": "month",
+   "new": "quarter",
+   "t": "ALNY",
+   "name": "ALN-6400 Phase 2 clinical data",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "e6ae2536d8c1c8624b47644a00716ddf331e2666",
+   "ts": "2026-12-28 00:35 ET",
+   "id": "readout_alny_2027-02-28",
+   "field": "url",
+   "old": "https://www.businesswire.com/news/home/20261029142833/en/Alnylam-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Period-Progress/",
+   "new": "https://investors.alnylam.com/press-release/2026/alnylam-reports-positive-phase-1-results-for-pexamsiran-aln-6400-supporting-development-in-bleeding-disorders",
+   "t": "ALNY",
+   "name": "ALN-6400 Phase 2 clinical data",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "e6ae2536d8c1c8624b47644a00716ddf331e2666",
+   "ts": "2026-12-28 00:35 ET",
+   "id": "readout_alny_2027-02-28",
+   "field": "source_url",
+   "old": "https://www.businesswire.com/news/home/20261029142833/en/Alnylam-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Highlights-Recent-Period-Progress/",
+   "new": "https://investors.alnylam.com/press-release/2026/alnylam-reports-positive-phase-1-results-for-pexamsiran-aln-6400-supporting-development-in-bleeding-disorders",
+   "t": "ALNY",
+   "name": "ALN-6400 Phase 2 clinical data",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "e6ae2536d8c1c8624b47644a00716ddf331e2666",
+   "ts": "2026-12-28 00:35 ET",
+   "id": "readout_cgon_2026-12-02",
+   "field": "source_url",
+   "old": "https://www.globenewswire.com/news-release/2026/11/25/3410154/0/en/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting.html",
+   "new": "https://cgoncology.gcs-web.com/news-releases/news-release-details/cg-oncology-reports-third-quarter-2026-financial-results-and",
+   "t": "CGON",
+   "name": "cretostimogene grenadenorepvec (adjuvant intravesical) PIVOT-006, Phase 3 topline…",
+   "st_was": "Reported",
+   "st_now": "Reported"
   }
  ]
 }

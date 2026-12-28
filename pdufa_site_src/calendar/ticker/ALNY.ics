@@ -60,15 +60,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:readout_alny_2027-02-28@pdufa.bio
 DTSTAMP:20261117T195731Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270301
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
 SUMMARY:~ALNY Readout: ALN-6400 Phase 2 clinical data
-DESCRIPTION:Company guidance or FDA action window is known to the month onl
- y\; this entry spans the whole month rather than claiming a day. Area: Rar
- e disease. Status: Guided. Primary source: https://www.businesswire.com/ne
- ws/home/20261029142833/en/Alnylam-Pharmaceuticals-Reports-Third-Quarter-20
- 26-Financial-Results-and-Highlights-Recent-Period-Progress/ Source: pdufa.
- bio. Informational only\, not investment advice.
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Rare disease. Status: Guided. Primary so
+ urce: https://investors.alnylam.com/press-release/2026/alnylam-reports-pos
+ itive-phase-1-results-for-pexamsiran-aln-6400-supporting-development-in-bl
+ eeding-disorders Source: pdufa.bio. Informational only\, not investment ad
+ vice.
 URL:https://www.pdufa.bio/ticker/ALNY
 TRANSP:TRANSPARENT
 END:VEVENT
