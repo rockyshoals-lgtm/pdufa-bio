@@ -993,12 +993,20 @@
    "sig": "c56b6b87d2873e05"
   },
   "readout_alny_2027-02-28": {
-   "checked": "2026-12-24",
-   "verdict": "CONFIRMED",
+   "checked": "2026-12-27",
+   "verdict": "FIXED",
    "source": "https://investors.alnylam.com/press-release/2026/alnylam-reports-positive-phase-1-results-for-pexamsiran-aln-6400-supporting-development-in-bleeding-disorders",
    "by": "manual",
-   "note": "Alnylam's Dec 14, 2026 release: topline Phase 2 HHT results to be shared in Q1 2027. The Oct 29 Q3 release's February 2027 (with the Q4 call) falls inside it.",
-   "sig": "8759b0b268ab9be1"
+   "note": "Alnylam's Dec 14, 2026 release: topline Phase 2 HHT results to be shared in Q1 2027. Row moved from February 2027 (Oct 29 release) to Q1 2027.",
+   "sig": "fa7564c65f679135",
+   "prior": {
+    "checked": "2026-12-24",
+    "verdict": "CONFIRMED",
+    "source": "https://investors.alnylam.com/press-release/2026/alnylam-reports-positive-phase-1-results-for-pexamsiran-aln-6400-supporting-development-in-bleeding-disorders",
+    "by": "manual",
+    "note": "Alnylam's Dec 14, 2026 release: topline Phase 2 HHT results to be shared in Q1 2027. The Oct 29 Q3 release's February 2027 (with the Q4 call) falls inside it.",
+    "sig": "8759b0b268ab9be1"
+   }
   },
   "readout_alny_2027-02-28-aln2232": {
    "checked": "2026-12-24",
@@ -4868,44 +4876,84 @@
    "note": "Reported Dec 9 (8-K Ex 99.1)"
   },
   "readout_dnth_2028-12-31": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-27",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
+   "source": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm",
    "by": "manual",
-   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
-   "sig": "a751acc51863adab"
+   "note": "Dianthus's Dec 9, 2026 release (8-K EX-99.1): top-line results from the Phase 3 EMERGE trial in generalized Myasthenia Gravis in 2H’28. The earlier check cited the Dec 8 call notice, which does not mention EMERGE.",
+   "sig": "a751acc51863adab",
+   "prior": {
+    "checked": "2026-12-08",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
+    "by": "manual",
+    "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
+    "sig": "a751acc51863adab"
+   }
   },
   "readout_dnth_2027-12-31": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-27",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
+   "source": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm",
    "by": "manual",
-   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
-   "sig": "39663ce099fe4416"
+   "note": "Dianthus's Dec 9, 2026 release (8-K EX-99.1): expects to report top-line results from the Phase 3 CAPTIVATE trial Part A in CIDP by YE’27. The earlier check cited the Dec 8 call notice, which does not mention CAPTIVATE.",
+   "sig": "39663ce099fe4416",
+   "prior": {
+    "checked": "2026-12-08",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
+    "by": "manual",
+    "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
+    "sig": "39663ce099fe4416"
+   }
   },
   "readout_dnth_2028-12-31-clasepruba": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-27",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
+   "source": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm",
    "by": "manual",
-   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
-   "sig": "5261a576079d533e"
+   "note": "Dianthus's Dec 9, 2026 release (8-K EX-99.1): CAPTIVATE Part A top-line by YE’27 \"and from Part B by YE’28\". The earlier check cited the Dec 8 call notice, which does not mention CAPTIVATE.",
+   "sig": "5261a576079d533e",
+   "prior": {
+    "checked": "2026-12-08",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
+    "by": "manual",
+    "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
+    "sig": "5261a576079d533e"
+   }
   },
   "readout_dnth_2027-03-31": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-27",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395769/0/en/dianthus-therapeutics-highlights-recent-business-achievements-and-reports-q3-2026-financial-results.html",
    "by": "manual",
-   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
-   "sig": "f32be736fb1a554e"
+   "note": "Dianthus's Nov 4, 2026 Q3 release: preliminary DNTH212 healthy volunteer data expected in Q1’27. Its Dec 8 and Dec 9 releases do not mention DNTH212.",
+   "sig": "f32be736fb1a554e",
+   "prior": {
+    "checked": "2026-12-08",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
+    "by": "manual",
+    "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
+    "sig": "f32be736fb1a554e"
+   }
   },
   "readout_dnth_2027-12-31-dnth212": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-27",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
+   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395769/0/en/dianthus-therapeutics-highlights-recent-business-achievements-and-reports-q3-2026-financial-results.html",
    "by": "manual",
-   "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
-   "sig": "78d180640c21e3f0"
+   "note": "Dianthus's Nov 4, 2026 Q3 release: preliminary Part B SLE data expected in 2H’27. Its Dec 8 and Dec 9 releases do not mention DNTH212.",
+   "sig": "78d180640c21e3f0",
+   "prior": {
+    "checked": "2026-12-08",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
+    "by": "manual",
+    "note": "Dec 8 2026 release announces only the MoMeNtum results call for Dec 9; it does not mention this trial or change any earlier timeline",
+    "sig": "78d180640c21e3f0"
+   }
   },
   "readout_crvs_2027-03-31": {
    "checked": "2026-11-26",
@@ -6124,12 +6172,12 @@
    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
   },
   "readout_dtil_2026-12-31": {
-   "checked": "2026-12-24",
-   "verdict": "CONFIRMED",
+   "checked": "2026-12-27",
+   "verdict": "FIXED",
    "source": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069115/q32026earningsrelease_final.htm",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "sig": "f973faf15ed8cc47",
+   "by": "manual",
+   "note": "Precision BioSciences' Q3 release (Nov 3, 2026): initial safety data targeted for year-end 2026. Stored precision changed from half to year.",
+   "sig": "cc31631f4f1f4ec5",
    "prior": {
     "checked": "2026-11-26",
     "verdict": "CONFIRMED",

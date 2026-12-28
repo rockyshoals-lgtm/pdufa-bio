@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28",
+ "as_of": "2026-12-27",
  "about": "Where each 2025-26 Complete Response Letter on pdufa.bio's decision pages stands now. Each row quotes the newest primary source found (the FDA's letter or the sponsor's own release or filing). Built by build_crl_after.py.",
  "rows": [
   {
@@ -837,7 +837,7 @@
    "slug": "TLX-2025-08-28",
    "ticker": "TLX",
    "company": "Telix Pharmaceuticals",
-   "drug": "TLX250-CDx (Zircaix), kidney cancer PET imaging",
+   "drug": "TLX250-Px (Zircaix), kidney cancer PET imaging; named TLX250-CDx at the 2025 CRL",
    "application": "BLA 761401",
    "crl_date": "2025-08-27",
    "crl_basis": "FDA letter (a corrected letter dated April 10, 2026 states this action date)",
