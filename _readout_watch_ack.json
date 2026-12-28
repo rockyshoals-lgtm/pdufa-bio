@@ -847,6 +847,10 @@
   {
    "id": "readout_immx_2026-09-30",
    "reason": "2026-12-25: guided Q3 2026 topline not released; Immix's Sep 29, 2026 release is an interim update and the final readout is planned in 2027. Served 'Window passed, no topline announced; interim data released Sep 29, 2026' (resolution reviewed by hand 2026-12-25)."
+  },
+  {
+   "id": "readout_kpti_2026-12-15",
+   "reason": "Ruling 2026-10-03: recorded as the registry states it (TERMINATED, primary completion ACTUAL 2026-07-06); served as '... per registry'; no outcome inferred."
   }
  ],
  "note": "Reviewed readout-watcher signals. Shrink this list; never grow it silently."

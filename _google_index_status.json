@@ -14879,6 +14879,12 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/pdufa/RFL-remibetadex-npc": {
+"checked": "2026-12-28",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/pdufa/RHHBY": {
 "checked": "2026-12-24",
 "crawled": null,
@@ -15353,6 +15359,12 @@
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
+"/research/fda-letter-signing-times": {
+"checked": "2026-12-28",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/research/pdufa-stock-run-up-by-market-cap": {
 "checked": "2026-12-24",
 "crawled": "2026-11-22",
@@ -15423,6 +15435,12 @@
 "checked": "2026-12-23",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/ticker/AATD": {
+"checked": "2026-12-28",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/ABBV": {
@@ -16269,6 +16287,12 @@
 "checked": "2026-12-28",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/ticker/DRTS": {
+"checked": "2026-12-28",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/DSGN": {
@@ -17487,6 +17511,12 @@
 "checked": "2026-12-25",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/ticker/RFL": {
+"checked": "2026-12-28",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/RGNX": {

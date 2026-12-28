@@ -45,20 +45,6 @@ URL:https://www.pdufa.bio/ticker/KPTI
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:readout_kpti_2026-12-15@pdufa.bio
-DTSTAMP:20260711T152327Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20270101
-SUMMARY:~KPTI Readout: Selinexor
-DESCRIPTION:Company guidance or FDA action window is known to the month onl
- y\; this entry spans the whole month rather than claiming a day. Area: Hem
- atology. Status: Estimated. Primary source: https://clinicaltrials.gov/stu
- dy/NCT04442022 Source: pdufa.bio. Informational only\, not investment advi
- ce.
-URL:https://www.pdufa.bio/ticker/KPTI
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:readout_kpti_2026-12-12@pdufa.bio
 DTSTAMP:20261117T195731Z
 DTSTART;VALUE=DATE:20261212

@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 975,
-"last_sha": "1fdb07e3efede29f8dd9cae9cfa8d3b081dffa99",
-"last_ts": "2026-12-28 06:26 ET",
+"versions": 977,
+"last_sha": "84c31ad2e1c73b839ae866a12fd73a15f71f52f2",
+"last_ts": "2026-12-28 12:02 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -50910,6 +50910,54 @@
 "name": "cretostimogene grenadenorepvec (adjuvant intravesical) PIVOT-006, Phase 3 topline…",
 "st_was": "Reported",
 "st_now": "Reported"
+},
+{
+"sha": "84c31ad2e1c73b839ae866a12fd73a15f71f52f2",
+"ts": "2026-12-28 12:02 ET",
+"id": "pdufa_rfl_2027-06-28",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "RFL",
+"name": "Remibetadex (formerly Trappsol Cyclo) - Niemann-Pick disease type C (NDA, priority review)",
+"st_was": "",
+"st_now": "Upcoming"
+},
+{
+"sha": "84c31ad2e1c73b839ae866a12fd73a15f71f52f2",
+"ts": "2026-12-28 12:02 ET",
+"id": "readout_aatd_2027-12-31-serp01",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "AATD",
+"name": "SERP-01 Phase 1 additional clinical data (alpha-1 antitrypsin deficiency, in vivo base editing)",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "84c31ad2e1c73b839ae866a12fd73a15f71f52f2",
+"ts": "2026-12-28 12:02 ET",
+"id": "readout_drts_2027-06-30-impact",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "DRTS",
+"name": "Alpha DaRT with first-line chemotherapy, IMPACT pilot study (pancreatic cancer): initial data",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "84c31ad2e1c73b839ae866a12fd73a15f71f52f2",
+"ts": "2026-12-28 12:02 ET",
+"id": "readout_sls_2027-12-31-regal-analyses",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "SLS",
+"name": "galinpepimut-S Phase 3 REGAL additional analyses (secondary and prespecified endpoints), medical meeting presentation",
+"st_was": "",
+"st_now": "Guided"
 }
 ]
 }

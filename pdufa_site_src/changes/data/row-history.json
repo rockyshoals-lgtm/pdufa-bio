@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "1fdb07e3efede29f8dd9cae9cfa8d3b081dffa99",
- "last_time_et": "2026-12-28 06:26 ET",
- "versions": 975,
+ "last_commit": "84c31ad2e1c73b839ae866a12fd73a15f71f52f2",
+ "last_time_et": "2026-12-28 12:02 ET",
+ "versions": 977,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -50925,6 +50925,54 @@
    "name": "cretostimogene grenadenorepvec (adjuvant intravesical) PIVOT-006, Phase 3 topline…",
    "st_was": "Reported",
    "st_now": "Reported"
+  },
+  {
+   "sha": "84c31ad2e1c73b839ae866a12fd73a15f71f52f2",
+   "ts": "2026-12-28 12:02 ET",
+   "id": "pdufa_rfl_2027-06-28",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "RFL",
+   "name": "Remibetadex (formerly Trappsol Cyclo) - Niemann-Pick disease type C (NDA, priority review)",
+   "st_was": "",
+   "st_now": "Upcoming"
+  },
+  {
+   "sha": "84c31ad2e1c73b839ae866a12fd73a15f71f52f2",
+   "ts": "2026-12-28 12:02 ET",
+   "id": "readout_aatd_2027-12-31-serp01",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "AATD",
+   "name": "SERP-01 Phase 1 additional clinical data (alpha-1 antitrypsin deficiency, in vivo base editing)",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "84c31ad2e1c73b839ae866a12fd73a15f71f52f2",
+   "ts": "2026-12-28 12:02 ET",
+   "id": "readout_drts_2027-06-30-impact",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "DRTS",
+   "name": "Alpha DaRT with first-line chemotherapy, IMPACT pilot study (pancreatic cancer): initial data",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "84c31ad2e1c73b839ae866a12fd73a15f71f52f2",
+   "ts": "2026-12-28 12:02 ET",
+   "id": "readout_sls_2027-12-31-regal-analyses",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "SLS",
+   "name": "galinpepimut-S Phase 3 REGAL additional analyses (secondary and prespecified endpoints), medical meeting presentation",
+   "st_was": "",
+   "st_now": "Guided"
   }
  ]
 }

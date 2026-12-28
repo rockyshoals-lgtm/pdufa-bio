@@ -5257,6 +5257,11 @@
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
    "permanent": true
+  },
+  {
+   "source": "/pdufa/RFL",
+   "destination": "/pdufa/RFL-remibetadex-npc",
+   "permanent": true
   }
  ],
  "headers": [

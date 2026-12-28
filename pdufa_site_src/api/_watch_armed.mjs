@@ -1875,6 +1875,12 @@ export default {
    "st": "Decided",
    "url": "/ticker/REPL"
   },
+  "pdufa_rfl_2027-06-28": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/RFL-remibetadex-npc"
+  },
   "pdufa_rhhby_2026-09-25": {
    "dcd": "2026-09-25",
    "oc": "Approved",

@@ -7831,5 +7831,17 @@
    "ONO-4059(FREE BASE)",
    "Tirabrutinib"
   ]
+ },
+ "alpha-dart": {
+  "name": "Alpha DaRT",
+  "synonyms": []
+ },
+ "remibetadex": {
+  "name": "Remibetadex",
+  "synonyms": []
+ },
+ "serp-01": {
+  "name": "SERP-01",
+  "synonyms": []
  }
 }

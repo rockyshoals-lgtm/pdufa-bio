@@ -1407,6 +1407,24 @@
    "sti_concept": "MarketableSecuritiesCurrent",
    "sti_label": "Marketable securities, current"
   },
+  "RFL": {
+   "cash": 13000000,
+   "cik": "1713863",
+   "end": "2026-10-31",
+   "entity": "RAFAEL HOLDINGS, INC.",
+   "fetched": "2026-12-28",
+   "filing": {
+    "accn": "0001213900-26-129343",
+    "filed": "2026-12-14",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-10-31",
+    "how": "reported",
+    "start": "2026-08-01",
+    "val": -8695000
+   }
+  },
   "SRPT": {
    "cash": 472760000,
    "cik": "873303",
