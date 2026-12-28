@@ -5,11 +5,13 @@ Fails if _federal_holidays.json is missing, does not cite OPM, disagrees with th
 build_fda_approval_weekdays.holiday_of for a year it covers, or does not cover the year of an open goal date; if an
 open goal date known to the day that falls on a Saturday, Sunday or federal holiday lacks the line, or its line names
 the wrong weekday or the wrong last federal business day before it; if a weekday goal date that is not a holiday, or
-a goal date known only to a month, quarter or year, carries the line; or if the past-counts line differs from the
-decision timing study's own rows or shows with fewer than 10 such goal dates. The weekday and business-day arithmetic
+a goal date known only to a month, quarter or year, carries the line; or if a weekend or holiday line lacks its one
+link line to the decision timing study, or any /pdufa page shows counts from that study (red team, Dec 28: counts
+under a drug's own goal date read as a timing base rate for that drug). The weekday and business-day arithmetic
 here is this test's own, not the injector's.
 
-    python tests/test_weekend_goal_dates.py      (PLANT=wk shifts one expected weekday and must FAIL)
+    python tests/test_weekend_goal_dates.py      (PLANT=wk shifts one expected weekday and must FAIL;
+                                                  PLANT=n puts a count in one study line and must FAIL)
 """
 import datetime as dt
 import glob
@@ -30,7 +32,11 @@ MON = ["January", "February", "March", "April", "May", "June", "July", "August",
        "November", "December"]
 WD = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 WK = re.compile(r'<p data-gdf="weekend"[^>]*>(.*?) <span', re.S)
-PAST = re.compile(r'<p data-gdf="past"[^>]*>(.*?)</p>', re.S)
+STUDYL = re.compile(r'<p data-gdf="study"[^>]*>(.*?)</p>', re.S)
+TAG = re.compile(r"<[^>]+>")
+STUDY_TEXT = "How past FDA action dates compared with weekend and holiday goal dates: see the decision timing study."
+# wording of the counts line that was taken off event pages; none of it may come back
+COUNT_WORDS = re.compile(r"Past counts|FDA actions in this site|acted before the goal date in \d|data-gdf=\"past\"")
 
 
 def say(d):
@@ -82,8 +88,8 @@ def main():
     today = U.eastern_today()
     pages = G.open_rows(today)
     plant = os.environ.get("PLANT") == "wk"
+    plant_n = os.environ.get("PLANT") == "n"
     n_line = 0
-    want_past = G.past_counts()
     for f, (x, _row) in sorted(pages.items()):
         rel = os.path.relpath(f, G.SITE)
         s = io.open(f, encoding="utf-8", errors="replace").read()
@@ -116,24 +122,32 @@ def main():
         n_line += 1
         if html.unescape(lines[0]) != want:
             bad.append(f"{rel}: weekend line reads {html.unescape(lines[0])!r}, want {want!r}")
-        past = PAST.findall(s)
-        n, e, o, l = want_past
-        if n >= 10:
-            if len(past) != 1:
-                bad.append(f"{rel}: {len(past)} past-counts line(s), want 1")
-            elif not re.search(rf"of the {n} FDA actions .* before the goal date in {e}, on it in {o} and after it in {l}\.",
-                               past[0]):
-                bad.append(f"{rel}: past-counts line differs from the decision timing study ({n}: {e}/{o}/{l})")
-            elif "not a forecast" not in past[0] or G.STUDY not in past[0]:
-                bad.append(f"{rel}: past-counts line lacks 'not a forecast' or the study link")
-        elif past:
-            bad.append(f"{rel}: past-counts line shown with only {n} past weekend or holiday goal dates")
-    # a closed event's page must not keep the line
+        st = STUDYL.findall(s)
+        if len(st) != 1:
+            bad.append(f"{rel}: {len(st)} decision timing study link line(s), want 1")
+            continue
+        txt = html.unescape(TAG.sub("", st[0]))
+        if plant_n is True:
+            txt = txt.replace("dates:", "dates (71):", 1)
+            plant_n = "done"
+        if txt != STUDY_TEXT:
+            bad.append(f"{rel}: study link line reads {txt!r}, want {STUDY_TEXT!r}")
+        if re.search(r"\d", txt):
+            bad.append(f"{rel}: study link line shows a number: {txt!r}")
+        if f'<a href="{G.STUDY}">' not in st[0]:
+            bad.append(f"{rel}: study link line does not link {G.STUDY}")
+    # a closed event's page must not keep the line; no /pdufa page may show the study's counts
     for f in glob.glob(os.path.join(G.SITE, "pdufa", "*", "index.html")):
-        if f not in pages and G.B in io.open(f, encoding="utf-8", errors="replace").read():
+        s = io.open(f, encoding="utf-8", errors="replace").read()
+        if f not in pages and G.B in s:
             bad.append(f"{os.path.relpath(f, G.SITE)}: event is not open but the page keeps the goal-date block")
+        for m in G.STRIP.finditer(s):
+            if COUNT_WORDS.search(m.group(0)):
+                bad.append(f"{os.path.relpath(f, G.SITE)}: goal-date block shows decision timing counts")
     if plant is True:
         bad.append("PLANT=wk found no weekend goal date to plant on")
+    if plant_n is True:
+        bad.append("PLANT=n found no study link line to plant on")
     if bad:
         print("FAIL:\n  " + "\n  ".join(bad))
         return 1

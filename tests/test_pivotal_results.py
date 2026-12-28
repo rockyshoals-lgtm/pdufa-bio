@@ -3,7 +3,9 @@
 
 Fails if a record in _pivotal_results.json lacks a trial, a company, a quote, an https URL or an ISO date, or names a
 row the dataset does not hold; if an open row's page lacks its line, carries two, or shows a quote, URL or date that
-is not the stored record's; or if any page shows a pivotal line with no record behind it.
+is not the stored record's; if a record's table_note holds quotation marks or a dash other than a hyphen, or its page
+does not show it exactly once in the line; if a record in `rows` is also in `skipped`; or if any page shows a pivotal
+line with no record behind it.
 
     python tests/test_pivotal_results.py      (PLANT=q edits one shown quote and must FAIL)
 """
@@ -24,6 +26,7 @@ import inject_goal_date_facts as G  # noqa: E402
 LINE = re.compile(r'<p data-gdf="pivotal"[^>]*>(.*?)</p>', re.S)
 QUOTE = re.compile(r"\u201c(.*?)\u201d", re.S)
 HREF = re.compile(r'<a href="([^"]+)" rel="noopener">Source</a>')
+TNOTE = re.compile(r'<span data-gdf="table">(.*?)</span>', re.S)
 
 
 def main():
@@ -44,10 +47,18 @@ def main():
             bad.append(f"{k}: record has no quote")
         if not re.match(r"^https://[^\s<>\"]+$", str(r.get("url") or "")):
             bad.append(f"{k}: record lacks an https source URL")
+        tn = r.get("table_note")
+        if tn is not None and (not str(tn).strip() or re.search("[\u201c\u201d\u2013\u2014\"]", str(tn))):
+            bad.append(f"{k}: table_note is empty or holds quotation marks or a dash")
         try:
             dt.date.fromisoformat(str(r.get("date")))
         except ValueError:
             bad.append(f"{k}: record date {r.get('date')!r} is not YYYY-MM-DD")
+    for sk in doc.get("skipped") or []:
+        if sk.get("row_id") in recs:
+            bad.append(f"{sk.get('row_id')}: listed both as a row and as skipped")
+        if not str(sk.get("why") or "").strip():
+            bad.append(f"{sk.get('row_id')}: skipped without a reason")
     pages = G.open_rows(U.eastern_today())
     plant = os.environ.get("PLANT") == "q"
     shown = 0
@@ -78,6 +89,9 @@ def main():
         hrefs = HREF.findall(lines[0])
         if [html.unescape(h) for h in hrefs] != [rec["url"]]:
             bad.append(f"{rel}: source link is not the stored record's URL")
+        tns = [html.unescape(t) for t in TNOTE.findall(lines[0])]
+        if tns != ([rec["table_note"]] if rec.get("table_note") else []):
+            bad.append(f"{rel}: table note on the page differs from the stored record")
         d = dt.date.fromisoformat(rec["date"])
         if f"{G.MONTHS[d.month - 1]} {d.day}, {d.year}" not in txt or not txt.startswith("<b>Pivotal trial:</b> "):
             bad.append(f"{rel}: line lacks the 'Pivotal trial:' label or the release date")

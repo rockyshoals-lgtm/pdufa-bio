@@ -1,5 +1,5 @@
 {
- "_note": "One line per open PDUFA row: the pivotal trial supporting the application and its result in the company's own words, copied verbatim (quotes may be a contiguous excerpt of a longer sentence) from the URL, a release dated `date` (the company's own dateline, US Eastern for US issuers). Rendered by inject_goal_date_facts.py; tests/test_pivotal_results.py checks each line against this file. Read 2026-12-28 for goal dates from Dec 28, 2026 to Mar 31, 2027. Nothing computed, no interpretation. `ties_to_application` records how the source links the trial to the application (data for review, not rendered). Rows skipped are listed in `skipped` with the reason.",
+ "_note": "One line per open PDUFA row: the pivotal trial supporting the application and its result in the company's own words, copied verbatim (quotes may be a contiguous excerpt of a longer sentence) from the URL, a release dated `date` (the company's own dateline, US Eastern for US issuers). Rendered by inject_goal_date_facts.py; tests/test_pivotal_results.py checks each line against this file. Read 2026-12-28 for goal dates from Dec 28, 2026 to Mar 31, 2027. Nothing computed, no interpretation. `ties_to_application` records how the source links the trial to the application (data for review, not rendered). Rows skipped are listed in `skipped` with the reason. A record may carry `table_note`: a plain-words reading of a figure the same release gives only in a table (for example a placebo arm), rendered after the quotes and outside quotation marks.",
  "read_on": "2026-12-28",
  "rows": [
   {
@@ -44,12 +44,13 @@
    "trial": "Essential3 (two Phase 3 studies)",
    "company": "Praxis Precision Medicines",
    "quotes": [
-    "In Study 1, there was a statistically significant and clinically meaningful 4.3 point mean improvement in the mADL11 score at Week 8",
+    "In Study 1, there was a statistically significant and clinically meaningful 4.3 point mean improvement in the mADL11 score at Week 8 (p<0.0001)",
     "Study 2 met its pre-specified primary endpoint"
    ],
    "url": "https://investors.praxismedicines.com/news-releases/news-release-details/praxis-precision-medicines-announces-positive-topline-results-1",
    "date": "2025-10-16",
-   "ties_to_application": "release title: Positive Topline Results from Two Pivotal Phase 3 Studies"
+   "ties_to_application": "release title: Positive Topline Results from Two Pivotal Phase 3 Studies",
+   "table_note": "The release's Study 1 results table lists the Day 56 change from baseline in mADL11 as -4.3 for ulixacaltamide (n=199) and -1.7 for placebo (n=233), p-value <0.0001."
   },
   {
    "row_id": "pdufa_phar_2027-01-30",
@@ -94,7 +95,7 @@
    "trial": "SUNMO (phase III)",
    "company": "Roche",
    "quotes": [
-    "the Lunsumio VELO and Polivy combination demonstrated a 59% reduction in risk of disease progression or death"
+    "the Lunsumio VELO and Polivy combination demonstrated a 59% reduction in risk of disease progression or death (progression-free survival [PFS]) compared to MabThera®/Rituxan® (rituximab), gemcitabine and oxaliplatin (R-GemOx)"
    ],
    "url": "https://www.roche.com/media/releases/med-cor-2026-06-18",
    "date": "2026-06-18",
@@ -142,7 +143,7 @@
    "trial": "RAINIER (Phase 3, Week 36 interim analysis)",
    "company": "Vertex Pharmaceuticals",
    "quotes": [
-    "The RAINIER trial met its primary objective: patients treated with povetacicept achieved a 52.0% reduction from baseline in urine protein to creatinine ratio"
+    "The RAINIER trial met its primary objective: patients treated with povetacicept achieved a 52.0% reduction from baseline in urine protein to creatinine ratio (UPCR) at Week 36, with a statistically significant and clinically meaningful 49.8% UPCR reduction compared to placebo (P<0.0001)."
    ],
    "url": "https://www.businesswire.com/news/home/20260601424914/en",
    "date": "2026-06-01",
@@ -166,7 +167,7 @@
    "trial": "HAELO (Phase 3)",
    "company": "Intellia Therapeutics",
    "quotes": [
-    "HAELO met its primary and all key secondary endpoints, demonstrating an 87% reduction (p<0.0001) in mean monthly attacks"
+    "HAELO met its primary and all key secondary endpoints, demonstrating an 87% reduction (p<0.0001) in mean monthly attacks for lonvo-z compared with placebo during the efficacy evaluation period (weeks 5 to 28)."
    ],
    "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526385194/ntla-ex99_1.htm",
    "date": "2026-09-08",
@@ -183,18 +184,6 @@
    "url": "https://www.businesswire.com/news/home/20250717218246/en",
    "date": "2025-07-17",
    "ties_to_application": "BMS Q2 2026 release (the row's source): The acceptance was supported by results from the Phase 3 INDEPENDENCE study."
-  },
-  {
-   "row_id": "pdufa_atra_2027-03-31",
-   "page": "/pdufa/ATRA-tabelecleucel",
-   "trial": "ALLELE",
-   "company": "Atara Biotherapeutics",
-   "quotes": [
-    "demonstrated a statistically significant 48.8% Objective Response Rate (ORR) (p<0.0001)"
-   ],
-   "url": "https://investors.atarabio.com/news-events/press-releases/detail/376/atara-biotherapeutics-announces-u-s-fda-acceptance-and",
-   "date": "2025-07-24",
-   "ties_to_application": "release on the earlier BLA's acceptance, which names ALLELE as the pivotal study"
   }
  ],
  "skipped": [
@@ -253,6 +242,42 @@
   {
    "row_id": "pdufa_eton_2027-03-29",
    "why": "no pivotal efficacy trial result in the sources read"
+  },
+  {
+   "row_id": "pdufa_atra_2027-03-31",
+   "why": "the ALLELE result was from Atara's July 2025 release, before the FDA's January 9, 2026 complete response letter; Atara's January 12, 2026 release says the CRL \"claims that the single arm ALLELE trial, which was previously confirmed by the FDA as adequate to support the BLA filing, is no longer considered to be adequate to provide evidence of effectiveness for accelerated approval.\" (https://www.sec.gov/Archives/edgar/data/1604464/000119312526010342/d34257dex991.htm)"
+  },
+  {
+   "row_id": "pdufa_bhvn_2027-03-31",
+   "why": "goal date is held on this site only as the quarter (Q1 2027), outside the day-precision scope"
+  },
+  {
+   "row_id": "pdufa_teva_2027-03-31_ecopipam",
+   "why": "goal date is held on this site only as the quarter (Q1 2027), outside the day-precision scope"
+  },
+  {
+   "row_id": "pdufa_tak_2027-03-31_zasocitinib",
+   "why": "goal date is held on this site only as the quarter (Q1 2027), outside the day-precision scope"
+  },
+  {
+   "row_id": "pdufa_azn_2027-03-31_tozorakimab",
+   "why": "goal date is held on this site only as the quarter (Q1 2027), outside the day-precision scope"
+  },
+  {
+   "row_id": "pdufa_crmd_2027-03-31_rezzayo",
+   "why": "goal date is held on this site only as the quarter (Q1 2027), outside the day-precision scope"
+  },
+  {
+   "row_id": "pdufa_argx_2027-02-28",
+   "why": "goal date is held on this site only as the month (February 2027), outside the day-precision scope"
+  },
+  {
+   "row_id": "pdufa_regn_2027-02-28",
+   "why": "goal date is held on this site only as the month (February 2027), outside the day-precision scope"
+  },
+  {
+   "row_id": "pdufa_regn_2027-03-31_libtayo",
+   "why": "goal date is held on this site only as the month (March 2027), outside the day-precision scope"
   }
  ]
 }

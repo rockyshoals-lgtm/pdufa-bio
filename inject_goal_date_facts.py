@@ -5,14 +5,15 @@
    US federal holiday, the page says so in one calendar-fact line and names the last federal business day before it,
    for example "January 10, 2027 is a Sunday. The last federal business day before it is Friday, January 8, 2027."
    Holidays come from _federal_holidays.json, read from OPM's federal holiday page (the observed dates OPM lists).
-   No claim is made about when the FDA will act. Below it, one line of past counts from this site's own decision
-   timing study (build_decision_timing_since_2024.py, the same rows and the same weekend and holiday flag that page
-   uses): how many past weekend or holiday goal dates saw the FDA act before, on and after the goal date. It is shown
-   only when the study has at least MIN_PAST such goal dates, and it is worded as past counts, not a forecast.
+   No claim is made about when the FDA will act. Below it, one link line to this site's decision timing study, which
+   compares past FDA action dates with weekend and holiday goal dates. The page shows no counts from that study (red
+   team, Dec 28: counts under a drug's own goal date read as a timing base rate for that drug).
 
 2. Pivotal trial result. For rows listed in _pivotal_results.json, one line "Pivotal trial: <trial>" with the
    company's own result words in quotation marks, the source link and the release date. Nothing is computed or
-   interpreted: the quote is copied from the stored record, which holds the words as read from the source.
+   interpreted: the quote is copied from the stored record, which holds the words as read from the source. Where the
+   same release gives a comparator figure only in a table, the record's table_note reads it out in plain words,
+   after the quotes and outside quotation marks.
 
 Both lines sit in one marker block <!--GDF:B--> ... <!--GDF:E-->, just after the date's source line (<!--SRC:END-->),
 else before Copy as Markdown or Key facts. Pages whose event is no longer open lose the block. Idempotent. The page
@@ -49,7 +50,6 @@ STRIP = re.compile(re.escape(B) + ".*?" + re.escape(E), re.S)
 MONTHS = U.MONTHS
 DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 STUDY = "/research/fda-decision-timing/since-2024"
-MIN_PAST = 10
 
 
 def load_holidays():
@@ -89,23 +89,10 @@ def weekend_fact(day, today, hol, years):
     return s, p
 
 
-def past_counts():
-    """(n, early, on, late) for past goal dates on a weekend or federal holiday, from the decision timing study."""
-    import build_decision_timing_since_2024 as T
-    _doc, r45, _dropped = T.load_2024_2025()
-    rows = r45 + T.load_2026()
-    wk = [x for x in rows if T.goal_flag(x["goal"])]
-    b = [T.bucket(x["delta"]) for x in wk]
-    return len(wk), b.count("early"), b.count("on"), b.count("late")
-
-
-def past_line(c):
-    n, e, o, l = c
-    if n < MIN_PAST:
-        return ""
-    return (f'Past counts, not a forecast: of the {n} FDA actions in this site&rsquo;s '
-            f'<a href="{STUDY}">decision timing study</a> (2024 to date) whose goal date fell on a Saturday, Sunday '
-            f'or US federal holiday, the FDA acted before the goal date in {e}, on it in {o} and after it in {l}.')
+def past_line():
+    """The one link line shown under a weekend or holiday goal date. No counts."""
+    return ('How past FDA action dates compared with weekend and holiday goal dates: see the '
+            f'<a href="{STUDY}">decision timing study</a>.')
 
 
 def load_pivotal():
@@ -118,8 +105,9 @@ def load_pivotal():
 def pivotal_line(r):
     qs = " and ".join(f"&ldquo;{html.escape(q, quote=False)}&rdquo;" for q in r["quotes"])
     d = dt.date.fromisoformat(r["date"])
+    tn = f' <span data-gdf="table">{html.escape(r["table_note"], quote=False)}</span>' if r.get("table_note") else ""
     return (f'<b>Pivotal trial:</b> {html.escape(r["trial"], quote=False)}. {html.escape(r["company"], quote=False)}, '
-            f'{long_day(d)}: {qs} <a href="{html.escape(r["url"])}" rel="noopener">Source</a>.')
+            f'{long_day(d)}: {qs}{tn} <a href="{html.escape(r["url"])}" rel="noopener">Source</a>.')
 
 
 def open_rows(today):
@@ -145,7 +133,7 @@ def open_rows(today):
 
 
 def lines_for(x, row, today, hol, years, past, piv):
-    """The block's lines for one page: (weekend sentence or "", past line or "", pivotal line or "")."""
+    """The block's lines for one page: (weekend sentence or "", study link line or "", pivotal line or "")."""
     wk = pl = pv = ""
     if x["date"] and x["date_precision"] == "day":
         f = weekend_fact(x["date"], today, hol, years)
@@ -165,7 +153,7 @@ def block(wk, pl, pv):
                   f'<span style="color:var(--mut2)">(Federal holidays as listed by '
                   f'<a href="https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/" rel="noopener">OPM</a>.)</span></p>')
         if pl:
-            ps.append(f'<p data-gdf="past" style="margin:0 0 4px;color:var(--mut2)">{pl}</p>')
+            ps.append(f'<p data-gdf="study" style="margin:0 0 4px;color:var(--mut2)">{pl}</p>')
     if pv:
         ps.append(f'<p data-gdf="pivotal" style="margin:0 0 4px">{pv}</p>')
     return f'{B}<div class="note gdf" style="margin:8px 0;font-size:13.5px;line-height:1.6">{"".join(ps)}</div>{E}'
@@ -184,7 +172,7 @@ def want_blocks(today=None):
     today = today or U.eastern_today()
     hol, years, _ = load_holidays()
     piv = load_pivotal()
-    past = past_line(past_counts())
+    past = past_line()
     out = {}
     for f, (x, row) in open_rows(today).items():
         out[f] = lines_for(x, row, today, hol, years, past, piv)
