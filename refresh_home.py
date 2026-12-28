@@ -17,7 +17,8 @@ There is no generator for index.html in the repo, so this is it. It does three t
   1. DROP rows that are no longer pending. Source of truth = the SLATE in api/data.js, which
      build_slate_from_crawl.py now sweeps against the decisions archive. If a (ticker, date) is
      gone from the slate, the FDA has ruled and the row must leave the homepage.
-  2. RECOMPUTE every countdown from TODAY, off the row's own printed PDUFA date.
+  2. RECOMPUTE every countdown from TODAY, off the row's own printed PDUFA date. (Since 2026-12-28 the cell
+     carries that goal date instead, and the page's hydrator counts it at view time.)
   3. PROMOTE the newly-decided into "Recently decided", newest first, capped at 10.
 
 Rows are PATCHED, never regenerated: each carries a sparkline SVG built from price history we
@@ -94,12 +95,12 @@ def main():
         if key not in slate:
             dropped.append((key, r))          # FDA has ruled; off the homepage it goes
             continue
-        # recompute the countdown from TODAY, not from whenever this page was last built
-        n = (dt.date.fromisoformat(pd_.group(1)) - TODAY).days
-        n = max(n, 0)
-        lab = 'day' if n == 1 else 'days'
-        r2 = re.sub(r'<span class="cd"><b>\d+</b><i>\w+</i></span>',
-                    f'<span class="cd"><b>{n}</b><i>{lab}</i></span>', r, count=1)
+        # 2026-12-28 (OMW): the cell carries the row's goal DATE (build_home_board.cd_cell), not a count from TODAY.
+        # A baked count was right only on the day it was written (and TODAY here is this machine's day, Pacific on Yo,
+        # RULE 1); the page's hydrator counts the date in the viewer's Eastern day. An older count cell is rewritten.
+        from build_home_board import cd_cell
+        r2 = re.sub(r'<span class="cd"(?: data-due="[^"]*")?><b>(?:\d+|<time [^>]*>[^<]*</time>)</b><i>\w+</i></span>',
+                    lambda _m: cd_cell(pd_.group(1)), r, count=1)
         if r2 != r:
             retimed += 1
         kept.append(r2)
@@ -155,6 +156,8 @@ def main():
     else:
         print('  recently-decided: nothing new to promote')
 
+    from build_home_board import ensure_hydrator
+    h = ensure_hydrator(h)   # the view-time count for the date cells (2026-12-28)
     open(HOME, 'w', encoding='utf-8').write(h)
     print(f'\nwrote {HOME}  ({orig} -> {len(h)} chars)')
     return 0

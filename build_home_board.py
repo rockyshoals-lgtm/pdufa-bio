@@ -431,6 +431,67 @@ def _verified_labels():
     return _VL
 
 
+_MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+
+def cd_cell(date):
+    """The countdown cell of a day-dated board row, as built: the goal date itself, never a day count.
+
+    2026-12-28 (OMW): <span class="cd" data-due="2026-12-30"><b><time datetime="2026-12-30">Dec 30</time></b>
+    <i>2026</i></span>. Without script (a crawler, a cached copy, an outside audit) the cell names the goal day, which
+    stays true on any day it is read. HYDRATOR rewrites <b> and <i> to the count ("2" "days", "1" "day", "0" "today",
+    "0" "due") from the viewer's Eastern day, so a reader with script sees the same cell as before. The date is set
+    smaller so "Dec 30" fits the 50px cell; the count replaces the <time> and keeps the cell's own 18px size."""
+    d = dt.date.fromisoformat(str(date)[:10])
+    iso = d.isoformat()
+    return (f'<span class="cd" data-due="{iso}"><b><time datetime="{iso}" style="font-size:12px;white-space:nowrap">'
+            f'{_MON[d.month - 1]} {d.day}</time></b><i>{d.year}</i></span>')
+
+
+# The board's view-time recount. It sits inside the page's closing <script>, between these two JS comments, so a
+# rebuild replaces it whole and leaves the rest of that script (the freshness stamp) as it is. The first run finds the
+# older hydrator by its opening comment and its last statement instead.
+HYDRATOR_B, HYDRATOR_E = "/*CDH:B*/", "/*CDH:E*/"
+HYDRATOR = HYDRATOR_B + """
+/* Countdown hydrator. Each board row's cell ships its GOAL DATE (2026-12-28, OMW):
+   <span class="cd" data-due="2026-12-30"><b><time datetime="2026-12-30">Dec 30</time></b><i>2026</i></span>
+   A crawler, a reader without script or a cached copy read days later still sees a true date. At VIEW time this turns
+   the cell into the day count from TODAY IN EASTERN TIME (RULE 1), the day the hero's "Updated" stamp names, not the
+   viewer's own: "N days", "1 day", "0 today", and "0 due" once the goal has passed with no outcome posted.
+   A cell without data-due falls back to the row's own "PDUFA YYYY-MM-DD" text. Window and TBA cells carry neither and
+   are left as built. Scoped to a.row cells: /decisions reuses class="cd" for other rows. Fails silently: if anything
+   throws, the baked date simply remains. */
+(function(){try{
+  var t0; try{var e=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'}).split('-'); t0=Date.UTC(+e[0],+e[1]-1,+e[2]);}catch(x){}
+  if(t0==null||isNaN(t0)){var now=new Date(); t0=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());}
+  var rows=document.querySelectorAll('a.row');
+  for(var n=0;n<rows.length;n++){
+    var row=rows[n], cd=row.querySelector('span.cd'); if(!cd) continue;
+    var b=cd.querySelector('b'), i=cd.querySelector('i'); if(!b) continue;
+    var m=(cd.getAttribute('data-due')||'').match(/^(\\d{4})-(\\d{2})-(\\d{2})$/)||(row.textContent||'').match(/PDUFA\\s(\\d{4})-(\\d{2})-(\\d{2})/); if(!m) continue;
+    var d=Math.round((Date.UTC(+m[1],+m[2]-1,+m[3])-t0)/864e5); if(isNaN(d)) continue;
+    if(d>0){ b.textContent=d; if(i) i.textContent=(d===1?'day':'days'); }
+    else if(d===0){ b.textContent='0'; if(i) i.textContent='today'; }
+    else { b.textContent='0'; if(i) i.textContent='due'; }   /* goal date passed, outcome not yet posted: awaiting */
+  }
+  document.documentElement.setAttribute('data-cd-hydrated','1');
+}catch(e){}})();
+""" + HYDRATOR_E
+_OLD_HYDRATOR = re.compile(r"/\* Countdown hydrator.*?data-cd-hydrated','1'\);\s*\}catch\(e\)\{\}\}\)\(\);", re.S)
+
+
+def ensure_hydrator(html):
+    """Put the current HYDRATOR in the page, replacing the marked one or, on the first run, the older unmarked one."""
+    i, j = html.find(HYDRATOR_B), html.find(HYDRATOR_E)
+    if i >= 0 and j > i:
+        return html[:i] + HYDRATOR + html[j + len(HYDRATOR_E):]
+    new, k = _OLD_HYDRATOR.subn(lambda _m: HYDRATOR, html, count=1)
+    if not k:
+        print("  !! countdown hydrator not found in index.html: cells show their goal dates without a live count "
+              "(tests/test_home_countdown_static.py fails)")
+    return new
+
+
 def render_upcoming(cats, key, decided_tickers=()):
     rows = []
     ds = _dataset_rows()
@@ -458,17 +519,14 @@ def render_upcoming(cats, key, decided_tickers=()):
                 f'<span class="dg"><bdi class="dn">{drug}</bdi> · {esc(label)}</span>{_ap(c, tk, date, ds)}</span>{sparkline(poly_closes(key, tk))}'
                 f'{coh_chip(cap)}</a>')   # 2026-11-18: window rows get the same labeled chip (change 6 missed them)
             continue
-        d = (TODAY - dt.date.fromisoformat(date)).days * -1
-        # A PDUFA date that has passed with no outcome posted yet must not render as "-1 days".
-        # The client hydrator already rewrote this to "0 due" at view time, but the BAKED html is
-        # what crawlers index and what a reader sees before JS runs, and "-1 days" reads as a bug.
-        cd_n, cd_u = (str(d), "days" if d != 1 else "day") if d > 0 else \
-                     ("0", "today" if d == 0 else "due")
+        # 2026-12-28 (OMW): the cell ships the goal DATE, not a day count. A count baked at build time is true only on
+        # the Eastern day it was built; a crawler's or an auditor's cached copy read "6 days" for a Dec 30 goal on
+        # Dec 28. The date is true whenever it is read, and the page's hydrator (HYDRATOR) turns it into the live
+        # count, "today" or "due" in the viewer's Eastern day.
         drug = esc(card_name(c.get("drug") or c.get("name") or tk, href, qualify=(tk, card_name(c.get("drug") or c.get("name") or tk)) in _clash))
         spk = sparkline(poly_closes(key, tk))
         rows.append(
-            f'<a class="row" href="{href}"><span class="cd"><b>{cd_n}</b>'
-            f'<i>{cd_u}</i></span>'
+            f'<a class="row" href="{href}">{cd_cell(date)}'
             f'<span class="mid"><span class="tk">{esc(tk)} <em class="cap">{esc(cap)}</em></span>'
             f'<span class="dg"><bdi class="dn">{drug}</bdi> · PDUFA {date}</span>{_ap(c, tk, date, ds)}</span>{spk}'
             f'{coh_chip(cap)}</a>')
@@ -747,6 +805,7 @@ def main():
 
     html = open(HOME, encoding="utf-8").read()
     html = replace_block(html, '<div class="list">', render_upcoming(cats, key, {r[0] for r in decs}))
+    html = ensure_hydrator(html)   # 2026-12-28: the cells carry goal dates; this script counts them at view time
     html = replace_block(html, '<div class="decs">', render_decided(decs, key))
     html = place_legend(html)      # 2026-12-06: one shared line for the pills and the cohort chip
     html = stamp_study_size(html)  # keep the headline study count from drifting
