@@ -57589,5 +57589,208 @@ export default [
    ],
    "runup_summary": null
   }
+ },
+ {
+  "id": "readout_gmab_2027-03-31-liger-hn2",
+  "t": "GMAB",
+  "company": "Genmab A/S",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "name": "petosemtamab Phase 3 LiGeR-HN2 topline (head and neck cancer)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://genmab.gcs-web.com/static-files/0ef844b2-a6f4-4a82-94c0-d6e8e560bc0d",
+  "ua": "2026-12-27T22:40:10Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Head and neck squamous cell carcinoma (HNSCC)",
+   "market_cap_usd": null,
+   "program": "petosemtamab",
+   "trial": "LiGeR-HN2 (Phase 3)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q1",
+   "guided_label": "Q1 2027",
+   "guided_form": "company presentation (R&D Update slides)",
+   "guided_filed": "2026-12-16",
+   "guidance_text": "Phase 3 LiGeR-HN2 topline results expected Q1 2027",
+   "source_url": "https://genmab.gcs-web.com/static-files/0ef844b2-a6f4-4a82-94c0-d6e8e560bc0d",
+   "source": "company guidance (company release)",
+   "readout_described": "topline results",
+   "date_quote": "Phase 3 LiGeR-HN2 topline results expected Q1 2027",
+   "red_team": "2026-12-27: found by an OMW sweep (second reader's notes), then re-opened at the company's own source; quote, program, timing and date checked. Slide 5 (2027 Priorities) also reads “LiGeR-HN2 topline results in Q1”. The slides name HNSCC for petosemtamab (LiGeR-HN1 in 1L HNSCC); the LiGeR-HN2 line of therapy is not stated there.",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-27 from the company's own statement (company presentation (R&D Update slides) 2026-12-16)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Head and neck squamous cell carcinoma (HNSCC)"
+  },
+  "dm": "2027-03"
+ },
+ {
+  "id": "readout_nbtx_2027-01-23-asco-gi",
+  "t": "NBTX",
+  "company": "Nanobiotix S.A.",
+  "d": "2027-01-23",
+  "dp": "month",
+  "name": "NBTXR3 Phase 1 pancreatic cancer capecitabine cohort (JNJ-1900), updated data at 2027 ASCO GI",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001760854/000117184326008149/exh_991.htm",
+  "ua": "2026-12-27T22:40:10Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Locally advanced or borderline resectable pancreatic ductal adenocarcinoma",
+   "market_cap_usd": null,
+   "program": "JNJ-1900 (NBTXR3) with radiotherapy and concurrent capecitabine",
+   "trial": "Phase 1 study sponsored by MD Anderson (capecitabine cohort)",
+   "guided_precision": "window",
+   "guided_window": "2027-01-21..2027-01-23",
+   "guided_label": "2027 ASCO Gastrointestinal Cancers Symposium, January 21-23, 2027",
+   "guided_form": "6-K exhibit 99.1",
+   "guided_filed": "2026-12-17",
+   "guidance_text": "updated data from the completed capecitabine cohort, including safety and early efficacy signals to be presented at the 2027 ASCO Gastrointestinal Cancers Symposium.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001760854/000117184326008149/exh_991.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "updated safety and early efficacy data (presentation)",
+   "date_quote": "updated data from the completed capecitabine cohort, including safety and early efficacy signals to be presented at the 2027 ASCO Gastrointestinal Cancers Symposium.",
+   "red_team": "2026-12-27: found by an OMW sweep (second reader's notes), then re-opened at the company's own source; quote, program, timing and date checked. The release gives no session day; the Moscone Center event listing gives the meeting as January 21 - January 23, 2027, matching the site's ASCO GI conference row. The study is listed under the release's heading for studies of NBTXR3 sponsored by The University of Texas MD Anderson Cancer Center.",
+   "date_history": [
+    {
+     "date": "2027-01-23",
+     "note": "created 2026-12-27 from the company's own statement (6-K exhibit 99.1 2026-12-17)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Locally advanced or borderline resectable pancreatic ductal adenocarcinoma",
+   "meeting_dates": "moscone.com lists the 2027 ASCO GI Cancers Symposium as January 21 - January 23, 2027",
+   "meeting_dates_url": "https://moscone.com/events/american-society-clinical-oncology-gi-cancers-symposium-2027"
+  },
+  "dm": "2027-01"
+ },
+ {
+  "id": "readout_azn_2027-06-30-balanced-hf",
+  "t": "AZN",
+  "company": "AstraZeneca",
+  "d": "2027-06-30",
+  "dp": "year",
+  "name": "balcinrenone/dapagliflozin Phase 3 BalanceD-HF data readout",
+  "type": "Readout",
+  "ta": "Cardiovascular",
+  "cap": "Large",
+  "st": "Guided",
+  "url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
+  "ua": "2026-12-27T22:40:10Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Heart failure patients with renal impairment (eGFR 20-60 ml/min) with heart failure event within the last 6 months",
+   "market_cap_usd": null,
+   "program": "balcinrenone/dapagliflozin",
+   "trial": "Phase 3 BalanceD-HF",
+   "guided_precision": "half",
+   "guided_window": "2027-H1",
+   "guided_label": "Data anticipated: H1 2027",
+   "guided_form": "company presentation",
+   "guided_filed": "2026-10-30",
+   "guidance_text": "Data anticipated: H1 2027",
+   "source_url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
+   "source": "company guidance (company release)",
+   "readout_described": "data readout",
+   "date_quote": "Data anticipated: H1 2027",
+   "red_team": "2026-12-27: found by an OMW sweep (second reader's notes), then re-opened at the company's own source; quote, program, timing and date checked. The appendix's BalanceD-HF block (NCT06307652, Phase III, balcinrenone/dapagliflozin) reads “Data anticipated: H1 2027”.",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "note": "created 2026-12-27 from the company's own statement (company presentation 2026-10-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Heart failure patients with renal impairment (eGFR 20-60 ml/min) with heart failure event within the last 6 months",
+   "nct_stated": "NCT06307652"
+  }
+ },
+ {
+  "id": "readout_azn_2027-06-30-baxduo-baltic",
+  "t": "AZN",
+  "company": "AstraZeneca",
+  "d": "2027-06-30",
+  "dp": "year",
+  "name": "baxdrostat/dapagliflozin Phase 2 BaxDuo-Baltic data readout",
+  "type": "Readout",
+  "ta": "Nephrology",
+  "cap": "Large",
+  "st": "Guided",
+  "url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
+  "ua": "2026-12-27T22:40:10Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "CKD and high blood pressure",
+   "market_cap_usd": null,
+   "program": "baxdrostat/dapagliflozin",
+   "trial": "Phase 2 BaxDuo-Baltic",
+   "guided_precision": "half",
+   "guided_window": "2027-H1",
+   "guided_label": "Data anticipated: H1 2027",
+   "guided_form": "company presentation",
+   "guided_filed": "2026-10-30",
+   "guidance_text": "Data anticipated: H1 2027",
+   "source_url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
+   "source": "company guidance (company release)",
+   "readout_described": "data readout",
+   "date_quote": "Data anticipated: H1 2027",
+   "red_team": "2026-12-27: found by an OMW sweep (second reader's notes), then re-opened at the company's own source; quote, program, timing and date checked. The appendix's BaxDuo-Baltic block (NCT07222917, Phase II, baxdrostat/dapagliflozin) reads “Data anticipated: H1 2027”.",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "note": "created 2026-12-27 from the company's own statement (company presentation 2026-10-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: CKD and high blood pressure",
+   "nct_stated": "NCT07222917"
+  }
+ },
+ {
+  "id": "readout_sxtp_2027-01-31-babesiosis",
+  "t": "SXTP",
+  "company": "60 Degrees Pharmaceuticals, Inc.",
+  "d": "2027-01-31",
+  "dp": "month",
+  "name": "tafenoquine study in hospitalized babesiosis (randomized, placebo-controlled): primary and secondary endpoint results",
+  "type": "Readout",
+  "ta": "Infectious Disease",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001946563/000121390026106979/ea030776101ex99-2.htm",
+  "ua": "2026-12-27T22:40:10Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Severe babesiosis (hospitalized patients)",
+   "market_cap_usd": null,
+   "program": "tafenoquine (added to standard of care)",
+   "trial": "Randomized, placebo-controlled study (NCT06207370)",
+   "guided_precision": "month",
+   "guided_window": "2027-01",
+   "guided_label": "in January 2027",
+   "guided_form": "8-K exhibit 99.2",
+   "guided_filed": "2026-10-06",
+   "guidance_text": "The Company plans to unblind the study and report its primary and secondary endpoint results in January 2027, and to submit a request for a pre- supplemental New Drug Application (sNDA) meeting with the U.S. Food and Drug Administration (FDA) that same month.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001946563/000121390026106979/ea030776101ex99-2.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "primary and secondary endpoint results",
+   "date_quote": "The Company plans to unblind the study and report its primary and secondary endpoint results in January 2027, and to submit a request for a pre- supplemental New Drug Application (sNDA) meeting with the U.S. Food and Drug Administration (FDA) that same month.",
+   "red_team": "2026-12-27: found by an OMW sweep (second reader's notes), then re-opened at the company's own source; quote, program, timing and date checked. The company's October 27, 2026 release (wire copy) again says it “expects to unblind” the study “in January 2027.” No later company statement moving it was found.",
+   "date_history": [
+    {
+     "date": "2027-01-31",
+     "note": "created 2026-12-27 from the company's own statement (8-K exhibit 99.2 2026-10-06)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Severe babesiosis (hospitalized patients)",
+   "nct_stated": "NCT06207370"
+  },
+  "dm": "2027-01"
  }
 ];

@@ -641,6 +641,17 @@
    "key_dates_read": "2026-11-28"
   },
   {
+   "code": "Tandem",
+   "name": "Tandem Meetings of ASTCT and CIBMTR",
+   "start": "2027-02-17",
+   "end": "2027-02-20",
+   "city": "Orlando, US",
+   "focus": "Blood and marrow transplantation, cell therapy",
+   "source": "https://cibmtr.org/CIBMTR/Meetings/Tandem-Meetings",
+   "verified_on": "2026-12-27",
+   "quote": "Orlando, FL February 17-20, 2027 Pre-Meeting: February 16, 2027"
+  },
+  {
    "code": "AAAAI",
    "name": "American Academy of Allergy, Asthma & Immunology Annual Meeting",
    "start": "2027-02-19",
@@ -734,6 +745,17 @@
    ]
   },
   {
+   "code": "ELCC",
+   "name": "European Lung Cancer Congress",
+   "start": "2027-03-17",
+   "end": "2027-03-20",
+   "city": "Munich, DE",
+   "focus": "Oncology, lung",
+   "source": "https://www.esmo.org/meeting-calendar/european-lung-cancer-congress-2027",
+   "verified_on": "2026-12-27",
+   "quote": "Join ELCC 2027 in Munich, 17-20 March"
+  },
+  {
    "code": "AAD",
    "name": "American Academy of Dermatology Annual Meeting",
    "start": "2027-03-19",
@@ -819,6 +841,16 @@
    "venue": "Amsterdam RAI"
   },
   {
+   "code": "SGO",
+   "name": "SGO Annual Meeting on Gynecologic Cancer",
+   "start": "2027-03-19",
+   "end": "2027-03-22",
+   "city": "Phoenix, US",
+   "focus": "Oncology, gynecologic",
+   "source": "https://www.sgo.org/events/annual-meeting/",
+   "verified_on": "2026-12-27"
+  },
+  {
    "code": "CROI",
    "name": "Conference on Retroviruses and Opportunistic Infections",
    "start": "2027-03-21",
@@ -827,6 +859,18 @@
    "focus": "HIV and infectious disease",
    "source": "https://www.croiconference.org/save-the-date-croi-2027/",
    "verified_on": "2026-11-30"
+  },
+  {
+   "code": "MDA",
+   "name": "MDA Clinical and Scientific Conference",
+   "start": "2027-03-21",
+   "end": "2027-03-24",
+   "city": "Orlando, US",
+   "focus": "Neuromuscular disease",
+   "source": "https://mdaconference.org/",
+   "verified_on": "2026-12-27",
+   "venue": "Rosen Shingle Creek",
+   "quote": "Join us in-person or for our virtual conference, March 21-24, 2027 at the Rosen Shingle Creek in Orlando, FL."
   },
   {
    "code": "AACR",
@@ -942,7 +986,7 @@
    "end": "2027-04-12",
    "city": "Houston, US",
    "focus": "Cardiovascular",
-   "source": "https://accscientificsession.acc.org/",
+   "source": "https://www.acc.org/-/media/Non-Clinical/Files-PDFs-Excel-MS-Word-etc/ACC27/A27022-ACC27-WCC-Media-and-Communications-Policies.pdf",
    "key_dates_source": "https://accscientificsession.acc.org/Submit-Your-Science/Late-Breaking-Clinical-Trials",
    "key_dates_read": "2026-11-28",
    "key_dates_page": "Late-Breaking Clinical Trials",
@@ -977,7 +1021,22 @@
      "kind": "meeting",
      "what": "ACC.27 together with the World Congress of Cardiology, Houston"
     }
-   ]
+   ],
+   "organiser_hosts": [
+    "accscientificsession.acc.org"
+   ],
+   "verified_on": "2026-12-27"
+  },
+  {
+   "code": "EBMT",
+   "name": "EBMT Annual Meeting",
+   "start": "2027-04-11",
+   "end": "2027-04-14",
+   "city": "Rotterdam, NL",
+   "focus": "Blood and marrow transplantation, cell therapy",
+   "source": "https://www.ebmt.org/annual-meeting/about",
+   "verified_on": "2026-12-27",
+   "quote": "taking place in Rotterdam, the Netherlands, from 11-14 April 2027."
   },
   {
    "code": "AAN",
@@ -1055,6 +1114,18 @@
      "what": "APA 2027 Annual Meeting, New York City"
     }
    ]
+  },
+  {
+   "code": "ARVO",
+   "name": "Association for Research in Vision and Ophthalmology Annual Meeting",
+   "start": "2027-05-02",
+   "end": "2027-05-06",
+   "city": "San Diego, US",
+   "focus": "Ophthalmology",
+   "source": "https://www.arvo.org/annual-meeting/meeting-info/meeting-info",
+   "verified_on": "2026-12-27",
+   "venue": "San Diego Convention Center",
+   "quote": "For 2027, the Meeting will be hosted May 2 - 6 in San Diego, Calif."
   },
   {
    "code": "ASGCT",
@@ -1205,7 +1276,7 @@
    "end": "2027-05-18",
    "city": "Washington DC, US",
    "focus": "GI and hepatology",
-   "source": "https://ddw.org/",
+   "source": "https://www.aasld.org/digestive-disease-weekr-2027",
    "key_dates_source": "https://ddw.org/presenters/submit-an-abstract/",
    "key_dates_read": "2026-11-28",
    "key_dates_page": "Submit an Abstract",
@@ -1252,7 +1323,21 @@
      "kind": "meeting",
      "what": "Digestive Disease Week 2027, Washington, D.C. and online"
     }
-   ]
+   ],
+   "organiser_hosts": [
+    "ddw.org"
+   ],
+   "verified_on": "2026-12-27"
+  },
+  {
+   "code": "ECO",
+   "name": "European Congress on Obesity",
+   "start": "2027-05-18",
+   "end": "2027-05-21",
+   "city": "Munich, DE",
+   "focus": "Obesity",
+   "source": "https://www.eco2027.org/",
+   "verified_on": "2026-12-27"
   },
   {
    "code": "AUA",
@@ -1344,6 +1429,17 @@
    "focus": "Endocrinology",
    "source": "https://endocrine.org/meetings-and-events/endo-future-meetings",
    "verified_on": "2026-11-26"
+  },
+  {
+   "code": "SNMMI",
+   "name": "Society of Nuclear Medicine and Molecular Imaging Annual Meeting",
+   "start": "2027-06-05",
+   "end": "2027-06-08",
+   "city": "Washington DC, US",
+   "focus": "Nuclear medicine and radiopharmaceuticals",
+   "source": "https://snmmi.org/AM",
+   "verified_on": "2026-12-27",
+   "quote": "Washington, D.C., from June 5-8, 2027"
   },
   {
    "code": "EULAR",

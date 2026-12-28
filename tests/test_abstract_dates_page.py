@@ -78,7 +78,11 @@ def test_abstract_dates_page():
         if not os.path.exists(os.path.join(SITE, "conference", sl, "index.html")):
             bad.append(f"row {i + 1}: links /conference/{sl}, which does not exist")
         c = by_code.get(w["code"])
-        if not c or host(html.unescape(src)) != host(c.get("source") or ""):
+        # 2026-12-27: organiser_hosts names a second organiser-owned host the key dates were read on (DDW: ddw.org,
+        # with the row's organiser link on AASLD's DDW 2027 page); tests/test_conference_key_dates.py checks its shape.
+        hosts = ({host(c.get("source") or "")} | {host("https://" + h) for h in (c.get("organiser_hosts") or [])
+                                                  if isinstance(h, str)}) if c else set()
+        if not c or host(html.unescape(src)) not in hosts:
             bad.append(f"row {i + 1}: organiser link {src} is not on {w['code']}'s own host")
         if w["last"] < asof:
             bad.append(f"row {i + 1}: {w['when']} has passed")

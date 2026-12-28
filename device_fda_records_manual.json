@@ -1,0 +1,23 @@
+{
+ "_about": "FDA device decisions read straight from the FDA's own PMA or De Novo database record page while openFDA (which fetch_fda_devices.py reads) does not carry them yet. openFDA's device endpoints are refreshed about weekly and can trail the FDA's databases by one to three weeks. build_device_decisions.py adds a row here only when its id is not in _fda_devices.json, so a row retires by itself the day openFDA carries the record, and openFDA's own fields then replace these. Each row: id, pathway, decision_code, decision_date, the other fields as the FDA record page prints them, fda_url (the record page, exactly as fetch_fda_devices.record_url builds it from the id), read_on (Eastern date the page was read) and note. No ticker field: the builder gives a ticker by the same rules as fetch_fda_devices.py (exact one-company SEC name, or a sourced alias). Add a row only for a decision the FDA record page shows, never from a press release alone.",
+ "rows": [
+  {
+   "id": "P260005",
+   "pathway": "PMA",
+   "pma_number": "P260005",
+   "supplement_number": null,
+   "applicant": "Grail, Inc.",
+   "trade_name": "Galleri",
+   "generic_name": "Test System for Detection of Multiple Types of Cancer",
+   "product_code": "SKG",
+   "advisory_committee": "Molecular Genetics",
+   "decision_code": "APPR",
+   "date_received": "2026-01-29",
+   "decision_date": "2026-12-15",
+   "expedited_review": false,
+   "fda_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P260005",
+   "read_on": "2026-12-27",
+   "note": "The FDA's PMA record P260005 lists applicant Grail, Inc., trade name Galleri, date received 01/29/2026, decision date 12/15/2026, an Approval Order and an approval order statement that begins \"Approval for Galleri\". The FDA's 2026 Device Approvals page (https://www.fda.gov/medical-devices/recently-approved-devices/2026-device-approvals) lists Galleri - P260005 with approval date 12/15/2026. openFDA's pma.json (last updated 2026-12-14) holds no record for P260005 as of 2026-12-27. The record page prints no decision code; APPR stands for the approval order the page links, and openFDA's own code replaces it when openFDA carries the record."
+  }
+ ]
+}
