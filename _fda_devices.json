@@ -1,6 +1,6 @@
 {
  "count": 1341,
- "fetched": "2026-12-27T16:57:42Z",
+ "fetched": "2026-12-28T13:04:38Z",
  "rows": [
   {
    "advisory_committee": "Medical Genetics",
@@ -58,7 +58,7 @@
    "supplement_type": null,
    "ticker": "BSX",
    "ticker_match": "alias",
-   "trade_name": "SEISMIQ\u0099 IVL Coronary System"
+   "trade_name": "SEISMIQ\u2122 IVL Coronary System"
   },
   {
    "advisory_committee": "Pathology",
@@ -427,7 +427,7 @@
    "supplement_type": null,
    "ticker": "BDX",
    "ticker_match": "alias",
-   "trade_name": "Liverty\u0099 TIPS Stent Graft"
+   "trade_name": "Liverty\u2122 TIPS Stent Graft"
   },
   {
    "advisory_committee": "Ophthalmic",
@@ -469,7 +469,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "SELUTION SLR\u0099 014 PTCA Drug-Eluting Balloon"
+   "trade_name": "SELUTION SLR\u2122 014 PTCA Drug-Eluting Balloon"
   },
   {
    "advisory_committee": "Medical Genetics",
@@ -511,7 +511,7 @@
    "supplement_type": "Panel Track",
    "ticker": "TMO",
    "ticker_match": "alias",
-   "trade_name": "Oncomine\u0099 Dx Express Test"
+   "trade_name": "Oncomine\u2122 Dx Express Test"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -532,7 +532,7 @@
    "supplement_type": "Panel Track",
    "ticker": "ABT",
    "ticker_match": "alias",
-   "trade_name": "TactiFlex\u0099 Duo Ablation Catheter, Sensor Enabled\u0099 (A-TFDM-D, A-TFDM-F, A-TFDM-J, A-TFDM-DD, A-TFDM-DF, A-TFDM-FF, A-TFDM"
+   "trade_name": "TactiFlex\u2122 Duo Ablation Catheter, Sensor Enabled\u2122 (A-TFDM-D, A-TFDM-F, A-TFDM-J, A-TFDM-DD, A-TFDM-DF, A-TFDM-FF, A-TFDM"
   },
   {
    "advisory_committee": "Unknown",
@@ -622,7 +622,7 @@
    "product_code": "SJA",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "ReneuRx\u0099 (Neural Ice)"
+   "trade_name": "ReneuRx\u2122 (Neural Ice)"
   },
   {
    "advisory_committee": "Neurology",
@@ -691,7 +691,7 @@
    "product_code": "SIW",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "Aletta\u00ae Autonomous Robotic Phlebotomy Device (ARPD\u0099) (Gen1 US)"
+   "trade_name": "Aletta\u00ae Autonomous Robotic Phlebotomy Device (ARPD\u2122) (Gen1 US)"
   },
   {
    "advisory_committee": "Pathology",
@@ -812,7 +812,7 @@
    "supplement_type": null,
    "ticker": "FRNM",
    "ticker_match": "sec_name",
-   "trade_name": "SimpleScreen\u0099 CRC"
+   "trade_name": "SimpleScreen\u2122 CRC"
   },
   {
    "advisory_committee": "Ear, Nose, Throat",
@@ -833,7 +833,7 @@
    "supplement_type": "Panel Track",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "HiResolution\u0099 Bionic Ear System"
+   "trade_name": "HiResolution\u2122 Bionic Ear System"
   },
   {
    "advisory_committee": "General, Plastic Surgery",
@@ -849,7 +849,7 @@
    "product_code": "SIR",
    "ticker": "JNJ",
    "ticker_match": "alias",
-   "trade_name": "OTTAVA\u0099 Robotic Surgical System"
+   "trade_name": "OTTAVA\u2122 Robotic Surgical System"
   },
   {
    "advisory_committee": "Orthopedic",
@@ -1023,7 +1023,7 @@
    "supplement_type": "Panel Track",
    "ticker": "JNJ",
    "ticker_match": "alias",
-   "trade_name": "Dual Energy THERMOCOOL SMARTTOUCH SF\u0099 System"
+   "trade_name": "Dual Energy THERMOCOOL SMARTTOUCH SF\u2122 System"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -1086,7 +1086,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "LungFX\u0099 device"
+   "trade_name": "LungFX\u2122 device"
   },
   {
    "advisory_committee": "Clinical Chemistry",
@@ -1165,7 +1165,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "saypha\u00ae ChiQ\u0099"
+   "trade_name": "saypha\u00ae ChiQ\u2122"
   },
   {
    "advisory_committee": "General, Plastic Surgery",
@@ -1344,7 +1344,7 @@
    "supplement_type": null,
    "ticker": "NTRA",
    "ticker_match": "sec_name",
-   "trade_name": "Signatera\u0099 CDx"
+   "trade_name": "Signatera\u2122 CDx"
   },
   {
    "advisory_committee": "General, Plastic Surgery",
@@ -1592,7 +1592,7 @@
    "supplement_type": null,
    "ticker": "LIVN",
    "ticker_match": "alias",
-   "trade_name": "aura6000\u0099 system"
+   "trade_name": "aura6000\u2122 system"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -1708,7 +1708,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "Claire\u0099 OCT System"
+   "trade_name": "Claire\u2122 OCT System"
   },
   {
    "advisory_committee": "Orthopedic",
@@ -1750,7 +1750,7 @@
    "supplement_type": null,
    "ticker": "ALUR",
    "ticker_match": "sec_name",
-   "trade_name": "Allurion\u0099 Gastric Balloon System"
+   "trade_name": "Allurion\u2122 Gastric Balloon System"
   },
   {
    "advisory_committee": "Orthopedic",
@@ -2045,7 +2045,7 @@
    "supplement_type": "Panel Track",
    "ticker": "BSX",
    "ticker_match": "alias",
-   "trade_name": "FARAPULSE\u0099 Pulsed Field Ablation System (FARAWAVE\u0099 Pulsed Field Ablation Catheter, FARAWAVE\u0099 NAV Pulsed Field Ablation C"
+   "trade_name": "FARAPULSE\u2122 Pulsed Field Ablation System (FARAWAVE\u2122 Pulsed Field Ablation Catheter, FARAWAVE\u2122 NAV Pulsed Field Ablation C"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -2087,7 +2087,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "Proliv\u0099Rx System"
+   "trade_name": "Proliv\u2122Rx System"
   },
   {
    "advisory_committee": "Immunology",
@@ -2161,7 +2161,7 @@
    "supplement_type": null,
    "ticker": "ABT",
    "ticker_match": "alias",
-   "trade_name": "Volt\u0099 PFA System"
+   "trade_name": "Volt\u2122 PFA System"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -2287,7 +2287,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "DIAM\u00ad\u0099 Spinal Stabilization System"
+   "trade_name": "DIAM\u00ad\u2122 Spinal Stabilization System"
   },
   {
    "advisory_committee": "Gastroenterology, Urology",
@@ -2429,7 +2429,7 @@
    "product_code": "SGQ",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "MuReva OM\u0099"
+   "trade_name": "MuReva OM\u2122"
   },
   {
    "advisory_committee": "Neurology",
@@ -2656,7 +2656,7 @@
    "product_code": "QXW",
    "ticker": "ICCM",
    "ticker_match": "sec_name",
-   "trade_name": "ProSense\u0099 System"
+   "trade_name": "ProSense\u2122 System"
   },
   {
    "advisory_committee": "Pathology",
@@ -2851,7 +2851,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "saypha\u00ae MagIQ\u0099"
+   "trade_name": "saypha\u00ae MagIQ\u2122"
   },
   {
    "advisory_committee": "Clinical Chemistry",
@@ -3156,7 +3156,7 @@
    "supplement_type": "Panel Track",
    "ticker": "BSX",
    "ticker_match": "alias",
-   "trade_name": "FARAPULSE\u0099 Pulsed Field Ablation System (FARAWAVE\u0099 Pulsed Field Ablation Catheter, FARAWAVE\u0099 NAV Pulsed Field Ablation C"
+   "trade_name": "FARAPULSE\u2122 Pulsed Field Ablation System (FARAWAVE\u2122 Pulsed Field Ablation Catheter, FARAWAVE\u2122 NAV Pulsed Field Ablation C"
   },
   {
    "advisory_committee": "Neurology",
@@ -3282,7 +3282,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "PearlMatrix\u0099 Bone Graft"
+   "trade_name": "PearlMatrix\u2122 Bone Graft"
   },
   {
    "advisory_committee": "Gastroenterology, Urology",
@@ -3441,7 +3441,7 @@
    "product_code": "SES",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "ConcizuTrace\u0099 ELISA"
+   "trade_name": "ConcizuTrace\u2122 ELISA"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -3562,7 +3562,7 @@
    "supplement_type": null,
    "ticker": "MDT",
    "ticker_match": "sec_name",
-   "trade_name": "OmniaSecure\u0099 MRI SureScan\u0099 Lead Model 3930M"
+   "trade_name": "OmniaSecure\u2122 MRI SureScan\u2122 Lead Model 3930M"
   },
   {
    "advisory_committee": "Clinical Chemistry",
@@ -3805,7 +3805,7 @@
    "supplement_type": "Panel Track",
    "ticker": "MDT",
    "ticker_match": "sec_name",
-   "trade_name": "Activa\u00ae, Percept\u0099 and SenSight\u0099 Deep Brain Stimulation Therapy System"
+   "trade_name": "Activa\u00ae, Percept\u2122 and SenSight\u2122 Deep Brain Stimulation Therapy System"
   },
   {
    "advisory_committee": "Neurology",
@@ -3847,7 +3847,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "EVOLYSSE\u0099 SMOOTH and EVOLYSSE\u0099 FORM"
+   "trade_name": "EVOLYSSE\u2122 SMOOTH and EVOLYSSE\u2122 FORM"
   },
   {
    "advisory_committee": "Pathology",
@@ -4105,7 +4105,7 @@
    "supplement_type": "Panel Track",
    "ticker": "ZBH",
    "ticker_match": "alias",
-   "trade_name": "Oxford\u0099 Cementless Partial Knee System"
+   "trade_name": "Oxford\u2122 Cementless Partial Knee System"
   },
   {
    "advisory_committee": "Pathology",
@@ -4200,7 +4200,7 @@
    "supplement_type": null,
    "ticker": "JNJ",
    "ticker_match": "alias",
-   "trade_name": "VARIPULSE\u0099 Platform (VARIPULSE\u0099 Catheter; TRUPULSE\u0099 Generator; Sterile Interface Cable; nGEN\u0099 Pump)"
+   "trade_name": "VARIPULSE\u2122 Platform (VARIPULSE\u2122 Catheter; TRUPULSE\u2122 Generator; Sterile Interface Cable; nGEN\u2122 Pump)"
   },
   {
    "advisory_committee": "Medical Genetics",
@@ -4427,7 +4427,7 @@
    "supplement_type": null,
    "ticker": "BLCO",
    "ticker_match": "sec_name",
-   "trade_name": "enVista Envy\u0099 hydrophobic acrylic intraocular lens (IOL), enVista Envy\u0099 toric hydrophobic acrylic intraocular lens (IOL)"
+   "trade_name": "enVista Envy\u2122 hydrophobic acrylic intraocular lens (IOL), enVista Envy\u2122 toric hydrophobic acrylic intraocular lens (IOL)"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -4480,7 +4480,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "Multi-Target Stool DNA (mtsDNA) Test, Cologuard Plus\u0099"
+   "trade_name": "Multi-Target Stool DNA (mtsDNA) Test, Cologuard Plus\u2122"
   },
   {
    "advisory_committee": "Ear, Nose, Throat",
@@ -4781,7 +4781,7 @@
    "supplement_type": "Panel Track",
    "ticker": "MMED",
    "ticker_match": "alias",
-   "trade_name": "Simplera\u0099 System"
+   "trade_name": "Simplera\u2122 System"
   },
   {
    "advisory_committee": "Neurology",
@@ -4903,7 +4903,7 @@
    "supplement_type": "Panel Track",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "MYNX CONTROL\u0099 Venous Vascular Closure Device (VCD) 6F-12F"
+   "trade_name": "MYNX CONTROL\u2122 Venous Vascular Closure Device (VCD) 6F-12F"
   },
   {
    "advisory_committee": "Microbiology",
@@ -4935,7 +4935,7 @@
    "product_code": "QQJ",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "FSYX\u0099 Ocular Pressure Adjusting Pump (FSYX\u0099 OPAP) System"
+   "trade_name": "FSYX\u2122 Ocular Pressure Adjusting Pump (FSYX\u2122 OPAP) System"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -5030,7 +5030,7 @@
    "product_code": "SBE",
    "ticker": "MMM",
    "ticker_match": "sec_name",
-   "trade_name": "3M\u0099 Attest\u0099 eBowie-Dick Test Card 10135 3M\u0099 Attest\u0099 eBowie-Dick Card Holder 10135CH 3M\u0099 Attest\u0099 eBowie-Dick Auto-reader 1190"
+   "trade_name": "3M\u2122 Attest\u2122 eBowie-Dick Test Card 10135 3M\u2122 Attest\u2122 eBowie-Dick Card Holder 10135CH 3M\u2122 Attest\u2122 eBowie-Dick Auto-reader 1190"
   },
   {
    "advisory_committee": "Dental",
@@ -5183,7 +5183,7 @@
    "supplement_type": null,
    "ticker": "ABT",
    "ticker_match": "alias",
-   "trade_name": "Esprit\u0099 BTK Everolimus Eluting Resorbable Scaffold System"
+   "trade_name": "Esprit\u2122 BTK Everolimus Eluting Resorbable Scaffold System"
   },
   {
    "advisory_committee": "Medical Genetics",
@@ -5310,7 +5310,7 @@
    "product_code": "QZZ",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "ELEOSx\u0099 Limb Salvage System"
+   "trade_name": "ELEOSx\u2122 Limb Salvage System"
   },
   {
    "advisory_committee": "General Hospital",
@@ -5500,7 +5500,7 @@
    "supplement_type": "Panel Track",
    "ticker": "BSX",
    "ticker_match": "sec_name",
-   "trade_name": "INTELLANAV STABLEPOINT\u0099 Ablation Catheter & Force Sensing System on the RHYTHMIA HDX\u0099 Mapping System"
+   "trade_name": "INTELLANAV STABLEPOINT\u2122 Ablation Catheter & Force Sensing System on the RHYTHMIA HDX\u2122 Mapping System"
   },
   {
    "advisory_committee": "General, Plastic Surgery",
@@ -5648,7 +5648,7 @@
    "product_code": "QYV",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "\u0093Genius\u0099 Digital Diagnostics System with the Genius\u0099 Cervical AI algorithm\u0094"
+   "trade_name": "\u201cGenius\u2122 Digital Diagnostics System with the Genius\u2122 Cervical AI algorithm\u201d"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -5669,7 +5669,7 @@
    "supplement_type": null,
    "ticker": "BSX",
    "ticker_match": "alias",
-   "trade_name": "FARAPULSE\u0099 Pulsed Field Ablation System (FARAWAVE\u0099 Pulsed Field Ablation Catheter, FARASTAR\u0099 Catheter Connection Cable,"
+   "trade_name": "FARAPULSE\u2122 Pulsed Field Ablation System (FARAWAVE\u2122 Pulsed Field Ablation Catheter, FARASTAR\u2122 Catheter Connection Cable,"
   },
   {
    "advisory_committee": "Anesthesiology",
@@ -5928,7 +5928,7 @@
    "supplement_type": null,
    "ticker": "MDT",
    "ticker_match": "sec_name",
-   "trade_name": "PulseSelect\u0099 Pulsed Field Ablation (PFA) system"
+   "trade_name": "PulseSelect\u2122 Pulsed Field Ablation (PFA) system"
   },
   {
    "advisory_committee": "Gastroenterology, Urology",
@@ -5981,7 +5981,7 @@
    "supplement_type": "Panel Track",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "TECHNOLAS TENEO\u0099 317 (MODEL 2) Excimer Laser System"
+   "trade_name": "TECHNOLAS TENEO\u2122 317 (MODEL 2) Excimer Laser System"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -6002,7 +6002,7 @@
    "supplement_type": null,
    "ticker": "MDT",
    "ticker_match": "sec_name",
-   "trade_name": "Symplicity Spyral\u0099 Renal Denervation System"
+   "trade_name": "Symplicity Spyral\u2122 Renal Denervation System"
   },
   {
    "advisory_committee": "Pathology",
@@ -6092,7 +6092,7 @@
    "product_code": "QYO",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "EasySep\u0099 Human Bone Marrow CD138 Positive Selection Kit (100-0748)"
+   "trade_name": "EasySep\u2122 Human Bone Marrow CD138 Positive Selection Kit (100-0748)"
   },
   {
    "advisory_committee": "Microbiology",
@@ -6763,7 +6763,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "Optilume\u0099 BPH Catheter System"
+   "trade_name": "Optilume\u2122 BPH Catheter System"
   },
   {
    "advisory_committee": "Medical Genetics",
@@ -6921,7 +6921,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "TOPS\u0099 System"
+   "trade_name": "TOPS\u2122 System"
   },
   {
    "advisory_committee": "Gastroenterology, Urology",
@@ -7116,7 +7116,7 @@
    "supplement_type": null,
    "ticker": "ABT",
    "ticker_match": "alias",
-   "trade_name": "TactiFlex\u0099 Ablation Catheter, Sensor Enabled\u0099, TactiSys\u0099 Quartz Equipment, TactiSys\u0099 Quartz, TactiFlex\u0099 Radiofrequency C"
+   "trade_name": "TactiFlex\u2122 Ablation Catheter, Sensor Enabled\u2122, TactiSys\u2122 Quartz Equipment, TactiSys\u2122 Quartz, TactiFlex\u2122 Radiofrequency C"
   },
   {
    "advisory_committee": "Clinical Chemistry",
@@ -7153,7 +7153,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "VEGA Steroid-Eluting Endocardial Leads (VEGA\u0099 R45, VEGA\u0099 R52, and VEGA\u0099 R58)"
+   "trade_name": "VEGA Steroid-Eluting Endocardial Leads (VEGA\u2122 R45, VEGA\u2122 R52, and VEGA\u2122 R58)"
   },
   {
    "advisory_committee": "General, Plastic Surgery",
@@ -7348,7 +7348,7 @@
    "supplement_type": null,
    "ticker": "ALC",
    "ticker_match": "alias",
-   "trade_name": "Precision7\u0099; Precision7\u0099 for Astigmatism; Precision7\u0099 Multifocal; Precision7\u0099 Multifocal Toric (serafilcon A) Soft Conta"
+   "trade_name": "Precision7\u2122; Precision7\u2122 for Astigmatism; Precision7\u2122 Multifocal; Precision7\u2122 Multifocal Toric (serafilcon A) Soft Conta"
   },
   {
    "advisory_committee": "General, Plastic Surgery",
@@ -7586,7 +7586,7 @@
    "product_code": "QJD",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "RemeOs\u0099 Screw LAG Solid"
+   "trade_name": "RemeOs\u2122 Screw LAG Solid"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -7961,7 +7961,7 @@
    "supplement_type": "Panel Track",
    "ticker": "ABT",
    "ticker_match": "alias",
-   "trade_name": "FlexAbility\u0099 Ablation Catheter, Sensor Enabled\u0099"
+   "trade_name": "FlexAbility\u2122 Ablation Catheter, Sensor Enabled\u2122"
   },
   {
    "advisory_committee": "Medical Genetics",
@@ -8024,7 +8024,7 @@
    "supplement_type": null,
    "ticker": "JNJ",
    "ticker_match": "alias",
-   "trade_name": "QDOT MICRO\u0099 System"
+   "trade_name": "QDOT MICRO\u2122 System"
   },
   {
    "advisory_committee": "Medical Genetics",
@@ -8784,7 +8784,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "Thoraflex\u0099 Hybrid"
+   "trade_name": "Thoraflex\u2122 Hybrid"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -9184,7 +9184,7 @@
    "supplement_type": "Panel Track",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "RHA\u00ae Redensity\u0099"
+   "trade_name": "RHA\u00ae Redensity\u2122"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -9427,7 +9427,7 @@
    "supplement_type": "Panel Track",
    "ticker": "ABT",
    "ticker_match": "alias",
-   "trade_name": "TactiCath\u0099 Contact Force Ablation Catheter, Sensor Enabled\u0099"
+   "trade_name": "TactiCath\u2122 Contact Force Ablation Catheter, Sensor Enabled\u2122"
   },
   {
    "advisory_committee": "Microbiology",
@@ -9464,7 +9464,7 @@
    "supplement_type": "Panel Track",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "Exablate Model 4000 Type 1.0 and 1.1 System (\u0093Exablate Neuro\u0094)"
+   "trade_name": "Exablate Model 4000 Type 1.0 and 1.1 System (\u201cExablate Neuro\u201d)"
   },
   {
    "advisory_committee": "Neurology",
@@ -9585,7 +9585,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "SoftVue\u0099 Automated Whole Breast Ultrasound System with Sequr\u0099 Breast Interface Assembly"
+   "trade_name": "SoftVue\u2122 Automated Whole Breast Ultrasound System with Sequr\u2122 Breast Interface Assembly"
   },
   {
    "advisory_committee": "Ear, Nose, Throat",
@@ -9622,7 +9622,7 @@
    "supplement_type": null,
    "ticker": "TMDX",
    "ticker_match": "alias",
-   "trade_name": "Organ Care System (OCS\u0099) Liver"
+   "trade_name": "Organ Care System (OCS\u2122) Liver"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -9817,7 +9817,7 @@
    "supplement_type": "Panel Track",
    "ticker": "TMO",
    "ticker_match": "alias",
-   "trade_name": "Oncomine\u0099 Dx Target Test"
+   "trade_name": "Oncomine\u2122 Dx Target Test"
   },
   {
    "advisory_committee": "Neurology",
@@ -9907,7 +9907,7 @@
    "supplement_type": null,
    "ticker": "ABT",
    "ticker_match": "alias",
-   "trade_name": "Amplatzer\u0099 Amulet\u0099 Left Atrial Appendage Occluder"
+   "trade_name": "Amplatzer\u2122 Amulet\u2122 Left Atrial Appendage Occluder"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -10402,7 +10402,7 @@
    "product_code": "QOK",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "Gili Pro BioSensor (also known as \u0093Gili BioSensor System\u0094)"
+   "trade_name": "Gili Pro BioSensor (also known as \u201cGili BioSensor System\u201d)"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -10423,7 +10423,7 @@
    "supplement_type": null,
    "ticker": "MDT",
    "ticker_match": "sec_name",
-   "trade_name": "Harmony\u0099 TPV System"
+   "trade_name": "Harmony\u2122 TPV System"
   },
   {
    "advisory_committee": "Neurology",
@@ -11031,7 +11031,7 @@
    "supplement_type": null,
    "ticker": "BSX",
    "ticker_match": "sec_name",
-   "trade_name": "Ranger\u0099 Paclitaxel-Coated PTA Balloon Catheter"
+   "trade_name": "Ranger\u2122 Paclitaxel-Coated PTA Balloon Catheter"
   },
   {
    "advisory_committee": "Pathology",
@@ -11247,7 +11247,7 @@
    "product_code": "QMJ",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "ToothWave\u0099"
+   "trade_name": "ToothWave\u2122"
   },
   {
    "advisory_committee": "Hematology",
@@ -12263,7 +12263,7 @@
    "supplement_type": "Panel Track",
    "ticker": "ALC",
    "ticker_match": "alias",
-   "trade_name": "AcrySof\u0099 IQ Vivity\u0099 Extended Vision, Toric Extended Vision, Extended Vision UV Absorbing, and Toric Extended Vision UV A"
+   "trade_name": "AcrySof\u2122 IQ Vivity\u2122 Extended Vision, Toric Extended Vision, Extended Vision UV Absorbing, and Toric Extended Vision UV A"
   },
   {
    "advisory_committee": "Gastroenterology, Urology",
@@ -12901,7 +12901,7 @@
    "supplement_type": "Panel Track",
    "ticker": "MDT",
    "ticker_match": "sec_name",
-   "trade_name": "Medtronic CoreValve\u0099 Evolut\u0099 R System and Medtronic CoreValve\u0099 Evolut\u0099 Pro System"
+   "trade_name": "Medtronic CoreValve\u2122 Evolut\u2122 R System and Medtronic CoreValve\u2122 Evolut\u2122 Pro System"
   },
   {
    "advisory_committee": "Pathology",
@@ -13064,7 +13064,7 @@
    "supplement_type": "Panel Track",
    "ticker": "TMDX",
    "ticker_match": "alias",
-   "trade_name": "Organ Care System (OCS\u0099) Lung System"
+   "trade_name": "Organ Care System (OCS\u2122) Lung System"
   },
   {
    "advisory_committee": "Medical Genetics",
@@ -13217,7 +13217,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "XPS\u0099 with Steen Solution\u0099 Perfusate"
+   "trade_name": "XPS\u2122 with Steen Solution\u2122 Perfusate"
   },
   {
    "advisory_committee": "Neurology",
@@ -13439,7 +13439,7 @@
    "product_code": "QFP",
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "LOADPRO\u0099 Intraoperative Rod Strain Sensor"
+   "trade_name": "LOADPRO\u2122 Intraoperative Rod Strain Sensor"
   },
   {
    "advisory_committee": "Orthopedic",
@@ -13597,7 +13597,7 @@
    "supplement_type": "Panel Track",
    "ticker": "BDX",
    "ticker_match": "alias",
-   "trade_name": "Covera\u0099 Vascular Covered Stent"
+   "trade_name": "Covera\u2122 Vascular Covered Stent"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -14585,7 +14585,7 @@
    "supplement_type": null,
    "ticker": "BDX",
    "ticker_match": "alias",
-   "trade_name": "Covera\u0099 Vascular Covered Stent"
+   "trade_name": "Covera\u2122 Vascular Covered Stent"
   },
   {
    "advisory_committee": "General, Plastic Surgery",
@@ -15387,7 +15387,7 @@
    "supplement_type": null,
    "ticker": "TMDX",
    "ticker_match": "alias",
-   "trade_name": "Organ Care System (OCS\u0099) Lung System"
+   "trade_name": "Organ Care System (OCS\u2122) Lung System"
   },
   {
    "advisory_committee": "Microbiology",
@@ -15688,7 +15688,7 @@
    "supplement_type": null,
    "ticker": "AHKSY",
    "ticker_match": "alias",
-   "trade_name": "X Series\u00ae, R Series\u00ae, AED Pro\u00ae, AED 3\u0099 BLS Professional Defibrillators, Pro-Padz Radiotransparent Electrode, SurePower\u0099"
+   "trade_name": "X Series\u00ae, R Series\u00ae, AED Pro\u00ae, AED 3\u2122 BLS Professional Defibrillators, Pro-Padz Radiotransparent Electrode, SurePower\u2122"
   },
   {
    "advisory_committee": "General Hospital",
@@ -15857,7 +15857,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "HEMOBLAST\u0099 Bellows"
+   "trade_name": "HEMOBLAST\u2122 Bellows"
   },
   {
    "advisory_committee": "Neurology",
@@ -15936,7 +15936,7 @@
    "supplement_type": null,
    "ticker": null,
    "ticker_match": null,
-   "trade_name": "EluNIR\u0099 Ridaforolimus Eluting Coronary Stent System"
+   "trade_name": "EluNIR\u2122 Ridaforolimus Eluting Coronary Stent System"
   },
   {
    "advisory_committee": "Pathology",
@@ -16189,7 +16189,7 @@
    "supplement_type": "Panel Track",
    "ticker": "MDT",
    "ticker_match": "sec_name",
-   "trade_name": "HeartWare\u0099 HVAD\u0099 System"
+   "trade_name": "HeartWare\u2122 HVAD\u2122 System"
   },
   {
    "advisory_committee": "Pathology",
@@ -16394,7 +16394,7 @@
    "supplement_type": null,
    "ticker": "ABT",
    "ticker_match": "alias",
-   "trade_name": "HeartMate 3\u0099 Left Ventricular Assist System"
+   "trade_name": "HeartMate 3\u2122 Left Ventricular Assist System"
   },
   {
    "advisory_committee": "Microbiology",
@@ -16763,7 +16763,7 @@
    "supplement_type": null,
    "ticker": "COO",
    "ticker_match": "alias",
-   "trade_name": "MARA\u0099 Vapor System, MARA\u0099 Vapor Probe Procedure Kit, MARA\u0099 Vapor Generator and MARA\u0099 Vapor Generator Accessory Kit"
+   "trade_name": "MARA\u2122 Vapor System, MARA\u2122 Vapor Probe Procedure Kit, MARA\u2122 Vapor Generator and MARA\u2122 Vapor Generator Accessory Kit"
   },
   {
    "advisory_committee": "Cardiovascular",
@@ -17697,7 +17697,7 @@
    "supplement_type": "Panel Track",
    "ticker": "JNJ",
    "ticker_match": "alias",
-   "trade_name": "OneTouch Vibe\u0099 Plus System"
+   "trade_name": "OneTouch Vibe\u2122 Plus System"
   },
   {
    "advisory_committee": "General, Plastic Surgery",

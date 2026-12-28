@@ -139,9 +139,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-28",
-"hash": "75394155d4b1eeaa",
+"hash": "7c86bec64f225880",
 "hv": 3,
-"ts": "2026-12-28T06:19:32-05:00"
+"ts": "2026-12-28T08:13:18-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-12-25",
@@ -629,9 +629,9 @@
 },
 "pdufa_site_src/corrections/index.html": {
 "date": "2026-12-28",
-"hash": "b7a28a980eaf4573",
+"hash": "ca7118db059932aa",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:19-05:00"
 },
 "pdufa_site_src/coverage/index.html": {
 "date": "2026-12-27",
@@ -2716,9 +2716,9 @@
 },
 "pdufa_site_src/crl/index.html": {
 "date": "2026-12-28",
-"hash": "2a97207ac42b6252",
+"hash": "084ab6c5ccf89c9a",
 "hv": 3,
-"ts": "2026-12-28T06:19:37-05:00"
+"ts": "2026-12-28T08:13:20-05:00"
 },
 "pdufa_site_src/crl/letter/bl-125706-2023-08-01/index.html": {
 "date": "2026-12-18",
@@ -5691,111 +5691,111 @@
 },
 "pdufa_site_src/devices/decisions/2010/index.html": {
 "date": "2026-12-28",
-"hash": "27fdada519e8c30c",
+"hash": "90e0455181bc1549",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/2011/index.html": {
 "date": "2026-12-28",
-"hash": "1432c10633264822",
+"hash": "c1220bfeb6d5f6dd",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/2012/index.html": {
 "date": "2026-12-28",
-"hash": "187b47c8b6db18a9",
+"hash": "95042f0cc30e29fd",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/2013/index.html": {
 "date": "2026-12-28",
-"hash": "7dabb3e730ffb789",
+"hash": "f47b61b39c584914",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/2014/index.html": {
 "date": "2026-12-28",
-"hash": "c8cefddc223e3dea",
+"hash": "9c3b297839e0fb91",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/2015/index.html": {
 "date": "2026-12-28",
-"hash": "ba029f95f01d54fe",
+"hash": "d392696970b43132",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/2016/index.html": {
 "date": "2026-12-28",
-"hash": "bfa38152b085cc17",
+"hash": "c9385178e8769205",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/2017/index.html": {
 "date": "2026-12-28",
-"hash": "2d5a97333c0ec04b",
+"hash": "7e68f0601ac29036",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:18-05:00"
 },
 "pdufa_site_src/devices/decisions/2018/index.html": {
 "date": "2026-12-28",
-"hash": "2c77e19a93ac8791",
+"hash": "1db8b0ff3c44dd67",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/2019/index.html": {
 "date": "2026-12-28",
-"hash": "0cc41e578d0ee876",
+"hash": "c18be0d7b3cabf7b",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/2020/index.html": {
 "date": "2026-12-28",
-"hash": "a14e0d5ec1974ea0",
+"hash": "5cecafec7f388493",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:18-05:00"
 },
 "pdufa_site_src/devices/decisions/2021/index.html": {
 "date": "2026-12-28",
-"hash": "6ca8c074269995f9",
+"hash": "7cfbcf8344023b53",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/2022/index.html": {
 "date": "2026-12-28",
-"hash": "ea80cfefff91bac7",
+"hash": "e2ba2631f247a995",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/2023/index.html": {
 "date": "2026-12-28",
-"hash": "ade59e85c8417435",
+"hash": "3008d2cbc7d92b85",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/2024/index.html": {
 "date": "2026-12-28",
-"hash": "56903ccd4c365c06",
+"hash": "8b8b17c73c9350e5",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/2025/index.html": {
 "date": "2026-12-28",
-"hash": "1d49e67faab45acd",
+"hash": "b0a78fa0dd82749d",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/2026/index.html": {
 "date": "2026-12-28",
-"hash": "f8dd128b7cfc99b3",
+"hash": "3f484864b2167ec5",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/decisions/index.html": {
 "date": "2026-12-28",
-"hash": "0ac95d2fc87d2137",
+"hash": "27aeceba64f19480",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:17-05:00"
 },
 "pdufa_site_src/devices/index.html": {
 "date": "2026-12-25",
@@ -16452,10 +16452,10 @@
 "ts": "2026-12-27T23:24:49-05:00"
 },
 "pdufa_site_src/fda-approval-rate/index.html": {
-"date": "2026-12-27",
-"hash": "513d8c3370e033d9",
+"date": "2026-12-28",
+"hash": "a485b1ac5b3931e3",
 "hv": 3,
-"ts": "2026-12-27T23:24:46-05:00"
+"ts": "2026-12-28T08:13:19-05:00"
 },
 "pdufa_site_src/fda-approvals/2025/april/index.html": {
 "date": "2026-12-25",
@@ -21189,9 +21189,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-28",
-"hash": "49310f225f66c987",
+"hash": "264649584bd7dcd5",
 "hv": 3,
-"ts": "2026-12-28T06:19:36-05:00"
+"ts": "2026-12-28T08:13:24-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-18",
