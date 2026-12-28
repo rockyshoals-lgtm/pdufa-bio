@@ -3304,6 +3304,62 @@
    "was": "The ACC.27 page linked accscientificsession.acc.org as the organiser source, which answers with a maintenance page.",
    "now": "The page links the American College of Cardiology's own ACC.27 document, which gives April 10-12, 2027 in Houston; the meeting dates are unchanged.",
    "source": "https://www.acc.org/-/media/Non-Clinical/Files-PDFs-Excel-MS-Word-etc/ACC27/A27022-ACC27-WCC-Media-and-Communications-Policies.pdf"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/fda-decision/OPHLY-2026-12-03",
+   "was": "The archive had no decision for VELEXBRU (tirabrutinib), the FDA's December 3, 2026 accelerated approval for Deciphera Pharmaceuticals, a member of Ono Pharmaceutical; it appeared only on the openFDA-built December approvals page, and its December 18, 2026 PDUFA date was not on the site.",
+   "now": "The FDA granted accelerated approval to VELEXBRU on December 3, 2026 (NDA 219758), 15 days before the December 18, 2026 PDUFA date Deciphera gave on February 17, 2026. It is filed under OPHLY, Ono Pharmaceutical's US over-the-counter ADR, at /fda-decision/OPHLY-2026-12-03.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219758Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/fda-decision/PRAX-2026-12-15",
+   "was": "The published dataset (api/v1) row for this decision named the FDA's complete response letter as the source of a quote that is Praxis's wording from its December 15, 2026 release, and its note said the FDA's action day had not been read.",
+   "now": "The row's decision quote is now the letter's own words, and Praxis's wording is kept as the announcement's quote beside the Praxis release. The note gives the letter's date, December 14, 2026, 13 days before the December 27 goal date. The page's dates and outcome are unchanged.",
+   "source": "https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/fda-decision/NVS-2026-12-15",
+   "was": "The published dataset (api/v1) row for Khondaya said neither the FDA's release nor Novartis's 6-K names the FDA's action day, beside its own FDA action date of December 14, 2026.",
+   "now": "The row's notes now say the FDA's Novel Drug Approvals for 2026 list dates the approval December 14, 2026, the day before the December 15 announcement. The page already gave December 14.",
+   "source": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/fda-decision/LLY-2026-12-11",
+   "was": "The published dataset (api/v1) row for Foundayo in type 2 diabetes said the FDA's own record of the action day was not posted, beside its own FDA action date of December 11, 2026.",
+   "now": "The row's notes now cite the FDA's approval letter for NDA 220934 S-002 and S-008, dated December 11, 2026, the day Lilly announced it. The page's dates are unchanged.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220934Orig1s002,%20s008ltr.pdf"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/fda-decision/BMRN-2026-12-11",
+   "was": "The published dataset (api/v1) row for POMBILITI + OPFOLDA in adolescents said the FDA's own record of the action day was not found, beside its own FDA action date of December 11, 2026.",
+   "now": "The row's notes now cite the FDA's approval letter for NDA 215211 S-006 (Opfolda), dated December 11, 2026, the day BioMarin announced it. The page's dates are unchanged.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215211Orig1s006ltr.pdf"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/fda-decision/RHHBY-2026-12-04",
+   "was": "The published dataset (api/v1) row for Gazyva in lupus said the FDA's action day would be taken from Drugs@FDA when the supplement posted, though the row already carried it.",
+   "now": "The row's note now says Drugs@FDA records the approval of BLA 125486 S-042 on December 4, 2026, the day Roche and Genentech announced it. The page's dates are unchanged.",
+   "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125486"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/fda-approvals/2026/december",
+   "was": "The December 18 line read \"the FDA approved , Seasons Biotechnology (Taizhou) Co Ltd, NDA218328 ORIG-1\", with the product name blank, because openFDA's record gives none.",
+   "now": "A record with no product name is now named by its application and submission (NDA218328 ORIG-1), and the line says openFDA gives no product name for it.",
+   "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218328"
+  },
+  {
+   "date": "2026-12-28",
+   "page": "/fda-approvals/2025/october",
+   "was": "The October 15 line read \"the FDA approved , Merck Sharp And Dohme Llc, BLA761495 ORIG-1\", with the product name blank, because openFDA's record gives none.",
+   "now": "The line now names the record by its application and submission (BLA761495 ORIG-1) and says openFDA gives no product name for it.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761495Orig1s000ltr.pdf"
   }
  ],
  "legacy": [

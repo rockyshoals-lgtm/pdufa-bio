@@ -131,6 +131,26 @@ def crumbs(items):
                                 for i, (n, u) in enumerate(items)]}) + "</script>")
 
 
+def sentence(x):
+    """One approval as one list item. 2026-12-28 (OMW audit): openFDA gives some records no brand and no generic name
+    (NDA218328, Dec 18, 2026; BLA761495, Oct 15, 2025), and the sentence printed "the FDA approved , Seasons ...". Such a
+    record is now named by its application and submission, and the sentence says openFDA gives no product name, so no
+    blank and no invented name is printed. tests/test_fda_approvals_month_names.py guards it."""
+    d = dt.date.fromisoformat(x["date"])
+    brand, generic = str(x.get("brand") or "").strip(), str(x.get("generic") or "").strip()
+    name = brand or generic
+    who = esc(name) + (f" ({esc(generic)})" if brand and generic and generic.lower() != brand.lower() else "")
+    lt = f' <a href="{esc(x["letter"])}" rel="noopener">FDA letter</a>.' if x["letter"] else ""
+    new = x["kind"] == "new application"
+    what = "approved" if new else "approved an efficacy supplement for"
+    cls = (" (" + esc(x["class"]) + ")") if x["class"] and new else ""
+    if not name:
+        return (f'<li><b>{d.strftime("%b")} {d.day}:</b> the FDA {what} {esc(x["app"])} {esc(x["sub"])}, '
+                f'{esc(x["sponsor"])}{cls}; openFDA gives no product name for this record.{lt}</li>')
+    return (f'<li><b>{d.strftime("%b")} {d.day}:</b> the FDA {what} {who}, {esc(x["sponsor"])}, '
+            f'{esc(x["app"])} {esc(x["sub"])}{cls}.{lt}</li>')
+
+
 def page(y, m, items, fetched, prev_, next_, tpl):
     name = f"{MON[m - 1].capitalize()} {y}"
     url = f"{BASE}/fda-approvals/{y}/{MON[m - 1]}"
@@ -142,13 +162,7 @@ def page(y, m, items, fetched, prev_, next_, tpl):
     title = f"FDA Approvals {name}: {n_new} New Applications, {n_eff} New Uses | pdufa.bio"
     desc = (f"Every FDA drug approval in {name}: {n_new} new applications and {n_eff} efficacy supplements, each with "
             f"its sponsor, FDA action day and letter. From Drugs@FDA.")[:158]
-    def sent(x):
-        d = dt.date.fromisoformat(x["date"])
-        who = f"{esc(x['brand'])}" + (f" ({esc(x['generic'])})" if x["generic"] and x["generic"].lower() != str(x["brand"]).lower() else "")
-        lt = f' <a href="{esc(x["letter"])}" rel="noopener">FDA letter</a>.' if x["letter"] else ""
-        what = "approved" if x["kind"] == "new application" else "approved an efficacy supplement for"
-        return (f'<li><b>{d.strftime("%b")} {d.day}:</b> the FDA {what} {who}, {esc(x["sponsor"])}, '
-                f'{esc(x["app"])} {esc(x["sub"])}{(" (" + esc(x["class"]) + ")") if x["class"] and x["kind"] == "new application" else ""}.{lt}</li>')
+    sent = sentence
     news = [x for x in items if x["kind"] == "new application"]
     effs = [x for x in items if x["kind"] != "new application"]
     nav = " &middot; ".join(z for z in (
