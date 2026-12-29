@@ -17451,7 +17451,7 @@
 "complete": true
 },
 "2026-11": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "items": [
 {
 "app": "BLA761433",
@@ -18337,7 +18337,7 @@
 "complete": true
 },
 "2026-12": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "items": [
 {
 "app": "NDA213051",
@@ -18842,7 +18842,7 @@
 {
 "app": "BLA761145",
 "brand": "Darzalex Faspro",
-"generic": "daratumumab and hyaluronidase-fihj (human recombinant)",
+"generic": "daratumumab and hyaluronidase-fihj",
 "sponsor": "Janssen Biotech",
 "kind": "efficacy supplement",
 "sub": "SUPPL-40",
@@ -18869,7 +18869,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-12-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220573Orig1s000ltr.pdf",
-"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573s000lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18909,7 +18909,7 @@
 "class": "Efficacy",
 "date": "2026-12-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210854Orig1s027;%20214410Orig1s010ltr.pdf",
-"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214410s010lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210854s027,214410s010lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18939,7 +18939,7 @@
 "class": "Efficacy",
 "date": "2026-12-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210854Orig1s027;%20214410Orig1s010ltr.pdf",
-"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210854s027lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210854s027,214410s010lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -18964,7 +18964,7 @@
 "class": "Efficacy",
 "date": "2026-12-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217806Orig1s048;%20s066ltr.pdf",
-"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048s066lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048,s066lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -19008,11 +19008,7 @@
 "strength": "50MG/2.4ML (20.8MG/ML)"
 }
 ]
-}
-],
-"openfda_total": 157,
-"complete": true,
-"tentative": [
+},
 {
 "app": "NDA218328",
 "brand": "",
@@ -19022,11 +19018,148 @@
 "sub": "ORIG-1",
 "class": "Type 2 - New Active Ingredient and Type 3 - New Dosage Form",
 "date": "2026-12-18",
-"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218328Orig1s000TAltr.pdf",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218328Orig1s000ltr.pdf",
 "label": "",
 "priority": "STANDARD",
 "products": []
+},
+{
+"app": "BLA761112",
+"brand": "Cablivi",
+"generic": "caplacizumab",
+"sponsor": "Ablynx Nv",
+"kind": "efficacy supplement",
+"sub": "SUPPL-22",
+"class": "Efficacy",
+"date": "2026-12-18",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761112Orig1s022ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "11MG/VIAL"
 }
 ]
+},
+{
+"app": "BLA125476",
+"brand": "Entyvio",
+"generic": "vedolizumab",
+"sponsor": "Takeda Pharms Usa",
+"kind": "efficacy supplement",
+"sub": "SUPPL-67",
+"class": "Efficacy",
+"date": "2026-12-18",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125476Orig1s067;761133Orig1s015ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/125476s067lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INJECTION",
+"strength": "300MG"
+}
+]
+},
+{
+"app": "NDA221027",
+"brand": "Lohypto",
+"generic": "lorundrostat",
+"sponsor": "Mineralys Therapeutics Inc",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 1 - New Molecular Entity",
+"date": "2026-12-18",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221027Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221027s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "50MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "25MG"
+}
+]
+},
+{
+"app": "NDA022526",
+"brand": "Addyi",
+"generic": "flibanserin",
+"sponsor": "Sprout Pharms",
+"kind": "efficacy supplement",
+"sub": "SUPPL-14",
+"class": "Efficacy",
+"date": "2026-12-21",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/022526Orig1s014ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022526s014lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "100MG"
+}
+]
+},
+{
+"app": "NDA221328",
+"brand": "Cabozantinib",
+"generic": "cabozantinib",
+"sponsor": "Almatica",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 5 - New Formulation or New Manufacturer",
+"date": "2026-12-21",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221328Orig1s000ltr.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221328s000lbl.pdf",
+"priority": "STANDARD",
+"products": [
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "40MG"
+},
+{
+"form": "TABLET",
+"route": "ORAL",
+"strength": "20MG"
+}
+]
+},
+{
+"app": "BLA761433",
+"brand": "Rybrevant Faspro",
+"generic": "amivantamab and hyaluronidase-lpuj (human recombinant)",
+"sponsor": "Janssen Biotech",
+"kind": "efficacy supplement",
+"sub": "SUPPL-1",
+"class": "Efficacy",
+"date": "2026-12-22",
+"letter": "",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTION",
+"route": "",
+"strength": "14ML"
+},
+{
+"form": "INJECTION",
+"route": "",
+"strength": "10ML"
+}
+]
+}
+],
+"openfda_total": 221,
+"complete": true
 }
 }

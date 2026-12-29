@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "horizon_days": 60,
  "sponsors": {
   "AGIO": {
@@ -35,6 +35,17 @@
     "fda_feeds"
    ],
    "cik": 1743881
+  },
+  "CGEM": {
+   "company": "Cullinan Therapeutics, Inc.",
+   "goals": [
+    "2027-02-27"
+   ],
+   "channels": [
+    "edgar_8k",
+    "fda_feeds"
+   ],
+   "cik": 1789972
   },
   "COGT": {
    "company": "Cogent Biosciences",

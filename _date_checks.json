@@ -1660,12 +1660,12 @@
    "note": "Innate Q3 release headline bullet verbatim: 'Phase 1 dose-escalation data for Nectin-4 ADC IPH4502 to be presented at ENA 2026 on November 18'; newsroom also lists 11-11 'Innate Pharma to host in-pers"
   },
   "readout_mrna_2026-12-31": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-29",
    "verdict": "CONFIRMED",
    "source": "https://www.newswire.com/news/moderna-outlines-next-phase-of-growth-at-analyst-day-22888276",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "sig": "1bf63e6c85ccb0d5",
+   "sig": "78257eb21b390e49",
    "prior": {
     "checked": "2026-11-17",
     "verdict": "CONFIRMED",
