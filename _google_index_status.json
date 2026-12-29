@@ -14250,10 +14250,10 @@
 "verdict": "NEUTRAL"
 },
 "/pdufa/CGEM-zipalertinib": {
-"checked": "2026-12-23",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
+"checked": "2026-12-29",
+"crawled": "2026-12-27",
+"state": "Submitted and indexed",
+"verdict": "PASS"
 },
 "/pdufa/CLNN-cnm-au8-als": {
 "checked": "2026-12-23",

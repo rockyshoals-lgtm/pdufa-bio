@@ -133,15 +133,15 @@
 },
 "pdufa_site_src/calendar/index.html": {
 "date": "2026-12-29",
-"hash": "753ccda83be466b4",
+"hash": "118aba848ba5823b",
 "hv": 3,
-"ts": "2026-12-29T16:20:11-05:00"
+"ts": "2026-12-29T17:20:27-05:00"
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-29",
-"hash": "59ba0b6cf2afde50",
+"hash": "b331509515a4b5db",
 "hv": 3,
-"ts": "2026-12-29T16:20:08-05:00"
+"ts": "2026-12-29T17:20:25-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-12-25",
@@ -16467,10 +16467,10 @@
 "ts": "2026-12-29T16:20:14-05:00"
 },
 "pdufa_site_src/fda-approval-rate/index.html": {
-"date": "2026-12-28",
-"hash": "a485b1ac5b3931e3",
+"date": "2026-12-29",
+"hash": "b98c5f0d59c78004",
 "hv": 3,
-"ts": "2026-12-28T08:13:19-05:00"
+"ts": "2026-12-29T17:20:26-05:00"
 },
 "pdufa_site_src/fda-approvals/2025/april/index.html": {
 "date": "2026-12-25",
@@ -18945,9 +18945,9 @@
 },
 "pdufa_site_src/fda-decision/TAK-2026-12-21/index.html": {
 "date": "2026-12-29",
-"hash": "3e7a947d531809d7",
+"hash": "c31aa3886b5c1976",
 "hv": 3,
-"ts": "2026-12-29T16:20:14-05:00"
+"ts": "2026-12-29T17:20:28-05:00"
 },
 "pdufa_site_src/fda-decision/TEVA-2025-05-05/index.html": {
 "date": "2026-12-24",
@@ -24246,9 +24246,9 @@
 },
 "pdufa_site_src/verified/index.html": {
 "date": "2026-12-29",
-"hash": "d38b50707353d19d",
+"hash": "1697c399c4311cce",
 "hv": 3,
-"ts": "2026-12-29T16:20:11-05:00"
+"ts": "2026-12-29T17:20:27-05:00"
 },
 "pdufa_site_src/vktx/index.html": {
 "date": "2026-12-27",
