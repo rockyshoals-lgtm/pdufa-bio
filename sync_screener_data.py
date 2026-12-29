@@ -84,6 +84,18 @@ def past_mark(r, today=None):
     return _past_readout_label(r, end, today)
 
 
+def screener_floor(today=None):
+    """The first day /screener keeps: rows whose date or window ends before it drop off (150 days back)."""
+    return ((today or eastern_today()) - dt.timedelta(days=150)).isoformat()
+
+
+def shown(r, today=None):
+    """True when /screener carries this dataset row (2026-12-29: tests/test_readout_interim.py asks the same question,
+    so a row that ages off the page is not reported as missing from it)."""
+    row = screener_row(r)
+    return max(row["d"], row.get("e", "")) >= screener_floor(today)
+
+
 def screener_row(r):
     """The DATA entry for one dataset row (also used by tests/test_date_precision.py).
 
@@ -241,15 +253,14 @@ def main():
     a = ap.parse_args()
     src = io.open(DATASET, encoding="utf-8", errors="replace").read()
     rows = json.loads(src[src.index("["):src.rindex("]") + 1])
-    floor = (eastern_today() - dt.timedelta(days=150)).isoformat()
     out = []
     for r in rows:
         if not r.get("d") or r.get("type") not in ("PDUFA", "Readout", "Conference", "AdComm"):
             continue
-        row = screener_row(r)
-        if max(row["d"], row.get("e", "")) < floor:
+        if not shown(r):
             continue
-        out.append(row)
+        out.append(screener_row(r))
+    floor = screener_floor()
     out.sort(key=sort_key)
     one_spelling(out)
     doc = io.open(PAGE, encoding="utf-8").read()

@@ -82,7 +82,9 @@ def main():
             bad.append(f"{r.get('id')}: interim release {x.get('date')} falls after the window's last day "
                        f"{ri.window_end(r) or '(unreadable)'}")
         mark = ssd.past_mark(r, T)
-        if mark and "interim data released" in mark and json.dumps(mark, ensure_ascii=False) not in doc:
+        # 2026-12-29: /screener keeps 150 days back; a row whose window ended before that is no longer on the page,
+        # so its absence is not a fault (the Dec 29 rebuild blocked on readout_jspr_2026-10-15, a Jul 2026 window).
+        if mark and "interim data released" in mark and ssd.shown(r) and json.dumps(mark, ensure_ascii=False) not in doc:
             bad.append(f"{r.get('id')}: /screener lacks {mark!r}")
         if mark and ri.interim(r.get("_d")) and "interim data released" not in mark:
             bad.append(f"{r.get('id')}: passed-window label {mark!r} omits the interim release")
