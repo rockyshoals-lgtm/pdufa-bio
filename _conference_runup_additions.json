@@ -4,11 +4,12 @@
 "fails": {
 "A": 3,
 "AAPG": 3,
-"AARD": 1,
-"AATD": 2,
-"ABBV": 1,
+"AARD": 2,
+"AATD": 3,
+"ABBV": 2,
+"ABCL": 1,
 "GEHC": 3,
-"RFL": 2
+"RFL": 3
 },
 "held": {},
 "meetings": [
