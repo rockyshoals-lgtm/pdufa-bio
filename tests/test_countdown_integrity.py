@@ -25,6 +25,9 @@ import os, re, sys, datetime as dt
 SITE = 'pdufa_site_src'
 # a baked countdown inside a catalyst row, with its own PDUFA date
 ROW = re.compile(r'<span class="cd"><b>(-?\d+)</b><i>days?</i></span>.*?PDUFA (\d{4}-\d{2}-\d{2})', re.S)
+# 2026-12-28 (OMW): the home board's cells now ship the goal date instead of a count (build_home_board.cd_cell); the
+# hydrator turns it into the count at view time. A page with such cells needs the hydrator just as much.
+DATED = re.compile(r'<span class="cd" data-due="(\d{4}-\d{2}-\d{2})"><b><time datetime="\1"')
 # the hydrator's load-bearing parts -- deleting any of these silently breaks the correction
 HYDRATOR_MARKS = ('data-cd-hydrated', "querySelectorAll('a.row')", 'PDUFA')
 
@@ -52,12 +55,12 @@ def main():
                 continue
             html = open(os.path.join(root, f), encoding='utf-8', errors='ignore').read()
             baked = ROW.findall(html)
-            if not baked:
+            if not baked and not DATED.search(html):
                 continue
             checked += 1
             missing = [m for m in HYDRATOR_MARKS if m not in html]
             if missing:
-                fail.append((rel, len(baked), missing))
+                fail.append((rel, len(baked) + len(DATED.findall(html)), missing))
             for shown, date in baked:
                 actual = (dt.date.fromisoformat(date) - today).days
                 if int(shown) != actual:

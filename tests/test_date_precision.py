@@ -206,11 +206,13 @@ def main():
         tk, gtok = tk.group(1), tokens(re.sub(r"&[a-z]+;|<[^>]+>", " ", dg.group(1)))
         cards += 1
         cd = re.search(r'<span class="cd"><b>([^<]*)</b>', card)
+        # 2026-12-28 (OMW): a stated day's cell ships the goal date (data-due), counted at view time
+        due = re.search(r'<span class="cd" data-due="(\d{4}-\d{2}-\d{2})">', card)
         same = [r for r in pdufa if r.get("t") == tk and gtok & tokens(r.get("name"))]
         if dg.group(2):
             date = dg.group(2)
             if any(is_day(r) and str(r.get("d")) == date for r in same):
-                if cd and not re.fullmatch(r"\d+", cd.group(1)):
+                if not (due and due.group(1) == date) and not (cd and re.fullmatch(r"\d+", cd.group(1))):
                     bad.append(f"home {tk} {date}: a stated day lost its countdown")
                 continue
             for r in same:
@@ -220,7 +222,7 @@ def main():
                         bad.append(f"home {tk}: counts down to {date}, but the goal is only {window_label(r)} "
                                    f"({r.get('st')})")
         else:
-            if cd and re.fullmatch(r"\d+", cd.group(1)):
+            if due or (cd and re.fullmatch(r"\d+", cd.group(1))):
                 bad.append(f"home {tk}: window card still shows a countdown")
             lab = dg.group(3) or "Not announced"
             if not any(not is_day(r) or not_announced(r) for r in same if window_label(r) == lab):

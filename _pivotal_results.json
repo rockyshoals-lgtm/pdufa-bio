@@ -184,6 +184,19 @@
    "url": "https://www.businesswire.com/news/home/20250717218246/en",
    "date": "2025-07-17",
    "ties_to_application": "BMS Q2 2026 release (the row's source): The acceptance was supported by results from the Phase 3 INDEPENDENCE study."
+  },
+  {
+   "row_id": "pdufa_rfl_2027-06-28",
+   "page": "/pdufa/RFL-remibetadex-npc",
+   "trial": "TransportNPC",
+   "company": "Rafael Holdings",
+   "quotes": [
+    "Trappsol® Cyclo™ did not achieve statistical significance but demonstrated a directionally favorable treatment effect versus placebo on the primary endpoint of change in the 4-domain NPC Clinical Severity Scale (4DNPCSS) at Week 96",
+    "A prespecified analysis in patients receiving background miglustat and/or leucine therapy, representing approximately 83% of the study population, showed a statistically significant effect on the 4DNPCSS"
+   ],
+   "url": "https://s3.amazonaws.com/b2icontent.irpass.cc/2323/rl170581.pdf",
+   "date": "2026-09-30",
+   "ties_to_application": "Rafael's Sept 30, 2026 topline release for the pivotal Phase 3 TransportNPC study says the company remains on track to submit the NDA for Trappsol Cyclo (now remibetadex) in Q4 2026; added Dec 29 after an outside audit raised the missed primary endpoint"
   }
  ],
  "skipped": [
