@@ -12786,7 +12786,7 @@ export default [
   "id": "pdufa_cogt_2026-12-30",
   "t": "COGT",
   "company": "Cogent Biosciences",
-  "d": "2026-12-30",
+  "d": "2027-03-30",
   "dp": "day",
   "name": "Bezuclastinib (CGT9486) - (SUMMIT)",
   "type": "PDUFA",
@@ -12794,7 +12794,7 @@ export default [
   "cap": "Mid",
   "st": "Upcoming",
   "url": "/pdufa/COGT-bezuclastinib-summit",
-  "ua": "2026-12-30T10:58:26Z",
+  "ua": "2026-12-30T17:20:53Z",
   "_d": {
    "nct_id": null,
    "indication": "Nonadvanced systemic mastocytosis (NonAdvSM)",
@@ -12806,9 +12806,9 @@ export default [
    "cohort_move_p75_pct": null,
    "cohort_n": null,
    "runup_summary": null,
-   "source": "Cogent Biosciences, Inc. 8-K 2026-08-10",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm",
-   "source_quote": "n with improved hematologic tolerability. Anticipated Upcoming Milestones Potential FDA approval of bezuclastinib in GIST PDUFA date of November 30, 2026 Potential FDA approval of bezuclastinib in NonAdvSM PDUFA date of December 30, 2026 Submit Investigational New Drug (IND) applications for CGT1815, Cogent s novel, selective pan-KRAS(ON) inhibitor, and C",
+   "source": "Cogent Biosciences 8-K, December 30, 2026 (SEC.gov)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm",
+   "source_quote": "The PDUFA target action date is now March 30, 2027.",
    "trial": "SUMMIT",
    "event_slug": "COGT-bezuclastinib-summit",
    "app_type": "NDA",
@@ -12817,14 +12817,29 @@ export default [
    "indication_quote": "its NDA for bezuclastinib in patients with NonAdvanced Systemic Mastocytosis (NonAdvSM)",
    "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526205124/cogt-ex99_1.htm",
    "verified_at": "2026-12-06",
-   "sponsor_caveat": "Late in the review cycle, the FDA notified the company that it will require a Risk Evaluation and Mitigation Strategy (REMS) with Elements to Assure Safe Use (ETASU) as part of a potential bezuclastinib approval in NonAdvSM patients. Based on this update, Cogent expects that its Prescription Drug User Fee Act (PDUFA) target action date of December 30, 2026 will be extended.",
-   "sponsor_caveat_source": "Cogent release, December 7, 2026",
-   "sponsor_caveat_url": "https://www.globenewswire.com/news-release/2026/12/07/3416860/0/en/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients.html",
-   "sponsor_caveat_date": "2026-12-07",
-   "sponsor_caveat_checked": "2026-12-08",
-   "sponsor_caveat_cal": "FDA told Cogent any approval would require a REMS with ETASU; Cogent expects this PDUFA date to be extended (release 2026-12-07)",
+   "sponsor_caveat": "On December 29, 2026, the FDA informed Cogent that the target action date of December 30, 2026 for its New Drug Application for bezuclastinib in patients with NonAdvanced Systemic Mastocytosis has been extended by three months to allow Cogent and the FDA to establish a REMS program. The PDUFA target action date is now March 30, 2027.",
+   "sponsor_caveat_source": "Cogent 8-K, December 30, 2026",
+   "sponsor_caveat_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm",
+   "sponsor_caveat_date": "2026-12-30",
+   "sponsor_caveat_checked": "2026-12-30",
    "market_cap_as_of": "2026-12-30",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "prior_pdufa_date": "2026-12-30",
+   "date_provenance": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm",
+   "date_history": [
+    {
+     "date": "2026-12-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm",
+     "note": "PDUFA target action date before the extension, as stated in the row's earlier Cogent source"
+    },
+    {
+     "date": "2027-03-30",
+     "changed": "2026-12-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm",
+     "why": "On December 29, 2026 the FDA informed Cogent that the December 30, 2026 target action date for its NDA for bezuclastinib in NonAdvanced Systemic Mastocytosis has been extended by three months to allow Cogent and the FDA to establish a REMS program (Cogent 8-K, December 30, 2026)."
+    }
+   ],
+   "source_note": "Extension read in Cogent's 8-K on SEC.gov 2026-12-30; the date is the sponsor's own statement."
   }
  },
  {
