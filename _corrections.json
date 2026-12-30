@@ -3584,6 +3584,13 @@
    "was": "The LLY earnings page named the company \"ELI Lilly & Co\".",
    "now": "It names the company Eli Lilly and Company, as Lilly names itself.",
    "source": "https://investor.lilly.com/node/53546"
+  },
+  {
+   "date": "2026-12-30",
+   "page": "/ticker/KZIA",
+   "was": "Kazia's paxalisib HR+/HER2- breast cancer expansion readout was listed for 2028, from Kazia's September 1, 2026 release (“a full readout anticipated in 2028”).",
+   "now": "Kazia's newer release of November 19, 2026 (Form 6-K) says the HR+/HER2- data readout is “expected 1H 2028”. The row now shows the first half of 2028 and quotes it.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1075880/000119312526467777/d883129dex991.htm"
   }
  ],
  "legacy": [
