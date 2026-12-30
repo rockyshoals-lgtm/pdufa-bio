@@ -12,8 +12,14 @@
     this site that carries that same FDA letter; no company name from the corpus appears in a row.
   * No em or en dash in the page's own text.
 
+  * Approval letters (2025-2026 originals, _fda_approval_letter_stamps.json): recounted here from the stamps with
+    this test's own parser (latest stamp in time, its date equal to the Drugs@FDA action date, one count per PDF,
+    no designated medical gas); every counted flag agrees with that rule, no medical gas or date-mismatch letter is
+    counted, and the approval lede, hour and weekday tables, the side-by-side line with the CRLs of 2025 and 2026,
+    and the approval_ CSV rows match the recount.
+
 PLANT=1 drops one stamped letter from the recount and must FAIL; PLANT=2 reads the stamps one hour later (as if
-they were Central time) and must FAIL.
+they were Central time) and must FAIL; PLANT=3 drops one counted approval letter and must FAIL.
 
     python tests/test_fda_signature_times.py      (fix: python build_fda_signature_times.py)
 """
@@ -190,7 +196,79 @@ def main():
     check(cv.get(("summary", "signed at or after 4:00 PM")) == at4, "CSV 4 PM")
     check(cv.get(("summary", "signed on a Friday")) == day[4], "CSV Friday")
     check(sum(v for (tb, _), v in cv.items() if tb == "not_counted") == n_cr - N, "CSV not-counted total")
-    check(all("Eastern" in r["time_zone"] for r in rows if r["table"] != "not_counted"), "CSV time zone column")
+    check(all("Eastern" in r["time_zone"] for r in rows if not r["table"].endswith("not_counted")),
+          "CSV time zone column")
+
+    # approval letters, 2025-2026 originals
+    ap_path = os.path.join(HERE, "_fda_approval_letter_stamps.json")
+    a_note = ""
+    if os.path.exists(ap_path):
+        ap = json.load(io.open(ap_path, encoding="utf-8"))["letters"]
+        gas = re.compile(r"(carbon dioxide|oxygen|nitrogen|nitrous oxide|medical air|air|helium)(, usp)?$", re.I)
+        a_ts, seen_pdf = [], set()
+        for r in ap:
+            st = []
+            for x in r["stamps"]:
+                mm = re.fullmatch(r"(\d\d)/(\d\d)/(\d{4}) (\d\d?):(\d\d):(\d\d) ?(AM|PM)", x.strip())
+                st.append(dt.datetime(int(mm.group(3)), int(mm.group(1)), int(mm.group(2)),
+                                      int(mm.group(4)) % 12 + (12 if mm.group(7) == "PM" else 0), int(mm.group(5)),
+                                      int(mm.group(6))) if mm else None)
+            is_gas = bool(gas.match((r["brand"] or "").strip())) or bool(re.search(r"MG_?ltr\.pdf$", r["letter"], re.I))
+            ok = (bool(st) and None not in st and not is_gas and r["letter"] not in seen_pdf
+                  and max(st).date().isoformat() == r["action_date"])
+            if r["counted"]:
+                check(not is_gas, f"medical gas letter counted: {r['letter']}")
+                check(st and None not in st and max(st).date().isoformat() == r["action_date"],
+                      f"approval letter counted though its latest stamp is not dated its action date: {r['letter']}")
+                check(r["counted_stamp"] == r["stamps"][st.index(max(st))] if st and None not in st else False,
+                      f"counted_stamp is not the latest stamp: {r['letter']}")
+            check(r["counted"] == ok, f"counted flag {r['counted']} disagrees with the rule: {r['letter']}")
+            check(r["counted"] or r["reason"], f"not-counted row with no reason: {r['letter']}")
+            if r["counted"] and st and None not in st:
+                seen_pdf.add(r["letter"])
+                a_ts.append(max(st))
+        if PLANT == "3":
+            a_ts = a_ts[1:]
+        NA = len(a_ts)
+        a_hour = collections.Counter(t.hour for t in a_ts)
+        a_day = collections.Counter(t.weekday() for t in a_ts)
+        a4 = sum(t.hour >= 16 for t in a_ts)
+        mins = sorted(t.hour * 60 + t.minute + t.second / 60.0 for t in a_ts)
+        med = (mins[NA // 2] if NA % 2 else (mins[NA // 2 - 1] + mins[NA // 2]) / 2)
+        mi = int(round(med))
+        a_med = f"{(mi // 60) % 12 or 12}:{mi % 60:02d} {'AM' if mi < 720 else 'PM'}"
+        check(f"Of {NA} FDA original approval letters of 2025 and 2026" in text, "approval lede count")
+        check(f"{a4} ({pc(a4, NA)}) were e-signed at or after 4:00 PM Eastern time and {a_day[4]} ({pc(a_day[4], NA)}) "
+              f"on a Friday. The median signing time is {a_med}." in text, "approval lede figures")
+        check(f"listed {len(ap)} original approvals" in text and f"{NA} print a signing time on the action date" in text,
+              "approval not-counted lede")
+        aht = {r[0]: r[1:] for r in table("appr-hour")}
+        for h in range(24):
+            if a_hour[h]:
+                check(aht.get(hl(h)) == [str(a_hour[h]), pc(a_hour[h], NA)], f"approval hour row {hl(h)}: {aht.get(hl(h))}")
+            else:
+                check(hl(h) not in aht, f"approval hour row {hl(h)} on page, none in recount")
+        check(aht.get("All") == [str(NA), "100%"], "approval hour total")
+        awt = {r[0]: r[1:] for r in table("appr-weekday")}
+        for i, d in enumerate(DAYS):
+            check(awt.get(d) == [str(a_day[i]), pc(a_day[i], NA)], f"approval weekday {d}: {awt.get(d)}")
+        same = [t for t in ts if t.year in (2025, 2026)]
+        c4 = sum(t.hour >= 16 for t in same)
+        cf = sum(t.weekday() == 4 for t in same)
+        check(f"approval letters {a4} of {NA} ({pc(a4, NA)}) at or after 4:00 PM, {a_day[4]} ({pc(a_day[4], NA)}) on a "
+              f"Friday, median {a_med}; Complete Response Letters {c4} of {len(same)} ({pc(c4, len(same))}) at or "
+              f"after 4:00 PM, {cf} ({pc(cf, len(same))}) on a Friday" in text, "approval vs CRL same-years line")
+        check(f"{len(kept)} CRLs and {NA} Approval Letters" in doc[:doc.find("</title>")], "title names both counts")
+        for h in range(24):
+            if a_hour[h]:
+                check(cv.get(("approval_hour_of_day", hl(h))) == a_hour[h], f"CSV approval hour {hl(h)}")
+        for i, d in enumerate(DAYS):
+            check(cv.get(("approval_weekday", d)) == a_day[i], f"CSV approval weekday {d}")
+        check(cv.get(("approval_summary", "signed at or after 4:00 PM")) == a4, "CSV approval 4 PM")
+        check(cv.get(("approval_summary", "signed on a Friday")) == a_day[4], "CSV approval Friday")
+        check(sum(v for (tb, _), v in cv.items() if tb == "approval_not_counted") == len(ap) - NA,
+              "CSV approval not-counted total")
+        a_note = f"; {NA} of {len(ap)} approval letters counted, {a4} at/after 4 PM, {a_day[4]} Friday, median {a_med}"
 
     # public-only: every per-letter link is a decision page carrying that same letter
     carries = {}
@@ -223,7 +301,7 @@ def main():
         print("FAIL test_fda_signature_times:\n  " + "\n  ".join(fails[:25]))
         return 1
     print(f"OK test_fda_signature_times: {N} stamped of {n_cr} CRLs, {at4} at/after 4 PM, {day[4]} Friday, "
-          f"{n_rows} per-letter rows on decision pages")
+          f"{n_rows} per-letter rows on decision pages{a_note}")
     return 0
 
 
