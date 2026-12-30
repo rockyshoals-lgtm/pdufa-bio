@@ -19462,14 +19462,14 @@ export default [
   "id": "readout_kzia_2028-12-31",
   "t": "KZIA",
   "company": "KAZIA THERAPEUTICS LTD",
-  "d": "2028-12-31",
+  "d": "2028-06-30",
   "dp": "year",
   "name": "paxalisib + fulvestrant (with palbociclib) HR+/HER2- three-arm expansion of the ongoing…",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.prnewswire.com/news-releases/kazia-therapeutics-expands-paxalisib-clinical-trial-into-hrher2--breast-cancer-supported-by-preclinical-data-showing-strong-clinical-activity-and-safety-in-hr-breast-cancer-302865460.html",
+  "url": "https://www.sec.gov/Archives/edgar/data/1075880/000119312526467777/d883129dex991.htm",
   "ua": "2026-11-17T19:57:31Z",
   "_d": {
    "nct_id": null,
@@ -19477,27 +19477,33 @@ export default [
    "market_cap_usd": null,
    "program": "paxalisib + fulvestrant (with palbociclib)",
    "trial": "HR+/HER2- three-arm expansion of the ongoing TNBC trial",
-   "guided_precision": "year",
-   "guided_window": "2028",
-   "guided_label": "2028",
-   "guided_form": "press release",
-   "guided_filed": "2026-09-01",
-   "guidance_text": "Clinical updates are anticipated throughout 2027, with a full readout anticipated in 2028.",
-   "source_url": "https://www.prnewswire.com/news-releases/kazia-therapeutics-expands-paxalisib-clinical-trial-into-hrher2--breast-cancer-supported-by-preclinical-data-showing-strong-clinical-activity-and-safety-in-hr-breast-cancer-302865460.html",
-   "source": "company guidance (company release)",
-   "readout_described": "Full readout",
+   "guided_precision": "half",
+   "guided_window": "2028-H1",
+   "guided_label": "1H 2028",
+   "guided_form": "6-K EX-99.1",
+   "guided_filed": "2026-11-19",
+   "guidance_text": "the HR+/HER2- data readout (expected 1H 2028)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1075880/000119312526467777/d883129dex991.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "HR+/HER2- data readout",
    "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. Kazia PRN 2026-09-01; quote verbatim; refers to 3-arm HR+/HER2- expansion (paxalisib + fulvestrant, with palbociclib). Note 08-28 release says HR+/HER2- readout 'first half of 2028' (consistent, narrower).",
    "date_history": [
     {
      "date": "2028-12-31",
      "note": "created 2026-11-17 from the company's own statement (press release 2026-09-01)"
+    },
+    {
+     "date": "2028-06-30",
+     "changed": "2026-12-30",
+     "why": "Re-sourced to the company's newer statement (6-K EX-99.1, 2026-11-19): “tied to the Stage IV TNBC data readout (expected 2H 2027) and the HR+/HER2- data readout (expected 1H 2028).” Was “Clinical updates are anticipated throughout 2027, with a full readout anticipated in 2028.” (press release 2026-09-01); window was 2028, now the first half of 2028."
     }
    ],
    "ta_basis": "Company release: indication stated as HR+/HER2- breast cancer",
    "guidance_checked": {
-    "date": "2026-11-17",
-    "note": "Newest dated statement still 2026-09-01: full readout 2028."
-   }
+    "date": "2026-12-30",
+    "note": "Newest dated statement: Kazia 6-K EX-99.1, 2026-11-19, HR+/HER2- data readout expected 1H 2028."
+   },
+   "date_quote": "the HR+/HER2- data readout (expected 1H 2028)"
   }
  },
  {
@@ -57787,6 +57793,85 @@ export default [
    ],
    "ta_basis": "indication named in company source: Pancreatic cancer",
    "listing": "Nasdaq and TASE: DRTS (Alpha Tau 6-K exhibit 99.1, December 28, 2026)"
+  }
+ },
+ {
+  "id": "readout_rmtx_2027-12-31-aria",
+  "t": "RMTX",
+  "company": "Remix Therapeutics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "REM-422 Phase 2 ARIA (adenoid cystic carcinoma): ORR and DoR data",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526510906/remix_424b3.htm",
+  "ua": "2026-12-30T07:55:22Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Recurrent, metastatic, or locally advanced unresectable adenoid cystic carcinoma (ACC)",
+   "market_cap_usd": null,
+   "program": "REM-422 (oral MYB mRNA degrader)",
+   "trial": "ARIA, Phase 2 portion (single arm, 40-50 patients)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "mid-2027",
+   "guided_form": "424B3 prospectus",
+   "guided_filed": "2026-12-28",
+   "guidance_text": "ORR and DoR data are expected approximately in mid-2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526510906/remix_424b3.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "ORR and DoR data",
+   "date_quote": "ORR and DoR data are expected approximately in mid-2027.",
+   "red_team": "2026-12-30: found by an OMW sweep of SEC filings (8-K, 6-K, 10-K and prospectuses, Dec 18-30, 2026); quote, program, timing and date copied from the company's own filing. The prospectus calls REM-422 “an investigational, orally available mRNA degrader of the MYB oncogenic transcription factor” and says the company is seeking to use the Phase 2 portion of ARIA “as a single arm study for registrational purposes.” The filing prints “mid-2027” with a non-breaking hyphen. Remix Therapeutics, Inc. is the former Passage Bio, Inc.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-30 from the company's own statement (424B3 prospectus 2026-12-28)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Recurrent, metastatic, or locally advanced unresectable adenoid cystic carcinoma (ACC)",
+   "listing": "Nasdaq Capital Market: RMTX (Remix Therapeutics 424B3 prospectus, December 28, 2026: “Our Common Stock is traded on The Nasdaq Capital Market under the symbol RMTX”); formerly Passage Bio, Inc."
+  }
+ },
+ {
+  "id": "readout_bioa_2027-12-31-quell-cv-additional",
+  "t": "BIOA",
+  "company": "BioAge Labs, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "BGE-102 (oral NLRP3 inhibitor) Phase 2 QUELL-CV additional results (inflammatory, cardiometabolic, imaging biomarkers)",
+  "type": "Readout",
+  "ta": "Metabolic",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm",
+  "ua": "2026-12-30T07:55:22Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Obesity with elevated inflammation (cardiovascular risk)",
+   "market_cap_usd": null,
+   "program": "BGE-102 (oral NLRP3 inhibitor)",
+   "trial": "Phase 2 QUELL-CV",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in 2027",
+   "guided_form": "8-K exhibit 99.1",
+   "guided_filed": "2026-12-22",
+   "guidance_text": "BioAge plans to report additional QUELL-CV results in 2027, including additional inflammatory, cardiometabolic, and imaging biomarkers.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "additional results (inflammatory, cardiometabolic and imaging biomarkers)",
+   "date_quote": "BioAge plans to report additional QUELL-CV results in 2027, including additional inflammatory, cardiometabolic, and imaging biomarkers.",
+   "red_team": "2026-12-30: found by an OMW sweep of SEC filings (8-K, 6-K, 10-K and prospectuses, Dec 18-30, 2026); quote, program, timing and date copied from the company's own filing. The same release reports the QUELL-CV topline (resolved on readout_bioa_2026-12-31) and guides QUELL-DME topline to the second half of 2027 (readout_bioa_2027-12-31).",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-30 from the company's own statement (8-K exhibit 99.1 2026-12-22)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Obesity with elevated inflammation (cardiovascular risk)"
   }
  }
 ];
