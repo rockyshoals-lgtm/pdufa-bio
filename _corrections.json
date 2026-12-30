@@ -3603,7 +3603,7 @@
    "date": "2026-12-30",
    "page": "/ticker/HOWL",
    "was": "The HOWL ticker page named the company Werewolf Therapeutics, Inc. and gave no other ticker, after its December 28, 2026 merger with Ambros Therapeutics.",
-   "now": "It names the company Ambros Therapeutics, Inc. (formerly Werewolf Therapeutics) and states that the stock now trades as AMBX on the Nasdaq Global Select Market, from Ambros' December 28, 2026 release and Werewolf's Form 8-K filed December 29, 2026. The page keeps the HOWL address, and /ticker/AMBX leads to it.",
+   "now": "It names the company Ambros Therapeutics, Inc. (formerly Werewolf Therapeutics) and states that the stock now trades as AMBX on Nasdaq, from Ambros' December 28, 2026 release and Werewolf's Form 8-K filed December 29, 2026. The page keeps the HOWL address, and /ticker/AMBX leads to it.",
    "source": "https://www.globenewswire.com/news-release/2026/12/28/3427864/0/en/ambros-therapeutics-announces-closing-of-merger-with-werewolf-therapeutics-and-previously-announced-oversubscribed-private-placement-of-150-million.html"
   }
  ],
