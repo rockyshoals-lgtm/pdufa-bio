@@ -212,6 +212,11 @@ def page(y, m, items, fetched, prev_, next_, tpl, tentative=()):
     first = (f"The FDA approved {n_new} new drug or biologic application{'s' if n_new != 1 else ''} and {n_eff} efficacy "
              f"supplement{'s' if n_eff != 1 else ''} (new uses for approved drugs) in {name}, per Drugs@FDA as read on "
              f"{fetched}.")
+    if not items:
+        # 2026-12-30 (year-end audit): a new month read on its first day said "The FDA approved 0 ... in January 2027".
+        # red team (2026-12-30): name the copy that was read; Drugs@FDA itself may already list the month's first approvals
+        first = (f"openFDA's copy of Drugs@FDA lists no approvals dated {name} yet, as read on {fetched}. It trails Drugs@FDA "
+                 f"by about a week, so a month's first approvals appear here some days after the FDA acts.")
     title = f"FDA Approvals {name}: {n_new} New Applications, {n_eff} New Uses | pdufa.bio"
     desc = (f"Every FDA drug approval in {name}: {n_new} new applications and {n_eff} efficacy supplements, each with "
             f"its sponsor, FDA action day and letter. From Drugs@FDA.")[:158]
@@ -282,8 +287,11 @@ def novel_note(yr, t1, done, pd_):
     twice = sorted({(x.get("brand") or x.get("generic") or "").strip() for x in t1 if by[key(x)] > 1})
     thr = pd_(dt.date.fromisoformat(f["through"]))
     rd = pd_(dt.date.fromisoformat(f["read"]))
+    # 2026-12-30 (year-end audit): "done" alone dropped "through" on January 1, so a list read on December 25 would
+    # have read as the year's final count. A list read before the year ended keeps its "through" date.
+    final = done and f["read"][:4] > str(yr)
     lead = (f"The FDA's own Novel Drug Approvals for {yr} page lists {f['n']} novel drugs" +
-            ("" if done else f" through {thr}") + f", as read on {rd}")
+            ("" if final else f" through {thr}") + f", as read on {rd}")
     why = []
     if twice:
         why.append(f"Drugs@FDA counts applications, and {' and '.join(twice)} "
@@ -311,7 +319,10 @@ def year_page(yr, month_caches, td, tpl):
     lastd = dt.date.fromisoformat(last) if last else None
     pd_ = lambda d: f"{MON[d.month - 1].capitalize()} {d.day}, {d.year}"
     done = yr < td.year
-    span = (f"in {yr}" if done else
+    # 2026-12-30 (year-end audit): openFDA trails Drugs@FDA by about a week, so a year is stated whole ("in 2026") only
+    # once its months were read in the second week of the next year; until then the count keeps its "through" date.
+    read_whole = done and fetched[:10] >= f"{yr + 1}-01-08"
+    span = (f"in {yr}" if read_whole else
             f"in {yr} through {MON[lastd.month - 1].capitalize()} {lastd.day}, the latest action day in Drugs@FDA as read "
             f"on {pd_(dt.date.fromisoformat(fetched))}" if lastd and fetched else f"so far in {yr}")
     # red team 2026-12-24: "145 new drug applications" reads against the FDA's own novel-approvals list, which counts
@@ -419,12 +430,14 @@ def main():
         io.open(CACHE, "w", encoding="utf-8").write(json.dumps(cache, indent=0, ensure_ascii=False))
     tpl = io.open(os.path.join(SITE, "methodology", "index.html"), encoding="utf-8").read()
     rows = []
-    for i, (y, m) in enumerate(months):
+    # 2026-12-30 (year-end audit): a month openFDA could not be read for on its first run has no page; its neighbours
+    # linked it anyway (a dead /fda-approvals/2027/january link from December on a blind January 1 run would block the
+    # rebuild). Prev / next link the nearest month that has a page.
+    built = [ym for ym in months if f"{ym[0]}-{ym[1]:02d}" in cache]
+    for i, (y, m) in enumerate(built):
         k = f"{y}-{m:02d}"
-        if k not in cache:
-            continue
-        doc, n, nn, ne = page(y, m, cache[k]["items"], cache[k]["fetched"], months[i - 1] if i else None,
-                              months[i + 1] if i + 1 < len(months) else None, tpl, cache[k].get("tentative") or [])
+        doc, n, nn, ne = page(y, m, cache[k]["items"], cache[k]["fetched"], built[i - 1] if i else None,
+                              built[i + 1] if i + 1 < len(built) else None, tpl, cache[k].get("tentative") or [])
         rows.append((y, m, nn, ne))
         if not a.dry_run:
             p = os.path.join(SITE, "fda-approvals", str(y), MON[m - 1], "index.html")
@@ -444,14 +457,26 @@ def main():
     lis = "".join(f'<li><a href="/fda-approvals/{y}/{MON[m - 1]}">{MON[m - 1].capitalize()} {y}</a>: {nn} new application'
                   f'{"s" if nn != 1 else ""}, {ne} efficacy supplement{"s" if ne != 1 else ""}</li>' for y, m, nn, ne in reversed(rows))
     tot_n = sum(r[2] for r in rows if r[0] == td.year)
-    hub_first = (f"Every FDA drug approval by month from Drugs@FDA: {tot_n} new drug and biologic applications approved so "
-                 f"far in {td.year}, each month listing every approval with its sponsor, action day and letter.")
+    # 2026-12-30 (year-end audit): from January 1 until Drugs@FDA lists the new year's first approval (openFDA trails
+    # it by about a week) this read "0 new drug and biologic applications approved so far in 2027". The lede then
+    # gives the year just ended, as Drugs@FDA lists it so far, and says the new year has none listed yet.
+    prev_n = sum(r[2] for r in rows if r[0] == td.year - 1)
+    if tot_n or not prev_n:
+        hub_count = f"{tot_n} new drug and biologic applications approved so far in {td.year}"
+        meta_count = f"{tot_n} new drug and biologic applications so far in {td.year}"
+    else:
+        hub_count = (f"{prev_n} new drug and biologic applications approved in {td.year - 1} as Drugs@FDA lists them so "
+                     f"far, none listed yet for {td.year}")
+        meta_count = f"{prev_n} new drug and biologic applications in {td.year - 1}"
+    hub_first = (f"Every FDA drug approval by month from Drugs@FDA: {hub_count}, each month listing every approval with "
+                 f"its sponsor, action day and letter.")
+    y_last = max((r[0] for r in rows), default=td.year)
     hub = page.__wrapped__ if hasattr(page, "__wrapped__") else None  # noqa: F841
     head = tpl[:tpl.index("<h1")]
-    ttl = f"FDA Approvals by Month 2025-{td.year}: Every New Application and New Use | pdufa.bio"
+    ttl = f"FDA Approvals by Month 2025-{y_last}: Every New Application and New Use | pdufa.bio"
     head = re.sub(r"<title>.*?</title>", f"<title>{esc(ttl)}</title>", head, count=1, flags=re.S)
     for pat in (r'(<meta name="description" content=")[^"]*(")', r'(<meta property="og:description" content=")[^"]*(")'):
-        head = re.sub(pat, lambda mm: mm.group(1) + esc(f"Every FDA drug approval by month from Drugs@FDA: {tot_n} new drug and biologic applications so far in {td.year}, each with its letter.") + mm.group(2), head)
+        head = re.sub(pat, lambda mm: mm.group(1) + esc(f"Every FDA drug approval by month from Drugs@FDA: {meta_count}, each with its letter.") + mm.group(2), head)
     for pat in (r'(<link rel="canonical" href=")[^"]*(")', r'(<meta property="og:url" content=")[^"]*(")'):
         head = re.sub(pat, lambda mm: mm.group(1) + f"{BASE}/fda-approvals" + mm.group(2), head)
     head = re.sub(r'(<meta name="twitter:title" content=")[^"]*(")', lambda mm: mm.group(1) + esc(ttl) + mm.group(2), head)

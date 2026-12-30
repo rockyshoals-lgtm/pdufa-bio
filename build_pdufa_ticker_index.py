@@ -395,7 +395,11 @@ def main():
             for r in named:
                 if own_page(r, t) and not a.dry_run:
                     carry_chart(existing, own_page(r, t), t)
-                    if len(named) == 1:      # one drug named: the twin's trial record is that drug's
+                    # one drug named: the twin's trial record is that drug's. Not when the twin is a decided
+                    # page (2026-12-30): its record is the decided application's trial, and the upcoming row is
+                    # another application (Biofrontera's sBCC trial NCT02144077 was carried onto the Aug 5, 2027
+                    # actinic keratosis sNDA page).
+                    if len(named) == 1 and not self_decided:
                         carry_registry(existing, own_page(r, t))
 
         evs = []

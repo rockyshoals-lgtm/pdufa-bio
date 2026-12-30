@@ -41,6 +41,7 @@ sys.path.insert(0, HERE)
 from build_fda_approvals_companies import (BASE, CACHE, MON, NEW, esc, foot, head, load, pl, pretty,  # noqa: E402
                                            short_day, who)
 from cite_box import cite_box, long_date  # noqa: E402  (Dec 15 2026: search plan E, a citation line)
+from site_dates import eastern_today  # noqa: E402
 
 OUT = os.path.join(SITE, "fda-approvals", "types", "index.html")
 CSV_OUT = os.path.join(SITE, "fda-approvals", "data", "approvals-by-type.csv")
@@ -185,7 +186,11 @@ def main():
     if len(desc) > 158:
         desc = desc[:155].rsplit(" ", 1)[0] + "."
 
-    yh = "".join(f"<th>{y}{' to date' if y == last_day.year else ''}</th>" for y in years)
+    # 2026-12-30 (year-end audit): "to date" only on the year in progress (Eastern), not on a year that has ended
+    # red team (2026-12-30): openFDA trails Drugs@FDA by about a week, so the year just ended keeps "to date" until Jan 8
+    _et = eastern_today()
+    _open = lambda y: y == _et.year or (y == _et.year - 1 and _et.month == 1 and _et.day < 8)
+    yh = "".join(f"<th>{y}{' to date' if y == last_day.year and _open(y) else ''}</th>" for y in years)
     B = ['<h1>FDA approvals by NDA classification code, since January 2025</h1>',
          f'<p class="sub" data-atype="lede" style="color:#cfe0f5">{esc(lede)}</p>',
          f'<p class="sub" data-atype="method" style="font-size:13px">{esc(method)} The FDA\'s manual: '

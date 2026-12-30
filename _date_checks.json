@@ -20,22 +20,30 @@
    "verdict": "CONFIRMED",
    "source": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Genentech Sep 9, 2026: \"The FDA is expected to make a decision on approval in MOGAD by January 10, 2027.\" No SEC filing from Nov 18 to Dec 30 names Enspryng; no MOGAD action found.",
-   "sig": "e8a37506c23be377",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Genentech Sep 9, 2026: \"The FDA is expected to make a decision on approval in MOGAD by January 10, 2027.\" Genentech's press releases (newest Dec 15, 2026) show no MOGAD action.",
+   "sig": "dea7f0f6c2e8ab09",
    "prior": {
-    "checked": "2026-12-28",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent",
     "by": "manual",
-    "note": "Re-read 2026-12-28 (UTC). Genentech Sep 9, 2026: \"The FDA is expected to make a decision on approval in MOGAD by January 10, 2027.\" Genentech's releases to Dec 15 have no MOGAD action (the Oct 15 Enspryng approval was thyroid eye disease).",
+    "note": "Re-read 2026-12-30 (UTC). Genentech Sep 9, 2026: \"The FDA is expected to make a decision on approval in MOGAD by January 10, 2027.\" No SEC filing from Nov 18 to Dec 30 names Enspryng; no MOGAD action found.",
     "sig": "e8a37506c23be377",
     "prior": {
-     "checked": "2026-12-24",
+     "checked": "2026-12-28",
      "verdict": "CONFIRMED",
      "source": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent",
      "by": "manual",
-     "note": "Genentech Sep 9, 2026: decision expected by January 10, 2027; Q3 deck: PDUFA 10th Jan",
-     "sig": "508cf3530d42153b"
+     "note": "Re-read 2026-12-28 (UTC). Genentech Sep 9, 2026: \"The FDA is expected to make a decision on approval in MOGAD by January 10, 2027.\" Genentech's releases to Dec 15 have no MOGAD action (the Oct 15 Enspryng approval was thyroid eye disease).",
+     "sig": "e8a37506c23be377",
+     "prior": {
+      "checked": "2026-12-24",
+      "verdict": "CONFIRMED",
+      "source": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent",
+      "by": "manual",
+      "note": "Genentech Sep 9, 2026: decision expected by January 10, 2027; Q3 deck: PDUFA 10th Jan",
+      "sig": "508cf3530d42153b"
+     }
     }
    }
   },
@@ -176,14 +184,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.businesswire.com/news/home/20261120300122/en/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Savara Nov 20, 2026: the FDA \"will not meet the Prescription Drug User Fee Act (PDUFA) target action date of November 22, 2026\"; \"no revised action date has been provided by the agency.\" No SEC filing from Nov 18 to Dec 30 names MOLBREEVI or molgramostim with a new date or a decision.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Savara Nov 20, 2026: the FDA \"has communicated that it will not meet the Prescription Drug User Fee Act (PDUFA) target action date\"; \"The review of the BLA is ongoing and no revised action date has been provided by the agency.\" No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "10e91d64b9bcf181",
    "prior": {
-    "checked": "2026-11-27",
-    "verdict": "FIXED",
+    "checked": "2026-12-30",
+    "verdict": "CONFIRMED",
     "source": "https://www.businesswire.com/news/home/20261120300122/en/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/",
     "by": "manual",
-    "note": "Savara Nov 20: FDA will not act by the Nov 22 goal date; review ongoing; no revised date. Ticker hub, FAQs and search now say past goal date."
+    "note": "Re-read 2026-12-30 (UTC). Savara Nov 20, 2026: the FDA \"will not meet the Prescription Drug User Fee Act (PDUFA) target action date of November 22, 2026\"; \"no revised action date has been provided by the agency.\" No SEC filing from Nov 18 to Dec 30 names MOLBREEVI or molgramostim with a new date or a decision.",
+    "sig": "10e91d64b9bcf181",
+    "prior": {
+     "checked": "2026-11-27",
+     "verdict": "FIXED",
+     "source": "https://www.businesswire.com/news/home/20261120300122/en/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/",
+     "by": "manual",
+     "note": "Savara Nov 20: FDA will not act by the Nov 22 goal date; review ongoing; no revised date. Ticker hub, FAQs and search now say past goal date."
+    }
    }
   },
   "pdufa_vstm_2027-02-07": {
@@ -904,14 +920,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398932/0/en/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights.html",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Structure Q3 release Nov 9, 2026: \"Additional aleniglipron data expected in the fourth quarter of 2026 include topline results from three supplementary clinical\" studies (body composition, type 2 diabetes, SWITCH). No SEC filing from Nov 18 to Dec 30 names aleniglipron.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Structure Q3 release Nov 9, 2026: \"Additional aleniglipron data expected in the fourth quarter of 2026 include topline results from three supplementary clinical trials\". No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "b376af1282af8391",
    "prior": {
-    "checked": "2026-11-17",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398932/0/en/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights.html",
-    "by": "red team 2026-11-17",
-    "note": "Opened Structure 2026-11-09: 'Additional aleniglipron data expected in Q4 2026 from supplementary body composition, type 2 diabetes and SWITCH studies' (highlights). Searched for a later Structure rel"
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). Structure Q3 release Nov 9, 2026: \"Additional aleniglipron data expected in the fourth quarter of 2026 include topline results from three supplementary clinical\" studies (body composition, type 2 diabetes, SWITCH). No SEC filing from Nov 18 to Dec 30 names aleniglipron.",
+    "sig": "b376af1282af8391",
+    "prior": {
+     "checked": "2026-11-17",
+     "verdict": "CONFIRMED",
+     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398932/0/en/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights.html",
+     "by": "red team 2026-11-17",
+     "note": "Opened Structure 2026-11-09: 'Additional aleniglipron data expected in Q4 2026 from supplementary body composition, type 2 diabetes and SWITCH studies' (highlights). Searched for a later Structure rel"
+    }
    }
   },
   "readout_roiv_2027-12-31": {
@@ -1919,14 +1943,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3393699/0/en/syndax-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Syndax Q3 release Nov 2, 2026: expects to publish revumenib safety and efficacy data in R/R NUP98r acute leukemia \"in the fourth quarter of 2026.\" No SEC filing from Nov 18 to Dec 30 names revumenib.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Syndax Q3 release Nov 2, 2026: \"expects to publish safety and efficacy data from R/R NUP98r acute leukemia patients treated with revumenib\" in the fourth quarter of 2026. No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "014636c72c5cec4e",
    "prior": {
-    "checked": "2026-11-17",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/02/3393699/0/en/syndax-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-    "by": "red team 2026-11-17",
-    "note": "Q3 release 2026-11-02: 'The Company expects to publish safety and efficacy data from R/R NUP98r acute leukemia patients treated with revumenib in the fourth quarter of 2026.' Newsroom feed through 11-"
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). Syndax Q3 release Nov 2, 2026: expects to publish revumenib safety and efficacy data in R/R NUP98r acute leukemia \"in the fourth quarter of 2026.\" No SEC filing from Nov 18 to Dec 30 names revumenib.",
+    "sig": "014636c72c5cec4e",
+    "prior": {
+     "checked": "2026-11-17",
+     "verdict": "CONFIRMED",
+     "source": "https://www.globenewswire.com/news-release/2026/11/02/3393699/0/en/syndax-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+     "by": "red team 2026-11-17",
+     "note": "Q3 release 2026-11-02: 'The Company expects to publish safety and efficacy data from R/R NUP98r acute leukemia patients treated with revumenib in the fourth quarter of 2026.' Newsroom feed through 11-"
+    }
    }
   },
   "readout_enta_2026-12-31": {
@@ -2320,14 +2352,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/regenxbio-reports-third-quarter-2026-financial-results-and-operational-highlights-302930190.html",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). REGENXBIO Q3 release: \"Topline data from pivotal subretinal wet AMD studies, ATMOSPHERE and ASCENT, expected in Q4 2026\". REGENXBIO's Dec 14, 2026 8-K (board appointment) gives no new timing.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). REGENXBIO Q3 release: \"Topline data from pivotal subretinal wet AMD studies, ATMOSPHERE and ASCENT, expected in Q4 2026\". No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "1f859916f171bd53",
    "prior": {
-    "checked": "2026-11-17",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.prnewswire.com/news-releases/regenxbio-reports-third-quarter-2026-financial-results-and-operational-highlights-302930190.html",
-    "by": "red team 2026-11-17",
-    "note": "REGENXBIO Q3 release (PRN 2026-11-05) bullet: 'Topline data from pivotal subretinal wet AMD studies, ATMOSPHERE® and ASCENT®, expected in Q4 2026'. REGENXBIO IR newsroom newest item is that 11-05 rele"
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). REGENXBIO Q3 release: \"Topline data from pivotal subretinal wet AMD studies, ATMOSPHERE and ASCENT, expected in Q4 2026\". REGENXBIO's Dec 14, 2026 8-K (board appointment) gives no new timing.",
+    "sig": "1f859916f171bd53",
+    "prior": {
+     "checked": "2026-11-17",
+     "verdict": "CONFIRMED",
+     "source": "https://www.prnewswire.com/news-releases/regenxbio-reports-third-quarter-2026-financial-results-and-operational-highlights-302930190.html",
+     "by": "red team 2026-11-17",
+     "note": "REGENXBIO Q3 release (PRN 2026-11-05) bullet: 'Topline data from pivotal subretinal wet AMD studies, ATMOSPHERE® and ASCENT®, expected in Q4 2026'. REGENXBIO IR newsroom newest item is that 11-05 rele"
+    }
    }
   },
   "readout_trxb_2027-12-31": {
@@ -2564,14 +2604,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398382/0/en/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update.html",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Compass Q3 release Nov 9, 2026, CTX-10726 section: \"An update on the study is expected later this year.\" No SEC filing from Nov 18 to Dec 30 names CTX-10726.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Compass Q3 release Nov 9, 2026, CTX-10726 section: \"An update on the study is expected later this year.\" No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "390c2c13ef9e8ac5",
    "prior": {
-    "checked": "2026-11-17",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398382/0/en/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update.html",
-    "by": "red team 2026-11-17",
-    "note": "'An update on the study is expected later this year.' verbatim in Compass Q3 release (11-09), CTX-10726 dose-escalation; CEO: 'Updates from the dose-escalation study of CTX-10726 are also expected on"
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). Compass Q3 release Nov 9, 2026, CTX-10726 section: \"An update on the study is expected later this year.\" No SEC filing from Nov 18 to Dec 30 names CTX-10726.",
+    "sig": "390c2c13ef9e8ac5",
+    "prior": {
+     "checked": "2026-11-17",
+     "verdict": "CONFIRMED",
+     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398382/0/en/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update.html",
+     "by": "red team 2026-11-17",
+     "note": "'An update on the study is expected later this year.' verbatim in Compass Q3 release (11-09), CTX-10726 dose-escalation; CEO: 'Updates from the dose-escalation study of CTX-10726 are also expected on"
+    }
    }
   },
   "readout_cmpx_2027-12-31": {
@@ -2945,14 +2993,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.prnewswire.com/news-releases/biohaven-reports-recent-business-developments-and-third-quarter-2026-financial-results-302924206.html",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Biohaven Q3 release: RISE 3 \"topline data remains on track for the second half of 2026.\" Biohaven's Dec 3, 2026 8-K (SK license closing) gives no new RISE 3 timing; no other SEC filing from Nov 18 to Dec 30 names opakalim.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Biohaven Q3 release: \"The study is fully enrolled and randomized, dosing is ongoing, and topline data remains on track for the second half of 2026.\" No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "808b9877318f6167",
    "prior": {
-    "checked": "2026-11-17",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
-    "source": "https://ir.biohaven.com/news-releases/news-release-details/biohaven-reports-recent-business-developments-and-third-quarter",
-    "by": "red team 2026-11-17",
-    "note": "Biohaven Q3 release 2026-10-29 (IR copy) contains 'RISE 3 topline data for our Kv7 activator opakalim remain on track for the second half of 2026' verbatim. Biohaven press list shows newest item 2026-"
+    "source": "https://www.prnewswire.com/news-releases/biohaven-reports-recent-business-developments-and-third-quarter-2026-financial-results-302924206.html",
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). Biohaven Q3 release: RISE 3 \"topline data remains on track for the second half of 2026.\" Biohaven's Dec 3, 2026 8-K (SK license closing) gives no new RISE 3 timing; no other SEC filing from Nov 18 to Dec 30 names opakalim.",
+    "sig": "808b9877318f6167",
+    "prior": {
+     "checked": "2026-11-17",
+     "verdict": "CONFIRMED",
+     "source": "https://ir.biohaven.com/news-releases/news-release-details/biohaven-reports-recent-business-developments-and-third-quarter",
+     "by": "red team 2026-11-17",
+     "note": "Biohaven Q3 release 2026-10-29 (IR copy) contains 'RISE 3 topline data for our Kv7 activator opakalim remain on track for the second half of 2026' verbatim. Biohaven press list shows newest item 2026-"
+    }
    }
   },
   "readout_bhvn_2027-12-31": {
@@ -3487,15 +3543,23 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/10/14/3380838/0/en/oncolytics-biotech-provides-update-on-goblet-study-clinical-data-and-final-pancan-grant-payment.html",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Oncolytics Oct 14, 2026: \"Oncolytics expects to report final results from Cohort 4 in the fourth quarter of 2026.\" Oncolytics' Dec 29, 2026 8-K (SITC Spring posters, including pelareorep plus atezolizumab in squamous cell anal cancer on Feb 25, 2027) gives no new timing for the Cohort 4 final results.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Oncolytics Oct 14, 2026: \"Oncolytics expects to report final results from Cohort 4 in the fourth quarter of 2026.\" Oncolytics' 8-Ks of Dec 28 (certificate of change) and Dec 29, 2026 (SITC Spring posters) give no new Cohort 4 timing.",
    "sig": "ec246a99a6bac0da",
    "prior": {
-    "checked": "2026-12-11",
-    "verdict": "HELD",
-    "source": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
+    "checked": "2026-12-30",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/10/14/3380838/0/en/oncolytics-biotech-provides-update-on-goblet-study-clinical-data-and-final-pancan-grant-payment.html",
     "by": "manual",
-    "note": "Dec 10 2026 release read by independent check: no mention of GOBLET Cohort 4; date neither changed nor reaffirmed, row held as is",
-    "sig": "ec246a99a6bac0da"
+    "note": "Re-read 2026-12-30 (UTC). Oncolytics Oct 14, 2026: \"Oncolytics expects to report final results from Cohort 4 in the fourth quarter of 2026.\" Oncolytics' Dec 29, 2026 8-K (SITC Spring posters, including pelareorep plus atezolizumab in squamous cell anal cancer on Feb 25, 2027) gives no new timing for the Cohort 4 final results.",
+    "sig": "ec246a99a6bac0da",
+    "prior": {
+     "checked": "2026-12-11",
+     "verdict": "HELD",
+     "source": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
+     "by": "manual",
+     "note": "Dec 10 2026 release read by independent check: no mention of GOBLET Cohort 4; date neither changed nor reaffirmed, row held as is",
+     "sig": "ec246a99a6bac0da"
+    }
    }
   },
   "readout_oncy_2027-06-30": {
@@ -3519,14 +3583,22 @@
    "verdict": "CONFIRMED",
    "source": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Oncolytics Dec 10, 2026: \"Report initial randomized clinical observations from REO 033 in January 2027.\" The Dec 29, 2026 8-K (SITC Spring posters) gives no new REO 033 timing.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Oncolytics Dec 10, 2026: \"Report initial randomized clinical observations from REO 033 in January 2027.\" The Dec 28 and Dec 29, 2026 8-Ks give no new REO 033 timing.",
    "sig": "4b079474a8746486",
    "prior": {
-    "checked": "2026-12-11",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
     "by": "manual",
-    "note": "Re-sourced 2026-12-11 to Dec 10 release: initial randomized REO 033 observations in January 2027"
+    "note": "Re-read 2026-12-30 (UTC). Oncolytics Dec 10, 2026: \"Report initial randomized clinical observations from REO 033 in January 2027.\" The Dec 29, 2026 8-K (SITC Spring posters) gives no new REO 033 timing.",
+    "sig": "4b079474a8746486",
+    "prior": {
+     "checked": "2026-12-11",
+     "verdict": "CONFIRMED",
+     "source": "https://ir.oncolyticsbiotech.com/press_releases/oncolytics-biotechr-provides-corporate-update-and-outlines-2027-strategic-priorities-and-clinical-milestones/",
+     "by": "manual",
+     "note": "Re-sourced 2026-12-11 to Dec 10 release: initial randomized REO 033 observations in January 2027"
+    }
    }
   },
   "readout_whwk_2026-09-30": {
@@ -3679,14 +3751,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398261/0/en/tango-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-highlights.html",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Tango Q3 release Nov 9, 2026: \"Disclose vopimetostat lung cancer monotherapy data in January 2027\". No SEC filing from Nov 18 to Dec 30 names vopimetostat.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Tango Q3 release Nov 9, 2026: \"Disclose vopimetostat lung cancer monotherapy data in January 2027\". No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "990aa8f9e55b044f",
    "prior": {
-    "checked": "2026-11-17",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398261/0/en/tango-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-highlights.html",
-    "by": "red team 2026-11-17",
-    "note": "Tango Nov 9 Q3 release: 'Disclose vopimetostat lung cancer monotherapy data in January 2027' verbatim. No newer Tango release."
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). Tango Q3 release Nov 9, 2026: \"Disclose vopimetostat lung cancer monotherapy data in January 2027\". No SEC filing from Nov 18 to Dec 30 names vopimetostat.",
+    "sig": "990aa8f9e55b044f",
+    "prior": {
+     "checked": "2026-11-17",
+     "verdict": "CONFIRMED",
+     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398261/0/en/tango-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-highlights.html",
+     "by": "red team 2026-11-17",
+     "note": "Tango Nov 9 Q3 release: 'Disclose vopimetostat lung cancer monotherapy data in January 2027' verbatim. No newer Tango release."
+    }
    }
   },
   "readout_tngx_2027-01-31-tng456": {
@@ -3694,14 +3774,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398261/0/en/tango-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-highlights.html",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Tango Q3 release Nov 9, 2026: \"Disclose TNG456 data in lung cancer, glioblastoma and other cancers in January 2027\". No SEC filing from Nov 18 to Dec 30 names TNG456.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Tango Q3 release Nov 9, 2026: \"Disclose TNG456 data in lung cancer, glioblastoma and other cancers in January 2027\". No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "6b02cbf97c916799",
    "prior": {
-    "checked": "2026-11-17",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398261/0/en/tango-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-highlights.html",
-    "by": "red team 2026-11-17",
-    "note": "Nov 9 release: 'Disclose TNG456 data in lung cancer, glioblastoma and other cancers in January 2027' verbatim."
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). Tango Q3 release Nov 9, 2026: \"Disclose TNG456 data in lung cancer, glioblastoma and other cancers in January 2027\". No SEC filing from Nov 18 to Dec 30 names TNG456.",
+    "sig": "6b02cbf97c916799",
+    "prior": {
+     "checked": "2026-11-17",
+     "verdict": "CONFIRMED",
+     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398261/0/en/tango-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-highlights.html",
+     "by": "red team 2026-11-17",
+     "note": "Nov 9 release: 'Disclose TNG456 data in lung cancer, glioblastoma and other cancers in January 2027' verbatim."
+    }
    }
   },
   "readout_adag_2027-06-30": {
@@ -4131,14 +4219,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/12/3402170/0/en/alumis-reports-third-quarter-2026-financial-results-and-highlights-recent-business-updates.html",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Alumis Q3 release Nov 12, 2026, under envudeucitinib in plaque psoriasis: \"Long-term data: Phase 2, two-year safety data (4Q 2026)\". Alumis' Dec 9, 2026 8-K winds down the long-term extension of the Phase 2b LUMUS trial in SLE, a different trial, and gives no new timing for the psoriasis two-year data.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Alumis Q3 release Nov 12, 2026, envudeucitinib in plaque psoriasis: \"Long-term data: Phase 2, two-year safety data (4Q 2026).\" No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "2c5a62bad5a3a60b",
    "prior": {
-    "checked": "2026-11-25",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/12/3402170/0/en/alumis-reports-third-quarter-2026-financial-results-and-highlights-recent-business-updates.html",
-    "by": "red team 2026-11-25",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). Alumis Q3 release Nov 12, 2026, under envudeucitinib in plaque psoriasis: \"Long-term data: Phase 2, two-year safety data (4Q 2026)\". Alumis' Dec 9, 2026 8-K winds down the long-term extension of the Phase 2b LUMUS trial in SLE, a different trial, and gives no new timing for the psoriasis two-year data.",
+    "sig": "2c5a62bad5a3a60b",
+    "prior": {
+     "checked": "2026-11-25",
+     "verdict": "CONFIRMED",
+     "source": "https://www.globenewswire.com/news-release/2026/11/12/3402170/0/en/alumis-reports-third-quarter-2026-financial-results-and-highlights-recent-business-updates.html",
+     "by": "red team 2026-11-25",
+     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    }
    }
   },
   "readout_alxo_2027-12-31": {
@@ -4592,14 +4688,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/02/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). CRISPR Therapeutics Q3 release Nov 2, 2026: CTX611 \"with an update expected in the second half of 2026\". No SEC filing from Nov 18 to Dec 30 names CTX611.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). CRISPR Therapeutics Q3 release Nov 2, 2026: CTX611 \"with an update expected in the second half of 2026.\" No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "fa6ac8fc4e5d0a23",
    "prior": {
-    "checked": "2026-11-25",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
-    "source": "https://www.globenewswire.com/news-release/2026/11/2/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
-    "by": "red team 2026-11-25",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    "source": "https://www.globenewswire.com/news-release/2026/11/02/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). CRISPR Therapeutics Q3 release Nov 2, 2026: CTX611 \"with an update expected in the second half of 2026\". No SEC filing from Nov 18 to Dec 30 names CTX611.",
+    "sig": "fa6ac8fc4e5d0a23",
+    "prior": {
+     "checked": "2026-11-25",
+     "verdict": "CONFIRMED",
+     "source": "https://www.globenewswire.com/news-release/2026/11/2/3393703/0/en/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
+     "by": "red team 2026-11-25",
+     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    }
    }
   },
   "readout_crsp_2026-12-31-zugocabtag": {
@@ -4872,20 +4976,28 @@
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea031473601ex99-1.htm",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Jasper 8-K EX-99.1 Dec 8, 2026: \"Interim 13-week Phase 2 proof-of-concept data of vensobafusp alfa (KP104) in IgAN patients expected in early January 2027\". Jasper's Dec 16, 2026 8-K (Nasdaq listing, S-3) does not mention it.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Jasper 8-K EX-99.1 Dec 8, 2026: \"Interim 13-week Phase 2 proof-of-concept data of vensobafusp alfa (KP104) in IgAN patients expected in early January 2027.\" Jasper's 8-K filed Dec 30, 2026 (special meeting results; preferred stock conversion effective January 4, 2027) does not mention it.",
    "sig": "042b8d7be8f631c9",
    "prior": {
-    "checked": "2026-12-08",
-    "verdict": "FIXED",
+    "checked": "2026-12-30",
+    "verdict": "CONFIRMED",
     "source": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea031473601ex99-1.htm",
     "by": "manual",
-    "note": "Jasper's Dec 8 2026 release (8-K Ex. 99.1): \"Interim 13-week Phase 2 proof-of-concept data of vensobafusp alfa (KP104) in IgAN patients expected in early January 2027\". Row moved from Q4 2026 to January 2027 (month window) on Dec 8 with a /corrections entry.",
+    "note": "Re-read 2026-12-30 (UTC). Jasper 8-K EX-99.1 Dec 8, 2026: \"Interim 13-week Phase 2 proof-of-concept data of vensobafusp alfa (KP104) in IgAN patients expected in early January 2027\". Jasper's Dec 16, 2026 8-K (Nasdaq listing, S-3) does not mention it.",
+    "sig": "042b8d7be8f631c9",
     "prior": {
-     "checked": "2026-12-02",
-     "verdict": "CONFIRMED",
-     "source": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-     "by": "auto re-check (recheck_upcoming_dates.py)",
-     "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial"
+     "checked": "2026-12-08",
+     "verdict": "FIXED",
+     "source": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea031473601ex99-1.htm",
+     "by": "manual",
+     "note": "Jasper's Dec 8 2026 release (8-K Ex. 99.1): \"Interim 13-week Phase 2 proof-of-concept data of vensobafusp alfa (KP104) in IgAN patients expected in early January 2027\". Row moved from Q4 2026 to January 2027 (month window) on Dec 8 with a /corrections entry.",
+     "prior": {
+      "checked": "2026-12-02",
+      "verdict": "CONFIRMED",
+      "source": "https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+      "by": "auto re-check (recheck_upcoming_dates.py)",
+      "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial"
+     }
     }
    }
   },
@@ -5516,14 +5628,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526449965/tecx-ex99_1.htm",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Tectonic Q3 release (8-K EX-99.1): APEX \"Topline results are expected by the end of January 2027.\" No SEC filing from Nov 18 to Dec 30 names TX45.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Tectonic Q3 release (8-K EX-99.1): APEX \"Topline results are expected by the end of January 2027.\" No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "ae823b030d9cb733",
    "prior": {
-    "checked": "2026-11-25",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526449965/tecx-ex99_1.htm",
-    "by": "red team 2026-11-25",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). Tectonic Q3 release (8-K EX-99.1): APEX \"Topline results are expected by the end of January 2027.\" No SEC filing from Nov 18 to Dec 30 names TX45.",
+    "sig": "ae823b030d9cb733",
+    "prior": {
+     "checked": "2026-11-25",
+     "verdict": "CONFIRMED",
+     "source": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526449965/tecx-ex99_1.htm",
+     "by": "red team 2026-11-25",
+     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    }
    }
   },
   "readout_tecx_2027-12-31": {
@@ -5745,14 +5865,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526432690/d120442dex991.htm",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC) at the SEC copy of Wave's Q3 release (8-K EX-99.1, Oct 27, 2026; the row's ir.wavelifesciences.com page refuses automated readers): \"Wave expects to share data from the 600 mg (monthly) multidose cohort in the fourth quarter of 2026.\" No SEC filing from Nov 18 to Dec 30 names WVE-006.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Wave Q3 release (8-K EX-99.1, Oct 27, 2026): \"Wave expects to share data from the 600 mg (monthly) multidose cohort in the fourth quarter of 2026.\" No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "07e74c7f04a9007d",
    "prior": {
-    "checked": "2026-11-25",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
-    "source": "https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-reports-third-quarter-2026-financial-results",
-    "by": "red team 2026-11-25",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    "source": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526432690/d120442dex991.htm",
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC) at the SEC copy of Wave's Q3 release (8-K EX-99.1, Oct 27, 2026; the row's ir.wavelifesciences.com page refuses automated readers): \"Wave expects to share data from the 600 mg (monthly) multidose cohort in the fourth quarter of 2026.\" No SEC filing from Nov 18 to Dec 30 names WVE-006.",
+    "sig": "07e74c7f04a9007d",
+    "prior": {
+     "checked": "2026-11-25",
+     "verdict": "CONFIRMED",
+     "source": "https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-reports-third-quarter-2026-financial-results",
+     "by": "red team 2026-11-25",
+     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    }
    }
   },
   "readout_xers_2028-12-31": {
@@ -6353,14 +6481,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/09/3398297/0/en/bicara-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Bicara Q3 release Nov 9, 2026: present data from the Phase 1b expansion cohort of ficerafusp alfa in 3L+ mCRC \"in January 2027.\" Bicara's 8-K filed Dec 23, 2026 (WuXi Biologics supply agreement) gives no data timing.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Bicara Q3 release Nov 9, 2026: data \"from Phase 1b expansion cohort evaluating ficerafusp alfa both as monotherapy and in combination with pembrolizumab\" in 3L+ mCRC, in January 2027. No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "7f180c723a28ae49",
    "prior": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398297/0/en/bicara-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
-    "by": "red team 2026-11-26",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). Bicara Q3 release Nov 9, 2026: present data from the Phase 1b expansion cohort of ficerafusp alfa in 3L+ mCRC \"in January 2027.\" Bicara's 8-K filed Dec 23, 2026 (WuXi Biologics supply agreement) gives no data timing.",
+    "sig": "7f180c723a28ae49",
+    "prior": {
+     "checked": "2026-11-26",
+     "verdict": "CONFIRMED",
+     "source": "https://www.globenewswire.com/news-release/2026/11/09/3398297/0/en/bicara-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+     "by": "red team 2026-11-26",
+     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    }
    }
   },
   "readout_nktr_2028-12-31": {
@@ -6383,20 +6519,28 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417199/0/en/r-d-day-highlights-advances-in-precision-dry-eye-treatment-and-eye-to-brain-neuroprotection.html",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Oculis Dec 8, 2026: PREDICT-1 \"topline results are expected by the beginning of January 2027\". No SEC filing after Dec 8 names licaminlimab; no result found.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Oculis Dec 8, 2026: PREDICT-1 \"topline results are expected by the beginning of January 2027\". No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "5b734a8bdb3e6033",
    "prior": {
-    "checked": "2026-12-08",
-    "verdict": "FIXED",
+    "checked": "2026-12-30",
+    "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/12/08/3417199/0/en/r-d-day-highlights-advances-in-precision-dry-eye-treatment-and-eye-to-brain-neuroprotection.html",
     "by": "manual",
-    "note": "Oculis R&D Day release, Dec 8 2026: \"topline results are expected by the beginning of January 2027\". Row moved from Q4 2026 to January 2027 (month window) on Dec 8 with a /corrections entry.",
+    "note": "Re-read 2026-12-30 (UTC). Oculis Dec 8, 2026: PREDICT-1 \"topline results are expected by the beginning of January 2027\". No SEC filing after Dec 8 names licaminlimab; no result found.",
+    "sig": "5b734a8bdb3e6033",
     "prior": {
-     "checked": "2026-12-03",
-     "verdict": "CONFIRMED",
-     "source": "https://www.globenewswire.com/news-release/2026/11/03/3394805/0/en/oculis-reports-q3-2026-financial-results-and-builds-momentum-toward-multiple-upcoming-pipeline-catalysts.html",
-     "by": "auto re-check (recheck_upcoming_dates.py)",
-     "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial"
+     "checked": "2026-12-08",
+     "verdict": "FIXED",
+     "source": "https://www.globenewswire.com/news-release/2026/12/08/3417199/0/en/r-d-day-highlights-advances-in-precision-dry-eye-treatment-and-eye-to-brain-neuroprotection.html",
+     "by": "manual",
+     "note": "Oculis R&D Day release, Dec 8 2026: \"topline results are expected by the beginning of January 2027\". Row moved from Q4 2026 to January 2027 (month window) on Dec 8 with a /corrections entry.",
+     "prior": {
+      "checked": "2026-12-03",
+      "verdict": "CONFIRMED",
+      "source": "https://www.globenewswire.com/news-release/2026/11/03/3394805/0/en/oculis-reports-q3-2026-financial-results-and-builds-momentum-toward-multiple-upcoming-pipeline-catalysts.html",
+      "by": "auto re-check (recheck_upcoming_dates.py)",
+      "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial"
+     }
     }
    }
   },
@@ -6659,14 +6803,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.globenewswire.com/news-release/2026/11/04/3395208/0/en/newamsterdam-pharma-provides-corporate-update-and-reports-third-quarter-financial-results.html",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). NewAmsterdam Q3 release Nov 4, 2026: \"top-line data from our Phase 3 RUBENS trial expected around year-end\". No SEC filing from Nov 18 to Dec 30 names obicetrapib; no result found.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). NewAmsterdam Q3 release Nov 4, 2026: \"top-line data from our Phase 3 RUBENS trial expected around year-end\". No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "572ac1563aad03d6",
    "prior": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.globenewswire.com/news-release/2026/11/04/3395208/0/en/newamsterdam-pharma-provides-corporate-update-and-reports-third-quarter-financial-results.html",
-    "by": "red team 2026-11-26",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). NewAmsterdam Q3 release Nov 4, 2026: \"top-line data from our Phase 3 RUBENS trial expected around year-end\". No SEC filing from Nov 18 to Dec 30 names obicetrapib; no result found.",
+    "sig": "572ac1563aad03d6",
+    "prior": {
+     "checked": "2026-11-26",
+     "verdict": "CONFIRMED",
+     "source": "https://www.globenewswire.com/news-release/2026/11/04/3395208/0/en/newamsterdam-pharma-provides-corporate-update-and-reports-third-quarter-financial-results.html",
+     "by": "red team 2026-11-26",
+     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    }
    }
   },
   "readout_sana_2027-12-31": {
@@ -7321,14 +7473,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526454469/pepg-ex99_1.htm",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). PepGen 8-K EX-99.1: \"Interim 10 mg/kg OLE safety and 5 mg/kg OLE clinical data are expected in January 2027.\" No SEC filing after Nov 23 names PGN-EDODM1.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). PepGen 8-K EX-99.1: \"Interim 10 mg/kg OLE safety and 5 mg/kg OLE clinical data are expected in January 2027.\" No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "9b7f0ad8e54c11eb",
    "prior": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526454469/pepg-ex99_1.htm",
-    "by": "red team 2026-11-26",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). PepGen 8-K EX-99.1: \"Interim 10 mg/kg OLE safety and 5 mg/kg OLE clinical data are expected in January 2027.\" No SEC filing after Nov 23 names PGN-EDODM1.",
+    "sig": "9b7f0ad8e54c11eb",
+    "prior": {
+     "checked": "2026-11-26",
+     "verdict": "CONFIRMED",
+     "source": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526454469/pepg-ex99_1.htm",
+     "by": "red team 2026-11-26",
+     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    }
    }
   },
   "readout_rtsn_2027-06-30": {
@@ -7643,14 +7803,22 @@
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926136111/tm2631525d2_ex99-1.htm",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). ProQR 6-K EX-99.1 (Dec 10, 2026 presentation): AX-0811 \"First two Phase 1 cohorts fully enrolled; data expected early January 2027\". Same timing as the row's Nov 2026 source (\"initial AX-0811 Phase 1 target engagement data expected in early January 2027\").",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). ProQR 6-K EX-99.1 (Dec 10, 2026 presentation): AX-0811 \"First two Phase 1 cohorts fully enrolled; data expected early January 2027.\" No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "833e2e88ff76e34b",
    "prior": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
-    "source": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926125795/prqr-ex99d2.htm",
-    "by": "red team 2026-11-26",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    "source": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926136111/tm2631525d2_ex99-1.htm",
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). ProQR 6-K EX-99.1 (Dec 10, 2026 presentation): AX-0811 \"First two Phase 1 cohorts fully enrolled; data expected early January 2027\". Same timing as the row's Nov 2026 source (\"initial AX-0811 Phase 1 target engagement data expected in early January 2027\").",
+    "sig": "833e2e88ff76e34b",
+    "prior": {
+     "checked": "2026-11-26",
+     "verdict": "CONFIRMED",
+     "source": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926125795/prqr-ex99d2.htm",
+     "by": "red team 2026-11-26",
+     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    }
    }
   },
   "readout_prqr_2027-06-30": {
@@ -8139,15 +8307,23 @@
    "verdict": "CONFIRMED",
    "source": "https://www.businesswire.com/news/home/20261029846124/en/Incyte-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Updates/",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Incyte Q3 release Oct 29, 2026: povorcitinib asthma Phase 2 topline \"anticipated by year-end 2026\". No SEC filing from Nov 18 to Dec 30 names povorcitinib; no result found.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Incyte Q3 release Oct 29, 2026: \"Topline data from the Phase 2 proof-of-concept trial for povorcitinib in patients with asthma\" \"anticipated by year-end 2026.\" No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "0dcf503a14c0b3ee",
    "prior": {
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.businesswire.com/news/home/20261029846124/en/Incyte-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Updates/",
     "by": "manual",
-    "note": "Re-read 2026-12-27: Incyte Q3 2026 release still says 'Topline data from the Phase 2 proof-of-concept trial for povorcitinib in patients with asthma are anticipated by year-end 2026.' No result found as of Dec 27, 2026.",
-    "sig": "0dcf503a14c0b3ee"
+    "note": "Re-read 2026-12-30 (UTC). Incyte Q3 release Oct 29, 2026: povorcitinib asthma Phase 2 topline \"anticipated by year-end 2026\". No SEC filing from Nov 18 to Dec 30 names povorcitinib; no result found.",
+    "sig": "0dcf503a14c0b3ee",
+    "prior": {
+     "checked": "2026-12-27",
+     "verdict": "CONFIRMED",
+     "source": "https://www.businesswire.com/news/home/20261029846124/en/Incyte-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Updates/",
+     "by": "manual",
+     "note": "Re-read 2026-12-27: Incyte Q3 2026 release still says 'Topline data from the Phase 2 proof-of-concept trial for povorcitinib in patients with asthma are anticipated by year-end 2026.' No result found as of Dec 27, 2026.",
+     "sig": "0dcf503a14c0b3ee"
+    }
    }
   },
   "readout_incy_2026-12-31-ruxolitini": {
@@ -9692,15 +9868,23 @@
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). BMS Q3 2026 results presentation, slide \"Significant data expected in 2026...and beyond\", under \"Key next wave early-stage data 2026\": \"Delocamten (MYK-224) HFpEF (AURORA)\". No SEC filing from Nov 18 to Dec 30 names delocamten.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). BMS Q3 2026 results presentation, under \"Key next wave early-stage data 2026\": \"Delocamten (MYK-224) HFpEF (AURORA)\". No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
    "sig": "649976763e1acb49",
    "prior": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
-    "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+    "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm",
     "by": "manual",
-    "note": "Re-checked Dec 24, 2026 against BMS's Dec 14, 2026 release (Update on Phase 3 LIBREXIA Stroke Trial): it names only milvexian, the LIBREXIA trials and the apixaban comparator, nothing on this program; no BMS release from Nov 6 to Dec 17, 2026 gives new timing for it, so the row stands on its own source",
-    "sig": "cdd993416d95e27e"
+    "note": "Re-read 2026-12-30 (UTC). BMS Q3 2026 results presentation, slide \"Significant data expected in 2026...and beyond\", under \"Key next wave early-stage data 2026\": \"Delocamten (MYK-224) HFpEF (AURORA)\". No SEC filing from Nov 18 to Dec 30 names delocamten.",
+    "sig": "649976763e1acb49",
+    "prior": {
+     "checked": "2026-12-24",
+     "verdict": "CONFIRMED",
+     "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/",
+     "by": "manual",
+     "note": "Re-checked Dec 24, 2026 against BMS's Dec 14, 2026 release (Update on Phase 3 LIBREXIA Stroke Trial): it names only milvexian, the LIBREXIA trials and the apixaban comparator, nothing on this program; no BMS release from Nov 6 to Dec 17, 2026 gives new timing for it, so the row stands on its own source",
+     "sig": "cdd993416d95e27e"
+    }
    }
   },
   "readout_bmy_2027-12-31": {
@@ -12330,15 +12514,23 @@
    "verdict": "CONFIRMED",
    "source": "https://www.accessnewswire.com/newsroom/en/biotechnology/igc-pharma-completes-dosing-in-phase-2-calma-trial-of-igc-ad1-for-agitation-in-alzhei-1253231",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). IGC Nov 18, 2026: \"The Company anticipates reporting topline results during the December 2026/January 2027 timeframe\". IGC's Dec 3 and Dec 4, 2026 8-Ks give no new timing; no result found.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). IGC Nov 18, 2026: the Company \"anticipates reporting topline results during the December 2026/January 2027 timeframe.\" IGC's 8-K filed Dec 28, 2026 (Item 1.01 services agreement) does not mention CALMA or IGC-AD1.",
    "sig": "00f3ccd8bbccca89",
    "prior": {
-    "checked": "2026-12-28",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.accessnewswire.com/newsroom/en/biotechnology/igc-pharma-completes-dosing-in-phase-2-calma-trial-of-igc-ad1-for-agitation-in-alzhei-1253231",
     "by": "manual",
-    "note": "Re-read 2026-12-28 (UTC). IGC release Nov 18, 2026: \"The Company anticipates reporting topline results during the December 2026/January 2027 timeframe\". IGC's Dec 23, 2026 8-K (notes) gives no new timing.",
-    "sig": "00f3ccd8bbccca89"
+    "note": "Re-read 2026-12-30 (UTC). IGC Nov 18, 2026: \"The Company anticipates reporting topline results during the December 2026/January 2027 timeframe\". IGC's Dec 3 and Dec 4, 2026 8-Ks give no new timing; no result found.",
+    "sig": "00f3ccd8bbccca89",
+    "prior": {
+     "checked": "2026-12-28",
+     "verdict": "CONFIRMED",
+     "source": "https://www.accessnewswire.com/newsroom/en/biotechnology/igc-pharma-completes-dosing-in-phase-2-calma-trial-of-igc-ad1-for-agitation-in-alzhei-1253231",
+     "by": "manual",
+     "note": "Re-read 2026-12-28 (UTC). IGC release Nov 18, 2026: \"The Company anticipates reporting topline results during the December 2026/January 2027 timeframe\". IGC's Dec 23, 2026 8-K (notes) gives no new timing.",
+     "sig": "00f3ccd8bbccca89"
+    }
    }
   },
   "readout_sxtp_2027-01-31-babesiosis": {
@@ -12346,15 +12538,23 @@
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026132206/ea0316355-424b4_60degrees.htm",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). 60 Degrees prospectus dated Dec 21, 2026 (424B4): \"The study remains blinded, with unblinding and primary and secondary endpoint results expected in January 2027.\" The 8-K filed Dec 28, 2026 (offering pricing release, Dec 21) gives no new timing.",
+   "note": "Re-read 2026-12-30 (UTC, afternoon). 60 Degrees prospectus dated Dec 21, 2026 (424B4): \"The study remains blinded, with unblinding and primary and secondary endpoint results expected in January 2027.\" The 8-K filed Dec 28, 2026 (offering releases of Dec 21 and Dec 23) gives no new timing.",
    "sig": "815e465c309c65ed",
    "prior": {
-    "checked": "2026-12-28",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026132206/ea0316355-424b4_60degrees.htm",
     "by": "manual",
-    "note": "Re-read 2026-12-28 (UTC). 60 Degrees prospectus dated Dec 21, 2026 (424B4): \"The study remains blinded, with unblinding and primary and secondary endpoint results expected in January 2027.\" Same month as the Oct 6, 2026 release.",
-    "sig": "815e465c309c65ed"
+    "note": "Re-read 2026-12-30 (UTC). 60 Degrees prospectus dated Dec 21, 2026 (424B4): \"The study remains blinded, with unblinding and primary and secondary endpoint results expected in January 2027.\" The 8-K filed Dec 28, 2026 (offering pricing release, Dec 21) gives no new timing.",
+    "sig": "815e465c309c65ed",
+    "prior": {
+     "checked": "2026-12-28",
+     "verdict": "CONFIRMED",
+     "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026132206/ea0316355-424b4_60degrees.htm",
+     "by": "manual",
+     "note": "Re-read 2026-12-28 (UTC). 60 Degrees prospectus dated Dec 21, 2026 (424B4): \"The study remains blinded, with unblinding and primary and secondary endpoint results expected in January 2027.\" Same month as the Oct 6, 2026 release.",
+     "sig": "815e465c309c65ed"
+    }
    }
   },
   "pdufa_regn_2027-02-28": {
@@ -12696,10 +12896,18 @@
   "pdufa_rfl_2027-06-28": {
    "checked": "2026-12-30",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/12/28/3427660/0/en/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-priority-review-of-new-drug-application-for-remibetadex-for-the-treatment-of-niemann-pick-disease-type-c.html",
+   "source": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026133830/ea031692601ex99-1.htm",
    "by": "manual",
-   "note": "First check, 2026-12-30 (UTC). Rafael Holdings Dec 28, 2026: \"FDA assigned a Prescription Drug User Fee Act (PDUFA) goal date of June 28, 2027.\" Same as Rafael's 8-K EX-99.1 filed Dec 28.",
-   "sig": "b91fe8fe628b4d68"
+   "note": "Re-read 2026-12-30 (UTC, afternoon). Rafael Holdings 8-K EX-99.1 Dec 30, 2026 (rights offering release): \"In December 2026, the FDA accepted the NDA for filing, granted the application Priority Review\" and \"assigned a Prescription Drug User Fee Act goal date of June 28, 2027.\" Same date as the Dec 28 release.",
+   "sig": "61e43c9ec6b337ad",
+   "prior": {
+    "checked": "2026-12-30",
+    "verdict": "CONFIRMED",
+    "source": "https://www.globenewswire.com/news-release/2026/12/28/3427660/0/en/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-priority-review-of-new-drug-application-for-remibetadex-for-the-treatment-of-niemann-pick-disease-type-c.html",
+    "by": "manual",
+    "note": "First check, 2026-12-30 (UTC). Rafael Holdings Dec 28, 2026: \"FDA assigned a Prescription Drug User Fee Act (PDUFA) goal date of June 28, 2027.\" Same as Rafael's 8-K EX-99.1 filed Dec 28.",
+    "sig": "b91fe8fe628b4d68"
+   }
   },
   "readout_drts_2027-06-30-impact": {
    "checked": "2026-12-30",

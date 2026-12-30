@@ -3605,6 +3605,27 @@
    "was": "The HOWL ticker page named the company Werewolf Therapeutics, Inc. and gave no other ticker, after its December 28, 2026 merger with Ambros Therapeutics.",
    "now": "It names the company Ambros Therapeutics, Inc. (formerly Werewolf Therapeutics) and states that the stock now trades as AMBX on Nasdaq, from Ambros' December 28, 2026 release and Werewolf's Form 8-K filed December 29, 2026. The page keeps the HOWL address, and /ticker/AMBX leads to it.",
    "source": "https://www.globenewswire.com/news-release/2026/12/28/3427864/0/en/ambros-therapeutics-announces-closing-of-merger-with-werewolf-therapeutics-and-previously-announced-oversubscribed-private-placement-of-150-million.html"
+  },
+  {
+   "date": "2026-12-30",
+   "page": "/earnings/ALC",
+   "was": "The ALC earnings page listed Alcon's third-quarter 2025 release of November 11, 2025 as its latest results and showed no results release from 2026.",
+   "now": "It lists Alcon's four later results releases, for the fourth quarter of 2025 (February 24, 2026) and the first, second and third quarters of 2026 (May 5, August 10 and November 10, 2026), each from the release Alcon furnished to the SEC on Form 6-K.",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001167379/000116737926000033/q32026pressrelease.htm"
+  },
+  {
+   "date": "2026-12-30",
+   "page": "/conference/JPM",
+   "was": "The JPM 2027 page showed Avenzo Therapeutics (AVZO) presenting on Monday, January 11, 2027 with no time.",
+   "now": "It shows the time Avenzo's release gives: \"Presentation Time: 5:15 p.m. PST\" (8:15 p.m. ET).",
+   "source": "https://www.businesswire.com/news/home/20261210145169/en/"
+  },
+  {
+   "date": "2026-12-30",
+   "page": "/conference/JPM",
+   "was": "The JPM 2027 page showed Climb Bio (CLYM) presenting on Thursday, January 14 with no time.",
+   "now": "It shows the time Climb Bio's release gives: 9:00 to 9:40 a.m. PST (12:00 to 12:40 p.m. ET).",
+   "source": "https://www.globenewswire.com/news-release/2026/12/28/3427663/0/en/climb-bio-to-present-at-45th-annual-j-p-morgan-healthcare-conference.html"
   }
  ],
  "legacy": [

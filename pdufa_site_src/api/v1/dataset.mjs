@@ -57939,5 +57939,78 @@ export default [
    ],
    "ta_basis": "indication named in company source: Obesity with elevated inflammation (cardiovascular risk)"
   }
+ },
+ {
+  "id": "pdufa_bfri_2027-08-05",
+  "t": "BFRI",
+  "company": "Biofrontera Inc.",
+  "d": "2027-08-05",
+  "dp": "day",
+  "name": "Ameluz (aminolevulinic acid hydrochloride) PDT - actinic keratoses on the extremities, neck and trunk (sNDA)",
+  "type": "PDUFA",
+  "ta": "Dermatology",
+  "cap": "Nano",
+  "st": "Upcoming",
+  "ua": "2026-12-30T20:02:35Z",
+  "url": "/pdufa/BFRI-ameluz-ak-extremities",
+  "_d": {
+   "indication": "Mild-to-moderate actinic keratoses (AK) on the extremities, neck and trunk",
+   "event_slug": "BFRI-ameluz-ak-extremities",
+   "source": "Biofrontera 8-K exhibit 99.1, December 30, 2026 (WOBURN, Mass.)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226058715/ex99-1.htm",
+   "source_quote": "The Company’s supplemental New Drug Application (sNDA) for mild-to-moderate actinic keratoses (AK) on the extremities, neck and trunk has a PDUFA target action date of August 5, 2027.",
+   "source_note": "Found 2026-12-30 by an OMW sweep of SEC filings; the date is the sponsor's own statement, in a release about a private placement. The same release quotes Hermann Luebbert, Chief Executive Officer and Chairman: “we have an August FDA target date for expanding the use of Ameluz® in actinic keratoses beyond the face and scalp.”",
+   "app_type": "sNDA",
+   "app_type_quote": "supplemental New Drug Application (sNDA) for mild-to-moderate actinic keratoses (AK)",
+   "filed_indication": "Mild-to-moderate actinic keratoses on the extremities, neck and trunk",
+   "indication_quote": "mild-to-moderate actinic keratoses (AK) on the extremities, neck and trunk",
+   "listing": "Nasdaq: BFRI (Biofrontera 8-K exhibit 99.1, December 30, 2026: “Biofrontera Inc. (NASDAQ: BFRI)”)",
+   "verified_at": "2026-12-30",
+   "date_history": [
+    {
+     "date": "2027-08-05",
+     "note": "created 2026-12-30 from the sponsor's own statement (8-K exhibit 99.1 2026-12-30)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "readout_rlay_2027-12-31-reinspire",
+  "t": "RLAY",
+  "company": "Relay Therapeutics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "zovegalisib Phase 2 ReInspire (PIK3CA-driven vascular anomalies): topline data",
+  "type": "Readout",
+  "ta": "Rare Disease",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm",
+  "ua": "2026-12-30T20:02:35Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "PIK3CA-driven vascular anomalies, PIK3CA-related overgrowth spectrum (PROS) and lymphatic malformations (LMs)",
+   "market_cap_usd": null,
+   "program": "zovegalisib (mutant-selective PI3Kα inhibitor)",
+   "trial": "ReInspire (Phase 2)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "by the end of 2027",
+   "guided_form": "8-K exhibit 99.1",
+   "guided_filed": "2026-12-14",
+   "guidance_text": "Relay Therapeutics anticipates topline data by the end of 2027 to support a potential accelerated approval filing.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline data (to support a potential accelerated approval filing)",
+   "date_quote": "Relay Therapeutics anticipates topline data by the end of 2027 to support a potential accelerated approval filing.",
+   "red_team": "2026-12-30: found by an OMW sweep of SEC filings (8-K and 6-K, Dec 14-30, 2026); quote, program, timing and date copied from the company's own filing. The release calls ReInspire the “ongoing Phase 2 ReInspire trial” and its highlights read “Company anticipates topline registrational data by end 2027”. The December 14, 2026 ASH presentation is readout_rlay_2026-12-14; readout_rlay_2027-12-31 is the ReDiscover breast cancer update.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-30 from the company's own statement (8-K exhibit 99.1 2026-12-14)"
+    }
+   ],
+   "ta_basis": "indication named in company source: PIK3CA-driven vascular anomalies, PIK3CA-related overgrowth spectrum (PROS) and lymphatic malformations (LMs)"
+  }
  }
 ];
