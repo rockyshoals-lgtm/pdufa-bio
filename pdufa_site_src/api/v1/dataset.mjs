@@ -58012,5 +58012,45 @@ export default [
    ],
    "ta_basis": "indication named in company source: PIK3CA-driven vascular anomalies, PIK3CA-related overgrowth spectrum (PROS) and lymphatic malformations (LMs)"
   }
+ },
+ {
+  "id": "readout_avxl_2027-03-31",
+  "t": "AVXL",
+  "company": "Anavex Life Sciences Corp.",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "name": "blarcamesine drug-drug interaction (DDI) and ADME studies: topline results",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_ex99-1.htm",
+  "ua": "2026-12-30T20:02:35Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Early Alzheimer's disease program (studies run on FDA feedback; results to inform dosing across blarcamesine programs)",
+   "market_cap_usd": null,
+   "program": "blarcamesine",
+   "trial": "Drug-drug interaction (DDI) and ADME clinical pharmacology studies",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q1",
+   "guided_label": "first calendar quarter of 2027",
+   "guided_form": "8-K exhibit 99.1",
+   "guided_filed": "2026-12-29",
+   "guidance_text": "Topline results are expected in the first calendar quarter of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_ex99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline results (safety, pharmacokinetic and metabolite data)",
+   "date_quote": "Topline results are expected in the first calendar quarter of 2027.",
+   "red_team": "2026-12-30: found by an OMW sweep of SEC filings (8-K and 6-K, Dec 14-30, 2026); quote, program, timing and date copied from the company's own filing. The sentence before it reads “Full safety, pharmacokinetic and metabolite data analyses are ongoing.” The release says the studies “were conducted based on feedback from the U.S. Food and Drug Administration (FDA)” and the results “will be a key factor in determining next steps for its blarcamesine programs.” These are clinical pharmacology studies, not efficacy studies.",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-30 from the company's own statement (8-K exhibit 99.1 2026-12-29)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Early Alzheimer's disease program (studies run on FDA feedback; results to inform dosing across blarcamesine programs)",
+   "listing": "Nasdaq: AVXL (Anavex 8-K exhibit 99.1, December 29, 2026: “Anavex Life Sciences Corp. (Nasdaq: AVXL)”)"
+  }
  }
 ];

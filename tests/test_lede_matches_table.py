@@ -204,7 +204,10 @@ def main():
                     if int(who.group(3) or 0) != len(day_rows) - 1:
                         bad.append((rel, f"next date says {who.group(3) or 0} more, that day has {len(day_rows)} rows"))
                         continue
-            lat = re.search(r"and ([\d,]+) more (?:are|is) already set for (\d{4}) and later", lede)
+            # 2026-12-30: build_hub_lede's year-end sentence ("No FDA PDUFA goal date is still ahead in 2026; 69 are
+            # already set for 2027 and later") states the same count without "and N more"; read both wordings.
+            lat = (re.search(r"and ([\d,]+) more (?:are|is) already set for (\d{4}) and later", lede)
+                   or re.search(r"still ahead in \d{4}; ([\d,]+) (?:are|is) already set for (\d{4})", lede))
             n_later, _ = bhl.later_rows(today_)
             if (int(lat.group(1).replace(",", "")) if lat else 0) != n_later:
                 bad.append((rel, f"first sentence says {lat.group(1) if lat else 0} set for later years, "

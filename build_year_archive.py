@@ -28,6 +28,7 @@ SITE = os.path.join(HERE, "pdufa_site_src")
 BASE = "https://www.pdufa.bio"
 sys.path.insert(0, HERE)
 from refresh_provenance_counts import page_kind  # noqa: E402
+from site_dates import eastern_today  # noqa: E402  (2026-12-30: Eastern year, not UTC)
 _KINDS = {}
 
 
@@ -91,7 +92,13 @@ def main():
         print("no decisions archive; nothing to build"); return 0
     dh = open(darch, encoding="utf-8", errors="replace").read()
 
-    this_year = dt.datetime.now(dt.timezone.utc).year
+    # 2026-12-30: the live /calendar owns its grid's year, not the UTC clock's. From 7 PM ET on Dec 31 (UTC already
+    # Jan 1) and on Jan 1 itself, the UTC year made a /calendar/2026 archive page that nothing linked to, while
+    # /calendar still showed the 2026 grid. Skip years from the grid's year on (the Eastern year if no grid is found).
+    _cal = os.path.join(SITE, "calendar", "index.html")
+    _heads = re.findall(r'<div class="mhead">[A-Za-z]+ (\d{4})</div>',
+                        open(_cal, encoding="utf-8", errors="replace").read()) if os.path.exists(_cal) else []
+    this_year = min(int(max(_heads)) if _heads else 9999, eastern_today().year)
     years = defaultdict(list)
     for tk, y, m, d, frag in ROW.findall(dh):
         if int(y) >= this_year:
