@@ -124,9 +124,11 @@ def main():
                 bits.append(f'{n} decision{"s" if n != 1 else ""} on record')
             if not bits:
                 bits.append("no catalyst on record")
+            # 2026-12-30: a renamed company's "(formerly ...)" note is cut before the 44-character cap, which left
+            # "IRulya Therapeutics Inc. (formerly Quince Th" on /tickers; the hub itself states the former name.
             rows.append(
                 f'<a class="trow" href="/ticker/{t}"><span class="tk">{t}</span>'
-                f'<span class="tm"><span class="cn">{esc(company.get(t, "")[:44])}</span>'
+                f'<span class="tm"><span class="cn">{esc(re.sub(r"\s*\(formerly [^)]*\)\s*$", "", company.get(t, ""))[:44])}</span>'
                 f'<span class="dd">{" &middot; ".join(bits)}</span></span></a>')
         body.append(f'<h2 id="{L}">{L}</h2><div class="grid">{"".join(rows)}</div>')
 
