@@ -1622,7 +1622,10 @@
   "GLPG": "Lakefront Biotherapeutics (formerly Galapagos)",
   "CSLLY": "CSL Limited",
   "ACHV": "Achieve Life Sciences (AchieveRx)",
-  "NVS": "Novartis AG"
+  "NVS": "Novartis AG",
+  "TAK": "Takeda Pharmaceutical Company Limited",
+  "OTSKY": "Otsuka Holdings Co., Ltd.",
+  "LLY": "Eli Lilly and Company"
  },
  "shown_tickers": {
   "GLPG": "LKFT",
