@@ -101,6 +101,12 @@
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
+"/calendar/2027/august": {
+"checked": "2026-12-30",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/calendar/2027/february": {
 "checked": "2026-12-26",
 "crawled": "2026-12-01",
@@ -14147,6 +14153,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/pdufa/BFRI-ameluz-ak-extremities": {
+"checked": "2026-12-30",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/pdufa/BHVN": {
 "checked": "2026-12-23",
 "crawled": null,
@@ -15849,6 +15861,12 @@
 "checked": "2026-12-23",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/ticker/AVXL": {
+"checked": "2026-12-30",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/ticker/AXGN": {

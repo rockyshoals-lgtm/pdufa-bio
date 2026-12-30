@@ -58,7 +58,6 @@ Each date is the goal date the sponsor or the FDA disclosed; each page links tha
 date is a deadline, not a prediction: the FDA can act before it, on it, or after it.
 
 - 2026-11-22: SVRA (Savara), MOLBREEVI (molgramostim inhalation) - (IMPALA-2). Indication: Autoimmune pulmonary alveolar proteinosis (aPAP). The sponsor said on 2026-11-20 that the FDA will not act by this date; the review is ongoing. https://www.pdufa.bio/pdufa/SVRA-molbreevi
-- 2026-12-30: COGT (Cogent Biosciences), Bezuclastinib (CGT9486) - (SUMMIT). Indication: Nonadvanced systemic mastocytosis (NonAdvSM). https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit
 - 2027-01-10: RHHBY (Roche Holding AG), Enspryng (satralizumab) - MOGAD (METEOROID). Indication: Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD). https://www.pdufa.bio/pdufa/RHHBY-enspryng-mogad
 - 2027-01-21: DYN (Dyne Therapeutics, Inc.), Z-rostudirsen - Duchenne muscular dystrophy, exon 51. Indication: Duchenne muscular dystrophy amenable to exon 51 skipping. https://www.pdufa.bio/pdufa/DYN-z-rostudirsen
 - 2027-01-28: INSM (INSMED Inc), ARIKAYCE (amikacin liposome inhalation suspension) - MAC lung disease (sNDA). Indication: MAC lung disease, as part of a combination antibacterial drug regimen. https://www.pdufa.bio/pdufa/INSM-arikayce
@@ -67,6 +66,7 @@ date is a deadline, not a prediction: the FDA can act before it, on it, or after
 - 2027-02-01: AGIO (Agios Pharmaceuticals), Mitapivat (PYRUKYND) - (RISE UP). Indication: Sickle cell disease (sNDA). https://www.pdufa.bio/pdufa/AGIO-mitapivat
 - 2027-02-02: GILD (Gilead Sciences, Inc.), Yeztugo (lenacapavir) once-weekly oral. Indication: HIV pre-exposure prophylaxis (PrEP). https://www.pdufa.bio/pdufa/GILD-yeztugo
 - 2027-02-04: BBIO (BridgeBio Pharma, Inc.), Oral infigratinib - achondroplasia in children (PROPEL 3). Indication: Children with achondroplasia. https://www.pdufa.bio/pdufa/BBIO-infigratinib
+- 2027-02-07: VSTM (Verastem, Inc.), AVMAPKI FAKZYNJA CO-PACK blister pack (NDA). Indication: New blister-pack presentation of the approved AVMAPKI FAKZYNJA co-pack (priority review). https://www.pdufa.bio/pdufa/VSTM-avmapki-fakzynja-blister-pack
 
 Full list: https://www.pdufa.bio/calendar
 

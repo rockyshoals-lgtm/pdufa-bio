@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 988,
-"last_sha": "6e4570582e4bcc06bc39d2502e6c634eb4e89ca2",
-"last_ts": "2026-12-30 08:32 ET",
+"versions": 992,
+"last_sha": "7238d3c6a2b136018565aa30096e13126ffa6bdb",
+"last_ts": "2026-12-30 17:20 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -51041,6 +51041,66 @@
 "t": "HOWL",
 "name": "neridronate CRPS-RISE pivotal Phase 3 topline data",
 "st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "cd1201b31d996dae9f7f90f80db325c9ef5c2c23",
+"ts": "2026-12-30 12:24 ET",
+"id": "pdufa_cogt_2026-12-30",
+"field": "d",
+"old": "2026-12-30",
+"new": "2027-03-30",
+"t": "COGT",
+"name": "Bezuclastinib (CGT9486) - (SUMMIT)",
+"st_was": "Upcoming",
+"st_now": "Upcoming"
+},
+{
+"sha": "cd1201b31d996dae9f7f90f80db325c9ef5c2c23",
+"ts": "2026-12-30 12:24 ET",
+"id": "pdufa_cogt_2026-12-30",
+"field": "source_url",
+"old": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm",
+"new": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm",
+"t": "COGT",
+"name": "Bezuclastinib (CGT9486) - (SUMMIT)",
+"st_was": "Upcoming",
+"st_now": "Upcoming"
+},
+{
+"sha": "14e83b7f48d3b966127306a8eee8b61176872399",
+"ts": "2026-12-30 16:19 ET",
+"id": "pdufa_bfri_2027-08-05",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "BFRI",
+"name": "Ameluz (aminolevulinic acid hydrochloride) PDT - actinic keratoses on the extremities, neck and trunk (sNDA)",
+"st_was": "",
+"st_now": "Upcoming"
+},
+{
+"sha": "14e83b7f48d3b966127306a8eee8b61176872399",
+"ts": "2026-12-30 16:19 ET",
+"id": "readout_rlay_2027-12-31-reinspire",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "RLAY",
+"name": "zovegalisib Phase 2 ReInspire (PIK3CA-driven vascular anomalies): topline data",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "7238d3c6a2b136018565aa30096e13126ffa6bdb",
+"ts": "2026-12-30 17:20 ET",
+"id": "readout_avxl_2027-03-31",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "AVXL",
+"name": "blarcamesine drug-drug interaction (DDI) and ADME studies: topline results",
+"st_was": "",
 "st_now": "Guided"
 }
 ]

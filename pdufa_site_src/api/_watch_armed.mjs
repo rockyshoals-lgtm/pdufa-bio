@@ -1227,6 +1227,12 @@ export default {
    "st": "Decided",
    "url": "/ticker/BFRI"
   },
+  "pdufa_bfri_2027-08-05": {
+   "dcd": "",
+   "oc": "",
+   "st": "Upcoming",
+   "url": "/pdufa/BFRI-ameluz-ak-extremities"
+  },
   "pdufa_bhvn_2027-03-31": {
    "dcd": "",
    "oc": "",

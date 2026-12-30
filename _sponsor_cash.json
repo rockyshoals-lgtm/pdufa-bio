@@ -284,6 +284,40 @@
    "sti_concept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
    "sti_label": "Available-for-sale debt securities, current"
   },
+  "BFRI": {
+   "cash": 3218000,
+   "cik": "1858685",
+   "end": "2026-09-30",
+   "entity": "Biofrontera Inc.",
+   "fetched": "2026-12-30",
+   "filing": {
+    "accn": "0001493152-26-051781",
+    "filed": "2026-11-13",
+    "form": "10-Q"
+   },
+   "ocf": {
+    "end": "2026-09-30",
+    "how": "derived",
+    "prior": {
+     "accn": "0001493152-26-037834",
+     "end": "2026-06-30",
+     "filed": "2026-08-13",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -1728000
+    },
+    "start": "2026-06-30",
+    "val": -1432000,
+    "ytd": {
+     "accn": "0001493152-26-051781",
+     "end": "2026-09-30",
+     "filed": "2026-11-13",
+     "form": "10-Q",
+     "start": "2026-01-01",
+     "val": -3160000
+    }
+   }
+  },
   "BHVN": {
    "cash": 95754000,
    "cik": "0001935979",

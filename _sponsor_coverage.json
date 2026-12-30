@@ -81,17 +81,6 @@
    ],
    "cik": 1789972
   },
-  "COGT": {
-   "company": "Cogent Biosciences",
-   "goals": [
-    "2026-12-30"
-   ],
-   "channels": [
-    "edgar_8k",
-    "fda_feeds"
-   ],
-   "cik": 1622229
-  },
   "DYN": {
    "company": "Dyne Therapeutics, Inc.",
    "goals": [
