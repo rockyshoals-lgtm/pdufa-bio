@@ -523,7 +523,9 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
         cu = str(lst.get('context_url') or '')
         if lst.get('context'):
             ctx = esc(lst['context']).rstrip('.')
-            line += ' ' + ctx + (f' (<a href="{esc(cu)}" rel="nofollow noopener">release</a>)'
+            # 2026-12-30: a context read on an SEC filing (Werewolf/Ambros 8-K) is labelled a filing, not a release
+            _cl = 'SEC filing' if cu.startswith('https://www.sec.gov/') else 'release'
+            line += ' ' + ctx + (f' (<a href="{esc(cu)}" rel="nofollow noopener">{_cl}</a>)'
                                  if cu.startswith('https://') else '') + '.'
         out.append(f'<p class="sub" data-listing="{esc(lst["current"])}">{line}</p>')
     for it in sorted((_status().get(tk) or {}).get('items', []), key=lambda x: x.get('date') or '', reverse=True):

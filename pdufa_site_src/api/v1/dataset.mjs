@@ -35018,7 +35018,7 @@ export default [
  {
   "id": "readout_howl_2028-12-31",
   "t": "HOWL",
-  "company": "Werewolf Therapeutics, Inc.",
+  "company": "Ambros Therapeutics, Inc. (formerly Werewolf Therapeutics)",
   "d": "2028-12-31",
   "dp": "year",
   "name": "neridronate CRPS-RISE pivotal Phase 3 topline data",
