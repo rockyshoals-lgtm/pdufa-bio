@@ -58,12 +58,12 @@
    "read_by_hand": "2026-12-27: investors.vrtx.com, \"September 1, 2026\": \"Vertex completed its acquisition of Crinetics on September 1, 2026.\""
   },
   "HOWL": {
-   "kind": "note",
-   "date": "2026-12-17",
-   "line": "Werewolf Therapeutics said on December 17, 2026 that its stockholders approved each proposal tied to its proposed merger with Ambros Therapeutics, and that the merger is expected to close on or about December 28, 2026.",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3424039/0/en/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics.html",
-   "link_text": "Werewolf's release",
-   "read_by_hand": "2026-12-27: Werewolf release, \"December 17, 2026 16:01 ET\": \"stockholders voted to approve each of the proposals presented in connection with the previously announced proposed merger\" / \"The merger is expected to close on or about December 28, 2026\". Not stated as closed. (A Nasdaq alert names AMBX from Dec 29; left off the page until the change takes effect.)"
+   "kind": "ended",
+   "date": "2026-12-28",
+   "line": "Werewolf Therapeutics completed its merger with Ambros Therapeutics on December 28, 2026 and changed its name to Ambros Therapeutics, Inc.; the combined company's stock began trading on the Nasdaq Global Select Market under the ticker AMBX on December 29, 2026. No further results are expected under HOWL.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/d215333d8k.htm",
+   "link_text": "Form 8-K",
+   "read_by_hand": "2026-12-30: Werewolf Therapeutics Form 8-K filed December 29, 2026, Item 2.01: \"Werewolf, Merger Sub and Ambros consummated the transactions contemplated by the Merger Agreement\" / \"commenced trading on The Nasdaq Global Select Market under the ticker symbol \"AMBX\" on December 29, 2026.\" Explanatory Note: \"Werewolf changed its name to \"Ambros Therapeutics, Inc.\"\" Exhibit 99.1, release dated December 28, 2026: \"today announced the completion of its previously announced merger with Werewolf Therapeutics, Inc.\""
   },
   "IONI": {
    "kind": "not_tracked",
