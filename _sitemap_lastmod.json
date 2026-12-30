@@ -139,9 +139,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-29",
-"hash": "b331509515a4b5db",
+"hash": "4ab666ab467ef876",
 "hv": 3,
-"ts": "2026-12-29T17:20:25-05:00"
+"ts": "2026-12-29T21:07:35-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-12-25",
@@ -19183,9 +19183,9 @@
 },
 "pdufa_site_src/index.html": {
 "date": "2026-12-29",
-"hash": "b39a2c3cf81c1e40",
+"hash": "0e82f61166e67d6f",
 "hv": 3,
-"ts": "2026-12-29T16:20:08-05:00"
+"ts": "2026-12-29T21:07:35-05:00"
 },
 "pdufa_site_src/learn/accelerated-approval-explained/index.html": {
 "date": "2026-11-27",
@@ -20646,9 +20646,10 @@
 "ts": "2026-12-27T06:51:46-05:00"
 },
 "pdufa_site_src/pdufa/RFL-remibetadex-npc/index.html": {
-"date": "2026-12-28",
-"hash": "f090eaa38294cef7",
-"hv": 3
+"date": "2026-12-29",
+"hash": "8518167bbbcfdf56",
+"hv": 3,
+"ts": "2026-12-29T21:07:37-05:00"
 },
 "pdufa_site_src/pdufa/RHHBY-enspryng-mogad/index.html": {
 "date": "2026-12-28",
