@@ -1,7 +1,13 @@
 {
 "about": "Conference run-up rows after the published study, from companies' own releases. Not in the published study; folded in only after a red team. See extend_conference_runup.py.",
 "built": "2026-12-30",
-"fails": {},
+"fails": {
+"A": 1,
+"AAPG": 1,
+"AARD": 1,
+"AATD": 1,
+"RMTX": 1
+},
 "held": {},
 "meetings": [
 "AACR-PANC 2026",
@@ -28752,6 +28758,7 @@
 "RIGL": "2026-12-30",
 "RLAY": "2026-12-30",
 "RMD": "2026-12-30",
+"RMTX": "2026-12-30",
 "RNAC": "2026-12-30",
 "RNAZ": "2026-12-30",
 "RNTX": "2026-12-30",
