@@ -1,0 +1,4686 @@
+{
+ "_note": "E-signature stamps on FDA original approval letters (Drugs@FDA 'new application' approvals), 2025-2026, read from each letter PDF on accessdata.fda.gov on 2026-12-30. Stamps are quoted as printed, in document order. counted_stamp is the latest stamp in time. A letter is counted when that stamp's date is its Drugs@FDA action date; designated medical gas approvals, letters signed on a later day (corrected letters), letters two rows share (counted once), unread letters and letters with no stamp are not counted, each with its reason. The stamps print no zone; they read as US Eastern clock time (see build_fda_signature_times.py). Written by apply_1230b_sigappr.py.",
+ "read_on": "2026-12-30",
+ "letters": [
+  {
+   "app": "NDA219122",
+   "brand": "Brynovin",
+   "sponsor": "Azurity",
+   "action_date": "2025-01-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219122Orig1s000ltr.pdf",
+   "stamps": [
+    "01/16/2025 03:15:17 PM"
+   ],
+   "counted_stamp": "01/16/2025 03:15:17 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761394",
+   "brand": "Datroway",
+   "sponsor": "Daiichi Sankyo Inc",
+   "action_date": "2025-01-17",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761394Orig1s000ltr.pdf",
+   "stamps": [
+    "01/17/2025 11:44:56 AM"
+   ],
+   "counted_stamp": "01/17/2025 11:44:56 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA214759",
+   "brand": "Grafapex",
+   "sponsor": "Medexus",
+   "action_date": "2025-01-21",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214759Orig1s000ltr.pdf",
+   "stamps": [
+    "01/21/2025 03:54:36 PM"
+   ],
+   "counted_stamp": "01/21/2025 03:54:36 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761420",
+   "brand": "Avtozma",
+   "sponsor": "Celltrion Inc",
+   "action_date": "2025-01-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761420Orig1s000ltr.pdf",
+   "stamps": [
+    "01/24/2025 02:17:46 PM"
+   ],
+   "counted_stamp": "01/24/2025 02:17:46 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219141",
+   "brand": "Inzirqo",
+   "sponsor": "Novitium Pharma",
+   "action_date": "2025-01-28",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219141Orig1s000ltr.pdf",
+   "stamps": [
+    "01/28/2025 12:23:03 PM"
+   ],
+   "counted_stamp": "01/28/2025 12:23:03 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA215431",
+   "brand": "Symbravo",
+   "sponsor": "Axsome",
+   "action_date": "2025-01-30",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215431Orig1s000correctedltr.pdf",
+   "stamps": [
+    "02/20/2025 01:19:08 PM"
+   ],
+   "counted_stamp": "02/20/2025 01:19:08 PM",
+   "counted": false,
+   "reason": "corrected letter, signed on a later day: last stamp dated 2025-02-20, after the 2025-01-30 action date",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219209",
+   "brand": "Journavx",
+   "sponsor": "Vertex Pharms Inc",
+   "action_date": "2025-01-30",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219209Orig1s000ltr.pdf",
+   "stamps": [
+    "01/30/2025 04:39:43 PM"
+   ],
+   "counted_stamp": "01/30/2025 04:39:43 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220266",
+   "brand": "Carbon Dioxide",
+   "sponsor": "Welders Supply Company Of Louisville Inc",
+   "action_date": "2025-02-02",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220266Orig1s000MGltr.pdf",
+   "stamps": [
+    "2/03/2025 09:56:04AM",
+    "2/03/2025 10:25:06AM"
+   ],
+   "counted_stamp": "2/03/2025 10:25:06AM",
+   "counted": false,
+   "reason": "designated medical gas",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA214056",
+   "brand": "Onapgo",
+   "sponsor": "Mdd Us",
+   "action_date": "2025-02-03",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214056Orig1s000ltr.pdf",
+   "stamps": [
+    "02/03/2025 02:23:46 PM"
+   ],
+   "counted_stamp": "02/03/2025 02:23:46 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA217906",
+   "brand": "Emblaveo",
+   "sponsor": "Abbvie",
+   "action_date": "2025-02-07",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217906Orig1s000ltr.pdf",
+   "stamps": [
+    "02/07/2025 10:37:29 AM"
+   ],
+   "counted_stamp": "02/07/2025 10:37:29 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219285",
+   "brand": "Evrysdi",
+   "sponsor": "Genentech Inc",
+   "action_date": "2025-02-11",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219285Orig1s000ltr.pdf",
+   "stamps": [
+    "02/11/2025 03:53:28 PM"
+   ],
+   "counted_stamp": "02/11/2025 03:53:28 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219379",
+   "brand": "Gomekli",
+   "sponsor": "Springworks",
+   "action_date": "2025-02-11",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219379Orig1s000ltr.pdf",
+   "stamps": [
+    "02/11/2025 01:59:03 PM"
+   ],
+   "counted_stamp": "02/11/2025 01:59:03 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219389",
+   "brand": "Gomekli",
+   "sponsor": "Springworks",
+   "action_date": "2025-02-11",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219389Orig1s000ltr.pdf",
+   "stamps": [
+    "02/11/2025 02:58:18 PM"
+   ],
+   "counted_stamp": "02/11/2025 02:58:18 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761392",
+   "brand": "Ospomyv",
+   "sponsor": "Samsung Bioepis Co Ltd",
+   "action_date": "2025-02-13",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761392Orig1s000ltr.pdf",
+   "stamps": [
+    "02/12/2025 06:30:14 PM",
+    "02/13/2025 09:14:14 AM"
+   ],
+   "counted_stamp": "02/13/2025 09:14:14 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761325",
+   "brand": "Merilog",
+   "sponsor": "Sanofi-Aventis U.S. Llc",
+   "action_date": "2025-02-14",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761325Orig1s000ltr.pdf",
+   "stamps": [
+    "02/14/2025 12:45:30 PM"
+   ],
+   "counted_stamp": "02/14/2025 12:45:30 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219304",
+   "brand": "Romvimza",
+   "sponsor": "Deciphera Pharms",
+   "action_date": "2025-02-14",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219304Orig1s000ltr.pdf",
+   "stamps": [
+    "02/14/2025 12:46:08 PM"
+   ],
+   "counted_stamp": "02/14/2025 12:46:08 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218922",
+   "brand": "Nilotinib",
+   "sponsor": "Cipla",
+   "action_date": "2025-02-19",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218922Orig1s000ltr.pdf",
+   "stamps": [
+    "02/19/2025 09:12:27 AM"
+   ],
+   "counted_stamp": "02/19/2025 09:12:27 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218038",
+   "brand": "Diltiazem Hydrochloride In Sodium Chloride",
+   "sponsor": "Hq Spclt Pharma",
+   "action_date": "2025-02-21",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218038Orig1s000ltr.pdf",
+   "stamps": [
+    "02/21/2025 11:28:06 AM"
+   ],
+   "counted_stamp": "02/21/2025 11:28:06 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219488",
+   "brand": "Ctexli",
+   "sponsor": "Mirum",
+   "action_date": "2025-02-21",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219488Orig1s000ltr.pdf",
+   "stamps": [
+    "02/21/2025 01:10:09 AM"
+   ],
+   "counted_stamp": "02/21/2025 01:10:09 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218201",
+   "brand": "Miudella",
+   "sponsor": "Sebela Womens Hlth",
+   "action_date": "2025-02-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218201Orig1s000ltr.pdf",
+   "stamps": [
+    "02/24/2025 01:40:30 PM"
+   ],
+   "counted_stamp": "02/24/2025 01:40:30 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761404",
+   "brand": "Stoboclo",
+   "sponsor": "Celltrion Inc",
+   "action_date": "2025-02-28",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761404Orig1s000ltr.pdf",
+   "stamps": [
+    "02/28/2025 12:06:26 PM",
+    "02/28/2025 12:27:25 PM"
+   ],
+   "counted_stamp": "02/28/2025 12:27:25 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218475",
+   "brand": "Epinephrine",
+   "sponsor": "Baxter Hlthcare Corp",
+   "action_date": "2025-02-28",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218475Orig1s000ltr.pdf",
+   "stamps": [
+    "02/28/2025 12:28:44 PM"
+   ],
+   "counted_stamp": "02/28/2025 12:28:44 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761380",
+   "brand": "Tevimbra",
+   "sponsor": "Beigene",
+   "action_date": "2025-03-03",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761380Orig1s000ltr.pdf",
+   "stamps": [
+    "03/03/2025 08:10:30 AM"
+   ],
+   "counted_stamp": "03/03/2025 08:10:30 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761399",
+   "brand": "Omlyclo",
+   "sponsor": "Celltrion Inc",
+   "action_date": "2025-03-07",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761399Orig1s000ltr.pdf",
+   "stamps": [
+    "03/07/2025 11:08:49 AM"
+   ],
+   "counted_stamp": "03/07/2025 11:08:49 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA215425",
+   "brand": "Epinephrine",
+   "sponsor": "Fresenius Kabi Usa",
+   "action_date": "2025-03-13",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215425Orig1s000ltr.pdf",
+   "stamps": [
+    "03/13/2025 03:24:30 PM"
+   ],
+   "counted_stamp": "03/13/2025 03:24:30 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218772",
+   "brand": "Arbli",
+   "sponsor": "Scienture",
+   "action_date": "2025-03-13",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218772Orig1s000ltr.pdf",
+   "stamps": [
+    "03/13/2025 09:41:37 AM"
+   ],
+   "counted_stamp": "03/13/2025 09:41:37 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761449",
+   "brand": "Tyenne",
+   "sponsor": "Fresenius Kabi Usa",
+   "action_date": "2025-03-14",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761449Orig1s000ltr.pdf",
+   "stamps": [
+    "03/14/2025 01:19:03 PM"
+   ],
+   "counted_stamp": "03/14/2025 01:19:03 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218647",
+   "brand": "Hemiclor",
+   "sponsor": "Prm Pharma",
+   "action_date": "2025-03-17",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218647Orig1s000ltr.pdf",
+   "stamps": [
+    "03/17/2025 10:34:00 AM"
+   ],
+   "counted_stamp": "03/17/2025 10:34:00 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219592",
+   "brand": "Gozellix",
+   "sponsor": "Telix Innovations",
+   "action_date": "2025-03-20",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219592Orig1s000ltr.pdf",
+   "stamps": [
+    "03/20/2025 02:30:25 PM"
+   ],
+   "counted_stamp": "03/20/2025 02:30:25 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761398",
+   "brand": "Conexxence",
+   "sponsor": "Fresenius Kabi Usa Llc",
+   "action_date": "2025-03-25",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761398Orig1s000ltr.pdf",
+   "stamps": [
+    "03/25/2025 10:24:27 AM",
+    "03/25/2025 10:25:15 AM"
+   ],
+   "counted_stamp": "03/25/2025 10:25:15 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218230",
+   "brand": "Blujepa",
+   "sponsor": "Glaxosmithkline",
+   "action_date": "2025-03-25",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218230Orig1s000ltr.pdf",
+   "stamps": [
+    "03/25/2025 10:15:56 AM"
+   ],
+   "counted_stamp": "03/25/2025 10:15:56 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA216665",
+   "brand": "Vykat Xr",
+   "sponsor": "Soleno",
+   "action_date": "2025-03-26",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/216665Orig1s000ltr.pdf",
+   "stamps": [
+    "03/26/2025 03:41:29 PM"
+   ],
+   "counted_stamp": "03/26/2025 03:41:29 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219019",
+   "brand": "Qfitlia",
+   "sponsor": "Genzyme Corp",
+   "action_date": "2025-03-28",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219019Orig1s000ltr.pdf",
+   "stamps": [
+    "03/28/2025 04:53:11 PM"
+   ],
+   "counted_stamp": "03/28/2025 04:53:11 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219208",
+   "brand": "Vanrafia",
+   "sponsor": "Novartis",
+   "action_date": "2025-04-02",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219208Orig1s001ltr.pdf",
+   "stamps": [
+    "10/20/2025 11:24:16AM"
+   ],
+   "counted_stamp": "10/20/2025 11:24:16AM",
+   "counted": false,
+   "reason": "letter on file is a later supplement letter, signed 2025-10-20, not the 2025-04-02 approval",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA206056",
+   "brand": "Piperacillin And Tazobactam And Sodium Chloride",
+   "sponsor": "B Braun Medical",
+   "action_date": "2025-04-03",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/206056Orig1s000ltr.pdf",
+   "stamps": [
+    "04/03/2025 01:30:45 PM"
+   ],
+   "counted_stamp": "04/03/2025 01:30:45 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761175",
+   "brand": "Jobevne",
+   "sponsor": "Biocon Biologics Inc",
+   "action_date": "2025-04-09",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761175Orig1s000ltr.pdf",
+   "stamps": [
+    "04/09/2025 02:21:45 PM"
+   ],
+   "counted_stamp": "04/09/2025 02:21:45 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219373",
+   "brand": "Lopressor",
+   "sponsor": "Rubicon Research",
+   "action_date": "2025-04-10",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219373Orig1s000ltr.pdf",
+   "stamps": [
+    "04/10/2025 09:25:07 AM"
+   ],
+   "counted_stamp": "04/10/2025 09:25:07 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219485",
+   "brand": "Livmarli",
+   "sponsor": "Mirum",
+   "action_date": "2025-04-10",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219485Orig1s000ltr.pdf",
+   "stamps": [
+    "04/14/2025 01:52:42 PM"
+   ],
+   "counted_stamp": "04/14/2025 01:52:42 PM",
+   "counted": false,
+   "reason": "signed on a later day: last stamp dated 2025-04-14, after the 2025-04-10 action date",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA211448",
+   "brand": "Mezofy",
+   "sponsor": "Cmg Pharm Co Ltd",
+   "action_date": "2025-04-15",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211448Orig1s000ltr.pdf",
+   "stamps": [
+    "04/15/2025 03:54:02 PM"
+   ],
+   "counted_stamp": "04/15/2025 03:54:02 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220073",
+   "brand": "Eliquis Sprinkle",
+   "sponsor": "Bristol",
+   "action_date": "2025-04-17",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220073Orig1s000ltr.pdf",
+   "stamps": [
+    "04/17/2025 04:25:18 PM"
+   ],
+   "counted_stamp": "04/17/2025 04:25:18 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220461",
+   "brand": "Carbon Dioxide",
+   "sponsor": "Mitchell Wedling Supply",
+   "action_date": "2025-04-21",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220461Orig1s000MGLtr.pdf",
+   "stamps": [
+    "4/28/2025 11:58:12AM",
+    "4/30/2025 08:03:17AM"
+   ],
+   "counted_stamp": "4/30/2025 08:03:17AM",
+   "counted": false,
+   "reason": "designated medical gas",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA217593",
+   "brand": "Qamzova",
+   "sponsor": "Nanjing Delova",
+   "action_date": "2025-04-22",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217593Orig1s000ltr.pdf",
+   "stamps": [
+    "04/22/2025 04:25:08 PM"
+   ],
+   "counted_stamp": "04/22/2025 04:25:08 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761258",
+   "brand": "Penpulimab Kcqx",
+   "sponsor": "Akeso Biopharma",
+   "action_date": "2025-04-23",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761258Orig1s000correctedltr.pdf",
+   "stamps": [
+    "04/29/2025 12:22:57 PM"
+   ],
+   "counted_stamp": "04/29/2025 12:22:57 PM",
+   "counted": false,
+   "reason": "corrected letter, signed on a later day: last stamp dated 2025-04-29, after the 2025-04-23 action date",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761430",
+   "brand": "Imaavy",
+   "sponsor": "Janssen Biotech",
+   "action_date": "2025-04-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761430Orig1s000ltr.pdf",
+   "stamps": [
+    "04/29/2025 03:04:23 PM"
+   ],
+   "counted_stamp": "04/29/2025 03:04:23 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761338",
+   "brand": "Steqeyma",
+   "sponsor": "Celltrion, Inc.",
+   "action_date": "2025-04-30",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761338Orig2s000ltr.pdf",
+   "stamps": [
+    "04/30/2025 01:02:57 PM"
+   ],
+   "counted_stamp": "04/30/2025 01:02:57 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761373",
+   "brand": "Ustekinumab-Ttwe",
+   "sponsor": "Samsung Bioepis Co Ltd",
+   "action_date": "2025-04-30",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761373Orig2s000;%20761425Orig2s000ltr.pdf",
+   "stamps": [
+    "04/30/2025 12:57:50 PM"
+   ],
+   "counted_stamp": "04/30/2025 12:57:50 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761379",
+   "brand": "Otulfi",
+   "sponsor": "Fresenius Kabi Usa",
+   "action_date": "2025-04-30",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761379Orig2s000ltr.pdf",
+   "stamps": [
+    "04/30/2025 01:24:47 PM"
+   ],
+   "counted_stamp": "04/30/2025 01:24:47 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761406",
+   "brand": "Yesintek",
+   "sponsor": "Biocon Biologics Inc",
+   "action_date": "2025-04-30",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761406Orig2s000ltr.pdf",
+   "stamps": [
+    "04/30/2025 12:59:59 PM"
+   ],
+   "counted_stamp": "04/30/2025 12:59:59 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761425",
+   "brand": "Ustekinumab-Ttwe",
+   "sponsor": "Samsung Bioepis Co Ltd",
+   "action_date": "2025-04-30",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761373Orig2s000;%20761425Orig2s000ltr.pdf",
+   "stamps": [
+    "04/30/2025 12:57:50 PM"
+   ],
+   "counted_stamp": "04/30/2025 12:57:50 PM",
+   "counted": false,
+   "reason": "same letter as another row (one PDF for two applications), counted once",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA217901",
+   "brand": "Atzumi",
+   "sponsor": "Satsuma Pharms",
+   "action_date": "2025-04-30",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217901Orig1s000ltr.pdf",
+   "stamps": [
+    "04/30/2025 11:52:05 AM"
+   ],
+   "counted_stamp": "04/30/2025 11:52:05 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219616",
+   "brand": "Avmapki Fakzynja Co-Pack",
+   "sponsor": "Verastem Inc",
+   "action_date": "2025-05-08",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219616Orig1s000ltr.pdf",
+   "stamps": [
+    "05/08/2025 10:09:03 AM"
+   ],
+   "counted_stamp": "05/08/2025 10:09:03 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761384",
+   "brand": "Emrelis",
+   "sponsor": "Abbvie Inc",
+   "action_date": "2025-05-14",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761384Orig1s000ltr.pdf",
+   "stamps": [
+    "05/14/2025 10:39:24 AM"
+   ],
+   "counted_stamp": "05/14/2025 10:39:24 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA215400",
+   "brand": "Brekiya",
+   "sponsor": "Amneal",
+   "action_date": "2025-05-14",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215400Orig1s000ltr.pdf",
+   "stamps": [
+    "05/14/2025 11:53:42 AM"
+   ],
+   "counted_stamp": "05/14/2025 11:53:42 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761419",
+   "brand": "Starjemza",
+   "sponsor": "Bio-Thera Solutions Ltd",
+   "action_date": "2025-05-22",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761419Orig1s000ltr.pdf",
+   "stamps": [
+    "05/22/2025 05:00:00 PM",
+    "05/22/2025 05:02:17 PM"
+   ],
+   "counted_stamp": "05/22/2025 05:02:17 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA213005",
+   "brand": "Yutrepia",
+   "sponsor": "Liquidia Tech",
+   "action_date": "2025-05-23",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213005Orig1s000ltr.pdf",
+   "stamps": [
+    "05/23/2025 01:32:51 PM"
+   ],
+   "counted_stamp": "05/23/2025 01:32:51 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA217370",
+   "brand": "Tryptyr",
+   "sponsor": "Alcon Labs Inc",
+   "action_date": "2025-05-28",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217370Orig1s000ltr.pdf",
+   "stamps": [
+    "05/28/2025 01:36:08 PM"
+   ],
+   "counted_stamp": "05/28/2025 01:36:08 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218980",
+   "brand": "Khindivi",
+   "sponsor": "Eton",
+   "action_date": "2025-05-28",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218980Orig1s000ltr.pdf",
+   "stamps": [
+    "05/28/2025 01:05:13 PM"
+   ],
+   "counted_stamp": "05/28/2025 01:05:13 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA216830",
+   "brand": "Phenylephrine Hydrochloride Injection, Solution",
+   "sponsor": "Dr Reddys Labs Sa",
+   "action_date": "2025-05-30",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/216830Orig1s000ltr.pdf",
+   "stamps": [
+    "05/30/2025 02:30:10 PM"
+   ],
+   "counted_stamp": "05/30/2025 02:30:10 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218395",
+   "brand": "Xifyrm",
+   "sponsor": "Azurity",
+   "action_date": "2025-06-05",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218395Orig1s000ltr.pdf",
+   "stamps": [
+    "06/05/2025 01:22:53 PM"
+   ],
+   "counted_stamp": "06/05/2025 01:22:53 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219423",
+   "brand": "Widaplik",
+   "sponsor": "Azurity",
+   "action_date": "2025-06-05",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219423Orig1s000ltr.pdf",
+   "stamps": [
+    "06/05/2025 12:44:07 PM"
+   ],
+   "counted_stamp": "06/05/2025 12:44:07 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761432",
+   "brand": "Enflonsia",
+   "sponsor": "Merck Sharp Dohme",
+   "action_date": "2025-06-09",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761432Orig1s000Correctedltr.pdf",
+   "stamps": [
+    "06/20/2025 08:21:50 AM"
+   ],
+   "counted_stamp": "06/20/2025 08:21:50 AM",
+   "counted": false,
+   "reason": "corrected letter, signed on a later day: last stamp dated 2025-06-20, after the 2025-06-09 action date",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA217472",
+   "brand": "Rocuronium",
+   "sponsor": "Fresenius Kabi Usa",
+   "action_date": "2025-06-09",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217472Orig1s000ltr.pdf",
+   "stamps": [
+    "06/09/2025 03:26:14 PM"
+   ],
+   "counted_stamp": "06/09/2025 03:26:14 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218785",
+   "brand": "Brukinsa",
+   "sponsor": "Beone Medicines Usa",
+   "action_date": "2025-06-10",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218785Orig1s000ltr.pdf",
+   "stamps": [
+    "06/10/2025 03:30:46 PM"
+   ],
+   "counted_stamp": "06/10/2025 03:30:46 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218785",
+   "brand": "Brukinsa",
+   "sponsor": "Beone Medicines Usa",
+   "action_date": "2025-06-10",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218785Orig2s000ltr.pdf",
+   "stamps": [
+    "06/10/2025 03:32:10 PM"
+   ],
+   "counted_stamp": "06/10/2025 03:32:10 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219713",
+   "brand": "Ibtrozi",
+   "sponsor": "Nuvation",
+   "action_date": "2025-06-11",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219713Orig1s000ltr.pdf",
+   "stamps": [
+    "06/11/2025 09:05:24 AM"
+   ],
+   "counted_stamp": "06/11/2025 09:05:24 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA215793",
+   "brand": "Zusduri",
+   "sponsor": "Urogen Pharma",
+   "action_date": "2025-06-12",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215793Orig1s000ltr.pdf",
+   "stamps": [
+    "06/12/2025 11:20:32 AM"
+   ],
+   "counted_stamp": "06/12/2025 11:20:32 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761367",
+   "brand": "Andembry",
+   "sponsor": "Csl Behring Llc",
+   "action_date": "2025-06-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761367Orig1s000ltr.pdf",
+   "stamps": [
+    "06/16/2025 02:16:51 PM"
+   ],
+   "counted_stamp": "06/16/2025 02:16:51 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219847",
+   "brand": "Arynta",
+   "sponsor": "Azurity",
+   "action_date": "2025-06-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219847Orig1s000ltr.pdf",
+   "stamps": [
+    "06/16/2025 11:03:51 AM"
+   ],
+   "counted_stamp": "06/16/2025 11:03:51 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220634",
+   "brand": "Carbon Dioxide, Usp",
+   "sponsor": "General Distributing Company",
+   "action_date": "2025-06-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220634Orig1s000MGLtr.pdf",
+   "stamps": [
+    "6/16/2025 09:07:47AM",
+    "6/16/2025 07:30:00AM"
+   ],
+   "counted_stamp": "6/16/2025 09:07:47AM",
+   "counted": false,
+   "reason": "designated medical gas",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220018",
+   "brand": "Yeztugo",
+   "sponsor": "Gilead Sciences Inc",
+   "action_date": "2025-06-18",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220018Orig1s000ltr.pdf",
+   "stamps": [
+    "06/18/2025 10:29:27 AM"
+   ],
+   "counted_stamp": "06/18/2025 10:29:27 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220020",
+   "brand": "Yeztugo",
+   "sponsor": "Gilead Sciences Inc",
+   "action_date": "2025-06-18",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220020Orig1s000ltr.pdf",
+   "stamps": [
+    "06/18/2025 10:30:04 AM"
+   ],
+   "counted_stamp": "06/18/2025 10:30:04 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761464",
+   "brand": "Datroway",
+   "sponsor": "Daiichi Sankyo Inc",
+   "action_date": "2025-06-23",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761464Orig1s000correctedltr.pdf",
+   "stamps": [
+    "06/23/2025 12:02:35 PM"
+   ],
+   "counted_stamp": "06/23/2025 12:02:35 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219920",
+   "brand": "Avgemsi",
+   "sponsor": "Avyxa Holdings",
+   "action_date": "2025-06-27",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219920Orig1s000ltr.pdf",
+   "stamps": [
+    "06/27/2025 01:13:56 PM"
+   ],
+   "counted_stamp": "06/27/2025 01:13:56 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761400",
+   "brand": "Lynozyfic",
+   "sponsor": "Rengeneron Pharmaceuticals, Inc.",
+   "action_date": "2025-07-02",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761400Orig1s000ltr.pdf",
+   "stamps": [
+    "07/02/2025 09:31:28 AM"
+   ],
+   "counted_stamp": "07/02/2025 09:31:28 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219839",
+   "brand": "Zegfrovy",
+   "sponsor": "Dizal",
+   "action_date": "2025-07-02",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219839Orig1s000ltr.pdf",
+   "stamps": [
+    "07/02/2025 03:24:25 PM",
+    "07/02/2025 03:29:55 PM"
+   ],
+   "counted_stamp": "07/02/2025 03:29:55 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219014",
+   "brand": "Bendamustine Hydrochloride",
+   "sponsor": "Avyxa Holdings",
+   "action_date": "2025-07-03",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219014Orig1s000ltr.pdf",
+   "stamps": [
+    "07/03/2025 11:40:12 AM"
+   ],
+   "counted_stamp": "07/03/2025 11:40:12 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219301",
+   "brand": "Ekterly",
+   "sponsor": "Kalvista",
+   "action_date": "2025-07-03",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219301Orig1s000ltr.pdf",
+   "stamps": [
+    "07/03/2025 11:57:11 AM"
+   ],
+   "counted_stamp": "07/03/2025 11:57:11 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761188",
+   "brand": "Insulin Diluting Medium For Kirsty",
+   "sponsor": "Biocon Biologics Inc",
+   "action_date": "2025-07-15",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761188Orig1s000ltr.pdf",
+   "stamps": [
+    "07/15/2025 09:19:31 AM"
+   ],
+   "counted_stamp": "07/15/2025 09:19:31 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219935",
+   "brand": "Famotidine",
+   "sponsor": "Sagent",
+   "action_date": "2025-07-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219935Orig1s000ltr.pdf",
+   "stamps": [
+    "07/16/2025 12:47:49 PM"
+   ],
+   "counted_stamp": "07/16/2025 12:47:49 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219155",
+   "brand": "Anzupgo",
+   "sponsor": "Leo Pharma As",
+   "action_date": "2025-07-23",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219155Orig1s000ltr.pdf",
+   "stamps": [
+    "07/23/2025 07:41:05 AM"
+   ],
+   "counted_stamp": "07/23/2025 07:41:05 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219757",
+   "brand": "Vostally",
+   "sponsor": "Rosemont Pharms",
+   "action_date": "2025-07-23",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219757Orig1s000ltr.pdf",
+   "stamps": [
+    "07/23/2025 02:02:23 PM"
+   ],
+   "counted_stamp": "07/23/2025 02:02:23 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219531",
+   "brand": "Sdamlo",
+   "sponsor": "Brillian Pharma",
+   "action_date": "2025-07-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219531Orig1s000ltr.pdf",
+   "stamps": [
+    "07/24/2025 03:08:55 PM"
+   ],
+   "counted_stamp": "07/24/2025 03:08:55 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219696",
+   "brand": "Doptelet Sprinkle",
+   "sponsor": "Akarx Inc",
+   "action_date": "2025-07-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219696Orig1s000ltr.pdf",
+   "stamps": [
+    "07/24/2025 05:10:30 PM"
+   ],
+   "counted_stamp": "07/24/2025 05:10:30 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219666",
+   "brand": "Sephience",
+   "sponsor": "Ptc Therap",
+   "action_date": "2025-07-28",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219666Orig1s000ltr.pdf",
+   "stamps": [
+    "07/28/2025 01:23:28 PM"
+   ],
+   "counted_stamp": "07/28/2025 01:23:28 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA211759",
+   "brand": "Vyscoxa",
+   "sponsor": "Carwin Pharm Assoc",
+   "action_date": "2025-07-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211759Orig1s000ltr.pdf",
+   "stamps": [
+    "07/29/2025 06:19:34 PM"
+   ],
+   "counted_stamp": "07/29/2025 06:19:34 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219843",
+   "brand": "Atmeksi",
+   "sponsor": "Rosemont Pharms",
+   "action_date": "2025-07-30",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219843Orig1s000ltr.pdf",
+   "stamps": [
+    "07/30/2025 04:07:07 PM"
+   ],
+   "counted_stamp": "07/30/2025 04:07:07 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761428",
+   "brand": "Alhemo",
+   "sponsor": "Novo Nordisk Inc",
+   "action_date": "2025-07-31",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761428Orig1s000ltr.pdf",
+   "stamps": [
+    "07/31/2025 04:18:09 PM"
+   ],
+   "counted_stamp": "07/31/2025 04:18:09 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218585",
+   "brand": "Vizz",
+   "sponsor": "Lenz Therap",
+   "action_date": "2025-07-31",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218585Orig1s000ltr.pdf",
+   "stamps": [
+    "07/31/2025 01:07:04 PM"
+   ],
+   "counted_stamp": "07/31/2025 01:07:04 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219840",
+   "brand": "E-Z-Disk",
+   "sponsor": "Bracco",
+   "action_date": "2025-08-01",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219840Orig1s000ltr.pdf",
+   "stamps": [
+    "08/01/2025 12:25:27 PM"
+   ],
+   "counted_stamp": "08/01/2025 12:25:27 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219876",
+   "brand": "Modeyso",
+   "sponsor": "Chimerix",
+   "action_date": "2025-08-06",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219876Orig1s000ltr.pdf",
+   "stamps": [
+    "08/06/2025 01:22:45 PM"
+   ],
+   "counted_stamp": "08/06/2025 01:22:45 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219042",
+   "brand": "Hernexeos",
+   "sponsor": "Boehringer Ingelheim",
+   "action_date": "2025-08-08",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219042Orig1s000ltr.pdf",
+   "stamps": [
+    "08/08/2025 12:05:30 PM"
+   ],
+   "counted_stamp": "08/08/2025 12:05:30 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219921",
+   "brand": "Kyxata",
+   "sponsor": "Avyxa Holdings",
+   "action_date": "2025-08-08",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219921Ori1s000ltr.pdf",
+   "stamps": [
+    "08/08/2025 11:56:12 AM"
+   ],
+   "counted_stamp": "08/08/2025 11:56:12 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA217673",
+   "brand": "Brinsupri",
+   "sponsor": "Insmed Inc",
+   "action_date": "2025-08-12",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217673Orig1s000ltr.pdf",
+   "stamps": [
+    "08/12/2025 09:29:48 AM"
+   ],
+   "counted_stamp": "08/12/2025 09:29:48 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218643",
+   "brand": "Cyklx",
+   "sponsor": "Thea Pharma",
+   "action_date": "2025-08-15",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218643Orig1s000ltr.pdf",
+   "stamps": [
+    "08/15/2025 11:43:46 AM"
+   ],
+   "counted_stamp": "08/15/2025 11:43:46 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219428",
+   "brand": "Tonmya",
+   "sponsor": "Tonix",
+   "action_date": "2025-08-15",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219428Orig1s000ltr.pdf",
+   "stamps": [
+    "08/15/2025 12:42:17 PM"
+   ],
+   "counted_stamp": "08/15/2025 12:42:17 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219407",
+   "brand": "Dawnzera",
+   "sponsor": "Ionis Pharms Inc",
+   "action_date": "2025-08-21",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219407Orig1s000ltr.pdf",
+   "stamps": [
+    "08/21/2025 08:47:57 AM"
+   ],
+   "counted_stamp": "08/21/2025 08:47:57 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219745",
+   "brand": "Camcevi Etm",
+   "sponsor": "Accord",
+   "action_date": "2025-08-25",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219745Orig1s000ltr.pdf",
+   "stamps": [
+    "08/25/2025 02:13:52 PM"
+   ],
+   "counted_stamp": "08/25/2025 02:13:52 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218698",
+   "brand": "Lopressor",
+   "sponsor": "Xtm Consulting",
+   "action_date": "2025-08-28",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218698Orig1s000ltr.pdf",
+   "stamps": [
+    "08/28/2025 01:56:13 PM"
+   ],
+   "counted_stamp": "08/28/2025 01:56:13 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761375",
+   "brand": "Lecanemab Autoinjector",
+   "sponsor": "Eisai Inc",
+   "action_date": "2025-08-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761375Orig1s000ltr.pdf",
+   "stamps": [
+    "08/29/2025 12:45:26 PM"
+   ],
+   "counted_stamp": "08/29/2025 12:45:26 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761444",
+   "brand": "Bilprevda",
+   "sponsor": "Shanghai Henlius Biotech",
+   "action_date": "2025-08-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761444Orig1s000correctedltr.pdf",
+   "stamps": [
+    "10/03/2025 10:19:54 AM",
+    "10/03/2025 10:25:16 AM"
+   ],
+   "counted_stamp": "10/03/2025 10:25:16 AM",
+   "counted": false,
+   "reason": "corrected letter, signed on a later day: last stamp dated 2025-10-03, after the 2025-08-29 action date",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA210745",
+   "brand": "Otezla",
+   "sponsor": "Amgen Inc",
+   "action_date": "2025-08-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210745Orig1s000Orig2s000ltr.pdf",
+   "stamps": [
+    "08/29/2025 01:19:13 PM",
+    "08/29/2025 01:23:00 PM"
+   ],
+   "counted_stamp": "08/29/2025 01:23:00 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA210745",
+   "brand": "Otezla",
+   "sponsor": "Amgen Inc",
+   "action_date": "2025-08-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210745Orig1s000Orig2s000ltr.pdf",
+   "stamps": [
+    "08/29/2025 01:19:13 PM",
+    "08/29/2025 01:23:00 PM"
+   ],
+   "counted_stamp": "08/29/2025 01:23:00 PM",
+   "counted": false,
+   "reason": "same letter as another row (one PDF for two applications), counted once",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219130",
+   "brand": "Escitalopram",
+   "sponsor": "Almatica",
+   "action_date": "2025-08-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219130Orig1s000ltr.pdf",
+   "stamps": [
+    "08/29/2025 10:27:46 AM"
+   ],
+   "counted_stamp": "08/29/2025 10:27:46 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219685",
+   "brand": "Wayrilz",
+   "sponsor": "Genzyme Corp",
+   "action_date": "2025-08-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219685Orig1s000ltr.pdf",
+   "stamps": [
+    "08/29/2025 04:22:38 PM"
+   ],
+   "counted_stamp": "08/29/2025 04:22:38 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA217307",
+   "brand": "Zolymbus",
+   "sponsor": "Thea Pharma",
+   "action_date": "2025-09-09",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217307Orig1s000ltr.pdf",
+   "stamps": [
+    "09/09/2025 01:28:18 PM"
+   ],
+   "counted_stamp": "09/09/2025 01:28:18 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219683",
+   "brand": "Inlexzo",
+   "sponsor": "Janssen Biotech",
+   "action_date": "2025-09-09",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219683Orig1s000ltr.pdf",
+   "stamps": [
+    "09/09/2025 02:36:27 PM"
+   ],
+   "counted_stamp": "09/09/2025 02:36:27 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219943",
+   "brand": "Koselugo",
+   "sponsor": "Astrazeneca",
+   "action_date": "2025-09-10",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219943Orig1s000ltr.pdf",
+   "stamps": [
+    "09/10/2025 09:02:11 AM"
+   ],
+   "counted_stamp": "09/10/2025 09:02:11 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219500",
+   "brand": "Enbumyst",
+   "sponsor": "Corstasis Therap",
+   "action_date": "2025-09-12",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219500Orig1s000ltr.pdf",
+   "stamps": [
+    "09/12/2025 12:38:02 PM"
+   ],
+   "counted_stamp": "09/12/2025 12:38:02 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761436",
+   "brand": "Bosaya",
+   "sponsor": "Biocon Biologics Inc",
+   "action_date": "2025-09-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761436Orig1s000ltr.pdf",
+   "stamps": [
+    "09/16/2025 01:43:30 PM",
+    "09/16/2025 01:51:26 PM"
+   ],
+   "counted_stamp": "09/16/2025 01:51:26 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218879",
+   "brand": "Subvenite",
+   "sponsor": "Owp Pharms",
+   "action_date": "2025-09-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218879Orig1s000ltr.pdf",
+   "stamps": [
+    "09/16/2025 03:38:00 PM"
+   ],
+   "counted_stamp": "09/16/2025 03:38:00 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761467",
+   "brand": "Keytruda Qlex",
+   "sponsor": "Merck Sharp Dohme",
+   "action_date": "2025-09-19",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761467Orig1s000ltr.pdf",
+   "stamps": [
+    "09/19/2025 12:40:07 PM"
+   ],
+   "counted_stamp": "09/19/2025 12:40:07 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761467",
+   "brand": "Keytruda Qlex",
+   "sponsor": "Merck Sharp Dohme",
+   "action_date": "2025-09-19",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761467Orig2s000ltr.pdf",
+   "stamps": [
+    "09/19/2025 12:40:28 PM"
+   ],
+   "counted_stamp": "09/19/2025 12:40:28 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA215244",
+   "brand": "Forzinity",
+   "sponsor": "Stealth Biotheraps",
+   "action_date": "2025-09-19",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215244Orig1s000ltr.pdf",
+   "stamps": [
+    "09/19/2025 04:34:35 PM"
+   ],
+   "counted_stamp": "09/19/2025 04:34:35 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA215029",
+   "brand": "Bondlido",
+   "sponsor": "Medrx Usa",
+   "action_date": "2025-09-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215029Orig1s000ltr.pdf",
+   "stamps": [
+    "09/24/2025 12:25:10 PM"
+   ],
+   "counted_stamp": "09/24/2025 12:25:10 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218881",
+   "brand": "Inluriyo",
+   "sponsor": "Eli Lilly And Co",
+   "action_date": "2025-09-25",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218881Orig1s000ltr.pdf",
+   "stamps": [
+    "09/25/2025 12:15:20 PM"
+   ],
+   "counted_stamp": "09/25/2025 12:15:20 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219070",
+   "brand": "Palsonify",
+   "sponsor": "Crinetics",
+   "action_date": "2025-09-25",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219070Orig1s000ltr.pdf",
+   "stamps": [
+    "09/25/2025 03:43:08 PM"
+   ],
+   "counted_stamp": "09/25/2025 03:43:08 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761439",
+   "brand": "Enoby",
+   "sponsor": "Hikma Pharmaceuticals Usa Inc",
+   "action_date": "2025-09-26",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761439Orig1s000ltr.pdf",
+   "stamps": [
+    "09/26/2025 10:49:27 AM",
+    "09/26/2025 11:13:12 AM"
+   ],
+   "counted_stamp": "09/26/2025 11:13:12 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA217628",
+   "brand": "Clotic (Clotrimazole) Otic Solution",
+   "sponsor": "Carwin Pharm Assoc",
+   "action_date": "2025-09-26",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217628Orig1s000ltr.pdf",
+   "stamps": [
+    "09/26/2025 11:26:40 AM"
+   ],
+   "counted_stamp": "09/26/2025 11:26:40 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218436",
+   "brand": "Rhapsido",
+   "sponsor": "Novartis",
+   "action_date": "2025-09-30",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218436Orig1s000ltr.pdf",
+   "stamps": [
+    "09/30/2025 12:05:06 PM"
+   ],
+   "counted_stamp": "09/30/2025 12:05:06 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761377",
+   "brand": "Eydenzelt",
+   "sponsor": "Celltrion Inc",
+   "action_date": "2025-10-02",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761377Orig1s000ltr.pdf",
+   "stamps": [
+    "10/02/2025 03:53:24 PM"
+   ],
+   "counted_stamp": "10/02/2025 03:53:24 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA217294",
+   "brand": "Lasix Onyu",
+   "sponsor": "Sq Innovation",
+   "action_date": "2025-10-07",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217294Orig1s000ltr.pdf",
+   "stamps": [
+    "10/07/2025 03:41:26 PM"
+   ],
+   "counted_stamp": "10/07/2025 03:41:26 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218764",
+   "brand": "Jascayd",
+   "sponsor": "Boehringer Ingelheim",
+   "action_date": "2025-10-07",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218764Orig1s000ltr.pdf",
+   "stamps": [
+    "10/07/2025 01:08:52 PM"
+   ],
+   "counted_stamp": "10/07/2025 01:08:52 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761495",
+   "brand": "",
+   "sponsor": "Merck Sharp And Dohme Llc",
+   "action_date": "2025-10-15",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761495Orig1s000ltr.pdf",
+   "stamps": [
+    "10/15/2025 03:27:00 PM"
+   ],
+   "counted_stamp": "10/15/2025 03:27:00 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219868",
+   "brand": "Ferabright",
+   "sponsor": "Azurity",
+   "action_date": "2025-10-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219868Orig1s000ltr.pdf",
+   "stamps": [
+    "10/16/2025 12:09:07 PM"
+   ],
+   "counted_stamp": "10/16/2025 12:09:07 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219910",
+   "brand": "Epioxa Hd/Epioxa Kit",
+   "sponsor": "Glaukos",
+   "action_date": "2025-10-17",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219910Orig1s000ltr.pdf",
+   "stamps": [
+    "10/17/2025 10:52:38 AM"
+   ],
+   "counted_stamp": "10/17/2025 10:52:38 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA212271",
+   "brand": "Contepo",
+   "sponsor": "Meitheal",
+   "action_date": "2025-10-22",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212271Orig1s000ltr.pdf",
+   "stamps": [
+    "10/22/2025 05:06:05 PM"
+   ],
+   "counted_stamp": "10/22/2025 05:06:05 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761440",
+   "brand": "Blenrep",
+   "sponsor": "Glaxosmithkline Llc",
+   "action_date": "2025-10-23",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761440Orig1s000ltr.pdf",
+   "stamps": [
+    "10/23/2025 02:58:22 PM"
+   ],
+   "counted_stamp": "10/23/2025 02:58:22 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA214988",
+   "brand": "Dehydrated Alcohol",
+   "sponsor": "Be Pharms",
+   "action_date": "2025-10-23",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214988Orig1s000ltr.pdf",
+   "stamps": [
+    "10/23/2025 02:09:56 PM"
+   ],
+   "counted_stamp": "10/23/2025 02:09:56 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220256",
+   "brand": "Javadin",
+   "sponsor": "Azurity",
+   "action_date": "2025-10-23",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220256Orig1s000ltr.pdf",
+   "stamps": [
+    "10/23/2025 01:57:49 PM"
+   ],
+   "counted_stamp": "10/23/2025 01:57:49 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219108",
+   "brand": "Rocuronium Bromide",
+   "sponsor": "B Braun Medical",
+   "action_date": "2025-10-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219108Orig1s000ltr.pdf",
+   "stamps": [
+    "10/24/2025 01:28:26 PM"
+   ],
+   "counted_stamp": "10/24/2025 01:28:26 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219469",
+   "brand": "Lynkuet",
+   "sponsor": "Bayer Hlthcare",
+   "action_date": "2025-10-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219469Orig1s000ltr.pdf",
+   "stamps": [
+    "10/24/2025 07:45:20 AM"
+   ],
+   "counted_stamp": "10/24/2025 07:45:20 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221021",
+   "brand": "Carbon Dioxide, Usp",
+   "sponsor": "Roberts Oxygen Co Inc",
+   "action_date": "2025-10-25",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/221021Orig1s000MGLtr.pdf",
+   "stamps": [
+    "11/05/2025 08:31:31AM",
+    "11/04/2025 02:49:00PM"
+   ],
+   "counted_stamp": "11/05/2025 08:31:31AM",
+   "counted": false,
+   "reason": "designated medical gas",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761392",
+   "brand": "Ospomyv",
+   "sponsor": "Samsung Bioepis Co Ltd",
+   "action_date": "2025-10-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761392Orig2s000ltr.pdf",
+   "stamps": [
+    "10/29/2025 11:16:08 AM",
+    "10/29/2025 12:56:36 PM"
+   ],
+   "counted_stamp": "10/29/2025 12:56:36 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761398",
+   "brand": "Conexxence",
+   "sponsor": "Fresenius Kabi Usa Llc",
+   "action_date": "2025-10-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761398Orig2s000ltr.pdf",
+   "stamps": [
+    "10/29/2025 11:22:50 AM",
+    "10/29/2025 12:59:34 PM"
+   ],
+   "counted_stamp": "10/29/2025 12:59:34 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761404",
+   "brand": "Stoboclo",
+   "sponsor": "Celltrion Inc",
+   "action_date": "2025-10-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761404Orig2s000ltr.pdf",
+   "stamps": [
+    "10/29/2025 11:10:23 AM",
+    "10/29/2025 12:51:24 PM"
+   ],
+   "counted_stamp": "10/29/2025 12:51:24 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761424",
+   "brand": "Jubereq",
+   "sponsor": "Accord Biopharma Inc.",
+   "action_date": "2025-10-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761424Orig1s000ltr.pdf",
+   "stamps": [
+    "10/29/2025 09:24:19 AM",
+    "10/29/2025 09:27:50 AM"
+   ],
+   "counted_stamp": "10/29/2025 09:27:50 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761436",
+   "brand": "Bosaya",
+   "sponsor": "Biocon Biologics Inc",
+   "action_date": "2025-10-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761436Orig2s000ltr.pdf",
+   "stamps": [
+    "10/29/2025 11:28:24 AM",
+    "10/29/2025 01:02:00 PM"
+   ],
+   "counted_stamp": "10/29/2025 01:02:00 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761439",
+   "brand": "Enoby",
+   "sponsor": "Hikma Pharmaceuticals Usa Inc",
+   "action_date": "2025-10-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761439Orig2s000ltr.pdf",
+   "stamps": [
+    "10/29/2025 11:40:27 AM",
+    "10/29/2025 01:06:17 PM"
+   ],
+   "counted_stamp": "10/29/2025 01:06:17 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761444",
+   "brand": "Bilprevda",
+   "sponsor": "Shanghai Henlius Biotech",
+   "action_date": "2025-10-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761444Orig2s000ltr.pdf",
+   "stamps": [
+    "10/29/2025 11:37:44 AM",
+    "10/29/2025 01:03:43 PM"
+   ],
+   "counted_stamp": "10/29/2025 01:03:43 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219792",
+   "brand": "Kygevvi",
+   "sponsor": "Ucb Inc",
+   "action_date": "2025-11-03",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf",
+   "stamps": [
+    "11/03/2025 10:11:08 AM"
+   ],
+   "counted_stamp": "11/03/2025 10:11:08 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761450",
+   "brand": "Poherdy",
+   "sponsor": "Shanghai Henlius Biotech",
+   "action_date": "2025-11-13",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761450Orig1s000ltr.pdf",
+   "stamps": [
+    "11/13/2025 12:53:27 PM"
+   ],
+   "counted_stamp": "11/13/2025 12:53:27 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220305",
+   "brand": "Komzifti",
+   "sponsor": "Kura",
+   "action_date": "2025-11-13",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220305Orig1s000ltr.pdf",
+   "stamps": [
+    "11/13/2025 09:14:53 AM"
+   ],
+   "counted_stamp": "11/13/2025 09:14:53 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219947",
+   "brand": "Redemplo",
+   "sponsor": "Arrowhead",
+   "action_date": "2025-11-18",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219947Orig1s000ltr.pdf",
+   "stamps": [
+    "11/18/2025 10:12:38 AM"
+   ],
+   "counted_stamp": "11/18/2025 10:12:38 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219972",
+   "brand": "Hyrnuo",
+   "sponsor": "Bayer Healthcare",
+   "action_date": "2025-11-19",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219972Orig1s000correctedltr.pdf",
+   "stamps": [
+    "11/19/2025 04:53:19 PM"
+   ],
+   "counted_stamp": "11/19/2025 04:53:19 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761434",
+   "brand": "Voyxact",
+   "sponsor": "Otsuka Pharm Co Ltd",
+   "action_date": "2025-11-25",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761434Orig1s000ltr.pdf",
+   "stamps": [
+    "11/25/2025 12:48:59 PM"
+   ],
+   "counted_stamp": "11/25/2025 12:48:59 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761212",
+   "brand": "Armlupeg",
+   "sponsor": "Lupin Ltd",
+   "action_date": "2025-11-28",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761212Orig1s000ltr.pdf",
+   "stamps": [
+    "11/28/2025 12:33:04 PM"
+   ],
+   "counted_stamp": "11/28/2025 12:33:04 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761340",
+   "brand": "Epysqli",
+   "sponsor": "Samsung Bioepis Co Ltd",
+   "action_date": "2025-11-28",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761340Orig2s000ltr.pdf",
+   "stamps": [
+    "11/28/2025 09:22:04 AM"
+   ],
+   "counted_stamp": "11/28/2025 09:22:04 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219776",
+   "brand": "Orladeyo",
+   "sponsor": "Biocryst",
+   "action_date": "2025-12-11",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219776Orig1s000ltr.pdf",
+   "stamps": [
+    "12/11/2025 04:12:45 PM"
+   ],
+   "counted_stamp": "12/11/2025 04:12:45 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219884",
+   "brand": "Daybue Stix",
+   "sponsor": "Acadia Pharms Inc",
+   "action_date": "2025-12-11",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219884Orig1s000ltr.pdf",
+   "stamps": [
+    "12/11/2025 02:12:33 PM"
+   ],
+   "counted_stamp": "12/11/2025 02:12:33 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761427",
+   "brand": "Lerochol",
+   "sponsor": "Lib Therapeutics, Inc.",
+   "action_date": "2025-12-12",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761427Orig1s000ltr.pdf",
+   "stamps": [
+    "12/12/2025 01:55:20 PM"
+   ],
+   "counted_stamp": "12/12/2025 01:55:20 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218571",
+   "brand": "Cardamyst",
+   "sponsor": "Milestone Pharms Usa",
+   "action_date": "2025-12-12",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218571Orig1s000ltr.pdf",
+   "stamps": [
+    "12/12/2025 05:29:53 PM"
+   ],
+   "counted_stamp": "12/12/2025 05:29:53 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219491",
+   "brand": "Nuzolvence",
+   "sponsor": "Entasis Therap",
+   "action_date": "2025-12-12",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219491Orig1s000ltr.pdf",
+   "stamps": [
+    "12/12/2025 12:52:12 PM"
+   ],
+   "counted_stamp": "12/12/2025 12:52:12 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761458",
+   "brand": "Exdensur",
+   "sponsor": "Glaxosmithkline Llc",
+   "action_date": "2025-12-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761458Orig1s000ltr.pdf",
+   "stamps": [
+    "12/17/2025 11:50:09 AM"
+   ],
+   "counted_stamp": "12/17/2025 11:50:09 AM",
+   "counted": false,
+   "reason": "signed on a later day: last stamp dated 2025-12-17, after the 2025-12-16 action date",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA210858",
+   "brand": "Vybrique",
+   "sponsor": "Ibsa",
+   "action_date": "2025-12-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210858Orig1s000ltr.pdf",
+   "stamps": [
+    "12/16/2025 09:41:54 AM"
+   ],
+   "counted_stamp": "12/16/2025 09:41:54 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761433",
+   "brand": "Rybrevant Faspro",
+   "sponsor": "Janssen Biotech",
+   "action_date": "2025-12-17",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761433Orig1s000ltr.pdf",
+   "stamps": [
+    "12/17/2025 04:24:10 PM"
+   ],
+   "counted_stamp": "12/17/2025 04:24:10 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761473",
+   "brand": "Nufymco",
+   "sponsor": "Formycon Ag",
+   "action_date": "2025-12-18",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761473Orig1s000ltr.pdf",
+   "stamps": [
+    "12/18/2025 01:27:50 PM"
+   ],
+   "counted_stamp": "12/18/2025 01:27:50 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761456",
+   "brand": "Boncresa",
+   "sponsor": "Amneal Pharms Llc",
+   "action_date": "2025-12-19",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761456Orig1s000ltr.pdf",
+   "stamps": [
+    "12/19/2025 02:23:09 PM"
+   ],
+   "counted_stamp": "12/19/2025 02:23:09 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761457",
+   "brand": "Oziltus",
+   "sponsor": "Amneal Pharms Llc",
+   "action_date": "2025-12-19",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761457Orig1s000ltr.pdf",
+   "stamps": [
+    "12/19/2025 05:06:22 PM"
+   ],
+   "counted_stamp": "12/19/2025 05:06:22 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219083",
+   "brand": "Myqorzo",
+   "sponsor": "Cytokinetics",
+   "action_date": "2025-12-19",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219083Orig1s000ltr.pdf",
+   "stamps": [
+    "12/19/2025 12:22:15 PM"
+   ],
+   "counted_stamp": "12/19/2025 12:22:15 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220449",
+   "brand": "Jascayd",
+   "sponsor": "Boehringer Ingelheim",
+   "action_date": "2025-12-19",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220449Orig1s000ltr.pdf",
+   "stamps": [
+    "12/19/2025 10:09:09 AM"
+   ],
+   "counted_stamp": "12/19/2025 10:09:09 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA217338",
+   "brand": "Mucinex 12Hr Cold And Fever Multi-Symptom",
+   "sponsor": "Reckitt Benckiser",
+   "action_date": "2025-12-22",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217338Orig1s000ltr.pdf",
+   "stamps": [
+    "12/22/2025 05:15:23 PM",
+    "12/22/2025 05:15:56 PM"
+   ],
+   "counted_stamp": "12/22/2025 05:15:56 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218316",
+   "brand": "Wegovy",
+   "sponsor": "Novo",
+   "action_date": "2025-12-22",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215256s031,218316s00ltr.pdf",
+   "stamps": [
+    "05/05/2026 08:29:43 PM"
+   ],
+   "counted_stamp": "05/05/2026 08:29:43 PM",
+   "counted": false,
+   "reason": "letter on file is a later supplement letter (NDA 218316/S-003, signed 2026-05-05), not the 2025-12-22 original approval",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761152",
+   "brand": "Yartemlea",
+   "sponsor": "Omeros Corp",
+   "action_date": "2025-12-23",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761152Orig1s000ltr.pdf",
+   "stamps": [
+    "12/23/2025 05:00:43 PM"
+   ],
+   "counted_stamp": "12/23/2025 05:00:43 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220152",
+   "brand": "Nereus",
+   "sponsor": "Vanda Pharms Inc",
+   "action_date": "2025-12-30",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220152Orig1s000ltr.pdf",
+   "stamps": [
+    "12/30/2025 05:24:36 PM"
+   ],
+   "counted_stamp": "12/30/2025 05:24:36 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA211241",
+   "brand": "Zycubo",
+   "sponsor": "Sentynl Theraps Inc",
+   "action_date": "2026-01-12",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211241Orig1s000ltr.pdf",
+   "stamps": [
+    "01/12/2026 03:00:58 PM"
+   ],
+   "counted_stamp": "01/12/2026 03:00:58 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761027",
+   "brand": "Filkri",
+   "sponsor": "Accord Biopharma Inc.",
+   "action_date": "2026-01-15",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761027Orig1s000ltr.pdf",
+   "stamps": [
+    "01/15/2026 07:21:28 PM"
+   ],
+   "counted_stamp": "01/15/2026 07:21:28 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761498",
+   "brand": "Avtozma",
+   "sponsor": "Celltrion Inc",
+   "action_date": "2026-01-21",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761498Orig1s000ltr.pdf",
+   "stamps": [
+    "01/21/2026 10:41:54 AM"
+   ],
+   "counted_stamp": "01/21/2026 10:41:54 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA216395",
+   "brand": "Quiofic",
+   "sponsor": "Solubiomix",
+   "action_date": "2026-01-26",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/216395Orig1s000ltr.pdf",
+   "stamps": [
+    "01/26/2026 04:28:47 PM"
+   ],
+   "counted_stamp": "01/26/2026 04:28:47 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220142",
+   "brand": "Yuvezzi",
+   "sponsor": "Visus",
+   "action_date": "2026-01-28",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220142Orig1s000ltr.pdf",
+   "stamps": [
+    "01/28/2026 02:24:01 PM"
+   ],
+   "counted_stamp": "01/28/2026 02:24:01 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221287",
+   "brand": "Air",
+   "sponsor": "General Air Service & Supply Company",
+   "action_date": "2026-02-02",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221287Orig1s000MGltr.pdf",
+   "stamps": [
+    "2/03/2026 12:06:04PM",
+    "2/04/2026 09:18:48AM"
+   ],
+   "counted_stamp": "2/04/2026 09:18:48AM",
+   "counted": false,
+   "reason": "designated medical gas",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220406",
+   "brand": "Vykoura",
+   "sponsor": "Avyxa Holdings",
+   "action_date": "2026-02-03",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220406Orig1s000ltr.pdf",
+   "stamps": [
+    "02/03/2026 11:25:19 AM"
+   ],
+   "counted_stamp": "02/03/2026 11:25:19 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219474",
+   "brand": "Adquey",
+   "sponsor": "Acrotech Biopharma",
+   "action_date": "2026-02-12",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219474Orig1s000ltr.pdf",
+   "stamps": [
+    "02/12/2026 12:07:06 PM"
+   ],
+   "counted_stamp": "02/12/2026 12:07:06 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761484",
+   "brand": "Rybrevant Faspro",
+   "sponsor": "Janssen Biotech",
+   "action_date": "2026-02-13",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761484Orig1s000correctedltr.pdf",
+   "stamps": [
+    "02/13/2026 02:17:24 PM"
+   ],
+   "counted_stamp": "02/13/2026 02:17:24 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220200",
+   "brand": "Avopef",
+   "sponsor": "Avyxa Holdings",
+   "action_date": "2026-02-13",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220200Orig1s000ltr.pdf",
+   "stamps": [
+    "02/13/2026 02:18:35 PM"
+   ],
+   "counted_stamp": "02/13/2026 02:18:35 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221337",
+   "brand": "Medical Air, Usp",
+   "sponsor": "Industrial Welding Supply Co Of Harvey Inc",
+   "action_date": "2026-02-17",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221337Orig1s000MGLtr.pdf",
+   "stamps": [
+    "2/18/2026 08:28:31AM",
+    "2/17/2026 11:37:40AM"
+   ],
+   "counted_stamp": "2/18/2026 08:28:31AM",
+   "counted": false,
+   "reason": "designated medical gas",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220201",
+   "brand": "Favlyxa",
+   "sponsor": "Avyxa Holdings",
+   "action_date": "2026-02-20",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220201Orig1s000ltr.pdf",
+   "stamps": [
+    "02/20/2026 10:24:12 AM"
+   ],
+   "counted_stamp": "02/20/2026 10:24:12 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220358",
+   "brand": "Bysanti",
+   "sponsor": "Vanda Pharms Inc",
+   "action_date": "2026-02-20",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220358Orig1s000ltr.pdf",
+   "stamps": [
+    "02/20/2026 03:09:27 PM"
+   ],
+   "counted_stamp": "02/20/2026 03:09:27 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761211",
+   "brand": "Loargys",
+   "sponsor": "Immedica Pharma Ab",
+   "action_date": "2026-02-23",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761211Orig1s000ltr.pdf",
+   "stamps": [
+    "02/23/2026 12:00:24 PM"
+   ],
+   "counted_stamp": "02/23/2026 12:00:24 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219873",
+   "brand": "Desmoda",
+   "sponsor": "Eton",
+   "action_date": "2026-02-25",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219873Orig1s000ltr.pdf",
+   "stamps": [
+    "02/25/2026 10:54:00 AM"
+   ],
+   "counted_stamp": "02/25/2026 10:54:00 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219131",
+   "brand": "Duloxetine",
+   "sponsor": "Almatica",
+   "action_date": "2026-02-27",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219131Orig1s000ltr.pdf",
+   "stamps": [
+    "02/27/2026 09:22:03 AM"
+   ],
+   "counted_stamp": "02/27/2026 09:22:03 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219164",
+   "brand": "Yuviwel",
+   "sponsor": "Ascendis",
+   "action_date": "2026-02-27",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219164Orig1s000ltr.pdf",
+   "stamps": [
+    "02/27/2026 03:34:44 PM"
+   ],
+   "counted_stamp": "02/27/2026 03:34:44 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220092",
+   "brand": "Prezcobix Ped",
+   "sponsor": "Janssen Prods",
+   "action_date": "2026-02-27",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220092Orig1s000ltr.pdf",
+   "stamps": [
+    "02/27/2026 12:19:57 PM"
+   ],
+   "counted_stamp": "02/27/2026 12:19:57 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220089",
+   "brand": "Pylarify Truvu",
+   "sponsor": "Aphelion",
+   "action_date": "2026-03-06",
+   "letter": "",
+   "stamps": [],
+   "counted_stamp": null,
+   "counted": false,
+   "reason": "no letter: Drugs@FDA gives no approval letter link",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220149",
+   "brand": "Icotyde",
+   "sponsor": "Janssen Biotech",
+   "action_date": "2026-03-17",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220149Orig1s000ltr.pdf",
+   "stamps": [
+    "03/17/2026 04:12:23 PM"
+   ],
+   "counted_stamp": "03/17/2026 04:12:23 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220295",
+   "brand": "Lynavoy",
+   "sponsor": "Intercept",
+   "action_date": "2026-03-17",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220295Orig1s000ltr.pdf",
+   "stamps": [
+    "03/17/2026 03:20:30 PM"
+   ],
+   "counted_stamp": "03/17/2026 03:20:30 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA216564",
+   "brand": "Flavalta",
+   "sponsor": "Deproco",
+   "action_date": "2026-03-19",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/216564Orig1s000ltr.pdf",
+   "stamps": [
+    "03/19/2026 04:41:41 PM"
+   ],
+   "counted_stamp": "03/19/2026 04:41:41 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220320",
+   "brand": "Atomoxetine Hydrochloride",
+   "sponsor": "Map77",
+   "action_date": "2026-03-20",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220320Orig1s000ltr.pdf",
+   "stamps": [],
+   "counted_stamp": null,
+   "counted": false,
+   "reason": "no stamp: the letter text shows no e-signature stamp",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761485",
+   "brand": "Avlayah",
+   "sponsor": "Denali Therapeutics Inc.",
+   "action_date": "2026-03-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761485Orig1s000correctedltr.pdf",
+   "stamps": [
+    "04/13/2026 10:10:21 AM"
+   ],
+   "counted_stamp": "04/13/2026 10:10:21 AM",
+   "counted": false,
+   "reason": "corrected letter, signed on a later day: last stamp dated 2026-04-13, after the 2026-03-24 action date",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220641",
+   "brand": "Lifyorli",
+   "sponsor": "Corcept Therap",
+   "action_date": "2026-03-25",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220641Orig1s000ltr.pdf",
+   "stamps": [
+    "03/25/2026 09:31:49 AM"
+   ],
+   "counted_stamp": "03/25/2026 09:31:49 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761326",
+   "brand": "Awiqli Flextouch",
+   "sponsor": "Novo Nordisk Inc",
+   "action_date": "2026-03-26",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761326Orig2s000ltr.pdf",
+   "stamps": [
+    "03/26/2026 06:57:47 PM"
+   ],
+   "counted_stamp": "03/26/2026 06:57:47 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761385",
+   "brand": "Ponlimsi",
+   "sponsor": "Teva Pharmaceuticals, Inc.",
+   "action_date": "2026-03-27",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761385Orig1s000ltr.pdf",
+   "stamps": [
+    "03/27/2026 07:13:45 AM"
+   ],
+   "counted_stamp": "03/27/2026 07:13:45 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220626",
+   "brand": "Epinephrine",
+   "sponsor": "Baxter Hlthcare Corp",
+   "action_date": "2026-03-30",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220626Orig1s000ltr.pdf",
+   "stamps": [
+    "03/30/2026 09:50:17 AM"
+   ],
+   "counted_stamp": "03/30/2026 09:50:17 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220934",
+   "brand": "Foundayo",
+   "sponsor": "Eli Lilly And Co",
+   "action_date": "2026-04-01",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220934Orig1s000ltr.pdf",
+   "stamps": [
+    "04/01/2026 09:10:30 AM"
+   ],
+   "counted_stamp": "04/01/2026 09:10:30 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA216964",
+   "brand": "Idvynso",
+   "sponsor": "Msd",
+   "action_date": "2026-04-20",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/216964Orig1s000ltr.pdf",
+   "stamps": [
+    "04/20/2026 03:17:25 PM"
+   ],
+   "counted_stamp": "04/20/2026 03:17:25 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761451",
+   "brand": "Saphnelo",
+   "sponsor": "Astrazeneca Ab",
+   "action_date": "2026-04-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761451Orig1s000ltr.pdf",
+   "stamps": [
+    "04/24/2026 03:38:04 PM"
+   ],
+   "counted_stamp": "04/24/2026 03:38:04 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761412",
+   "brand": "Insulin Glargine-Aldy",
+   "sponsor": "Sunshine Lake Pharma Co Ltd",
+   "action_date": "2026-04-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761412Orig1s000ltr.pdf",
+   "stamps": [
+    "04/29/2026 01:33:37 PM"
+   ],
+   "counted_stamp": "04/29/2026 01:33:37 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA217180",
+   "brand": "Jakafi Xr",
+   "sponsor": "Incyte Corp",
+   "action_date": "2026-05-01",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217180Orig1s000ltr.pdf",
+   "stamps": [
+    "05/01/2026 02:20:12 PM"
+   ],
+   "counted_stamp": "05/01/2026 02:20:12 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219835",
+   "brand": "Veppanu",
+   "sponsor": "Rigel Pharms",
+   "action_date": "2026-05-01",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219835Orig1s000ltr.pdf",
+   "stamps": [
+    "05/01/2026 11:02:53 AM"
+   ],
+   "counted_stamp": "05/01/2026 11:02:53 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220837",
+   "brand": "Evdi",
+   "sponsor": "Apotex",
+   "action_date": "2026-05-01",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220837Orig1s000ltr.pdf",
+   "stamps": [
+    "05/01/2026 11:06:15 AM"
+   ],
+   "counted_stamp": "05/01/2026 11:06:15 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761147",
+   "brand": "Ennumo",
+   "sponsor": "Accord Biopharma Inc.",
+   "action_date": "2026-05-07",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761147Orig1s000ltr.pdf",
+   "stamps": [
+    "05/07/2026 05:45:16 PM"
+   ],
+   "counted_stamp": "05/07/2026 05:45:16 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220711",
+   "brand": "Beqalzi",
+   "sponsor": "Beone Medicines Usa",
+   "action_date": "2026-05-13",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220711Orig1s000ltr.pdf",
+   "stamps": [
+    "05/13/2026 10:14:34 AM"
+   ],
+   "counted_stamp": "05/13/2026 10:14:34 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219622",
+   "brand": "Trimbow",
+   "sponsor": "Chiesi",
+   "action_date": "2026-05-14",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219622Orig1s000ltr.pdf",
+   "stamps": [
+    "05/14/2026 04:31:26 PM"
+   ],
+   "counted_stamp": "05/14/2026 04:31:26 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761452",
+   "brand": "Immgolis",
+   "sponsor": "Accord Biopharma Inc.",
+   "action_date": "2026-05-15",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761452Orig1s000ltr.pdf",
+   "stamps": [
+    "05/15/2026 01:27:42 PM"
+   ],
+   "counted_stamp": "05/15/2026 01:27:42 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219878",
+   "brand": "Baxfendy",
+   "sponsor": "Astrazeneca Ab",
+   "action_date": "2026-05-15",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219878Orig1s000ltr.pdf",
+   "stamps": [
+    "05/15/2026 05:09:23 PM"
+   ],
+   "counted_stamp": "05/15/2026 05:09:23 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761468",
+   "brand": "Hepcludex",
+   "sponsor": "Gilead Sciences Inc",
+   "action_date": "2026-05-22",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761468Orig1s000ltr.pdf",
+   "stamps": [
+    "05/22/2026 11:32:51 AM"
+   ],
+   "counted_stamp": "05/22/2026 11:32:51 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220736",
+   "brand": "Differin Epiduo",
+   "sponsor": "Galderma Labs Lp",
+   "action_date": "2026-05-22",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220736Orig1s000ltr.pdf",
+   "stamps": [
+    "05/22/2026 08:26:11 AM"
+   ],
+   "counted_stamp": "05/22/2026 08:26:11 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761460",
+   "brand": "Decnupaz",
+   "sponsor": "Abbvie Inc",
+   "action_date": "2026-05-27",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761460Orig1s000ltr.pdf",
+   "stamps": [
+    "05/27/2026 12:53:37 PM"
+   ],
+   "counted_stamp": "05/27/2026 12:53:37 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA217379",
+   "brand": "Cavhanza",
+   "sponsor": "Cycle",
+   "action_date": "2026-05-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217379Orig1s000ltr.pdf",
+   "stamps": [
+    "05/29/2026 10:43:51 AM"
+   ],
+   "counted_stamp": "05/29/2026 10:43:51 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220442",
+   "brand": "Xocova",
+   "sponsor": "Shionogi",
+   "action_date": "2026-05-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220442Orig1s000ltr.pdf",
+   "stamps": [
+    "05/29/2026 01:53:28 PM"
+   ],
+   "counted_stamp": "05/29/2026 01:53:28 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220482",
+   "brand": "Cypsedo",
+   "sponsor": "Haisco",
+   "action_date": "2026-05-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220482Orig1s000ltr.pdf",
+   "stamps": [
+    "05/29/2026 03:59:18 PM"
+   ],
+   "counted_stamp": "05/29/2026 03:59:18 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220787",
+   "brand": "Zaynich",
+   "sponsor": "Wockhardt Bio Ag",
+   "action_date": "2026-05-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220787Orig1s000ltr.pdf",
+   "stamps": [
+    "05/29/2026 10:53:49 AM"
+   ],
+   "counted_stamp": "05/29/2026 10:53:49 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761480",
+   "brand": "Ranluspec",
+   "sponsor": "Lupin Limited",
+   "action_date": "2026-06-02",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761480Orig1s000ltr.pdf",
+   "stamps": [
+    "06/02/2026 03:06:57 PM"
+   ],
+   "counted_stamp": "06/02/2026 03:06:57 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA212927",
+   "brand": "Tiocystin",
+   "sponsor": "Casper Pharma Llc",
+   "action_date": "2026-06-02",
+   "letter": "",
+   "stamps": [],
+   "counted_stamp": null,
+   "counted": false,
+   "reason": "no letter: Drugs@FDA gives no approval letter link",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219627",
+   "brand": "Ambelvist",
+   "sponsor": "Bayer Healthcare",
+   "action_date": "2026-06-12",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219627Origs1s000correctedltr.pdf",
+   "stamps": [
+    "09/16/2026 03:25:00 PM"
+   ],
+   "counted_stamp": "09/16/2026 03:25:00 PM",
+   "counted": false,
+   "reason": "corrected letter, signed on a later day: last stamp dated 2026-09-16, after the 2026-06-12 action date",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218754",
+   "brand": "Aprepitant",
+   "sponsor": "Azurity",
+   "action_date": "2026-06-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218754Orig1s000ltr.pdf",
+   "stamps": [
+    "06/16/2026 10:00:17 AM"
+   ],
+   "counted_stamp": "06/16/2026 10:00:17 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA215960",
+   "brand": "Utebzi",
+   "sponsor": "Glaxosmithkline",
+   "action_date": "2026-06-17",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215960Orig1s000ltr.pdf",
+   "stamps": [
+    "06/17/2026 09:20:37 AM"
+   ],
+   "counted_stamp": "06/17/2026 09:20:37 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220436",
+   "brand": "Navitrux",
+   "sponsor": "Avyxa Holdings",
+   "action_date": "2026-06-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220436Orig1s000ltr.pdf",
+   "stamps": [
+    "06/24/2026 12:14:37 PM"
+   ],
+   "counted_stamp": "06/24/2026 12:14:37 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761530",
+   "brand": "Lumvoa",
+   "sponsor": "Viridian Therapeutics Inc",
+   "action_date": "2026-06-26",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761530Orig1s000ltr.pdf",
+   "stamps": [
+    "06/26/2026 02:09:44 PM"
+   ],
+   "counted_stamp": "06/26/2026 02:09:44 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761486",
+   "brand": "Trutakna",
+   "sponsor": "Vera Therapeutics Inc.",
+   "action_date": "2026-07-07",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761486Orig1s000ltr.pdf",
+   "stamps": [
+    "07/07/2026 10:30:35 AM"
+   ],
+   "counted_stamp": "07/07/2026 10:30:35 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761445",
+   "brand": "Sarclisa Escena",
+   "sponsor": "Sanofi-Aventis U.S. Llc",
+   "action_date": "2026-07-09",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761445Orig1s000Correctedltr.pdf",
+   "stamps": [
+    "07/10/2026 02:24:26 PM"
+   ],
+   "counted_stamp": "07/10/2026 02:24:26 PM",
+   "counted": false,
+   "reason": "corrected letter, signed on a later day: last stamp dated 2026-07-10, after the 2026-07-09 action date",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220790",
+   "brand": "Sodium Bicarbonate",
+   "sponsor": "Amneal",
+   "action_date": "2026-07-09",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220790Orig1s000ltr.pdf",
+   "stamps": [
+    "07/09/2026 02:57:58 PM"
+   ],
+   "counted_stamp": "07/09/2026 02:57:58 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218579",
+   "brand": "Zyogreen",
+   "sponsor": "Provepharm Sas",
+   "action_date": "2026-07-10",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218579Orig1s000ltr.pdf",
+   "stamps": [
+    "07/10/2026 01:10:02 PM"
+   ],
+   "counted_stamp": "07/10/2026 01:10:02 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219908",
+   "brand": "Revtorpyk",
+   "sponsor": "Celcuity",
+   "action_date": "2026-07-14",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219908Orig1s000ltr.pdf",
+   "stamps": [
+    "07/14/2026 02:02:37 PM"
+   ],
+   "counted_stamp": "07/14/2026 02:02:37 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220848",
+   "brand": "Lipfendra",
+   "sponsor": "Msd",
+   "action_date": "2026-07-15",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220848Orig1s000ltr.pdf",
+   "stamps": [
+    "07/15/2026 02:02:18 PM"
+   ],
+   "counted_stamp": "07/15/2026 02:02:18 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221805",
+   "brand": "Air",
+   "sponsor": "Noble Gas Solutions Inc.",
+   "action_date": "2026-07-19",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221805Orig1s000MGltr.pdf",
+   "stamps": [],
+   "counted_stamp": null,
+   "counted": false,
+   "reason": "designated medical gas",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220185",
+   "brand": "Jideytro",
+   "sponsor": "Nuvalent",
+   "action_date": "2026-07-22",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220185Orig1s000ltr.pdf",
+   "stamps": [
+    "07/22/2026 11:12:42 AM"
+   ],
+   "counted_stamp": "07/22/2026 11:12:42 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761320",
+   "brand": "Lytenava",
+   "sponsor": "Outlook Therapeutics, Inc.",
+   "action_date": "2026-07-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761320Orig1s000ltr.pdf",
+   "stamps": [
+    "07/24/2026 10:39:16 AM"
+   ],
+   "counted_stamp": "07/24/2026 10:39:16 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761497",
+   "brand": "Garzulys",
+   "sponsor": "Emerge Bioscience Pte. Ltd.",
+   "action_date": "2026-07-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761497Orig1s000ltr.pdf",
+   "stamps": [
+    "07/24/2026 01:09:13 PM"
+   ],
+   "counted_stamp": "07/24/2026 01:09:13 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218145",
+   "brand": "Simtriyo",
+   "sponsor": "Otsuka",
+   "action_date": "2026-07-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218145Orig1s000ltr.pdf",
+   "stamps": [
+    "07/24/2026 04:43:28 PM"
+   ],
+   "counted_stamp": "07/24/2026 04:43:28 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219962",
+   "brand": "Tylenol With Naproxen",
+   "sponsor": "Kenvue Brands",
+   "action_date": "2026-07-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219962Orig1s000ltr.pdf",
+   "stamps": [
+    "07/24/2026 09:08:47 AM"
+   ],
+   "counted_stamp": "07/24/2026 09:08:47 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219990",
+   "brand": "Gwyn Lo",
+   "sponsor": "Viatris Specialty",
+   "action_date": "2026-07-28",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219990Orig1s000ltr.pdf",
+   "stamps": [
+    "07/28/2026 08:45:35 AM"
+   ],
+   "counted_stamp": "07/28/2026 08:45:35 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220381",
+   "brand": "Glycophos",
+   "sponsor": "Fresenius Kabi Usa",
+   "action_date": "2026-07-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220381Orig1s000ltr.pdf",
+   "stamps": [
+    "07/29/2026 11:20:07 AM"
+   ],
+   "counted_stamp": "07/29/2026 11:20:07 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221094",
+   "brand": "Qlonilik",
+   "sponsor": "Cmp Dev Llc",
+   "action_date": "2026-07-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221094Orig1s000ltr.pdf",
+   "stamps": [
+    "07/29/2026 01:01:22 PM"
+   ],
+   "counted_stamp": "07/29/2026 01:01:22 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761376",
+   "brand": "Zimrixby",
+   "sponsor": "Dr Reddys Labs Sa",
+   "action_date": "2026-07-31",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761376Orig1s000ltr.pdf",
+   "stamps": [
+    "07/31/2026 03:07:49 PM"
+   ],
+   "counted_stamp": "07/31/2026 03:07:49 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220860",
+   "brand": "Orzeyful",
+   "sponsor": "Takeda Pharms Usa",
+   "action_date": "2026-08-05",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220860Orig1s000ltr.pdf",
+   "stamps": [
+    "08/05/2026 02:43:00 PM"
+   ],
+   "counted_stamp": "08/05/2026 02:43:00 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221892",
+   "brand": "Nitrous Oxide, Usp",
+   "sponsor": "Linde Gas Equip",
+   "action_date": "2026-08-09",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221892Orig1s000MGltr.pdf",
+   "stamps": [
+    "8/10/2026 01:02:09PM",
+    "8/12/2026 09:02:29AM"
+   ],
+   "counted_stamp": "8/12/2026 09:02:29AM",
+   "counted": false,
+   "reason": "designated medical gas",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220496",
+   "brand": "Tauklarify",
+   "sponsor": "Cerveau Lantheus",
+   "action_date": "2026-08-13",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220496Orig1s000ltr.pdf",
+   "stamps": [
+    "08/13/2026 03:40:22 PM"
+   ],
+   "counted_stamp": "08/13/2026 03:40:22 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221075",
+   "brand": "Zenbexus",
+   "sponsor": "Bristol Myers Squibb",
+   "action_date": "2026-08-13",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221075Orig1s000ltr.pdf",
+   "stamps": [
+    "08/13/2026 02:16:33 PM"
+   ],
+   "counted_stamp": "08/13/2026 02:16:33 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218524",
+   "brand": "Sodium Bicarbonate",
+   "sponsor": "Baxter Hlthcare Corp",
+   "action_date": "2026-08-14",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218524Orig1s000ltr.pdf",
+   "stamps": [
+    "08/14/2026 11:42:59 AM"
+   ],
+   "counted_stamp": "08/14/2026 11:42:59 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761508",
+   "brand": "Pasatru",
+   "sponsor": "Regeneron Pharmaceuticals, Inc",
+   "action_date": "2026-08-19",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761508Orig1s000ltr.pdf",
+   "stamps": [
+    "08/19/2026 11:25:47 AM"
+   ],
+   "counted_stamp": "08/19/2026 11:25:47 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA213225",
+   "brand": "Vobrig",
+   "sponsor": "Sun Pharm",
+   "action_date": "2026-08-26",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213225Orig1s000ltr.pdf",
+   "stamps": [
+    "08/26/2026 03:15:40 PM"
+   ],
+   "counted_stamp": "08/26/2026 03:15:40 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220910",
+   "brand": "Rasonque",
+   "sponsor": "Revolution Medicines",
+   "action_date": "2026-08-26",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220910Orig1s000ltr.pdf",
+   "stamps": [
+    "08/26/2026 09:36:34 AM"
+   ],
+   "counted_stamp": "08/26/2026 09:36:34 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220106",
+   "brand": "Lisraya",
+   "sponsor": "Priovant Therap",
+   "action_date": "2026-08-27",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220106Orig1s000ltr.pdf",
+   "stamps": [
+    "08/27/2026 02:22:37 PM"
+   ],
+   "counted_stamp": "08/27/2026 02:22:37 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221104",
+   "brand": "Bixlenvo",
+   "sponsor": "Gilead Sciences Inc",
+   "action_date": "2026-08-27",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221104Orig1s000ltr.pdf",
+   "stamps": [
+    "08/27/2026 03:01:12 PM"
+   ],
+   "counted_stamp": "08/27/2026 03:01:12 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221443",
+   "brand": "Bixlenvo Sunlenca Starter Pack",
+   "sponsor": "Gilead Sciences Inc",
+   "action_date": "2026-08-27",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221443Orig1s000correctedltr.pdf",
+   "stamps": [
+    "08/28/2026 05:33:16 PM"
+   ],
+   "counted_stamp": "08/28/2026 05:33:16 PM",
+   "counted": false,
+   "reason": "corrected letter, signed on a later day: last stamp dated 2026-08-28, after the 2026-08-27 action date",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220605",
+   "brand": "Mimrylo",
+   "sponsor": "Takeda Pharms Am",
+   "action_date": "2026-08-28",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220605Orig1s000ltr.pdf",
+   "stamps": [
+    "08/28/2026 05:03:28 PM"
+   ],
+   "counted_stamp": "08/28/2026 05:03:28 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220210",
+   "brand": "Zanvastro",
+   "sponsor": "Ionis Pharms Inc",
+   "action_date": "2026-09-03",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220210Orig1s000ltr.pdf",
+   "stamps": [
+    "09/03/2026 03:00:18 PM"
+   ],
+   "counted_stamp": "09/03/2026 03:00:18 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220613",
+   "brand": "Omcazio",
+   "sponsor": "Handa Oncol",
+   "action_date": "2026-09-03",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220613Orig1s000ltr.pdf",
+   "stamps": [
+    "09/03/2026 02:34:02 PM"
+   ],
+   "counted_stamp": "09/03/2026 02:34:02 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220359",
+   "brand": "Etcamah",
+   "sponsor": "Astrazeneca",
+   "action_date": "2026-09-04",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220359Orig1s000ltr.pdf",
+   "stamps": [
+    "09/04/2026 03:01:58 PM"
+   ],
+   "counted_stamp": "09/04/2026 03:01:58 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761463",
+   "brand": "Isembyld",
+   "sponsor": "Scholar Rock Inc",
+   "action_date": "2026-09-11",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761463Orig1s000ltr.pdf",
+   "stamps": [
+    "09/11/2026 04:42:12 PM"
+   ],
+   "counted_stamp": "09/11/2026 04:42:12 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218592",
+   "brand": "Pixclara",
+   "sponsor": "Telix",
+   "action_date": "2026-09-11",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218592Orig1s000ltr.pdf",
+   "stamps": [
+    "09/11/2026 04:52:29 PM"
+   ],
+   "counted_stamp": "09/11/2026 04:52:29 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218525",
+   "brand": "Bexlutry",
+   "sponsor": "Curium",
+   "action_date": "2026-09-14",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218525Orig1s000ltr.pdf",
+   "stamps": [
+    "09/14/2026 01:04:02 PM"
+   ],
+   "counted_stamp": "09/14/2026 01:04:02 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761497",
+   "brand": "Garzulys",
+   "sponsor": "Emerge Bioscience Pte. Ltd.",
+   "action_date": "2026-09-15",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761497Orig2s000ltr.pdf",
+   "stamps": [
+    "09/15/2026 01:31:35 PM"
+   ],
+   "counted_stamp": "09/15/2026 01:31:35 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA222000",
+   "brand": "Carbon Dioxide, Usp",
+   "sponsor": "Agl Welding Supply Co Inc Dba Agl Gas Technologies",
+   "action_date": "2026-09-22",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/222000Orig1s000MGltr.pdf",
+   "stamps": [
+    "9/22/2026 02:47:34PM",
+    "9/24/2026 09:48:27AM"
+   ],
+   "counted_stamp": "9/24/2026 09:48:27AM",
+   "counted": false,
+   "reason": "designated medical gas",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761408",
+   "brand": "Onswik Kwikpen",
+   "sponsor": "Eli Lilly And Co",
+   "action_date": "2026-09-23",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761408Orig1s000ltr.pdf",
+   "stamps": [
+    "09/23/2026 04:45:40 PM"
+   ],
+   "counted_stamp": "09/23/2026 04:45:40 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220425",
+   "brand": "Lyrfigtu",
+   "sponsor": "Elevar",
+   "action_date": "2026-09-23",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220425Orig1s000ltr.pdf",
+   "stamps": [
+    "09/23/2026 01:10:21 PM"
+   ],
+   "counted_stamp": "09/23/2026 01:10:21 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761481",
+   "brand": "Degevma",
+   "sponsor": "Teva Pharmaceuticals, Inc.",
+   "action_date": "2026-09-25",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761481Orig1s000ltr.pdf",
+   "stamps": [
+    "09/25/2026 01:04:09 PM"
+   ],
+   "counted_stamp": "09/25/2026 01:04:09 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218379",
+   "brand": "Zueino",
+   "sponsor": "Adventapharma",
+   "action_date": "2026-09-25",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218379Orig1s000ltr.pdf",
+   "stamps": [
+    "09/25/2026 03:10:43 PM"
+   ],
+   "counted_stamp": "09/25/2026 03:10:43 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220415",
+   "brand": "Juvmo",
+   "sponsor": "Abbvie",
+   "action_date": "2026-09-25",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220415Orig1s000ltr.pdf",
+   "stamps": [
+    "09/25/2026 01:34:12 PM"
+   ],
+   "counted_stamp": "09/25/2026 01:34:12 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221109",
+   "brand": "Lamlique",
+   "sponsor": "Azurity",
+   "action_date": "2026-09-25",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221109Orig1s000ltr.pdf",
+   "stamps": [
+    "09/25/2026 02:01:19 PM"
+   ],
+   "counted_stamp": "09/25/2026 02:01:19 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221198",
+   "brand": "Atebrioz",
+   "sponsor": "Mirum",
+   "action_date": "2026-09-25",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221198Orig1s000ltr.pdf",
+   "stamps": [
+    "09/25/2026 01:25:49 PM"
+   ],
+   "counted_stamp": "09/25/2026 01:25:49 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220963",
+   "brand": "Emcitate",
+   "sponsor": "Rare Thyroid",
+   "action_date": "2026-09-28",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220963Orig1s000ltr.pdf",
+   "stamps": [
+    "09/28/2026 04:00:17 PM"
+   ],
+   "counted_stamp": "09/28/2026 04:00:17 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219617",
+   "brand": "Trabectedin",
+   "sponsor": "Ever",
+   "action_date": "2026-10-01",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219617Orig1s000ltr.pdf",
+   "stamps": [
+    "10/01/2026 07:30:02 AM"
+   ],
+   "counted_stamp": "10/01/2026 07:30:02 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219007",
+   "brand": "Weltruza",
+   "sponsor": "Teva",
+   "action_date": "2026-10-08",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219007Orig1s000ltr.pdf",
+   "stamps": [
+    "10/08/2026 04:50:55 PM"
+   ],
+   "counted_stamp": "10/08/2026 04:50:55 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220290",
+   "brand": "Breztri Aerosphere",
+   "sponsor": "Astrazeneca Ab",
+   "action_date": "2026-10-08",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220290Orig1s000_CorrectedLtr.pdf",
+   "stamps": [
+    "10/20/2026 04:20:34 PM"
+   ],
+   "counted_stamp": "10/20/2026 04:20:34 PM",
+   "counted": false,
+   "reason": "corrected letter, signed on a later day: last stamp dated 2026-10-20, after the 2026-10-08 action date",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220583",
+   "brand": "Isovue Readi",
+   "sponsor": "Bracco",
+   "action_date": "2026-10-09",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220583Orig1s000ltr.pdf",
+   "stamps": [
+    "10/09/2026 11:00:18 AM"
+   ],
+   "counted_stamp": "10/09/2026 11:00:18 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221154",
+   "brand": "Hovilpri",
+   "sponsor": "Aicuris Anti-Infect",
+   "action_date": "2026-10-09",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221154Orig1s000ltr.pdf",
+   "stamps": [
+    "10/09/2026 10:52:19 AM"
+   ],
+   "counted_stamp": "10/09/2026 10:52:19 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221183",
+   "brand": "Evoxac",
+   "sponsor": "Cosette",
+   "action_date": "2026-10-15",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221183Orig1s000ltr.pdf",
+   "stamps": [
+    "10/15/2026 05:52:31 PM"
+   ],
+   "counted_stamp": "10/15/2026 05:52:31 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220341",
+   "brand": "Brytly",
+   "sponsor": "Alcon Labs Inc",
+   "action_date": "2026-10-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220341Orig1s000ltr.pdf",
+   "stamps": [
+    "10/16/2026 07:42:51 AM"
+   ],
+   "counted_stamp": "10/16/2026 07:42:51 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221033",
+   "brand": "Yulzety",
+   "sponsor": "Rosemont Pharms",
+   "action_date": "2026-10-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221033Orig1s000ltr.pdf",
+   "stamps": [
+    "10/16/2026 07:05:13 PM"
+   ],
+   "counted_stamp": "10/16/2026 07:05:13 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219455",
+   "brand": "Cienby",
+   "sponsor": "Fresenius Medcl Care",
+   "action_date": "2026-10-19",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219455Orig1s000ltr.pdf",
+   "stamps": [
+    "10/19/2026 06:09:32 PM"
+   ],
+   "counted_stamp": "10/19/2026 06:09:32 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219456",
+   "brand": "Calrezdy",
+   "sponsor": "Fresenius Medcl Care",
+   "action_date": "2026-10-19",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219456Orig1s000ltr.pdf",
+   "stamps": [
+    "10/19/2026 06:10:24 PM"
+   ],
+   "counted_stamp": "10/19/2026 06:10:24 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221276",
+   "brand": "Hibsago",
+   "sponsor": "Glaxosmithkline",
+   "action_date": "2026-10-20",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221276Orig1s000Ltr.pdf",
+   "stamps": [
+    "10/20/2026 02:49:52 PM"
+   ],
+   "counted_stamp": "10/20/2026 02:49:52 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761298",
+   "brand": "Pavblu",
+   "sponsor": "Amgen Inc",
+   "action_date": "2026-10-22",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761298Orig2s000ltr.pdf",
+   "stamps": [
+    "10/22/2026 09:20:44 AM"
+   ],
+   "counted_stamp": "10/22/2026 09:20:44 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761378",
+   "brand": "Ahzantive",
+   "sponsor": "Formycon Ag",
+   "action_date": "2026-10-22",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761378Orig2s000ltr.pdf",
+   "stamps": [
+    "10/22/2026 10:42:26 AM"
+   ],
+   "counted_stamp": "10/22/2026 10:42:26 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761382",
+   "brand": "Enzeevu",
+   "sponsor": "Sandoz Inc",
+   "action_date": "2026-10-22",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761382Orig2s000ltr.pdf",
+   "stamps": [
+    "10/22/2026 09:18:25 AM"
+   ],
+   "counted_stamp": "10/22/2026 09:18:25 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761187",
+   "brand": "Lucamzi",
+   "sponsor": "Xbrane Biopharma Ab",
+   "action_date": "2026-10-27",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761187Orig1s000correctedltr.pdf",
+   "stamps": [
+    "11/18/2026 01:48:19 PM"
+   ],
+   "counted_stamp": "11/18/2026 01:48:19 PM",
+   "counted": false,
+   "reason": "corrected letter, signed on a later day: last stamp dated 2026-11-18, after the 2026-10-27 action date",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220748",
+   "brand": "Axycis",
+   "sponsor": "Avyxa Holdings",
+   "action_date": "2026-10-29",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220748Orig1s000ltr.pdf",
+   "stamps": [
+    "10/29/2026 10:15:05 AM"
+   ],
+   "counted_stamp": "10/29/2026 10:15:05 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219457",
+   "brand": "Multibic 2 Mmol/L Potassium",
+   "sponsor": "Fresenius Medcl Care",
+   "action_date": "2026-11-09",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219457Orig1s000ltr.pdf",
+   "stamps": [
+    "11/09/2026 04:41:50 PM"
+   ],
+   "counted_stamp": "11/09/2026 04:41:50 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221093",
+   "brand": "Oxderys",
+   "sponsor": "Avyxa Holdings",
+   "action_date": "2026-11-09",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221093Orig1s000ltr.pdf",
+   "stamps": [
+    "11/09/2026 10:05:38 AM"
+   ],
+   "counted_stamp": "11/09/2026 10:05:38 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221291",
+   "brand": "Sunharbo",
+   "sponsor": "Bayer Healthcare",
+   "action_date": "2026-11-09",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221291Orig1s000ltr.pdf",
+   "stamps": [
+    "11/09/2026 04:50:26 PM"
+   ],
+   "counted_stamp": "11/09/2026 04:50:26 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220414",
+   "brand": "Pimjetmi",
+   "sponsor": "Emd Serono Inc",
+   "action_date": "2026-11-10",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220414Orig1s000ltr.pdf",
+   "stamps": [
+    "11/10/2026 12:06:16 PM"
+   ],
+   "counted_stamp": "11/10/2026 12:06:16 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761501",
+   "brand": "Pebrilzo",
+   "sponsor": "Biocon Biologics Inc",
+   "action_date": "2026-11-12",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761501Orig1s000correctedltr.pdf",
+   "stamps": [
+    "11/18/2026 03:24:11 PM"
+   ],
+   "counted_stamp": "11/18/2026 03:24:11 PM",
+   "counted": false,
+   "reason": "corrected letter, signed on a later day: last stamp dated 2026-11-18, after the 2026-11-12 action date",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761488",
+   "brand": "Klygefa",
+   "sponsor": "Alexion Pharm",
+   "action_date": "2026-11-13",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761488Orig1s000ltr.pdf",
+   "stamps": [
+    "11/13/2026 01:50:53 PM"
+   ],
+   "counted_stamp": "11/13/2026 01:50:53 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA215783",
+   "brand": "Phenylephrine Hydrochloride In 0.9% Sodium Chloride",
+   "sponsor": "Inforlife",
+   "action_date": "2026-11-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215783Orig1s000ltr.pdf",
+   "stamps": [
+    "11/16/2026 03:42:14 PM"
+   ],
+   "counted_stamp": "11/16/2026 03:42:14 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220791",
+   "brand": "Wilserdly",
+   "sponsor": "Genentech Inc",
+   "action_date": "2026-11-16",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220791Orig1s000ltr.pdf",
+   "stamps": [
+    "11/16/2026 02:18:35 PM"
+   ],
+   "counted_stamp": "11/16/2026 02:18:35 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220936",
+   "brand": "Nelkarmi",
+   "sponsor": "Nuvalent",
+   "action_date": "2026-11-17",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220936Orig1s000ltr.pdf",
+   "stamps": [
+    "11/17/2026 12:02:05 PM"
+   ],
+   "counted_stamp": "11/17/2026 12:02:05 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220996",
+   "brand": "Lembaz",
+   "sponsor": "Mandos",
+   "action_date": "2026-11-17",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220996Orig1s000ltr.pdf",
+   "stamps": [
+    "11/17/2026 01:01:29 PM"
+   ],
+   "counted_stamp": "11/17/2026 01:01:29 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA217062",
+   "brand": "Aususvar",
+   "sponsor": "Auson",
+   "action_date": "2026-11-18",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217062Orig1s000ltr.pdf",
+   "stamps": [
+    "11/18/2026 12:14:19 PM"
+   ],
+   "counted_stamp": "11/18/2026 12:14:19 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221144",
+   "brand": "Infilbray",
+   "sponsor": "Genzyme Sanofi",
+   "action_date": "2026-11-18",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221144Orig1s000ltr.pdf",
+   "stamps": [
+    "11/18/2026 11:03:57 AM"
+   ],
+   "counted_stamp": "11/18/2026 11:03:57 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221251",
+   "brand": "Livsayis",
+   "sponsor": "Regeneron",
+   "action_date": "2026-11-18",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221251Orig1s000ltr.pdf",
+   "stamps": [
+    "11/18/2026 05:04:32 PM"
+   ],
+   "counted_stamp": "11/18/2026 05:04:32 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221313",
+   "brand": "Dalbavancin Hydrochloride",
+   "sponsor": "Lupin",
+   "action_date": "2026-11-18",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221313Orig1s000ltr.pdf",
+   "stamps": [
+    "11/18/2026 03:12:20 PM"
+   ],
+   "counted_stamp": "11/18/2026 03:12:20 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220905",
+   "brand": "Welgemda",
+   "sponsor": "Ml Bio",
+   "action_date": "2026-11-23",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220905Orig1s000ltr.pdf",
+   "stamps": [
+    "11/23/2026 12:30:32 PM"
+   ],
+   "counted_stamp": "11/23/2026 12:30:32 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221325",
+   "brand": "Wilserdly",
+   "sponsor": "Genentech Inc",
+   "action_date": "2026-11-23",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221325Orig1s000ltr.pdf",
+   "stamps": [
+    "11/23/2026 10:10:52 AM"
+   ],
+   "counted_stamp": "11/23/2026 10:10:52 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220740",
+   "brand": "Bacfenssi",
+   "sponsor": "Polypid",
+   "action_date": "2026-11-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220740Orig1s000ltr.pdf",
+   "stamps": [],
+   "counted_stamp": null,
+   "counted": false,
+   "reason": "no stamp: the letter text shows no e-signature stamp",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221283",
+   "brand": "Ekitna",
+   "sponsor": "Cogent",
+   "action_date": "2026-11-24",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221283Orig1s000ltr.pdf",
+   "stamps": [
+    "11/24/2026 08:32:29 AM"
+   ],
+   "counted_stamp": "11/24/2026 08:32:29 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA208297",
+   "brand": "Pemetrexed",
+   "sponsor": "Dr Reddys",
+   "action_date": "2026-11-30",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208297Orig1s000ltr.pdf",
+   "stamps": [
+    "11/30/2026 01:31:40 PM"
+   ],
+   "counted_stamp": "11/30/2026 01:31:40 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761377",
+   "brand": "Eydenzelt",
+   "sponsor": "Celltrion Inc",
+   "action_date": "2026-12-03",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761377Orig2s000ltr.pdf",
+   "stamps": [
+    "12/03/2026 04:25:29 PM"
+   ],
+   "counted_stamp": "12/03/2026 04:25:29 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761435",
+   "brand": "Jyelei",
+   "sponsor": "Alvotech Usa Inc",
+   "action_date": "2026-12-03",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761435Orig1s000ltr.pdf",
+   "stamps": [
+    "12/03/2026 11:55:01 AM"
+   ],
+   "counted_stamp": "12/03/2026 11:55:01 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA219758",
+   "brand": "Velexbru",
+   "sponsor": "Deciphera Pharms",
+   "action_date": "2026-12-03",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219758Orig1s000ltr.pdf",
+   "stamps": [
+    "12/03/2026 09:45:29 AM"
+   ],
+   "counted_stamp": "12/03/2026 09:45:29 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761461",
+   "brand": "Gomosdi Vici",
+   "sponsor": "Alvotech Usa Inc",
+   "action_date": "2026-12-04",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761461Orig1s000ltr.pdf",
+   "stamps": [
+    "12/04/2026 08:41:37 AM"
+   ],
+   "counted_stamp": "12/04/2026 08:41:37 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761462",
+   "brand": "Gomosdi",
+   "sponsor": "Alvotech Usa Inc",
+   "action_date": "2026-12-04",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761462Orig1s000ltr.pdf",
+   "stamps": [
+    "12/04/2026 08:41:21 AM"
+   ],
+   "counted_stamp": "12/04/2026 08:41:21 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761471",
+   "brand": "Sybdensi",
+   "sponsor": "Dr Reddys Labs Sa",
+   "action_date": "2026-12-04",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf",
+   "stamps": [
+    "12/04/2026 10:40:23 AM",
+    "12/04/2026 11:00:53 AM"
+   ],
+   "counted_stamp": "12/04/2026 11:00:53 AM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221259",
+   "brand": "Arayhu",
+   "sponsor": "Rosemont Pharms",
+   "action_date": "2026-12-04",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221259Orig1s000ltr.pdf",
+   "stamps": [
+    "12/04/2026 03:09:01 PM"
+   ],
+   "counted_stamp": "12/04/2026 03:09:01 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218679",
+   "brand": "Kindosys",
+   "sponsor": "Saol International Development Limited",
+   "action_date": "2026-12-11",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218679Orig1s001ltr.pdf",
+   "stamps": [],
+   "counted_stamp": null,
+   "counted": false,
+   "reason": "not read: the letter PDF could not be fetched",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761479",
+   "brand": "Khondaya",
+   "sponsor": "Novartis Pharms Corp",
+   "action_date": "2026-12-14",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761479Orig1s000ltr.pdf",
+   "stamps": [
+    "12/15/2026 01:01:36 PM"
+   ],
+   "counted_stamp": "12/15/2026 01:01:36 PM",
+   "counted": false,
+   "reason": "signed on a later day: last stamp dated 2026-12-15, after the 2026-12-14 action date",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "BLA761518",
+   "brand": "Nylaspeg",
+   "sponsor": "Qilu Pharmaceutical Co., Ltd.",
+   "action_date": "2026-12-15",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761518Orig1s000ltr.pdf",
+   "stamps": [
+    "12/15/2026 02:06:08 PM"
+   ],
+   "counted_stamp": "12/15/2026 02:06:08 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA220573",
+   "brand": "Glemway",
+   "sponsor": "Novo Nordisk Inc",
+   "action_date": "2026-12-17",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220573Orig1s000ltr.pdf",
+   "stamps": [
+    "12/17/2026 03:53:53 PM"
+   ],
+   "counted_stamp": "12/17/2026 03:53:53 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA218328",
+   "brand": "",
+   "sponsor": "Seasons Biotechnology (Taizhou) Co Ltd",
+   "action_date": "2026-12-18",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218328Orig1s000ltr.pdf",
+   "stamps": [
+    "12/18/2026 12:58:33 PM"
+   ],
+   "counted_stamp": "12/18/2026 12:58:33 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221027",
+   "brand": "Lohypto",
+   "sponsor": "Mineralys Therapeutics Inc",
+   "action_date": "2026-12-18",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221027Orig1s000ltr.pdf",
+   "stamps": [
+    "12/18/2026 04:40:17 PM"
+   ],
+   "counted_stamp": "12/18/2026 04:40:17 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  },
+  {
+   "app": "NDA221328",
+   "brand": "Cabozantinib",
+   "sponsor": "Almatica",
+   "action_date": "2026-12-21",
+   "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221328Orig1s000ltr.pdf",
+   "stamps": [
+    "12/21/2026 02:31:20 PM"
+   ],
+   "counted_stamp": "12/21/2026 02:31:20 PM",
+   "counted": true,
+   "reason": "",
+   "read_on": "2026-12-30",
+   "how": "FDA letter PDF read on accessdata.fda.gov"
+  }
+ ]
+}
