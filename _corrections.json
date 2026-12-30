@@ -3591,6 +3591,13 @@
    "was": "Kazia's paxalisib HR+/HER2- breast cancer expansion readout was listed for 2028, from Kazia's September 1, 2026 release (“a full readout anticipated in 2028”).",
    "now": "Kazia's newer release of November 19, 2026 (Form 6-K) says the HR+/HER2- data readout is “expected 1H 2028”. The row now shows the first half of 2028 and quotes it.",
    "source": "https://www.sec.gov/Archives/edgar/data/1075880/000119312526467777/d883129dex991.htm"
+  },
+  {
+   "date": "2026-12-30",
+   "page": "/earnings/ALC",
+   "was": "The ALC earnings page named the company \"Alcon INC\".",
+   "now": "It names the company Alcon Inc., as Alcon names itself in its SEC annual report.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1167379/000116737926000014/alc-20251231.htm"
   }
  ],
  "legacy": [

@@ -1625,7 +1625,8 @@
   "NVS": "Novartis AG",
   "TAK": "Takeda Pharmaceutical Company Limited",
   "OTSKY": "Otsuka Holdings Co., Ltd.",
-  "LLY": "Eli Lilly and Company"
+  "LLY": "Eli Lilly and Company",
+  "ALC": "Alcon Inc."
  },
  "shown_tickers": {
   "GLPG": "LKFT",
