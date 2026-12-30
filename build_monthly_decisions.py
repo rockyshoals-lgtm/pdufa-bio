@@ -90,20 +90,23 @@ def ev_sentence(r, decided=False):
         when = ""
         if re.match(r"^\d{4}-\d{2}-\d{2}$", dcd):
             dd = dt.date.fromisoformat(dcd)
-            when = f"On {MONTHS[dd.month]} {dd.day}"
+            # 2026-12-30 (year-end audit): January 2027's page read "Ahead of its January 4 goal date, on September 16,
+            # the FDA approved ..." for a 2026 decision. A decision day in another year than the goal carries its year.
+            ddt = f"{MONTHS[dd.month]} {dd.day}" + (f", {dd.year}" if dd.year != day.year else "")
+            when = f"On {ddt}"
             if (r.get("_d") or {}).get("decision_date_unsourced"):
                 # Audit 09-20 P0-A: an announcement day is not an FDA action day.
-                when = (f"As announced by the sponsor on {MONTHS[dd.month]} {dd.day} (the filing "
+                when = (f"As announced by the sponsor on {ddt} (the filing "
                         f"does not state the day the agency acted)")
             elif coarse:
-                when = (f"On {MONTHS[dd.month]} {dd.day}, within the window the sponsor had "
+                when = (f"On {ddt}, within the window the sponsor had "
                         f"given ({win}; no goal day was published)")
             # OBS-1: a row counted in this month by its GOAL date may have been decided in
             # an earlier month, which is the normal case (the FDA is not obliged to use its
             # full clock). Say why it is here rather than leaving two dates unexplained.
             elif d and dcd < d:
                 when = (f"Ahead of its {MONTHS[day.month]} {day.day} goal date, on "
-                        f"{MONTHS[dd.month]} {dd.day}")
+                        f"{ddt}")
         else:
             when = (f"Within the window the sponsor gave ({win})" if coarse
                     else f"By its {MONTHS[day.month]} {day.day} goal date")

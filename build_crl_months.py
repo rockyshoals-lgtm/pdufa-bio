@@ -626,7 +626,8 @@ def year_page(y, months_here, by, ours, alld, upd, years, annm=None, tracking=Tr
     trk = [o for k in keys for o in ours.get(k, [])]
     ndec = sum(alld.get(k, 0) for k in keys)
     last = MON[months_here[-1] - 1].capitalize()
-    span = f"January to {last} {y}" if months_here[-1] != 12 else f"{y}"
+    # 2026-12-30 (year-end audit): in January this read "dated January to January 2027"
+    span = (f"{y}" if months_here[-1] == 12 else f"{last} {y}" if months_here[-1] == 1 else f"January to {last} {y}")
     annm = annm or {}
     ann = [r for k in keys for r in annm.get(k, [])]
     first = (f"The FDA's public release of complete response letters holds {len(letters)} letter"
