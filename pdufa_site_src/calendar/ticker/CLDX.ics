@@ -31,23 +31,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:readout_cldx_2026-10-15@pdufa.bio
-DTSTAMP:20261112T175336Z
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260901
-SUMMARY:~CLDX Readout: Barzolvolimab (results released Sep 22\, 2026)
-DESCRIPTION:Company guidance or FDA action window is known to the month onl
- y\; this entry spans the whole month rather than claiming a day. Area: Imm
- unology. Status: Results released Sep 22\, 2026. Results source: https://w
- ww.globenewswire.com/news-release/2026/09/22/3366115/24180/en/celldex-anno
- unces-positive-results-from-phase-3-embarq-csu1-and-embarq-csu2-studies-of
- -barzolvolimab-which-met-primary-and-all-key-secondary-endpoints.html Prim
- ary source: https://clinicaltrials.gov/study/NCT06455202 Source: pdufa.bio
- . Informational only\, not investment advice.
-URL:https://www.pdufa.bio/ticker/CLDX
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:readout_cldx_2026-12-31@pdufa.bio
 DTSTAMP:20261125T204023Z
 DTSTART;VALUE=DATE:20261119

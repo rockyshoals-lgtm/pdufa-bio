@@ -585,28 +585,52 @@
    "sig": "f5cc5a5e4d28c2ac"
   },
   "pdufa_mrk_2027-03-22": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-30",
    "verdict": "CONFIRMED",
-   "source": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
-   "by": "manual",
-   "note": "Merck's Dec 22, 2026 release (intismeran BLA, PDUFA Jun 28, 2027) read in full: it names no other Merck application or FDA date, so this row's goal date stands as sourced",
-   "sig": "3f197e2957b0a4ad"
+   "source": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "466ce1ce4f6e101a",
+   "prior": {
+    "checked": "2026-12-22",
+    "verdict": "CONFIRMED",
+    "source": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+    "by": "manual",
+    "note": "Merck's Dec 22, 2026 release (intismeran BLA, PDUFA Jun 28, 2027) read in full: it names no other Merck application or FDA date, so this row's goal date stands as sourced",
+    "sig": "3f197e2957b0a4ad"
+   }
   },
   "pdufa_mrk_2027-04-22": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-30",
    "verdict": "CONFIRMED",
-   "source": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
-   "by": "manual",
-   "note": "Merck's Dec 22, 2026 release (intismeran BLA, PDUFA Jun 28, 2027) read in full: it names no other Merck application or FDA date, so this row's goal date stands as sourced",
-   "sig": "eb7f1849ee277145"
+   "source": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "b731c686e417a074",
+   "prior": {
+    "checked": "2026-12-22",
+    "verdict": "CONFIRMED",
+    "source": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+    "by": "manual",
+    "note": "Merck's Dec 22, 2026 release (intismeran BLA, PDUFA Jun 28, 2027) read in full: it names no other Merck application or FDA date, so this row's goal date stands as sourced",
+    "sig": "eb7f1849ee277145"
+   }
   },
   "pdufa_mrk_2027-06-15": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-30",
    "verdict": "CONFIRMED",
-   "source": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
-   "by": "manual",
-   "note": "Merck's Dec 22, 2026 release (intismeran BLA, PDUFA Jun 28, 2027) read in full: it names no other Merck application or FDA date, so this row's goal date stands as sourced",
-   "sig": "d60c18b1cd7d9bf9"
+   "source": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "18c4ad5b6dbfb3d7",
+   "prior": {
+    "checked": "2026-12-22",
+    "verdict": "CONFIRMED",
+    "source": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+    "by": "manual",
+    "note": "Merck's Dec 22, 2026 release (intismeran BLA, PDUFA Jun 28, 2027) read in full: it names no other Merck application or FDA date, so this row's goal date stands as sourced",
+    "sig": "d60c18b1cd7d9bf9"
+   }
   },
   "pdufa_gild_2026-12-23": {
    "checked": "2026-12-01",
@@ -4541,12 +4565,12 @@
    }
   },
   "readout_cocp_2026-12-31": {
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/15/3403093/0/en/cocrystal-pharma-provides-business-update-and-reports-third-quarter-2026-financial-results.html",
+   "source": "https://www.sec.gov/Archives/edgar/data/1412486/000149315226056701/form424b5.htm",
    "by": "auto re-check (recheck_upcoming_dates.py)",
    "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
-   "sig": "dffeda5aade4c275",
+   "sig": "2d5679d994e62ac9",
    "prior": {
     "checked": "2026-11-25",
     "verdict": "CONFIRMED",
@@ -5615,36 +5639,68 @@
    }
   },
   "readout_vrtx_2027-12-31": {
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
-   "by": "manual",
-   "note": "Re-opened Dec 23 (ET): Vertex's Q3 2026 release still says it will share results of both suzetrigine DPN Phase 3 studies in mid-2027. Vertex's Dec 21 release is about VX-670 only.",
-   "sig": "a280b90b7a23c067"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "a280b90b7a23c067",
+   "prior": {
+    "checked": "2026-12-23",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
+    "by": "manual",
+    "note": "Re-opened Dec 23 (ET): Vertex's Q3 2026 release still says it will share results of both suzetrigine DPN Phase 3 studies in mid-2027. Vertex's Dec 21 release is about VX-670 only.",
+    "sig": "a280b90b7a23c067"
+   }
   },
   "readout_vrtx_2027-12-31-vx993": {
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
-   "by": "manual",
-   "note": "Re-opened Dec 23 (ET): Vertex's Q3 2026 release still says it will share VX-993 Phase 2 DPN results in mid-2027. Vertex's Dec 21 release is about VX-670 only.",
-   "sig": "29f7bfc083a49844"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "29f7bfc083a49844",
+   "prior": {
+    "checked": "2026-12-23",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
+    "by": "manual",
+    "note": "Re-opened Dec 23 (ET): Vertex's Q3 2026 release still says it will share VX-993 Phase 2 DPN results in mid-2027. Vertex's Dec 21 release is about VX-670 only.",
+    "sig": "29f7bfc083a49844"
+   }
   },
   "readout_vrtx_2027-06-30": {
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
-   "by": "manual",
-   "note": "Re-opened Dec 23 (ET): Vertex's Q3 2026 release still says it will share results from the povetacicept Phase 2 gMG study in the first half of 2027. Vertex's Dec 21 release is about VX-670 only.",
-   "sig": "b1ede4af4ae1f7a5"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "b1ede4af4ae1f7a5",
+   "prior": {
+    "checked": "2026-12-23",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
+    "by": "manual",
+    "note": "Re-opened Dec 23 (ET): Vertex's Q3 2026 release still says it will share results from the povetacicept Phase 2 gMG study in the first half of 2027. Vertex's Dec 21 release is about VX-670 only.",
+    "sig": "b1ede4af4ae1f7a5"
+   }
   },
   "readout_vrtx_2027-12-31-inaxaplin": {
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
-   "by": "manual",
-   "note": "Re-opened Dec 23 (ET): Vertex's Q3 2026 release still says it will share data from the AMPLITUDE interim analysis in early 2027. Vertex's Dec 21 release is about VX-670 only.",
-   "sig": "7ca21d8bad54904e"
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "7ca21d8bad54904e",
+   "prior": {
+    "checked": "2026-12-23",
+    "verdict": "CONFIRMED",
+    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm",
+    "by": "manual",
+    "note": "Re-opened Dec 23 (ET): Vertex's Q3 2026 release still says it will share data from the AMPLITUDE interim analysis in early 2027. Vertex's Dec 21 release is about VX-670 only.",
+    "sig": "7ca21d8bad54904e"
+   }
   },
   "readout_vrtx_2026-12-31": {
    "checked": "2026-12-30",
@@ -11934,12 +11990,20 @@
    "sig": "561ca98dcfe5076a"
   },
   "pdufa_mrk_2027-07-18": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-30",
    "verdict": "CONFIRMED",
-   "source": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
-   "by": "manual",
-   "note": "Merck's Dec 22, 2026 release (intismeran BLA, PDUFA Jun 28, 2027) read in full: it names no other Merck application or FDA date, so this row's goal date stands as sourced",
-   "sig": "157b175a341929e5"
+   "source": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/",
+   "by": "auto re-check (recheck_upcoming_dates.py)",
+   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "sig": "23b7184d9468bd68",
+   "prior": {
+    "checked": "2026-12-22",
+    "verdict": "CONFIRMED",
+    "source": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+    "by": "manual",
+    "note": "Merck's Dec 22, 2026 release (intismeran BLA, PDUFA Jun 28, 2027) read in full: it names no other Merck application or FDA date, so this row's goal date stands as sourced",
+    "sig": "157b175a341929e5"
+   }
   },
   "readout_vtrs_2026-10-15": {
    "checked": "2026-12-24",
@@ -12663,487 +12727,12 @@
   }
  },
  "sweep": {
-  "last": "2026-12-24",
-  "read": 257,
-  "left": 236,
-  "confirmed": 101,
-  "for_a_person": 79,
-  "held": [
-   {
-    "id": "pdufa_argx_2027-02-28",
-    "t": "ARGX",
-    "d": "2027-02-28",
-    "why": "4 newer document(s) name this drug; one of 2026-12-02 may record an action or a moved date: \"across multiple severe autoimmune indications. Empasiprubart has been designed for a prolonged half-life an"
-   },
-   {
-    "id": "pdufa_srpt_2027-02-28",
-    "t": "SRPT",
-    "d": "2027-02-28",
-    "why": "4 newer document(s) name this drug; one of 2026-11-05 may record an action or a moved date: \"DMD) in patients who have a confirmed mutation of the DMD gene that is amenable to exon 45 skipping. This i"
-   },
-   {
-    "id": "pdufa_aqst_2027-03-23",
-    "t": "AQST",
-    "d": "2027-03-23",
-    "why": "7 newer document(s) name this drug; one of 2026-12-23 may record an action or a moved date: \"tment indications; the timing and outcome of FDA review of Libervant® (diazepam) buccal film, including pot"
-   },
-   {
-    "id": "pdufa_atra_2027-03-31",
-    "t": "ATRA",
-    "d": "2027-03-31",
-    "why": "2 newer document(s) name this drug; one of 2026-11-10 may record an action or a moved date: \"strategic flexibility.” Tabelecleucel (tab-cel ® or EBVALLO™) for Post-Transplant Lymphoproliferative Disea"
-   },
-   {
-    "id": "pdufa_bhvn_2027-03-31",
-    "t": "BHVN",
-    "d": "2027-03-31",
-    "why": "4 newer document(s) name this drug; one of 2026-10-29 may record an action or a moved date: \"on (FDA) accepted new drug application resubmission for Vyglxia (troriluzole) in spinocerebeller ataxia (SC"
-   },
-   {
-    "id": "readout_olma_2026-06-15",
-    "t": "OLMA",
-    "d": "2027-03-31",
-    "why": "3 newer document(s) name this drug; one of 2026-11-10 may record an action or a moved date: \"uture product candidates the Company may develop will require extensive nonclinical and clinical testing an"
-   },
-   {
-    "id": "pdufa_orgo_2027-04-24",
-    "t": "ORGO",
-    "d": "2027-04-24",
-    "why": "2 newer document(s) name this drug; one of 2026-08-06 may record an action or a moved date: \"out its Smithfield, Rhode Island facility on time and on budget; (11) whether the Company is able to obtain"
-   },
-   {
-    "id": "pdufa_clnn_2027-06-09",
-    "t": "CLNN",
-    "d": "2027-06-09",
-    "why": "4 newer document(s) name this drug; one of 2026-12-22 may record an action or a moved date: \"99.1 FDA ACCEPTS CLENE’S NEW DRUG APPLICATION FOR CNM-AU8 IN ALS AND GRANTS PRIORITY REVIEW ● FDA assigns J"
-   },
-   {
-    "id": "pdufa_kytx_2027-06-15",
-    "t": "KYTX",
-    "d": "2027-06-15",
-    "why": "2 newer document(s) name this drug; one of 2026-12-15 may record an action or a moved date: \"ibit 99.1 Kyverna Therapeutics Announces FDA Acceptance and Priority Review of BLA for Miv-cel in Stiff Per"
-   },
-   {
-    "id": "pdufa_uthr_2027-06-24",
-    "t": "UTHR",
-    "d": "2027-06-24",
-    "why": "1 newer document(s) name this drug; one of 2026-11-04 may record an action or a moved date: \"million paid on January 24, 2019; (2) a one-time milestone payment of $ 250.0 million for the first, if any"
-   },
-   {
-    "id": "pdufa_celc_2027-06-25",
-    "t": "CELC",
-    "d": "2027-06-25",
-    "why": "source page no longer carries the quoted sentence"
-   },
-   {
-    "id": "pdufa_gsk_2027-07-23",
-    "t": "GSK",
-    "d": "2027-07-23",
-    "why": "1 newer document(s) name this drug; one of 2026-11-30 may record an action or a moved date: \"itive non-small cell lung cancer ● Submission supported by ARROS-1 data showing 94% objective response rate"
-   },
-   {
-    "id": "pdufa_goss_2027-09-17",
-    "t": "GOSS",
-    "d": "2027-09-17",
-    "why": "1 newer document(s) name this drug; one of 2026-11-30 may record an action or a moved date: \"egistrant has elected not to use the extended transition period for complying with any new or revised finan"
-   },
-   {
-    "id": "pdufa_xene_2027-09-17",
-    "t": "XENE",
-    "d": "2027-09-17",
-    "why": "3 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"EX-99.1 2 d155590dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 Xenon Announces Positive Topline Data from Phase 3"
-   },
-   {
-    "id": "pdufa_dbvt_2027-09-29",
-    "t": "DBVT",
-    "d": "2027-09-29",
-    "why": "2 newer document(s) name this drug; one of 2026-11-30 may record an action or a moved date: \"in Children Aged 4 through 7 Years • FDA has assigned a Standard Review timeline with a Prescription Drug U"
-   },
-   {
-    "id": "pdufa_mltx_2027-09-30",
-    "t": "MLTX",
-    "d": "2027-09-30",
-    "why": "2 newer document(s) name this drug; one of 2026-12-15 may record an action or a moved date: \"EX-99.1 2 ea031547201ex99-1.htm PRESS RELEASE, DATED DECEMBER 15, 2026 Exhibit 99.1 MoonLake Announces the "
-   },
-   {
-    "id": "readout_rntx_2027-09-30",
-    "t": "RNTX",
-    "d": "2027-09-30",
-    "why": "1 newer document(s) name this drug; one of 2026-12-22 may record an action or a moved date: \"e Treatment of Idiopathic Pulmonary Fibrosis • Target enrollment completed more than four months ahead of s"
-   },
-   {
-    "id": "pdufa_insm_2027-01-28",
-    "t": "INSM",
-    "d": "2027-01-28",
-    "why": "3 newer document(s) name this drug; one of 2026-11-24 may record an action or a moved date: \", with the indicated patient populations varying by jurisdiction. BRINSUPRI is the first and only approved "
-   },
-   {
-    "id": "pdufa_phar_2027-01-30",
-    "t": "PHAR",
-    "d": "2027-01-30",
-    "why": "1 newer document(s) name this drug; one of 2026-12-02 may record an action or a moved date: \"or the Company, dated November 30, 2026. EXHIBIT INDEX Exhibit No. Description 99.1 Pharming reports positi"
-   },
-   {
-    "id": "pdufa_arqt_2027-02-23",
-    "t": "ARQT",
-    "d": "2027-02-23",
-    "why": "2 newer document(s) name this drug; one of 2026-12-22 may record an action or a moved date: \"s’s submission to the U.S. Food and Drug Administration (“FDA”) of an Abbreviated New Drug Application (“AN"
-   },
-   {
-    "id": "pdufa_apmd_2027-02-28",
-    "t": "APMD",
-    "d": "2027-02-28",
-    "why": "1 newer document(s) name this drug; one of 2026-11-23 may record an action or a moved date: \"greement dated April 8, 2026, and its associated statements of work cover services directed to preparation "
-   },
-   {
-    "id": "readout_anvs_2027-03-31",
-    "t": "ANVS",
-    "d": "2027-03-31",
-    "why": "1 newer document(s) name this drug; one of 2026-11-30 may record an action or a moved date: \"a specific RNA-targeting mechanism of action. By addressing the underlying causes of neurodegeneration, Ann"
-   },
-   {
-    "id": "readout_arqt_2027-03-31",
-    "t": "ARQT",
-    "d": "2027-03-31",
-    "why": "2 newer document(s) name this drug; one of 2026-12-22 may record an action or a moved date: \"s’s submission to the U.S. Food and Drug Administration (“FDA”) of an Abbreviated New Drug Application (“AN"
-   },
-   {
-    "id": "readout_enta_2026-12-31",
-    "t": "ENTA",
-    "d": "2027-03-31",
-    "why": "1 newer document(s) name this drug; one of 2026-11-18 may record an action or a moved date: \"MAD) phase with a 14-day treatment period. We expect to complete dosing in the study by year-end and now pl"
-   },
-   {
-    "id": "readout_enta_2027-03-31",
-    "t": "ENTA",
-    "d": "2027-03-31",
-    "why": "1 newer document(s) name this drug; one of 2026-11-18 may record an action or a moved date: \"need to obtain additional funding to support our operations. A failure to obtain funding when needed could "
-   },
-   {
-    "id": "readout_msle_2026-09-30",
-    "t": "MSLE",
-    "d": "2027-03-31",
-    "why": "2 newer document(s) name this drug; one of 2026-12-15 may record an action or a moved date: \"h may be extended if Satellos achieves the applicable milestones and draws additional tranches. “This finan"
-   },
-   {
-    "id": "readout_mtva_2027-03-31",
-    "t": "MTVA",
-    "d": "2027-03-31",
-    "why": "7 newer document(s) name this drug; one of 2026-12-17 may record an action or a moved date: \"the date of Stockholder Approval. The Series F Warrants have an exercise price of $0.753, will be exercisab"
-   },
-   {
-    "id": "pdufa_inbx_2027-04-14",
-    "t": "INBX",
-    "d": "2027-04-14",
-    "why": "2 newer document(s) name this drug; one of 2026-11-17 may record an action or a moved date: \"the 51 response-evaluable patients, the combination demonstrated an overall response rate (ORR) of 62.7%, c"
-   },
-   {
-    "id": "pdufa_zbio_2027-05-27",
-    "t": "ZBIO",
-    "d": "2027-05-27",
-    "why": "4 newer document(s) name this drug; one of 2026-11-30 may record an action or a moved date: \"ies of ZB022 and ZB014 and reporting data in 2027; the anti cip ated timing or likelihood of regulatory sub"
-   },
-   {
-    "id": "pdufa_urgn_2027-06-14",
-    "t": "URGN",
-    "d": "2027-06-14",
-    "why": "source page no longer carries the quoted sentence"
-   },
-   {
-    "id": "readout_adag_2027-06-30",
-    "t": "ADAG",
-    "d": "2027-06-30",
-    "why": "4 newer document(s) name this drug; one of 2026-12-21 may record an action or a moved date: \"d retaining all non-ADC rights to the antibody. The buyout agreement supersedes the July 2025 agreement, an"
-   },
-   {
-    "id": "readout_chrs_2027-06-30",
-    "t": "CHRS",
-    "d": "2027-06-30",
-    "why": "1 newer document(s) name this drug (newest 2026-12-02, https://www.sec.gov/Archives/edgar/data/1512762/000110465926133632/chrs-ex99d1.htm); a person must read them"
-   },
-   {
-    "id": "readout_ipha_2027-06-30",
-    "t": "IPHA",
-    "d": "2027-06-30",
-    "why": "2 newer document(s) name this drug (newest 2026-11-27, https://www.sec.gov/Archives/edgar/data/1598599/000162828026076033/exhibit991-261126.htm); a person must read them"
-   },
-   {
-    "id": "readout_prok_2027-06-30",
-    "t": "PROK",
-    "d": "2027-06-30",
-    "why": "1 newer document(s) name this drug (newest 2026-12-11, https://www.sec.gov/Archives/edgar/data/1850270/000119312526493840/d16125dex991.htm); a person must read them"
-   },
-   {
-    "id": "readout_tlx_2027-06-30",
-    "t": "TLX",
-    "d": "2027-06-30",
-    "why": "2 newer document(s) name this drug; one of 2026-12-01 may record an action or a moved date: \"X disclosure October 21, 2026. 2. Subject to regulatory approvals. ITM assets subject to close of transacti"
-   },
-   {
-    "id": "readout_aim_2027-09-30",
-    "t": "AIM",
-    "d": "2027-09-30",
-    "why": "1 newer document(s) name this drug; one of 2026-11-18 may record an action or a moved date: \"changes have been made to the proposals to be voted on by the stockholders at the Annual Meeting. Stockhold"
-   },
-   {
-    "id": "readout_asnd_2027-09-30",
-    "t": "ASND",
-    "d": "2027-09-30",
-    "why": "1 newer document(s) name this drug; one of 2026-12-11 may record an action or a moved date: \"lasia in children 2 years of age and older whose epiphyses are not closed. Ascendis plans its first Europea"
-   },
-   {
-    "id": "readout_bioa_2027-12-31",
-    "t": "BIOA",
-    "d": "2027-12-31",
-    "why": "3 newer document(s) name this drug; one of 2026-12-22 may record an action or a moved date: \"EX-99.2 3 bioa-ex99_2.htm EX-99.2 EX-99.2 Exhibit 99.2 BIOAGE BGE-102 QUELL-CV Topline Results December 22,"
-   },
-   {
-    "id": "readout_cort_2027-12-31",
-    "t": "CORT",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-09 may record an action or a moved date: \"corilant, dazucorilant, nenocorilant and our other product candidates; those molecules’ clinical attributes"
-   },
-   {
-    "id": "readout_cort_2027-12-31-nenocorila",
-    "t": "CORT",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-09 may record an action or a moved date: \"corilant, dazucorilant, nenocorilant and our other product candidates; those molecules’ clinical attributes"
-   },
-   {
-    "id": "readout_cort_2027-12-31-relacorila",
-    "t": "CORT",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-09 may record an action or a moved date: \"corilant, dazucorilant, nenocorilant and our other product candidates; those molecules’ clinical attributes"
-   },
-   {
-    "id": "readout_cort_2027-12-31-relacorila-2",
-    "t": "CORT",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-09 may record an action or a moved date: \"corilant, dazucorilant, nenocorilant and our other product candidates; those molecules’ clinical attributes"
-   },
-   {
-    "id": "readout_cort_2027-12-31-relacorila-3",
-    "t": "CORT",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-09 may record an action or a moved date: \"corilant, dazucorilant, nenocorilant and our other product candidates; those molecules’ clinical attributes"
-   },
-   {
-    "id": "readout_cytk_2027-12-31",
-    "t": "CYTK",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-08 may record an action or a moved date: \"non-obstructive hypertrophic cardiomyopathy (“nHCM”) and any other indication for which the Product receive"
-   },
-   {
-    "id": "readout_enta_2027-12-31",
-    "t": "ENTA",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug; one of 2026-11-18 may record an action or a moved date: \"need to obtain additional funding to support our operations. A failure to obtain funding when needed could "
-   },
-   {
-    "id": "readout_eras_2027-06-30-eras0015",
-    "t": "ERAS",
-    "d": "2027-12-31",
-    "why": "2 newer document(s) name this drug; one of 2026-12-14 may record an action or a moved date: \"pment or regulatory review process, and such FTD does not increase the likelihood that ERAS-0015 will recei"
-   },
-   {
-    "id": "readout_eypt_2027-12-31",
-    "t": "EYPT",
-    "d": "2027-12-31",
-    "why": "5 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"iabetic Macular Edema (DME) – Capital resources directed to the ongoing, pivotal Phase 3 trial of DURAVYU™ "
-   },
-   {
-    "id": "readout_inbx_2027-12-31",
-    "t": "INBX",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug (newest 2026-11-17, https://www.sec.gov/Archives/edgar/data/2007919/000200791926000063/exhibit991-pressreleasenov.htm); a person must read them"
-   },
-   {
-    "id": "readout_inbx_2027-12-31-ordastobar",
-    "t": "INBX",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug (newest 2026-11-17, https://www.sec.gov/Archives/edgar/data/2007919/000200791926000063/exhibit991-pressreleasenov.htm); a person must read them"
-   },
-   {
-    "id": "readout_ipsc_2026-12-31",
-    "t": "IPSC",
-    "d": "2027-12-31",
-    "why": "5 newer document(s) name this drug; one of 2026-12-01 may record an action or a moved date: \"y submissions and interactions, the achievement of developmental milestones, corporate strategies, and anti"
-   },
-   {
-    "id": "readout_kymr_2027-12-31",
-    "t": "KYMR",
-    "d": "2027-12-31",
-    "why": "4 newer document(s) name this drug; one of 2026-11-23 may record an action or a moved date: \"s and clinical trials, supply chain, strategy and future operations; the delay of any current and future pr"
-   },
-   {
-    "id": "readout_kzia_2027-12-31",
-    "t": "KZIA",
-    "d": "2027-12-31",
-    "why": "5 newer document(s) name this drug; one of 2026-11-19 may record an action or a moved date: \"nt Highlights • Encouraging initial Stage IV TNBC data: 100% clinical benefit rate and 83% objective respon"
-   },
-   {
-    "id": "readout_lona_2026-12-31",
-    "t": "LONA",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-23 may record an action or a moved date: \"the proceeds, together with its existing cash, cash equivalents and investments, will support such developm"
-   },
-   {
-    "id": "readout_lsta_2027-12-31",
-    "t": "LSTA",
-    "d": "2027-12-31",
-    "why": "3 newer document(s) name this drug; one of 2026-12-07 may record an action or a moved date: \"t Indication Disc IND-E Ph1 Ph2 Ph3 Anticipated Near-term Milestones MAR001 (parent mAb) ANGPTL4 sHTG MAR00"
-   },
-   {
-    "id": "readout_maia_2027-12-31",
-    "t": "MAIA",
-    "d": "2027-12-31",
-    "why": "2 newer document(s) name this drug; one of 2026-11-17 may record an action or a moved date: \"l telomere-targeting agent under FDA’s Fast Track designation Further data from THIO-101 Part C may support"
-   },
-   {
-    "id": "readout_meso_2027-12-31",
-    "t": "MESO",
-    "d": "2027-12-31",
-    "why": "4 newer document(s) name this drug; one of 2026-12-10 may record an action or a moved date: \"steroid-refractory acute graft versus host disease (SR-aGvHD) in pediatric patients 2 months and older is t"
-   },
-   {
-    "id": "readout_pcvx_2027-12-31-vaxa1",
-    "t": "PCVX",
-    "d": "2027-12-31",
-    "why": "2 newer document(s) name this drug; one of 2026-12-01 may record an action or a moved date: \"A and PD4 IgG and OPA results from the ongoing PCV Candidate Phase 2 dose-finding study in the second quart"
-   },
-   {
-    "id": "readout_pvla_2027-12-31",
-    "t": "PVLA",
-    "d": "2027-12-31",
-    "why": "8 newer document(s) name this drug; one of 2026-12-15 may record an action or a moved date: \"are the most common vascular malformation, progress over time without spontaneous regression, and currently"
-   },
-   {
-    "id": "readout_zbio_2027-12-31",
-    "t": "ZBIO",
-    "d": "2027-12-31",
-    "why": "4 newer document(s) name this drug; one of 2026-11-30 may record an action or a moved date: \"strated broad utility across many rheumatic and dermatologic indications. Currently, no oral IL-17 inhibito"
-   },
-   {
-    "id": "readout_vygr_2027-03-31",
-    "t": "VYGR",
-    "d": "2027-03-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-10 may record an action or a moved date: \"lowering cerebrospinal fluid levels of tau containing the microtubule-binding region by greater than 70%, t"
-   },
-   {
-    "id": "readout_argx_2027-06-30",
-    "t": "ARGX",
-    "d": "2027-06-30",
-    "why": "1 newer document(s) name this drug; one of 2026-12-02 may record an action or a moved date: \"across multiple severe autoimmune indications. Empasiprubart has been designed for a prolonged half-life an"
-   },
-   {
-    "id": "readout_rapp_2027-09-30",
-    "t": "RAPP",
-    "d": "2027-09-30",
-    "why": "3 newer document(s) name this drug; one of 2026-12-01 may record an action or a moved date: \"ough a median of more than six months of treatment; all treatment-emergent adverse events mild or moderate,"
-   },
-   {
-    "id": "readout_autl_2027-10-31",
-    "t": "AUTL",
-    "d": "2027-10-31",
-    "why": "2 newer document(s) name this drug; one of 2026-12-21 may record an action or a moved date: \"revenue of approximately $160 million, representing growth of approximately 115% over full-year 2025 result"
-   },
-   {
-    "id": "readout_ardx_2027-12-31",
-    "t": "ARDX",
-    "d": "2027-12-31",
-    "why": "2 newer document(s) name this drug; one of 2026-12-03 may record an action or a moved date: \"nt; • Evaluating clinical opportunities for tenapanor given the longevity associated with the ‘299 and ‘750"
-   },
-   {
-    "id": "readout_argx_2027-12-31",
-    "t": "ARGX",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-02 may record an action or a moved date: \"EX-99.1 2 tm2631030d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 argenx Announces Positive Topline Results from P"
-   },
-   {
-    "id": "readout_autl_2027-12-31",
-    "t": "AUTL",
-    "d": "2027-12-31",
-    "why": "2 newer document(s) name this drug; one of 2026-12-21 may record an action or a moved date: \"revenue of approximately $160 million, representing growth of approximately 115% over full-year 2025 result"
-   },
-   {
-    "id": "readout_krys_2027-12-31",
-    "t": "KRYS",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"; estimates of the number of patients who may benefit from KB111 and KB113; the expected timing of registra"
-   },
-   {
-    "id": "readout_lyel_2027-12-31",
-    "t": "LYEL",
-    "d": "2027-12-31",
-    "why": "4 newer document(s) name this drug; one of 2026-12-15 may record an action or a moved date: \"mark if the registrant has elected not to use the extended transition period for complying with any new or "
-   },
-   {
-    "id": "readout_pbyi_2027-12-31",
-    "t": "PBYI",
-    "d": "2027-12-31",
-    "why": "2 newer document(s) name this drug; one of 2026-12-10 may record an action or a moved date: \", diarrhea (21.8%), and arthralgia (21.3%). Grade 3 or 4 TEAEs were reported in 39.1% of patients, and 7.5%"
-   },
-   {
-    "id": "readout_rapp_2027-12-31",
-    "t": "RAPP",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug (newest 2026-12-01, https://www.sec.gov/Archives/edgar/data/2012593/000119312526482919/d16445dex992.htm); a person must read them"
-   },
-   {
-    "id": "readout_bcax_2027-01-31",
-    "t": "BCAX",
-    "d": "2027-01-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-23 may record an action or a moved date: \"operating companies, will manufacture and supply ficerafusp alfa drug substance (the “Product”) for commerc"
-   },
-   {
-    "id": "readout_cbio_2027-03-31",
-    "t": "CBIO",
-    "d": "2027-03-31",
-    "why": "2 newer document(s) name this drug (newest 2026-12-04, https://www.sec.gov/Archives/edgar/data/1253689/000162828026077307/exhibit992-crescentxpricin.htm); a person must read them"
-   },
-   {
-    "id": "readout_crvs_2027-03-31",
-    "t": "CRVS",
-    "d": "2027-03-31",
-    "why": "2 newer document(s) name this drug; one of 2026-12-14 may record an action or a moved date: \"arr virus (EBV) viral genome in blood. ● All patients were able to discontinue background immunosuppressive"
-   },
-   {
-    "id": "pdufa_hrmy_2027-04-01",
-    "t": "HRMY",
-    "d": "2027-04-01",
-    "why": "3 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"we are becoming an enduring leader in neuroscience. Our first medicine, WAKIX® (pitolisant), is the first a"
-   },
-   {
-    "id": "readout_crvs_2027-06-30",
-    "t": "CRVS",
-    "d": "2027-06-30",
-    "why": "2 newer document(s) name this drug; one of 2026-12-14 may record an action or a moved date: \"arr virus (EBV) viral genome in blood. ● All patients were able to discontinue background immunosuppressive"
-   },
-   {
-    "id": "readout_bhvn_2027-12-31",
-    "t": "BHVN",
-    "d": "2027-12-31",
-    "why": "source page no longer carries the quoted sentence"
-   },
-   {
-    "id": "readout_bivi_2027-03-20",
-    "t": "BIVI",
-    "d": "2027-03-20",
-    "why": "1 newer document(s) name this drug; one of 2026-12-08 may record an action or a moved date: \"shares, and the repurchase program may be suspended, modified or discontinued at any time at the Company’s "
-   },
-   {
-    "id": "readout_krys_2027-06-30",
-    "t": "KRYS",
-    "d": "2027-06-30",
-    "why": "1 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"; estimates of the number of patients who may benefit from KB111 and KB113; the expected timing of registra"
-   },
-   {
-    "id": "readout_krys_2027-12-31-kb801",
-    "t": "KRYS",
-    "d": "2027-12-31",
-    "why": "1 newer document(s) name this drug; one of 2026-12-16 may record an action or a moved date: \"; estimates of the number of patients who may benefit from KB111 and KB113; the expected timing of registra"
-   }
-  ],
-  "held_since": "2026-12-24"
+  "last": "2026-12-30",
+  "read": 9,
+  "left": 0,
+  "confirmed": 9,
+  "for_a_person": 0,
+  "held": [],
+  "held_since": "2026-12-30"
  }
 }

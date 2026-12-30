@@ -30,18 +30,4 @@ DTSTART:20071104T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:readout_ardx_2026-09-15@pdufa.bio
-DTSTAMP:20261012T002643Z
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260901
-SUMMARY:~ARDX Readout: Tenapanor (window passed\, no topline announced)
-DESCRIPTION:Company guidance or FDA action window is known to the month onl
- y\; this entry spans the whole month rather than claiming a day. Area: Rar
- e disease. Status: Window passed\, no topline announced. Primary source: h
- ttps://clinicaltrials.gov/study/NCT05643534 Source: pdufa.bio. Information
- al only\, not investment advice.
-URL:https://www.pdufa.bio/ticker/ARDX
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

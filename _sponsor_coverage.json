@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "horizon_days": 60,
  "sponsors": {
   "AGIO": {
@@ -12,6 +12,28 @@
     "fda_feeds"
    ],
    "cik": 1439222
+  },
+  "APMD": {
+   "company": "Apnimed, Inc.",
+   "goals": [
+    "2027-02-28"
+   ],
+   "channels": [
+    "edgar_8k",
+    "fda_feeds"
+   ],
+   "cik": 1745648
+  },
+  "ARGX": {
+   "company": "argenx SE",
+   "goals": [
+    "2027-02-28"
+   ],
+   "channels": [
+    "edgar_8k",
+    "fda_feeds"
+   ],
+   "cik": 1697862
   },
   "ARQT": {
    "company": "Arcutis Biotherapeutics Inc.",
@@ -35,6 +57,18 @@
     "fda_feeds"
    ],
    "cik": 1743881
+  },
+  "BMRN": {
+   "company": "Biomarin Pharmaceutical Inc",
+   "goals": [
+    "2027-02-28"
+   ],
+   "channels": [
+    "sponsor_feed",
+    "edgar_8k",
+    "fda_feeds"
+   ],
+   "cik": 1048477
   },
   "CGEM": {
    "company": "Cullinan Therapeutics, Inc.",
@@ -114,6 +148,28 @@
    ],
    "cik": 1689548
   },
+  "PVLA": {
+   "company": "Palvella Therapeutics, Inc.",
+   "goals": [
+    "2027-02-28"
+   ],
+   "channels": [
+    "edgar_8k",
+    "fda_feeds"
+   ],
+   "cik": 1583648
+  },
+  "REGN": {
+   "company": "Regeneron Pharmaceuticals Inc.",
+   "goals": [
+    "2027-02-28"
+   ],
+   "channels": [
+    "edgar_8k",
+    "fda_feeds"
+   ],
+   "cik": 872589
+  },
   "RHHBY": {
    "company": "Roche Holding AG",
    "goals": [
@@ -136,6 +192,28 @@
    ],
    "cik": null,
    "reason_no_own_channel": "no SEC CIK found for this ticker in sec_company_tickers.json"
+  },
+  "SRPT": {
+   "company": "Sarepta Therapeutics, Inc.",
+   "goals": [
+    "2027-02-28"
+   ],
+   "channels": [
+    "edgar_8k",
+    "fda_feeds"
+   ],
+   "cik": 873303
+  },
+  "VRTX": {
+   "company": "Vertex",
+   "goals": [
+    "2027-02-28"
+   ],
+   "channels": [
+    "edgar_8k",
+    "fda_feeds"
+   ],
+   "cik": 875320
   },
   "VSTM": {
    "company": "Verastem, Inc.",

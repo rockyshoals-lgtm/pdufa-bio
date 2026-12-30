@@ -61,3 +61,38 @@ not_counted,no stamp time: record has no text,0,457,0.0,,2026-12-18,CC BY 4.0 ht
 not_counted,left out: corrected or reissued letter,2,457,0.4,,2026-12-18,CC BY 4.0 https://pdufa.bio
 not_counted,left out: stamp reads exactly 12:00:00 AM,1,457,0.2,,2026-12-18,CC BY 4.0 https://pdufa.bio
 not_counted,left out: stamp dated other than the letter,0,457,0.0,,2026-12-18,CC BY 4.0 https://pdufa.bio
+approval_hour_of_day,1:00 to 1:59 AM,1,279,0.4,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_hour_of_day,7:00 to 7:59 AM,5,279,1.8,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_hour_of_day,8:00 to 8:59 AM,7,279,2.5,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_hour_of_day,9:00 to 9:59 AM,23,279,8.2,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_hour_of_day,10:00 to 10:59 AM,27,279,9.7,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_hour_of_day,11:00 to 11:59 AM,25,279,9.0,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_hour_of_day,12:00 to 12:59 PM,39,279,14.0,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_hour_of_day,1:00 to 1:59 PM,41,279,14.7,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_hour_of_day,2:00 to 2:59 PM,31,279,11.1,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_hour_of_day,3:00 to 3:59 PM,36,279,12.9,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_hour_of_day,4:00 to 4:59 PM,25,279,9.0,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_hour_of_day,5:00 to 5:59 PM,13,279,4.7,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_hour_of_day,6:00 to 6:59 PM,4,279,1.4,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_hour_of_day,7:00 to 7:59 PM,2,279,0.7,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_weekday,Monday,30,279,10.8,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_weekday,Tuesday,42,279,15.1,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_weekday,Wednesday,59,279,21.1,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_weekday,Thursday,58,279,20.8,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_weekday,Friday,90,279,32.3,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_weekday,Saturday,0,279,0.0,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_weekday,Sunday,0,279,0.0,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_summary,signed at or after 4:00 PM,44,279,15.8,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_summary,signed on a Friday,90,279,32.3,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_summary,signed on a Saturday or Sunday,0,279,0.0,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_summary,median signing time 1:10 PM,279,279,100.0,"US Eastern (EDT or EST, as on the day)",FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_crl_same_years,CRLs 2025-2026 signed at or after 4:00 PM,18,94,19.1,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+approval_crl_same_years,CRLs 2025-2026 signed on a Friday,23,94,24.5,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+approval_crl_same_years,CRLs 2025-2026 median signing time 1:08 PM,94,94,100.0,"US Eastern (EDT or EST, as on the day)",2026-12-18,CC BY 4.0 https://pdufa.bio
+approval_not_counted,left out: signed on a later day than the action date (corrected letter),14,311,4.5,,FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_not_counted,left out: Drugs@FDA link opens a later supplement letter,2,311,0.6,,FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_not_counted,left out: designated medical gas,9,311,2.9,,FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_not_counted,left out: same PDF as another row (counted once),2,311,0.6,,FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_not_counted,left out: no stamp in the letter text,2,311,0.6,,FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_not_counted,left out: no letter link in Drugs@FDA,2,311,0.6,,FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio
+approval_not_counted,left out: letter not read,1,311,0.3,,FDA approval letter PDFs read 2026-12-30,CC BY 4.0 https://pdufa.bio

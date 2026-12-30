@@ -1,11 +1,11 @@
 {
 "check": {
-"dated": 10158,
+"dated": 10254,
 "dated_bad": 15,
 "median_min": 5.0,
-"n": 3177
+"n": 3189
 },
-"fetched": "2026-12-29T22:09:33Z",
+"fetched": "2026-12-30T11:06:07Z",
 "rules_6k": 7,
 "rules_8k": 3,
 "rules_version": 4,
@@ -25470,6 +25470,612 @@
 "items": "2.02,9.01",
 "status": "covered",
 "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000039/0001690585-26-000039-index.htm"
+}
+}
+},
+"DRTS": {
+"cik": 1871321,
+"filings": {
+"0001213900-24-016727": {
+"accepted_et": "2024-02-26 08:32",
+"filing_date": "2024-02-26",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024016727/0001213900-24-016727-index.htm"
+},
+"0001213900-24-020774": {
+"accepted_et": "2024-03-07 16:05",
+"filing_date": "2024-03-07",
+"form": "6-K",
+"items": "",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024020774/0001213900-24-020774-index.htm"
+},
+"0001213900-24-025298": {
+"accepted_et": "2024-03-25 08:32",
+"filing_date": "2024-03-25",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024025298/0001213900-24-025298-index.htm"
+},
+"0001213900-24-038148": {
+"accepted_et": "2024-05-01 08:32",
+"filing_date": "2024-05-01",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024038148/0001213900-24-038148-index.htm"
+},
+"0001213900-24-039904": {
+"accepted_et": "2024-05-06 08:32",
+"filing_date": "2024-05-06",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024039904/0001213900-24-039904-index.htm"
+},
+"0001213900-24-042278": {
+"accepted_et": "2024-05-13 16:01",
+"filing_date": "2024-05-13",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024042278/0001213900-24-042278-index.htm"
+},
+"0001213900-24-045170": {
+"accepted_et": "2024-05-20 16:05",
+"filing_date": "2024-05-20",
+"form": "6-K",
+"items": "",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024045170/0001213900-24-045170-index.htm"
+},
+"0001213900-24-045389": {
+"accepted_et": "2024-05-21 08:47",
+"filing_date": "2024-05-21",
+"form": "6-K",
+"items": "",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024045389/0001213900-24-045389-index.htm"
+},
+"0001213900-24-055407": {
+"accepted_et": "2024-06-25 08:32",
+"filing_date": "2024-06-25",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024055407/0001213900-24-055407-index.htm"
+},
+"0001213900-24-068971": {
+"accepted_et": "2024-08-14 16:01",
+"filing_date": "2024-08-14",
+"form": "6-K",
+"items": "",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024068971/0001213900-24-068971-index.htm"
+},
+"0001213900-24-069012": {
+"accepted_et": "2024-08-14 16:10",
+"filing_date": "2024-08-14",
+"form": "6-K",
+"items": "",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024069012/0001213900-24-069012-index.htm"
+},
+"0001213900-24-071625": {
+"accepted_et": "2024-08-22 08:32",
+"filing_date": "2024-08-22",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024071625/0001213900-24-071625-index.htm"
+},
+"0001213900-24-080424": {
+"accepted_et": "2024-09-20 08:35",
+"filing_date": "2024-09-20",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024080424/0001213900-24-080424-index.htm"
+},
+"0001213900-24-086731": {
+"accepted_et": "2024-10-10 08:32",
+"filing_date": "2024-10-10",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024086731/0001213900-24-086731-index.htm"
+},
+"0001213900-24-089100": {
+"accepted_et": "2024-10-21 08:32",
+"filing_date": "2024-10-21",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024089100/0001213900-24-089100-index.htm"
+},
+"0001213900-24-096261": {
+"accepted_et": "2024-11-12 08:21",
+"filing_date": "2024-11-12",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024096261/0001213900-24-096261-index.htm"
+},
+"0001213900-24-097161": {
+"accepted_et": "2024-11-13 08:32",
+"filing_date": "2024-11-13",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024097161/0001213900-24-097161-index.htm"
+},
+"0001213900-24-100143": {
+"accepted_et": "2024-11-19 16:00",
+"filing_date": "2024-11-19",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024100143/0001213900-24-100143-index.htm"
+},
+"0001213900-24-106223": {
+"accepted_et": "2024-12-06 08:32",
+"filing_date": "2024-12-06",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024106223/0001213900-24-106223-index.htm"
+},
+"0001213900-24-107659": {
+"accepted_et": "2024-12-11 08:32",
+"filing_date": "2024-12-11",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024107659/0001213900-24-107659-index.htm"
+},
+"0001213900-24-109532": {
+"accepted_et": "2024-12-17 08:55",
+"filing_date": "2024-12-17",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024109532/0001213900-24-109532-index.htm"
+},
+"0001213900-24-109534": {
+"accepted_et": "2024-12-17 09:02",
+"filing_date": "2024-12-17",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024109534/0001213900-24-109534-index.htm"
+},
+"0001213900-24-109950": {
+"accepted_et": "2024-12-18 08:32",
+"filing_date": "2024-12-18",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390024109950/0001213900-24-109950-index.htm"
+},
+"0001213900-25-006757": {
+"accepted_et": "2025-01-27 09:02",
+"filing_date": "2025-01-27",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025006757/0001213900-25-006757-index.htm"
+},
+"0001213900-25-009128": {
+"accepted_et": "2025-02-03 08:32",
+"filing_date": "2025-02-03",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025009128/0001213900-25-009128-index.htm"
+},
+"0001213900-25-016342": {
+"accepted_et": "2025-02-24 08:32",
+"filing_date": "2025-02-24",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025016342/0001213900-25-016342-index.htm"
+},
+"0001213900-25-017671": {
+"accepted_et": "2025-02-27 09:02",
+"filing_date": "2025-02-27",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025017671/0001213900-25-017671-index.htm"
+},
+"0001213900-25-023189": {
+"accepted_et": "2025-03-12 16:02",
+"filing_date": "2025-03-12",
+"form": "6-K",
+"items": "",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025023189/0001213900-25-023189-index.htm"
+},
+"0001213900-25-027611": {
+"accepted_et": "2025-04-02 08:32",
+"filing_date": "2025-04-02",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025027611/0001213900-25-027611-index.htm"
+},
+"0001213900-25-035812": {
+"accepted_et": "2025-04-28 09:20",
+"filing_date": "2025-04-28",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025035812/0001213900-25-035812-index.htm"
+},
+"0001213900-25-039909": {
+"accepted_et": "2025-05-06 08:32",
+"filing_date": "2025-05-06",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025039909/0001213900-25-039909-index.htm"
+},
+"0001213900-25-042013": {
+"accepted_et": "2025-05-12 16:01",
+"filing_date": "2025-05-12",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025042013/0001213900-25-042013-index.htm"
+},
+"0001213900-25-042641": {
+"accepted_et": "2025-05-13 16:05",
+"filing_date": "2025-05-13",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025042641/0001213900-25-042641-index.htm"
+},
+"0001213900-25-045390": {
+"accepted_et": "2025-05-19 16:02",
+"filing_date": "2025-05-19",
+"form": "6-K",
+"items": "",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025045390/0001213900-25-045390-index.htm"
+},
+"0001213900-25-048019": {
+"accepted_et": "2025-05-28 08:32",
+"filing_date": "2025-05-28",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025048019/0001213900-25-048019-index.htm"
+},
+"0001213900-25-055181": {
+"accepted_et": "2025-06-17 16:05",
+"filing_date": "2025-06-17",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025055181/0001213900-25-055181-index.htm"
+},
+"0001213900-25-074290": {
+"accepted_et": "2025-08-11 16:03",
+"filing_date": "2025-08-11",
+"form": "6-K",
+"items": "",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025074290/0001213900-25-074290-index.htm"
+},
+"0001213900-25-080928": {
+"accepted_et": "2025-08-27 08:32",
+"filing_date": "2025-08-27",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025080928/0001213900-25-080928-index.htm"
+},
+"0001213900-25-082941": {
+"accepted_et": "2025-09-02 08:30",
+"filing_date": "2025-09-02",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025082941/0001213900-25-082941-index.htm"
+},
+"0001213900-25-100543": {
+"accepted_et": "2025-10-21 08:35",
+"filing_date": "2025-10-21",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025100543/0001213900-25-100543-index.htm"
+},
+"0001213900-25-113127": {
+"accepted_et": "2025-11-20 16:07",
+"filing_date": "2025-11-20",
+"form": "6-K",
+"items": "",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025113127/0001213900-25-113127-index.htm"
+},
+"0001213900-25-116980": {
+"accepted_et": "2025-12-02 09:02",
+"filing_date": "2025-12-02",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025116980/0001213900-25-116980-index.htm"
+},
+"0001213900-25-118091": {
+"accepted_et": "2025-12-04 09:02",
+"filing_date": "2025-12-04",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025118091/0001213900-25-118091-index.htm"
+},
+"0001213900-25-119461": {
+"accepted_et": "2025-12-09 09:02",
+"filing_date": "2025-12-09",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025119461/0001213900-25-119461-index.htm"
+},
+"0001213900-25-123068": {
+"accepted_et": "2025-12-18 09:02",
+"filing_date": "2025-12-18",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390025123068/0001213900-25-123068-index.htm"
+},
+"0001213900-26-000777": {
+"accepted_et": "2026-01-05 09:02",
+"filing_date": "2026-01-05",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026000777/0001213900-26-000777-index.htm"
+},
+"0001213900-26-001598": {
+"accepted_et": "2026-01-06 09:02",
+"filing_date": "2026-01-06",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026001598/0001213900-26-001598-index.htm"
+},
+"0001213900-26-009174": {
+"accepted_et": "2026-01-29 09:00",
+"filing_date": "2026-01-29",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026009174/0001213900-26-009174-index.htm"
+},
+"0001213900-26-019635": {
+"accepted_et": "2026-02-24 09:01",
+"filing_date": "2026-02-24",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026019635/0001213900-26-019635-index.htm"
+},
+"0001213900-26-025176": {
+"accepted_et": "2026-03-09 16:03",
+"filing_date": "2026-03-09",
+"form": "6-K",
+"items": "",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026025176/0001213900-26-025176-index.htm"
+},
+"0001213900-26-036954": {
+"accepted_et": "2026-03-31 09:15",
+"filing_date": "2026-03-31",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026036954/0001213900-26-036954-index.htm"
+},
+"0001213900-26-046897": {
+"accepted_et": "2026-04-23 09:02",
+"filing_date": "2026-04-23",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026046897/0001213900-26-046897-index.htm"
+},
+"0001213900-26-047783": {
+"accepted_et": "2026-04-27 09:00",
+"filing_date": "2026-04-27",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026047783/0001213900-26-047783-index.htm"
+},
+"0001213900-26-051176": {
+"accepted_et": "2026-05-04 09:00",
+"filing_date": "2026-05-04",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026051176/0001213900-26-051176-index.htm"
+},
+"0001213900-26-051929": {
+"accepted_et": "2026-05-05 09:02",
+"filing_date": "2026-05-05",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026051929/0001213900-26-051929-index.htm"
+},
+"0001213900-26-053086": {
+"accepted_et": "2026-05-07 09:00",
+"filing_date": "2026-05-07",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026053086/0001213900-26-053086-index.htm"
+},
+"0001213900-26-053589": {
+"accepted_et": "2026-05-08 09:00",
+"filing_date": "2026-05-08",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026053589/0001213900-26-053589-index.htm"
+},
+"0001213900-26-053597": {
+"accepted_et": "2026-05-08 09:10",
+"filing_date": "2026-05-08",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026053597/0001213900-26-053597-index.htm"
+},
+"0001213900-26-054165": {
+"accepted_et": "2026-05-11 07:00",
+"filing_date": "2026-05-11",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026054165/0001213900-26-054165-index.htm"
+},
+"0001213900-26-054252": {
+"accepted_et": "2026-05-11 09:29",
+"filing_date": "2026-05-11",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026054252/0001213900-26-054252-index.htm"
+},
+"0001213900-26-058424": {
+"accepted_et": "2026-05-18 16:01",
+"filing_date": "2026-05-18",
+"form": "6-K",
+"items": "",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026058424/0001213900-26-058424-index.htm"
+},
+"0001213900-26-058484": {
+"accepted_et": "2026-05-18 16:30",
+"filing_date": "2026-05-18",
+"form": "6-K",
+"items": "",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026058484/0001213900-26-058484-index.htm"
+},
+"0001213900-26-063182": {
+"accepted_et": "2026-06-01 09:00",
+"filing_date": "2026-06-01",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026063182/0001213900-26-063182-index.htm"
+},
+"0001213900-26-064461": {
+"accepted_et": "2026-06-03 08:30",
+"filing_date": "2026-06-03",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026064461/0001213900-26-064461-index.htm"
+},
+"0001213900-26-067573": {
+"accepted_et": "2026-06-11 08:36",
+"filing_date": "2026-06-11",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026067573/0001213900-26-067573-index.htm"
+},
+"0001213900-26-071076": {
+"accepted_et": "2026-06-23 16:01",
+"filing_date": "2026-06-23",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026071076/0001213900-26-071076-index.htm"
+},
+"0001213900-26-072034": {
+"accepted_et": "2026-06-25 16:01",
+"filing_date": "2026-06-25",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026072034/0001213900-26-072034-index.htm"
+},
+"0001213900-26-078138": {
+"accepted_et": "2026-07-15 08:30",
+"filing_date": "2026-07-15",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026078138/0001213900-26-078138-index.htm"
+},
+"0001213900-26-079822": {
+"accepted_et": "2026-07-21 08:30",
+"filing_date": "2026-07-21",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026079822/0001213900-26-079822-index.htm"
+},
+"0001213900-26-086947": {
+"accepted_et": "2026-08-10 08:00",
+"filing_date": "2026-08-10",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026086947/0001213900-26-086947-index.htm"
+},
+"0001213900-26-087224": {
+"accepted_et": "2026-08-10 16:02",
+"filing_date": "2026-08-10",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026087224/0001213900-26-087224-index.htm"
+},
+"0001213900-26-095370": {
+"accepted_et": "2026-08-31 08:00",
+"filing_date": "2026-08-31",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026095370/0001213900-26-095370-index.htm"
+},
+"0001213900-26-110531": {
+"accepted_et": "2026-10-19 10:25",
+"filing_date": "2026-10-19",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026110531/0001213900-26-110531-index.htm"
+},
+"0001213900-26-111493": {
+"accepted_et": "2026-10-22 08:30",
+"filing_date": "2026-10-22",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026111493/0001213900-26-111493-index.htm"
+},
+"0001213900-26-113681": {
+"accepted_et": "2026-10-29 12:21",
+"filing_date": "2026-10-29",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026113681/0001213900-26-113681-index.htm"
+},
+"0001213900-26-118478": {
+"accepted_et": "2026-11-12 08:30",
+"filing_date": "2026-11-12",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026118478/0001213900-26-118478-index.htm"
+},
+"0001213900-26-120072": {
+"accepted_et": "2026-11-16 06:12",
+"filing_date": "2026-11-16",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026120072/0001213900-26-120072-index.htm"
+},
+"0001213900-26-120250": {
+"accepted_et": "2026-11-16 09:25",
+"filing_date": "2026-11-16",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026120250/0001213900-26-120250-index.htm"
+},
+"0001213900-26-122234": {
+"accepted_et": "2026-11-19 16:01",
+"filing_date": "2026-11-19",
+"form": "6-K",
+"items": "",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026122234/0001213900-26-122234-index.htm"
+},
+"0001213900-26-126214": {
+"accepted_et": "2026-12-03 08:30",
+"filing_date": "2026-12-03",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026126214/0001213900-26-126214-index.htm"
+},
+"0001213900-26-130299": {
+"accepted_et": "2026-12-17 08:30",
+"filing_date": "2026-12-17",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026130299/0001213900-26-130299-index.htm"
+},
+"0001213900-26-130685": {
+"accepted_et": "2026-12-18 08:00",
+"filing_date": "2026-12-18",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026130685/0001213900-26-130685-index.htm"
+},
+"0001213900-26-132831": {
+"accepted_et": "2026-12-28 08:45",
+"filing_date": "2026-12-28",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026132831/0001213900-26-132831-index.htm"
+},
+"0001213900-26-133167": {
+"accepted_et": "2026-12-28 17:20",
+"filing_date": "2026-12-28",
+"form": "6-K",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026133167/0001213900-26-133167-index.htm"
 }
 }
 },
@@ -69122,6 +69728,107 @@
 "status": "no_period",
 "url": "https://www.sec.gov/Archives/edgar/data/1737953/000110465926119354/0001104659-26-119354-index.htm",
 "where": "8-K"
+}
+}
+},
+"RFL": {
+"cik": 1713863,
+"filings": {
+"0001213900-24-022271": {
+"accepted_et": "2024-03-13 17:54",
+"filing_date": "2024-03-14",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390024022271/0001213900-24-022271-index.htm"
+},
+"0001213900-24-052893": {
+"accepted_et": "2024-06-14 16:15",
+"filing_date": "2024-06-14",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390024052893/0001213900-24-052893-index.htm"
+},
+"0001213900-24-095102": {
+"accepted_et": "2024-11-06 19:19",
+"filing_date": "2024-11-07",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390024095102/0001213900-24-095102-index.htm"
+},
+"0001213900-24-107632": {
+"accepted_et": "2024-12-11 07:07",
+"filing_date": "2024-12-11",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390024107632/0001213900-24-107632-index.htm"
+},
+"0001213900-25-023789": {
+"accepted_et": "2025-03-13 17:58",
+"filing_date": "2025-03-14",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390025023789/0001213900-25-023789-index.htm"
+},
+"0001213900-25-053266": {
+"accepted_et": "2025-06-11 07:19",
+"filing_date": "2025-06-11",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390025053266/0001213900-25-053266-index.htm"
+},
+"0001213900-25-103509": {
+"accepted_et": "2025-10-29 16:36",
+"filing_date": "2025-10-29",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390025103509/0001213900-25-103509-index.htm"
+},
+"0001213900-25-120691": {
+"accepted_et": "2025-12-11 16:19",
+"filing_date": "2025-12-11",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390025120691/0001213900-25-120691-index.htm"
+},
+"0001213900-26-028311": {
+"accepted_et": "2026-03-16 16:18",
+"filing_date": "2026-03-16",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026028311/0001213900-26-028311-index.htm"
+},
+"0001213900-26-067555": {
+"accepted_et": "2026-06-11 07:55",
+"filing_date": "2026-06-11",
+"form": "8-K",
+"items": "2.02,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026067555/0001213900-26-067555-index.htm"
+},
+"0001213900-26-113564": {
+"accepted_et": "2026-10-29 08:16",
+"filing_date": "2026-10-29",
+"form": "8-K",
+"items": "2.02,7.01,8.01,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026113564/0001213900-26-113564-index.htm"
+},
+"0001213900-26-129319": {
+"accepted_et": "2026-12-14 16:14",
+"filing_date": "2026-12-14",
+"form": "8-K",
+"items": "2.02,3.01,7.01,9.01",
+"status": "covered",
+"url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129319/0001213900-26-129319-index.htm"
 }
 }
 },

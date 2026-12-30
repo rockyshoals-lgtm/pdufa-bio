@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "ea7482b163c308dfa7d0f558890b56259921fd4b",
- "last_time_et": "2026-12-29 17:28 ET",
- "versions": 983,
+ "last_commit": "b7c05fc08ae8a6c138802d773b54d900ce10cb63",
+ "last_time_et": "2026-12-30 05:05 ET",
+ "versions": 986,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -50985,6 +50985,78 @@
    "name": "Selinexor",
    "st_was": "Estimated",
    "st_now": "Estimated"
+  },
+  {
+   "sha": "c9f0f01af0f17448cdfbd5903e351f88002480ee",
+   "ts": "2026-12-30 04:56 ET",
+   "id": "readout_bioa_2027-12-31-quell-cv-additional",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "BIOA",
+   "name": "BGE-102 (oral NLRP3 inhibitor) Phase 2 QUELL-CV additional results (inflammatory, cardiometabolic, imaging biomarkers)",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "c9f0f01af0f17448cdfbd5903e351f88002480ee",
+   "ts": "2026-12-30 04:56 ET",
+   "id": "readout_kzia_2028-12-31",
+   "field": "d",
+   "old": "2028-12-31",
+   "new": "2028-06-30",
+   "t": "KZIA",
+   "name": "paxalisib + fulvestrant (with palbociclib) HR+/HER2- three-arm expansion of the ongoing…",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "c9f0f01af0f17448cdfbd5903e351f88002480ee",
+   "ts": "2026-12-30 04:56 ET",
+   "id": "readout_kzia_2028-12-31",
+   "field": "url",
+   "old": "https://www.prnewswire.com/news-releases/kazia-therapeutics-expands-paxalisib-clinical-trial-into-hrher2--breast-cancer-supported-by-preclinical-data-showing-strong-clinical-activity-and-safety-in-hr-breast-cancer-302865460.html",
+   "new": "https://www.sec.gov/Archives/edgar/data/1075880/000119312526467777/d883129dex991.htm",
+   "t": "KZIA",
+   "name": "paxalisib + fulvestrant (with palbociclib) HR+/HER2- three-arm expansion of the ongoing…",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "c9f0f01af0f17448cdfbd5903e351f88002480ee",
+   "ts": "2026-12-30 04:56 ET",
+   "id": "readout_kzia_2028-12-31",
+   "field": "source_url",
+   "old": "https://www.prnewswire.com/news-releases/kazia-therapeutics-expands-paxalisib-clinical-trial-into-hrher2--breast-cancer-supported-by-preclinical-data-showing-strong-clinical-activity-and-safety-in-hr-breast-cancer-302865460.html",
+   "new": "https://www.sec.gov/Archives/edgar/data/1075880/000119312526467777/d883129dex991.htm",
+   "t": "KZIA",
+   "name": "paxalisib + fulvestrant (with palbociclib) HR+/HER2- three-arm expansion of the ongoing…",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "c9f0f01af0f17448cdfbd5903e351f88002480ee",
+   "ts": "2026-12-30 04:56 ET",
+   "id": "readout_rmtx_2027-12-31-aria",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "RMTX",
+   "name": "REM-422 Phase 2 ARIA (adenoid cystic carcinoma): ORR and DoR data",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "b7c05fc08ae8a6c138802d773b54d900ce10cb63",
+   "ts": "2026-12-30 05:05 ET",
+   "id": "readout_howl_2028-12-31",
+   "field": "company",
+   "old": "Werewolf Therapeutics, Inc.",
+   "new": "Ambros Therapeutics, Inc. (formerly Werewolf Therapeutics)",
+   "t": "HOWL",
+   "name": "neridronate CRPS-RISE pivotal Phase 3 topline data",
+   "st_was": "Guided",
+   "st_now": "Guided"
   }
  ]
 }

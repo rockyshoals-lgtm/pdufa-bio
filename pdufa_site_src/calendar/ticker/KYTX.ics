@@ -31,21 +31,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:readout_kytx_2026-08-15@pdufa.bio
-DTSTAMP:20260711T152327Z
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260901
-SUMMARY:~KYTX Readout: KYV-101 KYSA-1 Phase 1 (lupus nephritis) - trial ter
- minated
-DESCRIPTION:Company guidance or FDA action window is known to the month onl
- y\; this entry spans the whole month rather than claiming a day. Area: Imm
- unology. Status: Reported. Outcome: Trial terminated\; no readout. Primary
-  source: https://clinicaltrials.gov/study/NCT05938725 Source: pdufa.bio. I
- nformational only\, not investment advice.
-URL:https://www.pdufa.bio/ticker/KYTX
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:readout_kytx_2026-12-15@pdufa.bio
 DTSTAMP:20261211T060417Z
 DTSTART;VALUE=DATE:20261212
@@ -62,7 +47,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-e728107736f6e718edd4@pdufa.bio
-DTSTAMP:20261228T125401Z
+DTSTAMP:20261230T105826Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:KYTX PDUFA: miv-cel (mivocabtagene autoleucel) - stiff person syndr
@@ -75,7 +60,7 @@ DESCRIPTION:miv-cel (mivocabtagene autoleucel) - stiff person syndrome (BLA
  y-review-of-bla-for-miv-cel-in-stiff-person-syndrome.html\npdufa.bio: http
  s://www.pdufa.bio/pdufa/KYTX-miv-cel-stiff-person-syndrome\nAll-day\, on t
  he US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261228T125401Z
+LAST-MODIFIED:20261230T105826Z
 URL:https://www.pdufa.bio/pdufa/KYTX-miv-cel-stiff-person-syndrome
 TRANSP:TRANSPARENT
 END:VEVENT

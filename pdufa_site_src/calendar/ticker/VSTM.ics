@@ -31,20 +31,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:readout_vstm_2026-08-15@pdufa.bio
-DTSTAMP:20260711T152327Z
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260901
-SUMMARY:~VSTM Readout: avutometinib (window passed\, no topline announced)
-DESCRIPTION:Company guidance or FDA action window is known to the month onl
- y\; this entry spans the whole month rather than claiming a day. Area: Onc
- ology. Status: Window passed\, no topline announced. Primary source: https
- ://clinicaltrials.gov/study/NCT05669482 Source: pdufa.bio. Informational o
- nly\, not investment advice.
-URL:https://www.pdufa.bio/ticker/VSTM
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:readout_vstm_2026-12-05@pdufa.bio
 DTSTAMP:20261206T210721Z
 DTSTART;VALUE=DATE:20261205
@@ -60,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-e29d1b4425f534b44801@pdufa.bio
-DTSTAMP:20261228T125401Z
+DTSTAMP:20261230T105826Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:VSTM PDUFA: AVMAPKI FAKZYNJA CO-PACK blister pack (NDA)
@@ -72,7 +58,7 @@ DESCRIPTION:AVMAPKI FAKZYNJA CO-PACK blister pack (NDA)\, Verastem\, Inc. (
  65926123386/tm2628982d2_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/pdufa
  /VSTM-avmapki-fakzynja-blister-pack\nAll-day\, on the US Eastern date. Fac
  ts only\, not investment advice.
-LAST-MODIFIED:20261228T125401Z
+LAST-MODIFIED:20261230T105826Z
 URL:https://www.pdufa.bio/pdufa/VSTM-avmapki-fakzynja-blister-pack
 TRANSP:TRANSPARENT
 END:VEVENT

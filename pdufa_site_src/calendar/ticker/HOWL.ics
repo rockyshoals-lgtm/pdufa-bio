@@ -4,12 +4,12 @@ PRODID:-//pdufa.bio//ticker catalysts//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:HOWL catalysts (pdufa.bio)
-X-WR-CALDESC:Dated catalysts pdufa.bio holds for Werewolf Therapeutics\, In
- c. (HOWL): FDA PDUFA goal dates and their outcomes\, readouts\, conference
-  presentations and advisory committees. Refreshed daily. All-day on the US
-  Eastern date\; an entry spanning a month or quarter is known only to that
-  window. Each entry links its source. Facts only\, not investment advice. 
- https://www.pdufa.bio/ticker/HOWL
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Ambros Therapeutics\, Inc.
+  (formerly Werewolf Therapeutics) (HOWL): FDA PDUFA goal dates and their o
+ utcomes\, readouts\, conference presentations and advisory committees. Ref
+ reshed daily. All-day on the US Eastern date\; an entry spanning a month o
+ r quarter is known only to that window. Each entry links its source. Facts
+  only\, not investment advice. https://www.pdufa.bio/ticker/HOWL
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H

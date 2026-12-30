@@ -51,22 +51,6 @@ URL:https://www.pdufa.bio/fda-decision/VNDA-2026-12-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:readout_vnda_2026-12-15@pdufa.bio
-DTSTAMP:20261125T215427Z
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260901
-SUMMARY:~VNDA Readout: VQW-765 (results released Oct 14\, 2026)
-DESCRIPTION:Company guidance or FDA action window is known to the month onl
- y\; this entry spans the whole month rather than claiming a day. Area: Oth
- er. Status: Results released Oct 14\, 2026. Results source: https://www.pr
- newswire.com/news-releases/vanda-pharmaceuticals-provides-update-on-vqw-76
- 5-clinical-development-program-302909083.html Primary source: https://clin
- icaltrials.gov/study/NCT07221578 Source: pdufa.bio. Informational only\, n
- ot investment advice.
-URL:https://www.pdufa.bio/ticker/VNDA
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:readout_vnda_2027-09-15@pdufa.bio
 DTSTAMP:20260711T152327Z
 DTSTART;VALUE=DATE:20270901
