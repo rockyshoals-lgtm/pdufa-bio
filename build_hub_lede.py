@@ -371,15 +371,27 @@ def homepage_sentence():
     # the year's month pages. "Tracks 25" undersold the dataset by more than half. Count those published rows too
     # (same rule: read from the pages, never recomputed), naming the window so the 25 still matches /calendar.
     later = 0
+    this_year = 0      # pending rows on the month pages of the current Eastern year, when /calendar's grid ends before it
     last_head = re.findall(r'<div class="mhead">[A-Za-z]+ (\d{4})</div>',
                            open(os.path.join(SITE, "calendar", "index.html"), encoding="utf-8", errors="replace").read())
     cal_year = max(last_head) if last_head else today[:4]
     for p in glob.glob(os.path.join(SITE, "calendar", "20[0-9][0-9]", "*", "index.html")):
         if p.split(os.sep)[-3] <= cal_year:
             continue
-        later += sum(1 for r in rows_of(os.path.relpath(os.path.dirname(p), SITE).replace(os.sep, "/"))
-                     if not (r["approved"] or r["crl"]) and _row_ahead(r["text"], r["iso"], today))
-    if later:
+        k = sum(1 for r in rows_of(os.path.relpath(os.path.dirname(p), SITE).replace(os.sep, "/"))
+                if not (r["approved"] or r["crl"]) and _row_ahead(r["text"], r["iso"], today))
+        later += k
+        if p.split(os.sep)[-3] == today[:4]:
+            this_year += k
+    # 2026-12-30 (year-end audit): with no goal date left in /calendar's grid the sentence read "tracks 0 upcoming FDA
+    # decision dates through December 2026, 69 more already set for 2027 and later", and from January 1 it named a
+    # December that had passed. With nothing left in the grid it now states what is set and when.
+    if ahead == 0 and later:
+        nxt_y = int(cal_year) + 1
+        s = (f"pdufa.bio tracks {later} FDA goal date{'' if later == 1 else 's'} already set for {nxt_y} and later,"
+             if today[:4] > cal_year else
+             f"pdufa.bio has no FDA goal date left in {cal_year} but tracks {later} already set for {nxt_y} and later,")
+    elif later:
         s += f" through December {cal_year}, {later} more already set for {int(cal_year) + 1} and later,"
     if rd:
         # the same "expected" set /readouts' own lede counts: windows not yet passed (audit 2026-10-11)
@@ -391,7 +403,9 @@ def homepage_sentence():
     # Design change 8 (2026-11-18): one sentence above the first date. The sourcing promise this used to add is
     # carried by every row and card below it, each linking its source.
     dec_2026 = sum(1 for r in dec if str(r.get("iso") or "").startswith("2026"))
-    return s, ahead, dec_2026
+    # The "upcoming" tile counts this year's goal dates (tests/test_home_first_screen.py holds it to this year's month
+    # chips). From January 1 until /calendar's grid reaches the new year, those sit on the year's month pages.
+    return s, (ahead if ahead else this_year), dec_2026
 
 
 # --- Search snippets for the three pages Bing serves for "pdufa" and "fda approval decision biotech" (2026-11-20) ---

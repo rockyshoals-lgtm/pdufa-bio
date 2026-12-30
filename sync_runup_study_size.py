@@ -150,11 +150,16 @@ def main():
         rf"\g<1>{fmt(n)}\g<2>")], a.dry_run)
 
     # /fda-approval-rate: headline block + sources line + the by-year sentence
-    yrs = [y for y in ("2024", "2025", "2026") if y in by]
+    # 2026-12-30 (year-end audit): from 2024 on, every year the study holds (2027 joins once it has decisions), and
+    # "so far" only on the Eastern year in progress: on January 1 the 2026 rate is no longer "so far".
+    sys.path.insert(0, HERE)
+    from site_dates import eastern_today
+    cur_y = str(eastern_today().year)
+    yrs = [y for y in sorted(by) if "2024" <= y <= y1]
     parts = []
     for y in yrs:
         r = by[y]["approval_rate"]
-        parts.append(f"{r:.1f}% in {y}" + (" so far" if y == y1 else ""))
+        parts.append(f"{r:.1f}% in {y}" + (" so far" if y == cur_y else ""))
     by_sentence = ", ".join(parts[:-1]) + (" and " if len(parts) > 1 else "") + parts[-1] if parts else ""
     changed += edit("fda-approval-rate/index.html", [
         (r"(own number: )(?:first-cycle approval rate|approval rate, all review cycles)(</h2>)", r"\g<1>approval rate, all review cycles\g<2>"),
