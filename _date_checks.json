@@ -385,25 +385,33 @@
   },
   "pdufa_cogt_2026-12-30": {
    "checked": "2026-12-30",
-   "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
+   "verdict": "FIXED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC, before the open Eastern). Cogent Nov 5, 2026 8-K EX-99.1: \"PDUFA date of December 30, 2026\". No Cogent or FDA statement of a new date or a decision found: EDGAR full-text search shows no filing naming bezuclastinib from Dec 20 to Dec 30, and the newest coverage (Dec 8-10) restates the Dec 7 release (extension expected, no revised date). Row keeps the caveat.",
-   "sig": "6704a1fc17cf8863",
+   "note": "Goal date moved 2026-12-30 -> 2027-03-30: Cogent 8-K (Dec 30, 2026) states the FDA extended the target action date by three months to March 30, 2027.",
+   "sig": "b1eca8253572f53d",
    "prior": {
-    "checked": "2026-12-28",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
     "by": "manual",
-    "note": "Re-read 2026-12-28 (UTC). Cogent Nov 5, 2026 8-K EX-99.1: \"PDUFA date of December 30, 2026\". Newest on the drug is the Dec 7 release (expects the date to be extended, no new date); releases of Dec 15, 16 and 22 and SEC filings since Dec 18 give no new date. Row keeps the caveat.",
+    "note": "Re-read 2026-12-30 (UTC, before the open Eastern). Cogent Nov 5, 2026 8-K EX-99.1: \"PDUFA date of December 30, 2026\". No Cogent or FDA statement of a new date or a decision found: EDGAR full-text search shows no filing naming bezuclastinib from Dec 20 to Dec 30, and the newest coverage (Dec 8-10) restates the Dec 7 release (extension expected, no revised date). Row keeps the caveat.",
     "sig": "6704a1fc17cf8863",
     "prior": {
-     "checked": "2026-12-24",
+     "checked": "2026-12-28",
      "verdict": "CONFIRMED",
      "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
      "by": "manual",
-     "note": "Nov 5 8-K states Dec 30, 2026; Cogent release Dec 7, 2026 says it expects the date to be extended and gives no new date; Dec 14 release says potential approval in 2027. Row keeps the last stated date with the caveat.",
-     "sig": "cdebe9c95de5c2cf"
+     "note": "Re-read 2026-12-28 (UTC). Cogent Nov 5, 2026 8-K EX-99.1: \"PDUFA date of December 30, 2026\". Newest on the drug is the Dec 7 release (expects the date to be extended, no new date); releases of Dec 15, 16 and 22 and SEC filings since Dec 18 give no new date. Row keeps the caveat.",
+     "sig": "6704a1fc17cf8863",
+     "prior": {
+      "checked": "2026-12-24",
+      "verdict": "CONFIRMED",
+      "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
+      "by": "manual",
+      "note": "Nov 5 8-K states Dec 30, 2026; Cogent release Dec 7, 2026 says it expects the date to be extended and gives no new date; Dec 14 release says potential approval in 2027. Row keeps the last stated date with the caveat.",
+      "sig": "cdebe9c95de5c2cf"
+     }
     }
    }
   },
