@@ -90,6 +90,24 @@ def ahead_rows(doc, today):
     return out
 
 
+def dated_rows(doc):
+    """/pdufa/ rows whose date this parser can read (an ISO day, or a month or quarter window)."""
+    n = 0
+    for attrs, frag in ROW.findall(doc):
+        if 'href="/pdufa/' not in attrs:
+            continue
+        t = text_of(frag)
+        if re.search(r"\d{4}-\d{2}-\d{2}", t) or window_end(t):
+            n += 1
+    return n
+
+
+def grid_year(doc):
+    """The last year /calendar's month heads name (2026 for the 2026 grid)."""
+    ys = re.findall(r'<div class="mhead">[A-Za-z]+ (\d{4})</div>', doc)
+    return max(ys) if ys else "9999"
+
+
 MONTHS_LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
                "November", "December"]
 
@@ -127,8 +145,15 @@ def main():
     doc = open(PAGE, encoding="utf-8", errors="replace").read()
     today = eastern_today().isoformat()
     rows = ahead_rows(doc, today)
-    if not rows:
-        print("  REFUSING: 0 ahead rows parsed from /calendar -- markup changed?"); sys.exit(2)
+    # 2026-12-30 (run 52801999219): Cogent's Dec 30 goal date moved to Mar 30, 2027, leaving no 2026 goal date ahead on
+    # the 2026 grid, and this refusal stopped the build. The markup check is that the page still has /pdufa/ rows;
+    # zero AHEAD rows at year end is a true state, and the ItemList then lists none (build_hub_lede's year-end sentence).
+    # Red team: a /pdufa/ row with no readable date (a date-format change) is still a markup break, so at least one
+    # /pdufa/ row must carry an ISO day or a month/quarter window.
+    # Zero ahead is accepted only from December of the grid's last year on; earlier in the year it is still refused.
+    if not rows and not (dated_rows(doc) and today >= f"{grid_year(doc)}-12-01"):
+        print("  REFUSING: 0 ahead rows on /calendar, and it is not year end with dated /pdufa/ rows -- markup changed?")
+        sys.exit(2)
     items = build_items(rows)
     il = {"@context": "https://schema.org", "@type": "ItemList",
           "name": "2026 FDA PDUFA Calendar", "numberOfItems": len(items),

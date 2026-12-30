@@ -51,7 +51,12 @@ def test_calendar_itemlist_matches_rows():
     items = il["itemListElement"]
     urls = [re.sub(r"^https://www\.pdufa\.bio", "", it["item"]["url"]) for it in items]
     rows = _ahead_hrefs(doc, eastern_today().isoformat())
-    assert rows, "0 ahead rows parsed from /calendar -- markup changed"
+    # 2026-12-30: at year end the 2026 grid can have no goal date ahead (Cogent's Dec 30 date moved to 2027); the
+    # markup check is that dated /pdufa/ rows still parse and it is December or later, and the ItemList must be empty.
+    import sync_calendar_itemlist as S  # noqa: E402  (the writer's own year-end rule)
+    today = eastern_today().isoformat()
+    assert rows or (S.dated_rows(doc) and today >= f"{S.grid_year(doc)}-12-01"), \
+        "0 ahead rows parsed from /calendar before the grid's last month -- markup changed"
     assert il.get("numberOfItems") == len(items), \
         f"numberOfItems {il.get('numberOfItems')} != {len(items)} ListItems"
     extra = sorted(set(urls) - set(rows))

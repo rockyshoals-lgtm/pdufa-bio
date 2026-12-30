@@ -21,13 +21,17 @@ import sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, HERE)
 from site_dates import eastern_today  # noqa: E402
+from readout_tip import LABEL as TIP_LABEL  # noqa: E402
 
 PAGE = os.path.join(HERE, "pdufa_site_src", "readouts", "index.html")
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
           "October", "November", "December"]
 RES = re.compile(r"(?:Sponsor release|Company-posted presentation) \d{4}-\d{2}-\d{2}|Stopped per company \d{4}-\d{2}-\d{2}|(?:Terminated|Withdrawn|Suspended) per ClinicalTrials\.gov|"
                  r"(?:No topline found|Scheduled date passed; no company results release found) as of \d{4}-\d{2}-\d{2}|Results posted on ClinicalTrials\.gov \d{4}-\d{2}-\d{2}|"
-                 r"Trial completed per ClinicalTrials\.gov; no sponsor result on record|Window passed; not yet checked")
+                 r"Trial completed per ClinicalTrials\.gov; no sponsor result on record|Window passed; not yet checked|"
+                 # 2026-12-30: a trial-in-progress poster's row (readout_tip.py; Geron's IMAGINE #3402, Dec 13, 2026)
+                 # states the company's dated release of the poster, as build_readout_results.py prints it
+                 + re.escape(TIP_LABEL) + r", company release \d{4}-\d{2}-\d{2}")
 
 
 def main():

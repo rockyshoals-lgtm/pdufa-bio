@@ -87,7 +87,9 @@ def states_quarter(q, d):
     n = (d.month - 1) // 3 + 1
     y, yy = d.year, str(d.year)[2:]
     pats = [
-        rf"\b{ORD_Q[n]}[- ]quarter(?: of)?(?: (?:calendar|fiscal) year)?(?: of)?(?: the year)?,? (?:of )?{y}\b",
+        # 2026-12-30: "Topline results are expected in the first calendar quarter of 2027" (Anavex 8-K, Dec 29) states
+        # Q1 2027; "calendar" may stand before "quarter" (never "fiscal", whose quarters need not be calendar ones).
+        rf"\b{ORD_Q[n]}[- ](?:calendar )?quarter(?: of)?(?: (?:calendar|fiscal) year)?(?: of)?(?: the year)?,? (?:of )?{y}\b",
         rf"\b{ORD_Q[n]}[- ]quarter\b[^.;]{{0,40}}\b{y}\b",
         # 2026-11-26: "Two Phase 2 readouts anticipated in 2027: ACP-211 ... in the second half and ... in the fourth
         # quarter" (Acadia) states the year once, before a colon that introduces the list. Same sentence only.

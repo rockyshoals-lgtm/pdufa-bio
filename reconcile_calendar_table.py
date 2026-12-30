@@ -32,7 +32,9 @@ except Exception:
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, "pdufa_site_src")
-TODAY = dt.datetime.now(dt.timezone.utc).date().isoformat()
+sys.path.insert(0, HERE)
+from site_dates import eastern_today  # noqa: E402
+TODAY = eastern_today().isoformat()      # 2026-12-30: Eastern, as the pages are; UTC turned the day at 7 PM ET
 
 STOP = {"the", "and", "with", "plus", "for", "cream", "oral", "tablet", "injection", "acid",
         "sodium", "dose", "low", "high", "gene", "therapy", "cell", "immunotherapy"}
@@ -160,9 +162,13 @@ def reconcile(path, events, dry):
 
     def fix(m):
         href, tk, date, dtext = m.groups()
-        if date < TODAY:
-            return m.group(0)                      # past/decided-pending rows: not ours
         ev = match(events, tk, date, toks(re.sub(r"<[^>]+>", " ", dtext)))
+        if date < TODAY:
+            # past/decided-pending rows are not ours, with one exception (2026-12-30): an open goal date the sponsor
+            # moved LATER after its old day passed (Cogent's Dec 30, 2026 -> Mar 30, 2027, if no build lands on Dec 30)
+            # still moves, same ticker only, so the old day does not stay on the page as a goal date.
+            if not (isinstance(ev, dict) and ev["t"] == tk and ev["d"] > date):
+                return m.group(0)
         if ev is None or ev == "ambiguous":
             # Same ticker+date in the dataset but a DIFFERENT drug named on the row: the row
             # text is wrong, not the event. Found live: BBIO's row said literally 'EX-99' (a
