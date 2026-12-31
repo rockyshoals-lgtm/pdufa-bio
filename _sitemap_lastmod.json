@@ -145,9 +145,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-31",
-"hash": "85480222c20c045b",
+"hash": "26e64a9bae30aa59",
 "hv": 3,
-"ts": "2026-12-31T06:22:54-05:00"
+"ts": "2026-12-31T08:23:07-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-12-25",
@@ -635,9 +635,9 @@
 },
 "pdufa_site_src/corrections/index.html": {
 "date": "2026-12-31",
-"hash": "bfbc4eeb5118b3c4",
+"hash": "5dbd2b81d0abca13",
 "hv": 3,
-"ts": "2026-12-31T06:22:55-05:00"
+"ts": "2026-12-31T08:23:11-05:00"
 },
 "pdufa_site_src/coverage/index.html": {
 "date": "2026-12-27",
@@ -2722,9 +2722,9 @@
 },
 "pdufa_site_src/crl/index.html": {
 "date": "2026-12-31",
-"hash": "02237170d3b54e2e",
+"hash": "438daf15aad73cf2",
 "hv": 3,
-"ts": "2026-12-31T06:22:56-05:00"
+"ts": "2026-12-31T08:23:12-05:00"
 },
 "pdufa_site_src/crl/letter/bl-125706-2023-08-01/index.html": {
 "date": "2026-12-18",
@@ -16489,10 +16489,10 @@
 "ts": "2026-12-30T06:17:05-05:00"
 },
 "pdufa_site_src/fda-approval-rate/index.html": {
-"date": "2026-12-30",
-"hash": "3acae43cff8da388",
+"date": "2026-12-31",
+"hash": "ecdda9537e43cd63",
 "hv": 3,
-"ts": "2026-12-30T08:23:07-05:00"
+"ts": "2026-12-31T08:23:08-05:00"
 },
 "pdufa_site_src/fda-approvals/2025/april/index.html": {
 "date": "2026-12-25",

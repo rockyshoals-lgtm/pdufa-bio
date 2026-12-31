@@ -32,7 +32,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-fe59686061746c1c9f1e@pdufa.bio
-DTSTAMP:20261231T105927Z
+DTSTAMP:20261231T125953Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:RFL PDUFA: Remibetadex (formerly Trappsol Cyclo) - Niemann-Pick dis
@@ -47,7 +47,7 @@ DESCRIPTION:Remibetadex (formerly Trappsol Cyclo) - Niemann-Pick disease ty
  -treatment-of-niemann-pick-disease-type-c.html\npdufa.bio: https://www.pdu
  fa.bio/pdufa/RFL-remibetadex-npc\nAll-day\, on the US Eastern date. Facts 
  only\, not investment advice.
-LAST-MODIFIED:20261231T105927Z
+LAST-MODIFIED:20261231T125953Z
 URL:https://www.pdufa.bio/pdufa/RFL-remibetadex-npc
 TRANSP:TRANSPARENT
 END:VEVENT
