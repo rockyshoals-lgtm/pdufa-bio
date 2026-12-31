@@ -273,10 +273,12 @@ def main():
                 # decided". Both forms are read; the sum rule is unchanged.
                 m = re.search(r"(\d+) FDA decision dates.*?(\d+) are still ahead, and (\d+) "
                               r"have been decided", text, re.S)
-                m2 = re.search(r"(\d+) FDA PDUFA goal dates? (?:are|is) still ahead in \d{4}.*?This page lists (\d+) "
+                # 2026-12-30: at year end the lede opens "No FDA PDUFA goal date is still ahead in 2026; 70 are already
+                # set for 2027 ..." (build_hub_lede's year-end sentence); "No" is 0 ahead and the sum rule still holds.
+                m2 = re.search(r"(\d+|No) FDA PDUFA goal dates? (?:are|is) still ahead in \d{4}.*?This page lists (\d+) "
                                r"FDA decision dates.*?(\d+) of them have been decided", text, re.S)
                 if m2:
-                    ahead, tot, dec = (int(x) for x in m2.groups())
+                    ahead, tot, dec = (0 if x == "No" else int(x) for x in m2.groups())
                 if m or m2:
                     if m:
                         tot, ahead, dec = (int(x) for x in m.groups())
