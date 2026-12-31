@@ -22,7 +22,7 @@
   "checked": "2026-10-10"
  },
  "pdufa_cogt_2026-12-30": {
-  "description": "Cogent's bezuclastinib NDA for nonadvanced systemic mastocytosis (SUMMIT) has an FDA goal date of March 30, 2027, per Cogent's December 30, 2026 8-K.",
+  "description": "Cogent's bezuclastinib NDA for NonAdvSM (SUMMIT) has an FDA goal date of March 30, 2027, extended from December 30, 2026, per Cogent's December 30, 2026 8-K.",
   "sentence": "Per Cogent's August 10, 2026 8-K, the PDUFA date for bezuclastinib in nonadvanced systemic mastocytosis (the SUMMIT application) was December 30, 2026; per Cogent's December 30, 2026 8-K, the FDA extended it by three months, to March 30, 2027. The PDUFA date for bezuclastinib in GIST (PEAK) was November 30, 2026; the FDA approved the GIST application, as Ekitna, on November 24, 2026.",
   "source_label": "Cogent Biosciences 8-K, August 10, 2026",
   "source_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm",
@@ -77,5 +77,9 @@
    }
   ],
   "checked": "2026-12-11"
+ },
+ "pdufa_cort_2026-12-17": {
+  "description": "Corcept's relacorilant NDA for hypercortisolism has an FDA goal date of March 17, 2027, extended from December 17, 2026, per Corcept's Dec 11, 2026 release.",
+  "checked": "2026-12-31"
  }
 }
