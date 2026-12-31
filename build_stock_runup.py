@@ -245,15 +245,26 @@ def render(ticker, live, ev, cohort):
         if n > 12:
             o.append(f'<div style="font-size:12px;color:var(--mut2);margin-top:6px">'
                      f'Showing the 12 most recent of {n}.</div>')
+        # 2026-12-31: a 2025-on decision with no page is not a research-set row; its announcement is linked on
+        # /runup-by-year (runup_study_decision_sources.json)
+        def _no_page(e):
+            return not _date_cell(e).startswith("<a ")
+        n_old = sum(1 for e in ev if _no_page(e) and (e["date"] or "")[:10] < "2025-01-01")
+        n_new = n - n_pages - n_old
         if n_pages < n:
-            o.append(f'<div style="font-size:12px;color:var(--mut2);margin-top:6px">'
-                     + (f'Linked dates have a page in our decision archive. ' if n_pages else '')
-                     # "These 1 is a decision" read wrong where a ticker's only study event is a research row
-                     + (("This decision is" if n == 1 else f"These {n} are decisions") if not n_pages else
-                        f'The other {n - n_pages} ' + ("is a decision" if n - n_pages == 1 else "are decisions"))
-                     + f' from the 2020 to 2024 research set '
-                     f'the study began with, which has no per-decision pages, so the decision history above '
-                     f'does not list {"it" if n - n_pages == 1 else "them"}.</div>')
+            parts = []
+            if n_pages:
+                parts.append("Linked dates have a page in our decision archive.")
+            if n_old:
+                lead = (("This decision is" if n == 1 else f"These {n} are decisions") if n_old == n else
+                        f"{n_old} " + ("is a decision" if n_old == 1 else "are decisions"))
+                parts.append(f"{lead} from the 2020 to 2024 research set the study began with, which has no per-decision "
+                             f"pages, so the decision history above does not list {'it' if n_old == 1 else 'them'}.")
+            if n_new:
+                lead = f"{n_new} " + ("decision from 2025 on has" if n_new == 1 else "decisions from 2025 on have")
+                parts.append(f'{lead} no page of {"its" if n_new == 1 else "their"} own; '
+                             f'<a href="/runup-by-year#no-page">the study page links each announcement</a>.')
+            o.append('<div style="font-size:12px;color:var(--mut2);margin-top:6px">' + " ".join(parts) + '</div>')
 
         if n >= MIN_N_FOR_MEDIAN:
             m1 = statistics.median([e["t1"] for e in ev])

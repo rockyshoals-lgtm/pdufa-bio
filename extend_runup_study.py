@@ -55,7 +55,62 @@ KEY = load_key()
 def bars(t, start, end):
     """[(date, close, volume)] ascending, split-adjusted. 2026-11-10: price_source (FMP primary, Polygon fallback)."""
     import price_source
-    return price_source.daily(t, start, end)
+    b = price_source.daily(t, start, end)
+    if b:
+        return b
+    return saved_bars(t, start, end)
+
+
+_SAVED = None
+
+
+def saved_bars(t, start, end):
+    """[(date, close, 0)] from the closes already committed in this repo, when the feed returns nothing (FMP's data cap,
+    2026-12-09 on). Two sources only, never spliced:
+      stock_runup_cache.json                          Polygon closes recorded before the 2026-11-10 cutover
+      _chart_pxcache.json, conf_study/px_fmp.json     FMP closes saved by earlier builds
+    One series must run from the T-90 session (main() refuses a shorter one) to at least nine calendar days after the
+    decision (`end` is 20 days after it); if it starts too late for T-120, that figure stays blank. Where a second series covers the same days, every
+    shared close has to agree within 1%, or the window is refused. Tickers in _price_hold.json use Polygon only.
+    Volume is not on file, so vol_ratio stays blank."""
+    global _SAVED
+    if _SAVED is None:
+        _SAVED = []
+        for f in ("stock_runup_cache.json", "_chart_pxcache.json", os.path.join("conf_study", "px_fmp.json")):
+            try:
+                _SAVED.append((f, json.load(open(os.path.join(HERE, f), encoding="utf-8"))))
+            except (OSError, ValueError):
+                pass
+        try:
+            hold = json.load(open(os.path.join(HERE, "_price_hold.json"), encoding="utf-8"))
+        except (OSError, ValueError):
+            hold = {}
+        _SAVED.append(("hold", hold))
+    hold = _SAVED[-1][1].get(t) or {}
+    lo = (dt.date.fromisoformat(start) + dt.timedelta(days=100)).isoformat()
+    hi = (dt.date.fromisoformat(end) - dt.timedelta(days=11)).isoformat()
+    series = []
+    for f, data in _SAVED[:-1]:
+        raw = data.get(t)
+        if not raw or (f != "stock_runup_cache.json" and hold.get("before", "") > start):
+            continue
+        pts = raw.items() if isinstance(raw, dict) else [(x[0], x[1]) for x in raw]
+        w = sorted((d[:10], float(c)) for d, c in pts if c and start <= d[:10] <= end)
+        if w:
+            series.append((f, w))
+    full = [(f, w) for f, w in series if w[0][0] <= lo and w[-1][0] >= hi]
+    if not full:
+        return []
+    f0, best = full[0]
+    for f, w in series:
+        if f == f0:
+            continue
+        m = dict(w)
+        off = [d for d, c in best if d in m and abs(m[d] / c - 1) > 0.01]
+        if off:
+            print(f"   saved closes refused for {t} {start}..{end}: {f0} and {f} differ on {len(off)} day(s), first {off[0]}")
+            return []
+    return [(d, c, 0) for d, c in best]
 
 
 def mcap_tier(mcap):
@@ -116,10 +171,18 @@ def main():
     # 2026-11-18: only primary-sourced decisions enter, labelled from their own page (runup_study_events.py). A
     # page that is unverified today and sourced later enters then; a second page for a price event already in
     # the study (same ticker, same eve close) never does.
-    from runup_study_events import decision_facts, eligibility, excluded_keys, load_exclusions
+    from runup_study_events import (decision_facts, eligibility, excluded_keys, load_decision_sources,
+                                    load_exclusions)
     excl = load_exclusions()
     # curate_runup_study.py removed these as a second row of one FDA action or one price event; don't re-price them
-    same = excluded_keys("same ")
+    same = excluded_keys("same ") | excluded_keys("no fresh US price")
+    # 2026-12-31: decisions with no page, each with a dated announcement (runup_study_decision_sources.json)
+    sourced = {}
+    for k, e in load_decision_sources().items():
+        tk, d = k.split("-", 1)
+        if e.get("in_study") and (tk, d) not in dec:
+            sourced[(tk, d)] = e
+            dec[(tk, d)] = e["outcome"]
     have_eve = {(r["ticker"], (r.get("eve_date") or "")[:10]) for r in existing}
     facts = {}
     for k in list(dec):
@@ -131,7 +194,8 @@ def main():
         if not ok:
             dec.pop(k)
             continue
-        facts[k] = f
+        facts[k] = f or ({"drug": sourced[k]["drug"], "indication": sourced[k].get("indication", "")}
+                         if k in sourced else None)
         if f and f["outcome"] in ("APPROVAL", "CRL"):
             dec[k] = f["outcome"]
     todo = sorted([k for k in dec if k not in have], key=lambda x: x[1])
@@ -145,7 +209,7 @@ def main():
     added, skipped = [], []
     for n, (tk, d) in enumerate(todo, 1):
         pd = dt.date.fromisoformat(d)
-        b = bars(tk, (pd - dt.timedelta(days=200)).isoformat(),
+        b = bars(tk, (pd - dt.timedelta(days=260)).isoformat(),
                  (pd + dt.timedelta(days=20)).isoformat())
         if len(b) < 95:
             skipped.append((tk, d, f"only {len(b)} bars")); continue
@@ -159,6 +223,16 @@ def main():
                 break
         if eve_i is None or eve_i < 92 or eve_i + 1 >= len(closes):
             skipped.append((tk, d, "insufficient window around eve")); continue
+        # 2026-12-31: the eve and the next bar must be the sessions on either side of the decision. A feed that omits
+        # days without a trade would otherwise measure the move over the wrong days.
+        from sync_decision_runup_chip import nyse_closed
+        prev, nxt = pd - dt.timedelta(days=1), pd
+        while nyse_closed(prev.isoformat()):
+            prev -= dt.timedelta(days=1)
+        while nyse_closed(nxt.isoformat()):
+            nxt += dt.timedelta(days=1)
+        if dates[eve_i] != prev.isoformat() or dates[eve_i + 1] != nxt.isoformat():
+            skipped.append((tk, d, f"no close on {prev} or {nxt}")); continue
         eve_p = closes[eve_i]
 
         def pct(back):
@@ -176,6 +250,10 @@ def main():
         base = [v for v in vols[max(0, eve_i - 30):eve_i] if v]
         dec_vol = vols[eve_i + 1] if eve_i + 1 < len(vols) else vols[eve_i]
         vr = (dec_vol / (sum(base) / len(base))) if base else ""
+        # 2026-12-31: a foreign share quoted over the counter can go days without a US trade; the feed repeats the last
+        # close. That is not a price reaction (curate_runup_study.no_trade_reason removes any such row on file).
+        if (base and not dec_vol) or (len(closes) > eve_i + 1 and len(set(closes[max(0, eve_i - 5):eve_i + 2])) == 1):
+            skipped.append((tk, d, "no fresh US price on the decision day")); continue
 
         if (tk, dates[eve_i]) in have_eve:
             skipped.append((tk, d, f"same price event as a study row (eve {dates[eve_i]})")); continue
@@ -204,6 +282,11 @@ def main():
             "T-45_T-7": frac(45, 7), "T-45_T-3": frac(45, 3), "T-45_T-1": frac(45, 1),
             "T-25_T-7": frac(25, 7), "T-25_T-3": frac(25, 3), "T-25_T-1": frac(25, 1),
         })
+        import add_t120_baseline as t120
+        if not t120.held(tk, d):   # the same measurement add_t120_baseline.py makes, from the closes already in hand
+            for c, v in t120.compute([(x[0], x[1]) for x in b], d).items():
+                if c in cols:
+                    row[c] = f"{v:.6f}"
         added.append(row)
         have_eve.add((tk, dates[eve_i]))
         if n % 20 == 0:
@@ -211,10 +294,10 @@ def main():
         time.sleep(0.09)
 
     print(f"\ncomputed {len(added)} new rows | skipped {len(skipped)} (no usable price history)")
-    for s in skipped[:12]:
+    for s in skipped[:40]:
         print(f"   skip {s[0]:6s} {s[1]}  {s[2]}")
-    if skipped[12:]:
-        print(f"   ... and {len(skipped)-12} more")
+    if skipped[40:]:
+        print(f"   ... and {len(skipped)-40} more")
     if added:
         yr = {}
         for r in added:

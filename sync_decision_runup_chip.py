@@ -195,6 +195,37 @@ def expected(fig, tk, d):
     return (run_text(t1) if t1 is not None else None), (day_text(d1) if d1 is not None else None)
 
 
+NO_TRADE = "Price reaction"
+
+
+def no_trade_pages():
+    """Pages whose study row was taken out because the feed had no fresh US price on the decision day
+    (curate_runup_study.no_trade_reason)."""
+    p = os.path.join(HERE, "runup_study_excluded.csv")
+    if not os.path.exists(p):
+        return set()
+    return {(r["ticker"].strip().upper(), r["pdufa_date"][:10]) for r in csv.DictReader(open(p, encoding="utf-8"))
+            if r.get("reason", "").startswith("no fresh US price")}
+
+
+def not_traded(doc, tk):
+    """No run-up, no decision-day move: one row saying why, in their place."""
+    # "Daily closes ... are not loaded yet ... rebuilt with them once they are" promises figures that will not come. The
+    # comment keeps the words other steps look for to tell a page with no price figures (build_ticker_faq.py,
+    # mark_event_pages_decided.py, rewrite_decision_snippets.py, fix_meta_lengths.py).
+    doc = re.sub(r"Daily closes through the decision day are not loaded yet[^<]*",
+                 f"No run-up chart or figure is shown: our price feed has no fresh US price for {tk} on the decision day."
+                 "<!--closes through the decision day are not loaded yet-->", doc, count=1)
+    if f"<span>{NO_TRADE}</span>" in doc:
+        return doc
+    doc = DAY_ROW.sub("", RUN_ROW.sub("", doc, count=1), count=1)
+    m = OUTCOME_ROW.search(doc)
+    if not m:
+        return doc
+    return (doc[:m.end()] + f'<div class="kv"><span>{NO_TRADE}</span><b>not measured: our price feed has no '
+            f"fresh US price for {tk} on the decision day</b></div>" + doc[m.end():])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -203,6 +234,7 @@ def main():
     eves = study_eves()
     import fix_chart_captions as fcc
     ds = fcc.pairs()
+    quiet = no_trade_pages()
     changed = removed = day_fixed = day_added = run_added = run_removed = 0
     for p in sorted(glob.glob(os.path.join(SITE, "fda-decision", "*", "index.html"))):
         pid = os.path.basename(os.path.dirname(p))
@@ -241,6 +273,8 @@ def main():
             else:
                 day_added += nd != new
             new = nd
+        elif (tk, d) in quiet and (tk, d) not in fig:
+            new = not_traded(new, tk)
         elif DAY_CHIP.search(new):
             # a move the old app recorded for an event the study did not measure: say that, rather than imply a basis
             cur = DAY_CHIP.search(new).group(0)

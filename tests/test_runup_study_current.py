@@ -30,6 +30,10 @@ Checks:
      taken on trust; 23% of it was trial readouts the old pipeline read as approvals or CRLs. Every research row the
      file keeps out is out of the study, and every entry names a reason or a source.
      Plant: PLANT_RUNUP_STUDY=research (a trial readout put back in the study) must FAIL.
+  8. (2026-12-31) Every 2025-on row with no decision page has an in-study entry in runup_study_decision_sources.json: an
+     https announcement, a quote, a drug and an outcome, and the row carries them. No row rests on a day the share did
+     not trade (curate_runup_study.no_trade_reason): CAMRF's Dec 18, 2026 CRL showed a 0.0% move on a repeated close.
+     Plants: PLANT_RUNUP_STUDY=nopage and =notrade must FAIL.
 
     python tests/test_runup_study_current.py
 """
@@ -65,7 +69,7 @@ def main():
     # curate_runup_study.py removed with a reason (runup_study_excluded.csv) is accounted for, not missing.
     sys.path.insert(0, HERE)
     from runup_study_events import decision_facts, eligibility, excluded_keys, load_exclusions
-    excl, gone = load_exclusions(), excluded_keys("same ")   # a second page of one FDA action or price event
+    excl, gone = load_exclusions(), excluded_keys("same ") | excluded_keys("no fresh US price")   # a second page of one FDA action or price event
     facts = {k: decision_facts(*k) for k in arch}
     elig = {k for k in arch if eligibility(k[0], k[1], facts[k], excl)[0]
             and f"{k[0]}_{k[1].replace('-', '')}" not in gone}
@@ -224,6 +228,43 @@ def main():
               "runup_study_stats.py. An outcome that differs: re-read the entry's source; correct the entry or the row.")
     else:
         print(f"  PASS: every 2020-2024 research row ({len(res_rows):,}) has a source on record and its outcome")
+
+    # 2026-12-31: decisions with no page are held to their entry, and a price that did not trade is not a reaction
+    from curate_runup_study import no_trade_reason
+    from runup_study_events import load_decision_sources
+    sources, src_bad, n_np = load_decision_sources(), [], 0
+    for k, e in sorted(sources.items()):
+        if e.get("in_study"):
+            for fld in ("source", "quote", "drug", "indication", "announce_date"):
+                if not e.get(fld):
+                    src_bad.append(f"runup_study_decision_sources.json {k}: an in-study entry needs its {fld}")
+            if not str(e.get("source", "")).startswith("https://") or e.get("outcome") not in ("APPROVAL", "CRL"):
+                src_bad.append(f"runup_study_decision_sources.json {k}: needs an https source and an outcome")
+        elif not e.get("reason"):
+            src_bad.append(f"runup_study_decision_sources.json {k}: an entry kept out of the study needs its reason")
+    plant = os.environ.get("PLANT_RUNUP_STUDY")
+    for r in rows:
+        tk, d = r["ticker"].strip().upper(), r["pdufa_date"][:10]
+        nt = no_trade_reason(dict(r, post_1d="0.0", vol_ratio="0.0") if plant == "notrade" and r is rows[-1] else r)
+        if nt:
+            src_bad.append(f"{tk} {d}: {nt}")
+        e = sources.get(f"{tk}-{d}")
+        if d < ARCHIVE_START or facts.get((tk, d)) or decision_facts(tk, d):
+            continue
+        n_np += 1
+        want = ((e or {}).get("drug"), (e or {}).get("outcome"))
+        if (r.get("asset"), r.get("outcome")) != want or (plant == "nopage" and n_np == 1):
+            src_bad.append(f"{tk} {d}: study says {r.get('asset', '')[:40]} / {r.get('outcome')}, its entry says {want}")
+    if plant == "nopage" and not n_np:
+        src_bad.append("PLANT: no page-less row to break")
+    if src_bad:
+        ok = False
+        print(f"\nFAIL: {len(src_bad)} problem(s) with decisions that have no page, or with untraded prices:")
+        for x in src_bad[:15]:
+            print(f"   {x}")
+        print("   fix: runup_study_decision_sources.json, then python curate_runup_study.py && python runup_study_stats.py")
+    else:
+        print(f"  PASS: {n_np} decision(s) without a page match their sourced entries; no row rests on an untraded day")
 
     stats = json.load(open(STATS, encoding="utf-8"))
     if stats.get("n_events") != len(rows):
