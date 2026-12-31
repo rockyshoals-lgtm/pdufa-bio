@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "horizon_days": 60,
  "sponsors": {
   "AGIO": {
@@ -8,7 +8,6 @@
     "2027-02-01"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -20,7 +19,6 @@
     "2027-02-28"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -43,7 +41,6 @@
     "2027-02-23"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -157,7 +154,6 @@
     "2027-02-28"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -203,7 +199,6 @@
     "2027-02-28"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -215,7 +210,6 @@
     "2027-02-07"
    ],
    "channels": [
-    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],

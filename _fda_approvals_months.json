@@ -17451,7 +17451,7 @@
 "complete": true
 },
 "2026-11": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "items": [
 {
 "app": "BLA761433",
@@ -17982,7 +17982,7 @@
 "class": "Type 1 - New Molecular Entity",
 "date": "2026-11-17",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220936Orig1s000ltr.pdf",
-"label": "",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220936s000lbl.pdf",
 "priority": "PRIORITY",
 "products": [
 {
@@ -18337,7 +18337,7 @@
 "complete": true
 },
 "2026-12": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "items": [
 {
 "app": "NDA213051",
@@ -18842,7 +18842,7 @@
 {
 "app": "BLA761145",
 "brand": "Darzalex Faspro",
-"generic": "daratumumab and hyaluronidase-fihj",
+"generic": "daratumumab and hyaluronidase-fihj (human recombinant)",
 "sponsor": "Janssen Biotech",
 "kind": "efficacy supplement",
 "sub": "SUPPL-40",
@@ -19053,7 +19053,7 @@
 "class": "Efficacy",
 "date": "2026-12-18",
 "letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125476Orig1s067;761133Orig1s015ltr.pdf",
-"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/125476s067lbl.pdf",
+"label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/125476s067,761133s015lbl.pdf",
 "priority": "STANDARD",
 "products": [
 {
@@ -19085,6 +19085,26 @@
 "form": "TABLET",
 "route": "ORAL",
 "strength": "25MG"
+}
+]
+},
+{
+"app": "NDA219107",
+"brand": "Yairpa",
+"generic": "glycopyrrolate",
+"sponsor": "Apiject Systems Corp",
+"kind": "new application",
+"sub": "ORIG-1",
+"class": "Type 5 - New Formulation or New Manufacturer",
+"date": "2026-12-18",
+"letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219107Orig1s000ltr.pdf",
+"label": "",
+"priority": "STANDARD",
+"products": [
+{
+"form": "INJECTABLE",
+"route": "INTRAMUSCULAR",
+"strength": "0.1MG/0.5ML"
 }
 ]
 },
@@ -19159,7 +19179,7 @@
 ]
 }
 ],
-"openfda_total": 221,
+"openfda_total": 222,
 "complete": true
 }
 }
