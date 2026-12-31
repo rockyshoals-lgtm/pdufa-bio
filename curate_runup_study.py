@@ -42,10 +42,29 @@ except Exception:
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from runup_study_events import (EXCLUDED_CSV, decision_facts, eligibility, expected_indication,  # noqa: E402
-                                RESEARCH_SOURCES, load_exclusions, load_research_sources,
-                                load_sourced_indications)
+                                RESEARCH_SOURCES, load_decision_sources, load_exclusions,
+                                load_research_sources, load_sourced_indications)
 
 CSVF = os.path.join(HERE, "pdufa_runup_bifrost_v2.csv")
+
+
+def no_trade_reason(r):
+    """A price that did not trade is not a reaction. An over-the-counter foreign share can go weeks without a US trade;
+    the feed then repeats the last close and reports no volume. Found 2026-12-31: CAMRF and HNSBF, Dec 18, 2026 CRLs,
+    were in the study with a 0.0% decision-day move on no trades; ZLDPF Mar 22, 2021 the same."""
+    def num(k):
+        try:
+            return float(r.get(k))
+        except (TypeError, ValueError):
+            return None
+    day = num("post_1d")
+    if day == 0 and num("vol_ratio") == 0:
+        return "no US trades on the decision day (zero volume, price unchanged): not a measured reaction"
+    if all(num(k) == 0 for k in ("runup_30d", "runup_14d", "runup_7d", "runup_5d", "runup_3d", "post_1d", "post_2d")):
+        return "no US trades around the decision (the same close for 30 sessions before and after): not a measured reaction"
+    return ""
+
+
 EXCL_COLS = ["cache_key", "ticker", "pdufa_date", "eve_date", "asset", "outcome", "reason", "kept_row"]
 
 
@@ -76,6 +95,14 @@ def main():
         if not ok:
             removed.append((r, why, ""))
             continue
+        nt = no_trade_reason(r)
+        if nt:
+            removed.append((r, nt, ""))
+            continue
+        e = None if f else load_decision_sources().get(f"{tk}-{d}")
+        if e and d >= "2025":   # a decision with no page: labels and outcome are its source entry's
+            r["asset"], r["indication"] = e["drug"], e.get("indication", "")
+            r["outcome"], r["outcome_bin"] = e["outcome"], "1" if e["outcome"] == "APPROVAL" else "0"
         if f:
             if f["drug"] and r.get("asset", "") != f["drug"]:
                 relabelled.append((tk, d, r.get("asset", ""), f["drug"]))

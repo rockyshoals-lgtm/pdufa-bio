@@ -35,9 +35,13 @@ EXCLUSIONS = os.path.join(HERE, "runup_study_exclusions.json")
 EXCLUDED_CSV = os.path.join(HERE, "runup_study_excluded.csv")
 INDICATIONS = os.path.join(HERE, "runup_study_indications.json")
 RESEARCH_SOURCES = os.path.join(HERE, "runup_study_research_sources.json")
+DECISION_SOURCES = os.path.join(HERE, "runup_study_decision_sources.json")
+STUDY_CSV = os.path.join(HERE, "pdufa_runup_bifrost_v2.csv")
 # The /fda-decision archive starts 2025-01-02. From then on every study row must match a published decision
 # page; a row whose page was retired (a moved date, a royalty holder's duplicate, the false SELLAS CRL) is not a
 # published decision. Rows before this date are the 2020-2024 research set, which has no per-event pages.
+# 2026-12-31: or an in-study entry in runup_study_decision_sources.json. Matching Drugs@FDA's own 2025-2026 approvals
+# against the study found decisions the site has no page for; each entry holds the dated announcement and FDA letter.
 ARCHIVE_START = "2025-01-01"
 
 
@@ -97,12 +101,31 @@ def load_exclusions():
     return {k: v for k, v in json.load(open(EXCLUSIONS, encoding="utf-8")).get("pages", {}).items()}
 
 
+def _kept_gone(r, rows):
+    """True when a row was removed as a duplicate of one row (kept_row) that has itself left the study since. The
+    removal then holds nothing: RGNX's Feb 9, 2026 CRL was dropped as a duplicate of a Feb 8 page that was later
+    retired, so the study lost the decision altogether (found 2026-12-31)."""
+    m = re.match(r"([A-Z]{1,6}) (\d{4}-\d{2}-\d{2})\b", r.get("kept_row") or "")
+    if m and (m.group(1), m.group(2)) not in rows:
+        return True
+    # "same FDA action (BLA761061, action date 2025-09-26)" holds only while the page still names that action: JNJ's
+    # Sep 19, 2025 Tremfya page (supplement 26) had carried the Sep 26 date of supplements 28 and 29 until 2026-12-31
+    a = re.search(r"\(((?:NDA|BLA|ANDA)\d+), action date (\d{4}-\d{2}-\d{2})\)", r.get("reason") or "")
+    if a:
+        f = decision_facts(r["ticker"].strip().upper(), r["pdufa_date"][:10])
+        return bool(f and f.get("fda_action") and f["fda_action"] != (a.group(1), a.group(2)))
+    return False
+
+
 def excluded_keys(reason_prefix=""):
-    """cache_keys removed from the study (runup_study_excluded.csv), optionally only those whose reason starts so."""
+    """cache_keys removed from the study (runup_study_excluded.csv), optionally only those whose reason starts so.
+    A duplicate whose kept row is no longer in the study is not returned: nothing stands in for it."""
     if not os.path.exists(EXCLUDED_CSV):
         return set()
+    rows = {(r["ticker"].strip().upper(), r["pdufa_date"][:10])
+            for r in csv.DictReader(open(STUDY_CSV, encoding="utf-8-sig", errors="replace"))}
     return {r["cache_key"] for r in csv.DictReader(open(EXCLUDED_CSV, encoding="utf-8"))
-            if r.get("reason", "").startswith(reason_prefix)}
+            if r.get("reason", "").startswith(reason_prefix) and not _kept_gone(r, rows)}
 
 
 _RESEARCH = None
@@ -124,6 +147,19 @@ def load_research_sources():
     return _RESEARCH
 
 
+_DECISIONS = None
+
+
+def load_decision_sources():
+    """runup_study_decision_sources.json: 2025-on FDA decisions with no /fda-decision page, each with its dated public
+    announcement (in_study true) or the reason it is left out (in_study false)."""
+    global _DECISIONS
+    if _DECISIONS is None:
+        _DECISIONS = (json.load(open(DECISION_SOURCES, encoding="utf-8")).get("rows", {})
+                      if os.path.exists(DECISION_SOURCES) else {})
+    return _DECISIONS
+
+
 def load_sourced_indications():
     """runup_study_indications.json: indications read from a primary source for decision pages that carry none."""
     if not os.path.exists(INDICATIONS):
@@ -142,6 +178,9 @@ def expected_indication(tk, d, asset, facts=None, sourced=None):
     """
     facts = facts if facts is not None else decision_facts(tk, d)
     if facts is None:
+        e = load_decision_sources().get(page_id(tk, d))
+        if d[:10] >= ARCHIVE_START and e and e.get("in_study"):
+            return e.get("indication", ""), "runup_study_decision_sources.json"
         return None
     if facts.get("indication"):
         return facts["indication"], "decision page"
@@ -159,6 +198,11 @@ def eligibility(tk, d, facts=None, excl=None, research=None):
     excl = excl if excl is not None else load_exclusions()
     if facts is None:
         if d[:10] >= ARCHIVE_START:
+            e = load_decision_sources().get(page_id(tk, d))
+            if e and e.get("in_study") and e.get("source") and e.get("outcome") in ("APPROVAL", "CRL"):
+                return True, "decision without a page, dated announcement on record"
+            if e and not e.get("in_study"):
+                return False, "read 2026-12-31 and left out: " + e.get("reason", "")
             return False, "no published decision page (page retired or moved to another date)"
         if page_id(tk, d) in excl:   # a 2020-2024 research row checked and found not to be an FDA action
             return False, "research row re-checked: " + excl[page_id(tk, d)].get("reason", "")

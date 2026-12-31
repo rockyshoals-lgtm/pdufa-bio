@@ -153,6 +153,27 @@ def main():
     allp1 = med([fnum(r, "post_1d") for r in rows])
     appr_all = sum(1 for r in rows if r.get("outcome") == "APPROVAL")
 
+    # 2026-12-31: decisions from 2025 on with no /fda-decision page, each with its dated announcement
+    # (runup_study_decision_sources.json). They are listed below the method note, source linked.
+    from runup_study_events import decision_facts, load_decision_sources
+    src = load_decision_sources()
+    nopage = [(r, src[f"{r['ticker']}-{r['pdufa_date'][:10]}"]) for r in rows
+              if r["pdufa_date"][:4] >= "2025" and f"{r['ticker']}-{r['pdufa_date'][:10]}" in src
+              and decision_facts(r["ticker"], r["pdufa_date"][:10]) is None]
+    nopage.sort(key=lambda x: (x[0]["pdufa_date"], x[0]["ticker"]), reverse=True)
+    from html import escape as e
+    np_rows = "".join(
+        f"<tr><td class='y'>{r['pdufa_date'][:10]}</td><td>{e(r['ticker'])}</td><td>{e(s['drug'])}</td>"
+        f"<td>{'Approved' if s['outcome'] == 'APPROVAL' else 'CRL'}</td>"
+        f"<td><a href=\"{e(s['source'])}\" rel=\"nofollow noopener\">announcement</a></td></tr>" for r, s in nopage)
+    np_block = (f"""<h2 id="no-page">Decisions in the study without their own page</h2>
+<p class="note">{len(nopage):,} decisions from 2025 on were added after we matched the study against every 2025 and 2026 approval in
+Drugs@FDA, the FDA&rsquo;s released CRLs and its biologics approval lists on December 31, 2026. Each has a dated public
+announcement by the company or the FDA. The date is the announcement day, or the next trading day when markets were closed.</p>
+<div class="card" style="overflow-x:auto"><details><summary>Show all {len(nopage):,}</summary><table>
+<tr><th>Date</th><th>Ticker</th><th>Drug</th><th>Outcome</th><th>Source</th></tr>{np_rows}</table></details></div>
+""" if nopage else "")
+
     html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="index,follow,max-image-preview:large">
 <title>PDUFA Run-up by Year (2020-2026): {len(rows):,} FDA Decisions, Real Prices</title>
 <meta name="description" content="How biotech stocks actually behave into and out of an FDA decision, by year: {len(rows):,} PDUFA events from {dmin} to {dmax} with real daily closes. Median run-up, decision-day move, T+5 move and approval rate per year, plus decision-day move by market-cap tier. Free, sourced, no login.">
@@ -220,8 +241,7 @@ return from 120 trading days before the decision to the last session before it. 
 return from that same T-120 close to the highest close anywhere in the window, which is what was actually
 on the table for anyone who sold into the run-up rather than holding to the last session. <b>Decision day</b> is the first session on/after the decision versus the prior close.
 <b>T+5</b> is five sessions after the decision versus that same prior close. {"*" + str(TODAY.year) + " is a partial year." if str(TODAY.year) in byyr else ""}<br><br>
-<b>How each year was checked.</b> From 2025 every event is a decision in our archive with its own page and primary
-source ({sum(1 for r in rows if str(r.get("pdufa_date", ""))[:4] >= "2025"):,} events). The 2020 to 2024 events
+<b>How each year was checked.</b> From 2025 every event is an FDA decision with a primary source: {sum(1 for r in rows if str(r.get("pdufa_date", ""))[:4] >= "2025") - len(nopage):,} have their own page in our archive and {len(nopage):,} are <a href="#no-page">listed below</a> with their announcement ({sum(1 for r in rows if str(r.get("pdufa_date", ""))[:4] >= "2025"):,} events). The 2020 to 2024 events
 ({sum(1 for r in rows if str(r.get("pdufa_date", ""))[:4] < "2025"):,}) were re-checked on 2026-11-20 against the FDA&rsquo;s
 records, the company&rsquo;s own release or filing, or a dated report of the action, and rows that were not a PDUFA approval
 or CRL were removed (see Method &amp; limits); they have no per-decision pages.</div></div>
@@ -250,9 +270,10 @@ median is several times the large-cap median.</div></div>
 <h2>Method &amp; limits</h2>
 <p class="note">Universe: FDA decisions with usable daily price history, {dmin} to {dmax}, one row per price event
 (two decisions for one company on the same day count once, and a move that answers an approval and a CRL together
-is left out because it belongs to neither). From 2025 every event is a decision in our
-<a href="/decisions">published archive</a> with a primary FDA, SEC or company source, and its outcome is the one that
-source states; records whose outcome was only inferred from the share price, whose cited source was re-read and did
+is left out because it belongs to neither). From 2025 every event is an FDA decision with a primary FDA, SEC or company source, in our
+<a href="/decisions">published archive</a> or, for those without a page, <a href="#no-page">listed with their
+announcement</a>, and its outcome is the one that source states; approvals for which we found no dated public
+announcement (most are label updates) are left out; so are events on a day our price feed shows no US trading in the share; records whose outcome was only inferred from the share price, whose cited source was re-read and did
 not state the FDA action, or whose own page says the label was wrong, are left out. The 2020 to 2024 events come from the research set the study began with. On 2026-11-20
 each was re-checked against the FDA's own records (Drugs@FDA approvals, the FDA's published CRL letters), the company's own
 release or SEC filing, or for a few a dated trade report; each is dated to the day the action became public. Rows that
@@ -272,7 +293,7 @@ Medians hide dispersion, a typical move of a few percent coexists with a long ta
 partial current year is marked with an asterisk and will move as more decisions land. Market-cap tier is assigned
 from the company's size at the time we recorded the event. This is a description of what happened historically; it
 is not a prediction and not investment advice.</p>
-<p class="note">Reuse encouraged with attribution: &ldquo;pdufa.bio, PDUFA run-up study (n={len(rows):,},
+{np_block}<p class="note">Reuse encouraged with attribution: &ldquo;pdufa.bio, PDUFA run-up study (n={len(rows):,},
 {dmin} to {dmax})&rdquo;. See <a href="/research">all research</a> and the free
 <a href="/developers">API</a>.</p>
 

@@ -5,7 +5,7 @@ Found 2026-11-13: of 122 PDUFA rows in the public dataset, 54 had no run-up and 
 sets ({"t30": 0.38, "t7": -0.01, "t1": 0.0} on 31 rows, {"t30": 2.19, ...} on 21): placeholders by cohort, written once,
 published in /api/v1 as if each event's own. This rewrites the field from measured daily closes:
 
-  Decided rows   from the run-up study row for the same ticker within 45 days of the FDA action (pdufa_runup_bifrost_v2.csv,
+  Decided rows   from the run-up study row for the same ticker and decision date (pdufa_runup_bifrost_v2.csv,
                  the 1,885-event study): percent change into the eve close over 120 / 30 / 14 / 7 / 3 sessions, and the
                  move 1 and 5 sessions after. basis "decided".
   Upcoming rows  day-dated goals still ahead: the stock's run-up so far, last close versus 120 / 30 / 7 sessions earlier
@@ -66,7 +66,9 @@ def main():
                     gap = abs((dt.date.fromisoformat(x["pdufa_date"][:10]) - dt.date.fromisoformat(key)).days)
                 except ValueError:
                     continue
-                if gap <= 45 and (best is None or gap < best[0]):
+                # 2026-12-31: was 45 days. Every matched row had a gap of 0; with more decisions in the study a wider
+                # window would give a row another drug's run-up.
+                if gap == 0 and (best is None or gap < best[0]):
                     best = (gap, x)
             if best:
                 x = best[1]

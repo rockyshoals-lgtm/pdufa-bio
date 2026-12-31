@@ -3703,6 +3703,41 @@
    "was": "The JPM 2027 page showed Johnson & Johnson (JNJ) presenting on Monday, January 11, 2027 with no time.",
    "now": "It shows the time Johnson & Johnson's release gives: \"Management will participate in a Fireside Chat at 12:00 p.m. Eastern Time.\"",
    "source": "https://www.businesswire.com/news/home/20261209557146/en/"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/RGNX-2026-02-09",
+   "was": "The run-up study left out REGENXBIO's February 9, 2026 Complete Response Letter for RGX-121. It had been dropped as a duplicate of a February 8 page that was itself retired later, so neither counted.",
+   "now": "The event is back in the study, and its page shows the study's 120-day run-up and decision-day move.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526043342/rgnx-ex99_1.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/JNJ-2025-09-19",
+   "was": "The page's validation line gave September 26, 2025 as the FDA action date for Tremfya's subcutaneous induction approval in ulcerative colitis. That is the date of two other Tremfya supplements, and because of it the run-up study counted the two approvals as one.",
+   "now": "The line gives supplement 26 and its own action date, September 19, 2025, and the study counts it as its own event.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761061Orig1s026ltr.pdf"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/CAMRF-2026-12-18",
+   "was": "The page showed a 0.0% decision-day move and a 120-day run-up for CAMRF, Camurus's US over-the-counter share. Our price feed had repeated one close for weeks; the share had not traded.",
+   "now": "The page says the price reaction was not measured, and the event is out of the run-up study.",
+   "source": "pdufa.bio run-up study: the price feed's closes for CAMRF, November to December 2026"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/HNSBF-2026-12-18",
+   "was": "The page showed a 0.0% decision-day move and a 120-day run-up for HNSBF, Hansa Biopharma's US over-the-counter share. Our price feed shows no trading in it that day.",
+   "now": "The page says the price reaction was not measured, and the event is out of the run-up study.",
+   "source": "pdufa.bio run-up study: the price feed's volume for HNSBF on December 18, 2026"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/runup-by-year",
+   "was": "The run-up study missed announced FDA decisions from 2025 and 2026 that had no page on this site, and it counted Zealand Pharma's March 22, 2021 approval (ZLDPF) with a 0.0% move on a day the US share did not trade.",
+   "now": "We matched the study against every 2025 and 2026 approval in Drugs@FDA, the FDA's released Complete Response Letters and its biologics approval lists. The announced decisions it lacked are added as their closing prices allow and listed on the page with their sources, and the ZLDPF event is out.",
+   "source": "https://www.accessdata.fda.gov/scripts/cder/daf/"
   }
  ],
  "legacy": [
