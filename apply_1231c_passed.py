@@ -140,7 +140,8 @@ def main():
         if rid in HELD:
             r = by.get(rid) or {}
             res = (r.get("_d") or {}).get("resolution") or {}
-            if res.get("state") == "no_topline" and res.get("checked") == DAY:
+            # only this script's own note (its TAIL); apply_1231d_reported.py's hand-read notes stay
+            if res.get("state") == "no_topline" and res.get("checked") == DAY and str(res.get("searched")).endswith(TAIL):
                 del r["_d"]["resolution"]
                 n += 1
                 print(f"  {rid}: no-topline note taken off ({HELD[rid]})")

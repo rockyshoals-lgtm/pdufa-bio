@@ -67,6 +67,8 @@ def _expected(typ, st, dp, d, end, today, reg=None, res=None):
                 return LABEL + " " + str(res["date"])[:10]
             if res.get("kind") == "presentation":  # 2026-12-01: posted by the company, no press release
                 return "Company-posted presentation " + str(res["date"])[:10]
+            if res.get("kind") == "publication":  # 2026-12-31: a journal paper, not a company release
+                return "Published paper " + str(res["date"])[:10]
             return "Sponsor release " + str(res["date"])[:10]
         if res.get("state") == "company_stopped" and res.get("date"):
             return "Stopped per company " + str(res["date"])[:10]
