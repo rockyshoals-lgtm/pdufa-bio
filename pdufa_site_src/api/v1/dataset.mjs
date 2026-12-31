@@ -58176,5 +58176,45 @@ export default [
    "ta_basis": "indication named in company source: Vitiligo in patients of darker skin types (Fitzpatrick III-VI)",
    "listing": "Nasdaq: CUVL (Clinuvel 6-K exhibit 99.1, December 16, 2026: \u201cASX: CUV | Nasdaq: CUVL\u201d)"
   }
+ },
+ {
+  "id": "readout_slxn_2027-03-31",
+  "t": "SLXN",
+  "company": "Silexion Therapeutics Corp.",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "name": "SIL204 Phase 2/3 (locally advanced pancreatic cancer): initial biomarker data",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005954/exhibit_99-1.htm",
+  "ua": "2026-12-31T20:05:44Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Locally advanced pancreatic cancer (LAPC)",
+   "market_cap_usd": null,
+   "program": "SIL204 (siRNA)",
+   "trial": "Phase 2/3 clinical trial of SIL204 (dose escalation)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q1",
+   "guided_label": "by the end of the first quarter of 2027",
+   "guided_form": "8-K exhibit 99.1",
+   "guided_filed": "2026-12-31",
+   "guidance_text": "Biomarker samples are being collected from treated patients, with initial biomarker data expected by the end of the first quarter of 2027, followed by initial CT-based tumor assessments.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005954/exhibit_99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "initial biomarker data (followed by initial CT-based tumor assessments)",
+   "date_quote": "Biomarker samples are being collected from treated patients, with initial biomarker data expected by the end of the first quarter of 2027, followed by initial CT-based tumor assessments.",
+   "red_team": "2026-12-31: found by an OMW sweep of SEC filings (8-K and 6-K, Dec 15-31, 2026); quote, program, timing and date copied from the company's own filing. The release (\u201cGrand Cayman, Cayman Islands, December 31, 2026\u201d) reports \u201cthe successful completion of dosing in the first patient cohort of its Phase 2/3 clinical trial of SIL204 in locally advanced pancreatic cancer (LAPC)\u201d and that \u201cSIL204 has been well tolerated to date, with no dose-limiting toxicities (DLTs) observed.\u201d It calls SIL204 \u201ca small interfering RNA (siRNA)\u201d. The Safety Review Committee meets \u201cin late January 2027\u201d on dose escalation, and the dose-escalation portion is expected to complete \u201cin the third quarter of 2027\u201d (neither is a data readout, so no row). The release gives no trial acronym or NCT number.",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2026-12-31 from the company's own statement (8-K exhibit 99.1 2026-12-31)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Locally advanced pancreatic cancer (LAPC)",
+   "listing": "Nasdaq: SLXN (Silexion 8-K exhibit 99.1, December 31, 2026: \u201cSilexion Therapeutics Corp. (NASDAQ: SLXN)\u201d)"
+  }
  }
 ];
