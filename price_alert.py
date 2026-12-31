@@ -10,8 +10,9 @@ Now:
   * polygon_enrich.py writes _price_missing.json with "cause": "feed_refused" (FMP refused calls for over a minute,
     or no ticker got data at all) or "symbols" (the feed works, but some tickers got nothing).
   * `python price_alert.py --failed` (price step failed) keeps ONE open issue titled TITLE. It edits that issue's
-    body in place (no notification). It comments with an @-mention only when the cause is new (none open, or a
-    different cause than last time) or, for "symbols", when a ticker is missing that was not missing before.
+    body in place (no notification). It @-mentions only when the cause changes from the open issue's cause, or,
+    for "symbols", when a ticker goes missing that was not missing before. A new issue mentions for "symbols" and
+    "crashed" (the step stopped before writing its list); for "feed_refused" the new issue's own notice is enough.
     Any other open PRICES issue is closed as a duplicate of it.
   * `python price_alert.py --ok` (price step passed) closes the open PRICES issue(s) with one plain comment.
   * `python price_alert.py --self-test` checks the decision logic offline.
@@ -66,6 +67,10 @@ def body_for(cause, missing, today):
                "pdufa.bio's own rebuilds read about 15 MB a run, a small share of the 150 GB plan, so check the FMP "
                "dashboard for what else uses the same key.")
         ask = "Nothing to fix in pdufa.bio while this is the cause; it closes itself when prices refresh."
+    elif cause == "crashed":
+        why = ("The price step stopped before it wrote its list of missing tickers (_price_missing.json is absent "
+               "or from an earlier day), so this is an error in the step itself, not FMP.")
+        ask = "Read the \"Refresh prices / market caps\" step log of the latest pdufa daily rebuild run."
     else:
         why = ("FMP answered, but these forward tickers got no price or market cap from FMP or its fallbacks.")
         ask = "Fix the symbol, or add the ticker to _price_no_feed.json with a reason."
@@ -96,12 +101,14 @@ def failed(today):
     except (OSError, ValueError):
         j = {}
     missing = list(j.get("missing") or [])
-    cause = j.get("cause") or ("feed_refused" if not missing else "symbols")
+    # no list from this run means the price step stopped before writing it: a crash, not FMP, and it says so
+    cause = (j.get("cause") or ("symbols" if missing else "feed_refused")) if j.get("as_of") == today else "crashed"
     issues = open_issues()
     keep = next((i for i in issues if i.get("title") == TITLE), None) or (issues[0] if issues else None)
     body = body_for(cause, missing, today)
     if keep is None:
-        lead = (f"{WHO} " if cause == "symbols" else "")
+        lead = ("" if cause == "feed_refused" else f"{WHO} ")   # an FMP refusal is no news to act on: the new
+        # issue's own notification is enough; a symbol problem or a crash is something to fix, so it mentions
         gh("issue", "create", "--title", TITLE, "--body", lead + body)
         print(f"PRICES: opened one issue ({cause}, {len(missing)} ticker(s))")
     else:
@@ -141,6 +148,8 @@ def self_test():
     b = body_for("feed_refused", ["A", "B"], "2026-12-31")
     assert parse(b) == ("feed_refused", ["A", "B"]) and WHO not in b
     assert parse("old body without a marker") == (None, [])
+    assert decide("crashed", [], ("feed_refused", ["A"]))[0] is True
+    assert parse(body_for("crashed", [], "2026-12-31"))[0] == "crashed"
     print("price_alert self-test: OK")
 
 

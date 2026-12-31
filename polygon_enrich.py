@@ -61,15 +61,16 @@ def quote_day(rows, now=None):
     """2026-12-31: the session a quote's price comes from. Before 9:30 AM ET on a weekday, or on a weekend, no
     session has traded today, so the quote is the last close: it takes the date of the last daily bar (else the
     weekday before today). The Dec 30, 2026 6 AM ET run stamped Dec 29 closes and market caps "2026-12-30"."""
+    from nyse_sessions import is_session   # full-day market closures (New Year's Day, MLK Day, ...)
     now = now or _et_now()
     today = now.date()
-    if now.weekday() < 5 and (now.hour, now.minute) >= (9, 30):
+    if is_session(today) and (now.hour, now.minute) >= (9, 30):
         return today.isoformat()
     last = [str(r[0])[:10] for r in (rows or []) if str(r[0])[:10] < today.isoformat()]
     if last:
         return last[-1]
     d = today - dt.timedelta(days=1)
-    while d.weekday() >= 5:
+    while not is_session(d):
         d -= dt.timedelta(days=1)
     return d.isoformat()
 
