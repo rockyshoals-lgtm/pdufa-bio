@@ -4679,6 +4679,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/afamelanotide-cuv105": {
+"checked": "2026-12-30",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/aficamten": {
 "checked": "2026-12-23",
 "crawled": "2026-11-20",
