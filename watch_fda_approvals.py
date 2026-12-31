@@ -80,7 +80,11 @@ def search_terms(name):
         for w in re.findall(r"[A-Za-z][a-z]{5,}", par):   # generic-looking, lowercase-ish
             if w.lower() not in STOP:   # dosage-form words query the wrong universe:
                 out.append(w)           # 'sublingual' hit an unrelated dexmedetomidine
-    lead = re.search(r"[A-Za-z][A-Za-z0-9]{3,}", s)
+    # 2026-12-31: the lead token skips route and dosage-form words. "Oral infigratinib - achondroplasia" queried
+    # "Oral" and raised Novo's oral semaglutide (NDA213051 SUPPL-32, Dec 2, 2026) as a lead on BridgeBio's
+    # infigratinib row (issue 1015), and no infigratinib approval could ever have matched that row.
+    ROUTE = STOP | {"oral", "once", "daily", "twice", "high", "dose"}
+    lead = next((m for m in re.finditer(r"[A-Za-z][A-Za-z0-9]{3,}", s) if m.group(0).lower() not in ROUTE), None)
     if lead and lead.group(0) not in out:
         out.append(lead.group(0))
     return out[:2]

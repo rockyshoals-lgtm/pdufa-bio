@@ -3682,6 +3682,13 @@
    "was": "The description of this decided page said the giredestrant plus everolimus NDA \"has an FDA goal date of December 18, 2026\" after the FDA approved it on November 16, 2026.",
    "now": "It states the November 16, 2026 approval and the December 18, 2026 goal date.",
    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-giredestrant-combination-everolimus-er-positive-her2-negative-esr1-mutated-locally"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/developers",
+   "was": "In the API, prices and market caps refreshed at 5:57 AM Eastern on December 30, 2026, before that day's session opened, were dated December 30, 2026 (price_as_of and mcap_as_of on 70 slate rows, market_cap_as_of on 68 API records). They are the closing values of December 29, 2026.",
+   "now": "Those values are dated December 29, 2026. A refresh before the 9:30 AM Eastern open, or on a weekend, now takes the date of the last trading session.",
+   "source": "https://www.nyse.com/markets/hours-calendars"
   }
  ],
  "legacy": [

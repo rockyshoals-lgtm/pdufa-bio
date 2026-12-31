@@ -116,6 +116,12 @@
    "ap_date": "press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
    "acked": "2026-12-16",
    "reason": "Not this row: FDA press release Dec 15, 2026 is the approval of Galleri, GRAIL's multi-cancer detection blood test for adults aged 50 and older. It does not name Pharming, Joenja, leniolisib or APDS; it matched only on age words ('years', 'older'), which no longer count. Pharming's lower-dose Joenja sNDA (goal Jan 30, 2027) stays pending; the only 2026 Joenja letter on Drugs@FDA (S-006, Sep 11, 2026) is the earlier approval for children 4+ weighing 27 kg or more, already published as /fda-decision/PHAR-2026-09-11."
+  },
+  {
+   "ticker": "BBIO",
+   "ap_date": "2026-12-02",
+   "acked": "2026-12-31",
+   "reason": "Not this row: Drugs@FDA NDA213051 SUPPL-32 (Efficacy-New Dosing Regimen, approved Dec 2, 2026) is Novo Nordisk's oral semaglutide (Rybelsus, Ozempic tablets). It does not name BridgeBio or infigratinib; the watcher queried the route word 'Oral' from the row name, and now queries 'infigratinib' (issue 1015). BridgeBio's infigratinib row (goal date Feb 4, 2027) is unchanged."
   }
  ]
 }
