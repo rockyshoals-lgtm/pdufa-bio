@@ -1643,8 +1643,10 @@ def main():
         # map's finding is that almost nothing links it with descriptive anchor text -- the
         # nav word "Calendar" is boilerplate. One dated, descriptive anchor from every drug
         # page is the cheapest honest signal we can send it.
+        # 2026-12-31 (year-turn check): the year was a literal 2026, so from Jan 1, 2027 every drug page said the
+        # upcoming dates were "on the 2026 PDUFA calendar". It is the Eastern year of the build.
         cal_link = ('<p><a class="lit" href="/calendar">All upcoming FDA decision dates on '
-                    'the 2026 PDUFA calendar</a></p>')
+                    f'the {_eastern_today().year} PDUFA calendar</a></p>')
         body = (f'<p style="color:var(--mut2);max-width:72ch">{lede}</p>'
                 + (f"<p>{hubs}</p>" if hubs else "")
                 + cal_link

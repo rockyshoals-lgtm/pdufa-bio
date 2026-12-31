@@ -328,7 +328,8 @@ def main():
     if up_next:
         body.append(f'<h2>Next scheduled PDUFA dates</h2><div class="grid">'
                     + "".join(up_row(r) for r in up_next) + "</div>")
-    body.append('<p><a href="/calendar">Every upcoming FDA decision date on the 2026 '
+    # 2026-12-31 (year-turn check): the year was a literal 2026; it is the Eastern year of the build.
+    body.append(f'<p><a href="/calendar">Every upcoming FDA decision date on the {today.year} '
                 'PDUFA calendar</a> &middot; <a href="/decisions">the full decisions '
                 'archive</a></p>')
 
