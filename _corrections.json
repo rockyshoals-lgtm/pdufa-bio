@@ -3633,6 +3633,55 @@
    "was": "After the goal date moved to March 30, 2027, the page credited that date to Cogent's August 10, 2026 8-K (\"Per Cogent's August 10, 2026 8-K, the PDUFA date ... is March 30, 2027\"), and its source link was labelled \"Cogent Biosciences 8-K, March 30, 2027\".",
    "now": "The August 10, 2026 8-K is credited with the December 30, 2026 date it stated, and the December 30, 2026 8-K with the move to March 30, 2027; the source link is labelled with the 8-K's own date, December 30, 2026.",
    "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/pdufa/CORT-relacorilant",
+   "was": "The block on the FDA's earlier Complete Response Letter said the resubmission had \"a PDUFA goal date of December 17, 2026\", after the FDA had extended that date to March 17, 2027.",
+   "now": "It credits December 17, 2026 to Corcept's July 29, 2026 release and the 90-day extension to March 17, 2027 to Corcept's December 11, 2026 release.",
+   "source": "https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/CORT-2025-12-31",
+   "was": "The page said Corcept's resubmission had \"a PDUFA goal date of December 17, 2026\", after the FDA had extended that date to March 17, 2027.",
+   "now": "It credits December 17, 2026 to Corcept's July 29, 2026 release and the 90-day extension to March 17, 2027 to Corcept's December 11, 2026 release.",
+   "source": "https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/COGT-2026-11-24",
+   "was": "The answer to \"Does this approval cover systemic mastocytosis?\" gave the nonadvanced systemic mastocytosis application's goal date as December 30, 2026.",
+   "now": "It gives March 30, 2027, extended from December 30, 2026 per Cogent's 8-K of December 30, 2026.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/pdufa/COGT-bezuclastinib",
+   "was": "The decided GIST (PEAK) page said \"Per Cogent's August 10, 2026 8-K, ... the PDUFA date for bezuclastinib in nonadvanced systemic mastocytosis (SUMMIT) is December 30, 2026\", and its description said the GIST application \"has an FDA goal date of November 30, 2026\" after the FDA approved it on November 24, 2026.",
+   "now": "The sentence says both dates were set in the August 10, 2026 8-K and that, per Cogent's December 30, 2026 8-K, the FDA extended the SUMMIT date to March 30, 2027; the description states the November 24, 2026 approval and the November 30, 2026 goal date.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/adcomm/CAPR-2026-07-29",
+   "was": "The meeting page said the FDA makes its final decision \"by the Aug 22, 2026 PDUFA date\" and listed the PDUFA date as Aug 22, 2026.",
+   "now": "It says Aug 22, 2026 was the PDUFA date at the time of the meeting, that Capricor said on Aug 24, 2026 the FDA extended it to Nov 22, 2026, and that the FDA issued a Complete Response Letter dated Nov 20, 2026.",
+   "source": "https://www.globenewswire.com/news-release/2026/08/24/3349793/0/en/capricor-therapeutics-announces-extension-of-pdufa-target-action-date-as-fda-continues-review-of-deramiocel-bla.html"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/pdufa/RHHBY-giredestrant",
+   "was": "The description of this decided page said the adjuvant giredestrant NDA \"has an FDA goal date of November 30, 2026\" after the FDA approved it on November 23, 2026.",
+   "now": "It states the November 23, 2026 approval and the November 30, 2026 goal date.",
+   "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-giredestrant-adjuvant-treatment-er-positive-her2-negative-stage-i-ii-and-iii-breast"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/pdufa/RHHBY-giredestrant-evera",
+   "was": "The description of this decided page said the giredestrant plus everolimus NDA \"has an FDA goal date of December 18, 2026\" after the FDA approved it on November 16, 2026.",
+   "now": "It states the November 16, 2026 approval and the December 18, 2026 goal date.",
+   "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-giredestrant-combination-everolimus-er-positive-her2-negative-esr1-mutated-locally"
   }
  ],
  "legacy": [
