@@ -278,7 +278,7 @@ median is several times the large-cap median.</div></div>
 is left out because it belongs to neither). From 2025 every event is an FDA decision with a primary FDA, SEC or company source, in our
 <a href="/decisions">published archive</a> or, for those without a page, <a href="#no-page">listed with their
 announcement</a>, and its outcome is the one that source states; approvals for which we found no dated public
-announcement (most are label updates) are left out; so are events on a day our price feed shows no US trading in the share; records whose outcome was only inferred from the share price, whose cited source was re-read and did
+announcement (most are label updates) are left out; so are events where our price feed has no fresh US price on the decision day; records whose outcome was only inferred from the share price, whose cited source was re-read and did
 not state the FDA action, or whose own page says the label was wrong, are left out. The 2020 to 2024 events come from the research set the study began with. On 2026-11-20
 each was re-checked against the FDA's own records (Drugs@FDA approvals, the FDA's published CRL letters), the company's own
 release or SEC filing, or for a few a dated trade report; each is dated to the day the action became public. Rows that
@@ -293,7 +293,7 @@ affect them. It changes a decision-day move only when that day is an ex-dividend
 ex-dividend day falls inside it (checked against split-adjusted closes on 2026-12-24).
 Returns are
 computed in trading days, not calendar days.<br><br>
-<b>T-120 coverage.</b> {n120:,} of {len(rows):,} events ({100*n120/len(rows):.1f}%) have a full 120 sessions of prior trading history; the rest are companies that had not been listed long enough, or windows that reach into prices we hold for checking, and they are excluded from the T-120 columns rather than measured over a short window.<br><br>
+<b>T-120 coverage.</b> {n120:,} of {len(rows):,} events ({100*n120/len(rows):.1f}%) have a full 120 sessions of prior trading history; for the rest our price series does not go back 120 sessions under that ticker (often a recent listing), or the window reaches into prices we hold for checking, and they are excluded from the T-120 columns rather than measured over a short window.<br><br>
 <b>What a decision-day move can miss.</b> When the news came after the close, that day's move was made before the market knew, and the reaction is in the next session. A few Complete Response Letters were first disclosed inside a quarterly results release, so the move answers the results as well. Neither is adjusted for; the list below marks the ones we know of.<br><br><b>Limits worth stating.</b> Daily closes understate intraday ranges, so every move here is a floor, not a ceiling.
 Medians hide dispersion, a typical move of a few percent coexists with a long tail of very large ones. A
 partial current year is marked with an asterisk and will move as more decisions land. Market-cap tier is assigned

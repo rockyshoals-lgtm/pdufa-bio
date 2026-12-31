@@ -222,8 +222,8 @@ def not_traded(doc, tk):
     m = OUTCOME_ROW.search(doc)
     if not m:
         return doc
-    return (doc[:m.end()] + f'<div class="kv"><span>{NO_TRADE}</span><b>not measured: {tk} had no US trades on the '
-            "decision day</b></div>" + doc[m.end():])
+    return (doc[:m.end()] + f'<div class="kv"><span>{NO_TRADE}</span><b>not measured: our price feed has no '
+            f"fresh US price for {tk} on the decision day</b></div>" + doc[m.end():])
 
 
 def main():
