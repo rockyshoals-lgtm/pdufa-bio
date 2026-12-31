@@ -12115,6 +12115,19 @@ export default [
     "checked": "2026-11-17",
     "was": "BEAM-302",
     "why": "the linked ClinicalTrials.gov record tests BEAM-201, not BEAM-302"
+   },
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-31",
+    "searched": "Beam press releases Oct 13 to Dec 17, 2026 and SEC full-text search for BEAM-201, 2025-01-01 through 2026-12-31 (last named in the 10-K filed 2025-02-25; no 10-Q or later 10-K names it); ClinicalTrials.gov NCT05885464 read 2026-12-31: no results posted, status last verified 2025-01; initial data were released Nov 5, 2024; read by hand 2026-12-31 (Eastern), no completion results release found"
+   },
+   "interim_release": {
+    "date": "2024-11-05",
+    "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-present-data-across-hematology-franchise",
+    "headline": "Beam Therapeutics to Present Data Across Hematology Franchise, Including First Clinical Data for BEAM-101 in Sickle Cell Disease and ESCAPE Non-human Primate Data, at American Society of Hematology (ASH) Annual Meeting",
+    "quote": "Initial data as of a June 11, 2024, data cut in 3 patients treated with BEAM-201",
+    "source": "Beam release, Cambridge, Mass., Nov 5, 2024, 09:00 ET (ASH 2024 poster 4838, Dec 9, 2024)",
+    "checked": "2026-12-31"
    }
   },
   "dm": "2026-12"
@@ -24664,7 +24677,21 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-10-14)"
     }
    ],
-   "ta_basis": "Company release: indication stated as Second-line and later squamous cell anal carcinoma (SCAC)"
+   "ta_basis": "Company release: indication stated as Second-line and later squamous cell anal carcinoma (SCAC)",
+   "resolution": {
+    "state": "no_topline",
+    "checked": "2026-12-31",
+    "reviewed": "2026-12-31",
+    "searched": "Oncolytics press releases Oct 12 to Dec 29, 2026 (IR news list) and SEC 8-K full-text search for GOBLET, 2026-08-17 through 2026-12-31: the Oct 27 release gave updated Cohort 4 data and does not call them final; no later release reports final Cohort 4 results, and the Dec 10 corporate update gives no Cohort 4 timing; read by hand 2026-12-31 (Eastern)"
+   },
+   "interim_release": {
+    "date": "2026-10-27",
+    "url": "https://www.globenewswire.com/news-release/2026/10/27/3389148/0/en/oncolytics-biotech-reports-strong-durability-and-survival-data-in-anal-cancer-positioning-pelareorep-as-potential-backbone-immunotherapy-across-hpv-driven-cancers.html",
+    "headline": "Oncolytics Biotech\u00ae Reports Strong Durability and Survival Data in Anal Cancer, Positioning Pelareorep as Potential Backbone Immunotherapy Across HPV-Driven Cancers",
+    "quote": "today announced updated data from Cohort 4 of its Phase 1/2 GOBLET study",
+    "source": "Oncolytics release, San Diego, Oct 27, 2026, 09:30 ET (GlobeNewswire)",
+    "checked": "2026-12-31"
+   }
   },
   "dm": "2026-12"
  },
@@ -26884,7 +26911,18 @@ export default [
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-12)"
     }
    ],
-   "ta_basis": "Company release: indication stated as Moderate-to-severe plaque psoriasis"
+   "ta_basis": "Company release: indication stated as Moderate-to-severe plaque psoriasis",
+   "resolution": {
+    "state": "sponsor_release",
+    "kind": "publication",
+    "date": "2026-12-24",
+    "headline": "ENVUDEUCITINIB LONG-TERM SAFETY IN PLAQUE PSORIASIS: 112 WEEK RESULTS FROM PHASE 2 EXTENSION STUDY (J Invest Dermatol)",
+    "url": "https://doi.org/10.1016/j.jid.2026.12.010",
+    "quote": "ENVUDEUCITINIB LONG-TERM SAFETY IN PLAQUE PSORIASIS: 112 WEEK RESULTS FROM PHASE 2 EXTENSION STUDY.",
+    "checked": "2026-12-31",
+    "reviewed": "2026-12-31",
+    "basis": "read by hand 2026-12-31: Journal of Investigative Dermatology item, epub Dec 24, 2026 (PubMed 43240788, doi 10.1016/j.jid.2026.12.010), five of ten authors at Alumis Inc. including the corresponding author; its title reports 112-week Phase 2 extension safety results, the guided Phase 2 two-year safety data. Alumis issued no press release on it; PubMed has no abstract, so no outcome is stated"
+   }
   },
   "dm": "2026-12"
  },
