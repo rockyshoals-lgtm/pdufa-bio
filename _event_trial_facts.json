@@ -22,18 +22,38 @@
   "checked": "2026-10-10"
  },
  "pdufa_cogt_2026-12-30": {
-  "description": "Cogent's bezuclastinib NDA for nonadvanced systemic mastocytosis (SUMMIT) has an FDA goal date of December 30, 2026, per Cogent's August 10, 2026 8-K.",
-  "sentence": "Per Cogent's August 10, 2026 8-K, the PDUFA date for bezuclastinib in nonadvanced systemic mastocytosis (the SUMMIT application) is December 30, 2026, and the PDUFA date for bezuclastinib in GIST (PEAK) was November 30, 2026; the FDA approved the GIST application, as Ekitna, on November 24, 2026.",
+  "description": "Cogent's bezuclastinib NDA for nonadvanced systemic mastocytosis (SUMMIT) has an FDA goal date of March 30, 2027, per Cogent's December 30, 2026 8-K.",
+  "sentence": "Per Cogent's August 10, 2026 8-K, the PDUFA date for bezuclastinib in nonadvanced systemic mastocytosis (the SUMMIT application) was December 30, 2026; per Cogent's December 30, 2026 8-K, the FDA extended it by three months, to March 30, 2027. The PDUFA date for bezuclastinib in GIST (PEAK) was November 30, 2026; the FDA approved the GIST application, as Ekitna, on November 24, 2026.",
   "source_label": "Cogent Biosciences 8-K, August 10, 2026",
   "source_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm",
-  "checked": "2026-10-10"
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "label": "Cogent Biosciences 8-K, August 10, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm"
+   },
+   {
+    "label": "Cogent Biosciences 8-K, December 30, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm"
+   }
+  ]
  },
  "pdufa_cogt_2026-11-30": {
   "description": "Cogent's bezuclastinib application in GIST (PEAK) has an FDA goal date of November 30, 2026, per Cogent's August 10, 2026 8-K.",
-  "sentence": "Per Cogent's August 10, 2026 8-K, the PDUFA date for bezuclastinib in GIST (the PEAK application) is November 30, 2026, and the PDUFA date for bezuclastinib in nonadvanced systemic mastocytosis (SUMMIT) is December 30, 2026.",
+  "sentence": "Per Cogent's August 10, 2026 8-K, the PDUFA date for bezuclastinib in GIST (the PEAK application) was November 30, 2026, and the PDUFA date for bezuclastinib in nonadvanced systemic mastocytosis (SUMMIT) was December 30, 2026; per Cogent's December 30, 2026 8-K, the FDA extended the SUMMIT date to March 30, 2027.",
   "source_label": "Cogent Biosciences 8-K, August 10, 2026",
   "source_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm",
-  "checked": "2026-10-10"
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "label": "Cogent Biosciences 8-K, August 10, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm"
+   },
+   {
+    "label": "Cogent Biosciences 8-K, December 30, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm"
+   }
+  ]
  },
  "pdufa_vnda_2026-12-12": {
   "description": "Quimilza (imsidolimab), GPP: Vanda announced Dec 11, 2026 that the FDA issued a complete response letter, citing third-party manufacturing issues.",
