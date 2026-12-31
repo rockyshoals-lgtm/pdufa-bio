@@ -345,7 +345,7 @@ def hub(c, rows, tickers, years):
                  + (f'<td>{len(s["HDE"])}</td>' if hde else '') + f'<td>{tot}</td>'
                  f'<td>{fmt_med(med(s["PMA"]))}</td><td>{fmt_med(med(s["De Novo"]))}</td></tr>')
     B.append('</table>')
-    if years and years[0] == str(eastern_year()):
+    if years and still_filling(years[0]):
         B.append(f'<p class="sub">{years[0]} runs through {esc(pretty(d_of(last)))}, the latest FDA decision in the '
                  f'data.</p>')
     B += [f'<h2>The latest {min(RECENT, n)} decisions</h2>', TABLE_HEAD]
@@ -392,7 +392,7 @@ def year_page(c, y, yrows, tickers, years, all_rows=None):
     B = [f'<h1>FDA device approvals and De Novo grants in {y}</h1>',
          f'<p class="sub" data-dev="lede">The FDA\'s device records list {len(yrows)} device approvals and '
          f'grants dated {y}'
-         + (f" through {esc(pretty(d_of(yrows[0]['decision_date'])))}" if y == str(eastern_year()) else "")
+         + (f" through {esc(pretty(d_of(yrows[0]['decision_date'])))}" if y == years[0] and still_filling(y) else "")
          + f': {counts_text(cnt, hde, sep="")}. Newest first.</p>',
          source_para(c), TABLE_HEAD]
     B += [row_html(r, tickers) for r in yrows]
@@ -400,6 +400,14 @@ def year_page(c, y, yrows, tickers, years, all_rows=None):
           '<p class="sub"><a href="/devices/decisions">All device decisions</a> &middot; '
           '<a href="/devices/decisions/data/device-decisions.csv">CSV</a></p>']
     return page(title, desc, f"/devices/decisions/{y}", B)
+
+
+def still_filling(y):
+    """True for the newest year in the data while the FDA's records for it may still be filling in: the Eastern
+    year now, and the year just ended (openFDA trails the FDA's databases by weeks, so on January 1 the past year's
+    late-December decisions are not in yet). Such a year's pages say the date they run through, so a partial year
+    never reads as a whole one. 2026-12-31 (OMW audit): before this, the note dropped at midnight on January 1."""
+    return str(y) in (str(eastern_year()), str(eastern_year() - 1))
 
 
 def eastern_year():
