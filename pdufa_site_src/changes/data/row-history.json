@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "c96554a7d97f84118a66c41c65aa3490d47ea8ed",
- "last_time_et": "2026-12-31 13:16 ET",
- "versions": 1003,
+ "last_commit": "94e0ad0e26e661d9d164929726511e6786f3a9d1",
+ "last_time_et": "2026-12-31 17:30 ET",
+ "versions": 1006,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -51128,6 +51128,54 @@
    "t": "CUVL",
    "name": "afamelanotide (SCENESSE) CUV105 Phase III (vitiligo): final results",
    "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "12894d2c010b57605340d813dff9ac5fe967aac4",
+   "ts": "2026-12-31 17:05 ET",
+   "id": "readout_slxn_2027-03-31",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "SLXN",
+   "name": "SIL204 Phase 2/3 (locally advanced pancreatic cancer): initial biomarker data",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "12894d2c010b57605340d813dff9ac5fe967aac4",
+   "ts": "2026-12-31 17:05 ET",
+   "id": "readout_sxtp_2027-01-31-babesiosis",
+   "field": "d",
+   "old": "2027-01-31",
+   "new": "2027-02-28",
+   "t": "SXTP",
+   "name": "tafenoquine study in hospitalized babesiosis (randomized, placebo-controlled): primary and secondary endpoint results",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "12894d2c010b57605340d813dff9ac5fe967aac4",
+   "ts": "2026-12-31 17:05 ET",
+   "id": "readout_sxtp_2027-01-31-babesiosis",
+   "field": "url",
+   "old": "https://www.sec.gov/Archives/edgar/data/0001946563/000121390026106979/ea030776101ex99-2.htm",
+   "new": "https://www.biospace.com/press-releases/60-degrees-pharmaceuticals-announces-plan-to-release-hospitalized-babesiosis-clinical-trial-results-and-request-fda-pre-snda-meeting-in-february-2027",
+   "t": "SXTP",
+   "name": "tafenoquine study in hospitalized babesiosis (randomized, placebo-controlled): primary and secondary endpoint results",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "12894d2c010b57605340d813dff9ac5fe967aac4",
+   "ts": "2026-12-31 17:05 ET",
+   "id": "readout_sxtp_2027-01-31-babesiosis",
+   "field": "source_url",
+   "old": "https://www.sec.gov/Archives/edgar/data/0001946563/000121390026106979/ea030776101ex99-2.htm",
+   "new": "https://www.biospace.com/press-releases/60-degrees-pharmaceuticals-announces-plan-to-release-hospitalized-babesiosis-clinical-trial-results-and-request-fda-pre-snda-meeting-in-february-2027",
+   "t": "SXTP",
+   "name": "tafenoquine study in hospitalized babesiosis (randomized, placebo-controlled): primary and secondary endpoint results",
+   "st_was": "Guided",
    "st_now": "Guided"
   }
  ]
