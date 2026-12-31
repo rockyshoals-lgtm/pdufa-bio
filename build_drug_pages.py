@@ -1644,9 +1644,10 @@ def main():
         # nav word "Calendar" is boilerplate. One dated, descriptive anchor from every drug
         # page is the cheapest honest signal we can send it.
         # 2026-12-31 (year-turn check): the year was a literal 2026, so from Jan 1, 2027 every drug page said the
-        # upcoming dates were "on the 2026 PDUFA calendar". It is the Eastern year of the build.
+        # upcoming dates were "on the 2026 PDUFA calendar". No year now: /calendar keeps the old year's grid into
+        # January (build_hub_lede), so "the 2027 PDUFA calendar" would name a page still headed 2026.
         cal_link = ('<p><a class="lit" href="/calendar">All upcoming FDA decision dates on '
-                    f'the {_eastern_today().year} PDUFA calendar</a></p>')
+                    'the PDUFA calendar</a></p>')
         body = (f'<p style="color:var(--mut2);max-width:72ch">{lede}</p>'
                 + (f"<p>{hubs}</p>" if hubs else "")
                 + cal_link

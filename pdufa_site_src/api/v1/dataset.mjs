@@ -12115,11 +12115,6 @@ export default [
     "checked": "2026-11-17",
     "was": "BEAM-302",
     "why": "the linked ClinicalTrials.gov record tests BEAM-201, not BEAM-302"
-   },
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-31",
-    "searched": "Beam press releases Oct 13 to Dec 17, 2026 and SEC 8-K/6-K full-text search for BEAM-201, 2026-10-17 through 2026-12-31 (no hits); ClinicalTrials.gov NCT05885464 read 2026-12-31: no results posted; read by hand 2026-12-31 (Eastern), no results release for this trial found"
    }
   },
   "dm": "2026-12"
@@ -24669,12 +24664,7 @@ export default [
      "note": "created 2026-11-17 from the company's own statement (press release 2026-10-14)"
     }
    ],
-   "ta_basis": "Company release: indication stated as Second-line and later squamous cell anal carcinoma (SCAC)",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-31",
-    "searched": "Oncolytics press releases Oct 12 to Dec 10, 2026 and SEC 8-K full-text search for GOBLET, 2026-08-17 through 2026-12-31 (the Oct 27 release gave updated Cohort 4 data and does not call them final; the Dec 10 update does not report final Cohort 4 results); read by hand 2026-12-31 (Eastern), no results release for this trial found"
-   }
+   "ta_basis": "Company release: indication stated as Second-line and later squamous cell anal carcinoma (SCAC)"
   },
   "dm": "2026-12"
  },
@@ -26894,12 +26884,7 @@ export default [
      "note": "created 2026-11-25 from the company's own statement (press release 2026-11-12)"
     }
    ],
-   "ta_basis": "Company release: indication stated as Moderate-to-severe plaque psoriasis",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-31",
-    "searched": "Alumis press releases Oct 9 to Dec 9, 2026 and SEC 8-K full-text search for envudeucitinib, 2026-08-17 through 2026-12-31 (Sep 1, Nov 12, Dec 9; no two-year Phase 2 safety data); read by hand 2026-12-31 (Eastern), no results release for this trial found"
-   }
+   "ta_basis": "Company release: indication stated as Moderate-to-severe plaque psoriasis"
   },
   "dm": "2026-12"
  },

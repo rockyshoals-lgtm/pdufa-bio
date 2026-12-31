@@ -712,6 +712,14 @@ def year_page(y, months_here, by, ours, alld, upd, years, annm=None, tracking=Tr
     return shell_head + "</head>" + body
 
 
+def hold_empty(doc):
+    """2026-12-31 (year turn): from Jan 1, 2027 the builder writes /crl/2027 and /crl/2027/january before any 2027 letter,
+    announcement or tracked CRL exists. The current month or year page, while it holds no record, is kept out of search (noindex,follow; the sitemap
+    skips noindex pages) until it holds one; its links still work. The tag goes back to index on the first record."""
+    return doc.replace('<meta name="robots" content="index,follow,max-image-preview:large">',
+                       '<meta name="robots" content="noindex,follow">', 1)
+
+
 def _reshell(y, m, upd, title, desc, url, ld):
     """page()'s head (styles, nav slots) with this page's title, description, canonical and JSON-LD."""
     doc = page(y, m, [], [], 0, upd, None, None)
@@ -882,6 +890,9 @@ def main():
         doc = page(y, m, by.get(k, []), ours.get(k, []), alld.get(k, 0), upd,
                    months[i - 1] if i else None, months[i + 1] if i + 1 < len(months) else None,
                    annm.get(k, []), [d for d in days if d[:7] == k], k >= track_start)
+        if k >= f"{td.year}-{td.month:02d}" and not (by.get(k) or ours.get(k) or annm.get(k)
+                                                       or any(d[:7] == k for d in days)):
+            doc = hold_empty(doc)
         p = os.path.join(SITE, "crl", str(y), MON[m - 1], "index.html")
         written.append((y, m, len(by.get(k, [])), len(ours.get(k, []))))
         if not a.dry_run:
@@ -891,6 +902,9 @@ def main():
     for y in years:
         here = [m for yy, m in months if yy == y]
         doc = year_page(y, here, by, ours, alld, upd, years, annm, f"{y}-12" >= track_start)
+        if y >= td.year and not any(by.get(f"{y}-{m:02d}") or ours.get(f"{y}-{m:02d}") or annm.get(f"{y}-{m:02d}")
+                                    for m in here) and not any(d[:4] == str(y) for d in days):
+            doc = hold_empty(doc)
         if not a.dry_run:
             io.open(os.path.join(SITE, "crl", str(y), "index.html"), "w", encoding="utf-8").write(doc)
         print(f"  /crl/{y}: {sum(len(by.get(f'{y}-{m:02d}', [])) for m in here)} released, "

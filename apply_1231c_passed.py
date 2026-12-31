@@ -117,6 +117,18 @@ ROWS = [
 ]
 
 
+# 2026-12-31 upkeep red team: three of the 20 notes would mislead, so they carry none until the OMW thread records what
+# was released (the daily resolver still re-checks them). Each reason was read by the red team on Dec 31.
+HELD = {
+    "readout_alms_2026-12-31": "Alumis authors published 112-week Phase 2 extension safety results in the Journal of "
+                               "Investigative Dermatology on Dec 24, 2026 (doi 10.1016/j.jid.2026.12.010): the guided data",
+    "readout_oncy_2026-12-31": "the Oct 27, 2026 release gave updated Cohort 4 durability and survival data; a bare "
+                               "'no topline found' would read as if nothing came out",
+    "readout_beam_2026-12-15": "initial BEAM-201 data were presented at ASH 2024; a bare 'no topline found' would read "
+                               "as if none ever came out",
+}
+
+
 def main():
     dry = "--dry-run" in sys.argv
     src = io.open(DATASET, encoding="utf-8", errors="replace").read().replace("\x00", "")
@@ -125,6 +137,14 @@ def main():
     by = {r["id"]: r for r in rows}
     n = 0
     for rid, tk, searched in ROWS:
+        if rid in HELD:
+            r = by.get(rid) or {}
+            res = (r.get("_d") or {}).get("resolution") or {}
+            if res.get("state") == "no_topline" and res.get("checked") == DAY:
+                del r["_d"]["resolution"]
+                n += 1
+                print(f"  {rid}: no-topline note taken off ({HELD[rid]})")
+            continue
         r = by.get(rid)
         assert r is not None and r["t"] == tk and r.get("type") == "Readout", rid
         assert str(r.get("st")) in ("Estimated", "Guided"), (rid, r.get("st"))

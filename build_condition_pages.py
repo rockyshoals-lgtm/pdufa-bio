@@ -48,8 +48,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, "pdufa_site_src")
 TODAY = dt.date.today().isoformat()
 # 2026-12-31 (year-turn check): the titles said "(2026)" and the calendar links "on the 2026 PDUFA calendar" as
-# literals, so from Jan 1, 2027 every page listed its upcoming 2027 events under 2026. Both are the build's year
-# (the rebuild runs in Eastern time, CLAUDE.md rule 1).
+# literals, so from Jan 1, 2027 every page listed its upcoming 2027 events under 2026. Titles take the build's year
+# (Eastern, CLAUDE.md rule 1); the calendar links carry no year, since /calendar can still be headed 2026 in January.
 YEAR = TODAY[:4]
 MON = ["", "January", "February", "March", "April", "May", "June", "July",
        "August", "September", "October", "November", "December"]
@@ -298,7 +298,7 @@ def main():
             body.append(f'<h2>Trial readouts ({len(rd)})</h2><div class="grid">'
                         + "".join(rowhtml(r) for r in rd) + '</div>')
         body.append('<p><a href="/calendar">Every upcoming FDA decision date, all '
-                    f'therapeutic areas, on the {YEAR} PDUFA calendar</a> &middot; '
+                    'therapeutic areas, on the PDUFA calendar</a> &middot; '
                     '<a href="/condition">all conditions</a></p>')
         body.append(f'<div class="callout">We don\'t show an approval percentage for these '
                     f'{esc(label.lower())} catalysts: '
@@ -366,7 +366,7 @@ def main():
                 'by therapeutic area, each event linked to its primary source.</div>'
                 f'<div class="grid">{hub_rows}</div>'
                 '<p><a href="/calendar">Every upcoming FDA decision date, all therapeutic '
-                f'areas, on the {YEAR} PDUFA calendar</a></p>')
+                'areas, on the PDUFA calendar</a></p>')
     io.open(os.path.join(SITE, "condition", "index.html"), "w", encoding="utf-8").write(
         shell(f"FDA Decisions & Trial Readouts by Condition ({YEAR}) | pdufa.bio",
               "Upcoming FDA PDUFA decisions and clinical-trial readouts grouped by "
