@@ -58103,5 +58103,45 @@ export default [
    "ta_basis": "indication named in company source: Early Alzheimer's disease program (studies run on FDA feedback; results to inform dosing across blarcamesine programs)",
    "listing": "Nasdaq: AVXL (Anavex 8-K exhibit 99.1, December 29, 2026: “Anavex Life Sciences Corp. (Nasdaq: AVXL)”)"
   }
+ },
+ {
+  "id": "readout_cuvl_2027-12-31-cuv105",
+  "t": "CUVL",
+  "company": "Clinuvel Pharmaceuticals Ltd",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "afamelanotide (SCENESSE) CUV105 Phase III (vitiligo): final results",
+  "type": "Readout",
+  "ta": "Dermatology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm",
+  "ua": "2026-12-31T01:19:14Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Vitiligo in patients of darker skin types (Fitzpatrick III-VI)",
+   "market_cap_usd": null,
+   "program": "afamelanotide (SCENESSE)",
+   "trial": "CUV105 (non-registration Phase III)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in the middle of 2027",
+   "guided_form": "6-K exhibit 99.1",
+   "guided_filed": "2026-12-16",
+   "guidance_text": "Final results from CUV105 are expected in the middle of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "final results",
+   "date_quote": "Final results from CUV105 are expected in the middle of 2027.",
+   "red_team": "2026-12-30: found by an OMW sweep of SEC filings (8-K and 6-K, Dec 15-31, 2026); quote, program, timing and date copied from the company's own filing. The release (“Melbourne – 16 December 2026”) calls CUV105 a “non-registration Phase III study (CUV105) of SCENESSE® (afamelanotide)” and reports topline: “there was no statistically significant difference in vitiligo patients’ repigmentary response to afamelanotide and adjunct NB-UVB compared to NB-UVB monotherapy.” The company expects to publish its Board’s decision on the vitiligo program in January 2027 (not a data readout, so no row).",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2026-12-30 from the company's own statement (6-K exhibit 99.1 2026-12-16)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Vitiligo in patients of darker skin types (Fitzpatrick III-VI)",
+   "listing": "Nasdaq: CUVL (Clinuvel 6-K exhibit 99.1, December 16, 2026: “ASX: CUV | Nasdaq: CUVL”)"
+  }
  }
 ];

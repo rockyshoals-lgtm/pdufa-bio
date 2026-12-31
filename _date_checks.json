@@ -20,29 +20,37 @@
    "verdict": "CONFIRMED",
    "source": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC, afternoon). Genentech Sep 9, 2026: \"The FDA is expected to make a decision on approval in MOGAD by January 10, 2027.\" Genentech's press releases (newest Dec 15, 2026) show no MOGAD action.",
+   "note": "Re-read 2026-12-31 (UTC; Dec 30 evening ET, after the close). Genentech Sep 9, 2026: \"The FDA is expected to make a decision on approval in MOGAD by January 10, 2027.\" Genentech's press releases (newest Dec 15, 2026) show no MOGAD action; no SEC filing from Dec 23 to Dec 31, 2026 names satralizumab or Enspryng.",
    "sig": "dea7f0f6c2e8ab09",
    "prior": {
     "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent",
     "by": "manual",
-    "note": "Re-read 2026-12-30 (UTC). Genentech Sep 9, 2026: \"The FDA is expected to make a decision on approval in MOGAD by January 10, 2027.\" No SEC filing from Nov 18 to Dec 30 names Enspryng; no MOGAD action found.",
-    "sig": "e8a37506c23be377",
+    "note": "Re-read 2026-12-30 (UTC, afternoon). Genentech Sep 9, 2026: \"The FDA is expected to make a decision on approval in MOGAD by January 10, 2027.\" Genentech's press releases (newest Dec 15, 2026) show no MOGAD action.",
+    "sig": "dea7f0f6c2e8ab09",
     "prior": {
-     "checked": "2026-12-28",
+     "checked": "2026-12-30",
      "verdict": "CONFIRMED",
      "source": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent",
      "by": "manual",
-     "note": "Re-read 2026-12-28 (UTC). Genentech Sep 9, 2026: \"The FDA is expected to make a decision on approval in MOGAD by January 10, 2027.\" Genentech's releases to Dec 15 have no MOGAD action (the Oct 15 Enspryng approval was thyroid eye disease).",
+     "note": "Re-read 2026-12-30 (UTC). Genentech Sep 9, 2026: \"The FDA is expected to make a decision on approval in MOGAD by January 10, 2027.\" No SEC filing from Nov 18 to Dec 30 names Enspryng; no MOGAD action found.",
      "sig": "e8a37506c23be377",
      "prior": {
-      "checked": "2026-12-24",
+      "checked": "2026-12-28",
       "verdict": "CONFIRMED",
       "source": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent",
       "by": "manual",
-      "note": "Genentech Sep 9, 2026: decision expected by January 10, 2027; Q3 deck: PDUFA 10th Jan",
-      "sig": "508cf3530d42153b"
+      "note": "Re-read 2026-12-28 (UTC). Genentech Sep 9, 2026: \"The FDA is expected to make a decision on approval in MOGAD by January 10, 2027.\" Genentech's releases to Dec 15 have no MOGAD action (the Oct 15 Enspryng approval was thyroid eye disease).",
+      "sig": "e8a37506c23be377",
+      "prior": {
+       "checked": "2026-12-24",
+       "verdict": "CONFIRMED",
+       "source": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent",
+       "by": "manual",
+       "note": "Genentech Sep 9, 2026: decision expected by January 10, 2027; Q3 deck: PDUFA 10th Jan",
+       "sig": "508cf3530d42153b"
+      }
      }
     }
    }
@@ -184,21 +192,29 @@
    "verdict": "CONFIRMED",
    "source": "https://www.businesswire.com/news/home/20261120300122/en/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC, afternoon). Savara Nov 20, 2026: the FDA \"has communicated that it will not meet the Prescription Drug User Fee Act (PDUFA) target action date\"; \"The review of the BLA is ongoing and no revised action date has been provided by the agency.\" No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
+   "note": "Re-read 2026-12-31 (UTC; Dec 30 evening ET, after the close). Savara Nov 20, 2026: the FDA \"has communicated that it will not meet the Prescription Drug User Fee Act (PDUFA) target action date of November 22, 2026\"; \"The review of the BLA is ongoing and no revised action date has been provided by the agency.\" No Savara 8-K from Nov 25 to Dec 31, 2026; openFDA drugsfda (last updated 2026-12-28) has no molgramostim record; FDA's novel approvals page (current as of 12/21/2026) does not list it.",
    "sig": "10e91d64b9bcf181",
    "prior": {
     "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.businesswire.com/news/home/20261120300122/en/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/",
     "by": "manual",
-    "note": "Re-read 2026-12-30 (UTC). Savara Nov 20, 2026: the FDA \"will not meet the Prescription Drug User Fee Act (PDUFA) target action date of November 22, 2026\"; \"no revised action date has been provided by the agency.\" No SEC filing from Nov 18 to Dec 30 names MOLBREEVI or molgramostim with a new date or a decision.",
+    "note": "Re-read 2026-12-30 (UTC, afternoon). Savara Nov 20, 2026: the FDA \"has communicated that it will not meet the Prescription Drug User Fee Act (PDUFA) target action date\"; \"The review of the BLA is ongoing and no revised action date has been provided by the agency.\" No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
     "sig": "10e91d64b9bcf181",
     "prior": {
-     "checked": "2026-11-27",
-     "verdict": "FIXED",
+     "checked": "2026-12-30",
+     "verdict": "CONFIRMED",
      "source": "https://www.businesswire.com/news/home/20261120300122/en/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/",
      "by": "manual",
-     "note": "Savara Nov 20: FDA will not act by the Nov 22 goal date; review ongoing; no revised date. Ticker hub, FAQs and search now say past goal date."
+     "note": "Re-read 2026-12-30 (UTC). Savara Nov 20, 2026: the FDA \"will not meet the Prescription Drug User Fee Act (PDUFA) target action date of November 22, 2026\"; \"no revised action date has been provided by the agency.\" No SEC filing from Nov 18 to Dec 30 names MOLBREEVI or molgramostim with a new date or a decision.",
+     "sig": "10e91d64b9bcf181",
+     "prior": {
+      "checked": "2026-11-27",
+      "verdict": "FIXED",
+      "source": "https://www.businesswire.com/news/home/20261120300122/en/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/",
+      "by": "manual",
+      "note": "Savara Nov 20: FDA will not act by the Nov 22 goal date; review ongoing; no revised date. Ticker hub, FAQs and search now say past goal date."
+     }
     }
    }
   },
