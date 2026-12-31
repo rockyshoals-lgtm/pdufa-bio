@@ -4257,3 +4257,4 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2026-12-30 16:19 ET,14e83b7f48d3b966127306a8eee8b61176872399,pdufa_bfri_2027-08-05,BFRI,"Ameluz (aminolevulinic acid hydrochloride) PDT - actinic keratoses on the extremities, neck and trunk (sNDA)",row,,entered,,Upcoming
 2026-12-30 16:19 ET,14e83b7f48d3b966127306a8eee8b61176872399,readout_rlay_2027-12-31-reinspire,RLAY,zovegalisib Phase 2 ReInspire (PIK3CA-driven vascular anomalies): topline data,row,,entered,,Guided
 2026-12-30 17:20 ET,7238d3c6a2b136018565aa30096e13126ffa6bdb,readout_avxl_2027-03-31,AVXL,blarcamesine drug-drug interaction (DDI) and ADME studies: topline results,row,,entered,,Guided
+2026-12-30 20:44 ET,e04408ce726d71157db8e01092c67a197b06c9e5,readout_cuvl_2027-12-31-cuv105,CUVL,afamelanotide (SCENESSE) CUV105 Phase III (vitiligo): final results,row,,entered,,Guided

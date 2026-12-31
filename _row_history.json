@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 994,
-"last_sha": "59d066f8b998846cd403ab590303fd7ff3eaacf7",
-"last_ts": "2026-12-30 20:34 ET",
+"versions": 996,
+"last_sha": "07bbe7ae6774a5355442b828bb66ec3d592467f3",
+"last_ts": "2026-12-30 21:12 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -51100,6 +51100,18 @@
 "new": "entered",
 "t": "AVXL",
 "name": "blarcamesine drug-drug interaction (DDI) and ADME studies: topline results",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "e04408ce726d71157db8e01092c67a197b06c9e5",
+"ts": "2026-12-30 20:44 ET",
+"id": "readout_cuvl_2027-12-31-cuv105",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "CUVL",
+"name": "afamelanotide (SCENESSE) CUV105 Phase III (vitiligo): final results",
 "st_was": "",
 "st_now": "Guided"
 }

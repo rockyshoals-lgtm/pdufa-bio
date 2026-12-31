@@ -15401,6 +15401,12 @@
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
+"/research/fda-decisions-2026": {
+"checked": "2026-12-30",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/research/fda-letter-signing-times": {
 "checked": "2026-12-28",
 "crawled": null,
@@ -16296,6 +16302,12 @@
 "verdict": "NEUTRAL"
 },
 "/ticker/CTY": {
+"checked": "2026-12-30",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
+"/ticker/CUVL": {
 "checked": "2026-12-30",
 "crawled": null,
 "state": "URL is unknown to Google",

@@ -1,16 +1,8 @@
 {
- "held_since": "2026-12-25T07:46:45Z",
- "consecutive_held_runs": 50,
- "emailed_at": "2026-12-25T10:01:37Z",
- "leads": [
-  {
-   "source": "edgar_8k",
-   "row_id": "pdufa_arqt_2027-02-23",
-   "key": "pdufa_arqt_2027-02-23|0001628280-26-080962",
-   "text": "8-K 2026-12-22 [ZORYVE] The automatic 30-month stay of FDA approval of Padagis’s ANDA for ZORYVE cream 0.3%, which was originally set to expire on August 14, 2026, is extended for each day the litigation stay is in place, st https://www.sec.gov/Archives/edgar/data/1787306/000162828026080962/arqt-20261222.htm",
-   "first_seen": "2026-12-25T07:46:45Z"
-  }
- ],
+ "held_since": null,
+ "consecutive_held_runs": 0,
+ "emailed_at": null,
+ "leads": [],
  "issued_keys": [
   "drug_pages|abs-201-headline|fda-oncology-notifications",
   "drug_pages|abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
@@ -107,6 +99,6 @@
   "sponsor_feed|pdufa_rhhby_2026-11-30|https://www.gene.com/media/press-releases/15145/2026-11-23/fda-approves-genentechs-wilserdly-girede",
   "sponsor_feed|pdufa_rhhby_2026-12-31_sle|https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste"
  ],
- "last_clear_run": "2026-12-24T03:37:05Z",
+ "last_clear_run": "2026-12-31T02:32:00Z",
  "email_status": "mention-issue (already open)"
 }

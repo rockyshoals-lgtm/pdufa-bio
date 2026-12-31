@@ -1,8 +1,8 @@
 {
- "built": "2026-12-31T02:03:46+00:00",
- "data_built_at": "2026-12-31T02:03:46+00:00",
- "commit": "59d066f8b",
- "commit_at_build": "59d066f8b",
+ "built": "2026-12-31T02:40:45+00:00",
+ "data_built_at": "2026-12-31T02:40:45+00:00",
+ "commit": "07bbe7ae6",
+ "commit_at_build": "07bbe7ae6",
  "as_of_eastern": "2026-12-30",
  "next_date": "2027-01-10",
  "next_ticker": "RHHBY",
@@ -291,12 +291,6 @@
    "2026-12-30"
   ]
  ],
- "held_since": "2026-12-25T07:46:45Z",
- "held_leads": [
-  {
-   "row_id": "pdufa_arqt_2027-02-23",
-   "source": "edgar_8k",
-   "first_seen": "2026-12-25T07:46:45Z"
-  }
- ]
+ "held_since": null,
+ "held_leads": []
 }
