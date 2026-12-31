@@ -96,9 +96,9 @@
 },
 "pdufa_site_src/calendar/2027/index.html": {
 "date": "2026-12-30",
-"hash": "ffb05a0fbeef63e5",
+"hash": "25427bc0339f7e78",
 "hv": 3,
-"ts": "2026-12-30T17:45:49-05:00"
+"ts": "2026-12-30T20:25:08-05:00"
 },
 "pdufa_site_src/calendar/2027/january/index.html": {
 "date": "2026-12-30",
@@ -144,9 +144,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2026-12-30",
-"hash": "a5ba0ca7d6e3f1a8",
+"hash": "9eccc7e165c3c17c",
 "hv": 3,
-"ts": "2026-12-30T17:45:48-05:00"
+"ts": "2026-12-30T20:25:07-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2026-12-25",
@@ -634,9 +634,9 @@
 },
 "pdufa_site_src/corrections/index.html": {
 "date": "2026-12-30",
-"hash": "4362fdde21a06c8c",
+"hash": "7a2874c7642f3d31",
 "hv": 3,
-"ts": "2026-12-30T17:45:49-05:00"
+"ts": "2026-12-30T20:25:08-05:00"
 },
 "pdufa_site_src/coverage/index.html": {
 "date": "2026-12-27",
@@ -19199,9 +19199,9 @@
 },
 "pdufa_site_src/index.html": {
 "date": "2026-12-30",
-"hash": "2c5b8c0fbd5d2eb7",
+"hash": "35202630260f2d67",
 "hv": 3,
-"ts": "2026-12-30T17:45:47-05:00"
+"ts": "2026-12-30T20:25:06-05:00"
 },
 "pdufa_site_src/learn/accelerated-approval-explained/index.html": {
 "date": "2026-11-27",
@@ -19926,15 +19926,15 @@
 },
 "pdufa_site_src/pdufa/COGT-bezuclastinib-advsm/index.html": {
 "date": "2026-12-30",
-"hash": "72978642a0454bad",
+"hash": "7252ee231126aa9a",
 "hv": 3,
-"ts": "2026-12-30T17:45:49-05:00"
+"ts": "2026-12-30T20:25:09-05:00"
 },
 "pdufa_site_src/pdufa/COGT-bezuclastinib-summit/index.html": {
 "date": "2026-12-30",
-"hash": "b106543bd7c00b02",
+"hash": "501e374a4c08b3a9",
 "hv": 3,
-"ts": "2026-12-30T17:45:49-05:00"
+"ts": "2026-12-30T20:25:09-05:00"
 },
 "pdufa_site_src/pdufa/COGT-bezuclastinib-summit/summit_bak/index.html": {
 "date": "2026-10-10",
@@ -21238,9 +21238,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2026-12-30",
-"hash": "f6715b933473c457",
+"hash": "2c797d728b8e529f",
 "hv": 3,
-"ts": "2026-12-30T17:45:54-05:00"
+"ts": "2026-12-30T20:25:14-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-28",
@@ -21720,8 +21720,9 @@
 },
 "pdufa_site_src/ticker/AVXL/index.html": {
 "date": "2026-12-30",
-"hash": "edda8fdd05b0bd12",
-"hv": 3
+"hash": "1f941ae4b0cd2732",
+"hv": 3,
+"ts": "2026-12-30T20:25:07-05:00"
 },
 "pdufa_site_src/ticker/AXGN/index.html": {
 "date": "2026-12-30",
@@ -22092,9 +22093,9 @@
 },
 "pdufa_site_src/ticker/COGT/index.html": {
 "date": "2026-12-30",
-"hash": "b224cc415a5c5ea0",
+"hash": "3b2ea142e01cc5c8",
 "hv": 3,
-"ts": "2026-12-30T17:45:48-05:00"
+"ts": "2026-12-30T20:25:07-05:00"
 },
 "pdufa_site_src/ticker/CORT/index.html": {
 "date": "2026-12-30",
@@ -24281,9 +24282,9 @@
 },
 "pdufa_site_src/verified/index.html": {
 "date": "2026-12-30",
-"hash": "86f9e849bcd263e2",
+"hash": "e8f3161436ba1dc4",
 "hv": 3,
-"ts": "2026-12-30T17:45:49-05:00"
+"ts": "2026-12-30T20:25:08-05:00"
 },
 "pdufa_site_src/vktx/index.html": {
 "date": "2026-12-30",
