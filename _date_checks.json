@@ -188,32 +188,40 @@
    }
   },
   "pdufa_svra_2026-11-22": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "verdict": "CONFIRMED",
    "source": "https://www.businesswire.com/news/home/20261120300122/en/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/",
    "by": "manual",
-   "note": "Re-read 2026-12-31 (UTC; Dec 30 evening ET, after the close). Savara Nov 20, 2026: the FDA \"has communicated that it will not meet the Prescription Drug User Fee Act (PDUFA) target action date of November 22, 2026\"; \"The review of the BLA is ongoing and no revised action date has been provided by the agency.\" No Savara 8-K from Nov 25 to Dec 31, 2026; openFDA drugsfda (last updated 2026-12-28) has no molgramostim record; FDA's novel approvals page (current as of 12/21/2026) does not list it.",
+   "note": "Re-read 2026-12-31 (UTC, afternoon). Savara Dec 30, 2026 (BUSINESS WIRE): U.K. MHRA review only, \"a decision is now anticipated in the first quarter of 2027\"; no mention of the FDA, the BLA or a PDUFA date. Savara's Nov 20, 2026 release (no revised FDA action date) stands. No Savara SEC filing Dec 29 to Dec 31, 2026; FDA's novel approvals page (current as of 12/21/2026) does not list molgramostim.",
    "sig": "10e91d64b9bcf181",
    "prior": {
     "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.businesswire.com/news/home/20261120300122/en/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/",
     "by": "manual",
-    "note": "Re-read 2026-12-30 (UTC, afternoon). Savara Nov 20, 2026: the FDA \"has communicated that it will not meet the Prescription Drug User Fee Act (PDUFA) target action date\"; \"The review of the BLA is ongoing and no revised action date has been provided by the agency.\" No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
+    "note": "Re-read 2026-12-31 (UTC; Dec 30 evening ET, after the close). Savara Nov 20, 2026: the FDA \"has communicated that it will not meet the Prescription Drug User Fee Act (PDUFA) target action date of November 22, 2026\"; \"The review of the BLA is ongoing and no revised action date has been provided by the agency.\" No Savara 8-K from Nov 25 to Dec 31, 2026; openFDA drugsfda (last updated 2026-12-28) has no molgramostim record; FDA's novel approvals page (current as of 12/21/2026) does not list it.",
     "sig": "10e91d64b9bcf181",
     "prior": {
      "checked": "2026-12-30",
      "verdict": "CONFIRMED",
      "source": "https://www.businesswire.com/news/home/20261120300122/en/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/",
      "by": "manual",
-     "note": "Re-read 2026-12-30 (UTC). Savara Nov 20, 2026: the FDA \"will not meet the Prescription Drug User Fee Act (PDUFA) target action date of November 22, 2026\"; \"no revised action date has been provided by the agency.\" No SEC filing from Nov 18 to Dec 30 names MOLBREEVI or molgramostim with a new date or a decision.",
+     "note": "Re-read 2026-12-30 (UTC, afternoon). Savara Nov 20, 2026: the FDA \"has communicated that it will not meet the Prescription Drug User Fee Act (PDUFA) target action date\"; \"The review of the BLA is ongoing and no revised action date has been provided by the agency.\" No 8-K or 6-K from Dec 28 to Dec 31, 2026 names it.",
      "sig": "10e91d64b9bcf181",
      "prior": {
-      "checked": "2026-11-27",
-      "verdict": "FIXED",
+      "checked": "2026-12-30",
+      "verdict": "CONFIRMED",
       "source": "https://www.businesswire.com/news/home/20261120300122/en/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/",
       "by": "manual",
-      "note": "Savara Nov 20: FDA will not act by the Nov 22 goal date; review ongoing; no revised date. Ticker hub, FAQs and search now say past goal date."
+      "note": "Re-read 2026-12-30 (UTC). Savara Nov 20, 2026: the FDA \"will not meet the Prescription Drug User Fee Act (PDUFA) target action date of November 22, 2026\"; \"no revised action date has been provided by the agency.\" No SEC filing from Nov 18 to Dec 30 names MOLBREEVI or molgramostim with a new date or a decision.",
+      "sig": "10e91d64b9bcf181",
+      "prior": {
+       "checked": "2026-11-27",
+       "verdict": "FIXED",
+       "source": "https://www.businesswire.com/news/home/20261120300122/en/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/",
+       "by": "manual",
+       "note": "Savara Nov 20: FDA will not act by the Nov 22 goal date; review ongoing; no revised date. Ticker hub, FAQs and search now say past goal date."
+      }
      }
     }
    }
@@ -12550,26 +12558,34 @@
    }
   },
   "readout_sxtp_2027-01-31-babesiosis": {
-   "checked": "2026-12-30",
-   "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026132206/ea0316355-424b4_60degrees.htm",
+   "checked": "2026-12-31",
+   "verdict": "FIXED",
+   "source": "https://www.biospace.com/press-releases/60-degrees-pharmaceuticals-announces-plan-to-release-hospitalized-babesiosis-clinical-trial-results-and-request-fda-pre-snda-meeting-in-february-2027",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC, afternoon). 60 Degrees prospectus dated Dec 21, 2026 (424B4): \"The study remains blinded, with unblinding and primary and secondary endpoint results expected in January 2027.\" The 8-K filed Dec 28, 2026 (offering releases of Dec 21 and Dec 23) gives no new timing.",
-   "sig": "815e465c309c65ed",
+   "note": "Re-read 2026-12-31 (UTC, afternoon). 60 Degrees release of Dec 28, 2026 (GLOBE NEWSWIRE, verbatim BioSpace copy): the company \"plans to report primary and secondary endpoint results from its randomized clinical trial evaluating tafenoquine for the treatment of hospitalized babesiosis patients in February 2027.\" Newer than the Oct 6, 2026 8-K exhibit and the Dec 21, 2026 prospectus (January 2027). Row moved to February 2027.",
+   "sig": "486da3bce443b34a",
    "prior": {
     "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026132206/ea0316355-424b4_60degrees.htm",
     "by": "manual",
-    "note": "Re-read 2026-12-30 (UTC). 60 Degrees prospectus dated Dec 21, 2026 (424B4): \"The study remains blinded, with unblinding and primary and secondary endpoint results expected in January 2027.\" The 8-K filed Dec 28, 2026 (offering pricing release, Dec 21) gives no new timing.",
+    "note": "Re-read 2026-12-30 (UTC, afternoon). 60 Degrees prospectus dated Dec 21, 2026 (424B4): \"The study remains blinded, with unblinding and primary and secondary endpoint results expected in January 2027.\" The 8-K filed Dec 28, 2026 (offering releases of Dec 21 and Dec 23) gives no new timing.",
     "sig": "815e465c309c65ed",
     "prior": {
-     "checked": "2026-12-28",
+     "checked": "2026-12-30",
      "verdict": "CONFIRMED",
      "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026132206/ea0316355-424b4_60degrees.htm",
      "by": "manual",
-     "note": "Re-read 2026-12-28 (UTC). 60 Degrees prospectus dated Dec 21, 2026 (424B4): \"The study remains blinded, with unblinding and primary and secondary endpoint results expected in January 2027.\" Same month as the Oct 6, 2026 release.",
-     "sig": "815e465c309c65ed"
+     "note": "Re-read 2026-12-30 (UTC). 60 Degrees prospectus dated Dec 21, 2026 (424B4): \"The study remains blinded, with unblinding and primary and secondary endpoint results expected in January 2027.\" The 8-K filed Dec 28, 2026 (offering pricing release, Dec 21) gives no new timing.",
+     "sig": "815e465c309c65ed",
+     "prior": {
+      "checked": "2026-12-28",
+      "verdict": "CONFIRMED",
+      "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026132206/ea0316355-424b4_60degrees.htm",
+      "by": "manual",
+      "note": "Re-read 2026-12-28 (UTC). 60 Degrees prospectus dated Dec 21, 2026 (424B4): \"The study remains blinded, with unblinding and primary and secondary endpoint results expected in January 2027.\" Same month as the Oct 6, 2026 release.",
+      "sig": "815e465c309c65ed"
+     }
     }
    }
   },

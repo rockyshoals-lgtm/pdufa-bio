@@ -141,7 +141,8 @@ def load_past_readouts():
         out.append({"id": r.get("id"), "t": r["t"], "ym": ym,
                     "name": r.get("name") or r["t"], "url": r.get("url") or "",
                     "resolution": d.get("resolution") or {}, "registry": d.get("registry") or {},
-                    "dp": r.get("dp") or "", "interim": _interim(d, r)})
+                    "dp": r.get("dp") or "", "gw": str(d.get("guided_window") or ""),
+                    "interim": _interim(d, r)})
     out.sort(key=lambda x: x["ym"], reverse=True)
     return out
 
@@ -173,11 +174,35 @@ def spark(closes):
     return svg, move
 
 
-def window_bounds(ym):
+def window_bounds(ym, first_ym=None):
+    """Price window around a readout window: from 6 days before its first month to 6 days after its last month (ym)."""
     y, m = int(ym[:4]), int(ym[5:7])
-    start = dt.date(y, m, 1)
+    fy, fm = (int(first_ym[:4]), int(first_ym[5:7])) if first_ym else (y, m)
+    start = dt.date(fy, fm, 1)
     end = (dt.date(y + (m == 12), (m % 12) + 1, 1) - dt.timedelta(days=1))
     return (start - dt.timedelta(days=6)).isoformat(), min(end + dt.timedelta(days=6), TODAY).isoformat()
+
+
+def window_span(r):
+    """(label, first month) of a passed readout window, at the precision the company gave it.
+
+    2026-12-31 (year-turn check): from Jan 1, 2027 every company-guided "Q4 2026", "second half of 2026" or "2026"
+    readout joins the passed list, keyed on its window's last month. The list printed each one as "Dec 2026", a month
+    the company never named (CRISPR's "second half of 2026" CTX611 update, REGENXBIO's "Q4 2026" topline). A guided
+    quarter, half or year window now prints as the company stated it, and its price move spans the whole window. The
+    label is used only when the window's last month is the row's own month, so the row stays where it was listed."""
+    ym, gw, dp = r["ym"], str(r.get("gw") or ""), r.get("dp")
+    month = f"{MON3[int(ym[5:7]) - 1]} {ym[:4]}"
+    q = re.match(r"^(\d{4})-Q([1-4])$", gw)
+    h = re.match(r"^(\d{4})-H([12])$", gw)
+    y = re.match(r"^(\d{4})$", gw)
+    if dp in ("quarter", "year") and q and f"{q.group(1)}-{int(q.group(2)) * 3:02d}" == ym:
+        return f"Q{q.group(2)} {q.group(1)}", f"{q.group(1)}-{int(q.group(2)) * 3 - 2:02d}"
+    if dp in ("quarter", "year") and h and f"{h.group(1)}-{int(h.group(2)) * 6:02d}" == ym:
+        return f"H{h.group(2)} {h.group(1)}", f"{h.group(1)}-{int(h.group(2)) * 6 - 5:02d}"
+    if dp == "year" and y and f"{y.group(1)}-12" == ym:
+        return y.group(1), f"{y.group(1)}-01"
+    return month, ym
 
 
 def _human_day(iso):
@@ -292,9 +317,9 @@ def build_section(readouts, key, limit):
 
     rows = []
     for r in readouts[:limit]:
-        s, e = window_bounds(r["ym"])
+        win, first = window_span(r)
+        s, e = window_bounds(r["ym"], first)
         svg, move = spark(poly_daily(key, r["t"], s, e))
-        win = f"{MON3[int(r['ym'][5:7]) - 1]} {r['ym'][:4]}"
         if move is None or move != move:
             mv = '<div style="margin-left:auto;color:#7c93b6;font-size:12px">no price data</div>'
         else:
@@ -371,6 +396,19 @@ def inject(html, section):
     return html[:i] + section + html[i:]
 
 
+def year_label(html):
+    """The page's year label ("2026 Clinical Trial Readout Calendar" in the h1, breadcrumb, its BreadcrumbList and the
+    og/twitter titles) is the Eastern year of the build. 2026-12-31 (year-turn check): it was a literal, so from
+    Jan 1, 2027 the page headed "2026" above a lede covering January 2027 onward. The <title> carries no year."""
+    yr = str(TODAY.year)
+    html = re.sub(r'(<h1>)20\d\d( <span class="g">Clinical Trial Readout Calendar</span>)', r"\g<1>" + yr + r"\2", html)
+    html = re.sub(r'(&rsaquo; )20\d\d( Clinical Trial Readout Calendar</div>)', r"\g<1>" + yr + r"\2", html)
+    html = re.sub(r'("name":")20\d\d( Clinical Trial Readout Calendar",)', r"\g<1>" + yr + r"\2", html)
+    html = re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")20\d\d( Clinical Trial Readout Calendar \| pdufa\.bio")',
+                  r"\g<1>" + yr + r"\2", html)
+    return html
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--limit", type=int, default=160); a = ap.parse_args()
@@ -380,6 +418,7 @@ def main():
     readouts = load_past_readouts()
     section = build_section(readouts, key, a.limit)
     html = inject(html, section)
+    html = year_label(html)
     print(f"pruned past sections: {dropped or 'none'}")
     print(f"logged {min(len(readouts), a.limit)} readout window-moves (of {len(readouts)} past) "
           f"| polygon={'yes' if key else 'NO KEY'}")
