@@ -15,7 +15,8 @@ Two modes, both read-only on the dataset:
         names an application type and every sentence that names the indication. A person picks from these.
 
     python pdufa_evidence.py --verify [--strict]
-        Re-read each row's evidence page (evidence_source_url, else source_url) and confirm that the stored quotes are still on it, word for word
+        Re-read each quote's own record (app_type_source_url / indication_source_url, else evidence_source_url,
+        else source_url) and confirm that the stored quotes are still on it, word for word
         (same normaliser as the date re-check). Advisory unless --strict: a site that blocks the build server
         confirms nothing and is listed, not failed.
 
@@ -149,7 +150,7 @@ def _fold(s):
     """2026-12-31 (issue #135): marks and quote styles are typography, not words. "Yeztugo<sup>®</sup>" reads
     "Yeztugo ®" once tags become spaces, and a page's curly quotes never matched a stored straight one, so six
     quotes that were on their pages read NOT FOUND. Both the page and the quote are folded the same way."""
-    s = _MARKS.sub("", s or "")
+    s = _MARKS.sub("", re.sub(r"[\u00ae\u2122\u00a9\u2120](?=[A-Za-z0-9])", " ", s or ""))   # "Brand ®X" stays two words
     s = s.replace("\u201c", '"').replace("\u201d", '"').replace("\u201e", '"').replace("\u2033", '"')
     return s.replace("\u2018", "'").replace("\u2019", "'").replace("\u2032", "'")
 
