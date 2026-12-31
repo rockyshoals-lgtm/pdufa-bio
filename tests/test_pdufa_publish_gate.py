@@ -12,7 +12,8 @@ PDUFA row (Upcoming / Under review / Awaiting) must carry:
   1. `_d.source_url` over https on a primary host: sec.gov, fda.gov, federalregister.gov or regulations.gov
      (not clinicaltrials.gov or any other .gov), a newswire carrying the sponsor's own release, or the
      sponsor's own domain (SPONSOR_HOSTS). If `_d.evidence_source_url` is set (the page the two quotes below
-     come from), the same rule applies to it, reported under its own key so a source_url ack can't excuse it.
+     come from), the same rule applies to it, reported under its own key so a source_url ack can't excuse it;
+     so it does to `_d.app_type_source_url` / `_d.indication_source_url`, the record one quote was read on.
   2. `_d.source_quote`, the sponsor's words for the date (its wording is checked by the date guard).
   3. `_d.app_type` in NDA / BLA / sNDA / sBLA, and `_d.app_type_quote`, the source's own words naming that
      application. A supplement must be called a supplement (sNDA, "supplemental NDA", "supplemental New
@@ -140,9 +141,12 @@ def problems(r, today):
     out = {}
     if not host_ok(d.get("source_url"), r.get("t")):
         out["source_url"] = "source_url is not an https primary source (sec.gov/fda.gov, a newswire, or the sponsor's own domain): %r" % d.get("source_url")
-    ev = d.get("evidence_source_url")
-    if ev and not host_ok(ev, r.get("t")):
-        out["evidence_source_url"] = "evidence_source_url is not an https primary source: %r" % ev
+    for k in ("evidence_source_url", "app_type_source_url", "indication_source_url"):
+        # 2026-12-31: pdufa_evidence.py --verify re-reads a quote on its own record when the row names one
+        # (app_type_source_url / indication_source_url), so those pages meet the same primary-source rule.
+        ev = d.get(k)
+        if ev and not host_ok(ev, r.get("t")):
+            out[k] = "%s is not an https primary source: %r" % (k, ev)
     if not str(d.get("source_quote") or "").strip():
         out["source_quote"] = "no source_quote"
     at, atq = d.get("app_type"), str(d.get("app_type_quote") or "").strip()
@@ -272,6 +276,12 @@ def test_gate_logic():
     bad["_d"]["evidence_source_url"] = "https://www.stocktitan.net/x"
     ack = {"x": {"missing": ["source_url"], "reason": "r", "until": "2026-12-20"}}
     assert run([bad], ack, today)[0]  # a source_url ack does not excuse evidence_source_url
+    bad = json.loads(json.dumps(good))
+    bad["_d"]["app_type_source_url"] = "https://www.stocktitan.net/y"
+    assert run([bad], {}, today)[0]  # a quote's own record meets the same rule
+    bad = json.loads(json.dumps(good))
+    bad["_d"]["indication_source_url"] = "http://www.fda.gov/z"
+    assert run([bad], {}, today)[0]  # https only
     lower = dict(good, st="upcoming")
     lower["_d"] = {}
     assert run([lower], {}, today)[0]  # status case does not hide a row

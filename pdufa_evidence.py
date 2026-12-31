@@ -15,7 +15,8 @@ Two modes, both read-only on the dataset:
         names an application type and every sentence that names the indication. A person picks from these.
 
     python pdufa_evidence.py --verify [--strict]
-        Re-read each row's evidence page (evidence_source_url, else source_url) and confirm that the stored quotes are still on it, word for word
+        Re-read each quote's own record (app_type_source_url / indication_source_url, else evidence_source_url,
+        else source_url) and confirm that the stored quotes are still on it, word for word
         (same normaliser as the date re-check). Advisory unless --strict: a site that blocks the build server
         confirms nothing and is listed, not failed.
 
@@ -60,6 +61,9 @@ def open_pdufa(rows):
     return [r for r in rows if r.get("type") == "PDUFA" and r.get("st") in OPEN]
 
 
+WHY = {}   # url -> why the last read failed (HTTP status or error kind), printed with "unreadable"
+
+
 def fetch(url, tries=2):
     """Plain text of a page or PDF, or None when it cannot be read."""
     ua = SEC_UA if "sec.gov" in url else WEB_UA
@@ -75,13 +79,15 @@ def fetch(url, tries=2):
                     rd = PdfReader(io.BytesIO(raw))
                     return re.sub(r"\s+", " ", " ".join((p.extract_text() or "") for p in rd.pages))
                 except Exception:  # noqa: BLE001
+                    WHY[url] = "PDF not parsed"
                     return None
             t = raw.decode("utf-8", errors="replace")
             t = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", t)
             t = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</li>|</td>|</h\d>", ". ", t)
             t = re.sub(r"<[^>]+>", " ", t)
             return re.sub(r"\s+", " ", html.unescape(t)).replace(" .", ".")
-        except Exception:  # noqa: BLE001
+        except Exception as e:  # noqa: BLE001
+            WHY[url] = (f"HTTP {e.code}" if hasattr(e, "code") else type(e).__name__)
             time.sleep(2 + 3 * k)
     return None
 
@@ -137,9 +143,21 @@ def harvest(out_path):
     return 0
 
 
+_MARKS = re.compile(r"\s*[\u00ae\u2122\u00a9\u2120]")   # (R), TM, (C), SM: a sponsor page sets them in their own tag
+
+
+def _fold(s):
+    """2026-12-31 (issue #135): marks and quote styles are typography, not words. "Yeztugo<sup>®</sup>" reads
+    "Yeztugo ®" once tags become spaces, and a page's curly quotes never matched a stored straight one, so six
+    quotes that were on their pages read NOT FOUND. Both the page and the quote are folded the same way."""
+    s = _MARKS.sub("", re.sub(r"[\u00ae\u2122\u00a9\u2120](?=[A-Za-z0-9])", " ", s or ""))   # "Brand ®X" stays two words
+    s = s.replace("\u201c", '"').replace("\u201d", '"').replace("\u201e", '"').replace("\u2033", '"')
+    return s.replace("\u2018", "'").replace("\u2019", "'").replace("\u2032", "'")
+
+
 def quote_on_page(quote, text):
-    page = norm(text)
-    frags = [norm(f).strip(" .,;") for f in re.split(r"\.\.\.|…|\[\.\.\.\]", html.unescape(quote or ""))]
+    page = norm(_fold(text))
+    frags = [norm(_fold(f)).strip(" .,;") for f in re.split(r"\.\.\.|…|\[\.\.\.\]", html.unescape(quote or ""))]
     frags = [f for f in frags if len(f) >= 8]
     return bool(frags) and all(f in page for f in frags)
 
@@ -153,7 +171,9 @@ def verify(strict=False):
             q = d.get(qk)
             if not q:
                 continue
-            u = d.get("evidence_source_url") or d.get("source_url")
+            # 2026-12-31: a quote read on its own record (app_type_source_url, e.g. the FDA letter that carries
+            # Aquestive's NDA number) is re-read there, not on the row's press release.
+            u = d.get(qk.replace("_quote", "_source_url")) or d.get("evidence_source_url") or d.get("source_url")
             if not u:
                 bad.append(f"{r['id']}.{qk}: no source URL to re-read")
                 continue
@@ -161,7 +181,7 @@ def verify(strict=False):
                 cache[u] = fetch(u)
             t = cache[u]
             if t is None:
-                unread.append(f"{r['id']}.{qk}: {u}")
+                unread.append(f"{r['id']}.{qk}: {u}" + (f" ({WHY[u]})" if WHY.get(u) else ""))
             elif quote_on_page(q, t):
                 ok += 1
             else:
