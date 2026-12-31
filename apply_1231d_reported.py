@@ -11,8 +11,9 @@ readout_alms_2026-12-31  Alumis, envudeucitinib, guided "Long-term data: Phase 2
     press release on it (its releases after Nov 12: Dec 9 NDA submission and reorganization, which does not mention
     it) and its publications page (read Dec 28) does not list it yet. PubMed carries no abstract, so no outcome is
     stated: the quote is the item's title. Recorded as _d.resolution state sponsor_release, kind "publication",
-    reviewed 2026-12-31 (every surface prints a sponsor_release the way it prints any company results source:
-    "Sponsor release 2026-12-24" on /readouts, "Results released" on the hubs; the row links the DOI). No
+    reviewed 2026-12-31. Upkeep red team: a journal paper is not a company release, so kind "publication" prints
+    "Published paper 2026-12-24" on /readouts, the month pages and the API, and "Results released" on the hubs and
+    feeds; the row links the DOI. No
     readout_reported_manual.json entry (that file drives a release-day price reaction; a journal epub has no release
     time). No /corrections entry: nothing published was wrong (the no-topline note never went live).
 

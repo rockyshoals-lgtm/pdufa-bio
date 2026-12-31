@@ -134,6 +134,8 @@ def found(r):
                 res.get("url")
         if res.get("kind") == "presentation":  # 2026-12-01: posted on the company's site, no press release
             return f"company-posted presentation {day(res['date'])}", res.get("url")
+        if res.get("kind") == "publication":  # 2026-12-31: a journal paper, not a company release (Alumis)
+            return f"published paper {day(res['date'])}", res.get("url")
         return f"sponsor release {day(res['date'])}", res.get("url")
     if res.get("state") == "company_stopped" and res.get("date"):
         return f"stopped per the company {day(res['date'])}", res.get("url")
