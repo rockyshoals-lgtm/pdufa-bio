@@ -37,8 +37,11 @@ MON = ["", "January", "February", "March", "April", "May", "June", "July", "Augu
        "November", "December"]
 STALE = re.compile(r"PDUFA target is|PDUFA date is|PDUFA date:|goal date [A-Z][a-z]+ \d{1,2}, \d{4} under|"
                    r"due to decide|decision is expected|is expected to make|target decision date|under FDA review|"
-                   r"no FDA goal date announced",
+                   r"no FDA goal date announced|has an FDA goal date of",
                    re.I)
+# 2026-12-31 (attribution sweep): "has an FDA goal date of" is the pending tense _event_trial_facts.json descriptions use
+# ("Cogent's bezuclastinib application in GIST (PEAK) has an FDA goal date of November 30, 2026"); enrich_event_pages.py
+# writes it while the row is pending and nothing rewrote it once the application was decided.
 
 
 def pretty(iso):
