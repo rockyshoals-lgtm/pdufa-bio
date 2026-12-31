@@ -14738,7 +14738,7 @@ export default [
    "filed_indication": "HIV pre-exposure prophylaxis (PrEP), once-weekly oral tablets",
    "indication_quote": "300-mg tablet as a potential once-weekly (QW) oral formulation for the prevention of HIV as pre-exposure prophylaxis (PrEP)",
    "evidence_source_url": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-gileads-application-for-investigational-once-weekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-prevention",
-   "verified_at": "2026-12-31",
+   "verified_at": "2026-12-30",
    "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
@@ -52717,7 +52717,7 @@ export default [
    "filed_indication": "HR+/HER2- advanced breast cancer with a PIK3CA mutation, after endocrine therapy",
    "indication_quote": "with a PIK3CA mutation, following progression on or after treatment with at least one line of endocrine therapy",
    "review_type": "unstated",
-   "verified_at": "2026-12-31",
+   "verified_at": "2026-12-30",
    "runup_summary": null,
    "market_cap_usd": 2934313899.0,
    "market_cap_as_of": "2026-12-29",
@@ -52910,7 +52910,7 @@ export default [
    "filed_indication": "Primary immunoglobulin A nephropathy (IgAN) at risk for disease progression, traditional approval",
    "indication_quote": "in adults with primary immunoglobulin A nephropathy (IgAN) at risk for disease progression",
    "review_type": "priority",
-   "verified_at": "2026-12-31",
+   "verified_at": "2026-12-30",
    "runup_summary": null,
    "market_cap_usd": 40211536886.0,
    "market_cap_as_of": "2026-12-29",
@@ -55086,7 +55086,7 @@ export default [
    "filed_indication": "Adjuvant treatment of completely resected stage IIB-IV melanoma, with KEYTRUDA (pembrolizumab)",
    "indication_quote": "for the adjuvant treatment of patients with completely resected stage IIB-IV melanoma in combination with KEYTRUDA",
    "review_type": "priority",
-   "verified_at": "2026-12-31",
+   "verified_at": "2026-12-30",
    "partner": "Moderna, Inc. (NASDAQ: MRNA); jointly developed",
    "runup_summary": null,
    "market_cap_usd": 340401720000.0,
@@ -55889,7 +55889,7 @@ export default [
    "review_type": "unstated (two or six months, by the FDA's classification)",
    "runup_summary": null,
    "runup_note": "Run-up is measured for day-dated goals and decided events only",
-   "verified_at": "2026-12-31",
+   "verified_at": "2026-12-30",
    "evidence_source_url": "https://www.camurus.com/files/Main/13456/4440449/press-release.pdf"
   }
  },
@@ -57453,7 +57453,7 @@ export default [
    "filed_indication": "Prophylaxis of invasive fungal diseases in adults undergoing allogeneic HSCT",
    "indication_quote": "for the prophylaxis of invasive fungal diseases in adults undergoing allogeneic HSCT",
    "review_type": "priority",
-   "verified_at": "2026-12-31",
+   "verified_at": "2026-12-30",
    "runup_note": "Run-up is measured for day-dated goals and decided events only",
    "date_history": [
     {

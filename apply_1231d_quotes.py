@@ -35,7 +35,7 @@ tag reads as "Yeztugo ® (" while the quote says "Yeztugo® (". The new quotes s
   * pdufa_aqst_2027-03-23: unchanged. "NDA 212641" is on its own cited page (_d.app_type_source_url, the FDA's Aug 30,
       2022 tentative approval letter), which the checker does not read; it reads only evidence_source_url/source_url.
 
-Each changed row: _d.verified_at -> 2026-12-31. Idempotent. Facts only, not investment advice.
+Each changed row: _d.verified_at -> 2026-12-30 (the Eastern day the pages were read, Dec 30 ~11 PM ET). Idempotent. Facts only, not investment advice.
 """
 import io
 import json
@@ -43,7 +43,7 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATASET = os.path.join(HERE, "pdufa_site_src", "api", "v1", "dataset.mjs")
-DAY = "2026-12-31"
+DAY = "2026-12-30"
 
 CHANGES = {
     "pdufa_gild_2027-02-02": {
