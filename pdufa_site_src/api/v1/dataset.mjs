@@ -57672,14 +57672,14 @@ export default [
   "id": "readout_sxtp_2027-01-31-babesiosis",
   "t": "SXTP",
   "company": "60 Degrees Pharmaceuticals, Inc.",
-  "d": "2027-01-31",
+  "d": "2027-02-28",
   "dp": "month",
   "name": "tafenoquine study in hospitalized babesiosis (randomized, placebo-controlled): primary and secondary endpoint results",
   "type": "Readout",
   "ta": "Infectious Disease",
   "cap": "",
   "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/0001946563/000121390026106979/ea030776101ex99-2.htm",
+  "url": "https://www.biospace.com/press-releases/60-degrees-pharmaceuticals-announces-plan-to-release-hospitalized-babesiosis-clinical-trial-results-and-request-fda-pre-snda-meeting-in-february-2027",
   "ua": "2026-12-27T22:40:10Z",
   "_d": {
    "nct_id": null,
@@ -57688,26 +57688,35 @@ export default [
    "program": "tafenoquine (added to standard of care)",
    "trial": "Randomized, placebo-controlled study (NCT06207370)",
    "guided_precision": "month",
-   "guided_window": "2027-01",
-   "guided_label": "in January 2027",
-   "guided_form": "8-K exhibit 99.2",
-   "guided_filed": "2026-10-06",
-   "guidance_text": "The Company plans to unblind the study and report its primary and secondary endpoint results in January 2027, and to submit a request for a pre- supplemental New Drug Application (sNDA) meeting with the U.S. Food and Drug Administration (FDA) that same month.",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0001946563/000121390026106979/ea030776101ex99-2.htm",
-   "source": "company guidance (SEC filing)",
+   "guided_window": "2027-02",
+   "guided_label": "in February 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-28",
+   "guidance_text": "plans to report primary and secondary endpoint results from its randomized clinical trial evaluating tafenoquine for the treatment of hospitalized babesiosis patients in February 2027",
+   "source_url": "https://www.biospace.com/press-releases/60-degrees-pharmaceuticals-announces-plan-to-release-hospitalized-babesiosis-clinical-trial-results-and-request-fda-pre-snda-meeting-in-february-2027",
+   "source": "company guidance (company release)",
    "readout_described": "primary and secondary endpoint results",
-   "date_quote": "The Company plans to unblind the study and report its primary and secondary endpoint results in January 2027, and to submit a request for a pre- supplemental New Drug Application (sNDA) meeting with the U.S. Food and Drug Administration (FDA) that same month.",
-   "red_team": "2026-12-27: found by an OMW sweep (second reader's notes), then re-opened at the company's own source; quote, program, timing and date checked. The company's October 27, 2026 release (wire copy) again says it \u201cexpects to unblind\u201d the study \u201cin January 2027.\u201d No later company statement moving it was found.",
+   "date_quote": "plans to report primary and secondary endpoint results from its randomized clinical trial evaluating tafenoquine for the treatment of hospitalized babesiosis patients in February 2027",
+   "red_team": "2026-12-27: found by an OMW sweep (second reader's notes), then re-opened at the company's own source; quote, program, timing and date checked. The company's October 27, 2026 release (wire copy) again says it \u201cexpects to unblind\u201d the study \u201cin January 2027.\u201d No later company statement moving it was found. 2026-12-31: the company's December 28, 2026 release moves results to February 2027; row re-sourced to it (quote re-read verbatim).",
    "date_history": [
     {
      "date": "2027-01-31",
      "note": "created 2026-12-27 from the company's own statement (8-K exhibit 99.2 2026-10-06)"
+    },
+    {
+     "date": "2027-02-28",
+     "changed": "2026-12-31",
+     "why": "Re-sourced to the company's newer statement (press release 2026-12-28): \u201cplans to report primary and secondary endpoint results from its randomized clinical trial evaluating tafenoquine for the treatment of hospitalized babesiosis patients in February 2027.\u201d Was \u201creport its primary and secondary endpoint results in January 2027\u201d (8-K exhibit 99.2, 2026-10-06); window was January 2027, now February 2027."
     }
    ],
    "ta_basis": "indication named in company source: Severe babesiosis (hospitalized patients)",
-   "nct_stated": "NCT06207370"
+   "nct_stated": "NCT06207370",
+   "guidance_checked": {
+    "date": "2026-12-31",
+    "note": "Newest dated statement: 60 Degrees press release 2026-12-28, results in February 2027."
+   }
   },
-  "dm": "2027-01"
+  "dm": "2027-02"
  },
  {
   "id": "pdufa_ophly_2026-12-18",

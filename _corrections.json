@@ -3689,6 +3689,13 @@
    "was": "In the API, prices and market caps refreshed at 5:57 AM Eastern on December 30, 2026, before that day's session opened, were dated December 30, 2026 (price_as_of and mcap_as_of on 70 slate rows, market_cap_as_of on 68 API records). They are the closing values of December 29, 2026.",
    "now": "Those values are dated December 29, 2026. A refresh before the 9:30 AM Eastern open, or on a weekend, now takes the date of the last trading session.",
    "source": "https://www.nyse.com/markets/hours-calendars"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/ticker/SXTP",
+   "was": "60 Degrees Pharmaceuticals' tafenoquine study in hospitalized babesiosis was listed for results in January 2027, from the company's October 6, 2026 filing (“report its primary and secondary endpoint results in January 2027”).",
+   "now": "The company's newer release of December 28, 2026 says it “plans to report primary and secondary endpoint results” from the trial “in February 2027”. The row now shows February 2027 and quotes it.",
+   "source": "https://www.biospace.com/press-releases/60-degrees-pharmaceuticals-announces-plan-to-release-hospitalized-babesiosis-clinical-trial-results-and-request-fda-pre-snda-meeting-in-february-2027"
   }
  ],
  "legacy": [
