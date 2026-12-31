@@ -69,7 +69,7 @@ def main():
     # curate_runup_study.py removed with a reason (runup_study_excluded.csv) is accounted for, not missing.
     sys.path.insert(0, HERE)
     from runup_study_events import decision_facts, eligibility, excluded_keys, load_exclusions
-    excl, gone = load_exclusions(), excluded_keys("same ") | excluded_keys("no US trades")   # a second page of one FDA action or price event
+    excl, gone = load_exclusions(), excluded_keys("same ") | excluded_keys("no fresh US price")   # a second page of one FDA action or price event
     facts = {k: decision_facts(*k) for k in arch}
     elig = {k for k in arch if eligibility(k[0], k[1], facts[k], excl)[0]
             and f"{k[0]}_{k[1].replace('-', '')}" not in gone}

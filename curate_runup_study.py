@@ -50,8 +50,8 @@ CSVF = os.path.join(HERE, "pdufa_runup_bifrost_v2.csv")
 
 def no_trade_reason(r):
     """A price that did not trade is not a reaction. An over-the-counter foreign share can go weeks without a US trade;
-    the feed then repeats the last close and reports no volume. Found 2026-12-31: CAMRF and HNSBF, Dec 18, 2026 CRLs,
-    were in the study with a 0.0% decision-day move on no trades; ZLDPF Mar 22, 2021 the same."""
+    the feed then repeats the last close. Found 2026-12-31: the Dec 18, 2026 CRLs of HNSBF (no volume) and CAMRF (one
+    close repeated for weeks) were in the study with a 0.0% decision-day move; ZLDPF Mar 22, 2021 (no volume) too."""
     def num(k):
         try:
             return float(r.get(k))
@@ -59,9 +59,9 @@ def no_trade_reason(r):
             return None
     day = num("post_1d")
     if day == 0 and num("vol_ratio") == 0:
-        return "no US trades on the decision day (zero volume, price unchanged): not a measured reaction"
+        return "no fresh US price: the feed shows zero volume and an unchanged close on the decision day"
     if all(num(k) == 0 for k in ("runup_30d", "runup_14d", "runup_7d", "runup_5d", "runup_3d", "post_1d", "post_2d")):
-        return "no US trades around the decision (the same close for 30 sessions before and after): not a measured reaction"
+        return "no fresh US price: the feed repeats one close from 30 sessions before the decision to 2 after"
     return ""
 
 

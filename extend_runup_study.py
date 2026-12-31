@@ -175,7 +175,7 @@ def main():
                                     load_exclusions)
     excl = load_exclusions()
     # curate_runup_study.py removed these as a second row of one FDA action or one price event; don't re-price them
-    same = excluded_keys("same ") | excluded_keys("no US trades")
+    same = excluded_keys("same ") | excluded_keys("no fresh US price")
     # 2026-12-31: decisions with no page, each with a dated announcement (runup_study_decision_sources.json)
     sourced = {}
     for k, e in load_decision_sources().items():
@@ -223,6 +223,16 @@ def main():
                 break
         if eve_i is None or eve_i < 92 or eve_i + 1 >= len(closes):
             skipped.append((tk, d, "insufficient window around eve")); continue
+        # 2026-12-31: the eve and the next bar must be the sessions on either side of the decision. A feed that omits
+        # days without a trade would otherwise measure the move over the wrong days.
+        from sync_decision_runup_chip import nyse_closed
+        prev, nxt = pd - dt.timedelta(days=1), pd
+        while nyse_closed(prev.isoformat()):
+            prev -= dt.timedelta(days=1)
+        while nyse_closed(nxt.isoformat()):
+            nxt += dt.timedelta(days=1)
+        if dates[eve_i] != prev.isoformat() or dates[eve_i + 1] != nxt.isoformat():
+            skipped.append((tk, d, f"no close on {prev} or {nxt}")); continue
         eve_p = closes[eve_i]
 
         def pct(back):
@@ -243,7 +253,7 @@ def main():
         # 2026-12-31: a foreign share quoted over the counter can go days without a US trade; the feed repeats the last
         # close. That is not a price reaction (curate_runup_study.no_trade_reason removes any such row on file).
         if (base and not dec_vol) or (len(closes) > eve_i + 1 and len(set(closes[max(0, eve_i - 5):eve_i + 2])) == 1):
-            skipped.append((tk, d, "no US trades on the decision day")); continue
+            skipped.append((tk, d, "no fresh US price on the decision day")); continue
 
         if (tk, dates[eve_i]) in have_eve:
             skipped.append((tk, d, f"same price event as a study row (eve {dates[eve_i]})")); continue

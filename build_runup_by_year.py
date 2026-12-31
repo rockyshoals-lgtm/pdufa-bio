@@ -165,11 +165,16 @@ def main():
     np_rows = "".join(
         f"<tr><td class='y'>{r['pdufa_date'][:10]}</td><td>{e(r['ticker'])}</td><td>{e(s['drug'])}</td>"
         f"<td>{'Approved' if s['outcome'] == 'APPROVAL' else 'CRL'}</td>"
-        f"<td><a href=\"{e(s['source'])}\" rel=\"nofollow noopener\">announcement</a></td></tr>" for r, s in nopage)
+        f"<td><a href=\"{e(s['source'])}\" rel=\"nofollow noopener\">announcement</a>"
+        f"{'; ' + e(s['timing']) if s.get('timing') else ''}</td></tr>" for r, s in nopage)
+    waiting = sum(1 for k, s in src.items() if s.get("in_study")
+                  and not any(k == f"{r['ticker']}-{r['pdufa_date'][:10]}" for r in rows))
+    wait_note = (f" {waiting:,} more {'is' if waiting == 1 else 'are'} on record and will join once we have closing prices "
+                 "for the days around the decision." if waiting else "")
     np_block = (f"""<h2 id="no-page">Decisions in the study without their own page</h2>
 <p class="note">{len(nopage):,} decisions from 2025 on were added after we matched the study against every 2025 and 2026 approval in
 Drugs@FDA, the FDA&rsquo;s released CRLs and its biologics approval lists on December 31, 2026. Each has a dated public
-announcement by the company or the FDA. The date is the announcement day, or the next trading day when markets were closed.</p>
+announcement by the company or the FDA. The date is the announcement day, or the next trading day when markets were closed.{wait_note}</p>
 <div class="card" style="overflow-x:auto"><details><summary>Show all {len(nopage):,}</summary><table>
 <tr><th>Date</th><th>Ticker</th><th>Drug</th><th>Outcome</th><th>Source</th></tr>{np_rows}</table></details></div>
 """ if nopage else "")
@@ -251,7 +256,7 @@ or CRL were removed (see Method &amp; limits); they have no per-decision pages.<
 T-120 to the last session before the decision.</p>
 <div class="card">{chart}
 <div class="note" style="margin-top:12px">Medians of the events in each tier with a full 120 sessions of history
-(n shown), across every decision in the study, {dmin[:4]} to {dmax[:4]}. The
+(n shown), for the {sum(1 for r in rows if r.get("mcap_tier")):,} of {len(rows):,} decisions with a size on record, {dmin[:4]} to {dmax[:4]}. The
 <a href="/research/pdufa-stock-run-up-by-market-cap">run-up by market cap study</a> covers 2024 onward only, so its tier
 medians are not the same as these. A bar right of the line is a rise into the decision; left is a fall. The typical peak inside the window is far
 higher than where the run-up ended (see <b>Peak run-up</b> by year above).</div></div>
@@ -288,7 +293,8 @@ affect them. It changes a decision-day move only when that day is an ex-dividend
 ex-dividend day falls inside it (checked against split-adjusted closes on 2026-12-24).
 Returns are
 computed in trading days, not calendar days.<br><br>
-<b>T-120 coverage.</b> {n120:,} of {len(rows):,} events ({100*n120/len(rows):.1f}%) have a full 120 sessions of prior trading history; the rest are companies that had not been listed long enough, and they are excluded from the T-120 columns rather than measured over a short window. Coverage is 100% for {years[-1]}.<br><br><b>Limits worth stating.</b> Daily closes understate intraday ranges, so every move here is a floor, not a ceiling.
+<b>T-120 coverage.</b> {n120:,} of {len(rows):,} events ({100*n120/len(rows):.1f}%) have a full 120 sessions of prior trading history; the rest are companies that had not been listed long enough, or windows that reach into prices we hold for checking, and they are excluded from the T-120 columns rather than measured over a short window.<br><br>
+<b>What a decision-day move can miss.</b> When the news came after the close, that day's move was made before the market knew, and the reaction is in the next session. A few Complete Response Letters were first disclosed inside a quarterly results release, so the move answers the results as well. Neither is adjusted for; the list below marks the ones we know of.<br><br><b>Limits worth stating.</b> Daily closes understate intraday ranges, so every move here is a floor, not a ceiling.
 Medians hide dispersion, a typical move of a few percent coexists with a long tail of very large ones. A
 partial current year is marked with an asterisk and will move as more decisions land. Market-cap tier is assigned
 from the company's size at the time we recorded the event. This is a description of what happened historically; it

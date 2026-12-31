@@ -101,7 +101,8 @@
    "source": "https://www.globenewswire.com/news-release/2025/02/14/3026914/0/en/Bavarian-Nordic-Receives-U-S-FDA-Approval-of-Chikungunya-Vaccine-for-Persons-Aged-12-and-Older.html",
    "quote": "the U.S. Food and Drug Administration (FDA) has approved VIMKUNYA™ (Chikungunya Vaccine, Recombinant) for injection",
    "fda_letter": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-approvals",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "timing": "announced after the close"
   },
   "OPHLY-2025-02-14": {
    "in_study": true,
@@ -116,7 +117,8 @@
    "source": "https://www.businesswire.com/news/home/20250214768549/en/",
    "quote": "announced that the U.S. Food and Drug Administration (FDA) has approved ROMVIMZA™ (vimseltinib), a kinase inhibitor",
    "fda_letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219304Orig1s000ltr.pdf",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "timing": "announced after the close"
   },
   "SNY-2025-02-14": {
    "in_study": true,
@@ -443,7 +445,8 @@
    "source": "https://www.businesswire.com/news/home/20250417281835/en",
    "quote": "the U.S. Food and Drug Administration (FDA) has updated the U.S. Prescribing Information for CAMZYOS®",
    "fda_letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214998Orig1s010ltr.pdf",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "timing": "announced after the close"
   },
   "MRK-2025-04-21": {
    "in_study": false,
@@ -485,7 +488,8 @@
    "source": "https://www.sec.gov/Archives/edgar/data/872589/000180422025000020/exhibit991q12025.htm",
    "quote": "The FDA issued a Complete Response Letter (CRL) for the EYLEA HD pre-filled syringe on April 23, 2025.",
    "fda_letter": null,
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "timing": "in a quarterly results release"
   },
   "OTSKY-2025-05-09": {
    "in_study": false,
@@ -629,7 +633,8 @@
    "source": "https://www.bayer.com/media/en-us/us-fda-approves-third-indication-of-bayer-blockbuster-nubeqa-darolutamide-for-patients-with-advanced-prostate-cancer/",
    "quote": "Bayer announced today that the U.S. Food and Drug Administration (FDA) has approved its oral androgen receptor inhibitor (ARi) Nubeqa™ (darolutamide)",
    "fda_letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212099Orig1s008ltr.pdf",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "timing": "announced after the close"
   },
   "MRK-2025-06-03": {
    "in_study": false,
@@ -770,7 +775,8 @@
    "source": "https://www.businesswire.com/news/home/20250626606677/en",
    "quote": "has approved label updates for both of its CAR T cell therapies",
    "fda_letter": "https://www.fda.gov/media/187950/download ; https://www.fda.gov/media/187332/download",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "timing": "announced after the close"
   },
   "HKMPY-2025-07-02": {
    "in_study": true,
@@ -950,7 +956,8 @@
    "source": "https://www.prnewswire.com/news-releases/fda-approves-alhemo-as-once-daily-prophylactic-treatment-to-prevent-or-reduce-the-frequency-of-bleeding-episodes-for-adults-and-children-12-years-of-age-and-older-with-hemophilia-a-or-b-hahb-without-inhibitors-302519177.html",
    "quote": "the US Food and Drug Administration (FDA) approved Alhemo®",
    "fda_letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761428Orig1s000ltr.pdf",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "timing": "announced after the close"
   },
   "NVS-2025-07-31": {
    "in_study": true,
@@ -1319,7 +1326,8 @@
    "source": "https://www.sec.gov/Archives/edgar/data/872589/000087258925000026/exhibit991q32025.htm",
    "quote": "Yesterday, the FDA issued a Complete Response Letter (CRL) for the pre-filled syringe supplemental BLA (sBLA).",
    "fda_letter": null,
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "timing": "in a quarterly results release"
   },
   "FSNUY-2025-10-29": {
    "in_study": true,
@@ -1397,7 +1405,8 @@
    "source": "https://www.sec.gov/Archives/edgar/data/353278/000035327825000005/caq32025.htm",
    "quote": "The US FDA has issued a Complete Response Letter (CRL) regarding Novo Nordisk's submission of Wegovy",
    "fda_letter": null,
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "timing": "in a quarterly results release"
   },
   "JNJ-2025-11-19": {
    "in_study": true,
@@ -1646,7 +1655,8 @@
    "source": "https://www.organon.com/news/organon-announces-us-food-and-drug-administration-approval-of-supplemental-new-drug-application-extending-duration-of-use-of-nexplanon-etonogestrel-implant-68-mg-radiopaque/",
    "quote": "has approved a supplemental New Drug Application (sNDA) for NEXPLANON® (etonogestrel implant)",
    "fda_letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/021529Orig1s027ltr.pdf",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "timing": "announced after the close"
   },
   "IBRX-2026-01-20": {
    "in_study": false,
@@ -2582,7 +2592,8 @@
    "source": "https://www.prnewswire.com/news-releases/fresenius-medical-care-brings-kidney-care-innovation-to-critical-care-patients-with-us-launch-of-multifiltratepro-302916083.html",
    "quote": "On October 19, 2026, the U.S. Food and Drug Administration (FDA) cleared the multiFiltratePRO System and approved Cienby",
    "fda_letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219455Orig1s000ltr.pdf",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "timing": "announced after the close"
   },
   "KRYS-2026-10-21": {
    "in_study": false,
@@ -2738,7 +2749,8 @@
    "source": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
    "quote": "the US Food and Drug Administration (FDA) has approved Ozempic® (semaglutide) tablets 25 mg for use in adults",
    "fda_letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032,%20213051Orig1s035ltr.pdf",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "timing": "announced after the close"
   },
   "ABBV-2026-12-10": {
    "in_study": false,

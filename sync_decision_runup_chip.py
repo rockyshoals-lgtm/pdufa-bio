@@ -199,17 +199,23 @@ NO_TRADE = "Price reaction"
 
 
 def no_trade_pages():
-    """Pages whose study row was taken out because the share had no US trades on the decision day
+    """Pages whose study row was taken out because the feed had no fresh US price on the decision day
     (curate_runup_study.no_trade_reason)."""
     p = os.path.join(HERE, "runup_study_excluded.csv")
     if not os.path.exists(p):
         return set()
     return {(r["ticker"].strip().upper(), r["pdufa_date"][:10]) for r in csv.DictReader(open(p, encoding="utf-8"))
-            if r.get("reason", "").startswith("no US trades")}
+            if r.get("reason", "").startswith("no fresh US price")}
 
 
 def not_traded(doc, tk):
     """No run-up, no decision-day move: one row saying why, in their place."""
+    # "Daily closes ... are not loaded yet ... rebuilt with them once they are" promises figures that will not come. The
+    # comment keeps the words other steps look for to tell a page with no price figures (build_ticker_faq.py,
+    # mark_event_pages_decided.py, rewrite_decision_snippets.py, fix_meta_lengths.py).
+    doc = re.sub(r"Daily closes through the decision day are not loaded yet[^<]*",
+                 f"No run-up chart or figure is shown: our price feed has no fresh US price for {tk} on the decision day."
+                 "<!--closes through the decision day are not loaded yet-->", doc, count=1)
     if f"<span>{NO_TRADE}</span>" in doc:
         return doc
     doc = DAY_ROW.sub("", RUN_ROW.sub("", doc, count=1), count=1)

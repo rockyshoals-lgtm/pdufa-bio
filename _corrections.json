@@ -3708,7 +3708,7 @@
    "date": "2026-12-31",
    "page": "/fda-decision/RGNX-2026-02-09",
    "was": "The run-up study left out REGENXBIO's February 9, 2026 Complete Response Letter for RGX-121. It had been dropped as a duplicate of a February 8 page that was itself retired later, so neither counted.",
-   "now": "The event is back in the study, and its page shows the study's 120-day run-up and decision-day move.",
+   "now": "The event is back in the study, and its page shows the study's figures: a 120-day run-up of +17.1% (it said +18.6%, from an older series) and a decision-day move of -0.2%.",
    "source": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526043342/rgnx-ex99_1.htm"
   },
   {
@@ -3721,7 +3721,7 @@
   {
    "date": "2026-12-31",
    "page": "/fda-decision/CAMRF-2026-12-18",
-   "was": "The page showed a 0.0% decision-day move and a 120-day run-up for CAMRF, Camurus's US over-the-counter share. Our price feed had repeated one close for weeks; the share had not traded.",
+   "was": "The page showed a 0.0% decision-day move and a 120-day run-up for CAMRF, Camurus's US over-the-counter share. Our price feed had repeated one close for weeks, so neither figure measured anything.",
    "now": "The page says the price reaction was not measured, and the event is out of the run-up study.",
    "source": "pdufa.bio run-up study: the price feed's closes for CAMRF, November to December 2026"
   },
@@ -3735,8 +3735,8 @@
   {
    "date": "2026-12-31",
    "page": "/runup-by-year",
-   "was": "The run-up study missed announced FDA decisions from 2025 and 2026 that had no page on this site, and it counted Zealand Pharma's March 22, 2021 approval (ZLDPF) with a 0.0% move on a day the US share did not trade.",
-   "now": "We matched the study against every 2025 and 2026 approval in Drugs@FDA, the FDA's released Complete Response Letters and its biologics approval lists. The announced decisions it lacked are added as their closing prices allow and listed on the page with their sources, and the ZLDPF event is out.",
+   "was": "The run-up study missed announced FDA decisions from 2025 and 2026 that had no page on this site, and it counted Zealand Pharma's March 22, 2021 approval (ZLDPF) with a 0.0% move on a day our feed shows no trading in the US share.",
+   "now": "We matched the study against every 2025 and 2026 approval in Drugs@FDA, the FDA's released Complete Response Letters and its biologics approval lists. The announced decisions it lacked are added where we have closing prices and listed on the page with their sources, and the ZLDPF event is out.",
    "source": "https://www.accessdata.fda.gov/scripts/cder/daf/"
   }
  ],
