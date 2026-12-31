@@ -129,6 +129,41 @@ def faq_html(qa):
             + "<!--YFAQ:END-->")
 
 
+NEXT_MONTHS = 4
+
+
+def next_links(y, months):
+    """2026-12-31 (daily search routine): none of April 2027's ten decision pages had ever been crawled, and neither the
+    home page nor /calendar linked any of them; Google reaches an event page only through its month page. The AHEAD
+    block on /calendar now also lists, in plain links, every dated goal of the next NEXT_MONTHS months of year y that has
+    rows, so each of those event pages is one link from /calendar. The rows are the month pages' own rows (rows_on: dated,
+    undecided, not past), so the list can never disagree with them; only rows that link an existing /pdufa/ page are
+    listed. These are plain <a> tags, never <a class="row">, so the /calendar row parsers (ItemList, counts) ignore them."""
+    parts = []
+    shown = 0
+    for m, rr in months:
+        if not rr or shown >= NEXT_MONTHS:
+            continue
+        links = []
+        for d, r in rr:
+            href = re.search(r'href="(/pdufa/[^"]+)"', r)
+            if not href or not os.path.exists(os.path.join(SITE, href.group(1).strip("/"), "index.html")):
+                continue
+            tk, nm = _row_parts(r)
+            label = " &middot; ".join(html.escape(x) for x in (tk, nm) if x) or html.escape(href.group(1).split("/")[-1])
+            day = f" ({_MON[int(d[5:7]) - 1]} {int(d[8:10])})" if d else ""
+            links.append(f'<a href="{html.escape(href.group(1))}">{label}</a>{day}')
+        if not links:
+            continue
+        shown += 1
+        parts.append(f'<p style="margin:6px 0;font-size:13px;line-height:1.7"><b><a href="/calendar/{y}/{m}">'
+                     f'{m.capitalize()} {y}</a>:</b> ' + "; ".join(links) + "</p>")
+    if not parts:
+        return ""
+    return ('<div style="margin:12px 0 0"><div style="font-size:12.5px;color:var(--mut2);margin:0 0 2px">Next decision '
+            'pages, by goal date:</div>' + "".join(parts) + "</div>")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -241,7 +276,7 @@ def main():
                        f'<h2 style="font-size:16px;margin:0 0 4px"><a href="/calendar/{y}">Already set for {y}: {n} FDA goal '
                        f'date{"s" if n != 1 else ""}</a></h2><div style="font-size:12.5px;color:var(--mut2);line-height:1.6;'
                        f'margin:0 0 8px">Sponsors have announced these {y} PDUFA dates; each month page lists them with '
-                       f'their sources.</div><div>{chips}</div></section>')
+                       f'their sources.</div><div>{chips}</div>{next_links(y, months)}</section>')
     block = B + ahead_html + E
     new = main_doc
     if B in new:
