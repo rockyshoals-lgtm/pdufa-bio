@@ -192,8 +192,18 @@ def main():
 
     n, ok, crl = dec_rows()
     p = para(doc, "decisions")
-    check(f"lists {n} FDA decisions with a 2026 action date: {ok} approvals and {crl} Complete Response Letters" in p,
+    check(f"tracks {n} FDA decisions with a 2026 action date on the PDUFA-dated applications it follows: {ok} "
+          f"approvals and {crl} Complete Response Letters" in p,
           f"decisions: page does not state {n} / {ok} / {crl}: {p[:200]}")
+    # red team 2026-12-31: the tracked set is not every FDA action, and late-December decisions may lag
+    check("not every FDA action in 2026" in p and "last days of December may not be recorded here yet" in p,
+          "decisions: scope or late-December sentence missing")
+    check('href="/fda-approvals/2026"' in doc, "decisions: no link to /fda-approvals/2026")
+    for parts in (("decisions", "2026"), ("fda-approvals", "2026")):
+        lp = os.path.join(SITE, *parts, "index.html")
+        if os.path.exists(lp) and "<!--DEC2026-LINK:BEGIN-->" in io.open(lp, encoding="utf-8").read():
+            check('href="/research/fda-decisions-2026"' in io.open(lp, encoding="utf-8").read(),
+                  f"/{'/'.join(parts)}: link block without the link")
     check('href="/decisions/2026"' in doc, "decisions: no link to /decisions/2026")
     yp = os.path.join(SITE, "decisions", "2026", "index.html")
     if os.path.exists(yp):
@@ -245,8 +255,9 @@ def main():
         ct = re.search(r"<title>([^<]*)", io.open(cp, encoding="utf-8").read())
         check(ct and f"{cn_} Released" in ct.group(1), f"CRLs: /crl/2026 title does not say {cn_} Released")
     p = para(doc, "signing")
-    check(f"{sg} print a signing time on their signature page: {a4} were e-signed at or after 4:00 PM Eastern time, "
-          f"{fr} on a Friday" in p, f"signing: not {sg} / {a4} / {fr}: {p[:200]}")
+    check(f"{sg} are counted in the signing-times study, which times each letter by the stamp on its signature page: "
+          f"{a4} were e-signed at or after 4:00 PM Eastern time, {fr} on a Friday" in p,
+          f"signing: not {sg} / {a4} / {fr}: {p[:200]}")
     sp = io.open(os.path.join(SITE, "research", "fda-letter-signing-times", "index.html"), encoding="utf-8").read()
     check(re.search(rf"<tr><td>2026</td><td>{sg}</td><td>[^<]*</td><td>{a4} \(", sp) is not None,
           f"signing: the signing-times page's 2026 row is not {sg} letters, {a4} at or after 4 PM")
@@ -271,8 +282,14 @@ def main():
     t = html.unescape(re.search(r"<title>([^<]*)", doc).group(1))
     d = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', doc).group(1))
     check(len(t) < 60, f"title {len(t)} characters: {t}")
+    # red team 2026-12-31: /decisions/2026 owns "FDA decisions 2026"; this page leads with the year in review
+    check("Year in Review" in t and not t.startswith("FDA Decisions"), f"title competes with /decisions/2026: {t}")
+    lede = para(doc, "lede")
+    check(f"{ne} sourced PDUFA goal-date extensions were announced in 2026" in lede and f"{n} FDA decisions" not in lede,
+          f"lede does not open with the year's summary figures: {lede[:160]}")
     check(len(d) < 158, f"description {len(d)} characters: {d}")
-    check(f"{n} FDA decisions tracked in 2026" in d, "description does not carry the decision count")
+    check(f"{ne} goal-date extensions" in d and f"{cn_} released CRLs" in d,
+          "description does not carry the year-in-review figures")
     check(not re.search("[\u2013\u2014]", vis + t + d), "em or en dash on the page")
     check("not a forecast for any pending application" in vis, "not-a-forecast line missing")
     check("Not investment advice" in vis or "not investment advice" in vis, "not-investment-advice line missing")

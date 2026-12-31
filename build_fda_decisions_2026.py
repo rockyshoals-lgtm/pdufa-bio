@@ -138,10 +138,12 @@ def main():
         return 0
     os.makedirs(ROOT, exist_ok=True)
 
-    dec_txt = (f"{asof}, this site's decision archive lists {D['n']} FDA decisions with a {YEAR} action date: "
-               f"{D['approved']} approvals and {D['crl']} Complete Response Letters"
+    # 2026-12-31 red team (PR 1032): the tracked set, not every FDA action; late-December decisions may lag
+    dec_txt = (f"{asof}, pdufa.bio tracks {D['n']} FDA decisions with a {YEAR} action date on the PDUFA-dated "
+               f"applications it follows: {D['approved']} approvals and {D['crl']} Complete Response Letters"
                + (f" ({D['inferred']} of them read from the share price and marked Inferred)" if D["inferred"] else "")
-               + ".")
+               + f". That is this site's tracked set, not every FDA action in {YEAR}, and decisions from the last "
+               "days of December may not be recorded here yet.")
     time_core = (f"of the {T['n']} decisions of {YEAR} whose outcome, PDUFA goal date and FDA action date are "
                  f"checked against a primary source, {T['early']} came before the goal date, {T['on']} on it and "
                  f"{T['late']} after it.")
@@ -155,14 +157,19 @@ def main():
                + (f", last updated by the FDA {long_date(C['upd'])}" if re.match(r"\d{4}-\d{2}-\d{2}$", C["upd"]) else "")
                + ").")
 
-    title = f"FDA Decisions in {YEAR}: The Year in {D['n']} Outcomes | pdufa.bio"
+    # 2026-12-31 red team: /decisions/{YEAR} owns "FDA decisions {YEAR}"; this page is the year in review
+    title = f"{YEAR} FDA Year in Review: Goal Dates, Timing, Letters | pdufa.bio"
     if len(title) >= 60:
-        title = f"FDA Decisions in {YEAR}: The Year in {D['n']} Outcomes"
-    desc = (f"{D['n']} FDA decisions tracked in {YEAR} ({D['approved']} approvals, {D['crl']} CRLs), "
-            f"{T['early']} of {T['n']} sourced ones before the goal date"
-            + (f", {N['n']} novel drugs" if N else "") + f" and {C['n']} released CRLs.")
+        title = f"{YEAR} FDA Year in Review: Goal Dates, Timing and Letters"
+    desc = (f"{YEAR} in review: {X['n']} goal-date extensions, {T['early']} of {T['n']} sourced decisions before "
+            f"the goal date" + (f", {N['n']} novel drugs" if N else "") + f", {C['n']} released CRLs.")
     if len(desc) >= 158:
-        desc = f"{D['n']} FDA decisions tracked in {YEAR}: {D['approved']} approvals and {D['crl']} CRLs, from sourced pages."
+        desc = f"{YEAR} in review: {X['n']} goal-date extensions and {C['n']} released CRLs, counted from sourced pages."
+    sum_txt = (f"{asof}: {X['n']} sourced PDUFA goal-date extensions were announced in {YEAR}, and {X['acted']} of "
+               f"them have ended in an FDA action. {time_txt}"
+               + (f" The FDA's own novel approvals list for {YEAR} shows {N['n']} novel drugs, the latest approved "
+                  f"{long_date(N['last'])}." if N else "")
+               + f" The FDA has released {C['n']} Complete Response Letters dated in {YEAR}.")
 
     faq = [(f"How many FDA decisions did pdufa.bio track in {YEAR}?", dec_txt),
            (f"How often did the FDA act before the PDUFA goal date in {YEAR}?",
@@ -170,11 +177,11 @@ def main():
     if N:
         faq.append((f"How many novel drugs did the FDA approve in {YEAR}?", nov_txt))
     faq.append((f"How many Complete Response Letters did the FDA release for {YEAR}?",
-                f"{crl_txt} {C['signed']} of them print a signing time; {C['at4']} were e-signed at or after 4:00 PM "
+                f"{crl_txt} {C['signed']} of them are counted in the signing-times study; {C['at4']} were e-signed at or after 4:00 PM "
                 f"Eastern and {C['fri']} on a Friday."))
 
-    B = [f'<h1>FDA decisions in {YEAR}: <span class="g">the year on pdufa.bio</span></h1>',
-         f'<p class="sub" data-dec2026="lede">{esc(dec_txt)} {esc(time_txt)}</p>',
+    B = [f'<h1>{YEAR} in review: <span class="g">FDA goal dates, timing and letters</span></h1>',
+         f'<p class="sub" data-dec2026="lede">{esc(sum_txt)}</p>',
          f'<p class="sub" data-dec2026="what">This page sums up {YEAR} from the data this site already publishes. '
          'Every figure is counted at build time from the file behind the page it links, and each section links the '
          'page that lists the rows. Counts of past events only: nothing here says what the FDA will do on any pending '
@@ -183,7 +190,8 @@ def main():
     # 1. decisions and goal-date extensions
     B.append(f'<h2>Decisions tracked in {YEAR}</h2>')
     B.append(f'<p class="sub" data-dec2026="decisions">{esc(dec_txt)} Every decision has its own page, which links '
-             f'the document it is dated from. <a href="/decisions/{YEAR}">All {D["n"]} decisions of {YEAR}</a> '
+             f'the document it is dated from. For every approval Drugs@FDA lists, new uses included, see '
+             f'<a href="/fda-approvals/{YEAR}">FDA approvals in {YEAR}</a>. <a href="/decisions/{YEAR}">All {D["n"]} decisions of {YEAR}</a> '
              f'&middot; <a href="/decisions/approvals">approvals</a> &middot; '
              f'<a href="/decisions/crl">Complete Response Letters</a>.</p>')
     out = []
@@ -230,8 +238,8 @@ def main():
              f'the count for a year can still grow. <a href="/crl/{YEAR}">Every released {YEAR} letter</a> &middot; '
              f'<a href="/crl/facts">CRL facts</a>.</p>')
     if C["signed"]:
-        B.append(f'<p class="sub" data-dec2026="signing">Of the {C["n"]} letters dated in {YEAR}, {C["signed"]} print a '
-                 f'signing time on their signature page: {C["at4"]} were e-signed at or after 4:00 PM Eastern time, '
+        B.append(f'<p class="sub" data-dec2026="signing">Of the {C["n"]} letters dated in {YEAR}, {C["signed"]} are counted '
+                 f'in the signing-times study, which times each letter by the stamp on its signature page: {C["at4"]} were e-signed at or after 4:00 PM Eastern time, '
                  f'{C["fri"]} on a Friday, and the median signing time is {esc(C["median"])}. '
                  f'<a href="/research/fda-letter-signing-times">When the FDA signs its letters, by year</a>.</p>')
 
@@ -248,7 +256,7 @@ def main():
              'date. Novel approvals are the FDA\'s own list as last read, not fetched again for this page. Letters are '
              'counted once each from the FDA\'s openFDA release (a repeated record counted once). Times are US '
              'Eastern. Facts only, not investment advice.</p>')
-    B.append(cite_box(f"FDA decisions in {YEAR}: the year on pdufa.bio", SLUG, long_date(built),
+    B.append(cite_box(f"{YEAR} in review: FDA goal dates, timing and letters", SLUG, long_date(built),
                       'the FDA\'s approval letters and Complete Response Letters, sponsors\' filings and releases, '
                       f'each linked from its decision page; <a href="https://open.fda.gov/apis/transparency/'
                       f'completeresponseletters/">openFDA</a>'
@@ -256,7 +264,7 @@ def main():
     B.append('<p class="sub"><a href="/decisions">All FDA decisions</a> &middot; <a href="/calendar">PDUFA '
              'calendar</a> &middot; <a href="/research">All research</a></p>')
     ld = [{"@context": "https://schema.org", "@type": "Dataset",
-           "name": f"FDA decisions in {YEAR}: the year on pdufa.bio",
+           "name": f"{YEAR} in review: FDA goal dates, timing and letters",
            "description": (f"Counts for {YEAR} from pdufa.bio's published data: {D['n']} FDA decisions tracked "
                            f"({D['approved']} approvals, {D['crl']} Complete Response Letters), {X['n']} sourced "
                            f"goal-date extensions announced, the timing of {T['n']} sourced decisions against the "
@@ -273,10 +281,10 @@ def main():
     io.open(INDEX, "w", encoding="utf-8").write(page(title, desc, SLUG, B))
 
     # double-quoted href: the crawl guard (tests/test_reachability.py) follows href="..." links
-    card = (f'{CARD_BEGIN}<a class="row" href="{SLUG}"><div class="t">FDA decisions in {YEAR}: the year on '
-            f'pdufa.bio</div><div class="d">{D["n"]} FDA decisions tracked in {YEAR}, {D["approved"]} approvals and '
-            f'{D["crl"]} CRLs; {T["early"]} of {T["n"]} sourced decisions came before the goal date; '
-            f'{C["n"]} released CRLs dated in {YEAR}, each figure counted from the page it links.</div></a>{CARD_END}')
+    card = (f'{CARD_BEGIN}<a class="row" href="{SLUG}"><div class="t">{YEAR} in review: FDA goal dates, timing and '
+            f'letters</div><div class="d">{X["n"]} goal-date extensions announced in {YEAR}; {T["early"]} of {T["n"]} '
+            f'sourced decisions came before the goal date; {C["n"]} released CRLs dated in {YEAR}; '
+            f'{D["n"]} FDA decisions tracked in {YEAR}, each figure counted from the page it links.</div></a>{CARD_END}')
     hub = os.path.join(SITE, "research", "index.html")
     if os.path.exists(hub):
         t = io.open(hub, encoding="utf-8", errors="replace").read()
@@ -292,5 +300,41 @@ def main():
     return 0
 
 
+LINK_BEGIN, LINK_END = "<!--DEC2026-LINK:BEGIN-->", "<!--DEC2026-LINK:END-->"
+LINK_PAGES = (("decisions", str(YEAR), "index.html"), ("fda-approvals", str(YEAR), "index.html"))
+
+
+def link_in():
+    """--links: one line on /decisions/{YEAR} and /fda-approvals/{YEAR} pointing at this page (red team, PR 1032).
+    Runs after inject_site_links.py, because build_decision_subhubs.py rewrites /decisions/{YEAR} late in the
+    rebuild. Only when this page exists; idempotent; placed before the site links block or the footer."""
+    if not os.path.exists(INDEX):
+        print(f"{SLUG}: not built, no links added")
+        return 0
+    blk = (f'{LINK_BEGIN}<p class="sub" data-dec2026-link="1">The {YEAR} year in review, with goal-date extensions, '
+           f'timing against the goal date and released Complete Response Letters: <a href="{SLUG}">{YEAR} in review: '
+           f'FDA goal dates, timing and letters</a>.</p>{LINK_END}')
+    n = 0
+    for parts in LINK_PAGES:
+        fp = os.path.join(SITE, *parts)
+        if not os.path.exists(fp):
+            continue
+        t = io.open(fp, encoding="utf-8", errors="replace").read()
+        if LINK_BEGIN in t:
+            t2 = re.sub(re.escape(LINK_BEGIN) + ".*?" + re.escape(LINK_END), lambda m: blk, t, flags=re.S)
+        else:
+            k = t.find("<!--SITELINKS:BEGIN-->")
+            if k < 0:
+                k = t.find("<footer")
+            if k < 0:
+                continue
+            t2 = t[:k] + blk + t[k:]
+        if t2 != t:
+            io.open(fp, "w", encoding="utf-8").write(t2)
+            n += 1
+    print(f"{SLUG}: link added or refreshed on {n} page(s)")
+    return 0
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(link_in() if "--links" in sys.argv[1:] else main())

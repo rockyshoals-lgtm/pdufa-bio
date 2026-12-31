@@ -1380,6 +1380,11 @@ jobs:
         # page that reads _fda_approvals_months.json reads the same refreshed cache (run 45131808182).
         run: python inject_site_links.py && python build_google_request_list.py
 
+      # 2026-12-31 (red team, PR 1032): /decisions/2026 and /fda-approvals/2026 link the 2026 year in review. After
+      # inject_site_links, since build_decision_subhubs.py rewrites /decisions/2026 later than the review page is built.
+      - name: "Year in review linked from /decisions/2026 and /fda-approvals/2026"
+        run: python build_fda_decisions_2026.py --links || echo "::warning::year in review links not added"
+
       # 2026-11-18 design red team (change 4, one page per event): every link to an event lands on the event's own
       # page in one hop, never on a retired bare /pdufa/{T} or an old slug that vercel.json redirects. After every pass
       # that writes links (inject_site_links.py above), before the sitemap. tests/test_one_event_one_page.py fails if
