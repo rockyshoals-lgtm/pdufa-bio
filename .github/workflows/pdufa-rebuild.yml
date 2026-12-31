@@ -138,23 +138,20 @@ jobs:
           FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
         run: python polygon_enrich.py
 
-      - name: "PRICES issue: a forward ticker got no price data (named)"
+      # 2026-12-31: one PRICES issue, edited in place; it mentions David only when the cause changes (price_alert.py).
+      # The old step deduped on a title listing every missing ticker, so each change in the list opened a new issue
+      # and a new email (19 from Dec 10 to Dec 30, all the same FMP plan limit).
+      - name: "PRICES issue: one issue, updated in place (a forward ticker got no price data)"
         if: steps.prices.outcome == 'failure'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python - <<'EOF'
-          import json, subprocess
-          m = json.load(open('_price_missing.json')).get('missing') or ['(price step failed before naming tickers)']
-          t = 'PRICES: no price data for ' + ', '.join(m)
-          body = ('@rockyshoals-lgtm The price step got nothing from FMP (or its fallbacks) for: ' + ', '.join(m) +
-                  '. Their previous price and market cap were kept and the site deployed. Fix the symbol, or add the '
-                  'ticker to _price_no_feed.json with a reason.')
-          out = subprocess.run(['gh', 'issue', 'list', '--state', 'open', '--search', 'PRICES: in:title', '--json', 'title'],
-                               capture_output=True, text=True).stdout
-          if not any(i['title'] == t for i in json.loads(out or '[]')):
-              subprocess.run(['gh', 'issue', 'create', '--title', t, '--body', body])
-          EOF
+        run: python price_alert.py --failed || echo "::warning::PRICES issue not updated"
+
+      - name: "PRICES issue: close it once prices refresh"
+        if: steps.prices.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python price_alert.py --ok || echo "::warning::PRICES issue not closed"
 
       # 2026-12-18 (David: automate the upkeep so it costs fewer Claude credits): the FDA's Novel Drug Approvals
       # list is read first, then an approval on it that names exactly one pending application (same ingredient,

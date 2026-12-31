@@ -52,6 +52,28 @@ def cap_tier(mcap):
     return 'Large'
 
 
+def _et_now():
+    from zoneinfo import ZoneInfo
+    return dt.datetime.now(dt.timezone.utc).astimezone(ZoneInfo('America/New_York'))
+
+
+def quote_day(rows, now=None):
+    """2026-12-31: the session a quote's price comes from. Before 9:30 AM ET on a weekday, or on a weekend, no
+    session has traded today, so the quote is the last close: it takes the date of the last daily bar (else the
+    weekday before today). The Dec 30, 2026 6 AM ET run stamped Dec 29 closes and market caps "2026-12-30"."""
+    now = now or _et_now()
+    today = now.date()
+    if now.weekday() < 5 and (now.hour, now.minute) >= (9, 30):
+        return today.isoformat()
+    last = [str(r[0])[:10] for r in (rows or []) if str(r[0])[:10] < today.isoformat()]
+    if last:
+        return last[-1]
+    d = today - dt.timedelta(days=1)
+    while d.weekday() >= 5:
+        d -= dt.timedelta(days=1)
+    return d.isoformat()
+
+
 class Feed:
     """2026-11-10: FMP via price_source (one batch call for prices and one for market caps; one daily series per
     ticker for ADV). Polygon is only price_source's fallback for a week. The file keeps its name so the workflow
@@ -70,7 +92,7 @@ class Feed:
         vols = [v for _, _, v in rows[-20:] if v]
         adv = round(sum(vols) / len(vols)) if vols else None
         price = (self.q.get(t) or {}).get("price")
-        pday = TODAY.isoformat() if price is not None else None
+        pday = quote_day(rows) if price is not None else None
         if price is None and rows:
             price, pday = rows[-1][1], str(rows[-1][0])[:10]   # a daily close is dated by its own session
         self.pday[t] = pday
@@ -125,7 +147,7 @@ def main():
             print(f'  {t:6s} no price data from any feed — keeping existing'
                   + (f' (known: {no_feed[t]})' if t in no_feed else '  <-- NOT on _price_no_feed.json'))
             continue
-        fresh[t] = {'price': price, 'adv': adv, 'mcap': mc, 'pday': feed.pday.get(t) or TODAY.isoformat()}
+        fresh[t] = {'price': price, 'adv': adv, 'mcap': mc, 'pday': feed.pday.get(t) or quote_day(None)}
         ok += 1
         tier = cap_tier(mc)
         mcs = f'{round(mc/1e6)}M' if mc else 'kept'
@@ -146,7 +168,7 @@ def main():
         if f['adv']   is not None: c['adv'] = f['adv']
         if f['mcap']  is not None:
             c['mcap'] = float(f['mcap']); c['cap'] = cap_tier(f['mcap']) or c.get('cap')
-            c['mcap_as_of'] = TODAY.isoformat()
+            c['mcap_as_of'] = f['pday']   # the session the market cap is from (quote_day), not the run's day
         changed += 1
     slate['as_of'] = TODAY.isoformat()
     new_djs = djs[:span[0]] + json.dumps(slate, separators=(',', ':')) + djs[span[1]:]
@@ -167,7 +189,7 @@ def main():
             continue
         if f['mcap'] is not None:
             r.setdefault('_d', {})['market_cap_usd'] = float(f['mcap'])
-            r['_d']['market_cap_as_of'] = TODAY.isoformat()   # Eastern day of this refresh (see the slate note above)
+            r['_d']['market_cap_as_of'] = f['pday']   # the session it is from (quote_day; see the slate note above)
             r['cap'] = cap_tier(f['mcap']) or r.get('cap')
         r['ua'] = NOW_ISO          # this record's market data was genuinely refreshed just now
         drecs += 1
@@ -186,8 +208,11 @@ def main():
     # Guard (audit 2026-11-09 §4c.3): never an empty-close silent skip. Everything that did refresh is written above,
     # so the site still deploys current prices; the step then fails NAMING the tickers, and the workflow opens one
     # PRICES issue. A ticker no feed carries goes on _price_no_feed.json with a reason instead.
+    # 2026-12-31: the cause goes with the list, so price_alert.py keeps one PRICES issue and speaks up only when the
+    # cause changes (19 issues opened Dec 10-30 for the same FMP plan limit, one per change in the ticker list).
+    cause = ('feed_refused' if (ps.fmp_tripped() or (missing and ok == 0)) else 'symbols') if missing else ''
     open(os.path.join(HERE, '_price_missing.json'), 'w', encoding='utf-8').write(
-        json.dumps({'as_of': TODAY.isoformat(), 'missing': missing}, indent=1))
+        json.dumps({'as_of': TODAY.isoformat(), 'missing': missing, 'cause': cause}, indent=1))
     if missing:
         print(f'::error::price feed returned nothing for {len(missing)} forward ticker(s): {", ".join(missing)}')
         sys.exit(3)

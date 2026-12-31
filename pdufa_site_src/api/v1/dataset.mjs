@@ -6591,7 +6591,7 @@ export default [
    "filed_indication": "Hyperphosphatemia in patients with chronic kidney disease on dialysis",
    "indication_quote": "for the treatment of hyperphosphatemia in patients with chronic kidney disease (CKD) on dialysis",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -11850,7 +11850,7 @@ export default [
    "indication_quote": "in adults with immunoglobulin A nephropathy (IgAN)",
    "evidence_source_url": "https://www.businesswire.com/news/home/20260601424914/en",
    "verified_at": "2026-12-08",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -12512,7 +12512,7 @@ export default [
     }
    ],
    "source_note": "Extension found 2026-12-11 by the sponsor-feed watch; the date is the sponsor's own statement.",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   },
   "dm": "2027-03"
@@ -12892,7 +12892,7 @@ export default [
    "sponsor_caveat_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm",
    "sponsor_caveat_date": "2026-12-30",
    "sponsor_caveat_checked": "2026-12-30",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker",
    "prior_pdufa_date": "2026-12-30",
    "date_provenance": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm",
@@ -14296,7 +14296,7 @@ export default [
    "filed_indication": "Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD)",
    "indication_quote": "for the treatment of myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD)",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   },
   "url": "/pdufa/RHHBY-enspryng-mogad"
@@ -14509,7 +14509,7 @@ export default [
    "filed_indication": "Duchenne muscular dystrophy amenable to exon 51 skipping",
    "indication_quote": "individuals living with DMD amenable to exon 51 skipping",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -14542,7 +14542,7 @@ export default [
    "indication_quote": "for the treatment of Mycobacterium avium complex (MAC) lung disease as part of a combination antibacterial drug regimen",
    "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126041097/ef20084500_ex99-1.htm",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -14592,7 +14592,7 @@ export default [
    "filed_indication": "Essential tremor",
    "indication_quote": "its NDAs for ulixacaltamide HCl for Essential Tremor",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "prior_sources": [
     {
      "source": "Praxis release, December 15, 2026 (GlobeNewswire)",
@@ -14642,7 +14642,7 @@ export default [
    "filed_indication": "Activated PI3K-delta syndrome (APDS), lower doses for children aged 4 and older weighing 13 to 27 kg",
    "indication_quote": "for children aged 4 years and older who weigh between 13 kg and 27 kg with activated phosphoinositide 3-kinase delta syndrome (APDS)",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -14689,7 +14689,7 @@ export default [
    "filed_indication": "Sickle cell disease, accelerated approval",
    "indication_quote": "the supplemental New Drug Application (sNDA) for mitapivat, an oral pyruvate kinase (PK) activator, in sickle cell disease ... Mitapivat sNDA was submitted under the FDA\u2019s accelerated approval pathway",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -14739,7 +14739,7 @@ export default [
    "indication_quote": "for the prevention of HIV as pre-exposure prophylaxis (PrEP)",
    "evidence_source_url": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-gileads-application-for-investigational-once-weekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-prevention",
    "verified_at": "2026-12-24",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -14771,7 +14771,7 @@ export default [
    "filed_indication": "Achondroplasia in children",
    "indication_quote": "for oral infigratinib for the treatment of children with achondroplasia",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -14801,7 +14801,7 @@ export default [
    "verified_at": "2026-12-06",
    "filed_indication": "New blister pack of the AVMAPKI FAKZYNJA co-pack, marketed for KRAS-mutated recurrent LGSOC; NDA indication not stated",
    "indication_quote": "Commercially Launched in the U.S. for KRAS - mutated Recurrent LGSOC",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -14834,7 +14834,7 @@ export default [
    "filed_indication": "Relapsed or refractory large B-cell lymphoma (LBCL), with Polivy",
    "indication_quote": "in combination with Polivy\u00ae (polatuzumab vedotin) for the treatment of adult patients with relapsed or refractory large B-cell lymphoma (LBCL)",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -14883,7 +14883,7 @@ export default [
    "filed_indication": "Stargardt disease type 1 (STGD1)",
    "indication_quote": "for tinlarebant for the treatment of Stargardt disease type 1 (STGD1)",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -15033,7 +15033,7 @@ export default [
    "filed_indication": "Locally advanced or metastatic EGFR exon 20 insertion NSCLC after platinum-based chemotherapy",
    "indication_quote": "for the treatment of patients with locally advanced or metastatic EGFR ex20ins NSCLC whose disease has progressed on or after platinum-based chemotherapy",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -15064,7 +15064,7 @@ export default [
    "filed_indication": "Obstructive sleep apnea (OSA) in adults",
    "indication_quote": "for the treatment of adults with obstructive sleep apnea (\u201cOSA\u201d)",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -15096,7 +15096,7 @@ export default [
    "app_type": "sNDA",
    "app_type_quote": "supplemental New Drug Application (sNDA) for VOXZOGO ... (vosoritide) for full approval in children with achondroplasia",
    "evidence_source_url": "https://www.prnewswire.com/news-releases/us-food-and-drug-administration-accepts-biomarins-supplemental-new-drug-application-for-full-approval-of-voxzogo-vosoritide-for-children-with-achondroplasia-302823072.html",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -15184,7 +15184,7 @@ export default [
    "filed_indication": "Microcystic lymphatic malformations",
    "indication_quote": "for the treatment of microcystic lymphatic malformations (microcystic LMs)",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -15231,7 +15231,7 @@ export default [
    "filed_indication": "Previously treated metastatic colorectal cancer, with atezolizumab",
    "indication_quote": "for the treatment of patients with metastatic CRC who have been previously treated with fluoropyrimidine-, oxaliplatin- and irinotecan-based chemotherapy",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -15262,7 +15262,7 @@ export default [
    "filed_indication": "Hereditary angioedema (HAE)",
    "indication_quote": "Biologics License Application with Priority Review for Lonvoguran Ziclumeran (Lonvo-z) for Hereditary Angioedema (HAE)",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -15293,7 +15293,7 @@ export default [
    "filed_indication": "Myelofibrosis-associated anemia in adults receiving transfusions, with a JAK inhibitor",
    "indication_quote": "in adult patients with myelofibrosis-associated anemia receiving red blood cell transfusions",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -15477,7 +15477,7 @@ export default [
    "filed_indication": "Type I allergic reactions, including anaphylaxis",
    "indication_quote": "for the treatment of Type I allergic reactions, including anaphylaxis",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -15508,7 +15508,7 @@ export default [
    "filed_indication": "Prevention of RSV lower respiratory tract disease in children under 2 at increased risk, second RSV season",
    "indication_quote": "to include prevention of respiratory syncytial virus (RSV) lower respiratory tract disease (LRTD) in children under 2 years of age at increased risk for severe RSV disease through their second RSV season",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -15539,7 +15539,7 @@ export default [
    "filed_indication": "Seizure clusters in patients with epilepsy, adding ages 6 to 11",
    "indication_quote": "seizure clusters, acute repetitive seizures) that are distinct from a patient\u2019s usual seizure pattern in patients with epilepsy ... a Type 9 New Drug Application (NDA) is under review with the U.S. FDA to add ages 6 to 11 to the product\u2019s label",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -15846,7 +15846,7 @@ export default [
    "verified_at": "2026-12-06",
    "filed_indication": "Gastro-resistant pitolisant tablet designed for patients with narcolepsy (indication sought not stated)",
    "indication_quote": "Designed with enteric coating meant to reduce the potential for GI side effects in patients with narcolepsy",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -15884,7 +15884,7 @@ export default [
    "filed_indication": "Unresectable or metastatic conventional chondrosarcoma",
    "indication_quote": "for the treatment of patients with unresectable or metastatic conventional chondrosarcoma",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -16143,7 +16143,7 @@ export default [
    "verified_at": "2026-12-06",
    "filed_indication": "Oral cannabidiol capsule for potential use in existing Epidiolex formulations (indication not stated)",
    "indication_quote": "cannabidiol oral capsule formulation for potential use in existing approved Epidiolex/Epidyolex formulations",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -16174,7 +16174,7 @@ export default [
    "filed_indication": "HIV-1 in certain treatment-naive adults; also 96-week data label update in certain virologically suppressed adults",
    "indication_quote": "for the treatment of certain adults with HIV-1 infection who had not previously received antiretroviral treatment ... FDA also accepted an sNDA to include 96-week data for IDVYNSO in certain virologically suppressed adults",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -16210,7 +16210,7 @@ export default [
    "filed_indication": "On-demand treatment of acute attacks of hereditary angioedema (HAE)",
    "indication_quote": "the outcome of our NDA and MAA for the on-demand treatment of acute attacks of HAE",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -16241,7 +16241,7 @@ export default [
    "filed_indication": "Desmoid tumors in adults",
    "indication_quote": "In July 2026, the U.S. FDA accepted Immunome\u2019s NDA for varegacestat for the treatment of adults with desmoid tumors",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -16272,7 +16272,7 @@ export default [
    "filed_indication": "Cataplexy in narcolepsy",
    "indication_quote": "Axsome\u2019s NDA for AXS-12 for the treatment of cataplexy in narcolepsy is currently under review by the FDA",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -16303,7 +16303,7 @@ export default [
    "filed_indication": "Huntington's disease, accelerated approval",
    "indication_quote": "an investigational gene therapy for the treatment of Huntington\u2019s disease submitted under the Accelerated Approval pathway",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "sponsor_caveat": "In its acceptance letter, the FDA stated that they are tentatively planning to discuss this application at an Advisory Committee meeting.",
    "sponsor_caveat_source": "uniQure release (8-K EX-99.1), November 2, 2026",
    "sponsor_caveat_url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926120915/tm2628699d1_ex99-1.htm",
@@ -16339,7 +16339,7 @@ export default [
    "filed_indication": "Autosomal dominant hypocalcemia type 1 (ADH1)",
    "indication_quote": "for encaleret for the treatment of individuals living with autosomal dominant hypocalcemia type 1 (ADH1)",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -16370,7 +16370,7 @@ export default [
    "filed_indication": "Relapsed or refractory multiple myeloma, with carfilzomib and dexamethasone",
    "indication_quote": "mezigdomide in combination with carfilzomib and dexamethasone (MeziKd) in patients with relapsed or refractory multiple myeloma (RRMM)",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -16540,7 +16540,7 @@ export default [
    "filed_indication": "Immunoglobulin G4-related disease (IgG4-RD)",
    "indication_quote": "for obexelimab for the treatment of Immunoglobulin G4-Related Disease (IgG4-RD)",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -16571,7 +16571,7 @@ export default [
    "filed_indication": "Hypochondroplasia (HCH)",
    "indication_quote": "VOXZOGO \u00ae for the Treatment of Hypochondroplasia (HCH)",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -16601,7 +16601,7 @@ export default [
    "filed_indication": "Low-grade intermediate-risk non-muscle invasive bladder cancer (LG-IR-NMIBC)",
    "indication_quote": "acceptance of the UGN-103 New Drug Application (NDA) in low-grade intermediate-risk non-muscle invasive bladder cancer (LG-IR-NMIBC)",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -16848,7 +16848,7 @@ export default [
    "filed_indication": "Endometrial cancer after platinum chemotherapy and a PD-1/PD-L1 inhibitor",
    "indication_quote": "for the treatment of adult patients with endometrial cancer who have previously received platinum containing chemotherapy and a programmed death receptor 1 or programmed death ligand 1 inhibitor",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -16914,7 +16914,7 @@ export default [
    "filed_indication": "Advanced systemic mastocytosis (AdvSM)",
    "indication_quote": "acceptance of the New Drug Application (NDA) for bezuclastinib in Advanced Systemic Mastocytosis (AdvSM)",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -26264,7 +26264,7 @@ export default [
    "indication_quote": "its supplemental new drug application for selinexor in combination with ruxolitinib for the treatment of myelofibrosis",
    "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526395517/d141487d8k.htm",
    "verified_at": "2026-12-06",
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -52592,7 +52592,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 60062950.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -52624,7 +52624,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 5096061695.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -52656,7 +52656,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 2533397865.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -52688,7 +52688,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 549227779.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -52720,7 +52720,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 2934313899.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -52752,7 +52752,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 205759772676.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -52785,7 +52785,7 @@ export default [
    "verified_at": "2026-12-24",
    "runup_summary": null,
    "market_cap_usd": 506521451.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -52817,7 +52817,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 9774741160.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -52849,7 +52849,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 340401720000.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -52881,7 +52881,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 98919582595.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -52913,7 +52913,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 40211536886.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -52949,7 +52949,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 90472992.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -52981,7 +52981,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 1489505929.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -53013,7 +53013,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 23637168817.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -53045,7 +53045,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 74506187.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "sponsor_caveat": "During the third quarter, the FDA completed a Pre-License Inspection of our Norwood Facility and identified 18 items requiring remediation.",
    "sponsor_caveat_2": "Accordingly, the PDUFA target action date is expected to be extended from April 24, 2027.",
    "sponsor_caveat_source": "Organogenesis 10-Q, filed November 5, 2026",
@@ -53087,7 +53087,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 17193701529.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -53119,7 +53119,7 @@ export default [
    "verified_at": "2026-12-11",
    "runup_summary": null,
    "market_cap_usd": 29166822.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -54504,7 +54504,7 @@ export default [
    "verified_at": "2026-12-15",
    "runup_summary": null,
    "market_cap_usd": 330018683.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -54536,7 +54536,7 @@ export default [
    "verified_at": "2026-12-15",
    "runup_summary": null,
    "market_cap_usd": 1205110660.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -55017,7 +55017,7 @@ export default [
    "verified_at": "2026-12-20",
    "market_cap_usd": 6174954240.0,
    "runup_summary": null,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -55090,7 +55090,7 @@ export default [
    "partner": "Moderna, Inc. (NASDAQ: MRNA); jointly developed",
    "runup_summary": null,
    "market_cap_usd": 340401720000.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -55124,7 +55124,7 @@ export default [
    "pathway": "accelerated approval (sponsor statement)",
    "runup_summary": null,
    "market_cap_usd": 67824824.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -55157,7 +55157,7 @@ export default [
    "basis": "ORIGIN 3 final efficacy analysis (sponsor statement)",
    "runup_summary": null,
    "market_cap_usd": 2202220534.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -55200,7 +55200,7 @@ export default [
    "adcom_source_url": "https://www.businesswire.com/news/home/20261223456848/en/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression",
    "adcom_source_quote": "does not currently plan to hold an advisory committee meeting to discuss this NDA",
    "market_cap_usd": 1586864754.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -55645,7 +55645,7 @@ export default [
     }
    ],
    "market_cap_usd": 205759772676.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_summary": null,
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
@@ -57254,7 +57254,7 @@ export default [
    ],
    "runup_summary": null,
    "market_cap_usd": 23637168817.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
@@ -57808,7 +57808,7 @@ export default [
    ],
    "runup_summary": null,
    "market_cap_usd": 81195252.0,
-   "market_cap_as_of": "2026-12-30",
+   "market_cap_as_of": "2026-12-29",
    "runup_note": "No run-up yet: no daily price history for this ticker"
   }
  },
