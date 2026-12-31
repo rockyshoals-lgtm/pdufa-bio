@@ -140,7 +140,12 @@ def main():
         # on a live page, caught by the red team the same day. Some dates on a page are DELIBERATE
         # HISTORY: the date an event moved away from is the whole point of saying it moved. Blocks
         # between these markers state the past on purpose and are never rewritten.
-        HIST = [("<!--EXTN:BEGIN-->", "<!--EXTN:END-->")]
+        # 2026-12-31 (Cogent, OMW): the sourced blocks name documents by their own dates and are written from the row
+        # by their own builders (inject_event_page_source SRC, enrich_event_pages TRIAL, inject_sponsor_caveat
+        # CAVEAT). A blanket replace turned "Cogent 8-K, December 30, 2026" into "8-K, March 30, 2027" and made the
+        # August 10 8-K say March 30, 2027. They are frozen here like the extension notice.
+        HIST = [("<!--EXTN:BEGIN-->", "<!--EXTN:END-->"), ("<!--SRC:BEGIN-->", "<!--SRC:END-->"),
+                ("<!--TRIAL:BEGIN-->", "<!--TRIAL:END-->"), ("<!--CAVEAT:BEGIN-->", "<!--CAVEAT:END-->")]
         frozen, work = [], doc
         for bmark, emark in HIST:
             while True:

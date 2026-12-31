@@ -3626,6 +3626,13 @@
    "was": "The JPM 2027 page showed Climb Bio (CLYM) presenting on Thursday, January 14 with no time.",
    "now": "It shows the time Climb Bio's release gives: 9:00 to 9:40 a.m. PST (12:00 to 12:40 p.m. ET).",
    "source": "https://www.globenewswire.com/news-release/2026/12/28/3427663/0/en/climb-bio-to-present-at-45th-annual-j-p-morgan-healthcare-conference.html"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/pdufa/COGT-bezuclastinib-summit",
+   "was": "After the goal date moved to March 30, 2027, the page credited that date to Cogent's August 10, 2026 8-K (\"Per Cogent's August 10, 2026 8-K, the PDUFA date ... is March 30, 2027\"), and its source link was labelled \"Cogent Biosciences 8-K, March 30, 2027\".",
+   "now": "The August 10, 2026 8-K is credited with the December 30, 2026 date it stated, and the December 30, 2026 8-K with the move to March 30, 2027; the source link is labelled with the 8-K's own date, December 30, 2026.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm"
   }
  ],
  "legacy": [
