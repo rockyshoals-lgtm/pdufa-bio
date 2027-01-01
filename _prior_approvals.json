@@ -57,7 +57,7 @@
     "pitolisant-gr"
    ],
    "label": "Already approved",
-   "answer": "Yes, as Wakix tablets.",
+   "answer": "Yes, as Wakix film-coated tablets.",
    "text": "Pitolisant is FDA-approved as Wakix tablets. It was first approved on August 14, 2019, for excessive daytime sleepiness in adults with narcolepsy, and on February 13, 2026, the FDA approved it for cataplexy in narcolepsy patients ages 6 and older.",
    "now": "The application now under review is for a separate gastro-resistant tablet.",
    "sources": [
@@ -79,7 +79,7 @@
    "drugs": [],
    "label": "Already approved",
    "answer": "",
-   "text": "Relacorilant is FDA-approved as Lifyorli capsules, since March 25, 2026, with nab-paclitaxel, for adults with platinum-resistant epithelial ovarian, fallopian tube or primary peritoneal cancer after one to three earlier treatment regimens, at least one with bevacizumab.",
+   "text": "Relacorilant is FDA-approved as Lifyorli capsules, since March 25, 2026, with nab-paclitaxel, for adults with platinum-resistant epithelial ovarian, fallopian tube or primary peritoneal cancer after one to three earlier systemic treatment regimens, at least one with bevacizumab.",
    "now": "The application now under review is for a different use, Cushing's syndrome.",
    "sources": [
     {
@@ -133,8 +133,8 @@
     "libervant"
    ],
    "label": "Earlier approval",
-   "answer": "It was, for ages 2 to 5, and that approval is now tentative.",
-   "text": "The FDA approved Libervant on April 26, 2024, for seizure clusters in patients with epilepsy ages 2 to 5. After a court ruling on another product's orphan drug exclusivity, the FDA changed that to a tentative approval, and Aquestive said in May 2025 that it had paused sales. It has also held a tentative approval for ages 12 and older since August 2022.",
+   "answer": "It was approved for ages 2 to 5 in April 2024; Aquestive says that approval is now tentative.",
+   "text": "The FDA approved Libervant on April 26, 2024, for seizure clusters in patients with epilepsy ages 2 to 5. Aquestive said in May 2025 that, after a court ruling on another company's orphan drug exclusivity, the FDA changed that approval to a tentative approval, and that sales had paused. Aquestive also says Libervant has held a tentative approval for ages 12 and older since August 2022.",
    "now": "A tentatively approved drug can't be marketed until the FDA gives final approval.",
    "sources": [
     {
@@ -166,7 +166,7 @@
     },
     {
      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/211728Orig1s000Approv.pdf",
-     "label": "FDA letter, April 15, 2020"
+     "label": "FDA approval package, April 15, 2020"
     }
    ]
   },
@@ -199,12 +199,16 @@
    ],
    "label": "Earlier approval, withdrawn",
    "answer": "Not at present.",
-   "text": "The FDA approved infigratinib as Truseltiq capsules on May 28, 2021, under accelerated approval, for previously treated bile duct cancer (cholangiocarcinoma) with an FGFR2 fusion or other rearrangement. That approval was withdrawn on May 16, 2024, at the sponsor's request.",
+   "text": "The FDA approved infigratinib as Truseltiq capsules on May 28, 2021, under accelerated approval, for previously treated, unresectable locally advanced or metastatic bile duct cancer (cholangiocarcinoma) with an FGFR2 fusion or other rearrangement. That approval was withdrawn on May 16, 2024, at the sponsor's request.",
    "now": "The application now under review is for a different use, achondroplasia in children.",
    "sources": [
     {
      "url": "https://www.fda.gov/Drugs/Resources-Information-Approved-Drugs/Withdrawn-Fda-Grants-Accelerated-Approval-Infigratinib-Metastatic-Cholangiocarcinoma",
-     "label": "FDA notice"
+     "label": "FDA notice, May 16, 2024"
+    },
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2024-05-16/pdf/2024-10714.pdf",
+     "label": "Federal Register notice, May 16, 2024"
     }
    ]
   }
