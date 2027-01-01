@@ -17,6 +17,7 @@ away from what actually happened.
     python build_vktx_hub.py [--dry-run]
 """
 import argparse, datetime as dt, json, os, sys, urllib.request
+from copyright_year import COPYRIGHT_YEAR   # footer year = build's Eastern year (2027-01-01)
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -216,7 +217,7 @@ publish individual-drug approval probabilities. Clinical-trial timing and result
 uncertain and guidance can change. Verify every date and figure against primary SEC and company
 filings. Data is provided as is, without warranty of any kind, and past behaviour does not predict
 future outcomes. Page rebuilt {TODAY.isoformat()}.<br><br>
-&copy; 2026 pdufa.bio. All rights reserved.</div>
+&copy; {COPYRIGHT_YEAR} pdufa.bio. All rights reserved.</div>
 </main><script src="/cmdk.js" defer></script></body></html>"""
 
     print(f"VKTX: last close ${last_c:,.2f} ({last_d}), {len(rows)} dated events with reactions")

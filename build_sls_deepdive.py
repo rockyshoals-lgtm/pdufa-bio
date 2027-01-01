@@ -9,6 +9,7 @@ import json, os, re, time
 import datetime as dt
 import urllib.request, urllib.error
 import statistics as st
+from copyright_year import COPYRIGHT_YEAR   # footer year = build's Eastern year (2027-01-01)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -414,7 +415,7 @@ fell on a non-trading day, the first following trading session is used.</p>
 independent service. <b>Informational and educational only. Not investment advice.</b> This page contains
 factual statements and historical price statistics only; it makes no forecast and no recommendation. Clinical-trial
 timelines, event-driven readout dates and interim results can change. Verify every figure against primary FDA, SEC
-and company filings before acting. Page compiled {TODAY.isoformat()}. &copy; 2026 pdufa.bio</div>
+and company filings before acting. Page compiled {TODAY.isoformat()}. &copy; {COPYRIGHT_YEAR} pdufa.bio</div>
 </div><script src="/cmdk.js" defer></script></body></html>"""
 
     from sls_resolution import resolve  # announcements since the absence claims were written

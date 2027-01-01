@@ -27,6 +27,7 @@ PAGE = os.path.join(SITE, "runup-by-year", "index.html")
 # Audit 2026-09-07 C2: was dt.date.today() (UTC on the runner, local here) -- printed "Sep 7"
 # on a build stamped Sept 6 Eastern everywhere else. One clock: site_dates.
 from site_dates import eastern_today as _eastern_today
+from copyright_year import COPYRIGHT_YEAR   # footer year = build's Eastern year (2027-01-01)
 TODAY = _eastern_today()
 
 
@@ -310,7 +311,7 @@ is not a prediction and not investment advice.</p>
 <b>Not affiliated with or endorsed by the FDA.</b> pdufa.bio is an independent service.
 <b>Informational and educational only. Not investment advice.</b> Historical statistics only; past behaviour
 does not predict future outcomes. Verify every date and outcome against primary FDA / SEC / company filings.
-Last computed {TODAY.isoformat()}. &copy; 2026 pdufa.bio</div>
+Last computed {TODAY.isoformat()}. &copy; {COPYRIGHT_YEAR} pdufa.bio</div>
 </main><script src="/cmdk.js" defer></script></body></html>"""
 
     print(f"/runup-by-year: {len(rows):,} events, {dmin} .. {dmax}, {len(years)} years")

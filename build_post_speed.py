@@ -42,6 +42,7 @@ import statistics
 import subprocess
 import sys
 from zoneinfo import ZoneInfo
+from copyright_year import COPYRIGHT_YEAR   # footer year = build's Eastern year (2027-01-01)
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -415,7 +416,7 @@ def research_page(stamped, skipped, dry):
             'not investment advice.</p><footer><b>Not affiliated with or endorsed by the FDA.</b> pdufa.bio is an '
             'independent publication with no affiliation with, endorsement by, sponsorship by, or connection to the U.S. '
             'Food and Drug Administration. <b>Informational and educational purposes only. Not investment advice.</b> '
-            'Verify every date and outcome against primary FDA, SEC or company filings.<br><br>&copy; 2026 pdufa.bio. All '
+            'Verify every date and outcome against primary FDA, SEC or company filings.<br><br>&copy; ' + COPYRIGHT_YEAR + ' pdufa.bio. All '
             'rights reserved.</footer></div><script src="/cmdk.js" defer></script></body></html>')
     p = os.path.join(SITE, PAGE_REL, "index.html")
     old = io.open(p, encoding="utf-8").read() if os.path.exists(p) else ""

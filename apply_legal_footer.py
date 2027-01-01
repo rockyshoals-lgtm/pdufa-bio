@@ -34,6 +34,15 @@ SITE = os.path.join(HERE, "pdufa_site_src")
 # fictitious name / DBA of any company, so stating "published by X LLC" would assert a filed
 # relationship that does not exist. The site attributes itself; the disclaimers do the real work.
 ENTITY = "pdufa.bio"
+
+
+def build_year():
+    """The copyright year is the build's Eastern year; see copyright_year.py (2027-01-01, Day 27 audit: every
+    footer still read "(c) 2026" on New Year's Day because canonical() wrote the year by hand)."""
+    from copyright_year import build_year as _by
+    return _by()
+
+
 SKIP = {"index_redesign.html", "preview.html", "ping.html", "holding.html", "app.html"}
 
 # Sentences that are pure boilerplate. Anything NOT matched here is page-specific and is kept.
@@ -69,7 +78,7 @@ BOILER = [
     r"Historical statistics only;?\s*",
     r"No individual-drug approval probabilities[^.<]*\.",
     r"no trade recommendations[^.<]*\.",
-    r"(?:&copy;|©) ?2026 (?:pdufabio|Odin Catalyst LLC)\.?",
+    r"(?:&copy;|©) ?20\d\d (?:pdufabio|Odin Catalyst LLC)\.?",   # any year: the year follows the build (2027-01-01)
     r"All rights reserved\.?",
     r"pdufabio provides data and historical statistics[^.<]*\.",
     r"Dates from organizer announcements[^.<]*\.",
@@ -108,7 +117,7 @@ def canonical(affil, extra):
         f"does not recommend trades or publish individual-drug approval probabilities.{ex} "
         f"Verify every date and outcome against primary FDA, SEC or company filings. Data is provided "
         f"as is, without warranty of any kind, and past behaviour does not predict future outcomes."
-        f"<br><br>&copy; 2026 pdufa.bio. All rights reserved."
+        f"<br><br>&copy; {build_year()} pdufa.bio. All rights reserved."
     )
 
 

@@ -12,6 +12,7 @@ Each month page has prev/next nav, a count strip, an About blurb, and FAQPage JS
 Usage:  python build_seo_pages.py [catalysts_public.csv] [out_dir]
 """
 import sys, os, csv, html, re, datetime as dt
+from copyright_year import COPYRIGHT_YEAR   # footer year = build's Eastern year (2027-01-01)
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "catalysts_public.csv"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "seo_pages"
@@ -42,7 +43,7 @@ NAV = ('<a href="/calendar">Calendar</a><a href="/readouts">Readouts</a><a href=
 FOOTER = ('<footer><b>Not affiliated with or endorsed by the FDA.</b> pdufa.bio is owned and operated by Odin Catalyst LLC, an independent service; "FDA", "PDUFA", and all'
           'company, drug, and ticker names are used descriptively and remain the property of their owners. <b>Informational and '
           'educational only. Not investment advice.</b> No individual-drug approval probabilities; verify every date and '
-          'outcome against primary FDA / SEC / company filings. &copy; 2026 Odin Catalyst LLC &middot; pdufa.bio</footer>')
+          'outcome against primary FDA / SEC / company filings. &copy; ' + COPYRIGHT_YEAR + ' Odin Catalyst LLC &middot; pdufa.bio</footer>')
 
 def shell(title, desc, canonical, body, jsonld=""):
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
