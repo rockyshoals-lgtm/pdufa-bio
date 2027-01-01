@@ -359,16 +359,18 @@ def _short(s, n=60):
     return t.rstrip(" ,;:-") + "\u2026"
 
 
-def fit_names(items, room, more_word="More"):
-    """The most names that fit in room with their own ' and N More' tail; one name cut at a word if even that is long."""
+def fit_names(items, room, more_word="More", numbered=True):
+    """The most names that fit in room with their own ' and N More' tail; one name cut at a word if even that is long.
+    numbered=False: the tail is ' and More', no number."""
+    def tail_for(k):
+        n = len(items) - k
+        return (f" and {n} {more_word}" if n else "") if numbered else (f" and {more_word}" if n else "")
     for k in range(len(items), 0, -1):
-        more = len(items) - k
-        tail = f" and {more} {more_word}" if more else ""
+        tail = tail_for(k)
         line = ", ".join(items[:k]) + tail
         if len(line) <= room:
             return line
-    more = len(items) - 1
-    tail = f" and {more} {more_word}" if more else ""
+    tail = tail_for(1)
     return _short(items[0], max(12, room - len(tail))) + tail
 
 
@@ -384,7 +386,7 @@ def fit_title(heads, line_for, limit=70, brand=" | pdufa.bio"):
             if room < 10:
                 continue
             line = line_for(room)
-            if len(line) <= room and "\u2026" not in line and not (whole and re.search(r"\band \d+ More\b", line)):
+            if len(line) <= room and "\u2026" not in line and not (whole and re.search(r"\band (?:\d+ )?More\b", line)):
                 return h + line + b
     h = heads[-1]
     return h + line_for(max(10, limit - len(h))) if len(h) < limit - 10 else h.rstrip(": ")
@@ -423,7 +425,10 @@ def names_line(y_m_name, letters, ours, room, ann=()):
                 items.append(c)
     else:
         return "None Released Yet"
-    return fit_names(items, room)
+    # 2027-01-01: no number. The title left the FDA's released letters out of "and 4 More" (December 2026: 5 over at least
+    # 6), and the description counted some letters twice, because the FDA's letter can name a different applicant than
+    # the company that announced it (Swedish Orphan Biovitrum for Sobi, Evergreen for Lantheus). The page's tables count.
+    return fit_names(items, room, numbered=False)
 
 
 def _md(iso):
@@ -515,7 +520,7 @@ def page(y, m, letters, ours, n_dec, upd, prev_, next_, ann=(), days=(), trackin
     # before falling back to the count form, which can read as more letters than the page lists.
     for d1 in ([f"; {k_ann} announced by companies. Sources linked.", f"; {k_ann} announced by companies."]
                if k_ann else [". Sources linked."]):
-        line = fit_names(items, 158 - len(d0) - len(d1), "more") if items else ""
+        line = fit_names(items, 158 - len(d0) - len(d1), "more", numbered=False) if items else ""
         if line and "\u2026" not in line:
             break
     if line and "\u2026" not in line:                # never a cut name in the snippet; else the counts, as before

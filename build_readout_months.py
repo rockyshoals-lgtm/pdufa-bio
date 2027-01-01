@@ -347,6 +347,63 @@ def apply(doc, blk, n, ans=None):
     return new
 
 
+def head_lines(rows, ym, today):
+    """(title, description) from the month's own rows. 2027-01-01 (search thread): all 19 month pages still carried the
+    one line written when they were created, "Every clinical-trial readouts scheduled for January 2027: company, ticker,
+    drug and indication ... Facts.", which is not a sentence, named nothing and called itself complete. ChatGPT opened
+    the January page 508 times in the week to January 1. The title gives the page's own count; the description names the
+    next dated readouts (a passed month: what was reported). Names whole or left out, never cut."""
+    y, m = int(ym[:4]), int(ym[5:7])
+    name = f"{MONTHS[m - 1]} {y}"
+    rep, gd, est, _ = sections(rows, ym)
+    n = len(rep) + len(gd) + len(est)
+    s = "s" if n != 1 else ""
+    title = f"{name} Clinical Trial Readouts" + (f": {n} Tracked" if n else "") + " | pdufa.bio"
+    if not n:
+        return title, f"No clinical-trial readout is on file at pdufa.bio for {name} at day or month precision yet."
+    kinds = [f"{len(rep)} reported"] if rep else []
+    kinds += [f"{len(gd)} company-guided"] if gd else []
+    kinds += [f"{len(est)} registry estimate{'s' if len(est) != 1 else ''}"] if est else []
+    tail = f". {n} tracked: " + ", ".join(kinds) + ". Sources linked."
+    tiso = today.isoformat()
+    nxt = [r for r in gd if r.get("dp") == "day" and str(r["d"]) >= tiso]
+    passed = ym < tiso[:7]
+    if passed:
+        pool, lead = rep, f"Clinical-trial readouts reported in {name}: "
+    elif nxt:
+        pool, lead = nxt, f"Next clinical-trial readouts in {name}: "
+    elif gd:
+        pool, lead = [r for r in gd if r.get("dp") == "month"], f"Clinical-trial readouts guided for {name}: "
+    else:
+        pool, lead = est, f"Trials due to finish main data collection in {name}: "
+    items = []
+    for r in pool:
+        pr = re.sub(r"\s*\([^)]*\)", "", _prog_short(r)).strip()
+        pr = re.sub(r"\s*[\u2013\u2014]\s*", ", ", pr)
+        if not pr or "(" in pr or len(pr) > 40:
+            continue
+        t = f"{pr} ({r.get('t')}" + (f", {MONTHS[int(str(r['d'])[5:7]) - 1][:3]} {int(str(r['d'])[8:10])}"
+                                     if r.get("dp") == "day" and pool is not est else "") + ")"
+        if t not in items:
+            items.append(t)
+    for k in range(len(items), 0, -1):
+        d = lead + ", ".join(items[:k]) + (" and more" if len(pool) > k else "") + tail
+        if len(d) <= 158:
+            return title, d
+    return title, (f"{n} clinical-trial readout{s} tracked for {name}: " + ", ".join(kinds)
+                   + ". Each links its company or registry source.")
+
+
+def set_head(doc, title, desc):
+    t, d = html.escape(title, quote=True), html.escape(desc, quote=True)
+    doc = re.sub(r"<title>[^<]*</title>", lambda _: f"<title>{html.escape(title, quote=False)}</title>", doc, count=1)
+    for attr, nm, v in (("name", "description", d), ("property", "og:title", t), ("property", "og:description", d),
+                        ("name", "twitter:title", t), ("name", "twitter:description", d)):
+        doc = re.sub(rf'(<meta {attr}="{re.escape(nm)}" content=")[^"]*(")', lambda mm: mm.group(1) + v + mm.group(2),
+                     doc, count=1)
+    return doc
+
+
 def month_pages(site):
     root = os.path.join(site, "readouts")
     for y in sorted(os.listdir(root)) if os.path.isdir(root) else []:
@@ -374,6 +431,7 @@ def main(argv=None):
         if new is None:
             print(f"  {p}: anchors not found; left alone")
             continue
+        new = set_head(new, *head_lines(rows, ym, today))
         if new != doc:
             io.open(p, "w", encoding="utf-8", newline="").write(new)
             n_ch += 1
