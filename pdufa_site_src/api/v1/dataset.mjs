@@ -58492,5 +58492,183 @@ export default [
     "quote": "remain on track to deliver topline data by the end of 2027"
    }
   }
+ },
+ {
+  "id": "readout_crdl_2027-12-31-maveric",
+  "t": "CRDL",
+  "company": "Cardiol Therapeutics Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "CardiolRx Phase III MAVERIC topline results (recurrent pericarditis)",
+  "type": "Readout",
+  "ta": "Cardiovascular",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1702123/000110465926126269/tm2629596d1_ex99-2.htm",
+  "ua": "2027-01-01T12:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Recurrent pericarditis",
+   "market_cap_usd": null,
+   "program": "CardiolRx (pharmaceutically produced cannabidiol)",
+   "trial": "MAVERIC (pivotal Phase III, NCT06708299)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in mid-2027",
+   "guided_form": "6-K exhibit 99.2 (MD&A, quarter ended September 30, 2026)",
+   "guided_filed": "2026-11-12",
+   "guidance_text": "Topline results are anticipated in mid-2027, following completion of expanded enrollment and the required patient follow-up.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1702123/000110465926126269/tm2629596d1_ex99-2.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline results",
+   "date_quote": "Topline results are anticipated in mid-2027, following completion of expanded enrollment and the required patient follow-up.",
+   "red_team": "2027-01-01: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Nov 2026 to Jan 1, 2027); quote, program, timing and date copied from the company's own filing. The MD&A (dated November 12, 2026) says enrollment was expanded to about 150 patients after a blinded review showed fewer recurrences than expected, and that topline follows that enrollment and the required follow-up. Cardiol's 6-K exhibit 99.1 (\u201cTORONTO, Dec. 30, 2026 /CNW/\u201d) calls it \u201cthe ongoing pivotal Phase III MAVERIC trial (NCT06708299)\u201d and gives no newer timing. ClinicalTrials.gov NCT06708299 (read 2027-01-01): Phase 3, Recruiting, Recurrent Pericarditis, sponsor Cardiol Therapeutics Inc., enrollment 110 (estimated, not yet updated for the expansion), primary completion 2027-06-30; the row follows the company's statement (\u201cmid-2027\u201d, shown as the year, as the CUV105 row).",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-01 from the company's own statement (6-K exhibit 99.2 (MD&A, quarter ended September 30, 2026) 2026-11-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Recurrent pericarditis",
+   "listing": "Nasdaq: CRDL (Cardiol 6-K exhibit 99.1, December 30, 2026: \u201c(NASDAQ: CRDL) (TSX: CRDL)\u201d)",
+   "nct_stated": "NCT06708299",
+   "newer_statement": {
+    "date": "2026-12-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1702123/000127956926001176/ex991.htm",
+    "quote": "the ongoing pivotal Phase III MAVERIC trial (NCT06708299)"
+   }
+  }
+ },
+ {
+  "id": "readout_imcr_2027-06-30-tebe-am",
+  "t": "IMCR",
+  "company": "Immunocore Holdings plc",
+  "d": "2027-06-30",
+  "dp": "quarter",
+  "name": "KIMMTRAK (tebentafusp) Phase 3 TEBE-AM topline overall survival (advanced cutaneous melanoma)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000034/pressrelease-q32026.htm",
+  "ua": "2027-01-01T12:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Previously treated advanced cutaneous melanoma",
+   "market_cap_usd": null,
+   "program": "KIMMTRAK (tebentafusp)",
+   "trial": "TEBE-AM (registrational Phase 3, NCT05549297)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q2",
+   "guided_label": "in the second quarter of 2027",
+   "guided_form": "8-K exhibit 99.1 (third quarter 2026 results)",
+   "guided_filed": "2026-11-06",
+   "guidance_text": "The trial is event-driven and topline overall survival data is expected in the second quarter of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000034/pressrelease-q32026.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline overall survival data",
+   "date_quote": "The trial is event-driven and topline overall survival data is expected in the second quarter of 2027.",
+   "red_team": "2027-01-01: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Nov 2026 to Jan 1, 2027); quote, program, timing and date copied from the company's own filing. The release (\u201c(OXFORDSHIRE, England & RADNOR, PA. & GAITHERSBURG, MD., US, November 6, 2026)\u201d) says the \u201cPhase 3 TEBE-AM trial for previously treated advanced cutaneous melanoma completed target enrollment of 540 patients\u201d; the primary endpoint is overall survival. EDGAR full-text search for TEBE-AM, Nov 7, 2026 to Jan 1, 2027: no later filing. ClinicalTrials.gov NCT05549297 (read 2027-01-01): TEBE-AM, Phase 3, Recruiting, enrollment 540 (estimated), primary completion 2028-03 (estimated); the row follows the company's quarter. The release does not print the NCT number; the registry record names TEBE-AM.",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "note": "created 2027-01-01 from the company's own statement (8-K exhibit 99.1 (third quarter 2026 results) 2026-11-06)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Previously treated advanced cutaneous melanoma",
+   "listing": "Nasdaq: IMCR (Immunocore 8-K exhibit 99.1, November 6, 2026: \u201c(Nasdaq: IMCR)\u201d)",
+   "phase_source": {
+    "url": "https://clinicaltrials.gov/study/NCT05549297",
+    "quote": "Tebentafusp Regimen Versus Investigator's Choice in Previously Treated Advanced Melanoma (TEBE-AM)",
+    "note": "Immunocore's registry record for TEBE-AM (phase PHASE3, sponsor Immunocore Ltd); the release itself says Phase 3.",
+    "checked": "2027-01-01"
+   }
+  }
+ },
+ {
+  "id": "readout_enlv_2027-06-30-allocetra",
+  "t": "ENLV",
+  "company": "Enlivex Ltd.",
+  "d": "2027-06-30",
+  "dp": "quarter",
+  "name": "Allocetra Phase IIb six-month topline data (knee osteoarthritis)",
+  "type": "Readout",
+  "ta": "Musculoskeletal",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1596812/000121390026125718/ea031416501ex99-1.htm",
+  "ua": "2027-01-01T12:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Moderate-to-severe primary age-related knee osteoarthritis",
+   "market_cap_usd": null,
+   "program": "Allocetra",
+   "trial": "Phase IIb (NCT07580716)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q2",
+   "guided_label": "by the end of the second quarter of 2027",
+   "guided_form": "6-K exhibit 99.1",
+   "guided_filed": "2026-12-02",
+   "guidance_text": "Completion of enrollment is in line with the Company\u2019s expectation that it will report six-month topline data from the Phase IIb trial by the end of the second quarter of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1596812/000121390026125718/ea031416501ex99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "six-month topline data",
+   "date_quote": "Completion of enrollment is in line with the Company\u2019s expectation that it will report six-month topline data from the Phase IIb trial by the end of the second quarter of 2027.",
+   "red_team": "2027-01-01: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Nov 2026 to Jan 1, 2027); quote, program, timing and date copied from the company's own filing. The release (\u201cNes-Ziona, Israel, December 2, 2026\u201d; headline \u201cEnlivex Completes Enrollment in Phase IIb Trial of Allocetra\u2122 in Knee Osteoarthritis; 6-Month Topline Data Expected by End of Q2 2027\u201d) reports 181 patients randomized and names NCT07580716. Enlivex's 6-K of Dec 22, 2026 (reverse split) keeps \u201cthe expected timing of topline six-month data from the Phase 2b trial\u201d with no new date. ClinicalTrials.gov NCT07580716 (read 2027-01-01): Phase 2, Recruiting, sponsor Enlivex Therapeutics Ltd., primary completion 2027-02 (3-month WOMAC pain and function); the six-month topline follows.",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "note": "created 2027-01-01 from the company's own statement (6-K exhibit 99.1 2026-12-02)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Moderate-to-severe primary age-related knee osteoarthritis",
+   "listing": "Nasdaq: ENLV (Enlivex 6-K exhibit 99.1, December 2, 2026: \u201c(Nasdaq: ENLV)\u201d)",
+   "nct_stated": "NCT07580716"
+  }
+ },
+ {
+  "id": "readout_prfx_2027-12-31-ocur2",
+  "t": "PRFX",
+  "company": "PRF Technologies Ltd.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "OcuRing-K Phase 2 OCUR-2 topline results (cataract surgery)",
+  "type": "Readout",
+  "ta": "Ophthalmology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1801834/000117891326005608/exhibit_99-1.htm",
+  "ua": "2027-01-01T12:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Post-operative pain and inflammation in patients undergoing cataract surgery",
+   "market_cap_usd": null,
+   "program": "OcuRing-K (ketorolac intraocular implant, LayerBio, majority-owned subsidiary)",
+   "trial": "OCUR-2 (Phase 2)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in mid-2027",
+   "guided_form": "6-K exhibit 99.1",
+   "guided_filed": "2026-12-09",
+   "guidance_text": "The trial is expected to enroll approximately 80 patients at six sites, with topline results expected in mid-2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1801834/000117891326005608/exhibit_99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline results",
+   "date_quote": "The trial is expected to enroll approximately 80 patients at six sites, with topline results expected in mid-2027.",
+   "red_team": "2027-01-01: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Nov 2026 to Jan 1, 2027); quote, program, timing and date copied from the company's own filing. The release (Tel Aviv, December 9, 2026) calls OCUR-2 \u201ca multi-center, randomized, vehicle-controlled Phase 2 clinical trial being conducted in the United States\u201d under an IND cleared in April 2026, with endpoints on pain, inflammation and safety; it gives no NCT number. The Dec 14, 2026 release (first patient dosed Dec 11) repeats mid-2027. The Dec 9 release notes a pending Nasdaq Hearings Panel on the minimum bid price; the shares are listed on the Nasdaq Capital Market. \u201cmid-2027\u201d is shown as the year, as the CUV105 row.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-01 from the company's own statement (6-K exhibit 99.1 2026-12-09)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Post-operative pain and inflammation in patients undergoing cataract surgery",
+   "listing": "Nasdaq: PRFX (PRF Technologies 6-K exhibit 99.1, December 9, 2026: \u201cPRF Technologies Ltd. (Nasdaq: PRFX)\u201d)",
+   "newer_statement": {
+    "date": "2026-12-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1801834/000117891326005692/exhibit_99-1.htm",
+    "quote": "Topline results expected in mid-2027 (first patient dosed release)"
+   }
+  }
  }
 ];
