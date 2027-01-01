@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "4559f6047f60ca1347de73fef149d446e0858794",
- "last_time_et": "2027-01-01 13:11 ET",
- "versions": 1018,
+ "last_commit": "a128afe4233e9a2be9d972326c9630681a4e34b0",
+ "last_time_et": "2027-01-01 13:51 ET",
+ "versions": 1020,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -51284,6 +51284,54 @@
    "t": "ZLAB",
    "name": "zocilurtatug pelitecan (zoci) Phase 3 DLLEVATE potential interim analysis",
    "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "c6ee5900ee1def6c0caa2ac9c1689202b9c75b2e",
+   "ts": "2027-01-01 13:28 ET",
+   "id": "readout_crdl_2027-12-31-maveric",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "CRDL",
+   "name": "CardiolRx Phase III MAVERIC topline results (recurrent pericarditis)",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "c6ee5900ee1def6c0caa2ac9c1689202b9c75b2e",
+   "ts": "2027-01-01 13:28 ET",
+   "id": "readout_enlv_2027-06-30-allocetra",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "ENLV",
+   "name": "Allocetra Phase IIb six-month topline data (knee osteoarthritis)",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "c6ee5900ee1def6c0caa2ac9c1689202b9c75b2e",
+   "ts": "2027-01-01 13:28 ET",
+   "id": "readout_imcr_2027-06-30-tebe-am",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "IMCR",
+   "name": "KIMMTRAK (tebentafusp) Phase 3 TEBE-AM topline overall survival (advanced cutaneous melanoma)",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "c6ee5900ee1def6c0caa2ac9c1689202b9c75b2e",
+   "ts": "2027-01-01 13:28 ET",
+   "id": "readout_prfx_2027-12-31-ocur2",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "PRFX",
+   "name": "OcuRing-K Phase 2 OCUR-2 topline results (cataract surgery)",
+   "st_was": "",
    "st_now": "Guided"
   }
  ]

@@ -7994,5 +7994,143 @@
    "Lederfolat",
    "Leucovorin calcium"
   ]
+ },
+ "alhemo": {
+  "name": "Alhemo",
+  "synonyms": [
+   "Anti-TFPI",
+   "Concizumab",
+   "Concizumab-mtci",
+   "mAb2021",
+   "MAB-2021",
+   "NN-7415",
+   "NN7415",
+   "NNC 0172-0000-2021"
+  ]
+ },
+ "allocetra": {
+  "name": "Allocetra",
+  "synonyms": []
+ },
+ "amyvid": {
+  "name": "Amyvid",
+  "synonyms": [
+   "(18F)AV-45",
+   "18F-AV-45",
+   "18f-av45",
+   "AV-45 F-18",
+   "Av45 f-18",
+   "Florbetapir (18f)",
+   "Florbetapir(18-f)",
+   "Florbetapir f 18"
+  ]
+ },
+ "cardiolrx": {
+  "name": "CardiolRx",
+  "synonyms": [
+   "BTX-1204",
+   "BTX-1503",
+   "(-)-cannabidiol",
+   "Cannabidiol",
+   "Cannabidiol solution",
+   "(-)-cbd",
+   ".delta.1(2)-trans-cannabidiol",
+   "Epidiolex"
+  ]
+ },
+ "carvykti": {
+  "name": "Carvykti",
+  "synonyms": [
+   "Ciltacabtagene autoleucel",
+   "JNJ-68284528",
+   "JNJ-68284528(LCAR-B38M CAR-T cells)"
+  ]
+ },
+ "evkeeza": {
+  "name": "Evkeeza",
+  "synonyms": [
+   "Evinacumab",
+   "Evinacumab dgnb",
+   "Evinacumab-dgnb",
+   "REGN-1500",
+   "REGN1500"
+  ]
+ },
+ "furoscix": {
+  "name": "Furoscix",
+  "synonyms": [
+   "Aluzine 20",
+   "Aluzine 40",
+   "Aluzine 500",
+   "Aquamed",
+   "Diuresal",
+   "Dryptal",
+   "Froop",
+   "Frumax"
+  ]
+ },
+ "jivi": {
+  "name": "Jivi",
+  "synonyms": [
+   "Damoctocog alfa pegol"
+  ]
+ },
+ "kimmtrak": {
+  "name": "KIMMTRAK",
+  "synonyms": [
+   "IMCgp 100",
+   "IMCGP-100",
+   "IMCGP100",
+   "IMMTAC IMCGP100",
+   "ImmTAC IMCgpgp 100",
+   "Tebentafusp",
+   "Tebentafusp tebn",
+   "Tebentafusp-tebn"
+  ]
+ },
+ "kisunla": {
+  "name": "Kisunla",
+  "synonyms": [
+   "Donanemab",
+   "Donanemab-azbt",
+   "LY 3002813",
+   "LY-3002813",
+   "LY3002813"
+  ]
+ },
+ "merilog": {
+  "name": "Merilog",
+  "synonyms": []
+ },
+ "nubeqa": {
+  "name": "Nubeqa",
+  "synonyms": [
+   "BAY 1841788",
+   "BAY-1841788",
+   "BAY1841788",
+   "Darolutamida",
+   "Darolutamide",
+   "ODM-201"
+  ]
+ },
+ "ocuring-k": {
+  "name": "OcuRing-K",
+  "synonyms": []
+ },
+ "simponi": {
+  "name": "Simponi",
+  "synonyms": [
+   "CNTO 148",
+   "CNTO-148",
+   "Golimumab"
+  ]
+ },
+ "vitrakvi": {
+  "name": "Vitrakvi",
+  "synonyms": [
+   "ARRY-470 SULFATE",
+   "Larotrectinib sulfate",
+   "LOXO-101 sulfate"
+  ]
  }
 }

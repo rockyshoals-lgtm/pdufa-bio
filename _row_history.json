@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 1018,
-"last_sha": "4559f6047f60ca1347de73fef149d446e0858794",
-"last_ts": "2027-01-01 13:11 ET",
+"versions": 1020,
+"last_sha": "a128afe4233e9a2be9d972326c9630681a4e34b0",
+"last_ts": "2027-01-01 13:51 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -51269,6 +51269,54 @@
 "t": "ZLAB",
 "name": "zocilurtatug pelitecan (zoci) Phase 3 DLLEVATE potential interim analysis",
 "st_was": "Guided",
+"st_now": "Guided"
+},
+{
+"sha": "c6ee5900ee1def6c0caa2ac9c1689202b9c75b2e",
+"ts": "2027-01-01 13:28 ET",
+"id": "readout_crdl_2027-12-31-maveric",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "CRDL",
+"name": "CardiolRx Phase III MAVERIC topline results (recurrent pericarditis)",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "c6ee5900ee1def6c0caa2ac9c1689202b9c75b2e",
+"ts": "2027-01-01 13:28 ET",
+"id": "readout_enlv_2027-06-30-allocetra",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "ENLV",
+"name": "Allocetra Phase IIb six-month topline data (knee osteoarthritis)",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "c6ee5900ee1def6c0caa2ac9c1689202b9c75b2e",
+"ts": "2027-01-01 13:28 ET",
+"id": "readout_imcr_2027-06-30-tebe-am",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "IMCR",
+"name": "KIMMTRAK (tebentafusp) Phase 3 TEBE-AM topline overall survival (advanced cutaneous melanoma)",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "c6ee5900ee1def6c0caa2ac9c1689202b9c75b2e",
+"ts": "2027-01-01 13:28 ET",
+"id": "readout_prfx_2027-12-31-ocur2",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "PRFX",
+"name": "OcuRing-K Phase 2 OCUR-2 topline results (cataract surgery)",
+"st_was": "",
 "st_now": "Guided"
 }
 ]

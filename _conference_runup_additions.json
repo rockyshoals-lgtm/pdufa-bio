@@ -2,11 +2,13 @@
 "about": "Conference run-up rows after the published study, from companies' own releases. Not in the published study; folded in only after a red team. See extend_conference_runup.py.",
 "built": "2027-01-01",
 "fails": {
-"A": 2,
-"AAPG": 2,
-"AARD": 2,
+"A": 3,
+"AAPG": 3,
+"AARD": 3,
 "AATD": 2,
-"ABBV": 2
+"ABBV": 2,
+"BAX": 1,
+"WAT": 1
 },
 "held": {},
 "meetings": [
@@ -30248,6 +30250,7 @@
 "AXSM": "2027-01-01",
 "AZN": "2027-01-01",
 "AZTA": "2027-01-01",
+"BAX": "2027-01-01",
 "BAYRY": "2027-01-01",
 "BBIO": "2027-01-01",
 "BBNX": "2027-01-01",
@@ -30701,6 +30704,7 @@
 "VTVT": "2027-01-01",
 "VXRT": "2027-01-01",
 "VYGR": "2027-01-01",
+"WAT": "2027-01-01",
 "WGS": "2027-01-01",
 "WHWK": "2027-01-01",
 "WST": "2027-01-01",

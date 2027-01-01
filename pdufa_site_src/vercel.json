@@ -3545,6 +3545,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/concizumab-mtci",
+   "destination": "/drug/alhemo",
+   "permanent": true
+  },
+  {
    "source": "/drug/copper-histidinate",
    "destination": "/drug/zycubo",
    "permanent": true
@@ -3557,6 +3562,11 @@
   {
    "source": "/drug/daratumumab-and-hyaluronidase-fihj",
    "destination": "/drug/darzalex-faspro",
+   "permanent": true
+  },
+  {
+   "source": "/drug/darolutamide",
+   "destination": "/drug/nubeqa",
    "permanent": true
   },
   {
@@ -3647,6 +3657,11 @@
   {
    "source": "/drug/dolutegravir-sodium",
    "destination": "/drug/tivicay-pd",
+   "permanent": true
+  },
+  {
+   "source": "/drug/donanemab-azbt",
+   "destination": "/drug/kisunla",
    "permanent": true
   },
   {
@@ -3760,6 +3775,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/evinacumab-dgnb",
+   "destination": "/drug/evkeeza",
+   "permanent": true
+  },
+  {
    "source": "/drug/evolocumab",
    "destination": "/drug/repatha",
    "permanent": true
@@ -3810,6 +3830,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/furosemide-injection",
+   "destination": "/drug/furoscix",
+   "permanent": true
+  },
+  {
    "source": "/drug/gadoquatrane",
    "destination": "/drug/ambelvist",
    "permanent": true
@@ -3842,6 +3867,11 @@
   {
    "source": "/drug/glofitamab-gxbm",
    "destination": "/drug/columvi",
+   "permanent": true
+  },
+  {
+   "source": "/drug/golimumab",
+   "destination": "/drug/simponi",
    "permanent": true
   },
   {
@@ -3935,6 +3965,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/insulin-aspart-szjj",
+   "destination": "/drug/merilog",
+   "permanent": true
+  },
+  {
    "source": "/drug/insulin-efsitora-alfa-gobe",
    "destination": "/drug/onswik",
    "permanent": true
@@ -4012,6 +4047,11 @@
   {
    "source": "/drug/kyv-101-kysa-1",
    "destination": "/drug/kyv-101",
+   "permanent": true
+  },
+  {
+   "source": "/drug/larotrectinib",
+   "destination": "/drug/vitrakvi",
    "permanent": true
   },
   {
@@ -4747,6 +4787,11 @@
   {
    "source": "/drug/tau-lowering",
    "destination": "/drug/vy1706",
+   "permanent": true
+  },
+  {
+   "source": "/drug/tebentafusp",
+   "destination": "/drug/kimmtrak",
    "permanent": true
   },
   {
