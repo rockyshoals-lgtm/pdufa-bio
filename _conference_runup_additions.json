@@ -2,11 +2,11 @@
 "about": "Conference run-up rows after the published study, from companies' own releases. Not in the published study; folded in only after a red team. See extend_conference_runup.py.",
 "built": "2027-01-01",
 "fails": {
-"A": 1,
-"AAPG": 1,
-"AARD": 1,
-"AATD": 1,
-"ABBV": 1
+"A": 2,
+"AAPG": 2,
+"AARD": 2,
+"AATD": 2,
+"ABBV": 2
 },
 "held": {},
 "meetings": [
