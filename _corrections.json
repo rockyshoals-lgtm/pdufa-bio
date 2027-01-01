@@ -4235,6 +4235,13 @@
    "was": "The run-up study counted Fresenius's October 29, 2025 FDA decision on Conexxence and Bomyntra (FSNUY) with an 11.0% rise on the day, using US prices of $16.30 and $18.09.",
    "now": "The event is out of the study. Those prices were wrong: Fresenius's shares reached their 2025 high of 50.56 euros that day, and four US shares make one, so a US share was worth about $15 at most.",
    "source": "https://report.fresenius.com/2025/annual-report/to-our-shareholders/fresenius-share.html"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/readouts",
+   "was": "Incyte's povorcitinib asthma Phase 2 proof-of-concept readout (guided for year-end 2026) was shown as reported, linked to Incyte's December 3, 2026 release.",
+   "now": "That release reports the Phase 3 prurigo nodularis trials, not the asthma trial, so the link is removed and the row no longer says the asthma results are out. The automatic matcher that made the link now also checks the disease for readouts the company guided.",
+   "source": "https://www.businesswire.com/news/home/20261203753483/en/Incyte-Announces-Positive-Topline-Results-from-Phase-3-Povorcitinib-Trials-in-Prurigo-Nodularis/"
   }
  ],
  "legacy": [

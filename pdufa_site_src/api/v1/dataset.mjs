@@ -39593,7 +39593,11 @@ export default [
     "state": "no_topline",
     "checked": "2027-01-01",
     "searched": "Incyte press releases Nov 4 to Dec 24, 2026 and SEC 8-K full-text search for povorcitinib with asthma, 2026-08-17 through 2026-12-31 (one hit, the Oct 29 release that gave the guidance); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"povorcitinib\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
-   }
+   },
+   "resolution_not": [
+    "https://www.businesswire.com/news/home/20261203753483/en/Incyte-Announces-Positive-Topline-Results-from-Phase-3-Povorcitinib-Trials-in-Prurigo-Nodularis/"
+   ],
+   "resolution_not_note": "2027-01-01: Incyte's Dec 3, 2026 release reports the prurigo nodularis Phase 3 trials (STOP-PN1/PN2), not this asthma Phase 2 proof-of-concept trial; the resolver had matched it on the drug name alone."
   }
  },
  {

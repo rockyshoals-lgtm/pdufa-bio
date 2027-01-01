@@ -272,6 +272,19 @@ def _guided_headline_ok(row, title):
     return bool(ind & head) or any((w, n) in named or (not n and any(x[0] == w for x in named)) for w, n in whole)
 
 
+def match_passed_window(row, prs, toks, start, multi):
+    """2027-01-01: the passed-window pass gave a company-guided row (no registry record) no disease check at all:
+    disease_words() reads only a registry title, so any results headline that named the drug matched. At the year turn
+    Incyte's Dec 3, 2026 prurigo nodularis Phase 3 topline resolved its povorcitinib ASTHMA Phase 2 proof-of-concept
+    row. A guided row now takes the early pass's rules: its indication and trial stand in for the registry title
+    (_as_trial), and the headline must name its disease or its whole trial (_guided_headline_ok)."""
+    blk = (row.get("_d") or {}).get("nct_id")
+    if isinstance(blk, dict) and blk.get("title"):
+        return match_release(row, prs, toks, start, multi)
+    prs = [p for p in prs if _guided_headline_ok(row, p[0])]
+    return match_release(_as_trial(row), prs, toks, start, multi)
+
+
 def early_leads(rows, key, cache, fetch=None, today=None):
     """2026-11-27: the pass above only looks for a sponsor release once a registry window has PASSED. Humacyte
     reported V012's primary endpoint at a prespecified interim on Jun 10, 2026 and MediciNova reported MN-001's
@@ -397,7 +410,7 @@ def main():
         y, m = int(ym[:4]), int(ym[5:7])
         start = (dt.date(y, m, 1) - dt.timedelta(days=45)).isoformat()
         multi = len([x for x in by_tk[r["t"]] if drug_tokens(x)[:1] == toks[:1]]) > 1
-        hit = match_release(r, prs, toks, start, multi)
+        hit = match_passed_window(r, prs, toks, start, multi)
         if hit:
             d["resolution"] = {"state": "sponsor_release", "date": hit[1], "headline": hit[0][:200], "url": hit[2],
                                "checked": TODAY.isoformat(),
