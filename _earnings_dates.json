@@ -1,5 +1,5 @@
 {
-"fetched": "2027-01-01T11:09:28Z",
+"fetched": "2027-01-01T13:10:00Z",
 "from": "2024-01-01",
 "parser_version": 9,
 "tickers": {
@@ -39985,6 +39985,13 @@
 "url": "https://www.businesswire.com/news/home/20260430180575/en/Organon-Reports-Results-for-the-First-Quarter-Ended-March-31-2026/"
 }
 ],
+"tracked": true
+},
+"OKYO": {
+"backfilled": "2027-01-01",
+"name": "OKYO Pharma Ltd",
+"read": "2027-01-01",
+"releases": [],
 "tracked": true
 },
 "OLMA": {
