@@ -295,7 +295,8 @@ def head_bits(c, pres, today=None):
           "eventStatus": "https://schema.org/EventScheduled",
           "url": f"https://www.pdufa.bio/conference/{BC.conf_slug(code)}"}
     if c.get("city"):
-        ev["location"] = {"@type": "Place", "name": c["city"]}
+        ev["location"] = BC.event_location(c)
+    ev["description"] = BC.event_description(c)
     if c.get("source"):
         ev["sameAs"] = c["source"]
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [

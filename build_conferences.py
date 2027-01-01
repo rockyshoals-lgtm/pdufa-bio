@@ -59,6 +59,36 @@ def name_year(c):
     return name if (not year or re.search(r"\b" + re.escape(year) + r"\b", name)) else f"{name} {year}"
 
 
+# 2027-01-01 (Search Console, rich results report on /conference/WORLD and /conference/ASCO-GU): the Event had no
+# description and no address. Both come from what conferences.json already holds from the organiser (dates, city, venue)
+# and the focus line the page prints. Organizer is left out: we hold no sourced organiser name, and the organisers'
+# own pages often don't state one. offers, performer and image are left out too: nothing we hold.
+ISO_COUNTRY = {"UK": "GB"}   # addressCountry takes ISO 3166-1 codes; the other countries in the file already are
+
+
+def event_location(c):
+    """The Event's Place: the venue where the organiser names one, else the city, with a PostalAddress of the city."""
+    city = str(c.get("city") or "").strip()
+    place, _, country = (x.strip() for x in city.rpartition(","))
+    loc = {"@type": "Place", "name": c.get("venue") or city}
+    if place and re.fullmatch(r"[A-Z]{2}", country):
+        loc["address"] = {"@type": "PostalAddress", "addressLocality": place,
+                          "addressCountry": ISO_COUNTRY.get(country, country)}
+    return loc
+
+
+def event_description(c):
+    """One sentence of held facts: the meeting, its dates, where, and its field."""
+    where = f" in {c['city']}" if c.get("city") else ""
+    at = f" at {c['venue']}" if c.get("venue") else ""
+    a, b = dt.date.fromisoformat(c["start"]), dt.date.fromisoformat(c["end"])
+    first = f"{a:%B} {a.day}"
+    days = (f"is on {first}, {a.year}" if a == b else
+            f"runs {first} to {b.day}, {b.year}" if (a.year, a.month) == (b.year, b.month) else
+            f"runs {first} to {b:%B} {b.day}, {b.year}")
+    return f"{name_year(c)} {days}{where}{at}." + (f" Field: {c['focus']}." if c.get("focus") else "")
+
+
 def _hub_exists(tk):
     return bool(tk) and os.path.exists(os.path.join(SITE, "ticker", str(tk),
                                                     "index.html"))
@@ -360,8 +390,7 @@ def render(data, by_code, today):
                         "eventStatus": "https://schema.org/EventScheduled",
                         "eventAttendanceMode":
                             "https://schema.org/OfflineEventAttendanceMode",
-                        "location": {"@type": "Place", "name": c["city"],
-                                     "address": c["city"]},
+                        "location": event_location(c), "description": event_description(c),
                         "url": c["source"]}}
               for i, c in enumerate(confs)]}
 
