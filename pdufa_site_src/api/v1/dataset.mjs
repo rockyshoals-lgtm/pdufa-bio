@@ -15245,7 +15245,8 @@ export default [
    "app_type_quote": "supplemental New Drug Application (sNDA) for VOXZOGO ... (vosoritide) for full approval in children with achondroplasia",
    "evidence_source_url": "https://www.prnewswire.com/news-releases/us-food-and-drug-administration-accepts-biomarins-supplemental-new-drug-application-for-full-approval-of-voxzogo-vosoritide-for-children-with-achondroplasia-302823072.html",
    "market_cap_as_of": "2026-12-30",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "red_team": "2027-01-01: source re-opened by an independent red-team pass (a prior pass had listed this date as unsourced). BioMarin 8-K exhibit 99.1, November 2, 2026: \u201cBioMarin's application for full approval of VOXZOGO in children with achondroplasia is under review by the FDA, with a PDUFA target action date of February 28, 2027.\u201d No later filing changes it (EDGAR full text)."
   }
  },
  {
@@ -15442,7 +15443,8 @@ export default [
    "indication_quote": "in adult patients with myelofibrosis-associated anemia receiving red blood cell transfusions",
    "verified_at": "2026-12-06",
    "market_cap_as_of": "2026-12-30",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "red_team": "2027-01-01: source re-opened by an independent red-team pass (a prior pass had listed this date as unsourced). Bristol Myers Squibb 8-K exhibit 99.1, July 30, 2026: \u201cThe FDA granted a Prescription Drug User Fee Act (PDUFA) date of March 11, 2027.\u201d No later filing changes it (EDGAR full text)."
   }
  },
  {
@@ -16323,7 +16325,8 @@ export default [
    "indication_quote": "for the treatment of certain adults with HIV-1 infection who had not previously received antiretroviral treatment ... FDA also accepted an sNDA to include 96-week data for IDVYNSO in certain virologically suppressed adults",
    "verified_at": "2026-12-06",
    "market_cap_as_of": "2026-12-30",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "red_team": "2027-01-01: source re-opened by an independent red-team pass (a prior pass had listed this date as unsourced). Merck 8-K exhibit 99.1, Oct. 29, 2026: \u201cU.S. FDA set a PDUFA date for both sNDAs of April 22, 2027.\u201d No later filing changes it (EDGAR full text)."
   }
  },
  {
@@ -16720,7 +16723,8 @@ export default [
    "indication_quote": "VOXZOGO \u00ae for the Treatment of Hypochondroplasia (HCH)",
    "verified_at": "2026-12-06",
    "market_cap_as_of": "2026-12-30",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "red_team": "2027-01-01: source re-opened by an independent red-team pass (a prior pass had listed this date as unsourced). BioMarin 8-K exhibit 99.1, November 2, 2026: \u201cthe U.S. Food and Drug Administration (FDA) has set a PDUFA target action date of May 30, 2027 for its supplemental NDA to expand the use of VOXZOGO for the treatment of HCH\u201d. No later filing changes it (EDGAR full text)."
   }
  },
  {
@@ -55807,7 +55811,9 @@ export default [
      "note": "created 2026-12-24 from the sponsor's own statement (press release 2026-10-22): month only"
     }
    ],
-   "runup_summary": null
+   "runup_summary": null,
+   "red_team": "2027-01-01: source re-opened by an independent red-team pass (a prior pass had listed this date as unsourced). argenx 6-K exhibit 99.1 filed 2026-10-22 (Q3 2026 results) reads: \u201csBLA for VYVGART and VYVGART Hytrulo in pediatric gMG accepted for priority review by the FDA, with a PDUFA target action date in February 2027\u201d. Month only, as shown. No later argenx SEC filing mentions PDUFA (EDGAR full text, Oct 23 to Dec 31, 2026).",
+   "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000034/a02earningspressreleaseq3.htm"
   }
  },
  {
@@ -58254,7 +58260,8 @@ export default [
    "runup_summary": null,
    "market_cap_usd": 11103624.0,
    "market_cap_as_of": "2026-12-30",
-   "runup_note": "No run-up yet: no daily price history for this ticker"
+   "runup_note": "No run-up yet: no daily price history for this ticker",
+   "red_team": "2027-01-01: source re-opened by an independent red-team pass (a prior pass had listed this date as unsourced). Biofrontera 8-K exhibit 99.1, December 30, 2026: \u201cThe Company\u2019s supplemental New Drug Application (sNDA) for mild-to-moderate actinic keratoses (AK) on the extremities, neck and trunk has a PDUFA target action date of August 5, 2027.\u201d"
   }
  },
  {
