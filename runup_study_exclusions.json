@@ -833,6 +833,13 @@
    "document": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf",
    "finding": "the page sat on the review's target date, a day the US market was closed; the decision is re-keyed to the first trading day after the announcement",
    "checked": "2026-12-23"
+  },
+  "ANIP-2026-04-08": {
+   "reason": "not a PDUFA decision: a generic drug (ANDA) action, reviewed with no PDUFA goal date",
+   "cited_source": "https://investor.anipharmaceuticals.com/node/18796/pdf",
+   "document": "ANI Pharmaceuticals release, April 8, 2026",
+   "finding": "The release says the FDA gave final approval to its Abbreviated New Drug Application (ANDA) for isosorbide mononitrate tablets, the generic version of Monoket. The decision page does not name the application.",
+   "checked": "2027-01-01"
   }
  }
 }

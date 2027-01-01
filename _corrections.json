@@ -3913,6 +3913,20 @@
    "was": "The calendar's \"Drug pages for the 128 drugs listed here\" list linked four drugs twice, once by code name and once by brand name: Anito-cel and ZENDDMYA, MR-107A-02 and KLADGLO, BBP-418 and Welgemda, DTX401 and GENGLYCOS.",
    "now": "Each of the four is linked once, by the page that lists the same FDA decision, and the count reads 124 drugs.",
    "source": "https://www.pdufa.bio/fda-decision/GILD-2026-12-21; https://www.pdufa.bio/fda-decision/VTRS-2026-12-22; https://www.pdufa.bio/fda-decision/BBIO-2026-11-23; https://www.pdufa.bio/fda-decision/RARE-2026-08-19"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/runup-by-year",
+   "was": "The run-up study's method note said generic-drug and device actions are left out, but the rule had only been applied to 2020 to 2024. Fifteen generic approvals (eight Amneal, three Amphastar, two ANI, one Teva, one PharmaTher) and two device approvals (Novocure's Optune Pax, AbbVie's Skinvive) from 2025 and 2026 were still counted.",
+   "now": "All 17 are out of the study and its figures are recomputed; each keeps its own decision page. The note now also says that biosimilars are counted in every year.",
+   "source": "https://www.pdufa.bio/runup-by-year"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/runup-by-year",
+   "was": "The study's list of decisions without their own page gave one date for each, the day the news came out, and did not show the FDA's own action date. Keytruda's October 22, 2026 entry, for example, did not say that the FDA had acted on October 16.",
+   "now": "The list shows both dates. Keytruda stays under October 22, the day the approval was reported, because the study measures the shares from the day the news is public.",
+   "source": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph"
   }
  ],
  "legacy": [
