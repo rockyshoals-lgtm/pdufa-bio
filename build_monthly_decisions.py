@@ -287,9 +287,17 @@ def main():
     n_dec = len(ahead)
     remain = (f"{n_dates} FDA decision date{'s' if n_dates != 1 else ''}"
               + (f" (covering {n_dec} decisions)" if n_dec != n_dates else ""))
-    intro = (f"{remain} remain{'s' if n_dates == 1 else ''} on the {mon} calendar, and "
-             f"{len(dec)} {mon} decision{'s have' if len(dec) != 1 else ' has'} already "
-             f"been made. Every date below comes from a company filing or FDA notice "
+    # 2027-01-01: rows belong to the month of their GOAL date, so "23 December 2026 decisions have already been made" and
+    # "23 FDA decisions so far in December 2026" counted decisions the FDA made in September to November. The count is
+    # now of decisions due in the month, and says how many of them came before the month began.
+    early = sum(1 for r in dec if str(r.get("dcd") or "9999")[:10] < f"{y}-{m:02d}-01")
+    cnt = f"{len(dec)} decision{'s' if len(dec) != 1 else ''} on it {'have' if len(dec) != 1 else 'has'} already been made"
+    if early:
+        cnt += (", before the month began" if len(dec) == 1 else ", both before the month began" if early == len(dec) == 2
+                else ", all before the month began" if early == len(dec) else f", {early} of them before the month began")
+    made = cnt if dec else "no decision on it has been made yet"
+    intro = (f"{remain} remain{'s' if n_dates == 1 else ''} on the {mon} calendar, and {made}. "
+             f"Every date below comes from a company filing or FDA notice "
              f"and links its event record. The FDA publishes no forward calendar of "
              f"these dates. Rebuilt from the dataset and updated {_eastern_stamp()}.")
     # 2026-11-27 (run 577): late in a month nothing on this page changed from one day to the next, so its
@@ -351,7 +359,9 @@ def main():
             lines.append(f'<p id="fda-{day_}"><b>{MONTHS[dd.month]} {dd.day}, {dd.year}</b>: the FDA approved {its}.</p>')
         fda_html = ("<h2>What the FDA approved, by FDA action date (last 45 days)</h2>"
                     "<p class=\"note\">Dated by the FDA's own record (the approval letter, Drugs@FDA or the FDA's approval notice), not the "
-                    "company's announcement. Every letter: <a href=\"/fda-approval-letters\">FDA approval letters</a>.</p>"
+                    "company's announcement. These are approvals pdufa.bio tracks; "
+                    "<a href=\"/fda-approvals\">every FDA approval by date</a> is listed by month. "
+                    "Every letter: <a href=\"/fda-approval-letters\">FDA approval letters</a>.</p>"
                     + "".join(lines))
 
     title = f"What the FDA Decides in {mon}: PDUFA Dates in Plain Language | pdufa.bio"
@@ -360,17 +370,24 @@ def main():
     # now leads with the month's decisions when none remain, and names next month's dated decisions either way.
     nxt_s = (f"{len(up2)} more decision{'s are' if len(up2) != 1 else ' is'} dated for {nmon}" if up2 else "")
     if n_dates:
-        desc = (f"{remain} remain{'s' if n_dates == 1 else ''} in {mon}, with {len(dec)} already decided"
-                + (f"; {nxt_s}" if nxt_s else "") + ". Updated daily.")
+        first_up = ahead[0]
+        from drug_names import clean_drug_name as _cdn
+        nm = re.split(r"\s+-\s+|\s*\(|:\s", _cdn(first_up.get("name")))[0].strip()
+        fd = dt.date.fromisoformat(str(first_up["d"]))
+        desc = (f"{remain} remain{'s' if n_dates == 1 else ''} in {mon}"
+                + (f", next {nm} ({str(first_up.get('t')).upper()}) on {MONTHS[fd.month]} {fd.day}" if nm and len(nm) <= 40 else "")
+                + (f"; {len(dec)} on the month's calendar already decided" if dec else "")
+                + (f"; {len(up2)} dated for {nmon}" if up2 else "") + ". Updated daily.")
     else:
-        desc = (f"{len(dec)} FDA decision{'s' if len(dec) != 1 else ''} so far in {mon}, each dated and sourced. "
+        desc = (f"{len(dec)} FDA decision{'s' if len(dec) != 1 else ''} on the {mon} calendar {'have' if len(dec) != 1 else 'has'} been made"
+                + (f", {early} before the month began" if early else "") + ". "
                 + (f"None remain this month; {nxt_s}." if nxt_s else "None remain this month.") + " Updated daily.")
     if len(desc) > 158:
-        desc = desc[:158].rsplit(" ", 1)[0].rstrip(",;:") + "."
+        desc = desc[:158].rsplit(" ", 1)[0].rstrip(",;:. ") + "."
 
     qa = [(f"How many FDA decisions are scheduled for {mon}?",
            f"{len(ahead) + len(dec)} tracked PDUFA events fall in {mon}: {len(dec)} "
-           f"decided so far and {len(ahead)} still ahead, plus "
+           f"already decided{f' ({early} before the month began)' if early else ''} and {len(ahead)} still ahead, plus "
            f"{len(coarse)} expected without a company-disclosed day. The FDA does not "
            f"publish a forward calendar; every date here comes from a company filing "
            f"or FDA notice."),
@@ -389,7 +406,7 @@ def main():
         f'<div style="color:#9db3d4;font-size:14px;margin-top:6px">{ans}</div></div>'
         for q, ans in qa)
 
-    page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="https://www.pdufa.bio/fda-this-month"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#02060d"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="https://www.pdufa.bio/fda-this-month"><style>*{{box-sizing:border-box}}body{{margin:0;background:#02060d;color:#f2f6fc;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.6}}a{{color:#6fb6ff;text-decoration:none}}a:hover{{text-decoration:underline}}.wrap{{max-width:820px;margin:0 auto;padding:22px 18px 60px}}.top{{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #1a3358;padding-bottom:12px}}.brand{{font-size:19px;font-weight:800}}.brand b{{color:#e3ba5e}}.nav a{{color:#a7bcd9;font-size:13px;margin-left:14px}}h1{{font-size:27px;line-height:1.18;margin:10px 0 6px}}h2{{font-size:18px;color:#e3ba5e;margin:26px 0 8px}}.bc{{font-size:12px;color:#94a9c9;margin:16px 0 4px}}.bc a{{color:#94a9c9}}.sub{{color:#a7bcd9;font-size:15px}}p{{max-width:76ch}}.note{{font-size:12px;color:#94a9c9;line-height:1.6}}footer{{border-top:1px solid #1a3358;margin-top:34px;padding-top:16px;font-size:11.5px;color:#94a9c9;line-height:1.6}}footer b{{color:#a7bcd9}}</style><script type="application/ld+json">{jsonld}</script></head><body><div class="wrap"><div class="top"><a class="brand" href="/">pdufa<b>.bio</b></a><div class="nav"><a href="/calendar">Calendar</a><a href="/decisions">Decisions</a><a href="/readouts">Readouts</a><a href="/research">Research</a></div></div><div class="bc"><a href="/">Home</a> &rsaquo; What the FDA decides in {esc(mon)}</div><h1>What the FDA decides in {esc(mon)}</h1><div class="sub">{intro}</div><h2>Decided so far in {esc(mon)}</h2>{dec_html}<h2>Still ahead in {esc(mon)}</h2>{up_html}{coarse_html}{nxt_html}{fda_html}<h2>Questions</h2>{faq}<p class="note">Dates and outcomes only, each linked to its record; see <a href="/fda-approval-decisions-this-week">this week&#x27;s decisions</a>, the <a href="/calendar">full calendar</a> and <a href="/learn/what-is-a-pdufa-date">what a PDUFA date is</a>. Not a prediction about any pending application, and not investment advice.</p><footer><b>Not affiliated with or endorsed by the FDA.</b> pdufa.bio is an independent publication with no affiliation with, endorsement by, sponsorship by, or connection to the U.S. Food and Drug Administration. <b>Informational and educational purposes only. Not investment advice.</b> Verify every date and outcome against primary FDA, SEC or company filings.<br><br>&copy; {y} pdufa.bio. All rights reserved.</footer></div><script src="/cmdk.js" defer></script></body></html>"""
+    page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="https://www.pdufa.bio/fda-this-month"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#02060d"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="https://www.pdufa.bio/fda-this-month"><style>*{{box-sizing:border-box}}body{{margin:0;background:#02060d;color:#f2f6fc;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.6}}a{{color:#6fb6ff;text-decoration:none}}a:hover{{text-decoration:underline}}.wrap{{max-width:820px;margin:0 auto;padding:22px 18px 60px}}.top{{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #1a3358;padding-bottom:12px}}.brand{{font-size:19px;font-weight:800}}.brand b{{color:#e3ba5e}}.nav a{{color:#a7bcd9;font-size:13px;margin-left:14px}}h1{{font-size:27px;line-height:1.18;margin:10px 0 6px}}h2{{font-size:18px;color:#e3ba5e;margin:26px 0 8px}}.bc{{font-size:12px;color:#94a9c9;margin:16px 0 4px}}.bc a{{color:#94a9c9}}.sub{{color:#a7bcd9;font-size:15px}}p{{max-width:76ch}}.note{{font-size:12px;color:#94a9c9;line-height:1.6}}footer{{border-top:1px solid #1a3358;margin-top:34px;padding-top:16px;font-size:11.5px;color:#94a9c9;line-height:1.6}}footer b{{color:#a7bcd9}}</style><script type="application/ld+json">{jsonld}</script></head><body><div class="wrap"><div class="top"><a class="brand" href="/">pdufa<b>.bio</b></a><div class="nav"><a href="/calendar">Calendar</a><a href="/decisions">Decisions</a><a href="/readouts">Readouts</a><a href="/research">Research</a></div></div><div class="bc"><a href="/">Home</a> &rsaquo; What the FDA decides in {esc(mon)}</div><h1>What the FDA decides in {esc(mon)}</h1><div class="sub">{intro}</div><h2>Already decided on the {esc(mon)} calendar</h2>{dec_html}<h2>Still ahead in {esc(mon)}</h2>{up_html}{coarse_html}{nxt_html}{fda_html}<h2>Questions</h2>{faq}<p class="note">Dates and outcomes only, each linked to its record; see <a href="/fda-approval-decisions-this-week">this week&#x27;s decisions</a>, the <a href="/calendar">full calendar</a> and <a href="/learn/what-is-a-pdufa-date">what a PDUFA date is</a>. Not a prediction about any pending application, and not investment advice.</p><footer><b>Not affiliated with or endorsed by the FDA.</b> pdufa.bio is an independent publication with no affiliation with, endorsement by, sponsorship by, or connection to the U.S. Food and Drug Administration. <b>Informational and educational purposes only. Not investment advice.</b> Verify every date and outcome against primary FDA, SEC or company filings.<br><br>&copy; {y} pdufa.bio. All rights reserved.</footer></div><script src="/cmdk.js" defer></script></body></html>"""
 
     os.makedirs(OUT, exist_ok=True)
     io.open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page)

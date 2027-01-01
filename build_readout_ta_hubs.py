@@ -59,13 +59,13 @@ HUBS = [
         "ta": {"oncology"},
         # 2026-10-18 (audit order 6): the grounding query is "major upcoming Phase 3 oncology trial readouts next
         # 12 months key companies"; the page says "oncology trial readouts, next 12 months" with the count and
-        # the next five dated rows. It does NOT say "Phase 3" in the title: the rows carry no trial phase, so a
-        # Phase 3 claim would be unbacked for 69 of 70 rows (phase is a backfill item).
+        # the next five dated rows. 2027-01-01: the title gives the Phase 3 count, which is only the rows whose own name
+        # or registered title says Phase 3 (phase3_html lists each one).
         "h1": "Upcoming oncology trial readouts, next 12 months",
         "word": "oncology",
-        "title": "Oncology Trial Readouts, Next 12 Months: {n12} Dated | pdufa.bio",
-        "desc": ("Upcoming oncology clinical-trial readouts over the next 12 months: {n12} dated, each with company, "
-                 "drug, indication and the registered trial. Dates are company guidance or registry estimates."),
+        "title": "Oncology Trial Readouts, Next 12 Months: {n12} Dated, {n_p3} in Phase 3",
+        "desc": ("Upcoming oncology trial readouts, next 12 months: {n12} dated, {n_p3} in Phase 3 trials at {n_p3co} "
+                 "companies, each with drug, date window and source."),
     },
     {
         "slug": "rare-disease",
@@ -73,9 +73,8 @@ HUBS = [
         "h1": "Upcoming rare disease clinical trial readouts",
         "word": "rare disease",
         "title": "Upcoming Rare Disease Clinical Trial Readouts ({year}) | pdufa.bio",
-        "desc": ("Upcoming rare-disease clinical-trial readouts: company, drug, indication and "
-                 "the registered trial for each. Dates are estimated primary-completion windows "
-                 "or company guidance, shown at the precision the source gave."),
+        "desc": ("Upcoming rare disease clinical trial readouts: {n12} dated in the next 12 months, each with company, "
+                 "drug, indication and source."),
     },
 ]
 
@@ -85,6 +84,61 @@ from held_rows import held as _held  # noqa: E402  2026-12-24: a held row is not
 
 def esc(s):
     return html.escape(str(s or ""), quote=True)
+
+
+PHASE3 = re.compile(r"\bphase\s*(?:3|III|2b?\s*/\s*3|II\s*/\s*III)\b", re.I)
+
+
+def phase3(r):
+    """True when the row's own name or the trial's registered title says Phase 3 (or 2/3). Never inferred: a row that
+    names no phase is not counted either way (2027-01-01, see phase3_html)."""
+    nct = (r.get("_d") or {}).get("nct_id")
+    return bool(PHASE3.search(" ".join([str(r.get("name") or ""), str((nct or {}).get("title") or "")
+                                        if isinstance(nct, dict) else ""])))
+
+
+def whole(name, room=90):
+    """A readout's name cut only at a word and never inside a bracket; the next-five line used to stop at 48 characters
+    ("GOBLET (Phase 1/2) Coh")."""
+    nm = re.sub(r"\s+", " ", str(name or "")).strip()
+    cut = nm.endswith("\u2026") or len(nm) > room
+    if len(nm) > room:
+        nm = nm[:room].rsplit(" ", 1)[0]
+    nm = nm.rstrip("\u2026 ,;:-")
+    for a, b in (("(", ")"), ("[", "]")):
+        if nm.count(a) > nm.count(b):
+            nm = nm[:nm.rfind(a)].rstrip(" ,;:-")
+    while cut and re.search(r"\s(?:of|for|with|from|the|and|at|in|to|a|potential|initial|phase|\+|\d+)$", nm, re.I):
+        nm = nm.rsplit(" ", 1)[0].rstrip(" ,;:-")
+    return nm
+
+
+def phase3_html(rows12, word):
+    """The Phase 3 readouts of the next 12 months, by company. 2027-01-01 (search thread): this site holds 39.3%
+    of the citations in Bing's AI answers to "major upcoming Phase 3 oncology trial readouts next 12 months key
+    companies" (three months to Dec 30, 2026), and the page answered that it could not filter by phase. The rows'
+    own names and registered titles say it. Every such row is listed, in company order; no company is ranked."""
+    rows = [r for r in rows12 if phase3(r)]
+    if len(rows) < 5:
+        return "", 0, 0
+    by = {}
+    for r in rows:
+        by.setdefault(str(r.get("t")), []).append(r)
+    from build_month_pdufa_faq import company_name
+    lis = []
+    for t in sorted(by, key=lambda t: (company_name(by[t][0].get("company")) or t).lower()):
+        co = company_name(by[t][0].get("company")) or t
+        its = []
+        for r in by[t]:
+            href, label = source_for(r)
+            nm = esc(whole(r.get("name")))
+            its.append((f'<a href="{esc(href)}" rel="nofollow noopener">{nm}</a>' if href else nm)
+                       + f" ({esc(window_label(r))}{', est.' if r.get('st') == 'Estimated' else ''})")
+        lis.append(f'<li><b>{esc(co)} ({esc(t)}):</b> ' + "; ".join(its) + "</li>")
+    return (f'<h2>Phase 3 {esc(word)} readouts, next 12 months, by company</h2>'
+            f'<div class="sub">{len(rows)} readouts at {len(by)} companies, in alphabetical order. A row is here when the '
+            f'company or the registered trial title calls the trial Phase 3 or Phase 2/3; some others on this page '
+            f'name no phase.</div><ul style="line-height:1.7">' + "".join(lis) + "</ul>"), len(rows), len(by)
 
 
 def load():
@@ -159,7 +213,8 @@ def main():
         sel12 = [r for r in sel if str(r.get("d") or "")[:10] <= horizon]
         n12 = len(sel12)
         next5 = [r for r in sel12 if str(r.get("dp") or "") in ("day", "month", "quarter")][:5]
-        next5_txt = "; ".join(f"{esc(str(r.get('t')))} {esc(str(r.get('name') or '')[:48])} ({esc(window_label(r))})" for r in next5)
+        next5_txt = "; ".join(f"{esc(str(r.get('t')))} {esc(whole(r.get('name')))} ({esc(window_label(r))})" for r in next5)
+        p3_html, n_p3, n_p3co = phase3_html(sel12, hub["word"])
         body_rows = []
         for r in sel:
             href, label = source_for(r)
@@ -198,7 +253,10 @@ def main():
             f'guessing a therapeutic area from a drug name, which is how this site once '
             f'published a discontinued 2017 compound as an upcoming event.</div>')
 
-        faq = [
+        faq = ([(f"Which companies have Phase 3 {hub['word']} readouts in the next 12 months?",
+                 f"{n_p3} readouts from Phase 3 trials are listed at {n_p3co} companies: "
+                 + re.sub(r"<[^>]+>", "", ", ".join(html.unescape(x) for x in re.findall(r"<li><b>(.*?):</b>", p3_html)))
+                 + ". Listed alphabetically, from company guidance and ClinicalTrials.gov; not a ranking.")] if n_p3 else []) + [
             (f"How many {hub['word']} readouts are expected?",
              f"This page lists {n} upcoming {hub['word']} clinical-trial readouts"
              + (f", covering {span}" if span else "")
@@ -228,10 +286,11 @@ def main():
             f'{"s" if n != 1 else ""}'
             + (f", {esc(span)}" if span else "")
             + f"; {n12} of them fall in the next 12 months"
+            + (f", {n_p3} of those in Phase 3 trials at {n_p3co} companies" if n_p3 else "")
             + (f". Next dated: {next5_txt}" if next5_txt else "")
             + f". Each row links its own trial record or company release. Dates shown at the "
-              f"precision the source gave. Trial phase is not yet a field on these rows, so this page does not "
-              f"filter by Phase 3.</div>"
+              f"precision the source gave.</div>"
+            + p3_html + (f'<h2>Every upcoming {esc(hub["word"])} readout, by date</h2>' if p3_html else "") +
             f'<div class="grid" style="margin-top:12px">{"".join(body_rows)}</div>'
             + counted
             + f'<p class="sub" style="margin-top:16px">See also '
@@ -245,7 +304,8 @@ def main():
             + FOOTER)
 
         url = f"https://www.pdufa.bio/readouts/{hub['slug']}"
-        doc = shell(hub["title"].format(year=year, n12=n12), hub["desc"].format(year=year, n12=n12), url, body, faq_jsonld(faq))
+        doc = shell(hub["title"].format(year=year, n12=n12, n_p3=n_p3),
+                    hub["desc"].format(year=year, n12=n12, n_p3=n_p3, n_p3co=n_p3co), url, body, faq_jsonld(faq))
 
         out = os.path.join(SITE, "readouts", hub["slug"], "index.html")
         print(f"  /readouts/{hub['slug']:<14} n={n:<3} guided={n_guided} est={n_est} "
