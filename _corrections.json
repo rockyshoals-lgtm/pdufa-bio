@@ -3969,6 +3969,48 @@
    "was": "The page's short description for search results ended mid-sentence: \"Newest first, every.\"",
    "now": "It ends on a whole sentence.",
    "source": "pdufa.bio change history"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/drug/gedatolisib",
+   "was": "The page said Revtorpyk (gedatolisib) was FDA-approved for HR+/HER2- advanced breast cancer on Dec 10, 2026. That was the day of a VIKTORIA-1 safety poster at SABCS, not an FDA action.",
+   "now": "It gives the approval day from Drugs@FDA: July 14, 2026, the only action listed for NDA 219908. The page builder now dates an approved use only from its FDA decision.",
+   "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219908"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/pdufa/GSK-jideytro",
+   "was": "The application line said Jideytro (zidesamtinib) was filed for locally advanced or metastatic ROS1-positive NSCLC, \"all adults\", without saying what is new.",
+   "now": "It says the supplement seeks all adult patients, expanding the use from patients who received a prior ROS1 TKI, in GSK's words. The July 23, 2027 goal date is unchanged; GSK's filing states it.",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001131399/000165495426010189/a0741f.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/pdufa/MRK-keytruda-dmmr-endometrial",
+   "was": "The application line said the two supplements were filed for dMMR advanced or recurrent endometrial cancer as monotherapy, without the population that is new.",
+   "now": "It names it in Merck's words: patients who have not previously received systemic chemotherapy (or had a recurrence after prior adjuvant therapy), as a chemotherapy-free frontline treatment.",
+   "source": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/pdufa/REGN-libtayo-dosing",
+   "was": "The application line said only \"Alternative dosing regimen for Libtayo\".",
+   "now": "It names the regimen in the companies' words: 700 mg every six weeks after the first 12 weeks at 350 mg every three weeks. The March 2027 month is unchanged.",
+   "source": "https://www.globenewswire.com/news-release/2026/11/17/3404448/0/en/libtayo-cemiplimab-approved-in-the-european-union-eu-for-extended-dosing-and-faster-infusion-times-across-skin-lung-and-cervical-cancer-indications.html"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/pdufa/GILD-yeztugo",
+   "was": "The application line said HIV pre-exposure prophylaxis, once-weekly oral tablets, without saying how that differs from the approved Yeztugo.",
+   "now": "It says the supplement is for a once-weekly oral formulation (300 mg tablet) and that the approved Yeztugo regimen is a twice-yearly injection, in Gilead's words.",
+   "source": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-gileads-application-for-investigational-once-weekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-prevention"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/pdufa/INSM-arikayce",
+   "was": "The application line said MAC lung disease as part of a combination regimen, which is also the approved use, without saying what is new.",
+   "now": "It says the supplement would expand use beyond refractory MAC lung disease to eligible patients, including newly diagnosed ones, in Insmed's words.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126041097/ef20084500_ex99-1.htm"
   }
  ],
  "legacy": [
