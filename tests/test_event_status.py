@@ -37,7 +37,7 @@ def rules():
     if "February 28, 2027" not in t or ".." in t or "already approved" in t or "FDA approval" in t or "decision on record" in t:
         f.append(f"NDA day row: {t}")
     t = " ".join(v for _, v in S.lines(dict(rec, application_type="sBLA", date="", date_precision="quarter", window="Q1 2027"))[1])
-    if "the FDA has already approved this product" not in t or "not a day" not in t or "Q1 2027" not in t:
+    if "The supplement is to a product the FDA has already approved" not in t or "not a day" not in t or "Q1 2027" not in t:
         f.append(f"sBLA window row: {t}")
     for k, v in (("status", "Awaiting decision (goal date passed)"), ("status", "Under review"), ("filed_for", ""),
                  ("application_type", "ANDA"), ("company", "")):
@@ -69,6 +69,13 @@ def main():
         x = rows[f][0]
         if w and x["date_precision"] == "day" and G.long_day(G.dt.date.fromisoformat(x["date"])) not in w:
             fails.append(f"{f}: the block does not give the row's day")
+    # Red team 2027-01-01: a drug page answers "Has X been approved?" from the open review only for a supplement.
+    for f in glob.glob(os.path.join(S.SITE, "drug", "*", "index.html")):
+        d = io.open(f, encoding="utf-8", errors="replace").read()
+        for m in re.finditer(r'been approved by the FDA\?(?:</h3>\s*<p[^>]*>|","acceptedAnswer":\{"@type":"Answer","text":")([^<"]*)', d):
+            if "review now open" in m.group(1) and not re.search(r"a supplement \(s(?:NDA|BLA)\)", m.group(1)):
+                fails.append(f"/drug/{os.path.basename(os.path.dirname(f))}: answers the approval question from an open "
+                             f"review that is not a supplement")
     if fails:
         print(f"FAIL: {len(fails)} event status failure(s):")
         for x in fails[:30]:

@@ -78,8 +78,11 @@ def lines(x):
         ]
     return f"{drug}: PDUFA date and FDA approval status", [
         ("PDUFA date", goal),
-        ("FDA approval", "the FDA has already approved this product, for the uses and forms on its current label. "
-                         "pdufa.bio has no FDA decision on record in the review now open, which asks to change that label."),
+        # Second red team 2027-01-01: not "this product", which read as covering the heading's new form or
+        # combination ("Yeztugo (lenacapavir) once-weekly oral", "XPOVIO (selinexor) + ruxolitinib").
+        ("FDA approval", "pdufa.bio has no FDA decision on record for what this supplement asks for (see Filed for). "
+                         "The supplement is to a product the FDA has already approved; that approval covers only what "
+                         "the product's current label says, and anything new in Filed for is what this review decides."),
         ("Application", f"{at}, a supplement, which asks the FDA to change the label of a product it has already approved. "
                         f"Company: {co}. Filed for: {ff}."),
     ]
