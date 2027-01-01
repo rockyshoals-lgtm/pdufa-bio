@@ -560,6 +560,23 @@
   "status": "measured",
   "tier": "Large (>$10B)"
  },
+ "ABBV|2025-11-05": {
+  "accession": "0001551152-25-000049",
+  "cik": 1551152,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-11-04",
+  "eve_price": 215.89,
+  "form": "10-Q",
+  "mcap": 381560668202,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 1767384632,
+  "shares_asof": "2025-10-27",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
  "ABBV|2025-11-18": {
   "accession": "0001551152-25-000049",
   "cik": 1551152,
@@ -672,6 +689,23 @@
   "eve_price": 264.34,
   "form": "10-Q",
   "mcap": 467119783117,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
+  "reason": "",
+  "shares": 1767117285,
+  "shares_asof": "2026-07-27",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
+ "ABBV|2026-10-23": {
+  "accession": "0001551152-26-000026",
+  "cik": 1551152,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2026-10-22",
+  "eve_price": 285.19,
+  "form": "10-Q",
+  "mcap": 503964178509,
   "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
   "reason": "",
   "shares": 1767117285,
@@ -1838,6 +1872,23 @@
   "reason": "",
   "shares": 45370171,
   "shares_asof": "2026-02-20",
+  "status": "measured",
+  "tier": "Small ($300M-$2B)"
+ },
+ "AMPH|2026-06-16": {
+  "accession": "0001297184-26-000033",
+  "cik": 1297184,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2026-06-15",
+  "eve_price": 19.71,
+  "form": "10-Q",
+  "mcap": 869071433,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
+  "reason": "",
+  "shares": 44092919,
+  "shares_asof": "2026-05-01",
   "status": "measured",
   "tier": "Small ($300M-$2B)"
  },
@@ -3732,6 +3783,21 @@
   "status": "unmeasured",
   "tier": null
  },
+ "AZN|2026-05-14": {
+  "accession": null,
+  "cik": 901832,
+  "classes": null,
+  "eve_date": "2026-05-13",
+  "eve_price": 187.72,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
  "AZN|2026-05-15": {
   "accession": null,
   "cik": 901832,
@@ -3858,6 +3924,62 @@
   "classes": null,
   "eve_date": "2026-11-13",
   "eve_price": 184.45,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "BAYRY|2025-04-10": {
+  "accession": null,
+  "classes": null,
+  "eve_date": "2025-04-09",
+  "eve_price": 5.73,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "BAYRY|2025-05-19": {
+  "accession": null,
+  "classes": null,
+  "eve_date": "2025-05-16",
+  "eve_price": 6.37,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "BAYRY|2025-06-03": {
+  "accession": null,
+  "classes": null,
+  "eve_date": "2025-06-02",
+  "eve_price": 7.24,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "BAYRY|2025-07-14": {
+  "accession": null,
+  "classes": null,
+  "eve_date": "2025-07-11",
+  "eve_price": 7.98,
   "form": null,
   "mcap": null,
   "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
@@ -5054,6 +5176,40 @@
   "status": "measured",
   "tier": "Large (>$10B)"
  },
+ "BMY|2025-04-17": {
+  "accession": "0000014272-25-000039",
+  "cik": 14272,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-04-16",
+  "eve_price": 49.36,
+  "form": "10-K",
+  "mcap": 100166841455,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 2029312023,
+  "shares_asof": "2025-02-06",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
+ "BMY|2025-06-26": {
+  "accession": "0000014272-25-000091",
+  "cik": 14272,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-06-25",
+  "eve_price": 46.68,
+  "form": "10-Q",
+  "mcap": 94997572211,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 2035080810,
+  "shares_asof": "2025-04-17",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
  "BMY|2025-12-04": {
   "accession": "0000014272-25-000149",
   "cik": 14272,
@@ -5226,20 +5382,6 @@
   "reason": "stale count",
   "shares": null,
   "shares_asof": "2020-12-31",
-  "status": "unmeasured",
-  "tier": null
- },
- "CAMRF|2026-12-18": {
-  "accession": null,
-  "classes": null,
-  "eve_date": "2026-12-17",
-  "eve_price": 71.9,
-  "form": null,
-  "mcap": null,
-  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
-  "reason": "foreign filer / ADR",
-  "shares": null,
-  "shares_asof": null,
   "status": "unmeasured",
   "tier": null
  },
@@ -6976,6 +7118,23 @@
   "status": "measured",
   "tier": "Large (>$10B)"
  },
+ "GILD|2025-07-30": {
+  "accession": "0000882095-25-000012",
+  "cik": 882095,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-07-29",
+  "eve_price": 114.23,
+  "form": "10-Q",
+  "mcap": 142094023492,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 1243929121,
+  "shares_asof": "2025-04-30",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
  "GILD|2026-02-06": {
   "accession": "0000882095-25-000047",
   "cik": 882095,
@@ -6990,6 +7149,23 @@
   "reason": "",
   "shares": 1240679623,
   "shares_asof": "2025-10-31",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
+ "GILD|2026-04-02": {
+  "accession": "0000882095-26-000006",
+  "cik": 882095,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2026-04-01",
+  "eve_price": 140.3,
+  "form": "10-K",
+  "mcap": 174171300078,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 1241420528,
+  "shares_asof": "2026-02-13",
   "status": "measured",
   "tier": "Large (>$10B)"
  },
@@ -7757,6 +7933,21 @@
   "status": "unmeasured",
   "tier": null
  },
+ "GSK|2026-03-10": {
+  "accession": null,
+  "cik": 1131399,
+  "classes": null,
+  "eve_date": "2026-03-09",
+  "eve_price": 55.51,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
  "GSK|2026-03-13": {
   "accession": null,
   "cik": 1131399,
@@ -7796,6 +7987,21 @@
   "form": null,
   "mcap": null,
   "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "GSK|2026-08-25": {
+  "accession": null,
+  "cik": 1131399,
+  "classes": null,
+  "eve_date": "2026-08-24",
+  "eve_price": 51.78,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
   "reason": "foreign filer / ADR",
   "shares": null,
   "shares_asof": null,
@@ -8043,20 +8249,6 @@
   "form": null,
   "mcap": null,
   "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
-  "reason": "foreign filer / ADR",
-  "shares": null,
-  "shares_asof": null,
-  "status": "unmeasured",
-  "tier": null
- },
- "HNSBF|2026-12-18": {
-  "accession": null,
-  "classes": null,
-  "eve_date": "2026-12-17",
-  "eve_price": 3.15,
-  "form": null,
-  "mcap": null,
-  "price_source": "eve_price in pdufa_runup_bifrost_v2.csv (Polygon split-adjusted daily close, written by extend_runup_study.py)",
   "reason": "foreign filer / ADR",
   "shares": null,
   "shares_asof": null,
@@ -9020,6 +9212,24 @@
   "status": "unmeasured",
   "tier": null
  },
+ "IRWD|2025-11-05": {
+  "accession": "0001104659-25-108795",
+  "cik": 1446847,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-11-04",
+  "eve_price": 1.87,
+  "form": "10-Q",
+  "mcap": 304209070,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
+  "reason": "",
+  "shares": 162678647,
+  "shares_asof": "2025-10-31",
+  "status": "measured",
+  "tier": "Small ($300M-$2B)",
+  "tier_note": "within 5% of the $300M line between Micro and Small; a small change in the share count or the close would put it in the other tier"
+ },
  "IRWD|2026-05-27": {
   "accession": "0001104659-26-057110",
   "cik": 1446847,
@@ -9644,6 +9854,23 @@
   "status": "measured",
   "tier": "Large (>$10B)"
  },
+ "JNJ|2025-08-01": {
+  "accession": "0000200406-25-000178",
+  "cik": 200406,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-07-31",
+  "eve_price": 164.74,
+  "form": "10-Q",
+  "mcap": 396749745773,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 2408338872,
+  "shares_asof": "2025-07-18",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
  "JNJ|2025-09-09": {
   "accession": "0000200406-25-000178",
   "cik": 200406,
@@ -9661,6 +9888,23 @@
   "status": "measured",
   "tier": "Large (>$10B)"
  },
+ "JNJ|2025-09-19": {
+  "accession": "0000200406-25-000178",
+  "cik": 200406,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-09-18",
+  "eve_price": 174.16,
+  "form": "10-Q",
+  "mcap": 419436297948,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 2408338872,
+  "shares_asof": "2025-07-18",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
  "JNJ|2025-09-29": {
   "accession": "0000200406-25-000178",
   "cik": 200406,
@@ -9671,6 +9915,40 @@
   "eve_price": 179.71,
   "form": "10-Q",
   "mcap": 432802578687,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 2408338872,
+  "shares_asof": "2025-07-18",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
+ "JNJ|2025-10-07": {
+  "accession": "0000200406-25-000178",
+  "cik": 200406,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-10-06",
+  "eve_price": 188.16,
+  "form": "10-Q",
+  "mcap": 453153042156,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 2408338872,
+  "shares_asof": "2025-07-18",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
+ "JNJ|2025-10-10": {
+  "accession": "0000200406-25-000178",
+  "cik": 200406,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-10-09",
+  "eve_price": 191.08,
+  "form": "10-Q",
+  "mcap": 460185391662,
   "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
   "reason": "",
   "shares": 2408338872,
@@ -9705,6 +9983,23 @@
   "eve_price": 186.97,
   "form": "10-Q",
   "mcap": 450465905221,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 2409295102,
+  "shares_asof": "2025-10-17",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
+ "JNJ|2025-11-19": {
+  "accession": "0000200406-25-000209",
+  "cik": 200406,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-11-18",
+  "eve_price": 200.0,
+  "form": "10-Q",
+  "mcap": 481859020400,
   "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
   "reason": "",
   "shares": 2409295102,
@@ -9814,6 +10109,23 @@
   "status": "measured",
   "tier": "Large (>$10B)"
  },
+ "JNJ|2026-04-27": {
+  "accession": "0000200406-26-000087",
+  "cik": 200406,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2026-04-24",
+  "eve_price": 227.5,
+  "form": "10-Q",
+  "mcap": 547641860902,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 2407216971,
+  "shares_asof": "2026-04-17",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
  "JNJ|2026-05-29": {
   "accession": "0000200406-26-000087",
   "cik": 200406,
@@ -9828,6 +10140,40 @@
   "reason": "",
   "shares": 2407216971,
   "shares_asof": "2026-04-17",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
+ "JNJ|2026-08-24": {
+  "accession": "0000200406-26-000153",
+  "cik": 200406,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2026-08-21",
+  "eve_price": 270.24,
+  "form": "10-Q",
+  "mcap": 651250996853,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
+  "reason": "",
+  "shares": 2409898597,
+  "shares_asof": "2026-07-17",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
+ "JNJ|2026-08-28": {
+  "accession": "0000200406-26-000153",
+  "cik": 200406,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2026-08-27",
+  "eve_price": 265.77,
+  "form": "10-Q",
+  "mcap": 640478750125,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
+  "reason": "",
+  "shares": 2409898597,
+  "shares_asof": "2026-07-17",
   "status": "measured",
   "tier": "Large (>$10B)"
  },
@@ -10018,6 +10364,21 @@
   "classes": null,
   "eve_date": "2024-04-04",
   "eve_price": 55.14,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "LEGN|2025-10-10": {
+  "accession": null,
+  "cik": 1801198,
+  "classes": null,
+  "eve_date": "2025-10-09",
+  "eve_price": 32.22,
   "form": null,
   "mcap": null,
   "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
@@ -10656,6 +11017,40 @@
   "status": "measured",
   "tier": "Large (>$10B)"
  },
+ "LLY|2025-06-25": {
+  "accession": "0000059478-25-000132",
+  "cik": 59478,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-06-24",
+  "eve_price": 778.08,
+  "form": "10-Q",
+  "mcap": 737414155330,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 947735651,
+  "shares_asof": "2025-04-28",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
+ "LLY|2025-07-09": {
+  "accession": "0000059478-25-000132",
+  "cik": 59478,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-07-08",
+  "eve_price": 777.66,
+  "form": "10-Q",
+  "mcap": 737016106357,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 947735651,
+  "shares_asof": "2025-04-28",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
  "LLY|2025-09-25": {
   "accession": "0000059478-25-000204",
   "cik": 59478,
@@ -10735,6 +11130,23 @@
   "form": "10-Q",
   "mcap": 1082202136705,
   "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 941741406,
+  "shares_asof": "2026-04-27",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
+ "LLY|2026-07-14": {
+  "accession": "0000059478-26-000045",
+  "cik": 59478,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2026-07-13",
+  "eve_price": 1181.87,
+  "form": "10-Q",
+  "mcap": 1113015915509,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
   "reason": "",
   "shares": 941741406,
   "shares_asof": "2026-04-27",
@@ -11348,6 +11760,40 @@
   "reason": "",
   "shares": 252565400,
   "shares_asof": "2022-04-29",
+  "status": "measured",
+  "tier": "Small ($300M-$2B)"
+ },
+ "MNKD|2025-12-23": {
+  "accession": "0001193125-25-265813",
+  "cik": 899460,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-12-22",
+  "eve_price": 5.99,
+  "form": "10-Q",
+  "mcap": 1839350983,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 307070281,
+  "shares_asof": "2025-10-24",
+  "status": "measured",
+  "tier": "Small ($300M-$2B)"
+ },
+ "MNKD|2026-01-26": {
+  "accession": "0001193125-25-265813",
+  "cik": 899460,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2026-01-23",
+  "eve_price": 5.46,
+  "form": "10-Q",
+  "mcap": 1676603734,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 307070281,
+  "shares_asof": "2025-10-24",
   "status": "measured",
   "tier": "Small ($300M-$2B)"
  },
@@ -12218,6 +12664,23 @@
   "status": "measured",
   "tier": "Large (>$10B)"
  },
+ "MRK|2025-03-19": {
+  "accession": "0001628280-25-007732",
+  "cik": 310158,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-03-18",
+  "eve_price": 94.72,
+  "form": "10-K",
+  "mcap": 239266152653,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 2526036240,
+  "shares_asof": "2025-01-31",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
  "MRK|2025-05-14": {
   "accession": "0001628280-25-021834",
   "cik": 310158,
@@ -12473,6 +12936,23 @@
   "status": "measured",
   "tier": "Large (>$10B)"
  },
+ "MRK|2026-10-22": {
+  "accession": "0000310158-26-000212",
+  "cik": 310158,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2026-10-21",
+  "eve_price": 149.88,
+  "form": "10-Q",
+  "mcap": 369779685103,
+  "price_source": "Polygon split-adjusted close (adjusted=true), saved in stock_runup_cache.json before 2026-11-10",
+  "reason": "",
+  "shares": 2467171638,
+  "shares_asof": "2026-07-31",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
  "MRNA|2022-01-31": {
   "accession": "0001682852-21-000027",
   "cik": 1682852,
@@ -12569,6 +13049,23 @@
   "eve_price": 27.75,
   "form": "10-Q",
   "mcap": 10732085505,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 386741820,
+  "shares_asof": "2025-04-25",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
+ "MRNA|2025-07-10": {
+  "accession": "0001682852-25-000034",
+  "cik": 1682852,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2025-07-09",
+  "eve_price": 32.79,
+  "form": "10-Q",
+  "mcap": 12681264278,
   "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
   "reason": "",
   "shares": 386741820,
@@ -12877,6 +13374,21 @@
   "status": "unmeasured",
   "tier": null
  },
+ "NVO|2025-07-31": {
+  "accession": null,
+  "cik": 353278,
+  "classes": null,
+  "eve_date": "2025-07-30",
+  "eve_price": 50.03,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
  "NVO|2025-08-15": {
   "accession": null,
   "cik": 353278,
@@ -12898,6 +13410,21 @@
   "classes": null,
   "eve_date": "2025-10-17",
   "eve_price": 54.37,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "NVO|2025-11-05": {
+  "accession": null,
+  "cik": 353278,
+  "classes": null,
+  "eve_date": "2025-11-04",
+  "eve_price": 48.25,
   "form": null,
   "mcap": null,
   "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
@@ -13282,6 +13809,21 @@
   "status": "unmeasured",
   "tier": null
  },
+ "NVS|2025-07-31": {
+  "accession": null,
+  "cik": 1114448,
+  "classes": null,
+  "eve_date": "2025-07-30",
+  "eve_price": 116.63,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
  "NVS|2025-09-30": {
   "accession": null,
   "cik": 1114448,
@@ -13321,6 +13863,21 @@
   "form": null,
   "mcap": null,
   "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "NVS|2026-07-16": {
+  "accession": null,
+  "cik": 1114448,
+  "classes": null,
+  "eve_date": "2026-07-15",
+  "eve_price": 150.8,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
   "reason": "foreign filer / ADR",
   "shares": null,
   "shares_asof": null,
@@ -13438,6 +13995,23 @@
   "status": "measured",
   "tier": "Small ($300M-$2B)",
   "tier_note": "within 5% of the $2B line between Small and Mid; a small change in the share count or the close would put it in the other tier"
+ },
+ "OGN|2026-01-16": {
+  "accession": "0001628280-25-050795",
+  "cik": 1821825,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2026-01-15",
+  "eve_price": 8.7,
+  "form": "10-Q",
+  "mcap": 2261851334,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
+  "reason": "",
+  "shares": 259982912,
+  "shares_asof": "2025-11-03",
+  "status": "measured",
+  "tier": "Mid ($2B-$10B)"
  },
  "OMER|2021-10-18": {
   "accession": "0001558370-21-010974",
@@ -13563,6 +14137,36 @@
   "status": "unmeasured",
   "tier": null
  },
+ "ONC|2025-03-04": {
+  "accession": null,
+  "cik": 1651308,
+  "classes": null,
+  "eve_date": "2025-03-03",
+  "eve_price": 245.53,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "ONC|2025-06-11": {
+  "accession": null,
+  "cik": 1651308,
+  "classes": null,
+  "eve_date": "2025-06-10",
+  "eve_price": 263.42,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
  "ONC|2026-05-13": {
   "accession": null,
   "cik": 1651308,
@@ -13572,6 +14176,21 @@
   "form": null,
   "mcap": null,
   "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "ONC|2026-08-25": {
+  "accession": null,
+  "cik": 1651308,
+  "classes": null,
+  "eve_date": "2026-08-24",
+  "eve_price": 371.98,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
   "reason": "foreign filer / ADR",
   "shares": null,
   "shares_asof": null,
@@ -13700,6 +14319,20 @@
   "classes": null,
   "eve_date": "2025-11-24",
   "eve_price": 27.67,
+  "form": null,
+  "mcap": null,
+  "price_source": "Polygon split-adjusted close (adjusted=true), saved in stock_runup_cache.json before 2026-11-10",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "OTSKY|2026-05-13": {
+  "accession": null,
+  "classes": null,
+  "eve_date": "2026-05-12",
+  "eve_price": 34.92,
   "form": null,
   "mcap": null,
   "price_source": "Polygon split-adjusted close (adjusted=true), saved in stock_runup_cache.json before 2026-11-10",
@@ -15069,6 +15702,21 @@
   "status": "unmeasured",
   "tier": null
  },
+ "RDY|2026-08-03": {
+  "accession": null,
+  "cik": 1135951,
+  "classes": null,
+  "eve_date": "2026-07-31",
+  "eve_price": 11.85,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/full), saved in _chart_pxcache.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
  "RDY|2026-12-04": {
   "accession": null,
   "cik": 1135951,
@@ -15429,6 +16077,21 @@
   "status": "unmeasured",
   "tier": null
  },
+ "REGN|2025-04-29": {
+  "accession": null,
+  "cik": 872589,
+  "classes": null,
+  "eve_date": "2025-04-28",
+  "eve_price": 610.86,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "stale count",
+  "shares": null,
+  "shares_asof": "2012-07-13",
+  "status": "unmeasured",
+  "tier": null
+ },
  "REGN|2025-06-20": {
   "accession": null,
   "cik": 872589,
@@ -15474,12 +16137,42 @@
   "status": "unmeasured",
   "tier": null
  },
+ "REGN|2025-09-26": {
+  "accession": null,
+  "cik": 872589,
+  "classes": null,
+  "eve_date": "2025-09-25",
+  "eve_price": 555.51,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "stale count",
+  "shares": null,
+  "shares_asof": "2012-07-13",
+  "status": "unmeasured",
+  "tier": null
+ },
  "REGN|2025-10-08": {
   "accession": null,
   "cik": 872589,
   "classes": null,
   "eve_date": "2025-10-07",
   "eve_price": 583.24,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "stale count",
+  "shares": null,
+  "shares_asof": "2012-07-13",
+  "status": "unmeasured",
+  "tier": null
+ },
+ "REGN|2025-10-28": {
+  "accession": null,
+  "cik": 872589,
+  "classes": null,
+  "eve_date": "2025-10-27",
+  "eve_price": 585.31,
   "form": null,
   "mcap": null,
   "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
@@ -15642,6 +16335,23 @@
   "reason": "",
   "shares": 83945161,
   "shares_asof": "2026-06-25",
+  "status": "measured",
+  "tier": "Small ($300M-$2B)"
+ },
+ "RGNX|2026-02-09": {
+  "accession": "0001193125-25-268095",
+  "cik": 1590877,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2026-02-06",
+  "eve_price": 10.33,
+  "form": "10-Q",
+  "mcap": 522936478,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 50623086,
+  "shares_asof": "2025-10-31",
   "status": "measured",
   "tier": "Small ($300M-$2B)"
  },
@@ -16098,6 +16808,48 @@
   "classes": null,
   "eve_date": "2025-12-19",
   "eve_price": 51.2,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "RHHBY|2026-04-09": {
+  "accession": null,
+  "classes": null,
+  "eve_date": "2026-04-08",
+  "eve_price": 50.08,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "RHHBY|2026-05-08": {
+  "accession": null,
+  "classes": null,
+  "eve_date": "2026-05-07",
+  "eve_price": 50.59,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "RHHBY|2026-05-15": {
+  "accession": null,
+  "classes": null,
+  "eve_date": "2026-05-14",
+  "eve_price": 51.29,
   "form": null,
   "mcap": null,
   "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
@@ -16835,6 +17587,21 @@
   "status": "unmeasured",
   "tier": null
  },
+ "SNY|2025-02-14": {
+  "accession": null,
+  "cik": 1121404,
+  "classes": null,
+  "eve_date": "2025-02-13",
+  "eve_price": 53.99,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
  "SNY|2025-03-28": {
   "accession": null,
   "cik": 1121404,
@@ -16931,6 +17698,36 @@
   "classes": null,
   "eve_date": "2026-04-21",
   "eve_price": 47.13,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "SNY|2026-06-12": {
+  "accession": null,
+  "cik": 1121404,
+  "classes": null,
+  "eve_date": "2026-06-11",
+  "eve_price": 44.11,
+  "form": null,
+  "mcap": null,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "foreign filer / ADR",
+  "shares": null,
+  "shares_asof": null,
+  "status": "unmeasured",
+  "tier": null
+ },
+ "SNY|2026-07-10": {
+  "accession": null,
+  "cik": 1121404,
+  "classes": null,
+  "eve_date": "2026-07-09",
+  "eve_price": 43.9,
   "form": null,
   "mcap": null,
   "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
@@ -18563,6 +19360,23 @@
   "status": "measured",
   "tier": "Large (>$10B)"
  },
+ "VRTX|2026-04-01": {
+  "accession": "0000875320-26-000056",
+  "cik": 875320,
+  "classes": [
+   "common (one count)"
+  ],
+  "eve_date": "2026-03-31",
+  "eve_price": 446.54,
+  "form": "10-K",
+  "mcap": 113436427203,
+  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
+  "reason": "",
+  "shares": 254034190,
+  "shares_asof": "2026-02-06",
+  "status": "measured",
+  "tier": "Large (>$10B)"
+ },
  "VRTX|2026-07-01": {
   "accession": "0000875320-26-000173",
   "cik": 875320,
@@ -18831,21 +19645,6 @@
   "shares_asof": "2025-05-02",
   "status": "measured",
   "tier": "Small ($300M-$2B)"
- },
- "ZLDPF|2021-03-22": {
-  "accession": null,
-  "cik": 2068427,
-  "classes": null,
-  "eve_date": "2021-03-19",
-  "eve_price": 31.65,
-  "form": null,
-  "mcap": null,
-  "price_source": "FMP split-adjusted close (historical-price-eod/light), saved in conf_study/px_fmp.json",
-  "reason": "foreign filer / ADR",
-  "shares": null,
-  "shares_asof": null,
-  "status": "unmeasured",
-  "tier": null
  },
  "ZLDPF|2024-10-09": {
   "accession": null,

@@ -774,7 +774,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESC",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-08-31",
    "location": "Munich, DE",
@@ -810,7 +810,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ERS",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-09-09",
    "location": "Barcelona, ES",
@@ -895,7 +895,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WCLC",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-09-15",
    "location": "Seoul, KR",
@@ -2815,7 +2815,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AACR-PANC",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-09-28",
    "location": "San Diego, US",
@@ -2844,7 +2844,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASTRO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-09-30",
    "location": "Boston, US",
@@ -2880,7 +2880,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/EASD",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-10-02",
    "location": "Milan, IT",
@@ -2930,7 +2930,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WMS",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-10-03",
    "location": "Hiroshima, JP",
@@ -2951,7 +2951,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AAO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-10-12",
    "location": "New Orleans, US",
@@ -2972,7 +2972,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACG",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-10-14",
    "location": "Nashville, US",
@@ -2993,7 +2993,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASBMR",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-10-12",
    "location": "Boston, US",
@@ -3022,7 +3022,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASN",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-10-25",
    "location": "Denver, US",
@@ -3058,7 +3058,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-10-23",
    "location": "Toronto, CA",
@@ -3115,7 +3115,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/IDWeek",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-10-24",
    "location": "Washington DC, US",
@@ -3136,7 +3136,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-10-27",
    "location": "Madrid, ES",
@@ -3284,7 +3284,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SITC",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-11-08",
    "location": "Phoenix, US",
@@ -3538,7 +3538,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AASLD",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-11-09",
    "location": "Denver, US",
@@ -3574,7 +3574,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACR",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-11-11",
    "location": "Orlando, US",
@@ -3610,7 +3610,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AHA",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-11-09",
    "location": "Chicago, US",
@@ -3631,7 +3631,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACAAI",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-11-16",
    "location": "Phoenix, US",
@@ -3652,7 +3652,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SNO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-11-15",
    "location": "Philadelphia, US",
@@ -3673,7 +3673,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-11-17",
    "location": "National Harbor, US",
@@ -3702,7 +3702,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/CTAD",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-11-19",
    "location": "Boston, US",
@@ -3731,7 +3731,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ENA",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-11-20",
    "location": "Barcelona, ES",
@@ -4596,7 +4596,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AES",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-12-08",
    "location": "Denver, US",
@@ -4653,7 +4653,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-12-06",
    "location": "Singapore, SG",
@@ -4682,7 +4682,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SABCS",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-12-11",
    "location": "San Antonio, US",
@@ -4865,7 +4865,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASH",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-12-15",
    "location": "New Orleans, US",
@@ -5286,7 +5286,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO-IO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2026-12-16",
    "location": "London, UK",
@@ -5329,7 +5329,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/JPM",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-01-14",
    "location": "San Francisco, US",
@@ -6318,7 +6318,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GI",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-01-23",
    "location": "San Francisco, US",
@@ -6354,7 +6354,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WORLD",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-02-04",
    "location": "San Diego, US",
@@ -6383,7 +6383,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISC",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-02-12",
    "location": "Houston, US",
@@ -6404,7 +6404,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GU",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-02-13",
    "location": "San Francisco, US",
@@ -6425,7 +6425,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/Tandem",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-02-20",
    "location": "Orlando, US",
@@ -6446,7 +6446,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAAAI",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-02-22",
    "location": "New Orleans, US",
@@ -6467,7 +6467,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATTD",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-03-06",
    "location": "Paris, FR",
@@ -6488,7 +6488,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECCO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-03-06",
    "location": "Copenhagen, DK",
@@ -6509,7 +6509,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADPD",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-03-20",
    "location": "Barcelona, ES",
@@ -6530,7 +6530,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ELCC",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-03-20",
    "location": "Munich, DE",
@@ -6551,7 +6551,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAD",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-03-23",
    "location": "San Francisco, US",
@@ -6572,7 +6572,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAU",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-03-22",
    "location": "Amsterdam, NL",
@@ -6593,7 +6593,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SGO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-03-22",
    "location": "Phoenix, US",
@@ -6614,7 +6614,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/CROI",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-03-24",
    "location": "San Diego, US",
@@ -6635,7 +6635,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/MDA",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-03-24",
    "location": "Orlando, US",
@@ -8192,7 +8192,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-04-07",
    "location": "Orlando, US",
@@ -8213,7 +8213,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESCMID",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-04-13",
    "location": "Stockholm, SE",
@@ -8234,7 +8234,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACC",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-04-12",
    "location": "Houston, US",
@@ -8255,7 +8255,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EBMT",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-04-14",
    "location": "Rotterdam, NL",
@@ -8276,7 +8276,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAN",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-05-05",
    "location": "Washington DC, US",
@@ -8297,7 +8297,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/APA",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-05-05",
    "location": "New York, US",
@@ -8318,7 +8318,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ARVO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-05-06",
    "location": "San Diego, US",
@@ -8339,7 +8339,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASGCT",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-05-07",
    "location": "Philadelphia, US",
@@ -8360,7 +8360,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Breast",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-05-14",
    "location": "Milan, IT",
@@ -8381,7 +8381,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/HRS",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-05-16",
    "location": "San Francisco, US",
@@ -8402,7 +8402,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATS",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-05-19",
    "location": "New Orleans, US",
@@ -8423,7 +8423,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/DDW",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-05-18",
    "location": "Washington DC, US",
@@ -8444,7 +8444,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-05-21",
    "location": "Munich, DE",
@@ -8465,7 +8465,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AUA",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-05-24",
    "location": "San Diego, US",
@@ -8486,7 +8486,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERA",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-06-06",
    "location": "Rotterdam, NL",
@@ -8507,7 +8507,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-06-08",
    "location": "Chicago, US",
@@ -8528,7 +8528,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENDO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-06-07",
    "location": "Toronto, CA",
@@ -8549,7 +8549,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SNMMI",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-06-08",
    "location": "Washington DC, US",
@@ -8570,7 +8570,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EULAR",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-06-12",
    "location": "Berlin, DE",
@@ -8591,7 +8591,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EHA",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-06-13",
    "location": "Barcelona, ES",
@@ -8612,7 +8612,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAN",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-06-15",
    "location": "Gothenburg, SE",
@@ -8633,7 +8633,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASL",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-06-19",
    "location": "London, UK",
@@ -8654,7 +8654,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADA",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-06-21",
    "location": "Washington DC, US",
@@ -8675,7 +8675,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISTH",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-06-30",
    "location": "Vancouver, CA",
@@ -8696,7 +8696,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAIC",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-07-21",
    "location": "Chicago, US",
@@ -8717,7 +8717,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESC",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-08-30",
    "location": "Milan, IT",
@@ -8738,7 +8738,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR-PANC",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-09-11",
    "location": "Boston, US",
@@ -8759,7 +8759,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERS",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-09-14",
    "location": "Milan, IT",
@@ -8780,7 +8780,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WCLC",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-09-14",
    "location": "Denver, US",
@@ -8801,7 +8801,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-09-21",
    "location": "Barcelona, ES",
@@ -8822,7 +8822,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASTRO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-09-22",
    "location": "Chicago, US",
@@ -8843,7 +8843,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASD",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-09-24",
    "location": "Budapest, HU",
@@ -8864,7 +8864,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WMS",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-10-02",
    "location": "Helsinki, FI",
@@ -8885,7 +8885,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECTRIMS",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-10-08",
    "location": "Vienna, AT",
@@ -8906,7 +8906,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/IDWeek",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-10-09",
    "location": "Boston, US",
@@ -8927,7 +8927,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASBMR",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-10-18",
    "location": "Toronto, CA",
@@ -8948,7 +8948,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENA",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-10-30",
    "location": "Chicago, US",
@@ -8969,7 +8969,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASN",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-10-31",
    "location": "San Diego, US",
@@ -8990,7 +8990,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACR",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-11-03",
    "location": "San Francisco, US",
@@ -9011,7 +9011,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SITC",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-11-07",
    "location": "National Harbor, US",
@@ -9032,7 +9032,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AHA",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-11-08",
    "location": "Boston, US",
@@ -9053,7 +9053,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ObesityWeek",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-11-10",
    "location": "Orlando, US",
@@ -9074,7 +9074,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACAAI",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-11-15",
    "location": "Nashville, US",
@@ -9095,7 +9095,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-11-15",
    "location": "Las Vegas, US",
@@ -9116,7 +9116,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AASLD",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-11-16",
    "location": "Philadelphia, US",
@@ -9137,7 +9137,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SNO",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-11-21",
    "location": "Phoenix, US",
@@ -9158,7 +9158,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AES",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-12-07",
    "location": "Baltimore, US",
@@ -9179,7 +9179,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Asia",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-12-05",
    "location": "Singapore, SG",
@@ -9200,7 +9200,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASH",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-12-07",
    "location": "San Diego, US",
@@ -9221,7 +9221,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/CTAD",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-12-10",
    "location": "Barcelona, ES",
@@ -9242,7 +9242,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SABCS",
-  "ua": "2026-12-31T22:57:50Z",
+  "ua": "2027-01-01T00:22:39Z",
   "_d": {
    "end": "2027-12-10",
    "location": "San Antonio, US",
@@ -18620,19 +18620,7 @@ export default [
    "source_quote": "The FDA has assigned a Prescription Drug User Fee Act (PDUFA) target action date of 18 December 2026.",
    "source_note": "Release (Lund, 17 July 2026): the FDA accepted the resubmitted NDA for CAM2029 (octreotide) for the treatment of patients with acromegaly; the resubmission follows the CRL of 10 June 2026. Restated in the Q3 2026 interim report (5 Nov 2026). On the Q3 audiocast Camurus said adding its US secondary manufacturing site would be a major amendment, which can extend the goal date by three months; no extension announced as of 2026-12-06. Found 2026-12-06 by the December PDUFA sweep.",
    "market_cap_usd": 4278854130.0,
-   "runup_summary": {
-    "basis": "decided",
-    "unit": "pct",
-    "eve_date": "2026-12-17",
-    "t120": 33.15,
-    "t30": 0.0,
-    "t14": 0.0,
-    "t7": 0.0,
-    "t3": 0.0,
-    "post_1d": 0.0,
-    "post_5d": 0.0,
-    "source": "pdufa.bio run-up study (split-adjusted daily closes)"
-   },
+   "runup_summary": null,
    "app_type": "NDA",
    "app_type_quote": "has accepted for review the resubmission of the New Drug Application (NDA) for CAM2029",
    "filed_indication": "Acromegaly",
@@ -18654,7 +18642,8 @@ export default [
    "decision_note": "Camurus announced the complete response letter on December 18, 2026, on the December 18, 2026 goal date Camurus disclosed. The FDA's own record of the action day was not read when this row was updated, so no early or late margin is published yet.",
    "announcement": "Camurus release, December 18, 2026 (6:20 PM ET; dated December 19 CET)",
    "announcement_url": "https://www.camurus.com/media/press-releases/2026/camurus-provides-new-regulatory-update-on-cam2029-in-acromegaly-in-the-us/",
-   "seo_desc": "Camurus announced Dec 18, 2026 that the FDA issued a complete response letter for CAM2029 in acromegaly. Source: Camurus's release."
+   "seo_desc": "Camurus announced Dec 18, 2026 that the FDA issued a complete response letter for CAM2029 in acromegaly. Source: Camurus's release.",
+   "runup_note": "No run-up record: no usable daily closes around the decision"
   },
   "oc": "CRL",
   "dcd": "2026-12-18"
@@ -18687,19 +18676,7 @@ export default [
    "indication_quote": "for highly sensitized patients in the U.S. awaiting kidney transplantation",
    "verified_at": "2026-12-06",
    "market_cap_usd": 314161952.0,
-   "runup_summary": {
-    "basis": "decided",
-    "unit": "pct",
-    "eve_date": "2026-12-17",
-    "t120": 8.62,
-    "t30": -4.26,
-    "t14": -4.26,
-    "t7": -4.26,
-    "t3": -1.56,
-    "post_1d": 0.0,
-    "post_5d": -12.7,
-    "source": "pdufa.bio run-up study (split-adjusted daily closes)"
-   },
+   "runup_summary": null,
    "decision_source": "Hansa Biopharma release, December 18, 2026 (5:40 PM ET)",
    "decision_source_url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/",
    "decision_date_unsourced": true,
@@ -18707,7 +18684,8 @@ export default [
    "decision_note": "Hansa Biopharma announced the complete response letter on December 18, 2026, before the December 19, 2026 goal date Hansa Biopharma disclosed. The FDA's own record of the action day was not read when this row was updated, so no early or late margin is published yet.",
    "announcement": "Hansa Biopharma release, December 18, 2026 (5:40 PM ET)",
    "announcement_url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/",
-   "seo_desc": "Hansa announced Dec 18, 2026 that the FDA issued a complete response letter for imlifidase in kidney transplant desensitization. Source: Hansa's release."
+   "seo_desc": "Hansa announced Dec 18, 2026 that the FDA issued a complete response letter for imlifidase in kidney transplant desensitization. Source: Hansa's release.",
+   "runup_note": "No run-up record: no usable daily closes around the decision"
   },
   "oc": "CRL",
   "dcd": "2026-12-18"

@@ -9431,6 +9431,12 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
+"/drug/sil204": {
+"checked": "2026-12-31",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/drug/silevertinib": {
 "checked": "2026-12-30",
 "crawled": null,
