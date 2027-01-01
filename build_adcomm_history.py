@@ -275,7 +275,7 @@ def main():
            for m in sorted(upcoming, key=lambda m: m["dates"][0])]
     short = re.split(r"[,(]", nxt[0][2])[0].strip() if nxt else ""
     desc = (f"Next meeting: {nxt[0][0]}{' (' + short + ')' if short else ''}. All {n_all} FDA drug and biologic "
-            f"advisory committee meetings announced since 2020, each notice linked; {n_voted} with votes." if nxt else
+            f"advisory committee meetings since 2020, each notice linked; {n_voted} with votes." if nxt else
             f"All {n_all} FDA drug and biologic advisory committee meetings announced in the Federal Register since "
             f"2020, each notice linked; {n_voted} with a hand-sourced vote.")
     new = re.sub(r"<title>.*?</title>", f"<title>{html.escape(title)}</title>", new, count=1, flags=re.S)
