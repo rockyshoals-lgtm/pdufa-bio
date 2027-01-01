@@ -121,8 +121,11 @@ def days(start_iso, end_iso, cache=None, tracked=None, today=None):
                 continue
             apps = {a + n for a, n in re.findall(r"(NDA|BLA)\s*(\d{6})", rec)}
             tok = _tokens(e["name"], rec)
-            hits = [i for i in out.get(iso, []) if set(i["apps"]) & apps] or \
-                   [i for i in out.get(iso, []) if i["tok"] & tok]
+            # Red team 2027-01-01: a shared word links a page to a record only when it picks out one record that day.
+            # "ustekinumab" matched four other companies' biosimilars approved on April 30, 2025 and gave each of them
+            # Alvotech's decision page.
+            by_word = [i for i in out.get(iso, []) if i["tok"] & tok]
+            hits = [i for i in out.get(iso, []) if set(i["apps"]) & apps] or (by_word if len(by_word) == 1 else [])
             if hits:
                 for i in hits:
                     i["page"] = i["page"] or e["page"]
