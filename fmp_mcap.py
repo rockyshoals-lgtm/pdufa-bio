@@ -7,8 +7,6 @@ builders. FMP_API_KEY from the environment, else Odin Perfection/.env_master loc
 import datetime as dt
 import json
 import os
-import time
-import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -26,12 +24,10 @@ def key():
 
 
 def _get(url):
-    for i in range(3):
-        try:
-            return json.load(urllib.request.urlopen(url, timeout=25))
-        except Exception:  # noqa: BLE001
-            time.sleep(1 + 2 * i)
-    return None
+    # 2026-12-31: through price_source, so a plan data cap (429 on every call) stops the calls for the whole process
+    # instead of costing about 9 s a row; 53 new study rows with no tier stretched one rebuild step past eight minutes.
+    import price_source
+    return price_source._get(url, tries=3, timeout=25)
 
 
 def mcap_on(ticker, date=None):
