@@ -2859,6 +2859,20 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex993dmddsmbsafetyreview11.htm",
    "guided_window": "2026-12-31",
    "note": "OMW 2026-12-25: windows ending by March 31, 2027 checked"
+  },
+  {
+   "id": "readout_ocs_2026-12-31",
+   "t": "OCS",
+   "drug": "licaminlimab",
+   "reported_date": "2026-12-31",
+   "outcome": "primary endpoint not met",
+   "summary": "Oculis reported PREDICT-1 topline results on December 31, 2026: “PREDICT-1, a first genotype-guided symptoms study, did not meet its primary endpoint of change from baseline to Day 29 in global ocular discomfort severity score versus vehicle in TNFR1 genotype-positive patients; the key secondary endpoint in the overall study population was also not met.” The trial randomized 176 patients with dry eye disease at 14 US sites (company press release, 16:05 ET, after the close; also furnished on Form 6-K).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
+   "guided_window": "early January 2027",
+   "trial": "PREDICT-1 registrational symptoms trial",
+   "indication": "TNFR1-mediated dry eye disease",
+   "released_after_close": true,
+   "note": "OMW 2026-12-31: Dec 31 night sweep; red-teamed against the primary release"
   }
  ]
 }

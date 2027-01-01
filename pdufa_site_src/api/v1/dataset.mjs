@@ -33629,15 +33629,15 @@ export default [
   "id": "readout_ocs_2026-12-31",
   "t": "OCS",
   "company": "Oculis Holding AG",
-  "d": "2027-01-31",
-  "dp": "month",
+  "d": "2026-12-31",
+  "dp": "day",
   "name": "licaminlimab PREDICT-1 registrational symptoms trial topline results",
   "type": "Readout",
   "ta": "Ophthalmology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417199/0/en/r-d-day-highlights-advances-in-precision-dry-eye-treatment-and-eye-to-brain-neuroprotection.html",
-  "ua": "2026-12-08T17:38:04Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
+  "ua": "2027-01-01T04:14:16Z",
   "_d": {
    "nct_id": null,
    "indication": "TNFR1-mediated dry eye disease",
@@ -33653,7 +33653,7 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417199/0/en/r-d-day-highlights-advances-in-precision-dry-eye-treatment-and-eye-to-brain-neuroprotection.html",
    "source": "company guidance (company release)",
    "readout_described": "topline results",
-   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Oculis 11/3/2026 release: 'Topline results are anticipated around year-end 2026' for PREDICT-1 registrational symptoms trial (phase not stated) in TNFR1-mediated DED. OCS on Nasdaq; 12/8 R&D Day announced, no results yet.",
+   "red_team": "2026-12-31: results release read at its primary source (GlobeNewswire and the SEC 6-K Ex 99.1); headline, quote and time checked word for word. 2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Oculis 11/3/2026 release: 'Topline results are anticipated around year-end 2026' for PREDICT-1 registrational symptoms trial (phase not stated) in TNFR1-mediated DED. OCS on Nasdaq; 12/8 R&D Day announced, no results yet.",
    "date_history": [
     {
      "date": "2026-12-31",
@@ -33663,12 +33663,20 @@ export default [
      "date": "2027-01-31",
      "changed": "2026-12-08",
      "why": "Re-sourced to the company's newest statement (press release 2026-12-08): \u201ctopline results are expected by the beginning of January 2027\u201d. Was 2026-12-31 (year, around year-end 2026)."
+    },
+    {
+     "date": "2026-12-31",
+     "changed": "2026-12-31",
+     "why": "The company's release of 2026-12-31 (16:05 ET) reports this readout: \u201cOculis Announces Topline Results from PREDICT-1 Trial of Licaminlimab in Dry Eye Disease\u201d. A reported row carries the day it was reported. Was 2027-01-31 (month, early January 2027)."
     }
    ],
    "ta_basis": "Company release: indication stated as TNFR1-mediated dry eye disease",
-   "date_quote": "topline results are expected by the beginning of January 2027"
+   "date_quote": "topline results are expected by the beginning of January 2027",
+   "review": "Oculis reported PREDICT-1 topline results on December 31, 2026: \u201cPREDICT-1, a first genotype-guided symptoms study, did not meet its primary endpoint of change from baseline to Day 29 in global ocular discomfort severity score versus vehicle in TNFR1 genotype-positive patients; the key secondary endpoint in the overall study population was also not met.\u201d The trial randomized 176 patients with dry eye disease at 14 US sites (company press release, 16:05 ET, after the close; also furnished on Form 6-K).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
+   "reported_sec_exhibit": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526516440/ocs-ex99_1.htm"
   },
-  "dm": "2027-01"
+  "oc": "Did not meet primary endpoint"
  },
  {
   "id": "readout_maze_2027-12-31",
