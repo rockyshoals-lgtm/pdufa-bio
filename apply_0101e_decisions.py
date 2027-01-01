@@ -37,7 +37,7 @@ them; Drugs@FDA and CBER action dates are the FDA's own, no time of day):
   * Drug and indication of the two pair pages are the LEGN and IRWD run-up study rows', verbatim.
 
   SNY   Merilog        BLA 761325 ORIG   FDA 2025-02-14  FDA press announcement Feb 14, 2025 (first rapid-acting insulin biosimilar)
-  ONC   Tevimbra       BLA 761380 ORIG   FDA 2025-03-03  BeiGene (now BeOne) release Mar 4, 2025 6:00 AM ET (1L ESCC, PD-L1 >=1)
+  ONC   Tevimbra       BLA 761380 ORIG   FDA 2025-03-03  BeiGene, Ltd. release Mar 4, 2025 6:00 AM ET (1L ESCC, PD-L1 >=1)
   MRK   Keytruda       BLA 125514 S-170  FDA 2025-03-19  FDA notice Mar 19, 2025 (traditional approval, 1L HER2+ gastric)
   BAYRY Vitrakvi       NDA 210861 S-012 / 211710 S-010 FDA 2025-04-09  Bayer release Apr 10, 2025 (full approval, NTRK)
   BMY   Camzyos        NDA 214998 S-010  FDA 2025-04-17  BMS release Apr 17, 2025 (label update, echo monitoring)
@@ -68,11 +68,32 @@ DARZALEX FASPRO supplement 29, smoldering myeloma; IRWD-2026-05-27 is a later Li
 constipation; LEGN had no 2025 decision page), and no dataset PDUFA row carries these decisions (the dataset holds no 2025 goal dates for them), so no
 early or late margin is given. Built with no_prices (FMP over its allowance). Facts only; not investment advice.
 Idempotent.
+
+Red team fixes (2027-01-01 Eastern), each re-read at its source that day:
+  * GILD-2025-07-30: the approval sentence, the /decisions row and a second quote carry the label's limit, in Gilead's
+    words: "with no known or suspected resistance to the integrase strand inhibitor (INSTI) class, emtricitabine or
+    tenofovir" (Gilead statement, Jul 30, 2025). The Indication line stays the study row's verbatim, because
+    tests/test_runup_study_current.py requires the study row and the page to agree; widening the study row
+    (runup_study_indications.json) is the study thread's.
+  * MRK-2025-03-19: "locally advanced unresectable or metastatic", as the FDA's notice of Mar 19, 2025 has it; the
+    FDA record is now the Mar 19, 2025 letter (appletter/2025/125514Orig1s170ltr.pdf, signed 03/19/2025), not the
+    corrected letter of Apr 3, 2025 that the FDA filed under appletter/2026.
+  * ONC-2025-03-04: the headline named "the BeiGene of March 4, 2025"; it now reads "the BeiGene, Ltd. release", the
+    issuer the release itself names (Business Wire copy: "BeiGene, Ltd.", "a global oncology company that intends to
+    change its name to BeOne Medicines Ltd.").
+  * ONC-2025-06-11: cites the FDA approval package for NDA 218785 Original 1 and Original 2 (both letters, Jun 10,
+    2025) in place of the Original 1 letter alone.
+  * BMY-2025-06-26: the two CBER letters differ by one comma ("March 21, 2025 to" in Breyanzi's, "March 21, 2025, to"
+    in Abecma's); each is quoted as written. h1 "FDA REMS removal" keeps the h1 under build_breadcrumbs' 110
+    characters, so the breadcrumb names the page.
+  * JNJ-2025-11-19: the FDA's notice names "Darzalex Faspro, Janssen Biotech Inc."; the words "a Johnson & Johnson
+    company" were not the source's and are gone.
 """
 import html
 import io
 import json
 import os
+import re
 import subprocess
 import sys
 
@@ -122,20 +143,22 @@ D = [
          record="BLA 761380 original application, a new indication filed as its own BLA",
          letter=L25 + "761380Orig1s000ltr.pdf",
          src="https://ir.beonemedicines.com/news/tevimbra-approved-in-u-s-for-first-line-treatment-of-advanced-esophageal-squamous-cell-carcinoma-in-combination/8379a7c3-35ce-45af-82d3-164c64ecf37c",
-         label="BeiGene (now BeOne) release, March 4, 2025, 6:00 AM ET",
+         label="BeiGene, Ltd. release, March 4, 2025, 6:00 AM ET", head_name="BeiGene, Ltd. release",
          quotes=["has approved TEVIMBRA\u00ae (tislelizumab-jsgr), in combination with platinum-containing "
-                 "chemotherapy"]),
+                 "chemotherapy"],
+         extra="The release was issued by BeiGene, Ltd., which it describes as \u201ca global oncology company that "
+               "intends to change its name to BeOne Medicines Ltd.\u201d"),
     dict(t="MRK", day="2025-03-19", fda="2025-03-19", oc="Approved", company="Merck & Co., Inc.", cap="Large",
          drug="Keytruda (pembrolizumab)",
          indication="First-line locally advanced unresectable or metastatic HER2-positive gastric or GEJ "
                     "adenocarcinoma, PD-L1 CPS >=1, with trastuzumab and chemotherapy",
-         verb="granted", what="traditional approval to pembrolizumab (KEYTRUDA) with trastuzumab and fluoropyrimidine- "
-                             "and platinum-containing chemotherapy for the first-line treatment of adults with "
-                             "HER2-positive gastric or gastroesophageal junction adenocarcinoma whose tumors express "
-                             "PD-L1 (CPS 1 or more)",
+         verb="granted", what="traditional approval to pembrolizumab (KEYTRUDA) with trastuzumab, fluoropyrimidine- "
+                             "and platinum-containing chemotherapy for the first-line treatment of adults with locally "
+                             "advanced unresectable or metastatic HER2-positive gastric or gastroesophageal junction "
+                             "(GEJ) adenocarcinoma whose tumors express PD-L1 (CPS 1 or more)",
          h1g="FDA traditional approval in HER2-positive gastric cancer",
          row="KEYTRUDA (pembrolizumab), traditional approval in first-line HER2-positive gastric or GEJ cancer",
-         record="BLA 125514 supplement 170", letter=L26 + "125514Orig1s170correctedltr.pdf",
+         record="BLA 125514 supplement 170", letter=L25 + "125514Orig1s170ltr.pdf",
          src="https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-pembrolizumab-her2-positive-gastric-or-gastroesophageal-junction-adenocarcinoma",
          label="FDA, March 19, 2025",
          quotes=["On March 19, 2025, the Food and Drug Administration granted traditional approval to pembrolizumab"]),
@@ -189,7 +212,9 @@ D = [
          verb="approved", what="a tablet formulation of BRUKINSA (zanubrutinib) for the indications the capsules "
                               "already held",
          h1g="FDA approval of the tablet formulation", row="BRUKINSA (zanubrutinib) tablets, new dosage form",
-         record="NDA 218785 original applications 1 and 2, a new dosage form", letter=L25 + "218785Orig1s000ltr.pdf",
+         record="NDA 218785 original applications 1 and 2, a new dosage form",
+         letter="https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/218785Orig1s000,%20218785Orig2s000Approv.pdf",
+         letter_label="FDA approval package, NDA 218785 Original 1 and Original 2",
          src="https://businesswire.com/news/home/20250611860939/en/U.S.-FDA-Approves-Tablet-Formulation-of-BeOnes-BRUKINSA-for-All-Approved-Indications",
          label="BeOne release, June 11, 2025",
          quotes=["the U.S. Food and Drug Administration (FDA) has approved a new tablet formulation of BRUKINSA\u00ae "
@@ -211,7 +236,7 @@ D = [
                     "uses unchanged",
          verb="approved", what="label updates for Breyanzi and Abecma that remove their REMS programs and shorten "
                               "post-infusion driving and proximity restrictions",
-         h1g="FDA label updates removing REMS", row="Breyanzi and Abecma, label updates removing REMS",
+         h1g="FDA REMS removal", row="Breyanzi and Abecma, label updates removing REMS",
          record="STN 125714/591 for Breyanzi and STN 125736/488 for Abecma, CBER supplement approvals",
          letter="https://www.fda.gov/media/187950/download", letter_label="FDA CBER approval letter (Breyanzi)",
          letter2="https://www.fda.gov/media/187332/download",
@@ -221,8 +246,10 @@ D = [
                  "therapies",
                  "reduce certain patient monitoring requirements and remove the Risk Evaluation and Mitigation Strategy "
                  "(REMS) programs"],
-         extra="Each CBER letter of June 26, 2025 reads: \u201cWe have approved your request received March 21, 2025 "
-               "to supplement your Biologics License Application (BLA)\u201d."),
+         extra="The CBER letters of June 26, 2025 read: \u201cWe have approved your request received March 21, 2025 "
+               "to supplement your Biologics License Application (BLA)\u201d (Breyanzi) and \u201cWe have approved "
+               "your request received March 21, 2025, to supplement your Biologics License Application (BLA)\u201d "
+               "(Abecma)."),
     dict(t="LLY", day="2025-07-09", fda="2025-07-01", oc="Approved", company="Eli Lilly and Company", cap="Large",
          drug="Kisunla (donanemab-azbt)", indication="Early symptomatic Alzheimer's disease (existing use); new titration",
          verb="approved", what="a Kisunla (donanemab-azbt) label update with a new, more gradual titration dosing "
@@ -259,13 +286,17 @@ D = [
          drug="Biktarvy (bictegravir, emtricitabine, tenofovir alafenamide)",
          indication="HIV-1, treatment-experienced and not virologically suppressed",
          verb="approved", what="a new Biktarvy indication for people with HIV-1 who have taken antiretroviral treatment "
-                              "before and are not virologically suppressed",
-         h1g="FDA approval of a new indication", row="Biktarvy, HIV-1 treatment-experienced and not virologically suppressed",
+                              "before and are not virologically suppressed, with no known or suspected resistance to "
+                              "the integrase strand inhibitor (INSTI) class, emtricitabine or tenofovir",
+         h1g="FDA approval of a new indication",
+         row="Biktarvy, HIV-1 treatment-experienced and not virologically suppressed, no known or suspected resistance",
          record="NDA 210251 supplement 23", letter=L25 + "210251Orig1s023ltr.pdf",
          src="https://www.gilead.com/company/company-statements/2025/us-fda-approves-new-biktarvy-indication-for-people-with-hiv-who-are-treatment-experienced-and-restarting-antiretroviral-treatment",
          label="Gilead statement, July 30, 2025",
          quotes=["the U.S. Food and Drug Administration (FDA) has granted a new approval for a novel indication for "
-                 "Biktarvy"]),
+                 "Biktarvy",
+                 "who are not virologically suppressed, with no known or suspected resistance to the integrase strand "
+                 "inhibitor (INSTI) class, emtricitabine or tenofovir."]),
     dict(t="NVO", day="2025-07-31", fda="2025-07-31", oc="Approved", company="Novo Nordisk A/S", cap="Large",
          drug="Alhemo (concizumab-mtci)", indication="Prophylaxis in hemophilia A or B without inhibitors, ages 12 and older",
          verb="approved", what="Alhemo (concizumab-mtci) as once-daily prophylaxis for adults and children 12 and "
@@ -388,7 +419,7 @@ D = [
          src="https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-traditional-approval-daratumumab-and-hyaluronidase-fihj-newly-diagnosed-light-chain",
          label="FDA, November 19, 2025",
          quotes=["the Food and Drug Administration granted traditional approval to daratumumab and hyaluronidase-fihj"],
-         extra="Drugs@FDA lists the applicant as Janssen Biotech, a Johnson & Johnson company."),
+         extra="The FDA's notice names the product as \u201cDarzalex Faspro, Janssen Biotech Inc.\u201d"),
     dict(t="MNKD", day="2025-12-23", fda="2025-12-22", oc="Approved", company="MannKind Corporation", cap="Small",
          drug="Furoscix (furosemide injection)",
          indication="Edema in chronic heart failure or CKD, pediatric patients >=43 kg",
@@ -436,7 +467,8 @@ def spec(e):
     if e.get("ann_note"):
         head = f"{lead}. {e['ann_note']}"
     elif day != fda:
-        head = f"{lead}; the {e['label'].split(',')[0].split(' (')[0]} of {long(day)} announced it."
+        name = e.get("head_name") or e["label"].split(",")[0].split(" (")[0]
+        head = f"{lead}; the {name} of {long(day)} announced it."
     else:
         head = f"{lead}."
     lt = e.get("letter_label") or "Drugs@FDA"
@@ -504,6 +536,12 @@ def main():
     for e in D:
         slug = f"{e['t']}-{e['day']}"
         if f'href="/fda-decision/{slug}"' in dh:
+            # a row already posted is kept in step with the spec's row text (GILD-2025-07-30, red team 2027-01-01)
+            m = re.search(r'(<a class="row" href="/fda-decision/' + re.escape(slug)
+                          + r'">.*?<div class="d"><span class="(?:ok|bad)">(?:Approved|CRL)</span>: )(.*?)(</div></a>)', dh)
+            if m and m.group(2) != html.escape(e["row"]):
+                dh = dh[:m.start(2)] + html.escape(e["row"]) + dh[m.end(2):]
+                added += 1
             continue
         if e["oc"] == "CRL":
             row = (f'<a class="row" href="/fda-decision/{slug}"><div class="t">{e["t"]} &middot; {e["day"]} '
@@ -521,7 +559,7 @@ def main():
     if added:
         io.open(dpath, "w", encoding="utf-8").write(dh)
         subprocess.run([sys.executable, os.path.join(HERE, "fix_decisions_order.py")], check=True)
-        print(f"  /decisions: {added} rows added")
+        print(f"  /decisions: {added} rows added or brought in step")
 
     # The FDA's own action day for each approval page, as the archive records it (sync_archive_fda_dates.py keeps an
     # entry that carries a date and a basis). CRLs get none: no FDA record dates them.
@@ -532,7 +570,9 @@ def main():
         if e["oc"] != "Approved":
             continue
         slug = f"{e['t']}-{e['day']}"
-        if (arch.get(slug) or {}).get("date") == e["fda"] and (arch.get(slug) or {}).get("basis"):
+        cur = arch.get(slug) or {}
+        if (cur.get("date") == e["fda"] and cur.get("basis") and cur.get("source_url") == e["letter"]
+                and cur.get("name") == e["drug"] and cur.get("record") == e["record"]):
             continue
         cber = "CBER" in e["record"]
         arch[slug] = {"basis": ("OMW 2027-01-01: " + ("FDA CBER record read" if cber else "Drugs@FDA record read")
@@ -550,8 +590,6 @@ def main():
     n = 0
     for e in D:
         page = f"/fda-decision/{e['t']}-{e['day']}"
-        if any(x.get("page") == page and "decision archive" in x.get("was", "") for x in cor["entries"]):
-            continue
         brand = e["drug"].split(" (")[0]
         if e["oc"] == "CRL":
             was = (f"The decision archive (/decisions, from January 2025) had no entry for the complete response letter "
@@ -568,12 +606,20 @@ def main():
                       + (f"; FDA CBER approval letter (Abecma): {e['letter2']}" if e.get("letter2") else "")
                       + f"; {e['label']}: {e['src']}"
                       + (f"; {e['ann_label']}: {e['ann_src']}" if e.get("ann_src") else ""))
-        cor["entries"].append({"date": TODAY, "page": page, "was": was, "now": now, "source": source})
+        new = {"date": TODAY, "page": page, "was": was, "now": now, "source": source}
+        old = [x for x in cor["entries"] if x.get("page") == page and "decision archive" in x.get("was", "")]
+        if old:
+            # this round's own entry (dated TODAY, not yet live) is kept in step with the page's wording
+            if old[0].get("date") == TODAY and old[0] != new:
+                old[0].update(new)
+                n += 1
+            continue
+        cor["entries"].append(new)
         n += 1
     if n:
         io.open(cpath, "w", encoding="utf-8").write(
             json.dumps(cor, indent=1, ensure_ascii=craw.isascii()) + ("\n" if craw.endswith("\n") else ""))
-        print(f"  /corrections: {n} entries added, dated {TODAY}")
+        print(f"  /corrections: {n} entries added or brought in step, dated {TODAY}")
     print(f"  {len(D)} decisions checked")
 
 

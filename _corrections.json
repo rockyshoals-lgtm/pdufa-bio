@@ -4072,15 +4072,15 @@
    "date": "2027-01-01",
    "page": "/fda-decision/ONC-2025-03-04",
    "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's March 3, 2025 approval of Tevimbra (BeOne Medicines), so /decisions and the 2025 counts left it out.",
-   "now": "Added: the FDA approved TEVIMBRA (tislelizumab-jsgr) with platinum-containing chemotherapy for the first-line treatment of adults with unresectable or metastatic esophageal squamous cell carcinoma whose tumors express PD-L1 (1 or more) on March 3, 2025 (BLA 761380 original application, a new indication filed as its own BLA); BeiGene (now BeOne) release, March 4, 2025, 6:00 AM ET. The decision has its own page at /fda-decision/ONC-2025-03-04 and a row on /decisions.",
-   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761380Orig1s000ltr.pdf; BeiGene (now BeOne) release, March 4, 2025, 6:00 AM ET: https://ir.beonemedicines.com/news/tevimbra-approved-in-u-s-for-first-line-treatment-of-advanced-esophageal-squamous-cell-carcinoma-in-combination/8379a7c3-35ce-45af-82d3-164c64ecf37c"
+   "now": "Added: the FDA approved TEVIMBRA (tislelizumab-jsgr) with platinum-containing chemotherapy for the first-line treatment of adults with unresectable or metastatic esophageal squamous cell carcinoma whose tumors express PD-L1 (1 or more) on March 3, 2025 (BLA 761380 original application, a new indication filed as its own BLA); BeiGene, Ltd. release, March 4, 2025, 6:00 AM ET. The decision has its own page at /fda-decision/ONC-2025-03-04 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761380Orig1s000ltr.pdf; BeiGene, Ltd. release, March 4, 2025, 6:00 AM ET: https://ir.beonemedicines.com/news/tevimbra-approved-in-u-s-for-first-line-treatment-of-advanced-esophageal-squamous-cell-carcinoma-in-combination/8379a7c3-35ce-45af-82d3-164c64ecf37c"
   },
   {
    "date": "2027-01-01",
    "page": "/fda-decision/MRK-2025-03-19",
    "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's March 19, 2025 approval of Keytruda (Merck & Co., Inc.), so /decisions and the 2025 counts left it out.",
-   "now": "Added: the FDA granted traditional approval to pembrolizumab (KEYTRUDA) with trastuzumab and fluoropyrimidine- and platinum-containing chemotherapy for the first-line treatment of adults with HER2-positive gastric or gastroesophageal junction adenocarcinoma whose tumors express PD-L1 (CPS 1 or more) on March 19, 2025 (BLA 125514 supplement 170); FDA, March 19, 2025. The decision has its own page at /fda-decision/MRK-2025-03-19 and a row on /decisions.",
-   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s170correctedltr.pdf; FDA, March 19, 2025: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-pembrolizumab-her2-positive-gastric-or-gastroesophageal-junction-adenocarcinoma"
+   "now": "Added: the FDA granted traditional approval to pembrolizumab (KEYTRUDA) with trastuzumab, fluoropyrimidine- and platinum-containing chemotherapy for the first-line treatment of adults with locally advanced unresectable or metastatic HER2-positive gastric or gastroesophageal junction (GEJ) adenocarcinoma whose tumors express PD-L1 (CPS 1 or more) on March 19, 2025 (BLA 125514 supplement 170); FDA, March 19, 2025. The decision has its own page at /fda-decision/MRK-2025-03-19 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125514Orig1s170ltr.pdf; FDA, March 19, 2025: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-pembrolizumab-her2-positive-gastric-or-gastroesophageal-junction-adenocarcinoma"
   },
   {
    "date": "2027-01-01",
@@ -4115,7 +4115,7 @@
    "page": "/fda-decision/ONC-2025-06-11",
    "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's June 10, 2025 approval of Brukinsa (BeOne Medicines), so /decisions and the 2025 counts left it out.",
    "now": "Added: the FDA approved a tablet formulation of BRUKINSA (zanubrutinib) for the indications the capsules already held on June 10, 2025 (NDA 218785 original applications 1 and 2, a new dosage form); BeOne release, June 11, 2025. The decision has its own page at /fda-decision/ONC-2025-06-11 and a row on /decisions.",
-   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218785Orig1s000ltr.pdf; BeOne release, June 11, 2025: https://businesswire.com/news/home/20250611860939/en/U.S.-FDA-Approves-Tablet-Formulation-of-BeOnes-BRUKINSA-for-All-Approved-Indications"
+   "source": "FDA approval package, NDA 218785 Original 1 and Original 2: https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/218785Orig1s000,%20218785Orig2s000Approv.pdf; BeOne release, June 11, 2025: https://businesswire.com/news/home/20250611860939/en/U.S.-FDA-Approves-Tablet-Formulation-of-BeOnes-BRUKINSA-for-All-Approved-Indications"
   },
   {
    "date": "2027-01-01",
@@ -4156,7 +4156,7 @@
    "date": "2027-01-01",
    "page": "/fda-decision/GILD-2025-07-30",
    "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's July 30, 2025 approval of Biktarvy (Gilead Sciences, Inc.), so /decisions and the 2025 counts left it out.",
-   "now": "Added: the FDA approved a new Biktarvy indication for people with HIV-1 who have taken antiretroviral treatment before and are not virologically suppressed on July 30, 2025 (NDA 210251 supplement 23); Gilead statement, July 30, 2025. The decision has its own page at /fda-decision/GILD-2025-07-30 and a row on /decisions.",
+   "now": "Added: the FDA approved a new Biktarvy indication for people with HIV-1 who have taken antiretroviral treatment before and are not virologically suppressed, with no known or suspected resistance to the integrase strand inhibitor (INSTI) class, emtricitabine or tenofovir on July 30, 2025 (NDA 210251 supplement 23); Gilead statement, July 30, 2025. The decision has its own page at /fda-decision/GILD-2025-07-30 and a row on /decisions.",
    "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210251Orig1s023ltr.pdf; Gilead statement, July 30, 2025: https://www.gilead.com/company/company-statements/2025/us-fda-approves-new-biktarvy-indication-for-people-with-hiv-who-are-treatment-experienced-and-restarting-antiretroviral-treatment"
   },
   {
