@@ -3256,5 +3256,23 @@
   "oc": "Approved",
   "record": "BLA 761105 supplement 53",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761105Orig1s053;%20761262Orig1s019ltr.pdf"
+ },
+ "RDY-2026-08-03": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-07-31",
+  "name": "Zimrixby (rituximab-cdxx)",
+  "oc": "Approved",
+  "record": "BLA 761376 original application",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761376Orig1s000ltr.pdf"
+ },
+ "MRK-2026-10-22": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-10-16",
+  "name": "Keytruda / Keytruda Qlex (pembrolizumab)",
+  "oc": "Approved",
+  "record": "BLA 125514 supplement 191",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514s191ltrCorrected.pdf"
  }
 }
