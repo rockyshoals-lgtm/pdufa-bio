@@ -27,7 +27,6 @@ function page(pathname) {
 
 export default function handler(req, res) {
   const pathname = String(req.url || '/').split('?')[0].split('#')[0];
-  res.setHeader('X-Robots-Tag', 'noindex');
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     res.statusCode = 404; res.setHeader('Content-Type', 'text/plain; charset=utf-8'); res.end('Not found\n'); return;
   }
@@ -39,6 +38,7 @@ export default function handler(req, res) {
     res.setHeader('Location', hit.to); res.end(); return;
   }
   res.statusCode = 404;
+  res.setHeader('X-Robots-Tag', 'noindex');
   if (pathname.startsWith('/api/')) {
     res.setHeader('Content-Type', 'application/json; charset=utf-8');
     res.end(JSON.stringify({ error: 'not_found', message: 'No such endpoint. The list of endpoints is at https://www.pdufa.bio/developers' }));
