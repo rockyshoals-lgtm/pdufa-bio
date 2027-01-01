@@ -35,6 +35,7 @@ from readout_links import drug_page as _drug_page, drug_title as _drug_title  # 
 from readout_tip import is_tip, LABEL as TIP_LABEL  # noqa: E402
 from readout_interim import interim as _interim  # noqa: E402
 from whole_decision_names import page_names as _page_names, whole as _whole  # noqa: E402
+from copyright_year import COPYRIGHT_YEAR   # footer year = build's Eastern year (2027-01-01)
 SITE = os.path.join(HERE, 'pdufa_site_src')
 TODAY = dt.date.today().isoformat()
 try:
@@ -162,7 +163,7 @@ FOOTER = ('<footer><b>Not affiliated with or endorsed by the FDA.</b> pdufa.bio 
           'and remain the property of their owners. <b>Informational and educational only, not '
           'investment advice.</b> Data and historical statistics only; no trade recommendations and '
           'no individual-drug approval probabilities. Verify every date and outcome against primary '
-          'FDA / SEC / company filings. &copy; 2026 pdufa.bio</footer>')
+          'FDA / SEC / company filings. &copy; ' + COPYRIGHT_YEAR + ' pdufa.bio</footer>')
 
 MON = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 

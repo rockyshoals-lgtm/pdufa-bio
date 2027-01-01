@@ -12,6 +12,7 @@ The hub answers the three questions the biotech community is actually asking:
 import json, os, re, time
 import datetime as dt
 import urllib.request, urllib.error
+from copyright_year import COPYRIGHT_YEAR   # footer year = build's Eastern year (2027-01-01)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -578,7 +579,7 @@ Page compiled {TODAY.isoformat()} and updated as new filings are published.</p>
 independent service. <b>Informational and educational only. Not investment advice.</b> This page contains factual
 statements, filed document text, and historical price statistics only; it makes no forecast and no recommendation
 about any security. Event-driven readout timing, interim results and corporate transactions are inherently uncertain.
-Verify every figure against primary FDA, SEC and company filings before acting. &copy; 2026 pdufa.bio</div>
+Verify every figure against primary FDA, SEC and company filings before acting. &copy; {COPYRIGHT_YEAR} pdufa.bio</div>
 </main><script src="/cmdk.js" defer></script></body></html>"""
 
     from sls_resolution import resolve  # announcements since the absence claims were written

@@ -32,6 +32,7 @@ DATASET = os.path.join(SITE, "api", "v1", "dataset.mjs")
 OUTDIR = os.path.join(SITE, "pdufa")
 
 from build_drug_pages import clean_name, slugify, esc  # same validator, same slugs
+from copyright_year import COPYRIGHT_YEAR   # footer year = build's Eastern year (2027-01-01)
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
           "September", "October", "November", "December"]
@@ -73,7 +74,7 @@ FOOTER = ('<footer><b>Not affiliated with or endorsed by the FDA.</b> pdufa.bio 
           'adviser or broker-dealer and does not recommend trades or publish individual-drug '
           'approval probabilities. Verify every date and outcome against primary FDA, SEC or '
           'company filings. Data is provided as is, without warranty of any kind, and past '
-          'behaviour does not predict future outcomes.<br><br>&copy; 2026 pdufa.bio. '
+          'behaviour does not predict future outcomes.<br><br>&copy; ' + COPYRIGHT_YEAR + ' pdufa.bio. '
           'All rights reserved.</footer>')
 
 

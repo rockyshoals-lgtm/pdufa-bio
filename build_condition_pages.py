@@ -38,6 +38,7 @@ import json
 import os
 import re
 import sys
+from copyright_year import COPYRIGHT_YEAR   # footer year = build's Eastern year (2027-01-01)
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -155,7 +156,7 @@ NAV = ('<a href="/calendar">Calendar</a><a href="/readouts">Readouts</a><a href=
 FOOTER = ('<footer><b>Not affiliated with or endorsed by the FDA.</b> pdufa.bio is owned and operated by Odin Catalyst LLC, an independent service; "FDA", "PDUFA", and all'
           'company, drug, and ticker names are used descriptively and remain the property of their owners. <b>Informational and '
           'educational only. Not investment advice.</b> No individual-drug approval probabilities; verify every date and '
-          'outcome against primary FDA / SEC / company filings. &copy; 2026 Odin Catalyst LLC &middot; pdufa.bio</footer>')
+          'outcome against primary FDA / SEC / company filings. &copy; ' + COPYRIGHT_YEAR + ' Odin Catalyst LLC &middot; pdufa.bio</footer>')
 
 
 def shell(title, desc, canonical, body, jsonld=""):

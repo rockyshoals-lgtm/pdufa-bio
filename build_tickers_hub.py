@@ -17,6 +17,7 @@ import argparse, json, os, re, sys
 from held_rows import held as _held  # 2026-12-24
 from site_windows import readout_window_words  # 2026-12-26 (red team, PR 985)
 import datetime as dt
+from copyright_year import COPYRIGHT_YEAR   # footer year = build's Eastern year (2027-01-01)
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -191,7 +192,7 @@ site is sourced to a primary FDA, SEC or company filing. Free, no login.</p>
 <div class="legal"><a href="/about" style="color:#8aa0bf">About</a> &middot; <a href="/corrections" style="color:#8aa0bf">Corrections</a> &middot; <a href="/methodology" style="color:#8aa0bf">Methodology</a> &middot; <a href="/developers" style="color:#8aa0bf">API</a><br><br>
 <b>Not affiliated with or endorsed by the FDA.</b> pdufa.bio is an independent service.
 <b>Informational and educational only. Not investment advice.</b> Verify every date and outcome against
-primary FDA / SEC / company filings. &copy; 2026 pdufa.bio</div>
+primary FDA / SEC / company filings. &copy; {COPYRIGHT_YEAR} pdufa.bio</div>
 </main><script src="/cmdk.js" defer></script></body></html>"""
 
     print(f"/tickers: {len(tickers)} tickers, {len(letters)} letter groups, "

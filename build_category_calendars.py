@@ -4,6 +4,7 @@ categorized output (catalysts_public.csv has a `category` field: drug/readout/de
 Matches the LIVE pdufa.bio/calendar design (same CSS/nav/footer), facts-only, source-linked.
 Usage:  python build_category_calendars.py [catalysts_public.csv] [out_dir]"""
 import sys, os, csv, html, re, datetime as dt
+from copyright_year import COPYRIGHT_YEAR   # footer year = build's Eastern year (2027-01-01)
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "catalysts_public.csv"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "site_category_pages"
@@ -34,7 +35,7 @@ FOOTER = ('<footer><b>Not affiliated with or endorsed by the FDA.</b> pdufa.bio 
           '"FDA", "PDUFA", and all company, drug, and ticker names are used descriptively and remain the property '
           'of their owners. <b>Informational and educational only ' + DASH + ' not investment advice.</b> Data and historical '
           'statistics only; no trade recommendations and no individual-drug approval probabilities. Verify every date '
-          'and outcome against primary FDA / SEC / company filings. &copy; 2026 pdufa.bio</footer>')
+          'and outcome against primary FDA / SEC / company filings. &copy; ' + COPYRIGHT_YEAR + ' pdufa.bio</footer>')
 
 def esc(s): return html.escape(str(s or "").strip())
 def _plain(s): return re.sub(r"<[^>]+>","",str(s))
