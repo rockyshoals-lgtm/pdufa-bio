@@ -175,7 +175,7 @@ KEPT = re.compile(r"the last \d+ recorded daily closes: [A-Z][a-z]{2} \d{1,2}, \
 KEPT_NOTE = " Kept from an earlier rebuild: the price feed has returned no newer closes since, so later closes may be missing."
 
 
-def keep_last_good(old, ticker, today):
+def keep_last_good(old, ticker, today, target=None):
     """2027-01-01: the last chart drawn from current closes, kept (with its last close date stated) when a later
     rebuild's feed fails, or None.
 
@@ -200,6 +200,15 @@ def keep_last_good(old, ticker, today):
     tk = html.escape(ticker)
     old = re.sub(r"<h2>" + re.escape(tk) + r" share price, (?:last \d+ daily closes|\d+ daily closes to [^<]*)</h2>",
                  lambda _m: f"<h2>{tk} share price, daily closes to {short(last.isoformat())}</h2>", old, count=1)
+    # "the latest close" was true when drawn; a kept chart's last close is only the latest the feed returned
+    old = re.sub(r"(\d{4}), the latest close(?! the price feed returned)\.", r"\1, the latest close the price feed returned.",
+                 old, count=1)
+    # the target sentence follows the page's target today, not the day the chart was drawn
+    old = re.sub(r" The PDUFA target date, [^.<]*?\d{4}, is after the last close shown\.", "", old, count=1)
+    if target and target > last.isoformat():
+        old = old.replace(", the latest close the price feed returned.",
+                          f", the latest close the price feed returned. The PDUFA target date, {short(target)}, is "
+                          f"after the last close shown.", 1)
     if KEPT_NOTE.strip() not in old:
         old = re.sub(r"(Historical prices, not a forecast\.)(</div>)", lambda x: x.group(1) + KEPT_NOTE + x.group(2),
                      old, count=1)
@@ -334,7 +343,7 @@ def main():
                 hit = m or mm
                 kept = None
                 if pending and "<svg" not in block and mm:
-                    kept = keep_last_good(mm.group(0), ticker, today)
+                    kept = keep_last_good(mm.group(0), ticker, today, target)
                     block = kept or block
                 new = new[:hit.start()] + block + new[hit.end():]
                 n["kept" if kept else "drawn" if "<svg" in block else ("nochart" if pending else "decided")] += 1
@@ -356,7 +365,8 @@ def main():
     if not a.dry_run and cache and not a.no_prices:
         json.dump(cache, open(CACHE, "w"), separators=(",", ":"))
     if n["drawn"] + n["kept"] + n["nochart"] and n["nochart"] + n["kept"] > n["drawn"] and not a.no_prices:
-        print(f"::warning::event pages: {n['nochart']} price chart(s) withheld, {n['drawn']} drawn; check the price "
+        print(f"::warning::event pages: {n['nochart']} price chart(s) withheld, {n['kept']} kept from an earlier rebuild, "
+              f"{n['drawn']} drawn; check the price "
               f"feed (FMP_API_KEY) if this persists")
     print(f"event page currency: {n['pages']} page(s) changed; charts {n['drawn']} drawn to the latest close, "
           f"{n['kept']} kept from an earlier rebuild with their last close date, {n['nochart']} withheld (no current closes), {n['decided']} removed (no decision ahead); month chips fixed on {n['chips']}, related rows on "
