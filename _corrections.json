@@ -4039,6 +4039,27 @@
    "was": "The application line said MAC lung disease as part of a combination regimen, which is also the approved use, without saying what is new.",
    "now": "It says the supplement would expand use beyond refractory MAC lung disease to eligible patients, including newly diagnosed ones, in Insmed's words.",
    "source": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126041097/ef20084500_ex99-1.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/ticker/EIKN",
+   "was": "Eikon's TeLuRide-008 readout (EIK1001 with pembrolizumab and chemotherapy, first-line stage 4 NSCLC, second half of 2027) was named “prespecified interim…”, cut before what the interim is for.",
+   "now": "It is named as Eikon describes it: a prespecified interim analysis for dose selection. The second half of 2027 is unchanged.",
+   "source": "https://www.globenewswire.com/news-release/2026/11/12/3401358/0/en/eikon-therapeutics-reports-third-quarter-2026-financial-results-and-provides-clinical-updates.html"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/ticker/ZLAB",
+   "was": "Zai Lab's DLLEVATE row (zocilurtatug pelitecan, small cell lung cancer, second line or later) showed on the site's lists as “... Phase 3 DLLEVATE”, which read as a firm readout in the second half of 2027.",
+   "now": "It is named a potential interim analysis, as Zai Lab's filing says (“with a potential interim analysis in the second half of 2027”). The window is unchanged.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026070517/zlab-2026115x8kex991.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/ticker/PFE",
+   "was": "Pfizer's MEVPRO-2 readout (mevrometostat with enzalutamide, mCRPC) was listed for 2027, the whole year.",
+   "now": "It is listed for Q4 2027, Pfizer's own corrected statement on its Q3 2026 call: “Just to correct, MEVPRO-2 is actually Q4 2027”.",
+   "source": "https://s206.q4cdn.com/795948973/files/content_files/PFE-USQ_Transcript_2026-11-03.pdf"
   }
  ],
  "legacy": [

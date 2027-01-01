@@ -17766,7 +17766,8 @@ export default [
    "market_cap_usd": null,
    "source": "trial-estimate (not company-confirmed)",
    "source_url": "https://clinicaltrials.gov/study/NCT06263231",
-   "ta_basis": "ClinicalTrials.gov conditions: Sarcoma,Soft Tissue"
+   "ta_basis": "ClinicalTrials.gov conditions: Sarcoma,Soft Tissue",
+   "red_team": "2027-01-01 (0101d): Registry re-read: NCT06263231 RECRUITING, verified 2026-08, primary completion 2027-12 (estimated), enrollment 333 (estimated). Intensity 8-K Ex 99.1 (Nov 5, 2026): \u201cNew patient enrollment activities resumed in the third quarter of 2026.\u201d; Q3 10-Q: \u201cPrior to this pause, the trial had enrolled 21 patients.\u201d No company readout timing, so the registry estimate stays, shown as a registry estimate. Held."
   },
   "dm": "2027-12"
  },
@@ -32238,7 +32239,7 @@ export default [
   "company": "Zai Lab Limited",
   "d": "2027-12-31",
   "dp": "year",
-  "name": "zocilurtatug pelitecan (zoci, DLL3 ADC) Global pivotal Phase 3 DLLEVATE Potential Phase\u2026",
+  "name": "zocilurtatug pelitecan (zoci) Phase 3 DLLEVATE potential interim analysis",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -32256,11 +32257,11 @@ export default [
    "guided_label": "in the second half of 2027",
    "guided_form": "8-K",
    "guided_filed": "2026-11-05",
-   "guidance_text": "Complete enrollment in the global pivotal Phase 3 DLLEVATE study followed by a potential interim analysis ... in the second half of 2027.",
+   "guidance_text": "Registrational global Phase 3 DLLEVATE study evaluating zoci in 2L+ SCLC is ongoing, with a potential interim analysis in the second half of 2027",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026070517/zlab-2026115x8kex991.htm",
    "source": "company guidance (SEC filing)",
    "readout_described": "Potential Phase 3 interim analysis",
-   "red_team": "2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Zai Lab's Q3 2026 release (8-K Ex 99.1, Nov 5, 2026). Milestones: 'Complete enrollment in the global pivotal Phase 3 DLLEVATE study followed by a potential interim analysis in the second half of 2027.' Interim is 'potential' as labeled.",
+   "red_team": "2027-01-01 (0101d): Zai Lab 8-K Ex 99.1 (Nov 5, 2026) re-read: \u201cRegistrational global Phase 3 DLLEVATE study evaluating zoci in 2L+ SCLC is ongoing, with a potential interim analysis in the second half of 2027\u201d. The interim is only potential; the name now leads with that, and the quote is the whole sentence. Window unchanged. 2026-11-25: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Zai Lab's Q3 2026 release (8-K Ex 99.1, Nov 5, 2026). Milestones: 'Complete enrollment in the global pivotal Phase 3 DLLEVATE study followed by a potential interim analysis in the second half of 2027.' Interim is 'potential' as labeled.",
    "date_history": [
     {
      "date": "2027-12-31",
@@ -41269,7 +41270,7 @@ export default [
    "source_url": "https://s206.q4cdn.com/795948973/files/doc_financials/2026/q3/Q3-2026-Earnings-Conference-Call-Prepared-Remarks-FINAL.pdf",
    "source": "company guidance (company release)",
    "readout_described": "readout (primary analysis)",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Pfizer Q3 2026 prepared remarks (s206.q4cdn.com, Pfizer IR): quote verbatim. Transcript adds Boshoff 'MEVPRO-1 will now read out Q1 2027' and 'around February'. NCT06551324 is MEVPRO-1 (post-abiraterone mCRPC). No newer release found.",
+   "red_team": "2027-01-01 (0101d): The quoted remarks name no phase; Phase 3 is backed by Pfizer's registry record NCT06551324 (phase_source). 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Pfizer Q3 2026 prepared remarks (s206.q4cdn.com, Pfizer IR): quote verbatim. Transcript adds Boshoff 'MEVPRO-1 will now read out Q1 2027' and 'around February'. NCT06551324 is MEVPRO-1 (post-abiraterone mCRPC). No newer release found.",
    "nct_stated": "NCT06551324",
    "date_history": [
     {
@@ -41277,7 +41278,13 @@ export default [
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-11-03)"
     }
    ],
-   "ta_basis": "company-stated indication: metastatic castration-resistant prostate cancer"
+   "ta_basis": "company-stated indication: metastatic castration-resistant prostate cancer",
+   "phase_source": {
+    "url": "https://clinicaltrials.gov/study/NCT06551324",
+    "quote": "A PHASE 3, RANDOMIZED, OPEN-LABEL STUDY OF PF-06821497 (MEVROMETOSTAT) IN COMBINATION WITH ENZALUTAMIDE",
+    "note": "Pfizer's registry record for MEVPRO-1 (phase PHASE3, sponsor Pfizer).",
+    "checked": "2027-01-01"
+   }
   },
   "dm": "2027-03"
  },
@@ -41286,7 +41293,7 @@ export default [
   "t": "PFE",
   "company": "Pfizer Inc.",
   "d": "2027-12-31",
-  "dp": "year",
+  "dp": "quarter",
   "name": "mevrometostat Phase 3 MEVPRO-2 readout",
   "type": "Readout",
   "ta": "Oncology",
@@ -41300,25 +41307,37 @@ export default [
    "market_cap_usd": null,
    "program": "mevrometostat",
    "trial": "Phase 3 MEVPRO-2",
-   "guided_precision": "year",
-   "guided_window": "2027",
-   "guided_label": "2027 (spoken on call: Q3 2027, self-corrected to Q4 2027;\u2026",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q4",
+   "guided_label": "Q4 2027",
    "guided_form": "company presentation",
    "guided_filed": "2026-11-03",
    "guidance_text": "Just to correct, MEVPRO-2 is actually Q4 2027, the update in clinicaltrials.gov.",
    "source_url": "https://s206.q4cdn.com/795948973/files/content_files/PFE-USQ_Transcript_2026-11-03.pdf",
    "source": "company guidance (company release)",
    "readout_described": "readout",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Changed precision quarter->year, window 2027-01-01..2027-12-31, timing_stated. Only basis is a spoken self-correction on the Q3 call (LSEG transcript on Pfizer IR): Boshoff said 'MEVPRO-2 Q3 2027' then 'Just to correct, MEVPRO-2 is actually Q4 2027'. No written company statement found: prepared\u2026",
+   "red_team": "2027-01-01 (0101d): Window set to Q4 2027, Pfizer's own corrected word on the Q3 call (Boshoff: \u201cJust to correct, MEVPRO-2 is actually Q4 2027, the update in clinicaltrials.gov.\u201d). Registry NCT06629779: primary completion 2027-09-30 (estimated), consistent with a Q4 readout. Phase 3 backed by that record (phase_source). 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Changed precision quarter->year, window 2027-01-01..2027-12-31, timing_stated. Only basis is a spoken self-correction on the Q3 call (LSEG transcript on Pfizer IR): Boshoff said 'MEVPRO-2 Q3 2027' then 'Just to correct, MEVPRO-2 is actually Q4 2027'. No written company statement found: prepared\u2026",
    "nct_stated": "NCT06629779",
    "date_history": [
     {
      "date": "2027-12-31",
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-11-03)"
+    },
+    {
+     "date": "2027-12-31",
+     "changed": "2027-01-01",
+     "why": "Pfizer's Q3 2026 call (transcript on Pfizer IR, Nov 3, 2026): \u201cJust to correct, MEVPRO-2 is actually Q4 2027, the update in clinicaltrials.gov.\u201d Window was 2027 (the whole year), now Q4 2027; date key unchanged."
     }
    ],
-   "ta_basis": "company-stated indication: metastatic castration-resistant prostate cancer"
-  }
+   "ta_basis": "company-stated indication: metastatic castration-resistant prostate cancer",
+   "phase_source": {
+    "url": "https://clinicaltrials.gov/study/NCT06629779",
+    "quote": "A PHASE 3, RANDOMIZED, DOUBLE BLIND, PLACEBO CONTROLLED STUDY OF PF-06821497 (MEVROMETOSTAT) WITH ENZALUTAMIDE IN METASTATIC CASTRATION RESISTANT PROSTATE CANCER (MEVPRO-2)",
+    "note": "Pfizer's registry record for MEVPRO-2 (phase PHASE3, sponsor Pfizer).",
+    "checked": "2027-01-01"
+   }
+  },
+  "dm": "2027-12"
  },
  {
   "id": "readout_pfe_2027-12-31-amylin",
@@ -41424,14 +41443,20 @@ export default [
    "source_url": "https://investor.regeneron.com/static-files/b9e581a3-65e6-4902-9afa-732fc8c6a92a",
    "source": "company guidance (company release)",
    "readout_described": "initial results",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Indication narrowed to the source's words 'multiple myeloma who received at least one prior line of therapy'. Quote verbatim (Yancopoulos, REGN Q3 transcript on REGN IR); drug field uses generic linvoseltamab. Distinct from bp3-07/08 and from site row LINKER-AL2 (AL amyloidosis Ph1/2). Nov 19 ASH\u2026",
+   "red_team": "2027-01-01 (0101d): The quoted call remark names no phase; Phase 3 is backed by Regeneron's 10-K filed 2026-02-04 (\u201cPhase 3 confirmatory trial (LINKER-MM3)\u201d, phase_source). 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Indication narrowed to the source's words 'multiple myeloma who received at least one prior line of therapy'. Quote verbatim (Yancopoulos, REGN Q3 transcript on REGN IR); drug field uses generic linvoseltamab. Distinct from bp3-07/08 and from site row LINKER-AL2 (AL amyloidosis Ph1/2). Nov 19 ASH\u2026",
    "date_history": [
     {
      "date": "2027-12-31",
      "note": "created 2026-11-26 from the company's own statement (company presentation 2026-10-30)"
     }
    ],
-   "ta_basis": "company-stated indication: multiple myeloma, at least one prior line of therapy"
+   "ta_basis": "company-stated indication: multiple myeloma, at least one prior line of therapy",
+   "phase_source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm",
+    "quote": "Completed enrollment in Phase 3 confirmatory trial (LINKER-MM3) in relapsed/refractory multiple myeloma",
+    "note": "Regeneron 10-K filed 2026-02-04, clinical programs table, Lynozyfic row.",
+    "checked": "2027-01-01"
+   }
   }
  },
  {
@@ -41708,7 +41733,7 @@ export default [
   "company": "Eikon Therapeutics, Inc.",
   "d": "2027-12-31",
   "dp": "year",
-  "name": "EIK1001 + pembrolizumab + chemotherapy Phase 2/3 TeLuRide-008 prespecified interim\u2026",
+  "name": "EIK1001 combination Phase 2/3 TeLuRide-008 interim analysis (dose selection)",
   "type": "Readout",
   "ta": "Oncology",
   "cap": "",
@@ -41730,7 +41755,7 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/11/12/3401358/0/en/eikon-therapeutics-reports-third-quarter-2026-financial-results-and-provides-clinical-updates.html",
    "source": "company guidance (company release)",
    "readout_described": "prespecified interim analysis (dose selection)",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Eikon Q3 2026 release: Key Upcoming Milestones sentence confirmed contiguous; replaced stitched quote with verbatim excerpt. Release gives TeLuRide-008 as NCT07365319 (CT.gov confirms: EIK1001 + pembrolizumab + chemo, stage 4 NSCLC, Phase 2/3), so nct_id set (NCT06246110 is not it). H2 2027\u2026",
+   "red_team": "2027-01-01 (0101d): Eikon Q3 2026 release (Nov 12, 2026) re-read: \u201cThe trial is actively enrolling, with a prespecified interim analysis for dose selection\u201d, \u201canticipated in the second half of 2027.\u201d The name was cut before \u201cdose selection\u201d; it now says it. Window unchanged. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened Eikon Q3 2026 release: Key Upcoming Milestones sentence confirmed contiguous; replaced stitched quote with verbatim excerpt. Release gives TeLuRide-008 as NCT07365319 (CT.gov confirms: EIK1001 + pembrolizumab + chemo, stage 4 NSCLC, Phase 2/3), so nct_id set (NCT06246110 is not it). H2 2027\u2026",
    "nct_stated": "NCT07365319",
    "date_history": [
     {
