@@ -6571,21 +6571,6 @@
   "status": "unmeasured",
   "tier": null
  },
- "FSNUY|2025-10-29": {
-  "accession": null,
-  "cik": 904868,
-  "classes": null,
-  "eve_date": "2025-10-28",
-  "eve_price": null,
-  "form": null,
-  "mcap": null,
-  "price_source": null,
-  "reason": "foreign filer / ADR",
-  "shares": null,
-  "shares_asof": null,
-  "status": "unmeasured",
-  "tier": null
- },
  "GEHC|2024-09-27": {
   "accession": null,
   "cik": 1932393,
