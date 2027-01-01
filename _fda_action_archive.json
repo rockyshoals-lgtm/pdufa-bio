@@ -46,6 +46,15 @@
   "record": "NDA 211675 S-028 (with NDA 218347 S-005), corrected letter; effective action date October 10, 2025",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s028,218347Orig1s005Correctedltr.pdf"
  },
+ "ABBV-2025-11-05": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-11-04",
+  "name": "Linzess (linaclotide)",
+  "oc": "Approved",
+  "record": "NDA 202811 supplement 22",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202811Orig1s022ltr.pdf"
+ },
  "ABBV-2025-11-18": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -106,6 +115,15 @@
   "oc": "Approved",
   "record": "BLA 761105 S-045",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761105Orig1s045;761262Orig1s016ltr.pdf"
+ },
+ "ABBV-2026-10-23": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-10-23",
+  "name": "Skyrizi (risankizumab-rzaa)",
+  "oc": "Approved",
+  "record": "BLA 761105 supplement 53",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761105Orig1s053;%20761262Orig1s019ltr.pdf"
  },
  "ABBV-2026-11-23": {
   "checked": "2026-12-06",
@@ -350,6 +368,15 @@
   "oc": "CRL",
   "record": "BLA 761403 CRL",
   "source_url": "https://download.open.fda.gov/crl/CRL_BLA761403_20260226.pdf"
+ },
+ "AMPH-2026-06-16": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-06-16",
+  "name": "Rextovy (naloxone hydrochloride)",
+  "oc": "Approved",
+  "record": "NDA 208969 supplement 2",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208969s002ltr.pdf"
  },
  "AMRX-2025-01-23": {
   "basis": "OMW 2026-12-25: FDA record read (Drugs@FDA approval date 01/10/2025; no letter posted)",
@@ -720,6 +747,15 @@
    "BREZTRI"
   ]
  },
+ "AZN-2026-05-14": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-05-13",
+  "name": "Fasenra (benralizumab)",
+  "oc": "Approved",
+  "record": "BLA 761070 supplement 23",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761070Orig1s023correctedltr.pdf"
+ },
  "AZN-2026-05-15": {
   "basis": "OMW 2026-12-25: FDA record read (signed 05/15/2026 3:59 PM)",
   "checked": "2026-12-25",
@@ -806,6 +842,42 @@
    "Klygefa",
    "gefurulimab"
   ]
+ },
+ "BAYRY-2025-04-10": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-04-09",
+  "name": "Vitrakvi (larotrectinib)",
+  "oc": "Approved",
+  "record": "NDA 210861 supplement 12 and NDA 211710 supplement 10",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210861Orig1s012ltr.pdf"
+ },
+ "BAYRY-2025-05-19": {
+  "basis": "OMW 2027-01-01: FDA CBER record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-05-14",
+  "name": "Jivi (antihemophilic factor, recombinant, PEGylated-aucl)",
+  "oc": "Approved",
+  "record": "STN 125661/972, a CBER supplement approval",
+  "source_url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-supplement-noteworthy-approvals"
+ },
+ "BAYRY-2025-06-03": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-06-03",
+  "name": "Nubeqa (darolutamide)",
+  "oc": "Approved",
+  "record": "NDA 212099 supplement 8",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212099Orig1s008ltr.pdf"
+ },
+ "BAYRY-2025-07-14": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-07-11",
+  "name": "Kerendia (finerenone)",
+  "oc": "Approved",
+  "record": "NDA 215341 supplement 9",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215341Orig1s009ltr.pdf"
  },
  "BAYRY-2025-10-24": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
@@ -944,6 +1016,24 @@
   "oc": "Approved",
   "record": "BLA 125554 S-129",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125554Orig1s129ltr.pdf"
+ },
+ "BMY-2025-04-17": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-04-17",
+  "name": "Camzyos (mavacamten)",
+  "oc": "Approved",
+  "record": "NDA 214998 supplement 10",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214998Orig1s010ltr.pdf"
+ },
+ "BMY-2025-06-26": {
+  "basis": "OMW 2027-01-01: FDA CBER record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-06-26",
+  "name": "Breyanzi (lisocabtagene maraleucel) and Abecma (idecabtagene vicleucel)",
+  "oc": "Approved",
+  "record": "STN 125714/591 for Breyanzi and STN 125736/488 for Abecma, CBER supplement approvals",
+  "source_url": "https://www.fda.gov/media/187950/download"
  },
  "BMY-2025-12-04": {
   "basis": "held-page audit 2026-11-26: FDA record read directly",
@@ -1166,6 +1256,15 @@
   "record": "NDA 220018 / NDA 220020",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220018"
  },
+ "GILD-2025-07-30": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-07-30",
+  "name": "Biktarvy (bictegravir, emtricitabine, tenofovir alafenamide)",
+  "oc": "Approved",
+  "record": "NDA 210251 supplement 23",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210251Orig1s023ltr.pdf"
+ },
  "GILD-2026-02-06": {
   "checked": "2026-12-29",
   "name": "Yescarta (axicabtagene ciloleucel) - label update, primary CNS lymphoma",
@@ -1174,6 +1273,15 @@
    "Yescarta",
    "axicabtagene"
   ]
+ },
+ "GILD-2026-04-02": {
+  "basis": "OMW 2026-12-31: FDA CBER approvals page read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-04-01",
+  "name": "Tecartus (brexucabtagene autoleucel)",
+  "oc": "Approved",
+  "record": "CBER supplement approval, April 1, 2026 (ZUMA-2 final report)",
+  "source_url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-supplement-noteworthy-approvals"
  },
  "GILD-2026-05-26": {
   "checked": "2026-10-03",
@@ -1284,6 +1392,15 @@
   "record": "BLA 761458 Original 1",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761458"
  },
+ "GSK-2026-03-10": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-03-09",
+  "name": "Wellcovorin (leucovorin calcium)",
+  "oc": "Approved",
+  "record": "NDA 018342 supplement 15",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/018342Orig1s015ltr.pdf"
+ },
  "GSK-2026-03-13": {
   "basis": "red team 2026-11-18: FDA record read directly",
   "checked": "2026-11-18",
@@ -1304,6 +1421,15 @@
   "terms": [
    "Linerixibat"
   ]
+ },
+ "GSK-2026-08-25": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-08-25",
+  "name": "Tivicay PD (dolutegravir sodium)",
+  "oc": "Approved",
+  "record": "NDA 213983 supplement 7 and NDA 204790 supplement 34 (ViiV Healthcare)",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/204790Orig1s034,213983Orig1s007ltr.pdf"
  },
  "HALO-2026-03-05": {
   "checked": "2026-10-03",
@@ -1425,6 +1551,15 @@
   "record": "NDA 220707 CRL",
   "source_url": "https://download.open.fda.gov/crl/CRL_NDA220707_20260213.pdf"
  },
+ "IRWD-2025-11-05": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-11-04",
+  "name": "Linzess (linaclotide)",
+  "oc": "Approved",
+  "record": "NDA 202811 supplement 22",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202811Orig1s022ltr.pdf"
+ },
  "IRWD-2026-05-27": {
   "basis": "red team 2026-11-18: FDA record read directly (Drugs@FDA NDA 202811, SUPPL-23 action date 05/21/2026; 6 days before the announcement, outside the sync's 0-4 day rule)",
   "checked": "2026-11-18",
@@ -1516,6 +1651,24 @@
   "record": "BLA 761061 S-028 and S-029",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761061Orig1s028s029ltr.pdf"
  },
+ "JNJ-2025-10-07": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-10-07",
+  "name": "Simponi (golimumab)",
+  "oc": "Approved",
+  "record": "BLA 125289 supplement 157",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125289Orig1s157ltr.pdf"
+ },
+ "JNJ-2025-10-10": {
+  "basis": "OMW 2027-01-01: FDA CBER record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-10-10",
+  "name": "Carvykti (ciltacabtagene autoleucel)",
+  "oc": "Approved",
+  "record": "STN 125746/249, a CBER supplement approval",
+  "source_url": "https://www.fda.gov/media/189221/download"
+ },
  "JNJ-2025-11-06": {
   "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
   "checked": "2026-12-24",
@@ -1533,6 +1686,15 @@
   "oc": "Approved",
   "record": "BLA 761145 S-029",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761145Orig1s029ltr.pdf"
+ },
+ "JNJ-2025-11-19": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-11-19",
+  "name": "Darzalex Faspro (daratumumab and hyaluronidase-fihj)",
+  "oc": "Approved",
+  "record": "BLA 761145 supplement 32",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761145Orig1s032ltr.pdf"
  },
  "JNJ-2025-12-15": {
   "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
@@ -1587,6 +1749,15 @@
    "icotrokinra"
   ]
  },
+ "JNJ-2026-04-27": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-04-24",
+  "name": "Caplyta (lumateperone)",
+  "oc": "Approved",
+  "record": "NDA 209500 supplement 17",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/209500Orig1s017ltr.pdf"
+ },
  "JNJ-2026-05-29": {
   "checked": "2026-10-03",
   "class": "EFFICACY",
@@ -1599,6 +1770,24 @@
    "TREMFYA",
    "guselkumab"
   ]
+ },
+ "JNJ-2026-08-24": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-08-24",
+  "name": "Imaavy (nipocalimab-aahu)",
+  "oc": "Approved",
+  "record": "BLA 761430 supplement 2",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761430Orig1s002ltr.pdf"
+ },
+ "JNJ-2026-08-28": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-08-28",
+  "name": "Stelara (ustekinumab)",
+  "oc": "Approved",
+  "record": "BLA 761044 supplement 21 and BLA 125261 supplement 173",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761044Orig1s021,125261Orig1s173ltr.pdf"
  },
  "JNJ-2026-11-05": {
   "checked": "2026-11-20",
@@ -1657,6 +1846,15 @@
   "record": "NDA 220305",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220305"
  },
+ "LEGN-2025-10-10": {
+  "basis": "OMW 2027-01-01: FDA CBER record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-10-10",
+  "name": "Carvykti (ciltacabtagene autoleucel)",
+  "oc": "Approved",
+  "record": "STN 125746/249, a CBER supplement approval",
+  "source_url": "https://www.fda.gov/media/189221/download"
+ },
  "LENZ-2025-07-31": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -1689,6 +1887,24 @@
    "FILSPARI",
    "sparsentan"
   ]
+ },
+ "LLY-2025-06-25": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-06-23",
+  "name": "Amyvid (florbetapir F 18)",
+  "oc": "Approved",
+  "record": "NDA 202008 supplement 46",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202008Orig1s046ltr.pdf"
+ },
+ "LLY-2025-07-09": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-07-01",
+  "name": "Kisunla (donanemab-azbt)",
+  "oc": "Approved",
+  "record": "BLA 761248 supplement 4",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761248Orig1s004ltr.pdf"
  },
  "LLY-2025-09-25": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
@@ -1743,6 +1959,15 @@
    "EBGLYSS",
    "lebrikizumab-lbkz"
   ]
+ },
+ "LLY-2026-07-14": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-07-14",
+  "name": "Retevmo (selpercatinib)",
+  "oc": "Approved",
+  "record": "NDA 213246 supplement 17 and NDA 218160 supplement 7",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s017,218160Orig1s007ltr.pdf"
  },
  "LLY-2026-08-27": {
   "checked": "2026-12-29",
@@ -1849,6 +2074,24 @@
   "record": "NDA 218571",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218571"
  },
+ "MNKD-2025-12-23": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-12-22",
+  "name": "Furoscix (furosemide injection)",
+  "oc": "Approved",
+  "record": "NDA 209988 supplement 4",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209988Orig1s004ltr.pdf"
+ },
+ "MNKD-2026-01-26": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-01-23",
+  "name": "Afrezza (insulin human) inhalation powder",
+  "oc": "Approved",
+  "record": "NDA 022472 supplement 27",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/022472Orig1s027ltr.pdf"
+ },
  "MNKD-2026-05-29": {
   "checked": "2026-10-03",
   "class": "EFFICACY",
@@ -1861,6 +2104,15 @@
    "Afrezza",
    "Technosphere"
   ]
+ },
+ "MRK-2025-03-19": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-03-19",
+  "name": "Keytruda (pembrolizumab)",
+  "oc": "Approved",
+  "record": "BLA 125514 supplement 170",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s170correctedltr.pdf"
  },
  "MRK-2025-05-14": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
@@ -1981,6 +2233,15 @@
    "belzutifan"
   ]
  },
+ "MRK-2026-10-22": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-10-16",
+  "name": "Keytruda / Keytruda Qlex (pembrolizumab)",
+  "oc": "Approved",
+  "record": "BLA 125514 supplement 191",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514s191ltrCorrected.pdf"
+ },
  "MRNA-2025-06-02": {
   "basis": "held-page audit 2026-11-26: FDA record read directly",
   "checked": "2026-11-26",
@@ -1998,6 +2259,15 @@
   "oc": "Approved",
   "record": "BLA STN 125796/37",
   "source_url": "https://www.fda.gov/media/187046/download"
+ },
+ "MRNA-2025-07-10": {
+  "basis": "OMW 2027-01-01: FDA CBER record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-07-09",
+  "name": "Spikevax (COVID-19 Vaccine, mRNA)",
+  "oc": "Approved",
+  "record": "STN 125752/276, a CBER supplement approval",
+  "source_url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-supplement-noteworthy-approvals"
  },
  "MRNA-2025-08-27": {
   "basis": "held-page audit 2026-11-26: FDA record read directly",
@@ -2054,6 +2324,15 @@
   "oc": "Approved",
   "record": "NDA 209637 S-025",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209637Orig1s025ltr.pdf"
+ },
+ "NVO-2025-07-31": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-07-31",
+  "name": "Alhemo (concizumab-mtci)",
+  "oc": "Approved",
+  "record": "BLA 761428 original application, a new indication filed as its own BLA",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761428Orig1s000ltr.pdf"
  },
  "NVO-2025-10-20": {
   "basis": "OMW 2026-12-24: FDA approval letter read directly (signed 10/17/2025 4:32 PM)",
@@ -2129,6 +2408,15 @@
   "record": "NDA 219208",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219208"
  },
+ "NVS-2025-07-31": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-07-31",
+  "name": "Leqvio (inclisiran)",
+  "oc": "Approved",
+  "record": "NDA 214012 supplement 16",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214012Orig1s016ltr.pdf"
+ },
  "NVS-2025-09-30": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -2161,6 +2449,15 @@
    "COSENTYX",
    "secukinumab"
   ]
+ },
+ "NVS-2026-07-16": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-07-16",
+  "name": "Fabhalta (iptacopan)",
+  "oc": "Approved",
+  "record": "NDA 218276 supplement 7",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218276Orig1s007ltr.pdf"
  },
  "NVS-2026-07-31": {
   "checked": "2026-11-01",
@@ -2206,6 +2503,15 @@
   "record": "BLA 761450",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761450Orig1s000ltr.pdf"
  },
+ "OGN-2026-01-16": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-01-16",
+  "name": "Nexplanon (etonogestrel implant)",
+  "oc": "Approved",
+  "record": "NDA 021529 supplement 27",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/021529Orig1s027ltr.pdf"
+ },
  "OMER-2025-12-24": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -2215,6 +2521,24 @@
   "oc": "Approved",
   "record": "BLA 761152",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761152"
+ },
+ "ONC-2025-03-04": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-03-03",
+  "name": "Tevimbra (tislelizumab-jsgr)",
+  "oc": "Approved",
+  "record": "BLA 761380 original application, a new indication filed as its own BLA",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761380Orig1s000ltr.pdf"
+ },
+ "ONC-2025-06-11": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-06-10",
+  "name": "Brukinsa (zanubrutinib) tablets",
+  "oc": "Approved",
+  "record": "NDA 218785 original applications 1 and 2, a new dosage form",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218785Orig1s000ltr.pdf"
  },
  "ONC-2026-05-13": {
   "checked": "2026-10-03",
@@ -2228,6 +2552,15 @@
    "BEQALZI",
    "Sonrotoclax"
   ]
+ },
+ "ONC-2026-08-25": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-08-25",
+  "name": "Tevimbra (tislelizumab-jsgr)",
+  "oc": "Approved",
+  "record": "BLA 761232 supplement 18",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761232Orig1s018ltr.pdf"
  },
  "OTLK-2025-08-28": {
   "basis": "red team 2026-11-18: FDA Complete Response Letter file read directly",
@@ -2247,6 +2580,15 @@
   "oc": "CRL",
   "record": "BLA 761320",
   "source_url": "https://download.open.fda.gov/crl/CRL_BLA761320_20251230.pdf"
+ },
+ "OTSKY-2026-05-13": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-05-13",
+  "name": "Inqovi (decitabine and cedazuridine)",
+  "oc": "Approved",
+  "record": "NDA 212576 supplement 8",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/212576Orig1s008ltr.pdf"
  },
  "PFE-2025-01-17": {
   "basis": "red team 2026-11-26: openFDA's text of the FDA's Complete Response Letter, dated 2025-01-17",
@@ -2450,6 +2792,15 @@
   "record": "BLA 761471 CRL",
   "source_url": "https://download.open.fda.gov/crl/CRL_BLA761471_20251230.pdf"
  },
+ "RDY-2026-08-03": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-07-31",
+  "name": "Zimrixby (rituximab-cdxx)",
+  "oc": "Approved",
+  "record": "BLA 761376 original application",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761376Orig1s000ltr.pdf"
+ },
  "REGN-2025-04-18": {
   "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
   "checked": "2026-12-24",
@@ -2497,6 +2848,15 @@
   "oc": "CRL",
   "record": "BLA 761303",
   "source_url": "https://download.open.fda.gov/crl/CRL_BLA761303_20250730.pdf"
+ },
+ "REGN-2025-09-26": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-09-25",
+  "name": "Evkeeza (evinacumab-dgnb)",
+  "oc": "Approved",
+  "record": "BLA 761181 supplement 2",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761181Orig1s002ltr.pdf"
  },
  "REGN-2026-02-24": {
   "basis": "held-page audit 2026-11-26: FDA record read directly",
@@ -2624,6 +2984,33 @@
   "record": "BLA 761263 S-006",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761263Orig1s006ltr.pdf"
  },
+ "RHHBY-2026-04-09": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-04-09",
+  "name": "Vabysmo (faricimab-svoa)",
+  "oc": "Approved",
+  "record": "BLA 761235 supplement 8",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761235Orig1s008ltr.pdf"
+ },
+ "RHHBY-2026-05-08": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-05-08",
+  "name": "Ocrevus (ocrelizumab)",
+  "oc": "Approved",
+  "record": "BLA 761053 supplement 38",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761053Orig1s038ltr.pdf"
+ },
+ "RHHBY-2026-05-15": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-05-15",
+  "name": "Tecentriq / Tecentriq Hybreza (atezolizumab)",
+  "oc": "Approved",
+  "record": "BLA 761034 supplement 61",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761034Orig1s061ltr.pdf"
+ },
  "RHHBY-2026-10-15": {
   "checked": "2026-10-16",
   "name": "Enspryng (satralizumab-mwge)",
@@ -2688,6 +3075,15 @@
   "record": "NDA 218944 S-003",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218944"
  },
+ "SNY-2025-02-14": {
+  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
+  "checked": "2027-01-01",
+  "date": "2025-02-14",
+  "name": "Merilog (insulin aspart-szjj)",
+  "oc": "Approved",
+  "record": "BLA 761325 original application",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761325Orig1s000ltr.pdf"
+ },
  "SNY-2025-04-18": {
   "basis": "OMW 2026-12-24: FDA letter read (announcement-day sweep)",
   "checked": "2026-12-24",
@@ -2747,6 +3143,24 @@
    "DUPIXENT",
    "dupilumab"
   ]
+ },
+ "SNY-2026-06-12": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-06-12",
+  "name": "Tzield (teplizumab-mzwv)",
+  "oc": "Approved",
+  "record": "BLA 761183 supplement 10",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761183s010,014ltr.pdf"
+ },
+ "SNY-2026-07-10": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-07-09",
+  "name": "Sarclisa Escena (isatuximab-irfc)",
+  "oc": "Approved",
+  "record": "BLA 761445 original application",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761445Orig1s000Correctedltr.pdf"
  },
  "SNY-2026-11-18": {
   "basis": "FDA News Release read directly 2026-11-20",
@@ -3022,6 +3436,15 @@
   "record": "NDA 219209",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219209"
  },
+ "VRTX-2026-04-01": {
+  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
+  "checked": "2026-12-31",
+  "date": "2026-03-27",
+  "name": "Alyftrek (vanzacaftor, tezacaftor, and deutivacaftor)",
+  "oc": "Approved",
+  "record": "NDA 218730 supplement 1",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218730Orig1s001ltr.pdf"
+ },
  "VRTX-2026-07-01": {
   "checked": "2026-12-29",
   "name": "Casgevy (exagamglogene autotemcel)",
@@ -3067,428 +3490,5 @@
   "oc": "Approved",
   "record": "NDA 212097 S-012",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212097Orig1s012ltr.pdf"
- },
- "OGN-2026-01-16": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-01-16",
-  "name": "Nexplanon (etonogestrel implant)",
-  "oc": "Approved",
-  "record": "NDA 021529 supplement 27",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/021529Orig1s027ltr.pdf"
- },
- "MNKD-2026-01-26": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-01-23",
-  "name": "Afrezza (insulin human) inhalation powder",
-  "oc": "Approved",
-  "record": "NDA 022472 supplement 27",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/022472Orig1s027ltr.pdf"
- },
- "GSK-2026-03-10": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-03-09",
-  "name": "Wellcovorin (leucovorin calcium)",
-  "oc": "Approved",
-  "record": "NDA 018342 supplement 15",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/018342Orig1s015ltr.pdf"
- },
- "VRTX-2026-04-01": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-03-27",
-  "name": "Alyftrek (vanzacaftor, tezacaftor, and deutivacaftor)",
-  "oc": "Approved",
-  "record": "NDA 218730 supplement 1",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218730Orig1s001ltr.pdf"
- },
- "GILD-2026-04-02": {
-  "basis": "OMW 2026-12-31: FDA CBER approvals page read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-04-01",
-  "name": "Tecartus (brexucabtagene autoleucel)",
-  "oc": "Approved",
-  "record": "CBER supplement approval, April 1, 2026 (ZUMA-2 final report)",
-  "source_url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-supplement-noteworthy-approvals"
- },
- "RHHBY-2026-04-09": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-04-09",
-  "name": "Vabysmo (faricimab-svoa)",
-  "oc": "Approved",
-  "record": "BLA 761235 supplement 8",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761235Orig1s008ltr.pdf"
- },
- "JNJ-2026-04-27": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-04-24",
-  "name": "Caplyta (lumateperone)",
-  "oc": "Approved",
-  "record": "NDA 209500 supplement 17",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/209500Orig1s017ltr.pdf"
- },
- "RHHBY-2026-05-08": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-05-08",
-  "name": "Ocrevus (ocrelizumab)",
-  "oc": "Approved",
-  "record": "BLA 761053 supplement 38",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761053Orig1s038ltr.pdf"
- },
- "OTSKY-2026-05-13": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-05-13",
-  "name": "Inqovi (decitabine and cedazuridine)",
-  "oc": "Approved",
-  "record": "NDA 212576 supplement 8",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/212576Orig1s008ltr.pdf"
- },
- "AZN-2026-05-14": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-05-13",
-  "name": "Fasenra (benralizumab)",
-  "oc": "Approved",
-  "record": "BLA 761070 supplement 23",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761070Orig1s023correctedltr.pdf"
- },
- "RHHBY-2026-05-15": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-05-15",
-  "name": "Tecentriq / Tecentriq Hybreza (atezolizumab)",
-  "oc": "Approved",
-  "record": "BLA 761034 supplement 61",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761034Orig1s061ltr.pdf"
- },
- "SNY-2026-06-12": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-06-12",
-  "name": "Tzield (teplizumab-mzwv)",
-  "oc": "Approved",
-  "record": "BLA 761183 supplement 10",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761183s010,014ltr.pdf"
- },
- "AMPH-2026-06-16": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-06-16",
-  "name": "Rextovy (naloxone hydrochloride)",
-  "oc": "Approved",
-  "record": "NDA 208969 supplement 2",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208969s002ltr.pdf"
- },
- "SNY-2026-07-10": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-07-09",
-  "name": "Sarclisa Escena (isatuximab-irfc)",
-  "oc": "Approved",
-  "record": "BLA 761445 original application",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761445Orig1s000Correctedltr.pdf"
- },
- "LLY-2026-07-14": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-07-14",
-  "name": "Retevmo (selpercatinib)",
-  "oc": "Approved",
-  "record": "NDA 213246 supplement 17 and NDA 218160 supplement 7",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s017,218160Orig1s007ltr.pdf"
- },
- "NVS-2026-07-16": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-07-16",
-  "name": "Fabhalta (iptacopan)",
-  "oc": "Approved",
-  "record": "NDA 218276 supplement 7",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218276Orig1s007ltr.pdf"
- },
- "JNJ-2026-08-24": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-08-24",
-  "name": "Imaavy (nipocalimab-aahu)",
-  "oc": "Approved",
-  "record": "BLA 761430 supplement 2",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761430Orig1s002ltr.pdf"
- },
- "GSK-2026-08-25": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-08-25",
-  "name": "Tivicay PD (dolutegravir sodium)",
-  "oc": "Approved",
-  "record": "NDA 213983 supplement 7 and NDA 204790 supplement 34 (ViiV Healthcare)",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/204790Orig1s034,213983Orig1s007ltr.pdf"
- },
- "ONC-2026-08-25": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-08-25",
-  "name": "Tevimbra (tislelizumab-jsgr)",
-  "oc": "Approved",
-  "record": "BLA 761232 supplement 18",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761232Orig1s018ltr.pdf"
- },
- "JNJ-2026-08-28": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-08-28",
-  "name": "Stelara (ustekinumab)",
-  "oc": "Approved",
-  "record": "BLA 761044 supplement 21 and BLA 125261 supplement 173",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761044Orig1s021,125261Orig1s173ltr.pdf"
- },
- "ABBV-2026-10-23": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-10-23",
-  "name": "Skyrizi (risankizumab-rzaa)",
-  "oc": "Approved",
-  "record": "BLA 761105 supplement 53",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761105Orig1s053;%20761262Orig1s019ltr.pdf"
- },
- "RDY-2026-08-03": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-07-31",
-  "name": "Zimrixby (rituximab-cdxx)",
-  "oc": "Approved",
-  "record": "BLA 761376 original application",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761376Orig1s000ltr.pdf"
- },
- "MRK-2026-10-22": {
-  "basis": "OMW 2026-12-31: Drugs@FDA record read (apply_0101a_decisions.py)",
-  "checked": "2026-12-31",
-  "date": "2026-10-16",
-  "name": "Keytruda / Keytruda Qlex (pembrolizumab)",
-  "oc": "Approved",
-  "record": "BLA 125514 supplement 191",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514s191ltrCorrected.pdf"
- },
- "SNY-2025-02-14": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-02-14",
-  "name": "Merilog (insulin aspart-szjj)",
-  "oc": "Approved",
-  "record": "BLA 761325 original application",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761325Orig1s000ltr.pdf"
- },
- "ONC-2025-03-04": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-03-03",
-  "name": "Tevimbra (tislelizumab-jsgr)",
-  "oc": "Approved",
-  "record": "BLA 761380 original application, a new indication filed as its own BLA",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761380Orig1s000ltr.pdf"
- },
- "MRK-2025-03-19": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-03-19",
-  "name": "Keytruda (pembrolizumab)",
-  "oc": "Approved",
-  "record": "BLA 125514 supplement 170",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s170correctedltr.pdf"
- },
- "BAYRY-2025-04-10": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-04-09",
-  "name": "Vitrakvi (larotrectinib)",
-  "oc": "Approved",
-  "record": "NDA 210861 supplement 12 and NDA 211710 supplement 10",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210861Orig1s012ltr.pdf"
- },
- "BMY-2025-04-17": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-04-17",
-  "name": "Camzyos (mavacamten)",
-  "oc": "Approved",
-  "record": "NDA 214998 supplement 10",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214998Orig1s010ltr.pdf"
- },
- "BAYRY-2025-05-19": {
-  "basis": "OMW 2027-01-01: FDA CBER record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-05-14",
-  "name": "Jivi (antihemophilic factor, recombinant, PEGylated-aucl)",
-  "oc": "Approved",
-  "record": "STN 125661/972, a CBER supplement approval",
-  "source_url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-supplement-noteworthy-approvals"
- },
- "BAYRY-2025-06-03": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-06-03",
-  "name": "Nubeqa (darolutamide)",
-  "oc": "Approved",
-  "record": "NDA 212099 supplement 8",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212099Orig1s008ltr.pdf"
- },
- "ONC-2025-06-11": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-06-10",
-  "name": "Brukinsa (zanubrutinib) tablets",
-  "oc": "Approved",
-  "record": "NDA 218785 original applications 1 and 2, a new dosage form",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218785Orig1s000ltr.pdf"
- },
- "LLY-2025-06-25": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-06-23",
-  "name": "Amyvid (florbetapir F 18)",
-  "oc": "Approved",
-  "record": "NDA 202008 supplement 46",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202008Orig1s046ltr.pdf"
- },
- "BMY-2025-06-26": {
-  "basis": "OMW 2027-01-01: FDA CBER record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-06-26",
-  "name": "Breyanzi (lisocabtagene maraleucel) and Abecma (idecabtagene vicleucel)",
-  "oc": "Approved",
-  "record": "STN 125714/591 for Breyanzi and STN 125736/488 for Abecma, CBER supplement approvals",
-  "source_url": "https://www.fda.gov/media/187950/download"
- },
- "LLY-2025-07-09": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-07-01",
-  "name": "Kisunla (donanemab-azbt)",
-  "oc": "Approved",
-  "record": "BLA 761248 supplement 4",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761248Orig1s004ltr.pdf"
- },
- "MRNA-2025-07-10": {
-  "basis": "OMW 2027-01-01: FDA CBER record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-07-09",
-  "name": "Spikevax (COVID-19 Vaccine, mRNA)",
-  "oc": "Approved",
-  "record": "STN 125752/276, a CBER supplement approval",
-  "source_url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-supplement-noteworthy-approvals"
- },
- "BAYRY-2025-07-14": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-07-11",
-  "name": "Kerendia (finerenone)",
-  "oc": "Approved",
-  "record": "NDA 215341 supplement 9",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215341Orig1s009ltr.pdf"
- },
- "GILD-2025-07-30": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-07-30",
-  "name": "Biktarvy (bictegravir, emtricitabine, tenofovir alafenamide)",
-  "oc": "Approved",
-  "record": "NDA 210251 supplement 23",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210251Orig1s023ltr.pdf"
- },
- "NVO-2025-07-31": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-07-31",
-  "name": "Alhemo (concizumab-mtci)",
-  "oc": "Approved",
-  "record": "BLA 761428 original application, a new indication filed as its own BLA",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761428Orig1s000ltr.pdf"
- },
- "NVS-2025-07-31": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-07-31",
-  "name": "Leqvio (inclisiran)",
-  "oc": "Approved",
-  "record": "NDA 214012 supplement 16",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214012Orig1s016ltr.pdf"
- },
- "REGN-2025-09-26": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-09-25",
-  "name": "Evkeeza (evinacumab-dgnb)",
-  "oc": "Approved",
-  "record": "BLA 761181 supplement 2",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761181Orig1s002ltr.pdf"
- },
- "JNJ-2025-10-07": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-10-07",
-  "name": "Simponi (golimumab)",
-  "oc": "Approved",
-  "record": "BLA 125289 supplement 157",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125289Orig1s157ltr.pdf"
- },
- "JNJ-2025-10-10": {
-  "basis": "OMW 2027-01-01: FDA CBER record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-10-10",
-  "name": "Carvykti (ciltacabtagene autoleucel)",
-  "oc": "Approved",
-  "record": "STN 125746/249, a CBER supplement approval",
-  "source_url": "https://www.fda.gov/media/189221/download"
- },
- "LEGN-2025-10-10": {
-  "basis": "OMW 2027-01-01: FDA CBER record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-10-10",
-  "name": "Carvykti (ciltacabtagene autoleucel)",
-  "oc": "Approved",
-  "record": "STN 125746/249, a CBER supplement approval",
-  "source_url": "https://www.fda.gov/media/189221/download"
- },
- "ABBV-2025-11-05": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-11-04",
-  "name": "Linzess (linaclotide)",
-  "oc": "Approved",
-  "record": "NDA 202811 supplement 22",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202811Orig1s022ltr.pdf"
- },
- "IRWD-2025-11-05": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-11-04",
-  "name": "Linzess (linaclotide)",
-  "oc": "Approved",
-  "record": "NDA 202811 supplement 22",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202811Orig1s022ltr.pdf"
- },
- "JNJ-2025-11-19": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-11-19",
-  "name": "Darzalex Faspro (daratumumab and hyaluronidase-fihj)",
-  "oc": "Approved",
-  "record": "BLA 761145 supplement 32",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761145Orig1s032ltr.pdf"
- },
- "MNKD-2025-12-23": {
-  "basis": "OMW 2027-01-01: Drugs@FDA record read (apply_0101e_decisions.py)",
-  "checked": "2027-01-01",
-  "date": "2025-12-22",
-  "name": "Furoscix (furosemide injection)",
-  "oc": "Approved",
-  "record": "NDA 209988 supplement 4",
-  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209988Orig1s004ltr.pdf"
  }
 }

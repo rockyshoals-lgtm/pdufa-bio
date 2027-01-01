@@ -4228,6 +4228,13 @@
    "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's December 22, 2025 approval of Furoscix (MannKind Corporation), so /decisions and the 2025 counts left it out.",
    "now": "Added: the FDA approved a supplemental New Drug Application expanding FUROSCIX to pediatric patients weighing 43 kg or more on December 22, 2025 (NDA 209988 supplement 4); MannKind release, December 23, 2025, 8:05 AM ET. The decision has its own page at /fda-decision/MNKD-2025-12-23 and a row on /decisions.",
    "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209988Orig1s004ltr.pdf; MannKind release, December 23, 2025, 8:05 AM ET: https://www.globenewswire.com/news-release/2025/12/23/3209855/29517/en/p.html"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/runup-by-year",
+   "was": "The run-up study counted Fresenius's October 29, 2025 FDA decision on Conexxence and Bomyntra (FSNUY) with an 11.0% rise on the day, using US prices of $16.30 and $18.09.",
+   "now": "The event is out of the study. Those prices were wrong: Fresenius's shares reached their 2025 high of 50.56 euros that day, and four US shares make one, so a US share was worth about $15 at most.",
+   "source": "https://report.fresenius.com/2025/annual-report/to-our-shareholders/fresenius-share.html"
   }
  ],
  "legacy": [

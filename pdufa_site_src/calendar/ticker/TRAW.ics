@@ -35,12 +35,12 @@ UID:readout_traw_2026-12-15@pdufa.bio
 DTSTAMP:20260711T152327Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
-SUMMARY:~TRAW Readout: TRX-100
+SUMMARY:~TRAW Readout: TRX-100 (window passed\, no topline announced)
 DESCRIPTION:Company guidance or FDA action window is known to the month onl
  y\; this entry spans the whole month rather than claiming a day. Area: Inf
- ectious. Status: Estimated. Primary source: https://clinicaltrials.gov/stu
- dy/NCT07371650 Source: pdufa.bio. Informational only\, not investment advi
- ce.
+ ectious. Status: Window passed\, no topline announced. Primary source: htt
+ ps://clinicaltrials.gov/study/NCT07371650 Source: pdufa.bio. Informational
+  only\, not investment advice.
 URL:https://www.pdufa.bio/ticker/TRAW
 TRANSP:TRANSPARENT
 END:VEVENT
