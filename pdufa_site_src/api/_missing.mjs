@@ -98,7 +98,18 @@ function guessTarget(path, has, routes) {
 }
 
 const NOTE_WORDS = new Set(['phase', 'stage', 'study', 'trial', 'results', 'topline', 'readout', 'pdufa', 'date', 'fda',
-  'approval', 'approved', 'decision', 'crl', '1', '2', '3']);
+  'approval', 'approved', 'decision', 'crl']);
+// Red team 2027-01-01: a bare number is dropped only after "phase" or "stage" (/drug/x-phase-3). Alone it can be part of
+// a name: /drug/neffy-1, /drug/azure-1, /drug/ars-2 are pages of their own, and /drug/opus-2 is not /drug/opus.
+const notePop = (parts) => {
+  const n = parts.length;
+  if (n > 2 && /^[1-3]$/.test(parts[n - 1]) && (parts[n - 2] === 'phase' || parts[n - 2] === 'stage')) return 2;
+  return n > 1 && NOTE_WORDS.has(parts[n - 1]) ? 1 : 0;
+};
+// Red team 2027-01-01: tickers that are also everyday words. A bare /help or /edit is not a guess at a company's page,
+// so it gets the 404 page's list; /stocks/help and /ticker/help still reach it.
+const WORD_TICKERS = new Set(['help', 'edit', 'glue', 'guts', 'iron', 'rare', 'beam', 'bolt', 'halo', 'howl', 'jazz',
+  'mane', 'maze', 'mist', 'icu', 'calc', 'dare', 'aura', 'care', 'life', 'well', 'gold', 'open', 'play', 'live']);
 
 export function resolveMissing(pathname, routes) {
   let p = String(pathname || '');
@@ -127,7 +138,7 @@ export function resolveMissing(pathname, routes) {
   let m;
   // A company address in another site's shape: /stocks/SVRA, /company/lly, /earnings/LRV, /aldx-pdufa, /aqst
   if ((m = /^\/(?:stocks?|company|companies|earnings|tickers?|quote)\/([a-z0-9.-]{1,10})$/.exec(low))
-      || (m = /^\/([a-z]{1,5})-pdufa$/.exec(low)) || (m = /^\/([a-z]{2,5})$/.exec(low))) {
+      || (m = /^\/([a-z]{1,5})-pdufa$/.exec(low)) || ((m = /^\/([a-z]{2,5})$/.exec(low)) && !WORD_TICKERS.has(m[1]))) {
     return has(`/ticker/${m[1]}`) ? { to: hit(`/ticker/${m[1]}`), permanent: false } : null;
   }
   // /pdufa/CAMRF-cam2029 -> the one page whose address continues it; /pdufa/DYN-z-rostudirsen-dmd -> the one page it
@@ -137,8 +148,12 @@ export function resolveMissing(pathname, routes) {
     if (m[2]) {
       const longer = lows.filter((r) => r.startsWith(`${low}-`));
       if (longer.length === 1) return { to: byLower.get(longer[0]), permanent: false };
+      // Red team 2027-01-01: a longer guess goes to the shorter page only when what it adds are words like "pdufa" or
+      // "date". /pdufa/AZN-enhertu-her2-low may be another Enhertu decision, so it gets the company's page instead.
       const shorter = lows.filter((r) => low.startsWith(`${r}-`));
-      if (!longer.length && shorter.length === 1 && lows.filter((r) => r.startsWith(shorter[0])).length === 1) {
+      const tail = shorter.length === 1 ? low.slice(shorter[0].length + 1).split('-') : [];
+      if (!longer.length && shorter.length === 1 && lows.filter((r) => r.startsWith(shorter[0])).length === 1
+          && tail.length && tail.every((w) => NOTE_WORDS.has(w))) {
         return { to: byLower.get(shorter[0]), permanent: false };
       }
     }
@@ -151,8 +166,8 @@ export function resolveMissing(pathname, routes) {
   // /drug/anktiva-fda-approval, /drug/accg-2671-phase: only words that are never part of a drug's name are dropped.
   if (low.startsWith('/drug/')) {
     const parts = low.slice(6).split('-');
-    while (parts.length > 1 && NOTE_WORDS.has(parts[parts.length - 1])) {
-      parts.pop();
+    for (let k = notePop(parts); k; k = notePop(parts)) {
+      parts.splice(parts.length - k, k);
       if (has(`/drug/${parts.join('-')}`)) return { to: hit(`/drug/${parts.join('-')}`), permanent: false };
     }
   }

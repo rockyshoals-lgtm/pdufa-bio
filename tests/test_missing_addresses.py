@@ -37,8 +37,13 @@ CASES = {
     "/fda-decision/gild-2026-12-21": "/fda-decision/GILD-2026-12-21",
     "/fda-decision/ALDX-2026-03-17,ALDX,Aldeyra": "/fda-decision/ALDX-2026-03-17",
     "/pdufa/COGT-bezuclastinib-2026-12-30": "/ticker/COGT",      # two bezuclastinib dates: never pick one
+    # red team 2027-01-01: an added indication may be another decision; a bare number can be part of a name;
+    # a ticker that is an everyday word is not a guess at that company
+    "/pdufa/AZN-enhertu-her2-low": "/ticker/AZN", "/pdufa/AZN-enhertu-pdufa-date": "/pdufa/AZN-enhertu",
+    "/drug/keytruda-phase-3": "/drug/keytruda", "/stocks/help": "/ticker/HELP", "/aqst": "/ticker/AQST",
     # no single answer, not ours, or a probe
     "/ticker/ZZZZ": None, "/drug/no-such-drug": None, "/drug/r-chop": None, "/january": None, "/terms": None, "/news": None,
+    "/help": None, "/edit": None, "/drug/opus-2": None,
     "/wp-login.php": None, "/.env": None, "/api/v1/decisions": None, "//evil.example": None, "/%2F%2Fevil.example": None,
     "/%E0%A4%A": None, "/crl/letter/bla-761215-2021-12-17": None,
 }
