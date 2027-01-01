@@ -114,9 +114,9 @@ def whole(name, room=90):
 
 
 def phase3_html(rows12, word):
-    """The Phase 3 readouts of the next 12 months, by company. 2027-01-01 (search thread): Bing's AI answers cite this
-    site more for "major upcoming Phase 3 oncology trial readouts next 12 months key companies" than for any other
-    question it measures (39.3% over three months), and the page answered that it could not filter by phase. The rows'
+    """The Phase 3 readouts of the next 12 months, by company. 2027-01-01 (search thread): this site holds 39.3%
+    of the citations in Bing's AI answers to "major upcoming Phase 3 oncology trial readouts next 12 months key
+    companies" (three months to Dec 30, 2026), and the page answered that it could not filter by phase. The rows'
     own names and registered titles say it. Every such row is listed, in company order; no company is ranked."""
     rows = [r for r in rows12 if phase3(r)]
     if len(rows) < 5:

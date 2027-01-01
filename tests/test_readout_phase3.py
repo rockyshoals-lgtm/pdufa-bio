@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """CI guard: /readouts/oncology's Phase 3 list holds only rows whose own name or registered title says Phase 3.
 
-2027-01-01 (search thread). The page is the site's most cited answer for "major upcoming Phase 3 oncology trial readouts
+2027-01-01 (search thread). Bing's AI answers cite the site for "major upcoming Phase 3 oncology trial readouts
 next 12 months"; a Phase 1/2 row in that list, or a count that differs from the list, would be quoted as fact.
 Checks planted rows, then every item on the built page against the dataset (company, count, phase).
 
