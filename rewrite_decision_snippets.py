@@ -471,16 +471,7 @@ def main():
             core = f"{tk}: {drug} {verb} {when}."          # drop the long company name
             desc = core if len(core) <= 160 else \
                 f"{tk}: {dshort} {verb} {when}."           # then the long drug name
-        if core is not None and len(desc) > 160 and oc == "CRL" and (tk, dcd) in company_letter:
-            # 2027-01-01 (OMW): a company-dated letter with a long drug name (REGN-2025-04-29, "Eylea HD (aflibercept) 8 mg
-            # pre-filled syringe") ran to 186 characters; the fallback below then said "FDA action day not stated",
-            # though Regeneron's release states the letter's date. Same facts, shorter words.
-            _cl, _co, _kind = company_letter[(tk, dcd)]
-            _dn = re.sub(r"\s*\([^)]*\)", "", drug).strip()
-            desc = (f"{tk}: {_dn} CRL dated {pretty(_cl)}, per {_co}{chr(39) if _co.endswith('s') else chr(39) + 's'} "
-                    f"{_kind} (announced {pretty(announced_iso(doc, dcd))}).")
-        if core is not None and len(desc) > 158 and (tk, dcd) in announced and (tk, dcd) not in fda_notice \
-                and not (oc == "CRL" and (tk, dcd) in company_letter and len(desc) <= 160):
+        if core is not None and len(desc) > 158 and (tk, dcd) in announced and (tk, dcd) not in fda_notice:
             # a relabeled page keeps its qualifier ("CALQUENCE with venetoclax"); only the parenthesised generic goes
             _dn = re.sub(r"\s*\([^)]*\)", "", drug).strip() if relabeled else drug.split(' (')[0]
             desc = f"{tk}: {_dn} {verb} {when}."

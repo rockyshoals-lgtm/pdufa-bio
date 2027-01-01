@@ -28,21 +28,18 @@ KINDS = {"press release", "SEC 8-K", "stock-exchange disclosure", "earnings rele
          "company announcement"}
 
 
-# announcement id -> the tracked decision it is (reviewed 2026-11-28; four 2025 CRL pages added 2027-01-01 by
-# apply_0101e_decisions.py); every other announcement matches none
+# announcement id -> the tracked decision it is (reviewed 2026-11-28); every other announcement matches none
 PINNED = {
     "2025-01-16-atara-biotherapeutics-ebvallo": "/fda-decision/ATRA-2025-01-16",
     "2025-03-28-milestone-pharmaceutical-cardamyst": "/fda-decision/MIST-2025-03-28",
     "2025-04-03-aldeyra-therapeutics-reproxalap": "/fda-decision/ALDX-2025-04-03",
     "2025-04-18-regeneron-pharmaceutical-eylea-hd": "/fda-decision/REGN-2025-04-21",
     "2025-04-28-telix-pharmaceuticals-tlx101-cdx": "/fda-decision/TLX-2025-04-28",
-    "2025-04-29-regeneron-pharmaceutical-eylea-hd-pre-filled-syri": "/fda-decision/REGN-2025-04-29",
     "2025-06-30-unicycive-therapeutics-oxylanthanum-carbonate": "/fda-decision/UNCY-2025-06-30",
     "2025-07-11-capricor-therapeutics-deramiocel": "/fda-decision/CAPR-2025-07-11",
     "2025-07-11-ultragenyx-pharmaceutica-ux111": "/fda-decision/RARE-2025-07-11",
     "2025-07-18-roche-columvi": "/fda-decision/RHHBY-2025-07-18",
     "2025-07-22-replimune-group-rp1": "/fda-decision/REPL-2025-07-22",
-    "2025-08-01-johnson-johnson-darzalex-faspro-daratumumab-and-hyaluronidase-fihj": "/fda-decision/JNJ-2025-08-01",
     "2025-08-01-regeneron-pharmaceutical-odronextamab": "/fda-decision/REGN-2025-07-30",
     "2025-08-19-ptc-therapeutics-vatiquinone": "/fda-decision/PTCT-2025-08-19",
     "2025-08-28-outlook-therapeutics-ons-5010-lytenava": "/fda-decision/OTLK-2025-08-28",
@@ -50,10 +47,8 @@ PINNED = {
     "2025-09-23-biogen-nusinersen": "/fda-decision/BIIB-2025-09-23",
     "2025-09-23-scholar-rock-apitegromab": "/fda-decision/SRRK-2025-09-23",
     "2025-10-01-fortress-biotech-cutx-101": "/fda-decision/FBIO-2025-10-01",
-    "2025-10-28-regeneron-pharmaceutical-eylea-hd": "/fda-decision/REGN-2025-10-28",
     "2025-11-02-alvotech-avt05": "/fda-decision/ALVO-2025-11-03",
     "2025-11-04-biohaven-vyglxia": "/fda-decision/BHVN-2025-11-04",
-    "2025-11-05-novo-nordisk-wegovy": "/fda-decision/NVO-2025-11-05",
     "2025-12-24-sanofi-tolebrutinib": "/fda-decision/SNY-2025-12-24",
     "2025-12-31-corcept-therapeutics-relacorilant": "/fda-decision/CORT-2025-12-31",
     "2025-12-31-dr-reddy-s-laboratories-avt03": "/fda-decision/RDY-2025-12-31",
