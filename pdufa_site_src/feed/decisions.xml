@@ -5,9 +5,49 @@
 <id>https://www.pdufa.bio/feed/decisions.xml</id>
 <link rel="self" type="application/atom+xml" href="https://www.pdufa.bio/feed/decisions.xml"/>
 <link rel="alternate" type="text/html" href="https://www.pdufa.bio/feed"/>
-<updated>2027-01-01T18:28:58Z</updated>
+<updated>2027-01-01T19:06:22Z</updated>
 <author><name>pdufa.bio</name><uri>https://www.pdufa.bio</uri></author>
 <rights>Facts from FDA and sponsor documents, each linked. Not investment advice.</rights>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/NVO-2025-11-05</id>
+<title>Wegovy, multi-dose pen CRL Announced Nov 5, 2025 | NVO FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/NVO-2025-11-05"/>
+<published>2025-11-05T17:00:00Z</published>
+<updated>2027-01-01T19:06:22Z</updated>
+<category term="Complete Response Letter"/>
+<summary>Wegovy (semaglutide 2.4 mg), multi-dose pen, Novo Nordisk A/S: Complete Response Letter. FDA action date: not on record. Announced: November 5, 2025.</summary>
+<content type="html">&lt;p&gt;Wegovy (semaglutide 2.4 mg), multi-dose pen, Novo Nordisk A/S: Complete Response Letter. FDA action date: not on record. Announced: November 5, 2025.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.sec.gov/Archives/edgar/data/353278/000035327825000005/caq32025.htm"&gt;Novo Nordisk financial report for January to September 2025 (SEC Form 6-K)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Jan 1, 2027, 2:06 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/REGN-2025-10-28</id>
+<title>Eylea HD 8 mg pre-filled syringe CRL Announced Oct 28, 2025 | REGN FDA</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/REGN-2025-10-28"/>
+<published>2025-10-28T16:00:00Z</published>
+<updated>2027-01-01T19:06:22Z</updated>
+<category term="Complete Response Letter"/>
+<summary>Eylea HD (aflibercept) 8 mg pre-filled syringe, Regeneron Pharmaceuticals: Complete Response Letter. FDA action date: not on record. Announced: October 28, 2025.</summary>
+<content type="html">&lt;p&gt;Eylea HD (aflibercept) 8 mg pre-filled syringe, Regeneron Pharmaceuticals: Complete Response Letter. FDA action date: not on record. Announced: October 28, 2025.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.sec.gov/Archives/edgar/data/872589/000087258925000026/exhibit991q32025.htm"&gt;Regeneron third quarter 2025 results release (SEC Form 8-K, Exhibit 99.1)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Jan 1, 2027, 2:06 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/JNJ-2025-08-01</id>
+<title>Darzalex Faspro CRL Announced Aug 1, 2025 | JNJ FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/JNJ-2025-08-01"/>
+<published>2025-08-01T16:00:00Z</published>
+<updated>2027-01-01T19:06:22Z</updated>
+<category term="Complete Response Letter"/>
+<summary>Darzalex Faspro (daratumumab and hyaluronidase-fihj), Johnson &amp; Johnson: Complete Response Letter. FDA action date: not on record. Announced: August 1, 2025.</summary>
+<content type="html">&lt;p&gt;Darzalex Faspro (daratumumab and hyaluronidase-fihj), Johnson &amp;amp; Johnson: Complete Response Letter. FDA action date: not on record. Announced: August 1, 2025.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.jnj.com/media-center/press-releases/update-on-u-s-regulatory-review-of-supplemental-biologics-license-application"&gt;Johnson &amp;amp; Johnson release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Jan 1, 2027, 2:06 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/REGN-2025-04-29</id>
+<title>Eylea HD 8 mg pre-filled syringe CRL Apr 23, 2025 | REGN FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/REGN-2025-04-29"/>
+<published>2025-04-29T16:00:00Z</published>
+<updated>2027-01-01T19:06:22Z</updated>
+<category term="Complete Response Letter"/>
+<summary>Eylea HD (aflibercept) 8 mg pre-filled syringe, Regeneron Pharmaceuticals: Complete Response Letter. FDA action date: April 23, 2025. Announced: April 29, 2025.</summary>
+<content type="html">&lt;p&gt;Eylea HD (aflibercept) 8 mg pre-filled syringe, Regeneron Pharmaceuticals: Complete Response Letter. FDA action date: April 23, 2025. Announced: April 29, 2025.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.sec.gov/Archives/edgar/data/872589/000180422025000020/exhibit991q12025.htm"&gt;Regeneron first quarter 2025 results release (SEC Form 8-K, Exhibit 99.1)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Jan 1, 2027, 2:06 PM ET.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://www.pdufa.bio/fda-decision/MNKD-2025-12-23</id>
 <title>Furoscix Approved Dec 22, 2025 | MNKD FDA Decision</title>
@@ -577,46 +617,6 @@
 <category term="Complete Response Letter"/>
 <summary>EYLEA HD (aflibercept) 8 mg, extended dosing intervals, Regeneron Pharmaceuticals Inc.: Complete Response Letter. FDA action date: April 17, 2025.</summary>
 <content type="html">&lt;p&gt;EYLEA HD (aflibercept) 8 mg, extended dosing intervals, Regeneron Pharmaceuticals Inc.: Complete Response Letter. FDA action date: April 17, 2025.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761355Orig1s005ltr.pdf"&gt;BLA 761355 S-005 approval letter&lt;/a&gt; &amp;middot; &lt;a href="https://investor.regeneron.com/news-releases/news-release-details/regeneron-provides-update-eylea-hdr-aflibercept-injection-8-mg"&gt;Regeneron press release&lt;/a&gt; &amp;middot; &lt;a href="https://www.sec.gov/Archives/edgar/data/872589/000180422025000011/regn-20241231.htm"&gt;SEC filing, February 5, 2025&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records by Dec 23, 2026, 7:39 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/GILD-2026-12-21</id>
-<title>ZENDDMYA Approved Dec 21, 2026, 2 Days Early | GILD FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/GILD-2026-12-21"/>
-<published>2026-12-21T17:00:00Z</published>
-<updated>2026-12-23T03:49:36Z</updated>
-<category term="Approved"/>
-<summary>ZENDDMYA (anitocabtagene autoleucel, anito-cel), Gilead Sciences: Approved. FDA action date: December 21, 2026.</summary>
-<content type="html">&lt;p&gt;ZENDDMYA (anitocabtagene autoleucel, anito-cel), Gilead Sciences: Approved. FDA action date: December 21, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma"&gt;FDA accelerated approval notification&lt;/a&gt; &amp;middot; &lt;a href="https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx"&gt;Gilead release&lt;/a&gt; &amp;middot; &lt;a href="https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/"&gt;Gilead and Kite release, Business Wire&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 22, 2026, 10:49 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/MLYS-2026-12-18</id>
-<title>Lohypto (lorundrostat) Approved Dec 18, 2026 | MLYS FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/MLYS-2026-12-18"/>
-<published>2026-12-21T17:00:00Z</published>
-<updated>2026-12-22T05:41:04Z</updated>
-<category term="Approved"/>
-<summary>Lohypto (lorundrostat), Mineralys Therapeutics, Inc.: Approved. FDA action date: December 18, 2026. Announced: December 21, 2026.</summary>
-<content type="html">&lt;p&gt;Lohypto (lorundrostat), Mineralys Therapeutics, Inc.: Approved. FDA action date: December 18, 2026. Announced: December 21, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"&gt;FDA, Novel Drug Approvals for 2026&lt;/a&gt; &amp;middot; &lt;a href="https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"&gt;Mineralys release (7:00 AM ET)&lt;/a&gt; &amp;middot; &lt;a href="https://www.globenewswire.com/news-release/2026/11/04/3395833/0/en/mineralys-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html"&gt;Mineralys Q3 2026 results press release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records by Dec 22, 2026, 12:41 AM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/NVO-2026-12-17</id>
-<title>Glemway Approved Dec 17, 2026 | NVO FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/NVO-2026-12-17"/>
-<published>2026-12-17T17:00:00Z</published>
-<updated>2026-12-20T00:34:09Z</updated>
-<category term="Approved"/>
-<summary>Glemway (semaglutide and cagrilintide), Novo Nordisk A/S: Approved. FDA action date: December 17, 2026.</summary>
-<content type="html">&lt;p&gt;Glemway (semaglutide and cagrilintide), Novo Nordisk A/S: Approved. FDA action date: December 17, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"&gt;FDA, Novel Drug Approvals for 2026&lt;/a&gt; &amp;middot; &lt;a href="https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643"&gt;Novo Nordisk release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records by Dec 19, 2026, 7:34 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/PRAX-2026-12-15</id>
-<title>Relutrigine (PRAX-562) CRL Dec 14, 2026 | PRAX FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/PRAX-2026-12-15"/>
-<published>2026-12-15T17:00:00Z</published>
-<updated>2026-12-16T05:37:43Z</updated>
-<category term="Complete Response Letter"/>
-<summary>Relutrigine (PRAX-562), Praxis Precision Medicines: Complete Response Letter. FDA action date: December 14, 2026. Announced: December 15, 2026.</summary>
-<content type="html">&lt;p&gt;Relutrigine (PRAX-562), Praxis Precision Medicines: Complete Response Letter. FDA action date: December 14, 2026. Announced: December 15, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf"&gt;CRL letter CRL_NDA221226_20261214&lt;/a&gt; &amp;middot; &lt;a href="https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html"&gt;Praxis release&lt;/a&gt; &amp;middot; &lt;a href="https://www.sec.gov/Archives/edgar/data/1689548/000168954826000069/prax-20260629.htm"&gt;Praxis 8-K&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records by Dec 16, 2026, 12:37 AM ET.&lt;/p&gt;</content>
 </entry>
 <entry>
 <id>tag:pdufa.bio,2026:pdufa-date-change/CORT/2026-12-17/2027-03-17</id>
