@@ -6,7 +6,7 @@ For each graded URL, N fetches spaced S seconds apart with Cache-Control: no-cac
   * bodies are byte-identical across passes (no flip-flop between two builds);
   * /build-info.json `built` is not older than --min-built (ISO), if given;
   * /api/v1/events meta.as_of == Eastern date now (T-1 rule: a build is never dated tomorrow);
-  * /calendar lede sums: ahead + decided + awaiting + (est.) rows == total.
+  * /calendar lede sums: ahead + decided + awaiting + (est.) rows + withdrawn rows == total.
 
 Exit 0 only if every check passes on every pass. Prints one line per fetch so the output can be
 pasted verbatim into a builder ack.
@@ -292,13 +292,21 @@ def main():
                     # know that sentence; the page was right, 16+88+1+2 = 107.
                     es = re.search(r"except (\d+) rows? marked \(est\.\)", text)
                     est = int(es.group(1)) if es else 0
+                    # 2027-01-01: a fifth bucket. build_hub_lede now names a row withdrawn by its sponsor in its own
+                    # sentence ("1 was withdrawn by its sponsor before a decision.") instead of counting it as past
+                    # its target date. Runs 53129145384 and 53142103290 failed here on 0+131+1!=133; the page was
+                    # right, 0+131+1+1 = 133.
+                    wd = re.search(r"(\d+) (?:was|were) withdrawn by (?:its sponsor|their sponsors) before a decision", text)
+                    withdrawn = int(wd.group(1)) if wd else 0
                     note.append(f"lede {tot}={ahead}+{dec}"
                                 + (f"+{awaiting}aw" if awaiting else "")
-                                + (f"+{est}est" if est else ""))
-                    if ahead + dec + awaiting + est != tot:
+                                + (f"+{est}est" if est else "")
+                                + (f"+{withdrawn}wd" if withdrawn else ""))
+                    if ahead + dec + awaiting + est + withdrawn != tot:
                         fails.append(f"calendar lede {ahead}+{dec}"
                                      + (f"+{awaiting}" if awaiting else "")
-                                     + (f"+{est}est" if est else "") + f"!={tot}")
+                                     + (f"+{est}est" if est else "")
+                                     + (f"+{withdrawn}wd" if withdrawn else "") + f"!={tot}")
                 else:
                     fails.append("calendar lede not found")
                     note.append("LEDE MISSING")
