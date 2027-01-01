@@ -1330,7 +1330,7 @@
    "timing": "in a quarterly results release"
   },
   "FSNUY-2025-10-29": {
-   "in_study": true,
+   "in_study": false,
    "outcome": "APPROVAL",
    "drug": "Conexxence / Bomyntra (denosumab-bnht)",
    "indication": "All Prolia (osteoporosis, bone loss) and Xgeva (skeletal events, giant cell tumor of bone, hypercalcemia of malignancy) biosimilar uses",
@@ -1342,7 +1342,9 @@
    "source": "https://www.businesswire.com/news/home/20251028528458/en/FDA-Grants-Interchangeable-Designation-to-Fresenius-Kabis-Biosimilars-Conexxence-and-Bomyntra-denosumab-bnht",
    "quote": "the U.S. Food and Drug Administration (FDA) designated Conexxence®(1) and Bomyntra®(2)",
    "fda_letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761398Orig2s000ltr.pdf",
-   "checked": "2026-12-31"
+   "checked": "2027-01-01",
+   "reason": "our feed's US prices around the decision are wrong: $16.30 on the eve and $18.09 on the day, when Fresenius's 2025 high was EUR 50.56 (reached October 29, 2025) and four ADRs make one share, so an ADR was worth about $15 at most",
+   "price_source_checked": "https://report.fresenius.com/2025/annual-report/to-our-shareholders/fresenius-share.html"
   },
   "HKMPY-2025-10-29": {
    "in_study": false,
