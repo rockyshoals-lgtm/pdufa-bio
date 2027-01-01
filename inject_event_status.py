@@ -7,8 +7,9 @@ event pages name the ticker in the heading and the question ("When is the VRTX P
 2027-02-28, and never say where the approval stands.
 
 On each open /pdufa page with a goal date (day, month, quarter or year) still ahead, one marked block under the
-heading states, from the dataset row alone: the drug, the goal date, that pdufa.bio has no FDA decision on record in
-THE REVIEW NOW OPEN, and what was filed, by whom, for what (the label fields build_upcoming_csv.py already publishes
+heading states, from the dataset row alone: the drug, the goal date, what was filed, by whom, for what, and, only for a
+supplement (sNDA, sBLA) to an approved product, that the product is approved and pdufa.bio has no FDA decision on record
+in THE REVIEW NOW OPEN (the label fields build_upcoming_csv.py already publishes
 with their source quotes). It never says a drug is unapproved (many rows are supplements or new forms of approved
 products), nor that the application has had no decision (a resubmission follows a Complete Response Letter).
 
@@ -64,13 +65,23 @@ def lines(x):
         goal = f"{w}. The company has given this window, not a day."
     at = x["application_type"]
     sup = at.startswith("s")
-    kind = at + (", a supplement, which asks the FDA to change the label of a product it has already approved" if sup else "")
-    none_yet = "pdufa.bio has no FDA decision on record in the review now open."
     co, ff = x["company"].rstrip("."), x["filed_for"].rstrip(".")
+    if not sup:
+        # Red team 2027-01-01: for an original NDA or BLA the open review says nothing about whether the drug is
+        # approved. About 20 of the 50 such rows name a drug or product the FDA has already approved in another form,
+        # use or combination (dasiglucagon as Zegalogue, cannabidiol as Epidiolex, pitolisant as Wakix, relacorilant
+        # as Lifyorli, the Verastem co-pack itself), and "no FDA decision on record" under "approval status" read as
+        # "not approved". So these rows state the date and the application only, with no approval-status line.
+        return f"{drug}: PDUFA date and application", [
+            ("PDUFA date", goal),
+            ("Application", f"{at}. Company: {co}. Filed for: {ff}."),
+        ]
     return f"{drug}: PDUFA date and FDA approval status", [
         ("PDUFA date", goal),
-        ("FDA approval", ("the product is already approved; " if sup else "") + none_yet),
-        ("Application", f"{kind}. Company: {co}. Filed for: {ff}."),
+        ("FDA approval", "the FDA has already approved this product, for the uses and forms on its current label. "
+                         "pdufa.bio has no FDA decision on record in the review now open, which asks to change that label."),
+        ("Application", f"{at}, a supplement, which asks the FDA to change the label of a product it has already approved. "
+                        f"Company: {co}. Filed for: {ff}."),
     ]
 
 
@@ -104,7 +115,7 @@ def main(dry=False):
             changed += 1
             if not dry:
                 io.open(f, "w", encoding="utf-8", newline="").write(new)
-    print(f"Event status: {placed} open event page(s) state the goal date and approval status by drug name; "
+    print(f"Event status: {placed} open event page(s) state the goal date by drug name (and the approval status on supplements); "
           f"{changed} file(s) changed" + (" (dry run)" if dry else ""))
     return placed
 

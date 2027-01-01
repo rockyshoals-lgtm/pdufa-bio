@@ -1628,18 +1628,19 @@ def main():
             # of the application's past (a resubmission follows a Complete Response Letter older than the archive).
             _pd = next((r for r in up if str(r.get("type") or "").upper() == "PDUFA" and r.get("d")
                         and str(r.get("st") or "").lower() != "under review"), None)
-            if _pd:
+            _at = str(((_pd or {}).get("_d") or {}).get("app_type") or "")
+            # Red team 2027-01-01: answered only for a supplement, where the product is approved by definition. For an
+            # original NDA or BLA the open review cannot answer the question: about 20 of them name a drug the FDA has
+            # already approved in another form, use or combination (Zegalogue, Epidiolex, Wakix, Lifyorli), and "no
+            # decision on record" under "Has X been approved?" read as "no".
+            if _pd and _at in ("sNDA", "sBLA"):
                 _dp = _pd.get("dp") or "day"
-                _at = str((_pd.get("_d") or {}).get("app_type") or "")
-                _open = "pdufa.bio has no FDA decision on record in the review now open."
                 qa.append((f"Has {name} been approved by the FDA?",
-                           (f"Yes. The review now open is of a supplement ({_at}), which asks the FDA to change the "
-                            f"label of a product it has already approved. " if _at in ("sNDA", "sBLA") else "")
-                           + _open + f" The FDA's goal date to "
-                           f"decide (PDUFA date) {'is' if _dp == 'day' else 'falls in'} "
-                           f"{pretty(_pd['d'], _dp)}. Approvals of other applications, by this sponsor or others"
-                           + (f", including approvals before {ARCH_START}," if ARCH_START else ",")
-                           + " are not listed here; Drugs@FDA is the full record."))
+                           f"Yes. The FDA has already approved {name} for the uses and forms on its current label. The "
+                           f"review now open is of a supplement ({_at}), which asks the FDA to change that label; "
+                           f"pdufa.bio has no FDA decision on record in it. The FDA's goal date to decide (PDUFA date) "
+                           f"{'is' if _dp == 'day' else 'falls in'} {pretty(_pd['d'], _dp)}. Drugs@FDA is the full "
+                           f"record of the product's approvals."))
         qa.append(("Where does this data come from?",
                    "FDA announcements, sponsor press releases and SEC filings. Each FDA decision links its "
                    "own page, which names its source or says plainly that it has none."))

@@ -32,12 +32,12 @@ def rules():
            "drug": "examplamide - essential tremor (NDA)", "date": "2027-02-28", "date_precision": "day", "window": ""}
     h, ls = S.lines(rec)
     t = " ".join(f"{k}: {v}" for k, v in ls)
-    if h != "Examplamide: PDUFA date and FDA approval status":
+    if h != "Examplamide: PDUFA date and application":
         f.append(f"heading: {h}")
-    if "February 28, 2027" not in t or ".." in t or "already approved" in t:
+    if "February 28, 2027" not in t or ".." in t or "already approved" in t or "FDA approval" in t or "decision on record" in t:
         f.append(f"NDA day row: {t}")
     t = " ".join(v for _, v in S.lines(dict(rec, application_type="sBLA", date="", date_precision="quarter", window="Q1 2027"))[1])
-    if "the product is already approved" not in t or "not a day" not in t or "Q1 2027" not in t:
+    if "the FDA has already approved this product" not in t or "not a day" not in t or "Q1 2027" not in t:
         f.append(f"sBLA window row: {t}")
     for k, v in (("status", "Awaiting decision (goal date passed)"), ("status", "Under review"), ("filed_for", ""),
                  ("application_type", "ANDA"), ("company", "")):
@@ -74,7 +74,7 @@ def main():
         for x in fails[:30]:
             print("   " + x)
         return 1
-    print(f"PASS: {sum(1 for w in want.values() if w)} open event page(s) state the goal date and approval status as their row gives them")
+    print(f"PASS: {sum(1 for w in want.values() if w)} open event page(s) carry the block their row gives them")
     return 0
 
 
