@@ -1,0 +1,216 @@
+{
+ "_note": "Approvals the FDA has already given to the same active ingredient or product as an application open on pdufa.bio, each read from the FDA's own letter, label or notice on read_on. Used by prior_approvals.py (event pages) and build_drug_pages.py (drug pages). A use is given in the letter's own terms. Nothing here speaks of the open application's outcome.",
+ "read_on": "2027-01-01",
+ "notes": [
+  {
+   "ingredient": "dasiglucagon",
+   "events": [
+    "ZLDPF-dasiglucagon-chi"
+   ],
+   "drugs": [
+    "dasiglucagon"
+   ],
+   "label": "Already approved",
+   "answer": "Yes, for another use.",
+   "text": "Dasiglucagon is FDA-approved as Zegalogue injection, since March 22, 2021, for severe hypoglycemia in people with diabetes. The label has covered pediatric and adult patients who weigh at least 20 kg since June 18, 2026.",
+   "now": "The application now under review is for a different use, hypoglycemia in children with congenital hyperinsulinism.",
+   "sources": [
+    {
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/214231Orig1s000ltr.pdf",
+     "label": "FDA letter, March 22, 2021"
+    },
+    {
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/214231Orig1s004ltr.pdf",
+     "label": "FDA letter, June 18, 2026"
+    }
+   ]
+  },
+  {
+   "ingredient": "cannabidiol",
+   "events": [
+    "JAZZ-cannabidiol-capsule"
+   ],
+   "drugs": [
+    "cannabidiol-oral"
+   ],
+   "label": "Already approved",
+   "answer": "Yes, as an oral solution.",
+   "text": "Cannabidiol is FDA-approved as Epidiolex oral solution. It was first approved on June 25, 2018, for seizures of Lennox-Gastaut syndrome or Dravet syndrome, and its label has since added tuberous sclerosis complex.",
+   "now": "The application now under review is for a cannabidiol capsule.",
+   "sources": [
+    {
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2018/210365orig1s000ltr.pdf",
+     "label": "FDA letter, June 25, 2018"
+    },
+    {
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/210365s012s013lbl.pdf",
+     "label": "FDA label, 2021"
+    }
+   ]
+  },
+  {
+   "ingredient": "pitolisant",
+   "events": [
+    "HRMY-pitolisant-gr"
+   ],
+   "drugs": [
+    "pitolisant-gr"
+   ],
+   "label": "Already approved",
+   "answer": "Yes, as Wakix film-coated tablets.",
+   "text": "Pitolisant is FDA-approved as Wakix tablets. It was first approved on August 14, 2019, for excessive daytime sleepiness in adults with narcolepsy, and on February 13, 2026, the FDA approved it for cataplexy in narcolepsy patients ages 6 and older.",
+   "now": "The application now under review is for a separate gastro-resistant tablet.",
+   "sources": [
+    {
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2019/211150Orig1s000ltr.pdf",
+     "label": "FDA letter, August 14, 2019"
+    },
+    {
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211150Orig1s006ltr.pdf",
+     "label": "FDA letter, February 13, 2026"
+    }
+   ]
+  },
+  {
+   "ingredient": "relacorilant",
+   "events": [
+    "CORT-relacorilant"
+   ],
+   "drugs": [],
+   "label": "Already approved",
+   "answer": "",
+   "text": "Relacorilant is FDA-approved as Lifyorli capsules, since March 25, 2026, with nab-paclitaxel, for adults with platinum-resistant epithelial ovarian, fallopian tube or primary peritoneal cancer after one to three earlier systemic treatment regimens, at least one with bevacizumab.",
+   "now": "The application now under review is for a different use, Cushing's syndrome.",
+   "sources": [
+    {
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220641Orig1s000ltr.pdf",
+     "label": "FDA letter, March 25, 2026"
+    }
+   ]
+  },
+  {
+   "ingredient": "bezuclastinib",
+   "events": [
+    "COGT-bezuclastinib-summit",
+    "COGT-bezuclastinib-advsm"
+   ],
+   "drugs": [],
+   "label": "Already approved",
+   "answer": "",
+   "text": "Bezuclastinib is FDA-approved as Ekitna tablets, since November 24, 2026, with sunitinib, for adults with advanced gastrointestinal stromal tumors (GIST) who have already been treated with imatinib.",
+   "now": "The application on this page is for a different use, systemic mastocytosis.",
+   "sources": [
+    {
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221283Orig1s000ltr.pdf",
+     "label": "FDA letter, November 24, 2026"
+    }
+   ]
+  },
+  {
+   "ingredient": "avutometinib and defactinib",
+   "events": [
+    "VSTM-avmapki-fakzynja-blister-pack"
+   ],
+   "drugs": [],
+   "label": "Already approved",
+   "answer": "",
+   "text": "The AVMAPKI FAKZYNJA co-pack (avutometinib capsules and defactinib tablets) has been FDA-approved since May 8, 2025, under accelerated approval, for adults with KRAS-mutated recurrent low-grade serous ovarian cancer who have had systemic therapy.",
+   "now": "The application now under review is for a new blister pack of it.",
+   "sources": [
+    {
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219616Orig1s000ltr.pdf",
+     "label": "FDA letter, May 8, 2025"
+    }
+   ]
+  },
+  {
+   "ingredient": "Libervant",
+   "events": [
+    "AQST-libervant",
+    "ETON-libervant"
+   ],
+   "drugs": [
+    "libervant"
+   ],
+   "label": "Earlier approval",
+   "answer": "Not with final approval, according to Aquestive.",
+   "text": "The FDA approved Libervant on April 26, 2024, for seizure clusters in patients with epilepsy ages 2 to 5. Aquestive said in May 2025 that, after a court ruling on another company's orphan drug exclusivity, the FDA changed that approval to a tentative approval, and that sales had paused. Aquestive said then that Libervant has held a tentative approval for ages 12 and older since August 2022.",
+   "now": "A tentatively approved drug can't be marketed until the FDA gives final approval.",
+   "sources": [
+    {
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/218623Orig1s000ltr.pdf",
+     "label": "FDA letter, April 26, 2024"
+    },
+    {
+     "url": "https://investors.aquestive.com/news-releases/news-release-details/aquestive-therapeutics-reports-first-quarter-2025-financial",
+     "label": "Aquestive release, May 12, 2025"
+    }
+   ]
+  },
+  {
+   "ingredient": "mitomycin",
+   "events": [
+    "URGN-ugn-103"
+   ],
+   "drugs": [
+    "ugn-103"
+   ],
+   "label": "Already approved",
+   "answer": "Yes, including in two UroGen products.",
+   "text": "UroGen has two FDA-approved mitomycin products: Zusduri, since June 12, 2025, for adults with recurrent low-grade intermediate-risk non-muscle invasive bladder cancer, and Jelmyto, since April 15, 2020, for adults with low-grade upper tract urothelial cancer.",
+   "now": "UGN-103, now under review, is a new mitomycin formulation with an application of its own.",
+   "sources": [
+    {
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215793Orig1s000ltr.pdf",
+     "label": "FDA letter, June 12, 2025"
+    },
+    {
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/211728Orig1s000Approv.pdf",
+     "label": "FDA approval package, April 15, 2020"
+    }
+   ]
+  },
+  {
+   "ingredient": "topical rapamycin (sirolimus)",
+   "events": [
+    "PVLA-qtorin-rapamycin"
+   ],
+   "drugs": [
+    "qtorin-rapamycin"
+   ],
+   "label": "Already approved",
+   "answer": "Yes, in another product for another use.",
+   "text": "Rapamycin is also called sirolimus. A sirolimus topical gel, Hyftor, has been FDA-approved since March 22, 2022, for facial angiofibroma associated with tuberous sclerosis in patients ages 6 and older.",
+   "now": "QTORIN rapamycin, now under review, is a different product for a different use, microcystic lymphatic malformations.",
+   "sources": [
+    {
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/213478Orig1s000ltr.pdf",
+     "label": "FDA letter, March 22, 2022"
+    }
+   ]
+  },
+  {
+   "ingredient": "infigratinib",
+   "events": [
+    "BBIO-infigratinib"
+   ],
+   "drugs": [
+    "oral-infigratinib"
+   ],
+   "label": "Earlier approval, withdrawn",
+   "answer": "Not at present.",
+   "text": "The FDA approved infigratinib as Truseltiq capsules on May 28, 2021, under accelerated approval, for previously treated, unresectable locally advanced or metastatic bile duct cancer (cholangiocarcinoma) with an FGFR2 fusion or other rearrangement. That approval was withdrawn on May 16, 2024, at the sponsor's request.",
+   "now": "The application now under review is for a different use, achondroplasia in children.",
+   "sources": [
+    {
+     "url": "https://www.fda.gov/Drugs/Resources-Information-Approved-Drugs/Withdrawn-Fda-Grants-Accelerated-Approval-Infigratinib-Metastatic-Cholangiocarcinoma",
+     "label": "FDA notice, May 16, 2024"
+    },
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2024-05-16/pdf/2024-10714.pdf",
+     "label": "Federal Register notice, May 16, 2024"
+    }
+   ]
+  }
+ ]
+}

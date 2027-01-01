@@ -46,6 +46,7 @@ OUT = os.path.join(SITE, "drug")
 DATASET = os.path.join(SITE, "api", "v1", "dataset.mjs")
 BASE = "https://www.pdufa.bio"
 
+from prior_approvals import drug_answer as prior_answer  # noqa: E402
 from held_rows import held as _held, held_label as _held_label  # 2026-12-24: shared HELD rows
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -1636,6 +1637,11 @@ def main():
             # original NDA or BLA the open review cannot answer the question: about 20 of them name a drug the FDA has
             # already approved in another form, use or combination (Zegalogue, Epidiolex, Wakix, Lifyorli), and "no
             # decision on record" under "Has X been approved?" read as "no".
+            # 2027-01-01: an original application whose drug the FDA has already approved in another form or use is
+            # answered from that approval, read from the FDA's own letter (_prior_approvals.json), never from the review.
+            _pa = prior_answer(slug) if _pd and _at not in ("sNDA", "sBLA") else None
+            if _pa:
+                qa.append(_pa)
             if _pd and _at in ("sNDA", "sBLA"):
                 _dp = _pd.get("dp") or "day"
                 qa.append((f"Has {name} been approved by the FDA?",
