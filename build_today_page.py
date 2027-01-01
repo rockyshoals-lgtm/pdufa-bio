@@ -295,13 +295,6 @@ def main():
            f"Rebuilt {pretty(tiso)} from the same dataset that drives the calendar and "
            f"the decisions archive; each decision links its own page, which names the FDA "
            f"notice, SEC filing or company release it came from, or says plainly that it has none.")]
-    faq_ld = ('<script type="application/ld+json">' + json.dumps(
-        {"@context": "https://schema.org", "@type": "FAQPage",
-         "url": f"{BASE}/fda-decisions-today",
-         "mainEntity": [{"@type": "Question", "name": q,
-                         "acceptedAnswer": {"@type": "Answer", "text": a}}
-                        for q, a in qa]}, separators=(",", ":")) + "</script>")
-
     title = "FDA Decisions Today: PDUFA Approvals & CRLs, Updated Daily | pdufa.bio"
     desc = snippet_desc(dec_today, dec[0] if dec else None,
                         next((r for r in up_next if not announced_miss_note(r)), None), tiso)
@@ -325,6 +318,20 @@ def main():
     if not dec_week and recent:
         body.append(f'<h2>Most recent decisions</h2><div class="grid">'
                     + "".join(dec_row(r) for r in recent) + "</div>")
+    # 2026-12-31 (search thread): "fda approvals today" and "fda approval <day>" ask what the FDA approved on a day, and on
+    # a quiet day this page named only tracked decisions. The latest FDA action days, in sentences with whole dates.
+    import approval_days as A
+    fda_days = list(A.days((today - dt.timedelta(days=45)).isoformat(), tiso, today=today).items())[:7]
+    if fda_days:
+        last = fda_days[0]
+        qa.insert(1, ("What did the FDA approve most recently?",
+                      "The latest FDA action day in the records read so far is " + A.long_day(last[0]) + ". "
+                      + A.text(A.sentence(*last, link=False))))
+        body.append('<h2>FDA drug approvals by date, latest first</h2>'
+                    f'<p class="sub"><b>{esc(qa[1][0])}</b> {esc(qa[1][1])}</p>'
+                    + "".join(f'<p>{A.sentence(iso, its)}</p>' for iso, its in fda_days[1:])
+                    + A.announced_html(A.announced_only((today - dt.timedelta(days=45)).isoformat(), tiso))
+                    + f'<p class="sub">{esc(A.NOTE)} <a href="/fda-approvals">Every month</a>.</p>')
     if up_next:
         body.append(f'<h2>Next scheduled PDUFA dates</h2><div class="grid">'
                     + "".join(up_row(r) for r in up_next) + "</div>")
@@ -332,6 +339,13 @@ def main():
     body.append(f'<p><a href="/calendar">Every upcoming FDA decision date on the '
                 'PDUFA calendar</a> &middot; <a href="/decisions">the full decisions '
                 'archive</a></p>')
+
+    faq_ld = ('<script type="application/ld+json">' + json.dumps(
+        {"@context": "https://schema.org", "@type": "FAQPage",
+         "url": f"{BASE}/fda-decisions-today",
+         "mainEntity": [{"@type": "Question", "name": q,
+                         "acceptedAnswer": {"@type": "Answer", "text": a}}
+                        for q, a in qa]}, separators=(",", ":")) + "</script>")
 
     doc = (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1,'

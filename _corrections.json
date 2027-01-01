@@ -3972,6 +3972,34 @@
   },
   {
    "date": "2027-01-01",
+   "page": "/fda-this-month",
+   "was": "The page's search description said \"23 FDA decisions so far in December 2026\" and its first line said 23 December 2026 decisions had already been made. Those are the decisions on the December calendar: the FDA made 5 of them before December began.",
+   "now": "The count is given as decisions on the month's calendar, and the page says how many the FDA made before the month began.",
+   "source": "pdufa.bio decision records, each linked on the page"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-approvals/2026/december",
+   "was": "Our December 28 correction listed Seasons Biotechnology's Sehippy (vortioxetine), NDA 218328, as a tentative approval only, because the letter then linked in the FDA's data was the tentative one of August 17, 2026. The FDA's data now links a final approval letter signed December 18, 2026.",
+   "now": "Sehippy is listed and counted as approved on December 18, 2026, with the final approval letter.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218328Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/crl/2026/december",
+   "was": "The page's title counted 5 complete response letters (one named \"and 4 More\") while its search description counted 6. On other month pages the description's count could include one letter twice, when the FDA's letter names a different applicant than the company that announced it.",
+   "now": "The titles and descriptions of the monthly pages name letters without a total. The tables on each page list every letter.",
+   "source": "https://open.fda.gov/apis/transparency/completeresponseletters/"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/readouts/2027/january",
+   "was": "The search description of this page and the 18 other monthly readout pages said \"Every clinical-trial readouts scheduled for\" the month. We track readouts we can source, not every one.",
+   "now": "Each description gives the number tracked and names the next dated readouts, or what was reported in a month that has passed.",
+   "source": "pdufa.bio dataset, each row linked to its source"
+  },
+  {
+   "date": "2027-01-01",
    "page": "/drug/gedatolisib",
    "was": "The page said Revtorpyk (gedatolisib) was FDA-approved for HR+/HER2- advanced breast cancer on Dec 10, 2026. That was the day of a VIKTORIA-1 safety poster at SABCS, not an FDA action.",
    "now": "It gives the approval day from Drugs@FDA: July 14, 2026, the only action listed for NDA 219908. The page builder now dates an approved use only from its FDA decision.",
