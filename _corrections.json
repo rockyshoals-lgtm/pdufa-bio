@@ -4242,6 +4242,34 @@
    "was": "Incyte's povorcitinib asthma Phase 2 proof-of-concept readout (guided for year-end 2026) was shown as reported, linked to Incyte's December 3, 2026 release.",
    "now": "That release reports the Phase 3 prurigo nodularis trials, not the asthma trial, so the link is removed and the row no longer says the asthma results are out. The automatic matcher that made the link now also checks the disease for readouts the company guided.",
    "source": "https://www.businesswire.com/news/home/20261203753483/en/Incyte-Announces-Positive-Topline-Results-from-Phase-3-Povorcitinib-Trials-in-Prurigo-Nodularis/"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/REGN-2025-04-29",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the complete response letter for EYLEA HD pre-filled syringe (Regeneron Pharmaceuticals) announced April 29, 2025, so /decisions and the 2025 counts left it out.",
+   "now": "Added: Regeneron announced on April 29, 2025 that the FDA had issued a complete response letter for the EYLEA HD (aflibercept) 8 mg pre-filled syringe; Regeneron dates the letter April 23, 2025; Regeneron first quarter 2025 results release (SEC Form 8-K, Exhibit 99.1), April 29, 2025. The decision has its own page at /fda-decision/REGN-2025-04-29 and a row on /decisions.",
+   "source": "Regeneron first quarter 2025 results release (SEC Form 8-K, Exhibit 99.1), April 29, 2025: https://www.sec.gov/Archives/edgar/data/872589/000180422025000020/exhibit991q12025.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/JNJ-2025-08-01",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the complete response letter for DARZALEX FASPRO (Johnson & Johnson) announced August 1, 2025, so /decisions and the 2025 counts left it out.",
+   "now": "Added: Johnson & Johnson announced on August 1, 2025 that the FDA had issued a complete response letter for its supplemental BLA for DARZALEX FASPRO in a quadruplet regimen in newly diagnosed, transplant-ineligible multiple myeloma (Phase 3 CEPHEUS study); Johnson & Johnson release, August 1, 2025. The decision has its own page at /fda-decision/JNJ-2025-08-01 and a row on /decisions.",
+   "source": "Johnson & Johnson release, August 1, 2025: https://www.jnj.com/media-center/press-releases/update-on-u-s-regulatory-review-of-supplemental-biologics-license-application"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/REGN-2025-10-28",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the complete response letter for EYLEA HD pre-filled syringe (Regeneron Pharmaceuticals) announced October 28, 2025, so /decisions and the 2025 counts left it out.",
+   "now": "Added: Regeneron announced on October 28, 2025 that the FDA had issued a second complete response letter for the EYLEA HD (aflibercept) 8 mg pre-filled syringe supplemental BLA the day before, October 27, 2025 by Regeneron's account; Regeneron third quarter 2025 results release (SEC Form 8-K, Exhibit 99.1), October 28, 2025. The decision has its own page at /fda-decision/REGN-2025-10-28 and a row on /decisions.",
+   "source": "Regeneron third quarter 2025 results release (SEC Form 8-K, Exhibit 99.1), October 28, 2025: https://www.sec.gov/Archives/edgar/data/872589/000087258925000026/exhibit991q32025.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/NVO-2025-11-05",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the complete response letter for Wegovy multi-dose pen (Novo Nordisk A/S) announced November 5, 2025, so /decisions and the 2025 counts left it out.",
+   "now": "Added: Novo Nordisk announced on November 5, 2025 that the FDA had issued a complete response letter on its submission of Wegovy (semaglutide 2.4 mg) in the multi-dose PDS290 pen; Novo Nordisk financial report for January to September 2025 (SEC Form 6-K), November 5, 2025. The decision has its own page at /fda-decision/NVO-2025-11-05 and a row on /decisions.",
+   "source": "Novo Nordisk financial report for January to September 2025 (SEC Form 6-K), November 5, 2025: https://www.sec.gov/Archives/edgar/data/353278/000035327825000005/caq32025.htm"
   }
  ],
  "legacy": [
