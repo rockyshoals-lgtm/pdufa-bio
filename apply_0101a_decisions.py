@@ -346,12 +346,11 @@ def spec(e):
 
 # 2027-01-01 upkeep red team: held out of this batch (the rest are original applications or efficacy supplements under
 # PDUFA, by Drugs@FDA's own supplement category), each for the reason given; the OMW thread settles them.
-HELD = {
-    "MRK-2026-10-22": "keyed to the FDA page's 'content current as of' date, not the Oct 16, 2026 action day or a dated "
-                      "announcement; re-key it together with its run-up study row",
-    "RDY-2026-08-03": "a biosimilar (BsUFA), while the archive and the year in review count decisions on PDUFA-dated "
-                      "applications",
-}
+HELD = {}
+# 2027-01-01 (upkeep red team, settled by the OMW thread): Keytruda goes in as MRK-2026-10-22, the day the FDA's notice
+# was posted (content current as of October 22, 2026) and the day the run-up study also uses, with October 16 shown as
+# the FDA's action date. Zimrixby goes in: the archive already holds biosimilar decisions (ALVO-2026-12-03), and the year
+# in review now says its count includes biosimilar applications reviewed under BsUFA.
 
 
 def main():

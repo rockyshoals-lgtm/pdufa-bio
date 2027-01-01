@@ -142,6 +142,8 @@ def main():
     dec_txt = (f"{asof}, pdufa.bio tracks {D['n']} FDA decisions with a {YEAR} action date on the PDUFA-dated "
                f"applications it follows: {D['approved']} approvals and {D['crl']} Complete Response Letters"
                + (f" ({D['inferred']} of them read from the share price and marked Inferred)" if D["inferred"] else "")
+               + ". The count includes biosimilar applications, which the FDA reviews under BsUFA, its user-fee "
+               "program for biosimilars"
                + f". That is this site's tracked set, not every FDA action in {YEAR}, and decisions from the last "
                "days of December may not be recorded here yet.")
     time_core = (f"of the {T['n']} decisions of {YEAR} whose outcome, PDUFA goal date and FDA action date are "
