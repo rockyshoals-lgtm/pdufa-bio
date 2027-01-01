@@ -208,7 +208,12 @@ def sentence(path, rows):
         est = sum(1 for r in rest if r["est"])
         rest = [r for r in rest if not r["est"]]
         upcoming = sum(1 for r in rest if _row_ahead(r["text"], r["iso"], today))
-        awaiting = len(rest) - upcoming
+        # 2027-01-01 (Day 26 outside audit, checked against the rows): Merck's ifinatamab deruxtecan BLA, withdrawn by the
+        # company on Sep 25, 2026, was counted as "passed its target date without a published decision" beside Savara's
+        # MOLBREEVI, the one application actually waiting on the FDA. A withdrawn application is not waiting on anything;
+        # it is named as withdrawn instead.
+        withdrawn = sum(1 for r in rest if not _row_ahead(r["text"], r["iso"], today) and "withdrawn" in r["text"].lower())
+        awaiting = len(rest) - upcoming - withdrawn
 
         # Audit 2026-11-09 §5 item 3: this is the most-quoted sentence on the site (9.3K Bing AI citations in 60
         # days, a third of all of them), and Bing was still quoting a stale copy that opened on a backward-looking
@@ -250,6 +255,9 @@ def sentence(path, rows):
                       if awaiting == 1 else
                       f"{awaiting} have passed their target date without a published decision.")
                 s += " "
+            if withdrawn:
+                s += (f"{withdrawn} was withdrawn by its sponsor before a decision. " if withdrawn == 1 else
+                      f"{withdrawn} were withdrawn by their sponsors before a decision. ")
         if est:
             s += (f"Each date comes from an FDA notice or a company filing, except {est} row{'s' if est != 1 else ''} "
                   f"marked (est.), which give{'' if est != 1 else 's'} an estimated quarter with no source behind it and "

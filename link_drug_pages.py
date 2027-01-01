@@ -131,13 +131,21 @@ def one_per_drug(pairs):
         for i, (_s, _n) in enumerate(out):
             b1, b2 = _parts(_n)
             named = a1 == b1 or (a2 and a2 == b1) or (b2 and b2 == a1)
+            # 2027-01-01 (Day 26 outside audit, checked against the pages): a code-name page and its brand page for one
+            # approval ("Anito-cel (anitocabtagene autoleucel)" / "ZENDDMYA (anitocabtagene autoleucel)", "KLADGLO
+            # (meloxicam)" / "MR-107A-02 (fast-acting meloxicam)") share their bracketed generic name, not a first name.
+            # They are one drug when their brackets share that generic AND, as above, they list exactly the same pages.
+            if not named and a2 and b2:
+                wa = set(re.findall(r"[a-z]{6,}", a2))
+                named = a2 == b2 or bool(wa & set(re.findall(r"[a-z]{6,}", b2)))
             if named and SAME.get(s) is not None and SAME.get(s) == SAME.get(_s):
                 hit = i
                 break
         if hit is None:
             out.append((s, n))
             continue
-        rank = lambda nm: (nm[:1].isupper(), "(" in nm)  # noqa: E731
+        # 2027-01-01: on a tie, a brand name wins over a code name with digits ("Welgemda" over "BBP-418")
+        rank = lambda nm: (nm[:1].isupper(), "(" in nm, not re.search(r"\d", _parts(nm)[0]))  # noqa: E731
         if rank(n) > rank(out[hit][1]):
             out[hit] = (s, n)
     return out

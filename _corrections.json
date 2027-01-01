@@ -3912,6 +3912,20 @@
    "was": "The Elicio (ELTX) page said the ELI-002 7P Phase 2 AMPLIFY-7P results were released Oct 23, 2026, linking the ESMO presentation release.",
    "now": "It says the results were released June 15, 2026, the day Elicio reported that AMPLIFY-7P did not meet its primary disease-free survival endpoint, and links that release. The Oct 23, 2026 release presented the full results at ESMO.",
    "source": "https://www.sec.gov/Archives/edgar/data/1601485/000160148526000046/a2026-06x15xxeltxxxph2re.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/calendar",
+   "was": "The calendar's summary said \"2 have passed their target date without a published decision\". One of the two was Merck's ifinatamab deruxtecan application, which Merck withdrew on September 25, 2026.",
+   "now": "It says 1 passed its target date without a published decision (Savara's MOLBREEVI, goal date November 22, 2026) and 1 was withdrawn by its sponsor before a decision.",
+   "source": "https://www.pdufa.bio/pdufa/MRK-ifinatamab-deruxtecan"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/calendar",
+   "was": "The calendar's \"Drug pages for the 128 drugs listed here\" list linked four drugs twice, once by code name and once by brand name: Anito-cel and ZENDDMYA, MR-107A-02 and KLADGLO, BBP-418 and Welgemda, DTX401 and GENGLYCOS.",
+   "now": "Each of the four is linked once, by the page that lists the same FDA decision, and the count reads 124 drugs.",
+   "source": "https://www.pdufa.bio/fda-decision/GILD-2026-12-21"
   }
  ],
  "legacy": [
