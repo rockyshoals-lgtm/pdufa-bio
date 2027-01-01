@@ -3916,6 +3916,20 @@
   },
   {
    "date": "2027-01-01",
+   "page": "/fda-decision/RDY-2026-08-03",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's July 31, 2026 approval of Zimrixby (Dr. Reddy's Laboratories), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved Dr. Reddy's rituximab biosimilar ZIMRIXBY (rituximab-cdxx, the name Drugs@FDA lists) on July 31, 2026 (BLA 761376 original application); Dr. Reddy's release, August 1, 2026 (SEC exhibit 99.1). The decision has its own page at /fda-decision/RDY-2026-08-03 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761376Orig1s000ltr.pdf; Dr. Reddy's release, August 1, 2026 (SEC exhibit 99.1): https://www.sec.gov/Archives/edgar/data/0001135951/000157587226000547/rdy0933_ex99-1.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/MRK-2026-10-22",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's October 16, 2026 approval of Keytruda / Keytruda Qlex (Merck & Co., Inc.), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA granted traditional approval of pembrolizumab (KEYTRUDA) or pembrolizumab and berahyaluronidase alfa-pmph (KEYTRUDA QLEX) for unresectable or metastatic tumor mutational burden-high (TMB-H) solid tumors on October 16, 2026 (BLA 125514 supplement 191); FDA notice of the October 16, 2026 approval. The decision has its own page at /fda-decision/MRK-2026-10-22 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514s191ltrCorrected.pdf; FDA notice of the October 16, 2026 approval: https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph"
+  },
+  {
+   "date": "2027-01-01",
    "page": "/runup-by-year",
    "was": "The run-up study's method note said generic-drug and device actions are left out, but the rule had only been applied to 2020 to 2024. Fifteen generic approvals (eight Amneal, three Amphastar, two ANI, one Teva, one PharmaTher) and two device approvals (Novocure's Optune Pax, AbbVie's Skinvive) from 2025 and 2026 were still counted.",
    "now": "All 17 are out of the study and its figures are recomputed; each keeps its own decision page. The note now also says that biosimilars are counted in every year.",
