@@ -204,7 +204,25 @@ def tentative_note(tentative):
     return ('<h2>Tentative approvals (not counted above)</h2><ul style="line-height:1.75">' + "".join(lis) + "</ul>")
 
 
-def page(y, m, items, fetched, prev_, next_, tpl, tentative=()):
+def by_day(y, m, cache, tracked):
+    """The month day by day, newest first (approval_days.py owns the list): a dated heading and one sentence per FDA
+    action day, for searches like "FDA approvals December 18, 2026". Empty string when nothing is dated in the month."""
+    import approval_days as A
+    lo, hi = f"{y}-{m:02d}-01", f"{y}-{m:02d}-31"
+    ds = A.days(lo, hi, cache=cache, tracked=tracked)
+    if not ds:
+        return "", ""
+    name = f"{MON[m - 1].capitalize()} {y}"
+    body = (f'<h2>{name} FDA approvals by date</h2>'
+            + "".join(f'<h3 id="d{iso}" style="font-size:15px;margin:14px 0 2px">FDA approvals on {A.long_day(iso)}</h3>'
+                      f'<p style="margin:0 0 8px">{A.sentence(iso, its, lead=False)}</p>' for iso, its in ds.items())
+            + A.announced_html(A.announced_only(lo, hi))
+            + f'<p class="sub" style="font-size:13px">{esc(A.NOTE)}</p>')
+    last = next(iter(ds))
+    return body, f"The latest FDA action day listed is {A.long_day(last)}."
+
+
+def page(y, m, items, fetched, prev_, next_, tpl, tentative=(), daily=("", "")):
     name = f"{MON[m - 1].capitalize()} {y}"
     url = f"{BASE}/fda-approvals/{y}/{MON[m - 1]}"
     n_new = sum(1 for x in items if x["kind"] == "new application")
@@ -217,9 +235,11 @@ def page(y, m, items, fetched, prev_, next_, tpl, tentative=()):
         # red team (2026-12-30): name the copy that was read; Drugs@FDA itself may already list the month's first approvals
         first = (f"openFDA's copy of Drugs@FDA lists no approvals dated {name} yet, as read on {fetched}. It trails Drugs@FDA "
                  f"by about a week, so a month's first approvals appear here some days after the FDA acts.")
+    elif daily[1]:
+        first += " " + daily[1]
     title = f"FDA Approvals {name}: {n_new} New Applications, {n_eff} New Uses | pdufa.bio"
-    desc = (f"Every FDA drug approval in {name}: {n_new} new applications and {n_eff} efficacy supplements, each with "
-            f"its sponsor, FDA action day and letter. From Drugs@FDA.")[:158]
+    desc = (f"FDA approvals in {name}, day by day: {n_new} new applications and {n_eff} efficacy supplements, each with "
+            f"its FDA action day and letter. From Drugs@FDA.")[:158]
     sent = sentence
     news = [x for x in items if x["kind"] == "new application"]
     effs = [x for x in items if x["kind"] != "new application"]
@@ -233,6 +253,7 @@ def page(y, m, items, fetched, prev_, next_, tpl, tentative=()):
         {"@type": "Question", "name": f"How many drugs did the FDA approve in {name}?",
          "acceptedAnswer": {"@type": "Answer", "text": first}}]}
     body = (f'<h1>FDA approvals, {name}</h1><!--APLEDE:BEGIN--><p class="sub" style="color:#cfe0f5">{esc(first)}</p><!--APLEDE:END-->'
+            + daily[0] +
             f'<h2>New drug and biologic applications &middot; {n_new}</h2>'
             + (f'<ul style="line-height:1.75">{"".join(sent(x) for x in news)}</ul>' if news else '<p class="sub">None in Drugs@FDA yet.</p>')
             + f'<h2>New uses for approved drugs (efficacy supplements) &middot; {n_eff}</h2>'
@@ -429,6 +450,8 @@ def main():
                         _x[_k] = _clean_url(_x[_k])
         io.open(CACHE, "w", encoding="utf-8").write(json.dumps(cache, indent=0, ensure_ascii=False))
     tpl = io.open(os.path.join(SITE, "methodology", "index.html"), encoding="utf-8").read()
+    from approval_days import tracked_days
+    tracked = tracked_days(td)
     rows = []
     # 2026-12-30 (year-end audit): a month openFDA could not be read for on its first run has no page; its neighbours
     # linked it anyway (a dead /fda-approvals/2027/january link from December on a blind January 1 run would block the
@@ -437,7 +460,8 @@ def main():
     for i, (y, m) in enumerate(built):
         k = f"{y}-{m:02d}"
         doc, n, nn, ne = page(y, m, cache[k]["items"], cache[k]["fetched"], built[i - 1] if i else None,
-                              built[i + 1] if i + 1 < len(built) else None, tpl, cache[k].get("tentative") or [])
+                              built[i + 1] if i + 1 < len(built) else None, tpl, cache[k].get("tentative") or [],
+                              by_day(y, m, {k: cache[k]}, tracked))
         rows.append((y, m, nn, ne))
         if not a.dry_run:
             p = os.path.join(SITE, "fda-approvals", str(y), MON[m - 1], "index.html")

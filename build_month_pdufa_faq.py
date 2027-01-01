@@ -216,6 +216,34 @@ def answer(mname, year, rows, ds, today):
     return " ".join(parts)
 
 
+def name_next(doc, rows, ds, mname, year, today):
+    """2027-01-01 (search thread): ChatGPT opened the January and February month pages 1,081 times in a week and Bing
+    shows them for "pdufa dates <month>", over a description that gave only counts. It now names the next dated
+    decisions on the page after the count retitle_calendar_months.py writes. Names whole or not at all; a page with
+    nothing still ahead keeps its counts."""
+    m = re.search(r'<meta name="description" content="(\d+ FDA PDUFA dates? in [^".]*)\.[^"]*"', doc)
+    if not m:
+        return doc
+    ym = f"{year}-{MONTHS.index(mname):02d}"
+    items = []
+    for row in sorted((r for r in rows if r["day"] and not r["dec"] and not r["wd"] and r["day"] >= today),
+                      key=lambda r: r["day"]):
+        r = match(ds, row["href"], row["tks"], ym)
+        nm = re.split(r"\s+(?:for|in|to|with)\s+|[(:+,]", drug_label(r, row["label"]))[0].strip()
+        if nm and len(nm) <= 40:
+            items.append(f"{nm} ({'/'.join(row['tks'])}, {MONTHS[row['day'].month][:3]} {row['day'].day})")
+    base = html.unescape(m.group(1)) + "."
+    for k in range(len(items), 0, -1):
+        d = base + " Next: " + ", ".join(items[:k]) + ". Sources linked."
+        if len(d) <= 158:
+            v = html.escape(d, quote=True)
+            for attr, n in (("name", "description"), ("property", "og:description"), ("name", "twitter:description")):
+                doc = re.sub(rf'(<meta {attr}="{n}" content=")[^"]*(")', lambda mm: mm.group(1) + v + mm.group(2), doc,
+                             count=1)
+            return doc
+    return doc
+
+
 def faq_script(doc):
     for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', doc, re.S):
         if '"FAQPage"' in m.group(1):
@@ -266,6 +294,7 @@ def main():
             continue
         q = question(mname, year)
         new = apply(doc, q, answer(mname, year, rows, ds, today))
+        new = name_next(new, rows, ds, mname, year, today) if new else new
         if new and new != doc:
             changed += 1
             if not a.dry_run:
