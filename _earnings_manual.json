@@ -1688,6 +1688,22 @@
    "source_label": "Alcon's results release (Form 6-K exhibit), November 10, 2026",
    "source_link_text": "release",
    "read_by_hand": "2026-12-30: Alcon Form 6-K exhibit, headline \"Innovation and Product Launch Momentum Drive Alcon's Third-Quarter 2026 Growth\", dateline \"Geneva, November 10, 2026\". Day only; the document gives no release time. The feed carried no row for it."
+  },
+  {
+   "ticker": "AVXL",
+   "kind": "results",
+   "period": "Fiscal Fourth Quarter and Full Year 2026",
+   "period_key": "FY2026Q4",
+   "published_et": "2026-12-29 16:00",
+   "report_date": null,
+   "call_time": "4:30 p.m. ET",
+   "timing": null,
+   "timing_words": null,
+   "site": "globenewswire.com",
+   "stem": "Anavex Life Sciences",
+   "title": "Anavex Life Sciences Reports Fiscal Fourth Quarter and Full Year 2026 Financial Results and Provides Business Update",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428218/29248/en/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update.html",
+   "read_by_hand": "2026-12-31: (Eastern day; 2027-01-01 about 04:00 UTC) GlobeNewswire, byline \"December 29, 2026 16:00 ET\", dateline \"NEW YORK, Dec. 29, 2026 (GLOBE NEWSWIRE)\", \"(Nasdaq: AVXL)\", headline \"Anavex Life Sciences Reports Fiscal Fourth Quarter and Full Year 2026 Financial Results and Provides Business Update\"; period: \"for the fiscal year ended September 30, 2026\"; call \"today at 4:30 p.m. ET\". Same release in the 8-K exhibit https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_ex99-1.htm . The feed carried no row for it (its headline words the period differently)."
   }
  ],
  "names": {

@@ -3738,6 +3738,13 @@
    "was": "The run-up study missed announced FDA decisions from 2025 and 2026 that had no page on this site, and it counted Zealand Pharma's March 22, 2021 approval (ZLDPF) with a 0.0% move on a day our feed shows no trading in the US share.",
    "now": "We matched the study against every 2025 and 2026 approval in Drugs@FDA, the FDA's released Complete Response Letters and its biologics approval lists. The announced decisions it lacked are added where we have closing prices and listed on the page with their sources, and the ZLDPF event is out.",
    "source": "https://www.accessdata.fda.gov/scripts/cder/daf/"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/earnings/AVXL",
+   "was": "The Anavex Life Sciences (AVXL) earnings page said its latest results release was for fiscal 2026 Q1, issued February 9, 2026.",
+   "now": "It shows Anavex's fiscal fourth-quarter and full-year 2026 results release (fiscal year ended September 30, 2026), issued December 29, 2026 at 4:00 p.m. ET.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/29/3428218/29248/en/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update.html"
   }
  ],
  "legacy": [
