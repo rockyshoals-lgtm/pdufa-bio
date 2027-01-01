@@ -2873,6 +2873,17 @@
    "indication": "TNFR1-mediated dry eye disease",
    "released_after_close": true,
    "note": "OMW 2026-12-31: Dec 31 night sweep; red-teamed against the primary release"
+  },
+  {
+   "id": "readout_eltx_2026-11-15",
+   "t": "ELTX",
+   "drug": "ELI-002 7P",
+   "reported_date": "2026-06-15",
+   "outcome": "primary endpoint not met",
+   "summary": "Elicio reported this readout on 2026-06-15: “Elicio Therapeutics Reports Results from Phase 2 AMPLIFY-7P Study and Outlines Refined Phase 3 Development Strategy for ELI-002 7P in Adjuvant Pancreatic Cancer” (Elicio release (8-K exhibit 99.1), Boston, June 15, 2026 (GLOBE NEWSWIRE; no time printed)). Per the company, “The AMPLIFY-7P study did not meet its pre-specified primary DFS endpoint in the intent-to-treat population.” Full results were presented at ESMO 2026 on October 23, 2026.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1601485/000160148526000046/a2026-06x15xxeltxxxph2re.htm",
+   "guided_window": "2026-04",
+   "note": "OMW 2027-01-01 mining pass: first sponsor release of the result (the row had pointed at the Oct 23 release)"
   }
  ]
 }

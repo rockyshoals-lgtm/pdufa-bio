@@ -345,12 +345,18 @@ export default [
    },
    "resolution": {
     "state": "sponsor_release",
-    "date": "2026-10-23",
-    "headline": "Elicio Therapeutics Presents Late-Breaking Phase 2 AMPLIFY-7P Results at ESMO Congress 2026 and Announces Simultaneous Publication in Nature Medicine",
-    "url": "https://elicio.com/press_releases/elicio-therapeutics-presents-late-breaking-phase-2-amplify-7p-results-at-esmo-congress-2026-and-announces-simultaneous-publication-in-nature-medicine/",
-    "checked": "2026-12-11",
-    "reviewed": "2026-12-11",
-    "basis": "read by hand 2026-12-11: the release says \u201cdid not meet its pre-specified primary disease-free survival\u201d; AMPLIFY-7P is the registry acronym of NCT05726864, whose Phase 2 part has the disease-free survival primary endpoint; the daily headline matcher had not tied it to this row; an earlier sponsor release on this result may exist, this is the release read"
+    "date": "2026-06-15",
+    "headline": "Elicio Therapeutics Reports Results from Phase 2 AMPLIFY-7P Study and Outlines Refined Phase 3 Development Strategy for ELI-002 7P in Adjuvant Pancreatic Cancer",
+    "url": "https://www.sec.gov/Archives/edgar/data/1601485/000160148526000046/a2026-06x15xxeltxxxph2re.htm",
+    "quote": "The AMPLIFY-7P study did not meet its pre-specified primary DFS endpoint in the intent-to-treat population.",
+    "checked": "2027-01-01",
+    "reviewed": "2027-01-01",
+    "basis": "read by hand 2027-01-01 (Eastern): Elicio 8-K exhibit 99.1, \u201cBOSTON, Mass., June 15, 2026 (GLOBE NEWSWIRE)\u201d (no time printed; conference call 8:30 AM ET that day), \u201ctoday reported results from its randomized Phase 2 AMPLIFY-7P study\u201d; names NCT05726864. This is the first sponsor release of the result; the row had pointed at the Oct 23, 2026 ESMO release (kept as later_release). Elicio's January 2027 deck (8-K, Dec 31, 2026) still reads \u201cPrimary DFS Endpoint Not Met in ITT Population\u201d and gives no new AMPLIFY-7P readout timing",
+    "later_release": {
+     "date": "2026-10-23",
+     "url": "https://elicio.com/press_releases/elicio-therapeutics-presents-late-breaking-phase-2-amplify-7p-results-at-esmo-congress-2026-and-announces-simultaneous-publication-in-nature-medicine/",
+     "headline": "Elicio Therapeutics Presents Late-Breaking Phase 2 AMPLIFY-7P Results at ESMO Congress 2026 and Announces Simultaneous Publication in Nature Medicine"
+    }
    }
   },
   "dm": "2026-04"
@@ -58408,6 +58414,51 @@ export default [
    ],
    "ta_basis": "indication named in company source: Locally advanced pancreatic cancer (LAPC)",
    "listing": "Nasdaq: SLXN (Silexion 8-K exhibit 99.1, December 31, 2026: \u201cSilexion Therapeutics Corp. (NASDAQ: SLXN)\u201d)"
+  }
+ },
+ {
+  "id": "readout_okyo_2027-12-31-neptune",
+  "t": "OKYO",
+  "company": "OKYO Pharma Ltd",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "urcosimod Phase 3 NEPTUNE topline results (neuropathic corneal pain)",
+  "type": "Readout",
+  "ta": "Ophthalmology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1849296/000149315226059057/ex99-1.htm",
+  "ua": "2027-01-01T04:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Neuropathic corneal pain (NCP)",
+   "market_cap_usd": null,
+   "program": "urcosimod (formerly OK-101) ophthalmic solution",
+   "trial": "NEPTUNE (Phase 3, NCT07838506)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "at the end of 2027",
+   "guided_form": "6-K exhibit 99.1 (six-month results)",
+   "guided_filed": "2026-12-31",
+   "guidance_text": "We anticipate top line results from this trial at the end of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1849296/000149315226059057/ex99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline results",
+   "date_quote": "We anticipate top line results from this trial at the end of 2027.",
+   "red_team": "2027-01-01: found by an OMW sweep of SEC filings (8-K and 6-K, Dec 28, 2026 to Jan 1, 2027); quote, program, timing and date copied from the company's own filing (\u201cLondon / New York, December 31, 2026\u201d, headline \u201cOKYO Pharma Reports Six-Month Results, Advances Phase 3 Urcosimod Program\u201d). The same release says \u201cFull enrolment is expected mid-2027.\u201d and \u201cThe clinical trial has initiated in the United States.\u201d The Dec 16, 2026 release (6-K exhibit 99.1) said the company remains \u201con track to deliver topline data by the end of 2027\u201d, expands NEPTUNE as \u201cNeuropathic Eye Pain Treatment with Urcosimod & Nerve Evaluation\u201d and names NCT07838506. ClinicalTrials.gov NCT07838506 (read 2027-01-01): Phase 3, Recruiting, Neuropathic Corneal Pain, enrollment 111 (estimated), primary completion 2027-05 (estimated); the row follows the company's statement for the topline.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-01 from the company's own statement (6-K exhibit 99.1 2026-12-31)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Neuropathic corneal pain (NCP)",
+   "listing": "NASDAQ Capital Market: OKYO (OKYO Pharma 6-K exhibit 99.1, December 31, 2026: \u201clisted on the NASDAQ Capital Market (NASDAQ: OKYO)\u201d)",
+   "prior_statement": {
+    "date": "2026-12-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849296/000149315226056952/ex99-1.htm",
+    "quote": "remain on track to deliver topline data by the end of 2027"
+   }
   }
  }
 ];
