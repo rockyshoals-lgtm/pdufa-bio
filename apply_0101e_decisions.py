@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""apply_0101e_decisions.py -- posts 24 FDA approvals of 2025 that the decision archive (/decisions, from Jan 2025)
-never carried, each with its own /fda-decision page, its /decisions row, its _fda_action_archive.json entry and a
-/corrections entry.
+"""apply_0101e_decisions.py -- posts 28 FDA decisions of 2025 (24 approvals, 4 complete response letters) that the
+decision archive (/decisions, from Jan 2025) never carried, each with its own /fda-decision page, its /decisions row
+and a /corrections entry (approvals also an _fda_action_archive.json entry).
 
 Found 2026-12-31 by the run-up study thread (runup_study_decision_sources.json): 28 run-up study rows dated 2025 had
-no decision page. apply_0101a_decisions.py posted the 2026 ones; this posts the 24 approvals among the 2025 ones, the
-same way. Two pairs of those rows are one FDA action each, announced for two US-traded companies. The archive gives each
-partner ticker its own page for a shared FDA action (about 40 pairs, e.g. IRWD-2026-05-27 and ABBV-2026-05-27 for
+no decision page. apply_0101a_decisions.py posted the 2026 ones; this posts the 2025 ones, the same way. Two pairs
+of those rows are one FDA action each, announced for two US-traded companies. The archive gives each partner
+ticker its own page for a shared FDA action (about 40 pairs, e.g. IRWD-2026-05-27 and ABBV-2026-05-27 for
 Linzess, each with its own _fda_action_archive.json entry), so each ticker gets its own page here too:
   * Carvykti, Oct 10, 2025: one CBER supplement approval, STN 125746/249, addressed to Janssen Biotech, Inc.
     JNJ-2025-10-10 cites the FDA's notice (Legend's 6-K is not a JNJ filing); LEGN-2025-10-10 cites Legend Biotech's
@@ -18,10 +18,9 @@ Linzess, each with its own _fda_action_archive.json entry), so each ticker gets 
 Each pair page names the other. The run-up guard's one-action rule keys on (ticker, application, action date), so two
 tickers' rows of one action are allowed. No runup_* file is changed.
 
-HELD (not posted here): the four complete response letters among the 28 rows (REGN-2025-04-29, JNJ-2025-08-01,
-REGN-2025-10-28, NVO-2025-11-05). Posting them needs tests/test_crl_company_announced.py's PINNED list to name their
-pages, and an existing site check is not changed without David's yes. The ready change is saved as a patch in the
-task notes (r0101e/held_crls_2025.patch); the CRL code paths below stay for it.
+The four complete response letters (REGN-2025-04-29, JNJ-2025-08-01, REGN-2025-10-28, NVO-2025-11-05), held in the
+first posting until David's yes to the test change, are posted here: tests/test_crl_company_announced.py's PINNED list
+names their pages.
 
 Each page is keyed on the same day as its run-up study row (the day the decision was public: the FDA's or the
 sponsor's announcement, or the next trading day), the way the archive keys every page, and shows the FDA's own action
@@ -35,12 +34,17 @@ them; Drugs@FDA and CBER action dates are the FDA's own, no time of day):
     Spikevax) or the CBER approval letters themselves (Breyanzi and Abecma, Carvykti);
   * the announcement: the sponsor's own release or filing, or the FDA's own notice, each fetched and its quote checked.
   * Drug and indication of the two pair pages are the LEGN and IRWD run-up study rows', verbatim.
+  * complete response letters: the FDA does not publish these letters' dates and none of the four is in openFDA's
+    released-CRL file, so each page says "announced" on the company's date and quotes the company. Regeneron's two
+    releases state the letter dates (April 23, 2025; "Yesterday" = October 27, 2025); the pages give those as
+    Regeneron's account, not as an FDA record, and no _fda_action_archive.json entry is written for the four CRLs.
 
   SNY   Merilog        BLA 761325 ORIG   FDA 2025-02-14  FDA press announcement Feb 14, 2025 (first rapid-acting insulin biosimilar)
   ONC   Tevimbra       BLA 761380 ORIG   FDA 2025-03-03  BeiGene, Ltd. release Mar 4, 2025 6:00 AM ET (1L ESCC, PD-L1 >=1)
   MRK   Keytruda       BLA 125514 S-170  FDA 2025-03-19  FDA notice Mar 19, 2025 (traditional approval, 1L HER2+ gastric)
   BAYRY Vitrakvi       NDA 210861 S-012 / 211710 S-010 FDA 2025-04-09  Bayer release Apr 10, 2025 (full approval, NTRK)
   BMY   Camzyos        NDA 214998 S-010  FDA 2025-04-17  BMS release Apr 17, 2025 (label update, echo monitoring)
+  REGN  Eylea HD PFS   CRL               letter Apr 23, 2025 (Regeneron)  Regeneron Q1 2025 release Apr 29, 2025 (8-K ex. 99.1)
   BAYRY Jivi           STN 125661/972    FDA 2025-05-14  Bayer release May 19, 2025 (ages 7 to under 12 added)
   BAYRY Nubeqa         NDA 212099 S-008  FDA 2025-06-03  Bayer release Jun 3, 2025 (mCSPC)
   ONC   Brukinsa tabs  NDA 218785 ORIG-1, ORIG-2 FDA 2025-06-10  BeOne release Jun 11, 2025 (tablet formulation)
@@ -52,18 +56,25 @@ them; Drugs@FDA and CBER action dates are the FDA's own, no time of day):
   GILD  Biktarvy       NDA 210251 S-023  FDA 2025-07-30  Gilead statement Jul 30, 2025 (new indication)
   NVO   Alhemo         BLA 761428 ORIG   FDA 2025-07-31  Novo Nordisk release Jul 31, 2025 (hemophilia A or B without inhibitors)
   NVS   Leqvio         NDA 214012 S-016  FDA 2025-07-31  Novartis release Jul 31, 2025 (label update, monotherapy)
+  JNJ   Darzalex Faspro CRL              not dated        J&J release Aug 1, 2025 (CEPHEUS sBLA, facility inspections)
   REGN  Evkeeza        BLA 761181 S-002  FDA 2025-09-25  Regeneron release Sep 26, 2025 (children 1 to under 5)
   JNJ   Simponi        BLA 125289 S-157  FDA 2025-10-07  J&J release Oct 7, 2025 (pediatric UC, at least 15 kg)
   JNJ   Carvykti       STN 125746/249    FDA 2025-10-10  FDA notice Oct 10, 2025; Legend Biotech 6-K same day (label update)
   LEGN  Carvykti       STN 125746/249    FDA 2025-10-10  Legend Biotech Form 6-K Oct 10, 2025 (same FDA action as JNJ)
+  REGN  Eylea HD PFS   CRL               letter Oct 27, 2025 (Regeneron)  Regeneron Q3 2025 release Oct 28, 2025 (8-K ex. 99.1)
   ABBV  Linzess        NDA 202811 S-022  FDA 2025-11-04  FDA notice, content current as of Nov 5, 2025 (pediatric IBS-C)
   IRWD  Linzess        NDA 202811 S-022  FDA 2025-11-04  Ironwood Q3 2025 release Nov 10, 2025 (8-K ex. 99.1); FDA notice Nov 5, 2025
+  NVO   Wegovy PDS290  CRL               not dated        Novo Nordisk 9M 2025 report Nov 5, 2025 (SEC 6-K)
   JNJ   Darzalex Faspro BLA 761145 S-032 FDA 2025-11-19  FDA notice Nov 19, 2025 (traditional approval, AL amyloidosis)
   MNKD  Furoscix       NDA 209988 S-004  FDA 2025-12-22  MannKind release Dec 23, 2025 (pediatric patients 43 kg or more)
 
-Page details: BMY-2025-06-26 (two products) is listed in _decision_plural_subjects.json so its verbs agree.
+Page details: three CRL pages state "FDA decision date: not found in a public FDA record" and the announced day
+(as RHHBY-2025-07-18 does); REGN-2025-04-29 shows Regeneron's stated letter date, April 23, 2025, beside its announced
+day (as INCY-2026-03-06 shows Incyte's); BMY-2025-06-26 (two products) is listed in _decision_plural_subjects.json so its verbs
+agree. rewrite_decision_snippets.py gains a short form for a company-dated CRL whose snippet ran over 160 characters.
 
-Duplicates checked: no page of the same ticker within 45 days names the same drug and action (JNJ-2025-11-07 is
+Duplicates checked: no page of the same ticker within 45 days names the same drug and action (REGN-2025-04-21 is a
+different EYLEA HD letter, the extended-dosing sBLA; JNJ-2025-11-07 is
 DARZALEX FASPRO supplement 29, smoldering myeloma; IRWD-2026-05-27 is a later Linzess supplement, S-023, functional
 constipation; LEGN had no 2025 decision page), and no dataset PDUFA row carries these decisions (the dataset holds no 2025 goal dates for them), so no
 early or late margin is given. Built with no_prices (FMP over its allowance). Facts only; not investment advice.
@@ -185,6 +196,19 @@ D = [
          quotes=["the U.S. Food and Drug Administration (FDA) has updated the U.S. Prescribing Information for "
                  "CAMZYOS\u00ae", "reduced frequency of required echo monitoring from once every 12 weeks to every "
                                   "6 months"]),
+    dict(t="REGN", day="2025-04-29", oc="CRL", co_letter="2025-04-23", company="Regeneron Pharmaceuticals",
+         cap="Large",
+         drug="Eylea HD (aflibercept) 8 mg pre-filled syringe", indication="Prefilled syringe presentation; no new use",
+         short="EYLEA HD pre-filled syringe", h1g="complete response letter for the pre-filled syringe",
+         row="EYLEA HD (aflibercept) 8 mg pre-filled syringe",
+         lead=("Regeneron announced on April 29, 2025 that the FDA had issued a complete response letter for the EYLEA "
+               "HD (aflibercept) 8 mg pre-filled syringe; Regeneron dates the letter April 23, 2025"),
+         src="https://www.sec.gov/Archives/edgar/data/872589/000180422025000020/exhibit991q12025.htm",
+         label="Regeneron first quarter 2025 results release (SEC Form 8-K, Exhibit 99.1), April 29, 2025",
+         quotes=["The FDA issued a Complete Response Letter (CRL) for the EYLEA HD pre-filled syringe on April 23, 2025.",
+                 "believes the key outstanding issue relates to a question posed by the FDA to a third-party component "
+                 "supplier."],
+         extra="This is a different letter from the April 2025 EYLEA HD letter on extended dosing intervals."),
     dict(t="BAYRY", day="2025-05-19", fda="2025-05-14", oc="Approved", company="Bayer", cap="Large",
          drug="Jivi (antihemophilic factor, recombinant, PEGylated-aucl)", indication="Hemophilia A, 7 years and older",
          verb="approved", what="a revised Jivi indication that adds children 7 to under 12 years of age with hemophilia A",
@@ -320,6 +344,20 @@ D = [
          label="Novartis release, July 31, 2025",
          quotes=["the US Food and Drug Administration (FDA) has approved a label update for Leqvio\u00ae (inclisiran)",
                  "enabling its use as monotherapy along with diet and exercise"]),
+    dict(t="JNJ", day="2025-08-01", oc="CRL", company="Johnson & Johnson", cap="Large",
+         drug="Darzalex Faspro (daratumumab and hyaluronidase-fihj)",
+         indication="Newly diagnosed multiple myeloma, transplant-ineligible (CEPHEUS)",
+         short="DARZALEX FASPRO", h1g="complete response letter for newly diagnosed myeloma",
+         row="DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), CEPHEUS sBLA",
+         lead=("Johnson & Johnson announced on August 1, 2025 that the FDA had issued a complete response letter for "
+               "its supplemental BLA for DARZALEX FASPRO in a quadruplet regimen in newly diagnosed, "
+               "transplant-ineligible multiple myeloma (Phase 3 CEPHEUS study)"),
+         src="https://www.jnj.com/media-center/press-releases/update-on-u-s-regulatory-review-of-supplemental-biologics-license-application",
+         label="Johnson & Johnson release, August 1, 2025",
+         quotes=["The U.S. Food and Drug Administration (FDA) issued a Complete Response Letter (CRL) for the "
+                 "supplemental Biologics License Application for DARZALEX FASPRO\u00ae",
+                 "based on observations from facility inspections"],
+         extra="The release does not give the date of the letter."),
     dict(t="REGN", day="2025-09-26", fda="2025-09-25", oc="Approved", company="Regeneron Pharmaceuticals", cap="Large",
          drug="Evkeeza (evinacumab-dgnb)", indication="Homozygous familial hypercholesterolemia, ages 1 and older",
          verb="approved", what="Evkeeza (evinacumab-dgnb) for children aged 1 to under 5 with homozygous familial "
@@ -376,6 +414,19 @@ D = [
                  "immune effector cell-associated enterocolitis (IEC-EC) has been added to Boxed Warnings"],
          extra=("The FDA's letter is addressed to Janssen Biotech, Inc., a Johnson & Johnson company, which holds the "
                 "BLA. Johnson & Johnson's page for this FDA action is /fda-decision/JNJ-2025-10-10.")),
+    dict(t="REGN", day="2025-10-28", oc="CRL", company="Regeneron Pharmaceuticals", cap="Large",
+         drug="Eylea HD (aflibercept) 8 mg pre-filled syringe", indication="Prefilled syringe presentation; no new use",
+         short="EYLEA HD pre-filled syringe", h1g="second complete response letter for the pre-filled syringe",
+         row="EYLEA HD (aflibercept) 8 mg pre-filled syringe",
+         lead=("Regeneron announced on October 28, 2025 that the FDA had issued a second complete response letter for "
+               "the EYLEA HD (aflibercept) 8 mg pre-filled syringe supplemental BLA the day before, October 27, 2025 by "
+               "Regeneron's account"),
+         src="https://www.sec.gov/Archives/edgar/data/872589/000087258925000026/exhibit991q32025.htm",
+         label="Regeneron third quarter 2025 results release (SEC Form 8-K, Exhibit 99.1), October 28, 2025",
+         quotes=["Yesterday, the FDA issued a Complete Response Letter (CRL) for the pre-filled syringe supplemental BLA "
+                 "(sBLA).",
+                 "The sole approvability issue cited in the CRL relates to unresolved inspection findings at Catalent."],
+         extra="The first letter on the pre-filled syringe was announced April 29, 2025 (see /fda-decision/REGN-2025-04-29)."),
     dict(t="ABBV", day="2025-11-05", fda="2025-11-04", oc="Approved", company="AbbVie", cap="Large",
          drug="Linzess (linaclotide)", indication="IBS with constipation, pediatric patients 7 years and older",
          verb="approved", what="LINZESS (linaclotide) capsules for irritable bowel syndrome with constipation (IBS-C) in "
@@ -407,6 +458,18 @@ D = [
                  "Ironwood collaborates with AbbVie on the development and commercialization of linaclotide in North "
                  "America."],
          extra="Drugs@FDA lists the applicant as AbbVie. AbbVie's page for this FDA action is /fda-decision/ABBV-2025-11-05."),
+    dict(t="NVO", day="2025-11-05", oc="CRL", company="Novo Nordisk A/S", cap="Large",
+         drug="Wegovy (semaglutide 2.4 mg), multi-dose pen", indication="Multi-dose pen presentation; no new use",
+         short="Wegovy multi-dose pen", h1g="complete response letter for the multi-dose PDS290 pen",
+         row="Wegovy (semaglutide 2.4 mg), multi-dose PDS290 pen",
+         lead=("Novo Nordisk announced on November 5, 2025 that the FDA had issued a complete response letter on its "
+               "submission of Wegovy (semaglutide 2.4 mg) in the multi-dose PDS290 pen"),
+         src="https://www.sec.gov/Archives/edgar/data/353278/000035327825000005/caq32025.htm",
+         label="Novo Nordisk financial report for January to September 2025 (SEC Form 6-K), November 5, 2025",
+         quotes=["Novo Nordisk received Complete Response Letter in the US related to PDS290 device variant for Wegovy",
+                 "The US FDA has issued a Complete Response Letter (CRL) regarding Novo Nordisk\u2019s submission of "
+                 "Wegovy"],
+         extra="The report does not give the date of the letter."),
     dict(t="JNJ", day="2025-11-19", fda="2025-11-19", oc="Approved", company="Johnson & Johnson", cap="Large",
          drug="Darzalex Faspro (daratumumab and hyaluronidase-fihj)",
          indication="Adults with newly diagnosed light chain (AL) amyloidosis",
@@ -490,7 +553,7 @@ def spec(e):
 def main():
     import build_decision_page as bdp
     px = json.load(open(os.path.join(HERE, "_chart_pxcache.json")))
-    assert len({(e["t"], e["day"]) for e in D}) == len(D) == 24
+    assert len({(e["t"], e["day"]) for e in D}) == len(D) == 28
     specs = []
     for e in D:
         s = spec(e)
