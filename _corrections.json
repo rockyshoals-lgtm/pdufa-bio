@@ -3955,6 +3955,20 @@
    "was": "Until January 1, 2027, an address with no page on pdufa.bio, such as /advisory-committees or a company page typed in small letters, got a bare error with no link to anything.",
    "now": "Such an address goes to the page that fits when only one does. Otherwise it gets a page that says nothing is there and links the site's main lists.",
    "source": "pdufa.bio request log, December 25 to 31, 2026"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/adcomm",
+   "was": "The line under the heading said an advisory committee vote \"often moves the stock more than the PDUFA itself\" and that meetings are announced about 4 to 6 weeks ahead. Neither statement had a source.",
+   "now": "Both are gone. The line gives the next scheduled meetings from the FDA's Federal Register notices.",
+   "source": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-approval-letters",
+   "was": "The page's short description for search results ended mid-sentence: \"Newest first, every.\"",
+   "now": "It ends on a whole sentence.",
+   "source": "pdufa.bio change history"
   }
  ],
  "legacy": [

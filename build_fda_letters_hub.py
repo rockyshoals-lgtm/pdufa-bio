@@ -149,8 +149,9 @@ def main():
                            f"FDA Approval Letters: {n} Decisions, Each Linked to the FDA Record"])
     desc = (f"{n} FDA decisions tracked by pdufa.bio, each dated by the FDA's own record: {n_ap} approval "
             f"letter{'s' if n_ap != 1 else ''}, {n_no} FDA notice{'s' if n_no != 1 else ''}, {n_crl} released CRL{'s' if n_crl != 1 else ''}. Newest first, every letter linked.")
-    if len(desc) > 158:
-        desc = desc[:158].rsplit(" ", 1)[0].rstrip(",;:") + "."
+    # 2027-01-01: the cut at 158 characters left "Newest first, every." on the live page; use a shorter whole ending.
+    head = desc[:-len(" Newest first, every letter linked.")]
+    desc = next(x for x in (desc, head + " Newest first.", head) if len(x) <= 158 or x == head)
     qa = [
         ("Where can I find an FDA approval letter?",
          "For drugs reviewed by CDER, the FDA posts the approval letter in Drugs@FDA under the application "
