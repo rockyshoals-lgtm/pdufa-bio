@@ -71,6 +71,22 @@ def main():
     if R.match_release(jspr_csu, [(jspr_prs[0][0], "chronic spontaneous urticaria briquilimab", "2026-12-08", "j1")],
                        R.drug_tokens(jspr_csu), "2026-05-17", False):
         bad.append("a release listed in _d.resolution_not (checked by a person: another trial) must never match")
+    # 2027-01-01: a company-guided row has no registry title. Incyte's prurigo nodularis Phase 3 topline (Dec 3, 2026)
+    # must not resolve its povorcitinib asthma Phase 2 proof-of-concept row, and a headline naming the row's own
+    # disease still must.
+    incy = {"t": "INCY", "name": "povorcitinib Phase 2 proof-of-concept results", "type": "Readout", "st": "Guided",
+            "_d": {"nct_id": None, "indication": "asthma", "trial": "Phase 2 proof-of-concept",
+                   "program": "povorcitinib"}}
+    incy_pn = [("Incyte Announces Positive Topline Results from Phase 3 Povorcitinib Trials in Prurigo Nodularis",
+                "povorcitinib in patients with moderate to severe prurigo nodularis", "2026-12-03", "i1")]
+    hit = R.match_passed_window(incy, incy_pn, R.drug_tokens(incy), "2026-11-16", False)
+    if hit:
+        bad.append(f"a povorcitinib prurigo nodularis release must not resolve the povorcitinib asthma row: {hit}")
+    incy_asthma = [("Incyte Announces Topline Results from Phase 2 Trial of Povorcitinib in Asthma",
+                    "povorcitinib in patients with asthma", "2026-12-20", "i2")] + incy_pn
+    hit = R.match_passed_window(incy, incy_asthma, R.drug_tokens(incy), "2026-11-16", False)
+    if not hit or hit[2] != "i2":
+        bad.append(f"a povorcitinib asthma results headline should resolve the asthma row, got {hit}")
     hit = R.match_release(EC042, PRS, R.drug_tokens(EC042), "2026-03-17", True)
     if not hit or hit[2] != "u3":
         bad.append(f"XPORT-EC-042 row should resolve to the Jul 30 topline release, got {hit}")
