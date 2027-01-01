@@ -345,12 +345,18 @@ export default [
    },
    "resolution": {
     "state": "sponsor_release",
-    "date": "2026-10-23",
-    "headline": "Elicio Therapeutics Presents Late-Breaking Phase 2 AMPLIFY-7P Results at ESMO Congress 2026 and Announces Simultaneous Publication in Nature Medicine",
-    "url": "https://elicio.com/press_releases/elicio-therapeutics-presents-late-breaking-phase-2-amplify-7p-results-at-esmo-congress-2026-and-announces-simultaneous-publication-in-nature-medicine/",
-    "checked": "2026-12-11",
-    "reviewed": "2026-12-11",
-    "basis": "read by hand 2026-12-11: the release says \u201cdid not meet its pre-specified primary disease-free survival\u201d; AMPLIFY-7P is the registry acronym of NCT05726864, whose Phase 2 part has the disease-free survival primary endpoint; the daily headline matcher had not tied it to this row; an earlier sponsor release on this result may exist, this is the release read"
+    "date": "2026-06-15",
+    "headline": "Elicio Therapeutics Reports Results from Phase 2 AMPLIFY-7P Study and Outlines Refined Phase 3 Development Strategy for ELI-002 7P in Adjuvant Pancreatic Cancer",
+    "url": "https://www.sec.gov/Archives/edgar/data/1601485/000160148526000046/a2026-06x15xxeltxxxph2re.htm",
+    "quote": "The AMPLIFY-7P study did not meet its pre-specified primary DFS endpoint in the intent-to-treat population.",
+    "checked": "2027-01-01",
+    "reviewed": "2027-01-01",
+    "basis": "read by hand 2027-01-01 (Eastern): Elicio 8-K exhibit 99.1, \u201cBOSTON, Mass., June 15, 2026 (GLOBE NEWSWIRE)\u201d (no time printed; conference call 8:30 AM ET that day), \u201ctoday reported results from its randomized Phase 2 AMPLIFY-7P study\u201d; names NCT05726864. This is the first sponsor release of the result; the row had pointed at the Oct 23, 2026 ESMO release (kept as later_release). Elicio's January 2027 deck (8-K, Dec 31, 2026) still reads \u201cPrimary DFS Endpoint Not Met in ITT Population\u201d and gives no new AMPLIFY-7P readout timing",
+    "later_release": {
+     "date": "2026-10-23",
+     "url": "https://elicio.com/press_releases/elicio-therapeutics-presents-late-breaking-phase-2-amplify-7p-results-at-esmo-congress-2026-and-announces-simultaneous-publication-in-nature-medicine/",
+     "headline": "Elicio Therapeutics Presents Late-Breaking Phase 2 AMPLIFY-7P Results at ESMO Congress 2026 and Announces Simultaneous Publication in Nature Medicine"
+    }
    }
   },
   "dm": "2026-04"
@@ -33629,15 +33635,15 @@ export default [
   "id": "readout_ocs_2026-12-31",
   "t": "OCS",
   "company": "Oculis Holding AG",
-  "d": "2027-01-31",
-  "dp": "month",
+  "d": "2026-12-31",
+  "dp": "day",
   "name": "licaminlimab PREDICT-1 registrational symptoms trial topline results",
   "type": "Readout",
   "ta": "Ophthalmology",
   "cap": "",
-  "st": "Guided",
-  "url": "https://www.globenewswire.com/news-release/2026/12/08/3417199/0/en/r-d-day-highlights-advances-in-precision-dry-eye-treatment-and-eye-to-brain-neuroprotection.html",
-  "ua": "2026-12-08T17:38:04Z",
+  "st": "Reported",
+  "url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
+  "ua": "2027-01-01T04:14:16Z",
   "_d": {
    "nct_id": null,
    "indication": "TNFR1-mediated dry eye disease",
@@ -33653,7 +33659,7 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417199/0/en/r-d-day-highlights-advances-in-precision-dry-eye-treatment-and-eye-to-brain-neuroprotection.html",
    "source": "company guidance (company release)",
    "readout_described": "topline results",
-   "red_team": "2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Oculis 11/3/2026 release: 'Topline results are anticipated around year-end 2026' for PREDICT-1 registrational symptoms trial (phase not stated) in TNFR1-mediated DED. OCS on Nasdaq; 12/8 R&D Day announced, no results yet.",
+   "red_team": "2026-12-31: results release read at its primary source (GlobeNewswire and the SEC 6-K Ex 99.1); headline, quote and time checked word for word. 2026-12-08: accuracy sweep re-read the sponsor's newest release at its primary source. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Opened the Oculis 11/3/2026 release: 'Topline results are anticipated around year-end 2026' for PREDICT-1 registrational symptoms trial (phase not stated) in TNFR1-mediated DED. OCS on Nasdaq; 12/8 R&D Day announced, no results yet.",
    "date_history": [
     {
      "date": "2026-12-31",
@@ -33663,12 +33669,20 @@ export default [
      "date": "2027-01-31",
      "changed": "2026-12-08",
      "why": "Re-sourced to the company's newest statement (press release 2026-12-08): \u201ctopline results are expected by the beginning of January 2027\u201d. Was 2026-12-31 (year, around year-end 2026)."
+    },
+    {
+     "date": "2026-12-31",
+     "changed": "2026-12-31",
+     "why": "The company's release of 2026-12-31 (16:05 ET) reports this readout: \u201cOculis Announces Topline Results from PREDICT-1 Trial of Licaminlimab in Dry Eye Disease\u201d. A reported row carries the day it was reported. Was 2027-01-31 (month, early January 2027)."
     }
    ],
    "ta_basis": "Company release: indication stated as TNFR1-mediated dry eye disease",
-   "date_quote": "topline results are expected by the beginning of January 2027"
+   "date_quote": "topline results are expected by the beginning of January 2027",
+   "review": "Oculis reported PREDICT-1 topline results on December 31, 2026: \u201cPREDICT-1, a first genotype-guided symptoms study, did not meet its primary endpoint of change from baseline to Day 29 in global ocular discomfort severity score versus vehicle in TNFR1 genotype-positive patients; the key secondary endpoint in the overall study population was also not met.\u201d The trial randomized 176 patients with dry eye disease at 14 US sites (company press release, 16:05 ET, after the close; also furnished on Form 6-K).",
+   "reported_source_url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
+   "reported_sec_exhibit": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526516440/ocs-ex99_1.htm"
   },
-  "dm": "2027-01"
+  "oc": "Did not meet primary endpoint"
  },
  {
   "id": "readout_maze_2027-12-31",
@@ -58400,6 +58414,51 @@ export default [
    ],
    "ta_basis": "indication named in company source: Locally advanced pancreatic cancer (LAPC)",
    "listing": "Nasdaq: SLXN (Silexion 8-K exhibit 99.1, December 31, 2026: \u201cSilexion Therapeutics Corp. (NASDAQ: SLXN)\u201d)"
+  }
+ },
+ {
+  "id": "readout_okyo_2027-12-31-neptune",
+  "t": "OKYO",
+  "company": "OKYO Pharma Ltd",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "urcosimod Phase 3 NEPTUNE topline results (neuropathic corneal pain)",
+  "type": "Readout",
+  "ta": "Ophthalmology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1849296/000149315226059057/ex99-1.htm",
+  "ua": "2027-01-01T04:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Neuropathic corneal pain (NCP)",
+   "market_cap_usd": null,
+   "program": "urcosimod (formerly OK-101) ophthalmic solution",
+   "trial": "NEPTUNE (Phase 3, NCT07838506)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "at the end of 2027",
+   "guided_form": "6-K exhibit 99.1 (six-month results)",
+   "guided_filed": "2026-12-31",
+   "guidance_text": "We anticipate top line results from this trial at the end of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1849296/000149315226059057/ex99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline results",
+   "date_quote": "We anticipate top line results from this trial at the end of 2027.",
+   "red_team": "2027-01-01: found by an OMW sweep of SEC filings (8-K and 6-K, Dec 28, 2026 to Jan 1, 2027); quote, program, timing and date copied from the company's own filing (\u201cLONDON and NEW YORK, NY, December 31, 2026\u201d, headline \u201cOKYO Pharma Interim Results for the Six Months Ended 30 September 2026\u201d). The same release says \u201cFull enrolment is expected mid-2027.\u201d and \u201cThe clinical trial has initiated in the United States.\u201d The Dec 16, 2026 release (6-K exhibit 99.1) said the company remains \u201con track to deliver topline data by the end of 2027\u201d, expands NEPTUNE as \u201cNeuropathic Eye Pain Treatment with Urcosimod & Nerve Evaluation\u201d and names NCT07838506. ClinicalTrials.gov NCT07838506 (read 2027-01-01): Phase 3, Recruiting, Neuropathic Corneal Pain, enrollment 111 (estimated), primary completion 2027-05 (estimated); the row follows the company's statement for the topline.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-01 from the company's own statement (6-K exhibit 99.1 2026-12-31)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Neuropathic corneal pain (NCP)",
+   "listing": "NASDAQ Capital Market: OKYO (OKYO Pharma 6-K exhibit 99.1, December 31, 2026: \u201clisted on the NASDAQ Capital Market (NASDAQ: OKYO)\u201d)",
+   "prior_statement": {
+    "date": "2026-12-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849296/000149315226056952/ex99-1.htm",
+    "quote": "remain on track to deliver topline data by the end of 2027"
+   }
   }
  }
 ];

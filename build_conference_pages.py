@@ -96,6 +96,17 @@ def hub_exists(tk):
 # The organiser publishes those on a "Dates to Know" page; conferences.json now carries them as read there
 # (key_dates, with key_dates_source and key_dates_read), in the organiser's own precision: "Late May 2027" stays
 # that, never turned into a day. Rendered only where the organiser's list was read; nothing is projected.
+def month_over(when, today):
+    """True when `when` names only a month ("Early November 2026", "Mid-December 2026") and
+    the last day of that month is before today (ISO string). Any other wording: False (nothing is guessed)."""
+    m = re.match(r"^(?:(?:Early|Mid|Late|End of)[ -]?)?(" + "|".join(MONF) + r") (20\d\d)$", when.strip())
+    if not m:
+        return False
+    y, mo = int(m.group(2)), MONF.index(m.group(1)) + 1
+    last = (dt.date(y + (mo == 12), mo % 12 + 1, 1) - dt.timedelta(days=1)).isoformat()
+    return last < today
+
+
 def key_dates_html(c, today=None):
     kd = c.get("key_dates") or []
     if not kd or not c.get("key_dates_source"):
@@ -104,7 +115,9 @@ def key_dates_html(c, today=None):
     rows = []
     for k in kd:
         iso = k.get("iso") or ""
-        passed = bool(iso) and iso < today and k.get("kind") != "meeting"
+        # 2027-01-01 (OMW audits): a date the organiser gives only as part of a month ("Mid-December 2026") is
+        # marked passed once that whole month has ended, so on Jan 1 the 2026 months read as past, not ahead
+        passed = (iso < today if iso else month_over(k.get("when") or "", today)) and k.get("kind") != "meeting"
         # divs, not a <table>: a table needs a mobile scroll box (tests/test_mobile_layout.py), and two short
         # stacked lines read better on a phone anyway
         rows.append(f'<div style="padding:6px 0;border-top:1px solid #1e3a63"><div style="color:#e3ba5e;font-weight:700">'

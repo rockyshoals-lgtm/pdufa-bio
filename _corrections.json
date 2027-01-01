@@ -3738,6 +3738,181 @@
    "was": "The run-up study missed announced FDA decisions from 2025 and 2026 that had no page on this site, and it counted Zealand Pharma's March 22, 2021 approval (ZLDPF) with a 0.0% move on a day our feed shows no trading in the US share.",
    "now": "We matched the study against every 2025 and 2026 approval in Drugs@FDA, the FDA's released Complete Response Letters and its biologics approval lists. The announced decisions it lacked are added where we have closing prices and listed on the page with their sources, and the ZLDPF event is out.",
    "source": "https://www.accessdata.fda.gov/scripts/cder/daf/"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/earnings/AVXL",
+   "was": "The Anavex Life Sciences (AVXL) earnings page said its latest results release was for fiscal 2026 Q1, issued February 9, 2026.",
+   "now": "It shows Anavex's fiscal fourth-quarter and full-year 2026 results release (fiscal year ended September 30, 2026), issued December 29, 2026 at 4:00 p.m. ET.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/29/3428218/29248/en/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update.html"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/OGN-2026-01-16",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's January 16, 2026 approval of Nexplanon (Organon), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved a supplemental New Drug Application extending NEXPLANON's duration of use to up to five years on January 16, 2026 (NDA 021529 supplement 27); Organon release, January 16, 2026. The decision has its own page at /fda-decision/OGN-2026-01-16 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/021529Orig1s027ltr.pdf; Organon release, January 16, 2026: https://www.organon.com/news/organon-announces-us-food-and-drug-administration-approval-of-supplemental-new-drug-application-extending-duration-of-use-of-nexplanon-etonogestrel-implant-68-mg-radiopaque/"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/MNKD-2026-01-26",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's January 23, 2026 approval of Afrezza (MannKind Corporation), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved an update to Afrezza's Prescribing Information on the starting mealtime dose for adults switching from subcutaneous mealtime insulin on January 23, 2026 (NDA 022472 supplement 27); MannKind release, January 26, 2026. The decision has its own page at /fda-decision/MNKD-2026-01-26 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/022472Orig1s027ltr.pdf; MannKind release, January 26, 2026: https://investors.mannkindcorp.com/node/21056"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/GSK-2026-03-10",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's March 9, 2026 approval of Wellcovorin (GSK plc), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved expanded use of Wellcovorin (leucovorin calcium) tablets for cerebral folate deficiency in adult and pediatric patients with a confirmed folate receptor 1 (FOLR1) gene variant on March 9, 2026 (NDA 018342 supplement 15); FDA bulletin, March 10, 2026. The decision has its own page at /fda-decision/GSK-2026-03-10 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/018342Orig1s015ltr.pdf; FDA bulletin, March 10, 2026: https://content.govdelivery.com/accounts/USFDA/bulletins/40d8840"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/VRTX-2026-04-01",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's March 27, 2026 approval of Alyftrek (Vertex), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved expanded use of ALYFTREK in people with cystic fibrosis ages 6 and older with a qualifying CFTR variant on March 27, 2026 (NDA 218730 supplement 1); Vertex release, April 1, 2026. The decision has its own page at /fda-decision/VRTX-2026-04-01 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218730Orig1s001ltr.pdf; Vertex release, April 1, 2026: https://investors.vrtx.com/news-releases/news-release-details/vertex-announces-us-fda-approval-label-extensions-alyftrekr-and"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/GILD-2026-04-02",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's April 1, 2026 approval of Tecartus (Gilead Sciences, Inc.), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA granted traditional (full) approval of Kite's Tecartus for adults with relapsed or refractory mantle cell lymphoma, converting its accelerated approval on April 1, 2026 (CBER supplement approval, April 1, 2026 (ZUMA-2 final report)); Gilead statement, April 2, 2026. The decision has its own page at /fda-decision/GILD-2026-04-02 and a row on /decisions.",
+   "source": "FDA CBER, 2026 noteworthy BLA supplement approvals: https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-supplement-noteworthy-approvals; Gilead statement, April 2, 2026: https://www.gilead.com/company/company-statements/2026/us-fda-grants-full-approval-of-kite-tecartus-for-adult-patients-with-relapsed-or-refractory-mantle-cell-lymphoma"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/RHHBY-2026-04-09",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's April 9, 2026 approval of Vabysmo (Roche Holding AG), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved a Vabysmo label update for macular edema following retinal vein occlusion (RVO), extending treatment beyond six months on April 9, 2026 (BLA 761235 supplement 8); Genentech statement, April 9, 2026. The decision has its own page at /fda-decision/RHHBY-2026-04-09 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761235Orig1s008ltr.pdf; Genentech statement, April 9, 2026: https://www.gene.com/media/statements/ps_040926"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/JNJ-2026-04-27",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's April 24, 2026 approval of Caplyta (Johnson & Johnson), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved a supplemental New Drug Application adding long-term relapse-prevention data in schizophrenia to CAPLYTA's label on April 24, 2026 (NDA 209500 supplement 17); Johnson & Johnson release, April 27, 2026. The decision has its own page at /fda-decision/JNJ-2026-04-27 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/209500Orig1s017ltr.pdf; Johnson & Johnson release, April 27, 2026: https://www.jnj.com/media-center/press-releases/fda-approves-caplyta-lumateperone-snda-with-robust-new-data-supporting-reduced-risk-of-relapse-in-schizophrenia"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/RHHBY-2026-05-08",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's May 8, 2026 approval of Ocrevus (Roche Holding AG), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved Ocrevus (ocrelizumab) intravenous infusion for relapsing-remitting multiple sclerosis in pediatric patients 10 years of age and older weighing at least 25 kg on May 8, 2026 (BLA 761053 supplement 38); Genentech statement, May 8, 2026. The decision has its own page at /fda-decision/RHHBY-2026-05-08 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761053Orig1s038ltr.pdf; Genentech statement, May 8, 2026: https://www.gene.com/media/statements/ps_050826"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/OTSKY-2026-05-13",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's May 13, 2026 approval of Inqovi (Otsuka Holdings), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved INQOVI (decitabine and cedazuridine) plus venetoclax for adults with newly diagnosed acute myeloid leukemia who are 75 or older or have comorbidities that preclude intensive induction chemotherapy on May 13, 2026 (NDA 212576 supplement 8); Taiho Oncology release, May 13, 2026. The decision has its own page at /fda-decision/OTSKY-2026-05-13 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/212576Orig1s008ltr.pdf; Taiho Oncology release, May 13, 2026: https://www.taihooncology.com/us/news/us-fda-approves-inqovi-in-combination-with-venetoclax-the-first-all-oral-combination-treatment-for-patients-with-acute-myeloid-leukemia-who-are-ineligible-for-intensive-induction-chemotherapy/"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/AZN-2026-05-14",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's May 13, 2026 approval of Fasenra (AstraZeneca), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved FASENRA (benralizumab) for adult and pediatric patients aged 12 years and older with hypereosinophilic syndrome on May 13, 2026 (BLA 761070 supplement 23); AstraZeneca US article, May 14, 2026. The decision has its own page at /fda-decision/AZN-2026-05-14 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761070Orig1s023correctedltr.pdf; AstraZeneca US article, May 14, 2026: https://www.astrazeneca-us.com/content/az-us/media/articles/2026/FASENRA-approved-in-US-for-hypereosinophilic-syndrome.html"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/RHHBY-2026-05-15",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's May 15, 2026 approval of Tecentriq / Tecentriq Hybreza (Roche Holding AG), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved Tecentriq and Tecentriq Hybreza as adjuvant treatment for adults with muscle-invasive bladder cancer with ctDNA molecular residual disease after cystectomy on May 15, 2026 (BLA 761034 supplement 61); Genentech release, May 15, 2026. The decision has its own page at /fda-decision/RHHBY-2026-05-15 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761034Orig1s061ltr.pdf; Genentech release, May 15, 2026: https://www.gene.com/media/press-releases/15112/2026-05-15/fda-approves-genentechs-tecentriq-for-ad"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/SNY-2026-06-12",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's June 12, 2026 approval of Tzield (Sanofi), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA granted accelerated approval of Tzield (teplizumab-mzwv) for children aged 8 to 17 recently diagnosed with stage 3 type 1 diabetes on June 12, 2026 (BLA 761183 supplement 10); Sanofi release, June 12, 2026. The decision has its own page at /fda-decision/SNY-2026-06-12 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761183s010,014ltr.pdf; Sanofi release, June 12, 2026: https://www.sanofi.com/en/media-room/press-releases/2026/2026-06-12-22-09-58-3311349"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/AMPH-2026-06-16",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's June 16, 2026 approval of Rextovy (Amphastar Pharmaceuticals), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved nonprescription (over-the-counter) use of Rextovy, Amphastar's 4 mg naloxone hydrochloride nasal spray for emergency treatment of opioid overdose on June 16, 2026 (NDA 208969 supplement 2); FDA press announcement, June 16, 2026. The decision has its own page at /fda-decision/AMPH-2026-06-16 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208969s002ltr.pdf; FDA press announcement, June 16, 2026: https://www.fda.gov/news-events/press-announcements/fda-broadens-access-over-counter-naloxone-nasal-spray-opioid-overdose"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/SNY-2026-07-10",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's July 9, 2026 approval of Sarclisa Escena (Sanofi), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved subcutaneous Sarclisa (isatuximab-irfc) Escena with standard-of-care regimens for multiple myeloma on July 9, 2026 (BLA 761445 original application); Sanofi release, July 10, 2026. The decision has its own page at /fda-decision/SNY-2026-07-10 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761445Orig1s000Correctedltr.pdf; Sanofi release, July 10, 2026: https://www.sanofi.com/en/media-room/press-releases/2026/2026-07-10-12-35-09-3325483"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/LLY-2026-07-14",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's July 14, 2026 approval of Retevmo (Eli Lilly and Company), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA granted traditional approval of selpercatinib (Retevmo) for locally advanced or metastatic RET fusion-positive solid tumors in adults and children 2 and older on July 14, 2026 (NDA 213246 supplement 17 and NDA 218160 supplement 7); FDA, July 14, 2026. The decision has its own page at /fda-decision/LLY-2026-07-14 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s017,218160Orig1s007ltr.pdf; FDA, July 14, 2026: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-traditional-approval-selpercatinib-locally-advanced-or-metastatic-ret-fusion-positive"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/NVS-2026-07-16",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's July 16, 2026 approval of Fabhalta (Novartis), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA granted traditional approval of Fabhalta (iptacopan) to slow kidney function decline in adults with primary IgA nephropathy on July 16, 2026 (NDA 218276 supplement 7); Novartis release, July 16, 2026. The decision has its own page at /fda-decision/NVS-2026-07-16 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218276Orig1s007ltr.pdf; Novartis release, July 16, 2026: https://www.novartis.com/us-en/news/media-releases/novartis-fabhalta-iptacopan-receives-fda-traditional-approval-first-and-only-complement-inhibitor-significantly-slow-kidney-function-decline-primary-igan"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/JNJ-2026-08-24",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's August 24, 2026 approval of Imaavy (Johnson & Johnson), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved IMAAVY (nipocalimab-aahu) for warm autoimmune hemolytic anemia (wAIHA) on August 24, 2026 (BLA 761430 supplement 2); Johnson & Johnson release, August 24, 2026. The decision has its own page at /fda-decision/JNJ-2026-08-24 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761430Orig1s002ltr.pdf; Johnson & Johnson release, August 24, 2026: https://www.jnj.com/media-center/press-releases/fda-approves-imaavy-nipocalimab-aahu-as-first-ever-treatment-for-warm-autoimmune-hemolytic-anemia-waiha-representing-a-landmark-advancement-for-patients"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/GSK-2026-08-25",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's August 25, 2026 approval of Tivicay PD (GSK plc), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved Tivicay PD tablets for oral suspension (dolutegravir) for HIV infection in babies from birth, weighing at least 2 kg on August 25, 2026 (NDA 213983 supplement 7 and NDA 204790 supplement 34 (ViiV Healthcare)); FDA, August 25, 2026. The decision has its own page at /fda-decision/GSK-2026-08-25 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/204790Orig1s034,213983Orig1s007ltr.pdf; FDA, August 25, 2026: https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-treat-hiv-infection-newborns"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/ONC-2026-08-25",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's August 25, 2026 approval of Tevimbra (BeOne Medicines), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved TEVIMBRA (tislelizumab-jsgr) with zanidatamab and chemotherapy as first-line treatment of adults with unresectable or metastatic HER2-positive gastric, gastroesophageal junction or esophageal adenocarcinoma on August 25, 2026 (BLA 761232 supplement 18); BeOne release, August 25, 2026. The decision has its own page at /fda-decision/ONC-2026-08-25 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761232Orig1s018ltr.pdf; BeOne release, August 25, 2026: https://www.businesswire.com/news/home/20260825943679/en/"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/JNJ-2026-08-28",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's August 28, 2026 approval of Stelara (Johnson & Johnson), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved Stelara (ustekinumab) injection for moderately to severely active ulcerative colitis in pediatric patients 2 years and older on August 28, 2026 (BLA 761044 supplement 21 and BLA 125261 supplement 173); FDA, August 28, 2026. The decision has its own page at /fda-decision/JNJ-2026-08-28 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761044Orig1s021,125261Orig1s173ltr.pdf; FDA, August 28, 2026: https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-stelara-pediatric-ulcerative-colitis"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/fda-decision/ABBV-2026-10-23",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's October 23, 2026 approval of Skyrizi (AbbVie), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved a subcutaneous induction regimen for SKYRIZI (risankizumab-rzaa) in adults with moderately to severely active Crohn's disease on October 23, 2026 (BLA 761105 supplement 53); AbbVie release, October 23, 2026. The decision has its own page at /fda-decision/ABBV-2026-10-23 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761105Orig1s053;%20761262Orig1s019ltr.pdf; AbbVie release, October 23, 2026: https://news.abbvie.com/2026-10-23-U-S-FDA-Approves-Subcutaneous-Induction-Regimen-for-AbbVies-SKYRIZI-R-risankizumab-rzaa-for-Adults-With-Moderately-to-Severely-Active-Crohns-Disease"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/ticker/ELTX",
+   "was": "The Elicio (ELTX) page said the ELI-002 7P Phase 2 AMPLIFY-7P results were released Oct 23, 2026, linking the ESMO presentation release.",
+   "now": "It says the results were released June 15, 2026, the day Elicio reported that AMPLIFY-7P did not meet its primary disease-free survival endpoint, and links that release. The Oct 23, 2026 release presented the full results at ESMO.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1601485/000160148526000046/a2026-06x15xxeltxxxph2re.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/calendar",
+   "was": "The calendar's summary said \"2 have passed their target date without a published decision\". One of the two was Merck's ifinatamab deruxtecan application, which was voluntarily withdrawn (Daiichi Sankyo and Merck, September 25, 2026).",
+   "now": "It says 1 passed its target date without a published decision (Savara's MOLBREEVI, goal date November 22, 2026) and 1 was withdrawn by its sponsor before a decision.",
+   "source": "https://merck.com/news/ifinatamab-deruxtecan-biologics-license-application-for-certain-patients-with-previously-treated-extensive-stage-small-cell-lung-cancer-voluntarily-withdrawn/"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/calendar",
+   "was": "The calendar's \"Drug pages for the 128 drugs listed here\" list linked four drugs twice, once by code name and once by brand name: Anito-cel and ZENDDMYA, MR-107A-02 and KLADGLO, BBP-418 and Welgemda, DTX401 and GENGLYCOS.",
+   "now": "Each of the four is linked once, by the page that lists the same FDA decision, and the count reads 124 drugs.",
+   "source": "https://www.pdufa.bio/fda-decision/GILD-2026-12-21; https://www.pdufa.bio/fda-decision/VTRS-2026-12-22; https://www.pdufa.bio/fda-decision/BBIO-2026-11-23; https://www.pdufa.bio/fda-decision/RARE-2026-08-19"
   }
  ],
  "legacy": [

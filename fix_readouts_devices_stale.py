@@ -126,6 +126,11 @@ def milestone_rows(today, path=MILESTONES):
 
 
 def fix_devices(s, today):
+    # 2027-01-01 (OMW audits, year turn): the page's year label ("2026 FDA Medical Device Calendar" in the title,
+    # og/twitter titles, breadcrumb, its BreadcrumbList and WebPage names, and the h1) was a literal written once
+    # by build_category_calendars.py, so from Jan 1, 2027 the page headed "2026" above windows ending in 2027. It is
+    # the Eastern year of the build (RULE 1), as on /readouts (build_readout_results.year_label).
+    s = re.sub(r'(?<![\d-])20\d\d( (?:<span class="g">)?FDA Medical Device Calendar)', lambda m: str(today.year) + m.group(1), s)
     s = re.sub(r'<div class="sub">Upcoming medical-device FDA milestones.*?</div>(?=<div class="toggle">)',
                lambda m: DEVICES_SUB, s, count=1, flags=re.S)
     for attr in ('name="description"', 'property="og:description"'):
