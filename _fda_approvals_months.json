@@ -18337,7 +18337,7 @@
 "complete": true
 },
 "2026-12": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "items": [
 {
 "app": "NDA213051",
@@ -19180,6 +19180,12 @@
 }
 ],
 "openfda_total": 222,
+"complete": true
+},
+"2027-01": {
+"fetched": "2027-01-01",
+"items": [],
+"openfda_total": 0,
 "complete": true
 }
 }

@@ -36,12 +36,14 @@ DTSTAMP:20261117T195731Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20270101
 SUMMARY:~RGNX Readout: surabgene lomparvovec (sura-vec\, ABBV-RGX-314)\, su
- bretinal ATMOSPHERE and ASCENT pivotal…
+ bretinal ATMOSPHERE and ASCENT pivotal… (window passed\, no topline anno
+ unced)
 DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
- rather than claiming a day. Area: Ophthalmology. Status: Guided. Primary s
- ource: https://www.prnewswire.com/news-releases/regenxbio-reports-third-qu
- arter-2026-financial-results-and-operational-highlights-302930190.html Sou
- rce: pdufa.bio. Informational only\, not investment advice.
+ rather than claiming a day. Area: Ophthalmology. Status: Window passed\, n
+ o topline announced. Primary source: https://www.prnewswire.com/news-relea
+ ses/regenxbio-reports-third-quarter-2026-financial-results-and-operational
+ -highlights-302930190.html Source: pdufa.bio. Informational only\, not inv
+ estment advice.
 URL:https://www.pdufa.bio/ticker/RGNX
 TRANSP:TRANSPARENT
 END:VEVENT

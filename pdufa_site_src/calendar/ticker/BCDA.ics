@@ -35,12 +35,13 @@ UID:readout_bcda_2026-12-15@pdufa.bio
 DTSTAMP:20260711T152327Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
-SUMMARY:~BCDA Readout: CardiALLO (allogeneic mesenchymal stem cells)
+SUMMARY:~BCDA Readout: CardiALLO (allogeneic mesenchymal stem cells) (windo
+ w passed\, no topline announced)
 DESCRIPTION:Company guidance or FDA action window is known to the month onl
  y\; this entry spans the whole month rather than claiming a day. Area: Car
- diovascular. Status: Estimated. Primary source: https://clinicaltrials.gov
- /study/NCT05925608 Source: pdufa.bio. Informational only\, not investment 
- advice.
+ diovascular. Status: Window passed\, no topline announced. Primary source:
+  https://clinicaltrials.gov/study/NCT05925608 Source: pdufa.bio. Informati
+ onal only\, not investment advice.
 URL:https://www.pdufa.bio/ticker/BCDA
 TRANSP:TRANSPARENT
 END:VEVENT

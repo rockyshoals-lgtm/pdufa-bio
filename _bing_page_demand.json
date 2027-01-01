@@ -1,232 +1,1373 @@
 {
  "_note": "Pages people already reach in Bing search, by impressions. Bing holds nearly the whole site and Google does not, so a page Bing shows often and Google has not indexed has proven demand. build_google_request_list.py offers those after the goal-date pages until as_of is 45 days old. Refreshed by bing_page_demand.py on each rebuild (Bing Webmaster API, GetPageStats); first read by hand from Bing Webmaster Tools.",
- "as_of": "2026-12-31",
- "window": "2026-10-01 to 2026-12-30",
- "source": "Bing Webmaster Tools, Search Performance, Pages",
+ "as_of": "2027-01-01",
+ "window": "2026-10-03 to 2027-01-01",
+ "source": "Bing Webmaster API, GetPageStats",
  "pages": [
   {
    "path": "/calendar",
-   "impressions": 21600
+   "impressions": 19665,
+   "clicks": 608
   },
   {
    "path": "/",
-   "impressions": 6700
+   "impressions": 6291,
+   "clicks": 76
   },
   {
    "path": "/crl",
-   "impressions": 1600
-  },
-  {
-   "path": "/decisions",
-   "impressions": 1400
+   "impressions": 1467,
+   "clicks": 16
   },
   {
    "path": "/readouts",
-   "impressions": 1300
+   "impressions": 1299,
+   "clicks": 21
+  },
+  {
+   "path": "/decisions",
+   "impressions": 1293,
+   "clicks": 16
   },
   {
    "path": "/clinical-trial-success-rates",
-   "impressions": 1000
+   "impressions": 980,
+   "clicks": 49
   },
   {
    "path": "/conferences/abstract-dates",
-   "impressions": 977
+   "impressions": 902,
+   "clicks": 9
   },
   {
    "path": "/drug/asundexian",
-   "impressions": 813
+   "impressions": 813,
+   "clicks": 29
   },
   {
    "path": "/conference/ASCO",
-   "impressions": 743
+   "impressions": 743,
+   "clicks": 3
   },
   {
    "path": "/pdufa/GILD-anito-cel",
-   "impressions": 718
-  },
-  {
-   "path": "/fda-approval-decisions-this-week",
-   "impressions": 688
+   "impressions": 687,
+   "clicks": 42
   },
   {
    "path": "/learn/what-is-a-pdufa-date",
-   "impressions": 631
+   "impressions": 607,
+   "clicks": 6
   },
   {
    "path": "/fda-decisions-today",
-   "impressions": 594
+   "impressions": 594,
+   "clicks": 15
   },
   {
    "path": "/patent-cliff",
-   "impressions": 546
+   "impressions": 546,
+   "clicks": 17
+  },
+  {
+   "path": "/fda-approval-decisions-this-week",
+   "impressions": 508,
+   "clicks": 9
   },
   {
    "path": "/calendar/2027",
-   "impressions": 519
+   "impressions": 433,
+   "clicks": 25
   },
   {
    "path": "/condition",
-   "impressions": 430
+   "impressions": 430,
+   "clicks": 11
   },
   {
    "path": "/conference/WORLD",
-   "impressions": 422
+   "impressions": 421,
+   "clicks": 5
   },
   {
    "path": "/pdufa/CAPR-deramiocel",
-   "impressions": 359
-  },
-  {
-   "path": "/research/sls-deep-dive",
-   "impressions": 358
+   "impressions": 359,
+   "clicks": 18
   },
   {
    "path": "/pdufa/SMMT-ivonescimab",
-   "impressions": 351
+   "impressions": 351,
+   "clicks": 11
   },
   {
-   "path": "/crl/2026",
-   "impressions": 322
+   "path": "/research/sls-deep-dive",
+   "impressions": 347,
+   "clicks": 5
   },
   {
    "path": "/pdufa/REGN-cemdisiran",
-   "impressions": 247
-  },
-  {
-   "path": "/tickers",
-   "impressions": 239
+   "impressions": 247,
+   "clicks": 15
   },
   {
    "path": "/drug/anito-cel",
-   "impressions": 238
+   "impressions": 238,
+   "clicks": 7
   },
   {
    "path": "/drug/cemdisiran",
-   "impressions": 228
+   "impressions": 228,
+   "clicks": 16
   },
   {
    "path": "/conference/ASCO-GU",
-   "impressions": 225
-  },
-  {
-   "path": "/screener",
-   "impressions": 222
-  },
-  {
-   "path": "/calendar/2026/december",
-   "impressions": 217
+   "impressions": 225,
+   "clicks": 2
   },
   {
    "path": "/crl/2026/december",
-   "impressions": 211
+   "impressions": 211,
+   "clicks": 0
   },
   {
-   "path": "/conference/AASLD",
-   "impressions": 207
+   "path": "/tickers",
+   "impressions": 209,
+   "clicks": 7
+  },
+  {
+   "path": "/crl/2026",
+   "impressions": 208,
+   "clicks": 2
   },
   {
    "path": "/fda-decision/GSK-2026-10-20",
-   "impressions": 203
+   "impressions": 203,
+   "clicks": 4
+  },
+  {
+   "path": "/conference/AASLD",
+   "impressions": 172,
+   "clicks": 0
   },
   {
    "path": "/fda-decision/SMMT-2026-11-15",
-   "impressions": 159
+   "impressions": 159,
+   "clicks": 9
+  },
+  {
+   "path": "/screener",
+   "impressions": 159,
+   "clicks": 1
   },
   {
    "path": "/pdufa/VNDA-imsidolimab",
-   "impressions": 158
+   "impressions": 158,
+   "clicks": 10
   },
   {
    "path": "/conference/ESMO-IO",
-   "impressions": 157
+   "impressions": 157,
+   "clicks": 0
   },
   {
    "path": "/learn/what-is-pdufa",
-   "impressions": 156
+   "impressions": 156,
+   "clicks": 1
   },
   {
    "path": "/conferences",
-   "impressions": 153
+   "impressions": 150,
+   "clicks": 7
   },
   {
    "path": "/conference/SABCS",
-   "impressions": 149
+   "impressions": 149,
+   "clicks": 5
   },
   {
    "path": "/fda-decision/GSK-2026-10-19",
-   "impressions": 146
+   "impressions": 146,
+   "clicks": 6
   },
   {
    "path": "/conference/ESCMID",
-   "impressions": 142
+   "impressions": 142,
+   "clicks": 1
+  },
+  {
+   "path": "/pdufa/INO",
+   "impressions": 139,
+   "clicks": 8
+  },
+  {
+   "path": "/pdufa/SMMT",
+   "impressions": 138,
+   "clicks": 6
   },
   {
    "path": "/pdufa/COGT-bezuclastinib",
-   "impressions": 138
+   "impressions": 132,
+   "clicks": 6
+  },
+  {
+   "path": "/calendar/2026/december",
+   "impressions": 126,
+   "clicks": 7
   },
   {
    "path": "/fda-decision/CAPR-2026-11-20",
-   "impressions": 125
+   "impressions": 125,
+   "clicks": 13
   },
   {
    "path": "/conference/AACR",
-   "impressions": 123
+   "impressions": 123,
+   "clicks": 0
   },
   {
    "path": "/conference/EULAR",
-   "impressions": 121
+   "impressions": 121,
+   "clicks": 0
   },
   {
    "path": "/conference/ESMO-Breast",
-   "impressions": 115
+   "impressions": 115,
+   "clicks": 0
   },
   {
    "path": "/conference/ACR",
-   "impressions": 103
+   "impressions": 103,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/CAPR",
+   "impressions": 100,
+   "clicks": 1
+  },
+  {
+   "path": "/crl/2026/december/11",
+   "impressions": 99,
+   "clicks": 1
   },
   {
    "path": "/sls",
-   "impressions": 99
+   "impressions": 97,
+   "clicks": 0
   },
   {
    "path": "/adcomm",
-   "impressions": 94
+   "impressions": 94,
+   "clicks": 4
   },
   {
    "path": "/calendar/2026/november",
-   "impressions": 92
+   "impressions": 92,
+   "clicks": 5
   },
   {
    "path": "/conference/ADPD",
-   "impressions": 91
-  },
-  {
-   "path": "/pdufa/MLYS-lorundrostat",
-   "impressions": 90
+   "impressions": 91,
+   "clicks": 0
   },
   {
    "path": "/fda-approvals",
-   "impressions": 90
+   "impressions": 90,
+   "clicks": 1
   },
   {
-   "path": "/learn/pdufa-vs-bsufa-vs-gdufa",
-   "impressions": 83
-  },
-  {
-   "path": "/calendar/2026/october",
-   "impressions": 81
+   "path": "/pdufa/MLYS-lorundrostat",
+   "impressions": 87,
+   "clicks": 1
   },
   {
    "path": "/drug/ivonescimab",
-   "impressions": 71
+   "impressions": 71,
+   "clicks": 3
   },
   {
    "path": "/fda-approval-rate",
-   "impressions": 69
+   "impressions": 69,
+   "clicks": 5
   },
   {
    "path": "/fda-decision/RVMD-2026-08-26",
-   "impressions": 69
+   "impressions": 69,
+   "clicks": 3
+  },
+  {
+   "path": "/calendar/2026/october",
+   "impressions": 64,
+   "clicks": 1
+  },
+  {
+   "path": "/pdufa/CYTK-aficamten",
+   "impressions": 64,
+   "clicks": 4
+  },
+  {
+   "path": "/fda-decision/PRAX-2026-12-15",
+   "impressions": 62,
+   "clicks": 4
+  },
+  {
+   "path": "/fda-decision/GSK-2026-11-17",
+   "impressions": 60,
+   "clicks": 1
+  },
+  {
+   "path": "/fda-decision/IRD-2026-10-16",
+   "impressions": 60,
+   "clicks": 4
+  },
+  {
+   "path": "/pdufa/VRTX-povetacicept",
+   "impressions": 50,
+   "clicks": 5
+  },
+  {
+   "path": "/pdufa/INO-ino-3107-dna",
+   "impressions": 49,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/VTRS-2026-12-22",
+   "impressions": 46,
+   "clicks": 1
+  },
+  {
+   "path": "/conference/ESMO",
+   "impressions": 45,
+   "clicks": 1
+  },
+  {
+   "path": "/fda-decision/BAYRY-2026-11-09",
+   "impressions": 40,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/RHHBY-giredestrant",
+   "impressions": 40,
+   "clicks": 3
+  },
+  {
+   "path": "/conference/ESMO-Asia",
+   "impressions": 39,
+   "clicks": 0
+  },
+  {
+   "path": "/conference/CROI",
+   "impressions": 38,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/MLYS-2026-12-18",
+   "impressions": 34,
+   "clicks": 2
+  },
+  {
+   "path": "/ticker/SVRA",
+   "impressions": 34,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/CORT-relacorilant",
+   "impressions": 32,
+   "clicks": 2
+  },
+  {
+   "path": "/ticker/CAPR",
+   "impressions": 32,
+   "clicks": 1
+  },
+  {
+   "path": "/conference/ASN",
+   "impressions": 31,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/BBIO",
+   "impressions": 30,
+   "clicks": 1
+  },
+  {
+   "path": "/ticker/MLYS",
+   "impressions": 30,
+   "clicks": 2
+  },
+  {
+   "path": "/pdufa/SVRA",
+   "impressions": 28,
+   "clicks": 3
+  },
+  {
+   "path": "/conference/AES",
+   "impressions": 25,
+   "clicks": 0
+  },
+  {
+   "path": "/conference/SNO",
+   "impressions": 25,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/AMGN-2026-10-09",
+   "impressions": 24,
+   "clicks": 3
+  },
+  {
+   "path": "/fda-decision/CAMRF-2026-12-18",
+   "impressions": 24,
+   "clicks": 1
+  },
+  {
+   "path": "/patent-cliff/2027",
+   "impressions": 24,
+   "clicks": 6
+  },
+  {
+   "path": "/pdufa/SVRA-molbreevi",
+   "impressions": 24,
+   "clicks": 2
+  },
+  {
+   "path": "/conference/ENA",
+   "impressions": 21,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/NVO-2026-12-17",
+   "impressions": 21,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/VTRS-2026-10-16",
+   "impressions": 21,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/VNDA",
+   "impressions": 19,
+   "clicks": 2
+  },
+  {
+   "path": "/drug/remibrutinib",
+   "impressions": 18,
+   "clicks": 1
+  },
+  {
+   "path": "/fda-decision/NVS-2026-12-15",
+   "impressions": 18,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/PRAX-relutrigine",
+   "impressions": 18,
+   "clicks": 2
+  },
+  {
+   "path": "/pdufa/GSK-neladalkib",
+   "impressions": 17,
+   "clicks": 2
+  },
+  {
+   "path": "/conference/ERA",
+   "impressions": 16,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/delpacibart-zotadirsen",
+   "impressions": 16,
+   "clicks": 5
+  },
+  {
+   "path": "/drug/odronextamab",
+   "impressions": 16,
+   "clicks": 3
+  },
+  {
+   "path": "/fda-decision/JNJ-2026-12-10",
+   "impressions": 15,
+   "clicks": 3
+  },
+  {
+   "path": "/fda-decision/SNY-2026-11-18",
+   "impressions": 15,
+   "clicks": 0
+  },
+  {
+   "path": "/conference/ASBMR",
+   "impressions": 14,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/RHHBY-2026-11-16",
+   "impressions": 14,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/NRXP",
+   "impressions": 14,
+   "clicks": 1
+  },
+  {
+   "path": "/ticker/BBIO",
+   "impressions": 14,
+   "clicks": 0
+  },
+  {
+   "path": "/adcomm/votes",
+   "impressions": 13,
+   "clicks": 0
+  },
+  {
+   "path": "/conference/CTAD",
+   "impressions": 13,
+   "clicks": 0
+  },
+  {
+   "path": "/conference/ECTRIMS",
+   "impressions": 13,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/TEVA-2026-10-08",
+   "impressions": 13,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/BBIO-bbp-418",
+   "impressions": 13,
+   "clicks": 1
+  },
+  {
+   "path": "/pdufa/LLY",
+   "impressions": 13,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/accg-2671",
+   "impressions": 12,
+   "clicks": 2
+  },
+  {
+   "path": "/drug/mim8",
+   "impressions": 12,
+   "clicks": 4
+  },
+  {
+   "path": "/fda-decision/GILD-2026-12-21",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/HNSBF-2026-12-18",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/PTGX-2026-08-28",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "path": "/learn/priority-review-vs-standard-review",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/CAMRF-cam2029-acromegaly",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/NUVL-neladalkib",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "path": "/condition/cancer",
+   "impressions": 11,
+   "clicks": 1
+  },
+  {
+   "path": "/drug/dupixent",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/LLY-2026-12-11",
+   "impressions": 11,
+   "clicks": 1
+  },
+  {
+   "path": "/pdufa/SRRK-apitegromab",
+   "impressions": 10,
+   "clicks": 3
+  },
+  {
+   "path": "/drug/mr-107a-02",
+   "impressions": 9,
+   "clicks": 2
+  },
+  {
+   "path": "/pdufa/GSK-bepirovirsen",
+   "impressions": 9,
+   "clicks": 2
+  },
+  {
+   "path": "/ticker/CYTK",
+   "impressions": 9,
+   "clicks": 1
+  },
+  {
+   "path": "/decisions/2026",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/arlocabtagene-autoleucel",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/keytruda",
+   "impressions": 8,
+   "clicks": 2
+  },
+  {
+   "path": "/pdufa/COGT-bezuclastinib-summit",
+   "impressions": 8,
+   "clicks": 3
+  },
+  {
+   "path": "/pdufa/TEVA-igalmi",
+   "impressions": 8,
+   "clicks": 1
+  },
+  {
+   "path": "/ticker/PRAX",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/isembyld",
+   "impressions": 7,
+   "clicks": 1
+  },
+  {
+   "path": "/drug/povorcitinib",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/NVS-2026-10-06",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "path": "/research/fda-decision-timing",
+   "impressions": 7,
+   "clicks": 1
+  },
+  {
+   "path": "/fda-decision/RHHBY-2026-10-08",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "path": "/patent-cliff/exclusivity",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "path": "/conference/AAD",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/amvuttra",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/lonvoguran-ziclumeran",
+   "impressions": 5,
+   "clicks": 1
+  },
+  {
+   "path": "/drug/seralutinib",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/zanzalintinib",
+   "impressions": 5,
+   "clicks": 2
+  },
+  {
+   "path": "/fda-decision/MRK-2026-07-16",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/RHHBY-2026-11-13",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/relutrigine",
+   "impressions": 4,
+   "clicks": 2
+  },
+  {
+   "path": "/fda-decision/ABBV-2026-09-28",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/BMY-2026-03-06",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/JNJ-2026-11-05",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/MRK-2026-09-22",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/RARE-2026-08-19",
+   "impressions": 4,
+   "clicks": 1
+  },
+  {
+   "path": "/fda-decision/REGN-2026-08-19",
+   "impressions": 4,
+   "clicks": 1
+  },
+  {
+   "path": "/fda-decision/RHHBY-2026-09-25",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/UNCY-2026-06-30",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/COGT",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/PTGX",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/RHHBY-gazyva",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "path": "/calendar/2027/january",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/aficamten",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/benlysta",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/koselugo",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/rinvoq",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/ristoglogene-autogetemcel",
+   "impressions": 3,
+   "clicks": 1
+  },
+  {
+   "path": "/drug/sndx-62122",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/tavapadon",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/upadacitinib",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/AZN-2026-06-12",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/BMY-2026-09-30",
+   "impressions": 3,
+   "clicks": 1
+  },
+  {
+   "path": "/fda-decision/RHHBY-2026-12-04",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/patent-cliff/company/astrazeneca-ab",
+   "impressions": 3,
+   "clicks": 2
+  },
+  {
+   "path": "/pdufa/BLTE-tinlarebant",
+   "impressions": 3,
+   "clicks": 1
+  },
+  {
+   "path": "/pdufa/CYTK",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/MRK-ifinatamab-deruxtecan",
+   "impressions": 3,
+   "clicks": 2
+  },
+  {
+   "path": "/pdufa/NVO-mim8",
+   "impressions": 3,
+   "clicks": 1
+  },
+  {
+   "path": "/pdufa/PRAX",
+   "impressions": 3,
+   "clicks": 2
+  },
+  {
+   "path": "/pdufa/PYPD-d-plex100",
+   "impressions": 3,
+   "clicks": 1
+  },
+  {
+   "path": "/pdufa/ROIV",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/ticker/GILD",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/ticker/PVLA",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/condition/cardiovascular",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/conference/ERS",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/conference/JPM",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/decisions/crl",
+   "impressions": 2,
+   "clicks": 2
+  },
+  {
+   "path": "/devices",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/envudeucitinib",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/livmarli",
+   "impressions": 2,
+   "clicks": 2
+  },
+  {
+   "path": "/drug/mirikizumab",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/molbreevi",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/nivolumab",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/opzelura",
+   "impressions": 2,
+   "clicks": 2
+  },
+  {
+   "path": "/drug/padcev",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "path": "/drug/vanrafia",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/zegfrovy",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "path": "/fda-approvals/drugs",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/ARVN-2026-05-01",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/AZN-2026-04-28",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/BBIO-2026-11-23",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/BMY-2026-06-01",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/GILD-2026-06-24",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/IBRX-2026-10-14",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/INCY-2026-09-25",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/IONS-2026-09-03",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/LLY-2026-08-27",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/LNTH-2026-08-13",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/MNKD-2026-07-24",
+   "impressions": 2,
+   "clicks": 2
+  },
+  {
+   "path": "/fda-decision/PFE-2026-10-26",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/SPRY-2026-03-27",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/TAK-2026-08-05",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/VRTX-2026-07-01",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/VTRS-2026-07-29",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/ABBV-tavapadon",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/AZN-gefurulimab",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "path": "/pdufa/BMY",
+   "impressions": 2,
+   "clicks": 2
+  },
+  {
+   "path": "/pdufa/IONS-zilganersen",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "path": "/pdufa/JAZZ",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/MRK-sac-tmt",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/NVO-am833",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/RHHBY",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/readouts/oncology",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/ticker/SMMT",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/conference/ASH",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/conference/ATS",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/conference/ATTD",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/conference/WCLC",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/coverage",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/arexvy",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "path": "/drug/brinsupri",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/bysanti",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/camzyos",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/daraxonrasib",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/darovasertib",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "path": "/drug/denifanstat-aurora",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "path": "/drug/deucrictibant-ir",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/envudeucitinib-lumus",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "path": "/drug/etcamah",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/lipfendra",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/lurbinectedin",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/mn-001",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/molgramostim",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "path": "/drug/palbociclib",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/penpulimab",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/semaglutide",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/surabgene-lomparvovec",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/tarlatamab",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/drug/tryptyr",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-approval-letters",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/ACHV-2026-06-22",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/AZN-2026-10-21",
+   "impressions": 1,
+   "clicks": 2
+  },
+  {
+   "path": "/fda-decision/IONS-2026-03-30",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/JNJ-2025-12-18",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/LLY-2026-09-18",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/NVS-2026-03-13",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/NVS-2026-11-16",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/OTSKY-2026-07-24",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/REGN-2026-04-02",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/REPL-2026-08-06",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/fda-decision/VERA-2026-07-07",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/learn/fda-advisory-committee-adcom",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/patent-cliff/2028",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/ABBV-rinvoq",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "path": "/pdufa/ABEO",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/AZN-ultomiris",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/MRNA",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/NTLA-lonvo-z",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/ONC",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/pdufa/RPRX",
+   "impressions": 1,
+   "clicks": 2
+  },
+  {
+   "path": "/ticker/CAMRF",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/ticker/IBRX",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/ticker/KPTI",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/ticker/KYTX",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/ticker/LLY",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/ticker/MESO",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/ticker/RARE",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/ticker/RCKT",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/ticker/VERA",
+   "impressions": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/vktx",
+   "impressions": 1,
+   "clicks": 0
   }
  ]
 }

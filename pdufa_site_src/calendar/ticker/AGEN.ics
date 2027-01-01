@@ -35,12 +35,12 @@ UID:readout_agen_2026-12-15@pdufa.bio
 DTSTAMP:20260711T152327Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
-SUMMARY:~AGEN Readout: Balstilimab
+SUMMARY:~AGEN Readout: Balstilimab (window passed\, no topline announced)
 DESCRIPTION:Company guidance or FDA action window is known to the month onl
  y\; this entry spans the whole month rather than claiming a day. Area: Onc
- ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
- /NCT05205330 Source: pdufa.bio. Informational only\, not investment advice
- .
+ ology. Status: Window passed\, no topline announced. Primary source: https
+ ://clinicaltrials.gov/study/NCT05205330 Source: pdufa.bio. Informational o
+ nly\, not investment advice.
 URL:https://www.pdufa.bio/ticker/AGEN
 TRANSP:TRANSPARENT
 END:VEVENT

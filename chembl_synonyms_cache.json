@@ -7859,5 +7859,140 @@
  "sil204": {
   "name": "SIL204",
   "synonyms": []
+ },
+ "alyftrek": {
+  "name": "Alyftrek",
+  "synonyms": []
+ },
+ "fasenra": {
+  "name": "Fasenra",
+  "synonyms": [
+   "Benralizumab",
+   "BIW-8405",
+   "MEDI-563"
+  ]
+ },
+ "inqovi": {
+  "name": "Inqovi",
+  "synonyms": []
+ },
+ "nexplanon": {
+  "name": "Nexplanon",
+  "synonyms": [
+   "Desogestrel related compound c",
+   "Etonogestrel",
+   "Etonogestrel component of nuvaring",
+   "Implanon",
+   "ORG 3236",
+   "ORG-3236"
+  ]
+ },
+ "retevmo": {
+  "name": "Retevmo",
+  "synonyms": [
+   "LOXO-292",
+   "LY-3527723",
+   "LY3527723",
+   "Ret inhibitor loxo-292",
+   "Retsevmo",
+   "Selpercatinib"
+  ]
+ },
+ "rextovy": {
+  "name": "Rextovy",
+  "synonyms": [
+   "Anhydrous naloxone hydrochloride",
+   "EN-15304",
+   "Evzio",
+   "Evzio (autoinjector)",
+   "Kloxxado",
+   "Naloxone hcl",
+   "Naloxone hydrochloride",
+   "Naloxone hydrochloride anhydrous"
+  ]
+ },
+ "sarclisa-escena": {
+  "name": "Sarclisa Escena",
+  "synonyms": []
+ },
+ "stelara": {
+  "name": "Stelara",
+  "synonyms": [
+   "CNTO 1275",
+   "CNTO-1275",
+   "Pyzchiva",
+   "Selarsdi",
+   "Stelera",
+   "TT-20",
+   "Ustekinumab",
+   "Ustekinumab-aekn"
+  ]
+ },
+ "tecartus": {
+  "name": "Tecartus",
+  "synonyms": [
+   "Brexucabtagene autoleucel",
+   "KTE-X19"
+  ]
+ },
+ "tevimbra": {
+  "name": "Tevimbra",
+  "synonyms": [
+   "BGB-A317",
+   "BGBA-317",
+   "BGBA317",
+   "BGN-1",
+   "BGN1",
+   "JHL-2108",
+   "JHL2108",
+   "Tislelizumab"
+  ]
+ },
+ "tivicay-pd": {
+  "name": "Tivicay PD",
+  "synonyms": []
+ },
+ "tzield": {
+  "name": "Tzield",
+  "synonyms": [
+   "hOKT3 gamma 1 (Ala-Ala)",
+   "HOKT3-GAMMA-1 (ALA-ALA)",
+   "HUMANIZED OKT3",
+   "Humanzied OKT3",
+   "MGA-031",
+   "MGA031",
+   "PRV-031",
+   "PRV031"
+  ]
+ },
+ "urcosimod": {
+  "name": "urcosimod",
+  "synonyms": []
+ },
+ "vabysmo": {
+  "name": "Vabysmo",
+  "synonyms": [
+   "Faricimab",
+   "Faricimab svoa",
+   "Faricimab-svoa",
+   "Rg-7716",
+   "RG7716",
+   "RG77161",
+   "RO-6867461",
+   "RO6867461"
+  ]
+ },
+ "wellcovorin": {
+  "name": "Wellcovorin",
+  "synonyms": [
+   "Anhydrous calcium folinate",
+   "Calcium folinate",
+   "Calcium folinate pentahydrate",
+   "Folic acid related compound a",
+   "Folinate de calcium",
+   "Folinato calcico",
+   "Lederfolat",
+   "Leucovorin calcium"
+  ]
  }
 }

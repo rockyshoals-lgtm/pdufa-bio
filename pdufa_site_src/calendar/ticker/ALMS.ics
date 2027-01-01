@@ -36,13 +36,14 @@ DTSTAMP:20261125T204023Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20270101
 SUMMARY:~ALMS Readout: Envudeucitinib Phase 2 (long-term) Phase 2 two-year 
- safety data
+ safety data (results released Dec 24\, 2026)
 DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
- rather than claiming a day. Area: Dermatology. Status: Guided. Primary sou
- rce: https://www.globenewswire.com/news-release/2026/11/12/3402170/0/en/al
- umis-reports-third-quarter-2026-financial-results-and-highlights-recent-bu
- siness-updates.html Source: pdufa.bio. Informational only\, not investment
-  advice.
+ rather than claiming a day. Area: Dermatology. Status: Results released De
+ c 24\, 2026. Results source: https://doi.org/10.1016/j.jid.2026.12.010 Pri
+ mary source: https://www.globenewswire.com/news-release/2026/11/12/3402170
+ /0/en/alumis-reports-third-quarter-2026-financial-results-and-highlights-r
+ ecent-business-updates.html Source: pdufa.bio. Informational only\, not in
+ vestment advice.
 URL:https://www.pdufa.bio/ticker/ALMS
 TRANSP:TRANSPARENT
 END:VEVENT

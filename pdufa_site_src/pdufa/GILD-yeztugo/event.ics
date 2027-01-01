@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-13c3d72ead094a0d08af@pdufa.bio
-DTSTAMP:20261231T125953Z
+DTSTAMP:20270101T110216Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:GILD PDUFA: Yeztugo (lenacapavir) once-weekly oral
 DESCRIPTION:Yeztugo (lenacapavir) once-weekly oral\, Gilead Sciences\, Inc.
   (GILD).\nFDA PDUFA goal date: February 2\, 2027.\nStatus: Upcoming.\nAppl
- ication: sNDA. Filed for: HIV pre-exposure prophylaxis (PrEP)\, once-weekl
- y oral tablets.\nSource for the date: https://www.gilead.com/news/news-det
- ails/2026/u-s--fda-accepts-gileads-application-for-investigational-once-we
- ekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-preventio
- n\npdufa.bio: https://www.pdufa.bio/pdufa/GILD-yeztugo\nAll-day\, on the U
- S Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261231T125953Z
+ ication: sNDA. Filed for: HIV PrEP\, once-weekly oral formulation (300 mg 
+ tablet)\; the current Yeztugo regimen is a twice-yearly injection.\nSource
+  for the date: https://www.gilead.com/news/news-details/2026/u-s--fda-acce
+ pts-gileads-application-for-investigational-once-weekly-oral-yeztugo-poten
+ tially-the-first-long-acting-pill-for-hiv-prevention\npdufa.bio: https://w
+ ww.pdufa.bio/pdufa/GILD-yeztugo\nAll-day\, on the US Eastern date. Facts o
+ nly\, not investment advice.
+LAST-MODIFIED:20270101T110216Z
 URL:https://www.pdufa.bio/pdufa/GILD-yeztugo
 TRANSP:TRANSPARENT
 END:VEVENT

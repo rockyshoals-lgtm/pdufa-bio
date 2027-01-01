@@ -35,12 +35,14 @@ UID:readout_sndx_2026-12-31-revumenib@pdufa.bio
 DTSTAMP:20261117T195731Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20270101
-SUMMARY:~SNDX Readout: revumenib Publication of safety and efficacy data
+SUMMARY:~SNDX Readout: revumenib Publication of safety and efficacy data (w
+ indow passed\, no topline announced)
 DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
- rather than claiming a day. Area: Oncology. Status: Guided. Primary source
- : https://www.globenewswire.com/news-release/2026/11/02/3393699/0/en/synda
- x-reports-third-quarter-2026-financial-results-and-provides-business-updat
- e.html Source: pdufa.bio. Informational only\, not investment advice.
+ rather than claiming a day. Area: Oncology. Status: Window passed\, no top
+ line announced. Primary source: https://www.globenewswire.com/news-release
+ /2026/11/02/3393699/0/en/syndax-reports-third-quarter-2026-financial-resul
+ ts-and-provides-business-update.html Source: pdufa.bio. Informational only
+ \, not investment advice.
 URL:https://www.pdufa.bio/ticker/SNDX
 TRANSP:TRANSPARENT
 END:VEVENT

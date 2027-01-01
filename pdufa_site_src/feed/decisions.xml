@@ -5,9 +5,239 @@
 <id>https://www.pdufa.bio/feed/decisions.xml</id>
 <link rel="self" type="application/atom+xml" href="https://www.pdufa.bio/feed/decisions.xml"/>
 <link rel="alternate" type="text/html" href="https://www.pdufa.bio/feed"/>
-<updated>2026-12-29T17:00:00Z</updated>
+<updated>2027-01-01T05:10:37Z</updated>
 <author><name>pdufa.bio</name><uri>https://www.pdufa.bio</uri></author>
 <rights>Facts from FDA and sponsor documents, each linked. Not investment advice.</rights>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/MRK-2026-10-22</id>
+<title>Keytruda / Keytruda Qlex Approved Oct 16, 2026 | MRK FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/MRK-2026-10-22"/>
+<published>2026-10-22T16:00:00Z</published>
+<updated>2027-01-01T05:10:37Z</updated>
+<category term="Approved"/>
+<summary>Keytruda / Keytruda Qlex (pembrolizumab), Merck &amp; Co., Inc.: Approved. FDA action date: October 16, 2026. Announced: October 22, 2026.</summary>
+<content type="html">&lt;p&gt;Keytruda / Keytruda Qlex (pembrolizumab), Merck &amp;amp; Co., Inc.: Approved. FDA action date: October 16, 2026. Announced: October 22, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514s191ltrCorrected.pdf"&gt;BLA 125514 supplement 191 (Drugs@FDA)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Jan 1, 2027, 12:10 AM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/RDY-2026-08-03</id>
+<title>Zimrixby (rituximab-cdxx) Approved Jul 31, 2026 | RDY FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/RDY-2026-08-03"/>
+<published>2026-08-03T16:00:00Z</published>
+<updated>2027-01-01T05:10:37Z</updated>
+<category term="Approved"/>
+<summary>Zimrixby (rituximab-cdxx), Dr. Reddy's Laboratories: Approved. FDA action date: July 31, 2026. Announced: August 3, 2026.</summary>
+<content type="html">&lt;p&gt;Zimrixby (rituximab-cdxx), Dr. Reddy's Laboratories: Approved. FDA action date: July 31, 2026. Announced: August 3, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761376Orig1s000ltr.pdf"&gt;BLA 761376 original application (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.sec.gov/Archives/edgar/data/0001135951/000157587226000547/rdy0933_ex99-1.htm"&gt;Dr. Reddy's release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Jan 1, 2027, 12:10 AM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/ABBV-2026-10-23</id>
+<title>Skyrizi (risankizumab-rzaa) Approved Oct 23, 2026 | ABBV FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/ABBV-2026-10-23"/>
+<published>2026-10-23T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Skyrizi (risankizumab-rzaa), AbbVie: Approved. FDA action date: October 23, 2026.</summary>
+<content type="html">&lt;p&gt;Skyrizi (risankizumab-rzaa), AbbVie: Approved. FDA action date: October 23, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761105Orig1s053;%20761262Orig1s019ltr.pdf"&gt;BLA 761105 supplement 53 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://news.abbvie.com/2026-10-23-U-S-FDA-Approves-Subcutaneous-Induction-Regimen-for-AbbVies-SKYRIZI-R-risankizumab-rzaa-for-Adults-With-Moderately-to-Severely-Active-Crohns-Disease"&gt;AbbVie release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/JNJ-2026-08-28</id>
+<title>Stelara (ustekinumab) Approved Aug 28, 2026 | JNJ FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/JNJ-2026-08-28"/>
+<published>2026-08-28T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Stelara (ustekinumab), Johnson &amp; Johnson: Approved. FDA action date: August 28, 2026.</summary>
+<content type="html">&lt;p&gt;Stelara (ustekinumab), Johnson &amp;amp; Johnson: Approved. FDA action date: August 28, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761044Orig1s021,125261Orig1s173ltr.pdf"&gt;BLA 761044 supplement 21 and BLA 125261 supplement 173 (FDA letter)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/ONC-2026-08-25</id>
+<title>Tevimbra (tislelizumab-jsgr) Approved Aug 25, 2026 | ONC FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/ONC-2026-08-25"/>
+<published>2026-08-25T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Tevimbra (tislelizumab-jsgr), BeOne Medicines: Approved. FDA action date: August 25, 2026.</summary>
+<content type="html">&lt;p&gt;Tevimbra (tislelizumab-jsgr), BeOne Medicines: Approved. FDA action date: August 25, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761232Orig1s018ltr.pdf"&gt;BLA 761232 supplement 18 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.businesswire.com/news/home/20260825943679/en/"&gt;BeOne release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/GSK-2026-08-25</id>
+<title>Tivicay PD Approved Aug 25, 2026 | GSK FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/GSK-2026-08-25"/>
+<published>2026-08-25T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Tivicay PD (dolutegravir sodium), GSK plc: Approved. FDA action date: August 25, 2026.</summary>
+<content type="html">&lt;p&gt;Tivicay PD (dolutegravir sodium), GSK plc: Approved. FDA action date: August 25, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/204790Orig1s034,213983Orig1s007ltr.pdf"&gt;NDA 213983 supplement 7 and NDA 204790 supplement 34 (ViiV Healthcare) (FDA letter)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/JNJ-2026-08-24</id>
+<title>Imaavy (nipocalimab-aahu) Approved Aug 24, 2026 | JNJ FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/JNJ-2026-08-24"/>
+<published>2026-08-24T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Imaavy (nipocalimab-aahu), Johnson &amp; Johnson: Approved. FDA action date: August 24, 2026.</summary>
+<content type="html">&lt;p&gt;Imaavy (nipocalimab-aahu), Johnson &amp;amp; Johnson: Approved. FDA action date: August 24, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761430Orig1s002ltr.pdf"&gt;BLA 761430 supplement 2 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.jnj.com/media-center/press-releases/fda-approves-imaavy-nipocalimab-aahu-as-first-ever-treatment-for-warm-autoimmune-hemolytic-anemia-waiha-representing-a-landmark-advancement-for-patients"&gt;Johnson &amp;amp; Johnson release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/NVS-2026-07-16</id>
+<title>Fabhalta (iptacopan) Approved Jul 16, 2026 | NVS FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/NVS-2026-07-16"/>
+<published>2026-07-16T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Fabhalta (iptacopan), Novartis: Approved. FDA action date: July 16, 2026.</summary>
+<content type="html">&lt;p&gt;Fabhalta (iptacopan), Novartis: Approved. FDA action date: July 16, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218276Orig1s007ltr.pdf"&gt;NDA 218276 supplement 7 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.novartis.com/us-en/news/media-releases/novartis-fabhalta-iptacopan-receives-fda-traditional-approval-first-and-only-complement-inhibitor-significantly-slow-kidney-function-decline-primary-igan"&gt;Novartis release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/LLY-2026-07-14</id>
+<title>Retevmo (selpercatinib) Approved Jul 14, 2026 | LLY FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/LLY-2026-07-14"/>
+<published>2026-07-14T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Retevmo (selpercatinib), Eli Lilly and Company: Approved. FDA action date: July 14, 2026.</summary>
+<content type="html">&lt;p&gt;Retevmo (selpercatinib), Eli Lilly and Company: Approved. FDA action date: July 14, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s017,218160Orig1s007ltr.pdf"&gt;NDA 213246 supplement 17 and NDA 218160 supplement 7 (FDA letter)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/SNY-2026-07-10</id>
+<title>Sarclisa Escena Approved Jul 9, 2026 | SNY FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/SNY-2026-07-10"/>
+<published>2026-07-10T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Sarclisa Escena (isatuximab-irfc), Sanofi: Approved. FDA action date: July 9, 2026. Announced: July 10, 2026.</summary>
+<content type="html">&lt;p&gt;Sarclisa Escena (isatuximab-irfc), Sanofi: Approved. FDA action date: July 9, 2026. Announced: July 10, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761445Orig1s000Correctedltr.pdf"&gt;BLA 761445 original application (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.sanofi.com/en/media-room/press-releases/2026/2026-07-10-12-35-09-3325483"&gt;Sanofi release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/AMPH-2026-06-16</id>
+<title>Rextovy Approved Jun 16, 2026 | AMPH FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/AMPH-2026-06-16"/>
+<published>2026-06-16T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Rextovy (naloxone hydrochloride), Amphastar Pharmaceuticals: Approved. FDA action date: June 16, 2026.</summary>
+<content type="html">&lt;p&gt;Rextovy (naloxone hydrochloride), Amphastar Pharmaceuticals: Approved. FDA action date: June 16, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/208969s002ltr.pdf"&gt;NDA 208969 supplement 2 (FDA letter)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/SNY-2026-06-12</id>
+<title>Tzield (teplizumab-mzwv) Approved Jun 12, 2026 | SNY FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/SNY-2026-06-12"/>
+<published>2026-06-12T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Tzield (teplizumab-mzwv), Sanofi: Approved. FDA action date: June 12, 2026.</summary>
+<content type="html">&lt;p&gt;Tzield (teplizumab-mzwv), Sanofi: Approved. FDA action date: June 12, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761183s010,014ltr.pdf"&gt;BLA 761183 supplement 10 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.sanofi.com/en/media-room/press-releases/2026/2026-06-12-22-09-58-3311349"&gt;Sanofi release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/RHHBY-2026-05-15</id>
+<title>Tecentriq / Tecentriq Hybreza Approved May 15, 2026 | RHHBY FDA</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/RHHBY-2026-05-15"/>
+<published>2026-05-15T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Tecentriq / Tecentriq Hybreza (atezolizumab), Roche Holding AG: Approved. FDA action date: May 15, 2026.</summary>
+<content type="html">&lt;p&gt;Tecentriq / Tecentriq Hybreza (atezolizumab), Roche Holding AG: Approved. FDA action date: May 15, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761034Orig1s061ltr.pdf"&gt;BLA 761034 supplement 61 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.gene.com/media/press-releases/15112/2026-05-15/fda-approves-genentechs-tecentriq-for-ad"&gt;Genentech release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/AZN-2026-05-14</id>
+<title>Fasenra (benralizumab) Approved May 13, 2026 | AZN FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/AZN-2026-05-14"/>
+<published>2026-05-14T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Fasenra (benralizumab), AstraZeneca: Approved. FDA action date: May 13, 2026. Announced: May 14, 2026.</summary>
+<content type="html">&lt;p&gt;Fasenra (benralizumab), AstraZeneca: Approved. FDA action date: May 13, 2026. Announced: May 14, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761070Orig1s023correctedltr.pdf"&gt;BLA 761070 supplement 23 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.astrazeneca-us.com/content/az-us/media/articles/2026/FASENRA-approved-in-US-for-hypereosinophilic-syndrome.html"&gt;AstraZeneca US article&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/OTSKY-2026-05-13</id>
+<title>Inqovi Approved May 13, 2026 | OTSKY FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/OTSKY-2026-05-13"/>
+<published>2026-05-13T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Inqovi (decitabine and cedazuridine), Otsuka Holdings: Approved. FDA action date: May 13, 2026.</summary>
+<content type="html">&lt;p&gt;Inqovi (decitabine and cedazuridine), Otsuka Holdings: Approved. FDA action date: May 13, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/212576Orig1s008ltr.pdf"&gt;NDA 212576 supplement 8 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.taihooncology.com/us/news/us-fda-approves-inqovi-in-combination-with-venetoclax-the-first-all-oral-combination-treatment-for-patients-with-acute-myeloid-leukemia-who-are-ineligible-for-intensive-induction-chemotherapy/"&gt;Taiho Oncology release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/RHHBY-2026-05-08</id>
+<title>Ocrevus (ocrelizumab) Approved May 8, 2026 | RHHBY FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/RHHBY-2026-05-08"/>
+<published>2026-05-08T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Ocrevus (ocrelizumab), Roche Holding AG: Approved. FDA action date: May 8, 2026.</summary>
+<content type="html">&lt;p&gt;Ocrevus (ocrelizumab), Roche Holding AG: Approved. FDA action date: May 8, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761053Orig1s038ltr.pdf"&gt;BLA 761053 supplement 38 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.gene.com/media/statements/ps_050826"&gt;Genentech statement&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/JNJ-2026-04-27</id>
+<title>Caplyta (lumateperone) Approved Apr 24, 2026 | JNJ FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/JNJ-2026-04-27"/>
+<published>2026-04-27T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Caplyta (lumateperone), Johnson &amp; Johnson: Approved. FDA action date: April 24, 2026. Announced: April 27, 2026.</summary>
+<content type="html">&lt;p&gt;Caplyta (lumateperone), Johnson &amp;amp; Johnson: Approved. FDA action date: April 24, 2026. Announced: April 27, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/209500Orig1s017ltr.pdf"&gt;NDA 209500 supplement 17 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.jnj.com/media-center/press-releases/fda-approves-caplyta-lumateperone-snda-with-robust-new-data-supporting-reduced-risk-of-relapse-in-schizophrenia"&gt;Johnson &amp;amp; Johnson release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/RHHBY-2026-04-09</id>
+<title>Vabysmo (faricimab-svoa) Approved Apr 9, 2026 | RHHBY FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/RHHBY-2026-04-09"/>
+<published>2026-04-09T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Vabysmo (faricimab-svoa), Roche Holding AG: Approved. FDA action date: April 9, 2026.</summary>
+<content type="html">&lt;p&gt;Vabysmo (faricimab-svoa), Roche Holding AG: Approved. FDA action date: April 9, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761235Orig1s008ltr.pdf"&gt;BLA 761235 supplement 8 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.gene.com/media/statements/ps_040926"&gt;Genentech statement&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/GILD-2026-04-02</id>
+<title>Tecartus Approved Apr 1, 2026 | GILD FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/GILD-2026-04-02"/>
+<published>2026-04-02T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Tecartus (brexucabtagene autoleucel), Gilead Sciences, Inc.: Approved. FDA action date: April 1, 2026. Announced: April 2, 2026.</summary>
+<content type="html">&lt;p&gt;Tecartus (brexucabtagene autoleucel), Gilead Sciences, Inc.: Approved. FDA action date: April 1, 2026. Announced: April 2, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-supplement-noteworthy-approvals"&gt;CBER supplement approval&lt;/a&gt; &amp;middot; &lt;a href="https://www.gilead.com/company/company-statements/2026/us-fda-grants-full-approval-of-kite-tecartus-for-adult-patients-with-relapsed-or-refractory-mantle-cell-lymphoma"&gt;Gilead statement&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/VRTX-2026-04-01</id>
+<title>Alyftrek Approved Mar 27, 2026 | VRTX FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/VRTX-2026-04-01"/>
+<published>2026-04-01T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Alyftrek (vanzacaftor, tezacaftor, and deutivacaftor), Vertex: Approved. FDA action date: March 27, 2026. Announced: April 1, 2026.</summary>
+<content type="html">&lt;p&gt;Alyftrek (vanzacaftor, tezacaftor, and deutivacaftor), Vertex: Approved. FDA action date: March 27, 2026. Announced: April 1, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218730Orig1s001ltr.pdf"&gt;NDA 218730 supplement 1 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://investors.vrtx.com/news-releases/news-release-details/vertex-announces-us-fda-approval-label-extensions-alyftrekr-and"&gt;Vertex release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/GSK-2026-03-10</id>
+<title>Wellcovorin Approved Mar 9, 2026 | GSK FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/GSK-2026-03-10"/>
+<published>2026-03-10T16:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Wellcovorin (leucovorin calcium), GSK plc: Approved. FDA action date: March 9, 2026. Announced: March 10, 2026.</summary>
+<content type="html">&lt;p&gt;Wellcovorin (leucovorin calcium), GSK plc: Approved. FDA action date: March 9, 2026. Announced: March 10, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/018342Orig1s015ltr.pdf"&gt;NDA 018342 supplement 15 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://content.govdelivery.com/accounts/USFDA/bulletins/40d8840"&gt;FDA bulletin&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/MNKD-2026-01-26</id>
+<title>Afrezza inhalation powder Approved Jan 23, 2026 | MNKD FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/MNKD-2026-01-26"/>
+<published>2026-01-26T17:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Afrezza (insulin human) inhalation powder, MannKind Corporation: Approved. FDA action date: January 23, 2026. Announced: January 26, 2026.</summary>
+<content type="html">&lt;p&gt;Afrezza (insulin human) inhalation powder, MannKind Corporation: Approved. FDA action date: January 23, 2026. Announced: January 26, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/022472Orig1s027ltr.pdf"&gt;NDA 022472 supplement 27 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://investors.mannkindcorp.com/node/21056"&gt;MannKind release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://www.pdufa.bio/fda-decision/OGN-2026-01-16</id>
+<title>Nexplanon Approved Jan 16, 2026 | OGN FDA Decision</title>
+<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/OGN-2026-01-16"/>
+<published>2026-01-16T17:00:00Z</published>
+<updated>2027-01-01T04:48:07Z</updated>
+<category term="Approved"/>
+<summary>Nexplanon (etonogestrel implant), Organon: Approved. FDA action date: January 16, 2026.</summary>
+<content type="html">&lt;p&gt;Nexplanon (etonogestrel implant), Organon: Approved. FDA action date: January 16, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/021529Orig1s027ltr.pdf"&gt;NDA 021529 supplement 27 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.organon.com/news/organon-announces-us-food-and-drug-administration-approval-of-supplemental-new-drug-application-extending-duration-of-use-of-nexplanon-etonogestrel-implant-68-mg-radiopaque/"&gt;Organon release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Dec 31, 2026, 11:48 PM ET.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>tag:pdufa.bio,2026:pdufa-date-change/COGT/2026-12-30/2027-03-30</id>
 <title>COGT Bezuclastinib (CGT9486): PDUFA goal date moved from December 30, 2026 to March 30, 2027</title>
@@ -409,16 +639,6 @@
 <content type="html">&lt;p&gt;Deramiocel (CAP-1002), Capricor Therapeutics Inc.: Complete Response Letter. FDA action date: November 20, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf"&gt;CRL letter CRL_BLA125842_20261120&lt;/a&gt; &amp;middot; &lt;a href="https://www.globenewswire.com/news-release/2026/11/21/3407877/0/en/capricor-therapeutics-provides-regulatory-update-on-deramiocel-bla-for-duchenne-muscular-dystrophy.html"&gt;Capricor Therapeutics press release&lt;/a&gt; &amp;middot; &lt;a href="https://www.globenewswire.com/news-release/2026/11/09/3398455/0/en/capricor-s-hope-3-phase-3-cardiac-results-for-deramiocel-win-american-heart-association-outstanding-research-award-in-pediatric-cardiology.html"&gt;Capricor press release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 21, 2026, 9:14 AM ET.&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>https://www.pdufa.bio/fda-decision/AZN-2026-11-16</id>
-<title>Klygefa (gefurulimab-gaks) Approved Nov 13, 2026 | AZN FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/AZN-2026-11-16"/>
-<published>2026-11-16T17:00:00Z</published>
-<updated>2026-11-21T14:14:12Z</updated>
-<category term="Approved"/>
-<summary>Klygefa (gefurulimab-gaks), AstraZeneca PLC (Alexion): Approved. FDA action date: November 13, 2026. Announced: November 16, 2026.</summary>
-<content type="html">&lt;p&gt;Klygefa (gefurulimab-gaks), AstraZeneca PLC (Alexion): Approved. FDA action date: November 13, 2026. Announced: November 16, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761488Orig1s000ltr.pdf"&gt;BLA 761488 ORIG-1 (FDA letter)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 21, 2026, 9:14 AM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
 <id>tag:pdufa.bio,2026:pdufa-date-change/BLTE/2027-02-12/2027-05-12</id>
 <title>BLTE Tinlarebant - Stargardt disease type 1: PDUFA goal date moved from February 12, 2027 to May 12, 2027</title>
 <link rel="alternate" type="text/html" href="https://www.pdufa.bio/pdufa-date-changes"/>
@@ -427,226 +647,6 @@
 <category term="PDUFA goal date change"/>
 <summary>The PDUFA goal date for Tinlarebant - Stargardt disease type 1 (Belite Bio, Inc) moved 89 days later, from February 12, 2027 to May 12, 2027; the change is dated November 20, 2026 in the goal-date history.</summary>
 <content type="html">&lt;p&gt;The PDUFA goal date for Tinlarebant - Stargardt disease type 1 (Belite Bio, Inc) moved 89 days later, from February 12, 2027 to May 12, 2027; the change is dated November 20, 2026 in the goal-date history.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.globenewswire.com/news-release/2026/11/20/3407395/0/en/belite-bio-announces-extension-of-fda-review-timeline-for-tinlarebant-nda.html"&gt;the announcement&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/PFE-2026-10-26</id>
-<title>Talzenna Approved Oct 26, 2026 for Prostate Cancer | PFE FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/PFE-2026-10-26"/>
-<published>2026-10-26T16:00:00Z</published>
-<updated>2026-11-20T09:29:42Z</updated>
-<category term="Approved"/>
-<summary>Talzenna (talazoparib) with Xtandi (enzalutamide), Pfizer Inc.: Approved. FDA action date: October 26, 2026.</summary>
-<content type="html">&lt;p&gt;Talzenna (talazoparib) with Xtandi (enzalutamide), Pfizer Inc.: Approved. FDA action date: October 26, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-talazoparib-enzalutamide-metastatic-androgen-pathway-modulation-naive-or-sensitive"&gt;FDA approval notification&lt;/a&gt; &amp;middot; &lt;a href="https://www.pfizer.com/news/press-release/press-release-detail/pfizers-talzenna-plus-xtandi-fda-approved-earlier"&gt;Pfizer press release&lt;/a&gt; &amp;middot; &lt;a href="https://www.pfizer.com/news/press-release/press-release-detail/fda-grants-priority-review-pfizers-talzenna-plus-xtandi"&gt;Pfizer press release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 20, 2026, 4:29 AM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/SNY-2026-11-18</id>
-<title>Infilbray (venglustat) Approved Nov 18, 2026 | SNY FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/SNY-2026-11-18"/>
-<published>2026-11-18T17:00:00Z</published>
-<updated>2026-11-20T09:09:34Z</updated>
-<category term="Approved"/>
-<summary>Infilbray (venglustat), Sanofi: Approved. FDA action date: November 18, 2026.</summary>
-<content type="html">&lt;p&gt;Infilbray (venglustat), Sanofi: Approved. FDA action date: November 18, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease"&gt;FDA News Release&lt;/a&gt; &amp;middot; &lt;a href="https://www.sanofi.com/en/media-room/press-releases/2026/2026-05-28-05-00-00-3302498"&gt;sponsor document, May 28, 2026&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 20, 2026, 4:09 AM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/NVS-2026-11-16</id>
-<title>COSENTYX (secukinumab) Approved Nov 16, 2026 | NVS FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/NVS-2026-11-16"/>
-<published>2026-11-16T17:00:00Z</published>
-<updated>2026-11-20T09:09:34Z</updated>
-<category term="Approved"/>
-<summary>COSENTYX (secukinumab), Novartis: Approved. FDA action date: November 16, 2026.</summary>
-<content type="html">&lt;p&gt;COSENTYX (secukinumab), Novartis: Approved. FDA action date: November 16, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125504Orig1s101,761349Orig1s016ltr.pdf"&gt;BLA 125504 SUPPL-101 (FDA letter)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 20, 2026, 4:09 AM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/AZN-2026-11-13</id>
-<title>Imfinzi (durvalumab) Approved Nov 13, 2026 | AZN FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/AZN-2026-11-13"/>
-<published>2026-11-13T17:00:00Z</published>
-<updated>2026-11-20T09:09:34Z</updated>
-<category term="Approved"/>
-<summary>Imfinzi (durvalumab), AstraZeneca: Approved. FDA action date: November 13, 2026.</summary>
-<content type="html">&lt;p&gt;Imfinzi (durvalumab), AstraZeneca: Approved. FDA action date: November 13, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&amp;amp;ApplNo=761069"&gt;BLA 761069 SUPPL-59 (Drugs@FDA)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 20, 2026, 4:09 AM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/JNJ-2026-11-05</id>
-<title>RYBREVANT FASPRO Approved Nov 5, 2026 | JNJ FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/JNJ-2026-11-05"/>
-<published>2026-11-05T17:00:00Z</published>
-<updated>2026-11-20T09:09:34Z</updated>
-<category term="Approved"/>
-<summary>RYBREVANT FASPRO (amivantamab and hyaluronidase-lpuj), Johnson &amp; Johnson: Approved. FDA action date: November 5, 2026.</summary>
-<content type="html">&lt;p&gt;RYBREVANT FASPRO (amivantamab and hyaluronidase-lpuj), Johnson &amp;amp; Johnson: Approved. FDA action date: November 5, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761433Orig1s002ltr.pdf"&gt;BLA 761433 SUPPL-2 (FDA letter)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 20, 2026, 4:09 AM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/REGN-2026-11-18</id>
-<title>Livsayis (cemdisiran) Approved Nov 18, 2026 | REGN FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/REGN-2026-11-18"/>
-<published>2026-11-18T17:00:00Z</published>
-<updated>2026-11-19T01:11:25Z</updated>
-<category term="Approved"/>
-<summary>Livsayis (cemdisiran), Regeneron Pharmaceuticals: Approved. FDA action date: November 18, 2026.</summary>
-<content type="html">&lt;p&gt;Livsayis (cemdisiran), Regeneron Pharmaceuticals: Approved. FDA action date: November 18, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"&gt;FDA Novel Drug Approvals for 2026&lt;/a&gt; &amp;middot; &lt;a href="https://www.globenewswire.com/news-release/2026/11/18/3406224/0/en/livsayis-cemdisiran-approved-by-the-fda-as-first-and-only-sirna-therapy-in-generalized-myasthenia-gravis-and-only-treatment-with-four-times-a-year-subcutaneous-dosing.html"&gt;Regeneron press release&lt;/a&gt; &amp;middot; &lt;a href="https://www.sec.gov/Archives/edgar/data/872589/000087258926000023/exhibit991q22026.htm"&gt;Regeneron 8-K&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 18, 2026, 8:11 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/SNY-2025-12-24</id>
-<title>tolebrutinib CRL Dec 23, 2025 | SNY FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/SNY-2025-12-24"/>
-<published>2025-12-24T17:00:00Z</published>
-<updated>2026-11-18T02:59:42Z</updated>
-<category term="Complete Response Letter"/>
-<summary>tolebrutinib, Sanofi: Complete Response Letter. FDA action date: December 23, 2025. Announced: December 24, 2025.</summary>
-<content type="html">&lt;p&gt;tolebrutinib, Sanofi: Complete Response Letter. FDA action date: December 23, 2025. Announced: December 24, 2025.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://download.open.fda.gov/crl/CRL_NDA219624_20251223.pdf"&gt;NDA 219624 CRL (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://www.sec.gov/Archives/edgar/data/1121404/000119312525211134/d36300dex992.htm"&gt;SEC filing, September 22, 2025&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 17, 2026, 9:59 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/SNY-2025-06-20</id>
-<title>DUPIXENT (dupilumab) Approved Jun 18, 2025 | SNY FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/SNY-2025-06-20"/>
-<published>2025-06-20T16:00:00Z</published>
-<updated>2026-11-18T02:59:42Z</updated>
-<category term="Approved"/>
-<summary>DUPIXENT (dupilumab), Sanofi: Approved. FDA action date: June 18, 2025. Announced: June 20, 2025.</summary>
-<content type="html">&lt;p&gt;DUPIXENT (dupilumab), Sanofi: Approved. FDA action date: June 18, 2025. Announced: June 20, 2025.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761055Orig1s070ltr.pdf"&gt;BLA 761055 S-070 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://investor.regeneron.com/news-releases/news-release-details/dupixentr-dupilumab-sbla-accepted-fda-priority-review-targeted"&gt;sponsor document, February 18, 2025&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 17, 2026, 9:59 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/REGN-2025-06-20</id>
-<title>DUPIXENT (dupilumab) Approved Jun 18, 2025 | REGN FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/REGN-2025-06-20"/>
-<published>2025-06-20T16:00:00Z</published>
-<updated>2026-11-18T02:59:42Z</updated>
-<category term="Approved"/>
-<summary>DUPIXENT (dupilumab), Regeneron Pharmaceuticals Inc.: Approved. FDA action date: June 18, 2025. Announced: June 20, 2025.</summary>
-<content type="html">&lt;p&gt;DUPIXENT (dupilumab), Regeneron Pharmaceuticals Inc.: Approved. FDA action date: June 18, 2025. Announced: June 20, 2025.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761055Orig1s070ltr.pdf"&gt;BLA 761055 S-070 (FDA letter)&lt;/a&gt; &amp;middot; &lt;a href="https://investor.regeneron.com/news-releases/news-release-details/dupixentr-dupilumab-sbla-accepted-fda-priority-review-targeted"&gt;sponsor document, February 18, 2025&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 17, 2026, 9:59 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/GSK-2026-11-17</id>
-<title>Nelkarmi Approved Nov 17, 2026 for ALK-Positive NSCLC | GSK FDA</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/GSK-2026-11-17"/>
-<published>2026-11-17T17:00:00Z</published>
-<updated>2026-11-17T21:05:18Z</updated>
-<category term="Approved"/>
-<summary>Nelkarmi (neladalkib), GSK plc: Approved. FDA action date: November 17, 2026.</summary>
-<content type="html">&lt;p&gt;Nelkarmi (neladalkib), GSK plc: Approved. FDA action date: November 17, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220936Orig1s000ltr.pdf"&gt;NDA 220936 ORIG-1&lt;/a&gt; &amp;middot; &lt;a href="https://www.gsk.com/en-gb/media/press-releases/nelkarmi-neladalkib-approved-in-the-us-for-previously-treated-advanced-alk-positive-non-small-cell-lung-cancer/"&gt;GSK plc press release&lt;/a&gt; &amp;middot; &lt;a href="https://investors.nuvalent.com/2026-05-27-Nuvalent-Announces-Key-Program-and-Business-Updates,-Strengthening-Foundation-for-Global-Leadership-in-ROS1-and-ALK-positive-NSCLC"&gt;Nuvalent press release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 17, 2026, 4:05 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/TEVA-2026-11-16</id>
-<title>IGALMI Approved Nov 13, 2026 for At-Home Agitation | TEVA FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/TEVA-2026-11-16"/>
-<published>2026-11-16T17:00:00Z</published>
-<updated>2026-11-17T06:24:56Z</updated>
-<category term="Approved"/>
-<summary>IGALMI (dexmedetomidine) at-home sNDA, Teva Pharmaceutical Industries: Approved. FDA action date: November 13, 2026. Announced: November 16, 2026.</summary>
-<content type="html">&lt;p&gt;IGALMI (dexmedetomidine) at-home sNDA, Teva Pharmaceutical Industries: Approved. FDA action date: November 13, 2026. Announced: November 16, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&amp;amp;ApplNo=215390"&gt;NDA 215390 S-003&lt;/a&gt; &amp;middot; &lt;a href="https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2026/U-S--FDA-Approves-IGALMI-as-First-At-Home-Acute-Treatment-for-Agitation-Associated-with-Schizophrenia-Schizoaffective-Disorder-or-Bipolar-I-or-II-Disorder-in-Adults/default.aspx"&gt;Teva press release&lt;/a&gt; &amp;middot; &lt;a href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926061773/tm2614679d1_ex99-1.htm"&gt;BioXcel Therapeutics, Inc. 8-K&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 17, 2026, 1:24 AM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/RHHBY-2026-11-16</id>
-<title>Wilserdly (giredestrant) Approved Nov 16, 2026 | RHHBY FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/RHHBY-2026-11-16"/>
-<published>2026-11-16T17:00:00Z</published>
-<updated>2026-11-17T06:24:56Z</updated>
-<category term="Approved"/>
-<summary>Wilserdly (giredestrant) + everolimus, Roche Holding AG (Genentech): Approved. FDA action date: November 16, 2026.</summary>
-<content type="html">&lt;p&gt;Wilserdly (giredestrant) + everolimus, Roche Holding AG (Genentech): Approved. FDA action date: November 16, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-giredestrant-combination-everolimus-er-positive-her2-negative-esr1-mutated-locally"&gt;FDA oncology approval notification&lt;/a&gt; &amp;middot; &lt;a href="https://www.gene.com/media/press-releases/15100/2026-02-19/fda-accepts-new-drug-application-for-gen"&gt;Genentech press release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 17, 2026, 1:24 AM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/CYTK-2026-11-16</id>
-<title>MYQORZO Approved Nov 13, 2026 for Obstructive HCM | CYTK FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/CYTK-2026-11-16"/>
-<published>2026-11-16T17:00:00Z</published>
-<updated>2026-11-17T06:24:56Z</updated>
-<category term="Approved"/>
-<summary>MYQORZO (aficamten) MAPLE-HCM sNDA, Cytokinetics Inc: Approved. FDA action date: November 13, 2026. Announced: November 16, 2026.</summary>
-<content type="html">&lt;p&gt;MYQORZO (aficamten) MAPLE-HCM sNDA, Cytokinetics Inc: Approved. FDA action date: November 13, 2026. Announced: November 16, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&amp;amp;ApplNo=219083"&gt;NDA 219083 S-002&lt;/a&gt; &amp;middot; &lt;a href="https://www.globenewswire.com/news-release/2026/11/16/3403219/35409/en/cytokinetics-announces-prescribing-information-for-myqorzo-aficamten-expanded-to-include-data-from-phase-3-maple-hcm.html"&gt;Cytokinetics press release&lt;/a&gt; &amp;middot; &lt;a href="https://www.sec.gov/Archives/edgar/data/1061983/000119312526206360/cytk-ex99_1.htm"&gt;CYTOKINETICS INC 8-K&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 17, 2026, 1:24 AM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/SMMT-2026-11-16</id>
-<title>Ivonescimab CRL Nov 13, 2026 | SMMT FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/SMMT-2026-11-16"/>
-<published>2026-11-13T17:00:00Z</published>
-<updated>2026-11-17T06:24:56Z</updated>
-<category term="Complete Response Letter"/>
-<summary>Ivonescimab, Summit Therapeutics Inc.: Complete Response Letter. FDA action date: November 13, 2026.</summary>
-<content type="html">&lt;p&gt;Ivonescimab, Summit Therapeutics Inc.: Complete Response Letter. FDA action date: November 13, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://download.open.fda.gov/crl/CRL_BLA761524_20261113.pdf"&gt;CRL letter CRL_BLA761524_20261113&lt;/a&gt; &amp;middot; &lt;a href="https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm"&gt;Summit Therapeutics 8-K&lt;/a&gt; &amp;middot; &lt;a href="https://www.sec.gov/Archives/edgar/data/1599298/000159929826000006/a2026_prx0129xfdablaacce.htm"&gt;Summit Therapeutics Inc. 8-K&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 17, 2026, 1:24 AM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/RHHBY-2026-11-13</id>
-<title>Gazyva (obinutuzumab) Approved Nov 13, 2026 | RHHBY FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/RHHBY-2026-11-13"/>
-<published>2026-11-13T17:00:00Z</published>
-<updated>2026-11-14T04:23:20Z</updated>
-<category term="Approved"/>
-<summary>Gazyva (obinutuzumab), Roche Holding AG (Genentech): Approved. FDA action date: November 13, 2026.</summary>
-<content type="html">&lt;p&gt;Gazyva (obinutuzumab), Roche Holding AG (Genentech): Approved. FDA action date: November 13, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&amp;amp;ApplNo=125486"&gt;BLA 125486 S-044&lt;/a&gt; &amp;middot; &lt;a href="https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-treat-adults-primary-membranous-nephropathy"&gt;FDA notice&lt;/a&gt; &amp;middot; &lt;a href="https://www.gene.com/media/press-releases/15121/2026-07-14/fda-grants-priority-review-to-genentechs"&gt;Genentech press release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 13, 2026, 11:23 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/MKKGY-2026-11-10</id>
-<title>Pimjetmi (pimicotinib) Approved Nov 10, 2026 | MKKGY FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/MKKGY-2026-11-10"/>
-<published>2026-11-10T17:00:00Z</published>
-<updated>2026-11-12T06:19:19Z</updated>
-<category term="Approved"/>
-<summary>Pimjetmi (pimicotinib), Merck KGaA (EMD Serono): Approved. FDA action date: November 10, 2026.</summary>
-<content type="html">&lt;p&gt;Pimjetmi (pimicotinib), Merck KGaA (EMD Serono): Approved. FDA action date: November 10, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-pimicotinib-symptomatic-tenosynovial-giant-cell-tumor"&gt;FDA oncology approval notification&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 12, 2026, 1:19 AM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/NVCR-2026-11-09</id>
-<title>NVCR FDA Decision (Nov 9, 2026): Optune Mya: Not approvable letter</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/NVCR-2026-11-09"/>
-<published>2026-11-09T17:00:00Z</published>
-<updated>2026-11-12T06:19:19Z</updated>
-<category term="Not approvable letter"/>
-<summary>Optune Mya, NovoCure Limited: Not approvable letter. FDA action date: not on record. Announced: November 9, 2026.</summary>
-<content type="html">&lt;p&gt;Optune Mya, NovoCure Limited: Not approvable letter. FDA action date: not on record. Announced: November 9, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.sec.gov/Archives/edgar/data/1645113/000164511326000085/myadecisionpr.htm"&gt;Novocure 8-K&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 12, 2026, 1:19 AM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/BAYRY-2026-11-09</id>
-<title>Sunharbo (asundexian) Approved Nov 9, 2026 | BAYRY FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/BAYRY-2026-11-09"/>
-<published>2026-11-09T17:00:00Z</published>
-<updated>2026-11-12T06:19:19Z</updated>
-<category term="Approved"/>
-<summary>Sunharbo (asundexian), Bayer AG: Approved. FDA action date: November 9, 2026.</summary>
-<content type="html">&lt;p&gt;Sunharbo (asundexian), Bayer AG: Approved. FDA action date: November 9, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk"&gt;FDA press announcement&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 12, 2026, 1:19 AM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/INO-2026-10-30</id>
-<title>VOCERYQ (INO-3107) Approved Oct 30, 2026 | INO FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/INO-2026-10-30"/>
-<published>2026-10-30T16:00:00Z</published>
-<updated>2026-11-02T02:41:34Z</updated>
-<category term="Approved"/>
-<summary>Voceryq (INO-3107), INOVIO Pharmaceuticals: Approved. FDA action date: October 30, 2026.</summary>
-<content type="html">&lt;p&gt;Voceryq (INO-3107), INOVIO Pharmaceuticals: Approved. FDA action date: October 30, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis"&gt;FDA press announcement&lt;/a&gt; &amp;middot; &lt;a href="https://www.prnewswire.com/news-releases/inovio-announces-fda-accelerated-approval-of-voceryq-an-immunotherapy-to-reduce-the-frequency-of-surgery-in-adults-with-recurrent-respiratory-papillomatosis-rrp-302925406.html"&gt;INOVIO press release&lt;/a&gt; &amp;middot; &lt;a href="https://www.sec.gov/Archives/edgar/data/1055726/000105572626000019/ino-33126x8kex991.htm"&gt;INOVIO PHARMACEUTICALS, INC. 8-K&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 1, 2026, 9:41 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/AZN-2026-10-22</id>
-<title>Ultomiris Approved Oct 21, 2026 for IgA Nephropathy | AZN FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/AZN-2026-10-22"/>
-<published>2026-10-21T16:00:00Z</published>
-<updated>2026-11-02T02:41:34Z</updated>
-<category term="Approved"/>
-<summary>Ultomiris (ravulizumab), AstraZeneca (Alexion): Approved. FDA action date: October 21, 2026.</summary>
-<content type="html">&lt;p&gt;Ultomiris (ravulizumab), AstraZeneca (Alexion): Approved. FDA action date: October 21, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&amp;amp;ApplNo=761108"&gt;BLA 761108 S-046&lt;/a&gt; &amp;middot; &lt;a href="https://www.sec.gov/Archives/edgar/data/901832/000165495426009093/a9580z.htm"&gt;AstraZeneca release&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 1, 2026, 9:41 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/LLY-2026-08-27</id>
-<title>Mounjaro (tirzepatide) Approved Aug 27, 2026 | LLY FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/LLY-2026-08-27"/>
-<published>2026-08-27T16:00:00Z</published>
-<updated>2026-11-02T02:41:34Z</updated>
-<category term="Approved"/>
-<summary>Mounjaro (tirzepatide), Eli Lilly: Approved. FDA action date: August 27, 2026.</summary>
-<content type="html">&lt;p&gt;Mounjaro (tirzepatide), Eli Lilly: Approved. FDA action date: August 27, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215866Orig1s044,215866Orig1s045ltr.pdf"&gt;FDA approval letter, NDA 215866 S-044/S-045&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 1, 2026, 9:41 PM ET.&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.pdufa.bio/fda-decision/NVS-2026-07-31</id>
-<title>Pluvicto Approved Jul 31, 2026 | NVS FDA Decision</title>
-<link rel="alternate" type="text/html" href="https://www.pdufa.bio/fda-decision/NVS-2026-07-31"/>
-<published>2026-07-31T16:00:00Z</published>
-<updated>2026-11-02T02:41:34Z</updated>
-<category term="Approved"/>
-<summary>Pluvicto (lutetium Lu 177 vipivotide tetraxetan), Novartis: Approved. FDA action date: July 31, 2026.</summary>
-<content type="html">&lt;p&gt;Pluvicto (lutetium Lu 177 vipivotide tetraxetan), Novartis: Approved. FDA action date: July 31, 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf"&gt;NDA 215833 SUPPL-37 (FDA letter)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Entered pdufa.bio's records on Nov 1, 2026, 9:41 PM ET.&lt;/p&gt;</content>
 </entry>
 <entry>
 <id>tag:pdufa.bio,2026:pdufa-date-change/CAPR/2026-08-22/2026-11-22</id>

@@ -35,12 +35,13 @@ UID:readout_aplm_2027-01-15@pdufa.bio
 DTSTAMP:20261125T025939Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
-SUMMARY:~APLM Readout: APL-101 (vebreltinib) + osimertinib
+SUMMARY:~APLM Readout: APL-101 (vebreltinib) + osimertinib (window passed\,
+  no topline announced)
 DESCRIPTION:Company guidance or FDA action window is known to the month onl
  y\; this entry spans the whole month rather than claiming a day. Area: Onc
- ology. Status: Estimated. Primary source: https://clinicaltrials.gov/study
- /NCT04743505 Source: pdufa.bio. Informational only\, not investment advice
- .
+ ology. Status: Window passed\, no topline announced. Primary source: https
+ ://clinicaltrials.gov/study/NCT04743505 Source: pdufa.bio. Informational o
+ nly\, not investment advice.
 URL:https://www.pdufa.bio/ticker/APLM
 TRANSP:TRANSPARENT
 END:VEVENT

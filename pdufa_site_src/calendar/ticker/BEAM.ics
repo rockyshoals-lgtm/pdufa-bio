@@ -35,14 +35,16 @@ UID:readout_beam_2026-12-15@pdufa.bio
 DTSTAMP:20260711T152327Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
-SUMMARY:~BEAM Readout: BEAM-201
+SUMMARY:~BEAM Readout: BEAM-201 (window passed\, no topline announced\; int
+ erim data released Nov 5\, 2024)
 DESCRIPTION:Company guidance or FDA action window is known to the month onl
  y\; this entry spans the whole month rather than claiming a day. Area: Hem
- atology. Status: Estimated. Interim data source (Nov 5\, 2024): https://in
- vestors.beamtx.com/news-releases/news-release-details/beam-therapeutics-pr
- esent-data-across-hematology-franchise Primary source: https://clinicaltri
- als.gov/study/NCT05885464 Source: pdufa.bio. Informational only\, not inve
- stment advice.
+ atology. Status: Window passed\, no topline announced\; interim data relea
+ sed Nov 5\, 2024. Interim data source (Nov 5\, 2024): https://investors.be
+ amtx.com/news-releases/news-release-details/beam-therapeutics-present-data
+ -across-hematology-franchise Primary source: https://clinicaltrials.gov/st
+ udy/NCT05885464 Source: pdufa.bio. Informational only\, not investment adv
+ ice.
 URL:https://www.pdufa.bio/ticker/BEAM
 TRANSP:TRANSPARENT
 END:VEVENT

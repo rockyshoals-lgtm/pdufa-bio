@@ -3390,6 +3390,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/benralizumab",
+   "destination": "/drug/fasenra",
+   "permanent": true
+  },
+  {
    "source": "/drug/beremagene-geperpavec-svdt",
    "destination": "/drug/vyjuvek",
    "permanent": true
@@ -3427,6 +3432,11 @@
   {
    "source": "/drug/brepocitinib-phase",
    "destination": "/drug/brepocitinib",
+   "permanent": true
+  },
+  {
+   "source": "/drug/brexucabtagene-autoleucel",
+   "destination": "/drug/tecartus",
    "permanent": true
   },
   {
@@ -3555,6 +3565,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/decitabine-and-cedazuridine",
+   "destination": "/drug/inqovi",
+   "permanent": true
+  },
+  {
    "source": "/drug/del-zota",
    "destination": "/drug/delpacibart-zotadirsen",
    "permanent": true
@@ -3627,6 +3642,11 @@
   {
    "source": "/drug/dnl151",
    "destination": "/drug/biib122",
+   "permanent": true
+  },
+  {
+   "source": "/drug/dolutegravir-sodium",
+   "destination": "/drug/tivicay-pd",
    "permanent": true
   },
   {
@@ -3735,6 +3755,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/etonogestrel-implant",
+   "destination": "/drug/nexplanon",
+   "permanent": true
+  },
+  {
    "source": "/drug/evolocumab",
    "destination": "/drug/repatha",
    "permanent": true
@@ -3752,6 +3777,11 @@
   {
    "source": "/drug/fam-trastuzumab-deruxtecan-nxki",
    "destination": "/drug/enhertu",
+   "permanent": true
+  },
+  {
+   "source": "/drug/faricimab-svoa",
+   "destination": "/drug/vabysmo",
    "permanent": true
   },
   {
@@ -3930,6 +3960,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/isatuximab-irfc",
+   "destination": "/drug/sarclisa-escena",
+   "permanent": true
+  },
+  {
    "source": "/drug/iza-bren",
    "destination": "/drug/izalontamab-brengitecan",
    "permanent": true
@@ -4002,6 +4037,11 @@
   {
    "source": "/drug/lecanemab-irmb",
    "destination": "/drug/leqembi",
+   "permanent": true
+  },
+  {
+   "source": "/drug/leucovorin-calcium",
+   "destination": "/drug/wellcovorin",
    "permanent": true
   },
   {
@@ -4190,6 +4230,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/naloxone-hydrochloride",
+   "destination": "/drug/rextovy",
+   "permanent": true
+  },
+  {
    "source": "/drug/navenibart-alpha-orbit",
    "destination": "/drug/navenibart",
    "permanent": true
@@ -4207,6 +4252,11 @@
   {
    "source": "/drug/neridronate-crps-rise",
    "destination": "/drug/neridronate",
+   "permanent": true
+  },
+  {
+   "source": "/drug/nipocalimab-aahu",
+   "destination": "/drug/imaavy",
    "permanent": true
   },
   {
@@ -4535,6 +4585,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/rituximab-cdxx",
+   "destination": "/drug/rituximab",
+   "permanent": true
+  },
+  {
    "source": "/drug/roflumilast",
    "destination": "/drug/zoryve",
    "permanent": true
@@ -4572,6 +4627,11 @@
   {
    "source": "/drug/secukinumab",
    "destination": "/drug/cosentyx",
+   "permanent": true
+  },
+  {
+   "source": "/drug/selpercatinib",
+   "destination": "/drug/retevmo",
    "permanent": true
   },
   {
@@ -4705,6 +4765,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/teplizumab-mzwv",
+   "destination": "/drug/tzield",
+   "permanent": true
+  },
+  {
    "source": "/drug/tetrodotoxin",
    "destination": "/drug/halneuron",
    "permanent": true
@@ -4727,6 +4792,11 @@
   {
    "source": "/drug/tirabrutinib",
    "destination": "/drug/velexbru",
+   "permanent": true
+  },
+  {
+   "source": "/drug/tislelizumab-jsgr",
+   "destination": "/drug/tevimbra",
    "permanent": true
   },
   {
@@ -4762,6 +4832,11 @@
   {
    "source": "/drug/ublituximab-xiiy",
    "destination": "/drug/briumvi",
+   "permanent": true
+  },
+  {
+   "source": "/drug/ustekinumab",
+   "destination": "/drug/stelara",
    "permanent": true
   },
   {

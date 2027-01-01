@@ -66,4 +66,18 @@ DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter
 URL:https://www.pdufa.bio/ticker/PFE
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:readout_pfe_2027-12-31@pdufa.bio
+DTSTAMP:20261127T025305Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20280101
+SUMMARY:~PFE Readout: mevrometostat Phase 3 MEVPRO-2 readout
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Oncology. Status: Guided. Primary source
+ : https://s206.q4cdn.com/795948973/files/content_files/PFE-USQ_Transcript_
+ 2026-11-03.pdf Source: pdufa.bio. Informational only\, not investment advi
+ ce.
+URL:https://www.pdufa.bio/ticker/PFE
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
