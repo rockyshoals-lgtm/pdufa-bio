@@ -165,6 +165,7 @@ def main():
     np_rows = "".join(
         f"<tr><td class='y'>{r['pdufa_date'][:10]}</td><td>{e(r['ticker'])}</td><td>{e(s['drug'])}</td>"
         f"<td>{'Approved' if s['outcome'] == 'APPROVAL' else 'CRL'}</td>"
+        f"<td>{e(s.get('fda_action_date') or 'not stated')}</td>"
         f"<td><a href=\"{e(s['source'])}\" rel=\"nofollow noopener\">announcement</a>"
         f"{'; ' + e(s['timing']) if s.get('timing') else ''}</td></tr>" for r, s in nopage)
     waiting = sum(1 for k, s in src.items() if s.get("in_study")
@@ -174,9 +175,10 @@ def main():
     np_block = (f"""<h2 id="no-page">Decisions in the study without their own page</h2>
 <p class="note">{len(nopage):,} decisions from 2025 on were added after we matched the study against every 2025 and 2026 approval in
 Drugs@FDA, the FDA&rsquo;s released CRLs and its biologics approval lists on December 31, 2026. Each has a dated public
-announcement by the company or the FDA. The date is the announcement day, or the next trading day when markets were closed.{wait_note}</p>
+announcement by the company or the FDA. Decision day is the day the news came out, or the next trading day when markets were closed,
+because that is the day the shares could react; the FDA&rsquo;s own action date is beside it and is often a few days earlier.{wait_note}</p>
 <div class="card" style="overflow-x:auto"><details><summary>Show all {len(nopage):,}</summary><table>
-<tr><th>Date</th><th>Ticker</th><th>Drug</th><th>Outcome</th><th>Source</th></tr>{np_rows}</table></details></div>
+<tr><th>Decision day</th><th>Ticker</th><th>Drug</th><th>Outcome</th><th>FDA acted</th><th>Source</th></tr>{np_rows}</table></details></div>
 """ if nopage else "")
 
     html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="index,follow,max-image-preview:large">
@@ -283,8 +285,9 @@ not state the FDA action, or whose own page says the label was wrong, are left o
 each was re-checked against the FDA's own records (Drugs@FDA approvals, the FDA's published CRL letters), the company's own
 release or SEC filing, or for a few a dated trade report; each is dated to the day the action became public. Rows that
 were not a PDUFA approval or CRL (trial readouts, advisory votes, emergency use authorizations, tentative approvals,
-generic-drug and device actions), matched neither the action nor its announcement, counted one action twice, or were
-priced under a company with no stake in the drug were removed. These events have no per-decision pages on this site. Prices are
+generic-drug and device actions; the 2025-on events follow the same rule), matched neither the action nor its announcement, counted one action twice, or were
+priced under a company with no stake in the drug were removed. These events have no per-decision pages on this site. Biosimilar approvals and CRLs are counted in every year: the FDA reviews them
+as biologics license applications with goal dates, under the biosimilar user-fee program (BsUFA) rather than PDUFA itself. Prices are
 split-adjusted daily closes (Polygon through 2026-11-09, FMP since; checked close by close at the switch); for the events
 that came from the research set (through February 2, 2026), the closes of some dividend-paying companies, such as Pfizer and
 Merck, were also adjusted for dividends. Those closes feed the price on the eve of the decision, the decision-day move and

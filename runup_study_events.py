@@ -57,6 +57,19 @@ def page_id(tk, d):
     return f"{tk}-{d[:10]}"
 
 
+def program(doc):
+    """"generic" when the FDA application the page names first is an ANDA, "device" when it names a PMA, else "".
+
+    Found 2027-01-01: the 2020-2024 research rows had generic-drug and device actions removed on 2026-11-20 (neither has
+    a PDUFA goal date), but nothing applied that rule to rows with a decision page, so 15 generics and two devices
+    from 2025-2026 were still counted. Biosimilars stay, in every year: they are licensed on a BLA with an FDA goal date.
+    """
+    t = re.sub(r"<(script|style)\b.*?</\1>", " ", doc, flags=re.S)
+    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t)))
+    m = re.search(r"\b(ANDA|NDA|BLA|PMA)\b(?: record)?\s?P?\d{6}\b", t)
+    return {"ANDA": "generic", "PMA": "device"}.get(m.group(1), "") if m else ""
+
+
 def decision_facts(tk, d):
     """What the published /fda-decision/{tk}-{d} page states, or None if there is no page.
 
@@ -91,7 +104,7 @@ def decision_facts(tk, d):
     # same application and action date are one FDA action (ASND Feb 27/28 2026, BMY Apr 8/11 2025).
     mv = re.search(r"application\s+((?:NDA|BLA|ANDA)\s?\d+)\b.*?action date (\d{4}-\d{2}-\d{2})", _kv(doc, "Validation"))
     return {"page": page_id(tk, d), "outcome": oc, "drug": drug, "indication": _kv(doc, "Indication"),
-            "outcome_text": out, "title": title, "crl_reason": _kv(doc, "CRL reason"),
+            "outcome_text": out, "title": title, "program": program(doc), "crl_reason": _kv(doc, "CRL reason"),
             "fda_action": (mv.group(1).replace(" ", ""), mv.group(2)) if mv else None}
 
 
@@ -219,6 +232,10 @@ def eligibility(tk, d, facts=None, excl=None, research=None):
         return True, "research row (2020-2024), primary source on record"
     if facts["page"] in excl:
         return False, "source re-checked: " + excl[facts["page"]].get("reason", "")
+    if facts.get("program") == "generic":
+        return False, "not a PDUFA decision: a generic drug (ANDA) action, reviewed with no PDUFA goal date"
+    if facts.get("program") == "device":
+        return False, "not a PDUFA decision: a medical device (PMA) action, reviewed with no PDUFA goal date"
     if facts["outcome"] == "UNVERIFIED":
         return False, "decision page says outcome unverified (price-inferred, no primary source)"
     # 2026-11-18 (design red team, change 5): "primary-sourced" was assumed, never checked. 17 2026 pages that cite

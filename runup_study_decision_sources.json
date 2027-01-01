@@ -2622,11 +2622,17 @@
    "what": "Keytruda and Keytruda Qlex (pembrolizumab) TMB-high solid tumor use converted from accelerated to traditional approval, with the cutoff changed to 13 or more mutations per megabase.",
    "fda_action_date": "2026-10-16",
    "announce_date": "2026-10-22",
-   "announce_time": "",
+   "announce_time": "by 3:15 PM ET (OncLive published 19:15 UTC)",
    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph",
    "quote": "granted traditional approval to pembrolizumab (Keytruda, Merck) or pembrolizumab and berahyaluronidase alfa-pmph",
    "fda_letter": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514s191ltrCorrected.pdf",
-   "checked": "2026-12-31"
+   "checked": "2027-01-01",
+   "announce_evidence": "The FDA acted on October 16, 2026; the news came out on October 22. OncLive and Targeted Oncology (both October 22, 2026) cite the FDA's notice as accessed that day; Medical Daily, October 24: \"approved Oct. 16 and announced Oct. 22\". No earlier report found.",
+   "announce_sources": [
+    "https://www.onclive.com/view/fda-grants-full-approval-to-pembrolizumab-for-unresectable-metastatic-tmb-h-solid-tumors",
+    "https://www.targetedonc.com/view/fda-grants-traditional-approval-pembrolizumab-tmb-high-solid-tumors",
+    "https://www.medicaldaily.com/keytruda-full-approval-tmb-high-tumors-13-mutations-cutoff-480397"
+   ]
   },
   "SDZNY-2026-10-22": {
    "in_study": false,

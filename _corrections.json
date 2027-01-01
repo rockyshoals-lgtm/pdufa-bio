@@ -3927,6 +3927,20 @@
    "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's October 16, 2026 approval of Keytruda / Keytruda Qlex (Merck & Co., Inc.), so /decisions and the 2026 counts left it out.",
    "now": "Added: the FDA granted traditional approval of pembrolizumab (KEYTRUDA) or pembrolizumab and berahyaluronidase alfa-pmph (KEYTRUDA QLEX) for unresectable or metastatic tumor mutational burden-high (TMB-H) solid tumors on October 16, 2026 (BLA 125514 supplement 191); FDA notice of the October 16, 2026 approval. The decision has its own page at /fda-decision/MRK-2026-10-22 and a row on /decisions.",
    "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514s191ltrCorrected.pdf; FDA notice of the October 16, 2026 approval: https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/runup-by-year",
+   "was": "The run-up study's method note said generic-drug and device actions are left out, but the rule had only been applied to 2020 to 2024. Fifteen generic approvals (eight Amneal, three Amphastar, two ANI, one Teva, one PharmaTher) and two device approvals (Novocure's Optune Pax, AbbVie's Skinvive) from 2025 and 2026 were still counted.",
+   "now": "All 17 are out of the study and its figures are recomputed; each keeps its own decision page. The note now also says that biosimilars are counted in every year.",
+   "source": "https://www.pdufa.bio/runup-by-year"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/runup-by-year",
+   "was": "The study's list of decisions without their own page gave one date for each, the day the news came out, and did not show the FDA's own action date. Keytruda's October 22, 2026 entry, for example, did not say that the FDA had acted on October 16.",
+   "now": "The list shows both dates. Keytruda stays under October 22, the day the approval was reported, because the study measures the shares from the day the news is public.",
+   "source": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph"
   }
  ],
  "legacy": [
