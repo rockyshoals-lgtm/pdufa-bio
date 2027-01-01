@@ -344,7 +344,19 @@ def spec(e):
             "pdufa_note": note, "source": e["src"], "source_label": e_(e["label"])}
 
 
+# 2027-01-01 upkeep red team: held out of this batch (the rest are original applications or efficacy supplements under
+# PDUFA, by Drugs@FDA's own supplement category), each for the reason given; the OMW thread settles them.
+HELD = {
+    "MRK-2026-10-22": "keyed to the FDA page's 'content current as of' date, not the Oct 16, 2026 action day or a dated "
+                      "announcement; re-key it together with its run-up study row",
+    "RDY-2026-08-03": "a biosimilar (BsUFA), while the archive and the year in review count decisions on PDUFA-dated "
+                      "applications",
+}
+
+
 def main():
+    global D
+    D = [e for e in D if f"{e['t']}-{e['day']}" not in HELD]
     from site_dates import eastern_today
     import build_decision_page as bdp
     px = json.load(open(os.path.join(HERE, "_chart_pxcache.json")))

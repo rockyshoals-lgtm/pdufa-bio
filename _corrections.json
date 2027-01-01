@@ -3860,13 +3860,6 @@
   },
   {
    "date": "2026-12-31",
-   "page": "/fda-decision/RDY-2026-08-03",
-   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's July 31, 2026 approval of Zimrixby (Dr. Reddy's Laboratories), so /decisions and the 2026 counts left it out.",
-   "now": "Added: the FDA approved Dr. Reddy's rituximab biosimilar ZIMRIXBY (rituximab-cdxx, the name Drugs@FDA lists) on July 31, 2026 (BLA 761376 original application); Dr. Reddy's release, August 1, 2026 (SEC exhibit 99.1). The decision has its own page at /fda-decision/RDY-2026-08-03 and a row on /decisions.",
-   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761376Orig1s000ltr.pdf; Dr. Reddy's release, August 1, 2026 (SEC exhibit 99.1): https://www.sec.gov/Archives/edgar/data/0001135951/000157587226000547/rdy0933_ex99-1.htm"
-  },
-  {
-   "date": "2026-12-31",
    "page": "/fda-decision/JNJ-2026-08-24",
    "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's August 24, 2026 approval of Imaavy (Johnson & Johnson), so /decisions and the 2026 counts left it out.",
    "now": "Added: the FDA approved IMAAVY (nipocalimab-aahu) for warm autoimmune hemolytic anemia (wAIHA) on August 24, 2026 (BLA 761430 supplement 2); Johnson & Johnson release, August 24, 2026. The decision has its own page at /fda-decision/JNJ-2026-08-24 and a row on /decisions.",
@@ -3895,13 +3888,6 @@
   },
   {
    "date": "2026-12-31",
-   "page": "/fda-decision/MRK-2026-10-22",
-   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's October 16, 2026 approval of Keytruda / Keytruda Qlex (Merck & Co., Inc.), so /decisions and the 2026 counts left it out.",
-   "now": "Added: the FDA granted traditional approval of pembrolizumab (KEYTRUDA) or pembrolizumab and berahyaluronidase alfa-pmph (KEYTRUDA QLEX) for unresectable or metastatic tumor mutational burden-high (TMB-H) solid tumors on October 16, 2026 (BLA 125514 supplement 191); FDA notice of the October 16, 2026 approval. The decision has its own page at /fda-decision/MRK-2026-10-22 and a row on /decisions.",
-   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514s191ltrCorrected.pdf; FDA notice of the October 16, 2026 approval: https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph"
-  },
-  {
-   "date": "2026-12-31",
    "page": "/fda-decision/ABBV-2026-10-23",
    "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's October 23, 2026 approval of Skyrizi (AbbVie), so /decisions and the 2026 counts left it out.",
    "now": "Added: the FDA approved a subcutaneous induction regimen for SKYRIZI (risankizumab-rzaa) in adults with moderately to severely active Crohn's disease on October 23, 2026 (BLA 761105 supplement 53); AbbVie release, October 23, 2026. The decision has its own page at /fda-decision/ABBV-2026-10-23 and a row on /decisions.",
@@ -3917,16 +3903,16 @@
   {
    "date": "2027-01-01",
    "page": "/calendar",
-   "was": "The calendar's summary said \"2 have passed their target date without a published decision\". One of the two was Merck's ifinatamab deruxtecan application, which Merck withdrew on September 25, 2026.",
+   "was": "The calendar's summary said \"2 have passed their target date without a published decision\". One of the two was Merck's ifinatamab deruxtecan application, which was voluntarily withdrawn (Daiichi Sankyo and Merck, September 25, 2026).",
    "now": "It says 1 passed its target date without a published decision (Savara's MOLBREEVI, goal date November 22, 2026) and 1 was withdrawn by its sponsor before a decision.",
-   "source": "https://www.pdufa.bio/pdufa/MRK-ifinatamab-deruxtecan"
+   "source": "https://merck.com/news/ifinatamab-deruxtecan-biologics-license-application-for-certain-patients-with-previously-treated-extensive-stage-small-cell-lung-cancer-voluntarily-withdrawn/"
   },
   {
    "date": "2027-01-01",
    "page": "/calendar",
    "was": "The calendar's \"Drug pages for the 128 drugs listed here\" list linked four drugs twice, once by code name and once by brand name: Anito-cel and ZENDDMYA, MR-107A-02 and KLADGLO, BBP-418 and Welgemda, DTX401 and GENGLYCOS.",
    "now": "Each of the four is linked once, by the page that lists the same FDA decision, and the count reads 124 drugs.",
-   "source": "https://www.pdufa.bio/fda-decision/GILD-2026-12-21"
+   "source": "https://www.pdufa.bio/fda-decision/GILD-2026-12-21; https://www.pdufa.bio/fda-decision/VTRS-2026-12-22; https://www.pdufa.bio/fda-decision/BBIO-2026-11-23; https://www.pdufa.bio/fda-decision/RARE-2026-08-19"
   }
  ],
  "legacy": [

@@ -8,8 +8,8 @@ copy times are the fetch tool's, in UTC. Every quote was copied from the source 
 
 1. NEW READOUT ROW (company guidance):
    OKYO  readout_okyo_2027-12-31-neptune  urcosimod (formerly OK-101) ophthalmic solution, Phase 3 NEPTUNE trial in
-         neuropathic corneal pain (NCP), topline results. OKYO Pharma 6-K exhibit 99.1, "London / New York, December
-         31, 2026", headline "OKYO Pharma Reports Six-Month Results, Advances Phase 3 Urcosimod Program" (accession
+         neuropathic corneal pain (NCP), topline results. OKYO Pharma 6-K exhibit 99.1, "LONDON and NEW YORK, NY,
+         December 31, 2026", headline "OKYO Pharma Interim Results for the Six Months Ended 30 September 2026" (accession
          0001493152-26-059057, filed 2026-12-31):
            "We anticipate top line results from this trial at the end of 2027."
            "Full enrolment is expected mid-2027."
@@ -95,8 +95,8 @@ OKYO_ROW = {
         "date_quote": OKYO_Q,
         "red_team": (
             f"{DAY}: found by an OMW sweep of SEC filings (8-K and 6-K, Dec 28, 2026 to Jan 1, 2027); quote, program, "
-            "timing and date copied from the company's own filing (\u201cLondon / New York, December 31, 2026\u201d, "
-            "headline \u201cOKYO Pharma Reports Six-Month Results, Advances Phase 3 Urcosimod Program\u201d). The same "
+            "timing and date copied from the company's own filing (\u201cLONDON and NEW YORK, NY, December 31, 2026\u201d, "
+            "headline \u201cOKYO Pharma Interim Results for the Six Months Ended 30 September 2026\u201d). The same "
             "release says \u201cFull enrolment is expected mid-2027.\u201d and \u201cThe clinical trial has initiated in "
             "the United States.\u201d The Dec 16, 2026 release (6-K exhibit 99.1) said the company remains \u201con track "
             "to deliver topline data by the end of 2027\u201d, expands NEPTUNE as \u201cNeuropathic Eye Pain Treatment "

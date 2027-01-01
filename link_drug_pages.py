@@ -117,6 +117,17 @@ def _parts(name):
 SAME = {}   # slug -> set of event/decision pages its Catalyst history lists; filled by drug_map()
 
 
+GENERIC_WORDS = {"hydrochloride", "sodium", "potassium", "calcium", "acetate", "sulfate", "citrate", "phosphate",
+                 "mesylate", "maleate", "tartrate", "fumarate", "succinate", "bromide", "chloride", "vaccine",
+                 "formerly", "inhalation", "injection", "insulin", "autoleucel", "vedotin", "deruxtecan", "release",
+                 "extended", "acting", "subcutaneous", "intravenous", "ophthalmic", "topical", "solution", "tablets",
+                 "capsules", "powder", "suspension", "emulsion", "liposomal", "combination", "recombinant"}
+
+
+def _gen_words(s):
+    return {w for w in re.findall(r"[a-z]{6,}", str(s or "").lower()) if w not in GENERIC_WORDS}
+
+
 def one_per_drug(pairs):
     """2026-12-25 (outside audit, Day 20): a brand page and its generic page ("Enspryng (satralizumab-mwge)" and
     "satralizumab (Enspryng)", "Yeztugo (lenacapavir)" and "lenacapavir") list the same decisions, so the home page
@@ -136,8 +147,11 @@ def one_per_drug(pairs):
             # (meloxicam)" / "MR-107A-02 (fast-acting meloxicam)") share their bracketed generic name, not a first name.
             # They are one drug when their brackets share that generic AND, as above, they list exactly the same pages.
             if not named and a2 and b2:
-                wa = set(re.findall(r"[a-z]{6,}", a2))
-                named = a2 == b2 or bool(wa & set(re.findall(r"[a-z]{6,}", b2)))
+                # red team: one shared long word was enough ("vedotin", "hydrochloride", "insulin" pair unrelated
+                # drugs), so two drugs on one combination-approval page could merge. The shorter bracket's distinctive
+                # words must all be in the longer one's, with salt, form and class words left out.
+                wa, wb = _gen_words(a2), _gen_words(b2)
+                named = a2 == b2 or bool(wa and wb and (wa <= wb or wb <= wa))
             if named and SAME.get(s) is not None and SAME.get(s) == SAME.get(_s):
                 hit = i
                 break
