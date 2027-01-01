@@ -39589,14 +39589,10 @@ export default [
     }
    ],
    "ta_basis": "Company release: indication stated as asthma",
-   "resolution": {
-    "state": "sponsor_release",
-    "date": "2026-12-03",
-    "headline": "Incyte Announces Positive Topline Results from Phase 3 Povorcitinib Trials in Prurigo Nodularis",
-    "url": "https://www.businesswire.com/news/home/20261203753483/en/Incyte-Announces-Positive-Topline-Results-from-Phase-3-Povorcitinib-Trials-in-Prurigo-Nodularis/",
-    "checked": "2027-01-01",
-    "basis": "sponsor press-release headline with results language that names the drug, or names this trial's disease while its text names the drug; outcome not summarised here"
-   }
+   "resolution_not": [
+    "https://www.businesswire.com/news/home/20261203753483/en/Incyte-Announces-Positive-Topline-Results-from-Phase-3-Povorcitinib-Trials-in-Prurigo-Nodularis/"
+   ],
+   "resolution_not_note": "2027-01-01: Incyte's Dec 3, 2026 release reports the prurigo nodularis Phase 3 trials (STOP-PN1/PN2), not this asthma Phase 2 proof-of-concept trial; the resolver had matched it on the drug name alone."
   }
  },
  {

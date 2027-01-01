@@ -4060,6 +4060,13 @@
    "was": "Pfizer's MEVPRO-2 readout (mevrometostat with enzalutamide, mCRPC) was listed for 2027, the whole year.",
    "now": "It is listed for Q4 2027, Pfizer's own corrected statement on its Q3 2026 call: “Just to correct, MEVPRO-2 is actually Q4 2027”.",
    "source": "https://s206.q4cdn.com/795948973/files/content_files/PFE-USQ_Transcript_2026-11-03.pdf"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/readouts",
+   "was": "Incyte's povorcitinib asthma Phase 2 proof-of-concept readout (guided for year-end 2026) was shown as reported, linked to Incyte's December 3, 2026 release.",
+   "now": "That release reports the Phase 3 prurigo nodularis trials, not the asthma trial, so the link is removed and the row no longer says the asthma results are out. The automatic matcher that made the link now also checks the disease for readouts the company guided.",
+   "source": "https://www.businesswire.com/news/home/20261203753483/en/Incyte-Announces-Positive-Topline-Results-from-Phase-3-Povorcitinib-Trials-in-Prurigo-Nodularis/"
   }
  ],
  "legacy": [
